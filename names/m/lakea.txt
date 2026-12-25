@@ -1,0 +1,429 @@
+Lake A|OH,Williams,41.696,-84.680,l;TX,Titus,33.093,-95.047,l
+Lake A Dam|OH,Williams,41.695,-84.682,d
+Lake Aaron|MN,Douglas,46.072,-95.585,l
+Lake Abanakee|NY,Hamilton,43.798,-74.230,l
+Lake Abby|AR,Conway,35.141,-92.943,l
+Lake Abby Dam|AR,Conway,35.140,-92.944,d
+Lake Abenaki|VT,Orange,43.832,-72.235,l
+Lake Abenaki Dam|VT,Orange,43.828,-72.236,d
+Lake Abeniki|NH,Coos,44.872,-71.291,l;NH,Coos,44.877,-71.299,l
+Lake Abeniki Dam|NH,Coos,44.872,-71.291,d
+Lake Aberdeen|WA,Grays Harbor,46.984,-123.742,l
+Lake Aberdeen Hatchery|WA,Grays Harbor,46.980,-123.743,
+Lake Abert|OR,Lake,42.640,-120.224,l
+Lake Abilene|TX,Taylor,32.237,-99.898,l
+Lake Abilene Dam|TX,Taylor,32.235,-99.889,d
+Lake Abilene Filter Plant|TX,Taylor,32.357,-99.786,
+Lake Abram|OH,Cuyahoga,41.383,-81.836,l
+Lake Abram Metropolitan Reservation|OH,Cuyahoga,41.379,-81.837,p
+Lake Absarraca|WY,Laramie,41.161,-104.838,l
+Lake Absegami|NJ,Burlington,39.626,-74.428,l
+Lake Absegami Dam|NJ,Burlington,39.627,-74.432,d
+Lake Abundance|MT,Beaverhead,45.585,-113.004,l;MT,Granite,46.042,-113.775,l;MT,Park,45.089,-110.012,l
+Lake Accotink|VA,Fairfax,38.796,-77.222,l
+Lake Accotink Park|VA,Fairfax,38.797,-77.227,p
+Lake Acker|TX,Cherokee,31.976,-95.297,l
+Lake Acker Dam|TX,Cherokee,31.974,-95.299,d
+Lake Acquackanonk|NJ,Sussex,41.056,-74.569,l
+Lake Acres|MO,Osage,38.541,-91.795,l
+Lake Acres Dam|MO,Osage,38.540,-91.794,d
+Lake Acworth|GA,Cobb,34.057,-84.680,l
+Lake Ada|AL,Perry,32.611,-87.376,l;FL,Polk,28.011,-81.613,l;FL,Seminole,28.769,-81.286,l;MN,Cass,46.830,-94.349,l
+Lake Ada Rose|CA,Mendocino,39.433,-123.385,l
+Lake Ada Rose 1038 Dam|CA,Mendocino,39.433,-123.384,d
+Lake Adair|FL,Orange,28.560,-81.391,l
+Lake Adair Park|FL,Orange,28.561,-81.392,p
+Lake Adam East Dam|MT,Sweet Grass,46.062,-109.807,d
+Lake Adam North Dam|MT,Sweet Grass,46.062,-109.806,d
+Lake Adam West Dam|MT,Sweet Grass,46.047,-109.809,d
+Lake Adams|MI,Hillsdale,41.928,-84.539,l;OR,Columbia,45.939,-122.839,q
+Lake Adanac|MS,Hinds,32.360,-90.619,l
+Lake Addah|FL,Orange,28.609,-81.508,l
+Lake Addie|MI,Keweenaw,47.414,-87.912,l;MN,McLeod,44.741,-94.364,l;ND,Griggs,47.531,-98.287,l
+Lake Adelaide|FL,Highlands,27.640,-81.532,l;FL,Seminole,28.666,-81.365,l;WI,Vilas,46.247,-89.900,l
+Lake Adelle|MO,Jefferson,38.322,-90.652,l
+Lake Adelle Dam|MO,Jefferson,38.323,-90.653,d
+Lake Adger|NC,Polk,35.335,-82.223,l
+Lake Adley|MN,Otter Tail,46.138,-95.335,l
+Lake Adrian|MI,Lenawee,41.915,-84.041,l
+Lake Advance Dam|MS,Hinds,32.360,-90.620,d
+Lake Adwell Boat Launch Ramp|WA,Clallam,48.076,-123.571,
+Lake Afton|IA,Union,41.036,-94.210,l;KS,Sedgwick,37.611,-97.627,l
+Lake Afton County Park|KS,Sedgwick,37.612,-97.628,p
+Lake Afton Dam|KS,Sedgwick,39.010,-95.700,d;PA,Bucks,40.242,-74.843,d
+Lake Agape|TN,Polk,35.175,-84.615,l
+Lake Agape Dam|TN,Polk,35.175,-84.615,d
+Lake Agassiz Elementary School|ND,Grand Forks,47.927,-97.082,s
+Lake Agassiz Geological Marker|MN,Clay,46.877,-96.312,p
+Lake Agassiz North Bound Rest Area|ND,Richland,45.978,-96.835,
+Lake Aggravation Dam|MO,Franklin,38.207,-90.818,d
+Lake Agnes|CO,Grand,40.352,-106.595,l;CO,Jackson,40.481,-105.903,l;FL,Polk,28.169,-81.819,l;MN,Cook,47.698,-90.676,l;MN,Douglas,45.894,-95.374,l;MN,St. Louis,48.216,-92.054,l;MT,Beaverhead,45.514,-112.844,l;MT,Beaverhead,45.517,-112.836,l;SD,Lyman,43.511,-99.435,l;WA,Snohomish,48.121,-122.258,l;WI,Langlade,45.418,-88.961,l
+Lake Agnew|SD,Kingsbury,44.494,-97.706,l
+Lake Ahmik|MI,Keweenaw,48.149,-88.539,l
+Lake Ahquabi|IA,Warren,41.290,-93.593,l
+Lake Ahquabi State Park|IA,Warren,41.287,-93.593,p;IA,Warren,41.289,-93.588,p
+Lake Ahquahi Campground|IA,Warren,41.295,-93.593,
+Lake Aidenn|WI,Oneida,45.879,-89.341,l
+Lake Air Middle School|TX,McLennan,31.546,-97.192,s
+Lake Air Ranch|OH,Huron,41.274,-82.621,a
+Lake Air Service|LA,Jefferson Davis,30.095,-92.698,a
+Lake Air Service-Pine Island|LA,Jefferson Davis,30.336,-92.738,a
+Lake Air Shopping Center|TX,McLennan,31.532,-97.195,
+Lake Aire Shopping Center|WI,Winnebago,43.993,-88.543,
+Lake Airport|PA,Columbia,41.116,-76.513,a
+Lake Akela|PA,Sullivan,41.481,-76.461,l
+Lake Akiba|PA,Monroe,40.989,-75.371,l
+Lake Akron|FL,Lake,28.997,-81.522,l
+Lake Alamo|FL,Polk,27.982,-81.969,l
+Lake Alan|MO,Warren,38.672,-90.964,l
+Lake Alan Henry|TX,Garza,33.032,-101.067,l
+Lake Alaqua|FL,Walton,30.731,-86.205,l
+Lake Albemarle|VA,Albemarle,38.094,-78.632,l
+Lake Albemarle Dam|VA,Albemarle,38.089,-78.627,d
+Lake Albert|CO,Jackson,40.570,-106.677,l;CO,Kiowa,38.510,-102.197,l;CT,Windham,41.820,-71.808,l;MN,St. Louis,47.214,-92.382,l;NJ,Atlantic,39.590,-74.872,l;SD,Grant,45.235,-96.521,l;SD,Kingsbury,44.533,-97.157,l;SD,Lincoln,43.359,-96.841,l;WA,King,47.284,-121.503,l
+Lake Albert Dam|CT,Windham,41.821,-71.804,d;NJ,Atlantic,39.591,-74.863,d
+Lake Alcolac|MO,Pettis,38.721,-93.178,l
+Lake Alcyone|FL,Hamilton,30.622,-83.253,l
+Lake Alden|FL,Orange,28.698,-81.536,l
+Lake Aldersgate|RI,Providence,41.879,-71.664,l
+Lake Aldred|PA,Lancaster,39.827,-76.337,l
+Lake Aldwell|WA,Clallam,48.079,-123.572,lx
+Lake Aleeda|PA,Luzerne,41.248,-75.724,l
+Lake Aleeda Dam|PA,Luzerne,41.247,-75.716,d
+Lake Alexander|AL,Butler,31.591,-86.763,l;MN,Morrison,46.208,-94.541,l
+Lake Alexander Dam Number One|AL,Butler,31.588,-86.765,d
+Lake Alf|MN,St. Louis,48.011,-92.384,l
+Lake Alfred|FL,Polk,28.099,-81.744,l;MN,Otter Tail,46.612,-96.188,l
+Lake Alfred Elementary School|FL,Polk,28.089,-81.722,s
+Lake Alfred Police Department|FL,Polk,28.093,-81.728,
+Lake Algonquin|NY,Hamilton,43.396,-74.293,l
+Lake Alhambra|CA,Contra Costa,38.008,-121.793,l
+Lake Alibi|WY,Johnson,44.533,-107.312,l
+Lake Alice|FL,Alachua,29.643,-82.361,l;FL,Gulf,30.116,-85.202,l;FL,Hillsborough,28.132,-82.604,l;FL,Lake,28.928,-81.912,l;FL,Polk,28.088,-81.632,q;GA,Forsyth,34.193,-84.126,l;MI,Baraga,46.697,-88.082,l;MN,Cass,47.038,-94.654,l;MN,Hubbard,47.223,-95.083,l;MN,Itasca,47.625,-93.497,l;MN,Otter Tail,46.289,-96.074,l;MN,Otter Tail,46.471,-95.658,l;MN,Washington,45.220,-92.761,l;ND,Ramsey,48.347,-99.112,l;NE,Scotts Bluff,41.989,-103.614,l;NM,Colfax,36.955,-104.386,l;NY,Clinton,44.868,-73.485,l;NY,Putnam,41.342,-73.932,l;OR,Jefferson,44.790,-121.761,l;SD,Deuel,44.878,-96.634,l;TN,Cumberland,35.984,-85.210,l;TX,Jim Wells,27.790,-98.060,l;WA,Chelan,47.647,-120.918,l;WA,King,47.533,-121.889,l;WI,Lincoln,45.483,-89.641,l;WI,Price,45.933,-90.638,l;WY,Lincoln,42.414,-110.744,l
+Lake Alice Cemetery|MN,Hubbard,47.223,-95.131,g
+Lake Alice Dam|NM,Colfax,36.950,-104.384,d;TN,Cumberland,35.983,-85.205,d;TX,Jim Wells,27.790,-98.060,d
+Lake Alice Lower Dam|NE,Scotts Bluff,41.982,-103.595,d
+Lake Alice National Wildlife Refuge|ND,Ramsey,48.335,-99.113,p
+Lake Alice Number Two|NE,Scotts Bluff,41.969,-103.575,l
+Lake Alice Park|MN,Otter Tail,46.289,-96.076,p;TX,Jim Wells,27.786,-98.066,p
+Lake Alice School|NE,Scotts Bluff,41.947,-103.577,s
+Lake Alice State Game Management Area|NY,Clinton,44.896,-73.503,p
+Lake Alice Upper Dam|NE,Scotts Bluff,41.987,-103.632,d
+Lake All Bright|FL,Hillsborough,28.089,-82.475,l
+Lake Allaman|MO,Clinton,39.657,-94.214,l
+Lake Allatoona Managed Hunting Area|GA,Cherokee,34.196,-84.617,p
+Lake Allegan|MI,Allegan,42.551,-85.919,l
+Lake Allen|FL,Hillsborough,28.157,-82.489,l;MN,McLeod,44.841,-94.416,l;WA,Pierce,46.765,-121.893,l
+Lake Allie|MN,Renville,44.803,-94.559,l
+Lake Allie Park|MN,Renville,44.806,-94.565,p
+Lake Allu|WI,Marathon,45.092,-90.104,l
+Lake Allure|NY,Warren,43.367,-73.787,l
+Lake Allyn|OH,Clermont,39.080,-84.226,l
+Lake Alma|AR,Crawford,35.502,-94.220,l;FL,Orange,28.691,-81.473,l;FL,Seminole,28.718,-81.353,l;MN,Pine,45.999,-92.492,l;OH,Vinton,39.146,-82.514,l
+Lake Alma Dam|AR,Crawford,35.497,-94.221,d;OH,Vinton,39.145,-82.514,d
+Lake Alma State Park|OH,Vinton,39.145,-82.514,p
+Lake Almanor|CA,Plumas,40.237,-121.112,l
+Lake Almanor 93-003 Dam|CA,Plumas,40.175,-121.093,d
+Lake Almanor Country Club|CA,Plumas,40.244,-121.145,
+Lake Aloha|CA,El Dorado,38.867,-120.146,l
+Lake Alott|MN,Morrison,46.203,-94.452,l
+Lake Alpharetta|FL,Orange,28.623,-81.488,l
+Lake Alpine|AR,Pulaski,34.728,-92.461,l;CA,Alpine,38.476,-119.999,l
+Lake Alpine Campground|CA,Alpine,38.477,-120.006,
+Lake Alta|CA,Placer,39.204,-120.816,l;FL,Polk,27.909,-81.584,l;OR,Klamath,42.658,-122.234,l
+Lake Alta 97-026 Dam|CA,Placer,39.205,-120.814,d
+Lake Altamaha|FL,Polk,27.891,-81.599,l
+Lake Altamont|NY,Sullivan,41.532,-74.488,l
+Lake Alto|FL,Alachua,29.779,-82.144,l
+Lake Alto Park|FL,Alachua,29.779,-82.135,p
+Lake Altoona|PA,Blair,40.492,-78.460,l
+Lake Altoona Dam|PA,Blair,40.491,-78.457,d
+Lake Alturas Lodge|ID,Blaine,43.925,-114.850,
+Lake Altus|OK,Kiowa,34.926,-99.309,l
+Lake Aluma|OK,Oklahoma,35.533,-97.450,l
+Lake Alva|MT,Missoula,47.313,-113.582,l;WI,Vilas,46.091,-89.493,l
+Lake Alva Campground|MT,Missoula,47.307,-113.576,
+Lake Alvin|MN,Douglas,45.927,-95.403,l;SD,Lincoln,43.435,-96.628,l
+Lake Alvin State Recreation Area|SD,Lincoln,43.441,-96.621,p
+Lake Amador|CA,Amador,38.307,-120.877,l
+Lake Amah Lee|GA,Henry,33.404,-84.307,l
+Lake Amah Lee Dam|GA,Henry,33.404,-84.309,d
+Lake Amanda|AR,Conway,35.146,-92.923,l;OH,Auglaize,40.669,-84.275,l
+Lake Ambrose|SD,Hyde,44.252,-99.456,l
+Lake Ameda|LA,St. Bernard,29.802,-89.667,l
+Lake Amelia|SC,Aiken,33.694,-81.304,l
+Lake Amelia Cemetery|MN,Pope,45.694,-95.264,g
+Lake Ament|TX,Brewster,29.454,-103.492,l
+Lake Ames|NJ,Morris,40.953,-74.502,l;NJ,Morris,40.953,-74.512,l
+Lake Ames Dam|NJ,Morris,40.952,-74.501,d
+Lake Amlajack|GA,Coweta,33.425,-84.735,l
+Lake Amlajack Dam|GA,Coweta,33.424,-84.736,d
+Lake Amon G Carter|TX,Montague,33.481,-97.884,l
+Lake Amoret|FL,Polk,27.864,-81.569,l
+Lake Amos|FL,Lake,28.810,-81.585,l
+Lake Amtoco|VA,Nottoway,37.044,-78.094,l
+Lake Amy|IL,Lake,42.250,-88.088,l
+Lake Amy Dam|IL,Lake,42.250,-88.088,d
+Lake Anahuac|TX,Chambers,29.803,-94.684,l
+Lake Anasagunticook|ME,Oxford,44.426,-70.324,l
+Lake Anasagunticook Dam|ME,Oxford,44.440,-70.316,d
+Lake Andale|MI,Oakland,42.613,-83.114,l
+Lake Anderson|FL,Orange,28.499,-81.337,l;MI,Branch,41.773,-84.970,l;WA,Mason,47.382,-122.846,l
+Lake Anderson Dam|WA,Mason,47.380,-122.848,d
+Lake Andes|SD,Charles Mix,43.199,-98.421,l
+Lake Andes Carnegie Library|SD,Charles Mix,43.156,-98.539,
+Lake Andes City Hall|SD,Charles Mix,43.157,-98.541,
+Lake Andes Municipal Airport|SD,Charles Mix,43.151,-98.543,a
+Lake Andes National Wildlife Refuge|SD,Charles Mix,43.163,-98.463,p
+Lake Andes Volunteer Fire Department|SD,Charles Mix,43.157,-98.543,
+Lake Andre|LA,Lafourche,29.319,-90.075,b
+Lake Andrea|FL,Polk,27.801,-81.477,l;WI,Kenosha,42.531,-87.920,l
+Lake Andreadis|OH,Stark,40.747,-81.462,l
+Lake Andrew|MN,Douglas,45.821,-95.422,l;NY,Essex,44.050,-74.104,l
+Lake Andrew Acres|NC,Johnston,35.701,-78.230,l
+Lake Andrew Acres Dam|NC,Johnston,35.715,-78.345,d
+Lake Andrew Cemetery|MN,Kandiyohi,45.301,-95.010,g
+Lake Andrew Nelson|MN,Meeker,45.101,-94.505,l
+Lake Andrews|ME,Androscoggin,44.108,-70.203,l;WA,Okanogan,48.840,-119.402,l
+Lake Anedna Dam|AL,Tuscaloosa,33.287,-87.700,d
+Lake Angela|CA,Nevada,39.324,-120.326,l;MI,Oakland,42.486,-83.615,l
+Lake Angela 89-002 Dam|CA,Nevada,39.322,-120.327,d
+Lake Angeles|WA,Clallam,48.006,-123.434,l
+Lake Angeline|MI,Marquette,46.480,-87.664,l;WA,Snohomish,48.242,-121.542,l;WY,Johnson,44.297,-107.091,l
+Lake Angeline Park|MI,Marquette,46.482,-87.667,p
+Lake Angelo|FL,Highlands,27.586,-81.466,l
+Lake Angelus|MI,Oakland,42.691,-83.324,l
+Lake Angelus City Hall|MI,Oakland,42.691,-83.307,
+Lake Angelus Police Department|MI,Oakland,42.695,-83.309,
+Lake Anita|IA,Cass,41.425,-94.780,l
+Lake Anita Louise|MD,Frederick,39.414,-77.294,l
+Lake Anita State Park|IA,Cass,41.424,-94.773,p
+Lake Anka|MN,Douglas,46.081,-95.732,l
+Lake Ann|AR,Benton,36.473,-94.225,l;CO,Archuleta,37.274,-106.688,l;CO,Chaffee,38.918,-106.465,l;FL,Pasco,28.178,-82.582,l;FL,Polk,27.895,-81.765,l;FL,Seminole,28.627,-81.309,l;GA,Coweta,33.326,-84.622,l;IL,Fulton,40.187,-90.254,l;MI,Benzie,44.716,-85.849,l;MI,Marquette,46.873,-87.930,l;MI,Menominee,45.456,-87.750,l;MI,Presque Isle,45.282,-83.986,l;MN,Carver,44.871,-93.560,l;MN,Crow Wing,46.463,-93.876,l;MN,Sherburne,45.426,-93.689,l;MN,Wright,45.027,-94.048,l;NC,Pender,34.536,-78.214,l;NY,Saratoga,43.212,-73.752,l;OH,Williams,41.690,-84.699,l;OR,Linn,44.572,-121.872,l;TX,Montgomery,30.450,-95.503,l;WA,Kittitas,47.467,-120.958,l;WA,Whatcom,48.827,-121.644,l
+Lake Ann Airway Estates Airport|MI,Benzie,44.696,-85.918,a
+Lake Ann Camp|MI,Benzie,44.721,-85.877,
+Lake Ann Campground|MI,Benzie,44.713,-85.861,
+Lake Ann Cemetery|MI,Benzie,44.726,-85.857,g;MN,Pope,45.695,-95.429,g
+Lake Ann Dam|AR,Benton,36.475,-94.230,d;CO,Pitkin,39.303,-107.117,d;TN,Cannon,35.745,-86.032,d;TX,Montgomery,30.450,-95.504,d
+Lake Ann Elementary School|MI,Benzie,44.681,-85.853,s;MI,Benzie,44.681,-85.870,s
+Lake Ann Park|MN,Carver,44.866,-93.557,p
+Lake Ann Reservoir|CO,Pitkin,39.303,-107.117,l
+Lake Ann School|FL,Polk,27.894,-81.760,s
+Lake Ann Station|MI,Benzie,44.724,-85.844,x
+Lake Ann Tormey|WV,Putnam,38.469,-81.903,l
+Lake Ann United Methodist Church|MI,Benzie,44.725,-85.843,c
+Lake Anna|CA,Trinity,40.930,-122.876,l;MN,Stearns,45.610,-94.437,l;OH,Summit,41.015,-81.610,l;VA,Louisa,38.061,-77.834,l;WI,Florence,45.879,-88.161,l
+Lake Anna Airport|VA,Louisa,37.965,-77.747,a
+Lake Anna Landing|VA,Spotsylvania,38.142,-77.925,
+Lake Anna Marie|FL,Volusia,28.895,-81.311,l
+Lake Anna Marina|VA,Spotsylvania,38.080,-77.784,
+Lake Anna Rescue|VA,Louisa,37.958,-77.749,
+Lake Anna State Park|VA,Spotsylvania,38.115,-77.823,p
+Lake Annabelle Reed|FL,Lake,28.687,-81.771,l
+Lake Annata|PA,Erie,41.952,-80.387,l
+Lake Anne|FL,Orange,28.688,-81.546,l;IN,Steuben,41.740,-84.821,l;MI,Berrien,41.985,-86.556,l;MN,St. Louis,47.215,-92.359,l;MO,Ste. Genevieve,37.947,-90.207,l;NC,Wake,35.851,-78.552,l;NJ,Sussex,41.109,-74.821,l;TN,Cannon,35.746,-86.035,l;VA,Fairfax,38.966,-77.338,l;VA,Fauquier,38.749,-77.703,l
+Lake Anne Dam|NC,Wake,35.870,-78.732,d;VA,Fairfax,38.965,-77.333,d;VA,Fauquier,38.750,-77.701,d
+Lake Anne Elementary School|VA,Fairfax,38.965,-77.347,s
+Lake Anne Golf Course|NY,Orange,41.380,-74.164,
+Lake Anne Louise|MI,Schoolcraft,46.121,-85.913,l
+Lake Anne Nursery Kindergarten|VA,Fairfax,38.959,-77.333,s
+Lake Anne Plaza Shopping Center|VA,Fairfax,38.969,-77.341,
+Lake Annella|CO,Conejos,37.373,-106.626,l
+Lake Annette|FL,Seminole,28.674,-81.316,l;MO,Cass,38.650,-94.512,l
+Lake Annette Dam|MO,Cass,38.650,-94.512,d
+Lake Annie|AL,Sumter,32.422,-88.270,l;CA,Modoc,41.910,-120.107,l;FL,Highlands,27.209,-81.350,l;FL,Orange,28.718,-81.544,l;FL,Polk,27.992,-81.606,l;FL,Sumter,28.694,-82.250,l;MI,Houghton,47.177,-88.590,l;MN,Otter Tail,46.569,-96.168,l;WI,Price,45.937,-90.656,l
+Lake Annie Mountain|CA,Modoc,41.908,-120.096,m
+Lake Anoka|FL,Highlands,27.580,-81.512,l
+Lake Anthony|SC,Darlington,34.385,-80.087,l
+Lake Antietam Dam|PA,Berks,40.355,-75.870,d
+Lake Antoine|MI,Dickinson,45.837,-88.032,l
+Lake Antoine Park|MI,Dickinson,45.839,-88.017,p
+Lake Antoinne|LA,Orleans,30.094,-89.897,l
+Lake Antrim|NY,Rockland,41.122,-74.144,l
+Lake Anza|CA,Contra Costa,37.896,-122.250,l
+Lake Apache|MO,Washington,37.834,-90.671,l;TX,Montgomery,30.145,-95.710,l
+Lake Apache Dam|MO,Washington,37.833,-90.672,d;TX,Montgomery,30.144,-95.710,d
+Lake Aphis|OR,Klamath,42.448,-122.245,l
+Lake Apopka|FL,Orange,28.624,-81.626,q
+Lake Apopka Lock and Dam|FL,Lake,28.723,-81.685,d
+Lake Apthorp|FL,Highlands,27.344,-81.364,l
+Lake Aquilla|OH,Geauga,41.566,-81.142,l
+Lake Arbor|CO,Jefferson,39.843,-105.067,l;IA,Poweshiek,41.732,-92.733,l
+Lake Arbor Elementary School|MD,Prince George's,38.904,-76.829,s
+Lake Arbor Golf Club|MD,Prince George's,38.909,-76.818,
+Lake Arbor Golf Course|CO,Jefferson,39.853,-105.076,
+Lake Arbor Park|CO,Jefferson,39.845,-105.069,p
+Lake Arbor Recreation Center|CO,Jefferson,39.850,-105.079,
+Lake Arbor Shopping Center|CO,Jefferson,39.843,-105.081,
+Lake Arbuckle|FL,Polk,27.692,-81.396,l
+Lake Arbutus|WI,Clark,44.424,-90.708,l
+Lake Arcadia|OK,Oklahoma,35.550,-97.408,l;OK,Oklahoma,35.645,-97.363,l
+Lake Archer|MA,Norfolk,42.088,-71.337,q
+Lake Arcola|FL,Miami-Dade,25.852,-80.215,l;FL,Polk,27.641,-81.547,l
+Lake Arden|WY,Big Horn,44.520,-107.377,l
+Lake Ardmore|MN,Hennepin,45.034,-93.637,l;OK,Carter,34.238,-97.170,l;OK,Carter,34.242,-97.170,l
+Lake Ardmore Dam|OK,Carter,34.242,-97.170,d
+Lake Ardoch|ND,Walsh,48.242,-97.314,l
+Lake Ardoch Dam|ND,Walsh,48.237,-97.298,d
+Lake Area Bible Church|FL,Clay,29.754,-82.041,c;FL,Hardee,27.587,-81.768,c
+Lake Area Career and Technology Center|ND,Ramsey,48.126,-98.870,s
+Lake Area Children's Museum|MN,Crow Wing,46.363,-94.179,
+Lake Area Christian Church|MN,Crow Wing,46.331,-94.260,c
+Lake Area Christian School|MI,St. Joseph,41.876,-85.429,s
+Lake Area Technical Institute|SD,Codington,44.903,-97.096,s
+Lake Area Urology Center|MN,Crow Wing,46.334,-94.200,h
+Lake Aree Dam|PA,Montgomery,40.273,-75.498,d
+Lake Arfelin|MI,Marquette,46.629,-88.060,l
+Lake Ariana|FL,Polk,28.079,-81.798,l
+Lake Ariel|PA,Wayne,41.443,-75.377,l
+Lake Ariel Dam|PA,Wayne,41.442,-75.370,d
+Lake Ariel Quarry|PA,Wayne,41.467,-75.408,n
+Lake Ariel Volunteer Fire Company Station 1|PA,Wayne,41.452,-75.384,
+Lake Aries|MT,Park,45.112,-109.967,l
+Lake Arietta|FL,Polk,28.103,-81.804,l
+Lake Arikara|SD,Hughes,44.384,-100.266,l
+Lake Arispie|IL,Bureau,41.304,-89.416,l
+Lake Arispie Dam|IL,Bureau,41.305,-89.415,d
+Lake Arkin|NY,Orange,41.346,-74.593,l
+Lake Arlie|FL,Orange,28.612,-81.488,l
+Lake Arlington|TX,Tarrant,32.703,-97.214,l
+Lake Arlington Baptist Church|TX,Tarrant,32.717,-97.275,c
+Lake Arlington Church of Christ|TX,Tarrant,32.707,-97.188,c
+Lake Arlington Park|IL,Cook,42.115,-87.961,p
+Lake Armijo|NM,Catron,34.436,-108.727,l
+Lake Armington|NH,Grafton,43.958,-71.968,l;NH,Grafton,43.967,-71.965,l
+Lake Armington Dam|NH,Grafton,43.967,-71.965,d
+Lake Armistead|FL,Hillsborough,28.101,-82.560,l;MO,Pulaski,37.840,-92.402,l
+Lake Armstrong|WA,Mason,47.583,-123.020,l;WA,Snohomish,48.226,-122.124,l
+Lake Arnedra|AL,Tuscaloosa,33.291,-87.701,l
+Lake Arnold|FL,Orange,28.530,-81.341,l;NY,Essex,44.131,-73.943,l
+Lake Arrida|GA,Fulton,34.025,-84.281,l
+Lake Arrowhead|CA,San Bernardino,34.259,-117.185,l;FL,Polk,28.029,-81.807,l;GA,Bibb,32.862,-83.560,l;GA,Cherokee,34.302,-84.595,l;GA,DeKalb,33.776,-84.179,l;GA,Muscogee,32.528,-84.890,l;IL,Cook,41.651,-87.793,l;IN,Steuben,41.621,-85.158,l;ME,York,43.657,-70.743,l;MI,Otsego,44.951,-84.814,l;MO,Clinton,39.482,-94.314,l;MO,Franklin,38.341,-90.841,l;MS,Union,34.583,-89.183,l;NC,Transylvania,35.137,-82.652,l;SC,Horry,33.769,-78.780,l;TX,Cass,33.114,-94.208,l;TX,Clay,33.705,-98.380,l;VA,Page,38.641,-78.389,l;VA,Stafford,38.502,-77.545,l;WA,Mason,47.133,-123.340,l;WI,Adams,44.210,-89.841,l
+Lake Arrowhead 3WR1493 Dam|WI,Adams,44.208,-89.858,d
+Lake Arrowhead 805 Dam|CA,San Bernardino,34.262,-117.168,d
+Lake Arrowhead Airport|CA,San Bernardino,34.303,-117.150,a
+Lake Arrowhead Branch San Bernardino County Library|CA,San Bernardino,34.249,-117.189,
+Lake Arrowhead Campground|SC,Horry,33.768,-78.777,
+Lake Arrowhead Country Club|CA,San Bernardino,34.255,-117.217,
+Lake Arrowhead Dam|CO,Gunnison,38.305,-107.356,d;GA,Cherokee,34.290,-84.591,d;MO,Clinton,39.475,-94.315,d;MO,Franklin,38.340,-90.843,d;MO,Ray,39.362,-94.182,d;NE,Washington,41.443,-96.115,d;TX,Cass,33.112,-94.204,d;TX,Clay,33.765,-98.383,d
+Lake Arrowhead Elementary School|CA,San Bernardino,34.274,-117.179,s
+Lake Arrowhead Fire Department|SC,Horry,33.770,-78.789,
+Lake Arrowhead Number 2|TX,Montgomery,30.461,-95.465,l
+Lake Arrowhead Number 2 Dam|TX,Montgomery,30.462,-95.465,d
+Lake Arrowhead Number 3|TX,Montgomery,30.457,-95.460,l
+Lake Arrowhead Number 3 Dam|TX,Montgomery,30.459,-95.460,d
+Lake Arrowhead Reservoir|CO,Gunnison,38.302,-107.351,l;NE,Washington,41.444,-96.118,l
+Lake Arrowhead Scout Camps|CA,San Bernardino,34.251,-117.128,
+Lake Arrowhead State Park|TX,Clay,33.760,-98.396,p
+Lake Arrowhead State Park Trail|TX,Clay,33.757,-98.394,t
+Lake Arrowhead Village Shopping Center|CA,San Bernardino,34.251,-117.189,
+Lake Arrowhead Volunteer Fire Department|GA,Cherokee,34.305,-84.608,
+Lake Arrowhead Volunteer Fire Department Station A|TX,Clay,33.747,-98.379,
+Lake Arrowhead Volunteer Fire Department West Side Station|TX,Clay,33.741,-98.329,
+Lake Arrowshead|KS,Barber,37.416,-98.608,l
+Lake Artemesia|MD,Prince George's,38.985,-76.923,l
+Lake Artesia|NC,Sampson,35.060,-78.230,l
+Lake Arthur|AL,Dale,31.408,-85.477,l;CA,Placer,38.964,-121.025,l;FL,Lake,28.627,-81.840,l;GA,Lumpkin,34.592,-83.868,l;LA,Cameron,30.034,-92.733,l;MI,Antrim,44.880,-85.141,l;MN,Polk,47.566,-96.236,l;NM,Chaves,33.023,-104.330,l;PA,Butler,40.951,-80.073,l;TX,Hood,32.409,-97.786,l
+Lake Arthur 97-027 Dam|CA,Placer,38.963,-121.024,d
+Lake Arthur Cemetery|NM,Chaves,33.008,-104.379,g
+Lake Arthur Country Club|PA,Butler,40.930,-79.993,
+Lake Arthur Dam|GA,Lumpkin,34.592,-83.870,d
+Lake Arthur Educational Museum|NM,Chaves,32.998,-104.367,
+Lake Arthur Elementary School|LA,Jefferson Davis,30.085,-92.677,s;NM,Eddy,32.998,-104.367,s
+Lake Arthur Field|PA,Butler,40.984,-80.162,a
+Lake Arthur High School|LA,Jefferson Davis,30.097,-92.670,s;NM,Eddy,32.998,-104.367,s
+Lake Arthur Middle School|NM,Eddy,32.998,-104.367,s
+Lake Arthur Police Station|LA,Jefferson Davis,30.080,-92.679,
+Lake Arthur Volunteer Fire Department|LA,Jefferson Davis,30.085,-92.681,
+Lake Arthur Volunteer Fire Department Main Station|NM,Chaves,32.998,-104.367,
+Lake Arthur Volunteer Fire Department The Mills|NM,Chaves,32.998,-104.370,
+Lake Artillery|FL,Hillsborough,28.162,-82.586,l
+Lake Arvid|MI,Marquette,46.560,-88.032,l
+Lake Arvida Dam|GA,Fulton,34.025,-84.282,d
+Lake Arvilla|MN,Meeker,45.149,-94.306,l
+Lake Arvilla Cemetery|MN,Meeker,45.146,-94.297,g
+Lake Asa|GA,Harris,32.671,-84.920,l
+Lake Asbury|FL,Clay,30.058,-81.820,l
+Lake Ascalmore|MS,Tallahatchie,33.915,-89.993,l
+Lake Ashbaugh|AR,Greene,36.261,-90.763,l
+Lake Ashborough|SC,Dorchester,32.960,-80.191,l
+Lake Ashborough Dam D-2553|SC,Dorchester,32.959,-80.190,d
+Lake Ashburton|MD,Baltimore (city),39.321,-76.670,l
+Lake Ashburton Dam|MD,Baltimore (city),39.320,-76.667,d
+Lake Ashby|FL,Volusia,28.929,-81.095,l
+Lake Ashe|NC,Ashe,36.347,-81.448,l
+Lake Ashley D-1590 Dam|SC,Richland,34.240,-80.983,d
+Lake Ashnoca|NC,Buncombe,35.560,-82.621,l
+Lake Ashnoca Dam|NC,Buncombe,35.557,-82.617,d
+Lake Ashroe|NJ,Sussex,41.181,-74.816,l
+Lake Ashroe Dam|NJ,Sussex,41.184,-74.814,d
+Lake Ashtabula|ND,Barnes,47.170,-97.990,l
+Lake Ashton|FL,Polk,27.948,-81.650,l
+Lake Askoti|NY,Orange,41.245,-74.100,l
+Lake Aspen|NM,Colfax,36.610,-105.166,l
+Lake Atagahi Dam|GA,Gilmer,34.707,-84.418,d
+Lake Atalanta|AR,Benton,36.338,-94.098,l
+Lake Atalanta Dam|AR,Benton,36.340,-94.097,d
+Lake Atha|GA,Gwinnett,33.904,-84.054,l
+Lake Athanasio|LA,St. Bernard,29.743,-89.454,l
+Lake Athens|TX,Henderson,32.213,-95.746,l
+Lake Athens Dam|TX,Henderson,32.205,-95.724,d
+Lake Atkins|AR,Pope,35.209,-92.960,l
+Lake Atkins Dam|AR,Pope,35.218,-92.940,d
+Lake Atteberry|TX,Collingsworth,34.824,-100.126,l
+Lake Attendance Center|MS,Scott,32.347,-89.327,s
+Lake Attitash|MA,Essex,42.849,-70.982,l
+Lake Attitash Dam|MA,Essex,42.857,-70.981,d
+Lake Atwood|UT,Duchesne,40.746,-110.310,l
+Lake Atwood Dam|UT,Duchesne,40.745,-110.299,d
+Lake Auburn|ME,Androscoggin,44.146,-70.227,l;MN,Carver,44.865,-93.680,l
+Lake Auburn Church|MN,Carver,44.869,-93.677,c
+Lake Auburn Dam|ME,Androscoggin,44.145,-70.226,d
+Lake Auburn Moravian Cemetery|MN,Carver,44.869,-93.676,g
+Lake Audie|FL,Orange,28.722,-81.501,l
+Lake Audrey|FL,Lake,28.554,-81.857,l;MI,Gogebic,46.292,-89.190,l
+Lake Audrian|CA,El Dorado,38.819,-120.044,l
+Lake Audubon|VA,Fairfax,38.930,-77.332,l
+Lake Augusta|MI,Presque Isle,45.302,-83.656,l;MN,St. Louis,47.284,-92.482,l;MN,Wright,45.301,-94.168,l;PA,Snyder,40.847,-76.810,l;WA,Chelan,47.653,-120.835,l
+Lake Augustina|MI,Ogemaw,44.411,-83.908,l
+Lake Aumond|GA,Richmond,33.484,-82.061,l
+Lake Aumond Dam|GA,Richmond,33.484,-82.060,d
+Lake Aunie|MN,Otter Tail,46.296,-95.949,l
+Lake Aura|FL,Lake,28.758,-81.721,l
+Lake Aurora|FL,Polk,27.879,-81.466,l
+Lake Austell|AR,Cross,35.153,-90.723,l
+Lake Austell Dam|AR,Cross,35.154,-90.720,d
+Lake Austin|FL,Orange,28.362,-81.649,l;NC,Johnston,35.380,-78.383,l;OH,Jefferson,40.471,-80.737,l;TX,Matagorda,28.793,-95.793,l;TX,Travis,30.341,-97.815,l
+Lake Austin Dam|OH,Jefferson,40.487,-80.738,d
+Lake Austin Metropolitan|TX,Travis,30.344,-97.834,p
+Lake Austin Pond Dam|NC,Johnston,35.380,-78.383,d
+Lake Avaco|FL,Pinellas,28.159,-82.788,l
+Lake Avalon|AR,Benton,36.473,-94.262,l;FL,Orange,28.513,-81.641,l;MO,St. Francois,37.729,-90.575,l;NM,Eddy,32.490,-104.254,l
+Lake Avalon Dam|AR,Benton,36.473,-94.262,d;MO,St. Francois,37.730,-90.577,d
+Lake Avalon Weather Station|NM,Eddy,32.490,-104.254,
+Lake Ave Cemetery|CT,Hartford,41.652,-72.923,g
+Lake Avenue Baptist Church|NY,Monroe,43.167,-77.626,c
+Lake Avenue Community Church|NY,Rensselaer,42.638,-73.561,c
+Lake Avenue Congregational Church|CA,Los Angeles,34.153,-118.133,c
+Lake Avenue Elementary School|NY,Saratoga,43.083,-73.778,s
+Lake Avenue Shopping Center|OH,Ashtabula,41.880,-80.796,
+Lake Avenue United Church of Christ|OH,Lorain,41.375,-82.119,c
+Lake Avenue United Methodist Church|OH,Ashtabula,41.898,-80.804,c
+Lake Averic|MA,Berkshire,42.316,-73.343,l
+Lake Averic Dam|MA,Berkshire,42.315,-73.338,d
+Lake Avery|CO,Rio Blanco,39.972,-107.647,l
+Lake Avoca|FL,Pinellas,28.159,-82.788,l
+Lake Avocet|NC,Wake,35.603,-78.872,l
+Lake Avolley|LA,Catahoula,31.284,-91.860,q
+Lake Avon Country Club Reservoir|IL,Fulton,40.661,-90.419,l
+Lake Avon Country Club Reservoir Dam|IL,Fulton,40.664,-90.421,d
+Lake Awendaw|SC,Charleston,33.032,-79.626,l
+Lake Awosting|NY,Ulster,41.706,-74.290,l
+Lake Azalea|FL,Orange,28.543,-81.305,l
+Lake Aztec|AR,Fulton,36.293,-91.600,l
+Lake Aztec Dam|AR,Fulton,36.293,-91.600,d
+Lake at Falls|MT,Carbon,45.123,-109.709,l
+Lake-A-Way Dam|MS,Stone,30.834,-89.075,d
+Lake-Air Airport|UT,Rich,41.958,-111.384,ax
+Lakeaires Elementary School|MN,Ramsey,45.062,-93.012,s
+Lakeaires School|MN,Ramsey,45.062,-93.012,s

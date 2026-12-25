@@ -1,0 +1,1910 @@
+C A Sherwin Number 1 Dam|CO,Logan,40.740,-103.194,d
+C A Sherwin Number 2 Dam|CO,Logan,40.743,-103.205,d
+C A Sherwin Reservoir Number 1|CO,Logan,40.740,-103.194,l
+C A Sherwin Reservoir Number 2|CO,Logan,40.743,-103.206,l
+C A Sinclair Elementary School|VA,Prince William,38.787,-77.507,s
+C A Smith Dam|OR,Coos,43.348,-124.193,d
+C A Smith L and M Company Storage Reservoir|OR,Coos,43.348,-124.190,l
+C A Spry House|IL,Cook,41.806,-87.601,
+CA School|NM,Harding,35.614,-103.824,s
+CASA - A Special Hospital|TX,Harris,29.696,-95.401,h
+Casa Abrego|CA,Monterey,36.597,-121.893,
+Casa Acequia|NM,Sandoval,35.307,-106.425,
+Casa Adobe de San Rafael|CA,Los Angeles,34.166,-118.264,
+Casa Adobes Shopping Plaza|AZ,Pima,32.336,-110.978,
+Casa Alvarado|CA,Monterey,36.599,-121.898,
+Casa Amesti|CA,Monterey,36.598,-121.896,
+Casa Bella Park|TX,Ector,31.872,-102.364,p
+Casa Bendita de Dios Spanish Assembly of God Church|NM,San Miguel,35.594,-105.217,c
+Casa Blanca|AZ,Santa Cruz,31.600,-110.717,x
+Casa Blanca Branch Riverside City and County Public Library|CA,Riverside,33.931,-117.400,
+Casa Blanca Cemetery|NM,Cibola,35.042,-107.462,g;TX,Presidio,29.538,-104.305,g
+Casa Blanca Church|AZ,Pinal,33.121,-111.916,c
+Casa Blanca Continuation High School|CA,Fresno,36.635,-119.675,s
+Casa Blanca Country Club|TX,Webb,27.535,-99.454,
+Casa Blanca County Park|TX,Webb,27.536,-99.418,p
+Casa Blanca Dam|TX,Webb,27.534,-99.449,d
+Casa Blanca Historical Marker|TX,Wilson,29.153,-98.186,p
+Casa Blanca Mesa|NM,Cibola,35.013,-107.442,m
+Casa Blanca Middle School|AZ,Pinal,33.117,-111.887,s
+Casa Blanca Plaza Shopping Center|AZ,Pima,32.316,-110.975,
+Casa Blanca Preschool|CA,Riverside,33.940,-117.413,s
+Casa Blanca Ranch|TX,Hidalgo,26.513,-98.227,;TX,Webb,27.850,-99.718,
+Casa Blanca School|CA,Riverside,33.931,-117.401,s
+Casa Blanca Shopping Center|AZ,Pima,32.316,-110.975,
+Casa Blanca Tank|TX,Webb,27.706,-99.626,l
+Casa Blanca Windmill|TX,Jim Hogg,26.892,-98.684,;TX,Kenedy,27.168,-97.822,;TX,Starr,26.773,-98.405,
+Casa Blanco Church|FL,Jefferson,30.515,-83.890,c
+Casa Bolivar|VA,Charlottesville (city),38.032,-78.502,
+Casa Bonifacio|CA,Monterey,36.591,-121.890,
+Casa Boronda|CA,Monterey,36.594,-121.891,
+Casa Buelna|CA,Monterey,36.591,-121.891,
+Casa Cerrito Park|CA,Contra Costa,37.916,-122.303,p
+Casa Cerrito Recreation Center|CA,Contra Costa,37.915,-122.304,p
+Casa Chiquita|NM,San Juan,36.069,-107.976,x
+Casa Ciele|CA,San Francisco,37.757,-122.430,
+Casa Colina Hospital and Centers for Healthcare|CA,Los Angeles,34.098,-117.748,h
+Casa Colina School|CA,Los Angeles,34.097,-117.747,s
+Casa Colorada School|NM,Valencia,34.568,-106.749,s
+Casa Colorado|CO,Montezuma,37.148,-108.498,
+Casa Colorado del Sur Historic Site|NM,Valencia,34.575,-106.755,
+Casa Conejo Plaza Shopping Center|CA,Ventura,34.189,-118.941,
+Casa De Aero Park|IL,Kane,42.149,-88.569,a
+Casa De Cristo Evangelical Church|AZ,Maricopa,33.500,-112.059,c
+Casa De Oracion|CA,Los Angeles,33.957,-118.142,c
+Casa De Oracion Church|FL,Citrus,28.910,-82.376,c
+Casa De Tableta State Historic Landmark|CA,San Mateo,37.382,-122.194,p
+Casa Dei Bambini Day Care Center|FL,Miami-Dade,25.813,-80.127,
+Casa Del Adobe|CA,Los Angeles,34.587,-118.111,
+Casa Del Alfarero Asambleas de Dios|DC,District of Columbia,38.941,-77.030,c
+Casa Del Mar Light|FL,Monroe,25.685,-81.158,
+Casa Del Mar Sanitarium|CA,Los Angeles,34.008,-118.429,hx
+Casa Di Mir Montessori School|CA,Santa Clara,37.290,-121.948,s
+Casa Diablo|CA,Mariposa,37.623,-119.834,
+Casa Diablo Hot Springs|CA,Mono,37.646,-118.916,
+Casa Diablo Mine|CA,Mono,37.583,-118.553,n
+Casa Diablo Mountain|CA,Mono,37.578,-118.550,m
+Casa Fiesta Travel Trailer Resort|AZ,Maricopa,33.380,-111.950,
+Casa Grande|AZ,Pinal,32.995,-111.538,;NM,Socorro,33.539,-107.405,m
+Casa Grande Church of Christ|AZ,Pinal,32.905,-111.744,c
+Casa Grande City Hall|AZ,Pinal,32.880,-111.748,
+Casa Grande Country Club|AZ,Pinal,32.836,-111.711,
+Casa Grande Fire Department Station 501|AZ,Pinal,32.879,-111.752,
+Casa Grande Fire Department Station 502|AZ,Pinal,32.882,-111.723,
+Casa Grande Fire Department Station 503|AZ,Pinal,32.956,-111.758,
+Casa Grande High School|CA,Sonoma,38.243,-122.599,s
+Casa Grande Landfill|AZ,Pinal,32.831,-111.762,
+Casa Grande Middle School|AZ,Pinal,32.888,-111.756,s
+Casa Grande Military Reservoir|AZ,Pinal,32.816,-111.715,l
+Casa Grande Mountain Park|AZ,Pinal,32.832,-111.718,p
+Casa Grande Municipal Airport|AZ,Pinal,32.955,-111.765,a
+Casa Grande Peak|TX,Brewster,29.268,-103.287,m
+Casa Grande Police Department|AZ,Pinal,32.967,-111.749,
+Casa Grande Public Library|AZ,Pinal,32.878,-111.750,
+Casa Grande Railroad Station|AZ,Pinal,32.876,-111.756,
+Casa Grande Ranch|NM,Sierra,33.468,-106.966,
+Casa Grande Ruins National Monument|AZ,Pinal,32.997,-111.533,p
+Casa Grande Ruins National Monument Visitors Center|AZ,Pinal,32.995,-111.537,
+Casa Grande Seventh Day Adventist Church|AZ,Pinal,32.904,-111.741,c
+Casa Grande Turbine Station|AZ,Pinal,32.928,-111.065,
+Casa Grande Union High School|AZ,Pinal,32.936,-111.737,s
+Casa Grande Valley Historical Society and Museum|AZ,Pinal,32.880,-111.754,
+Casa Grande Water Reclamation Plant|AZ,Pinal,32.910,-111.785,
+Casa Gutierrez|CA,Monterey,36.597,-121.897,
+Casa Hispana|NY,Monroe,43.101,-77.515,
+Casa Hispanica|NY,New York,40.808,-73.965,
+Casa Iberia|FL,Orange,28.593,-81.352,
+Casa Italiana|NY,Monroe,43.101,-77.515,;NY,New York,40.807,-73.961,
+Casa Italiana Residence Hall|CA,Santa Clara,37.347,-121.935,
+Casa Jesus Soto|CA,Monterey,36.600,-121.897,
+Casa Jimeno|CA,Monterey,36.600,-121.896,x
+Casa Joaquin Murieta|CA,Alameda,37.868,-122.252,
+Casa Juvan|CA,Los Angeles,34.516,-118.170,
+Casa Larga Vineyards|NY,Monroe,43.051,-77.433,
+Casa Latina|NY,Queens,40.699,-73.833,
+Casa Linda Church|TX,Dallas,32.833,-96.704,c
+Casa Linda Elementary School|TX,Nueces,27.745,-97.401,s
+Casa Linda Lake|FL,Duval,30.219,-81.687,l
+Casa Linda Park|TX,Dallas,32.820,-96.699,p;TX,Nueces,27.744,-97.400,p
+Casa Linda School|TX,Nueces,27.744,-97.401,s
+Casa Linda United Methodist Church|TX,Dallas,32.851,-96.679,c
+Casa Loma County Park|CA,Kern,35.336,-118.998,p
+Casa Loma Elementary School|CA,Kern,35.339,-118.995,s
+Casa Loma Sanitarium|CA,San Luis Obispo,35.276,-120.644,h
+Casa Madariaga|CA,Monterey,36.596,-121.892,
+Casa Madera Mine|CA,Tuolumne,38.023,-120.166,n
+Casa Madrona|CA,Marin,37.857,-122.482,
+Casa Malpais Campground|AZ,Apache,34.150,-109.299,
+Casa Malpais Site|AZ,Apache,34.160,-109.290,p
+Casa Maria|VA,Albemarle,38.031,-78.762,
+Casa Mesa Diablo Historic Site|NM,Rio Arriba,36.603,-107.513,
+Casa Montessori|FL,Volusia,29.040,-81.294,s
+Casa Montessori School|GA,Cobb,33.948,-84.506,s
+Casa Ninos School of Montessori|AZ,Pima,32.221,-110.808,s
+Casa Nuestra Winery|CA,Napa,38.544,-122.489,
+Casa Pacheco|CA,Monterey,36.597,-121.892,
+Casa Promesa|NY,Bronx,40.846,-73.904,
+Casa Richard Academy|MI,Wayne,42.321,-83.076,s
+Casa Rinconada|NM,San Juan,36.054,-107.958,x
+Casa Roble Fundamental High School|CA,Sacramento,38.701,-121.214,s
+Casa Salazar School|NM,Sandoval,35.523,-107.097,s
+Casa San Martin|NM,McKinley,35.528,-108.743,c
+Casa San Ysidro Historic Site|NM,Sandoval,35.238,-106.607,
+Casa Sanchez|CA,Monterey,36.600,-121.895,
+Casa Santa Teresita|TX,Harris,29.661,-95.309,c
+Casa Serrano|CA,Monterey,36.600,-121.896,
+Casa Soberanes|CA,Monterey,36.601,-121.896,
+Casa Tank|NM,Rio Arriba,36.482,-106.834,l
+Casa Tores Gun Club|CA,Orange,33.737,-118.059,x
+Casa Vasquez|CA,Monterey,36.598,-121.898,
+Casa Verde Growers|OH,Lorain,41.345,-81.907,
+Casa Verde Gun Club|CA,Monterey,36.416,-121.597,x
+Casa Verde High School|AZ,Pinal,32.886,-111.748,s
+Casa Verde Park|CA,Alameda,37.594,-122.066,p
+Casa Verde Windmill|TX,Jim Hogg,26.796,-98.786,
+Casa Verdugo Branch Glendale Public Library|CA,Los Angeles,34.163,-118.255,
+Casa Verdugo Convalescent Lodge|CA,Los Angeles,34.132,-118.257,h
+Casa Vieja Meadows Forest Service Facility|CA,Tulare,36.202,-118.269,
+Casa View Assembly of God Church|TX,Dallas,32.826,-96.677,c
+Casa View Baptist Church|TX,Dallas,32.835,-96.669,c
+Casa View Branch Library|TX,Dallas,29.783,-96.672,
+Casa View Christian Church|TX,Dallas,32.851,-96.674,c
+Casa View Elementary School|TX,Dallas,32.846,-96.677,s
+Casa View Free Methodist Church|TX,Dallas,32.851,-96.672,c
+Casa View Nazarene Church|TX,Dallas,32.820,-96.663,c
+Casa View Park|TX,Dallas,32.847,-96.675,p
+Casa View School|TX,Dallas,32.846,-96.675,s
+Casa View United Methodist Church|TX,Dallas,32.826,-96.677,c
+Casa Volunteer Fire Department|AR,Perry,35.022,-93.041,
+Casa de Adobe|CA,Los Angeles,34.099,-118.205,
+Casa de Castro|CA,Monterey,36.598,-121.895,x;CA,Monterey,36.608,-121.889,
+Casa de Cuerva|CA,Riverside,33.536,-116.263,
+Casa de Dios Assembly of God Church|TX,Liberty,30.354,-95.084,c
+Casa de Doud|CA,Monterey,36.591,-121.890,
+Casa de Estrella Site Historic Site|NM,McKinley,35.678,-108.151,
+Casa de Oracion|TN,Shelby,35.091,-89.906,c;TN,Shelby,35.162,-89.936,c
+Casa de Oracion Christian Church|CA,San Diego,32.725,-117.163,c
+Casa de Oracion Tratados Las Naciones|AZ,Maricopa,33.414,-112.047,c
+Casa de Oro Baptist Church|CA,San Diego,32.746,-116.975,c
+Casa de Oro Branch San Diego County Library|CA,San Diego,32.748,-116.990,
+Casa de Oro Chamber of Commerce|CA,San Diego,32.748,-116.981,
+Casa de Oro Elementary School|CA,San Diego,32.748,-116.974,s
+Casa de Oro Living Springs Church|CA,San Diego,32.746,-116.972,c
+Casa de Oro Shopping Center|CA,San Diego,32.747,-116.984,
+Casa de Pescadore Marina|TX,Willacy,26.556,-97.427,
+Casa de Rancho Cucamonga County Museum|CA,San Bernardino,34.110,-117.611,
+Casa de la Torre|CA,Monterey,36.599,-121.897,
+Casa de los Cerritos|CA,Kern,35.302,-118.468,
+Casa del Alfarero Independent Church|TX,Harris,29.740,-94.964,c
+Casa del Eco Mesa|UT,San Juan,37.200,-109.501,m
+Casa del Mexicano|CA,Los Angeles,34.035,-118.206,
+Casa del Oro|CA,Monterey,36.603,-121.896,
+Casa del Prado|CA,San Diego,32.732,-117.149,
+Casa del Pueblo United Methodist Church|DC,District of Columbia,38.928,-77.035,c
+Casabonne Peak|CA,Mendocino,39.079,-123.290,m
+Casad Dam|WA,Kitsap,47.538,-122.780,d
+Casad Industrial Park Airport|IN,Allen,41.078,-84.942,a
+Casade Oracion Gethsemane Church|RI,Providence,41.888,-71.388,c
+Casador Lake|MO,Wright,37.245,-92.508,l
+Casador Lake Dam|MO,Wright,37.246,-92.503,d
+Casados|NM,Harding,35.676,-103.676,
+Casados House Historic Site|NM,Rio Arriba,36.729,-106.570,
+Casados Ranch|NM,Harding,35.674,-103.674,
+Casady School|MT,Blaine,48.662,-109.484,sx;OK,Oklahoma,35.569,-97.548,s
+Casady Square|OK,Oklahoma,35.565,-97.549,
+Casaga Lake|GA,Columbia,33.581,-82.301,l
+Casaga Lake Dam|GA,Columbia,33.580,-82.300,d
+Casagranda Race Track|MI,Iron,46.177,-88.417,
+Casalis Marsh Wildlife Area|NH,Hillsborough,42.853,-71.916,p
+Casamero Lake|NM,McKinley,35.507,-108.051,l
+Casanave House|DC,District of Columbia,38.885,-77.031,x
+Casandro Park|AZ,Maricopa,33.970,-112.745,p
+Casanova Park|CA,San Mateo,37.534,-122.282,p
+Casar Elementary School|NC,Cleveland,35.507,-81.620,s
+Casar Volunteer Fire Department|NC,Cleveland,35.511,-81.619,
+Casarez Ranch|NM,Chaves,33.093,-104.603,;NM,Chaves,33.296,-104.570,
+Casas Adobes Airpark|NM,Grant,32.811,-107.935,a
+Casas Adobes Office Park|AZ,Pima,32.331,-110.976,
+Casas Cemetery|TX,Duval,27.602,-98.343,g
+Casas Christian School|AZ,Pima,32.403,-111.018,s
+Casas Tank|NM,Rio Arriba,36.893,-106.168,l
+Casaus Lake|NM,Chaves,34.046,-104.804,l
+Casbar Farms|CA,Solano,38.451,-121.899,
+Cascabel Air Park|AZ,Cochise,32.300,-110.366,ax
+Cascabel Ranch|AZ,Cochise,32.316,-110.389,
+Cascabel School|AZ,Cochise,32.302,-110.386,s
+Cascade|KS,Chautauqua,37.002,-96.006,x;MT,Cascade,47.271,-111.699,
+Cascade Acres|WY,Teton,44.145,-110.856,f
+Cascade Adventist Academy|GA,Fulton,33.725,-84.516,s
+Cascade Adventist Elementary School|GA,Fulton,33.726,-84.516,s
+Cascade Airport|ID,Valley,44.494,-116.014,a;MT,Cascade,47.271,-111.722,ax
+Cascade Airstrip|OR,Polk,44.916,-123.230,ax
+Cascade Alpine Water Supply Dam|NH,Coos,44.450,-71.179,d
+Cascade Ambulance|WA,Chelan,47.594,-120.661,
+Cascade Ambulance Service|WA,Whatcom,48.819,-122.564,
+Cascade Bay|WA,San Juan,48.645,-122.869,b
+Cascade Behavioral Hospital|WA,King,47.488,-122.296,h
+Cascade Boulevard Park|VA,Chesapeake (city),36.819,-76.263,p
+Cascade Bridge|IA,Des Moines,40.781,-91.098,r
+Cascade Brook|ME,Cumberland,43.556,-70.384,l
+Cascade Brook Dam|NH,Merrimack,43.387,-71.918,d
+Cascade Brook Reservoir|NH,Coos,44.450,-71.173,l
+Cascade Brook School|ME,Franklin,44.675,-70.127,s
+Cascade Brook Trail|NH,Grafton,44.129,-71.703,t
+Cascade Butte|MT,Cascade,47.309,-111.755,m
+Cascade Campground|AZ,Gila,33.813,-110.947,;CA,Tuolumne,38.280,-119.972,;CO,Chaffee,38.711,-106.245,;MT,Carbon,45.173,-109.452,
+Cascade Canyon Preserve|CA,Marin,37.985,-122.611,p
+Cascade Canyon School|CA,Marin,38.000,-122.599,s
+Cascade Canyon Trail|WY,Teton,43.764,-110.764,t
+Cascade Cemetery|MI,Kent,42.909,-85.491,g;OH,Putnam,41.017,-84.287,g
+Cascade Chapel|WI,Buffalo,44.495,-91.993,c
+Cascade Chapel Assembly of God|OR,Hood River,45.676,-121.875,c
+Cascade Charter Township Fire Department Station 1|MI,Kent,42.911,-85.509,
+Cascade Charter Township Fire Department Station 2|MI,Kent,42.911,-85.469,
+Cascade Childrens Corner|WA,King,47.620,-122.333,s
+Cascade Christian Academy|WA,Chelan,47.431,-120.348,s
+Cascade Christian Center|WA,Skagit,48.444,-122.304,c
+Cascade Christian Church|MI,Kent,42.913,-85.498,c;WA,Skagit,48.507,-122.227,c
+Cascade Christian Church Historical Marker|MI,Kent,42.913,-85.498,p
+Cascade Christian High School|OR,Jackson,42.363,-122.881,s
+Cascade Christian Puyallup|WA,Pierce,47.185,-122.287,s
+Cascade Christian Reformed Church|WA,Snohomish,48.123,-122.163,c
+Cascade Christian School - Spanaway Elementary|WA,Pierce,47.098,-122.383,s
+Cascade Christian Schools Puyallup Early Childhood Center|WA,Pierce,47.174,-122.294,s
+Cascade Church|FL,Madison,30.432,-83.460,c;GA,Brantley,31.184,-82.171,c
+Cascade City|WA,Adams,46.904,-118.736,x
+Cascade City Fire Department|ID,Valley,44.516,-116.042,
+Cascade City Hall|IA,Dubuque,42.299,-91.015,
+Cascade College|OR,Multnomah,45.525,-122.570,sx
+Cascade Colony School|MT,Cascade,47.439,-111.820,s
+Cascade Community Church|OH,Summit,41.046,-81.500,c;OR,Multnomah,45.503,-122.475,c
+Cascade Community Day School|CA,Shasta,40.448,-122.306,s
+Cascade Corner|WY,Teton,44.186,-110.930,
+Cascade Corporate Center|OH,Franklin,40.110,-83.008,
+Cascade Country Club|MI,Kent,42.953,-85.577,
+Cascade County Courthouse|MT,Cascade,47.508,-111.300,
+Cascade County Historical Society Archives|MT,Cascade,47.506,-111.282,
+Cascade County Historical Society Museum|MT,Cascade,47.506,-111.282,
+Cascade County Regional Prison|MT,Cascade,47.469,-111.368,
+Cascade County Sheriff's Office|MT,Cascade,47.469,-111.367,
+Cascade County Waterfowl Production Area|MT,Cascade,47.240,-111.533,p
+Cascade Cove Resort|CA,Shasta,40.871,-122.363,
+Cascade Creek|CA,Tuolumne,38.280,-119.970,
+Cascade Creek Campground|MT,Sanders,47.304,-114.824,
+Cascade Creek Summer Homes|MT,Gallatin,45.402,-111.219,
+Cascade Creek Trail|CA,San Mateo,37.143,-122.339,t;WY,Park,43.843,-109.302,t
+Cascade Crest Trail|WA,Kittitas,47.313,-121.431,t
+Cascade Crossing Shopping Center|GA,Fulton,33.726,-84.512,
+Cascade Crossings Mall|MI,Chippewa,46.464,-84.379,
+Cascade Dairy|CA,Tulare,36.228,-119.507,
+Cascade Dam|CA,Marin,37.913,-122.572,d;CA,Mariposa,37.718,-119.671,d;ID,Valley,44.524,-116.051,d;NH,Coos,44.449,-71.187,d
+Cascade Divide Trail|OR,Klamath,42.896,-122.164,t
+Cascade Elementary School|GA,Fulton,33.717,-84.465,s;IA,Dubuque,42.300,-91.008,s;ID,Valley,44.515,-116.045,s;MD,Washington,39.714,-77.492,s;UT,Utah,40.300,-111.675,s;WA,Benton,46.172,-119.126,s;WA,Douglas,47.444,-120.293,s;WA,King,47.459,-122.185,s;WA,Lewis,46.659,-122.963,s;WA,Snohomish,48.085,-122.161,s;WI,Sheboygan,43.660,-88.011,s
+Cascade Experimental Forest Headquarters|OR,Lincoln,45.034,-123.923,
+Cascade Falls|CA,Mono,38.204,-119.559,f;CO,Grand,40.271,-105.766,f;CO,Ouray,38.026,-107.664,f;GA,Meriwether,32.870,-84.695,f;GA,Rabun,34.740,-83.388,f;MI,Ontonagon,46.652,-89.446,f;MN,Cook,47.709,-90.524,f;MT,Park,45.470,-110.560,f;MT,Sanders,47.302,-114.826,f;NC,Wilkes,36.249,-81.454,f;NY,St. Lawrence,44.596,-75.175,f;NY,Wyoming,42.823,-78.100,f;OH,Lake,41.674,-81.184,f;OH,Portage,41.330,-81.041,f;OR,Lincoln,44.319,-123.855,f;OR,Linn,44.546,-122.429,f;SD,Fall River,43.319,-103.564,f;TN,Coffee,35.421,-86.240,f;TN,Grundy,35.236,-85.877,f;UT,Kane,37.502,-112.757,f;WA,San Juan,48.646,-122.832,f
+Cascade Family Health Center|IA,Dubuque,42.302,-91.020,h
+Cascade Fellowship Church|MI,Kent,42.919,-85.502,c
+Cascade Field|MT,Cascade,47.266,-111.720,a
+Cascade Fire Department|IA,Dubuque,42.302,-91.004,;SD,Fall River,43.351,-103.543,;WI,Sheboygan,43.657,-88.006,
+Cascade Foothills Library|OR,Lane,43.915,-122.813,
+Cascade Gap|AR,Faulkner,35.135,-92.188,w
+Cascade Golf Course|MI,Jackson,42.224,-84.450,;WA,King,47.472,-121.763,
+Cascade Grain Products Ethanol Production Facility|OR,Columbia,46.179,-123.172,
+Cascade Head|OR,Tillamook,45.057,-124.005,
+Cascade Head Experimental Forest|OR,Tillamook,45.062,-123.954,o
+Cascade Head Scenic Research Area|OR,Tillamook,45.051,-123.980,p
+Cascade Heights Public Charter School|OR,Clackamas,45.425,-122.606,s
+Cascade Heliport|WA,Chelan,47.525,-120.471,a
+Cascade High School|WA,Chelan,47.602,-120.654,s;WA,Snohomish,47.924,-122.223,s
+Cascade Holiday Inn Heliport|OH,Summit,41.083,-81.519,a
+Cascade Horn Ranch|CA,Sonoma,38.848,-122.940,
+Cascade Hospital|MT,Cascade,47.271,-111.701,hx
+Cascade Hyland Resort|OR,Wasco,45.255,-121.287,
+Cascade Indoor Sports Arena|OR,Deschutes,44.091,-121.284,
+Cascade Island Campground|WA,Skagit,48.526,-121.391,
+Cascade Islands Campground|WA,Skagit,48.526,-121.391,
+Cascade Junior - Senior High School|IA,Dubuque,42.300,-91.019,s;ID,Valley,44.516,-116.046,s
+Cascade Junior High School|OR,Deschutes,44.056,-121.316,sx;OR,Marion,44.808,-122.917,s
+Cascade K - 8 Community School|WA,King,47.755,-122.336,s
+Cascade Kamloops Trout Farm Recreational Vehicle Park|WA,Snohomish,48.251,-121.610,
+Cascade Lake|CA,El Dorado,38.940,-120.092,l;CA,Mono,37.990,-119.307,l;CO,Larimer,40.401,-105.603,l;FL,Leon,30.423,-84.358,l;MD,Carroll,39.618,-76.888,l;MI,Macomb,42.794,-82.963,l;MN,Cook,47.868,-90.636,l;MN,Crow Wing,46.490,-93.901,l;MN,Olmsted,44.027,-92.506,l;MT,Sweet Grass,46.065,-110.262,l;NC,Transylvania,35.212,-82.634,l;NJ,Monmouth,40.144,-74.199,l;NY,Hamilton,43.791,-74.803,l;NY,Orange,41.205,-74.346,l;PA,Lawrence,40.974,-80.325,l;WA,Grant,47.132,-119.934,l;WA,San Juan,48.652,-122.856,l;WY,Carbon,41.404,-106.353,l;WY,Park,44.752,-110.523,l
+Cascade Lake 4H Camp|ID,Valley,44.719,-116.101,
+Cascade Lake Dam|MD,Carroll,39.617,-76.888,d;NC,Transylvania,35.219,-82.640,d;NJ,Monmouth,40.147,-74.200,d;WA,San Juan,48.650,-122.866,d
+Cascade Lake Park|MN,Olmsted,44.031,-92.497,p
+Cascade Lakes|CA,Placer,39.300,-120.430,l;MT,Gallatin,45.345,-111.276,l;NY,Suffolk,40.714,-73.263,l
+Cascade Link Trail|NH,Cheshire,42.865,-72.093,t
+Cascade Locks|OR,Hood River,45.668,-121.896,dx
+Cascade Locks Cemetery|OR,Hood River,45.672,-121.888,g
+Cascade Locks City Hall|OR,Hood River,45.670,-121.889,
+Cascade Locks Department of Public Works|OR,Hood River,45.670,-121.889,
+Cascade Locks Fire and Emergency Medical Services|OR,Hood River,45.665,-121.896,
+Cascade Locks Historical Museum|OR,Hood River,45.668,-121.895,
+Cascade Locks Municipal Court|OR,Hood River,45.670,-121.889,
+Cascade Locks School|OR,Hood River,45.667,-121.892,s
+Cascade Locks State Airport|OR,Hood River,45.677,-121.877,a
+Cascade Locks Treaty Fishing Access Site|OR,Hood River,45.666,-121.897,
+Cascade Locks Waste Water Treatment|OR,Hood River,45.682,-121.865,
+Cascade Mall|MT,Deer Lodge,46.129,-112.942,
+Cascade Mall Shopping Center|WA,Skagit,48.492,-122.326,
+Cascade Marsh|NH,Merrimack,43.383,-71.919,q
+Cascade Meadows|WA,Snohomish,47.831,-121.974,
+Cascade Meadows Church Camp|WA,Chelan,47.777,-120.894,
+Cascade Medical Center|ID,Valley,44.518,-116.049,h;WA,Chelan,47.594,-120.661,h
+Cascade Middle School|OR,Deschutes,44.037,-121.340,s;OR,Lane,44.079,-123.167,s;WA,Clark,45.637,-122.529,s;WA,Cowlitz,46.156,-122.943,s;WA,King,47.329,-122.215,s;WA,King,47.502,-122.346,s;WA,Skagit,48.512,-122.225,s
+Cascade Mill Aeration Lagoon Dam|NH,Coos,44.449,-71.188,d
+Cascade Mill Lagoons|NH,Coos,44.445,-71.188,l
+Cascade Mill Pond|WA,Yakima,46.619,-120.493,l
+Cascade Mill Pond Dam|WA,Yakima,46.618,-120.496,d
+Cascade Mills|NY,Yates,42.664,-76.986,
+Cascade Mine|CO,Clear Creek,39.725,-105.630,n;MT,Granite,46.824,-113.353,n;MT,Missoula,46.784,-113.661,n;WY,Carbon,41.113,-106.784,n
+Cascade Mine Number One|CA,San Bernardino,34.282,-114.506,n
+Cascade Mine Number Two|CA,San Bernardino,34.288,-114.504,n
+Cascade Mountain|AR,Faulkner,35.136,-92.178,m;CO,Grand,40.337,-105.960,m;CO,Gunnison,38.961,-107.098,m;CO,Ouray,38.038,-107.642,m;MT,Madison,44.798,-111.834,m;NH,Coos,44.434,-71.151,m;NY,Essex,44.219,-73.860,m;NY,Hamilton,43.787,-74.790,m;NY,Hamilton,43.801,-74.732,m;UT,Utah,40.307,-111.588,m;WA,King,47.610,-121.428,m;WI,Columbia,43.493,-89.519,m
+Cascade Mountain Bible Church|WA,Chelan,47.619,-120.650,c
+Cascade Mountain Winery|NY,Dutchess,41.883,-73.569,
+Cascade Muddy School|MT,Cascade,47.394,-111.711,sx
+Cascade Operating Company|OR,Marion,44.757,-122.410,x
+Cascade Outdoor Theatre|IL,DuPage,41.910,-88.183,
+Cascade Overlook|NC,Wilkes,36.245,-81.458,
+Cascade Park|CA,Marin,37.913,-122.565,p;CA,Shasta,40.511,-122.368,p;ID,Twin Falls,42.574,-114.448,p;ID,Twin Falls,42.575,-114.447,p;ID,Valley,44.512,-116.058,p;IN,Monroe,39.198,-86.538,p;MA,Berkshire,42.689,-73.131,p;MA,Worcester,42.286,-71.866,p;MN,St. Louis,46.790,-92.107,p;NC,Burke,35.753,-81.694,p;OH,Lorain,41.377,-82.109,p;OH,Summit,41.233,-81.452,p;PA,Lawrence,40.978,-80.320,p;TX,Hidalgo,26.172,-98.229,p;TX,Hidalgo,26.173,-98.234,p;VA,Chesapeake (city),36.813,-76.267,p;WA,King,47.458,-122.175,p
+Cascade Park Baptist Church|WA,Clark,45.610,-122.531,c
+Cascade Park Church of the Nazarene|WA,Clark,45.604,-122.525,c
+Cascade Pass|WA,Chelan,48.468,-121.060,w
+Cascade Peak|ID,Shoshone,47.058,-115.149,m;WA,Skagit,48.463,-121.080,m
+Cascade Picnic Area|CA,Los Angeles,34.218,-118.025,
+Cascade Plaza|WA,Pierce,47.223,-122.473,
+Cascade Plaza Shopping Center|CA,Sacramento,38.664,-121.285,;MI,Kent,42.914,-85.509,
+Cascade Point|ID,Shoshone,47.057,-115.177,m
+Cascade Point Lookout Station|ID,Shoshone,47.057,-115.177,
+Cascade Police Department|IA,Dubuque,42.299,-91.015,;ID,Valley,44.516,-116.040,;WI,Sheboygan,43.656,-88.011,
+Cascade Pond|ME,Kennebec,44.276,-69.802,l;NY,Hamilton,43.828,-74.438,l
+Cascade Protestant Cemetery|IA,Dubuque,42.297,-91.024,g
+Cascade Public Library|IA,Dubuque,42.301,-91.010,
+Cascade Ranch|CA,Los Angeles,34.309,-118.514,
+Cascade Ranch State Park|CA,San Mateo,37.172,-122.330,px
+Cascade Ranger Station|ID,Valley,44.512,-116.039,;WY,Teton,43.767,-110.820,
+Cascade Rapids Lower Range Light|OR,Hood River,45.659,-121.901,
+Cascade Reservoir|MT,Cascade,47.276,-111.713,l
+Cascade Reservoir Number 5|NY,Oneida,43.074,-75.227,l
+Cascade Residence Hall|NY,Broome,42.084,-75.971,
+Cascade Ridge Elementary School|WA,King,47.591,-121.973,s
+Cascade River Campground|MN,Cook,47.834,-90.530,
+Cascade River State Park Recreation Site|MN,Cook,47.710,-90.522,p
+Cascade Rural Fire Protection District Station 1|ID,Valley,44.517,-116.042,
+Cascade Rural Fire Protection District Station 2|ID,Valley,44.495,-116.089,
+Cascade Rural Fire Protection District Station 3|ID,Valley,44.404,-115.995,
+Cascade Ruta Winery|CA,Santa Clara,36.992,-121.380,
+Cascade Saddle|ID,Kootenai,47.815,-116.423,w
+Cascade Salmon Hatchery|OR,Multnomah,45.642,-121.927,
+Cascade Sanatorium|CA,Shasta,40.551,-122.382,h
+Cascade School|IL,Sangamon,39.684,-89.493,sx;IN,Hendricks,39.666,-86.559,s;MT,Cascade,47.272,-111.705,s;NE,Cherry,42.208,-100.433,s;WI,Buffalo,44.495,-91.994,sx;WV,Tucker,39.028,-79.523,sx
+Cascade Senior High School|OR,Marion,44.808,-122.915,s
+Cascade Sewer Plant|IA,Jones,42.295,-91.009,
+Cascade Shopping Center|WA,King,47.450,-122.185,;WA,Snohomish,47.929,-122.223,
+Cascade Shopping Center Park and Ride|OR,Jackson,42.426,-122.851,
+Cascade Short Course|MI,Jackson,42.226,-84.444,
+Cascade Ski Trail|NM,Otero,32.951,-105.705,t
+Cascade Springs Nature Preserve|GA,Fulton,33.717,-84.479,p
+Cascade Spur|WA,Pierce,47.185,-122.585,
+Cascade Station|VA,Pittsylvania,36.558,-79.681,
+Cascade Stevens Highway Bridge|WA,King,47.717,-121.393,r
+Cascade Stock Yards|MT,Cascade,47.300,-111.670,x
+Cascade Substation|WA,Snohomish,47.876,-122.157,
+Cascade Summer Home Group|CO,San Juan,37.673,-107.825,
+Cascade Summit|OR,Klamath,43.579,-122.042,
+Cascade Swamp|WI,Sheboygan,43.657,-87.986,q
+Cascade Township Hall Historical Marker|MI,Kent,42.913,-85.498,p
+Cascade Trail|CO,Grand,40.092,-105.666,t;CO,Huerfano,37.653,-105.370,t;NC,Stokes,36.395,-80.268,t;NH,Grafton,43.798,-71.580,t
+Cascade Trailer Park|MT,Cascade,47.271,-111.701,
+Cascade Tunnel|WA,King,47.743,-121.070,v
+Cascade Tunnel Mine|CO,San Miguel,37.921,-107.763,n
+Cascade Unitarian Universalist Fellowship Church|WA,Douglas,47.429,-120.298,c
+Cascade United Methodist Church|GA,Fulton,33.731,-84.440,c;MN,Crow Wing,46.483,-93.899,c
+Cascade Valley Cemetery|NY,Broome,42.015,-75.578,g
+Cascade Valley Hospital|WA,Snohomish,48.189,-122.119,h
+Cascade Valley Park|OH,Summit,41.119,-81.519,p
+Cascade Valley Senior Living Facility|WA,Snohomish,48.183,-122.117,
+Cascade View Elementary School|WA,King,47.481,-122.293,s;WA,King,47.532,-121.876,s;WA,Snohomish,47.941,-122.087,s
+Cascade View Presbyterian Church|WA,Snohomish,47.924,-122.219,c
+Cascade Vista Baptist School|WA,King,47.415,-122.187,s
+Cascade Vista Child Care Center|WA,King,47.460,-122.187,s
+Cascade Vista Convalescent Center|WA,King,47.675,-122.136,
+Cascade Volunteer Fire Department|CO,El Paso,38.896,-104.970,;MO,Wayne,37.299,-90.269,;MT,Cascade,47.272,-111.701,;VA,Pittsylvania,36.566,-79.666,
+Cascade Water and Amusement Park|ME,York,43.532,-70.427,p
+Cascade Wayside Park|MN,Cook,47.708,-90.524,p
+Cascade-Siskiyou National Monument|OR,Jackson,42.134,-122.458,p
+Cascade-Ute Pass Mine|CO,El Paso,38.887,-104.966,n
+Cascadel Point|CA,Madera,37.214,-119.451,m
+Cascadel Ranch|CA,Madera,37.231,-119.461,
+Cascades|VA,Giles,37.367,-80.576,f
+Cascades Academy of Central Oregon|OR,Deschutes,44.071,-121.299,s
+Cascades Baptist Church|MI,Jackson,42.233,-84.427,c
+Cascades Campsite|NC,Swain,35.547,-83.583,
+Cascades East Transit Bend Hawthorne Station|OR,Deschutes,44.058,-121.301,
+Cascades East Transit La Pine Park and Ride|OR,Deschutes,43.704,-121.477,
+Cascades East Transit Madras Worksource Park and Ride|OR,Jefferson,44.633,-121.132,
+Cascades East Transit Prineville Park and Ride|OR,Crook,44.303,-120.861,
+Cascades East Transit Redmond Worksource Park and Ride|OR,Deschutes,44.256,-121.166,
+Cascades East Transit Sisters Park and Ride|OR,Deschutes,44.290,-121.544,
+Cascades East Transit Terrebonne Park and Ride|OR,Deschutes,44.353,-121.178,
+Cascades Fellowship Church|MI,Jackson,42.233,-84.441,c
+Cascades Gateway City Park|OR,Marion,44.915,-122.992,p
+Cascades Gateway City Park Boat Ramp|OR,Marion,44.911,-122.991,
+Cascades Golf Club|VA,Bath,37.956,-79.869,
+Cascades Industrial Park|VA,Loudoun,39.033,-77.398,
+Cascades Island|WA,Skamania,45.644,-121.946,i
+Cascades Library|VA,Loudoun,39.033,-77.395,
+Cascades Marketplace|VA,Loudoun,39.034,-77.398,
+Cascades Max Station|OR,Multnomah,45.572,-122.558,
+Cascades Park|CA,Los Angeles,34.054,-118.136,p
+Cascades Picnic Area|VA,Giles,37.353,-80.598,
+Cascades Presbyterian Church|WA,Clark,45.684,-122.575,c
+Cascades School|MI,Jackson,42.236,-84.429,s;OR,Linn,44.525,-122.916,s
+Cascades Shopping Center|FL,Hillsborough,28.064,-82.501,
+Cascades Theatrical Company Greenwood Playhouse|OR,Deschutes,44.060,-121.310,
+Cascades Wesleyan Church|MI,Jackson,42.232,-84.442,c
+Cascades of Tucson|AZ,Pima,32.224,-110.848,
+Cascades of the Firehole|WY,Teton,44.616,-110.855,f
+Cascadia Community College|WA,King,47.761,-122.191,s
+Cascadia Elementary School|WA,Whatcom,48.866,-122.618,s
+Cascadia Montessori School|WA,King,47.649,-122.125,s
+Cascadia Ranger Station|OR,Linn,44.391,-122.511,x
+Cascadia School|OR,Linn,44.394,-122.490,sx
+Cascadia State Park|OR,Linn,44.398,-122.473,p
+Cascadian Nurseries|OR,Washington,45.583,-122.895,
+Cascadilla Preparatory School|NY,Tompkins,42.442,-76.484,s
+Cascajo Hill|CA,Kern,35.784,-119.918,m
+Cascajo Tank|TX,Hudspeth,31.506,-105.320,l;TX,Hudspeth,31.706,-105.277,l
+Cascan|OR,Deschutes,44.025,-121.289,x
+Cascara Campground Boat Ramp|OR,Lane,43.971,-122.669,
+Cascara Cemetery|WV,Doddridge,39.335,-80.575,g
+Cascara United Methodist Church|WV,Doddridge,39.334,-80.576,c
+Cascata Winery|NY,Schuyler,42.409,-76.900,
+Cascavel Tank|TX,Webb,27.912,-99.729,l
+Casci Ranch|CA,Nevada,39.302,-120.898,;NV,Washoe,39.523,-119.697,
+Cascia Hall Preparatory School|OK,Tulsa,36.127,-95.964,s
+Cascia Vineyards|MD,Queen Anne's,38.958,-76.308,
+Cascilla Church|MS,Tallahatchie,33.854,-90.005,c
+Cascilla Elementary School|MS,Tallahatchie,33.857,-90.009,sx
+Cascilla School|MS,Tallahatchie,33.846,-89.997,s
+Cascilla Volunteer Fire Department|MS,Tallahatchie,33.857,-90.004,
+Cascio Family Court|MN,Winona,44.045,-91.695,p
+Casco|MO,Franklin,38.470,-91.169,
+Casco Bay|ID,Kootenai,47.660,-116.814,b;ME,Cumberland,43.633,-70.049,b
+Casco Bay Ferry|ME,Cumberland,43.679,-70.184,t
+Casco Bay High School|ME,Cumberland,43.697,-70.293,s
+Casco Bay Montessori School|ME,Cumberland,43.627,-70.250,s;ME,Cumberland,43.638,-70.253,s
+Casco Bay Naval Auxiliary Air Facility|ME,Cumberland,43.698,-70.151,x
+Casco Bay Terminal|ME,Cumberland,43.656,-70.249,
+Casco Castle|ME,Cumberland,43.802,-70.111,x
+Casco Central Fire Station|ME,Cumberland,43.985,-70.518,
+Casco Church|MI,Allegan,42.498,-86.188,c;MO,Franklin,38.488,-91.192,c
+Casco Fire Rescue Department Company 2 Station|ME,Cumberland,43.926,-70.528,
+Casco Memorial School|ME,Cumberland,43.985,-70.515,s
+Casco Millpond|WI,Kewaunee,44.558,-87.611,l
+Casco Peak|CO,Lake,39.114,-106.494,m
+Casco Point|MN,Hennepin,44.922,-93.610,
+Casco Public Library|ME,Cumberland,44.004,-70.523,
+Casco Railroad Station|KY,Harlan,36.856,-83.214,x
+Casco Town Cemetery|WI,Kewaunee,44.531,-87.612,g
+Casco Village Church|ME,Cumberland,44.005,-70.522,c
+Casco Volunteer Fire Department|WI,Kewaunee,44.557,-87.617,
+Casco Wastewater Treatment Plant|WI,Kewaunee,44.556,-87.622,
+Casdorph Cemetery|WV,Kanawha,38.410,-81.681,g
+Case|WA,Whatcom,48.807,-122.198,
+Case Athletic Center|MA,Suffolk,42.354,-71.120,;NC,Orange,35.783,-78.670,
+Case Bridge|MI,Benzie,44.647,-85.990,r;NE,Cherry,42.710,-102.052,r
+Case Cemetery|AR,Newton,35.757,-93.447,g;AR,Stone,35.823,-92.113,g;CT,Hartford,41.758,-72.934,g;IN,Pike,38.509,-87.125,g;MI,Hillsdale,42.044,-84.681,g;MI,Oakland,42.792,-83.353,g;MO,Polk,37.512,-93.197,g;NE,Hamilton,40.735,-98.226,g;NY,Ontario,42.823,-77.420,g;OH,Monroe,39.793,-80.890,g;PA,Bradford,41.776,-76.804,g;PA,Luzerne,41.262,-76.007,g;TN,Giles,35.023,-87.036,g
+Case Center|NY,Saratoga,43.097,-73.785,
+Case Church|AR,Stone,35.825,-92.112,c
+Case Cove|ME,Washington,44.836,-67.047,b
+Case Creek Dam Number One|OR,Marion,45.205,-122.885,d
+Case Creek Reservoir|OR,Marion,45.203,-122.885,l
+Case Dam|WY,Johnson,44.003,-106.732,d
+Case Elementary School|OH,Cuyahoga,41.513,-81.661,s;OH,Summit,41.115,-81.565,s
+Case Field|IA,Washington,41.292,-91.682,p
+Case Golden Age Care Hospital|WY,Sheridan,44.909,-107.163,h
+Case Hall|MN,Stearns,45.554,-94.151,;NE,Buffalo,40.702,-99.095,
+Case High School|WI,Racine,42.716,-87.872,s
+Case Hill|NY,Cortland,42.621,-76.066,m;NY,Onondaga,42.892,-76.184,m
+Case Inlet|WA,Pierce,47.292,-122.827,b
+Case Island|MI,Genesee,42.842,-83.719,i
+Case Junior High School|NY,Jefferson,43.959,-75.913,s
+Case Knife Gap|NC,Clay,35.027,-83.538,w
+Case Lake|IA,Polk,41.565,-93.565,l;IN,LaGrange,41.572,-85.297,l;IN,Parke,39.655,-87.183,l;MI,Genesee,42.898,-83.716,l;MN,Lac qui Parle,44.828,-95.880,l;MN,Watonwan,44.000,-94.388,l;TX,Wood,32.812,-95.546,l
+Case Lake Dam|TX,Rains,32.895,-95.682,d
+Case Memorial Building|NY,Cayuga,42.929,-76.571,
+Case Memorial Library|ME,Penobscot,44.919,-68.932,
+Case Mill|MS,Lincoln,31.629,-90.637,x
+Case Mine|CO,Jackson,40.765,-106.234,n
+Case Mountain|CA,Tulare,36.411,-118.803,m;TN,Sevier,35.898,-83.773,m
+Case Nooksack Cemetery|WA,Whatcom,48.804,-122.197,g
+Case Number 1 Dam|CO,Jackson,40.659,-106.314,d
+Case Number 3 Dam|CO,Jackson,40.671,-106.350,d
+Case Observatory|OH,Cuyahoga,41.536,-81.568,
+Case Park|CA,Sacramento,38.428,-121.437,p
+Case Place|OR,Grant,44.963,-118.893,
+Case Point|ME,Piscataquis,45.710,-69.574,;RI,Washington,41.443,-71.586,
+Case Pond|CT,Hartford,41.764,-72.486,l;CT,Litchfield,41.784,-73.461,l;CT,Litchfield,41.998,-73.230,l;WA,Pacific,46.677,-123.717,l
+Case Pond Upper|CT,Hartford,41.762,-72.489,l
+Case Pond Upper Dam|CT,Hartford,41.762,-72.488,d
+Case Ponds|PA,Pike,41.287,-74.894,l
+Case Ranch|CO,Jackson,40.658,-106.321,;NM,Harding,36.132,-104.369,;TX,Schleicher,31.036,-100.731,;WA,Klickitat,45.889,-120.876,
+Case Reservoir|WY,Johnson,44.003,-106.732,l
+Case Reservoir Number 1|CO,Jackson,40.657,-106.318,l
+Case Reservoir Number 2|CO,Jackson,40.666,-106.330,l
+Case Reservoir Number 3|CO,Jackson,40.671,-106.352,l
+Case Reservoirs|OR,Polk,45.064,-123.092,l
+Case Residence Halls|MI,Ingham,42.724,-84.488,
+Case Ridge Gap|NC,Transylvania,35.332,-82.798,w
+Case Rock Mine|AL,Jefferson,33.795,-86.789,n
+Case School|CO,Park,39.439,-105.598,s;IL,Kankakee,41.055,-87.829,sx;IL,Madison,38.818,-89.726,sx;MO,Dunklin,36.412,-90.084,sx;MO,Warren,38.742,-91.389,sx;NC,Rockingham,36.429,-80.009,sx;NY,Dutchess,41.935,-73.762,sx;OH,Defiance,41.354,-84.592,sx;PA,Bucks,40.206,-74.778,s;SD,Meade,44.408,-103.506,s
+Case Springs Dam|CA,San Diego,33.450,-117.423,d
+Case Springs Lake|CA,San Diego,33.450,-117.422,l
+Case Station|MI,Presque Isle,45.329,-84.131,x
+Case Street Cemetery|VT,Addison,44.027,-73.099,g
+Case Township Fire Department|MI,Presque Isle,45.338,-84.063,
+Case Western Reserve University|OH,Cuyahoga,41.504,-81.597,s
+Case Woodland School|OH,Cuyahoga,41.489,-81.661,s
+Case's River Park|MN,Stearns,45.576,-94.219,p
+Case-Halstead Public Library|IL,Clinton,38.610,-89.365,
+Case-Harmon Field|WI,Racine,42.699,-87.801,p
+Casebee Lake|MN,Becker,47.108,-95.806,l
+Casebeer Lake|MO,Wright,37.214,-92.268,l
+Casebeer Lake Dam|MO,Wright,37.215,-92.268,d
+Casebeer Park|IA,Black Hawk,42.459,-92.264,p
+Casebeer Ranch|OR,Klamath,42.205,-121.059,;OR,Klamath,42.367,-120.976,
+Casebeer School|PA,Somerset,40.078,-79.083,sx
+Casebier Hill|WY,Goshen,42.331,-104.513,m
+Casebolt Cemetery|MO,Christian,37.039,-93.043,g
+Casebottle Heath|ME,Hancock,44.648,-68.326,q
+Casebow Landing|MS,Holmes,33.048,-90.403,x
+Caselman Ranch Airport|TX,Stephens,32.674,-98.826,a
+Caselton Mill|NV,Lincoln,37.918,-114.484,
+Caselton Pond Number 10 Dam|NV,Lincoln,37.888,-114.486,d
+Caselton Pond Number 4 Dam|NV,Lincoln,37.903,-114.491,d
+Caselton Pond Number 5 Dam|NV,Lincoln,37.900,-114.491,d
+Caselton Pond Number 8 Dam|NV,Lincoln,37.895,-114.489,d
+Caselton Pond Number 9 Dam|NV,Lincoln,37.893,-114.489,d
+Caselton Recreation Area Last Pond Dam|NV,Lincoln,37.887,-114.481,d
+Caselton Recreational Area|NV,Lincoln,37.891,-114.485,p
+Caselton Shaft|NV,Lincoln,37.917,-114.475,n
+Casemate Museum|VA,Hampton (city),37.005,-76.309,
+Casement Airport|OH,Lake,41.733,-81.219,ax
+Casement Cemetery|KS,Chautauqua,37.123,-96.199,g
+Casement Golf Club|OH,Lake,41.733,-81.233,x
+Casement Golf Course|OH,Lake,41.733,-81.233,
+Casement Prospect|NM,Sandoval,35.832,-107.016,n
+Casement Road Church|KS,Riley,39.209,-96.557,c
+Casemore Cemetery|AL,Hale,32.583,-87.687,g
+Casemore School|AL,Hale,32.582,-87.683,sx
+Cases Ferry|AR,Cleburne,35.543,-92.042,x
+Cases Point|MN,Lake of the Woods,49.309,-94.826,
+Casetta Lago Shopping Center|WA,King,47.763,-122.081,
+Casevill Cemetery|GA,Burke,33.058,-82.169,g
+Caseville Cemetery|GA,Burke,33.058,-82.169,g
+Caseville Church|GA,Burke,33.058,-82.170,c
+Caseville County Park|MI,Huron,43.970,-83.260,p
+Caseville Family Medicine Clinic|MI,Huron,43.938,-83.274,h
+Caseville Fire Department|MI,Huron,43.937,-83.273,
+Caseville Golf Course|MI,Huron,43.957,-83.230,
+Caseville High School|MI,Huron,43.943,-83.268,s
+Caseville Municipal Harbor|MI,Huron,43.941,-83.272,
+Caseville Police Department|MI,Huron,43.939,-83.272,
+Caseville Station|MI,Huron,43.941,-83.276,x
+Caseville Township Cemetery|MI,Huron,43.932,-83.287,g
+Caseville Township Hall|MI,Huron,43.939,-83.272,
+Caseville United Methodist Church|MI,Huron,43.945,-83.273,c
+Casey|IA,Guthrie,41.505,-94.518,
+Casey - Dougan Cemetery|MO,Laclede,37.579,-92.367,g
+Casey - Rathbun Lot Cemetery|RI,Kent,41.602,-71.763,g
+Casey 1 Dam|OK,Harper,36.938,-99.902,d
+Casey 1 Reservoir|OK,Harper,36.938,-99.903,l
+Casey Abbott Semi-Regional Park|AZ,Maricopa,33.373,-112.384,p
+Casey Academic Center|MD,Kent,39.218,-76.069,
+Casey Amish Elementary School|KY,Casey,37.304,-85.112,sx
+Casey Avenue Baptist Church|IL,Jefferson,38.315,-88.890,c
+Casey Barrow Landing|IA,Des Moines,40.942,-90.969,
+Casey Bay|NC,Carteret,35.066,-76.074,b
+Casey Bridge|KY,Graves,36.838,-88.527,r;MA,Essex,42.703,-71.159,r
+Casey Cabin|ID,Clearwater,46.736,-115.847,
+Casey Cemetery|AR,Newton,35.783,-93.302,g;AR,Perry,35.050,-92.573,g;AR,Woodruff,35.043,-91.199,g;IL,Fayette,39.173,-89.160,g;MO,Madison,37.537,-90.302,g;MO,Taney,36.705,-93.098,g;RI,Washington,41.514,-71.424,g;TN,Crockett,35.735,-89.047,g;TN,Hardin,35.224,-88.154,g;TX,Lamar,33.790,-95.585,g;VA,Franklin,37.133,-79.687,g;WV,Roane,38.541,-81.348,g
+Casey Center|NY,Nassau,40.687,-73.627,
+Casey Center for Nursing Education|ND,Burleigh,46.726,-100.753,s
+Casey Chapel|NC,Wayne,35.337,-77.894,c
+Casey Church|SC,Berkeley,33.019,-80.043,c
+Casey Church of Christ|IL,Clark,39.306,-87.973,c
+Casey City Building|IL,Clark,39.300,-87.991,
+Casey City Cemetery|IL,Clark,39.298,-87.980,g
+Casey City Park|IA,Guthrie,41.509,-94.517,p
+Casey College School|MO,Monroe,39.493,-91.838,sx
+Casey Community Building|IA,Guthrie,41.505,-94.519,
+Casey Community Center|MD,Montgomery,39.124,-77.182,;SC,Berkeley,33.015,-80.045,
+Casey Corners|NY,St. Lawrence,44.686,-75.125,
+Casey Country Club|IL,Clark,39.308,-87.983,
+Casey County EMS|KY,Casey,37.320,-84.947,
+Casey County Sheriff's Office|KY,Casey,37.318,-84.940,
+Casey Creek Baptist Church|SC,Spartanburg,35.080,-81.901,c
+Casey Creek Cemetery|MS,Prentiss,34.523,-88.525,g;SC,Spartanburg,35.080,-81.901,g
+Casey Creek Church|MS,Prentiss,34.523,-88.525,c
+Casey Creek Flowage|WI,Washburn,45.987,-91.991,l
+Casey Creek School|KY,Casey,37.328,-85.060,s
+Casey Cumberland Cemetery|IL,Clark,39.305,-87.983,g
+Casey Cumberland Presbyterian Church|IL,Clark,39.300,-87.993,c
+Casey Elementary School|CA,San Bernardino,34.104,-117.357,s;TX,Lubbock,33.504,-102.014,s;TX,Travis,30.175,-97.814,s
+Casey Field|CA,Los Angeles,33.782,-118.283,p;CT,Hartford,41.664,-72.921,p;TX,Fannin,33.376,-96.319,a
+Casey Fire Department|IA,Guthrie,41.506,-94.523,;IL,Clark,39.300,-87.992,
+Casey First Church of the Nazarene|IL,Clark,39.303,-87.994,c
+Casey Forebay|CA,Santa Clara,37.434,-122.098,b
+Casey Fork Church|KY,Metcalfe,36.870,-85.509,c
+Casey Fork School|KY,Cumberland,36.858,-85.500,s
+Casey Fork Subimpoundment Dam|IL,Jefferson,38.187,-88.932,d
+Casey Gardens|PA,Bucks,40.205,-75.124,
+Casey Hall|NY,Rockland,41.047,-73.951,
+Casey Hill|AL,Cherokee,34.006,-85.572,m;MA,Worcester,42.188,-72.011,m;RI,Washington,41.572,-71.599,m
+Casey Hills|PA,Bucks,40.173,-75.070,
+Casey Hollow Mine|TN,Washington,36.155,-82.501,n
+Casey House|TX,Williamson,30.641,-97.670,
+Casey Island|NC,Carteret,35.077,-76.068,i;WA,Walla Walla,46.163,-118.953,i
+Casey Jones Museum|TN,Madison,35.661,-88.856,
+Casey Junior High School|IL,Jefferson,38.316,-88.913,s
+Casey Key|FL,Sarasota,27.150,-82.481,i
+Casey Lake|GA,Polk,34.068,-85.178,l;MI,Alger,46.520,-86.049,l;MI,Marquette,46.288,-87.919,l;MN,Crow Wing,46.510,-93.824,l;MN,Meeker,45.075,-94.457,l;MN,Ramsey,45.023,-93.014,l;MT,Park,45.068,-110.670,l;TX,Robertson,31.073,-96.419,l;TX,Shackelford,32.783,-99.313,l;WI,St. Croix,45.042,-92.409,l;WI,Washburn,45.943,-91.968,l;WI,Waupaca,44.411,-89.017,l
+Casey Lake Airport|WI,Waupaca,44.408,-89.016,ax
+Casey Lake Dam|GA,Polk,34.067,-85.178,d;TX,Robertson,31.074,-96.420,d;TX,Shackelford,32.785,-99.312,d
+Casey Lake Park|MN,Ramsey,45.023,-93.011,p
+Casey Lake State Wildlife Area|WI,St. Croix,45.047,-92.410,p
+Casey Middle School|CO,Boulder,40.023,-105.280,s;NY,Erie,43.023,-78.734,s
+Casey Mine|CO,Lake,39.124,-106.204,n;CO,Teller,38.731,-105.137,n
+Casey Mountain|GA,Polk,33.901,-85.316,m;ID,Adams,45.225,-116.599,m;NY,Hamilton,43.777,-74.120,m;TX,Cherokee,31.887,-95.297,m;TX,Kinney,29.491,-100.129,m
+Casey Municipal Airport|IL,Clark,39.305,-88.003,a
+Casey Museum|IA,Guthrie,41.505,-94.519,
+Casey Park|NY,Cayuga,42.942,-76.581,p;PA,Bucks,40.171,-75.023,;TX,Lubbock,33.533,-101.869,p
+Casey Park Elementary School|NY,Cayuga,42.941,-76.582,s
+Casey Peak|MT,Jefferson,46.429,-111.819,m
+Casey Pearson School|SC,Spartanburg,34.715,-81.967,sx
+Casey Point|RI,Washington,41.513,-71.415,
+Casey Police Department|IL,Clark,39.300,-87.992,
+Casey Pond|AL,Butler,31.723,-86.833,l;TX,Montgomery,30.146,-95.147,q;WA,Walla Walla,46.164,-118.955,b
+Casey School|AR,Craighead,35.819,-90.753,sx;IL,Champaign,39.983,-88.444,sx;KY,Adair,37.106,-85.322,s;KY,Butler,37.321,-86.610,s;MN,Meeker,45.088,-94.462,s;MS,Hinds,32.343,-90.141,s;MS,Prentiss,34.524,-88.525,sx;SC,Berkeley,33.019,-80.043,sx;WI,Waupaca,44.406,-89.012,sx;WV,Lewis,39.058,-80.603,sx
+Casey Spring Church|IL,Johnson,37.446,-88.843,c
+Casey Springs Church|GA,Murray,34.661,-84.831,c
+Casey Springs School|GA,Murray,34.661,-84.831,sx
+Casey State Park|OR,Jackson,42.660,-122.694,p
+Casey State Recreation Site Non-Motorized Boat Ramp|OR,Jackson,42.659,-122.699,
+Casey Swamp|MI,Marquette,46.291,-87.931,q
+Casey Swim Center|MD,Kent,39.217,-76.071,
+Casey Table|NV,Elko,41.959,-115.699,m
+Casey Tank|NM,Catron,33.607,-108.245,l;NM,Valencia,34.630,-107.188,l
+Casey Three Ranch Airport|TX,Real,29.633,-99.729,ax
+Casey Township Library|IL,Clark,39.300,-87.989,
+Casey's Airport|NY,Wyoming,42.756,-78.175,ax
+Casey's Amusement Park|MN,Douglas,45.877,-95.366,
+Casey's Crossing|NY,Westchester,41.337,-73.658,
+Casey's Orchard|WI,Portage,44.507,-89.477,
+Casey-Powell Cemetery|MS,Amite,31.053,-90.665,g
+Casey-Westfield High School|IL,Clark,39.305,-87.988,s
+Caseys|MT,Sanders,48.060,-115.919,x
+Caseys Island|OH,Wood,41.431,-83.815,i
+Caseys Lakes|GA,Bartow,34.336,-84.902,l
+Caseys North Lake|GA,Bartow,34.339,-84.905,l
+Caseys North Lake Dam|GA,Bartow,34.340,-84.907,d
+Caseys Slough|SD,Clark,44.879,-97.624,q
+Caseys South Lake|GA,Bartow,34.336,-84.902,l
+Caseys South Lake Dam|GA,Bartow,34.335,-84.903,d
+Caseys Spencer Bay Campground|ME,Piscataquis,45.657,-69.599,
+Caseyville|MO,Dade,37.429,-93.685,;MS,Lincoln,31.412,-90.350,x
+Caseyville Cemetery|KY,Union,37.541,-88.067,g
+Caseyville Elementary School|IL,St. Clair,38.636,-90.031,s
+Caseyville Police Department|IL,St. Clair,38.637,-90.027,
+Caseyville Township East Sewage Treatment Plant|IL,St. Clair,38.597,-89.962,
+Caseyville Township West Sewage Treatment Plant|IL,St. Clair,38.585,-90.020,
+Caseyville Volunteer Fire Department|IL,St. Clair,38.636,-90.027,
+Cash|KY,Hart,37.445,-86.003,;VA,Gloucester,37.535,-76.545,
+Cash Baptist Church|SC,Chesterfield,34.609,-79.877,c;TX,Hunt,32.993,-96.109,c
+Cash Bayou|FL,Franklin,29.808,-84.858,b
+Cash Bayou Church|LA,Catahoula,31.744,-91.681,c
+Cash Boy Mine|NV,Nye,38.078,-117.244,n
+Cash Butte|WA,Grant,46.886,-119.678,m
+Cash Camp|OR,Grant,44.308,-118.607,x
+Cash Cemetery|AR,Searcy,35.905,-92.909,g;IA,Decatur,40.733,-93.883,g;KY,Wolfe,37.730,-83.454,g;MO,Linn,39.755,-92.910,g;MS,Scott,32.569,-89.567,g;TN,Coffee,35.373,-85.955,g;TN,Overton,36.397,-85.331,g;VA,Amherst,37.687,-79.049,g;VA,Augusta,38.266,-78.898,g
+Cash Church|MS,Scott,32.562,-89.563,c
+Cash City|KS,Clark,37.175,-100.048,x
+Cash Creek Airport|PA,Bradford,41.864,-76.510,a
+Cash Creek Church|KY,Henderson,37.725,-87.420,c
+Cash Creek Dam|MD,Prince George's,39.037,-76.791,d
+Cash Creek Lake|MD,Prince George's,39.037,-76.791,l
+Cash Dam|AL,DeKalb,34.315,-85.725,d
+Cash Elementary School|NC,Forsyth,36.135,-80.120,s;TX,Cameron,26.130,-97.622,s
+Cash Entry Mine|NM,Santa Fe,35.468,-106.107,n
+Cash Family Cemetery|SC,Spartanburg,35.068,-81.839,g
+Cash Fire Department|AR,Craighead,35.797,-90.934,;SC,Chesterfield,34.620,-79.875,
+Cash Fire Department - First Responders|TX,Hunt,33.015,-96.107,
+Cash Hill|WY,Johnson,43.871,-106.879,m
+Cash Island|IL,Pike,39.420,-90.972,i
+Cash Knob|KY,Pulaski,37.247,-84.441,m
+Cash Lake|GA,Banks,34.457,-83.434,l;LA,Catahoula,31.756,-91.692,l;MD,Prince George's,39.030,-76.794,l;MN,Cook,47.984,-90.749,l;NC,Granville,36.230,-78.730,l;NE,Rock,42.302,-99.336,l;SC,Chesterfield,34.595,-79.830,l;TX,Garza,33.361,-101.232,l
+Cash Lake Dam|GA,Banks,34.455,-83.435,d;TX,Garza,33.360,-101.234,d
+Cash Mine|AZ,Yavapai,34.418,-112.418,n;CO,Boulder,39.994,-105.363,n;CO,Boulder,40.062,-105.401,n;CO,Clear Creek,39.742,-105.514,n
+Cash Mound|FL,Charlotte,26.806,-82.180,m
+Cash Mountain|PA,Bradford,41.665,-76.567,m
+Cash Point|FL,Franklin,29.800,-84.861,
+Cash Point Baptist Church|TN,Lincoln,35.017,-86.805,c
+Cash Point Ferry|LA,Bossier,32.614,-93.755,x
+Cash Point School|TN,Lincoln,35.016,-86.804,sx
+Cash Pond|GA,Franklin,34.391,-83.285,l;PA,Bradford,41.671,-76.566,l
+Cash Ranch|TX,Val Verde,30.077,-101.586,
+Cash School|AR,Craighead,35.796,-90.935,sx;IL,McHenry,42.429,-88.575,sx;MO,Linn,39.753,-92.916,s;SD,Perkins,45.604,-102.650,s;TN,Chester,35.428,-88.408,sx
+Cash Swamp|FL,Franklin,29.811,-84.809,q
+Cash Tank|AZ,Coconino,34.570,-111.513,l
+Cash Trail|WY,Johnson,43.881,-106.902,t
+Cash Valley School|WV,Preston,39.285,-79.500,sx
+Cash Village Shopping Center|AR,Benton,36.331,-94.127,
+Cash-Foust Cemetery|TN,Rhea,35.704,-84.809,g
+Cashatt Cemetery|IN,Parke,39.910,-87.215,g
+Cashaw Creek Trail|VA,Amherst,37.598,-79.365,t
+Cashbaugh Ranch|CA,Mono,37.643,-118.389,;CA,Mono,37.684,-118.812,
+Cashell Donahoe Elementary School|VA,Henrico,37.538,-77.293,s
+Cashell Elementary School|MD,Montgomery,39.137,-77.086,s
+Cashell Road Park|MD,Montgomery,39.147,-77.089,p
+Cashen Airport|CA,Kern,35.695,-119.490,ax
+Cashen Farms|IN,Marshall,41.434,-86.334,
+Casher Cemetery|AL,Mobile,30.602,-88.091,g
+Cashes Hill Cemetery|WV,Mercer,37.449,-80.889,g
+Cashes Valley Cemetery|GA,Gilmer,34.836,-84.470,g
+Cashes Valley Church of Christ|GA,Gilmer,34.836,-84.469,c
+Cashes Valley School|GA,Gilmer,34.833,-84.452,sx
+Cashie Church|NC,Bertie,35.917,-76.864,c
+Cashier|NM,Lincoln,33.522,-105.746,n
+Cashier Mine|AZ,Mohave,35.337,-114.129,n;CO,Boulder,40.137,-105.374,n;CO,Clear Creek,39.761,-105.678,n;CO,Summit,39.534,-105.855,n;NM,Taos,36.761,-105.345,n
+Cashier Training Institute|NY,New York,40.758,-73.985,s
+Cashiers - Glenville Fire Department Station 2|NC,Jackson,35.188,-83.134,
+Cashiers - Glenville Fire Department Station 3|NC,Jackson,35.119,-83.038,
+Cashiers Glenville Fire Department Station 1 Headquarters|NC,Jackson,35.112,-83.107,
+Cashiers Lake|NC,Jackson,35.107,-83.101,l
+Cashiers Lake Dam|NC,Jackson,35.105,-83.101,d
+Cashill Landing|LA,Morehouse,32.761,-92.062,
+Cashin Hall|MA,Hampshire,42.398,-72.522,
+Cashin Mine|CO,Montrose,38.311,-108.950,n
+Cashins Farm|NY,Montgomery,42.909,-74.433,
+Cashion - Moore Family Cemetery|NC,Mecklenburg,35.446,-80.781,g
+Cashion Cemetery|OK,Kingfisher,35.799,-97.684,g
+Cashion City Hall|TX,Wichita,34.040,-98.514,
+Cashion Community Park|AZ,Maricopa,33.431,-112.293,p
+Cashion Elementary School|OK,Kingfisher,35.801,-97.677,s
+Cashion Fire Station|OK,Kingfisher,35.802,-97.679,
+Cashion High School Ag Farm|OK,Logan,35.802,-97.670,s
+Cashion Lake|MI,Lake,43.912,-85.858,l
+Cashion Police Department|OK,Kingfisher,35.798,-97.679,
+Cashion School|MO,Perry,37.669,-89.844,s
+Cashion Substation|AZ,Maricopa,33.436,-112.285,
+Cashler Union Cemetery|NE,York,40.822,-97.369,g
+Cashman Cemetery|KS,Miami,38.592,-94.662,g
+Cashman Dam|CA,Stanislaus,37.776,-120.711,d
+Cashman Elementary School Library|MA,Essex,42.857,-70.949,
+Cashman Landing|NV,Clark,36.029,-114.723,x
+Cashman Park|MA,Essex,42.817,-70.878,p;MN,Steele,44.108,-93.228,p
+Cashman School|IL,Knox,40.788,-90.348,sx
+Cashman School Park|NV,Clark,36.132,-115.204,p
+Cashmans Lake Dam|MS,Hinds,32.378,-90.582,d
+Cashmere Avenue Park|WA,Chelan,47.521,-120.461,p
+Cashmere Cemetery|WA,Chelan,47.519,-120.487,g
+Cashmere Church of Christ|WA,Chelan,47.525,-120.488,c
+Cashmere Convalescent Center|WA,Chelan,47.518,-120.483,
+Cashmere High School|WA,Chelan,47.513,-120.479,s
+Cashmere Landfill|WA,Chelan,47.525,-120.468,
+Cashmere Methodist Church|WV,Monroe,37.450,-80.777,c
+Cashmere Middle School|WA,Chelan,47.516,-120.477,s
+Cashmere Mountain|WA,Chelan,47.559,-120.847,m
+Cashmere Presbyterian Church|WA,Chelan,47.523,-120.466,c
+Cashmere School|IL,Livingston,41.003,-88.759,sx
+Cashmere Seventh Day Adventist Church|WA,Chelan,47.517,-120.477,c
+Cashmere Sewage Treatment Plant|WA,Chelan,47.511,-120.450,
+Cashmere United Methodist Church|WA,Chelan,47.520,-120.470,c
+Cashmere-Dryden Airport|WA,Chelan,47.515,-120.484,a
+Cashner Butte|OR,Curry,42.181,-124.198,m
+Cashners Wharf|MD,St. Mary's,38.392,-76.572,x
+Cashoke Landing|NC,Bertie,35.940,-76.744,
+Cashs Depot|SC,Chesterfield,34.621,-79.873,x
+Cashs Hill|WV,Mercer,37.450,-80.890,m
+Cashs Hill Church|WV,Mercer,37.449,-80.889,c
+Cashs Home Dam|WY,Albany,41.450,-105.442,d
+Cashs Home Reservoir|WY,Albany,41.450,-105.442,l
+Cashs Lake|AL,DeKalb,34.317,-85.740,l
+Cashton Elementary School|WI,Monroe,43.739,-90.784,s
+Cashton Fire and Rescue|WI,Monroe,43.742,-90.780,
+Cashton High School|WI,Monroe,43.741,-90.780,s
+Cashton Wastewater Treatment Plant|WI,Monroe,43.747,-90.786,
+Cashtown Cemetery|PA,Franklin,39.867,-77.739,g
+Cashtown Community Fire Department Station 4|PA,Adams,39.883,-77.355,
+Cashua Community Church|SC,Florence,34.175,-79.812,c
+Cashua Ferry|SC,Darlington,34.354,-79.687,x
+Cashua Neck|SC,Darlington,34.372,-79.706,
+Cashup|PA,Venango,41.523,-79.541,
+Cashville School|SC,Spartanburg,34.811,-82.138,sx
+Casias Cemetery|NM,Mora,36.043,-105.082,g
+Casier School|CA,Los Angeles,33.963,-118.124,s
+Casimir Middle School|CA,Los Angeles,33.874,-118.322,s
+Casimir Pulaski Building|DC,District of Columbia,38.898,-77.010,
+Casimir Pulaski Elementary School|DE,New Castle,39.737,-75.570,s
+Casimir Pulaski Memorial State Park|RI,Providence,41.950,-71.766,p
+Casimir Pulaski School|CT,New Haven,41.524,-72.805,s;NY,Westchester,40.982,-73.820,s
+Casimir School|WI,Portage,44.569,-89.591,sx
+Casimiro Romero Cemetery|TX,Oldham,35.533,-102.240,g
+Casin Lake|MI,Mason,43.920,-86.093,l
+Casinelli Ranch|NV,Humboldt,41.467,-117.569,
+Casino|NJ,Ocean,40.099,-74.228,
+Casino Assemblies of God Church|MN,Cass,46.432,-94.540,c
+Casino Beach|IA,Buena Vista,42.626,-95.228,e
+Casino Creek School|MT,Fergus,46.999,-109.460,sx
+Casino Hill|ME,York,43.347,-70.465,m
+Casino Hollywood|NM,Sandoval,35.415,-106.403,
+Casino Island|NY,Jefferson,44.337,-75.923,i
+Casino Lakes|ID,Custer,44.176,-114.817,l
+Casino Lease Mine|CO,Mineral,37.850,-106.926,n
+Casino Magic Recreational Vehicle Park|MS,Hancock,30.333,-89.356,
+Casino Park|TX,Tarrant,32.821,-97.450,p
+Casino Pier|NJ,Ocean,39.943,-74.069,
+Casino Point|CA,Los Angeles,33.349,-118.325,
+Casino Shaft Mine|CO,Clear Creek,39.758,-105.515,n
+Casino Substation|WA,Snohomish,47.918,-122.232,
+Casino Tank|NM,Guadalupe,34.362,-105.297,l
+Casino Theatre|NY,Bronx,40.809,-73.922,x;NY,Kings,40.695,-73.929,x
+Casis Elementary School|TX,Travis,30.303,-97.765,s
+Casis School|TX,Travis,30.304,-97.766,s
+Casita Adobe|CA,Sonoma,38.294,-122.460,
+Casita Center for Technology Science and Math|CA,San Diego,33.190,-117.285,s
+Casita De Hope|AZ,Pima,32.229,-110.902,
+Casita Municipal Water District Office|CA,Ventura,34.405,-119.300,
+Casita de Piedra Peak|NM,Taos,36.408,-105.416,m
+Casitas Dam|CA,Ventura,34.378,-119.331,d
+Casitas Fire Station|CA,Ventura,34.408,-119.371,
+Casitas Forest Service Station|CA,Ventura,34.409,-119.373,
+Casitas Plaza Shopping Center|CA,Santa Barbara,34.395,-119.512,
+Casitas Saddle Dike Dam|CA,Ventura,34.403,-119.323,d
+Casitas Springs Community Center|CA,Ventura,34.366,-119.309,
+Casket Mine|NV,Nye,38.370,-116.401,n
+Casket Mountain|TX,Jeff Davis,30.644,-103.923,m
+Casket Rock|CA,Mendocino,39.130,-123.727,i
+Caskett Bayou|LA,Plaquemines,29.716,-89.892,b
+Caskey Cemetery|KY,Morgan,37.977,-83.278,g;KY,Rowan,38.189,-83.511,g;SC,Lancaster,34.730,-80.705,g
+Caskey Fork School|KY,Morgan,37.826,-83.379,sx
+Caskey Lake|WA,Skagit,48.402,-121.575,l
+Caskey School|MT,Teton,47.941,-111.973,sx
+Casland|WA,Kittitas,47.256,-120.892,
+Casler Cemetery|WI,Grant,42.970,-90.834,g
+Caslow School|PA,York,39.829,-76.742,s
+Casner Butte|AZ,Yavapai,34.685,-111.676,m
+Casner Canyon Eleven Trail|AZ,Coconino,34.893,-111.721,t
+Casner Canyon Tank|AZ,Yavapai,34.692,-111.664,l
+Casner Gap|TX,Blanco,30.432,-98.433,w
+Casner Mountain|AZ,Yavapai,34.949,-111.987,m;ID,Boise,43.764,-115.950,m
+Casner Mountain Tank|AZ,Yavapai,34.925,-111.985,l;AZ,Yavapai,34.956,-111.984,l
+Casner Mountain Trail Eight|AZ,Yavapai,34.945,-111.986,t
+Casner Park Tank|AZ,Coconino,34.926,-111.587,l
+Casner School|IL,Jefferson,38.333,-89.127,sx
+Casner Tank|AZ,Coconino,34.936,-111.598,l;AZ,Coconino,35.032,-111.160,l;AZ,Coconino,35.058,-111.850,l;AZ,Coconino,35.063,-111.914,l
+Casnoe School|SC,Cherokee,35.087,-81.515,sx
+Casnovia Reformed Church|MI,Kent,43.233,-85.790,c
+Casnovia Station|MI,Muskegon,43.238,-85.791,
+Casnovia Township Fire Department|MI,Muskegon,43.278,-85.811,
+Caso Robles Park|CA,San Luis Obispo,35.615,-120.674,p
+Casoade Park|OH,Putnam,41.019,-84.287,p
+Casolwood Golf Course|NY,Madison,43.089,-75.781,
+Cason|FL,Lake,28.694,-81.942,
+Cason - Bynes Cemetery|GA,Burke,32.888,-82.224,g
+Cason Baptist Church|MS,Monroe,34.069,-88.514,c
+Cason Cemetery|GA,Warren,33.300,-82.710,g;LA,Bossier,32.926,-93.515,g;LA,St. Landry,30.772,-91.991,g;MO,Callaway,38.672,-92.105,g;MO,Lewis,40.035,-91.696,g;MO,Scott,37.032,-89.470,g;TN,Chester,35.351,-88.705,g
+Cason Cove|TX,Brown,31.817,-99.068,b
+Cason Falls|TX,Parker,32.693,-97.722,f
+Cason Lake|FL,Manatee,27.328,-82.239,l;GA,Twiggs,32.577,-83.361,l;TX,Collingsworth,34.919,-100.172,l
+Cason Lake Dam|GA,Twiggs,32.575,-83.362,d;TX,Collingsworth,34.920,-100.172,d
+Cason Mine|AR,Independence,35.809,-91.626,n;AR,Independence,35.810,-91.626,n
+Cason Point|NC,Currituck,36.526,-75.910,
+Cason School|MS,Monroe,34.069,-88.515,sx
+Casons Knobs|TN,Rutherford,35.968,-86.280,m
+Casp-Druma|NM,Cibola,34.886,-107.404,m
+Casp-Druma Dam|NM,Cibola,34.893,-107.387,d
+Caspar Anchorage|CA,Mendocino,39.362,-123.820,b
+Caspar Cemetery|CA,Mendocino,39.360,-123.813,g
+Caspar Headlands State Beach|CA,Mendocino,39.360,-123.819,p
+Caspar Headlands State Natural Reserve|CA,Mendocino,39.361,-123.824,
+Caspar Lumber Company Camp Number 20|CA,Mendocino,39.353,-123.557,x
+Caspar Orchard|CA,Mendocino,39.351,-123.746,
+Caspar Point|CA,Mendocino,39.370,-123.826,
+Casparis|PA,Fayette,39.975,-79.566,
+Caspary Auditorium|NY,New York,40.763,-73.956,
+Caspary Hall|NY,New York,40.763,-73.956,
+Casper - Lea Cemetery|LA,Tangipahoa,30.815,-90.306,g
+Casper Army Air Field|WY,Natrona,42.904,-106.464,x
+Casper Boat Club|WY,Natrona,42.533,-106.775,
+Casper Cemetery|NY,Schoharie,42.676,-74.406,g
+Casper Church|IL,Union,37.491,-89.254,c
+Casper College|WY,Natrona,42.833,-106.327,s
+Casper Concrete Pit|WY,Natrona,42.863,-106.301,n
+Casper Country Club|WY,Natrona,42.820,-106.265,
+Casper Creek Mine|WY,Fremont,42.383,-107.611,n
+Casper Fire - Emergency Medical Services Station 1|WY,Natrona,42.850,-106.327,
+Casper Fire - Emergency Medical Services Station 2|WY,Natrona,42.810,-106.346,
+Casper Fire - Emergency Medical Services Station 3|WY,Natrona,42.839,-106.298,
+Casper Fire - Emergency Medical Services Station 5|WY,Natrona,42.843,-106.260,
+Casper Fire - Emergency Medical Services Station 6|WY,Natrona,42.813,-106.400,
+Casper Hufford Cemetery|OH,Fairfield,39.719,-82.498,g
+Casper Lake|TN,Shelby,35.372,-89.838,l;TX,Bastrop,30.041,-97.085,l;WI,Washburn,45.740,-91.786,l
+Casper Lake Dam|MO,Montgomery,38.853,-91.342,d;TN,Shelby,35.371,-89.839,d;TX,Bastrop,30.042,-97.084,d
+Casper Lions Camp|WY,Natrona,42.736,-106.317,
+Casper Mountain|WY,Natrona,42.752,-106.314,m
+Casper Mountain Asbestos Deposits|WY,Natrona,43.348,-106.340,n
+Casper Mountain Fire Department|WY,Natrona,42.738,-106.323,
+Casper Mountain Mine|WY,Natrona,42.736,-106.324,n
+Casper Police Department|WY,Natrona,42.852,-106.326,
+Casper Ranch|CA,Ventura,34.460,-118.941,x
+Casper Regional Park|CA,Orange,33.576,-117.553,p
+Casper Reservoir|WY,Natrona,42.832,-106.320,l
+Casper Spring Tank|AZ,Cochise,31.486,-109.077,l
+Casper Youngfield Hall of Science|WI,Outagamie,44.261,-88.400,
+Casper-Stolle Quarry|IL,St. Clair,38.542,-90.164,n
+Casper/Natrona County International Airport|WY,Natrona,42.906,-106.464,a
+Casperkill Golf Club|NY,Dutchess,41.647,-73.917,
+Caspers Marina|NC,Onslow,34.686,-77.122,u
+Caspersen Beach|FL,Sarasota,27.047,-82.437,e
+Caspersen Building|RI,Providence,41.826,-71.402,
+Casperson Dam|ID,Franklin,42.243,-111.884,d
+Casperson Park|MN,Dakota,44.665,-93.286,p
+Casperson Point|WA,Skagit,48.529,-122.574,
+Caspian / Gaastra Volunteer Fire Department|MI,Iron,46.070,-88.628,
+Caspian Lake|VT,Orleans,44.586,-72.309,l;WI,Vilas,45.996,-89.189,l
+Caspian Lake Dam|VT,Orleans,44.586,-72.310,d
+Caspian Police Department|MI,Iron,46.070,-88.628,
+Caspian Station|MI,Iron,46.061,-88.629,x
+Caspiana Lake|LA,Caddo,32.291,-93.550,l
+Cass Bay|IA,Dickinson,43.367,-95.139,
+Cass Benton Park|MI,Wayne,42.420,-83.480,p
+Cass Blooming Grove and Shiloh Fire Department|OH,Richland,40.969,-82.604,
+Cass Building|FL,Hillsborough,27.949,-82.466,
+Cass Cemetery|IA,Cedar,41.792,-91.258,g;IA,Jones,42.168,-91.310,g;IL,DuPage,41.730,-87.981,g;IL,Montgomery,39.273,-89.568,g;IL,Sangamon,39.907,-89.450,g
+Cass Center Cemetery|IA,Hamilton,42.508,-93.795,g
+Cass Center Church|IA,Jones,42.168,-91.311,c
+Cass Centre|IA,Cass,41.333,-94.927,
+Cass Chapel|MO,Webster,37.223,-92.919,c
+Cass City Elementary School|MI,Tuscola,43.605,-83.174,s
+Cass City Fire Department|MI,Tuscola,43.602,-83.170,
+Cass City High School|MI,Tuscola,43.612,-83.175,s
+Cass City Methodist Church|MI,Tuscola,43.618,-83.155,c
+Cass City Middle School|MI,Tuscola,43.605,-83.172,s
+Cass City Missionary Church|MI,Tuscola,43.599,-83.194,c
+Cass City Mobile Medical Response|MI,Tuscola,43.602,-83.169,
+Cass City Police Department|MI,Tuscola,43.601,-83.174,
+Cass City State Game Area|MI,Tuscola,43.583,-83.124,p
+Cass City Station|MI,Tuscola,43.600,-83.182,x
+Cass Clinton Fire Department|IN,LaPorte,41.428,-86.899,
+Cass Community United Methodist Church|MI,Wayne,42.348,-83.063,c
+Cass Community United Methodist Church Historical Marker|MI,Wayne,42.348,-83.062,p
+Cass County Alternative School|MO,Cass,38.653,-94.343,s
+Cass County Cemetery Number 1|ND,Cass,46.925,-96.777,g
+Cass County Cemetery Number 3|ND,Cass,46.924,-96.786,g
+Cass County Cemetery number 2|ND,Cass,46.927,-96.779,g
+Cass County Constable's Office Precinct 1|TX,Cass,33.020,-94.376,
+Cass County Constable's Office Precinct 2|TX,Cass,33.138,-94.290,
+Cass County Constable's Office Precinct 3|TX,Cass,33.020,-94.376,
+Cass County Cooperative Association Elevator|NE,Cass,40.868,-96.142,
+Cass County Court House|ND,Cass,46.872,-96.793,
+Cass County Courthouse|IA,Cass,41.404,-95.014,;IL,Cass,39.951,-90.211,;MI,Cass,41.912,-86.013,;NE,Cass,41.012,-95.884,
+Cass County Courthouse Historical Marker|MI,Cass,41.912,-86.013,p
+Cass County Emergency Management Agency|NE,Cass,40.914,-96.140,
+Cass County Fairground|IA,Cass,41.400,-95.022,
+Cass County Fairgrounds|MI,Cass,41.921,-86.006,;NE,Cass,40.870,-96.141,
+Cass County Fire District 1 Huffins Station|TX,Cass,33.002,-94.136,
+Cass County Fire District 1 Kildare Station|TX,Cass,32.895,-94.158,
+Cass County Fire District 1 McLeod Station|TX,Cass,32.945,-94.079,
+Cass County Fire District 2 Antioch Station|TX,Cass,33.195,-94.252,
+Cass County Fire District 2 Domino Station|TX,Cass,33.262,-94.147,
+Cass County Fire District Station 2|TX,Cass,33.148,-94.148,
+Cass County Historical Museum|NE,Cass,41.011,-95.887,
+Cass County Historical Society Museum|IA,Cass,41.233,-95.137,
+Cass County Jail|MI,Cass,41.919,-86.019,;MN,Cass,47.101,-94.579,;ND,Cass,46.870,-96.833,;TX,Cass,33.020,-94.376,
+Cass County Lake|MN,Morrison,46.242,-94.647,l
+Cass County Medical Care Facility|MI,Cass,41.888,-86.026,h
+Cass County Memorial Hospital|IA,Cass,41.401,-94.991,h
+Cass County Memorial Hospital Heliport|IA,Cass,41.401,-94.992,a
+Cass County Midway Wastewater Treatment Facility|MO,Cass,38.635,-94.539,
+Cass County Mine|CO,Clear Creek,39.711,-105.688,n
+Cass County Park|MI,Cass,41.898,-85.861,p
+Cass County Pioneer Village|ND,Cass,47.042,-97.488,
+Cass County Sheriff's Office|IA,Cass,41.404,-95.014,;IL,Cass,39.951,-90.211,;IN,Cass,40.755,-86.367,;MI,Cass,41.919,-86.019,;MO,Cass,38.650,-94.368,;ND,Cass,46.872,-96.793,;NE,Cass,41.012,-95.883,;TX,Cass,33.020,-94.376,
+Cass County Sheriff's Office Walker|MN,Cass,47.101,-94.580,
+Cass County Waterfowl Production Area|MN,Cass,46.481,-94.591,p;ND,Cass,46.755,-97.524,p
+Cass Cove|ME,Washington,45.211,-67.691,b
+Cass Creek Peak|UT,Garfield,37.907,-110.711,m
+Cass Creek Reservoir|UT,Garfield,37.890,-110.739,l
+Cass Dam|MO,Barton,37.567,-94.225,d;NC,Iredell,36.038,-80.876,d
+Cass District Junior High School|WV,Monongalia,39.659,-80.006,sx
+Cass District Library-Cassopolis|MI,Cass,41.922,-86.030,
+Cass District Library-Kessington|MI,Cass,41.777,-85.897,
+Cass Draw Site Number One Dam|NM,Eddy,32.297,-104.199,d
+Cass Draw Site Number Two Dam|NM,Eddy,32.318,-104.189,d
+Cass Elementary School|WV,Monongalia,39.658,-80.006,sx
+Cass Evangelical Free Church|MI,Cass,41.869,-86.016,c
+Cass Family Clinic|MI,Cass,41.917,-86.012,h
+Cass Field|CO,Weld,40.620,-104.340,ax
+Cass Fishing Lake|NC,Iredell,36.038,-80.877,l
+Cass High School|GA,Bartow,34.226,-84.817,s;MI,Wayne,42.338,-83.060,s
+Cass Hill|NH,Cheshire,42.960,-72.471,m;NY,Albany,42.570,-73.988,m
+Cass Hill Cemetery|NY,Tioga,42.195,-76.407,g
+Cass Historical District|WV,Pocahontas,38.397,-79.916,p
+Cass Historical Museum|WV,Pocahontas,38.397,-79.915,
+Cass House|NV,Elko,40.222,-115.634,x
+Cass House Peak|NV,Elko,40.200,-115.551,m
+Cass Island|MI,Chippewa,46.067,-83.881,i
+Cass Job Corp Center|AR,Franklin,35.688,-93.818,s
+Cass Job Corps Center|AR,Franklin,35.687,-93.831,
+Cass Junior High School|IL,DuPage,41.733,-87.978,s
+Cass Lake|IN,LaGrange,41.693,-85.639,l;MI,Oakland,42.608,-83.368,l;MN,Cass,47.377,-94.610,;MN,Cass,47.407,-94.553,l;MO,Barton,37.567,-94.225,l
+Cass Lake - Bena Elementary School|MN,Cass,47.381,-94.603,s
+Cass Lake Camp|MN,Cass,47.439,-94.636,
+Cass Lake Campground|MN,Cass,47.380,-94.529,
+Cass Lake Church|MN,Cass,47.308,-94.599,c
+Cass Lake City Hall|MN,Cass,47.379,-94.609,
+Cass Lake Fire Department|MN,Cass,47.380,-94.606,
+Cass Lake High School|MN,Cass,47.354,-94.621,s
+Cass Lake Indian Health Service Hospital|MN,Cass,47.384,-94.609,h
+Cass Lake Museum|MN,Cass,47.382,-94.608,
+Cass Lake Police Department|MN,Cass,47.379,-94.609,
+Cass Lake Rest Area|MN,Cass,47.382,-94.591,
+Cass Middle School|GA,Bartow,34.240,-84.870,s
+Cass Mountain|GA,Union,34.768,-83.843,m
+Cass Number Seven School|IA,Guthrie,41.688,-94.367,sx
+Cass Park|MI,Berrien,42.117,-86.447,p;MI,Wayne,42.341,-83.061,p;RI,Providence,42.003,-71.487,p;WI,Milwaukee,43.051,-87.901,p
+Cass Park Baptist Church|MI,Wayne,42.340,-83.059,c
+Cass Park Center Woonsocket Head Start|RI,Providence,42.003,-71.489,s
+Cass Point|MI,Chippewa,46.498,-84.252,;NH,Belknap,43.558,-71.462,
+Cass Pond|NH,Cheshire,42.746,-72.264,l;WA,King,47.714,-121.324,l
+Cass Ranch|NM,Eddy,32.601,-104.653,;OR,Jackson,42.149,-122.877,
+Cass Regional Medical Center|MO,Cass,38.665,-94.377,h
+Cass River Bible Church|MI,Tuscola,43.350,-83.457,c
+Cass Scenic Railroad State Park|WV,Pocahontas,38.449,-79.927,p
+Cass School|MI,Cass,41.951,-86.040,s;MI,Wexford,44.253,-85.416,s;PA,Mercer,41.289,-80.156,s;SD,Sully,44.831,-100.223,s;WI,Vernon,43.452,-90.916,sx;WV,Pocahontas,38.395,-79.920,sx
+Cass Station|GA,Bartow,34.217,-84.846,
+Cass Station Bridge|IN,Cass,40.758,-86.261,r
+Cass Street Ear Nose and Throat Clinic|MI,Grand Traverse,44.753,-85.619,h
+Cass Street Pumping Station|WI,Brown,44.499,-87.998,
+Cass Street School|WI,Milwaukee,43.052,-87.903,s
+Cass Tank|NM,Sandoval,35.844,-106.724,l
+Cass Township Cemetery|IA,Shelby,41.627,-95.496,g
+Cass Township Police Department|PA,Schuylkill,40.706,-76.250,
+Cass Trail|PA,Tioga,41.808,-77.324,t
+Cass Union School|IN,Ohio,38.953,-84.975,s
+Cass Valley School|WI,Grant,43.008,-90.523,sx
+Cass Volunteer Fire and Rescue|WV,Pocahontas,38.394,-79.921,
+Cass Williams Camp|NC,Hyde,35.135,-75.910,
+Cassa Area Mine|WY,Albany,42.439,-105.134,n;WY,Albany,42.448,-105.107,n
+Cassada Pond|TN,Polk,35.190,-84.677,l
+Cassadaga Cemetery|NY,Chautauqua,42.338,-79.318,g
+Cassadaga Community Baptist Church|NY,Chautauqua,42.344,-79.310,c
+Cassadaga Country Club|NY,Chautauqua,42.342,-79.328,
+Cassadaga Elementary School|NY,Chautauqua,42.339,-79.316,s
+Cassadaga Fire Department|NY,Chautauqua,42.343,-79.312,
+Cassadaga Lakes|NY,Chautauqua,42.345,-79.316,l
+Cassadaga Valley Central School|NY,Chautauqua,42.255,-79.284,s
+Cassadore Mountain|AZ,Gila,33.492,-110.378,m
+Cassadore Tank|AZ,Gila,33.522,-110.407,l
+Cassady Cemetery|IL,Edgar,39.566,-87.715,g;KY,Metcalfe,37.133,-85.680,g
+Cassady Park|OH,Franklin,39.985,-82.938,p
+Cassady Tank|NM,Doña Ana,32.722,-106.842,l
+Cassagranda Lake|MI,Dickinson,46.228,-88.095,l
+Cassan Lake|NM,Colfax,36.702,-104.084,l
+Cassandra Baptist Church|GA,Walker,34.792,-85.392,c
+Cassandra Church|GA,Walker,34.753,-85.412,c
+Cassandra Volunteer Fire Company|PA,Cambria,40.408,-78.640,
+Cassandria Landing|LA,Avoyelles,31.189,-92.163,
+Cassatt Baptist Church|SC,Kershaw,34.366,-80.435,c
+Cassatt Church|SC,Kershaw,34.352,-80.433,cx
+Cassatt School|SC,Kershaw,34.357,-80.435,sx
+Cassavant Elementary School|NY,Tompkins,42.550,-76.294,s
+Cassaway Camp|MN,Beltrami,47.422,-94.497,
+Cassayre-Forni Cellars|CA,Napa,38.451,-122.419,
+Cassco School|AR,Arkansas,34.523,-91.317,sx
+Casscoe Fire Station|AR,Arkansas,34.524,-91.319,
+Casse-tete Island|LA,Lafourche,29.118,-90.353,i
+Cassedy Cemetery|MS,Franklin,31.435,-90.860,g
+Cassel Campground|CA,Shasta,40.921,-121.552,
+Cassel Cemetery|IA,Boone,41.878,-93.834,g;LA,Sabine,31.724,-93.749,g;MN,Wright,45.066,-93.848,g;OH,Adams,38.798,-83.352,g;OH,Montgomery,39.894,-84.172,g
+Cassel Gulch|ID,Lemhi,45.385,-113.893,
+Cassel School|OH,Adams,38.798,-83.344,sx;WA,Jefferson,47.777,-124.303,s
+Cassel Volunteer Fire Company 10|CA,Shasta,40.920,-121.555,
+Casselberry Collection Shopping Center|FL,Seminole,28.678,-81.334,
+Casselberry Elementary School|FL,Seminole,28.661,-81.317,s
+Casselberry Exchange Shopping Center|FL,Seminole,28.660,-81.340,
+Casselberry Fire Department Administration|FL,Seminole,28.671,-81.337,
+Casselberry Fire Department Station 21|FL,Seminole,28.678,-81.324,
+Casselberry Fire Department Station 25|FL,Seminole,28.647,-81.321,
+Casselberry Golf Club|FL,Brevard,28.313,-80.635,
+Casselberry Lake|GA,Harris,32.662,-84.989,l
+Casselberry Lake Dam|GA,Harris,32.662,-84.990,d
+Casselberry Plaza Shopping Center|FL,Seminole,28.658,-81.340,
+Casselberry Police Department|FL,Seminole,28.673,-81.337,
+Casselberry Senior Citizens Center|FL,Seminole,28.674,-81.330,
+Casselberry Shopping Center|FL,Seminole,28.677,-81.334,
+Casselberry Square|FL,Seminole,28.677,-81.335,
+Casselberry Square Shopping Center|FL,Seminole,28.649,-81.324,
+Casselbery Commons Shopping Center|FL,Seminole,28.626,-81.318,
+Cassell Boykin Park Recreation Site|TX,Angelina,31.214,-94.347,
+Cassell Cemetery|WI,Sauk,43.209,-89.868,g
+Cassell Coliseum|VA,Montgomery,37.223,-80.419,
+Cassell Elementary School|IL,Cook,41.688,-87.704,s;VA,Augusta,38.131,-78.872,s
+Cassell Hills Municipal Golf Course|OH,Montgomery,39.885,-84.170,
+Cassell Open Air Theatre|NE,Saline,40.623,-96.950,
+Cassell Station|OH,Guernsey,40.008,-81.660,x
+Cassell Station Volunteer Fire Department|OH,Guernsey,40.013,-81.660,
+Cassella Cemetery|OH,Mercer,40.406,-84.552,g
+Cassells Chapel|VA,Scott,36.814,-82.501,c
+Cassells Mill|VA,Franklin,36.958,-79.912,x
+Cassells-Boykin Park|TX,Angelina,31.204,-94.338,p
+Casselman Bridge|MD,Garrett,39.697,-79.144,r
+Casselman Bridge State Park|MD,Garrett,39.697,-79.144,p
+Casselman Mine|CO,Weld,40.287,-104.601,n
+Casselman School|MD,Garrett,39.604,-79.260,s
+Casselman's Wharf|OR,Multnomah,45.714,-122.869,
+Cassels|MS,Jackson,30.411,-88.474,x
+Cassels Cemetery|MS,Amite,31.232,-90.993,g;TX,Angelina,31.210,-94.336,g
+Cassels Church|PA,York,40.100,-76.720,c
+Cassels Corners|OH,Miami,40.181,-84.442,
+Cassels Fire Tower|SC,Aiken,33.236,-81.716,
+Cassels Hill|LA,Catahoula,31.844,-91.965,m
+Casselton Ambulance Service|ND,Cass,46.900,-97.213,
+Casselton Cemetery|ND,Cass,46.895,-97.207,g
+Casselton City Hall|ND,Cass,46.902,-97.211,
+Casselton Fire Department|ND,Cass,46.902,-97.211,
+Casselton Public Library|ND,Cass,46.902,-97.211,
+Casselton Robert Miller Regional Airport|ND,Cass,46.854,-97.210,a
+Casselton United Methodist Church|ND,Cass,46.905,-97.209,c
+Cassem School|IL,Grundy,41.428,-88.510,sx
+Casserly School|CA,Santa Cruz,36.974,-121.742,sx
+Cassett Ranch|WY,Weston,43.912,-104.657,
+Cassett Residence Hall|IA,Dubuque,42.496,-90.693,
+Cassi Church|TN,Washington,36.132,-82.614,c
+Cassia Cemetery|FL,Lake,28.895,-81.466,g
+Cassia County Sheriff's Office|ID,Cassia,42.535,-113.792,
+Cassia Regional Medical Center|ID,Cassia,42.535,-113.782,h
+Cassia Station|FL,Lake,28.819,-81.486,
+Cassian Townhall|WI,Oneida,45.667,-89.675,
+Cassian Volunteer Fire Department|WI,Oneida,45.667,-89.675,
+Cassian-Woodboro County Recreation Area|WI,Oneida,45.642,-89.561,p
+Cassiano Park|PA,Philadelphia,39.986,-75.140,p;TX,Bexar,29.414,-98.529,p
+Cassiday Butte|OR,Curry,42.196,-124.293,m
+Cassidy Bayou Landing|MS,Tallahatchie,33.910,-90.275,
+Cassidy Bridge|CA,Madera,37.483,-119.208,r;GA,Candler,32.417,-82.028,r;SC,Oconee,34.787,-83.210,r
+Cassidy Bridge Campground|SC,Oconee,34.786,-83.210,
+Cassidy Cemetery|MS,Lee,34.381,-88.695,g;SC,Chesterfield,34.583,-80.154,g;WV,Mercer,37.337,-81.067,g;WV,Wayne,38.116,-82.496,g
+Cassidy Church|KY,Warren,36.935,-86.303,c;TN,Sullivan,36.545,-82.416,c
+Cassidy Dam|ME,Piscataquis,45.974,-69.627,d
+Cassidy Deadwater|ME,Piscataquis,45.980,-69.627,l
+Cassidy Elementary School|KY,Fayette,38.025,-84.490,s
+Cassidy Hill|CT,Tolland,41.838,-72.335,m;WA,Pierce,47.079,-122.532,m
+Cassidy Lake|MI,Barry,42.471,-85.165,l;MI,Washtenaw,42.348,-84.080,l;ND,Bottineau,48.905,-100.249,l;ND,Rolette,48.876,-99.906,l
+Cassidy Lake Technical School|MI,Washtenaw,42.351,-84.075,s
+Cassidy Marina Way Moorage|OR,Multnomah,45.623,-122.811,
+Cassidy Mill Historic Site|NM,Mora,35.974,-105.329,
+Cassidy Mine|NV,Pershing,40.829,-119.232,n
+Cassidy Mountain|NY,Essex,44.451,-73.526,m
+Cassidy Park|LA,Washington,30.785,-89.873,p
+Cassidy Pond|GA,Baker,31.386,-84.250,l
+Cassidy School|KY,Pike,37.504,-82.540,s;MI,Midland,43.720,-84.226,s;MT,Wibaux,46.833,-104.310,sx;PA,Philadelphia,39.975,-75.251,s
+Cassidy Wharf|MD,Cecil,39.378,-75.962,
+Cassidy Wharf Farm|MD,Cecil,39.380,-75.960,
+Cassidy's Driving Range|NY,Orange,41.355,-74.194,
+Cassidys Crick Mill|KY,Nicholas,38.351,-83.942,x
+Cassidys Mill|SC,Chesterfield,34.637,-80.151,x
+Cassie Volunteer Fire Department|TX,Burnet,30.783,-98.393,
+Cassill Cemetery|OH,Vinton,39.205,-82.537,g
+Cassim Farm|NY,Seneca,42.849,-76.837,
+Cassin Dam|TX,Zavala,28.874,-99.709,d
+Cassin Lake|TX,Bexar,29.302,-98.457,l
+Cassin Lake Dam|TX,Bexar,29.304,-98.454,d
+Cassin Siding|TX,Bexar,29.266,-98.492,
+Cassin Tank|TX,Zavala,28.874,-99.709,l
+Cassina Plantation|SC,Charleston,32.803,-79.840,
+Cassinelli Gin House|TX,Val Verde,29.354,-100.897,
+Cassinelli Mine|CA,Calaveras,38.228,-120.727,n
+Cassinelli Square Shopping Center|OH,Hamilton,39.286,-84.464,
+Cassinelli Vineyards and Winery|MD,Queen Anne's,39.130,-75.998,
+Cassingham Elementary School|OH,Franklin,39.945,-82.937,s
+Cassiterite Mine|SD,Pennington,43.937,-103.582,n
+Cassity Cemetery|KY,Morgan,38.076,-83.276,g
+Cassity Cemetery One|KY,Rowan,38.123,-83.539,g
+Cassity Cemetery Two|KY,Rowan,38.142,-83.532,g
+Cassity Railroad Station|KY,Harlan,36.776,-83.211,x
+Cassius Carter Center Stage|CA,San Diego,32.733,-117.152,
+Casslindan Airport|ND,Grand Forks,48.004,-97.122,a
+Cassman Cemetery|TN,Davidson,36.087,-86.588,g
+Cassnor Peak|OR,Linn,44.347,-122.710,m
+Cassoday Cemetery|KS,Butler,38.044,-96.657,g
+Cassoday City Hall|KS,Butler,38.039,-96.640,
+Cassoday Historical Museum|KS,Butler,38.042,-96.640,
+Cassoday School|WI,Marathon,44.996,-89.662,sx
+Cassoday United Methodist Church|KS,Butler,38.042,-96.640,c
+Cassoday Wastewater Plant|KS,Butler,38.044,-96.638,
+Casson Neck|MD,Dorchester,38.552,-76.258,
+Casson Point|MD,Dorchester,38.538,-76.245,
+Casson Pond|FL,Gilchrist,29.894,-82.805,l
+Casson Street Community Center|LA,Rapides,31.305,-92.443,
+Cassopolis Alternative Education School|MI,Cass,41.915,-86.001,s
+Cassopolis Police Department|MI,Cass,41.911,-86.012,
+Cassopolis Station|MI,Cass,41.911,-86.003,
+Cassopolis Volunteer Fire Department|MI,Cass,41.912,-86.013,
+Cassra School|VA,Caroline,37.940,-77.467,sx
+Casstown Baptist Church|OH,Miami,40.053,-84.127,cx
+Casstown Cemetery|OH,Miami,40.045,-84.132,g
+Casstown Community Volunteer Fire Company|OH,Miami,40.054,-84.125,
+Casstown Lutheran Church|OH,Miami,40.051,-84.130,c
+Casstown United Methodist Church|OH,Miami,40.053,-84.128,c
+Cassville - Scotts Run Volunteer Fire Department|WV,Monongalia,39.664,-80.059,
+Cassville African Methodist Episcopal Church|GA,Bartow,34.246,-84.852,c
+Cassville Baptist Church|GA,Bartow,34.245,-84.853,c;NY,Oneida,42.946,-75.255,c
+Cassville Bluffs State Natural Area|WI,Grant,42.701,-90.927,p
+Cassville Cemetery|AR,Newton,35.836,-93.384,g;GA,Bartow,34.251,-84.846,g;IN,Miami,40.564,-86.127,g;PA,Huntingdon,40.293,-78.030,g;WI,Grant,42.733,-90.971,g
+Cassville Church|AR,Newton,35.836,-93.384,c
+Cassville Crossroads Historic District|NJ,Ocean,40.105,-74.387,p
+Cassville Dam|NJ,Ocean,40.110,-74.389,d
+Cassville Elementary School|TN,White,35.956,-85.600,s;WI,Grant,42.712,-90.983,s
+Cassville Fire Department|GA,Bartow,34.245,-84.862,;NY,Oneida,42.944,-75.252,
+Cassville Fire Protection District Station 1|MO,Barry,36.670,-93.871,
+Cassville Fire Protection District Station 2|MO,Barry,36.628,-93.853,
+Cassville Golf Club|MO,Barry,36.635,-93.847,
+Cassville High School|MO,Barry,36.690,-93.863,s
+Cassville Intermediate School|MO,Barry,36.686,-93.864,s
+Cassville Junior High School|WV,Monongalia,39.668,-80.064,sx
+Cassville Lake|NJ,Ocean,40.110,-74.392,l
+Cassville MIddle and High School|WI,Grant,42.711,-90.983,s
+Cassville Methodist Church|WI,Grant,42.714,-90.988,c
+Cassville Middle School|MO,Barry,36.685,-93.864,s
+Cassville Mountain|GA,Bartow,34.308,-84.912,m
+Cassville Municipal Airport|MO,Barry,36.697,-93.896,a;WI,Grant,42.703,-90.961,a
+Cassville Police Department|MO,Barry,36.677,-93.870,;WI,Grant,42.714,-90.991,
+Cassville Ranger District|MO,Barry,36.624,-93.624,o
+Cassville Rescue Squad Ambulance Service|WI,Grant,42.716,-90.994,
+Cassville School|MO,Barry,36.685,-93.864,sx
+Cassville United Methodist Church|GA,Bartow,34.248,-84.850,c
+Cassville Volunteer Fire Company Station 56|NJ,Ocean,40.104,-74.387,
+Cassville Volunteer Fire Company Station 56 - 1 Headquarters|NJ,Ocean,40.071,-74.358,
+Cassville Volunteer Fire Department|WI,Grant,42.715,-90.993,
+Casswell Hill|NY,Genesee,43.054,-78.073,m
+Casswell Station|PA,Allegheny,40.349,-80.032,
+Cast|NM,Quay,34.894,-103.836,
+Cast Airport|IL,Vermilion,40.038,-87.782,ax
+Cast Creek Trail|OR,Clackamas,45.366,-121.833,t
+Cast Hill|AL,Talladega,33.445,-86.224,m
+Cast Iron Building|NY,New York,40.733,-73.992,
+Cast Lake|OR,Clackamas,45.350,-121.837,l
+Cast and Blast Pond|CT,Hartford,41.865,-72.564,l
+Cast and Blast Pond Dam|CT,Hartford,41.863,-72.565,d
+Casta Del Sol Golf Course|CA,Orange,33.619,-117.648,
+Casta Line Trout Farms|VA,Augusta,38.037,-79.380,
+Castac Lake|CA,Kern,34.835,-118.843,l
+Castagnasso Farm|CA,Sonoma,38.294,-122.454,
+Castagne|MT,Carbon,45.344,-109.318,
+Castagne Cemetery|MT,Carbon,45.338,-109.310,g
+Castaic Dam Heliport|CA,Los Angeles,34.517,-118.600,a
+Castaic Elementary School|CA,Los Angeles,34.471,-118.631,s
+Castaic Forest Patrol Station|CA,Los Angeles,34.464,-118.617,
+Castaic Lagoon|CA,Los Angeles,34.505,-118.610,l
+Castaic Lake|CA,Los Angeles,34.526,-118.599,l
+Castaic Lake Dam|CA,Los Angeles,34.519,-118.607,d
+Castaic Lake State Recreation Area|CA,Los Angeles,34.535,-118.612,p
+Castaic Middle School|CA,Los Angeles,34.471,-118.641,s
+Castaic Mine|CA,Ventura,34.686,-118.886,n
+Castaic Powerplant|CA,Los Angeles,34.587,-118.656,
+Castaic Shopping Center|CA,Los Angeles,34.497,-118.622,
+Castaic Tunnel Number One|CA,Los Angeles,34.502,-118.600,v
+Castalia|IA,Winneshiek,43.112,-91.676,;SD,Charles Mix,43.371,-99.085,x;SD,Charles Mix,43.374,-98.964,
+Castalia Cemetery|OH,Erie,41.396,-82.801,g;SD,Charles Mix,43.374,-98.964,g;SD,Charles Mix,43.384,-98.997,g
+Castalia City Park|IA,Winneshiek,43.112,-91.676,p
+Castalia Fire Department|IA,Winneshiek,43.112,-91.677,
+Castalia Missionary Baptist Church|TN,Shelby,35.103,-89.994,c
+Castalia Quarry Reserve|OH,Erie,41.383,-82.830,p
+Castalia School|SD,Charles Mix,43.384,-98.994,s
+Castalia Trout Club|OH,Erie,41.409,-82.806,
+Castalia Village Police Department|OH,Erie,41.400,-82.807,
+Castalia Volunteer Fire Department|NC,Nash,36.081,-78.058,;NC,Nash,36.091,-77.991,
+Castalian Springs United Methodist Church|TN,Sumner,36.394,-86.309,c
+Castamba Theater|OH,Richland,40.881,-82.661,x
+Castana|IA,Monona,42.075,-95.912,x
+Castana City Hall|IA,Monona,42.074,-95.909,
+Castana Community Church|IA,Monona,42.074,-95.909,c
+Castana Elementary School|IA,Monona,42.076,-95.906,s
+Castana Fire and Rescue|IA,Monona,42.074,-95.909,
+Castana Grain Company Elevator|IA,Monona,42.074,-95.909,
+Castanea Church|NC,Gaston,35.393,-81.011,c
+Castanea Church Cemetery|NC,Gaston,35.392,-81.010,g
+Castanea Fire Company Station 3|PA,Clinton,41.126,-77.430,
+Castaneda Elementary School|TX,Hidalgo,26.245,-98.252,s
+Castaneda Hills|AZ,Mohave,34.421,-113.962,m
+Castaneda Hotel Historic Site|NM,San Miguel,35.594,-105.218,
+Castaneda Peak|AZ,Mohave,34.432,-113.961,m
+Castangetta Halfway House|ID,Owyhee,43.015,-116.709,
+Castanis Lake|MO,Crawford,38.051,-91.406,l
+Castanis Lake Dam|MO,Crawford,38.050,-91.405,d
+Castano de Sosas Route Historical Marker|NM,Chaves,33.394,-104.523,p;NM,Roosevelt,33.947,-103.657,p
+Castastrophe Mine|CO,Boulder,40.006,-105.411,n
+Castaway Point|FL,Brevard,28.040,-80.580,
+Castaways Yacht Club|NY,Westchester,40.895,-73.776,u
+Castay Shopping Center|LA,Jefferson,29.962,-90.154,
+Caste School|VT,Essex,44.444,-71.911,sx
+Castee Cemetery|KY,Jackson,37.327,-83.940,g
+Casteel Cemetery|AR,Baxter,36.063,-92.233,g;AR,Lee,34.902,-90.701,g;GA,Union,34.929,-84.051,g;KY,Laurel,37.255,-84.128,g
+Casteel Church|GA,Cobb,33.943,-84.664,c
+Casteel Hollow|AR,Lee,34.733,-90.705,b
+Casteel Lake|GA,Gwinnett,34.063,-84.038,l;OK,Bryan,33.938,-96.253,l
+Casteel Lake Dam|GA,Gwinnett,34.062,-84.037,d;OK,Bryan,33.938,-96.255,d
+Casteel Pond Number One Dam D-2835|SC,Greenville,35.133,-82.457,d
+Casteel Pond Number Three Dam D-2836|SC,Greenville,35.137,-82.457,d
+Casteel School|MO,Nodaway,40.366,-94.759,sx
+Casteen Cemetery|IL,Brown,39.895,-90.676,g
+Castek Cemetery|IA,Johnson,41.847,-91.774,g
+Castek Park|IA,Johnson,41.851,-91.692,p
+Castel Grisch Winery|NY,Schuyler,42.397,-76.901,
+Castelanelli Brothers Dairy|CA,San Joaquin,38.089,-121.321,
+Castelar Elementary School|CA,Los Angeles,34.065,-118.240,s;NE,Douglas,41.238,-95.940,s
+Castelar United Presbyterian Church|NE,Douglas,41.234,-95.938,c
+Castell Crossing|AR,St. Francis,34.985,-90.683,
+Castell Volunteer Fire Department|TX,Llano,30.702,-98.957,
+Castella Fire Protection District|CA,Shasta,41.143,-122.317,
+Castellammare Mesa|CA,Los Angeles,34.045,-118.561,m
+Castellani Art Museum|NY,Niagara,43.137,-79.037,
+Castelle Farm|WI,Barron,45.405,-92.094,
+Castelli's Marina|NY,Cayuga,42.840,-76.696,u
+Castello Di Borghese Vineyards|NY,Suffolk,41.018,-72.506,
+Castello Hammock Park|FL,Miami-Dade,25.560,-80.455,p
+Castenholtz Park|MI,Muskegon,43.324,-86.266,p
+Caster Hall|IL,Winnebago,42.271,-89.017,
+Caster Ranch|WY,Laramie,41.605,-104.981,
+Casterisan Farms|CA,Kern,35.262,-119.043,
+Casterlin Elementary School|CA,Humboldt,40.241,-123.623,s
+Casterline Cemetery|OH,Trumbull,41.323,-80.729,g
+Casterline Hill|PA,Wyoming,41.602,-75.756,m
+Casterline Lake|FL,Columbia,30.212,-82.722,l
+Casters Trail|VA,Franklin,36.853,-79.852,t
+Castetter Hall|NM,Bernalillo,35.084,-106.619,
+Castile Baptist Church|NY,Wyoming,42.617,-78.068,c
+Castile Center|NY,Wyoming,42.659,-78.033,
+Castile Christian Academy|NY,Wyoming,42.632,-78.056,s
+Castile Falls|WA,Yakima,46.255,-121.241,f
+Castile Fire Department|NY,Wyoming,42.633,-78.048,
+Castile High School|NY,Wyoming,42.636,-78.051,sx
+Castile Hill|TX,Culberson,31.856,-104.279,m
+Castile Mountain|NV,Elko,41.281,-116.277,m
+Castile Ranch|TX,Culberson,31.766,-104.394,
+Castile Sanitarium|NY,Wyoming,42.631,-78.051,hx
+Castile United Church of Christ|NY,Wyoming,42.634,-78.049,c
+Castile Windmill|NE,Sioux,42.213,-103.956,
+Castilia|VA,Albemarle,38.059,-78.329,
+Castilian Towers|NY,Bronx,40.842,-73.925,
+Castille Elementary School|CA,Orange,33.614,-117.658,s
+Castille Field|LA,St. Martin,30.243,-91.869,a
+Castille Park|CA,Orange,33.617,-117.658,p
+Castilleja Lake|CO,La Plata,37.566,-107.579,l
+Castilleja School|CA,Santa Clara,37.439,-122.151,s
+Castillero Middle School|CA,Santa Clara,37.220,-121.879,s
+Castillo|NM,Colfax,36.557,-104.068,
+Castillo Day Care Center|FL,Miami-Dade,25.926,-80.285,
+Castillo Del Rey|TX,Dallas,32.907,-96.730,c
+Castillo Lake|NM,McKinley,35.954,-107.602,l
+Castillo Tank|NM,Catron,33.959,-108.548,l;TX,Webb,27.575,-99.226,l
+Castillo de San Marcos National Monument|FL,St. Johns,29.898,-81.312,p
+Castillon Plaza|MO,St. Louis,38.682,-90.476,
+Castillons Arcade Plaza|MO,St. Louis,38.682,-90.476,
+Castilo Island|MO,St. Charles,38.677,-90.703,ix
+Castine Church of the Brethren|OH,Darke,39.931,-84.622,c
+Castine Community Hospital|ME,Hancock,44.391,-68.797,h
+Castine Farms|NY,Clinton,44.745,-73.549,
+Castine Fire Rescue Department|ME,Hancock,44.386,-68.802,
+Castine Golf Club|ME,Hancock,44.393,-68.804,
+Castine Harbor|ME,Hancock,44.383,-68.799,b
+Castine Historic District|ME,Hancock,44.391,-68.804,p
+Castine Regional Sewage Treatment Plant|LA,St. Tammany,30.371,-90.018,
+Castine Town Cemetery|ME,Hancock,44.396,-68.795,g
+Castine Town Dock|ME,Hancock,44.387,-68.796,
+Castine Unitarian Church|ME,Hancock,44.391,-68.798,c
+Castine United Methodist Church|OH,Darke,39.933,-84.624,c
+Castine Yacht Club|ME,Hancock,44.391,-68.798,
+Casting Mine|NV,Lyon,38.947,-119.277,n
+Casting of Lots Site|UT,Iron,38.051,-113.246,
+Castle|OR,Morrow,45.829,-119.836,;OR,Umatilla,45.839,-119.836,x;WV,Wyoming,37.640,-81.499,
+Castle Academy|TX,Harris,29.733,-95.352,s
+Castle Academy Elementary School|NJ,Camden,39.867,-75.054,s
+Castle Air Force Base|CA,Merced,37.379,-120.567,x
+Castle Air Museum|CA,Merced,37.367,-120.578,
+Castle Airport|CA,Merced,37.373,-120.566,a
+Castle Baseball Diamond|NY,Saratoga,43.094,-73.806,p
+Castle Bluff Park|IA,Black Hawk,42.511,-92.383,p
+Castle Bridge|NC,Burke,35.780,-81.524,r
+Castle Butte|AZ,Navajo,35.327,-110.404,m;AZ,Santa Cruz,31.538,-110.789,m;CA,Kern,35.114,-117.878,m;ID,Idaho,46.434,-115.220,m;ID,Owyhee,43.101,-116.269,m;MT,Fergus,46.973,-109.402,m;MT,Garfield,47.113,-107.703,m;MT,Garfield,47.407,-107.031,m;MT,Rosebud,46.376,-106.803,m;MT,Sweet Grass,45.644,-110.036,m;MT,Valley,47.825,-107.388,m;MT,Yellowstone,46.141,-107.950,m;ND,Morton,46.494,-100.650,m;NV,White Pine,38.886,-114.190,m;SD,Perkins,45.939,-102.526,m;UT,San Juan,37.314,-109.854,m;UT,San Juan,37.731,-110.445,m;WA,Lewis,46.484,-121.721,m
+Castle Butte Camp|ID,Idaho,46.404,-115.191,
+Castle Butte Cemetery|MT,Yellowstone,46.172,-107.925,g
+Castle Butte School|MT,Fergus,46.993,-109.407,sx
+Castle Butte Tank|AZ,Gila,33.938,-110.859,l
+Castle Buttes|AZ,Coconino,36.181,-111.160,m
+Castle Cemetery|KY,Johnson,37.866,-82.790,g;KY,Knox,36.911,-83.820,g;MT,Meagher,46.438,-110.662,g;OK,Okfuskee,35.460,-96.388,g;SC,Charleston,32.881,-80.102,g;VA,Russell,36.834,-82.267,g;VA,Scott,36.745,-82.378,g;VA,Scott,36.769,-82.401,g;VA,Scott,36.791,-82.449,g;VT,Chittenden,44.512,-72.958,g;VT,Orleans,44.948,-72.007,g
+Castle Cliffs Campground|UT,Duchesne,40.513,-110.856,
+Castle Clinton|NY,New York,40.703,-74.017,
+Castle Clinton National Monument|NY,New York,40.703,-74.017,p
+Castle College Library|NH,Rockingham,42.812,-71.267,
+Castle Cove|AZ,Mohave,35.548,-114.656,b;AZ,Mohave,36.061,-114.722,b
+Castle Crag|CT,New London,41.560,-72.841,
+Castle Crags State Park|CA,Shasta,41.171,-122.352,p
+Castle Crags Wilderness|CA,Siskiyou,41.197,-122.376,
+Castle Craig|CT,New Haven,41.557,-72.836,p;VA,Campbell,37.183,-79.201,
+Castle Creek Cabin|AZ,Yavapai,34.187,-112.208,
+Castle Creek Campground|CA,Shasta,41.154,-122.370,;CO,Pitkin,39.059,-106.798,;ID,Idaho,45.828,-115.968,
+Castle Creek Cow Camp|CO,Gunnison,38.764,-107.135,
+Castle Creek Dam|UT,Kane,37.522,-112.524,d
+Castle Creek Golf Club|MI,Lapeer,43.100,-83.142,
+Castle Creek Marsh|WA,Cowlitz,46.247,-122.271,qx
+Castle Creek Ponds|CO,Eagle,39.792,-106.854,l
+Castle Creek Reservoir|UT,Kane,37.518,-112.522,l
+Castle Creek School|ID,Owyhee,43.023,-116.328,s;MT,Fergus,46.945,-109.369,sx
+Castle Creek Trail|AZ,Yavapai,34.176,-112.239,t;OR,Klamath,42.914,-122.204,t
+Castle Creek Wilderness|AZ,Yavapai,34.194,-112.265,
+Castle Creek Work Center|ID,Idaho,45.831,-115.968,
+Castle Dale City Cemetery|UT,Emery,39.221,-111.020,g
+Castle Dale Elementary School|UT,Emery,39.221,-111.016,s
+Castle Dale Fire Department|UT,Emery,39.213,-111.019,
+Castle Dam|CO,Eagle,39.817,-106.604,d
+Castle Day Care|NY,Richmond,40.634,-74.121,
+Castle Dome|AZ,Cochise,31.562,-109.478,m;AZ,Maricopa,33.530,-111.194,m;AZ,Pima,31.778,-110.793,m;CA,San Bernardino,34.729,-115.379,m;CA,Shasta,41.175,-122.327,m;NM,Catron,34.304,-108.050,m;UT,Washington,37.266,-112.971,m
+Castle Dome Army Heliport|AZ,Yuma,33.017,-114.268,a
+Castle Dome Concentrator|AZ,Gila,33.409,-110.954,
+Castle Dome Middle School|AZ,Yuma,32.686,-114.489,s
+Castle Dome Mine|AZ,Gila,33.408,-110.955,n;AZ,Yuma,33.040,-114.175,n
+Castle Dome Peak|AZ,Yuma,33.085,-114.143,m
+Castle Dome Ranch|AZ,Cochise,31.537,-109.452,
+Castle Elementary School|MN,Washington,45.020,-92.970,s
+Castle Family Pioneer Cemetery|NY,Monroe,43.244,-77.785,g
+Castle Farm|VA,New Kent,37.588,-77.074,
+Castle Fin Station|PA,York,39.764,-76.356,
+Castle Francis Island|NY,Jefferson,44.281,-76.026,i
+Castle Gap|TX,Lampasas,31.376,-98.309,w;TX,Upton,31.298,-102.290,w
+Castle Gap Park|TX,Upton,31.296,-102.295,p
+Castle Garden Cemetery|PA,Cameron,41.331,-78.143,g
+Castle Garden Mesa|NM,Lincoln,33.789,-105.728,m
+Castle Gardens Park|MI,Wayne,42.389,-83.424,p
+Castle Gate Cemetery|UT,Carbon,39.732,-110.851,g
+Castle Gate Mine Number 1|UT,Carbon,39.731,-110.871,n
+Castle Gate Mine Number 2|UT,Carbon,39.731,-110.852,n
+Castle Gate Mine Number 4|UT,Carbon,39.732,-110.852,n
+Castle Gatehouse|DC,District of Columbia,38.916,-77.095,
+Castle Grove Baptist Cemetery|IA,Jones,42.267,-91.293,g
+Castle Gulch Mine|CO,Boulder,40.116,-105.388,n
+Castle Gymnasium|OH,Seneca,41.117,-83.167,
+Castle Hall Plantation|SC,Beaufort,32.655,-80.839,
+Castle Haven Point|MD,Dorchester,38.629,-76.170,
+Castle Hayne Quarry|NC,New Hanover,34.367,-77.866,n
+Castle Heights Church|AL,Jefferson,33.698,-86.762,c
+Castle Heights Elementary School|CA,Los Angeles,34.038,-118.398,s;UT,Carbon,39.612,-110.784,s
+Castle Heights Junior High School|SC,York,34.913,-81.006,s
+Castle Heights Memorial Gardens|AL,Jefferson,33.696,-86.761,g
+Castle Heights Military Academy|TN,Wilson,36.213,-86.306,sx
+Castle Heliport|CA,Riverside,33.788,-117.231,a
+Castle High School|IN,Warrick,37.994,-87.378,s
+Castle Highlands Golf Course|MN,Beltrami,47.611,-94.756,
+Castle Hill|CA,Contra Costa,37.861,-122.053,m;MA,Essex,42.489,-71.044,m;MA,Essex,42.685,-70.780,m;MA,Hampshire,42.360,-72.879,m;MA,Norfolk,42.208,-71.308,m;MA,Worcester,42.091,-71.675,m;ME,Aroostook,46.739,-68.224,m;NH,Sullivan,43.445,-72.207,m;NY,Orange,41.384,-74.538,m;RI,Newport,41.463,-71.361,m;RI,Newport,41.465,-71.361,;VA,Albemarle,38.085,-78.298,m;VA,Albemarle,38.086,-78.298,;VA,Augusta,38.348,-79.097,m;VT,Rutland,43.754,-73.103,m;VT,Windham,42.867,-72.891,m
+Castle Hill Branch New York Public Library|NY,Bronx,40.826,-73.850,
+Castle Hill Cemetery|IN,Greene,39.010,-86.993,g;ME,Aroostook,46.734,-68.180,g
+Castle Hill Coast Guard Station|RI,Newport,41.461,-71.356,
+Castle Hill Cove|RI,Newport,41.465,-71.359,b
+Castle Hill Elementary School|AL,Tuscaloosa,33.198,-87.507,sx;FL,Broward,26.159,-80.211,s
+Castle Hill Elementary School Annex|FL,Broward,26.144,-80.213,s
+Castle Hill Farm|OH,Miami,40.057,-84.063,
+Castle Hill Jewish Center|NY,Bronx,40.817,-73.848,c
+Castle Hill Light|RI,Newport,41.462,-71.363,
+Castle Hill Little League Park|NY,Bronx,40.833,-73.845,p
+Castle Hill Park|IA,Black Hawk,42.519,-92.403,p;NY,Bronx,40.811,-73.847,p
+Castle Hill Point|NY,Bronx,40.811,-73.847,
+Castle Hill School|IA,Black Hawk,42.508,-92.387,s;NY,Bronx,40.823,-73.849,s
+Castle Hill Ski Area|MT,Fergus,46.950,-109.381,
+Castle Hills Christian Church|TX,Bexar,29.520,-98.527,c
+Castle Hills Elementary School|DE,New Castle,39.682,-75.567,s;TX,Bexar,29.520,-98.519,s
+Castle Hills Fire Department|TX,Bexar,29.523,-98.520,
+Castle Hills First Baptist Church|TX,Bexar,29.536,-98.525,c
+Castle Hills First Baptist Church School|TX,Bexar,29.536,-98.525,s
+Castle Hills Learning Center|TX,Bexar,29.538,-98.506,
+Castle Hills Learning Center and Day Care Center|TX,Bexar,29.538,-98.506,
+Castle Hills Police Department|TX,Bexar,29.522,-98.521,
+Castle Hot Springs Station|AZ,Maricopa,33.850,-112.622,
+Castle House|IA,Fayette,42.749,-91.671,
+Castle Industrial Park|OH,Warren,39.333,-84.346,
+Castle Island|MA,Suffolk,42.338,-71.011,;ME,Kennebec,44.512,-69.909,i;ME,Sagadahoc,43.887,-69.744,i;ME,Sagadahoc,43.901,-69.783,i;MI,Keweenaw,47.922,-88.820,i;OH,Fairfield,39.902,-82.516,i;RI,Bristol,41.654,-71.286,i;WA,San Juan,48.421,-122.822,i
+Castle Junior College|NH,Rockingham,42.812,-71.267,s
+Castle Knob|NM,Grant,32.855,-108.152,m;WV,Pendleton,38.617,-79.439,m
+Castle Lake|AZ,Coconino,36.343,-112.304,l;CA,Madera,37.670,-119.120,l;CA,Siskiyou,41.227,-122.383,l;CO,Boulder,40.229,-105.634,l;FL,Putnam,29.540,-81.662,l;FL,Volusia,28.880,-81.239,l;GA,Cobb,33.783,-84.532,l;ID,Custer,44.046,-114.577,l;ID,Teton,43.652,-111.383,l;IN,Henry,39.850,-85.508,l;MI,Gogebic,46.315,-89.075,l;MT,Carbon,45.052,-109.658,l;MT,Flathead,48.122,-113.412,l;MT,Meagher,46.440,-110.713,l;MT,Park,45.141,-110.612,l;NE,Cherry,42.097,-101.863,l;NV,Elko,40.568,-115.399,l;TX,Bandera,29.781,-98.946,l;UT,Duchesne,40.722,-110.876,l;UT,Summit,40.671,-111.125,l;UT,Summit,40.815,-110.413,l;WA,Cowlitz,46.250,-122.275,l;WA,Grant,47.599,-119.308,q
+Castle Lake Campground|CA,Siskiyou,41.235,-122.380,
+Castle Lake Dam|GA,Cobb,33.783,-84.532,d;MO,Callaway,38.945,-92.117,d;TX,Bandera,29.780,-98.947,d
+Castle Lake Nordic Center|CA,Siskiyou,41.240,-122.378,
+Castle Lake Ranch Volunteer Fire Department|TX,Bandera,29.782,-98.950,
+Castle Lake School|CA,Riverside,33.684,-117.357,s
+Castle Lake Trail|CA,Siskiyou,41.224,-122.353,t
+Castle Lakes|CO,Boulder,40.220,-105.631,l;CO,Hinsdale,37.910,-107.346,l;ID,Lemhi,44.798,-114.374,l
+Castle Lakes Airport|CO,Hinsdale,37.909,-107.351,a
+Castle Lightning|VA,Richmond (city),37.532,-77.428,x
+Castle Mall|DE,New Castle,39.659,-75.737,
+Castle Manor Sewerage Pumping Station|LA,Orleans,30.024,-89.987,
+Castle Marina Airport|MD,Queen Anne's,38.985,-76.291,ax
+Castle Meadow|VT,Bennington,42.936,-73.020,q
+Castle Mine|CA,San Bernardino,34.647,-115.602,n
+Castle Mound|WI,Jackson,44.280,-90.821,m
+Castle Mound Country Club|WI,La Crosse,44.034,-91.290,
+Castle Mound Pine Forest State Natural Area|WI,Jackson,44.280,-90.822,p
+Castle Mound Recreation Area|WI,Jackson,44.281,-90.830,p
+Castle Mountain|CA,Fresno,35.939,-120.340,m;CO,Larimer,40.390,-105.550,m;CO,Park,38.805,-105.429,m;MT,Carbon,45.100,-109.634,m;MT,Meagher,46.461,-110.712,m;NH,Coos,44.761,-71.485,m;NV,Eureka,39.387,-116.083,m;TX,Bell,31.150,-97.714,m;TX,Brewster,30.093,-102.919,m;TX,Burnet,30.547,-98.342,m;TX,Upton,31.303,-102.291,m;UT,Tooele,39.951,-113.141,m;WA,Pierce,46.987,-121.462,m;WV,Hampshire,39.394,-78.419,m;WV,Pendleton,38.646,-79.418,m
+Castle Mountain Mine|NV,Lander,39.508,-117.003,n
+Castle Mountain Trail|WA,Pierce,46.994,-121.455,t
+Castle Mountains|AZ,Pima,32.409,-112.231,m
+Castle Mountains National Monument|CA,San Bernardino,35.228,-115.126,p
+Castle Museum of Saginaw County History|MI,Saginaw,43.431,-83.936,
+Castle Neck|MA,Essex,42.683,-70.766,
+Castle Neck River Marshes|MA,Essex,42.660,-70.777,q
+Castle Number 1 Dam|CO,Gunnison,38.613,-107.481,d
+Castle Number 3 Dam|CO,Gunnison,38.602,-107.497,d
+Castle Number 4 Dam|CO,Hinsdale,37.855,-107.254,d
+Castle Number 4 Reservoir|CO,Hinsdale,37.851,-107.255,l
+Castle Number Four Mine|CO,La Plata,37.269,-107.939,n
+Castle Number Two Mine|CO,La Plata,37.270,-107.936,n
+Castle Park|MI,Midland,43.636,-84.227,p;MN,Polk,47.774,-96.620,p;PA,Lancaster,40.069,-76.561,p;TX,Nueces,27.655,-97.299,p
+Castle Park High School|CA,San Diego,32.607,-117.052,s
+Castle Park Middle School|CA,San Diego,32.606,-117.060,s
+Castle Park Senior High School|CA,San Diego,32.614,-117.057,s
+Castle Park Shopping Center|GA,Lowndes,30.860,-83.279,
+Castle Park-Otay Branch Chula Vista Public Library|CA,San Diego,32.598,-117.065,
+Castle Pass|CA,Nevada,39.358,-120.365,w;CO,Gunnison,38.769,-107.193,w;WA,Okanogan,48.957,-120.781,w
+Castle Path|NH,Coos,44.319,-71.333,t
+Castle Peak|AZ,Gila,33.949,-110.838,m;AZ,Mohave,36.184,-113.568,m;CA,Fresno,36.987,-118.863,m;CA,Madera,37.185,-119.442,m;CA,Mendocino,39.952,-123.123,m;CA,Napa,38.397,-122.278,m;CA,Nevada,39.366,-120.352,m;CO,Eagle,39.773,-106.834,m;CO,Mesa,39.271,-108.095,m;CO,Pitkin,39.010,-106.861,m;ID,Clark,44.492,-112.049,m;ID,Custer,44.031,-113.591,m;NV,Esmeralda,38.090,-117.747,m;NV,Storey,39.406,-119.645,m;SD,Pennington,44.088,-103.723,m;TX,Lampasas,31.352,-98.296,m;TX,Randall,34.937,-101.694,m;TX,Taylor,32.367,-100.000,m;UT,Duchesne,40.055,-110.016,m;UT,Summit,40.669,-111.130,m;WA,Cowlitz,46.247,-122.297,m;WA,Okanogan,48.982,-120.862,m;WA,Pierce,46.948,-121.850,m
+Castle Peak Campground|SD,Pennington,44.079,-103.728,
+Castle Peak Heliport|CO,Eagle,39.700,-106.768,a
+Castle Peak Mine|NV,Esmeralda,38.085,-117.747,n;NV,Storey,39.409,-119.650,n;UT,Duchesne,40.056,-110.011,n
+Castle Peak Park|CA,Los Angeles,34.207,-118.654,p
+Castle Peaks|CA,San Bernardino,35.375,-115.157,m
+Castle Pinckney|SC,Charleston,32.774,-79.911,
+Castle Place|NV,Elko,41.434,-116.908,
+Castle Point|CA,El Dorado,38.704,-120.120,m;MD,Kent,39.358,-76.025,;NJ,Hudson,40.748,-74.023,;NV,Nye,36.897,-116.463,;NY,Yates,42.578,-76.916,;OR,Klamath,42.875,-122.243,m
+Castle Point Park|NJ,Hudson,40.746,-74.022,p
+Castle Pointe at Baywinde|NY,Monroe,43.193,-77.512,
+Castle Ranch|NE,Cherry,42.099,-101.882,
+Castle Reef|MT,Teton,47.662,-112.703,m
+Castle Reservoir|CO,Eagle,39.833,-106.598,l;WY,Washakie,43.965,-107.514,l
+Castle Reservoir Number 1|CO,Gunnison,38.614,-107.478,l
+Castle Reservoir Number 3|CO,Gunnison,38.603,-107.495,l
+Castle Rock|AL,DeKalb,34.436,-85.704,m;AZ,La Paz,34.256,-114.125,m;AZ,Santa Cruz,31.383,-111.102,m;AZ,Yavapai,34.161,-112.365,m;AZ,Yavapai,34.639,-112.903,m;CA,Butte,39.742,-121.684,m;CA,Del Norte,41.762,-124.250,i;CA,El Dorado,38.826,-120.731,m;CA,Los Angeles,33.034,-118.614,i;CA,Monterey,36.375,-121.909,i;CA,San Bernardino,34.231,-116.962,m;CA,San Bernardino,34.268,-114.778,m;CA,Santa Barbara,34.055,-120.437,i;CA,Santa Cruz,37.228,-122.096,m;CA,Sonoma,38.743,-122.754,m;CA,Tulare,36.177,-118.459,m;CA,Tulare,36.423,-119.090,m;CA,Tuolumne,38.248,-119.838,m;CO,Chaffee,38.828,-105.980,m;CO,Douglas,39.379,-104.856,m;CO,Garfield,39.447,-108.439,m;CO,La Plata,37.601,-107.831,m;CO,Mesa,39.285,-108.282,m;CT,Hartford,41.656,-72.936,m;CT,New Haven,41.389,-73.080,m;GA,Dade,34.963,-85.584,m;ID,Boise,43.852,-116.106,m;ID,Bonneville,43.281,-111.567,m;ID,Clearwater,46.652,-115.528,;ID,Custer,43.916,-113.992,m;ID,Shoshone,46.988,-116.042,m;MA,Essex,42.422,-70.907,i;MA,Essex,42.499,-70.834,;ME,Sagadahoc,43.889,-69.743,i;MI,Mackinac,45.911,-84.743,m;MT,Big Horn,45.659,-107.162,m;MT,Cascade,47.115,-111.577,m;MT,Flathead,47.967,-114.835,m;MT,Lewis and Clark,45.466,-112.256,n;MT,Powder River,45.285,-105.414,m;MT,Powder River,45.409,-105.711,m;MT,Powder River,45.762,-105.893,m;MT,Ravalli,45.717,-114.467,m;MT,Roosevelt,48.489,-105.609,m;MT,Sanders,47.676,-115.324,m;NE,Banner,41.642,-103.518,m;NE,Scotts Bluff,41.737,-103.471,m;NM,Catron,34.156,-108.554,m;NM,Luna,32.156,-107.614,m;NV,Clark,36.397,-115.251,m;NV,Nye,38.102,-116.467,m;NY,Putnam,41.367,-73.935,m;OR,Clatsop,45.806,-123.983,i;OR,Curry,42.857,-124.548,i;OR,Jefferson,44.637,-121.575,m;OR,Lake,42.025,-120.726,m;OR,Malheur,44.021,-118.183,m;OR,Tillamook,45.180,-123.821,;TX,Jeff Davis,30.446,-103.816,m;UT,Cache,41.750,-111.772,m;UT,Garfield,37.542,-112.520,m;UT,San Juan,37.033,-110.073,m;UT,Tooele,40.845,-112.498,m;UT,Weber,41.174,-112.344,m;VA,Albemarle,37.950,-78.727,m;WA,Chelan,48.257,-120.693,m;WA,Douglas,48.050,-119.710,m;WA,Garfield,46.589,-117.357,m;WA,Grant,47.877,-119.087,m;WA,Klickitat,46.028,-120.820,m;WA,Stevens,48.460,-117.830,m;WI,Juneau,43.921,-90.258,m;WI,Monroe,44.152,-90.522,m;WV,Grant,38.925,-79.238,m;WY,Albany,41.079,-106.292,m;WY,Carbon,41.728,-106.258,m;WY,Converse,42.391,-105.355,m;WY,Johnson,43.622,-106.875,m;WY,Natrona,43.356,-106.251,m;WY,Park,44.383,-109.321,m;WY,Sublette,42.468,-110.044,m
+Castle Rock 2WP724 Dam|WI,Adams,43.866,-89.955,d
+Castle Rock Adventist Hospital|CO,Douglas,39.405,-104.884,h
+Castle Rock Ambulance Services|WY,Sweetwater,41.508,-109.478,
+Castle Rock Bay|AZ,Mohave,34.564,-114.395,b
+Castle Rock Beach|CA,Los Angeles,34.041,-118.563,e
+Castle Rock Butte|SD,Butte,45.010,-103.454,m
+Castle Rock Camp|CO,Larimer,40.998,-105.053,
+Castle Rock Campground|ID,Elmore,43.411,-115.395,;MT,Stillwater,45.471,-109.741,;UT,Sevier,38.554,-112.355,
+Castle Rock Christian Fellowship Baptist Church|CA,San Bernardino,34.078,-117.280,c
+Castle Rock Church|WI,Grant,43.037,-90.552,c
+Castle Rock Community Church|LA,Orleans,29.941,-90.080,c
+Castle Rock Convalescent Center|WY,Sweetwater,41.529,-109.466,h
+Castle Rock County Park|WI,Adams,43.908,-89.940,p;WI,Juneau,43.888,-89.976,p
+Castle Rock Dam|AZ,Yuma,33.046,-114.077,d;CO,Huerfano,37.594,-104.755,d
+Castle Rock Elementary School|CA,Los Angeles,33.972,-117.843,s;CA,Shasta,41.143,-122.317,s;CA,Tulare,36.420,-119.102,s;CO,Douglas,39.383,-104.848,s;WA,Cowlitz,46.271,-122.905,s;WI,Adams,43.825,-89.862,s
+Castle Rock Fairgrounds|WA,Cowlitz,46.275,-122.917,
+Castle Rock Falls|CA,Santa Cruz,37.226,-122.106,f
+Castle Rock Farm|WI,Richland,43.312,-90.386,;WI,Richland,43.338,-90.242,
+Castle Rock Fire Station|OR,Malheur,44.056,-118.187,
+Castle Rock Fire and Rescue Department Station 151 Headquarters|CO,Douglas,39.373,-104.858,
+Castle Rock Fire and Rescue Department Station 152|CO,Douglas,39.370,-104.838,
+Castle Rock Fire and Rescue Department Station 153|CO,Douglas,39.367,-104.806,
+Castle Rock Fire and Rescue Department Station 154|CO,Douglas,39.401,-104.883,
+Castle Rock Fire and Rescue Department Station 155|CO,Douglas,39.418,-104.838,
+Castle Rock Fishing Access Site|MT,Stillwater,45.473,-109.741,
+Castle Rock High School|WA,Cowlitz,46.282,-122.918,s
+Castle Rock Inn Campground|MT,Gallatin,45.592,-111.198,
+Castle Rock Lake|CO,Hinsdale,37.830,-107.266,l;MT,Rosebud,45.893,-106.641,l;WA,Whitman,47.196,-117.655,l;WI,Juneau,43.932,-89.979,l
+Castle Rock Methodist Church|MN,Dakota,44.545,-93.154,c
+Castle Rock Middle School|CO,Douglas,39.410,-104.892,s;WA,Cowlitz,46.272,-122.908,s
+Castle Rock Mine|GA,Dade,34.945,-85.592,n;NV,Esmeralda,38.101,-117.737,n
+Castle Rock Mountain|MT,Carbon,45.099,-109.656,m
+Castle Rock National Wildlife Refuge|CA,Del Norte,41.762,-124.249,p
+Castle Rock Organic Farms|WI,Eau Claire,44.637,-91.257,
+Castle Rock Park|CA,Contra Costa,37.891,-121.993,p
+Castle Rock Point|TN,Marion,35.105,-85.632,
+Castle Rock Police Department|CO,Douglas,39.371,-104.858,;WA,Cowlitz,46.274,-122.910,
+Castle Rock Ranch|CA,San Diego,32.597,-116.469,;WY,Park,44.386,-109.310,
+Castle Rock Ranch Airport|KS,Gove,38.868,-100.163,ax
+Castle Rock Recreation Site|OR,Tillamook,45.179,-123.819,
+Castle Rock Reservoir|CO,Huerfano,37.594,-104.758,l;CO,Montrose,38.516,-108.364,l
+Castle Rock Reservoir Dam|MT,Rosebud,45.895,-106.634,d
+Castle Rock Saddle Dam|MT,Rosebud,45.890,-106.637,d
+Castle Rock School|MO,Osage,38.447,-92.138,s;MT,Petroleum,46.766,-108.242,sx;MT,Rosebud,45.889,-106.817,sx;SD,Pennington,44.031,-103.842,s
+Castle Rock Shores Resort|AZ,La Paz,34.258,-114.145,
+Castle Rock State Park|CA,Santa Cruz,37.232,-122.117,p
+Castle Rock Stock Farm|WI,Richland,43.468,-90.364,
+Castle Rock Swim Club|VA,Roanoke,37.234,-80.038,
+Castle Rock Tank|AZ,Pima,31.529,-111.427,l;AZ,Yuma,33.046,-114.077,l;NM,McKinley,35.693,-107.424,l
+Castle Rock Trail|MT,Flathead,48.003,-114.870,t;MT,Ravalli,45.717,-114.430,t
+Castle Rock Truck Trail|WA,Cowlitz,46.338,-122.986,t
+Castle Rock Valley Cemetery|MN,Dakota,44.579,-93.097,g
+Castle Rock Volunteer Fire Department|SD,Butte,44.965,-103.424,
+Castle Rock/Priest and Nuns Point of Interest|UT,Grand,38.655,-109.366,
+Castle Rocks|AZ,Coconino,36.154,-111.218,m;CA,Plumas,40.083,-121.349,m;CA,Riverside,33.831,-116.715,m;CA,Tulare,36.496,-118.702,m;WI,Juneau,43.661,-90.238,m;WY,Crook,44.487,-104.673,m;WY,Goshen,42.282,-104.234,m;WY,Hot Springs,43.751,-109.042,m
+Castle Rocks State Park|ID,Cassia,42.139,-113.675,p
+Castle Run Church|VA,Russell,36.851,-82.314,c
+Castle School|CA,San Joaquin,37.852,-121.195,s;IL,Crawford,38.869,-87.741,sx;KY,Martin,37.896,-82.555,s;MO,Andrew,39.837,-94.786,s;MT,Meagher,46.441,-110.672,sx;NY,Oswego,43.460,-76.520,sx;OH,Auglaize,40.498,-84.046,sx;PA,Wyoming,41.509,-75.997,s
+Castle Shannon Borough Hall|PA,Allegheny,40.368,-80.009,
+Castle Shannon Police Department|PA,Allegheny,40.368,-80.009,
+Castle Shannon Station|PA,Allegheny,40.366,-80.026,
+Castle Shannon United Methodist Church|PA,Allegheny,40.367,-80.025,c
+Castle Shannon Volunteer Fire Company Station 119|PA,Allegheny,40.366,-80.017,
+Castle Siding|VA,Russell,36.891,-82.324,
+Castle Stevens|NJ,Hudson,40.747,-74.024,
+Castle Street Row|MA,Worcester,42.256,-71.818,
+Castle Tank|AZ,Santa Cruz,31.450,-111.092,l
+Castle Thunder|VA,Richmond (city),37.532,-77.428,x
+Castle Tower|ME,Cumberland,43.819,-70.112,
+Castle Tucker House Museum|ME,Lincoln,44.004,-69.669,
+Castle Valley Cemetery|UT,Grand,38.635,-109.404,g
+Castle Valley Fire Department Station 1|UT,Grand,38.645,-109.385,
+Castle Valley Fire Department Station 2|UT,Grand,38.651,-109.425,
+Castle Valley Overlook|UT,Grand,38.543,-109.312,
+Castle View Church|VA,Franklin,37.037,-80.047,c
+Castle View Elementary School|CA,Riverside,33.938,-117.344,s
+Castle View High School|CO,Douglas,39.413,-104.894,s
+Castle View Memorial Gardens|PA,Lawrence,41.044,-80.353,g
+Castle View Mine|CO,Lake,39.247,-106.273,n
+Castle View Ranch|CO,Eagle,39.380,-106.959,
+Castle Well Airport|AZ,Maricopa,33.864,-112.603,a
+Castle William Light|NY,New York,40.693,-74.020,
+Castle Williams|NY,New York,40.693,-74.020,x
+Castle in Clay|CA,Inyo,35.972,-116.260,
+Castle of the Chama Historic Site|NM,Rio Arriba,36.373,-106.867,
+Castlebay Lane Elementary School|CA,Los Angeles,34.294,-118.548,s
+Castleberry Airport|MT,Carter,45.910,-104.577,a
+Castleberry Baptist Church|TX,Tarrant,32.778,-97.472,c
+Castleberry Bridge|GA,Lumpkin,34.473,-84.037,r
+Castleberry Cemetery|MS,DeSoto,34.987,-89.774,g;MS,Itawamba,34.448,-88.365,g;TX,Runnels,31.840,-100.191,g
+Castleberry Church of Christ|TX,Tarrant,32.776,-97.397,c
+Castleberry Dam|TX,Angelina,31.330,-94.524,d
+Castleberry Elementary School|AR,Jackson,35.609,-91.263,s;TX,Tarrant,32.777,-97.399,s
+Castleberry General Baptist Church|KY,Christian,37.089,-87.559,c
+Castleberry High School|TX,Tarrant,32.763,-97.391,s
+Castleberry Hill Historic District|GA,Fulton,33.749,-84.403,p
+Castleberry Independent School District Police Department|TX,Tarrant,32.777,-97.399,
+Castleberry Lake|TX,Angelina,31.330,-94.524,l
+Castleberry Memorial Chapel|AL,Elmore,32.746,-86.038,c
+Castleberry Memorial Congregational Church|AL,Elmore,32.625,-86.029,c
+Castleberry Park|AL,Elmore,32.631,-86.029,p
+Castleberry Police Department|AL,Conecuh,31.299,-87.022,
+Castleberry Ranch|TX,Hartley,35.742,-102.917,
+Castleberry Ranch Airport|TX,Hartley,35.738,-102.917,ax
+Castleberry Road Baptist Church|GA,Forsyth,34.158,-84.213,c
+Castleberry United Methodist Church|AL,Conecuh,31.299,-87.021,c
+Castleberry Volunteer Fire Department|AL,Conecuh,31.300,-87.021,
+Castlebrook|VA,Albemarle,37.995,-78.725,
+Castlebury Lake|NC,Wake,35.763,-78.938,l
+Castlebury Lake Dam|NC,Chatham,35.762,-78.940,d
+Castlebury School|TX,Tarrant,32.778,-97.399,s
+Castleford Butte|ID,Twin Falls,42.511,-115.029,m
+Castleford City Hall|ID,Twin Falls,42.521,-114.872,
+Castleford Elementary-Middle School|ID,Twin Falls,42.521,-114.875,s
+Castleford Fire District|ID,Twin Falls,42.519,-114.869,
+Castleford School|ID,Twin Falls,42.521,-114.875,s
+Castleford Senior High School|ID,Twin Falls,42.501,-114.875,s
+Castlehill Country Day School|AZ,Pima,32.267,-110.876,s
+Castleholm Farm|WI,Buffalo,44.583,-91.673,
+Castleman - Bruer Cemetery|TN,Rutherford,36.026,-86.574,g
+Castleman Cemetery|KY,Larue,37.641,-85.729,g;TN,Davidson,36.124,-86.592,gx;TN,Davidson,36.132,-86.565,gx;TN,Davidson,36.139,-86.556,gx;TX,Fayette,29.642,-97.128,g
+Castleman Corner Day Care Center|MO,St. Louis (city),38.615,-90.253,
+Castleman Ferry|VA,Clarke,39.124,-77.892,x
+Castleman Run Church|WV,Brooke,40.185,-80.546,c
+Castleman Run Wildlife Management Area|WV,Ohio,40.163,-80.533,p
+Castlemans Ferry Bridge|VA,Clarke,39.124,-77.891,r
+Castlemans Run Lake Dam|WV,Ohio,40.168,-80.533,d
+Castlemont Bible Chapel|CA,Alameda,37.755,-122.161,c
+Castlemont Community of Small Schools|CA,Alameda,37.759,-122.163,s
+Castlemont Elementary School|CA,Santa Clara,37.301,-121.947,s
+Castlemont High School|CA,Alameda,37.760,-122.164,s
+Castlemont Leadership Preparatory High School|CA,Alameda,37.758,-122.163,s
+Castlerock Dam|WY,Niobrara,43.042,-104.402,d
+Castlerock Lodge|OR,Tillamook,45.180,-123.821,
+Castlerock Reservoir|WY,Niobrara,43.042,-104.402,l
+Castles - Stevenson Cemetery|SC,Fairfield,34.552,-81.360,g
+Castles Chapel|MS,Yazoo,32.761,-90.348,c;VA,Augusta,38.116,-79.021,cx
+Castles Pond|SC,Barnwell,33.183,-81.729,lx
+Castleto - Maple Grove - Nashville Ambulance Service|MI,Barry,42.606,-85.093,
+Castleto - Maple Grove - Nashville Fire Department|MI,Barry,42.606,-85.093,
+Castleton|UT,Grand,38.604,-109.318,;WA,Whitman,47.085,-117.802,
+Castleton - On - Hudson Village Hall|NY,Rensselaer,42.527,-73.757,
+Castleton Business Park|IN,Marion,39.924,-86.036,
+Castleton Cemetery|UT,Grand,38.607,-109.320,g
+Castleton Community Volunteer Fire Company|VA,Rappahannock,38.612,-78.107,
+Castleton Creek Corporate Park|IN,Marion,39.915,-86.070,
+Castleton Elementary School|NY,Rensselaer,42.530,-73.747,s
+Castleton Fire Department|NY,Rensselaer,42.529,-73.756,;VT,Rutland,43.613,-73.208,
+Castleton Hill Moravian Church|NY,Richmond,40.614,-74.119,c
+Castleton Hubbardton Elementary School|VT,Rutland,43.620,-73.212,s
+Castleton Mountain|VA,Rappahannock,38.609,-78.091,m
+Castleton Municipal Forest|VT,Rutland,43.663,-73.188,o
+Castleton Plaza|IN,Marion,39.907,-86.058,
+Castleton Pointe Shopping Center|IN,Marion,39.904,-86.077,
+Castleton Police Department|VT,Rutland,43.613,-73.208,
+Castleton Public Library|NY,Rensselaer,42.527,-73.757,
+Castleton Shaft Mine|CO,Clear Creek,39.772,-105.542,n
+Castleton Square Shopping Center|IN,Marion,39.909,-86.064,
+Castleton Technical Center|IN,Marion,39.919,-86.038,
+Castleton Town Hall|VT,Rutland,43.612,-73.177,
+Castleton University|VT,Rutland,43.609,-73.178,s
+Castleton Village Historic District|VT,Rutland,43.611,-73.181,p
+Castleton Village School|VT,Rutland,43.612,-73.178,s
+Castleton Village Shopping Center|IN,Marion,39.905,-86.052,
+Castleton Volunteer Ambulance Service|NY,Rensselaer,42.533,-73.736,
+Castleton-on-Hudson Airport|NY,Rensselaer,42.510,-73.751,ax
+Castleton-on-Hudson Bridge|NY,Albany,42.509,-73.773,r
+Castlevale School|WA,Yakima,46.612,-120.547,s
+Castleview Hospital|UT,Carbon,39.605,-110.833,h
+Castleview Hospital Heliport|UT,Carbon,39.605,-110.836,a
+Castleview Independent Baptist Church|IN,Marion,39.917,-86.032,c
+Castleview Missionary Baptist Church Cemetery|VA,Franklin,37.037,-80.046,g
+Castleview Park|CA,Riverside,33.934,-117.344,p
+Castleville|IA,Buchanan,42.557,-91.762,x
+Castlewood Ambulance District|SD,Hamlin,44.723,-97.030,
+Castlewood Camp|KY,Franklin,37.770,-84.714,;KY,Garrard,37.770,-84.713,
+Castlewood Cemetery|SD,Hamlin,44.718,-97.025,g
+Castlewood Christian School|CO,Douglas,39.403,-104.755,s
+Castlewood City Hall|SD,Hamlin,44.723,-97.030,
+Castlewood Country Club|CA,Alameda,37.634,-121.895,;MN,Washington,45.266,-92.959,
+Castlewood Elementary School|SD,Hamlin,44.725,-97.028,s;VA,Russell,36.871,-82.296,s
+Castlewood Fire Department|SD,Hamlin,44.723,-97.030,
+Castlewood Fire and Rescue Main Station|VA,Russell,36.891,-82.306,
+Castlewood Fire and Rescue Station 2|VA,Russell,36.873,-82.297,
+Castlewood Grange|CO,Arapahoe,39.581,-104.878,
+Castlewood High School|SD,Hamlin,44.725,-97.028,s;VA,Russell,36.872,-82.296,s
+Castlewood Industrial Park|DE,New Castle,39.706,-75.532,
+Castlewood Junior High School|SD,Hamlin,44.725,-97.028,s
+Castlewood Knolls Park|MN,Nobles,43.637,-95.578,p
+Castlewood Park|CA,Solano,38.102,-122.213,p;KY,Fayette,38.055,-84.474,p;VA,Westmoreland,38.231,-76.962,p
+Castlewood Police Department|SD,Hamlin,44.723,-97.031,
+Castlewood Public Library|SD,Hamlin,44.723,-97.030,
+Castlewood Quarry|VA,Russell,36.875,-82.822,n
+Castlewood State Park|MO,St. Louis,38.547,-90.544,p
+Castlewoods Baptist Church|MS,Rankin,32.352,-90.010,c
+Castlewoods Country Club|MS,Rankin,32.354,-90.007,
+Castlio Elementary School|MO,St. Charles,38.727,-90.598,s
+Castner Falls|MT,Cascade,47.305,-111.497,f
+Castner Falls Cemetery|MT,Cascade,47.314,-111.517,g
+Castner Falls School|MT,Cascade,47.307,-111.496,sx
+Castner Park|MT,Cascade,47.383,-110.925,p
+Castner School|ME,Lincoln,44.034,-69.519,s
+Castner Tanks|NM,Otero,32.149,-105.934,l
+Casto - Crane Cemetery|WV,Jackson,38.737,-81.677,g
+Casto Cemetery|WV,Braxton,38.858,-80.578,g;WV,Jackson,38.718,-81.599,g;WV,Jackson,38.765,-81.698,g;WV,Jackson,38.816,-81.669,g
+Casto Dam|CO,Mesa,38.729,-108.676,d
+Casto Mine|CO,Gilpin,39.809,-105.513,n
+Casto Reservoir|CO,Mesa,38.728,-108.671,l
+Castolon Cemetery|TX,Brewster,29.134,-103.510,g
+Castolon Historic District|TX,Brewster,29.142,-103.525,
+Caston Cemetery|MS,Amite,31.154,-90.994,g
+Caston Elementary School|IN,Fulton,40.948,-86.259,s
+Caston Junior-Senior High School|IN,Fulton,40.948,-86.259,s
+Caston Mountain Creek Site 1 Dam|OK,Le Flore,34.988,-94.844,d
+Caston Mountain Creek Site 1 Reservoir|OK,Le Flore,34.988,-94.845,l
+Caston Mountain Creek Site 2 Dam|OK,Le Flore,35.005,-94.834,d
+Caston Mountain Creek Site 2 Reservoir|OK,Le Flore,35.008,-94.835,l
+Caston Mountain Creek Site 3 Dam|OK,Le Flore,34.980,-94.804,d
+Caston Mountain Creek Site 3 Reservoir|OK,Le Flore,34.980,-94.804,l
+Caston Mountain Creek Site 4 Dam|OK,Le Flore,35.033,-95.789,d
+Caston Mountain Creek Site 4 Reservoir|OK,Pittsburg,35.032,-95.789,l
+Caston Mountain Creek Site 5 Dam|OK,Le Flore,35.016,-94.752,d
+Caston Mountain Creek Site 5 Reservoir|OK,Le Flore,35.017,-94.748,l
+Caston Park|SC,Chesterfield,34.695,-79.891,p
+Castonia Farm|ME,Aroostook,47.046,-69.307,
+Castor|MO,Bollinger,37.297,-90.215,
+Castor Baptist Church|LA,Vernon,31.151,-93.196,c
+Castor Bridge|MO,Bollinger,37.132,-90.054,rx
+Castor Cemetery|IA,Pottawattamie,41.412,-95.689,g;MI,Sanilac,43.241,-82.527,g;NY,Oswego,43.584,-76.002,g;OH,Hancock,40.892,-83.604,g;OH,Meigs,39.139,-82.294,g
+Castor Church|LA,Bienville,32.210,-93.149,c
+Castor Corners|NY,Oswego,43.587,-76.004,
+Castor Creek|OR,Washington,45.711,-123.291,x
+Castor Creek Scenic Area|LA,Rapides,31.192,-92.613,p
+Castor Dam|MT,Chouteau,48.127,-110.727,d;MT,Toole,48.388,-111.391,d
+Castor Hall|FL,Hillsborough,28.064,-82.411,
+Castor High School|LA,Bienville,32.251,-93.166,s
+Castor Hill|NY,Oswego,43.650,-75.843,m
+Castor Lake|KY,Ballard,37.162,-89.042,q;LA,Rapides,31.382,-92.747,q;LA,Vernon,31.139,-93.209,l;OK,Cimarron,36.804,-102.371,l;OR,Douglas,43.104,-122.571,l;WA,Okanogan,48.540,-119.561,l
+Castor Lake Dam|LA,Vernon,31.140,-93.210,d
+Castor Landing|LA,Caldwell,32.245,-92.154,
+Castor Peak|WY,Park,44.657,-109.955,m
+Castor Pond|NY,Oswego,43.593,-75.849,l
+Castor River State Forest|MO,Bollinger,37.212,-90.166,o
+Castor Salt Lick|LA,Winn,31.839,-92.364,
+Castor School|LA,Rapides,31.174,-92.646,sx;MO,Daviess,39.844,-94.111,sx
+Castor Ski Trail|NM,Taos,36.594,-105.453,t
+Castor Spring Church|LA,Natchitoches,31.695,-93.333,c
+Castor State Wildlife Management Areas|MN,Polk,47.551,-95.841,p
+Castor Temple|AZ,Coconino,36.129,-112.319,m
+Castor Windmill|TX,Duval,27.271,-98.342,
+Castori Park|CA,Sacramento,38.634,-121.424,p
+Castoria Fire Department and Emergency Medical Services|NC,Greene,35.536,-77.676,
+Castorland Village Wastewater Treatment Plant|NY,Lewis,43.894,-75.509,
+Castorland Volunteer Fire Company|NY,Lewis,43.890,-75.513,
+Castro Corral|OR,Malheur,42.138,-117.369,x
+Castro County Constable's Office|TX,Castro,34.550,-102.312,
+Castro County Courthouse|TX,Castro,34.551,-102.312,
+Castro County Jail|TX,Castro,34.550,-102.312,
+Castro County Sheriff's Office|TX,Castro,34.550,-102.312,
+Castro Elementary School|CA,Contra Costa,37.921,-122.306,s;TX,Hidalgo,26.203,-98.320,s;TX,Hidalgo,26.204,-98.323,s
+Castro Lane School|CA,Kern,35.344,-119.033,s
+Castro Memorial Gardens|TX,Castro,34.528,-102.321,g
+Castro Mine|CA,San Luis Obispo,35.374,-120.708,n
+Castro Park|CA,Contra Costa,37.921,-122.307,p;OH,Franklin,40.082,-82.922,p
+Castro Peak|CA,Los Angeles,34.086,-118.785,m
+Castro Point|CA,Contra Costa,37.937,-122.413,
+Castro Railroad Station|KY,Bell,36.780,-83.666,x
+Castro Ranch|CA,Kern,35.395,-118.687,;ID,Owyhee,42.413,-116.673,
+Castro Table|ID,Owyhee,42.459,-116.695,m
+Castro Valley Adult School|CA,Alameda,37.699,-122.060,s;CA,Alameda,37.708,-122.072,s
+Castro Valley Branch Alameda County Library|CA,Alameda,37.700,-122.074,
+Castro Valley Community Park|CA,Alameda,37.709,-122.089,p
+Castro Valley Elementary School|CA,Alameda,37.698,-122.081,s
+Castro Valley High School|CA,Alameda,37.704,-122.076,s
+Castro Valley United Methodist Church|CA,Alameda,37.701,-122.086,c
+Castro Village Shopping Center|CA,Alameda,37.697,-122.075,
+Castroville Branch Monterey County Free Libraries|CA,Monterey,36.763,-121.754,
+Castroville City Hall|TX,Medina,29.357,-98.877,
+Castroville Community Cemetery|TX,Medina,29.351,-98.888,g
+Castroville Community Center|CA,Monterey,36.767,-121.755,
+Castroville Elementary School|CA,Monterey,36.764,-121.753,s
+Castroville Historic District|TX,Medina,29.367,-98.872,
+Castroville Justice Library|CA,Monterey,36.766,-121.759,
+Castroville Moss Landing Cemetery|CA,Monterey,36.793,-121.785,g
+Castroville Municipal Airport|TX,Medina,29.343,-98.848,a
+Castroville Police Department|TX,Medina,29.356,-98.877,
+Castroville Station Shopping Center|CA,Monterey,36.762,-121.754,
+Castroville Volunteer Fire Department|TX,Medina,29.354,-98.881,
+Casual Swamp|MA,Plymouth,41.841,-70.998,q
+Casuela Tank|TX,Webb,27.638,-99.276,l
+Casulon Plantation|GA,Walton,33.795,-83.529,x
+Casuse Mountain|CA,Modoc,41.805,-121.336,m
+Casville Volunteer Fire Department Station 3|NC,Caswell,36.389,-79.504,
+Casway|WA,Kittitas,47.168,-120.834,
+Caswell|MS,Lafayette,34.443,-89.306,x;NC,Jones,35.235,-77.521,
+Caswell Air Force Station|ME,Aroostook,46.971,-67.834,x
+Caswell Airport|NC,Caswell,36.400,-79.391,a
+Caswell Barton Lot|ME,York,43.187,-70.607,g
+Caswell Basin|NC,Brunswick,33.895,-78.021,b
+Caswell Beach|NC,Brunswick,33.895,-78.051,e
+Caswell Beach Police Department|NC,Brunswick,33.904,-78.074,
+Caswell Building|RI,Providence,41.826,-71.400,;WI,Milwaukee,43.039,-87.912,
+Caswell Cemetery|GA,Heard,33.279,-85.106,g;KY,Hart,37.380,-86.018,g;MI,St. Clair,42.958,-82.607,g;NH,Rockingham,42.977,-70.615,g;VT,Orange,44.059,-72.455,g
+Caswell Center|NC,Lenoir,35.611,-77.617,
+Caswell Correctional Center|NC,Caswell,36.419,-79.342,
+Caswell County Emergency Medical Ambulance Services|NC,Caswell,36.407,-79.334,
+Caswell County Sheriff's Office|NC,Caswell,36.407,-79.336,
+Caswell Developmental Center|NC,Lenoir,35.270,-77.614,
+Caswell Developmental Center Hospital|NC,Lenoir,35.276,-77.616,h
+Caswell Duel Language School|CA,Stanislaus,37.602,-120.957,s
+Caswell Family Cemetery|NH,Rockingham,43.015,-70.747,g
+Caswell Game Land|NC,Caswell,36.379,-79.305,p
+Caswell House|TX,Williamson,30.636,-97.676,
+Caswell Lake|MS,Jackson,30.603,-88.590,l;NY,Hamilton,43.532,-74.752,l
+Caswell Landing|NC,Lenoir,35.284,-77.495,
+Caswell Lot Cemetery|RI,Washington,41.546,-71.753,g
+Caswell Memorial State Park|CA,Stanislaus,37.693,-121.188,p
+Caswell Mountain|ME,Franklin,44.803,-70.090,m;ME,Franklin,45.513,-70.612,m
+Caswell Number 1 Fire Station Museum|NC,Lenoir,35.258,-77.581,
+Caswell Park|MN,Nicollet,44.183,-94.042,p;TN,Knox,35.981,-83.909,p;TX,Nueces,27.746,-97.417,p
+Caswell Plantation|ME,Aroostook,46.975,-67.825,
+Caswell Pond|NH,Grafton,44.317,-71.910,l;NH,Hillsborough,42.810,-71.837,l
+Caswell Ranch|CA,El Dorado,38.743,-120.846,
+Caswell Rock|MA,Essex,42.525,-70.856,i
+Caswell School|MA,Bristol,41.882,-71.031,s;MS,Lafayette,34.441,-89.309,s;WI,Trempealeau,44.481,-91.257,sx
+Caswell Springs Cemetery|MS,Jackson,30.615,-88.565,g
+Caswell Springs Church|MS,Jackson,30.614,-88.566,c
+Caswell Street Burying Ground Cemetery|MA,Bristol,41.871,-71.025,g
+Caswell Wildlife Management Pond Dam Number One|NC,Caswell,36.358,-79.345,d
+Caswell Wildlife Mgmt Area Pond O|NC,Caswell,36.357,-79.345,l
+Caswell Wildlife Mgmt Area Pond T|NC,Caswell,36.440,-79.218,l
+Caswell Wildlife Mgmt Pond Dam Number Two|NC,Caswell,36.440,-79.218,d
+Caswell-Newse State Historic Site|NC,Lenoir,35.267,-77.621,p
+Casy Country Day School|AZ,Maricopa,33.594,-111.926,s

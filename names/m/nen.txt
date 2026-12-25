@@ -1,0 +1,65 @@
+NE NE Section 1 Mine|MT,Granite,46.309,-112.662,n
+NE NE Section 11 Mine|MT,Meagher,46.473,-110.685,n
+NE NE Section 12 Mine|MT,Judith Basin,46.979,-110.472,n
+NE NE Section 13 Mine|MT,Jefferson,46.363,-112.163,n;MT,Jefferson,46.367,-112.287,n
+NE NE Section 14 Mine|MT,Broadwater,46.367,-111.686,n
+NE NE Section 15 Mine|MT,Jefferson,46.280,-112.204,n
+NE NE Section 16 Mine|MT,Lewis and Clark,46.540,-112.108,n
+NE NE Section 17 Mine|MT,Broadwater,46.108,-111.747,n
+NE NE Section 18 Mine|MT,Jefferson,46.455,-111.892,n
+NE NE Section 19 Mine|MT,Powell,46.699,-112.518,n
+NE NE Section 20 Mine|MT,Jefferson,45.827,-111.866,n;MT,Madison,45.478,-112.114,n;MT,Madison,45.655,-112.614,n;MT,Ravalli,45.566,-114.335,n
+NE NE Section 21 Mine|MT,Broadwater,46.178,-111.727,n;MT,Silver Bow,46.916,-112.715,n
+NE NE Section 23 Mine|MT,Madison,45.567,-111.931,n
+NE NE Section 25 Mine|MT,Lewis and Clark,46.598,-112.170,n
+NE NE Section 26 Mine|MT,Beaverhead,45.111,-112.543,n
+NE NE Section 28 Mine|MT,Jefferson,46.421,-112.247,n;MT,Madison,45.641,-112.589,n
+NE NE Section 29 Mine|MT,Jefferson,46.333,-112.124,n;MT,Meagher,46.518,-111.247,n
+NE NE Section 3 Mine|MT,Jefferson,46.306,-111.831,n;MT,Jefferson,46.306,-112.079,n
+NE NE Section 30 Mine|MT,Judith Basin,47.038,-110.627,n
+NE NE Section 31 Mine|MT,Judith Basin,46.935,-110.496,n
+NE NE Section 32 Mine|MT,Madison,45.275,-112.112,n
+NE NE Section 33 Mine|MT,Lewis and Clark,46.672,-112.237,n;MT,Madison,45.539,-112.205,n
+NE NE Section 35 Mine|MT,Broadwater,46.316,-111.686,n
+NE NE Section 36 Mine|MT,Meagher,46.504,-110.654,n
+NE NE Section 4 Mine|MT,Beaverhead,45.000,-113.335,n
+NE NE Section 5 Mine|MT,Jefferson,46.962,-112.244,n
+NE NE Section 6 Mine|MT,Granite,46.222,-113.517,n
+NE NE Section 7 Mine|MT,Madison,45.504,-112.137,n
+NE NE Section 8 Mine|MT,Judith Basin,46.995,-110.351,n;MT,Silver Bow,45.683,-112.613,n
+NE NE Section 9 Mine|MT,Jefferson,46.208,-112.458,n;MT,Lewis and Clark,46.554,-112.105,n
+NE NW Section 10 Mine|MT,Lewis and Clark,46.556,-112.093,n
+NE NW Section 11 Mine|MT,Lewis and Clark,46.558,-112.071,n;MT,Silver Bow,45.683,-112.559,n
+NE NW Section 12 Mine|MT,Lewis and Clark,46.565,-112.054,n;MT,Powell,46.462,-112.422,n
+NE NW Section 13 Mine|MT,Lewis and Clark,46.892,-112.436,n
+NE NW Section 15 Mine|MT,Jefferson,46.111,-111.837,n
+NE NW Section 16|MT,Lewis and Clark,46.366,-112.236,n
+NE NW Section 16 Mine|MT,Judith Basin,46.979,-110.466,n
+NE NW Section 20 Mine|MT,Silver Bow,45.654,-112.619,n
+NE NW Section 21 Mine|MT,Madison,45.568,-111.610,n;MT,Powell,46.873,-112.874,n;MT,Silver Bow,46.913,-112.726,n
+NE NW Section 22 Mine|MT,Silver Bow,45.829,-112.830,n
+NE NW Section 23|MT,Lewis and Clark,46.433,-112.320,n
+NE NW Section 24 Mine|MT,Madison,45.655,-111.917,n
+NE NW Section 25 Mine|MT,Broadwater,46.601,-111.419,n
+NE NW Section 28 Mine|MT,Madison,45.553,-111.609,n
+NE NW Section 3 Mine|MT,Broadwater,46.397,-111.714,n;MT,Jefferson,46.307,-112.213,n
+NE NW Section 32 Mine|MT,Powell,46.671,-112.509,n;MT,Silver Bow,46.799,-112.624,n
+NE NW Section 33 Mine|MT,Broadwater,46.148,-111.735,n
+NE NW Section 34 Mine|MT,Madison,45.709,-111.962,n
+NE NW Section 35 Mine|MT,Lewis and Clark,46.848,-112.455,n
+NE NW Section 36 Mine|MT,Jefferson,45.974,-112.288,n;MT,Madison,45.625,-112.038,n;MT,Silver Bow,46.058,-112.540,n
+NE NW Section 5 Mine|MT,Broadwater,46.484,-111.380,n
+NE NW Section 6 Mine|MT,Broadwater,46.304,-111.656,n;MT,Jefferson,46.391,-112.281,n;MT,Powell,46.479,-112.401,n
+NE NW Section 7 Mine|MT,Silver Bow,46.645,-112.857,n
+NE NW Section 9 Mine|MT,Madison,45.508,-111.859,n
+NE Neighborhood Park|OR,Washington,45.555,-122.808,p
+Nena|OR,Wasco,45.076,-121.116,
+Nenahnezad Chapter House|NM,San Juan,36.746,-108.411,
+Nenahnezad Indian School|NM,San Juan,36.732,-108.408,s
+Nenahnezad School|NM,San Juan,36.739,-108.396,s
+Nenamusa Falls|OR,Tillamook,45.243,-123.597,f
+Nene Windmill|CO,Weld,40.854,-104.440,
+Neno Airport|NY,Tompkins,42.450,-76.612,a
+Nenoname 2 Dam|NE,Saunders,41.393,-96.515,d
+Nenzel Crown Point Mines|NV,Pershing,40.286,-118.149,n
+Nenzel Hill|NV,Pershing,40.284,-118.154,m

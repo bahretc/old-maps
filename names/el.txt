@@ -1,0 +1,785 @@
+E Lopez Colonia|TX,Starr,26.3092,-98.6384,0
+E. Lopez|TX,Starr,26.3087,-98.6379,4
+El Adobe|CA,Kern,35.2451,-118.9640,9
+El Alto|NM,Mora,35.9789,-105.3081,0
+El Ancon|NM,San Miguel,35.3895,-105.4589,0
+El Bernardo|TX,Brazoria,29.0402,-95.6527,0
+El Bethel|SC,Horry,33.8641,-79.0914,0
+El Bonita|CA,Sonoma,38.5121,-122.9839,0
+El Bosque Number 1 Colonia|TX,Starr,26.4053,-98.9942,0
+El Bosque Number 2 Colonia|TX,Starr,26.4065,-98.9942,0
+El Bosque Number 3 Colonia|TX,Starr,26.4084,-98.9934,0
+El Bosque Number 4 Colonia|TX,Starr,26.4092,-98.9934,0
+El Brazil|TX,Starr,26.4687,-98.7268,7
+El Cajon|CA,San Diego,32.7948,-116.9625,17
+El Calaboz|TX,Cameron,26.0312,-97.6480,0
+El Calabozo Colonia|TX,Cameron,26.0315,-97.6492,0
+El Camino|CA,Tehama,40.0410,-122.1705,0
+El Camino Al Lago Colonia|TX,Jim Wells,27.9892,-97.9333,0
+El Camino Angosto|TX,Cameron,26.1123,-97.6447,8
+El Camino Angosto Colonia|TX,Cameron,26.1123,-97.6433,0
+El Camino Estates|NC,Wake,35.7738,-78.5089,0;UT,Salt Lake,40.6783,-111.9410,0
+El Campestre Colonia|TX,El Paso,31.6132,-106.2866,0
+El Campo|CA,Marin,37.8974,-122.4653,0;TX,Wharton,29.1966,-96.2697,14
+El Campo Club Community|TX,Calhoun,28.6572,-96.3586,0
+El Caney|TX,Houston,31.4405,-95.4986,0
+El Capitan|AZ,Pinal,33.2383,-110.7833,12;CA,San Diego,32.9348,-116.7736,x
+El Carro|TX,Jim Wells,27.9103,-98.1617,0
+El Casco|CA,Riverside,33.9811,-117.1184,0
+El Castillo|TX,Starr,26.3349,-98.6387,4
+El Castillo Colonia|TX,Starr,26.3353,-98.6392,0
+El Cenizo|TX,Starr,26.4106,-98.9158,4;TX,Webb,27.3522,-99.4925,11
+El Cenizo Colonia|TX,Starr,26.4115,-98.9164,0
+El Cenizo Colonia Number 1|TX,Webb,27.3322,-99.5023,0
+El Centro|CA,Imperial,32.7920,-115.5631,15;TX,Starr,26.6803,-98.4333,0;WV,Mercer,37.3210,-81.1368,x
+El Centro Estates|UT,Weber,41.1747,-112.0422,0
+El Centro Naval Air Facility|CA,Imperial,32.8252,-115.6681,11
+El Cerrito|CA,Contra Costa,37.9158,-122.3116,15;CA,Riverside,33.8406,-117.5228,11;NM,San Miguel,35.2756,-105.3120,0
+El Cerro|FL,Hillsborough,27.9611,-82.4779,0;NM,Valencia,34.7270,-106.7109,11
+El Cerro Mission|NM,Valencia,34.7687,-106.6447,12
+El Chaparral|TX,Starr,26.3488,-98.7673,6
+El Chaparral Number 1 Colonia|TX,Starr,26.3503,-98.7684,0
+El Chaparral Number 2 Colonia|TX,Starr,26.3473,-98.7684,0
+El Chapote Colonia|TX,Willacy,26.5273,-97.7892,0
+El Chapparal|NM,Sandoval,35.3328,-106.5400,0
+El Charro Colonia|TX,Hidalgo,26.2404,-98.1542,0
+El Charro Number 2 Colonia|TX,Hidalgo,26.2404,-98.1033,0
+El Chico|FL,Monroe,24.5985,-81.6609,0
+El Curuco|NM,Rio Arriba,36.2070,-106.3231,0
+El Dado|NM,McKinley,35.5156,-107.5173,0
+El Dara|IL,Pike,39.6225,-90.9918,6
+El Destinado|FL,Leon,30.5055,-84.2774,0
+El Dondo Acres|MD,Kent,39.3346,-75.8555,0
+El Dorado|AR,Union,33.2076,-92.6663,14;CA,El Dorado,38.6827,-120.8477,0;GA,Glynn,31.1794,-81.3840,0;IN,Johnson,39.5912,-86.1625,0;KS,Butler,37.8172,-96.8623,14;NM,Santa Fe,35.5417,-105.9172,0;TX,Galveston,29.4753,-95.2083,0;TX,Harris,29.7979,-95.2571,0;UT,Salt Lake,40.7219,-112.0174,0
+El Dorado County|CA,,38.779,-120.525,c
+El Dorado East|AL,Tuscaloosa,33.1726,-87.4794,0
+El Dorado Hills|CA,El Dorado,38.6857,-121.0822,15
+El Dorado Springs|MO,Cedar,37.8770,-94.0213,12
+El Dorado at Santa Fe|NM,Santa Fe,35.5486,-105.9089,0
+El Duende|NM,Rio Arriba,36.0742,-106.1200,10
+El Encano Heights|CA,Santa Barbara,34.4369,-119.8846,0
+El Flaco Chiquito Colonia|TX,Hidalgo,26.3253,-98.3884,0
+El Gato|NM,Torrance,34.6223,-106.2997,0;TX,Hidalgo,26.1540,-98.0995,0
+El Gran Valle Colonia|TX,El Paso,31.6112,-106.2936,0
+El Gran Valle Number 2 Colonia|TX,El Paso,31.6082,-106.2975,0
+El Granada|CA,San Mateo,37.5027,-122.4694,12
+El Grande Estates|OH,Defiance,41.2847,-84.7739,0
+El Guacho|NM,Rio Arriba,36.0067,-106.0870,0
+El Indio|TX,Maverick,28.5119,-100.3112,10
+El Jardin Del Mar|TX,Harris,29.5986,-94.9880,0
+El Jebel|CO,Eagle,39.3950,-107.0903,12
+El Jobean|FL,Charlotte,26.9645,-82.2106,0
+El Lago|TX,Harris,29.5636,-95.0452,12
+El Llanito|NM,Sandoval,35.3300,-106.5314,0
+El Llano|NM,Rio Arriba,36.0156,-106.0445,0;NM,San Miguel,35.6462,-105.2703,0
+El Macero|CA,Yolo,38.5469,-121.6941,9
+El Macho|NM,San Miguel,35.6748,-105.6903,0
+El Martillo|TX,Kleberg,27.3409,-97.4483,0
+El Merrie Dell|CA,Los Angeles,34.2953,-118.3787,0
+El Mesquite|TX,Starr,26.3847,-98.7716,2
+El Mesquite Colonia|TX,Hidalgo,26.2842,-98.0042,0;TX,Starr,26.3853,-98.7722,0
+El Mirador|CA,Tulare,36.1777,-119.0184,0
+El Mirage|AZ,Maricopa,33.4100,-111.7521,0;AZ,Maricopa,33.6131,-112.3246,15;CA,San Bernardino,34.6022,-117.6312,0
+El Modena|CA,Orange,33.7878,-117.8095,7
+El Monte|AL,Mobile,30.6607,-88.1639,0;CA,Los Angeles,34.0686,-118.0276,17
+El Monte Colonia|TX,Hidalgo,26.3303,-97.9864,0
+El Monte Mobile Village|CA,Tulare,36.5471,-119.4250,2
+El Monte Rojo|NM,Rio Arriba,36.3342,-106.4945,0
+El Monte Vista|UT,Weber,41.2436,-111.9413,0
+El Moro|CO,Las Animas,37.2245,-104.4666,13
+El Morro|NM,Cibola,35.0117,-108.3506,0;NM,Cibola,35.0445,-108.3203,0
+El Morro Valley|NM,Cibola,35.0364,-108.3378,13
+El Nido|CA,Los Angeles,33.8656,-118.3615,0;CA,Los Angeles,34.0436,-118.7393,0;CA,Merced,37.1349,-120.4921,11;VA,Fairfax,38.9182,-77.1664,0
+El Nido Mobile Home Estates|CA,Orange,33.6336,-117.9217,x
+El Nogal Colonia|TX,Cameron,26.2584,-97.8153,0
+El Nopal Colonia|TX,Hidalgo,26.1854,-98.0914,0
+El Ojito|NM,Doña Ana,32.0054,-106.6780,0
+El Oso|TX,Karnes,28.7350,-98.0022,0
+El Paco Farms|MD,Cecil,39.6621,-75.8649,0
+El Paraiso Colonia|TX,Hidalgo,26.3053,-98.3264,0
+El Park|KY,Wolfe,37.7161,-83.6643,x
+El Paseo|AZ,Maricopa,33.5617,-111.8963,0
+El Paso|AR,White,35.1262,-92.0954,11;IL,Woodford,40.7392,-89.0165,11;MO,Barry,36.7103,-94.0255,x;TX,El Paso,31.7587,-106.4869,19;WI,Pierce,44.7697,-92.3441,0
+El Paso County|CO,,38.832,-104.525,c;TX,,31.769,-106.235,c
+El Paso de Robles|CA,San Luis Obispo,35.6285,-120.6504,15
+El Pavo Vista|FL,Hillsborough,27.9463,-82.1676,0
+El Pinar|FL,Hillsborough,28.0154,-82.1531,0
+El Portal|CA,Mariposa,37.6747,-119.7841,10;FL,Hillsborough,28.0290,-82.4715,0;FL,Miami-Dade,25.8554,-80.1931,11
+El Portal Terrace|FL,Hillsborough,28.0267,-82.4728,0
+El Porvenir|NM,San Miguel,35.6967,-105.3828,0
+El Prado|CA,Fresno,36.9063,-119.7315,x;NM,Taos,36.4317,-105.5747,0
+El Prado Estates|AZ,Yuma,32.7062,-114.5215,9
+El Prado Gardens|FL,Hillsborough,27.9128,-82.5030,0
+El Quiote|TX,Starr,26.3845,-98.9084,5
+El Quiote Colonia|TX,Starr,26.3853,-98.9092,0
+El Ranchito|LA,East Baton Rouge,30.5860,-91.0090,0
+El Ranchito Colonia|TX,Jim Wells,27.9764,-98.0314,0
+El Rancho|CA,Tulare,36.2207,-119.0684,4;CO,Jefferson,39.6986,-105.3336,0;NM,Santa Fe,35.8892,-106.0797,10;TN,Washington,36.3790,-82.3993,0;UT,Salt Lake,40.6486,-111.8733,0;WY,Platte,42.2684,-105.0437,9
+El Rancho Acres|SD,Minnehaha,43.5014,-96.8731,0
+El Rancho Ogden Addition|UT,Weber,41.2647,-111.9502,0
+El Rancho Petite|FL,Hillsborough,27.8702,-82.3221,0
+El Rancho Vela|TX,Starr,26.4038,-98.7690,6
+El Rancho Vela Colonia|TX,Starr,26.4065,-98.7672,0
+El Refugio|NM,Bernalillo,35.1175,-106.3381,0;TX,Starr,26.3403,-98.7559,9
+El Refugio Colonia|TX,Starr,26.3384,-98.7572,0
+El Reno|OK,Canadian,35.5323,-97.9550,14
+El Rey Residential Court|FL,St. Johns,29.9154,-81.3388,0
+El Rio|AZ,Pima,32.2354,-110.9895,0;CA,Ventura,34.2358,-119.1638,10
+El Rio Colonia|TX,Hidalgo,26.2434,-98.4534,0
+El Rio Estates|CA,Shasta,40.4694,-122.3119,0
+El Rio Villa|CA,Yolo,38.5346,-121.9441,0
+El Rita|CA,Kern,35.2175,-118.5565,0
+El Rito|NM,Cibola,34.9992,-107.3000,0;NM,Rio Arriba,36.3434,-106.1886,11;NM,Taos,36.8000,-105.5678,0
+El Roble|CA,Mendocino,39.0896,-123.1808,0
+El Sauz|TX,Starr,26.5739,-98.8717,0
+El Seco Colonia|TX,Hidalgo,26.3342,-98.1272,0
+El Segundo|CA,Los Angeles,33.9192,-118.4165,14
+El Sereno|CA,Los Angeles,34.0811,-118.1778,0
+El Sobrante|CA,Contra Costa,37.9771,-122.2952,11;CA,Riverside,33.8725,-117.4625,12
+El Socio|TX,Starr,26.3405,-98.6371,3
+El Socio Colonia|TX,Starr,26.3415,-98.6372,0
+El Sol Colonia|TX,Hidalgo,26.1315,-98.1972,0
+El Sol Colonia Number 2|TX,Hidalgo,26.2734,-98.3303,0
+El Sueno|CA,Santa Barbara,34.4436,-119.7712,0
+El Tablazon|NM,Bernalillo,35.1039,-106.3400,0
+El Tesoro|TX,Hood,32.3926,-97.6486,0
+El Toro|CA,Orange,33.6470,-117.6837,0;TX,Jackson,28.9480,-96.7053,0
+El Tule|AZ,Apache,34.3798,-109.3973,0
+El Turquillo|NM,Mora,36.0798,-105.2511,0
+El Vado|CO,Boulder,40.0058,-105.3464,0;NM,Rio Arriba,36.5939,-106.7286,0
+El Valle|NM,Taos,36.1103,-105.7267,0
+El Valle de Arroyo Seco|NM,Santa Fe,35.9628,-106.0295,12
+El Valle de Tampa|FL,Hillsborough,27.9577,-82.4247,0
+El Venadito Colonia|TX,Cameron,26.0554,-97.7714,0
+El Verano|CA,Sonoma,38.2977,-122.4916,10
+El Vista|IL,Peoria,40.7289,-89.6293,0
+El-Do Lake|PA,Monroe,40.9598,-75.5341,0
+El-May Park Addition|UT,Weber,41.1966,-111.9594,0
+Ela|NC,Swain,35.4495,-83.3907,0
+Ela Wada Terrace|TN,Hamilton,35.0265,-85.1780,0
+Elaine|AR,Phillips,34.3084,-90.8521,9;NV,Elko,40.7402,-114.7750,x
+Elaine Heights|SC,Pickens,34.8359,-82.5724,0
+Elajay|TN,Blount,35.7751,-83.8480,x
+Elam|LA,Franklin,31.9549,-91.6568,0;PA,Delaware,39.8551,-75.5410,0;VA,Prince Edward,37.2863,-78.6136,0
+Elam-Rodgers|AL,Pike,31.7890,-86.1125,0
+Elams|NC,Warren,36.5413,-77.9428,0
+Elamsville|VA,Patrick,36.7676,-80.1939,0
+Elamton|KY,Morgan,37.9276,-83.1474,0
+Elamtown|VA,Mecklenburg,36.6263,-78.2725,0
+Elamville|AL,Barbour,31.6677,-85.6563,0
+Elana|WV,Roane,38.6184,-81.1084,0
+Eland|ND,Stark,46.8622,-102.8818,0;WI,Shawano,44.8705,-89.2151,8
+Elanor|WA,Lincoln,47.6040,-117.8900,0
+Elaver|MO,Crawford,37.9687,-91.2785,0
+Elayon|CA,Los Angeles,34.3644,-118.5234,0
+Elba|AL,Coffee,31.4146,-86.0677,12;AR,Van Buren,35.7690,-92.4460,0;CA,Tulare,36.2311,-119.3132,0;CO,Washington,39.9483,-103.2183,0;ID,Cassia,42.2482,-113.5614,0;IL,Gallatin,37.8264,-88.3264,0;KY,McLean,37.6534,-87.3628,0;LA,St. Landry,30.7555,-91.7640,0;MI,Lapeer,43.0364,-83.4399,0;MN,Winona,44.0886,-92.0188,7;NE,Howard,41.2856,-98.5679,8;NY,Genesee,43.0773,-78.1870,9;OH,Washington,39.6081,-81.4132,0;OK,Rogers,36.4029,-95.6794,0;TN,Fayette,35.1109,-89.5745,0;UT,Grand,38.9500,-109.5068,0
+Elba Center|IL,Knox,40.8442,-90.0432,0
+Elbaville|NC,Davie,35.9215,-80.4053,0
+Elbe|WA,Pierce,46.7648,-122.1937,5
+Elbeekay Farms|MD,Carroll,39.4598,-77.0214,0
+Elbell|PA,Jefferson,40.9112,-78.9095,0
+Elben|PA,Washington,40.2473,-79.9339,0
+Elberfeld|IN,Warrick,38.1598,-87.4483,9
+Elberon|IA,Tama,42.0061,-92.3169,7;NC,Warren,36.3132,-78.2192,0;NE,Otoe,40.6450,-95.9383,0;NJ,Monmouth,40.2693,-73.9918,0;VA,Surry,37.0743,-76.8836,0
+Elberon Park|NJ,Monmouth,40.2615,-74.0060,0
+Elbert|CO,Elbert,39.2194,-104.5372,8;TX,Throckmorton,33.2662,-98.9940,12;WV,McDowell,37.3354,-81.5393,0
+Elbert County|CO,,39.287,-104.136,c;GA,,34.117,-82.840,c
+Elberta|AL,Baldwin,30.4144,-87.5978,11;AR,Calhoun,33.6979,-92.4524,x;AR,Searcy,35.8501,-92.5021,0;AR,Yell,35.1804,-93.1571,0;GA,Houston,32.6593,-83.6188,0;MI,Benzie,44.6194,-86.2265,8;NC,Moore,35.2849,-79.6325,0;NY,Niagara,43.2639,-78.8703,0;PA,Blair,40.5142,-78.3220,9;TX,Smith,32.2927,-95.2466,0;UT,Utah,39.9527,-111.9563,9
+Elberta Beach|OH,Lorain,41.4284,-82.3402,0
+Elberton|GA,Elbert,34.1112,-82.8671,12;WA,Whitman,46.9813,-117.2213,0
+Elbethel|NC,Cleveland,35.2176,-81.4131,x;TN,Bedford,35.5184,-86.5067,0
+Elbing|KS,Butler,38.0528,-97.1278,8
+Elbinsville|PA,Bedford,39.7548,-78.4756,0
+Elbon|PA,Elk,41.3039,-78.6861,0;SD,Haakon,44.2808,-101.6885,0
+Elbow|IL,Richland,38.6423,-88.1217,0;TX,Howard,32.1604,-101.5121,0
+Elbow Lake|MI,Ogemaw,44.2153,-84.0356,0;MN,Becker,47.1483,-95.5461,10;MN,Grant,45.9941,-95.9767,10
+Elbow Lake Village|MN,Becker,47.1466,-95.5520,0
+Elbow Stage Station|NV,Lyon,38.4249,-119.0218,x
+Elbridge|IL,Edgar,39.5125,-87.5828,0;MI,Oceana,43.6858,-86.2190,0;NY,Onondaga,43.0345,-76.4480,10;PA,Tioga,41.9209,-77.2741,0;TN,Obion,36.2603,-89.3220,0
+Elbrook|PA,Franklin,39.8179,-77.6067,0
+Elburn|IL,Kane,41.8922,-88.4723,13
+Elburz|NV,Elko,40.9291,-115.5051,0
+Elcana|AR,St. Francis,34.9354,-90.8623,0
+Elcho|WI,Langlade,45.4358,-89.1835,10
+Elco|IL,Alexander,37.3006,-89.2659,0;PA,Washington,40.0776,-79.8692,8
+Elcomb|KY,Harlan,36.8212,-83.3327,0
+Elcor|MN,St. Louis,47.5052,-92.4410,0
+Eldean|OH,Miami,40.0778,-84.2224,0
+Elden|OH,Meigs,39.0040,-81.8068,x
+Elden Heights|OH,Lucas,41.7167,-83.6658,0
+Elden Pueblo|AZ,Coconino,35.2425,-111.5679,0
+Eldena|IL,Lee,41.7711,-89.4101,0
+Elder|AL,Clay,33.4601,-85.7722,x;CO,Otero,38.1233,-103.9672,0;GA,Clarke,33.9682,-83.4265,0;GA,Oconee,33.7682,-83.3471,0;LA,Allen,30.5680,-92.7971,0
+Elder Heights|GA,Oconee,33.8457,-83.4857,0
+Elder Hill|MD,Garrett,39.6245,-79.3912,0
+Elder Mountain|TN,Marion,35.0681,-85.3691,0
+Elder Park|KY,Oldham,38.3691,-85.4078,x
+Elder Ridge|GA,Oconee,33.8473,-83.4857,0
+Elder Springs|FL,Seminole,28.7411,-81.2931,0
+Elderberry Pond|PA,Bucks,40.1598,-74.8243,0
+Eldergrove|IA,Allamakee,43.2397,-91.2199,0
+Elderon|WI,Marathon,44.7839,-89.2448,7
+Elders|GA,Gilmer,34.6976,-84.5738,0
+Elders Corner|CA,Placer,38.9566,-121.1011,0
+Elders Mill|GA,Coweta,33.2746,-84.6288,0
+Elders Ridge|PA,Indiana,40.5737,-79.4050,0
+Eldersburg|MD,Carroll,39.4037,-76.9503,15
+Eldersville|PA,Washington,40.3520,-80.4784,0
+Elderton|PA,Armstrong,40.6951,-79.3414,8
+Elderville|IL,Hancock,40.3303,-91.2946,0;TX,Gregg,32.3724,-94.7285,0
+Elderwood|CA,Tulare,36.4716,-119.1223,0
+Eldes Corner|MN,St. Louis,46.7099,-92.2799,0
+Eldon|IA,Wapello,40.9186,-92.2230,10;MO,Miller,38.3484,-92.5816,12;OK,Cherokee,35.9281,-94.8402,13;TX,Harris,29.8152,-94.9177,0;WA,Mason,47.5454,-123.0460,0
+Eldon Knolls|VA,Pittsylvania,36.8346,-79.3781,0
+Eldora|CO,Boulder,39.9486,-105.5639,11;FL,Volusia,28.9092,-80.8198,0;IA,Hardin,42.3608,-93.0996,11;NJ,Cape May,39.2154,-74.9060,0;PA,Lancaster,39.7912,-76.1841,0;PA,Washington,40.1709,-79.8937,0;WV,Marion,39.4173,-80.2042,0
+Eldora Colonia|TX,Hidalgo,26.2254,-98.1642,0
+Eldora Gardens Colonia|TX,Hidalgo,26.2254,-98.1572,0
+Eldora Rd-FM 1426 Colonia|TX,Hidalgo,26.2254,-98.1472,0
+Eldorada|VA,Culpeper,38.5560,-78.0583,0
+Eldorado|FL,Hillsborough,27.9712,-82.4647,0;FL,Lake,28.7961,-81.8248,0;GA,Tift,31.3538,-83.4854,0;IA,Fayette,43.0505,-91.8354,0;IL,Saline,37.8137,-88.4381,12;MD,Dorchester,38.5843,-75.7891,6;MI,Crawford,44.5917,-84.4009,0;MO,Clark,40.4548,-91.8882,0;MS,Warren,32.5796,-90.6595,0;NC,Montgomery,35.4671,-80.0292,0;NE,Clay,40.6842,-97.9956,0;OH,Butler,39.5126,-84.3666,0;OH,Preble,39.9020,-84.6750,9;OK,Jackson,34.4720,-99.6481,8;OR,Malheur,44.4263,-117.7458,0;PA,Blair,40.4723,-78.4242,9;PA,Butler,41.0915,-79.7470,0;TX,Schleicher,30.8602,-100.6009,11;WI,Fond du Lac,43.8247,-88.6218,0
+Eldorado Acres|TN,Williamson,35.9640,-86.7967,0
+Eldorado Canyon|NV,Clark,35.7078,-114.7116,x
+Eldorado Center|TX,Navarro,31.8513,-96.6280,0
+Eldorado Estates|CO,Jefferson,39.8386,-105.1867,0
+Eldorado Hills|WA,Kitsap,47.6165,-122.7179,0
+Eldorado Springs|AR,Benton,36.3681,-94.5349,x;CO,Boulder,39.9325,-105.2769,11
+Eldorado at Santa Fe|NM,Santa Fe,35.5264,-105.9347,14
+Eldorendo|GA,Decatur,31.0441,-84.6519,0
+Eldra|FL,Hillsborough,27.9896,-82.4193,0
+Eldred|FL,St. Lucie,27.3337,-80.2714,0;IL,Greene,39.2875,-90.5523,7;KS,Barber,37.0506,-98.7679,0;MN,Polk,47.6828,-96.7804,0;NY,Sullivan,41.5270,-74.8841,10;PA,McKean,41.9578,-78.3853,10
+Eldred Center|PA,Warren,41.7453,-79.5562,0
+Eldredge|CO,Ouray,38.2878,-107.7673,0
+Eldredsville|PA,Sullivan,41.5445,-76.6322,0
+Eldridge|AL,Walker,33.9229,-87.6172,7;CA,Sonoma,38.3488,-122.5108,9;FL,Volusia,29.2114,-81.4573,0;IA,Scott,41.6581,-90.5846,13;IL,Kankakee,41.1595,-87.7200,0;KY,Elliott,38.0362,-83.0571,0;MD,Frederick,39.5890,-77.5511,0;MO,Laclede,37.8298,-92.7491,0;MS,Bolivar,34.1115,-90.8412,0;MT,Gallatin,45.1013,-111.2188,x;ND,Stutsman,46.9025,-98.8518,0;TX,Colorado,29.4680,-96.3552,0
+Eldridge Corner|AR,Arkansas,34.2973,-91.4737,0;VA,Buckingham,37.5846,-78.8159,0
+Eldridge Hill|NJ,Salem,39.6646,-75.3035,0
+Eldridge Mill|VA,Buckingham,37.6099,-78.4608,0
+Eldridge Park|NJ,Mercer,40.2654,-74.7449,0
+Eldton|CA,San Francisco,37.7260,-122.4494,0
+Eleanor|AL,Dallas,32.3401,-87.3192,0;FL,Holmes,30.9649,-85.5533,0;IA,Butler,42.6141,-92.8494,0;IL,Warren,40.9828,-90.6951,0;MS,Coahoma,34.4362,-90.4765,x;WV,Putnam,38.5376,-81.9324,11
+Eleanor Village|GA,Dougherty,31.5530,-84.1002,0
+Eleanor Villas|FL,Hillsborough,27.9564,-82.5253,0
+Eleanors Crossroads|NC,Gates,36.4368,-76.7580,0
+Elease|NC,Cumberland,34.8652,-78.7964,0
+Eleazer|NC,Randolph,35.5149,-79.9687,0
+Electra|CA,Amador,38.3321,-120.6713,0;FL,Marion,29.1272,-81.8876,0;TX,Wichita,34.0293,-98.9190,11
+Electric|AR,Saline,34.7354,-92.9110,x;MT,Park,45.0785,-110.7819,0
+Electric City|TX,Hutchinson,35.7103,-101.4129,0;WA,Grant,47.9324,-119.0381,10
+Electric Mills|MS,Kemper,32.7693,-88.4639,0
+Electric Springs|AR,Benton,36.3426,-94.1002,x
+Electron|WA,Pierce,46.9926,-122.1943,0
+Elen Acres|MD,Calvert,38.5168,-76.5463,0
+Elenor|OH,Clermont,39.1770,-84.1969,0
+Elenor Place|FL,Hillsborough,27.9299,-82.5113,0
+Elephant|PA,Bucks,40.4248,-75.2416,0
+Elephant Butte|NM,Sierra,33.1487,-107.1848,10
+Elephant Butte Estates|NM,Sierra,33.1870,-107.2075,0
+Elephant Fork|VA,Suffolk (city),36.7593,-76.5869,0
+Elephant Head|AZ,Pima,31.7668,-110.9913,12
+Elephant Park|CO,Jefferson,39.6289,-105.3628,0
+Eleroy|IL,Stephenson,42.3325,-89.7607,0
+Elery|GA,Heard,33.3554,-85.1338,0;OH,Henry,41.2984,-84.0686,0
+Eleva|WI,Trempealeau,44.5758,-91.4702,9
+Elevation|TX,Milam,30.6535,-96.8189,0
+Eleven Cedars|MD,Prince George's,39.0384,-76.9247,0
+Eleven Meadows|MD,Carroll,39.6854,-77.1319,0
+Eleven Mile|FL,Franklin,29.7102,-85.1538,0;PA,Potter,41.9823,-77.9861,0
+Eleven Mile Corner|AZ,Pinal,32.8795,-111.5671,0
+Eleven Mile Hill|FL,Hillsborough,27.9819,-82.2921,0
+Eleven Oaks|SC,Oconee,34.7334,-82.9846,0
+Elevenmile Corner|MN,Cass,47.1958,-93.9563,0;SD,Haakon,44.1972,-101.6676,0
+Elevenpoint|AR,Randolph,36.3417,-91.1276,0
+Elevon|VA,Caroline,37.9940,-77.0730,0
+Elf|NC,Clay,35.0215,-83.7479,0
+Elfers|FL,Pasco,28.2167,-82.7223,11
+Elfin Forest|CA,San Diego,33.0737,-117.1642,10
+Elfinwild|PA,Allegheny,40.5498,-79.9584,0
+Elfrida|AZ,Cochise,31.6854,-109.6870,12
+Elftman|CA,Los Angeles,33.8403,-118.2231,0
+Elgarose|OR,Douglas,43.2582,-123.4859,0
+Elgin|AL,Lauderdale,34.8487,-87.3911,0;AR,Jackson,35.7640,-91.2926,0;AZ,Santa Cruz,31.6598,-110.5254,12;GA,Butts,33.2265,-84.0044,x;IA,Fayette,42.9575,-91.6307,9;IL,Kane,42.0372,-88.2812,17;KS,Chautauqua,37.0045,-96.2767,6;MN,Wabasha,44.1302,-92.2516,10;MO,Shelby,39.9356,-91.9968,0;MT,Carter,45.7522,-104.4236,x;ND,Grant,46.4039,-101.8460,9;NE,Antelope,41.9833,-98.0837,9;NV,Lincoln,37.3519,-114.5358,0;OH,Van Wert,40.7425,-84.4758,6;OK,Comanche,34.7803,-98.2923,12;OR,Union,45.5649,-117.9174,11;PA,Erie,41.9031,-79.7437,8;SC,Kershaw,34.1710,-80.7943,11;SC,Lancaster,34.6729,-80.7190,12;TN,Scott,36.3323,-84.6063,10;TX,Bastrop,30.3497,-97.3703,14;UT,Grand,38.9880,-110.1454,0
+Elgin Acres|SC,Kershaw,34.1854,-80.7843,0
+Elgin Corner|VA,Fairfax,38.7854,-77.3250,0
+Elgin Woods|SC,Lancaster,34.6843,-80.7053,0
+Elginfield|OH,Franklin,39.8853,-83.1150,0
+Elgood|WV,Mercer,37.3996,-80.9312,0
+Eli|KY,Russell,37.0440,-84.9644,0;MS,Noxubee,33.1901,-88.6753,x;NE,Cherry,42.9436,-101.4913,0;OK,Cherokee,35.9876,-95.1894,0;TX,Hall,34.6937,-100.6287,0;WV,Wood,39.1934,-81.6485,0
+Eli Whitney|NC,Alamance,35.9068,-79.3072,0
+Eliah|NC,Brunswick,34.2429,-78.0567,0
+Elias|KY,Jackson,37.3895,-83.8310,0
+Elias-Fela Solis|TX,Starr,26.3854,-98.6220,7
+Eliasville|TX,Young,32.9598,-98.7653,0
+Elida|NM,Roosevelt,33.9468,-103.6566,7;OH,Allen,40.7887,-84.2038,11
+Elida Colonia|TX,Hidalgo,26.2534,-98.3172,0
+Elihu|KY,Pulaski,37.0465,-84.5922,0
+Elijah|MO,Ozark,36.6117,-92.1490,0;PA,McKean,41.8187,-78.9461,0;TN,White,35.9590,-85.5503,x
+Elils Ranch Acres|TN,Rutherford,35.7134,-86.4153,0
+Elim|GA,Long,31.7949,-81.6746,0;PA,Cambria,40.2979,-78.9425,10;PA,Lancaster,39.7809,-76.1072,0;SC,Florence,34.0477,-79.7978,0
+Elimer|KY,Pike,37.2512,-82.5627,0
+Elimsport|PA,Lycoming,41.1279,-77.0205,0
+Elinor|CA,Humboldt,40.4501,-124.0159,x
+Elioak|MD,Howard,39.2348,-76.8866,0
+Eliot|MA,Middlesex,42.3195,-71.2134,0;ME,York,43.1531,-70.8001,0
+Eliphaz|MS,Tate,34.6557,-90.1187,0
+Eliska|AL,Monroe,31.3527,-87.6830,0
+Elite Acres|MD,Wicomico,38.4226,-75.6699,0
+Elixer|MO,Dallas,37.8920,-93.1185,0
+Eliza|AL,Jackson,34.8640,-85.6130,0;IL,Mercer,41.2959,-90.9676,6;LA,West Baton Rouge,30.3288,-91.2290,0
+Elizabeth|AR,Fulton,36.3315,-92.0960,0;CO,Elbert,39.3603,-104.5969,11;FL,Hillsborough,27.9663,-82.4500,0;GA,Cobb,33.9762,-84.5474,0;IL,Jo Daviess,42.3178,-90.2215,9;IN,Harrison,38.1212,-85.9741,8;LA,Allen,30.8685,-92.7929,9;MN,Otter Tail,46.3797,-96.1292,7;MS,Washington,33.4237,-90.8812,8;NC,Mecklenburg,35.2138,-80.8053,0;NJ,Union,40.6640,-74.2107,17;OH,Muskingum,39.8753,-82.0618,0;PA,Allegheny,40.2692,-79.8898,10;TN,Crockett,35.9645,-89.1776,0;TN,Morgan,36.1542,-84.5763,0;TX,Jefferson,30.0766,-94.1888,0;WV,Wirt,39.0634,-81.3951,9
+Elizabeth Acres|FL,Hillsborough,27.6493,-82.3904,0;VA,Portsmouth (city),36.8224,-76.3866,0
+Elizabeth City|NC,Cleveland,35.2929,-81.4912,0;NC,Pasquotank,36.2946,-76.2510,14
+Elizabeth City Beach|NC,Camden,36.2546,-76.0980,0
+Elizabeth Colonia|TX,Hidalgo,26.1834,-97.8822,0
+Elizabeth Court|FL,Hillsborough,28.0301,-82.4214,0
+Elizabeth Heights|NC,Wilson,35.7763,-77.9172,0;SC,Greenville,34.7957,-82.4446,0
+Elizabeth Lake|CA,Los Angeles,34.6565,-118.3798,12
+Elizabeth Lake Estates|VA,Hampton (city),37.0531,-76.3250,0
+Elizabeth Manor|VA,Portsmouth (city),36.8132,-76.3991,0
+Elizabeth Park|GA,Clayton,33.6426,-84.3441,0;ID,Shoshone,47.5296,-116.0929,0;ME,Cumberland,43.5940,-70.2353,0;VA,Norfolk (city),36.8404,-76.2180,0;VA,Stafford,38.4703,-77.4410,0
+Elizabeth River Shores|VA,Virginia Beach (city),36.8288,-76.2110,0
+Elizabethport|NJ,Union,40.6501,-74.1871,0
+Elizabeths Delight|MD,Montgomery,39.1651,-77.4178,0
+Elizabeths Landing|MD,Anne Arundel,39.1557,-76.5283,0
+Elizabethton|TN,Carter,36.3487,-82.2107,14
+Elizabethtown|IL,Hardin,37.4459,-88.3050,8;IN,Bartholomew,39.1351,-85.8133,9;KY,Hardin,37.6940,-85.8591,15;NC,Bladen,34.6293,-78.6053,12;NM,Colfax,36.6192,-105.2845,0;NY,Essex,44.2162,-73.5910,11;NY,Herkimer,42.9662,-75.0790,0;OH,Guernsey,40.0359,-81.4065,0;OH,Hamilton,39.1587,-84.8047,9;OH,Seneca,41.0667,-83.0685,x;PA,Lancaster,40.1529,-76.6027,14;SD,Lawrence,44.3875,-103.7033,x;TX,Denton,33.0218,-97.2767,0
+Elizabethville|PA,Dauphin,40.5490,-76.8119,10
+Elizan Beach|WA,Thurston,47.1290,-123.0010,0
+Elizaville|IN,Boone,40.1267,-86.3758,8;KY,Fleming,38.4195,-83.8255,9;NY,Columbia,42.0509,-73.7937,0
+Elize|MS,Chickasaw,33.8409,-88.9001,x
+Elk|AR,Pike,34.1654,-93.5135,x;CA,Fresno,36.7502,-119.4929,0;CA,Mendocino,39.1302,-123.7178,0;IN,Morgan,39.4459,-86.4292,0;MD,Cecil,39.5451,-75.8372,0;NM,Chaves,32.9432,-105.3344,0;OH,Noble,39.6731,-81.3359,0;TX,McLennan,31.6166,-96.9358,0;WA,Spokane,48.0163,-117.2766,0;WV,Kanawha,38.3609,-81.6654,0;WV,Tucker,39.0218,-79.5378,0;WY,Teton,43.7866,-110.5474,0
+Elk Basin|WY,Park,44.9905,-108.8640,0
+Elk Bend|ID,Lemhi,44.8844,-113.9690,0
+Elk Branch|WV,Berkeley,39.5004,-78.1150,x
+Elk Brook|NY,Delaware,41.9743,-75.0549,0
+Elk Chester|KY,Fayette,38.0720,-84.6180,0
+Elk City|ID,Idaho,45.8269,-115.4368,11;KS,Montgomery,37.2892,-95.9117,8;NE,Douglas,41.3717,-96.2678,0;OK,Beckham,35.4120,-99.4043,13;OR,Lincoln,44.6196,-123.8796,0;PA,Clarion,41.2442,-79.5017,0;WV,Barbour,39.1423,-80.1081,0
+Elk County|KS,,37.454,-96.244,c;PA,,41.425,-78.649,c
+Elk Creek|CA,Glenn,39.6052,-122.5392,10;ID,Shoshone,47.5338,-116.0579,0;KY,Spencer,38.1003,-85.3711,12;MO,Texas,37.1889,-91.9971,0;NE,Johnson,40.2861,-96.1295,6;NY,Otsego,42.5915,-74.8235,0;VA,Grayson,36.7215,-81.1770,0;WA,Pacific,46.6648,-123.4471,0;WI,Trempealeau,44.4269,-91.3996,0
+Elk Estates|AL,Limestone,34.8279,-87.1367,0
+Elk Falls|KS,Elk,37.3673,-96.1886,7
+Elk Flat|OR,Union,45.5693,-117.8191,x
+Elk Forest|MD,Cecil,39.5340,-75.8669,0;WV,Kanawha,38.3895,-81.5932,0
+Elk Fork|OH,Vinton,39.2826,-82.4682,0
+Elk Garden|VA,Russell,36.9090,-81.9801,0;WV,Mineral,39.3834,-79.1542,8
+Elk Grove|CA,Humboldt,41.3643,-124.0226,x;CA,Sacramento,38.4088,-121.3716,17;PA,Columbia,41.3062,-76.4069,8;WI,Lafayette,42.6717,-90.3910,0
+Elk Grove Village|IL,Cook,42.0039,-87.9703,15
+Elk Haven|MD,Cecil,39.5671,-75.8583,0
+Elk Hill|VA,Goochland,37.7176,-78.0875,0
+Elk Hills|WV,Kanawha,38.4001,-81.5735,0
+Elk Horn|IA,Shelby,41.5917,-95.0600,9;KY,Taylor,37.3165,-85.2852,0
+Elk Lake|OR,Deschutes,43.9815,-121.8059,0;PA,Susquehanna,41.7517,-75.9502,0
+Elk Lick|OH,Clermont,39.0267,-84.1297,0;OH,Clermont,39.0278,-84.1310,x
+Elk Lick Neighborhood|KY,Owsley,37.4632,-83.7396,x
+Elk Mill Village|TN,Lincoln,35.1623,-86.5667,0
+Elk Mills|MD,Cecil,39.6587,-75.8260,0;PA,Chester,39.7279,-75.9224,0;TN,Carter,36.2726,-81.9898,0
+Elk Mound|WI,Dunn,44.8730,-91.6910,10
+Elk Mountain|NC,Buncombe,35.6379,-82.5935,0;WY,Carbon,41.6875,-106.4134,7
+Elk Neck|MD,Cecil,39.5129,-75.9513,0
+Elk Park|MT,Jefferson,46.1649,-112.3722,0;NC,Avery,36.1573,-81.9782,9;PA,Fayette,39.7620,-79.4523,0
+Elk Plain|WA,Pierce,47.0532,-122.3976,12
+Elk Point|NV,Douglas,38.9860,-119.9566,0;SD,Union,42.6833,-96.6836,11
+Elk Ranch Park|MD,Cecil,39.5387,-75.8902,0
+Elk Rapids|MI,Antrim,44.8956,-85.4165,11
+Elk Ridge|GA,Newton,33.5832,-83.8027,0;UT,Utah,40.0113,-111.6769,12
+Elk River|CA,Humboldt,40.7362,-124.1742,0;ID,Clearwater,46.7835,-116.1799,7;MN,Sherburne,45.3039,-93.5672,15
+Elk River Basin|MD,Cecil,39.5112,-75.8694,0
+Elk River Estates|MD,Cecil,39.5551,-75.8861,0
+Elk River Junction|IA,Clinton,41.9797,-90.1740,0;WV,Randolph,38.7918,-79.7612,0
+Elk River View|AL,Lauderdale,34.7881,-87.2725,0
+Elk Run|VA,Fauquier,38.5551,-77.6708,0
+Elk Run Heights|IA,Black Hawk,42.4669,-92.2566,10
+Elk Run Junction|WV,Boone,37.9921,-81.5429,0
+Elk Shoal|NC,Yancey,35.9423,-82.3907,0
+Elk Shores|AL,Lauderdale,34.8176,-87.2214,0
+Elk Springs|CO,Moffat,40.3555,-108.4484,0;MO,McDonald,36.5837,-94.4563,0
+Elk Summit|ID,Idaho,46.3238,-114.6498,0
+Elk Valley|KY,Muhlenberg,37.2320,-87.0566,x;NC,Avery,36.1721,-81.9112,0;TN,Campbell,36.4837,-84.2458,0
+Elka Park|NY,Greene,42.1593,-74.1574,0
+Elkader|IA,Clayton,42.8539,-91.4054,10;KS,Logan,38.7933,-100.8588,0
+Elkahatchee Heights|AL,Tallapoosa,32.8968,-85.9730,0
+Elkahatchee Park|AL,Tallapoosa,32.9196,-85.9711,0
+Elkatawa|KY,Breathitt,37.5570,-83.4268,0
+Elkdale|CO,Grand,40.0403,-105.8811,0;NY,Cattaraugus,42.2151,-78.7536,0;PA,Chester,39.7904,-75.9149,0;PA,Susquehanna,41.6817,-75.5532,0
+Elkfork|KY,Morgan,37.9648,-83.1330,0
+Elkhart|IA,Polk,41.7917,-93.5222,10;IL,Logan,40.0206,-89.4829,9;IN,Elkhart,41.6820,-85.9767,16;KS,Morton,37.0081,-101.8902,11;TX,Anderson,31.6252,-95.5794,10
+Elkhart County|IN,,41.597,-85.859,c
+Elkhart Lake|WI,Sheboygan,43.8333,-88.0179,10
+Elkhead|CO,Routt,40.6486,-107.2076,0;MO,Christian,37.0137,-92.9305,0;OR,Douglas,43.5407,-123.1851,0;TN,Grundy,35.3584,-85.8314,0
+Elkhorn|CA,Monterey,36.8244,-121.7405,12;LA,Concordia,31.6166,-91.6662,0;MD,Howard,39.1873,-76.8366,0;MI,Schoolcraft,45.9547,-86.4068,0;MO,Ray,39.3092,-94.1127,0;MT,Beaverhead,45.4894,-113.0364,0;MT,Jefferson,46.2747,-111.9458,12;NE,Douglas,41.2864,-96.2345,0;OR,Marion,44.8357,-122.3620,0;PA,Allegheny,40.2220,-79.9637,0;TN,Henry,36.3339,-88.1592,0;VA,Halifax,36.8646,-79.1097,0;WI,Walworth,42.6728,-88.5445,13;WV,McDowell,37.3857,-81.4109,0
+Elkhorn City|KY,Pike,37.3040,-82.3510,10
+Elkhorn Grove|IL,Carroll,42.0081,-89.7346,0
+Elkhorn Hot Springs|MT,Beaverhead,45.4555,-113.1098,0
+Elkhorn Junction|WY,Sublette,42.4322,-109.2415,0
+Elkhorn Parks|KY,Fayette,38.0712,-84.4697,0
+Elkhorn Tavern|AR,Benton,36.4537,-94.0158,0
+Elkhorn Village|ID,Blaine,43.6794,-114.3325,0
+Elkhorn Woods|OR,Marion,44.8132,-122.4012,0
+Elkhurst|MO,Boone,38.8325,-92.2521,0;WV,Clay,38.4476,-81.1559,0;WY,Uinta,41.4919,-110.3504,0
+Elkin|KY,Clark,37.9129,-84.2238,0;NC,Surry,36.2443,-80.8484,12;PA,Indiana,40.8040,-79.1081,0
+Elkin Valley|NC,Surry,36.2732,-80.8531,0
+Elkins|AR,Washington,36.0015,-94.0083,12;LA,Caddo,32.4002,-93.8341,0;NH,Merrimack,43.4209,-71.9373,0;NM,Chaves,33.6945,-104.0550,0;TN,Cannon,35.8015,-86.0042,x;TN,Franklin,35.2601,-86.1325,0;TN,Hickman,35.8226,-87.4803,0;WV,Randolph,38.9259,-79.8467,13
+Elkins Fork|KY,Pike,37.6545,-82.3882,x
+Elkins Hills|NC,Orange,35.9299,-79.0631,0
+Elkins Junction|WV,Randolph,38.9143,-79.8648,0
+Elkins Park|AR,Randolph,36.4098,-90.8993,0;PA,Montgomery,40.0771,-75.1268,10
+Elkins Park Gardens|PA,Montgomery,40.0751,-75.1230,0
+Elkins Park House|PA,Montgomery,40.0758,-75.1331,0
+Elkinsville|IN,Brown,39.0762,-86.2647,0
+Elkland|MO,Webster,37.4431,-93.0310,0;PA,Tioga,41.9862,-77.3108,11
+Elkmont|AL,Limestone,34.9290,-86.9739,9;TN,Sevier,35.6537,-83.5804,0
+Elkmont Springs|TN,Giles,35.0051,-86.8669,0
+Elkmore|MD,Cecil,39.5565,-75.8780,0
+Elko|AL,Madison,34.7093,-86.6711,0;GA,Houston,32.3310,-83.7063,0;KY,Edmonson,37.1617,-86.1353,0;MN,Scott,44.5647,-93.3269,0;MO,Putnam,40.4150,-92.8649,0;NV,Elko,40.8324,-115.7631,14;SC,Barnwell,33.3804,-81.3796,7;VA,Henrico,37.4729,-77.2114,0
+Elko County|NV,,41.146,-115.358,c
+Elko New Market|MN,Scott,44.5647,-93.3269,12
+Elkol|WY,Lincoln,41.7238,-110.6124,0
+Elkport|IA,Clayton,42.7397,-91.2779,5
+Elkridge|MD,Howard,39.2126,-76.7136,12;WV,Fayette,38.0804,-81.3340,0
+Elkridge Heights|MD,Howard,39.2121,-76.7180,0
+Elks|LA,Lafayette,30.1827,-91.9893,0
+Elks Terrace|NJ,Salem,39.5590,-75.4410,0
+Elks View|OH,Ashtabula,41.8895,-80.8285,0
+Elkton|CO,Gunnison,38.9636,-107.0334,0;CO,Teller,38.7222,-105.1505,0;FL,Hillsborough,27.8207,-82.3392,0;FL,St. Johns,29.7830,-81.4259,0;IA,Buena Vista,42.7975,-95.3683,0;IL,Washington,38.2917,-89.5568,0;KY,Todd,36.8100,-87.1542,11;MD,Cecil,39.6068,-75.8333,14;MI,Huron,43.8195,-83.1808,10;MN,Mower,43.6627,-92.7085,7;MO,Hickory,37.8525,-93.4260,0;NC,Bladen,34.4668,-78.6053,0;OH,Columbiana,40.7620,-80.6987,0;OR,Douglas,43.6376,-123.5682,8;SD,Brookings,44.2361,-96.4812,10;TN,Giles,35.0523,-86.8886,9;VA,Rockingham,38.4079,-78.6236,12
+Elkton Heights|MD,Cecil,39.6151,-75.8335,0
+Elkton Landing|MD,Cecil,39.5976,-75.8408,0
+Elktonia|MD,Anne Arundel,38.9618,-76.4755,0
+Elkview|PA,Chester,39.8084,-75.8952,0;WV,Kanawha,38.4429,-81.4804,10
+Elkville|IL,Jackson,37.9101,-89.2359,10;NC,Wilkes,36.0699,-81.4018,0
+Elkwater|WV,Randolph,38.6365,-80.0153,0
+Elkwood|AL,Madison,34.9776,-86.7236,0;VA,Culpeper,38.5118,-77.8558,0
+Elkwood Estates|MD,Cecil,39.5957,-75.8283,0
+Ella|AR,Pope,35.7015,-92.8141,x;KY,Adair,37.1567,-85.1397,0;OR,Morrow,45.6312,-119.8089,0;PA,Jefferson,41.3101,-79.1906,0;SC,Lexington,34.0643,-81.4259,0;TX,Jim Wells,27.4736,-98.1058,0;WI,Pepin,44.5366,-92.0502,0
+Ella Gap|GA,Gilmer,34.6420,-84.4991,0
+Ella Park|GA,Camden,31.0597,-81.5690,x
+Ellabell|GA,Bryan,32.1235,-81.4857,0
+Ellamore|WV,Upshur,38.9243,-80.0904,0
+Ellard|MS,Calhoun,34.0159,-89.4148,0
+Ellards|AL,Perry,32.8148,-87.2608,0
+Ellaville|AL,Winston,34.2573,-87.3200,0;FL,Jackson,30.9749,-85.3766,0;FL,Suwannee,30.3813,-83.1726,0;GA,Schley,32.2382,-84.3091,11;MD,Prince George's,38.9593,-76.9430,0;OK,Pottawatomie,35.1015,-96.8095,0
+Ellawhite|AL,Perry,32.4382,-87.4992,0
+Ellegood Estates|MD,Wicomico,38.4343,-75.5738,0
+Ellejoy|TN,Blount,35.8095,-83.7552,0
+Ellemans|OH,Miami,40.0084,-84.3394,x
+Ellen|AR,White,35.1434,-91.5918,x;GA,Fulton,33.8007,-84.4424,0;KY,Lawrence,38.0515,-82.7457,0;TX,Hale,34.0215,-101.6266,0
+Ellen Gowan|PA,Schuylkill,40.8173,-76.1763,0
+Ellen Park Colonia|TX,El Paso,31.6532,-106.2736,0
+Ellen Place|LA,East Baton Rouge,30.5516,-91.1343,0
+Ellenboro|NC,Rutherford,35.3290,-81.7587,10;WI,Grant,42.7833,-90.6137,0;WV,Ritchie,39.2645,-81.0562,8
+Ellenborough|MD,Talbot,38.7323,-76.1094,0
+Ellenburg|NY,Clinton,44.8939,-73.8365,0
+Ellenburg Center|NY,Clinton,44.8648,-73.8971,0
+Ellenburg Depot|NY,Clinton,44.9059,-73.8010,0
+Ellendale|DE,Sussex,38.8071,-75.4227,9;LA,Terrebonne,29.6322,-90.8093,0;MN,Steele,43.8727,-93.3013,9;MO,St. Louis (city),38.6131,-90.3123,0;NC,Alexander,35.9257,-81.2795,0;ND,Dickey,46.0028,-98.5270,10;NV,Nye,38.0985,-116.7570,x;OR,Polk,44.9298,-123.3562,0;TN,Shelby,35.2306,-89.8259,0;VA,Smyth,36.9165,-81.5698,0
+Ellendale Forge|PA,Dauphin,40.3995,-76.8525,0
+Ellenora|OH,Hamilton,39.0834,-84.3747,0
+Ellenorah|MO,Gentry,40.3386,-94.3319,0
+Ellensburg|WA,Kittitas,46.9965,-120.5478,14
+Ellenton|FL,Manatee,27.5217,-82.5276,11;GA,Colquitt,31.1760,-83.5874,8;PA,Lycoming,41.5395,-76.8041,0;SC,Barnwell,33.1988,-81.7559,x
+Ellenville|NY,Ulster,41.7170,-74.3957,12
+Ellenwood|MD,Charles,38.5218,-76.9414,0
+Ellenwood Acres|SC,Greenwood,34.1696,-82.1873,0
+Ellenwood Homes|GA,Clayton,33.6148,-84.3010,0
+Eller Commons|IN,Hamilton,39.9375,-86.0628,0
+Eller Run|IN,Hamilton,39.9397,-86.0572,0
+Eller Trails|IN,Hamilton,39.9389,-86.0636,0
+Ellerbe|NC,Richmond,35.0713,-79.7614,10
+Ellerbe Grove|NC,Richmond,34.8649,-79.7781,0
+Ellerbe Road Estates|LA,Caddo,32.3868,-93.7210,0
+Ellerbe Woods|LA,Caddo,32.3704,-93.7043,0
+Ellerbee|FL,Union,30.1055,-82.2054,0;SC,Kershaw,34.1288,-80.5534,x;SC,Sumter,34.1096,-80.5470,x
+Ellerbees Mill|SC,Sumter,34.0679,-80.5317,0
+Ellerbeetown|GA,Upson,32.9101,-84.4569,0
+Ellerslie|FL,Pasco,28.3106,-82.1490,0;GA,Harris,32.6315,-84.8013,11;LA,St. Mary,29.6397,-91.5096,0;MD,Allegany,39.7206,-78.7742,9;MO,Callaway,38.7209,-92.0946,x;NY,Ulster,41.8943,-73.9429,0;PA,Bucks,40.1076,-74.9163,0
+Ellerslie Heights|MD,Charles,38.5004,-77.0480,0
+Ellerson|VA,Hanover,37.6179,-77.3975,0
+Ellerson Mill|VA,Hanover,37.5951,-77.3578,0
+Ellerth|MN,Marshall,48.3550,-96.4775,0
+Ellerton|MD,Frederick,39.5273,-77.5433,0;OH,Montgomery,39.6776,-84.3094,0
+Ellerville|OK,Cherokee,36.0312,-94.9022,0
+Ellery|IL,Wayne,38.3548,-88.1487,0
+Ellery Center|NY,Chautauqua,42.1828,-79.3470,0
+Elleslie|MS,Issaquena,32.8732,-91.0515,0
+Elleston Acres|SC,Greenville,34.8546,-82.3729,0
+Ellet|OH,Summit,41.0514,-81.4354,0
+Ellett|VA,Montgomery,37.1915,-80.3667,0
+Elletts Crossing|VA,Hanover,37.7985,-77.4694,0
+Ellettsville|IN,Monroe,39.2339,-86.6250,13
+Ellicott|CA,Santa Cruz,36.9216,-121.8369,0;CO,El Paso,38.8383,-104.3869,13;NY,Erie,42.7345,-78.7314,0
+Ellicott City|MD,Howard,39.2673,-76.7983,14
+Ellicott Estates|NY,Chautauqua,42.3786,-79.4267,0
+Ellicott Hills|MD,Howard,39.2715,-76.8094,0
+Ellicottville|NY,Cattaraugus,42.2751,-78.6728,8
+Ellie Spring|GA,Catoosa,34.9234,-85.1663,0
+Elliff|MO,McDonald,36.6978,-94.4324,0
+Ellijay|GA,Gilmer,34.6948,-84.4821,11;NC,Macon,35.1918,-83.2704,0
+Ellinger|TX,Fayette,29.8394,-96.7053,8
+Ellingson|SD,Perkins,45.8667,-102.8699,x
+Ellington|CT,Capitol,41.9040,-72.4698,0;KY,Cumberland,36.7573,-85.4230,0;LA,St. Charles,29.9058,-90.3806,0;MI,Tuscola,43.5539,-83.3213,0;MO,Reynolds,37.2417,-90.9687,10;NY,Chautauqua,42.2167,-79.1078,0
+Ellington Heights|NC,Rutherford,35.3487,-81.9387,0
+Ellington Park|TN,Williamson,35.8720,-86.8397,0
+Ellingwood Corner|ME,Waldo,44.6751,-68.9184,0
+Ellinor|KS,Chase,38.3933,-96.4281,0
+Ellinor Village|FL,Volusia,29.2800,-81.0409,0
+Ellinwood|KS,Barton,38.3556,-98.5809,11
+Elliot|CA,Alameda,37.6727,-121.8388,x;MD,Frederick,39.3987,-77.2878,0;TX,Robertson,30.9538,-96.5686,0;WV,Fayette,38.1793,-80.9893,x
+Elliot Acres|LA,East Baton Rouge,30.3632,-90.9904,0;NC,Mecklenburg,35.1726,-80.9031,0
+Elliot City|LA,Pointe Coupee,30.5557,-91.6840,x
+Elliot Estates|UT,Davis,40.9644,-111.8822,0
+Elliot Ford|MO,Oregon,36.6626,-91.6224,0
+Elliot Landing|ME,Penobscot,44.8937,-68.7723,0
+Elliots Addition|DE,New Castle,39.7398,-75.6135,0
+Elliots Place|MD,Wicomico,38.4365,-75.6830,0
+Elliotsville|AL,Shelby,33.2001,-86.8292,0;WV,Taylor,39.2895,-80.0456,0
+Elliott|AR,Ouachita,33.4573,-92.8279,0;CA,San Joaquin,38.2346,-121.1808,x;IA,Montgomery,41.1492,-95.1639,8;IL,Ford,40.4648,-88.2723,8;IN,Vanderburgh,38.1217,-87.4728,0;MD,Dorchester,38.3101,-75.9963,8;MO,Lawrence,37.0428,-93.7477,0;MS,Grenada,33.6835,-89.7493,12;NC,Sampson,34.9841,-78.2136,0;ND,Ransom,46.4022,-97.8148,4;OK,Nowata,36.9423,-95.6294,0;PA,Allegheny,40.4501,-80.0589,0;SC,Lee,34.1071,-80.1637,10;TX,Wilbarger,34.1501,-99.0556,0;WA,King,47.4657,-122.1398,0
+Elliott Ave|WA,Yakima,46.5921,-120.6659,0
+Elliott Corner|CA,Mariposa,37.4627,-119.7746,0
+Elliott County|KY,,38.118,-83.098,c
+Elliott Crossroads|AL,DeKalb,34.6129,-85.7686,0;OH,Morgan,39.5309,-81.9438,0
+Elliott Prairie|OR,Clackamas,45.1360,-122.7568,0
+Elliotts|CT,Northeastern Connecticut,41.8334,-72.0117,0
+Elliotts Bluff|GA,Camden,30.8458,-81.5615,0
+Elliotts Mill|PA,Cumberland,40.2104,-77.2725,0
+Elliotts Mills|PA,Lawrence,41.0351,-80.1434,0
+Elliotts Plantation|GA,Camden,30.8391,-81.5748,0
+Elliottsburg|PA,Perry,40.3890,-77.2889,0
+Elliottson|PA,Cumberland,40.2001,-77.2725,0
+Elliottstown|IL,Effingham,39.0012,-88.4528,0
+Elliottsville|PA,Fayette,39.7695,-79.6264,0
+Elliottville|KY,Rowan,38.1829,-83.2757,0;OH,Athens,39.3120,-82.1226,0
+Elliotville|CT,Northeastern Connecticut,41.8418,-71.8295,x
+Ellis|AL,Dallas,32.1363,-87.2353,0;CA,Riverside,33.7720,-117.2192,0;CA,Shasta,40.5582,-122.0425,x;FL,Jackson,30.9327,-85.2360,0;GA,Douglas,33.7740,-84.7069,0;GA,Jeff Davis,31.6766,-82.7074,x;ID,Custer,44.6919,-114.0484,0;IL,Christian,39.5901,-89.5290,0;IL,Sangamon,39.9467,-89.5987,0;IL,Vermilion,40.3553,-87.8850,0;IN,Clinton,40.3723,-86.5103,0;IN,Greene,39.0637,-87.2228,0;IN,Steuben,41.6326,-84.9152,0;KS,Ellis,38.9381,-99.5607,11;LA,Acadia,30.3035,-92.4068,0;MA,Norfolk,42.2140,-71.1912,0;MN,Cass,46.5141,-94.6970,0;MO,Vernon,37.8248,-94.4486,0;NE,Gage,40.2183,-96.8759,0;NY,Tompkins,42.4254,-76.3813,0;OH,Muskingum,40.0462,-81.9829,0;SC,Saluda,34.1329,-81.7729,x;SD,Minnehaha,43.5625,-96.8306,0;WI,Portage,44.5752,-89.4465,0;WV,Gilmer,38.9379,-80.7165,0
+Ellis Chapel|AR,Cross,35.1931,-90.8996,0
+Ellis Church|FL,Jackson,30.9652,-85.2397,0
+Ellis Cliffs|MS,Adams,31.4016,-91.4521,0
+Ellis Corner|ME,Penobscot,44.9653,-69.2520,0;ME,Somerset,44.8028,-69.8295,0;SD,Minnehaha,43.6016,-96.8309,0
+Ellis County|KS,,38.915,-99.317,c;OK,,36.218,-99.755,c;TX,,32.348,-96.795,c
+Ellis Crossroads|AL,Lowndes,31.9782,-86.4514,0;NC,Rowan,35.7246,-80.4656,0
+Ellis Estates|OH,Summit,40.9707,-81.5022,0
+Ellis Flats|RI,Washington,41.4559,-71.6981,0
+Ellis Fork|VA,Surry,37.0032,-76.9005,0
+Ellis Grove|IL,Randolph,38.0089,-89.9059,8
+Ellis Mill|TN,Monroe,35.3898,-84.3738,0
+Ellis Mills|TN,Houston,36.3067,-87.5575,0
+Ellis Park|UT,Davis,40.8952,-111.8583,0
+Ellis Place|CA,Tulare,36.5211,-119.0190,0
+Ellis Plantation|GA,Jefferson,33.1096,-82.3385,0
+Ellis Point|GA,Glynn,31.2102,-81.5195,0
+Ellis Prairie|MO,Texas,37.4134,-92.0396,0
+Ellis Store|NC,Bertie,35.9693,-76.8794,0
+Ellisboro|NC,Rockingham,36.3326,-79.9778,0
+Ellisburg|KY,Casey,37.4673,-84.9194,0;NJ,Camden,39.9137,-75.0104,9;NY,Jefferson,43.7328,-76.1360,8;PA,Potter,41.9312,-77.8933,0
+Ellisdale|NJ,Burlington,40.1318,-74.5840,0
+Ellisforde|WA,Okanogan,48.7899,-119.4012,0
+Ellison|AL,Marengo,32.0332,-87.7125,x;AR,Jefferson,34.3437,-91.9021,0;IL,Warren,40.7714,-90.7696,x;IN,Allen,41.0278,-85.2558,0;NV,Humboldt,40.8488,-117.0984,0;UT,Davis,41.0591,-111.9708,0;WV,Summers,37.5840,-80.9918,0
+Ellison Bay|WI,Door,45.2547,-87.0715,11
+Ellison Creek Estates|AZ,Gila,34.3603,-111.1843,0
+Ellison Crossroads|AL,Blount,34.0454,-86.3353,0
+Ellison Estates|GA,Cobb,33.7940,-84.5824,0
+Ellison Place|AZ,Graham,33.0098,-110.3156,x;UT,Davis,40.8699,-111.8569,0
+Ellison Ridge|KY,Lincoln,37.2795,-84.7107,x;MS,Winston,33.0679,-88.8812,0;WV,Summers,37.5773,-81.0404,0
+Ellison Springs|TX,Eastland,32.2415,-98.6312,x
+Ellison Woods|UT,Salt Lake,40.6338,-111.8269,0
+Ellisonville|OH,Lawrence,38.6045,-82.6468,0
+Ellisport|WA,King,47.4204,-122.4354,0
+Elliston|IN,Greene,39.0278,-86.9708,0;KY,Grant,38.7345,-84.7466,0;KY,Madison,37.7409,-84.1552,0;MT,Powell,46.5622,-112.4309,12;OH,Ottawa,41.5475,-83.2802,0;VA,Montgomery,37.2165,-80.2325,9
+Ellistown|MS,Union,34.4448,-88.8409,0;NY,Tioga,42.0087,-76.4774,0
+Ellisville|AL,Baldwin,30.6280,-87.7930,0;AL,Cherokee,34.0648,-85.6100,0;AL,Washington,31.5454,-88.2133,0;AR,Calhoun,33.7009,-92.3571,0;FL,Columbia,30.0038,-82.5973,0;IL,Fulton,40.6267,-90.3051,6;IN,Allen,41.0181,-85.2841,0;KY,Nicholas,38.3909,-84.0208,0;MA,Plymouth,41.8445,-70.5417,0;MO,St. Louis,38.5926,-90.5871,13;MS,Jones,31.6041,-89.1956,12;NH,Cheshire,43.0192,-72.1995,0;VA,Louisa,38.0974,-77.9944,0;WA,King,47.5223,-121.7582,0;WI,Kewaunee,44.4578,-87.6843,0
+Ellithorpe|CT,Capitol,41.9951,-72.3140,0
+Ellmaker|IA,Jefferson,40.9728,-92.0827,0
+Ellmitch|KY,Ohio,37.6295,-86.6997,0
+Elloam|MT,Blaine,48.8867,-109.3896,x
+Elloree|SC,Orangeburg,33.5310,-80.5720,9
+Ellport|PA,Lawrence,40.8640,-80.2590,10
+Ellsberry|OH,Brown,38.6792,-83.7210,0
+Ellsinore|MO,Carter,36.9342,-90.7468,9
+Ellson|MN,Pine,46.3174,-93.0113,0
+Ellston|IA,Ringgold,40.8403,-94.1086,5
+Ellsworth|AR,Logan,35.2909,-93.5582,x;CT,Northwest Hills,41.8301,-73.4271,0;FL,Hillsborough,27.9809,-82.2837,0;IA,Hamilton,42.3128,-93.5788,9;IL,Cook,41.9278,-87.8112,0;IL,McLean,40.4503,-88.7167,7;IN,Dubois,38.4278,-86.7183,0;KS,Ellsworth,38.7306,-98.2281,12;LA,Terrebonne,29.6733,-90.8151,0;ME,Hancock,44.5434,-68.4195,13;MI,Antrim,45.1656,-85.2462,9;MN,Nobles,43.5180,-96.0184,9;MO,Texas,37.4531,-92.0115,0;NE,Sheridan,42.0586,-102.2807,0;NH,Grafton,43.8740,-71.7365,0;NV,Nye,38.9730,-117.7548,x;OH,Mahoning,41.0242,-80.8573,0;PA,Washington,40.1120,-80.0173,10;TX,Grayson,33.7045,-96.5811,0;WA,Clark,45.6040,-122.5643,0;WI,Pierce,44.7322,-92.4874,12
+Ellsworth County|KS,,38.697,-98.205,c
+Ellsworth Falls|ME,Hancock,44.5623,-68.4386,0
+Ellsworth Junction|FL,Lake,28.7636,-81.7256,0
+Ellwell|PA,Bradford,41.5751,-76.2635,0
+Ellwood|CA,Santa Barbara,34.4317,-119.8879,0;GA,Richmond,33.3043,-82.1293,0;KY,Pike,37.3245,-82.5785,0;MD,Dorchester,38.6868,-75.8874,0;SC,Berkeley,33.1110,-79.9362,0
+Ellwood City|PA,Lawrence,40.8617,-80.2865,13
+Ellwood Estates|CA,Santa Barbara,34.6594,-120.4774,0
+Ellwood Park|NY,Erie,42.9756,-78.8531,0
+Elly|VA,Madison,38.3382,-78.2072,0
+Ellzey|FL,Levy,29.3111,-82.7934,0
+Elm|AR,Clark,34.3279,-93.3905,x;CO,Weld,40.3536,-104.7839,0;MI,Wayne,42.3767,-83.3313,0;MO,Johnson,38.8533,-94.0424,0;NJ,Camden,39.6793,-74.8291,0;OH,Tuscarawas,40.3120,-81.4101,x;PA,Lancaster,40.2040,-76.3488,0
+Elm Abode|SC,Richland,34.0318,-81.0818,0
+Elm Acres|AL,Lauderdale,34.8404,-87.6022,0
+Elm Beach|NY,Seneca,42.7012,-76.7447,0
+Elm Bluff|AL,Dallas,32.1529,-87.0719,0
+Elm Center|OH,Putnam,41.1023,-84.0930,0
+Elm City|NC,Wilson,35.8065,-77.8633,10
+Elm Creek|NE,Buffalo,40.7195,-99.3720,10;TX,Maverick,28.7744,-100.4917,11
+Elm Creek Number 1 Colonia|TX,Maverick,28.7741,-100.5015,0
+Elm Creek Number 2 Colonia|TX,Maverick,28.7772,-100.5054,0
+Elm Estates|MN,Chisago,45.3922,-92.8553,0
+Elm Flat|TX,Navarro,32.0838,-96.3003,0
+Elm Grove|AR,Craighead,35.7290,-90.4843,0;IL,White,37.9950,-88.1248,x;KY,Lawrence,38.0592,-82.7863,x;LA,Bossier,32.3482,-93.5527,0;MA,Franklin,42.7098,-72.7037,0;NC,Bertie,36.1360,-76.9077,0;NC,Lenoir,35.1454,-77.5364,0;NY,Otsego,42.5554,-75.2254,0;OH,Pike,39.0465,-83.1638,0;OK,Adair,35.7960,-94.5681,11;PA,Fayette,39.9890,-79.6984,0;TN,Tipton,35.5729,-89.8126,0;TX,Caldwell,29.8908,-97.4875,0;TX,Cherokee,31.8718,-95.1013,0;TX,Fayette,29.7547,-97.2319,0;TX,San Saba,31.4277,-99.0559,0;TX,Wharton,29.4422,-96.3258,0;TX,Williamson,30.6852,-97.3200,0;WI,Waukesha,43.0431,-88.0790,13;WV,Ohio,40.0456,-80.6515,0
+Elm Grove Garden|LA,East Baton Rouge,30.5341,-91.1646,0
+Elm Grove Village|TX,Harris,30.0738,-95.1958,0
+Elm Hall|LA,Assumption,29.9341,-91.0507,0;MI,Gratiot,43.3650,-84.8353,10
+Elm Hall Junction|LA,Assumption,29.9202,-91.0420,0
+Elm Hill|CT,Capitol,41.6745,-72.7448,0;TN,Sequatchie,35.3906,-85.3325,0
+Elm Hollow Corner|KS,Riley,39.1894,-96.7122,0
+Elm Mills|KS,Barber,37.4339,-98.6870,0
+Elm Mott|TX,McLennan,31.6718,-97.0989,0
+Elm Park|AR,Scott,35.0215,-94.1191,0;LA,West Feliciana,30.8263,-91.3343,0;MN,Isanti,45.6730,-93.2761,0;NY,Richmond,40.6315,-74.1488,0
+Elm Park Village|NJ,Essex,40.7745,-74.2185,0
+Elm Point|IL,Bond,39.0059,-89.4737,x;MO,St. Charles,38.8181,-90.4871,0
+Elm Ridge|AL,Tuscaloosa,33.2212,-87.4806,0;TX,Milam,30.8477,-97.0414,0
+Elm Spring|IA,Sioux,43.3105,-96.4914,0
+Elm Springs|AR,Washington,36.2062,-94.2344,11;SD,Meade,44.3133,-102.5277,0;TN,Grainger,36.3362,-83.6007,0
+Elm Square|MA,Plymouth,42.0168,-71.0203,0
+Elm Store|AR,Randolph,36.4809,-91.1874,0
+Elm Terrace|WV,Ohio,40.0326,-80.6640,0
+Elm Tree|NY,Chautauqua,42.1559,-79.4739,0
+Elm Tree Corner|NY,Putnam,41.4658,-73.5844,0
+Elm Tree Corners|WI,Brown,44.5547,-88.0982,0
+Elm Tree Crossroads|IN,Adams,40.7884,-84.9561,0
+Elm Valley|NY,Allegany,42.1512,-77.8583,0
+Elm View|CA,Fresno,36.5474,-119.7913,0;TX,Grayson,33.4946,-96.7355,0
+Elm Wood|UT,Salt Lake,40.6808,-111.8380,0
+Elma|IA,Howard,43.2466,-92.4360,9;NY,Erie,42.8509,-78.6403,0;VA,Nelson,37.7538,-78.7950,0;WA,Grays Harbor,47.0034,-123.4088,12
+Elma Center|NY,Erie,42.8298,-78.6361,12
+Elmaton|TX,Matagorda,28.8864,-96.1400,0
+Elmbois|NY,Steuben,42.4842,-77.2300,0
+Elmbrook Terrace|PA,Lackawanna,41.3590,-75.5671,0
+Elmburg|KY,Shelby,38.3212,-85.0713,0
+Elmco|CA,Tulare,35.9925,-119.0429,0
+Elmcrest|NY,Onondaga,43.1331,-76.2358,0
+Elmcroft Estates|NY,Westchester,40.9644,-73.7497,0
+Elmdale|IN,Montgomery,40.1367,-87.0175,0;KS,Chase,38.3736,-96.6447,5;MI,Ionia,42.8536,-85.3111,0;MN,Morrison,45.8333,-94.4925,7;NY,St. Lawrence,44.3603,-75.5433,0;PA,Lackawanna,41.4118,-75.4605,0;RI,Providence,41.8395,-71.6092,x;TX,Taylor,32.4307,-99.6398,0
+Elmdale Estates|GA,Houston,32.5513,-83.6388,0
+Elmelhine|LA,Rapides,31.1157,-92.6901,0
+Elmendorf|KY,Fayette,38.1084,-84.4044,0;TX,Bexar,29.2561,-98.3328,11
+Elmer|KS,Reno,37.9695,-97.9303,0;LA,Lafourche,29.8188,-90.8659,0;LA,Rapides,31.1324,-92.6810,0;MD,Montgomery,39.1362,-77.4836,0;MI,Sanilac,43.4197,-82.9291,0;MN,St. Louis,47.1036,-92.7771,0;MO,Macon,39.9570,-92.6505,6;NJ,Salem,39.5951,-75.1702,10;OK,Jackson,34.4812,-99.3509,6;PA,Potter,41.9195,-77.6233,0
+Elmer City|WA,Okanogan,47.9979,-118.9545,8
+Elmer Hill|NY,Oneida,43.2798,-75.4496,0
+Elmfield|LA,Assumption,29.9369,-90.9954,0
+Elmgrove|NY,Monroe,43.1817,-77.7317,0;TX,Galveston,29.4633,-94.6741,0
+Elmhill Plantation|AL,Pike,31.7946,-85.9055,0
+Elmhurst|CA,Alameda,37.7519,-122.1719,0;DE,New Castle,39.7307,-75.5899,0;IL,DuPage,41.8995,-87.9403,15;IN,Madison,40.0978,-85.7214,0;KS,Johnson,38.9745,-94.6850,0;MD,Anne Arundel,39.1401,-76.6630,0;MI,Cheboygan,45.4961,-84.6887,0;NY,Chautauqua,42.1181,-79.2937,0;NY,Queens,40.7365,-73.8779,0;OH,Madison,39.8945,-83.4454,0;PA,Lackawanna,41.3779,-75.5446,0;VA,Norfolk (city),36.8835,-76.2302,0;WI,Langlade,45.0583,-89.1843,0;WV,Monroe,37.6337,-80.6295,0
+Elmhurst Estates|MD,Anne Arundel,39.1443,-76.6683,0
+Elmhurst Ridge|MD,Anne Arundel,39.1426,-76.6544,0
+Elmina|TX,Walker,30.5596,-95.4755,0
+Elmington|VA,Gloucester,37.4246,-76.4555,0
+Elmira|CA,Solano,38.3482,-121.9100,8;IA,Johnson,41.7228,-91.4249,0;ID,Bonner,48.4797,-116.4624,0;IL,Stark,41.1798,-89.8318,0;IN,LaGrange,41.5920,-85.2044,0;MI,Otsego,45.0645,-84.8562,0;MO,Ray,39.5072,-94.1547,5;NY,Chemung,42.0898,-76.8077,15;OH,Fulton,41.5792,-84.3083,0;OR,Lane,44.0657,-123.3554,10;WV,Braxton,38.6515,-80.9909,0
+Elmira Camp|MO,Ray,39.4964,-94.1577,0
+Elmira Crossroads|NC,Pitt,35.4293,-77.2019,0
+Elmira Heights|NY,Chemung,42.1298,-76.8208,12
+Elmo|AR,Independence,35.6209,-91.3918,0;CA,Kern,35.6794,-119.3304,0;KS,Dickinson,38.6842,-97.2300,0;MO,Nodaway,40.5183,-95.1155,7;MS,Jefferson,31.6218,-90.9384,0;MT,Lake,47.8305,-114.3496,8;PA,Clarion,41.2737,-79.5375,0;TX,Kaufman,32.7221,-96.1650,11;UT,Emery,39.3897,-110.8152,9;VA,Halifax,36.6765,-79.1222,0;WI,Grant,42.6428,-90.4360,0;WY,Carbon,41.8789,-106.5361,0
+Elmodel|GA,Baker,31.3457,-84.4724,0
+Elmonica|OR,Washington,45.5126,-122.8548,0
+Elmont|KS,Shawnee,39.1653,-95.7030,0;MO,Franklin,38.2356,-91.2426,0;NY,Nassau,40.7009,-73.7129,11;TX,Grayson,33.4229,-96.6378,0;VA,Hanover,37.7113,-77.4925,0
+Elmora|NJ,Union,40.6623,-74.2274,0;PA,Cambria,40.6017,-78.7464,9
+Elmore|AL,Elmore,32.5387,-86.3150,10;AR,Hot Spring,34.2768,-92.8696,x;CA,Shasta,40.8101,-122.3950,x;GA,Burke,33.1138,-82.0890,x;IL,Peoria,40.9567,-89.9771,0;ME,Knox,43.9604,-69.1959,0;MN,Faribault,43.5050,-94.0880,9;NC,Scotland,34.7946,-79.5087,0;ND,Richland,46.1958,-96.6054,0;OH,Ottawa,41.4762,-83.2958,10;SD,Lawrence,44.3155,-103.8874,0;TN,Crockett,35.7948,-89.3281,0;TN,Cumberland,36.1184,-85.0794,0;WI,Fond du Lac,43.5750,-88.3029,0;WV,Wyoming,37.5668,-81.4054,0
+Elmore City|OK,Garvin,34.6229,-97.3964,10
+Elmore County|AL,,32.597,-86.149,c;ID,,43.354,-115.469,c
+Elmore Crossroads|NC,Scotland,34.7929,-79.5117,0
+Elmore Desert Ranch|CA,Imperial,33.1037,-115.8006,0
+Elmore Park|TN,Shelby,35.1995,-89.8568,0
+Elmores Crossroads|NC,Gaston,35.2229,-81.1009,0
+Elmoville|IL,Jo Daviess,42.2656,-90.0471,0
+Elmrock|KY,Knott,37.4523,-83.0257,0
+Elms|ME,York,43.3412,-70.5639,0
+Elms Acres|OH,Stark,40.7962,-81.5962,0
+Elms Beach|MD,St. Mary's,38.1912,-76.3627,0
+Elmsford|NY,Westchester,41.0551,-73.8201,12
+Elmside|WI,Dane,43.0922,-89.3440,0
+Elmside Village|GA,Gwinnett,33.9515,-84.2541,0
+Elmsmere|NY,Westchester,40.9284,-73.8207,0
+Elmtown|TX,Anderson,31.8960,-95.6286,0
+Elmview|GA,Marion,32.3113,-84.5630,0;OH,Allen,40.6864,-84.1511,0
+Elmville|CT,Northeastern Connecticut,41.8315,-71.8765,0;KY,Franklin,38.3412,-84.7613,0;OH,Highland,39.0651,-83.4519,0
+Elmwood|AR,Boone,36.1442,-93.1055,0;AR,Chicot,33.4654,-91.2832,0;AR,Jefferson,34.2284,-91.7207,0;CT,Capitol,41.7332,-72.7226,0;DE,New Castle,39.6746,-75.6972,0;GA,Fulton,33.6659,-84.4391,0;IL,Lake,42.2147,-88.0934,0;IL,Peoria,40.7778,-89.9665,11;IN,Boone,40.0678,-86.4619,0;KY,Webster,37.5270,-87.4919,0;LA,De Soto,32.0096,-93.6377,x;LA,Jefferson,29.9566,-90.1898,11;LA,Vernon,31.0366,-93.3063,0;MA,Hampden,42.1959,-72.6245,0;MA,Plymouth,42.0098,-70.9620,0;MD,Baltimore,39.3523,-76.5222,0;ME,Cumberland,43.7226,-70.5667,0;MI,Iron,46.2222,-88.9099,0;MI,Tuscola,43.5847,-83.2833,0;MO,Cape Girardeau,37.2528,-89.5815,x;MO,Pike,39.4328,-91.0685,0;MO,Saline,39.0686,-93.4330,0;NC,Bertie,35.9729,-76.7144,0;NC,Iredell,35.7513,-80.7609,0;NE,Cass,40.8417,-96.2936,9;NH,Hillsborough,42.9720,-71.9551,0;NH,Merrimack,43.5179,-71.8412,0;NY,Cayuga,42.8267,-76.5233,0;OH,Ashtabula,41.8117,-80.9493,0;OH,Pickaway,39.5006,-82.9280,0;OK,Beaver,36.6164,-100.5226,0;PA,Philadelphia,39.9179,-75.2280,0;PA,York,39.9695,-76.6983,0;RI,Providence,41.7979,-71.4262,0;SC,Richland,34.0135,-81.0468,0;TN,Smith,36.2259,-85.8847,0;TX,Anderson,31.9196,-95.6311,0;WI,Pierce,44.7811,-92.1460,10;WV,Mason,38.6956,-81.8529,0;WV,Wayne,38.2087,-82.4374,0
+Elmwood Corners|NH,Rockingham,42.9309,-70.8281,0
+Elmwood Estates|VA,Fairfax,38.9432,-77.2000,0
+Elmwood Heights|WV,Wood,39.3409,-81.4273,0
+Elmwood Park|IL,Cook,41.9211,-87.8092,15;NJ,Bergen,40.9040,-74.1185,14;SC,Aiken,33.5043,-81.7032,0;WI,Racine,42.6922,-87.8223,9
+Elmwood Place|IL,Alexander,37.0159,-89.1859,0;OH,Hamilton,39.1873,-84.4880,11
+Elmwood Station|MA,Plymouth,42.0184,-70.9703,0
+Elmwood Terrace|PA,Bucks,40.1679,-74.8763,0;TN,Lincoln,35.1495,-86.5825,0
+Elna|CA,Inyo,37.0938,-118.2245,x;KY,Johnson,37.9084,-82.9616,0
+Elnora|AR,Randolph,36.1723,-90.9632,0;IN,Daviess,38.8784,-87.0858,9;NY,Saratoga,42.8929,-73.8212,0
+Elo|ID,Valley,44.8832,-116.0604,x;MI,Houghton,46.8733,-88.6371,0;WI,Winnebago,43.9383,-88.7062,0
+Elodias Colonia|TX,Starr,26.3934,-98.9214,0
+Elohim City|OK,Adair,35.6416,-94.5147,9
+Eloise|FL,Polk,27.9947,-81.7381,0;MI,Wayne,42.2859,-83.3388,0;TX,Falls,31.1230,-96.8086,0
+Eloise Woods|FL,Polk,28.0031,-81.6965,0
+Elon|AL,Madison,34.5429,-86.4689,0;AR,Ashley,33.0362,-91.8529,x;IA,Allamakee,43.2641,-91.3240,0;MS,Noxubee,33.0612,-88.5117,x;NC,Alamance,36.1029,-79.5067,13;VA,Amherst,37.5176,-79.1950,0
+Elon Village|GA,Dougherty,31.5810,-84.1313,0
+Elora|CA,San Bernardino,35.1380,-115.5289,0;PA,Butler,40.9940,-79.9895,0;TN,Lincoln,35.0134,-86.3558,0
+Eloy|AZ,Pinal,32.7559,-111.5548,14
+Elpino|GA,Grady,30.9971,-84.2313,0
+Elpis|NY,Oneida,43.2837,-75.8221,0
+Elrama|PA,Washington,40.2520,-79.9250,7
+Elrath|AL,Cherokee,34.1382,-85.7430,0
+Elrick Junction|IA,Louisa,41.0986,-91.1176,0
+Elrod|AL,Tuscaloosa,33.2562,-87.7922,0;GA,Hall,34.4087,-83.8855,0;IN,Ripley,39.0548,-85.1638,9;KY,Pulaski,37.2192,-84.4694,0;NC,Robeson,34.6141,-79.2420,12;SD,Clark,44.8864,-97.5737,0
+Elrod Mill|GA,Fannin,34.8670,-84.2969,0
+Elrosa|MN,Stearns,45.5627,-94.9472,8
+Elroy|NC,Wayne,35.3427,-77.9086,12;OH,Darke,40.2064,-84.7094,0;PA,Montgomery,40.2820,-75.3363,0;TX,Travis,30.1208,-97.6353,0;WI,Juneau,43.7408,-90.2724,10
+Elsa|CA,Monterey,36.2508,-121.1388,0;TX,Hidalgo,26.2934,-97.9931,12
+Elsah|IL,Jersey,38.9562,-90.3598,9
+Elsanor|AL,Baldwin,30.5452,-87.5836,0
+Elsberry|MO,Lincoln,39.1667,-90.7810,11
+Elsdon|IL,Cook,41.7936,-87.7217,0
+Elsemore Landing|ME,Washington,45.1812,-67.8981,0
+Elsey|CA,Butte,39.6074,-121.5944,0;MO,Stone,36.8542,-93.5407,0
+Elsie|KY,Magoffin,37.7784,-83.1360,0;MI,Clinton,43.0886,-84.3869,10;NE,Perkins,40.8475,-101.3885,7;OR,Clatsop,45.8657,-123.5948,0;SC,Lexington,33.9321,-81.3340,0
+Elsing Green|VA,King William,37.6026,-77.0508,0
+Elsinore|KY,Franklin,38.2206,-84.7961,0;NY,Clinton,44.6937,-73.6668,0;UT,Sevier,38.6827,-112.1483,10
+Elsmeade|AL,Montgomery,32.3210,-86.2689,0
+Elsmere|CO,El Paso,38.8647,-104.7105,0;DE,New Castle,39.7393,-75.5980,13;KY,Kenton,39.0126,-84.6047,13;NE,Cherry,42.1653,-100.1854,0;NJ,Gloucester,39.6965,-75.1371,0;NY,Albany,42.6217,-73.8182,0
+Elsmore|KS,Allen,37.7945,-95.1503,6
+Elso|MT,Musselshell,46.3486,-108.6774,0
+Elsom|VA,King and Queen,37.5715,-76.7541,0
+Elstie|PA,Cambria,40.5201,-78.5317,0
+Elston|IN,Tippecanoe,40.3931,-86.9097,0;MO,Cole,38.6128,-92.3238,0
+Elston Shores|MD,Talbot,38.7154,-76.2752,0
+Elstonville|PA,Lancaster,40.2079,-76.4197,0
+Elta Glen|UT,Weber,41.1608,-112.0519,0
+Eltham|IL,Jackson,37.6695,-89.3348,x;VA,New Kent,37.5238,-76.8261,0
+Elting Corners|NY,Ulster,41.7412,-74.0349,0
+Eltingville|NY,Richmond,40.5454,-74.1657,0
+Elton|GA,Toombs,32.2557,-82.2460,x;LA,Jefferson Davis,30.4813,-92.6957,10;MS,Hinds,32.2210,-90.2193,0;MT,Park,45.6958,-110.3080,0;NE,Custer,41.5033,-99.4732,x;NJ,Monmouth,40.2171,-74.3413,0;NY,Cattaraugus,42.4509,-78.4289,0;OH,Stark,40.7287,-81.6162,0;PA,Cambria,40.2798,-78.8022,0;TX,Dickens,33.7045,-100.8415,0;WI,Langlade,45.1683,-88.8865,0;WV,Summers,37.8285,-80.8031,0
+Elton Estates|GA,Fulton,33.8870,-84.3624,0
+Elton Place|MS,Hinds,32.2299,-90.2370,0
+Eltopia|WA,Franklin,46.4587,-119.0172,0
+Eltringham Landing|LA,Tensas,31.8079,-91.5762,0
+Elva|IL,DeKalb,41.8642,-88.7762,0;KY,Marshall,36.9287,-88.4737,0;TN,Scott,36.5848,-84.6458,x;TX,Ellis,32.5268,-96.7947,0
+Elvan|VA,Loudoun,39.2773,-77.6692,0
+Elvas|CA,Sacramento,38.5832,-121.4486,0
+Elvaston|IL,Hancock,40.3950,-91.2496,7
+Elvaton|CA,Yolo,38.7271,-121.8064,x;MD,Anne Arundel,39.1201,-76.5886,0
+Elvaton Acres|MD,Anne Arundel,39.1123,-76.5927,0
+Elvers|WI,Dane,43.0697,-89.7979,0
+Elverson|PA,Chester,40.1568,-75.8327,10
+Elverta|CA,Sacramento,38.7138,-121.4627,12
+Elverton|TN,Roane,35.9787,-84.4430,0;WV,Fayette,38.0279,-81.0345,0
+Elvins|MO,St. Francois,37.8367,-90.5329,0
+Elvira|AL,Shelby,33.3234,-86.8658,0;CA,San Diego,32.8375,-117.2334,x;IA,Clinton,41.8589,-90.3554,0;IL,Johnson,37.4934,-89.0295,0
+Elwell|CO,Weld,40.3361,-104.9419,0;MI,Gratiot,43.3875,-84.7458,0
+Elwha|WA,Clallam,48.0606,-123.5944,0
+Elwin|IL,Macon,39.7789,-88.9801,9
+Elwood|FL,St. Johns,29.9989,-81.5431,0;IA,Clinton,41.9917,-90.7390,0;IL,Will,41.4039,-88.1117,11;IN,Madison,40.2770,-85.8419,13;KS,Doniphan,39.7555,-94.8725,10;MO,Greene,37.2281,-93.4313,0;MS,Clarke,32.0182,-88.8017,0;NE,Gosper,40.5903,-99.8610,9;NJ,Atlantic,39.5765,-74.7168,11;NM,Otero,32.2937,-106.1372,0;NY,Suffolk,40.8454,-73.3351,12;OR,Clackamas,45.2082,-122.3701,0;TX,Fannin,33.8118,-96.0739,0;TX,Madison,31.0588,-95.8255,0;TX,Van Zandt,32.7385,-95.9497,0;UT,Box Elder,41.6905,-112.1411,10;VA,Suffolk (city),36.6763,-76.8238,0;WA,Walla Walla,46.3821,-118.5153,0;WY,Carbon,41.1814,-106.8839,x
+Elwood Acres|VA,Warren,38.8793,-78.2344,0
+Elwood Park|FL,Manatee,27.4692,-82.5059,0;PA,Washington,40.1640,-80.2823,0
+Elwren|IN,Monroe,39.1087,-86.6697,0
+Elwyn|PA,Delaware,39.9079,-75.4102,0
+Elwyn Park|NH,Rockingham,43.0381,-70.7737,0
+Elwyn Terrace|PA,Lancaster,40.1562,-76.3866,0
+Ely|CA,Sonoma,38.2791,-122.6655,x;IA,Linn,41.8736,-91.5852,11;MN,St. Louis,47.9032,-91.8671,12;MO,Marion,39.6917,-91.6332,0;NJ,Monmouth,40.2032,-74.3871,0;NV,White Pine,39.2474,-114.8886,12;TX,Fannin,33.5229,-96.3128,0;VA,Lee,36.7693,-82.9896,0;VT,Orange,43.8765,-72.1765,0
+Elyria|KS,McPherson,38.2906,-97.6270,12;NE,Valley,41.6808,-99.0062,6;OH,Lorain,41.3684,-82.1076,16
+Elys Corner|NJ,Monmouth,40.2365,-74.4774,0
+Elysburg|PA,Northumberland,40.8645,-76.5525,11
+Elysian|MN,Le Sueur,44.1986,-93.6738,10
+Elysian Acres|LA,St. Tammany,30.2824,-89.8451,0
+Elysian Fields|FL,Hillsborough,28.1232,-82.4986,0;TX,Harrison,32.3685,-94.1830,0
+Elysian Grove|TN,Humphreys,36.0264,-87.8589,0
+Elysium|TX,Bastrop,30.1669,-97.5153,0
+Elyton|AL,Jefferson,33.5015,-86.8408,0
+Elza|TN,Anderson,36.0526,-84.2030,0

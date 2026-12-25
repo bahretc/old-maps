@@ -1,0 +1,692 @@
+Way|TN,Benton,36.116,-88.006,;WI,Douglas,46.576,-91.957,
+Way Back In Campgrounds|MI,Hillsdale,41.986,-84.687,
+Way Back Trail|WV,Nicholas,38.299,-80.983,t
+Way Cemetery|CT,New London,41.529,-72.232,g;OR,Klamath,42.014,-122.147,g;WV,Wood,39.348,-81.530,g
+Way Christian Center|LA,Tangipahoa,30.519,-90.520,c
+Way Dam|CO,Grand,39.963,-106.419,d;MI,Iron,46.161,-88.239,d
+Way Elementary School|NH,Sullivan,43.370,-72.341,s
+Way Hill|CA,Los Angeles,34.113,-117.815,m;CT,New London,41.395,-72.172,m
+Way Key|FL,Levy,29.149,-83.045,i
+Way Lake|CA,Mono,37.583,-118.997,l
+Way Maker Ministry|LA,Jefferson,29.900,-90.083,c
+Way Mar Farm|MN,Houston,43.582,-91.592,
+Way Out Ministries Christian Academy|CA,Los Angeles,33.825,-118.072,s
+Way Park|OK,Creek,35.990,-96.603,p
+Way Pond|FL,Pasco,28.351,-82.404,l;SC,Calhoun,33.697,-80.615,l
+Way Pond Dam D-2657|SC,Calhoun,33.696,-80.614,d
+Way Public Library|OH,Wood,41.558,-83.628,
+Way Ranch|OR,Crook,44.168,-120.649,
+Way Reservoir|CO,Grand,39.963,-106.416,l
+Way School|IL,Knox,40.751,-90.254,sx;MI,Oakland,42.580,-83.275,s
+Way Side Cemetery|IA,Franklin,42.829,-93.223,g
+Way Truth and Life International Fellowship Church|FL,Duval,30.330,-81.589,c
+Way Way Cemetery|LA,East Carroll,32.755,-91.204,g
+Way Way Plantation|LA,East Carroll,32.756,-91.206,
+Way West Airport|IN,Putnam,39.774,-86.760,a
+Way Word Ministries|FL,Columbia,30.191,-82.716,c
+Way of Faith Christian Academy|VA,Fairfax,38.864,-77.249,s
+Way of Faith Christian Church|LA,East Baton Rouge,30.473,-91.140,c
+Way of Grace Baptist Church|MS,Hinds,32.253,-90.245,c
+Way of Grace Ministries|FL,Orange,28.612,-81.502,c
+Way of Holiness Church|NE,Lancaster,40.840,-96.662,c;OH,Franklin,39.987,-82.989,c
+Way of Holiness Church of God in Christ|IL,Cook,41.897,-87.746,c
+Way of Holiness Miracle Temple|LA,East Baton Rouge,30.479,-91.161,c
+Way of Life Assembly of God Church|FL,Broward,26.150,-80.201,c
+Way of Life Baptist Church|FL,Brevard,28.650,-80.848,c
+Way of Life Chapel|MO,DeKalb,39.769,-94.593,c
+Way of Life Church|CA,San Diego,32.784,-116.919,c;MO,St. Louis (city),38.612,-90.205,c
+Way of Life Church of Christ|MD,Prince George's,38.943,-76.959,c
+Way of Life Community Church|AL,Mobile,30.606,-88.080,c;MD,Harford,39.537,-76.352,c
+Way of Life Pentecostal Church|AR,Sebastian,35.411,-94.402,c
+Way of Salvation Church|WA,King,47.497,-122.310,c
+Way of True Church|IL,Cook,41.750,-87.677,c
+Way of Truth Church of God in Christ|IL,Cook,41.859,-87.733,c
+Way of Truth and Life Church of God in Christ|DC,District of Columbia,38.895,-76.989,c
+Way of the Cross|IA,Jackson,42.364,-90.536,;MN,Brown,44.312,-94.477,
+Way of the Cross Baptist Church|GA,Rockdale,33.688,-84.009,c
+Way of the Cross Church|CT,New Haven,41.565,-73.036,c;GA,Glynn,31.168,-81.617,c;MN,Anoka,45.153,-93.266,c;VA,Norfolk (city),36.870,-76.257,c
+Way of the Cross Church of Christ|VA,Newport News (city),36.997,-76.430,c
+Way of the Cross Evangelical Church|MN,Anoka,45.208,-93.250,c
+Way of the Cross Pentecostal Church|IL,Cook,41.796,-87.665,c
+Way of the Mono Trail|CA,Madera,37.327,-119.582,t
+Way of the Truth and the Life Church|NC,Pender,34.505,-77.905,c
+Way of the Word Ministry|FL,Duval,30.337,-81.684,c
+Way-Morr County Park|WI,Brown,44.283,-87.947,p
+Way-Stan Farms|MD,Frederick,39.618,-77.534,
+Way-Up Mountain|NM,Sierra,33.283,-107.721,m
+Wayah Bald|NC,Macon,35.180,-83.561,m
+Wayah Bald Recreation Site|NC,Macon,35.179,-83.562,
+Wayah Crest Camp Ground|NC,Macon,35.153,-83.580,
+Wayah Gap|NC,Macon,35.153,-83.580,w
+Wayah Ranger District Office|NC,Macon,35.170,-83.407,
+Wayan School|ID,Caribou,42.976,-111.376,s
+Wayanda Park|NY,Queens,40.711,-73.739,p
+Waybaussett Neck|RI,Providence,41.824,-71.408,
+Waybourn Windmill|TX,Motley,34.053,-101.006,
+Wayboussett Hill|RI,Providence,41.822,-71.409,mx
+Waybright Cemetery|WV,Jackson,38.776,-81.625,g
+Wayburn Windmill|TX,Motley,34.108,-100.730,
+Waycar Farm|OH,Pickaway,39.651,-83.077,
+Waycross Army Air Field|GA,Ware,31.249,-82.396,x
+Waycross Baptist Church Graveyard|SC,Greenville,34.681,-82.407,g
+Waycross Bible Methodist Church|AL,Perry,32.830,-87.438,c
+Waycross Cemetery|AL,Perry,32.830,-87.438,g
+Waycross Church|SC,Greenville,34.681,-82.407,c
+Waycross City Hall|GA,Ware,31.211,-82.360,
+Waycross Fire Department Station 1 Headquarters|GA,Ware,31.212,-82.385,
+Waycross Fire Department Station 2|GA,Ware,31.235,-82.353,
+Waycross Fire Department Station 3|GA,Ware,31.203,-82.327,
+Waycross Gospel Tabernacle|GA,Ware,31.220,-82.385,c
+Waycross Health and Rehabilitation Center|GA,Ware,31.235,-82.357,
+Waycross Historic District|GA,Ware,31.205,-82.353,p
+Waycross Police Department|GA,Ware,31.217,-82.359,
+Waycross Public Library|GA,Ware,31.208,-82.354,
+Waycross School|SC,Greenville,34.733,-82.199,sx
+Waycross State Forest|GA,Ware,31.134,-82.292,p
+Waycross Vocational School|GA,Ware,31.250,-82.402,s
+Waycross Ware Technical School|GA,Ware,31.213,-82.382,s
+Waycross Water Pollution Control Plant|GA,Ware,31.229,-82.325,
+Waycross-Blackshear Bridge|GA,Pierce,31.238,-82.323,r
+Waycross-Ware County Airport|GA,Ware,31.250,-82.401,a
+Waycross-Ware County Junior College|GA,Ware,31.208,-82.393,s
+Waydown Reservoir|MT,Phillips,47.795,-108.583,l
+Waye Cemetery|WV,Marshall,39.779,-80.817,g
+Wayfair Church|FL,Gilchrist,29.807,-82.883,c
+Wayfare Cemetery|FL,Lafayette,30.042,-83.154,g;GA,Coffee,31.478,-82.825,g
+Wayfarer Church|GA,Coffee,31.478,-82.825,c;GA,McIntosh,31.491,-81.574,c
+Wayfarer Community Church|MI,Kent,42.841,-85.582,c
+Wayfarer Nursery|WA,Snohomish,47.803,-122.031,
+Wayfarers Campground|MT,Flathead,48.054,-114.082,
+Wayfarers Chapel|CA,Los Angeles,33.743,-118.377,c
+Wayfarers Chapel Lutheran Church|CA,Ventura,34.406,-118.915,c
+Wayfarers State Park|MT,Flathead,48.053,-114.077,p
+Wayfares Chapel|WY,Park,44.468,-109.871,
+Wayfaring Church of God|AL,Etowah,34.004,-86.048,c
+Wayfaring Church of God in Christ|IL,Cook,41.815,-87.631,c;TX,Bexar,29.443,-98.532,c
+Wayferer II Motor Inn Campground|NE,York,40.780,-97.812,
+Wayfinder Schools|ME,Cumberland,43.951,-70.294,s;ME,Knox,44.214,-69.072,s
+Wayfound Church|NC,Alexander,35.910,-81.104,c
+Waygadt|PA,Northampton,40.723,-75.186,
+Wayka Falls|WI,Menominee,44.931,-88.655,f
+Wayland|IA,Henry,41.150,-91.661,x;OR,Umatilla,45.905,-118.577,
+Wayland - Cohocton High School|NY,Steuben,42.563,-77.601,s
+Wayland - Cohocton Middle School|NY,Steuben,42.564,-77.600,s
+Wayland Academy|WI,Dodge,43.458,-88.828,s
+Wayland Academy of Framingham|MA,Middlesex,42.326,-71.416,s
+Wayland Amphitheater|TX,Hale,34.190,-101.732,
+Wayland Arbor Cemetery|AR,Izard,36.220,-92.139,g
+Wayland Area Ambulance Service|MI,Allegan,42.535,-85.641,;MI,Allegan,42.725,-85.723,;MI,Allegan,42.725,-85.841,
+Wayland Area Emergency Medical Services|MI,Allegan,42.664,-85.643,
+Wayland Baptist Church|MD,Baltimore (city),39.325,-76.682,c
+Wayland Baptist University Church|TX,Bexar,29.516,-98.437,c
+Wayland Bonds Elementary School|OK,Cleveland,35.327,-97.567,s
+Wayland Bridge|MO,Clark,40.393,-91.598,r
+Wayland Building|RI,Providence,41.825,-71.402,
+Wayland Cemetery|IA,Henry,41.148,-91.658,g;IL,McDonough,40.376,-90.729,g;OK,Beckham,35.409,-99.753,g;PA,Crawford,41.626,-80.069,g
+Wayland Center Historic District|MA,Middlesex,42.363,-71.360,p
+Wayland Christian Reformed Church|MI,Allegan,42.678,-85.640,c
+Wayland Church|NE,Polk,41.076,-97.445,c;VA,King and Queen,37.729,-76.919,c;VA,Mathews,37.409,-76.325,c
+Wayland City Hall|IA,Henry,41.147,-91.661,;MI,Allegan,42.674,-85.643,
+Wayland College|TX,Hale,34.187,-101.726,s
+Wayland Commons City Park|MI,Allegan,42.676,-85.646,p
+Wayland Community Church|OH,Portage,41.160,-81.072,c
+Wayland Country Club|MA,Middlesex,42.372,-71.376,
+Wayland Elementary School|NY,Steuben,42.563,-77.599,s
+Wayland Fire Department|MI,Allegan,42.674,-85.645,;NY,Steuben,42.568,-77.590,
+Wayland Fire Department Station 1 Headquarters|MA,Middlesex,42.364,-71.359,
+Wayland Fire Department Station 2|MA,Middlesex,42.322,-71.364,
+Wayland Free Library|NY,Steuben,42.567,-77.593,
+Wayland Free Methodist Church|MI,Allegan,42.674,-85.648,c
+Wayland Free Public Library|MA,Middlesex,42.366,-71.360,
+Wayland Hall|VA,Harrisonburg (city),38.437,-78.876,;WI,Dodge,43.457,-88.828,
+Wayland High School|MA,Middlesex,42.341,-71.374,s;MA,Middlesex,42.343,-71.377,s;MI,Allegan,42.672,-85.631,s
+Wayland Island|CT,New Haven,41.251,-72.746,i
+Wayland Junior High School|MA,Middlesex,42.362,-71.362,s
+Wayland Lake|TN,Grainger,36.185,-85.707,l
+Wayland Lake Dam|MO,Boone,39.170,-92.332,d;TN,Grainger,36.185,-85.707,d
+Wayland Lakes|AR,Lawrence,36.069,-90.917,l
+Wayland Mennonite Church|IA,Henry,41.147,-91.661,c
+Wayland Middle School|MI,Allegan,42.669,-85.627,s
+Wayland Mini Park|MI,Allegan,42.674,-85.643,p
+Wayland Park|NE,Sheridan,42.808,-102.210,p
+Wayland Police Department|MI,Allegan,42.674,-85.645,
+Wayland Seminary|DC,District of Columbia,38.922,-77.035,s
+Wayland Shopping Center|MA,Middlesex,42.365,-71.367,
+Wayland Spring Camp|AR,Lawrence,36.169,-91.218,
+Wayland Springs Cemetery|TN,Lawrence,35.059,-87.575,g
+Wayland Springs Methodist Church|TN,Lawrence,35.063,-87.576,c
+Wayland Square Shopping Center|RI,Providence,41.830,-71.388,
+Wayland Station|MI,Allegan,42.676,-85.653,
+Wayland Town Police Department|MA,Middlesex,42.363,-71.360,
+Wayland Union Schools|MI,Kent,42.783,-85.679,s
+Wayland United Methodist Church|KY,Floyd,37.448,-82.807,c;MI,Allegan,42.675,-85.645,c
+Wayland Village Cemetery|NY,Steuben,42.572,-77.591,g
+Wayland Village Wastewater Treatment Plant|NY,Steuben,42.561,-77.593,
+Wayland Volunteer Fire Department|IA,Henry,41.149,-91.660,;KY,Floyd,37.445,-82.800,
+Wayland Volunteer Fire Protection Association|MO,Clark,40.395,-91.582,
+Waylands Wharf|CT,New London,41.333,-71.907,
+Waylee School|MI,Kalamazoo,42.200,-85.586,s
+Waylett Mine|MT,Lincoln,48.070,-115.479,n
+Waymack Cemetery|IL,McDonough,40.348,-90.750,g
+Wayman Academy of the Arts|FL,Duval,30.304,-81.732,s
+Wayman African Methodist Episcopal Chapel|AL,Morgan,34.618,-86.989,c
+Wayman African Methodist Episcopal Church|IL,Cook,41.902,-87.642,c;MN,Hennepin,44.985,-93.297,c;MO,St. Louis (city),38.656,-90.263,c;WV,Ohio,40.068,-80.720,c
+Wayman Cemetery|IL,Franklin,38.030,-88.934,g;IN,Blackford,40.407,-85.216,g;IN,Jackson,38.924,-86.099,g;KY,Kenton,38.984,-84.535,g;KY,Marion,37.461,-85.101,g
+Wayman Chapel|SC,Sumter,33.950,-80.529,c;TN,Davidson,36.240,-86.737,c
+Wayman Chapel African Methodist Episcopal|OH,Montgomery,39.762,-84.244,c
+Wayman Chapel African Methodist Episcopal Church|FL,Duval,30.221,-81.607,c;TN,Shelby,35.099,-90.068,c
+Wayman Church|MD,Frederick,39.455,-77.312,c;MD,Somerset,38.022,-75.776,cx;NC,Halifax,36.260,-77.806,c
+Wayman Hill|NY,Schoharie,42.531,-74.678,m
+Wayman Lakes|MO,Mercer,40.435,-93.609,lx
+Wayman Ranch|CA,Sierra,39.431,-121.007,;MT,Pondera,48.338,-112.272,
+Wayman School|MO,Gentry,40.320,-94.269,sx;MO,Mercer,40.445,-93.594,s
+Wayman Wharf|MD,Caroline,38.887,-75.941,
+Wayman-Fuhring Lake Dam|MO,Phelps,37.993,-91.595,d
+Waymans African Methodist Episcopal Chapel|AL,Bullock,32.144,-85.711,c
+Waymans Chapel African Methodist Episcopal Church|OH,Highland,39.199,-83.614,c
+Waymans Good Hope African Methodist Episcopal Church|MD,Anne Arundel,39.057,-76.535,c
+Waymans Park|OK,Oklahoma,35.492,-97.571,p
+Waymans Ridge Cemetery|WV,Marshall,39.903,-80.677,g
+Waymans Ridge School|WV,Marshall,39.903,-80.677,sx
+Waymans Ridge United Methodist Church|WV,Marshall,39.904,-80.677,c
+Waymaon Methodist Church|SC,Fairfield,34.374,-81.088,c
+Waymart Volunteer Ambulance Service|PA,Wayne,41.579,-75.408,
+Waymart Volunteer Fire Company|PA,Wayne,41.580,-75.408,
+Waymele Park|NJ,Bergen,40.939,-74.046,p
+Waymier Lake|MN,St. Louis,47.559,-93.033,l
+Waymire Cemetery|IN,Madison,40.306,-85.818,g;NE,Saline,40.451,-97.104,g
+Waymire School|NE,Saline,40.459,-97.123,s
+Waymires Lake|IN,Brown,39.267,-86.177,l
+Waymires Lake Dam|IN,Brown,39.268,-86.175,d
+Waymon Chapel|NC,Richmond,34.816,-79.737,c;TX,Freestone,31.711,-95.920,c
+Waymon Chapel African Methodist Episcopal Church|AL,Wilcox,31.839,-87.357,c
+Waymon Chapel Cemetery|NC,Richmond,34.816,-79.737,g
+Waymon Chapel School|NC,Richmond,34.824,-79.742,s
+Waymond Cemetery|TN,Fayette,35.278,-89.611,g
+Wayne|IA,Henry,41.150,-91.542,x;MT,Blaine,48.496,-108.602,x;MT,Cascade,47.442,-110.959,x;NE,Wayne,42.228,-97.019,x
+Wayne Academy|MS,Wayne,31.695,-88.641,s
+Wayne Athletic Field|OH,Huron,41.249,-82.607,p
+Wayne Avenue Baptist Church|TX,Lubbock,33.544,-101.918,c
+Wayne Avenue Church of God|OH,Franklin,39.953,-83.064,c
+Wayne Avenue School|NC,Harnett,35.316,-78.618,s
+Wayne Avenue Shopping Center|NC,Harnett,35.318,-78.621,
+Wayne Baptist Cemetery|OH,Knox,40.466,-82.614,g
+Wayne Baptist Church|AL,Marengo,32.117,-87.779,c;NY,Schuyler,42.471,-77.103,c;OH,Knox,40.466,-82.614,cx
+Wayne Baptist Church Cemetery|NY,Schuyler,42.471,-77.102,c
+Wayne Besler Dam|SD,Perkins,45.330,-102.594,d
+Wayne Blockhouse|PA,Erie,42.138,-80.075,
+Wayne Branch Indianapolis-Marion County Public Library|IN,Marion,39.761,-86.290,
+Wayne Brown Airport|LA,Concordia,31.732,-91.582,a
+Wayne Butte|OR,Wallowa,45.724,-117.287,m
+Wayne Care Center|NE,Wayne,42.243,-97.008,h
+Wayne Carle Middle School|CO,Jefferson,39.877,-105.112,s
+Wayne Carter Lake|AR,Poinsett,35.544,-90.716,l
+Wayne Carter Lake Dam|AR,Poinsett,35.545,-90.718,d
+Wayne Cemetery|GA,Gwinnett,33.899,-84.138,g;IA,Mitchell,43.441,-92.574,g;KS,Edwards,37.955,-99.215,g;MI,Midland,43.564,-84.375,g;PA,Mifflin,40.464,-77.789,g;WI,Crawford,43.170,-90.704,g;WI,Washington,43.540,-88.391,g;WV,Calhoun,38.745,-81.154,g;WV,Calhoun,38.751,-81.166,g;WV,Marshall,39.747,-80.820,g;WV,Wayne,38.221,-82.440,g
+Wayne Center Elementary School|IN,Noble,41.481,-85.251,s
+Wayne Center School|IA,Monroe,41.030,-93.039,s;WI,Lafayette,42.550,-89.897,s;WI,Washington,43.501,-88.342,sx
+Wayne Center for the Arts|OH,Wayne,40.796,-81.942,
+Wayne Central Middle School|NY,Wayne,43.221,-77.304,s
+Wayne Chapel|AR,Hempstead,33.710,-93.698,c;MI,Cass,42.019,-85.997,c;NC,Lenoir,35.310,-77.613,c;NC,Wayne,35.219,-77.974,c
+Wayne Church|PA,Mifflin,40.465,-77.788,c
+Wayne City Ambulance Service|IL,Wayne,38.348,-88.589,
+Wayne City Baptist Church|IL,Wayne,38.345,-88.586,c
+Wayne City Elementary School|IL,Wayne,38.345,-88.584,s
+Wayne City High School|IL,Wayne,38.345,-88.585,s
+Wayne City Landing|MO,Jackson,39.140,-94.425,x
+Wayne City Police Department|IL,Wayne,38.346,-88.589,
+Wayne Civic Center|NJ,Passaic,40.960,-74.235,
+Wayne Commons Shopping Center|MI,Wayne,42.284,-83.386,
+Wayne Community Center|KS,Edwards,37.938,-99.254,
+Wayne Community College|NC,Wayne,35.397,-77.975,s;NC,Wayne,35.403,-77.945,s
+Wayne Company Wildlife Club Pond|NC,Wayne,35.453,-77.850,l
+Wayne Congregational Church|IL,DuPage,41.951,-88.246,c
+Wayne Country Club|NE,Wayne,42.253,-97.020,
+Wayne County Administration Buiding|MI,Wayne,42.332,-83.043,
+Wayne County Advanced Life Support Services|NY,Wayne,43.068,-77.034,
+Wayne County Airport|KY,Wayne,36.855,-84.856,a;OH,Wayne,40.873,-81.883,a
+Wayne County Airport Authority Police Department|MI,Wayne,42.222,-83.345,
+Wayne County Ambulance - Bicknell|UT,Wayne,38.342,-111.553,
+Wayne County Ambulance - Hanksville|UT,Wayne,38.363,-110.718,
+Wayne County Ambulance Service|IL,Wayne,38.375,-88.369,
+Wayne County Child Development Center|MI,Wayne,42.402,-83.481,
+Wayne County Childrens Home|OH,Wayne,40.830,-81.940,
+Wayne County Circuit Courthouse|MI,Wayne,42.250,-83.176,
+Wayne County Community College|MI,Wayne,42.231,-83.434,s;MI,Wayne,42.328,-83.054,s
+Wayne County Community College - Downriver Campus|MI,Wayne,42.214,-83.241,s
+Wayne County Correctional Fire Department|GA,Wayne,31.675,-82.121,
+Wayne County Courthouse|GA,Wayne,31.604,-81.880,;IA,Wayne,40.758,-93.318,;IL,Wayne,38.380,-88.357,;MS,Wayne,31.674,-88.647,;NE,Wayne,42.240,-97.020,;OH,Wayne,40.798,-81.940,;TN,Wayne,35.320,-87.763,;WV,Wayne,38.220,-82.442,
+Wayne County Day School|NC,Wayne,35.406,-77.963,s
+Wayne County District Courthouse|MI,Wayne,42.266,-83.221,;MI,Wayne,42.395,-83.372,
+Wayne County Dixie Baseball Complex|MS,Wayne,31.687,-88.633,p
+Wayne County Emergency Medical Services Station 3|NC,Wayne,35.297,-78.166,
+Wayne County Emergency Medical Services Station 6|NC,Wayne,35.383,-77.969,
+Wayne County Fairground|MI,Wayne,42.224,-83.493,
+Wayne County Fairgrounds|IL,Wayne,38.382,-88.379,p;NE,Wayne,42.230,-97.034,;OH,Wayne,40.798,-81.952,
+Wayne County Farm|MS,Wayne,31.647,-88.583,x;TN,Wayne,35.301,-87.834,x
+Wayne County Fire Department Gardi Station|GA,Wayne,31.541,-81.796,
+Wayne County Fire Department Little Creek Station|GA,Wayne,31.466,-81.857,
+Wayne County Fire Department Madray Springs Station|GA,Wayne,31.735,-81.976,
+Wayne County Fire Department Mount Pleasant Station|GA,Wayne,31.433,-81.680,
+Wayne County Fire Department O'Quinn Station|GA,Wayne,31.556,-82.068,
+Wayne County Fire District 3 Eagle Creek|TN,Wayne,35.362,-87.920,
+Wayne County Fire Station 2 - New Hope|NC,Wayne,35.387,-77.867,
+Wayne County Health Center|GA,Wayne,31.605,-81.886,h
+Wayne County Health Department|MI,Wayne,42.267,-83.360,
+Wayne County High School|GA,Wayne,31.617,-81.919,s;TN,Wayne,35.304,-87.762,s
+Wayne County Historical Museum|OH,Wayne,40.803,-81.932,
+Wayne County Home Cemetery|OH,Wayne,40.785,-81.890,g
+Wayne County Hospital|IA,Wayne,40.754,-93.311,h;KY,Wayne,36.820,-84.867,h
+Wayne County Hospital Heliport|IA,Wayne,40.758,-93.319,a;KY,Wayne,36.820,-84.867,a
+Wayne County Infirmary|OH,Wayne,40.785,-81.893,
+Wayne County Jail|GA,Wayne,31.604,-81.879,
+Wayne County Junior High School|GA,Wayne,31.617,-81.903,s
+Wayne County Law Library|OH,Wayne,40.798,-81.940,
+Wayne County Medical Center|IA,Wayne,40.754,-93.311,h
+Wayne County Memorial Gardens|TN,Wayne,35.338,-87.706,g
+Wayne County Memory Gardens|TN,Wayne,35.150,-87.744,g
+Wayne County Mental Health Center|NC,Wayne,35.383,-77.982,
+Wayne County Museum|NE,Wayne,42.235,-97.021,
+Wayne County Museum Library|IA,Wayne,40.760,-93.312,
+Wayne County North Vocational Technical School|WV,Wayne,38.383,-82.525,sx
+Wayne County Nursing Home|NY,Wayne,43.065,-77.030,
+Wayne County Public Library|GA,Wayne,31.612,-81.904,;OH,Wayne,40.801,-81.941,
+Wayne County Public Library - Main Branch|NC,Wayne,35.382,-77.980,
+Wayne County Public Library - Pikeville Branch|NC,Wayne,35.497,-77.985,
+Wayne County Rescue Squad|KY,Wayne,36.834,-84.855,
+Wayne County Sheriff's Office|GA,Wayne,31.604,-81.879,;IA,Wayne,40.759,-93.317,;IL,Wayne,38.381,-88.358,;IN,Wayne,39.830,-84.898,;KY,Wayne,36.830,-84.849,;MO,Wayne,37.128,-90.451,;MS,Wayne,31.677,-88.649,;NC,Wayne,35.381,-77.994,;NE,Wayne,42.234,-97.020,;PA,Wayne,41.575,-75.253,;TN,Wayne,35.325,-87.771,;WV,Wayne,38.221,-82.443,
+Wayne County Sheriff's Office - Marine Unit|MI,Wayne,42.129,-83.178,
+Wayne County Sheriff's Office Detroit|MI,Wayne,42.336,-83.042,
+Wayne County Sheriff's Office Mounted / Parks Division|MI,Wayne,42.367,-83.412,
+Wayne County Sheriff's Office Westland|MI,Wayne,42.288,-83.340,
+Wayne County Sheriffs Office|UT,Wayne,38.402,-111.643,
+Wayne County Speedway|KY,Wayne,36.803,-84.817,
+Wayne County Supreme Courthouse|MI,Wayne,42.330,-83.049,
+Wayne County Vocational Center|TN,Wayne,35.304,-87.761,s
+Wayne County Vocational Complex|MS,Wayne,31.681,-88.639,s
+Wayne County Volunteer Fire Department Beat Four Station|MS,Wayne,31.696,-88.803,
+Wayne County Volunteer Fire Department Buckatunna Station|MS,Wayne,31.539,-88.527,
+Wayne County Volunteer Fire Department Central Station|MS,Wayne,31.675,-88.648,
+Wayne County Volunteer Fire Department Clara Station|MS,Wayne,31.579,-88.699,
+Wayne County Volunteer Fire Department Coyt Station|MS,Wayne,31.843,-88.485,
+Wayne County Volunteer Fire Department Crossroads Station|MS,Wayne,31.478,-88.572,
+Wayne County Volunteer Fire Department Denham Station|MS,Wayne,31.671,-88.556,
+Wayne County Volunteer Fire Department Eucutta Station|MS,Wayne,31.804,-88.872,
+Wayne County Volunteer Fire Department Hiwanee Station|MS,Wayne,31.794,-88.685,
+Wayne County Volunteer Fire Department Matherville Station|MS,Wayne,31.865,-88.566,
+Wayne County Volunteer Fire Department Maynor Creek Station|MS,Wayne,31.667,-88.707,
+Wayne County Volunteer Fire Department Mulberry - Corinth Station|MS,Wayne,31.495,-88.855,
+Wayne County Volunteer Fire Department Pleasant Grove Station|MS,Wayne,31.708,-88.926,
+Wayne County Volunteer Fire Department Progress Station|MS,Wayne,31.619,-88.489,
+Wayne County Volunteer Fire Department Strengthford Station|MS,Wayne,31.614,-88.884,
+Wayne County Volunteer Fire Department Yellow Creek Station|MS,Wayne,31.766,-88.718,
+Wayne County Volunteer Fire Protection District|MO,Wayne,37.124,-90.452,
+Wayne County Wildlife Pond Dam|NC,Wayne,35.457,-77.850,d
+Wayne Courthouse|MI,Wayne,42.283,-83.377,
+Wayne Creek Site 1 Dam|OK,Major,34.873,-97.325,d
+Wayne Creek Site 1 Reservoir|OK,Major,34.873,-97.325,l
+Wayne Creek Site 2 Dam|OK,Major,34.860,-97.317,d
+Wayne Creek Site 2 Reservoir|OK,Major,34.860,-97.317,l
+Wayne Crest Shopping Center|NJ,Passaic,40.940,-74.271,
+Wayne Delp Airport|NY,Greene,42.397,-73.870,a
+Wayne Densch Building 1|FL,Orange,28.596,-81.201,
+Wayne Densch Building 2|FL,Orange,28.596,-81.201,
+Wayne Densch Sports Center|FL,Orange,28.607,-81.194,
+Wayne Dental Clinic|NE,Wayne,42.233,-97.018,h
+Wayne District Courthouse|MI,Wayne,42.324,-83.402,
+Wayne Dowhower Memorial Softball Complex for Girls|NE,Lincoln,41.152,-100.764,p
+Wayne Ducheneaux Ranch|SD,Dewey,44.988,-100.507,
+Wayne E Bartels Middle School|WI,Columbia,43.559,-89.467,s
+Wayne E Kirch Wildlife Management Area|NV,Nye,38.388,-115.117,p
+Wayne Elementary School|IA,Wayne,40.752,-93.321,s;IL,DuPage,41.952,-88.245,s;ME,Kennebec,44.354,-70.070,s;OH,Adams,38.890,-83.615,s;OH,Fayette,39.448,-83.362,s;OH,Jefferson,40.339,-80.823,s;OH,Wayne,40.858,-81.927,s;OH,Wood,41.302,-83.477,s;OK,McClain,34.918,-97.318,s;PA,Delaware,40.041,-75.386,sx;WV,Wayne,38.254,-82.429,s
+Wayne Executive Jetport|NC,Wayne,35.461,-77.968,a
+Wayne Fire Department|MI,Wayne,42.285,-83.384,
+Wayne Fire Department Community Fire Company 1|NJ,Passaic,40.915,-74.260,
+Wayne Fire Department Packanack Lake Fire Company 5|NJ,Passaic,40.934,-74.261,
+Wayne Fire Department Pompton Falls Fire Company 3|NJ,Passaic,40.964,-74.256,
+Wayne Fire Department Preakness Fire Company 4|NJ,Passaic,40.944,-74.206,
+Wayne Fire Department Property Owner League Fire Company 2|NJ,Passaic,40.917,-74.265,
+Wayne Fire Protection District 1|IL,Wayne,38.348,-88.589,
+Wayne First Aid Squad Uptown|NJ,Passaic,40.965,-74.255,
+Wayne Fitzgerrell State Park|IL,Franklin,38.106,-88.938,p
+Wayne Four Corners|NY,Steuben,42.414,-77.125,
+Wayne Freedom Baptist Association|KY,Wayne,36.830,-84.849,c
+Wayne Furnace|TN,Wayne,35.337,-87.678,x
+Wayne General Hospital|MS,Wayne,31.673,-88.634,h;OH,Wayne,40.838,-81.784,h
+Wayne Gilley City Hall|OK,Comanche,34.607,-98.394,x
+Wayne Golf Course|WA,King,47.748,-122.213,
+Wayne Grain and Feed Elevator|NE,Wayne,42.229,-97.013,
+Wayne Greyhound Station|MI,Wayne,42.286,-83.384,
+Wayne Grove County Forest Preserve|IL,DuPage,41.980,-88.191,o
+Wayne Hall|NJ,Passaic,40.946,-74.200,
+Wayne Haven United Methodist Church|MS,Wayne,31.672,-88.636,c
+Wayne HealthCare|OH,Darke,40.089,-84.635,h
+Wayne Helen Lake|IL,Montgomery,39.156,-89.612,l
+Wayne Helen Lake Dam|IL,Montgomery,39.155,-89.612,d
+Wayne Helton Memorial State Wildlife Area|MO,Harrison,40.246,-93.804,p
+Wayne High School|NE,Wayne,42.235,-97.027,s;OH,Montgomery,39.847,-84.133,s;OK,McClain,34.918,-97.319,s;UT,Wayne,38.344,-111.552,s;WV,Wayne,38.247,-82.434,s
+Wayne Highlands Middle School|PA,Wayne,41.560,-75.258,s
+Wayne Hills Baptist Church|VA,Waynesboro (city),38.078,-78.892,c
+Wayne Hills Country Club|NY,Wayne,43.093,-76.937,
+Wayne Hills Elementary School|VA,Waynesboro (city),38.080,-78.890,s
+Wayne Hills High School|NJ,Passaic,40.968,-74.239,s
+Wayne Hills Mall Shopping Center|NJ,Passaic,40.963,-74.240,
+Wayne Hills United Methodist Church|VA,Waynesboro (city),38.080,-78.891,c
+Wayne Historical Marker|NE,Wayne,42.236,-96.986,p
+Wayne Historical Museum|MI,Wayne,42.281,-83.386,
+Wayne House|PA,Lackawanna,41.408,-75.488,
+Wayne Isley Dam|NC,Alamance,35.862,-79.536,d
+Wayne Isley Lake|NC,Alamance,35.863,-79.536,l
+Wayne Junction Station|PA,Philadelphia,40.023,-75.160,
+Wayne Junior / Senior High School|IA,Wayne,40.758,-93.321,s
+Wayne Junior High School|IA,Wayne,40.758,-93.321,s
+Wayne Kennedy Dam|SD,Perkins,45.150,-102.394,d
+Wayne Kjos Dam|SD,Haakon,44.275,-101.745,d
+Wayne Kopp Lake|IN,Franklin,39.316,-85.109,l
+Wayne Kopp Lake Dam|IN,Franklin,39.315,-85.105,d
+Wayne Lakes Cemetery|OH,Darke,40.016,-84.658,g
+Wayne Lehnert Forest Preserve|IL,Will,41.358,-87.839,p
+Wayne Library|MI,Wayne,42.268,-83.364,
+Wayne M Henkle Middle School|WA,Klickitat,45.740,-121.494,s
+Wayne Makin Field|CA,Riverside,33.930,-117.578,p
+Wayne Mall Shopping Center|NJ,Passaic,40.956,-74.225,
+Wayne Marsh|WI,Washington,43.499,-88.292,q
+Wayne McBride Executive Park|NJ,Passaic,40.968,-74.224,
+Wayne McCollum Detention Center|TX,Ellis,32.384,-96.848,
+Wayne Medical Center|TN,Wayne,35.325,-87.757,h
+Wayne Memorial High School|MI,Wayne,42.288,-83.378,s
+Wayne Memorial Hospital|GA,Wayne,31.601,-81.900,h;NC,Wayne,35.399,-77.952,h;PA,Wayne,41.577,-75.260,h
+Wayne Memorial Hospital Heliport|GA,Wayne,31.602,-81.897,a
+Wayne Memorial Park|NC,Wayne,35.322,-78.035,g
+Wayne Methodist Church|WV,Marshall,39.748,-80.819,cx
+Wayne Middle School|NE,Wayne,42.232,-97.023,s;OK,McClain,34.918,-97.318,s;UT,Wayne,38.343,-111.552,s;WV,Wayne,38.245,-82.435,s
+Wayne Moore Lake|MO,Grundy,40.033,-93.752,l
+Wayne Morse Ranch City Park|OR,Lane,44.023,-123.100,p
+Wayne Municipal Airport/ Stan Morris Field|NE,Wayne,42.237,-96.987,a
+Wayne N Tanaka Elementary School|NV,Clark,36.062,-115.292,s
+Wayne National Forest|OH,Lawrence,38.699,-82.515,o
+Wayne National Forest - Athens Ranger District - Athens Unit|OH,Hocking,39.563,-82.187,o
+Wayne National Forest - Athens Ranger District - Marietta Unit|OH,Monroe,39.563,-81.187,o
+Wayne National Forest - Ironton Ranger District|OH,Lawrence,38.688,-82.497,o
+Wayne National Forest Dam|OH,Perry,39.574,-82.210,d
+Wayne National Forest Pond|OH,Perry,39.575,-82.211,l
+Wayne National Forest Pond 8623-|OH,Gallia,38.822,-82.490,l
+Wayne National Forest Pond 8623-002 Dam|OH,Gallia,38.822,-82.490,d
+Wayne Number 2 Dam|MT,McCone,47.670,-106.022,d
+Wayne Office Helistop|NJ,Passaic,40.979,-74.250,a
+Wayne Park|IL,Cook,41.999,-87.671,p;NE,Lancaster,40.912,-96.529,p;OH,Montgomery,39.825,-84.127,p;PA,Erie,42.138,-80.062,p
+Wayne Persinger Bridge|TN,Washington,36.370,-82.299,r
+Wayne Playground|OH,Hamilton,39.155,-84.551,p
+Wayne Plaza|NC,Wayne,35.378,-77.968,
+Wayne Plaza Shopping Center|MI,Wayne,42.279,-83.383,
+Wayne Plugge Memorial Arena|NE,Loup,41.770,-99.379,
+Wayne Police Department|MI,Wayne,42.281,-83.372,;NE,Wayne,42.232,-97.020,;NJ,Passaic,40.929,-74.231,;OH,Wood,41.303,-83.477,;OK,McClain,34.919,-97.314,;WV,Wayne,38.227,-82.443,
+Wayne Police Station|PA,Delaware,40.043,-75.387,
+Wayne Porter Lake|TX,Stonewall,33.063,-100.290,l
+Wayne Porter Lake Dam|TX,Stonewall,33.062,-100.290,d
+Wayne Presbyterian|PA,Delaware,40.044,-75.388,c
+Wayne Presbyterian Cemetery|OH,Wayne,40.887,-81.970,g
+Wayne Presbyterian Church|NJ,Passaic,40.947,-74.244,c;OH,Wayne,40.886,-81.970,c
+Wayne Public Library|NE,Wayne,42.233,-97.020,;OH,Wood,41.301,-83.473,;WV,Wayne,38.222,-82.441,
+Wayne Railroad Station|KY,Bell,36.761,-83.572,x;KY,Laurel,37.184,-84.123,x
+Wayne Ranch|TX,Webb,27.821,-99.790,
+Wayne Residence Hall|NY,Livingston,42.791,-77.824,
+Wayne Reuter Dam|OK,Canadian,35.467,-98.114,d
+Wayne Reuter Reservoir|OK,Canadian,35.467,-98.112,l
+Wayne Rogers Reservoir Number One|CO,San Miguel,37.907,-108.845,l
+Wayne Rogers Reservoir Number Two|CO,San Miguel,37.892,-108.843,l
+Wayne Ruble Middle School|CA,San Bernardino,34.131,-117.440,s
+Wayne S Wright Community Resource Center|MA,Suffolk,42.338,-71.082,
+Wayne School|AR,Pulaski,34.562,-92.048,sx;CA,Kings,36.372,-119.610,;IA,Monroe,41.001,-93.069,s;MI,Wayne,42.416,-82.956,s;MO,Barry,36.630,-93.962,sx;OH,Columbiana,40.705,-80.788,s;OH,Hamilton,39.229,-84.461,s;OH,Monroe,39.717,-81.180,s;OH,Pickaway,39.561,-82.998,s;PA,Clearfield,41.113,-78.784,s;PA,Erie,42.137,-80.063,s;PA,Jefferson,41.009,-78.875,sx;PA,Philadelphia,39.932,-75.191,s;TN,Hardin,35.020,-88.350,sx;WI,Crawford,43.136,-90.807,sx;WV,Marshall,39.744,-80.804,sx
+Wayne Senior High School|NY,Wayne,43.224,-77.304,s
+Wayne Smith Dam|TX,Blanco,30.100,-98.444,d
+Wayne Smith Lake|TX,Blanco,30.101,-98.448,l
+Wayne Sport and Spine Clinic|NE,Wayne,42.231,-97.020,h
+Wayne State College|NE,Wayne,42.241,-97.015,s
+Wayne State College Historical Marker|NE,Wayne,42.241,-97.018,p
+Wayne State Prison|GA,Wayne,31.674,-82.121,x
+Wayne State University|MI,Wayne,42.359,-83.073,s
+Wayne State University Historical Marker|MI,Wayne,42.355,-83.067,p
+Wayne State University Medical Center|MI,Wayne,42.339,-83.039,s
+Wayne State University Oakland Center|MI,Oakland,42.498,-83.381,s
+Wayne State University Police Department Headquarters|MI,Wayne,42.365,-83.071,
+Wayne State University School of Medicine|MI,Wayne,42.355,-83.055,s
+Wayne Station|MI,Wayne,42.278,-83.390,x;NJ,Passaic,40.925,-74.275,;PA,Delaware,40.045,-75.381,;TN,Lawrence,35.323,-87.306,x
+Wayne Street Church of God|MI,Jackson,42.267,-84.434,c
+Wayne Street Congregational Church|OH,Washington,39.412,-81.441,c
+Wayne Street United Methodist Church|OH,Auglaize,40.543,-84.392,c
+Wayne Tank|NM,Grant,33.046,-108.008,l
+Wayne Thomas Elementary School|IL,Lake,42.205,-87.823,s
+Wayne Town Center Shopping Center|NJ,Passaic,40.890,-74.254,
+Wayne Township Cemetery|IL,DuPage,41.942,-88.190,g
+Wayne Township Fire Department|IN,Marion,39.774,-86.271,;MI,Cass,42.013,-86.031,;OH,Butler,39.538,-84.504,
+Wayne Township Fire Department Station 200|OH,Fayette,39.447,-83.365,
+Wayne Township Fire Department Station 81|IN,Marion,39.732,-86.235,
+Wayne Township Fire Department Station 82|IN,Marion,39.752,-86.252,
+Wayne Township Fire Department Station 83|IN,Marion,39.749,-86.290,
+Wayne Township Fire Department Station 84|IN,Marion,39.780,-86.295,
+Wayne Township Fire Department Station 85|IN,Marion,39.808,-86.302,
+Wayne Township Fire Inspection Bureau|NJ,Passaic,40.930,-74.230,
+Wayne Township Fire and Emergency Medical Services Station 91|OH,Warren,39.529,-84.086,
+Wayne Township Fire and Rescue Services|OH,Auglaize,40.602,-83.975,
+Wayne Township Fire and Rescue Station 55|OH,Clermont,39.179,-84.089,
+Wayne Township Fire and Rescue Station 56|OH,Clermont,39.226,-84.051,
+Wayne Township Landfill|PA,Clinton,41.164,-77.349,
+Wayne Township Memorial First Aid Squad|NJ,Passaic,40.913,-74.261,
+Wayne Township Methodist Episcopal Cemetery|OH,Columbiana,40.720,-80.794,g
+Wayne Township Police Department|PA,Lawrence,40.863,-80.305,
+Wayne Township Volunteer Fire Company|PA,Lawrence,40.882,-80.259,
+Wayne Township Volunteer Fire Company Station 10|PA,Clinton,41.151,-77.366,
+Wayne Township Volunteer Fire Department|IN,Bartholomew,39.135,-85.915,;IN,Fulton,40.947,-86.403,;IN,Hamilton,40.054,-85.911,;OH,Adams,38.890,-83.615,;OH,Ashtabula,41.535,-80.651,;OH,Tuscarawas,40.587,-81.608,
+Wayne Township Volunteer Fire Department Company 75|PA,Greene,39.726,-80.261,
+Wayne Trace High School|OH,Paulding,41.047,-84.574,s
+Wayne Trail Elementary School|OH,Lucas,41.575,-83.640,s
+Wayne Tunnel|MT,Cascade,47.439,-110.943,v;PA,Greene,39.910,-80.118,v
+Wayne Valley Church|PA,Erie,41.940,-79.751,c
+Wayne Valley High School|NJ,Passaic,40.931,-74.231,s
+Wayne Van Horn Elementary School|CA,Kern,35.357,-119.065,s
+Wayne Village Cemetery|ME,Kennebec,44.340,-70.068,g
+Wayne Village Dam|ME,Kennebec,44.348,-70.068,d
+Wayne Village Police Department|IL,DuPage,41.951,-88.250,
+Wayne Village Shopping Center|MS,Wayne,31.668,-88.633,
+Wayne Vision Center|NE,Wayne,42.233,-97.018,h
+Wayne Volunteer Fire Department|NE,Wayne,42.234,-97.006,;NY,Steuben,42.467,-77.112,;OH,Wood,41.302,-83.473,;OK,McClain,34.914,-97.312,;WV,Wayne,38.213,-82.450,
+Wayne Volunteer Fire Department North Wayne Station|ME,Kennebec,44.374,-70.032,
+Wayne Volunteer Fire Department Village Station|ME,Kennebec,44.348,-70.065,
+Wayne West Elementary School|NE,Wayne,42.233,-97.026,s
+Wayne West Heliport|MA,Plymouth,41.847,-70.760,a
+Wayne West Ranch|TX,Val Verde,30.229,-101.248,
+Wayne Wonderland Airport|UT,Wayne,38.357,-111.589,a
+Wayne Ziller Jr Airport|IL,Livingston,40.809,-88.545,a
+Wayne Zion Cemetery|IA,Jones,42.164,-91.181,g
+Wayne Zion Church|IA,Jones,42.165,-91.183,c
+Wayne's World Airport|TN,Weakley,36.263,-88.755,a
+Wayne-Gordon House|GA,Chatham,32.077,-81.092,p
+Wayne-Macomb MRI|MI,Macomb,42.481,-82.935,
+Wayne-Westland Adult and Community Education Center|MI,Wayne,42.307,-83.364,s
+Waynecastle Mennonite Church Cemetery|PA,Franklin,39.784,-77.631,g
+Waynedale Baptist Church|IN,Allen,41.016,-85.148,c
+Waynedale Memorial Park|IN,Allen,41.017,-85.175,p
+Waynedale School|OH,Wayne,40.736,-81.812,s
+Waynedale United Methodist Church|IN,Allen,41.016,-85.171,c
+Waynes Air Service Airport|OR,Linn,44.362,-123.130,ax
+Waynes Creek Range Experiment Station|WY,Fremont,43.696,-109.435,
+Waynesboro Ambulance Squad|PA,Franklin,39.761,-77.590,
+Waynesboro Area Advanced Life Support Unit Medic 2|PA,Franklin,39.751,-77.571,
+Waynesboro Cemetery|MS,Wayne,31.685,-88.641,g
+Waynesboro Church of the Brethren|VA,Waynesboro (city),38.079,-78.879,c
+Waynesboro City Fire Department|TN,Wayne,35.324,-87.761,
+Waynesboro City Hall|MS,Wayne,31.675,-88.644,
+Waynesboro Community Hospital|VA,Waynesboro (city),38.067,-78.901,h
+Waynesboro Confederate Memorial Cemetery|GA,Burke,33.089,-82.019,g
+Waynesboro Country Club|MS,Wayne,31.699,-88.626,;PA,Franklin,39.761,-77.530,;VA,Waynesboro (city),38.060,-78.914,
+Waynesboro Dam|PA,Adams,39.818,-77.454,d
+Waynesboro Elementary School|GA,Burke,33.094,-82.021,s;MS,Wayne,31.680,-88.637,s;TN,Wayne,35.313,-87.762,s
+Waynesboro Fire Department|GA,Burke,33.092,-82.017,;MS,Wayne,31.674,-88.644,;VA,Waynesboro (city),38.069,-78.887,
+Waynesboro Fire Department Company 2 - Station 1 Headquarters|PA,Franklin,39.756,-77.581,
+Waynesboro Fire Department Company 2 - Station 2|PA,Franklin,39.751,-77.571,
+Waynesboro First Aid Crew|VA,Waynesboro (city),38.070,-78.886,
+Waynesboro First Baptist Church|TN,Wayne,35.316,-87.763,c
+Waynesboro First United Methodist Church|MS,Wayne,31.672,-88.648,c
+Waynesboro Free Methodist Church|VA,Waynesboro (city),38.070,-78.900,c
+Waynesboro High School|GA,Burke,33.093,-82.020,s;VA,Waynesboro (city),38.070,-78.898,s
+Waynesboro Hospital|PA,Franklin,39.752,-77.568,h
+Waynesboro Hospital Heliport|PA,Franklin,39.750,-77.571,a
+Waynesboro Industrial Park|MS,Wayne,31.648,-88.629,;TN,Wayne,35.326,-87.760,
+Waynesboro Junction|PA,Franklin,39.963,-77.605,
+Waynesboro Junior High School|MS,Wayne,31.666,-88.657,s
+Waynesboro Lagoon Dam|MS,Wayne,31.663,-88.655,d
+Waynesboro Lake|MS,Wayne,31.682,-88.599,q
+Waynesboro Lake Dam|MS,Wayne,31.680,-88.597,d
+Waynesboro Memorial Library|MS,Wayne,31.675,-88.643,
+Waynesboro Mennonite Church|VA,Waynesboro (city),38.076,-78.876,c
+Waynesboro Mennonite School|GA,Burke,33.133,-82.036,s
+Waynesboro Methodist Church|GA,Burke,33.093,-82.017,c
+Waynesboro Middle School|TN,Wayne,35.312,-87.763,s
+Waynesboro Municipal Airport|MS,Wayne,31.645,-88.635,a
+Waynesboro Plaza Shopping Center|GA,Burke,33.078,-82.002,
+Waynesboro Police Department|GA,Burke,33.092,-82.015,;MS,Wayne,31.674,-88.644,;PA,Franklin,39.755,-77.576,;TN,Wayne,35.320,-87.762,;VA,Waynesboro (city),38.066,-78.890,
+Waynesboro Pond|GA,Burke,33.079,-82.012,l
+Waynesboro Pond Dam|GA,Burke,33.078,-82.008,d
+Waynesboro Presbyterian Church|GA,Burke,33.094,-82.017,c;MS,Wayne,31.677,-88.646,c
+Waynesboro Public Library|VA,Waynesboro (city),38.062,-78.893,
+Waynesboro Reservoir|PA,Franklin,39.755,-77.505,l;PA,Franklin,39.798,-77.476,l
+Waynesboro Seventh Day Adventist Church|VA,Waynesboro (city),38.073,-78.904,c
+Waynesboro Village Factory Outlet Shopping Center|VA,Augusta,38.058,-78.944,
+Waynesborough Country Club|PA,Chester,40.029,-75.469,
+Waynesburg Borough Police Department|PA,Greene,39.896,-80.186,
+Waynesburg College|PA,Greene,39.900,-80.188,s
+Waynesburg Elementary School|OH,Stark,40.667,-81.261,s
+Waynesburg Fire Department|OH,Stark,40.668,-81.256,
+Waynesburg Franklin Township Volunteer Fire Company|PA,Greene,39.890,-80.142,
+Waynesburg Franklin Township Volunteer Fire Department Company 61|PA,Greene,39.895,-80.185,
+Waynesburg Police Department|OH,Stark,40.668,-81.256,
+Waynesburg Railroad Station|KY,Lincoln,37.332,-84.672,x
+Waynesburg School|PA,Mifflin,40.555,-77.781,s
+Waynesburg United Methodist Church|OH,Stark,40.666,-81.257,c
+Waynesburg Water Company Dam|PA,Greene,39.907,-80.213,d
+Waynesburg Water Company Reservoir|PA,Greene,39.907,-80.213,l
+Waynesfield Baptist Church|OH,Auglaize,40.601,-83.975,c
+Waynesfield High School|OH,Auglaize,40.605,-83.975,s
+Waynesfield United Methodist Church|OH,Auglaize,40.601,-83.976,c
+Waynesfield-Goshen Elementary School|OH,Auglaize,40.605,-83.973,s
+Waynesville Church|GA,Brantley,31.229,-81.784,c
+Waynesville Elementary School|GA,Brantley,31.227,-81.791,s;OH,Warren,39.534,-84.092,s
+Waynesville Fire Department|IL,De Witt,40.239,-89.127,
+Waynesville Fire Department Station 1|NC,Haywood,35.497,-82.976,
+Waynesville Fire Department Station 2|NC,Haywood,35.482,-83.002,
+Waynesville Friends Cemetery|OH,Warren,39.530,-84.091,g
+Waynesville General Hospital|MO,Pulaski,37.823,-92.194,h
+Waynesville Golf and Country Club|NC,Haywood,35.470,-82.999,
+Waynesville High School|OH,Warren,39.536,-84.092,s
+Waynesville Junior High School|NC,Haywood,35.491,-82.992,s
+Waynesville Memorial Airfield|MO,Pulaski,37.826,-92.185,x
+Waynesville Methodist Church|OH,Warren,39.531,-84.087,c
+Waynesville Plaza|NC,Haywood,35.486,-82.993,
+Waynesville Police Department|MO,Pulaski,37.823,-92.212,;NC,Haywood,35.490,-82.988,;OH,Warren,39.545,-84.090,
+Waynesville Reservoir|NC,Haywood,35.412,-82.998,l;NC,Haywood,35.428,-83.012,l
+Waynesville Rural Fire Protection District Station 1 Headquarters|MO,Pulaski,37.827,-92.186,
+Waynesville Rural Fire Protection District Station 2|MO,Pulaski,37.788,-92.269,
+Waynesville Rural Fire Protection District Station 3|MO,Pulaski,37.855,-92.097,
+Waynesville Volunteer Fire Department|GA,Brantley,31.227,-81.790,
+Waynesville Water Supply Dam|NC,Haywood,35.428,-83.012,d
+Waynesville-St Robert Regional Airport Forney Field|MO,Pulaski,37.737,-92.134,a
+Waynetown Community Fire Department|IN,Montgomery,40.089,-87.066,
+Waynetown Elementary and Junior High School|IN,Montgomery,40.086,-87.063,s
+Waynetowne Shopping Center|OH,Montgomery,39.865,-84.140,
+Waynewood Elementary School|VA,Fairfax,38.725,-77.056,s
+Waynewood Lake|PA,Wayne,41.394,-75.363,l
+Waynflete School|ME,Cumberland,43.646,-70.271,s
+Waynick Cemetery|IA,Lucas,40.985,-93.346,g
+Waynick Lake|NC,Guilford,36.207,-79.880,l
+Waynick Lake Dam|NC,Guilford,36.207,-79.880,d
+Waynick Mountain|AZ,Greenlee,33.621,-109.196,m
+Waynoka Ambulance|OK,Woods,36.585,-98.881,
+Waynoka Elementary School|OK,Woods,36.591,-98.870,s
+Waynoka Fire Department|OK,Woods,36.586,-98.880,
+Waynoka High School|OK,Woods,36.591,-98.870,s
+Waynoka Municipal Airport|OK,Woods,36.572,-98.854,a
+Waynoka Municipal Cemetery|OK,Woods,36.579,-98.863,g
+Waynoka Police Department|OK,Woods,36.586,-98.880,
+Ways Bridge|GA,Jefferson,33.181,-82.334,r
+Ways Cemetery|GA,Jefferson,33.182,-82.333,g
+Ways Church|GA,Jefferson,33.182,-82.334,c
+Ways Garden Park|PA,Lycoming,41.239,-77.019,p
+Ways Grove Cemetery|GA,Jefferson,33.186,-82.338,g
+Ways Grove Church|GA,Jefferson,33.187,-82.338,c
+Ways Lake|MN,Clearwater,47.191,-95.279,l
+Ways Point|VA,Louisa,38.010,-77.739,
+Ways Temple|GA,Liberty,31.702,-81.412,c
+Ways of Christ Church|TX,Bexar,29.416,-98.529,c
+Wayside|IA,Jones,42.072,-91.150,;LA,Avoyelles,30.994,-91.860,;NC,Hoke,35.019,-79.155,;NE,Dawes,42.988,-103.240,;OK,Washington,36.848,-95.863,;TN,Coffee,35.533,-86.024,;TN,Warren,35.736,-85.771,;TX,Lynn,33.327,-101.807,;VA,Stafford,38.441,-77.404,;WA,Spokane,47.860,-117.444,;WA,Spokane,47.867,-117.374,
+Wayside Airport|OK,Washington,36.850,-95.885,ax
+Wayside Assembly of God Church|FL,Duval,30.424,-81.755,c
+Wayside Baptist Church|AL,Calhoun,33.646,-85.874,c;AL,Coosa,32.774,-86.281,c;AL,Houston,31.191,-85.234,c;AL,Tallapoosa,32.918,-85.932,c;GA,Chattooga,34.461,-85.319,c;NY,Kings,40.683,-73.911,c
+Wayside Baptist Preschool|FL,Miami-Dade,25.676,-80.335,s;FL,Miami-Dade,25.680,-80.319,s
+Wayside Baptist Tabernacle|NC,Davidson,35.837,-80.277,c
+Wayside Butte|NE,Dawes,42.996,-103.205,m
+Wayside Carter|MO,Carter,36.978,-91.011,
+Wayside Cemetery|AL,Coosa,32.775,-86.281,g;LA,Franklin,32.153,-91.656,g;ME,Oxford,44.326,-70.566,g;ND,Wells,47.465,-99.715,g;NJ,Monmouth,40.260,-74.070,g;NY,St. Lawrence,44.412,-75.398,g;TX,Armstrong,34.792,-101.547,g;TX,Eastland,32.199,-99.014,g;VA,Patrick,36.621,-80.258,g;WA,Spokane,47.861,-117.434,g;WI,Barron,45.402,-91.822,g;WV,Monroe,37.600,-80.683,g
+Wayside Chapel|AZ,Coconino,34.872,-111.759,c;CA,Alameda,37.687,-121.775,c;MI,Clinton,42.808,-84.557,c;MI,Muskegon,43.163,-85.927,c;MI,Ottawa,43.005,-86.204,c;NH,Merrimack,43.429,-72.043,c;OH,Greene,39.775,-84.084,c;PA,Montgomery,40.214,-75.187,c;SC,Florence,34.233,-79.793,c;TN,Putnam,36.105,-85.633,c;TX,Jackson,29.183,-96.650,c;WI,Sawyer,45.753,-91.463,c
+Wayside Chapel Community Church|CA,Kern,34.868,-118.170,c
+Wayside Chapel Seventh Day Adventist Church|IL,Coles,39.490,-88.381,c
+Wayside Chaple|CO,Mesa,38.685,-108.969,c
+Wayside Christian Church|KS,Montgomery,37.124,-95.873,c
+Wayside Christian School|OH,Crawford,40.796,-83.004,s;SC,Spartanburg,34.938,-82.094,s
+Wayside Church|FL,Lafayette,30.039,-83.071,c;FL,Miami-Dade,25.680,-80.318,c;GA,Paulding,33.918,-84.923,c;GA,Tift,31.399,-83.466,c;IN,Elkhart,41.726,-85.685,c;KY,Boyd,38.426,-82.758,c;LA,Franklin,32.153,-91.654,c;LA,Grant,31.460,-92.408,c;LA,LaSalle,31.850,-92.283,c;MI,Genesee,42.991,-83.544,c;MI,Newaygo,43.491,-85.589,c;MS,Forrest,31.287,-89.260,c;MS,Hinds,32.323,-90.348,c;MS,Warren,32.204,-90.869,c;MS,Yalobusha,33.923,-89.889,c;NC,Alexander,35.841,-81.202,c;NC,Beaufort,35.523,-77.133,c;NC,Brunswick,34.147,-78.093,c;NC,Cabarrus,35.201,-80.513,c;NC,Guilford,36.223,-79.789,c;NC,Lincoln,35.499,-81.208,c;NC,Orange,36.057,-79.051,c;NC,Stokes,36.278,-80.141,c;OK,Ottawa,36.820,-94.699,c;PA,Mercer,41.186,-80.146,c;SC,Aiken,33.576,-81.741,c;SC,Florence,34.192,-79.585,c;SC,Lee,34.234,-80.194,c;SC,Pickens,34.875,-82.584,c;TN,Hamilton,35.163,-85.313,c;TN,Rhea,35.433,-85.077,c;TN,Rutherford,35.720,-86.357,c;TX,Dallas,32.637,-96.616,c;TX,Panola,32.301,-94.222,c;TX,Rusk,32.331,-94.787,c;VA,Albemarle,38.195,-78.733,cx;VA,Patrick,36.621,-80.259,c;VA,Pittsylvania,37.071,-79.341,c;WV,Monroe,37.600,-80.683,c;WV,Randolph,38.917,-79.815,c
+Wayside Church of God in Christ|CA,San Joaquin,37.910,-121.280,c;TX,McLennan,31.580,-97.136,c;TX,Rusk,32.155,-94.815,c;TX,Tarrant,32.732,-97.347,c
+Wayside Community Center|TX,Roberts,35.635,-100.955,
+Wayside Congregational Church|WI,Milwaukee,43.090,-87.974,c
+Wayside Dairy Farm|WI,Brown,44.257,-87.964,
+Wayside Elementary School|CA,Kern,35.340,-119.013,s;MD,Montgomery,39.048,-77.206,s;NJ,Monmouth,40.252,-74.071,s;NY,Nassau,40.686,-73.698,s;OK,Washington,36.719,-95.944,s;WI,Fond du Lac,43.881,-88.821,s
+Wayside Emergency Team|TX,Armstrong,34.794,-101.547,
+Wayside Holy Temple Church|MS,Forrest,31.312,-89.286,c
+Wayside Inn|MA,Middlesex,42.358,-71.470,
+Wayside Island|WI,Dodge,43.513,-88.879,i
+Wayside Junior High School|AL,Fayette,33.873,-87.891,s
+Wayside Lode Mine|SD,Custer,43.740,-103.536,n
+Wayside Lodge|PA,Berks,40.295,-75.794,
+Wayside Meadows Park|CO,Jefferson,39.573,-105.078,p
+Wayside Memorial State Forest Picnic Area|PA,Cameron,41.485,-78.199,p
+Wayside Methodist Church|AL,Fayette,33.865,-87.891,c
+Wayside Middle School|TX,Tarrant,32.852,-97.389,s
+Wayside Mine|WA,Snohomish,48.096,-121.936,n
+Wayside Mission|WI,Rusk,45.296,-91.110,c
+Wayside Mission Church|PA,Northumberland,40.756,-76.768,c
+Wayside Missionary Baptist Church|TX,Dallas,32.631,-96.614,c;TX,Dallas,32.769,-96.789,c
+Wayside Mobile / RV Park|MT,Powder River,45.465,-105.460,
+Wayside Park|CA,Kern,35.342,-119.016,p;FL,Escambia,30.416,-87.192,p;IL,Stephenson,42.422,-89.638,p;KS,Rice,38.347,-98.298,p;MN,Aitkin,46.334,-93.525,p;MN,Crow Wing,46.486,-93.899,p;MN,Mahnomen,47.173,-95.694,p;NE,Madison,42.029,-97.734,p;WI,La Crosse,43.892,-91.237,p;WI,Marathon,44.882,-89.346,p
+Wayside Park Campground|NE,Madison,42.029,-97.734,
+Wayside Plaza|MA,Middlesex,42.362,-71.437,
+Wayside Plaza Shopping Center|CT,New Haven,41.254,-73.018,;MA,Middlesex,42.361,-71.436,
+Wayside Prairie Park|MN,Isanti,45.472,-93.333,p
+Wayside Presbyterian Church|GA,Jones,33.063,-83.606,c;NY,Erie,42.745,-78.903,c
+Wayside Presbyterian Church Memorial Garden|PA,Lancaster,40.085,-76.421,g
+Wayside Recreation Site|MI,Oscoda,44.661,-84.134,p
+Wayside Rest Park|MN,Lyon,44.429,-95.831,p
+Wayside School|GA,Floyd,34.296,-85.041,sx;GA,Grady,30.950,-84.312,sx;KY,Fleming,38.556,-83.904,sx;KY,Spencer,38.040,-85.116,sx;MO,Carroll,39.374,-93.475,sx;MS,Alcorn,34.761,-88.581,sx;NC,Iredell,35.755,-80.818,s;NE,Antelope,42.285,-97.990,s;NE,Dawes,42.986,-103.238,s;NE,Wheeler,41.943,-98.447,s;SC,Richland,34.186,-81.130,sx;SC,Williamsburg,33.730,-79.766,s;SD,Campbell,45.660,-100.234,s;SD,Pennington,44.096,-102.538,s;TN,Warren,35.733,-85.771,sx;VA,Patrick,36.622,-80.259,sx;VA,Pittsylvania,36.822,-79.331,sx;WA,Lewis,46.447,-122.798,;WI,Brown,44.263,-87.950,sx;WI,Dunn,45.148,-91.758,sx;WI,Iowa,43.018,-90.142,s;WI,Kewaunee,44.364,-87.583,sx;WI,Oneida,45.596,-89.270,sx;WI,Shawano,44.834,-89.195,sx;WI,Taylor,45.133,-90.495,sx;WI,Trempealeau,44.179,-91.317,sx
+Wayside Shopping Center|FL,Bay,30.189,-85.827,
+Wayside Springs Forest Camp|OR,Wallowa,45.161,-117.007,p
+Wayside Tabernacle Church|MI,Ingham,42.661,-84.179,c;NC,Davidson,35.857,-80.130,c
+Wayside Temple|OH,Erie,41.396,-82.788,c
+Wayside Union Academy|MA,Middlesex,42.339,-71.541,s
+Wayside United Church of Christ|WA,King,47.322,-122.360,c
+Wayside United Methodist Church|CA,Los Angeles,33.788,-118.309,c;NJ,Monmouth,40.260,-74.071,c;WV,Wood,39.326,-81.550,c
+Wayside Volunteer Fire Department|NC,Iredell,35.757,-80.815,;WI,Brown,44.250,-87.945,
+Wayside Wayside Park|SC,Georgetown,33.420,-79.283,p
+Wayside Woods|IL,Cook,42.042,-87.791,p
+Wayson Pond|MD,Anne Arundel,38.929,-76.645,l
+Wayswaugoing Bay Overlook|MN,Cook,47.986,-89.633,p
+Wayton School|AR,Newton,35.900,-93.256,sx
+Wayup Mine|MT,Lincoln,48.060,-115.599,n
+Wayzata Bay|MN,Hennepin,44.963,-93.508,b
+Wayzata Bay Shopping Center|MN,Hennepin,44.968,-93.505,
+Wayzata Central Middle School|MN,Hennepin,44.982,-93.483,s
+Wayzata City Hall|MN,Hennepin,44.970,-93.513,
+Wayzata Country Club|MN,Hennepin,44.978,-93.529,
+Wayzata East Middle School|MN,Hennepin,44.980,-93.434,s
+Wayzata Fire Department|MN,Hennepin,44.971,-93.512,
+Wayzata High School|MN,Hennepin,44.982,-93.483,s;MN,Hennepin,45.045,-93.511,s
+Wayzata Police Department|MN,Hennepin,44.971,-93.512,
+Wayzata Village Shoppes Shopping Center|MN,Hennepin,44.970,-93.511,
+Wayzata West Middle School|MN,Hennepin,44.975,-93.518,s

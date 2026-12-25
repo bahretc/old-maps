@@ -1,0 +1,552 @@
+Cole|AZ,Cochise,31.418,-109.907,n;MT,Phillips,48.541,-107.469,x
+Cole - Brown Cemetery|VT,Windham,42.998,-72.634,g
+Cole - Holloway Cemetery|AL,Madison,34.931,-86.642,g
+Cole - Hugman Cemetery|TX,Kendall,29.725,-98.747,g
+Cole - Markham Cemetery|TX,Parker,32.678,-97.612,g
+Cole Airfield|OH,Crawford,40.828,-82.797,ax
+Cole Airport|NE,Cass,40.961,-95.913,ax;PA,Bradford,41.888,-76.726,ax
+Cole Arts and Science Academy|CO,Denver,39.763,-104.969,s
+Cole Bay|NY,Essex,44.140,-73.423,b
+Cole Branch Church|KY,Knox,36.940,-83.740,c
+Cole Branch Post Light|KY,Greenup,38.600,-82.867,
+Cole Bridge Church|AL,Clay,33.269,-85.940,cx
+Cole Brook Cemetery|MA,Bristol,41.790,-71.216,g
+Cole Butte|WA,Kittitas,47.189,-121.253,m
+Cole Camp Cemetery|MO,Benton,38.459,-93.226,g
+Cole Camp Creek Arm|MO,Benton,38.278,-93.220,b
+Cole Camp Memorial Cemetery|MO,Benton,38.469,-93.201,g
+Cole Camp Police Department|MO,Benton,38.460,-93.208,
+Cole Camp Station|MO,Benton,38.484,-93.204,
+Cole Camp and Rural Fire Protection District|MO,Benton,38.462,-93.204,
+Cole Campbell Tank|AZ,Yavapai,35.114,-113.044,l
+Cole Cemetery|AL,Cleburne,33.730,-85.598,g;AL,Colbert,34.733,-87.600,g;AL,Macon,32.366,-85.849,g;AR,Jackson,35.734,-91.252,g;GA,Camden,30.921,-81.743,g;GA,Coffee,31.499,-82.611,g;GA,Meriwether,33.128,-84.658,g;IL,McHenry,42.444,-88.215,g;IN,Clay,39.321,-87.073,g;KS,Osborne,39.235,-98.806,g;KY,Magoffin,37.698,-82.945,g;KY,Magoffin,37.700,-82.949,g;KY,Marshall,36.820,-88.412,g;KY,Morgan,37.862,-83.464,g;LA,Allen,30.565,-92.663,g;LA,Avoyelles,31.292,-92.202,g;LA,Beauregard,30.872,-93.078,g;ME,Oxford,43.896,-70.977,g;ME,Waldo,44.615,-69.203,g;ME,York,43.785,-70.763,g;MI,Jackson,42.374,-84.428,g;MO,Dent,37.460,-91.709,g;MO,Lawrence,37.160,-93.954,g;MO,New Madrid,36.672,-89.388,g;MO,Newton,36.961,-94.516,g;MS,Grenada,33.832,-89.895,g;MS,Jefferson Davis,31.583,-89.929,g;MS,Jefferson Davis,31.753,-89.813,g;MS,Kemper,32.729,-88.820,g;NC,Buncombe,35.599,-82.743,g;NY,Cattaraugus,42.237,-78.523,g;NY,Yates,42.725,-77.065,g;OH,Adams,38.845,-83.384,g;OH,Delaware,40.225,-83.073,g;OH,Fairfield,39.712,-82.822,g;OH,Henry,41.326,-84.152,g;OH,Scioto,38.789,-83.015,g;OH,Wyandot,40.901,-83.453,g;OK,Carter,34.228,-97.103,g;OK,Mayes,36.317,-95.207,g;PA,Bradford,41.726,-76.469,g;PA,Crawford,41.689,-80.190,g;PA,Westmoreland,40.200,-79.233,g;TN,Benton,36.047,-88.049,g;TN,Claiborne,36.409,-83.733,g;TN,Giles,35.089,-87.035,g;TN,Haywood,35.419,-89.388,g;TN,Johnson,36.506,-81.936,g;TN,Lincoln,35.018,-86.691,g;TN,Lincoln,35.056,-86.626,g;TN,Overton,36.471,-85.236,g;TN,Robertson,36.435,-86.746,g;TN,Robertson,36.448,-86.681,g;TN,Robertson,36.515,-86.714,g;TN,Sevier,35.656,-83.515,g;TN,Stewart,36.416,-87.907,g;TN,Wayne,35.254,-87.632,g;TX,Parker,32.822,-97.989,g;VA,Buchanan,37.273,-81.809,g;VA,Grayson,36.595,-81.536,g;VA,Grayson,36.683,-81.335,g;WI,Sauk,43.521,-89.955,g
+Cole Chapel|VA,Buchanan,37.224,-81.870,c
+Cole Chapel Cemetery|OK,Pittsburg,34.906,-95.536,g
+Cole Church|AL,Talladega,33.493,-86.161,c;MI,St. Clair,43.100,-82.856,c;MS,Lawrence,31.655,-89.998,c;OK,Mayes,36.319,-95.184,c;TX,El Paso,31.817,-106.446,c;VA,Buchanan,37.234,-81.820,c
+Cole City Mine|GA,Dade,34.945,-85.555,n
+Cole Civil War Cemetery|GA,Hart,34.460,-82.952,g
+Cole Corner High School|MA,Plymouth,42.228,-70.877,s
+Cole Corners|NY,Yates,42.754,-77.133,
+Cole County Fire Protection District Station 1|MO,Cole,38.557,-92.267,
+Cole County Fire Protection District Station 2|MO,Cole,38.442,-92.304,
+Cole County Fire Protection District Station 3|MO,Cole,38.369,-92.217,
+Cole County Fire Protection District Station 4 Headquarters|MO,Cole,38.510,-92.251,
+Cole County Fire Protection District Station 5|MO,Cole,38.360,-92.400,
+Cole County Fire Protection District Station 6|MO,Miller,38.306,-92.356,
+Cole County Fire Protection District Station 7|MO,Cole,38.370,-92.312,
+Cole County Fire Protection District Station 8|MO,Cole,38.460,-92.295,
+Cole County Sheriff's Office|MO,Cole,38.574,-92.170,
+Cole Creek|MS,Grenada,33.858,-89.517,x
+Cole Creek Cabin|CA,Amador,38.521,-120.204,
+Cole Creek Campground|CA,Lake,39.014,-122.814,
+Cole Creek Falls|MI,Alger,46.399,-86.816,f
+Cole Creek Horse Trail|MO,Laclede,37.674,-92.365,t
+Cole Creek Lakes|CA,Amador,38.583,-120.091,l
+Cole Creek Light|MI,Houghton,47.129,-88.622,
+Cole Creek Park|TX,Harris,29.856,-95.499,p
+Cole Creek Picnic Area|WA,Stevens,48.454,-117.932,
+Cole Creek School|KS,Butler,37.985,-96.765,sx;MT,Carbon,45.562,-108.992,sx
+Cole Dam|CO,Adams,39.952,-104.956,d;CO,Grand,39.933,-106.176,d;GA,Macon,32.313,-84.030,d;NE,Frontier,40.630,-100.539,d;SD,Perkins,45.717,-102.522,d
+Cole Dam One|GA,Hart,34.313,-82.837,d
+Cole Dam Three|GA,Hart,34.300,-82.825,d
+Cole Dam Two|GA,Hart,34.312,-82.835,d
+Cole Dike Cemetery|NY,Allegany,42.152,-77.856,g
+Cole Eddy|GA,Wayne,31.648,-81.799,b
+Cole Elementary School|CA,Fresno,36.825,-119.722,s;CA,San Bernardino,34.124,-117.212,s;ID,Ada,43.619,-116.275,s;MO,St. Louis (city),38.664,-90.257,s;TN,Davidson,36.058,-86.698,s;WY,Laramie,41.125,-104.816,s
+Cole Family Burial Ground|ME,York,43.108,-70.766,g
+Cole Farm Airport|NH,Rockingham,42.930,-70.974,a
+Cole Field|GA,Henry,33.636,-84.208,ax;MA,Berkshire,42.721,-73.194,p;MI,Genesee,42.872,-83.841,ax
+Cole Ford|MO,Stone,36.688,-93.520,x
+Cole Gap|NC,Cherokee,35.023,-84.199,w;NC,Macon,35.104,-83.203,w
+Cole Gap Mountain|NC,Stokes,36.387,-80.267,m
+Cole Gould Cemetery|ME,York,43.369,-70.733,g
+Cole Hall|IA,Polk,41.601,-93.652,;IL,DeKalb,41.934,-88.769,;TN,Davidson,36.146,-86.804,;VA,Rockingham,38.378,-78.969,;WI,Dane,43.077,-89.415,
+Cole High School|TX,Bexar,29.479,-98.419,s
+Cole Hill|CA,Nevada,39.079,-121.157,m;NH,Grafton,44.167,-71.814,m;NY,Albany,42.602,-74.094,m;NY,Chenango,42.660,-75.692,m;NY,Delaware,42.147,-74.682,m;NY,Madison,42.848,-75.443,m;PA,Clinton,41.226,-77.470,m;PA,Warren,41.775,-79.436,m;PA,Warren,41.789,-79.438,;PA,Warren,41.921,-79.095,m;VT,Essex,44.997,-71.670,m;VT,Rutland,43.352,-73.229,m
+Cole Hill Cemetery|ME,Oxford,44.399,-70.635,g;NY,Chenango,42.650,-75.687,g;NY,Madison,42.846,-75.435,g
+Cole Hill Church|TX,Smith,32.420,-95.152,c
+Cole Hill School|NY,Madison,42.848,-75.429,s;PA,Warren,41.790,-79.438,sx
+Cole Historic District|WI,Sheboygan,43.729,-87.810,p
+Cole Homestead|MT,Park,45.929,-110.336,
+Cole Hospital|IL,Champaign,40.118,-88.257,h
+Cole Industrial Park|KS,Johnson,38.980,-94.860,
+Cole Island|NY,Essex,44.141,-73.421,i;OR,Harney,43.287,-118.763,i;OR,Marion,44.753,-123.116,i;SC,Charleston,32.642,-79.993,i;SC,Jasper,32.460,-80.848,i
+Cole Island Fish Camp|SC,Jasper,32.467,-80.870,x
+Cole Knob|TN,Rutherford,35.793,-86.611,m
+Cole Lake|AL,Mobile,30.577,-88.246,l;AR,Clay,36.417,-90.218,l;AR,St. Francis,34.922,-90.956,l;GA,Carroll,33.548,-85.147,l;GA,Coweta,33.366,-84.695,l;GA,Macon,32.313,-84.030,l;GA,Paulding,33.897,-84.856,l;MI,Calhoun,42.313,-85.075,l;MI,Kent,42.968,-85.404,l;MI,Newaygo,43.750,-85.662,l;MN,Carlton,46.658,-93.042,l;MN,Itasca,47.653,-93.938,l;MO,Andrew,40.018,-94.952,l;MO,Jefferson,38.018,-90.565,l;MO,Jefferson,38.333,-90.522,l;MS,Lamar,31.320,-89.431,l;TN,Benton,36.026,-88.195,l;TX,Trinity,31.252,-94.887,l;WI,Marinette,45.514,-88.110,l
+Cole Lake Dam|AL,Mobile,30.575,-88.247,d;AR,Clay,36.417,-90.218,d;GA,Carroll,33.548,-85.147,d;GA,Coweta,33.365,-84.695,d;MO,Andrew,40.015,-94.952,d;MO,Jefferson,38.018,-90.567,d;MO,Jefferson,38.333,-90.522,d;MS,Wayne,31.738,-88.640,d;TN,Benton,36.025,-88.193,d
+Cole Lake One|GA,Hart,34.313,-82.837,l
+Cole Lake Three|GA,Hart,34.302,-82.826,l
+Cole Lake Two|GA,Hart,34.312,-82.835,l
+Cole Land Transportation Museum|ME,Penobscot,44.784,-68.808,
+Cole Landing Area|OK,McClain,35.258,-97.663,a
+Cole Landing Strip|IA,Mills,40.951,-95.399,ax;MO,Andrew,40.021,-94.956,ax
+Cole M Rivers Fish Hatchery|OR,Jackson,42.664,-122.685,
+Cole Manor School|PA,Montgomery,40.136,-75.324,s
+Cole Memorial Airport|NE,Cherry,42.925,-101.698,a
+Cole Memorial Library|ME,Penobscot,45.249,-68.567,
+Cole Memorial Park|IL,Randolph,37.903,-89.815,p
+Cole Middle School|CA,Alameda,37.808,-122.290,s
+Cole Mill|AR,Craighead,35.893,-90.616,x
+Cole Mill Pond|MA,Plymouth,41.928,-70.798,l
+Cole Mill Pond Dam|MA,Plymouth,41.928,-70.799,d
+Cole Mine|OH,Harrison,40.330,-80.876,n
+Cole Mission|AR,Pulaski,34.611,-92.283,c
+Cole Mountain|AR,Conway,35.317,-92.520,m;AR,Saline,34.802,-92.731,m;MA,Berkshire,42.595,-73.162,m;ME,Oxford,43.965,-70.723,m;NC,Macon,35.111,-83.198,m;NC,Montgomery,35.460,-80.004,m;NV,Nye,37.727,-117.131,m;OR,Clatsop,45.838,-123.733,m;VA,Amherst,37.753,-79.199,m
+Cole Neighborhood Historic District|CO,Denver,39.763,-104.963,p
+Cole Number 1 Dam|CO,Delta,39.055,-107.824,d
+Cole Number 2 Dam|CO,Delta,39.052,-107.815,d
+Cole Number 3 Dam|CO,Delta,39.045,-107.822,d
+Cole Number 4 Dam|CO,Delta,39.020,-107.845,d
+Cole Number 5 Dam|CO,Delta,39.003,-107.846,d
+Cole Number Three|AZ,Cochise,31.411,-109.909,n
+Cole Park|AZ,Maricopa,33.385,-111.901,p;CO,Alamosa,37.461,-105.864,p;CO,Alamosa,37.471,-105.863,p;IA,Jackson,42.260,-90.431,p;IL,Cook,42.087,-87.783,p;MI,Saginaw,43.186,-84.111,p;NJ,Morris,40.765,-74.403,p;TX,Dallas,32.813,-96.793,p;TX,Midland,31.997,-102.008,p;TX,Nueces,27.774,-97.391,p;TX,San Patricio,27.773,-97.389,p;WA,Douglas,47.966,-118.986,p;WI,Sheboygan,43.763,-87.706,p
+Cole Park Golf Course|TN,Montgomery,36.614,-87.440,
+Cole Peak|CA,Modoc,41.277,-120.168,m
+Cole Peterson Mine|CO,Summit,39.430,-106.187,n
+Cole Pit|CO,Mesa,39.160,-108.966,n
+Cole Place|NM,Eddy,32.820,-104.744,
+Cole Point|FL,Putnam,29.714,-81.555,;ME,Washington,44.595,-67.786,;MI,Schoolcraft,45.791,-86.397,;WA,Pierce,47.143,-122.676,
+Cole Pond|AR,Craighead,35.842,-90.830,l;KS,Cheyenne,39.834,-101.621,lx;ME,Penobscot,45.450,-68.167,l;NH,Grafton,43.560,-72.111,l;VT,Windham,43.148,-72.806,l
+Cole Pond Dam|AR,Craighead,35.842,-90.828,d
+Cole Ponds|MT,Phillips,48.542,-107.466,l
+Cole Ponds Fishing Access Site|MT,Phillips,48.539,-107.468,
+Cole Prospect|TN,Johnson,36.518,-81.950,n
+Cole R-1 Elementary School|MO,Cole,38.508,-92.439,s
+Cole R-1 Middle School|MO,Cole,38.508,-92.440,s
+Cole Ranch|CA,Kern,35.696,-119.563,;CA,Los Angeles,34.752,-118.607,;CO,Park,38.895,-105.893,;MT,Garfield,47.683,-106.689,;MT,Sweet Grass,45.907,-110.250,;NE,Cherry,42.447,-101.702,;NV,Pershing,40.355,-118.277,;TX,Ector,32.020,-102.713,;TX,Sterling,31.978,-101.202,;WY,Albany,41.072,-105.978,;WY,Laramie,41.156,-105.092,
+Cole Ranch Airport|TX,Victoria,29.001,-96.994,a
+Cole Reservoir|CO,Adams,39.951,-104.954,l;CO,Grand,39.932,-106.175,l;CO,Weld,40.561,-104.570,l;NE,Frontier,40.630,-100.539,l
+Cole Reservoir Number 1|CO,Delta,39.057,-107.823,l
+Cole Reservoir Number 2|CO,Delta,39.054,-107.816,l
+Cole Reservoir Number 3|CO,Delta,39.044,-107.822,l
+Cole Reservoir Number 4|CO,Delta,39.020,-107.846,l
+Cole Reservoir Number 5|CO,Delta,39.004,-107.846,l
+Cole Residence Hall|DC,District of Columbia,38.919,-77.090,
+Cole Ridge Baptist Church|AR,Mississippi,35.845,-90.000,c
+Cole Ridge Church|AL,Barbour,32.125,-85.277,c
+Cole River Pond|MA,Bristol,41.769,-71.213,l
+Cole River Pond Dam|MA,Bristol,41.767,-71.214,d
+Cole Rooney Flow|NY,Hamilton,43.332,-74.429,q
+Cole Run Falls|PA,Somerset,39.972,-79.284,f
+Cole Schaefer Ambulance Service|CA,Los Angeles,34.061,-117.741,
+Cole School|CA,Stanislaus,37.689,-120.922,sx;IL,Clark,39.360,-87.693,sx;KS,Miami,38.670,-94.723,sx;KY,Clinton,36.647,-85.183,sx;MA,Hampden,42.158,-72.483,s;MA,Middlesex,42.288,-71.391,s;ME,Penobscot,45.424,-68.111,s;MI,Eaton,42.712,-84.857,s;MI,Lapeer,43.093,-83.111,s;MO,Grundy,40.126,-93.751,sx;MS,Warren,32.462,-90.750,sx;MT,Blaine,48.467,-109.260,sx;MT,Phillips,48.554,-107.491,sx;OH,Fairfield,39.717,-82.806,sx;OK,Mayes,36.323,-95.193,s;SD,Deuel,44.912,-96.475,sx;SD,Douglas,43.356,-98.443,sx;VT,Lamoille,44.538,-72.666,s;WI,Marathon,44.743,-89.608,sx
+Cole Science Center|MA,Hampshire,42.325,-72.533,
+Cole Service Building|OH,Butler,39.508,-84.727,
+Cole Shopping Center|WY,Laramie,41.146,-104.790,
+Cole Spring Campground|CA,Santa Barbara,34.926,-119.909,
+Cole Spring Cemetery|KY,Casey,37.268,-85.044,g
+Cole Spring Church|KY,Casey,37.268,-85.043,c;MO,Cole,38.501,-92.460,c
+Cole Spring Picnic Area|NM,Bernalillo,35.135,-106.389,
+Cole Springs Cemetery|TX,Jasper,30.915,-93.973,g
+Cole Spur Cemetery|OK,Pushmataha,34.632,-95.218,g
+Cole Stadium|TX,Bexar,29.479,-98.434,p
+Cole Station|MI,Oakland,42.783,-83.279,x
+Cole Station School|AL,Macon,32.452,-85.844,s
+Cole Storage Tank|TX,Archer,33.696,-98.708,l
+Cole Storage Tank Dam|TX,Archer,33.697,-98.709,d
+Cole Street Baptist Church|GA,Cobb,33.955,-84.544,c
+Cole Student Activities Building|MD,Prince George's,38.988,-76.947,
+Cole Tank|AZ,Greenlee,33.713,-109.278,l;NM,De Baca,34.150,-104.738,l
+Cole Temple Church|AL,Shelby,33.109,-86.607,c
+Cole Temple Church of God in Christ|IL,Cook,41.506,-87.591,c
+Cole Trip Camp|VA,Stafford,38.391,-77.343,
+Cole Tunnel|NV,Storey,39.316,-119.655,v
+Cole United Methodist Church Historical Marker|MI,St. Clair,43.100,-82.856,p
+Cole Valley Elementary Campus|ID,Ada,43.633,-116.291,s
+Cole Volunteer Fire Department|OK,McClain,35.101,-97.574,
+Cole and Dolan Ranch|NV,Lincoln,38.329,-114.407,
+Cole and Forrester Dam|OR,Yamhill,45.233,-123.093,d
+Cole and Johnson Mine|NV,White Pine,39.397,-115.836,n
+Cole and Philips Lot|RI,Providence,41.755,-71.713,g
+Cole and Watson School|KY,Mason,38.548,-83.892,s
+Cole's Hill Sarcophagus|MA,Plymouth,41.957,-70.662,g
+Cole-Hipp House|TX,Ellis,32.392,-96.841,
+Colean School|IL,Sangamon,39.634,-89.563,sx
+Coleback Lake|ME,Washington,45.018,-67.212,l
+Colebrook Academy|NH,Coos,44.895,-71.495,s
+Colebrook Butte|OR,Curry,42.595,-124.365,m
+Colebrook Cemetery|MA,Plymouth,42.085,-70.932,g
+Colebrook Center Fire Department|CT,Litchfield,41.988,-73.114,
+Colebrook Church|PA,Lebanon,40.237,-76.541,c
+Colebrook Congregational Church|CT,Litchfield,41.989,-73.095,c
+Colebrook Consolidated School|CT,Litchfield,41.988,-73.093,s
+Colebrook Country Club|NH,Coos,44.895,-71.491,
+Colebrook Dam|PA,Luzerne,41.248,-75.817,d
+Colebrook Elementary School|NH,Coos,44.892,-71.499,s;OH,Ashtabula,41.537,-80.764,s
+Colebrook Fire Department|CT,Litchfield,41.990,-73.096,;NH,Coos,44.894,-71.495,
+Colebrook Forge Fire Department|CT,Litchfield,41.980,-73.044,
+Colebrook Historical Society Building|CT,Litchfield,41.991,-73.096,
+Colebrook Lake|OH,Portage,41.295,-81.374,l
+Colebrook Lake Dam|OH,Portage,41.293,-81.375,d
+Colebrook Police Department|NH,Coos,44.895,-71.498,
+Colebrook Primary School|NH,Coos,44.893,-71.499,s
+Colebrook River Burial Ground|CT,Litchfield,41.984,-73.036,g
+Colebrook River Dam|CT,Litchfield,42.006,-73.036,d
+Colebrook River Lake|CT,Litchfield,42.028,-73.048,l
+Colebrook School|NY,Monroe,43.241,-77.593,s
+Colebrook South Cemetery|OH,Ashtabula,41.515,-80.729,g
+Colebrook Swamp|MA,Bristol,41.676,-71.017,q
+Colebrook Town Garage|CT,Litchfield,42.010,-73.103,
+Colebrook Town Hall|CT,Litchfield,41.991,-73.096,
+Colebrookdale Chapel|PA,Berks,40.308,-75.653,c
+Colebrookdale District Police Department|PA,Berks,40.336,-75.654,
+Colebrookdale Elementary School|PA,Berks,40.340,-75.628,s
+Colebrookdale Station|PA,Berks,40.313,-75.653,x
+Colebrookdale Township Office|PA,Berks,40.336,-75.654,
+Colebrookdale Township Public Works|PA,Berks,40.333,-75.653,
+Colebrookdale Village Shopping Center|PA,Berks,40.352,-75.630,
+Coledon|AZ,Maricopa,32.960,-112.634,
+Colee|FL,St. Johns,29.993,-81.568,
+Colee Cove|FL,St. Johns,29.938,-81.578,b
+Coleen Lake|MN,Chisago,45.354,-92.760,l
+Colefield School|GA,Carroll,33.610,-85.325,sx
+Colegio Vista Park|CA,Sonoma,38.342,-122.692,p
+Colegrove Butte|OR,Curry,42.199,-124.316,m
+Colegrove Cemetery|OH,Scioto,38.837,-82.811,g
+Colegrove Hill|CT,New London,41.621,-72.065,m
+Colegrove School|PA,Erie,41.904,-79.628,s
+Coleharbor Cemetery|ND,McLean,47.502,-101.237,g
+Coleharbor Water Supply Dam|ND,McLean,47.540,-101.237,d
+Colehour Station|IL,Cook,41.714,-87.535,
+Coleman|OR,Jefferson,44.822,-121.084,x;PA,Indiana,40.636,-79.142,
+Coleman - Middlebrooks Family Cemetery|GA,Hancock,33.328,-82.873,g
+Coleman - Whiteaker Cemetery|WI,Crawford,43.292,-90.775,g
+Coleman A Young Elementary School|MI,Wayne,42.406,-83.189,s;MI,Wayne,42.406,-83.190,s
+Coleman A. Young Municipal Airport|MI,Wayne,42.409,-83.004,a
+Coleman Airport|WI,Columbia,43.554,-89.390,a
+Coleman Area Library|MI,Midland,43.755,-84.583,
+Coleman Area Rescue Squad|WI,Marinette,45.080,-88.033,
+Coleman Arm|OR,Coos,43.563,-124.117,b
+Coleman Assembly of God Church|MI,Midland,43.757,-84.580,c
+Coleman Avenue Church of Christ|TN,Shelby,35.156,-89.948,c
+Coleman Bay|TX,San Augustine,31.151,-94.166,b
+Coleman Beach|CA,Sonoma,38.365,-123.071,e
+Coleman Branch Mine|TN,Hickman,35.777,-87.370,n
+Coleman Bridge|AL,Talladega,33.285,-86.301,r;GA,Toombs,32.229,-82.327,r;GA,Toombs,32.284,-82.229,r
+Coleman Brown School|TN,Davidson,36.043,-86.959,sx
+Coleman Butte|WA,Okanogan,48.434,-119.502,m;WY,Platte,42.284,-105.047,m
+Coleman Camp|GA,White,34.663,-83.862,
+Coleman Catfish Ponds Dam|MS,Yazoo,32.842,-90.467,d;MS,Yazoo,32.860,-90.475,d;MS,Yazoo,32.958,-90.433,d
+Coleman Cattle Company Nr 2 Airport|TX,Oldham,35.399,-102.812,ax
+Coleman Cattle Company Number 1 Airport|TX,Dawson,32.532,-101.721,a
+Coleman Cemetery|AL,Clarke,31.594,-87.748,g;AL,Greene,32.941,-88.144,g;AL,Monroe,31.388,-87.383,g;AR,Chicot,33.544,-91.438,g;AR,Pope,35.713,-93.136,g;FL,Alachua,29.542,-82.206,g;GA,Burke,32.826,-82.207,g;GA,Dodge,32.277,-83.088,g;GA,Irwin,31.737,-83.415,g;GA,Laurens,32.357,-82.987,g;IN,Pike,38.300,-87.281,g;KY,Bracken,38.590,-84.149,g;KY,Calloway,36.605,-88.157,g;KY,Muhlenberg,37.280,-87.179,g;KY,Pike,37.388,-82.552,g;KY,Pike,37.438,-82.112,g;KY,Russell,36.936,-84.961,g;LA,Bienville,32.360,-93.356,g;LA,Grant,31.467,-92.527,g;MO,Crawford,37.848,-91.190,g;MO,Crawford,37.866,-91.185,g;MO,Franklin,38.497,-90.854,g;MO,Marion,39.831,-91.737,g;MO,Nodaway,40.450,-94.858,g;MO,Pemiscot,36.099,-89.899,g;MO,St. Louis,38.635,-90.707,g;MO,Vernon,37.878,-94.612,g;MO,Warren,38.774,-91.310,g;MS,Attala,33.026,-89.684,g;MS,Jackson,30.554,-88.542,g;MS,Monroe,33.809,-88.713,g;MS,Union,34.423,-88.923,g;NC,Brunswick,34.042,-78.509,g;NC,Columbus,34.166,-78.673,g;NC,Columbus,34.241,-78.972,g;NY,Montgomery,42.849,-74.667,g;NY,Orange,41.399,-74.236,g;OH,Belmont,40.125,-80.899,g;OH,Hamilton,39.271,-84.404,g;OK,Johnston,34.254,-96.419,g;OK,Muskogee,35.333,-95.255,g;SC,Fairfield,34.512,-81.324,g;TN,Bedford,35.482,-86.552,g;TN,Hamilton,35.336,-85.149,g;TN,Hickman,35.888,-87.607,g;TN,Humphreys,36.181,-87.625,g;TN,Maury,35.721,-86.851,g;TN,McNairy,35.095,-88.687,g;TN,Rutherford,35.814,-86.264,g;TN,Rutherford,35.830,-86.294,g;TN,Rutherford,35.946,-86.395,g;TN,Stewart,36.472,-88.034,g;TN,Williamson,35.891,-86.630,g;TX,Anderson,31.924,-95.600,g;TX,Collin,33.271,-96.476,g;TX,Lavaca,29.492,-96.978,g;TX,San Augustine,31.148,-94.172,g;VA,Amelia,37.201,-77.794,g;VA,Buchanan,37.164,-82.036,g;VA,Buchanan,37.191,-82.147,g;VA,Buchanan,37.441,-81.981,g;VA,Carroll,36.612,-80.841,g;VA,Fairfax,38.736,-77.065,g;VA,Prince Edward,37.321,-78.460,g;VT,Windham,42.782,-72.808,g;WA,Lewis,46.538,-122.108,g;WV,Jackson,39.042,-81.780,g
+Coleman Cemetery Number 2|KY,Muhlenberg,37.307,-87.159,g
+Coleman Chapel|AR,Jefferson,34.417,-91.871,c;OK,Canadian,35.681,-98.171,c;PA,Lancaster,40.233,-76.301,c;VA,Wise,36.962,-82.777,cx
+Coleman Chapel African Methodist Episcopal Church|WI,Kenosha,42.591,-87.825,c
+Coleman Chapel African Methodist Episcopal Zion Church|AR,Pulaski,34.744,-92.251,c
+Coleman Chapel Christian Methodist Episcopal Church|OH,Trumbull,41.225,-80.826,c;TN,Shelby,35.166,-90.023,c
+Coleman Church|AL,Monroe,31.389,-87.382,c;GA,Monroe,33.169,-83.924,cx;MS,Panola,34.323,-89.960,c;VA,Carroll,36.612,-80.841,c
+Coleman Church of the Nazarene|TX,Coleman,31.823,-99.424,c
+Coleman City Cemetery|TX,Coleman,31.817,-99.408,g
+Coleman City Hall|FL,Sumter,28.800,-82.065,;TX,Coleman,31.831,-99.425,
+Coleman City Park|TX,Coleman,31.848,-99.426,p
+Coleman Clerk Church|GA,Monroe,33.193,-83.949,c
+Coleman Clinic|IL,Fulton,40.553,-90.036,h
+Coleman College|CA,San Diego,32.821,-117.139,s
+Coleman College of Medicine Building|TN,Shelby,35.142,-90.029,
+Coleman Community Baptist Church|TX,Coleman,31.840,-99.423,c
+Coleman Community Fire Department|MI,Midland,43.756,-84.584,
+Coleman Community High School|MI,Midland,43.755,-84.568,s
+Coleman Country Club Dam|TX,Coleman,31.770,-99.454,d
+Coleman County Constable's Office|TX,Coleman,31.831,-99.423,
+Coleman County First Responders|TX,Coleman,31.829,-99.449,
+Coleman County Jail|TX,Coleman,31.831,-99.423,
+Coleman County Medical Center|TX,Coleman,31.829,-99.426,h
+Coleman County Sheriff's Office|TX,Coleman,31.857,-99.426,
+Coleman Cove|ME,Cumberland,43.715,-70.118,b
+Coleman Creek|GA,Meriwether,33.127,-84.703,l
+Coleman Cutoff Trail|CO,Saguache,38.184,-106.065,t
+Coleman Dam|AL,Cleburne,33.780,-85.557,d;AL,Cleburne,33.780,-85.558,d;CA,Tehama,40.402,-121.968,d;NY,Herkimer,43.580,-75.066,d;PA,Lackawanna,41.568,-75.611,d;TX,Coleman,32.030,-99.465,d;VA,Dinwiddie,37.109,-77.694,d
+Coleman Dam Number 1|NE,Holt,42.724,-98.801,d
+Coleman Dike Dam|CA,Colusa,39.348,-122.521,d
+Coleman Diversion Dam|NV,Churchill,39.486,-118.801,d
+Coleman Elementary School|CA,Marin,37.978,-122.520,s;IL,Kane,42.061,-88.267,s;MI,Midland,43.755,-84.575,s;MO,Franklin,38.481,-90.851,s;OK,Johnston,34.272,-96.421,s;TN,Rutherford,36.009,-86.489,s;TN,Shelby,35.213,-89.923,s;TX,Coleman,31.812,-99.425,s;TX,Johnson,32.339,-97.396,s
+Coleman Family Cemetery|ME,Hancock,44.321,-68.818,g
+Coleman Family Medical Center|MI,Midland,43.751,-84.579,h
+Coleman Farm Ponds|AL,Hale,32.599,-87.598,l
+Coleman Federal Correctional Complex|FL,Sumter,28.763,-82.014,
+Coleman Field|GA,Fayette,33.526,-84.502,a
+Coleman Filtration Plant|TX,Coleman,31.895,-99.440,
+Coleman Fire Department|OK,Johnston,34.272,-96.419,;TX,Coleman,31.832,-99.424,;WI,Marinette,45.065,-88.035,
+Coleman First Assembly of God|FL,Sumter,28.801,-82.069,c
+Coleman Ford|AL,Talladega,33.285,-86.301,
+Coleman Forebay|CA,Shasta,40.414,-122.114,q
+Coleman Forebay 97-087 Dam|CA,Shasta,40.413,-122.114,d
+Coleman Gap|NC,Cherokee,35.001,-83.991,w;NC,Haywood,35.581,-82.987,w;NC,Macon,35.005,-83.510,w;TN,Claiborne,36.523,-83.430,w
+Coleman Hall|WI,Outagamie,44.261,-88.402,
+Coleman Hammock|FL,Hillsborough,27.833,-82.225,i
+Coleman High School|AR,Jefferson,34.216,-92.054,s;MS,Washington,33.408,-91.038,s;OK,Johnston,34.272,-96.421,s;TX,Coleman,31.812,-99.425,s;WI,Marinette,45.070,-88.036,s
+Coleman Hill|CA,Sonoma,38.354,-123.046,m;PA,Indiana,40.636,-79.183,m;TN,Marshall,35.360,-86.856,m;WA,Douglas,47.968,-119.602,m
+Coleman Hills|MA,Plymouth,42.178,-70.733,m
+Coleman Hollow Prospect|TN,Hickman,35.647,-87.460,n
+Coleman House|IL,Cook,41.857,-87.621,;NE,Brown,42.550,-99.863,
+Coleman Intermediate School|AR,Jefferson,34.216,-92.053,s
+Coleman Island|IL,Mercer,41.253,-91.109,i;MN,St. Louis,48.318,-92.049,i;SC,Beaufort,32.149,-80.949,i;VA,Essex,37.917,-76.852,i
+Coleman Islands|WI,Dodge,43.470,-88.650,i
+Coleman Junior High School|TX,Coleman,31.812,-99.425,s
+Coleman Knob|AR,Pope,35.713,-93.140,m;KY,Bullitt,38.016,-85.715,m
+Coleman Knoll|AZ,Coconino,35.160,-112.182,m
+Coleman Lake|AL,Cleburne,33.767,-85.550,l;AL,Cleburne,33.782,-85.560,l;AZ,Coconino,35.148,-112.179,q;GA,Emanuel,32.522,-82.367,l;GA,Emanuel,32.560,-82.191,l;GA,Hancock,33.294,-82.925,l;GA,Montgomery,32.286,-82.588,l;GA,Wheeler,32.153,-82.862,l;IL,Putnam,41.290,-89.333,l;MI,Barry,42.428,-85.268,l;MN,Becker,47.022,-95.288,l;MN,Itasca,47.643,-94.416,l;MO,St. Clair,37.943,-93.727,l;NE,Cherry,42.369,-101.164,l;NE,Cherry,42.461,-100.644,l;OR,Lake,42.061,-119.822,l;SC,Aiken,33.280,-81.835,l;SC,Jasper,32.358,-81.148,b;TN,Davidson,36.293,-86.688,l;TX,Borden,32.755,-101.594,l;TX,Montgomery,30.220,-95.148,l;WI,Marinette,45.611,-88.269,l
+Coleman Lake Campground and Picnic Area|AL,Cleburne,33.784,-85.558,p
+Coleman Lake Dam|GA,Emanuel,32.522,-82.367,d;GA,Emanuel,32.558,-82.190,d;GA,Hancock,33.295,-82.925,d;GA,Montgomery,32.289,-82.587,d;GA,Wheeler,32.155,-82.863,d;MS,Humphreys,32.965,-90.458,d;MS,Noxubee,33.063,-88.515,d;MS,Oktibbeha,33.317,-88.937,d;TX,Borden,32.755,-101.594,d
+Coleman Lakes|AL,Hale,32.709,-87.686,l;AL,Hale,32.713,-87.680,l;AL,Jefferson,33.280,-87.034,l
+Coleman Lakes Number 1 Dam|AL,Jefferson,33.283,-87.028,d
+Coleman Landing|FL,Sumter,28.799,-82.103,
+Coleman Library|GA,Troup,33.029,-85.047,
+Coleman Memorial Bridge|VA,York,37.242,-76.507,r
+Coleman Memorial County Park|IA,Lee,40.800,-91.703,p
+Coleman Memorial United Methodist Church|DE,New Castle,39.705,-75.553,c;TN,Lawrence,35.245,-87.333,c
+Coleman Middle School|FL,Hillsborough,27.928,-82.517,s;KS,Sedgwick,37.711,-97.253,s;MI,Midland,43.752,-84.576,s;WI,Marinette,45.072,-88.037,s
+Coleman Mill|AL,Talladega,33.285,-86.301,x;GA,Hancock,33.195,-83.053,x
+Coleman Mill Dam|GA,Gwinnett,34.055,-83.875,d
+Coleman Mine|KY,Bell,36.817,-83.653,nx
+Coleman Mountain|OR,Harney,43.546,-118.383,m;VA,Amherst,37.690,-79.317,m
+Coleman Municipal Airport|TX,Coleman,31.844,-99.408,a
+Coleman Municipal Recreation Center|SC,Anderson,34.513,-82.655,p
+Coleman Museum|ND,Dickey,46.001,-98.529,
+Coleman National Fish Hatchery|CA,Shasta,40.400,-122.145,p
+Coleman Number 1 Dam|MT,Garfield,47.298,-106.926,d
+Coleman Oak Street Church of God|FL,Sumter,28.799,-82.076,c
+Coleman Park|IL,Putnam,41.177,-89.213,p;MI,Livingston,42.475,-83.719,p;NV,Clark,36.185,-115.231,p;TN,Davidson,36.112,-86.744,p;TX,Terry,33.170,-102.273,p
+Coleman Park Community Center|TN,Davidson,36.112,-86.744,
+Coleman Peak|WA,Okanogan,48.854,-120.092,m
+Coleman Physicians Clinic|NE,Saunders,41.211,-96.620,h
+Coleman Place Elementary School|VA,Norfolk (city),36.870,-76.241,s
+Coleman Place Presbyterian Church|VA,Norfolk (city),36.868,-76.230,c
+Coleman Point|NH,Belknap,43.567,-71.332,;OR,Lake,42.448,-120.717,m;WA,King,47.518,-122.211,
+Coleman Police Department|FL,Sumter,28.801,-82.069,;MI,Midland,43.757,-84.587,;TX,Coleman,31.831,-99.424,;WI,Marinette,45.065,-88.032,
+Coleman Pond|AL,Hale,32.871,-87.796,l;AL,Houston,31.215,-85.403,l;FL,Marion,29.201,-82.341,l;GA,Irwin,31.719,-83.445,l;MA,Barnstable,41.634,-70.365,l;MA,Worcester,42.021,-71.624,l;ME,Waldo,44.299,-69.069,l;NE,Cherry,42.668,-100.502,l;SC,Aiken,33.653,-81.563,l;SC,Greenville,34.978,-82.395,l;VA,Caroline,38.087,-77.489,l
+Coleman Pond Dam|ME,Waldo,44.303,-69.057,d;SC,Florence,33.918,-79.577,l;VA,Caroline,38.088,-77.486,d
+Coleman Pond Dam D-2840|SC,Greenville,34.978,-82.395,d
+Coleman Pond Dam D-3579|SC,Florence,33.917,-79.575,d
+Coleman Pond Dam D-3603|SC,Dillon,34.327,-79.506,d
+Coleman Ponds Dam|MS,Yazoo,32.932,-90.332,d
+Coleman Powerhouse|CA,Shasta,40.405,-122.122,
+Coleman Public Library|FL,Sumter,28.802,-82.069,;TX,Coleman,29.607,-99.423,
+Coleman Ranch|AZ,Greenlee,33.588,-109.148,;AZ,Pima,32.005,-111.445,;CO,Park,39.292,-105.699,;CO,Park,39.333,-105.694,;CO,Park,39.358,-105.767,;NM,Otero,32.913,-105.608,;NV,Washoe,41.967,-119.800,;OR,Klamath,42.325,-121.690,;TX,Archer,33.681,-98.551,;TX,Collingsworth,35.158,-100.487,
+Coleman Recreational Center|NC,Rowan,35.679,-80.436,p
+Coleman Reservoir|CA,Monterey,36.083,-121.283,l;CO,Larimer,40.302,-105.128,l;MT,Powder River,45.544,-106.084,l;NV,Washoe,41.978,-119.786,l;UT,Duchesne,39.971,-109.988,l;UT,Wayne,38.254,-111.492,l
+Coleman Reservoir Dam|CA,Monterey,36.078,-121.283,d;NV,Washoe,41.980,-119.788,d
+Coleman Reservoir Number 2|NE,Holt,42.723,-98.801,l
+Coleman Ridge Church|SC,Edgefield,33.793,-81.703,c
+Coleman Ridge School|SC,Edgefield,33.792,-81.701,sx
+Coleman River Scenic Area|GA,Rabun,34.937,-83.540,p
+Coleman River Wildlife Management Area|GA,Rabun,34.967,-83.490,p
+Coleman School|AL,Monroe,31.390,-87.370,sx;FL,Broward,26.236,-80.133,s;FL,Volusia,28.942,-81.296,s;GA,Worth,31.347,-83.879,sx;IA,Webster,42.481,-94.175,s;IL,DeKalb,41.675,-88.656,sx;KS,Kingman,37.581,-98.100,sx;KY,Pike,37.487,-82.187,sx;MO,Crawford,37.847,-91.172,sx;MO,Greene,37.309,-93.533,sx;MO,Johnson,38.919,-93.813,sx;MS,Lowndes,33.489,-88.406,s;MS,Panola,34.519,-90.140,sx;MS,Tate,34.626,-89.784,s;MS,Tunica,34.658,-90.428,s;PA,Armstrong,41.024,-79.227,s;PA,Blair,40.559,-78.394,sx;PA,Somerset,39.970,-79.026,s;SC,Spartanburg,34.869,-81.784,sx;SD,Fall River,43.340,-103.382,s;SD,Moody,44.138,-96.730,s;TN,Robertson,36.491,-87.016,sx;TX,Johnson,32.337,-97.401,s;VA,Carroll,36.601,-80.845,sx;VA,Halifax,36.664,-78.971,sx;VA,Henry,36.651,-80.021,sx;WI,La Crosse,43.814,-91.247,s;WV,Fayette,37.987,-81.225,sx
+Coleman School Number 2|SD,Jerauld,44.169,-98.780,sx
+Coleman Senior Center|NV,Clark,36.201,-115.048,
+Coleman Siding|PA,Clinton,41.162,-78.003,
+Coleman Slough|MN,Stevens,45.553,-95.887,l
+Coleman Square Playground|NY,New York,40.711,-73.994,p
+Coleman Stadium|AR,Ouachita,33.581,-92.831,p
+Coleman State Park|NH,Coos,44.938,-71.325,p
+Coleman State Wildlife Management Area|MN,Stevens,45.551,-95.891,p
+Coleman Station|MI,Midland,43.758,-84.590,x;PA,Allegheny,40.482,-79.906,
+Coleman Station Cemetery|NY,Dutchess,41.904,-73.528,g
+Coleman Station Historic District|NY,Dutchess,41.902,-73.518,p
+Coleman Street School|MA,Worcester,42.578,-72.004,s
+Coleman Swamp|VA,Gloucester,37.291,-76.491,q
+Coleman Temple Church of God|MI,Saginaw,43.436,-83.908,c
+Coleman Thankful Church|SC,Aiken,33.837,-81.598,c
+Coleman Union|NY,Madison,42.931,-75.853,
+Coleman United Methodist Church|FL,Sumter,28.800,-82.068,c
+Coleman Valley School|CA,Sonoma,38.410,-122.984,sx
+Coleman Weedpatch|WA,Lewis,46.395,-121.447,
+Coleman Wesleyan Church|MI,Midland,43.756,-84.590,c
+Coleman Wharf|MD,Kent,39.148,-76.244,x
+Coleman Wildlife Park|MT,Valley,48.020,-106.453,p
+Coleman Windmill|TX,Sterling,32.047,-101.187,;TX,Webb,27.876,-99.524,
+Coleman Wright Christian Methodist Episcopal Church|MO,St. Louis,38.739,-90.251,c
+Coleman-Cole House|TX,Ellis,32.389,-96.827,
+Coleman-Raymon Cemetery|TN,Sumner,36.387,-86.730,g
+Coleman-Winston Memorial Bridge|TN,Trousdale,36.373,-86.175,r
+Colemans Cemetery|GA,Emanuel,32.805,-82.284,g
+Colemans Chapel|AL,Clay,33.262,-85.719,c;AL,St. Clair,33.601,-86.220,cx;GA,Jefferson,32.839,-82.429,c
+Colemans Chapel Cemetery|GA,Jefferson,32.839,-82.430,g
+Colemans Chapel Church|TX,Jasper,30.660,-93.900,c
+Colemans Church|NY,Ulster,41.956,-73.969,c;PA,Dauphin,40.628,-76.654,c
+Colemans Fall Dam|VA,Amherst,37.502,-79.300,d
+Colemans Fall Reservoir|VA,Amherst,37.502,-79.300,l
+Colemans Ferry|MS,Greene,31.039,-88.680,x;TN,Maury,35.695,-87.221,x
+Colemans Garage Dam|VA,Caroline,38.088,-77.486,d
+Colemans Lake|GA,Emanuel,32.824,-82.276,l;VA,Dinwiddie,37.111,-77.697,l
+Colemans Lake Dam|MS,Oktibbeha,33.318,-89.065,d
+Colemans Landing|AL,Pickens,33.122,-88.263,x;AL,Washington,31.608,-88.081,x
+Colemans Mill|MS,Lafayette,34.172,-89.437,x
+Colemans Millpond|VA,Caroline,37.959,-77.431,l
+Colemans Store|VA,Nottoway,37.170,-77.971,
+Colemans Tunnel|VA,Alleghany,37.854,-79.736,v
+Colemans Valley Lake Dam|MO,St. Clair,37.943,-93.729,d
+Colemanville Church|PA,Lancaster,39.907,-76.338,c
+Colemanville Methodist Cemetery|PA,Lancaster,39.906,-76.339,g
+Colemen Elementary School|MO,Buchanan,39.785,-94.813,s
+Colen Dam|MT,Phillips,48.128,-107.782,d
+Colen School|MO,Phelps,37.820,-91.892,s
+Colen Williams Bay|NC,Robeson,34.446,-79.134,q
+Colenbrander Hall|IA,Sioux,42.999,-96.056,
+Colene Hoose Elementary School|IL,McLean,40.504,-88.971,s
+Colenso|MO,Laclede,37.759,-92.467,
+Coler - Goldwater Memorial Hospital Goldwater Campus|NY,New York,40.754,-73.957,h
+Coler Goldwater Specialty Hospital|NY,New York,40.770,-73.942,h
+Colerain Baptist Church|NC,Bertie,36.203,-76.768,c
+Colerain Baptist Church Cemetery|PA,Lancaster,39.857,-76.094,g
+Colerain Church|OH,Ross,39.440,-82.790,c;PA,Lancaster,39.856,-76.094,c
+Colerain Elementary School|OH,Franklin,40.055,-83.006,s;OH,Hamilton,39.240,-84.614,s
+Colerain High School|OH,Hamilton,39.232,-84.603,s
+Colerain Hills Shopping Center|OH,Hamilton,39.224,-84.589,
+Colerain Landing|NC,Bertie,36.197,-76.749,
+Colerain Middle School|OH,Hamilton,39.240,-84.614,s
+Colerain Picnic Area|PA,Huntingdon,40.627,-78.111,
+Colerain Rescue Squad|NC,Bertie,36.201,-76.769,
+Colerain School|MI,Oakland,42.592,-83.109,s;SC,Union,34.722,-81.793,sx
+Colerain Township Department of Fire and Emergency Medical Services Training Center|OH,Hamilton,39.303,-84.632,
+Colerain Township Fire Department|OH,Ross,39.444,-82.827,
+Colerain Township Fire Department Station 102|OH,Hamilton,39.292,-84.618,
+Colerain Township Fire Department Station 103|OH,Hamilton,39.227,-84.643,
+Colerain Township Fire Department Station 109|OH,Hamilton,39.301,-84.574,
+Colerain Township Fire Department Station 25|OH,Hamilton,39.255,-84.586,
+Colerain Township Fire Department Station 26|OH,Hamilton,39.221,-84.593,
+Colerain Township Police Department|OH,Hamilton,39.245,-84.610,
+Colerain Trail|PA,Huntingdon,40.631,-78.088,t
+Colerain Volunteer Fire Company|OH,Belmont,40.122,-80.807,
+Colerain Volunteer Fire Department|NC,Bertie,36.201,-76.768,
+Coleraine Fire Department|MN,Itasca,47.288,-93.420,
+Coleraine Police Department|MN,Itasca,47.288,-93.425,
+Coleraine Police Station|MN,Itasca,47.289,-93.425,
+Coleraine Public Library|MN,Itasca,47.286,-93.424,
+Coleridge|CA,Trinity,40.851,-123.135,;NE,Cedar,42.506,-97.202,x
+Coleridge Ambulance Service|NE,Cedar,42.507,-97.202,
+Coleridge Community School|NE,Cedar,42.504,-97.204,s
+Coleridge Elementary School|NC,Randolph,35.646,-79.617,s
+Coleridge Elevator|NE,Cedar,42.508,-97.204,
+Coleridge Erect Fire Department Station 1|NC,Randolph,35.646,-79.616,
+Coleridge Erect Volunteer Fire Department Station 10|NC,Randolph,35.560,-79.660,
+Coleridge Medical Clinic|NE,Cedar,42.506,-97.203,h
+Coleridge Police Department|NE,Cedar,42.506,-97.204,
+Coleridge Taylor Elementary School|KY,Jefferson,38.250,-85.770,s
+Coleridge Village Park|NE,Cedar,42.506,-97.204,p
+Coleridge Village Park Campground|NE,Cedar,42.506,-97.204,
+Coleridge Volunteer Fire Department|NE,Cedar,42.507,-97.202,
+Coles Bay|MI,Oakland,42.621,-83.359,b
+Coles Brake|AR,Lincoln,34.023,-91.772,q
+Coles Bridge|AL,Coffee,31.521,-85.868,r;AL,Randolph,33.471,-85.349,r;NY,Bronx,40.807,-73.932,rx;OR,Grant,44.747,-119.080,r
+Coles Camp|NM,Chaves,33.320,-104.728,
+Coles Campground Cemetery|KY,Calloway,36.668,-88.333,g
+Coles Campground Church|KY,Calloway,36.668,-88.331,c
+Coles Cemetery|IL,Edwards,38.283,-88.011,g;MO,Bollinger,37.402,-89.945,g;MO,St. Francois,38.003,-90.617,g;NC,Buncombe,35.746,-82.513,g;PA,Westmoreland,40.343,-79.302,g;SC,Spartanburg,34.952,-81.992,g;VA,Albemarle,38.065,-78.434,g;WI,Clark,44.743,-90.356,g
+Coles Chapel|AL,Montgomery,32.453,-86.291,c;AL,Perry,32.574,-87.343,c;AR,Franklin,35.252,-93.934,c;IL,Clay,38.773,-88.467,cx;KY,Christian,37.099,-87.421,c;NC,Duplin,34.827,-77.771,c
+Coles Chapel School|TN,White,36.021,-85.592,s
+Coles Corner|ME,Waldo,44.679,-68.867,
+Coles Corner School|WI,Fond du Lac,43.757,-88.675,s
+Coles Corners|NY,Schuyler,42.461,-76.972,
+Coles County Courthouse|IL,Coles,39.495,-88.175,
+Coles County Jail|IL,Coles,39.494,-88.174,
+Coles County Memorial Airport|IL,Coles,39.481,-88.282,a
+Coles County Poor Farm Cemetery|IL,Coles,39.522,-88.051,g
+Coles County Sheriff's Office|IL,Coles,39.484,-88.275,;IL,Coles,39.494,-88.174,
+Coles Cove Church|NC,Buncombe,35.744,-82.510,c
+Coles Creek|VA,Franklin,36.994,-79.956,
+Coles Creek Access Area|IL,Clinton,38.654,-89.267,p
+Coles Creek Church|MS,Jefferson,31.652,-91.171,c;VA,Franklin,36.999,-79.966,c
+Coles Creek Marina|NY,St. Lawrence,44.890,-75.122,
+Coles Creek School|MO,Gasconade,38.660,-91.498,sx;MS,Calhoun,33.838,-89.484,s
+Coles Creek State Park|NY,St. Lawrence,44.892,-75.140,p
+Coles District Volunteer Fire Department and Rescue Squad Station 6|VA,Prince William,38.656,-77.442,
+Coles Elementary School|IL,Cook,41.742,-87.565,s;TX,Nueces,27.800,-97.401,s;VA,Prince William,38.659,-77.429,s
+Coles Ferry|GA,Hart,34.483,-82.979,x;SC,Anderson,34.483,-82.979,x;TN,Wilson,36.306,-86.403,x;VA,Halifax,36.984,-78.830,x
+Coles Ferry Access Area|TN,Wilson,36.305,-86.403,p
+Coles Ford Lake|MS,Leake,32.699,-89.565,l
+Coles Gully School|LA,Acadia,30.334,-92.360,sx
+Coles Hill|MA,Plymouth,41.958,-70.662,m;ME,York,43.343,-70.570,m;NY,Dutchess,41.978,-73.752,m;VA,Culpeper,38.463,-77.882,m
+Coles Hill Cemetery|NY,Broome,42.149,-75.665,g
+Coles Island|LA,Avoyelles,31.262,-92.138,i;LA,Vermilion,30.040,-92.360,;MA,Essex,42.650,-70.715,;WI,Dodge,43.323,-88.588,i
+Coles Junior High School|TX,Nueces,27.800,-97.401,s
+Coles Knob|VA,Floyd,37.023,-80.276,m;VA,Franklin,37.008,-79.983,m
+Coles Lake|GA,Clarke,33.935,-83.486,l;IL,Clinton,38.650,-89.308,lx;IL,Greene,39.334,-90.193,l;MI,Muskegon,43.274,-85.799,l;MN,Crow Wing,46.532,-94.018,l;NE,Grant,42.047,-101.650,q
+Coles Lake Dam|IL,Greene,39.332,-90.195,d
+Coles Landing|MO,Jefferson,38.007,-90.623,;OH,Gallia,38.720,-82.187,
+Coles Landing Airport|NY,Cattaraugus,42.051,-78.987,ax
+Coles Mill|AL,Jefferson,33.660,-86.741,x;AL,Winston,34.190,-87.374,x;GA,Carroll,33.634,-85.109,x;TN,Claiborne,36.406,-83.755,x
+Coles Mills|NJ,Hunterdon,40.650,-74.927,x
+Coles Mountain|VA,Bath,37.989,-79.931,m;WV,Greenbrier,37.905,-80.238,m
+Coles Mountain Fire Trail|VA,Bath,37.971,-79.944,t
+Coles Mountain Picnic Area|VA,Alleghany,37.950,-79.966,
+Coles Mountain Trail|WV,Greenbrier,37.882,-80.254,t
+Coles Neck|VA,Westmoreland,38.136,-76.623,
+Coles Park|IL,Lake,42.333,-87.862,p;NE,Hamilton,40.871,-98.009,p
+Coles Peak|WI,Monroe,43.927,-90.631,m
+Coles Plaza Shopping Center|LA,East Baton Rouge,30.423,-91.179,
+Coles Point|ME,Hancock,44.182,-68.615,;MS,Panola,34.420,-89.736,;NY,St. Lawrence,44.155,-74.817,;VA,Westmoreland,38.153,-76.630,
+Coles Point Cemetery|ME,Hancock,44.182,-68.615,g
+Coles Point Fire Department District 6|MS,Panola,34.360,-89.735,
+Coles Point Public Use Area|MS,Panola,34.417,-89.741,p
+Coles Point United Methodist Church|VA,Westmoreland,38.122,-76.626,c
+Coles Pond|MA,Barnstable,41.757,-70.137,l;NJ,Bergen,41.006,-74.121,l;VT,Caledonia,44.509,-72.216,l
+Coles Pond Dam|VT,Caledonia,44.509,-72.214,d
+Coles Quarter|VA,Pittsylvania,37.007,-79.490,
+Coles Ranch|WY,Albany,41.447,-105.428,
+Coles Run Dam|VA,Augusta,37.977,-79.030,d
+Coles Run Reservoir|VA,Augusta,37.974,-79.030,l
+Coles School|MO,Bollinger,37.402,-89.944,cx;NY,Nassau,40.857,-73.619,s;WI,Clark,44.742,-90.357,sx;WI,Marinette,45.582,-87.917,s;WV,Summers,37.760,-80.890,sx
+Coles Seaplane Base|FL,Osceola,28.291,-81.387,a
+Coles Spur|AR,Lincoln,33.961,-91.708,x
+Coles Station|CA,El Dorado,38.621,-120.592,
+Coles Store|AL,Bullock,31.883,-85.726,x;MS,Noxubee,33.206,-88.486,x
+Coles Summit|PA,Huntingdon,40.226,-78.057,m
+Coles Tavern|KY,Woodford,38.164,-84.714,x
+Coles Valley Cemetery|OR,Douglas,43.349,-123.487,g;PA,Huntingdon,40.216,-78.054,g
+Coles Valley Church|PA,Huntingdon,40.217,-78.054,cx
+Coles Valley School|WI,Monroe,43.912,-90.625,s
+Colesanto Park|VA,Alexandria (city),38.830,-77.060,p
+Colesburg Ambulance Department|IA,Delaware,42.637,-91.202,
+Colesburg Church of Christ|TN,Dickson,36.063,-87.345,c
+Colesburg City hall|IA,Delaware,42.639,-91.202,
+Colesburg Fire Department|IA,Delaware,42.637,-91.202,
+Colesburg Library|IA,Delaware,42.639,-91.202,
+Colesburg Roadside Park|IA,Delaware,42.617,-91.195,p
+Colesburg School|TN,Dickson,36.063,-87.346,sx
+Colesburg United Methodist Church|IA,Delaware,42.639,-91.202,c
+Colestin Rural Fire District Station 2|CA,Siskiyou,41.997,-122.622,
+Colestin Rural Fire Protection District|OR,Jackson,42.053,-122.652,
+Colestown Cemetery|NJ,Camden,39.934,-74.992,g
+Colesville Baptist Church|MD,Montgomery,39.070,-77.005,c
+Colesville Center Shopping Center|MD,Montgomery,39.076,-77.003,
+Colesville School|MD,Howard,39.129,-76.845,sx;MD,Montgomery,39.086,-76.999,s
+Colesville Town Hall|NY,Broome,42.173,-75.627,
+Colesville United Methodist Church|MD,Montgomery,39.073,-77.007,c
+Colesville United Presbyterian Church|MD,Montgomery,39.065,-77.001,c
+Colesville Volunteer Ambulance Service|NY,Broome,42.184,-75.633,
+Colesville Volunteer Fire Department Wantage Township Company 2|NJ,Sussex,41.275,-74.651,
+Coleta Fire Department|IL,Whiteside,41.902,-89.802,
+Coleta Valley Volunteer Fire Department|AL,Clay,33.274,-86.028,
+Coleto Baptist Church|TX,Victoria,28.753,-97.111,c
+Coleto Creek Cooling Pond|TX,Goliad,28.746,-97.182,l
+Coleto Creek Dam|TX,Victoria,28.724,-97.166,d
+Coleto Creek Regional Park|TX,Goliad,28.718,-97.176,p
+Coletown Congregational Christian Church|OH,Darke,40.134,-84.700,c
+Coletown Missionary Church|TN,Polk,35.000,-84.369,c
+Coletta Mine|SD,Lawrence,44.314,-103.652,n
+Coleville Community Hall|MO,Bates,38.416,-94.302,
+Coleville High School|CA,Mono,38.568,-119.509,s
+Coleville School|MO,Bates,38.416,-94.302,sx
+Colewa Church|LA,West Carroll,32.683,-91.561,c
+Colewood Mine|CO,Mineral,37.850,-106.926,n
+Colexco Mine|CO,Fremont,38.580,-105.230,n
+Coley Cemetery|CT,Fairfield,41.184,-73.368,g;NC,Nash,36.005,-77.880,g;TN,Henry,36.361,-88.466,g
+Coley Chapel Methodist Church|AL,Conecuh,31.262,-87.428,c
+Coley Creek Cemetery|TX,San Jacinto,30.479,-94.937,g
+Coley Creek Sewage Disposal Plant|AL,Tallapoosa,32.929,-85.882,
+Coley Dam|AL,Calhoun,33.810,-85.904,d;AL,Calhoun,33.812,-85.892,d
+Coley Gap|NC,Madison,35.830,-82.812,w
+Coley Island|MS,Harrison,30.424,-89.000,i
+Coley Knob|AR,Van Buren,35.692,-92.387,m
+Coley Lake|AL,Calhoun,33.810,-85.905,l
+Coley Pond|NC,Nash,35.997,-77.883,l
+Coley Pond Dam|NC,Nash,35.997,-77.883,d
+Coley School|AL,Hale,32.951,-87.453,sx
+Coley Springs Church|NC,Warren,36.333,-78.207,c
+Coley Trafton Farm Cemetery 1|ME,York,43.523,-70.828,g
+Coleys Chapel|AR,Hempstead,33.951,-93.807,c
+Coleytown Elementary Regional Center|CT,Fairfield,41.176,-73.349,s
+Coleytown Middle School|CT,Fairfield,41.178,-73.351,s

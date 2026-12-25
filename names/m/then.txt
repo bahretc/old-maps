@@ -1,0 +1,104 @@
+The Naps|RI,Washington,41.311,-71.869,
+The Narrow Passage|SC,Chesterfield,34.655,-80.176,w
+The Narrows|AL,Blount,33.786,-86.657,w;AL,Blount,33.902,-86.482,w;AL,Calhoun,33.800,-85.673,w;AL,Colbert,34.645,-87.939,w;AL,Coosa,33.043,-86.517,w;AL,Cullman,34.071,-86.696,w;AL,Jackson,34.895,-86.022,w;AL,Jackson,34.968,-86.198,w;AL,Jackson,34.978,-85.834,w;AL,Jefferson,33.470,-86.759,w;AL,Jefferson,33.495,-87.211,w;AL,Jefferson,33.703,-86.693,w;AL,Marshall,34.453,-86.102,w;AL,Marshall,34.465,-86.243,w;AL,Shelby,33.355,-86.662,;AL,Shelby,33.465,-86.650,l;AR,Crawford,35.654,-94.099,w;AR,Faulkner,35.268,-92.337,w;AR,Johnson,35.541,-93.305,w;AR,Logan,35.131,-93.810,w;AR,Perry,34.871,-92.820,w;AR,Perry,34.950,-93.144,w;AR,Pope,35.554,-93.137,w;AR,Searcy,35.966,-92.903,w;AZ,Cochise,32.126,-110.291,w;AZ,Coconino,35.234,-111.668,w;AZ,Coconino,36.293,-110.832,w;AZ,Gila,34.126,-111.253,w;AZ,Graham,33.029,-109.796,w;AZ,Pima,31.891,-110.547,w;CA,Butte,39.690,-121.702,w;CA,Humboldt,40.314,-124.034,w;CA,Inyo,35.879,-116.656,w;CA,Inyo,37.074,-118.027,w;CA,Kern,35.450,-117.763,w;CA,Merced,37.150,-121.174,w;CA,Orange,33.638,-117.889,w;CA,San Bernardino,35.770,-116.208,w;CA,San Diego,32.700,-116.480,w;CA,Santa Clara,37.413,-121.582,w;CA,Stanislaus,37.235,-121.261,;CA,Tehama,40.082,-121.914,w;CA,Tehama,40.107,-122.546,w;CA,Tehama,40.174,-121.667,w;CO,Gunnison,39.054,-107.410,w;CO,Las Animas,37.122,-103.712,w;CO,Montrose,38.573,-107.698,w;CO,Montrose,38.652,-108.198,w;FL,Citrus,28.868,-82.642,b;FL,Lee,26.640,-82.232,b;FL,Martin,27.144,-80.154,l;GA,Floyd,34.260,-85.379,w;ID,Bingham,43.275,-111.964,w;ID,Blaine,43.593,-114.176,l;ID,Caribou,42.798,-111.356,w;ID,Caribou,42.968,-111.652,l;ID,Cassia,42.064,-113.485,w;ID,Idaho,45.418,-116.481,w;IL,Fulton,40.449,-89.943,l;IL,Jersey,39.089,-90.548,w;IN,Crawford,38.325,-86.283,w;KY,Barren,36.903,-86.079,w;KY,Cumberland,36.733,-85.466,w;KY,Grayson,37.520,-86.161,w;KY,Green,37.182,-85.636,w;KY,Hart,37.309,-85.733,w;KY,Laurel,37.034,-84.307,w;KY,Marion,37.501,-85.131,w;KY,McCreary,36.753,-84.602,w;KY,Powell,37.753,-83.700,w;KY,Warren,37.081,-86.570,w;LA,Cameron,29.917,-92.934,l;LA,Terrebonne,29.297,-91.060,b;MA,Bristol,41.601,-71.065,;MA,Franklin,42.598,-72.545,w;MD,Allegany,39.669,-78.785,w;MD,Calvert,38.323,-76.458,b;ME,Lincoln,44.152,-69.482,w;ME,Waldo,44.315,-68.902,w;MN,Cook,48.002,-89.515,w;MN,Rice,44.231,-93.516,w;MN,St. Louis,47.574,-92.299,w;MO,Crawford,38.008,-91.198,w;MO,Monroe,39.584,-91.924,w;MO,Pulaski,37.871,-92.266,w;MO,Texas,37.319,-92.007,w;NC,Polk,35.280,-82.347,w;NC,Swain,35.565,-83.560,w;ND,Bottineau,48.981,-100.348,w;NM,Doña Ana,32.338,-106.560,w;NM,San Juan,36.867,-108.286,w;NV,Clark,36.187,-115.578,w;NV,Elko,40.231,-115.019,w;NV,Elko,41.167,-115.549,w;NV,Elko,41.662,-114.198,w;NV,Lincoln,37.355,-114.142,w;NV,Mineral,38.685,-118.194,w;NV,Washoe,39.720,-119.207,w;NV,White Pine,39.182,-114.726,w;NV,White Pine,39.956,-114.117,w;NY,Cattaraugus,42.223,-78.846,w;OK,McCurtain,34.391,-94.693,w;OR,Clackamas,45.142,-122.086,w;OR,Douglas,43.330,-123.014,w;OR,Harney,43.284,-118.964,w;OR,Lake,42.339,-119.836,w;OR,Lake,42.608,-120.412,w;OR,Malheur,43.095,-117.332,w;OR,Union,45.280,-118.594,w;PA,Adams,39.940,-77.332,w;PA,Bedford,40.015,-78.473,;PA,Clearfield,40.983,-78.496,w;PA,Franklin,39.835,-77.519,w;PA,Franklin,40.081,-77.761,w;PA,Juniata,40.393,-77.544,w;PA,Perry,40.430,-77.099,w;TN,Cheatham,36.148,-87.120,w;TN,Claiborne,36.425,-83.400,w;TN,Claiborne,36.537,-83.469,w;TN,DeKalb,36.004,-85.719,w;TN,Franklin,35.083,-85.984,w;TN,Franklin,35.210,-86.272,w;TN,Marion,35.077,-85.500,w;TN,Marion,35.145,-85.816,w;TN,Perry,35.687,-88.022,w;TN,Polk,35.184,-84.417,w;TN,Sumner,36.384,-86.673,w;TN,Warren,35.592,-85.756,w;TX,Briscoe,34.555,-101.403,w;TX,Knox,33.590,-99.720,w;UT,Box Elder,41.340,-112.407,w;UT,Garfield,38.025,-111.065,w;UT,Iron,37.910,-112.986,w;UT,Iron,38.061,-113.103,w;UT,Millard,38.671,-112.520,w;UT,Morgan,40.874,-111.662,w;UT,Morgan,40.945,-111.725,w;UT,Piute,38.353,-111.947,w;UT,San Juan,37.418,-110.162,w;UT,Sevier,38.580,-112.380,w;UT,Summit,40.930,-110.321,w;UT,Utah,40.252,-111.419,w;UT,Washington,37.305,-112.949,w;UT,Washington,37.436,-114.029,w;UT,Wayne,38.164,-110.794,w;UT,Wayne,38.273,-111.201,w;UT,Wayne,38.348,-111.594,w;VA,Giles,37.350,-80.809,w;VT,Rutland,43.661,-73.412,w;WA,Asotin,46.053,-117.011,w;WA,Clark,45.846,-122.751,b;WA,Lincoln,47.265,-117.976,w;WA,Mason,47.356,-123.030,b;WA,Pacific,46.677,-123.782,b;WA,Pierce,47.289,-122.542,b;WI,Barron,45.327,-91.634,l;WI,Juneau,43.651,-89.785,w;WI,Walworth,42.569,-88.479,w;WI,Washburn,45.756,-91.656,w;WV,Marshall,39.965,-80.743,w;WY,Lincoln,42.132,-110.970,w;WY,Lincoln,42.848,-110.985,w;WY,Park,44.900,-110.390,w;WY,Sublette,43.031,-110.105,w;WY,Sweetwater,41.143,-109.270,w
+The Narrows Access|MO,Oregon,36.551,-91.190,
+The Narrows Boat Ramp|KY,Barren,36.905,-86.074,
+The Narrows Bridge|OR,Lake,42.602,-120.410,r
+The Narrows Campground|WY,Sublette,43.103,-109.940,
+The Narrows Dam Site Number One|NV,Clark,36.642,-114.540,
+The Narrows Dam Site Number Two|NV,Clark,36.625,-114.510,
+The Narrows Lake|AL,Shelby,32.353,-86.672,l
+The Narrows Light|MA,Suffolk,42.323,-70.936,
+The Narrows Point|IA,Dickinson,43.411,-95.080,
+The Narrows School|PA,Perry,40.306,-77.155,s
+The Narrows State Scenic River Reserve|OH,Greene,39.684,-84.037,p
+The Narrows of Pitman|KY,Green,37.273,-85.552,w
+The National Colonial Farm|MD,Prince George's,38.691,-77.071,p
+The National Cowgirl Hall of Fame and Western Heritage Center|TX,Deaf Smith,34.835,-102.402,
+The National Hispanic University|CA,Santa Clara,37.359,-121.816,s
+The National Museum of the Civil War Soldier|VA,Dinwiddie,37.182,-77.487,
+The National Museum of the Marine Corps|VA,Prince William,38.544,-77.343,
+The National Teachers Hall of Fame|KS,Lyon,38.414,-96.197,
+The Natural Corrals|WY,Sweetwater,41.797,-108.890,
+The Natural Turnpike|VT,Addison,44.016,-72.967,w
+The Nature Park|FL,Orange,28.541,-81.316,p
+The Navajo Tribe Ranch|NM,McKinley,35.894,-107.893,
+The Nebraska Medical Center|NE,Douglas,41.256,-95.978,h
+The Neck|MA,Barnstable,41.671,-69.974,;MA,Dukes,41.438,-70.879,;MD,Washington,39.596,-77.942,;ME,Knox,44.005,-69.056,i;MS,Harrison,30.218,-88.932,;NC,Mecklenburg,35.380,-80.967,;OR,Klamath,42.253,-121.855,;PA,Wyoming,41.546,-76.020,;SC,Charleston,32.520,-80.333,;SC,Florence,34.107,-79.552,;TX,Glasscock,31.930,-101.698,w;UT,San Juan,38.451,-109.821,w
+The Needle|UT,San Juan,37.607,-110.108,m;WY,Park,44.866,-110.004,m
+The Needle Point|TX,Pecos,30.970,-102.933,m
+The Needles|CA,Tulare,36.110,-118.485,m;MT,Park,45.364,-110.305,m;NM,Doña Ana,32.355,-106.572,m;NV,Nye,38.655,-116.099,m;OR,Clatsop,45.882,-123.970,i;SD,Lawrence,44.413,-104.016,m;UT,Grand,38.686,-109.917,m;UT,San Juan,38.104,-109.862,;WY,Converse,42.347,-105.569,m
+The Needles Country|UT,San Juan,38.083,-109.917,
+The Needles Overlook|UT,San Juan,38.283,-109.685,
+The Needles Ranger Station|UT,San Juan,38.151,-109.775,
+The Negrohead|AL,Chilton,32.985,-86.512,ix;VA,Rockingham,38.391,-78.570,m
+The Neighborhood Church|CA,Butte,39.733,-121.834,c;WA,King,47.616,-122.154,c
+The Neighborhood Nursery|RI,Providence,41.959,-71.401,
+The Nest School of Somerset|NJ,Somerset,40.535,-74.514,s
+The Net Hole|NC,Robeson,34.455,-78.944,l
+The Nettle Patch|VA,Wise,36.908,-82.599,
+The Network Shopping Center|CA,San Luis Obispo,35.280,-120.664,
+The Neuromedical Center Rehabilitation Hospital|LA,East Baton Rouge,30.380,-91.094,
+The Neuromedical Center Surgical Hospital|LA,East Baton Rouge,30.381,-91.095,h
+The New America School|CO,Adams,39.813,-104.980,s
+The New America School - Lakewood|CO,Jefferson,39.710,-105.061,s
+The New America School Aurora Campus|CO,Arapahoe,39.727,-104.878,s
+The New America School Lakewood|CO,Jefferson,39.710,-105.061,s
+The New Apostolic Church|NY,Clinton,44.707,-73.499,c
+The New Beavers Kiddie Kollege|FL,Miami-Dade,25.824,-80.283,
+The New Beginning Christian Fellowship Assembly Church|FL,Duval,30.303,-81.732,c
+The New Church of Christ|OH,Franklin,39.955,-82.954,c
+The New Church of Phoenix|AZ,Maricopa,33.582,-111.959,c
+The New Community School|VA,Richmond (city),37.595,-77.465,s
+The New Echo Lake Resort|NY,Chenango,42.305,-75.562,
+The New Five Village Shopping Center|MI,Wayne,42.382,-83.420,
+The New Foundation / Marion Burton School|AZ,Maricopa,33.462,-111.914,s
+The New Generation Day Care Center|FL,Miami-Dade,25.771,-80.280,
+The New Good Samaritan Baptist Church|MD,Baltimore (city),39.317,-76.610,c
+The New Greater Deliverance Church for all People|SC,Marion,34.164,-79.399,c
+The New Horizons School|CO,El Paso,38.810,-104.781,s
+The New Jerusalem Church|FL,Osceola,28.139,-81.448,c
+The New Jerusalem Church of God|FL,Orange,28.535,-81.390,c
+The New Jewish High School|MA,Middlesex,42.396,-71.215,s
+The New Life Baptist Church|DC,District of Columbia,38.907,-76.989,c
+The New Mercado Shopping Center|CA,San Diego,33.024,-117.076,
+The New Mount Calvary Baptist Church|TX,Harris,29.662,-95.322,c
+The New Prospect Missionary Baptist Church|IL,Cook,41.731,-87.542,c
+The New School|ME,York,43.381,-70.546,s;NY,New York,40.735,-73.998,s;NY,Onondaga,43.024,-76.073,s
+The New School at Columbia|WA,King,47.558,-122.288,s
+The New School of Northern Virginia|VA,Fairfax (city),38.859,-77.269,s
+The New Schools at Carver Early College|GA,Fulton,33.718,-84.390,s
+The New Schools at Carver School of Arts|GA,Fulton,33.719,-84.391,s
+The New Schools at Carver School of Technology|GA,Fulton,33.719,-84.389,s
+The New Shiloh Holiness Church|NC,Durham,35.951,-78.882,c
+The New Testament Church Holiness|CO,Denver,39.760,-104.966,c
+The Newport School|MD,Montgomery,39.055,-76.966,s
+The Next Step Public Charter School|DC,District of Columbia,38.928,-77.036,s
+The Niche|CA,Madera,37.573,-119.267,w
+The Nine Hill|TX,Jeff Davis,30.664,-103.915,m
+The Ninetyseven Springs|GA,Whitfield,34.816,-84.887,
+The Nippers|AZ,Cochise,32.013,-109.220,m
+The Nipple|CA,Alpine,38.640,-119.933,m;CO,Moffat,40.855,-108.209,m;NV,Churchill,39.383,-118.968,m;NV,White Pine,39.859,-114.653,m;PA,McKean,41.816,-78.411,m;UT,Box Elder,41.295,-114.014,m;UT,Duchesne,40.350,-110.513,m;UT,Emery,39.289,-110.732,m;WY,Johnson,43.964,-106.008,m;WY,Uinta,41.396,-110.350,m
+The Nook|MA,Plymouth,42.013,-70.688,b;ME,Hancock,44.403,-68.473,b;MO,Ripley,36.653,-90.861,
+The Noppet|MA,Berkshire,42.554,-73.248,m
+The Nora School|MD,Montgomery,38.990,-77.025,s
+The Normandy|NY,New York,40.782,-73.981,
+The North Fork Baptist Church|KY,Bracken,38.582,-84.182,cx
+The Northfield Nursing Home|NY,Monroe,43.112,-77.441,
+The Northwest Academy|OR,Multnomah,45.518,-122.685,s
+The Northwest Assembly of God Church|TX,Harris,30.031,-95.506,c
+The Northwood Club|TX,Dallas,32.932,-96.793,
+The Norways|ME,Somerset,45.305,-70.217,m
+The Nose|VT,Lamoille,44.526,-72.815,m
+The Nose Ski Trail|MT,Gallatin,45.817,-110.897,t
+The Notch|CO,Boulder,40.254,-105.606,w;CO,Hinsdale,37.459,-107.443,w;CO,Hinsdale,37.490,-107.145,w;CO,Larimer,40.368,-105.434,m;CT,Hartford,41.981,-72.783,w;MA,Hampshire,42.302,-72.527,w;ME,Aroostook,46.621,-68.185,w;ME,Piscataquis,45.407,-69.337,w;ME,Somerset,44.808,-69.622,w;MT,Madison,44.879,-112.126,w;NY,Hamilton,43.295,-74.350,w;NY,Washington,43.008,-73.309,w;OR,Wheeler,44.961,-119.925,w;PA,Pike,41.307,-75.133,w;PA,Potter,41.671,-77.732,w;PA,Wayne,41.763,-75.252,w;TX,Jeff Davis,30.812,-103.973,w;UT,San Juan,37.748,-109.757,w;UT,Summit,40.707,-110.959,w;UT,Wayne,38.346,-111.174,w;VA,Accomack,37.797,-75.728,i;VT,Bennington,43.156,-73.221,w;VT,Orange,44.119,-72.381,w;WI,Monroe,43.943,-90.883,w;WI,Pepin,44.569,-92.108,w;WY,Crook,44.713,-104.312,m
+The Notches|NM,Cibola,35.174,-108.332,w;VA,Dickenson,37.294,-82.305,w
+The Nub|ID,Clearwater,46.872,-115.491,m;ME,Hancock,44.378,-68.559,i
+The Nubbin|ME,Cumberland,43.758,-70.176,i
+The Nubble|CA,Sonoma,38.701,-123.213,m;ME,Hancock,44.226,-68.782,;ME,Hancock,44.232,-68.829,m;ME,Knox,43.874,-69.120,i;ME,Oxford,44.239,-70.556,m;ME,Oxford,44.280,-70.627,m
+The Nueva School|CA,San Mateo,37.562,-122.381,s
+The Nursing Center at Mercy|FL,Miami-Dade,25.741,-80.217,
+Thena Crowler Elementary School|FL,Miami-Dade,25.835,-80.209,s
+Thendara Camp|VT,Bennington,42.847,-73.133,
+Thendara Golf Club|NY,Herkimer,43.707,-74.999,
+Thens Airstrip|MN,Stearns,45.590,-94.204,ax

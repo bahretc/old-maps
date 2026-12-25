@@ -1,0 +1,456 @@
+Mount|NJ,Burlington,39.6854,-74.6057,0
+Mount Adams|AR,Arkansas,34.4884,-91.2565,0;OH,Hamilton,39.1092,-84.4961,0
+Mount Aerial|KY,Allen,36.7534,-86.3928,0
+Mount Aetna|MD,Washington,39.6023,-77.6242,10;PA,Berks,40.4193,-76.2952,8
+Mount Air|MD,Charles,38.4357,-77.0064,0;OH,Franklin,40.1326,-83.0363,0;PA,Lawrence,40.9017,-80.4415,0
+Mount Air Estates|UT,Davis,41.0877,-111.9519,0
+Mount Aire|UT,Salt Lake,40.7261,-111.7172,0
+Mount Airy|GA,Habersham,34.5187,-83.5007,11;LA,St. John the Baptist,30.0513,-90.6379,0;MD,Carroll,39.3762,-77.1547,13;MO,Randolph,39.3770,-92.6349,0;NC,Surry,36.4993,-80.6073,13;NJ,Hunterdon,40.3987,-74.9071,0;NV,Lander,39.5035,-117.3795,0;NY,Westchester,41.2179,-73.8790,0;OH,Hamilton,39.1914,-84.5702,0;PA,Berks,40.2603,-75.7876,0;PA,Clarion,41.0942,-79.5220,0;PA,Lancaster,40.0662,-76.0174,0;PA,Lancaster,40.2390,-76.2283,0;PA,Philadelphia,40.0640,-75.1866,0;PA,York,40.0990,-76.9066,0;TN,Pickett,36.5467,-85.0838,0;TN,Sequatchie,35.4403,-85.3483,0;VA,Bedford,37.1051,-79.4122,0;VA,Charles City,37.3513,-76.9180,0;VA,Pittsylvania,36.9429,-79.1922,0;VA,Shenandoah,38.7198,-78.6289,0
+Mount Airy Center|OH,Hamilton,39.1667,-84.5813,0
+Mount Airy Estates|MD,Carroll,39.4187,-77.1441,0;MD,Frederick,39.3973,-77.2330,0
+Mount Airy Overview Estates|MD,Frederick,39.3959,-77.1880,0
+Mount Airy Springs|TN,Hamblen,36.1956,-83.2457,0
+Mount Airy Terrace|PA,Luzerne,41.3162,-75.9416,0
+Mount Airy Village West|MD,Frederick,39.3837,-77.1680,0
+Mount Allen|PA,Cumberland,40.1793,-76.9739,0
+Mount Allen Estates|PA,Cumberland,40.1851,-76.9789,0
+Mount Alto|WV,Jackson,38.8645,-81.8782,0
+Mount Alton|PA,McKean,41.7942,-78.6278,0
+Mount Alverno|PA,Delaware,39.8834,-75.4263,0
+Mount Andrew|AL,Barbour,31.9713,-85.5247,0;AL,Macon,32.3446,-85.7361,0
+Mount Angel|OR,Marion,45.0679,-122.8001,12
+Mount Arab|NY,St. Lawrence,44.1742,-74.6013,0
+Mount Ararat|PA,Lebanon,40.3831,-76.4802,0;TN,Cannon,35.9020,-85.9444,0
+Mount Area Estates|TN,Sullivan,36.5695,-82.2524,0
+Mount Arlington|NJ,Morris,40.9259,-74.6349,13
+Mount Athena|UT,Salt Lake,40.6705,-111.8060,0
+Mount Athos|VA,Campbell,37.3876,-79.0442,x
+Mount Auburn|IA,Benton,42.2550,-92.0927,7;IL,Christian,39.7662,-89.2617,9;IN,Franklin,39.5075,-85.1941,0;IN,Shelby,39.3926,-85.8936,0;IN,Wayne,39.8128,-85.1897,7;KY,Pendleton,38.7895,-84.2727,0;MA,Middlesex,42.3751,-71.1495,0;OH,Hamilton,39.1181,-84.5036,0
+Mount Augustine|MD,Howard,39.2084,-76.7150,0
+Mount Ayr|IA,Ringgold,40.7147,-94.2352,11;IN,Newton,40.9520,-87.2992,7
+Mount Baker|WA,King,47.5784,-122.2896,0
+Mount Baldy|CA,San Bernardino,34.2361,-117.6601,0
+Mount Berry|GA,Floyd,34.2751,-85.1833,0
+Mount Bethel|GA,Cobb,33.9662,-84.4113,0;NJ,Somerset,40.6376,-74.5146,0;NJ,Warren,40.8262,-74.9013,0;PA,Northampton,40.9048,-75.1116,10;SC,Newberry,34.3382,-81.5623,x;TX,Hunt,33.0485,-96.1094,0
+Mount Beulah|KY,Hart,37.2984,-85.9394,0;SC,Aiken,33.4435,-81.5362,0
+Mount Blanchard|OH,Hancock,40.8984,-83.5560,9
+Mount Blanco|OH,Meigs,39.1884,-82.2629,0;TX,Crosby,33.8156,-101.1932,0;VA,Chesterfield,37.3621,-77.3133,0
+Mount Bolus|NC,Orange,35.9288,-79.0522,0
+Mount Bowdoin|MA,Suffolk,42.3043,-71.0745,0
+Mount Braddock|PA,Fayette,39.9429,-79.6445,0
+Mount Briar|MD,Washington,39.4426,-77.6858,9
+Mount Bullion|CA,Alpine,38.6605,-119.7263,x;CA,Mariposa,37.5072,-120.0449,9
+Mount Bush Estates|MD,Harford,39.4623,-76.2594,0
+Mount Calm|TX,Hill,31.7563,-96.8792,8
+Mount Calvary|GA,Twiggs,32.6099,-83.4852,0;SC,Dillon,34.4316,-79.3275,0;WI,Fond du Lac,43.8264,-88.2462,9
+Mount Calvert|MD,Prince George's,38.7854,-76.7147,0
+Mount Carbon|IL,Jackson,37.7520,-89.3212,0;PA,Schuylkill,40.6748,-76.1883,6;WV,Fayette,38.1379,-81.2857,7
+Mount Carmel|AL,Geneva,31.1707,-86.0011,0;AL,Jackson,34.9365,-85.7758,0;AL,Madison,34.7993,-86.4975,0;AL,Marshall,34.3893,-86.3692,0;AL,Montgomery,32.0610,-86.3652,0;AR,Howard,34.0284,-94.0302,0;AR,Independence,35.7442,-91.4407,0;CT,South Central Connecticut,41.4243,-72.9054,0;FL,Hillsborough,27.9782,-82.4590,0;FL,Santa Rosa,30.9810,-87.1186,12;GA,Walker,34.6629,-85.3100,0;GA,Wilkinson,32.9024,-83.2124,x;IA,Carroll,42.1525,-94.9086,0;IL,Wabash,38.4109,-87.7614,13;IN,Franklin,39.4073,-84.8733,6;IN,Washington,38.7170,-86.2494,0;KY,Calloway,36.5242,-88.1185,x;KY,Fleming,38.4845,-83.6366,0;KY,Hopkins,37.1675,-87.3683,0;LA,Sabine,31.4693,-93.3804,0;MD,Anne Arundel,39.1071,-76.4622,0;MD,Baltimore,39.5887,-76.7405,0;MD,Charles,38.5560,-77.0036,0;MD,Washington,39.4729,-77.6553,0;MS,Jefferson Davis,31.6452,-89.7898,0;ND,Cavalier,48.9350,-98.3868,0;NY,Broome,42.1087,-75.5641,0;OH,Clermont,39.1059,-84.3041,10;OH,Sandusky,41.2712,-82.9369,0;PA,Greene,39.7717,-80.5115,0;PA,Northumberland,40.7970,-76.4119,12;SC,McCormick,34.0073,-82.5071,13;TN,Decatur,35.4979,-88.0078,0;TN,Franklin,35.0309,-86.2761,0;TN,Greene,36.2515,-82.9532,0;TN,Hawkins,36.5454,-82.6610,12;TN,Tipton,35.4979,-89.6490,0;TN,Washington,36.1507,-82.5963,0;TN,Wilson,36.0573,-86.3680,x;UT,Kane,37.2472,-112.6644,0;VA,Smyth,36.8534,-81.4782,0;WV,Wood,39.1709,-81.3687,0
+Mount Carmel Center|CT,South Central Connecticut,41.4387,-72.9095,0
+Mount Carmel Estates|AR,Lonoke,34.9381,-91.9299,0;GA,Henry,33.4376,-84.2627,0;MD,Charles,38.5635,-77.0028,0
+Mount Carmel Farms|MD,Baltimore,39.5807,-76.7203,0
+Mount Carmel Heights|OH,Clermont,39.1184,-84.3010,0
+Mount Carmel Junction|PA,Northumberland,40.7834,-76.4352,0;UT,Kane,37.2242,-112.6805,0
+Mount Carmel Woods|MD,Charles,38.5643,-76.9947,0
+Mount Carrick|OH,Monroe,39.7523,-81.0468,0
+Mount Carrie|FL,Columbia,30.1952,-82.5037,0
+Mount Carroll|IL,Carroll,42.0950,-89.9782,10
+Mount Charleston|NV,Clark,36.2572,-115.6428,14
+Mount Charron Estates|AL,Madison,34.8095,-86.5755,0
+Mount Chestnut|PA,Butler,40.8878,-79.9806,0
+Mount Chestnut Springs|PA,Butler,40.8865,-79.9914,0
+Mount Clare|IA,Lee,40.5231,-91.4521,0;IL,Macoupin,39.0987,-89.8262,8;MD,Baltimore (city),39.2859,-76.6319,0;NE,Nuckolls,40.1828,-98.2181,0;WV,Harrison,39.2152,-80.3455,0
+Mount Clemens|MI,Macomb,42.5973,-82.8780,14
+Mount Clifton|VA,Shenandoah,38.7615,-78.7114,8
+Mount Clinton|VA,Rockingham,38.4862,-78.9598,0
+Mount Cobb|PA,Lackawanna,41.4134,-75.4932,12
+Mount Comfort|IN,Hancock,39.8309,-85.9153,0
+Mount Cory|OH,Hancock,40.9367,-83.8224,8
+Mount Crawford|VA,Rockingham,38.3571,-78.9409,9
+Mount Crest|TN,Bledsoe,35.6698,-85.2400,0
+Mount Crested Butte|CO,Gunnison,38.9086,-106.9695,10
+Mount Croghan|SC,Chesterfield,34.7699,-80.2278,7
+Mount Cross|VA,Pittsylvania,36.6390,-79.4878,0
+Mount Cuba|DE,New Castle,39.7915,-75.6397,0
+Mount Cumberland|TN,McMinn,35.4117,-84.5519,0
+Mount Dallas|PA,Bedford,40.0120,-78.3950,0
+Mount DeSales|MD,Baltimore,39.2829,-76.7252,0
+Mount Dell|UT,Davis,41.0594,-111.9477,0
+Mount Denson|TN,Robertson,36.5431,-86.8889,0
+Mount Dora|FL,Lake,28.8025,-81.6445,14;NM,Union,36.5195,-103.4891,0
+Mount Eagle|PA,Centre,40.9820,-77.7056,7
+Mount Eaton|OH,Wayne,40.6945,-81.7032,7
+Mount Echo|WV,Ohio,40.1023,-80.5295,0
+Mount Eden|CA,Alameda,37.6360,-122.1000,0;KY,Spencer,38.0562,-85.1511,0
+Mount Elba|AR,Cleveland,33.8509,-92.1585,0
+Mount Elliott Springs|VA,Augusta,38.1268,-79.2834,0
+Mount Emmons|UT,Duchesne,40.3477,-110.2752,0
+Mount Energy|NC,Granville,36.1254,-78.6414,0
+Mount Enon|FL,Hillsborough,28.0372,-82.0723,0
+Mount Enterprise|TX,Rusk,31.9179,-94.6810,9
+Mount Ephraim|MD,Montgomery,39.2459,-77.3986,0;NJ,Camden,39.8784,-75.0927,12;OH,Noble,39.8473,-81.4179,0
+Mount Erie|IL,Wayne,38.5150,-88.2312,7
+Mount Etna|IA,Adams,41.1205,-94.7353,0;IN,Huntington,40.7425,-85.5619,7;PA,Blair,40.5203,-78.1725,0
+Mount Everett|OH,Washington,39.4226,-81.4782,0
+Mount Evergreen|TX,Jefferson,30.1519,-94.1749,0
+Mount Fern|NJ,Morris,40.8657,-74.5785,0
+Mount Forest|IL,Cook,41.7419,-87.8573,x;MI,Bay,43.8872,-84.1142,0
+Mount Forest Trails|OH,Clermont,39.0992,-84.2994,0
+Mount Freedom|MO,Jefferson,38.1934,-90.6474,0;NJ,Morris,40.8262,-74.5702,0
+Mount Fulcher|IL,Logan,39.9920,-89.5123,0
+Mount Gainor|TX,Hays,30.1438,-98.1350,0
+Mount Gallagher|SC,Laurens,34.3954,-82.1882,0
+Mount Gallows|NC,Hertford,36.4179,-76.9477,0
+Mount Garland|VA,Louisa,37.9357,-77.8119,0
+Mount Gate|VA,Tazewell,37.0584,-81.5307,0
+Mount Gay|WV,Logan,37.8415,-82.0087,0
+Mount Gay-Shamrock|WV,Logan,37.8509,-82.0230,12
+Mount Gaylor|AR,Crawford,35.7531,-94.1152,0
+Mount George|AR,Yell,35.1131,-93.2418,0
+Mount Gilead|AL,Barbour,32.0899,-85.2383,0;AL,Calhoun,33.8868,-85.8666,x;KY,Green,37.1731,-85.3841,0;KY,Mason,38.5109,-83.7030,0;NC,Avery,36.2682,-81.9090,0;NC,Montgomery,35.2149,-80.0023,10;OH,Morrow,40.5492,-82.8274,12;OH,Seneca,41.1809,-83.2374,0;SC,Horry,33.5752,-79.0186,0;TN,Cumberland,35.8445,-85.1750,x;TN,Henderson,35.7659,-88.5398,0;VA,Loudoun,39.0587,-77.6644,0
+Mount Gillis|AL,Escambia,31.0891,-87.5222,0
+Mount Gould|NC,Bertie,36.1196,-76.7630,0
+Mount Gould Landing|NC,Bertie,36.1235,-76.7430,0
+Mount Greenwood|IL,Cook,41.6981,-87.7087,0
+Mount Gretna|PA,Lebanon,40.2476,-76.4694,8
+Mount Gretna Heights|PA,Lebanon,40.2481,-76.4644,7
+Mount Hamill|IA,Lee,40.7506,-91.6132,0
+Mount Hannah Lodge|CA,Lake,38.8877,-122.7305,0
+Mount Harmon|MD,Cecil,39.3826,-75.9369,0
+Mount Harmony|MD,Calvert,38.6985,-76.6041,0;TN,Bradley,35.3123,-84.8597,0;TN,McMinn,35.5204,-84.5049,0;TN,Monroe,35.3815,-84.3485,0;WV,Marion,39.5098,-80.0779,0
+Mount Harmony Estates|MD,Calvert,38.7054,-76.6316,0
+Mount Harmony Hills|MD,Calvert,38.7071,-76.6369,0
+Mount Harris|CO,Routt,40.4836,-107.1448,0
+Mount Harrison|OH,Hamilton,39.1151,-84.5602,0
+Mount Healthy|IN,Bartholomew,39.0806,-86.0378,0;OH,Hamilton,39.2337,-84.5458,13
+Mount Healthy Heights|OH,Hamilton,39.2703,-84.5680,9
+Mount Hebron|AL,Greene,32.8740,-88.0797,0;AL,Marshall,34.1423,-86.2894,0;CA,Siskiyou,41.7871,-122.0042,9;KY,Garrard,37.7146,-84.6090,x;LA,Jackson,32.2118,-92.5107,0;MD,Howard,39.3051,-76.8303,0
+Mount Hebron Park|VA,Fairfax,38.7918,-77.1508,0
+Mount Helen|TN,Fentress,36.3956,-84.7097,0
+Mount Helix|CA,San Diego,32.7687,-116.9814,0
+Mount Herman|GA,Chatham,31.9535,-81.1454,0;MS,Attala,33.2254,-89.7029,0;NC,Caldwell,35.8815,-81.4826,0;NC,Surry,36.5343,-80.4684,0;OK,McCurtain,34.3059,-94.8144,0;PA,Washington,40.0490,-80.2337,0;TN,Moore,35.3584,-86.4842,0;TN,Putnam,36.0826,-85.4764,0;TN,Weakley,36.1987,-88.7556,0;TX,Shelby,31.6982,-94.3016,0
+Mount Hermon|CA,Santa Cruz,37.0511,-122.0586,9;KY,Monroe,36.8067,-85.8208,0;LA,Washington,30.9602,-90.2959,0;MA,Franklin,42.6681,-72.4854,0;MD,Wicomico,38.3540,-75.5294,0;NJ,Warren,40.9248,-74.9938,9;VA,Pittsylvania,36.6785,-79.4222,12
+Mount Hermon Heights|MD,Wicomico,38.3554,-75.5371,0;VA,Hanover,37.7407,-77.4339,0
+Mount Hermon Manor|MD,Wicomico,38.3465,-75.4760,0
+Mount Hermon Station|MA,Franklin,42.6840,-72.4915,0
+Mount Heron|OH,Darke,40.1359,-84.6894,0;VA,Buchanan,37.1879,-82.0046,0
+Mount Hersey|AR,Newton,36.0137,-92.9502,0
+Mount Hester|AL,Colbert,34.7284,-88.0120,0
+Mount Hillard|AL,Bullock,32.0602,-85.8680,0
+Mount Holly|AR,Union,33.3026,-92.9549,11;MD,Dorchester,38.5526,-76.0030,0;NC,Gaston,35.2982,-81.0159,14;NJ,Burlington,39.9929,-74.7877,0;OH,Clermont,39.0128,-84.1813,0;OH,Warren,39.5717,-84.0324,0;SC,Berkeley,33.0343,-80.0345,0;VA,Fauquier,38.4779,-77.7644,0;VA,Westmoreland,38.0912,-76.7180,0;VT,Rutland,43.4523,-72.8248,0
+Mount Holly Heights|VT,Rutland,43.4378,-72.7673,0
+Mount Holly Springs|PA,Cumberland,40.1184,-77.1900,11
+Mount Homer|FL,Lake,28.8289,-81.7006,0
+Mount Hood|OR,Hood River,45.5379,-121.5684,10
+Mount Hood Village|OR,Clackamas,45.3554,-121.9806,0
+Mount Hood Villages|OR,Clackamas,45.3240,-121.9905,14
+Mount Hope|AL,Lawrence,34.4584,-87.4817,0;AL,Walker,33.7693,-87.2411,0;CA,San Diego,32.7142,-117.1075,0;CT,Capitol,41.8240,-72.1709,0;GA,Floyd,34.2459,-85.4072,x;KS,Sedgwick,37.8686,-97.6650,10;KY,Rowan,38.0507,-83.4448,x;MA,Suffolk,42.2834,-71.1245,0;MD,Baltimore (city),39.3518,-76.7036,0;MD,Charles,38.4598,-77.1761,0;MO,Franklin,38.2984,-90.8737,0;NJ,Morris,40.9262,-74.5427,10;NY,Orange,41.4445,-74.5218,0;NY,Washington,43.4973,-73.5471,0;NY,Westchester,40.9890,-73.8679,0;OH,Holmes,40.6239,-81.7846,9;PA,Adams,39.8034,-77.4275,0;PA,Clearfield,40.9901,-78.4095,0;PA,Crawford,41.5939,-79.9576,0;PA,Cumberland,40.2131,-77.4967,0;PA,Fayette,39.9615,-79.7234,0;PA,Lancaster,40.2220,-76.4216,0;PA,Northampton,40.6457,-75.2857,0;TN,Dyer,36.0667,-89.4265,0;TN,Greene,36.2959,-82.8271,x;TN,Wayne,35.3592,-87.7478,0;VA,Shenandoah,39.0918,-78.3411,0;WA,Spokane,47.4493,-117.2169,0;WI,Grant,42.9672,-90.8590,8;WV,Boone,38.1051,-81.5182,0;WV,Fayette,37.8954,-81.1643,10;WV,Roane,38.6129,-81.4454,0
+Mount Hope Corners|WI,Eau Claire,44.7344,-91.5688,0
+Mount Hope House|CA,Yuba,39.5168,-121.2177,x
+Mount Horeb|MS,Covington,31.5835,-89.5703,0;NJ,Somerset,40.6184,-74.5615,0;TN,Jefferson,36.0912,-83.4402,0;WI,Dane,43.0086,-89.7385,13
+Mount Houmas|LA,Ascension,30.2021,-91.0112,0
+Mount Houston|TX,Harris,29.8911,-95.3058,0
+Mount Ida|AR,Montgomery,34.5568,-93.6341,10;MA,Suffolk,42.3043,-71.0628,0;VA,Alexandria (city),38.8301,-77.0658,0;WI,Grant,42.9719,-90.7610,0
+Mount Idaho|ID,Idaho,45.9038,-116.0821,0
+Mount Independence|PA,Fayette,39.9312,-79.6445,0
+Mount Ivy|NY,Rockland,41.1868,-74.0349,10
+Mount Jackson|CA,Sonoma,38.5132,-122.9050,0;IN,Marion,39.7653,-86.2067,0;PA,Lawrence,40.9623,-80.4353,10;VA,Shenandoah,38.7459,-78.6422,11
+Mount Jefferson|AL,Lee,32.7096,-85.3724,0;OH,Shelby,40.2425,-84.3333,0
+Mount Jewett|PA,McKean,41.7256,-78.6384,10
+Mount Jordan Meadows|UT,Salt Lake,40.5847,-111.8877,0
+Mount Jordan Mesa|UT,Salt Lake,40.5777,-111.8497,0
+Mount Joy|DE,Sussex,38.6321,-75.2960,0;IA,Scott,41.6150,-90.5657,0;NJ,Hunterdon,40.5870,-75.1868,0;OH,Scioto,38.9515,-83.1735,0;PA,Clearfield,41.0528,-78.4359,0;PA,Lancaster,40.1098,-76.5033,13;PA,Westmoreland,40.1451,-79.5020,0;TN,Maury,35.5248,-87.2614,0;TX,Delta,33.4751,-95.6208,0
+Mount Joy Crossing|TX,Delta,33.4837,-95.6166,0
+Mount Judea|AR,Newton,35.9215,-93.0602,11
+Mount Juliet|TN,Wilson,36.2001,-86.5186,15
+Mount Kisco|NY,Westchester,41.2043,-73.7271,13
+Mount Laffee|PA,Schuylkill,40.7170,-76.2286,0
+Mount Laguna|CA,San Diego,32.8723,-116.4183,10
+Mount Landing|VA,Essex,37.9401,-76.9214,0
+Mount Laurel|NJ,Burlington,39.9340,-74.8910,0;PA,Luzerne,40.9345,-75.9935,0;VA,Halifax,36.8754,-78.7875,0
+Mount Lawn|IN,Henry,39.9117,-85.4614,0
+Mount Lebannon Acres|UT,Davis,40.9369,-111.8724,0
+Mount Lebanon|AL,Madison,34.8645,-86.6072,0;KY,Jessamine,37.8267,-84.5044,0;LA,Bienville,32.5038,-93.0491,6;MD,Montgomery,39.2818,-77.1778,0;NJ,Hunterdon,40.7570,-74.8677,0;PA,Allegheny,40.3553,-80.0495,12;TN,Decatur,35.5753,-88.0503,0;TN,Dickson,36.1476,-87.3564,0;TN,Lawrence,35.2465,-87.4661,0;TN,Tipton,35.6070,-89.7073,0
+Mount Leigh|OH,Adams,38.9556,-83.5735,x
+Mount Lena|MD,Washington,39.5593,-77.6280,10
+Mount Leo|TN,Warren,35.6712,-85.7553,0
+Mount Leonard|MO,Saline,39.1242,-93.3930,6
+Mount Lewis|UT,Weber,41.2774,-111.9555,0
+Mount Liberty|IN,Brown,39.1842,-86.1303,0;OH,Knox,40.3467,-82.6302,0;WV,Barbour,39.0793,-80.0217,0
+Mount Lincoln|CO,Mesa,39.1061,-108.3834,0
+Mount Lomond Estates|UT,Weber,41.3199,-111.9702,0
+Mount Lookout|OH,Hamilton,39.1289,-84.4302,0;WV,Nicholas,38.1668,-80.9118,0
+Mount Lucas|TX,Live Oak,28.1870,-97.9464,0
+Mount Lucia|IA,Woodbury,42.5406,-96.4648,0
+Mount Majestic Acres|UT,Salt Lake,40.5427,-111.8516,0
+Mount Major|NH,Belknap,43.5223,-71.2712,0
+Mount Marie Heights|OH,Stark,40.7973,-81.4426,0
+Mount Marion|NY,Ulster,42.0387,-73.9865,0
+Mount Marion Park|NY,Ulster,42.0370,-73.9968,0
+Mount Massive Lakes|CO,Lake,39.1522,-106.3006,0
+Mount Meigs|AL,Montgomery,32.3626,-86.1019,0
+Mount Meigs Station|AL,Montgomery,32.3993,-86.1069,0
+Mount Meridian|IN,Putnam,39.6020,-86.7575,0
+Mount Misery|NJ,Burlington,39.9198,-74.5229,0;PA,Adams,39.8398,-77.0436,0
+Mount Mitchell|NC,Cabarrus,35.4965,-80.5534,0;NC,Yancey,35.9123,-82.2912,0;TX,Morris,33.1221,-94.8044,0
+Mount Montgomery|NV,Mineral,37.9797,-118.3215,0
+Mount Moriah|AL,Butler,31.9176,-86.9000,0;AL,Clay,33.4223,-85.6608,0;AL,Lawrence,34.5443,-87.3245,0;AR,Hot Spring,34.3951,-93.3538,0;AR,Nevada,33.6387,-93.3143,0;AR,Pike,34.1090,-93.6910,0;LA,Jackson,32.2868,-92.4135,0;MD,Washington,39.5370,-77.7847,0;MO,Harrison,40.3297,-93.7947,6;MS,Tippah,34.9715,-88.9403,0;TN,Benton,35.9623,-88.0450,0;TN,Fayette,35.3323,-89.2178,0;TN,Obion,36.3040,-89.2331,0;WV,Jackson,38.7865,-81.7657,0
+Mount Morian|TX,Walker,30.7263,-95.4916,0
+Mount Morris|IL,Ogle,42.0503,-89.4312,11;MI,Genesee,43.1186,-83.6950,12;NY,Livingston,42.7256,-77.8742,11;PA,Greene,39.7331,-80.0678,11;WI,Waushara,44.1144,-89.1907,0
+Mount Mourne|NC,Iredell,35.5432,-80.8473,0
+Mount Nebo|AL,Dallas,32.2899,-87.0525,0;AR,Yell,35.2190,-93.2524,0;MS,Kemper,32.7029,-88.7070,0;PA,Allegheny,40.5528,-80.1051,0;PA,Lancaster,39.8837,-76.3250,0;PA,Westmoreland,40.1223,-79.6070,0;TN,Blount,35.7259,-83.8399,x;TN,Lawrence,35.0576,-87.5372,0;TN,Maury,35.6501,-87.1656,0;VA,Accomack,37.6746,-75.8030,0;VA,Chesterfield,37.5107,-77.5794,0;WV,Nicholas,38.2001,-80.8512,0;WV,Preston,39.6023,-79.7078,0
+Mount Ogden Addition|UT,Weber,41.1966,-111.9408,0
+Mount Ogden Park Estates|UT,Weber,41.2111,-111.9380,0
+Mount Olive|AL,Barbour,31.9324,-85.4222,x;AL,Blount,33.9162,-86.7158,0;AL,Butler,31.5785,-86.8480,0;AL,Calhoun,33.7126,-86.0889,0;AL,Coosa,33.0696,-86.1350,12;AL,DeKalb,34.8479,-85.6233,0;AL,Jefferson,33.6709,-86.8561,13;AL,Lauderdale,34.8326,-87.3203,0;AL,Lauderdale,34.9418,-88.0848,x;AL,Marshall,34.4570,-86.5567,0;AL,Randolph,33.1515,-85.4880,0;AL,Tuscaloosa,33.2993,-87.6508,0;AR,Ashley,33.3723,-91.6821,0;AR,Bradley,33.4290,-92.0590,0;AR,Conway,35.1967,-92.5552,0;AR,Howard,33.9496,-93.9069,x;AR,Izard,36.0006,-92.0929,8;AR,Poinsett,35.4826,-90.4129,0;AR,Washington,36.0017,-93.9513,0;FL,Marion,29.2016,-82.2848,0;GA,Thomas,30.8155,-84.0521,x;GA,Twiggs,32.5835,-83.3874,0;IL,Macoupin,39.0723,-89.7273,11;IN,Martin,38.7987,-86.6942,0;KY,Casey,37.2795,-84.7658,0;KY,Lee,37.6151,-83.7302,0;KY,Union,37.6290,-88.0901,x;LA,Bienville,32.3313,-92.8040,0;LA,Lincoln,32.5551,-92.6593,0;MO,Johnson,38.9006,-93.6949,0;MS,Amite,31.3438,-90.7101,0;MS,Covington,31.7613,-89.6551,10;MS,Franklin,31.3552,-90.9354,0;MS,Jones,31.7443,-89.0523,0;NC,Bladen,34.5882,-78.5867,0;NC,Columbus,34.4246,-78.7970,0;NC,Henderson,35.2357,-82.4748,0;NC,Hyde,35.5760,-76.4702,0;NC,Stokes,36.3279,-80.3364,0;NC,Wayne,35.1966,-78.0664,12;NJ,Morris,40.8515,-74.7329,0;OH,Clermont,38.8867,-84.0919,0;PA,Allegheny,40.4145,-79.9714,0;SC,Horry,34.1468,-79.0325,0;SC,Laurens,34.3801,-82.1534,0;TN,Grundy,35.5176,-85.6855,0;TN,Knox,35.9081,-83.9391,0;TN,Marion,35.2017,-85.5469,0;TN,Rutherford,35.8723,-86.4305,x;TN,Rutherford,35.8876,-86.4408,0;TX,Jackson,29.0669,-96.6944,0;TX,Lavaca,29.3927,-97.1000,0;VA,Northumberland,37.7937,-76.3658,0;VA,Shenandoah,38.9779,-78.4572,8;WV,Fayette,38.2379,-81.2334,0;WV,Mason,38.5245,-82.0685,0;WV,Mercer,37.4121,-81.1945,0;WV,Roane,38.8218,-81.4273,0
+Mount Olive Circle|AL,Talladega,33.4271,-86.0675,0
+Mount Olive Manor|MD,Wicomico,38.3087,-75.5033,0
+Mount Olive Terrace|VA,Goochland,37.6649,-77.7111,0
+Mount Oliver|PA,Allegheny,40.4142,-79.9878,12
+Mount Olivet|CO,Jefferson,39.7875,-105.1422,0;GA,Hart,34.4004,-82.9854,0;KY,Bullitt,38.0090,-85.8600,x;KY,Crittenden,37.4108,-87.8534,x;KY,Robertson,38.5315,-84.0369,9;MS,Panola,34.2937,-89.7881,0;TN,Rutherford,35.7042,-86.2994,x;VA,Dinwiddie,36.9485,-77.6205,0;VA,Pulaski,37.0446,-80.8101,0;WV,Marshall,40.0192,-80.6951,0;WV,Preston,39.3387,-79.6203,0
+Mount Olivet Heights|MD,Frederick,39.4065,-77.4100,0
+Mount Olympus|IN,Gibson,38.4473,-87.4750,0;UT,Salt Lake,40.6855,-111.7885,0
+Mount Olympus Acres|UT,Salt Lake,40.6797,-111.7910,0
+Mount Olympus Cove|UT,Salt Lake,40.6761,-111.7822,0
+Mount Olympus Hills|UT,Salt Lake,40.6744,-111.7916,0
+Mount Olympus Park|UT,Salt Lake,40.6802,-111.7808,0
+Mount Orab|OH,Brown,39.0276,-83.9197,12
+Mount Orange|TN,Gibson,35.9567,-89.0034,0
+Mount Palatine|IL,LaSalle,41.1925,-89.1631,0
+Mount Parnassus|CT,Lower Connecticut River Valley,41.4718,-72.4129,0
+Mount Patrick|PA,Perry,40.5273,-76.9883,0
+Mount Pearl|CO,Cheyenne,38.9625,-102.7894,0
+Mount Pelia|TN,Weakley,36.3176,-88.9495,0
+Mount Penn|PA,Berks,40.3281,-75.8908,12
+Mount Perrian|AR,Marion,36.4834,-92.8360,x
+Mount Perry|OH,Perry,39.8787,-82.2199,0
+Mount Pilgrim|AR,Pulaski,34.8945,-92.4415,0;NC,Martin,36.0099,-77.3361,0
+Mount Pisgah|GA,Catoosa,34.8459,-85.1791,0;IN,LaGrange,41.6031,-85.2436,0;KY,Warren,37.1609,-86.5880,x;KY,Wayne,36.6590,-84.8147,0;MD,Charles,38.5337,-77.1128,0;ME,Lincoln,43.8531,-69.6217,0;NC,Rutherford,35.4685,-81.8859,x;NJ,Sussex,41.1509,-74.7652,0;OH,Clermont,38.9837,-84.2319,0;SC,Berkeley,33.1413,-80.3070,0;SC,Kershaw,34.5582,-80.4451,0;TN,White,35.8495,-85.5936,0;VA,Augusta,38.2535,-79.0028,0;WV,Grant,39.2898,-79.1714,0
+Mount Pisgah Estates|GA,Cobb,33.8012,-84.5885,0
+Mount Pleasant|AL,Cleburne,33.7409,-85.5086,0;AL,Colbert,34.7709,-87.6070,x;AL,Monroe,31.3335,-87.6958,0;AL,Randolph,33.3126,-85.3930,0;AR,Ashley,33.2485,-91.6151,0;AR,Boone,36.1820,-93.0343,x;AR,Fulton,36.2926,-91.8857,0;AR,Izard,35.9617,-91.7557,9;AR,Miller,33.3771,-93.9813,0;AR,Nevada,33.4587,-93.4938,0;CA,Sierra,39.6124,-120.9786,0;DC,District of Columbia,38.9307,-77.0408,0;DE,New Castle,39.5109,-75.7113,0;FL,Gadsden,30.6574,-84.6910,0;FL,Wakulla,30.1394,-84.3882,0;GA,Baldwin,32.9832,-83.2471,0;GA,Banks,34.3679,-83.4421,0;GA,Chatham,31.9474,-81.1462,0;GA,Decatur,30.9752,-84.5032,0;GA,Decatur,31.0241,-84.4602,0;GA,Evans,32.1841,-81.8573,0;GA,Wayne,31.4341,-81.6793,0;IA,Henry,40.9636,-91.5579,13;IL,Cook,41.8339,-87.6689,0;IL,Union,37.4520,-89.0737,0;IN,Cass,40.8492,-86.3247,0;IN,Delaware,40.0889,-85.3058,0;IN,Johnson,39.4603,-86.1194,0;IN,Martin,38.6520,-86.8922,0;IN,Perry,38.1217,-86.5178,0;KY,Adair,37.1506,-85.2877,x;KY,Ohio,37.4112,-86.7511,0;KY,Robertson,38.4920,-84.0179,x;KY,Trimble,38.6131,-85.3838,0;LA,Caldwell,32.1357,-92.1807,0;LA,East Baton Rouge,30.6457,-91.2865,0;LA,Ouachita,32.4410,-92.3001,0;MA,Bristol,41.6626,-70.9523,0;MD,Carroll,39.6459,-77.0058,0;MD,Cecil,39.7043,-76.1733,x;MD,Frederick,39.4537,-77.3258,0;MD,St. Mary's,38.3010,-76.7400,0;MD,Talbot,38.7862,-76.0677,0;MD,Talbot,38.7876,-76.2536,0;MD,Washington,39.5354,-77.6480,0;MD,Wicomico,38.3529,-75.3346,0;MI,Allegan,42.4573,-86.2473,0;MI,Isabella,43.5978,-84.7675,14;MO,Gentry,40.2272,-94.5011,0;MO,Miller,38.3681,-92.5235,0;MO,St. Louis (city),38.5727,-90.2356,0;MS,Covington,31.6966,-89.6973,0;MS,Marshall,34.9559,-89.5159,11;MS,Smith,32.0232,-89.4126,0;MS,Wilkinson,31.0788,-91.1501,0;NC,Avery,36.0521,-81.9554,0;NC,Cabarrus,35.3993,-80.4359,11;NC,Hyde,35.4152,-76.0830,0;NC,Moore,35.2054,-79.1709,0;NC,Nash,35.8224,-78.1125,0;NC,Wake,35.5618,-78.6786,0;NC,Wilkes,36.1490,-81.3206,0;NC,Yadkin,36.2246,-80.6278,0;NJ,Atlantic,39.4015,-74.5129,0;NJ,Bergen,41.0279,-74.0851,0;NJ,Cape May,39.2209,-74.7791,0;NJ,Hunterdon,40.5801,-75.0499,0;NJ,Monmouth,40.3743,-74.2171,0;NJ,Warren,40.9668,-75.0760,0;NY,Oswego,43.3870,-76.3780,0;NY,Saratoga,43.1540,-73.9687,0;NY,Schenectady,42.7976,-73.9476,0;NY,Ulster,42.0484,-74.2890,0;NY,Westchester,41.0962,-73.7935,0;OH,Clinton,39.5342,-83.8483,0;OH,Cuyahoga,41.4659,-81.5846,0;OH,Darke,40.0945,-84.7072,x;OH,Jefferson,40.1753,-80.7979,9;OH,Sandusky,41.2787,-82.8594,0;OH,Stark,40.9078,-81.4054,0;OH,Vinton,39.3928,-82.4568,0;OR,Clackamas,45.3390,-122.6065,0;PA,Adams,39.7337,-77.0755,0;PA,Adams,39.7795,-77.0064,0;PA,Berks,40.4048,-76.0649,0;PA,Bucks,40.3304,-75.2377,0;PA,Clearfield,41.2367,-78.5722,0;PA,Juniata,40.5554,-77.3808,0;PA,Lancaster,39.9315,-76.1030,0;PA,Lebanon,40.2826,-76.5294,0;PA,Mifflin,40.7265,-77.6089,0;PA,Montgomery,40.1568,-75.2346,0;PA,Northampton,40.8065,-75.1552,0;PA,Northumberland,40.8929,-76.7430,0;PA,Perry,40.3190,-77.5450,0;PA,Philadelphia,40.0601,-75.1830,0;PA,Schuylkill,40.7106,-76.3366,0;PA,Tioga,41.5581,-77.2850,0;PA,Venango,41.3212,-79.9789,0;PA,Washington,40.1445,-80.1567,0;PA,Westmoreland,40.1490,-79.5411,12;PA,York,40.1370,-76.9630,0;SC,Charleston,32.7941,-79.8626,17;TN,Greene,36.1695,-82.9068,0;TN,Henry,36.4864,-88.2486,0;TN,Maury,35.5342,-87.2070,12;TX,Taylor,32.3971,-99.9718,0;TX,Titus,33.1568,-94.9683,14;UT,Sanpete,39.5469,-111.4555,12;VA,Chesapeake (city),36.7101,-76.1358,0;VA,Clarke,39.1732,-78.0206,0;VA,Essex,38.1024,-77.0519,0;VA,Fairfax,38.8329,-77.1625,0;VA,Frederick,39.1720,-78.2950,0;VA,Roanoke,37.2329,-79.9136,0;VA,Spotsylvania,38.1151,-77.6442,0;VA,Surry,37.2046,-76.8250,0;VT,Rutland,43.8084,-73.0890,0;WA,Clallam,48.1068,-123.3732,0;WA,Clark,45.5598,-122.2576,0;WI,Racine,42.6974,-87.8558,15;WV,Jefferson,39.2587,-77.9483,0;WV,Jefferson,39.4120,-77.8464,0
+Mount Pleasant Acres|MD,Cecil,39.6598,-76.0833,0
+Mount Pleasant Beach|MD,Anne Arundel,39.1498,-76.5319,0
+Mount Pleasant East|MD,Frederick,39.4509,-77.3150,0
+Mount Pleasant Estates|MD,Frederick,39.4601,-77.3105,0;OH,Summit,40.9112,-81.4962,0;VA,Stafford,38.3365,-77.4539,0;WV,Wood,39.1856,-81.5029,0
+Mount Pleasant Farms|MD,Talbot,38.7890,-76.2458,0
+Mount Pleasant Housing|CT,Capitol,41.6709,-72.8015,0
+Mount Pleasant Manor|MD,Cecil,39.6732,-76.1080,0
+Mount Pleasant Mill|PA,Snyder,40.7240,-77.0064,0
+Mount Pleasant Mills|PA,Snyder,40.7231,-77.0158,10
+Mount Pleasant View|MD,Cecil,39.6701,-76.1233,0
+Mount Pleasent Heights|VA,Chesapeake (city),36.7058,-76.2014,0
+Mount Plymouth|FL,Lake,28.8080,-81.5331,11
+Mount Plymouth Lakes|FL,Orange,28.7680,-81.5198,0
+Mount Pocono|PA,Monroe,41.1220,-75.3646,12
+Mount Polk|AL,Calhoun,33.8709,-85.8689,0
+Mount Prospect|IL,Cook,42.0664,-87.9373,16
+Mount Prospect Estates|MD,Frederick,39.5487,-77.4205,0
+Mount Prosper|NY,Sullivan,41.5909,-74.5354,0
+Mount Pulaski|IL,Logan,40.0109,-89.2823,11
+Mount Radnor Heights|MD,Montgomery,39.3009,-77.1908,0
+Mount Rainier|MD,Prince George's,38.9415,-76.9650,13
+Mount Read|NY,Monroe,43.2528,-77.6592,0
+Mount Regis Heights|VA,Salem (city),37.2746,-80.0637,0
+Mount Rena|SC,Georgetown,33.5182,-79.1295,0
+Mount Repose|OH,Clermont,39.2006,-84.2244,10
+Mount Riga|NY,Dutchess,41.9948,-73.5146,0
+Mount Ringold Farm|VA,Stafford,38.3171,-77.4070,0
+Mount Rock|PA,Cumberland,40.1606,-77.3172,0;PA,Franklin,40.0218,-77.5647,0;PA,Mifflin,40.6134,-77.5717,0
+Mount Rose|NC,Chowan,36.2563,-76.6705,0;NJ,Mercer,40.3693,-74.7390,0
+Mount Ross|NY,Dutchess,42.0051,-73.7151,0
+Mount Royal|FL,Putnam,29.4297,-81.5209,0;MD,Baltimore (city),39.3076,-76.6308,0;NJ,Gloucester,39.8101,-75.2113,8;PA,York,40.0393,-76.8878,9
+Mount Rozell|AL,Limestone,34.9351,-87.1403,0
+Mount Rush|VA,Buckingham,37.5376,-78.6145,0
+Mount Saint John|OH,Greene,39.7187,-84.0997,0
+Mount Saint Joseph|OH,Hamilton,39.0964,-84.6374,0
+Mount Salem|KY,Lincoln,37.4173,-84.7994,0;NJ,Hunterdon,40.6082,-74.9846,0;NJ,Sussex,41.3145,-74.6160,0
+Mount Savage|KY,Carter,38.2654,-82.8913,0;MD,Allegany,39.6956,-78.8797,9
+Mount Savage Junction|MD,Allegany,39.6879,-78.7820,0
+Mount Selman|TX,Cherokee,32.0682,-95.2841,0
+Mount Sharon|AL,Talladega,33.2104,-86.4108,0
+Mount Shasta|CA,Siskiyou,41.3099,-122.3106,12
+Mount Sherman|AR,Newton,36.0309,-93.2563,0;KY,Larue,37.4526,-85.6683,0
+Mount Shira|MO,McDonald,36.5817,-94.4644,0
+Mount Sidney|VA,Augusta,38.2574,-78.9595,10
+Mount Signal|CA,Imperial,32.6784,-115.6392,0
+Mount Sinai|AL,Autauga,32.5493,-86.5450,0;AL,Montgomery,32.2940,-86.4683,0;IN,Dearborn,39.0806,-84.9986,0;NC,Cleveland,35.2010,-81.6001,0;NY,Suffolk,40.9470,-73.0295,12;OH,Pike,39.1426,-82.7985,0
+Mount Solon|VA,Augusta,38.3448,-79.0850,0
+Mount Springs Estates|AR,Lonoke,34.9718,-91.9063,0
+Mount Sterling|AL,Choctaw,32.0938,-88.1631,0;IA,Van Buren,40.6178,-91.9321,8;IL,Brown,39.9873,-90.7635,11;IN,Switzerland,38.7959,-85.0738,0;KY,Montgomery,38.0565,-83.9433,13;MO,Gasconade,38.4650,-91.6271,0;NC,Haywood,35.7620,-83.1038,0;OH,Madison,39.7195,-83.2652,11;OH,Muskingum,39.9565,-82.1499,0;PA,Fayette,39.8462,-79.9351,0;TN,DeKalb,35.8881,-85.8017,x;UT,Cache,41.6097,-111.9372,0;WI,Crawford,43.3153,-90.9287,8
+Mount Storm|WV,Grant,39.2773,-79.2409,0
+Mount Sulphur|TN,Rhea,35.7731,-84.8199,0
+Mount Summit|IN,Henry,40.0045,-85.3847,8;OH,Hamilton,39.0887,-84.3299,0
+Mount Sunapee|NH,Merrimack,43.3406,-72.0709,0
+Mount Sylvan|TX,Smith,32.4574,-95.4688,0
+Mount Tabor|AL,Morgan,34.4407,-86.8667,0;AR,Garland,34.7076,-93.3380,0;IN,Monroe,39.3114,-86.6333,0;KY,Todd,36.9587,-87.2192,0;KY,Trimble,38.6529,-85.2996,x;NC,Forsyth,36.1190,-80.3195,0;NC,Washington,35.8702,-76.4419,0;NJ,Morris,40.8723,-74.4739,8;OH,Logan,40.3923,-83.9094,x;OH,Tuscarawas,40.5201,-81.3732,0;PA,Adams,40.0134,-77.2394,0;PA,Armstrong,40.9876,-79.2175,0;SC,Georgetown,33.6179,-79.1948,0;TN,Blount,35.7656,-84.0219,0;TN,Decatur,35.6231,-88.1164,0;TN,Rutherford,35.7592,-86.3361,0;VA,Montgomery,37.2665,-80.4001,0;VT,Rutland,43.3506,-72.9826,0;WI,Vernon,43.7005,-90.4543,0;WV,Harrison,39.4168,-80.4315,0;WV,Raleigh,37.7984,-81.2326,0
+Mount Tabor Trace|GA,Paulding,33.9320,-84.8355,0
+Mount Tabor Village|VA,Montgomery,37.2640,-80.3964,0
+Mount Taylor|NM,Cibola,35.1241,-107.8075,10
+Mount Tell|WV,Jackson,38.6243,-81.6168,0
+Mount Tema|TN,Maury,35.5265,-86.9097,0
+Mount Tirzah|NC,Person,36.2801,-78.9070,0
+Mount Tom|MA,Hampshire,42.2862,-72.6162,0
+Mount Top|PA,York,40.0587,-76.9891,0
+Mount Torry Furnace|VA,Augusta,37.9454,-78.9639,0
+Mount Tremper|NY,Ulster,42.0448,-74.2754,0
+Mount Trimble|WV,Morgan,39.6401,-78.1097,0
+Mount Trumbull|AZ,Mohave,36.4119,-113.3255,0
+Mount Tucker Addition|TN,Sullivan,36.5448,-82.2960,0
+Mount Ulla|NC,Rowan,35.6585,-80.7267,0
+Mount Union|AL,Conecuh,31.3866,-86.7700,0;IA,Henry,41.0578,-91.3904,7;KY,Allen,36.6491,-86.1447,x;LA,Union,32.9335,-92.5551,0;OH,Holmes,40.4565,-81.9013,x;OH,Stark,40.9014,-81.1059,0;PA,Franklin,39.9054,-77.5030,0;PA,Huntingdon,40.3845,-77.8822,11;TN,Jackson,36.2703,-85.5253,0;TN,Pickett,36.5365,-85.1063,0;TX,Jasper,30.6991,-94.0224,0;VA,Botetourt,37.4518,-79.9700,0
+Mount Upton|NY,Chenango,42.4265,-75.3832,0
+Mount Valley|NC,Polk,35.2859,-82.2940,0
+Mount Verd|TN,McMinn,35.4784,-84.6088,0
+Mount Vernon|AL,DeKalb,34.2926,-85.7877,0;AL,Fayette,33.7343,-87.9084,0;AL,Mobile,31.0852,-88.0133,10;AR,Columbia,33.3296,-93.3802,0;AR,Faulkner,35.2265,-92.1240,7;AR,Johnson,35.5515,-93.4302,0;AR,St. Francis,35.0251,-90.7876,x;CA,Sierra,39.5296,-120.8163,x;CA,Sutter,39.1735,-121.7533,0;GA,Catoosa,34.9801,-85.0061,0;GA,Montgomery,32.1785,-82.5946,11;GA,Muscogee,32.4351,-84.9174,0;GA,Richmond,33.3946,-82.0332,0;GA,Walton,33.8357,-83.6443,0;GA,Whitfield,34.7842,-85.0519,0;IA,Linn,41.9220,-91.4168,12;IL,Jefferson,38.3173,-88.9031,14;IN,Posey,37.9323,-87.8950,13;IN,Wabash,40.6695,-85.8242,0;KS,Kingman,37.7175,-97.8456,0;KY,Fayette,38.0256,-84.4952,0;KY,McLean,37.5806,-87.3543,0;KY,Rockcastle,37.3529,-84.3405,11;MD,Baltimore (city),39.2976,-76.6158,0;MD,Somerset,38.2454,-75.8216,13;MD,Wicomico,38.3785,-75.6121,0;ME,Kennebec,44.5012,-69.9876,0;MI,Macomb,42.7420,-83.0869,0;MO,Lawrence,37.1037,-93.8185,12;MS,Lee,34.3301,-88.7537,0;MS,Newton,32.2340,-89.0723,0;NC,Rowan,35.7876,-80.6467,0;NC,Rutherford,35.4107,-81.9084,0;NC,Wake,35.7927,-78.7247,0;NE,Cheyenne,41.1067,-103.1997,0;NJ,Warren,40.9954,-75.0327,0;NY,Erie,42.7539,-78.8906,0;NY,Sullivan,41.6484,-74.4965,0;NY,Westchester,40.9126,-73.8371,16;OH,Knox,40.3934,-82.4857,14;OH,Stark,40.8381,-81.3946,0;OR,Grant,44.4177,-119.1136,9;PA,Allegheny,40.2917,-79.8109,0;PA,Chester,39.8096,-76.0258,0;PA,Westmoreland,40.5567,-79.7528,0;SC,Anderson,34.5440,-82.6665,0;SD,Davison,43.7105,-98.2604,9;TN,Blount,35.8079,-84.1207,0;TN,Bradley,35.1209,-84.8674,0;TN,Cumberland,35.8987,-84.7319,0;TN,Monroe,35.4117,-84.3644,0;TN,Putnam,36.1764,-85.5222,0;TN,Rutherford,35.7345,-86.6136,0;TN,Sumner,36.5353,-86.3422,0;TN,Wilson,36.0409,-86.1375,0;TX,Franklin,33.1887,-95.2213,11;TX,Houston,31.4085,-95.0874,0;VA,Fairfax,38.7352,-77.0954,12;WA,Skagit,48.4212,-122.3340,15;WI,Dane,42.9469,-89.6560,0;WV,Preston,39.5256,-79.8298,0
+Mount Vernon Club Place|CO,Jefferson,39.7228,-105.2939,0
+Mount Vernon Estates|MD,Harford,39.6973,-76.3011,0;SC,Greenville,34.9482,-82.2523,0;TN,White,35.9709,-85.4961,0
+Mount Vernon Forest|VA,Roanoke,37.2126,-80.0228,0
+Mount Vernon Gardens|PA,Montgomery,40.1184,-75.1296,0
+Mount Vernon Heights|VA,Roanoke,37.2329,-80.0039,0
+Mount Vernon Lake|GA,DeKalb,33.9537,-84.3235,0
+Mount Vernon Manor|VA,Fairfax,38.7190,-77.1100,0
+Mount Vernon Meadows|WV,Putnam,38.4487,-81.9554,0
+Mount Vernon Park|MA,Essex,42.6876,-71.1662,0;NC,Lenoir,35.2682,-77.6377,0
+Mount Vernon Springs|GA,DeKalb,33.9468,-84.3208,0;NC,Chatham,35.6679,-79.4253,0
+Mount Vernon Square|DC,District of Columbia,38.9048,-77.0228,0
+Mount Vernon Woods|VA,Fairfax,38.7404,-77.1047,0
+Mount Victor|KY,Warren,36.9792,-86.3950,0
+Mount Victoria|MD,Charles,38.3535,-76.8958,0
+Mount Victory|KY,Pulaski,37.0292,-84.3863,0;OH,Hardin,40.5345,-83.5205,9
+Mount View|AL,Cullman,34.2548,-86.7847,0;OK,Comanche,34.7970,-98.1767,0;PA,Cumberland,40.2801,-76.9664,0;RI,Washington,41.6357,-71.4106,0;SC,Greenville,35.0312,-82.3562,0;TN,Davidson,36.0545,-86.6189,0;TN,Grundy,35.2929,-85.8653,0;UT,Davis,40.8933,-111.8710,0;WA,King,47.4945,-122.3498,0;WI,Marathon,44.9516,-89.7268,0
+Mount View Estates|NC,Rockingham,36.4140,-79.9409,0;TN,Rutherford,35.7781,-86.3917,0
+Mount Vinco|VA,Buckingham,37.5924,-78.6014,0
+Mount Vinson|TN,McNairy,35.1906,-88.3945,0
+Mount Vision|NY,Otsego,42.5784,-75.0579,10
+Mount Vista|TN,Henry,36.3759,-88.1764,x;UT,Salt Lake,40.6366,-111.9452,0;WA,Clark,45.7343,-122.6329,12
+Mount Vista Estates|MD,Baltimore,39.4621,-76.4497,0
+Mount Waller|MO,Worth,40.4705,-94.3755,0
+Mount Washington|CA,Los Angeles,34.0992,-118.2204,0;KY,Bullitt,38.0501,-85.5458,14;MD,Baltimore (city),39.3643,-76.6727,0;MO,Jackson,39.0994,-94.4663,0;OH,Hamilton,39.0876,-84.3863,0;PA,Allegheny,40.4309,-80.0103,0;PA,Beaver,40.7606,-80.3256,0;PA,Fayette,39.8145,-79.5800,0
+Mount Welcome|WV,Roane,38.6009,-81.3898,0
+Mount Wesley|MD,Worcester,38.1715,-75.3432,0;TX,Kerr,30.0747,-99.1595,0
+Mount Williams|VA,Frederick,39.1520,-78.3328,0
+Mount Willing|AL,Lowndes,32.0601,-86.7014,0;SC,Saluda,34.0043,-81.6679,0
+Mount Wilson|CA,Los Angeles,34.2264,-118.0662,0;MD,Baltimore,39.3832,-76.7566,0;NV,Lincoln,38.2350,-114.4503,12;PA,Lebanon,40.2562,-76.5097,0
+Mount Winans|MD,Baltimore (city),39.2637,-76.6391,0
+Mount Wolf|PA,York,40.0632,-76.7039,10
+Mount Zenia|KY,Lincoln,37.5700,-84.6174,x
+Mount Zion|AL,Cherokee,34.2793,-85.7402,x;AL,Cullman,34.1126,-87.1053,0;AL,DeKalb,34.2079,-86.0875,x;AL,Randolph,33.1357,-85.4186,0;AL,Tallapoosa,32.8590,-85.9597,0;AR,Cleveland,34.0268,-92.1121,0;AR,Independence,35.7290,-91.4251,0;AR,Johnson,35.5604,-93.4499,0;GA,Carroll,33.6343,-85.1872,11;GA,Hancock,33.3613,-83.0076,0;GA,Stewart,31.9899,-84.7769,x;IA,Van Buren,40.7886,-91.9338,0;IL,Macon,39.7714,-88.8742,13;IN,Fulton,41.0142,-86.1492,0;IN,Wells,40.6503,-85.3347,0;KY,Allen,36.6831,-86.0572,0;KY,Butler,37.1106,-86.8681,x;KY,Clark,38.0309,-84.0960,0;KY,Daviess,37.8000,-86.9473,x;KY,Franklin,38.2307,-84.9907,x;KY,Grant,38.7409,-84.6597,0;KY,Pulaski,37.1842,-84.6763,0;LA,Jackson,32.3818,-92.6126,x;LA,Lincoln,32.6649,-92.7429,0;LA,Red River,32.1593,-93.3363,0;LA,Winn,31.7243,-92.8607,0;MD,Anne Arundel,38.8323,-76.6114,0;MD,Caroline,39.0996,-75.7855,0;MD,Montgomery,39.1848,-77.1008,0;MO,Douglas,37.0134,-92.6610,0;MO,Henry,38.2175,-93.6380,0;MS,Jones,31.6454,-89.2478,0;MS,Lowndes,33.4085,-88.3064,x;MS,Tippah,34.8409,-88.9651,0;NC,Alleghany,36.5085,-81.2845,0;NC,Davie,35.9160,-80.3914,0;NC,Guilford,36.0971,-79.7259,0;NC,Wilkes,36.1535,-81.4459,0;OH,Adams,38.9465,-83.5910,x;OH,Noble,39.8748,-81.5248,0;OK,McCurtain,33.9393,-95.0347,0;PA,Cumberland,40.1293,-77.1741,0;PA,Cumberland,40.2893,-76.9875,0;PA,Lebanon,40.4001,-76.3816,0;PA,Monroe,41.0165,-75.2260,0;PA,Somerset,39.9334,-78.7839,0;PA,York,40.0023,-76.6830,0;SC,Dorchester,33.2257,-80.5873,0;SC,Florence,33.9513,-79.5534,0;SC,Spartanburg,34.9785,-82.0571,0;TN,Carroll,35.9998,-88.3745,0;TN,Cheatham,36.3359,-86.9767,0;TN,Cumberland,35.8078,-84.8363,0;TN,Lawrence,35.1487,-87.4792,0;TN,McNairy,35.3587,-88.4025,0;TN,Monroe,35.5251,-84.1935,0;TN,Montgomery,36.3295,-87.3747,0;TN,Sevier,35.8231,-83.5518,0;TN,Warren,35.5712,-85.8205,0;TX,Montgomery,30.4941,-95.4322,0;VA,Accomack,37.5660,-75.7830,0;VA,Campbell,37.2157,-79.0397,0;VA,Middlesex,37.6721,-76.6672,0;WI,Crawford,43.2566,-90.7337,0;WV,Calhoun,38.8623,-81.1229,0
+Mount Zion Community|MO,Marion,39.7434,-91.4529,0
+Mount Zion Corner|IN,Morgan,39.5212,-86.5642,0
+Mount Zion Estates|MD,Frederick,39.3868,-77.4953,0
+Mount Zion Knolls|MD,Frederick,39.3895,-77.4955,0
+Mount Zoar|MD,Cecil,39.6815,-76.1808,0
+Mount de Chantal|WV,Ohio,40.0701,-80.6884,0
+Mountain|MD,Harford,39.4654,-76.3688,0;MS,George,30.8510,-88.6934,x;ND,Pembina,48.6878,-97.8651,6;TN,Marion,35.2126,-85.5389,x;WI,Oconto,45.1847,-88.4737,12;WV,Ritchie,39.3620,-80.9104,0
+Mountain Acres|AL,Cherokee,34.2626,-85.5902,0
+Mountain Air Park|OR,Clackamas,45.3590,-121.9906,0
+Mountain Aire|UT,Davis,40.8663,-111.8838,0
+Mountain Ash|KY,Whitley,36.6576,-84.1288,0
+Mountain Base|NH,Hillsborough,42.9865,-71.5787,0
+Mountain Branch Estates|AL,Jefferson,33.4173,-86.8275,0
+Mountain Breeze|UT,Salt Lake,40.5972,-111.8699,0
+Mountain Brook|AL,Jefferson,33.5009,-86.7522,14;AL,Madison,34.7251,-86.5478,0;NC,Mecklenburg,35.1360,-80.8256,0;SC,Greenville,34.8607,-82.3026,0;SC,Richland,33.9796,-80.9095,0;WA,Klickitat,45.7907,-121.4115,0
+Mountain Brook Estates|VA,Roanoke,37.3626,-80.0912,0
+Mountain Brook Village|AL,Jefferson,33.4837,-86.7739,0
+Mountain Brooke|GA,Gwinnett,33.8495,-84.1444,0
+Mountain Center|CA,Riverside,33.7042,-116.7259,10
+Mountain City|GA,Rabun,34.9181,-83.3854,10;NV,Elko,41.8385,-115.9654,7;TN,Johnson,36.4746,-81.8048,11;TX,Hays,30.0372,-97.8869,9
+Mountain Cove|GA,Gwinnett,33.7887,-84.0605,0;WV,Fayette,38.1287,-81.0495,0
+Mountain Creek|AL,Chilton,32.7107,-86.4789,0;GA,Cobb,34.0243,-84.4152,0;MS,Rankin,32.0932,-90.1312,x;SC,Anderson,34.4459,-82.7082,0
+Mountain Crest|AR,Franklin,35.7584,-93.8877,0;UT,Weber,41.2677,-111.9505,0
+Mountain Dale|MO,Webster,37.1889,-92.7541,0;NY,Sullivan,41.6895,-74.5313,12;PA,Dauphin,40.3368,-76.8797,0;WV,Preston,39.6173,-79.5142,0
+Mountain Dell Park|UT,Salt Lake,40.8036,-111.6799,0
+Mountain Estates|MD,Anne Arundel,39.1348,-76.5580,0;SC,Pickens,34.6987,-82.8040,0;UT,Salt Lake,40.6111,-111.7988,0;UT,Weber,41.3305,-111.9905,0
+Mountain Falls|VA,Frederick,39.1173,-78.3956,0
+Mountain Falls Park|VA,Frederick,39.1579,-78.3908,0
+Mountain Forest|AL,Jefferson,33.5382,-86.6589,0
+Mountain Fork|AR,Polk,34.6418,-94.4288,0
+Mountain Gap Estates|AL,Madison,34.6226,-86.5472,0
+Mountain Gate|CA,Shasta,40.7163,-122.3317,10
+Mountain Glen|IL,Union,37.5275,-89.2898,0
+Mountain Green|PA,Franklin,40.1168,-77.8119,0;UT,Morgan,41.1430,-111.7916,12
+Mountain Grove|AL,Blount,34.0887,-86.6172,0;AR,Franklin,35.5354,-93.8055,0;AR,Logan,35.0556,-93.8105,0;MO,Wright,37.1306,-92.2635,12;NC,Macon,35.2198,-83.2579,0;PA,Luzerne,40.9815,-76.2108,0;VA,Bath,38.0987,-79.8867,0
+Mountain Heaven|TX,Cherokee,31.9593,-95.3319,0
+Mountain Heights|AL,Madison,34.7293,-86.5325,0;VA,Roanoke,37.3204,-80.0575,0
+Mountain Heights East|VA,Roanoke,37.3237,-80.0595,0
+Mountain Hill|GA,Harris,32.7232,-85.0227,0;MD,Cecil,39.5593,-76.0180,0;VA,Pittsylvania,36.5568,-79.3186,0
+Mountain Home|AL,Lawrence,34.5795,-87.2661,0;AR,Baxter,36.3353,-92.3852,14;AR,White,35.3867,-91.8090,0;CA,Santa Clara,37.1211,-121.7958,0;CA,Tulare,36.2347,-118.6959,0;ID,Elmore,43.1330,-115.6912,14;ID,Latah,47.0191,-116.9282,x;NC,Henderson,35.3696,-82.4929,11;NC,McDowell,35.5751,-81.8457,x;TN,Washington,36.3107,-82.3732,0;TX,Kerr,30.1746,-99.3803,0;UT,Duchesne,40.3991,-110.3885,0;WY,Albany,41.0080,-106.1725,0
+Mountain Home AFB|ID,Elmore,43.0492,-115.8659,13
+Mountain Home Park|WA,Columbia,46.2371,-117.8935,0
+Mountain Home Village|CA,San Bernardino,34.1006,-116.9992,0
+Mountain House|CA,San Joaquin,37.7833,-121.5427,12;NV,Douglas,38.7474,-119.5671,x;NY,Orange,41.3584,-74.1746,0
+Mountain Iron|MN,St. Louis,47.5324,-92.6235,11
+Mountain Island|NC,Gaston,35.3335,-80.9995,0
+Mountain Lake|MN,Cottonwood,43.9388,-94.9297,11;NJ,Warren,40.8598,-74.9876,10;PA,Bradford,41.7623,-76.5833,0;VA,Clarke,39.0612,-77.9417,0;VA,Giles,37.3554,-80.5378,0
+Mountain Lake Camp|NC,Henderson,35.2951,-82.4735,0
+Mountain Lake Colony|SC,Greenville,35.0726,-82.6229,0
+Mountain Lake Estates|AL,Cherokee,34.1834,-85.7805,0
+Mountain Lake Park|MD,Garrett,39.3984,-79.3817,11
+Mountain Lake Station|FL,Polk,27.9497,-81.5951,0
+Mountain Lake View|MD,Carroll,39.5912,-76.9614,0
+Mountain Lakes|NH,Grafton,44.1215,-71.9554,11;NJ,Morris,40.8948,-74.4329,12;SC,Chester,34.6574,-81.2604,0
+Mountain Laurel|VA,Albemarle,38.1724,-78.4956,0;VA,Henrico,37.6632,-77.4844,0
+Mountain Laurel Estates|MD,Frederick,39.4804,-77.4739,0
+Mountain Laurel Manor|MD,Calvert,38.5073,-76.5580,0
+Mountain Lodge|NY,Herkimer,43.6992,-74.9263,0
+Mountain Lodge Park|NY,Orange,41.3884,-74.1418,10
+Mountain Manor|NC,Wilkes,36.2126,-81.1631,0
+Mountain Meadow|AZ,Gila,34.3228,-111.0062,0
+Mountain Meadow Heights|CO,Jefferson,39.6608,-105.3092,0
+Mountain Meadows|AZ,Gila,34.3298,-111.0112,0;CA,Kern,35.1037,-118.4387,11;CO,Boulder,40.0239,-105.3805,10;TN,Putnam,36.1848,-85.3911,0
+Mountain Meadows Estates|UT,Weber,41.3180,-111.9952,0
+Mountain Meadows Estates Colonia|TX,El Paso,31.8112,-106.1305,0
+Mountain Men Estates|UT,Salt Lake,40.6588,-112.0202,0
+Mountain Mesa|CA,Kern,35.6394,-118.4056,9
+Mountain Mills|AL,Colbert,34.7043,-87.8931,x
+Mountain Mission|WV,Jefferson,39.2459,-77.7936,0
+Mountain Oaks|AL,Jefferson,33.4240,-86.8280,0
+Mountain Oaks Estates Number 2|UT,Weber,41.2166,-111.9299,0
+Mountain Orchard Estates|UT,Weber,41.3291,-111.9972,0
+Mountain Page|NC,Henderson,35.2098,-82.3682,0
+Mountain Park|AL,Jefferson,33.5651,-86.7714,0;GA,Fulton,34.0809,-84.4113,9;GA,Gwinnett,33.8443,-84.1294,12;MA,Hampden,42.2437,-72.6315,0;NC,Surry,36.3743,-80.8548,0;NM,Otero,32.9506,-105.8247,0;OK,Kiowa,34.6973,-98.9495,8;PA,Berks,40.3400,-75.8653,0;UT,Davis,40.8902,-111.8591,0
+Mountain Pass|CA,San Bernardino,35.4703,-115.5450,0
+Mountain Peak|TX,Ellis,32.4126,-97.0175,0
+Mountain Pine|AR,Garland,34.5720,-93.1732,9
+Mountain Plains|SD,Lawrence,44.4689,-103.8648,10
+Mountain Ranch|CA,Calaveras,38.2283,-120.5408,11
+Mountain Retreat|CA,Calaveras,38.2533,-120.3269,0
+Mountain Ridge|GA,Cherokee,34.0754,-84.4824,0;MO,St. Louis,38.5501,-90.5410,0;TN,Hamilton,35.1001,-85.3147,0
+Mountain Ridge Estates|GA,Bartow,34.0979,-84.7574,0
+Mountain Road|VA,Halifax,36.7596,-78.9870,12
+Mountain Road Estates|UT,Weber,41.2752,-111.9522,0
+Mountain Scene|GA,Towns,34.8573,-83.7221,0
+Mountain Shadows|SC,Greenville,34.9071,-82.4415,0;UT,Weber,41.3222,-111.9786,0
+Mountain Shadows Estates|MT,Ravalli,46.4966,-114.0912,0
+Mountain Spa|UT,Wasatch,40.5250,-111.4674,0
+Mountain Spring|KY,Estill,37.7379,-83.8053,x
+Mountain Springs|AR,Lonoke,35.0262,-92.0704,0;GA,Jones,32.8993,-83.4557,0;NV,Clark,36.0208,-115.5089,0;TX,Cooke,33.4804,-97.0439,0;VA,Scott,36.6184,-82.6479,0
+Mountain Springs Estates|AL,Madison,34.8018,-86.5861,0
+Mountain Star|AL,Franklin,34.5415,-87.6536,0
+Mountain Terrace Estates|UT,Davis,41.0405,-111.9024,0
+Mountain Top|AR,Franklin,35.6242,-93.7299,0;KY,Carter,38.2901,-83.1255,0;PA,Lancaster,40.1068,-75.9527,0;PA,Luzerne,41.1695,-75.8774,13;TX,Eastland,32.2274,-98.9503,0;WA,Columbia,46.2418,-117.7644,0
+Mountain Top Estates|PA,Monroe,41.0993,-75.0577,0;VA,Montgomery,37.1376,-80.3248,0
+Mountain Top Junction|CA,San Bernardino,34.3903,-117.5762,0
+Mountain Top Park|UT,Salt Lake,40.8027,-111.7058,0
+Mountain Trace|GA,Paulding,33.9248,-84.8444,0;TN,Blount,35.7593,-83.9110,0
+Mountain Valley|AL,Walker,33.7418,-87.3931,x;AR,Garland,34.6293,-93.0568,0;KY,Breathitt,37.6615,-83.2688,0;NC,Henderson,35.2165,-82.4862,0;UT,Salt Lake,40.5738,-111.7858,0
+Mountain Valley Meadows|UT,Weber,41.2533,-111.7363,0
+Mountain Valley Ranchettes|UT,Weber,41.1411,-111.9311,0
+Mountain View|AL,Marshall,34.3051,-86.2980,0;AR,Stone,35.8684,-92.1177,12;AZ,Pima,32.0026,-110.6817,0;CA,Contra Costa,38.0088,-122.1175,8;CA,San Bernardino,34.5064,-117.3587,0;CA,San Diego,32.6992,-117.1128,0;CA,Santa Clara,37.3861,-122.0839,16;CO,Jefferson,39.7744,-105.0555,9;CO,Larimer,40.5925,-105.1291,0;CO,Montrose,38.3053,-108.4840,0;GA,Clayton,33.6418,-84.3902,0;GA,Hall,34.2595,-83.8991,0;GA,Hall,34.4159,-83.9794,0;GA,Walker,34.9123,-85.3188,0;MD,Carroll,39.5184,-77.0005,0;MD,Frederick,39.4440,-77.4675,0;MO,Howell,36.9953,-91.7038,11;MT,Lake,47.6444,-114.0759,x;MT,Stillwater,45.3897,-109.8993,0;NC,Buncombe,35.4723,-82.5040,0;NC,Catawba,35.6832,-81.3690,12;NC,Gaston,35.2435,-81.2865,0;NC,Orange,36.0776,-79.0742,0;NC,Stokes,36.3090,-80.3039,0;NC,Transylvania,35.2509,-82.7032,0;NJ,Passaic,40.9179,-74.2660,0;NM,Chaves,33.3401,-104.5233,0;NM,Cibola,35.0046,-108.3979,10;NM,Luna,32.2298,-107.7515,8;NV,Mineral,38.9766,-118.9396,x;NY,Franklin,44.7028,-74.1385,0;NY,Rensselaer,42.7042,-73.6523,0;OH,Lake,41.7050,-81.3582,0;OK,Kiowa,35.0976,-98.7465,9;OR,Jackson,42.1121,-122.3842,0;OR,Jackson,42.4940,-122.7939,x;PA,Dauphin,40.3306,-76.7772,0;SC,Spartanburg,35.0873,-81.9293,0;TN,Jefferson,36.0133,-83.4719,0;TN,Rhea,35.4865,-85.0322,0;TN,Scott,36.3820,-84.5858,0;TX,El Paso,31.8665,-106.4150,0;TX,Hill,32.1124,-97.0761,0;UT,Davis,41.0624,-111.9486,0;VA,Giles,37.2893,-80.6559,0;VA,Montgomery,37.2599,-80.4478,0;VA,Pulaski,37.0882,-80.6203,0;VA,Roanoke,37.3340,-79.9414,0;VA,Roanoke (city),37.2690,-79.9639,0;VA,Rockbridge,37.7785,-79.3536,0;VA,Rockbridge,37.9012,-79.2834,0;VA,Salem (city),37.2807,-80.0728,0;VA,Stafford,38.4224,-77.4773,0;VA,Warren,38.9107,-78.1625,0;WA,Asotin,46.0418,-117.3396,0;WA,Whatcom,48.8482,-122.6713,0;WV,Preston,39.3612,-79.7317,0;WV,Preston,39.4315,-79.7609,0;WY,Natrona,42.8536,-106.3886,11;WY,Uinta,41.2688,-110.3399,10
+Mountain View Acres|CA,San Bernardino,34.4967,-117.3489,10;PA,Dauphin,40.3618,-76.8005,0;TN,Franklin,35.1954,-86.0967,0;VA,Frederick,39.3057,-78.3470,0
+Mountain View Addition|TN,Blount,35.7473,-83.9763,0;UT,Weber,41.2299,-111.9419,0
+Mountain View Colony|MT,Yellowstone,46.0700,-108.7212,8
+Mountain View Court|MT,Missoula,46.8833,-113.8940,0
+Mountain View Development|NC,Caldwell,35.8660,-81.4968,0
+Mountain View Estates|AL,Montgomery,32.3785,-86.2227,0;AZ,Yavapai,34.5375,-111.8382,0;CO,Adams,39.9694,-105.0300,0;CO,Jefferson,39.7275,-105.1439,0;MD,Harford,39.4746,-76.3433,0;MD,Montgomery,39.1126,-77.2653,0;MD,Washington,39.5570,-77.6800,0;NC,Davidson,35.7221,-80.2981,0;PA,Cumberland,40.3034,-76.9480,0;TN,Cumberland,35.9140,-84.9272,0;TX,Bell,31.0052,-97.7628,0;UT,Salt Lake,40.5847,-111.9602,0;VA,Montgomery,37.2251,-80.4067,0;VA,Prince William,38.8590,-77.6611,0;VT,Bennington,43.1695,-73.0482,0;VT,Rutland,43.6637,-72.9940,0;WV,Greenbrier,37.7946,-80.4340,0
+Mountain View Homes|SC,Greenville,34.8471,-82.4215,0
+Mountain View Meadows|AZ,Maricopa,33.5562,-112.1882,0;TN,Hamblen,36.2645,-83.2627,0
+Mountain View Park|VA,Montgomery,37.1621,-80.4256,0
+Mountain View Plaza|GA,Clayton,33.6376,-84.3633,0
+Mountain View Ranches|AZ,Coconino,35.2360,-111.4818,12
+Mountain View Terrace|TN,Greene,36.1259,-82.8652,0
+Mountain Village|CO,San Miguel,37.9314,-107.8565,10;MD,Frederick,39.3932,-77.4278,0
+Mountain Vista|AZ,Maricopa,33.6437,-112.0185,0;MD,Carroll,39.4368,-77.1066,0
+Mountain Vistas|MD,Washington,39.6459,-78.0317,0
+Mountain Wood|MD,Anne Arundel,39.1098,-76.4802,0
+Mountain Woods|GA,DeKalb,33.8459,-84.1908,0
+Mountain Woods Park|AL,Jefferson,33.4329,-86.8003,0

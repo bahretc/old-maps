@@ -1,0 +1,89 @@
+G&AG Airport|KS,Stevens,37.324,-101.195,a
+Gag Mesa|NM,Socorro,34.508,-107.437,m
+Gage|MT,Musselshell,46.477,-108.393,x;NE,Johnson,40.452,-96.435,
+Gage Airport|IN,Adams,40.817,-84.928,a;OK,Ellis,36.295,-99.774,a
+Gage Army Air Field|OK,Ellis,36.295,-99.776,x
+Gage Artesian Beach|OK,Ellis,36.321,-99.742,p
+Gage Bald|NC,Jackson,35.307,-82.975,m
+Gage Building|IL,Cook,41.881,-87.625,
+Gage Cemetery|MI,Cass,42.019,-86.079,g;MI,Genesee,42.857,-83.696,g;MI,Lenawee,41.873,-84.126,g;NY,Warren,43.374,-73.777,g;OK,Ellis,36.311,-99.768,g;TN,Roane,35.742,-84.563,g;TX,Rusk,31.998,-94.781,g;VT,Addison,44.199,-73.264,g;WI,Fond du Lac,43.558,-88.221,g
+Gage Chapel|NY,Chautauqua,42.500,-79.105,c
+Gage County Courthouse|NE,Gage,40.271,-96.746,
+Gage County Fairgrounds|NE,Gage,40.262,-96.778,
+Gage County Fairgrounds Campground|NE,Gage,40.262,-96.778,
+Gage County Historical Museum|NE,Gage,40.266,-96.753,
+Gage County Industrial Park|NE,Gage,40.288,-96.763,
+Gage County Medical Clinic|NE,Gage,40.277,-96.741,h
+Gage County Sheriff's Office|NE,Gage,40.272,-96.746,
+Gage Dam|VT,Caledonia,44.398,-72.021,d
+Gage Eckington Elementary|DC,District of Columbia,38.917,-77.016,s
+Gage Elementary School|CA,San Diego,32.806,-117.014,s;KS,Shawnee,39.055,-95.715,sx;OK,Ellis,36.316,-99.756,s
+Gage Farm Airport|KS,Douglas,38.917,-95.150,ax
+Gage Fire Department|OK,Ellis,36.321,-99.757,
+Gage Flying Farmer Airport|ND,Barnes,47.063,-97.771,a
+Gage Gap|NC,Jackson,35.305,-82.981,w
+Gage Hall|NY,Ulster,41.739,-74.085,
+Gage High School|OK,Ellis,36.316,-99.756,s
+Gage Hill|CO,Larimer,40.789,-105.191,m;CT,Windham,42.001,-72.082,m;NH,Hillsborough,42.740,-71.281,m;NH,Merrimack,43.351,-71.878,m;TN,Roane,35.742,-84.558,m
+Gage Indian Creek Ranch|TX,Brewster,29.986,-103.130,
+Gage Lake|MN,Hubbard,47.176,-95.013,l
+Gage Memorial Union|IA,Linn,41.988,-91.659,
+Gage Middle School|CA,Los Angeles,33.981,-118.218,s;CA,Riverside,33.939,-117.379,s
+Gage Mountain|AR,Carroll,36.274,-93.505,m;NY,Warren,43.598,-73.892,m
+Gage Park|IL,Cook,41.793,-87.684,p;KS,Shawnee,39.056,-95.731,p;MA,Middlesex,42.660,-71.301,p
+Gage Park Baptist Church|KS,Shawnee,39.051,-95.723,c
+Gage Park High School|IL,Cook,41.791,-87.689,s
+Gage Park School|IL,Cook,41.793,-87.688,s
+Gage Park Wesleyan Church|KS,Shawnee,39.056,-95.716,c
+Gage Pioneer Memorial|MT,Sweet Grass,45.767,-110.184,p
+Gage Police Department|OK,Ellis,36.320,-99.756,
+Gage Ranch|NM,Otero,32.590,-105.363,;OR,Wheeler,44.582,-120.273,;TX,Brewster,29.967,-102.938,
+Gage Reservoir|OR,Malheur,43.711,-117.789,l
+Gage School|IL,LaSalle,41.268,-88.674,sx;IL,Stephenson,42.484,-89.762,sx;MI,Cass,42.020,-86.071,s;MN,Olmsted,44.063,-92.482,s;SC,Union,34.538,-81.559,sx;SC,Union,34.750,-81.721,sx;VT,Addison,44.201,-73.262,s;WI,Fond du Lac,43.557,-88.220,sx
+Gage Shopping Center|KS,Shawnee,39.043,-95.727,
+Gage State Wildlife Management Area|MN,Blue Earth,44.034,-94.097,p
+Gage Station|MT,McCone,47.902,-105.212,
+Gage Tank|AZ,Coconino,34.824,-111.585,l
+Gage Trail|NC,Macon,35.041,-83.447,t
+Gage Weather Station|NM,Luna,32.230,-108.086,
+Gage Windmill|NM,Luna,32.253,-108.091,
+Gageby Cemetery|TX,Hemphill,35.640,-100.309,g
+Gageby Church|TX,Hemphill,35.639,-100.309,c
+Gagena Reservoir|MT,Dawson,46.891,-104.522,l
+Gager Field|CT,New London,41.565,-72.197,a
+Gagers Pond|CT,New London,41.633,-72.152,l
+Gagers Pond Dam|CT,New London,41.632,-72.150,d
+Gages Falls|VT,Windham,43.116,-72.456,f
+Gages Lake|IL,Lake,42.350,-87.997,l;MI,Iron,45.999,-88.135,l;WA,Skagit,48.459,-122.354,l
+Gages Lake Campground|IL,Lake,42.348,-87.997,x
+Gages Lightning Ranch|TX,Brewster,30.161,-103.103,
+Gages School|IL,Lake,42.342,-88.004,sx
+Gages Springs Cemetery|MS,Holmes,33.055,-89.959,g
+Gages Springs Church|MS,Holmes,33.061,-89.958,c
+Gages Station|MT,Sweet Grass,45.753,-110.190,x
+Gagetown - Elmwood Township Fire Department|MI,Tuscola,43.656,-83.245,
+Gagetown Police Department|MI,Tuscola,43.656,-83.246,
+Gagetown Public School|MI,Tuscola,43.656,-83.241,s
+Gagetown Station|MI,Tuscola,43.658,-83.241,x
+Gagetown United Methodist Church|MI,Huron,43.676,-83.236,c
+Gagetown Village Hall|MI,Tuscola,43.657,-83.246,
+Gageville Cemetery|MO,Miller,38.317,-92.433,g;OH,Ashtabula,41.845,-80.668,g
+Gageville School|MO,Miller,38.320,-92.439,sx
+Gaggs Campground|CA,Madera,37.361,-119.467,
+Gagie School|MI,Kalamazoo,42.263,-85.591,s
+Gagliardi Dam|CO,Las Animas,37.275,-104.297,d
+Gagliardi Reservoir|CO,Las Animas,37.274,-104.297,l
+Gagne Dam|WA,San Juan,48.530,-122.981,d
+Gagnere Mine|CA,Tuolumne,37.989,-120.460,n
+Gagnon Coal Spur|MT,Silver Bow,46.019,-112.545,x
+Gagnon Dam|MI,Iron,46.228,-88.304,d
+Gagnon Hill|ME,Aroostook,47.259,-68.416,m
+Gagnon Island|MN,St. Louis,48.476,-92.709,i
+Gagnon Mine|MT,Silver Bow,46.017,-112.537,n
+Gagnon Ore Spur|MT,Silver Bow,46.010,-112.579,x
+Gagnon Park|MA,Norfolk,42.196,-70.964,p
+Gagnon Reservoir|MT,Liberty,48.379,-110.988,l
+Gagnon Reservoir Dam|MT,Liberty,48.565,-110.987,d
+Gagnon School|IL,Iroquois,40.895,-87.655,sx
+Gagnon Sugar Camp|ME,Aroostook,47.019,-68.636,
+Gagosian Gallery|NY,New York,40.726,-74.000,

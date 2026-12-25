@@ -1,0 +1,885 @@
+Colucci Playground|NY,Bronx,40.853,-73.835,p
+Columbe Mountain|NY,Clinton,44.592,-73.790,m
+Columbet Table|ID,Owyhee,42.029,-115.433,;NV,Elko,41.996,-115.455,
+Columbia - Adair County Fire Department|KY,Adair,37.105,-85.309,
+Columbia - Richland Fire Department Belvedere|SC,Richland,34.040,-81.000,
+Columbia - Richland Fire Department Congaree Run|SC,Richland,33.937,-80.786,
+Columbia - Richland Fire Department Crane Creek|SC,Richland,34.090,-81.027,
+Columbia - Richland Fire Department Dentsville|SC,Richland,34.073,-80.951,
+Columbia - Richland Fire Department Dutch Fork Spring Hill|SC,Richland,34.175,-81.287,
+Columbia - Richland Fire Department Eastover|SC,Richland,33.876,-80.695,
+Columbia - Richland Fire Department Eau Claire #13|SC,Richland,34.041,-81.039,
+Columbia - Richland Fire Department Gadsden|SC,Richland,33.864,-80.765,
+Columbia - Richland Fire Department Greenview|SC,Richland,34.069,-81.003,
+Columbia - Richland Fire Department Harbison|SC,Richland,34.087,-81.148,
+Columbia - Richland Fire Department Headquarters|SC,Richland,34.012,-81.027,
+Columbia - Richland Fire Department Hopkins|SC,Richland,33.883,-80.849,
+Columbia - Richland Fire Department Industrial Park|SC,Richland,33.947,-80.985,
+Columbia - Richland Fire Department Lower Richland|SC,Richland,33.952,-80.874,
+Columbia - Richland Fire Department North Columbia|SC,Richland,34.021,-81.042,
+Columbia - Richland Fire Department Northeast Columbia|SC,Richland,34.112,-80.840,
+Columbia - Richland Fire Department Olympia|SC,Richland,33.981,-81.028,
+Columbia - Richland Fire Department Saint Andrews|SC,Richland,34.042,-81.098,
+Columbia - Richland Fire Department Shandon|SC,Richland,33.998,-81.002,
+Columbia - Richland Fire Department Upper Richland|SC,Richland,34.153,-81.090,
+Columbia - Richland Fire Service Capitol View|SC,Richland,33.961,-80.915,
+Columbia - Richland Fire Station Atlas Road|SC,Richland,33.965,-80.946,
+Columbia - Richland Fire Station Bear Creek|SC,Richland,34.225,-80.884,
+Columbia - Richland Fire Station Dutch Fork Ballentine|SC,Richland,34.126,-81.216,
+Columbia 1 Fire Department Station 8 - 1 / Columbia Quick Response Service 8|PA,Lancaster,40.029,-76.503,
+Columbia 100 Office Research Park|MD,Howard,39.227,-76.816,
+Columbia Academy|MD,Howard,39.179,-76.872,s;MN,Anoka,45.056,-93.250,s;MS,Marion,31.125,-89.821,s;MS,Marion,31.253,-89.779,s;OR,Clackamas,45.386,-122.640,s
+Columbia Adventist Academy|WA,Clark,45.759,-122.559,s
+Columbia Ag 2 Airport|WA,Franklin,46.381,-118.988,a
+Columbia Ag Airport|WA,Franklin,46.292,-118.982,a
+Columbia Air Base|SC,Lexington,33.941,-81.116,x
+Columbia Airport|CA,Tuolumne,38.029,-120.412,a;OH,Lorain,41.315,-81.962,a
+Columbia Ambulatory Surgery Center|SC,Lexington,34.074,-81.154,h
+Columbia Area Career Center|MO,Boone,38.904,-92.337,s
+Columbia Area Transit Office Dispatch and Garage|OR,Hood River,45.712,-121.536,
+Columbia Armory|DC,District of Columbia,38.888,-77.021,x
+Columbia Arsenal|TN,Maury,35.616,-87.058,x
+Columbia Atheneum|TN,Maury,35.615,-87.041,sx
+Columbia Athletic Club|DC,District of Columbia,38.896,-77.062,x
+Columbia Avenue Church|GA,Fulton,33.652,-84.449,c
+Columbia Avenue Presbyterian Church|AL,Colbert,34.764,-87.696,c
+Columbia Aviation Heliport|OR,Marion,45.251,-122.766,a
+Columbia Baptist Association Christian Ministry Center|AL,Houston,31.208,-85.365,c
+Columbia Baptist Child Development Center|VA,Falls Church (city),38.885,-77.167,s
+Columbia Baptist Church|AL,Houston,31.293,-85.120,c;FL,Columbia,30.078,-82.696,c;OH,Hamilton,39.113,-84.436,c;OH,Lorain,41.313,-81.925,c;VA,Fairfax,38.885,-77.167,c;VA,Frederick,39.431,-78.315,cx
+Columbia Basin|IL,Cook,41.789,-87.583,b
+Columbia Basin College|WA,Franklin,46.251,-119.120,s
+Columbia Basin Hospital|WA,Grant,47.314,-119.547,h
+Columbia Basin Hospital Heliport|WA,Grant,47.314,-119.548,a
+Columbia Bay|IL,Lake,42.421,-88.131,b
+Columbia Beach|OR,Clatsop,46.159,-123.966,
+Columbia Behavioral Health Center|FL,Miami-Dade,25.798,-80.376,h
+Columbia Bellaire Medical Center|TX,Harris,30.020,-95.442,h
+Columbia Bible Baptist Church|MT,Flathead,48.371,-114.207,c
+Columbia Bible College|SC,Richland,34.075,-81.075,s
+Columbia Boat House|NY,New York,40.874,-73.918,
+Columbia Bogs|MA,Plymouth,42.025,-70.835,q
+Columbia Borough Fire Department Station 80|PA,Lancaster,40.027,-76.490,
+Columbia Borough Police Department|PA,Lancaster,40.032,-76.502,
+Columbia Botanical Gardens|OR,Columbia,45.874,-122.805,p
+Columbia Boulevard Wastewater Treatment Plant|OR,Multnomah,45.597,-122.718,
+Columbia Bridge|GA,Early,31.284,-85.100,r;NH,Coos,44.853,-71.552,r;NJ,Essex,40.779,-74.369,;PA,Philadelphia,39.985,-75.204,r;VT,Essex,44.853,-71.552,r
+Columbia Business Center|MD,Howard,39.187,-76.824,
+Columbia California Division of Forestry Air Attack Base|CA,Tuolumne,38.037,-120.410,
+Columbia Camp|CA,Tuolumne,37.855,-119.948,x;SC,Lexington,33.944,-81.217,
+Columbia Catholic Cemetery|SD,Brown,45.616,-98.305,g
+Columbia Cemetery|AR,Columbia,33.385,-93.291,g;CA,Tuolumne,38.040,-120.398,g;CO,Boulder,40.008,-105.283,g;CT,Tolland,41.702,-72.305,g;IA,Marion,41.168,-93.153,g;IA,Wapello,41.097,-92.596,g;IN,Decatur,39.268,-85.575,g;IN,Fayette,39.578,-85.205,g;ME,Washington,44.683,-67.786,g;MI,Tuscola,43.609,-83.427,g;MO,Boone,38.949,-92.337,g;NE,Webster,40.050,-98.294,g;OH,Williams,41.629,-84.788,g;PA,Indiana,40.699,-79.046,g;SC,Greenville,34.523,-82.308,g;WI,Clark,44.524,-90.710,g
+Columbia Center|CA,Stanislaus,37.492,-120.855,;WA,Garfield,46.361,-117.555,
+Columbia Center for the Arts|OR,Hood River,45.709,-121.513,
+Columbia Central High School|MI,Jackson,42.092,-84.282,s
+Columbia Chapel|CO,Delta,39.036,-107.952,c;OH,Jackson,39.083,-82.621,c;OH,Meigs,39.145,-82.292,c
+Columbia Children's Aboretum|OR,Multnomah,45.593,-122.660,p
+Columbia Christian Church|WA,Clark,45.693,-122.680,c
+Columbia Church|IA,Wapello,41.097,-92.588,c;IN,Gibson,38.343,-87.611,c;NY,Herkimer,42.923,-75.015,c;SC,Greenville,34.523,-82.307,c;VA,Fairfax,38.800,-77.149,c
+Columbia Church Camp|AL,Henry,31.372,-85.187,
+Columbia Cinema|NY,New York,40.799,-73.968,x
+Columbia City Cemetery|MS,Marion,31.255,-89.834,g;SD,Brown,45.615,-98.304,g
+Columbia City Church of Christ|FL,Columbia,30.070,-82.699,c
+Columbia City City Hall|OR,Columbia,45.890,-122.808,
+Columbia City Community Library|OR,Columbia,45.890,-122.809,
+Columbia City Elementary School|FL,Columbia,30.080,-82.696,s
+Columbia City Fire Department|IN,Whitley,41.156,-85.490,
+Columbia City Hall|MS,Marion,31.252,-89.837,;SC,Richland,34.009,-81.037,;TN,Maury,35.616,-87.034,
+Columbia City Joint High School|IN,Whitley,41.163,-85.484,s
+Columbia City Mine|FL,Columbia,30.042,-82.727,n
+Columbia City Municipal Court|OR,Columbia,45.890,-122.808,
+Columbia City Park|OR,Multnomah,45.528,-122.401,p;OR,Multnomah,45.580,-122.710,p
+Columbia City Police Department|IN,Whitley,41.156,-85.490,;OR,Columbia,45.890,-122.808,
+Columbia City Public Works|OR,Columbia,45.888,-122.809,
+Columbia City School|OR,Columbia,45.891,-122.809,s
+Columbia City Volunteer Fire Department Station 44|FL,Columbia,30.070,-82.699,
+Columbia Closure Dam|LA,Caldwell,32.168,-92.110,d
+Columbia College|CA,Tuolumne,38.030,-120.388,s;IL,Cook,41.874,-87.624,s;MO,Boone,38.958,-92.327,s;SC,Richland,34.047,-81.031,s;UT,Salt Lake,40.711,-111.944,s
+Columbia College Fire Department Station 79|CA,Tuolumne,38.028,-120.386,
+Columbia College General Hospital|DC,District of Columbia,38.922,-77.033,hx
+Columbia College Hollywood|CA,Los Angeles,34.180,-118.539,s
+Columbia College Library|CA,Tuolumne,38.030,-120.388,
+Columbia College Naval Station Everett / Marysville|WA,Snohomish,48.123,-122.171,s
+Columbia College Theatre Music Center|IL,Cook,41.869,-87.624,s
+Columbia Commercial College|SC,Richland,34.000,-81.025,s
+Columbia Commons|IL,DuPage,41.744,-88.122,p
+Columbia Community Bible Church|OR,Multnomah,45.599,-122.661,c
+Columbia Community Cemetery|FL,Columbia,30.068,-82.694,g
+Columbia Community Center|MO,Henry,38.236,-93.637,
+Columbia Community College|CA,Tuolumne,38.030,-120.388,s
+Columbia Community Mental Health Pathways Residential Treatment Facility|OR,Columbia,45.867,-122.803,
+Columbia Consolidated Fire Department Station 807|PA,Lancaster,40.036,-76.490,
+Columbia Corners|MI,Tuscola,43.611,-83.432,;PA,Susquehanna,41.748,-75.644,
+Columbia Correctional Institution|FL,Columbia,30.191,-82.500,;WI,Columbia,43.567,-89.491,
+Columbia Correctional Institution Annex|FL,Columbia,30.189,-82.508,
+Columbia Correctional Institution School|WI,Columbia,43.566,-89.491,s
+Columbia Cottage|PA,Berks,40.346,-76.002,
+Columbia Country Club|MD,Montgomery,38.989,-77.078,;MO,Boone,38.959,-92.306,;MS,Marion,31.265,-89.831,;NY,Columbia,42.235,-73.696,;SC,Richland,34.178,-80.934,
+Columbia County Airport|NY,Columbia,42.294,-73.712,a
+Columbia County Ambulance Service|AR,Columbia,33.265,-93.238,
+Columbia County Cemetery|NY,Columbia,42.332,-73.616,g
+Columbia County Commerce Center|NY,Columbia,42.278,-73.719,
+Columbia County Court House|NY,Columbia,42.250,-73.791,
+Columbia County Courthouse|AR,Columbia,33.267,-93.241,;GA,Columbia,33.547,-82.317,;OR,Columbia,45.863,-122.797,;WA,Columbia,46.321,-117.979,;WI,Columbia,43.541,-89.461,
+Columbia County Criminal Investigations|FL,Columbia,30.194,-82.635,
+Columbia County Crossroads Academy|GA,Columbia,33.447,-82.197,s
+Columbia County Emergency Medical Services|FL,Columbia,30.175,-82.673,
+Columbia County Fair and Rodeo Complex|OR,Columbia,45.850,-122.870,
+Columbia County Fire Department Station 40 Headquarters|FL,Columbia,30.175,-82.673,
+Columbia County Fire Department Station 45|FL,Columbia,30.019,-82.597,
+Columbia County Fire District 1|WA,Columbia,46.520,-118.127,
+Columbia County Fire District 3|WA,Columbia,46.318,-117.985,
+Columbia County Fire District 3 Station 2|WA,Columbia,46.410,-117.858,
+Columbia County Fire Rescue Engine Company 8|GA,Columbia,33.487,-82.349,
+Columbia County Fire Rescue Station 1|GA,Columbia,33.514,-82.099,
+Columbia County Fire Rescue Station 10|GA,Columbia,33.610,-82.324,
+Columbia County Fire Rescue Station 15|GA,McDuffie,33.422,-82.339,
+Columbia County Fire Rescue Station 16|GA,Columbia,33.659,-82.336,
+Columbia County Fire Rescue Station 2|GA,Columbia,33.532,-82.152,
+Columbia County Fire Rescue Station 4|GA,Columbia,33.497,-82.153,
+Columbia County Fire Rescue Station 7|GA,Columbia,33.485,-82.198,
+Columbia County Fire Rescue Station Number 3|GA,Columbia,33.551,-82.091,
+Columbia County Historical Museum|FL,Columbia,30.189,-82.637,
+Columbia County Industrial Park|GA,Columbia,33.555,-82.116,
+Columbia County Jail|AR,Columbia,33.266,-93.242,;GA,Columbia,33.536,-82.308,;NY,Columbia,42.250,-73.791,;WI,Columbia,43.545,-89.449,
+Columbia County Marshal's Department|GA,Columbia,33.545,-82.131,
+Columbia County Public Health Department|OR,Columbia,45.850,-122.832,
+Columbia County Public Works|OR,Columbia,45.872,-122.814,
+Columbia County Rider Chinook Plaza Park and Ride|OR,Columbia,45.752,-122.878,
+Columbia County Rider Columbia Commons Park and Ride|OR,Columbia,45.864,-122.820,
+Columbia County Rider Park and Ride|OR,Columbia,45.758,-122.877,
+Columbia County Rider Rite Aid Park and Ride|OR,Columbia,45.850,-122.831,
+Columbia County Rider Warren Baptist Church Park and Ride|OR,Columbia,45.820,-122.849,
+Columbia County School Board Administrative Complex|FL,Columbia,30.189,-82.642,
+Columbia County School Board-Support Services Complex|FL,Columbia,30.210,-82.640,
+Columbia County Sheriff Office - Pardeeville Substation|WI,Columbia,43.538,-89.299,
+Columbia County Sheriff's Office|AR,Columbia,33.265,-93.266,;FL,Columbia,30.191,-82.557,;FL,Columbia,30.191,-82.637,;FL,Columbia,30.194,-82.635,;GA,Columbia,33.536,-82.307,;OR,Columbia,45.849,-122.819,;PA,Columbia,41.003,-76.457,;WA,Columbia,46.321,-117.979,;WI,Columbia,43.545,-89.450,
+Columbia County Sheriff's Office District 2|FL,Columbia,29.921,-82.714,
+Columbia County Sheriff's Office Substation|GA,Columbia,33.545,-82.131,
+Columbia County Waterfowl Production Area|WI,Columbia,43.505,-89.500,p
+Columbia Cove|VA,Westmoreland,38.216,-76.977,b
+Columbia Cove Recreational Vehicle Park|WA,Okanogan,48.091,-119.784,
+Columbia Creek Park|MI,Ingham,42.569,-84.589,p
+Columbia Crest Elementary School|WA,Pierce,46.754,-122.110,s
+Columbia Crest Winery Airport|WA,Benton,45.956,-119.621,ax
+Columbia Cut|GA,Lumpkin,34.523,-83.979,n
+Columbia Dam|NJ,Warren,40.923,-75.086,d
+Columbia Developmental Center|LA,Caldwell,32.076,-92.108,s
+Columbia District Hospital|OR,Columbia,45.864,-122.821,h
+Columbia Edgewater Golf Club|OR,Multnomah,45.597,-122.646,
+Columbia Elementary Community Education Center|MO,St. Louis (city),38.654,-90.219,s
+Columbia Elementary School|CA,Fresno,36.731,-119.802,s;CA,Los Angeles,34.071,-118.034,s;CA,Shasta,40.583,-122.308,s;CA,Tuolumne,38.032,-120.407,s;CO,El Paso,38.840,-104.809,s;FL,Orange,28.557,-81.130,s;GA,DeKalb,33.720,-84.258,s;IL,Champaign,40.127,-88.244,s;IL,Monroe,38.441,-90.201,s;IL,Tazewell,40.728,-89.480,s;IN,Fulton,41.057,-86.212,s;IN,Lake,41.616,-87.499,s;LA,Caldwell,32.103,-92.075,s;MO,Jasper,37.098,-94.519,s;MS,Marion,31.252,-89.832,s;NJ,Burlington,40.046,-74.580,s;OH,Knox,40.380,-82.495,s;OH,Meigs,39.168,-82.244,s;UT,Davis,41.027,-111.939,s;UT,Salt Lake,40.609,-111.975,s;VA,Fairfax,38.829,-77.176,s;VA,Fluvanna,37.831,-78.187,s;WA,Chelan,47.418,-120.321,s;WA,Douglas,47.967,-118.986,s;WA,King,47.558,-122.287,s;WA,Snohomish,47.903,-122.304,s;WA,Walla Walla,46.200,-119.011,s;WA,Whatcom,48.763,-122.492,s
+Columbia Elevator|MT,Fallon,46.370,-104.275,x;MT,Fallon,46.476,-104.643,x;MT,Prairie,46.676,-104.961,x
+Columbia Emergency Medical Services|IL,Monroe,38.452,-90.209,
+Columbia Emergency Medical Services Station 8|PA,Lancaster,40.038,-76.500,
+Columbia Empire Farms|OR,Washington,45.438,-122.908,
+Columbia Energy Center|WI,Columbia,43.486,-89.420,
+Columbia Engine and Hose Company 2|NY,Westchester,40.959,-73.731,
+Columbia Evangelical Church|SC,Richland,34.002,-81.023,c
+Columbia Eye Surgery Center|SC,Richland,34.014,-81.031,h
+Columbia Falls|MT,Flathead,48.380,-114.180,
+Columbia Falls Branch Library|MT,Flathead,48.373,-114.183,
+Columbia Falls Clinic|MT,Flathead,48.372,-114.180,h
+Columbia Falls Elementary School|ME,Washington,44.651,-67.730,s
+Columbia Falls Fire Department Station 41|MT,Flathead,48.373,-114.183,
+Columbia Falls High School|MT,Flathead,48.367,-114.191,s
+Columbia Falls Junior High School|MT,Flathead,48.364,-114.207,s
+Columbia Falls Main Elementary School|MT,Flathead,48.374,-114.187,s
+Columbia Falls Police Department|MT,Flathead,48.373,-114.183,
+Columbia Falls RV Resort|MT,Flathead,48.361,-114.157,
+Columbia Falls Rural Fire Station 42|MT,Flathead,48.363,-114.240,
+Columbia Falls United Methodist Church|MT,Flathead,48.377,-114.183,c
+Columbia Falls Volunteer Fire Department|ME,Washington,44.654,-67.725,
+Columbia Falls West Annex School|MT,Flathead,48.374,-114.186,s
+Columbia Farm|PA,Venango,41.505,-79.680,
+Columbia Farm Pond|IL,Pike,39.533,-90.707,l
+Columbia Farm Pond Dam|IL,Pike,39.533,-90.705,d
+Columbia Finger|CA,Mariposa,37.820,-119.423,m
+Columbia Fire Company Station 22|PA,Clearfield,40.851,-78.267,
+Columbia Fire Department|AL,Houston,31.292,-85.111,;IA,Marion,41.175,-93.152,;MI,Jackson,42.108,-84.258,;SD,Brown,45.611,-98.311,
+Columbia Fire Department - Station 15 Cedar Creek|SC,Richland,34.183,-81.041,
+Columbia Fire Department Sand Hill Station 24|SC,Richland,34.110,-80.880,
+Columbia Fire Department Station 1|MO,Boone,38.954,-92.326,;MS,Marion,31.270,-89.838,;TN,Maury,35.612,-87.037,
+Columbia Fire Department Station 2|MO,Boone,38.960,-92.357,;MS,Marion,31.249,-89.823,;TN,Maury,35.610,-87.072,
+Columbia Fire Department Station 3|MO,Boone,38.939,-92.320,;TN,Maury,35.643,-87.013,
+Columbia Fire Department Station 33 Gills Creek|SC,Richland,34.024,-80.947,
+Columbia Fire Department Station 4|MO,Boone,38.975,-92.302,;TN,Maury,35.589,-87.099,
+Columbia Fire Department Station 5|MO,Boone,38.965,-92.267,;TN,Maury,35.714,-86.974,
+Columbia Fire Department Station 6|MO,Boone,38.935,-92.384,
+Columbia Fire Department Station 7|MO,Boone,38.916,-92.344,
+Columbia Fire Department Station 8|MO,Boone,38.908,-92.305,
+Columbia Fire Department Station 9|GA,Columbia,33.438,-82.251,
+Columbia Fire Department Training Academy|MO,Boone,38.977,-92.329,
+Columbia Fire Protection District|CA,Tuolumne,38.036,-120.399,
+Columbia Fire Rescue Station 12|GA,Columbia,33.534,-82.309,
+Columbia Fire Rescue Station 6|GA,Columbia,33.525,-82.228,
+Columbia Fire Station|CA,Tuolumne,38.036,-120.397,
+Columbia Furnace Union Church Cemetery|VA,Shenandoah,38.878,-78.623,g
+Columbia Gap|GA,Lumpkin,34.658,-83.968,w
+Columbia Gardens Cemetery|VA,Arlington,38.874,-77.100,g
+Columbia Gardens Water Supply|MT,Jefferson,46.045,-112.429,l
+Columbia Gastrointestinal Endoscopy Center|SC,Richland,34.016,-81.012,h
+Columbia Geneva Mines|WY,Fremont,42.547,-108.746,n
+Columbia Girls School|NY,Monroe,43.152,-77.588,s
+Columbia Golf Course|MN,Hennepin,45.031,-93.249,
+Columbia Gorge Community College|OR,Wasco,45.591,-121.190,s
+Columbia Gorge Community College The Dalles Theater Building|OR,Wasco,45.591,-121.190,
+Columbia Gorge Discovery Center|OR,Wasco,45.654,-121.210,
+Columbia Gorge District Ranger Office|OR,Multnomah,45.519,-122.340,x
+Columbia Gorge Recreation Area|OR,Hood River,45.641,-121.915,p
+Columbia Gorge Regional/The Dalles Municipal Airport|WA,Klickitat,45.618,-121.173,a
+Columbia Gorge Work Center|OR,Hood River,45.682,-121.845,
+Columbia Grade School|NJ,Union,40.602,-74.278,sx
+Columbia Grain Incorporated Elevator|MT,Glacier,48.557,-113.013,;MT,Hill,48.560,-110.554,
+Columbia Grain International Incorporated|MT,Sheridan,48.760,-104.514,
+Columbia Grain International Incorporated Elevator|MT,Blaine,48.533,-108.784,;MT,Blaine,48.595,-109.238,;MT,Cascade,47.497,-111.328,;MT,Cascade,47.518,-111.276,;MT,Pondera,48.170,-111.946,;MT,Pondera,48.260,-111.823,;MT,Roosevelt,48.108,-105.198,
+Columbia Grammar and Preparatory School|NY,New York,40.790,-73.967,s
+Columbia Grange Hall|OR,Umatilla,45.861,-119.233,
+Columbia Group Mine|CO,Summit,39.386,-106.162,n
+Columbia Grove|NY,Suffolk,40.912,-73.486,
+Columbia Hall|NY,Chemung,42.096,-76.815,;NY,Richmond,40.648,-74.087,x;OR,Wasco,45.573,-121.000,;SC,Richland,34.001,-81.022,
+Columbia Hall School|MO,Henry,38.236,-93.637,sx
+Columbia Health and Rehabilitation Center|MS,Marion,31.268,-89.845,
+Columbia Heights|OR,Umatilla,45.929,-118.397,m
+Columbia Heights Assembly Church|WA,Stevens,48.113,-118.201,c
+Columbia Heights Assembly of God Church|MN,Anoka,45.042,-93.249,c;WA,Cowlitz,46.170,-122.947,c
+Columbia Heights Baptist Church|LA,Caldwell,32.087,-92.090,c;WA,Cowlitz,46.163,-122.940,c
+Columbia Heights Christian Academy|WA,Cowlitz,46.169,-122.945,s
+Columbia Heights Christian Church|DC,District of Columbia,38.931,-77.034,c
+Columbia Heights City Hall|MN,Anoka,45.049,-93.252,
+Columbia Heights Education Campus|DC,District of Columbia,38.929,-77.036,s
+Columbia Heights Elementary School|TX,Bexar,29.371,-98.531,s;WA,Cowlitz,46.156,-122.939,s
+Columbia Heights Fire Department|MN,Anoka,45.043,-93.250,
+Columbia Heights High School|MN,Anoka,45.056,-93.240,s
+Columbia Heights Mall Shopping Center|MN,Anoka,45.041,-93.247,
+Columbia Heights Metro Station|DC,District of Columbia,38.928,-77.035,
+Columbia Heights Police Department|MN,Anoka,45.043,-93.250,
+Columbia Heights Recreation Center|DC,District of Columbia,38.925,-77.035,p
+Columbia Heights School|CO,Jefferson,39.763,-105.057,sx;OR,Columbia,45.862,-122.845,sx
+Columbia Heights Senior High School|MN,Anoka,45.056,-93.240,s
+Columbia Heights United Methodist Church|OH,Franklin,39.954,-83.137,c
+Columbia Heights Volunteer Fire Department|LA,Caldwell,32.076,-92.094,
+Columbia Helicopters Heliport|OR,Marion,45.259,-122.766,a
+Columbia Heliport|CA,Tuolumne,38.034,-120.413,a
+Columbia High Adult Education School|FL,Columbia,30.177,-82.567,s
+Columbia High School|AR,Columbia,33.262,-93.244,s;FL,Columbia,30.148,-82.636,s;GA,DeKalb,33.728,-84.251,s;GA,Muscogee,32.479,-84.963,s;MS,Marion,31.252,-89.820,s;NC,Tyrrell,35.914,-76.242,s;NJ,Essex,40.736,-74.266,s;NY,Rensselaer,42.626,-73.691,s;OH,Lorain,41.311,-81.923,s;SC,Richland,34.048,-81.091,s;TX,Brazoria,29.138,-95.650,s;WA,Klickitat,45.742,-121.494,s;WA,Walla Walla,46.224,-118.991,s
+Columbia High School Stadium|FL,Columbia,30.151,-82.637,p
+Columbia High and Elementary School|WA,Stevens,48.120,-118.203,s
+Columbia Hil Cemetery|LA,Caldwell,32.101,-92.078,g
+Columbia Hill|CA,Nevada,39.391,-120.967,m;OR,Baker,44.865,-118.228,m;PA,Butler,41.113,-79.710,m;PA,McKean,41.912,-78.479,m
+Columbia Hill CDF Fire Station|CA,Nevada,39.384,-120.979,
+Columbia Hill Cemetery|PA,Montour,41.040,-76.568,g
+Columbia Hill Church|TN,Overton,36.193,-85.208,c
+Columbia Hill Farm|NY,Rensselaer,42.683,-73.504,
+Columbia Hill Ranger Station|CA,Nevada,39.396,-120.965,x
+Columbia Hills Golf Club|OH,Lorain,41.299,-81.915,
+Columbia Historic District|CA,Tuolumne,38.035,-120.401,p
+Columbia Historic District I|SC,Richland,34.010,-81.043,p
+Columbia Historic District II|SC,Richland,34.012,-81.030,p
+Columbia Historical Museum Association|TX,Brazoria,29.143,-95.640,
+Columbia Hook and Ladder Company 1|NY,Niagara,43.024,-78.875,
+Columbia Hose Company 1|PA,Susquehanna,41.880,-75.728,
+Columbia Hose Company 3|PA,Luzerne,41.270,-75.915,
+Columbia Hose Company District 61 Station 2|PA,Schuylkill,40.719,-76.188,
+Columbia Hospital|FL,Palm Beach,26.761,-80.088,h;PA,Allegheny,40.445,-79.891,h;SC,Richland,34.008,-81.021,h
+Columbia Hospital for Women|DC,District of Columbia,38.904,-77.052,hx
+Columbia Industrial Park|SC,Richland,33.946,-80.983,
+Columbia Institute|TN,Washington,36.373,-82.447,sx
+Columbia Institution|DC,District of Columbia,38.907,-76.993,s
+Columbia Island|DC,District of Columbia,38.882,-77.057,i;NY,Westchester,40.878,-73.765,i
+Columbia Island Marina|DC,District of Columbia,38.875,-77.049,
+Columbia Jarrett Baptist Church|AR,Randolph,36.402,-90.959,c
+Columbia Junction|NV,Esmeralda,38.084,-117.288,x
+Columbia Junior High School|GA,Richmond,33.449,-82.065,s;MS,Marion,31.252,-89.820,s;WA,Pierce,47.231,-122.355,s
+Columbia Junior Senior High School|PA,Lancaster,40.046,-76.497,s
+Columbia Lake|CT,Tolland,41.712,-72.329,l;MI,Washtenaw,42.162,-83.946,l;NJ,Warren,40.930,-75.080,l;NY,Delaware,42.049,-75.376,l;OH,Summit,41.004,-81.624,l;WI,Waupaca,44.330,-89.174,l
+Columbia Lake Dam|CT,Tolland,41.719,-72.332,d;OH,Summit,41.003,-81.618,d
+Columbia Lakes Heliport|TX,Brazoria,29.168,-95.621,a
+Columbia Lakes Volunteer Fire Department|TX,Brazoria,29.160,-95.621,
+Columbia Lakewood Community Church|WA,King,47.558,-122.271,c
+Columbia Land Corporation Lake|GA,Columbia,33.578,-82.197,l
+Columbia Land Corporation Lake Dam|GA,Columbia,33.578,-82.200,d
+Columbia Law School|DC,District of Columbia,38.896,-77.019,sx
+Columbia Lng Secondary Dam|MD,Calvert,38.390,-76.416,d
+Columbia Lock and Dam|LA,Caldwell,32.167,-92.111,d
+Columbia Lutheran Home|WA,King,47.663,-122.353,
+Columbia Male Academy|SC,Richland,34.012,-81.030,sx
+Columbia Mall|MO,Boone,38.963,-92.372,;ND,Grand Forks,47.894,-97.071,
+Columbia Mall Shopping Center|GA,DeKalb,33.757,-84.268,x;MD,Howard,39.216,-76.860,;SC,Richland,34.066,-80.961,
+Columbia Masonic Cemetery|CA,Tuolumne,38.039,-120.399,g;OR,Multnomah,45.559,-122.561,g
+Columbia Medical Building|CA,Los Angeles,33.809,-118.189,h
+Columbia Memorial Gardens|WA,Franklin,46.229,-119.123,g
+Columbia Memorial Gardens Cemetery|OR,Columbia,45.786,-122.871,g
+Columbia Memorial Health|NY,Columbia,42.246,-73.777,h
+Columbia Memorial Hospital|OR,Clatsop,46.188,-123.819,h
+Columbia Memorial Hospital Heliport|OR,Clatsop,46.188,-123.820,a
+Columbia Methodist Church|AL,Houston,31.292,-85.109,c;IA,Marion,41.175,-93.150,c;IN,Fayette,39.577,-85.206,c;NY,St. Lawrence,39.577,-85.206,c
+Columbia Metropolitan Airport|SC,Lexington,33.945,-81.125,a
+Columbia Metropolitan Hospital|GA,Fulton,33.842,-84.427,h
+Columbia Metrowest Medical Center|MA,Middlesex,42.285,-71.420,h
+Columbia Middle School|CA,Santa Clara,37.393,-122.020,s;CO,Arapahoe,39.659,-104.783,s;GA,Columbia,33.526,-82.268,s;GA,DeKalb,33.698,-84.253,s;IL,Peoria,40.719,-89.600,s;IN,Cass,40.763,-86.371,s;MI,Jackson,42.107,-84.243,s;NJ,Union,40.676,-74.440,s;OH,Lorain,41.316,-81.927,s;WA,Walla Walla,46.200,-119.010,s
+Columbia Military Academy|TN,Maury,35.617,-87.059,sx
+Columbia Mill|NV,Esmeralda,37.738,-117.232,
+Columbia Mill Dam|MA,Berkshire,42.317,-73.248,d
+Columbia Mills Dam|WI,Ozaukee,43.300,-87.975,d
+Columbia Mine|AZ,Pinal,33.175,-111.158,n;CA,Calaveras,38.039,-120.522,n;CA,Inyo,35.826,-116.101,n;CA,Inyo,36.243,-117.561,n;CA,San Bernardino,35.067,-115.477,n;CA,Siskiyou,41.776,-122.939,n;CO,Boulder,40.036,-105.531,n;CO,Clear Creek,39.730,-105.559,n;CO,Gilpin,39.859,-105.573,n;CO,Montrose,38.297,-108.759,n;CO,San Juan,37.916,-107.631,n;ID,Lemhi,44.982,-114.549,n;KY,Crittenden,37.347,-88.158,n;MT,Lewis and Clark,46.949,-112.509,n;MT,Park,45.039,-110.604,n;MT,Silver Bow,45.676,-112.552,n;NM,Grant,32.869,-107.798,n;NM,Lincoln,33.554,-105.819,n;NV,Clark,35.821,-115.476,n;NV,Humboldt,41.517,-118.804,n;NV,Lander,39.538,-117.053,n;NV,Lander,40.559,-117.118,n;OR,Baker,44.802,-117.675,n;OR,Baker,44.826,-118.207,n;OR,Josephine,42.498,-123.264,n;SD,Pennington,43.899,-103.417,n
+Columbia Montessori School|MD,Howard,39.223,-76.876,s
+Columbia Mountain|CA,San Bernardino,35.083,-115.473,m;CO,Clear Creek,39.731,-105.713,m;GA,Lumpkin,34.657,-83.961,m;MT,Flathead,48.346,-114.098,m;NV,Esmeralda,37.727,-117.225,m;WA,Ferry,48.621,-118.482,m
+Columbia Mountain Lookout|WA,Ferry,48.621,-118.482,
+Columbia Mountain Trail|MT,Flathead,48.341,-114.067,t
+Columbia Municipal Golf Course Dam|MO,Boone,38.975,-92.370,d
+Columbia Municipal Golf Course Lower Dam|MO,Boone,38.975,-92.369,d
+Columbia Museum of Art|SC,Richland,34.002,-81.028,
+Columbia National Wildlife Refuge|WA,Grant,46.966,-119.278,p
+Columbia Northeast Shopping Center|SC,Richland,34.097,-80.924,
+Columbia Number 2 Mine|CO,Lake,39.232,-106.269,n
+Columbia Odd Fellows Cemetery|CA,Tuolumne,38.039,-120.400,g
+Columbia Pacific Heritage Museum|WA,Pacific,46.308,-124.042,
+Columbia Park|CA,Los Angeles,33.860,-118.347,p;CA,Santa Clara,37.395,-122.020,p;CA,Stanislaus,37.491,-120.856,p;CO,Adams,39.859,-104.944,p;IL,Cook,42.003,-87.723,p;IN,Lake,41.616,-87.498,p;IN,Marion,39.726,-86.149,p;LA,Caddo,32.483,-93.744,p;MA,Middlesex,42.365,-71.099,p;MD,Montgomery,39.102,-76.944,p;MI,Ottawa,42.786,-86.100,p;MN,Blue Earth,44.188,-93.999,p;MN,Hennepin,45.027,-93.254,p;MO,St. Francois,37.840,-90.496,p;NJ,Hudson,40.696,-74.096,p;NJ,Hudson,40.776,-74.035,p;NJ,Middlesex,40.591,-74.456,p;OH,Lorain,41.311,-81.923,p;OR,Deschutes,44.054,-121.326,p;RI,Providence,41.790,-71.390,;WA,Benton,46.236,-119.205,px;WA,King,47.558,-122.269,p;WI,Fond du Lac,43.915,-88.328,p;WI,Milwaukee,43.074,-87.928,p;WI,Winnebago,44.182,-88.457,p;WI,Wood,44.670,-90.175,p
+Columbia Park Dam|WA,Benton,46.220,-119.141,d
+Columbia Park Elementary School|MD,Prince George's,38.917,-76.887,s
+Columbia Park Golf Course|WA,Benton,46.223,-119.158,
+Columbia Pass|NV,Clark,35.822,-115.479,w
+Columbia Peak|WA,Snohomish,47.962,-121.361,m
+Columbia Picture Studios|CA,Los Angeles,34.096,-118.321,
+Columbia Pike Library|VA,Arlington,38.865,-77.088,
+Columbia Pike Plaza Shopping Center|VA,Arlington,38.856,-77.113,
+Columbia Placer|OR,Josephine,42.645,-123.316,n
+Columbia Plantation|AR,Crittenden,34.993,-90.352,;LA,St. James,30.078,-90.843,x;LA,St. John the Baptist,30.045,-90.576,;LA,St. John the Baptist,30.045,-90.577,
+Columbia Plaza|DC,District of Columbia,38.897,-77.052,;MO,Boone,38.951,-92.335,
+Columbia Plaza Shopping Center|GA,DeKalb,33.738,-84.252,;IN,Lake,41.597,-87.498,
+Columbia Point|CO,Saguache,37.979,-105.598,m;MA,Suffolk,42.316,-71.043,;WA,Benton,46.260,-119.240,
+Columbia Point Golf Course|WA,Benton,46.261,-119.258,
+Columbia Point Marina Park|WA,Benton,46.263,-119.254,p
+Columbia Police Department|AL,Houston,31.291,-85.113,;KY,Adair,37.103,-85.305,;MO,Boone,38.952,-92.330,;MS,Marion,31.252,-89.837,;NC,Tyrrell,35.918,-76.252,;SC,Richland,34.003,-81.040,;TN,Maury,35.616,-87.034,
+Columbia Portsmouth Pavilion|NH,Rockingham,43.064,-70.793,h
+Columbia Power Plant Dam|SC,Richland,34.008,-81.053,d
+Columbia Presbyterian Church|MD,Howard,39.236,-76.857,c;MS,Marion,31.253,-89.829,c
+Columbia Presbyterian Medical Center|NY,New York,40.786,-73.970,h
+Columbia Primary School|MS,Marion,31.255,-89.829,s
+Columbia Primitive Baptist Church|GA,Brooks,30.662,-83.477,c;MD,Montgomery,39.117,-76.933,c
+Columbia Primitive Baptist Church Cemetery|GA,Brooks,30.662,-83.476,g
+Columbia Putnam Community Hospital Heliport|FL,Putnam,29.643,-81.693,a
+Columbia Quarry|SC,Richland,33.976,-81.038,n;WA,Pacific,48.642,-118.123,n
+Columbia Quarry Lake|IL,Macoupin,39.114,-89.789,l
+Columbia Quarry Lake Dam|IL,Macoupin,39.113,-89.788,d
+Columbia Queen Mine|NV,Elko,41.682,-116.078,n
+Columbia Railway Company Car Barns|DC,District of Columbia,38.900,-76.984,x
+Columbia Ranch|CA,Los Angeles,34.159,-118.346,;CO,Teller,38.990,-105.135,;NV,Elko,41.676,-116.080,
+Columbia Regional Airport|MO,Boone,38.818,-92.220,a
+Columbia Regional Care Center|SC,Richland,34.076,-80.980,h
+Columbia Regional Medical Center|AL,Covington,31.314,-86.503,hx
+Columbia Reservoir|CO,Park,39.314,-106.061,l;SC,Richland,34.033,-81.070,l
+Columbia Residence Hall|PA,Columbia,41.008,-76.450,
+Columbia Resident State Patrol Office|CT,Tolland,41.710,-72.321,
+Columbia Richland Fire Department Killian|SC,Richland,34.136,-80.946,
+Columbia Richland Fire Department Station 32 Jackson Creek|SC,Richland,34.096,-80.924,
+Columbia Richland Fire Station Blythewood|SC,Richland,34.219,-80.973,
+Columbia Ridge Baptist Church|WA,Clark,45.618,-122.570,c
+Columbia Ridge Baptist Church Academy|WA,Clark,45.618,-122.570,s
+Columbia Ridge Elementary School|WA,Grant,47.317,-119.539,s
+Columbia River|WA,Douglas,47.308,-120.083,
+Columbia River Bridge|WA,Stevens,48.923,-117.777,r
+Columbia River Correctional Institution|OR,Multnomah,45.589,-122.637,
+Columbia River Fire and Rescue - Deer Island Station|OR,Columbia,45.936,-122.873,
+Columbia River Fire and Rescue Columbia City|OR,Columbia,45.892,-122.813,
+Columbia River Fire and Rescue Fairgrounds Station|OR,Columbia,45.849,-122.872,
+Columbia River Fire and Rescue Fernhill Station|OR,Columbia,46.057,-122.995,
+Columbia River Fire and Rescue Goble|OR,Columbia,46.001,-122.908,
+Columbia River Fire and Rescue Rainier Station|OR,Columbia,46.089,-122.937,
+Columbia River Fire and Rescue Saint Helens Station|OR,Columbia,45.861,-122.810,
+Columbia River High School|WA,Clark,45.694,-122.679,s
+Columbia River Maritime Museum|OR,Clatsop,46.190,-123.823,
+Columbia River Maritime Museum Park and Ride|OR,Clatsop,46.190,-123.823,
+Columbia River Yacht Club|OR,Multnomah,45.608,-122.664,
+Columbia Road Baptist Church|MI,Ingham,42.583,-84.544,c
+Columbia Road Church of God|SC,Orangeburg,33.523,-80.866,c
+Columbia Road Dam|SD,Brown,45.669,-98.309,d
+Columbia Road Health Services Center|DC,District of Columbia,38.925,-77.039,
+Columbia Road Reservoir|SD,Brown,45.750,-98.261,l
+Columbia Safety Rest Area|OR,Columbia,45.919,-122.832,x
+Columbia Saint Mary's Hospital - Ozaukee|WI,Ozaukee,43.256,-87.926,h
+Columbia Saint Mary's Hospital Milwaukee|WI,Milwaukee,43.061,-87.881,h
+Columbia Saint Marys Hospital Milwaukee|WI,Milwaukee,43.061,-87.880,h
+Columbia Sampling and Ore Company Mill|NV,Esmeralda,37.727,-117.232,x
+Columbia Sawmill|ID,Blaine,43.886,-114.861,x
+Columbia School|CA,Los Angeles,33.861,-118.356,sx;CA,Placer,38.957,-121.129,s;ID,Ada,43.532,-116.393,s;IL,Coles,39.652,-88.386,sx;IL,De Witt,40.273,-89.058,sx;IL,Ford,40.895,-88.149,sx;IL,Hancock,40.559,-91.347,sx;IL,Iroquois,40.830,-87.797,sx;IL,Kane,42.051,-88.270,s;IL,Madison,38.852,-89.844,sx;IL,Madison,38.853,-89.843,s;IL,Warren,40.850,-90.769,sx;IL,Woodford,40.908,-89.381,sx;IN,Madison,40.108,-85.692,s;IN,Porter,41.467,-87.055,sx;IN,Posey,37.985,-87.573,s;KS,Marion,38.551,-97.326,sx;MI,Van Buren,42.398,-86.047,s;MO,Dunklin,36.435,-90.076,sx;MO,Gentry,40.062,-94.602,sx;MO,Howell,37.038,-91.740,s;MO,St. Louis (city),38.653,-90.209,s;MO,Worth,40.553,-94.617,sx;MT,Prairie,47.057,-105.651,sx;NJ,Essex,40.745,-74.258,s;NJ,Essex,40.789,-74.258,s;NY,Fulton,43.060,-74.340,s;OH,Brown,39.070,-83.890,sx;OH,Cuyahoga,41.532,-81.617,s;OH,Jackson,39.084,-82.622,sx;OH,Knox,40.350,-82.498,sx;OH,Paulding,41.179,-84.671,sx;PA,Mercer,41.404,-80.379,s;SC,Greenville,34.515,-82.308,sx;SC,Greenville,34.523,-82.307,sx;WA,Clark,45.579,-122.347,s;WA,Columbia,46.291,-118.022,s;WI,Wood,44.314,-89.810,sx
+Columbia Secondary School For Math, Science And Engineering|NY,New York,40.811,-73.956,s
+Columbia Sewage Lagoon|AL,Houston,31.287,-85.107,
+Columbia Sewage Lagoon Dam|MS,Marion,31.239,-89.817,d
+Columbia Shaft|NV,White Pine,39.260,-114.961,n
+Columbia Shopping Center|AR,Columbia,33.266,-93.236,;GA,DeKalb,33.754,-84.270,;WA,Benton,46.227,-119.226,
+Columbia Speedway|SC,Lexington,33.958,-81.078,
+Columbia Sportsman Club Lake|IL,Monroe,38.472,-90.218,l
+Columbia Sportsman Club Lake Dam|IL,Monroe,38.470,-90.218,d
+Columbia Sportsmans Club Lake Dam|MO,Boone,39.100,-92.314,d
+Columbia Square|CA,Los Angeles,34.099,-118.323,;GA,Chatham,32.077,-81.088,p;WA,Benton,46.224,-119.226,
+Columbia Square Shopping Center|GA,Columbia,33.510,-82.104,;WA,Clark,45.618,-122.535,
+Columbia State Community College|TN,Maury,35.617,-87.100,s
+Columbia State Dock|AL,Houston,31.286,-85.097,
+Columbia State Historic Park|CA,Tuolumne,38.033,-120.399,p
+Columbia Steel Mine|UT,Iron,37.617,-113.389,n
+Columbia Street Baptist Church|AZ,Pima,32.168,-111.005,c;ME,Penobscot,44.801,-68.773,c
+Columbia Street Elementary School|LA,Washington,30.767,-89.851,s
+Columbia Street Marine Terminal|NY,Kings,40.667,-74.010,
+Columbia Street School|MD,Allegany,39.659,-78.766,sx
+Columbia Street Theater|OH,Hamilton,39.098,-84.506,x
+Columbia Substation|WA,Douglas,47.295,-120.076,
+Columbia Substation 252|FL,Columbia,30.198,-82.634,
+Columbia Sulphur Springs|WV,Greenbrier,38.002,-80.073,
+Columbia Summit|NV,Elko,41.672,-116.065,w
+Columbia Sumter Hunting Club|SC,Sumter,33.793,-80.571,
+Columbia Sunrise Hospital Womens Pavilion|NV,Clark,36.132,-115.136,h
+Columbia Table School|NE,Custer,41.655,-99.747,sx
+Columbia Terrace Park|NJ,Bergen,40.948,-74.140,p
+Columbia Theater|NY,Queens,40.603,-73.753,x
+Columbia Theatre|NY,New York,40.813,-73.957,x
+Columbia Thelogical Seminary|GA,DeKalb,33.763,-84.279,s
+Columbia Theological Seminary|SC,Richland,34.010,-81.029,sx
+Columbia Tie Mill Pond|WA,Clark,45.957,-122.430,l
+Columbia Top|GA,Gilmer,34.729,-84.352,m
+Columbia Township Auditorium|SC,Richland,34.009,-81.028,
+Columbia Township Cemetery|MI,Tuscola,43.650,-83.454,g;OH,Lorain,41.315,-81.924,g
+Columbia Township Fire Department|IN,Whitley,41.147,-85.491,;MI,Van Buren,42.405,-86.075,;OH,Lorain,41.313,-81.926,
+Columbia Township Fire Department Station 1 Headquarters|MI,Jackson,42.108,-84.258,
+Columbia Township Fire Department Station 2|MI,Jackson,42.117,-84.345,;MI,Van Buren,42.374,-86.054,
+Columbia Township Fire Department Station 34|PA,Northampton,40.879,-75.215,
+Columbia Township Hall|OH,Lorain,41.313,-81.925,
+Columbia Township Library|MI,Tuscola,43.653,-83.467,
+Columbia Township Police Department|MI,Jackson,42.108,-84.258,
+Columbia Township School|IN,Whitley,41.133,-85.490,s
+Columbia Township Volunteer Fire Department|IN,Gibson,38.352,-87.344,
+Columbia Township Volunteer Fire and Emergency Medical Services Department|OH,Meigs,39.168,-82.246,
+Columbia Training School|MS,Marion,31.266,-89.806,s
+Columbia Training School Lake Dam|MS,Marion,31.259,-89.800,d
+Columbia Tungsten Mine|WA,Stevens,48.253,-118.083,n
+Columbia Tunnel|PA,Luzerne,41.348,-75.762,vx
+Columbia Tunnel Mine|CO,Lake,39.233,-106.268,n;CO,San Miguel,37.932,-107.763,n
+Columbia Union College|MD,Montgomery,38.985,-76.999,s
+Columbia Union College Biological Station|VA,Highland,38.308,-79.430,s
+Columbia University|NY,New York,40.808,-73.962,s
+Columbia University Arden House|NY,Orange,41.297,-74.119,
+Columbia University Club|NY,New York,40.754,-73.982,
+Columbia University College of Physicians and Surgeons|NY,New York,40.841,-73.942,s
+Columbia Valley Cemetery|PA,Bradford,41.846,-76.844,g
+Columbia Valley Gardens Elementary School|WA,Cowlitz,46.154,-122.957,s
+Columbia Valley Methodist Church|MS,Marion,31.260,-89.828,c
+Columbia View Care Center|WA,Wahkiakum,46.199,-123.379,
+Columbia View City Park Courthouse Docks|OR,Columbia,45.863,-122.796,
+Columbia View Park|OR,Multnomah,45.530,-122.488,p
+Columbia View Wesleyan Church|OR,Multnomah,45.534,-122.491,c
+Columbia Village Shopping Center|GA,DeKalb,33.756,-84.264,
+Columbia Volunteer Fire Department|CT,Tolland,41.702,-72.300,;IL,Monroe,38.452,-90.209,;LA,Caldwell,32.105,-92.079,
+Columbia Water Park|MS,Marion,31.277,-89.860,p
+Columbia Water Reservoir Dam|SC,Richland,34.034,-81.071,d
+Columbia Way West Marina|OR,Multnomah,45.603,-122.665,u
+Columbia Woods Park|OH,Summit,41.023,-81.651,p
+Columbia Yacht Club|IL,Cook,41.883,-87.613,
+Columbia and French Cemetery|IA,Fremont,40.592,-95.556,g
+Columbia-Adair County Airport|KY,Adair,37.085,-85.347,a
+Columbia-Detroit Shopping Center|OH,Cuyahoga,41.466,-81.898,
+Columbia-Greene Community College|NY,Columbia,42.218,-73.818,s
+Columbia-Marion County Airport|MS,Marion,31.294,-89.815,a
+Columbia-Vocational School|SC,Richland,33.987,-81.035,s
+Columbian 321 Dam|CA,Placer,38.887,-121.196,d
+Columbian Annex School|MI,Wayne,42.342,-83.104,s
+Columbian Chief Mine|CO,Clear Creek,39.762,-105.634,n
+Columbian Club Lake|TX,Dallas,32.967,-96.874,l
+Columbian Club Lake Dam|TX,Dallas,32.967,-96.874,d
+Columbian Elementary School|CO,Denver,39.773,-105.024,s;CO,Pueblo,38.245,-104.630,s;IL,Coles,39.476,-88.389,s;IN,Howard,40.498,-86.137,s;IN,Wells,40.739,-85.186,s;MO,Jasper,37.168,-94.324,s;NE,Cass,41.005,-95.889,s;NE,Douglas,41.257,-96.112,s
+Columbian Foundry|DC,District of Columbia,38.905,-77.081,x
+Columbian Gardens|CA,Alameda,37.730,-122.189,p
+Columbian Legation Building|DC,District of Columbia,38.912,-77.052,
+Columbian Park|IN,Tippecanoe,40.413,-86.871,p;OH,Columbiana,40.637,-80.547,p
+Columbian Playground|NJ,Essex,40.768,-74.199,p
+Columbian Preparatory School|DC,District of Columbia,38.922,-77.044,sx
+Columbian School|CO,Otero,37.980,-103.535,s;DC,District of Columbia,38.922,-77.044,s;IL,Ogle,41.988,-89.443,sx;MI,Wayne,42.345,-83.104,s;MO,Jackson,39.090,-94.437,s;NM,Colfax,36.909,-104.438,s;NY,Steuben,42.327,-77.653,s;OH,Hamilton,39.136,-84.498,s
+Columbian Theatre|KS,Pottawatomie,39.203,-96.305,
+Columbian Track|KS,Grant,37.541,-101.175,
+Columbian Volunteer Fire Department|PA,Luzerne,41.270,-75.889,
+Columbian White-Tailed Deer National Wildlife Refuge|WA,Wahkiakum,46.247,-123.414,p
+Columbiana Cemetery|AL,Shelby,33.174,-86.605,g;OH,Columbiana,40.887,-80.684,g
+Columbiana Centre Shopping Center|SC,Lexington,34.077,-81.155,
+Columbiana Church|MS,Montgomery,33.405,-89.700,c;MS,Montgomery,33.433,-89.691,c
+Columbiana County Airport|OH,Columbiana,40.674,-80.642,a
+Columbiana County Courthouse|OH,Columbiana,40.772,-80.768,
+Columbiana County Fairgrounds|OH,Columbiana,40.781,-80.766,
+Columbiana County Home|OH,Columbiana,40.778,-80.828,
+Columbiana County Law Library|OH,Columbiana,40.772,-80.768,
+Columbiana County Memorial Park|OH,Columbiana,40.664,-80.594,g
+Columbiana County Sheriff's Office|OH,Columbiana,40.772,-80.769,;OH,Columbiana,40.781,-80.833,
+Columbiana Crossing Shopping Center|AL,Jefferson,33.435,-86.812,
+Columbiana Emergency Medical Services|OH,Columbiana,40.888,-80.695,
+Columbiana Fire Department|OH,Columbiana,40.888,-80.696,
+Columbiana High School|OH,Columbiana,40.887,-80.693,s
+Columbiana Middle School|AL,Shelby,33.185,-86.616,s
+Columbiana Mountain|AL,Shelby,33.196,-86.583,m
+Columbiana Police Department|AL,Shelby,33.177,-86.606,;OH,Columbiana,40.888,-80.695,
+Columbiana School|IL,Greene,39.301,-90.603,sx
+Columbiana Volunteer Fire Department|AL,Shelby,33.176,-86.607,
+Columbiana Wastewater Treatment Plant|OH,Columbiana,40.889,-80.704,
+Columbiaville Assembly of God Church|MI,Lapeer,43.156,-83.404,c
+Columbiaville Baptist Church|MI,Lapeer,43.159,-83.388,c
+Columbiaville Branch Library|MI,Lapeer,43.157,-83.411,
+Columbiaville Depot Historical Marker|MI,Lapeer,43.156,-83.409,p
+Columbiaville Elementary School|MI,Lapeer,43.163,-83.404,s
+Columbiaville Fire Department|MI,Lapeer,43.157,-83.408,
+Columbiaville Station|MI,Lapeer,43.158,-83.411,x
+Columbiaville United Methodist Church|MI,Lapeer,43.162,-83.404,c
+Columbine 622-015 Dam|CA,Santa Clara,37.353,-121.793,d
+Columbine Airpark|CO,Jefferson,39.589,-105.109,ax
+Columbine Baptist Church|CO,Jefferson,39.595,-105.060,c
+Columbine Bay|CO,Grand,40.187,-105.823,b
+Columbine Bay Campground|CO,Grand,40.187,-105.820,
+Columbine Branch Jefferson County Public Library|CO,Jefferson,39.609,-105.083,
+Columbine Campground|CO,Clear Creek,39.817,-105.549,;CO,La Plata,37.622,-107.813,;CO,Mineral,37.572,-106.757,;CO,Montrose,38.424,-108.381,;CO,Montrose,38.425,-108.381,;NM,Taos,36.679,-105.516,;NV,Nye,38.900,-117.376,
+Columbine Cascade|WY,Teton,43.917,-110.749,f
+Columbine Church of Christ|CO,Jefferson,39.581,-105.087,c
+Columbine Creek Prospect|NM,Taos,36.677,-105.515,n
+Columbine Creek Trail|CO,Grand,40.186,-105.805,t
+Columbine Dam|CO,Delta,39.035,-107.766,d;CO,El Paso,39.018,-104.986,d
+Columbine Elementary School|CA,Tulare,35.831,-119.214,s;CO,Boulder,40.032,-105.269,s;CO,Boulder,40.170,-105.096,s;CO,Denver,39.758,-104.956,s;CO,Teller,39.006,-105.055,s
+Columbine Emergency Medical Services|CO,Arapahoe,39.611,-105.016,
+Columbine Falls|AZ,Mohave,36.093,-113.922,f;CO,Larimer,40.261,-105.599,f
+Columbine Guard Station|CO,Montrose,38.427,-108.383,
+Columbine Hall|CO,Denver,39.678,-104.964,
+Columbine High School|CO,Jefferson,39.604,-105.074,s
+Columbine Hills Church of the Nazarene|CO,Jefferson,39.595,-105.107,c
+Columbine Hills Cottage School|CO,Jefferson,39.573,-105.062,s
+Columbine Hills Elementary School|CO,Jefferson,39.576,-105.062,s
+Columbine Hills Park|CO,Jefferson,39.574,-105.062,p
+Columbine Hondo Wilderness Study Area|NM,Taos,36.610,-105.543,p
+Columbine Knolls Grove Park|CO,Jefferson,39.592,-105.064,p
+Columbine Lake|CA,Tulare,36.462,-118.551,l;CO,El Paso,39.018,-104.984,l;CO,Grand,40.017,-105.698,l;CO,Grand,40.257,-105.851,l;CO,La Plata,37.598,-107.599,l;CO,La Plata,37.612,-107.808,l;CO,San Juan,37.862,-107.768,l
+Columbine Lake Trail|CO,Grand,40.025,-105.704,t
+Columbine Lodge|CO,Grand,40.256,-105.849,
+Columbine Meadows Park|CO,Broomfield,39.926,-105.025,p
+Columbine Middle School|CO,Montrose,38.471,-107.863,s
+Columbine Mine|CO,Archuleta,37.280,-107.451,n;CO,Chaffee,39.033,-106.360,n;CO,Clear Creek,39.745,-105.544,n;CO,El Paso,38.932,-104.839,n;CO,Weld,40.025,-105.027,n;WY,Albany,41.264,-106.189,n
+Columbine Park|CO,Jefferson,39.792,-105.071,p;CO,Logan,40.615,-103.213,p;KS,Sedgwick,37.727,-97.369,p
+Columbine Pass|CO,La Plata,37.599,-107.603,w;CO,Montrose,38.417,-108.381,w;MT,Sweet Grass,45.211,-110.117,w
+Columbine Peak|CA,Fresno,37.089,-118.542,m;MT,Sweet Grass,45.206,-110.151,m
+Columbine Pit|CO,La Plata,37.272,-107.882,n
+Columbine Ranch|CO,Delta,39.092,-107.518,;CO,La Plata,37.603,-107.820,
+Columbine Ranger Station|AZ,Graham,32.706,-109.910,;CO,La Plata,37.629,-107.811,
+Columbine School|CO,Delta,38.679,-108.040,s;CO,Grand,40.000,-106.188,s
+Columbine Ski Trail|MT,Carbon,45.187,-109.351,t;NM,Santa Fe,35.791,-105.795,t
+Columbine Sports Park|CO,Jefferson,39.573,-105.069,p
+Columbine Square Shopping Center|CO,Arapahoe,39.623,-105.028,
+Columbine Trail Park|CO,Arapahoe,39.581,-105.053,p
+Columbine Tunnel Mine|CO,Teller,38.714,-105.148,n
+Columbine Unitarian Universalist Church|CO,Jefferson,39.594,-105.077,c
+Columbine Valley City Hall|CO,Arapahoe,39.607,-105.035,;CO,Arapahoe,39.609,-105.035,
+Columbine Valley Police Department|CO,Arapahoe,39.607,-105.035,
+Columbine Valley Shopping Center|CO,Arapahoe,39.611,-105.036,
+Columbine West Park|CO,Jefferson,39.589,-105.078,p
+Columbine-Hondo Wilderness|NM,Taos,36.629,-105.503,
+Columbo Mine|CA,Sierra,39.579,-120.676,n
+Columbus|MT,Stillwater,45.637,-109.256,;NE,Platte,41.428,-97.364,
+Columbus Adventist Academy|OH,Franklin,40.035,-82.932,s
+Columbus Air Force Base|MS,Lowndes,33.636,-88.445,a;MS,Lowndes,33.641,-88.450,
+Columbus Air Force Base Auxiliary Field, (Gunshy)|MS,Noxubee,32.942,-88.580,a
+Columbus Air Force Base Fire Department|MS,Lowndes,33.637,-88.453,
+Columbus Airport|GA,Muscogee,32.519,-84.941,a
+Columbus Airport Department of Public Safety|GA,Muscogee,32.518,-84.938,
+Columbus Alternative High School|OH,Franklin,40.020,-82.981,s
+Columbus Area Vocational Technical School|GA,Muscogee,32.506,-84.980,s
+Columbus Avenue African Methodist Episcopal Zion Church|MA,Suffolk,42.340,-71.083,c
+Columbus Avenue Church of Christ|KS,Harvey,38.043,-97.368,c;TX,McLennan,31.550,-97.143,c
+Columbus Avenue Elementary School|CA,Los Angeles,34.194,-118.465,s
+Columbus Avenue Historic District|OH,Erie,41.457,-82.712,p
+Columbus Avenue School|NY,Nassau,40.664,-73.578,s;NY,Westchester,41.079,-73.777,s
+Columbus Avenue United Methodist Church|OH,Erie,41.433,-82.699,c
+Columbus Baptist Church|MT,Stillwater,45.637,-109.252,c;TN,Shelby,35.148,-90.026,c
+Columbus Baptist Church Graveyard|NC,Polk,35.251,-82.201,g
+Columbus Baptist Temple|OH,Franklin,40.073,-82.952,c
+Columbus Beauty College|NE,Platte,41.429,-97.361,s
+Columbus Behavioral Health Center|IN,Bartholomew,39.248,-85.900,h
+Columbus Bible Way Church|OH,Franklin,39.905,-82.953,c
+Columbus Camp|OH,Fairfield,39.651,-82.586,
+Columbus Cathedral Church|OH,Franklin,39.938,-83.054,c
+Columbus Catholic High School|IA,Black Hawk,42.464,-92.342,s
+Columbus Catholic Middle and High School|WI,Wood,44.664,-90.194,s
+Columbus Cemetery|IA,Van Buren,40.742,-91.884,g;IL,Adams,39.985,-91.141,g;KS,Cherokee,37.163,-94.811,g;KS,Doniphan,39.868,-94.978,g;MI,St. Clair,42.825,-82.702,g;ND,Burke,48.894,-102.803,g;NE,Platte,41.427,-97.340,g;NJ,Burlington,40.075,-74.715,g
+Columbus Center|NY,New York,40.768,-73.983,
+Columbus Center Cemetery|NY,Chenango,42.674,-75.365,g
+Columbus Center For Marine Biology|MD,Baltimore (city),39.286,-76.606,
+Columbus Chamber of Commerce|KS,Cherokee,37.171,-94.839,
+Columbus Chapel|NC,Mecklenburg,35.440,-80.769,c
+Columbus Chapel Cemetery|NC,Mecklenburg,35.441,-80.768,g
+Columbus Chinese Christian Church|OH,Franklin,40.050,-82.989,c
+Columbus Chiropractic Clinic|NE,Platte,41.433,-97.359,h
+Columbus Christian Academy|NC,Columbus,34.331,-78.704,s
+Columbus Christian Center Church|KS,Cherokee,37.168,-94.830,c
+Columbus Christian Elementary School|NE,Platte,41.432,-97.370,s
+Columbus Church|IL,Fayette,38.815,-89.240,c;MI,St. Clair,42.865,-82.638,c
+Columbus Church of Christ|KS,Cherokee,37.173,-94.846,c
+Columbus Church of the Nazarene|KS,Cherokee,37.171,-94.867,c
+Columbus Circle|NY,New York,40.768,-73.982,
+Columbus Circle Station|NY,New York,40.768,-73.982,
+Columbus City Cemetery|IA,Louisa,41.263,-91.375,g;IN,Bartholomew,39.216,-85.916,g
+Columbus City Ferry|AL,Marshall,34.460,-86.212,x
+Columbus City Hall|IA,Louisa,41.258,-91.374,;KS,Cherokee,37.171,-94.840,;MS,Lowndes,33.496,-88.427,;OH,Franklin,39.963,-83.003,;TX,Colorado,29.705,-96.542,
+Columbus City Landing|AL,Marshall,34.458,-86.218,x
+Columbus City Park|OH,Delaware,40.251,-82.894,p
+Columbus City School|AL,Marshall,34.465,-86.231,sx
+Columbus Civic and Athletic Club|NJ,Burlington,40.080,-74.717,
+Columbus Clinic|MT,Stillwater,45.643,-109.259,h;NE,Platte,41.435,-97.366,h
+Columbus College of Art and Design|OH,Franklin,39.965,-82.988,s
+Columbus Community College|OH,Franklin,39.969,-82.987,s
+Columbus Community Hospital|NE,Platte,41.455,-97.385,h;OH,Franklin,39.932,-82.995,hx;TX,Colorado,29.695,-96.543,h;WI,Columbia,43.323,-89.035,h
+Columbus Community Hospital Heliport|WI,Columbia,43.323,-89.034,a
+Columbus Community Junior / High School|IA,Louisa,41.270,-91.367,s
+Columbus Confederate Cemetery|KY,Hickman,36.763,-89.106,g
+Columbus Consolidated Mine|NV,Mineral,38.149,-118.086,n
+Columbus Continuation High School|CA,Los Angeles,33.919,-118.116,s
+Columbus Convenience Care Center|MT,Cascade,47.519,-111.309,h
+Columbus Corners Cemetery|NY,Chenango,42.683,-75.328,g
+Columbus Corporate Center|OH,Franklin,39.991,-82.824,
+Columbus Corporate Park|OH,Franklin,40.004,-83.114,
+Columbus Correctional Facility|OH,Franklin,39.968,-83.009,x
+Columbus Correctional Institution|NC,Columbus,34.278,-78.720,
+Columbus Country Club|GA,Muscogee,32.491,-84.961,;KS,Cherokee,37.175,-94.807,;MS,Lowndes,33.522,-88.406,;OH,Franklin,39.974,-82.868,
+Columbus Country Memorial Park|NC,Columbus,34.312,-78.708,g
+Columbus County Courthouse|NC,Columbus,34.339,-78.704,
+Columbus County Emergency Medical Services|NC,Columbus,34.322,-78.705,
+Columbus County Law Enforcement|NC,Columbus,34.337,-78.719,
+Columbus County Municipal Airport|NC,Columbus,34.274,-78.715,a
+Columbus County Public Library|NC,Columbus,34.334,-78.709,
+Columbus County Public Library - East Columbus Branch|NC,Columbus,34.336,-78.222,
+Columbus County Sheriff's Administration|NC,Columbus,34.337,-78.719,
+Columbus County Sheriff's Office|NC,Columbus,34.337,-78.719,
+Columbus Crew Stadium|OH,Franklin,40.009,-82.991,
+Columbus Dam|WY,Albany,41.223,-105.626,d
+Columbus Dental Clinic|NE,Platte,41.442,-97.369,h
+Columbus Development Center|OH,Franklin,39.958,-83.055,h
+Columbus Division of Fire - Station 1 and 9|OH,Franklin,39.969,-82.997,
+Columbus Division of Fire Station 10|OH,Franklin,39.959,-83.029,
+Columbus Division of Fire Station 11|OH,Franklin,40.073,-83.076,
+Columbus Division of Fire Station 12|OH,Franklin,39.943,-83.084,
+Columbus Division of Fire Station 13|OH,Franklin,40.017,-83.004,
+Columbus Division of Fire Station 14|OH,Franklin,39.933,-82.984,
+Columbus Division of Fire Station 15|OH,Franklin,39.949,-82.950,
+Columbus Division of Fire Station 16|OH,Franklin,40.024,-82.982,
+Columbus Division of Fire Station 17|OH,Franklin,39.956,-83.061,
+Columbus Division of Fire Station 18 Herbert F Turner South Linden Fire Station|OH,Franklin,39.999,-82.976,
+Columbus Division of Fire Station 19|OH,Franklin,40.036,-83.017,
+Columbus Division of Fire Station 2 John W Nance Fire Station|OH,Franklin,39.954,-82.995,
+Columbus Division of Fire Station 20 Captain Pleasant Higgenbotham Fire Station|OH,Franklin,39.985,-82.933,
+Columbus Division of Fire Station 21|OH,Franklin,39.957,-82.910,
+Columbus Division of Fire Station 22|OH,Franklin,39.901,-82.987,
+Columbus Division of Fire Station 23|OH,Franklin,39.944,-82.877,
+Columbus Division of Fire Station 25|OH,Franklin,39.984,-83.025,
+Columbus Division of Fire Station 26|OH,Franklin,39.973,-83.148,
+Columbus Division of Fire Station 27|OH,Franklin,40.111,-83.065,
+Columbus Division of Fire Station 28|OH,Franklin,40.034,-82.909,
+Columbus Division of Fire Station 29|OH,Franklin,40.081,-82.878,
+Columbus Division of Fire Station 30|OH,Franklin,40.026,-83.113,
+Columbus Division of Fire Station 31|OH,Franklin,39.911,-83.135,
+Columbus Division of Fire Station 32|OH,Franklin,39.907,-82.825,
+Columbus Division of Fire Station 33|OH,Delaware,40.136,-82.996,
+Columbus Division of Fire Station 34|OH,Franklin,40.069,-83.150,
+Columbus Division of Fire Station 4|OH,Franklin,39.912,-82.908,
+Columbus Division of Fire Station 5|OH,Franklin,39.976,-82.837,
+Columbus Division of Fire Station 6|OH,Franklin,40.088,-82.960,
+Columbus Division of Fire Station 7|OH,Franklin,39.992,-83.004,
+Columbus Division of Fire Station 8|OH,Franklin,39.969,-82.968,
+Columbus Division of Fire Training Bureau|OH,Franklin,39.888,-82.990,
+Columbus Division of Police|OH,Franklin,39.964,-83.004,
+Columbus Dry Gulch Club Lake|IL,Adams,39.994,-91.108,l
+Columbus Dry Gulch Club Lake Dam|IL,Adams,39.995,-91.107,d
+Columbus Eastwood Seventh Day Adventist Church|OH,Franklin,39.967,-82.905,c
+Columbus Elementary School|CA,Los Angeles,34.153,-118.263,s;CT,Fairfield,41.094,-73.420,s;IA,Lucas,41.014,-93.312,s;IL,Cook,41.836,-87.759,s;IL,Cook,41.900,-87.681,s;IL,Madison,38.816,-89.956,s;IN,Lake,41.640,-87.464,s;MN,Anoka,45.284,-93.049,s;MN,Washington,45.284,-92.049,s;MT,Stillwater,45.640,-109.257,s;NJ,Bergen,40.813,-74.113,s;NJ,Bergen,40.879,-74.108,s;NJ,Bergen,40.883,-74.089,s;NJ,Middlesex,40.574,-74.222,s;NM,Luna,31.828,-107.640,s;NY,Westchester,40.910,-73.798,s;OK,Tulsa,36.124,-95.858,s;OR,Yamhill,45.200,-123.217,s;SC,Dillon,34.332,-79.169,s;TX,Colorado,29.704,-96.542,s;WI,Columbia,43.336,-89.021,s;WI,Kenosha,42.576,-87.840,s;WI,Outagamie,44.270,-88.406,s
+Columbus Enterprise Baptist Church|OH,Franklin,39.915,-82.969,c
+Columbus Enterprise School|OK,Oklahoma,35.441,-97.547,s
+Columbus Evangelical Church|MT,Stillwater,45.640,-109.260,c
+Columbus Family Academy|CT,New Haven,41.309,-72.899,s
+Columbus Family Eye Care Center|NE,Platte,41.439,-97.352,h
+Columbus Family Practice Association|NE,Platte,41.442,-97.373,h
+Columbus Fire Department|AR,Hempstead,33.776,-93.820,;KS,Cherokee,37.171,-94.839,;KY,Hickman,36.758,-89.103,;NC,Polk,35.252,-82.196,;NE,Platte,41.431,-97.359,;WI,Columbia,43.338,-89.016,
+Columbus Fire Department Station 1|IN,Bartholomew,39.210,-85.922,;MS,Lowndes,33.494,-88.425,
+Columbus Fire Department Station 2|IN,Bartholomew,39.254,-85.898,;MS,Lowndes,33.515,-88.405,
+Columbus Fire Department Station 3|IN,Bartholomew,39.197,-85.895,;MS,Lowndes,33.528,-88.433,
+Columbus Fire Department Station 4|IN,Bartholomew,39.224,-85.868,;MS,Lowndes,33.493,-88.381,
+Columbus Fire Department Station 5|IN,Bartholomew,39.195,-85.969,;MS,Lowndes,33.506,-88.364,
+Columbus Fire Department Station 6|IN,Bartholomew,39.135,-85.941,
+Columbus Fire Department and Emergency Medical Services Station 1|GA,Muscogee,32.465,-84.990,
+Columbus Fire Department and Emergency Medical Services Station 10|GA,Muscogee,32.426,-84.945,
+Columbus Fire Department and Emergency Medical Services Station 14|GA,Muscogee,32.582,-85.020,
+Columbus Fire Department and Emergency Medical Services Station 2|GA,Muscogee,32.489,-84.973,
+Columbus Fire Department and Emergency Medical Services Station 3|GA,Muscogee,32.569,-84.934,
+Columbus Fire Department and Emergency Medical Services Station 6|GA,Muscogee,32.468,-84.960,
+Columbus Fire Department and Emergency Medical Services Station 8|GA,Muscogee,32.529,-84.963,
+Columbus Fire Department and Emergency Medical Services Station 9|GA,Muscogee,32.486,-84.925,
+Columbus Fire Department and Emergency Services Station 7|GA,Muscogee,32.466,-84.901,
+Columbus Fire Protection District|ND,Burke,48.904,-102.780,
+Columbus Fire Station 24|OH,Franklin,40.060,-82.977,
+Columbus Fire Training Academy|OH,Franklin,39.887,-82.989,s
+Columbus Fire and EMS Department Station 15|GA,Muscogee,32.550,-84.725,
+Columbus Fire and Emergency Medical Services Station 11|GA,Muscogee,32.524,-84.916,
+Columbus Fire and Emergency Medical Services Station 4|GA,Muscogee,32.448,-84.929,
+Columbus Fire and Emergency Medical Services Station 5|GA,Muscogee,32.542,-84.840,
+Columbus Fire and Emergency Medical Services raining and Logistics|GA,Muscogee,32.482,-84.989,
+Columbus First Freewill Baptist Church|OH,Franklin,39.984,-83.003,c
+Columbus Foot Clinic|NE,Platte,41.429,-97.361,h
+Columbus Green|CT,Hartford,41.761,-72.682,p
+Columbus Grove Elementary School|OH,Putnam,40.922,-84.057,s
+Columbus Grove Emergency Medical Services|OH,Putnam,40.916,-84.060,
+Columbus Grove Fire Department Station 2|OH,Putnam,40.919,-84.056,
+Columbus Grove High School|OH,Putnam,40.922,-84.056,s
+Columbus Grove Middle School|OH,Putnam,40.922,-84.056,s
+Columbus Grove Police Department|OH,Putnam,40.919,-84.056,
+Columbus Grove Volunteer Fire Department Station 20|OH,Putnam,40.920,-84.059,
+Columbus Hall|OH,Franklin,39.970,-82.986,;WI,Walworth,42.671,-88.545,
+Columbus Health Center|MT,Cascade,47.489,-111.299,h
+Columbus Heliport|NM,Luna,31.785,-107.621,a;OH,Franklin,39.983,-83.024,a
+Columbus High School|AR,Hempstead,33.770,-93.779,s;MT,Stillwater,45.643,-109.255,s;NE,Platte,41.442,-97.355,s;SC,Dillon,34.330,-79.169,s;WI,Columbia,43.327,-89.020,s
+Columbus Hill|NY,Chenango,42.735,-75.401,m;TN,Jackson,36.385,-85.626,m
+Columbus Hill School|TN,Jackson,36.385,-85.624,sx
+Columbus Historic District|GA,Muscogee,32.459,-84.991,p
+Columbus Historical Marker|MT,Stillwater,45.644,-109.252,p
+Columbus Historical Museum|NM,Luna,31.828,-107.640,
+Columbus Hospital|IL,Cook,41.930,-87.639,hx;NJ,Essex,40.773,-74.187,h
+Columbus Hospital Heliport|MT,Cascade,47.488,-111.297,a;TX,Colorado,29.695,-96.544,a
+Columbus Industrial Park|KS,Cherokee,37.165,-94.832,
+Columbus Intermediate School|OH,Cuyahoga,41.402,-81.512,s
+Columbus Island|ME,Washington,45.235,-67.859,i;MS,Lowndes,33.482,-88.435,ix
+Columbus Junction|IA,Louisa,41.279,-91.360,
+Columbus Junction City Hall|IA,Louisa,41.280,-91.362,
+Columbus Junction Family Dental Center|IA,Louisa,41.280,-91.361,h
+Columbus Junction Fire and Rescue Department|IA,Louisa,41.280,-91.356,
+Columbus Junction Medical Clinic|IA,Louisa,41.280,-91.361,h
+Columbus Junction Police Department|IA,Louisa,41.279,-91.362,
+Columbus Junction Public Library|IA,Louisa,41.276,-91.362,
+Columbus Junior High School|OH,Ashtabula,41.895,-80.787,s
+Columbus Junior Theatre|OH,Franklin,39.973,-83.004,
+Columbus Lake|AR,Arkansas,34.193,-91.113,l;MN,Anoka,45.247,-93.054,l;MS,Lowndes,33.542,-88.508,l;PA,Bucks,40.287,-75.233,lx;WI,Crawford,43.327,-91.107,l;WI,Oneida,45.837,-89.253,l
+Columbus Limestone Quarry|OH,Franklin,39.895,-83.018,n
+Columbus Lock and Dam|MS,Lowndes,33.518,-88.488,d
+Columbus Loup River Bridge|NE,Platte,41.417,-97.368,r
+Columbus Manor|NE,Platte,41.443,-97.376,h
+Columbus Manor Park|IL,Cook,41.714,-87.768,p
+Columbus Manor School|IL,Cook,41.716,-87.768,s
+Columbus Market Place Shopping Center|GA,Muscogee,32.518,-84.958,
+Columbus McCourt Cemetery|WV,Webster,38.576,-80.487,g
+Columbus Medical Center|NE,Platte,41.431,-97.362,h
+Columbus Memorial|IL,Cook,41.868,-87.620,
+Columbus Memorial Park|MA,Middlesex,42.401,-71.101,p
+Columbus Mennonite Church|OH,Franklin,40.033,-83.015,c
+Columbus Middle School|CA,Los Angeles,34.211,-118.612,s;NE,Platte,41.433,-97.358,s;PA,Allegheny,40.460,-80.016,s;WI,Columbia,43.337,-89.019,s
+Columbus Mill Pond|WI,Columbia,43.337,-89.010,l
+Columbus Mill and Mining Company Mill|NV,Esmeralda,38.110,-118.019,x
+Columbus Mine|CA,Tuolumne,37.983,-120.249,n;CO,Boulder,40.066,-105.399,n;CO,Chaffee,38.572,-106.329,n;CO,Clear Creek,39.696,-105.724,n;CO,La Plata,37.428,-108.017,n;CO,San Juan,37.933,-107.571,n;MT,Madison,45.530,-111.764,n;NV,Esmeralda,37.797,-117.693,n;NV,Mineral,38.155,-118.100,n;SD,Lawrence,44.555,-103.774,nx;WY,Johnson,43.730,-106.039,n
+Columbus Motor Speedway|OH,Franklin,39.886,-82.944,
+Columbus Mountain|CO,Routt,40.880,-107.192,m;ME,Piscataquis,45.449,-69.269,m
+Columbus Municipal Airport|IN,Bartholomew,39.255,-85.896,a;ND,Burke,48.900,-102.788,a;NE,Platte,41.444,-97.343,a;NM,Luna,31.809,-107.656,a
+Columbus Municipal Building|OH,Fairfield,39.898,-82.541,
+Columbus Municipal Nursery|OH,Franklin,39.816,-83.003,
+Columbus Museum|KS,Cherokee,37.170,-94.838,
+Columbus Museum of Art|OH,Franklin,39.964,-82.988,
+Columbus Music Academy|OH,Franklin,40.061,-82.986,c
+Columbus Music Hall|OH,Franklin,39.964,-82.981,
+Columbus Near East Side Historic District|OH,Franklin,39.963,-82.967,p
+Columbus North High School|IN,Bartholomew,39.225,-85.911,s
+Columbus Otolaryngology Clinic|NE,Platte,41.446,-97.349,h
+Columbus Park|CA,Santa Clara,37.344,-121.908,p;CO,Denver,39.770,-105.005,p;CT,Hartford,41.729,-72.671,p;CT,New Haven,41.303,-72.927,p;CT,New Haven,41.544,-72.809,p;CT,New London,41.347,-72.101,p;FL,Duval,30.268,-81.709,p;IA,Polk,41.572,-93.614,p;IL,Cook,41.834,-87.761,p;IL,Cook,41.873,-87.769,p;IN,Lake,41.565,-87.280,p;MA,Worcester,42.254,-71.840,p;MT,Flathead,48.372,-114.182,p;NE,Douglas,41.246,-95.946,p;NJ,Bergen,40.869,-74.045,p;NJ,Hudson,40.748,-74.033,p;NJ,Hudson,40.749,-74.033,p;NJ,Hudson,40.784,-74.009,p;NJ,Middlesex,40.529,-74.288,p;NJ,Middlesex,40.580,-74.447,p;NM,Bernalillo,35.139,-106.656,p;NY,Kings,40.693,-73.990,p;NY,New York,40.715,-74.000,p;NY,Westchester,40.929,-73.892,p;NY,Westchester,40.954,-73.737,p;NY,Westchester,40.994,-73.661,p;OH,Lorain,41.445,-82.211,p;PA,Erie,42.115,-80.094,p;TX,Bexar,29.430,-98.499,p;WI,Fond du Lac,43.595,-88.270,p;WI,Kenosha,42.586,-87.833,p;WI,Milwaukee,43.102,-88.003,p
+Columbus Park Elementary School|MA,Worcester,42.253,-71.833,s
+Columbus Park Towers|NY,New York,40.791,-73.969,
+Columbus Peak|AZ,Maricopa,33.270,-113.301,m;WY,Sheridan,44.926,-107.395,m
+Columbus Pit|OH,Franklin,39.911,-83.028,n
+Columbus Place|MA,Suffolk,42.337,-71.085,
+Columbus Plaza|DC,District of Columbia,38.897,-77.006,p;FL,Hillsborough,27.964,-82.401,;IL,Cook,41.888,-87.621,
+Columbus Plaza Shopping Center|CT,Hartford,41.666,-72.776,
+Columbus Police Department|GA,Muscogee,32.464,-84.985,;IN,Bartholomew,39.200,-85.920,;KS,Cherokee,37.170,-94.840,;MT,Stillwater,45.639,-109.254,;NC,Polk,35.250,-82.198,;NE,Platte,41.430,-97.358,;NM,Luna,31.831,-107.640,;TX,Colorado,29.705,-96.542,;WI,Columbia,43.338,-89.015,
+Columbus Police Department Northside Precinct|GA,Muscogee,32.539,-84.845,
+Columbus Police Department Southside Precinct|GA,Muscogee,32.426,-84.946,
+Columbus Polie Academy|OH,Franklin,39.975,-83.081,s
+Columbus Powell Elementary School|TN,Washington,36.315,-82.345,s
+Columbus Preparatory Academy|OH,Franklin,39.985,-83.095,s
+Columbus Presbyterian Church Graveyard|NC,Polk,35.249,-82.198,g
+Columbus Primitive Baptist Church|OH,Franklin,39.897,-82.983,c
+Columbus Public Library|KS,Cherokee,37.172,-94.843,;NE,Platte,41.431,-97.359,;OH,Franklin,39.961,-82.990,
+Columbus Public School|NY,Oneida,43.206,-75.442,sx
+Columbus Public School Number 10|NY,Westchester,40.917,-73.838,s
+Columbus Public Works Department|KS,Cherokee,37.177,-94.843,
+Columbus Races Thoroughbred Track|NE,Platte,41.449,-97.334,p
+Columbus Raceway|MS,Lowndes,33.527,-88.288,p
+Columbus Regional Healthcare System Hospital|NC,Columbus,34.338,-78.694,h
+Columbus Regional Hospital|IN,Bartholomew,39.217,-85.895,h
+Columbus Regional Hospital Ambulance Service|IN,Bartholomew,39.227,-85.904,
+Columbus Regional Hospital Ambulance Service Station 3|IN,Bartholomew,39.186,-85.884,
+Columbus Rest Area|MT,Stillwater,45.644,-109.252,
+Columbus Riverfront Industrial Historic District|GA,Muscogee,32.497,-84.992,p
+Columbus Road Baptist Church|IL,Adams,39.940,-91.358,c
+Columbus Roberts Hall|GA,Bibb,32.831,-83.650,
+Columbus Rose Cemetery|OK,Atoka,34.391,-96.260,g
+Columbus Rural Fire Department|MT,Stillwater,45.636,-109.247,
+Columbus School|CT,Fairfield,41.169,-73.195,s;CT,New Haven,41.306,-72.917,s;IL,Fayette,38.814,-89.241,sx;IL,LaSalle,41.352,-88.836,sx;IN,Lake,41.565,-87.279,s;KS,Doniphan,39.855,-94.966,s;MA,Middlesex,42.393,-71.103,s;MD,Baltimore (city),39.313,-76.590,s;MI,Berrien,42.103,-86.449,s;MI,Wayne,42.428,-82.963,s;NJ,Union,40.654,-74.334,s;NY,Dutchess,41.704,-73.934,s;NY,Westchester,41.109,-73.774,s;PA,Erie,42.114,-80.094,s;PA,Lackawanna,41.476,-75.607,s;PA,Northampton,40.879,-75.217,s;UT,Salt Lake,40.716,-111.877,s;WI,Barron,45.360,-91.970,sx;WI,Marinette,44.991,-87.634,sx
+Columbus School for Girls|OH,Franklin,39.968,-82.939,s
+Columbus School of Law|DC,District of Columbia,38.958,-76.999,s
+Columbus Secondary School|IA,Louisa,41.270,-91.367,s
+Columbus Sewage Lagoon Dam|MS,Lowndes,33.480,-88.405,d
+Columbus Sewer Treatment Plant|KS,Cherokee,37.151,-94.826,
+Columbus Shopping Center|IN,Allen,39.221,-85.885,
+Columbus Southwest Airport|OH,Franklin,39.914,-83.186,a
+Columbus Spanish Immersion Academy|OH,Franklin,40.052,-82.960,s
+Columbus Square|CA,San Joaquin,37.943,-121.294,p;GA,McIntosh,31.371,-81.431,p;MO,Jackson,39.109,-94.575,;NY,Bronx,40.858,-73.888,p;RI,Providence,41.796,-71.426,p
+Columbus Square Park|MO,St. Louis (city),38.636,-90.193,p
+Columbus Square Shopping Center|GA,Muscogee,32.477,-84.945,;OH,Franklin,40.087,-82.949,
+Columbus State Community College|OH,Franklin,39.969,-82.987,s
+Columbus State School|OH,Franklin,39.953,-83.045,s
+Columbus State University|GA,Muscogee,32.502,-84.942,s
+Columbus Station|MI,St. Clair,42.882,-82.662,
+Columbus Statue Park|FL,Hillsborough,27.941,-82.459,p
+Columbus Stockyards Airport|NM,Luna,31.785,-107.641,ax
+Columbus Street Historic District|OH,Franklin,39.841,-82.804,p
+Columbus Tank|NM,Chaves,33.758,-104.866,l
+Columbus Temple|OH,Franklin,39.940,-83.059,c
+Columbus Tower|CA,San Francisco,37.796,-122.405,
+Columbus Township Cemetery|MI,Luce,46.332,-85.687,g
+Columbus Township Park|MI,Luce,46.339,-85.690,p
+Columbus Township Volunteer Fire Department|MI,Luce,46.330,-85.677,
+Columbus Traditional Academy|PA,Allegheny,40.458,-80.016,s
+Columbus Transitional Center|GA,Muscogee,32.495,-84.869,
+Columbus Triangle|NY,Queens,40.770,-73.918,p
+Columbus Tunnel|UT,Juab,39.897,-112.109,n
+Columbus Tustin Middle School|CA,Orange,33.751,-117.819,s
+Columbus Tustin Park|CA,Orange,33.749,-117.821,p
+Columbus Unified High School|KS,Cherokee,37.170,-94.849,s
+Columbus Village Library|NM,Luna,31.828,-107.640,
+Columbus Volunteer Fire Department|MT,Stillwater,45.636,-109.247,;NM,Luna,31.827,-107.637,;PA,Warren,41.941,-79.582,;TX,Colorado,29.706,-96.542,
+Columbus Wastewater Treatment Plant|WI,Dodge,43.328,-89.009,
+Columbus Weather Station|NM,Luna,31.828,-107.640,
+Columbus West Industrial Park|OH,Franklin,39.973,-83.107,
+Columbus Worship Center|OH,Franklin,39.986,-83.006,c
+Columbus Youth Ballet Academy|OH,Franklin,40.066,-83.019,s
+Columbus Zoo|OH,Delaware,40.156,-83.122,p
+Columbus and Southern Ohio Electric Company Ash Pond|OH,Athens,39.387,-82.179,l
+Columbus and Southern Ohio Electric Company Ash Pond Dam|OH,Athens,39.388,-82.178,d
+Columbus and Southern Pond 0116-00|OH,Coshocton,40.182,-81.785,l
+Columbus-Belmont State Park|KY,Hickman,36.766,-89.111,p
+Columbus-Lowndes County Airport|MS,Lowndes,33.465,-88.382,a
+Columbus-Lowndes Industrial Park North|MS,Lowndes,33.533,-88.436,
+Columbus-Lowndes Industrial Park South|MS,Lowndes,33.483,-88.383,
+Columiba High School|IL,Monroe,38.447,-90.216,s
+Columkill Cemetery|SD,Clay,43.064,-97.083,g
+Colusa|KS,Haskell,37.663,-100.671,x;NM,Santa Fe,35.239,-106.207,n
+Colusa By-Pass|CA,Colusa,39.233,-121.982,
+Colusa Carnegie Library|CA,Colusa,39.214,-122.009,
+Colusa Cemetery|KS,Haskell,37.663,-100.657,g
+Colusa Cemetery District|CA,Colusa,39.211,-122.031,g
+Colusa County Airport|CA,Colusa,39.181,-121.994,a
+Colusa County Fairgrounds|CA,Colusa,39.203,-122.019,p
+Colusa County Sheriff's Office|CA,Colusa,39.206,-122.003,
+Colusa Fire Department|CA,Colusa,39.215,-122.012,
+Colusa Golf and Country Club|CA,Colusa,39.193,-122.001,
+Colusa Gun Club|CA,Colusa,39.233,-122.116,
+Colusa High School|CA,Colusa,39.201,-122.020,s
+Colusa Levee Scenic Park|CA,Colusa,39.216,-122.012,p
+Colusa National Wildlife Refuge|CA,Colusa,39.155,-122.046,p
+Colusa Police Department|CA,Colusa,39.214,-122.010,
+Colusa Regional Medical Center|CA,Colusa,39.206,-122.001,h
+Colusa Shooting Club|CA,Colusa,39.231,-121.941,
+Colusa Weir|CA,Colusa,39.234,-121.995,d
+Colusa Weir Recreation Area|CA,Colusa,39.233,-121.997,p
+Colusa-Sacramento River State Recreation Area|CA,Colusa,39.221,-122.014,p

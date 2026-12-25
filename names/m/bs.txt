@@ -1,0 +1,39 @@
+B S Mesa|NM,Rio Arriba,36.493,-107.323,m
+B S Ranch Airport|MO,McDonald,36.602,-94.359,a
+B S Tunnel Mine|MT,Park,45.032,-110.595,n
+B S and W Volunteer Fire Department|AL,Butler,31.768,-86.728,
+B Schmidt Ranch|NE,McPherson,41.539,-100.900,
+B School|ME,Aroostook,46.194,-67.917,s
+B Schuh Dam|SD,Dewey,45.357,-101.420,d
+B Seventeen-Eighteen Mine|WY,Fremont,42.316,-107.766,n
+B Shaft|NM,Grant,32.640,-108.368,nx
+B Shaw Number 1 Dam|MT,Petroleum,46.985,-107.936,d
+B Silverman Dam|SD,Ziebach,45.150,-101.552,d
+B Smith Ranch|AZ,Cochise,31.947,-110.395,
+B Standbro Ranch|OR,Grant,44.453,-118.681,
+B Stoeser Ranch|SD,Stanley,44.430,-101.136,;SD,Stanley,44.471,-101.100,
+B Street Community Garden|NY,New York,40.724,-73.982,p
+B Street Mini Park|UT,Salt Lake,40.773,-111.882,p
+B Street Pier|CA,San Diego,32.717,-117.175,
+B and S Farm|WI,Chippewa,44.959,-91.390,
+B and S Farms Airfield|MO,McDonald,36.640,-94.493,a
+B and S Landing|LA,Caddo,32.326,-93.718,
+B and S Trail|PA,Potter,41.708,-77.791,t
+B and S Ultralight Airport|TX,Galveston,29.496,-94.950,a
+B and S Warehouse Heliport|TX,Houston,29.722,-95.522,a
+B-Storage Tank|NM,Eddy,32.326,-104.774,l
+BS Canyon Trail|NM,Catron,33.458,-108.680,t
+BS Gap|AZ,Graham,33.576,-109.595,w
+BS Kincheloe Number 1 Dam|MT,Rosebud,46.845,-107.674,d
+BS Kincheloe Number 3 Dam|MT,Rosebud,46.785,-107.774,d
+BS Kincheloe Number 5 Dam|MT,Rosebud,46.662,-107.697,d
+BS Kincheloe Number 6 Dam|MT,Rosebud,46.657,-107.777,d
+BS Kincheloe Number 7 Dam|MT,Rosebud,46.647,-107.729,d
+BS Tank|AZ,Coconino,35.565,-111.920,l;AZ,Graham,33.541,-109.608,l;NM,Rio Arriba,36.536,-107.263,l
+BSA Camp Timberwolf|CA,Plumas,39.902,-121.211,
+BSA Dam|SD,Pennington,43.898,-103.732,d
+BSA Monument|CA,Los Angeles,34.359,-117.764,p
+BSA-Muskingum Valley Council Lake|OH,Coshocton,40.201,-81.859,l
+BSK Mine|AZ,Pima,32.429,-111.548,n
+BSO Public Safety Helistop|FL,Broward,26.125,-80.179,ax
+Bs Kincheloe Dam|MT,Rosebud,46.818,-107.677,d

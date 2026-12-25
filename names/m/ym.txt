@@ -1,0 +1,55 @@
+Y M C A Camp|CA,Los Angeles,34.396,-117.731,;VA,Virginia Beach (city),36.912,-76.112,
+Y M C A Mountain|CO,Fremont,38.426,-105.287,m
+Y Meadow Dam|CA,Tuolumne,38.191,-119.831,d
+Y Meadows Dam|CA,Tuolumne,38.192,-119.831,d
+Y Meadows Reservoir|CA,Tuolumne,38.194,-119.828,l
+Y Motel and RV Park|NE,York,40.901,-97.597,
+Y Mountain|UT,Utah,40.256,-111.607,m
+YM - YWHA of Raritan Valley Nursery School|NJ,Middlesex,40.497,-74.436,s
+YMCA|CT,Fairfield,41.058,-73.500,;CT,Hartford,41.669,-72.786,;CT,Hartford,41.682,-72.855,;CT,Hartford,41.766,-72.679,;DC,District of Columbia,38.919,-77.031,;IN,Lake,41.414,-87.366,;MA,Berkshire,42.697,-73.138,;MA,Hampden,42.100,-72.587,;MA,Hampden,42.107,-72.587,;MA,Hampden,42.110,-72.593,;MA,Hampden,42.208,-72.616,;MA,Middlesex,42.282,-71.433,;MA,Middlesex,42.367,-71.106,;MA,Middlesex,42.505,-71.072,;MD,Montgomery,39.171,-77.207,;NC,Forsyth,36.097,-80.261,;NC,Henderson,35.318,-82.463,;NC,Rowan,35.673,-80.472,p;OH,Franklin,39.970,-82.957,;OR,Multnomah,45.503,-122.682,;PA,Berks,40.337,-75.925,;PA,Berks,40.341,-75.637,;RI,Washington,41.371,-71.828,;TX,Fort Bend,29.582,-95.573,;VA,Arlington,38.887,-77.102,;VA,Fairfax,38.840,-77.261,;WA,Island,48.288,-122.651,
+YMCA Annex|RI,Bristol,41.666,-71.275,
+YMCA Boone Camp|KY,Jessamine,37.846,-84.465,x
+YMCA Building|ME,Hancock,44.387,-68.207,;ME,Knox,44.206,-69.062,;ME,Lincoln,43.866,-69.628,;ME,Piscataquis,45.191,-69.236,;NH,Rockingham,43.076,-70.760,
+YMCA Camp|AZ,Gila,33.842,-110.958,;CT,New Haven,41.422,-72.804,;CT,New London,41.514,-71.927,;MA,Berkshire,42.075,-73.237,;MA,Bristol,41.866,-71.265,;MA,Essex,42.514,-70.816,;MA,Essex,42.568,-70.864,;MA,Essex,42.636,-70.702,;ME,Lincoln,43.876,-69.652,;MI,Antrim,45.049,-85.312,;MN,Pine,46.379,-92.777,;NH,Merrimack,43.255,-71.620,;NM,Torrance,35.038,-106.188,;NY,Onondaga,43.003,-76.016,;OH,Geauga,41.350,-81.335,;OH,Harrison,40.263,-81.237,;OH,Stark,40.721,-81.176,;PA,Berks,40.303,-76.091,;PA,Huntingdon,40.308,-78.183,;UT,Summit,40.580,-111.037,p
+YMCA Camp Child|MT,Powell,46.524,-112.393,
+YMCA Camp Classen Number 1 Dam|OK,Murray,34.462,-97.154,d
+YMCA Camp Classen Number 1 Reservoir|OK,Murray,34.462,-97.154,l
+YMCA Camp Classen Number 2 Dam|OK,Murray,34.458,-97.164,d
+YMCA Camp Classen Number 2 Reservoir|OK,Murray,34.458,-97.164,l
+YMCA Camp Immokalee|FL,Clay,29.808,-82.025,
+YMCA Camp Lake|IL,St. Clair,38.481,-90.022,l
+YMCA Camp Lake Dam|IL,St. Clair,38.480,-90.022,d
+YMCA Center for Child Care|MA,Worcester,42.320,-71.641,s
+YMCA Child Development Center|LA,St. Tammany,30.478,-90.100,s
+YMCA Dam|PA,Carbon,41.403,-75.658,d;PA,Carbon,41.403,-75.658,l;PA,Pike,41.109,-75.029,d
+YMCA Day Camp|MA,Worcester,42.522,-71.682,
+YMCA Everett Branch|WA,Snohomish,47.981,-122.206,
+YMCA Happy Kids Pre School|WV,Raleigh,37.777,-81.187,s
+YMCA Harris Field|FL,Miami-Dade,25.476,-80.463,
+YMCA International|FL,Miami-Dade,25.769,-80.222,
+YMCA Meeting Waters Day Camp|VT,Windsor,43.258,-72.440,
+YMCA Nursery School|RI,Washington,41.371,-71.828,s
+YMCA Park|CT,Fairfield,41.184,-73.154,p;NC,Wilkes,36.168,-81.129,p;NE,Scotts Bluff,41.852,-103.662,p;OR,Jackson,42.188,-122.672,p;TX,Dallas,32.827,-96.975,p
+YMCA Pond|CT,Middlesex,41.485,-72.651,l;CT,New London,41.395,-72.066,l
+YMCA Pond Dam|CT,Middlesex,41.485,-72.651,d;CT,New London,41.395,-72.066,d
+YMCA Preschool and Kindergarten|VT,Chittenden,44.477,-73.210,s
+YMCA Service Learning Academy|MI,Wayne,42.429,-83.255,s
+YMCA Shoreline Family Enrichment Center|WA,King,47.756,-122.315,
+YMCA Silver Spring Community Branch Park|MD,Montgomery,39.092,-77.056,p
+YMCA Spirit Park|NE,Lancaster,40.813,-96.605,p
+YMCA Sports Park|GA,Dougherty,31.585,-84.274,p
+YMCA Tatum Park|FL,Miami-Dade,25.462,-80.481,
+YMCA Veterans|VA,Arlington,38.850,-77.084,
+YMCA West Seattle Branch|WA,King,47.563,-122.378,
+YMCA Wright Park|NE,Lancaster,40.771,-96.731,p
+YMCA Young Leaders Academy|WI,Milwaukee,43.061,-87.929,s
+YMCA Youth Activities Center|MS,Jackson,30.415,-88.799,
+YMCA and YWCA of Rome|NY,Oneida,43.219,-75.457,
+YMCA of Beaver County|PA,Beaver,40.736,-80.315,
+YMCA of Greater Miami|FL,Miami-Dade,25.891,-80.174,
+YMCA of Greater Pittsburgh|PA,Allegheny,40.468,-79.825,;PA,Westmoreland,40.303,-79.541,
+YMCA of Greater San Antonio|TX,Bexar,29.537,-98.426,
+YMCA of Northern Rhode Preschool and Kindergarten|RI,Providence,42.006,-71.522,s
+YMCA of Portsmouth|VA,Portsmouth (city),36.852,-76.377,
+YMCA of South County|RI,Washington,41.451,-71.486,
+YMCA of Topeka Downtown Branch|KS,Shawnee,39.055,-95.676,

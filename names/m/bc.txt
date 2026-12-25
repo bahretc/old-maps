@@ -1,0 +1,31 @@
+B & C Airport|IL,LaSalle,41.593,-88.967,a
+B C Air Airport|NE,Madison,42.016,-97.582,a
+B C Bonner Lake Dam|MS,Pearl River,30.834,-89.508,d
+B C Campus Day School|MA,Middlesex,42.336,-71.171,s
+B C Cate Elementary School|NY,Schuyler,42.339,-76.841,s
+B C Charles Elementary School|VA,Newport News (city),37.094,-76.535,s
+B C Cobb Heliport|MI,Muskegon,43.255,-86.238,a
+B C Grant Baptist Church Cemetery|GA,Habersham,34.482,-83.581,g
+B C Haynie Elementary School|GA,Clayton,33.586,-84.353,s
+B C Massey Dam|AL,Crenshaw,31.835,-86.422,d
+B C O Camp|NM,Rio Arriba,36.309,-107.591,
+B C Prewitt Elementary School|AR,Desha,33.708,-91.449,s
+B C Rains High School|AL,Mobile,30.607,-88.074,s
+B C Rhyne Dam|AL,Lowndes,32.305,-86.812,d
+B C Rhyne Lake|AL,Lowndes,32.257,-86.736,l;AL,Lowndes,32.303,-86.812,l
+B C Rhyne Lake Dam|AL,Lowndes,32.257,-86.735,d
+B C Smith Lake Dam|AR,White,35.397,-91.475,d
+B Conway Lake Dam|MS,Perry,31.314,-89.060,d
+B Couger|TX,La Salle,28.326,-99.306,
+B Curtis Dam|SD,Dewey,45.137,-101.252,d
+B and C Farms|NY,Washington,43.404,-73.421,
+B and C Tungsten Mine|NV,Douglas,38.826,-119.614,n
+B.C. Tank|AZ,Navajo,34.301,-110.747,l
+BC Number 2 Mine|MT,Broadwater,46.344,-111.679,n
+BC Ranch Golf Club|AZ,Yavapai,34.630,-111.784,
+BC Tank|AZ,Apache,33.979,-109.390,l
+BC Tank Number 1|AZ,Apache,33.981,-109.395,l
+BCE Number 3959 Mine|MT,Meagher,46.624,-110.464,n
+BCLUW Elementary School|IA,Grundy,42.229,-92.870,s
+BCLUW High School|IA,Grundy,42.226,-92.867,s
+BCLUW Middle School|IA,Hardin,42.244,-93.068,s

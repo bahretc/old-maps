@@ -1,0 +1,255 @@
+H O Tharp Dam|MS,Humphreys,33.215,-90.535,d
+Hot Air Tank|AZ,Greenlee,33.481,-109.397,l
+Hot Air Trail Fifteen|AZ,Greenlee,33.482,-109.398,t
+Hot Bar Number 1 Dam|MT,Dawson,47.008,-104.506,d
+Hot Boy Mine|AZ,Pinal,32.742,-110.897,n
+Hot Cider Ski Trail|MI,Iron,46.030,-88.708,t
+Hot Coffee|MS,Covington,31.740,-89.456,
+Hot Coffee Volunteer Fire Department Station 1|MS,Covington,31.761,-89.527,
+Hot Coffee Volunteer Fire Department Station 2|MS,Covington,31.759,-89.438,
+Hot Creek Butte|NV,Nye,38.368,-115.164,m
+Hot Creek Campground|NV,Nye,38.388,-115.134,
+Hot Creek Interpretive Site|CA,Mono,37.661,-118.828,
+Hot Creek North Summit|NV,Nye,38.624,-116.290,m
+Hot Creek Pass|NV,Nye,38.602,-116.399,w
+Hot Creek Ranch|CA,Mono,37.644,-118.846,;NV,Nye,38.511,-116.343,
+Hot Creek State Fish Hatchery|CA,Mono,37.641,-118.857,
+Hot Creek Stock Driveway|CO,Conejos,37.347,-106.451,t;CO,Mineral,37.453,-106.713,t
+Hot Dog Mine|CO,Montrose,38.409,-108.939,n
+Hot Flash Ski Trail|MI,Emmet,45.459,-84.906,t
+Hot House Pond|RI,Washington,41.410,-71.543,l
+Hot House School|GA,Fannin,34.934,-84.304,sx
+Hot Jack Lake|MI,Marquette,46.367,-87.996,l
+Hot Lake|NV,Elko,41.147,-116.735,l;NV,Humboldt,41.981,-118.702,l;WA,Okanogan,48.973,-119.477,l;WY,Teton,44.544,-110.789,l
+Hot Lake Reservoir|OR,Union,45.245,-117.963,l
+Hot Loop Tank|AZ,Yavapai,34.775,-111.720,l
+Hot Loop Trail|AZ,Yavapai,34.782,-111.715,t
+Hot Mountain|VA,Rappahannock,38.594,-78.299,m
+Hot Point|ID,Idaho,46.102,-115.600,m
+Hot Pond|ME,Penobscot,46.163,-68.566,l
+Hot Pot Shaft Mine|CO,Clear Creek,39.769,-105.541,n
+Hot Rock Mountain|AZ,Maricopa,33.584,-112.882,m
+Hot Rock Reservoir|OR,Malheur,43.429,-117.061,l
+Hot Rod Track|UT,Tooele,40.809,-113.811,
+Hot Short Mountain Trail|VA,Rappahannock,38.597,-78.306,t
+Hot Shot Headquarters|AZ,Coconino,35.287,-111.725,
+Hot Shot Mine|CO,Montrose,38.155,-108.849,n;CO,San Miguel,38.152,-108.861,n;SD,Custer,43.746,-103.514,n
+Hot Spot Mines|NM,Socorro,34.317,-107.408,n
+Hot Spot School|KY,Letcher,37.129,-82.917,sx
+Hot Spot Tot Lot|NY,Kings,40.631,-73.957,p
+Hot Spring Campground|ID,Boise,44.062,-115.919,
+Hot Spring County Courthouse|AR,Hot Spring,34.363,-92.815,
+Hot Spring County Industrial Park|AR,Hot Spring,34.397,-92.822,
+Hot Spring County Library|AR,Hot Spring,34.364,-92.812,
+Hot Spring County Memorial Hospital Heliport|AR,Hot Spring,34.358,-92.789,a
+Hot Spring County Sheriff's Office|AR,Hot Spring,34.356,-92.809,
+Hot Spring Hill|NV,Eureka,39.561,-116.360,m
+Hot Spring Ranch|NV,Eureka,39.405,-116.348,
+Hot Springs|CO,Park,39.018,-105.795,;MT,Gallatin,45.667,-111.184,x;MT,Jefferson,46.199,-112.096,x;NV,Elko,41.647,-115.775,x;WA,King,47.205,-121.546,;WA,King,47.207,-121.557,
+Hot Springs Airport|MT,Sanders,47.615,-114.615,a;TX,Presidio,30.009,-104.665,a
+Hot Springs Ambulance|MT,Sanders,47.608,-114.670,
+Hot Springs Ambulance Service|SD,Fall River,43.426,-103.468,
+Hot Springs Bench|ID,Owyhee,42.315,-115.682,e
+Hot Springs Bible Church|MT,Sanders,47.607,-114.677,c
+Hot Springs Boating Site|OR,Deschutes,43.721,-121.198,
+Hot Springs Butte|NV,Elko,41.875,-115.652,m
+Hot Springs Campground|ID,Boise,44.062,-115.919,;OR,Lake,42.498,-119.691,x
+Hot Springs Canyon Pond|UT,Iron,38.102,-113.134,l
+Hot Springs Cemetery|ID,Owyhee,42.812,-115.730,g;OR,Wasco,44.851,-121.157,g
+Hot Springs Central Avenue Historical District|AR,Garland,34.516,-93.054,p
+Hot Springs City Hall|AR,Garland,34.510,-93.052,;SD,Fall River,43.433,-103.478,
+Hot Springs City Park|MT,Sanders,47.608,-114.668,p
+Hot Springs Club|CA,Santa Barbara,34.462,-119.639,
+Hot Springs Convalescent Center|MT,Sanders,47.610,-114.675,h
+Hot Springs Country Club|AR,Garland,34.480,-93.030,
+Hot Springs County Airport|WY,Hot Springs,43.717,-108.378,a
+Hot Springs County High School|WY,Hot Springs,43.650,-108.206,s
+Hot Springs County Memorial Hospital|WY,Hot Springs,43.648,-108.199,h
+Hot Springs County-Thermopolis Municipal Airport|WY,Hot Springs,43.664,-108.211,ax
+Hot Springs Creek Dam|CO,Gunnison,38.513,-106.542,d
+Hot Springs Creek Reservoir|ID,Elmore,43.113,-115.498,l
+Hot Springs Creek Trail|ID,Elmore,43.797,-115.260,t
+Hot Springs Dam Number One|AR,Garland,34.682,-93.009,d
+Hot Springs Dam Number Two|AR,Garland,34.670,-93.047,d
+Hot Springs Dam Site|NV,Humboldt,41.418,-117.376,
+Hot Springs Elementary School|CA,Tulare,35.881,-118.677,s;NC,Madison,35.892,-82.828,s;SD,Fall River,43.432,-103.485,s
+Hot Springs Fire Department|NC,Madison,35.893,-82.826,;SD,Fall River,43.431,-103.477,;SD,Fall River,43.431,-103.478,
+Hot Springs Fire Department - Station 3 - Park Avenue|AR,Garland,34.528,-93.051,
+Hot Springs Fire Department - Station 6 - Lakeshore Drive|AR,Garland,34.471,-93.072,
+Hot Springs Fire Department - Station 7 - Golf Links Road|AR,Garland,34.473,-93.025,
+Hot Springs Fire Department Central Station|AR,Garland,34.506,-93.052,
+Hot Springs Fire Department Station 4|AR,Garland,34.485,-93.095,
+Hot Springs High School|NM,Sierra,33.128,-107.253,s;SD,Fall River,43.430,-103.481,s
+Hot Springs Island|SD,Gregory,43.369,-99.113,ix
+Hot Springs Junior High School|AR,Garland,34.506,-93.053,s
+Hot Springs Landing|ID,Blaine,43.330,-114.400,
+Hot Springs Lookout|ID,Lemhi,45.320,-114.353,
+Hot Springs Medical Clinic|MT,Sanders,47.609,-114.672,h
+Hot Springs Middle School|AR,Garland,34.486,-93.074,s;SD,Fall River,43.431,-103.481,s
+Hot Springs Mountain|AR,Garland,34.518,-93.046,m;CA,San Diego,33.315,-116.580,m;NC,Madison,35.869,-82.817,m;NV,Douglas,39.066,-119.722,m
+Hot Springs Mountain Lookout|CA,San Diego,33.314,-116.583,
+Hot Springs Municipal Airport|SD,Fall River,43.369,-103.392,a
+Hot Springs National Cemetery|SD,Fall River,43.440,-103.472,g
+Hot Springs National Park|AR,Garland,34.511,-93.090,p
+Hot Springs Number Two Dam|ID,Elmore,43.082,-115.499,d
+Hot Springs Orphans Home|AR,Garland,34.497,-93.054,
+Hot Springs Pass|CA,Fresno,37.198,-118.995,w
+Hot Springs Peak|CA,Lassen,40.375,-120.121,m;NV,Humboldt,41.368,-117.432,m
+Hot Springs Peaks|UT,Iron,38.106,-113.156,m
+Hot Springs Point|ID,Idaho,46.477,-114.840,m;NV,Eureka,40.402,-116.514,m;NV,Lander,40.001,-116.700,m
+Hot Springs Point Mine|NV,Eureka,40.401,-116.517,n
+Hot Springs Police Department|AR,Garland,34.505,-93.048,;MT,Sanders,47.608,-114.670,;SD,Fall River,43.432,-103.477,
+Hot Springs Presbyterian Church|VA,Bath,37.995,-79.833,c
+Hot Springs Public Library|SD,Fall River,43.422,-103.476,
+Hot Springs Public Schools|MT,Sanders,47.608,-114.664,s
+Hot Springs Pueblo Historic Site|NM,Sandoval,35.828,-106.644,
+Hot Springs Ranch|CA,Sonoma,38.791,-123.116,;ID,Blaine,43.333,-113.918,;NV,Eureka,40.004,-116.562,;NV,Humboldt,40.761,-117.482,;NV,Humboldt,41.049,-117.097,;NV,Humboldt,41.421,-117.429,;NV,Lander,40.184,-117.101,;NV,Pershing,40.603,-117.661,
+Hot Springs Ranger Station|CA,Tulare,35.887,-118.646,
+Hot Springs Recreation Site|OR,Deschutes,43.717,-121.201,
+Hot Springs Rehabilitation Center|AR,Garland,34.513,-93.053,
+Hot Springs Rehabilitation Center Hospital|AR,Garland,34.512,-93.053,h
+Hot Springs Relay Station|NV,Churchill,39.767,-118.843,
+Hot Springs Reservoir|AR,Garland,34.573,-93.093,l;CO,Gunnison,38.512,-106.538,l
+Hot Springs State Park|WY,Hot Springs,43.655,-108.199,p
+Hot Springs Station|NV,Pershing,40.777,-118.897,
+Hot Springs Substation|MT,Sanders,47.578,-114.628,
+Hot Springs Tank|AZ,Graham,33.012,-109.875,l
+Hot Springs Town-County Library|MT,Sanders,47.608,-114.670,
+Hot Springs Trail|CA,Alpine,38.698,-119.840,t;CA,Monterey,36.221,-121.552,t;ID,Lemhi,45.301,-114.344,tx
+Hot Springs Village Emergency Medical Services|AR,Garland,34.673,-93.032,
+Hot Springs Village Fire Department Cortez Station|AR,Saline,34.671,-92.963,
+Hot Springs Village Fire Department Desoto Station|AR,Garland,34.674,-93.033,
+Hot Springs Village Fire Department Station 3|AR,Garland,34.635,-92.889,
+Hot Springs Village Police Department|AR,Garland,34.674,-93.034,
+Hot Springs Volunteer Fire Department|MT,Sanders,47.608,-114.670,;VA,Bath,38.001,-79.834,
+Hot Springs Volunteer Rescue Squad|VA,Bath,38.001,-79.834,
+Hot Springs Well|NM,Grant,32.790,-107.793,l
+Hot Springs World Class High School|AR,Garland,34.476,-93.070,s
+Hot Spur|AL,Shelby,33.425,-86.401,x
+Hot Stuff Mine|UT,Utah,40.018,-112.170,n
+Hot Sulphur Springs - Parshall Fire Protection District Station 1|CO,Grand,40.074,-106.098,
+Hot Sulphur Springs Cemetery|CO,Grand,40.073,-106.086,g
+Hot Sulphur State Wildlife Area|CO,Grand,40.044,-106.123,p
+Hot T Camp|CO,Ouray,38.204,-107.916,
+Hot Tamale Peak|AZ,Pinal,33.221,-110.961,m
+Hot Tank|AZ,Coconino,35.567,-111.900,l
+Hot Water Pond|NY,Suffolk,40.861,-72.772,l
+Hot Water School|MO,Bates,38.268,-94.532,sx
+Hot Waters Marina|OH,Lorain,41.471,-82.185,
+Hot Well|NM,Otero,32.004,-106.134,
+Hot Wells|TX,Hudspeth,31.009,-105.018,
+Hot Wells Baptist Church|TX,Bexar,29.369,-98.466,c
+Hotaling|CA,Placer,38.989,-121.074,
+Hotchkiss Bridge|GA,Lowndes,30.936,-83.049,r
+Hotchkiss Cemetery|MI,Calhoun,42.319,-84.987,g
+Hotchkiss Community United Methodist Church|CO,Delta,38.800,-107.720,c
+Hotchkiss Cove|CT,New Haven,41.262,-72.782,b
+Hotchkiss Field|CT,New Haven,41.511,-72.984,p
+Hotchkiss Fire Department - Delta County Fire Protection District 4|CO,Delta,38.798,-107.722,
+Hotchkiss Grove Beach|CT,New Haven,41.265,-72.787,e
+Hotchkiss Hall|CA,Los Angeles,34.382,-118.520,;IL,Lake,42.250,-87.827,
+Hotchkiss Hill|CA,El Dorado,38.913,-120.814,m;CA,Placer,39.006,-120.978,m
+Hotchkiss House|CT,New Haven,41.512,-72.984,
+Hotchkiss K - 8 School|CO,Delta,38.801,-107.715,s
+Hotchkiss Landing|MO,New Madrid,36.503,-89.474,
+Hotchkiss Library of Sharon|CT,Litchfield,41.879,-73.476,
+Hotchkiss Marshal's Office|CO,Delta,38.800,-107.724,
+Hotchkiss National Fish Hatchery|CO,Delta,38.780,-107.748,p
+Hotchkiss Number Two Mine|WY,Sheridan,44.896,-106.995,n
+Hotchkiss Park|CA,Los Angeles,34.006,-118.484,p;VA,Richmond (city),37.570,-77.424,p
+Hotchkiss Public Library|CO,Delta,38.800,-107.722,
+Hotchkiss Ranch|CO,Gunnison,38.891,-107.297,;OR,Lake,42.271,-120.414,
+Hotchkiss Reservoir|CO,Montrose,38.165,-108.081,l
+Hotchkiss School|PA,Crawford,41.778,-80.167,s
+Hotchkiss Senior Citizen Center|CO,Delta,38.800,-107.725,
+Hotchkiss Sheep Camp|CO,Gunnison,39.033,-107.409,
+Hotchkiss Town Hall|CO,Delta,38.800,-107.725,
+Hotchkiss Visitor Center|CO,Delta,38.802,-107.713,
+Hotchkiss-Crawford Historical Museum|CO,Delta,38.798,-107.720,
+Hotchkiss-Fyler House|CT,Litchfield,41.805,-73.121,
+Hotchkissville Fire Department|CT,Litchfield,41.566,-73.215,
+Hotcoal|WV,Raleigh,37.696,-81.248,
+Hotcreek|NV,Nye,38.428,-116.191,x
+Hotel Adams|NY,Jefferson,43.809,-76.025,
+Hotel Adolphus|TX,Dallas,32.780,-96.800,
+Hotel Bellport|NY,Suffolk,40.757,-72.939,
+Hotel Bishop|NY,Otsego,42.326,-75.311,x
+Hotel Blessing|TX,Matagorda,28.844,-96.222,
+Hotel Broadwater|MT,Lewis and Clark,46.604,-112.087,x
+Hotel Camp|CA,Mendocino,39.968,-123.109,
+Hotel Cemetery|AL,Clarke,31.526,-87.789,g;AL,Wilcox,32.086,-87.263,g
+Hotel Cherry|NC,Wilson,35.725,-77.909,
+Hotel Churchill|NY,New York,40.782,-73.983,
+Hotel Clovis Historic Site|NM,Curry,34.405,-103.205,
+Hotel Cortez|TX,El Paso,31.760,-106.489,
+Hotel Del Coronado|CA,San Diego,32.681,-117.178,
+Hotel Delevan|NY,Cattaraugus,42.491,-78.481,x
+Hotel Des Artistes|NY,New York,40.773,-73.979,
+Hotel Dieu|LA,Orleans,29.958,-90.084,h
+Hotel Dieu Hospital|TX,Jefferson,30.073,-94.090,h
+Hotel Faust|TX,Comal,29.710,-98.124,
+Hotel Florence|IL,Cook,41.692,-87.609,
+Hotel Hargrave|NY,New York,40.778,-73.980,x
+Hotel Hershey Golf Course|PA,Dauphin,40.302,-76.656,
+Hotel Huntington|NY,Suffolk,40.868,-73.426,x
+Hotel Kinney|NY,Allegany,42.216,-78.278,x
+Hotel Lake|CO,Delta,39.045,-107.967,l
+Hotel Lake Dam|CO,Delta,39.045,-107.967,d
+Hotel Latham Historical Marker|KY,Christian,36.866,-87.487,p
+Hotel Mac|NM,Santa Fe,35.437,-106.126,
+Hotel McCartney|TX,Bowie,33.420,-94.043,
+Hotel Mesa|UT,Grand,38.820,-109.265,m
+Hotel Moscow|ID,Latah,46.732,-117.002,
+Hotel New Otani Los Angeles Heliport|CA,Los Angeles,34.051,-118.243,a
+Hotel Olympian|WA,Thurston,47.043,-122.900,
+Hotel Ore Bank|TN,Stewart,36.481,-87.755,n
+Hotel Paso del Norte|TX,El Paso,31.758,-106.490,
+Hotel Perry Historical Marker|MI,Emmet,45.376,-84.954,p
+Hotel Point|AZ,Gila,33.678,-111.160,;MI,Iron,46.336,-88.528,;TN,Marion,35.063,-85.855,;TX,Matagorda,28.598,-96.231,
+Hotel Ponce de Leon|FL,St. Johns,29.893,-81.315,x
+Hotel Pond|NY,Oswego,43.373,-75.945,l
+Hotel Row Historic District|GA,Fulton,33.752,-84.395,p
+Hotel Selden|NY,Wayne,43.063,-77.226,x
+Hotel Texas|TX,Tarrant,32.753,-97.329,
+Hotel Turkey|TX,Hall,34.394,-100.898,
+Hotel Twin Dam|CO,Delta,39.043,-107.966,d
+Hotel Utica|NY,Oneida,43.102,-75.231,
+Hotel Washington|DC,District of Columbia,38.897,-77.034,
+Hotel de Bum Camp|OR,Grant,44.292,-118.784,
+Hoteleon School|MS,Leflore,33.563,-90.404,sx
+Hotelling Campground|CA,Siskiyou,41.240,-123.275,
+Hotevilla Bacavi Community School|AZ,Navajo,35.922,-110.667,s
+Hoteyaby Cemetery|OK,Le Flore,34.922,-94.688,g
+Hotfoot Lake|MN,Lake,48.003,-91.079,l
+Hothole Mountain|ME,Hancock,44.623,-68.664,m
+Hothole Pond|ME,Hancock,44.616,-68.669,l;NH,Merrimack,43.287,-71.511,l
+Hothouse Church|GA,Fannin,34.935,-84.304,c
+Hotopha Creek Watershed Y-10a-47 Dam|MS,Panola,34.317,-89.818,d
+Hotopha Creek Watershed Y-10a-47a Dam|MS,Panola,34.303,-89.803,d
+Hotopha Creek Watershed Y-10a-52 Dam|MS,Panola,34.300,-89.788,d
+Hotopha Creek Watershed Y-10a-62 Dam|MS,Panola,34.298,-89.818,d
+Hotopha Creek Y-10a-43 Dam|MS,Panola,34.315,-89.848,d
+Hotopha Creek Y-10a-66 Dam|MS,Panola,34.315,-89.750,d
+Hotopp Hills|TX,Gillespie,30.277,-98.899,m
+Hotrocks Mine|CO,Gunnison,38.688,-106.507,n
+Hotrum Park|MI,Lenawee,42.007,-83.946,p
+Hotshot Prospect|UT,Garfield,37.749,-111.108,n
+Hotshot Tank|AZ,Pima,32.352,-112.782,l
+Hott Farm Cemetery|OH,Pickaway,39.720,-83.065,g
+Hott Park|CA,San Joaquin,37.948,-121.271,p
+Hott Ranch|CO,Archuleta,37.289,-106.883,
+Hottens Prospect|WY,Sweetwater,41.953,-109.138,n
+Hottenstein Burial Ground|PA,Berks,40.534,-75.742,g
+Hottenstein School|PA,Berks,40.535,-75.740,s
+Hotter Brothers Lake|CO,La Plata,37.604,-107.818,l
+Hotter Cemetery|TN,Sullivan,36.592,-81.983,g
+Hotter Lagoon|IN,Porter,41.486,-87.024,q
+Hottes Lake Wildlife Management Area|IA,Dickinson,43.479,-95.137,p
+Hotts Chapel|WV,Hampshire,39.209,-78.735,c
+Hotts Chapel Cemetery|WV,Hampshire,39.209,-78.734,g
+Hotwater Cemetery|TN,Hamilton,35.285,-85.194,g
+Hotwater Mine|CA,Nevada,39.443,-120.737,n
+Hotwater Pond|NY,Essex,43.841,-74.078,l
+Hotz Park|AR,Washington,36.065,-94.182,p;WI,Shawano,44.784,-88.593,p
+Hotzapfet Hall|MD,Prince George's,38.987,-76.942,
+Hotzel Ranch|ID,Idaho,45.374,-115.188,

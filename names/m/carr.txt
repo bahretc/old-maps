@@ -1,0 +1,827 @@
+Car Reservoir|OR,Malheur,43.475,-117.655,l
+Carr|FL,Calhoun,30.485,-85.200,;MS,Quitman,34.087,-90.343,x
+Carr - Harrison Cemetery|IL,McHenry,42.397,-88.316,g
+Carr - Rathbun Lot Cemetery|RI,Kent,41.610,-71.518,g
+Carr - Reeves Cemetery|TN,Washington,36.332,-82.388,g
+Carr - Smith Cemetery|TX,Brown,31.552,-99.129,g
+Carr Airport|KY,Whitley,36.765,-84.199,a;WA,Franklin,46.281,-118.954,a;WV,Marion,39.450,-80.014,a
+Carr Brake|MS,Coahoma,34.398,-90.505,q
+Carr Branch Cemetery|TN,Sevier,35.707,-83.464,g
+Carr Branch Church|TN,Claiborne,36.391,-83.710,c
+Carr Bridge|FL,Liberty,30.128,-84.896,r
+Carr Building|NC,Durham,36.007,-78.915,
+Carr Butte|CA,Modoc,41.956,-121.168,m
+Carr Cabin|WY,Sheridan,44.640,-107.178,
+Carr Camp|NH,Coos,44.973,-71.306,x
+Carr Canyon Administration Site|AZ,Cochise,31.443,-110.283,
+Carr Canyon Forest Service Barn|AZ,Cochise,31.449,-110.250,
+Carr Canyon Ranch|AZ,Cochise,31.443,-110.284,
+Carr Canyon Tank|NM,Otero,32.932,-105.471,l
+Carr Cemeteries|MS,Yalobusha,34.038,-89.878,g
+Carr Cemetery|AL,Barbour,31.669,-85.694,g;AL,Jackson,34.887,-85.887,g;AR,Carroll,36.488,-93.580,g;AR,Monroe,34.501,-91.134,g;FL,Okaloosa,30.678,-86.654,g;GA,Floyd,34.274,-85.435,g;GA,Thomas,30.756,-83.869,g;IL,Cass,40.023,-90.281,g;IL,Massac,37.318,-88.777,g;IL,St. Clair,38.401,-89.961,g;IN,Harrison,38.271,-86.102,g;IN,Martin,38.841,-86.819,g;IN,Perry,37.986,-86.572,g;IN,White,40.642,-86.865,g;KS,Brown,39.726,-95.452,g;KY,Boone,38.836,-84.706,g;KY,Casey,37.380,-84.992,g;KY,Hardin,37.906,-85.845,g;KY,Trigg,36.765,-87.956,g;ME,Somerset,44.747,-69.404,g;MO,Crawford,38.193,-91.417,g;MO,Jackson,39.051,-94.383,g;MS,Attala,33.146,-89.455,g;MS,Lowndes,33.299,-88.616,g;MS,Union,34.497,-88.957,g;NE,Saunders,41.078,-96.377,g;NY,Oneida,43.158,-75.286,g;NY,Otsego,42.432,-75.200,g;NY,Otsego,42.689,-74.971,g;OH,Muskingum,40.001,-81.828,g;RI,Washington,41.570,-71.483,g;TN,Bradley,35.211,-84.884,g;TN,Claiborne,36.397,-83.681,g;TN,Claiborne,36.488,-83.829,g;TN,DeKalb,36.102,-85.809,g;TN,McNairy,35.096,-88.692,g;TN,Overton,36.338,-85.255,g;TN,Robertson,36.508,-87.037,g;TN,Robertson,36.564,-86.700,g;TN,Sullivan,36.407,-82.298,g;TN,Washington,36.293,-82.398,g;TN,Washington,36.294,-82.409,g;TN,Washington,36.387,-82.312,g;TX,Burleson,30.621,-96.617,g;VT,Washington,44.300,-72.603,g;WI,Monroe,44.061,-90.863,g;WV,Braxton,38.704,-80.852,g;WV,Mineral,39.485,-78.787,g
+Carr Chapel|FL,Escambia,30.555,-87.329,c;MO,Dade,37.398,-93.788,c;MS,Coahoma,34.074,-90.579,c;TN,Claiborne,36.494,-83.814,c
+Carr Chapel First Church of God|KY,Casey,37.378,-84.993,c
+Carr Church|FL,Calhoun,30.468,-85.197,c;KY,Greenup,38.558,-83.026,c;MO,Crawford,37.811,-91.497,c;MS,Smith,32.205,-89.407,c;OK,Delaware,36.612,-94.648,c
+Carr Corners|NY,Cattaraugus,42.088,-78.964,
+Carr Creek|FL,Seminole,28.723,-81.192,b;MD,Anne Arundel,38.989,-76.458,b
+Carr Creek Airport|MO,Reynolds,37.201,-91.120,a
+Carr Creek Church|MO,Shannon,37.194,-91.103,c
+Carr Creek Ford|MO,Shannon,37.138,-91.132,x
+Carr Creek School|KY,Knott,37.232,-82.968,sx;KY,Knott,37.243,-82.949,s;WI,St. Croix,45.049,-92.350,sx
+Carr Creek State Park|KY,Knott,37.232,-83.002,p
+Carr Creek Volunteer Fire Department|KY,Knott,37.253,-82.944,
+Carr Elementary School|WV,Doddridge,39.336,-80.666,sx
+Carr Family Cemetery|GA,Hancock,33.144,-82.911,g
+Carr Farm|IA,Emmet,43.415,-94.888,
+Carr Farms|IL,Jasper,39.149,-88.111,;OH,Highland,39.074,-83.706,;OH,Trumbull,41.404,-80.575,
+Carr Field|IN,DeKalb,41.358,-85.053,p
+Carr Fire Department|MI,Mason,43.883,-86.040,
+Carr Ford|MO,Stone,36.773,-93.495,x;VA,Pittsylvania,36.927,-79.561,
+Carr Fork Lake|KY,Knott,37.231,-82.992,l
+Carr Fork Lake State Wildlife Management Areas|KY,Knott,37.239,-83.007,p
+Carr Fork Memorial Cemetery|KY,Knott,37.286,-82.933,gx
+Carr Gap|GA,White,34.692,-83.828,w;TN,Claiborne,36.512,-83.829,w
+Carr Hall|IL,Champaign,40.100,-88.221,;NC,Orange,35.912,-79.050,
+Carr Health Sciences Library|MA,Middlesex,42.385,-71.106,
+Carr Hill|ME,Washington,44.648,-67.646,m;NY,Chemung,42.200,-76.856,m;NY,Cortland,42.613,-76.143,m;PA,Adams,39.823,-77.332,m;WA,Pierce,47.059,-122.648,m
+Carr Hill Church|NC,Transylvania,35.205,-82.715,c
+Carr Hill School|NY,Cortland,42.617,-76.118,sx
+Carr Hills Shopping Center|FL,Broward,26.047,-80.226,
+Carr Inlet|WA,Pierce,47.256,-122.686,b
+Carr Institute|KY,Fulton,36.503,-88.883,s
+Carr Island|FL,Collier,25.854,-81.687,i;IL,Rock Island,41.461,-90.555,i;MA,Essex,42.828,-70.887,i
+Carr Island State Reservation|MA,Essex,42.829,-70.888,p
+Carr Junior High School|MS,Warren,32.345,-90.879,s
+Carr Laboratories|MA,Hampshire,42.258,-72.573,
+Carr Lake|AZ,Coconino,34.363,-110.992,l;AZ,Navajo,34.845,-109.928,l;CA,Monterey,36.687,-121.641,lx;CA,Nevada,39.400,-120.641,l;FL,Leon,30.572,-84.298,l;FL,Santa Rosa,30.652,-86.806,l;GA,Jackson,34.221,-83.556,l;GA,Meriwether,33.205,-84.547,l;IA,Pottawattamie,41.179,-95.817,lx;IN,Kosciusko,41.157,-85.863,l;LA,Concordia,31.592,-91.824,l;MI,Barry,42.720,-85.075,l;MI,Delta,46.080,-86.506,l;MI,Muskegon,43.219,-86.127,l;MN,Beltrami,47.441,-94.891,l;NE,Hooker,41.968,-101.423,l;TX,Denton,33.272,-96.932,l;TX,Grimes,30.677,-96.142,l;TX,Madison,30.956,-96.226,l;TX,Maverick,28.637,-100.434,l;UT,Millard,39.185,-112.831,l
+Carr Lake Dam|GA,Jackson,34.220,-83.555,d;GA,Meriwether,33.205,-84.547,d;TX,Denton,33.272,-96.932,d;TX,Grimes,30.680,-96.145,d;TX,Maverick,28.637,-100.434,d
+Carr Lake School|MN,Beltrami,47.438,-94.886,s
+Carr Lake Tank|AZ,Navajo,34.847,-109.930,l
+Carr Lake Trailhead|AZ,Coconino,34.338,-110.972,
+Carr Landing|AR,Mississippi,35.850,-89.748,;FL,Okaloosa,30.673,-86.697,
+Carr Landing Field|MS,Bolivar,33.993,-90.928,ax;SD,Perkins,45.533,-102.809,ax
+Carr Lane Church|MO,Stone,36.517,-93.565,c
+Carr Lane Suboffice|MO,Barry,36.508,-93.586,
+Carr Lane VPA Middle School|MO,St. Louis (city),38.639,-90.213,s
+Carr Low Gap|MO,Stone,36.635,-93.547,w
+Carr Memorial Cemetery|MN,Aitkin,46.597,-93.300,g
+Carr Memorial Church|NC,Sampson,35.142,-78.321,c
+Carr Memorial United Methodist Church|AR,Jefferson,34.221,-91.982,c
+Carr Methodist Church Cemetery|MS,Smith,32.206,-89.407,g
+Carr Middle School|NC,Durham,36.001,-78.908,s
+Carr Mill Mall|NC,Orange,35.912,-79.071,
+Carr Mine|CA,Butte,40.031,-121.423,n;CO,Gilpin,39.793,-105.502,n
+Carr Mountain|AZ,Gila,33.819,-110.952,m;GA,Floyd,34.269,-85.447,m;ME,Oxford,44.596,-70.516,m;NC,Caldwell,36.034,-81.553,m;NM,Union,36.819,-103.810,m;VA,Rockingham,38.696,-79.025,m
+Carr Mountain Trail|NH,Grafton,43.886,-71.834,t
+Carr National Wildlife Refuge|ND,Benson,48.288,-99.699,p
+Carr Number 1 Dam|SD,Mellette,43.547,-100.949,d
+Carr Number 2 Dam|SD,Mellette,43.548,-100.930,d
+Carr Number 4 Dam|SD,Mellette,43.538,-100.949,d
+Carr Number 5 Dam|SD,Mellette,43.528,-100.952,d
+Carr Park|CA,Los Angeles,34.144,-118.229,p;CA,Orange,33.722,-118.023,p;IA,Story,42.040,-93.604,p;MI,Monroe,41.783,-83.568,p;MI,Washtenaw,42.145,-84.049,p;MO,Greene,37.197,-93.307,p;TX,Tarrant,32.831,-97.092,p
+Carr Peak|AZ,Cochise,31.413,-110.305,m;AZ,Gila,33.811,-110.937,m
+Carr Peak - Canyon Loop|AZ,Cochise,31.435,-110.279,t
+Carr Place|CO,Moffat,40.757,-108.902,
+Carr Playground|NH,Rockingham,42.876,-71.314,p
+Carr Point|LA,Concordia,30.995,-91.656,;MD,Anne Arundel,38.983,-76.460,;NH,Belknap,43.577,-71.350,;RI,Newport,41.571,-71.294,
+Carr Pond|ME,Aroostook,46.766,-68.722,l;NH,Coos,45.017,-71.308,l;NH,Merrimack,43.195,-71.764,l;NY,St. Lawrence,44.255,-75.145,l;PA,Wayne,41.714,-75.300,l;RI,Kent,41.636,-71.556,l;RI,Kent,41.668,-71.687,l;RI,Washington,41.523,-71.451,l
+Carr Pond Dam|RI,Kent,41.635,-71.556,d;RI,Washington,41.520,-71.445,d
+Carr Pond Mountain|ME,Aroostook,46.753,-68.704,m
+Carr Ponds|MI,Delta,46.095,-86.522,l
+Carr Ranch|CA,Kern,35.730,-117.776,x;CA,Los Angeles,34.429,-118.182,;NE,Hooker,41.958,-101.394,;SD,Haakon,44.715,-101.183,
+Carr Reservoir|WY,Fremont,42.670,-108.500,l
+Carr Scale|CA,Santa Barbara,34.933,-120.504,
+Carr School|CA,Los Angeles,33.878,-118.332,s;CA,Modoc,41.921,-121.400,s;FL,Calhoun,30.482,-85.200,s;IL,Champaign,40.214,-87.980,sx;IL,Jo Daviess,42.474,-90.197,sx;IL,LaSalle,41.469,-89.021,sx;IL,Perry,38.228,-89.359,sx;IL,Warren,40.768,-90.587,sx;MA,Middlesex,42.360,-71.209,s;MI,Muskegon,43.234,-86.126,s;MI,Saginaw,43.381,-84.028,s;MI,Wayne,42.228,-83.176,s;MO,Andrew,40.042,-94.891,sx;MO,Crawford,37.811,-91.497,s;MO,Putnam,40.548,-92.876,sx;MO,St. Louis (city),38.637,-90.198,s;MO,Stone,36.517,-93.565,s;MS,Clarke,32.152,-88.524,sx;NC,Gaston,35.313,-81.184,s;OH,Coshocton,40.161,-81.684,sx;PA,Crawford,41.745,-80.329,s;PA,Lawrence,41.062,-80.242,s;SD,Perkins,45.717,-102.516,s;SD,Stanley,44.656,-101.145,s;TX,Dallas,32.788,-96.852,s;TX,Mitchell,32.401,-101.108,s;WI,Lafayette,42.617,-90.377,s;WV,Mercer,37.340,-81.151,sx;WV,Pendleton,38.902,-79.333,sx
+Carr Settlement Cemetery|MI,Lake,43.872,-86.026,g
+Carr Tank|AZ,Coconino,35.439,-111.570,l
+Carr Tanks|TX,Culberson,31.538,-104.601,l
+Carr Tennis Facility|MA,Middlesex,42.357,-71.098,
+Carr Township Fire Rescue|IN,Jackson,38.823,-86.170,
+Carr Township Fire and Rescue|IN,Jackson,38.824,-86.170,
+Carr Trailhead|AZ,Gila,33.809,-110.927,
+Carr Wharf|MD,Anne Arundel,38.889,-76.523,
+Carr Windmill|CO,Pueblo,37.861,-104.189,;NM,Socorro,34.553,-107.639,
+Carr's Hill|VA,Charlottesville (city),38.038,-78.504,
+Carr's Hill Field|VA,Charlottesville (city),38.040,-78.506,
+Carr-Crumley-Krouse Cemetery|TN,Washington,36.362,-82.399,g
+Carr-Feeley Campground|CA,Nevada,39.401,-120.643,
+Carr-Osborn House|MA,Bristol,41.708,-71.151,
+Carr-Williams Lake|MS,Rankin,32.234,-89.845,l
+Carr/Jones/Merritt Cemetery|TN,DeKalb,36.087,-85.776,g
+Carra Belle Park|CA,Santa Clara,37.212,-121.836,p
+Carrabajal Cemetery|NM,Lincoln,33.876,-105.588,g
+Carrabassett River Reservoir|ME,Franklin,44.959,-70.154,l
+Carrabassett Valley Academy|ME,Franklin,45.079,-70.311,s
+Carrabassett Valley Police Department|ME,Franklin,45.054,-70.309,
+Carrabassett Valley Public Library|ME,Franklin,45.079,-70.315,
+Carrabassett Valley Volunteer Fire Department Mountain Station|ME,Franklin,45.055,-70.311,
+Carrabassett Valley Volunteer Fire Department Valley Station|ME,Franklin,45.079,-70.212,
+Carrabec Community School|ME,Somerset,44.858,-69.898,s
+Carrabec High School|ME,Somerset,44.862,-69.889,s
+Carrabelle Harbor|FL,Franklin,29.851,-84.666,u
+Carrabelle High School|FL,Franklin,29.854,-84.656,s
+Carrabelle Police Department|FL,Franklin,29.854,-84.657,
+Carrabelle Volunteer Fire Department|FL,Franklin,29.852,-84.665,
+Carrabelle-Thompson Airport|FL,Franklin,29.844,-84.696,a
+Carracas Cemetery|NM,Rio Arriba,37.000,-107.250,g
+Carracas Mesa|NM,Rio Arriba,36.910,-107.196,m;NM,Rio Arriba,37.000,-107.341,m
+Carrajel Shaft|NM,Sierra,32.955,-107.550,n
+Carranade Square Shopping Center|FL,Orange,28.445,-81.404,
+Carranza Farm Airstrip|AZ,Pinal,32.844,-111.951,a
+Carranza Memorial|NJ,Burlington,39.777,-74.632,p
+Carranza Windmill|TX,Jim Hogg,26.883,-98.809,
+Carrara East Park|MN,Anoka,45.209,-93.231,p
+Carrara Station|NV,Nye,36.792,-116.725,x
+Carrara West Park|MN,Anoka,45.211,-93.226,p
+Carratala Day Care Center|FL,Miami-Dade,25.608,-80.437,
+Carraway Bay|NC,Pamlico,35.026,-76.910,b
+Carraway Cemetery|VA,Dinwiddie,36.917,-77.566,g
+Carraway Church|NC,Pitt,35.643,-77.667,c
+Carraway Pond|SC,Marlboro,34.696,-79.582,l
+Carraway Pond Dam D-3447|SC,Marlboro,34.695,-79.581,d
+Carraway Reservoir|ID,Blaine,43.234,-113.700,l
+Carrboro Elementary School|NC,Orange,35.915,-79.079,s
+Carrboro Fire-Rescue Department|NC,Orange,35.912,-79.078,
+Carrboro Police Department|NC,Orange,35.911,-79.072,
+Carrcroft Elementary School|DE,New Castle,39.788,-75.502,s
+Carrcroft Station|DE,New Castle,39.781,-75.507,
+Carrejo Tank|NM,Catron,33.988,-108.318,l
+Carrel Cemetery|OH,Noble,39.636,-81.563,g
+Carrel Chapel|NC,Onslow,34.551,-77.389,c
+Carrell Cemetery|TX,Angelina,31.238,-94.560,g
+Carrell School|MT,Petroleum,47.337,-108.212,sx
+Carrell Street Baptist Church|TX,Harris,30.105,-95.607,c
+Carrender-Tuttle Cemetery|KY,Wayne,36.897,-84.684,g
+Carrent Church|TX,Sabine,31.568,-93.942,c
+Carreon Park|CA,Riverside,33.708,-116.233,p
+Carrera Airpark|CO,Weld,40.216,-104.951,ax
+Carrere Memorial|NY,New York,40.798,-73.974,p
+Carreta Tank|TX,Jim Hogg,26.865,-98.843,l
+Carrey|ID,Idaho,45.350,-116.361,
+Carrey School|IL,Shelby,39.274,-88.490,sx
+Carriage Alley Shopping Center|LA,East Baton Rouge,30.397,-91.178,
+Carriage Center West Shopping Center|CA,San Diego,32.956,-117.052,
+Carriage Club of Jacksonville Heliport|FL,Duval,30.240,-81.560,a
+Carriage Crest Elementary School|WA,King,47.438,-122.157,s
+Carriage Crest Park|CA,Los Angeles,33.808,-118.284,p
+Carriage Crossing Shopping Center|MA,Plymouth,42.027,-70.960,
+Carriage Drive Elementary School|CA,Sacramento,38.703,-121.296,s
+Carriage Ford|VA,Prince William,38.643,-77.588,
+Carriage Greens Golf Club|IL,DuPage,41.733,-87.989,
+Carriage Hill|PA,Bucks,40.230,-74.835,
+Carriage Hill Clinic|MI,Wayne,42.323,-83.312,h
+Carriage Hill Elementary School|NE,Sarpy,41.143,-96.038,s
+Carriage Hill Park|IL,DuPage,41.766,-88.088,p
+Carriage Hill Plaza Shopping Center|MN,Ramsey,44.945,-93.101,
+Carriage Hill Reserve|OH,Montgomery,39.871,-84.083,p
+Carriage Hill Shopping Center|CT,Fairfield,41.139,-73.321,
+Carriage Hills Baptist Church|MS,DeSoto,34.981,-90.008,c;TX,Williamson,30.517,-97.844,c
+Carriage Hills Church|OK,Comanche,34.608,-98.348,c
+Carriage Hills Country Club|MN,Dakota,44.826,-93.140,
+Carriage Hills Elementary School|OK,Comanche,34.606,-98.347,s
+Carriage Hills Park|MD,Baltimore,39.367,-76.812,p;MN,Scott,44.739,-93.435,p
+Carriage Hills Plaza Shopping Center|MS,DeSoto,34.978,-90.015,
+Carriage House|DC,District of Columbia,38.907,-77.061,;MA,Middlesex,42.339,-71.541,s;NJ,Mercer,40.346,-74.665,;NJ,Morris,40.764,-74.428,;NY,Dutchess,42.018,-73.907,;TX,Travis,30.229,-97.755,
+Carriage House Childrens Center|PA,Allegheny,40.443,-79.928,
+Carriage House Day Care Center|RI,Providence,41.775,-71.397,
+Carriage House Plaza Shopping Center|OH,Hancock,41.049,-83.631,
+Carriage House of Fremont|NE,Dodge,41.457,-96.489,h
+Carriage House on West Garden Lane Assisted Living Center|AZ,Navajo,34.515,-110.119,
+Carriage Lane Airport|MI,Livingston,42.464,-84.035,ax
+Carriage Museum|CA,Santa Barbara,34.426,-119.698,;MA,Essex,42.855,-70.950,
+Carriage Place Shopping Center|OH,Franklin,40.066,-83.090,
+Carriage Plaza Shopping Center|OK,Cleveland,35.219,-97.472,
+Carriage Square Shopping Center|CA,Ventura,34.221,-119.179,;UT,Salt Lake,40.681,-111.940,
+Carriage Town Square Shopping Center|AL,Mobile,30.642,-88.190,
+Carriage Trade Center|NV,Clark,36.141,-115.142,
+Carriage Trade Plaza|FL,Hillsborough,27.958,-82.507,
+Carriage Walk Park|IL,Cook,42.091,-87.970,p
+Carriage Way Park|OH,Clermont,39.180,-84.290,p
+Carrica Ranch|CO,Otero,37.838,-103.500,
+Carrica Ranch Heliport|CO,Otero,37.829,-103.515,a
+Carrick Avenue Group Home|PA,Allegheny,40.387,-79.983,
+Carrick Hall|TN,Knox,35.952,-83.935,
+Carrick High School|PA,Allegheny,40.391,-79.989,s
+Carrick Hill|OH,Hocking,39.457,-82.381,m
+Carrick Island|MA,Worcester,42.416,-72.288,i
+Carrick Knob|MD,Frederick,39.690,-77.379,m
+Carrick Memorial School|TN,Franklin,35.191,-86.114,s
+Carrick Senior High School Library|PA,Allegheny,40.391,-79.988,
+Carrick United Methodist Church Cemetery|PA,Franklin,40.015,-77.878,g
+Carricks Mill|AL,Jackson,34.854,-86.114,x
+Carrico Cemetery|IL,Macoupin,39.250,-89.704,g;TX,Panola,32.056,-94.427,g;VA,Smyth,36.843,-81.416,g
+Carrico Lake|MO,Bates,38.054,-94.232,l
+Carrico Lakes|NE,Cherry,42.285,-101.643,l
+Carrico Mine|ID,Latah,46.996,-116.808,n
+Carrico Number 1 Dam|WY,Niobrara,43.123,-104.552,d
+Carrico Number 1 Reservoir|WY,Niobrara,43.123,-104.552,l
+Carricos Landing|KY,Carroll,38.646,-85.227,x
+Carricut Lake|CA,Inyo,36.039,-117.499,l
+Carridine Park|TX,Jasper,30.935,-93.999,p
+Carrie Barnett School|CA,Tulare,36.340,-119.292,s
+Carrie Bogan|ME,Aroostook,47.196,-69.169,q
+Carrie Brown Bajnotti Memorial Fountain|RI,Providence,41.825,-71.411,p
+Carrie Busey Elementary School|IL,Champaign,40.098,-88.273,s
+Carrie Chapman Catt Hall|IA,Story,42.028,-93.645,
+Carrie Creek Campground|ID,Camas,43.553,-114.760,
+Carrie D Kendrick Middle School|GA,Clayton,33.537,-84.387,s
+Carrie Dorsey Perry Memorial Library|GA,Berrien,31.208,-83.252,
+Carrie Dotson Elementary School|MS,Grenada,33.782,-89.817,s
+Carrie Downie Elementary School|DE,New Castle,39.665,-75.578,s
+Carrie E Tompkins School|NY,Westchester,41.210,-73.876,s
+Carrie Gaulbert Cox Park|KY,Jefferson,38.286,-85.688,p
+Carrie Gosch Elementary School|IN,Lake,41.627,-87.468,s
+Carrie House Church of God|WA,King,47.542,-122.272,c
+Carrie Lake|MN,Kandiyohi,45.083,-94.786,l;ND,Burke,48.640,-102.800,l;WA,Chelan,47.553,-121.060,l
+Carrie Lane Chapman Catt Home|IA,Floyd,43.066,-92.672,
+Carrie Lane High School|IA,Floyd,43.068,-92.672,s
+Carrie Lee Elementary School|IA,Winneshiek,43.300,-91.788,s
+Carrie Leonard Mine|ID,Camas,43.600,-114.697,n
+Carrie Lode Mine|CO,Summit,39.594,-105.867,n
+Carrie Martin Elementary School|LA,Bossier,32.898,-93.698,s
+Carrie Matthews Hall|AZ,Maricopa,33.420,-111.936,
+Carrie Matthews Recreation Center|AL,Morgan,34.613,-86.999,
+Carrie Mattingly Tot Lot|MI,Washtenaw,42.236,-83.619,p
+Carrie Mine|NV,Esmeralda,38.165,-117.686,n
+Carrie Nation House|KS,Barber,37.276,-98.582,
+Carrie P Meek - Westview K - 8 Center|FL,Miami-Dade,25.891,-80.234,s
+Carrie Palmer Weber Middle School|NY,Nassau,40.828,-73.683,s
+Carrie Ricker Middle School|ME,Kennebec,44.133,-69.972,s
+Carrie Roundy Kindergarten|IL,DuPage,41.882,-88.207,s
+Carrie Stern Elementary School|MS,Washington,33.405,-91.045,s
+Carrie Weedon Elementary School|MD,Anne Arundel,38.846,-76.551,s
+Carrier Administration Building|PA,Clarion,41.211,-79.379,
+Carrier Bay|NY,Jefferson,44.244,-76.067,b
+Carrier Bridge|NC,Buncombe,35.569,-82.564,r
+Carrier Camp|NE,Cherry,42.420,-101.235,
+Carrier Cemetery|LA,Tangipahoa,30.747,-90.338,g;MI,Eaton,42.436,-84.782,g;OH,Highland,39.106,-83.691,g;PA,Jefferson,41.109,-79.169,g
+Carrier Circle|NY,Onondaga,43.088,-76.090,
+Carrier Clinic|NJ,Somerset,40.468,-74.684,h
+Carrier Clinic Behavioral Healthcare System|NJ,Somerset,40.468,-74.684,h
+Carrier Dome|NY,Onondaga,43.036,-76.136,
+Carrier Elementary School|OK,Texas,36.679,-101.469,s
+Carrier Landing Field|MS,Panola,34.364,-90.037,ax
+Carrier Library|VA,Harrisonburg (city),38.439,-78.872,
+Carrier Memorial Library|WI,Waukesha,43.004,-88.228,
+Carrier Mills Elementary School|IL,Saline,37.686,-88.632,s
+Carrier Mills Fire Department|IL,Saline,37.684,-88.635,
+Carrier Mills High School|IL,Saline,37.683,-88.631,s
+Carrier Mills Park|IL,Saline,37.703,-88.633,p
+Carrier Mills Police Department|IL,Saline,37.684,-88.635,
+Carrier Recreation Center|NY,Onondaga,43.091,-76.076,
+Carriere Volunteer Fire Department Station 1 Headquarters|MS,Pearl River,30.625,-89.652,
+Carriere Volunteer Fire Department Station 2 Hideaway Lake|MS,Pearl River,30.563,-89.656,
+Carriere Volunteer Fire Department Station 3 Sycamore Road|MS,Pearl River,30.559,-89.618,
+Carriere Volunteer Fire Department Station 4 Anchor Lake|MS,Pearl River,30.639,-89.608,
+Carriers Skypark|VT,Orange,44.111,-72.444,a
+Carrieville Recreation Site|MI,Lake,44.036,-85.723,
+Carrigain Notch|NH,Grafton,44.107,-71.427,w
+Carrigain Notch Trail|NH,Grafton,44.092,-71.418,t
+Carrigain Outlook|NH,Carroll,43.942,-71.346,
+Carrigain Pond|NH,Grafton,44.087,-71.461,l
+Carrigan Campground|MT,Lincoln,48.548,-115.544,
+Carrigan Cemetery|IL,Marion,38.671,-89.057,g
+Carrigan Farms|NC,Iredell,35.602,-80.770,
+Carrigan Lake|MN,Wright,45.058,-93.955,l
+Carrigan Middle School|CT,New Haven,41.291,-72.971,s
+Carrigan Park|MA,Middlesex,42.227,-71.524,p
+Carrigan Railroad Station|KY,Bell,36.738,-83.678,x
+Carrigan School|IL,Marion,38.667,-89.086,sx;TX,Wichita,33.890,-98.498,s
+Carrigar School|AL,Limestone,34.914,-87.174,sx
+Carriger Church of Christ|AL,Limestone,34.908,-87.171,c
+Carriger and Matthews Halls|VA,Washington,36.773,-81.831,
+Carriker Pond|NC,Richmond,35.127,-79.720,l
+Carrikers Store|NC,Cabarrus,35.253,-80.552,
+Carrillo Commons|CA,Santa Barbara,34.410,-119.853,
+Carrillo Elementary Magnet School|AZ,Pima,32.215,-110.975,s
+Carrillo Elementary School|CA,Orange,33.741,-117.963,s;TX,Harris,29.727,-95.310,s
+Carrillo Magnet School|AZ,Pima,32.216,-110.974,s
+Carrillo Plaza Shopping Center|CA,Santa Barbara,34.420,-119.704,
+Carrillo Ranch Park|CA,San Diego,33.117,-117.235,p
+Carrillon Airport|IL,Clinton,38.734,-89.338,ax
+Carrin Bayou|FL,Franklin,29.798,-84.855,b
+Carringer Gap|NC,Graham,35.403,-83.843,w
+Carrington Academy High School|TX,Harris,29.733,-95.439,s
+Carrington Bay|UT,Box Elder,41.042,-112.792,b
+Carrington Cemetery|CT,New Haven,41.439,-72.975,g;NC,Durham,36.220,-78.847,g;ND,Foster,47.465,-99.125,g;TX,Polk,30.842,-94.844,g;TX,Waller,29.901,-96.050,g
+Carrington City Hall|ND,Foster,47.451,-99.127,
+Carrington City Library|ND,Foster,47.450,-99.124,
+Carrington College|CA,Alameda,37.700,-122.126,s
+Carrington College Phoenix North Campus|AZ,Maricopa,33.562,-112.116,s
+Carrington Elementary School|ND,Foster,47.452,-99.125,s
+Carrington Fire Department|ND,Foster,47.451,-99.127,
+Carrington Golf Course|MI,Monroe,41.924,-83.459,
+Carrington Hall|NC,Orange,35.907,-79.052,
+Carrington High School|ND,Foster,47.448,-99.115,s
+Carrington Hill|CT,New Haven,41.391,-72.979,m
+Carrington Island|UT,Tooele,41.006,-112.571,i;WY,Teton,44.456,-110.555,i
+Carrington Memorial Library|VA,Halifax,36.699,-78.899,
+Carrington Middle School|NC,Durham,36.088,-78.918,s
+Carrington Municipal Airport|ND,Foster,47.454,-99.151,a
+Carrington Park|CT,Hartford,41.706,-72.882,p
+Carrington Pits Picnic Area|MO,Callaway,38.821,-92.047,
+Carrington Place of Chesapeake|VA,Chesapeake (city),36.777,-76.337,
+Carrington Place of Tappahannock|VA,Essex,37.922,-76.871,
+Carrington Point|CA,Santa Barbara,34.036,-120.043,
+Carrington Police Department|ND,Foster,47.449,-99.127,
+Carrington Pond|CT,New Haven,41.423,-73.088,l;OH,Lucas,41.699,-83.334,l;TN,Henderson,35.665,-88.389,l
+Carrington Pond Dam|CT,New Haven,41.425,-73.087,d
+Carrington Rock|KY,Menifee,38.022,-83.625,m
+Carrington Rock Trail|KY,Bath,38.045,-83.596,t
+Carrington School|MO,Callaway,38.815,-92.071,sx
+Carrington Water Works|ND,Foster,47.498,-99.118,
+Carrington Woods Lake Dam|GA,Baldwin,33.100,-83.240,d
+Carrington-Covert House|TX,Travis,30.278,-97.741,
+Carringtons Pond|CT,Fairfield,41.098,-73.676,l
+Carriola Landing|AR,Chicot,33.107,-91.201,
+Carrion Crow Mountain|AR,Pope,35.278,-92.950,m
+Carris Fruit Farm|NY,Chautauqua,42.233,-79.756,
+Carris School|SC,Williamsburg,33.512,-79.829,sx
+Carrisa Lookout Complex Historic Site|NM,Otero,32.676,-105.619,
+Carrisa Mine|NV,Lander,40.615,-117.025,n
+Carrisa Plains Elementary School|CA,San Luis Obispo,35.354,-120.040,s
+Carrisa Ranch|CA,San Luis Obispo,35.249,-120.042,
+Carrison Mill|SC,Kershaw,34.223,-80.598,x
+Carrithers Chapel|KY,Spencer,38.119,-85.400,c
+Carrithers Middle School|KY,Jefferson,38.181,-85.571,s
+Carrizalillo Hills|NM,Luna,31.803,-107.948,m
+Carrizo Badlands|CA,Imperial,32.843,-116.080,
+Carrizo Butte|AZ,Navajo,34.950,-109.948,m
+Carrizo Camp Windmills|NM,Harding,36.073,-103.984,
+Carrizo Canyon Trail|CO,Baca,37.136,-103.016,t
+Carrizo Church|NM,Harding,36.029,-103.958,c
+Carrizo Falls|CA,Imperial,33.021,-114.689,f
+Carrizo Forest Service Station|CO,Baca,37.283,-102.615,
+Carrizo Gorge|CA,San Diego,32.710,-116.196,
+Carrizo Gorge Siding|CA,San Diego,32.709,-116.195,
+Carrizo Gorge Wilderness|CA,San Diego,32.773,-116.245,
+Carrizo Mission School|AZ,Apache,36.904,-109.105,s
+Carrizo Mountain|CA,Imperial,32.825,-116.015,m;NM,Lincoln,33.691,-105.728,m
+Carrizo Mountains|TX,Hudspeth,31.067,-104.918,m
+Carrizo Number One|NM,San Juan,36.752,-109.007,n
+Carrizo Peak|NM,Lincoln,33.691,-105.728,m;NM,Sierra,33.380,-107.529,m;TX,Hudspeth,31.056,-104.975,m
+Carrizo Peak Trail|NM,Lincoln,33.687,-105.706,t
+Carrizo Picnic Area|CO,Baca,37.135,-103.017,
+Carrizo Plain National Monument|CA,San Luis Obispo,35.109,-119.716,p
+Carrizo Plain Substation|CA,San Luis Obispo,35.381,-120.040,
+Carrizo Ranch|AZ,Pima,31.534,-111.570,
+Carrizo Spring Windmill|TX,Hudspeth,31.101,-104.912,
+Carrizo Springs Cemetery|CO,Baca,37.166,-103.017,g
+Carrizo Springs City Hall|TX,Dimmit,28.521,-99.859,
+Carrizo Springs Golf Course|TX,Dimmit,28.531,-99.829,
+Carrizo Springs Police Department|TX,Dimmit,28.521,-99.859,
+Carrizo Springs Rustic Campsite|CA,Monterey,36.092,-121.435,
+Carrizo Tank|AZ,Gila,33.985,-110.271,l;NM,Torrance,34.878,-105.449,l
+Carrizo Wash Boat-in Camp|CA,Imperial,33.037,-114.671,
+Carrizo Wash Bridge|AZ,Apache,34.615,-109.318,r
+Carrizo Windmill|NM,Torrance,34.884,-105.458,;NM,Union,36.341,-103.258,;TX,Brooks,27.206,-98.372,;TX,Reeves,30.818,-103.642,
+Carrizoza Health Center|NM,Lincoln,33.642,-105.877,h
+Carrizozo Elementary School|NM,Lincoln,33.645,-105.880,s
+Carrizozo Fire Department|NM,Lincoln,33.638,-105.874,
+Carrizozo High School|NM,Lincoln,33.645,-105.880,s
+Carrizozo Historical Marker|NM,Lincoln,33.642,-105.877,p
+Carrizozo Middle School|NM,Lincoln,33.645,-105.880,s
+Carrizozo Municipal Airport|NM,Lincoln,33.648,-105.890,a
+Carrizozo Plant|NM,Lincoln,33.642,-105.856,n
+Carrizozo Police Department|NM,Lincoln,33.643,-105.876,
+Carrizozo Volunteer Fire Department|NM,Lincoln,33.646,-105.873,
+Carrizozo Weather Station|NM,Lincoln,33.642,-105.877,
+Carrleigh Parkway Park|VA,Fairfax,38.791,-77.223,p
+Carrol Acres Park|AL,Cullman,34.156,-86.827,p
+Carrol Bank Prospect|TN,Lewis,35.610,-87.477,n
+Carrol Brown Reservoir|CO,Ouray,38.070,-107.867,l
+Carrol Campground|OR,Wheeler,44.462,-120.225,
+Carrol Cemetery|MN,Crow Wing,46.585,-93.822,g
+Carrol Chapel|MD,Prince George's,38.916,-76.719,c
+Carrol College|MT,Lewis and Clark,46.600,-112.038,s
+Carrol Creek Church|LA,Red River,32.103,-93.269,c
+Carrol Elementary School|NM,Sandoval,35.313,-106.542,s
+Carrol Gap|GA,Towns,34.918,-83.833,w
+Carrol Heft Dam|MN,Aitkin,46.480,-93.617,d
+Carrol Heft Reservoir|MN,Aitkin,46.479,-93.614,l
+Carrol High School|NY,Erie,42.922,-78.804,s
+Carrol Hill|MS,Jackson,30.643,-88.709,m
+Carrol Knob|NC,Macon,35.077,-83.456,m
+Carrol Lake|AL,Russell,32.343,-85.221,l;GA,Fannin,34.850,-84.395,l;MS,Stone,30.762,-89.323,l;UT,Duchesne,40.729,-110.295,l;WI,Oneida,45.894,-89.626,l
+Carrol Lake Dam|GA,Fannin,34.845,-84.397,d;MO,Shelby,39.763,-92.132,d;NC,Clay,35.063,-83.917,d;SD,Charles Mix,43.424,-98.785,d
+Carrol Lakes|CO,El Paso,39.014,-104.984,l
+Carrol Lane Park|TX,Nueces,27.744,-97.393,p
+Carrol Mine|MN,Itasca,47.392,-93.152,n
+Carrol Mountain|GA,Rabun,34.942,-83.173,m
+Carrol Park|PA,Columbia,41.013,-76.395,p
+Carrol Reservoir|OR,Lane,43.995,-123.385,l
+Carrol School|MO,DeKalb,39.857,-94.569,sx
+Carrol Street Park|TX,Jefferson,30.066,-94.078,p
+Carrol Tank|AZ,Mohave,36.538,-113.144,l
+Carroll|IA,Carroll,42.064,-94.868,;MS,Carroll,33.378,-89.743,;MT,Deer Lodge,46.130,-112.912,x;NE,Wayne,42.278,-97.189,x;NM,Sierra,33.033,-107.192,n;SD,Hand,44.357,-99.021,x
+Carroll - Camden Industrial Park|MD,Baltimore (city),39.275,-76.634,
+Carroll - Cook Cemetery|MS,Pike,31.238,-90.479,g
+Carroll - Montgomery County / Regional Correctional Facility|MS,Carroll,33.337,-89.772,
+Carroll Academy|MS,Carroll,33.511,-89.925,s;TX,Harris,29.888,-95.404,s
+Carroll Access Area|IA,Howard,43.262,-92.315,p
+Carroll Adult Learning Community Center|MD,Carroll,39.604,-77.000,s
+Carroll Air Park|TX,Dallas,32.557,-96.866,ax
+Carroll Alternative School|IA,Carroll,42.071,-94.866,s
+Carroll Baptist Church|IA,Carroll,42.065,-94.853,c;LA,East Baton Rouge,30.553,-91.171,c;LA,Livingston,30.562,-90.855,c
+Carroll Bell Elementary School|TX,Bexar,29.353,-98.504,s
+Carroll Bell School|TX,Bexar,29.352,-98.505,s
+Carroll Bridge|VA,Isle of Wight,36.920,-76.650,r
+Carroll Brown Dam|CO,Ouray,38.070,-107.867,d
+Carroll Building|GA,Bulloch,32.424,-81.784,
+Carroll Butte|OR,Wheeler,44.484,-120.365,m
+Carroll Camp|NY,Dutchess,41.602,-73.533,
+Carroll Canyon Quarry|CA,San Diego,32.896,-117.165,n
+Carroll Catchment Tank|AZ,Mohave,36.503,-113.306,l
+Carroll Cemetery|AL,Madison,34.871,-86.766,g;AL,Pike,31.713,-85.870,g;AR,Union,33.172,-92.803,g;IL,Jefferson,38.172,-88.863,g;IL,Woodford,40.773,-89.119,g;KY,Bell,36.745,-83.796,g;KY,Carter,38.248,-83.062,g;KY,Wolfe,37.688,-83.610,g;LA,Sabine,31.486,-93.575,g;MA,Berkshire,42.107,-73.261,g;ME,York,43.460,-70.839,g;MO,Howell,36.904,-92.088,g;NC,Bladen,34.655,-78.493,g;NM,Luna,32.052,-107.886,g;NY,Delaware,42.208,-75.280,g;OH,Fairfield,39.795,-82.707,g;PA,Mercer,41.255,-80.069,g;PA,Washington,40.034,-80.357,g;TN,Anderson,36.194,-84.296,g;TN,Campbell,36.232,-84.319,g;TN,Campbell,36.332,-84.215,g;TN,Chester,35.448,-88.420,g;TN,Coffee,35.420,-86.167,g;TN,Wayne,35.430,-87.951,g;TN,Williamson,35.959,-86.988,g;TX,Limestone,31.466,-96.537,g;TX,Shelby,31.830,-93.965,g;VA,Brunswick,36.665,-77.994,g;VA,Wise,36.830,-82.766,g
+Carroll Chapel|MD,Baltimore,39.447,-76.719,c;TN,Unicoi,36.229,-82.319,c;TN,Unicoi,36.229,-82.320,c
+Carroll Chapel Cemetery|TX,Navarro,31.892,-96.442,g
+Carroll Chapman Pond Dam D-3531|SC,Darlington,34.433,-79.976,d
+Carroll Christian School|MD,Carroll,39.568,-76.979,s
+Carroll Church|VA,Henry,36.655,-79.708,c
+Carroll City Cemetery|IA,Carroll,42.056,-94.861,g
+Carroll City Hall|IA,Carroll,42.064,-94.867,
+Carroll City Public Library|IA,Carroll,42.064,-94.867,
+Carroll City Wastewater Plant|IA,Carroll,42.056,-94.844,
+Carroll Colony Cemetery|TX,McCulloch,31.169,-99.400,g
+Carroll Community College|MD,Carroll,39.531,-76.991,s
+Carroll Corners|MI,Delta,45.840,-87.111,;NY,Oswego,43.299,-75.979,
+Carroll Country Club|IA,Carroll,42.063,-94.825,
+Carroll County Agricultural Center|MD,Carroll,39.556,-77.001,
+Carroll County Airport|AR,Carroll,36.383,-93.621,a;TN,Carroll,36.087,-88.466,a
+Carroll County Ambulance Service|IA,Carroll,42.062,-94.867,
+Carroll County Ambulance Service Breda|IA,Carroll,42.182,-94.975,
+Carroll County Ambulance Service Coon Rapids|IA,Carroll,41.876,-94.688,
+Carroll County Ambulance Service Manning|IA,Carroll,41.904,-95.073,
+Carroll County Ambulance Service Templeton|IA,Carroll,41.919,-94.943,
+Carroll County Career and Technology Center|MD,Carroll,39.539,-76.993,s
+Carroll County Courthouse|AR,Carroll,36.365,-93.569,;GA,Carroll,33.580,-85.072,;IA,Carroll,42.065,-94.867,;MD,Carroll,39.571,-76.989,;OH,Carroll,40.572,-81.086,;TN,Carroll,36.001,-88.428,
+Carroll County Crossroads Academy|GA,Carroll,33.540,-85.251,s
+Carroll County Crossroads Middle School|GA,Carroll,33.635,-85.187,s
+Carroll County Detention Center|MD,Carroll,39.572,-76.987,
+Carroll County Emergency Medical Services|IN,Carroll,40.480,-86.396,;IN,Carroll,40.547,-86.480,;KY,Carroll,38.676,-85.173,
+Carroll County Evening High School|MD,Carroll,39.572,-76.987,s
+Carroll County Fairgrounds|MD,Carroll,39.646,-77.158,px
+Carroll County Farm|IL,Carroll,42.072,-89.986,x;NH,Carroll,43.683,-71.134,;TN,Carroll,35.980,-88.502,x
+Carroll County Farm Museum|MD,Carroll,39.558,-76.996,
+Carroll County Fire - Rescue Station 1|GA,Carroll,33.472,-85.224,
+Carroll County Fire - Rescue Station 12|GA,Carroll,33.465,-85.036,
+Carroll County Fire - Rescue Station 2|GA,Carroll,33.731,-85.023,
+Carroll County Fire - Rescue Station 4|GA,Carroll,33.456,-85.132,
+Carroll County Fire - Rescue Station 5|GA,Carroll,33.533,-85.012,
+Carroll County Fire - Rescue Station 6|GA,Carroll,33.545,-85.241,
+Carroll County Fire / Rescue Station 14|GA,Carroll,33.600,-85.294,
+Carroll County Fire / Rescue Station 15|GA,Carroll,33.652,-85.067,
+Carroll County Fire / Rescue Station 16|GA,Carroll,33.779,-84.968,
+Carroll County Fire / Rescue Station 3|GA,Carroll,33.644,-84.971,
+Carroll County Fire / Rescue Station 7|GA,Carroll,33.634,-85.174,
+Carroll County Fire / Rescue Station 8|GA,Carroll,33.493,-84.911,
+Carroll County Fire / Rescue Station 9|GA,Carroll,33.733,-84.939,
+Carroll County Fire Department Station 1 Mount Airy Volunteer Fire Company|MD,Carroll,39.383,-77.149,
+Carroll County Fire Department Station 10 New Windsor Fire and Hose Company|MD,Carroll,39.544,-77.109,
+Carroll County Fire Department Station 11 Harney Volunteer Fire Department|MD,Carroll,39.717,-77.208,
+Carroll County Fire Department Station 12 Sykesville Freedom District Fire Department|MD,Carroll,39.391,-76.962,
+Carroll County Fire Department Station 13 Gamber and Community Fire Company|MD,Carroll,39.469,-76.940,
+Carroll County Fire Department Station 14 Winfield Volunteer Fire Department|MD,Carroll,39.443,-77.044,
+Carroll County Fire Department Station 2 Hampstead Volunteer Company|MD,Carroll,39.610,-76.852,
+Carroll County Fire Department Station 3 Westminster Volunteer Fire Department|MD,Carroll,39.576,-76.995,
+Carroll County Fire Department Station 4 Manchester Volunteer Fire Department|MD,Carroll,39.662,-76.885,
+Carroll County Fire Department Station 5 Taneytown Volunteer Fire Company|MD,Carroll,39.659,-77.175,
+Carroll County Fire Department Station 6 Pleasant Valley Fire Company|MD,Carroll,39.633,-77.049,
+Carroll County Fire Department Station 7 Lineboro Volunteer Fire Department|MD,Carroll,39.719,-76.845,
+Carroll County Fire Department Station 8 Union Bridge Fire Department|MD,Carroll,39.568,-77.180,
+Carroll County Fire Department Station 9 Reese Volunteer Fire Department|MD,Carroll,39.543,-76.935,
+Carroll County Fire and Rescue|VA,Carroll,36.769,-80.724,
+Carroll County Fire and Rescue Headquarters|GA,Carroll,33.575,-85.050,
+Carroll County General Hospital Heliport|MD,Carroll,39.559,-76.990,a
+Carroll County Gun Club|MD,Carroll,39.431,-76.999,
+Carroll County Health Center|GA,Carroll,33.570,-85.074,h
+Carroll County High School|VA,Carroll,36.762,-80.723,s
+Carroll County Historical Museum|IA,Carroll,42.066,-94.866,
+Carroll County Home|IA,Carroll,42.101,-94.858,;MD,Carroll,39.558,-76.996,x;OH,Carroll,40.615,-81.067,
+Carroll County Home and Hospital School|MD,Carroll,39.572,-76.987,s
+Carroll County Infirmary|KY,Carroll,38.670,-85.131,x
+Carroll County Intermediate School|VA,Carroll,36.769,-80.739,s
+Carroll County Jail|GA,Carroll,33.581,-85.073,
+Carroll County Memorial Hospital|KY,Carroll,38.680,-85.169,h;MO,Carroll,39.377,-93.493,h
+Carroll County Park|IA,Carroll,41.906,-95.049,p;IA,Carroll,42.157,-94.700,p
+Carroll County Prison|GA,Carroll,33.579,-85.046,
+Carroll County Public Library - Eldersburg Branch|MD,Carroll,39.398,-76.936,
+Carroll County Public Library - Mount Airy Branch|MD,Carroll,39.369,-77.155,
+Carroll County Public Library - Taneytown Branch|MD,Carroll,39.649,-77.161,
+Carroll County Public Library - Westminster Branch|MD,Carroll,39.574,-76.995,
+Carroll County Regional Airport/Jack B Poage Field|MD,Carroll,39.608,-77.005,a
+Carroll County Rural Fire Department District 1 Huntingdon|TN,Carroll,35.989,-88.426,
+Carroll County Rural Fire Department District 10 Macedonia|TN,Carroll,36.127,-88.438,
+Carroll County Rural Fire Department District 11 McLemoresville|TN,Carroll,35.987,-88.574,
+Carroll County Rural Fire Department District 15 Twin City|TN,Carroll,36.034,-88.272,
+Carroll County Rural Fire Department District 16 Trezevant|TN,Carroll,36.013,-88.624,
+Carroll County Rural Fire Department District 17 Terry|TN,Carroll,35.902,-88.574,
+Carroll County Rural Fire Department District 19 Westport|TN,Carroll,35.896,-88.313,
+Carroll County Rural Fire Department District 2 Vale|TN,Carroll,36.107,-88.258,
+Carroll County Rural Fire Department District 3 Buena Vista|TN,Carroll,35.976,-88.288,
+Carroll County Rural Fire Department District 4 Clarksburg|TN,Carroll,35.872,-88.392,
+Carroll County Rural Fire Department District 5 Cedar Grove|TN,Carroll,35.825,-88.590,
+Carroll County Rural Fire Department District 8 Mixie|TN,Carroll,36.084,-88.353,
+Carroll County School for Retarded Children|MD,Carroll,39.575,-76.994,s
+Carroll County Sheriff's Office|AR,Carroll,36.355,-93.547,;GA,Carroll,33.569,-85.046,;IA,Carroll,42.065,-94.867,;IL,Carroll,42.101,-89.978,;IN,Carroll,40.585,-86.677,;KY,Carroll,38.682,-85.180,;MD,Carroll,39.572,-76.987,;MO,Carroll,39.357,-93.497,;MS,Carroll,33.508,-89.919,;NH,Carroll,43.684,-71.137,;OH,Carroll,40.572,-81.086,;TN,Carroll,36.002,-88.429,;VA,Carroll,36.768,-80.735,
+Carroll County Sports Complex|MD,Carroll,39.640,-77.000,p
+Carroll County Technical Education Center|GA,Carroll,33.567,-85.048,s
+Carroll County Vocational Center|TN,Carroll,36.006,-88.384,s
+Carroll County Volunteer Fire Department|OH,Carroll,40.588,-81.082,
+Carroll County-Tolson Airport|OH,Carroll,40.563,-81.079,a
+Carroll Couny Education Center|MD,Carroll,39.560,-76.992,s
+Carroll Creek Cemetery|TX,Jack,33.189,-98.073,g
+Carroll Creek Church|AL,Tuscaloosa,33.290,-87.569,c
+Carroll Daly House|DC,District of Columbia,38.908,-77.069,
+Carroll Dam|GA,Meriwether,32.977,-84.597,d;TX,DeWitt,29.125,-97.024,d;VA,Sussex,36.957,-77.000,d
+Carroll Dental Clinic|IA,Carroll,42.065,-94.864,h
+Carroll Elementary School|IL,Cook,41.742,-87.696,s;NE,Wayne,42.274,-97.191,s;OH,Fairfield,39.796,-82.700,s;TX,Navarro,32.091,-96.452,s;TX,Tarrant,32.927,-97.180,s
+Carroll Eye Care Associates Center|IA,Carroll,42.068,-94.866,h
+Carroll Eye Clinic|IA,Carroll,42.067,-94.869,h
+Carroll Farms|NY,Cortland,42.576,-76.253,
+Carroll Feed and Grain Incorporated Elevator|NE,Wayne,42.276,-97.189,
+Carroll Fire Department|IA,Carroll,42.066,-94.848,;IL,Champaign,40.131,-88.184,
+Carroll Fowler Elementary School|CA,Stanislaus,37.599,-120.947,s
+Carroll Furnace|TN,Dickson,36.219,-87.362,x
+Carroll Gap|NC,Clay,35.045,-83.855,w;NC,Watauga,36.225,-81.519,w
+Carroll Gardens Historic District|NY,Kings,40.680,-73.994,p
+Carroll General Hospital Heliport|AR,Carroll,36.359,-93.552,a
+Carroll Hall|CO,Denver,39.789,-105.032,;CT,Hartford,41.690,-72.769,;NC,Orange,35.910,-79.052,;NY,Monroe,43.102,-77.520,;OH,Summit,41.076,-81.511,;VA,Fairfax (city),38.832,-77.304,;VA,Lexington (city),37.791,-79.434,
+Carroll Health Center|IA,Carroll,42.084,-94.870,h;NC,Wake,35.800,-78.689,h
+Carroll High School|AL,Dale,31.461,-85.625,s;IA,Carroll,42.092,-94.862,s;LA,Ouachita,32.515,-92.086,s;OH,Montgomery,39.743,-84.113,s;TX,Nueces,27.718,-97.402,s;TX,Tarrant,32.942,-97.175,s
+Carroll Hill|MA,Worcester,42.156,-71.937,m;MT,Beaverhead,45.329,-113.241,m;NY,Cattaraugus,42.277,-78.843,m;NY,Delaware,42.183,-75.297,m;WV,Greenbrier,37.913,-80.433,m
+Carroll Hill Cemetery|VT,Franklin,44.739,-73.000,g
+Carroll Hill School|NY,Rensselaer,42.711,-73.681,s;WV,Greenbrier,37.930,-80.443,sx
+Carroll Hills School|OH,Carroll,40.614,-81.068,s
+Carroll Hills Training Center|OH,Carroll,40.577,-81.084,s
+Carroll Hollow Church|TN,Anderson,36.118,-84.154,c
+Carroll Hospital|MD,Carroll,39.558,-76.990,h
+Carroll House|MD,Kent,39.221,-76.070,
+Carroll Intermediate School|TX,Tarrant,32.954,-97.134,s
+Carroll Island|IL,Calhoun,39.336,-90.823,i;IL,Monroe,39.336,-90.067,ix;MD,Baltimore,39.321,-76.351,i;WA,Clallam,48.005,-124.725,i
+Carroll Island Shopping Center|MD,Baltimore,39.336,-76.400,
+Carroll Junior High School|LA,Ouachita,32.515,-92.084,s
+Carroll Junior-Senior High School|IN,Carroll,40.546,-86.481,s
+Carroll Kemp Corporation Dam|OH,Carroll,40.583,-81.098,d
+Carroll Kemp Corporation Reservoir|OH,Carroll,40.584,-81.098,l
+Carroll Knob|NC,Clay,35.075,-83.916,m
+Carroll L McKusick School|ME,Piscataquis,45.137,-69.430,sx
+Carroll Lake|GA,Carroll,33.603,-85.233,l;GA,Meriwether,32.976,-84.597,l;MI,Oakland,42.609,-83.479,l;MI,Van Buren,42.256,-86.073,l;MS,Carroll,33.532,-89.886,l;NC,Clay,35.063,-83.917,l;SD,Charles Mix,43.459,-98.786,l;TN,Carroll,36.104,-88.482,l;TX,DeWitt,29.125,-97.024,l;TX,Foard,34.064,-99.734,l;TX,Navarro,31.950,-96.506,l;TX,Navarro,31.998,-96.092,l;VA,Sussex,36.957,-77.000,l;WI,Bayfield,46.540,-91.522,l;WY,Albany,41.414,-105.731,l
+Carroll Lake Dam|AL,Russell,32.290,-85.230,d;TN,Carroll,36.100,-88.485,d;TX,Anderson,31.790,-95.864,d;TX,Foard,34.065,-99.734,d;TX,Navarro,31.952,-96.505,d
+Carroll Lake-View Airport|TX,Johnson,32.463,-97.114,ax
+Carroll Lane Elementary School|TX,Nueces,27.740,-97.396,s;TX,Nueces,27.741,-97.397,s
+Carroll Little League Complex|IA,Carroll,42.094,-94.866,p
+Carroll Magnet Middle School|NC,Wake,35.843,-78.642,s
+Carroll Manor|IA,Carroll,42.053,-94.864,h
+Carroll Manor Elementary School|MD,Baltimore,39.498,-76.524,s;MD,Frederick,39.313,-77.469,s
+Carroll Manor Fire Company Station 14|MD,Frederick,39.309,-77.474,
+Carroll Manor Nursing Home|MD,Prince George's,38.953,-76.979,h
+Carroll Manor Nursing and Rehabilitation Center|DC,District of Columbia,38.945,-76.996,h
+Carroll Manor Park|MD,Baltimore,39.497,-76.525,p
+Carroll Mansion|MD,Baltimore (city),39.289,-76.604,
+Carroll Memory Gardens|GA,Carroll,33.546,-85.062,g
+Carroll Methodist Church|NE,Wayne,42.276,-97.189,c
+Carroll Middle School|IA,Carroll,42.095,-94.861,s;TX,Tarrant,32.959,-97.115,s;TX,Tarrant,32.970,-97.133,s
+Carroll Middle School Football Field and Track|TX,Tarrant,32.974,-97.136,p
+Carroll Mine|SD,Lawrence,44.381,-103.790,n
+Carroll Mountain|NC,Clay,35.052,-83.864,m
+Carroll Municipal Building|OH,Fairfield,39.799,-82.702,
+Carroll Municipal Golf Course|IA,Carroll,42.086,-94.864,
+Carroll Number 1 Dam|WY,Natrona,42.840,-106.251,d
+Carroll Number 1 Reservoir|WY,Natrona,42.840,-106.251,l
+Carroll Number 2 Dam|WY,Natrona,42.850,-106.252,d
+Carroll Number 2 Reservoir|WY,Natrona,42.850,-106.252,l
+Carroll Park|IL,Cook,41.868,-87.797,p;IL,DuPage,41.779,-88.017,p;MD,Baltimore (city),39.278,-76.646,p;MI,Bay,43.599,-83.861,p;NY,Kings,40.681,-73.995,p;SC,York,34.913,-81.040,p
+Carroll Park Municipal Golf Course|MD,Baltimore (city),39.275,-76.652,
+Carroll Parks|CA,Los Angeles,33.770,-118.164,p
+Carroll Peak|NV,Esmeralda,37.689,-117.359,m
+Carroll Peak Elementary School|TX,Tarrant,32.725,-97.313,s
+Carroll Pit|WY,Albany,41.314,-105.567,n
+Carroll Place Assisted Living Facility|AL,Baldwin,30.514,-87.882,
+Carroll Plantation|LA,St. John the Baptist,30.009,-90.636,
+Carroll Plaza Shopping Center|MD,Carroll,39.584,-76.991,
+Carroll Point|MD,Baltimore,39.313,-76.322,
+Carroll Police Department|IA,Carroll,42.064,-94.867,;NH,Coos,44.268,-71.557,;OH,Fairfield,39.799,-82.702,
+Carroll Pond|FL,Jackson,30.731,-85.113,l;MD,St. Mary's,38.177,-76.356,l;SC,Lexington,33.885,-81.234,l
+Carroll Prison|DC,District of Columbia,38.888,-77.005,x
+Carroll Prospect|NM,Sierra,33.029,-107.208,n
+Carroll Railroad Station|FL,Polk,27.841,-81.831,
+Carroll Ranch|MT,Beaverhead,45.295,-112.985,;MT,Park,45.963,-110.578,;WY,Albany,41.428,-105.746,
+Carroll Regional Medical Center|AR,Carroll,36.359,-93.552,h
+Carroll Residence Hall|NC,Orange,35.785,-78.673,
+Carroll Road Church|TX,Tarrant,32.929,-97.134,c
+Carroll Row|DC,District of Columbia,38.888,-77.004,x
+Carroll Rural Volunteer Fire Department|TN,Carroll,36.023,-88.410,
+Carroll Sand and Gravel Pit|CA,Shasta,40.847,-121.926,n
+Carroll School|AL,Choctaw,31.824,-88.391,sx;AL,Pickens,33.442,-87.916,sx;CA,Sacramento,38.322,-121.417,sx;IL,Peoria,40.880,-89.828,sx;MA,Middlesex,42.428,-71.320,s;MI,Ottawa,43.049,-85.847,s;MO,Clay,39.253,-94.356,s;SC,Bamberg,33.303,-81.038,s;SD,Charles Mix,43.457,-98.766,s;TN,Carroll,35.984,-88.220,sx;TN,Coffee,35.408,-86.197,sx;TN,Wilson,36.285,-86.273,s;TX,Tarrant,32.691,-97.354,s
+Carroll School Number 2|KY,Whitley,36.744,-84.126,s
+Carroll Senior Citizens Center|DC,District of Columbia,38.877,-77.000,p
+Carroll Smith Elementary School|AR,Mississippi,35.699,-89.977,s
+Carroll Spring Church|TX,Henderson,32.049,-95.767,c
+Carroll Springs School|MD,Carroll,39.559,-76.992,s
+Carroll State Forest|NH,Merrimack,43.287,-71.807,o
+Carroll Station|NH,Coos,44.319,-71.543,;NV,Lander,39.261,-117.682,
+Carroll Street Bridge|NY,Kings,40.678,-73.989,r
+Carroll Street Cemetery|AL,Pike,31.816,-85.983,g
+Carroll Street Pentecostal Free Will Baptist Church|NC,Duplin,34.895,-78.056,c
+Carroll Summit|NV,Churchill,39.264,-117.727,m
+Carroll Town Hall|NY,Chautauqua,42.052,-79.160,
+Carroll Township Cemetery|ND,Slope,46.381,-103.009,g
+Carroll Township Emergency Medical and Fire Services|OH,Ottawa,41.567,-83.147,
+Carroll Township Fire and Rescue|IL,Vermilion,39.928,-87.740,
+Carroll Township Police Department|OH,Ottawa,41.566,-83.147,;PA,Washington,40.169,-79.915,;PA,York,40.110,-76.988,
+Carroll Township School|OH,Ottawa,41.568,-83.146,s
+Carroll Township Volunteer Fire Department Station 63|PA,Washington,40.169,-79.892,
+Carroll Trail|NH,Coos,44.312,-71.466,t
+Carroll Trail Fishing Access Site|MT,Fergus,47.075,-109.429,
+Carroll United Methodist Church|MD,Baltimore,39.441,-76.715,c
+Carroll University|WI,Waukesha,43.003,-88.226,s
+Carroll Valley Police Department|PA,Adams,39.761,-77.382,
+Carroll Valley Resort Golf Course|PA,Adams,39.759,-77.378,
+Carroll Vista Industrial Park|GA,Carroll,33.742,-84.949,
+Carroll Volunteer Fire Department|NE,Wayne,42.276,-97.189,
+Carroll Water Treatment Plant|IA,Carroll,42.052,-94.860,
+Carroll Windmill|CO,Weld,40.670,-104.603,;NM,De Baca,34.246,-104.032,
+Carroll and Lebby Learning Resource Center|SC,Bamberg,33.313,-81.126,
+Carroll's Airpark|IN,Delaware,40.128,-85.441,a
+Carroll's Airport|OH,Lorain,41.334,-82.107,ax
+Carroll's Woods Park|MN,Dakota,44.744,-93.139,p
+Carroll-Western United Methodist Church|MD,Calvert,38.525,-76.618,c
+Carrolls Center Shopping Center|DE,Kent,39.142,-75.522,
+Carrolls Church|GA,Franklin,34.358,-83.176,c
+Carrolls Creek Baptist Church|AL,Tuscaloosa,33.324,-87.574,c
+Carrolls Creek Cemetery|AL,Tuscaloosa,33.324,-87.574,g
+Carrolls Creek Island County Park|AL,Tuscaloosa,33.317,-87.547,p
+Carrolls Creek Volunteer Fire Department Station 1|AL,Tuscaloosa,33.324,-87.581,
+Carrolls Creek Volunteer Fire Department Station 2|AL,Tuscaloosa,33.360,-87.582,
+Carrolls Creek Volunteer Fire Department Station 3|AL,Tuscaloosa,33.317,-87.601,
+Carrolls Farm|OH,Darke,39.940,-84.556,
+Carrolls Hill|WA,Cowlitz,46.115,-122.863,m
+Carrolls Lake|GA,Richmond,33.322,-82.093,l
+Carrolls Lake Dam|GA,Richmond,33.322,-82.093,d
+Carrolls Mill|AL,Lauderdale,34.918,-87.913,x
+Carrolls Pond|GA,Lowndes,30.656,-83.275,l;GA,Lowndes,30.691,-83.228,l;MA,Worcester,42.363,-71.790,l
+Carrolls Pond Dam|GA,Lowndes,30.655,-83.275,d
+Carrollton Area Career Center|MO,Carroll,39.371,-93.490,s
+Carrollton Avenue Baptist Church|LA,Orleans,29.957,-90.120,c
+Carrollton Avenue Church of Christ|LA,Orleans,29.972,-90.102,c
+Carrollton Baptist Church|AL,Pickens,33.263,-88.096,c;MS,Carroll,33.508,-89.921,c
+Carrollton Bar|MI,Saginaw,43.459,-83.917,i
+Carrollton Cemetery|AL,Pickens,33.267,-88.099,g;AR,Carroll,36.265,-93.322,g;LA,Orleans,29.948,-90.122,g
+Carrollton City Cemetery|GA,Carroll,33.581,-85.082,g
+Carrollton City Hall|GA,Carroll,33.582,-85.075,;TX,Dallas,32.976,-96.889,
+Carrollton Club Pond|OH,Carroll,40.529,-81.208,l
+Carrollton Courthouse|LA,Orleans,29.944,-90.133,x
+Carrollton Courthouse Square Historic District|IL,Greene,39.301,-90.408,p
+Carrollton Covered Bridge|WV,Barbour,39.090,-80.087,r
+Carrollton Dam|TX,Dallas,32.966,-96.944,d
+Carrollton Elementary School|GA,Carroll,33.560,-85.084,s;IL,Greene,39.296,-90.407,s;MD,Prince George's,38.968,-76.875,s;OH,Carroll,40.573,-81.083,s;TX,Dallas,32.956,-96.895,s;VA,Isle of Wight,36.939,-76.557,s
+Carrollton Fire Department|GA,Carroll,33.577,-85.077,;KY,Carroll,38.677,-85.175,;MO,Carroll,39.365,-93.482,
+Carrollton Fire Department Station 1|TX,Dallas,32.954,-96.899,
+Carrollton Fire Department Station 2|TX,Dallas,32.975,-96.893,
+Carrollton Fire Department Station 22|GA,Carroll,33.581,-85.098,
+Carrollton Fire Department Station 23|GA,Carroll,33.553,-85.067,
+Carrollton Fire Department Station 3|TX,Dallas,32.973,-96.856,
+Carrollton Fire Department Station 4|TX,Denton,33.012,-96.869,
+Carrollton Fire Department Station 5|TX,Dallas,32.941,-96.916,
+Carrollton Fire Department Station 6|TX,Denton,33.009,-96.916,
+Carrollton Fire Department Station 7|TX,Denton,33.040,-96.881,
+Carrollton Fire Protection District|IL,Greene,39.301,-90.410,
+Carrollton Fire Station|MI,Saginaw,43.453,-83.935,
+Carrollton High School|AL,Pickens,33.260,-88.094,s;GA,Carroll,33.566,-85.081,s;IL,Greene,39.294,-90.403,s;MI,Saginaw,43.464,-83.937,s;MO,Carroll,39.368,-93.490,s;OH,Carroll,40.573,-81.082,s
+Carrollton Historic District|LA,Orleans,29.950,-90.127,p
+Carrollton Hollow Cemetery|AR,Boone,36.444,-92.964,g
+Carrollton IOOF Cemetery|KY,Carroll,38.678,-85.172,g
+Carrollton Industrial Park|GA,Carroll,33.582,-85.097,
+Carrollton Junior High School|AL,Pickens,33.257,-88.090,sx;GA,Carroll,33.559,-85.081,s;MO,Carroll,39.369,-93.490,s
+Carrollton Memorial Airport|MO,Carroll,39.312,-93.505,a
+Carrollton Methodist Church|AL,Pickens,33.263,-88.093,c
+Carrollton Middle School|GA,Carroll,33.562,-85.085,s
+Carrollton Municipal Airport|GA,Carroll,33.599,-85.048,ax
+Carrollton Nike Park|VA,Isle of Wight,36.959,-76.561,p
+Carrollton Park|WI,Milwaukee,42.880,-87.868,p
+Carrollton Plaza Shopping Center|OH,Montgomery,39.678,-84.233,
+Carrollton Police Department|AL,Pickens,33.261,-88.095,;GA,Carroll,33.578,-85.076,;IL,Greene,39.301,-90.410,;KY,Carroll,38.677,-85.174,;TX,Dallas,32.977,-96.887,
+Carrollton Presbyterian Church|LA,Orleans,29.953,-90.124,c;MS,Carroll,33.508,-89.919,c
+Carrollton Public Library|TX,Dallas,29.782,-96.887,;VA,Isle of Wight,36.941,-76.557,
+Carrollton Recreation Lake|MO,Carroll,39.330,-93.524,l
+Carrollton Recreation Lake Dam|MO,Carroll,39.335,-93.525,d
+Carrollton Ridge Church|IL,Pike,39.407,-90.797,c
+Carrollton School|AR,Carroll,36.262,-93.320,sx;FL,Miami-Dade,25.248,-80.719,s;LA,Orleans,29.953,-90.134,sx;LA,Orleans,29.954,-90.124,s
+Carrollton School of the Sacred Heart|FL,Miami-Dade,25.696,-80.272,s
+Carrollton Shopping Center|LA,Orleans,29.968,-90.111,;MO,St. Louis,38.762,-90.421,
+Carrollton Township Fire Department|MI,Saginaw,43.454,-83.935,
+Carrollton Township Hall|MI,Saginaw,43.467,-83.939,
+Carrollton Township Police Department|MI,Saginaw,43.467,-83.939,
+Carrollton Transit Station|LA,Orleans,29.951,-90.130,
+Carrollton United Methodist Church|LA,Orleans,29.945,-90.131,c
+Carrollton Village Fire Department|OH,Carroll,40.572,-81.089,
+Carrollton Volunteer Fire Department|AL,Pickens,33.258,-88.093,;VA,Isle of Wight,36.935,-76.531,
+Carrollton Water Purification Plant|LA,St. Bernard,29.960,-90.130,
+Carrollton Waterworks|GA,Carroll,33.596,-85.079,
+Carrollton West Church of Christ|TX,Denton,33.005,-96.897,c
+Carrollton-Hollygrove Community Center|LA,Orleans,29.969,-90.122,
+Carrollton-Hollygrove Senior Citizen Center|LA,Orleans,29.969,-90.122,
+Carrolltown 6th Ward Elementary School|PA,Cambria,40.603,-78.708,s
+Carrolltown Airport|PA,Cambria,40.599,-78.679,ax
+Carrolltown Church|TX,Shelby,31.805,-93.997,c
+Carrolltown Fire Engine Company Station 51|PA,Cambria,40.601,-78.709,
+Carrolltown Mall Shopping Center|MD,Carroll,39.397,-76.934,
+Carrolltown Police Department|PA,Cambria,40.603,-78.707,
+Carrolltown Reservoir|PA,Cambria,40.595,-78.698,l
+Carrolltown Station|MI,Saginaw,43.454,-83.935,
+Carrolltowne Elementary School|MD,Carroll,39.394,-76.934,s
+Carrollville|MS,Prentiss,34.527,-88.658,x
+Carrollville Cemetery|MS,Prentiss,34.524,-88.656,g
+Carrollville Hill|TN,Wayne,35.394,-87.970,m
+Carrollwood Elementary School|FL,Hillsborough,28.052,-82.500,s
+Carrollwood Oaks Shopping Center|FL,Hillsborough,28.074,-82.438,
+Carrollwood Park|MN,Dakota,44.745,-93.225,p
+Carrollwood-Messiah Lutheran Church|FL,Hillsborough,28.054,-82.496,c
+Carrols Lake|AL,Talladega,33.633,-86.058,l
+Carrolton Cemetery|MN,Fillmore,43.732,-92.070,g
+Carroltown|DE,Kent,39.307,-75.542,
+Carrolwood Community Hospital|FL,Hillsborough,28.057,-82.503,h
+Carron Baptist Church|DC,District of Columbia,38.874,-77.012,c
+Carron Cemetery|LA,Acadia,30.480,-92.368,g
+Carronde Park|MI,Berrien,42.070,-86.467,p
+Carrot Island|NC,Carteret,34.706,-76.636,i
+Carrot Knoll|WY,Teton,44.007,-110.876,w
+Carrot Lake|MN,Cook,48.022,-90.228,l
+Carrot Ridge Volunteer Fire District|ID,Idaho,46.326,-116.077,
+Carrotwood Park|CA,Orange,33.708,-117.760,p
+Carrousel Cellars|CA,Santa Clara,37.042,-121.629,
+Carrousel Day Center|FL,Miami-Dade,25.838,-80.265,s
+Carrousel at Palmetto Shopping Center|FL,Manatee,27.497,-82.562,
+Carrow Hill|NY,Clinton,44.496,-73.660,m
+Carroway Cemetery|NC,Yancey,35.851,-82.197,g
+Carroway Lake Dam|MS,Newton,32.247,-89.005,d
+Carroway Pond Dam|MS,Hinds,32.070,-90.640,d
+Carrs Beach|MD,Anne Arundel,38.956,-76.470,e
+Carrs Chapel|AL,Pike,31.892,-85.869,c;NC,Sampson,34.898,-78.453,c;TX,Floyd,33.926,-101.513,c
+Carrs Chapel Cemetery|TX,Floyd,33.926,-101.513,g
+Carrs Chapel School|TN,Putnam,36.097,-85.704,s
+Carrs Chapel United Methodist Church|TN,Putnam,36.096,-85.703,c
+Carrs Church|KY,Lewis,38.661,-83.418,c
+Carrs Cove|NY,Cayuga,42.821,-76.704,b
+Carrs Creek|MD,Anne Arundel,38.785,-76.535,b
+Carrs Creek State Forest|MO,Shannon,37.163,-91.131,o
+Carrs Hill Baptist Church Cemetery|NC,Transylvania,35.206,-82.715,g
+Carrs Island|GA,McIntosh,31.345,-81.483,i
+Carrs Lake|MS,Pearl River,30.805,-89.795,l
+Carrs Landing|OH,Adams,38.643,-83.643,
+Carrs Marsh|VA,Accomack,37.934,-75.325,q
+Carrs Mill Park|MD,Howard,39.318,-77.054,p
+Carrs Neck|GA,Liberty,31.716,-81.321,
+Carrs Point|NY,St. Lawrence,44.906,-75.127,x
+Carrs Point Landing|LA,Concordia,30.998,-91.647,x
+Carrs Precinct|MS,Calhoun,34.103,-89.195,x
+Carrs Row|OH,Hamilton,39.100,-84.508,x
+Carrs Run Cemetery|OH,Pike,39.121,-82.870,g
+Carrs Run Church|OH,Pike,39.121,-82.868,c
+Carrs School|KY,Lewis,38.662,-83.424,sx
+Carrs Station|GA,Hancock,33.175,-83.122,
+Carrs Store|IL,Hardin,37.577,-88.190,x
+Carrsbrook|VA,Albemarle,38.093,-78.456,
+Carrsville Cemetery|MO,Henry,38.516,-93.849,g
+Carrsville Elementary School|VA,Isle of Wight,36.714,-76.833,s
+Carrsville Volunteer Fire Department|VA,Isle of Wight,36.710,-76.822,
+Carrun Church|AR,Sevier,33.908,-94.282,c
+Carruth Building|GA,Bulloch,32.424,-81.782,
+Carruth Cemetery|AR,Sebastian,35.372,-94.115,g;LA,East Feliciana,30.932,-91.054,g;LA,St. Helena,30.919,-90.708,g
+Carruth Lake Dam|MS,Amite,31.212,-90.575,d
+Carruth School|AR,Crittenden,35.263,-90.271,sx
+Carruthers Cemetery|TN,Washington,36.328,-82.364,g
+Carruthers Elementary School|IL,Jackson,37.781,-89.338,s
+Carruthers Memorial Park|OR,Clatsop,46.192,-123.930,p
+Carruthers Ranch|CO,Park,39.073,-105.862,;TX,Terrell,30.036,-102.329,
+Carruthers Tank|TX,Reeves,31.593,-103.955,l
+Carruths Mill|GA,Madison,34.245,-83.226,x
+Carruths Store|MS,Amite,31.010,-91.009,x
+Carrvale Park|VA,Loudoun,39.118,-77.544,p
+Carrville|IA,Floyd,43.009,-92.575,
+Carrville Baptist Church|AL,Tallapoosa,32.550,-85.876,c
+Carrway Cemetery|LA,Franklin,31.947,-91.786,g
+Carry A Nation House|KS,Barber,37.276,-98.582,
+Carry Bay|VT,Grand Isle,44.839,-73.280,b
+Carry Bay Campground|VT,Grand Isle,44.838,-73.273,
+Carry Bog|ME,Piscataquis,46.181,-69.357,q
+Carry Brook Camp|ME,Aroostook,46.543,-68.525,
+Carry Creek School|KS,Dickinson,38.866,-96.964,sx
+Carry Falls Reservoir|NY,St. Lawrence,44.407,-74.733,l
+Carry Farm|ME,Penobscot,45.293,-68.164,
+Carry Hill City Park|AL,Madison,34.740,-86.604,p
+Carry Lake|ME,Aroostook,46.220,-67.866,l
+Carry Mount Baptist Church|AL,Monroe,31.582,-87.430,c
+Carry Mount Cemetery|AL,Monroe,31.582,-87.430,g
+Carry Pond|ME,Aroostook,47.085,-68.277,l;ME,Penobscot,46.345,-68.594,l;ME,Piscataquis,45.873,-69.163,l;NY,Hamilton,43.682,-74.489,l
+Carry Reservoir|OR,Harney,43.216,-118.283,l
+Carry Trail|ME,Piscataquis,45.405,-68.891,t;ME,Piscataquis,46.166,-69.339,t
+Carry Trail Campsite|ME,Piscataquis,46.284,-69.555,
+Carryall Township Hall|OH,Paulding,41.180,-84.741,
+Carrying Place|ME,Hancock,44.446,-68.474,b;ME,Washington,44.442,-67.888,;NY,Jefferson,44.051,-76.270,b;VT,Grand Isle,44.829,-73.274,
+Carrying Place Bridge|ME,Knox,44.092,-68.831,r
+Carrying Place Cove|ME,Sagadahoc,43.743,-69.865,b;ME,Washington,44.450,-67.899,b;ME,Washington,44.520,-67.707,b;ME,Washington,44.545,-67.784,b;ME,Washington,44.807,-66.978,b;ME,Washington,44.838,-67.131,b;ME,Washington,44.919,-67.021,b
+Carrying Place Head|ME,Sagadahoc,43.743,-69.869,
+Carrying Place Inlet|ME,Hancock,44.529,-68.266,b
+Carrying Place Island|ME,Washington,44.519,-67.696,i

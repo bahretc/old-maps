@@ -1,0 +1,716 @@
+Cal-Vel School|NC,Person,36.433,-78.970,sx
+Calva Cemetery|AR,Pulaski,34.821,-92.214,g
+Calva Railroad Station|AZ,Graham,33.181,-110.184,
+Calvada Meadows Airport|NV,Nye,36.268,-115.994,a
+Calvada Mill|NV,Esmeralda,37.755,-117.635,x
+Calvada Station|NV,Washoe,39.467,-120.001,
+Calvalier Cemetery|OK,Mayes,36.159,-95.167,g
+Calvario Assembly of God Church|TX,Willacy,26.491,-97.791,c
+Calvario Baptist Church|TX,Nueces,27.750,-97.432,c
+Calvario Centro Cristiano|CA,Merced,37.350,-120.595,c
+Calvary Academy|IL,Cook,41.599,-87.617,s
+Calvary Academy School|NJ,Ocean,40.104,-74.175,s
+Calvary African Methodist Episcopal Church|NY,Nassau,40.869,-73.635,c;PA,Allegheny,40.404,-79.868,c;SC,Charleston,32.838,-79.958,c
+Calvary African Methodist Episcopal Church Cemetery|SC,Orangeburg,33.585,-80.911,g
+Calvary African Methodist Episcopal Zion Church|NY,Queens,40.699,-73.794,c
+Calvary Alliance Church|CT,New Haven,41.239,-73.050,c;IA,Cerro Gordo,43.156,-93.204,c;ND,Ward,48.256,-101.306,c;NY,Wyoming,42.527,-78.414,c
+Calvary Apostolic Academy|CO,Arapahoe,39.667,-104.919,s
+Calvary Apostolic Assembly Church|OH,Cuyahoga,41.483,-81.619,c
+Calvary Apostolic Church|AL,Cullman,34.098,-86.849,c;CT,New Haven,41.604,-73.020,c;FL,Sumter,28.912,-82.036,c;IA,Marshall,42.026,-92.908,c;IA,Polk,41.607,-93.568,c;IN,Hamilton,40.032,-86.011,c;KS,Saline,38.820,-97.629,c;KY,Jefferson,38.172,-85.796,c;LA,Calcasieu,30.321,-93.662,c;MD,Montgomery,39.136,-77.202,c;MI,Calhoun,42.356,-85.205,c;MN,Blue Earth,44.149,-93.984,c;MO,Phelps,37.996,-91.626,c;MS,Lauderdale,32.362,-88.719,c;OH,Franklin,39.987,-83.006,c;TX,Bexar,29.566,-98.394,c;TX,Dallas,32.894,-96.587,c;TX,Wise,33.209,-97.765,c
+Calvary Apostolic Pentecostal Church|AR,Sebastian,35.330,-94.430,c
+Calvary Apostolic Pentecostal United Church|KS,Sedgwick,37.701,-97.376,c
+Calvary Apostolic Tabernacle|CA,Los Angeles,33.864,-118.134,c;MI,Genesee,43.004,-83.727,c;WA,Snohomish,47.825,-122.314,c
+Calvary Apostolic Temple|MI,Kalamazoo,42.300,-85.570,c
+Calvary Apostolic United Pentecostal Church|CA,Solano,38.358,-121.983,c
+Calvary Assembly|FL,Orange,28.566,-81.585,c
+Calvary Assembly American Christian School|FL,Orange,28.540,-81.531,s
+Calvary Assembly Church|CA,Los Angeles,33.974,-118.350,c;FL,Orange,28.600,-81.353,c;IA,Franklin,42.738,-93.202,c;MN,Washington,45.033,-92.807,c
+Calvary Assembly of God|AZ,Pima,32.167,-111.098,c;DE,New Castle,39.813,-75.537,c;FL,Manatee,27.468,-82.589,c;FL,Osceola,28.296,-81.404,c;FL,St. Lucie,27.295,-80.353,c;NY,Jefferson,43.979,-75.628,c;NY,Ontario,42.900,-77.290,c;NY,Orange,41.344,-74.215,c;NY,Westchester,41.130,-73.789,c;OK,Le Flore,35.083,-94.630,c;OK,Payne,36.130,-97.024,c;OR,Clatsop,46.153,-123.928,c
+Calvary Assembly of God Church|AL,Dallas,32.433,-87.026,c;AL,Mobile,30.595,-88.179,c;AL,Montgomery,32.419,-86.285,c;AR,Ouachita,33.589,-92.831,c;AR,Pulaski,34.759,-92.264,c;AR,Sebastian,35.346,-94.416,c;CA,Kern,35.616,-117.686,c;CA,Los Angeles,33.792,-118.318,c;CA,Los Angeles,34.075,-118.032,c;CA,Merced,37.294,-120.499,c;CA,Sacramento,38.679,-121.171,c;CA,San Bernardino,34.085,-117.469,c;CA,San Bernardino,34.165,-117.275,c;CA,San Diego,33.128,-117.066,c;CA,Tulare,36.081,-119.021,c;CA,Ventura,34.243,-119.047,c;CA,Ventura,34.273,-119.269,c;CO,La Plata,37.269,-107.877,c;DE,Kent,39.119,-75.514,c;FL,St. Johns,29.916,-81.335,c;FL,Volusia,29.274,-81.048,c;GA,Chatham,32.120,-81.263,c;GA,Polk,34.006,-85.259,c;IA,Dallas,41.518,-94.226,c;IA,Polk,41.652,-93.612,c;IA,Pottawattamie,41.255,-95.874,c;IL,Knox,40.954,-90.367,c;IL,McHenry,42.244,-88.285,c;IN,Lake,41.573,-87.421,c;KS,Sedgwick,37.645,-97.244,c;LA,Calcasieu,30.221,-93.191,c;MA,Hampden,42.066,-72.679,c;MD,Baltimore (city),39.292,-76.704,c;MD,Frederick,39.461,-77.366,c;MI,Ingham,42.683,-84.591,c;MI,Kent,43.219,-85.650,c;MO,Jackson,38.954,-94.476,c;MS,Hinds,32.363,-90.180,c;MT,Glacier,48.557,-113.013,c;NE,Box Butte,42.097,-102.854,c;NE,Dawson,40.787,-99.749,c;NE,Hall,40.935,-98.356,c;NE,Lincoln,41.137,-100.760,c;NH,Belknap,43.521,-71.471,c;NH,Hillsborough,42.790,-71.453,c;NM,Eddy,32.421,-104.229,c;NY,Chautauqua,42.091,-79.237,c;NY,Columbia,42.287,-73.746,c;NY,Montgomery,42.934,-74.185,c;NY,Richmond,40.540,-74.161,c;NY,Warren,43.309,-73.659,c;OH,Delaware,40.289,-83.066,c;OH,Lucas,41.604,-83.659,c;OH,Mahoning,41.015,-80.673,c;OH,Sandusky,41.346,-83.119,c;OK,Garfield,36.425,-97.872,c;OK,Oklahoma,35.436,-97.358,c;TN,Davidson,36.186,-86.675,c;TX,Bowie,33.442,-94.071,c;TX,Dallam,36.068,-102.524,c;TX,Dallas,32.655,-96.618,c;VA,Hampton (city),37.032,-76.304,c;WI,Kewaunee,44.608,-87.437,c;WI,La Crosse,43.811,-91.250,c;WI,Manitowoc,44.096,-87.656,c;WI,Washington,43.413,-88.163,c
+Calvary Association Temple of God|IL,Cook,41.551,-87.684,c
+Calvary Auditorium|CA,Los Angeles,34.128,-118.247,
+Calvary Baptist|NC,Davie,35.862,-80.549,c
+Calvary Baptist Academy|IL,McLean,40.524,-88.992,s;MI,Midland,43.653,-84.276,s;MN,Isanti,45.575,-93.253,s;WA,Snohomish,47.973,-122.209,s;WV,Putnam,38.444,-81.975,s
+Calvary Baptist Academy School|LA,Caddo,32.404,-93.762,s
+Calvary Baptist Bible Church|IL,Peoria,40.710,-89.625,c
+Calvary Baptist Cemetery|GA,Coweta,33.324,-84.719,g;GA,Hall,34.259,-83.818,g;MN,Aitkin,46.419,-93.601,g
+Calvary Baptist Chapel|FL,Lee,26.705,-81.854,c
+Calvary Baptist Chapel Church|TX,Harris,30.039,-95.080,c
+Calvary Baptist Christian School|CA,Solano,38.249,-122.055,s;WI,Dane,43.183,-89.246,s;WI,Jefferson,43.180,-88.751,s
+Calvary Baptist Church|AL,Autauga,32.463,-86.486,c;AL,Baldwin,30.411,-87.696,c;AL,Barbour,31.876,-85.148,c;AL,Bibb,32.942,-87.129,c;AL,Calhoun,33.615,-85.833,c;AL,Chambers,32.838,-85.233,c;AL,Clarke,31.784,-87.759,c;AL,Coffee,31.372,-85.887,c;AL,Colbert,34.738,-87.704,c;AL,Colbert,34.754,-87.695,c;AL,Elmore,32.545,-86.213,c;AL,Etowah,34.002,-85.964,c;AL,Etowah,34.029,-86.096,c;AL,Franklin,34.527,-87.716,c;AL,Houston,31.237,-85.414,c;AL,Jackson,34.650,-86.033,c;AL,Jefferson,33.399,-86.971,c;AL,Jefferson,33.526,-86.823,c;AL,Lawrence,34.582,-87.414,c;AL,Madison,34.768,-86.629,c;AL,Marengo,32.225,-87.793,c;AL,Mobile,30.675,-88.056,c;AL,Mobile,30.718,-88.103,c;AL,Montgomery,32.362,-86.303,c;AL,Morgan,34.619,-87.038,c;AL,Pike,31.817,-85.972,c;AL,Talladega,33.282,-86.357,c;AL,Tallapoosa,32.555,-85.848,c;AL,Tuscaloosa,33.206,-87.553,c;AR,Boone,36.237,-93.115,c;AR,Conway,35.157,-92.744,c;AR,Crittenden,35.166,-90.194,c;AR,Faulkner,35.080,-92.506,c;AR,Greene,36.068,-90.481,c;AR,Independence,35.774,-91.634,c;AR,Jefferson,34.229,-92.018,c;AR,Miller,33.415,-94.021,c;AR,Mississippi,35.703,-89.976,c;AR,Mississippi,35.929,-89.924,c;AR,Ouachita,33.610,-92.757,c;AR,Phillips,34.540,-90.590,c;AR,Polk,34.590,-94.236,c;AR,Pulaski,34.758,-92.207,c;AR,Pulaski,34.770,-92.338,c;AR,Saline,34.573,-92.593,c;AR,Sebastian,35.402,-94.403,c;AR,Washington,36.082,-94.192,c;AZ,Cochise,31.963,-110.357,c;AZ,Maricopa,33.418,-111.898,c;AZ,Maricopa,33.423,-111.749,c;AZ,Maricopa,33.581,-112.240,c;AZ,Mohave,34.459,-114.259,c;AZ,Mohave,35.258,-113.991,c;AZ,Navajo,34.249,-110.040,c;AZ,Pima,32.211,-110.901,c;AZ,Yuma,32.680,-114.621,c;CA,Alameda,37.626,-122.065,c;CA,Alameda,37.769,-122.182,c;CA,Butte,39.363,-121.705,c;CA,Butte,39.755,-121.607,c;CA,Humboldt,40.777,-124.164,c;CA,Imperial,32.982,-115.539,cx;CA,Inyo,37.361,-118.411,c;CA,Kern,35.382,-118.992,c;CA,Lassen,40.430,-120.658,c;CA,Los Angeles,33.860,-118.184,c;CA,Los Angeles,33.899,-118.133,c;CA,Los Angeles,33.917,-118.346,c;CA,Los Angeles,33.981,-118.041,c;CA,Los Angeles,33.985,-118.247,c;CA,Los Angeles,34.025,-117.951,c;CA,Los Angeles,34.027,-118.479,c;CA,Los Angeles,34.044,-118.214,c;CA,Los Angeles,34.179,-118.299,c;CA,Los Angeles,34.287,-118.414,c;CA,Marin,37.932,-122.533,c;CA,Merced,37.295,-120.459,c;CA,Riverside,33.734,-116.976,c;CA,Riverside,33.996,-117.051,c;CA,Riverside,33.999,-117.361,c;CA,Sacramento,38.687,-121.430,c;CA,San Benito,36.849,-121.404,c;CA,San Bernardino,34.083,-117.432,c;CA,San Bernardino,34.103,-117.670,c;CA,San Bernardino,34.129,-116.417,c;CA,San Bernardino,34.159,-117.284,c;CA,San Diego,32.703,-117.143,c;CA,San Joaquin,38.007,-121.310,c;CA,San Luis Obispo,35.279,-120.661,cx;CA,San Mateo,37.471,-122.228,c;CA,San Mateo,37.540,-122.313,c;CA,Santa Barbara,34.421,-119.721,c;CA,Stanislaus,37.492,-120.850,c;CA,Tulare,36.077,-119.053,c;CA,Ventura,34.154,-119.167,c;CA,Yolo,38.677,-121.771,c;CO,Adams,39.856,-104.968,c;CO,Arapahoe,39.628,-104.989,c;CO,Denver,39.654,-104.912,c;CO,Jefferson,39.737,-105.192,c;CT,Fairfield,41.077,-73.459,c;CT,Fairfield,41.093,-73.418,c;CT,Hartford,41.927,-72.661,c;CT,Litchfield,41.805,-73.122,c;CT,New Haven,41.309,-72.937,c;CT,New Haven,41.533,-72.766,c;CT,New Haven,41.598,-73.025,c;CT,New London,41.535,-72.056,c;CT,Windham,41.716,-72.224,c;DC,District of Columbia,38.900,-77.023,c;DE,Kent,39.157,-75.631,c;DE,Kent,39.158,-75.523,c;DE,Kent,39.162,-75.531,c;DE,New Castle,39.682,-75.747,c;FL,Alachua,29.627,-82.305,c;FL,Alachua,29.689,-82.340,c;FL,Alachua,29.781,-82.460,c;FL,Baker,30.287,-82.131,c;FL,Bay,30.176,-85.665,c;FL,Brevard,27.924,-80.526,c;FL,Brevard,28.156,-80.673,c;FL,Brevard,28.392,-80.747,c;FL,Broward,26.164,-80.178,c;FL,Broward,26.196,-80.203,c;FL,Clay,30.099,-81.865,c;FL,Columbia,30.216,-82.645,c;FL,DeSoto,27.211,-81.842,c;FL,Duval,30.322,-81.671,c;FL,Duval,30.437,-81.712,c;FL,Highlands,27.568,-81.515,c;FL,Indian River,27.624,-80.512,c;FL,Indian River,27.768,-80.468,c;FL,Indian River,27.806,-80.469,c;FL,Jefferson,30.546,-83.868,c;FL,Lake,28.887,-81.891,c;FL,Lee,26.634,-81.965,c;FL,Manatee,27.492,-82.593,c;FL,Marion,29.069,-81.962,c;FL,Marion,29.114,-82.099,c;FL,Marion,29.132,-82.200,c;FL,Martin,27.107,-80.319,c;FL,Orange,28.561,-81.589,c;FL,Polk,28.079,-81.957,c;FL,Putnam,29.625,-81.661,c;FL,St. Johns,29.902,-81.314,c;FL,Taylor,30.085,-83.610,c;FL,Volusia,28.935,-81.298,c;FL,Volusia,29.024,-81.310,c;FL,Volusia,29.033,-81.293,c;FL,Volusia,29.228,-81.014,c;GA,Bulloch,32.450,-81.792,c;GA,Chattooga,34.470,-85.343,c;GA,Cobb,34.061,-84.670,c;GA,Colquitt,31.179,-83.800,c;GA,Coweta,33.325,-84.717,c;GA,Dade,34.881,-85.504,c;GA,Decatur,30.907,-84.572,c;GA,Early,31.361,-84.927,c;GA,Floyd,34.261,-85.181,c;GA,Glynn,31.175,-81.476,c;GA,Grady,30.731,-84.350,c;GA,Laurens,32.542,-82.913,c;GA,Meriwether,32.857,-84.621,c;GA,Morgan,33.596,-83.471,c;GA,Spalding,33.252,-84.251,c;GA,Ware,31.194,-82.365,c;GA,Wayne,31.602,-81.878,c;IA,Allamakee,43.278,-91.483,c;IA,Butler,42.575,-92.789,c;IA,Butler,42.892,-92.802,c;IA,Carroll,41.910,-95.057,c;IA,Clayton,42.804,-91.541,c;IA,Clinton,41.844,-90.226,c;IA,Decatur,40.745,-93.739,c;IA,Des Moines,40.801,-91.131,c;IA,Emmet,43.415,-94.827,c;IA,Floyd,43.071,-92.673,c;IA,Hamilton,42.456,-93.837,c;IA,Hardin,42.244,-93.064,c;IA,Harrison,41.556,-95.891,c;IA,Henry,40.974,-91.542,c;IA,Jefferson,40.988,-91.970,c;IA,Jefferson,40.999,-92.165,c;IA,Jones,42.105,-91.018,c;IA,Lee,40.399,-91.390,c;IA,Linn,41.967,-91.739,c;IA,Linn,42.281,-91.530,c;IA,Madison,41.288,-93.809,c;IA,Marshall,42.036,-92.893,c;IA,Mills,41.047,-95.743,c;IA,Muscatine,41.443,-91.068,c;IA,O'Brien,43.178,-95.847,c;IA,Page,40.726,-95.043,c;IA,Polk,41.592,-93.606,c;IA,Pottawattamie,41.247,-95.854,c;IA,Pottawattamie,41.478,-95.220,c;IA,Poweshiek,41.753,-92.709,c;IA,Tama,42.170,-92.307,c;IA,Wapello,41.014,-92.445,c;IA,Warren,41.350,-93.559,c;IA,Webster,42.537,-94.178,c;IA,Winnebago,43.270,-93.647,c;IA,Wright,42.845,-93.611,c;ID,Canyon,43.576,-116.562,c;IL,Adams,39.927,-91.386,c;IL,Bureau,41.324,-89.195,c;IL,Carroll,42.079,-90.127,c;IL,Christian,39.389,-89.085,c;IL,Christian,39.560,-89.301,c;IL,Coles,39.487,-88.247,c;IL,Cook,41.573,-87.847,c;IL,Cook,41.697,-87.536,c;IL,Cook,42.007,-88.120,c;IL,Cook,42.044,-87.683,c;IL,DuPage,41.950,-87.932,c;IL,Greene,39.439,-90.402,c;IL,Grundy,41.375,-88.427,c;IL,Kane,41.726,-88.332,c;IL,Kane,42.025,-88.269,c;IL,LaSalle,41.336,-88.834,c;IL,Lake,42.275,-88.021,c;IL,Livingston,40.754,-88.288,c;IL,Livingston,40.881,-88.596,c;IL,Madison,38.715,-90.123,c;IL,McDonough,40.440,-90.671,c;IL,McLean,40.524,-88.991,c;IL,Menard,39.944,-89.938,c;IL,Montgomery,39.151,-89.491,c;IL,Morgan,39.743,-90.230,c;IL,Piatt,40.030,-88.580,c;IL,Pike,39.606,-90.813,c;IL,Richland,38.729,-88.081,c;IL,Rock Island,41.516,-90.449,c;IL,Saline,37.814,-88.440,c;IL,St. Clair,38.606,-89.813,c;IL,Tazewell,40.571,-89.638,c;IL,Vermilion,40.094,-87.636,c;IL,Warren,40.901,-90.648,c;IL,Will,41.510,-88.056,c;IN,Elkhart,41.443,-86.000,c;IN,Hamilton,40.044,-86.014,c;IN,Lake,41.178,-87.450,c;IN,Lake,41.540,-87.463,c;IN,Lake,41.564,-87.287,c;IN,Marion,39.817,-85.971,c;KS,Barton,38.352,-98.586,c;KS,Cherokee,37.173,-94.835,c;KS,Franklin,38.609,-95.280,c;KS,Geary,39.030,-96.836,c;KS,Jefferson,39.340,-95.460,c;KS,Johnson,38.879,-94.819,c;KS,Johnson,38.981,-94.762,c;KS,Kingman,37.633,-98.113,c;KS,Labette,37.342,-95.256,c;KS,Linn,38.349,-94.762,c;KS,Lyon,38.407,-96.197,c;KS,McPherson,38.362,-97.646,c;KS,Mitchell,39.481,-98.104,c;KS,Montgomery,37.038,-95.609,c;KS,Nemaha,39.908,-95.802,c;KS,Phillips,39.755,-99.316,c;KS,Pratt,37.642,-98.773,c;KS,Rice,38.208,-98.197,c;KS,Sedgwick,37.732,-97.300,c;KS,Shawnee,39.055,-95.677,c;KS,Stafford,38.013,-98.600,c;KY,Caldwell,37.115,-87.898,c;KY,Floyd,37.557,-82.629,c;KY,Hardin,37.730,-85.844,c;KY,Jefferson,38.235,-85.801,c;KY,Kenton,39.047,-84.505,c;KY,Knox,36.942,-84.040,c;LA,Beauregard,30.856,-93.239,c;LA,Calcasieu,30.140,-93.253,c;LA,Calcasieu,30.247,-93.367,c;LA,Jefferson Davis,30.220,-92.665,c;LA,Jefferson Davis,30.237,-92.667,c;LA,Lafayette,30.281,-92.008,c;LA,Lafourche,29.777,-90.838,c;LA,Lincoln,32.549,-92.640,c;LA,Livingston,30.507,-90.935,c;LA,Orleans,29.930,-90.034,c;LA,Rapides,31.274,-92.483,c;LA,Rapides,31.278,-92.684,c;LA,St. Landry,30.494,-92.089,c;LA,St. Tammany,30.255,-89.771,c;LA,Tangipahoa,30.716,-90.504,c;LA,Washington,30.772,-89.854,c;MA,Essex,42.524,-70.931,c;MA,Middlesex,42.633,-71.326,c;MA,Norfolk,42.270,-71.176,c;MD,Anne Arundel,39.142,-76.600,c;MD,Baltimore,39.401,-76.607,c;MD,Baltimore (city),39.334,-76.683,c;MD,Harford,39.538,-76.346,c;MD,St. Mary's,38.273,-76.470,c;ME,Aroostook,45.895,-68.425,c;ME,Penobscot,44.796,-68.761,c;ME,Penobscot,44.838,-69.269,c;MI,Branch,41.940,-84.907,c;MI,Calhoun,42.348,-85.155,c;MI,Chippewa,46.479,-84.348,c;MI,Crawford,44.657,-84.739,c;MI,Delta,45.760,-87.076,c;MI,Eaton,42.576,-84.836,c;MI,Emmet,45.495,-84.783,c;MI,Genesee,42.913,-83.885,c;MI,Genesee,43.044,-83.558,c;MI,Gogebic,46.473,-89.931,c;MI,Hillsdale,41.924,-84.646,c;MI,Houghton,47.076,-88.641,c;MI,Huron,43.940,-83.271,c;MI,Ingham,42.672,-84.177,c;MI,Jackson,42.212,-84.398,c;MI,Kalkaska,44.735,-85.190,c;MI,Kent,42.913,-85.637,c;MI,Livingston,42.391,-83.773,c;MI,Macomb,42.850,-82.884,c;MI,Marquette,46.518,-87.596,c;MI,Mason,43.973,-86.435,c;MI,Midland,43.653,-84.276,c;MI,Missaukee,44.354,-85.215,c;MI,Monroe,41.919,-83.419,c;MI,Monroe,41.955,-83.663,c;MI,Monroe,42.073,-83.662,c;MI,Montcalm,43.182,-85.266,c;MI,Muskegon,43.147,-86.172,c;MI,Ogemaw,44.274,-84.252,c;MI,Ontonagon,46.592,-89.568,c;MI,Osceola,43.873,-85.511,c;MI,Osceola,43.907,-85.263,c;MI,Otsego,45.024,-84.682,c;MI,Ottawa,42.769,-86.131,c;MI,Saginaw,43.419,-84.190,c;MI,Shiawassee,42.984,-84.179,c;MI,Van Buren,42.361,-85.874,c;MI,Washtenaw,42.236,-83.591,c;MN,Brown,44.295,-94.727,c;MN,Dakota,44.731,-92.863,c;MN,Faribault,43.743,-93.728,c;MN,Fillmore,43.842,-92.180,c;MN,Freeborn,43.672,-93.358,c;MN,Hennepin,45.040,-93.329,c;MN,Isanti,45.575,-93.253,c;MN,Itasca,47.333,-93.200,c;MN,Lac qui Parle,45.017,-96.195,c;MN,Lyon,44.438,-95.786,c;MN,Martin,43.692,-94.345,c;MN,Nicollet,44.317,-93.969,c;MN,Nobles,43.624,-95.593,c;MN,Olmsted,44.084,-92.511,c;MN,St. Louis,46.796,-92.099,c;MN,Stearns,45.375,-94.712,c;MN,Stearns,45.547,-94.175,c;MO,Jackson,39.058,-94.588,c;MS,Alcorn,34.928,-88.558,c;MS,Chickasaw,34.007,-88.749,c;MS,Clay,33.602,-88.635,c;MS,DeSoto,34.962,-89.815,c;MS,Forrest,31.351,-89.207,c;MS,Greene,31.186,-88.602,c;MS,Grenada,33.767,-89.796,c;MS,Hinds,32.308,-90.203,c;MS,Jackson,30.356,-88.548,c;MS,Jones,31.688,-89.126,c;MS,Lamar,31.292,-89.400,c;MS,Lee,34.257,-88.709,c;MS,Leflore,33.520,-90.166,c;MS,Marion,31.254,-89.814,c;MS,Marshall,34.760,-89.429,c;MS,Monroe,34.053,-88.673,c;MS,Newton,32.327,-89.175,c;MS,Noxubee,33.123,-88.558,c;MS,Oktibbeha,33.472,-88.815,c;MS,Pearl River,30.689,-89.761,c;MS,Pike,31.290,-90.296,c;MS,Prentiss,34.657,-88.562,c;MS,Scott,32.370,-89.476,c;MS,Simpson,31.884,-89.723,c;MS,Walthall,31.060,-90.116,c;MS,Washington,33.401,-91.020,c;MS,Wayne,31.672,-88.645,c;MS,Yazoo,32.863,-90.399,c;MT,Hill,48.541,-109.697,c;MT,Ravalli,46.415,-114.148,c;MT,Valley,48.199,-106.625,c;NC,Caldwell,35.931,-81.531,c;NC,Carteret,34.734,-76.650,c;NC,Davidson,35.785,-80.274,c;NC,New Hanover,34.244,-77.921,c;NC,Pasquotank,36.295,-76.213,c;NC,Person,36.535,-78.859,c;NE,Buffalo,40.698,-99.087,c;NE,Cheyenne,41.142,-102.976,c;NE,Douglas,41.268,-95.972,c;NE,Furnas,40.285,-100.167,c;NE,Hall,40.931,-98.378,c;NE,Lancaster,40.831,-96.621,c;NE,Madison,41.828,-97.455,c;NE,Saunders,41.221,-96.625,c;NE,Seward,40.920,-97.090,c;NH,Coos,44.489,-71.570,c;NH,Rockingham,42.984,-70.970,c;NH,Rockingham,43.033,-70.807,c;NH,Sullivan,43.365,-72.356,c;NJ,Bergen,40.880,-74.094,c;NJ,Hunterdon,40.497,-74.862,c;NJ,Mercer,40.389,-74.762,c;NJ,Middlesex,40.571,-74.229,c;NJ,Monmouth,40.177,-74.025,c;NJ,Monmouth,40.343,-74.074,c;NJ,Monmouth,40.405,-74.216,c;NJ,Morris,40.802,-74.477,c;NJ,Passaic,40.920,-74.155,c;NJ,Somerset,40.503,-74.579,c;NJ,Union,40.603,-74.437,c;NM,Chaves,32.703,-103.136,c;NM,Doña Ana,32.312,-106.778,c;NM,Eddy,32.842,-104.403,c;NM,Grant,32.770,-108.280,c;NM,Lea,32.113,-103.194,c;NM,Lea,32.437,-103.159,c;NM,Otero,32.900,-105.960,c;NM,Otero,33.074,-106.019,c;NM,Roosevelt,34.186,-103.334,c;NM,San Miguel,35.594,-105.217,c;NM,Santa Fe,35.687,-105.938,c;NM,Valencia,34.663,-106.776,c;NY,Albany,42.696,-73.801,c;NY,Allegany,42.121,-77.954,c;NY,Broome,42.114,-75.902,c;NY,Cattaraugus,42.076,-78.409,c;NY,Chautauqua,42.099,-79.256,c;NY,Chemung,42.169,-76.833,c;NY,Chenango,42.530,-75.518,c;NY,Chenango,42.545,-75.528,c;NY,Cortland,42.736,-76.150,c;NY,Delaware,41.976,-75.266,c;NY,Erie,42.904,-78.835,c;NY,Erie,42.919,-78.699,c;NY,Erie,43.029,-78.510,c;NY,Essex,44.392,-73.787,c;NY,Genesee,43.034,-78.249,c;NY,Nassau,40.676,-73.579,c;NY,New York,40.752,-73.995,cx;NY,Niagara,43.094,-79.024,c;NY,Oneida,43.108,-75.257,c;NY,Onondaga,43.217,-76.135,c;NY,Orange,41.274,-74.326,c;NY,Oswego,43.302,-76.408,c;NY,Queens,40.691,-73.788,c;NY,Rockland,41.199,-73.964,c;NY,Schenectady,42.795,-73.959,c;NY,St. Lawrence,44.596,-75.158,c;NY,Steuben,42.140,-77.031,c;NY,Suffolk,40.699,-73.428,c;NY,Suffolk,40.717,-73.275,c;NY,Suffolk,40.826,-72.988,c;NY,Suffolk,40.909,-72.659,c;NY,Suffolk,40.912,-73.048,c;NY,Suffolk,40.978,-72.176,c;NY,Tompkins,42.444,-76.502,c;NY,Tompkins,42.544,-76.667,c;NY,Washington,43.455,-73.365,c;NY,Westchester,41.025,-73.772,c;NY,Westchester,41.160,-73.864,c;OH,Butler,39.498,-84.368,c;OH,Clermont,39.193,-84.245,c;OH,Coshocton,40.270,-81.859,c;OH,Cuyahoga,41.458,-81.701,c;OH,Erie,41.430,-82.672,c;OH,Fayette,39.535,-83.441,c;OH,Greene,39.696,-83.933,c;OH,Hamilton,39.103,-84.524,cx;OH,Hamilton,39.127,-84.492,c;OH,Hamilton,39.201,-84.397,c;OH,Hancock,41.040,-83.652,c;OH,Hardin,40.651,-83.616,c;OH,Huron,41.249,-82.618,c;OH,Lake,41.714,-81.258,c;OH,Lawrence,38.530,-82.678,c;OH,Lucas,41.647,-83.555,c;OH,Mahoning,41.046,-80.710,c;OH,Miami,40.136,-84.259,c;OH,Montgomery,39.775,-84.182,c;OH,Muskingum,39.931,-82.005,c;OH,Sandusky,41.307,-82.967,c;OH,Sandusky,41.341,-83.099,c;OH,Scioto,38.740,-82.978,c;OH,Seneca,41.121,-83.178,c;OH,Stark,40.800,-81.427,c;OH,Trumbull,41.155,-80.571,c;OH,Tuscarawas,40.454,-81.452,c;OH,Warren,39.436,-84.211,c;OK,Bryan,33.989,-96.386,c;OK,Creek,36.038,-96.110,c;OK,Delaware,36.176,-94.626,c;OK,Garfield,36.396,-97.867,c;OK,Garvin,34.835,-97.608,c;OK,Grady,35.040,-97.950,c;OK,Muskogee,35.739,-95.350,c;OK,Noble,36.286,-97.297,c;OK,Oklahoma,35.470,-97.509,c;OK,Oklahoma,35.681,-97.532,c;OK,Okmulgee,35.615,-95.954,c;OK,Pittsburg,34.927,-95.759,c;OK,Pottawatomie,35.322,-96.927,c;OK,Texas,36.695,-101.486,c;OK,Tulsa,35.960,-95.996,c;OK,Tulsa,36.066,-95.800,c;OK,Tulsa,36.161,-95.897,c;OK,Washita,35.296,-98.976,c;OR,Clackamas,45.265,-122.693,c;OR,Linn,44.610,-123.093,c;OR,Washington,45.488,-122.857,c;PA,Allegheny,40.449,-79.970,c;PA,Allegheny,40.614,-79.737,c;PA,Berks,40.318,-75.933,c;PA,Westmoreland,40.201,-79.602,c;PA,Westmoreland,40.321,-79.699,c;RI,Providence,41.805,-71.420,c;SC,Abbeville,34.417,-82.277,c;SC,Aiken,33.569,-81.815,c;SC,Anderson,34.509,-82.635,c;SC,Anderson,34.521,-82.657,c;SC,Berkeley,33.153,-80.060,c;SC,Charleston,32.795,-79.951,c;SC,Cherokee,35.081,-81.607,c;SC,Chester,34.688,-81.354,c;SC,Florence,33.875,-79.765,c;SC,Florence,34.185,-79.782,c;SC,Georgetown,33.375,-79.294,c;SC,Greenville,34.878,-82.416,c;SC,Laurens,34.478,-81.887,c;SC,Richland,34.008,-81.030,c;SC,Spartanburg,34.961,-81.941,c;SC,York,34.930,-81.006,c;SD,Charles Mix,43.400,-98.846,c;TN,Anderson,36.005,-84.287,c;TN,Bedford,35.490,-86.470,c;TN,Blount,35.765,-83.974,c;TN,Bradley,35.155,-84.879,c;TN,Carter,36.348,-82.231,c;TN,Davidson,36.140,-86.827,c;TN,DeKalb,35.961,-85.816,c;TN,Greene,36.175,-82.819,c;TN,Hamblen,36.207,-83.297,c;TN,Haywood,35.587,-89.260,c;TN,Knox,35.952,-83.950,c;TN,Lawrence,35.247,-87.319,c;TN,Loudon,35.790,-84.268,c;TN,Madison,35.619,-88.804,c;TN,Marion,35.017,-85.715,c;TN,Monroe,35.233,-84.326,c;TN,Obion,36.412,-89.018,c;TN,Putnam,36.176,-85.469,c;TN,Rhea,35.447,-85.082,c;TN,Roane,35.880,-84.510,c;TN,Shelby,35.048,-89.842,c;TN,Shelby,35.224,-89.855,c;TN,Sullivan,36.537,-82.546,c;TN,Sullivan,36.593,-82.200,c;TN,Warren,35.690,-85.781,c;TN,Wayne,35.308,-87.764,c;TX,Bexar,29.433,-98.454,c;TX,Bexar,29.523,-98.386,c;TX,Cherokee,31.949,-95.272,c;TX,Freestone,31.727,-96.158,c;TX,Galveston,29.402,-94.902,c;TX,Harris,29.808,-95.357,c;TX,Jefferson,30.113,-94.169,c;TX,Liberty,30.351,-95.087,c;TX,Mitchell,32.403,-100.852,c;TX,Montgomery,30.355,-95.473,c;TX,Tom Green,31.488,-100.438,c;UT,Salt Lake,40.754,-111.876,c;VA,Bath,37.988,-79.620,c;VA,Covington (city),37.793,-79.991,c;VA,Danville (city),36.563,-79.443,c;VA,Emporia (city),36.693,-77.539,c;VA,Fairfax,38.845,-77.114,c;VA,Fairfax,39.038,-77.310,c;VA,Newport News (city),36.993,-76.437,c;VA,Norfolk (city),36.885,-76.227,c;VA,Portsmouth (city),36.837,-76.327,c;VA,Radford (city),37.127,-80.576,c;VA,Roanoke (city),37.271,-79.953,c;VA,Salem (city),37.284,-80.048,c;VT,Windsor,43.299,-72.482,c;WA,Clark,45.639,-122.645,c;WA,Cowlitz,46.139,-122.930,c;WA,Kitsap,47.601,-122.703,c;WA,Okanogan,48.100,-119.786,c;WA,Okanogan,48.358,-120.109,c;WA,Pierce,47.198,-122.435,c;WA,Skagit,48.478,-122.331,c;WA,Snohomish,47.973,-122.209,c;WI,Douglas,46.713,-92.120,c;WI,Eau Claire,44.799,-91.476,c;WI,Kenosha,42.584,-87.837,cx;WI,Milwaukee,43.054,-87.916,c;WI,Monroe,43.950,-90.819,c;WI,Oneida,45.633,-89.408,c;WI,Sauk,43.278,-89.720,c;WI,Wood,44.366,-89.823,c;WV,Cabell,38.415,-82.441,c;WV,Fayette,37.985,-81.136,c;WV,Greenbrier,37.817,-80.424,c;WV,Harrison,39.274,-80.329,c;WV,Kanawha,38.362,-81.645,c;WV,Marion,39.529,-80.347,c;WV,Mercer,37.262,-81.240,c;WV,Mingo,37.672,-82.291,c;WV,Monongalia,39.658,-79.970,c;WV,Nicholas,38.268,-80.845,c;WV,Raleigh,37.771,-81.208,c;WV,Wayne,38.398,-82.559,c
+Calvary Baptist Church Academy|MD,Anne Arundel,39.143,-76.599,s
+Calvary Baptist Church Cemetery|GA,Hart,34.380,-83.079,g;PA,Greene,39.940,-80.119,g;SC,Orangeburg,33.501,-81.101,g;SC,Spartanburg,35.001,-81.791,g
+Calvary Baptist Church Christian School|FL,Orange,28.526,-81.266,s
+Calvary Baptist Church Day Care Center|FL,Miami-Dade,25.771,-80.223,
+Calvary Baptist Church Detroit|MI,Wayne,42.344,-83.018,c
+Calvary Baptist Church Dumas|TX,Moore,35.852,-101.966,c
+Calvary Baptist Church Graveyard|SC,Anderson,34.703,-82.675,g
+Calvary Baptist Church Historical Marker|KY,Jefferson,38.234,-85.801,p
+Calvary Baptist Church School|CA,Sacramento,38.687,-121.429,s;FL,Miami-Dade,25.770,-80.223,s
+Calvary Baptist Church Tomball|TX,Harris,30.082,-95.592,c
+Calvary Baptist Church and Spanish Mission|UT,Weber,41.204,-111.966,c
+Calvary Baptist Church of Beaumont|CA,Riverside,33.943,-116.977,c
+Calvary Baptist Church of Chicago|IL,Cook,41.749,-87.568,c
+Calvary Baptist Church of Compton|CA,Los Angeles,33.889,-118.205,c
+Calvary Baptist Church of Crystal River|FL,Citrus,28.904,-82.589,c
+Calvary Baptist Church of Dundalk|MD,Baltimore,39.284,-76.516,c
+Calvary Baptist Church of La Verne|CA,Los Angeles,34.111,-117.786,c
+Calvary Baptist Church of Lake Mary|FL,Seminole,28.789,-81.297,c
+Calvary Baptist Church of Le Roy|NY,Genesee,42.992,-77.988,c
+Calvary Baptist Church of Live Oak|FL,Suwannee,30.251,-83.041,c
+Calvary Baptist Church of Moffitt Heights|OH,Stark,40.776,-81.574,c
+Calvary Baptist Church of North Channel|TX,Harris,29.819,-95.183,c
+Calvary Baptist Church of Pasadena|CA,Los Angeles,34.146,-118.118,c
+Calvary Baptist Church of Red Hook|NY,Kings,40.678,-73.998,cx
+Calvary Baptist Church of Santa Clara|CA,Santa Clara,37.334,-121.986,c
+Calvary Baptist Church of Simi Valley|CA,Ventura,34.263,-118.748,c
+Calvary Baptist Community Health Center|NJ,Passaic,40.919,-74.165,h
+Calvary Baptist Day School|GA,Chatham,32.033,-81.092,s
+Calvary Baptist Indian Church|MT,Cascade,47.508,-111.329,c;MT,Hill,48.544,-109.684,c
+Calvary Baptist Kindergarten|SC,Florence,34.184,-79.781,s
+Calvary Baptist Mission|CA,Tulare,36.295,-119.137,c
+Calvary Baptist Nursery and Kindergarten|PA,Allegheny,40.381,-79.888,s
+Calvary Baptist School|AZ,Yuma,32.680,-114.620,s;CA,Alameda,37.529,-121.955,s;CA,Los Angeles,34.111,-117.786,s;CA,Los Angeles,34.287,-118.414,s;GA,Henry,33.391,-84.302,c;IA,Wapello,41.014,-92.445,s;IL,Fulton,40.556,-90.058,s;LA,Orleans,29.929,-90.034,s;LA,St. Tammany,30.254,-89.771,s;MO,Saline,39.102,-93.211,s;MS,DeSoto,34.962,-89.815,s;WI,Waukesha,43.168,-88.148,s
+Calvary Baptist Tabernacle|CA,Los Angeles,33.941,-118.287,c;GA,Richmond,33.482,-81.996,c;OH,Erie,41.448,-82.707,cx;OK,Oklahoma,35.436,-97.504,c
+Calvary Baptist Temple|FL,Marion,29.142,-82.483,c;MS,Coahoma,34.198,-90.586,c;NM,Chaves,33.394,-104.523,c
+Calvary Baptist Westside Fellowship|NM,Bernalillo,35.155,-106.639,c
+Calvary Bible Baptist Church|KS,Harper,37.287,-98.028,c;MI,Tuscola,43.600,-83.169,c;NY,Monroe,43.187,-77.603,c
+Calvary Bible Chapel|CA,Alameda,37.674,-122.082,c;IL,DuPage,41.869,-88.103,c;OH,Lucas,41.677,-83.589,c;OH,Lucas,41.721,-83.635,c
+Calvary Bible Church|AL,Madison,34.706,-86.563,c;AR,St. Francis,34.949,-90.981,c;AR,St. Francis,35.025,-90.789,c;AZ,Coconino,35.250,-111.533,c;CA,Los Angeles,34.162,-118.311,c;CA,San Joaquin,38.130,-121.268,c;CT,New London,41.532,-71.972,c;FL,Escambia,30.463,-87.242,c;IA,Black Hawk,42.414,-92.270,c;IA,Mahaska,41.280,-92.632,c;IL,Cook,41.881,-87.681,c;IL,Kankakee,41.137,-87.878,c;KS,Crawford,37.517,-94.854,c;KS,Sedgwick,37.682,-97.350,c;KS,Wyandotte,39.059,-94.893,c;KY,Perry,37.184,-83.145,c;LA,Livingston,30.484,-90.898,c;MD,Calvert,38.427,-76.462,c;MD,Carroll,39.608,-76.909,c;MI,Berrien,42.125,-86.378,c;MI,Cass,41.992,-86.091,c;MI,Lapeer,43.038,-83.321,c;MI,Livingston,42.759,-83.948,c;MI,Muskegon,43.169,-86.221,c;MI,Presque Isle,45.420,-83.829,c;MI,Van Buren,42.241,-85.904,c;MI,Washtenaw,42.166,-83.680,c;NE,Antelope,42.128,-98.013,c;NE,York,40.780,-97.812,c;NH,Belknap,43.658,-71.502,c;NH,Rockingham,42.898,-71.268,c;NJ,Burlington,40.013,-74.876,c;NY,Erie,43.007,-78.873,c;NY,Lewis,43.678,-75.346,c;NY,Orange,41.387,-74.668,c;NY,Queens,40.703,-73.874,c;NY,Warren,43.643,-73.948,c;NY,Westchester,41.271,-73.777,c;OH,Franklin,40.041,-83.019,c;OH,Lucas,41.721,-83.636,c;OH,Richland,40.751,-82.507,cx;OK,Oklahoma,35.582,-97.561,c;OK,Tulsa,36.090,-95.871,c;OR,Multnomah,45.490,-122.619,c;OR,Tillamook,45.719,-123.932,c;PA,Monroe,41.013,-75.165,c;SC,Horry,33.667,-78.997,c;TX,Tarrant,32.737,-97.391,c;UT,Salt Lake,40.667,-111.939,c;VA,Washington,36.664,-82.180,c;VT,Rutland,43.619,-72.984,c;WA,Chelan,47.425,-120.320,c;WI,Fond du Lac,43.765,-88.448,c;WI,Milwaukee,43.004,-88.032,c;WI,Wood,44.666,-90.178,c
+Calvary Bible Church of Compton|CA,Los Angeles,33.899,-118.209,c
+Calvary Bible Evangelical Free Church|NE,Wayne,42.234,-97.021,c
+Calvary Bible Fellowship Church|OK,Oklahoma,35.486,-97.628,c;PA,Berks,40.330,-76.054,c
+Calvary Bible Fellowship Church Cemetery|PA,Lehigh,40.518,-75.391,g
+Calvary Bible Pentecostal Holiness Church|OH,Lucas,41.645,-83.522,c
+Calvary Bible Presbyterian Church|CA,Los Angeles,34.155,-118.242,c
+Calvary Bible Wesleyan Church|IN,Hendricks,39.707,-86.385,c
+Calvary Brethren Church|MD,Washington,39.650,-77.734,c
+Calvary Brethren in Christ Church|OK,Cleveland,35.363,-97.518,c
+Calvary Cathedral|IA,Black Hawk,42.502,-92.404,c
+Calvary Cathedral Assembly of God Church|FL,Bay,30.152,-85.630,c
+Calvary Catholic Cemetery|AZ,Coconino,35.183,-111.658,g;CA,Sacramento,38.694,-121.321,g;CA,Sonoma,38.431,-122.686,g;IL,Bureau,41.467,-89.248,g;IL,Cook,41.471,-87.668,g;IL,Cook,42.025,-87.672,g;IL,Livingston,40.757,-88.680,g;IL,Madison,38.765,-90.001,g;MN,Le Sueur,44.469,-93.901,g;MN,Marshall,48.199,-96.763,g;ND,Ramsey,48.456,-98.863,g;OK,Garfield,36.420,-97.879,g;TX,Galveston,29.273,-94.831,g;WI,Eau Claire,44.784,-91.444,g
+Calvary Catholic Cemetery South|ND,Grand Forks,47.820,-97.065,g
+Calvary Catholic Cemetery and Mausoleum|PA,Allegheny,40.414,-79.929,g
+Calvary Cemetery|AL,Coffee,31.372,-85.886,g;AL,Escambia,31.228,-87.095,g;AL,Perry,32.735,-87.357,g;AR,Garland,34.494,-93.063,g;AR,Jackson,35.371,-91.141,g;AR,Jefferson,34.215,-92.055,g;AR,Miller,33.455,-94.014,g;AR,Monroe,34.881,-91.182,g;AR,Pulaski,34.731,-92.308,g;AR,Sebastian,35.376,-94.417,g;AZ,Cochise,31.337,-109.539,g;CA,Kings,36.302,-119.639,g;CA,Los Angeles,34.028,-118.177,g;CA,Madera,36.953,-120.032,g;CA,Merced,37.049,-120.854,g;CA,Merced,37.287,-120.487,g;CA,San Benito,36.848,-121.378,g;CA,San Diego,32.749,-117.177,g;CA,Santa Barbara,34.443,-119.748,g;CA,Santa Clara,37.364,-121.838,g;CO,Kit Carson,39.302,-102.585,g;CO,Mesa,39.046,-108.567,g;CO,Otero,37.984,-103.563,g;CT,Hartford,41.816,-72.924,g;CT,Middlesex,41.547,-72.623,g;CT,New Haven,41.542,-73.004,g;IA,Adair,41.497,-94.305,g;IA,Adams,40.976,-94.735,g;IA,Benton,41.964,-92.114,g;IA,Black Hawk,42.333,-92.467,g;IA,Black Hawk,42.500,-92.366,g;IA,Chickasaw,43.198,-92.424,g;IA,Clinton,41.824,-90.655,g;IA,Delaware,42.326,-91.479,g;IA,Dickinson,43.321,-95.169,g;IA,Fayette,42.766,-91.986,g;IA,Floyd,43.057,-92.659,g;IA,Hamilton,42.456,-93.835,g;IA,Hancock,43.002,-93.605,g;IA,Howard,43.252,-92.442,g;IA,Howard,43.378,-92.142,g;IA,Iowa,41.729,-92.288,g;IA,Iowa,41.788,-92.054,g;IA,Kossuth,43.082,-94.212,g;IA,Lee,40.713,-91.455,g;IA,Lucas,41.025,-93.294,g;IA,Mitchell,43.224,-92.830,g;IA,Mitchell,43.350,-92.555,g;IA,O'Brien,42.968,-95.486,g;IA,Palo Alto,43.038,-94.862,g;IA,Palo Alto,43.132,-94.887,g;IA,Plymouth,42.794,-96.153,g;IA,Pocahontas,42.734,-94.660,g;IA,Pocahontas,42.840,-94.837,g;IA,Poweshiek,41.732,-92.436,g;IA,Sioux,43.007,-96.471,g;IA,Union,41.058,-94.391,g;IA,Wapello,41.026,-92.390,g;IA,Warren,41.395,-93.771,g;IA,Woodbury,42.520,-96.443,g;IA,Wright,42.663,-93.930,g;IL,Adams,39.953,-91.383,g;IL,Champaign,40.012,-88.138,g;IL,Christian,39.388,-89.118,g;IL,Coles,39.493,-88.376,g;IL,DuPage,41.885,-88.192,g;IL,Jackson,37.926,-89.558,g;IL,Kane,41.780,-88.316,g;IL,LaSalle,41.355,-88.869,g;IL,Macon,39.845,-88.976,g;IL,Madison,38.786,-89.599,g;IL,Marion,38.539,-89.115,g;IL,McHenry,42.314,-88.461,g;IL,Menard,40.014,-89.828,g;IL,Mercer,41.204,-90.437,g;IL,Montgomery,39.298,-89.271,g;IL,Morgan,39.713,-90.251,g;IL,Peoria,40.847,-89.869,g;IL,Pike,39.628,-90.792,g;IL,Pulaski,37.156,-89.200,g;IL,Rock Island,41.479,-90.575,g;IL,Sangamon,39.590,-89.569,g;IL,Sangamon,39.829,-89.656,g;IL,Sangamon,39.835,-89.242,g;IL,Stephenson,42.296,-89.657,g;IL,Whiteside,41.803,-89.671,g;IL,Whiteside,41.876,-90.164,g;IL,Will,41.609,-88.045,g;IL,Winnebago,42.279,-89.210,g;IN,DeKalb,41.345,-85.144,g;IN,Hamilton,39.927,-86.223,g;IN,Marion,39.719,-86.166,g;IN,Montgomery,40.056,-86.905,g;IN,Porter,41.574,-87.200,g;IN,Rush,39.617,-85.432,g;IN,Union,39.622,-84.936,g;IN,Vigo,39.474,-87.352,g;KS,Butler,37.701,-96.947,g;KS,Coffey,38.188,-95.774,g;KS,Marshall,39.719,-96.427,g;KS,Montgomery,37.000,-95.628,g;KS,Montgomery,37.055,-95.651,g;KS,Montgomery,37.248,-95.705,g;KS,Morris,38.657,-96.511,g;KS,Saline,38.774,-97.854,g;KS,Sedgwick,37.653,-97.685,g;KS,Sedgwick,37.678,-97.295,g;KY,Boyd,38.474,-82.652,g;KY,Breckinridge,37.838,-86.617,g;KY,Fayette,38.057,-84.513,g;KY,Graves,36.679,-88.750,g;KY,Jefferson,38.223,-85.717,g;LA,Jefferson Davis,30.234,-92.644,g;MA,Essex,42.626,-70.636,g;MA,Essex,42.627,-70.636,g;MA,Franklin,42.577,-72.613,g;MA,Hampden,42.134,-72.603,g;MA,Hampden,42.167,-72.638,g;MA,Hampden,42.188,-72.629,g;MA,Middlesex,42.366,-71.223,g;MA,Middlesex,42.472,-71.126,g;MA,Plymouth,42.092,-71.004,g;MA,Worcester,42.584,-72.211,g;MA,Worcester,42.680,-72.031,g;MD,Calvert,38.617,-76.623,g;ME,Cumberland,43.634,-70.293,g;ME,Lincoln,44.228,-69.610,g;ME,Sagadahoc,43.935,-69.820,g;ME,Somerset,44.781,-69.720,g;MI,Alcona,44.816,-83.329,g;MI,Berrien,41.822,-86.268,g;MI,Cheboygan,45.620,-84.464,g;MI,Genesee,43.112,-83.690,g;MI,Hillsdale,41.847,-84.363,g;MI,Houghton,47.212,-88.402,g;MI,Isabella,43.618,-84.773,g;MI,Menominee,45.608,-87.552,g;MI,Midland,43.744,-84.256,g;MI,Saginaw,43.413,-83.948,g;MN,Anoka,45.212,-93.410,g;MN,Becker,47.078,-95.851,g;MN,Beltrami,47.453,-94.843,g;MN,Blue Earth,43.926,-93.967,g;MN,Blue Earth,43.999,-94.057,g;MN,Blue Earth,44.093,-94.105,g;MN,Blue Earth,44.176,-93.977,g;MN,Blue Earth,44.204,-93.798,g;MN,Carlton,46.715,-92.467,g;MN,Chisago,45.687,-92.982,g;MN,Douglas,45.868,-95.181,g;MN,Faribault,43.746,-94.048,g;MN,Fillmore,43.540,-91.930,g;MN,Fillmore,43.833,-92.173,g;MN,Goodhue,44.543,-92.521,g;MN,Houston,43.628,-91.486,g;MN,Le Sueur,44.214,-93.545,g;MN,Le Sueur,44.309,-93.811,g;MN,Le Sueur,44.312,-93.592,g;MN,Le Sueur,44.444,-93.584,g;MN,Le Sueur,44.469,-93.781,g;MN,Lincoln,44.509,-96.405,g;MN,Lyon,44.438,-95.774,g;MN,Martin,43.635,-94.462,g;MN,Meeker,45.132,-94.514,g;MN,Morrison,45.991,-94.344,g;MN,Mower,43.650,-92.982,g;MN,Nicollet,44.330,-93.971,g;MN,Nobles,43.761,-95.811,g;MN,Olmsted,44.029,-92.447,g;MN,Pine,45.824,-92.977,g;MN,Polk,47.536,-95.997,g;MN,Polk,47.782,-96.626,g;MN,Pope,45.693,-95.264,g;MN,Ramsey,44.968,-93.135,g;MN,Redwood,44.231,-95.473,g;MN,Rice,44.285,-93.313,g;MN,Rice,44.454,-93.140,g;MN,Scott,44.670,-93.623,g;MN,Scott,44.783,-93.485,g;MN,St. Louis,46.861,-92.107,g;MN,St. Louis,47.505,-92.899,g;MN,Stearns,45.474,-94.344,g;MN,Stearns,45.535,-94.176,g;MN,Stearns,45.739,-94.929,g;MN,Stevens,45.591,-95.904,g;MN,Swift,45.218,-95.379,g;MN,Waseca,43.904,-93.495,g;MN,Waseca,44.047,-93.512,g;MN,Washington,45.287,-93.011,g;MN,Watonwan,44.049,-94.398,g;MN,Winona,43.980,-92.078,g;MN,Wright,45.033,-93.784,g;MO,Cape Girardeau,37.397,-89.827,g;MO,Clinton,39.558,-94.444,g;MO,Jackson,39.005,-94.572,g;MO,Jefferson,38.141,-90.572,g;MO,Lafayette,39.108,-93.649,g;MO,St. Louis (city),38.703,-90.238,g;MO,Washington,37.939,-90.794,g;MS,Amite,31.342,-90.730,g;MS,Carroll,33.651,-89.820,g;MS,Holmes,33.215,-90.140,g;MS,Pike,31.292,-90.296,g;MS,Sunflower,33.349,-90.496,g;MS,Walthall,31.060,-90.116,g;MS,Winston,33.088,-89.124,g;MT,Cascade,47.459,-111.272,g;MT,Custer,46.381,-105.825,g;MT,Fergus,47.076,-109.422,g;MT,Lewis and Clark,46.600,-112.072,g;MT,Park,45.691,-110.529,g;MT,Yellowstone,45.778,-108.559,g;NC,Rutherford,35.239,-81.810,g;ND,Cavalier,48.768,-98.378,g;ND,Foster,47.347,-99.181,g;ND,Grand Forks,47.931,-97.066,g;ND,Pembina,48.630,-97.463,g;ND,Richland,46.058,-96.910,g;ND,Richland,46.079,-96.597,g;ND,Richland,46.168,-96.990,g;ND,Richland,46.260,-96.634,g;ND,Sargent,46.268,-97.478,g;ND,Stutsman,46.891,-98.734,g;ND,Traill,47.668,-97.133,g;ND,Walsh,48.399,-97.731,g;ND,Walsh,48.489,-97.862,g;NE,Box Butte,42.126,-102.857,g;NE,Clay,40.575,-97.864,g;NE,Dawes,42.822,-103.009,g;NE,Dixon,42.284,-96.732,g;NE,Dodge,41.443,-96.527,g;NE,Douglas,41.236,-96.030,g;NE,Gage,40.122,-96.691,g;NE,Greeley,41.696,-98.362,g;NE,Harlan,40.138,-99.443,g;NE,Lancaster,40.812,-96.665,g;NE,Merrick,41.220,-97.822,g;NE,Platte,41.511,-97.263,g;NE,Red Willow,40.208,-100.647,g;NE,Seward,40.771,-97.257,g;NH,Coos,44.496,-71.155,g;NH,Merrimack,43.224,-71.554,g;NH,Rockingham,43.055,-70.938,g;NH,Rockingham,43.057,-70.785,g;NJ,Camden,39.932,-75.058,g;NJ,Middlesex,40.535,-74.291,g;NJ,Passaic,40.900,-74.138,g;NV,Lander,39.500,-117.085,g;NY,Albany,42.598,-73.796,g;NY,Albany,42.759,-73.701,g;NY,Broome,42.125,-75.967,g;NY,Cattaraugus,42.157,-78.694,g;NY,Dutchess,41.691,-73.893,g;NY,Essex,44.355,-73.373,g;NY,Herkimer,43.021,-75.008,g;NY,Jefferson,43.974,-75.868,g;NY,Lewis,43.581,-75.329,g;NY,Oneida,43.074,-75.262,g;NY,Ontario,42.879,-77.282,g;NY,Orange,41.487,-74.021,g;NY,St. Lawrence,44.741,-74.983,g;NY,St. Lawrence,44.934,-74.900,g;NY,Suffolk,40.766,-73.240,g;NY,Sullivan,41.795,-74.898,g;NY,Tompkins,42.425,-76.529,g;NY,Wayne,43.211,-77.283,g;OH,Auglaize,40.641,-84.436,g;OH,Butler,39.520,-84.396,g;OH,Clark,39.885,-83.757,g;OH,Cuyahoga,41.440,-81.609,g;OH,Erie,41.438,-82.734,g;OH,Gallia,38.885,-82.379,g;OH,Hamilton,39.140,-84.470,g;OH,Jackson,39.126,-82.557,g;OH,Lawrence,38.506,-82.647,g;OH,Logan,40.337,-83.769,g;OH,Lucas,41.656,-83.598,g;OH,Mahoning,41.097,-80.693,g;OH,Montgomery,39.725,-84.204,g;OH,Stark,40.789,-81.469,g;OH,Tuscarawas,40.400,-81.329,g;OH,Tuscarawas,40.467,-81.421,g;OK,Beckham,35.428,-99.408,g;OK,Blaine,36.131,-98.309,g;OK,Carter,34.321,-97.044,g;OK,Coal,34.512,-96.214,g;OK,Grant,36.847,-97.706,g;OK,Kingfisher,36.123,-97.909,g;OK,Pittsburg,34.724,-95.856,g;OK,Pittsburg,34.929,-95.743,g;OK,Pottawatomie,35.350,-96.960,g;OK,Tulsa,36.030,-95.935,g;OR,Union,45.316,-118.085,g;PA,Allegheny,40.268,-79.886,g;PA,Allegheny,40.336,-79.873,g;PA,Beaver,40.686,-80.235,g;PA,Blair,40.493,-78.391,g;PA,Butler,40.875,-79.898,g;PA,Chester,39.787,-76.009,g;PA,Clarion,41.148,-79.278,g;PA,Clearfield,40.818,-78.417,g;PA,Clearfield,41.006,-78.431,g;PA,Dauphin,40.258,-76.865,g;PA,Dauphin,40.572,-76.684,g;PA,Delaware,39.931,-75.397,g;PA,Erie,42.100,-80.159,g;PA,Fayette,39.912,-79.738,g;PA,Jefferson,40.935,-78.993,g;PA,Lackawanna,41.544,-75.536,g;PA,Lehigh,40.522,-75.515,g;PA,Luzerne,41.017,-75.967,g;PA,Montgomery,40.061,-75.332,g;PA,Northampton,40.664,-75.477,g;PA,Schuylkill,40.671,-76.199,g;PA,Somerset,40.195,-79.032,g;PA,Venango,41.430,-79.679,g;PA,Washington,40.128,-79.903,g;PA,Washington,40.198,-79.976,g;SC,Berkeley,33.153,-80.060,g;SC,Berkeley,33.240,-80.032,g;SC,Clarendon,33.700,-80.417,g;SC,Dorchester,33.155,-80.468,g;SC,Fairfield,34.265,-81.025,g;SD,Brookings,44.296,-96.814,g;SD,Davison,43.733,-98.033,g;SD,Deuel,44.806,-96.459,g;SD,Hughes,44.420,-100.356,g;SD,Spink,45.165,-98.494,g;SD,Todd,43.359,-100.383,g;TN,Benton,36.072,-88.089,g;TN,Davidson,36.153,-86.738,g;TN,Lawrence,35.252,-87.335,g;TN,McNairy,35.306,-88.394,g;TN,Shelby,35.103,-90.025,g;TX,Falls,31.309,-96.906,g;TX,Grayson,33.773,-96.532,g;TX,Harrison,32.505,-94.318,g;TX,Jefferson,29.914,-93.927,g;TX,Tarrant,32.577,-97.086,g;TX,Tom Green,31.442,-100.454,g;TX,Trinity,31.259,-95.069,g;TX,Washington,30.158,-96.411,g;TX,Williamson,30.711,-97.473,g;VA,Halifax,36.560,-79.142,g;VA,Norfolk (city),36.862,-76.260,g;VA,Stafford,38.313,-77.409,g;VA,Sussex,36.843,-77.289,g;VT,Rutland,43.597,-72.986,g;WA,King,47.667,-122.291,g;WA,Pierce,47.192,-122.505,g;WA,Stevens,48.551,-117.884,g;WA,Yakima,46.578,-120.539,g;WI,Bayfield,46.685,-90.901,g;WI,Bayfield,46.816,-90.832,g;WI,Chippewa,44.947,-91.390,g;WI,Columbia,43.634,-89.765,g;WI,Crawford,43.071,-91.150,g;WI,Dane,43.065,-89.436,g;WI,Douglas,46.663,-92.128,g;WI,Fond du Lac,43.647,-88.730,g;WI,Fond du Lac,43.662,-88.818,g;WI,Fond du Lac,43.760,-88.424,g;WI,Grant,42.726,-90.471,g;WI,Green,42.594,-89.623,g;WI,Green,42.602,-89.682,g;WI,Iron,46.377,-90.408,g;WI,Jefferson,42.844,-88.744,g;WI,Lafayette,42.719,-89.862,g;WI,Lincoln,45.456,-89.724,g;WI,Manitowoc,44.068,-87.662,g;WI,Marathon,45.098,-89.492,g;WI,Marinette,45.075,-87.630,g;WI,Racine,42.726,-87.815,g;WI,Rock,42.508,-89.013,g;WI,Rock,42.727,-89.368,g;WI,Sauk,43.548,-90.120,g;WI,Sheboygan,43.775,-87.714,g;WI,St. Croix,45.179,-92.386,g;WI,Trempealeau,44.231,-91.501,g;WI,Waushara,44.070,-89.308,g;WI,Winnebago,44.048,-88.564,g;WI,Wood,44.403,-89.800,g;WV,Berkeley,39.491,-78.092,g
+Calvary Cemetery and Mausoleum|WI,Milwaukee,43.034,-87.982,g
+Calvary Center|MD,Anne Arundel,38.986,-76.501,s;NY,Westchester,40.958,-73.887,c
+Calvary Chapel|AZ,Gila,34.255,-111.321,c;AZ,Yavapai,34.074,-112.144,c;AZ,Yavapai,34.731,-112.031,c;CA,Alameda,37.797,-122.211,c;CA,Contra Costa,38.012,-121.808,c;CA,Sacramento,38.552,-121.420,c;CA,San Bernardino,34.122,-117.256,c;CA,San Diego,32.620,-117.005,c;CA,San Diego,33.044,-116.863,c;CA,San Luis Obispo,35.279,-120.661,c;CA,Siskiyou,41.428,-122.384,c;CT,Windham,41.699,-71.995,c;FL,Alachua,29.597,-82.402,c;FL,Duval,30.374,-81.657,c;GA,Rockdale,33.656,-84.089,c;IA,Scott,41.541,-90.575,c;IA,Scott,41.599,-90.343,c;IA,Scott,41.600,-90.344,c;KS,Cowley,37.051,-97.043,c;KS,Reno,38.069,-97.935,c;KS,Sumner,37.263,-97.398,c;ME,Cumberland,43.677,-70.361,c;ME,Penobscot,44.806,-68.772,c;MI,Calhoun,42.263,-85.204,c;MI,Kent,42.963,-85.633,c;MI,Macomb,42.508,-82.957,c;MT,Missoula,46.852,-113.998,c;MT,Ravalli,46.239,-114.147,c;NC,Wake,35.841,-78.611,c;NM,Bernalillo,35.063,-106.577,c;NM,Los Alamos,35.880,-106.269,c;NM,Los Alamos,35.883,-106.307,c;NM,Los Alamos,35.957,-106.022,c;NM,Otero,32.900,-105.960,c;NM,Santa Fe,35.687,-105.938,c;NM,Taos,36.407,-105.573,c;NY,Cayuga,42.928,-76.599,c;NY,Chemung,42.075,-76.804,c;NY,Richmond,40.633,-74.157,c;NY,Wyoming,42.712,-78.010,c;OH,Clermont,39.070,-84.303,c;OH,Crawford,40.995,-82.739,c;OH,Stark,40.947,-81.360,c;OH,Wayne,40.675,-81.663,c;SD,Tripp,43.154,-99.713,c;TX,Bexar,29.467,-98.512,c;UT,Salt Lake,40.764,-111.862,c;UT,Utah,40.381,-111.793,c;VA,Wise,36.993,-82.570,c;VT,Windham,43.084,-72.712,c;WA,Clallam,48.081,-123.188,c;WA,Cowlitz,46.139,-122.933,c;WA,Douglas,47.441,-120.293,c;WA,Island,47.957,-122.408,c;WA,Island,48.213,-122.477,c;WA,King,47.675,-122.334,c
+Calvary Chapel Agape|NY,Genesee,43.085,-77.943,c
+Calvary Chapel Assembly of God|KS,Russell,38.891,-98.847,c
+Calvary Chapel Assembly of God Church|TX,Harris,29.702,-95.154,c;UT,Utah,39.974,-111.785,c
+Calvary Chapel Bay Saint Louis|MS,Hancock,30.320,-89.338,c
+Calvary Chapel Big Bear Christian School|CA,San Bernardino,34.240,-116.911,s
+Calvary Chapel Carson Valley Faith Christian Academy|NV,Douglas,38.911,-119.730,s
+Calvary Chapel Christian Academy|CA,Riverside,33.845,-117.572,s;CA,Santa Clara,37.275,-121.881,s;MD,Anne Arundel,39.125,-76.645,s
+Calvary Chapel Christian School|CA,San Bernardino,34.077,-117.210,s;CA,San Bernardino,34.251,-117.236,s;KS,Sedgwick,37.679,-97.301,s;ME,Penobscot,44.756,-68.791,s;NV,Clark,36.081,-115.246,s;NY,Ontario,42.947,-77.334,s
+Calvary Chapel Christian School Cypress|CA,Orange,33.831,-118.042,s
+Calvary Chapel Church|MO,Jackson,39.026,-94.573,c;MT,Flathead,48.247,-114.309,c;TX,Johnson,32.415,-97.384,c
+Calvary Chapel Church of God|FL,Duval,30.438,-81.772,c;MD,Baltimore (city),39.330,-76.693,c;MD,Baltimore (city),39.340,-76.641,c
+Calvary Chapel Episcopal Church|DC,District of Columbia,38.899,-76.991,c
+Calvary Chapel Federal Way|WA,King,47.307,-122.311,c
+Calvary Chapel Fellowship Church|CA,Sonoma,38.493,-122.749,c
+Calvary Chapel Forks|WA,Clallam,47.946,-124.391,c
+Calvary Chapel Independent Baptist Church|OH,Auglaize,40.394,-84.371,c
+Calvary Chapel Kansas City|KS,Johnson,38.886,-94.655,c
+Calvary Chapel La Mesa Church School|CA,San Diego,32.768,-117.036,s
+Calvary Chapel Lynnwood|WA,Snohomish,47.822,-122.267,c
+Calvary Chapel Manhattan|KS,Riley,39.157,-96.634,c
+Calvary Chapel Merrimack|NH,Rockingham,42.884,-71.298,c
+Calvary Chapel Methow Valley|WA,Okanogan,48.376,-120.126,c
+Calvary Chapel Metro|OR,Washington,45.442,-122.748,c
+Calvary Chapel Middlesex|MA,Middlesex,42.346,-71.561,c
+Calvary Chapel Ministries|IL,Cook,42.109,-87.967,c
+Calvary Chapel Mira Mesa|CA,San Diego,32.904,-117.171,c
+Calvary Chapel North|TX,Bexar,29.498,-98.508,c
+Calvary Chapel Northwest|WA,Whatcom,48.859,-122.488,c
+Calvary Chapel Oregon City|OR,Clackamas,45.355,-122.606,c
+Calvary Chapel Oxnard|CA,Ventura,34.199,-119.155,c
+Calvary Chapel Poulsbo|WA,Kitsap,47.776,-122.606,c
+Calvary Chapel Riverside|MI,Kent,43.008,-85.718,c
+Calvary Chapel San Jacinto Christian School|CA,Riverside,33.780,-116.988,s
+Calvary Chapel South Denver|CO,Jefferson,39.580,-105.099,c
+Calvary Chapel Southeast Portland|OR,Clackamas,45.425,-122.591,c
+Calvary Chapel Upland Christian Academy|CA,San Bernardino,34.102,-117.692,s
+Calvary Chapel Vida Nueva Ministerio Hispano|NV,Clark,36.197,-115.080,c
+Calvary Chapel Wichita|KS,Sedgwick,37.655,-97.299,c
+Calvary Chapel Worship Center|OR,Washington,45.497,-122.914,c
+Calvary Chapel of Albuquerque|NM,Bernalillo,35.157,-106.596,c
+Calvary Chapel of Arcadia|AZ,Maricopa,33.481,-112.020,c
+Calvary Chapel of Arroyo Grande|CA,San Luis Obispo,35.117,-120.599,c
+Calvary Chapel of Atascadero|CA,San Luis Obispo,35.476,-120.679,c
+Calvary Chapel of Austin Church|TX,Travis,30.368,-97.706,c
+Calvary Chapel of Bartlett|TN,Shelby,35.205,-89.863,c
+Calvary Chapel of Bristol Hills|NY,Ontario,42.643,-77.468,c
+Calvary Chapel of Bullhead City|AZ,Mohave,35.087,-114.591,c
+Calvary Chapel of Camp Verde|AZ,Yavapai,34.562,-111.854,c
+Calvary Chapel of Casa Grande|AZ,Pinal,32.880,-111.772,c
+Calvary Chapel of Central|AZ,Maricopa,33.537,-112.121,c
+Calvary Chapel of Clearlake|CA,Lake,38.962,-122.644,c
+Calvary Chapel of Colton|CA,San Bernardino,34.072,-117.318,c
+Calvary Chapel of Columbus|OH,Franklin,39.942,-82.833,c
+Calvary Chapel of Corona|CA,Riverside,33.877,-117.576,c
+Calvary Chapel of Deseret Hills|AZ,Maricopa,33.798,-112.064,c
+Calvary Chapel of East Mesa|AZ,Pinal,33.407,-111.570,c
+Calvary Chapel of El Cajon|CA,San Diego,32.795,-116.971,c
+Calvary Chapel of El Paso Church|TX,El Paso,31.735,-106.294,c
+Calvary Chapel of Escondido|CA,San Diego,33.134,-117.058,c
+Calvary Chapel of Flagstaff|AZ,Coconino,35.251,-111.558,c
+Calvary Chapel of Flint|MI,Genesee,42.971,-83.719,c
+Calvary Chapel of Fort Worth Church|TX,Tarrant,32.820,-97.264,c
+Calvary Chapel of Fresno|CA,Fresno,36.757,-119.803,c
+Calvary Chapel of Genesee Valley|NY,Livingston,42.739,-77.759,c
+Calvary Chapel of Great Falls|MT,Cascade,47.517,-111.267,c
+Calvary Chapel of Greece|NY,Monroe,43.278,-77.704,c
+Calvary Chapel of Gridley|CA,Butte,39.360,-121.699,c
+Calvary Chapel of Hanford|CA,Kings,36.345,-119.655,c
+Calvary Chapel of Helena|MT,Lewis and Clark,46.597,-112.040,c
+Calvary Chapel of Hidden Valley|CA,San Diego,33.092,-117.073,c
+Calvary Chapel of Holbrook|AZ,Navajo,34.904,-110.173,c
+Calvary Chapel of Jacksonville|FL,Duval,30.275,-81.388,c
+Calvary Chapel of Johnson County|KS,Johnson,38.876,-94.829,c
+Calvary Chapel of Jurupa Valley|CA,Riverside,34.016,-117.480,c
+Calvary Chapel of Kalamazoo Valley|MI,Kalamazoo,42.280,-85.558,c
+Calvary Chapel of Kingman|AZ,Mohave,35.193,-114.063,c
+Calvary Chapel of La Mesa|CA,San Diego,32.768,-117.034,c
+Calvary Chapel of La Mirada|CA,Los Angeles,33.928,-118.007,c
+Calvary Chapel of Lake Havasu|AZ,Mohave,34.496,-114.345,c
+Calvary Chapel of Las Cruces|NM,Doña Ana,32.312,-106.778,c
+Calvary Chapel of Lemon Grove|CA,San Diego,32.743,-117.024,c
+Calvary Chapel of Lompoc|CA,Santa Barbara,34.632,-120.457,c
+Calvary Chapel of Lone Mountain|NV,Clark,36.237,-115.230,c
+Calvary Chapel of Louisa|VA,Louisa,38.010,-77.907,c
+Calvary Chapel of Louisville|KY,Jefferson,38.196,-85.721,c
+Calvary Chapel of Macedon|NY,Wayne,43.068,-77.362,c
+Calvary Chapel of Memphis|TN,Shelby,35.187,-89.925,c
+Calvary Chapel of Montesano|WA,Grays Harbor,46.980,-123.601,c
+Calvary Chapel of Nashville|TN,Davidson,36.173,-86.682,c
+Calvary Chapel of Newport News|VA,Newport News (city),37.137,-76.548,c
+Calvary Chapel of North Phoenix|AZ,Maricopa,33.616,-112.013,c
+Calvary Chapel of North Pinellas|FL,Pinellas,28.019,-82.737,c
+Calvary Chapel of Ocala|FL,Marion,29.184,-82.137,c
+Calvary Chapel of Oklahoma City|OK,Oklahoma,35.510,-97.631,c
+Calvary Chapel of Omaha|NE,Douglas,41.269,-95.956,c;NE,Sarpy,41.157,-95.925,c
+Calvary Chapel of Orange County|NY,Orange,41.401,-74.325,c
+Calvary Chapel of Orlando|FL,Orange,28.589,-81.393,c
+Calvary Chapel of Pasco|FL,Pasco,28.259,-82.710,c
+Calvary Chapel of Porterville|CA,Tulare,36.070,-119.007,c
+Calvary Chapel of Portland|OR,Multnomah,45.516,-122.752,c
+Calvary Chapel of Poway Valley|CA,San Diego,32.957,-117.043,c
+Calvary Chapel of Prescott|AZ,Yavapai,34.552,-112.426,c
+Calvary Chapel of Queen Creek|AZ,Maricopa,33.213,-111.669,c
+Calvary Chapel of Rochester|NY,Monroe,43.153,-77.506,c
+Calvary Chapel of San Antonio Church|TX,Bexar,29.560,-98.325,c
+Calvary Chapel of San Jose|CA,Santa Clara,37.274,-121.880,c
+Calvary Chapel of Santee|CA,San Diego,32.836,-116.974,c
+Calvary Chapel of Scottsdale|AZ,Maricopa,33.597,-111.927,c
+Calvary Chapel of Sierra Vista|AZ,Cochise,31.553,-110.286,c
+Calvary Chapel of Sonrise|NV,Clark,36.052,-115.202,c
+Calvary Chapel of South Orlando|FL,Osceola,28.319,-81.393,c
+Calvary Chapel of Spring Valley|NV,Clark,36.082,-115.253,c
+Calvary Chapel of Susanville|CA,Lassen,40.417,-120.655,c
+Calvary Chapel of Syracuse|NY,Onondaga,43.131,-76.209,c
+Calvary Chapel of Tacoma|WA,Pierce,47.091,-122.385,c
+Calvary Chapel of Tucson East Campus|AZ,Pima,32.235,-110.805,c;AZ,Pima,32.237,-110.805,c
+Calvary Chapel of Tucson West Campus|AZ,Pima,32.159,-110.921,c
+Calvary Chapel of Valley Center|CA,San Diego,33.241,-117.022,c
+Calvary Chapel of Vancouver|WA,Clark,45.651,-122.664,c
+Calvary Chapel of Ventura|CA,Ventura,34.271,-119.218,c
+Calvary Chapel of Vista|CA,San Diego,33.211,-117.232,c
+Calvary Chapel of West Seattle|WA,King,47.566,-122.387,c
+Calvary Chapel of Westwood|CA,Lassen,40.309,-121.006,c
+Calvary Chapel of Yuma|AZ,Yuma,32.685,-114.594,c
+Calvary Chapel of el Cajon Preschool|CA,San Diego,32.795,-116.971,s
+Calvary Chapel of the Chino Valley|CA,San Bernardino,34.032,-117.715,c
+Calvary Chapel of the Niagara|NY,Erie,42.898,-78.662,c
+Calvary Chapel of the Pass|CA,Riverside,33.931,-116.881,c
+Calvary Chapel of the White Mountains|AZ,Navajo,34.158,-109.986,c
+Calvary Chaple of the High Desert|CA,San Bernardino,34.456,-117.341,c
+Calvary Christian Academy|AL,Morgan,34.564,-87.012,s;AR,Pulaski,34.722,-92.391,s;AZ,Mohave,34.459,-114.259,s;CA,Contra Costa,37.962,-122.293,s;CA,Los Angeles,33.887,-118.325,sx;DC,District of Columbia,38.922,-76.994,s;ME,Androscoggin,44.258,-70.257,s;MI,Washtenaw,42.236,-83.591,s;NJ,Passaic,40.929,-74.226,s;NM,Bernalillo,35.096,-106.502,s;NY,Orange,41.274,-74.326,s;OH,Mahoning,41.082,-80.660,c;VA,Hampton (city),37.046,-76.397,s;WI,Dane,43.106,-89.289,s
+Calvary Christian Academy and Day Care Center|OR,Multnomah,45.490,-122.554,s
+Calvary Christian Center|CA,Kern,35.339,-119.010,c;CA,Riverside,33.875,-117.585,c;CA,Sacramento,38.656,-121.526,c;CA,San Bernardino,34.026,-117.053,c;CA,Santa Cruz,36.916,-121.746,c;CT,Hartford,41.668,-72.784,c;FL,Citrus,28.888,-82.388,c;FL,Hillsborough,28.055,-82.456,s;FL,Volusia,29.257,-81.119,c;IL,Lake,42.398,-88.085,c;LA,Tangipahoa,30.502,-90.477,c;NE,Nemaha,40.394,-95.842,c;NM,Doña Ana,32.312,-106.778,c
+Calvary Christian Center - Assembly of God|UT,Weber,41.177,-112.026,c
+Calvary Christian Chapel|MA,Berkshire,42.220,-73.356,c
+Calvary Christian Church|CA,Humboldt,40.588,-124.148,c;CA,San Bernardino,34.082,-117.281,c;DC,District of Columbia,38.879,-76.992,c;KY,Kenton,38.977,-84.506,cx;LA,East Baton Rouge,30.487,-91.035,c;MD,Baltimore (city),39.342,-76.570,c;NE,Sarpy,41.160,-95.956,c;NY,Erie,42.928,-78.890,c;VA,Fairfax,38.774,-77.283,c;VA,Martinsville (city),36.684,-79.862,c
+Calvary Christian Elementary School|AR,St. Francis,35.025,-90.789,s;SD,Pennington,44.038,-103.248,s
+Calvary Christian Fellowship|FL,Duval,30.287,-81.560,c;MI,Ottawa,43.053,-86.215,c;NY,New York,40.804,-73.955,c
+Calvary Christian Fellowship Church|CT,New London,41.448,-72.149,c;OH,Franklin,39.935,-82.907,c;OK,Oklahoma,35.493,-97.621,c;OK,Oklahoma,35.532,-97.619,c
+Calvary Christian High School|AR,St. Francis,35.026,-90.779,s;CA,Orange,33.889,-117.805,s;CA,Sacramento,38.511,-121.444,s
+Calvary Christian Learning Academy|NV,Clark,36.214,-115.233,s
+Calvary Christian Methodist Episcopal Church|NJ,Hudson,40.713,-74.075,c;NY,Erie,42.906,-78.865,c
+Calvary Christian Reformed Church|IA,Marion,41.418,-92.912,c;IA,Sioux,43.002,-96.050,c;MI,Kent,42.901,-85.724,c;MI,Kent,42.932,-85.352,c;MI,Ottawa,42.809,-86.103,c;MN,Hennepin,44.907,-93.329,c
+Calvary Christian School|CA,Inyo,37.361,-118.411,s;CA,Riverside,33.937,-116.921,s;CA,Sacramento,38.511,-121.444,s;CA,San Benito,36.833,-121.375,s;CA,San Bernardino,34.085,-117.628,s;CA,San Bernardino,34.159,-117.286,s;CA,San Diego,32.783,-117.172,s;FL,Lake,28.854,-81.677,s;FL,Putnam,29.650,-81.637,s;GA,Polk,33.990,-85.036,s;KY,Kenton,38.977,-84.506,s;LA,East Baton Rouge,30.362,-91.077,s;MI,Muskegon,43.147,-86.172,s;NH,Grafton,43.763,-71.750,s;NH,Rockingham,42.897,-71.268,s;NJ,Burlington,40.013,-74.877,s;NJ,Middlesex,40.406,-74.318,s;NY,Orange,41.386,-74.667,s;OH,Logan,40.375,-83.752,s;SC,Horry,33.668,-78.999,s;TN,Hamilton,35.128,-85.310,s;TX,Cameron,26.211,-97.690,s;VA,Buckingham,37.703,-78.309,s;VA,Norfolk (city),36.914,-76.217,s;WV,Marion,39.488,-80.111,s;WV,Marion,39.529,-80.347,s
+Calvary Christian School and Kindergarten|PA,Westmoreland,40.319,-79.683,s
+Calvary Church|AL,Baldwin,31.022,-87.731,c;AL,Barbour,31.664,-85.607,c;AL,Bullock,32.205,-85.483,c;AL,Butler,31.650,-86.756,c;AL,Chilton,32.977,-86.692,c;AL,Coosa,33.082,-86.247,c;AL,Crenshaw,31.560,-86.242,c;AL,Crenshaw,32.038,-86.382,c;AL,Dale,31.441,-85.630,c;AL,Dallas,32.452,-87.011,c;AL,DeKalb,34.413,-85.957,c;AL,DeKalb,34.713,-85.620,c;AL,Escambia,31.229,-87.095,c;AL,Fayette,33.693,-87.605,c;AL,Houston,31.067,-85.310,c;AL,Jackson,34.766,-85.702,c;AL,Jackson,34.902,-85.787,c;AL,Jefferson,33.422,-87.052,c;AL,Jefferson,33.477,-86.624,c;AL,Jefferson,33.821,-86.863,c;AL,Lee,32.581,-85.328,c;AL,Lee,32.613,-85.358,c;AL,Madison,34.919,-86.682,c;AL,Marshall,34.191,-86.215,c;AL,Mobile,30.958,-88.138,c;AL,Montgomery,32.158,-86.217,c;AL,Perry,32.734,-87.357,c;AL,Randolph,33.264,-85.455,c;AL,Shelby,33.284,-86.682,c;AL,Talladega,33.189,-86.293,c;AL,Walker,33.716,-87.097,c;AR,Grant,34.266,-92.397,c;AR,Hempstead,33.499,-93.646,c;AR,Jackson,35.371,-91.142,c;AR,Lee,34.724,-90.768,c;AR,Lincoln,33.959,-91.882,c;AR,Ouachita,33.429,-92.827,c;AR,Phillips,34.507,-90.774,c;AR,Saline,34.617,-92.405,c;AR,Scott,35.024,-94.159,c;AR,Stone,35.876,-92.295,c;AR,Union,33.092,-92.599,c;CA,Los Angeles,34.081,-118.275,c;CA,Los Angeles,34.092,-118.324,c;CA,San Bernardino,34.084,-117.628,c;CO,Jefferson,39.737,-105.192,c;CT,Hartford,41.787,-72.716,c;CT,Hartford,41.980,-72.645,c;FL,Alachua,29.627,-82.306,c;FL,Alachua,29.841,-82.251,c;FL,Broward,26.244,-80.178,c;FL,Broward,26.276,-80.098,c;FL,Clay,30.123,-81.796,c;FL,Highlands,27.471,-81.484,c;FL,Leon,30.440,-84.321,c;FL,Leon,30.458,-84.226,c;FL,Miami-Dade,25.731,-80.339,c;FL,Miami-Dade,25.746,-80.247,c;FL,Miami-Dade,25.854,-80.211,c;FL,Pinellas,27.872,-82.791,c;FL,Pinellas,27.900,-82.847,c;FL,Pinellas,27.965,-82.801,c;FL,Pinellas,28.173,-82.781,c;FL,Polk,28.073,-81.957,c;FL,Putnam,29.651,-81.639,c;FL,Santa Rosa,30.784,-87.092,c;GA,Barrow,34.004,-83.808,c;GA,Barrow,34.010,-83.577,c;GA,Bryan,31.909,-81.363,c;GA,Butts,33.316,-83.942,c;GA,Camden,31.100,-81.621,c;GA,Catoosa,34.944,-85.259,c;GA,Catoosa,34.979,-85.189,c;GA,Charlton,30.854,-82.027,c;GA,Clarke,34.026,-83.324,c;GA,Cobb,33.837,-84.627,c;GA,Cobb,33.894,-84.567,c;GA,Cobb,34.020,-84.520,c;GA,Coffee,31.473,-83.062,c;GA,Dade,34.977,-85.434,c;GA,Dougherty,31.603,-84.179,c;GA,Douglas,33.622,-84.860,c;GA,Early,31.233,-84.993,c;GA,Elbert,34.094,-82.843,c;GA,Fannin,34.966,-84.370,c;GA,Fayette,33.520,-84.500,c;GA,Fulton,33.552,-84.625,c;GA,Fulton,33.764,-84.400,c;GA,Gordon,34.562,-85.011,c;GA,Gwinnett,33.890,-84.157,c;GA,Hall,34.260,-83.817,c;GA,Hall,34.397,-83.914,c;GA,Hart,34.347,-82.893,c;GA,Jackson,34.225,-83.462,c;GA,Lamar,33.046,-84.175,c;GA,Liberty,31.762,-81.447,c;GA,Lowndes,30.852,-83.265,c;GA,McDuffie,33.366,-82.400,c;GA,McIntosh,31.515,-81.412,c;GA,Murray,34.948,-84.778,c;GA,Polk,34.033,-85.362,c;GA,Putnam,33.317,-83.426,c;GA,Seminole,30.867,-84.767,c;GA,Spalding,33.203,-84.247,c;GA,Stephens,34.584,-83.306,c;GA,Sumter,31.971,-84.129,c;GA,Terrell,31.774,-84.462,c;GA,Tift,31.470,-83.546,c;GA,Towns,34.911,-83.724,c;GA,Towns,34.981,-83.842,c;GA,Upson,32.932,-84.270,c;GA,Walker,34.682,-85.314,c;GA,Walton,33.753,-83.701,c;GA,Whitfield,34.766,-84.934,c;GA,Wilkinson,32.838,-83.185,c;IA,Cedar,41.770,-91.123,c;IA,Clarke,41.059,-93.764,c;IA,Muscatine,41.443,-91.067,c;IA,Polk,41.539,-93.445,c;IA,Scott,41.534,-90.572,c;IA,Scott,41.549,-90.575,c;IA,Webster,42.474,-94.383,c;IL,Cook,41.746,-87.805,c;IL,DeKalb,41.849,-88.941,c;IL,Marion,38.708,-88.942,c;IL,Winnebago,42.213,-89.058,c;IN,Adams,40.651,-84.869,c;IN,Jefferson,38.777,-85.386,c;IN,Randolph,40.205,-84.813,c;IN,Steuben,41.651,-84.993,c;IN,Vigo,39.469,-87.299,c;IN,Wayne,39.821,-84.904,c;IN,Wells,40.765,-85.166,c;KY,Bell,36.800,-83.576,c;KY,Bullitt,37.949,-85.587,c;KY,Carroll,38.670,-85.173,c;KY,Graves,36.680,-88.749,c;KY,McCracken,37.063,-88.597,c;KY,Mercer,37.786,-84.914,c;KY,Owsley,37.485,-83.858,c;KY,Pike,37.504,-82.447,c;KY,Trigg,36.853,-87.861,c;LA,Beauregard,30.846,-93.506,c;LA,Bossier,32.747,-93.635,c;LA,Catahoula,31.708,-91.827,c;LA,De Soto,32.137,-93.636,cx;LA,Grant,31.429,-92.597,c;LA,Natchitoches,31.789,-93.147,c;LA,Natchitoches,31.961,-93.168,c;LA,Richland,32.257,-91.905,c;LA,Terrebonne,29.492,-90.574,cx;LA,West Baton Rouge,30.542,-91.347,c;MA,Bristol,41.644,-71.054,c;MA,Bristol,41.690,-70.940,c;MA,Middlesex,42.558,-71.599,c;MA,Plymouth,42.033,-70.844,c;MD,Calvert,38.617,-76.622,c;MD,Carroll,39.451,-77.069,c;MD,Cecil,39.704,-76.026,c;MD,Harford,39.528,-76.263,c;MD,Harford,39.531,-76.350,c;MD,Queen Anne's,39.144,-75.861,c;MD,Somerset,37.975,-76.041,c;MD,St. Mary's,38.257,-76.470,c;MD,Worcester,38.303,-75.273,c;ME,York,43.520,-70.718,c;MI,Alcona,44.590,-83.407,c;MI,Allegan,42.444,-85.661,c;MI,Antrim,44.887,-85.412,c;MI,Clinton,43.002,-84.388,c;MI,Genesee,43.000,-83.823,c;MI,Kalamazoo,42.204,-85.713,c;MI,Kent,42.813,-85.328,c;MI,Kent,42.977,-85.592,c;MI,Oakland,42.675,-83.261,c;MI,Wayne,42.268,-83.351,c;MI,Wayne,42.351,-83.465,c;MN,Aitkin,46.269,-93.261,c;MN,Chippewa,44.952,-95.716,c;MN,Chisago,45.659,-93.098,c;MN,Hennepin,44.844,-93.329,c;MN,Mahnomen,47.162,-95.606,c;MN,Ramsey,45.005,-93.146,c;MN,Steele,44.084,-93.197,c;MO,Barry,36.698,-93.959,c;MO,Bollinger,37.074,-90.073,c;MO,Butler,36.611,-90.288,c;MO,Clay,39.247,-94.447,c;MO,Greene,37.255,-93.315,c;MO,Lawrence,36.940,-93.917,c;MO,Pulaski,37.859,-92.071,c;MO,St. Charles,38.831,-90.700,c;MO,St. Louis,38.461,-90.345,c;MO,Webster,37.349,-92.930,c;MS,Adams,31.484,-91.373,c;MS,Amite,31.342,-90.731,c;MS,Calhoun,34.020,-89.298,c;MS,Carroll,33.650,-89.820,c;MS,Copiah,31.991,-90.282,c;MS,George,30.854,-88.681,c;MS,Humphreys,33.168,-90.465,c;MS,Jones,31.632,-89.181,c;MS,Lee,34.273,-88.824,c;MS,Lincoln,31.458,-90.491,c;MS,Lowndes,33.581,-88.444,c;MS,Noxubee,32.970,-88.637,c;MS,Panola,34.315,-89.965,c;MS,Perry,31.245,-88.985,c;MS,Scott,32.540,-89.476,c;MS,Sharkey,32.667,-90.904,c;MS,Simpson,31.806,-89.659,c;MS,Smith,31.852,-89.601,c;MS,Tate,34.679,-89.977,c;MS,Tunica,34.581,-90.504,c;MS,Warren,32.317,-90.821,c;MS,Washington,33.465,-90.850,c;MS,Webster,33.554,-89.236,c;MS,Winston,33.089,-89.124,c;NC,Ashe,36.353,-81.381,c;NC,Avery,36.075,-81.907,c;NC,Bladen,34.579,-78.629,c;NC,Brunswick,33.958,-78.399,c;NC,Burke,35.763,-81.733,c;NC,Davidson,35.885,-80.117,c;NC,Duplin,35.005,-78.085,c;NC,Duplin,35.010,-77.909,c;NC,Durham,35.970,-78.849,c;NC,Edgecombe,35.900,-77.531,c;NC,Forsyth,36.174,-80.230,c;NC,Halifax,36.467,-77.672,c;NC,Halifax,36.470,-77.849,c;NC,Harnett,35.339,-79.102,c;NC,Haywood,35.548,-82.826,c;NC,Henderson,35.443,-82.504,c;NC,Hertford,36.289,-76.981,c;NC,Hyde,35.403,-76.294,c;NC,Iredell,35.760,-80.880,c;NC,Iredell,35.786,-80.906,c;NC,Iredell,36.012,-80.874,c;NC,Johnston,35.264,-78.488,c;NC,Johnston,35.512,-78.344,c;NC,Johnston,35.696,-78.416,c;NC,Lenoir,35.293,-77.544,c;NC,Lincoln,35.457,-81.272,c;NC,Macon,35.033,-83.385,c;NC,Martin,35.833,-77.069,c;NC,McDowell,35.737,-82.048,c;NC,Mitchell,36.018,-82.089,c;NC,Montgomery,35.254,-79.929,c;NC,Moore,35.394,-79.504,c;NC,Onslow,34.736,-77.508,c;NC,Orange,36.082,-79.125,c;NC,Pitt,35.629,-77.377,c;NC,Pitt,35.643,-77.379,c;NC,Robeson,34.706,-78.846,c;NC,Rockingham,36.374,-79.734,c;NC,Rowan,35.689,-80.596,c;NC,Rowan,35.724,-80.461,c;NC,Rutherford,35.387,-81.969,c;NC,Stanly,35.255,-80.157,c;NC,Stanly,35.358,-80.208,c;NC,Union,35.013,-80.583,c;NC,Wilkes,36.170,-81.218,c;NC,Yadkin,36.247,-80.767,c;ND,Grand Forks,47.935,-97.364,c;NE,Dodge,41.436,-96.471,c;NJ,Burlington,39.903,-74.809,c;NJ,Camden,39.962,-75.063,c;NJ,Hunterdon,40.531,-74.939,c;NJ,Warren,40.738,-75.139,c;NY,Cayuga,43.318,-76.697,c;NY,Dutchess,41.507,-73.797,c;NY,Niagara,43.154,-78.681,c;NY,Seneca,42.904,-76.846,c;NY,Wayne,43.032,-77.107,c;OH,Ashtabula,41.929,-80.609,c;OH,Butler,39.398,-84.554,c;OH,Clark,39.873,-83.813,c;OH,Clermont,38.870,-84.169,c;OH,Franklin,39.930,-83.091,c;OH,Gallia,38.886,-82.378,c;OH,Guernsey,40.017,-81.557,c;OH,Lorain,41.376,-82.283,c;OH,Summit,41.095,-81.591,c;OH,Union,40.347,-83.384,c;OH,Washington,39.288,-81.569,c;OK,Adair,35.871,-94.604,c;OK,Cleveland,35.264,-97.450,c;OK,Comanche,34.599,-98.399,c;OK,Comanche,34.612,-98.426,c;OK,Le Flore,34.899,-94.633,c;OK,Pontotoc,34.825,-96.489,c;PA,Allegheny,40.620,-79.729,c;PA,Beaver,40.684,-80.282,c;PA,Bedford,40.211,-78.646,c;PA,Butler,40.784,-79.829,c;PA,Cambria,40.346,-78.945,c;PA,Clearfield,40.743,-78.751,c;PA,Crawford,41.713,-80.399,c;PA,Dauphin,40.343,-76.728,c;PA,Delaware,39.973,-75.284,c;PA,Fayette,40.073,-79.378,c;PA,Greene,39.940,-80.120,c;PA,Huntingdon,40.218,-78.009,c;PA,Huntingdon,40.489,-77.999,c;PA,Indiana,40.698,-78.988,c;PA,Indiana,40.783,-78.944,c;PA,Jefferson,41.160,-79.071,c;PA,Lancaster,40.062,-76.297,c;PA,Lancaster,40.100,-76.520,c;PA,Lawrence,41.011,-80.336,c;PA,Lebanon,40.251,-76.514,c;PA,Lehigh,40.633,-75.420,c;PA,Lehigh,40.633,-75.421,c;PA,Montgomery,40.232,-75.313,c;PA,Somerset,40.240,-78.835,c;PA,York,39.970,-76.507,c;SC,Abbeville,34.145,-82.355,c;SC,Anderson,34.703,-82.675,c;SC,Anderson,34.767,-82.476,c;SC,Barnwell,33.392,-81.260,c;SC,Beaufort,32.400,-80.694,c;SC,Berkeley,33.001,-80.023,c;SC,Berkeley,33.435,-79.973,c;SC,Calhoun,33.699,-80.773,c;SC,Charleston,32.688,-80.079,c;SC,Charleston,32.716,-80.238,c;SC,Charleston,32.756,-80.340,c;SC,Charleston,32.779,-79.938,cx;SC,Clarendon,33.700,-80.417,c;SC,Colleton,32.746,-80.458,c;SC,Colleton,32.899,-80.515,c;SC,Darlington,34.333,-80.079,cx;SC,Darlington,34.478,-80.026,c;SC,Dorchester,33.155,-80.468,c;SC,Fairfield,34.281,-81.026,c;SC,Florence,34.156,-79.571,cx;SC,Greenwood,34.010,-82.157,c;SC,Greenwood,34.246,-82.216,c;SC,Horry,34.125,-79.119,c;SC,Lancaster,34.658,-80.713,c;SC,Lancaster,34.717,-80.777,c;SC,Lee,34.213,-80.371,c;SC,Lexington,33.889,-81.147,c;SC,Lexington,33.905,-81.511,c;SC,Marlboro,34.611,-79.696,c;SC,Newberry,34.327,-81.613,c;SC,Oconee,34.688,-83.146,c;SC,Oconee,34.759,-83.030,c;SC,Orangeburg,33.407,-80.952,c;SC,Orangeburg,33.501,-81.102,c;SC,Orangeburg,33.585,-80.911,c;SC,Pickens,34.873,-82.660,c;SC,Spartanburg,34.910,-81.834,c;SC,Spartanburg,34.955,-82.142,c;SC,Sumter,33.737,-80.409,c;SC,Union,34.757,-81.612,c;SC,York,34.900,-81.340,cx;SC,York,35.144,-81.209,c;SD,Clark,45.064,-97.716,c;SD,Todd,43.361,-100.385,c;TN,Claiborne,36.584,-83.680,c;TN,Cocke,35.933,-83.131,c;TN,Cumberland,35.805,-85.036,c;TN,Cumberland,36.054,-85.070,c;TN,Dyer,36.192,-89.449,c;TN,Hamilton,35.127,-85.311,c;TN,Knox,35.958,-84.026,c;TN,Knox,36.062,-84.081,c;TN,Lincoln,35.127,-86.595,c;TN,Maury,35.779,-86.956,c;TN,McNairy,35.306,-88.393,c;TN,Meigs,35.523,-84.837,c;TN,Moore,35.308,-86.255,c;TN,Robertson,36.442,-86.811,c;TX,Bell,31.005,-97.755,c;TX,Bexar,29.244,-98.775,c;TX,Bosque,31.610,-97.610,c;TX,Bowie,33.442,-94.071,c;TX,Brazoria,28.966,-95.398,c;TX,Burleson,30.545,-96.709,c;TX,Cooke,33.617,-97.131,c;TX,Coryell,31.433,-97.783,c;TX,Dallas,32.653,-96.550,c;TX,Dallas,32.823,-96.934,c;TX,Deaf Smith,34.850,-102.405,c;TX,El Paso,31.785,-106.426,c;TX,Harrison,32.509,-94.363,c;TX,Jones,32.936,-99.801,c;TX,Kaufman,32.355,-96.239,c;TX,Liberty,30.072,-94.907,c;TX,McLennan,31.554,-97.153,c;TX,Montgomery,30.314,-95.240,c;TX,Parker,32.786,-97.796,c;TX,Robertson,30.884,-96.589,c;TX,San Jacinto,30.458,-94.968,c;TX,Swisher,34.546,-101.772,c;TX,Tarrant,32.710,-97.123,c;TX,Walker,30.711,-95.507,c;TX,Wood,32.758,-95.523,c;VA,Accomack,37.792,-75.699,c;VA,Amelia,37.349,-77.973,c;VA,Augusta,38.030,-79.056,c;VA,Campbell,37.146,-79.231,c;VA,Campbell,37.217,-79.092,c;VA,Caroline,37.834,-77.367,c;VA,Carroll,36.842,-80.605,c;VA,Chesterfield,37.443,-77.586,c;VA,Danville (city),36.598,-79.382,c;VA,Dickenson,37.135,-82.524,c;VA,Fauquier,38.558,-77.621,c;VA,Franklin,36.910,-79.867,c;VA,Galax (city),36.664,-80.904,c;VA,Gloucester,37.329,-76.515,c;VA,Halifax,36.560,-79.141,c;VA,Hanover,37.732,-77.588,c;VA,Hanover,37.769,-77.371,c;VA,Henry,36.690,-79.964,c;VA,Lee,36.776,-82.886,c;VA,Lunenburg,36.899,-78.344,c;VA,Middlesex,37.608,-76.544,c;VA,Nelson,37.749,-78.879,c;VA,Northumberland,37.717,-76.373,c;VA,Orange,38.186,-78.046,c;VA,Prince Edward,37.203,-78.287,c;VA,Prince Edward,37.257,-78.553,c;VA,Prince William,38.607,-77.299,c;VA,Richmond,37.890,-76.664,c;VA,Rockingham,38.631,-78.759,c;VA,Salem (city),37.281,-80.020,c;VA,Stafford,38.312,-77.408,c;VA,Sussex,36.842,-77.289,c;VA,Tazewell,37.177,-81.297,cx;VA,Wythe,36.854,-81.086,c;WI,Lincoln,45.129,-89.508,c;WV,McDowell,37.469,-81.793,c;WV,Monroe,37.528,-80.775,c;WV,Pendleton,38.565,-79.282,c;WV,Randolph,38.948,-79.831,c;WY,Laramie,41.137,-104.815,c
+Calvary Church Cemetery|NC,Rutherford,35.387,-81.969,g
+Calvary Church Historical Marker|MI,Montmorency,45.066,-83.901,p
+Calvary Church of Christ|IL,Winnebago,42.244,-89.010,c
+Calvary Church of Deliverance|CA,Sacramento,38.656,-121.552,c
+Calvary Church of God|AL,Jefferson,33.404,-86.959,c;FL,Citrus,28.860,-82.346,c;NJ,Union,40.651,-74.174,c;NY,Dutchess,41.702,-73.917,c
+Calvary Church of God and Christ|OH,Montgomery,39.753,-84.232,c
+Calvary Church of God in Christ|AR,Hot Spring,34.366,-92.804,c;CA,Kern,35.212,-118.826,c;KS,Douglas,38.972,-95.246,c;KS,Shawnee,39.074,-95.669,c;OH,Cuyahoga,41.522,-81.612,c;TN,Shelby,35.174,-89.951,c;TX,Fort Bend,29.631,-95.590,c;TX,Tarrant,32.739,-97.306,c
+Calvary Church of Monroe|LA,Ouachita,32.511,-92.090,c
+Calvary Church of Nazarene|VA,Arlington,38.874,-77.135,c
+Calvary Church of Negaunee|MI,Marquette,46.504,-87.610,c
+Calvary Church of New York|NY,Queens,40.763,-73.834,c
+Calvary Church of Simi Valley|CA,Ventura,34.288,-118.744,c
+Calvary Church of Souderton Cemetery|PA,Bucks,40.325,-75.298,g
+Calvary Church of South Windsor|CT,Hartford,41.822,-72.536,c
+Calvary Church of Tigard|OR,Washington,45.442,-122.748,c
+Calvary Church of Wayland|MI,Allegan,42.672,-85.644,c
+Calvary Church of the Brethren|VA,Frederick,39.150,-78.161,c
+Calvary Church of the Deaf|OH,Summit,41.080,-81.493,c
+Calvary Church of the Nazarene|AR,Pulaski,34.722,-92.391,c;CA,Fresno,36.815,-119.800,c;CT,Hartford,41.852,-72.644,c;DE,Kent,39.133,-75.530,c;FL,Hernando,28.436,-82.603,c;FL,Orange,28.671,-81.493,c;IL,Cook,41.654,-87.757,c;KY,Jefferson,38.172,-85.603,c;OK,Tulsa,36.046,-96.001,c;PA,Berks,40.386,-75.948,c;TN,Hamilton,35.078,-85.207,c;TX,Harris,29.806,-95.196,c;VA,Fairfax,38.836,-77.231,c;VA,Norfolk (city),36.921,-76.244,c
+Calvary Church of the Valley|AZ,Maricopa,33.526,-111.942,c
+Calvary City Church|TX,Harris,29.761,-95.245,c
+Calvary College|KY,Letcher,37.146,-82.958,s
+Calvary Community Assembly Church|NV,Clark,36.212,-115.234,c
+Calvary Community Assembly of God Church|CA,Los Angeles,33.898,-118.082,c
+Calvary Community Baptist Church|CO,Adams,39.914,-104.968,c
+Calvary Community Cemetery|GA,Rockdale,33.572,-84.043,g
+Calvary Community Center|DE,Kent,39.124,-75.498,
+Calvary Community Chapel|NY,Cattaraugus,42.478,-78.478,c
+Calvary Community Church|CA,Riverside,33.961,-117.449,c;FL,Hillsborough,27.990,-82.549,c;GA,Cherokee,34.130,-84.586,c;MI,Saginaw,43.336,-83.901,c;MT,Fergus,47.063,-109.427,c;NE,Otoe,40.677,-95.859,c;OH,Franklin,39.952,-83.066,c;TX,Harris,29.888,-95.640,c;WA,Jefferson,48.063,-122.809,c
+Calvary Community Church Central Campus|AZ,Maricopa,33.601,-112.118,c
+Calvary Community Church Northwest Campus|AZ,Maricopa,33.640,-112.190,c
+Calvary Community Church of Chesapeake|VA,Chesapeake (city),36.712,-76.323,c
+Calvary Community Church of Stanford|MT,Judith Basin,47.154,-110.215,c
+Calvary Community Preschool|WA,Cowlitz,46.164,-122.976,s
+Calvary Community Wesleyan Church|NY,Broome,42.121,-75.980,c
+Calvary Congregational Church|ME,Oxford,44.636,-70.750,c;WI,Kenosha,42.520,-88.246,c
+Calvary Conservative Baptist Church|MN,Polk,47.771,-96.609,c
+Calvary Covenant Church|IL,Cook,41.746,-87.687,c;MN,Itasca,47.822,-94.102,c;RI,Providence,41.773,-71.434,c
+Calvary Covenant School|VA,Hampton (city),37.033,-76.437,s
+Calvary Cross Church|GA,Hall,34.462,-83.740,c
+Calvary Crossroads Church|WA,Douglas,47.443,-120.295,c
+Calvary Deaf Church|CA,Riverside,33.928,-117.434,c
+Calvary East Baptist Church|TX,Dallas,32.720,-96.665,c;TX,Dallas,32.720,-96.670,c
+Calvary Elementary School|KY,Marion,37.515,-85.268,s
+Calvary English Lutheran Church|WI,Langlade,45.138,-89.156,cx
+Calvary Episcopal Cathedral Cemetery|SD,Minnehaha,43.542,-96.728,g
+Calvary Episcopal Cemetery|PA,Delaware,39.891,-75.433,g
+Calvary Episcopal Chapel Cemetery|PA,Franklin,39.744,-77.494,g
+Calvary Episcopal Church|CO,Jefferson,39.754,-105.222,c;CT,Fairfield,41.205,-73.205,c;CT,New London,41.334,-71.905,c;DE,New Castle,39.764,-75.506,c;GA,Sumter,32.067,-84.230,c;IA,Woodbury,42.477,-96.351,c;IL,DuPage,41.884,-88.020,c;IL,Kane,41.847,-88.311,c;KS,Woodson,37.881,-95.729,c;KY,Jefferson,38.244,-85.759,c;MA,Essex,42.563,-70.940,c;MI,Montmorency,45.066,-83.901,c;MN,Olmsted,44.022,-92.468,c;MS,Holmes,33.215,-90.140,cx;MT,Carbon,45.187,-109.249,c;NE,Grant,42.001,-101.762,c;NJ,Hudson,40.681,-74.107,c;NJ,Hunterdon,40.512,-74.856,c;NJ,Union,40.720,-74.360,c;NY,Cortland,42.636,-76.180,c;NY,Erie,42.960,-78.747,c;NY,Greene,42.302,-74.002,c;NY,New York,40.739,-73.987,c;NY,Oneida,43.095,-75.231,c;NY,Saratoga,42.910,-73.892,c;OH,Erie,41.453,-82.699,c;OH,Hamilton,39.152,-84.518,c;RI,Providence,41.956,-71.706,c;SC,Charleston,32.794,-79.946,c;TN,Shelby,35.148,-90.050,c;VA,Dinwiddie,37.077,-77.587,c;VA,Warren,38.921,-78.194,c
+Calvary Episcopal Church Columbarium|PA,Allegheny,40.456,-79.922,g
+Calvary Episcopal Church Graveyard|NC,Henderson,35.444,-82.505,g;SC,Spartanburg,34.820,-81.829,g
+Calvary Episcopal Church Historical Marker|KY,Jefferson,38.243,-85.759,p
+Calvary Episcopal Churchyard|NC,Edgecombe,35.899,-77.531,g
+Calvary Episopal Church|VT,Chittenden,44.521,-72.946,c
+Calvary Epsicopal Church|CA,Santa Cruz,36.971,-122.028,c
+Calvary Evangelical Baptist Church|VA,Portsmouth (city),36.792,-76.343,c
+Calvary Evangelical Church|IN,Adams,40.828,-84.822,c;MT,Hill,48.560,-110.554,c
+Calvary Evangelical Free Church|CA,Orange,33.541,-117.779,c;CT,Fairfield,41.238,-73.180,c;IN,Jasper,41.194,-87.046,c;MN,Clearwater,47.522,-95.401,c;MN,Houston,43.561,-91.636,c;MN,Olmsted,44.064,-92.498,c;MN,Otter Tail,46.560,-96.083,c;WI,Waukesha,42.891,-88.142,c
+Calvary Evangelical Friends Church|OH,Franklin,39.925,-83.075,c
+Calvary Evangelical Lutheran Church|CA,Los Angeles,34.420,-118.477,c;CA,San Diego,32.737,-117.080,c;CA,San Luis Obispo,35.362,-120.849,c;MD,Baltimore (city),39.310,-76.650,c;MD,Carroll,39.362,-77.061,c;MI,Eaton,42.509,-84.631,c;WI,Ozaukee,43.226,-87.985,c;WI,Sheboygan,43.767,-87.743,c
+Calvary Evangelical Lutheran Grade School|WI,Sheboygan,43.767,-87.743,s
+Calvary Evangelical Methodist Church|OH,Auglaize,40.641,-84.436,c
+Calvary Evangelical United Brethren Church|KS,Lyon,38.409,-96.182,c;OH,Cuyahoga,41.483,-81.617,c;WI,Milwaukee,43.068,-87.964,c
+Calvary Evangelism Center|CA,Sacramento,38.510,-121.446,c
+Calvary Evangelistic Assembly|NY,Westchester,40.936,-73.898,c
+Calvary Evangelistic Center|AZ,Pima,32.158,-110.931,c
+Calvary Evangelistic Church|CA,Monterey,36.670,-121.648,c
+Calvary Faith Center|CA,San Bernardino,34.065,-117.654,c
+Calvary Faith Climber Church|IL,Rock Island,41.489,-90.474,c
+Calvary Faith Mission|OH,Franklin,39.955,-82.964,c
+Calvary Faith Tabernacle|NY,Nassau,40.674,-73.725,c;VA,Culpeper,38.511,-77.990,c
+Calvary Faithway Missionary Church|MS,Stone,30.811,-89.041,c
+Calvary Fellowship Baptist Church|FL,Lee,26.663,-81.829,c;TX,Harris,29.575,-95.145,c
+Calvary Fellowship Church|DE,New Castle,39.763,-75.516,c;PA,Montgomery,40.205,-75.486,c;WA,Snohomish,47.787,-122.309,c
+Calvary Fellowship Church of Gig Harbor|WA,Pierce,47.290,-122.579,c
+Calvary First Assembly of God Church|IA,Lee,40.628,-91.337,c
+Calvary First Baptist Church|TX,Nueces,27.773,-97.427,c
+Calvary Foursquare Church|IA,Jones,42.104,-91.273,c;IA,Lee,40.401,-91.396,c;NV,Clark,36.170,-115.106,c
+Calvary Foursquare Gospel Church|NE,Douglas,41.337,-95.960,c
+Calvary Free Lutheran Church|AZ,Maricopa,33.426,-111.624,c;MI,Alger,46.355,-86.966,c;MN,Otter Tail,46.138,-95.994,c;MN,Polk,47.577,-95.741,c;ND,Burleigh,46.801,-100.799,c
+Calvary Free Will Baptist Church|AL,Jefferson,33.386,-86.967,c;NC,Durham,36.017,-78.905,c;VA,James City,37.265,-76.667,c
+Calvary Full Gospel Assembly Church|CA,Los Angeles,33.973,-118.349,c
+Calvary Full Gospel Chapel|CA,Ventura,34.273,-119.269,cx
+Calvary Full Gospel Church|CA,Kern,35.408,-119.026,c;GA,Pike,33.012,-84.270,c;IL,Peoria,40.681,-89.620,c;NJ,Union,40.605,-74.439,c;NY,Erie,42.972,-78.874,c;NY,Orange,41.503,-74.023,c;NY,Tompkins,42.435,-76.508,c;PA,Allegheny,40.346,-80.149,c
+Calvary Gospel Assembly|IA,Emmet,43.403,-94.834,c
+Calvary Gospel Cemetery|VA,Fauquier,38.918,-77.919,g
+Calvary Gospel Church|CA,Alameda,37.796,-122.215,c;DC,District of Columbia,38.911,-77.064,cx;KS,Sherman,39.355,-101.704,c;KS,Smith,39.776,-98.787,c;NC,Randolph,35.567,-80.010,c;NJ,Essex,40.706,-74.206,c;NJ,Middlesex,40.401,-74.443,c;NJ,Passaic,40.965,-74.255,c;NY,Oneida,43.106,-75.291,c;VA,Arlington,38.893,-77.120,c;VA,Prince William,38.707,-77.473,c
+Calvary Gospel Temple|OH,Summit,41.041,-81.563,c
+Calvary Grace Baptist Church|MI,Calhoun,42.334,-85.196,c
+Calvary Grace Brethren Church of Dayton|OH,Montgomery,39.784,-84.225,c
+Calvary Grace Church|CA,Los Angeles,34.119,-118.004,c;MI,Eaton,42.504,-84.652,c;NY,Albany,42.784,-73.710,c
+Calvary Grace Tabernacle Church|IA,Polk,41.582,-93.595,c
+Calvary Gresham Church|OR,Multnomah,45.498,-122.414,c
+Calvary Gulf Coast Church|MS,Harrison,30.397,-88.889,c
+Calvary Heights Baptist Church|AL,Tallapoosa,32.931,-85.966,c;LA,East Baton Rouge,30.362,-91.076,c;NY,Erie,42.797,-78.635,c
+Calvary Heights Temple Church|OK,Osage,36.161,-96.019,c
+Calvary Hill Baptist Church|FL,Duval,30.342,-81.538,c;IL,Cook,41.764,-87.689,c;OH,Cuyahoga,41.499,-81.616,c;OK,Logan,35.822,-97.418,c;SC,Pickens,34.845,-82.613,c;TN,Dyer,36.035,-89.397,c;TX,Harris,29.617,-95.359,c;VA,Fairfax,38.840,-77.267,c
+Calvary Hill Bible Fellowship Church|TX,Travis,30.437,-97.684,c
+Calvary Hill Cemetery|MN,Rice,44.470,-93.428,g;PA,Westmoreland,40.348,-79.459,g;TX,Dallas,32.868,-96.872,g
+Calvary Hill Christian School|ME,Franklin,44.581,-70.215,s
+Calvary Hill Church|AL,Shelby,33.156,-86.822,c;GA,Wilkinson,32.740,-83.155,c;MS,Clarke,31.907,-88.581,c;MS,Lauderdale,32.370,-88.646,c
+Calvary Hill Neighborhood Center|AL,Madison,34.738,-86.613,
+Calvary Hill Park|MN,Stearns,45.540,-94.174,p
+Calvary Hill Primitive Baptist Church|MI,Wayne,42.393,-83.100,c
+Calvary Hills Baptist Church|TX,Bexar,29.446,-98.710,c
+Calvary Holiness Church|MD,Washington,39.651,-77.731,c
+Calvary Holy Church of God|GA,Bryan,31.958,-81.325,c
+Calvary Hospital|NY,Bronx,40.848,-73.844,h
+Calvary Immanuel Church of God|CA,Los Angeles,33.888,-118.240,c
+Calvary Independent Baptist Church|MN,Nobles,43.626,-95.595,c;MS,Monroe,33.916,-88.451,c;NH,Belknap,43.451,-71.590,c
+Calvary Independent Baptist School|PA,Delaware,39.903,-75.319,s
+Calvary Independent Church|PA,Dauphin,40.316,-76.855,c
+Calvary Indian Baptist Church|OK,Cherokee,35.906,-94.974,c
+Calvary Institutional Baptist Church|IN,Lake,41.575,-87.330,c
+Calvary International Church|FL,Duval,30.288,-81.623,c
+Calvary Kids Care and Learning Center|WA,Kitsap,47.566,-122.626,s
+Calvary Korean Baptist Church|TX,Dallas,32.830,-97.003,c;VA,Fairfax,38.743,-77.242,c
+Calvary Korean Baptist Church of Houston|TX,Harris,29.691,-95.537,c
+Calvary Korean Church|NY,Richmond,40.605,-74.163,c
+Calvary Korean Church of Connecticut|CT,Fairfield,41.238,-73.180,c
+Calvary Korean Community Church|AZ,Maricopa,33.423,-111.830,c
+Calvary Korean Presbyterian Church|OR,Washington,45.567,-122.837,c
+Calvary Korean United Methodist Church|CA,San Francisco,37.762,-122.477,c;NJ,Middlesex,40.420,-74.419,c
+Calvary Life Academy|WI,Washington,43.413,-88.163,s
+Calvary Life Christian School|CA,Sonoma,38.232,-122.644,s
+Calvary Life Tabernacle CPC|FL,Broward,26.235,-80.215,c
+Calvary Life United Pentecostal Church|CA,Sonoma,38.231,-122.646,c
+Calvary Life and Praise Church|MI,Genesee,43.044,-83.689,c
+Calvary Light Assembly of God Church|CA,Los Angeles,33.795,-118.167,c
+Calvary Light Pentecostal Church|IL,Cook,41.767,-87.631,c
+Calvary Longview United Methodist Church|TN,Shelby,35.092,-90.045,c
+Calvary Lutheran|SD,Clark,45.064,-97.717,g
+Calvary Lutheran Cemetery|MN,Chisago,45.660,-93.098,g;MN,Clay,47.091,-96.259,g;WI,Lincoln,45.156,-89.575,g
+Calvary Lutheran Church|AZ,Yuma,32.714,-114.628,c;CA,Los Angeles,34.230,-118.436,c;CA,Orange,33.738,-117.939,c;CA,Sacramento,38.690,-121.454,c;CA,San Diego,32.737,-117.080,c;CA,San Diego,32.981,-117.261,c;CA,San Mateo,37.613,-122.410,c;IA,Hancock,43.224,-93.791,c;IA,Jackson,42.068,-90.172,c;IA,Poweshiek,41.583,-92.374,c;IA,Scott,41.459,-90.722,c;IA,Woodbury,42.546,-96.361,c;IL,Cook,41.781,-87.733,c;IL,Cook,41.958,-87.733,c;IL,DuPage,41.957,-87.978,c;IL,Kane,42.046,-88.311,c;IL,Mercer,41.203,-90.437,c;IL,Winnebago,42.249,-89.077,c;KS,Morris,38.661,-96.478,c;KS,Shawnee,39.124,-95.665,c;KS,Sumner,37.278,-97.397,c;KY,Jefferson,38.227,-85.700,c;LA,East Baton Rouge,30.503,-91.138,c;MD,Howard,39.349,-77.075,c;MD,Montgomery,39.012,-77.041,c;MI,Delta,45.925,-86.968,c;MI,Dickinson,45.803,-87.990,c;MI,Genesee,43.036,-83.665,c;MI,Marquette,46.549,-87.394,c;MI,Montcalm,43.176,-84.841,c;MN,Beltrami,47.438,-94.862,c;MN,Blue Earth,44.099,-94.068,c;MN,Clay,47.081,-96.134,c;MN,Douglas,45.886,-95.382,c;MN,Hennepin,44.932,-93.262,c;MN,Hubbard,46.921,-95.058,c;MN,Kandiyohi,45.114,-95.039,c;MN,Lincoln,44.508,-96.423,c;MN,Otter Tail,46.591,-95.580,c;MN,Pennington,48.014,-96.214,c;MN,St. Louis,48.053,-92.829,c;MN,Swift,45.222,-95.389,c;MO,Jackson,38.992,-94.585,c;MT,Flathead,48.226,-114.277,c;NC,Onslow,34.743,-77.369,c;NC,Rowan,35.691,-80.438,c;NE,Douglas,41.287,-96.037,c;NE,Hall,40.932,-98.369,c;NE,Lancaster,40.794,-96.680,c;NE,Scotts Bluff,41.874,-103.662,c;NE,Webster,40.333,-98.449,c;NJ,Bergen,40.924,-74.000,c;NJ,Union,40.702,-74.222,c;NV,Clark,36.178,-115.126,c;NY,Bronx,40.861,-73.844,c;NY,Nassau,40.723,-73.541,c;NY,Niagara,43.124,-79.050,c;NY,Seneca,42.911,-76.801,c;NY,Suffolk,40.826,-73.179,c;OH,Cuyahoga,41.521,-81.593,c;OH,Franklin,39.942,-82.844,c;OH,Ross,39.333,-82.984,c;OR,Marion,44.809,-122.794,c;OR,Multnomah,45.479,-122.580,c;PA,Berks,40.388,-75.918,c;PA,Westmoreland,40.577,-79.763,c;SC,Charleston,32.809,-79.955,c;TX,Dallas,32.886,-96.718,c;TX,Harris,29.867,-95.301,c;TX,Tom Green,31.432,-100.480,c;WA,Grays Harbor,46.976,-123.848,c;WA,King,47.315,-122.302,c;WA,King,47.527,-122.376,c;WA,King,47.615,-122.122,c;WA,King,47.680,-122.385,c;WA,Snohomish,47.984,-122.206,c;WI,Clark,44.557,-90.605,c;WI,Langlade,45.130,-89.153,c;WI,Manitowoc,44.151,-87.570,c;WI,Rock,42.526,-89.009,c;WI,Winnebago,44.011,-88.597,c
+Calvary Lutheran Church of Edina|MN,Hennepin,44.879,-93.373,c
+Calvary Lutheran Church of Golden Valley|MN,Hennepin,44.987,-93.376,c
+Calvary Lutheran Church of Hamilton|MD,Baltimore (city),39.365,-76.559,c
+Calvary Lutheran Church of Verona|NJ,Essex,40.832,-74.248,c
+Calvary Lutheran Church-LCMS|NM,Sandoval,35.239,-106.667,c
+Calvary Lutheran Elementary School|MD,Montgomery,39.012,-77.041,s
+Calvary Lutheran Pre-School|CA,San Mateo,37.613,-122.410,s
+Calvary Lutheran Preschool and Kindergarten|WA,King,47.615,-122.122,s
+Calvary Lutheran School|CA,Alameda,37.674,-122.126,s;IN,Marion,39.678,-86.139,s;MD,Baltimore (city),39.365,-76.559,s;MO,Jackson,38.991,-94.586,s;WI,Ozaukee,43.226,-87.986,s
+Calvary Luthern School|WA,King,47.526,-122.375,s
+Calvary Memorial Baptist Church|MD,Anne Arundel,38.979,-76.487,c
+Calvary Memorial Cemetery|NC,New Hanover,34.246,-77.935,g
+Calvary Memorial Christian School|MN,Hennepin,44.934,-93.620,s
+Calvary Memorial Church|GA,Fulton,33.627,-84.492,c;IL,Cook,41.880,-87.802,c;IL,Winnebago,42.302,-89.029,c;MI,Muskegon,43.278,-86.220,c;NC,Jones,35.078,-77.402,c;NY,Westchester,41.301,-73.882,c
+Calvary Memorial Church of God and Christ|IA,Webster,42.494,-94.181,c
+Calvary Memorial Episcopal Church|MI,Saginaw,43.434,-83.950,c
+Calvary Memorial Evangelical Free Church|NE,Scotts Bluff,41.810,-103.670,c
+Calvary Memorial Gardens|GA,Hall,34.291,-83.792,g;VA,Fairfax,38.832,-77.286,g
+Calvary Memorial Missionary Baptist Church|CA,Los Angeles,33.932,-118.309,c
+Calvary Memorial School|MN,Hennepin,44.934,-93.620,s
+Calvary Mennonite Church|KS,Seward,37.025,-100.918,c;OR,Marion,45.231,-122.729,c
+Calvary Mennonite Church Cemetery|PA,Franklin,39.870,-77.675,g
+Calvary Methodist Church|DE,Sussex,38.913,-75.424,c;IL,McLean,40.534,-88.961,c;KY,Campbell,39.103,-84.483,c;KY,Marion,37.512,-85.261,cx;MD,Anne Arundel,38.980,-76.491,c;MD,Baltimore (city),39.286,-76.572,c;NJ,Union,40.656,-74.200,c;NY,Bronx,40.853,-73.914,c;SC,Lexington,33.738,-81.029,c;TX,Harris,29.827,-95.320,c;VA,Arlington,38.853,-77.058,c
+Calvary Methodist Episcopal Church|CA,Los Angeles,34.032,-118.358,c;NJ,Essex,40.763,-74.213,c;OH,Hamilton,39.102,-84.526,cx
+Calvary Methodist Protestant Church|MD,Talbot,38.777,-76.076,c
+Calvary Mexican Baptist Church|TX,Bexar,29.429,-98.523,c
+Calvary Missionary Baptist Church|AL,Blount,34.100,-86.576,c;AL,Colbert,34.605,-87.746,c;AR,Arkansas,34.495,-91.545,c;AR,Crawford,35.444,-94.336,c;AR,Desha,33.893,-91.487,c;CA,Contra Costa,37.938,-122.366,c;CA,Fresno,36.751,-119.895,c;FL,Marion,29.358,-82.244,c;FL,Orange,28.505,-81.328,c;FL,Putnam,29.654,-81.643,c;GA,Appling,31.930,-82.359,c;LA,Caddo,32.548,-93.796,c;LA,Ouachita,32.493,-92.129,c;MD,Cecil,39.703,-76.026,c;MI,Macomb,42.599,-82.881,c;MI,St. Joseph,41.952,-85.637,c;MI,Van Buren,42.401,-86.261,c;OH,Butler,39.451,-84.517,c;OH,Crawford,40.779,-82.745,c;OH,Montgomery,39.763,-84.236,c;TN,Weakley,36.420,-88.716,c;TX,Hardin,30.357,-94.189,c;TX,Harris,29.761,-95.246,c;TX,Harris,29.858,-95.447,c
+Calvary Missionary Church|AR,Mississippi,35.874,-90.164,c;TN,Gibson,36.140,-88.928,c
+Calvary Monument Bible Church Cemetery|PA,Lancaster,39.970,-76.065,g
+Calvary Nazarene Church|NY,Chemung,42.080,-76.840,c
+Calvary New Life Temple Church of God in Christ|TN,Shelby,35.080,-89.986,c
+Calvary Oakwood Cemetery|KY,Hopkins,37.268,-87.516,g
+Calvary Open Bible Church|FL,Pinellas,27.885,-82.829,c;IA,Wapello,41.026,-92.409,c;OH,Auglaize,40.433,-84.378,c;OH,Summit,41.032,-81.567,c;OR,Multnomah,45.465,-122.657,c
+Calvary Original Free Will Baptist School|SC,Georgetown,33.398,-79.291,s
+Calvary Orthodox Lutheran Church|OH,Fairfield,39.719,-82.602,c
+Calvary Orthodox Presbyterian CHurch|CA,Los Angeles,33.920,-118.011,c
+Calvary Orthodox Presbyterian Church|NY,Schenectady,42.813,-73.919,c;PA,Dauphin,40.194,-76.726,c;WI,Sheboygan,43.572,-87.825,c
+Calvary Oswego Church|NY,Oswego,43.467,-76.501,c
+Calvary Outreach Tabernacle|LA,Ascension,30.104,-90.996,c
+Calvary Park|OH,Lorain,41.423,-82.172,g
+Calvary Pentacostal Church|NJ,Passaic,40.928,-74.158,c
+Calvary Pentecostal Church|IL,St. Clair,38.609,-90.111,c;LA,Beauregard,30.494,-93.300,c;LA,Caddo,32.472,-93.825,c;LA,Calcasieu,30.227,-93.193,c;LA,Iberia,29.888,-91.679,c;LA,Tangipahoa,30.536,-90.485,c;MD,Worcester,38.447,-75.232,c;ME,Aroostook,46.309,-67.841,c;MI,Van Buren,42.206,-86.165,c;MS,Alcorn,34.936,-88.506,c;OH,Hamilton,39.287,-84.484,c;OK,Pontotoc,34.778,-96.692,c;TX,Johnson,32.341,-97.397,c;TX,Tarrant,32.607,-97.267,c
+Calvary Pentecostal Church of God|CA,Los Angeles,33.739,-118.289,c;TX,Harris,29.846,-95.364,c
+Calvary Pentecostal Holiness Church|SC,Florence,34.014,-79.847,c
+Calvary Pentecostal Holiness of God Church|CA,Kern,35.763,-119.244,c
+Calvary Pentecostal Tabernacle|VA,Richmond (city),37.512,-77.459,c;VA,Stafford,38.323,-77.470,c
+Calvary Philadelphia Church|TX,Dallas,32.699,-96.775,c
+Calvary Prekindergarten and Kindergarten|MN,Hennepin,44.987,-93.376,s
+Calvary Presbyterian Cemetery|AR,Bradley,33.371,-92.018,g;IA,Webster,42.474,-94.384,g
+Calvary Presbyterian Church|AL,Montgomery,32.360,-86.312,c;AR,Bradley,33.370,-92.017,c;CA,Alameda,37.876,-122.272,c;CA,Fresno,36.772,-119.814,c;CA,Los Angeles,33.786,-118.264,c;CA,Los Angeles,34.114,-118.153,c;CA,Riverside,33.973,-117.384,c;CA,San Francisco,37.793,-122.435,c;CA,San Joaquin,37.939,-121.292,c;CO,Denver,39.691,-104.922,c;CT,Hartford,41.962,-72.596,c;DE,New Castle,39.724,-75.594,c;FL,Broward,26.230,-80.184,c;FL,Orange,28.606,-81.375,c;KS,Sedgwick,37.716,-97.338,c;LA,Iberia,29.914,-91.668,c;MD,Baltimore,39.384,-76.578,c;MD,Baltimore (city),39.298,-76.577,c;ME,Somerset,44.786,-69.884,c;MI,Washtenaw,42.248,-83.694,c;MO,St. Louis,38.511,-90.320,c;NC,Wake,35.868,-78.694,c;NY,Cayuga,42.937,-76.554,c;NY,Orange,41.507,-74.010,c;NY,Richmond,40.635,-74.113,c;OH,Cuyahoga,41.503,-81.634,c;OH,Stark,40.815,-81.381,c;OH,Trumbull,41.237,-80.801,c;OR,Multnomah,45.549,-122.590,c;SC,Newberry,34.270,-81.616,cx;TN,Washington,36.313,-82.371,c;VA,Fairfax,38.784,-77.079,c;VA,Norfolk (city),36.844,-76.187,c;WI,Milwaukee,43.040,-87.924,c
+Calvary Presbyterian Church Library|CA,Riverside,33.973,-117.384,
+Calvary Presbyterian Church of Amwell|NJ,Hunterdon,40.447,-74.858,c
+Calvary Protestant Church|NY,Nassau,40.641,-73.609,c
+Calvary Protestant Episcopal Church|DC,District of Columbia,38.901,-76.999,c
+Calvary Railroad Station|KY,Marion,37.512,-85.262,x
+Calvary Reformed Church|CA,San Joaquin,37.737,-121.133,c;IA,Polk,41.512,-93.613,c;IL,Cook,41.598,-87.606,c;IL,Cook,41.616,-87.813,c;MI,Ottawa,42.758,-86.068,c;NJ,Essex,40.734,-74.264,c;NY,Montgomery,42.974,-74.150,c;OH,Cuyahoga,41.479,-81.730,c;PA,Berks,40.346,-75.930,c
+Calvary Rescue Mission|TN,Shelby,35.121,-90.055,c
+Calvary Resurrectional Baptist Church|CA,Los Angeles,33.919,-118.239,c
+Calvary Revival Center|FL,Pinellas,27.795,-82.655,c;MD,Baltimore (city),39.294,-76.585,c;NJ,Union,40.626,-74.413,c
+Calvary Revival Church|VA,Norfolk (city),36.848,-76.205,c
+Calvary Ridge Cemetery|KY,Casey,37.309,-84.797,g
+Calvary Road Baptist Church|CA,Los Angeles,34.145,-118.006,c;VA,Fairfax,38.769,-77.153,c
+Calvary Road Christian School|VA,Fairfax,38.769,-77.154,s
+Calvary Rocks|VA,Augusta,38.185,-78.774,m
+Calvary Saint Andrew's Presbyterian Church|NY,Monroe,43.144,-77.608,c
+Calvary School|CA,Los Angeles,34.231,-118.437,s;GA,Towns,34.981,-83.842,s;KY,Casey,37.301,-84.794,s;MI,Genesee,43.036,-83.665,s;MI,Wayne,42.237,-83.171,s;MS,Carroll,33.650,-89.824,s;MS,Tunica,34.580,-90.504,sx;OH,Adams,39.001,-83.610,sx;SC,Barnwell,33.408,-81.341,sx;SC,Fairfield,34.280,-81.023,sx;SC,Greenwood,34.232,-82.059,sx;SC,Lexington,33.740,-81.029,s;SC,Orangeburg,33.405,-80.953,sx;SC,Orangeburg,33.585,-80.912,sx;SC,Spartanburg,34.910,-81.835,sx;SC,Sumter,33.737,-80.408,sx;TX,Fort Bend,29.576,-95.766,s
+Calvary School of Westminster|CA,Orange,33.767,-118.005,s
+Calvary Seventh-Day Adventist Church|MI,Cheboygan,45.639,-84.464,c
+Calvary Seventh-day Adventist School|VA,Newport News (city),36.981,-76.402,s
+Calvary Southern Baptist Church|CA,Butte,39.722,-121.831,c;CA,Los Angeles,34.086,-118.016,c;CA,Riverside,33.774,-117.234,c;CA,Riverside,33.879,-117.519,c;CA,San Diego,32.783,-117.173,c;CO,Las Animas,37.175,-104.511,c;IL,Franklin,37.898,-88.910,c;IL,Macon,39.821,-88.912,c;IL,Madison,38.899,-90.150,c;KS,Johnson,38.798,-94.928,c;NM,McKinley,35.528,-108.743,c;NM,San Juan,36.711,-107.993,c;OK,Adair,35.825,-94.629,c
+Calvary Southside|TX,Bexar,29.381,-98.502,c
+Calvary Street Ministry|TN,Shelby,35.147,-90.039,c
+Calvary Tabernacle|CA,San Joaquin,37.956,-121.282,c;CA,Tulare,36.058,-119.005,c;CA,Ventura,34.188,-119.179,cx;IL,Adams,39.950,-91.390,c;IL,Cumberland,39.271,-88.248,c;IL,Henry,41.473,-90.359,c;MD,Baltimore (city),39.357,-76.558,c;MD,Wicomico,38.362,-75.547,c;MO,St. Louis,38.698,-90.369,c;NC,Sampson,35.099,-78.486,c;NY,Broome,42.078,-76.052,c;OH,Hamilton,39.215,-84.469,c;OH,Hardin,40.649,-83.617,c;OK,Cleveland,35.258,-97.407,c;TN,Davidson,36.207,-86.810,c;TX,Dallas,32.739,-96.888,c;VA,Hanover,37.739,-77.497,c;VA,Lynchburg (city),37.350,-79.231,c;WI,Ashland,46.587,-90.892,c;WV,Marion,39.477,-80.135,c
+Calvary Tabernacle Assembly of God Church|NY,Kings,40.635,-74.014,c;TX,Dallas,32.739,-96.888,c
+Calvary Tabernacle Christian Methodist Episcopal Church|LA,Orleans,29.930,-90.095,c
+Calvary Tabernacle Church|MI,Berrien,41.807,-86.610,c;NE,Hall,40.919,-98.334,c;NY,Schenectady,42.787,-73.916,c;PA,Northumberland,40.886,-76.787,c;VA,Roanoke (city),37.285,-79.966,c;WI,Rock,42.526,-89.056,c
+Calvary Tabernacle First United Pentecostal Church|KS,Butler,37.808,-96.866,c
+Calvary Tabernacle Pentecostal Church of God|TX,Dallas,32.743,-97.001,c
+Calvary Tabernacle School|OH,Hamilton,39.215,-84.469,s
+Calvary Tabernacle United Church|OK,Oklahoma,35.437,-97.441,c
+Calvary Tabernacle United Pentecostal Church|WA,Snohomish,47.785,-122.308,c
+Calvary Tabernacle of the Apostolic Way|FL,Leon,30.442,-84.446,c
+Calvary Temple|AL,Calhoun,33.629,-85.805,c;AR,Pope,35.307,-93.102,c;CA,Alameda,37.752,-122.185,c;CA,Orange,33.784,-117.854,c;CA,Sacramento,38.496,-121.503,c;CA,Tehama,40.175,-122.241,c;CO,Denver,39.712,-104.958,c;CT,New Haven,41.352,-72.851,c;GA,Cherokee,34.260,-84.324,c;GA,Jefferson,33.219,-82.435,c;GA,Madison,34.200,-83.117,c;IN,Grant,40.518,-85.657,c;IN,Marion,39.789,-86.067,c;KS,Neosho,37.683,-95.447,c;KY,Breckinridge,37.762,-86.595,c;KY,Martin,37.831,-82.400,c;MA,Essex,42.516,-71.004,c;MD,Washington,39.597,-77.821,c;MO,Dent,37.672,-91.535,c;NE,Dodge,41.452,-96.519,c;NJ,Passaic,40.929,-74.226,c;OH,Franklin,40.058,-82.997,c;OK,Oklahoma,35.637,-97.496,c;PA,Westmoreland,40.312,-79.371,c;VA,Loudoun,39.134,-77.652,c;VA,Norfolk (city),36.854,-76.213,c
+Calvary Temple Apostolic Church|MD,Washington,39.648,-77.718,c
+Calvary Temple Assembly of God|AL,Madison,34.695,-86.609,c;IL,Peoria,40.699,-89.675,c;KS,Brown,39.845,-95.528,c;OK,Bryan,33.998,-96.374,c;OK,Osage,36.161,-96.045,c;TN,Hamilton,35.066,-85.247,c
+Calvary Temple Assembly of God Church|AL,Jefferson,33.432,-86.811,c;AL,Mobile,30.795,-88.074,c;AR,Pulaski,34.770,-92.362,c;CA,Alameda,37.764,-122.198,c;CA,Kern,35.144,-119.462,c;FL,Lee,26.617,-81.869,c;IL,Madison,38.891,-90.159,c;ME,Penobscot,45.630,-68.564,c;MI,Ontonagon,46.499,-89.012,c;MO,Jackson,39.112,-94.516,c;MS,Lauderdale,32.373,-88.691,c;NM,Bernalillo,35.155,-106.640,c;TN,Shelby,35.171,-89.917,c;TX,Bexar,29.572,-98.388,c;TX,Dallas,32.725,-96.600,c;TX,Denton,33.083,-96.887,c;TX,Henderson,32.188,-95.811,c
+Calvary Temple Baptist Church|IA,Scott,41.569,-90.610,c;IL,Cook,41.814,-87.634,c;MO,Jackson,39.074,-94.577,c
+Calvary Temple Christian Church|CO,Jefferson,39.769,-105.079,c
+Calvary Temple Christian School|CA,Stanislaus,37.668,-120.979,s
+Calvary Temple Church|AL,Lauderdale,34.804,-87.672,c;AR,Pulaski,34.760,-92.255,c;FL,Hillsborough,28.034,-82.357,c;IL,Lake,42.353,-87.867,c;IN,Porter,41.613,-87.186,c;MO,Jackson,39.094,-94.512,c;TN,Cumberland,35.999,-85.047,c;VA,Loudoun,39.041,-77.408,c
+Calvary Temple Church of God|CA,Santa Barbara,34.961,-120.409,c;FL,Duval,30.487,-81.621,c;FL,Pasco,28.258,-82.726,c
+Calvary Temple Church of God in Christ|TN,Shelby,35.113,-89.985,c
+Calvary Temple Evangelical|NY,Westchester,40.909,-73.845,c
+Calvary Temple Evangelical Center|CA,Los Angeles,34.043,-118.263,c
+Calvary Temple Evangelical Church|WV,Wood,39.268,-81.555,c
+Calvary Temple Full Gospel Church|MI,Genesee,43.119,-83.808,c
+Calvary Temple Holiness Church|GA,Fulton,33.746,-84.353,c;TX,Dallas,32.698,-96.811,c
+Calvary Temple Pentecostal Church|CA,Los Angeles,34.194,-118.394,c;CA,Santa Clara,37.284,-121.944,c;IN,Steuben,41.651,-84.992,c;MS,Walthall,31.125,-90.106,c
+Calvary Temple Pentecostal Church of God|TX,Coryell,31.435,-97.722,c
+Calvary Temple School|IL,DuPage,41.769,-88.169,s;IL,Lake,42.398,-88.086,s
+Calvary Temple United Pentecostal Church|AL,Calhoun,33.675,-85.832,c
+Calvary Temple of Christ|AZ,Yuma,32.642,-114.568,c
+Calvary Temple of Faith|MI,Muskegon,43.132,-86.156,c
+Calvary Temple-First Assembly of God Church|FL,Duval,30.382,-81.648,c
+Calvary Tremont Baptist Church|OH,Franklin,39.978,-82.971,c
+Calvary Union Church|CA,Los Angeles,34.096,-118.151,c
+Calvary United Apostolic Church|MD,Calvert,38.684,-76.600,c
+Calvary United Brethren Church|OH,Trumbull,41.237,-80.801,c;WV,Berkeley,39.491,-78.076,c
+Calvary United Brethren in Christ Church|OH,Mercer,40.690,-84.651,c
+Calvary United Church|FL,Clay,30.182,-81.740,c
+Calvary United Church of Christ|MO,St. Louis,38.703,-90.351,c;OH,Allen,40.746,-84.124,c;OH,Crawford,40.792,-82.744,c;PA,Allegheny,40.406,-79.830,c;PA,Berks,40.377,-75.611,c
+Calvary United Methodist Cemetery|MD,Harford,39.527,-76.263,g;PA,Schuylkill,40.733,-76.029,g
+Calvary United Methodist Church|AZ,Maricopa,33.494,-112.230,c;CA,San Francisco,37.762,-122.477,c;CA,Santa Clara,37.336,-121.921,c;DE,New Castle,39.761,-75.529,c;FL,Palm Beach,26.721,-80.059,c;GA,Fulton,33.742,-84.436,c;GA,Grady,30.730,-84.349,c;IA,Benton,41.908,-92.085,c;IA,Black Hawk,42.513,-92.333,c;IA,Hamilton,42.272,-93.926,c;IA,Plymouth,42.782,-96.163,c;IA,Scott,41.588,-90.774,c;IA,Story,42.046,-93.629,c;IL,Cook,41.968,-87.753,c;IL,DuPage,41.883,-87.975,c;IL,Jo Daviess,42.355,-90.012,c;IL,McLean,40.500,-88.970,c;IN,Hendricks,39.837,-86.400,c;KS,Allen,37.923,-95.406,c;LA,Lafourche,29.792,-90.819,c;MA,Middlesex,42.409,-71.147,c;MD,Anne Arundel,38.985,-76.501,c;MD,Caroline,39.113,-75.748,c;MD,Charles,38.622,-76.904,c;MD,Frederick,39.417,-77.414,c;MD,Queen Anne's,38.991,-76.158,c;ME,Androscoggin,44.100,-70.213,c;MI,Genesee,43.020,-83.718,c;MI,Jackson,42.260,-84.418,c;MI,Monroe,41.919,-83.428,c;MI,Saginaw,43.429,-83.936,c;MI,Washtenaw,42.289,-83.766,c;MN,Scott,44.781,-93.490,c;MS,Union,34.485,-88.999,c;ND,Burleigh,46.811,-100.740,c;NE,Dodge,41.441,-96.465,c;NE,Kimball,41.234,-103.892,c;NE,Lancaster,40.796,-96.705,c;NE,Loup,41.769,-99.382,c;NJ,Bergen,40.940,-74.001,c;NJ,Monmouth,40.437,-74.199,c;NY,Broome,42.097,-75.988,c;NY,Onondaga,43.098,-76.141,c;OH,Auglaize,40.656,-84.135,c;OH,Clermont,39.178,-84.285,c;OH,Columbiana,40.621,-80.581,c;OH,Coshocton,40.272,-81.858,c;OH,Hamilton,39.136,-84.477,c;OH,Jackson,39.067,-82.641,c;OH,Jefferson,40.364,-80.613,c;OH,Lucas,41.692,-83.585,c;OH,Marion,40.587,-83.125,c;OH,Perry,39.711,-82.206,c;OH,Pickaway,39.597,-82.943,c;OH,Preble,39.846,-84.541,c;OH,Seneca,41.256,-83.055,c;OH,Stark,40.811,-81.363,c;OH,Van Wert,40.867,-84.584,c;PA,Berks,40.284,-75.985,c;RI,Newport,41.522,-71.276,c;TN,Davidson,36.111,-86.812,c;TX,Lamar,33.661,-95.522,c;TX,Parker,32.760,-97.815,c;VA,Richmond (city),37.515,-77.394,c;WA,Pierce,47.200,-122.424,c;WI,Waushara,44.034,-89.519,c;WV,Berkeley,39.458,-77.966,c;WV,Greenbrier,37.844,-80.481,c;WV,Jackson,38.820,-81.712,c;WV,Marshall,39.820,-80.796,c;WV,Marshall,39.926,-80.735,c;WV,Mineral,39.437,-78.981,c;WV,Monongalia,39.696,-79.816,c
+Calvary United Methodist Church Cemetery|VA,Richmond,37.890,-76.664,g
+Calvary United Methodist Church of Lakewood|OH,Cuyahoga,41.476,-81.811,c
+Calvary United Pentecostal Academy|MN,Hennepin,44.844,-93.279,s
+Calvary United Pentecostal Church|AL,Mobile,30.630,-88.132,c;CA,Los Angeles,34.286,-118.438,c;CT,New Haven,41.457,-72.823,c;IL,De Witt,40.149,-88.959,c;MN,Hennepin,44.809,-93.374,c;OK,Carter,34.163,-97.141,c;TX,Dawson,32.753,-101.960,c;TX,Erath,32.083,-98.336,c;TX,Tarrant,32.934,-97.252,c
+Calvary United Pentecostal School|MN,Hennepin,44.844,-93.278,s
+Calvary United Pentecostal Tabernacle|IN,Marion,39.758,-86.142,c
+Calvary United Presbyterian Church|OH,Belmont,40.080,-80.903,c;PA,Washington,40.181,-79.857,c
+Calvary United Reformed Church|CO,Larimer,40.379,-105.132,c
+Calvary Volunteer Fire Department|GA,Brantley,31.201,-82.246,
+Calvary Way Baptist Church Cemetery|GA,Gilmer,34.720,-84.501,g
+Calvary Way Holiness Church of God|OH,Wood,41.618,-83.532,c
+Calvary Way Missionary Baptist Church|TX,Harris,29.889,-95.307,c
+Calvary Wayside Chapel|IA,Marion,41.386,-92.914,c
+Calvary Weekday School|MD,Frederick,39.417,-77.413,s
+Calvary Wesleyan Church|DE,Kent,38.929,-75.572,c;DE,Sussex,38.483,-75.365,c;FL,Lee,26.684,-81.937,c;IN,Marion,39.833,-86.055,c;KS,Wilson,37.529,-95.810,c;MN,McLeod,44.899,-94.372,c;OH,Cuyahoga,41.460,-81.662,c;OH,Summit,41.002,-81.638,c
+Calvary West Church|AL,Cullman,34.288,-86.999,c
+Calvary West Missionary Baptist Church|MO,St. Louis,38.714,-90.260,c
+Calvary Worship Center|CA,Fresno,36.786,-119.755,c;MI,Bay,43.598,-83.904,c;MN,Hennepin,44.948,-93.400,c;MN,Traverse,45.804,-96.503,c
+Calvary's Lighthouse Church|MI,Berrien,42.120,-86.384,c
+Calvary's Love Assembly of God|NY,Broome,42.151,-75.966,c
+Calvary's Rock Fellowship|NY,Erie,42.924,-78.814,c
+Calvary-Casa Del Pueblo United Methodist Church|DC,District of Columbia,38.927,-77.034,c
+Calver Island|PA,Dauphin,40.206,-76.807,i
+Calver Lake|TX,Bowie,33.288,-94.561,l
+Calvert|OR,Polk,45.072,-123.213,x;WV,Kanawha,38.370,-81.840,x
+Calvert Advanced Life Support Company 10|MD,Calvert,38.519,-76.573,;MD,Calvert,38.938,-77.009,
+Calvert Air Park|IN,Pulaski,40.992,-86.874,ax
+Calvert Baptist Church|AL,Mobile,31.155,-88.009,c
+Calvert Bay|MD,St. Mary's,38.100,-76.394,b
+Calvert Beauty Cemetery|TX,Robertson,30.970,-96.671,g
+Calvert Building|CA,Sacramento,38.581,-121.506,
+Calvert Business Park|AL,Mobile,31.112,-88.012,
+Calvert Cemetery|AL,Cullman,34.058,-87.017,g;AL,Washington,31.155,-88.011,g;LA,Natchitoches,31.479,-92.821,g;MO,Marion,39.781,-91.790,g;NM,Harding,35.852,-104.286,g;VA,Bedford,37.251,-79.829,g
+Calvert Cemetery Number 1|KY,Caldwell,37.207,-87.882,g
+Calvert Cemetery Number 2|KY,Caldwell,37.177,-87.827,g
+Calvert Church|KY,Breckinridge,37.578,-86.398,c;NC,Cumberland,35.035,-78.891,c
+Calvert City Cemetery|KY,Marshall,37.026,-88.353,g
+Calvert City Fire Department|KY,Marshall,37.024,-88.339,
+Calvert City Fire Department Riley Station|KY,Marshall,37.006,-88.344,
+Calvert City Hall|TX,Robertson,30.978,-96.674,
+Calvert City Police Department|KY,Marshall,37.024,-88.339,
+Calvert Cliffs Nuclear Powerplant|MD,Calvert,38.435,-76.442,
+Calvert Cliffs State Park|MD,Calvert,38.403,-76.422,p
+Calvert College|MD,Carroll,39.546,-77.103,sx
+Calvert Country Club|TX,Robertson,30.965,-96.706,
+Calvert Country School|MD,Calvert,38.554,-76.572,s
+Calvert County Alternative School|MD,Calvert,38.554,-76.582,s
+Calvert County Courthouse|MD,Calvert,38.538,-76.584,
+Calvert County Emergency Management Division|MD,Calvert,38.539,-76.583,
+Calvert County Evening High School|MD,Calvert,38.552,-76.572,s
+Calvert County Fairgrounds|MD,Calvert,38.548,-76.581,p
+Calvert County Health Services Center|MD,Calvert,38.558,-76.597,h
+Calvert County Historical Society|MD,Calvert,38.537,-76.586,
+Calvert County Industrial Park|MD,Calvert,38.511,-76.643,
+Calvert County Jail|MD,Calvert,38.538,-76.583,
+Calvert County Landfill|MD,Calvert,38.539,-76.619,
+Calvert County Nursing Center|MD,Calvert,38.558,-76.596,h
+Calvert County Public Library|MD,Calvert,38.536,-76.586,
+Calvert County Public Library - Fairview Branch|MD,Calvert,38.692,-76.639,
+Calvert County Public Library - Twin Beaches Branch|MD,Calvert,38.690,-76.537,
+Calvert County Public Library Library - Southern Branch|MD,Calvert,38.381,-76.437,
+Calvert County Sheriff's Office|MD,Calvert,38.539,-76.588,
+Calvert County Station 5 Dunkirk Volunteer Fire Department|MD,Calvert,38.718,-76.665,
+Calvert Creek|MD,St. Mary's,38.107,-76.388,b
+Calvert Elementary School|MD,Calvert,38.553,-76.569,s;MD,Cecil,39.701,-75.985,s;NE,Lancaster,40.775,-96.658,s;NE,Nemaha,40.383,-95.845,s;TX,Harris,29.948,-95.363,s
+Calvert Executive Plaza|MD,Calvert,38.540,-76.584,
+Calvert Field|WV,Kanawha,38.217,-81.448,p
+Calvert Hall|MD,Prince George's,38.983,-76.942,
+Calvert Hall College High School|MD,Baltimore,39.391,-76.581,s
+Calvert High School|MD,Calvert,38.553,-76.582,s;OH,Seneca,41.113,-83.173,s;TX,Robertson,30.985,-96.666,s
+Calvert Hill|IL,Pike,39.608,-90.708,m;MT,Beaverhead,45.851,-113.168,m
+Calvert Historic District|TX,Robertson,30.984,-96.676,
+Calvert House|IL,Cook,41.790,-87.598,;MD,Calvert,38.539,-76.587,
+Calvert Hurdle Park|PA,Montgomery,40.158,-75.327,p
+Calvert Lake|CA,Inyo,36.987,-118.220,l;TX,Houston,31.081,-95.497,l
+Calvert Lakes|WY,Fremont,42.617,-108.953,l
+Calvert Landing|AL,Mobile,31.153,-87.975,
+Calvert Manor Health Care Center Nursing Home|MD,Cecil,39.704,-75.981,
+Calvert Marine Museum|MD,Calvert,38.331,-76.464,
+Calvert Memorial Cemetery|AL,Washington,31.145,-88.023,g
+Calvert Memorial Hospital|MD,Calvert,38.560,-76.596,h
+Calvert Memorial Hospital Heliport|MD,Calvert,38.561,-76.597,a
+Calvert Memorial Presbyterian Church|PA,Allegheny,40.498,-79.945,c
+Calvert Methodist Church|AL,Washington,31.155,-88.011,c
+Calvert Middle School|MD,Calvert,38.557,-76.588,s
+Calvert Mine|CO,Montrose,38.167,-108.842,n;MT,Beaverhead,45.857,-113.153,n
+Calvert Office Park|MD,Prince George's,38.971,-76.915,
+Calvert Park|MD,Prince George's,38.974,-76.931,p;OH,Muskingum,39.933,-81.994,p
+Calvert Park Community Church|MI,Genesee,43.043,-83.616,c
+Calvert Peak Airport|OR,Curry,42.779,-123.733,a
+Calvert Pines Senior Center|MD,Calvert,38.545,-76.595,
+Calvert Point|AL,Cullman,34.051,-87.018,
+Calvert Police Department|TX,Robertson,30.978,-96.674,
+Calvert Recreation Center|NE,Lancaster,40.775,-96.659,
+Calvert Reservoir|CO,Rio Blanco,39.893,-108.941,l
+Calvert Residence Hall|MD,St. Mary's,38.188,-76.434,;TX,Bexar,29.462,-98.482,
+Calvert School|DC,District of Columbia,38.906,-77.038,sx;MD,Baltimore (city),39.338,-76.622,s;MO,Cass,38.541,-94.537,sx;MO,Mercer,40.315,-93.514,sx;MT,Cascade,47.136,-111.133,sx;NC,Greene,35.432,-77.512,s
+Calvert Stadium|IA,Lee,40.411,-91.391,p
+Calvert Street Elementary School|CA,Los Angeles,34.182,-118.565,s
+Calvert Township Volunteer Fire Department|AR,Grant,34.203,-92.408,
+Calvert Township Volunteer Fire Station 2|AR,Grant,34.221,-92.437,
+Calvert Vaux Park|NY,Kings,40.588,-73.991,p
+Calvert Village Shopping Center|MD,Calvert,38.545,-76.591,
+Calvert Volunteer Fire Department|TX,Robertson,30.978,-96.672,
+Calvert-Anne Arundel Business Park|MD,Calvert,38.705,-76.582,
+Calverton Baptist Church|MD,Montgomery,39.065,-76.944,c
+Calverton Church|VA,Fauquier,38.620,-77.697,c
+Calverton Elementary / Middle School|MD,Baltimore (city),39.300,-76.659,s
+Calverton Elementary School|MD,Prince George's,39.056,-76.934,s
+Calverton Executive Airpark|NY,Suffolk,40.920,-72.794,a
+Calverton Links|NY,Suffolk,40.914,-72.751,
+Calverton Methodist Episcopal Church|VA,Fauquier,38.630,-77.668,c
+Calverton National Cemetery|NY,Suffolk,40.932,-72.815,g
+Calverton Park|MD,Prince George's,39.056,-76.936,p
+Calverton Pit|NY,Suffolk,40.927,-72.727,n
+Calverton School|NY,Suffolk,40.926,-72.746,sx
+Calverton Volunteer Fire Department Station 841|MD,Prince George's,39.046,-76.938,
+Calverts|NM,Mora,36.160,-105.051,
+Calverts Chapel|IN,Vanderburgh,38.156,-87.681,c
+Calverts Rest|MD,St. Mary's,38.103,-76.391,
+Calverts Store|MS,Kemper,32.605,-88.876,x
+Calvertville Cemetery|IN,Greene,39.116,-86.904,g
+Calvery Baptist Church|TX,Dallas,32.746,-96.850,c
+Calvery Chapel Agape Fellowship|UT,Davis,41.057,-111.972,c
+Calvery Church|AL,Baldwin,30.837,-87.776,c;AL,Covington,31.276,-86.437,c;AL,DeKalb,34.245,-85.874,c;FL,Duval,30.250,-81.790,c;GA,Johnson,32.735,-82.817,c;GA,Jones,32.977,-83.663,c;MS,Bolivar,34.070,-90.816,c;MS,Sunflower,33.348,-90.494,c;NC,Rutherford,35.239,-81.810,c
+Calvery Lutheran Church Chirst|TX,Tarrant,32.826,-97.264,c
+Calvery Presbyterian Church|PA,Montgomery,40.090,-75.143,c
+Calvery School|AL,Tuscaloosa,33.322,-87.732,sx
+Calves Island|CT,New London,41.326,-72.345,i
+Calves Island Bar|CT,New London,41.331,-72.350,i
+Calves Island Light|CT,New London,41.331,-72.350,
+Calves Pasture Point|MA,Barnstable,41.712,-70.327,
+Calvey School|MO,Jefferson,38.344,-90.739,sx
+Calvin|ID,Idaho,45.549,-116.402,;MO,Carroll,39.257,-93.383,x;MT,Jefferson,46.267,-112.368,x
+Calvin Academy|MN,Ramsey,45.106,-93.211,s
+Calvin Ballensky Dam|SD,Walworth,45.293,-100.184,d
+Calvin Branch Mine Trail|VA,Prince William,38.577,-77.354,t
+Calvin Britain School|MI,Berrien,42.109,-86.453,s
+Calvin C Oakley Elementary School|CA,Santa Barbara,34.967,-120.451,s
+Calvin Campbell Municipal Airport|MI,Cheboygan,45.407,-84.603,a
+Calvin Cemetery|IL,Pulaski,37.201,-89.059,g;IL,White,38.201,-88.019,g;IN,Brown,39.339,-86.185,g;IN,Posey,37.957,-87.796,g;OK,Hughes,34.961,-96.256,g;SD,McPherson,45.752,-99.449,g
+Calvin Cemetery Number 1|KY,Hardin,37.900,-85.925,g
+Calvin Center Cemetery|MI,Cass,41.847,-85.930,g
+Calvin Center Seventh Day Adventist Church|MI,Cass,41.883,-85.935,c
+Calvin Center Seventh Day Adventist School|MI,Cass,41.883,-85.935,s
+Calvin Chapel|MS,Marshall,34.721,-89.407,c;WV,Nicholas,38.334,-80.721,c
+Calvin Chapel School|MS,Marshall,34.722,-89.408,sx
+Calvin Childress Lake Dam Number 1|AL,Baldwin,30.509,-87.740,d
+Calvin Childress Lake Dam Number 2|AL,Baldwin,30.505,-87.737,d
+Calvin Childress Number One Lake|AL,Baldwin,30.506,-87.737,l
+Calvin Childress Number Two Lake|AL,Baldwin,30.503,-87.734,l
+Calvin Christian Edina School|MN,Hennepin,44.930,-93.333,s
+Calvin Christian Elementary School|MI,Kent,42.899,-85.681,s
+Calvin Christian High School|MN,Hennepin,45.018,-93.371,s
+Calvin Christian Reformed Church|IA,Plymouth,42.784,-96.161,c;IA,Sioux,43.208,-96.293,c;MI,Kent,42.950,-85.632,c;MI,Muskegon,43.182,-86.268,c;MI,Ottawa,42.805,-86.125,c;WI,Sheboygan,43.764,-87.736,c
+Calvin Christian School|CA,San Diego,33.153,-117.090,s;IL,Cook,41.602,-87.603,s;MN,Anoka,45.133,-93.242,s;MN,Hennepin,44.929,-93.333,s
+Calvin Church|KY,Bell,36.709,-83.635,c;KY,Jefferson,38.272,-85.631,c;MI,Missaukee,44.180,-85.153,c;MN,Hennepin,44.968,-93.594,c;NJ,Bergen,40.991,-74.162,c;PA,Philadelphia,39.973,-75.239,c;WV,Fayette,37.998,-81.095,c;WV,Nicholas,38.336,-80.737,c
+Calvin College|MI,Kent,42.930,-85.588,s
+Calvin College and Seminary Historical Marker|MI,Kent,42.929,-85.589,p
+Calvin Community Chapel|MI,Cass,41.865,-86.020,c
+Calvin Coolidge Birthplace|VT,Windsor,43.535,-72.721,
+Calvin Coolidge Bridge|MA,Hampshire,42.336,-72.327,r
+Calvin Coolidge College|MA,Suffolk,42.357,-71.069,s
+Calvin Coolidge Elementary School|NJ,Bergen,40.983,-74.155,s;NJ,Union,40.700,-74.245,s
+Calvin Coolidge High School|DC,District of Columbia,38.967,-77.020,s
+Calvin Coolidge Homestead District|VT,Windsor,43.536,-72.722,p
+Calvin Coolidge Library|VT,Rutland,43.609,-73.178,
+Calvin Coolidge Middle School|IL,Peoria,40.696,-89.636,s
+Calvin Coolidge School|MA,Worcester,42.243,-71.757,s;MA,Worcester,42.266,-71.748,s;MA,Worcester,42.266,-71.749,s
+Calvin Coolidge State Forest|VT,Rutland,43.614,-72.801,o;VT,Windsor,43.488,-72.762,o
+Calvin Coolidge State Park|VT,Windsor,43.547,-72.686,p
+Calvin Corners|PA,Crawford,41.526,-80.125,
+Calvin Crest Park|MI,Kent,42.895,-85.742,p
+Calvin Dam|MT,Sheridan,48.463,-104.057,d
+Calvin Donaldson Elementary School|TN,Hamilton,35.011,-85.319,s
+Calvin East United Presbyterian Church|MI,Wayne,42.414,-82.935,c
+Calvin Elementary School|OK,Hughes,34.966,-96.246,s
+Calvin H French Memorial Chapel|NE,Adams,40.592,-98.373,c
+Calvin H Wiley School|NC,Rowan,35.663,-80.486,s
+Calvin Hall|IA,Johnson,41.663,-91.537,
+Calvin Hall Hungarian Reformed Church|NJ,Passaic,40.870,-74.115,c
+Calvin Harth Wildlife Structure Dam|MN,Pine,45.998,-92.769,d
+Calvin High School|LA,Winn,31.968,-92.775,s;MI,Kent,42.896,-85.742,s;OK,Hughes,34.966,-96.247,s
+Calvin Hill Day Care Center|CT,New Haven,41.328,-72.921,
+Calvin Hill School|MI,Cass,41.832,-85.971,s
+Calvin Hoadley Historical Cemetery|OH,Lorain,41.349,-81.901,g
+Calvin Laboratory|CA,Alameda,37.871,-122.254,
+Calvin Lake|TX,Archer,33.418,-98.670,l;WY,Sheridan,44.624,-107.418,l
+Calvin Lake Dam|TX,Archer,33.420,-98.669,d
+Calvin Leete School|CT,New Haven,41.283,-72.667,s
+Calvin M Rodwell Elementary School|MD,Baltimore (city),39.330,-76.694,s
+Calvin Manson G-9509 Dam|WI,Juneau,43.778,-90.250,d
+Calvin Mine|CO,Clear Creek,39.759,-105.528,n
+Calvin N Kendall Elementary School|IN,Marion,39.781,-86.089,s
+Calvin Park|MD,Montgomery,39.083,-77.125,p;OH,Cuyahoga,41.383,-81.673,p
+Calvin Parsons Elementary School|PA,Luzerne,41.256,-75.842,s
+Calvin Point|NC,Brunswick,33.910,-78.384,
+Calvin Presbyterian Church|AZ,Maricopa,33.619,-111.992,c;OH,Stark,40.815,-81.343,c;OK,Oklahoma,35.490,-97.602,c;OR,Washington,45.415,-122.785,c;PA,Westmoreland,40.329,-79.742,c;VA,Norfolk (city),36.916,-76.206,c;VA,Richmond (city),37.592,-77.465,c;WA,King,47.766,-122.360,c
+Calvin Price State Forest|WV,Pocahontas,38.064,-80.152,o
+Calvin Railroad Station|KY,Bell,36.709,-83.649,x
+Calvin Ranch|ID,Idaho,45.550,-116.401,
+Calvin Ray Pond|NC,Wake,36.014,-78.582,l
+Calvin Ray Pond Dam|NC,Wake,36.003,-78.500,d
+Calvin Reformed Church|IL,Cook,41.543,-87.546,c
+Calvin S Smith Elementary School|UT,Salt Lake,40.640,-111.948,s
+Calvin School|FL,Broward,26.131,-80.187,s;IL,Jasper,38.893,-88.243,sx;SD,Minnehaha,43.541,-96.685,s;VA,Botetourt,37.597,-79.736,sx;VA,Culpeper,38.493,-78.116,sx
+Calvin Smith Cemetery|MS,Adams,31.456,-91.323,g
+Calvin T Ryan Library|NE,Buffalo,40.701,-99.097,
+Calvin Tank|NM,Otero,32.360,-104.898,l
+Calvin Taylor Park|FL,Hillsborough,27.979,-82.466,p
+Calvin Theological Seminary|MI,Kent,42.928,-85.587,s
+Calvin Township Hall|MI,Cass,41.847,-85.931,
+Calvin U Smith Elementary School|NY,Steuben,42.163,-77.082,s
+Calvin United Church of Christ|OH,Lucas,41.659,-83.499,c
+Calvin United Presbyterian Church|OH,Cuyahoga,41.475,-81.777,c;OH,Franklin,39.915,-82.912,c
+Calvin Volunteer Fire Department|OK,Hughes,34.968,-96.251,
+Calvin Wilcox Pond|CT,New London,41.550,-71.912,l
+Calvin-Sinclair Presyterian Church|IA,Linn,41.978,-91.622,c
+Calvine Alternative High School|CA,Sacramento,38.454,-121.379,s
+Calvine Plaza Shopping Center|CA,Sacramento,38.454,-121.371,
+Calvinistic Congregational Church|MA,Worcester,42.586,-71.805,c
+Calvins Marsh Dam|OH,Mahoning,40.980,-80.691,d
+Calvins Marsh Reservoir|OH,Mahoning,40.977,-80.691,l
+Calvins Pond|OR,Linn,44.594,-122.756,l
+Calvits Lake|MS,Jefferson,31.813,-91.218,q
+Calvoria Cemetery|NM,Guadalupe,34.843,-104.630,g

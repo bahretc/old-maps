@@ -1,0 +1,857 @@
+STAR Ambulance Service|IN,Montgomery,40.017,-86.903,
+STAR Evergreen High School|SD,Custer,43.704,-103.601,s
+STAR Evergreen Junior High School|SD,Custer,43.704,-103.601,s
+STARS Early Learning Center|CO,Adams,39.799,-104.909,s
+Saint Arbor Slough|KY,Carlisle,36.929,-88.928,q
+Saint Archangel Michael Church|IL,Cook,41.558,-87.579,c;MN,St. Louis,47.402,-92.935,c
+Saint Armand Beach|NY,Clinton,44.773,-73.402,
+Saint Armand Sewer District Wastewater Treatment Plant|NY,Essex,44.402,-74.077,
+Saint Armands Key|FL,Sarasota,27.318,-82.578,i
+Star|CA,Calaveras,37.915,-120.724,n;IA,Marion,41.242,-93.213,;KS,Greenwood,37.694,-96.435,x;NY,Clinton,44.874,-73.973,;OR,Lane,43.735,-122.864,x;WV,Randolph,38.716,-80.133,
+Star 'S' Ranch Airport|ID,Custer,43.983,-114.043,a
+Star - Sunnyside Volunteer Fire Department|AL,Lamar,33.636,-88.232,
+Star Ambulance|IL,Stephenson,42.312,-89.674,
+Star B Rest Personal Care Home|MS,Marion,31.194,-89.760,
+Star Baptist Cemetery|IN,Decatur,39.430,-85.555,g
+Star Baptist Church|AL,Barbour,31.881,-85.159,c
+Star Bay|CA,Los Angeles,33.461,-118.590,b
+Star Bayou|TX,Orange,30.077,-94.039,l
+Star Bethel Baptist Church|LA,Orleans,29.935,-90.092,c;MO,St. Louis (city),38.658,-90.213,c
+Star Bethel Church|AL,Dallas,32.388,-87.422,c;AL,Perry,32.448,-87.438,c;GA,Decatur,30.747,-84.794,c
+Star Bethel Missionary Baptist Church|TX,Harris,29.877,-95.447,c;WA,King,47.549,-122.277,c
+Star Bethlehem Church|CT,New Haven,41.343,-73.084,c
+Star Branch Dam Number One|VA,Buchanan,37.297,-82.203,d
+Star Bridge|ID,Ada,43.680,-116.493,r;IL,Schuyler,39.980,-90.583,r
+Star Bright Child Development Center|FL,Miami-Dade,25.879,-80.173,
+Star Bright Christian Learning Center School|NJ,Union,40.619,-74.423,s
+Star Bright Preschool|FL,Miami-Dade,25.891,-80.167,s
+Star Bright Preschool and Kindergarten|FL,Miami-Dade,25.906,-80.187,s
+Star Butte|CA,Plumas,40.420,-121.146,m;ID,Washington,44.375,-116.692,m;WY,Weston,44.128,-104.266,m
+Star Camp|OR,Lane,44.069,-123.478,;TX,Lampasas,31.128,-98.546,;TX,Winkler,31.985,-103.119,
+Star Cemetery|KS,Cherokee,37.278,-94.960,g;KS,Coffey,38.227,-95.590,g;KS,Greenwood,37.694,-96.424,g;KS,Harvey,37.927,-97.683,g;KS,Jewell,39.588,-98.138,g;KS,Wilson,37.456,-95.580,g;LA,Caddo,32.491,-93.769,g;MI,Ottawa,42.796,-85.823,g;MN,Pennington,48.085,-95.637,g;MS,Rankin,32.100,-90.038,g;NE,Holt,42.641,-98.344,g;OK,Haskell,35.314,-94.863,g;OK,Woods,36.803,-98.828,g;SD,Todd,43.104,-100.926,g;WI,Vernon,43.588,-90.640,g
+Star Center Cemetery|KS,Montgomery,37.320,-95.931,g
+Star Center Elementary School|WI,Walworth,42.546,-88.368,s
+Star Center School Number 4|WI,Walworth,42.531,-88.365,s
+Star Center Shopping Center|CA,Monterey,36.657,-121.661,;CA,San Diego,32.821,-117.154,
+Star Chapel|MO,Douglas,36.915,-92.594,c
+Star Chapel School|LA,Caddo,32.885,-93.835,sx
+Star Charter School|AZ,Coconino,35.305,-111.298,s;TX,Travis,30.433,-97.671,s
+Star Church|IL,Saline,37.874,-88.453,c;IN,Decatur,39.431,-85.555,c;MO,Butler,36.842,-90.230,c;MO,Clark,40.386,-91.720,cx;NE,Antelope,41.948,-97.969,c;WV,Raleigh,37.800,-81.415,c
+Star City|CA,Mono,38.417,-119.243,
+Star City Cemetery|MI,Missaukee,44.361,-84.985,g
+Star City City Hall|WV,Monongalia,39.659,-79.988,
+Star City Elementary School|AR,Lincoln,33.941,-91.840,s
+Star City Fire Station|AR,Lincoln,33.944,-91.844,
+Star City High School|AR,Lincoln,33.942,-91.840,s
+Star City Middle School|AR,Lincoln,33.941,-91.841,s
+Star City Municipal Airport|AR,Lincoln,33.928,-91.861,a
+Star City Police Department|AR,Lincoln,33.942,-91.846,;WV,Monongalia,39.658,-79.986,
+Star City Public School|WV,Monongalia,39.658,-79.986,sx
+Star City Shores Park|NE,Lancaster,40.757,-96.671,p
+Star City Van Buren Township Volunteer Fire Department|IN,Pulaski,40.973,-86.556,
+Star City Visitors Center|NE,Lancaster,40.815,-96.711,
+Star City Volunteer Fire Department|WV,Monongalia,39.658,-79.982,
+Star City West Cemetery|IN,Pulaski,40.970,-86.573,g
+Star Community Center|CO,Mesa,39.178,-108.683,;KS,Labette,37.020,-95.286,
+Star Corner School|SD,Clay,43.007,-97.100,sx
+Star Corners|MI,Manistee,44.229,-86.143,;MI,Menominee,45.464,-87.708,
+Star Creek|MT,Lincoln,48.560,-115.980,x
+Star Creek Camp|ID,Adams,45.150,-116.399,
+Star Creek Church|GA,Fannin,34.867,-84.218,c
+Star Creek Dam|OR,Malheur,43.417,-117.963,d
+Star Creek Ranch|NV,Pershing,40.534,-118.053,
+Star Creek Reservoir|OR,Malheur,43.418,-117.961,l
+Star Creek School|GA,Fannin,34.873,-84.204,sx;LA,Washington,30.954,-90.161,sx
+Star Creek Shelter Campground|KY,Whitley,36.885,-84.314,
+Star Cross Volunteer Fire Company|NJ,Gloucester,39.643,-75.014,
+Star Day Treatment Center|MO,Clay,39.231,-94.572,s
+Star District School|NY,Schuyler,42.319,-77.033,sx
+Star Divide Windmill|TX,Crockett,30.496,-101.455,
+Star Drive-In|NY,Erie,42.796,-78.819,x
+Star Drug Store|TX,Galveston,29.304,-94.793,
+Star Dust Dock|TN,Anderson,36.268,-84.019,
+Star Dust Lake|MT,Park,45.098,-109.952,l
+Star Dust Mine|NV,White Pine,39.203,-114.077,n
+Star Dusters Airport|LA,St. Landry,30.644,-92.062,a
+Star Elementary School|ID,Ada,43.699,-116.493,s;WA,Franklin,46.457,-118.705,s
+Star Emergency Medical Services|MI,Oakland,42.642,-83.295,
+Star Engraving Company Building|TX,Harris,29.761,-95.400,
+Star Falls|MT,Ravalli,45.912,-113.598,f
+Star Farm School|SC,Cherokee,34.938,-81.526,sx;SC,Cherokee,34.942,-81.541,sx
+Star Field|TX,Eastland,32.159,-98.951,a
+Star Fire Department|NC,Montgomery,35.393,-79.784,
+Star Flight|TX,Travis,30.274,-97.735,
+Star Fort|VA,Frederick,39.206,-78.164,x
+Star Fort Pond|SC,Greenwood,34.147,-82.009,l
+Star Fort Pond Dam|SC,Greenwood,34.143,-82.007,d
+Star Gap|AR,Stone,35.834,-92.107,w;NC,McDowell,35.671,-82.220,w;TN,Marion,35.246,-85.509,w
+Star Gap Church|AR,Faulkner,35.236,-92.239,cx
+Star Girl Mine|CO,Fremont,38.698,-105.483,n
+Star Gospel Mission|SC,Charleston,32.795,-79.940,c
+Star Grange Hall|NV,Washoe,39.398,-119.737,
+Star Greenhouses|OH,Darke,40.313,-84.569,
+Star Group Mine|CO,Custer,38.074,-105.150,n
+Star Gulch Recreation Site|OR,Jackson,42.170,-123.146,
+Star Gulch Sulphur Camp|OR,Jackson,42.171,-123.153,
+Star Harbor City Hall|TX,Henderson,32.195,-96.056,
+Star Harmony School|WI,Kenosha,42.534,-87.903,s
+Star Heights Park|NM,Sandoval,35.247,-106.703,p
+Star Hill|KY,Carter,38.347,-82.827,m;VT,Windsor,43.431,-72.578,m;WY,Sublette,42.625,-110.492,m
+Star Hill African Methodist Episcopal Church|DE,Kent,39.102,-75.536,c
+Star Hill Baptist Church|LA,East Baton Rouge,30.464,-91.142,c;LA,Washington,30.990,-90.137,c
+Star Hill Cemetery|LA,Washington,30.989,-90.138,g;MS,Amite,31.216,-90.917,g;TX,Austin,29.951,-96.449,g
+Star Hill Church|DE,Kent,39.102,-75.539,c;MS,Amite,31.216,-90.919,c;MS,Pike,31.189,-90.437,c
+Star Hill Elementary School|DE,Kent,39.099,-75.534,s
+Star Hill Golf Club Airport|NC,Carteret,34.706,-77.056,a
+Star Hill Golf and Country Club|NC,Carteret,34.706,-77.058,
+Star Hill School|VA,Prince George,37.180,-77.222,sx
+Star Hollow Cemetery|WV,Mingo,37.534,-81.926,g
+Star Hollow Lake|TX,Hood,32.461,-97.964,l
+Star Hollow Lake Dam|TX,Hood,32.463,-97.960,d
+Star Hope Baptist Church|KY,Jefferson,38.183,-85.668,c
+Star Hope Campground|ID,Custer,43.747,-113.941,
+Star Hope Cemetery|KY,Webster,37.448,-87.661,g;MO,Lincoln,39.117,-90.776,g;VA,Prince Edward,37.295,-78.232,g
+Star Hope Church|AL,Crenshaw,31.735,-86.203,c;MO,Lincoln,39.117,-90.775,c
+Star Hope Mine|ID,Custer,43.697,-113.924,n
+Star Hope School|AL,Crenshaw,31.738,-86.216,sx;MO,Lincoln,39.117,-90.775,sx
+Star Hose Company Station 6|PA,Lehigh,40.742,-75.636,
+Star Houston Heliport|TX,Harris,29.784,-95.443,a
+Star Institute|GA,Gordon,34.501,-84.827,s
+Star International Academy|MI,Wayne,42.334,-83.277,s;MI,Wayne,42.339,-83.259,s
+Star Island|FL,Miami-Dade,25.777,-80.150,i;MI,Keweenaw,48.122,-88.517,i;MN,Beltrami,47.417,-94.578,i;NH,Rockingham,42.975,-70.614,i;NH,Sullivan,43.371,-72.070,i;NY,Suffolk,41.069,-71.933,i;RI,Providence,41.781,-71.410,i
+Star Island Campground|MN,Cass,47.410,-94.567,
+Star Island Trail System|MN,Beltrami,47.417,-94.573,t
+Star Joint Fire Protection District|ID,Ada,43.692,-116.489,
+Star Junction Number One Dam|PA,Fayette,40.062,-79.765,d
+Star Junction Number Two Dam|PA,Fayette,40.057,-79.755,d
+Star Junction Reservoir|PA,Fayette,40.062,-79.765,l
+Star Lake|AR,Arkansas,34.233,-91.077,l;CA,El Dorado,38.875,-119.888,l;CA,Fresno,37.286,-118.720,l;CA,Plumas,40.418,-121.157,l;CO,Delta,39.037,-107.962,l;CO,Garfield,39.875,-107.121,l;CO,Garfield,39.951,-107.262,l;CT,Middlesex,41.361,-72.501,l;FL,Escambia,30.384,-87.267,l;FL,Polk,27.876,-81.716,l;FL,Putnam,29.526,-82.038,l;ID,Lincoln,42.831,-114.182,l;MI,Dickinson,45.854,-88.064,l;MI,Manistee,44.214,-85.981,l;MN,Cook,47.907,-90.649,l;MN,Crow Wing,46.658,-94.172,l;MN,Meeker,45.064,-94.601,l;MN,Morrison,45.898,-94.492,l;MN,Otter Tail,46.522,-95.810,l;MN,Pope,45.665,-95.474,l;MN,St. Louis,47.789,-92.113,l;MN,Todd,46.183,-94.664,l;MO,Howard,39.186,-92.784,l;MT,Park,45.095,-109.910,l;MT,Park,45.169,-109.863,l;NE,Sheridan,42.255,-102.247,l;NH,Coos,44.325,-71.284,l;NH,Sullivan,43.462,-72.054,l;NJ,Passaic,41.025,-74.349,l;NM,McKinley,35.897,-107.455,l;NM,Taos,36.528,-105.392,l;NY,St. Lawrence,44.157,-75.045,l;OK,Muskogee,35.655,-95.244,l;SD,Gregory,43.052,-99.373,l;TX,Jefferson,29.677,-94.173,l;UT,Summit,40.691,-110.947,l;VT,Rutland,43.419,-72.816,l;WA,Chelan,48.252,-120.439,l;WA,King,47.355,-122.287,l;WI,Bayfield,46.391,-91.219,l;WI,Chippewa,44.944,-91.397,l;WI,Chippewa,45.180,-91.362,l;WI,Marinette,45.337,-88.102,l;WI,Oconto,45.227,-88.585,l;WI,Rusk,45.306,-91.485,l;WI,Rusk,45.581,-91.407,l;WI,Sawyer,46.151,-91.130,l;WI,Vilas,46.023,-89.484,l;WI,Washburn,45.646,-91.793,l;WY,Fremont,43.306,-109.572,l;WY,Sublette,42.802,-109.460,l
+Star Lake Cemetery|OH,Brown,39.044,-83.923,g
+Star Lake Chapel|MN,Otter Tail,46.466,-95.834,c
+Star Lake Church of God|WA,King,47.351,-122.298,c
+Star Lake Dam|NH,Sullivan,43.458,-72.048,d;OR,Jackson,42.488,-122.616,d;SD,Gregory,43.053,-99.372,d;UT,Summit,40.692,-110.949,d;VT,Rutland,43.420,-72.816,d
+Star Lake Elementary School|WA,King,47.360,-122.283,s
+Star Lake Fire Department|NY,St. Lawrence,44.161,-75.037,
+Star Lake Pumping Station|NM,McKinley,35.924,-107.466,
+Star Lake Ranch|ID,Lincoln,42.844,-114.206,
+Star Lake Reservoir|OR,Jackson,42.488,-122.614,l
+Star Lake State Wildlife Management Area|MN,Pope,45.663,-95.466,p
+Star Lake Trading Post|NM,McKinley,35.896,-107.456,
+Star Lake Upper Dam|NJ,Passaic,41.023,-74.350,d
+Star Lake Weather Station|NM,McKinley,35.896,-107.456,
+Star Lakes|CA,Madera,37.514,-119.546,l
+Star Lane Farm|TN,Marshall,35.304,-86.824,
+Star Lane Pond Public Fishing Area|ID,Gem,43.844,-116.565,
+Star Lane Wildlife Habitat Area|ID,Gem,43.844,-116.554,
+Star Light Baptist Church|AL,Jefferson,33.380,-86.938,c;LA,Allen,30.809,-92.657,c
+Star Light Church|LA,Avoyelles,31.176,-92.137,c;LA,Pointe Coupee,30.754,-91.603,cx
+Star Light Missionary Baptist Church|OH,Hamilton,39.134,-84.549,c
+Star Line Mackinac Island Ferry|MI,Mackinac,45.864,-84.717,
+Star Lode Mine|SD,Pennington,43.873,-103.348,n
+Star Market Shopping Center|MA,Norfolk,42.149,-71.105,
+Star Marsh|MI,Lake,43.830,-85.926,q
+Star Meadow Guard Station|MT,Flathead,48.382,-114.710,
+Star Meadow Ranch|MT,Flathead,48.374,-114.680,
+Star Memorial Cemetery|TX,Rusk,32.330,-94.896,g
+Star Mesa|CO,Mesa,38.792,-108.392,m;TX,Jeff Davis,30.580,-104.707,m
+Star Middle School|NC,Montgomery,35.395,-79.784,s
+Star Mine|CA,Contra Costa,37.945,-121.823,n;CA,Madera,37.513,-119.550,n;CA,Riverside,33.990,-115.782,n;CA,Siskiyou,41.587,-122.934,n;CA,Tuolumne,38.101,-120.290,n;CO,Boulder,40.056,-105.070,n;CO,Clear Creek,39.740,-105.548,n;CO,Clear Creek,39.745,-105.547,n;CO,Gilpin,39.930,-105.534,n;CO,Gunnison,38.956,-106.738,n;CO,Lake,39.247,-106.286,n;CO,San Miguel,37.961,-108.894,n;ID,Shoshone,47.493,-115.825,n;MT,Beaverhead,45.789,-113.029,n;MT,Cascade,46.944,-110.747,n;MT,Madison,45.683,-112.304,n;NM,Rio Arriba,36.327,-106.049,n;NV,Clark,35.770,-115.445,n;NV,Elko,40.311,-115.476,n;NV,Pershing,40.012,-119.115,n;NV,Pershing,40.527,-118.230,n;NV,White Pine,39.081,-114.336,n;NV,White Pine,39.929,-114.888,n;OR,Jackson,42.211,-123.214,n;OR,Josephine,42.630,-123.313,n;OR,Lane,43.560,-122.704,n
+Star Mine Dam|MO,Washington,38.068,-90.752,d
+Star Mine Number 1|IL,Fulton,40.506,-90.196,n
+Star Mine Number 2|IL,Fulton,40.513,-90.196,n
+Star Mines|KY,Carter,38.353,-82.802,x;MT,Madison,45.683,-112.329,n
+Star Mountain|AR,Searcy,35.793,-92.717,m;AZ,Navajo,35.631,-110.304,m;CA,Tehama,40.259,-123.010,m;CO,Lake,39.062,-106.533,m;ID,Boundary,48.518,-116.123,m;KY,Estill,37.697,-83.959,m;NY,Franklin,44.532,-74.268,m;OH,Pike,39.125,-83.362,m;OR,Curry,42.769,-124.238,m;OR,Malheur,43.375,-117.970,m;TX,Brown,31.908,-98.820,m;TX,Hamilton,31.490,-98.306,m;TX,Jeff Davis,30.777,-103.794,m
+Star Mountain Pond|NY,Franklin,44.537,-74.269,l;NY,Franklin,44.546,-74.265,l
+Star Mountain Windmill|TX,Jeff Davis,30.807,-103.780,
+Star Nelson Ranch|CO,Delta,38.792,-108.177,
+Star Neva Cemetery|WI,Langlade,45.242,-89.107,g
+Star Number 2 Mine|IL,Grundy,41.292,-88.298,n
+Star Number 4 Mine|IL,Grundy,41.293,-88.280,n
+Star Number One Mine|NV,Nye,39.022,-117.221,n;WY,Natrona,42.817,-107.472,n
+Star Number Seven Mine|WY,Natrona,42.819,-107.500,n
+Star Number Three Mine|WY,Natrona,43.007,-107.491,n
+Star Numbers Five and Six Mine|WY,Sweetwater,41.078,-109.092,n
+Star Orchard|WI,Brown,44.253,-88.188,
+Star Park|CA,San Diego,32.684,-117.184,p;IA,Lee,40.741,-91.333,p;TX,Val Verde,29.369,-100.903,p
+Star Party Trail|CA,San Diego,32.844,-116.428,t
+Star Peak|CO,Gunnison,38.980,-106.800,m;CO,Montezuma,37.389,-108.106,m;MT,Sanders,48.093,-115.928,m;NC,Yadkin,36.209,-80.794,m;NM,Sierra,32.928,-107.658,m;NV,Churchill,39.863,-118.066,m;NV,Pershing,40.522,-118.171,m;WA,Chelan,48.251,-120.428,m
+Star Peak Lookout Station|MT,Sanders,48.093,-115.928,
+Star Peak Mine|NV,Pershing,40.519,-118.180,n
+Star Peak School|NC,Yadkin,36.217,-80.788,sx
+Star Pilgrim Baptist Church|LA,Iberia,30.003,-91.822,c
+Star Pit|NM,Bernalillo,35.016,-106.729,n;WY,Washakie,43.852,-107.359,n
+Star Place|MS,Panola,34.386,-90.021,x
+Star Place - Shiloh Cemetery|MS,Panola,34.392,-90.049,g
+Star Plantation|LA,Iberville,30.283,-91.267,
+Star Plaza Shopping Center|AZ,Maricopa,33.496,-112.205,;NY,Albany,42.697,-73.890,;TX,Harris,29.573,-95.108,
+Star Point|TX,Rains,32.855,-95.901,;UT,Carbon,39.533,-111.069,m
+Star Point Church|LA,De Soto,32.137,-93.525,c
+Star Point Dock|TN,Pickett,36.585,-85.242,
+Star Point Mine|NV,Pershing,40.452,-117.879,n;UT,Carbon,39.527,-111.040,n
+Star Point School|IL,Montgomery,39.291,-89.153,sx
+Star Pointer Shaft|NV,White Pine,39.256,-114.978,n
+Star Police Department|NC,Montgomery,35.393,-79.785,
+Star Pond|PA,Wayne,41.973,-75.386,l
+Star Pool Windmill|TX,Cottle,33.936,-100.496,
+Star Port Marina|MI,Mason,43.940,-86.453,
+Star Prairie Church|SD,Tripp,43.213,-100.098,c
+Star Prairie Police Department|WI,St. Croix,45.197,-92.530,
+Star Prairie School|MO,St. Charles,38.890,-90.778,sx;SD,Tripp,43.213,-100.070,s
+Star Prairie Townhall|WI,St. Croix,45.163,-92.590,
+Star Prospect|NM,Rio Arriba,36.638,-106.100,n
+Star Ranch|AZ,Cochise,32.035,-109.476,x;CA,Tulare,35.941,-119.484,x;CO,El Paso,38.756,-104.838,;ID,Boise,43.909,-115.974,;ID,Owyhee,42.452,-116.753,;MT,Jefferson,46.129,-111.804,;NE,McPherson,41.720,-100.724,;NE,Sheridan,42.237,-102.362,;OR,Malheur,43.414,-117.963,;TX,Webb,28.110,-99.435,
+Star Ranch Table|ID,Owyhee,42.473,-116.747,m
+Star Redoubt Number One|PA,Montgomery,40.105,-75.444,
+Star Reservoir|ID,Owyhee,42.464,-116.759,l
+Star Ridge Church|MO,Polk,37.760,-93.255,c
+Star Ridge Farm|NY,Washington,43.222,-73.496,
+Star Ridge School|MO,Polk,37.760,-93.248,s
+Star Road Cemetery|NY,Clinton,44.874,-73.966,g
+Star Rock|CA,Del Norte,41.775,-124.291,i
+Star Rock Dairy|PA,Lancaster,39.947,-76.437,
+Star Route|TX,Cochran,33.750,-102.865,
+Star School|CO,Prowers,37.687,-102.365,s;IL,Adams,40.088,-91.322,sx;IL,Carroll,42.009,-89.840,sx;IL,Cass,40.013,-90.373,sx;IL,Christian,39.655,-89.425,sx;IL,Crawford,38.935,-87.838,sx;IL,Fayette,39.072,-88.857,sx;IL,Hancock,40.214,-91.396,sx;IL,Macoupin,39.494,-89.724,sx;IL,Tazewell,40.464,-89.838,sx;IL,Warren,40.673,-90.532,sx;KS,Atchison,39.464,-95.347,sx;KS,Bourbon,37.744,-94.741,s;KS,Cherokee,37.023,-94.704,sx;KS,Cherokee,37.274,-94.959,sx;KS,Decatur,39.951,-100.308,sx;KS,Doniphan,39.741,-95.321,sx;KS,Kingman,37.661,-97.890,sx;KS,Labette,37.020,-95.286,sx;KS,Leavenworth,39.211,-95.106,s;KS,Norton,39.937,-99.796,sx;KS,Thomas,39.274,-101.093,sx;KY,Carter,38.353,-82.791,s;MI,Barry,42.614,-85.271,s;MI,Cass,41.983,-85.856,s;MI,Ottawa,42.812,-85.804,s;MI,Saginaw,43.437,-83.880,s;MO,Adair,40.059,-92.360,sx;MO,Atchison,40.549,-95.624,sx;MO,Barry,36.805,-93.751,sx;MO,Bates,38.195,-94.338,sx;MO,Boone,38.883,-92.460,sx;MO,Butler,36.851,-90.234,s;MO,Carroll,39.381,-93.609,sx;MO,Clark,40.384,-91.720,s;MO,Dade,37.511,-94.023,sx;MO,Douglas,36.920,-92.572,s;MO,Gentry,40.199,-94.575,sx;MO,Greene,37.254,-93.384,sx;MO,Harrison,40.328,-94.064,s;MO,Henry,38.356,-93.650,sx;MO,Holt,40.249,-95.398,sx;MO,Howell,36.811,-92.043,s;MO,Johnson,38.588,-93.989,sx;MO,Lawrence,37.126,-93.985,sx;MO,Maries,38.085,-91.706,sx;MO,Mercer,40.342,-93.626,sx;MO,Nodaway,40.404,-95.062,s;MO,St. Clair,38.100,-93.631,sx;MO,Vernon,37.803,-94.200,sx;MT,Roosevelt,48.174,-105.671,sx;MT,Valley,48.349,-106.029,sx;ND,Bowman,46.244,-103.432,s;NE,Antelope,41.945,-97.970,s;NE,Gage,40.502,-96.780,sx;NE,Greeley,41.473,-98.349,s;NE,Greeley,41.596,-98.512,s;NE,Holt,42.637,-98.345,s;NE,Saline,40.680,-97.026,s;NE,Seward,40.814,-97.177,s;OH,Adams,38.673,-83.677,sx;OK,Oklahoma,35.494,-97.371,s;OK,Wagoner,35.968,-95.458,s;PA,Centre,41.030,-77.982,s;PA,Lycoming,41.211,-76.604,s;SD,Sanborn,44.097,-98.234,sx;SD,Union,42.969,-96.718,s;VT,Caledonia,44.504,-72.266,s;WV,Pleasants,39.321,-81.166,sx;WV,Raleigh,37.800,-81.393,sx
+Star School 13|MI,Ottawa,43.002,-85.806,s
+Star School Number 3|MI,Ottawa,42.957,-85.998,s
+Star Seep|UT,Garfield,37.561,-111.638,
+Star Shaft|NM,Grant,32.780,-108.099,n
+Star Shopping Center|MT,Gallatin,45.689,-111.026,;MT,Park,45.660,-110.571,
+Star Smith Field|TX,Bexar,29.299,-98.676,a
+Star Spangled Banner Playground|NY,Kings,40.692,-73.958,p
+Star Speedway|NH,Rockingham,43.029,-71.041,p
+Star Spencer High School|OK,Oklahoma,35.501,-97.381,s
+Star Springs Campground|UT,Garfield,37.849,-110.662,
+Star Spur|LA,Plaquemines,29.720,-89.998,x
+Star Stanton Hill|NY,Tompkins,42.446,-76.287,m
+Star Stone Quarries|NY,Delaware,42.278,-75.389,n
+Star Store|MO,Macon,39.887,-92.660,
+Star Tailings Number Five Dam|ID,Shoshone,47.495,-115.888,d
+Star Tailings Number Four Dam|ID,Shoshone,47.492,-115.884,d
+Star Tailings Number One Dam|ID,Shoshone,47.493,-115.889,d
+Star Tailings Number Six Dam|ID,Shoshone,47.480,-115.891,d
+Star Tailings Number Three Dam|ID,Shoshone,47.490,-115.886,d
+Star Tailings Number Two Dam|ID,Shoshone,47.492,-115.888,d
+Star Tannery|VA,Frederick,39.079,-78.427,
+Star Tannery Volunteer Fire Department|VA,Frederick,39.076,-78.444,
+Star Tannery Volunteer Fire and Rescue Station 17|VA,Frederick,39.076,-78.444,
+Star Technology Professional Center|AZ,Maricopa,33.642,-111.997,s
+Star Temple Baptist Church|LA,Iberia,29.996,-91.910,c
+Star Theater|NY,Kings,40.692,-73.987,x
+Star Theatre|NY,Bronx,40.822,-73.891,x;NY,Livingston,42.561,-77.695,;NY,St. Lawrence,44.697,-75.493,
+Star Town|CA,Placer,39.121,-120.608,
+Star Town Mine|CA,Placer,39.120,-120.609,n
+Star Township Cemetery|MI,Antrim,44.975,-84.954,g
+Star Township Fire Department|MI,Antrim,44.975,-84.953,
+Star Trail|CO,Gunnison,38.916,-106.683,t
+Star Tunnel|CO,Clear Creek,39.727,-105.553,n;UT,Wasatch,40.614,-111.461,n
+Star Union School|IL,Montgomery,39.480,-89.561,sx
+Star Valley Cabin|NV,Elko,41.870,-116.750,
+Star Valley Cemetery|KS,Cowley,37.412,-97.042,g;OK,Lincoln,35.666,-96.955,g
+Star Valley Elementary School|WY,Lincoln,42.725,-110.927,s
+Star Valley High School|WY,Lincoln,42.725,-110.932,s;WY,Lincoln,42.726,-110.925,s
+Star Valley Junior High School|WY,Lincoln,42.725,-110.926,s;WY,Lincoln,42.725,-110.932,s
+Star Valley Knoll|OR,Malheur,42.027,-117.040,m
+Star Valley Latter Day Saints Hospital|WY,Lincoln,42.726,-110.929,hx
+Star Valley Medical Center|WY,Lincoln,42.717,-110.931,h
+Star Valley Medical Center Emergency Medical Services|WY,Lincoln,42.718,-110.931,
+Star Valley Ranch|ID,Owyhee,42.040,-116.940,
+Star Valley Ranch Airport|WY,Lincoln,42.969,-110.965,a
+Star Valley School|KS,Allen,37.871,-95.428,sx;KS,Cowley,37.234,-96.698,sx;KS,Cowley,37.419,-97.041,sx;KS,Linn,38.316,-94.716,;MO,Barton,37.497,-94.142,sx;SD,Tripp,43.609,-99.922,s;WI,Crawford,43.394,-90.882,sx;WI,Vernon,43.607,-90.636,sx
+Star Valley Southern Baptist Church|AZ,Gila,34.256,-111.257,c
+Star View Adolescent Center|CA,Los Angeles,33.824,-118.356,h
+Star View Drive-In|OH,Huron,41.229,-82.666,
+Star View Elementary School|CA,Orange,33.735,-117.982,s
+Star View School|AR,Jefferson,34.301,-91.731,sx
+Star Volunteer Fire Department|MS,Rankin,32.094,-90.045,;TX,Mills,31.475,-98.320,
+Star West Mine|MT,Silver Bow,46.003,-112.544,n
+Star Windmill|NM,De Baca,34.349,-104.364,;NM,De Baca,34.599,-104.268,;TX,Crockett,30.477,-101.472,;TX,Culberson,31.988,-104.620,;TX,Reagan,31.412,-101.394,;TX,Val Verde,30.072,-101.007,;TX,Val Verde,30.231,-101.206,
+Star Zion African Methodist Episcopal Zion Church|AL,Clarke,31.500,-87.896,c
+Star Zion Church|NC,Hyde,35.544,-76.212,c
+Star and Blue Bonnet Claims Mine|SD,Custer,43.746,-103.525,n
+Star at Anderson Community Day School|CA,San Bernardino,34.107,-117.273,s
+Star of Bethel Missionary Baptist Church|OH,Cuyahoga,41.523,-81.606,c
+Star of Bethelhem Church|GA,Paulding,33.806,-84.840,c
+Star of Bethlehem African Methodist Episcopal Church|MD,Baltimore (city),39.262,-76.645,c
+Star of Bethlehem African United Methodist Protestant Church|DE,New Castle,39.727,-75.619,c
+Star of Bethlehem Baptist Church|LA,Beauregard,30.841,-93.271,c;LA,Calcasieu,30.221,-93.189,c;LA,East Baton Rouge,30.437,-91.182,c;LA,East Baton Rouge,30.486,-91.167,c;MS,Washington,33.418,-91.048,c;NY,Dutchess,41.508,-73.977,c;NY,Westchester,41.157,-73.864,c;TX,Dallas,32.725,-96.671,c
+Star of Bethlehem Cemetery|AL,Hale,32.900,-87.626,g;GA,Paulding,33.805,-84.840,g
+Star of Bethlehem Christian Academy|VA,Prince William,38.538,-77.324,s
+Star of Bethlehem Christian Methodist Episcopal Church|AL,Hale,32.899,-87.626,c
+Star of Bethlehem Church|AR,Phillips,34.533,-90.819,c;KY,Hopkins,37.208,-87.630,c;LA,Tangipahoa,30.549,-90.516,c;NY,Albany,42.665,-73.767,c;TN,Obion,36.422,-89.270,c;VA,Henrico,37.446,-77.257,c;VA,Henry,36.758,-80.003,c;VA,Prince William,38.538,-77.323,c
+Star of Bethlehem Church of God in Christ|DC,District of Columbia,38.955,-77.034,c
+Star of Bethlehem Lutheran School|WI,Waukesha,42.976,-88.118,s
+Star of Bethlehem Mine|CO,Teller,38.736,-105.136,n
+Star of Bethlehem Spiritual Temple|MD,Baltimore (city),39.298,-76.637,c
+Star of David Academy|FL,Orange,28.545,-81.306,s
+Star of David Memorial Gardens|FL,Broward,26.202,-80.230,g
+Star of Faith Church|IL,Cook,41.744,-87.546,c
+Star of Hope Baptist Church|PA,Allegheny,40.442,-80.004,c
+Star of Hope Cemetery|IN,Huntington,40.827,-85.412,g
+Star of Hope Mine|CO,Pitkin,39.233,-106.260,n
+Star of Hope Mission|NJ,Passaic,40.919,-74.174,c
+Star of Hope Mission Lake|TX,Waller,30.155,-96.875,l
+Star of Hope Mission Lake Dam|TX,Waller,30.155,-96.875,d
+Star of Hope School|KS,Crawford,37.631,-94.970,sx
+Star of Jacob Church|RI,Providence,41.803,-71.426,c
+Star of Nevada Tunnel|NV,Lander,39.508,-117.003,n
+Star of Texas Emergency Medical Service|TX,Nueces,27.740,-97.406,
+Star of Zion|NC,Greene,35.423,-77.593,c
+Star of Zion African Methodist Episcopal Church|AL,Talladega,33.435,-86.110,c
+Star of Zion Baptist Church|TX,Nueces,27.794,-97.660,c
+Star of the Republic Museum|TX,Washington,30.333,-96.229,
+Star of the Sea Catholic Church|MA,Essex,42.498,-70.858,c;VA,Virginia Beach (city),36.843,-75.976,c
+Star of the Sea Catholic School|VA,Virginia Beach (city),36.844,-75.976,s
+Star of the Sea Chapel|MA,Essex,42.850,-70.818,c;TX,Aransas,28.136,-96.993,c
+Star of the Sea Church|CA,Santa Clara,37.428,-121.970,c;CA,Santa Cruz,36.978,-122.004,c;NJ,Monmouth,40.301,-73.983,c;NJ,Morris,40.948,-74.623,cx
+Star of the Sea Roman Catholic Church|CA,Marin,37.857,-122.483,c;CA,San Francisco,37.781,-122.467,c
+Star of the Sea School|CA,San Francisco,37.781,-122.467,s;MA,Essex,42.497,-70.858,s
+Star of the West Group Mine|CO,Costilla,37.616,-105.261,n
+Star of the West Mine|CA,Inyo,35.872,-117.565,n;CA,Siskiyou,41.252,-123.119,n;CO,Clear Creek,39.696,-105.724,n;CO,Lake,39.239,-106.271,n;CO,San Juan,37.933,-107.625,n;CO,Summit,39.539,-105.860,n;NV,Eureka,39.483,-115.988,n;NV,Eureka,40.160,-116.077,n;NV,Lander,39.133,-117.544,n
+Star of the West Public Use Area|AR,Pike,34.239,-93.825,p
+Star of the West School|MO,Nodaway,40.501,-94.649,s
+Star-D Ranch|NE,Sioux,42.249,-103.744,
+Star-lit Drive-In|NY,Jefferson,43.938,-75.928,x
+StarPlus Emergency Medical Service|TX,Collin,33.178,-96.608,
+Staramella Ranch|CA,Mendocino,38.978,-123.675,
+Starbase Airport|VA,Northampton,37.231,-75.983,a
+Starbird Cemetery|ME,Sagadahoc,44.073,-69.913,g
+Starbird Corner Cemetery|ME,Franklin,44.884,-70.219,g
+Starbird Park|CA,Santa Clara,37.307,-121.965,p
+Starbird Pond|ME,Somerset,44.895,-69.560,l
+Starbird School|ME,Franklin,44.884,-70.218,s
+Starboard Cove|ME,Washington,44.609,-67.392,b
+Starboard Island|ME,Washington,44.600,-67.388,i
+Starboard Rock|ME,Knox,44.094,-68.823,m
+Starbrand Lake|TX,Kaufman,32.575,-96.357,l
+Starbrand Lake Dam|TX,Kaufman,32.575,-96.357,d
+Starbrick Volunteer Fire Department Station 52|PA,Warren,41.841,-79.206,
+Starbright Early Learning Center|WA,Snohomish,47.911,-122.224,s
+Starbuck|MN,Pope,45.612,-95.531,x
+Starbuck Cemetery|TN,Perry,35.619,-87.967,g
+Starbuck Center|NY,Saratoga,43.097,-73.787,
+Starbuck Clinic|MN,Pope,45.613,-95.539,h
+Starbuck Depot|MN,Pope,45.612,-95.531,
+Starbuck Elementary School|MN,Pope,45.612,-95.536,s
+Starbuck Fire Department|MN,Pope,45.610,-95.532,;MN,Pope,45.612,-95.528,
+Starbuck Homestead|OR,Harney,42.551,-118.729,
+Starbuck Island|NY,Albany,42.737,-73.691,i
+Starbuck Lake|CO,Huerfano,37.845,-104.501,l;MO,Schuyler,40.396,-92.468,l
+Starbuck Middle School|WI,Racine,42.713,-87.838,s
+Starbuck Mine|CO,Custer,38.208,-105.334,n;WA,Clallam,48.014,-124.678,n
+Starbuck Mountain|NY,Hamilton,43.778,-74.093,m
+Starbuck Municipal Airport|MN,Pope,45.600,-95.534,a
+Starbuck Police Department|MN,Pope,45.612,-95.528,
+Starbuck School|NY,Jefferson,43.986,-75.897,s
+Starbuck at Magmental Lake Wayside Park|MN,Pope,45.672,-95.526,p
+Starbuckhill Cemetery|NY,Warren,43.638,-73.760,g
+Starcher|SD,Gregory,43.149,-98.873,x
+Starcher Baptist Church|WV,Kanawha,38.376,-81.677,c
+Starcher Cemetery|WV,Calhoun,38.826,-81.221,g;WV,Calhoun,38.864,-81.220,g
+Starcher Hall|ND,Grand Forks,47.919,-97.067,s
+Starcher Rocks|WV,Roane,38.581,-81.318,m
+Starcke Dam Electric Substation|TX,Burnet,30.555,-98.258,
+Stardust Claim|WY,Converse,42.729,-105.861,n
+Stardust Country Club|CA,San Diego,32.761,-117.174,;NV,Clark,36.129,-115.125,
+Stardust Country Inn and RV Park|MT,Madison,45.544,-112.331,
+Stardust Dairy|OH,Madison,39.707,-83.494,
+Stardust Drive-In|NY,Clinton,44.732,-73.430,x
+Stardust Drive-In Theatre|WI,Barron,45.348,-91.703,
+Stardust Golf Course|AZ,Maricopa,33.674,-112.334,
+Stardust Helispot|NV,Clark,36.133,-115.168,a
+Stardust International Raceway|NV,Clark,36.103,-115.248,
+Stardust Mine|AZ,Yuma,33.285,-113.349,n;UT,Tooele,40.191,-113.852,n
+Stardust Park|TX,Dallas,32.870,-97.004,p
+Stardust Plaza|ID,Elmore,43.135,-115.696,
+Stardust Skies Park|NM,Bernalillo,35.128,-106.561,p
+Stardust Tungsten Mine|WY,Fremont,43.424,-107.983,n
+Stares Lake Landing|SC,Bamberg,33.335,-81.010,
+Starfire Emergency Medical Services|TX,Brazoria,29.453,-95.230,
+Starfish Cove|OR,Lincoln,44.678,-124.073,b
+Stargate School|CO,Adams,39.935,-104.941,s
+Stargaze Park|CA,Ventura,34.272,-118.807,p
+Stargazer Field|OR,Clackamas,45.449,-122.253,a
+Starhaven Airport|NY,Orange,41.461,-74.426,ax
+Starhill Cemetery|LA,West Feliciana,30.767,-91.316,g
+Starhill Church|LA,West Feliciana,30.754,-91.320,c
+Starin Park|WI,Walworth,42.841,-88.738,p
+Staring Education Center|LA,East Baton Rouge,30.392,-91.111,s
+Staring Lake|MN,Hennepin,44.837,-93.455,l
+Staring Lake Park|MN,Hennepin,44.835,-93.460,p
+Stark|NM,Grant,32.557,-108.126,
+Stark Airport|KS,Comanche,37.274,-99.318,ax;MO,Warren,38.775,-91.151,a;MO,Warren,38.780,-91.162,a
+Stark Bridge|NH,Coos,44.601,-71.408,r
+Stark Cemetery|AR,Cross,35.421,-90.712,g;AR,Independence,35.783,-91.600,g;FL,Pasco,28.291,-82.699,g;GA,Walton,33.778,-83.623,g;IA,Davis,40.809,-92.324,g;IN,Spencer,38.087,-87.050,g;MO,Douglas,37.030,-92.402,g;MO,Pike,39.343,-91.014,g;NE,Gage,40.212,-96.615,g;NH,Merrimack,43.116,-71.639,g;PA,Wyoming,41.592,-75.847,g;TX,Newton,30.717,-93.618,g;VT,Windham,42.740,-72.675,g;WV,Boone,37.911,-81.743,g
+Stark Church|GA,Butts,33.338,-83.910,c
+Stark City Volunteer Fire Department|MO,Newton,36.860,-94.190,
+Stark County Ambulance Service|IL,Stark,41.094,-89.864,
+Stark County Ambulance Wyoming Station|IL,Stark,41.070,-89.770,
+Stark County Christian Academy|OH,Stark,40.827,-81.367,s
+Stark County Courthouse|IL,Stark,41.094,-89.866,;ND,Stark,46.882,-102.784,;OH,Stark,40.799,-81.375,
+Stark County Fairgrounds|OH,Stark,40.804,-81.409,
+Stark County Farm|OH,Stark,40.736,-81.511,
+Stark County High School|IL,Stark,41.089,-89.864,s
+Stark County Home|OH,Stark,40.752,-81.385,
+Stark County Infirmary|OH,Stark,40.827,-81.385,h
+Stark County Jail|IL,Stark,41.093,-89.866,
+Stark County Junior High School|IL,Stark,41.066,-89.771,s
+Stark County Law Library|OH,Stark,40.799,-81.375,
+Stark County Sheriff Heliport|OH,Stark,40.840,-81.308,a
+Stark County Sheriff's Office|IL,Stark,41.093,-89.866,;ND,Stark,46.895,-102.785,;OH,Stark,40.839,-81.308,
+Stark Dam|MT,Fallon,46.607,-104.199,d;PA,Lackawanna,41.342,-75.671,d;VA,Amelia,37.305,-77.901,d
+Stark Elementary School|GA,Butts,33.308,-83.953,s;KS,Neosho,37.691,-95.150,s;MO,Callaway,38.850,-91.942,s;TX,Dallas,32.917,-96.882,s
+Stark Falls|NY,St. Lawrence,44.452,-74.767,f
+Stark Falls Dam|NY,St. Lawrence,44.451,-74.766,d
+Stark Falls Reservoir|NY,St. Lawrence,44.444,-74.749,l
+Stark Field|CA,Imperial,32.785,-115.551,;MN,Chisago,45.582,-92.981,p
+Stark Field Airport|TX,Parker,32.570,-97.753,ax
+Stark Fire Department|KS,Neosho,37.690,-95.140,;NH,Coos,44.597,-71.414,
+Stark Friends Church|KS,Neosho,37.690,-95.142,c
+Stark Gate|AR,Jefferson,34.352,-92.140,
+Stark Hall|MN,Winona,44.049,-91.644,;NH,Hillsborough,43.041,-71.455,
+Stark High School|TX,Orange,30.094,-93.743,s
+Stark Hills|NY,Hamilton,43.833,-74.307,m
+Stark Industrial Park|SC,Charleston,32.843,-80.006,
+Stark Knob|KY,Bullitt,37.846,-85.759,m
+Stark Knob Access Area|TN,Sumner,36.282,-86.576,p
+Stark Knob Church|TN,Sumner,36.300,-86.589,c
+Stark Knob Missionary Baptist Church Cemetery|TN,Sumner,36.300,-86.589,g
+Stark Lake|MN,Crow Wing,46.644,-93.813,l;MN,Dakota,44.880,-93.071,l
+Stark Lake Dam|MO,Warren,38.768,-91.088,d
+Stark Learning Center|PA,Luzerne,41.246,-75.888,
+Stark Methodist Church|KY,Elliott,38.174,-83.135,c
+Stark Mountain|MT,Mineral,47.089,-114.572,m;VT,Washington,44.184,-72.929,m
+Stark Mountain Lookout|MT,Mineral,47.089,-114.572,
+Stark Mountain Vista|MT,Mineral,47.087,-114.572,
+Stark Museum of Art|TX,Orange,30.093,-93.742,
+Stark Nursery|MO,Pike,39.424,-91.076,
+Stark Overpass|AZ,Cochise,31.381,-110.050,
+Stark Park|NH,Hillsborough,43.015,-71.471,p;TX,Ochiltree,36.383,-100.810,p;TX,Williamson,30.523,-97.664,p
+Stark Patent School|OH,Tuscarawas,40.283,-81.568,sx
+Stark Peak|NM,Otero,32.855,-105.846,m
+Stark Point|NY,Warren,43.710,-73.495,
+Stark Police Department|NH,Coos,44.600,-71.408,
+Stark Pond|IL,Woodford,40.666,-89.069,l;NH,Merrimack,43.129,-71.645,l;NY,Cayuga,43.100,-76.591,l;VA,Augusta,38.361,-79.276,l
+Stark Pond Dam|IL,Woodford,40.665,-89.072,d;NH,Merrimack,43.129,-71.645,d
+Stark Pond Marsh|NH,Merrimack,43.135,-71.644,q
+Stark Pond Recreation Area|NH,Merrimack,43.126,-71.648,p
+Stark Pond Wildlife Management Area|NH,Merrimack,43.115,-71.651,p
+Stark Railroad Station|AZ,Cochise,31.370,-110.035,
+Stark Reservoir|OR,Malheur,43.622,-117.192,l;OR,Washington,45.432,-122.944,l;OR,Washington,45.438,-122.809,l;PA,Lackawanna,41.346,-75.682,l;WY,Sublette,42.651,-109.635,l
+Stark School|IL,Shelby,39.275,-88.935,sx;IL,Stark,40.989,-89.735,sx;MI,Berrien,41.822,-86.353,s;MI,Wayne,42.362,-83.382,s;MO,Jackson,39.090,-94.479,s;MT,Dawson,47.731,-105.344,sx;MT,Missoula,47.125,-114.505,sx;NH,Hillsborough,43.031,-71.470,sx;NY,St. Lawrence,44.430,-75.613,sx;OH,Delaware,40.300,-82.849,sx;OH,Jefferson,40.358,-80.666,s;OH,Stark,40.778,-81.391,s;VT,Caledonia,44.485,-72.028,s;WI,Brown,44.305,-87.903,sx;WV,Pocahontas,38.671,-79.670,sx
+Stark School Corner|NY,St. Lawrence,44.430,-75.613,
+Stark School Number 1|SD,Jerauld,44.096,-98.353,sx
+Stark School of Technology|MI,Wayne,42.361,-82.952,s
+Stark Street Island|OR,Multnomah,45.518,-122.555,p
+Stark Student Center|IA,Woodbury,42.526,-96.429,
+Stark Swamp|PA,Wyoming,41.587,-75.855,q
+Stark Tank|NM,Socorro,33.720,-106.083,l
+Stark Technical College|OH,Stark,40.870,-81.439,s
+Stark Union Church|NH,Coos,44.601,-71.407,c
+Stark United Methodist Church|KS,Neosho,37.690,-95.142,c
+Stark Valley Cemetery|NE,Pierce,42.264,-97.757,g
+Stark Valley Church|NE,Pierce,42.250,-97.758,c
+Stark Valley School|WI,Monroe,44.144,-90.892,s
+Stark Village School|NH,Coos,44.600,-71.408,s
+Stark Wastewater Plant|KS,Neosho,37.691,-95.147,
+Stark Windmill|NM,De Baca,34.213,-104.622,
+Stark Youth Training School|CA,San Bernardino,33.979,-117.655,s
+Stark's Twin Oaks Airpark|OR,Washington,45.430,-122.939,a
+Stark-Baldwin Cemetery|TN,Robertson,36.620,-86.933,g
+Starkdale Presbyterian Church|OH,Jefferson,40.371,-80.685,c
+Starke Cemetery|VA,Washington,36.660,-82.077,g
+Starke County Airport|IN,Starke,41.329,-86.660,a
+Starke County Emergency Medical Services|IN,Starke,41.300,-86.622,
+Starke County Emergency Medical Services - Grovertown|IN,Starke,41.372,-86.507,
+Starke County Emergency Medical Services - North Judson|IN,Starke,41.261,-86.661,
+Starke County Pit|IN,Starke,41.251,-86.558,n
+Starke County Sheriff's Office|IN,Starke,41.287,-86.594,
+Starke Elementary School|FL,Bradford,29.952,-82.123,s
+Starke Ferry|AL,Jackson,34.718,-85.900,x
+Starke Fire Rescue|FL,Bradford,29.946,-82.109,
+Starke Hospital|IN,Starke,41.288,-86.622,h
+Starke Lake|FL,Orange,28.571,-81.536,l
+Starke Lake Baptist Church|FL,Orange,28.570,-81.544,c
+Starke Lake Dam|MO,Lafayette,39.053,-93.724,d;MO,Lafayette,39.198,-93.854,d
+Starke Plaza|FL,Bradford,29.945,-82.120,
+Starke Police Department|FL,Bradford,29.938,-82.119,
+Starke Round Barn|NE,Webster,40.089,-98.434,
+Starke School|MO,Osage,38.689,-91.665,sx
+Starke Seventh-Day Adventist Christian Academy|FL,Bradford,29.945,-82.118,s
+Starke University School|AL,Montgomery,32.374,-86.287,s
+Starker City Park|OR,Benton,44.550,-123.298,p
+Starkes Slip Number 1|WI,Milwaukee,43.019,-87.906,
+Starkes Slip Number 2|WI,Milwaukee,43.018,-87.906,
+Starkey|NM,Luna,32.363,-107.681,n;SD,Jerauld,44.037,-98.451,x
+Starkey - Barbour Cemetery|VA,Franklin,36.828,-79.922,g
+Starkey Academy School|LA,East Baton Rouge,30.542,-91.055,s
+Starkey Cemetery|AR,Boone,36.232,-92.995,g;AR,White,35.282,-92.075,g;IL,Pike,39.733,-90.876,g;OR,Union,45.244,-118.405,g;TX,Montague,33.734,-97.640,g;VA,Franklin,37.124,-79.880,g;WV,Braxton,38.705,-80.848,g
+Starkey Corner|OR,Washington,45.573,-123.004,
+Starkey Corners|ME,Aroostook,46.218,-67.788,
+Starkey Developmental Center|KS,Sedgwick,37.681,-97.395,s
+Starkey Elementary School|FL,Pinellas,27.849,-82.767,s;TX,Kerr,30.063,-99.159,s
+Starkey Experimental Forest|OR,Union,45.233,-118.551,o
+Starkey Experimental Forest Headquarters|OR,Union,45.224,-118.514,
+Starkey Gap|NC,Swain,35.569,-83.670,w;TN,Sevier,35.730,-83.590,w
+Starkey Hill|AR,White,35.289,-92.057,m
+Starkey Lake|MI,Clare,44.013,-84.901,l;WI,Washburn,45.753,-91.991,l
+Starkey Methodist Cemetery|NY,Yates,42.536,-76.935,g
+Starkey Mill|AL,Jackson,34.769,-85.703,x
+Starkey Mine|MO,Madison,37.483,-90.196,nx;NM,Luna,32.352,-107.671,n
+Starkey Mountain|AR,White,35.275,-92.081,m
+Starkey Point|NY,Schuyler,42.541,-76.910,
+Starkey Pond|OH,Ashland,40.949,-82.224,l
+Starkey Pond Dam|OH,Ashland,40.950,-82.223,d
+Starkey Public Use Area|AR,Benton,36.392,-93.881,p
+Starkey Ranch|NE,Arthur,41.559,-101.955,
+Starkey Road Baptist Church|FL,Pinellas,27.859,-82.762,c
+Starkey School|IL,Pike,39.737,-90.863,sx;IL,Winnebago,42.238,-89.029,sx;OH,Muskingum,40.140,-81.792,sx;TX,Kerr,30.064,-99.159,s;WI,Dunn,44.858,-92.117,sx
+Starkey Swine Center|SC,Anderson,34.646,-82.815,
+Starkey United Methodist Church|NY,Yates,42.536,-76.934,c
+Starkey and Erwin Ranch|CA,Fresno,36.065,-120.216,
+Starkey's Airport|IN,Henry,40.042,-85.263,ax
+Starkie Gap|TX,Lampasas,31.076,-97.938,w
+Starkie House|VA,Roanoke,37.354,-79.942,
+Starkille Lagoon Dam|MS,Oktibbeha,33.415,-88.823,d
+Starks Bayou|LA,Cameron,29.973,-93.640,b
+Starks Cemetery|KY,Marshall,36.781,-88.311,g;TN,Robertson,36.506,-86.737,g
+Starks Central Canal|LA,Cameron,29.879,-93.575,b
+Starks Chapel|TX,Grayson,33.414,-96.425,c
+Starks Compressor Station Heliport|LA,Calcasieu,30.311,-93.607,a
+Starks Court Shopping Center|KY,Jefferson,38.251,-85.758,
+Starks Dairy|NM,Curry,34.591,-103.183,
+Starks Elementary School|ME,Somerset,44.731,-69.959,sx
+Starks Ferry|SC,Sumter,33.794,-80.604,x
+Starks Flowage|WI,Oneida,45.675,-89.263,l
+Starks High School|LA,Calcasieu,30.316,-93.663,s
+Starks Hill|NH,Sullivan,43.136,-72.170,m
+Starks Hill Camp|LA,Cameron,29.927,-93.545,
+Starks Landing|FL,Volusia,28.947,-81.344,
+Starks Lookout Tower|LA,Calcasieu,30.323,-93.663,
+Starks Mound|WI,Pierce,44.810,-92.752,m
+Starks Mountain|ME,Oxford,44.002,-70.985,m
+Starks Prairie|FL,Marion,29.010,-81.794,l
+Starks South Canal|LA,Cameron,29.836,-93.713,b
+Starks Volunteer Fire Department|ME,Somerset,44.733,-69.966,
+Starks Ward 5 Volunteer Fire Department|LA,Calcasieu,30.315,-93.668,
+Starks Windmill|TX,Sutton,30.697,-100.935,
+Starksboro Village Meeting House|VT,Addison,44.225,-73.057,c
+Starksboro Volunteer Fire Department Station 1|VT,Addison,44.241,-73.058,
+Starksboro Volunteer Fire Department Station 2|VT,Addison,44.170,-72.985,
+Starksville Bridge|GA,Lee,31.774,-84.133,rx
+Starkville Academy|MS,Oktibbeha,33.443,-88.819,s
+Starkville Cemetery|CO,Las Animas,37.121,-104.525,g
+Starkville City Hall|MS,Oktibbeha,33.463,-88.815,
+Starkville Country Club|MS,Oktibbeha,33.412,-88.805,
+Starkville Fire Department Station 1|MS,Oktibbeha,33.463,-88.808,
+Starkville Fire Department Station 2|MS,Oktibbeha,33.437,-88.845,
+Starkville Fire Department Station 3|MS,Oktibbeha,33.484,-88.816,
+Starkville Fire Department Station 4|MS,Oktibbeha,33.442,-88.811,
+Starkville Gun Club Lake Dam|MS,Oktibbeha,33.533,-88.743,d
+Starkville High School|MS,Oktibbeha,33.451,-88.821,s
+Starkville Lagoon Dam|MS,Oktibbeha,33.420,-88.823,d
+Starkville Mine|CO,Las Animas,37.134,-104.514,n
+Starkville Mines|CO,Las Animas,37.124,-104.513,n
+Starkville Number 1 Coal Mine|CO,Las Animas,37.127,-104.518,n
+Starkville Police Department|MS,Oktibbeha,33.463,-88.816,
+Starkville Public Library|MS,Oktibbeha,33.463,-88.811,
+Starkville Sewage Lagoon Dam|MS,Oktibbeha,33.477,-88.855,d;MS,Oktibbeha,33.478,-88.795,d
+Starkweather Bay|WI,Dodge,43.461,-88.886,b
+Starkweather Cemetery|ND,Ramsey,48.456,-98.861,g
+Starkweather Childhood Education Center|MI,Wayne,42.378,-83.459,s
+Starkweather Fire Station|ND,Ramsey,48.452,-98.879,
+Starkweather Hall|MI,Washtenaw,42.247,-83.625,
+Starkweather Hill|NY,Delaware,42.128,-75.051,m
+Starkweather Lake|CA,Madera,37.663,-119.074,l
+Starkweather Pond|NY,Oneida,43.282,-75.755,l
+Starkweather Public School|ND,Ramsey,48.452,-98.875,s
+Starkweather School|MI,Wayne,42.379,-83.459,s
+Starkweather Tank|AZ,Coconino,35.693,-113.139,l
+Starl House|DE,New Castle,39.579,-75.658,x
+Starlight Acres|NY,Montgomery,42.927,-74.587,
+Starlight Baptist Church|AL,Greene,32.907,-87.837,c;AL,Mobile,30.870,-88.048,c;AR,Union,33.197,-92.652,c;CA,Orange,33.746,-117.883,c;LA,Acadia,30.237,-92.272,c;LA,Caddo,32.510,-93.971,c;LA,Calcasieu,30.234,-93.201,c;LA,Rapides,31.290,-92.450,c;MO,Jackson,39.074,-94.541,c;OH,Cuyahoga,41.530,-81.606,c;OH,Franklin,39.981,-82.990,c;TX,Harris,29.854,-95.286,c;TX,Harris,29.877,-95.436,c;TX,Orange,30.095,-93.731,c
+Starlight Bethel Missionary Baptist Church|TX,Dallas,32.744,-96.788,c
+Starlight Bowl|CA,San Diego,32.726,-117.153,
+Starlight Camp|PA,Wayne,41.893,-75.341,
+Starlight Cemetery|GA,Wheeler,32.125,-82.655,g
+Starlight Christian Learning Center|FL,St. Lucie,27.407,-80.373,c
+Starlight Church|CA,Los Angeles,33.891,-118.207,c;GA,Laurens,32.593,-83.023,c;GA,Wheeler,32.125,-82.655,c;LA,Allen,30.530,-92.820,c;LA,Bossier,32.572,-93.532,c;LA,Red River,32.005,-93.398,c;LA,St. Landry,30.562,-92.124,c;LA,St. Landry,30.585,-92.037,c;MO,Grundy,40.182,-93.469,c;MS,Coahoma,34.385,-90.476,cx;OH,Scioto,38.782,-83.055,c;TX,Harrison,32.658,-94.329,c;TX,Jefferson,30.073,-94.084,c;VA,Lunenburg,36.983,-78.102,c
+Starlight Cove Elementary School|FL,Palm Beach,26.582,-80.100,s
+Starlight Drive-In|NE,Antelope,42.117,-98.015,
+Starlight Elementary School|CA,Santa Cruz,36.921,-121.772,s
+Starlight Estates|CA,Inyo,37.326,-118.537,
+Starlight Full Gospel Church|AL,Mobile,30.924,-88.210,c
+Starlight Lake|MN,Lake,47.945,-91.340,l;PA,Wayne,41.909,-75.338,l
+Starlight Lake Dam|PA,Wayne,41.907,-75.333,d
+Starlight Memorial Garden|NC,Harnett,35.562,-78.916,g
+Starlight Mine|AZ,Graham,33.092,-110.365,n;AZ,Yavapai,34.401,-112.408,n;CA,El Dorado,38.658,-120.862,n;CO,Montrose,38.189,-108.855,n;MT,Beaverhead,44.996,-113.334,n;MT,Beaverhead,45.295,-112.890,n;NV,Elko,41.868,-115.412,n;NV,Pershing,40.581,-118.211,n
+Starlight Missionary Baptist Church|CA,San Mateo,37.471,-122.157,c;CA,Solano,38.109,-122.264,c;IL,Cook,41.871,-87.696,c;LA,Beauregard,30.843,-93.272,c;LA,St. Tammany,30.275,-89.781,c;MO,St. Louis (city),38.653,-90.213,c;TX,Bexar,29.411,-98.425,c;TX,Harris,29.673,-95.374,c
+Starlight Missionary Church|MS,Forrest,31.345,-89.299,c
+Starlight Mountain|MT,Silver Bow,45.909,-112.835,m
+Starlight Number 7 Mine|CO,Montrose,38.189,-108.855,n
+Starlight Number Eight Mine|CO,Montrose,38.189,-108.855,n
+Starlight Number Four Mine|CO,Montrose,38.189,-108.855,n
+Starlight Number One Mine|CO,Montrose,38.189,-108.855,n
+Starlight Number Two Mine|CO,Montrose,38.189,-108.855,n
+Starlight Park|AZ,Maricopa,33.488,-112.228,p;NY,Bronx,40.834,-73.882,p
+Starlight Park Baptist Church|AZ,Maricopa,33.487,-112.229,c
+Starlight Park School|AZ,Maricopa,33.488,-112.231,s
+Starlight Pond|CO,Teller,38.868,-105.260,l
+Starlight Saint James Missionary Baptist Church|IL,Cook,41.689,-87.623,c
+Starlight School|AL,Greene,32.908,-87.834,sx;AL,Mobile,30.924,-88.213,s;LA,Caddo,32.510,-93.971,s;MO,Grundy,40.170,-93.480,sx;OH,Muskingum,39.958,-82.029,s;OH,Tuscarawas,40.476,-81.458,s;WI,Sheboygan,43.762,-87.820,sx
+Starlight Six Drive-In|GA,DeKalb,33.703,-84.347,
+Starlight Spiritual Church|MO,Jackson,39.083,-94.561,c
+Starlight Theater|MO,Jackson,39.008,-94.535,;NY,Dutchess,41.703,-73.924,x
+Starline Elementary School|AZ,Mohave,34.484,-114.297,s
+Starling Avenue Baptist Church|VA,Martinsville (city),36.679,-79.874,c
+Starling Bridge|NC,Sampson,35.193,-78.641,r
+Starling Cemetery|AL,Cherokee,34.265,-85.693,g;AL,Pike,31.757,-85.933,g;MS,Copiah,31.788,-90.391,g;VA,Henry,36.556,-79.723,g
+Starling Church|AL,Wilcox,31.968,-86.943,cx
+Starling Elementary School|GA,Gwinnett,33.903,-83.967,s
+Starling Ford|GA,Echols,30.780,-82.825,
+Starling Gap|AL,Cherokee,34.261,-85.716,w
+Starling Junior High School|OH,Franklin,39.955,-83.037,s
+Starling Lake|MN,Lake,47.726,-91.606,l
+Starling Mill|MS,Clarke,31.888,-88.744,x
+Starling Road Church|MO,Jefferson,38.446,-90.355,c
+Starling Store|LA,East Baton Rouge,30.366,-91.120,x
+Starling-Loving Hall|OH,Franklin,39.995,-83.016,
+Starlings Pond|AL,Henry,31.539,-85.165,l
+Starlington Church|AL,Butler,31.673,-86.822,c
+Starlington Volunteer Fire Department|AL,Butler,31.674,-86.809,
+Starlins Pond|GA,Bulloch,32.231,-81.645,lx
+Starlite 14 Drive-In|WI,Richland,43.316,-90.349,
+Starlite Dance Studio|NY,Kings,40.708,-73.943,s
+Starlite Drive-In|AR,Baxter,36.288,-92.481,x;IN,Monroe,39.058,-86.543,;MN,Hennepin,45.093,-93.379,x;MN,Meeker,45.157,-94.542,;NY,Monroe,43.093,-77.631,x;NY,Niagara,43.095,-78.971,x;NY,Steuben,42.367,-77.674,x;OH,Clermont,39.004,-84.162,;SD,Davison,43.752,-98.029,
+Starlite Mine|CA,Calaveras,38.192,-120.560,n
+Starlite Park|CA,Santa Clara,37.430,-121.915,p
+Starlite Plaza Shopping Center|OH,Lucas,41.709,-83.678,
+Starlite Recovery Center|TX,Kerr,29.928,-99.029,
+Starlite Shopping Center|MN,Hennepin,45.090,-93.375,
+Starmaker Learning Center|MD,St. Mary's,38.309,-76.543,s
+Starmont Elementary School|IA,Fayette,42.689,-91.647,s
+Starmont High School|IA,Fayette,42.689,-91.649,s
+Starmont Middle School|IA,Fayette,42.689,-91.649,s
+Starmount Elementary School|NC,Mecklenburg,35.140,-80.871,s
+Starmount Forest Country Club|NC,Guilford,36.077,-79.851,
+Starmount High School|NC,Yadkin,36.183,-80.771,s
+Starmount Park|NC,Guilford,36.072,-79.839,p
+Starmount Plaza Shopping Center|GA,Muscogee,32.463,-84.927,
+Starmount Shopping Center|NC,Mecklenburg,35.148,-80.875,
+Starmount-McAfee Park|GA,DeKalb,33.733,-84.304,p
+Starms Discovery School|WI,Milwaukee,43.057,-87.946,s
+Starms Early Childhood School|WI,Milwaukee,43.060,-87.947,s
+Starnee Church|LA,Tangipahoa,30.486,-90.519,c
+Starner Hill|MD,Garrett,39.701,-79.152,m
+Starners Dam|MD,Frederick,39.699,-77.216,d
+Starnes|MS,Webster,33.606,-89.143,x
+Starnes Bluff Church|VA,Scott,36.728,-82.613,c
+Starnes Bridge|KY,Grant,38.583,-84.680,r
+Starnes Cemetery|OK,Muskogee,35.799,-95.156,g;TN,DeKalb,36.086,-85.857,g;TN,Hawkins,36.492,-83.063,g;TN,Jefferson,36.018,-83.302,g;VA,Scott,36.708,-82.638,g;VA,Scott,36.760,-82.722,g;VA,Scott,36.777,-82.679,g;VA,Scott,36.785,-82.674,g
+Starnes Chapel|AL,Blount,34.030,-86.699,c
+Starnes Cove Church|NC,Buncombe,35.571,-82.640,c
+Starnes Cove Fishing Lake Dam|NC,Buncombe,35.592,-82.658,d
+Starnes Cove Lakes|NC,Buncombe,35.592,-82.659,l
+Starnes Dam|GA,Fulton,34.128,-84.295,d
+Starnes Island|TX,Travis,30.438,-97.921,i
+Starnes Lake|GA,Fulton,34.127,-84.293,l
+Starnes Lake Number One|TX,Coryell,31.194,-97.877,l
+Starnes Lake Number Two|TX,Coryell,31.188,-97.876,l
+Starnes Mine|TN,Unicoi,36.142,-82.510,n
+Starnes Spring Cemetery|AR,Independence,35.649,-91.783,g
+Starnes Tunnel|VA,Scott,36.718,-82.633,v
+Starnes/Brown Dam|SC,Aiken,33.689,-81.311,d
+Starns Bridge|LA,Livingston,30.561,-90.660,r
+Starns Brothers Airport|NE,Saunders,41.083,-96.404,a
+Starns Cemetery|KS,Leavenworth,39.244,-94.949,g;LA,Winn,32.057,-92.389,g
+Starns Family Cemetery|KS,Leavenworth,39.241,-94.946,g
+Starpoint Central School|NY,Niagara,43.125,-78.807,s
+Starr|NV,Elko,41.128,-115.130,;SD,Hutchinson,43.486,-98.015,x
+Starr 8|UT,Juab,39.876,-111.850,
+Starr Academy|WI,Waupaca,44.309,-88.848,s
+Starr Airport|MO,Clinton,39.497,-94.581,a;VA,Nelson,37.660,-78.922,a
+Starr Baptist Church|MT,Glacier,48.589,-113.137,c;SC,Anderson,34.376,-82.696,c
+Starr Bogs|MA,Plymouth,41.776,-70.677,q
+Starr Bowl Winter Sports Area|OR,Grant,44.259,-119.015,
+Starr Bridge Lake|GA,Franklin,34.325,-83.183,l
+Starr Building|MI,Newaygo,43.689,-85.483,
+Starr Butte|WA,Spokane,47.380,-117.055,m
+Starr Camp|NE,Cherry,42.282,-101.033,
+Starr Cemetery|CT,New London,41.373,-72.077,g;GA,Franklin,34.307,-83.102,g;IN,Lawrence,38.825,-86.392,g;IN,Madison,40.292,-85.679,g;MI,Emmet,45.507,-84.975,g;NE,Richardson,40.146,-95.870,g;OH,Hocking,39.393,-82.366,g;OK,Muskogee,35.294,-95.251,g;OK,Muskogee,35.494,-95.122,g;PA,Clarion,41.268,-79.590,g;PA,Forest,41.526,-79.364,g;SC,Bamberg,33.189,-81.175,g;TX,Anderson,31.666,-95.585,g
+Starr Chapel United Methodist Church|VA,Bath,38.172,-79.740,c
+Starr Church|TX,Van Zandt,32.587,-95.793,c
+Starr Commonwealth School|MI,Calhoun,42.276,-84.799,s
+Starr Commonwealth Schools Historical Marker|MI,Calhoun,42.273,-84.800,p
+Starr County Constable's Office Precinct 1|TX,Starr,26.397,-98.924,
+Starr County Constable's Office Precinct 2|TX,Starr,26.418,-99.014,
+Starr County Constable's Office Precinct 3|TX,Starr,26.275,-98.646,
+Starr County Constable's Office Precinct 4|TX,Starr,26.382,-98.820,
+Starr County Constable's Office Precinct 6|TX,Starr,26.328,-98.722,
+Starr County Constable's Office Precinct 7|TX,Starr,26.527,-99.095,
+Starr County Constable's Office Precinct 8|TX,Starr,26.408,-98.974,
+Starr County Jail|TX,Starr,26.384,-98.819,
+Starr County Memorial Hospital|TX,Starr,26.377,-98.858,h
+Starr County Sheriff's Office|TX,Starr,26.383,-98.819,
+Starr Crossing|PA,Butler,40.991,-79.811,
+Starr Elementary School|CA,Fresno,36.830,-119.825,s;IN,Wayne,39.833,-84.876,s;MI,Allegan,42.436,-85.650,s;MT,Glacier,48.587,-113.135,s;OH,Lucas,41.643,-83.470,s;SC,Anderson,34.386,-82.695,s;WI,St. Croix,45.113,-92.534,s
+Starr Family Cemetery|OK,Muskogee,35.300,-95.232,g
+Starr Farm|GA,Lee,31.769,-83.994,
+Starr Field|IL,Whiteside,41.670,-89.968,ax
+Starr Garden Playground|PA,Philadelphia,39.943,-75.153,p
+Starr Garden Recreation Center|PA,Philadelphia,39.943,-75.153,x
+Starr Grove Cemetery|IL,Will,41.360,-88.100,g
+Starr Grove Mill|NV,Lander,40.458,-116.881,
+Starr Grove Mine|NV,Lander,40.441,-116.870,n
+Starr Grove School|IL,Will,41.364,-88.115,sx
+Starr Hill|CT,New London,41.375,-72.106,m;MA,Middlesex,42.531,-71.482,m;NY,Oneida,43.345,-75.249,m;VA,Charlottesville (city),38.032,-78.491,;WA,Pierce,47.049,-122.656,m
+Starr Hill School|AR,Washington,35.955,-94.425,sx
+Starr Homestead|OR,Harney,42.219,-118.726,x
+Starr Institute|NY,Dutchess,41.928,-73.913,
+Starr King|NV,Elko,40.565,-114.796,x
+Starr King Cemetery|NH,Coos,44.402,-71.442,g
+Starr King Elementary School|CA,San Francisco,37.753,-122.399,s
+Starr King Elementary and Middle School|CA,Sacramento,38.600,-121.352,s
+Starr King Lake|CA,Mariposa,37.717,-119.510,l
+Starr King School|CA,Los Angeles,33.875,-118.202,s;CA,Sacramento,38.600,-121.354,s
+Starr King School for Ministry|CA,Alameda,37.877,-122.262,s
+Starr Lake|MO,Montgomery,38.999,-91.575,l;TX,Smith,32.489,-95.587,l
+Starr Lake Dam|MO,Cole,38.442,-92.364,d;MO,Montgomery,39.000,-91.575,d;TX,Smith,32.487,-95.585,d
+Starr Library|NY,Dutchess,41.926,-73.918,
+Starr Methodist Church|SC,Anderson,34.378,-82.696,c
+Starr Methodist Protestant Church|MD,Baltimore (city),39.317,-76.677,c
+Starr Mill Pond Dam|CT,Middlesex,41.548,-72.678,d
+Starr Millpond|CT,Middlesex,41.548,-72.679,l
+Starr Mine|MT,Ravalli,46.496,-114.313,n
+Starr Mountain|TN,McMinn,35.273,-84.510,m;VT,Essex,44.680,-71.830,m
+Starr Mountain Trail|TN,McMinn,35.288,-84.492,t;TN,McMinn,35.297,-84.487,t
+Starr Park|CT,Middlesex,41.714,-72.734,p;IN,Wayne,39.833,-84.881,p;MI,Oakland,42.518,-83.158,p
+Starr Park Ranch|CA,San Diego,32.802,-116.821,
+Starr Pass Golf Club|AZ,Pima,32.209,-111.041,
+Starr Peak|CO,Gilpin,39.894,-105.419,m
+Starr Playground|NY,Queens,40.710,-73.918,p
+Starr Pond|GA,Coweta,33.506,-84.823,l
+Starr Ranch|CA,Orange,33.629,-117.554,;NE,Cherry,42.299,-101.143,
+Starr Recreation Site|OR,Grant,44.259,-119.018,
+Starr Regional Medical Center - Athens|TN,McMinn,35.441,-84.607,h
+Starr Regional Medical Center - Etowah|TN,McMinn,35.345,-84.523,h
+Starr Reservoir|OR,Union,45.488,-118.052,l
+Starr Residence Hall|VA,Hanover,37.763,-77.476,
+Starr School|IL,Montgomery,39.203,-89.308,sx;IL,Warren,41.029,-90.498,sx;MI,Oakland,42.520,-83.166,s;MI,Sanilac,43.570,-82.977,s;MO,Lafayette,38.977,-93.920,sx;MO,Monroe,39.366,-92.118,sx;NE,Cherry,42.286,-101.152,s;WI,Winnebago,43.978,-88.812,sx
+Starr Station|WA,Okanogan,47.992,-119.884,
+Starr Street Baptist Church|AL,Montgomery,32.363,-86.324,c
+Starr Street Restoration Area|CT,New London,41.353,-72.098,
+Starr Theater|NY,Kings,40.703,-73.926,x
+Starr Township Volunteer Fire Department|OH,Hocking,39.453,-82.357,
+Starr Valley Cemetery|NV,Elko,41.000,-115.239,g
+Starr Valley Community Hall|NV,Elko,41.031,-115.231,
+Starr of Zion Missionary Baptist Church|MI,Wayne,42.360,-83.092,c
+Starr's Cave Nature Center|IA,Des Moines,40.850,-91.136,p
+Starr's Mill High School|GA,Fayette,33.342,-84.517,s
+Starr-Browning Airstrip|MT,Glacier,48.603,-113.108,a
+Starrat Memorial School|MA,Berkshire,42.563,-73.158,s
+Starret Knob|NC,Madison,35.771,-82.791,m
+Starrett Corners|NY,Seneca,42.636,-76.746,
+Starrett Elementary School|TX,Tarrant,32.662,-97.043,s
+Starrett Lake|WI,Vilas,46.028,-89.573,l
+Starrett Memorial Methodist Church|MA,Worcester,42.595,-72.230,c
+Starrett-Lehigh Building|NY,New York,40.752,-74.007,
+Starrhs Ferry|ID,Cassia,42.534,-113.873,
+Starridge Park|CA,San Diego,32.965,-117.053,p
+Starrock Missionary Baptist Church|IL,Cook,41.870,-87.694,c
+Starrow Park|MA,Essex,42.708,-71.146,p
+Starrs Landing|CA,Sutter,39.011,-121.600,
+Starrs Mill|GA,Fayette,33.329,-84.509,x
+Starrs Mill Bridge|GA,Fayette,33.328,-84.509,r
+Starrs Millpond|GA,Fayette,33.330,-84.508,l
+Starrs Millpond Dam|GA,Fayette,33.333,-84.507,d
+Starrsville Cemetery|GA,Newton,33.534,-83.805,g
+Starrsville Church|GA,Newton,33.533,-83.805,c
+Starrucca Station|PA,Susquehanna,41.903,-75.480,
+Starrville Church|TX,Smith,32.451,-95.121,c
+Starrville Mountain|TX,Smith,32.454,-95.131,m
+Starrville Rodeo Ground|TX,Smith,32.470,-95.127,
+Starry Elementary School|IA,Linn,42.024,-91.595,s
+Starry Fields|PA,Cumberland,40.154,-76.990,p
+Starry Lake|MN,Aitkin,46.765,-93.763,l
+Starry Park|IA,Linn,42.021,-91.595,p
+Starry Ridge Orchard|WI,Crawford,43.337,-90.801,
+Stars And Stripes Playground|NY,Bronx,40.885,-73.840,p
+Stars High School|CA,Alameda,37.727,-122.149,s
+Stars Preparatory Academy|AZ,Maricopa,33.612,-111.966,s
+Stars Stadium|TX,McLennan,31.507,-97.158,p
+Stars and Nights Day School|NY,Kings,40.664,-73.932,s
+Stars and Stripes Executive Plaza|FL,Hillsborough,27.856,-82.339,
+Stars and Stripes Park|IL,Cook,41.799,-87.798,p;OK,Oklahoma,35.549,-97.582,p
+Starshine Academy|AZ,Maricopa,33.479,-112.015,s
+Starshire Farm Airport|KS,Shawnee,38.906,-95.591,a
+Starside Elementary School|KS,Johnson,38.965,-94.991,s
+Start - Girard Fire Protection District|LA,Richland,32.487,-91.854,
+Start Cemetery|LA,Richland,32.480,-91.862,g
+Start Elementary School|LA,Richland,32.487,-91.858,s
+Start High School|OH,Lucas,41.699,-83.592,s
+Start House|MA,Middlesex,42.405,-71.121,
+Start Rite Nursery School|NJ,Middlesex,40.575,-74.457,s
+Starter Pond|MT,Phillips,48.387,-107.723,l
+Startex Cemetery|SC,Spartanburg,34.922,-82.107,g
+Startex Elementary School|SC,Spartanburg,34.931,-82.098,s
+Startex Fire Department|SC,Spartanburg,34.936,-82.092,
+Startex Mill Pond Number One Dam D-3342|SC,Spartanburg,34.925,-82.101,d
+Starting Point Church|AZ,Maricopa,33.581,-112.239,c
+Starting Point Placer Mine|NV,Lander,40.318,-116.714,n
+Startle Mine|CO,Clear Creek,39.753,-105.611,n
+Startown Elementary School|NC,Catawba,35.639,-81.269,s
+Startown School|NE,Douglas,41.390,-96.358,sx
+Startz Hill|TX,Comal,29.823,-98.292,m
+Startzell School|PA,Jefferson,40.999,-79.068,sx
+Starvacre Ford|AL,Jefferson,33.428,-87.081,
+Starvaggi Hall|OH,Jefferson,40.376,-80.623,
+Starvale|KS,Cherokee,37.252,-94.969,x
+Starvation Campground|UT,Duchesne,40.190,-110.453,
+Starvation Creek State Park|OR,Hood River,45.688,-121.689,p
+Starvation Dam|UT,Duchesne,40.190,-110.444,d;WY,Niobrara,43.355,-104.497,d
+Starvation Draw Detention Dam Number 1|NM,Luna,32.438,-107.726,d
+Starvation Draw Detention Dam Number 2|NM,Luna,32.450,-107.731,d
+Starvation Draw Detention Dam Number 3|NM,Luna,32.455,-107.710,d
+Starvation Draw Detention Dam Number 4|NM,Luna,32.443,-107.690,d
+Starvation Draw Detention Dam Number 5|NM,Luna,32.425,-107.710,d
+Starvation Key|FL,Lee,26.438,-81.894,i;FL,Lee,26.510,-82.043,i
+Starvation Lake|CA,Tuolumne,38.186,-119.762,l;FL,Hillsborough,28.123,-82.506,l;MI,Kalkaska,44.846,-84.948,l;MN,Aitkin,46.566,-93.262,l;MN,Morrison,46.150,-93.842,l;WA,Stevens,48.491,-117.711,l
+Starvation Mountain|CA,San Diego,33.053,-116.989,m;WA,Okanogan,48.528,-119.943,m
+Starvation Peak|NM,San Miguel,35.377,-105.328,m;WY,Teton,43.433,-111.027,m
+Starvation Point|CO,Montrose,38.389,-108.443,m;FL,Indian River,27.583,-80.341,;MI,Keweenaw,48.114,-88.545,;TX,Kleberg,27.291,-97.545,;UT,San Juan,37.873,-109.643,m;UT,Washington,37.002,-113.669,m
+Starvation Reservoir|UT,Duchesne,40.191,-110.466,l;WY,Niobrara,43.355,-104.497,lx
+Starvation State Park|UT,Duchesne,40.203,-110.447,p
+Starvation Station|NV,White Pine,40.083,-115.670,x
+Starvation Tank|AZ,Cochise,31.543,-109.105,l;AZ,Cochise,32.543,-109.105,;NM,Sierra,32.896,-107.662,l
+Starvation Trail|OR,Baker,44.264,-118.492,t
+Starvation Wildlife Management Area|UT,Utah,39.884,-111.169,p
+Starvation Windmill|NM,Harding,35.980,-104.030,
+Starve Goat Island|RI,Providence,41.780,-71.375,ix
+Starve Hollow Lake|IN,Jackson,38.814,-86.077,l
+Starve Hollow Lake Dam|IN,Jackson,38.810,-86.082,d
+Starve Hollow State Beach|IN,Jackson,38.817,-86.077,p
+Starve Island|OH,Ottawa,41.628,-82.822,i
+Starve Island Deep|OH,,41.647,-82.816,
+Starve Out Mine|CA,Calaveras,38.083,-120.551,n
+Starve Pond|TN,Lake,36.417,-89.381,l
+Starve-Out Trap|NM,Guadalupe,35.001,-105.186,l
+Starved Rock|IL,LaSalle,41.321,-88.990,m
+Starved Rock Airpark|IL,LaSalle,41.325,-88.996,ax
+Starved Rock Lock and Dam|IL,LaSalle,41.322,-88.986,d
+Starved Rock Nature Preserve|IL,LaSalle,41.318,-89.039,p
+Starved Rock Pool|IL,LaSalle,41.322,-88.985,l
+Starved Rock State Park|IL,LaSalle,41.313,-88.968,p
+Starved To Death Haul Road - Nine Mine|MT,Treasure,46.371,-107.099,n
+Starveout Island|PA,Bucks,40.142,-74.736,ix
+Starveout Mine|CA,Siskiyou,41.195,-123.216,n
+Starview Church|AL,Walker,33.625,-87.274,c
+Starview Farm|NY,Dutchess,41.840,-73.672,
+Starview Public School|NE,Holt,42.613,-98.382,s
+Starville Church|MI,St. Clair,42.683,-82.588,c;TX,Smith,32.501,-95.120,c
+Starvout|OR,Douglas,42.771,-123.201,
+Starvout Creek Airport|OR,Douglas,42.798,-123.240,ax
+Starvout Creek Mines|OR,Douglas,42.733,-123.203,n
+Starwano Cemetery|IL,Stark,41.004,-89.870,g
+Starwano Way|OR,Lane,43.930,-121.953,t
+Starweather Landing|OR,Clackamas,45.395,-122.628,
+Starwood Park|KS,Johnson,39.008,-94.813,p
+Starzman Lake|WA,Okanogan,48.235,-119.777,l

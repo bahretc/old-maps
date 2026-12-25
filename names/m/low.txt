@@ -1,0 +1,2904 @@
+Low|MS,Smith,31.849,-89.670,x;NM,Mora,35.840,-105.053,
+Low Ash Railroad Station|KY,Whitley,36.678,-84.046,x
+Low Aziscohos Mountain|ME,Oxford,44.918,-70.993,m
+Low Bay|FL,Liberty,30.212,-84.840,q
+Low Beach|MA,Nantucket,41.250,-69.974,e
+Low Bench Ski Trail|MT,Madison,45.281,-111.407,t
+Low Bethelehem Church|LA,St. Martin,30.366,-91.917,c
+Low Bridge|TX,Mitchell,32.477,-100.950,r
+Low Bridge Canoe Access|MI,Manistee,44.218,-85.901,
+Low Bush Island|MA,Plymouth,41.768,-70.868,i
+Low Canyon Tank|AZ,Greenlee,33.285,-109.342,l
+Low Cemetery|IA,Webster,42.297,-94.015,g;TN,Scott,36.246,-84.394,g
+Low Center For Industrial Innovation|NY,Rensselaer,42.729,-73.679,
+Low Chapel|TX,Sabine,31.427,-93.757,c
+Low Clearing Ski Trail|MT,Madison,45.281,-111.407,t
+Low Country General Hospital|SC,Jasper,32.496,-80.985,h
+Low Country Medical Transport|SC,Hampton,32.850,-81.081,
+Low Country Plaza Shopping Center|SC,Beaufort,32.259,-80.853,
+Low Cow Pass Tank|NM,San Miguel,35.464,-103.994,l
+Low Dam|WY,Carbon,41.400,-107.129,d
+Low Divide|CA,Del Norte,41.908,-124.029,w;OR,Josephine,42.140,-123.365,w;WA,Jefferson,47.725,-123.555,w
+Low Divide Ranger Station|WA,Jefferson,47.724,-123.557,
+Low Draw Windmill|TX,Hartley,35.683,-102.604,
+Low Dutch Reformed Church Cemetery|PA,Bucks,40.213,-75.011,g
+Low Dutch Station Historical Marker|KY,Jefferson,38.241,-85.636,p
+Low Echo Camp|OR,Klamath,42.350,-122.209,
+Low Falls Landing|SC,Calhoun,33.632,-80.543,
+Low Field Church|AL,Bullock,32.144,-85.768,c
+Low Flat Windmill|CO,Weld,40.632,-104.084,
+Low Gap|AL,Bibb,32.985,-87.387,;AL,DeKalb,34.727,-85.579,w;AL,Jackson,34.756,-86.117,w;AL,Jackson,34.849,-85.923,w;AL,Jackson,34.901,-86.325,w;AL,Jackson,34.952,-86.173,w;AL,Madison,34.580,-86.409,w;AL,St. Clair,33.713,-86.440,;AL,Walker,33.728,-87.459,w;AL,Winston,34.125,-87.508,w;AR,Cleburne,35.550,-91.902,w;AR,Johnson,35.633,-93.519,;AR,Newton,35.986,-93.319,;AR,Newton,36.004,-93.313,;AR,Sharp,36.156,-91.477,w;AR,Stone,35.750,-91.863,w;AR,Van Buren,35.528,-92.723,w;AR,Washington,35.826,-94.037,;AR,Washington,35.884,-93.978,w;AR,White,35.294,-91.912,w;AR,White,35.330,-91.854,w;CA,Humboldt,40.663,-123.984,w;CA,Humboldt,41.076,-123.830,w;CA,Lake,39.195,-122.812,w;CA,Lake,39.464,-122.740,w;CA,Lake,39.578,-122.866,w;CA,Mendocino,39.166,-123.380,w;CA,Mendocino,39.432,-123.672,w;CA,Mendocino,39.497,-123.295,w;CA,Mendocino,39.576,-123.204,w;CA,Mendocino,39.789,-123.686,w;CA,Trinity,40.460,-123.524,w;CA,Trinity,40.795,-122.971,w;CA,Trinity,41.048,-123.080,w;GA,Gilmer,34.661,-84.266,w;GA,Habersham,34.736,-83.521,w;GA,Lumpkin,34.609,-84.048,w;GA,Pickens,34.450,-84.299,w;GA,Union,34.683,-84.105,w;GA,Union,34.777,-83.826,w;GA,Union,34.877,-83.846,w;IN,Brown,39.248,-86.286,w;IN,Harrison,37.975,-86.039,w;IN,Monroe,39.320,-86.399,w;KY,Adair,36.935,-85.325,w;KY,Campbell,38.992,-84.409,w;KY,Harlan,36.891,-82.878,w;KY,Knox,36.941,-83.614,w;KY,Monroe,36.644,-85.475,w;MO,Camden,38.070,-92.581,w;MO,Carroll,39.550,-93.696,w;MO,Dallas,37.807,-92.863,w;MO,Douglas,36.822,-92.391,w;MO,Howell,36.675,-92.113,w;MO,Maries,38.051,-91.910,w;MO,McDonald,36.540,-94.439,w;MO,Pulaski,37.892,-92.099,w;MO,Reynolds,37.576,-91.168,w;MO,Shannon,37.094,-91.573,w;MO,Shannon,37.260,-91.316,w;NC,Ashe,36.404,-81.356,w;NC,Avery,36.113,-82.066,w;NC,Clay,35.000,-83.725,w;NC,Haywood,35.634,-82.874,w;NC,Haywood,35.737,-83.180,w;NC,Henderson,35.356,-82.316,w;NC,Jackson,35.426,-83.269,w;NC,Macon,35.029,-83.365,w;NC,Madison,35.770,-82.920,w;NC,Madison,35.795,-82.740,w;NC,Madison,35.897,-82.715,w;NC,Mitchell,36.129,-82.277,w;NC,Swain,35.319,-83.440,w;NC,Transylvania,35.256,-82.818,w;NC,Yancey,35.836,-82.155,w;NC,Yancey,35.878,-82.288,w;OH,Noble,39.752,-81.428,w;OH,Scioto,38.617,-82.772,w;OH,Vinton,39.342,-82.545,w;OK,Atoka,34.515,-95.681,w;OR,Grant,44.796,-119.025,w;OR,Josephine,42.014,-123.278,w;TN,Anderson,36.135,-84.270,w;TN,Anderson,36.179,-84.237,w;TN,Carter,36.358,-82.092,w;TN,Carter,36.441,-82.124,w;TN,Cocke,35.871,-82.937,w;TN,Cocke,35.886,-83.127,w;TN,Cocke,36.097,-83.209,w;TN,Cumberland,35.860,-84.940,w;TN,Cumberland,35.917,-84.838,w;TN,Franklin,35.025,-86.217,w;TN,Greene,36.032,-82.720,w;TN,Greene,36.105,-83.024,w;TN,Grundy,35.313,-85.692,w;TN,Humphreys,35.940,-87.796,w;TN,Morgan,36.063,-84.382,w;TN,Morgan,36.106,-84.494,w;TN,Morgan,36.131,-84.551,w;TN,Polk,35.034,-84.517,w;TN,Polk,35.055,-84.504,w;TN,Roane,35.812,-84.760,w;TN,Scott,36.359,-84.548,w;TN,Scott,36.378,-84.533,w;TN,Sullivan,36.539,-81.948,w;TN,Unicoi,36.065,-82.485,w;TN,Wayne,35.476,-87.811,w;VA,Buchanan,37.179,-82.102,w;VA,Buchanan,37.224,-81.945,w;VA,Buchanan,37.227,-82.203,w;VA,Dickenson,37.000,-82.272,w;VA,Dickenson,37.028,-82.405,w;VA,Grayson,36.678,-81.136,w;VA,Lee,36.821,-82.893,w;VA,Scott,36.622,-82.401,w;VA,Smyth,36.932,-81.685,w;VA,Tazewell,37.111,-81.389,w;VA,Tazewell,37.150,-81.836,w;VA,Tazewell,37.273,-81.416,w;VA,Warren,38.836,-78.194,w;VA,Washington,36.837,-82.086,w;WV,Gilmer,39.008,-80.854,w;WV,Greenbrier,38.066,-80.475,w;WV,Jackson,39.041,-81.737,;WV,Kanawha,38.260,-81.299,w;WV,Mingo,37.656,-82.146,w;WV,Mingo,37.820,-82.231,w;WV,Raleigh,37.900,-81.478,w;WV,Randolph,38.918,-79.666,w;WV,Wyoming,37.657,-81.467,w
+Low Gap Appalachian Trail Shelter|TN,Carter,36.113,-82.066,
+Low Gap Branch Number Two Impoundment|WV,Wyoming,37.755,-81.556,l
+Low Gap Branch Prospect Number One|TN,Lewis,35.601,-87.439,n
+Low Gap Branch Prospect Number Two|TN,Lewis,35.586,-87.417,n
+Low Gap Branch Two Impoundment Dam|WV,Wyoming,37.755,-81.556,d
+Low Gap Camp|CA,Mendocino,39.957,-123.948,
+Low Gap Campground|TN,Carter,36.441,-82.125,;TN,Sullivan,36.440,-82.125,
+Low Gap Campsite|CA,Trinity,41.048,-123.080,
+Low Gap Cemetery|AL,St. Clair,33.714,-86.439,g;AR,Newton,36.004,-93.312,g;AR,Van Buren,35.595,-92.649,g;OH,Monroe,39.607,-81.159,g;WV,Wetzel,39.638,-80.572,g
+Low Gap Church|AR,Franklin,35.573,-93.785,c;AR,Van Buren,35.598,-92.633,c;AR,Washington,35.896,-94.084,c;KY,Lawrence,38.051,-82.792,cx;MO,Carroll,39.524,-93.702,c;NC,Ashe,36.403,-81.355,c;NC,Ashe,36.493,-81.551,c;OH,Monroe,39.608,-81.158,c;TN,Scott,36.390,-84.531,c;WV,Summers,37.576,-80.857,c;WV,Summers,37.749,-80.890,c;WV,Tyler,39.384,-80.801,c;WV,Wetzel,39.635,-80.573,c
+Low Gap Elementary School|NC,Surry,36.529,-80.868,s
+Low Gap Mountain|AR,Van Buren,35.508,-92.328,m;OK,Sequoyah,35.616,-94.599,m
+Low Gap Pass|WA,Grant,46.970,-119.761,w
+Low Gap Point|TN,Marion,35.205,-85.606,
+Low Gap Pumping Station|WA,Grant,46.947,-119.653,
+Low Gap Regional Park|CA,Mendocino,39.162,-123.230,p
+Low Gap School|AR,Newton,36.004,-93.313,sx;IL,Union,37.582,-89.088,sx;KY,Johnson,37.869,-82.943,s;KY,Magoffin,37.779,-83.138,sx;MO,Pulaski,37.788,-92.052,x;OH,Coshocton,40.244,-81.632,sx;VA,Lee,36.692,-83.205,s;VA,Wythe,36.878,-80.756,sx;WV,Gilmer,38.895,-80.745,sx;WV,Gilmer,39.008,-80.854,sx;WV,Kanawha,38.260,-81.299,sx;WV,McDowell,37.369,-81.762,sx;WV,Mercer,37.395,-81.093,sx;WV,Raleigh,37.600,-81.169,sx;WV,Raleigh,37.608,-81.133,sx;WV,Ritchie,39.212,-81.125,sx;WV,Summers,37.572,-80.846,sx;WV,Tyler,39.384,-80.801,sx;WV,Tyler,39.531,-80.991,sx;WV,Upshur,39.029,-80.107,sx
+Low Gap Station|CA,Mendocino,39.796,-122.941,
+Low Gap Trail|CA,Siskiyou,42.023,-123.273,t;TN,Polk,35.038,-84.521,t
+Low Gap United Baptist Church|KY,Johnson,37.861,-82.944,c
+Low Gap United Methodist Church|AL,St. Clair,33.713,-86.438,c
+Low Gap Wildlife Club Dam|NC,Surry,36.475,-80.891,d
+Low Gap Wildlife Pond|NC,Surry,36.475,-80.891,l
+Low Head Weir Dam|TX,Gregg,32.480,-94.804,d
+Low Head Weir Reservoir|TX,Gregg,32.480,-94.804,l
+Low Heywood School|CT,Fairfield,41.062,-73.514,s
+Low Hills|UT,Millard,39.323,-112.119,m
+Low Island|MN,Cass,46.981,-93.948,i;NY,Nassau,40.627,-73.503,i;WA,San Juan,48.543,-123.165,i;WA,San Juan,48.589,-123.025,i
+Low Key|FL,Monroe,25.050,-80.580,i
+Low Knob|KY,Estill,37.748,-83.964,m;PA,Pike,41.313,-75.121,m
+Low Lake|FL,Suwannee,30.221,-82.836,l;MI,Kent,43.154,-85.656,l;MN,St. Louis,47.976,-91.822,l;WI,Langlade,45.308,-89.117,l
+Low Lease Mine|NM,Cibola,35.085,-107.994,n
+Low Lot Cemetery|GA,Taliaferro,33.535,-82.975,g
+Low Memorial Library|NY,New York,40.808,-73.962,
+Low Moor|IA,Clinton,41.802,-90.356,
+Low Moor Presbyterian Church|VA,Alleghany,37.790,-79.876,c
+Low Moor Volunteer Fire Department|IA,Clinton,41.799,-90.356,
+Low Mosley Chapel Baptist Church Cemetery|GA,Morgan,33.588,-83.601,g
+Low Mountain|AZ,La Paz,33.948,-113.516,m;AZ,Mohave,36.835,-113.727,m;AZ,Navajo,35.973,-110.053,m;CA,Trinity,40.180,-123.196,m;WA,King,47.435,-121.469,m
+Low Mountain Airport|AZ,Navajo,35.949,-110.122,ax
+Low Mountain Boarding School|AZ,Navajo,35.940,-110.113,s
+Low Mountain Reservoir|AZ,Mohave,36.838,-113.714,l
+Low Notch|NC,Alleghany,36.433,-81.163,w
+Low Notch Gap|NC,Transylvania,35.230,-82.838,w
+Low Park|CA,Riverside,33.947,-117.401,p;CT,Fairfield,41.178,-73.132,p
+Low Pass|ID,Washington,44.293,-116.348,w;MT,Deer Lodge,46.203,-113.187,w;MT,Madison,45.585,-112.130,w;OR,Lane,44.189,-123.482,w;UT,Wasatch,40.417,-111.089,w;UT,Washington,37.445,-113.314,w;WA,Whatcom,48.963,-121.646,w
+Low Pass Airport|OK,McClain,35.290,-97.665,a
+Low Pass Lake|ID,Elmore,43.946,-115.050,l
+Low Place|WV,Randolph,38.758,-79.604,w
+Low Point|NY,Dutchess,41.554,-73.970,;VA,Surry,37.205,-77.021,;VA,Westmoreland,38.205,-76.991,;WA,Clallam,48.161,-123.827,;WA,San Juan,48.484,-123.008,
+Low Point Dam|VA,Surry,37.200,-77.028,d
+Low Point Millpond|VA,Surry,37.200,-77.028,l
+Low Pond|MA,Worcester,42.050,-71.892,l
+Low Pressure Bridge|AL,Winston,34.240,-87.384,rx
+Low Railroad Station|KY,Harlan,36.764,-83.394,x
+Low Reservoir|CO,Montezuma,37.596,-108.199,l;WY,Carbon,41.401,-107.130,l
+Low Rock|CA,Del Norte,41.933,-124.224,i;FL,Hernando,28.462,-82.720,i
+Low Saddle|ID,Idaho,45.498,-116.508,w;MT,Ravalli,45.867,-113.993,
+Low Saddle Trail|WA,Asotin,46.087,-117.483,t
+Low School|IL,Cook,41.773,-87.646,s
+Low Spur|UT,Emery,38.484,-110.086,
+Low Tank|AZ,Coconino,34.981,-111.401,l
+Low Tide Mine|CO,Gunnison,39.039,-107.085,n
+Low Valley Farm|WI,Door,44.895,-87.278,
+Low Valley School|WI,Oconto,45.009,-88.107,sx
+Low Vision Clinic|MT,Lewis and Clark,46.588,-112.005,h
+Low Water Bridge|LA,Madison,32.281,-91.433,r
+Low Water Dam Public Use Area|OK,Mayes,36.221,-95.244,p
+Low Wood School|CA,Siskiyou,41.959,-122.434,sx
+Low and Heywood School|CT,Fairfield,41.024,-73.525,sx
+Low's Chapel Cemetery|TX,Sabine,31.428,-93.757,g
+Lowami Hart Woods Park|OR,Washington,45.468,-122.832,p
+Lowary Lake|MT,Carbon,45.156,-109.794,l
+Lowary Mine|NV,Washoe,39.904,-119.675,n
+Lowary Peak|MT,Lake,47.313,-113.901,m
+Lowber Volunteer Fire Company|PA,Westmoreland,40.245,-79.772,
+Lowboy Mine|NV,Lander,39.415,-116.977,n
+Lowcille United Methodist Church|NY,Lewis,43.788,-75.491,c
+Lowcountry Day School|SC,Georgetown,33.437,-79.137,s
+Lowcountry Outpatient Surgery Center|SC,Dorchester,32.961,-80.160,h
+Lowcountry Regional Airport|SC,Colleton,32.918,-80.639,a
+Lowcountry Regional Industrial Park|SC,Hampton,32.746,-80.947,
+Lowdell Cemetery|WV,Wood,39.051,-81.593,g
+Lowden|IA,Cedar,41.856,-90.927,
+Lowden Cemetery|IA,Cedar,41.866,-90.929,g
+Lowden Community Center|NV,Clark,36.129,-115.142,
+Lowden Elementary School|OH,Cuyahoga,41.541,-81.533,s
+Lowden Emergency Rescue|IA,Cedar,41.857,-90.927,
+Lowden Family Medical Clinic|IA,Cedar,41.858,-90.928,h
+Lowden Fire Department|IA,Cedar,41.857,-90.927,
+Lowden Hall|IL,DeKalb,41.934,-88.764,
+Lowden Mountain|SD,Pennington,43.976,-103.616,m
+Lowden Park|CA,Trinity,40.732,-122.933,p
+Lowden Public Library|IA,Cedar,41.858,-90.928,
+Lowden Quarry|IA,Cedar,41.853,-90.968,n
+Lowden Ranch|CA,Trinity,40.690,-122.856,
+Lowden School|AR,Mississippi,35.814,-90.035,sx;CA,Siskiyou,41.845,-123.204,sx
+Lowden State Park|IL,Ogle,42.032,-89.326,p
+Lowdens Cabin|CA,Siskiyou,41.952,-123.077,
+Lowder Baseball Field|CA,San Bernardino,34.145,-117.567,p
+Lowder Cemetery|AR,Conway,35.400,-92.697,g;AR,Van Buren,35.478,-92.773,g;IL,Pike,39.550,-90.834,g;IN,Lawrence,38.962,-86.645,g
+Lowder Mountain|OR,Lane,44.071,-122.126,m
+Lowdermild Hill|CO,Larimer,40.309,-105.393,m
+Lowdermilk Pit|NM,Bernalillo,35.033,-106.376,n
+Lowdice Church|GA,Monroe,33.174,-83.965,c
+Lowdon Track and Field Complex|TX,Tarrant,32.703,-97.374,p
+Lowe 2427 Dam|CA,Sonoma,38.625,-122.753,d
+Lowe AHP Airport|AL,Dale,31.350,-85.750,a
+Lowe Airport|KY,Trigg,36.863,-87.790,a
+Lowe Airstrip|CO,Fremont,38.398,-105.621,a
+Lowe Art Gallery|FL,Miami-Dade,25.719,-80.276,;NY,Onondaga,43.037,-76.132,
+Lowe Art Museum|FL,Miami-Dade,25.719,-80.276,
+Lowe Avenue Presbyterian Church|NE,Douglas,41.270,-95.973,c
+Lowe Bend Cemetery|TN,Hickman,35.813,-87.602,g
+Lowe Bend Church|TN,Hickman,35.815,-87.611,c
+Lowe Bend School|TN,Hickman,35.815,-87.611,sx
+Lowe Bridge|IL,White,38.109,-88.153,r
+Lowe Camp|CO,Archuleta,37.090,-106.694,
+Lowe Cemetery|AR,Garland,34.510,-93.285,g;AR,Lincoln,34.067,-91.675,g;GA,Crawford,32.733,-84.006,g;GA,Lee,31.675,-84.134,g;GA,Pulaski,32.225,-83.360,g;IN,Johnson,39.582,-86.220,g;KY,Pike,37.683,-82.520,g;KY,Rowan,38.190,-83.250,g;KY,Wayne,36.634,-84.886,g;LA,Caldwell,31.960,-92.119,g;ME,Waldo,44.606,-68.976,g;MI,Clinton,43.068,-84.635,g;MI,Lenawee,41.779,-84.035,g;MS,Copiah,31.760,-90.145,g;MS,Madison,32.564,-90.203,g;TN,Anderson,36.127,-84.384,g;TN,Hickman,35.869,-87.669,g;TN,Rutherford,35.737,-86.268,g;TN,Rutherford,35.747,-86.282,g;TN,Rutherford,35.751,-86.277,g;TN,Scott,36.276,-84.375,g;TX,Sabine,31.160,-93.964,g;TX,Sabine,31.160,-93.964,p;VA,Russell,37.095,-82.007,g;VA,Tazewell,37.156,-81.771,g;WV,Logan,37.802,-81.800,g;WV,McDowell,37.466,-81.948,g;WV,Roane,38.618,-81.510,g;WV,Wetzel,39.544,-80.665,g
+Lowe Chiropractic Clinic|IA,Madison,41.335,-94.015,h
+Lowe Church|AL,Madison,34.735,-86.655,c;MI,Clinton,43.068,-84.630,c
+Lowe Cove|ME,Washington,45.113,-67.139,b
+Lowe Creek Pit|OR,Clackamas,44.970,-121.959,n
+Lowe Creek Pond|WI,Jackson,44.360,-91.025,l
+Lowe Creek State Wildlife Area|WI,Jackson,44.361,-91.027,p
+Lowe Creek Trail|OR,Clackamas,44.941,-121.929,t
+Lowe Elementary School|KY,Jefferson,38.245,-85.592,s
+Lowe Ferry|TN,Knox,35.852,-84.082,x
+Lowe Gap|TN,Bledsoe,35.711,-85.007,w;TN,Campbell,36.235,-84.374,w
+Lowe Hall|NY,Nassau,40.713,-73.601,
+Lowe House Office Building|MD,Anne Arundel,38.980,-76.492,
+Lowe Industrial Park|AL,Madison,34.667,-86.745,
+Lowe Island|MA,Essex,42.654,-70.776,i
+Lowe Lake|AR,Arkansas,34.161,-91.324,l;GA,Jones,33.048,-83.592,l;KY,Graves,36.859,-88.762,l;MI,Ingham,42.499,-84.172,l;NM,Chaves,33.583,-104.452,l;PA,Susquehanna,41.751,-75.519,l;TX,McMullen,28.482,-98.773,l
+Lowe Lake Dam|AR,Arkansas,34.163,-91.318,d;GA,Jones,33.047,-83.593,d
+Lowe Landing Strip|KS,Logan,39.067,-101.253,ax
+Lowe Middleport Landing|OH,Meigs,38.992,-82.057,
+Lowe Mill|OR,Harney,43.803,-118.845,
+Lowe Mound|IL,Marion,38.791,-88.970,m
+Lowe Mountain|MS,Panola,34.310,-89.721,m;NC,Alexander,36.007,-81.205,m;NC,Randolph,35.668,-79.941,m;TN,Scott,36.290,-84.516,m
+Lowe Park|IL,Cook,41.799,-87.641,p
+Lowe Peak|UT,Utah,40.426,-112.199,m
+Lowe Playground|MA,Worcester,42.588,-71.803,p;OH,Cuyahoga,41.425,-81.704,p
+Lowe Point|ME,Sagadahoc,43.851,-69.725,
+Lowe Pond|MA,Essex,42.676,-70.986,l;NY,Chemung,42.146,-76.912,l
+Lowe Pond Outlet Dam|MA,Essex,42.673,-70.979,d
+Lowe Pool|IA,Kossuth,43.238,-94.156,l
+Lowe Prospect|TN,Johnson,36.427,-81.927,n
+Lowe Public Library|WV,Harrison,39.396,-80.301,
+Lowe Ranch|NE,Cherry,42.121,-100.375,;NE,Cherry,42.253,-101.980,;NE,Grant,41.763,-101.988,;NE,Grant,41.819,-101.797,;NM,Chaves,33.195,-104.484,;NM,Eddy,32.173,-104.501,x;OR,Grant,44.199,-119.097,
+Lowe Reservoir|OR,Malheur,43.719,-117.355,l
+Lowe School|IL,McHenry,42.191,-88.287,sx;IL,Moultrie,39.598,-88.611,s;IN,Orange,38.442,-86.551,s;KY,Pike,37.695,-82.359,sx;MA,Middlesex,42.396,-71.120,s;MO,Vernon,37.909,-94.140,sx;WV,Marion,39.417,-80.215,sx;WV,Marshall,39.871,-80.594,sx
+Lowe State Wildlife Management Area|MN,Hubbard,46.812,-95.159,p
+Lowe Tank|NM,Eddy,32.153,-104.477,l
+Lowe Townhall|IL,Moultrie,39.717,-88.530,
+Lowe Windmill|TX,Winkler,31.786,-103.058,
+Lowe and Brown Cemetery|TN,Anderson,36.147,-84.244,g
+Lowe's Grove Magnet Middle School of Technology|NC,Durham,35.905,-78.891,s
+Lowe-Daniel Cemetery|TN,Rutherford,35.740,-86.269,g
+Lowell - Adams Volunteer Fire Rescue Department|OH,Washington,39.527,-81.506,
+Lowell Airport|IN,Lake,41.234,-87.508,a
+Lowell Area Fire Department - Look Memorial Fire Station|MI,Kent,42.930,-85.342,
+Lowell Area Historical Museum|MI,Kent,42.934,-85.342,
+Lowell Avenue Church|KY,Taylor,37.353,-85.339,c
+Lowell Avenue Elementary School|IA,Page,40.767,-95.381,s
+Lowell Avenue Playground|MA,Middlesex,42.341,-71.212,p
+Lowell Baptist School|IN,Lake,41.297,-87.422,s
+Lowell Bog|ME,Piscataquis,45.072,-69.513,q
+Lowell Brandt Park|CA,Los Angeles,34.143,-117.761,p
+Lowell Brune Elementary School|KS,Wyandotte,39.131,-94.788,s
+Lowell Catholic School|MA,Middlesex,42.626,-71.331,s
+Lowell Cemetery|GA,Carroll,33.466,-85.047,g;IA,Butler,42.758,-92.635,g;IA,Henry,40.834,-91.442,g;KS,Cherokee,37.039,-94.701,g;MA,Middlesex,42.628,-71.292,g;ME,Cumberland,43.721,-70.541,g;ME,Franklin,44.574,-70.089,g;ME,Franklin,44.629,-70.109,g;ME,Lincoln,44.066,-69.710,g;ME,Oxford,44.012,-70.779,g;ME,Oxford,44.260,-70.337,g;ME,Penobscot,45.193,-68.469,g;OH,Seneca,41.213,-83.047,g;TN,Bedford,35.535,-86.591,g;TX,Erath,32.254,-98.473,g
+Lowell City Airport|MI,Kent,42.954,-85.345,a
+Lowell City Hall|MA,Middlesex,42.646,-71.314,;MI,Kent,42.935,-85.337,;OR,Lane,43.922,-122.782,
+Lowell City Park|IA,Henry,40.829,-91.436,p
+Lowell Commercial Historic District|IN,Lake,41.292,-87.421,p
+Lowell Community Charter School|MA,Middlesex,42.642,-71.311,s
+Lowell Community Church|WA,Snohomish,47.950,-122.195,c
+Lowell Correctional Institution|FL,Marion,29.311,-82.200,
+Lowell Correctional Institution reception station|FL,Marion,29.314,-82.201,
+Lowell Court|MA,Middlesex,42.359,-71.092,
+Lowell Cove|ME,Cumberland,43.755,-69.977,b
+Lowell Covered Bridge|OR,Lane,43.910,-122.780,r
+Lowell Dam|KS,Cherokee,39.048,-95.730,d;ME,Penobscot,45.367,-68.092,d;WI,Dodge,43.340,-88.818,d
+Lowell Damon House Museum|WI,Milwaukee,43.058,-88.008,
+Lowell Davies Theater|CA,San Diego,32.733,-117.152,
+Lowell Elementary School|AR,Benton,36.258,-94.135,s;AZ,Maricopa,33.408,-111.811,s;AZ,Maricopa,33.436,-112.076,s;CA,Fresno,36.745,-119.796,s;CA,Los Angeles,33.765,-118.132,s;CA,Santa Clara,37.329,-121.878,s;CA,Santa Clara,37.350,-121.893,s;IA,Black Hawk,42.485,-92.332,s;ID,Ada,43.634,-116.224,s;IL,Cook,41.907,-87.710,s;IL,DuPage,41.863,-88.093,s;IN,Gibson,38.354,-87.571,s;IN,Marion,39.741,-86.050,s;KS,Cowley,37.235,-96.995,s;KS,Montgomery,37.035,-95.609,s;KS,Saline,38.819,-97.611,s;MN,Crow Wing,46.366,-94.185,s;NC,Gaston,35.280,-81.091,s;NJ,Bergen,40.896,-74.022,s;NM,Bernalillo,35.063,-106.628,s;OH,Allen,40.738,-84.125,s;OH,Lorain,41.441,-82.129,s;OH,Seneca,41.163,-83.415,s;OH,Shelby,40.278,-84.154,s;OH,Washington,39.531,-81.508,s;SD,Minnehaha,43.537,-96.736,s;TX,Bexar,29.395,-98.538,s;WA,King,47.625,-122.318,s;WA,Pierce,47.268,-122.466,s;WA,Snohomish,47.951,-122.202,s;WA,Whatcom,48.724,-122.499,s;WI,Dane,43.093,-89.340,s;WI,Dodge,43.337,-88.814,s;WI,Milwaukee,42.965,-87.938,s;WI,Waukesha,43.015,-88.259,s
+Lowell Fairgrounds|MI,Kent,42.931,-85.340,
+Lowell Family Medical Center|MI,Kent,42.931,-85.365,h
+Lowell Field|GA,Sumter,32.058,-84.291,a
+Lowell Fire Department|MI,Kent,42.847,-85.342,;WI,Dodge,43.340,-88.821,
+Lowell Fire Department Station 1|AR,Benton,36.257,-94.133,;MA,Middlesex,42.631,-71.309,
+Lowell Fire Department Station 10|MA,Middlesex,42.642,-71.362,
+Lowell Fire Department Station 11|MA,Middlesex,42.632,-71.301,
+Lowell Fire Department Station 2|MA,Middlesex,42.638,-71.323,
+Lowell Fire Department Station 3 Headquarters|MA,Middlesex,42.647,-71.314,
+Lowell Fire Department Station 4|MA,Middlesex,42.643,-71.301,
+Lowell Fire Department Station 6|MA,Middlesex,42.656,-71.311,
+Lowell Fire Department Station 7|MA,Middlesex,42.632,-71.334,
+Lowell First Baptist Church|IA,Henry,40.831,-91.437,c
+Lowell First United Methodist Church|MI,Kent,42.936,-85.332,c
+Lowell Friends Church|KS,Cherokee,37.049,-94.700,c
+Lowell Gas Light Building|MA,Middlesex,42.645,-71.312,
+Lowell General Hospital|MA,Middlesex,42.648,-71.342,h
+Lowell General Hospital - Saints Campus|MA,Middlesex,42.646,-71.301,h
+Lowell General Hospital Health Sciences Library|MA,Middlesex,42.647,-71.342,
+Lowell Graded School|VT,Orleans,44.805,-72.449,s
+Lowell Green Recreation Area|GA,Walker,34.709,-85.299,p
+Lowell H Maxham School|MA,Bristol,41.895,-71.111,s
+Lowell H Smith Elementary School|AZ,Pima,32.182,-110.870,s
+Lowell Hall|MI,Jackson,42.208,-84.556,;WI,Dane,43.076,-89.396,
+Lowell Hebrew Community Center|MA,Middlesex,42.636,-71.335,c
+Lowell Hendren Orchards|NC,Wilkes,36.067,-81.111,
+Lowell Heritage State Park Information Center|MA,Middlesex,42.645,-71.312,
+Lowell High School|CA,Orange,33.923,-117.983,s;CA,San Francisco,37.730,-122.483,s;MA,Middlesex,42.647,-71.312,s;OR,Lane,43.917,-122.781,s
+Lowell Hill|CA,Nevada,39.266,-120.796,;ME,Aroostook,46.294,-67.836,m;ME,Franklin,45.531,-70.656,m
+Lowell Historic Preservation Commission|MA,Middlesex,42.645,-71.312,
+Lowell Historical Marker|NE,Buffalo,40.700,-98.850,p;NE,Kearney,40.648,-98.847,p
+Lowell Historical Society|MA,Middlesex,42.648,-71.307,
+Lowell Holly Reservation|MA,Barnstable,41.670,-70.487,p
+Lowell House|MA,Middlesex,42.371,-71.118,
+Lowell Industrial Park|MA,Middlesex,42.617,-71.323,
+Lowell Island|ME,Penobscot,45.274,-68.722,i
+Lowell Junction|MO,Butler,36.770,-90.254,
+Lowell Junior High School|AZ,Cochise,31.429,-109.891,s;MI,Genesee,43.045,-83.663,s;MI,Wayne,42.349,-83.418,s;TX,Bexar,29.396,-98.538,s
+Lowell Lake|ME,Penobscot,45.367,-68.092,l;ME,Penobscot,45.376,-68.093,l;VT,Windham,43.226,-72.762,l
+Lowell Lake Cemetery|VT,Windham,43.222,-72.764,g
+Lowell Lake Dam|VT,Windham,43.223,-72.765,d
+Lowell Law Library|MA,Middlesex,42.638,-71.308,
+Lowell Lecture Hall|MA,Middlesex,42.377,-71.115,
+Lowell Locks|MA,Middlesex,42.644,-71.306,d
+Lowell Lundstrom Heartland Student Life Center|ND,Dickey,46.001,-98.518,s
+Lowell Manufacturing Company|MA,Middlesex,42.645,-71.312,
+Lowell Manufacturing Company Agents House|MA,Middlesex,42.651,-71.316,
+Lowell Memorial Auditorium|MA,Middlesex,42.645,-71.304,
+Lowell Memorial Cemetery|IN,Lake,41.291,-87.408,g
+Lowell Methodist Church|GA,Carroll,33.467,-85.047,c
+Lowell Middle School|IN,Lake,41.298,-87.418,s;MI,Kent,42.939,-85.349,s
+Lowell Middlesex Academy|MA,Middlesex,42.645,-71.302,s
+Lowell Millpond|WI,Dodge,43.340,-88.819,l
+Lowell Mine|CO,Teller,38.719,-105.141,n
+Lowell Mountain|OR,Lane,43.961,-122.209,m
+Lowell Municipal Court|OR,Lane,43.922,-122.782,
+Lowell Municipal Forest|VT,Orleans,44.773,-72.388,o
+Lowell National Historic Park Offices|MA,Middlesex,42.646,-71.311,
+Lowell National Historic Park Visitor Center|MA,Middlesex,42.644,-71.313,
+Lowell National Historical Park|MA,Middlesex,42.639,-71.320,p
+Lowell National Historical Park Headquarters|MA,Middlesex,42.645,-71.310,
+Lowell Observatory|AZ,Coconino,35.203,-111.665,
+Lowell Park|CA,Kern,35.362,-119.010,p;IL,Lee,41.892,-89.489,p;MA,Barnstable,41.625,-70.435,p;MA,Middlesex,42.356,-71.209,p;MA,Middlesex,42.376,-71.140,p;MI,Midland,43.637,-84.221,p;MN,Washington,45.059,-92.805,p;OR,Lane,43.921,-122.796,u;WA,Whatcom,48.727,-122.496,p;WI,Waukesha,43.015,-88.263,p
+Lowell Park Boat Ramp|OR,Lane,43.921,-122.797,
+Lowell Pierce Dam|MO,Atchison,40.320,-95.482,d
+Lowell Plain|VT,Orleans,44.801,-72.447,
+Lowell Playground|MA,Middlesex,42.373,-71.222,
+Lowell Point|WA,Island,48.121,-122.490,
+Lowell Police Department|AR,Benton,36.257,-94.133,;IN,Lake,41.291,-87.408,;MA,Middlesex,42.647,-71.314,;MI,Kent,42.935,-85.337,;WI,Dodge,43.340,-88.821,
+Lowell Preschool|KS,Wyandotte,39.110,-94.637,s
+Lowell Public Library|IN,Lake,41.294,-87.419,
+Lowell Public School|IL,Coles,39.479,-88.369,sx;IL,Madison,38.891,-90.161,sx;WI,Wood,44.392,-89.834,sx
+Lowell Quarry|IN,Lake,41.241,-87.447,n
+Lowell Railroad Station|KY,Garrard,37.615,-84.427,x
+Lowell Ranch|AZ,Santa Cruz,31.491,-111.058,
+Lowell Renewed Baptist Church|MA,Middlesex,42.638,-71.320,c
+Lowell Rescue and Emergency Medical Service|MA,Middlesex,42.632,-71.287,
+Lowell Reservoir|KS,Cherokee,37.055,-94.702,l;MA,Middlesex,42.652,-71.295,l
+Lowell Reservoir Dam|MA,Middlesex,42.650,-71.295,d
+Lowell Rock|ME,Knox,44.163,-69.060,i
+Lowell School|CA,Los Angeles,33.938,-117.977,s;CA,Orange,33.739,-117.877,s;CA,Stanislaus,37.551,-120.844,sx;CO,Arapahoe,39.648,-104.982,sx;CO,Mesa,39.070,-108.561,s;DC,District of Columbia,38.985,-77.038,s;IA,Boone,42.071,-93.874,s;IA,Woodbury,42.518,-96.387,s;IL,Stark,41.208,-89.859,sx;IL,Woodford,40.792,-89.331,sx;KS,Sedgwick,37.692,-97.308,s;KS,Wyandotte,39.110,-94.637,sx;KY,Garrard,37.609,-84.426,sx;KY,Jefferson,38.188,-85.749,s;KY,Jefferson,38.257,-85.776,s;MA,Middlesex,42.377,-71.183,s;ME,Sagadahoc,43.924,-69.860,sx;MN,Hennepin,45.003,-93.305,s;MN,St. Louis,46.801,-92.138,s;MO,Jackson,39.079,-94.595,sx;MO,Lawrence,36.983,-93.720,sx;MO,St. Louis (city),38.677,-90.210,s;MT,Cascade,47.511,-111.253,sx;MT,Missoula,46.880,-114.009,s;MT,Sheridan,48.665,-104.253,sx;NY,Queens,40.771,-73.786,s;OK,Tulsa,36.167,-95.975,s;PA,Allegheny,40.396,-79.877,s;PA,Blair,40.510,-78.382,s;SD,Yankton,43.154,-97.347,s;WI,Barron,45.229,-91.635,sx;WI,Calumet,43.979,-88.062,sx;WI,Kewaunee,44.589,-87.714,sx;WI,Manitowoc,44.122,-87.902,sx;WY,Sweetwater,41.595,-109.211,s
+Lowell School Number 51|IN,Marion,39.801,-86.107,s
+Lowell Scott Middle School|ID,Ada,43.649,-116.352,s
+Lowell Senior High School|IN,Lake,41.288,-87.426,s;MI,Kent,42.957,-85.373,s
+Lowell Service Center|OR,Lane,43.917,-122.778,
+Lowell Smith Jr Airport|TX,Johnson,32.231,-97.380,a
+Lowell Southern Baptist Church|IN,Lake,41.293,-87.420,c
+Lowell Sprick Lake|MO,Warren,38.804,-91.146,l
+Lowell Square|MA,Suffolk,42.364,-71.063,p
+Lowell State Game Area|MI,Ionia,42.958,-85.310,p
+Lowell State Park|OR,Lane,43.922,-122.797,p
+Lowell Station|MA,Middlesex,42.636,-71.315,;MI,Kent,42.933,-85.343,;OH,Washington,39.524,-81.510,x
+Lowell Street Park|CO,Adams,39.797,-105.034,p;WI,Dane,42.912,-89.223,p
+Lowell Street School|MA,Middlesex,42.531,-71.117,s
+Lowell Street United Methodist Church|SC,Greenwood,34.192,-82.171,c
+Lowell Tank|AZ,Coconino,35.205,-111.686,l
+Lowell Thomas Communications Center|NY,Dutchess,41.723,-73.933,
+Lowell United Church of Christ|OH,Stark,40.801,-81.400,c
+Lowell Volunteer Fire Department|IN,Lake,41.291,-87.408,;NC,Gaston,35.265,-81.101,;VT,Orleans,44.801,-72.448,
+Lowell Volunteer Fire Protection District Station 1|OR,Lane,43.923,-122.782,
+Lowell Volunteer Fire Protection District Station 2|OR,Lane,43.961,-122.817,
+Lowell Wastewater Treatment Facility|OR,Lane,43.915,-122.783,
+Lowell Water Treatment|OR,Lane,43.921,-122.777,
+Lowell-Dracut State Forest|MA,Middlesex,42.658,-71.362,p;MA,Middlesex,42.661,-71.369,o
+Lowell-Longfellow School|IL,Cook,41.605,-87.650,s
+Lowells|AZ,Santa Cruz,31.531,-110.771,x
+Lowells Bridge|AL,Baldwin,30.507,-87.808,rx
+Lowells Landing|IN,Washington,38.445,-86.260,ax
+Lowellville Cemetery|OH,Mahoning,41.044,-80.536,g
+Lowellville City Hall|OH,Mahoning,41.037,-80.535,
+Lowellville Fire Department Station 31|OH,Mahoning,41.035,-80.537,
+Lowellville Fire Department Station 32|OH,Mahoning,41.037,-80.535,
+Lowellville United Methodist Church|OH,Mahoning,41.040,-80.540,c
+Lowellville Village Police Department|OH,Mahoning,41.037,-80.535,
+Lowens Cemetery|IA,Montgomery,41.053,-95.376,g
+Lower 3 Mile Tank|NM,Otero,32.912,-105.514,l
+Lower 7 Group Structure Number 1 Dam|MN,Goodhue,44.343,-92.717,d
+Lower 7 Group Structure Number 2 Dam|MN,Goodhue,44.345,-92.722,d
+Lower Abrevadero Tank|NM,Rio Arriba,36.472,-106.025,l
+Lower Addis Run School|WV,Ritchie,39.186,-81.148,sx
+Lower Aden School|IL,Hamilton,38.234,-88.435,sx
+Lower Aero Lake|MT,Park,45.109,-109.863,l
+Lower Aetna Lake|NJ,Burlington,39.860,-74.801,l
+Lower Aetna Lake Dam|NJ,Burlington,39.863,-74.803,d
+Lower Agua Tank|NM,San Miguel,35.242,-105.522,l
+Lower Aimer Lake|WI,Vilas,46.232,-89.657,l
+Lower Alabama|NV,Elko,41.663,-114.725,x
+Lower Alamar Campground|CA,Santa Barbara,34.633,-119.586,
+Lower Alamo Tank|AZ,Santa Cruz,31.381,-111.001,l
+Lower Alamos Prospect|NM,Rio Arriba,36.396,-106.024,n
+Lower Alder Springs Forest Camp|OR,Lane,44.177,-121.916,x
+Lower Alexander Lake|GA,Rockdale,33.635,-84.147,l
+Lower Alexander Lake Dam|GA,Rockdale,33.637,-84.145,d
+Lower Alford Dam|PA,Susquehanna,41.807,-75.773,d
+Lower Alford Pond|PA,Susquehanna,41.814,-75.775,l
+Lower Alice E Mine|MT,Park,45.031,-109.925,n
+Lower Alkali School|SD,Meade,44.387,-103.126,s
+Lower Allen Community Park|PA,Cumberland,40.170,-76.916,p
+Lower Allen Pond|ME,Hancock,44.946,-68.140,l
+Lower Allen Shopping Center|PA,Cumberland,40.231,-76.919,
+Lower Allen Township Fire Department Station 12 - 1|PA,Cumberland,40.230,-76.918,
+Lower Allen Township Fire Department Station 2 - 12|PA,Cumberland,40.216,-76.957,
+Lower Alloways Creek Elementary School|NJ,Salem,39.464,-75.411,s
+Lower Alloways Creek Emergency Medical Services and Rescue Squad|NJ,Salem,39.501,-75.436,
+Lower Alloways Creek Fire and Rescue|NJ,Salem,39.507,-75.460,
+Lower Alloways Creek Fire and Rescue Company Station 2|NJ,Salem,39.473,-75.414,
+Lower Alloways Creek Police Department|NJ,Salem,39.506,-75.459,
+Lower Alpha School|ID,Valley,44.390,-116.010,
+Lower Alsace Fire Company Station 4|PA,Berks,40.343,-75.872,
+Lower Alsace Township Office|PA,Berks,40.346,-75.873,
+Lower Alsace Volunteer Ambulance|PA,Berks,40.338,-75.880,
+Lower American Wild and Scenic River|CA,Sacramento,38.574,-121.352,p
+Lower Amherst Cemetery|WI,Portage,44.434,-89.275,g
+Lower Amwell Church|NJ,Hunterdon,40.449,-74.913,c
+Lower Anacoco Dam|LA,Vernon,31.092,-93.349,d
+Lower Anderson Meadows|MT,Beaverhead,45.554,-113.146,q
+Lower Andrews Windmill|NM,Harding,35.539,-103.681,
+Lower Angel Lake|NC,Forsyth,36.117,-80.128,l
+Lower Angel Lake Dam|NC,Forsyth,36.117,-80.128,d
+Lower Ansonia Reservoir|CT,New Haven,41.320,-73.073,l
+Lower Ansonia Reservoir Dam|CT,New Haven,41.320,-73.074,d
+Lower Antelope Reservoir|ID,Owyhee,42.038,-116.368,l;OR,Harney,42.882,-118.793,l
+Lower Appleton Dam|WI,Outagamie,44.260,-88.390,d
+Lower Arcadia Reservoir|ID,Fremont,44.146,-111.585,l
+Lower Arch Lake|MT,Carbon,45.165,-109.722,l
+Lower Armstrong Bridge|NC,Gaston,35.167,-81.038,r
+Lower Arrieta Tank|AZ,Pima,31.509,-111.414,l
+Lower Arrowhead Lake|GA,Floyd,34.442,-85.146,l
+Lower Arrowhead Lake Dam|GA,Floyd,34.442,-85.145,d
+Lower Arroyo Park|CA,Los Angeles,34.140,-118.167,p
+Lower Arsnicker Keys|FL,Monroe,24.921,-80.827,i
+Lower Artichoke Reservoir|MA,Essex,42.809,-70.931,l
+Lower Artichoke Reservoir Dam|MA,Essex,42.813,-70.931,d
+Lower Ash Creek Tank|AZ,Pima,31.890,-111.234,l
+Lower Ash Grove Cemetery|IL,Shelby,39.348,-88.561,g
+Lower Ash Grove Church|IL,Shelby,39.348,-88.561,c
+Lower Asuable Lake|NY,Essex,44.106,-73.834,l
+Lower Atchafalaya River|LA,St. Mary,29.462,-91.284,b
+Lower Augusta Access Area|IA,Lee,40.754,-91.254,
+Lower Augusta Volunteer Fire Company Station 7 - 1|PA,Northumberland,40.773,-76.800,
+Lower Avenue A Historic District|GA,Floyd,34.260,-85.174,p
+Lower Axtell Tank|NM,Cibola,34.639,-107.409,l
+Lower Backwater|WI,Jackson,44.403,-90.752,b
+Lower Bacon Camp|OR,Harney,42.807,-119.671,
+Lower Badger Tank|AZ,Yavapai,35.096,-113.184,l
+Lower Baer Lake|WY,Fremont,42.748,-109.093,l
+Lower Baisley-Elkhorn Mine|OR,Baker,44.847,-118.057,n
+Lower Baker Dam|MT,Fallon,46.368,-104.272,d
+Lower Baker Pond|NH,Grafton,43.894,-71.973,l
+Lower Bald Mountain Tank|AZ,Mohave,35.015,-113.410,l
+Lower Bald Mountain Trail|CA,Sonoma,38.440,-122.511,t
+Lower Ballard Pond|NH,Rockingham,42.876,-71.242,l
+Lower Balls Fork School|KY,Knott,37.372,-83.099,s
+Lower Balsam Lake|MN,Itasca,47.501,-93.353,l
+Lower Balsam Lake Dam|WI,Polk,45.448,-92.450,d
+Lower Balsam Reservoir|UT,Wayne,38.240,-111.732,l
+Lower Baltic Mine|CO,Park,39.294,-106.170,n
+Lower Bane School|WV,Marshall,39.870,-80.669,sx
+Lower Banjo Pond|MA,Essex,42.615,-70.692,l
+Lower Bank Church|NJ,Burlington,39.608,-74.557,c
+Lower Bank Volunteer Fire Company|NJ,Burlington,39.604,-74.547,
+Lower Bankhead Dam|UT,San Juan,38.295,-109.330,d
+Lower Bankhead Reservoir|UT,San Juan,38.294,-109.332,l
+Lower Bar Neck Point|MD,Talbot,38.679,-76.323,
+Lower Baraga Lake|MI,Marquette,46.669,-88.044,l
+Lower Barbero Tank|NM,San Miguel,35.355,-105.634,l
+Lower Barker Dam|UT,Garfield,37.925,-111.822,d
+Lower Barker Reservoir|UT,Garfield,37.924,-111.824,l
+Lower Barnhardt Tank|AZ,Gila,34.098,-111.368,l
+Lower Barnhart Lake|MI,Presque Isle,45.318,-84.014,l
+Lower Barrel Camp|TX,Briscoe,34.546,-101.085,
+Lower Barreras Tank|NM,Catron,33.973,-108.338,l
+Lower Barriers Ski Trail|MT,Carbon,45.187,-109.351,t
+Lower Basin|IN,Steuben,41.689,-85.024,l
+Lower Basin Creek Lake|MT,Carbon,45.150,-109.413,l
+Lower Basin Draw Reservoir|OR,Lake,42.552,-120.132,l
+Lower Basin Historic District|VA,Lynchburg (city),37.414,-79.140,p
+Lower Basin Lake|WY,Teton,44.536,-110.825,l
+Lower Basin Tank|AZ,Coconino,35.927,-111.769,l
+Lower Bass Lake|WI,Langlade,45.305,-89.191,l
+Lower Basswood Falls|MN,Lake,48.114,-91.712,f
+Lower Batch Lake|OR,Malheur,43.063,-117.366,l
+Lower Battle Creek Crossing|ID,Owyhee,42.383,-116.366,
+Lower Battle Creek Crossing Reservoir Number 1|ID,Owyhee,42.385,-116.387,l
+Lower Battle Creek School|SD,Custer,43.763,-103.007,s
+Lower Bay|ME,Cumberland,43.776,-70.518,b;ME,Oxford,44.157,-70.929,b;NJ,Monmouth,40.517,-74.050,b
+Lower Bayou Creek Site 10 Dam|OK,Love,34.028,-97.374,d
+Lower Bayou Creek Site 10 Reservoir|OK,Love,34.028,-97.374,l
+Lower Bayou Creek Site 13 Dam|OK,Love,34.022,-97.400,d
+Lower Bayou Creek Site 13 Reservoir|OK,Love,34.022,-97.400,l
+Lower Bayou Creek Site 14 Dam|OK,Love,34.015,-97.387,d
+Lower Bayou Creek Site 14 Reservoir|OK,Love,34.015,-97.387,l
+Lower Bayou Creek Site 15 Dam|OK,Love,34.007,-97.377,d
+Lower Bayou Creek Site 17 Dam|OK,Love,33.992,-97.345,d
+Lower Bayou Creek Site 17 Reservoir|OK,Love,33.992,-97.345,l
+Lower Bayou Creek Site 18 Dam|OK,Love,33.973,-97.342,d
+Lower Bayou Creek Site 18 Reservoir|OK,Love,33.973,-97.341,l
+Lower Bayou Creek Site 7 Dam|OK,Love,34.000,-97.320,d
+Lower Bayou Creek Site 7 Reservoir|OK,Love,34.000,-97.320,l
+Lower Bayou Creek Site 8 Dam|OK,Love,34.008,-97.345,d
+Lower Bayou Creek Site 8 Reservoir|OK,Love,34.007,-97.346,l
+Lower Bayou Creek Site 9 Dam|OK,Love,34.008,-97.350,d
+Lower Bayou Creek Site 9 Reservoir|OK,Love,34.008,-97.350,l
+Lower Bayou Creek Site Fifteen Reservoir|OK,Love,34.007,-97.376,l
+Lower Bayou Site Number 15 Dam|OK,Love,34.008,-97.375,d
+Lower Bayou du Large School|LA,Terrebonne,29.391,-90.801,sx
+Lower Bayview Campground|CA,Lake,39.016,-122.805,
+Lower Beach|NY,Suffolk,41.081,-72.300,e
+Lower Bear Campground|CA,Los Angeles,34.254,-117.883,;CA,Santa Barbara,34.708,-119.641,
+Lower Bear Creek School|OH,Scioto,38.925,-83.049,sx
+Lower Bear Island|PA,Lancaster,39.805,-76.307,i
+Lower Bear Lake|CA,Siskiyou,41.701,-123.580,l;ID,Idaho,46.106,-114.483,l;OH,Geauga,41.354,-81.297,l
+Lower Bear Picnic Area|AZ,Pima,32.313,-110.798,p
+Lower Bear River 97-115 Dam|CA,Amador,38.541,-120.255,d
+Lower Bear River Campground|CA,Amador,38.553,-120.250,
+Lower Bear River Reservoir|CA,Amador,38.542,-120.249,l
+Lower Bear Run School|WV,Ritchie,39.075,-81.230,sx
+Lower Bear Tank|NM,Catron,34.054,-108.269,l
+Lower Beard Number One Reservoir|CO,Eagle,39.680,-106.587,l
+Lower Beaty Windmill|CO,Las Animas,37.570,-103.586,
+Lower Beaver Lake|IA,Clinton,41.800,-90.220,l
+Lower Beaver Park|CO,Teller,38.694,-105.051,p
+Lower Beaver Pond|VA,Chesterfield,37.456,-77.567,l
+Lower Beaver Pond Dam|VA,Chesterfield,37.453,-77.568,d
+Lower Beaverdam Bay|OH,Harrison,40.354,-81.195,b
+Lower Bedground Waterhole|OR,Harney,42.905,-119.656,l
+Lower Bee Camp|CA,Monterey,36.123,-121.584,
+Lower Bee Fork School|MO,Reynolds,37.444,-91.064,sx
+Lower Beebe Lake|CA,Alpine,38.599,-120.051,l
+Lower Beech Creek School|KY,Clay,37.196,-83.709,s
+Lower Beech Fork Church|KY,Leslie,37.021,-83.393,c
+Lower Beech Pond|NH,Carroll,43.670,-71.207,l
+Lower Beech Pond Dam|NH,Carroll,43.677,-71.205,d
+Lower Beech Ridge Pond|NY,Herkimer,43.966,-74.982,l
+Lower Beef Tank|TX,Jeff Davis,30.728,-104.135,l
+Lower Belden Hill|CT,Fairfield,41.152,-73.437,m
+Lower Bell Creek Cemetery|GA,Towns,34.978,-83.741,g
+Lower Bell Creek Church|GA,Towns,34.973,-83.750,c
+Lower Bell Creek School|GA,Towns,34.973,-83.751,sx
+Lower Bell Tank|AZ,Gila,34.035,-110.808,l
+Lower Bell Town School|SC,Lancaster,34.660,-80.848,sx
+Lower Belle Prairie School|MT,Dawson,47.224,-104.556,sx
+Lower Bellota Tank|AZ,Santa Cruz,31.427,-111.087,l
+Lower Bells Canyon Dam 1|UT,Salt Lake,40.563,-111.795,d
+Lower Bells Canyon Reservoir|UT,Salt Lake,40.565,-111.796,l
+Lower Belt Cemetery|MT,Cascade,47.497,-110.898,g
+Lower Bemis Pond Dam|MA,Hampden,42.147,-72.590,d
+Lower Bench Trail|CO,Mesa,38.521,-108.660,t
+Lower Bend School|IL,Alexander,37.018,-89.306,sx;KY,Estill,37.756,-84.035,s
+Lower Bennett Dam|OR,Marion,44.797,-122.773,d
+Lower Bennett Lindsay Reservoir|UT,Wasatch,40.487,-111.264,l
+Lower Bennett Valley School|WI,Buffalo,44.487,-91.620,sx
+Lower Berkeley Wastewater Treatment Facility|SC,Berkeley,32.963,-79.950,
+Lower Berkshire Methodist Church|NJ,Morris,40.913,-74.609,c
+Lower Berkshire Valley School|NJ,Morris,40.913,-74.608,s
+Lower Berley Lake|OR,Linn,44.458,-121.877,l
+Lower Bermudian Lutheran Church Cemetery|PA,Adams,39.996,-77.044,g
+Lower Bernard Island|VA,Accomack,37.862,-75.729,i
+Lower Betty Lake|OR,Lane,43.670,-122.022,l
+Lower Beverlin Fork School|WV,Doddridge,39.410,-80.605,sx
+Lower Biddy McCarthy Mine|CA,Inyo,36.321,-116.677,n
+Lower Big Battle School|WV,Doddridge,39.362,-80.624,sx
+Lower Big Bay|NY,St. Lawrence,44.581,-75.489,b
+Lower Big Bethel Dam|VA,York,37.093,-76.415,d
+Lower Big Branch Church|VA,Buchanan,37.265,-81.993,c
+Lower Big Branch Refuse Impoundment|WV,Raleigh,37.927,-81.546,l
+Lower Big Creek Dam|CO,Jackson,40.935,-106.776,d
+Lower Big Creek Reservoir|CO,Jackson,40.935,-106.776,l
+Lower Big Creek School|WI,La Crosse,43.924,-90.921,s;WV,Lincoln,38.253,-82.126,sx
+Lower Big Fork Baptist Church|AR,Polk,34.538,-93.989,c
+Lower Big Fork Cemetery|AR,Polk,34.550,-94.001,g
+Lower Big Pine|NC,Madison,35.813,-82.792,
+Lower Big Pine School|NC,Madison,35.817,-82.785,s
+Lower Big Run School|WV,Braxton,38.795,-80.587,sx
+Lower Big Snowy Mine|MT,Cascade,46.946,-110.702,n
+Lower Big Stone Lake|MI,Osceola,43.830,-85.299,l
+Lower Big Wash Dam|UT,Beaver,38.419,-113.062,d
+Lower Big Wash Reservoir|UT,Beaver,38.420,-113.064,l
+Lower Bigler Tank|AZ,Navajo,34.716,-110.451,l
+Lower Birch Island|ME,Washington,44.531,-67.762,i
+Lower Birch Lake|MN,Isanti,45.439,-93.052,l
+Lower Birchwood Lake|PA,Pike,41.245,-74.918,l
+Lower Birchwood Lake Dam|PA,Pike,41.243,-74.920,d
+Lower Black Bar Falls|OR,Josephine,42.656,-123.731,f
+Lower Black Bayou|LA,St. Tammany,30.207,-89.646,l
+Lower Black Bear Creek Site 1 Dam|OK,Pawnee,36.362,-96.752,d
+Lower Black Bear Creek Site 1 Reservoir|OK,Pawnee,36.362,-96.752,l
+Lower Black Bear Creek Site 11 Dam|OK,Noble,36.322,-96.989,d
+Lower Black Bear Creek Site 11 Reservoir|OK,Noble,36.326,-96.987,l
+Lower Black Bear Creek Site 14 Dam|OK,Noble,36.313,-96.929,d
+Lower Black Bear Creek Site 14 Reservoir|OK,Noble,36.312,-96.930,l
+Lower Black Bear Creek Site 16 Dam|OK,Pawnee,36.302,-96.847,d
+Lower Black Bear Creek Site 16 Reservoir|OK,Pawnee,36.302,-96.847,l
+Lower Black Bear Creek Site 18 Dam|OK,Pawnee,36.270,-96.824,d
+Lower Black Bear Creek Site 18 Reservoir|OK,Pawnee,36.270,-96.824,l
+Lower Black Bear Creek Site 21 Dam|OK,Pawnee,36.255,-96.815,d
+Lower Black Bear Creek Site 21 Reservoir|OK,Pawnee,36.253,-96.815,l
+Lower Black Bear Creek Site 23 Dam|OK,Pawnee,36.292,-96.767,d
+Lower Black Bear Creek Site 23 Reservoir|OK,Pawnee,36.292,-96.767,l
+Lower Black Bear Creek Site 24 Dam|OK,Pawnee,36.272,-96.742,d
+Lower Black Bear Creek Site 24 Reservoir|OK,Pawnee,36.270,-96.742,l
+Lower Black Bear Creek Site 26 Dam|OK,Pawnee,36.270,-96.715,d
+Lower Black Bear Creek Site 26 Reservoir|OK,Pawnee,36.270,-96.715,l
+Lower Black Bear Creek Site 27 Dam|OK,Pawnee,36.337,-96.675,d
+Lower Black Bear Creek Site 27 Reservoir|OK,Pawnee,36.335,-96.676,l
+Lower Black Bear Creek Site 3 Dam|OK,Pawnee,36.383,-96.792,d
+Lower Black Bear Creek Site 3 Reservoir|OK,Pawnee,36.384,-96.792,l
+Lower Black Bear Creek Site 4 Dam|OK,Pawnee,36.387,-96.827,d
+Lower Black Bear Creek Site 4 Reservoir|OK,Pawnee,36.387,-96.827,l
+Lower Black Bear Creek Site 5 Dam|OK,Pawnee,36.352,-96.849,d
+Lower Black Bear Creek Site 5 Reservoir|OK,Pawnee,36.353,-96.848,l
+Lower Black Bear Creek Site 6 Dam|OK,Pawnee,36.368,-96.884,d
+Lower Black Bear Creek Site 6 Reservoir|OK,Pawnee,36.368,-96.884,l
+Lower Black Bear Creek Site 7 Dam|OK,Pawnee,36.380,-96.900,d
+Lower Black Bear Creek Site 7 Reservoir|OK,Pawnee,36.380,-96.902,l
+Lower Black Bear Number 17 Dam|OK,Pawnee,36.330,-96.812,d
+Lower Black Bear Number 17 Reservoir|OK,Pawnee,36.330,-96.813,l
+Lower Black Bear Site 2 Dam|OK,Pawnee,36.367,-95.775,d
+Lower Black Bear Site 2 Reservoir|OK,Pawnee,36.367,-95.775,l
+Lower Black Butte Crossing|ID,Owyhee,42.729,-115.475,
+Lower Black Canyon Campground|NM,Grant,33.183,-108.035,
+Lower Black Canyon Reservoir|OR,Malheur,43.848,-117.686,l
+Lower Black Creek Church|GA,Bryan,32.167,-81.488,c;NC,Wilson,35.641,-77.944,c
+Lower Black Diamond Mine|MT,Cascade,46.955,-110.701,n
+Lower Black Pond|ME,Oxford,45.260,-70.957,l
+Lower Blacktail Reservoir|MT,Rosebud,46.634,-107.067,l
+Lower Blacktail Reservoir Dam|MT,Rosebud,46.633,-107.071,d
+Lower Blacktail Trail|MT,Park,44.994,-110.579,t;WY,Park,44.979,-110.595,t
+Lower Blackwater Baptist Church|KY,Jackson,37.392,-83.873,c
+Lower Blackwelder Dam|CA,Yuba,39.135,-121.384,d
+Lower Blackwelder Lake|CA,Yuba,39.133,-121.385,l
+Lower Blaine Trace Enterprise Baptist Church|KY,Elliott,38.143,-82.928,c
+Lower Blaine Trace School|KY,Elliott,38.143,-82.927,sx
+Lower Blair Picnic Area|WY,Albany,41.189,-105.393,
+Lower Blakey Windmill|TX,King,33.532,-100.090,
+Lower Blauvelt Lake|NJ,Bergen,40.999,-74.228,l
+Lower Blayney Campground|CA,Fresno,37.244,-118.903,
+Lower Blissville Pond|CT,New London,41.559,-72.037,l
+Lower Blissville Pond Dam|CT,New London,41.558,-72.038,d
+Lower Blue Fire Protection District|CO,Summit,39.872,-106.307,
+Lower Blue Hills|UT,Wayne,38.395,-110.823,m
+Lower Blue Lake|CA,Alpine,38.614,-119.931,l;CA,Lake,39.163,-122.999,l
+Lower Blue Lake 97-062 Dam|CA,Alpine,38.609,-119.927,d
+Lower Blue Lake Campground|CA,Alpine,38.612,-119.925,
+Lower Blue Licks|KY,Nicholas,38.410,-83.998,
+Lower Blue Mountain Lake|NJ,Sussex,41.102,-74.928,l
+Lower Blue Mountain Lake Dam|NJ,Sussex,41.101,-74.931,d
+Lower Blue Point Cemetery|IA,Poweshiek,41.631,-92.673,g
+Lower Blue Point Church|IA,Poweshiek,41.631,-92.674,c
+Lower Blue Tank|NM,Grant,32.973,-108.935,l
+Lower Bluehole School|KY,Clay,37.013,-83.531,s
+Lower Bluffton Bridge|IA,Winneshiek,43.407,-91.898,r
+Lower Bohn Lake|CA,Lake,38.738,-122.469,l
+Lower Boise Cemetery|ID,Canyon,43.760,-116.885,g
+Lower Bolton Lake Dam|CT,Tolland,41.799,-72.427,d
+Lower Bone Crusher Ski Trail|MT,Madison,45.281,-111.407,t
+Lower Bone School|AR,Izard,35.991,-91.740,s
+Lower Boney Reservoir|OR,Malheur,42.060,-118.129,l
+Lower Bonito Camp|NM,Colfax,36.389,-105.061,
+Lower Boone Cemetery|IN,Putnam,39.553,-86.987,g
+Lower Borax Lake Reservoir|OR,Harney,42.324,-118.608,l
+Lower Bosco Landing|LA,Ouachita,32.285,-92.097,
+Lower Boswell Lake|GA,Pickens,34.393,-84.453,l
+Lower Boswell Lake Dam|GA,Pickens,34.393,-84.452,d
+Lower Bottle Lake|MN,Hubbard,47.030,-94.949,l
+Lower Bottom School|MO,Franklin,38.662,-91.302,sx
+Lower Boulder Lake|CA,Siskiyou,41.239,-122.794,l;MT,Madison,45.608,-112.127,l
+Lower Bowen Creek School|KY,Leslie,37.051,-83.519,s
+Lower Bowman Campsite|WA,Klickitat,45.960,-120.948,
+Lower Bowman Lake|MT,Powell,46.313,-113.023,l
+Lower Bown Campground|UT,Garfield,38.106,-111.277,
+Lower Bowns Dam|UT,Garfield,38.107,-111.272,d
+Lower Bowns Reservoir|UT,Garfield,38.108,-111.271,l
+Lower Box Canyon Lake|ID,Blaine,43.719,-114.052,l
+Lower Box Creek Dam|UT,Piute,38.480,-111.983,d
+Lower Box Creek Reservoir|UT,Piute,38.481,-111.986,l
+Lower Boy Scout Lake|CA,Inyo,36.584,-118.261,l
+Lower Bradford Pit|CA,Sacramento,38.474,-121.043,n
+Lower Bradleys Landing|GA,Stewart,32.058,-85.056,
+Lower Branch|VT,Orange,43.947,-72.711,
+Lower Branch Bridge Access|MI,Mason,43.936,-86.051,
+Lower Branch Cemetery|VT,Orange,43.949,-72.713,g
+Lower Brandywine Church|DE,New Castle,39.806,-75.513,c
+Lower Brandywine Presbyterian Church|DE,New Castle,39.806,-75.613,c
+Lower Brandywine Presbyterian Church Cemetery|DE,New Castle,39.808,-75.614,g
+Lower Branham Dam|MT,Madison,45.513,-111.992,d
+Lower Branham Lake|MT,Madison,45.515,-111.995,l
+Lower Brazos|NM,Rio Arriba,36.749,-106.569,n
+Lower Bremo Mansion|VA,Fluvanna,37.724,-78.315,
+Lower Brennan Lake|MI,Clare,43.970,-84.708,l
+Lower Brice Prairie School|WI,La Crosse,43.912,-91.270,sx
+Lower Bridge|AL,Monroe,31.588,-87.494,rx;FL,Wakulla,30.176,-84.245,r;KY,Pike,37.483,-82.534,r;MD,Washington,39.451,-77.732,r;TN,Hardin,35.354,-88.175,r
+Lower Bridge Gulch Mine|MT,Beaverhead,45.378,-112.834,n
+Lower Bridge Recreation Site|OR,Jefferson,44.557,-121.621,
+Lower Bridge School|OR,Deschutes,44.375,-121.342,sx
+Lower Bridger School|MT,Gallatin,45.703,-110.929,sx
+Lower Bridle Tunnel|NC,McDowell,35.856,-82.033,v
+Lower Briggs School|NY,Ulster,41.738,-74.444,sx
+Lower Brixey School|MO,Ozark,36.786,-92.400,sx
+Lower Broadway Ski Trail|NM,Santa Fe,35.791,-105.795,t
+Lower Broncho Ski Trail|MT,Lewis and Clark,46.753,-112.314,t
+Lower Brown Lake|IA,Jackson,42.152,-90.246,l
+Lower Browns Gulch Mine|CO,San Juan,37.859,-107.722,n
+Lower Bruin Church|KY,Elliott,38.181,-83.023,c
+Lower Brule|SD,Lyman,44.036,-99.580,x
+Lower Brule Agency|SD,Lyman,43.795,-99.414,x
+Lower Brule Elementary School|SD,Lyman,44.074,-99.580,s
+Lower Brule Fire Department|SD,Lyman,44.075,-99.580,
+Lower Brule High School|SD,Lyman,44.067,-99.576,s
+Lower Brule Junior High School|SD,Lyman,44.067,-99.576,s
+Lower Brule Law Enforcement - BIA|SD,Lyman,44.075,-99.580,
+Lower Brule Park|SD,Lyman,44.057,-99.570,p
+Lower Brule Recreation Area|SD,Lyman,44.063,-99.566,p
+Lower Bruno Tank|AZ,Cochise,31.724,-109.444,l
+Lower Brush Creek School|OH,Adams,38.974,-83.615,sx;WI,Monroe,43.730,-90.647,sx
+Lower Brushey Creek School|KY,Lawrence,38.039,-82.804,sx
+Lower Brushy Creek Church|KY,Lawrence,38.028,-82.817,c
+Lower Brushy Fork School|WV,Barbour,39.191,-80.189,sx;WV,Upshur,38.995,-80.262,sx
+Lower Brushy Gap|VA,Alleghany,37.876,-79.796,w
+Lower Bucheit School|PA,Jefferson,41.000,-78.843,s
+Lower Buck Creek Recreation Site|OR,Lake,43.068,-121.246,
+Lower Buck Lake 1-025 Dam|CA,Tuolumne,38.153,-119.748,d
+Lower Buck Landing|NC,Robeson,34.484,-78.954,
+Lower Buck Mountain|ME,Washington,44.841,-67.794,m
+Lower Buckatabon Lake|WI,Vilas,46.026,-89.321,l
+Lower Buckeye Gap Campsite|TN,Sevier,35.586,-83.586,
+Lower Buckhorn Campground|CA,Santa Barbara,34.583,-119.673,
+Lower Buckhorn Tank|AZ,Coconino,35.679,-111.766,l;AZ,Greenlee,33.226,-109.143,l
+Lower Bucks Hospital|PA,Bucks,40.105,-74.867,h
+Lower Bucks Lake|CA,Plumas,39.900,-121.219,l
+Lower Buffalo Bridge|WV,Putnam,38.582,-81.999,r
+Lower Buffalo Cemetery|WV,Brooke,40.244,-80.530,g
+Lower Buffalo Church|PA,Washington,40.253,-80.509,c
+Lower Buffalo Corral Reservoir|CA,Los Angeles,33.413,-118.472,l
+Lower Bug Spring Trailhead|AZ,Pima,32.345,-110.718,
+Lower Bull Canyon Tank|AZ,Gila,34.233,-111.082,l
+Lower Bull Run School|WV,Gilmer,38.868,-80.829,sx
+Lower Bull Run Tank|NM,Catron,33.298,-108.994,l
+Lower Bull Tank|AZ,Greenlee,33.150,-109.133,l;NM,Hidalgo,31.400,-108.365,l
+Lower Burnett Headcut Dam|MT,Valley,48.065,-107.111,d
+Lower Burnt Mill Spring Reservoir|UT,Duchesne,40.525,-110.286,l
+Lower Burrell Baptist Church|PA,Westmoreland,40.589,-79.722,c
+Lower Burrell City Hall|PA,Westmoreland,40.592,-79.730,
+Lower Burrell Fire Company 3|PA,Westmoreland,40.585,-79.706,
+Lower Burrell Police Department|PA,Westmoreland,40.589,-79.728,
+Lower Burrell Volunteer Fire Company 1|PA,Westmoreland,40.551,-79.743,
+Lower Burro Ski Trail|NM,Santa Fe,35.791,-105.795,t
+Lower Butchers Wildlife Management Area|VA,Mecklenburg,36.634,-78.455,p
+Lower Butler Reservoir|OR,Harney,43.010,-119.114,l
+Lower Butte|WA,Skamania,46.123,-121.543,m
+Lower Buttes Reservoir|OR,Harney,43.861,-119.302,l
+Lower Buzzard School|KY,Clay,37.071,-83.745,s
+Lower Buzzard Windmill|TX,Goliad,28.576,-97.379,
+Lower Byers Dam|VA,Powhatan,37.572,-77.816,d
+Lower Byers Lake|VA,Powhatan,37.571,-77.820,l
+Lower CCC Pool|MN,Marshall,48.348,-95.884,l
+Lower CP Tank|AZ,Yavapai,34.102,-111.845,l
+Lower Cabeza Tank|NM,San Miguel,35.698,-103.935,l
+Lower Cabin Creek Hydroelectric Dam|CO,Clear Creek,39.662,-105.707,d
+Lower Cabin Creek Reservoir|CO,Clear Creek,39.659,-105.707,l
+Lower Cabin Creek School|WY,Crook,44.514,-104.839,s
+Lower Cabin Run School|WV,Ritchie,39.249,-80.900,sx
+Lower Cabresto Canyon|NM,Taos,36.727,-105.537,n
+Lower Cains Creek School|KY,Lawrence,38.046,-82.873,s
+Lower Calamity Jane Ski Trail|MT,Madison,45.281,-111.407,t
+Lower Calf Creek Falls|UT,Garfield,37.829,-111.420,f
+Lower Calhoun Tank|TX,Culberson,31.619,-104.619,l
+Lower Caliente Recreation Site|CA,Santa Barbara,34.532,-119.564,
+Lower California Landing|AL,Monroe,31.417,-87.673,
+Lower Calladito Tank|NM,McKinley,35.680,-107.501,l
+Lower Camel Lake|MN,Hubbard,47.091,-95.117,l
+Lower Cameron Lake|MS,Pearl River,30.942,-89.735,l
+Lower Camp Creek Recreation Site|OR,Grant,44.675,-118.800,
+Lower Camp Creek School|KY,Leslie,37.113,-83.347,s
+Lower Camp Lake|MN,Clearwater,47.167,-95.528,l
+Lower Camp Tank|AZ,Gila,33.659,-110.020,l;NM,Hidalgo,32.120,-108.579,l
+Lower Campground|CA,Marin,38.019,-122.734,;CA,Tulare,35.923,-118.495,
+Lower Campground Church|AR,Madison,36.125,-93.554,c
+Lower Camuesa Campground|CA,Santa Barbara,34.541,-119.667,
+Lower Canada Lake|AR,Cleveland,34.016,-92.320,l
+Lower Canal Dam|MA,Hampshire,42.258,-72.238,d
+Lower Cane Island Cemetery|AR,Craighead,35.846,-90.431,g
+Lower Caney Dam|LA,Webster,32.667,-93.317,d
+Lower Caney Lake|LA,Webster,32.667,-93.317,l
+Lower Caney School|KY,Knott,37.404,-82.804,sx;KY,Pike,37.344,-82.543,sx
+Lower Canjilon Lakes|NM,Rio Arriba,36.550,-106.342,l
+Lower Canjilon Lakes Campground|NM,Rio Arriba,36.549,-106.344,
+Lower Cannon Lake|ID,Idaho,45.323,-116.512,l
+Lower Canyon Butte Tank|AZ,Gila,33.894,-110.628,l
+Lower Canyon Creek Tank|NM,Catron,33.432,-108.369,l
+Lower Canyon Falls|MI,Baraga,46.622,-88.477,f
+Lower Cape Ambulance|MA,Barnstable,42.049,-70.194,
+Lower Cape May Regional High School|NJ,Cape May,38.979,-74.905,s
+Lower Capuchin School|TN,Scott,36.560,-84.279,s
+Lower Caribou Lake|CA,Siskiyou,41.028,-122.977,l
+Lower Carmichael Lake|GA,Morgan,33.526,-83.482,l
+Lower Carmichael Lake Dam|GA,Morgan,33.525,-83.485,d
+Lower Carp River Falls|MI,Marquette,46.507,-87.445,f
+Lower Carpp Lake|MT,Granite,46.017,-113.454,l
+Lower Carr Creek School|MO,Shannon,37.171,-91.118,sx
+Lower Carroll Lake|UT,Duchesne,40.716,-110.351,l
+Lower Carros Tank|NM,San Miguel,35.429,-103.755,l
+Lower Carter Lake|MS,Jackson,30.708,-88.654,l
+Lower Carter Pond Dam|MT,Fergus,47.135,-109.432,d
+Lower Carter Pond Fishing Access Site|MT,Fergus,47.142,-109.430,
+Lower Carton Campground|CA,Sierra,39.520,-121.000,
+Lower Caruthers Corrals|CA,San Bernardino,35.151,-115.262,
+Lower Cascade Falls|NC,Stokes,36.415,-80.269,f
+Lower Cascade Lake|NY,Essex,44.229,-73.871,l;NY,Suffolk,40.711,-73.260,l
+Lower Cass School|IL,DuPage,41.704,-87.973,sx
+Lower Casselberry Lake|GA,Harris,32.661,-84.992,l
+Lower Casselberry Lake Dam|GA,Harris,32.662,-84.993,d
+Lower Cat Creek|NE,Custer,41.076,-99.397,sx
+Lower Cat Pond|NY,Hamilton,44.036,-74.537,l
+Lower Cat Tank|NM,Catron,34.071,-108.273,l
+Lower Cataract Falls|IN,Owen,39.442,-86.819,f
+Lower Cataract Lake|CO,Summit,39.833,-106.323,l
+Lower Cathedral Lake|WA,Okanogan,48.986,-120.213,l
+Lower Cato Falls County Park|WI,Manitowoc,44.091,-87.843,p
+Lower Cato Lake|GA,Toombs,32.004,-82.397,l
+Lower Cato Lake Dam|GA,Toombs,32.004,-82.398,d
+Lower Cave Creek Spring|AZ,Greenlee,33.185,-109.342,
+Lower Cedar Bench Corral|AZ,Yavapai,34.377,-111.785,
+Lower Cedar Bench Tank|AZ,Yavapai,34.381,-111.793,l
+Lower Cedar Cove|MA,Worcester,42.028,-71.829,b
+Lower Cedar Creek Cemetery|TX,Bastrop,30.089,-97.512,g
+Lower Cedar Lake|MT,Lincoln,48.378,-115.742,l;WA,Yakima,46.847,-121.409,l
+Lower Cedar Point|MD,Charles,38.343,-76.977,
+Lower Cedar Tank|AZ,Coconino,35.320,-112.474,l
+Lower Cedar Tank Number Two|AZ,Yavapai,34.374,-111.787,l
+Lower Cemetery|AL,Marion,34.264,-87.828,g;AL,Pickens,33.219,-88.266,g;IL,McDonough,40.398,-90.816,g;IN,Noble,41.515,-85.489,g;MA,Worcester,42.558,-72.141,g;ME,Waldo,44.299,-69.113,g;NY,Greene,42.320,-74.435,g;NY,Herkimer,43.019,-74.765,g;OH,Coshocton,40.409,-81.730,g;OH,Geauga,41.460,-81.146,g
+Lower Center School|IL,Schuyler,40.251,-90.730,sx
+Lower Chain Lake|ME,Washington,45.211,-68.032,l;UT,Duchesne,40.702,-110.245,l
+Lower Chain Lake Dam|UT,Duchesne,40.700,-110.241,d
+Lower Champion Mine|MT,Cascade,46.945,-110.727,n
+Lower Chandler Pond|MA,Plymouth,42.031,-70.762,l
+Lower Chandler Pond Dam|MA,Plymouth,42.028,-70.766,d
+Lower Chapman Dam|OR,Malheur,43.531,-118.078,d
+Lower Chapman Reservoir|OR,Malheur,43.529,-118.076,l
+Lower Chatauqua Mine|CO,Summit,39.553,-105.870,n
+Lower Chateaugay Lake|NY,Franklin,44.819,-74.019,l
+Lower Chatham Bridge|NJ,Essex,40.756,-74.361,r
+Lower Chattahoochee Regional Airport|GA,Randolph,31.701,-84.825,a
+Lower Chesnut Lake|SC,Horry,33.797,-78.783,l
+Lower Chesnut Lake Dam D-3633|SC,Horry,33.797,-78.783,d
+Lower Chewaucan Marsh|OR,Lake,42.554,-120.383,q
+Lower Chichester Township Building|PA,Delaware,39.824,-75.423,
+Lower Chichester Township Police Department|PA,Delaware,39.824,-75.422,;PA,Delaware,39.825,-75.421,
+Lower Chichester Volunteer Fire Company Station 39|PA,Delaware,39.825,-75.425,
+Lower Chicosa Reservoir|CO,Pueblo,38.055,-104.298,l
+Lower Chilhowee Cemetery|TN,Blount,35.547,-84.060,g
+Lower Chilhowee Church|TN,Blount,35.547,-84.059,c
+Lower Chilson School|NY,Essex,43.868,-73.491,s
+Lower Chimney Creek Reservoir|OR,Malheur,42.474,-117.562,l
+Lower China Windmills|TX,Motley,33.968,-100.536,
+Lower Chinns Dam|CO,Clear Creek,39.817,-105.694,d
+Lower Chipmunk School|WI,Vernon,43.705,-91.134,sx
+Lower Chippokes Creek Trail|VA,Surry,37.140,-76.715,t
+Lower Chiquito Campground|CA,Madera,37.414,-119.386,
+Lower Chireno Cemetery|TX,Nacogdoches,31.493,-94.346,g
+Lower Chloe Creek School|KY,Pike,37.477,-82.497,sx
+Lower Chloe School|KY,Pike,37.478,-82.512,s
+Lower Chub Lake|MI,Otsego,44.889,-84.592,l
+Lower Church|TN,Hardin,35.060,-88.102,cx
+Lower Church Cemetery|OH,Wayne,40.891,-81.705,g
+Lower Church Hill|CT,Litchfield,41.632,-73.343,m
+Lower Church Lake|CO,Jefferson,39.891,-105.079,l
+Lower Church Lake Dam|CO,Jefferson,39.891,-105.076,d
+Lower Churn Creek School|OH,Adams,38.749,-83.317,sx
+Lower Cincinnatus Cemetery|NY,Cortland,42.534,-75.895,g
+Lower Circle Lake|LA,Beauregard,30.528,-93.720,l
+Lower City Cemetery|CT,Litchfield,41.933,-73.279,g
+Lower City Island|TN,Davidson,36.189,-86.783,i
+Lower City Lake|TX,Anderson,31.764,-95.666,l
+Lower City Lake Dam|TX,Anderson,31.762,-95.667,d
+Lower City Reservoir|IA,Appanoose,40.715,-92.883,l
+Lower Claar Church|PA,Blair,40.286,-78.498,c
+Lower Claar Church of the Brethren Cemetery|PA,Blair,40.286,-78.499,g
+Lower Clam Lake|WI,Burnett,45.826,-92.322,l;WI,Sawyer,46.139,-90.942,l
+Lower Clam Lake 16|WI,Sawyer,46.139,-90.942,l
+Lower Clam Lake Dam|WI,Sawyer,46.140,-90.937,d
+Lower Clark Reservoir|OR,Malheur,43.152,-117.782,l
+Lower Clay Landing|FL,Levy,29.462,-82.990,
+Lower Clear Boggy Creek Site 10 Dam|OK,Atoka,34.267,-96.344,d
+Lower Clear Boggy Creek Site 10 Reservoir|OK,Atoka,34.267,-96.343,l
+Lower Clear Boggy Creek Site 12 Dam|OK,Atoka,34.280,-96.297,d
+Lower Clear Boggy Creek Site 12 Reservoir|OK,Atoka,34.280,-96.297,l
+Lower Clear Boggy Creek Site 14 Dam|OK,Atoka,34.325,-96.380,d
+Lower Clear Boggy Creek Site 14 Reservoir|OK,Atoka,34.325,-96.380,l
+Lower Clear Boggy Creek Site 17 Dam|OK,Atoka,34.333,-96.435,d
+Lower Clear Boggy Creek Site 17 Reservoir|OK,Atoka,34.333,-96.435,l
+Lower Clear Boggy Creek Site 20 Dam|OK,Atoka,34.368,-96.364,d
+Lower Clear Boggy Creek Site 20 Reservoir|OK,Atoka,34.368,-96.364,l
+Lower Clear Boggy Creek Site 21 Dam|OK,Atoka,34.388,-96.367,d
+Lower Clear Boggy Creek Site 21 Reservoir|OK,Atoka,34.387,-96.367,l
+Lower Clear Boggy Creek Site 22 Dam|OK,Coal,34.422,-96.304,d
+Lower Clear Boggy Creek Site 22 Reservoir|OK,Coal,34.422,-96.304,l
+Lower Clear Boggy Creek Site 23 Dam|OK,Atoka,34.385,-96.304,d
+Lower Clear Boggy Creek Site 23 Reservoir|OK,Atoka,34.385,-96.304,l
+Lower Clear Boggy Creek Site 24 Dam|OK,Atoka,34.360,-96.294,d
+Lower Clear Boggy Creek Site 24 Reservoir|OK,Atoka,34.360,-96.294,l
+Lower Clear Boggy Creek Site 25 Dam|OK,Atoka,34.403,-96.275,d
+Lower Clear Boggy Creek Site 25 Reservoir|OK,Atoka,34.403,-96.275,l
+Lower Clear Boggy Creek Site 27 Dam|OK,Atoka,34.327,-96.279,d
+Lower Clear Boggy Creek Site 27 Reservoir|OK,Atoka,34.327,-96.279,l
+Lower Clear Boggy Creek Site 5 Dam|OK,Atoka,34.263,-96.257,d
+Lower Clear Boggy Creek Site 5 Reservoir|OK,Atoka,34.263,-96.257,l
+Lower Clear Boggy Creek Site 6 Dam|OK,Atoka,34.272,-96.270,d
+Lower Clear Boggy Creek Site 6 Reservoir|OK,Atoka,34.271,-96.269,l
+Lower Clear Boggy Creek Site 7 Dam|OK,Atoka,34.265,-96.289,d
+Lower Clear Boggy Creek Site 7 Reservoir|OK,Atoka,34.265,-96.289,l
+Lower Clear Boggy Creek Site 8 Dam|OK,Atoka,34.273,-96.309,d
+Lower Clear Boggy Creek Site 8 Reservoir|OK,Atoka,34.273,-96.309,l
+Lower Clear Boggy Site Number 38 Dam|OK,Bryan,34.145,-96.184,d
+Lower Clear Boggy Site Number 38 Reservoir|OK,Bryan,34.144,-96.184,l
+Lower Clear Boggy Site Number 39 Dam|OK,Atoka,34.278,-96.329,d
+Lower Clear Boggy Site Number 39 Reservoir|OK,Atoka,34.278,-96.329,l
+Lower Clear Creek Corral|AZ,Greenlee,33.301,-109.238,
+Lower Clear Creek School|KY,Knott,37.325,-83.102,s
+Lower Clear Lake|LA,Concordia,31.685,-91.588,l;WI,Langlade,45.311,-89.197,l
+Lower Cleve Mine|MT,Beaverhead,45.604,-112.913,n
+Lower Cliff Lake|CA,Siskiyou,41.203,-122.490,l
+Lower Clipper Mine|CO,Park,39.303,-106.158,n
+Lower Clover Ranch|NV,Humboldt,41.122,-117.029,
+Lower Cloverfork Fire Department|KY,Harlan,36.851,-83.224,
+Lower Club Lake|TX,Freestone,31.633,-96.305,l
+Lower Club Lake Dam|TX,Freestone,31.630,-96.307,d
+Lower Coal Creek Reservoir|MT,Powder River,45.584,-106.154,l
+Lower Coal Lick A M D Facility Dam|WV,Harrison,39.447,-80.355,d
+Lower Coalfield Mine|AZ,Pinal,33.072,-110.587,n
+Lower Coalport Church|KY,Knox,36.810,-83.823,c
+Lower Coalport School|KY,Knox,36.810,-83.823,sx
+Lower Coalson Tank|AZ,Greenlee,33.223,-109.089,l
+Lower Coastal Plains Experimental Farm|AL,Wilcox,32.029,-87.319,
+Lower Coffee Pot Campground|ID,Fremont,44.490,-111.398,
+Lower Cogdill Lake|CO,Moffat,40.971,-107.332,l
+Lower Cold Lake|MT,Missoula,47.559,-113.888,l
+Lower Coles Landing|LA,Caldwell,31.998,-91.972,
+Lower Colorado River Authority - Fayette Power Project|TX,Fayette,29.904,-96.755,
+Lower Colorado River Authority Park|TX,Llano,30.864,-98.446,p
+Lower Columbia College|WA,Cowlitz,46.143,-122.938,s
+Lower Columbia College Administration Building|WA,Cowlitz,46.141,-122.937,s
+Lower Columbia College Admissions Center|WA,Cowlitz,46.142,-122.937,s
+Lower Columbia College Alan Thompson Library|WA,Cowlitz,46.142,-122.938,
+Lower Columbia College Applied Arts Building|WA,Cowlitz,46.143,-122.938,s
+Lower Columbia College Campus Services Building|WA,Cowlitz,46.143,-122.941,s
+Lower Columbia College Don Talley Vocational Building|WA,Cowlitz,46.144,-122.935,s
+Lower Columbia College Head Start School East|WA,Cowlitz,46.144,-122.940,s
+Lower Columbia College Home and Family Life Center|WA,Cowlitz,46.144,-122.940,s
+Lower Columbia College Instructional Office Building|WA,Cowlitz,46.142,-122.937,s
+Lower Columbia College International Center|WA,Cowlitz,46.143,-122.940,s
+Lower Columbia College Main Building|WA,Cowlitz,46.142,-122.937,s
+Lower Columbia College Myklebust Gymnasium|WA,Cowlitz,46.143,-122.938,
+Lower Columbia College Physical Science Building|WA,Cowlitz,46.143,-122.936,s
+Lower Columbia College Rose Center for the Arts|WA,Cowlitz,46.142,-122.936,
+Lower Columbia College Science Building|WA,Cowlitz,46.143,-122.937,s
+Lower Columbia College Steam Plant|WA,Cowlitz,46.143,-122.937,
+Lower Columbia College Student Center|WA,Cowlitz,46.142,-122.936,s
+Lower Columbia College Vocational Building|WA,Cowlitz,46.143,-122.937,s
+Lower Columbia Mine|CO,San Miguel,37.941,-107.753,n
+Lower Comstock Lake|MN,St. Louis,47.208,-92.242,l
+Lower Concord School|KY,Wayne,36.767,-84.670,s
+Lower Constitution Park|MI,Wayne,42.121,-83.219,p
+Lower Continental Ski Trail|MT,Carbon,45.187,-109.351,t
+Lower Coombs Island|ME,Cumberland,43.863,-69.906,i
+Lower Coon Creek School|WV,Lincoln,38.348,-82.091,sx
+Lower Coon Mountain|CA,Del Norte,41.819,-123.901,m
+Lower Coon Valley Church|WI,Vernon,43.662,-91.138,c
+Lower Coots Lake|GA,Polk,33.976,-85.002,l
+Lower Coots Lake Dam|GA,Polk,33.977,-85.002,d
+Lower Copper Creek School|WI,Crawford,43.319,-90.991,sx
+Lower Corner Cemetery|MA,Essex,42.838,-70.983,g;ME,Cumberland,43.957,-70.286,g
+Lower Corner Historic District|NH,Carroll,43.791,-71.411,p
+Lower Corral|AZ,Gila,34.188,-111.134,;NM,Luna,31.816,-107.988,;NV,Nye,38.810,-117.429,
+Lower Corral Creek School|MT,Dawson,47.489,-105.355,sx
+Lower Corral Tank|AZ,Gila,34.201,-111.138,l
+Lower Corral Tank Number Two|AZ,Gila,34.179,-111.141,l
+Lower Corral Tanks|AZ,Yavapai,34.739,-113.053,l;AZ,Yavapai,35.009,-112.807,l
+Lower Cottonwood Creek Wildlife Area|CA,Merced,37.092,-121.086,p
+Lower Cottonwood Reservoir|CO,Rio Blanco,39.987,-108.995,l
+Lower Cottonwood Tank|AZ,Navajo,34.143,-110.127,l;NM,Catron,33.881,-108.830,l
+Lower Cottonwood Troughs|UT,Iron,37.976,-112.650,
+Lower Cougar Camp|OR,Grant,44.932,-118.661,
+Lower Covered Bridge|VT,Franklin,44.668,-73.008,r
+Lower Cow Creek Tank|NM,Rio Arriba,36.646,-106.100,l
+Lower Cow Lake|OR,Malheur,43.084,-117.338,l
+Lower Cow Reservoir|OR,Malheur,43.810,-117.279,l
+Lower Cowlitz School|WA,Lewis,46.462,-122.838,
+Lower Cox Covered Bridge|VT,Washington,44.173,-72.653,r
+Lower Coyote Reservoir|NV,Washoe,40.906,-119.728,l;OR,Crook,44.034,-119.810,l
+Lower Crackerbox School|MT,Dawson,46.993,-104.985,sx
+Lower Crafts Colly School|KY,Letcher,37.138,-82.794,sx
+Lower Cramer Lake|ID,Custer,44.033,-114.995,l
+Lower Cranberry Lake|ME,Washington,44.955,-67.960,l
+Lower Crandon Lake|NJ,Sussex,41.120,-74.843,l
+Lower Crane School|KY,Clay,37.271,-83.688,s
+Lower Cravasse Tank|NM,Catron,33.708,-107.797,l
+Lower Creek Airport|NC,Caldwell,35.944,-81.493,a
+Lower Creek Church|WV,Cabell,38.460,-82.168,c
+Lower Creek School|NC,Caldwell,35.923,-81.511,s
+Lower Crooked Lake|AR,Monroe,34.547,-91.255,l
+Lower Crosno Church|MO,Mississippi,36.777,-89.208,cx
+Lower Crosno School|MO,Mississippi,36.777,-89.208,sx
+Lower Crossing|AZ,Yavapai,34.829,-113.046,l;CA,Siskiyou,41.928,-122.160,;NV,Washoe,39.632,-119.282,x;OR,Harney,42.541,-118.817,;SC,Williamsburg,33.556,-79.708,
+Lower Crossing Big Antelope Creek|OR,Malheur,42.477,-117.233,
+Lower Croton Windmill|TX,Stonewall,33.291,-100.431,
+Lower Crow Hole|IL,Cass,40.101,-90.359,l
+Lower Crow Reservoir|MT,Lake,47.504,-114.222,l
+Lower Cruickshank Campground|CA,Monterey,35.854,-121.388,
+Lower Crystal Lake|CO,Summit,39.435,-106.091,l;WA,Pierce,46.911,-121.514,l
+Lower Crystal School|ID,Washington,44.189,-116.897,
+Lower Crystal Springs Reservoir|CA,San Mateo,37.529,-122.369,l
+Lower Cullen Lake|MN,Crow Wing,46.539,-94.291,l
+Lower Cummings Cemetery|IN,Perry,38.011,-86.539,g
+Lower Cummings Reservoir|CA,Modoc,41.516,-120.648,l
+Lower Cunningham Run School|WV,Harrison,39.427,-80.372,sx
+Lower Curia Lake|AR,Independence,35.765,-91.323,l
+Lower Currituck Fire Department - Station 5|NC,Currituck,36.248,-75.887,
+Lower Currituck Volunteer Fire Department Powells Point Station|NC,Currituck,36.122,-75.835,
+Lower Currituck Volunteer Fire Department Waterlily Station|NC,Currituck,36.358,-75.944,
+Lower Curry Cemetery|WV,Mingo,37.738,-82.173,g
+Lower Curry Church|KY,Harrison,38.489,-84.277,c
+Lower Cushman Dam|WA,Mason,47.398,-123.201,d
+Lower Cynth Gap|GA,Towns,34.878,-83.682,w
+Lower Dam|AR,White,35.273,-91.709,d;AZ,Yavapai,34.575,-112.352,d;ME,Androscoggin,44.031,-70.103,d;ME,Penobscot,44.917,-69.258,d;ME,Piscataquis,45.184,-69.219,d;ME,Somerset,44.883,-69.449,d;ME,Somerset,44.910,-69.409,d;ME,Somerset,46.140,-69.960,d;MI,Marquette,46.811,-87.812,d;MT,Prairie,47.058,-105.987,d;NH,Coos,44.998,-71.531,d;PA,Bucks,40.160,-74.920,d;PA,Chester,39.839,-75.634,d;PA,Chester,39.981,-75.609,d;PA,Monroe,40.990,-75.228,d;PA,Northampton,40.693,-75.216,d;PA,Schuylkill,40.674,-76.116,d;PA,Schuylkill,40.680,-76.116,d;PA,Schuylkill,40.680,-76.116,l;PA,Wayne,41.257,-75.450,d;PA,Wayne,41.647,-75.290,d;WA,King,47.413,-121.753,d
+Lower Dam Campground|MI,Dickinson,46.187,-87.661,
+Lower Dam Lake|MI,Houghton,46.452,-88.783,q
+Lower Dam Lake Campground|MI,Houghton,46.453,-88.780,
+Lower Dam Number One|AR,Garland,34.537,-93.035,d
+Lower Dam Number Two|AR,Garland,34.535,-93.030,d
+Lower Dam Park|IL,Whiteside,41.783,-89.694,p
+Lower Dam Sambo Creek|PA,Monroe,41.042,-75.183,d
+Lower Darling School|WV,Wood,39.354,-81.403,sx
+Lower Dauphin High School|PA,Dauphin,40.260,-76.706,s
+Lower Davis Flat|OR,Klamath,43.179,-121.559,q
+Lower Davisson Run School|WV,Harrison,39.266,-80.391,sx
+Lower Deacon Flat Reservoir|OR,Malheur,43.704,-117.978,l
+Lower Deadman Campground|CA,Mono,37.720,-119.010,
+Lower Deadman Tank|AZ,Graham,32.771,-109.752,l
+Lower Deadwater|ME,Aroostook,46.323,-68.183,l;ME,Penobscot,45.449,-68.759,l;ME,Penobscot,45.501,-68.628,l;ME,Penobscot,46.215,-68.544,l;ME,Penobscot,46.307,-68.612,q;ME,Piscataquis,45.490,-69.359,l
+Lower Deadwater Pond|ME,Aroostook,46.576,-68.939,l;ME,Piscataquis,46.483,-69.151,l
+Lower Deadwood Guard Station|ID,Valley,44.296,-115.644,
+Lower Deck Cemetery|MO,Bollinger,37.308,-90.012,g
+Lower Deep Bay|NY,St. Lawrence,44.491,-75.599,b
+Lower Deep Creek Reservoir|ID,Twin Falls,42.297,-114.627,l
+Lower Deep Freeze Ski Trail|NM,Lincoln,33.397,-105.789,t
+Lower Deer Creek Cemetery|IA,Johnson,41.538,-91.799,g
+Lower Deer Creek Church|IA,Johnson,41.541,-91.790,c;IN,Carroll,40.591,-86.511,c
+Lower Deer Creek Falls|CA,Tehama,40.168,-121.582,f
+Lower Deer Creek Reservoir|OR,Malheur,42.310,-117.601,l
+Lower Deer Range Landing|LA,Avoyelles,30.920,-91.804,
+Lower Deerwood Lake|SC,Sumter,33.932,-80.397,l
+Lower Deerwood Lake Dam D-2078|SC,Sumter,33.932,-80.396,d
+Lower Delaney Pond|MA,Middlesex,42.444,-71.546,l
+Lower Delaney Pond Dam|MA,Middlesex,42.442,-71.546,d
+Lower Delaney Tank|AZ,Navajo,34.877,-109.914,l
+Lower Delaware Wild and Scenic River|PA,Bucks,40.421,-75.060,p
+Lower Dells School|WI,Sauk,43.583,-89.747,sx
+Lower Demlow Lake|WI,Langlade,45.114,-89.033,l
+Lower Derby Lake Dam|CO,Adams,39.817,-104.841,d
+Lower Des Lacs Lake|ND,Ward,48.596,-102.000,l
+Lower Desert Tank|CO,Ouray,38.103,-107.852,l
+Lower Desolation Lake|CA,Fresno,37.259,-118.708,l
+Lower Deus Lake|CO,Huerfano,37.794,-104.519,l
+Lower Devils Lake|WI,Barron,45.626,-91.761,l
+Lower Devils Peak|CA,Siskiyou,41.876,-123.202,m
+Lower Devils Swamp|MS,Hancock,30.275,-89.511,q
+Lower Dew Tank|NM,Otero,32.940,-105.592,l
+Lower Dianne Lake|FL,Leon,30.593,-84.236,l
+Lower Dick Creek Mine|MT,Missoula,46.688,-114.359,n
+Lower Diehl Lake|OH,Mahoning,41.012,-80.860,l
+Lower Diggings|VT,Lamoille,44.609,-72.535,m
+Lower Dillman Tank|AZ,Coconino,35.810,-112.024,l
+Lower Dinkey Creek Campground|CA,Fresno,37.067,-119.158,;CA,Fresno,37.072,-119.156,
+Lower Disaster Falls|CO,Moffat,40.644,-108.933,f
+Lower Divide Tank|NM,Catron,33.645,-108.179,l
+Lower Doane Trail|CA,San Diego,33.347,-116.907,t
+Lower Doe Lake|FL,Orange,28.675,-81.538,l
+Lower Doe Run Church|MO,Reynolds,37.160,-90.853,c
+Lower Dog Bluff Landing|SC,Marion,33.962,-79.335,
+Lower Dog Tank|NM,Otero,32.392,-105.028,l
+Lower Dogwood School|MO,Mississippi,36.796,-89.437,s
+Lower Dome Dam|CO,Saguache,38.205,-106.734,d
+Lower Dome Reservoir|CO,Saguache,38.205,-106.734,l
+Lower Donkey Dam|UT,Wayne,38.202,-111.471,d
+Lower Donkey Reservoir|UT,Wayne,38.202,-111.471,l
+Lower Douglas Lake|KY,Hardin,37.823,-85.885,l
+Lower Downtown Historic District|CO,Denver,39.752,-104.998,p
+Lower Dowry Point|NC,Beaufort,35.540,-76.590,
+Lower Doyle Creek Campground|WY,Johnson,44.073,-106.984,
+Lower Doyle Windmill|CO,Pueblo,37.986,-104.376,
+Lower Drawdy School|WV,Boone,38.136,-81.682,sx
+Lower Dresser Number 4 Dam|MO,Washington,38.018,-90.678,d
+Lower Dry Bread Pond|UT,Weber,41.382,-111.542,l
+Lower Dry Gulch Bridge|UT,Duchesne,40.538,-110.217,r
+Lower Dry Lake|CA,Lassen,40.610,-120.674,l
+Lower Dry Pasture Tank|AZ,Yavapai,34.374,-111.994,l
+Lower Duck Hole|NY,Essex,44.001,-74.119,b
+Lower Duck Pond|AL,Clarke,31.307,-87.922,l
+Lower Duck Tank|NM,Catron,33.696,-107.758,l
+Lower Dugger Ford|GA,Bulloch,32.263,-81.559,
+Lower Dugout Creek Reservoir|OR,Malheur,43.737,-118.045,l
+Lower Dugway|WY,Carbon,41.881,-107.059,w
+Lower Dutch Creek School|WI,La Crosse,43.859,-90.985,s
+Lower Dutch Tank|NM,Catron,33.379,-108.282,l
+Lower EK tank|AZ,Pinal,33.248,-111.034,l
+Lower Eagle Nest Lake|AR,Arkansas,34.131,-91.151,l;AR,Monroe,34.476,-91.168,l
+Lower Eagle Point Campground|CA,El Dorado,38.961,-120.080,
+Lower East Fork Lateral Site Number Eleven|TX,Kaufman,32.493,-96.432,l
+Lower East Fork Lateral Site Number Five|TX,Kaufman,32.603,-96.437,l
+Lower East Fork Lateral Site Number One|TX,Kaufman,32.684,-96.444,l
+Lower East Jewett Church|NY,Greene,42.250,-74.187,c
+Lower East Ragged Pond|ME,Penobscot,45.594,-68.878,l
+Lower East Side Tenement Museum|NY,New York,40.718,-73.990,
+Lower East Tank|NM,Guadalupe,35.006,-105.257,l
+Lower Eau Claire Lake|WI,Douglas,46.273,-91.551,l
+Lower Eau Claire Lake 55|WI,Douglas,46.258,-91.574,l
+Lower Eau Claire Lake Dam|WI,Douglas,46.258,-91.574,d
+Lower Ebeemee Pond|ME,Piscataquis,45.426,-69.026,l
+Lower Echo Lake|CA,El Dorado,38.839,-120.058,l
+Lower Ed Lee Number 2 Dam|CO,Montrose,38.518,-108.306,d
+Lower Ed Lee Number 2 Reservoir|CO,Montrose,38.519,-108.306,l
+Lower Eddeeleo Lake|OR,Lane,43.783,-122.079,l
+Lower Eddy|PA,Warren,41.668,-79.419,b
+Lower Eddy Creek Mine|MT,Mineral,47.134,-114.680,n
+Lower Edwards 591-002 Dam|CA,Alameda,37.832,-122.238,d
+Lower Egg Lake|MN,Becker,47.032,-95.601,l
+Lower Egypt Landing|MS,Holmes,33.335,-90.281,x
+Lower Eighteenmile Lake|MI,Delta,46.097,-86.823,l
+Lower Eightmile Crossing Recreation Site|OR,Wasco,45.414,-121.443,
+Lower Eightmile School|OR,Wasco,45.522,-121.121,sx
+Lower Elbow Pond|ME,Piscataquis,46.523,-69.049,l
+Lower Elder Lake|GA,Polk,33.948,-85.328,l
+Lower Elder Lake Dam|GA,Polk,33.948,-85.328,d
+Lower Elders Dam|GA,Oconee,33.789,-83.297,d
+Lower Elders Lake|GA,Oconee,33.789,-83.297,l
+Lower Elementary School|WA,Cowlitz,46.270,-122.905,s
+Lower Eliza Lake|IL,Mercer,41.244,-91.033,lx
+Lower Elk Lake|MN,Grant,45.857,-95.785,l
+Lower Elk River School|TN,Carter,36.298,-81.994,sx
+Lower Elk School|KY,Pike,37.511,-82.030,s;NC,Watauga,36.166,-81.505,sx
+Lower Elk Tank|NM,Grant,32.983,-108.093,l
+Lower Elk Well|NM,Otero,33.023,-105.461,
+Lower Elliot Lake|MT,Powell,46.338,-112.998,l
+Lower Elliot Lake Dam|MT,Powell,46.337,-112.998,d
+Lower Ellis Pond|ME,Piscataquis,46.273,-69.500,l
+Lower Ellis Tank|NM,Lincoln,33.508,-105.269,l
+Lower Ellison Lake|TX,Starr,26.459,-98.860,l
+Lower Ellison Lake Dam|TX,Starr,26.459,-98.860,d
+Lower Emerald Lake|CA,San Mateo,37.467,-122.263,l
+Lower Empire Lake|OR,Coos,43.396,-124.261,l
+Lower Empire Lake Dam|OR,Coos,43.397,-124.263,d
+Lower Enchanted Pond|ME,Somerset,45.360,-70.124,l
+Lower Enchantment Lakes|WA,Chelan,47.485,-120.790,l
+Lower End Camp|OR,Grant,44.875,-118.776,x
+Lower End Windmill|NM,De Baca,34.304,-104.481,
+Lower Enterprise Dam|UT,Washington,37.526,-113.851,d
+Lower Enterprise Reservoir|UT,Washington,37.524,-113.854,l
+Lower Entranas Trick Tank|NM,Rio Arriba,36.103,-105.861,l
+Lower Erma Bell Lake|OR,Lane,43.840,-122.042,l
+Lower Estero Dam|CA,Marin,38.053,-122.904,d
+Lower Evans Lake|MI,Mecosta,43.714,-85.239,l
+Lower Exhibition Ski Trail|NM,Bernalillo,35.207,-106.418,t
+Lower Factory|AL,Marion,34.282,-87.747,x
+Lower Fairforest Baptist Church|SC,Union,34.684,-81.726,c
+Lower Fairforest Baptist Church Graveyard|SC,Union,34.683,-81.727,g
+Lower Fairview Cemetery|ID,Ada,43.649,-116.490,g
+Lower Fairview School|ID,Ada,43.656,-116.493,s
+Lower Falls|CA,Siskiyou,41.242,-122.026,f;ME,Aroostook,46.152,-68.308,f;MI,Baraga,46.865,-88.082,f;MI,Chippewa,46.604,-85.207,f;MI,Keweenaw,47.336,-88.446,f;MI,Keweenaw,47.394,-87.839,f;MI,Marquette,46.815,-87.804,f;MT,Lincoln,48.936,-115.682,f;NC,Graham,35.455,-83.972,f;NH,Coos,44.268,-71.486,f;NY,Franklin,44.147,-74.322,f;NY,Livingston,42.585,-78.021,f;OR,Crook,44.193,-120.147,f;SC,Greenville,34.844,-82.400,f;SC,Oconee,35.016,-82.994,f;WA,Skamania,46.155,-121.880,f;WV,Kanawha,38.375,-81.859,f
+Lower Falls Baptist Church|WV,Kanawha,38.381,-81.858,c
+Lower Falls Campground|WA,Skamania,46.155,-121.878,
+Lower Falls Creek Lake|MT,Madison,45.399,-111.463,l
+Lower Falls Little Minam River|OR,Union,45.344,-117.652,f
+Lower Falls Mine|TN,Rhea,35.520,-85.051,n
+Lower Falls Park|MA,Norfolk,42.329,-71.268,p
+Lower Falls Picnic Site|CA,Siskiyou,41.240,-122.025,
+Lower Falls Trail|TX,Travis,30.186,-97.723,t
+Lower Falls of the Yellowstone River|WY,Park,44.718,-110.496,f
+Lower Farmers Valley School|WI,Monroe,43.917,-90.769,s
+Lower Feeley Lake 97-035 Dam|CA,Nevada,39.398,-120.643,d
+Lower Fencepost Tank|TX,Culberson,31.029,-104.315,l
+Lower Ferry|AR,Cleburne,35.525,-92.093,x;OH,Butler,39.401,-84.566,x
+Lower Fighting Creek Cemetery|TN,Sevier,35.688,-83.539,g
+Lower Firebox Tank|AZ,Navajo,33.851,-109.866,l
+Lower First Creek School|MO,Gasconade,38.628,-91.510,sx
+Lower First Lake|WI,Langlade,45.461,-89.193,l
+Lower First Saint John Pond|ME,Somerset,46.027,-69.979,l
+Lower Fish Lake|IN,LaPorte,41.559,-86.550,l
+Lower Fisher Lake|AL,Baldwin,30.962,-87.930,l;WA,King,47.641,-121.212,l
+Lower Fishermans Trail|CA,Marin,37.826,-122.525,t
+Lower Fishhole|OR,Klamath,42.248,-120.923,q
+Lower Fishhook Tank Number One|AZ,Graham,33.197,-109.981,l
+Lower Fishhook Tank Number Two|AZ,Graham,33.195,-109.984,l
+Lower Fitch Point|ME,Lincoln,43.963,-69.570,
+Lower Five Fathoms Buoy|MD,Queen Anne's,39.085,-76.341,x
+Lower Fivemile School|OR,Wasco,45.557,-121.106,sx
+Lower Flag Pond|TX,Leon,31.338,-96.081,l
+Lower Flat|LA,Iberville,30.244,-91.375,l
+Lower Flat Creek Public Access|MO,Barry,36.752,-93.617,
+Lower Flat Creek School|KY,Clay,37.077,-83.559,s
+Lower Flat Lake|IL,Jersey,39.003,-90.567,l
+Lower Flat Placer|NM,Rio Arriba,36.694,-106.246,n
+Lower Flat Pond|IL,Calhoun,39.034,-90.686,l
+Lower Flatbush Cemetery|MI,St. Joseph,41.991,-85.660,g
+Lower Flattop Hill|TX,Brewster,29.663,-103.362,m
+Lower Flatwillow School|MT,Petroleum,46.832,-108.394,sx
+Lower Florence County Hospital|SC,Florence,33.880,-79.760,h
+Lower Florence Lake|WA,Chelan,47.654,-120.939,l
+Lower Ford Lake|SC,Marion,34.109,-79.498,l
+Lower Ford School|IL,Clinton,38.668,-89.452,sx
+Lower Forecourt|NY,Bronx,40.889,-73.902,p
+Lower Forked Deer Landing|TN,Lauderdale,35.781,-89.756,
+Lower Forked Lake|AR,Monroe,34.468,-91.192,l
+Lower Fort Creek Reservoir|OR,Malheur,43.171,-117.650,l
+Lower Forty Airport|OK,Oklahoma,35.461,-97.198,ax
+Lower Foster Island|CA,Tehama,39.844,-122.069,i
+Lower Four Tank|AZ,Santa Cruz,31.395,-110.649,l
+Lower Fourmile Spring|WY,Carbon,41.805,-106.398,l
+Lower Fowler Pond|ME,Piscataquis,46.133,-68.862,l
+Lower Fox Lake|WA,Okanogan,48.867,-120.298,l
+Lower Fox River - Blakes Landing Nature Preserve|IL,LaSalle,41.458,-88.743,p
+Lower Foxtown School|KY,Jackson,37.504,-83.969,s
+Lower Foy Lake|MT,Flathead,48.178,-114.366,l
+Lower Francis Cemetery|UT,Summit,40.604,-111.253,g
+Lower Francis Pond|NY,Nassau,40.872,-73.568,l
+Lower Franklin 6-014 Dam|CA,Los Angeles,34.095,-118.411,d
+Lower Franks Run School|WV,Doddridge,39.400,-80.641,sx
+Lower Frederick Fire Company - Station 52|PA,Montgomery,40.273,-75.459,
+Lower Frederick Township Building|PA,Montgomery,40.273,-75.461,
+Lower Frederick Township Police Department|PA,Montgomery,40.272,-75.461,
+Lower Frederick Township Police Station|PA,Montgomery,40.273,-75.461,
+Lower Fremont Boat Ramp|WY,Sublette,42.905,-109.836,
+Lower French Gulch Windmill|AZ,Yavapai,34.273,-112.579,
+Lower Frijole Tank|NM,Otero,32.468,-105.031,l
+Lower Frijoles Falls|NM,Sandoval,35.761,-106.259,f
+Lower Frio Canyon Tank|AZ,Gila,34.071,-110.969,l
+Lower Frost Creek Mine|MT,Granite,46.324,-113.281,n
+Lower Frozen Lake|WY,Johnson,44.308,-107.093,l
+Lower Fulton Park Pond|CT,New Haven,41.569,-73.039,l
+Lower Gainesville Road Volunteer Fire Department|AL,Greene,32.852,-87.991,
+Lower Gannion Mine|MT,Liberty,48.850,-111.158,n
+Lower Gap|SC,Greenville,35.099,-82.583,w;VA,Highland,38.263,-79.751,w;WV,Wyoming,37.711,-81.682,w
+Lower Gar Lake|IA,Dickinson,43.344,-95.126,l
+Lower Gar Lake Wildlife Management Area|IA,Dickinson,43.352,-95.118,p
+Lower Gar Minni Washta Access|IA,Dickinson,43.342,-95.131,
+Lower Garfield Mountain Lake|WA,King,47.555,-121.478,l
+Lower Garret Dam|NM,Union,36.460,-103.932,d
+Lower Gato Tank|TX,Uvalde,29.101,-100.033,l
+Lower Geelick School|WV,Lewis,39.085,-80.478,sx
+Lower Genegantslet Cemetery|NY,Chenango,42.299,-75.806,g
+Lower Genesee Lake|WI,Waukesha,43.044,-88.480,l
+Lower George Lake|MN,Cook,48.031,-90.777,l
+Lower Gilead School|IL,Calhoun,39.104,-90.655,sx
+Lower Gillett Cemetery|PA,Bradford,41.954,-76.795,g
+Lower Gillis Windmill|TX,Irion,31.158,-100.926,
+Lower Gills Rock|NH,Rockingham,42.889,-70.829,m
+Lower Gilmore School|KY,Wolfe,37.764,-83.370,sx
+Lower Gimmel Field|NV,Lander,40.716,-116.992,
+Lower Girard Lake|OH,Trumbull,41.188,-80.704,l
+Lower Girdner School|MO,Mercer,40.424,-93.550,sx
+Lower Gish Mine|MT,Sweet Grass,45.478,-110.204,n
+Lower Glade Camp|CA,Trinity,40.029,-123.054,
+Lower Glade Cemetery|OH,Madison,39.882,-83.351,g
+Lower Glade Methodist Episcopal Church|OH,Madison,39.882,-83.353,cx
+Lower Glade Reservoir|CO,Dolores,37.804,-108.718,l
+Lower Glade School|WV,Marion,39.480,-80.436,sx
+Lower Glady School|WV,Lewis,38.981,-80.451,sx
+Lower Glaston Lake|MT,Sweet Grass,46.008,-109.828,l
+Lower Glen Lake|NY,Nassau,40.863,-73.635,l
+Lower Glen Reservoir Dam|MA,Franklin,42.657,-72.611,d
+Lower Glengarry Mine|MT,Park,45.068,-109.949,n
+Lower Glenn Mine|CA,Placer,39.105,-120.515,n
+Lower Glidden Lake|ID,Shoshone,47.517,-115.731,l
+Lower Goat Camp|AZ,Graham,33.046,-110.201,
+Lower Goat Canyon Tank|NM,Grant,33.018,-108.762,l
+Lower Goat Tank|TX,Lamb,33.844,-102.472,l
+Lower Golden Trout Lake|CA,Fresno,37.241,-118.720,l
+Lower Goldwater Dam|AZ,Yavapai,34.498,-112.457,d
+Lower Goldwater Lake|AZ,Yavapai,34.499,-112.456,l
+Lower Goose Creek Reservoir|ID,Cassia,42.181,-113.932,l
+Lower Goose Egg Lake|OR,Harney,43.197,-119.671,l
+Lower Goose Island|ME,Cumberland,43.795,-70.043,i
+Lower Goose Lake|ID,Fremont,44.095,-111.124,l;TX,Bailey,33.960,-102.745,l;UT,Uintah,40.730,-109.795,l;WA,Grant,46.924,-119.289,l
+Lower Goose Lake Dam|UT,Uintah,40.730,-109.796,d;WA,Grant,46.918,-119.284,d
+Lower Goose Pen Pool|MI,Schoolcraft,46.232,-85.944,l
+Lower Goose Pond|NY,Franklin,44.606,-74.489,l
+Lower Gooseberry Reservoir|UT,Sanpete,39.711,-111.293,l
+Lower Gooseberry Reservoir Dam|UT,Grand,39.717,-111.292,d
+Lower Gorge Ski Trail|MI,Benzie,44.520,-85.994,t
+Lower Gospel Lake|ID,Idaho,45.637,-115.950,l
+Lower Government Wash Cove|NV,Clark,36.131,-114.833,b
+Lower Grand Bayou|LA,Plaquemines,29.564,-89.738,b
+Lower Grand Gulf Landing|MS,Claiborne,32.005,-91.077,
+Lower Grand Trunk Reservoir|NV,Humboldt,40.688,-117.639,l
+Lower Granite Dam Heliport|WA,Garfield,46.661,-117.431,a
+Lower Granite Lake|WA,Skagit,48.470,-121.315,l;WA,Whitman,46.660,-117.428,l
+Lower Granite Lake Dam|WA,Whitman,46.660,-117.428,d
+Lower Granite State Airport|WA,Whitman,46.673,-117.442,a
+Lower Grapevine Campground|CA,Santa Barbara,34.684,-119.719,
+Lower Grass Flat Tank|AZ,Navajo,33.574,-109.927,l
+Lower Grassy - Rea Cemetery|MO,Bollinger,37.266,-90.161,g
+Lower Grassy Cemetery|MO,Shannon,37.245,-91.353,g
+Lower Grassy Run School|WV,Upshur,38.900,-80.194,sx
+Lower Grassy School|KY,Leslie,37.250,-83.356,s;TN,Hawkins,36.443,-82.752,sx
+Lower Greasy Creek School|KY,Pike,37.417,-82.457,sx
+Lower Green Bottom Church|WV,Cabell,38.556,-82.283,c
+Lower Green Creek Cemetery|TX,Erath,32.139,-98.302,g
+Lower Green Point Dam|OR,Hood River,45.649,-121.671,d
+Lower Greenbrier School|VA,Buchanan,37.224,-82.236,sx
+Lower Greens Cove|MD,Dorchester,38.342,-75.909,b
+Lower Gresham Lake|WI,Vilas,46.043,-89.750,l
+Lower Grey Cloud Island|MN,Washington,44.783,-92.979,i
+Lower Group|UT,Wayne,38.448,-111.196,
+Lower Group Mines|CO,San Miguel,38.058,-108.934,n
+Lower Grouse Campground|ID,Lemhi,44.873,-114.768,
+Lower Grouse Reservoir|UT,Uintah,40.541,-109.842,l
+Lower Grove Community Church|IA,Mahaska,41.411,-92.771,c
+Lower Grove Park|IA,Mahaska,41.413,-92.788,p
+Lower Grover School|SC,Dorchester,33.104,-80.555,s
+Lower Groveton Dam|NH,Coos,44.593,-71.515,d
+Lower Guess Fork School|VA,Buchanan,37.435,-81.995,s
+Lower Gut Ache Tank|NM,Catron,33.509,-108.926,l
+Lower Gwynedd Park|PA,Montgomery,40.171,-75.244,p
+Lower Gwynedd School|PA,Montgomery,40.168,-75.232,s
+Lower Gwynedd Township Centennial Park|PA,Montgomery,40.187,-75.224,p
+Lower Gwynedd Township Hall|PA,Montgomery,40.188,-75.226,
+Lower Gwynedd Township Police Department|PA,Montgomery,40.188,-75.225,
+Lower Gwynedd Township Police Station|PA,Montgomery,40.188,-75.226,
+Lower Gypsum Wash Cove|NV,Clark,36.127,-114.857,b
+Lower H N Trough|AZ,Gila,33.581,-111.066,l
+Lower Hackberry Windmill|TX,King,33.671,-100.271,
+Lower Hackett Creek Reservoir|WY,Natrona,43.373,-106.871,l
+Lower Hackett Dam|WY,Natrona,43.375,-106.876,d
+Lower Hadlock Pond|ME,Hancock,44.311,-68.290,l
+Lower Haizlip Lake|GA,Rockdale,33.607,-84.149,l
+Lower Haizlip Lake Dam|GA,Rockdale,33.607,-84.147,d
+Lower Hale Mine|MT,Lincoln,48.453,-115.974,n
+Lower Hall Landing|AL,Baldwin,30.819,-87.915,
+Lower Hansen Reservoir|MT,Blaine,48.126,-109.172,l
+Lower Hanson Lake|MN,Itasca,47.407,-93.448,l
+Lower Harbor|NY,Westchester,40.887,-73.786,u
+Lower Harbor Breakwall Lighthouse|MI,Marquette,46.534,-87.375,
+Lower Harbor Keys|FL,Monroe,24.642,-81.726,i
+Lower Harrison Lake|NE,Garden,41.748,-102.512,l
+Lower Hart Pond|CT,Hartford,41.619,-72.805,l
+Lower Hart Pond Dam|CT,Hartford,41.620,-72.803,d
+Lower Harvey Cove|ME,Cumberland,43.878,-70.526,b
+Lower Hatchie National Wildlife Refuge|TN,Tipton,35.633,-89.778,p
+Lower Hathan Bog|ME,Franklin,45.385,-70.751,q
+Lower Haw Knob|NC,Madison,35.935,-82.516,m
+Lower Hawkeye Mine|MT,Phillips,47.919,-108.577,n
+Lower Hawkins Lake|GA,Jones,33.153,-83.442,l
+Lower Hawkins Lake Dam|GA,Jones,33.153,-83.442,d
+Lower Hay Lake|MN,Crow Wing,46.669,-94.285,l
+Lower Hayground Tank|AZ,Apache,33.818,-109.447,l
+Lower Head|ME,Hancock,44.097,-68.504,
+Lower Heaton Creek Church|TN,Carter,36.154,-82.084,c
+Lower Heidelberg Elementary School|PA,Berks,40.361,-76.058,s
+Lower Heidelberg Township Building|PA,Berks,40.360,-76.049,
+Lower Heidelberg Township Police Department|PA,Berks,40.360,-76.049,
+Lower Heidelberg Township Police Station|PA,Berks,40.360,-76.049,
+Lower Hell Hole 1030-002 Dam|CA,Placer,39.058,-120.408,d
+Lower Hell's Gate Trail|MN,Pine,46.158,-92.853,t
+Lower Helton School|TN,DeKalb,36.063,-85.955,sx
+Lower Hemlock Dam|PA,Pike,41.293,-75.045,d
+Lower Hemlock Lake|PA,Pike,41.295,-75.044,l
+Lower Hendrix School|KY,Leslie,37.174,-83.268,s
+Lower Hepsida School|MO,Dent,37.489,-91.731,s
+Lower Hereford Manor Dam|PA,Beaver,40.812,-80.165,d
+Lower Herlihy Reservoir|OR,Harney,42.994,-119.113,l
+Lower Hernandez Windmill|TX,Reeves,30.813,-103.631,
+Lower Herring Cove|ME,Washington,44.482,-67.529,b
+Lower Herring Lake|MI,Benzie,44.564,-86.213,l
+Lower Hess Tank|AZ,Navajo,34.346,-110.502,l
+Lower Hickory Hills Lake|OH,Meigs,39.166,-81.860,l
+Lower Hickory Hills Lake Dam|OH,Meigs,39.167,-81.863,d
+Lower High Falls|NY,Oneida,43.281,-75.153,f
+Lower High Park Ski Trail|MT,Missoula,47.024,-113.997,t
+Lower Highland Bible Church and Sunday School|OR,Clackamas,45.253,-122.459,c
+Lower Highland Dam|CA,Alpine,38.495,-119.798,d
+Lower Highland Lake|MA,Hampshire,42.448,-72.797,l
+Lower Hightower Cemetery|GA,Towns,34.920,-83.696,g
+Lower Hightower Church|GA,Towns,34.920,-83.695,c
+Lower Hightower Falls Lake|GA,Polk,33.938,-85.136,l
+Lower Hightower School|GA,Towns,34.923,-83.705,s
+Lower Hill Cemetery|MT,Deer Lodge,46.123,-112.958,g
+Lower Hill Valley School|PA,Huntingdon,40.341,-77.902,s
+Lower Hillsborough Flood Detention Area|FL,Hillsborough,28.096,-82.296,p
+Lower Hitt Lake|GA,Columbia,33.472,-82.212,l
+Lower Hitts Lake Dam|GA,Columbia,33.473,-82.213,d
+Lower Hiwanka Lake|WI,Langlade,45.336,-88.726,l
+Lower Hoffman Lake|CO,Larimer,40.415,-105.047,l
+Lower Hog Canyon Tank|AZ,Greenlee,33.235,-109.145,l
+Lower Hog Canyon Windmill|AZ,Cochise,31.412,-109.394,
+Lower Hog Point|AR,Arkansas,34.263,-91.068,
+Lower Hoh Fire Camp|WA,Jefferson,47.781,-124.257,
+Lower Holding Tank|AZ,Pinal,32.567,-110.935,l
+Lower Holdup Tank|NM,Socorro,33.618,-107.491,l
+Lower Hole Canyon Tank|AZ,Gila,33.878,-110.552,l
+Lower Holleman Island|TN,Jackson,36.284,-85.807,ix
+Lower Holly Lake|WI,Sawyer,45.841,-91.468,l
+Lower Holly Sugar Dam|MT,Richland,47.707,-104.124,d
+Lower Holmes Lake|MI,Iron,46.143,-88.344,l;MI,Iron,46.342,-88.831,l
+Lower Holts School|IL,Perry,38.061,-89.330,sx
+Lower Homestake Tailings Dam|CO,Mineral,37.833,-106.947,d
+Lower Homestake Tailings Pond|CO,Mineral,37.833,-106.947,l
+Lower Hondo Campground|NM,Taos,36.547,-105.549,
+Lower Honeymoon Lake|CA,Fresno,37.252,-118.766,l
+Lower Hooper Island|MD,Dorchester,38.240,-76.139,i
+Lower Hoot Owl Tank|AZ,Apache,33.584,-109.874,l
+Lower Hope Butte Reservoir|OR,Malheur,44.077,-117.445,l
+Lower Hopkins Lake|CA,Fresno,37.455,-118.828,l
+Lower Hornet Reservoir|ID,Washington,44.798,-116.728,l
+Lower Horse Creek School|WI,Richland,43.371,-90.398,sx
+Lower Horse Lake|OR,Lane,44.008,-121.894,l
+Lower Horse Mesa Tank Number Two|AZ,Gila,33.830,-110.408,l
+Lower Horsethief Lake|CA,Fresno,37.288,-119.271,l
+Lower Hot Brook Lake|ME,Washington,45.648,-67.937,l
+Lower Hot Fudge Ski Trail|MT,Missoula,47.024,-113.997,t
+Lower Howard Camp|OR,Grant,44.838,-118.723,
+Lower Hudson Lake|GA,Meriwether,32.919,-84.647,l
+Lower Hudson Lake Dam|GA,Meriwether,32.920,-84.648,d
+Lower Hudson Pond|ME,Piscataquis,46.557,-69.035,l
+Lower Hudson Regional Market|NY,Orange,41.494,-74.027,
+Lower Hull Tank|AZ,Coconino,35.972,-111.920,l
+Lower Hult Reservoir|OR,Lane,44.236,-123.500,l
+Lower Hunt Lake|MN,Douglas,46.011,-95.618,l
+Lower Hunters Ferry|KY,Jessamine,37.793,-84.489,x;KY,Madison,37.799,-84.484,x
+Lower Hunts Lake|UT,Sevier,38.533,-112.107,l
+Lower Huron Metropolitan Park|MI,Wayne,42.184,-83.428,p
+Lower Huron Par Three Golf Course|MI,Wayne,42.187,-83.422,
+Lower Hurricane Creek School|TN,Perry,35.577,-87.783,sx
+Lower Hurricane Lake Dam|AR,Newton,35.927,-92.964,d
+Lower Hurricane Reservoir|VT,Windsor,43.647,-72.369,l
+Lower Hurricane Reservoir Dam|VT,Windsor,43.646,-72.369,d
+Lower Hurricane School|KY,Pike,37.516,-82.613,s;TN,Houston,36.335,-87.933,sx;WV,Roane,38.555,-81.323,sx
+Lower Hydro WP183 Dam|WI,Price,45.913,-90.448,d
+Lower I X L Mine|MT,Cascade,46.952,-110.713,n
+Lower Ice Cave Trail|IA,Winneshiek,43.311,-91.783,t
+Lower Idaho Falls Dam|ID,Bonneville,43.471,-112.061,d
+Lower Imboden School|MO,Reynolds,37.571,-90.853,s
+Lower Indian Corral|AZ,Greenlee,33.259,-109.115,
+Lower Indian Creek Reservoir|MT,Big Horn,45.273,-107.015,l
+Lower Indian Creek Reservoir Dam|MT,Big Horn,45.273,-107.014,d
+Lower Indian Fork School|WV,Barbour,39.121,-80.095,sx
+Lower Indian Lake|CA,Fresno,37.162,-118.846,l
+Lower Indian Tank|NM,Otero,33.068,-105.392,l
+Lower Indian Well|NM,Otero,33.088,-105.357,
+Lower Inferno Ski Trail|NM,Taos,36.594,-105.453,t
+Lower Ingram School|TN,Madison,35.615,-89.033,s
+Lower Irabane Tank|NM,Chaves,32.550,-104.893,l;NM,Otero,32.217,-104.893,l
+Lower Irishtown School|IL,Clinton,38.680,-89.337,sx
+Lower Iron Bridge|AL,Dale,31.279,-85.679,r
+Lower Island|LA,St. Mary,29.753,-91.597,i;LA,Vermilion,29.821,-92.336,i;TX,Nacogdoches,31.473,-94.750,i
+Lower Island Lake|OR,Lane,43.647,-122.087,l;WI,Oconto,45.238,-88.564,l
+Lower Island Point|MD,Baltimore,39.304,-76.340,;MD,Dorchester,38.147,-76.038,
+Lower Island Run School|WV,Ritchie,39.086,-81.260,sx
+Lower J H D Sheds|WY,Laramie,41.494,-104.602,
+Lower Jack Springs Camp|CO,Larimer,40.926,-105.037,
+Lower Jack Tank|AZ,Coconino,34.710,-111.466,l
+Lower Jackass Flat Campground|ID,Custer,44.723,-114.963,
+Lower Jacks Creek School|KY,Floyd,37.341,-82.743,s
+Lower Jade Lake|WY,Fremont,43.776,-110.019,l
+Lower Jakes Gap Campsite|TN,Sevier,35.625,-83.601,
+Lower Janita Lake|NC,Forsyth,36.037,-80.290,l
+Lower Janita Lake Dam|NC,Forsyth,36.038,-80.291,d
+Lower Japan Tunnel|CO,San Miguel,37.940,-107.763,n
+Lower Jean Lake|WY,Sublette,43.109,-109.668,l
+Lower Jeptha Lake|MI,Van Buren,42.339,-86.023,l
+Lower Jerry Lake|MS,Jackson,30.544,-88.585,l
+Lower Jerry Run Natural Area|PA,Cameron,41.270,-78.060,p
+Lower Jesse Run School|WV,Lewis,39.104,-80.376,sx
+Lower Jo-Mary Lake|ME,Piscataquis,45.682,-69.001,l
+Lower Jocko Lake|MT,Missoula,47.200,-113.751,l
+Lower Joe Green Cabin|CA,Humboldt,40.777,-123.700,
+Lower Johnson Mine|TN,Monroe,35.286,-84.252,n
+Lower Jones Canyon Reservoir|OR,Harney,43.654,-118.715,l
+Lower Jones Lake|WI,Oconto,45.256,-88.671,l
+Lower Jones Windmill|TX,Jeff Davis,30.610,-104.002,
+Lower Jordan Dam|NE,Sioux,42.925,-103.803,d
+Lower Jordan Lake|WA,Skagit,48.451,-121.359,l
+Lower Jordan Reservoir|NE,Sioux,42.923,-103.802,l
+Lower Juan Miller Campground|AZ,Greenlee,33.267,-109.341,
+Lower Jug Creek Reservoir|ID,Valley,44.850,-116.001,l
+Lower Jug Lake|WA,Skagit,48.392,-121.386,l
+Lower Jumbo Mine|AZ,Yavapai,33.958,-112.570,n
+Lower Jump|UT,San Juan,38.194,-109.792,f
+Lower Junction Dam|AZ,Graham,33.376,-110.219,d
+Lower Junction Tank|AZ,Graham,33.376,-110.217,l
+Lower Junction Tank Dam|AZ,Gila,33.993,-110.223,d
+Lower Juniper Reservoir|NM,Otero,32.611,-105.790,l
+Lower Juniper Waterhole|OR,Lake,43.080,-120.602,l
+Lower Kakeout Dam|NJ,Morris,40.992,-74.364,dx
+Lower Kalama River Falls|WA,Cowlitz,46.021,-122.733,f
+Lower Kaubashine Lake|WI,Oneida,45.808,-89.742,l
+Lower Kaukauna 2-Wp-381 Dam|WI,Outagamie,44.280,-88.255,d
+Lower Kelly Lake|WI,Waukesha,42.938,-88.072,l
+Lower Kelly School|WI,Marathon,44.902,-89.533,sx
+Lower Kent School|IL,Stephenson,42.311,-89.866,sx
+Lower Kents Lake|UT,Beaver,38.239,-112.468,l
+Lower Kentucky Falls|OR,Douglas,43.931,-123.816,f
+Lower Keys Church of Christ|FL,Monroe,24.553,-81.800,c
+Lower Keys Medical Center|FL,Monroe,24.581,-81.743,h
+Lower Keys Medical Center dePoo Building|FL,Monroe,24.564,-81.767,h
+Lower Keystone Tank|AZ,Gila,33.915,-110.732,l
+Lower Kiger Island|OR,Linn,44.622,-123.183,i
+Lower Kimball Lake|WI,Washburn,46.121,-91.950,l
+Lower Kimball Lake 6|WI,Washburn,46.113,-91.952,l
+Lower Kimball Lake Dam|WI,Washburn,46.113,-91.952,d
+Lower Kimball Pond|ME,Oxford,44.098,-70.996,l
+Lower Kimberly Mine|UT,Piute,38.492,-112.396,n
+Lower King and Queen Church|VA,King and Queen,37.681,-76.754,c
+Lower King and Queen Volunteer Fire Department|VA,King William,37.665,-76.965,
+Lower King and Queen Volunteer Fire Department - Grassit Station|VA,King and Queen,37.489,-76.709,
+Lower King and Queen Volunteer Fire Department - Shacklefords Station|VA,King and Queen,37.549,-76.715,
+Lower Kings Bridge|GA,Whitfield,34.853,-84.844,r
+Lower Kings Creek Meadow|CA,Shasta,40.458,-121.449,l
+Lower Kings Creek School|KY,Letcher,37.089,-82.922,s
+Lower Kings Run School|PA,McKean,41.976,-78.283,s
+Lower Kinney Lake|CA,Alpine,38.561,-119.823,l
+Lower Kinney Lake 513-002 Dam|CA,Alpine,38.563,-119.823,d
+Lower Kinnickinnic Pond|WI,Pierce,44.850,-92.640,l
+Lower Kiski Emergency Services Station 116|PA,Armstrong,40.629,-79.609,
+Lower Kittanning Dam|PA,Blair,40.497,-78.468,d
+Lower Klamath Lake|CA,Siskiyou,41.991,-121.743,l
+Lower Klamath Lake Sump|CA,Siskiyou,41.904,-121.691,l
+Lower Klamath National Wildlife Refuge|CA,Siskiyou,41.964,-121.722,p
+Lower Klondike Dam|PA,Wayne,41.253,-75.450,d
+Lower Klondike Pond|PA,Wayne,41.254,-75.449,l
+Lower Knob Lake|ID,Idaho,45.630,-115.919,l
+Lower Kohanza Dam|CT,Fairfield,41.415,-73.478,d
+Lower Kohanza Lake|CT,Fairfield,41.416,-73.479,l
+Lower La Cinta Windmill|NM,San Miguel,35.659,-104.070,
+Lower La Manga Windmill|NM,San Miguel,35.353,-104.107,
+Lower LaPomkeag Lake|ME,Penobscot,46.374,-68.599,l
+Lower Lagoon|CT,New Haven,41.226,-73.057,l;CT,New London,41.314,-72.013,l
+Lower Lagrange Landing|TN,Stewart,36.367,-87.996,x
+Lower Laguna Tank|AZ,Coconino,35.923,-113.044,l
+Lower Lagunitas Campground|NM,Rio Arriba,36.885,-106.324,
+Lower Lake|AL,Butler,31.899,-86.683,l;AR,Hot Spring,34.486,-92.770,l;AR,Miller,33.303,-93.992,l;AZ,Maricopa,33.841,-112.268,l;CA,Modoc,41.249,-120.038,l;CA,Trinity,40.016,-123.492,l;CO,Archuleta,37.030,-106.526,l;GA,Chattooga,34.440,-85.343,l;GA,Ware,30.947,-82.459,l;IN,LaPorte,41.626,-86.718,l;MI,Barry,42.696,-85.246,l;MI,Kent,43.278,-85.582,l;MI,Washtenaw,42.088,-84.077,l;MN,Hennepin,44.934,-93.542,l;MS,Panola,34.402,-89.803,l;MT,Hill,48.410,-109.725,l;NC,Randolph,35.880,-80.033,l;NJ,Ocean,39.838,-74.198,l;NY,Chautauqua,42.345,-79.316,l;NY,St. Lawrence,44.582,-75.301,l;NY,Suffolk,40.836,-72.923,l;NY,Westchester,41.059,-73.845,l;OR,Marion,44.826,-121.806,l;PA,Chester,39.980,-75.610,lx;PA,Crawford,41.548,-80.366,l;PA,Monroe,41.228,-75.235,l;PA,Pike,41.316,-75.223,l;PA,Susquehanna,41.805,-75.758,l;PA,Westmoreland,40.319,-79.477,l;TX,Colorado,29.553,-96.339,l;TX,Smith,32.315,-95.253,l;UT,Duchesne,40.130,-110.594,l;WI,Polk,45.344,-92.697,l;WI,Richland,43.190,-90.645,l
+Lower Lake - Green Acres Estates|AR,Sharp,35.960,-91.568,l
+Lower Lake Avery|TX,Trinity,31.046,-95.131,l
+Lower Lake Avery Dam|TX,Trinity,31.045,-95.130,d
+Lower Lake Beach|MS,Panola,34.400,-89.794,e
+Lower Lake Beach Public Use Area|MS,Panola,34.401,-89.794,p
+Lower Lake Capri|GA,Rockdale,33.719,-84.051,l
+Lower Lake Capri Dam|GA,Rockdale,33.720,-84.050,d
+Lower Lake Cemetery|CA,Lake,38.917,-122.605,g
+Lower Lake Chapparel Dam|MO,Boone,39.157,-92.242,d
+Lower Lake Community United Methodist Church|CA,Lake,38.911,-122.609,c
+Lower Lake Contrary|MO,Buchanan,39.689,-94.926,lx
+Lower Lake Dam|GA,Chattooga,34.442,-85.347,d;PA,Pike,41.318,-75.210,d;PA,Susquehanna,41.803,-75.763,d;TX,Smith,32.315,-95.254,d;VA,Fairfax,38.933,-77.326,d
+Lower Lake Dam Number 2|MT,Missoula,47.008,-113.911,d
+Lower Lake Elementary School|CA,Lake,38.912,-122.608,s
+Lower Lake Greenwood Fire Station|SC,Greenwood,34.196,-81.983,
+Lower Lake Greenwood Fire Station 60|SC,Greenwood,34.185,-81.950,
+Lower Lake High School|CA,Lake,38.914,-122.607,s
+Lower Lake Hominy|OK,Osage,36.428,-96.438,l;OK,Osage,36.433,-96.435,l
+Lower Lake Hominy Dam|OK,Osage,36.433,-96.435,d
+Lower Lake Jew Jon|AR,Lafayette,33.153,-93.697,l
+Lower Lake Lafayette|FL,Leon,30.432,-84.153,l
+Lower Lake Louise|FL,Volusia,29.332,-81.504,l
+Lower Lake Mary|AZ,Coconino,35.105,-111.572,l
+Lower Lake Mary Dam|AZ,Coconino,35.113,-111.583,d
+Lower Lake Mary Picnic Area|AZ,Coconino,35.111,-111.584,
+Lower Lake Minnie Ha-Ha|MO,Ste. Genevieve,37.811,-90.061,l
+Lower Lake Nemahbin WP439 Dam|WI,Waukesha,43.057,-88.442,d
+Lower Lake Recreation Area|AR,Clark,34.177,-93.099,p
+Lower Lake Recreation Site|OR,Marion,44.823,-121.798,
+Lower Lake Royer Dam|MD,Washington,39.710,-77.496,d
+Lower Lake Schoolhouse Historic Site|CA,Lake,38.909,-122.606,p
+Lower Lake Shenandoah|VA,Greene,38.242,-78.443,l
+Lower Lake Stone Jail|CA,Lake,38.910,-122.610,
+Lower Lake Swamp|FL,Hernando,28.497,-82.134,q
+Lower Lake Winery|CA,Lake,38.897,-122.613,
+Lower Lake of Twin Lakes|MT,Missoula,47.008,-113.911,l
+Lower Lamarck Lake|CA,Inyo,37.217,-118.643,l
+Lower Lamphier Lake|CO,Gunnison,38.676,-106.587,l
+Lower Langston Landing|FL,Liberty,30.129,-84.671,
+Lower Latenache School|LA,Pointe Coupee,30.783,-91.732,sx
+Lower Latham Dam|CO,Weld,40.351,-104.642,d
+Lower Latham Reservoir|CO,Weld,40.346,-104.639,l
+Lower Laurel Creek School|KY,Leslie,36.970,-83.320,s
+Lower Laurel Fork Church|KY,Whitley,36.626,-83.972,c
+Lower Laurel Fork School|WV,Upshur,38.869,-80.265,sx
+Lower Laurel School|KY,Clay,37.225,-83.730,s;KY,Greenup,38.447,-82.950,s;WV,Wayne,38.137,-82.365,sx
+Lower Lawrence Lake|MN,Itasca,47.414,-93.381,l
+Lower Lead King Lake|WA,Pend Oreille,48.942,-117.356,l
+Lower Lead Mountain Dam|ME,Hancock,44.845,-68.177,d
+Lower Lead Mountain Pond|ME,Hancock,44.845,-68.177,l
+Lower Leavry Pond|NM,Rio Arriba,36.550,-107.071,l
+Lower Legion Lake|SC,Richland,33.998,-80.931,l
+Lower Lehman Creek Campground|NV,White Pine,39.017,-114.238,
+Lower Leitner Pond|GA,Richmond,33.348,-82.244,l
+Lower Leland Landing|AR,Chicot,33.380,-91.125,
+Lower Lester Cemetery|IL,Douglas,39.783,-88.363,g
+Lower Letherby Falls|MI,Baraga,46.808,-88.087,f
+Lower Lettermen Mine|MT,Sanders,47.429,-114.895,n
+Lower Liberty School|PA,Perry,40.422,-77.459,sx
+Lower Lick Creek School|KY,Lawrence,38.086,-82.616,sx
+Lower Lick Fork Church|KY,Rowan,38.093,-83.410,c
+Lower Lick Tank|NM,Otero,32.644,-105.472,l
+Lower Light Baptist Church|LA,Orleans,30.013,-90.012,c
+Lower Light Mission Tabernacle Church|MI,Monroe,41.900,-83.708,c
+Lower Limestone Ski Trail|MT,Gallatin,45.817,-110.897,t
+Lower Limestone Tank|AZ,Gila,33.869,-110.377,l;AZ,Yavapai,34.992,-112.461,l
+Lower Limited Ski Trail|MT,Carbon,45.187,-109.351,t
+Lower Lindsey 97-036 Dam|CA,Nevada,39.412,-120.644,d
+Lower Line School|MS,Perry,31.408,-88.985,sx
+Lower Lisbon Dam|NH,Grafton,44.215,-71.913,d
+Lower Lisbon Street Historic District|ME,Androscoggin,44.094,-70.215,p
+Lower Little Berger School|MO,Gasconade,38.660,-91.395,sx
+Lower Little Creek School|KY,Pike,37.388,-82.515,sx
+Lower Little Dry Creek Working|NM,Catron,33.233,-108.717,n
+Lower Little Floyd Tank|AZ,Greenlee,33.212,-109.105,l
+Lower Little River Dam Number One|NC,Alexander,35.892,-81.236,d
+Lower Little River Dam Number Two|NC,Alexander,35.892,-81.236,d
+Lower Little Truckee Campground|CA,Sierra,39.471,-120.134,;CA,Sierra,39.485,-120.237,
+Lower Little York Lake|NY,Cortland,42.692,-76.164,l
+Lower Locks|MA,Middlesex,42.644,-71.308,d
+Lower Lockwood Tank|AZ,Coconino,35.698,-111.755,l
+Lower Lodi School|NE,Custer,41.192,-99.844,sx
+Lower Log Road Campground|AZ,Navajo,33.995,-109.886,
+Lower Lola Montez Lake|CA,Nevada,39.349,-120.424,l
+Lower Loman Well|NM,Doña Ana,32.486,-106.568,
+Lower Lone Tree Reservoir|MT,Valley,47.948,-106.905,l
+Lower Long Cane Cemetery|SC,McCormick,34.016,-82.349,g
+Lower Long Creek Church|TN,Stewart,36.476,-87.788,c
+Lower Long Creek School|TN,Stewart,36.476,-87.797,s
+Lower Long Draw Tank|AZ,Navajo,34.519,-110.507,l
+Lower Long Fork School|KY,Pike,37.321,-82.620,sx;KY,Pike,37.322,-82.621,s
+Lower Long Lake|CA,Mono,38.226,-119.570,l;CO,Jefferson,39.821,-105.231,l;IN,Noble,41.374,-85.489,l;LA,Caldwell,32.033,-92.013,l;MI,Oakland,42.588,-83.295,l;MN,Crow Wing,46.280,-94.086,l;MN,Mahnomen,47.468,-95.565,l
+Lower Long Lake Dam|CO,Jefferson,39.819,-105.227,d;MN,Crow Wing,46.272,-94.104,d
+Lower Long Pond|MA,Middlesex,42.563,-71.545,l
+Lower Long Pond Dam|MA,Middlesex,42.562,-71.546,d
+Lower Long Water Tank|NM,Chaves,32.585,-105.072,l
+Lower Loon Creek Airport|ID,Lemhi,44.808,-114.809,a
+Lower Loon Creek Bridge|ID,Custer,44.804,-114.808,r
+Lower Lopez Tank|NM,Rio Arriba,36.444,-106.405,l
+Lower Los Fresnos Crossing|TX,Presidio,30.347,-104.819,
+Lower Lost Lake 2WP936 Dam|WI,Burnett,46.018,-92.064,d
+Lower Lostwood Lake|ND,Mountrail,48.540,-102.456,l
+Lower Lotts Creek Church|GA,Bulloch,32.355,-81.855,c
+Lower Love Park|TX,Ellis,32.278,-96.646,p
+Lower Lovett Place|NM,Hidalgo,31.656,-108.943,
+Lower Lutheran Church|WI,Dunn,45.165,-91.722,cx
+Lower Lynch Cove|WA,Mason,47.155,-123.047,b
+Lower Lynncamp School|WV,Ritchie,39.236,-80.921,sx
+Lower MacIntosh School|KY,Leslie,37.206,-83.334,s
+Lower Macedonia Baptist Church|SC,Chesterfield,34.668,-80.008,c
+Lower Macungie Fire Department Station 30|PA,Lehigh,40.564,-75.554,
+Lower Macungie Township Park|PA,Lehigh,40.525,-75.601,p
+Lower Macungie Township School|PA,Lehigh,40.539,-75.569,s
+Lower Macwahoc Lake|ME,Aroostook,45.821,-68.269,l
+Lower Madison Lodge|AL,Clarke,31.322,-87.785,
+Lower Madison School|MT,Gallatin,45.839,-111.487,sx
+Lower Magill Prospect|TN,Monroe,35.290,-84.248,n
+Lower Magruder Branch Park|MD,Montgomery,39.241,-77.197,p
+Lower Mahanoy Fire Company Station 62|PA,Northumberland,40.653,-76.900,
+Lower Main Street Historic District|NY,Dutchess,41.508,-73.976,p
+Lower Makefield Township Police Department|PA,Bucks,40.225,-74.844,
+Lower Mambo Ski Trail|MT,Lincoln,48.605,-115.630,t
+Lower Mammoth|UT,Juab,39.927,-112.117,n
+Lower Mangrum School|AR,Craighead,35.777,-90.375,sx
+Lower Maple River Cemetery|ND,Cass,46.969,-96.925,g
+Lower Marilyn Lake|OR,Lane,43.622,-122.056,l
+Lower Maringouin School|LA,Iberville,30.416,-91.504,sx
+Lower Mark Island|ME,Lincoln,43.793,-69.676,i
+Lower Marlboro Airport|MD,Calvert,38.652,-76.678,ax
+Lower Marlboro United Methodist Church|MD,Calvert,38.655,-76.682,c
+Lower Marr Tank|NM,Socorro,34.219,-106.572,l
+Lower Marsh|TX,Harris,29.540,-94.460,q
+Lower Marsh Creek Church|KY,McCreary,36.648,-84.380,c
+Lower Marsh Creek Presbyterian Cemetery|PA,Adams,39.833,-77.299,g
+Lower Marsh Creek School|PA,Adams,39.812,-77.320,s
+Lower Martinez Tank|AZ,Navajo,34.100,-110.619,l
+Lower Marys River Dam Site|NV,Elko,41.545,-115.279,
+Lower Massapoag Pond|MA,Middlesex,42.664,-71.493,l
+Lower Matecumbe Key|FL,Monroe,24.863,-80.717,i
+Lower Maxwell Mine|CO,Clear Creek,39.763,-105.676,n
+Lower Mayfair Playground|PA,Philadelphia,40.029,-75.061,p
+Lower Mayville Millpond 174|WI,Dodge,43.505,-88.540,l
+Lower Mc Cauley Tank|AZ,Coconino,35.201,-112.348,l
+Lower McCall Lake|WI,Menominee,45.061,-88.745,l
+Lower McCammon Island|TN,Blount,35.796,-83.894,i
+Lower McCarley Cemetery|OH,Gallia,38.963,-82.330,g
+Lower McElmurray Lake|SC,Aiken,33.413,-81.818,l
+Lower McGee Tank|NM,Otero,32.905,-105.473,l
+Lower McKellars Pond|NC,Cumberland,35.158,-79.048,l
+Lower McKenzie Lake|WI,Washburn,45.984,-92.021,l
+Lower McKinney Tank|AZ,Graham,33.162,-110.029,l
+Lower McNulty Reservoir|OR,Malheur,43.399,-117.631,l
+Lower Meadow Trail|CA,Placer,39.030,-120.501,t
+Lower Meadows Cemetery|MA,Franklin,42.595,-72.620,g
+Lower Medicine Creek Dam 200|NE,Frontier,40.648,-100.447,d
+Lower Medicine Lodge Lake|WY,Big Horn,44.404,-107.404,l
+Lower Medio Windmill|NM,San Miguel,35.627,-103.926,
+Lower Melton Landing|TN,Benton,36.158,-87.918,x
+Lower Melville Cemetery|NY,Suffolk,40.767,-73.425,g
+Lower Melville Church|NY,Suffolk,40.767,-73.424,c
+Lower Melville School|NY,Suffolk,40.767,-73.415,sx
+Lower Memorial Lake|FL,Okaloosa,30.462,-86.532,l
+Lower Menton Lake|MN,Cass,47.172,-93.966,l
+Lower Merced Pass Lake|CA,Madera,37.626,-119.449,l
+Lower Merchants Lake|NC,Guilford,36.238,-80.012,l
+Lower Merchants Lake Dam|NC,Guilford,36.238,-80.013,d
+Lower Merino Pond Dam|MA,Worcester,42.050,-71.891,d
+Lower Merion Baptist Church Cemetery|PA,Montgomery,40.032,-75.314,g
+Lower Merion High School|PA,Montgomery,40.011,-75.280,s
+Lower Merion Police Department|PA,Montgomery,40.007,-75.288,
+Lower Merion Township Hall|PA,Bucks,40.007,-75.288,
+Lower Merion Township Park|PA,Montgomery,40.041,-75.260,p
+Lower Merion-Main Police Station|PA,Bucks,40.007,-75.288,
+Lower Mesa Falls|ID,Fremont,44.175,-111.320,f
+Lower Miami Beach Ski Trail|MT,Carbon,45.187,-109.351,t
+Lower Miami Cemetery|OH,Montgomery,39.711,-84.277,g
+Lower Miami Church|OH,Montgomery,39.710,-84.280,c
+Lower Michigan Dam|CO,Park,39.428,-105.899,d
+Lower Michigan Reservoir|CO,Park,39.428,-105.899,l
+Lower Middle Branch Pond|ME,Hancock,44.878,-68.227,l
+Lower Middle Tank|AZ,Yavapai,34.475,-112.192,l
+Lower Middlesex Volunteer Fire Department|VA,Middlesex,37.554,-76.346,
+Lower Midland Bridge|OR,Columbia,46.120,-123.281,r
+Lower Midland Ski Trail|NM,Santa Fe,35.791,-105.795,t
+Lower Milford Elementary School|PA,Lehigh,40.479,-75.467,s
+Lower Milford Township Fire Company 1 Station 13|PA,Lehigh,40.504,-75.445,
+Lower Mill|NM,Chaves,33.254,-104.685,
+Lower Mill Creek School|KY,Clay,37.018,-83.659,s;KY,Knott,37.308,-83.033,s;WV,Kanawha,38.388,-81.542,sx;WY,Fremont,42.997,-108.716,s
+Lower Mill Lake|CA,Siskiyou,41.266,-122.757,l
+Lower Mill Pond|CT,Middlesex,41.545,-72.639,l;MI,Calhoun,42.310,-85.187,l
+Lower Mill Pond Dam|CT,Middlesex,41.546,-72.640,d;MA,Barnstable,41.743,-70.111,d
+Lower Mill Pond Falls|MI,Dickinson,45.984,-87.845,f
+Lower Miller Crossing|CA,Madera,37.483,-119.208,
+Lower Miller Lake|GA,Jenkins,32.883,-82.118,l
+Lower Miller Lake Dam|GA,Jenkins,32.880,-82.117,d
+Lower Miller Reservoir|OR,Malheur,43.198,-117.695,l
+Lower Millpond|CT,New London,41.338,-72.318,l;MA,Barnstable,41.741,-70.110,l;MA,Essex,42.718,-70.937,l;MA,Hampshire,42.273,-72.659,l
+Lower Millpond Dam|MA,Essex,42.721,-70.936,d;MA,Hampshire,42.276,-72.656,d
+Lower Mills Creek Lake|CA,Fresno,37.399,-118.811,l
+Lower Millstone School|KY,Letcher,37.169,-82.753,sx
+Lower Milton Lake|MN,Cass,47.142,-93.938,l
+Lower Mimbres Volunteer Fire Department|NM,Grant,32.628,-107.868,;NM,Grant,32.750,-107.892,
+Lower Minder Binder Ski Trail|NM,Colfax,36.388,-105.273,t
+Lower Miner Lakes|MT,Beaverhead,45.323,-113.574,l
+Lower Mission Lake|MN,Crow Wing,46.533,-94.100,l
+Lower Missouri Lake|WY,Carbon,41.354,-106.368,l
+Lower Mister K Ski Trail|MT,Madison,45.281,-111.407,t
+Lower Mitchell Cemetery|OR,Wheeler,44.570,-120.165,g
+Lower Mohawk Lake|CO,Summit,39.422,-106.087,l
+Lower Mongaup Cemetery|NY,Sullivan,41.428,-74.757,g
+Lower Monroe Lake|NC,Moore,35.226,-79.443,l
+Lower Monroe Lake Dam|NC,Moore,35.227,-79.445,d
+Lower Montana Ridge Cemetery|WI,Buffalo,44.371,-91.570,g
+Lower Montegut School|LA,Terrebonne,29.421,-90.569,s
+Lower Montgomery Creek School|KY,Knott,37.356,-83.036,s
+Lower Monumental Dam|WA,Franklin,46.564,-118.539,d
+Lower Monumental Dam Heliport|WA,Franklin,46.569,-118.537,a
+Lower Monumental State Airport|WA,Walla Walla,46.552,-118.535,a
+Lower Moon Landing|TN,Meigs,35.438,-84.947,x
+Lower Moonshine Ski Trail|NM,Lincoln,33.397,-105.789,t
+Lower Moore Lake|AR,Miller,33.450,-93.928,l
+Lower Moose Pond|NY,Hamilton,44.077,-74.410,l
+Lower Moquitch Tank|AZ,Coconino,36.612,-112.291,l
+Lower Moreland Middle School|PA,Montgomery,40.125,-75.061,s
+Lower Moreland Park|PA,Montgomery,40.148,-75.045,p
+Lower Moreland School|NY,Schuyler,42.306,-76.897,sx
+Lower Moreland Senior High School|PA,Montgomery,40.122,-75.062,s
+Lower Moreland Town Hall|PA,Montgomery,40.124,-75.062,
+Lower Moreland Township Police Department|PA,Montgomery,40.124,-75.062,
+Lower Moreland Township Police Station|PA,Montgomery,40.123,-75.063,
+Lower Morgan Lake|CA,Inyo,37.386,-118.733,l
+Lower Morningstar Ski Trail|MT,Madison,45.281,-111.407,t
+Lower Morse Lake|NJ,Passaic,41.022,-74.316,l
+Lower Morse Lake Waterfowl Production Area|IA,Wright,42.806,-93.670,p
+Lower Mound Cemetery|IN,Vermillion,40.111,-87.432,g
+Lower Mount Bethel Sandt's Eddy Fire Company Station 26|PA,Northampton,40.781,-75.183,
+Lower Mount Glen Lake|NJ,Passaic,41.077,-74.365,l
+Lower Mount Glen Lake Dam|NJ,Passaic,41.079,-74.364,d
+Lower Mount Pleasant Dam|PA,Luzerne,40.918,-76.024,d
+Lower Mount Pleasant Powerplant|UT,Sanpete,39.540,-111.375,
+Lower Mountain|UT,Washington,37.098,-113.010,m;WV,Pocahontas,38.369,-79.863,m
+Lower Mountain Lake|NH,Grafton,44.124,-71.959,l
+Lower Mountain Lake Dam|NH,Grafton,44.127,-71.960,d
+Lower Mountain Pond|NH,Grafton,44.300,-71.937,l
+Lower Mouth|NY,Clinton,44.556,-73.423,
+Lower Mowry Corral|AZ,Santa Cruz,31.425,-110.677,
+Lower Mud Lake|LA,Cameron,29.755,-93.030,b;ME,Washington,45.094,-67.558,l;MN,Hubbard,47.062,-95.094,l
+Lower Mud Tank|AZ,Gila,33.852,-110.471,l
+Lower Muddy Cemetery|IL,Coles,39.395,-88.322,g
+Lower Muddy Hollow Dam|CA,Marin,38.033,-122.884,d
+Lower Muhlenburg Church|PA,Luzerne,41.217,-76.152,c
+Lower Muldoon Tank|CA,Modoc,41.984,-120.693,l
+Lower Mule Windmill|NM,San Miguel,35.611,-104.020,
+Lower Mullys Ski Trail|MT,Flathead,48.485,-114.354,t
+Lower Mundo Dam|NM,Rio Arriba,36.875,-106.927,d
+Lower Municipal Golf Course Lake|MO,Boone,38.976,-92.370,l
+Lower Murphy Dam|CA,Marin,38.068,-122.918,d
+Lower Myakka Lake|FL,Sarasota,27.217,-82.327,l
+Lower Mystic Lake|MA,Middlesex,42.426,-71.147,l
+Lower Naches Community Park|WA,Yakima,46.659,-120.603,p
+Lower Naches Grange|WA,Yakima,46.660,-120.603,
+Lower Napier Cemetery|WV,Wayne,38.119,-82.425,g
+Lower Narrows|CA,San Bernardino,34.573,-117.319,w;UT,Tooele,40.494,-112.584,w;WI,Sauk,43.497,-89.631,w
+Lower Narrows Campground|UT,Tooele,40.492,-112.592,
+Lower Narrows Pond|ME,Kennebec,44.291,-69.951,l
+Lower Narrows School|WI,Sauk,43.504,-89.623,sx
+Lower Nash Mine|CA,Trinity,41.113,-122.888,n;CA,Trinity,41.118,-122.894,n
+Lower Nashotah Lake|WI,Waukesha,43.077,-88.434,l
+Lower Naukeag Lake|MA,Worcester,42.668,-71.957,l
+Lower Naukeag Lake Dam|MA,Worcester,42.670,-71.966,d
+Lower Nazareth Elementary School|PA,Northampton,40.706,-75.336,s
+Lower Neches Wildlife Management Area - Adams Bayou|TX,Orange,30.057,-93.733,p
+Lower Neches Wildlife Management Area - Bessie Height|TX,Orange,30.033,-93.930,p
+Lower Neches Wildlife Management Area - Old River|TX,Orange,30.005,-93.837,p
+Lower Neck|MA,Norfolk,42.255,-70.924,
+Lower Neck Cove|MA,Norfolk,42.262,-70.925,b
+Lower Neely School|MO,Andrew,40.068,-94.809,sx
+Lower Negro Island|ME,Hancock,44.405,-68.771,i
+Lower Nemahbin Lake|WI,Waukesha,43.048,-88.434,l
+Lower New Albion Cemetery|NY,Cattaraugus,42.303,-78.912,g
+Lower New Year Mine|MT,Fergus,47.155,-109.319,n
+Lower Newberne School|WV,Gilmer,39.033,-80.898,sx
+Lower Newell Windmill|TX,Val Verde,30.057,-100.933,
+Lower Newport Bay|CA,Orange,33.613,-117.906,b
+Lower Newport Cemetery|OH,Washington,39.356,-81.343,g
+Lower Niagara River State Park|NY,Niagara,43.213,-79.041,p
+Lower Nichol Flat Reservoir|ID,Owyhee,42.333,-116.237,l
+Lower Nicolet Ranges|MI,Chippewa,46.321,-84.172,
+Lower Nike Park|PA,Bucks,40.239,-75.165,p
+Lower Nine Mile Dam|WI,Oneida,45.893,-89.120,d
+Lower Nine Mile Lake 25|WI,Oneida,45.893,-89.120,l
+Lower Ninemile Lake|WI,Vilas,45.898,-89.096,l
+Lower Ninemile Mine|MT,Missoula,47.215,-114.658,n
+Lower Nobel Draw Tank|AZ,Apache,33.874,-109.184,l
+Lower Noland - Monteith Cemetery|NC,Swain,35.487,-83.509,g
+Lower Noonday Camp|CA,Inyo,35.800,-116.101,
+Lower North Branch School|WI,Jackson,44.415,-90.994,sx
+Lower North Eden Reservoir|UT,Rich,41.987,-111.245,l
+Lower North Falls|OR,Marion,44.892,-122.647,f
+Lower North River Dam Number 82|VA,Rockingham,38.588,-79.121,d
+Lower North River Number 22a Dam|VA,Rockingham,38.562,-79.090,d
+Lower North River Number 78 Dam|VA,Rockingham,38.448,-79.160,d
+Lower North River Number 80 Dam|VA,Rockingham,38.472,-79.061,d
+Lower North River Number 81c Dam|VA,Rockingham,38.570,-79.136,d
+Lower North River Number 83 Dam|VA,Rockingham,38.470,-79.143,d
+Lower North River Site 82 Lake|VA,Rockingham,38.588,-79.121,l
+Lower North Star Tank|NM,Catron,33.550,-108.090,l
+Lower North Tank|AZ,Mohave,36.381,-113.648,l
+Lower North Wood County Park 2WP371 Dam|WI,Wood,44.512,-90.138,d
+Lower Northampton Church|VA,Northampton,37.246,-75.972,c
+Lower Norton Reservoir|VA,Norton (city),36.915,-82.626,l
+Lower Norton Reservoir Dam|VA,Norton (city),36.916,-82.627,d
+Lower Nunn Creek Trail|CO,Larimer,40.752,-105.842,t
+Lower Nutrias School|NM,Rio Arriba,36.568,-106.596,s
+Lower Nyack Landing|NY,Rockland,41.089,-73.915,
+Lower Nye Campground|CA,Lake,39.443,-122.826,
+Lower O'Brien Campground|ID,Custer,44.257,-114.695,
+Lower Oak Bay Recreational Vehicle Park|WA,Jefferson,48.022,-122.731,
+Lower Oak Creek Corral|AZ,Greenlee,33.451,-109.200,
+Lower Oak Creek Windmill|AZ,Yavapai,34.142,-112.490,
+Lower Oak Grove School|GA,Murray,34.707,-84.762,sx;KY,Clinton,36.692,-85.044,sx
+Lower Oconee Community Hospital|GA,Wheeler,32.180,-82.672,h
+Lower Oconto Falls 1857c195 Dam|WI,Oconto,44.872,-88.143,d
+Lower Odell School|MO,Laclede,37.544,-92.602,s
+Lower Old Athens Cemetery|LA,Claiborne,32.645,-93.060,g
+Lower Old Brake|AR,Ouachita,33.665,-92.879,l
+Lower Old Glory Mine|MT,Fergus,47.235,-109.136,n
+Lower Old Nelson Mine|MT,Fergus,47.174,-109.218,n
+Lower Old River|AR,Ouachita,33.635,-92.836,l
+Lower One Tank|AZ,Santa Cruz,31.364,-110.655,l
+Lower Open Brook School|PA,McKean,41.833,-78.359,s
+Lower Ophelia Landing|AL,Tuscaloosa,33.170,-87.678,
+Lower Oracle Ridge Trailhead|AZ,Pinal,32.598,-110.757,
+Lower Orange Reservoir|VT,Orange,44.163,-72.423,l
+Lower Orange Reservoir Dam|VT,Orange,44.162,-72.422,d
+Lower Orchard|PA,Bucks,40.142,-74.877,
+Lower Oso Campground|CA,Santa Barbara,34.547,-119.777,
+Lower Oso Windmill|NM,San Miguel,35.310,-104.085,
+Lower Otay Camping Area|CA,San Diego,32.608,-116.929,
+Lower Otay Filtration Plant|CA,San Diego,32.606,-116.931,
+Lower Otay Lake|CA,San Diego,32.626,-116.924,l
+Lower Otter Creek Overlook|VA,Amherst,37.561,-79.352,
+Lower Otter School|KY,Clay,37.039,-83.687,s
+Lower Otterslide School|WV,Ritchie,39.136,-80.903,sx
+Lower Ottoson Lake|UT,Duchesne,40.705,-110.628,l
+Lower Ottoway Lake|CA,Madera,37.643,-119.419,l
+Lower Owl Creek Dam|PA,Schuylkill,40.792,-75.935,d
+Lower Ox Frame Gulch Mine|MT,Fergus,47.145,-109.235,n
+Lower Ox Lake|WI,Douglas,46.306,-91.766,l
+Lower Oxbrook Lake|ME,Washington,45.281,-67.843,l
+Lower Oxford School|WV,Ritchie,39.194,-80.884,sx
+Lower Oxhead Pond|ME,Hancock,45.079,-68.228,l
+Lower PV Trick Tank|AZ,Gila,34.130,-110.908,l
+Lower Pacifico Campground|CA,Los Angeles,34.381,-118.041,
+Lower Pahranagat Lake|NV,Lincoln,37.220,-115.085,l
+Lower Paint Dam|MI,Iron,46.021,-88.258,d
+Lower Paint Rock Lake|WY,Big Horn,44.393,-107.382,l
+Lower Paint Rock Lake Campground|WY,Big Horn,44.396,-107.383,
+Lower Palisades Lake|ID,Bonneville,43.427,-111.158,l;WA,Pierce,46.954,-121.590,l
+Lower Paloma Dam|AZ,Santa Cruz,31.423,-110.810,d
+Lower Panaca Lake|MN,Itasca,47.298,-93.254,l
+Lower Panther Island|AR,Greene,36.095,-90.343,i
+Lower Paradise Lake|IN,Morgan,39.515,-86.262,l
+Lower Paradise Lake Dam|IN,Morgan,39.516,-86.262,d
+Lower Paradise School|MT,Blaine,48.533,-108.920,sx
+Lower Paradise Ski Trail|MT,Missoula,47.024,-113.997,t
+Lower Parish Lake|AR,Desha,34.077,-91.159,l
+Lower Park|MN,Nobles,43.640,-95.938,p
+Lower Park Falls Flowage 762|WI,Price,45.913,-90.448,l
+Lower Park Heights Multi-Purpose Center|MD,Baltimore (city),39.334,-76.664,
+Lower Parker Falls|OR,Lane,43.636,-122.607,f
+Lower Parker School|MO,Dent,37.439,-91.623,s
+Lower Partridge Pond|ME,Piscataquis,46.370,-69.168,l
+Lower Pass|LA,St. Mary,29.576,-91.311,b;LA,Terrebonne,29.548,-91.201,b;WI,Monroe,43.972,-90.722,w
+Lower Pasture Tank|AZ,Navajo,33.693,-109.950,l;NM,Grant,33.131,-108.994,l
+Lower Path Valley Cemetery|PA,Franklin,40.053,-77.845,g
+Lower Patroon Island|NY,Albany,42.667,-73.730,i
+Lower Patten Pond|ME,Hancock,44.541,-68.546,l
+Lower Patten Pond Dam|ME,Hancock,44.527,-68.516,d
+Lower Pattersons Mill|VA,Bedford,37.382,-79.600,x
+Lower Patton Ski Trail|NM,Taos,36.594,-105.453,t
+Lower Pauline Trick Tank|AZ,Santa Cruz,31.502,-110.517,l
+Lower Pauls Lake|TX,Bailey,33.980,-102.720,l
+Lower Pauness Lake|MN,St. Louis,48.197,-92.248,l
+Lower Pawn Lake|WA,Chelan,47.978,-120.470,l
+Lower Pawtucket Canal Dam|MA,Middlesex,42.643,-71.308,d
+Lower Pawtucket Canal Reservoir|MA,Middlesex,42.643,-71.308,l
+Lower Paxton Junior High School|PA,Dauphin,40.319,-76.786,s
+Lower Paxton Township Police Department|PA,Dauphin,40.298,-76.805,
+Lower Peach Blossom Farms|MD,Talbot,38.734,-76.064,
+Lower Peach Tree Cemetery|AL,Wilcox,31.845,-87.558,g
+Lower Peach Tree Ferry|AL,Wilcox,31.853,-87.535,x
+Lower Peach Tree School|AL,Wilcox,31.863,-87.576,s
+Lower Peach Tree Volunteer Fire Department|AL,Wilcox,31.847,-87.565,
+Lower Peach Valley Dam|CO,Delta,38.734,-107.905,d
+Lower Peachtree Landing|AL,Wilcox,31.841,-87.532,
+Lower Peak Lake 97-037 Dam|CA,Placer,39.304,-120.439,d
+Lower Peavine Creek Dam|NV,Washoe,39.533,-119.851,d
+Lower Peavine Creek Reservoir|NV,Washoe,39.533,-119.851,l
+Lower Peck Mine|TN,Monroe,35.293,-84.246,n
+Lower Pecks Pond Dam|MA,Berkshire,42.472,-73.261,d
+Lower Peebles Ski Trail|NM,Lincoln,33.397,-105.789,t
+Lower Peedee Mine|TN,Washington,36.165,-82.479,n
+Lower Peeler Lake|CO,Gunnison,38.901,-107.074,l
+Lower Peewink Mine|CO,Boulder,40.004,-105.435,n
+Lower Peninsula / Last Chance|OR,Tillamook,45.455,-123.687,
+Lower Pennridge High School|PA,Bucks,40.388,-75.273,s
+Lower Penstemon Campground|ID,Twin Falls,42.197,-114.283,
+Lower Peppermint Campground|CA,Tulare,36.066,-118.491,
+Lower Perkiomen Valley County Park|PA,Montgomery,40.130,-75.450,p
+Lower Peters Canyon Reservoir|CA,Orange,33.760,-117.771,l
+Lower Peterson Bay|FL,Holmes,30.838,-85.968,q
+Lower Peterson Lake|MN,Wabasha,44.321,-91.940,l
+Lower Peterson Reservoir|CO,Pueblo,37.881,-104.339,l
+Lower Petite Lake|CA,Fresno,37.307,-118.710,l
+Lower Pettibone Lake|MI,Oakland,42.625,-83.610,l
+Lower Phantom Lake|WI,Waukesha,42.858,-88.340,l
+Lower Phoebe Lake|WA,Chelan,47.604,-121.105,l
+Lower Pickerel Lake|MI,Lake,44.153,-85.968,l
+Lower Picnic Area|OH,Greene,39.784,-83.864,
+Lower Piedra Campground|CO,Archuleta,37.242,-107.343,
+Lower Pierce Ranch|CA,Marin,38.224,-122.979,
+Lower Pierce Tank|AZ,Navajo,34.532,-110.481,l
+Lower Pigeon Lake|MN,Itasca,47.564,-94.162,l
+Lower Pigeon Lake Game Refuge|MN,Itasca,47.571,-94.156,p
+Lower Pigeon Tank|NM,Socorro,33.689,-107.626,l;NM,Socorro,33.726,-107.627,l
+Lower Pilot Knob|MO,Taney,36.706,-92.957,m
+Lower Pinch School|WV,Kanawha,38.415,-81.487,sx
+Lower Pine Branch Mines|TN,Hickman,35.679,-87.426,n
+Lower Pine Cove|CT,Fairfield,41.430,-73.458,b
+Lower Pine Creek Rustic Campsite|CA,Monterey,36.399,-121.702,
+Lower Pine Creek School|OR,Wheeler,44.915,-120.388,sx
+Lower Pine Grove Cemetery|SC,Lexington,34.067,-81.145,g
+Lower Pine Lake|OR,Baker,45.037,-117.251,l;WA,Spokane,47.402,-117.542,l;WI,Polk,45.243,-92.565,l
+Lower Pine Lake Dam|OR,Baker,45.036,-117.251,d;WA,Spokane,47.398,-117.544,d
+Lower Pine Run School|PA,Carbon,40.870,-75.622,s
+Lower Pine Tunnel|NC,McDowell,35.865,-82.022,v
+Lower Pine Windmill|NM,Catron,34.502,-107.796,
+Lower Pines Campground|CA,Mariposa,37.741,-119.568,;UT,Washington,37.378,-113.466,
+Lower Piney Cemetery|PA,Armstrong,40.866,-79.440,g
+Lower Piney Creek Campground|CA,Monterey,36.277,-121.468,
+Lower Piney Falls|TN,Rhea,35.729,-84.865,f
+Lower Pipestem Corral|AZ,Greenlee,33.365,-109.301,
+Lower Pistol Lake|ME,Hancock,45.189,-68.217,l
+Lower Pitt Lake|OR,Lake,42.222,-120.841,l
+Lower Pitt-Taylor Reservoir|NV,Pershing,40.619,-118.279,l
+Lower Pittsburg Landing|ID,Idaho,45.632,-116.475,
+Lower Plain Piermont Station|VT,Orange,43.982,-72.120,
+Lower Plaza Tank Number One|NM,Catron,33.657,-108.800,l
+Lower Plaza Tank Number Two|NM,Catron,33.667,-108.810,l
+Lower Pleasant Site Cemetery|AL,Franklin,34.544,-88.084,g
+Lower Pleasant Street Bridge|WV,Monongalia,39.631,-79.960,r
+Lower Pleasant Street District|MA,Worcester,42.264,-71.803,p
+Lower Pleasantview Reservoir|ID,Oneida,42.195,-112.360,l
+Lower Plug|AL,Clarke,31.793,-88.166,d
+Lower Plum Creek School|PA,Northumberland,40.849,-76.737,sx;WI,Trempealeau,44.335,-91.411,sx
+Lower Plum Run School|WV,Marion,39.529,-80.286,sx
+Lower Pocosin Mission|VA,Greene,38.384,-78.456,c
+Lower Point|ID,Boise,43.738,-116.122,;OR,Multnomah,45.597,-122.577,;VA,James City,37.190,-76.749,
+Lower Point Judith Schoolhouse|RI,Washington,41.458,-71.443,s
+Lower Point Mason Landing|TN,Benton,36.225,-87.954,x
+Lower Point Mountain Community Church Cemetery|WV,Webster,38.524,-80.309,g
+Lower Pointe au Chien School|LA,Terrebonne,29.422,-90.450,s
+Lower Poison Creek Dam|WY,Johnson,44.087,-106.704,d
+Lower Poison Creek Stock Reservoir|WY,Johnson,44.087,-106.704,l
+Lower Pole Reservoir|CO,Montezuma,37.530,-108.180,l
+Lower Polecat|GA,Fannin,34.770,-84.101,m
+Lower Pollards Lake|GA,Columbia,33.593,-82.262,l
+Lower Pollards Lake Dam|GA,Columbia,33.593,-82.262,d
+Lower Polls Creek School|KY,Leslie,37.133,-83.258,s
+Lower Pompey School|KY,Pike,37.436,-82.426,sx
+Lower Pond|CT,Hartford,41.706,-72.771,l;CT,New London,41.394,-72.379,l;CT,Windham,41.939,-71.833,l;MA,Essex,42.488,-71.037,l;MA,Essex,42.735,-71.042,l;MA,Hampshire,42.255,-72.572,l;ME,Franklin,45.314,-70.626,l;ME,Hancock,44.987,-67.992,l;ME,Lincoln,43.994,-69.513,l;NY,Essex,44.136,-74.095,l;NY,Hamilton,43.809,-74.701,l;NY,Hamilton,43.856,-74.564,l;NY,Suffolk,40.749,-73.150,l;UT,Sanpete,39.191,-111.545,l;UT,Utah,40.054,-111.679,l;VT,Chittenden,44.351,-73.085,l
+Lower Pond Dam|VT,Chittenden,44.348,-73.091,d
+Lower Pony Creek Dam|OR,Coos,43.380,-124.241,d
+Lower Poplar School|NC,Mitchell,36.088,-82.337,s
+Lower Poquette Tank|AZ,Maricopa,33.715,-112.873,l
+Lower Portage Pond|ME,Piscataquis,46.449,-69.166,l
+Lower Porter Pond|MA,Plymouth,42.100,-71.043,l
+Lower Porter Pond Dam|MA,Plymouth,42.098,-71.043,d
+Lower Portneuf Access Area|ID,Bannock,42.639,-112.006,
+Lower Post Lake|WI,Langlade,45.415,-89.089,l
+Lower Pottsgrove Elementary School|PA,Montgomery,40.251,-75.593,s
+Lower Pottsgrove Township Police Department|PA,Montgomery,40.254,-75.588,
+Lower Pound Swamp|NY,Rockland,41.240,-74.046,q
+Lower Powell Butte Floodplain|OR,Multnomah,45.478,-122.501,p
+Lower Power Plant|UT,Beaver,38.261,-112.520,
+Lower Powhatan Dam|VA,Powhatan,37.577,-78.003,d
+Lower Powhatan Lake|VA,Powhatan,37.577,-78.001,l
+Lower Prairie Creek Cemetery|MS,Clay,33.715,-88.966,g
+Lower Prairie Creek Missionary Baptist Church|MS,Clay,33.712,-88.973,c
+Lower Prairie Hollow Church|MO,Camden,38.061,-92.924,c
+Lower Prairie Lake|MN,Itasca,47.289,-93.501,l
+Lower Presidio Historic Park|CA,Monterey,36.607,-121.897,p
+Lower Preston Reservoir|NV,White Pine,38.942,-115.061,l
+Lower Price Lake|NV,Washoe,39.294,-119.874,l
+Lower Prior Lake|MN,Scott,44.733,-93.412,l
+Lower Pritchard Long Point|FL,Santa Rosa,30.401,-86.831,
+Lower Prosperity Mine|MT,Mineral,47.281,-114.902,n
+Lower Providence Baptist Church|PA,Montgomery,40.165,-75.418,c
+Lower Providence Baptist Church Cemetery|PA,Montgomery,40.164,-75.417,g
+Lower Providence Emergency Medical Service Medic 322 Main Station|PA,Montgomery,40.160,-75.408,
+Lower Providence Fire Company Main Station 53|PA,Montgomery,40.157,-75.404,
+Lower Providence Fire Company Substation - Station 53B|PA,Montgomery,40.127,-75.432,
+Lower Providence Police Department|PA,Montgomery,40.163,-75.408,
+Lower Providence Presbyterian Church|PA,Montgomery,40.153,-75.400,c
+Lower Providence Presbyterian Church Cemetery|PA,Montgomery,40.154,-75.401,g
+Lower Providence Township Hall|PA,Montgomery,40.163,-75.409,
+Lower Providence Township Police Station|PA,Montgomery,40.164,-75.408,
+Lower Providencia Tanks|AZ,Santa Cruz,31.379,-110.819,l
+Lower Provo River Campground|UT,Summit,40.593,-111.117,
+Lower Pug Lake|ME,Penobscot,45.310,-68.112,l
+Lower Pungo School|NC,Beaufort,35.652,-76.609,s
+Lower Pursley School|WV,Tyler,39.531,-80.926,sx
+Lower Pylos Camp|CA,Tulare,36.142,-118.411,
+Lower Pyne|NJ,Mercer,40.350,-74.659,
+Lower Quadrangle|DC,District of Columbia,38.922,-77.020,
+Lower Quaker Hill School|NY,Oneida,43.341,-75.405,s
+Lower Quartz Lake|MT,Flathead,48.807,-114.172,l
+Lower Quinn Lake|OR,Lane,43.813,-122.082,l
+Lower RR Tank|AZ,Yavapai,34.354,-112.202,l
+Lower Racetrack Mesa|AZ,Gila,34.162,-111.676,m
+Lower Rader School|KY,Clay,37.191,-83.821,s
+Lower Radical Mine|CO,Summit,39.545,-105.867,n
+Lower Rainbow Falls|CA,Madera,37.594,-119.089,f
+Lower Rainbow Lake|CO,Jackson,40.648,-106.619,l
+Lower Raintree Lake|TX,Upshur,32.767,-95.130,l
+Lower Raintree Lake Dam|TX,Upshur,32.768,-95.130,d
+Lower Ramsey Lake|MS,Jackson,30.694,-88.644,l
+Lower Ranch|CA,Stanislaus,37.341,-121.262,;NM,Hidalgo,32.754,-108.962,;NV,Pershing,40.037,-117.607,
+Lower Range Lake|WI,Oconto,45.260,-88.570,l
+Lower Range Pond|ME,Androscoggin,44.044,-70.368,l
+Lower Range Seaplane Base|ME,Androscoggin,44.045,-70.368,a
+Lower Ranger Station|ID,Boise,44.076,-115.598,
+Lower Rattlesnake Tank|AZ,Yavapai,34.771,-111.666,l;NM,San Miguel,35.663,-103.953,l
+Lower Rattlesnake Windmill|NM,San Miguel,35.700,-103.956,
+Lower Rattling Springs Lake|MN,Goodhue,44.637,-92.700,l
+Lower Raven Mine|MT,Sanders,47.617,-115.193,n
+Lower Ray Cemetery|OK,Cherokee,35.959,-95.191,g
+Lower Rebellion Mine|MT,Cascade,46.950,-110.701,n
+Lower Red Castle Lake|UT,Summit,40.812,-110.463,l
+Lower Red Cut Mine|TN,Unicoi,36.154,-82.483,n
+Lower Red Lake|AR,Hempstead,33.512,-93.710,l;MN,Beltrami,47.960,-95.023,l;WI,Shawano,44.851,-88.773,l
+Lower Red Lake Dam|MN,Clearwater,47.957,-95.277,d
+Lower Red Rock Creek Site 13 Dam|OK,Noble,36.470,-97.252,d
+Lower Red Rock Creek Site 13 Reservoir|OK,Noble,36.471,-97.253,l
+Lower Red Rock Creek Site 16 Dam|OK,Noble,36.400,-97.259,d
+Lower Red Rock Creek Site 16 Reservoir|OK,Noble,36.399,-97.259,l
+Lower Red Rock Creek Site 17 Dam|OK,Noble,36.410,-97.257,d
+Lower Red Rock Creek Site 17 Reservoir|OK,Noble,36.409,-97.257,l
+Lower Red Rock Creek Site 18 Dam|OK,Noble,36.417,-97.224,d
+Lower Red Rock Creek Site 18 Reservoir|OK,Noble,36.416,-97.223,l
+Lower Red Rock Creek Site 21 Dam|OK,Noble,36.448,-97.189,d
+Lower Red Rock Creek Site 21 Reservoir|OK,Noble,36.446,-97.189,l
+Lower Red Rock Creek Site 23 Dam|OK,Noble,36.460,-97.135,d
+Lower Red Rock Creek Site 23 Reservoir|OK,Noble,36.460,-97.136,l
+Lower Red Rock Creek Site 3 Dam|OK,Noble,36.533,-97.087,d
+Lower Red Rock Creek Site 3 Reservoir|OK,Noble,36.534,-97.087,l
+Lower Red Rock Lake|MT,Beaverhead,44.636,-111.847,l
+Lower Red Tank|AZ,Coconino,34.856,-110.938,l
+Lower Reedy Branch Lake|GA,Irwin,31.616,-83.411,l
+Lower Renderbrook Tank|TX,Mitchell,32.172,-100.937,l
+Lower Renwyck Field|NY,Rensselaer,42.735,-73.668,p
+Lower Reserve|SC,Berkeley,33.102,-79.839,l
+Lower Reservoir|AZ,Coconino,36.907,-111.832,l;CO,El Paso,39.117,-104.932,l;MA,Berkshire,42.324,-73.229,l;MA,Berkshire,42.692,-73.118,l;MA,Franklin,42.538,-72.818,l;MO,Reynolds,37.500,-90.831,l;NH,Hillsborough,42.997,-71.596,l;NY,Oswego,43.525,-75.970,l;NY,Otsego,42.481,-75.048,l;OH,Huron,41.239,-82.589,l;OR,Jackson,42.181,-122.717,lx;OR,Lake,42.260,-120.329,l;UT,Wayne,38.201,-111.478,q
+Lower Reservoir Bear Swamp|MA,Berkshire,42.689,-72.971,l
+Lower Reservoir Bottom Ash Dam|OH,Washington,39.585,-81.690,d
+Lower Reservoir Bottom Ash Impoundment|OH,Washington,39.586,-81.689,l
+Lower Reservoir Dam|NH,Grafton,43.718,-72.248,d;NH,Hillsborough,42.997,-71.596,d;NJ,Warren,41.000,-75.030,d
+Lower Rhoda Pond|NY,Columbia,42.079,-73.594,l
+Lower Rice Lake|MN,Clearwater,47.352,-95.469,l
+Lower Rice Lake State Wildlife Management Ar|MN,Clearwater,47.374,-95.491,p
+Lower Richardson Lake|ME,Oxford,44.779,-70.893,l
+Lower Richbar Campground|CA,Kern,35.476,-118.743,
+Lower Richland High School|SC,Richland,33.946,-80.872,s
+Lower Richland Vocational Center|SC,Richland,33.927,-80.781,s
+Lower Richwoods Cemetery|IA,Jefferson,41.088,-91.809,g
+Lower Rickards Dam|PA,Pike,41.223,-74.928,d
+Lower Riddell Lake|MT,Lake,47.272,-113.872,l
+Lower Ridge School|IL,Will,41.423,-88.039,sx;PA,Perry,40.463,-77.190,s;VA,Frederick,39.292,-78.149,sx
+Lower Ridge Trail|KS,Johnson,38.896,-94.843,t
+Lower Rigdon Lake|OR,Lane,43.777,-122.039,l
+Lower Riggins Run School|WV,Doddridge,39.387,-80.677,sx
+Lower Rimrock Dam|WA,Douglas,47.493,-119.758,d
+Lower Rines Lake|MS,George,30.812,-88.732,l
+Lower Ringtail Tank|AZ,Graham,32.693,-110.369,l
+Lower Rio Grande Valley National Wildlife Refuge|TX,Cameron,25.991,-97.230,p
+Lower Rio Grande Valley National Wildlife Refuge Trail|TX,Hidalgo,26.088,-98.230,t
+Lower River Campground|CA,Mariposa,37.742,-119.576,
+Lower River Dam|ME,Washington,44.961,-67.161,d
+Lower River Trail|OR,Curry,42.523,-124.165,t
+Lower River Windmill|TX,Motley,34.100,-100.707,
+Lower Road Branch Lynco Number Two Dam|WV,Wyoming,37.702,-81.682,d
+Lower Road Bridge|IA,Jones,42.117,-91.317,r
+Lower Road Reservoir|OR,Harney,42.896,-118.806,l
+Lower Roberts Reservoir|CA,Modoc,41.237,-121.148,l
+Lower Rochambeau Pond|RI,Providence,41.959,-71.472,l
+Lower Rock Bridge|NC,Jackson,35.214,-83.002,r
+Lower Rock Creek Campground|CA,Mono,37.549,-118.653,
+Lower Rock Fork School|KY,Knott,37.467,-82.869,s
+Lower Rock Hollow Windmill|TX,Irion,31.257,-101.248,
+Lower Rock House Windmill|TX,Jeff Davis,30.956,-104.190,
+Lower Rock Lake|CA,Nevada,39.429,-120.622,l;OR,Clackamas,45.153,-121.980,l;UT,Duchesne,40.686,-110.078,l
+Lower Rock Tank|NM,Santa Fe,35.364,-105.983,l
+Lower Rocky Point|NJ,Monmouth,40.385,-73.983,
+Lower Rogers Dam|NC,Alexander,35.910,-81.145,d
+Lower Rogers Lake|NC,Alexander,35.911,-81.145,l
+Lower Romero Windmill|NM,Sierra,33.187,-107.641,
+Lower Roosevelt Field|NY,Nassau,40.814,-73.756,p
+Lower Rosary Lake|OR,Klamath,43.602,-121.999,l
+Lower Rose Canyon Dam|AZ,Pima,32.390,-110.716,d
+Lower Rose Hill Church|VA,Lee,36.645,-83.412,c
+Lower Rose Lake|CA,Ventura,34.541,-119.188,l
+Lower Rosedale Landing|MS,Bolivar,33.863,-91.032,
+Lower Rosegill Lake Dam|VA,Middlesex,37.629,-76.560,d
+Lower Ross Pond|CT,Windham,41.780,-71.865,l
+Lower Ross Pond Dam|CT,Windham,41.781,-71.865,d
+Lower Rouge Parkway|MI,Wayne,42.300,-83.299,p
+Lower Round Top|AR,Benton,36.162,-94.378,m
+Lower Rousensock Corral|AZ,Greenlee,33.407,-109.255,
+Lower Roux Place|OR,Harney,42.234,-118.610,
+Lower Roxborough Reservoir|PA,Philadelphia,40.050,-75.238,l
+Lower Royals Ski Trail|MT,Carbon,45.187,-109.351,t
+Lower Rubezahl Ski Trail|NM,Taos,36.594,-105.453,t
+Lower Run Church|WV,Calhoun,38.894,-81.008,c
+Lower Run School|WV,Doddridge,39.157,-80.832,sx
+Lower Running Valley Cemetery|WI,Dunn,45.008,-91.676,g
+Lower Rush Creek Campground|CA,Modoc,41.293,-120.879,
+Lower Rush Run School|WV,Gilmer,39.090,-80.763,sx
+Lower Rush School|KY,Boyd,38.333,-82.779,s
+Lower Russell Pond|ME,Piscataquis,46.400,-69.495,l
+Lower Russian Lake|CA,Siskiyou,41.268,-122.980,l
+Lower Ruth Lake|CA,Merced,37.121,-120.815,l
+Lower Sabao Lake|ME,Hancock,44.997,-68.019,l
+Lower Sabao Lake Dam|ME,Hancock,44.987,-67.992,d
+Lower Sabino Dam East Picnic Area|AZ,Pima,32.314,-110.811,p
+Lower Sabino Dam West Picnic Area|AZ,Pima,32.316,-110.812,
+Lower Sabino Picnic Area|AZ,Pima,32.313,-110.812,
+Lower Sabula Lake|IA,Jackson,42.059,-90.176,l
+Lower Sackett Reservoir|MA,Berkshire,42.422,-73.166,l
+Lower Saddle Gap Pumping Station|WA,Adams,46.776,-119.246,
+Lower Saddle Lake|CA,Fresno,37.446,-119.043,l
+Lower Saginaw Reservoir|AZ,Coconino,35.241,-112.189,l
+Lower Sahuarita Dam|AZ,Pinal,32.538,-110.985,dx
+Lower Saint Agatha Cemetery|ME,Aroostook,47.237,-68.301,g
+Lower Saint Clara School|WV,Doddridge,39.124,-80.690,sx
+Lower Saint Croix National Scenic Riverway|MN,Chisago,45.345,-92.704,p
+Lower Saint Croix Valley Fire Department|MN,Washington,44.927,-92.772,
+Lower Saint Mary Lake|MT,Glacier,48.796,-113.423,l
+Lower Saint Regis Lake|NY,Franklin,44.429,-74.260,l
+Lower Sakatah Lake|MN,Le Sueur,44.240,-93.499,l;MN,Rice,44.230,-93.419,l
+Lower Sakatah Lake Dam|MN,Rice,44.230,-93.419,d
+Lower Salem Cemetery|OH,Washington,39.548,-81.397,g
+Lower Salem Church|IL,Massac,37.261,-88.920,c
+Lower Salem Dam|WV,Harrison,39.288,-80.550,d
+Lower Salford Elementary School|PA,Montgomery,40.273,-75.385,s
+Lower Salford Township Hall|PA,Montgomery,40.277,-75.387,
+Lower Salford Township Police Department|PA,Montgomery,40.277,-75.380,
+Lower Salford Township Police Station|PA,Montgomery,40.278,-75.387,
+Lower Salmon Falls|ID,Gooding,42.843,-114.904,f
+Lower Salmon Falls Dam|ID,Gooding,42.842,-114.908,d
+Lower Salmon Lake|CA,Sierra,39.650,-120.642,l;OR,Lane,43.755,-122.113,l
+Lower Salmon Lake Dam|CA,Sierra,39.651,-120.637,d
+Lower Salt Creek Campground|CA,Shasta,40.843,-122.353,
+Lower Salt Creek Dam|WY,Natrona,43.483,-106.294,d
+Lower Salt Creek Reservoir|WY,Natrona,43.481,-106.294,l
+Lower Salt Creek Resort|CA,Shasta,40.842,-122.348,
+Lower Salt House Tank|AZ,Mohave,36.164,-113.661,l
+Lower Salt Lick School|KY,Bath,38.094,-83.617,sx
+Lower Sampson Pond|MA,Plymouth,41.844,-70.744,l
+Lower San Antone Tank|NM,Rio Arriba,36.851,-106.015,l
+Lower San Antonio Station|CA,Los Angeles,34.179,-117.675,
+Lower San Fernando 6-015 Dam|CA,Los Angeles,34.285,-118.479,d
+Lower San Francisco Wilderness Study Area|NM,Catron,33.217,-108.960,p
+Lower San Jacinto Bay|TX,Harris,29.691,-95.024,b
+Lower San Juan Campground|CA,Orange,33.599,-117.461,
+Lower San Juan Pit|NM,San Juan,36.823,-108.201,n
+Lower San Saba River WS SCS Site Sixteen Reservoir|TX,San Saba,31.269,-98.811,l
+Lower San Saba River WS SCS Site Twelve Reservoir|TX,San Saba,31.266,-98.751,l
+Lower San Saba Watershed Reservoir|TX,San Saba,31.278,-98.967,l;TX,San Saba,31.291,-98.896,l
+Lower San Saba Watershed Reservoir Number 10|TX,San Saba,31.292,-98.737,l
+Lower San Saba Watershed Reservoir Number 11|TX,San Saba,31.277,-98.746,l
+Lower Sanburn Tanks|AZ,Greenlee,33.206,-109.447,l
+Lower Sand Coulee Reservoir|WY,Park,44.798,-108.965,l
+Lower Sand Cove Dam|UT,Washington,37.284,-113.745,d
+Lower Sand Cove Reservoir|UT,Washington,37.284,-113.745,l
+Lower Sand Creek Lake|CO,Saguache,37.929,-105.532,l
+Lower Sand Hill School|WV,Marshall,39.983,-80.595,sx
+Lower Sand Pond|FL,Holmes,30.783,-85.893,l
+Lower Sand Ridge School|IL,Greene,39.464,-90.573,sx
+Lower Sandbar Lake|CO,Larimer,40.696,-105.947,l
+Lower Sands Light|OR,Clatsop,46.193,-123.886,
+Lower Sandstone Tank|AZ,Coconino,35.846,-112.837,l
+Lower Santan Church|AZ,Pinal,33.146,-111.776,c
+Lower Saranac Lake|NY,Franklin,44.303,-74.193,l
+Lower Sardine Lake|CA,Mono,37.859,-119.200,l;CA,Sierra,39.615,-120.626,l
+Lower Sardine Lake 1-051 Dam|CA,Sierra,39.616,-120.623,d
+Lower Sassafras Gap|NC,Swain,35.519,-83.454,w
+Lower Saucon Elementary School|PA,Northampton,40.583,-75.319,s
+Lower Saucon Fire Rescue District Se - Wy - Co Station 16|PA,Northampton,40.581,-75.390,
+Lower Saucon Fire Rescue Leithsville Station 16|PA,Northampton,40.554,-75.337,
+Lower Saucon Fire Rescue Southeastern Station 16|PA,Northampton,40.586,-75.277,
+Lower Saucon Fire Rescue Steel City Station 63|PA,Northampton,40.632,-75.327,
+Lower Saucon School|PA,Northampton,40.600,-75.313,s
+Lower Saucon Township Police Department|PA,Northampton,40.586,-75.389,
+Lower Sawkill School|NY,Ulster,41.979,-74.015,sx
+Lower Sawmill Tank|NM,Catron,33.864,-108.660,l
+Lower Schodack Island|NY,Rensselaer,42.483,-73.779,i
+Lower School|WA,King,47.654,-122.116,s
+Lower School Pond|NH,Merrimack,43.167,-71.583,l
+Lower School Pond Dam|NH,Merrimack,43.167,-71.583,d
+Lower Schwark Mine|MT,Sanders,47.545,-115.523,n
+Lower Scioto Park|OH,Franklin,39.946,-83.006,p
+Lower Scotland School|AL,Monroe,31.674,-87.313,sx
+Lower Scott Lake|MI,Allegan,42.489,-86.074,l
+Lower Second Thought Ski Trail|MT,Missoula,47.024,-113.997,t
+Lower Section Mine|CO,San Miguel,38.060,-108.932,n
+Lower Section Nineteen Tank|NM,McKinley,35.343,-108.470,l
+Lower Segar Mountain|CT,Litchfield,41.706,-73.482,m
+Lower Seibert Lake|AR,Woodruff,35.067,-91.186,l
+Lower Seven Lake|CA,Siskiyou,41.185,-122.491,l
+Lower Sevenmile School|MT,Dawson,47.282,-104.777,sx
+Lower Seventy-seven Bar Tank|AZ,Coconino,35.930,-111.801,l
+Lower Seymour Lake|MT,Deer Lodge,45.985,-113.185,l
+Lower Seymour Laske Campground|MT,Deer Lodge,45.988,-113.175,
+Lower Shady Grove Baptist Church Cemetery|SC,Spartanburg,34.817,-82.075,g
+Lower Shady Grove Church|MS,Holmes,33.143,-89.996,c
+Lower Shake Campground|CA,Los Angeles,34.699,-118.525,
+Lower Shaker Lake|OH,Cuyahoga,41.488,-81.579,l
+Lower Shaker Lake Dam|OH,Cuyahoga,41.490,-81.583,d
+Lower Shavertown Bridge|NY,Delaware,41.923,-75.014,r
+Lower Shaw Pond|ME,Somerset,45.281,-70.263,l
+Lower Sheep Basin Tank|NM,Catron,33.583,-108.725,l
+Lower Sheep Canyon Windmill|CO,Otero,37.674,-103.856,
+Lower Sheepy Reservoir|OR,Klamath,42.158,-122.217,l
+Lower Shell Creek Christian Church|TN,Carter,36.190,-82.043,c
+Lower Shell Creek Crossing|WY,Sweetwater,41.042,-108.434,
+Lower Shellburg Falls|OR,Marion,44.810,-122.608,f
+Lower Sherman Ranch|OR,Crook,43.890,-120.002,
+Lower Shields Pond|NH,Rockingham,42.918,-71.323,l
+Lower Shin Pond|ME,Penobscot,46.091,-68.567,l
+Lower Shingle Creek Lake|UT,Summit,40.664,-111.075,l
+Lower Shoal Shelter|AL,Cleburne,33.675,-85.623,
+Lower Shoe Lake|MI,Alger,46.501,-86.382,l
+Lower Shoepack Point|ID,Shoshone,47.185,-115.715,m
+Lower Sibley Pond|MA,Worcester,42.146,-72.008,l
+Lower Sibley Pond Dam|MA,Worcester,42.145,-72.006,d
+Lower Signal Butte|CA,Lassen,40.708,-120.780,m
+Lower Silas Lake|WY,Fremont,42.616,-108.914,l
+Lower Siligo Meadow|CA,Trinity,40.930,-122.896,
+Lower Silver King Mine|MT,Sanders,47.614,-115.189,n
+Lower Simmons Peak|AZ,Mohave,34.918,-113.441,m
+Lower Sinepuxent Neck|MD,Worcester,38.246,-75.171,
+Lower Sinlahekin Impoundment|WA,Okanogan,48.749,-119.663,l
+Lower Sioux Community Cemetery|MN,Redwood,44.534,-94.996,g
+Lower Sioux Indian Reservation|MN,Redwood,44.533,-94.984,
+Lower Sister Bluff Landing|GA,Appling,31.840,-82.073,
+Lower Sister Island|ME,Kennebec,44.295,-69.909,i
+Lower Sister Lake|NY,Hamilton,43.877,-74.768,l
+Lower Skates Corral|NM,Grant,33.003,-108.109,
+Lower Skeleton Tank|AZ,Cochise,31.596,-109.055,
+Lower Skinner Tank|AZ,Yavapai,34.311,-112.257,l
+Lower Skippack Church|PA,Montgomery,40.205,-75.407,c
+Lower Skippack Mennonite Cemetery|PA,Montgomery,40.206,-75.407,g
+Lower Sky High Lake|CA,Siskiyou,41.550,-123.177,l
+Lower Slalom Ski Trail|NM,Bernalillo,35.207,-106.418,t
+Lower Slate Creek Tank|NM,Grant,32.763,-108.641,l
+Lower Slaughter Gulch Reservoir|OR,Malheur,43.589,-118.074,l
+Lower Slavonia Mine|CO,Routt,40.787,-106.715,n
+Lower Sleith School|WV,Braxton,38.643,-80.940,sx
+Lower Slickrock|UT,Kane,37.478,-111.914,m
+Lower Slide Lake|WY,Teton,43.634,-110.523,l
+Lower Slim and Fatty Reservoir|OR,Malheur,43.535,-117.624,l
+Lower Smith River Cemetery|OR,Douglas,43.785,-123.934,g
+Lower Smith River Fishing Access Site|MT,Cascade,47.394,-111.449,
+Lower Smith Tank|AZ,Coconino,34.397,-110.770,l
+Lower Smoke Creek|NV,Washoe,40.489,-119.832,
+Lower Smyrna Church|AR,Madison,36.123,-93.750,c
+Lower Snake Tank|NM,Otero,33.221,-106.051,l
+Lower Snow Tank|NM,Otero,32.866,-105.421,l
+Lower Snow Tanks|NM,Catron,33.672,-107.759,l
+Lower Snowy Lake|WA,Skagit,48.590,-120.720,l
+Lower Soda Falls|OR,Linn,44.408,-122.475,f
+Lower Somerset Ambulance and Rescue Squad Station 8|MD,Somerset,37.993,-75.842,
+Lower Sound Point|FL,Monroe,25.107,-80.400,
+Lower South Bay|NY,Oswego,43.205,-76.074,b
+Lower South Branch Pond|ME,Piscataquis,46.103,-68.897,l
+Lower South Falls|OR,Marion,44.885,-122.661,f
+Lower South Mine|CO,Fremont,38.686,-105.488,n
+Lower South Pond|NY,Herkimer,43.985,-75.007,l
+Lower Southampton Elementary School|PA,Bucks,40.156,-74.996,s
+Lower Southampton Fire Department Station 6|PA,Bucks,40.154,-74.980,
+Lower Southampton Industrial Park|PA,Bucks,40.150,-75.011,
+Lower Southampton Township Building|PA,Bucks,40.156,-74.995,
+Lower Southampton Township Police Department|PA,Bucks,40.155,-74.992,
+Lower Sparky Tank|AZ,Gila,34.071,-110.977,l
+Lower Spectacle Island|MA,Bristol,41.551,-71.059,i
+Lower Spectacle Pond|MA,Berkshire,42.167,-73.118,l
+Lower Spectacle Pond Dam|MA,Berkshire,42.160,-73.120,d
+Lower Spillway School|NY,Ulster,41.932,-74.199,sx
+Lower Spirit Lake|WI,Barron,45.561,-92.073,l
+Lower Spring Creek Cemetery|AR,Yell,35.106,-93.397,g
+Lower Spring Creek County Forest Preserve|IL,Will,41.546,-88.039,p;IL,Will,41.558,-87.985,p
+Lower Spring Creek Presbyterian Church|AR,Yell,35.107,-93.398,cx
+Lower Spring Creek School|AR,Yell,35.107,-93.398,sx;KY,Clay,37.061,-83.544,s;WI,Buffalo,44.564,-92.009,sx
+Lower Spring Lake|AR,Pulaski,34.742,-92.437,l;IL,Bureau,41.292,-89.347,l;IN,Morgan,39.590,-86.297,l;MN,Itasca,47.463,-93.566,l
+Lower Spring Lake Dam|AR,Pulaski,34.742,-92.437,d;IN,Morgan,39.590,-86.297,d
+Lower Spring Ponds|FL,Washington,30.466,-85.692,l
+Lower Springdale Estates Dam|NC,Wake,35.895,-78.711,d
+Lower Springdale Estates Lake|NC,Wake,35.907,-78.798,l
+Lower Springdale School|IL,Macoupin,39.016,-89.847,sx
+Lower Springhill Campground|CA,Tulare,35.861,-118.449,
+Lower Springstead Lake|WI,Iron,46.011,-90.131,l
+Lower Springy Pond|ME,Hancock,44.757,-68.490,l
+Lower Spruce Ski Trail|NM,Lincoln,33.397,-105.789,t
+Lower Spunk Lake|MN,Stearns,45.617,-94.458,l
+Lower Squaw Creek Flowage|WI,Price,45.787,-90.350,l
+Lower Squaw Creek Waterfowl Area|WI,Price,45.786,-90.351,
+Lower Stafford Marsh|NY,Genesee,43.113,-78.276,q
+Lower Standard Lake|ID,Boundary,48.682,-116.718,l
+Lower Stapleton Lake|GA,Telfair,31.895,-82.802,l
+Lower Stapleton Lake Dam|GA,Telfair,31.895,-82.800,d
+Lower Star School|PA,Centre,41.101,-78.083,sx
+Lower Stark School|KY,Elliott,38.163,-83.115,sx
+Lower State Lake Dam|AL,Clay,33.432,-85.697,d
+Lower Station Dam|ME,Franklin,45.103,-70.777,d
+Lower Stauffenberg Ski Trail|NM,Taos,36.594,-105.453,t
+Lower Steer Pasture Tank|NM,Otero,33.348,-106.147,l
+Lower Steve Creek 2WP1332 Dam|WI,Price,45.398,-90.620,d
+Lower Stevens Lake|ID,Shoshone,47.434,-115.760,l
+Lower Steves Trail|CA,Sonoma,38.433,-122.626,t
+Lower Stewart Creek Church|WV,Gilmer,38.958,-80.783,c
+Lower Stillwater|NH,Cheshire,43.081,-72.210,l
+Lower Stillwater Cemetery|OH,Montgomery,39.826,-84.287,g
+Lower Stillwater Lake|MT,Flathead,48.525,-114.564,l
+Lower Stillwell School|WV,Wood,39.215,-81.447,sx
+Lower Stinnett School|KY,Leslie,37.093,-83.410,sx
+Lower Stockpile Reservoir|OR,Malheur,42.822,-117.950,l
+Lower Stoney Creek Reservoir|CA,Monterey,35.959,-121.279,l
+Lower Stoney Reservoir Dam|CA,Monterey,35.955,-121.276,d
+Lower Stony Creek Recreation Area|CA,Tehama,39.819,-122.325,p
+Lower Store|MS,Lauderdale,32.507,-88.757,x
+Lower Story Lake|IN,DeKalb,41.518,-85.144,l
+Lower Straits Lake|MI,Oakland,42.584,-83.466,l
+Lower Stump Lake|IL,Jersey,38.982,-90.552,l
+Lower Sturgeon River Cemetery|MN,Koochiching,48.218,-93.965,g
+Lower Sugar Creek School|WI,Crawford,43.380,-91.032,sx
+Lower Sugarbush Lake|WI,Vilas,46.038,-89.907,l
+Lower Sugarloaf Sound|FL,Monroe,24.626,-81.579,b
+Lower Sullivan Tank|AZ,Mohave,36.616,-113.535,l
+Lower Sully Landing|SD,Sully,44.557,-100.552,x
+Lower Sulpher Springs Cemetery|AL,Tuscaloosa,33.598,-87.446,g
+Lower Sulphur Springs Church|AL,Tuscaloosa,33.598,-87.448,c
+Lower Summerhouse Pond|SC,Charleston,32.905,-79.609,l
+Lower Summit|MT,McCone,47.225,-105.523,m
+Lower Suncook Lake|NH,Belknap,43.373,-71.268,l
+Lower Sunk Lake|LA,Concordia,31.147,-91.697,l
+Lower Sunrise Bowl Ski Trail|MT,Missoula,47.024,-113.997,t
+Lower Sunrise Recreational Area|CA,Sacramento,38.625,-121.278,p
+Lower Sunset 513-003 Dam|CA,Alpine,38.613,-119.878,d
+Lower Sunset Lake|CA,Alpine,38.611,-119.875,l
+Lower Sunshine Dam|WY,Park,44.097,-108.977,d
+Lower Sunshine Reservoir|WY,Park,44.086,-108.988,l
+Lower Surry Cemetery|VA,Surry,37.109,-76.736,g
+Lower Susquehanna Ferry|MD,Cecil,39.555,-76.083,x
+Lower Suwannee National Wildlife Refuge|FL,Dixie,29.392,-83.054,p
+Lower Swale Cemetery|NY,Steuben,42.214,-77.444,g
+Lower Swale School|NY,Steuben,42.219,-77.449,sx
+Lower Swallow Falls|MD,Garrett,39.500,-79.416,f
+Lower Swamp|CT,Middlesex,41.479,-72.509,q
+Lower Swan Lake|AR,Desha,34.065,-91.060,l;IL,Pike,39.443,-90.986,l
+Lower Swatara Township Police Department|PA,Dauphin,40.220,-76.766,
+Lower Swatara Volunteer Fire Department Station 59|PA,Dauphin,40.228,-76.763,
+Lower Sweeney Lake|WY,Sublette,42.992,-109.693,l
+Lower Sweeney Mine|MT,Beaverhead,44.732,-113.194,n
+Lower Switzer Campground|CA,Los Angeles,34.267,-118.147,
+Lower Sycamore School|WV,Doddridge,39.390,-80.595,sx
+Lower Sycamore Tank|AZ,Graham,32.686,-110.349,l
+Lower Sylvan Lake|WY,Sublette,42.815,-109.421,l
+Lower T X Ranch|NM,Valencia,34.915,-107.186,
+Lower Table|WY,Fremont,43.511,-109.391,m
+Lower Table Rock|OR,Jackson,42.455,-122.949,m
+Lower Tailholt Tank|AZ,Yavapai,34.779,-112.738,l
+Lower Taliesin Lake 12|WI,Iowa,43.139,-90.068,l
+Lower Tallahatchie River Y-10-35 Dam|MS,Panola,34.273,-90.165,d
+Lower Tallahatchie Y-10-37 Dam|MS,Panola,34.267,-90.033,d
+Lower Tallapoosa Structure 21 Dam|GA,Carroll,33.593,-85.032,d
+Lower Tank|AZ,Apache,33.969,-109.463,l;AZ,Cochise,31.780,-110.374,l;AZ,Coconino,35.119,-111.530,l;AZ,Coconino,35.211,-111.436,l;AZ,Coconino,35.283,-112.303,l;AZ,Greenlee,33.307,-109.144,l;AZ,Mohave,34.556,-114.025,l;AZ,Navajo,34.500,-110.388,l;AZ,Navajo,34.579,-110.059,l;AZ,Pima,31.538,-111.386,l;AZ,Pinal,32.762,-111.119,l;AZ,Yavapai,34.297,-112.439,l;AZ,Yavapai,35.017,-112.979,l;NM,Catron,33.332,-108.858,l;NM,Catron,33.569,-108.192,l;NM,Catron,34.194,-107.976,l;NM,Doña Ana,32.271,-106.572,l;NM,Guadalupe,35.091,-104.546,l;NM,Rio Arriba,36.408,-106.821,l;NM,Rio Arriba,36.794,-106.154,l;NM,Socorro,33.673,-107.697,l;NM,Socorro,33.990,-107.102,l;TX,Mitchell,32.402,-100.954,l
+Lower Tanque Verde Trailhead|AZ,Pima,32.254,-110.665,
+Lower Taylor|CA,Plumas,39.982,-120.803,m
+Lower Taylor Lake|AR,Phillips,34.125,-91.075,l;GA,Habersham,34.613,-83.640,l
+Lower Taylor Lake Dam|GA,Habersham,34.613,-83.640,d
+Lower Taylor Reservoir|MT,Powell,46.408,-112.828,l
+Lower Teapot Reservoir|ID,Elmore,43.025,-115.489,l
+Lower Temora Lake|NC,Forsyth,36.206,-80.260,l
+Lower Temora Lake Dam|NC,Forsyth,36.207,-80.260,d
+Lower Tenmile Church|WV,Lincoln,38.160,-82.204,c
+Lower Tenmile Ranch|NV,Elko,40.705,-115.755,
+Lower Tenmile School|MO,Carter,36.869,-90.722,s
+Lower Tensas Church|LA,Tensas,31.788,-91.563,c
+Lower Theisman Dam|VA,Loudoun,39.202,-77.550,d
+Lower Thirteen Tank|AZ,Santa Cruz,31.348,-110.653,l
+Lower Thirty-six Bay|FL,Lee,26.579,-82.121,b
+Lower Thissel Place|OR,Harney,43.681,-119.155,
+Lower Thompson Lake|MT,Lincoln,48.019,-115.034,l
+Lower Thompson Mesa Tank|AZ,Gila,33.806,-111.064,l
+Lower Three Creek Sno-Park|OR,Deschutes,44.179,-121.625,
+Lower Three Lakes 94-004 Dam|CA,Plumas,39.968,-121.221,d
+Lower Three Runs Church|SC,Allendale,33.094,-81.491,c
+Lower Three Tank|AZ,Santa Cruz,31.348,-110.653,l
+Lower Threemile Reservoir|WY,Campbell,43.963,-105.563,l
+Lower Threemile School|MT,Dawson,47.217,-104.789,sx
+Lower Thumb Reservoir|ID,Minidoka,43.097,-113.554,l
+Lower Tigerton Pond|WI,Shawano,44.742,-89.059,l
+Lower Tillman Tank|AZ,Coconino,34.629,-110.797,l
+Lower Timber Bench Tank|AZ,Apache,33.868,-109.200,l
+Lower Tinicum Union Cemetery - North|PA,Bucks,40.454,-75.105,g
+Lower Tippah River Lt-7-18|MS,Tippah,34.692,-89.042,d
+Lower Togue Pond|ME,Piscataquis,45.821,-68.871,l
+Lower Togus Pond|ME,Kennebec,44.298,-69.668,l
+Lower Togus Pond Dam|ME,Kennebec,44.279,-69.684,d
+Lower Tomahawk Lake|MI,Montmorency,45.184,-84.062,l
+Lower Tonsill Lake|NM,Eddy,32.419,-104.224,l
+Lower Topaz Reservoir|UT,Juab,39.687,-112.991,l
+Lower Torrey Island|ME,Hancock,44.249,-68.583,i
+Lower Totemoff Ski Area|NM,Taos,36.594,-105.453,t
+Lower Town Creek Church|NC,Edgecombe,35.818,-77.639,c
+Lower Township Bureau of Fire Safety|NJ,Cape May,39.004,-74.912,
+Lower Township Police Department|NJ,Cape May,39.004,-74.911,
+Lower Township Rescue Squad|NJ,Cape May,38.985,-74.951,;NJ,Cape May,39.004,-74.911,;NJ,Cape May,39.022,-74.936,
+Lower Trace Fork School|KY,Leslie,37.071,-83.219,s
+Lower Transill Dam|NM,Eddy,32.411,-104.222,d
+Lower Transill Reservoir|NM,Eddy,32.413,-104.224,l
+Lower Trees Point|VA,Charles City,37.275,-76.983,
+Lower Trelipe Lake|MN,Cass,46.990,-94.071,l
+Lower Trelipe Lake Dam|MN,Cass,47.990,-94.092,d
+Lower Trestle Creek Falls|OR,Lane,43.647,-122.657,f
+Lower Triangle Tank|AZ,Santa Cruz,31.349,-111.064,l
+Lower Trick Tank|AZ,Apache,34.062,-109.326,l;AZ,Navajo,34.523,-110.500,l
+Lower Trilby Lake|ID,Idaho,45.655,-114.993,l
+Lower Trinity Ranger Station|CA,Humboldt,40.947,-123.636,;CA,Humboldt,40.947,-123.637,
+Lower Trout Lake|MI,Oakland,42.740,-83.225,l
+Lower Tuckahoe School|WV,Greenbrier,37.761,-80.273,sx
+Lower Tule Lake|CO,Arapahoe,39.614,-105.045,l
+Lower Tumbling Run Dam|PA,Schuylkill,40.675,-76.181,d
+Lower Tunnel|CA,Placer,39.190,-120.612,n
+Lower Turkey Creek Baptist Church Cemetery|KY,Wayne,36.838,-84.612,g
+Lower Turkey Creek Church|KY,Wayne,36.837,-84.613,cx
+Lower Turkey Creek School|KY,Wayne,36.836,-84.613,s;MO,Wayne,37.198,-90.247,sx;MO,Wayne,37.211,-90.231,s;WV,Wayne,37.940,-82.345,sx
+Lower Turnage Landing|TN,Tipton,35.554,-89.981,
+Lower Turner Tank|NM,De Baca,34.221,-104.841,l
+Lower Turney Dam|CA,Marin,38.033,-122.893,d
+Lower Turquoise Lake|CO,Eagle,39.514,-106.529,l
+Lower Turret Lake|CA,Fresno,37.258,-118.834,l
+Lower Turtle Lake|WI,Barron,45.389,-92.076,l
+Lower Tuscarora Church and Cemetery|PA,Juniata,40.498,-77.490,g
+Lower Tuscohatchie Lake|WA,King,47.439,-121.496,l
+Lower Tusquitee Bridge|NC,Clay,35.070,-83.817,r
+Lower Twentieth Street Residential Historic District|AL,Russell,32.480,-84.999,p
+Lower Twin Boat Ramp|VA,Dickenson,37.228,-82.372,
+Lower Twin Branch School|KY,Lawrence,38.111,-82.722,sx
+Lower Twin Bridge|TN,Cocke,35.933,-82.910,r;TN,Cocke,35.933,-82.911,r
+Lower Twin Campground|OR,Wasco,45.240,-121.679,x
+Lower Twin Creek Cemetery|AR,Izard,35.965,-92.038,g
+Lower Twin Creek School|OH,Adams,38.675,-83.303,sx
+Lower Twin Dam|PA,Wayne,41.855,-75.334,d
+Lower Twin Island|MN,Mille Lacs,46.143,-93.530,i;WV,Ohio,40.127,-80.706,i
+Lower Twin Lake|CA,Fresno,37.293,-119.154,l;CA,Shasta,40.507,-121.364,l;CA,Shasta,40.705,-121.596,l;CO,Jefferson,39.855,-105.147,lx;CO,Larimer,40.715,-105.970,l;GA,Barrow,33.988,-83.681,l;ID,Idaho,45.269,-116.202,l;MN,Freeborn,43.566,-93.441,l;MT,Ravalli,46.155,-114.497,l;NY,Orange,41.318,-74.077,l;PA,Wayne,41.857,-75.337,l;SC,Richland,33.995,-80.908,l;WI,Burnett,45.909,-92.145,l
+Lower Twin Lake 531-002 Dam|CA,Mono,38.169,-119.326,d
+Lower Twin Lake Dam|GA,Barrow,33.988,-83.682,d;PA,Wayne,41.855,-75.335,d
+Lower Twin Lake Dam - Fort Jackson|SC,Richland,33.992,-80.908,d
+Lower Twin Lakes|MN,Itasca,47.623,-94.221,l
+Lower Twin Lakes Dam|MT,Ravalli,46.153,-114.496,d
+Lower Twin Lakes Resort|CA,Mono,38.173,-119.332,
+Lower Two Calf Island|MT,Phillips,47.646,-108.763,i
+Lower Two Medicine Dam|MT,Glacier,48.493,-113.268,d
+Lower Two Medicine Lake|MT,Glacier,48.502,-113.294,l
+Lower Two Tank|AZ,Santa Cruz,31.368,-110.650,l
+Lower Two Troughs Tank|AZ,Graham,32.811,-110.076,l
+Lower Umpqua Hospital|OR,Douglas,43.695,-124.136,h
+Lower Union Presbyterian Cemetery|IN,Decatur,39.219,-85.612,g
+Lower Union Street Historic District|MA,Plymouth,42.126,-70.915,p
+Lower Unknown Lake|ME,Hancock,45.173,-68.056,l
+Lower Urad Dam|CO,Clear Creek,39.743,-105.831,d
+Lower Urad Reservoir|CO,Clear Creek,39.764,-105.820,l
+Lower Valle Mines Dam|MO,Jefferson,38.032,-90.522,d
+Lower Vallecito Dam|NM,Sandoval,35.777,-106.651,d
+Lower Vallecito Reservoir|NM,Sandoval,35.777,-106.651,l
+Lower Valley Ambulance Service Station 150|PA,Allegheny,40.541,-79.812,
+Lower Valley Cemetery|TX,Mills,31.360,-98.693,g
+Lower Valley Fire Protection District Station 31|CO,Mesa,39.160,-108.733,
+Lower Valley Fire Protection District Station 32|CO,Mesa,39.199,-108.813,
+Lower Valley Golf Club|WA,Yakima,46.296,-119.955,
+Lower Valley Memorial Gardens|WA,Yakima,46.345,-120.013,g
+Lower Valley Ministries|PA,Allegheny,40.542,-79.778,c
+Lower Valley Presbyterian Church Cemetery|NJ,Hunterdon,40.730,-74.843,g
+Lower Valley School|NV,Pershing,40.086,-118.510,sx;TX,Guadalupe,29.530,-98.218,s
+Lower Van Horn Reservoir|MA,Hampden,42.125,-72.596,l
+Lower Van Norman Bypass 6-048 Dam|CA,Los Angeles,34.292,-118.486,d
+Lower Van Norman Lake|CA,Los Angeles,34.285,-118.479,l
+Lower Vandal School|WV,Roane,38.781,-81.340,sx
+Lower Velma Lake|CA,El Dorado,38.939,-120.141,l
+Lower Venus Lake|WA,Skamania,46.346,-122.149,l
+Lower Verdigris Falls|OK,Wagoner,35.855,-95.369,fx
+Lower Vermillion Lake|WI,Barron,45.513,-91.961,l
+Lower Viburnum School|MO,Crawford,37.722,-91.170,s
+Lower Village Cemetery|NH,Sullivan,43.387,-72.096,g
+Lower Village District|NH,Sullivan,43.374,-72.341,p
+Lower Village Park|ME,York,43.361,-70.486,p
+Lower Vinta Canal Bridge|UT,Duchesne,40.592,-110.113,r
+Lower Wagner Tank|AZ,Coconino,35.990,-112.325,l
+Lower Waldorff Ranch|CA,Trinity,40.792,-123.277,
+Lower Wales School|KY,Pike,37.326,-82.641,s
+Lower Walker Quarry|OR,Klamath,43.265,-121.750,
+Lower Walker Reservoir|OR,Harney,43.023,-119.109,l
+Lower Walker Williams Lake|GA,Marion,32.306,-84.506,l
+Lower Walker Williams Lake Dam|GA,Marion,32.308,-84.508,d
+Lower Wall Canyon Reservoir|NV,Washoe,41.097,-119.850,l
+Lower Wall Pack Cemetery|NJ,Sussex,41.101,-74.978,g
+Lower Wallace Dam|VA,Augusta,38.008,-79.135,d
+Lower Walnut School|WV,Lewis,39.050,-80.687,sx
+Lower Walnut Tank|NM,Hidalgo,31.571,-108.688,l
+Lower Wapato Lake|WI,Oconto,45.291,-88.655,l
+Lower Warm Springs Campground|MT,Deer Lodge,46.200,-113.168,
+Lower Warner Meetinghouse|NH,Merrimack,43.275,-71.799,c
+Lower Warrenton Lakes Dam|VA,Fauquier,38.733,-77.776,d
+Lower Wass Cove|ME,Washington,44.569,-67.763,b
+Lower Water Canyon Windmill|TX,Brewster,30.056,-103.009,
+Lower Water Stewart Creek Reservoir|WY,Sweetwater,42.057,-107.625,l
+Lower Waterford Cemetery|VT,Caledonia,44.348,-71.919,g
+Lower Waterman Lake|WI,Barron,45.623,-92.122,l
+Lower Watertown 2WP81 Dam|WI,Jefferson,43.192,-88.725,d
+Lower Weber Reservoir|CO,Montezuma,37.305,-108.294,l
+Lower Weede School|MT,Petroleum,46.962,-107.919,sx
+Lower Wegee Cemetery|OH,Belmont,39.959,-80.771,g
+Lower Wekiva River Preserve State Park|FL,Seminole,28.867,-81.368,p
+Lower Wesley School|ME,Washington,44.909,-67.639,s
+Lower West Bay Pond|ME,Hancock,44.493,-68.057,l
+Lower West Bay Pond Dam|ME,Hancock,44.488,-68.046,d
+Lower West Branch School|NE,Pawnee,40.081,-96.270,s
+Lower West Ellis Cemetery|ME,Oxford,44.537,-70.683,g
+Lower West Eureka Mine|MT,Cascade,46.952,-110.714,n
+Lower West Fork School|WI,Crawford,43.267,-90.681,sx
+Lower West Hollow Windmill|TX,Irion,31.368,-101.242,
+Lower West Lake|TX,Wood,32.655,-95.280,l
+Lower West Lake Dam|TX,Wood,32.650,-95.279,d
+Lower West Ragged Pond|ME,Penobscot,45.584,-68.908,l
+Lower West Side Children's Center|NY,New York,40.729,-74.000,s
+Lower Westboro Reservoir|MA,Worcester,42.240,-71.636,l
+Lower Westboro Reservoir Dam|MA,Worcester,42.240,-71.636,d
+Lower Weston Cemetery|WI,Dunn,44.789,-92.015,g
+Lower Weston Church|WI,Dunn,44.786,-92.014,cx
+Lower Wet Burnt Tank|NM,Otero,32.964,-105.512,l
+Lower Wharton Church|AR,Madison,36.031,-93.656,c
+Lower Wharton Creek Cemetery|AR,Madison,36.031,-93.654,g
+Lower Wheatley Lake|GA,Lee,31.891,-83.949,l
+Lower Wheatley Lake Dam|GA,Lee,31.892,-83.947,d
+Lower Whetstone School|KY,Whitley,36.756,-84.029,s
+Lower Whipple Lake|MN,Crow Wing,46.362,-94.307,l
+Lower White Bear Mine|CO,San Miguel,37.918,-107.740,n
+Lower White Flat Tank|NM,Otero,32.885,-105.390,l
+Lower White Hills|CT,Fairfield,41.325,-73.157,m
+Lower White Hills Cemetery|CT,Fairfield,41.327,-73.138,g
+Lower White Lake|AR,Arkansas,34.241,-91.103,l;CA,Stanislaus,37.606,-121.206,lx;TX,Bailey,33.943,-102.768,l
+Lower White Oak Lake|AR,Ouachita,33.690,-93.086,l
+Lower White Oak Lake Dam|AR,Ouachita,33.702,-93.097,d
+Lower White Oak School|KY,Bath,38.220,-83.746,sx;KY,Estill,37.733,-83.964,s
+Lower White River Pond 83|WI,Waushara,44.031,-89.259,l
+Lower White River WP271 Dam|WI,Waushara,44.020,-89.248,d
+Lower White River Wilderness|OR,Wasco,45.141,-121.477,
+Lower Whitefish Lake|MN,Crow Wing,46.690,-94.194,l
+Lower Whiteoak School|WV,Ritchie,39.167,-80.902,sx
+Lower Whiterock Trail|TN,Cocke,35.771,-83.187,t
+Lower Whites Run Baptist Church|KY,Carroll,38.675,-85.074,cx
+Lower Whites Run Baptist Church Cemetery|KY,Carroll,38.676,-85.074,g
+Lower Wicker Tank|TX,Borden,32.673,-101.326,l
+Lower Wiedemann Dam|KS,Greenwood,37.718,-96.519,d
+Lower Wilbur Reservoir|MT,Powder River,45.590,-105.965,l
+Lower Wilcox Pond|PA,Wayne,41.624,-75.216,l
+Lower Wilcox Pond Dam|PA,Wayne,41.620,-75.224,d
+Lower Wild Acres Ski Trail|MT,Lewis and Clark,46.753,-112.314,t
+Lower Wild Bunch Corral|AZ,Greenlee,33.300,-109.157,
+Lower Wild Rice and Red River Cemetery|ND,Cass,46.711,-96.798,g
+Lower Wildcat Lake|WA,King,47.485,-121.480,l
+Lower Wildcat Tank|AZ,Yavapai,34.803,-112.261,l
+Lower Wildcat Windmill|TX,Hall,34.553,-100.852,
+Lower Wildhorse Reservoir|OR,Malheur,42.212,-117.135,l
+Lower Wildwood Lake Dam|IN,Morgan,39.597,-86.290,d
+Lower Wilkinson Landing|IL,Jackson,37.741,-89.610,x
+Lower Williams Lake|GA,Newton,33.667,-83.806,l
+Lower Williams Lake Dam|GA,Newton,33.650,-83.802,d
+Lower Williams Ranch|NV,Clark,36.161,-115.726,
+Lower Willow Cemetery|TX,Mason,30.672,-99.058,g
+Lower Willow Creek Dam|MT,Granite,46.562,-113.308,d
+Lower Willow Creek Reservoir|MT,Granite,46.556,-113.323,l
+Lower Willow Creek School|WY,Fremont,42.742,-108.638,s
+Lower Willow Creek Trail Number Four|MT,Granite,46.481,-113.361,t
+Lower Willow Creek Waterhole|OR,Harney,42.525,-118.245,l
+Lower Wilson Marsh Flowage|WI,Jackson,44.313,-90.638,l
+Lower Wilson Pond|ME,Piscataquis,45.480,-69.524,l
+Lower Wilson Pond Dam|ME,Piscataquis,45.457,-69.530,d;NH,Cheshire,42.897,-72.263,d
+Lower Wilson School|KY,Carter,38.370,-82.880,sx
+Lower Wilson Stream Dam|ME,Kennebec,44.275,-70.028,d
+Lower Windmill|AZ,Pinal,32.523,-110.494,;CO,Las Animas,37.466,-103.743,;CO,Las Animas,37.627,-103.957,;NM,Lincoln,33.612,-105.979,;NM,Lincoln,33.943,-105.071,;NM,San Miguel,35.335,-104.041,;NM,Socorro,33.507,-107.519,;NM,Socorro,33.934,-106.577,;TX,Andrews,32.225,-102.425,;TX,Crockett,31.065,-101.812,;TX,Hall,34.494,-100.876,;TX,Jeff Davis,30.661,-104.229,;TX,Val Verde,30.268,-101.548,
+Lower Windrock School|TN,Anderson,36.087,-84.329,sx
+Lower Windsor Township Police Department|PA,York,39.942,-76.523,
+Lower Windy Tank|AZ,Graham,33.098,-109.569,l
+Lower Winganhauppauge Lake|NY,Suffolk,40.726,-73.203,l
+Lower Wolf Creek Campground|AZ,Yavapai,34.454,-112.460,
+Lower Wolf Creek Cemetery|OR,Josephine,42.658,-123.444,g
+Lower Wolf Creek Reservoir Number 1|CO,Moffat,40.233,-108.546,l
+Lower Wolf Creek Reservoir Number 2|CO,Moffat,40.241,-108.553,l
+Lower Wolf Creek Reservoir Number 3|CO,Moffat,40.227,-108.534,l
+Lower Wolf Lake|WI,Langlade,45.363,-89.279,l
+Lower Wolfjaw Mountain|NY,Essex,44.148,-73.833,m
+Lower Wood Pond Dam|PA,Wayne,41.738,-75.271,d
+Lower Woodcock Lake|MI,Benzie,44.703,-85.884,l
+Lower Woods Pond|PA,Wayne,41.742,-75.272,l
+Lower Woodsfield Reservoir|OH,Monroe,39.791,-81.117,l
+Lower Woodsfield Reservoir Dam|OH,Monroe,39.790,-81.115,d
+Lower Wooton School|KY,Leslie,37.192,-83.324,s
+Lower Wright Lake|CA,Siskiyou,41.584,-123.087,l
+Lower Wrights Pond|MA,Middlesex,42.651,-71.813,l
+Lower Wroten Point|MD,Dorchester,38.317,-76.194,
+Lower Y Lake|IA,Jackson,42.114,-90.173,l
+Lower Yarbrough Lake|GA,Washington,32.982,-82.778,l
+Lower Yarbrough Lake Dam|GA,Washington,32.980,-82.777,d
+Lower Yards Creek Reservoir|NJ,Warren,41.015,-75.018,l
+Lower Yarrow Tank|AZ,Navajo,34.349,-110.459,l
+Lower Yellow Pine Lake|UT,Summit,40.664,-111.154,l
+Lower Yellowstone Diversion Dam|MT,Dawson,47.281,-104.530,d
+Lower Yoder Township Volunteer Fire Department Station 23|PA,Cambria,40.345,-78.956,
+Lower York Cemetery|IL,Carroll,41.959,-90.056,g
+Lower York Reservoir|SC,York,34.983,-81.253,l
+Lower York Reservoir Dam D-1222|SC,York,34.983,-81.253,d
+Lower Yosemite Fall|CA,Mariposa,37.751,-119.597,f
+Lower Zachary Cemetery|NC,Jackson,35.103,-83.083,g
+Lower and Upper Phantom Lakes 60|WI,Waukesha,42.857,-88.330,l
+Lowers Airport|NC,Sampson,35.039,-78.325,ax
+Lowers Cemetery|WV,Wood,39.168,-81.647,g
+Lowers Lake|WI,Chippewa,45.230,-91.276,l
+Lowers Lake Wayside|MN,Jackson,43.804,-95.030,
+Lowers School|OH,Preble,39.630,-84.687,sx
+Lowery|AL,Blount,33.465,-86.443,
+Lowery Cemetery|AL,Coffee,31.500,-86.145,g;GA,Laurens,32.300,-82.854,g;IN,Hamilton,39.986,-85.970,g;KY,Caldwell,37.269,-87.918,g;LA,Tangipahoa,30.766,-90.358,g;MS,Covington,31.499,-89.583,g;MS,Tate,34.578,-89.880,g;MS,Wayne,31.729,-88.764,g;TN,Bradley,35.152,-84.730,g;TN,Henderson,35.448,-88.247,g;TN,Madison,35.428,-88.838,g;TN,Stewart,36.383,-87.742,g;TX,Nacogdoches,31.315,-94.362,g
+Lowery Chapel|TN,Marshall,35.425,-86.954,c
+Lowery Church|GA,Laurens,32.355,-82.799,c;MS,Wayne,31.730,-88.764,c;OK,Delaware,36.205,-94.879,c
+Lowery Clevenger House|NM,San Miguel,35.594,-105.218,
+Lowery Creek Baptist Church|MS,Jones,31.601,-89.377,c
+Lowery Elementary School|LA,Ascension,30.101,-91.019,s;TX,Harris,29.890,-95.650,s
+Lowery Field|TX,Lubbock,33.533,-101.852,p
+Lowery Fire Station|LA,Cameron,30.024,-92.782,
+Lowery Franklin Cemetery|MO,Laclede,37.689,-92.781,g
+Lowery House|DC,District of Columbia,38.903,-77.034,x
+Lowery Knob|NC,Macon,35.137,-83.409,m;PA,Fulton,39.849,-78.038,m
+Lowery Lake|NC,Forsyth,36.106,-80.397,l
+Lowery Middle School|LA,Ascension,30.102,-91.019,s
+Lowery Park|AL,Jefferson,33.478,-86.855,p;IL,Ford,40.467,-88.379,p
+Lowery Point|VA,Essex,37.895,-76.794,
+Lowery Pond Dam|LA,De Soto,32.122,-93.789,d
+Lowery Reservoir|NE,Scotts Bluff,41.844,-103.969,l
+Lowery School|MO,Chariton,39.507,-92.924,sx;WI,Richland,43.423,-90.528,sx
+Lowery Stand Cemetery|TN,Cumberland,35.909,-85.074,g
+Lowery Townhall|ND,Stutsman,47.269,-99.389,
+Lowerys Chapel|AL,Chilton,32.880,-86.731,c
+Lowerytown Baptist Church|AL,Bibb,33.112,-87.152,c
+Lowes Airport|FL,Sarasota,27.331,-82.290,ax
+Lowes Bridge|IN,White,40.834,-86.783,r
+Lowes Camp|NE,Grant,41.776,-101.903,
+Lowes Cemetery|IN,Dearborn,39.105,-85.016,g;KY,Graves,36.882,-88.774,g;OH,Preble,39.626,-84.688,g
+Lowes Chapel|MS,Copiah,32.028,-90.503,c;TN,Cocke,35.960,-83.162,c
+Lowes Chapel School|MS,Panola,34.394,-89.923,s
+Lowes Church|NC,Rockingham,36.300,-79.619,c;TX,Cherokee,31.846,-95.093,c
+Lowes Corners|NY,Sullivan,41.864,-74.507,
+Lowes Cove|ME,Lincoln,43.936,-69.576,b
+Lowes Covered Bridge|GA,Harris,32.655,-84.775,r
+Lowes Creek Church|AR,Franklin,35.377,-93.932,c
+Lowes Creek Golf Course|WI,Eau Claire,44.774,-91.475,
+Lowes Creek School|WI,Eau Claire,44.772,-91.485,s
+Lowes Dam|AL,Pickens,33.358,-87.937,d
+Lowes Fire Station|KY,Graves,36.860,-88.754,
+Lowes Gap|KY,Pike,37.520,-82.591,w
+Lowes Grove Baptist Church|NC,Durham,35.911,-78.889,c
+Lowes Grove Elementary School|NC,Durham,35.903,-78.888,s
+Lowes Island|VA,Loudoun,39.060,-77.352,i
+Lowes Island Community Center|VA,Loudoun,39.044,-77.352,
+Lowes Island Elementary School|VA,Loudoun,39.042,-77.350,s
+Lowes Lake|AL,Pickens,33.363,-87.935,l;NE,Cherry,42.255,-100.813,l;WI,Washington,43.218,-88.311,l
+Lowes Lakeview Campground|DE,Sussex,38.562,-75.540,x
+Lowes Landing Strip|TN,Knox,35.916,-83.792,ax
+Lowes Path|NH,Coos,44.350,-71.333,t
+Lowes Point|MD,Talbot,38.775,-76.333,
+Lowes Pond|MA,Worcester,42.112,-71.858,l;VA,Northumberland,37.946,-76.345,l
+Lowes Pond Dam|MA,Worcester,42.108,-71.865,d
+Lowes Ranch|NM,Lincoln,33.644,-105.222,
+Lowes School|OH,Holmes,40.653,-81.707,sx
+Lowes Shopping Center|VA,Montgomery,37.216,-80.399,
+Lowes State Theatre|RI,Providence,41.821,-71.412,
+Lowes Temple Church|MS,Walthall,31.119,-89.952,c
+Lowes Tinaja|TX,Brewster,29.333,-103.729,l
+Lowes Wharf|MD,Talbot,38.765,-76.329,
+Loweth|MT,Meagher,46.369,-110.708,x
+Loweth School|MT,Meagher,46.369,-110.708,sx
+Lowgap Island|KY,Russell,36.913,-85.022,i
+Lowground Church|MO,Putnam,40.361,-92.730,c
+Lowground School|MO,Putnam,40.365,-92.727,sx
+Lowhill|PA,Lehigh,40.654,-75.683,m
+Lowhill Church|PA,Lehigh,40.646,-75.686,c
+Lowhill Church Cemetery|PA,Lehigh,40.645,-75.687,g
+Lowhill School|PA,Lehigh,40.646,-75.686,s
+Lowica Reservoir|WY,Platte,42.166,-104.984,lx
+Lowick|OR,Washington,45.546,-123.012,x
+Lowing Bald|NC,Swain,35.292,-83.610,m
+Lowland|TN,Hamblen,36.158,-83.208,;WV,Nicholas,38.231,-80.666,
+Lowland Campground|MT,Jefferson,46.140,-112.504,
+Lowland Cemetery|MS,Jefferson Davis,31.452,-89.695,g
+Lowland Creek Dam|MT,Jefferson,46.155,-112.464,d
+Lowland Lake|WI,Chippewa,45.207,-91.362,l
+Lowland School|MO,Cooper,38.921,-92.545,sx;MO,Johnson,38.879,-93.546,sx;MO,Livingston,39.689,-93.443,sx;MS,Jefferson Davis,31.455,-89.699,sx;ND,Mountrail,48.524,-102.083,s;TN,Hamblen,36.159,-83.209,sx;VA,Washington,36.773,-81.977,sx;WI,St. Croix,45.146,-92.426,sx;WV,Kanawha,38.417,-81.733,sx
+Lowland Town Park|NY,Rockland,41.227,-73.985,p
+Lowlander Tank|AZ,Coconino,35.072,-111.688,l
+Lowlands|MA,Bristol,42.015,-71.253,q
+Lowler Mines|AL,Marion,34.291,-87.657,n
+Lowline Trail|CO,Gunnison,38.736,-107.097,t;UT,Daggett,40.879,-109.391,t;WY,Sublette,42.798,-109.455,t;WY,Sublette,43.056,-109.880,t
+Lowman Cemetery|IA,Cass,41.159,-95.089,g;IA,Polk,41.530,-93.364,g
+Lowman Chapel|MO,Shelby,39.733,-92.082,c
+Lowman Church|WV,Wetzel,39.579,-80.595,c
+Lowman City Ambulance|ID,Boise,44.157,-115.288,
+Lowman Elementary School|ID,Boise,44.083,-115.613,s
+Lowman Family Burial Grounds|PA,Franklin,39.749,-77.725,g
+Lowman Hill Elementary School|KS,Shawnee,39.049,-95.699,s
+Lowman Home for the Aged|SC,Richland,34.143,-81.276,
+Lowman Lake|GA,Gilmer,34.638,-84.256,l;GA,Gilmer,34.671,-84.316,l
+Lowman Pond|FL,Alachua,29.529,-82.253,l
+Lowman Ranger District|ID,Boise,44.076,-115.598,
+Lowman School|OH,Pike,39.089,-83.331,sx;PA,Indiana,40.769,-79.012,sx;WV,Wetzel,39.562,-80.595,sx
+Lowman Steam Plant|AL,Washington,31.487,-87.913,
+Lowman United Methodist Church|KS,Shawnee,39.041,-95.726,c
+Lowman Valley Church|VA,Smyth,36.795,-81.543,c
+Lowman Volunteer Fire Department Station 1|ID,Boise,44.141,-115.307,
+Lowman Volunteer Fire Department Station 2|ID,Boise,44.078,-115.496,
+Lowman Volunteer Fire Department Station 3|ID,Boise,44.082,-115.613,
+Lowman Work Center|ID,Boise,44.074,-115.591,
+Lowmansville School|KY,Lawrence,37.920,-82.727,sx
+Lowmansville Volunteer Fire Department|KY,Lawrence,37.937,-82.680,
+Lowmeister Bay|ID,Kootenai,47.438,-116.797,b
+Lowmoor Lake|MI,Marquette,46.484,-87.827,l
+Lowndes|GA,Lowndes,30.885,-83.272,s
+Lowndes Academy|AL,Lowndes,32.276,-86.613,s
+Lowndes Airport|TN,Franklin,35.263,-86.154,ax
+Lowndes Cemetery|MO,Wayne,37.227,-90.264,g
+Lowndes County Civic Center|GA,Lowndes,30.842,-83.251,
+Lowndes County Courthouse|AL,Lowndes,32.183,-86.579,;GA,Lowndes,30.833,-83.279,;MS,Lowndes,33.497,-88.428,
+Lowndes County District 1 Volunteer Fire and Rescue Department Border Springs Station|MS,Lowndes,33.671,-88.263,
+Lowndes County District 1 Volunteer Fire and Rescue Department Caledonia Station|MS,Lowndes,33.682,-88.325,
+Lowndes County District 1 Volunteer Fire and Rescue Department Lone Oaks Station|MS,Lowndes,33.605,-88.331,
+Lowndes County District 1 Volunteer Fire and Rescue Department Steens Station|MS,Lowndes,33.563,-88.315,
+Lowndes County District 2 Volunteer Fire and Rescue Department Kolola Springs Station|MS,Lowndes,33.654,-88.409,
+Lowndes County District 2 Volunteer Fire and Rescue Department Northwest Lowndes Station|MS,Lowndes,33.582,-88.426,
+Lowndes County District 2 Volunteer Fire and Rescue Department Wolfe Road Station|MS,Lowndes,33.581,-88.373,
+Lowndes County District 3 Volunteer Fire Department|MS,Lowndes,33.454,-88.327,
+Lowndes County District 3 Volunteer Fire and Rescue Department Concord Road Station|MS,Lowndes,33.398,-88.353,
+Lowndes County District 3 Volunteer Fire and Rescue Department Highway 182 Station|MS,Lowndes,33.493,-88.341,
+Lowndes County District 3 Volunteer Fire and Rescue Department Highway 69 Station|MS,Lowndes,33.355,-88.304,
+Lowndes County District 3 Volunteer Fire and Rescue Department Rural Hill Station|MS,Lowndes,33.528,-88.304,
+Lowndes County District 4 Volunteer Fire and Rescue Department - Hill City Station|MS,Lowndes,33.369,-88.589,
+Lowndes County District 4 Volunteer Fire and Rescue Department Crawford Station|MS,Lowndes,33.301,-88.622,
+Lowndes County District 4 Volunteer Fire and Rescue Department Plum Grove Station|MS,Lowndes,33.346,-88.447,
+Lowndes County District 5 Volunteer Fire and Rescue Department - Artesia Station|MS,Lowndes,33.415,-88.644,
+Lowndes County District 5 Volunteer Fire and Rescue Department Industrial Park|MS,Lowndes,33.442,-88.557,
+Lowndes County District 5 Volunteer Fire and Rescue Department West Lowndes Station|MS,Lowndes,33.478,-88.493,
+Lowndes County Fairgrounds|MS,Lowndes,33.485,-88.392,
+Lowndes County Farm|MS,Lowndes,33.468,-88.562,x
+Lowndes County Fire and Rescue Service Headquarters|GA,Lowndes,30.858,-83.208,
+Lowndes County High School|AL,Lowndes,31.985,-86.571,s
+Lowndes County Jail|GA,Lowndes,30.808,-83.271,
+Lowndes County Park Lake Dam|MS,Lowndes,33.420,-88.300,d
+Lowndes County Riverside Industrial Park|MS,Lowndes,33.483,-88.442,
+Lowndes County Sanitary Landfill|AL,Lowndes,32.260,-86.584,
+Lowndes County Sheriff's Department|MS,Lowndes,33.494,-88.402,
+Lowndes County Sheriff's Office|AL,Lowndes,32.184,-86.580,;GA,Lowndes,30.808,-83.272,
+Lowndes County Vocational Technical School|MS,Lowndes,33.479,-88.501,s
+Lowndes Hall|MD,Allegany,39.653,-78.931,
+Lowndes High School|GA,Lowndes,30.838,-83.326,s
+Lowndes Hill Church|SC,Greenville,34.857,-82.345,c
+Lowndes Lake|SC,Hampton,32.761,-81.021,l
+Lowndes Middle School|GA,Lowndes,30.791,-83.262,s
+Lowndes Park|WV,Harrison,39.273,-80.345,p
+Lowndes Volunteer Fire and Rescue|MO,Wayne,37.150,-90.271,
+Lowndesboro Volunteer Fire Department|AL,Lowndes,32.275,-86.613,
+Lowndesport|AL,Lowndes,32.336,-86.528,x
+Lowndesville Academy|SC,Abbeville,34.210,-82.646,sx
+Lowndesville Baptist Church|SC,Abbeville,34.214,-82.649,c
+Lowndesville Elementary School|SC,Abbeville,34.213,-82.648,sx
+Lowndesville High School|SC,Abbeville,34.210,-82.649,sx
+Lowndesville Pentecostal Holiness Church|SC,Abbeville,34.210,-82.653,c
+Lowndesville Police Department|SC,Abbeville,34.213,-82.648,
+Lownes Free Church Cemetery|PA,Delaware,39.916,-75.340,g
+Lowney Singing Bridge|WV,Mingo,37.938,-82.279,r
+Lownik Hall|IL,DuPage,41.777,-88.095,
+Lownsdale Square|OR,Multnomah,45.516,-122.677,p
+Lowpoint-Washburn Elementary School|IL,Marshall,40.924,-89.296,s
+Lowpoint-Washburn High School|IL,Woodford,40.919,-89.281,s
+Lowrance Airport|AR,Mississippi,35.613,-90.021,ax
+Lowrance Hospital|NC,Iredell,35.580,-80.804,h
+Lowrance Lake|OK,Murray,34.454,-96.948,l
+Lowrance Lake Dam|TX,Maverick,28.955,-100.514,d
+Lowrance Mountain|TX,King,33.790,-100.040,m
+Lowrance Ranch|OK,Rogers,36.284,-95.509,;TX,King,33.768,-100.022,
+Lowrance Ranch Airport|TX,King,33.766,-100.020,a
+Lowrance School|NC,Forsyth,36.127,-80.239,s
+Lowrey Cemetery|AL,DeKalb,34.316,-86.025,g;CA,Tehama,40.007,-122.565,g;GA,Webster,32.119,-84.576,g;MS,Tippah,34.760,-88.799,g;OK,Cherokee,35.809,-95.070,g;OK,Nowata,36.768,-95.527,g
+Lowrey Church|MS,Tippah,34.760,-88.800,c
+Lowrey Lake|CA,Mendocino,39.897,-123.316,l
+Lowrey Memorial Baptist Church|MS,Tippah,34.671,-89.030,c
+Lowrey Number 1 1424 Dam|CA,Sonoma,38.323,-122.564,d
+Lowrey Park|TX,Lubbock,33.533,-101.852,p
+Lowrey Public School|OK,Cherokee,36.090,-94.921,s
+Lowrey Ranch|ID,Owyhee,42.542,-116.969,;NM,Lincoln,33.748,-105.001,
+Lowrey Road School|TX,Tarrant,32.771,-97.190,s
+Lowrey School|CA,Tehama,39.995,-122.556,s;MI,Wayne,42.340,-83.174,s
+Lowrey Sheep Camp|NM,Lincoln,33.747,-105.113,
+Lowrey Volunteer Fire Department Station|OK,Cherokee,36.035,-94.959,
+Lowrey Volunteer Fire Department Station 2|OK,Cherokee,36.060,-94.953,
+Lowrey Volunteer Fire Department Station 3|OK,Cherokee,36.089,-94.920,
+Lowrie Elementary School|IL,Kane,42.027,-88.285,s
+Lowrie Lake|TX,Van Zandt,32.394,-95.798,l
+Lowrie Lake Dam|TX,Van Zandt,32.390,-95.797,d
+Lowries Cemetery|OH,Columbiana,40.727,-80.671,g
+Lowrimore Cemetery|AL,Winston,34.239,-87.353,g;MS,Webster,33.638,-89.404,g
+Lowry|MN,Pope,45.707,-95.518,;MT,Cascade,47.511,-112.012,x
+Lowry Addition Industrial Park|KS,Seward,37.026,-100.906,
+Lowry Air Force Base|CO,Denver,39.723,-104.892,x
+Lowry Camp|NM,Rio Arriba,36.531,-107.498,
+Lowry Cemetery|AL,Marshall,34.370,-86.348,g;IN,Boone,39.923,-86.624,g;KY,Jessamine,37.862,-84.662,g;NC,Robeson,34.706,-79.114,g;SD,Walworth,45.297,-99.976,g;SD,Walworth,45.319,-99.996,g;TN,Benton,36.189,-87.969,g;TN,Henry,36.213,-88.152,g
+Lowry Church|GA,Laurens,32.291,-82.817,cx
+Lowry City Cemetery|MO,St. Clair,38.133,-93.739,g
+Lowry City Hall|MN,Pope,45.706,-95.518,
+Lowry City Municipal Building|MO,St. Clair,38.140,-93.729,
+Lowry City Police Department|MO,St. Clair,38.140,-93.732,
+Lowry City School|MO,St. Clair,38.140,-93.731,sx
+Lowry City Volunteer Fire Department|MO,St. Clair,38.140,-93.728,
+Lowry Cove|MD,Talbot,38.656,-76.092,b
+Lowry Cove Trail|TN,Polk,35.210,-84.550,t
+Lowry Crossing Fire Department|TX,Collin,33.171,-96.546,
+Lowry Dam|VA,Loudoun,39.303,-77.673,d
+Lowry Elementary School|CO,Denver,39.713,-104.896,s
+Lowry Falls Trail|TN,Polk,35.223,-84.536,t
+Lowry Fire Department|MN,Pope,45.705,-95.518,;SD,Walworth,45.316,-99.982,
+Lowry Gap|AL,Shelby,33.499,-86.575,w;TN,Bledsoe,35.629,-85.108,w
+Lowry Hall|MI,Lenawee,41.900,-84.061,;OH,Portage,41.152,-81.347,;SC,Pickens,34.675,-82.838,;SD,Lake,44.012,-97.114,s;WI,Waukesha,43.004,-88.229,
+Lowry Hill|IL,Jefferson,38.183,-88.708,m
+Lowry Hill Cemetery|IL,Jefferson,38.177,-88.707,g
+Lowry House|PA,Union,40.959,-76.882,
+Lowry Island|MS,Jackson,30.413,-88.586,i
+Lowry Knob|OH,Ross,39.220,-83.013,m
+Lowry Lake|FL,Clay,29.847,-82.001,l;NM,Union,35.967,-103.287,l;TX,Harrison,32.492,-94.491,l;VA,Loudoun,39.302,-77.674,l
+Lowry Lake Dam|TX,Harrison,32.492,-94.492,d
+Lowry Landfill|CO,Larimer,39.661,-104.701,
+Lowry Medical Office Building|MA,Suffolk,42.339,-71.108,
+Lowry Park|CA,Alameda,37.585,-122.056,p;FL,Hillsborough,28.014,-82.468,p;IL,Pike,39.602,-90.815,p
+Lowry Peak|VA,Rockbridge,37.695,-79.362,m
+Lowry Pond|GA,Dodge,32.192,-83.071,l
+Lowry Pond Dam|GA,Dodge,32.190,-83.072,d
+Lowry Reservoir|OR,Jackson,42.283,-122.796,l
+Lowry School|GA,Laurens,32.295,-82.807,sx;KS,Jefferson,39.209,-95.395,sx;MN,Hennepin,45.020,-93.239,s
+Lowry Sears Cemetery|VA,Roanoke (city),37.308,-80.013,g
+Lowry Snyder Cemetery|MO,Mercer,40.512,-93.465,g
+Lowry State Wildlife Management Area|MN,Pope,45.700,-95.570,p
+Lowry Student Center|OH,Wayne,40.811,-81.933,
+Lowry Tennis Courts|VA,Winchester (city),39.167,-78.161,p
+Lowry Top|TN,Polk,35.205,-84.536,m;UT,Sanpete,39.427,-111.321,m
+Lowry Triangle|NY,Kings,40.680,-73.965,p
+Lowry Wilson School|SC,York,34.890,-81.157,s
+Lowrys Baptist Church|SC,Chester,34.807,-81.244,c
+Lowrys Ferry|LA,Union,32.820,-92.533,x;TN,Marion,35.034,-85.647,x
+Lowrys Landing|TN,Stewart,36.406,-87.665,x
+Lowryville School|SC,Chester,34.802,-81.228,sx
+Lows Bald Spot|NH,Coos,44.284,-71.254,m
+Lows Bay|FL,Levy,29.069,-82.795,b
+Lows Bridge|ME,Piscataquis,45.175,-69.315,r;ME,Piscataquis,45.176,-69.314,
+Lows Cemetery|IN,LaPorte,41.658,-86.820,g
+Lows Church|NC,Guilford,35.988,-79.553,c
+Lows Island|PA,York,40.083,-76.685,i
+Lows Lake|MN,Crow Wing,46.740,-93.832,l;NY,St. Lawrence,44.106,-74.676,l
+Lows Mill|GA,Union,34.868,-84.010,x
+Lows Ranch|AZ,Santa Cruz,31.344,-110.846,
+Lows Store|MS,Lafayette,34.196,-89.536,x
+Lowson|OR,Linn,44.542,-123.005,x
+Lowther Cemetery|GA,Charlton,30.929,-81.950,g;WV,Doddridge,39.110,-80.765,g
+Lowther Field|KS,Lyon,38.394,-96.190,p
+Lowther North Intermediate School|KS,Lyon,38.406,-96.183,s
+Lowther School|WV,Doddridge,39.235,-80.579,sx;WV,Doddridge,39.284,-80.648,sx
+Lowther South Intermediate School|KS,Lyon,38.404,-96.183,s
+Lowthers Lake|SC,Darlington,34.304,-79.717,l
+Lowullo Butte|OR,Deschutes,43.778,-121.188,m
+Lowville Baptist Church|NY,Lewis,43.787,-75.493,c
+Lowville Cemetery|PA,Erie,42.024,-79.817,g;WI,Columbia,43.383,-89.314,g
+Lowville Center School|WI,Columbia,43.412,-89.334,s
+Lowville Elementary School|NY,Lewis,43.791,-75.493,s
+Lowville High School|NY,Lewis,43.790,-75.493,s
+Lowville Middle School|NY,Lewis,43.790,-75.492,s
+Lowville Pit 1|PA,Erie,42.041,-79.828,n
+Lowville Presbyterian Church|NY,Lewis,43.791,-75.496,c
+Lowville Reservoir|NY,Lewis,43.822,-75.322,l
+Lowville State Wildlife Management Areas|MN,Murray,44.082,-95.834,p
+Lowville Volunteer Fire Department|NY,Lewis,43.787,-75.494,
+Lowvy Cemetery|OH,Gallia,38.814,-82.328,g

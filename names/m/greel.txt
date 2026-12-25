@@ -1,0 +1,87 @@
+Greeley|IA,Delaware,42.584,-91.342,x
+Greeley Airport|PA,Potter,41.878,-77.956,a
+Greeley Camp|NH,Coos,45.253,-71.323,x
+Greeley Care Home|NE,Greeley,41.549,-98.531,h
+Greeley Cattleguard|NV,Humboldt,41.694,-117.247,
+Greeley Cemetery|IN,Putnam,39.477,-86.961,g;ME,Penobscot,45.046,-69.186,g
+Greeley Center|KS,Greeley,38.488,-101.863,x
+Greeley Church|AL,Tuscaloosa,33.243,-87.138,cx;MI,Alpena,45.060,-83.750,c;MO,Reynolds,37.512,-91.202,c
+Greeley City Cemetery|KS,Anderson,38.375,-95.126,g
+Greeley City Hall|IA,Delaware,42.586,-91.342,;KS,Anderson,38.367,-95.128,
+Greeley City Marshal's Office|KS,Anderson,38.367,-95.128,
+Greeley Country Club|CO,Weld,40.421,-104.753,
+Greeley County Country Club|KS,Greeley,38.478,-101.758,
+Greeley County Courthouse|KS,Greeley,38.471,-101.751,;NE,Greeley,41.548,-98.530,
+Greeley County Elementary School|KS,Greeley,38.472,-101.757,s
+Greeley County Fairgrounds|KS,Greeley,38.476,-101.758,
+Greeley County Fire and Rescue|KS,Greeley,38.470,-101.755,
+Greeley County Health Department|KS,Greeley,38.472,-101.760,
+Greeley County Health Services Hospital|KS,Greeley,38.470,-101.749,h
+Greeley County Jail|KS,Greeley,38.471,-101.751,
+Greeley County Junior / Senior High School|KS,Greeley,38.472,-101.758,s
+Greeley County Library|KS,Greeley,38.471,-101.753,
+Greeley County Sheriff's Office|KS,Greeley,38.471,-101.751,;NE,Greeley,41.548,-98.530,
+Greeley Crossing|NV,Humboldt,41.692,-117.247,
+Greeley Dam|AZ,Yavapai,35.360,-113.321,d
+Greeley Elementary School|KS,Anderson,38.367,-95.123,s;MT,Silver Bow,46.003,-112.500,s
+Greeley Elevator|MT,Chouteau,47.598,-110.714,x;MT,Chouteau,47.781,-110.956,x
+Greeley Farm|PA,Forest,41.479,-79.146,
+Greeley Filtration Plant|CO,Larimer,40.657,-105.195,
+Greeley Fire Department|IA,Delaware,42.585,-91.345,;KS,Anderson,38.367,-95.128,
+Greeley Fire Department Station 1|CO,Weld,40.420,-104.695,
+Greeley Fire Department Station 2|CO,Weld,40.401,-104.716,
+Greeley Fire Department Station 3|CO,Weld,40.434,-104.734,
+Greeley Fire Department Station 4|CO,Weld,40.403,-104.678,
+Greeley Fire Department Station 5|CO,Weld,40.400,-104.757,
+Greeley Fire Department Station 7|CO,Weld,40.422,-104.787,
+Greeley Flat Dam Site|NV,Humboldt,41.677,-117.206,
+Greeley Forestry Laboratory|CT,New Haven,41.314,-72.925,
+Greeley Health Care Center|MN,Washington,45.053,-92.818,c
+Greeley Hill|CA,Mariposa,37.743,-120.155,m;ME,Oxford,44.119,-70.521,m;UT,Utah,40.117,-112.013,m
+Greeley Hill Community Club|CA,Mariposa,37.747,-120.132,
+Greeley Island|ME,Kennebec,44.473,-69.801,i
+Greeley Lake|MN,Itasca,47.559,-94.104,l;WI,Barron,45.598,-91.995,l;WI,Polk,45.316,-92.186,l
+Greeley Lake West Dam|CO,Weld,40.405,-104.729,d
+Greeley Mountain|ID,Valley,45.102,-115.454,m
+Greeley Municipal Airport|NE,Greeley,41.558,-98.546,a
+Greeley Municipal Wastewater Treatment Facility|KS,Anderson,38.374,-95.124,
+Greeley Park|NH,Hillsborough,42.781,-71.464,p;NJ,Monmouth,40.433,-74.094,p
+Greeley Pass|UT,Utah,40.115,-112.026,w
+Greeley Police Department|CO,Weld,40.424,-104.727,
+Greeley Pond|ME,Kennebec,44.303,-69.709,l
+Greeley Ponds|NH,Grafton,44.007,-71.505,l
+Greeley Ponds Scenic Area|NH,Grafton,44.009,-71.503,p
+Greeley Ponds Trail|NH,Grafton,44.020,-71.507,t
+Greeley Public Library|NE,Greeley,41.549,-98.531,
+Greeley Public Schools|NE,Greeley,41.552,-98.534,s
+Greeley Ranch|OR,Malheur,43.336,-117.085,
+Greeley Ranger Station|CA,Fresno,36.706,-119.065,x
+Greeley Regional Gifted Center|IL,Cook,41.951,-87.654,s
+Greeley Reservoir|OR,Malheur,42.869,-117.311,l
+Greeley Reservoir Dam|OR,Malheur,42.871,-117.314,d
+Greeley School|CA,Kern,35.384,-119.205,s;CA,Mariposa,37.746,-120.133,s;CA,Orange,33.783,-117.888,s;IL,Christian,39.363,-89.225,sx;IL,Cook,42.098,-87.721,s;IL,Peoria,40.700,-89.581,s;IL,Woodford,40.881,-89.256,sx;MN,Hennepin,44.955,-93.258,s;MO,Reynolds,37.514,-91.187,sx;PA,Erie,41.988,-79.645,s;PA,Greene,39.734,-80.106,s;PA,Pike,41.433,-75.001,s
+Greeley Square|NY,New York,40.749,-73.989,p
+Greeley Tank|AZ,Yavapai,35.168,-113.120,l
+Greeley Theatre|NY,New York,40.748,-73.990,x
+Greeley United Methodist Church|IA,Delaware,42.586,-91.342,c;KS,Anderson,38.368,-95.127,c
+Greeley Volunteer Fire Department 23|PA,Pike,41.435,-75.002,
+Greeley Volunteer Fire and Rescue|NE,Greeley,41.548,-98.532,
+Greeley and Company Mill|NV,Storey,39.290,-119.657,
+Greeley-Weld County Airport|CO,Weld,40.427,-104.635,a
+Greeleys Pond|MA,Norfolk,42.077,-71.195,l
+Greeleyville Church|SC,Williamsburg,33.597,-79.986,c
+Greeleyville Elementary School|SC,Williamsburg,33.576,-79.991,s
+Greeleyville Police Department|SC,Williamsburg,33.581,-79.989,
+Greeleyville Town Hall|SC,Williamsburg,33.581,-79.989,
+Greely Baptist Church|MI,Alpena,45.060,-83.742,c
+Greely Cemetery|NY,Oneida,43.380,-75.695,g
+Greely Church|ME,Waldo,44.378,-69.453,c;MN,Pine,45.749,-93.105,c
+Greely County Cemetery|KS,Greeley,38.459,-101.753,g
+Greely Hall|AZ,Cochise,31.564,-110.349,
+Greely Helipad|NJ,Monmouth,40.317,-74.032,a
+Greely High School|ME,Cumberland,43.799,-70.254,s
+Greely Institute|ME,Cumberland,43.798,-70.257,s
+Greely Memorial Church|MO,St. Louis (city),38.652,-90.207,c
+Greely Middle School|ME,Cumberland,43.797,-70.251,s
+Greely Pond|ME,Franklin,45.023,-70.615,l
+Greely School|ME,Waldo,44.508,-69.003,s

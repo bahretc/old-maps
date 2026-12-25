@@ -1,0 +1,5 @@
+0.3 Reservoir|WI,Barron,45.217,-91.647,l;WI,Clark,44.793,-90.732,l;WI,Lafayette,42.797,-90.292,l;WI,Richland,43.447,-90.385,l;WI,Sauk,43.589,-90.236,l;WI,Trempealeau,44.092,-91.240,l;WI,Trempealeau,44.268,-91.365,l;WI,Trempealeau,44.503,-91.250,l;WI,Waukesha,42.850,-88.242,l
+0.33 Reservoir|WI,Monroe,43.867,-90.575,l;WI,Taylor,45.217,-90.648,l
+0.36 Reservoir|WI,Juneau,43.812,-90.285,l;WI,Vernon,43.472,-90.965,l
+0.37 Reservoir|WI,Grant,42.877,-90.752,l;WI,Lafayette,42.565,-90.093,l;WI,Sauk,43.618,-90.234,l
+0.39 Reservoir|WI,Marathon,44.758,-90.233,l

@@ -1,0 +1,73 @@
+Calumet|AL,Houston,31.209,-85.123,;CO,Huerfano,37.693,-104.860,;IA,O'Brien,42.947,-95.549,x;MN,Itasca,47.323,-93.273,;NM,Luna,31.791,-107.939,n
+Calumet Air Force Station|MI,Keweenaw,47.372,-88.171,x
+Calumet Baptist Church|SC,Pickens,34.779,-82.700,c
+Calumet Baptist Schools|IN,Lake,41.554,-87.440,s
+Calumet Cemetery|OK,Canadian,35.606,-98.136,g
+Calumet City Bible Church|IL,Cook,41.596,-87.544,c
+Calumet City Church of Christ|IL,Cook,41.619,-87.536,c
+Calumet City City Hall|IL,Cook,41.616,-87.530,
+Calumet City Fire Department Station 1|IL,Cook,41.616,-87.530,
+Calumet City Fire Department Station 2|IL,Cook,41.616,-87.556,
+Calumet City Hall|MN,Itasca,47.319,-93.277,
+Calumet City Police Department|IL,Cook,41.616,-87.555,
+Calumet City Public Library|IL,Cook,41.617,-87.556,
+Calumet College of Saint Joseph|IN,Lake,41.669,-87.494,s
+Calumet Community Presbyterian Church|MN,Itasca,47.321,-93.275,c
+Calumet Country Club|IL,Cook,41.572,-87.670,
+Calumet County Courthouse|WI,Calumet,44.030,-88.169,
+Calumet County Jail|WI,Calumet,44.030,-88.169,
+Calumet County Sheriff's Office|WI,Calumet,44.030,-88.169,
+Calumet Divide Mine|NV,Esmeralda,37.989,-117.237,n
+Calumet Elementary School|IL,Cook,41.660,-87.657,s;OK,Canadian,35.602,-98.122,s
+Calumet Farms|IA,O'Brien,42.940,-95.566,
+Calumet Fire Department|MN,Itasca,47.322,-93.273,
+Calumet Golf Club|MI,Houghton,47.211,-88.451,
+Calumet Golf Course|IN,Lake,41.551,-87.385,
+Calumet Harbor Breakwater South End Light|IN,Lake,41.726,-87.493,
+Calumet Harbor Entrance South Side Light|IN,Lake,41.735,-87.506,
+Calumet Harbor Light|IN,Lake,41.737,-87.508,
+Calumet High School|IL,Cook,41.746,-87.652,s;IN,Lake,41.548,-87.409,s;MI,Houghton,47.244,-88.448,s;OK,Canadian,35.602,-98.122,s
+Calumet Incinerator|IL,Cook,41.704,-87.585,
+Calumet Iron Mine|CO,Chaffee,38.633,-106.000,n
+Calumet Island|LA,Lafourche,29.104,-90.352,i;NY,Jefferson,44.250,-76.095,i
+Calumet Island Marina|NY,Jefferson,44.249,-76.094,
+Calumet Junior High School|OK,Canadian,35.601,-98.121,s
+Calumet Lake|IN,Dubois,38.408,-86.925,l;MI,Houghton,47.255,-88.446,l
+Calumet Lake Dam|IN,Dubois,38.407,-86.924,d
+Calumet Library|MN,Itasca,47.319,-93.277,
+Calumet Mine|AZ,Cochise,31.411,-109.885,n;AZ,Pinal,33.185,-110.982,n;CA,San Bernardino,34.424,-115.559,n;CO,Clear Creek,39.720,-105.610,n;CO,Dolores,37.701,-108.034,n;CO,Huerfano,37.693,-104.861,n;CO,San Miguel,37.865,-107.794,n;MI,Dickinson,45.965,-87.834,n;NM,Luna,31.791,-107.939,n;SD,Pennington,43.952,-103.445,n;UT,Tooele,40.449,-112.331,n
+Calumet Missionary Baptist Church|TX,Tarrant,32.729,-97.241,c
+Calumet Mountain|CO,Chaffee,38.640,-105.947,m
+Calumet Number 2 Slope Mine|AL,Walker,33.792,-87.303,n
+Calumet Number One Mine|CO,Huerfano,37.713,-104.881,n
+Calumet Park|CA,San Diego,32.809,-117.269,p;IL,Cook,41.607,-87.535,p;IL,Cook,41.628,-87.641,p;IL,Cook,41.718,-87.529,p
+Calumet Park Beach|IL,Cook,41.716,-87.529,e
+Calumet Park Cemetery|IN,Lake,41.491,-87.369,g
+Calumet Park Fire Department|IL,Cook,41.667,-87.661,
+Calumet Park Police Dept|IL,Cook,41.668,-87.654,
+Calumet Park Public Library|IL,Cook,41.663,-87.659,
+Calumet Park Village Hall|IL,Cook,41.668,-87.654,
+Calumet Police Department|MI,Houghton,47.248,-88.453,;OK,Canadian,35.600,-98.119,
+Calumet Pond|MA,Worcester,42.082,-71.617,l
+Calumet Public Library|MI,Houghton,47.225,-88.464,
+Calumet Ranch|NM,Chaves,33.241,-104.258,
+Calumet Reservoir|CO,Delta,39.047,-107.816,l
+Calumet School|AR,Mississippi,35.981,-89.970,sx;CA,Glenn,39.792,-122.234,s;MO,Pike,39.379,-90.978,sx;OH,Franklin,40.019,-83.006,s;WI,Fond du Lac,43.922,-88.263,s;WI,Manitowoc,44.028,-88.013,sx
+Calumet Shopping Center|IN,Lake,41.568,-87.507,
+Calumet Station|IL,Cook,41.685,-87.611,;MI,Houghton,47.243,-88.449,x
+Calumet Theater Historical Marker|MI,Houghton,47.247,-88.454,p
+Calumet Township Emergency Medical Services|IN,Lake,41.545,-87.359,
+Calumet Township Fire and Rescue|MI,Houghton,47.240,-88.452,
+Calumet United Methodist Church|MI,Houghton,47.246,-88.444,c
+Calumet Volunteer Fire Department|IA,O'Brien,42.947,-95.551,;OK,Canadian,35.601,-98.118,;PA,Westmoreland,40.212,-79.485,;WI,Fond du Lac,43.914,-88.314,
+Calumet Water Reclamation Plant|IL,Cook,41.667,-87.606,
+Calumet Waterworks|MI,Houghton,47.276,-88.527,
+Calumet and Hecla Mine|WI,Lafayette,42.542,-90.243,n
+Calusa Club Estates Park|FL,Miami-Dade,25.679,-80.413,p
+Calusa Country Club|FL,Miami-Dade,25.680,-80.406,
+Calusa Elementary School|FL,Miami-Dade,25.679,-80.413,s;FL,Palm Beach,26.408,-80.128,s;FL,Pasco,28.273,-82.689,s
+Calusa Keys|FL,Monroe,25.049,-80.703,i
+Calusa Nature Center|FL,Lee,26.616,-81.812,
+Calusa Planetarium|FL,Lee,26.616,-81.812,
+Calusa Preparatory School|FL,Miami-Dade,25.702,-80.397,s
+Calusa Ranch Airport|FL,Collier,26.057,-81.064,a

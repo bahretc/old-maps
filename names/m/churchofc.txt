@@ -1,0 +1,432 @@
+Church Of Christ of Lake Forest|FL,Duval,30.392,-81.673,c
+Church Of Christ of Roanridge|MO,Platte,39.211,-94.637,c
+Church of Chri|CA,Sacramento,38.658,-121.204,c
+Church of Christ|AL,Butler,31.784,-86.447,cx;AL,Calhoun,33.642,-85.826,c;AL,Calhoun,33.665,-85.836,c;AL,Calhoun,33.676,-85.830,c;AL,Calhoun,33.714,-85.844,c;AL,Calhoun,33.809,-85.772,c;AL,Calhoun,33.814,-85.762,c;AL,Calhoun,33.826,-85.770,c;AL,Calhoun,33.921,-85.612,c;AL,Chambers,32.857,-85.196,c;AL,Clarke,31.568,-87.883,c;AL,Clarke,31.721,-87.774,c;AL,Coffee,31.313,-85.856,c;AL,Colbert,34.733,-87.703,c;AL,Colbert,34.746,-87.684,c;AL,Colbert,34.769,-87.686,c;AL,Colbert,34.783,-87.609,c;AL,Coosa,32.873,-86.111,c;AL,Coosa,32.880,-86.224,c;AL,Covington,31.001,-86.330,c;AL,Covington,31.283,-86.241,c;AL,Covington,31.304,-86.470,c;AL,Crenshaw,31.717,-86.266,c;AL,Cullman,34.175,-86.629,c;AL,Dallas,32.419,-87.021,c;AL,Elmore,32.584,-86.146,c;AL,Elmore,32.753,-86.321,c;AL,Escambia,31.003,-87.264,c;AL,Escambia,31.019,-87.490,c;AL,Escambia,31.113,-87.069,c;AL,Franklin,34.376,-88.055,c;AL,Hale,32.999,-87.624,c;AL,Houston,31.216,-85.436,c;AL,Jackson,34.864,-85.833,c;AL,Jefferson,33.460,-86.906,c;AL,Jefferson,33.463,-86.876,c;AL,Jefferson,33.518,-86.832,c;AL,Lauderdale,34.807,-87.652,c;AL,Lawrence,34.668,-87.311,c;AL,Lee,32.574,-85.137,c;AL,Lee,32.611,-85.487,c;AL,Lee,32.651,-85.387,c;AL,Limestone,34.771,-86.792,c;AL,Limestone,34.804,-86.973,cx;AL,Madison,34.581,-86.459,c;AL,Madison,34.706,-86.610,c;AL,Madison,34.721,-86.707,c;AL,Madison,34.768,-86.603,c;AL,Marion,34.133,-87.796,c;AL,Marshall,34.264,-86.216,cx;AL,Marshall,34.271,-86.207,c;AL,Mobile,30.479,-88.345,c;AL,Mobile,30.685,-88.056,c;AL,Mobile,30.694,-88.114,c;AL,Monroe,31.428,-87.340,c;AL,Montgomery,32.022,-86.142,c;AL,Montgomery,32.028,-86.159,c;AL,Montgomery,32.375,-86.311,c;AL,Montgomery,32.383,-86.289,c;AL,Morgan,34.439,-86.933,c;AL,Perry,32.583,-87.486,c;AL,Perry,32.634,-87.316,c;AL,Pickens,33.348,-87.952,c;AL,Russell,32.095,-85.161,c;AL,Sumter,32.386,-88.252,c;AL,Talladega,33.443,-86.105,c;AL,Talladega,33.545,-85.946,c;AL,Tallapoosa,32.946,-85.943,c;AL,Tallapoosa,32.955,-85.947,c;AL,Tuscaloosa,33.189,-87.451,c;AL,Walker,33.731,-87.286,c;AL,Walker,33.945,-87.551,c;AR,Arkansas,34.488,-91.552,c;AR,Ashley,33.134,-91.968,c;AR,Baxter,36.495,-92.337,c;AR,Carroll,36.390,-93.720,c;AR,Carroll,36.453,-93.475,c;AR,Clark,34.119,-93.051,c;AR,Clark,34.123,-93.059,c;AR,Clay,36.299,-90.525,c;AR,Cleveland,34.042,-92.275,c;AR,Columbia,33.150,-93.115,c;AR,Craighead,35.822,-90.695,c;AR,Craighead,35.826,-90.676,c;AR,Craighead,35.839,-90.695,c;AR,Crawford,35.467,-94.361,c;AR,Crawford,35.535,-94.180,c;AR,Crawford,35.567,-94.121,c;AR,Faulkner,35.080,-92.321,c;AR,Faulkner,35.088,-92.445,c;AR,Faulkner,35.095,-92.438,c;AR,Franklin,35.306,-93.955,c;AR,Franklin,35.372,-93.849,c;AR,Fulton,36.451,-91.576,c;AR,Garland,34.453,-93.212,c;AR,Garland,34.503,-93.059,c;AR,Garland,34.508,-93.042,c;AR,Hot Spring,34.360,-92.793,c;AR,Izard,35.986,-92.036,c;AR,Izard,35.987,-92.036,c;AR,Jackson,35.501,-91.230,c;AR,Jackson,35.712,-91.213,c;AR,Jackson,35.727,-91.202,c;AR,Jackson,35.788,-91.224,c;AR,Jefferson,34.188,-92.024,c;AR,Jefferson,34.223,-92.015,c;AR,Jefferson,34.330,-91.854,c;AR,Johnson,35.437,-93.672,c;AR,Little River,33.673,-94.134,c;AR,Logan,35.258,-93.634,c;AR,Logan,35.258,-93.635,c;AR,Logan,35.286,-93.429,c;AR,Logan,35.294,-93.726,c;AR,Lonoke,34.547,-91.968,c;AR,Lonoke,34.774,-91.896,c;AR,Madison,35.893,-93.778,c;AR,Madison,35.918,-93.802,c;AR,Mississippi,35.720,-90.178,c;AR,Mississippi,35.805,-89.874,cx;AR,Mississippi,35.888,-90.243,cx;AR,Mississippi,35.928,-89.920,c;AR,Monroe,34.889,-91.196,c;AR,Montgomery,34.554,-93.638,c;AR,Ouachita,33.585,-92.848,c;AR,Ouachita,33.590,-92.830,c;AR,Ouachita,33.597,-92.857,c;AR,Pike,34.324,-93.566,c;AR,Pope,35.274,-93.126,c;AR,Pope,35.283,-93.145,c;AR,Prairie,34.987,-91.511,c;AR,Pulaski,34.631,-92.328,c;AR,Pulaski,34.655,-92.365,c;AR,Pulaski,34.684,-92.362,c;AR,Pulaski,34.690,-92.355,c;AR,Pulaski,34.735,-92.279,c;AR,Pulaski,34.745,-92.373,c;AR,Pulaski,34.768,-92.258,c;AR,Pulaski,34.787,-92.278,c;AR,Pulaski,34.802,-92.218,c;AR,Searcy,35.789,-92.865,c;AR,Searcy,35.795,-92.857,c;AR,Sebastian,35.318,-94.425,c;AR,Sebastian,35.349,-94.394,c;AR,Sebastian,35.360,-94.382,c;AR,Sebastian,35.410,-94.392,c;AR,St. Francis,34.971,-90.731,c;AR,St. Francis,35.015,-90.767,c;AR,Union,33.206,-92.640,c;AR,Union,33.226,-92.648,c;AR,Van Buren,35.756,-92.527,c;AR,White,35.420,-91.577,c;AR,White,35.504,-91.673,c;AZ,Cochise,31.348,-109.545,c;AZ,Cochise,31.423,-109.887,c;AZ,Cochise,31.645,-110.335,c;AZ,Cochise,31.954,-110.435,c;AZ,Cochise,31.960,-110.301,c;AZ,Cochise,32.254,-109.836,c;AZ,Gila,33.396,-110.771,c;AZ,La Paz,34.151,-114.293,c;AZ,Maricopa,33.964,-112.745,c;AZ,Pima,32.223,-110.927,c;AZ,Pima,32.438,-111.228,c;AZ,Pinal,32.760,-111.555,c;AZ,Pinal,32.988,-111.520,c;AZ,Pinal,33.410,-111.569,c;AZ,Yavapai,34.746,-112.025,c;AZ,Yuma,32.706,-114.626,c;CA,Alameda,37.538,-122.029,c;CA,Alameda,37.674,-122.090,c;CA,Alameda,37.680,-122.136,c;CA,Alameda,37.735,-122.181,c;CA,Alameda,37.738,-122.144,c;CA,Alameda,37.789,-122.209,c;CA,Alameda,37.807,-122.284,c;CA,Alameda,37.814,-122.269,c;CA,Alameda,37.888,-122.289,c;CA,Butte,39.508,-121.570,c;CA,Butte,39.746,-121.845,c;CA,Calaveras,38.087,-120.570,c;CA,Calaveras,38.137,-120.458,c;CA,Contra Costa,37.925,-121.696,c;CA,Contra Costa,37.930,-122.355,c;CA,Contra Costa,37.933,-122.325,c;CA,Contra Costa,37.934,-122.336,c;CA,Contra Costa,37.969,-122.347,c;CA,Contra Costa,38.006,-121.806,c;CA,Contra Costa,38.010,-122.116,c;CA,Contra Costa,38.014,-121.872,c;CA,Del Norte,41.760,-124.203,c;CA,Fresno,36.511,-119.562,c;CA,Fresno,36.563,-119.617,c;CA,Fresno,36.595,-119.445,c;CA,Fresno,36.711,-119.561,c;CA,Fresno,36.715,-119.788,c;CA,Fresno,36.737,-119.659,c;CA,Fresno,36.824,-119.688,c;CA,Glenn,39.748,-122.189,c;CA,Humboldt,40.793,-124.161,c;CA,Humboldt,40.873,-124.088,c;CA,Imperial,32.787,-115.562,c;CA,Imperial,32.788,-115.543,c;CA,Imperial,32.789,-115.559,c;CA,Imperial,32.796,-115.565,cx;CA,Imperial,32.813,-115.379,c;CA,Imperial,32.983,-115.540,c;CA,Inyo,37.366,-118.397,c;CA,Kern,34.820,-118.948,c;CA,Kern,35.129,-118.453,c;CA,Kern,35.139,-119.465,c;CA,Kern,35.144,-119.461,c;CA,Kern,35.156,-119.452,c;CA,Kern,35.262,-118.911,c;CA,Kern,35.391,-118.961,c;CA,Kern,35.433,-119.021,c;CA,Kern,35.501,-119.261,c;CA,Kern,35.767,-119.243,c;CA,Kings,36.094,-119.571,c;CA,Kings,36.341,-119.637,c;CA,Lake,38.946,-122.617,c;CA,Lake,39.042,-122.916,c;CA,Lassen,40.416,-120.641,c;CA,Los Angeles,33.737,-118.297,c;CA,Los Angeles,33.781,-118.181,c;CA,Los Angeles,33.800,-118.261,c;CA,Los Angeles,33.820,-118.100,c;CA,Los Angeles,33.846,-118.104,c;CA,Los Angeles,33.864,-118.389,c;CA,Los Angeles,33.874,-118.179,c;CA,Los Angeles,33.879,-118.134,c;CA,Los Angeles,33.882,-118.311,c;CA,Los Angeles,33.889,-118.198,c;CA,Los Angeles,33.892,-118.083,c;CA,Los Angeles,33.917,-118.356,c;CA,Los Angeles,33.920,-118.408,c;CA,Los Angeles,33.921,-118.146,c;CA,Los Angeles,33.935,-118.239,c;CA,Los Angeles,33.946,-118.208,c;CA,Los Angeles,33.950,-118.246,c;CA,Los Angeles,33.959,-118.360,c;CA,Los Angeles,33.965,-118.033,c;CA,Los Angeles,33.974,-118.040,c;CA,Los Angeles,33.981,-118.214,c;CA,Los Angeles,33.985,-118.180,c;CA,Los Angeles,34.008,-118.104,c;CA,Los Angeles,34.011,-118.323,c;CA,Los Angeles,34.021,-118.500,c;CA,Los Angeles,34.024,-118.258,c;CA,Los Angeles,34.026,-118.323,c;CA,Los Angeles,34.038,-117.955,c;CA,Los Angeles,34.051,-117.750,c;CA,Los Angeles,34.076,-117.973,c;CA,Los Angeles,34.076,-118.213,c;CA,Los Angeles,34.078,-117.744,c;CA,Los Angeles,34.090,-117.916,c;CA,Los Angeles,34.099,-117.763,c;CA,Los Angeles,34.099,-118.140,c;CA,Los Angeles,34.138,-117.966,c;CA,Los Angeles,34.144,-118.240,c;CA,Los Angeles,34.166,-118.060,c;CA,Los Angeles,34.172,-118.159,c;CA,Los Angeles,34.176,-118.296,c;CA,Los Angeles,34.176,-118.344,c;CA,Los Angeles,34.198,-118.571,c;CA,Los Angeles,34.235,-118.445,c;CA,Los Angeles,34.250,-118.488,c;CA,Los Angeles,34.292,-118.432,c;CA,Los Angeles,34.566,-117.953,c;CA,Los Angeles,34.587,-118.086,c;CA,Los Angeles,34.650,-118.219,c;CA,Madera,36.959,-120.078,c;CA,Madera,37.118,-120.264,c;CA,Marin,37.977,-122.549,c;CA,Mariposa,37.495,-119.980,c;CA,Merced,37.293,-120.504,c;CA,Merced,37.295,-120.451,c;CA,Merced,37.302,-120.475,c;CA,Merced,37.342,-120.595,c;CA,Merced,37.384,-120.724,c;CA,Modoc,41.498,-120.559,c;CA,Monterey,36.217,-121.132,c;CA,Monterey,36.594,-121.897,c;CA,Monterey,36.609,-121.837,c;CA,Monterey,36.619,-121.909,c;CA,Orange,33.771,-117.904,c;CA,Orange,33.818,-117.937,c;CA,Orange,33.833,-117.918,c;CA,Orange,33.841,-117.911,c;CA,Orange,33.844,-117.890,c;CA,Riverside,33.720,-116.223,c;CA,Riverside,33.744,-116.974,c;CA,Riverside,33.782,-117.233,c;CA,Riverside,33.872,-117.567,c;CA,Riverside,33.920,-117.486,c;CA,Riverside,33.929,-116.910,c;CA,Riverside,33.930,-117.421,c;CA,Sacramento,38.438,-121.398,c;CA,Sacramento,38.475,-121.442,c;CA,Sacramento,38.496,-121.404,c;CA,Sacramento,38.517,-121.460,c;CA,Sacramento,38.531,-121.457,c;CA,Sacramento,38.604,-121.299,c;CA,Sacramento,38.628,-121.374,c;CA,Sacramento,38.633,-121.324,c;CA,Sacramento,38.641,-121.443,c;CA,Sacramento,38.674,-121.203,c;CA,Sacramento,38.695,-121.282,c;CA,San Benito,36.840,-121.408,c;CA,San Bernardino,34.054,-117.180,c;CA,San Bernardino,34.061,-117.174,c;CA,San Bernardino,34.069,-117.652,c;CA,San Bernardino,34.073,-117.316,c;CA,San Bernardino,34.088,-117.436,c;CA,San Bernardino,34.092,-117.373,c;CA,San Bernardino,34.096,-117.655,c;CA,San Bernardino,34.101,-117.648,c;CA,San Bernardino,34.135,-116.088,c;CA,San Bernardino,34.848,-114.615,c;CA,San Bernardino,34.894,-117.039,c;CA,San Diego,32.668,-117.100,c;CA,San Diego,32.678,-117.101,c;CA,San Diego,32.694,-117.069,c;CA,San Diego,32.700,-117.112,c;CA,San Diego,32.708,-117.125,c;CA,San Diego,32.710,-116.998,c;CA,San Diego,32.711,-117.050,c;CA,San Diego,32.737,-117.000,c;CA,San Diego,32.765,-117.059,c;CA,San Diego,32.813,-117.198,c;CA,San Diego,33.114,-117.081,c;CA,San Diego,33.116,-117.082,c;CA,San Diego,33.126,-117.058,c;CA,San Diego,33.175,-117.214,c;CA,San Diego,33.383,-117.252,c;CA,San Francisco,37.790,-122.441,c;CA,San Joaquin,37.739,-121.429,cx;CA,San Joaquin,37.746,-121.129,c;CA,San Joaquin,37.755,-121.427,c;CA,San Joaquin,37.954,-121.236,c;CA,San Joaquin,37.956,-121.262,cx;CA,San Joaquin,37.957,-121.257,c;CA,San Joaquin,37.973,-121.291,c;CA,San Joaquin,38.129,-121.265,c;CA,San Luis Obispo,35.046,-120.479,c;CA,San Luis Obispo,35.120,-120.622,c;CA,San Luis Obispo,35.265,-120.652,c;CA,San Luis Obispo,35.279,-120.657,c;CA,San Luis Obispo,35.365,-120.837,c;CA,San Luis Obispo,35.495,-120.679,c;CA,San Mateo,37.465,-122.243,c;CA,San Mateo,37.596,-122.509,c;CA,Santa Barbara,34.399,-119.520,c;CA,Santa Barbara,34.421,-119.712,c;CA,Santa Barbara,34.433,-119.720,c;CA,Santa Barbara,34.450,-119.791,c;CA,Santa Barbara,34.641,-120.467,c;CA,Santa Barbara,34.883,-120.426,c;CA,Santa Barbara,34.952,-120.441,c;CA,Santa Barbara,34.957,-120.437,c;CA,Santa Clara,37.005,-121.569,c;CA,Santa Clara,37.300,-122.015,c;CA,Santa Clara,37.340,-121.987,c;CA,Santa Clara,37.341,-121.884,c;CA,Santa Clara,37.354,-121.896,c;CA,Santa Clara,37.359,-122.055,c;CA,Santa Clara,37.371,-122.087,c;CA,Santa Cruz,36.917,-121.761,c;CA,Shasta,40.584,-122.386,c;CA,Siskiyou,41.232,-122.272,c;CA,Siskiyou,41.298,-122.304,c;CA,Siskiyou,41.737,-122.640,c;CA,Solano,38.052,-122.148,c;CA,Solano,38.158,-121.692,c;CA,Solano,38.335,-121.985,c;CA,Sonoma,38.422,-122.766,c;CA,Sonoma,38.433,-122.867,c;CA,Sonoma,38.444,-122.689,c;CA,Sonoma,38.613,-122.862,c;CA,Stanislaus,37.501,-120.842,c;CA,Stanislaus,37.632,-121.001,c;CA,Stanislaus,37.644,-120.988,c;CA,Stanislaus,37.768,-120.849,c;CA,Sutter,39.140,-121.619,c;CA,Tehama,39.926,-122.185,c;CA,Tehama,39.929,-122.186,c;CA,Tulare,36.062,-119.018,c;CA,Tulare,36.073,-119.013,c;CA,Tulare,36.205,-119.363,c;CA,Tulare,36.206,-119.091,cx;CA,Tulare,36.210,-119.342,c;CA,Tulare,36.292,-119.145,c;CA,Tulare,36.323,-119.292,c;CA,Tulare,36.339,-119.293,c;CA,Tulare,36.542,-119.386,c;CA,Ventura,34.191,-118.845,c;CA,Ventura,34.222,-119.030,c;CA,Ventura,34.269,-118.787,c;CA,Ventura,34.276,-119.270,c;CA,Ventura,34.362,-119.061,c;CA,Yolo,38.588,-121.511,c;CO,Adams,39.827,-104.908,c;CO,Adams,39.856,-104.967,c;CO,Arapahoe,39.599,-104.943,c;CO,Bent,38.071,-103.218,c;CO,Delta,38.867,-107.584,c;CO,Denver,39.778,-104.954,c;CO,Garfield,39.545,-107.323,c;CO,Grand,40.093,-105.939,c;CO,Gunnison,38.546,-106.921,c;CO,Kit Carson,39.302,-102.288,c;CO,La Plata,37.276,-107.876,c;CO,La Plata,37.288,-107.880,c;CO,Montezuma,37.351,-108.577,c;CO,Montrose,38.465,-107.866,c;CO,Montrose,38.608,-107.986,c;CO,Otero,37.979,-103.540,c;CO,Otero,38.049,-103.722,c;CO,Rio Grande,37.580,-106.139,c;CT,Fairfield,41.114,-73.546,c;CT,Fairfield,41.255,-73.194,c;CT,Hartford,41.725,-72.796,c;CT,Hartford,41.795,-72.491,c;CT,Hartford,41.896,-72.786,c;CT,Litchfield,41.825,-73.102,c;CT,New Haven,41.267,-72.751,c;CT,New Haven,41.335,-72.935,c;CT,New Haven,41.374,-72.913,c;CT,New Haven,41.451,-72.823,c;CT,New Haven,41.601,-73.020,c;DC,District of Columbia,38.948,-77.036,c;DE,Kent,39.142,-75.525,c;DE,New Castle,39.672,-75.697,c;DE,New Castle,39.743,-75.639,c;DE,New Castle,39.777,-75.491,c;DE,Sussex,38.544,-75.089,c;DE,Sussex,38.552,-75.248,c;FL,Alachua,29.533,-82.520,c;FL,Alachua,29.642,-82.313,c;FL,Alachua,29.688,-82.346,c;FL,Alachua,29.826,-82.591,c;FL,Bradford,29.951,-82.110,c;FL,Brevard,28.569,-80.803,c;FL,Brevard,28.604,-80.808,c;FL,Citrus,28.752,-82.291,c;FL,Citrus,28.806,-82.352,c;FL,Citrus,28.898,-82.589,c;FL,Clay,29.801,-82.002,c;FL,Collier,26.142,-81.800,c;FL,Columbia,30.201,-82.642,c;FL,DeSoto,27.206,-81.875,c;FL,Gulf,30.110,-85.201,c;FL,Hardee,27.545,-81.817,c;FL,Hernando,28.662,-82.278,c;FL,Highlands,27.296,-81.364,c;FL,Hillsborough,27.969,-82.463,c;FL,Jefferson,30.542,-83.870,c;FL,Lake,28.554,-81.847,c;FL,Lake,28.564,-81.749,c;FL,Lake,28.813,-81.645,c;FL,Lake,28.823,-81.896,c;FL,Lee,26.555,-81.917,c;FL,Lee,26.639,-81.724,c;FL,Lee,26.683,-81.891,c;FL,Levy,29.287,-82.455,c;FL,Manatee,27.491,-82.562,c;FL,Marion,29.043,-82.031,c;FL,Marion,29.044,-81.930,c;FL,Marion,29.054,-82.465,c;FL,Marion,29.148,-82.116,c;FL,Marion,29.168,-82.100,c;FL,Marion,29.182,-82.169,c;FL,Miami-Dade,25.477,-80.475,c;FL,Miami-Dade,25.868,-80.243,c;FL,Monroe,24.552,-81.805,c;FL,Monroe,24.671,-81.351,c;FL,Monroe,24.717,-81.075,c;FL,Orange,28.545,-81.393,c;FL,Orange,28.560,-81.587,c;FL,Orange,28.571,-81.269,c;FL,Orange,28.667,-81.505,c;FL,Orange,28.678,-81.518,c;FL,Osceola,28.250,-81.282,c;FL,Osceola,28.296,-81.405,c;FL,Palm Beach,26.693,-80.112,c;FL,Pinellas,27.841,-82.708,c;FL,Polk,28.022,-81.958,c;FL,St. Johns,29.924,-81.337,c;FL,St. Lucie,27.445,-80.341,c;FL,Sumter,28.927,-82.037,c;FL,Volusia,29.003,-81.314,c;FL,Volusia,29.022,-81.324,c;FL,Volusia,29.023,-80.921,c;FL,Volusia,29.032,-81.304,c;GA,Bleckley,32.376,-83.339,c;GA,Brooks,30.786,-83.561,c;GA,Bryan,31.934,-81.385,c;GA,Butts,33.278,-83.977,c;GA,Carroll,33.660,-85.069,c;GA,Charlton,30.832,-82.001,c;GA,Clarke,33.962,-83.392,c;GA,Clinch,31.020,-82.729,c;GA,Cobb,33.885,-84.655,c;GA,Cobb,33.949,-84.540,c;GA,Coffee,31.519,-82.845,c;GA,Colquitt,31.170,-83.786,c;GA,Crisp,31.963,-83.774,c;GA,Crisp,31.968,-83.791,c;GA,Crisp,31.977,-83.779,cx;GA,Dade,34.754,-85.533,c;GA,Dade,34.871,-85.509,c;GA,Decatur,30.906,-84.568,c;GA,Dougherty,31.540,-84.114,c;GA,Dougherty,31.583,-84.177,c;GA,Early,31.375,-84.935,c;GA,Effingham,32.189,-81.312,c;GA,Elbert,34.130,-82.897,c;GA,Evans,32.156,-81.900,c;GA,Floyd,34.270,-85.217,c;GA,Gilmer,34.831,-84.407,c;GA,Glynn,31.153,-81.485,c;GA,Grady,30.890,-84.205,c;GA,Gwinnett,33.877,-84.110,c;GA,Harris,32.798,-84.823,c;GA,Houston,32.596,-83.657,c;GA,Liberty,31.848,-81.601,c;GA,Lowndes,30.836,-83.289,c;GA,Meriwether,32.852,-84.616,c;GA,Miller,31.095,-84.705,c;GA,Mitchell,31.238,-84.204,c;GA,Monroe,32.985,-83.883,c;GA,Peach,32.578,-83.867,c;GA,Polk,34.002,-85.259,c;GA,Richmond,33.463,-81.979,c;GA,Richmond,33.468,-81.975,c;GA,Richmond,33.468,-81.998,c;GA,Spalding,33.237,-84.264,c;GA,Spalding,33.249,-84.280,cx;GA,Spalding,33.253,-84.275,c;GA,Thomas,30.846,-83.978,c;GA,Troup,33.020,-85.039,c;GA,Troup,33.021,-85.042,c;GA,Troup,33.028,-85.024,c;GA,Upson,32.891,-84.319,c;GA,Upson,32.895,-84.327,c;GA,Walker,34.676,-85.271,c;GA,Walton,33.844,-83.845,c;GA,Ware,31.222,-82.354,c;GA,Ware,31.224,-82.364,c;GA,Whitfield,34.770,-84.969,c;GA,Whitfield,34.778,-84.958,c;IA,Appanoose,40.740,-92.872,c;IA,Black Hawk,42.469,-92.327,c;IA,Boone,41.877,-93.817,c;IA,Buena Vista,42.646,-95.199,c;IA,Buena Vista,42.674,-95.291,c;IA,Butler,42.774,-92.907,c;IA,Butler,42.783,-92.669,c;IA,Calhoun,42.270,-94.549,c;IA,Calhoun,42.392,-94.643,c;IA,Carroll,42.047,-94.859,c;IA,Cass,41.237,-95.135,c;IA,Cass,41.306,-95.088,c;IA,Cass,41.403,-95.014,c;IA,Cerro Gordo,43.149,-93.362,c;IA,Cerro Gordo,43.159,-93.182,c;IA,Clarke,41.029,-93.811,c;IA,Clarke,41.039,-93.951,c;IA,Clay,43.124,-95.132,c;IA,Crawford,42.013,-95.349,c;IA,Decatur,40.623,-93.934,c;IA,Decatur,40.639,-93.812,c;IA,Decatur,40.746,-93.749,c;IA,Des Moines,40.786,-91.144,c;IA,Emmet,43.402,-94.821,c;IA,Fayette,42.749,-91.672,c;IA,Franklin,42.742,-93.209,c;IA,Fremont,40.607,-95.657,c;IA,Fremont,40.750,-95.650,c;IA,Greene,42.001,-94.378,c;IA,Greene,42.021,-94.544,c;IA,Guthrie,41.519,-94.404,c;IA,Guthrie,41.775,-94.357,c;IA,Guthrie,41.846,-94.430,c;IA,Guthrie,41.851,-94.558,c;IA,Hamilton,42.467,-93.821,c;IA,Hardin,42.244,-93.065,c;IA,Harrison,41.557,-95.894,c;IA,Harrison,41.712,-96.022,c;IA,Howard,43.375,-92.108,c;IA,Jasper,41.702,-93.040,c;IA,Lee,40.400,-91.393,c;IA,Linn,42.035,-91.603,c;IA,Lucas,41.016,-93.305,c;IA,Madison,41.495,-94.123,c;IA,Marion,41.320,-93.105,c;IA,Marion,41.386,-93.270,c;IA,Marshall,42.032,-92.912,c;IA,Monona,42.127,-96.153,c;IA,Monroe,41.024,-92.797,c;IA,Montgomery,41.009,-95.225,c;IA,Montgomery,41.149,-95.163,c;IA,Muscatine,41.446,-91.083,c;IA,Muscatine,41.574,-91.168,c;IA,O'Brien,42.973,-95.501,c;IA,O'Brien,43.086,-95.631,c;IA,Page,40.735,-95.039,c;IA,Plymouth,42.789,-96.164,c;IA,Polk,41.591,-93.560,c;IA,Polk,41.600,-93.513,c;IA,Polk,41.659,-93.601,c;IA,Pottawattamie,41.269,-95.910,c;IA,Pottawattamie,41.271,-95.824,c;IA,Poweshiek,41.741,-92.716,c;IA,Poweshiek,41.744,-92.707,c;IA,Poweshiek,41.747,-92.717,c;IA,Sac,42.421,-95.002,c;IA,Scott,41.535,-90.591,c;IA,Shelby,41.656,-95.321,c;IA,Shelby,41.792,-95.206,c;IA,Union,41.052,-94.356,c;IA,Warren,41.357,-93.567,c;IA,Warren,41.367,-93.724,c;IA,Washington,41.300,-91.677,c;IA,Wayne,40.748,-93.147,c;IA,Woodbury,42.477,-95.784,c;IA,Woodbury,42.479,-96.363,c;IA,Woodbury,42.503,-96.438,c;IA,Worth,43.265,-93.418,c;IA,Wright,42.735,-93.733,c;IL,Alexander,37.009,-89.180,c;IL,Bureau,41.378,-89.466,c;IL,Champaign,40.111,-88.041,c;IL,Champaign,40.313,-88.098,c;IL,Champaign,40.314,-88.160,c;IL,Christian,39.544,-89.302,c;IL,Clark,39.396,-87.704,c;IL,Clay,38.673,-88.481,c;IL,Coles,39.489,-88.376,c;IL,Cook,41.605,-87.616,c;IL,Cook,41.612,-87.658,c;IL,Cook,41.676,-87.678,c;IL,Cook,41.683,-87.786,c;IL,Cook,41.709,-87.638,c;IL,Cook,41.743,-87.751,c;IL,Cook,41.796,-87.646,c;IL,Cook,41.824,-87.843,c;IL,Cook,41.860,-87.784,c;IL,Cook,41.866,-87.729,c;IL,Cook,41.880,-87.709,c;IL,Cook,41.885,-87.736,c;IL,Cook,41.889,-87.897,c;IL,Cook,41.903,-87.719,c;IL,Cook,41.903,-87.761,c;IL,Cook,42.130,-88.078,c;IL,DuPage,41.774,-88.015,c;IL,DuPage,41.895,-88.198,c;IL,DuPage,41.914,-87.973,c;IL,Ford,40.453,-88.375,c;IL,Ford,40.459,-88.095,cx;IL,Franklin,37.994,-89.021,c;IL,Franklin,38.000,-88.922,c;IL,Franklin,38.087,-89.051,c;IL,Grundy,41.344,-88.396,c;IL,Henry,41.462,-90.169,c;IL,Jasper,39.162,-88.116,cx;IL,Jefferson,38.313,-88.921,c;IL,Johnson,37.413,-88.896,c;IL,Johnson,37.472,-88.979,cx;IL,Johnson,37.555,-88.972,c;IL,Kane,42.057,-88.265,c;IL,Knox,40.959,-90.386,c;IL,Livingston,40.746,-88.517,c;IL,Livingston,40.888,-88.629,c;IL,Logan,40.144,-89.360,c;IL,Madison,38.681,-90.166,c;IL,Madison,38.713,-90.126,c;IL,Madison,38.860,-90.080,cx;IL,Massac,37.123,-88.631,c;IL,Massac,37.181,-88.760,c;IL,McDonough,40.452,-90.685,c;IL,McHenry,42.252,-88.335,c;IL,Morgan,39.731,-90.228,c;IL,Moultrie,39.596,-88.615,c;IL,Peoria,40.731,-89.571,c;IL,Perry,38.009,-89.233,c;IL,Piatt,39.798,-88.591,c;IL,Piatt,40.031,-88.578,c;IL,Pike,39.604,-90.808,c;IL,Richland,38.730,-88.088,c;IL,Schuyler,40.124,-90.553,c;IL,Shelby,39.404,-88.802,c;IL,Stephenson,42.281,-89.614,c;IL,Union,37.460,-89.239,c;IL,Wayne,38.378,-88.383,c;IL,Whiteside,41.630,-89.783,c;IL,Whiteside,41.806,-89.679,c;IL,Will,41.292,-88.146,c;IL,Will,41.521,-88.005,c;IL,Will,41.521,-88.121,c;IL,Will,41.605,-88.051,c;IL,Williamson,37.727,-88.935,c;IL,Winnebago,42.226,-89.088,c;IL,Winnebago,42.250,-89.075,c;IL,Winnebago,42.276,-89.126,c;IL,Winnebago,42.493,-89.051,c;IN,Jasper,41.196,-87.200,c;IN,LaGrange,41.555,-85.271,c;IN,LaGrange,41.641,-85.424,c;IN,Lake,41.528,-87.429,c;IN,Lake,41.581,-87.324,c;IN,Lake,41.586,-87.351,c;IN,Lake,41.604,-87.513,cx;IN,Porter,41.478,-87.037,c;IN,Porter,41.482,-87.026,c;IN,Steuben,41.533,-84.902,c;KS,Anderson,38.274,-95.258,c;KS,Barton,38.363,-98.767,c;KS,Bourbon,37.824,-94.709,c;KS,Brown,39.847,-95.531,c;KS,Butler,37.519,-97.020,c;KS,Butler,37.559,-97.133,c;KS,Butler,37.719,-96.970,c;KS,Butler,37.812,-96.863,c;KS,Chautauqua,37.040,-96.410,c;KS,Chautauqua,37.107,-96.498,c;KS,Chautauqua,37.126,-96.189,c;KS,Clark,37.442,-100.016,c;KS,Comanche,37.202,-99.485,c;KS,Crawford,37.381,-94.692,c;KS,Douglas,38.934,-95.111,c;KS,Douglas,38.984,-95.252,c;KS,Ellis,38.882,-99.316,c;KS,Finney,37.997,-100.850,c;KS,Ford,37.775,-100.016,c;KS,Franklin,38.547,-95.269,c;KS,Franklin,38.594,-95.285,c;KS,Geary,39.034,-96.833,c;KS,Harvey,38.051,-97.361,c;KS,Haskell,37.439,-100.988,c;KS,Johnson,38.854,-94.747,c;KS,Johnson,38.882,-94.825,c;KS,Johnson,38.972,-94.738,c;KS,Labette,37.329,-95.281,c;KS,Leavenworth,39.279,-94.927,c;KS,Marshall,39.841,-96.639,c;KS,McPherson,38.374,-97.667,cx;KS,Meade,37.287,-100.337,c;KS,Miami,38.498,-94.955,c;KS,Miami,38.685,-94.887,c;KS,Montgomery,37.015,-95.933,c;KS,Montgomery,37.034,-95.653,c;KS,Montgomery,37.220,-95.713,c;KS,Morton,37.003,-101.901,c;KS,Neosho,37.671,-95.449,c;KS,Neosho,37.683,-95.468,c;KS,Neosho,37.688,-95.460,c;KS,Ness,38.639,-99.933,c;KS,Pawnee,38.190,-99.107,c;KS,Phillips,39.752,-99.323,c;KS,Pratt,37.643,-98.721,c;KS,Reno,38.060,-97.909,c;KS,Scott,38.481,-100.918,c;KS,Sedgwick,37.662,-97.207,c;KS,Seward,37.042,-100.925,c;KS,Stafford,37.966,-98.601,c;KS,Stevens,37.170,-101.352,c;KS,Sumner,37.273,-97.400,c;KS,Sumner,37.274,-97.171,c;KS,Wilson,37.431,-95.683,c;KY,Boone,39.063,-84.630,c;KY,Campbell,39.099,-84.490,cx;KY,Campbell,39.109,-84.478,c;KY,Jefferson,38.221,-85.640,c;KY,Jefferson,38.246,-85.812,c;KY,Johnson,37.882,-82.838,c;KY,Johnson,37.890,-82.806,c;KY,Kenton,39.048,-84.504,c;KY,Kenton,39.089,-84.506,c;KY,Morgan,37.889,-83.067,c;LA,Beauregard,30.755,-93.542,c;LA,Beauregard,30.851,-93.295,c;LA,Bossier,32.508,-93.700,c;LA,Caddo,32.391,-93.771,c;LA,Caddo,32.496,-93.797,c;LA,Calcasieu,30.239,-93.199,c;LA,Concordia,31.442,-91.718,c;LA,Concordia,31.640,-91.554,c;LA,East Baton Rouge,30.446,-91.067,c;LA,East Baton Rouge,30.640,-91.166,c;LA,East Carroll,32.590,-91.423,cx;LA,East Carroll,32.628,-91.183,c;LA,East Feliciana,30.835,-91.218,c;LA,Evangeline,30.875,-92.412,c;LA,Franklin,32.247,-91.655,cx;LA,Iberia,29.913,-91.669,c;LA,Iberia,30.002,-91.816,c;LA,Iberia,30.011,-91.836,c;LA,Lafayette,30.204,-92.033,c;LA,Lafayette,30.251,-92.004,c;LA,Lafourche,29.728,-90.608,c;LA,Lafourche,29.782,-90.825,c;LA,Livingston,30.483,-90.943,c;LA,Livingston,30.491,-90.855,c;LA,Orleans,29.926,-90.085,c;LA,Orleans,29.994,-90.035,c;LA,Orleans,30.006,-90.060,c;LA,Rapides,31.291,-92.447,c;LA,Rapides,31.302,-92.458,c;LA,Red River,32.048,-93.339,c;LA,Richland,32.349,-91.732,c;LA,Sabine,31.594,-93.532,c;LA,St. John the Baptist,30.073,-90.505,c;LA,St. Landry,30.492,-92.438,c;LA,St. Landry,30.505,-92.088,c;LA,St. Mary,29.806,-91.497,c;LA,St. Tammany,30.260,-89.776,c;LA,St. Tammany,30.389,-90.089,c;LA,St. Tammany,30.494,-90.050,c;LA,Tangipahoa,30.451,-90.444,c;LA,Tangipahoa,30.505,-90.475,c;LA,Tensas,32.065,-91.274,c;LA,Terrebonne,29.609,-90.736,c;LA,Webster,32.838,-93.311,c;LA,West Baton Rouge,30.451,-91.212,c;LA,West Carroll,32.962,-91.347,c;MA,Essex,42.692,-71.170,c;MA,Hampden,42.103,-72.639,c;MA,Hampden,42.168,-72.585,c;MA,Hampshire,42.256,-72.518,c;MA,Middlesex,42.663,-71.410,c;MA,Norfolk,42.169,-71.361,c;MA,Norfolk,42.335,-71.124,c;MA,Plymouth,41.998,-70.747,c;MA,Plymouth,42.160,-70.993,c;MA,Worcester,42.245,-71.909,c;MA,Worcester,42.252,-71.832,c;MA,Worcester,42.542,-71.781,c;MD,Allegany,39.649,-78.770,c;MD,Anne Arundel,38.972,-76.479,c;MD,Anne Arundel,39.021,-76.496,c;MD,Anne Arundel,39.175,-76.634,c;MD,Baltimore,39.306,-76.479,c;MD,Baltimore (city),39.302,-76.636,c;MD,Calvert,38.630,-76.606,c;MD,Charles,38.601,-76.901,c;MD,Harford,39.516,-76.167,c;MD,Prince George's,38.818,-76.950,c;MD,Prince George's,39.095,-76.880,c;MD,Queen Anne's,38.961,-76.201,c;MD,St. Mary's,38.239,-76.491,c;MD,Wicomico,38.373,-75.547,c;ME,Cumberland,43.915,-69.962,c;ME,Hancock,44.531,-68.260,c;ME,Penobscot,44.806,-68.789,c;ME,York,43.088,-70.747,c;ME,York,43.475,-70.415,c;MI,Allegan,42.439,-85.633,c;MI,Alpena,45.065,-83.445,c;MI,Barry,42.653,-85.286,c;MI,Bay,43.616,-83.928,c;MI,Benzie,44.588,-86.091,c;MI,Benzie,44.630,-86.094,c;MI,Benzie,44.634,-86.182,c;MI,Berrien,41.823,-86.239,c;MI,Berrien,42.053,-86.454,c;MI,Calhoun,42.309,-85.219,c;MI,Calhoun,42.318,-85.136,c;MI,Charlevoix,45.147,-85.140,c;MI,Chippewa,46.485,-84.355,c;MI,Clare,44.053,-84.806,c;MI,Crawford,44.577,-84.708,c;MI,Delta,45.797,-87.112,c;MI,Dickinson,45.801,-88.087,c;MI,Eaton,42.543,-84.837,c;MI,Emmet,45.355,-84.975,c;MI,Genesee,42.960,-83.851,c;MI,Genesee,43.076,-83.725,c;MI,Grand Traverse,44.734,-85.632,c;MI,Gratiot,43.407,-84.624,c;MI,Hillsdale,41.727,-84.420,c;MI,Houghton,47.129,-88.597,c;MI,Ingham,42.606,-84.483,c;MI,Ingham,42.669,-84.175,c;MI,Iosco,44.449,-83.334,c;MI,Isabella,43.594,-84.762,c;MI,Jackson,42.206,-84.431,c;MI,Kalamazoo,42.303,-85.548,c;MI,Kalkaska,44.830,-85.282,c;MI,Lake,44.038,-85.684,c;MI,Lenawee,41.899,-84.047,c;MI,Lenawee,42.004,-83.950,c;MI,Livingston,42.614,-83.953,c;MI,Luce,46.311,-85.614,c;MI,Manistee,44.276,-86.264,c;MI,Mecosta,43.742,-85.147,c;MI,Midland,43.641,-84.214,c;MI,Monroe,41.911,-83.469,c;MI,Montcalm,43.181,-85.074,c;MI,Montmorency,45.010,-84.146,c;MI,Muskegon,43.206,-86.239,c;MI,Ogemaw,44.276,-84.245,c;MI,Oscoda,44.656,-84.131,c;MI,Otsego,45.006,-84.678,c;MI,Ottawa,43.048,-86.186,c;MI,Saginaw,43.427,-84.015,c;MI,Shiawassee,42.999,-84.118,c;MI,St. Clair,42.622,-82.529,c;MI,St. Clair,42.975,-82.444,c;MI,St. Joseph,41.773,-85.643,c;MI,St. Joseph,41.816,-85.408,c;MI,Tuscola,43.462,-83.385,c;MI,Van Buren,42.311,-86.112,c;MI,Van Buren,42.383,-86.257,c;MI,Washtenaw,42.091,-83.685,c;MI,Washtenaw,42.157,-83.714,c;MI,Washtenaw,42.246,-83.592,c;MI,Wexford,44.253,-85.452,c;MN,Aitkin,46.644,-93.127,c;MN,Blue Earth,44.167,-93.883,c;MN,Carver,44.817,-93.577,c;MN,Clay,46.873,-96.747,c;MN,Crow Wing,46.373,-94.244,c;MN,Freeborn,43.637,-93.370,c;MN,Freeborn,43.652,-93.347,c;MN,Goodhue,44.515,-92.906,c;MN,Goodhue,44.561,-92.534,c;MN,Hubbard,46.966,-94.842,c;MN,Hubbard,47.385,-94.776,c;MN,Kandiyohi,45.134,-94.928,c;MN,Le Sueur,44.326,-93.835,c;MN,Lyon,44.233,-95.615,c;MN,Lyon,44.445,-95.785,c;MN,Martin,43.827,-94.439,c;MN,Meeker,45.081,-94.306,c;MN,Nobles,43.628,-95.600,c;MN,Olmsted,44.025,-92.464,c;MN,Otter Tail,46.597,-95.579,c;MN,Polk,47.759,-96.614,c;MN,Redwood,44.539,-95.117,c;MN,St. Louis,46.807,-92.080,c;MN,St. Louis,46.832,-92.027,c;MN,St. Louis,47.402,-92.922,c;MN,Stearns,45.315,-94.303,c;MN,Stearns,45.525,-94.192,c;MN,Steele,44.084,-93.226,c;MN,Todd,46.340,-94.789,c;MN,Wabasha,44.167,-92.163,c;MN,Washington,44.954,-92.779,c;MN,Watonwan,44.050,-94.406,c;MN,Winona,43.971,-92.065,c;MN,Winona,44.022,-91.640,c;MO,Bates,38.288,-94.274,c;MO,Bollinger,37.404,-89.918,c;MO,Camden,38.035,-92.587,c;MO,Camden,38.048,-92.700,c;MO,Carroll,39.413,-93.562,c;MO,Clay,39.301,-94.581,c;MO,Greene,37.398,-93.343,c;MO,McDonald,36.550,-94.538,c;MO,Oregon,36.766,-91.387,c;MO,Phelps,37.700,-91.866,c;MO,Phelps,37.913,-91.776,c;MO,Vernon,38.036,-94.211,c;MO,Webster,37.328,-92.907,c;MO,Wright,37.320,-92.603,c;MS,Adams,31.556,-91.395,c;MS,Adams,31.564,-91.357,c;MS,Alcorn,34.843,-88.559,c;MS,Carroll,33.632,-90.025,c;MS,Chickasaw,33.943,-89.106,c;MS,Clarke,32.041,-88.726,c;MS,Clay,33.645,-88.667,c;MS,Coahoma,34.195,-90.560,c;MS,Coahoma,34.203,-90.584,c;MS,Copiah,31.976,-90.372,c;MS,DeSoto,34.906,-89.769,c;MS,DeSoto,34.992,-89.995,c;MS,Forrest,31.325,-89.314,c;MS,Forrest,31.341,-89.294,c;MS,Greene,31.155,-88.560,c;MS,Greene,31.361,-88.608,c;MS,Grenada,33.766,-89.806,c;MS,Harrison,30.397,-88.939,c;MS,Hinds,32.327,-90.205,c;MS,Jackson,30.395,-88.534,c;MS,Jasper,31.957,-88.913,c;MS,Jones,31.726,-89.138,c;MS,Lafayette,34.337,-89.519,c;MS,Lafayette,34.369,-89.519,c;MS,Lauderdale,32.364,-88.709,c;MS,Lawrence,31.561,-90.122,c;MS,Marion,31.250,-89.817,c;MS,Marshall,34.771,-89.442,c;MS,Marshall,34.900,-89.690,c;MS,Monroe,33.825,-88.548,cx;MS,Newton,32.504,-88.941,c;MS,Noxubee,33.119,-88.560,c;MS,Oktibbeha,33.466,-88.809,c;MS,Panola,34.313,-89.951,c;MS,Panola,34.438,-89.903,c;MS,Pearl River,30.527,-89.682,c;MS,Pike,31.233,-90.470,c;MS,Quitman,34.258,-90.376,cx;MS,Rankin,32.424,-89.756,c;MS,Stone,30.859,-89.172,c;MS,Sunflower,33.445,-90.649,c;MS,Sunflower,33.447,-90.650,c;MS,Sunflower,33.730,-90.616,c;MS,Sunflower,33.819,-90.523,c;MS,Tallahatchie,34.007,-90.053,c;MS,Tate,34.567,-90.056,cx;MS,Tate,34.615,-89.968,c;MS,Tate,34.615,-89.973,c;MS,Tate,34.621,-89.961,c;MS,Tate,34.711,-90.168,c;MS,Tate,34.714,-89.750,c;MS,Tishomingo,34.837,-88.318,c;MS,Union,34.467,-89.009,c;MS,Walthall,31.220,-90.253,c;MS,Warren,32.503,-90.719,c;MS,Washington,33.376,-91.056,c;MS,Washington,33.401,-90.922,c;MS,Wayne,31.688,-88.639,c;MS,Webster,33.541,-89.279,c;MT,Beaverhead,45.216,-112.638,c;MT,Blaine,48.594,-109.237,c;MT,Broadwater,46.324,-111.523,c;MT,Carbon,45.176,-109.254,c;MT,Cascade,47.271,-111.701,cx;MT,Custer,46.411,-105.831,c;MT,Dawson,47.093,-104.718,c;MT,Deer Lodge,46.136,-112.987,c;MT,Fergus,47.071,-109.412,c;MT,Flathead,48.367,-114.173,c;MT,Gallatin,44.659,-111.104,c;MT,Gallatin,45.661,-111.061,c;MT,Gallatin,45.768,-111.182,c;MT,Gallatin,45.825,-111.645,cx;MT,Gallatin,45.894,-111.549,c;MT,Hill,48.543,-109.705,c;MT,Lewis and Clark,46.591,-112.033,c;MT,Lincoln,48.417,-115.502,c;MT,Madison,45.545,-112.331,c;MT,Missoula,46.856,-113.997,c;MT,Ravalli,46.255,-114.166,c;MT,Richland,47.714,-104.168,c;MT,Roosevelt,48.096,-105.643,c;MT,Rosebud,45.909,-106.642,c;MT,Sheridan,48.771,-104.551,c;MT,Silver Bow,45.986,-112.528,c;MT,Sweet Grass,45.830,-109.954,c;MT,Valley,48.209,-106.640,c;NC,Davidson,35.841,-80.218,c;NC,Durham,36.038,-78.957,c;NC,Durham,36.054,-78.974,c;NC,Onslow,34.759,-77.420,c;NC,Pasquotank,36.343,-76.256,c;NC,Pitt,35.593,-77.340,c;NC,Rowan,35.668,-80.483,c;NC,Rowan,35.676,-80.459,c;NC,Sampson,35.019,-78.302,c;NC,Tyrrell,35.630,-76.214,c;ND,Burleigh,46.827,-100.796,c;ND,Ward,48.250,-101.291,c;NE,Adams,40.597,-98.415,c;NE,Antelope,42.071,-97.968,c;NE,Antelope,42.133,-98.030,c;NE,Buffalo,40.692,-99.082,c;NE,Buffalo,40.701,-99.077,c;NE,Cass,41.006,-95.891,c;NE,Chase,40.418,-101.371,c;NE,Chase,40.517,-101.643,c;NE,Cheyenne,41.125,-102.978,c;NE,Cuming,41.840,-96.723,c;NE,Custer,41.399,-99.631,c;NE,Custer,41.639,-99.370,c;NE,Dawes,42.827,-103.005,c;NE,Dawson,40.786,-99.736,c;NE,Dawson,40.873,-99.978,c;NE,Dodge,41.467,-96.499,c;NE,Douglas,41.283,-96.291,c;NE,Douglas,41.293,-95.968,c;NE,Douglas,41.311,-95.993,c;NE,Gage,40.050,-96.803,c;NE,Gage,40.146,-96.671,c;NE,Gage,40.264,-96.745,c;NE,Gage,40.271,-96.741,c;NE,Hall,40.948,-98.381,c;NE,Hitchcock,40.148,-101.227,c;NE,Holt,42.258,-98.346,c;NE,Keith,41.127,-101.733,c;NE,Kimball,41.232,-103.649,c;NE,Lincoln,41.104,-100.773,c;NE,Lincoln,41.139,-100.782,c;NE,Madison,42.041,-97.834,c;NE,Morrill,41.665,-103.099,c;NE,Morrill,41.766,-103.328,c;NE,Morrill,41.844,-103.307,c;NE,Nemaha,40.382,-95.846,c;NE,Nuckolls,40.020,-98.066,c;NE,Nuckolls,40.201,-98.062,c;NE,Otoe,40.666,-96.195,c;NE,Otoe,40.667,-95.858,c;NE,Phelps,40.444,-99.382,c;NE,Platte,41.432,-97.358,c;NE,Red Willow,40.204,-100.617,c;NE,Richardson,40.072,-95.606,c;NE,Sarpy,41.183,-96.052,c;NE,Scotts Bluff,41.826,-103.656,c;NE,Scotts Bluff,41.867,-103.681,c;NE,Scotts Bluff,41.963,-103.926,c;NE,Seward,40.921,-97.091,c;NE,Washington,41.538,-96.132,c;NH,Cheshire,42.938,-72.306,c;NH,Grafton,43.705,-72.288,c;NH,Hillsborough,42.734,-71.662,c;NH,Hillsborough,42.976,-71.430,c;NH,Merrimack,43.249,-71.573,c;NH,Strafford,43.205,-70.876,c;NH,Strafford,43.330,-70.956,c;NJ,Bergen,40.931,-74.114,c;NJ,Middlesex,40.531,-74.483,c;NJ,Morris,40.898,-74.584,c;NM,Bernalillo,35.131,-106.587,c;NM,Catron,33.713,-108.758,c;NM,Chaves,32.703,-103.136,c;NM,Chaves,33.115,-104.327,c;NM,Chaves,33.195,-104.374,c;NM,Chaves,33.394,-104.523,c;NM,Curry,34.405,-103.205,c;NM,Curry,34.430,-103.632,c;NM,De Baca,34.472,-104.246,c;NM,Doña Ana,32.312,-106.778,c;NM,Doña Ana,32.665,-107.153,c;NM,Eddy,32.421,-104.229,c;NM,Eddy,32.842,-104.403,c;NM,Grant,32.762,-108.131,c;NM,Grant,32.770,-108.280,c;NM,Grant,32.813,-108.091,c;NM,Grant,32.962,-108.611,c;NM,Guadalupe,34.939,-104.682,c;NM,Hidalgo,32.350,-108.709,c;NM,Lea,32.113,-103.194,c;NM,Lea,32.437,-103.159,c;NM,Lea,32.944,-103.349,c;NM,Lea,33.257,-103.318,c;NM,Lincoln,33.332,-105.673,c;NM,Lincoln,33.545,-105.572,c;NM,Lincoln,33.641,-105.880,c;NM,Los Alamos,35.880,-106.269,c;NM,Los Alamos,35.888,-106.307,c;NM,Luna,32.269,-107.758,c;NM,Otero,32.900,-105.960,c;NM,Otero,32.957,-105.742,c;NM,Otero,32.978,-105.942,c;NM,Quay,35.172,-103.725,c;NM,Quay,35.365,-103.411,c;NM,Roosevelt,34.186,-103.334,c;NM,San Juan,36.711,-107.993,c;NM,San Juan,36.822,-107.993,c;NM,San Miguel,35.594,-105.217,c;NM,Santa Fe,35.687,-105.938,c;NM,Sierra,33.128,-107.253,c;NM,Socorro,34.058,-106.891,c;NM,Taos,36.152,-105.673,c;NM,Torrance,34.758,-106.056,c;NM,Union,36.452,-103.184,c;NY,Broome,42.116,-76.017,c;NY,Chautauqua,42.481,-79.334,c;NY,Chemung,42.178,-76.837,c;NY,Erie,42.916,-78.866,c;NY,Jefferson,43.953,-75.915,c;NY,Monroe,43.116,-77.617,c;NY,Monroe,43.243,-77.646,c;NY,Nassau,40.722,-73.484,c;NY,Otsego,42.707,-75.188,c;NY,Queens,40.759,-73.829,c;NY,Rensselaer,42.702,-73.656,c;NY,Rensselaer,42.739,-73.675,c;NY,Richmond,40.556,-74.130,c;NY,Saratoga,42.865,-73.767,c;NY,Schenectady,42.824,-73.892,c;NY,St. Lawrence,44.926,-74.875,c;NY,Suffolk,40.696,-73.305,c;NY,Suffolk,40.838,-73.367,c;NY,Suffolk,40.934,-72.668,c;NY,Tompkins,42.453,-76.500,c;OH,Ashtabula,41.854,-80.794,c;OH,Athens,39.332,-82.104,c;OH,Athens,39.333,-82.094,c;OH,Belmont,39.973,-80.748,c;OH,Belmont,39.987,-81.173,c;OH,Belmont,39.988,-81.180,c;OH,Belmont,40.016,-80.741,c;OH,Brown,38.748,-83.845,c;OH,Butler,39.398,-84.556,cx;OH,Butler,39.509,-84.392,c;OH,Clermont,39.172,-84.293,c;OH,Clinton,39.448,-83.845,c;OH,Clinton,39.458,-83.832,c;OH,Clinton,39.489,-83.639,c;OH,Columbiana,40.773,-80.759,c;OH,Columbiana,40.777,-80.770,c;OH,Columbiana,40.778,-80.770,c;OH,Coshocton,40.275,-81.750,c;OH,Coshocton,40.275,-81.851,c;OH,Coshocton,40.423,-82.138,c;OH,Crawford,40.734,-82.779,c;OH,Crawford,40.804,-82.980,c;OH,Cuyahoga,41.380,-81.853,c;OH,Cuyahoga,41.431,-81.697,c;OH,Cuyahoga,41.456,-81.785,c;OH,Cuyahoga,41.469,-81.610,c;OH,Cuyahoga,41.518,-81.638,c;OH,Defiance,41.259,-84.392,c;OH,Erie,41.440,-82.691,c;OH,Fairfield,39.716,-82.583,c;OH,Fayette,39.541,-83.438,c;OH,Fayette,39.543,-83.441,c;OH,Franklin,39.850,-82.888,c;OH,Franklin,39.891,-82.969,c;OH,Franklin,39.925,-82.965,c;OH,Franklin,39.956,-82.961,c;OH,Franklin,40.012,-82.969,c;OH,Franklin,40.024,-83.044,c;OH,Fulton,41.572,-84.003,c;OH,Gallia,38.806,-82.216,c;OH,Greene,39.688,-83.934,c;OH,Greene,39.789,-84.032,c;OH,Guernsey,40.035,-81.586,c;OH,Hamilton,39.107,-84.561,c;OH,Hamilton,39.134,-84.489,c;OH,Harrison,40.272,-80.997,c;OH,Harrison,40.323,-80.898,c;OH,Harrison,40.410,-81.149,c;OH,Highland,39.201,-83.614,c;OH,Highland,39.204,-83.728,c;OH,Holmes,40.556,-81.900,cx;OH,Huron,41.287,-82.837,c;OH,Lawrence,38.518,-82.661,c;OH,Licking,40.056,-82.442,c;OH,Lorain,41.176,-82.215,c;OH,Lorain,41.384,-82.122,c;OH,Mahoning,40.926,-81.017,c;OH,Mahoning,41.072,-80.655,c;OH,Montgomery,39.889,-84.209,c;OH,Muskingum,39.885,-82.156,c;OH,Muskingum,39.996,-81.739,c;OH,Muskingum,40.089,-81.974,cx;OH,Noble,39.747,-81.521,c;OH,Pike,39.128,-82.982,c;OH,Portage,41.151,-81.356,c;OH,Portage,41.248,-81.035,c;OH,Preble,39.746,-84.637,c;OH,Preble,39.857,-84.792,c;OH,Richland,40.747,-82.517,cx;OH,Scioto,38.742,-82.974,c;OH,Scioto,38.760,-82.892,c;OH,Shelby,40.287,-84.155,cx;OH,Stark,40.730,-81.106,c;OH,Stark,40.804,-81.514,c;OH,Stark,40.908,-81.106,c;OH,Summit,41.060,-81.458,c;OH,Trumbull,41.137,-80.768,c;OH,Tuscarawas,40.270,-81.614,cx;OH,Tuscarawas,40.362,-81.432,c;OH,Tuscarawas,40.491,-81.451,c;OH,Tuscarawas,40.492,-81.458,c;OH,Tuscarawas,40.525,-81.474,c;OH,Tuscarawas,40.525,-81.475,c;OH,Union,40.238,-83.382,c;OH,Warren,39.436,-84.205,c;OH,Washington,39.424,-81.455,c;OH,Washington,39.548,-81.637,c;OH,Wayne,40.976,-81.782,c;OH,Williams,41.449,-84.751,c;OH,Wyandot,40.835,-83.282,c;OH,Wyandot,40.988,-83.452,c;OK,Beaver,36.815,-100.522,c;OK,Beckham,35.295,-99.643,c;OK,Beckham,35.412,-99.408,c;OK,Blaine,35.630,-98.320,c;OK,Blaine,35.853,-98.416,c;OK,Blaine,36.120,-98.315,c;OK,Bryan,33.994,-96.382,c;OK,Bryan,34.005,-96.374,c;OK,Caddo,35.469,-98.358,c;OK,Canadian,35.508,-97.959,c;OK,Canadian,35.531,-97.951,c;OK,Carter,34.163,-97.425,c;OK,Carter,34.177,-97.135,c;OK,Cimarron,36.809,-102.249,c;OK,Cleveland,35.362,-97.485,c;OK,Coal,34.541,-96.224,c;OK,Comanche,34.589,-98.326,c;OK,Comanche,34.595,-98.400,c;OK,Creek,35.998,-96.107,c;OK,Custer,35.516,-98.988,c;OK,Custer,35.538,-98.685,c;OK,Delaware,36.586,-94.771,c;OK,Garfield,36.391,-97.923,c;OK,Grady,35.037,-97.932,c;OK,Grady,35.048,-97.939,c;OK,Grady,35.289,-97.819,c;OK,Grady,35.313,-97.947,c;OK,Greer,34.872,-99.498,c;OK,Harmon,34.694,-99.913,c;OK,Harper,36.712,-99.894,c;OK,Hughes,35.234,-96.242,c;OK,Jackson,34.473,-99.653,c;OK,Jackson,34.632,-99.346,c;OK,Jackson,34.650,-99.321,c;OK,Jackson,34.667,-99.327,c;OK,Kay,36.794,-97.284,c;OK,Kingfisher,36.059,-97.962,c;OK,Kiowa,34.654,-98.952,c;OK,Kiowa,35.027,-99.095,c;OK,Le Flore,34.890,-94.599,c;OK,Le Flore,35.057,-94.621,c;OK,Logan,35.873,-97.424,c;OK,Logan,35.880,-97.409,c;OK,Love,33.935,-97.120,c;OK,Major,36.274,-98.478,c;OK,Marshall,34.090,-96.775,c;OK,Mayes,36.183,-95.333,c;OK,Mayes,36.298,-95.316,c;OK,McClain,34.920,-97.319,c;OK,McClain,35.137,-97.661,c;OK,McCurtain,33.896,-94.826,c;OK,McCurtain,34.025,-94.740,c;OK,McIntosh,35.286,-95.585,c;OK,McIntosh,35.469,-95.520,c;OK,Murray,34.505,-97.118,c;OK,Murray,34.509,-96.981,c;OK,Muskogee,35.759,-95.389,c;OK,Okfuskee,35.431,-96.309,c;OK,Oklahoma,35.382,-97.533,c;OK,Oklahoma,35.445,-97.434,c;OK,Oklahoma,35.446,-97.507,c;OK,Oklahoma,35.461,-97.413,c;OK,Oklahoma,35.501,-97.548,c;OK,Okmulgee,35.439,-95.987,c;OK,Okmulgee,35.610,-95.861,c;OK,Okmulgee,35.621,-95.973,c;OK,Okmulgee,35.626,-95.963,c;OK,Ottawa,36.877,-94.880,c;OK,Payne,36.118,-96.690,c;OK,Payne,36.131,-97.063,c;OK,Pittsburg,34.913,-95.773,c;OK,Pontotoc,34.768,-96.686,c;OK,Pottawatomie,35.433,-97.097,c;OK,Pushmataha,34.233,-95.620,c;OK,Stephens,34.368,-97.964,c;OK,Texas,36.682,-101.486,c;OK,Tillman,34.406,-99.013,c;OK,Tulsa,35.942,-95.881,c;OK,Tulsa,36.025,-95.988,c;OK,Tulsa,36.059,-95.785,c;OK,Tulsa,36.093,-96.009,c;OK,Tulsa,36.105,-96.119,c;OK,Tulsa,36.150,-95.887,c;OK,Tulsa,36.159,-95.923,c;OK,Tulsa,36.188,-95.905,c;OK,Tulsa,36.366,-95.837,c;OK,Wagoner,35.950,-95.652,c;OK,Washington,36.804,-95.936,c;OK,Washita,35.161,-99.166,c;OK,Woods,36.582,-98.878,c;OK,Woods,36.797,-98.666,c;OR,Multnomah,45.524,-122.498,c;OR,Yamhill,45.109,-123.199,c;PA,Allegheny,40.606,-79.750,c;PA,Cumberland,40.119,-77.321,c;PA,Dauphin,40.171,-76.651,c;PA,Westmoreland,40.332,-79.299,c;RI,Kent,41.710,-71.465,c;RI,Newport,41.527,-71.287,c;RI,Providence,41.798,-71.362,c;SC,Charleston,32.810,-79.958,c;SC,Dorchester,32.987,-80.177,c;SC,Florence,34.152,-79.884,c;SC,Florence,34.194,-79.779,c;SC,Georgetown,33.450,-79.566,c;SC,Greenwood,34.222,-82.172,c;SC,Horry,33.728,-78.870,c;SC,Kershaw,34.240,-80.603,c;SC,Lancaster,34.719,-80.773,c;SC,Marion,34.197,-79.280,c;SC,Orangeburg,33.305,-80.253,cx;SC,Richland,34.004,-81.040,c;SC,Spartanburg,34.903,-82.137,c;SC,Union,34.713,-81.623,c;SC,York,34.935,-81.023,c;TN,Carroll,36.092,-88.269,c;TN,Carter,36.350,-82.223,c;TN,Coffee,35.483,-86.086,c;TN,Dyer,36.033,-89.401,c;TN,Dyer,36.037,-89.374,c;TN,Gibson,36.083,-88.761,c;TN,Haywood,35.593,-89.260,c;TN,Haywood,35.596,-89.263,c;TN,Knox,36.011,-83.876,c;TN,Lincoln,35.153,-86.568,c;TN,Loudon,35.806,-84.264,c;TN,Madison,35.609,-88.817,cx;TN,Madison,35.612,-88.792,c;TN,Madison,35.627,-88.819,c;TN,Obion,36.238,-89.288,c;TN,Putnam,36.185,-85.499,c;TN,Rhea,35.498,-85.011,c;TN,Shelby,35.019,-89.823,c;TN,Shelby,35.088,-89.930,c;TN,Shelby,35.111,-90.025,c;TN,Shelby,35.175,-89.979,c;TN,Shelby,35.202,-90.008,c;TN,Tipton,35.564,-89.648,cx;TN,Tipton,35.585,-89.608,cx;TN,Unicoi,36.143,-82.419,c;TX,Anderson,31.742,-95.635,c;TX,Anderson,31.749,-95.621,c;TX,Atascosa,28.969,-98.485,c;TX,Bailey,34.231,-102.739,c;TX,Bastrop,30.107,-97.317,c;TX,Bastrop,30.353,-97.377,c;TX,Baylor,33.594,-99.270,c;TX,Baylor,33.595,-99.253,c;TX,Bell,30.950,-97.538,c;TX,Bell,31.078,-97.606,c;TX,Bell,31.083,-97.369,c;TX,Bell,31.090,-97.352,c;TX,Bell,31.102,-97.730,c;TX,Bell,31.119,-97.713,c;TX,Brazoria,29.421,-95.223,c;TX,Brewster,30.360,-103.659,c;TX,Brown,31.685,-98.968,c;TX,Burnet,30.576,-98.273,c;TX,Burnet,30.759,-98.226,c;TX,Caldwell,29.882,-97.674,c;TX,Cameron,25.935,-97.483,c;TX,Cameron,26.071,-97.476,c;TX,Cherokee,31.951,-95.253,c;TX,Coleman,31.828,-99.424,c;TX,Collin,33.002,-96.542,c;TX,Collin,33.199,-96.649,c;TX,Collin,33.201,-96.609,c;TX,Comanche,31.902,-98.603,c;TX,Comanche,32.117,-98.533,c;TX,Cooke,33.630,-97.146,c;TX,Crosby,33.658,-101.242,c;TX,Dallas,32.621,-96.857,c;TX,Dallas,32.740,-96.657,c;TX,Dallas,32.753,-96.755,c;TX,Dallas,32.775,-96.766,c;TX,Dallas,32.878,-96.618,c;TX,Dallas,32.931,-96.688,c;TX,Dallas,32.973,-96.601,c;TX,Delta,33.370,-95.707,c;TX,Denton,33.212,-97.144,c;TX,Dimmit,28.524,-99.864,c;TX,Eastland,32.400,-98.821,c;TX,Eastland,32.468,-98.683,c;TX,Ellis,32.390,-96.845,c;TX,Ellis,32.517,-96.802,c;TX,Erath,32.093,-98.340,c;TX,Erath,32.223,-98.204,c;TX,Fannin,33.429,-96.339,c;TX,Fisher,32.854,-100.467,c;TX,Franklin,33.189,-95.229,c;TX,Freestone,31.635,-96.278,c;TX,Gaines,32.720,-102.646,c;TX,Galveston,29.405,-94.905,c;TX,Gillespie,30.278,-98.867,c;TX,Grayson,33.635,-96.627,c;TX,Grayson,33.761,-96.568,c;TX,Gregg,32.387,-94.869,c;TX,Gregg,32.529,-94.949,c;TX,Guadalupe,29.572,-97.944,c;TX,Guadalupe,29.592,-97.955,c;TX,Guadalupe,29.661,-98.091,c;TX,Hale,34.191,-101.737,c;TX,Hall,34.740,-100.552,c;TX,Hardeman,34.308,-99.738,c;TX,Harris,29.699,-95.596,c;TX,Harris,29.736,-95.286,c;TX,Harris,29.777,-95.303,c;TX,Harris,29.803,-95.720,c;TX,Harris,29.861,-95.410,c;TX,Haskell,33.160,-99.734,c;TX,Hidalgo,26.148,-97.983,c;TX,Hidalgo,26.229,-98.318,c;TX,Hill,32.006,-97.128,c;TX,Hill,32.161,-97.149,c;TX,Hockley,33.581,-102.382,c;TX,Hood,32.518,-98.048,c;TX,Hopkins,33.116,-95.597,c;TX,Hopkins,33.121,-95.613,c;TX,Hunt,33.238,-95.921,c;TX,Hutchinson,35.678,-101.384,c;TX,Jackson,28.984,-96.641,c;TX,Jasper,30.923,-93.997,c;TX,Jefferson,29.878,-94.014,c;TX,Jefferson,29.915,-93.935,c;TX,Jefferson,29.948,-93.939,c;TX,Jefferson,30.083,-94.190,c;TX,Jim Wells,27.765,-98.049,c;TX,Johnson,32.409,-97.212,c;TX,Jones,32.749,-99.903,c;TX,Jones,32.941,-99.795,c;TX,Kaufman,32.590,-96.300,c;TX,Kendall,29.778,-98.737,c;TX,Kimble,30.488,-99.770,c;TX,Knox,33.417,-99.814,c;TX,Lamar,33.661,-95.542,c;TX,Lamar,33.784,-95.794,c;TX,Lampasas,31.070,-98.187,c;TX,Limestone,31.677,-96.482,c;TX,Lubbock,33.523,-101.870,c;TX,Lubbock,33.539,-101.888,c;TX,Lubbock,33.577,-101.835,c;TX,Lubbock,33.620,-101.836,c;TX,Lubbock,33.833,-101.845,c;TX,Matagorda,28.712,-96.217,c;TX,McCulloch,31.118,-99.337,c;TX,McLennan,31.493,-97.148,c;TX,McLennan,31.529,-97.131,c;TX,McLennan,31.569,-97.123,c;TX,Medina,29.345,-99.141,c;TX,Midland,32.013,-102.073,c;TX,Milam,30.654,-97.018,c;TX,Milam,30.852,-96.975,c;TX,Mitchell,32.396,-100.869,cx;TX,Mitchell,32.410,-100.862,c;TX,Montague,33.789,-97.726,c;TX,Moore,35.874,-101.969,c;TX,Navarro,32.116,-96.477,c;TX,Nolan,32.471,-100.400,c;TX,Nolan,32.473,-100.408,c;TX,Nueces,27.584,-97.796,c;TX,Nueces,27.719,-97.400,c;TX,Nueces,27.800,-97.470,c;TX,Ochiltree,36.387,-100.815,c;TX,Orange,30.036,-93.828,c;TX,Orange,30.094,-93.739,c;TX,Palo Pinto,32.799,-98.088,c;TX,Panola,32.168,-94.349,c;TX,Parker,32.758,-97.783,c;TX,Parker,32.760,-97.815,c;TX,Parmer,34.636,-102.724,c;TX,Refugio,28.307,-97.276,c;TX,Runnels,31.745,-99.960,c;TX,Runnels,31.965,-99.963,c;TX,Rusk,32.273,-94.978,c;TX,San Patricio,27.893,-97.323,c;TX,San Patricio,28.036,-97.513,c;TX,Smith,32.225,-95.226,c;TX,Smith,32.292,-95.324,c;TX,Smith,32.320,-95.395,c;TX,Stephens,32.752,-98.924,c;TX,Sutton,30.570,-100.643,c;TX,Swisher,34.544,-101.773,c;TX,Tarrant,32.605,-97.319,c;TX,Tarrant,32.679,-97.464,c;TX,Tarrant,32.687,-97.261,c;TX,Tarrant,32.726,-97.279,c;TX,Taylor,32.438,-99.765,c;TX,Taylor,32.453,-99.741,c;TX,Taylor,32.462,-100.018,c;TX,Taylor,32.468,-99.729,c;TX,Terry,33.177,-102.277,c;TX,Titus,33.150,-94.969,c;TX,Tom Green,31.472,-100.456,c;TX,Tom Green,31.489,-100.454,c;TX,Travis,30.250,-97.752,c;TX,Travis,30.345,-97.701,c;TX,Upshur,32.592,-95.108,c;TX,Upshur,32.730,-94.951,c;TX,Ward,31.594,-102.888,c;TX,Webb,27.515,-99.468,c;TX,Wichita,33.937,-98.535,c;TX,Wichita,34.025,-98.922,c;TX,Wilbarger,34.153,-99.293,c;TX,Williamson,30.675,-97.932,c;TX,Williamson,30.703,-97.744,c;TX,Williamson,30.848,-97.796,c;TX,Winkler,31.858,-103.091,c;TX,Wise,33.209,-97.753,c;TX,Wise,33.212,-97.598,c;TX,Wise,33.359,-97.696,c;TX,Young,33.106,-98.593,c;TX,Young,33.369,-98.754,c;TX,Zavala,28.686,-99.830,c;UT,Box Elder,41.506,-112.025,c;UT,Cache,41.737,-111.841,c;UT,Davis,41.033,-111.960,c;UT,Iron,37.659,-113.070,c;UT,Salt Lake,40.652,-111.957,c;UT,Salt Lake,40.741,-111.872,c;UT,Tooele,40.535,-112.326,c;UT,Uintah,40.437,-109.567,c;UT,Weber,41.225,-111.956,c;VA,Colonial Heights (city),37.246,-77.402,c;VA,Culpeper,38.493,-77.994,c;VA,Fairfax,38.861,-77.148,c;VA,Hampton (city),37.007,-76.368,c;VA,Harrisonburg (city),38.450,-78.866,c;VA,Hopewell (city),37.288,-77.297,c;VA,Hopewell (city),37.301,-77.282,c;VA,Hopewell (city),37.304,-77.291,c;VA,Lunenburg,36.998,-78.226,c;VA,Martinsville (city),36.678,-79.872,c;VA,Mecklenburg,36.728,-78.132,c;VA,Petersburg (city),37.212,-77.396,c;VA,Petersburg (city),37.219,-77.398,c;VA,Portsmouth (city),36.796,-76.344,c;VA,Richmond (city),37.494,-77.507,c;VA,Richmond (city),37.517,-77.479,c;VA,Richmond (city),37.570,-77.417,c;VA,Roanoke (city),37.261,-79.993,c;VA,Roanoke (city),37.276,-79.948,c;VA,Scott,36.642,-82.586,c;VA,Staunton (city),38.159,-79.077,c;VA,Virginia Beach (city),36.843,-76.011,c;VA,Warren,38.936,-78.198,c;VA,Wythe,36.952,-81.082,c;VT,Rutland,43.602,-72.994,c;VT,Windham,42.851,-72.578,c;WA,Clallam,48.111,-123.411,c;WA,Clark,45.742,-122.486,c;WA,Jefferson,48.114,-122.791,c;WA,Mason,47.253,-123.160,c;WA,Pierce,47.228,-122.504,c;WA,Pierce,47.249,-122.453,c;WA,Snohomish,47.985,-122.211,c;WI,Ashland,46.586,-90.875,c;WI,Dodge,43.445,-88.828,c;WI,Eau Claire,44.799,-91.478,c;WI,Kenosha,42.584,-87.837,c;WI,La Crosse,43.772,-91.215,c;WI,Langlade,45.140,-89.167,c;WI,Marathon,44.909,-89.650,c;WI,Marathon,44.960,-89.623,cx;WI,Marinette,45.396,-87.964,c;WI,Milwaukee,42.988,-87.898,c;WI,Milwaukee,43.050,-87.958,c;WI,Monroe,43.967,-90.508,c;WI,Oneida,45.724,-89.341,c;WI,Portage,44.526,-89.520,c;WI,Rock,42.503,-89.050,c;WI,Rock,42.661,-89.042,c;WI,Rusk,45.469,-91.093,c;WI,Sheboygan,43.765,-87.745,c;WI,Waupaca,44.394,-88.747,c;WI,Wood,44.663,-90.172,c;WV,Brooke,40.243,-80.594,c;WV,Brooke,40.396,-80.595,c;WV,Cabell,38.407,-82.298,c;WV,Cabell,38.408,-82.485,c;WV,Cabell,38.412,-82.417,c;WV,Cabell,38.416,-82.418,c;WV,Cabell,38.430,-82.410,c;WV,Greenbrier,37.783,-80.455,c;WV,Hampshire,39.345,-78.755,c;WV,Hancock,40.611,-80.569,c;WV,Harrison,39.271,-80.312,c;WV,Jackson,38.960,-81.762,c;WV,Kanawha,38.196,-81.491,cx;WV,Kanawha,38.234,-81.543,c;WV,Kanawha,38.346,-81.624,c;WV,Kanawha,38.363,-81.653,c;WV,Kanawha,38.382,-81.822,c;WV,Lewis,39.050,-80.485,c;WV,Lincoln,38.237,-81.987,c;WV,Logan,37.838,-81.963,c;WV,Logan,37.972,-82.019,c;WV,Marion,39.480,-80.136,c;WV,Marion,39.483,-80.143,c;WV,Marshall,39.835,-80.598,c;WV,Marshall,39.891,-80.758,c;WV,Marshall,39.923,-80.735,c;WV,Marshall,39.990,-80.731,c;WV,McDowell,37.436,-81.582,c;WV,Mercer,37.261,-81.219,c;WV,Mercer,37.263,-81.255,c;WV,Mercer,37.365,-81.098,c;WV,Mingo,37.675,-82.277,cx;WV,Morgan,39.623,-78.229,c;WV,Ohio,40.070,-80.681,c;WV,Ohio,40.070,-80.732,c;WV,Raleigh,37.768,-81.176,cx;WV,Raleigh,37.777,-81.198,c;WV,Randolph,38.934,-79.865,c;WV,Ritchie,39.040,-81.178,c;WV,Tyler,39.566,-80.994,c;WV,Upshur,38.993,-80.227,c;WV,Wayne,38.400,-82.503,c;WV,Wayne,38.401,-82.584,c;WV,Wetzel,39.604,-80.934,c;WV,Wetzel,39.607,-80.927,c;WV,Wetzel,39.643,-80.859,c;WV,Wood,39.270,-81.546,c
+Church of Christ - Andover Place|TX,Harris,29.672,-95.302,c
+Church of Christ - Baker Heights|TX,Taylor,32.424,-99.795,c
+Church of Christ - Borger|TX,Hutchinson,35.654,-101.384,c
+Church of Christ - Broadway|TX,Lubbock,33.585,-101.858,c
+Church of Christ - Brookhollow|TX,Harris,29.819,-95.477,c
+Church of Christ - Candlelight|TX,Harris,29.832,-95.456,c
+Church of Christ - City Park|TX,Floyd,33.981,-101.337,c
+Church of Christ - Colgate|TX,Lubbock,33.602,-101.871,c
+Church of Christ - Cy- Fair|TX,Harris,29.947,-95.638,c
+Church of Christ - East Side|IA,Fayette,42.688,-91.903,c
+Church of Christ - Garden Oaks|TX,Harris,29.838,-95.411,c
+Church of Christ - Heights|TX,Harris,29.799,-95.398,c
+Church of Christ - Hewitt|TX,McLennan,31.451,-97.189,c
+Church of Christ - Highland Garden|TX,Harris,29.884,-95.449,c
+Church of Christ - Highland Heights|TX,Harris,29.915,-95.434,c
+Church of Christ - Highlands|TX,Harris,29.817,-95.059,c
+Church of Christ - Humble|TX,Harris,29.998,-95.260,c
+Church of Christ - Jersey Village|TX,Harris,29.884,-95.567,c
+Church of Christ - Lake Como|TX,Tarrant,32.725,-97.406,c
+Church of Christ - Lake Houston|TX,Harris,29.998,-95.148,c
+Church of Christ - Lakeview|TX,Nueces,27.668,-97.400,c
+Church of Christ - Lakewood|TX,Harris,29.776,-95.032,c
+Church of Christ - Laporte|TX,Harris,29.657,-95.019,c
+Church of Christ - Lawndale|TX,Harris,29.726,-95.317,c
+Church of Christ - Malakoff|TX,Henderson,32.172,-96.012,c
+Church of Christ - Meadow View|TX,Dallas,32.816,-96.614,c
+Church of Christ - Melrose Park|TX,Harris,29.886,-95.368,c
+Church of Christ - Milby Saint|TX,Harris,29.749,-95.336,c
+Church of Christ - Minter Lane|TX,Taylor,32.479,-99.766,c
+Church of Christ - Moody|TX,McLennan,31.315,-97.359,c
+Church of Christ - New York Avenue|TX,Tarrant,32.659,-97.077,c
+Church of Christ - Norhill|TX,Harris,29.792,-95.379,c
+Church of Christ - North Davis Drive|TX,Tarrant,32.721,-97.304,c
+Church of Christ - Northoak|TX,Palo Pinto,32.816,-98.113,c
+Church of Christ - Northwood Manor|TX,Harris,29.878,-95.301,c
+Church of Christ - Park Central|TX,Jefferson,29.945,-93.974,c
+Church of Christ - Parkway|TX,Nueces,27.738,-97.394,c
+Church of Christ - Pond Springs|TX,Williamson,30.447,-97.781,c
+Church of Christ - South|TX,Nueces,27.667,-97.358,c
+Church of Christ - South Main|TX,Parker,32.758,-97.796,c
+Church of Christ - Southern Hills|TX,Taylor,32.407,-99.756,c
+Church of Christ - Southwest Omaha|NE,Douglas,41.235,-96.093,c
+Church of Christ - Spanish Ministries|TX,Parker,32.775,-97.802,c
+Church of Christ - Strickland Grove|TX,Williamson,30.731,-97.668,c
+Church of Christ - Sun Valley Boulevard|TX,McLennan,31.465,-97.193,c
+Church of Christ - Sunrise|TX,Lubbock,33.554,-101.870,c
+Church of Christ - Trinity Garden|TX,Harris,29.830,-95.314,c
+Church of Christ - University|TX,Randall,34.977,-101.903,c;TX,Taylor,32.466,-99.712,c
+Church of Christ - Vandelia|TX,Lubbock,33.540,-101.856,c
+Church of Christ - West End|TX,Harris,29.768,-95.419,c;TX,Lubbock,33.571,-101.953,c
+Church of Christ - West Side|IA,Fayette,42.678,-91.924,c
+Church of Christ - Westfield|TX,Harris,30.020,-95.402,c
+Church of Christ - Westgate|TX,Taylor,32.447,-99.780,c
+Church of Christ - Windmill|TX,Parker,32.628,-97.799,c
+Church of Christ - Woodlawn|TX,Taylor,32.462,-99.760,c
+Church of Christ - Wylie|TX,Taylor,32.376,-99.774,c
+Church of Christ -- Crescent Park|TX,Lamb,33.910,-102.331,c
+Church of Christ 14th and Main|TX,Howard,32.242,-101.472,c
+Church of Christ 43rd Street|FL,Manatee,27.507,-82.573,c
+Church of Christ 6th and Jackson|TX,Ector,31.850,-102.368,c
+Church of Christ Andrews Avenue|FL,Broward,26.098,-80.141,c
+Church of Christ Anna Street|TX,Potter,35.188,-101.895,c
+Church of Christ Annex|OK,Woodward,36.433,-99.385,c
+Church of Christ Anthony|FL,Marion,29.292,-82.113,c;TX,El Paso,31.755,-106.488,c
+Church of Christ Apostolic Faith|OH,Franklin,39.993,-82.950,c;OH,Sandusky,41.361,-83.131,c
+Church of Christ Arlington Heights|CA,Fresno,36.750,-119.765,c
+Church of Christ Aubrey|TX,Denton,33.300,-96.984,c
+Church of Christ Auburn|WA,King,47.308,-122.223,c
+Church of Christ Avalon Road|NM,Bernalillo,35.155,-106.640,c
+Church of Christ Baptist Church|CT,Litchfield,41.927,-73.076,c
+Church of Christ Beltline|TX,Dallas,32.826,-96.994,c
+Church of Christ Belton|TX,Bell,31.088,-97.457,c
+Church of Christ Bible Chair|TX,Erath,32.218,-98.213,c
+Church of Christ Bible Church|OK,Woods,36.796,-98.666,c
+Church of Christ Big Lake|TX,Reagan,31.193,-101.462,c
+Church of Christ Bonham Street|TX,Lamar,33.661,-95.569,c
+Church of Christ Broadway|OK,Kay,36.707,-97.091,c
+Church of Christ Burien|WA,King,47.478,-122.324,c
+Church of Christ Caddo Street|TX,Johnson,32.345,-97.385,c
+Church of Christ Cameron Road|TX,Travis,30.316,-97.701,c
+Church of Christ Campground|TX,Bell,31.077,-97.615,
+Church of Christ Capitol Hill|OK,Oklahoma,35.428,-97.561,c
+Church of Christ Carbondale|OK,Tulsa,36.090,-96.028,c
+Church of Christ Carver Heights|TX,Ector,31.832,-102.354,c
+Church of Christ Cedar Ridge|TX,Howard,32.239,-101.448,c
+Church of Christ Cemetery|FL,Levy,29.287,-82.455,g;GA,Cobb,33.885,-84.654,g;GA,Fannin,34.909,-84.373,g;IN,Lawrence,38.808,-86.647,g;PA,Chester,39.948,-75.842,g;PA,Tioga,41.614,-76.974,g;WI,Outagamie,44.444,-88.223,g
+Church of Christ Central|FL,Marion,29.202,-82.077,c;TX,Deaf Smith,34.824,-102.408,c
+Church of Christ Childress|TX,Childress,34.420,-100.208,c
+Church of Christ Clearwater|FL,Pinellas,27.953,-82.796,c
+Church of Christ Cold Springs|TX,Dallas,32.590,-96.811,c
+Church of Christ Congregational|MT,Carter,45.890,-104.546,c;OH,Cuyahoga,41.530,-81.617,c
+Church of Christ Cove|TX,Coryell,31.124,-97.905,c
+Church of Christ Crestview|OK,Tulsa,36.155,-95.901,c;TX,Bell,31.088,-97.332,c
+Church of Christ Crestway|TX,Bexar,29.521,-98.355,c
+Church of Christ Deliverance|AL,Mobile,30.718,-88.102,c
+Church of Christ Dellcrest|TX,Bexar,29.406,-98.406,c
+Church of Christ Disciples|MI,Wexford,44.437,-85.438,c
+Church of Christ Duncanville|TX,Dallas,32.633,-96.915,c
+Church of Christ Dunedin|FL,Pinellas,27.999,-82.022,c
+Church of Christ East Amarillo|TX,Potter,35.196,-101.794,c
+Church of Christ East Side|TX,Bee,28.401,-97.740,c
+Church of Christ Eastern Hills|TX,Harrison,32.539,-94.337,c
+Church of Christ Easton Road|TX,Dallas,32.854,-96.702,c
+Church of Christ Eastside|TX,Cochran,33.724,-102.752,c
+Church of Christ Edgefield|TX,Dallas,32.748,-96.844,c
+Church of Christ Elmwood Park|MI,Wayne,42.346,-83.034,c
+Church of Christ Ennis|TX,Ellis,32.322,-96.609,c
+Church of Christ Federal Way|WA,King,47.333,-122.295,c
+Church of Christ Fidalgo Island|WA,Skagit,48.496,-122.629,c
+Church of Christ Fort Sam Houston|TX,Bexar,29.441,-98.461,c
+Church of Christ Gainesville|FL,Alachua,29.677,-82.314,c
+Church of Christ Gardens Edge|TX,Wichita,33.917,-98.539,c
+Church of Christ Glascow|TX,Victoria,28.877,-97.001,c
+Church of Christ Glen Ellyn|IL,DuPage,41.888,-88.071,c
+Church of Christ Glen Springs Road|FL,Alachua,29.682,-82.354,c
+Church of Christ Golden Gate|CA,San Francisco,37.775,-122.466,c
+Church of Christ Grand Blanc|MI,Genesee,42.945,-83.632,c
+Church of Christ Hartford Avenue|OK,Kay,36.725,-97.072,c
+Church of Christ Hazel Park|MI,Oakland,42.469,-83.094,c
+Church of Christ Hebron Parkway|TX,Denton,33.024,-96.877,c
+Church of Christ Hialeah|FL,Miami-Dade,25.825,-80.278,c
+Church of Christ Historical Marker|MI,Ionia,42.999,-84.941,p
+Church of Christ Holford|MI,Wayne,42.268,-83.144,c
+Church of Christ Holiness|AR,Clark,34.123,-93.070,c;LA,Caddo,32.413,-93.855,c;MS,Hinds,32.308,-90.186,c;SC,Florence,34.195,-79.750,c
+Church of Christ Holiness Unto the Lord|FL,Orange,28.604,-81.332,c
+Church of Christ Holiness unto the Lord|FL,Indian River,27.748,-80.458,c
+Church of Christ Iglesia Ni Christo|IA,Pottawattamie,41.223,-95.896,c
+Church of Christ Iglesia ni Cristo|TX,Bexar,29.465,-98.643,c
+Church of Christ Isaaquah|WA,King,47.534,-122.045,c
+Church of Christ Johnson Avenue|TX,Tom Green,31.446,-100.450,c
+Church of Christ Junction Highway|TX,Kerr,30.073,-99.200,c
+Church of Christ Kent|WA,King,47.370,-122.194,c
+Church of Christ Lackland Terrace|TX,Bexar,29.414,-98.651,c
+Church of Christ Lake Highlands|TX,Dallas,32.871,-96.715,c
+Church of Christ Lake Hills|WA,King,47.598,-122.150,c
+Church of Christ Lakeview|OK,Pottawatomie,35.330,-96.922,c;OK,Pottawatomie,35.391,-97.090,c
+Church of Christ Largo|FL,Pinellas,27.913,-82.791,c
+Church of Christ Lenexa Kansas - Shawnee Mission Kansas|KS,Johnson,38.987,-94.748,c
+Church of Christ Lenexa Kansas Shawnee Mission Kansas|KS,Johnson,38.986,-94.747,c
+Church of Christ Lewisville|TX,Denton,33.042,-97.018,c
+Church of Christ Lincoln Park|MI,Wayne,42.277,-83.207,c
+Church of Christ MacArthur Park|TX,Bexar,29.517,-98.434,c
+Church of Christ Macarthur Park Church|TX,Bexar,29.516,-98.435,c
+Church of Christ Madison Heights|MI,Oakland,42.514,-83.111,c
+Church of Christ Mainland|TX,Galveston,29.395,-94.964,c
+Church of Christ Mansfield|TX,Tarrant,32.577,-97.138,c
+Church of Christ Melrose|FL,Clay,29.728,-82.048,c
+Church of Christ Memorial Park|WV,Hampshire,39.193,-78.611,g
+Church of Christ Metro|MI,Macomb,42.589,-83.010,c
+Church of Christ Mirick Ave|TX,Grayson,33.728,-96.544,c
+Church of Christ Montana Street|TX,El Paso,31.784,-106.458,c
+Church of Christ Monte Vista|AZ,Maricopa,33.471,-111.996,c
+Church of Christ Montgomery Boulevard|NM,Bernalillo,35.131,-106.587,c
+Church of Christ Murphy Road|TX,Fort Bend,29.592,-95.564,c
+Church of Christ Myrtle Grove|FL,Escambia,30.424,-87.292,c
+Church of Christ Netherwood Park|NM,Bernalillo,35.131,-106.587,c
+Church of Christ Ninth and Columbia|TX,Hale,34.172,-101.707,c
+Church of Christ North 7th Street|TX,Cameron,26.214,-97.689,c
+Church of Christ North Amarillo|TX,Potter,35.229,-101.825,c
+Church of Christ North Anglin|TX,Johnson,32.367,-97.393,c
+Church of Christ North Central|MI,Genesee,43.035,-83.694,c
+Church of Christ North Fourth|TX,Wichita,33.919,-98.506,c
+Church of Christ North Heights|TX,Victoria,28.809,-96.994,c
+Church of Christ North Peoria|OK,Tulsa,36.186,-95.976,c
+Church of Christ North Seattle|WA,King,47.725,-122.307,c
+Church of Christ Northeast|FL,Pinellas,27.966,-82.755,c;MI,Macomb,42.465,-82.962,c;OK,Carter,34.175,-97.110,c
+Church of Christ Northern Oaks|TX,Bexar,29.592,-98.426,c
+Church of Christ Northridge|OK,Pottawatomie,35.361,-96.893,c
+Church of Christ Northside|FL,Hernando,28.585,-82.377,c;WV,Berkeley,39.468,-77.951,c
+Church of Christ Northwest|FL,Pinellas,27.818,-82.686,c;OK,Comanche,34.621,-98.423,c
+Church of Christ Number 1|IA,Jasper,41.820,-93.022,c
+Church of Christ Olsen Park|TX,Randall,35.180,-101.890,c
+Church of Christ Palm Harbor|FL,Pinellas,28.077,-82.139,c
+Church of Christ Parkview|MI,Macomb,42.491,-83.072,c
+Church of Christ Pecan Valley|TX,Bexar,29.359,-98.443,c
+Church of Christ Pendleton Park|TX,Cameron,26.209,-97.672,c
+Church of Christ Pentecostal|MO,Jackson,39.076,-94.535,c
+Church of Christ Pitman Creek|TX,Collin,33.019,-96.727,c
+Church of Christ Plano East|TX,Collin,33.037,-96.649,c
+Church of Christ Port Acres|TX,Jefferson,29.900,-94.012,c
+Church of Christ Presbyterian|IL,Cook,41.946,-87.654,c
+Church of Christ Putnam City|OK,Oklahoma,35.515,-97.610,c
+Church of Christ Reel Road|TX,Gregg,32.530,-94.792,c
+Church of Christ Restored|MI,Cheboygan,45.571,-84.511,c;MI,Midland,43.665,-84.389,c;WA,Clark,45.730,-122.696,c
+Church of Christ Ridgecrest|OK,Oklahoma,35.471,-97.406,c
+Church of Christ Ridgecrest Road|OK,Jackson,34.624,-99.316,c
+Church of Christ Robin Road|TX,Dallas,32.851,-96.601,c
+Church of Christ Rochelle Road|TX,Dallas,32.848,-96.994,c
+Church of Christ Rose Hill|TX,Bowie,33.422,-94.059,c
+Church of Christ Royal Oak|MI,Oakland,42.490,-83.124,c
+Church of Christ Royce City|TX,Rockwall,32.970,-96.328,c
+Church of Christ Saint John|TX,Travis,30.330,-97.698,c
+Church of Christ San Jacinto|TX,Potter,35.207,-101.874,c
+Church of Christ Santa Rosa|CA,Sonoma,38.438,-122.806,c
+Church of Christ Schertz|TX,Guadalupe,29.564,-98.269,c
+Church of Christ Scientist|NM,Quay,35.172,-103.725,c;WI,Manitowoc,44.160,-87.571,c
+Church of Christ Sierra Vista|CA,Fresno,36.769,-119.741,c
+Church of Christ Silver Lake|WA,Snohomish,47.908,-122.207,c
+Church of Christ Sixth Street|FL,Broward,26.130,-80.157,c
+Church of Christ Skagit Valley|WA,Skagit,48.474,-122.309,c
+Church of Christ Skyview|FL,Pinellas,27.845,-82.730,c
+Church of Christ South College|OK,Cherokee,35.911,-94.974,c
+Church of Christ South Main|TX,Harris,29.726,-94.971,c
+Church of Christ South Seventeenth|MI,Saginaw,43.425,-83.914,c
+Church of Christ South Street|NE,Adams,40.583,-98.380,c
+Church of Christ South Washington|TX,Harrison,32.529,-94.368,c
+Church of Christ Southeast|TX,Bexar,29.379,-98.448,c
+Church of Christ Southwest|AZ,Maricopa,33.494,-112.247,c;FL,Miami-Dade,25.746,-80.323,c;TX,Travis,30.184,-97.819,c
+Church of Christ Spanish Church|TX,Kaufman,32.737,-96.274,c
+Church of Christ Stony Island|IL,Cook,41.742,-87.586,c
+Church of Christ Student Center|NM,Roosevelt,34.177,-103.347,;OK,Cherokee,35.923,-94.966,c;OK,Cleveland,35.203,-97.448,c
+Church of Christ Study|OK,Cimarron,36.730,-102.508,c
+Church of Christ Sun Garden|CA,Fresno,36.802,-119.747,c
+Church of Christ Terrace|TX,Ector,31.875,-102.391,c
+Church of Christ Texas City|TX,Galveston,29.388,-94.962,c
+Church of Christ Tudor Street|TX,Lamar,33.668,-95.554,c
+Church of Christ Uniting|NY,Otsego,42.855,-74.984,c
+Church of Christ University City|FL,Alachua,29.660,-82.344,c
+Church of Christ Valley Congregation|AZ,Maricopa,33.514,-112.136,c
+Church of Christ Valley Hi|TX,Bexar,29.386,-98.644,c
+Church of Christ Van Dyke|MI,Wayne,42.448,-83.052,c
+Church of Christ Vance Jackson|TX,Bexar,29.502,-98.535,c
+Church of Christ Ventura|TX,Bexar,29.493,-98.331,c
+Church of Christ Victoria|TX,Victoria,28.884,-97.008,c
+Church of Christ Vinewood|MI,Wayne,42.323,-83.091,c
+Church of Christ Waterloo|IA,Black Hawk,42.521,-92.367,c
+Church of Christ Waterview Richardson|TX,Dallas,32.969,-96.754,c
+Church of Christ Wells Branch|TX,Travis,30.426,-97.675,c
+Church of Christ West Avenue|OK,Oklahoma,35.477,-97.637,c;TX,Bexar,29.483,-98.526,c
+Church of Christ West Bell|TX,Milam,30.655,-97.005,c
+Church of Christ West Campus|WA,King,47.343,-122.313,c
+Church of Christ West Side|IA,Webster,42.490,-94.208,c;TX,Tarrant,32.761,-97.416,c
+Church of Christ West Twelfth Street|NE,Dawson,40.863,-99.992,c
+Church of Christ West University|TX,Ector,31.842,-102.495,c
+Church of Christ Westhaven|TX,Galveston,29.399,-94.937,c
+Church of Christ Westside|FL,Leon,30.439,-84.329,c;FL,Volusia,29.198,-81.023,c;MT,Flathead,48.189,-114.330,c
+Church of Christ Westward Street|TX,Galveston,29.387,-94.988,c
+Church of Christ Westwood|TX,Lamar,33.663,-95.592,c
+Church of Christ Woodlawn Hills|TX,Bexar,29.471,-98.573,c
+Church of Christ Written|GA,Ware,31.205,-82.346,c
+Church of Christ Written in Heaven|FL,Miami-Dade,25.905,-80.211,c;GA,Glynn,31.176,-81.497,c;OH,Hamilton,39.240,-84.460,c
+Church of Christ Written in Heaven Number 2|FL,Leon,30.486,-84.286,c
+Church of Christ Yukon|OK,Canadian,35.508,-97.757,c
+Church of Christ at 58th Street|FL,Hillsborough,28.058,-82.391,c
+Church of Christ at Alachua|FL,Alachua,29.788,-82.500,c
+Church of Christ at Azalea Park|FL,Orange,28.539,-81.291,c
+Church of Christ at Broadmoor|TN,Davidson,36.230,-86.753,c
+Church of Christ at Bronson|FL,Levy,29.441,-82.628,c;MI,Branch,41.869,-85.201,c
+Church of Christ at Buford|GA,Gwinnett,34.085,-84.023,c
+Church of Christ at Concord Street|FL,Orange,28.551,-81.370,c
+Church of Christ at Dale City|VA,Prince William,38.666,-77.335,c
+Church of Christ at Deland|FL,Volusia,29.042,-81.303,c
+Church of Christ at Ellabell|GA,Bryan,32.128,-81.483,c
+Church of Christ at Ellendale|TN,Shelby,35.221,-89.817,c
+Church of Christ at Flomich Avenue|FL,Volusia,29.243,-81.044,c
+Church of Christ at Fortune Road|FL,Osceola,28.305,-81.345,c
+Church of Christ at Galveston|KY,Floyd,37.435,-82.626,c
+Church of Christ at Gifford|FL,Indian River,27.678,-80.419,c
+Church of Christ at Hazel Dell|WA,Clark,45.701,-122.703,c
+Church of Christ at Horn Lake and Levi|TN,Shelby,35.043,-90.070,c
+Church of Christ at Lake Ellen|FL,Orange,28.682,-81.333,c
+Church of Christ at Lincoln|AL,Madison,34.748,-86.584,c
+Church of Christ at Manor Woods|MD,Montgomery,39.097,-77.106,c
+Church of Christ at North Melbourne|FL,Brevard,28.135,-80.675,c
+Church of Christ at Palm City|FL,Martin,27.162,-80.270,c
+Church of Christ at Pine Castle|FL,Orange,28.465,-81.376,c
+Church of Christ at South Bumby|FL,Orange,28.497,-81.351,c
+Church of Christ at Springfield|CA,Tulare,36.129,-118.823,c
+Church of Christ at Stuart|FL,Martin,27.196,-80.237,c
+Church of Christ at Trinity Lane|TN,Davidson,36.205,-86.757,c
+Church of Christ church|NM,Otero,33.074,-106.019,c
+Church of Christ in Brookline|MA,Norfolk,42.336,-71.125,c
+Church of Christ in Caledonia|OH,Marion,40.639,-82.969,c
+Church of Christ in Christian Union|MD,Caroline,39.076,-75.767,c;NY,Broome,42.115,-75.966,c;OH,Clinton,39.447,-83.824,c;OH,Greene,39.660,-83.740,c;OH,Highland,39.355,-83.388,c;OH,Madison,39.880,-83.449,c;OH,Marion,40.603,-83.129,c;OH,Montgomery,39.746,-84.178,c;OH,Pickaway,39.593,-82.940,c;WI,Richland,43.339,-90.388,c
+Church of Christ in Cockrell Hill|TX,Dallas,32.743,-96.874,c
+Church of Christ in Crowley|LA,Acadia,30.225,-92.370,c
+Church of Christ in Elton|MD,Cecil,39.630,-75.857,c
+Church of Christ in Fairview|TX,Travis,30.210,-97.775,c
+Church of Christ in Flour Bluff|TX,Nueces,27.627,-97.308,c
+Church of Christ in Forum Terrace|TX,Dallas,32.705,-97.023,c
+Church of Christ in Garland|TX,Dallas,32.882,-96.648,c
+Church of Christ in God|AL,Madison,34.721,-86.578,c
+Church of Christ in Highland Hills|TX,Tarrant,32.668,-97.311,c
+Church of Christ in Kaplan|LA,Vermilion,30.004,-92.293,c
+Church of Christ in Magnolia|TX,Montgomery,30.200,-95.735,c
+Church of Christ in Margate|FL,Broward,26.246,-80.198,c
+Church of Christ in Montgomery County|TX,Montgomery,30.225,-95.526,c
+Church of Christ in Natick|MA,Middlesex,42.314,-71.361,c
+Church of Christ in Roxbury|MA,Suffolk,42.322,-71.085,c
+Church of Christ in Smithfield|TX,Tarrant,32.865,-97.212,c
+Church of Christ in Union|KY,Fleming,38.447,-83.640,c
+Church of Christ in West Orange|TX,Orange,30.077,-93.763,c
+Church of Christ of Affton|MO,St. Louis,38.603,-90.350,c
+Church of Christ of Albina|OR,Multnomah,45.551,-122.663,c
+Church of Christ of Archer|FL,Alachua,29.532,-82.519,c
+Church of Christ of Arlington|FL,Duval,30.334,-81.595,c
+Church of Christ of Avon Park|FL,Highlands,27.594,-81.503,c
+Church of Christ of Big Rapids|MI,Mecosta,43.773,-85.503,c
+Church of Christ of Birchwood Avenue|KY,Jefferson,38.264,-85.697,c
+Church of Christ of Black Creek|FL,Clay,30.033,-81.820,c
+Church of Christ of Blue Ridge|MO,Jackson,38.951,-94.508,c
+Church of Christ of Calimesa|CA,San Bernardino,34.006,-117.039,c
+Church of Christ of Carthage|TX,Panola,32.159,-94.358,c
+Church of Christ of Cedarloo|IA,Black Hawk,42.511,-92.412,c
+Church of Christ of Cherry Vista|CO,Arapahoe,39.619,-104.868,c
+Church of Christ of Cockrell Hill|TX,Dallas,32.738,-96.887,c
+Church of Christ of Columbus|MS,Lowndes,33.523,-88.421,c
+Church of Christ of Dean Road|FL,Duval,30.286,-81.593,c
+Church of Christ of Deltona|FL,Volusia,28.884,-81.239,c
+Church of Christ of East Dayton|OH,Montgomery,39.748,-84.134,c
+Church of Christ of Eastside|MD,Baltimore,39.339,-76.457,c;OR,Multnomah,45.526,-122.571,c
+Church of Christ of Englewood East|FL,Charlotte,26.924,-82.297,c
+Church of Christ of Eustis|FL,Lake,28.853,-81.670,c
+Church of Christ of Foley|AL,Baldwin,30.412,-87.686,c
+Church of Christ of Fridley|MN,Anoka,45.084,-93.264,c
+Church of Christ of Garden Grove|CA,Orange,33.780,-117.945,c
+Church of Christ of Gardiner Lane|KY,Jefferson,38.197,-85.704,c
+Church of Christ of Gladstone|OR,Clackamas,45.379,-122.597,c
+Church of Christ of Grandview|MO,Jackson,39.054,-94.586,c
+Church of Christ of Groveland|FL,Lake,28.565,-81.856,c
+Church of Christ of Hartsville|TN,Trousdale,36.401,-86.161,c
+Church of Christ of Henrietta|TX,Clay,33.816,-98.205,c
+Church of Christ of Highland Village|TX,Travis,30.325,-97.752,c
+Church of Christ of Holly Hill|FL,Volusia,29.260,-81.049,c
+Church of Christ of Indio|CA,Riverside,33.716,-116.223,c
+Church of Christ of Interlachen|FL,Putnam,29.633,-81.887,c
+Church of Christ of Iowa Park|TX,Wichita,33.952,-98.666,c
+Church of Christ of Kirkwood|MO,St. Louis,38.766,-90.321,c
+Church of Christ of Kissimmee|FL,Osceola,28.305,-81.414,c
+Church of Christ of Lafayette|LA,Lafayette,30.237,-92.040,c
+Church of Christ of Lake Shore|FL,Duval,30.280,-81.727,c
+Church of Christ of Lakeview|WA,Pierce,47.157,-122.459,c
+Church of Christ of Leesburg|FL,Lake,28.795,-81.887,c
+Church of Christ of Lemay|MO,St. Louis,38.518,-90.309,c
+Church of Christ of Liberty City|GA,Chatham,32.039,-81.138,c
+Church of Christ of Linwood Avenue|OR,Clackamas,45.449,-122.598,c
+Church of Christ of Los Altos Avenue|AZ,Pima,32.260,-110.963,c
+Church of Christ of MacClenny|FL,Baker,30.278,-82.121,c
+Church of Christ of Madison Avenue|KS,Sedgwick,37.715,-97.310,c
+Church of Christ of Magnolia Center|CA,Riverside,33.957,-117.388,c
+Church of Christ of Mart|TX,McLennan,31.541,-96.832,c
+Church of Christ of Melbourne|FL,Brevard,28.062,-80.653,c
+Church of Christ of Mid Town|FL,Orange,28.516,-81.426,c
+Church of Christ of Middletown Kentucky|KY,Jefferson,38.243,-85.517,c
+Church of Christ of Mission Valley|AZ,Pima,32.141,-111.032,c
+Church of Christ of Montclair|CA,San Bernardino,34.085,-117.688,c
+Church of Christ of Mooresville|IN,Morgan,39.624,-86.366,c
+Church of Christ of Mulvane|KS,Sumner,37.473,-97.242,c
+Church of Christ of Nazareth|FL,Highlands,27.586,-81.498,c
+Church of Christ of North Brevard|FL,Brevard,28.574,-80.844,c
+Church of Christ of North Courtenay|FL,Brevard,28.401,-80.706,c
+Church of Christ of O'Connor Road|TX,Bexar,29.557,-98.381,c
+Church of Christ of Parkview|MI,Macomb,42.521,-83.072,c
+Church of Christ of Peace River|FL,Charlotte,26.914,-82.048,c
+Church of Christ of Pemberton Hill|TX,Dallas,32.717,-96.717,c
+Church of Christ of Peninsula|OR,Multnomah,45.579,-122.715,c
+Church of Christ of Petal|MS,Forrest,31.352,-89.173,c
+Church of Christ of Piedmont|OR,Multnomah,45.561,-122.674,c
+Church of Christ of Poplar|CA,Tulare,36.054,-119.143,c
+Church of Christ of Quince Road|TN,Shelby,35.076,-89.849,c
+Church of Christ of Raytown|MO,Jackson,39.014,-94.461,c
+Church of Christ of Richfield|MN,Hennepin,44.870,-93.300,c
+Church of Christ of Rylie|TX,Dallas,32.690,-96.646,c
+Church of Christ of Savannah|GA,Chatham,31.986,-81.159,c
+Church of Christ of Sebring|FL,Highlands,27.515,-81.486,c
+Church of Christ of Sheridan Road|MI,Muskegon,43.186,-86.186,c
+Church of Christ of South Austin|TX,Travis,30.194,-97.791,c
+Church of Christ of South Baldwin|AL,Baldwin,30.411,-87.684,c
+Church of Christ of South Jacksonville|FL,Duval,30.282,-81.582,c
+Church of Christ of South Lake Tahoe|CA,El Dorado,38.944,-119.959,c
+Church of Christ of South Platte|MO,Platte,39.206,-94.733,c
+Church of Christ of South Point|OH,Lawrence,38.416,-82.586,c
+Church of Christ of South Sulphur|LA,Calcasieu,30.208,-93.376,c
+Church of Christ of Southside|FL,Lee,26.544,-81.907,c
+Church of Christ of Spanish Fort|AL,Baldwin,30.671,-87.884,c
+Church of Christ of Struthers|OH,Mahoning,41.036,-80.603,c
+Church of Christ of University Avenue|TX,Travis,30.281,-97.739,c
+Church of Christ of Vinland|KS,Douglas,38.841,-95.185,c
+Church of Christ of Wesconnett|FL,Duval,30.250,-81.739,c
+Church of Christ of West|TX,McLennan,31.801,-97.096,c
+Church of Christ of West Orlando|FL,Orange,28.567,-81.431,c
+Church of Christ of West Seattle|WA,King,47.514,-122.386,c
+Church of Christ of Westside|FL,Putnam,29.611,-81.700,c
+Church of Christ of the East Capitol|DC,District of Columbia,38.890,-76.929,c
+Church of Christ of the Golden Gate|CA,Alameda,37.854,-122.263,c
+Church of Christ of the Midwest|MO,St. Louis,38.752,-90.309,c
+Church of Christ of the Valley|CA,Riverside,33.698,-117.199,c
+Church of Christ on Big Rock|TX,Van Zandt,32.552,-95.868,c
+Church of Christ on Crowder Boulevard|LA,Orleans,30.036,-89.997,c
+Church of Christ on Green Oaks|TX,Tarrant,32.662,-97.179,c
+Church of Christ on Henderson Boulevard|FL,Hillsborough,27.940,-82.499,c
+Church of Christ on Nebraska Avenue|FL,Hillsborough,27.988,-82.451,c
+Church of Christ on Tatum Boulevard|AZ,Maricopa,33.650,-111.978,c
+Church of Christ the King|NY,Broome,42.105,-76.020,c;NY,Westchester,40.960,-73.886,c
+Church of Christ the King Roman Catholic Church|VT,Rutland,43.604,-72.971,c
+Church of Christ with the Elijah Message|IL,Cook,41.816,-87.631,c
+Church of Christ, Scientist|FL,Lake,28.850,-81.683,c
+Church of Christ-Britton Road|OK,Oklahoma,35.566,-97.558,c
+Church of Christ-Call Street|FL,Leon,30.447,-84.304,c
+Church of Christ-Cherokee Hill|OK,Oklahoma,35.537,-97.631,c
+Church of Christ-East Bradenton|FL,Manatee,27.495,-82.553,c
+Church of Christ-Goulds|FL,Miami-Dade,25.556,-80.373,c
+Church of Christ-Harrah|OK,Oklahoma,35.493,-97.206,c
+Church of Christ-Iglesia Ni|WA,King,47.548,-122.277,c
+Church of Christ-Inglesia de Cristo|NM,Bernalillo,35.079,-106.648,c
+Church of Christ-Midway|OK,Oklahoma,35.713,-97.425,c
+Church of Christ-Moore Central|OK,Cleveland,35.335,-97.492,c
+Church of Christ-Mountainside|NM,Bernalillo,35.131,-106.587,c
+Church of Christ-North Town|OK,Pittsburg,34.953,-95.762,c
+Church of Christ-North Warren|MI,Macomb,42.522,-82.981,c
+Church of Christ-Overland Park|KS,Johnson,38.914,-94.741,c
+Church of Christ-Riverside|NM,Bernalillo,35.155,-106.640,c
+Church of Christ-Sebastian|FL,Indian River,27.798,-80.483,c
+Church of Christ-Seminole|FL,Hillsborough,28.025,-82.532,c
+Church of Christ-Sullivan Village|OK,Comanche,34.605,-98.335,c
+Church of Christ-Timberlane|FL,Leon,30.504,-84.264,c
+Church of Christ-University|FL,Leon,30.452,-84.279,c;NM,Bernalillo,35.063,-106.577,c;NM,Doña Ana,32.312,-106.778,c
+Church of Christ-Vero Beach|FL,Indian River,27.629,-80.384,c
+Church of Christ-Westwood|OK,Oklahoma,35.668,-97.481,c
+Church of Christ-Wilshire|OK,Oklahoma,35.551,-97.507,c
+Church of Christian Fellowship|CA,Los Angeles,34.033,-118.319,c
+Church of Christian Gospel Faith|NY,Tioga,42.282,-76.174,c
+Church of Christian Liberty|MI,Ottawa,42.859,-85.860,c
+Church of Compassion|CA,San Diego,32.797,-116.962,c;TX,Dallas,32.795,-96.704,c
+Church of Conscious Harmony|TX,Travis,30.306,-97.842,c
+Church of Corpus Christi|ND,Burleigh,46.827,-100.789,c
+Church of Covenant|PA,Washington,40.172,-80.239,c
+Church of Crucifixion|FL,Duval,30.375,-81.718,c

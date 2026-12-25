@@ -1,0 +1,52 @@
+Pine Intermediate School|OH,Cuyahoga,41.428,-81.920,s
+Pine Island|AL,Marshall,34.487,-86.189,ix;AR,Ashley,33.091,-92.093,i;AR,Bradley,33.240,-92.197,i;AR,Union,33.230,-92.272,i;CT,Fairfield,41.472,-73.446,i;CT,New London,41.313,-72.058,i;FL,Brevard,28.492,-80.727,i;FL,Broward,26.086,-80.280,i;FL,Citrus,28.906,-82.665,i;FL,Duval,30.339,-81.432,i;FL,Duval,30.396,-81.462,i;FL,Flagler,29.544,-81.416,i;FL,Hamilton,30.461,-82.843,i;FL,Hernando,28.572,-82.654,i;FL,Holmes,30.772,-85.840,i;FL,Jefferson,30.580,-83.974,i;FL,Lee,26.559,-82.100,i;FL,Miami-Dade,25.383,-80.593,i;FL,Orange,28.578,-81.660,i;FL,Osceola,28.278,-81.549,i;FL,Osceola,28.302,-81.499,i;FL,Polk,27.782,-81.954,i;FL,St. Johns,29.747,-81.516,i;FL,St. Johns,30.057,-81.367,i;FL,Sumter,28.668,-82.223,i;FL,Volusia,28.923,-81.342,i;FL,Volusia,29.169,-81.281,i;GA,Camden,30.982,-81.661,i;GA,Chatham,31.873,-81.016,i;GA,Dougherty,31.486,-84.413,i;GA,Long,31.652,-81.702,i;GA,McIntosh,31.388,-81.394,i;GA,Ware,30.843,-82.434,i;GA,Ware,31.070,-82.346,i;GA,Ware,31.114,-82.323,i;IL,Williamson,37.737,-89.137,i;LA,Caddo,32.533,-93.911,i;LA,Caddo,32.765,-93.947,i;LA,Calcasieu,30.157,-93.459,i;LA,Jefferson Davis,30.085,-92.874,i;LA,Livingston,30.290,-90.589,i;LA,Natchitoches,31.964,-93.112,i;LA,Ouachita,32.474,-92.218,i;LA,Vermilion,29.858,-92.403,i;MA,Barnstable,41.635,-70.403,;MA,Bristol,41.795,-71.093,i;MA,Dukes,41.517,-70.681,i;MA,Essex,42.632,-70.909,i;MA,Essex,42.689,-71.226,i;MA,Essex,42.776,-70.827,i;MA,Norfolk,42.267,-71.003,;MA,Plymouth,41.646,-70.771,i;MA,Worcester,42.331,-71.515,i;ME,Aroostook,46.458,-68.459,i;ME,Cumberland,43.993,-70.640,i;ME,Hancock,44.480,-68.590,i;ME,Kennebec,44.235,-69.964,i;ME,Kennebec,44.511,-69.828,i;ME,Oxford,44.000,-70.919,i;ME,Oxford,44.827,-70.861,i;ME,Piscataquis,45.263,-69.197,i;ME,Piscataquis,45.681,-69.683,i;ME,Sagadahoc,43.917,-69.728,i;ME,Somerset,45.275,-69.821,i;ME,Washington,44.707,-67.845,i;ME,Washington,44.898,-67.572,i;ME,Washington,45.140,-67.659,i;ME,Washington,45.236,-68.031,i;ME,Washington,45.488,-67.843,i;MI,Chippewa,46.176,-84.206,i;MI,Kalamazoo,42.205,-85.730,q;MN,Cass,46.473,-94.523,i;MN,Chisago,45.565,-92.951,i;MN,Cook,48.132,-90.794,i;MN,Goodhue,44.207,-92.645,x;MN,Lake of the Woods,48.865,-94.727,i;MN,Mille Lacs,46.188,-93.493,i;MN,St. Louis,46.766,-92.491,i;MN,St. Louis,47.885,-92.302,i;MN,St. Louis,47.909,-92.041,i;MN,St. Louis,48.449,-92.931,i;MS,Jackson,30.487,-88.630,i;MT,Cascade,47.181,-111.809,i;NC,Columbus,34.145,-78.590,i;NH,Belknap,43.661,-71.426,i;NH,Strafford,43.244,-71.165,i;NY,Hamilton,43.970,-74.426,i;NY,Jefferson,44.261,-76.077,i;NY,Lewis,43.955,-75.407,i;NY,Nassau,40.909,-73.541,ix;NY,Putnam,41.501,-73.597,i;NY,St. Lawrence,44.172,-74.832,i;NY,Warren,43.574,-73.620,i;NY,Westchester,40.898,-73.765,i;NY,Westchester,40.951,-73.683,i;SC,Beaufort,32.123,-80.900,i;SC,Beaufort,32.446,-80.508,i;SC,Berkeley,33.431,-80.193,i;SC,Charleston,32.819,-79.741,i;SC,Clarendon,33.479,-80.354,i;SC,Colleton,32.492,-80.380,i;SC,Colleton,32.666,-80.450,i;TX,Angelina,31.172,-94.840,i;TX,Angelina,31.356,-94.940,i;TX,Cherokee,31.800,-94.960,i;TX,Harrison,32.700,-94.105,i;TX,Newton,31.120,-93.566,i;TX,Shelby,31.878,-93.919,i;TX,Trinity,31.372,-94.937,i;VT,Chittenden,44.521,-73.217,i;VT,Grand Isle,44.904,-73.282,i;WA,Pacific,46.669,-123.957,i;WI,Columbia,43.550,-89.579,i;WI,Marathon,44.801,-89.702,i;WI,Polk,45.460,-92.448,i;WI,Rusk,45.353,-91.211,i;WI,Sawyer,46.079,-91.120,i
+Pine Island Airport|FL,Lee,26.658,-82.118,a;NC,Currituck,36.257,-75.788,a
+Pine Island Assembly of God Church|MN,Goodhue,44.198,-92.646,c
+Pine Island Bay|FL,Indian River,27.752,-80.413,b;FL,Volusia,28.991,-80.887,b;NC,Currituck,36.227,-75.800,b
+Pine Island Beach|CA,Nevada,39.233,-121.213,e
+Pine Island Bible Church|NY,Orange,41.288,-74.454,c
+Pine Island Bridge|FL,Lee,26.633,-82.068,r;SC,Horry,33.715,-78.922,r
+Pine Island Cemetery|CT,Fairfield,41.108,-73.415,g;LA,Vernon,31.247,-92.981,g;MA,Bristol,41.711,-71.002,g;MN,Goodhue,44.205,-92.639,g
+Pine Island Channel|WA,Pacific,46.676,-123.957,b
+Pine Island Church|AL,Marshall,34.485,-86.209,c;FL,Lee,26.635,-82.066,c;GA,Calhoun,31.604,-84.700,c;LA,Caddo,32.818,-93.909,c;LA,Vernon,31.029,-93.243,c;TX,Waller,30.058,-96.011,c
+Pine Island Club|TX,Angelina,31.365,-94.921,;TX,Trinity,31.365,-94.922,
+Pine Island Country Club|NC,Mecklenburg,35.299,-80.971,
+Pine Island Elementary School|FL,Lee,26.705,-82.157,s;MI,Kent,43.074,-85.656,s;MN,Goodhue,44.201,-92.644,s;NY,Orange,41.296,-74.459,s
+Pine Island Fire Department|MN,Goodhue,44.200,-92.646,
+Pine Island Ford|AL,Bibb,33.084,-87.064,
+Pine Island Golf Course|MN,Goodhue,44.196,-92.619,
+Pine Island Gun Club Center|NC,Currituck,36.261,-75.790,
+Pine Island Helistop|FL,Lee,26.607,-82.111,a
+Pine Island High School|MN,Goodhue,44.201,-92.644,s
+Pine Island Lake|FL,DeSoto,27.092,-81.752,l;FL,Lake,28.492,-81.823,l;MA,Hampshire,42.340,-72.774,l;MI,Lake,43.945,-85.999,l;MI,Muskegon,43.413,-86.152,l;MN,Aitkin,46.484,-93.761,l;MN,Becker,47.147,-95.447,l;MN,Beltrami,47.840,-95.148,l;MN,Todd,46.116,-94.711,l;MN,Todd,46.204,-94.763,l;UT,Duchesne,40.641,-110.822,l;WI,Polk,45.605,-92.654,l;WI,Sawyer,45.960,-91.251,l;WI,Vilas,45.989,-89.215,l;WI,Washburn,45.752,-91.573,l;WY,Sublette,42.845,-109.490,l
+Pine Island Lake Dam|MA,Hampshire,42.337,-72.776,d
+Pine Island Landing|AL,Marshall,34.489,-86.196,x;FL,Volusia,29.311,-81.546,
+Pine Island Marina|FL,Volusia,29.312,-81.546,u
+Pine Island Meadow|NJ,Salem,39.644,-75.469,q
+Pine Island Middle School|FL,Lee,26.705,-82.156,s
+Pine Island National Wildlife Refuge|FL,Lee,26.682,-82.204,p
+Pine Island Park|MN,Dakota,44.885,-93.178,p;NH,Hillsborough,42.935,-71.451,p
+Pine Island Picnic Area|WY,Sheridan,44.777,-107.477,
+Pine Island Plaza|FL,Lee,26.705,-81.929,
+Pine Island Plaza Shopping Center|IN,Lake,41.473,-87.396,
+Pine Island Pond|MA,Plymouth,41.649,-70.772,b;NH,Hillsborough,42.936,-71.448,l;TX,Harrison,32.720,-94.157,l
+Pine Island Prairie|FL,Marion,29.203,-82.444,q
+Pine Island Presbyterian Church|MI,Van Buren,42.209,-85.770,c
+Pine Island Ridge Country Club|FL,Marion,29.190,-82.092,
+Pine Island Ridge County Park|FL,Broward,26.081,-80.274,p
+Pine Island Ridge Plaza|FL,Broward,26.436,-80.270,
+Pine Island School|SC,Horry,33.731,-78.948,sx;TX,Chambers,29.664,-94.624,s
+Pine Island Shopping Center|FL,Lee,26.671,-81.914,
+Pine Island Sound|FL,Lee,26.587,-82.169,b
+Pine Island State Forest|MN,Koochiching,48.186,-94.183,o
+Pine Island State Wildlife Area|WI,Columbia,43.548,-89.580,p
+Pine Island Swamp|MA,Plymouth,42.123,-70.866,q
+Pine Island Town Park|NY,Orange,41.294,-74.463,p
+Pine Island Turf Nursery|NY,Orange,41.311,-74.492,
+Pine Island United Methodist Church|FL,Lee,26.613,-82.120,c
+Pine Island Volunteer Ambulance Corps|NY,Orange,41.298,-74.465,
+Pine Island Volunteer Fire Department Amity Fire Company|NY,Orange,41.275,-74.448,
+Pine Island Volunteer Fire Department Pulaski Fire Company|NY,Orange,41.297,-74.466,
+Pine Island Wayside Park|MN,Goodhue,44.217,-92.651,p
+Pine Islands|GA,Chatham,31.814,-81.129,i;GA,Lanier,31.020,-83.104,i;MN,St. Louis,48.559,-92.865,i
+Pine Isle Lake|CO,Rio Blanco,39.950,-107.383,l

@@ -1,0 +1,406 @@
+Day|KS,Washington,39.594,-97.198,x;OR,Baker,44.486,-117.221,x;OR,Sherman,45.715,-120.681,x;VA,Giles,37.265,-80.986,
+Day - Radcliff Cemetery|TX,Parker,32.586,-97.564,g
+Day - Speegle Cemetery|AL,Morgan,34.320,-87.036,g
+Day Aero-Place Airport|IL,Champaign,40.095,-88.126,a
+Day Airport|IL,Will,41.650,-88.150,ax
+Day Bethel Church|MI,Montcalm,43.324,-85.044,c
+Day Bible Church|MI,Kalamazoo,42.384,-85.318,c
+Day Brothers Dairy And Maple Farm|NY,Ontario,42.922,-77.015,
+Day Butte|WY,Fremont,43.276,-107.756,m
+Day Canyon Station|CA,San Bernardino,34.173,-117.538,
+Day Care Centers|TX,Tarrant,32.726,-97.070,s
+Day Care School of Rogers Park|IL,Cook,42.008,-87.670,s
+Day Cemetery|AL,Walker,33.715,-87.379,g;CA,Modoc,41.209,-121.373,g;CT,Windham,41.842,-71.877,g;GA,Coffee,31.608,-82.940,g;IA,Marshall,41.889,-93.226,g;IA,Tama,41.901,-92.419,g;IL,Wayne,38.349,-88.271,g;IN,Jennings,39.120,-85.581,g;IN,Marion,39.895,-85.989,g;KY,Breathitt,37.611,-83.427,g;KY,Clay,37.271,-83.758,g;KY,Graves,36.547,-88.543,g;KY,Morgan,38.078,-83.304,g;KY,Robertson,38.555,-84.023,g;KY,Webster,37.477,-87.627,g;KY,Wolfe,37.841,-83.471,g;LA,St. Helena,30.973,-90.661,g;ME,Cumberland,43.925,-70.081,g;ME,York,43.391,-70.602,g;ME,York,43.644,-70.754,g;ME,York,43.752,-70.826,g;ME,York,43.765,-70.835,g;MI,Kalamazoo,42.391,-85.329,g;MO,Clark,40.314,-91.627,g;MS,Wilkinson,31.276,-91.105,g;MS,Yazoo,32.812,-90.114,g;NE,Deuel,41.192,-102.133,g;NY,Saratoga,43.179,-73.900,g;OH,Huron,41.102,-82.376,g;OH,Huron,41.132,-82.628,g;OH,Logan,40.394,-83.631,g;OH,Lorain,41.451,-82.103,g;OH,Richland,40.713,-82.609,g;OR,Douglas,43.012,-123.734,g;PA,Dauphin,40.244,-76.836,g;TN,Cumberland,35.892,-84.771,g;TN,Houston,36.295,-87.923,g;TN,Macon,36.511,-85.994,g;TX,Freestone,31.742,-96.077,g;TX,Morris,33.025,-94.660,g;VA,Buchanan,37.264,-81.800,g;VA,Giles,37.319,-80.829,g;VT,Orleans,44.877,-72.178,g;WV,Harrison,39.217,-80.532,g;WV,McDowell,37.319,-81.864,g
+Day Center Mountain|NY,Saratoga,43.310,-73.997,m
+Day Church|LA,St. Helena,30.920,-90.683,c;MO,Webster,37.076,-92.716,c
+Day County Courthouse|SD,Day,45.333,-97.522,
+Day County Sheriff's Office|SD,Day,45.333,-97.523,
+Day County Waterfowl Production Area|SD,Day,45.488,-97.528,p
+Day Cove|ME,Washington,45.480,-67.856,b
+Day Covered Bridge|PA,Washington,40.029,-80.293,r
+Day Creek Chapel|WA,Skagit,48.501,-122.066,c
+Day Creek Livestock Trail Head|MT,Powell,47.057,-112.891,
+Day Creek Sand and Gravel Quarry|WA,Skagit,48.494,-122.076,n
+Day Creek School|WI,Vernon,43.448,-90.724,sx
+Day Dam|WI,Ashland,46.177,-90.912,d
+Day Dawn Church|SC,Berkeley,33.431,-80.023,c
+Day Elementary School|MA,Middlesex,42.590,-71.480,s;TX,Tom Green,31.493,-100.452,s
+Day Family Cemetery|ME,York,43.578,-70.647,g;VA,Fairfax,38.952,-77.288,g
+Day Field|IA,Polk,41.640,-93.809,ax
+Day Gap|AL,Cullman,34.311,-86.991,w
+Day Hall|NY,Tompkins,42.447,-76.483,
+Day Hill|CT,Hartford,41.870,-72.666,m;ME,Washington,44.966,-67.654,m;ME,York,43.753,-70.830,m;MN,Lake,47.193,-91.384,m;NY,Steuben,42.478,-77.630,m
+Day Homestead|WY,Hot Springs,43.477,-107.806,;WY,Hot Springs,43.529,-107.757,
+Day Inlet|OR,Coos,43.315,-124.315,b
+Day Island|CA,Marin,38.104,-122.491,i;OR,Lane,44.054,-123.068,i
+Day Junior High School|MA,Middlesex,42.358,-71.213,s
+Day Kimball Hospital|CT,Windham,41.907,-71.914,h
+Day Knob|GA,Towns,34.932,-83.625,m;WV,Pendleton,38.703,-79.258,m
+Day Lake|GA,Harris,32.626,-85.047,l;IL,Menard,40.113,-89.820,l;MI,Cass,41.851,-85.928,l;MN,Itasca,47.473,-93.561,l;MN,Itasca,47.483,-93.645,l;MN,St. Louis,47.530,-93.015,l;TN,Franklin,35.184,-85.878,l;TX,Liberty,30.017,-94.842,l;WA,San Juan,48.694,-122.852,l;WA,Skagit,48.401,-121.965,l;WI,Ashland,46.177,-90.912,l;WI,Ashland,46.187,-90.906,l;WI,Vilas,46.062,-89.705,l
+Day Lake Campground|WI,Ashland,46.182,-90.904,
+Day Lake Dam|GA,Harris,32.625,-85.048,d;MO,Lafayette,38.985,-93.782,d;TN,Marion,35.185,-85.871,d
+Day Lake Slough|TX,Liberty,29.988,-94.831,l
+Day Lake State Natural Area|WI,Vilas,46.063,-89.706,p
+Day Lay Egg Farm|OH,Union,40.381,-83.452,
+Day Memorial Church|GA,Liberty,31.799,-81.410,c
+Day Memorial Park|AL,Butler,31.828,-86.607,p;OR,Lane,44.219,-123.201,p
+Day Memorial United Methodist Church|TX,Tom Green,31.467,-100.419,c
+Day Mesa|NM,San Juan,36.158,-108.572,m
+Day Millpond|MA,Worcester,42.593,-72.086,l
+Day Mine|WY,Fremont,42.737,-107.679,n
+Day Mine Tailings Dam|ID,Shoshone,47.525,-115.893,d
+Day Mine Tailings Pond Dam|WA,Ferry,48.675,-118.754,d
+Day Mine Windmill|AZ,Graham,33.141,-109.941,
+Day Mountain|MA,Berkshire,42.462,-73.161,m;ME,Franklin,44.760,-70.253,m;ME,Hancock,44.310,-68.232,m;TN,Scott,36.347,-84.404,m;WA,Spokane,47.929,-117.145,m;WA,Stevens,48.457,-118.117,m;WV,Pocahontas,38.254,-80.169,m
+Day Mountain Cemetery|ME,Franklin,44.779,-70.254,g
+Day Mountain Pond|ME,Franklin,44.777,-70.248,l
+Day Mountain Trail|ME,Hancock,44.303,-68.231,t
+Day Number 1 Dam|OK,Dewey,36.072,-99.295,d
+Day Number 1 Mine|AL,Tuscaloosa,33.349,-87.336,n
+Day Number 1 Reservoir|OK,Dewey,36.071,-99.294,l
+Day Number Twenty-six Mine|WY,Fremont,42.727,-107.667,n
+Day Ona Heights Church|TN,Hamilton,35.150,-85.271,c
+Day Ore Pad Dam|WY,Fremont,42.733,-107.664,d
+Day Ore Pad Reservoir|WY,Fremont,42.733,-107.664,l
+Day Park|MI,Saginaw,43.410,-84.052,p;MN,Dakota,44.737,-93.299,p
+Day Peaks|AZ,Gila,33.431,-110.903,m
+Day Point|NY,Clinton,44.616,-73.438,
+Day Pond|AL,Covington,31.218,-86.298,l;CT,New London,41.557,-72.419,l;CT,New London,41.557,-73.420,l;ME,Franklin,44.988,-70.228,l;NH,Merrimack,43.218,-71.876,l;PA,Wayne,41.648,-75.244,l
+Day Pond Dam|CT,New London,41.557,-73.420,d
+Day Pond State Park|CT,New London,41.553,-72.418,p
+Day Ranch|AZ,Greenlee,32.549,-109.071,;AZ,Pima,32.051,-110.637,;CA,Mariposa,37.399,-120.135,;CO,Park,39.444,-105.448,;WY,Goshen,41.900,-104.386,
+Day Residence Hall|NY,Onondaga,43.034,-76.131,
+Day Ridge Church|KY,McCreary,36.838,-84.511,c
+Day Ridge School|KY,McCreary,36.841,-84.521,s
+Day Riverside Library|UT,Salt Lake,40.791,-111.935,
+Day Road Bridge|NY,Niagara,43.191,-78.650,r
+Day Run Campground|WV,Pocahontas,38.287,-80.216,
+Day School|IL,Livingston,40.975,-88.681,sx;KY,Letcher,37.068,-82.920,s;LA,East Feliciana,30.888,-90.886,s;MI,Jackson,42.086,-84.517,s;MI,Kalkaska,44.829,-85.122,;MN,Isanti,45.710,-93.359,s;MO,Knox,39.964,-92.037,sx;MO,Marion,39.795,-91.756,sx;MT,Chouteau,48.031,-110.569,sx;MT,Roosevelt,48.049,-105.784,sx;TX,Tom Green,31.493,-100.452,s;VT,Orleans,44.874,-72.180,s;VT,Windsor,43.803,-72.420,s
+Day Shopping Center|AR,Mississippi,35.936,-89.911,
+Day South Dam|WY,Fremont,42.720,-107.659,d
+Day South Reservoir|WY,Fremont,42.720,-107.659,l
+Day Spring Community School|NY,Orange,41.385,-74.278,s
+Day Spring Missionary Baptist Church|FL,Columbia,30.200,-82.631,c
+Day Spring Pentecostal Church|TX,Dallas,32.726,-96.674,c
+Day Star Baptist Fellowship|SC,Pickens,34.850,-82.661,c
+Day Star Christian Center|KY,Johnson,37.863,-82.800,c
+Day Star Church of Christ|NY,Queens,40.757,-73.870,c
+Day Star Dairy|NM,Curry,34.358,-103.260,
+Day Star Residential School|TX,Brazoria,29.520,-95.346,s
+Day Star School|CA,Alameda,37.514,-121.959,s
+Day Street Baptist Church|AL,Montgomery,32.369,-86.324,c
+Day Tank|AZ,Navajo,34.430,-110.378,l;NM,Catron,33.323,-109.006,l;NM,Catron,34.575,-107.851,l;NM,Hidalgo,31.613,-108.792,l
+Day Tanks|NM,De Baca,34.021,-104.693,l
+Day Time Tank|NM,Catron,33.586,-107.801,l
+Day Township Fire Department|MI,Montcalm,43.357,-85.045,
+Day Valley Cemetery|CA,Santa Cruz,36.997,-121.851,g
+Day Windmill|TX,Briscoe,34.691,-101.275,;TX,Cottle,33.887,-100.464,
+Day and Zimmerman Hawthorne Corporation Fire and Emergency Services|NV,Mineral,38.545,-118.656,
+Day's Music Company|OR,Multnomah,45.494,-122.606,
+Day-Lewis Museum|CT,Hartford,41.716,-72.837,
+DayStar Academy of Excellence Charter School|FL,Palm Beach,26.535,-80.065,s
+Dayani Center|TN,Davidson,36.139,-86.802,
+Daybeacon Stoll Memorial|MI,Keweenaw,48.163,-88.451,p
+Daybreak Airport|WA,Clark,45.830,-122.638,a
+Daybreak Chapel|MS,Humphreys,33.189,-90.520,c
+Daybreak Christian Fellowship Church|NV,Clark,36.143,-115.221,c
+Daybreak Community Church|KS,Wyandotte,39.106,-94.769,c;MI,Ottawa,42.907,-85.869,c
+Daybreak Ministries|NY,Kings,40.641,-73.905,c
+Daybreak Outreach Church|CO,Denver,39.698,-105.021,c
+Daybreak Plantation|MS,Humphreys,33.185,-90.517,x
+Daybreak Specialized School|TN,Shelby,35.087,-89.810,s
+Daybreak Star Arts Center|WA,King,47.670,-122.418,
+Daybreak United Methodist Church|AL,Baldwin,30.413,-87.585,c
+Daybreak of Spokane Treatment Center|WA,Spokane,47.650,-117.409,
+Daybrook Cemetery|WV,Monongalia,39.668,-80.213,g
+Daybrook Church of Christ|WV,Monongalia,39.665,-80.214,c
+Daybrook Elementary School|WV,Monongalia,39.667,-80.212,s
+Daybrook High School|WV,Monongalia,39.667,-80.212,sx
+Daybrook Pond|NY,Steuben,42.520,-77.582,l
+Dayburg Church|MI,Branch,42.015,-84.907,c
+Daycare at Belafonte Tacolcy Center|FL,Miami-Dade,25.832,-80.211,
+Daycrain Lake|LA,Vernon,31.039,-93.516,l
+Dayett Station|DE,New Castle,39.633,-75.727,
+Dayforth School|IL,Cook,41.974,-87.655,s
+Daygo Cemetery|MS,Tunica,34.568,-90.344,g
+Dayhoff School|MT,Rosebud,46.788,-106.174,sx
+Dayhoit School|KY,Harlan,36.840,-83.374,sx
+Dayhuff Meauwataka Cemetery|MI,Wexford,44.352,-85.555,g
+Daykin|NE,Jefferson,40.323,-97.297,
+Daykin Public Library|NE,Jefferson,40.322,-97.299,
+Daykin Volunteer Fire and Rescue|NE,Jefferson,40.322,-97.299,
+Daylesford Abbey Cemetery|PA,Chester,40.030,-75.485,g
+Daylesford Station|PA,Chester,40.043,-75.461,
+Daylight Bay|LA,Plaquemines,29.649,-89.741,l
+Daylight Hill|WI,Juneau,43.725,-90.202,m
+Daylight Lake|KY,Hopkins,37.218,-87.665,l
+Daylight Lead Diggings|MO,Washington,37.841,-90.948,n
+Daylight Pass|CA,Inyo,36.789,-116.932,w
+Daylight Stock Farm|WI,Richland,43.460,-90.288,
+Daylight Twilight High School|NJ,Mercer,40.233,-74.782,s
+Daylight Twilight High School South Ward|NJ,Mercer,40.202,-74.748,s
+Daylis Stadium|MT,Yellowstone,45.785,-108.524,p
+Daylite Pit Mine|WY,Park,43.022,-110.123,n
+Daylo|NC,Wilkes,36.285,-81.309,
+Daymar College|KY,Jefferson,38.182,-85.627,s
+Daymark Island|GA,Chatham,32.032,-80.888,i
+Daymond Pond|ME,Somerset,45.695,-70.270,l
+Daynes Lake|UT,Duchesne,40.668,-110.764,l
+Dayor Sports Field|CA,Sacramento,38.490,-121.432,p
+Days|WY,Carbon,41.359,-106.734,
+Days Bridge|VA,Spotsylvania,38.148,-77.893,r
+Days Cemetery|KY,Leslie,37.136,-83.259,g;MS,Yazoo,32.679,-90.266,g;TN,Claiborne,36.385,-83.559,g
+Days Chapel|LA,East Feliciana,30.887,-90.886,c;TN,Claiborne,36.528,-83.936,c;TN,Houston,36.308,-87.948,cx;TX,Anderson,31.659,-95.515,c
+Days Cove|MD,Baltimore,39.395,-76.369,b;ME,Knox,44.056,-68.829,b;ME,Lincoln,44.028,-69.530,b
+Days Cove Pit|MD,Baltimore,39.397,-76.389,n
+Days Creek|MA,Essex,42.571,-70.771,b
+Days Creek Charter School|OR,Douglas,42.970,-123.166,s
+Days Creek Fire Department|OR,Douglas,42.969,-123.163,
+Days Crossroads|AL,Shelby,33.357,-86.551,
+Days Crossroads Baptist Church|TN,Macon,36.511,-85.987,c
+Days End Farm Horse Rescue|MD,Howard,39.335,-77.078,
+Days Ferry|KY,Robertson,38.452,-84.055,x
+Days Ferry Historic District|ME,Sagadahoc,43.948,-69.808,p
+Days Gap|NC,Watauga,36.171,-81.605,w;NC,Wilkes,36.108,-81.527,w;TN,Greene,36.270,-83.022,w
+Days Gap Drift Mine|AL,Walker,33.704,-87.394,n
+Days Head|ME,Washington,44.707,-67.396,m
+Days Island|MD,Baltimore,39.400,-76.363,i;WA,Pierce,47.241,-122.563,i
+Days Lake|AL,Chambers,33.005,-85.333,l;AR,Faulkner,35.115,-92.420,l;GA,Troup,33.062,-84.949,l;MN,Stearns,45.356,-94.308,l;TX,Leon,31.447,-96.107,l
+Days Lake Dam|AR,Faulkner,35.115,-92.418,d;GA,Monroe,33.062,-84.948,d
+Days Mill|AL,Barbour,31.630,-85.730,x;KY,Fleming,38.268,-83.736,;KY,Robertson,38.449,-84.067,x;MS,Monroe,33.829,-88.513,x;WV,Randolph,38.904,-79.493,x
+Days Mill Church|TN,Claiborne,36.378,-83.552,cx
+Days Park|NY,Erie,42.899,-78.881,p
+Days Pass|CA,Stanislaus,37.258,-121.279,w
+Days Point|MD,Harford,39.329,-76.298,;ME,Knox,44.056,-68.826,;NJ,Hudson,40.773,-74.010,;VA,Isle of Wight,37.017,-76.577,
+Days Reservoir|WY,Fremont,43.288,-107.728,l
+Days Roundtop|PA,Lycoming,41.388,-76.787,m
+Days School|GA,Burke,32.994,-82.040,sx;NY,St. Lawrence,44.398,-75.314,s;OH,Monroe,39.793,-81.293,sx
+Days Stage Station|MT,Deer Lodge,46.142,-112.984,x
+Days Station|GA,Oglethorpe,33.830,-83.172,x
+Days Store|TN,Claiborne,36.443,-83.687,x
+Dayspring Assembly of God|NY,Ulster,42.050,-73.960,c
+Dayspring Assembly of God Church|IA,Wright,42.844,-93.626,c
+Dayspring Baptist Church|AL,Mobile,30.645,-88.210,c;FL,Duval,30.437,-81.738,c;KY,Jefferson,38.238,-85.767,c;TN,Hamilton,35.048,-85.158,c
+Dayspring Chapel|TX,Travis,30.320,-97.719,c
+Dayspring Christian Academy|MD,Baltimore,39.414,-76.658,s;NY,Erie,42.926,-78.814,s;VA,Montgomery,37.231,-80.407,s
+Dayspring Christian Center|IL,Cook,41.694,-87.621,c;PA,Westmoreland,40.603,-79.745,c
+Dayspring Christian Fellowship Church|CA,Kern,35.351,-119.011,c;CA,San Diego,32.754,-117.062,c
+Dayspring Christian School|MA,Bristol,41.906,-71.356,s
+Dayspring Community Church|FL,Volusia,29.013,-81.324,c;MD,Prince George's,38.965,-76.850,c
+Dayspring Foursquare Church|CA,San Luis Obispo,35.627,-120.694,c
+Dayspring Haven Camp|IA,Boone,42.044,-93.971,
+Dayspring International Church|VA,Virginia Beach (city),36.856,-75.994,c
+Dayspring Mennonite Church|VA,Fauquier,38.599,-77.730,c
+Dayspring Ministries|CA,Sacramento,38.650,-121.476,c
+Dayspring Missionary Baptist Church|FL,Alachua,29.659,-82.299,c
+Dayspring United Methodist Church|AZ,Maricopa,33.349,-111.916,c
+Dayspring Waldorf School|FL,Alachua,29.668,-82.297,s
+Daystar Christian Academy|MI,Osceola,43.872,-85.245,s
+Daystar Community Church|OK,Cleveland,35.343,-97.495,c
+Daystar Living Church|MI,Ottawa,42.801,-86.053,c
+Daystar Private School of Orange County|FL,Orange,28.510,-81.418,s
+Daystar Strip|GA,Pierce,31.376,-82.128,a
+Daystar Worship Center|FL,Marion,29.127,-82.035,c
+Daystar at Westwood Retirement Village|WA,King,47.520,-122.367,
+Daysville Baptist Church|TN,Cumberland,35.890,-84.772,c
+Daysville Cemetery|IL,Ogle,41.974,-89.318,g;NY,Oswego,43.536,-76.198,g
+Daysville School|TN,Cumberland,35.895,-84.766,sx
+Dayton|IA,Webster,42.259,-94.068,x;KS,Bourbon,37.957,-94.859,x;KS,Shawnee,38.978,-95.596,x;SD,Marshall,45.851,-97.905,x
+Dayton Airport|WA,Columbia,46.379,-117.947,ax
+Dayton Army Air Field|OH,Montgomery,39.900,-84.213,x
+Dayton Art Institute|OH,Montgomery,39.766,-84.201,s
+Dayton Avenue Baptist Church|IL,Peoria,40.732,-89.571,c;OH,Greene,39.693,-83.954,c
+Dayton Avenue Presbyterian Church|MN,Ramsey,44.948,-93.122,c
+Dayton Aviation Heritage National Historical Park|OH,Greene,39.804,-84.064,p
+Dayton Baptist Temple|OH,Montgomery,39.750,-84.141,c
+Dayton Bend Church|NC,Yancey,36.004,-82.233,c
+Dayton Bible Way Church|OH,Montgomery,39.764,-84.151,c
+Dayton Boat Landing|OR,Yamhill,45.222,-123.070,;OR,Yamhill,45.222,-123.070,p
+Dayton Boys Club|OH,Miami,40.088,-84.350,
+Dayton Branch Gowanda Central School|NY,Cattaraugus,42.417,-78.982,s
+Dayton Cabin|MT,Stillwater,45.319,-109.936,
+Dayton Canal Company Dam|TX,Liberty,29.964,-94.882,d
+Dayton Canal Company Lake|TX,Liberty,29.963,-94.882,l
+Dayton Cemetery|CA,Butte,39.652,-121.868,g;IA,Iowa,41.856,-92.176,g;IA,Webster,42.267,-94.075,g;ID,Franklin,42.108,-111.989,g;IL,Greene,39.237,-90.555,g;IL,Henry,41.488,-90.320,g;KS,Bourbon,37.957,-94.871,g;LA,LaSalle,31.630,-92.253,g;MD,Allegany,39.444,-78.957,g;MI,Berrien,41.784,-86.436,g;NV,Lyon,39.233,-119.596,g;VA,Rockingham,38.419,-78.941,g;WA,Columbia,46.316,-117.963,g;WI,Green Lake,43.797,-89.077,g;WV,Mineral,39.508,-78.865,g;WY,Sheridan,44.872,-107.268,g
+Dayton Center Business Park|OH,Montgomery,39.884,-84.183,
+Dayton Center Cemetery|MI,Tuscola,43.370,-83.283,g
+Dayton Center Church|MI,Tuscola,43.368,-83.279,c
+Dayton Center Wesleyan Church|MI,Newaygo,43.521,-85.979,c
+Dayton Children's Medical Center|OH,Montgomery,39.774,-84.168,h
+Dayton Christian School|OH,Montgomery,39.752,-84.181,s
+Dayton Church of God|KY,Campbell,39.114,-84.460,c
+Dayton City Hall|KY,Campbell,39.112,-84.474,;MN,Hennepin,45.200,-93.434,;OR,Yamhill,45.220,-123.077,;TN,Rhea,35.494,-85.015,;TX,Liberty,30.046,-94.888,
+Dayton City Library|IA,Webster,42.262,-94.071,
+Dayton City Park|TX,Liberty,30.053,-94.890,p
+Dayton Complex|NV,Clark,36.102,-115.142,
+Dayton Consolidated Mill|NV,Lyon,39.264,-119.640,
+Dayton Consolidated School|ME,York,43.545,-70.593,s
+Dayton Corners Cemetery|WI,Richland,43.333,-90.465,g
+Dayton Corners Church|WI,Richland,43.334,-90.465,c
+Dayton Correction Farm|OH,Montgomery,39.727,-84.257,
+Dayton Correctional Institution|OH,Montgomery,39.729,-84.257,
+Dayton Country Club|IA,Webster,42.261,-94.069,;OH,Montgomery,39.726,-84.188,
+Dayton Cove|NC,Clay,34.994,-83.808,b
+Dayton Dam|IL,LaSalle,41.390,-88.787,d;PA,Centre,40.862,-78.117,d
+Dayton District Volunteer Fire Company Station 30|PA,Armstrong,40.879,-79.243,
+Dayton Early College Academy|OH,Montgomery,39.739,-84.183,s
+Dayton Elementary School|CA,Alameda,37.688,-122.157,s;IN,Tippecanoe,40.377,-86.768,s;MN,Hennepin,45.200,-93.434,s;NV,Lyon,39.238,-119.580,s;PA,Armstrong,40.882,-79.236,s;VA,Rockingham,38.417,-78.941,s;WA,Columbia,46.317,-117.975,s
+Dayton Ferry|OH,Hamilton,39.118,-84.476,x
+Dayton Fire Department|TX,Liberty,30.058,-94.900,
+Dayton Fire Department Station 1|MN,Hennepin,45.243,-93.516,;TN,Rhea,35.491,-85.016,
+Dayton Fire Department Station 10|OH,Montgomery,39.739,-84.215,
+Dayton Fire Department Station 11|OH,Montgomery,39.751,-84.188,
+Dayton Fire Department Station 12|OH,Montgomery,39.814,-84.133,
+Dayton Fire Department Station 13|OH,Montgomery,39.755,-84.224,
+Dayton Fire Department Station 14|OH,Montgomery,39.785,-84.211,
+Dayton Fire Department Station 15|OH,Montgomery,39.739,-84.154,
+Dayton Fire Department Station 16|OH,Montgomery,39.784,-84.252,
+Dayton Fire Department Station 17|OH,Montgomery,39.749,-84.254,
+Dayton Fire Department Station 18|OH,Montgomery,39.762,-84.139,
+Dayton Fire Department Station 2|MN,Hennepin,45.199,-93.437,;OH,Montgomery,39.762,-84.178,
+Dayton Fire Department Station 4 and Headquaters|OH,Montgomery,39.764,-84.193,
+Dayton Fire Department Station 8|OH,Montgomery,39.784,-84.166,
+Dayton Fire District|OR,Yamhill,45.217,-123.082,
+Dayton Fire Training Center|OH,Montgomery,39.779,-84.144,
+Dayton Four Square Gospel Church|MD,Howard,39.238,-76.985,c
+Dayton General Hospital|WA,Columbia,46.312,-117.970,h
+Dayton Glade Run Cemetery|PA,Armstrong,40.871,-79.234,g
+Dayton Golf and Country Club|TN,Rhea,35.553,-84.972,
+Dayton Grade School|OR,Yamhill,45.218,-123.077,s
+Dayton Hall|IL,Winnebago,42.270,-89.015,;SD,Davison,43.697,-98.032,
+Dayton Harris Grave Monument|CA,Inyo,36.207,-116.870,g
+Dayton Harris Gravity Station|CA,Inyo,36.207,-116.870,
+Dayton Heights Elementary School|CA,Los Angeles,34.082,-118.288,s
+Dayton High School|KY,Campbell,39.117,-84.471,s;NV,Lyon,39.239,-119.573,s;OR,Yamhill,45.216,-123.085,s;PA,Armstrong,40.882,-79.240,s;WA,Columbia,46.316,-117.974,s
+Dayton Historic District|VA,Rockingham,38.416,-78.942,p
+Dayton Hollow Dam|MN,Otter Tail,46.231,-96.118,d
+Dayton Hollow Reservoir|MN,Otter Tail,46.247,-96.122,l
+Dayton Intermediate School|NV,Lyon,39.239,-119.576,s
+Dayton International Airport Fire Department|OH,Montgomery,39.902,-84.216,
+Dayton Iron Mine|NV,Lyon,39.369,-119.451,n
+Dayton Island|ME,Hancock,45.084,-68.153,i;NY,Suffolk,41.026,-72.183,i
+Dayton Junior High School|OR,Yamhill,45.216,-123.085,s
+Dayton Knob|WV,Grant,38.969,-79.229,m
+Dayton Lake|MI,Berrien,41.797,-86.433,l
+Dayton Lake Estates|TX,Liberty,30.153,-94.845,l
+Dayton Landing County Park|OR,Yamhill,45.231,-123.053,p
+Dayton Lumber Company Mill Dam|WA,Columbia,46.287,-118.104,d
+Dayton Lumber Company Mill Pond|WA,Columbia,46.286,-118.104,l
+Dayton Mall Shopping Center|OH,Montgomery,39.633,-84.221,
+Dayton Masonic College|TN,Rhea,35.487,-85.026,sx
+Dayton Meadowbrook Country Club|OH,Montgomery,39.838,-84.297,
+Dayton Memorial Library|CO,Denver,39.788,-105.033,
+Dayton Memorial Park Cemetery|OH,Montgomery,39.849,-84.203,g
+Dayton Mine|NV,Lyon,39.258,-119.637,n
+Dayton Motor Car Company Historic District|OH,Montgomery,39.761,-84.180,p
+Dayton Municipal Court|OH,Montgomery,39.759,-84.197,
+Dayton Municipal Courthouse|OR,Yamhill,45.220,-123.077,
+Dayton Municipal Park|TN,Rhea,35.492,-85.004,p
+Dayton Museum of Natural History|OH,Montgomery,39.790,-84.202,
+Dayton National Cemetery|OH,Montgomery,39.747,-84.258,g
+Dayton New Covenant Church|OH,Montgomery,39.757,-84.144,c
+Dayton Number 3 Mine|TN,Sequatchie,35.332,-85.306,n
+Dayton Number 4 Mine|TN,Sequatchie,35.348,-85.257,n
+Dayton Nurseries|OH,Summit,41.044,-81.636,
+Dayton Oaks Elementary School|MD,Howard,39.241,-76.984,s
+Dayton Park|IA,Warren,41.367,-93.552,p;MI,Genesee,43.031,-83.680,p;WV,Barbour,39.143,-80.038,p
+Dayton Peak|WA,Mason,47.190,-123.224,m
+Dayton Placer Mine|NV,Lyon,39.238,-119.589,n
+Dayton Playground|CA,Alameda,37.687,-122.157,p
+Dayton Plaza Shopping Center|TN,Hamilton,35.115,-85.294,;TN,Rhea,35.483,-85.023,
+Dayton Police Department|IA,Webster,42.261,-94.071,;IN,Tippecanoe,40.374,-86.781,;KY,Campbell,39.112,-84.474,;MN,Hennepin,45.204,-93.486,;OH,Montgomery,39.759,-84.198,;TN,Rhea,35.492,-85.015,;TX,Liberty,30.057,-94.899,;VA,Rockingham,38.413,-78.943,;VA,Rockingham,38.694,-79.577,
+Dayton Police Department Central Patrol Operations Division|OH,Montgomery,39.765,-84.208,
+Dayton Police Department East Patrol Operations Division|OH,Montgomery,39.739,-84.154,
+Dayton Police Department West Patrol Operations Division|OH,Montgomery,39.750,-84.207,
+Dayton Pond|CT,New Haven,41.409,-72.802,l
+Dayton Power and Light - Killen Electric Generating Station Fire Department|OH,Adams,38.693,-83.480,
+Dayton Power and Light Rescue Squad|OH,Adams,38.642,-83.692,
+Dayton Presbyterian Church|MT,Lake,47.866,-114.275,c
+Dayton Public Library|OH,Montgomery,39.761,-84.188,;TN,Rhea,35.491,-85.016,
+Dayton Public Works|OR,Yamhill,45.220,-123.077,
+Dayton Railroad Depot|WA,Columbia,46.322,-117.987,
+Dayton Railroad Station|KY,Campbell,39.112,-84.470,x
+Dayton Rescue Squad|IA,Webster,42.260,-94.070,
+Dayton Reservoir|TN,Rhea,35.543,-85.030,l;WY,Campbell,44.020,-105.603,l
+Dayton School|IL,Clay,38.716,-88.601,sx;IL,St. Clair,38.416,-90.123,sx;KS,Bourbon,37.957,-94.861,sx;MD,Howard,39.232,-76.993,sx;MI,Van Buren,42.303,-85.908,s;MO,Cass,38.485,-94.195,sx;MT,Lake,47.866,-114.280,s;SC,Pickens,34.796,-82.564,sx;SC,Pickens,34.822,-82.558,s
+Dayton Sewage Treatment Lagoons|OR,Yamhill,45.225,-123.070,
+Dayton Siding|ID,Franklin,42.128,-111.978,
+Dayton Speedway|OH,Montgomery,39.724,-84.256,
+Dayton Stadium|TX,Liberty,30.041,-94.888,p
+Dayton State Hospital|OH,Montgomery,39.738,-84.161,h
+Dayton State Hospital Farm|OH,Montgomery,39.718,-84.111,
+Dayton State Park|NV,Lyon,39.249,-119.589,p
+Dayton Station|MI,Berrien,41.798,-86.440,;NV,Lyon,39.237,-119.590,x;OR,Yamhill,45.235,-123.068,
+Dayton Street Baptist Mission|OH,Butler,39.398,-84.547,c
+Dayton Street Elementary School|NJ,Essex,40.695,-74.202,s
+Dayton Street Historic District|OH,Hamilton,39.118,-84.529,p
+Dayton Sugarcreek Office Park|OH,Greene,39.649,-84.105,
+Dayton Terra-Cotta Historic District|OH,Montgomery,39.756,-84.193,p
+Dayton Town Hall|ND,Nelson,47.774,-98.439,
+Dayton Towne Plaza Shopping Center|OH,Montgomery,39.820,-84.200,
+Dayton Transportation Center Heliport|OH,Montgomery,39.758,-84.192,a
+Dayton United Methodist Church|AL,Marengo,32.346,-87.639,c
+Dayton Valley Airpark|NV,Lyon,39.236,-119.555,a
+Dayton Valley Cemetery|IA,Cedar,41.932,-91.021,g
+Dayton Veterans Affairs Medical Center|OH,Montgomery,39.743,-84.265,h
+Dayton View Branch Library|OH,Montgomery,39.778,-84.219,
+Dayton View Church of the Nazarene|OH,Montgomery,39.763,-84.214,c
+Dayton View Historic District|OH,Montgomery,39.769,-84.213,p
+Dayton View Park|OH,Montgomery,39.765,-84.216,p
+Dayton Volunteer Fire Department|NY,Cattaraugus,42.417,-78.978,
+Dayton Volunteer Fire and Rescue Department|WY,Sheridan,44.874,-107.261,
+Dayton Wastewater Treatment Plant|OH,Montgomery,39.722,-84.234,
+Dayton Water Treatment Plant|OR,Yamhill,45.212,-123.091,
+Dayton Water Works|OH,Montgomery,39.770,-84.171,
+Dayton and Columbia County Fairgrounds|WA,Columbia,46.317,-117.994,
+Dayton's Bluff Recreational Area|MN,Ramsey,44.955,-93.067,p
+Dayton-Campbell Historic District|OH,Butler,39.399,-84.551,p
+Dayton-Phillipsburg Airport|OH,Montgomery,39.908,-84.401,a
+Dayton-Wright Brothers Airport|OH,Montgomery,39.591,-84.228,a
+Daytona Beach Baptist Church|FL,Volusia,29.214,-81.034,c
+Daytona Beach Bethune Point Wastwater Treatment Plant|FL,Volusia,29.197,-81.008,
+Daytona Beach Church of Christ|FL,Volusia,29.246,-81.033,c
+Daytona Beach Community College|FL,Volusia,29.202,-81.051,s
+Daytona Beach Community College - Mary Karl Memorial Library|FL,Volusia,29.210,-81.146,
+Daytona Beach Drive-In Christian Church|FL,Volusia,29.231,-81.009,c
+Daytona Beach Fire Department Station 1|FL,Volusia,29.208,-81.017,
+Daytona Beach Fire Department Station 2|FL,Volusia,29.203,-80.999,
+Daytona Beach Fire Department Station 3|FL,Volusia,29.240,-81.021,
+Daytona Beach Fire Department Station 4|FL,Volusia,29.211,-81.068,
+Daytona Beach Fire Department Station 5|FL,Volusia,29.216,-81.046,
+Daytona Beach Fire Department Station 6|FL,Volusia,29.164,-81.058,
+Daytona Beach General Hospital|FL,Volusia,29.247,-81.043,h
+Daytona Beach Golf and Country Club|FL,Charlotte,26.925,-82.308,
+Daytona Beach International Airport|FL,Volusia,29.185,-81.061,a
+Daytona Beach Outlet Mall|FL,Volusia,28.979,-80.910,
+Daytona Beach Police Department|FL,Volusia,29.201,-81.038,;FL,Volusia,29.212,-81.087,
+Daytona Beach Police Department - Beachside Precinct|FL,Volusia,29.224,-81.010,
+Daytona Beach Regional Service Center|FL,Volusia,29.214,-81.023,
+Daytona Beach Shores Department of Public Safety Fire Station|FL,Volusia,29.166,-80.978,
+Daytona Beach Shores Police Department|FL,Volusia,29.166,-80.977,
+Daytona Christian Church|FL,Volusia,29.229,-81.014,c
+Daytona City Church|FL,Volusia,29.213,-81.022,c
+Daytona Country Club|MN,Hennepin,45.221,-93.499,
+Daytona Deliverence Church of God|FL,Volusia,29.215,-81.033,c
+Daytona International Speedway|FL,Volusia,29.186,-81.069,
+Daytona Mall|FL,Volusia,29.204,-81.042,;FL,Volusia,29.205,-81.042,
+Daytona Marina|FL,Volusia,29.201,-81.013,u
+Daytona Memorial Park|FL,Volusia,29.186,-81.039,g
+Daytona Middle School|AZ,Mohave,34.473,-114.321,s
+Daytons Bluff Achievement Plus Elementary School|MN,Ramsey,44.955,-93.066,s
+Daytons Bluff Elementary School|MN,Ramsey,44.955,-93.067,s
+Daytonville Mennonite Church|IA,Washington,41.475,-91.832,c
+Daytop Preparatory School|NJ,Morris,40.774,-74.614,s;NY,New York,40.753,-73.984,s
+Daytop School Campus|TX,Anderson,31.747,-95.606,s
+Daytop Village|NY,New York,40.753,-73.984,
+Daytown School|PA,Crawford,41.770,-79.709,s
+Dayville Cemetery|OR,Grant,44.483,-119.575,g
+Dayville City Hall|OR,Grant,44.467,-119.534,
+Dayville Fire Department|OR,Grant,44.468,-119.536,
+Dayville Fire Department Station 63|CT,Windham,41.846,-71.887,
+Dayville Historic District|CT,Windham,41.846,-71.886,p
+Dayville Library|OR,Grant,44.467,-119.534,
+Dayville Pond|CT,Windham,41.851,-71.891,l
+Dayville Public Works Department Office|OR,Grant,44.467,-119.534,
+Dayville School|OR,Grant,44.467,-119.538,s
+Dayville Sewage Treatment|OR,Grant,44.463,-119.512,

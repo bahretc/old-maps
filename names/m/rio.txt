@@ -1,0 +1,288 @@
+Rio|KS,Ford,37.581,-99.567,x;NY,Orange,41.484,-74.738,;VA,Albemarle,38.065,-78.464,
+Rio Algom Lower Tailings Pond|UT,San Juan,38.267,-109.288,l
+Rio Algom Lower Tailings Pond Dam|UT,San Juan,38.267,-109.289,d
+Rio Algom Upper Tailings Pond|UT,San Juan,38.266,-109.282,l
+Rio Algom Upper Tailings Pond Dam|UT,San Juan,38.267,-109.283,d
+Rio Alto Gun Club|CA,Monterey,36.271,-121.452,
+Rio Altura Elementary School|CA,Stanislaus,37.735,-120.953,s
+Rio Americano High School|CA,Sacramento,38.578,-121.357,s
+Rio Arriba County Courthouse|NM,Rio Arriba,36.700,-106.550,
+Rio Arriba County Sheriff's Office Espanola|NM,Rio Arriba,36.009,-106.101,
+Rio Arriba County Sheriff's Office Tierra Amarilla|NM,Rio Arriba,36.699,-106.552,
+Rio Baptist Cemetery|IL,Knox,41.086,-90.390,g
+Rio Baranca Valle Campground|CA,San Bernardino,34.287,-117.361,
+Rio Blanco County Detention Center|CO,Rio Blanco,40.038,-107.912,
+Rio Blanco County Sheriff's Office|CO,Rio Blanco,40.039,-107.912,
+Rio Blanco Dairy|CA,Tulare,36.134,-119.458,
+Rio Blanco Heliport|CO,Rio Blanco,39.700,-107.951,a
+Rio Blanco Lake|CO,Rio Blanco,40.088,-108.208,l
+Rio Blanco Mine|CO,Rio Blanco,39.731,-107.936,n
+Rio Bosque Park|TX,El Paso,31.643,-106.309,p
+Rio Bosque Wetlands Park Trails|TX,El Paso,31.635,-106.308,t
+Rio Bravo Airport|CA,Kern,35.406,-118.854,ax
+Rio Bravo City Hall|TX,Webb,27.365,-99.489,
+Rio Bravo Equestrian Center|CA,Kern,35.424,-118.836,
+Rio Bravo Fire Department|TX,Webb,27.365,-99.474,
+Rio Bravo Middle School|TX,El Paso,31.715,-106.357,s
+Rio Bravo Pumping Station|CA,Kern,35.328,-119.244,
+Rio Bravo Ranch|CA,Kern,35.426,-118.840,
+Rio Bravo Ranch Golf and Tennis Club|CA,Kern,35.409,-118.834,
+Rio Bravo State Park|NM,Bernalillo,35.017,-106.681,p
+Rio Bravo-Greeley Elementary School|CA,Kern,35.420,-119.253,s
+Rio Capulin Trail|NM,Santa Fe,35.888,-105.764,t
+Rio Cazadero Continuation High School|CA,Sacramento,38.470,-121.433,s
+Rio Cemetery|IL,Knox,41.111,-90.398,g
+Rio Chama Valley Gravels|NM,Rio Arriba,36.273,-106.481,n
+Rio Chama Wild and Scenic River|NM,Rio Arriba,36.430,-106.705,p
+Rio Chama Wilderness Study Area|NM,Rio Arriba,36.500,-106.730,p
+Rio Chiquito Picnic Area|NM,Taos,36.312,-105.405,
+Rio Colorado Elementary School|AZ,Yuma,32.499,-114.782,s
+Rio Concho Park|TX,Tom Green,31.462,-100.425,p
+Rio Costilla Ski Area|NM,Taos,36.859,-105.448,
+Rio Cosumnes Correctional Center|CA,Sacramento,38.306,-121.422,;CA,Sacramento,38.306,-121.423,
+Rio De Flag Trick Tank|AZ,Coconino,35.262,-111.358,l
+Rio De Los Pinos Campground|NM,Rio Arriba,36.955,-106.178,
+Rio De Vega Ranch|NM,San Miguel,35.668,-105.348,
+Rio Del Mar Beach|CA,Santa Cruz,36.964,-121.898,e
+Rio Del Mar Elementary School|CA,Santa Cruz,36.960,-121.877,s
+Rio Del Monte Mine|AZ,La Paz,33.712,-113.595,n
+Rio Dell Fire Protection District|CA,Humboldt,40.501,-124.107,
+Rio Dell Mine|AL,Blount,33.840,-86.749,n
+Rio Dell Police Department|CA,Humboldt,40.499,-124.107,
+Rio Dell Primary School|CA,Humboldt,40.502,-124.103,s
+Rio Elementary School|IL,Knox,41.110,-90.400,s;WI,Columbia,43.446,-89.246,s;WV,Hampshire,39.139,-78.670,sx
+Rio Felix Pit|NM,Chaves,33.100,-104.389,n
+Rio Felix Volunteer Fire Department|NM,Chaves,33.019,-105.158,
+Rio Feliz Bridge|NM,Chaves,33.115,-104.327,r
+Rio Fernando Fire Department Main Station|NM,Taos,36.374,-105.413,
+Rio Fernando Fire Department Substation|NM,Taos,36.380,-105.505,
+Rio Fire Department|IL,Knox,41.108,-90.397,;WI,Columbia,43.450,-89.246,
+Rio Frijoles Trail|NM,Santa Fe,35.900,-105.817,t
+Rio Frio Ranch|TX,Frio,28.957,-99.219,
+Rio Grand Volunteer Fire Station 72|NJ,Cape May,39.016,-74.878,
+Rio Grande Baptist Church|NM,Bernalillo,35.079,-106.648,c
+Rio Grande Bible Institute|TX,Hidalgo,26.260,-98.172,s
+Rio Grande Bridge|NM,Doña Ana,32.389,-106.813,r
+Rio Grande Bridge Historic Site|NM,Doña Ana,32.501,-106.928,r
+Rio Grande Campground|CO,Mineral,37.761,-107.013,
+Rio Grande Church|NC,Craven,35.207,-77.160,c
+Rio Grande City Fire Department|TX,Starr,26.377,-98.812,
+Rio Grande City Hall|TX,Starr,26.354,-98.772,
+Rio Grande City Municipal Airport|TX,Starr,26.424,-98.847,a
+Rio Grande City Police Department|TX,Starr,26.378,-98.817,
+Rio Grande College|OH,Gallia,38.882,-82.380,s
+Rio Grande County Jail|CO,Rio Grande,37.677,-106.350,
+Rio Grande Dam|CO,Hinsdale,37.721,-107.267,d
+Rio Grande Depot Historic Site|NM,Santa Fe,35.687,-105.938,
+Rio Grande Elementary School|NM,Valencia,34.667,-106.775,s;OH,Gallia,38.883,-82.377,s
+Rio Grande Estates Fire and Rescue Main Station|NM,Valencia,34.651,-106.735,
+Rio Grande Estates Fire and Rescue Teri Grande Substation|NM,Valencia,34.575,-106.664,
+Rio Grande Fire Department|OH,Gallia,38.883,-82.378,
+Rio Grande Forest Supervisors Office|CO,Rio Grande,37.583,-106.182,
+Rio Grande Gorge Bridge|NM,Taos,36.476,-105.733,r
+Rio Grande Gorge Historical Marker|NM,Taos,36.476,-105.733,p
+Rio Grande Gorge State Park|NM,Taos,36.305,-105.768,p
+Rio Grande High School|NM,Bernalillo,35.050,-106.694,s
+Rio Grande Hospital|CO,Rio Grande,37.674,-106.364,h
+Rio Grande Marine Institute|TX,Cameron,26.088,-97.503,s
+Rio Grande Mine|CO,Clear Creek,39.693,-105.706,n;CO,Eagle,39.902,-106.662,n;MT,Park,45.043,-110.606,n;NV,Pershing,40.620,-118.405,n
+Rio Grande National Forest|CO,Rio Grande,37.726,-106.613,o
+Rio Grande Nature Center State Park|NM,Bernalillo,35.131,-106.679,p
+Rio Grande Overlook|TX,Brewster,29.202,-102.975,
+Rio Grande Park|NM,Bernalillo,35.080,-106.666,p
+Rio Grande Placer District|NM,Taos,36.451,-105.726,n
+Rio Grande Presbyterian Church|NM,Bernalillo,35.155,-106.639,c
+Rio Grande Pyramid|CO,Hinsdale,37.680,-107.392,m
+Rio Grande Regional Hospital|TX,Hidalgo,26.186,-98.221,h
+Rio Grande Rehabilitation Hospital|TX,Hidalgo,26.192,-98.207,h
+Rio Grande Rescue Squad|NJ,Cape May,39.012,-74.867,
+Rio Grande Reservoir|CO,Hinsdale,37.729,-107.302,l;OH,Gallia,38.883,-82.390,l
+Rio Grande Reservoir Dam|OH,Gallia,38.883,-82.390,d
+Rio Grande Rift Historical Marker|NM,Cibola,35.037,-107.383,p;NM,Taos,36.550,-105.751,p
+Rio Grande Riverpark and Trail System|TX,El Paso,31.843,-106.593,t
+Rio Grande School|NM,Santa Fe,35.672,-105.939,s
+Rio Grande Shaft Mine|CO,Clear Creek,39.771,-105.539,n
+Rio Grande Sheriff's Office|CO,Rio Grande,37.676,-106.350,
+Rio Grande Southern Railroad Museum|CO,Montezuma,37.441,-108.503,
+Rio Grande State Center - South Texas Healthcare System|TX,Cameron,26.161,-97.707,h
+Rio Grande Valley Event Center|TX,Hidalgo,26.128,-98.226,p
+Rio Grande Valley Museum|TX,Cameron,26.208,-97.684,
+Rio Grande Valley State Park|NM,Bernalillo,35.077,-106.680,p
+Rio Grande Valley State Veterans Cemetery|TX,Hidalgo,26.186,-98.358,g
+Rio Grande Village|TX,Brewster,29.183,-102.961,
+Rio Grande Village Nature Trail|TX,Brewster,29.177,-102.952,t
+Rio Grande Village Police Department|OH,Gallia,38.885,-82.378,
+Rio Grande Wild River|NM,Taos,36.625,-105.696,
+Rio Grande Wild and Scenic River|TX,Brewster,29.662,-102.710,p
+Rio Grande Wild and Scenic River Visitor Center|NM,Taos,36.683,-105.674,
+Rio Grande Zoological Park|NM,Bernalillo,35.079,-106.664,
+Rio Granite Granite Quarry|CO,Rio Grande,37.680,-106.350,n
+Rio Hacienda Ranch Lake|TX,Maverick,29.052,-100.135,l
+Rio Hacienda Ranch Lake Dam|TX,Maverick,29.052,-100.134,d
+Rio Hill Shopping Center|VA,Albemarle,38.084,-78.473,
+Rio Hondo Bridge|NM,Lincoln,33.371,-105.226,r
+Rio Hondo City Hall|TX,Cameron,26.237,-97.584,
+Rio Hondo College|CA,Los Angeles,34.019,-118.034,s
+Rio Hondo Country Club|CA,Los Angeles,33.954,-118.145,
+Rio Hondo Elementary School|CA,Los Angeles,33.951,-118.139,s;CA,Los Angeles,34.104,-118.020,s;TX,Cameron,26.242,-97.580,s
+Rio Hondo Fire Department|TX,Cameron,26.236,-97.584,
+Rio Hondo High School|TX,Cameron,26.231,-97.568,s
+Rio Hondo Intermediate School|TX,Cameron,26.240,-97.581,s
+Rio Hondo Junior College|CA,Los Angeles,33.934,-118.073,s
+Rio Hondo Junior High School|TX,Cameron,26.236,-97.581,s
+Rio Hondo Memorial Hospital|CA,Los Angeles,33.964,-118.114,h
+Rio Hondo Mine|CA,San Bernardino,35.236,-116.825,n
+Rio Hondo Park|CA,Los Angeles,34.011,-118.092,p
+Rio Hondo Placer Group|NM,Taos,36.596,-105.470,n
+Rio Hondo Police Department|TX,Cameron,26.236,-97.584,
+Rio King Ranch|NV,Humboldt,41.766,-118.207,
+Rio Lado|CO,Montezuma,37.594,-108.134,x
+Rio Leche Dairy|NM,Curry,34.372,-103.137,
+Rio Linda Airport|CA,Sacramento,38.677,-121.445,a
+Rio Linda Central Park|CA,Sacramento,38.682,-121.446,p
+Rio Linda Community Center|CA,Sacramento,38.689,-121.447,
+Rio Linda Community United Methodist Church|CA,Sacramento,38.691,-121.452,c
+Rio Linda Elementary School|CA,Sacramento,38.690,-121.452,s
+Rio Linda High School|CA,Sacramento,38.683,-121.440,s
+Rio Linda Junior High School|CA,Sacramento,38.681,-121.442,s
+Rio Linda Neighborhood Library|CA,Sacramento,38.691,-121.451,
+Rio Linda Seventh Day Adventist Church|CA,Sacramento,38.704,-121.444,c
+Rio Lindo Adventist Academy|CA,Sonoma,38.627,-122.842,s
+Rio Lindo Elementary School|CA,Ventura,34.224,-119.166,s
+Rio Lindo Park|CA,Ventura,34.222,-119.171,p
+Rio Lucio Cemetery|NM,Taos,36.184,-105.706,g
+Rio Mall Shopping Center|GA,Fulton,33.771,-84.382,
+Rio Medina Airport|TX,Bexar,29.267,-98.467,ax
+Rio Medio Trail|NM,Mora,35.938,-105.686,t
+Rio Mesa High School|CA,Ventura,34.253,-119.144,s
+Rio Middle / High School|WI,Columbia,43.443,-89.234,s
+Rio Mills|VA,Albemarle,38.087,-78.468,x
+Rio Mimbres Baptist Church|NM,Grant,32.856,-107.980,c
+Rio Mimbres Country Club|NM,Luna,32.267,-107.732,
+Rio Molino Trail|NM,Santa Fe,35.958,-105.772,t
+Rio Mora National Wildlife Refuge and Conservation Area|NM,Mora,35.843,-105.068,p
+Rio Mount Dam|WA,Snohomish,48.203,-122.200,d
+Rio Nambe Trail|NM,Santa Fe,35.832,-105.821,t
+Rio Oso Park|CA,Orange,33.515,-117.671,p
+Rio Pecos Ranch|TX,Reeves,31.361,-103.053,
+Rio Pinar Country Club|FL,Volusia,29.257,-81.059,
+Rio Pinar Plaza Shopping Center|FL,Orange,28.537,-81.274,
+Rio Pinto Ranch Airport|TX,Kinney,29.237,-100.684,a
+Rio Plaza Elementary School|CA,Ventura,34.240,-119.158,s
+Rio Police Department|WI,Columbia,43.448,-89.239,
+Rio Puerco Bridge|NM,Socorro,34.410,-106.854,r
+Rio Puerco Campground|NM,Rio Arriba,36.101,-106.724,
+Rio Puerco Detention Dam Number 65|NM,Sandoval,35.630,-107.081,d
+Rio Puerco Detention Dam Number Eight|NM,Sandoval,36.048,-107.072,d
+Rio Puerco Detention Dam Number Four|NM,Sandoval,36.067,-107.112,d
+Rio Puerco Detention Dam Number Seven|NM,Sandoval,36.062,-107.034,d
+Rio Puerco Mine|NM,Sandoval,35.769,-106.992,n;NM,Sandoval,35.823,-106.970,n;NM,Sandoval,35.860,-106.983,n
+Rio Puerco Ranch|NM,Bernalillo,35.158,-106.938,
+Rio Puerco Trading Post|NM,Bernalillo,35.034,-106.939,
+Rio Quemado Falls|NM,Rio Arriba,35.984,-105.652,f
+Rio Rancho Community Christianity Church|NM,Sandoval,35.239,-106.667,c
+Rio Rancho Elementary|NM,Sandoval,35.249,-106.646,s
+Rio Rancho Estates Detention Basin Number Four Dam|NM,Sandoval,35.300,-106.609,d
+Rio Rancho Estates Detention Basin Number One Dam|NM,Sandoval,35.250,-106.601,d
+Rio Rancho Fire and Rescue Station 1|NM,Sandoval,35.241,-106.679,
+Rio Rancho Fire and Rescue Station 2|NM,Sandoval,35.283,-106.699,
+Rio Rancho Fire and Rescue Station 3|NM,Sandoval,35.286,-106.603,
+Rio Rancho Fire and Rescue Station 4|NM,Sandoval,35.225,-106.670,
+Rio Rancho Fire and Rescue Station 5|NM,Sandoval,35.344,-106.599,
+Rio Rancho Fire and Rescue Station Number 7|NM,Sandoval,35.268,-106.644,
+Rio Rancho Police Department|NM,Sandoval,35.241,-106.679,;NM,Sandoval,35.266,-106.634,
+Rio Rancho United Methodist Church|NM,Sandoval,35.239,-106.667,c
+Rio Real Elementary School|CA,Ventura,34.229,-119.160,s
+Rio Reservoir|NY,Sullivan,41.486,-74.761,l
+Rio Rico Airstrip|AZ,Santa Cruz,31.471,-111.010,ax
+Rio Rico Fire District Station 1|AZ,Santa Cruz,31.468,-110.982,
+Rio Rico Fire District Station 2|AZ,Santa Cruz,31.454,-110.986,
+Rio Rico Fire District Station 3|AZ,Santa Cruz,31.436,-110.935,
+Rio Rico High School|AZ,Santa Cruz,31.505,-111.019,s
+Rio Rico Landfill|AZ,Santa Cruz,31.518,-111.024,
+Rio Rico Resort and Country Club|AZ,Santa Cruz,31.468,-110.965,
+Rio Salado Community College|AZ,Maricopa,33.413,-111.976,s
+Rio Salado Detention Dam Number 18|NM,Sandoval,35.578,-106.997,d
+Rio Salado Golf Club|AZ,Maricopa,33.446,-111.915,
+Rio Salado Group|NM,Socorro,34.342,-107.086,n
+Rio Salado Industrial Recreation Park|AZ,Maricopa,33.414,-112.051,p
+Rio Salado North Detention Dam Number 46|NM,Sandoval,35.058,-107.007,d
+Rio Salado North Detention Dam Number Five|NM,Sandoval,35.497,-106.894,d
+Rio Salado North Detention Dam Number Seven|NM,Sandoval,35.503,-106.952,d
+Rio Salado Sand Dunes Historical Marker|NM,Socorro,34.273,-106.876,p
+Rio San Gabriel Elementary School|CA,Los Angeles,33.938,-118.112,s
+Rio San Gabriel Park|CA,Los Angeles,33.931,-118.109,p
+Rio School|NY,Orange,41.486,-74.739,sx
+Rio Seco Ball Field|CA,San Diego,32.850,-116.983,p
+Rio Seco Elementary School|CA,San Diego,32.851,-116.982,s
+Rio Seco School|CA,Butte,39.589,-121.679,sx
+Rio Sweetwater Plaza Shopping Center|CA,San Diego,32.659,-117.084,
+Rio Tank|AZ,Coconino,35.637,-112.161,l
+Rio Tierra Junior High School|CA,Sacramento,38.625,-121.481,s
+Rio Tierra Park|CA,Sacramento,38.625,-121.483,p
+Rio Tinto Mine|CO,Boulder,40.116,-105.388,n;NV,Elko,41.812,-115.981,n
+Rio Tinto Minerals - Boron Operations Emergency Medical Services|CA,Kern,35.034,-117.697,
+Rio Valle Recover center|NM,Santa Fe,35.687,-105.938,h
+Rio Valley Emergency Medical Service|TX,Hidalgo,26.171,-97.963,
+Rio Valley Park|IA,Polk,41.607,-93.763,p
+Rio Verde Community Church|AZ,Maricopa,33.718,-111.673,c
+Rio Verde Country Club Golf Course|AZ,Maricopa,33.718,-111.677,
+Rio Verde Estate|AZ,Maricopa,33.724,-111.683,
+Rio Verde Memorial Gardens|AZ,Maricopa,33.718,-111.672,g
+Rio Vista|NV,Lyon,39.079,-118.939,x
+Rio Vista Assembly of God Church|CA,Solano,38.165,-121.701,c
+Rio Vista Baptist Center|AZ,Maricopa,33.393,-112.051,c
+Rio Vista Baptist Church|LA,Jefferson,29.963,-90.166,c
+Rio Vista Bridge|CA,Sacramento,38.158,-121.682,r
+Rio Vista Campsite|TX,Brewster,29.118,-103.502,
+Rio Vista Catholic Cemetery|CA,Solano,38.161,-121.698,g
+Rio Vista Cemetery|CA,Solano,38.164,-121.700,g
+Rio Vista Church of the Nazarene|NM,Bernalillo,35.155,-106.640,c
+Rio Vista City Hall|CA,Solano,38.155,-121.690,
+Rio Vista Civic Center|TX,Johnson,32.232,-97.380,
+Rio Vista Continuation High School|CA,Riverside,34.003,-117.472,s
+Rio Vista Dam|ID,Valley,44.917,-116.094,d
+Rio Vista Elementary School|AZ,Maricopa,33.471,-112.280,s;AZ,Pima,32.284,-110.951,s;CA,Contra Costa,38.033,-121.975,s;CA,Los Angeles,33.990,-118.095,s;CA,Los Angeles,34.084,-118.040,s;CA,Los Angeles,34.147,-118.368,s;CA,Los Angeles,34.426,-118.493,s;CA,Orange,33.844,-117.871,s;CA,San Bernardino,34.126,-117.331,s;NM,San Juan,36.713,-107.984,s;TX,Johnson,32.227,-97.371,s;TX,Tom Green,31.433,-100.441,s
+Rio Vista Farm Historic District|TX,El Paso,31.663,-106.267,
+Rio Vista Farms|TX,Bexar,29.340,-98.743,
+Rio Vista Fire Department|CA,Solano,38.158,-121.693,
+Rio Vista Golf Course|FL,Volusia,29.257,-81.060,
+Rio Vista High School|CA,Solano,38.155,-121.698,s
+Rio Vista Hills Airport|AZ,Maricopa,33.951,-112.687,a
+Rio Vista Mine|AZ,La Paz,34.178,-114.201,n
+Rio Vista Municipal Airport|CA,Solano,38.193,-121.703,a
+Rio Vista Museum|CA,Solano,38.156,-121.691,
+Rio Vista Park|CA,Orange,33.843,-117.868,p;CA,San Bernardino,34.122,-117.330,p;FL,Pinellas,27.844,-82.633,p;TX,Hays,29.878,-97.935,p;TX,Tom Green,31.433,-100.439,p
+Rio Vista Plaza Shopping Center|CA,Imperial,32.982,-115.548,
+Rio Vista Police Department|CA,Solano,38.170,-121.689,;TX,Johnson,32.235,-97.380,
+Rio Vista Public Library|CA,Solano,38.157,-121.692,
+Rio Vista Ranch Airport|TX,Val Verde,29.849,-100.982,a
+Rio Vista Recreation Center|AZ,Maricopa,33.615,-112.245,
+Rio Vista School|AZ,Maricopa,33.411,-112.069,s;FL,Pinellas,27.847,-82.630,s;TX,Tom Green,31.432,-100.440,s
+Rio Vista Volunteer Fire Department|TX,Johnson,32.232,-97.377,
+Rio West|NM,Sandoval,35.299,-106.598,c
+Rio de Flag Bridge|AZ,Coconino,35.184,-111.633,r
+Rio de Los Angeles State Park|CA,Los Angeles,34.100,-118.236,p
+Rio de Poder Iglesia Pentecostes Church|TX,Harris,29.862,-95.569,c
+Rio del Oso Ranger Station|NM,Rio Arriba,36.053,-106.348,
+Rio del Sol Continuation High School|CA,Sacramento,38.577,-121.356,sx
+Rio del Valle Elementary School|CA,Ventura,34.233,-119.154,s
+Rio en Medio Trail|NM,Santa Fe,35.816,-105.859,t
+Rio las Vacas Cabin|NM,Sandoval,35.978,-106.793,
+Rio las Vacas Campground|NM,Sandoval,35.997,-106.807,
+Rioll Cove|MD,Dorchester,38.541,-76.271,b
+Riomar Country Club|FL,Indian River,27.639,-80.356,
+Riordan Airport|MO,Cass,38.783,-94.367,a
+Riordan Cemetery|KY,Hart,37.226,-85.742,g
+Riordan Lake|ID,Valley,44.850,-115.439,l;MI,Chippewa,46.368,-84.462,l
+Riordan Mansion State Historic Park|AZ,Coconino,35.187,-111.660,p
+Riordan Overpass|AZ,Coconino,35.195,-111.738,
+Riordan Playground|MI,Wayne,42.406,-83.263,p
+Riordan Railroad Station|AZ,Coconino,35.197,-111.747,
+Riordan Ranch|NV,Elko,40.457,-115.598,
+Riordan School|NY,Onondaga,43.098,-76.140,s
+Riorden|NV,Nye,38.622,-115.045,
+Riordon Well Station|CT,Fairfield,41.130,-73.424,
+Rios Elementary School|CA,San Diego,32.841,-116.873,s
+Rios de Aqua Viva|KY,Jefferson,38.090,-85.686,c
+Río Grande del Norte National Monument|NM,Taos,36.818,-105.833,p

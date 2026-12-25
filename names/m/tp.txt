@@ -1,0 +1,19 @@
+T P Cannon Lake|TX,Rusk,32.213,-94.746,l
+T P Cannon Lake Dam|TX,Rusk,32.213,-94.745,d
+T P Lake|TX,Callahan,32.388,-99.376,l;TX,Stephens,32.731,-98.677,l;TX,Van Zandt,32.720,-95.975,l
+T P Tank|TX,Reeves,31.702,-103.923,l
+T P Windmill|TX,Reeves,31.697,-103.946,
+T P and L Dam|TX,Collin,33.203,-96.815,d
+T P and L Lake|TX,Collin,33.203,-96.815,l
+T Park|TX,Johnson,32.540,-97.331,p
+T Pendleton Ranch|NM,Hidalgo,31.366,-108.668,x
+T Pool|MI,Schoolcraft,46.224,-85.993,l
+T Potts Dam Number One|VA,Fluvanna,37.817,-78.441,d
+T Potts Dam Number Three|VA,Fluvanna,37.858,-78.423,d
+T Potts Dam Number Two|VA,Fluvanna,37.865,-78.428,d
+T Price Elementary School|TX,Hidalgo,26.169,-98.033,s
+T and P Hospital|TX,Harrison,32.548,-94.383,h
+T and P Lake|TX,Bowie,33.467,-94.448,l;TX,Jeff Davis,30.790,-103.845,l;TX,Jeff Davis,30.792,-103.862,l;TX,Red River,33.596,-94.940,l
+T and P Railroad Lake Dam|TX,Jeff Davis,30.792,-103.862,d
+TPC Stadium Golf Course|CA,Riverside,33.654,-116.264,
+TPC at Avenel Golf Course|MD,Montgomery,39.003,-77.204,

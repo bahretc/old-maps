@@ -1,0 +1,745 @@
+Grace|MT,Silver Bow,45.807,-112.330,x
+Grace A Covell Hall|CA,San Joaquin,37.981,-121.310,
+Grace A Dow Memorial Library|MI,Midland,43.626,-84.249,
+Grace A Dunn Middle School|NJ,Mercer,40.202,-74.742,s
+Grace Abbott Elementary School|NE,Douglas,41.271,-96.157,s
+Grace Academy|FL,Volusia,29.274,-81.094,s;MD,Washington,39.684,-77.757,s;OK,Oklahoma,35.418,-97.513,s;VA,Roanoke (city),37.265,-79.996,s;WA,Snohomish,48.073,-122.139,s
+Grace Adams Davis Memorial Playground|VA,Louisa,38.013,-77.907,p
+Grace African Methodist Episcopal Church|MD,Baltimore,39.275,-76.739,c;NJ,Burlington,40.149,-74.644,c;OH,Trumbull,41.225,-80.818,c
+Grace African Methodist Episcopal Zion Church|NY,Suffolk,40.770,-73.009,c
+Grace African Methodist Episocopal Zion Church|NC,Wake,35.781,-78.617,c
+Grace Alliance Church|MN,Washington,45.268,-92.978,c;NC,Davidson,35.770,-80.217,c;NY,Cattaraugus,42.100,-78.423,c
+Grace And Holy Innocents Episcopal Church|NY,Albany,42.664,-73.767,c
+Grace And Love Fellowship Church|CO,Arapahoe,39.738,-104.865,c
+Grace Anglican Church|AL,Baldwin,30.527,-87.887,c
+Grace Annex United Methodist Church|VA,Loudoun,39.133,-77.709,c
+Grace Apostolic Assembly|MI,Kent,42.856,-85.642,c
+Grace Apostolic Assembly Church|IL,Peoria,40.671,-89.643,c
+Grace Apostolic Bible Center|NM,Bernalillo,35.079,-106.648,c
+Grace Apostolic Church|IL,Cook,41.746,-87.553,c;MI,Oscoda,44.651,-84.148,c;MN,Hennepin,45.013,-93.240,c;NJ,Hudson,40.694,-74.092,c;OH,Franklin,40.025,-82.966,c;OH,Montgomery,39.760,-84.253,c;TN,Davidson,36.190,-86.764,c
+Grace Apostolic Pentecostal Church|IN,Marion,39.798,-86.143,c
+Grace Apostolic Tabernacle Church|MI,Van Buren,42.407,-86.197,c
+Grace Apostolic Temple|OK,Tulsa,36.232,-95.978,c
+Grace Arents Special Education School|VA,Richmond (city),37.538,-77.451,s
+Grace Armantrout Museum|TX,Live Oak,28.225,-98.148,
+Grace Assembly Church|CA,Los Angeles,33.959,-118.387,c;CA,San Diego,32.793,-117.095,c;IN,Harrison,38.420,-86.151,c;KS,Osage,38.745,-95.835,c;MD,Prince George's,38.746,-76.973,c;TX,Harris,29.724,-95.646,c
+Grace Assembly of God|AZ,Pinal,32.874,-111.756,c;NY,Putnam,41.394,-73.619,c
+Grace Assembly of God Church|AL,Mobile,30.792,-88.303,c;CA,Madera,36.971,-120.048,c;MN,Sherburne,45.393,-93.676,c;NY,Rockland,41.114,-74.046,c;OH,Montgomery,39.781,-84.253,c;OK,Oklahoma,35.410,-97.552,c;OK,Tulsa,36.180,-95.887,c;TX,Lubbock,33.518,-101.847,c;UT,Salt Lake,40.776,-111.928,c
+Grace Assembly of God Church of Kansas City|MO,Jackson,39.053,-94.574,c
+Grace Assembly of God Parker|AZ,La Paz,34.139,-114.290,c
+Grace Avenue Church|PA,Washington,40.173,-80.259,c
+Grace Avenue Park|NY,Nassau,40.790,-73.726,p
+Grace Avenue School|NY,Nassau,40.790,-73.720,s
+Grace B Luhrs University Elementary School|PA,Cumberland,40.060,-77.520,s
+Grace B Wilson School|NM,San Juan,36.734,-108.360,s
+Grace Balloch Memorial Library|SD,Lawrence,44.489,-103.861,
+Grace Baptist Academy|FL,Miami-Dade,25.671,-80.296,s;IA,Linn,42.018,-91.601,s;IN,Steuben,41.655,-85.028,s;NM,Cibola,35.170,-107.891,s;NM,San Juan,36.728,-108.219,s
+Grace Baptist Chapel|MS,Monroe,33.910,-88.561,c;NM,Bernalillo,35.131,-106.587,c;OH,Columbiana,40.621,-80.572,c
+Grace Baptist Christian Academy|MA,Bristol,41.913,-71.265,s
+Grace Baptist Christian School|MI,Otsego,45.027,-84.727,s;MI,Saginaw,43.455,-83.996,s;OH,Lorain,41.475,-82.132,s
+Grace Baptist Chruch|KS,Smith,39.782,-98.779,c
+Grace Baptist Church|AL,Baldwin,30.474,-87.684,c;AL,Calhoun,33.595,-85.816,c;AL,Chambers,32.758,-85.216,c;AL,Clarke,31.528,-87.892,c;AL,Covington,31.008,-86.329,c;AL,Cullman,34.063,-86.756,c;AL,Etowah,34.020,-86.024,c;AL,Fayette,33.708,-87.823,c;AL,Houston,31.234,-85.434,c;AL,Lauderdale,34.808,-87.642,c;AL,Madison,34.756,-86.613,c;AL,Mobile,30.726,-88.249,c;AL,Morgan,34.599,-86.971,c;AR,Cross,35.216,-90.789,c;AR,Jefferson,34.252,-92.063,c;AR,Ouachita,33.558,-92.854,c;AR,Pulaski,34.755,-92.245,c;AR,Washington,36.181,-94.150,c;AZ,Maricopa,33.458,-111.935,c;AZ,Pinal,32.894,-111.731,c;AZ,Yavapai,34.716,-112.454,c;CA,Alameda,37.577,-121.985,c;CA,Alameda,37.699,-122.117,c;CA,Alameda,37.862,-122.293,c;CA,Butte,39.500,-121.549,c;CA,Contra Costa,37.940,-122.350,c;CA,Humboldt,40.786,-124.168,c;CA,Imperial,32.791,-115.574,c;CA,Los Angeles,33.793,-118.272,c;CA,Los Angeles,33.927,-118.151,c;CA,Los Angeles,34.101,-118.060,c;CA,Napa,38.296,-122.290,c;CA,Riverside,33.721,-116.221,c;CA,Riverside,33.875,-117.524,cx;CA,Riverside,33.941,-117.428,c;CA,San Bernardino,34.161,-117.258,c;CA,San Bernardino,34.431,-117.324,c;CA,San Diego,32.747,-117.145,c;CA,San Luis Obispo,35.629,-120.677,c;CA,Santa Barbara,34.435,-119.784,c;CA,Santa Barbara,34.961,-120.437,c;CA,Santa Clara,37.339,-121.879,c;CA,Santa Cruz,36.989,-121.809,c;CA,Ventura,34.279,-119.276,c;CO,Montrose,38.480,-107.866,c;CT,Fairfield,41.105,-73.420,c;CT,Hartford,41.688,-72.925,c;CT,Hartford,41.865,-72.686,c;CT,Middlesex,41.325,-72.377,c;CT,New Haven,41.247,-73.040,c;CT,New Haven,41.518,-72.897,c;CT,New Haven,41.543,-72.811,c;DC,District of Columbia,38.884,-76.993,c;DE,New Castle,39.760,-75.522,c;DE,Sussex,38.649,-75.630,c;FL,Alachua,29.690,-82.419,c;FL,Bay,30.202,-85.653,c;FL,Broward,26.100,-80.175,c;FL,Citrus,28.972,-82.478,c;FL,Clay,29.955,-81.737,c;FL,Clay,30.069,-81.868,c;FL,Duval,30.313,-81.689,c;FL,Duval,30.478,-81.649,c;FL,Escambia,30.518,-87.265,c;FL,Hillsborough,27.967,-82.436,c;FL,Marion,29.047,-81.921,c;FL,Miami-Dade,25.468,-80.482,c;FL,Miami-Dade,25.764,-80.374,c;FL,Orange,28.539,-81.291,c;FL,Polk,28.035,-81.944,c;FL,Volusia,29.101,-81.040,c;GA,Coffee,31.517,-82.835,c;GA,McIntosh,31.370,-81.432,c;GA,Spalding,33.252,-84.278,c;IA,Adams,41.001,-94.737,c;IA,Black Hawk,42.458,-92.337,c;IA,Bremer,42.714,-92.475,c;IA,Carroll,42.062,-94.725,c;IA,Cherokee,42.758,-95.551,c;IA,Franklin,42.896,-93.219,c;IA,Hancock,42.996,-93.956,c;IA,Madison,41.337,-94.022,c;IA,Montgomery,41.019,-95.225,c;IA,Palo Alto,43.105,-94.686,c;IA,Polk,41.512,-93.628,c;IA,Shelby,41.661,-95.336,c;IA,Warren,41.184,-93.729,c;ID,Latah,46.734,-116.988,c;IL,Cook,42.068,-87.850,c;IL,DuPage,41.773,-88.017,c;IL,Grundy,41.398,-88.403,c;IL,Kankakee,41.103,-87.828,s;IL,LaSalle,41.324,-88.831,c;IL,Madison,38.705,-90.127,c;IL,McLean,40.502,-89.008,c;IL,Peoria,40.693,-89.604,c;IL,Rock Island,41.464,-90.455,c;IL,Shelby,39.627,-89.020,c;IL,Will,41.603,-88.051,c;IN,Hancock,39.846,-85.840,c;IN,Jefferson,38.766,-85.407,c;IN,Lake,41.547,-87.360,c;IN,Steuben,41.655,-85.028,c;KS,Dickinson,38.969,-97.019,c;KS,Harvey,37.955,-97.169,c;KS,Harvey,38.136,-97.428,c;KS,Johnson,38.835,-94.670,c;KS,Labette,37.194,-95.289,c;KS,Riley,39.196,-96.610,c;KS,Sedgwick,37.652,-97.357,c;KS,Shawnee,39.072,-95.637,c;KS,Washington,39.819,-97.054,c;KS,Wilson,37.431,-95.683,c;KY,Kenton,38.945,-84.543,c;KY,Pike,37.432,-82.487,c;KY,Warren,36.994,-86.508,c;LA,Caddo,32.433,-93.770,c;LA,Calcasieu,30.216,-93.366,c;LA,East Baton Rouge,30.443,-91.149,c;LA,East Baton Rouge,30.690,-91.147,c;LA,Jefferson,29.895,-90.091,c;LA,Lincoln,32.712,-92.657,c;LA,Orleans,29.964,-90.037,c;LA,St. Tammany,30.645,-90.134,c;MA,Hampden,42.036,-72.686,c;MA,Hampden,42.106,-72.587,c;MA,Middlesex,42.375,-71.593,c;MA,Middlesex,42.661,-71.584,c;MA,Norfolk,42.090,-71.405,c;MA,Worcester,42.193,-71.761,c;MA,Worcester,42.275,-71.708,c;MD,Allegany,39.650,-78.769,c;MD,Anne Arundel,39.157,-76.518,c;MD,Baltimore (city),39.327,-76.594,c;MD,Dorchester,38.635,-75.865,c;MD,Prince George's,38.989,-76.734,c;ME,Cumberland,43.717,-70.291,c;MI,Berrien,41.799,-86.664,c;MI,Genesee,43.009,-83.702,c;MI,Gladwin,43.983,-84.488,c;MI,Gogebic,46.473,-89.941,c;MI,Hillsdale,42.052,-84.416,c;MI,Jackson,42.380,-84.698,c;MI,Lapeer,43.058,-83.311,c;MI,Macomb,42.593,-83.065,c;MI,Midland,43.763,-84.585,c;MI,Monroe,41.985,-83.369,c;MI,Otsego,45.028,-84.727,c;MI,Saginaw,43.455,-83.996,c;MN,Blue Earth,44.188,-94.001,c;MN,Carlton,46.714,-92.449,c;MN,Carver,44.777,-93.684,c;MN,Mower,43.662,-92.974,c;MN,Pine,45.826,-92.968,c;MN,St. Louis,47.517,-92.535,c;MN,Steele,44.109,-93.225,c;MN,Waseca,44.067,-93.496,c;MN,Washington,45.058,-92.848,c;MO,Jackson,38.996,-94.565,c;MO,St. Louis,38.768,-90.319,c;MO,St. Louis,38.777,-90.183,c;MO,St. Louis (city),38.645,-90.210,c;MS,Harrison,30.547,-89.253,c;MT,Cascade,47.507,-111.245,c;MT,Deer Lodge,46.125,-112.949,c;MT,Flathead,48.196,-114.313,c;MT,Flathead,48.392,-114.334,c;MT,Missoula,46.839,-114.039,c;MT,Rosebud,45.901,-106.626,c;MT,Valley,48.394,-107.085,c;NC,Davidson,35.819,-80.384,c;NC,Durham,36.005,-78.894,c;NC,New Hanover,34.268,-77.871,c;NC,Onslow,34.759,-77.419,c;NC,Rockingham,36.365,-80.029,c;NC,Wake,35.845,-78.502,c;NC,Wayne,35.388,-77.966,c;NE,Cheyenne,41.149,-102.990,c;NE,Douglas,41.231,-95.929,c;NE,Hall,40.911,-98.332,c;NE,Howard,41.207,-98.461,c;NJ,Essex,40.800,-74.152,c;NM,Otero,32.900,-105.960,c;NM,Santa Fe,35.061,-106.191,c;NY,Albany,42.688,-73.900,c;NY,Bronx,40.890,-73.831,c;NY,Broome,42.106,-75.884,c;NY,Erie,42.986,-78.832,c;NY,Genesee,43.001,-78.181,c;NY,Genesee,43.009,-78.170,c;NY,Kings,40.642,-74.010,c;NY,Kings,40.674,-73.895,c;NY,Livingston,42.575,-77.710,c;NY,Monroe,43.184,-77.944,c;NY,Monroe,43.204,-77.543,c;NY,Nassau,40.707,-73.669,c;NY,Oneida,43.275,-75.470,c;NY,Onondaga,43.014,-76.158,c;NY,Orange,41.344,-73.972,c;NY,Rensselaer,42.781,-73.673,c;NY,Sullivan,41.767,-75.055,c;NY,Tompkins,42.536,-76.504,c;NY,Washington,43.550,-73.406,c;NY,Wayne,43.143,-77.235,c;NY,Westchester,40.910,-73.838,c;OH,Champaign,40.123,-83.749,c;OH,Clark,39.927,-83.779,c;OH,Crawford,40.795,-82.749,c;OH,Franklin,39.987,-82.997,c;OH,Greene,39.743,-83.808,c;OH,Lucas,41.662,-83.675,c;OH,Montgomery,39.907,-84.403,c;OH,Summit,41.044,-81.502,c;OH,Warren,39.488,-84.321,c;OH,Wyandot,40.821,-83.290,c;OK,Bryan,33.990,-96.371,c;OK,Cherokee,35.932,-94.967,c;OK,Marshall,34.093,-96.765,c;OK,Noble,36.291,-97.292,c;OK,Oklahoma,35.450,-97.471,c;OK,Oklahoma,35.479,-97.571,c;OK,Pawnee,36.310,-96.480,c;OK,Rogers,36.297,-95.624,c;OK,Stephens,34.491,-97.960,c;OK,Washington,36.754,-95.988,c;OR,Lane,44.122,-123.139,c;OR,Multnomah,45.521,-122.584,c;PA,Allegheny,40.430,-79.734,c;SC,Florence,34.172,-79.813,c;SC,Hampton,32.907,-81.091,c;SC,Sumter,33.924,-80.344,c;TN,Bradley,35.142,-84.843,c;TN,Carroll,36.136,-88.529,c;TN,Carter,36.347,-82.220,c;TN,Coffee,35.458,-86.094,c;TN,Hamblen,36.201,-83.290,c;TN,Marion,35.174,-85.417,c;TN,Robertson,36.499,-86.884,c;TX,Anderson,31.764,-95.634,c;TX,Andrews,32.330,-102.554,c;TX,Bell,30.975,-97.564,c;TX,Bell,31.177,-97.320,c;TX,Cameron,26.209,-97.674,c;TX,Comanche,31.893,-98.605,c;TX,Dallas,32.690,-96.606,c;TX,Dallas,32.860,-96.607,c;TX,El Paso,31.859,-106.566,c;TX,Fort Bend,29.557,-95.802,c;TX,Franklin,33.184,-95.231,c;TX,Gray,35.528,-100.954,c;TX,Jim Wells,27.763,-98.072,c;TX,Orange,30.087,-93.757,c;TX,Orange,30.152,-94.018,c;TX,Randall,34.971,-101.922,c;TX,San Patricio,27.879,-97.325,c;TX,Smith,32.282,-95.333,c;TX,Smith,32.347,-95.309,c;TX,Travis,30.414,-97.625,c;TX,Wichita,33.854,-98.503,c;UT,Davis,40.898,-111.879,c;UT,Millard,39.351,-112.575,c;UT,Salt Lake,40.682,-112.007,c;UT,Uintah,40.400,-109.480,c;UT,Utah,40.291,-111.724,c;UT,Washington,37.131,-113.544,c;VA,Bristol (city),36.606,-82.167,c;VA,Fairfax,38.828,-77.149,c;VA,Richmond (city),37.556,-77.499,c;WA,Clallam,48.087,-123.418,c;WA,Clark,45.690,-122.621,c;WA,Pierce,47.270,-122.521,c;WA,Snohomish,47.843,-122.250,c;WA,Whatcom,48.784,-122.464,c;WI,Barron,45.408,-91.747,c;WI,Burnett,45.773,-92.678,c;WI,La Crosse,43.895,-91.235,c;WI,Milwaukee,43.058,-87.956,c
+Grace Baptist Church Fellowship Center|FL,Duval,30.357,-81.634,
+Grace Baptist Church of Arlington|VA,Arlington,38.860,-77.111,c
+Grace Baptist Church of Dillon|MT,Beaverhead,45.216,-112.638,c
+Grace Baptist Church of Hollywood|FL,Broward,26.010,-80.171,c
+Grace Baptist Church of Lombard|IL,DuPage,41.864,-88.006,c
+Grace Baptist Church of Marshall|MI,Calhoun,42.280,-84.956,c
+Grace Baptist Church of Medina|NY,Orleans,43.219,-78.388,c
+Grace Baptist Church of Northern Hills|OH,Hamilton,39.240,-84.510,c
+Grace Baptist Church of Ocala|FL,Marion,29.065,-82.036,c
+Grace Baptist Church of Orange City|FL,Volusia,28.947,-81.244,c
+Grace Baptist Church of San Jose|CA,Santa Clara,37.291,-121.995,c
+Grace Baptist Elementary School|AL,Morgan,34.598,-86.972,s
+Grace Baptist Fellowship|KS,Sumner,37.268,-97.399,c
+Grace Baptist Fellowship Church|WA,Whatcom,48.952,-122.454,c
+Grace Baptist Mission|CA,Riverside,34.012,-117.488,c
+Grace Baptist School|AL,Autauga,32.441,-86.471,s;AL,Morgan,34.575,-86.991,s;NC,Davidson,35.819,-80.384,s;NC,Onslow,34.759,-77.419,s;VA,Dinwiddie,37.219,-77.493,s;VA,Norfolk (city),36.885,-76.236,s
+Grace Baptist Tabernacle|KS,Bourbon,37.836,-94.698,c
+Grace Baptist Temple|AL,Autauga,32.441,-86.471,c;KS,Saline,38.827,-97.605,c;KS,Seward,37.038,-100.928,c;TN,Shelby,35.228,-89.993,c;TX,Bexar,29.529,-98.572,c;WV,Kanawha,38.387,-81.816,c
+Grace Baptist Temple Church School|VA,Chesapeake (city),36.767,-76.269,s
+Grace Believers Bible Church|LA,East Baton Rouge,30.419,-91.061,c
+Grace Believers Church|IA,Tama,41.996,-92.577,c
+Grace Bently Camp|MI,St. Clair,43.148,-82.497,
+Grace Best Elementary School|CO,El Paso,39.090,-104.870,s
+Grace Bethany Church|OH,Franklin,39.957,-82.908,c
+Grace Bethel African Methodist Episcopal Church|SC,Beaufort,32.434,-80.673,c
+Grace Bethel Missionary Baptist Church|CA,Riverside,33.943,-117.477,c
+Grace Bible Baptist Christian|MD,Baltimore,39.304,-76.755,s
+Grace Bible Baptist Church|FL,Lake,28.837,-81.925,c;LA,Livingston,30.445,-90.923,c;LA,Livingston,30.445,-90.937,c;MT,Silver Bow,46.010,-112.544,c;NJ,Burlington,39.742,-74.722,c;NY,Ontario,42.869,-77.232,c;NY,Oswego,43.335,-76.393,c;NY,Steuben,42.334,-77.302,c;TN,Shelby,35.225,-89.970,c
+Grace Bible Chapel|CA,Orange,33.861,-117.951,c;TX,Bexar,29.587,-98.452,c
+Grace Bible Chapel Cemetery|PA,Adams,39.990,-77.159,g
+Grace Bible Christian Preschool|MD,Carroll,39.649,-76.886,s
+Grace Bible Church|AL,Baldwin,30.523,-87.872,c;AL,Bibb,33.212,-87.161,c;AL,Mobile,30.686,-88.165,c;AR,Union,33.223,-92.648,c;AZ,Maricopa,33.363,-111.926,c;AZ,Maricopa,33.659,-112.281,c;CA,Lassen,41.124,-121.141,c;CA,Los Angeles,33.941,-118.184,c;CA,Orange,33.825,-117.975,c;CA,Riverside,33.954,-117.377,c;CA,Sacramento,38.507,-121.549,c;CA,Sacramento,38.657,-121.225,c;CA,San Bernardino,34.085,-117.366,c;CA,San Mateo,37.464,-122.242,c;CT,Fairfield,41.318,-73.096,c;FL,Citrus,28.791,-82.540,c;FL,Collier,26.152,-81.801,c;FL,Orange,28.553,-81.484,c;FL,Pinellas,27.760,-82.718,c;GA,Gwinnett,33.936,-83.979,c;IA,Lee,40.711,-91.231,c;IL,DuPage,41.886,-87.954,c;IL,Jo Daviess,42.336,-90.146,c;IL,Will,41.520,-88.197,c;IN,LaPorte,41.738,-86.837,c;IN,Marion,39.815,-86.244,c;IN,Vanderburgh,37.961,-87.552,c;KS,Finney,37.989,-100.829,c;KS,Johnson,38.768,-94.686,c;KS,McPherson,38.383,-97.663,c;KS,Reno,38.090,-97.907,c;KS,Shawnee,39.000,-95.605,c;MA,Berkshire,42.058,-73.320,c;MA,Middlesex,42.661,-71.285,c;MA,Plymouth,42.030,-70.954,c;MD,Carroll,39.650,-76.886,c;MI,Clare,43.874,-84.626,c;MI,Genesee,43.032,-83.615,c;MI,Kent,42.897,-85.763,c;MI,Kent,43.155,-85.711,c;MI,Lenawee,42.011,-84.024,c;MI,Macomb,42.514,-82.987,c;MI,Midland,43.613,-84.286,c;MI,Muskegon,43.212,-86.167,c;MI,Newaygo,43.413,-85.801,c;MI,Sanilac,43.338,-83.083,c;MI,Shiawassee,42.996,-84.174,c;MI,Washtenaw,42.266,-83.781,c;MN,Itasca,47.238,-93.539,c;MS,Clarke,32.120,-88.537,c;MT,Custer,46.403,-105.814,c;MT,Gallatin,45.678,-111.037,c;NC,Rutherford,35.394,-81.988,c;NE,Knox,42.466,-97.910,c;NY,Dutchess,41.598,-73.880,c;OK,Garfield,36.427,-97.897,c;OK,Muskogee,35.750,-95.375,c;OK,Oklahoma,35.450,-97.412,c;OK,Tulsa,36.088,-95.867,c;OR,Multnomah,45.515,-122.687,c;TN,Hamilton,35.111,-85.271,c;TN,Rhea,35.491,-85.015,c;VA,Gloucester,37.440,-76.579,c;VT,Lamoille,44.443,-72.722,c;WA,Kitsap,47.484,-122.633,c;WA,Snohomish,48.073,-122.139,c;WI,Rock,42.553,-89.011,c;WI,Winnebago,44.017,-88.530,c
+Grace Bible Church Cemetery|PA,Butler,40.855,-80.125,g
+Grace Bible Church Christian School|MA,Middlesex,42.661,-71.285,s
+Grace Bible Church of Berwyn|IL,Cook,41.858,-87.796,c
+Grace Bible Church of Chesapeake|VA,Chesapeake (city),36.800,-76.420,c
+Grace Bible Church of Stanley|KS,Johnson,38.768,-94.685,c
+Grace Bible College|MI,Kent,42.919,-85.692,s
+Grace Bible Fellowship|CO,Denver,39.675,-104.990,c;FL,Citrus,28.797,-82.351,c;IA,Linn,41.923,-91.382,c;MI,Ottawa,42.895,-85.812,c;MT,Flathead,48.187,-114.293,c;NY,Steuben,42.042,-77.328,c;NY,Warren,43.753,-73.926,c
+Grace Bible Fellowship Building|ME,Knox,44.101,-69.136,c
+Grace Bible Fellowship Church|AZ,Yuma,32.721,-114.625,c;CA,Contra Costa,37.929,-121.698,c;CA,Contra Costa,38.014,-121.896,c;NE,Richardson,40.233,-95.773,c;NY,Dutchess,41.962,-73.889,c;OR,Multnomah,45.544,-122.535,c;PA,Berks,40.353,-75.911,c;TX,Comal,29.874,-98.298,c
+Grace Bible Missionary Church|IL,Rock Island,41.503,-90.457,c
+Grace Brethren Bible Church|FL,Lee,26.578,-81.894,c
+Grace Brethren Chapel|OH,Sandusky,41.361,-83.132,c
+Grace Brethren Christian School|FL,Broward,26.137,-80.154,s;MD,Prince George's,38.755,-76.894,s
+Grace Brethren Church|CA,Butte,39.746,-121.840,c;CA,Los Angeles,34.085,-117.761,c;CA,Los Angeles,34.115,-118.153,c;CA,San Diego,32.807,-117.158,c;CA,San Joaquin,37.728,-121.418,c;CA,San Joaquin,37.739,-121.129,c;CA,Santa Barbara,34.957,-120.434,c;FL,Broward,26.242,-80.120,c;GA,Cobb,34.027,-84.566,c;IA,Appanoose,40.781,-92.742,c;IA,Black Hawk,42.484,-92.330,c;IA,Linn,42.006,-91.640,c;IA,Scott,41.561,-90.623,c;IN,Marion,39.834,-86.271,c;KS,Sedgwick,37.706,-97.284,c;MD,Calvert,38.719,-76.602,c;MD,Charles,38.573,-76.861,c;MD,Prince George's,38.821,-76.956,c;MD,Prince George's,38.979,-76.861,c;MD,Washington,39.627,-77.729,c;MI,Eaton,42.749,-84.603,c;NE,Furnas,40.138,-99.830,c;NY,Saratoga,43.034,-73.928,c;OH,Lorain,41.393,-82.083,c;OH,Miami,40.044,-84.199,c;OH,Preble,39.629,-84.650,c;OH,Richland,40.750,-82.536,c;OH,Sandusky,41.341,-83.100,c;OH,Wayne,40.970,-81.783,c;PA,York,39.971,-76.741,c;VA,Alexandria (city),38.818,-77.062,c;VA,Lynchburg (city),37.362,-79.208,c;VT,Orleans,44.866,-72.264,c;WV,Wood,39.241,-81.548,c
+Grace Brethren Church Cemetery|PA,Armstrong,40.797,-79.579,g
+Grace Brethren Church of Maitland|FL,Orange,28.620,-81.640,c
+Grace Brethren Church of North Lauderdale|FL,Broward,26.218,-80.230,c
+Grace Brethren Church of Orlando|FL,Orange,28.654,-81.507,c
+Grace Brethren Church of Portis|KS,Osborne,39.562,-98.692,c
+Grace Brethren Church of Simi Valley|CA,Ventura,34.290,-118.744,c
+Grace Brethren Church of Trotwood|OH,Montgomery,39.791,-84.313,c
+Grace Brethren Preparatory School|CA,Ventura,34.288,-118.740,s
+Grace Brethren School|AZ,Maricopa,33.524,-112.122,s
+Grace Building|CT,New Haven,41.305,-72.935,
+Grace Calvary Church|NY,Niagara,43.105,-79.044,c
+Grace Calvary Mission|GA,Union,34.790,-83.886,c
+Grace Capital Church|NH,Merrimack,43.216,-71.506,c
+Grace Cathedral|CA,San Francisco,37.792,-122.413,c;OH,Summit,41.036,-81.431,c
+Grace Cathedral Church of God and Christ|TX,Dallas,32.698,-96.814,c
+Grace Cathedral Church of God in Christ|TX,Bexar,29.456,-98.510,c
+Grace Cathedral Community Church|MI,Genesee,43.027,-83.667,c
+Grace Cathedral International|NY,Nassau,40.697,-73.586,c
+Grace Cathedral Pentecostal Church|OK,Muskogee,35.711,-95.382,c
+Grace Cemetery|AR,Cleveland,33.953,-92.347,g;GA,Toombs,31.980,-82.417,g;IA,Bremer,42.795,-92.239,g;ID,Caribou,42.550,-111.730,g;IL,Morgan,39.804,-90.434,g;IL,Shelby,39.354,-88.627,g;KS,Rawlins,39.785,-101.383,g;KY,Cumberland,36.655,-85.349,g;KY,Magoffin,37.714,-82.972,g;MD,Howard,39.140,-76.820,g;MD,Howard,39.214,-76.710,g;MI,Presque Isle,45.513,-84.145,g;MN,Aitkin,46.231,-93.275,g;MN,Jackson,43.622,-95.395,g;MN,Otter Tail,46.645,-95.185,g;MN,Wright,45.197,-94.239,g;MN,Wright,45.282,-94.157,g;MO,Harrison,40.359,-94.210,g;NC,Carteret,35.070,-76.064,g;ND,Williams,48.633,-103.191,g;NE,Burt,41.873,-96.366,g;NE,Dawson,40.860,-99.865,g;NY,Wyoming,42.633,-78.046,g;OH,Champaign,40.080,-83.642,g;OH,Fairfield,39.749,-82.482,g;SC,Colleton,32.933,-80.684,g;SD,Walworth,45.537,-100.386,g;TN,Knox,35.870,-84.055,g;TX,Colorado,29.742,-96.647,g;VA,Albemarle,37.962,-78.608,g;VA,Albemarle,38.060,-78.308,g;VA,Campbell,37.385,-79.066,g;VA,Clarke,39.152,-77.980,g;VA,Dinwiddie,37.137,-77.872,g;VA,Fluvanna,37.717,-78.297,g;VA,Halifax,36.670,-78.798,g;VA,Lancaster,37.705,-76.379,g;VA,Mecklenburg,36.557,-78.242,g;VA,Powhatan,37.466,-77.866,g;VA,Shenandoah,38.757,-78.672,g;VA,Westmoreland,38.177,-77.038,g;VT,Franklin,44.885,-72.940,g;WI,Manitowoc,44.072,-87.872,g
+Grace Central Presbyterian Church|OH,Franklin,39.987,-83.007,c
+Grace Chapel|AL,Clarke,31.730,-88.043,c;AL,Covington,31.294,-86.473,c;AZ,Cochise,32.254,-109.839,c;AZ,Maricopa,33.481,-111.897,c;CA,Humboldt,40.600,-124.158,c;CA,Los Angeles,34.028,-118.176,c;CA,Los Angeles,34.693,-118.156,c;FL,Volusia,29.051,-81.297,c;GA,Bacon,31.476,-82.567,c;GA,Charlton,30.889,-82.084,c;GA,Coweta,33.413,-84.844,c;GA,Richmond,33.436,-82.081,c;GA,Ware,31.193,-82.356,c;IA,Black Hawk,42.512,-92.386,c;IL,Morgan,39.822,-90.288,cx;IN,Randolph,40.092,-85.147,c;KY,Breathitt,37.608,-83.337,c;KY,Estill,37.644,-83.915,c;MI,Saginaw,43.429,-83.914,c;MN,Clearwater,47.377,-95.382,c;MO,Clark,40.422,-91.638,c;MT,Phillips,47.898,-108.622,c;NC,Buncombe,35.614,-82.717,c;NC,Caldwell,35.822,-81.380,c;NC,Davidson,35.968,-80.362,c;NC,Edgecombe,35.821,-77.583,c;NC,Lee,35.428,-79.222,c;NE,Scotts Bluff,41.883,-103.655,c;NJ,Bergen,40.924,-73.968,c;NY,Onondaga,42.944,-76.392,c;NY,Suffolk,40.845,-73.409,cx;OH,Delaware,40.179,-82.900,c;OH,Union,40.478,-83.411,c;OH,Wyandot,40.926,-83.429,cx;OK,Adair,35.810,-94.702,c;OK,Cherokee,36.074,-94.957,c;OK,Jackson,34.648,-99.324,c;OR,Clackamas,45.317,-122.775,c;PA,Delaware,39.988,-75.310,c;PA,Fayette,39.861,-79.813,c;PA,Lancaster,40.228,-76.084,c;PA,Northumberland,40.821,-76.575,c;PA,Philadelphia,40.051,-75.225,c;SC,Horry,33.685,-79.115,c;SC,Lexington,33.911,-81.063,c;SC,Spartanburg,34.700,-81.845,cx;SC,Spartanburg,35.157,-81.870,c;TN,Grundy,35.468,-85.665,c;TN,Pickett,36.583,-85.221,c;TN,Wayne,35.240,-87.917,c;VA,Prince William,38.826,-77.631,cx;VA,Rockingham,38.430,-78.913,c;WA,King,47.719,-122.165,c;WI,Milwaukee,42.940,-87.854,c;WV,Barbour,39.020,-80.015,c;WV,Marshall,39.766,-80.800,c;WV,Raleigh,37.815,-81.219,c
+Grace Chapel African Methodist Episcopal Church|SC,Abbeville,34.176,-82.394,c
+Grace Chapel Assembly of God|NY,Suffolk,40.741,-73.079,c
+Grace Chapel Assembly of God Church|AL,Choctaw,31.899,-88.265,c;AL,Jefferson,33.639,-86.677,c;RI,Providence,41.840,-71.366,c;TX,Smith,32.234,-95.311,c
+Grace Chapel Baptist Church|MS,Forrest,31.062,-89.208,c
+Grace Chapel Cemetery|SC,Spartanburg,34.700,-81.845,g;SD,Todd,43.317,-100.879,g;TN,Grundy,35.468,-85.665,g;VA,Charles City,37.380,-77.239,g;WV,Marshall,39.766,-80.801,g
+Grace Chapel Christian Center|NY,Dutchess,41.706,-73.937,c
+Grace Chapel Christian Fellowship Church|FL,Duval,30.182,-81.632,c
+Grace Chapel Church|AR,Pulaski,34.680,-92.339,c;CA,Los Angeles,33.947,-118.209,c;MS,Harrison,30.419,-89.339,c;MS,Harrison,30.437,-89.101,c;NY,Chautauqua,42.109,-79.224,c;OH,Butler,39.398,-84.553,c;OH,Logan,40.257,-83.749,c;TX,Young,33.112,-98.568,c
+Grace Chapel Church Cemetery|NC,Lee,35.427,-79.223,g
+Grace Chapel Church of God in Christ|CA,San Diego,32.701,-117.118,c
+Grace Chapel Church of the Nazarene|AL,Walker,33.816,-87.356,c
+Grace Chapel Episcopal Cemetery|PA,Fayette,39.949,-79.797,g
+Grace Chapel Primitive Baptist Church|AL,Madison,34.719,-86.604,c;TN,Shelby,35.154,-89.911,c
+Grace Chapel Protestant Episcopal Church|SC,Charleston,32.601,-80.193,c
+Grace Chapel Spiritual Church|LA,Orleans,29.968,-90.016,c
+Grace Chapel Volunteer Fire Department|NC,Caldwell,35.815,-81.365,
+Grace Chapel and Dispensary|NY,New York,40.731,-73.983,c
+Grace Chapel of Benson|AZ,Cochise,31.951,-110.291,c
+Grace Chapel of Clifton Park|NY,Saratoga,42.911,-73.826,c
+Grace Child Care Center|LA,Orleans,29.972,-90.097,
+Grace Children's Center|WA,King,47.397,-122.302,s
+Grace Chinese Alliance Church|CA,Contra Costa,37.975,-122.031,c;NY,Kings,40.638,-74.010,c
+Grace Chinese American New Testament Fellowship Church|TX,Harris,29.786,-95.500,c
+Grace Chinese Christian Church|MA,Middlesex,42.424,-71.066,c
+Grace Chinese Lutheran Church|NY,Queens,40.743,-73.874,c
+Grace Christian Academy|AL,Covington,31.008,-86.330,s;AR,Columbia,33.283,-93.203,s;AZ,Cochise,31.951,-110.291,s;CA,Lassen,41.124,-121.141,s;GA,Fayette,33.457,-84.401,s;GA,Newton,33.605,-83.875,s;NV,Clark,35.977,-114.835,s;NV,Douglas,39.008,-119.763,s;SC,Charleston,32.993,-80.105,s;TX,Bell,31.080,-97.734,s;VA,Fairfax,38.857,-77.181,s;WA,King,47.377,-122.286,s;WI,Milwaukee,42.992,-88.019,s
+Grace Christian Academy of Maryland|MD,Charles,38.574,-76.860,s
+Grace Christian Academy of Southside|FL,Duval,30.264,-81.601,s
+Grace Christian Assembly Church|MO,Jackson,39.081,-94.471,c
+Grace Christian Baptist Church|MD,Baltimore (city),39.304,-76.594,c
+Grace Christian Center|CO,Jefferson,39.773,-105.106,c;LA,Rapides,30.976,-92.584,c;WA,Jefferson,47.927,-122.684,c
+Grace Christian Church|KS,Reno,38.050,-97.923,c;ME,Penobscot,44.829,-68.814,c;MI,Mason,43.958,-86.339,c;MN,Freeborn,43.647,-93.374,c;NY,Montgomery,43.000,-74.679,c
+Grace Christian Day School|WI,Outagamie,44.270,-88.425,s
+Grace Christian Elementary School|MS,Forrest,31.339,-89.325,s
+Grace Christian Fellowship|FL,Pinellas,28.149,-82.758,c;IA,Carroll,42.051,-94.823,c;MI,Bay,43.537,-83.956,c;MI,Genesee,42.984,-83.691,c;MI,Houghton,47.250,-88.448,c;MI,St. Joseph,41.814,-85.417,c;NH,Cheshire,42.770,-72.382,c;NY,Chenango,42.303,-75.452,c
+Grace Christian Fellowship Church|KS,Johnson,38.997,-94.724,c;OR,Multnomah,45.597,-122.738,c;RI,Providence,41.841,-71.476,c;TN,Shelby,35.005,-89.962,c;WA,Skagit,48.437,-122.306,c
+Grace Christian Home and Academy School|LA,Caddo,32.416,-93.701,s
+Grace Christian Methodist Episcopal Church|MI,Wayne,42.418,-83.110,c
+Grace Christian Ministries|IL,Cook,41.763,-87.696,c
+Grace Christian Preschool|MN,Hennepin,44.939,-93.513,s
+Grace Christian Reformed Church|MI,Kalamazoo,42.261,-85.609,c;MI,Kent,42.953,-85.665,c;MI,Muskegon,43.220,-86.181,c;VA,Fairfax,38.782,-77.284,c
+Grace Christian School|AZ,Pima,32.243,-110.861,s;CA,Los Angeles,33.915,-118.084,s;FL,Duval,30.264,-81.607,s;FL,Pinellas,27.839,-82.711,s;GA,Gilmer,34.675,-84.500,s;LA,Rapides,31.275,-92.483,s;MD,Prince George's,38.988,-76.734,s;MI,Berrien,42.119,-86.262,s;MN,Blue Earth,44.188,-94.001,s;MN,Itasca,47.238,-93.539,s;MS,Jackson,30.425,-88.749,s;NH,Hillsborough,42.890,-71.491,s;OR,Clackamas,45.390,-122.597,s;OR,Jackson,42.336,-122.863,s;PA,Armstrong,40.811,-79.530,s;SC,Horry,34.088,-78.872,s;TN,Shelby,35.154,-89.911,s;TX,Bexar,29.544,-98.641,s;TX,Hidalgo,26.198,-98.195,s;VA,Staunton (city),38.150,-79.070,s;VT,Bennington,42.895,-73.198,s;WI,Milwaukee,43.090,-88.037,s;WV,Cabell,38.413,-82.476,s
+Grace Christian Settlement Church|WI,Washington,43.415,-88.175,c
+Grace Church|AL,Baldwin,30.673,-87.876,c;AL,Calhoun,33.603,-85.830,c;AL,Conecuh,31.493,-86.769,c;AL,Lee,32.569,-85.412,c;AL,Madison,34.698,-86.584,c;AL,Marion,34.202,-87.646,c;AL,Montgomery,32.355,-86.098,c;AL,Shelby,33.212,-86.785,c;AL,St. Clair,33.815,-86.244,c;AR,Chicot,33.547,-91.453,c;AR,Jefferson,34.188,-92.023,c;AR,Pulaski,34.646,-92.330,c;AR,Pulaski,34.848,-92.190,c;AZ,Maricopa,33.436,-111.643,c;CA,Los Angeles,33.969,-118.282,c;CA,Los Angeles,33.987,-118.224,c;CA,San Diego,32.738,-117.101,c;CA,San Luis Obispo,35.279,-120.659,c;CA,Sutter,39.025,-121.671,c;CO,Pueblo,38.234,-104.543,c;DE,Sussex,38.783,-75.314,c;FL,Clay,30.157,-81.700,c;FL,Duval,30.244,-81.626,c;FL,Escambia,30.529,-87.209,c;FL,Escambia,30.889,-87.321,c;FL,Leon,30.413,-84.266,c;FL,Miami-Dade,25.586,-80.396,c;FL,Miami-Dade,25.673,-80.325,c;FL,Orange,28.539,-81.291,c;FL,Polk,28.036,-81.945,c;FL,Suwannee,30.214,-82.800,c;GA,Barrow,34.009,-83.853,c;GA,Bartow,34.314,-84.837,c;GA,Brantley,31.162,-81.992,c;GA,Cherokee,34.205,-84.522,c;GA,Cherokee,34.231,-84.367,c;GA,Cobb,33.829,-84.572,c;GA,Colquitt,31.304,-83.899,c;GA,Elbert,34.092,-82.853,c;GA,Floyd,34.316,-85.164,c;GA,Fulton,34.015,-84.357,c;GA,Gwinnett,33.871,-84.014,c;GA,Gwinnett,34.001,-84.051,c;GA,Hall,34.262,-83.852,c;GA,Hart,34.294,-83.086,c;GA,Liberty,31.797,-81.643,c;GA,Long,31.836,-81.908,c;GA,Lowndes,30.790,-83.271,c;GA,Schley,32.190,-84.208,c;GA,Thomas,30.808,-84.014,c;GA,Walker,34.803,-85.243,c;GA,Walton,33.856,-83.860,c;GA,Ware,31.233,-82.333,c;GA,Whitfield,34.848,-84.855,c;IA,Lucas,41.007,-93.295,c;IA,Muscatine,41.437,-91.068,c;IA,Polk,41.547,-93.572,c;IA,Scott,41.515,-90.621,c;IA,Scott,41.516,-90.677,c;IA,Scott,41.520,-90.617,c;IL,Crawford,38.947,-87.604,c;IL,DuPage,41.759,-88.138,c;IL,DuPage,41.821,-88.155,c;IL,DuPage,41.975,-88.141,c;IL,Henry,41.353,-90.231,c;IL,Kane,42.007,-88.321,c;IL,LaSalle,41.341,-89.106,c;IL,Tazewell,40.691,-89.407,c;IL,Winnebago,42.367,-89.066,c;IN,Bartholomew,39.232,-85.903,c;IN,Elkhart,41.641,-85.940,c;IN,Elkhart,41.704,-85.888,c;IN,LaPorte,41.601,-86.698,c;IN,Marion,39.764,-86.126,c;IN,Porter,41.588,-87.208,c;IN,St. Joseph,41.643,-86.232,c;IN,Tippecanoe,40.423,-86.871,c;KY,Boone,38.956,-84.628,cx;KY,Boyle,37.688,-84.765,c;KY,Harlan,36.863,-83.457,c;KY,Jefferson,38.173,-85.814,c;KY,Jefferson,38.208,-85.666,c;LA,Beauregard,30.847,-93.299,c;LA,East Baton Rouge,30.431,-91.081,cx;LA,Ouachita,32.686,-92.045,c;LA,Richland,32.440,-91.663,c;LA,Terrebonne,29.606,-90.746,c;MA,Berkshire,42.431,-73.199,c;MA,Essex,42.788,-71.081,c;MA,Franklin,42.604,-72.561,c;MD,Baltimore,39.477,-76.708,c;MD,Charles,38.631,-77.063,c;MD,Harford,39.637,-76.205,c;MD,Howard,39.138,-76.820,c;MD,Montgomery,39.006,-77.038,c;MD,Prince George's,38.729,-76.977,c;MD,Somerset,38.194,-75.784,c;MD,Somerset,38.244,-75.769,c;MD,Wicomico,38.292,-75.835,c;MD,Wicomico,38.371,-75.590,c;MI,Alpena,45.125,-83.732,c;MI,Antrim,45.054,-85.120,c;MI,Barry,42.646,-85.252,c;MI,Barry,42.769,-85.237,c;MI,Benzie,44.606,-86.160,c;MI,Berrien,42.043,-86.449,c;MI,Delta,45.855,-87.047,c;MI,Eaton,42.581,-84.622,c;MI,Grand Traverse,44.762,-85.616,c;MI,Isabella,43.603,-84.777,c;MI,Lenawee,41.990,-83.845,c;MI,Mason,43.873,-86.399,c;MI,Menominee,45.108,-87.614,c;MI,Ottawa,43.034,-86.058,c;MI,Saginaw,43.481,-84.008,c;MI,Schoolcraft,46.243,-85.927,c;MI,Shiawassee,42.937,-83.988,c;MI,Tuscola,43.518,-83.544,c;MI,Wayne,42.193,-83.220,c;MN,Aitkin,46.712,-93.297,c;MN,Cass,46.572,-94.409,c;MN,Dakota,44.726,-93.280,c;MN,Goodhue,44.373,-92.586,c;MN,Hennepin,45.080,-93.381,c;MN,Jackson,43.622,-95.395,c;MN,Kandiyohi,45.360,-94.949,c;MN,Mower,43.662,-92.944,c;MN,Olmsted,43.992,-92.235,c;MN,Winona,43.912,-91.555,c;MN,Wright,45.197,-94.240,c;MO,Howell,37.006,-91.787,cx;MO,Jackson,39.103,-94.586,c;MO,Jasper,37.292,-94.138,c;MO,Livingston,39.646,-93.322,cx;MO,St. Louis (city),38.571,-90.265,c;MO,St. Louis (city),38.668,-90.278,c;MS,Greene,31.006,-88.687,c;MS,Issaquena,32.993,-90.964,c;MS,Leflore,33.505,-90.193,c;MS,Monroe,33.790,-88.591,c;MS,Warren,32.151,-90.907,c;MT,Hill,48.827,-110.620,c;NC,Bladen,34.505,-78.790,c;NC,Brunswick,33.980,-78.390,c;NC,Buncombe,35.590,-82.500,c;NC,Caswell,36.288,-79.346,c;NC,Catawba,35.599,-81.316,c;NC,Catawba,35.599,-81.318,c;NC,Cumberland,35.043,-78.944,c;NC,Edgecombe,35.927,-77.529,c;NC,Edgecombe,36.016,-77.499,c;NC,Gaston,35.296,-81.146,c;NC,Granville,36.315,-78.595,c;NC,Halifax,36.425,-77.598,c;NC,Henderson,35.215,-82.374,c;NC,Johnston,35.472,-78.162,c;NC,Lenoir,35.283,-77.577,c;NC,Northampton,36.273,-77.223,c;NC,Pasquotank,36.343,-76.251,c;NC,Person,36.392,-78.978,c;NC,Randolph,35.836,-79.674,c;NC,Rowan,35.618,-80.587,c;NC,Sampson,34.783,-78.399,c;NC,Surry,36.494,-80.596,c;NC,Union,34.998,-80.616,c;NC,Union,35.036,-80.563,c;NC,Wake,35.773,-78.584,c;NC,Washington,35.845,-76.762,c;NC,Wayne,35.239,-78.058,c;NE,Buffalo,40.962,-99.082,c;NE,Fillmore,40.380,-97.463,c;NE,Madison,41.746,-97.778,c;NE,Saunders,41.121,-96.641,c;NH,Merrimack,43.235,-71.536,c;NJ,Atlantic,39.385,-74.536,c;NJ,Atlantic,39.386,-74.535,c;NJ,Bergen,40.985,-74.106,c;NJ,Camden,39.950,-75.048,c;NJ,Essex,40.798,-74.314,c;NJ,Monmouth,40.446,-74.177,c;NM,Bernalillo,35.131,-106.587,c;NM,San Juan,36.751,-108.184,c;NY,Erie,42.920,-78.891,c;NY,Kings,40.694,-73.997,c;NY,Monroe,43.128,-77.565,c;NY,New York,40.732,-73.991,c;NY,Onondaga,43.026,-76.220,c;NY,Onondaga,43.166,-76.337,c;NY,Seneca,42.837,-76.931,c;NY,Suffolk,40.867,-73.188,c;NY,Sullivan,41.808,-74.991,c;NY,Ulster,41.989,-73.996,c;OH,Erie,41.413,-82.390,c;OH,Fairfield,39.750,-82.490,c;OH,Lake,41.695,-81.404,c;OH,Lorain,41.475,-82.131,c;OH,Medina,41.228,-81.805,c;OH,Montgomery,39.863,-84.297,c;OH,Scioto,38.851,-82.904,c;OH,Summit,41.147,-81.626,c;OH,Van Wert,40.903,-84.449,c;OK,Caddo,35.073,-98.242,c;OK,Oklahoma,35.582,-97.639,c;OK,Tulsa,36.166,-95.978,c;PA,Adams,39.736,-77.336,c;PA,Allegheny,40.478,-79.784,c;PA,Armstrong,40.629,-79.603,c;PA,Bedford,39.878,-78.424,c;PA,Bedford,40.137,-78.304,c;PA,Bucks,40.156,-74.897,c;PA,Bucks,40.215,-75.113,c;PA,Cambria,40.295,-78.864,c;PA,Clarion,41.266,-79.602,c;PA,Cumberland,40.231,-76.905,c;PA,Dauphin,40.209,-76.654,c;PA,Dauphin,40.240,-76.842,c;PA,Dauphin,40.260,-76.807,c;PA,Dauphin,40.405,-76.913,c;PA,Dauphin,40.501,-76.885,c;PA,Delaware,39.846,-75.385,c;PA,Delaware,39.883,-75.365,c;PA,Delaware,39.980,-75.345,c;PA,Fayette,39.755,-79.437,c;PA,Fayette,39.949,-79.797,cx;PA,Jefferson,41.161,-79.076,c;PA,Lackawanna,41.438,-75.621,c;PA,Lancaster,40.134,-75.962,c;PA,Lehigh,40.588,-75.527,c;PA,Monroe,41.045,-75.312,c;PA,Montgomery,40.186,-75.132,c;PA,Montgomery,40.188,-75.536,c;PA,Montgomery,40.206,-75.487,c;PA,Northumberland,40.931,-76.717,c;PA,Snyder,40.808,-77.196,c;PA,Somerset,40.221,-78.810,c;PA,Westmoreland,40.219,-79.682,c;PA,York,40.017,-76.751,c;RI,Providence,41.813,-71.422,cx;SC,Anderson,34.494,-82.651,c;SC,Berkeley,33.198,-79.993,c;SC,Colleton,32.933,-80.685,c;SC,Greenville,34.958,-82.254,c;SC,Lancaster,34.692,-80.826,c;SC,Lancaster,34.710,-80.775,c;SC,Pickens,34.779,-82.632,c;SC,Spartanburg,34.953,-82.166,c;SC,Spartanburg,35.161,-82.130,c;SD,Stanley,44.371,-101.023,c;SD,Todd,43.317,-100.881,c;SD,Turner,43.149,-97.002,c;TN,Bradley,35.155,-84.896,c;TN,Coffee,35.386,-86.220,c;TN,Cumberland,35.995,-85.113,c;TN,Franklin,35.166,-85.936,c;TN,Grainger,36.308,-83.417,c;TN,Hamilton,35.018,-85.239,c;TN,Hamilton,35.035,-85.134,c;TN,Knox,35.869,-84.056,cx;TN,Knox,35.989,-84.074,c;TN,Lauderdale,35.800,-89.537,c;TN,Loudon,35.846,-84.261,c;TN,Roane,35.869,-84.664,c;TN,Shelby,35.036,-90.010,c;TN,Sullivan,36.574,-82.580,c;TN,Williamson,35.900,-86.796,c;TX,Brazoria,28.987,-95.639,c;TX,El Paso,31.862,-106.439,c;TX,Galveston,29.277,-94.827,c;TX,Galveston,29.294,-94.806,c;TX,Galveston,29.392,-94.930,c;TX,Grayson,33.696,-96.574,c;TX,Harris,29.787,-95.124,c;TX,Liberty,30.300,-95.084,c;TX,San Saba,32.438,-99.780,c;TX,Tom Green,31.474,-100.410,c;VA,Albemarle,37.962,-78.608,c;VA,Augusta,38.046,-79.083,c;VA,Botetourt,37.600,-79.638,c;VA,Brunswick,36.712,-77.940,cx;VA,Buckingham,37.663,-78.651,c;VA,Campbell,37.128,-79.173,c;VA,Campbell,37.385,-79.066,cx;VA,Caroline,38.199,-77.388,c;VA,Carroll,36.732,-80.981,c;VA,Cumberland,37.484,-78.329,c;VA,Dinwiddie,37.136,-77.872,c;VA,Fauquier,38.497,-77.602,c;VA,Fauquier,38.644,-77.714,c;VA,Frederick,39.264,-78.062,c;VA,Goochland,37.683,-77.886,c;VA,Greensville,36.837,-77.587,c;VA,Halifax,36.669,-78.797,c;VA,Hampton (city),37.044,-76.379,c;VA,Henry,36.605,-79.862,c;VA,James City,37.265,-76.667,c;VA,Lancaster,37.705,-76.379,c;VA,Mecklenburg,36.556,-78.242,c;VA,Montgomery,37.026,-80.432,c;VA,Nelson,37.776,-79.001,c;VA,Newport News (city),37.056,-76.501,c;VA,Page,38.595,-78.424,c;VA,Prince William,38.650,-77.263,c;VA,Prince William,38.912,-77.630,cx;VA,Roanoke (city),37.265,-79.996,c;VA,Rockingham,38.301,-78.767,c;VA,Shenandoah,38.757,-78.673,c;VA,Spotsylvania,38.274,-77.757,c;VA,Westmoreland,38.177,-77.038,c;VA,Wythe,36.890,-81.275,c;VA,York,37.236,-76.508,c;VT,Franklin,44.885,-72.940,c;WA,King,47.328,-122.351,c;WA,King,47.511,-122.369,c;WA,Kitsap,47.676,-122.533,c;WI,Lincoln,45.234,-89.828,cx;WI,Manitowoc,44.082,-87.811,cx;WI,Marathon,44.743,-89.907,c;WI,Polk,45.310,-92.590,c;WI,Waushara,44.112,-89.420,c;WI,Wood,44.599,-90.278,c;WV,Cabell,38.383,-82.374,c;WV,Jefferson,39.303,-77.981,c;WV,Jefferson,39.392,-77.880,c;WV,Kanawha,38.324,-81.423,c;WV,Mercer,37.423,-81.202,c;WV,Pocahontas,38.079,-80.284,c;WY,Laramie,41.137,-104.782,c
+Grace Church Assemblies of God|FL,Escambia,30.420,-87.314,c
+Grace Church Cemetery|PA,Butler,40.809,-80.128,g;RI,Providence,41.811,-71.422,g;VA,Caroline,38.199,-77.388,g
+Grace Church School|NY,New York,40.732,-73.991,s
+Grace Church of Arvada|CO,Jefferson,39.823,-105.054,c
+Grace Church of Avondale|FL,Duval,30.300,-81.705,c
+Grace Church of Baton Rouge|LA,East Baton Rouge,30.452,-91.021,c
+Grace Church of Christ|MS,Hinds,32.196,-90.246,c
+Grace Church of Durham|NC,Durham,35.965,-78.919,c
+Grace Church of God|MD,Baltimore,39.370,-76.360,c;OH,Hamilton,39.157,-84.447,c
+Grace Church of God in Christ|MO,St. Louis,38.678,-90.286,c
+Grace Church of Jackson|MS,Hinds,32.381,-90.153,c
+Grace Church of Kendall|FL,Miami-Dade,25.767,-80.374,c
+Grace Church of Lockeford|CA,San Joaquin,38.164,-121.151,c
+Grace Church of Overland Park|KS,Johnson,38.841,-94.684,c
+Grace Church of Richmond|VA,Richmond (city),37.584,-77.464,c
+Grace Church of Santa Barbara|CA,Santa Barbara,34.414,-119.710,c
+Grace Church of Suffern|NY,Rockland,41.140,-74.118,c
+Grace Church of Tallahassee|FL,Leon,30.410,-84.265,c
+Grace Church of The Nazarene|TN,Shelby,35.020,-89.763,c
+Grace Church of the Brethren|OH,Wayne,40.824,-81.939,c;OH,Wood,41.374,-83.646,c
+Grace Church of the Firstborn|NY,Kings,40.651,-73.930,c
+Grace Church of the Islands|GA,Chatham,32.017,-80.970,c
+Grace Church of the Living God|KS,Johnson,39.040,-94.687,c
+Grace Church of the Nazarene|AL,Madison,34.726,-86.634,c;AR,Pulaski,34.792,-92.275,c;CA,Fresno,36.794,-119.836,c;CA,Los Angeles,33.936,-118.300,c;IA,Woodbury,42.504,-96.401,c;IL,DuPage,41.775,-88.148,cx;KS,Sedgwick,37.782,-97.352,c;MS,Hinds,32.307,-90.245,c;NY,Chemung,42.191,-76.809,c;NY,Monroe,43.137,-77.806,c;OH,Franklin,39.935,-82.907,cx;OH,Montgomery,39.745,-84.145,c;OK,Cleveland,35.211,-97.463,c;TN,Davidson,36.231,-86.694,c;TN,Hamilton,35.178,-85.248,c;TN,Lawrence,35.248,-87.318,c;TN,Maury,35.595,-87.044,c;TX,Travis,30.329,-97.728,c;WV,Kanawha,38.366,-81.690,c
+Grace City Cemetery|ND,Foster,47.579,-98.798,g
+Grace City Shopping Center|VA,Gloucester,37.410,-76.520,
+Grace College and Seminary|IN,Kosciusko,41.226,-85.814,s
+Grace Community Alliance Church|CA,Los Angeles,34.081,-117.951,c
+Grace Community Baptist Church|CA,Fresno,36.737,-119.758,c;FL,Putnam,29.612,-81.700,c;IL,Clinton,38.609,-89.682,c;KS,Sedgwick,37.698,-97.223,c;MA,Hampden,42.128,-72.536,c;MI,Muskegon,43.197,-86.254,c;NY,Orange,41.410,-74.189,c;VA,Henrico,37.596,-77.603,c
+Grace Community Baptist Church of Houston|TX,Harris,29.814,-95.447,c
+Grace Community Bible Church|CA,San Joaquin,37.740,-121.434,c;IL,DuPage,41.964,-88.120,c;LA,Livingston,30.501,-90.943,c;NE,Lincoln,41.125,-100.792,c;OK,Oklahoma,35.513,-97.558,c;TN,Davidson,36.124,-86.708,c;TX,Fort Bend,29.632,-95.814,c
+Grace Community Bible Church of Victoria|TX,Victoria,28.875,-96.999,c
+Grace Community Chapel|AZ,Maricopa,33.655,-112.142,c
+Grace Community Christian School|AZ,Maricopa,33.394,-111.922,s
+Grace Community Church|AL,Mobile,30.687,-88.209,c;AZ,Maricopa,33.393,-111.922,c;AZ,Maricopa,33.670,-112.410,c;CA,Kern,35.267,-119.043,c;CA,Los Angeles,34.221,-118.421,c;CA,Mendocino,39.442,-123.803,c;CA,San Diego,32.755,-117.104,c;CA,San Diego,33.031,-116.866,c;CO,Adams,39.861,-105.050,c;FL,Lake,28.524,-81.719,c;FL,Pinellas,27.869,-82.785,c;FL,Volusia,29.002,-80.932,c;FL,Volusia,29.274,-81.094,c;IA,Johnson,41.738,-91.584,c;IA,Polk,41.594,-93.483,c;IA,Poweshiek,41.746,-92.729,c;IA,Sioux,43.208,-96.294,c;IA,Winnebago,43.419,-93.534,c;IL,Cook,41.818,-87.689,c;IL,Lake,42.404,-88.038,c;KS,Barton,38.355,-98.792,c;KS,Ford,37.788,-100.024,c;KS,Harvey,38.025,-97.353,c;KS,Osage,38.783,-95.553,c;KS,Shawnee,38.989,-95.705,c;LA,Lafayette,30.161,-92.041,c;MD,Cecil,39.605,-75.842,c;MI,Allegan,42.530,-85.866,c;MI,Antrim,45.062,-85.265,c;MI,Barry,42.603,-85.118,c;MI,Emmet,45.557,-84.784,c;MI,Iosco,44.456,-83.357,c;MI,Kent,43.059,-85.560,c;MI,Montcalm,43.443,-85.462,c;MI,Newaygo,43.466,-85.948,c;MI,Ottawa,42.857,-85.866,c;MN,Nobles,43.604,-95.624,c;MO,Jackson,39.026,-94.489,c;MT,Custer,46.228,-105.749,c;NC,Wake,35.870,-78.592,c;NE,Lancaster,40.791,-96.627,c;NH,Strafford,43.286,-70.941,c;NJ,Warren,40.902,-74.968,c;NM,Santa Fe,35.687,-105.938,c;NY,Erie,42.924,-78.893,c;NY,Jefferson,43.838,-76.017,c;NY,Monroe,43.187,-77.593,c;NY,Queens,40.737,-73.811,c;OH,Greene,39.679,-83.923,c;OR,Clackamas,45.390,-122.614,c;OR,Washington,45.375,-122.754,c;PA,Northumberland,40.687,-76.812,c;TN,Shelby,35.185,-89.881,c;TN,Shelby,35.280,-90.001,c;TX,Bexar,29.550,-98.309,c;TX,Fort Bend,29.580,-95.544,c;TX,Harris,29.973,-95.487,c;TX,Hidalgo,26.198,-98.196,c;TX,Tarrant,32.833,-97.114,c;TX,Williamson,30.454,-97.804,c;VA,Chesapeake (city),36.739,-76.208,c;WA,Grays Harbor,47.004,-123.407,c;WA,King,47.297,-122.214,c;WA,King,47.610,-122.204,c;WA,Pacific,46.668,-123.787,c;WA,Pierce,47.182,-122.441,c
+Grace Community Church of Capitola|CA,Santa Cruz,36.982,-121.943,c
+Grace Community Church of Houston|TX,Harris,29.785,-95.514,c
+Grace Community Church of Long Beach|CA,Los Angeles,33.793,-118.108,c
+Grace Community Church of Riverside|CA,Riverside,33.927,-117.452,c
+Grace Community Church of the Nazarene|KS,Johnson,38.777,-94.826,c;KY,Jefferson,38.219,-85.611,c;MI,Marquette,46.555,-87.457,c
+Grace Community Covenant Church|AZ,Pima,32.383,-111.014,c
+Grace Community Evangelical Church|IL,Cook,41.956,-87.863,c
+Grace Community Evangelical Free Church|NE,Nuckolls,40.021,-98.066,c
+Grace Community Fellowship|AZ,Navajo,34.421,-110.569,c;IA,Page,40.766,-95.381,c;MI,Gogebic,46.461,-90.164,c
+Grace Community Fellowship Church|IL,DeKalb,41.989,-88.689,c;MT,Madison,45.324,-112.107,c;OK,Oklahoma,35.522,-97.579,c
+Grace Community Foursquare Church|NY,Erie,42.964,-78.739,c
+Grace Community Lutheran Church|AZ,Yavapai,34.644,-111.795,c
+Grace Community Methodist Church|CA,Alameda,37.745,-122.155,c
+Grace Community Missionary Church|MI,Huron,43.803,-82.998,c
+Grace Community Park|WV,Roane,38.889,-81.364,p
+Grace Community Presbyterian Church|PA,Westmoreland,40.592,-79.735,c
+Grace Congregational Church|MA,Middlesex,42.281,-71.418,c;OH,Cuyahoga,41.475,-81.730,cx;TX,Harris,29.736,-95.383,c;VT,Rutland,43.608,-72.975,c
+Grace Congregational United Church of Christ|WI,Manitowoc,44.157,-87.568,c
+Grace Conservative Baptist Church|IL,Cook,41.759,-87.600,c;NY,Rockland,41.090,-74.012,c
+Grace Continuation High School|CA,Sonoma,38.461,-122.769,s
+Grace Cottage Hospital|VT,Windham,43.049,-72.668,h
+Grace Cove|RI,Washington,41.187,-71.597,b
+Grace Covenant Apostolic Church|OH,Franklin,39.932,-82.965,c
+Grace Covenant Baptist Church|GA,Fulton,33.755,-84.413,c
+Grace Covenant Christian Church|CA,San Diego,32.703,-117.132,c
+Grace Covenant Church|AZ,Maricopa,33.373,-111.739,c;CA,Los Angeles,33.899,-118.213,c;CA,San Diego,32.705,-117.003,c;CO,Jefferson,39.697,-105.111,c;MI,Iron,46.080,-88.630,c;MI,Lenawee,41.902,-84.044,c;MI,Muskegon,43.278,-86.286,c;MN,Morrison,45.997,-94.351,c;MS,Jones,31.721,-89.130,c;NY,Monroe,43.117,-77.749,c;OK,Cleveland,35.219,-97.448,c;TX,Dallas,32.586,-96.846,c;TX,Harris,29.654,-95.498,c;TX,Travis,30.385,-97.743,c;VA,Roanoke (city),37.259,-79.981,c
+Grace Covenant Church of Central Florida|FL,Orange,28.693,-81.325,c
+Grace Covenant Fellowship Church|OR,Multnomah,45.526,-122.608,c
+Grace Covenant Presbyterian Church|AL,Jefferson,33.461,-86.908,c;FL,Orange,28.517,-81.750,c;KS,Johnson,38.928,-94.715,c;SC,Greenville,34.797,-82.317,c;SC,Laurens,34.517,-82.002,c;VA,Richmond (city),37.553,-77.459,c
+Grace Creek|MD,Talbot,38.754,-76.258,b
+Grace Creek Ranch|CO,Larimer,40.944,-106.003,
+Grace Cultural Center and Museum|TX,Jones,32.450,-99.735,
+Grace Dam|GA,Troup,32.998,-85.147,d;ID,Caribou,42.588,-111.729,d
+Grace Davis High School|CA,Stanislaus,37.681,-121.010,s
+Grace Day School|NY,Nassau,40.665,-73.460,s
+Grace Deliverance Tabernacle|NY,Kings,40.640,-73.929,c
+Grace Deliverance Tabernacle Church|IL,Cook,41.902,-87.766,c
+Grace Dialysis Center|MI,Wayne,42.424,-83.180,
+Grace Disciples of Christ Church|LA,St. Tammany,30.423,-90.083,c
+Grace Discipleship Church|OK,Washington,36.750,-95.976,c
+Grace Dodge Career and Technical Education High School|NY,Bronx,40.818,-73.912,s
+Grace Dodge Hall|NY,New York,40.810,-73.960,
+Grace E Hardeman Elementary School|TX,Tarrant,32.864,-97.249,s
+Grace E Loucks Elementary School|PA,York,39.953,-76.748,s
+Grace E Metz Middle School|VA,Manassas (city),38.744,-77.463,s
+Grace Early Childhood Care and Education Center|MO,Cass,38.813,-94.547,s
+Grace Eden Baptist Church|IL,Cook,41.751,-87.600,c
+Grace Educational Center|CA,Santa Clara,37.211,-121.847,s
+Grace Elementary School|ID,Caribou,42.572,-111.732,s
+Grace Emanuel School|MI,Ionia,43.076,-85.075,s
+Grace Emmanuel Baptist Church|MI,Genesee,43.009,-83.644,c
+Grace English Evangelical Lutheran Church|IL,Cook,41.930,-87.756,c;MD,Baltimore,39.426,-76.638,c
+Grace English Lutheran Church|CA,Santa Barbara,34.956,-120.430,c;MN,Itasca,47.320,-93.296,c;WI,Green Lake,43.977,-88.944,c
+Grace Episcopal Cathedral|KS,Shawnee,39.051,-95.684,c
+Grace Episcopal Cemetery|IL,Henry,41.353,-90.231,g;MD,Dorchester,38.471,-76.309,g
+Grace Episcopal Chapel|IL,Cook,41.863,-87.623,c;NY,Saratoga,42.907,-73.822,c
+Grace Episcopal Church|AL,Calhoun,33.658,-85.825,c;AL,Colbert,34.774,-87.678,c;AL,Cullman,34.181,-86.842,c;AL,Jefferson,33.543,-86.750,c;AZ,Mohave,34.474,-114.318,c;CA,Alameda,37.679,-121.767,cx;CA,Los Angeles,34.138,-117.858,c;CA,San Bernardino,34.070,-117.323,cx;CT,Fairfield,41.116,-73.418,c;CT,Fairfield,41.260,-73.220,c;CT,Hartford,41.690,-72.744,c;CT,Hartford,41.755,-72.708,c;CT,Hartford,41.910,-72.557,c;CT,Middlesex,41.288,-72.375,c;DC,District of Columbia,38.904,-77.062,c;DE,New Castle,39.822,-75.547,c;FL,Marion,29.191,-82.155,c;FL,Volusia,29.142,-80.987,c;GA,Grady,30.886,-84.210,cx;GA,Habersham,34.616,-83.524,c;GA,Hall,34.302,-83.823,c;GA,Ware,31.211,-82.360,c;GA,Washington,32.984,-82.811,c;IA,Boone,42.064,-93.883,c;IA,Clinton,41.869,-90.181,c;IA,Emmet,43.395,-94.835,c;IA,Floyd,43.067,-92.659,c;IA,Linn,41.982,-91.665,c;IA,Monroe,41.025,-92.806,c;IA,Winneshiek,43.302,-91.791,c;ID,Canyon,43.578,-116.565,c;IL,Bond,38.889,-89.413,c;IL,Cook,41.878,-87.629,c;IL,Cook,41.889,-87.799,c;IL,DuPage,41.801,-87.926,c;IL,Jo Daviess,42.418,-90.430,c;IL,Knox,40.977,-90.368,c;IL,Livingston,40.866,-88.623,c;IL,Stephenson,42.296,-89.625,c;IL,Whiteside,41.792,-89.697,c;IL,Will,41.513,-87.968,c;KS,Cowley,37.242,-96.996,c;KS,Franklin,38.612,-95.272,c;KS,Harper,37.156,-98.029,c;KS,Neosho,37.679,-95.452,c;KS,Reno,38.076,-97.933,c;KY,Boone,39.004,-84.629,c;LA,Orleans,29.972,-90.097,c;LA,Ouachita,32.515,-92.124,c;LA,West Feliciana,30.776,-91.387,c;MA,Berkshire,42.474,-73.160,c;MA,Essex,42.521,-70.901,c;MA,Essex,42.709,-71.158,c;MA,Hampden,42.146,-72.605,c;MA,Hampshire,42.376,-72.517,c;MA,Middlesex,42.353,-71.184,c;MA,Middlesex,42.408,-71.059,c;MA,Middlesex,42.420,-71.117,c;MA,Norfolk,42.183,-71.213,c;MD,Frederick,39.313,-77.624,c;MD,Frederick,39.383,-77.269,c;MD,Howard,39.212,-76.748,c;MD,Howard,39.214,-76.711,c;ME,Sagadahoc,43.923,-69.815,c;MI,Arenac,43.983,-83.957,c;MI,Hillsdale,41.984,-84.660,c;MI,Kent,42.941,-85.624,c;MI,Lapeer,43.048,-83.316,c;MI,Marquette,46.492,-87.668,c;MI,Mason,43.958,-86.448,c;MI,Ottawa,42.776,-86.111,c;MI,St. Clair,42.971,-82.426,c;MO,St. Louis,38.581,-90.397,c;MS,Chickasaw,34.005,-88.753,c;NE,Dawes,42.827,-103.000,c;NE,Platte,41.436,-97.355,c;NH,Hillsborough,42.994,-71.457,c;NJ,Bergen,40.830,-74.111,c;NJ,Bergen,40.993,-74.029,c;NJ,Essex,40.819,-74.147,c;NJ,Hudson,40.774,-74.021,c;NJ,Union,40.616,-74.417,c;NJ,Union,40.639,-74.275,c;NJ,Union,40.651,-74.190,c;NY,Allegany,42.343,-78.116,c;NY,Bronx,40.840,-73.884,c;NY,Bronx,40.841,-73.784,c;NY,Broome,42.329,-75.970,c;NY,Cattaraugus,42.162,-78.983,c;NY,Chemung,42.088,-76.814,c;NY,Cortland,42.599,-76.179,c;NY,Dutchess,41.785,-73.689,c;NY,Herkimer,43.012,-75.004,c;NY,Jefferson,43.980,-75.608,c;NY,Oneida,42.931,-75.377,c;NY,Oneida,43.101,-75.231,c;NY,Onondaga,43.046,-76.135,c;NY,Orange,41.333,-74.187,c;NY,Orange,41.374,-74.684,c;NY,Orange,41.447,-74.420,c;NY,Oswego,43.459,-76.229,c;NY,Otsego,42.799,-74.753,c;NY,Queens,40.705,-73.802,c;NY,Queens,40.754,-73.870,c;NY,Queens,40.789,-73.811,c;NY,Rockland,41.094,-73.921,c;NY,Saratoga,42.790,-73.679,c;NY,St. Lawrence,44.596,-75.166,c;NY,Suffolk,40.921,-72.665,c;NY,Wayne,43.065,-76.990,c;NY,Westchester,40.994,-73.879,c;NY,Westchester,41.033,-73.767,c;OH,Crawford,40.733,-82.791,c;OH,Cuyahoga,41.449,-81.624,c;OH,Defiance,41.286,-84.359,c;OH,Erie,41.455,-82.709,c;OH,Hamilton,39.191,-84.547,c;OH,Meigs,39.029,-82.029,c;OH,Portage,41.159,-81.245,c;OH,Richland,40.760,-82.523,c;OK,Kay,36.704,-97.069,c;OK,Muskogee,35.751,-95.375,c;OR,Clatsop,46.187,-123.826,c;PA,Allegheny,40.432,-80.010,c;RI,Providence,41.822,-71.413,c;SC,Anderson,34.500,-82.647,c;SC,Charleston,32.782,-79.937,c;SC,Kershaw,34.252,-80.604,c;TN,Shelby,35.134,-90.043,cx;TX,Dallas,32.767,-96.603,c;TX,DeWitt,29.093,-97.290,c;TX,Galveston,29.295,-94.807,c;TX,Hidalgo,26.154,-97.991,c;TX,Llano,30.746,-98.675,c;TX,Tarrant,32.643,-97.369,c;TX,Wilbarger,34.146,-99.300,c;TX,Williamson,30.633,-97.664,c;VA,Alexandria (city),38.837,-77.065,c;VA,Clarke,39.152,-77.980,c;VA,Essex,37.826,-76.934,c;VA,Fauquier,38.862,-77.776,c;VA,Norfolk (city),36.848,-76.272,c;VA,Radford (city),37.132,-80.572,c;WI,Barron,45.506,-91.737,c;WI,Dane,43.074,-89.386,c;WI,Dunn,44.874,-91.923,c;WI,Sheboygan,43.756,-87.711,c;WV,Jackson,38.949,-81.758,c;WV,McDowell,37.403,-81.464,c;WV,Randolph,38.925,-79.846,c
+Grace Episcopal Church Cemetery|AL,Montgomery,32.355,-86.097,g;LA,West Feliciana,30.776,-91.387,g;MD,Montgomery,39.006,-77.038,g;NC,Burke,35.743,-81.686,g
+Grace Episcopal Church Historical Marker|KY,Christian,36.867,-87.488,p;MI,Hillsdale,41.984,-84.660,p;MI,Macomb,42.594,-82.880,p;NE,Webster,40.088,-98.519,p
+Grace Episcopal Church of Lockport|NY,Niagara,43.167,-78.693,c
+Grace Episcopal Churchyard|NY,Queens,40.704,-73.801,g
+Grace Episcopal Day School|FL,Clay,30.166,-81.705,s;MD,Montgomery,39.006,-77.038,s;MD,Montgomery,39.010,-77.080,s;VA,York,37.237,-76.508,s
+Grace Episcopal School|FL,Marion,29.187,-82.132,s;FL,Marion,29.189,-82.123,s;LA,Ouachita,32.516,-92.125,s;VA,Alexandria (city),38.837,-77.064,s
+Grace Epworth United Methodist Church|OK,Washington,36.750,-95.966,c
+Grace Estate Preserve|NY,Suffolk,41.021,-72.234,p
+Grace Ethiopian Church|VA,Fairfax,38.781,-77.231,c
+Grace Evangelical And Reformed Church|KY,Kenton,39.081,-84.517,cx
+Grace Evangelical Baptist Church|TX,Dallas,32.631,-96.939,c
+Grace Evangelical Brethren Church|PA,Bucks,40.323,-75.324,c
+Grace Evangelical Church|IA,Buchanan,42.467,-91.901,c;IA,Plymouth,42.628,-96.292,c;IA,Scott,41.577,-90.560,c;IL,DuPage,41.774,-88.146,c;NJ,Ocean,39.949,-74.074,c;NY,Chautauqua,42.476,-79.334,c;TN,Davidson,36.152,-86.828,c;WA,Island,48.297,-122.692,c;WI,Milwaukee,43.082,-87.942,c
+Grace Evangelical Congregational Church|OH,Hancock,41.037,-83.654,c;PA,Berks,40.514,-75.781,c
+Grace Evangelical Covenant Church|IL,Cook,41.958,-87.719,c;NY,Onondaga,43.179,-76.151,c
+Grace Evangelical Free Church|CA,Lake,38.961,-122.832,c;CA,Los Angeles,33.915,-118.083,c;CA,Riverside,33.688,-117.237,c;CA,Sacramento,38.509,-121.454,c;FL,Palm Beach,26.686,-80.036,c;FL,Palm Beach,26.835,-80.103,c;IA,Cerro Gordo,43.148,-93.226,c;IA,Clayton,42.867,-91.399,c;IA,Story,41.895,-93.601,c;IA,Wright,42.651,-93.903,c;IL,Cook,41.937,-87.796,c;KY,Jefferson,38.288,-85.509,c;MI,Kent,43.161,-85.553,c;MN,Anoka,45.101,-93.253,c;MN,Grant,45.989,-95.963,c;MN,Olmsted,43.856,-92.476,c;MN,St. Louis,46.859,-92.060,c;NJ,Morris,41.019,-74.514,c;NV,Clark,36.161,-115.206,c;OH,Hamilton,39.227,-84.465,c;TN,Shelby,35.045,-90.041,c;VT,Washington,44.165,-72.657,c;WA,Spokane,47.949,-117.469,c;WI,Walworth,42.529,-88.600,c
+Grace Evangelical Lutheran Church|AZ,Maricopa,33.541,-112.180,c;AZ,Navajo,34.243,-110.063,c;AZ,Pima,32.233,-110.961,c;CA,Riverside,34.012,-117.476,c;CA,San Francisco,37.740,-122.491,c;CO,Arapahoe,39.630,-104.978,cx;CT,Middlesex,41.531,-72.651,c;GA,Fulton,33.786,-84.355,c;IL,Cook,41.865,-87.870,c;IL,Cook,41.901,-87.808,c;IL,Cook,42.088,-87.909,c;IL,McHenry,42.318,-88.470,c;KS,Graham,39.369,-99.855,c;KS,McPherson,38.376,-97.658,c;KS,Seward,37.050,-100.939,c;LA,Orleans,29.996,-90.110,c;MD,Frederick,39.534,-77.315,c;MI,Iosco,44.283,-83.490,c;MI,Lenawee,42.007,-83.940,c;MI,Menominee,45.694,-87.521,c;MI,Muskegon,43.179,-86.179,c;MN,Brown,44.289,-94.727,c;MN,Le Sueur,44.457,-93.910,c;NJ,Bergen,40.846,-73.996,c;NY,Chautauqua,42.479,-79.335,c;NY,Oswego,43.453,-76.499,c;OH,Clark,39.945,-83.807,c;OH,Columbiana,40.839,-80.541,c;OH,Franklin,39.916,-82.875,c;OH,Franklin,40.127,-82.930,c;OH,Jefferson,40.370,-80.638,c;OH,Medina,41.027,-81.730,c;OH,Summit,41.124,-81.549,c;OH,Wood,41.343,-83.795,c;PA,Berks,40.304,-75.968,c;VA,Waynesboro (city),38.063,-78.893,c;WI,Brown,44.510,-88.014,c;WI,Eau Claire,44.685,-91.128,c;WI,Fond du Lac,43.636,-88.759,c;WI,Green,42.601,-89.641,c;WI,La Crosse,43.784,-91.217,c;WI,Manitowoc,44.107,-87.669,c;WI,Milwaukee,42.991,-87.950,c;WI,Milwaukee,43.046,-87.909,c;WI,Waukesha,43.011,-88.219,c;WI,Waukesha,43.177,-88.111,c;WI,Winnebago,44.010,-88.541,c;WV,Kanawha,38.377,-81.813,c
+Grace Evangelical Mennonite Church|IL,Tazewell,40.600,-89.459,c
+Grace Evangelical Methodist Church|AZ,Maricopa,33.564,-112.071,c;CA,San Diego,32.738,-117.101,c
+Grace Evangelical Presbyterian Church|KS,Douglas,38.990,-95.278,c
+Grace Evangelical School|MI,Muskegon,43.179,-86.179,s
+Grace Evangelical United Brethren Church|OH,Stark,40.798,-81.366,c
+Grace Evangelistic Ministries|TN,Davidson,36.124,-86.708,c
+Grace Eve Lutheran School|NE,Cherry,42.875,-100.563,s
+Grace Falls|CO,Larimer,40.323,-105.689,f
+Grace Family Church|IA,Keokuk,41.198,-92.092,c;LA,East Baton Rouge,30.483,-91.059,c
+Grace Family Fellowship|NY,Schenectady,42.802,-73.930,c;OK,Washita,35.283,-98.989,c
+Grace Family Fellowship Church|AZ,Maricopa,33.651,-112.105,c;WA,Pacific,46.329,-124.055,c
+Grace Farms|NY,Chemung,42.045,-76.720,;NY,Oswego,43.303,-76.197,
+Grace Farrar Cole School|MA,Plymouth,42.168,-70.880,s
+Grace Federated Church|MA,Suffolk,42.384,-71.017,c
+Grace Fellowship|MI,Kent,43.068,-85.651,c;NY,Steuben,42.153,-77.075,c
+Grace Fellowship Assembly Church|WA,King,47.653,-122.401,c
+Grace Fellowship Baptist Church|FL,Seminole,28.675,-81.328,c;FL,St. Lucie,27.305,-80.371,c;IL,Cook,41.769,-87.615,c;LA,East Baton Rouge,30.357,-91.125,c;LA,Ouachita,32.504,-92.118,c;MO,Jackson,38.982,-94.444,c;MS,Jackson,30.424,-88.749,c;TX,Bexar,29.512,-98.623,c
+Grace Fellowship Bible Church|TX,Harris,30.002,-95.145,c
+Grace Fellowship Center|FL,Pinellas,27.771,-82.691,c
+Grace Fellowship Chapel|NJ,Somerset,40.682,-74.643,c
+Grace Fellowship Christian Church|IA,Marion,41.408,-92.916,c
+Grace Fellowship Christian School|GA,Spalding,33.219,-84.238,s
+Grace Fellowship Church|AL,Conecuh,31.305,-87.220,c;AL,Mobile,30.664,-88.153,c;AZ,Coconino,35.200,-111.636,c;AZ,Maricopa,33.388,-112.592,c;AZ,Yuma,32.671,-114.143,c;CA,Riverside,33.938,-117.536,c;CA,San Bernardino,34.149,-117.607,c;CA,San Diego,32.800,-116.978,c;CT,Fairfield,41.419,-73.343,c;FL,Duval,30.285,-81.494,c;GA,Spalding,33.262,-84.267,c;IA,Washington,41.483,-91.706,c;IA,Winneshiek,43.293,-91.770,c;IL,Cook,41.616,-87.787,c;IL,Will,41.526,-87.887,c;IL,Winnebago,42.314,-89.037,c;IN,Jefferson,38.773,-85.418,c;KS,Leavenworth,39.301,-94.909,c;KS,Montgomery,37.049,-95.655,c;KY,Lincoln,37.481,-84.640,c;LA,Orleans,29.964,-90.044,c;MA,Essex,42.553,-70.925,c;MI,Gladwin,44.091,-84.587,c;MI,Kalamazoo,42.284,-85.624,c;MN,Hennepin,45.138,-93.395,c;MS,Harrison,30.364,-89.126,c;NE,Buffalo,40.718,-99.106,c;NY,Orange,41.379,-74.686,c;NY,Saratoga,42.866,-73.743,c;OK,Comanche,34.620,-98.460,c;OK,Tulsa,36.020,-95.851,c;PA,Allegheny,40.382,-80.044,c;TX,Eastland,32.390,-98.977,c;TX,Erath,32.214,-98.192,c;TX,Hunt,32.904,-96.047,c;TX,Tarrant,32.693,-97.353,c;TX,Williamson,30.703,-97.744,c;VA,Hampton (city),37.013,-76.405,c;VA,Warren,38.934,-78.207,c;WA,King,47.394,-122.193,c;WA,King,47.674,-122.362,c;WA,Pierce,47.154,-122.440,c;WA,Snohomish,47.835,-122.319,c
+Grace Fellowship Church Center|MO,St. Louis (city),38.675,-90.228,c
+Grace Fellowship Church of God|TX,Bowie,33.477,-94.103,c
+Grace Fellowship Evangelical Free Church|KS,Johnson,38.898,-94.704,c
+Grace Fellowship Foursquare Church|CA,Merced,37.297,-120.473,c
+Grace Fellowship International Church|TX,Tarrant,32.823,-97.159,c
+Grace Fellowship Mennonite Church|MI,Charlevoix,45.330,-85.212,c
+Grace Fellowship Presbyterian Church|AL,Baldwin,30.311,-87.692,c
+Grace Fellowship Southern Baptist Church|WV,Monongalia,39.704,-80.301,c
+Grace Fellowship United Methdist Church|TX,Fort Bend,29.745,-95.751,c
+Grace Fellowship in Christ Jesus Church|TX,Dallas,32.742,-96.874,c
+Grace Fellowship of Lakewood|CO,Jefferson,39.720,-105.101,c
+Grace Fellowship of Nashua|NH,Hillsborough,42.765,-71.467,c
+Grace Filipino Christian Church|CA,Los Angeles,33.872,-118.129,c
+Grace Fire Department|ID,Caribou,42.577,-111.730,;MS,Issaquena,32.969,-90.965,
+Grace First Baptist Church|TX,Bexar,29.405,-98.647,c
+Grace First Presbyterian Church|CA,Los Angeles,33.829,-118.100,c
+Grace Fish Hatchery|ID,Caribou,42.472,-111.710,
+Grace Ford Salvatori Hall of Letters, Arts and Sciences|CA,Los Angeles,34.021,-118.288,
+Grace Foursquare Church|OR,Multnomah,45.539,-122.579,c;WA,Clark,45.616,-122.404,c
+Grace Free Presbyterian Church|NH,Hillsborough,42.978,-71.475,c
+Grace Free Will Baptist Church|CA,Contra Costa,37.976,-122.025,c;OK,Tulsa,35.969,-95.815,c;SC,Florence,33.879,-79.766,c;TN,Shelby,35.020,-89.822,c
+Grace Freewill Baptist Church|AL,Tuscaloosa,33.188,-87.461,c;MI,Calhoun,42.257,-84.712,c;OK,Oklahoma,35.421,-97.554,c;TN,Davidson,36.161,-86.847,c
+Grace Freewill Church|MO,Jefferson,38.444,-90.365,c
+Grace Full Gospel Church|GA,Chatham,32.092,-81.119,c
+Grace Fundamental Church|CA,Tulare,36.061,-119.021,c
+Grace Furnace|VA,Botetourt,37.637,-79.979,
+Grace Garden Child Development Center|TX,Travis,30.335,-97.741,
+Grace Garden Presbyterian Church|NY,Queens,40.765,-73.828,c
+Grace Gardens|NY,Yates,42.736,-76.978,
+Grace Gardens of Leawood Assisted Living Facility|KS,Johnson,38.868,-94.647,
+Grace General Baptist Church|CA,Kern,35.381,-118.974,c
+Grace Gospel Assembly of God|NY,Schuyler,42.425,-76.812,c
+Grace Gospel Bible Church|MN,Anoka,45.164,-93.305,c
+Grace Gospel Chapel|NJ,Hudson,40.744,-74.054,c;OK,Oklahoma,35.429,-97.509,c;PA,Bucks,40.375,-75.146,c;TN,Shelby,35.100,-89.940,c
+Grace Gospel Church|IL,Cook,41.983,-87.765,c;MO,Greene,37.104,-93.095,c;MT,Lewis and Clark,46.651,-112.016,c;MT,Toole,48.883,-111.911,c;NJ,Ocean,39.942,-74.223,c;NY,Bronx,40.825,-73.907,c;NY,Suffolk,40.774,-73.003,c;OH,Hardin,40.773,-83.825,c;OH,Washington,39.420,-81.450,c;WV,Cabell,38.413,-82.476,c
+Grace Gospel Community Church|OH,Franklin,39.962,-83.040,c
+Grace Gospel Hall|OH,Lorain,41.444,-82.162,c
+Grace Gospel Mission|OH,Muskingum,39.936,-82.002,c
+Grace Graham Lake|TX,McMullen,28.503,-98.696,l
+Grace Graham Lake Dam|TX,McMullen,28.504,-98.697,d
+Grace Greenwood Mine|CO,Teller,38.731,-105.163,n
+Grace Hall|NY,Westchester,41.184,-73.865,;OH,Cuyahoga,41.495,-81.467,
+Grace Hampden Methodist Church|MD,Baltimore (city),39.331,-76.633,c
+Grace Harbor|MI,Keweenaw,47.871,-89.225,b
+Grace Harbor Community Church|RI,Providence,41.841,-71.395,c
+Grace Harbor Covenant Church|WA,Grays Harbor,46.976,-123.816,c
+Grace Harbor Farms Museum|WA,Whatcom,48.935,-122.609,
+Grace Hartley Memorial Hospital|NC,Avery,36.157,-81.867,h
+Grace Harvest Church|AL,Houston,31.225,-85.398,c
+Grace Harvester Church|WV,Ohio,40.068,-80.723,c
+Grace Hauenstein Library|MI,Kent,42.960,-85.625,
+Grace Health and Rehabilitation Center|LA,East Feliciana,30.837,-91.001,h
+Grace Healthcare of Phoenix|AZ,Maricopa,33.497,-112.103,
+Grace Henderson Elementary School|CA,San Bernardino,34.849,-114.614,s
+Grace Hill|CA,Los Angeles,34.126,-118.152,m;IA,Washington,41.264,-91.832,
+Grace Hill Cemetery|AL,Jefferson,33.474,-86.843,g;IA,Sioux,43.006,-96.472,g;IA,Washington,41.259,-91.828,g;KS,Republic,39.762,-97.653,g;OK,Noble,36.278,-97.267,g;SD,Hutchinson,43.211,-97.964,g;TX,Gregg,32.501,-94.748,g
+Grace Hill Charter Elementary School|AR,Benton,36.343,-94.142,s
+Grace Hill Elementary School|AR,Benton,36.343,-94.142,s
+Grace Hill Jacobs Office Classroom Building|MD,Baltimore (city),39.311,-76.659,
+Grace Hill Mennonite Church|KS,Harvey,38.030,-97.180,c
+Grace Hill Mennonite Church Cemetery|KS,Harvey,38.029,-97.181,g
+Grace Hoadley Dodge Vocational School|NY,Bronx,40.855,-73.882,s
+Grace Holiness Church|FL,Columbia,30.199,-82.630,c
+Grace Home Assisted Living Facility|VA,Richmond (city),37.547,-77.447,
+Grace Hope Presbyterian Church|KY,Jefferson,38.240,-85.692,c
+Grace Hospital|KS,Reno,38.061,-97.931,h;MI,Wayne,42.353,-83.058,h;MI,Wayne,42.428,-83.170,h;MT,Dawson,47.106,-104.714,hx;OH,Cuyahoga,41.480,-81.693,h;TX,Bexar,29.422,-98.529,h;WV,McDowell,37.431,-81.583,hx
+Grace Hospital Fairview|OH,Cuyahoga,41.450,-81.824,h
+Grace Hospital Huron|OH,Cuyahoga,41.525,-81.583,h
+Grace Hospital Lakewood|OH,Cuyahoga,41.484,-81.796,h
+Grace House|VA,Wise,36.960,-82.386,
+Grace House Assisted Living Center|MD,Montgomery,39.111,-77.065,
+Grace House Christian Church|OH,Summit,41.107,-81.511,c
+Grace Howard Mission|SD,Buffalo,43.974,-99.268,cx
+Grace Hudson Elementary School|CA,Mendocino,39.123,-123.206,s
+Grace Hudson Museum|CA,Mendocino,39.148,-123.206,
+Grace Immanuel Baptist Church|NV,Clark,36.201,-115.152,c
+Grace Immanuel Reformed Baptist Church|MI,Kent,42.980,-85.608,c
+Grace Immanuel United Church of Christ|KY,Jefferson,38.259,-85.721,c
+Grace Independent Baptist Church|MS,Jackson,30.501,-88.536,c;PA,Berks,40.343,-75.628,c;TX,Galveston,29.498,-95.140,c;WI,Rock,42.779,-89.301,c
+Grace Independent Church|PA,Montgomery,40.167,-75.385,c
+Grace Independent Methodist Church|OH,Franklin,39.987,-82.999,c
+Grace Institutional Baptist Church|VA,Richmond (city),37.514,-77.476,c
+Grace Interdenominational Church|TN,Davidson,36.178,-86.806,c
+Grace International Church|FL,Duval,30.315,-81.755,c
+Grace Island|MI,Keweenaw,47.881,-89.220,i;SC,Georgetown,33.141,-79.280,i
+Grace Island Campground|MI,Keweenaw,47.883,-89.217,
+Grace James School|AR,Johnson,35.478,-93.464,sx
+Grace Jordan Elementary School|ID,Ada,43.592,-116.262,s
+Grace Junior High School|ID,Caribou,42.570,-111.731,s
+Grace K Johnson Park|IL,Lee,41.833,-89.480,p
+Grace Kids Day Care Center|LA,St. Charles,29.927,-90.368,s
+Grace King High School|LA,Jefferson,30.013,-90.166,s
+Grace Korean Baptist Church|CO,Arapahoe,39.624,-104.881,c
+Grace Korean Church|IL,Rock Island,41.512,-90.469,c;MI,Marquette,46.391,-87.394,c
+Grace Korean Methodist Church|NJ,Bergen,40.991,-74.029,c
+Grace Korean Methodist Fellowship Church|OR,Washington,45.484,-122.806,c
+Grace Korean Presbyterian Church|NY,Queens,40.778,-73.769,c;TX,El Paso,31.800,-106.504,c
+Grace Lake|CA,Shasta,40.483,-121.864,l;CO,El Paso,39.012,-104.995,l;FL,Seminole,28.717,-81.374,l;GA,Troup,33.000,-85.145,l;MI,Gogebic,46.247,-89.464,l;MI,Marquette,46.467,-87.491,l;MN,Cook,47.872,-90.967,l;MN,Hubbard,47.409,-94.745,l;MO,Carroll,39.431,-93.252,l;MT,Beaverhead,45.611,-112.992,l;MT,Flathead,48.791,-113.999,l;MT,Gallatin,45.366,-111.348,l;MT,Meagher,46.443,-111.236,l;SC,Greenville,34.968,-82.399,l;TX,Jack,33.294,-97.957,l;TX,Jack,33.296,-97.981,l;TX,Walker,30.663,-95.349,l;WY,Big Horn,44.349,-107.298,l
+Grace Lake Dam|MO,Carroll,39.430,-93.250,d;TX,Jack,33.292,-97.959,d;TX,Jack,33.297,-97.980,d;TX,Walker,30.662,-95.347,d
+Grace Lakes|WA,King,47.741,-121.110,l
+Grace Landing Community Church|MD,Wicomico,38.307,-75.630,c
+Grace Landmark Missionary Baptist Church|TN,Shelby,35.027,-90.056,c
+Grace Lao Baptist Church|CA,San Diego,32.679,-117.101,c
+Grace Larson Park|IA,Floyd,43.066,-92.681,p
+Grace Lawn Cemetery|AR,Crawford,35.446,-94.327,g;IN,Elkhart,41.678,-85.697,g;IN,Elkhart,41.679,-85.957,g;KS,Elk,37.459,-96.272,g
+Grace Learning Center|LA,Ascension,30.227,-90.912,s
+Grace Library|PA,Allegheny,40.439,-79.964,
+Grace Life Church|MN,Lyon,44.439,-95.797,c
+Grace Lode Mine|MT,Park,45.034,-109.953,n
+Grace Lord Park|NJ,Morris,40.905,-74.414,p
+Grace Love Elementary School|MS,Forrest,31.320,-89.279,s
+Grace Lutheran Brethren Church|ND,Burleigh,46.809,-100.755,c
+Grace Lutheran Cemetery|MI,Alpena,45.062,-83.463,g;MN,Cass,46.572,-94.410,g;MN,Otter Tail,46.347,-95.469,g;MO,Perry,37.620,-89.718,g;ND,Burleigh,46.837,-100.141,g;PA,Bedford,39.878,-78.424,g;SD,Turner,43.149,-97.003,g;TX,Dawson,32.587,-101.833,g;WI,Winnebago,44.195,-88.664,g;WI,Wood,44.600,-90.278,g
+Grace Lutheran Church|AL,Calhoun,33.664,-85.848,c;AL,Mobile,30.682,-88.069,c;AL,Montgomery,32.376,-86.292,c;AR,Pulaski,34.762,-92.331,c;AZ,Cochise,31.415,-109.877,c;AZ,Maricopa,33.461,-112.069,c;AZ,Mohave,35.206,-114.025,c;AZ,Pinal,32.874,-111.709,c;CA,Alameda,37.683,-122.067,c;CA,Butte,39.363,-121.693,c;CA,Contra Costa,37.898,-122.289,c;CA,Contra Costa,37.939,-122.346,c;CA,Contra Costa,38.011,-121.900,c;CA,Fresno,36.744,-119.733,c;CA,Humboldt,40.120,-123.823,c;CA,Imperial,32.788,-115.561,c;CA,Inyo,37.366,-118.398,c;CA,Kern,35.383,-119.025,c;CA,Kern,35.630,-117.678,c;CA,Los Angeles,33.975,-118.189,c;CA,Los Angeles,34.003,-118.290,c;CA,Los Angeles,34.010,-118.399,c;CA,Los Angeles,34.097,-118.135,c;CA,Los Angeles,34.693,-118.146,c;CA,Nevada,39.211,-121.062,c;CA,Orange,33.824,-117.919,c;CA,Riverside,33.863,-117.585,c;CA,Riverside,33.875,-117.572,c;CA,Sacramento,38.613,-121.287,c;CA,Sacramento,38.675,-121.220,c;CA,San Bernardino,34.110,-117.361,c;CA,San Bernardino,34.839,-114.615,c;CA,San Diego,32.750,-117.146,c;CA,San Diego,33.107,-117.081,c;CA,San Mateo,37.537,-122.312,c;CA,Santa Barbara,34.440,-119.749,c;CA,Santa Barbara,34.957,-120.430,c;CA,Santa Clara,37.427,-122.127,c;CA,Sonoma,38.815,-123.023,c;CA,Tulare,36.321,-119.302,c;CA,Ventura,34.265,-119.210,c;CT,Hartford,41.686,-72.936,c;CT,Hartford,41.770,-72.701,c;DC,District of Columbia,38.943,-77.037,c;DE,New Castle,39.768,-75.669,c;FL,Collier,26.141,-81.792,c;FL,Duval,30.359,-81.494,c;FL,Hillsborough,28.040,-82.504,c;FL,Leon,30.468,-84.229,c;FL,Monroe,24.566,-81.801,c;FL,Pinellas,27.929,-82.769,c;FL,St. Lucie,27.270,-80.364,c;FL,Volusia,29.300,-81.045,c;IA,Benton,41.907,-92.084,c;IA,Black Hawk,42.486,-92.345,c;IA,Bremer,42.807,-92.260,c;IA,Buchanan,42.472,-92.063,c;IA,Buena Vista,42.645,-95.220,c;IA,Buena Vista,42.862,-94.982,c;IA,Clinton,41.825,-90.537,c;IA,Dallas,41.616,-94.017,c;IA,Dickinson,43.432,-95.101,c;IA,Dubuque,42.446,-90.928,c;IA,Fayette,42.843,-91.803,c;IA,Jasper,41.699,-93.043,c;IA,Mahaska,41.286,-92.624,c;IA,O'Brien,43.090,-95.624,c;IA,Plymouth,42.776,-96.154,c;IA,Polk,41.622,-93.690,c;IA,Scott,41.541,-90.558,c;IA,Webster,42.503,-94.185,c;IA,Woodbury,42.479,-95.785,c;IA,Woodbury,42.480,-96.364,c;IA,Worth,43.280,-93.375,c;IL,Cass,39.949,-90.212,c;IL,Cook,41.594,-87.589,c;IL,Cook,41.737,-87.864,c;IL,Cook,41.815,-87.898,c;IL,Cook,41.819,-87.874,c;IL,Cook,41.841,-87.727,c;IL,Cook,41.929,-87.807,c;IL,Cook,42.019,-88.184,c;IL,Cook,42.028,-87.693,c;IL,Cook,42.127,-87.836,c;IL,DuPage,41.878,-88.065,c;IL,DuPage,41.890,-87.980,c;IL,DuPage,41.936,-87.940,c;IL,Edgar,39.604,-87.695,c;IL,Fulton,40.559,-90.033,c;IL,Grundy,41.431,-88.424,c;IL,Kane,41.763,-88.318,c;IL,Kane,41.948,-88.477,c;IL,Lake,42.273,-87.949,c;IL,Shelby,39.352,-88.618,c;IL,Will,41.299,-88.136,c;IL,Winnebago,42.312,-89.061,c;IN,Lake,41.469,-87.517,c;IN,Marion,39.763,-86.251,c;KS,Allen,37.943,-95.403,c;KS,Butler,37.818,-96.865,c;KS,Chase,38.397,-96.534,c;KS,Grant,37.591,-101.356,c;KS,Osage,38.636,-95.835,c;KS,Pawnee,38.179,-99.106,c;KS,Rice,38.344,-98.217,c;KS,Sedgwick,37.651,-97.297,c;KS,Wyandotte,39.124,-94.668,c;LA,Orleans,29.929,-90.109,c;LA,Terrebonne,29.581,-90.740,c;MA,Norfolk,42.288,-71.213,c;MD,Carroll,39.576,-76.997,c;MD,Charles,38.531,-76.959,c;MD,Prince George's,38.964,-76.731,c;MD,Talbot,38.771,-76.073,c;ME,Androscoggin,44.121,-70.251,c;MI,Alpena,45.060,-83.439,c;MI,Barry,42.664,-85.285,c;MI,Bay,43.598,-84.076,c;MI,Berrien,41.986,-86.298,c;MI,Genesee,43.004,-83.720,c;MI,Houghton,47.103,-88.627,c;MI,Ingham,42.449,-84.440,c;MI,Ingham,42.740,-84.567,c;MI,Kent,42.873,-85.668,c;MI,Lake,43.864,-85.859,c;MI,Livingston,42.613,-83.942,c;MI,Marquette,46.284,-87.458,c;MI,Monroe,41.925,-83.392,c;MI,Ottawa,43.074,-85.919,c;MI,Tuscola,43.373,-83.593,c;MN,Aitkin,46.993,-93.598,c;MN,Becker,46.824,-95.837,c;MN,Big Stone,45.232,-96.162,c;MN,Blue Earth,44.166,-93.991,c;MN,Clearwater,47.529,-95.399,c;MN,Cottonwood,44.044,-95.437,c;MN,Dodge,44.032,-92.854,c;MN,Douglas,45.966,-95.598,c;MN,Fillmore,43.784,-91.833,c;MN,Freeborn,43.657,-93.354,c;MN,Grant,46.093,-95.817,c;MN,Hennepin,44.846,-93.249,c;MN,Kittson,48.773,-96.943,c;MN,Lac qui Parle,44.930,-96.058,c;MN,Lincoln,44.261,-96.291,c;MN,Lyon,44.316,-95.952,c;MN,Martin,43.650,-94.453,c;MN,McLeod,44.730,-94.353,c;MN,McLeod,44.886,-94.375,c;MN,Nobles,43.620,-95.596,c;MN,Norman,47.298,-96.512,c;MN,Olmsted,44.032,-92.450,c;MN,Olmsted,44.165,-92.534,c;MN,Otter Tail,46.324,-95.446,c;MN,Otter Tail,46.486,-96.098,c;MN,Polk,47.660,-96.019,c;MN,Polk,47.784,-96.589,c;MN,Redwood,44.605,-95.329,c;MN,Rock,43.659,-96.213,c;MN,Sherburne,45.408,-93.879,c;MN,St. Louis,46.844,-92.260,c;MN,St. Louis,47.426,-92.935,c;MN,St. Louis,47.498,-92.888,c;MN,St. Louis,47.901,-91.862,c;MN,Stearns,45.451,-95.003,c;MN,Waseca,44.077,-93.504,c;MN,Wilkin,46.280,-96.590,c;MN,Winona,43.914,-91.360,c;MN,Winona,44.028,-91.766,c;MS,Harrison,30.346,-89.146,c;MS,Harrison,30.361,-89.166,c;MT,Gallatin,45.890,-111.545,c;MT,Ravalli,46.244,-114.150,c;MT,Teton,47.615,-111.980,c;MT,Wibaux,47.375,-104.045,c;NC,Durham,36.010,-78.911,c;NC,Wake,35.849,-78.645,c;ND,Cass,46.870,-96.793,c;NE,Antelope,42.131,-98.028,c;NE,Cherry,42.875,-100.563,c;NE,Cheyenne,41.322,-102.971,c;NE,Cuming,41.840,-96.709,c;NE,Dawson,40.791,-99.741,c;NE,Deuel,41.093,-102.471,c;NE,Douglas,41.246,-95.951,c;NE,Fillmore,40.529,-97.590,c;NE,Franklin,40.098,-98.957,c;NE,Garden,41.331,-102.144,c;NE,Hall,40.822,-98.600,c;NE,Hall,40.918,-98.330,c;NE,Jefferson,40.143,-97.177,c;NE,Johnson,40.513,-96.160,c;NE,Keya Paha,42.824,-99.749,c;NE,Lancaster,40.798,-96.689,c;NE,Lincoln,41.158,-101.128,c;NE,Madison,42.029,-97.413,c;NE,Merrick,41.112,-98.001,c;NE,Platte,41.538,-97.488,c;NE,Seward,40.911,-97.099,c;NE,Sheridan,42.812,-102.201,c;NE,Thayer,40.169,-97.590,c;NE,Wayne,42.238,-97.017,c;NJ,Bergen,40.943,-74.037,c;NJ,Hudson,40.676,-74.110,c;NJ,Hudson,40.748,-74.050,c;NJ,Middlesex,40.521,-74.284,c;NM,Bernalillo,35.168,-106.524,c;NM,Chaves,32.703,-103.136,c;NY,Bronx,40.871,-73.888,c;NY,Broome,42.078,-76.052,c;NY,Chautauqua,42.479,-79.335,c;NY,Erie,42.718,-78.814,c;NY,Erie,42.852,-78.809,c;NY,Kings,40.688,-73.914,c;NY,Nassau,40.678,-73.666,c;NY,Nassau,40.689,-73.547,c;NY,Nassau,40.709,-73.593,c;NY,Niagara,43.034,-78.871,c;NY,Niagara,43.082,-78.962,c;NY,Orange,41.221,-74.291,c;NY,Queens,40.709,-73.850,c;NY,Queens,40.714,-73.735,c;NY,Queens,40.777,-73.908,c;NY,Schenectady,42.827,-73.894,c;NY,Suffolk,40.773,-72.852,c;NY,Westchester,40.983,-73.807,c;OH,Ashtabula,41.944,-80.558,c;OH,Cuyahoga,41.501,-81.573,c;OH,Darke,40.106,-84.629,c;OH,Erie,41.399,-82.809,c;OH,Geauga,41.651,-81.090,c;OH,Hamilton,39.155,-84.602,c;OH,Knox,40.303,-82.701,c;OH,Lorain,41.295,-82.228,c;OH,Lucas,41.687,-83.617,c;OH,Mahoning,41.098,-80.733,c;OH,Ottawa,41.488,-83.306,c;OH,Perry,39.896,-82.418,c;OH,Preble,39.745,-84.648,c;OH,Sandusky,41.349,-83.119,c;OH,Shelby,40.434,-84.041,c;OH,Trumbull,41.156,-80.581,c;OH,Tuscarawas,40.522,-81.476,c;OH,Williams,41.450,-84.745,c;OK,Custer,35.530,-98.708,c;OK,Oklahoma,35.411,-97.531,c;OK,Tulsa,36.153,-95.959,c;OR,Columbia,45.746,-122.877,c;OR,Multnomah,45.548,-122.584,c;PA,Allegheny,40.464,-79.983,c;PA,Berks,40.334,-75.916,c;PA,Susquehanna,41.703,-75.767,c;PA,Washington,40.204,-79.935,c;SC,Dorchester,32.965,-80.167,c;SC,York,34.936,-81.027,c;TN,Anderson,36.013,-84.245,c;TX,Bastrop,30.004,-97.150,c;TX,Bell,31.091,-97.733,c;TX,Bell,31.092,-97.740,c;TX,Bexar,29.429,-98.484,c;TX,El Paso,31.874,-106.423,c;TX,Ellis,32.351,-96.633,c;TX,Falls,31.312,-96.892,c;TX,Hays,29.875,-97.955,c;TX,Lamar,33.656,-95.537,c;TX,Lubbock,33.430,-101.651,c;TX,Montgomery,30.145,-95.219,c;TX,San Patricio,28.033,-97.511,c;TX,San Saba,32.438,-99.781,c;TX,Scurry,32.690,-100.919,c;TX,Tarrant,32.628,-97.370,c;TX,Tarrant,32.721,-97.109,c;TX,Val Verde,29.384,-100.911,c;TX,Victoria,28.821,-96.999,c;TX,Williamson,30.502,-97.689,c;UT,Grand,38.580,-109.558,c;UT,Salt Lake,40.574,-111.839,c;VA,Chesapeake (city),36.802,-76.242,c;VA,Chesterfield,37.337,-77.447,c;VA,Fairfax,38.857,-77.182,c;WA,Chelan,47.423,-120.336,c;WA,Chelan,47.522,-120.463,c;WA,Clark,45.621,-122.570,c;WA,Cowlitz,46.134,-122.956,c;WA,Jefferson,48.116,-122.772,c;WA,King,47.396,-122.301,c;WA,Pierce,47.201,-122.492,c;WA,Snohomish,47.852,-122.277,c;WA,Whatcom,48.995,-122.741,c;WI,Barron,45.610,-91.672,c;WI,Eau Claire,44.685,-91.128,c;WI,Eau Claire,44.809,-91.505,c;WI,Fond du Lac,43.832,-88.844,c;WI,Juneau,43.748,-90.276,c;WI,Kenosha,42.581,-87.834,c;WI,Lincoln,45.473,-89.748,c;WI,Marathon,45.047,-89.722,c;WI,Oconto,44.870,-88.136,c;WI,Outagamie,44.270,-88.425,c;WI,Sheboygan,43.834,-87.820,c;WI,Winnebago,44.037,-88.745,c;WI,Winnebago,44.195,-88.665,c;WV,Marion,39.480,-80.147,c
+Grace Lutheran Church Child Learning Center|FL,Miami-Dade,25.818,-80.284,
+Grace Lutheran Church Columbarium|PA,Centre,40.797,-77.855,g
+Grace Lutheran Church School|FL,Pinellas,27.816,-82.654,s
+Grace Lutheran Church of Burkburnett|TX,Wichita,34.096,-98.569,c
+Grace Lutheran Church of Hamilton|MD,Baltimore (city),39.349,-76.564,c
+Grace Lutheran Church of Pagedale|MO,St. Louis,38.682,-90.307,c
+Grace Lutheran Elementary School|ID,Bannock,42.898,-112.449,s;ND,Cass,46.860,-96.796,s;NE,Fillmore,40.525,-97.611,s
+Grace Lutheran Learning Center|FL,Broward,26.143,-80.122,s
+Grace Lutheran Parish|MN,Crow Wing,46.361,-94.187,c;MT,Prairie,46.836,-105.119,c
+Grace Lutheran Preschool and Kindergarten|WA,King,47.396,-122.301,s
+Grace Lutheran School|AZ,Maricopa,33.542,-112.180,s;CA,Los Angeles,34.694,-118.146,s;CA,San Mateo,37.537,-122.311,s;CA,Tulare,36.321,-119.302,s;FL,Duval,30.359,-81.495,s;FL,Monroe,24.550,-81.787,s;IL,Cook,41.901,-87.808,s;KS,Wyandotte,39.124,-94.667,s;MD,Charles,38.531,-76.960,s;MI,Berrien,42.029,-86.446,s;MN,Anoka,45.104,-93.261,s;NJ,Union,40.703,-74.273,s;NY,Nassau,40.664,-73.702,s;OH,Hamilton,39.155,-84.602,s;OR,Multnomah,45.507,-122.568,s;WA,Yakima,46.583,-120.516,s;WI,Milwaukee,42.889,-87.884,s;WI,Waukesha,43.177,-88.111,s;WI,Winnebago,44.010,-88.541,s
+Grace Luthern Church Cemetery|MN,Goodhue,44.373,-92.587,g
+Grace M Breckwedel Middle School|NJ,Middlesex,40.352,-74.437,s
+Grace McDonald Park|MI,Grand Traverse,44.682,-85.508,p
+Grace Memorial Baptist Church|AL,Talladega,33.463,-86.064,c;DC,District of Columbia,38.873,-76.972,c;IL,Cook,41.861,-87.736,c;MD,Baltimore (city),39.303,-76.600,c;MI,Muskegon,43.218,-86.221,c;MS,Harrison,30.378,-89.091,c;MS,Lee,34.263,-88.644,c;TN,Shelby,35.190,-89.856,c;TX,Bosque,31.780,-97.583,c;TX,Harris,29.652,-95.188,c
+Grace Memorial Cemetery|TX,Galveston,29.364,-95.058,g
+Grace Memorial Chapel|MA,Barnstable,41.553,-70.550,c
+Grace Memorial Christian School|OH,Franklin,39.925,-82.985,s
+Grace Memorial Church|VA,Bedford,37.293,-79.621,c
+Grace Memorial Church of Christ in Christian Union|OH,Franklin,39.926,-82.994,cx
+Grace Memorial Early Learning Center School|LA,St. Tammany,30.284,-89.735,s
+Grace Memorial Episcopal Church|LA,Tangipahoa,30.507,-90.463,c;MN,Wabasha,44.383,-92.049,c;OR,Multnomah,45.534,-122.648,c;VA,Fluvanna,37.717,-78.297,c;VA,Lynchburg (city),37.387,-79.177,c
+Grace Memorial Gardens|FL,Pasco,28.407,-82.659,g
+Grace Memorial House|NY,New York,40.732,-73.991,
+Grace Memorial Park Cemetery|LA,Iberville,30.268,-91.268,g
+Grace Memorial Presbyterian Church|PA,Allegheny,40.451,-79.957,c
+Grace Memorial True Faith Holiness Church|TN,Davidson,36.185,-86.804,c
+Grace Memorial United Methodist Church|KS,Montgomery,37.223,-95.715,c
+Grace Mennonite Church|AZ,Maricopa,33.564,-112.083,c;KS,Harvey,38.000,-97.538,c;OK,Garfield,36.388,-97.883,c
+Grace Mennonite Fellowship Cemetery|PA,Lancaster,40.143,-76.151,g
+Grace Methodist Church|CA,Los Angeles,33.768,-118.165,c;GA,Glynn,31.154,-81.491,c;IL,Cook,41.661,-87.684,c;IL,St. Clair,38.637,-90.096,c;MD,Queen Anne's,39.043,-76.067,c;NY,Orange,41.501,-74.029,c;NY,Rensselaer,42.749,-73.681,c;NY,Schenectady,42.795,-73.942,c;OH,Butler,39.398,-84.564,cx;OH,Huron,41.057,-82.728,c;OH,Morgan,39.648,-81.850,c;TX,Harris,29.780,-95.316,c;VA,Danville (city),36.598,-79.388,c;WI,Lincoln,45.180,-89.700,cx;WI,Rock,42.525,-89.012,cx;WV,Kanawha,38.375,-81.679,c
+Grace Methodist Church Cemetery|VA,Spotsylvania,38.274,-77.757,g
+Grace Methodist Church Historical Marker|MI,Houghton,47.122,-88.567,p
+Grace Methodist Episcopal Church|CA,Los Angeles,34.046,-118.213,cx;IL,Cook,41.891,-87.630,cx;MD,Prince George's,38.663,-76.805,cx;NJ,Essex,40.783,-74.217,c;OH,Champaign,40.107,-83.753,cx;TX,Dallas,32.793,-96.776,c
+Grace Methodist Evangelical Cemetery|IL,Stephenson,42.268,-89.773,g
+Grace Miller Elementary School|CA,Los Angeles,34.109,-117.775,s;VA,Fauquier,38.587,-77.763,s
+Grace Mine|CO,Boulder,40.041,-105.361,n;CO,Gilpin,39.890,-105.509,n;CO,Montrose,38.306,-108.753,n;CO,San Miguel,37.938,-107.811,n;PA,Berks,40.171,-75.880,n
+Grace Mine Diversion Dam|PA,Berks,40.180,-75.900,d
+Grace Mine Tailings Dam|PA,Berks,40.188,-75.868,d
+Grace Ministries|LA,Calcasieu,30.232,-93.211,c
+Grace Ministries of America|TN,Davidson,36.156,-86.783,c
+Grace Mission|NC,Wayne,35.355,-77.988,c;VA,Bristol (city),36.608,-82.139,c
+Grace Mission Church|FL,Marion,29.120,-82.036,cx;VA,Essex,37.827,-76.934,c
+Grace Missionary Baptist Church|AL,Mobile,30.806,-88.100,c;AR,Saline,34.610,-92.495,c;AR,Union,33.212,-92.655,c;CA,Madera,36.935,-120.051,c;CA,Sacramento,38.558,-121.324,c;CA,San Bernardino,34.077,-117.637,c;CA,San Diego,32.713,-117.062,c;IN,Lake,41.573,-87.355,c;IN,Marion,39.781,-86.146,c;KS,Shawnee,39.152,-95.663,c;LA,Ouachita,32.584,-92.075,c;MI,Macomb,42.498,-83.077,c;MI,Macomb,42.502,-82.941,c;NM,Bernalillo,35.131,-106.587,c;OH,Clermont,39.179,-84.279,c;OH,Hamilton,39.156,-84.455,c;OH,Montgomery,39.762,-84.265,c;TN,Shelby,35.175,-90.032,c;TX,Gregg,32.513,-94.769,c;TX,Harris,29.687,-95.334,c;TX,Harrison,32.548,-94.367,c
+Grace Missionary Church|AR,Craighead,35.827,-90.674,c;IL,Lake,42.446,-87.829,c;IN,Morgan,39.623,-86.352,c;MI,Van Buren,42.234,-85.785,c
+Grace Moravian Church|NY,Queens,40.675,-73.760,c
+Grace Mountain|MT,Powell,47.354,-113.116,m;OK,Comanche,34.817,-98.781,m
+Grace Nazarene Church|NY,Saratoga,43.086,-73.785,cx
+Grace New Covenant Apostolic Church|OH,Franklin,40.021,-82.967,c
+Grace New Life Assembly Church|WI,La Crosse,43.795,-91.237,c
+Grace Nicholson Art Gallery|CA,Los Angeles,34.146,-118.141,
+Grace Norton Rogers Elementary School|NJ,Mercer,40.272,-74.533,s
+Grace Olsen Kistler Living Center|MI,Ottawa,42.968,-85.885,
+Grace On Wings Air Ambulance|IN,Marion,39.725,-86.271,
+Grace Open Church|MI,Gogebic,46.470,-89.995,c
+Grace Orthodox Presbyterian Church|CA,Los Angeles,33.822,-118.286,c;DE,New Castle,39.451,-75.718,c;NJ,Bergen,40.921,-74.099,c;NJ,Union,40.639,-74.330,c;TX,Bexar,29.579,-98.596,c
+Grace Park|NC,Iredell,35.777,-80.893,p;OH,Summit,41.085,-81.510,p;WI,Sheboygan,43.767,-87.749,p
+Grace Park Elementary School|PA,Delaware,39.888,-75.344,s
+Grace Patterson Elementary School|CA,Solano,38.080,-122.237,s
+Grace Peak|NY,Essex,44.065,-73.757,m
+Grace Pentecostal Church|ME,Knox,44.093,-69.111,c;OK,Canadian,35.509,-97.755,c
+Grace Pentecostal Church of God|MI,Kent,42.984,-85.634,c
+Grace Pentecostal Tabernacle|CA,Kern,35.369,-118.992,c
+Grace Pit|CO,Moffat,40.512,-107.525,n
+Grace Place|IL,Cook,41.873,-87.629,
+Grace Place Baptist Church|OK,Oklahoma,35.375,-97.318,c
+Grace Playground|NY,Kings,40.672,-73.895,p
+Grace Plaza|NC,Buncombe,35.627,-82.552,
+Grace Plaza Nursing and Rehabilitation Center|NY,Nassau,40.789,-73.722,
+Grace Point|LA,St. Bernard,29.683,-89.387,x;NC,Pamlico,35.091,-76.610,;RI,Washington,41.183,-71.605,;VA,Lancaster,37.693,-76.351,b
+Grace Point Church|KS,Sedgwick,37.651,-97.480,c;WA,Clark,45.686,-122.680,c
+Grace Point Community Church|CO,Arapahoe,39.609,-104.987,c
+Grace Point Evangelical Free Church|MI,Lenawee,41.951,-84.004,c
+Grace Point Worship Center|MS,Marion,31.231,-89.906,c
+Grace Pointe Church|IL,DuPage,41.776,-88.118,c
+Grace Pond|ME,Somerset,45.477,-70.178,l
+Grace Pond Camp|ME,Somerset,45.484,-70.182,
+Grace Power Plant|ID,Caribou,42.537,-111.792,
+Grace Preparatory School|CA,Riverside,33.804,-117.106,s;VA,Stafford,38.426,-77.406,s
+Grace Presbyterian Church|AL,Mobile,30.647,-88.101,c;AR,Pulaski,34.760,-92.380,c;AZ,Cochise,31.474,-110.246,c;CA,Los Angeles,33.783,-118.191,c;CA,Los Angeles,34.121,-118.200,c;CA,Sacramento,38.592,-121.364,c;CA,San Diego,33.221,-117.227,c;CA,San Mateo,37.705,-122.458,c;CO,Arapahoe,39.595,-104.985,c;DE,Kent,39.174,-75.553,c;FL,Alachua,29.681,-82.340,c;FL,Madison,30.478,-83.416,c;FL,Marion,29.150,-82.106,c;IA,Pottawattamie,41.264,-95.842,c;IL,DuPage,41.864,-88.126,c;IL,Peoria,40.724,-89.595,c;LA,East Baton Rouge,30.535,-91.060,c;LA,Jefferson,29.988,-90.182,c;LA,Lafayette,30.193,-92.044,c;LA,St. Mary,29.803,-91.500,c;MD,Prince George's,38.963,-76.864,c;MD,Washington,39.699,-78.177,c;MI,Dickinson,46.088,-88.079,c;MN,Winona,44.049,-91.633,c;NC,Carteret,34.741,-76.633,c;NH,Belknap,43.516,-71.458,c;NJ,Essex,40.817,-74.205,c;OH,Cuyahoga,41.478,-81.808,c;OH,Lucas,41.656,-83.572,c;OK,Delaware,36.595,-94.770,c;OK,Oklahoma,35.585,-97.656,c;OR,Multnomah,45.556,-122.600,c;SC,Aiken,33.570,-81.732,c;TN,Davidson,36.091,-86.802,c;TN,Dyer,36.031,-89.382,c;TN,Shelby,35.088,-89.810,c;TX,Bell,31.081,-97.382,c;TX,Bexar,29.464,-98.542,c;TX,Collin,33.027,-96.778,c;TX,Hidalgo,26.184,-98.216,c;TX,Hunt,33.116,-96.100,c;TX,Midland,32.020,-102.107,c;TX,Midland,32.020,-102.108,c;TX,Montgomery,30.158,-95.460,c;TX,Montgomery,30.171,-95.501,c;TX,Tarrant,32.658,-97.137,c;TX,Victoria,28.825,-96.984,c;VA,Fairfax,38.789,-77.199,c;VA,Fairfax,38.895,-77.237,c;VA,King George,38.294,-77.120,c;VA,Lexington (city),37.779,-79.448,c;WI,Brown,44.510,-88.012,c;WI,Milwaukee,42.991,-87.887,c;WI,Sheboygan,43.801,-87.762,c
+Grace Presbyterian Church Associate Reformed Synod|FL,Seminole,28.691,-81.265,c
+Grace Presbyterian Church in America|FL,Martin,27.166,-80.274,c
+Grace Presbyterian Church of New York|NY,Queens,40.772,-73.789,c
+Grace Presbyterian Church of Washington|DC,District of Columbia,38.894,-77.022,c
+Grace Presbyterian Fellowship Church|TX,Williamson,30.495,-97.655,c
+Grace Presbytery Church|TX,Dallas,32.821,-96.876,c
+Grace Preschool|CA,San Diego,32.916,-117.130,s
+Grace Primitive Baptist Church|FL,Alachua,29.614,-82.348,c;GA,Upson,32.885,-84.326,c;TX,Harris,29.846,-95.332,c
+Grace Pump Pond|SC,Laurens,34.614,-81.990,l
+Grace Pump Pond Dam D-2978|SC,Laurens,34.617,-81.990,d
+Grace Ranch|NE,Garden,41.724,-102.157,
+Grace Ranch Pit|CA,Sonoma,38.576,-122.865,n
+Grace Recreation Pond|SC,Laurens,34.625,-81.984,l
+Grace Reform Baptist Church|MA,Essex,42.855,-70.977,c
+Grace Reform Church|NJ,Essex,40.733,-74.202,c
+Grace Reformed Baptist Church|NY,Nassau,40.666,-73.555,c
+Grace Reformed Church|CA,Kern,35.398,-118.953,c;CA,Sacramento,38.627,-121.321,c;CA,Sonoma,38.286,-122.456,c;DC,District of Columbia,38.909,-77.034,c;IA,Black Hawk,42.505,-92.382,c;IN,Lake,41.524,-87.327,c;MI,Kent,42.904,-85.703,c;MI,Ottawa,42.826,-86.117,c;NY,Kings,40.662,-73.957,c
+Grace Reformed Episcopal Church|MD,Harford,39.545,-76.093,c
+Grace Reformed Presbyterian Church|IA,Polk,41.644,-93.668,c;PA,Allegheny,40.447,-79.730,c
+Grace Reformed United Church of Christ|MD,Frederick,39.417,-77.409,c
+Grace Regular Baptist Church|IN,Marion,39.754,-86.128,c
+Grace Rocky Hill Lutheran Church Cemetery|MD,Frederick,39.531,-77.288,g
+Grace Romanian Baptist Church|CA,Yolo,38.592,-121.515,c
+Grace Romanian Pentecostal Church|TX,Harris,29.952,-95.477,c
+Grace S Beck Elementary School|PA,Northumberland,40.862,-76.786,s
+Grace S Thilles Elementary School|CA,Ventura,34.353,-119.056,s
+Grace Saint Lukes School|TN,Shelby,35.132,-90.003,s
+Grace Saint Paul's Episcopal Church|AZ,Pima,32.241,-110.937,c
+Grace Salmon Memorial Park|CT,Fairfield,41.135,-73.361,p
+Grace School|CA,Los Angeles,34.136,-117.851,s;CA,Orange,33.824,-117.921,s;CA,San Bernardino,34.129,-117.242,s;CO,Denver,39.731,-104.927,sx;FL,Miami-Dade,25.586,-80.396,s;GA,Lumpkin,34.535,-83.862,s;IL,Cook,41.841,-87.727,s;IL,Cook,41.930,-87.756,s;IL,Iroquois,41.001,-87.824,sx;IN,Marion,39.764,-86.251,s;MI,Bay,43.598,-84.076,s;MI,Presque Isle,45.494,-84.148,;MO,Carroll,39.601,-93.440,s;MO,Gasconade,38.221,-91.617,sx;NY,Queens,40.715,-73.735,s;OH,Summit,41.085,-81.537,s;OH,Tuscarawas,40.522,-81.477,s
+Grace School-Andersen Campus|FL,Marion,29.144,-82.138,s
+Grace Second Sediment Pond|SC,Laurens,34.618,-81.990,l
+Grace Senior High School|ID,Caribou,42.570,-111.731,s
+Grace Shepherdship Church|CA,Los Angeles,34.194,-118.527,c
+Grace Slavic Church|MN,Dakota,44.805,-93.207,c
+Grace Smith Elementary School|CA,Imperial,33.237,-115.518,s
+Grace Southern Baptist Church|KS,Allen,37.922,-95.407,c;OK,Texas,36.688,-101.482,c
+Grace Square|RI,Providence,41.821,-71.414,p
+Grace Steadman Theatre|PA,Tioga,41.808,-77.072,
+Grace Street Church of God|FL,Orange,28.671,-81.514,c
+Grace Street Fire Station|VA,Lynchburg (city),37.407,-79.144,
+Grace Street House|VA,Harrisonburg (city),38.442,-78.875,
+Grace Tabenacle United Pentecostal Church|TX,Jefferson,29.945,-93.996,c
+Grace Tabernacle|IN,Starke,41.316,-86.524,c;KY,Bath,38.151,-83.748,c;MS,Lowndes,33.564,-88.364,c;NC,Rutherford,35.496,-81.978,c;NJ,Monmouth,40.169,-74.027,c;PA,Allegheny,40.456,-79.879,c
+Grace Tabernacle Assembly of God Church|IA,Adams,40.981,-94.735,c
+Grace Tabernacle Baptist Church|AL,Mobile,30.649,-88.246,c;IA,Appanoose,40.743,-92.878,c
+Grace Tabernacle Church|AZ,Graham,32.824,-109.711,c;CA,Madera,37.077,-120.193,c;MI,Genesee,43.076,-83.696,c;MI,Ingham,42.748,-84.576,c;MO,St. Louis (city),38.665,-90.250,c;NY,Westchester,40.903,-73.790,c;TX,Bexar,29.387,-98.461,c
+Grace Tabernacle Church of God|CT,Hartford,41.777,-72.712,c;NY,Erie,42.885,-78.851,c
+Grace Tabernacle Church of God in Christ|NE,Douglas,41.268,-95.940,c;TX,Limestone,31.525,-96.525,c
+Grace Tabernacle Independent Baptist Church|FL,Hernando,28.552,-82.420,c
+Grace Taiwan Presbyterian Church|TX,Harris,29.710,-95.550,c
+Grace Temple|AZ,Maricopa,33.407,-112.052,c;CA,Santa Clara,37.331,-121.908,c;CA,Santa Cruz,36.934,-121.784,c;NM,Sandoval,35.239,-106.667,c;OH,Franklin,39.975,-82.968,c
+Grace Temple Apostolic Church|AZ,Maricopa,33.467,-112.122,c
+Grace Temple Apostolic Faith Church|MI,Muskegon,43.210,-86.224,c
+Grace Temple Assembly of God Church|IL,Tazewell,40.613,-89.442,c
+Grace Temple Baptist Church|AR,Sebastian,35.356,-94.391,c;AZ,Pima,32.198,-110.956,c;CA,Alameda,37.793,-122.246,c;MS,Harrison,30.370,-89.110,c;TX,Clay,33.821,-98.191,c;TX,Denton,33.216,-97.144,c;TX,Ellis,32.329,-96.621,c;TX,Tom Green,31.447,-100.478,c
+Grace Temple Church|GA,Fulton,33.773,-84.421,c;SC,Florence,34.187,-79.745,c;TX,McLennan,31.542,-97.176,c;TX,Smith,32.173,-95.085,c;TX,Tarrant,32.700,-97.305,c;TX,Travis,30.308,-97.680,c
+Grace Temple Church of God|AR,Pulaski,34.800,-92.426,c;IA,Polk,41.622,-93.605,c;KS,Wyandotte,39.057,-94.894,c;NY,Nassau,40.759,-73.571,c
+Grace Temple Church of God Established in Christ|IL,Cook,41.721,-87.626,c
+Grace Temple Church of God In Christ|MN,Hennepin,44.991,-93.303,c
+Grace Temple Church of God in Christ|AZ,Maricopa,33.437,-112.083,c;MI,Calhoun,42.252,-84.761,c;NV,Clark,36.180,-115.151,c;OH,Lucas,41.675,-83.550,c;TN,Shelby,35.108,-90.023,c;TX,Anderson,31.769,-95.616,c;TX,Lamar,33.670,-95.554,c
+Grace Temple Church of the Living God|FL,Citrus,28.755,-82.294,c
+Grace Temple Deliverance Center|MN,Hennepin,44.964,-93.270,c
+Grace Temple Holiness Church|AL,Mobile,30.698,-88.112,c;FL,Duval,30.372,-81.697,c;GA,Chattooga,34.488,-85.338,c
+Grace Temple Missionary Baptist Church|CA,Santa Barbara,34.637,-120.458,c;IL,Cook,41.874,-87.738,c;TX,Harris,29.856,-95.419,c
+Grace Temple Non-Denominational Church|MO,Jackson,39.091,-94.562,c
+Grace Temple Pentecostal Church|MO,Jackson,39.055,-94.548,c;TX,Dallas,32.765,-96.742,c
+Grace Temple Pentecostal Church of God|TX,Williamson,30.549,-97.676,c
+Grace Temple Pentecostal Holiness Church|CA,Kings,36.339,-119.638,c
+Grace Temple School|OH,Union,40.478,-83.411,sx
+Grace Temple Seventh Day Church|TX,Tarrant,32.714,-97.263,c
+Grace Theatre|NY,Kings,40.701,-73.946,
+Grace Town Hall|ND,Grand Forks,47.781,-97.710,
+Grace Trinity Community Church|MN,Hennepin,44.953,-93.299,c
+Grace Trinity Reformed United Church of Christ|MD,Frederick,39.395,-77.338,c
+Grace Truth Holiness Church|FL,Putnam,29.654,-81.639,c
+Grace Union African Methodist Episcopal Church|NJ,Essex,40.771,-74.198,c
+Grace Union American Methodist Church|NY,Oneida,43.216,-75.449,c
+Grace Union Church|KY,Metcalfe,36.952,-85.569,c;MA,Hampden,42.153,-72.423,c;VA,Surry,37.128,-76.831,c
+Grace United Baptist Church|DC,District of Columbia,38.929,-76.991,c
+Grace United Brethren Church|IL,Bureau,41.457,-89.675,c;MD,Washington,39.650,-77.729,cx
+Grace United Church|MO,Jackson,39.103,-94.544,c
+Grace United Church of Christ|IA,Johnson,41.683,-91.590,c;IA,Muscatine,41.590,-91.018,c;IL,Cook,41.785,-87.701,c;IL,Cook,41.927,-87.834,c;KS,Dickinson,38.923,-97.213,c;MD,Baltimore (city),39.273,-76.614,c;MD,Carroll,39.631,-77.258,c;MD,Carroll,39.661,-77.179,c;MN,Wabasha,44.245,-92.297,c;NY,Erie,42.922,-78.825,c;OH,Cuyahoga,41.569,-81.577,c;OH,Fairfield,39.713,-82.603,c;OH,Franklin,39.951,-82.870,c;OH,Stark,40.793,-81.536,c;OH,Stark,40.823,-81.383,c;OH,Summit,41.080,-81.525,c;PA,Allegheny,40.370,-79.852,c;PA,Berks,40.368,-75.919,c;WI,Marathon,44.958,-89.639,c;WI,Sheboygan,43.739,-87.788,c
+Grace United Church of Christ Cemetery|MD,Carroll,39.661,-77.180,g;PA,Columbia,40.882,-76.353,g;PA,Monroe,41.045,-75.311,g
+Grace United Church of Christ Memorial Garden|PA,Lancaster,40.076,-76.267,g
+Grace United Church of Christ of O'Fallon|MO,St. Charles,38.792,-90.685,c
+Grace United Methodist Church|AL,Jefferson,33.521,-86.731,c;AL,Lee,32.610,-85.462,c;AL,Mobile,30.589,-88.218,c;AR,White,35.253,-91.725,c;AZ,Cochise,31.345,-109.551,c;AZ,Maricopa,33.423,-111.788,c;CA,Fresno,36.738,-119.768,c;CA,Los Angeles,33.989,-118.346,c;CA,Los Angeles,34.169,-118.148,c;CA,Riverside,33.979,-117.336,c;CA,San Francisco,37.742,-122.494,c;CA,San Joaquin,37.967,-121.303,c;CA,Santa Cruz,36.978,-122.013,c;CO,Denver,39.668,-104.930,c;CT,Hartford,41.601,-72.857,c;DE,New Castle,39.746,-75.552,c;DE,Sussex,38.590,-75.291,c;FL,Alachua,29.652,-82.318,c;FL,Alachua,29.659,-82.441,c;FL,Orange,28.581,-81.454,c;FL,Orange,28.785,-81.262,c;FL,St. Johns,29.885,-81.307,c;GA,Chatham,32.012,-81.098,c;GA,Fulton,33.774,-84.372,c;GA,Newton,33.595,-83.867,c;IA,Allamakee,43.497,-91.290,c;IA,Appanoose,40.891,-92.815,c;IA,Buchanan,42.599,-91.642,c;IA,Calhoun,42.529,-94.534,c;IA,Cerro Gordo,43.165,-93.205,c;IA,Cherokee,42.819,-95.805,c;IA,Clay,43.141,-95.147,c;IA,Des Moines,40.802,-91.113,c;IA,Fayette,42.680,-91.913,c;IA,Floyd,43.128,-92.736,c;IA,Marshall,42.050,-92.904,c;IA,Mills,41.048,-95.744,c;IA,Scott,41.519,-90.620,c;IA,Story,42.188,-93.594,c;IA,Woodbury,42.473,-96.358,c;IA,Woodbury,42.475,-95.784,c;IL,Adams,39.942,-91.408,c;IL,Cumberland,39.321,-88.454,c;IL,Henry,41.164,-90.038,c;IL,Henry,41.457,-90.157,c;IL,Kane,41.906,-88.598,c;IL,Kane,42.034,-88.289,c;IL,Lake,42.279,-87.840,s;IL,Macon,39.850,-88.957,c;IL,Madison,38.894,-90.177,c;IL,Marion,38.628,-88.945,c;IL,McLean,40.473,-88.984,c;IL,Morgan,39.734,-90.235,c;IL,Peoria,40.672,-89.631,c;IL,Rock Island,41.513,-90.424,c;IL,Sangamon,39.798,-89.633,c;IL,Tazewell,40.573,-89.645,c;IL,Washington,38.346,-89.380,c;IL,Will,41.534,-88.125,c;IL,Winnebago,42.276,-89.111,c;IN,Johnson,39.484,-86.034,c;IN,Lake,41.549,-87.339,c;IN,Marion,39.773,-86.097,c;KS,Cowley,37.247,-96.978,c;KS,Johnson,38.920,-94.796,c;KS,Lyon,38.398,-96.186,c;KS,Sedgwick,37.675,-97.334,c;KS,Shawnee,39.023,-95.688,c;KS,Stafford,37.958,-98.966,c;KY,Campbell,39.092,-84.493,c;KY,Jefferson,38.196,-85.775,c;LA,Orleans,29.962,-90.080,c;MA,Middlesex,42.362,-71.107,c;MD,Allegany,39.590,-78.951,c;MD,Allegany,39.637,-78.763,c;MD,Baltimore,39.595,-76.810,c;MD,Baltimore (city),39.362,-76.624,c;MD,Dorchester,38.568,-76.078,c;MD,Harford,39.510,-76.166,c;MD,Montgomery,39.144,-77.201,c;MD,Prince George's,38.900,-76.916,c;MD,Prince George's,38.977,-76.992,c;MD,Washington,39.650,-77.729,c;MI,Berrien,41.828,-86.264,c;MI,Dickinson,45.788,-87.908,c;MI,Houghton,47.122,-88.567,c;MI,Ingham,42.712,-84.576,c;MI,Iron,46.233,-88.449,c;MI,Marquette,46.557,-87.410,c;MI,Monroe,41.808,-83.581,c;MN,Blue Earth,43.961,-94.169,c;MN,Cass,46.726,-94.406,c;MN,Clay,46.862,-96.752,c;MN,Crow Wing,46.578,-94.308,c;MN,Faribault,43.538,-93.711,c;MN,Marshall,48.198,-96.769,c;MN,Otter Tail,46.294,-96.058,c;MN,Stearns,45.381,-94.721,c;MN,Stearns,45.531,-94.160,c;MO,St. Louis (city),38.651,-90.300,c;MS,Adams,31.535,-91.381,c;MS,Grenada,33.753,-89.810,c;MS,Hinds,32.290,-90.194,c;MS,Washington,33.393,-91.030,c;MT,Beaverhead,45.217,-112.636,c;MT,Missoula,46.861,-114.024,c;MT,Park,45.654,-110.567,c;NC,Cleveland,35.253,-81.330,c;NC,New Hanover,34.239,-77.945,c;NC,Sampson,35.010,-78.319,c;NE,Adams,40.465,-98.652,c;NE,Adams,40.594,-98.408,c;NE,Douglas,41.221,-95.948,c;NE,Lancaster,40.817,-96.683,c;NE,Saline,40.625,-96.958,c;NE,Washington,41.473,-96.203,c;NH,Cheshire,42.935,-72.280,c;NJ,Hudson,40.764,-74.148,c;NJ,Morris,40.888,-74.558,c;NM,Otero,32.900,-105.960,c;NY,Chautauqua,42.106,-79.242,c;NY,Hamilton,43.501,-74.366,c;NY,Kings,40.676,-73.974,c;NY,Monroe,43.181,-77.633,c;NY,Nassau,40.665,-73.701,c;NY,Orange,41.387,-74.453,c;NY,Putnam,41.357,-73.836,c;NY,Queens,40.700,-73.754,c;NY,Rensselaer,42.514,-73.606,c;NY,Steuben,42.154,-77.061,c;NY,Suffolk,40.679,-73.366,c;OH,Allen,40.730,-84.106,c;OH,Auglaize,40.547,-84.384,c;OH,Butler,39.416,-84.585,c;OH,Clark,39.926,-83.833,c;OH,Clinton,39.295,-83.988,c;OH,Coshocton,40.272,-81.865,c;OH,Crawford,40.803,-82.972,c;OH,Defiance,41.292,-84.763,c;OH,Delaware,40.298,-83.050,c;OH,Fayette,39.538,-83.438,c;OH,Gallia,38.811,-82.201,c;OH,Hamilton,39.153,-84.457,c;OH,Jackson,39.051,-82.642,c;OH,Miami,40.149,-84.247,c;OH,Montgomery,39.773,-84.215,c;OH,Muskingum,39.943,-82.006,c;OH,Wood,41.588,-83.491,c;OH,Wyandot,40.952,-83.379,c;OK,Comanche,34.617,-98.468,c;OK,Jackson,34.634,-99.317,c;OK,Oklahoma,35.535,-97.592,c;OK,Tulsa,36.150,-96.047,c;PA,Berks,40.359,-75.915,c;PA,Erie,41.892,-80.365,c;RI,Washington,41.381,-71.826,c;SC,Abbeville,34.173,-82.374,c;SC,Aiken,33.496,-81.969,c;SC,Union,34.713,-81.619,c;TN,Shelby,35.035,-90.010,c;TX,Anderson,31.767,-95.634,c;TX,Bexar,29.413,-98.406,c;TX,Coryell,31.122,-97.903,c;TX,Dallas,32.793,-96.776,c;TX,El Paso,31.742,-106.367,c;TX,Harris,29.736,-94.972,c;TX,Tarrant,32.712,-97.165,c;TX,Tarrant,32.734,-97.377,c;TX,Travis,30.248,-97.749,c;VA,Manassas (city),38.739,-77.477,c;VA,Roanoke (city),37.313,-79.952,c;VA,Smyth,36.842,-81.525,c;VT,Caledonia,44.420,-72.023,c;VT,Washington,44.278,-72.425,c;WA,King,47.596,-122.294,c;WI,Clark,44.767,-90.596,c;WI,Dane,42.858,-89.538,c;WV,Mercer,37.266,-81.230,c;WV,Mineral,39.440,-78.978,c
+Grace United Methodist Church Cemetery|PA,Lancaster,39.997,-76.363,g;PA,Mercer,41.169,-80.083,g
+Grace United Methodist Church Graveyard|SC,Union,34.714,-81.619,g
+Grace United Methodist Church Preschool|DE,New Castle,39.746,-75.552,s
+Grace United Methodist Church of Logan Square|IL,Cook,41.928,-87.712,c
+Grace United Methodist Church of Sharpsburg|PA,Allegheny,40.497,-79.927,c
+Grace United Methodist Preschool|MD,Baltimore (city),39.361,-76.625,s
+Grace United Pentecostal Church|LA,East Baton Rouge,30.587,-91.150,c;TX,Fort Bend,29.700,-95.665,c
+Grace United Presbyterian Church|CA,Los Angeles,34.014,-118.138,c;IL,Cook,41.998,-88.145,c;MD,Baltimore (city),39.347,-76.660,c;NJ,Passaic,40.928,-74.218,c;VA,Martinsville (city),36.694,-79.879,c
+Grace United Protestant Church|IL,Cook,41.472,-87.698,c
+Grace United Reformed Church|MI,Kent,42.812,-85.435,c
+Grace Unity Fellowship Church|NY,Monroe,43.183,-77.608,c
+Grace Unity Missionary Baptist Church|TX,Harris,29.832,-95.342,c
+Grace University|NE,Douglas,41.247,-95.928,s
+Grace University Library|NE,Douglas,41.246,-95.927,
+Grace University Lutheran Church|MN,Hennepin,44.973,-93.231,c
+Grace View Manor Assisted Living Facility|NY,Chenango,42.548,-75.528,
+Grace Walk Community Church|AZ,Maricopa,33.423,-112.230,c
+Grace Warner Elementary School|NV,Washoe,39.529,-119.855,s
+Grace Watson Hall|NY,Monroe,43.084,-77.669,
+Grace Wesleyan Church|IA,Polk,41.598,-93.567,c;NY,Jefferson,43.978,-75.917,c
+Grace Wesleyan Methodist Church|OH,Summit,41.085,-81.475,c
+Grace West Church|IA,Dallas,41.583,-93.800,c
+Grace World Outreach Church|FL,Hernando,28.538,-82.393,c;OK,Garfield,36.400,-97.910,c
+Grace Worship Center|MI,Genesee,43.010,-83.587,c
+Grace Worship Chapel|WI,Brown,44.504,-88.032,c
+Grace Young Park|NE,Douglas,41.289,-96.011,p
+Grace Zion Methodist Episcopal Church|OH,Stark,40.918,-81.096,c
+Grace and Compassion Church|LA,East Baton Rouge,30.451,-91.160,c
+Grace and Glory Community Church|WA,Clark,45.697,-122.692,c
+Grace and Glory Gospel Chapel|IL,Cook,41.754,-87.620,c
+Grace and Glory Worship Center|IA,Wright,42.664,-93.904,c
+Grace and Holy Trinity Episcopal Church|VA,Richmond (city),37.547,-77.452,c
+Grace and Hope Deliverance Church|FL,Duval,30.346,-81.643,c
+Grace and Life Church|CO,Denver,39.701,-105.043,c
+Grace and Mercy Holy Temple Baptist Church|TX,Dallas,32.688,-96.784,c
+Grace and Peace Academy and Preschool|NJ,Ocean,40.005,-74.201,s
+Grace and Peace Lutheran Church|IL,Peoria,40.782,-89.603,c
+Grace and Peace Presbyterian Church|MD,St. Mary's,38.312,-76.533,c
+Grace and Restoration Fellowship Church|MI,Livingston,42.528,-83.789,c
+Grace and Saint Peters Episcopal Church|CT,New Haven,41.383,-72.904,c
+Grace and Saint Stephen's Episcopal Church Columbarium|CO,El Paso,38.843,-104.822,g
+Grace and Truth Apostolic Church|TX,Dallas,32.734,-96.678,c
+Grace and Truth Bible Camp|NC,Alexander,35.817,-81.244,
+Grace and Truth Bible Church|MN,St. Louis,47.531,-92.245,c
+Grace and Truth Chapel|MN,Anoka,45.048,-93.267,c
+Grace and Truth Church|NC,Burke,35.673,-81.483,c;NY,Erie,43.030,-78.788,c
+Grace and Truth Community Church|NC,Pasquotank,36.289,-76.237,c
+Grace and Truth Fellowship Baptist Church|IN,Lake,41.603,-87.371,c
+Grace and Truth Fellowship Church|VA,Newport News (city),37.122,-76.527,c
+Grace and Truth Gospel Chapel|KS,Dickinson,38.798,-97.299,c
+Grace and Truth Gospel Hall|MD,Baltimore (city),39.311,-76.671,c
+Grace and Truth Hall|CA,San Mateo,37.571,-122.332,
+Grace and Truth House of Prayer|GA,Chatham,32.054,-81.087,c
+Grace and Truth Pentecostal Church|OR,Multnomah,45.520,-122.643,c
+Grace and Truth Temple of the Living God|FL,Duval,30.380,-81.671,c
+Grace at Bell Road Church|AL,Montgomery,32.381,-86.190,c
+Grace by Faith Evangelical Lutheran Church|NE,Madison,42.029,-97.421,c
+Grace in the Desert Episcopal Church|NV,Clark,36.195,-115.306,c
+Grace of Christ Presbyterian Church|NY,Queens,40.765,-73.771,c
+Grace of God Baptist Church|TX,Dallas,32.700,-96.785,c
+Grace of God Community Church|TX,Dimmit,28.523,-99.858,c
+Grace of God Full Gospel Church|AR,Faulkner,35.070,-92.463,c
+Grace of God Lutheran Church|OH,Franklin,39.933,-83.090,c
+Grace of the Good Shepherd Church|TX,Travis,30.368,-97.720,c
+Grace's Landing|NY,Delaware,42.338,-74.751,a
+Grace-Calvary United Methodist Church|IL,Cook,41.752,-87.659,c
+Grace-Lower Stone Church|NC,Rowan,35.521,-80.421,c
+Grace-Saint Lukes Episcopal Church|TN,Shelby,35.133,-90.005,c
+GracePoint of Webster Church|MO,St. Louis,38.598,-90.330,c
+Graceada Park|CA,Stanislaus,37.647,-120.998,p
+Gracedale County Home|PA,Northampton,40.740,-75.337,
+Graceham Cemetery|MD,Frederick,39.617,-77.378,g
+Graceham Moravian Church|MD,Frederick,39.615,-77.379,c
+Graceham Volunteer Fire Company Station 18|MD,Frederick,39.619,-77.383,
+Gracel Hill Plantation|SC,Hampton,32.638,-81.296,
+Gracelaine Shopping Center|AL,Baldwin,30.866,-87.779,
+Graceland|TN,Shelby,35.046,-90.024,
+Graceland Baptist Church|MS,Jackson,30.477,-88.698,c;TX,Harris,29.823,-95.392,c
+Graceland Cemetery|AR,Jefferson,34.235,-92.030,g;AR,Union,33.026,-92.723,g;DC,District of Columbia,38.902,-76.981,gx;IA,Hamilton,42.458,-93.832,g;IA,Lucas,41.149,-93.462,g;IA,Marion,41.320,-93.123,g;IA,Marion,41.430,-92.911,g;IA,Marshall,41.884,-92.932,g;IA,Monona,41.926,-96.100,g;IA,Pottawattamie,41.494,-95.338,g;IA,Taylor,40.660,-94.788,g;IA,Union,41.037,-94.354,g;IA,Webster,42.428,-94.213,g;IA,Winnebago,43.399,-93.943,g;IA,Wright,42.745,-93.573,g;IL,Adams,39.932,-91.356,g;IL,Cook,41.958,-87.661,g;IL,Edwards,38.378,-88.043,g;IL,Livingston,40.743,-88.504,g;IL,Macon,39.862,-88.976,g;IN,Kosciusko,41.124,-85.880,g;IN,Porter,41.318,-87.049,g;IN,Porter,41.459,-87.039,g;KS,Coffey,38.172,-95.747,g;KS,Meade,37.283,-100.319,g;MI,Berrien,41.964,-86.550,g;MN,Freeborn,43.649,-93.393,g;MN,Kanabec,45.813,-93.432,g;MO,Clinton,39.731,-94.226,g;MO,Laclede,37.499,-92.815,g;MO,Platte,39.411,-94.891,g;ND,Morton,46.847,-101.427,g;NE,Polk,41.198,-97.421,g;NY,Albany,42.634,-73.793,g;OH,Shelby,40.269,-84.157,g;OK,Caddo,35.537,-98.360,g;PA,Delaware,39.939,-75.247,g;PA,Lawrence,41.023,-80.322,g;SD,Codington,44.963,-97.475,g;SD,Davison,43.733,-98.035,g;SD,Douglas,43.427,-98.400,g;SD,Gregory,43.185,-99.303,g;SD,Hanson,43.731,-97.811,g;SD,Lake,44.013,-97.091,g;SD,Miner,44.000,-97.529,g;SD,Spink,44.748,-98.386,g;TX,Jack,33.256,-98.381,g;WI,Dodge,43.489,-88.546,g;WI,Douglas,46.660,-92.120,g;WI,Iowa,42.850,-90.034,g;WI,Iowa,42.857,-90.195,g;WI,Milwaukee,43.137,-87.970,g;WI,Racine,42.727,-87.826,g;WI,Waupaca,44.607,-88.766,g;WV,Kanawha,38.318,-81.725,g
+Graceland Cemetery West|SC,Greenville,34.844,-82.442,g
+Graceland Chapel|PA,Lawrence,41.023,-80.325,c
+Graceland Church|IN,Floyd,38.354,-85.802,c;SD,Codington,44.963,-97.475,c;TN,Shelby,35.035,-90.010,c;VA,Powhatan,37.470,-77.806,c
+Graceland College|IA,Union,41.074,-94.381,s
+Graceland Community Baptist Church|CA,Orange,33.747,-117.894,c;TX,Dallas,32.585,-96.942,c
+Graceland East Memorial Park Cemetery|SC,Greenville,34.818,-82.254,g
+Graceland Elementary School|MO,Jackson,39.033,-94.552,s;TN,Shelby,35.043,-90.013,s
+Graceland General Baptist Church|IL,Madison,38.694,-90.139,c
+Graceland Heights Park|FL,Miami-Dade,25.788,-80.257,px
+Graceland Junior High School|TN,Shelby,35.044,-90.013,s
+Graceland Memorial Gardens|OH,Clermont,39.196,-84.200,g
+Graceland Memorial Park|NJ,Union,40.682,-74.274,g
+Graceland Memorial Park Cemetery|OK,Rogers,36.321,-95.809,g
+Graceland Memorial Park North|FL,Miami-Dade,25.763,-80.269,g
+Graceland Memorial Park and Mausoleum|MI,Kent,42.947,-85.562,g
+Graceland Park|AL,Lauderdale,34.825,-87.291,p
+Graceland Park / O'Donnell Heights Elementary / Middle School|MD,Baltimore (city),39.282,-76.540,s
+Graceland Park Cemetery|IA,Woodbury,42.459,-96.349,g;NE,Douglas,41.211,-95.979,g
+Graceland Park United Methodist Church|MD,Baltimore (city),39.278,-76.532,c
+Graceland Partnership Office|IA,Polk,41.562,-93.645,
+Graceland Shopping Center|OH,Franklin,40.065,-83.023,
+Graceland University|IA,Decatur,40.616,-93.926,s
+Gracelawn Cemetery|AR,Jackson,35.715,-91.213,g;MI,Genesee,43.067,-83.691,g;OK,Oklahoma,35.670,-97.479,g
+Gracelawn Memorial Park|DE,New Castle,39.700,-75.568,g;ME,Androscoggin,44.125,-70.233,g
+Gracelon Field|ME,Androscoggin,44.106,-70.200,p
+Gracemont Baptist Church|CA,Alameda,37.888,-122.294,c;MI,St. Clair,42.907,-82.480,c;OK,Tulsa,36.081,-95.816,c
+Gracemont Cemetery|OK,Caddo,35.197,-98.266,g
+Gracemont City Park|OR,Marion,44.906,-123.045,p
+Gracemont Elementary School|OK,Caddo,35.190,-98.256,s
+Gracemont Fire Department|OK,Caddo,35.188,-98.262,
+Gracemont High School|OK,Caddo,35.189,-98.256,s
+Gracemont Police Department|OK,Caddo,35.187,-98.262,
+Gracemor Christian Church|MO,Clay,39.194,-94.482,c
+Gracemor Elementary School|MO,Clay,39.188,-94.486,s
+Gracemore Nursing and Rehabilitation Facility|GA,Glynn,31.168,-81.492,
+Gracemount Elementary School|OH,Cuyahoga,41.453,-81.568,s
+Gracen Chapel|MS,Tallahatchie,33.830,-90.293,c
+Graceous Care Learning Center|FL,Miami-Dade,25.674,-80.326,
+Gracepointe Community Church|FL,Hillsborough,28.107,-82.491,c
+Graces|AL,Jefferson,33.456,-86.844,x
+Graces Gap|AL,Jefferson,33.462,-86.842,w
+Graces Lake|MN,Pine,46.075,-92.442,l
+Graces Plaza Shopping Center|TN,Davidson,36.105,-86.816,
+Graces Quarters|MD,Baltimore,39.349,-76.339,
+Graces Tank|NM,De Baca,34.121,-104.760,l
+Graceton Cemetery|MN,Lake of the Woods,48.747,-94.870,g
+Graceton Dam|PA,Indiana,40.498,-79.163,d
+Graceton Station|MN,Lake of the Woods,48.741,-94.836,x
+Gracetown Reservoir|PA,Indiana,40.500,-79.163,l
+Gracevale Colony Cemetery|SD,Lake,43.926,-97.281,g
+Gracevale Colony Elementary School|SD,Lake,43.928,-97.287,s
+Graceville|MN,Big Stone,45.568,-96.432,
+Graceville Ambulance Service|MN,Big Stone,45.568,-96.436,
+Graceville Cemetery|MN,Big Stone,45.552,-96.453,g;MT,Chouteau,47.751,-110.088,g
+Graceville City Hall|MN,Big Stone,45.568,-96.436,
+Graceville Correctional Facility|FL,Jackson,30.944,-85.489,
+Graceville Elementary School|FL,Jackson,30.964,-85.505,s
+Graceville Fire Department|MN,Big Stone,45.568,-96.436,
+Graceville Fire and Rescue Station 30|FL,Jackson,30.956,-85.515,
+Graceville Golf Club|MN,Big Stone,45.550,-96.441,
+Graceville Health Center|MN,Big Stone,45.563,-96.433,h
+Graceville High School|FL,Jackson,30.972,-85.507,s
+Graceville Historical Marker|MN,Big Stone,45.567,-96.451,p
+Graceville Lutheran Church Cemetery|PA,Bedford,40.051,-78.244,g
+Graceville Police Department|FL,Jackson,30.957,-85.514,
+Graceville Public Library|MN,Big Stone,45.568,-96.436,
+Graceville School|MT,Chouteau,47.737,-110.056,sx
+Graceville Wayside Park|MN,Big Stone,45.569,-96.434,p
+Graceway Baptist Church|IA,Clinton,41.838,-90.223,c;MI,Washtenaw,42.216,-83.566,c;OK,Cleveland,35.363,-97.533,c
+Gracewil Lawns Golf Course|MI,Kent,43.032,-85.734,
+Gracewood Cemetery|GA,Richmond,33.368,-82.032,g
+Gracewood Church|GA,Bulloch,32.415,-81.799,c
+Gracewood Elementary School|GA,Richmond,33.370,-82.026,s
+Gracewood Presbyterian Church|TN,Shelby,35.042,-90.007,c
+Gracewood State School|GA,Richmond,33.368,-82.029,s
+Gracey Corners|NY,Jefferson,44.013,-75.839,
+Gracey Ranch|TX,Frio,29.008,-99.093,
+Gracey School|PA,Fulton,40.082,-78.062,sx
+Gracey Stoney Acres|NY,Jefferson,44.020,-75.829,
+Gracey Trail|PA,Fulton,40.129,-78.091,t
+Gracey Volunteer Fire Department|KY,Christian,36.877,-87.659,
+Gracia Cemetery|TX,Zapata,27.038,-99.073,g
+Gracia de El Buen Pastor|TX,Travis,30.368,-97.720,c
+Gracian Hall|CA,Los Angeles,33.970,-118.416,
+Gracie Chambers Dam|OK,Harmon,34.863,-99.814,d
+Gracie Chambers Reservoir|OK,Harmon,34.863,-99.814,l
+Gracie I Fox Mine|CO,La Plata,37.434,-108.017,n
+Gracie Mansion|NY,New York,40.776,-73.943,
+Gracie Mine|CA,Nevada,39.244,-121.002,n;NV,Humboldt,40.662,-117.095,n
+Gracie Square Hospital|NY,New York,40.770,-73.954,h
+Gracik Trail|VA,Caroline,38.164,-77.360,t
+Gracious Hope Baptist Church|TX,Harris,29.632,-95.505,c
+Gracious Saviour Evangelical Lutheran Church|MI,Wayne,42.435,-83.191,c
+Grack Lake|MN,Sibley,44.671,-94.151,q
+Graco Mechanical Incorporated Heliport|TX,Harris,29.727,-95.483,a
+Gracy Avenue Baptist Church|TN,Montgomery,36.514,-87.346,c
+Gracy Butte|MT,Big Horn,45.860,-107.353,m
+Gracy Hall|TN,Rutherford,35.846,-86.366,
+Gracy Hobbs Cemetery|GA,Glascock,33.261,-82.556,g
+Gracywoods Park Trail|TX,Travis,30.408,-97.700,t

@@ -1,0 +1,39 @@
+Pine Key|FL,Hillsborough,27.808,-82.446,i;FL,Pinellas,27.688,-82.728,i
+Pine Key Bight|FL,Monroe,24.676,-81.329,b
+Pine Knob|AR,Searcy,35.858,-92.902,m;CT,Litchfield,41.588,-73.457,m;ID,Cassia,42.411,-113.644,m;ID,Idaho,46.089,-115.682,m;IL,Union,37.356,-89.325,m;IN,Scott,38.597,-85.808,m;KY,Boyle,37.598,-84.823,m;KY,Caldwell,37.121,-87.696,m;KY,Casey,37.486,-84.877,m;KY,Christian,36.923,-87.343,m;KY,Garrard,37.537,-84.437,m;KY,Grayson,37.479,-86.512,m;KY,Hart,37.170,-85.890,m;KY,Lewis,38.539,-83.531,m;MD,Washington,39.543,-77.597,m;MI,Oakland,42.742,-83.367,m;MO,Ozark,36.735,-92.458,m;MT,Judith Basin,46.863,-110.211,m;NC,Caldwell,36.113,-81.602,m;NC,Cherokee,35.191,-83.942,m;NC,Clay,34.999,-83.630,m;NC,Henderson,35.327,-82.611,m;NC,Jackson,35.230,-83.209,m;NC,Macon,35.021,-83.361,m;NC,Mitchell,35.964,-82.048,m;NC,Mitchell,36.052,-82.290,m;NC,Watauga,36.159,-81.533,m;NH,Grafton,44.313,-71.616,m;OH,Adams,38.890,-83.395,m;OH,Pike,39.018,-82.959,m;OK,Pittsburg,34.993,-95.692,m;PA,Blair,40.332,-78.515,m;PA,Fayette,39.858,-79.688,m;PA,Franklin,39.848,-77.527,m;PA,Monroe,41.187,-75.245,m;TN,Johnson,36.294,-81.935,m;VA,Rockingham,38.797,-79.024,m;WI,Grant,43.017,-90.909,m;WI,Grant,43.054,-90.743,m;WI,Iowa,43.103,-89.901,m;WI,Juneau,43.704,-89.986,m;WI,La Crosse,44.061,-91.159,m;WI,Monroe,43.742,-90.335,m;WV,Braxton,38.706,-80.876,m;WV,Lewis,38.947,-80.399,m;WV,Lewis,38.965,-80.552,m;WV,McDowell,37.427,-81.814,m;WY,Crook,44.318,-104.810,m
+Pine Knob Church|WI,Crawford,43.416,-90.838,c
+Pine Knob Lake|KY,Grayson,37.479,-86.518,l
+Pine Knob Primitive Baptist Church|KY,Grayson,37.469,-86.498,c
+Pine Knob School|MI,Oakland,42.726,-83.377,s;WI,Crawford,43.409,-90.837,sx;WI,Iowa,43.091,-90.295,s;WI,La Crosse,44.061,-91.161,sx
+Pine Knobs|KY,Wayne,36.814,-84.738,m
+Pine Knoll|ME,Hancock,44.609,-68.209,m;NH,Rockingham,42.855,-71.135,m;PA,Crawford,41.560,-80.021,m;UT,Kane,37.418,-112.735,m;WY,Lincoln,42.273,-110.945,m;WY,Uinta,41.047,-110.773,m
+Pine Knoll Cemetery|ME,Lincoln,44.035,-69.542,g;ME,Oxford,44.520,-70.466,g;MN,Crow Wing,46.589,-93.789,g;NH,Rockingham,42.892,-71.137,g;OH,Trumbull,41.203,-80.853,g
+Pine Knoll Lake|GA,Muscogee,32.606,-84.985,l
+Pine Knoll Landing Field|GA,Dougherty,31.543,-84.343,ax
+Pine Knoll Nursing Home|IA,Scott,41.522,-90.618,h
+Pine Knoll Park|IL,Kane,41.743,-88.360,p;MN,Dakota,44.655,-93.166,p
+Pine Knoll School|NE,Keya Paha,42.824,-99.895,sx;WI,Washburn,45.804,-91.593,sx
+Pine Knoll Shores|NC,Carteret,34.699,-76.798,e
+Pine Knoll Shores Fire Department|NC,Carteret,34.695,-76.824,
+Pine Knoll Shores Police Department|NC,Carteret,34.695,-76.824,
+Pine Knoll Shores Rescue Squad|NC,Carteret,34.701,-76.822,
+Pine Knoll Shores Town Hall|NC,Carteret,34.701,-76.822,
+Pine Knoll Stock Farm|WI,Richland,43.268,-90.368,
+Pine Knolls Alliance Church|NY,Saratoga,43.280,-73.637,c
+Pine Knolls Cemetery|NH,Grafton,43.693,-72.293,g
+Pine Knolls Country Club|IA,Marion,41.309,-93.086,
+Pine Knot|OR,Washington,45.453,-122.764,x;VA,Albemarle,37.862,-78.525,
+Pine Knot Cemetery|AL,Lee,32.539,-85.539,g;AR,Greene,36.028,-90.599,g;KY,McCreary,36.665,-84.447,g;LA,Grant,31.738,-92.463,g;TX,Nacogdoches,31.456,-94.434,g
+Pine Knot Church|AR,Greene,36.028,-90.600,c;LA,Sabine,31.510,-93.437,cx
+Pine Knot Fire Station|KY,McCreary,36.667,-84.442,
+Pine Knot Job Corps Center|KY,McCreary,36.673,-84.447,
+Pine Knot Landing|CA,San Bernardino,34.246,-116.912,
+Pine Knot Point|NY,Hamilton,43.820,-74.628,
+Pine Knot Ranger Station|CA,San Bernardino,34.236,-116.910,x
+Pine Knot School|AR,Greene,36.029,-90.599,sx;GA,Chattahoochee,32.410,-84.700,sx;IL,Wayne,38.357,-88.644,sx;MO,Montgomery,39.115,-91.279,sx;VA,Carroll,36.677,-80.500,sx
+Pine Knott School|MO,Lincoln,39.003,-91.216,sx
+Pine Knotter Park|PA,Northumberland,40.886,-76.798,p
+Pine Knox Junior High School|SC,Aiken,33.529,-81.971,s
+Pine Kop|CA,Lake,39.573,-122.745,m
+Pineknoll Country Club|GA,Worth,31.556,-83.900,
+Pineknot Campground|CA,San Bernardino,34.235,-116.884,

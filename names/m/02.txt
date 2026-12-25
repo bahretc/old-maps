@@ -1,0 +1,10 @@
+0.2 Reservoir|WI,Juneau,43.799,-90.199,l;WI,Price,45.923,-90.667,l;WI,Rusk,45.388,-91.392,l
+0.22 Reservoir|WI,Pierce,44.718,-92.633,l;WI,Trempealeau,44.195,-91.477,l;WI,Vernon,43.627,-90.489,l
+0.225 Reservoir|WI,Vernon,43.657,-90.627,l
+0.234 Reservoir|WI,Clark,44.975,-90.818,l
+0.24 Reservoir|WI,Buffalo,44.344,-91.866,l
+0.25 Reservoir|WI,Trempealeau,44.260,-91.340,l
+0.26 Reservoir|WI,Crawford,43.340,-90.768,l
+0.27 Reservoir|WI,Richland,43.465,-90.279,l
+02 Ranch Airport|TX,Brewster,29.870,-103.701,ax
+02 Reservoir|WI,Buffalo,44.498,-91.715,l

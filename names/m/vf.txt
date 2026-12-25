@@ -1,0 +1,19 @@
+V F W FIeld|MA,Middlesex,42.581,-71.494,p
+V F W Park|IL,Ogle,41.910,-89.055,p;KY,Caldwell,37.098,-87.883,p;MA,Worcester,42.669,-72.052,p;MI,Mackinac,46.080,-84.474,p
+V Fletcher Dam|OK,Custer,35.628,-99.150,d
+V Fletcher Reservoir|OK,Custer,35.628,-99.150,l
+V Foreman Ranch|ND,McKenzie,47.843,-103.793,
+VF Outlet|PA,Berks,40.338,-75.956,
+VF Tank|AZ,Gila,33.342,-110.832,l
+VFW Campground|MO,Texas,37.063,-91.698,;MT,Liberty,48.319,-111.112,
+VFW Country Club|MD,Frederick,39.417,-77.462,
+VFW Golf Course|PA,Mercer,41.233,-80.424,
+VFW Lake|TN,Lawrence,35.356,-87.481,l
+VFW Memorial Park|WI,Outagamie,44.379,-88.290,p
+VFW National Home|MI,Ingham,42.479,-84.600,h
+VFW Park|IL,Macoupin,39.001,-89.820,p;MN,McLeod,44.878,-94.367,p;MO,Pike,39.442,-91.053,p;MT,Rosebud,46.264,-106.690,p
+VFW Picnic Park|IA,Des Moines,40.829,-91.136,p
+VFW Post 9045 Mohnton Memorial Post|PA,Berks,40.284,-75.990,
+Vfw Country Club|PA,Indiana,40.592,-79.167,
+Vfw Lake|GA,Bibb,32.808,-83.720,l
+Vfw Lake Dam|GA,Bibb,32.808,-83.720,d

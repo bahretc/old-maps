@@ -1,0 +1,214 @@
+M T Tank|NM,Catron,33.264,-108.829,l
+Mount Taber Church|MO,Camden,38.100,-92.862,c;MO,Knox,40.084,-92.326,c;NC,Randolph,35.689,-79.732,c;VA,Montgomery,37.140,-80.492,c
+Mount Taber School|IL,Iroquois,40.789,-87.634,sx;MO,Harrison,40.311,-94.120,sx
+Mount Tabernacle Church|SC,Lexington,33.800,-81.421,c
+Mount Table Church|AR,Desha,34.101,-90.950,c
+Mount Table School|SC,Newberry,34.468,-81.629,sx
+Mount Tabor|CT,New London,41.353,-72.197,m;MA,Middlesex,42.426,-71.272,m;MO,Cape Girardeau,37.279,-89.590,m;OR,Multnomah,45.513,-122.593,m;VT,Bennington,43.282,-72.966,m
+Mount Tabor AME Church|FL,Marion,29.243,-82.170,c
+Mount Tabor African Methodist Episcopal Church|FL,Columbia,30.053,-82.605,c;FL,Seminole,28.652,-81.410,c
+Mount Tabor African Methodist Episcopal Church Cemetery|FL,Columbia,30.052,-82.606,g
+Mount Tabor African Methodist Episcopal Zion Church|NY,Greene,42.220,-73.867,c
+Mount Tabor Baptist Cemetery|GA,Jackson,34.001,-83.548,g;KY,Larue,37.489,-85.659,g
+Mount Tabor Baptist Church|AL,Bibb,32.908,-87.202,c;AL,Marshall,34.430,-86.570,c;AL,Sumter,32.473,-88.094,c;AL,Tuscaloosa,33.187,-87.563,c;AR,Cross,35.282,-90.758,c;AR,Garland,34.495,-93.111,c;GA,Chatham,32.061,-81.091,c;GA,Fulton,33.749,-84.418,c;KY,Larue,37.489,-85.659,c;LA,Orleans,30.001,-90.050,c;MD,Baltimore (city),39.307,-76.594,c;OH,Hamilton,39.122,-84.526,c;SC,Anderson,34.581,-82.809,c;SC,Cherokee,34.956,-81.517,c;SC,Oconee,34.594,-83.141,c;SC,Orangeburg,33.266,-80.696,c;SC,Pickens,34.702,-82.799,c;TX,Fort Bend,29.494,-95.459,c;VA,Richmond (city),37.543,-77.414,c;WV,Greenbrier,37.802,-80.447,c;WV,Raleigh,37.795,-81.232,c
+Mount Tabor Baptist Church Cemetery|VA,Southampton,36.640,-77.098,g
+Mount Tabor Baptist Church Graveyard|SC,Oconee,34.594,-83.140,g
+Mount Tabor Camp|MN,Itasca,47.663,-93.804,
+Mount Tabor Cemetery|AL,Blount,34.040,-86.656,g;AL,Etowah,34.085,-85.796,g;AL,Marshall,34.430,-86.570,g;AL,Morgan,34.439,-86.867,g;AL,Pickens,33.492,-87.969,g;AL,Sumter,32.473,-88.093,g;AR,Drew,33.730,-91.626,g;AR,Garland,34.712,-93.332,g;AR,Independence,35.916,-91.523,g;AR,Pike,34.028,-93.753,g;FL,Columbia,30.027,-82.583,g;FL,Columbia,30.048,-82.580,g;FL,Marion,29.231,-82.172,g;GA,Floyd,34.409,-85.152,g;GA,Floyd,34.500,-85.116,g;IA,Decatur,40.718,-93.682,g;IA,Warren,41.194,-93.669,g;IL,Coles,39.422,-88.206,g;IL,Union,37.534,-89.306,g;IN,Adams,40.801,-84.833,g;IN,Blackford,40.380,-85.216,g;IN,Delaware,40.163,-85.314,g;KY,Estill,37.669,-83.892,g;MD,Baltimore,39.686,-76.777,g;MD,Frederick,39.480,-77.589,g;MD,Frederick,39.605,-77.317,g;MD,Harford,39.587,-76.331,g;MO,Callaway,38.696,-91.951,g;MO,Knox,40.083,-92.312,g;MS,Calhoun,33.926,-89.411,g;OH,Auglaize,40.520,-84.039,g;OH,Carroll,40.482,-81.148,g;OH,Champaign,40.229,-83.694,g;OH,Fairfield,39.720,-82.517,g;OH,Gallia,38.954,-82.378,g;OH,Greene,39.622,-83.829,g;OH,Hocking,39.601,-82.428,g;OH,Jefferson,40.452,-80.729,g;OH,Noble,39.722,-81.324,g;OH,Ross,39.235,-82.995,g;OH,Stark,40.784,-81.284,g;OH,Tuscarawas,40.523,-81.371,g;PA,Adams,40.016,-77.242,g;PA,Armstrong,40.987,-79.217,g;PA,Cumberland,40.190,-77.547,g;PA,Fayette,39.991,-79.495,g;PA,Fulton,40.074,-78.073,g;PA,Indiana,40.454,-79.134,g;PA,Jefferson,41.266,-79.123,g;PA,McKean,41.649,-78.810,g;SC,Newberry,34.197,-81.434,g;SC,Newberry,34.466,-81.634,g;SC,Orangeburg,33.267,-80.697,g;TN,Blount,35.766,-84.020,g;TN,Greene,36.088,-82.747,g;TN,Hardin,35.101,-88.161,g;TX,Grayson,33.762,-96.872,g;TX,Lamar,33.758,-95.622,g;TX,Madison,31.071,-95.924,g;VT,Rutland,43.348,-72.983,g;WA,Thurston,47.044,-122.867,g;WI,Richland,43.434,-90.571,g;WI,Vernon,43.712,-90.452,g;WV,Barbour,39.188,-80.133,g;WV,Mercer,37.345,-81.336,g;WV,Monongalia,39.713,-80.348,g
+Mount Tabor Christian Church|KY,Estill,37.672,-83.898,c
+Mount Tabor Christian Church Cemetery|IN,Washington,38.593,-86.221,g
+Mount Tabor Christian School|WV,Raleigh,37.794,-81.232,s
+Mount Tabor Church|AL,Blount,34.050,-86.644,c;AL,DeKalb,34.371,-85.907,c;AL,Perry,32.745,-87.366,c;AL,Pickens,33.486,-87.979,c;AL,Shelby,33.356,-86.537,c;AL,Sumter,32.951,-88.325,c;AR,Faulkner,35.031,-92.339,c;AR,Independence,35.926,-91.495,c;AR,Lonoke,34.922,-92.001,c;AR,Montgomery,34.366,-93.452,c;AR,Yell,35.087,-93.204,cx;AR,Yell,35.094,-93.192,c;FL,Brevard,28.376,-80.707,c;FL,Columbia,30.048,-82.580,cx;FL,Polk,28.099,-82.017,c;FL,Putnam,29.608,-81.573,c;FL,Seminole,28.651,-81.409,c;GA,Bartow,34.109,-85.025,c;GA,Columbia,33.419,-82.333,c;GA,Decatur,31.051,-84.506,c;GA,Floyd,34.410,-85.152,c;GA,Floyd,34.500,-85.116,c;GA,Forsyth,34.320,-84.197,c;GA,Glynn,33.643,-83.915,c;GA,Gwinnett,33.973,-84.169,c;GA,Jackson,34.002,-83.548,c;GA,Paulding,33.935,-84.774,c;GA,Sumter,32.150,-84.420,c;IA,Warren,41.199,-93.670,c;IL,Bond,38.996,-89.391,c;IL,Coles,39.423,-88.206,c;IN,Boone,39.938,-86.398,c;IN,Gibson,38.436,-87.445,c;IN,Harrison,38.356,-86.170,c;IN,Kosciusko,41.354,-85.981,c;IN,Sullivan,39.118,-87.499,c;IN,Washington,38.593,-86.222,c;KY,Barren,37.040,-85.959,c;KY,Clark,37.926,-84.286,c;KY,Garrard,37.607,-84.419,c;KY,Lewis,38.569,-83.530,c;LA,Union,32.786,-92.493,c;MD,Baltimore,39.687,-76.777,cx;MD,Frederick,39.480,-77.589,cx;MD,Harford,39.586,-76.331,c;MO,Carroll,39.555,-93.665,cx;MO,Douglas,36.909,-92.736,c;MO,Lafayette,38.940,-93.881,c;MO,Macon,39.897,-92.433,c;MS,Calhoun,33.926,-89.411,c;MS,Issaquena,32.696,-91.023,c;MS,Washington,33.212,-90.941,c;MS,Washington,33.489,-91.089,c;NC,Durham,36.195,-78.846,c;NC,Guilford,36.028,-79.830,c;NC,Hertford,36.409,-77.010,c;NC,Randolph,35.695,-80.012,c;NC,Robeson,34.533,-79.299,c;NC,Robeson,34.769,-79.098,c;NC,Rockingham,36.314,-79.942,c;NC,Rowan,35.740,-80.471,c;NC,Stanly,35.427,-80.285,c;NC,Washington,35.870,-76.442,c;OH,Champaign,40.229,-83.694,c;OH,Greene,39.621,-83.829,c;OH,Hocking,39.601,-82.428,c;OH,Logan,40.392,-83.906,c;OH,Mercer,40.633,-84.580,c;OH,Morrow,40.596,-82.766,c;OH,Noble,39.722,-81.323,c;OH,Ross,39.229,-83.015,c;PA,Cumberland,40.190,-77.547,c;PA,Fulton,40.074,-78.072,c;PA,Indiana,40.454,-79.134,c;PA,Jefferson,41.003,-78.998,c;PA,Lancaster,40.074,-76.089,c;PA,Somerset,40.120,-79.004,c;PA,Washington,40.089,-79.871,c;SC,Darlington,34.119,-80.023,c;SC,Florence,34.057,-79.672,c;SC,Georgetown,33.612,-79.195,c;SC,Greenwood,34.190,-82.120,c;SC,Lancaster,34.777,-80.772,c;SC,Lexington,33.977,-81.119,cx;SC,Marlboro,34.570,-79.544,c;SC,Newberry,34.467,-81.633,cx;SC,Pickens,34.952,-82.611,c;SC,Union,34.805,-81.502,c;TN,Greene,36.088,-82.748,c;TN,Hamilton,35.336,-85.081,c;TN,Hardin,35.108,-88.154,c;TN,Henderson,35.719,-88.511,c;TN,Madison,35.504,-88.871,c;TN,McMinn,35.569,-84.553,c;TN,Rutherford,35.759,-86.337,c;TN,Smith,36.358,-85.956,c;TX,Lamar,33.757,-95.623,c;TX,Milam,30.817,-96.699,c;VA,Amherst,37.533,-79.244,c;VA,Augusta,38.078,-79.190,c;VA,Augusta,38.187,-78.893,c;VA,Buckingham,37.597,-78.684,c;VA,Buckingham,37.721,-78.426,c;VA,Caroline,37.930,-77.284,c;VA,Pittsylvania,36.757,-79.199,c;VA,Rockingham,38.537,-78.773,c;WV,Barbour,39.188,-80.133,c;WV,Berkeley,39.332,-78.054,c;WV,Kanawha,38.351,-81.813,c
+Mount Tabor Church Cemetery|GA,Bartow,34.110,-85.025,g;IN,Dearborn,39.031,-84.995,g;SC,Greenwood,34.190,-82.120,g;WV,Mason,38.765,-81.867,g
+Mount Tabor Churchs|TN,Hardeman,35.399,-89.154,c
+Mount Tabor City Park|OR,Multnomah,45.512,-122.594,p
+Mount Tabor Community Church|TN,Hamilton,35.314,-85.078,cx
+Mount Tabor Community Church Cemetery|WV,Mason,38.764,-81.862,g
+Mount Tabor Convent|TX,Nueces,27.861,-97.619,c
+Mount Tabor Davis Addition Cemetery Davis Addition|WV,Raleigh,37.794,-81.230,g
+Mount Tabor Elementary School|AL,Bibb,32.908,-87.202,sx;NJ,Morris,40.868,-74.473,s
+Mount Tabor Episcopal Methodist Church|KY,Fleming,38.431,-83.925,c
+Mount Tabor Evangelical Church|MD,Washington,39.715,-77.844,c
+Mount Tabor Fire Department Powder Mill Firehouse|NJ,Morris,40.858,-74.491,
+Mount Tabor Fire Department Simpson Firehouse|NJ,Morris,40.873,-74.479,
+Mount Tabor Fire Department Tarn Firehouse|NJ,Morris,40.861,-74.470,
+Mount Tabor First Baptist Church|FL,Putnam,29.648,-81.678,c
+Mount Tabor Full Gospel Church|AL,Mobile,30.697,-88.065,c
+Mount Tabor Golf Course|NJ,Morris,40.872,-74.474,
+Mount Tabor Graveyard|MD,Washington,39.715,-77.845,g;SC,Pickens,34.701,-82.799,g
+Mount Tabor High School|NC,Forsyth,36.127,-80.314,s
+Mount Tabor Holiness Church|MS,Covington,31.529,-89.446,cx
+Mount Tabor Hospital|OR,Multnomah,45.505,-122.589,h
+Mount Tabor Lake|NJ,Morris,40.869,-74.484,l
+Mount Tabor Lake Dam|NJ,Morris,40.868,-74.485,d
+Mount Tabor Lutheran Church|SC,Lexington,33.988,-81.069,c;SC,Newberry,34.197,-81.435,c;UT,Salt Lake,40.765,-111.871,c
+Mount Tabor Methodist Church|AL,Morgan,34.438,-86.868,c;AR,Pike,34.029,-93.752,cx;OH,Auglaize,40.520,-84.038,c
+Mount Tabor Methodist Episcopal Cemetery|OH,Morrow,40.596,-82.766,g
+Mount Tabor Middle School|OR,Multnomah,45.521,-122.604,s
+Mount Tabor Missionary Baptist Church|AL,Etowah,34.085,-85.796,c;CA,Los Angeles,33.913,-118.269,c;CA,Los Angeles,33.979,-118.309,c;FL,Lake,28.808,-81.863,c;MI,Genesee,43.031,-83.704,c;MO,Jackson,39.051,-94.545,c;NC,Carteret,34.810,-76.632,c;TX,Harris,29.670,-95.364,c
+Mount Tabor Park|MO,Cape Girardeau,37.277,-89.589,p
+Mount Tabor Pentecostal Church|TN,Decatur,35.623,-88.117,c
+Mount Tabor Presbyterian Church|NC,Columbus,34.323,-78.933,c;OR,Multnomah,45.517,-122.607,c;TN,Blount,35.766,-84.020,c
+Mount Tabor Presbyterian Church Graveyard|SC,Union,34.804,-81.502,g
+Mount Tabor School|AL,Etowah,34.085,-85.797,sx;AL,Lauderdale,34.983,-87.649,sx;AL,Morgan,34.440,-86.866,sx;AL,Sumter,32.473,-88.094,sx;AL,Sumter,32.951,-88.324,sx;AR,Drew,33.733,-91.626,sx;AR,Faulkner,35.136,-92.135,sx;FL,Jackson,30.833,-85.136,s;IA,Warren,41.198,-93.654,s;IL,Shelby,39.361,-88.784,sx;IN,Floyd,38.330,-85.817,s;LA,Claiborne,32.865,-92.749,s;MO,Clark,40.342,-91.865,s;MO,Douglas,36.908,-92.747,sx;MO,Nodaway,40.566,-95.120,s;MO,Phelps,37.719,-91.828,s;MO,Schuyler,40.559,-92.549,sx;MS,Covington,31.537,-89.414,sx;OH,Adams,38.729,-83.397,sx;OH,Champaign,40.229,-83.708,sx;OH,Greene,39.621,-83.824,sx;SC,Darlington,34.140,-80.032,sx;SC,Lancaster,34.777,-80.771,sx;SC,Pickens,34.701,-82.801,s;TN,Decatur,35.624,-88.116,sx;TN,Madison,35.507,-88.871,s;VA,Buckingham,37.722,-78.431,sx;VA,Carroll,36.812,-80.809,sx;VA,Montgomery,37.266,-80.401,sx;WV,Pocahontas,38.228,-79.955,sx;WV,Raleigh,37.793,-81.232,sx
+Mount Tabor Town Hall|VT,Rutland,43.348,-72.987,
+Mount Tabor United Brethren Church|MD,Washington,39.668,-77.805,c
+Mount Tabor United Church of Christ|MD,Frederick,39.605,-77.318,c;MO,St. Louis (city),38.608,-90.299,c;NC,Davidson,35.819,-80.206,c
+Mount Tabor United Methodist Church|AL,Clay,33.211,-85.983,c;AL,Lauderdale,34.983,-87.650,c;AR,Drew,33.730,-91.626,c;KY,Oldham,38.351,-85.415,c;MD,Allegany,39.568,-78.706,c;MD,Anne Arundel,39.007,-76.630,c;MD,Montgomery,39.251,-77.144,c;OH,Stark,40.785,-81.284,c;WV,Monongalia,39.714,-80.345,c;WV,Morgan,39.540,-78.263,c
+Mount Tabor United Methodist Church Cemetery|GA,Paulding,33.936,-84.773,g;PA,Jefferson,41.003,-78.998,g;WV,Morgan,39.540,-78.262,g
+Mount Tahepia|MT,Beaverhead,45.544,-112.972,m
+Mount Tahoma Baptist Church|WA,Pierce,47.191,-122.506,c
+Mount Tahoma High School|WA,Pierce,47.189,-122.503,s
+Mount Tahoma Seventh Day Adventist Church|WA,Pierce,47.256,-122.463,c
+Mount Talapus|OR,Multnomah,45.562,-121.968,m
+Mount Talbert|OR,Clackamas,45.427,-122.552,m
+Mount Talbert Nature Park|OR,Clackamas,45.428,-122.553,p
+Mount Tallac|CA,El Dorado,38.906,-120.099,m
+Mount Tallac High School|CA,El Dorado,38.937,-119.976,s
+Mount Talley Cemetery|MS,Neshoba,32.917,-89.151,g
+Mount Talley Church|MS,Neshoba,32.918,-89.151,c
+Mount Tamalpais|CA,Marin,37.924,-122.597,m
+Mount Tamalpais Cemetery|CA,Marin,37.988,-122.555,g
+Mount Tamalpais Game Refuge|CA,Marin,37.930,-122.602,p
+Mount Tamalpais School|CA,Marin,37.888,-122.533,s
+Mount Tamalpais State Park|CA,Marin,37.904,-122.596,p
+Mount Tamarac|NY,Essex,44.327,-74.020,m
+Mount Tammany|NJ,Warren,40.970,-75.111,m
+Mount Tanya Church|MS,Bolivar,33.558,-91.093,c
+Mount Tarpey|UT,Box Elder,41.501,-112.555,m
+Mount Taylor|NM,Cibola,35.239,-107.609,m;NV,Elko,40.215,-114.925,m
+Mount Taylor Ambulance Service|NM,Cibola,35.156,-107.862,
+Mount Taylor Elementary School|NM,Cibola,35.170,-107.891,s
+Mount Taylor Historical Marker|NM,Cibola,35.239,-107.608,p
+Mount Taylor Mine|NM,Cibola,35.195,-107.586,n
+Mount Taylor Ranger District|NM,Cibola,35.177,-107.977,o
+Mount Taylor Ranger Station|NM,Cibola,35.173,-107.821,
+Mount Teamon Primitive Baptist Church|AL,Macon,32.455,-85.691,c
+Mount Teamor Cemetery|MS,Marshall,34.680,-89.421,g
+Mount Teamor Church|MS,Marshall,34.680,-89.421,cx;MS,Marshall,34.696,-89.413,c
+Mount Tebo|WA,Mason,47.475,-123.408,m
+Mount Tecumseh|NH,Grafton,43.967,-71.557,m
+Mount Tecumseh Ski Area|NH,Grafton,43.963,-71.542,
+Mount Tecumseh Trail|NH,Grafton,43.970,-71.561,t
+Mount Telemark|WI,Bayfield,46.182,-91.253,m
+Mount Telemark Winter Sports Area|WI,Bayfield,46.185,-91.250,
+Mount Tema Church|SC,Darlington,34.320,-80.126,c;TN,Maury,35.526,-86.909,c
+Mount Tema School|SC,Darlington,34.320,-80.126,sx
+Mount Temah Chapel|LA,Tangipahoa,30.664,-90.566,c
+Mount Teman Church|AL,Lowndes,32.210,-86.777,c;TN,Roane,35.909,-84.665,c
+Mount Tempest|CO,Custer,38.107,-105.376,m
+Mount Temple Church|GA,Terrell,31.734,-84.476,cx;GA,Terrell,31.758,-84.489,c
+Mount Temple Church Methodist Cemetery|LA,Bienville,32.381,-92.825,g
+Mount Temple Methodist Church|LA,Bienville,32.382,-92.824,c
+Mount Tenabo|NV,Eureka,40.163,-116.585,m
+Mount Tenabo Mine|NV,Eureka,40.173,-116.606,n
+Mount Teneriffe|WA,King,47.509,-121.695,m
+Mount Tepee Church|OK,Kiowa,34.900,-99.220,c
+Mount Terrill|UT,Sevier,38.712,-111.647,m
+Mount Terrill Guard Station|UT,Sevier,38.710,-111.683,
+Mount Terror|WA,Whatcom,48.775,-121.299,m
+Mount Terrydiddle|MA,Bristol,41.832,-71.237,m
+Mount Terza Cemetery|MS,Panola,34.348,-89.848,g
+Mount Terza Church|MS,Panola,34.348,-89.848,c
+Mount Thabor Cemetery|IL,McHenry,42.248,-88.404,g;WI,Rock,42.529,-89.005,g
+Mount Thayer|CA,Santa Clara,37.163,-121.919,m
+Mount Theodore Roosevelt|SD,Lawrence,44.398,-103.759,m
+Mount Thielsen|OR,Douglas,43.152,-122.067,m
+Mount Thielsen Wilderness|OR,Klamath,43.211,-122.018,
+Mount Thom|WI,Monroe,43.761,-90.623,m
+Mount Thomas|AZ,Apache,33.913,-109.552,m;AZ,Yavapai,34.320,-111.867,m;CO,Eagle,39.420,-106.744,m;CO,Gilpin,39.867,-105.448,m
+Mount Thomas School|WV,Webster,38.485,-80.621,sx
+Mount Thompson|CA,Fresno,37.143,-118.614,m;MT,Flathead,48.546,-113.688,m;MT,Jefferson,46.323,-112.215,m;WY,Lincoln,42.494,-110.592,m
+Mount Thompson Mine|MT,Jefferson,46.313,-112.211,n
+Mount Thompson-Seton|MT,Flathead,48.870,-114.652,m
+Mount Thomson|WA,King,47.472,-121.361,m
+Mount Thorodin Trail|CO,Gilpin,39.897,-105.421,t
+Mount Tileston|CO,Larimer,40.447,-105.620,m
+Mount Tilla Church|GA,Wilkinson,32.687,-83.088,c
+Mount Tilton|CO,Gunnison,38.971,-106.764,m
+Mount Tim|NH,Grafton,43.763,-71.722,m
+Mount Timpanogos|UT,Utah,40.391,-111.646,m
+Mount Timpanogos Campground|UT,Utah,40.407,-111.603,
+Mount Timpanogos Trail|UT,Utah,40.405,-111.612,t
+Mount Timpanogos Wilderness|UT,Utah,40.391,-111.638,
+Mount Tinemaha|CA,Inyo,37.036,-118.396,m
+Mount Tiny|MT,Deer Lodge,46.059,-113.274,m
+Mount Tipton|AZ,Mohave,35.539,-114.193,m
+Mount Tipton Christian Methodist Episcopal Church|TN,Tipton,35.472,-89.690,c
+Mount Tipton School|AZ,Mohave,35.602,-114.256,s
+Mount Tipton Wilderness|AZ,Mohave,35.535,-114.199,
+Mount Tire'm|ME,Oxford,44.177,-70.724,m
+Mount Tirzah Church|TN,Dyer,36.054,-89.191,c;VA,Charlotte,37.059,-78.634,c
+Mount Tirzah School|NC,Person,36.317,-78.863,s
+Mount Tirzah United Methodist Cemetery|NC,Person,36.282,-78.905,g
+Mount Tirzah United Methodist Church|NC,Person,36.282,-78.906,c
+Mount Tiver Church|TX,Robertson,30.729,-96.491,c
+Mount Tobe|CT,Litchfield,41.638,-73.049,m
+Mount Tobias|NY,Ulster,42.058,-74.216,m
+Mount Tobin|NV,Pershing,40.377,-117.526,m
+Mount Tobin Mine|NV,Pershing,40.329,-117.535,n
+Mount Toby|MA,Franklin,42.488,-72.538,m
+Mount Toby State Forest|MA,Franklin,42.504,-72.529,o
+Mount Toll|CO,Grand,40.088,-105.634,m
+Mount Tolman|WA,Ferry,48.056,-118.708,m
+Mount Tom|CA,Fresno,37.376,-119.179,m;CA,Inyo,37.339,-118.657,m;CA,Sonoma,38.767,-123.240,m;CO,Jefferson,39.816,-105.352,m;CT,Litchfield,41.624,-73.408,m;CT,Litchfield,41.693,-73.273,m;CT,Middlesex,41.305,-72.464,m;CT,Middlesex,41.496,-72.478,m;CT,New Haven,41.463,-72.841,m;IN,Harrison,38.082,-86.182,m;IN,Porter,41.663,-87.056,m;MA,Hampden,42.242,-72.648,m;ME,Oxford,44.042,-70.915,m;ME,Oxford,44.336,-70.472,m;ME,Somerset,44.656,-69.836,m;ME,Washington,45.001,-67.252,m;MI,Oscoda,44.746,-84.134,m;MN,Kandiyohi,45.326,-95.033,m;MT,Lincoln,48.577,-115.640,m;NH,Grafton,44.211,-71.446,m;NY,Columbia,42.167,-73.829,m;NY,Dutchess,41.565,-73.622,m;NY,Essex,44.083,-73.538,m;NY,Franklin,44.652,-74.131,m;NY,Hamilton,43.689,-74.720,m;NY,Hamilton,43.692,-74.793,m;NY,Herkimer,43.855,-74.835,m;NY,Lewis,43.789,-75.195,m;NY,Lewis,43.965,-75.500,m;NY,Otsego,42.863,-74.866,m;NY,Washington,43.340,-73.327,m;NY,Washington,43.696,-73.411,m;OR,Harney,43.869,-118.701,m;OR,Linn,44.213,-122.984,m;PA,Tioga,41.745,-77.407,m;RI,Washington,41.582,-71.742,m;VT,Windsor,43.505,-72.625,m;VT,Windsor,43.524,-72.729,m;VT,Windsor,43.630,-72.530,m;WA,Jefferson,47.793,-123.758,m;WI,Eau Claire,44.819,-91.482,m;WI,Green Lake,43.878,-89.045,m;WI,Marinette,45.305,-88.051,m;WI,Racine,42.655,-88.189,m;WY,Weston,44.153,-104.322,m
+Mount Tom Cemetery|WI,Green Lake,43.871,-89.058,g
+Mount Tom Club Wildlife Marsh|RI,Washington,41.558,-71.736,l
+Mount Tom Club Wildlife Marsh Dam|RI,Washington,41.558,-71.735,d
+Mount Tom Lookout|CA,Fresno,37.376,-119.180,
+Mount Tom Park|WI,Eau Claire,44.819,-91.481,p
+Mount Tom Pond|CT,Litchfield,41.701,-73.278,l
+Mount Tom Reservoir|MA,Hampshire,42.265,-72.642,l
+Mount Tom Shelter|WA,Jefferson,47.855,-123.879,
+Mount Tom Ski and Recreation Area|MA,Hampden,42.249,-72.633,
+Mount Tom State Park|CT,Litchfield,41.691,-73.277,p
+Mount Tom State Reservation|MA,Hampden,42.263,-72.631,p;MA,Hampden,42.267,-72.616,p
+Mount Tom Stein|NY,Dutchess,41.706,-73.630,m
+Mount Tomasaki|UT,Grand,38.502,-109.207,m
+Mount Tone Ski Area|PA,Wayne,41.846,-75.303,
+Mount Toppin|NY,Cortland,42.720,-76.164,m
+Mount Torment|WA,Skagit,48.512,-121.077,
+Mount Toro|CA,Monterey,36.526,-121.610,m
+Mount Toro High School|CA,Monterey,36.687,-121.647,s
+Mount Torquemada|CA,Los Angeles,33.434,-118.521,m
+Mount Townsend|WA,Clallam,47.867,-123.059,m
+Mount Townsend Lookout|WA,Clallam,47.872,-123.063,
+Mount Trail Church|FL,Wakulla,30.068,-84.453,c
+Mount Tramp Church|LA,Rapides,31.306,-92.658,c
+Mount Trashmore|VA,Virginia Beach (city),36.829,-76.124,m
+Mount Trashmore Park|VA,Virginia Beach (city),36.828,-76.125,p
+Mount Traveler Church|AL,Chambers,32.729,-85.581,c
+Mount Trelease|CO,Clear Creek,39.696,-105.903,m
+Mount Tremont|NH,Carroll,44.053,-71.357,m
+Mount Tremont Trail|NH,Carroll,44.064,-71.345,t
+Mount Trexler Church|PA,Lehigh,40.514,-75.445,c
+Mount Trial Primitive Baptist Church|FL,Wakulla,30.054,-84.489,c
+Mount Trimble School|WV,Morgan,39.640,-78.108,sx
+Mount Trinity Academy|MA,Middlesex,42.376,-71.173,s
+Mount Triplet|AZ,Graham,33.344,-110.350,m
+Mount Tripyramid|NH,Grafton,43.973,-71.443,m
+Mount Tritle|AZ,Yavapai,34.417,-112.443,m
+Mount Triumph|WA,Whatcom,48.707,-121.356,m
+Mount Triumph Baptist Church|AL,Mobile,30.735,-88.077,c;AL,Monroe,31.307,-87.497,c;LA,Ascension,30.103,-90.997,c;LA,Evangeline,30.845,-92.256,c;LA,Jefferson Davis,30.211,-92.657,c;LA,Orleans,29.950,-90.124,c;LA,Rapides,31.304,-92.436,c;LA,Vermilion,29.970,-92.127,c;OK,Oklahoma,35.479,-97.481,c;OK,Pittsburg,34.911,-95.766,c
+Mount Triumph Baptist Church Number Two|AL,Escambia,31.031,-87.484,c
+Mount Triumph Church|LA,St. Landry,30.808,-92.184,c;SC,Horry,33.755,-79.079,c
+Mount Triumph School|KS,Labette,37.266,-95.443,sx
+Mount Triumphant Church|LA,St. Landry,30.555,-92.152,c
+Mount Trolly Church|SC,Horry,34.049,-79.178,c
+Mount Trumbull|AZ,Mohave,36.410,-113.138,m
+Mount Trumbull Cemetery|AZ,Mohave,36.405,-113.358,g
+Mount Trumbull Wilderness|AZ,Mohave,36.406,-113.129,
+Mount Tuck|ME,Waldo,44.548,-68.824,m
+Mount Tucker|NH,Coos,44.937,-71.146,m
+Mount Tug|NH,Grafton,43.664,-72.183,m;NH,Grafton,43.683,-71.951,m;NH,Merrimack,43.413,-71.585,m;NH,Sullivan,43.355,-72.239,m;NY,Cattaraugus,42.407,-78.737,m;VT,Essex,44.513,-71.729,m
+Mount Tukuhnikivatz|UT,San Juan,38.439,-109.260,m
+Mount Tule|CA,San Diego,32.701,-116.227,m
+Mount Tunnel Cemetery|PA,Lancaster,40.142,-76.596,g
+Mount Turnbull|AZ,Graham,33.074,-110.261,m
+Mount Turnbull Academy|AZ,Graham,33.121,-110.110,s
+Mount Turner|WA,Jefferson,47.736,-122.924,m
+Mount Tuscarora|NY,Cattaraugus,42.022,-78.861,m;UT,Salt Lake,40.584,-111.599,m
+Mount Tweto|CO,Park,39.322,-106.169,m
+Mount Two Top|ID,Fremont,44.625,-111.259,m
+Mount Tylo|AL,Calhoun,33.723,-85.750,m
+Mount Tyndall|CA,Inyo,36.656,-118.337,m;CO,Custer,38.132,-105.333,m

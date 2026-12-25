@@ -1,0 +1,10 @@
+C V Airport|IN,St. Joseph,41.748,-86.199,a
+C V Junior High School|NM,San Juan,36.789,-107.995,s
+C V Starr Hall|NY,Nassau,40.714,-73.597,
+C V Starr Pavillion|NY,New York,40.765,-73.954,
+C V T Gilbert Elementary School|NV,Clark,36.206,-115.171,s
+C V White High School|AR,Phillips,34.415,-90.805,s;AR,Phillips,34.416,-90.802,s
+C Valliant Ranch|TX,Sutton,30.656,-100.221,
+C Volf Dam|MT,Fergus,46.693,-109.657,d
+CVS Highlander Charter School|RI,Providence,41.853,-71.422,s
+CVTC Heliport|AZ,,61.130,-146.370,a

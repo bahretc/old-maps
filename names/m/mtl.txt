@@ -1,0 +1,210 @@
+Mount L|MA,Franklin,42.453,-72.291,i
+Mount La View School|TN,Hickman,35.846,-87.226,s
+Mount LaCrosse|WA,Jefferson,47.685,-123.312,m
+Mount Lady Washington|CO,Larimer,40.263,-105.607,m
+Mount Lafayette|NH,Grafton,44.161,-71.644,m
+Mount Lago|WA,Okanogan,48.829,-120.537,m
+Mount Laguna Air Force Station|CA,San Diego,32.879,-116.417,
+Mount Laguna School|CA,San Diego,32.857,-116.423,s
+Mount Laird|UT,Juab,39.577,-113.052,m
+Mount Lake|SC,Allendale,32.958,-81.497,l;SC,Chesterfield,34.590,-80.128,l
+Mount Lake Dam D-1837|SC,Chesterfield,34.591,-80.127,d
+Mount Laki Cemetery|OR,Klamath,42.112,-121.722,g
+Mount Lamarck|CA,Inyo,37.195,-118.671,m
+Mount Lamborn|CO,Delta,38.803,-107.523,m
+Mount Lander|WY,Fremont,42.884,-109.322,m
+Mount Langdon|NH,Carroll,44.109,-71.273,m
+Mount Langdon Shelter|NH,Carroll,44.115,-71.282,
+Mount Langford|WY,Park,44.407,-110.109,m
+Mount Langham|IL,Kankakee,41.061,-87.773,m
+Mount Langham School|IL,Kankakee,41.056,-87.782,sx
+Mount Langley|CA,Tulare,36.523,-118.239,m
+Mount Lanier|TN,Blount,35.554,-83.917,m
+Mount Larrabee|WA,Whatcom,48.979,-121.648,m
+Mount Larson|TX,Travis,30.310,-97.793,m
+Mount Lasca School|MO,Benton,38.164,-93.361,sx
+Mount Lassen Trout Farm|CA,Tehama,40.315,-121.972,
+Mount Lassic Wilderness|CA,Humboldt,40.341,-123.568,
+Mount Latham Cemetery|OH,Pike,39.135,-83.115,g
+Mount Lauramac|OK,Comanche,34.760,-98.643,m
+Mount Laurel|NJ,Burlington,39.934,-74.894,m
+Mount Laurel Cemetery|NJ,Burlington,39.927,-74.898,g;PA,Dauphin,40.387,-76.754,g;PA,Luzerne,40.938,-75.994,g;VA,Halifax,36.875,-78.792,g
+Mount Laurel Fire Department Headquarters and Administration|NJ,Burlington,39.939,-74.924,
+Mount Laurel Fire Department Station 361|NJ,Burlington,39.979,-74.871,
+Mount Laurel Fire Department Station 362|NJ,Burlington,39.927,-74.968,
+Mount Laurel Fire Department Station 363|NJ,Burlington,39.939,-74.924,
+Mount Laurel Lake|NJ,Passaic,41.162,-74.392,l
+Mount Laurel Lake Dam|NJ,Passaic,41.163,-74.391,d
+Mount Laurel Park|PA,Dauphin,40.377,-76.756,p
+Mount Laurel School|VA,Halifax,36.892,-78.775,sx;VT,Bennington,43.189,-73.044,s
+Mount Laurel State Park|NJ,Burlington,39.935,-74.893,p
+Mount Laurel Township Emergency Medical Services Station 368|NJ,Burlington,39.929,-74.931,
+Mount Laurel Township Emergency Medical Services Station 369|NJ,Burlington,39.981,-74.871,
+Mount Laurel Township Police Department|NJ,Burlington,39.958,-74.925,
+Mount Laurel United Methodist Church|VA,Halifax,36.875,-78.792,c
+Mount Lavergne Church|TN,Williamson,35.788,-86.974,c
+Mount Lavergne School|TN,Williamson,35.791,-86.976,s
+Mount Law|CO,Mesa,39.339,-108.250,m
+Mount Lawlor|CA,Los Angeles,34.271,-118.104,m
+Mount Lawn Cemetery|NC,Watauga,36.221,-81.652,g;PA,Delaware,39.904,-75.260,g;VA,Caroline,38.135,-77.391,g
+Mount Lawson|WA,Jefferson,47.656,-123.588,m
+Mount Le Conte|CA,Tulare,36.542,-118.252,m;TN,Sevier,35.654,-83.437,m
+Mount LeBett|WI,Oconto,45.057,-88.149,m
+Mount LeConte Shelter|TN,Sevier,35.653,-83.439,
+Mount Lebannon Baptist Church|TN,Benton,36.046,-88.099,c
+Mount Lebanon|MA,Berkshire,42.456,-73.370,m;MA,Middlesex,42.648,-71.609,m;MT,Liberty,48.868,-111.061,m
+Mount Lebanon Academy|PA,Allegheny,40.383,-80.052,s
+Mount Lebanon Baptist Chapel|OH,Scioto,38.744,-82.966,c
+Mount Lebanon Baptist Church|AL,Russell,32.165,-85.054,c;DC,District of Columbia,38.906,-77.015,c;IN,Marion,39.794,-86.136,c;KY,Jefferson,38.252,-85.788,c;LA,Bienville,32.502,-93.052,c;LA,Rapides,31.107,-92.432,c;MD,Baltimore (city),39.315,-76.649,c;NC,Watauga,36.216,-81.743,c;NY,Kings,40.681,-73.934,c;NY,Westchester,41.299,-73.919,c;OH,Clark,39.904,-83.804,c;OH,Cuyahoga,41.498,-81.611,c;OH,Franklin,40.000,-82.980,c;OH,Summit,41.106,-81.521,c;OK,Oklahoma,35.484,-97.451,c;SC,Union,34.725,-81.797,c;TN,Blount,35.795,-83.906,c;TN,Davidson,36.139,-86.763,c;TN,Shelby,35.113,-90.046,c;VA,Chesapeake (city),36.716,-76.267,c;WV,Harrison,39.172,-80.561,c
+Mount Lebanon Baptist Church Cemetery|NC,Rutherford,35.432,-81.841,g;SC,Union,34.725,-81.798,g
+Mount Lebanon Baptist Church Graveyard|SC,Greenville,35.031,-82.235,g
+Mount Lebanon Cemetery|AL,Dallas,32.157,-86.945,g;AL,Fayette,33.746,-87.881,g;AL,Fayette,33.774,-87.889,g;GA,Union,34.702,-84.012,g;IN,Orange,38.527,-86.653,g;LA,Bienville,32.495,-93.063,g;MA,Suffolk,42.291,-71.180,g;MO,St. Louis,38.741,-90.395,g;NJ,Hunterdon,40.756,-74.885,g;NY,Queens,40.700,-73.873,g;OH,Sandusky,41.316,-83.079,g;PA,Allegheny,40.383,-80.041,g;PA,Delaware,39.912,-75.287,g;PA,Lebanon,40.354,-76.415,g;SC,Spartanburg,35.141,-82.093,g;SC,Williamsburg,33.450,-79.584,g;TN,Bedford,35.503,-86.593,g;TN,Blount,35.795,-83.906,g;TN,Dickson,36.148,-87.357,g;TN,Lawrence,35.247,-87.456,g;TN,Marshall,35.535,-86.666,g;TN,Sullivan,36.471,-82.498,g;TN,Tipton,35.606,-89.706,g;TN,Washington,36.200,-82.505,g;VA,Augusta,38.089,-78.838,g;VA,Giles,37.321,-80.599,g;VA,Orange,38.184,-78.341,g;WV,Harrison,39.172,-80.560,g
+Mount Lebanon Cemetery - Forest Lawn Memorial Gardens|NJ,Middlesex,40.563,-74.318,g
+Mount Lebanon Christian Academy|VA,Chesapeake (city),36.717,-76.263,s
+Mount Lebanon Church|AL,Chambers,32.839,-85.521,c;AL,DeKalb,34.360,-85.828,c;AL,Madison,34.676,-86.566,cx;AL,Montgomery,32.146,-86.177,c;AR,Cleveland,33.756,-92.289,c;AR,Izard,35.970,-91.863,c;DE,New Castle,39.798,-75.568,c;GA,Richmond,33.381,-82.129,c;GA,Union,34.701,-84.012,c;IN,Clark,38.526,-85.719,c;IN,Clay,39.561,-87.112,c;IN,Crawford,38.300,-86.281,c;IN,Hancock,39.736,-85.764,c;IN,Orange,38.528,-86.644,c;IN,Tipton,40.370,-86.146,c;KY,Green,37.201,-85.546,c;KY,Logan,36.646,-86.920,c;KY,Pulaski,37.132,-84.786,c;KY,Warren,36.846,-86.376,c;KY,Warren,37.004,-86.567,c;KY,Webster,37.555,-87.612,c;LA,Claiborne,32.834,-93.140,c;LA,East Carroll,32.815,-91.201,cx;MO,Ozark,36.740,-92.632,c;NC,Durham,36.123,-78.939,c;NC,Pasquotank,36.298,-76.227,c;NC,Randolph,35.536,-79.913,c;NC,Rutherford,35.433,-81.842,c;PA,Westmoreland,40.170,-79.597,c;SC,Abbeville,34.338,-82.372,c;SC,Barnwell,33.233,-81.293,c;SC,Greenville,35.032,-82.242,c;SC,Greenwood,34.165,-82.094,c;SC,McCormick,33.780,-82.207,c;TN,Cheatham,36.376,-87.063,c;TN,Decatur,35.573,-88.055,c;TN,Decatur,35.578,-88.049,cx;TN,Dickson,36.148,-87.357,c;TN,Fayette,35.246,-89.279,cx;TN,Lawrence,35.246,-87.466,c;TN,Marshall,35.536,-86.664,c;TN,Maury,35.686,-86.881,c;TN,Tipton,35.605,-89.706,c;TX,Cooke,33.606,-97.016,c;TX,Smith,32.437,-95.325,cx;TX,Upshur,32.875,-95.118,c;TX,Van Zandt,32.604,-95.802,c;VA,Augusta,38.096,-78.852,c;VA,Carroll,36.691,-80.770,c;VA,Giles,37.321,-80.600,c;VA,Orange,38.183,-78.340,c;VA,Page,38.498,-78.591,c;VA,Pittsylvania,36.602,-79.524,c;VA,Rappahannock,38.583,-78.159,c;VA,Washington,36.654,-82.128,c;WV,Roane,38.726,-81.467,c;WV,Upshur,39.040,-80.215,c
+Mount Lebanon Church of God and Christ|VA,Suffolk (city),36.900,-76.507,c
+Mount Lebanon City Hall|PA,Allegheny,40.380,-80.046,
+Mount Lebanon Elementary School|NH,Grafton,43.650,-72.305,s
+Mount Lebanon Encampment|TX,Dallas,32.560,-96.984,
+Mount Lebanon Evangelical Lutheran Church|WI,Milwaukee,43.105,-87.987,c
+Mount Lebanon Fire Department Station 198|PA,Allegheny,40.383,-80.044,
+Mount Lebanon General Baptist Church Cemetery|KY,Webster,37.554,-87.612,g
+Mount Lebanon Golf Course|PA,Washington,40.276,-80.103,
+Mount Lebanon Grove Camp|PA,Lebanon,40.372,-76.411,
+Mount Lebanon High School|PA,Allegheny,40.376,-80.051,s
+Mount Lebanon Junior High School|PA,Allegheny,40.379,-80.045,s
+Mount Lebanon Lutheran School|WI,Milwaukee,43.089,-88.019,s;WI,Milwaukee,43.105,-87.988,s
+Mount Lebanon Missionary Baptist Church|AL,Fayette,33.774,-87.889,c;MO,St. Louis (city),38.657,-90.249,c;TN,Williamson,36.035,-86.784,c
+Mount Lebanon Missionary Church|FL,Duval,30.408,-81.707,c
+Mount Lebanon Montessori School and Academy|PA,Allegheny,40.376,-80.024,s
+Mount Lebanon Municipal Golf Course|PA,Allegheny,40.371,-80.024,
+Mount Lebanon Park|PA,Allegheny,40.374,-80.054,p
+Mount Lebanon Police Department|PA,Allegheny,40.380,-80.046,;PA,Allegheny,40.383,-80.044,
+Mount Lebanon Presbyterian Church|TN,Washington,36.200,-82.504,cx
+Mount Lebanon Primitive Baptist Church|TX,Ellis,32.382,-96.841,c
+Mount Lebanon Public Library|PA,Allegheny,40.377,-80.045,
+Mount Lebanon School|GA,Union,34.702,-84.011,sx;KY,Butler,37.243,-86.466,s;LA,Bienville,32.496,-93.045,s;MO,Ozark,36.740,-92.633,sx;SC,Greenville,35.032,-82.241,sx;SC,Greenwood,34.152,-82.111,sx;SC,McCormick,33.781,-82.207,sx;TN,Decatur,35.578,-88.054,sx;TN,Dickson,36.149,-87.357,sx;TN,Fayette,35.240,-89.274,sx;TN,Lawrence,35.266,-87.451,sx;TN,McMinn,35.413,-84.736,sx;TX,Smith,32.437,-95.325,sx;VA,Franklin,37.167,-79.871,sx;WV,Pocahontas,38.121,-80.294,sx
+Mount Lebanon Station|PA,Allegheny,40.382,-80.043,
+Mount Lebanon United Lutheran Church|PA,Allegheny,40.373,-80.048,c
+Mount Lebanon United Methodist Church|PA,Allegheny,40.398,-80.028,c
+Mount Lebanon United Methodist Church Cemetery|DE,New Castle,39.799,-75.567,g
+Mount Lebanon United Presbyterian Church|PA,Allegheny,40.388,-80.043,c
+Mount Lebo|TX,Jack,33.407,-98.299,m
+Mount Lebo School|TN,Lawrence,35.058,-87.538,sx
+Mount Lee|CA,Los Angeles,34.135,-118.321,m;WA,King,47.730,-121.605,m
+Mount Leecher|WA,Okanogan,48.251,-120.002,m
+Mount Leidy|WY,Teton,43.725,-110.406,m
+Mount Leigh Cemetery|OH,Adams,38.956,-83.575,g
+Mount Leigh School|VA,Prince Edward,37.202,-78.339,sx
+Mount Leighton Church|MS,Sunflower,33.722,-90.583,c
+Mount Lemmon|AZ,Pima,32.443,-110.788,m
+Mount Lemmon Air Force Station|AZ,Pima,32.441,-110.789,x
+Mount Lemmon Fire District|AZ,Pima,32.449,-110.755,
+Mount Lemmon Ski Valley|AZ,Pima,32.452,-110.784,
+Mount Lena|UT,Uintah,40.787,-109.415,m;WA,Jefferson,47.640,-123.215,m
+Mount Lena Church|MS,Smith,31.884,-89.654,c
+Mount Lena Graveyard|MD,Washington,39.562,-77.632,g
+Mount Lena United Brethren Church|MD,Washington,39.562,-77.631,c
+Mount Lena United Methodist Church|MD,Washington,39.559,-77.627,c
+Mount Leo Church of Christ|TN,Warren,35.668,-85.751,c
+Mount Leon Cemetery|SC,Horry,33.924,-78.788,g
+Mount Leona|WA,Ferry,48.768,-118.474,m
+Mount Leonard School|MO,Bates,38.073,-94.526,sx
+Mount Lester|WY,Sublette,43.066,-109.623,m
+Mount Level Baptist Church|AL,Barbour,31.888,-85.161,c;SC,Chesterfield,34.799,-80.097,c
+Mount Level Baptist Church Cemetery|VA,Dinwiddie,37.066,-77.581,g
+Mount Level Cemetery|MS,Panola,34.481,-89.987,g;VA,Amelia,37.196,-77.801,g
+Mount Level Church|MS,Panola,34.481,-89.986,c;NC,Durham,36.059,-78.896,c;VA,Amelia,37.203,-77.803,c;VA,Dinwiddie,37.065,-77.579,c
+Mount Level Church Cemetery|SC,Chesterfield,34.799,-80.097,g
+Mount Level School|VA,Dinwiddie,37.066,-77.580,s
+Mount Leveton Cemetery|AL,Dallas,32.227,-87.110,g
+Mount Leveton Church|AL,Dallas,32.234,-87.107,c
+Mount Leveton School|AL,Dallas,32.242,-87.100,s
+Mount Levi|AR,Johnson,35.635,-93.314,
+Mount Leviton Cemetery|MS,Attala,33.128,-89.470,g
+Mount Leviton Church|MS,Attala,33.128,-89.470,c
+Mount Levy Cemetery|MS,Clarke,31.871,-88.567,g
+Mount Levy Church|MS,Clarke,31.871,-88.568,c;MS,Tallahatchie,33.902,-90.251,c
+Mount Levy School|MS,Clarke,31.872,-88.566,s
+Mount Lewis|CA,Los Angeles,34.372,-117.806,m;CA,Mono,37.843,-119.190,m;CA,Santa Clara,37.481,-121.681,m;CA,Tuolumne,38.035,-120.162,m;MT,Lincoln,48.895,-114.728,m;NV,Lander,40.404,-116.863,m;NY,Essex,43.969,-73.553,m
+Mount Lewis Cemetery|WV,Kanawha,38.235,-81.412,g
+Mount Lewis Church|WV,Kanawha,38.262,-81.374,c
+Mount Lewisa|WY,Crook,44.481,-104.358,m
+Mount Liberty|NH,Grafton,44.116,-71.642,m
+Mount Liberty African Methodist Episcopal Zion Church|AL,Tuscaloosa,33.141,-87.468,c
+Mount Liberty Baptist Church|AL,Dale,31.306,-85.775,c;KY,McLean,37.626,-87.301,cx;MS,Calhoun,34.153,-89.509,c;OH,Summit,41.054,-81.537,c
+Mount Liberty Cemetery|AR,Madison,35.990,-93.909,g;MS,Calhoun,34.152,-89.509,g;OH,Knox,40.347,-82.636,g;TN,Dickson,36.279,-87.183,g;WV,Barbour,39.079,-80.017,g
+Mount Liberty Chapel Cemetery|OH,Washington,39.334,-81.830,g
+Mount Liberty Church|AL,Dale,31.409,-85.769,cx;GA,Fannin,34.973,-84.451,c;KY,Butler,37.367,-86.643,c;NC,Cherokee,35.045,-84.087,c;OH,Washington,39.334,-81.831,c;TN,Dickson,36.279,-87.183,c;WV,Gilmer,39.008,-80.961,c
+Mount Liberty Church Cemetery|KS,Ottawa,39.250,-97.436,g
+Mount Liberty School|AL,Tuscaloosa,33.154,-87.420,sx;AR,Pope,35.568,-92.977,sx;OH,Brown,38.969,-84.009,sx
+Mount Liberty United Methodist Church|KS,Ottawa,39.249,-97.435,c
+Mount Lidia Cemetery|VA,Rockbridge,37.678,-79.445,g
+Mount Liebig|MT,Flathead,48.308,-113.733,m
+Mount Lillian|WA,Chelan,47.320,-120.515,m
+Mount Lily|MT,Liberty,48.935,-111.097,m
+Mount Lily Church|AL,Lowndes,32.207,-86.766,c;TX,Leon,31.280,-96.052,c
+Mount Lily School|AL,Lowndes,32.205,-86.766,s
+Mount Limbo|NV,Pershing,40.340,-119.282,m
+Mount Limited Church|AL,Calhoun,33.661,-85.878,c
+Mount Lincoln|CA,Placer,39.288,-120.328,m;CO,Mesa,39.130,-108.352,m;CO,Park,39.352,-106.111,m;MA,Hampshire,42.364,-72.423,m;NH,Grafton,44.149,-71.645,m;NV,Churchill,39.549,-118.263,m;OK,Comanche,34.713,-98.721,m;WA,Mason,47.550,-123.328,m
+Mount Lincoln Mine|CO,Mesa,39.120,-108.328,n
+Mount Lindo|CO,Jefferson,39.609,-105.211,m
+Mount Lindsay|WA,King,47.333,-121.682,m
+Mount Lindsey|CO,Costilla,37.584,-105.445,m
+Mount Linn|CA,Tehama,40.036,-122.854,m
+Mount Linnaeus|UT,San Juan,37.822,-109.554,m
+Mount Lion|CO,Saguache,38.056,-106.407,m
+Mount Lion Number 2 Mine|NM,Colfax,36.621,-105.230,n
+Mount Lion Tank|AZ,Coconino,35.009,-111.624,l
+Mount Lisbon Church|SC,Lee,34.146,-80.239,c
+Mount Lisbon School|SC,Lee,34.146,-80.239,sx
+Mount Livermore|NH,Grafton,43.756,-71.582,m;TX,Jeff Davis,30.633,-104.167,m
+Mount Lizzie|MA,Hampshire,42.342,-72.300,m
+Mount Locke|MT,Lincoln,48.828,-114.727,m;TX,Jeff Davis,30.671,-104.023,m
+Mount Lockhart|MT,Carbon,45.096,-109.575,m;MT,Teton,47.923,-112.850,m
+Mount Loening|ID,Custer,44.450,-114.902,m
+Mount Logan|AZ,Mohave,36.360,-113.213,m;CO,Garfield,39.402,-108.188,m;CO,Park,39.496,-105.631,m;MT,Flathead,48.600,-113.642,m;OH,Ross,39.356,-82.947,m;WA,Skagit,48.537,-120.953,m;WV,Wood,39.261,-81.568,m;WY,Campbell,43.949,-105.362,m
+Mount Logan Middle School|OH,Ross,39.338,-82.958,s;UT,Cache,41.748,-111.830,s
+Mount Logan School|OH,Ross,39.338,-82.959,s
+Mount Logan Wilderness|AZ,Mohave,36.315,-113.206,
+Mount Lola|CA,Nevada,39.433,-120.365,m
+Mount Lola Trail|CA,Sierra,39.449,-120.349,t
+Mount Lona|NY,St. Lawrence,44.590,-75.385,m
+Mount Lona Cemetery|NY,St. Lawrence,44.594,-75.376,g
+Mount Long Stack|NH,Carroll,43.542,-71.166,m
+Mount Lookout|KS,Clark,37.277,-99.682,m;MI,Keweenaw,47.448,-88.102,m;NY,Orange,41.360,-74.361,m;OH,Auglaize,40.598,-84.029,m;PA,Luzerne,41.336,-75.848,m
+Mount Lookout Cemetery|AL,Cherokee,34.244,-85.791,g;OH,Auglaize,40.599,-84.026,g
+Mount Lookout Church of the Nazarene|OH,Hamilton,39.133,-84.428,c
+Mount Lookout Congregational Methodist Church|AL,Etowah,34.103,-85.958,c
+Mount Lookout Elementary School|WV,Nicholas,38.156,-80.874,s
+Mount Lookout Park|MN,Pope,45.663,-95.382,p
+Mount Lookout School|WV,Greenbrier,37.942,-80.694,sx
+Mount Loretto Boys Home|NY,Richmond,40.512,-74.221,
+Mount Loretto Cemetery|MI,Lapeer,43.029,-83.333,g
+Mount Loretto Girls Home|NY,Richmond,40.504,-74.219,
+Mount Loretto Nursing Home|NY,Montgomery,42.914,-74.105,
+Mount Lospe|CA,Santa Barbara,34.894,-120.606,m
+Mount Lou-San Bible School|PA,Dauphin,40.358,-76.808,s
+Mount Lov School|TN,Pickett,36.580,-85.257,sx
+Mount Love|TN,Sevier,35.567,-83.491,m
+Mount Lovenia|UT,Duchesne,40.757,-110.607,m
+Mount Lowe|CA,Los Angeles,34.232,-118.106,m;CA,San Luis Obispo,35.320,-120.601,m;OR,Clackamas,44.956,-121.974,m;WI,Door,44.868,-87.375,m
+Mount Lowe Academy|CA,Los Angeles,34.201,-118.158,s
+Mount Lowe Campground|CA,Los Angeles,34.226,-118.110,
+Mount Lowe Park|CA,Los Angeles,34.197,-118.127,p
+Mount Lowe Railway Historical Marker|CA,Los Angeles,34.211,-118.121,p
+Mount Lowell|NH,Grafton,44.104,-71.418,m
+Mount Lowell Cemetery|GA,Carroll,33.468,-85.055,g
+Mount Lowell Church|GA,Carroll,33.475,-85.048,c
+Mount Lowell School|GA,Carroll,33.468,-85.055,sx
+Mount Lucas|TX,Travis,30.329,-97.773,m
+Mount Lugert|OK,Kiowa,34.876,-99.276,m
+Mount Lukens|CA,Los Angeles,34.269,-118.239,m
+Mount Lula Church|AR,Phillips,34.391,-90.748,c;MS,Sharkey,32.914,-90.880,c
+Mount Luther Camp|PA,Union,40.935,-77.139,
+Mount Lyell|CA,Tuolumne,37.739,-119.272,m
+Mount Lyle Cemetery|VA,Charlotte,37.210,-78.692,g
+Mount Lyle Church|VA,Charlotte,37.203,-78.692,c
+Mount Lympus|VT,Windsor,43.826,-72.745,m
+Mount Lyn Lowry|NC,Jackson,35.464,-83.110,m

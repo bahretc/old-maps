@@ -1,0 +1,336 @@
+F T Sanfords|UT,Weber,41.2044,-111.9766,0
+Fort Adams|MS,Wilkinson,31.0866,-91.5482,0
+Fort Allen|PA,Westmoreland,40.2806,-79.5859,0
+Fort Andrews|MA,Plymouth,42.2998,-70.9284,0
+Fort Ann|NY,Washington,43.4142,-73.4876,9
+Fort Apache|AZ,Navajo,33.7906,-109.9887,10
+Fort Apache Junction|AZ,Gila,33.7898,-110.0018,0
+Fort Ashby|WV,Mineral,39.5031,-78.7686,11
+Fort Atkinson|IA,Winneshiek,43.1433,-91.9327,8;WI,Jefferson,42.9289,-88.8371,14
+Fort Baldwin|ME,Sagadahoc,43.7490,-69.7881,0
+Fort Barker|KY,Clark,38.0306,-84.0265,x
+Fort Barnard Heights|VA,Arlington,38.8465,-77.0894,0
+Fort Barnwell|NC,Craven,35.2913,-77.3350,0
+Fort Basinger|FL,Highlands,27.3623,-81.0570,0
+Fort Bayard|NM,Grant,32.7962,-108.1503,0
+Fort Bayou|MS,Jackson,30.4474,-88.7181,x
+Fort Bayou Estates|MS,Jackson,30.4185,-88.7884,0
+Fort Belknap Agency|MT,Blaine,48.4825,-108.7654,15
+Fort Bellefontaine|MO,St. Louis,38.8362,-90.2421,0
+Fort Belvoir|VA,Fairfax,38.7131,-77.1444,12
+Fort Bend County|TX,,29.528,-95.771,c
+Fort Benning|GA,Chattahoochee,32.3524,-84.9688,0
+Fort Benton|MT,Chouteau,47.8183,-110.6674,10
+Fort Bidwell|CA,Modoc,41.8604,-120.1513,11
+Fort Big Spring|CO,Cheyenne,38.9333,-102.8296,0
+Fort Blackmore|VA,Scott,36.7745,-82.5868,0
+Fort Bliss|TX,El Paso,31.8397,-106.3747,14
+Fort Boettcher|CO,Jackson,40.8044,-106.5439,0
+Fort Boise|ID,Canyon,43.8291,-117.0132,x
+Fort Braden|FL,Leon,30.4230,-84.5377,11
+Fort Bragg|CA,Mendocino,39.4457,-123.8053,13
+Fort Branch|IN,Gibson,38.2512,-87.5811,12;WV,Logan,37.8493,-81.9437,0
+Fort Bridger|WY,Uinta,41.3166,-110.3843,10
+Fort Brook Landing|FL,Marion,29.5147,-81.9076,0
+Fort Brown|OH,Paulding,41.1120,-84.4202,0
+Fort Buhlow|LA,Rapides,31.3277,-92.4496,0
+Fort Bull|SC,Charleston,32.8418,-80.0562,0
+Fort Calhoun|NE,Washington,41.4558,-96.0264,10
+Fort Callville|NV,Clark,36.1133,-114.6889,x
+Fort Camp|CA,Fresno,36.7647,-119.6732,x
+Fort Campbell North|KY,Christian,36.6632,-87.4765,12
+Fort Canby|WA,Pacific,46.2834,-124.0540,0
+Fort Caroline|FL,Duval,30.3869,-81.5004,0
+Fort Carson|CO,El Paso,38.7375,-104.7889,14
+Fort Casey|WA,Island,48.1643,-122.6788,0
+Fort Caswell|NC,Brunswick,33.8924,-78.0205,0
+Fort Cavazos|TX,Coryell,31.1369,-97.7849,14
+Fort Centre|FL,Glades,26.9548,-81.1617,0
+Fort Chadbourne|TX,Coke,32.0007,-100.2895,0
+Fort Chaffee|AR,Sebastian,35.3123,-94.3060,0
+Fort Cheatham|TN,Hamilton,35.0123,-85.2755,0
+Fort Chiswell|VA,Wythe,36.9471,-80.9415,13
+Fort Christanna|VA,Brunswick,36.7135,-77.8705,0
+Fort Clark|ND,Oliver,47.2400,-101.2521,0
+Fort Clark Road Colonia|TX,Uvalde,29.2014,-99.8192,0
+Fort Clark Springs|TX,Kinney,29.3061,-100.4220,11
+Fort Clinton|NY,Rockland,41.3187,-73.9879,0
+Fort Cobb|OK,Caddo,35.0978,-98.4356,9
+Fort Coffee|OK,Le Flore,35.2893,-94.5844,8
+Fort Collins|CO,Larimer,40.5853,-105.0844,17
+Fort Corner|SC,Charleston,33.0791,-79.6256,0
+Fort Couch|PA,Cumberland,40.2462,-76.9044,0
+Fort Covington|NY,Franklin,44.9892,-74.4946,14
+Fort Covington Center|NY,Franklin,44.9484,-74.4641,0
+Fort Crockett|TX,Galveston,29.2719,-94.8158,0
+Fort Crook|NE,Sarpy,41.1256,-95.9278,0
+Fort Dale|AL,Butler,31.8915,-86.6575,0
+Fort Davis|AL,Macon,32.2432,-85.7097,0;DC,District of Columbia,38.8668,-76.9461,0;TX,Jeff Davis,30.5882,-103.8946,13
+Fort Dawes|MA,Suffolk,42.3501,-70.9564,0
+Fort De Soto|FL,Pinellas,27.6156,-82.7362,0
+Fort Dearborn Addition|IL,Cook,41.8853,-87.6251,0
+Fort Defiance|AZ,Apache,35.7445,-109.0765,12;NC,Caldwell,36.0171,-81.4951,0;VA,Augusta,38.2404,-78.9720,0
+Fort Denaud|FL,Lee,26.7227,-81.5541,14
+Fort Deposit|AL,Lowndes,31.9846,-86.5786,10;AL,Marshall,34.4340,-86.3333,x
+Fort Des Moines|IA,Polk,41.5203,-93.6158,0
+Fort Deterick|MD,Frederick,39.4354,-77.4286,0
+Fort Dick|CA,Del Norte,41.8679,-124.1490,11
+Fort Dix|NJ,Burlington,40.0298,-74.6185,13
+Fort Dodge|IA,Webster,42.4975,-94.1680,15;KS,Ford,37.7320,-99.9354,7
+Fort Donnally|WV,Greenbrier,37.9437,-80.4759,0
+Fort Douglas|AR,Johnson,35.6842,-93.2418,0;UT,Salt Lake,40.7636,-111.8319,x
+Fort Downer|KS,Trego,38.8408,-99.9782,0
+Fort Drane|FL,Marion,29.3864,-82.2520,0
+Fort Drum|FL,Okeechobee,27.5267,-80.8067,0;NY,Jefferson,44.0447,-75.7878,13
+Fort Duchesne|UT,Uintah,40.2880,-109.8546,12
+Fort Dupont|DC,District of Columbia,38.8726,-76.9386,0
+Fort Duvall|MA,Plymouth,42.3001,-70.8959,0
+Fort Edgecomb|ME,Lincoln,43.9948,-69.6575,0
+Fort Edward|NY,Washington,43.2670,-73.5846,12
+Fort Elfsborg|NJ,Salem,39.5484,-75.5255,0
+Fort Fairfield|ME,Aroostook,46.7723,-67.8339,11
+Fort Fetter|PA,Blair,40.4284,-78.4089,6
+Fort Fizzle|OH,Holmes,40.4928,-82.0929,0
+Fort Flagler|WA,Jefferson,48.0968,-122.6952,0
+Fort Florida|FL,Volusia,28.8678,-81.3545,0
+Fort Foote Estates|MD,Prince George's,38.7415,-76.9753,0
+Fort Foote Village|MD,Prince George's,38.7698,-77.0175,0
+Fort Fremont|SC,Beaufort,32.3085,-80.6379,0
+Fort Gadsden|FL,Franklin,29.9171,-84.9771,0
+Fort Gage|IL,Randolph,37.9606,-89.9046,0
+Fort Gaines|AL,Mobile,30.2488,-88.0750,0;GA,Clay,31.6091,-85.0472,10
+Fort Garland|CO,Costilla,37.4289,-105.4339,8
+Fort Gass|OH,Hamilton,39.2176,-84.7858,x
+Fort Gates|FL,Putnam,29.4175,-81.6579,0;TX,Coryell,31.3996,-97.7078,0
+Fort Gay|WV,Wayne,38.1162,-82.5957,9
+Fort George|ME,Hancock,44.3909,-68.8053,0
+Fort George G Mead Junction|MD,Howard,39.1259,-76.7891,0
+Fort George Island|FL,Duval,30.4030,-81.4301,0
+Fort Gibson|IN,Gibson,38.2773,-87.5078,x;OK,Muskogee,35.7976,-95.2505,12
+Fort Goff|CA,Siskiyou,41.8621,-123.2567,0
+Fort Gordon|GA,Richmond,33.4210,-82.1621,0
+Fort Gorges|ME,Cumberland,43.6629,-70.2212,0
+Fort Grand|WV,Monongalia,39.5754,-80.0853,0
+Fort Green|FL,Hardee,27.6125,-81.9434,11
+Fort Green Springs|FL,Hardee,27.5917,-81.9393,13
+Fort Greene|NY,Kings,40.6937,-73.9671,0
+Fort Gregg-Adams|VA,Prince George,37.2356,-77.3325,12
+Fort Griffin|TX,Shackelford,32.9321,-99.2301,0
+Fort Hall|ID,Bingham,43.0332,-112.4383,14
+Fort Hamer|FL,Manatee,27.5253,-82.4301,0
+Fort Hamilton|NY,Kings,40.6187,-74.0332,0
+Fort Hancock|NJ,Monmouth,40.4640,-74.0026,0;TX,Hudspeth,31.2985,-105.8452,14
+Fort Hancock East Unit Number 1 Colonia|TX,Hudspeth,31.2851,-105.8375,0
+Fort Hancock East Unit Number 2 Colonia|TX,Hudspeth,31.2821,-105.8294,0
+Fort Harry|TN,Sevier,35.6387,-83.4743,0
+Fort Heiman|KY,Calloway,36.5020,-88.0559,0
+Fort Henry|MO,Randolph,39.4636,-92.6077,0;TN,Stewart,36.5073,-88.0159,0
+Fort Herkimer|NY,Herkimer,43.0170,-74.9524,0
+Fort Hill|IL,Lake,42.3350,-88.1123,0;MA,Plymouth,42.2376,-70.9037,0;ME,York,43.4481,-70.3573,0;NY,Genesee,43.0167,-77.9703,0;NY,Ontario,42.9170,-77.0433,0;NY,Suffolk,40.8793,-73.4065,0;NY,Wayne,43.0534,-76.7527,0;OR,Polk,45.0670,-123.5605,10;PA,Somerset,39.8304,-79.2725,0;RI,Providence,41.8129,-71.3845,x;VA,Lynchburg (city),37.3863,-79.1831,0;WV,Kanawha,38.3529,-81.6537,0
+Fort Hill Census Designated Place|OR,Polk,45.0607,-123.5554,0
+Fort Hill Homes|GA,Cobb,33.9545,-84.5427,0
+Fort Holmes|MI,Mackinac,45.8583,-84.6164,0
+Fort Holt|KY,McCracken,36.9735,-88.8006,x
+Fort Howard|MD,Baltimore,39.2073,-76.4450,0
+Fort Hunt|VA,Fairfax,38.7329,-77.0580,12
+Fort Hunter|NY,Albany,42.7431,-73.9426,0;NY,Montgomery,42.9423,-74.2851,0;PA,Dauphin,40.3462,-76.9122,0
+Fort Hunter Liggett|CA,Monterey,35.9923,-121.2349,11
+Fort Independence|MA,Suffolk,42.3382,-71.0117,0
+Fort Indiantown Gap|PA,Lebanon,40.4398,-76.5983,14
+Fort Inge|TX,Uvalde,29.1777,-99.7645,0
+Fort Irwin|CA,San Bernardino,35.2628,-116.6848,12
+Fort Jackson|LA,Plaquemines,29.3577,-89.4551,0;NY,St. Lawrence,44.7056,-74.7149,0
+Fort Jefferson|FL,Monroe,24.6279,-82.8729,0;OH,Darke,40.0264,-84.6552,0
+Fort Jennings|OH,Putnam,40.9064,-84.2966,9
+Fort Jesup|LA,Sabine,31.6129,-93.4030,11
+Fort Johnson|NY,Montgomery,42.9584,-74.2329,9;UT,Iron,37.7791,-113.0322,0
+Fort Johnson Estates|SC,Charleston,32.7421,-79.9084,0
+Fort Johnson North|LA,Vernon,31.1004,-93.1745,12
+Fort Johnson South|LA,Vernon,31.0542,-93.2167,12
+Fort Jones|CA,Calaveras,38.2574,-120.4196,0;CA,Siskiyou,41.6076,-122.8403,9
+Fort Julesburg|CO,Sedgwick,40.9430,-102.3582,x
+Fort Kent|ME,Aroostook,47.2587,-68.5895,12
+Fort Kent Mills|ME,Aroostook,47.2389,-68.5839,0
+Fort Kent Village|ME,Aroostook,47.2456,-68.6075,0
+Fort King|FL,Hillsborough,28.0731,-82.2836,0
+Fort King Acres|FL,Pasco,28.2620,-82.1998,0
+Fort Kipp|MT,Roosevelt,48.1467,-104.7158,0
+Fort Kissimmee|FL,Okeechobee,27.5861,-81.1603,0
+Fort Klamath|OR,Klamath,42.7046,-121.9959,7
+Fort Knox|KY,Hardin,37.8916,-85.9672,14
+Fort LaClede|WY,Sweetwater,41.4152,-108.3893,x
+Fort Lamar|GA,Madison,34.2401,-83.2738,0
+Fort Lancaster|TX,Crockett,30.6668,-101.6960,0
+Fort Landing|NC,Tyrrell,35.9446,-76.0641,0
+Fort Lane|UT,Davis,41.0774,-111.9624,0
+Fort Laramie|WY,Goshen,42.2127,-104.5172,8
+Fort Lauderdale|FL,Broward,26.1223,-80.1434,18
+Fort Lawn|SC,Chester,34.7021,-80.8948,10
+Fort Leaton|TX,Presidio,29.5427,-104.3221,x
+Fort Lee|NJ,Bergen,40.8509,-73.9701,15;VA,Henrico,37.4957,-77.3353,0
+Fort Leonard Wood|MO,Pulaski,37.7562,-92.1278,14
+Fort Levett|ME,Cumberland,43.6431,-70.1953,0
+Fort Lewis|VA,Bath,38.1232,-79.6081,x;VA,Bath,38.1271,-79.6198,0;WA,Pierce,47.0955,-122.5674,13
+Fort Lewis Terrace|VA,Salem (city),37.2901,-80.1025,0
+Fort Lincoln New Town|DC,District of Columbia,38.9223,-76.9564,0
+Fort Littleton|PA,Fulton,40.0629,-77.9636,0
+Fort Logan|MT,Meagher,46.6786,-111.1727,0
+Fort Lonely|FL,Hillsborough,27.6470,-82.5520,0
+Fort Lonesome|FL,Hillsborough,27.7048,-82.1459,0
+Fort Loramie|OH,Shelby,40.3514,-84.3738,11
+Fort Loring|MS,Leflore,33.5068,-90.2515,0
+Fort Loring Landing|MS,Leflore,33.4893,-90.2468,0
+Fort Loudon|PA,Franklin,39.9148,-77.9047,11;TN,Monroe,35.5959,-84.2063,0
+Fort Loudon Estates|TN,Loudon,35.7815,-84.2319,0
+Fort Lucas|MA,Franklin,42.6704,-72.6740,0
+Fort Lupton|CO,Weld,40.0847,-104.8130,13
+Fort Lynn|AR,Miller,33.1651,-93.8841,0
+Fort Lyon|CO,Bent,38.0922,-103.1522,0;ME,Cumberland,43.6915,-70.1842,0
+Fort Mackinac|MI,Mackinac,45.8531,-84.6178,0
+Fort Madison|IA,Lee,40.6298,-91.3152,13
+Fort Magruder Heights|VA,James City,37.2647,-76.6767,0
+Fort Martin|WV,Monongalia,39.7126,-79.9498,0
+Fort Mason|FL,Lake,28.8769,-81.7009,0
+Fort Matanzas|FL,St. Johns,29.7150,-81.2387,0
+Fort McAllister|GA,Bryan,31.8908,-81.1959,0
+Fort McCoy|FL,Marion,29.3650,-81.9670,0
+Fort McDermitt|NV,Humboldt,41.9655,-117.6395,14
+Fort McDermott|AL,Baldwin,30.6707,-87.9172,0
+Fort McDonald|AZ,Gila,34.2350,-111.3482,0
+Fort McDowell|AZ,Maricopa,33.6367,-111.6746,0;CA,San Francisco,37.8627,-122.4227,0
+Fort McIntosh|TX,Webb,27.5078,-99.5217,0
+Fort McKavett|TX,Menard,30.8271,-100.1067,0
+Fort McKinley|OH,Montgomery,39.7976,-84.2536,10
+Fort McPherson|GA,Fulton,33.7073,-84.4335,0
+Fort Meade|FL,Polk,27.7523,-81.8017,12;MD,Anne Arundel,39.1057,-76.7433,12
+Fort Meigs Place|OH,Wood,41.5384,-83.6513,0
+Fort Mill|SC,York,35.0074,-80.9451,15
+Fort Miller|CA,Madera,37.0152,-119.6593,x;NY,Washington,43.1609,-73.5779,0
+Fort Misery|AZ,Yavapai,34.1403,-112.3666,0
+Fort Mitchell|AL,Russell,32.3415,-85.0216,0;KY,Kenton,39.0595,-84.5474,13;VA,Lunenburg,36.9182,-78.4861,0
+Fort Mohave|AZ,Mohave,35.0004,-114.5749,13
+Fort Montgomery|NY,Orange,41.3315,-73.9868,10
+Fort Morgan|AL,Baldwin,30.2285,-88.0231,0;CO,Morgan,40.2503,-103.8000,14
+Fort Morris|MA,Franklin,42.6515,-72.6818,0
+Fort Morrison|MA,Franklin,42.6973,-72.6962,0
+Fort Motte|SC,Calhoun,33.7390,-80.6926,0
+Fort Moultrie|SC,Charleston,32.7591,-79.8579,0
+Fort Mountain|GA,Murray,34.7723,-84.7505,x
+Fort Mudge|GA,Brantley,31.0644,-82.1865,0
+Fort Myer Heights|VA,Arlington,38.8921,-77.0794,0
+Fort Myers|FL,Lee,26.6406,-81.8723,17
+Fort Myers Beach|FL,Lee,26.4520,-81.9481,12
+Fort Myers Shores|FL,Lee,26.7092,-81.7459,10
+Fort Myers Villas|FL,Lee,26.5615,-81.8637,0
+Fort Necessity|LA,Franklin,32.0479,-91.8179,0
+Fort Niagara Beach|NY,Niagara,43.2678,-79.0375,0
+Fort Ninigret|RI,Washington,41.3807,-71.6492,0
+Fort Nisqually|WA,Pierce,47.3029,-122.5282,0
+Fort Nonsense|VA,Mathews,37.4651,-76.4449,0
+Fort Nottoway|VA,Sussex,36.8857,-77.4239,0
+Fort Novosel|AL,Dale,31.3426,-85.7161,13
+Fort Ogden|FL,DeSoto,27.0873,-81.9523,0
+Fort Oglethorpe|GA,Catoosa,34.9490,-85.2569,13
+Fort Ord Village|CA,Monterey,36.6236,-121.8347,x
+Fort Parker|TX,Limestone,31.5638,-96.5472,0
+Fort Payne|AL,DeKalb,34.4443,-85.7197,14
+Fort Peck|MT,Valley,48.0089,-106.4486,8
+Fort Pendleton|MD,Garrett,39.2954,-79.3742,0
+Fort Peyton|FL,St. Johns,29.8266,-81.3542,0
+Fort Phantom Hill|TX,Jones,32.6329,-99.6834,x
+Fort Pickens|FL,Escambia,30.3288,-87.2991,0
+Fort Piegan|MT,Glacier,48.6305,-112.6476,0
+Fort Pierce|FL,St. Lucie,27.4467,-80.3256,16
+Fort Pierce North|FL,St. Lucie,27.4749,-80.3593,11
+Fort Pierce Shores|FL,St. Lucie,27.4867,-80.2992,0
+Fort Pierce South|FL,St. Lucie,27.4097,-80.3543,11
+Fort Pierre|SD,Stanley,44.3536,-100.3737,11
+Fort Pillow|TN,Lauderdale,35.6634,-89.7390,0
+Fort Piute|CA,San Bernardino,35.1150,-114.9853,x
+Fort Plain|NY,Montgomery,42.9315,-74.6226,11
+Fort Plains|NJ,Monmouth,40.1834,-74.2543,0
+Fort Polk|LA,Vernon,31.0466,-93.2054,0
+Fort Popham|ME,Sagadahoc,43.7551,-69.7834,0
+Fort Powhatan|VA,Prince George,37.2710,-77.0800,0
+Fort Preble|ME,Cumberland,43.6484,-70.2259,0
+Fort Prince Farms|SC,Spartanburg,34.9723,-82.0573,0
+Fort Quitman|TX,Hudspeth,31.0626,-105.5838,0
+Fort Rains|WA,Skamania,45.6526,-121.9184,0
+Fort Raleigh City|NC,Dare,35.9366,-75.7068,0
+Fort Randall|SD,Gregory,43.0244,-98.6243,0
+Fort Randolph|LA,Rapides,31.3235,-92.4487,0
+Fort Ransom|ND,Ransom,46.5208,-97.9262,7
+Fort Recovery|OH,Mercer,40.4128,-84.7764,11
+Fort Revere|MA,Plymouth,42.3062,-70.9078,0
+Fort Reynolds|CO,Pueblo,38.2306,-104.3033,0
+Fort Rice|ND,Morton,46.5261,-100.5843,0
+Fort Riley|KS,Geary,39.1063,-96.8125,12
+Fort Ripley|MN,Crow Wing,46.1661,-94.3603,6
+Fort Ritchie|MD,Washington,39.7037,-77.5064,9
+Fort Ritner|IN,Lawrence,38.7731,-86.2811,0
+Fort River Caves|AZ,Yavapai,34.5681,-111.8471,0
+Fort Robertson|PA,Perry,40.3606,-77.3842,0
+Fort Robinson|TN,Sullivan,36.5551,-82.5902,0
+Fort Rock|OR,Lake,43.3565,-121.0539,0
+Fort Romie|CA,Monterey,36.4002,-121.3463,0
+Fort Roosevelt|CA,Kings,36.3175,-119.6579,0
+Fort Rosecrans|CA,San Diego,32.6842,-117.2461,0
+Fort Ross|CA,Sonoma,38.5141,-123.2436,0
+Fort Run|WV,Hardy,39.0668,-78.9225,0
+Fort Saint Charles|MN,Lake of the Woods,49.3619,-94.9808,0
+Fort Saint Phillip|LA,Plaquemines,29.3624,-89.4648,x
+Fort Saint Vrain|CO,Weld,40.2789,-104.8550,x
+Fort Salonga|NY,Suffolk,40.9126,-73.3009,13
+Fort Scammel|ME,Cumberland,43.6504,-70.2128,0
+Fort Scott|KS,Bourbon,37.8398,-94.7083,13;OH,Hamilton,39.2709,-84.6597,0
+Fort Screven|GA,Chatham,32.0210,-80.8443,0
+Fort Sedgwick|CO,Sedgwick,40.9430,-102.3805,x
+Fort Selden|NM,Doña Ana,32.4837,-106.9131,0
+Fort Seneca|OH,Seneca,41.2092,-83.1688,9
+Fort Seward|CA,Humboldt,40.2229,-123.6434,0
+Fort Seybert|WV,Pendleton,38.6940,-79.1923,0
+Fort Shaw|MT,Cascade,47.5055,-111.8103,12
+Fort Shawnee|OH,Allen,40.6867,-84.1377,13
+Fort Smith|AR,Sebastian,35.3859,-94.3985,16;GA,Lumpkin,34.6298,-83.9730,0;MT,Big Horn,45.3127,-107.9371,10
+Fort Spokane|WA,Lincoln,47.9046,-118.3092,0
+Fort Spring|KY,Fayette,38.0415,-84.6263,0;WV,Greenbrier,37.7451,-80.5392,0
+Fort Spunky|TX,Hood,32.3254,-97.6450,0
+Fort Standish|MA,Plymouth,41.9973,-70.6286,0
+Fort Stanton|NM,Lincoln,33.4959,-105.5230,0
+Fort Steele|WY,Carbon,41.7780,-106.9464,0
+Fort Stevens|OR,Clatsop,46.2020,-123.9624,0
+Fort Stewart|GA,Tattnall,31.8627,-81.5176,13
+Fort Stockton|TX,Pecos,30.8940,-102.8793,13
+Fort Stoddard|AL,Mobile,31.0999,-87.9792,0
+Fort Sumner|NM,De Baca,34.4717,-104.2455,10
+Fort Supply|OK,Woodward,36.5736,-99.5723,8
+Fort Thomas|AZ,Graham,33.0370,-109.9654,12;KY,Campbell,39.0751,-84.4472,14
+Fort Thompson|SD,Buffalo,44.0686,-99.4379,13
+Fort Totten|ND,Benson,47.9800,-98.9929,12
+Fort Towson|OK,Choctaw,34.0187,-95.2663,9
+Fort Travis|TX,Galveston,29.3636,-94.7577,0
+Fort Trumbull|CT,South Central Connecticut,41.2098,-73.0565,0;CT,Southeastern Connecticut,41.3437,-72.0931,0
+Fort Tuthill|AZ,Coconino,35.1417,-111.6943,0
+Fort Union|FL,Suwannee,30.4074,-83.0474,0;MT,Roosevelt,48.0097,-104.0488,x
+Fort Valley|AZ,Coconino,35.3227,-111.7398,15;GA,Peach,32.5538,-83.8874,13
+Fort Verde Estates|AZ,Yavapai,34.5406,-111.8568,0
+Fort Wadsworth|NY,Richmond,40.6090,-74.0626,0
+Fort Walton Beach|FL,Okaloosa,30.4058,-86.6188,14
+Fort Ward|WA,Kitsap,47.5809,-122.5151,0
+Fort Ward Heights|VA,Alexandria (city),38.8359,-77.1080,0
+Fort Warren|MA,Suffolk,42.3195,-70.9287,0
+Fort Washakie|WY,Fremont,43.0063,-108.8823,14
+Fort Washington|CA,Fresno,36.8793,-119.7612,6;MD,Prince George's,38.7073,-77.0230,13;PA,Montgomery,40.1418,-75.2091,11
+Fort Washington Estates|MD,Prince George's,38.7076,-77.0230,0
+Fort Washington Forest|MD,Prince George's,38.7148,-76.9819,0
+Fort Washita|OK,Bryan,34.1029,-96.5464,0
+Fort Wayne|IN,Allen,41.1306,-85.1289,18;MI,Wayne,42.2995,-83.0960,0
+Fort Whipple|AZ,Yavapai,34.5547,-112.4527,0
+Fort White|FL,Columbia,29.9233,-82.7137,9
+Fort Wilson|ID,Payette,44.0291,-116.8452,0
+Fort Winfield Scott|CA,San Francisco,37.8016,-122.4736,0
+Fort Wingate|NM,McKinley,35.4678,-108.5412,10
+Fort Winthrop|MA,Suffolk,42.3520,-71.0120,x
+Fort Worth|TX,Tarrant,32.7254,-97.3208,20
+Fort Wright|KY,Kenton,39.0517,-84.5341,13
+Fort Yates|ND,Sioux,46.0869,-100.6301,7

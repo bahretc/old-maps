@@ -1,0 +1,190 @@
+Sewage Disposal Pond|VA,Hanover,37.777,-77.479,l
+Sewage Disposal Pond Dam|VA,Hanover,37.775,-77.478,d
+Sewage Disposal Pond Number 1 Dam|MS,Lee,34.222,-88.657,d
+Sewage Disposal Pond Number 2 Dam|MS,Lee,34.220,-88.657,d
+Sewage Lagoon|WY,Sweetwater,41.604,-109.738,l
+Sewage Lagoon Dam|WY,Sweetwater,41.603,-109.737,d
+Sewage Lagoon Dam North|AL,Tuscaloosa,33.170,-87.568,d
+Sewage Lagoon Dam South|AL,Tuscaloosa,33.168,-87.568,d
+Sewage Lagoon North|AL,Tuscaloosa,33.172,-87.569,l
+Sewage Lagoon South|AL,Tuscaloosa,33.165,-87.571,l
+Sewage Treatment Plant Number 2|CA,Kern,35.325,-118.972,
+Sewage Treatment Pond Number One|GA,Walton,33.803,-83.675,l
+Sewage Treatment Pond Number One Dam|GA,Walton,33.803,-83.673,d
+Sewage Treatment Pond Number Two|GA,Walton,33.771,-83.734,l
+Sewage Treatment Pond Number Two Dam|GA,Walton,33.767,-83.735,d
+Sewal|IA,Wayne,40.644,-93.259,
+Sewald School|IL,McHenry,42.237,-88.582,sx
+Sewall Anderson School|MA,Essex,42.474,-70.968,s
+Sewall Cemetery|ME,Franklin,44.700,-70.098,g
+Sewall Deadwater Pond|ME,Piscataquis,46.439,-69.077,l
+Sewall Hall|CO,Boulder,40.011,-105.271,
+Sewall Hill|MA,Worcester,42.304,-71.743,m;ME,York,43.132,-70.662,m
+Sewall Point|FL,Martin,27.173,-80.191,
+Sewall Pond|MA,Worcester,42.323,-71.746,l;ME,Piscataquis,45.874,-69.091,l
+Sewall Woods Park|MA,Middlesex,42.463,-71.073,p
+Sewall-Belmont House National Historic Site|DC,District of Columbia,38.892,-77.004,p
+Sewallcrest City Park|OR,Multnomah,45.510,-122.633,p
+Sewalls Bridge|ME,York,43.136,-70.660,r
+Sewalls Falls|NH,Merrimack,43.260,-71.554,f
+Sewalls Falls Dam|NH,Merrimack,43.260,-71.553,d
+Sewalls Island|NY,Jefferson,43.978,-75.895,i
+Sewalls Point|NH,Carroll,43.572,-71.225,
+Sewalls Point Police Department|FL,Martin,27.202,-80.201,
+Sewammock Neck|MA,Bristol,41.725,-71.166,
+Sewanee Academy|TN,Franklin,35.198,-85.924,sx
+Sewanee Church|TN,Franklin,35.157,-85.925,c
+Sewanee Cumberland Presbyterian Church|TN,Franklin,35.189,-85.913,c
+Sewanee Peak|CO,Chaffee,38.611,-106.344,m
+Sewanee Public School|TN,Franklin,35.197,-85.920,s
+Sewanee Volunteer Fire Department|TN,Franklin,35.204,-85.917,
+Sewanee Volunteer Fire Department Station 1|TN,Franklin,35.205,-85.921,
+Sewanhaka Central High School|NY,Nassau,40.717,-73.690,s
+Seward|KS,Brown,39.814,-95.389,x;NE,Seward,40.904,-97.098,
+Seward - Curks Cemetery|OR,Malheur,43.146,-118.103,g
+Seward Avenue Baptist Church|KS,Shawnee,38.059,-95.654,c
+Seward Cemetery|KS,Meade,37.191,-100.435,g;MN,Nobles,43.791,-95.633,g;NE,Seward,40.929,-97.099,g;NY,Schoharie,42.702,-74.574,g;OK,Logan,35.799,-97.478,g;TN,Rutherford,35.910,-86.473,g;TN,Shelby,35.209,-89.644,g
+Seward Chiropractic Center|NE,Seward,40.908,-97.101,h
+Seward City Park|NE,Seward,40.909,-97.113,p
+Seward Country Club|NE,Seward,40.921,-97.103,
+Seward County Administration Building|KS,Seward,37.044,-100.921,
+Seward County Community College|KS,Seward,37.060,-100.919,s
+Seward County Community College Industrial Technology Campus|KS,Seward,37.065,-100.921,s
+Seward County Courthouse|KS,Seward,37.042,-100.920,;NE,Seward,40.908,-97.098,
+Seward County Emergency Medical Service|KS,Seward,37.057,-100.926,
+Seward County Event Center|KS,Seward,37.048,-100.946,
+Seward County Fairgrounds|KS,Seward,37.050,-100.942,;NE,Seward,40.912,-97.111,
+Seward County Fire Department|KS,Seward,37.041,-100.918,
+Seward County Fire Department - Cimmaron Station|KS,Seward,37.271,-100.896,
+Seward County Fire Department Kismet North Station|KS,Seward,37.204,-100.705,
+Seward County Fire Department Kismet Station 1|KS,Seward,37.203,-100.699,
+Seward County Health Department|KS,Seward,37.040,-100.924,
+Seward County Historical Society Museum|NE,Seward,40.833,-97.219,
+Seward County Jail|KS,Seward,37.043,-100.920,
+Seward County Mine|CO,Hinsdale,37.944,-107.483,n
+Seward County Reservoir Number 1|NE,Seward,40.743,-96.915,l
+Seward County Road Dam Number 1|NE,Seward,40.742,-96.915,d
+Seward County Sheriff's Department|KS,Seward,37.044,-100.921,
+Seward County Sheriff's Office|NE,Seward,40.906,-97.102,
+Seward County Waterfowl Production Area|NE,Seward,40.931,-97.364,p
+Seward Dental Clinic|NE,Seward,40.909,-97.096,h
+Seward Elementary School|NE,Seward,40.924,-97.091,s;WA,Pierce,47.213,-122.459,s
+Seward Flat|OR,Wasco,45.556,-121.337,l
+Seward Foot Clinic|NE,Seward,40.909,-97.101,h
+Seward Forest Preserve|IL,Winnebago,42.281,-89.367,p
+Seward Grade School|IL,Winnebago,42.239,-89.356,s
+Seward High School|NE,Seward,40.922,-97.098,s
+Seward Hill|NJ,Morris,40.787,-74.676,m
+Seward House Museum|NY,Cayuga,42.930,-76.567,
+Seward Institute|NY,Orange,41.334,-74.356,s
+Seward Lake|FL,Polk,27.958,-81.900,l;NM,Colfax,36.442,-104.231,l;NY,Otsego,42.539,-74.837,l
+Seward Manor|NE,Seward,40.913,-97.105,h
+Seward Memorial Cemetery|OK,Logan,35.797,-97.479,g
+Seward Memorial Hospital Heliport|NE,Seward,40.910,-97.091,a
+Seward Middle School|NE,Seward,40.906,-97.096,s
+Seward Montessori School|MN,Hennepin,44.960,-93.231,s
+Seward Mound Cemetery|IL,Kendall,41.484,-88.278,g
+Seward Mountain|MT,Glacier,48.871,-113.680,m;NY,Franklin,44.160,-74.199,m
+Seward Mountains|NY,Franklin,44.156,-74.215,m
+Seward Municipal Airport|NE,Seward,40.864,-97.107,a
+Seward Nebraska's Fourth of July City Historical Marker|NE,Seward,40.907,-97.099,p
+Seward Neck|ME,Washington,44.888,-67.041,
+Seward Park|IL,Cook,41.902,-87.638,p;MN,Hennepin,44.958,-93.231,p;NY,New York,40.715,-73.990,p;WA,King,47.553,-122.248,p
+Seward Park Branch New York Public Library|NY,New York,40.714,-73.989,
+Seward Park Field House|IL,Cook,41.903,-87.638,
+Seward Park High School|NY,New York,40.716,-73.989,s
+Seward Pass|WY,Platte,42.311,-104.632,w
+Seward Peak|WA,Whatcom,48.758,-121.860,m
+Seward Point|NY,Cayuga,42.795,-76.485,
+Seward Point Public Use Area|AR,Baxter,36.422,-92.286,p
+Seward Police Department|NE,Seward,40.907,-97.093,
+Seward Pond|NY,Franklin,44.128,-74.250,l
+Seward Public Library|NE,Seward,40.907,-97.098,
+Seward School|IL,Cook,41.810,-87.668,s;MN,Hennepin,44.961,-93.231,s;NY,Cayuga,42.921,-76.557,s;OH,Fulton,41.701,-84.021,sx;WA,King,47.638,-122.349,s;WI,Crawford,43.361,-90.735,sx;WI,Fond du Lac,43.793,-88.865,sx
+Seward Square|DC,District of Columbia,38.886,-76.999,p
+Seward Valley Cemetery|NY,Schoharie,42.710,-74.634,g
+Seward Vision Clinic|NE,Seward,40.906,-97.091,h
+Seward Volunteer Fire Department|NE,Seward,40.909,-97.095,;PA,Westmoreland,40.413,-79.023,
+Sewards Cove|ME,York,43.068,-70.679,b
+Sewards Point|ME,York,43.069,-70.678,
+Sewaren Generating Station|NJ,Middlesex,40.556,-74.247,
+Sewaren Station|NJ,Middlesex,40.552,-74.266,
+Sewart Air Force Base|TN,Rutherford,36.011,-86.515,x
+Sewart Mountain|CA,Ventura,34.641,-118.907,m
+Sewee Bay|SC,Charleston,32.935,-79.650,b
+Sewee Camp|SC,Charleston,32.990,-79.616,
+Sewee Church|SC,Charleston,32.942,-79.706,c;TN,McMinn,35.591,-84.656,c
+Sewee Iron Works|TN,Meigs,35.577,-84.762,x
+Sewee Landing|TN,Meigs,35.565,-84.798,
+Sewee Mill|TN,McMinn,35.557,-84.642,x
+Sewee School|TN,McMinn,35.591,-84.655,sx
+Sewel Elementary School|AZ,Pima,32.227,-110.867,s
+Sewell|ID,Idaho,45.535,-116.316,;OR,Washington,45.526,-122.954,
+Sewell Bay|NC,Cumberland,34.960,-78.701,q;NC,Robeson,34.840,-79.046,q
+Sewell Bridge|MO,Ripley,36.566,-90.657,r;VA,Lee,36.663,-83.094,r
+Sewell Cemetery|AL,Cherokee,34.135,-85.712,g;AL,Elmore,32.707,-86.278,g;AR,Lafayette,33.436,-93.611,g;GA,Forsyth,34.274,-84.216,g;GA,Morgan,33.590,-83.672,g;KY,Henry,38.417,-85.058,g;MO,Maries,38.066,-91.636,g;MO,Pulaski,37.956,-92.180,g;OH,Clinton,39.378,-83.954,g;TN,Maury,35.513,-86.981,g;TN,Maury,35.800,-87.130,g;TN,McMinn,35.397,-84.835,g
+Sewell Church|GA,Morgan,33.591,-83.672,c
+Sewell Circle Park|GA,Houston,32.635,-83.622,p
+Sewell Elementary School|NJ,Gloucester,39.765,-75.137,s
+Sewell Family Cemetery|OK,Creek,35.834,-96.226,g
+Sewell Ferry|AL,Cherokee,34.206,-85.567,x
+Sewell Hall|CA,Placer,38.791,-121.214,;TN,Davidson,36.105,-86.798,;TX,Harris,29.718,-95.398,
+Sewell Hill|ME,Sagadahoc,43.877,-69.776,m
+Sewell House|ME,Sagadahoc,43.893,-69.815,
+Sewell Lake|FL,Washington,30.449,-85.519,l;IL,Tazewell,40.467,-89.869,lx;MN,Otter Tail,46.144,-95.819,l
+Sewell Memorial Junior High School|AL,Elmore,32.694,-86.276,s
+Sewell Millpond|GA,Coweta,33.480,-84.838,l
+Sewell Mine|CO,San Juan,37.942,-107.591,n
+Sewell Mountain|KY,Clinton,36.720,-85.106,m;WV,Fayette,37.935,-80.841,m
+Sewell Mountain School|WV,Raleigh,37.690,-80.895,sx
+Sewell Park|FL,Miami-Dade,25.785,-80.223,p;GA,Cobb,33.951,-84.492,p
+Sewell Point|NJ,Cape May,38.944,-74.887,
+Sewell Pond|ME,Sagadahoc,43.870,-69.781,l;TX,Bexar,29.651,-98.583,l
+Sewell Ranch|WY,Converse,42.782,-105.550,;WY,Weston,43.607,-104.774,;WY,Weston,44.041,-104.811,
+Sewell Ranch Mine|CO,Custer,38.161,-105.226,n
+Sewell Reservoir|ID,Owyhee,42.343,-116.107,l
+Sewell School|KY,Henry,38.392,-85.037,sx;MA,Norfolk,42.326,-71.123,s;MO,Ripley,36.578,-90.656,sx
+Sewell Station|MD,Harford,39.459,-76.259,
+Sewell Tank|NM,Lea,32.143,-103.296,l
+Sewell Vocational Center|GA,Thomas,30.862,-83.951,s
+Sewell-Bowers Cemetery|TN,Franklin,35.190,-85.966,g
+Sewell-Caldwell Prospect|AL,Clay,33.361,-85.885,n
+Sewells Farm|MD,Carroll,39.670,-77.184,
+Sewells Ferry|MS,Montgomery,33.383,-89.615,x
+Sewells Lake|GA,Coweta,33.482,-84.797,l
+Sewells Mill|GA,Coweta,33.481,-84.838,x
+Sewells Orchard Park|MD,Howard,39.195,-76.826,p
+Sewells Point|VA,Norfolk (city),36.955,-76.327,
+Sewells Point Docks|VA,Norfolk (city),36.931,-76.332,
+Sewells Point Elementary School|VA,Norfolk (city),36.923,-76.314,s
+Sewells Point Golf Course|VA,Norfolk (city),36.923,-76.287,
+Sewells Pond|MN,Crow Wing,46.220,-94.196,l
+Sewellsville Cemetery|OH,Belmont,40.097,-81.212,g
+Sewellsville Methodist Episcopal Church|OH,Belmont,40.097,-81.212,c
+Sewemup Mesa|CO,Montrose,38.471,-108.945,m
+Sewemup Stock Trail|CO,Montrose,38.468,-108.870,t
+Sewer Lake Number 1|NE,Box Butte,42.053,-102.762,l
+Sewer Lake Number 2|NE,Box Butte,42.058,-102.759,l
+Sewer Lake Number 3|NE,Box Butte,42.054,-102.734,l
+Sewer Number One Tank|AZ,Coconino,36.019,-112.194,l
+Sewer Number Two Tank|AZ,Coconino,36.021,-112.192,l
+Sewer S Pond 5 1048 Dam|CA,Placer,38.888,-121.106,d
+Sewer Trail|OR,Multnomah,45.496,-122.087,t
+Sewickley Academy|PA,Allegheny,40.544,-80.191,s
+Sewickley Borough Hall|PA,Allegheny,40.538,-80.180,
+Sewickley Borough Police Department|PA,Allegheny,40.538,-80.180,
+Sewickley Bridge|PA,Allegheny,40.533,-80.188,r
+Sewickley Care and Development Center|PA,Allegheny,40.556,-80.198,
+Sewickley Cemetery|PA,Allegheny,40.543,-80.171,g
+Sewickley Church|PA,Westmoreland,40.218,-79.710,c;PA,Westmoreland,40.221,-79.574,c;PA,Westmoreland,40.238,-79.755,c
+Sewickley Grange|PA,Westmoreland,40.215,-79.722,
+Sewickley Heights Police Department|PA,Allegheny,40.560,-80.165,
+Sewickley Heights School|PA,Allegheny,40.582,-80.147,s
+Sewickley Presbyterian Church Cemetery|PA,Westmoreland,40.217,-79.711,g
+Sewickley Public Library|PA,Allegheny,40.539,-80.182,
+Sewickley Township Community Ambulance Service|PA,Westmoreland,40.263,-79.720,
+Sewickley Township Public Library|PA,Westmoreland,40.262,-79.716,
+Sewickley Township Volunteer Fire Company 1|PA,Westmoreland,40.264,-79.717,
+Sewickley Township Volunteer Fire Company 4|PA,Westmoreland,40.226,-79.730,
+Sewing Center Unlimited|IL,Cook,42.014,-87.692,s
+Sewing Machine Pass|UT,Beaver,38.492,-113.589,w

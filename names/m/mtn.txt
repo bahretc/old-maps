@@ -1,0 +1,1002 @@
+Mount Nancy|NH,Grafton,44.123,-71.405,m
+Mount Naomi Wilderness|UT,Cache,41.888,-111.712,
+Mount Nast|CO,Pitkin,39.251,-106.612,m
+Mount Nazareth Learning Center|PA,Allegheny,40.509,-80.042,s
+Mount Ne-Bo Pentecostal Church|VA,Alexandria (city),38.827,-77.058,c
+Mount Nebb Cemetery|PA,Butler,40.864,-80.033,g
+Mount Nebo|AR,Yell,35.217,-93.252,m;CA,San Bernardino,34.219,-116.279,m;CO,San Juan,37.676,-107.508,m;CT,Hartford,41.761,-72.515,m;IN,Benton,40.692,-87.241,m;IN,Morgan,39.406,-86.342,m;KS,Clark,37.281,-99.762,m;KS,Pratt,37.556,-98.881,x;MA,Norfolk,42.185,-71.288,m;MA,Worcester,42.293,-71.567,m;MD,Garrett,39.438,-79.403,m;MD,Garrett,39.521,-79.164,m;MD,Garrett,39.661,-79.158,m;ME,Knox,44.133,-68.873,m;MN,Todd,46.356,-95.107,m;NM,San Juan,36.966,-107.850,m;NY,Greene,42.366,-74.222,m;NY,Rockland,41.049,-73.927,m;OH,Athens,39.408,-82.087,m;OK,McIntosh,35.468,-95.380,m;OR,Douglas,43.206,-123.365,m;OR,Lane,44.157,-122.702,m;OR,Wallowa,45.161,-117.138,m;TN,Blount,35.729,-83.826,m;TX,Tom Green,31.614,-100.537,m;UT,Utah,39.822,-111.760,m;WI,Richland,43.512,-90.661,m
+Mount Nebo Baptist Church|AL,Baldwin,31.129,-87.834,c;AL,Bibb,33.143,-87.012,c;AL,Choctaw,32.167,-88.340,c;AL,Cullman,34.234,-86.899,c;AL,Franklin,34.511,-87.669,c;AL,Jackson,34.796,-86.253,c;AL,Jefferson,33.528,-86.795,c;AL,Macon,32.327,-85.669,c;AL,Mobile,30.748,-88.103,c;AL,Tuscaloosa,33.260,-87.785,c;KY,Jefferson,38.261,-85.700,c;LA,Ouachita,32.458,-92.107,c;LA,St. John the Baptist,30.061,-90.490,c;LA,Tangipahoa,30.791,-90.444,c;MI,Saginaw,43.444,-83.901,c;MO,Jackson,39.027,-94.541,c;MS,Adams,31.573,-91.388,c;MS,Hinds,32.297,-90.221,c;MS,Jasper,32.155,-89.215,c;NC,New Hanover,34.226,-77.935,c;NE,Douglas,41.309,-95.990,c;NY,New York,40.802,-73.953,c;OH,Cuyahoga,41.499,-81.666,c;OH,Cuyahoga,41.523,-81.596,c;OH,Lucas,41.649,-83.581,c;SC,Oconee,34.666,-82.896,c;SC,Spartanburg,34.952,-81.952,c;TN,Carroll,35.977,-88.291,c;TN,Davidson,36.159,-86.813,c;TX,Dallas,32.788,-96.849,c;TX,Victoria,28.815,-96.997,c;WV,McDowell,37.427,-81.509,c;WV,Preston,39.603,-79.708,c
+Mount Nebo Baptist Church Cemetery|MS,Smith,32.098,-89.432,g
+Mount Nebo Baptist Mission|OH,Franklin,39.983,-82.989,c
+Mount Nebo Cemetery|AL,Chambers,32.784,-85.310,g;AL,Chilton,32.781,-86.736,g;AL,Cullman,34.236,-86.907,g;AL,Jefferson,33.615,-86.622,g;AL,Lamar,33.731,-88.206,g;AL,Macon,32.343,-85.664,g;AL,Mobile,31.083,-88.220,g;AL,Perry,32.666,-87.310,g;AL,Tuscaloosa,33.259,-87.786,g;AL,Washington,31.538,-88.079,g;AR,Lincoln,33.999,-91.819,g;FL,Alachua,29.745,-82.493,g;FL,Miami-Dade,25.715,-80.321,g;GA,Calhoun,31.595,-84.600,g;GA,Gilmer,34.785,-84.547,g;GA,Glascock,33.213,-82.676,g;GA,Grady,30.888,-84.113,g;GA,Wilkinson,32.887,-83.158,g;IL,Hamilton,38.110,-88.668,g;KS,Miami,38.453,-94.919,g;MA,Bristol,41.909,-71.134,g;MN,Todd,46.362,-95.114,g;MO,Boone,38.924,-92.461,g;MO,Howard,39.162,-92.596,g;MO,Saline,39.204,-93.450,g;MS,Amite,31.320,-91.058,g;MS,Coahoma,34.493,-90.545,g;MS,Greene,31.045,-88.813,g;MS,Grenada,33.853,-89.529,g;MS,Lee,34.496,-88.627,g;MS,Prentiss,34.595,-88.382,g;MS,Smith,32.095,-89.468,g;MS,Tunica,34.742,-90.396,g;NJ,Passaic,40.902,-74.205,g;OK,McIntosh,35.491,-95.382,g;PA,Fayette,40.053,-79.356,g;PA,Lancaster,39.879,-76.347,g;PA,Lebanon,40.402,-76.542,g;SC,Edgefield,33.838,-81.802,g;TN,Lawrence,35.059,-87.537,g;TN,Maury,35.653,-87.166,g;VA,Buckingham,37.425,-78.426,g;WA,Spokane,47.663,-117.470,g;WI,Taylor,45.348,-90.797,g;WV,Morgan,39.559,-78.355,g;WV,Pleasants,39.443,-81.106,g;WV,Tyler,39.496,-80.784,g
+Mount Nebo Christian Academy|GA,Fulton,33.703,-84.350,s
+Mount Nebo Christian Methodist Episcopal Church|LA,Calcasieu,30.243,-93.259,c;MS,Lee,34.500,-88.630,c
+Mount Nebo Church|AL,Barbour,31.862,-85.575,c;AL,Barbour,31.936,-85.437,cx;AL,Chambers,32.784,-85.309,c;AL,Chilton,32.781,-86.736,c;AL,Choctaw,32.147,-88.362,cx;AL,Clarke,31.347,-87.869,c;AL,Coosa,32.760,-86.232,c;AL,Dallas,32.071,-87.006,c;AL,Dallas,32.287,-87.053,c;AL,DeKalb,34.437,-86.009,c;AL,Houston,31.082,-85.050,c;AL,Limestone,34.941,-87.078,c;AL,Lowndes,32.009,-86.457,c;AL,Lowndes,32.262,-86.837,c;AL,Morgan,34.344,-87.032,c;AL,Perry,32.794,-87.369,c;AL,Pike,31.764,-85.892,c;AL,Washington,31.538,-88.079,c;AR,Faulkner,35.260,-92.140,c;AR,Logan,35.244,-93.830,c;AR,Pulaski,34.708,-92.220,c;FL,Gilchrist,29.796,-82.879,c;FL,Madison,30.527,-83.582,c;FL,Putnam,29.686,-81.603,c;GA,Calhoun,31.599,-84.604,c;GA,Decatur,30.874,-84.515,c;GA,Fulton,33.712,-84.364,c;GA,Glascock,33.213,-82.676,c;GA,Grady,30.889,-84.113,c;GA,Harris,32.862,-85.149,c;GA,Houston,32.496,-83.682,c;GA,Montgomery,32.311,-82.556,c;GA,Paulding,33.842,-84.824,c;GA,Pike,33.049,-84.319,c;GA,Taylor,32.460,-84.346,c;GA,Wilkes,33.753,-82.618,c;GA,Wilkinson,32.887,-83.158,c;IL,Bond,38.904,-89.528,c;IL,Hamilton,38.110,-88.666,c;IN,Brown,39.065,-86.174,c;IN,Greene,38.916,-86.959,c;IN,Morgan,39.403,-86.334,c;KY,Madison,37.791,-84.363,c;LA,Bossier,32.280,-93.460,c;LA,Madison,32.420,-91.365,c;LA,Morehouse,32.727,-92.007,c;LA,Natchitoches,31.589,-93.219,c;LA,Tensas,31.961,-91.241,c;LA,Union,32.677,-92.397,c;LA,Webster,32.487,-93.237,c;MD,Prince George's,38.890,-76.704,c;MI,Genesee,43.128,-83.578,c;MO,Cooper,38.803,-92.890,c;MO,Dade,37.434,-93.928,c;MO,Morgan,38.449,-92.910,c;MS,Amite,31.320,-91.058,c;MS,Choctaw,33.180,-89.240,c;MS,Choctaw,33.392,-89.219,c;MS,Clarke,31.963,-88.510,c;MS,Clarke,32.036,-88.866,cx;MS,Coahoma,34.490,-90.545,cx;MS,Greene,31.041,-88.811,c;MS,Grenada,33.854,-89.529,c;MS,Jasper,32.155,-89.215,c;MS,Newton,32.557,-88.920,c;MS,Prentiss,34.596,-88.382,c;MS,Rankin,32.361,-89.924,cx;MS,Rankin,32.361,-89.925,c;MS,Smith,31.975,-89.342,c;MS,Smith,32.098,-89.432,c;MS,Tunica,34.742,-90.396,c;MS,Wayne,31.478,-88.501,c;MS,Yazoo,32.713,-90.185,c;NC,Alexander,35.872,-81.081,c;NC,Cherokee,35.203,-84.101,c;NC,Graham,35.312,-83.886,c;NC,Iredell,35.978,-80.795,c;NC,Lee,35.362,-79.183,c;NC,Lee,35.372,-79.189,c;OK,Pittsburg,34.887,-95.548,c;PA,Fayette,40.053,-79.356,c;PA,York,39.741,-76.291,c;SC,Berkeley,33.440,-80.081,c;SC,Calhoun,33.611,-80.618,c;SC,Charleston,32.759,-80.348,c;SC,Chester,34.651,-80.952,c;SC,Clarendon,33.808,-80.190,c;SC,Colleton,32.726,-80.794,c;SC,Colleton,33.010,-80.975,c;SC,Newberry,34.238,-81.803,c;SC,Orangeburg,33.626,-80.945,c;SC,Orangeburg,33.627,-80.948,cx;SC,Pickens,34.993,-82.636,c;SC,Richland,33.808,-80.652,c;TN,Coffee,35.349,-85.944,c;TN,Decatur,35.425,-88.114,c;TN,Maury,35.652,-87.166,c;TN,Montgomery,36.598,-87.194,c;TX,Cherokee,32.129,-95.258,c;TX,DeWitt,29.273,-97.300,c;TX,Lee,30.323,-97.119,c;TX,Tyler,30.559,-94.226,c;VA,Buckingham,37.425,-78.425,c;VA,Fauquier,38.842,-77.880,c;VA,New Kent,37.482,-76.841,c;VA,Nottoway,37.113,-78.035,c;VA,Portsmouth (city),36.818,-76.328,c;VA,Portsmouth (city),36.834,-76.332,c;VA,Prince Edward,37.136,-78.521,c;VA,Surry,37.110,-76.746,c;VA,Warren,38.930,-78.144,c;WV,Braxton,38.720,-80.515,c;WV,Marion,39.464,-80.009,c;WV,Morgan,39.559,-78.355,c;WV,Pleasants,39.443,-81.105,c;WV,Upshur,38.992,-80.081,c
+Mount Nebo Church Cemetery|GA,Decatur,30.874,-84.515,g;GA,Hancock,33.081,-83.030,g;IN,Greene,38.915,-86.959,g
+Mount Nebo Community Center|MS,Monroe,33.775,-88.642,
+Mount Nebo Community Day Care Center|FL,Miami-Dade,25.711,-80.292,
+Mount Nebo Cumberland Presbyterian Church|TN,Lawrence,35.058,-87.537,c
+Mount Nebo Elementary School|WV,Nicholas,38.209,-80.853,s
+Mount Nebo Grange Hall|PA,Allegheny,40.551,-80.088,
+Mount Nebo Hebrew Cemetery|IA,Scott,41.565,-90.555,g
+Mount Nebo Hill|TN,Maury,35.645,-87.166,m
+Mount Nebo Holy Church|NC,Yadkin,36.218,-80.653,c
+Mount Nebo Lake|MS,Amite,31.329,-91.066,l
+Mount Nebo Lutheran Church|VA,Madison,38.287,-78.274,c
+Mount Nebo Lutheran Church Cemetery|VA,Madison,38.287,-78.274,g
+Mount Nebo Memorial Park|CO,Arapahoe,39.738,-104.852,g
+Mount Nebo Methodist Church|AL,Perry,32.678,-87.309,c;FL,Alachua,29.746,-82.493,c;OH,Brown,38.965,-83.974,c
+Mount Nebo Methodist Episcopal Church|DE,Sussex,38.485,-75.672,c
+Mount Nebo Miami Memorial Gardens|FL,Miami-Dade,25.776,-80.284,g
+Mount Nebo Missionary Baptist Church|AR,Hempstead,33.482,-93.592,c;AR,Lincoln,34.002,-91.814,c;FL,Duval,30.302,-81.698,c;MO,St. Louis (city),38.688,-90.242,c;MS,Monroe,33.775,-88.633,c;TN,Shelby,35.134,-90.043,c;TX,Tarrant,32.802,-97.353,c
+Mount Nebo Primitive Baptist Church|AL,Sumter,32.592,-88.111,c
+Mount Nebo Recreation Area|MS,Amite,31.329,-91.065,p
+Mount Nebo School|AL,Macon,32.327,-85.669,sx;GA,Houston,32.496,-83.682,sx;GA,Wilkes,33.753,-82.616,s;KS,Rooks,39.494,-99.324,s;KY,Madison,37.791,-84.363,sx;LA,Ouachita,32.474,-92.108,s;LA,Tensas,31.960,-91.240,sx;MO,Cooper,38.803,-92.890,sx;MO,Douglas,36.989,-92.512,sx;MS,Pontotoc,34.185,-88.991,sx;OH,Brown,38.965,-83.973,sx;OH,Hamilton,39.145,-84.783,sx;OH,Wayne,40.709,-81.862,sx;PA,Bedford,39.885,-78.726,sx;PA,Mercer,41.205,-80.143,s;PA,Monroe,41.023,-75.114,s;SC,Orangeburg,33.627,-80.948,sx;TN,Decatur,35.425,-88.115,sx;VA,Nottoway,37.112,-78.035,sx;VA,Pittsylvania,36.963,-79.312,sx;WV,Marion,39.460,-80.011,s;WV,Preston,39.603,-79.707,sx;WV,Tyler,39.495,-80.780,sx
+Mount Nebo State Forest and Game Preserve|MD,Garrett,39.446,-79.388,o
+Mount Nebo State Park|AR,Yell,35.221,-93.255,p
+Mount Nebo United Methodist Church|MD,Washington,39.503,-77.651,c;MD,Wicomico,38.461,-75.752,c
+Mount Nebo United Methodist Church Cemetery|PA,Lancaster,39.885,-76.329,g
+Mount Nebo United Presbyterian Church Cemetery|PA,Allegheny,40.553,-80.104,g
+Mount Nebo Volunteer Fire Department|AR,Yell,35.219,-93.253,
+Mount Nebo Wilderness|UT,Juab,39.830,-111.768,
+Mount Neboh Cemetery|NY,Queens,40.696,-73.884,g
+Mount Neboh Temple|NY,New York,40.829,-73.948,cx
+Mount Nebome Church|MS,Winston,33.032,-88.829,c
+Mount Nelson Cemetery|MS,Neshoba,32.758,-88.966,g
+Mount Nelson Church|MS,Neshoba,32.759,-88.965,c;NC,Wayne,35.545,-77.879,c
+Mount Nemo Church|MS,Quitman,34.146,-90.451,c;VA,Patrick,36.644,-80.119,c
+Mount Neota|CO,Grand,40.483,-105.846,m
+Mount Nero|MA,Hampden,42.171,-72.843,m
+Mount Nero School|SC,Clarendon,33.808,-80.190,sx
+Mount Nesmuk|PA,Tioga,41.790,-77.391,m
+Mount Nestor|AZ,Coconino,34.898,-111.506,m
+Mount Neva|CO,Boulder,40.007,-105.688,m;NV,Elko,41.335,-116.359,m
+Mount Nevelton Church|TX,Cherokee,32.122,-95.329,c
+Mount Nevins|VT,Orange,44.011,-72.695,m
+Mount Nevo Church|SC,Colleton,32.727,-80.793,c
+Mount New Home Baptist Church|AL,Colbert,34.669,-87.514,c
+Mount New Home Church|GA,Charlton,30.834,-82.026,c
+Mount Newberry|NV,Clark,35.293,-114.663,m
+Mount Newcomb|CA,Tulare,36.540,-118.293,m
+Mount Newell Missionary Baptist Church|MS,Marshall,34.882,-89.566,c
+Mount Newey Baptist Church|GA,Haralson,33.739,-85.292,c
+Mount Newman|PA,Adams,39.887,-77.435,m
+Mount Nickwaket|VT,Rutland,43.779,-72.994,m
+Mount Niehardt|CO,Saguache,38.176,-105.720,m
+Mount Nimbus|CO,Grand,40.397,-105.904,m
+Mount Nimham|NY,Putnam,41.461,-73.725,m
+Mount Nittany Medical Center|PA,Centre,40.819,-77.843,h
+Mount Nittany Vineyard and Winery|PA,Centre,40.809,-77.771,
+Mount No More|NJ,Warren,40.801,-75.026,m
+Mount Noble|NC,Swain,35.505,-83.338,m
+Mount Nonotuck|MA,Hampden,42.281,-72.620,m
+Mount Nord|WY,Teton,43.951,-110.882,m
+Mount Nord Historic District|AR,Washington,36.069,-94.161,p
+Mount Normandale Lake Park|MN,Hennepin,44.849,-93.361,p
+Mount Norris|VT,Orleans,44.746,-72.483,m;WY,Park,44.874,-110.094,m
+Mount Norris Boy Scout Reservation|VT,Lamoille,44.724,-72.495,
+Mount North School|IL,Richland,38.828,-87.959,s
+Mount Norton|WA,Jefferson,47.763,-123.414,m
+Mount Norway|WA,Clark,45.612,-122.293,m
+Mount Norwottock|MA,Hampshire,42.306,-72.510,m
+Mount Notre Dame Academy|OH,Hamilton,39.222,-84.433,s
+Mount Noyes|WA,Jefferson,47.740,-123.595,m
+Mount Nunn|CA,Inyo,37.284,-117.993,m
+Mount Nutt|AZ,Mohave,35.088,-114.354,m
+Mount Nutt Wilderness|AZ,Mohave,35.104,-114.353,
+Mount Nystrom|CO,Grand,39.809,-105.902,m;WY,Sublette,42.638,-109.094,m
+Mount Nystrom Trail|CO,Grand,39.804,-105.800,t
+Mountain|MO,McDonald,36.542,-94.128,;TX,Coryell,31.450,-97.681,
+Mountain Acres Cemetery|NM,Otero,32.891,-105.491,g
+Mountain Acres RV Park and Campground|MT,Fergus,47.074,-109.431,
+Mountain Aggregates Pit|CO,Boulder,40.170,-105.103,n
+Mountain Air Airport|NC,Yancey,35.871,-82.344,a
+Mountain Air Camp|WA,Kittitas,46.915,-121.050,
+Mountain Aire Golf Club|NC,Ashe,36.377,-81.531,
+Mountain Airpark|GA,White,34.562,-83.713,a
+Mountain Airport|IL,Pike,39.780,-90.751,ax
+Mountain Ambulance Service|WI,Oconto,45.194,-88.487,
+Mountain Arts Center|KY,Floyd,37.656,-82.793,
+Mountain Ash Cemetery|NY,Wyoming,42.819,-77.963,g
+Mountain Ash Lake|MN,Itasca,47.056,-93.572,l
+Mountain Assembly of God Church|OH,Fulton,41.642,-83.955,c
+Mountain Avenue Assembly of God Church|CA,San Bernardino,34.093,-117.687,c
+Mountain Avenue Church of Christ|AZ,Pima,32.259,-110.952,c
+Mountain Avenue Elementary School|CA,Los Angeles,34.225,-118.228,s
+Mountain Avenue Pit Number 2|CA,Riverside,33.712,-117.397,n
+Mountain Avenue Station|NJ,Essex,40.849,-74.213,
+Mountain Basin Prospect|CA,Inyo,37.305,-118.645,n
+Mountain Bay Air Park Inc|PA,Pike,41.380,-75.232,a
+Mountain Bay Elementary School|WI,Marathon,44.901,-89.515,s
+Mountain Bayou Lake|LA,Evangeline,30.855,-92.303,l
+Mountain Bayou Scout Camp|LA,Evangeline,30.854,-92.313,
+Mountain Beach|MI,Ottawa,42.904,-86.215,e
+Mountain Beauty Mine|CO,Teller,38.732,-105.133,n
+Mountain Bell Heliport|CO,Mesa,39.097,-108.585,a
+Mountain Bell Reflector|CO,Pitkin,39.194,-106.797,
+Mountain Bell-Durango Heliport|CO,La Plata,37.242,-107.876,a
+Mountain Belle Mine|OR,Baker,44.815,-118.225,n
+Mountain Ben Dam|MT,Powell,46.333,-113.028,d
+Mountain Ben Lake|MT,Powell,46.335,-113.027,l
+Mountain Beulah Church|NC,Catawba,35.600,-81.046,c
+Mountain Bible Christian School|CA,Santa Cruz,37.123,-121.937,s
+Mountain Bogs National Wildlife Refuge|NC,Ashe,36.415,-81.566,p
+Mountain Boy Mine|CA,Sierra,39.654,-120.954,n;CO,Lake,39.092,-106.573,n;ID,Lemhi,44.458,-113.313,n;NV,Eureka,39.481,-116.048,n
+Mountain Branch Golf Course|MD,Harford,39.469,-76.360,
+Mountain Breeze Farm|VA,Rockingham,38.532,-78.946,
+Mountain Brook Baptist Church|AL,Jefferson,33.496,-86.757,c
+Mountain Brook Church|AL,Blount,33.928,-86.816,c
+Mountain Brook Country Club|AL,Jefferson,33.496,-86.742,
+Mountain Brook Dam|NH,Cheshire,42.803,-72.030,d;NH,Rockingham,43.085,-71.173,d
+Mountain Brook Elementary School|AL,Jefferson,33.482,-86.769,s
+Mountain Brook Fire Department Station 1|AL,Jefferson,33.502,-86.756,
+Mountain Brook Fire Department Station 2|AL,Jefferson,33.468,-86.742,
+Mountain Brook Fire Department Station 3|AL,Jefferson,33.504,-86.718,
+Mountain Brook Golf Club|AZ,Pinal,33.364,-111.471,
+Mountain Brook High School|AL,Jefferson,33.493,-86.756,s
+Mountain Brook Lake|AL,Cleburne,33.745,-85.511,l
+Mountain Brook Montessori Academy|AZ,Pinal,33.409,-111.534,s
+Mountain Brook Police Department|AL,Jefferson,33.501,-86.756,
+Mountain Brook Pond|ME,Piscataquis,45.523,-69.400,l;NH,Rockingham,43.085,-71.173,l
+Mountain Brook Ranch|CA,Los Angeles,34.443,-117.832,
+Mountain Brook Reservoir|NH,Cheshire,42.802,-72.040,l
+Mountain Brook School|MT,Flathead,48.199,-114.072,s;WA,Klickitat,45.791,-121.411,s
+Mountain Brook Swim and Tennis Club|AL,Jefferson,33.528,-86.684,
+Mountain Brooke Dairy|VA,Rockingham,38.417,-79.096,
+Mountain Calvary Church|PA,Somerset,40.108,-78.728,c
+Mountain Camp|NY,St. Lawrence,44.138,-74.554,
+Mountain Canyon Mine|NM,Socorro,33.841,-106.363,n
+Mountain Carru|WA,Okanogan,48.832,-120.554,m
+Mountain Catcher Pond|ME,Penobscot,46.201,-68.818,l
+Mountain Cemetery|CA,Sonoma,38.300,-122.456,g;GA,Pickens,34.514,-84.621,g;MD,Harford,39.467,-76.372,g;ND,Pembina,48.680,-97.873,g;NJ,Bergen,41.121,-74.190,g;PA,Centre,40.815,-77.542,g;VT,Rutland,43.647,-72.900,g;VT,Washington,44.377,-72.548,g;WV,Nicholas,38.119,-80.675,g
+Mountain Chapel|AL,Blount,33.921,-86.399,c;KY,Estill,37.739,-83.762,c;PA,Bedford,40.029,-78.216,c;PA,Union,40.905,-76.968,c;VA,Albemarle,38.185,-78.399,c;WV,Berkeley,39.398,-78.098,c
+Mountain Chapel Calvary|AL,Shelby,33.278,-86.707,cx
+Mountain Chapel Church|NY,Rensselaer,42.768,-73.398,c
+Mountain Chapel Church Cemetery|PA,Bedford,40.029,-78.215,g
+Mountain Chapel United Baptist Church|KY,Carter,38.215,-82.903,c
+Mountain Chief|NM,Doña Ana,32.498,-106.508,n
+Mountain Chief Mine|CA,Placer,39.107,-120.737,n;CO,Chaffee,38.576,-106.289,n;ID,Boise,43.928,-116.007,n;ID,Bonner,48.795,-116.924,n;MT,Jefferson,45.961,-112.418,n;MT,Jefferson,46.316,-112.228,n;MT,Madison,45.262,-111.996,n;MT,Madison,45.265,-111.995,n;NV,Nye,38.883,-116.863,n;OR,Wallowa,45.815,-116.763,n
+Mountain Chief Number Three Mine|CO,Lake,39.372,-106.161,n
+Mountain Chief Tunnel|CA,Placer,39.107,-120.741,n
+Mountain Christian Academy|KY,Floyd,37.555,-82.772,s
+Mountain Christian Church|MD,Harford,39.467,-76.372,c;NM,Bernalillo,35.108,-106.373,c;NM,Bernalillo,35.132,-106.366,c
+Mountain Christian School|MD,Harford,39.468,-76.373,s
+Mountain Church|AL,Clay,33.117,-85.739,c;AL,Shelby,33.089,-86.794,c;GA,Union,34.905,-83.906,c;PA,Elk,41.261,-78.698,c;PA,Northumberland,40.781,-76.760,c;SC,Abbeville,34.084,-82.376,c;VA,Clarke,39.078,-77.933,c;WV,Nicholas,38.119,-80.675,c
+Mountain Church Cemetery|PA,Elk,41.261,-78.698,g
+Mountain City Cemetery|ND,Sheridan,47.568,-100.502,g
+Mountain City District Ranger Office|NV,Elko,41.836,-115.965,
+Mountain City Elementary School|TN,Johnson,36.476,-81.805,s
+Mountain City Fire Department|TN,Johnson,36.474,-81.805,
+Mountain City First Baptist Church|TN,Johnson,36.475,-81.809,c
+Mountain City Landing Field|NV,Elko,41.821,-115.961,ax
+Mountain City Mine|NV,Elko,41.824,-115.972,n
+Mountain City Picnic Area|SD,Pennington,44.014,-103.799,
+Mountain City Police Department|GA,Rabun,34.919,-83.383,;TN,Johnson,36.473,-81.805,
+Mountain City Ranger District|NV,Elko,41.747,-115.801,o
+Mountain City Ranger Station|NV,Elko,41.787,-115.951,
+Mountain City School Number 1|ND,Sheridan,47.568,-100.438,s
+Mountain City School Number 2|ND,Sheridan,47.567,-100.501,s
+Mountain City Town Hall|TX,Hays,30.037,-97.888,
+Mountain City Volunteer Fire Department|NV,Elko,41.838,-115.965,
+Mountain Cliff Mine|MT,Madison,45.669,-111.961,n
+Mountain Clinic|NY,Cattaraugus,42.077,-78.427,h
+Mountain Cloud Zen Center|NM,Santa Fe,35.687,-105.938,c
+Mountain Communities Fire Protection District Station 1 Turkey Rock|CO,Teller,39.111,-105.223,
+Mountain Communities Fire Protection District Station 3 Lutheran Valley|CO,Teller,39.084,-105.258,
+Mountain Communities Fire Protection District Westcreek Station|CO,Douglas,39.144,-105.163,
+Mountain Con Mine|MT,Silver Bow,46.023,-112.532,n
+Mountain Consolidated Number 1 Mine|MT,Silver Bow,46.023,-112.533,n
+Mountain Consolidated Number 2 Mine|MT,Silver Bow,46.023,-112.533,n
+Mountain Corral|AZ,Greenlee,33.252,-109.260,
+Mountain County Park|MN,Cottonwood,43.921,-94.892,p
+Mountain County West Junior High School|MN,Martin,43.765,-94.717,s
+Mountain Cove|NH,Strafford,43.082,-71.165,b
+Mountain Cove Farms|GA,Walker,34.633,-85.451,
+Mountain Cove Lake|GA,Walker,34.601,-85.453,l
+Mountain Cove Lake Dam|GA,Walker,34.602,-85.452,d
+Mountain Creek Academy|GA,Murray,34.826,-84.758,s
+Mountain Creek Baptist Cemetery|GA,Jackson,34.168,-83.717,g
+Mountain Creek Baptist Church|AL,Chilton,32.713,-86.478,c;SC,Anderson,34.444,-82.718,c
+Mountain Creek Branch Library|TX,Dallas,29.927,-96.961,
+Mountain Creek Cemetery|AL,Chilton,32.713,-86.480,g;GA,Walton,33.848,-83.729,g;MS,Rankin,32.088,-90.131,g;NC,Rutherford,35.425,-81.998,g;NC,Rutherford,35.425,-82.000,g;TX,Montague,33.765,-97.506,g
+Mountain Creek Christian Fellowship Church|WA,King,47.528,-122.044,c
+Mountain Creek Church|AL,Cleburne,33.881,-85.398,c;GA,Jackson,34.168,-83.716,c;GA,Sumter,32.138,-84.072,c;GA,Walton,33.849,-83.729,c;MO,Laclede,37.771,-92.774,c;NC,Granville,36.449,-78.666,c;NC,Rutherford,35.425,-81.999,c;NC,Stanly,35.430,-80.180,c;SC,Greenville,34.921,-82.357,c;SC,Greenwood,33.976,-82.010,cx;SC,Greenwood,33.996,-82.037,c;TN,Marion,35.108,-85.327,c
+Mountain Creek Church of Christ|TN,Hamilton,35.108,-85.320,c
+Mountain Creek Community Church|TX,Dallas,32.653,-96.963,c
+Mountain Creek Dam|TX,Coke,31.900,-100.475,d;TX,Dallas,32.732,-96.944,d
+Mountain Creek Elementary School|TN,Marion,35.108,-85.327,s
+Mountain Creek Farm|NC,Alexander,35.861,-81.256,
+Mountain Creek Herb Farm|NY,Ontario,42.651,-77.421,
+Mountain Creek Horse Farm|TN,Hamilton,35.133,-85.295,
+Mountain Creek Lake|GA,Harris,32.825,-84.854,l;NC,Orange,35.995,-79.087,l;TX,Dallas,32.718,-96.961,l
+Mountain Creek Lake Dam|GA,Harris,32.822,-84.862,d;NC,Orange,35.980,-79.083,d
+Mountain Creek Lake Park|TX,Dallas,32.693,-96.975,p
+Mountain Creek Lake Park Trail|TX,Dallas,32.677,-96.975,t
+Mountain Creek Missionary Baptist Church|WV,Mercer,37.544,-81.053,c
+Mountain Creek Power Plant|TX,Dallas,32.724,-96.935,
+Mountain Creek Reservoir|TX,Coke,31.901,-100.475,l
+Mountain Creek School|MO,Laclede,37.801,-92.835,sx;NC,Graham,35.351,-83.789,s;NC,Granville,36.446,-78.648,s;SC,Anderson,34.445,-82.718,sx
+Mountain Creek Trail|WY,Park,44.296,-110.005,t
+Mountain Creek Volunteer Fire Department|NC,Richmond,35.126,-79.775,
+Mountain Crest Airport|PA,Forest,41.586,-79.425,a
+Mountain Crest High School|UT,Cache,41.629,-111.831,s
+Mountain Crossroads Golf Course|MT,Flathead,48.233,-114.159,
+Mountain Dale Cemetery|MO,Webster,37.188,-92.758,g
+Mountain Dale Church|WV,Preston,39.616,-79.514,c
+Mountain Dale School|MO,Webster,37.188,-92.753,s;PA,Snyder,40.754,-77.325,sx
+Mountain Dam|OK,Carter,34.367,-97.285,d
+Mountain Dell|UT,Salt Lake,40.777,-111.687,
+Mountain Dell Dam|UT,Salt Lake,40.751,-111.722,d
+Mountain Dell Farm|NY,Delaware,42.049,-75.339,;NY,Delaware,42.050,-75.339,
+Mountain Dell Golf Course|UT,Salt Lake,40.751,-111.703,
+Mountain Dell Mine|UT,Utah,40.542,-111.602,n
+Mountain Dell Reservoir|UT,Salt Lake,40.755,-111.716,l
+Mountain Dimmick Pond|ME,Somerset,45.205,-69.874,l
+Mountain Drive-In|NY,Greene,42.237,-74.244,;NY,Sullivan,41.778,-74.691,x
+Mountain Eagle Mine|CO,San Juan,37.902,-107.616,n
+Mountain East Shopping Center|GA,Gwinnett,33.825,-84.115,
+Mountain Eastman Trail|NH,Carroll,44.210,-71.060,t
+Mountain Elementary School|CA,Del Norte,41.847,-123.963,s;CA,Santa Cruz,37.026,-121.950,s
+Mountain Empire Airport|VA,Smyth,36.895,-81.344,a
+Mountain Empire Community College|VA,Wise,36.855,-82.758,s
+Mountain Empire High School|CA,San Diego,32.608,-116.469,s
+Mountain Empire School|CA,San Diego,32.741,-116.478,sx
+Mountain End|CT,Fairfield,41.376,-73.449,m
+Mountain End Lake|GA,Floyd,34.213,-85.284,l
+Mountain End Lake Cemetery|GA,Floyd,34.217,-85.284,g
+Mountain End Lake Dam|GA,Floyd,34.209,-85.284,d
+Mountain Factory Stores at Longmount|CO,Boulder,40.160,-104.980,
+Mountain Falls|VA,Frederick,39.141,-78.406,f
+Mountain Farms Mall|MA,Hampshire,42.361,-72.545,
+Mountain Farms Mall Shopping Center|MA,Hampshire,42.354,-72.553,
+Mountain Fir Park|OR,Polk,44.845,-123.195,p
+Mountain Fire Department|WI,Oconto,45.179,-88.469,
+Mountain Flower Mine|CO,San Miguel,37.938,-107.811,n;MT,Madison,45.261,-111.992,n
+Mountain Flower School|WV,Jackson,38.763,-81.758,sx;WV,Jackson,39.023,-81.659,sx;WV,Mason,38.816,-81.915,sx;WV,Wood,39.155,-81.390,sx
+Mountain Flowers Golf Course|MI,Leelanau,44.915,-85.966,
+Mountain Fork Bridge|AR,Polk,34.528,-94.400,r
+Mountain Fork Cemetery|OK,McCurtain,34.019,-94.546,g
+Mountain Fork Church|AL,Madison,34.941,-86.371,c;AL,Madison,34.981,-86.392,c;OK,McCurtain,34.019,-94.548,c
+Mountain Fork Junior High School|AL,Madison,34.901,-86.424,s
+Mountain Fresh Farm Heliport|NY,Ulster,41.685,-73.993,a
+Mountain Fresh Farms|NY,Ulster,41.686,-73.993,
+Mountain Friendship Church|TN,Hamilton,35.209,-85.293,c
+Mountain Gap|AL,Marshall,34.361,-86.390,;VA,Loudoun,39.051,-77.619,
+Mountain Gap Church|GA,Pike,33.032,-84.284,c
+Mountain Gap Elementary School|AL,Madison,34.625,-86.547,s
+Mountain Gap Pentecostal Holiness Campground|GA,Pike,33.032,-84.284,
+Mountain Gap School|VA,Loudoun,39.050,-77.611,sx
+Mountain Gardens Tree Farm|NY,Rensselaer,42.790,-73.547,
+Mountain Gate Cemetery|WV,Greenbrier,38.032,-80.317,g
+Mountain Gate Community Park|CA,Riverside,33.844,-117.572,p
+Mountain Gate Plaza Shopping Center|CA,Ventura,34.274,-118.776,;MD,Frederick,39.615,-77.417,
+Mountain Gate Quarry|CA,Shasta,40.724,-122.300,n
+Mountain Gate Tunnel|CA,Placer,39.149,-120.719,n
+Mountain Gate Volunteer Fire Department|CA,Shasta,40.710,-122.336,
+Mountain Gem Mine|CO,Gunnison,38.886,-107.087,n
+Mountain Gilead Bethel Church|CO,Delta,38.868,-108.057,c
+Mountain Glen Campground|CA,Inyo,37.224,-118.566,
+Mountain Glen Retirement Center|WA,Skagit,48.420,-122.317,
+Mountain Goat Mine|CO,Boulder,39.989,-105.643,n
+Mountain Grange|PA,McKean,41.667,-78.769,
+Mountain Green Cemetery|PA,Franklin,39.975,-77.526,g;UT,Morgan,41.145,-111.803,g
+Mountain Green Center Shopping Center|CA,San Bernardino,34.089,-117.671,
+Mountain Green Fire Department|UT,Morgan,41.140,-111.786,
+Mountain Grove Baptist Church|AL,Blount,34.090,-86.621,c;AL,Cullman,34.080,-86.826,c;AR,Faulkner,35.233,-92.415,c;GA,Stephens,34.501,-83.442,cx;SC,Oconee,34.795,-83.223,c
+Mountain Grove Baptist Church Graveyard|SC,Oconee,34.795,-83.223,g;SC,Pickens,34.940,-82.755,g
+Mountain Grove Cemetery|CT,Fairfield,41.173,-73.220,g;GA,Stephens,34.501,-83.442,g;IN,Clark,38.513,-85.820,g;MO,Taney,36.692,-93.137,g;NC,Yadkin,36.167,-80.836,g;OK,Stephens,34.359,-97.661,g;PA,Luzerne,40.982,-76.210,g;VA,Bath,38.098,-79.888,g
+Mountain Grove Chapel|VA,Greene,38.295,-78.574,c
+Mountain Grove Church|AL,Cleburne,33.561,-85.625,c;AL,Madison,34.560,-86.397,cx;AR,Crawford,35.506,-94.185,c;AR,Madison,35.934,-93.801,c;GA,Rabun,34.905,-83.458,c;GA,Terrell,31.710,-84.451,c;MO,Cedar,37.667,-93.629,c;MO,Newton,36.917,-94.164,c;NC,Burke,35.842,-81.812,c;NC,Caldwell,35.812,-81.535,c;NC,Catawba,35.673,-81.395,c;NC,Franklin,36.231,-78.223,c;NC,Hoke,34.975,-79.325,c;NC,Montgomery,35.167,-79.960,c;OK,Muskogee,35.521,-95.203,c;VA,Rockingham,38.373,-78.781,c;VA,Rockingham,38.640,-78.926,c
+Mountain Grove Church of the Brethren|WV,Preston,39.700,-79.699,cx
+Mountain Grove Congregational Church|AL,Cullman,34.059,-86.726,c
+Mountain Grove Elementary School|VA,Bath,38.098,-79.886,sx
+Mountain Grove Memorial Airport|MO,Wright,37.122,-92.307,a
+Mountain Grove Methodist Church|NC,Yadkin,36.167,-80.835,c
+Mountain Grove Missionary Baptist Church Cemetery|AL,Cullman,34.080,-86.826,g
+Mountain Grove Police Department|MO,Wright,37.131,-92.262,
+Mountain Grove School|AL,Blount,34.091,-86.624,s;AR,Madison,35.934,-93.801,sx;CA,Shasta,40.630,-121.858,sx;GA,Habersham,34.498,-83.453,sx;GA,Terrell,31.719,-84.442,sx;MO,Taney,36.695,-93.149,s;PA,Lycoming,41.188,-76.907,s;SC,Greenville,35.022,-82.422,sx;SC,Oconee,34.795,-83.227,sx;TN,Cocke,35.751,-83.206,sx;VA,Franklin,36.965,-79.718,sx;WV,Berkeley,39.456,-78.078,sx;WV,Preston,39.700,-79.699,sx
+Mountain Grove Volunteer Fire Department|VA,Bath,38.097,-79.887,
+Mountain Grove Volunteer Fire Department North Station|MO,Wright,37.144,-92.264,
+Mountain Grove Volunteer Fire Department South Station|MO,Wright,37.124,-92.268,
+Mountain Hall School|AR,Newton,35.746,-93.454,s
+Mountain Head|ME,Washington,44.648,-67.370,m
+Mountain Head Church|SD,Marshall,45.895,-97.363,c
+Mountain Heritage High School|NC,Yancey,35.901,-82.341,s
+Mountain Hide-Away Airport|PA,Huntingdon,40.436,-77.900,a
+Mountain High Chapel|CO,Jefferson,39.564,-105.239,c
+Mountain High School|CA,San Bernardino,34.230,-117.212,s;NV,White Pine,39.386,-114.939,s;UT,Davis,41.029,-111.928,s
+Mountain Hill|LA,LaSalle,31.769,-92.282,m;MA,Plymouth,41.839,-70.555,m;MD,Harford,39.621,-76.232,m;TN,Blount,35.831,-84.087,m;VA,Fluvanna,37.792,-78.306,m;VA,Pittsylvania,36.557,-79.321,m
+Mountain Hill Baptist Church|GA,Harris,32.723,-85.022,c
+Mountain Hill Bogs|MA,Plymouth,41.838,-70.562,l
+Mountain Hill Church|AL,Montgomery,32.307,-86.348,c;SC,Greenville,35.146,-82.332,c
+Mountain Hill Community Church Graveyard|SC,Greenville,35.146,-82.331,g
+Mountain Hill School|GA,Harris,32.697,-85.025,s;NJ,Monmouth,40.396,-74.059,s;WV,Marshall,39.783,-80.675,sx
+Mountain Hole|AR,Logan,35.141,-93.592,b
+Mountain Home|CA,Lassen,40.697,-121.311,;NY,Hamilton,43.402,-74.709,;OR,Linn,44.421,-122.844,;OR,Umatilla,45.315,-118.889,;OR,Washington,45.367,-122.929,;UT,Daggett,40.944,-109.196,m;WA,Kittitas,47.207,-120.281,;WA,Kittitas,47.326,-120.672,;WV,Clay,38.522,-81.054,
+Mountain Home Air Force Base|ID,Elmore,43.042,-115.870,a;ID,Elmore,43.053,-115.866,
+Mountain Home Air Force Base Fire Department Station 1|ID,Elmore,43.046,-115.866,
+Mountain Home Air Force Base Fire Department Station 2|ID,Elmore,43.061,-115.849,
+Mountain Home Air Force Base Intermediate School|ID,Elmore,43.058,-115.852,s
+Mountain Home Air Force Base Junior High School|ID,Elmore,43.058,-115.855,s
+Mountain Home Air Force Base Primary School|ID,Elmore,43.057,-115.855,s
+Mountain Home Baptist Church Graveyard|NC,Henderson,35.395,-82.289,g
+Mountain Home Camp|WA,Columbia,46.235,-117.884,;WA,Whatcom,48.912,-120.773,
+Mountain Home Campground|CA,San Bernardino,34.124,-116.965,
+Mountain Home Care Center|ID,Twin Falls,42.708,-114.360,
+Mountain Home Cemetery|AL,DeKalb,34.635,-85.643,g;AL,Franklin,34.438,-87.880,g;AL,Marion,34.260,-87.731,g;AR,Baxter,36.328,-92.384,g;AR,Greene,36.099,-90.595,g;AR,Montgomery,34.402,-93.522,g;MI,Allegan,42.468,-85.694,g;MI,Kalamazoo,42.294,-85.603,g;OK,Atoka,34.544,-95.716,g;OK,Haskell,35.203,-95.307,g;OK,Le Flore,35.024,-94.708,g;TN,Campbell,36.225,-84.253,g;TN,Washington,36.312,-82.375,g;TX,Young,32.970,-98.576,g
+Mountain Home Christian Center|ID,Elmore,43.133,-115.696,c
+Mountain Home Church|AL,Colbert,34.591,-87.635,c;AL,DeKalb,34.635,-85.642,c;AL,Franklin,34.436,-87.596,c;AL,Franklin,34.439,-87.880,c;AL,Marion,34.259,-87.731,c;AL,Talladega,33.259,-86.202,c;AR,Greene,36.099,-90.595,c;AR,Lincoln,33.858,-91.848,c;MO,Stone,36.826,-93.576,c;NC,Henderson,35.395,-82.289,c;TN,Campbell,36.241,-84.287,c;WV,McDowell,37.379,-81.833,c;WV,Wayne,38.045,-82.219,c
+Mountain Home Church of Christ|AL,Marion,34.258,-87.731,c
+Mountain Home City Hall|AR,Baxter,36.336,-92.384,
+Mountain Home Conservation Camp|CA,Tulare,36.207,-118.714,
+Mountain Home Dam|CO,Costilla,37.393,-105.394,d;ID,Elmore,43.154,-115.661,d
+Mountain Home Fire Department Station 1|AR,Baxter,36.334,-92.387,
+Mountain Home Fire Department Station 2|AR,Baxter,36.354,-92.358,
+Mountain Home Fire and Rescue Department Station 1|NC,Henderson,35.372,-82.493,
+Mountain Home Fire and Rescue Department Station 2|NC,Henderson,35.367,-82.450,
+Mountain Home Fire and Rescue Department Station 3|NC,Henderson,35.348,-82.515,
+Mountain Home Freewill Baptist Church|AR,Johnson,35.510,-93.379,c
+Mountain Home Grange|ID,Latah,47.007,-116.939,
+Mountain Home High School|AR,Baxter,36.332,-92.398,s
+Mountain Home Junior High School|AR,Baxter,36.330,-92.401,s;ID,Elmore,43.128,-115.681,s
+Mountain Home Kindergarten School|AR,Baxter,36.324,-92.377,s
+Mountain Home Methodist Church|AR,Baxter,36.335,-92.384,cx
+Mountain Home Mine|NM,Grant,32.824,-108.103,n
+Mountain Home Missionary Church|TX,Jack,33.177,-98.294,c
+Mountain Home Municipal Airport|ID,Elmore,43.131,-115.730,a
+Mountain Home National Cemetery|TN,Washington,36.312,-82.376,g;TN,Washington,36.313,-82.375,g
+Mountain Home Number 1 Dam|WY,Converse,42.832,-106.014,d
+Mountain Home Number 1 Reservoir|WY,Converse,42.832,-106.014,l
+Mountain Home Pass|UT,Millard,38.584,-113.978,w
+Mountain Home Peak|CA,San Bernardino,34.121,-116.996,m
+Mountain Home Police Department|AR,Baxter,36.335,-92.391,;ID,Elmore,43.140,-115.696,
+Mountain Home Ranch|WY,Sublette,42.495,-110.344,
+Mountain Home Reservoir|CO,Costilla,37.394,-105.387,l;ID,Elmore,43.154,-115.661,l
+Mountain Home Rural Volunteer Fire Department|ID,Elmore,43.126,-115.690,
+Mountain Home School|AL,Crenshaw,31.970,-86.368,sx;AL,Lawrence,34.588,-87.264,sx;AR,Montgomery,34.402,-93.520,sx;AR,Washington,36.133,-94.020,;ID,Latah,47.020,-116.928,s;MO,Barry,36.716,-93.667,sx;MO,Benton,38.217,-93.505,s
+Mountain Home Senior High School|ID,Elmore,43.130,-115.686,s
+Mountain Home State Forest|CA,Tulare,36.240,-118.672,
+Mountain Home Volunteer Fire Department|TX,Kerr,30.175,-99.374,
+Mountain Home Volunteer Fire Department Station 1|ID,Elmore,43.130,-115.692,
+Mountain Home Volunteer Fire Department Station 2|ID,Elmore,43.147,-115.692,
+Mountain Home Volunteer Fire Department Station 3|ID,Elmore,43.124,-115.699,
+Mountain Home Volunteer Fire Department Station 4|ID,Elmore,43.137,-115.673,
+Mountain House|CA,Alameda,37.754,-121.576,;CA,Butte,39.706,-121.324,;CA,Siskiyou,41.413,-122.631,;ID,Idaho,45.941,-115.741,;MT,Ravalli,46.242,-114.002,m;NY,Greene,42.195,-74.035,;OR,Yamhill,45.318,-123.318,x
+Mountain House Camp Site|VA,Augusta,38.305,-79.361,
+Mountain House Elementary School|CA,Alameda,37.787,-121.578,s
+Mountain House Historic Site|MT,Sanders,47.556,-115.622,
+Mountain House Rest Area|NV,Douglas,38.748,-119.568,
+Mountain House Trail|CA,Butte,39.714,-121.300,t
+Mountain Iron Buhl High School|MN,St. Louis,47.532,-92.620,s
+Mountain Iron City Hall|MN,St. Louis,47.517,-92.583,
+Mountain Iron Elementary|MN,St. Louis,47.517,-92.593,s
+Mountain Iron Mine|MN,St. Louis,47.539,-92.624,n;MO,Crawford,37.751,-91.268,n
+Mountain Iron Mine Historical Marker|MN,St. Louis,47.519,-92.617,p
+Mountain Iron Public Library|MN,St. Louis,47.532,-92.623,
+Mountain Iron Station|MN,St. Louis,47.824,-92.627,
+Mountain Iron Volunteer Fire Department|MN,St. Louis,47.527,-92.621,
+Mountain Island|KY,Owen,38.470,-84.687,i;NC,Alleghany,36.572,-81.202,i;NC,Gaston,35.339,-80.989,i;NC,Madison,35.876,-82.804,i;SC,Chester,34.583,-80.885,i
+Mountain Island Baptist Church|KY,Owen,38.472,-84.687,cx
+Mountain Island Elementary School|NC,Mecklenburg,35.308,-80.930,s
+Mountain Island Lake|NC,Gaston,35.354,-80.952,l
+Mountain Island Reservoir Dam|NC,Gaston,35.334,-80.987,d
+Mountain Junction|MT,Silver Bow,46.013,-112.487,x
+Mountain Key Mine|NM,Grant,32.865,-108.236,n
+Mountain King|NM,Santa Fe,35.241,-106.199,n
+Mountain King 501 Dam|CA,Calaveras,37.998,-120.701,d
+Mountain King Mine|AZ,Pima,31.774,-110.787,n;CA,Calaveras,38.009,-120.696,n;CA,Mariposa,37.624,-120.031,n;CO,Ouray,37.928,-107.698,n;ID,Custer,44.605,-115.031,n;NV,Humboldt,41.210,-117.283,n;OR,Jackson,42.569,-122.996,n
+Mountain King Ranch Airport|WY,Sublette,42.817,-110.277,a
+Mountain Laboratory|NM,Otero,32.796,-105.797,
+Mountain Lake|AL,Blount,33.780,-86.613,l;AL,Jefferson,33.584,-86.623,l;CA,San Francisco,37.788,-122.471,l;CO,Huerfano,37.449,-105.084,l;CO,Lake,39.264,-106.209,l;FL,Hernando,28.480,-82.308,q;FL,Polk,27.934,-81.587,l;GA,Coweta,33.382,-84.864,l;GA,Paulding,33.860,-84.871,l;MA,Hampden,42.193,-72.581,l;MD,Garrett,39.401,-79.371,l;MI,Gogebic,46.231,-89.260,l;MI,Marquette,46.857,-87.917,l;MI,Newaygo,43.640,-86.027,l;MN,Cook,48.107,-90.224,l;MN,Cottonwood,43.937,-94.930,;MN,Cottonwood,43.948,-94.948,l;MN,Todd,45.865,-94.728,l;MO,Wayne,37.177,-90.595,l;NH,Carroll,43.526,-71.095,l;NJ,Mercer,40.361,-74.678,l;NJ,Morris,40.888,-74.443,l;NJ,Warren,40.859,-74.985,l;NY,Delaware,41.952,-74.983,l;NY,Delaware,42.060,-74.724,l;NY,Fulton,43.106,-74.370,l;NY,Herkimer,43.579,-74.801,l;NY,Orange,41.188,-74.193,l;NY,Sullivan,41.657,-74.815,l;OK,Carter,34.369,-97.282,l;PA,Bradford,41.758,-76.587,;PA,Franklin,40.059,-77.824,l;PA,Lackawanna,41.385,-75.644,l;PA,Monroe,41.233,-75.234,l;SC,Greenville,34.933,-82.377,l;SC,Greenville,34.936,-82.391,l;SC,Greenville,35.072,-82.621,l;VA,Augusta,37.999,-79.027,l;VA,Giles,37.360,-80.535,l;VA,Russell,36.853,-82.376,l;WA,San Juan,48.660,-122.816,l;WI,Bayfield,46.346,-91.374,l;WI,Marinette,45.313,-88.293,l;WI,Waupaca,44.432,-88.901,l
+Mountain Lake Assembly of God Church|MN,Cottonwood,43.938,-94.934,c
+Mountain Lake Biological Station|VA,Giles,37.368,-80.522,p
+Mountain Lake Camp|OH,Logan,40.402,-83.685,;PA,Franklin,40.059,-77.829,
+Mountain Lake Campground|VA,Clarke,39.036,-77.978,
+Mountain Lake Cemetary|MN,Cottonwood,43.949,-94.936,g
+Mountain Lake Cemetery|PA,Bradford,41.756,-76.583,g
+Mountain Lake Church|PA,Bradford,41.755,-76.584,c
+Mountain Lake City Park|MN,Cottonwood,43.939,-94.931,p
+Mountain Lake Dam|AL,Blount,33.785,-86.613,d;CO,Lake,38.263,-106.211,d;GA,Coweta,33.380,-84.864,d;MA,Hampden,42.193,-72.585,d;MN,Cottonwood,43.953,-94.938,d;MO,Wayne,37.178,-90.594,d;NJ,Morris,40.884,-74.445,d;NJ,Warren,40.853,-74.985,d;PA,Luzerne,41.213,-75.676,d;PA,Somerset,40.032,-79.128,d;WA,San Juan,48.650,-122.813,d
+Mountain Lake Dam D-1641|SC,Oconee,34.846,-83.118,d
+Mountain Lake Dam D-2854|SC,Greenville,34.936,-82.389,d
+Mountain Lake Fire Company|NJ,Warren,40.853,-74.984,
+Mountain Lake Golf Club|MN,Cottonwood,43.944,-94.942,
+Mountain Lake Golf Course|MI,Otsego,44.950,-84.655,
+Mountain Lake High School|MN,Cottonwood,43.942,-94.926,s
+Mountain Lake Manor|KY,Fleming,38.316,-83.538,
+Mountain Lake Medical Clinic|MN,Cottonwood,43.939,-94.932,h
+Mountain Lake Park|CA,San Francisco,37.787,-122.469,p
+Mountain Lake Police Department|MN,Cottonwood,43.938,-94.931,
+Mountain Lake Public Library|MN,Cottonwood,43.940,-94.929,
+Mountain Lake Resort Dam|AL,Madison,34.778,-86.357,d
+Mountain Lake State Wildlife Management Area|MN,Cottonwood,43.949,-94.964,p
+Mountain Lake Volunteer Fire Department and Ambulance Service|MN,Cottonwood,43.940,-94.929,
+Mountain Lake Wilderness|VA,Giles,37.408,-80.471,
+Mountain Lakes|NY,Orange,41.323,-74.164,l;SC,Chester,34.661,-81.263,l;WI,Oconto,45.191,-88.564,l
+Mountain Lakes - Lower Lake|SC,Chester,34.663,-81.300,l
+Mountain Lakes - Upper Lake|SC,Chester,34.661,-81.263,l
+Mountain Lakes Amphitheatre|WV,Braxton,38.696,-80.663,
+Mountain Lakes Camp|NY,Westchester,41.313,-73.564,
+Mountain Lakes Field Airport|MT,Lewis and Clark,46.627,-111.805,ax
+Mountain Lakes Fire Department|NJ,Morris,40.886,-74.454,
+Mountain Lakes High School|NJ,Morris,40.895,-74.427,s
+Mountain Lakes Medical Center|GA,Rabun,34.884,-83.415,h
+Mountain Lakes Organizational Camp|OR,Klamath,42.419,-122.120,
+Mountain Lakes Police Department|NJ,Morris,40.886,-74.454,
+Mountain Lakes Presbyterian Church|MT,Missoula,47.179,-113.485,c
+Mountain Lakes Trail|OR,Klamath,42.359,-122.164,t
+Mountain Lakes Wilderness|OR,Klamath,42.344,-122.110,
+Mountain Laurel School|CT,Hartford,41.792,-72.702,s
+Mountain Laurel Waldorf School|NY,Ulster,41.746,-74.087,s
+Mountain Lawn Cemetery|SD,Lawrence,44.283,-103.805,g
+Mountain Lily Mine|CA,Tuolumne,38.065,-120.349,n;CO,La Plata,37.430,-108.043,n
+Mountain Lion Mine|CO,Boulder,39.991,-105.370,n;NM,Colfax,36.634,-105.200,n;NV,Lincoln,37.940,-114.609,n;OR,Josephine,42.325,-123.246,n
+Mountain Lion Number 29 Mine|NV,Lincoln,37.950,-114.583,n
+Mountain Lion Peak|NM,Otero,33.136,-105.863,m
+Mountain Lion Tank|NM,Catron,33.788,-108.727,l
+Mountain Lock Campground|MD,Washington,39.387,-77.733,
+Mountain Lodge Lake|FL,Polk,27.929,-81.611,l
+Mountain Longleaf National Wildlife Refuge|AL,Calhoun,33.702,-85.748,p
+Mountain Loop Highway Bridge|WA,Snohomish,48.071,-121.655,r
+Mountain Lutheran Worship Church|CA,Tuolumne,37.826,-120.255,c
+Mountain Mall|MT,Flathead,48.397,-114.334,
+Mountain Mall Shopping Center|TN,Sevier,35.713,-83.513,
+Mountain Manor - Baltimore|MD,Baltimore (city),39.282,-76.680,s
+Mountain Manor Treatment Center Emmitsburg|MD,Frederick,39.687,-77.333,
+Mountain Mart Village Shopping Center|WV,Logan,37.730,-81.872,
+Mountain Marys Grave|PA,Berks,40.399,-75.689,g
+Mountain Meadow|UT,Washington,37.476,-113.644,p
+Mountain Meadow Airstrip|CT,Hartford,41.773,-73.011,ax
+Mountain Meadow Cemetery|SD,Lawrence,44.204,-103.656,g
+Mountain Meadow Elementary School|WA,Pierce,47.150,-122.060,s;WA,Pierce,47.201,-122.492,s
+Mountain Meadow Lake|CA,Placer,39.217,-120.274,l
+Mountain Meadow Mine|MT,Madison,45.644,-111.969,n;MT,Madison,45.644,-111.970,n
+Mountain Meadow Park Sewage Treatment Plant|NY,Erie,42.651,-78.549,
+Mountain Meadow RV Park and Campground|MT,Flathead,48.386,-114.061,
+Mountain Meadow Ranch|CA,Siskiyou,41.071,-122.939,;WY,Albany,41.131,-106.000,
+Mountain Meadow Stock Farm|WI,Richland,43.435,-90.573,
+Mountain Meadow Trail|MT,Flathead,48.331,-114.565,t
+Mountain Meadows|SD,Lawrence,44.204,-103.651,x;WA,Pend Oreille,48.646,-117.067,l
+Mountain Meadows Country Club|CA,Los Angeles,34.082,-117.781,
+Mountain Meadows I|SD,Lawrence,44.400,-103.662,x
+Mountain Meadows Lake|WA,Pend Oreille,48.196,-117.231,l
+Mountain Meadows Massacre Memorial|UT,Washington,37.475,-113.644,g
+Mountain Meadows Memorial Park|AZ,Gila,34.194,-111.315,g
+Mountain Meadows Primary School|AZ,Navajo,34.398,-110.554,s
+Mountain Meadows Reservoir|CA,Lassen,40.270,-120.961,l
+Mountain Meadows Resort and Campground|MT,Lake,47.933,-114.387,
+Mountain Meadows School|CA,Ventura,34.270,-118.895,s
+Mountain Meadows Ski Touring Center|VT,Rutland,43.668,-72.800,
+Mountain Meadows Trail|OR,Douglas,43.319,-122.405,t
+Mountain Medical Associates|MT,Granite,46.332,-113.294,h
+Mountain Medical Center|CO,Ouray,38.152,-107.751,h
+Mountain Mesa Park|CA,Kern,35.637,-118.408,p
+Mountain Mesa U Pit|WY,Fremont,42.847,-107.511,n
+Mountain Mills Cemetery|AL,Colbert,34.710,-87.893,g
+Mountain Mills Methodist Episcopal Church|AL,Colbert,34.709,-87.893,cx
+Mountain Mine|CA,Alpine,38.595,-119.776,n;CA,Sierra,39.598,-120.631,n;MT,Powell,46.817,-113.272,n;NV,Lander,39.493,-117.070,n
+Mountain Ministry Parish|NM,Lincoln,33.938,-105.740,c
+Mountain Mission|VA,Montgomery,37.283,-80.441,c
+Mountain Mission Church|WV,Kanawha,38.371,-81.662,c
+Mountain Mission School|VA,Buchanan,37.282,-82.089,s
+Mountain Monarch Mine|CO,Gilpin,39.894,-105.522,n
+Mountain Mud Pond|PA,Lackawanna,41.590,-75.534,l
+Mountain Nebo|MI,Emmet,45.740,-84.875,m
+Mountain Oak Cemetery|MO,Madison,37.625,-90.449,g
+Mountain Oak Church|TN,Decatur,35.700,-88.103,cx
+Mountain Oak School|MO,Madison,37.623,-90.450,s;TN,Decatur,35.700,-88.103,s
+Mountain Orchards|MA,Hampden,42.064,-72.874,
+Mountain Orchards School|PA,Blair,40.712,-78.247,s
+Mountain Orphanage|NC,Buncombe,35.615,-82.370,s
+Mountain Outlaw Airport|TN,Hancock,36.501,-83.253,a
+Mountain Page|NC,Henderson,35.209,-82.364,m
+Mountain Page Baptist Church Graveyard|NC,Henderson,35.211,-82.369,g
+Mountain Palace Fishing Access Site|MT,Cascade,47.165,-111.832,
+Mountain Palm Springs Area|CA,San Diego,32.863,-116.228,p
+Mountain Palm Springs Campground|CA,San Diego,32.864,-116.234,
+Mountain Park|CA,Marin,37.982,-122.529,p;PA,Luzerne,41.242,-75.823,p;TX,Montague,33.699,-97.513,g
+Mountain Park Baptist Church|NC,Surry,36.375,-80.854,c
+Mountain Park Campground|CO,Larimer,40.682,-105.467,
+Mountain Park Cemetery|NC,Surry,36.377,-80.855,g;NC,Wilkes,36.142,-81.147,g;OK,Kiowa,34.717,-98.932,g
+Mountain Park Church|OR,Clackamas,45.434,-122.715,c
+Mountain Park City Hall|GA,Fulton,34.083,-84.416,
+Mountain Park Community Church|AZ,Maricopa,33.291,-112.033,c
+Mountain Park Dam|OK,Kiowa,34.739,-98.987,d;TX,El Paso,31.775,-106.459,d
+Mountain Park Elementary School|GA,Fulton,34.071,-84.404,s;GA,Gwinnett,33.840,-84.115,s;NC,Surry,36.373,-80.855,s;NJ,Union,40.668,-74.451,s
+Mountain Park Fire Department|GA,Fulton,34.083,-84.416,
+Mountain Park Health Center|AZ,Maricopa,33.377,-112.068,
+Mountain Park Institute|NC,Surry,36.373,-80.852,sx
+Mountain Park Library|GA,Gwinnett,33.846,-84.119,
+Mountain Park Methodist Church|NC,Surry,36.370,-80.853,c
+Mountain Park Park|GA,Gwinnett,33.847,-84.119,p
+Mountain Park Picnic Area|VA,Pulaski,37.029,-80.773,
+Mountain Park Place Shopping Center|GA,Gwinnett,33.825,-84.120,
+Mountain Park Playground|PA,Berks,40.339,-75.865,p
+Mountain Park Plaza|GA,Gwinnett,33.841,-84.131,
+Mountain Park Plaza Shopping Center|GA,Cobb,34.066,-84.423,
+Mountain Park Police Station|GA,Fulton,34.083,-84.415,
+Mountain Park Rescue Squad and Fire Station|NC,Surry,36.375,-80.852,
+Mountain Park Reservoir|MA,Hampden,42.253,-72.637,l;TX,El Paso,31.857,-106.464,l
+Mountain Park Volunteer Fire Department|OK,Kiowa,34.699,-98.952,
+Mountain Park Weather Station|NM,Otero,32.951,-105.825,
+Mountain Park Wildlife Area|OK,Kiowa,34.801,-98.982,p
+Mountain Pass|TX,Taylor,32.304,-100.051,w
+Mountain Pass Church|VA,Roanoke,37.361,-80.048,c
+Mountain Pass Mine|CA,San Bernardino,35.478,-115.532,n
+Mountain Pasture Windmill|TX,Upton,31.318,-102.147,
+Mountain Path|VA,Highland,38.430,-79.673,t
+Mountain Peak Private School|CO,Boulder,40.146,-105.124,s
+Mountain Phoenix Community School Wheat Ridge Campus|CO,Jefferson,39.783,-105.115,s
+Mountain Pine Elementary School|AR,Garland,34.577,-93.176,s
+Mountain Pine High School|AR,Garland,34.577,-93.178,s
+Mountain Pine Police Department|AR,Garland,34.572,-93.175,
+Mountain Pine Volunteer Fire Department|AR,Garland,34.575,-93.171,
+Mountain Plains Cemetery|VA,Carroll,36.710,-80.691,g
+Mountain Plains Church|VA,Carroll,36.710,-80.691,c
+Mountain Plains Mine|CO,Boulder,40.040,-105.390,n
+Mountain Plains Regional Resource Center|IA,Polk,41.601,-93.650,
+Mountain Plaza|FL,Volusia,27.226,-81.854,;WY,Natrona,42.819,-106.368,
+Mountain Plaza Shopping Center|CA,San Bernardino,34.122,-117.671,
+Mountain Pleasure|PA,Berks,40.196,-75.780,m
+Mountain Point|MD,Anne Arundel,39.060,-76.432,
+Mountain Pointe High School|AZ,Maricopa,33.326,-111.990,s
+Mountain Pond|CT,Fairfield,41.354,-73.437,l;ME,Franklin,44.895,-70.645,l;ME,Piscataquis,45.544,-69.463,l;ME,Piscataquis,46.311,-69.601,l;ME,Piscataquis,46.558,-69.011,l;ME,Washington,44.851,-68.027,l;ME,Washington,45.566,-67.611,l;NH,Belknap,43.577,-71.639,l;NH,Carroll,44.170,-71.073,l;NH,Coos,44.771,-71.096,l;NH,Coos,45.283,-71.098,l;NH,Hillsborough,42.749,-71.928,l;NH,Strafford,43.083,-71.175,l;NJ,Morris,40.897,-74.663,l;NY,Franklin,44.142,-74.141,l;NY,Franklin,44.328,-74.475,l;NY,Franklin,44.370,-74.409,l;NY,Franklin,44.475,-74.275,l;NY,Franklin,44.527,-74.137,l;NY,Franklin,44.544,-74.076,l;NY,Franklin,44.722,-74.042,l;NY,Hamilton,43.300,-74.648,l;NY,Herkimer,43.707,-74.876,l;NY,Herkimer,43.758,-74.886,l;PA,Luzerne,41.089,-75.928,l
+Mountain Pond Dam|CT,Fairfield,41.355,-73.437,d;NH,Coos,45.283,-71.098,d;NH,Hillsborough,42.748,-71.933,d
+Mountain Pond North Dam|NH,Belknap,43.579,-71.640,d
+Mountain Pond Shelter|NH,Carroll,44.173,-71.072,
+Mountain Pond South Dam|NH,Belknap,43.575,-71.638,d
+Mountain Pond Trail|NH,Carroll,44.173,-71.063,t
+Mountain Ponds|ME,Somerset,45.479,-70.115,l;NY,Franklin,44.599,-74.267,l
+Mountain Priscilla|NV,Nye,38.599,-116.894,m
+Mountain Quail Mine|CO,San Miguel,37.886,-107.834,n
+Mountain Queen Beverely Mine|NV,Lander,39.493,-117.070,n
+Mountain Queen Mill|NV,Esmeralda,38.110,-118.019,x
+Mountain Queen Mine|CO,Ouray,37.973,-107.785,n;CO,San Juan,37.915,-107.617,n;MT,Jefferson,46.073,-112.193,n;MT,Jefferson,46.073,-112.194,n;NV,Clark,35.735,-115.483,n;NV,Esmeralda,37.729,-117.352,n;NV,Lander,39.493,-117.070,n
+Mountain Queen Number 1 Mine|NM,Colfax,36.617,-105.239,n
+Mountain Queen Number 2 Mine|NM,Colfax,36.617,-105.239,n
+Mountain Ranch|CA,Tulare,36.234,-118.696,;OR,Josephine,42.110,-123.493,
+Mountain Ranch Cemetery|CA,Calaveras,38.228,-120.540,g
+Mountain Ranch Lutheran Church|CA,Calaveras,38.228,-120.542,c
+Mountain Ranch Mine|CA,Calaveras,38.231,-120.557,n
+Mountain Ranch Trail Number Ten|AZ,Yavapai,34.300,-111.742,t
+Mountain Range Campground|UT,Utah,40.354,-111.580,
+Mountain Range High School|CO,Adams,39.925,-104.995,s
+Mountain Reservoir|WY,Sheridan,44.619,-106.931,l
+Mountain Rest|OR,Grant,44.534,-119.043,;SC,Oconee,34.869,-83.153,
+Mountain Rest Baptist Church|SC,Oconee,34.814,-83.130,c
+Mountain Rest Cemetery|NC,Cleveland,35.239,-81.337,g
+Mountain Rest Guard Station|CA,Fresno,37.054,-119.373,
+Mountain Rest Lake|SC,Oconee,34.881,-83.165,l
+Mountain Rest Lake Dam D-1638|SC,Oconee,34.878,-83.163,d
+Mountain Rest School|SC,Oconee,34.843,-83.134,s;TN,Cocke,35.759,-83.211,sx
+Mountain Rest Station|CA,Fresno,37.054,-119.372,
+Mountain Ridge Airport|SC,Greenville,34.961,-82.337,a
+Mountain Ridge Baptist Church|AZ,Maricopa,33.694,-112.204,c
+Mountain Ridge Cemetery|MS,Rankin,32.235,-89.875,g;OH,Jackson,39.032,-82.764,g
+Mountain Ridge Church|MS,Rankin,32.234,-89.875,c;NC,Alexander,35.946,-81.283,c
+Mountain Ridge Community Church|WA,King,47.667,-122.098,c
+Mountain Ridge Country Club|NJ,Essex,40.862,-74.294,
+Mountain Ridge Dairy|WA,Whatcom,48.951,-122.335,
+Mountain Ridge High School|AZ,Maricopa,33.691,-112.205,s;MD,Allegany,39.651,-78.914,s
+Mountain Ridge Intermediate School|WV,Berkeley,39.368,-78.079,s
+Mountain Ridge Lake|NJ,Sussex,41.086,-74.929,l
+Mountain Ridge Middle School|CO,Douglas,39.522,-104.963,s;CO,El Paso,38.965,-104.776,s
+Mountain Ridge RV Park|UT,Garfield,37.650,-112.435,p
+Mountain River Christian Church|NY,Greene,42.216,-73.863,c
+Mountain River Volunteer Fire Department|TX,Palo Pinto,32.704,-98.064,
+Mountain Road Airport|MD,Anne Arundel,39.118,-76.497,a
+Mountain Road Cemetery|ME,Cumberland,43.989,-70.433,g
+Mountain Road Church|NC,Iredell,35.730,-80.939,c;NC,Person,36.393,-78.965,c;OH,Butler,39.371,-84.400,c
+Mountain Road Elementary School|GA,Cherokee,34.139,-84.407,s
+Mountain Road Historic District|VA,Halifax,36.767,-78.935,p
+Mountain Road Park|MD,Harford,39.465,-76.366,p
+Mountain Rose Academy|AZ,Pima,32.325,-111.043,s
+Mountain Run Lake|VA,Culpeper,38.480,-78.066,l
+Mountain Run Number 11 Dam|VA,Culpeper,38.478,-78.068,d
+Mountain Run Number 13 Dam|VA,Culpeper,38.452,-78.040,d
+Mountain Run Number 18 Dam|VA,Culpeper,38.488,-78.005,d
+Mountain Run Number 50 Dam|VA,Culpeper,38.463,-78.038,d
+Mountain Run Number 8a Dam|VA,Culpeper,38.482,-78.080,d
+Mountain Run School|WV,Preston,39.446,-79.600,sx
+Mountain Run Shopping Center|NM,Bernalillo,35.151,-106.539,
+Mountain Sanitarium|NC,Henderson,35.397,-82.487,hx
+Mountain School|AL,Clay,33.122,-85.746,sx;CA,Lake,38.912,-122.766,s;CA,Shasta,40.794,-121.897,;CA,Sonoma,38.301,-122.599,sx;CA,Yolo,38.682,-122.068,sx;NC,Granville,36.395,-78.555,s;NC,Person,36.268,-78.910,sx;NH,Merrimack,43.174,-71.336,sx;NM,Los Alamos,35.898,-106.323,s;PA,Bedford,40.072,-78.242,sx;PA,Berks,40.650,-75.882,s;PA,Blair,40.691,-78.308,s;PA,Luzerne,41.078,-75.971,s;PA,Luzerne,41.276,-75.957,s;PA,Luzerne,41.362,-75.876,s;PA,Lycoming,41.198,-76.847,sx;PA,Lycoming,41.522,-77.101,sx;PA,Monroe,41.018,-75.368,s;PA,Somerset,39.780,-78.852,s;SD,Spink,44.909,-98.696,s;VA,Franklin,36.810,-79.751,sx;VA,Henry,36.589,-79.918,sx;VA,Scott,36.760,-82.790,s;WI,Marinette,45.770,-88.035,sx;WV,Fayette,37.919,-80.789,sx
+Mountain School Highland Campus|AZ,Coconino,35.201,-111.636,s
+Mountain School at Winhall|VT,Bennington,43.146,-72.890,s
+Mountain Scott Tribal Cemetery|OK,Comanche,34.777,-98.500,g
+Mountain Shadow Cemetery|CA,Tuolumne,37.989,-120.369,g
+Mountain Shadow Lake|PA,Columbia,40.968,-76.242,l
+Mountain Shadow Lake Dam|PA,Columbia,40.800,-76.248,d
+Mountain Shadows Community Center|NV,Clark,36.211,-115.293,
+Mountain Shadows Elementary School|AZ,Maricopa,33.664,-112.159,s;UT,Salt Lake,40.623,-112.016,s
+Mountain Shadows Golf Club|AZ,Maricopa,33.527,-111.963,
+Mountain Shadows Golf Course|CA,Sonoma,38.360,-122.700,
+Mountain Shadows Middle School|CA,Riverside,33.831,-117.128,s;CA,Sonoma,38.338,-122.701,s
+Mountain Shadows Montessori School|CO,Boulder,40.050,-105.205,s
+Mountain Shadows Plaza Shopping Center|CA,San Bernardino,34.135,-117.208,
+Mountain Shadows Presbyterian Church|AZ,Pima,32.464,-110.925,c
+Mountain Shadows Ranch|CA,San Diego,32.738,-116.816,
+Mountain Shadows Recreational Vehicle Resort|CA,Riverside,33.728,-117.017,
+Mountain Shadows Retail Center|NM,Bernalillo,35.140,-106.585,
+Mountain Shadows Shopping Center|UT,Utah,40.296,-111.695,
+Mountain Shaw|NH,Carroll,44.136,-71.066,m
+Mountain Shaw Trail|NH,Carroll,44.159,-71.075,t
+Mountain Sheep Dam|OR,Wallowa,45.315,-117.104,d
+Mountain Sheep Lake|WY,Sublette,42.665,-109.094,l
+Mountain Sheep Mine|WA,Okanogan,48.942,-119.703,n
+Mountain Sheep Pass|UT,Duchesne,40.464,-110.517,w
+Mountain Sheep Point|CO,Dolores,37.796,-108.821,
+Mountain Shoals Plantation|SC,Spartanburg,34.653,-81.965,
+Mountain Side|MT,Gallatin,45.648,-110.869,x
+Mountain Side School|MO,Douglas,37.058,-92.667,s
+Mountain Side Tabernacle|WV,Berkeley,39.431,-78.068,c
+Mountain Side Tabernacle Cemetery|WV,Berkeley,39.431,-78.067,g
+Mountain Side Trail|VA,Bath,37.906,-79.786,t;WV,Tucker,39.048,-79.584,t
+Mountain Sink|FL,Walton,30.688,-85.872,l
+Mountain Sky Junior High School|AZ,Maricopa,33.632,-112.082,s
+Mountain Song Foursquare Church|CO,Jefferson,39.636,-105.268,c
+Mountain Spring|CA,San Diego,32.674,-116.109,
+Mountain Spring Baptist Church Cemetery|GA,Troup,32.877,-85.067,g
+Mountain Spring Baptist Church Graveyard|SC,Anderson,34.602,-82.685,g
+Mountain Spring Camp|CA,San Bernardino,34.830,-115.053,
+Mountain Spring Cemetery|AR,Yell,35.161,-93.348,g;GA,Floyd,34.088,-85.373,g
+Mountain Spring Church|AL,Chambers,33.050,-85.592,c;AL,Talladega,33.106,-86.315,c;GA,Floyd,34.099,-85.371,c;SC,Anderson,34.721,-82.530,c;SC,Oconee,34.810,-83.013,c;VA,Pittsylvania,36.792,-79.324,cx
+Mountain Spring Gap|KY,Clay,37.178,-83.704,w
+Mountain Spring House|CA,Plumas,39.714,-121.210,
+Mountain Spring Lake|NY,Warren,43.714,-73.842,l;PA,Monroe,41.013,-75.355,l
+Mountain Spring Mine|CO,Dolores,37.713,-108.025,n
+Mountain Spring Peak|UT,Iron,38.029,-113.605,m
+Mountain Spring Ranch|MT,Gallatin,44.688,-111.254,
+Mountain Spring Reservoir|UT,Garfield,37.996,-112.081,l;WA,Pacific,46.354,-124.013,l
+Mountain Spring Reservoir Dam|WA,Pacific,46.353,-124.013,d
+Mountain Spring School|AL,Lawrence,34.384,-87.365,sx;AR,Independence,35.783,-91.742,sx;AR,Pope,35.406,-93.210,sx;KY,Estill,37.738,-83.805,s
+Mountain Spring Tanks|AZ,Coconino,35.236,-112.220,l
+Mountain Springs|PA,Luzerne,41.349,-76.209,
+Mountain Springs Baptist Church|AL,Colbert,34.636,-87.904,c;SC,Anderson,34.601,-82.684,c
+Mountain Springs Baptist Church Graveyard|SC,Anderson,34.722,-82.533,g;SC,Oconee,34.810,-83.013,g
+Mountain Springs Camping Resort|PA,Berks,40.530,-76.100,
+Mountain Springs Cemeteries|AL,Lee,32.648,-85.231,g
+Mountain Springs Cemetery|AL,Chambers,33.050,-85.592,g;AL,Cherokee,34.040,-85.630,g;AL,Chilton,32.902,-86.602,g;AR,Lonoke,35.027,-92.071,g;AR,Newton,36.067,-93.366,g;GA,Floyd,34.332,-85.222,g;GA,Jones,32.856,-83.503,g
+Mountain Springs Church|AL,Lawrence,34.371,-87.365,c;AL,Lee,32.645,-85.229,c;AR,Madison,36.070,-93.910,c;AR,Newton,36.073,-93.367,c;GA,Floyd,34.331,-85.221,c;GA,Jones,32.856,-83.505,c;GA,Troup,32.877,-85.068,c;NC,Granville,36.257,-78.727,c;NC,Union,34.912,-80.468,c;TN,Polk,35.030,-84.727,c;TN,Polk,35.030,-84.728,c
+Mountain Springs Community Church|UT,Salt Lake,40.621,-111.844,c
+Mountain Springs County Park|CA,San Diego,32.675,-116.108,p
+Mountain Springs Dam|PA,Monroe,41.010,-75.360,d
+Mountain Springs Heliport|PA,Potter,41.770,-78.011,a
+Mountain Springs Lake|NJ,Passaic,41.038,-74.382,l
+Mountain Springs Methodist Church|AL,Cherokee,34.039,-85.629,c;AL,Chilton,32.903,-86.603,c
+Mountain Springs Mine|NV,Lander,40.318,-117.044,n
+Mountain Springs Mining Area|NV,Lander,40.314,-117.040,n
+Mountain Springs Ranch|WY,Sublette,42.812,-109.592,
+Mountain Springs Ranch Dam|OR,Polk,45.001,-123.513,d
+Mountain Springs Ranch Reservoir|OR,Polk,45.001,-123.513,l
+Mountain Springs School|AR,Newton,36.073,-93.367,sx;AR,Stone,35.854,-91.872,sx;AR,Yell,35.157,-93.347,sx;SC,Anderson,34.602,-82.686,s
+Mountain Springs Station|NV,White Pine,40.015,-115.339,x
+Mountain Springs Summit|CA,San Bernardino,34.830,-115.051,w;NV,Clark,36.017,-115.504,w
+Mountain Springs Volunteer Fire Station 1|AR,Lonoke,35.035,-92.073,
+Mountain Springs Volunteer Fire Station 2|AR,Lonoke,35.055,-92.046,
+Mountain Spur|TN,Polk,35.174,-84.303,
+Mountain Square Shopping Center|CA,San Bernardino,34.089,-117.671,
+Mountain Squaw Mine|CO,Boulder,40.073,-105.507,n
+Mountain Star Junior High School|AL,Franklin,34.540,-87.654,sx
+Mountain State Academy|WV,Doddridge,39.392,-80.635,s
+Mountain State Christian Academy|WV,Nicholas,38.280,-80.857,s
+Mountain State Christian School|WV,Cabell,38.414,-82.071,s
+Mountain State College|WV,Wood,39.274,-81.549,s
+Mountain State High School|WV,Greenbrier,37.733,-80.631,sx
+Mountain State Memorial Gardens|WV,Randolph,38.985,-79.835,g
+Mountain State Memorial Hospital|WV,Kanawha,38.344,-81.630,hx
+Mountain State University|WV,Raleigh,37.776,-81.184,s
+Mountain States Baptist College|MT,Cascade,47.508,-111.292,s
+Mountain States Cattle Company|NM,Santa Fe,35.076,-105.986,
+Mountain States Childrens Home|CO,Boulder,40.241,-105.102,
+Mountain Station|NJ,Essex,40.755,-74.253,
+Mountain Station Cemetery|OK,Latimer,34.837,-95.424,g
+Mountain Street Reservoir|MA,Hampshire,42.405,-72.670,l
+Mountain Supply Number 1 Dam|CO,Larimer,40.910,-105.047,d
+Mountain Supply Number 18 Dam|CO,Larimer,40.630,-104.944,d
+Mountain Supply Number 6 Dam|CO,Larimer,40.742,-105.097,d
+Mountain Supply Number 7 Dam|CO,Larimer,40.767,-105.052,d
+Mountain Supply Number 8 Dam|CO,Larimer,40.708,-105.061,d
+Mountain Supply Number 9 Dam|CO,Larimer,40.678,-105.071,d
+Mountain Supply Reservoir Number 1|CO,Larimer,40.910,-105.047,l
+Mountain Supply Reservoir Number 8|CO,Larimer,40.709,-105.062,l
+Mountain Supply Reservoir Number 9|CO,Larimer,40.679,-105.074,l
+Mountain Susan|TX,Tom Green,31.181,-100.473,m
+Mountain Swamp|NY,Lewis,44.009,-75.297,q
+Mountain Talc Mine|MT,Madison,45.075,-111.730,n
+Mountain Tank|AZ,Coconino,35.260,-112.282,l;NM,Catron,33.645,-108.106,l;NM,Chaves,33.671,-103.954,l;NM,Doña Ana,32.578,-106.531,l;NM,Otero,32.041,-105.925,l;NM,Sierra,32.790,-107.220,l;NM,Sierra,32.804,-107.190,l;NM,Socorro,34.156,-106.610,l;TX,Sterling,32.024,-100.925,l
+Mountain Tanks|NM,Socorro,33.501,-106.496,l
+Mountain Tea School|WV,Wetzel,39.620,-80.725,sx
+Mountain Terrace Baptist Church|TN,Shelby,35.233,-89.983,c
+Mountain Terrace Church of Christ|TN,Shelby,35.199,-89.984,c
+Mountain Theater|CA,Marin,37.912,-122.609,
+Mountain Thingvalla Fire Station|ND,Pembina,48.686,-97.866,
+Mountain Top|CA,Calaveras,37.962,-120.574,m;KY,Bullitt,37.923,-85.784,m
+Mountain Top Airport|NY,Delaware,42.487,-74.781,a;PA,Centre,41.033,-78.050,ax;PA,Susquehanna,41.816,-75.530,a
+Mountain Top Chapel|KY,Carter,38.283,-83.124,c
+Mountain Top Christian Academy|WI,Dodge,43.443,-88.593,s
+Mountain Top Christian Church|MI,Macomb,42.720,-82.962,c;VA,Richmond (city),37.502,-77.467,c
+Mountain Top Church|AR,Franklin,35.582,-93.760,c;TX,Eastland,32.226,-98.950,c;VA,Nelson,37.882,-79.016,c
+Mountain Top Club|VT,Rutland,43.730,-72.938,
+Mountain Top Fire Company 13|PA,Centre,40.813,-78.232,
+Mountain Top Fire Company 13 Ambulance Substation|PA,Clearfield,40.852,-78.268,
+Mountain Top Gem Mine|NC,Macon,35.275,-83.288,n
+Mountain Top Golf Course|NY,Chenango,42.686,-75.436,
+Mountain Top Greenhouses|NY,Tioga,42.087,-76.365,
+Mountain Top Mine|CA,Shasta,40.587,-122.451,n;CO,Ouray,37.973,-107.778,n;NV,Clark,35.800,-115.452,n
+Mountain Top Orchard|NJ,Hunterdon,40.745,-74.913,
+Mountain Top Preschool|NJ,Somerset,40.622,-74.533,s
+Mountain Top Railroad Station|KY,Wolfe,37.786,-83.656,x
+Mountain Top School|OR,Yamhill,45.381,-123.043,sx;WV,Grant,39.104,-79.196,sx
+Mountain Top Trail|CA,Marin,37.919,-122.608,t;VA,Bath,37.908,-79.781,t;VA,Bath,37.990,-79.848,t
+Mountain Trail|CA,Sonoma,38.345,-122.560,t;VA,Grayson,36.766,-81.108,t
+Mountain Trail Memorial Cemetery|WV,Nicholas,38.315,-80.614,g
+Mountain Trail Middle School|AZ,Maricopa,33.693,-112.033,s
+Mountain Trails Campground|VT,Windsor,43.912,-72.811,
+Mountain Trails Park|MT,Flathead,48.425,-114.339,p
+Mountain Tree Farm Center|WA,King,47.433,-121.767,
+Mountain Tree Historic Site|ID,Kootenai,47.619,-116.519,
+Mountain Tunnel|UT,Sanpete,39.455,-111.317,v
+Mountain Union Cemetery|MS,Monroe,33.739,-88.625,g
+Mountain United Methodist|NM,Bernalillo,35.058,-106.383,c
+Mountain Vale Memory Gardens|CO,Fremont,38.415,-105.207,g
+Mountain Vale Ranch|CA,San Diego,33.105,-116.604,
+Mountain Vale School|VA,Pittsylvania,36.812,-79.638,sx
+Mountain Valley|VA,Henry,36.783,-79.703,
+Mountain Valley Airport|CA,Kern,35.101,-118.422,a
+Mountain Valley Baptist Chapel|UT,Wasatch,40.507,-111.415,c
+Mountain Valley Baptist Church|AR,Garland,34.625,-93.064,c;CO,Montrose,38.609,-107.980,c
+Mountain Valley Baptist Church Cemetery|NC,Henderson,35.215,-82.493,g
+Mountain Valley Cemetery|AR,Garland,34.625,-93.063,g;MO,Wright,37.191,-92.338,g;NM,Santa Fe,35.075,-106.243,g;WV,Mason,38.705,-82.078,g
+Mountain Valley Church|AR,Garland,34.625,-93.052,c;AR,Hot Spring,34.364,-92.972,c;AZ,Maricopa,33.648,-111.900,c;CO,Alamosa,37.469,-105.865,c;CO,Jefferson,39.661,-105.130,c;MO,Wright,37.189,-92.351,c;NC,Buncombe,35.755,-82.434,c;NC,Henderson,35.219,-82.496,c;NC,Wilkes,36.335,-81.225,c;TN,Greene,36.226,-83.101,c;TN,Greene,36.293,-82.891,c;VA,Alleghany,37.695,-79.983,c;VA,Henry,36.773,-79.701,c;VA,Henry,36.780,-79.676,c;VA,Rockingham,38.524,-78.715,c;WV,Mason,38.705,-82.078,c;WV,Raleigh,37.594,-81.194,c
+Mountain Valley Church of God|AZ,Yavapai,34.614,-112.323,c;UT,Weber,41.259,-111.960,c
+Mountain Valley Dam Number 1|TX,Johnson,32.492,-97.359,d
+Mountain Valley Dam Number 2|TX,Johnson,32.485,-97.359,d
+Mountain Valley Elementary School|TX,Comal,29.851,-98.168,sx
+Mountain Valley Fellowship Church|MT,Flathead,48.080,-114.224,c
+Mountain Valley High School|ME,Oxford,44.564,-70.559,s
+Mountain Valley Intermediate School|TX,Comal,29.851,-98.167,sx
+Mountain Valley Lake|PA,Westmoreland,40.309,-79.587,l
+Mountain Valley Lake Number 1|TX,Johnson,32.490,-97.365,l
+Mountain Valley Lake Number 1 Dam|TX,Johnson,32.490,-97.365,d
+Mountain Valley Lake Number 2 Dam|TX,Johnson,32.485,-97.359,d
+Mountain Valley Mall Shopping Center|NH,Carroll,44.019,-71.111,
+Mountain Valley Mennonite Church|AZ,Cochise,31.969,-109.759,c
+Mountain Valley Middle School|ME,Oxford,44.555,-70.527,s
+Mountain Valley Mine|AL,Walker,33.747,-87.396,n
+Mountain Valley Park|TX,Dallas,32.737,-96.931,p
+Mountain Valley Regional Rehabilitation Hospital|AZ,Yavapai,34.596,-112.329,;AZ,Yavapai,34.596,-112.329,h
+Mountain Valley Reservoir Number 1|TX,Johnson,32.492,-97.359,l
+Mountain Valley Reservoir Number 2|TX,Johnson,32.484,-97.359,l
+Mountain Valley School|AR,Hot Spring,34.364,-92.972,sx;AR,Montgomery,34.525,-93.701,sx;CO,Saguache,38.084,-106.137,s;MO,Wright,37.208,-92.333,s;NC,Wilkes,36.242,-81.218,sx;VA,Alleghany,37.695,-79.983,sx;VA,Bedford,37.447,-79.439,sx;WA,Grant,47.242,-119.856,s;WV,Grant,39.272,-79.124,sx
+Mountain Valley Volunteer Fire Department|CA,Fresno,36.689,-119.119,
+Mountain Valley Volunteer Fire and Rescue Department|NC,Macon,35.234,-83.349,
+Mountain Valley Volunteer Fire and Rescue Department Substation|NC,Macon,35.258,-83.317,
+Mountain View|AL,Blount,33.916,-86.356,;NC,Warren,36.366,-78.002,x;NM,Santa Fe,35.240,-106.205,n;NV,Nye,38.505,-116.409,;PA,Bucks,40.265,-75.108,;VA,Petersburg (city),37.230,-77.418,;VA,Stafford,38.422,-77.477,;WA,Clark,45.725,-122.434,;WA,Skagit,48.406,-122.262,;WV,Logan,37.650,-81.995,
+Mountain View - Gotebo Elementary School|OK,Kiowa,35.097,-98.748,s
+Mountain View - Gotebo High School|OK,Kiowa,35.097,-98.744,s
+Mountain View Academy|CA,Santa Clara,37.394,-122.085,s
+Mountain View Access Point|GA,Hall,34.254,-83.947,
+Mountain View Adult Education Center|CA,Santa Clara,37.397,-122.059,s
+Mountain View Aerodrome|NC,Rockingham,36.339,-79.824,a
+Mountain View Air Park|OR,Jackson,42.508,-122.818,ax
+Mountain View Airpark|NY,Clinton,44.669,-73.546,a
+Mountain View Airport|ME,Cumberland,44.140,-70.627,ax;MO,Howell,36.993,-91.706,a;NY,Washington,43.343,-73.479,a
+Mountain View Alpha Beta Shopping Center|CA,Santa Clara,37.411,-122.093,
+Mountain View Ambulance|UT,Tooele,40.528,-112.298,
+Mountain View Assembly of God Church|AZ,Cochise,31.555,-110.248,c;AZ,Pima,32.495,-110.923,c;NM,Otero,32.900,-105.960,c;NM,San Miguel,35.594,-105.217,c;NV,Clark,36.173,-115.093,c
+Mountain View Baptist Camp|KY,Wayne,36.686,-84.904,
+Mountain View Baptist Cemetery|GA,Hall,34.254,-83.886,g
+Mountain View Baptist Church|AL,Cullman,34.091,-86.920,c;AL,Jackson,34.851,-86.146,c;AL,Jefferson,33.652,-86.637,c;AL,Madison,34.730,-86.564,c;AL,Talladega,33.241,-86.343,c;AZ,Coconino,35.222,-111.611,c;AZ,Maricopa,33.496,-111.995,c;CA,Los Angeles,34.273,-118.340,c;CA,San Bernardino,34.468,-117.334,c;CO,Denver,39.712,-105.038,c;GA,Chattooga,34.549,-85.277,c;GA,Walker,34.906,-85.331,c;MS,Hinds,32.254,-90.401,c;MT,Flathead,48.196,-114.313,c;MT,Missoula,46.894,-114.118,c;NC,Alleghany,36.453,-80.975,c;NC,Davidson,35.645,-80.225,c;NC,Stokes,36.310,-80.304,c;NC,Surry,36.520,-80.864,c;NC,Watauga,36.222,-81.719,c;NC,Yadkin,36.132,-80.802,c;NM,Bernalillo,35.079,-106.648,c;NM,Chaves,33.394,-104.523,c;NM,Otero,32.900,-105.960,c;NV,Clark,36.263,-115.270,c;OK,Beaver,36.602,-100.379,c;SC,Pickens,34.858,-82.808,c;SC,Spartanburg,35.084,-81.929,c;TN,Anderson,36.211,-84.185,c;TN,Hamilton,35.277,-85.169,c;TN,Scott,36.382,-84.586,c;TX,Bell,31.052,-97.646,c;TX,Bexar,29.466,-98.521,c;TX,El Paso,31.870,-106.425,c;WA,Snohomish,48.251,-121.608,c
+Mountain View Baptist Church Cemetery|NC,Henderson,35.230,-82.429,g;NC,Rutherford,35.332,-81.959,g;SC,Spartanburg,35.046,-81.815,g
+Mountain View Baptist Church Graveyard|SC,Pickens,34.858,-82.808,g;SC,York,35.098,-81.392,g
+Mountain View Beach|WA,Island,48.133,-122.445,
+Mountain View Berry Farms|SC,Spartanburg,35.160,-82.173,
+Mountain View Bible Camp|MD,Carroll,39.701,-76.919,
+Mountain View Bible Church|CO,Delta,38.781,-107.782,c;MT,Lewis and Clark,46.583,-111.992,c
+Mountain View Burial Park|VA,Franklin,37.065,-79.936,g
+Mountain View Business Park|UT,Salt Lake,40.592,-111.969,
+Mountain View Camp|AL,Etowah,34.123,-85.850,
+Mountain View Campground|CA,Plumas,40.192,-121.110,;ID,Boise,44.079,-115.604,;ID,Custer,44.157,-114.912,;UT,Box Elder,41.499,-111.943,
+Mountain View Camps|ME,Franklin,44.943,-70.753,
+Mountain View Care Center|AZ,Pima,32.351,-110.993,;MT,Gallatin,45.682,-111.037,h
+Mountain View Cemetery|AL,Franklin,34.356,-87.685,g;AR,Carroll,36.277,-93.398,g;AR,Franklin,35.533,-93.809,g;AR,Marion,36.275,-92.644,g;AR,Sebastian,35.213,-94.411,g;AR,Van Buren,35.656,-92.473,g;AZ,Coconino,35.247,-112.205,g;AZ,Mohave,35.201,-114.035,g;AZ,Pinal,32.834,-111.734,g;CA,Alameda,37.833,-122.239,g;CA,Fresno,36.750,-119.827,g;CA,Imperial,32.715,-115.501,g;CA,Lassen,41.133,-121.120,g;CA,Riverside,33.944,-116.981,g;CA,San Bernardino,34.139,-117.276,g;CA,Sierra,39.671,-120.247,g;CA,Tuolumne,37.991,-120.370,g;CO,Boulder,40.039,-105.251,g;CO,Boulder,40.180,-105.105,g;CO,Elbert,38.984,-103.905,g;CO,Las Animas,37.030,-103.891,g;CO,Otero,38.090,-103.877,g;CO,Pueblo,38.243,-104.638,g;CO,Weld,40.074,-104.659,g;CO,Weld,40.725,-104.783,g;CT,Fairfield,41.480,-73.496,g;CT,Hartford,41.833,-72.742,g;CT,Litchfield,42.015,-73.338,g;GA,Banks,34.477,-83.508,g;GA,Floyd,34.179,-85.275,g;GA,Pike,33.000,-84.390,g;ID,Ada,43.619,-116.285,g;ID,Bannock,42.854,-112.427,g;ID,Benewah,47.106,-116.795,g;ID,Camas,43.413,-114.790,g;ID,Elmore,43.137,-115.679,g;ID,Kootenai,47.948,-116.721,g;ID,Shoshone,47.466,-115.790,g;MA,Berkshire,42.353,-73.247,g;MA,Franklin,42.457,-72.344,g;MA,Worcester,42.300,-71.716,g;MD,Carroll,39.564,-77.179,g;MD,Carroll,39.720,-77.210,g;MD,Frederick,39.710,-77.335,g;MD,Howard,39.315,-76.937,g;MD,Washington,39.461,-77.742,g;ME,Androscoggin,44.056,-70.273,g;ME,Cumberland,43.992,-70.528,g;ME,Franklin,44.727,-70.498,g;ME,Hancock,44.396,-68.333,g;ME,Hancock,44.444,-68.628,g;ME,Knox,44.216,-69.073,g;MI,Houghton,47.080,-88.650,g;MO,Bollinger,37.416,-89.974,g;MO,Howell,36.997,-91.690,g;MO,Iron,37.285,-90.626,g;MT,Beaverhead,45.214,-112.603,g;MT,Carbon,45.259,-108.893,g;MT,Park,45.662,-110.589,g;MT,Silver Bow,45.962,-112.506,g;MT,Stillwater,45.642,-109.273,g;MT,Sweet Grass,45.824,-109.967,g;MT,Toole,48.503,-111.869,g;NC,Alleghany,36.453,-80.975,g;NC,Yadkin,36.132,-80.803,g;ND,Bottineau,48.901,-100.675,g;NJ,Hunterdon,40.683,-74.844,g;NM,Colfax,36.669,-104.011,g;NM,Hidalgo,32.364,-108.716,g;NM,Luna,32.268,-107.721,g;NM,Mora,36.102,-104.670,g;NM,Torrance,34.998,-106.064,g;NV,Washoe,39.524,-119.843,g;NY,Broome,42.060,-75.722,g;NY,Columbia,42.399,-73.525,g;NY,Essex,44.343,-73.769,g;NY,Franklin,44.421,-74.162,g;NY,Ulster,42.077,-73.959,g;OK,Beaver,36.602,-100.379,g;OK,Comanche,34.797,-98.172,g;OK,Kiowa,35.110,-98.760,g;OK,Le Flore,34.923,-94.710,g;OR,Clackamas,45.342,-122.590,g;OR,Jackson,42.185,-122.683,g;OR,Jackson,42.187,-122.682,g;OR,Marion,44.926,-122.651,g;OR,Multnomah,45.519,-122.297,g;OR,Multnomah,45.519,-122.394,g;OR,Washington,45.694,-122.959,g;PA,Luzerne,40.961,-76.003,g;PA,Luzerne,41.413,-75.835,g;SC,Anderson,34.306,-82.753,g;SC,Cherokee,35.117,-81.528,g;SC,Greenville,34.945,-82.229,g;SC,Oconee,34.689,-82.956,g;SD,Pennington,43.884,-103.415,g;SD,Pennington,44.066,-103.259,g;TN,Anderson,36.210,-84.185,g;TN,Bedford,35.514,-86.416,g;TN,Greene,36.110,-82.700,g;TN,Hardin,35.334,-88.104,g;TN,Jefferson,36.082,-83.418,g;TN,Knox,36.088,-83.840,g;TN,Sevier,35.804,-83.625,g;TN,Sullivan,36.443,-82.268,g;TX,Kerr,30.055,-99.133,g;UT,Beaver,38.281,-112.631,g;UT,Carbon,39.687,-110.845,g;UT,Piute,38.452,-112.216,g;UT,San Juan,37.800,-109.109,g;UT,Weber,41.308,-111.815,g;VA,Alleghany,37.814,-79.814,g;VA,Augusta,38.174,-78.866,g;VA,Bristol (city),36.608,-82.160,g;VA,Henry,36.571,-79.870,g;VA,Patrick,36.613,-80.583,g;VA,Patrick,36.767,-80.360,g;VA,Pulaski,37.088,-80.621,g;VA,Smyth,36.762,-81.663,g;VA,Wythe,36.890,-81.282,g;VA,Wythe,37.024,-81.078,g;VT,Addison,43.804,-73.268,g;VT,Chittenden,44.506,-73.056,g;VT,Lamoille,44.558,-72.628,g;VT,Lamoille,44.698,-72.768,g;VT,Orange,43.967,-72.745,g;VT,Rutland,43.377,-73.226,g;VT,Washington,44.247,-72.774,g;VT,Windham,42.960,-72.888,g;WA,Asotin,46.034,-117.356,g;WA,Chelan,47.555,-120.678,g;WA,Clark,45.902,-122.551,g;WA,King,47.306,-122.260,g;WA,Lewis,46.729,-122.986,g;WA,Lincoln,47.644,-118.174,g;WA,Stevens,48.552,-117.887,g;WA,Walla Walla,46.044,-118.328,g;WV,Barbour,38.971,-79.940,g;WV,Berkeley,39.332,-78.015,g;WV,Monroe,37.499,-80.637,g;WV,Monroe,37.604,-80.270,g;WV,Pocahontas,38.214,-80.079,g;WY,Carbon,41.226,-106.740,g;WY,Fremont,43.036,-108.437,g;WY,Sweetwater,41.751,-108.958,g
+Mountain View Cemetery and Mausoleum|CA,Los Angeles,34.185,-118.144,g;CA,Los Angeles,34.186,-118.148,g
+Mountain View Chapel|PA,Berks,40.257,-75.713,c
+Mountain View Chinese Christian Church|CA,Santa Clara,37.390,-122.086,c
+Mountain View Christian Academy|VA,Frederick,39.115,-78.204,s;VT,Rutland,43.357,-73.054,s
+Mountain View Christian Center|WA,Clark,45.809,-122.643,
+Mountain View Christian Church|AZ,Maricopa,33.502,-112.019,c;NM,Doña Ana,32.312,-106.778,c
+Mountain View Christian Church of the Nazarene|WA,Thurston,46.987,-122.920,c
+Mountain View Christian Preschool and Kindergarten|CA,San Bernardino,34.093,-117.427,s
+Mountain View Christian Reformed Church|WA,Whatcom,48.883,-122.494,c
+Mountain View Christian School|AZ,Cochise,31.368,-109.524,s;CA,Fresno,36.824,-119.767,s;CA,San Bernardino,34.156,-117.241,s;GA,DeKalb,33.781,-84.243,s;NV,Clark,36.174,-115.091,s;WA,Clallam,48.102,-123.096,s;WV,Fayette,37.938,-81.156,s
+Mountain View Church|AL,Blount,33.850,-86.901,c;AL,Bullock,31.934,-85.767,c;AL,Bullock,31.949,-85.777,cx;AL,Calhoun,33.641,-85.869,c;AL,Calhoun,33.935,-85.848,c;AL,Cleburne,33.534,-85.428,c;AL,DeKalb,34.463,-85.785,c;AL,DeKalb,34.534,-85.763,c;AL,DeKalb,34.637,-85.637,cx;AL,Franklin,34.356,-87.686,c;AL,Jackson,34.902,-85.630,c;AL,Marion,34.282,-87.937,c;AL,Morgan,34.371,-86.771,c;AL,Shelby,33.225,-86.562,c;AR,Baxter,36.187,-92.449,c;AR,Conway,35.443,-92.560,c;AR,Crawford,35.558,-94.221,c;AR,Madison,36.275,-93.844,c;AR,Newton,35.938,-93.399,c;AR,Saline,34.553,-92.668,c;AR,Van Buren,35.645,-92.460,c;AR,Washington,36.065,-94.398,c;GA,Banks,34.477,-83.508,c;GA,Cobb,33.941,-84.664,c;GA,DeKalb,33.764,-84.203,c;GA,Fannin,34.978,-84.435,c;GA,Floyd,34.185,-85.299,c;GA,Hall,34.254,-83.886,c;GA,Haralson,33.891,-85.149,c;GA,Murray,34.721,-84.726,c;GA,Pike,33.000,-84.390,c;IN,Jackson,38.912,-86.193,c;KY,Pike,37.381,-82.297,c;MO,Madison,37.461,-90.227,c;MO,Miller,38.153,-92.374,c;MO,Miller,38.161,-92.373,c;NC,Ashe,36.417,-81.696,c;NC,Ashe,36.556,-81.658,c;NC,Buncombe,35.685,-82.664,c;NC,Burke,35.678,-81.844,c;NC,Catawba,35.558,-81.084,c;NC,Catawba,35.642,-81.356,c;NC,Gaston,35.320,-81.139,c;NC,Henderson,35.230,-82.430,c;NC,Henderson,35.337,-82.455,c;NC,Iredell,35.960,-80.974,c;NC,Mitchell,36.057,-82.235,c;NC,Polk,35.353,-82.234,c;NC,Rutherford,35.332,-81.959,c;NC,Watauga,36.181,-81.476,c;NC,Wilkes,36.112,-80.982,c;NC,Wilkes,36.250,-81.115,c;NV,Clark,36.152,-115.224,c;OK,Caddo,35.357,-98.236,c;OK,Delaware,36.245,-94.852,c;OK,Garvin,34.637,-97.536,c;OK,Greer,34.740,-99.476,c;OK,Le Flore,34.923,-94.709,c;OK,Muskogee,35.726,-95.447,c;PA,Somerset,39.765,-79.096,c;SC,Greenville,35.032,-82.358,c;SC,Oconee,34.871,-82.973,c;SC,York,35.098,-81.392,c;TN,Bledsoe,35.690,-84.998,cx;TN,Blount,35.683,-83.967,c;TN,Cumberland,35.985,-85.060,c;TN,Grainger,36.358,-83.336,c;TN,Greene,36.063,-82.798,c;TN,Greene,36.110,-82.700,c;TN,Hamilton,35.171,-85.316,c;TN,Hardin,35.334,-88.104,c;TN,Hawkins,36.535,-82.685,c;TN,Jefferson,36.082,-83.419,c;TN,Johnson,36.280,-81.930,c;TN,Knox,35.925,-83.921,c;TN,Polk,35.226,-84.566,c;TN,Rhea,35.483,-85.033,cx;TN,Roane,35.841,-84.722,c;TN,Sevier,35.803,-83.625,c;TN,Sullivan,36.538,-82.497,c;TN,Washington,36.303,-82.403,c;VA,Augusta,37.922,-78.988,c;VA,Buchanan,37.058,-82.062,c;VA,Floyd,37.068,-80.254,c;VA,Franklin,36.996,-80.077,c;VA,Frederick,39.114,-78.408,c;VA,Grayson,36.592,-81.192,c;VA,Greene,38.260,-78.405,c;VA,King George,38.322,-77.315,c;VA,Lee,36.639,-83.501,c;VA,Montgomery,37.257,-80.447,c;VA,Page,38.756,-78.359,c;VA,Patrick,36.558,-80.460,c;VA,Patrick,36.613,-80.582,c;VA,Patrick,36.675,-80.127,cx;VA,Patrick,36.768,-80.359,c;VA,Roanoke,37.396,-80.078,c;VA,Rockbridge,37.805,-79.344,c;VA,Russell,36.813,-82.335,c;VA,Smyth,36.761,-81.663,c;VA,Smyth,36.882,-81.677,c;VA,Tazewell,37.116,-81.500,c;VA,Washington,36.766,-81.904,c;VA,Wise,36.959,-82.512,c;WV,Berkeley,39.332,-78.015,c;WV,Hardy,38.913,-78.797,c;WV,Preston,39.361,-79.731,c;WV,Summers,37.785,-80.850,c
+Mountain View Church Cemetery|VA,Washington,36.659,-81.968,g
+Mountain View Church of Christ|CA,San Bernardino,34.124,-117.288,c;TX,Dallas,32.720,-96.887,c
+Mountain View Church of Christ Cemetery|TN,Blount,35.637,-84.000,g
+Mountain View Church of God|TX,Dallas,32.718,-96.916,c;VA,Lynchburg (city),37.383,-79.141,c
+Mountain View Church of God Cemetery|GA,Bartow,34.104,-84.850,g
+Mountain View Church of God of Prophecy|CO,Adams,39.821,-105.000,c
+Mountain View Civic Center|CA,Santa Clara,37.390,-122.082,
+Mountain View Claim|NM,Catron,33.283,-108.734,n
+Mountain View Claims|CO,San Juan,37.846,-107.728,n
+Mountain View Clinic|MT,Meagher,46.548,-110.904,h
+Mountain View College|TX,Dallas,32.728,-96.906,s
+Mountain View College Police Department|TX,Dallas,32.726,-96.903,
+Mountain View Community Baptist Church|TX,Dallas,32.745,-96.921,c
+Mountain View Community Center|AZ,Maricopa,33.572,-111.896,;AZ,Maricopa,33.648,-112.059,
+Mountain View Community Church|WV,Mercer,37.400,-80.930,c
+Mountain View Community Hall|CO,Fremont,38.280,-105.068,;WY,Platte,42.075,-105.021,
+Mountain View Community Reformed Church|CO,Denver,39.690,-105.039,c
+Mountain View Community School|VT,Rutland,43.629,-72.982,s
+Mountain View Corral|NV,Washoe,41.290,-119.845,
+Mountain View Correctional Facility|ME,Penobscot,45.092,-69.093,
+Mountain View Correctional Institution|NC,Avery,35.932,-82.002,
+Mountain View Cottages and Campgrounds|VT,Lamoille,44.568,-72.546,
+Mountain View Country Club|AZ,Pinal,32.528,-110.898,;CA,Riverside,33.876,-117.609,;OH,Lake,41.659,-81.246,
+Mountain View Creek Church|NC,Stanly,35.395,-80.134,c
+Mountain View Dairy|CA,Tulare,36.466,-119.248,;NM,Doña Ana,32.162,-106.666,
+Mountain View Dam|ID,Owyhee,42.055,-116.170,d
+Mountain View Dock|TN,Jefferson,35.957,-83.410,
+Mountain View Elementary|MT,Glacier,48.704,-112.592,s;OR,Jackson,42.430,-122.838,s
+Mountain View Elementary School|AR,Stone,35.860,-92.087,s;AZ,Mohave,35.145,-114.566,s;AZ,Santa Cruz,31.506,-111.015,s;AZ,Yavapai,34.603,-112.314,s;CA,Contra Costa,37.969,-121.980,s;CA,Fresno,36.846,-119.756,s;CA,Los Angeles,34.106,-117.731,s;CA,Los Angeles,34.124,-117.916,s;CA,Los Angeles,34.249,-118.272,s;CA,Riverside,33.960,-117.418,s;CA,San Bernardino,34.027,-117.591,s;CA,Stanislaus,37.392,-121.075,s;CA,Ventura,34.258,-118.738,s;CO,Boulder,40.183,-105.116,s;CO,Broomfield,39.923,-105.040,s;CO,Douglas,39.454,-104.728,s;CT,Hartford,41.696,-72.915,s;GA,Cobb,34.034,-84.463,s;GA,Gilmer,34.682,-84.504,s;GA,Meriwether,32.882,-84.647,s;GA,Walker,34.910,-85.320,s;ID,Ada,43.637,-116.270,s;ID,Bannock,42.649,-112.192,s;ID,Cassia,42.518,-113.796,s;NC,Burke,35.753,-81.702,s;NJ,Morris,40.826,-74.702,s;NM,Bernalillo,35.002,-106.664,s;NM,Rio Arriba,36.007,-105.861,s;NV,Clark,36.193,-115.055,s;NV,Elko,40.829,-115.761,s;OR,Benton,44.628,-123.239,s;PA,Franklin,39.880,-77.898,s;PA,Westmoreland,40.296,-79.464,s;SC,Greenville,35.032,-82.354,s;TN,McMinn,35.326,-84.543,s;TX,Bell,31.057,-97.664,s;UT,Box Elder,41.495,-112.006,s;UT,Davis,41.105,-111.928,s;UT,Salt Lake,40.739,-111.930,s;VA,Alleghany,37.801,-79.874,s;VA,Loudoun,39.157,-77.731,s;VA,Prince William,38.837,-77.627,s;VA,Roanoke,37.335,-79.937,s;VA,Rockbridge,37.781,-79.356,s;VA,Rockingham,38.455,-78.916,s;WA,Grant,47.242,-119.856,s;WA,Jefferson,48.115,-122.772,s;WA,Mason,47.227,-123.119,s;WA,Pierce,47.226,-122.272,s;WA,Thurston,47.029,-122.822,s;WA,Whatcom,48.851,-122.606,s;WV,Putnam,38.447,-81.943,s
+Mountain View Elementary Shcool|CA,Tulare,36.311,-119.295,s
+Mountain View Elementary and Middle School|WV,Monroe,37.586,-80.546,s
+Mountain View Estate|VA,Clarke,39.045,-78.081,
+Mountain View Extension Mine|NV,Eureka,39.612,-116.264,n
+Mountain View Farm|NY,Albany,42.589,-74.040,;NY,Greene,42.250,-73.952,;VA,Warren,38.994,-78.327,
+Mountain View Farm Airport|VT,Lamoille,44.517,-72.642,a
+Mountain View Farm Greenhouses|VA,Rockbridge,37.907,-79.415,
+Mountain View Farms|GA,Walker,34.647,-85.430,
+Mountain View Field|NH,Carroll,43.653,-71.150,a
+Mountain View Fire Company|NY,Rensselaer,42.704,-73.649,
+Mountain View Fire Department|WY,Uinta,41.273,-110.336,
+Mountain View Fire Department City Hall Station|AR,Stone,35.869,-92.121,
+Mountain View Fire Department East End Station|AR,Stone,35.857,-92.085,x
+Mountain View Fire Department Station 1|CA,Santa Clara,37.394,-122.083,
+Mountain View Fire Department Station 2|CA,Santa Clara,37.374,-122.078,
+Mountain View Fire Department Station 3|CA,Santa Clara,37.407,-122.095,
+Mountain View Fire Department Station 4|CA,Santa Clara,37.394,-122.060,
+Mountain View Fire Department Station 5|CA,Santa Clara,37.425,-122.077,
+Mountain View Fire Protection District|CA,Stanislaus,37.498,-120.995,
+Mountain View Fire Protection District Station 1 Central|CO,Boulder,40.140,-105.056,
+Mountain View Fire Protection District Station 2|CA,Stanislaus,37.449,-120.924,
+Mountain View Fire Protection District Station 5 Brownsville|CO,Boulder,40.050,-105.098,
+Mountain View Fire Protection District Station 7 Dacono|CO,Weld,40.074,-104.946,
+Mountain View Fire Rescue Station 3 Mead|CO,Weld,40.237,-104.999,
+Mountain View Fire Rescue Station 4 Niwot|CO,Boulder,40.101,-105.154,
+Mountain View Fire Rescue Station 6 Erie|CO,Weld,40.043,-105.038,
+Mountain View Fish Camp|AL,Etowah,34.114,-85.852,
+Mountain View Funeral Home and Cemetery|AZ,Maricopa,33.417,-111.661,g
+Mountain View Golf Club|NH,Coos,44.398,-71.593,
+Mountain View Golf Course|CA,Ventura,34.337,-119.063,;CO,Arapahoe,39.624,-104.908,;NC,Gaston,35.243,-81.284,;NJ,Mercer,40.283,-74.828,;OR,Clackamas,45.423,-122.382,;WV,Webster,38.507,-80.406,
+Mountain View Gotebo Ambulance|OK,Kiowa,35.100,-98.747,
+Mountain View Grammar School|CA,Santa Clara,37.383,-122.077,sx
+Mountain View Greenhouse|VA,Greene,38.257,-78.457,;WA,King,47.764,-122.114,
+Mountain View Guard Station|ID,Custer,43.977,-113.450,
+Mountain View Heliport|CT,Tolland,42.019,-72.483,a
+Mountain View High School|AR,Stone,35.860,-92.085,s;AZ,Maricopa,33.439,-111.772,s;AZ,Pima,32.380,-111.048,s;CA,Kern,35.060,-118.194,s;CA,Los Angeles,34.055,-118.012,s;CA,Orange,33.726,-117.909,s;CA,Riverside,33.796,-116.975,s;CA,Santa Clara,37.361,-122.068,s;CA,Santa Clara,37.388,-122.084,sx;GA,Gwinnett,34.052,-83.953,s;TX,El Paso,31.791,-106.231,s;UT,Utah,40.296,-111.711,s;VA,Fairfax,38.837,-77.425,s;VA,Stafford,38.459,-77.498,s;WA,Clark,45.612,-122.518,s;WY,Uinta,41.269,-110.340,s
+Mountain View High School Baseball Field|TX,El Paso,31.795,-106.162,p
+Mountain View High School Softball Field|TX,El Paso,31.795,-106.158,p
+Mountain View High School Stadium|TX,El Paso,31.796,-106.160,p
+Mountain View Hospital|AL,Etowah,34.072,-86.020,h;CA,San Luis Obispo,35.285,-120.653,h;ID,Bonneville,43.474,-111.988,h;OR,Jefferson,44.638,-121.121,h;UT,Utah,40.044,-111.714,h
+Mountain View Hospital Heliport|OR,Jefferson,44.639,-121.120,a;UT,Utah,40.045,-111.711,a
+Mountain View Industrial Park|GA,Clayton,33.644,-84.393,
+Mountain View Japanese Seventh Day Adventist Church|CA,Santa Clara,37.405,-122.096,c
+Mountain View Junior High School|CA,Riverside,33.951,-116.965,s
+Mountain View Lake|AL,DeKalb,34.235,-85.877,l;AL,Shelby,33.469,-86.536,l;AL,St. Clair,33.753,-86.430,l;ID,Owyhee,42.045,-116.161,l;MT,Stillwater,45.387,-109.901,l;NY,Franklin,44.699,-74.127,l;TN,McMinn,35.323,-84.563,l;VA,Campbell,37.334,-79.188,l
+Mountain View Lakes|CO,Boulder,40.066,-105.073,l
+Mountain View Liberty and Orebin Claims|WY,Hot Springs,43.511,-108.566,n
+Mountain View Los Altos Adult School|CA,Santa Clara,37.398,-122.075,s
+Mountain View Lutheran Church|AZ,Maricopa,33.346,-111.981,c;CO,Adams,39.861,-104.968,c;MT,Cascade,47.533,-111.294,c;NV,Clark,36.220,-115.301,c
+Mountain View Lutheran School|AZ,Pinal,33.396,-111.512,s;NV,Clark,36.219,-115.302,s
+Mountain View Mall|OK,Carter,34.188,-97.144,
+Mountain View Manor|AZ,Yavapai,34.602,-112.459,
+Mountain View Manor Good Samaritan Center|MT,Lincoln,48.876,-115.043,h
+Mountain View Medical Center|MT,Carbon,45.178,-109.252,h
+Mountain View Memorial Cemetery|AL,DeKalb,34.453,-85.797,g;OR,Hood River,45.684,-121.528,g
+Mountain View Memorial Estates|UT,Salt Lake,40.611,-111.804,g
+Mountain View Memorial Gardens|OR,Washington,45.535,-123.140,g
+Mountain View Memorial Nursing Home|MT,Meagher,46.548,-110.904,h
+Mountain View Memorial Park|CA,San Bernardino,34.923,-117.024,g;PA,Fayette,39.857,-79.713,g;WV,Nicholas,38.248,-80.536,g;WY,Laramie,41.216,-104.826,g
+Mountain View Memorial Park Cemetery|SC,Greenville,34.979,-82.455,g
+Mountain View Memory Gardens|KY,Pike,37.605,-82.271,g;WV,Mingo,37.765,-82.332,g
+Mountain View Mennonite Cemetery|PA,Cumberland,40.140,-77.230,g
+Mountain View Mennonite Church Cemetery|PA,Lebanon,40.274,-76.463,g
+Mountain View Methodist Church|VA,Giles,37.289,-80.656,c
+Mountain View Middle School|CA,Kern,35.282,-118.913,s;CA,Riverside,33.930,-117.200,s;CA,Stanislaus,37.492,-120.995,s;ID,Bingham,43.190,-112.333,s;NH,Hillsborough,43.028,-71.549,s;NM,Sandoval,35.321,-106.589,s;OR,Washington,45.479,-122.856,s;OR,Yamhill,45.314,-122.952,s;WA,Kitsap,47.582,-122.612,s;WA,Spokane,47.711,-117.054,s;WY,Uinta,41.269,-110.340,s
+Mountain View Mill|NV,Nye,38.505,-116.409,x
+Mountain View Mine|CA,Mono,37.740,-118.369,n;CA,Nevada,39.372,-120.710,n;CA,Sierra,39.498,-120.802,n;CO,El Paso,38.914,-104.816,n;MT,Deer Lodge,46.185,-113.064,n;MT,Granite,46.823,-113.329,n;MT,Granite,46.823,-113.330,n;MT,Madison,45.517,-112.599,n;MT,Powell,46.474,-112.406,n;MT,Silver Bow,46.025,-112.520,x;NV,Eureka,39.612,-116.263,n;NV,Lincoln,37.904,-114.059,n;NV,Mineral,38.976,-118.924,n;NV,Washoe,40.855,-119.509,n;OR,Baker,44.865,-118.201,n;OR,Josephine,42.075,-123.252,n
+Mountain View Mines|CA,Del Norte,41.910,-124.053,n
+Mountain View Missionary Baptist Church|MI,Wayne,42.414,-83.119,c
+Mountain View Montessori School|NH,Carroll,44.070,-71.143,s;NV,Washoe,39.419,-119.765,s
+Mountain View Municipal Court|CO,Jefferson,39.775,-105.055,
+Mountain View Number 1 Mine|NM,Colfax,36.610,-105.229,n
+Mountain View Number 2 Mine|NM,Colfax,36.644,-105.224,n
+Mountain View Nursing Home|SC,Spartanburg,34.908,-81.888,
+Mountain View Overpass|AZ,Pima,32.007,-110.691,
+Mountain View Park|AR,Faulkner,35.103,-92.417,p;AZ,Coconino,35.209,-111.650,p;AZ,Maricopa,33.424,-112.353,p;AZ,Maricopa,33.570,-111.897,p;AZ,Maricopa,33.577,-112.081,p;CA,Contra Costa,38.002,-122.115,p;CA,Los Angeles,34.055,-118.022,p;CA,Los Angeles,34.158,-118.316,p;CA,Orange,33.629,-117.711,p;CA,Riverside,33.959,-117.408,p;CA,San Bernardino,34.011,-117.667,p;CA,San Diego,32.700,-117.108,p;CA,San Diego,33.129,-117.037,p;CO,Arapahoe,39.699,-104.789,p;MT,Gallatin,45.767,-111.167,p;MT,Lincoln,48.399,-115.538,;NJ,Mercer,40.288,-74.818,p;NM,Bernalillo,35.016,-106.659,p;NV,Clark,35.150,-114.621,p;NV,Clark,36.029,-115.071,p;NV,Clark,36.193,-115.054,p;OR,Crook,44.301,-120.827,p;TX,Dallas,32.726,-96.905,p;TX,El Paso,31.858,-106.424,p;WA,Kittitas,46.988,-120.531,p
+Mountain View Park Cemetery|GA,Cobb,33.954,-84.565,g
+Mountain View Peak|CA,Madera,37.177,-119.610,m;ID,Twin Falls,42.232,-114.309,m
+Mountain View Plaza Shopping Center|CA,San Bernardino,34.050,-117.242,;GA,Bartow,34.152,-84.783,
+Mountain View Police Department|AR,Stone,35.868,-92.118,;CA,Santa Clara,37.396,-122.081,;CO,Jefferson,39.775,-105.055,;MO,Howell,36.996,-91.703,;OK,Kiowa,35.097,-98.747,;WY,Uinta,41.273,-110.336,
+Mountain View Pond|ME,Piscataquis,45.520,-69.690,l;ME,Piscataquis,45.609,-69.175,l
+Mountain View Presbyterian Church|NV,Clark,36.212,-115.282,c;WA,Snohomish,48.087,-122.161,c
+Mountain View Prospect|CA,Inyo,36.781,-118.058,n
+Mountain View Ranch|CA,Santa Cruz,37.056,-121.962,x;NV,Elko,41.025,-115.198,
+Mountain View Ranch Airport|CO,El Paso,39.110,-104.653,a
+Mountain View Recreation Center|AZ,Maricopa,33.572,-112.289,;CA,Santa Clara,37.401,-122.098,p;NC,Burke,35.751,-81.700,p
+Mountain View Recreational Vehicle Park|AZ,Cochise,31.684,-110.354,
+Mountain View Regional Hospital|WY,Natrona,42.841,-106.226,
+Mountain View Regional Medical Center|VA,Norton (city),36.945,-82.625,h
+Mountain View Retirement Village|AZ,Pima,32.350,-110.994,
+Mountain View Road Bridge|NY,Franklin,44.704,-74.138,r
+Mountain View School|AL,Lawrence,34.391,-87.317,sx;AL,Morgan,34.405,-86.806,sx;AR,Montgomery,34.367,-93.540,sx;AR,Polk,34.356,-94.052,sx;AR,Pope,35.276,-93.170,sx;AR,Saline,34.554,-92.668,sx;AR,Washington,35.989,-93.960,sx;AZ,Maricopa,33.576,-112.092,s;AZ,Maricopa,33.577,-112.450,s;AZ,Maricopa,33.581,-112.084,s;CA,Fresno,36.972,-119.372,sx;CA,Kern,35.281,-118.897,sx;CA,Los Angeles,34.519,-117.982,s;CA,Madera,37.186,-119.623,sx;CA,Merced,37.390,-120.923,sx;CA,San Luis Obispo,35.387,-120.773,sx;CA,Santa Barbara,34.455,-119.815,s;CA,Sonoma,38.476,-122.952,sx;CO,La Plata,37.112,-108.255,s;CO,Larimer,40.379,-104.979,s;CO,Weld,40.015,-104.924,s;GA,Haralson,33.891,-85.149,sx;IA,Monroe,41.092,-92.946,s;KY,McCreary,36.719,-84.574,s;MA,Hampden,42.052,-72.484,s;MD,Frederick,39.556,-77.197,sx;ME,Hancock,44.556,-68.203,s;MO,Dallas,37.697,-93.020,sx;MO,Wayne,37.249,-90.621,sx;MO,Webster,37.169,-92.709,;MT,Carbon,45.184,-109.249,s;MT,Cascade,47.395,-110.686,sx;MT,Cascade,47.487,-111.245,s;MT,Fergus,46.852,-109.609,sx;MT,Fergus,46.958,-109.290,sx;MT,Flathead,48.159,-114.587,sx;MT,Gallatin,45.930,-111.098,sx;MT,Lake,47.644,-114.076,sx;MT,Lewis and Clark,46.663,-111.976,sx;MT,Missoula,46.867,-114.016,sx;MT,Missoula,46.867,-114.081,s;MT,Park,45.345,-110.758,sx;MT,Phillips,48.445,-108.116,sx;MT,Pondera,48.301,-112.354,sx;MT,Prairie,47.104,-105.803,sx;MT,Stillwater,45.827,-109.257,sx;MT,Toole,48.825,-112.102,sx;NC,Catawba,35.690,-81.358,s;NC,Wilkes,36.248,-81.116,s;NM,Quay,35.163,-103.719,s;NM,Santa Fe,35.635,-105.978,s;OR,Grant,44.436,-119.329,sx;OR,Lane,43.792,-123.009,sx;OR,Polk,44.960,-123.067,sx;PA,Adams,40.018,-77.235,s;PA,Cumberland,40.114,-77.212,s;PA,Juniata,40.565,-77.407,s;PA,Mifflin,40.632,-77.724,s;PA,Pike,41.108,-75.022,s;PA,Somerset,39.786,-79.140,sx;SC,Pickens,34.831,-82.844,sx;SC,Spartanburg,35.089,-81.930,sx;TN,Anderson,36.112,-84.088,sx;TN,Blount,35.657,-83.970,s;TN,Cocke,35.933,-83.130,sx;TN,Greene,35.978,-82.871,s;TN,Hardin,35.334,-88.104,sx;TN,Hawkins,36.471,-82.693,sx;TN,Knox,35.973,-83.901,sx;TN,Roane,35.912,-84.330,sx;TN,Sevier,35.791,-83.621,sx;TN,Sullivan,36.445,-82.268,s;TN,Warren,35.757,-85.871,sx;TN,Washington,36.287,-82.546,s;UT,Weber,41.245,-111.977,s;VA,Albemarle,38.172,-78.401,sx;VA,Dickenson,37.202,-82.398,s;VA,Franklin,36.854,-79.730,sx;VA,Frederick,39.189,-78.329,sx;VA,Grayson,36.672,-81.105,sx;VA,Grayson,36.766,-81.085,sx;VA,Lynchburg (city),37.381,-79.139,s;VA,Nelson,38.004,-78.861,sx;VA,Pittsylvania,36.978,-79.554,sx;VA,Rockbridge,37.802,-79.349,sx;VA,Scott,36.859,-82.411,sx;VA,Wise,36.954,-82.529,s;VA,Wythe,36.885,-81.158,sx;WA,King,47.527,-121.825,s;WA,Yakima,46.434,-120.649,s;WI,Waushara,44.093,-89.190,s;WV,Barbour,39.095,-79.946,sx;WV,Greenbrier,37.897,-80.479,sx;WV,Hampshire,39.241,-78.421,sx;WV,Hardy,38.913,-78.795,sx;WV,Monongalia,39.543,-79.903,s;WV,Preston,39.358,-79.729,sx;WV,Preston,39.607,-79.529,sx;WV,Summers,37.781,-80.834,sx;WV,Tyler,39.438,-80.963,sx;WY,Uinta,41.269,-110.340,s
+Mountain View School Elementary School|NJ,Morris,40.781,-74.602,s
+Mountain View School Number 1|ND,Bottineau,48.981,-100.598,s
+Mountain View School Number 2|ND,Bottineau,48.923,-100.599,s
+Mountain View School Number 3|ND,Bottineau,48.973,-100.665,s
+Mountain View School Number 4|ND,Bottineau,48.952,-100.620,s
+Mountain View Senior Citizens Center|CA,Santa Clara,37.399,-122.094,
+Mountain View Senior High School|OR,Deschutes,44.077,-121.266,s
+Mountain View Shopping Center|CA,Santa Clara,37.379,-122.072,;GA,Walker,34.918,-85.312,;WA,Clark,45.618,-122.521,
+Mountain View Southern Baptist Chapel|MT,Madison,45.544,-112.331,c
+Mountain View Southern Baptist Church|CA,Tulare,36.060,-118.982,c
+Mountain View Spanish Seventh Day Adventist Church|CA,Santa Clara,37.407,-122.091,c
+Mountain View Sports Pavillion|CA,Santa Clara,37.380,-122.087,p
+Mountain View Spur|MT,Deer Lodge,46.145,-113.000,x
+Mountain View Tabernacle|GA,Gwinnett,33.868,-84.037,c
+Mountain View Tank|AZ,Pima,31.988,-110.662,l;AZ,Pinal,32.763,-110.762,l
+Mountain View Tennis Courts|OR,Washington,45.480,-122.855,
+Mountain View Tidal Marsh|CA,Santa Clara,37.434,-122.084,q
+Mountain View Town Hall|CO,Jefferson,39.775,-105.055,
+Mountain View Trailer Park|UT,Juab,39.724,-111.836,p;UT,San Juan,37.879,-109.343,p
+Mountain View United Methodist Church|AR,Polk,34.588,-94.251,c;GA,Cobb,34.074,-84.483,c;MD,Montgomery,39.284,-77.238,c;MT,Silver Bow,46.015,-112.540,c;TN,Claiborne,36.523,-83.751,c;TN,Rhea,35.483,-85.034,c;VA,Pulaski,37.088,-80.620,c
+Mountain View Village Shopping Center|GA,Gwinnett,33.837,-84.067,
+Mountain View Volunteer Fire Department|MO,Howell,36.998,-91.718,;NC,Wilkes,36.249,-81.117,;OK,Kiowa,35.100,-98.747,;OK,Muskogee,35.727,-95.465,
+Mountain View Volunteer Fire Department Station 12|NC,Catawba,35.681,-81.378,
+Mountain View Volunteer Rescue Squad Company Number 4|VA,Stafford,38.422,-77.477,
+Mountain View Wastewater Treatment Facility|NJ,Passaic,40.910,-74.252,
+Mountain View Wesleyan Church Graveyard|SC,Oconee,34.871,-82.974,g
+Mountain View Wilcox Memorial Field|AR,Stone,35.865,-92.093,a
+Mountain View Youth Development Center|ME,Penobscot,45.092,-69.092,
+Mountain View Youth Development Center School|ME,Penobscot,45.092,-69.092,s
+Mountain View and Proctor Mine|CA,Mono,37.723,-118.370,n
+Mountain View-Beckworth Branch San Diego City Public Library|CA,San Diego,32.698,-117.103,
+Mountain Village Apartments|AZ,Pima,32.318,-110.977,
+Mountain Village Plaza Shopping Center|CA,San Bernardino,34.020,-117.667,
+Mountain Village Police Department|CO,San Miguel,37.934,-107.856,
+Mountain Vista Academy|AZ,Pinal,33.184,-111.606,s
+Mountain Vista Dairy|OR,Tillamook,45.478,-123.775,
+Mountain Vista Governor's School|VA,Fauquier,38.681,-77.784,s
+Mountain Vista High School|CO,Douglas,39.522,-104.966,s
+Mountain Vista Medical Center|AZ,Maricopa,33.392,-111.611,h
+Mountain Vista Middle School|CA,Lake,38.972,-122.818,s
+Mountain Vista Plaza Shopping Center|CA,Los Angeles,34.139,-117.983,
+Mountain Vista School|AZ,Pinal,32.616,-110.800,s
+Mountain Vista Unitarian Universalist Congregation of Northwest Tucson|AZ,Pima,32.346,-111.043,c
+Mountain Volunteer Fire Department|AL,Clay,33.126,-85.756,;CA,Sonoma,38.558,-122.623,
+Mountain Volunteer Fire and Rescue|TN,Overton,36.238,-85.159,
+Mountain Way Elementary School|NJ,Morris,40.835,-74.485,s;WA,Snohomish,48.090,-121.970,s
+Mountain Wayside Park|WI,Door,45.388,-86.899,p
+Mountain Well|NM,Luna,31.980,-108.176,;NM,Luna,32.423,-107.763,
+Mountain Well Camp|OR,Curry,42.665,-124.261,
+Mountain Well Station|NV,Churchill,39.450,-118.371,
+Mountain Wells Trail|OR,Curry,42.631,-124.122,t
+Mountain West Ambulance Grantsville|UT,Tooele,40.600,-112.445,
+Mountain West Ambulance Stansbury Park|UT,Tooele,40.653,-112.291,
+Mountain West Ambulance Tooele|UT,Tooele,40.548,-112.298,
+Mountain West Medical Center|UT,Tooele,40.567,-112.298,h
+Mountain Wilderness Airpark|NC,Yancey,35.839,-82.312,ax
+Mountain Windmill|NM,Luna,32.313,-107.358,;TX,Culberson,31.152,-104.219,
+Mountain Witch Mine|NM,Colfax,36.642,-105.193,n
+Mountain Woods Lake Dam|AL,Blount,33.847,-86.780,d
+Mountain of Faith Lutheran Church|AZ,Yavapai,34.315,-112.110,c
+Mountain of Fire Miracles|IL,Cook,42.016,-87.690,c
+Mountain of Fire Miracles Ministries Church|MD,Prince George's,38.934,-76.966,c
+Mountain of Hieroglyphics|NV,Lyon,39.390,-119.178,m
+Mountain of Life Pentecostal Church|AZ,Maricopa,33.627,-112.340,c
+Mountain of Mystery|UT,Washington,37.303,-112.939,m
+Mountain of the Lord Church|VT,Rutland,43.346,-72.996,c;WI,Marathon,44.920,-89.635,c
+Mountain of the Sun|UT,Washington,37.235,-112.953,m

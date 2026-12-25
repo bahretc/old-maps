@@ -1,0 +1,502 @@
+Harvard|IA,Wayne,40.693,-93.269,x;NE,Clay,40.617,-98.098,
+Harvard Airport|CA,San Bernardino,34.962,-116.672,a
+Harvard Ambulance Service|MA,Worcester,42.507,-71.584,
+Harvard Army Air Field|NE,Clay,40.654,-98.076,x
+Harvard Avenue Baptist Church|OK,Tulsa,36.137,-95.942,c
+Harvard Avenue Christian Church|OK,Tulsa,36.084,-95.941,c
+Harvard Avenue Evangelical Free Church|IL,DuPage,41.890,-87.984,c
+Harvard Avenue United Methodist Church|OK,Tulsa,36.169,-95.941,c
+Harvard Bible Church|IL,McHenry,42.421,-88.617,c
+Harvard Boathouse|CT,New London,41.419,-72.089,
+Harvard Bridge|MA,Suffolk,42.354,-71.091,r
+Harvard Cemetery|NY,Delaware,42.020,-75.115,g
+Harvard Center Cemetery|MA,Worcester,42.500,-71.584,g
+Harvard Christian Ministries|MA,Berkshire,42.740,-73.071,c
+Harvard Church United Parish|MA,Norfolk,42.340,-71.122,c
+Harvard City Hall|IL,McHenry,42.421,-88.617,
+Harvard City Park|NE,Clay,40.624,-98.095,p;OR,Columbia,45.897,-122.819,p
+Harvard Club of Boston|MA,Middlesex,42.348,-71.089,
+Harvard Congregational Church|IL,Cook,41.869,-87.797,c
+Harvard Coop|MA,Suffolk,42.374,-71.120,
+Harvard Corners Shopping Center|MI,Macomb,42.537,-82.987,
+Harvard Dam|MT,McCone,47.313,-105.721,d
+Harvard Elementary SPARK Park Trail|TX,Harris,29.786,-95.397,t
+Harvard Elementary School|IL,Cook,41.758,-87.632,s;IL,Cook,41.809,-87.601,s;OH,Cuyahoga,41.448,-81.641,sx;OH,Lucas,41.611,-83.591,s;TX,Harris,29.786,-95.396,s;WA,Pierce,47.180,-122.405,s
+Harvard Epworth United Methodist Church|MA,Middlesex,42.378,-71.119,c
+Harvard Evangelical Covenant Church|WA,Pierce,47.180,-122.407,c
+Harvard Federal Waterfowl Production Area|NE,Clay,40.621,-98.159,p
+Harvard Ferry|MS,Wilkinson,31.323,-91.107,x
+Harvard Fire Department Station 1 Headquarters|MA,Worcester,42.502,-71.586,
+Harvard Fire Department Station 2|MA,Worcester,42.489,-71.619,
+Harvard Fire Protection District|IL,McHenry,42.416,-88.621,
+Harvard Forest|MA,Worcester,42.508,-72.208,o
+Harvard Forest Administration Building|MA,Worcester,42.531,-72.189,
+Harvard Grove Cemetery|OH,Cuyahoga,41.449,-81.648,g
+Harvard Gulch Park|CO,Denver,39.670,-105.021,p;CO,Denver,39.673,-104.980,p
+Harvard H Ellis Technical School|CT,Windham,41.819,-71.894,s
+Harvard Hall|MA,Middlesex,42.375,-71.118,
+Harvard High School|IL,McHenry,42.429,-88.610,s
+Harvard Hill|CA,San Bernardino,34.935,-116.667,m
+Harvard Historical Marker|NE,Clay,40.624,-98.095,p
+Harvard Historical Museum|IL,McHenry,42.421,-88.613,
+Harvard Hospital Heliport|IL,Henry,42.426,-88.608,a
+Harvard Institutes of Medicine|MA,Suffolk,42.338,-71.103,s
+Harvard Junior High School|IL,McHenry,42.431,-88.606,s
+Harvard Lake|MI,Kent,43.189,-85.408,l
+Harvard Lakes|CO,Chaffee,38.890,-106.239,l
+Harvard Marsh|NE,Clay,40.617,-98.171,q
+Harvard Mill Mall Shopping Center|ME,Androscoggin,44.116,-70.224,
+Harvard Mine|CA,Tuolumne,37.943,-120.434,n;CA,Tuolumne,37.945,-120.438,n;CO,Lake,39.259,-106.270,n
+Harvard Mountain|WA,Okanogan,48.800,-118.851,m
+Harvard Number One Mine|CO,Lake,39.257,-106.269,n
+Harvard Observatory|MA,Middlesex,42.381,-71.128,
+Harvard Park|CA,Tulare,36.212,-119.081,p;OH,Stark,40.826,-81.369,p;WA,Spokane,47.680,-117.117,p
+Harvard Park School|IL,Sangamon,39.771,-89.641,s
+Harvard Playground|CA,Los Angeles,33.984,-118.305,p;NY,Queens,40.709,-73.782,p
+Harvard Point|NH,Carroll,43.755,-71.503,
+Harvard Police Department|IL,McHenry,42.421,-88.617,;MA,Worcester,42.506,-71.584,;NE,Clay,40.619,-98.097,
+Harvard Pond|MA,Worcester,42.503,-72.210,l
+Harvard Public Library|NE,Clay,40.619,-98.098,
+Harvard Public Schools|NE,Clay,40.622,-98.091,s
+Harvard Rest Haven|NE,Clay,40.623,-98.093,h
+Harvard Row Mall Shopping Center|MI,Oakland,42.492,-83.266,
+Harvard Sailing Pavilion|MA,Middlesex,42.361,-71.081,
+Harvard School|IA,Madison,41.287,-94.110,s;IL,Wayne,38.472,-88.448,sx;MO,St. Clair,37.859,-93.659,sx;MS,Clarke,32.126,-88.608,sx;TX,Harris,29.786,-95.396,s
+Harvard School of Dental Medicine|MA,Suffolk,42.336,-71.102,
+Harvard School of Public Health|MA,Suffolk,42.334,-71.104,
+Harvard Shaker Village Historic District|MA,Worcester,42.532,-71.553,p
+Harvard Square|MA,Middlesex,42.374,-71.119,p;MA,Norfolk,42.333,-71.118,
+Harvard Square Shopping Center|MI,Wayne,42.326,-83.471,
+Harvard Stadium|MA,Suffolk,42.500,-71.127,p
+Harvard State Airport|NE,Clay,40.651,-98.085,a
+Harvard Station|MI,Kent,43.194,-85.416,x
+Harvard Street Bridge|DC,District of Columbia,38.928,-77.044,r
+Harvard Street Station|MA,Suffolk,42.296,-71.079,x
+Harvard Terrace Baptist Church|CA,Fresno,36.770,-119.754,c
+Harvard Town Beach|MA,Worcester,42.496,-71.587,e
+Harvard Town Hall|MA,Worcester,42.503,-71.587,
+Harvard Trail|CO,Chaffee,38.934,-106.229,t
+Harvard University|MA,Middlesex,42.378,-71.116,s
+Harvard University Botanical Museum|MA,Middlesex,42.378,-71.115,
+Harvard University Divinity School|MA,Middlesex,42.380,-71.113,s
+Harvard University Fine Arts Library|MA,Middlesex,42.374,-71.114,
+Harvard University Geological and Mineral Museum|MA,Middlesex,42.378,-71.115,
+Harvard University Graduate School of Business|MA,Suffolk,42.366,-71.123,s
+Harvard University Law School Library|MA,Middlesex,42.378,-71.119,
+Harvard University Museum of Comparative Zoology|MA,Middlesex,42.378,-71.115,
+Harvard University Museum of Comparative Zoology Library|MA,Middlesex,42.378,-71.115,
+Harvard University Museums of Natural History|MA,Middlesex,42.378,-71.115,
+Harvard University Observatory|MA,Worcester,42.506,-71.558,
+Harvard University Physics Research Library|MA,Middlesex,42.376,-71.117,
+Harvard University Police Department|MA,Middlesex,42.370,-71.112,
+Harvard University Psychology Research Library|MA,Middlesex,42.377,-71.113,
+Harvard University Stillman Infirmary|MA,Middlesex,42.372,-71.119,
+Harvard Village|OK,Tulsa,36.125,-95.940,
+Harvard Volunteer Fire and Rescue|NE,Clay,40.618,-98.098,
+Harvard Yard|MA,Middlesex,42.375,-71.118,p;NY,Richmond,40.639,-74.089,p
+Harvard-Kent School|MA,Suffolk,42.378,-71.057,s
+Harvard-Lee Shopping Center|OH,Cuyahoga,41.449,-81.564,
+Harvard-Radcliffe Catholic Student Center|MA,Middlesex,42.371,-71.116,
+Harvard-Westlake Middle School|CA,Los Angeles,34.089,-118.434,s
+Harvard-Westlake Upper School|CA,Los Angeles,34.141,-118.412,s
+Harvard-Yenching Library|MA,Middlesex,42.378,-71.113,
+Harvat Bridge|MT,Park,45.675,-110.537,r
+Harve Gutch Windmill|NM,Catron,33.356,-108.891,l
+Harvel Cemetery|IL,Christian,39.350,-89.525,g
+Harvel Knob|VA,Wythe,36.775,-81.260,m
+Harvel Pond|GA,Seminole,30.799,-84.863,l
+Harvel Windmill|TX,Ward,31.628,-103.201,
+Harvell Cemetery|AL,Clay,33.258,-86.034,g
+Harvell Park|NC,Guilford,35.937,-80.018,p
+Harvells Store|AL,Marshall,34.312,-86.571,x
+Harvels Store|LA,Webster,32.553,-93.366,x
+Harver Chapel|SC,Dorchester,33.141,-80.625,c
+Harveron Farms|NY,Oneida,43.133,-75.549,
+Harves River Reservoir|UT,Sevier,38.769,-111.659,l
+Harvest Acres|PA,Bucks,40.237,-75.013,;WI,Kewaunee,44.580,-87.549,
+Harvest Alliance Church|IA,Pottawattamie,41.468,-95.543,c
+Harvest Army Church International|NY,Kings,40.635,-73.923,c
+Harvest Assembly of God Church|CT,New London,41.366,-72.209,c;IA,Story,41.896,-93.601,c;MA,Hampden,42.104,-72.618,c;MI,Allegan,42.682,-85.647,c;MI,Cass,41.991,-86.112,c;MI,Osceola,43.876,-85.524,c;MI,Saginaw,43.423,-83.914,c;MN,Pipestone,43.994,-96.323,c;MN,Polk,47.945,-97.021,c;NY,Rockland,41.198,-73.965,c;TX,Williamson,30.641,-97.672,c
+Harvest Baptist Academy|PA,Westmoreland,40.566,-79.763,s
+Harvest Baptist Church|AL,Madison,34.854,-86.749,c;AZ,Maricopa,33.453,-112.409,c;CT,Litchfield,41.813,-73.083,c;FL,Duval,30.313,-81.700,c;FL,Orange,28.536,-81.389,c;IA,Webster,42.503,-94.189,c;KS,Allen,37.919,-95.406,c;KS,Riley,39.176,-96.602,c;MI,Newaygo,43.351,-85.871,c;MI,Ottawa,42.868,-85.859,c;NY,Steuben,42.396,-77.261,c;OH,Cuyahoga,41.480,-81.638,c;PA,Westmoreland,40.567,-79.763,c;SC,Anderson,34.522,-82.690,c;SC,Dorchester,32.912,-80.105,c;TX,Dallas,32.720,-96.642,c;TX,Harris,29.881,-95.024,c;TX,Tom Green,31.440,-100.447,c;TX,Williamson,30.647,-97.675,c;WI,Marathon,44.904,-89.554,c
+Harvest Baptist School|GA,Cherokee,34.103,-84.651,s;IA,Webster,42.503,-94.189,s
+Harvest Barn Word of Life Church|MI,Charlevoix,45.151,-85.139,c
+Harvest Bible Church|MS,Lowndes,33.517,-88.416,c
+Harvest Bible Fellowship|IA,Lee,40.627,-91.339,c;UT,Utah,40.240,-111.685,c
+Harvest Cathedral Ministries|LA,Terrebonne,29.589,-90.742,c
+Harvest Celebration Church|WA,Lincoln,47.655,-118.152,c
+Harvest Center|FL,Jefferson,30.521,-83.877,c
+Harvest Center Church|TX,Bell,31.076,-97.608,c
+Harvest Chapel|NC,Orange,36.039,-79.139,c;OK,Creek,35.992,-96.112,c;RI,Washington,41.376,-71.828,c
+Harvest Chapel Assembly of God Church|IL,Woodford,40.738,-89.023,c
+Harvest Chapel Church of God|OH,Ross,39.331,-82.956,c
+Harvest Chapel Community Church|KS,Sedgwick,37.593,-97.351,c
+Harvest Chapel Evangelical Methodist Church|AR,Pope,35.336,-93.132,c
+Harvest Chapel Free United Methodist Church|NY,Chautauqua,42.451,-79.349,c
+Harvest Christian Academy|AZ,Santa Cruz,31.674,-110.653,s;FL,Duval,30.317,-81.580,s
+Harvest Christian Academy High School|CA,Orange,33.836,-118.034,s
+Harvest Christian Academy School|LA,Tangipahoa,30.480,-90.439,s
+Harvest Christian Assembly Church|MI,Monroe,41.778,-83.626,c
+Harvest Christian Center|CA,Merced,37.304,-120.490,c;CO,Arapahoe,39.681,-104.825,s;OR,Clackamas,45.446,-122.609,c
+Harvest Christian Church|DE,Sussex,38.619,-75.601,c;FL,Alachua,29.699,-82.371,c;GA,Habersham,34.628,-83.606,c
+Harvest Christian Church Cemetery|GA,Habersham,34.628,-83.607,g
+Harvest Christian Fellowship|KS,Rooks,39.224,-99.298,c;MI,Allegan,42.673,-86.002,c;NY,Orleans,43.241,-78.174,c
+Harvest Christian Fellowship Church|CA,Riverside,33.946,-117.436,c;CA,San Diego,32.856,-116.930,c;CA,Santa Barbara,34.442,-119.797,c;CT,New London,41.326,-72.193,c;VA,Fairfax,38.954,-77.339,c
+Harvest Christian School|CA,Riverside,33.948,-117.437,s;CA,Sonoma,38.233,-122.589,s;MN,Pine,46.126,-92.871,s;VT,Lamoille,44.623,-72.660,s
+Harvest Church|AL,Baldwin,30.473,-87.704,c;AL,Houston,31.210,-85.431,c;FL,Lee,26.347,-81.771,c;GA,Cherokee,34.088,-84.600,c;LA,West Baton Rouge,30.453,-91.206,c;MO,Clay,39.172,-94.496,c;NC,Lincoln,35.466,-81.225,c;NY,Saratoga,42.841,-73.761,c;OK,Carter,34.199,-97.135,c;TX,Tarrant,32.710,-97.312,c;VA,Fairfax,38.757,-77.163,c
+Harvest Church Assembly of God|AZ,Maricopa,33.553,-112.240,c;OK,Tulsa,36.018,-95.935,c;OK,Tulsa,36.085,-95.869,c
+Harvest Church International|AZ,Maricopa,33.655,-112.140,c
+Harvest Church Worship Center|FL,Orange,28.578,-81.468,c
+Harvest Church of Christ|AL,Madison,34.851,-86.749,c
+Harvest Church of God|AL,Mobile,30.796,-88.079,c;KY,Jefferson,38.148,-85.823,c;WV,Monongalia,39.610,-79.937,c
+Harvest Church of Our Lord|MI,Kent,42.949,-85.649,c
+Harvest Church of Saint Louis|MO,St. Louis,38.752,-90.334,c
+Harvest Church of South Las Vegas|NV,Clark,36.081,-115.118,c
+Harvest Church of the Nazarene|NV,Clark,36.204,-115.255,c
+Harvest Community Church|CA,Madera,36.959,-120.083,c;IA,Polk,41.732,-93.625,c;MI,Ionia,42.778,-85.141,c;NE,Douglas,41.281,-96.025,c;NE,Lancaster,40.821,-96.651,c;OR,Lane,44.092,-123.081,c;OR,Washington,45.524,-122.895,c;TX,Collin,33.100,-96.658,c;WA,Clark,45.597,-122.435,c
+Harvest Community Church of God|MN,Kandiyohi,45.120,-95.055,c
+Harvest Community Church of Lamesa|TX,Dawson,32.732,-101.953,c
+Harvest Community School|FL,Duval,30.287,-81.560,s
+Harvest Dairy Farm|NY,St. Lawrence,44.839,-75.201,
+Harvest Elementary School|MI,Washtenaw,42.189,-83.745,s
+Harvest Evangelical Free Church|IA,Clay,43.143,-95.144,c;KS,Sherman,39.337,-101.712,c
+Harvest Family Church|AZ,Pinal,32.919,-111.747,c
+Harvest Farm Campground|MN,Fillmore,43.555,-92.010,
+Harvest Farms Lake|TN,Warren,35.615,-85.872,l
+Harvest Farms Lake Dam|TN,Warren,35.614,-85.866,d
+Harvest Fellowship|MN,Stearns,45.534,-94.192,c;NY,Livingston,42.795,-77.764,c
+Harvest Fellowship Assembly of God|NY,Wayne,43.238,-77.106,c
+Harvest Fellowship Bible Church|FL,Lee,26.630,-81.841,c;FL,Marion,29.197,-82.101,c
+Harvest Fellowship Church|FL,Hamilton,30.446,-82.934,c;IA,Page,40.659,-95.032,c;MA,Hampden,42.089,-72.557,c;MN,Becker,46.733,-95.708,c
+Harvest Fellowship Community Church|TX,Bexar,29.611,-98.468,c
+Harvest Fellowship Foursquare Church|KS,Cowley,37.084,-97.031,c
+Harvest Fellowship of Romeo|MI,Macomb,42.802,-83.012,c
+Harvest Fields Church|MD,Wicomico,38.350,-75.599,c
+Harvest Fields Community Church|LA,Terrebonne,29.684,-90.986,c;NY,Bronx,40.830,-73.876,c
+Harvest Foursquare Church|CA,Kern,35.354,-119.044,c;IA,Benton,42.161,-92.028,c
+Harvest Gathering Church of God in Christ|VA,Richmond (city),37.533,-77.414,c
+Harvest Grove Missionary Baptist Church|OH,Montgomery,39.731,-84.244,c
+Harvest Hill Baptist Church|MN,Olmsted,44.086,-92.509,c;TX,Bexar,29.520,-98.340,c
+Harvest Hill Farm|NY,Essex,44.328,-73.420,
+Harvest Hill Golf Course|NY,Erie,42.806,-78.704,
+Harvest Hills|PA,Bucks,40.308,-75.210,
+Harvest Hills Baptist Church|OK,Stephens,34.503,-97.957,c
+Harvest Hills Christian School|OK,Canadian,35.569,-97.675,s
+Harvest Hills Church|OK,Canadian,35.569,-97.676,c
+Harvest Hills Elementary School|OK,Oklahoma,35.575,-97.532,s;OK,Oklahoma,35.577,-97.660,s
+Harvest Hills Golf Course|MT,Teton,47.615,-111.980,
+Harvest Hills Park|OK,Oklahoma,35.576,-97.662,p
+Harvest Home Church|NJ,Monmouth,40.287,-74.180,c
+Harvest Home Park|OH,Hamilton,39.161,-84.607,p
+Harvest Lake|FL,Orange,28.623,-81.396,l
+Harvest Landing|OR,Lane,44.078,-123.003,p
+Harvest Lane United Brethren in Christ Church|OH,Lucas,41.689,-83.634,c
+Harvest Life Center|OH,Mahoning,41.055,-80.616,c
+Harvest Life Fellowship|DC,District of Columbia,38.926,-77.026,c
+Harvest Life School|OK,Oklahoma,35.450,-97.367,s
+Harvest Manor Nursing Home|LA,Livingston,30.505,-90.936,
+Harvest Middle School|AL,Madison,34.849,-86.748,s
+Harvest Ministries|MO,Jackson,39.065,-94.563,c
+Harvest Mission|AZ,La Paz,34.091,-114.390,c
+Harvest Mission Community Church|MI,Washtenaw,42.281,-83.737,c
+Harvest Moon Dairy|WI,Sheboygan,43.876,-87.773,
+Harvest Moon Drive-In|IL,Ford,40.451,-88.376,
+Harvest Morningside Nursing and Rehabilitation Center|IA,Woodbury,42.449,-96.344,h
+Harvest Mountain|GA,Habersham,34.645,-83.597,m
+Harvest Orthodox Presbyterian Church|MI,Kent,42.911,-85.743,c
+Harvest Outreach Church|NE,Jefferson,40.137,-97.179,c
+Harvest Outreach Ministry of Jesus Christ|TN,Davidson,36.151,-86.758,c
+Harvest Park|CA,Alameda,37.669,-121.884,p;CA,San Joaquin,37.728,-121.452,p;MN,Ramsey,45.018,-93.039,p
+Harvest Park Middle School|CA,Alameda,37.676,-121.883,s
+Harvest Point Golf Course|IA,Mahaska,41.281,-92.661,
+Harvest Prayer Sculpture and Campus Mall|KS,Johnson,38.874,-94.781,p
+Harvest Preparatory Academy|AZ,Yuma,32.696,-114.617,s
+Harvest Preparatory School - Seed Academy|MN,Hennepin,44.985,-93.297,s
+Harvest Renewal Church|VA,Richmond (city),37.549,-77.451,c
+Harvest Revival Full Gospel Church|NY,Queens,40.691,-73.746,c
+Harvest Ridge Covenant Church|KS,Johnson,39.006,-94.841,c
+Harvest Ridge Elementary School|MO,St. Charles,38.752,-90.525,s
+Harvest Rock Church|AZ,Maricopa,33.625,-112.168,c
+Harvest School|AL,Madison,34.871,-86.767,sx
+Harvest State Cooperatives Elevator|MT,Blaine,48.595,-109.238,;MT,Stillwater,45.637,-109.256,
+Harvest States Co-operative Elevator|MT,Gallatin,45.894,-111.555,
+Harvest States Cooperative Elevator|MT,Liberty,48.514,-110.966,
+Harvest States Cooperatives Elevator|MT,Big Horn,45.735,-107.596,;MT,Cascade,47.499,-111.324,;MT,Chouteau,47.584,-110.790,;MT,Fergus,47.064,-109.419,;MT,Fergus,47.560,-109.375,;MT,Glacier,48.638,-112.329,;MT,Hill,48.554,-109.674,;MT,Hill,48.560,-110.554,;MT,Pondera,48.310,-112.247,;MT,Prairie,46.834,-105.123,;MT,Roosevelt,48.092,-105.644,;MT,Roosevelt,48.148,-104.918,;MT,Teton,47.716,-111.687,;MT,Teton,47.812,-112.180,;MT,Toole,48.505,-111.857,;MT,Toole,48.884,-111.908,;MT,Valley,48.134,-106.357,;MT,Valley,48.195,-106.636,;MT,Valley,48.393,-107.086,
+Harvest Tabernacle|AZ,Graham,32.832,-109.715,c
+Harvest Tabernacle Assembly Church|MI,Iosco,44.384,-83.804,c
+Harvest Tabernacle Assembly of God Church|TX,Dallas,32.797,-96.752,c
+Harvest Tabernacle Church|NE,Douglas,41.235,-96.114,c;OH,Lucas,41.618,-83.516,c
+Harvest Temple|OH,Sandusky,41.296,-82.973,c
+Harvest Temple Church|FL,Pinellas,27.881,-82.822,c
+Harvest Temple Church of God|FL,Pinellas,27.879,-82.822,c;IA,Pottawattamie,41.255,-95.855,c;IL,Macon,39.803,-88.982,c;NY,Suffolk,40.858,-72.964,c
+Harvest Temple Church of God in Christ|AL,Mobile,30.666,-88.068,c
+Harvest Temple Church of Kingdom Builders|AL,Mobile,30.647,-88.129,c
+Harvest Time Assembly Church|LA,East Baton Rouge,30.432,-91.077,c
+Harvest Time Assembly of God Church|CA,San Diego,32.793,-116.964,c;NE,Dundy,40.051,-101.530,c;TX,Grayson,33.620,-96.604,c;TX,Grayson,33.627,-96.645,c
+Harvest Time Baptist Church|NE,Hall,40.938,-98.336,c;OK,Cleveland,35.209,-97.429,c
+Harvest Time Christian Center|LA,St. Charles,29.976,-90.407,c
+Harvest Time Christian Church|MI,Macomb,42.463,-83.023,c;MI,St. Clair,42.718,-82.493,c
+Harvest Time Christian School|AR,Sebastian,35.307,-94.402,s;CA,Riverside,33.911,-117.270,s;FL,Hillsborough,28.027,-82.359,s
+Harvest Time Church|AL,Geneva,31.112,-86.083,c;AL,Montgomery,32.346,-86.232,c;FL,Pasco,28.184,-82.742,c;OH,Franklin,39.986,-82.942,c;OK,Oklahoma,35.423,-97.553,c;WA,Snohomish,47.809,-122.292,c
+Harvest Time Church of God|GA,Coffee,31.527,-82.813,c;TX,Cooke,33.631,-97.127,c;TX,Harris,29.914,-95.079,c
+Harvest Time Church of God in Christ|TX,Harris,29.862,-95.427,c
+Harvest Time Community Church|TX,Bexar,29.542,-98.309,c
+Harvest Time Family Worship|IA,Scott,41.536,-90.565,c
+Harvest Time Fellowship|KS,Allen,37.919,-95.395,c
+Harvest Time Fellowship Church|LA,East Baton Rouge,30.494,-91.156,c;LA,Jefferson,29.900,-90.086,c;TX,Bexar,29.476,-98.499,c
+Harvest Time Fellowship Church of God and Christ|TX,Bexar,29.398,-98.400,c
+Harvest Time Fellowship Pentecost Church|WA,Pierce,47.191,-122.413,c
+Harvest Time Holiness Church|KS,Crawford,37.505,-94.844,c;OH,Lucas,41.661,-83.563,c
+Harvest Time Ministries|LA,East Baton Rouge,30.563,-91.189,c
+Harvest Time Pentecostal Church of God|TX,Hutchinson,35.672,-101.378,c
+Harvest Time Tabernacle|AR,Sebastian,35.307,-94.402,c;OK,Ottawa,36.876,-94.877,c
+Harvest Time Tabernacle Church|IA,Polk,41.564,-93.604,c;LA,Vermilion,29.978,-92.106,c
+Harvest Time Worship Center|NJ,Monmouth,40.431,-74.242,c
+Harvest United Methodist Church|FL,Manatee,27.392,-82.397,c
+Harvest Valley Elementary School|CA,Riverside,33.749,-117.146,s
+Harvest Volunteer Fire Department Station 1|AL,Madison,34.859,-86.749,
+Harvest Volunteer Fire Department Station 2|AL,Madison,34.834,-86.714,
+Harvest Volunteer Fire Department Station 3|AL,Madison,34.816,-86.763,
+Harvest Westside Nursing and Rehabilitation Center|IA,Woodbury,42.505,-96.442,h
+Harvest World Outreach Ministry Church|LA,Tangipahoa,30.480,-90.441,c
+Harvest Worship Center|CO,Adams,39.859,-105.012,c;MI,Wexford,44.260,-85.407,c
+Harvest Years Senior Center|DE,Kent,39.112,-75.554,
+Harvest of Faith Ministry|NV,Clark,36.194,-115.080,c
+Harvest of Praise Church of God|NH,Strafford,43.297,-70.970,c
+Harvester Baptist Church|MD,Howard,39.244,-76.846,c
+Harvester Building|IL,Cook,41.874,-87.624,
+Harvester Christian Academy|GA,Douglas,33.699,-84.721,s
+Harvester Christian Center|CA,Riverside,33.952,-117.397,c
+Harvester Church of the Second Chance|CA,San Bernardino,34.056,-117.409,c
+Harvester Presbyterian Church|VA,Fairfax,38.744,-77.213,c
+Harvester Ranch|CA,Kings,35.978,-119.626,x
+Harvester Square|MO,St. Charles,38.782,-90.487,
+Harvester Square Shopping Center|MO,St. Charles,38.750,-90.564,
+Harvestime Assembly of God|OK,Washington,36.806,-95.936,c
+Harvestime Assembly of God Church|KS,Trego,39.027,-99.885,c
+Harvestime Church of God in Christ|TX,Tarrant,32.760,-97.238,c
+Harvestime Evangelistic Center|MT,Big Horn,45.731,-107.617,c
+Harvestime Fellowship Church|MI,Ottawa,42.828,-86.117,c
+Harvestime Tabernacle|NY,Kings,40.639,-73.919,c
+Harvestore Grain Elevator|IA,Dubuque,42.597,-90.990,
+Harvestwood Church|VA,Floyd,36.927,-80.235,c
+Harvey|IA,Marion,41.314,-92.923,
+Harvey - Wilson Cemetery|MD,Garrett,39.332,-79.311,g
+Harvey A Andruss Library|PA,Columbia,41.009,-76.445,
+Harvey Academic Preparatory Center|IL,Cook,41.894,-87.727,s
+Harvey Airport|MO,Lincoln,39.215,-90.918,a
+Harvey Arabian Farms|WA,Snohomish,48.267,-122.339,
+Harvey Austin School|NY,Erie,42.903,-78.820,s
+Harvey Baptist Church|MI,Marquette,46.492,-87.358,c
+Harvey Beach|MA,Suffolk,42.309,-71.174,e
+Harvey Birch Hill|NY,Westchester,41.340,-73.646,m
+Harvey Brewers Fire Station|KY,Marshall,36.807,-88.418,
+Harvey Bridge|MI,Wexford,44.439,-85.642,r
+Harvey Brothers Dam|CO,Fremont,38.520,-105.404,d
+Harvey Brothers Reservoir|CO,Fremont,38.520,-105.404,l
+Harvey Browne Memorial Presbyterian Church|KY,Jefferson,38.250,-85.645,c
+Harvey Browne Preschool|KY,Jefferson,38.250,-85.645,s
+Harvey Building|NY,Bronx,40.817,-73.919,
+Harvey Buttes|NE,Boyd,42.902,-98.850,m
+Harvey C Fenner Elementary School|NY,Chautauqua,42.125,-79.193,s
+Harvey Cabin|MT,Granite,46.593,-113.420,
+Harvey Cedars Police Department|NJ,Ocean,39.705,-74.135,
+Harvey Cemeteries|TN,Williamson,35.938,-86.792,g
+Harvey Cemetery|AL,Lauderdale,34.871,-87.347,g;AR,Scott,34.853,-93.770,g;FL,Wakulla,30.262,-84.320,g;IL,Champaign,40.121,-88.199,g;IN,Henry,40.007,-85.337,g;IN,Parke,39.882,-87.341,g;IN,Tippecanoe,40.548,-86.859,g;KY,Breathitt,37.458,-83.249,g;ME,Waldo,44.481,-69.034,g;MI,Monroe,41.888,-83.749,gx;MO,Jasper,37.137,-94.101,g;MO,Lincoln,38.921,-91.094,g;NC,Perquimans,36.094,-76.317,g;ND,Cavalier,48.833,-98.277,g;NY,Wayne,43.023,-76.770,g;OH,Lawrence,38.567,-82.379,g;OH,Perry,39.735,-82.363,g;OR,Douglas,43.454,-123.222,g;TN,Dickson,36.286,-87.342,g;TN,Houston,36.228,-87.640,g;TN,Maury,35.683,-86.866,g;TN,Montgomery,36.382,-87.426,g;TN,Roane,35.830,-84.431,g;TN,Sequatchie,35.383,-85.272,g;TN,Washington,36.277,-82.365,g;TX,Nacogdoches,31.306,-94.336,g;TX,Sabine,31.542,-93.850,g;TX,San Augustine,31.249,-94.271,g;VA,Nelson,37.729,-79.042,g;WV,Mercer,37.335,-81.082,g
+Harvey Center Church|ND,Cavalier,48.819,-98.258,c
+Harvey Chapel|MS,Coahoma,34.073,-90.590,c;MS,Madison,32.561,-90.077,c;OH,Perry,39.735,-82.362,cx;WV,Mason,38.805,-81.950,c
+Harvey Chapel Cemetery|MS,Madison,32.561,-90.077,g
+Harvey Church|LA,Red River,32.069,-93.181,c
+Harvey City Fire Department|IL,Cook,41.606,-87.647,
+Harvey City Hall|ND,Wells,47.771,-99.936,
+Harvey City Police Department|IL,Cook,41.612,-87.671,
+Harvey Clarke Elementary School|OR,Washington,45.527,-123.116,s
+Harvey Community Park|CA,Alameda,37.589,-122.059,p
+Harvey Couch High School|AR,Columbia,33.219,-93.155,sx
+Harvey County Courthouse|KS,Harvey,38.052,-97.344,
+Harvey County Detention Center|KS,Harvey,38.052,-97.344,
+Harvey County East Park|KS,Harvey,38.056,-97.209,p
+Harvey County East Park Lake|KS,Harvey,38.050,-97.202,l
+Harvey County Fairgrounds|KS,Harvey,38.002,-97.335,
+Harvey County Fire District 1|KS,Harvey,38.118,-97.257,
+Harvey County Health Department|KS,Harvey,38.046,-97.343,
+Harvey County Historical Society|KS,Harvey,38.044,-97.345,
+Harvey County Park|KS,Harvey,38.076,-97.584,p
+Harvey County Sheriff's Office|KS,Harvey,38.051,-97.344,
+Harvey Cracker Reservoir|OR,Malheur,42.296,-117.216,l
+Harvey Creek Church|IN,Pike,38.450,-87.348,c;WV,Lincoln,38.308,-82.048,c
+Harvey Creek Recreation Site|TX,San Augustine,31.213,-94.265,
+Harvey Creek School|WV,Lincoln,38.323,-82.056,sx;WV,Putnam,38.315,-82.024,sx
+Harvey Cutoff|LA,Jefferson,29.563,-90.135,b
+Harvey Dam|ND,Wells,47.755,-99.922,d;NE,Sarpy,41.100,-96.005,d
+Harvey Day Care Center|FL,Miami-Dade,25.915,-80.228,
+Harvey Dunn Elementary School|SD,Minnehaha,43.524,-96.680,s
+Harvey E Jordan Hall|VA,Charlottesville (city),38.032,-78.501,
+Harvey Elementary School|TX,Kleberg,27.515,-97.850,s;WI,Kenosha,42.620,-87.834,s
+Harvey Estate Dam|TX,Red River,33.433,-95.160,d
+Harvey Falls|WV,Summers,37.503,-80.852,f
+Harvey Farm|ME,Aroostook,46.699,-69.387,
+Harvey Farms|OH,Ashtabula,41.626,-80.617,
+Harvey Field|WA,Snohomish,47.907,-122.101,a
+Harvey Fire Department Station 2|IL,Cook,41.623,-87.644,
+Harvey Fire Department Station 3|IL,Cook,41.612,-87.666,
+Harvey Fire Department Station 4|IL,Cook,41.584,-87.642,
+Harvey Fire Department and Ambulance Station|ND,Wells,47.771,-99.935,
+Harvey Fire District 5|KS,Harvey,38.028,-97.669,
+Harvey Flat Church|IN,Crawford,38.161,-86.427,c
+Harvey Gap|CO,Garfield,39.600,-107.664,w;OR,Crook,44.467,-120.627,w
+Harvey Grave|WA,Pend Oreille,48.955,-117.315,g
+Harvey Hall|NY,Nassau,40.719,-73.652,;WI,Dunn,44.876,-91.928,
+Harvey Hall Community Outreach Center|VA,Arlington,38.855,-77.118,
+Harvey High School|ND,Wells,47.776,-99.926,s;OH,Lake,41.721,-81.247,s
+Harvey Hill|KS,Riley,39.093,-96.826,m;MA,Franklin,42.520,-72.514,m;ME,Aroostook,46.751,-67.862,m
+Harvey Hill Cemetery|ME,Aroostook,46.757,-67.865,g
+Harvey Hodge Mountain|AR,Izard,36.005,-92.041,m
+Harvey Honaker Cemetery|VA,Russell,37.012,-81.973,g
+Harvey Hotel Historic Site|NM,McKinley,35.528,-108.743,
+Harvey House|KS,Marion,38.240,-96.928,
+Harvey Howze Pond Dam|MS,Quitman,34.438,-90.258,d
+Harvey Ingham Hall|IA,Polk,41.604,-93.655,
+Harvey Island|CO,Grand,40.160,-105.849,i;RI,Washington,41.376,-71.648,i
+Harvey Johnson Junior High School|MD,Baltimore (city),39.281,-76.617,sx
+Harvey Jones Butte|CA,Modoc,41.752,-121.255,m
+Harvey Junction|PA,Luzerne,41.283,-75.884,
+Harvey Junction Station|PA,Luzerne,41.286,-75.889,
+Harvey K Mine|CA,San Bernardino,34.314,-116.902,n
+Harvey Kindergarten Center School|LA,Jefferson,29.903,-90.087,s
+Harvey Knob|WV,Fayette,38.110,-81.092,m
+Harvey Knobs|TN,Williamson,35.935,-86.786,m
+Harvey Knoll|UT,Juab,39.820,-112.793,m
+Harvey Lake|AR,Prairie,34.990,-91.490,l;CA,Fresno,37.305,-118.913,l;CA,Modoc,41.771,-121.251,l;CO,Eagle,39.435,-106.517,l;IL,Lake,42.247,-87.956,l;MI,Benzie,44.712,-85.880,l;MI,Branch,42.071,-85.276,l;MI,Marquette,46.433,-87.483,l;MI,Oakland,42.653,-83.609,l;MI,Tuscola,43.232,-83.478,l;MN,St. Louis,47.392,-92.523,l;MT,Teton,47.928,-112.402,l;MT,Teton,47.929,-112.394,l;NH,Rockingham,43.215,-71.213,l;OR,Jefferson,44.752,-121.769,l;OR,Lane,43.789,-122.037,l;TX,Cass,33.015,-94.316,l;TX,Navarro,32.290,-96.329,l;TX,Red River,33.540,-94.953,l;VT,Caledonia,44.294,-72.138,l;WI,Vilas,46.240,-89.906,l
+Harvey Lake Dam|MS,Walthall,31.112,-90.152,d;MT,Teton,47.928,-112.398,d;TX,Cass,33.018,-94.317,d;TX,Red River,33.540,-94.952,d
+Harvey Lake Section 17 Dam|MO,St. Clair,38.142,-93.809,d
+Harvey Martin Tank|TX,Sterling,32.086,-100.852,l
+Harvey McCoy House Historic Site|NM,San Juan,36.822,-107.993,
+Harvey Memorial Baptist Church|DC,District of Columbia,38.844,-77.001,c
+Harvey Memorial Community Church|IL,Cook,41.742,-87.604,c;IL,Cook,41.759,-87.594,c
+Harvey Memorial Library|ME,Piscataquis,45.128,-69.439,
+Harvey Memorial Methodist Church|NJ,Ocean,40.085,-74.063,c
+Harvey Mennonite Brethren Cemetery|ND,Wells,47.674,-100.026,g
+Harvey Milk Civil Rights Elementary School|CA,San Francisco,37.759,-122.436,s
+Harvey Mill|SC,McCormick,33.597,-82.143,x
+Harvey Mine|AL,Blount,33.850,-86.436,n;AR,Independence,35.871,-91.842,n;AZ,Gila,33.311,-110.776,n;NV,Nye,36.962,-116.678,n
+Harvey Monroe Hall Research Natural Area|CA,Mono,37.960,-119.298,o
+Harvey Moore Trail|CA,San Diego,32.930,-116.537,t
+Harvey Mountain|CA,Lassen,40.741,-121.035,m;ID,Boundary,48.993,-116.286,m;MA,Berkshire,42.313,-73.425,m;NY,Warren,43.709,-74.077,m;OK,Le Flore,34.714,-94.862,m;OR,Lane,44.103,-122.276,m;VT,Caledonia,44.278,-72.157,m
+Harvey Mountain Burn|CA,Lassen,40.734,-121.026,
+Harvey Mountain Lookout|CA,Lassen,40.741,-121.035,
+Harvey Mudd College|CA,Los Angeles,34.106,-117.710,s
+Harvey Municipal Airport|ND,Wells,47.790,-99.939,a
+Harvey N Dondero Elementary School|NV,Clark,36.108,-115.229,s
+Harvey Neck|NC,Perquimans,36.103,-76.344,
+Harvey Nola Volunteer Fire Station|AR,Scott,34.868,-93.761,
+Harvey O Banks Delta Pumping Plant|CA,Alameda,37.800,-121.618,
+Harvey Oaks Baptist Church|NE,Douglas,41.238,-96.138,c
+Harvey Oaks Elementary School|NE,Douglas,41.241,-96.152,s
+Harvey Oaks Park|NE,Douglas,41.235,-96.152,p
+Harvey Oil Center Heliport|LA,Jefferson,29.902,-90.074,a
+Harvey Park|CA,Sacramento,38.251,-121.308,p;CO,Denver,39.679,-105.043,p;LA,Jefferson,29.876,-90.064,p;NE,Buffalo,40.717,-99.067,p
+Harvey Park Baptist Church|CO,Denver,39.679,-105.038,c
+Harvey Park Christian Church|CO,Denver,39.656,-105.034,c
+Harvey Peak|CA,Tehama,40.043,-122.902,m;NV,Esmeralda,37.506,-117.591,m
+Harvey Peninsula|MD,Garrett,39.504,-79.273,
+Harvey Pit|WY,Hot Springs,43.715,-108.163,n
+Harvey Point|AR,Newton,35.761,-93.428,m;ID,Owyhee,42.539,-116.090,;MT,Granite,46.615,-113.396,m;NC,Onslow,34.583,-77.372,;NC,Perquimans,36.100,-76.303,;OR,Lane,43.717,-122.683,m
+Harvey Point Defense Testing Activity|NC,Perquimans,36.095,-76.329,
+Harvey Point Defense Testing Activity Airport|NC,Perquimans,36.102,-76.326,a
+Harvey Point Naval Auxiliary Air Station|NC,Perquimans,36.100,-76.325,x
+Harvey Police Department|ND,Wells,47.771,-99.936,
+Harvey Pond|AR,Ouachita,33.600,-92.918,l;CT,New London,41.528,-72.273,l;ME,Aroostook,46.699,-69.383,l;ME,Franklin,44.855,-70.503,l;NH,Cheshire,42.934,-72.390,l;WI,Marinette,45.615,-88.246,l
+Harvey Pond Dam|AR,Ouachita,33.597,-92.918,d
+Harvey Public Library|ND,Wells,47.768,-99.936,
+Harvey R Newlin Elementary School|NC,Alamance,36.073,-79.421,s
+Harvey Railroad Bridge|IA,Marion,41.314,-92.917,r
+Harvey Ranch|NE,McPherson,41.561,-100.914,;NM,San Miguel,35.754,-105.475,;NM,Socorro,33.936,-106.058,;OR,Lake,42.732,-120.735,;SD,Lawrence,44.198,-103.823,;TX,Blanco,30.131,-98.517,
+Harvey Randall House Historical Marker|MI,Calhoun,42.094,-84.986,p
+Harvey Randall Wickes Recreation Area|MI,Saginaw,43.463,-84.059,p
+Harvey Reservoir|NE,Sarpy,41.100,-96.004,l
+Harvey Road Church|OK,Seminole,35.238,-96.652,c
+Harvey S Morse Conference Center|CA,Los Angeles,34.075,-118.380,
+Harvey School|CA,Orange,33.749,-117.852,s;IL,Kendall,41.694,-88.276,sx;IL,McDonough,40.292,-90.465,sx;IL,Woodford,40.722,-89.185,sx;MA,Worcester,42.270,-71.617,s;MI,Calhoun,42.137,-85.265,s;MT,Roosevelt,48.225,-104.281,sx;NH,Hillsborough,42.951,-71.435,sx;NY,Westchester,41.113,-73.804,sx;PA,Potter,41.821,-77.981,sx;TX,Kleberg,27.514,-97.850,s;VA,Wythe,36.804,-81.228,sx;VT,Chittenden,44.532,-72.874,s;WI,Buffalo,44.577,-91.706,sx;WI,Jefferson,43.033,-88.894,s
+Harvey Sedges|NJ,Ocean,39.696,-74.166,i
+Harvey Square Shopping Center|AL,Shelby,33.285,-86.810,
+Harvey Station|MI,Marquette,46.499,-87.354,x
+Harvey Street Baptist Church|TX,Cooke,33.635,-97.146,c
+Harvey Street Building|NC,Beaufort,35.546,-77.047,s
+Harvey Swell|NH,Coos,44.918,-71.369,m
+Harvey Swell School|NH,Coos,44.905,-71.363,sx
+Harvey Tank|AZ,Gila,33.310,-110.762,l;NM,Socorro,33.985,-106.056,l
+Harvey Taylor Mine|NV,Mineral,38.562,-117.898,n
+Harvey Temple|LA,Jefferson,29.900,-90.075,c
+Harvey Trent Senior Cemetery|KY,Rowan,38.165,-83.268,g
+Harvey Tunnel|LA,Jefferson,29.898,-90.079,v
+Harvey Turner Elementary School|TX,Harris,29.646,-95.167,s
+Harvey Volunteer Fire Company|LA,Jefferson,29.853,-90.045,;LA,Jefferson,29.905,-90.073,
+Harvey Volunteer Fire Company 2 Sixth District|LA,Jefferson,29.873,-90.055,
+Harvey Warne Trail|CA,Marin,37.919,-122.531,t
+Harvey Wastewater Treatment Plant|LA,Jefferson,29.877,-90.066,
+Harvey West Park|CA,Santa Cruz,36.983,-122.036,p
+Harvey West Stadium|CA,Santa Cruz,36.983,-122.036,p
+Harvey Young Airport|OK,Tulsa,36.141,-95.826,a
+Harvey and Phebus Cemetery|IN,White,40.647,-86.785,g
+Harvey's Acres Airport|OR,Washington,45.439,-122.888,a
+Harvey's Chapel Cemetery|AR,Greene,36.213,-90.390,g
+Harvey-Genta Mine|NM,Colfax,36.948,-104.281,n
+Harvey-Mitchell Memorial Library|NH,Rockingham,43.036,-71.074,
+Harvey-Murry Dam|CO,Fremont,38.498,-105.414,d
+Harvey-Murry Reservoir|CO,Fremont,38.498,-105.414,l
+Harvey-Swanson Elementary School|MI,Oakland,42.845,-83.447,s
+Harveys Beach|CT,Middlesex,41.273,-72.395,e
+Harveys Canyon Reservoir|ID,Owyhee,42.528,-116.146,l
+Harveys Chapel|IN,Hamilton,40.159,-85.911,c
+Harveys Chapel Baptist Church|AR,Garland,34.563,-93.154,c
+Harveys Chapel United Methodist Church|AR,Greene,36.214,-90.391,c
+Harveys Creek Cemetery|WV,Lincoln,38.324,-82.056,g
+Harveys Island|GA,Chatham,31.877,-81.128,i
+Harveys Knob|VA,Botetourt,37.447,-79.724,m
+Harveys Knob Overlook|VA,Botetourt,37.445,-79.727,
+Harveys Lake|LA,Evangeline,30.790,-92.334,l;LA,Evangeline,30.793,-92.322,l;LA,Evangeline,30.847,-92.333,l;PA,Luzerne,41.365,-76.041,l
+Harveys Lake Borough Police Department|PA,Luzerne,41.350,-76.029,
+Harveys Lake Dam|VT,Caledonia,44.308,-72.140,d
+Harveys Lake Fire Department Station 138|PA,Luzerne,41.378,-76.033,
+Harveys Landing|FL,Leon,30.434,-84.560,
+Harveys Mountain|NC,Randolph,35.638,-79.792,m
+Harveys Neck|VA,Northumberland,37.805,-76.330,
+Harveys Point|VA,Northumberland,37.785,-76.309,
+Harveys Point Cemetery|IL,Marion,38.548,-88.905,g
+Harveys Point Church|IL,Marion,38.548,-88.905,c
+Harveys Point School|IL,Marion,38.549,-88.903,sx
+Harveys Pond|ME,Penobscot,44.901,-69.029,l;MS,Walthall,31.116,-90.156,l
+Harveys Recreation Complex|IA,Pottawattamie,41.227,-95.898,p
+Harveys Sawmill|MO,Washington,37.919,-91.008,x
+Harveys Store|MS,Lauderdale,32.472,-88.674,x;TN,Overton,36.514,-85.235,x
+Harveys V Reservoir|ID,Owyhee,42.508,-116.107,l
+Harveysburg Police Department|OH,Warren,39.504,-84.011,
+Harveytown Cemetery|WV,Cabell,38.401,-82.473,g
+Harveytown Elementary School|WV,Cabell,38.401,-82.473,sx
+Harveytown Overpass|WV,Cabell,38.397,-82.488,r
+Harveytown School|WV,Cabell,38.402,-82.483,sx
+Harveyville Elementary School|KS,Wabaunsee,38.786,-95.964,s
+Harveyville Sewer Treatment Plant|KS,Wabaunsee,38.789,-95.955,
+Harveyville United Methodist Church|KS,Wabaunsee,38.789,-95.962,c
+Harvieland Church|KY,Franklin,38.274,-84.916,c
+Harvieland School|KY,Franklin,38.247,-84.910,sx
+Harvik Ranch|TX,Crockett,30.345,-101.358,
+Harvill Cemetery|GA,Wilkinson,32.810,-83.193,g;MO,Christian,36.975,-92.929,g;TN,Hickman,35.801,-87.364,g
+Harvill Number 1 798-002 Dam|CA,Orange,33.863,-117.748,d
+Harvill Number 2 798 Dam|CA,Orange,33.863,-117.744,d
+Harville Baptist Church|GA,Bulloch,32.274,-81.723,c
+Harville Cemetery|AR,Logan,35.243,-93.913,g;TN,Hardin,35.200,-87.986,g
+Harville Lake|TX,Cooke,33.700,-96.959,l
+Harville Lake Dam|TX,Cooke,33.700,-96.959,d
+Harvin Clarendon County Library|SC,Clarendon,33.700,-80.211,
+Harvin Pond|SC,Clarendon,33.730,-80.235,l
+Harvin Pond Dam D-3489|SC,Clarendon,33.730,-80.235,d
+Harvin School|SC,Clarendon,33.775,-80.240,s;SC,Sumter,33.767,-80.526,sx
+Harvins Pond|SC,Sumter,34.092,-80.570,l
+Harvins Pond Dam D-1973|SC,Sumter,34.092,-80.570,d
+Harvison Cemetery|AR,Independence,35.781,-91.515,g
+Harvison Lake Dam|MS,Greene,31.010,-88.818,d
+Harvs Airport|NY,Wayne,43.119,-77.368,a
+Harvstack Reservoir|OR,Polk,44.885,-123.407,l
+Harvy Cemetery|TX,San Augustine,31.282,-94.287,g

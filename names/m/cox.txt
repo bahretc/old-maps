@@ -1,0 +1,218 @@
+Cox|ID,Bingham,43.367,-112.055,;ID,Idaho,45.973,-116.029,;NM,Sierra,33.019,-107.221,n;SD,Harding,45.899,-103.509,x
+Cox - Cooper Cemetery|MO,Osage,38.413,-91.684,g
+Cox - Morrow - Mitchell Cemetery|GA,Cobb,33.815,-84.573,g
+Cox Academy|CA,Alameda,37.747,-122.161,s
+Cox Activities Center|NE,Madison,42.049,-97.397,
+Cox Airport|NC,Wake,35.751,-78.863,a;SC,Greenville,34.824,-82.260,ax
+Cox Apple Orchard|MN,Le Sueur,44.291,-93.781,
+Cox Arboretum|OH,Montgomery,39.656,-84.232,p
+Cox Army Air Field|TX,Lamar,33.636,-95.451,x
+Cox Avenue Church of Christ|AL,Colbert,34.755,-87.683,c
+Cox Bar School|CA,Trinity,40.736,-123.259,s
+Cox Barton County Hospital|MO,Barton,37.506,-94.301,h
+Cox Bay|LA,Plaquemines,29.481,-89.620,l;TX,Calhoun,28.631,-96.519,b
+Cox Bridge|NC,Polk,35.285,-82.027,r;OH,Vinton,39.366,-82.461,r
+Cox Bridge Access Area|IL,Fayette,38.796,-89.194,p
+Cox Brook-Glinnis Cemetery|VT,Washington,44.188,-72.671,g
+Cox Business Park|KY,Boone,39.042,-84.631,
+Cox Butte|MT,Garfield,47.030,-107.533,m;OR,Harney,42.609,-119.370,m;OR,Jackson,42.320,-122.324,m;OR,Lane,44.226,-123.277,m
+Cox Butte Reservoir|OR,Harney,43.104,-119.810,l
+Cox Butte Waterhole|OR,Lake,42.601,-119.411,l
+Cox Camp Windmill|NM,Catron,34.544,-107.960,
+Cox Canyon Reservoir|OR,Harney,43.083,-119.810,l
+Cox Cemetery|AL,Dallas,32.055,-86.931,g;AL,Etowah,34.113,-86.075,g;AL,Lauderdale,34.803,-87.286,g;AL,Lauderdale,34.897,-87.547,g;AL,Lauderdale,34.921,-87.383,g;AL,Limestone,34.711,-87.105,g;AL,Marshall,34.304,-86.345,g;AR,Montgomery,34.468,-93.874,g;AR,Randolph,36.424,-90.829,g;AR,Washington,35.866,-94.399,g;GA,Fannin,34.882,-84.298,g;GA,Troup,33.054,-84.887,g;IA,Benton,42.199,-91.910,g;IA,Clarke,41.072,-93.814,g;IA,Harrison,41.540,-95.642,g;IL,Crawford,39.169,-87.778,g;IL,Pope,37.370,-88.652,g;IL,Schuyler,40.250,-90.783,g;IL,Vermilion,40.135,-87.738,g;IN,Boone,39.984,-86.260,g;IN,Boone,40.088,-86.638,g;IN,Dubois,38.291,-86.754,g;IN,Lawrence,38.803,-86.619,g;KY,Adair,37.140,-85.303,g;KY,Christian,36.891,-87.661,g;KY,Green,37.266,-85.455,g;KY,Hart,37.258,-86.085,g;KY,Hopkins,37.447,-87.592,g;KY,Jackson,37.522,-84.198,g;KY,Morgan,37.968,-83.396,g;KY,Pulaski,37.193,-84.732,g;MO,Adair,40.342,-92.808,g;MO,Bollinger,37.093,-90.091,g;MO,Douglas,36.904,-92.762,g;MO,Lawrence,36.943,-93.935,g;MO,Lincoln,39.117,-91.044,g;MO,Lincoln,39.136,-90.855,g;MO,Madison,37.400,-90.411,g;MO,Nodaway,40.571,-94.882,g;MO,Osage,38.450,-91.670,g;MO,Phelps,38.033,-91.675,g;MO,Ray,39.337,-94.182,g;MO,Vernon,37.861,-94.571,g;MO,Wright,37.245,-92.450,g;MS,Amite,31.058,-90.802,g;MS,DeSoto,34.904,-89.798,g;MS,Hinds,32.517,-90.485,g;MS,Marshall,34.657,-89.613,g;NC,Ashe,36.510,-81.666,g;NC,Columbus,34.068,-78.755,g;NC,Jackson,35.298,-83.190,g;NC,Mitchell,35.904,-82.140,g;NM,Chaves,32.787,-105.308,g;NM,Lea,33.076,-103.300,g;NY,Monroe,42.989,-77.743,g;OH,Coshocton,40.189,-81.951,g;OH,Greene,39.840,-84.031,g;OR,Douglas,43.117,-123.437,g;OR,Marion,44.819,-123.077,g;TN,Anderson,36.161,-84.066,g;TN,Bledsoe,35.657,-85.150,g;TN,Blount,35.808,-84.086,g;TN,Claiborne,36.390,-83.707,g;TN,Decatur,35.629,-88.189,g;TN,Dickson,36.092,-87.352,g;TN,Giles,35.384,-86.932,g;TN,Henry,36.317,-88.214,g;TN,Henry,36.380,-88.459,g;TN,Maury,35.665,-86.944,g;TN,Meigs,35.462,-84.834,g;TN,Moore,35.313,-86.494,g;TN,Sullivan,36.435,-82.532,g;TN,Sullivan,36.446,-82.538,g;TN,Sullivan,36.540,-82.344,g;TN,Sullivan,36.594,-81.977,g;TN,Sullivan,36.594,-81.979,g;TN,Union,36.231,-83.823,g;TN,Union,36.271,-83.790,g;TN,Union,36.284,-83.809,g;TN,Union,36.353,-83.839,g;TN,Union,36.370,-83.844,g;TN,Washington,36.412,-82.560,g;TN,Weakley,36.191,-88.712,g;TX,Brazos,30.427,-96.211,g;TX,Burleson,30.521,-96.822,g;TX,Dallas,32.842,-96.732,g;TX,Jackson,29.080,-96.823,g;TX,Limestone,31.409,-96.421,g;TX,McCulloch,31.453,-99.129,g;TX,McLennan,31.337,-97.227,g;TX,Parker,32.732,-97.943,g;TX,Van Zandt,32.451,-95.772,g;VA,Carroll,36.839,-80.587,g;VA,Grayson,36.593,-81.178,g;VA,Scott,36.599,-82.347,g;VA,Scott,36.603,-82.330,g;VA,Scott,36.611,-82.320,g;VA,Scott,36.755,-82.708,g;VA,Scott,36.772,-82.560,g;VA,Scott,36.797,-82.429,g;VA,Scott,36.801,-82.402,g;VA,Scott,36.815,-82.503,g;VA,Smyth,36.931,-81.442,g;VA,Wise,36.956,-82.513,g;WV,Ohio,40.171,-80.580,g;WV,Roane,38.703,-81.296,g;WV,Wayne,38.103,-82.420,g;WV,Wayne,38.108,-82.431,g
+Cox Cemetery Church|WV,Nicholas,38.528,-80.751,c
+Cox Cemetery Number 3|TN,Anderson,36.009,-84.145,g
+Cox Cemetery One|KY,Rowan,38.181,-83.268,g
+Cox Cemetery Two|KY,Rowan,38.133,-83.226,g
+Cox Chapel|MO,Atchison,40.573,-95.736,cx;MO,Bollinger,37.093,-90.091,cx;MS,George,30.980,-88.790,c;NC,Randolph,35.692,-79.607,c;SC,Greenville,35.070,-82.481,c;TX,Henderson,32.312,-95.836,c;VA,Grayson,36.578,-81.228,c;VA,Grayson,36.580,-81.237,;VA,Scott,36.760,-82.717,c
+Cox Chapel Baptist Church Graveyard|SC,Greenville,35.070,-82.481,g
+Cox Chapel Cemetery|AL,Bibb,32.854,-86.884,g;OK,Bryan,34.058,-96.404,g;VA,Scott,36.761,-82.717,g
+Cox Chapel School|MO,Atchison,40.571,-95.726,sx
+Cox Chapel United Methodist Church|AL,Bibb,32.855,-86.884,c;AL,Etowah,34.116,-86.079,c
+Cox Church|SD,Harding,45.906,-103.502,c
+Cox Communication Office - Gainesville|FL,Alachua,29.710,-82.390,
+Cox Corral Tank|AZ,Graham,33.514,-109.532,l
+Cox Cove|ME,Knox,44.136,-68.879,b
+Cox Creek|MD,Anne Arundel,38.851,-76.543,b;MD,Anne Arundel,39.176,-76.523,b;NC,Hyde,35.436,-76.519,b;NC,Pamlico,35.202,-76.614,b
+Cox Creek Baptist Church|KY,Nelson,37.900,-85.462,c
+Cox Creek Bridge|AL,Shelby,33.448,-86.655,r;MS,Hinds,32.444,-90.485,r
+Cox Creek Church|NC,McDowell,35.818,-82.041,c
+Cox Creek Gap|NC,Yancey,35.983,-82.346,w
+Cox Creek Lake|AR,Grant,34.171,-92.625,l
+Cox Creek Lake Dam|AR,Grant,34.179,-92.622,d
+Cox Creek Landing Recreation Area|AR,Clark,34.277,-93.321,p
+Cox Creek Park|AL,Lauderdale,34.838,-87.680,p
+Cox Creek Point|AL,Shelby,33.462,-86.658,
+Cox Creek Rest Area|IA,Clayton,42.782,-91.454,
+Cox Creek School|KY,Nelson,37.905,-85.468,s
+Cox Creek Townhall|IA,Clayton,42.780,-91.455,
+Cox Crossing School|MO,Laclede,37.781,-92.559,sx
+Cox Cypress Lake|AR,Arkansas,34.296,-91.627,l
+Cox Dam|AL,Chambers,32.863,-85.578,d;GA,Muscogee,32.555,-84.730,d;NC,Stokes,36.288,-80.436,d;WY,Crook,44.275,-105.037,d
+Cox Dam Number 1|NE,Cherry,42.251,-101.366,d
+Cox Dam Number 1-A|NE,Cherry,42.233,-101.315,d
+Cox Dam Number 2|NE,Cherry,42.236,-101.326,d;NE,Cherry,42.237,-101.325,l
+Cox District Reservoir Dam|VT,Windsor,43.616,-72.562,d
+Cox Elementary School|KY,Casey,37.465,-84.970,sx;OH,Greene,39.688,-83.946,s
+Cox Family Cemetery|AL,Marion,34.176,-87.931,g;AZ,Mohave,36.953,-112.892,g;IL,Pike,39.516,-90.701,g
+Cox Farm Airport|TN,Loudon,35.801,-84.342,a
+Cox Ferry|AR,Randolph,36.160,-91.043,x;VA,Grayson,36.580,-81.207,x
+Cox Ferry Lake|SC,Horry,33.797,-79.051,l
+Cox Field|NC,Columbus,34.040,-78.740,a;TX,Lamar,33.637,-95.457,a
+Cox Fine Arts Center|OH,Franklin,39.996,-82.993,
+Cox Fitness Center|TX,Harris,29.715,-95.409,
+Cox Flat|MO,Madison,37.466,-90.348,l
+Cox Ford|VA,Grayson,36.583,-81.087,
+Cox Ford Covered Bridge|IN,Parke,39.885,-87.224,r
+Cox Gap|AL,Etowah,34.119,-86.075,w;AL,Marshall,34.212,-86.393,w;AL,St. Clair,33.785,-86.240,w;TX,Comanche,31.815,-98.690,w
+Cox Graveyard|KY,Casey,37.467,-84.972,g
+Cox Grove Church|NC,Ashe,36.477,-81.387,c
+Cox Grove Lake|OR,Harney,43.082,-119.855,l
+Cox Hall|GA,DeKalb,33.793,-84.323,;NC,Orange,35.786,-78.671,;NY,Monroe,43.125,-77.800,;VA,Prince Edward,37.300,-78.399,;WV,Kanawha,38.333,-81.618,
+Cox Head|ME,Sagadahoc,43.767,-69.788,m
+Cox Hill|IN,Perry,37.938,-86.730,m;MO,Scott,37.167,-89.653,m;WI,La Crosse,44.066,-91.182,m
+Cox Hole|KY,Green,37.274,-85.464,l
+Cox Hollow Lake|WI,Iowa,43.009,-90.111,l
+Cox Hollow Number 2 2WP1783 Dam|WI,Iowa,43.027,-90.085,d
+Cox Hollow Number One Dam|WI,Iowa,43.013,-90.106,d
+Cox Home Ranch|NM,Doña Ana,32.383,-106.518,
+Cox Hurd Cemetery|ME,York,43.134,-70.742,g
+Cox Island|AL,Lauderdale,34.821,-87.480,ix;MD,Frederick,39.233,-77.466,i;OR,Lane,43.972,-124.063,i;PA,Perry,40.361,-77.008,i;TN,Hawkins,36.461,-82.849,i
+Cox Knob|KY,Barren,37.107,-86.023,m;KY,Pulaski,37.149,-84.555,m;KY,Pulaski,37.186,-84.731,m;KY,Rockcastle,37.282,-84.414,m;NC,Caldwell,35.980,-81.360,m;NC,Yancey,35.897,-82.162,m
+Cox Knoll|UT,Sanpete,39.272,-111.412,m
+Cox Lake|AL,Chambers,32.865,-85.576,q;AR,Conway,35.120,-92.633,q;AR,Miller,33.491,-93.951,l;AR,Polk,34.571,-94.243,l;FL,Collier,26.261,-81.469,l;GA,Coweta,33.334,-84.701,l;GA,Muscogee,32.556,-84.733,l;GA,Pickens,34.426,-84.298,l;GA,Rabun,34.909,-83.385,l;IL,Wayne,38.316,-88.353,l;IN,Morgan,39.539,-86.380,l;MI,Barry,42.560,-85.336,l;MI,Gogebic,46.243,-89.426,l;MN,Clearwater,47.190,-95.366,l;MS,Benton,34.694,-89.290,l;MS,Prentiss,34.667,-88.702,l;NC,Randolph,35.758,-79.753,l;NC,Stokes,36.288,-80.436,l;NC,Surry,36.371,-80.523,l;NM,Catron,34.171,-108.093,l;SC,Marion,34.127,-79.229,l;SD,Lawrence,44.565,-103.994,l;TX,Anderson,31.976,-95.963,l;TX,Brazoria,29.075,-95.235,l;TX,Henderson,32.255,-95.860,l;TX,Navarro,32.035,-96.630,l;WA,Okanogan,48.206,-118.895,l
+Cox Lake Dam|AR,Miller,33.492,-93.952,d;AR,Polk,34.570,-94.242,d;GA,Rabun,34.910,-83.386,d;IL,Wayne,38.315,-88.356,d;IN,Morgan,39.538,-86.380,d;MS,Prentiss,34.597,-88.567,d;MS,Rankin,32.150,-89.803,d;NC,Randolph,35.758,-79.752,d;TX,Anderson,31.973,-95.964,d;TX,Henderson,32.255,-95.860,d;TX,Navarro,32.037,-96.629,d
+Cox Lakes|CO,Archuleta,37.029,-106.526,l
+Cox Landing|MD,Wicomico,38.339,-75.714,;NC,Craven,35.333,-77.372,;VA,Suffolk (city),36.590,-76.909,
+Cox Landing Branch Library|WV,Cabell,38.473,-82.304,
+Cox Landing Elementary School|WV,Cabell,38.473,-82.304,s
+Cox Landing Middle School|WV,Cabell,38.475,-82.305,sx
+Cox Lane Park|TX,Dallas,32.896,-96.850,p
+Cox Library|MA,Norfolk,42.257,-71.069,
+Cox Lot|ME,York,43.125,-70.641,g
+Cox Low Gap|TN,Maury,35.550,-87.290,w
+Cox Medical Center|MO,Taney,36.651,-93.222,h
+Cox Medical Centers Meyer Orthopedic and Rehabilitation Hospital|MO,Greene,37.150,-93.279,h
+Cox Medical Centers North Hospital|MO,Greene,37.225,-93.290,h
+Cox Medical Centers South Hospital|MO,Greene,37.145,-93.280,h
+Cox Mill|AL,Barbour,31.761,-85.440,x;AL,Etowah,34.111,-86.059,x;AL,St. Clair,33.804,-86.224,x;NC,Alleghany,36.519,-81.221,x;NC,Johnston,35.335,-78.216,
+Cox Mine|CO,Archuleta,37.313,-106.992,n;CO,Clear Creek,39.704,-105.736,n;NM,Sierra,33.029,-107.217,n;OR,Josephine,42.275,-123.805,nx;WY,Sweetwater,42.081,-107.746,n
+Cox Mini Farms Pond|SC,Pickens,34.943,-82.595,l
+Cox Mini Farms Pond Dam D-1938|SC,Pickens,34.943,-82.597,d
+Cox Monett Hospital|MO,Barry,36.927,-93.931,h
+Cox Mountain|GA,Pickens,34.448,-84.296,m;NC,Randolph,35.655,-79.782,m;VT,Rutland,43.738,-73.027,m
+Cox Neck|MD,Queen Anne's,38.941,-76.297,
+Cox Park|SC,Horry,33.825,-78.961,p;TX,Bell,31.082,-97.658,p
+Cox Pass Trailhead|OR,Lake,42.385,-120.378,
+Cox Pavillon|NV,Clark,36.104,-115.143,
+Cox Peak|NM,Catron,34.203,-108.067,m;NM,Doña Ana,31.914,-107.083,m
+Cox Pinnacle|ME,Cumberland,43.942,-70.063,m
+Cox Pit Number Two|NM,Doña Ana,32.308,-106.709,n
+Cox Point|MD,Baltimore,39.293,-76.464,;ME,Cumberland,43.889,-70.627,;TX,Calhoun,28.641,-96.518,
+Cox Point Park|MD,Baltimore,39.295,-76.464,p
+Cox Pond|AZ,Mohave,36.614,-113.595,l;FL,Washington,30.562,-85.727,l;GA,Baker,31.340,-84.391,l;MA,Franklin,42.573,-72.870,l;ME,York,43.217,-70.771,l;MI,Alger,46.378,-86.622,l;MI,Grand Traverse,44.667,-85.678,l;NC,Richmond,34.890,-79.726,l;SC,Oconee,34.687,-83.173,l;SC,Pickens,34.930,-82.603,l
+Cox Pond Dam D-1939|SC,Pickens,34.930,-82.603,d
+Cox Ponds|SC,Anderson,34.525,-82.472,l
+Cox Prairie|GA,Ware,30.892,-82.469,q
+Cox Prairie School|IL,Jackson,37.908,-89.321,sx
+Cox Prospect|TN,Greene,36.208,-82.832,n
+Cox Ranch|AZ,Graham,32.702,-109.227,;CA,Riverside,33.983,-116.708,;CA,Shasta,41.032,-121.893,;CO,Rio Blanco,39.831,-108.004,;MT,Beaverhead,45.388,-113.474,;MT,Lewis and Clark,47.059,-112.416,;MT,Park,45.955,-110.466,;MT,Rosebud,45.231,-106.508,;NM,Catron,34.548,-108.632,;NM,Doña Ana,31.835,-107.089,;NM,Eddy,32.828,-104.834,x;NM,Grant,32.216,-108.434,;NM,Luna,31.895,-107.993,;NM,Quay,35.329,-103.362,;NM,Socorro,33.554,-107.626,;TX,Glasscock,31.818,-101.431,;TX,Irion,31.327,-101.119,
+Cox Reservoir|AR,Arkansas,34.369,-91.544,l;CO,Montezuma,37.549,-108.391,l;NM,Doña Ana,32.479,-106.416,l;OR,Crook,44.435,-120.493,l;OR,Klamath,42.291,-121.396,l;TX,Frio,29.087,-98.904,l;VT,Windsor,43.616,-72.564,l;WY,Crook,44.273,-105.037,l
+Cox Reservoir Dam|TX,Frio,29.089,-98.904,d
+Cox Reservoir Number 1|NE,Cherry,42.234,-101.321,l;NE,Cherry,42.251,-101.366,l
+Cox Residence Hall|VA,Prince Edward,37.300,-78.399,
+Cox Rock|OR,Lane,44.111,-124.126,i
+Cox School|AL,Marengo,32.088,-87.910,s;AR,Arkansas,34.020,-91.294,sx;FL,Polk,28.056,-81.953,s;GA,Colquitt,31.169,-83.774,s;GA,Washington,32.977,-83.038,sx;IL,De Witt,40.069,-88.860,sx;IL,Fulton,40.291,-90.406,sx;IL,Henderson,40.698,-90.875,sx;IL,Knox,40.735,-90.006,sx;IL,Stark,41.043,-89.811,sx;IN,Jackson,38.874,-85.891,s;KS,Saline,38.936,-97.520,s;KY,Carroll,38.672,-85.123,sx;MO,Buchanan,39.550,-94.810,s;MO,Carroll,39.298,-93.452,s;MO,Lafayette,38.986,-93.980,sx;MO,Lafayette,39.195,-93.666,sx;MO,Monroe,39.646,-91.885,sx;MO,Scotland,40.501,-92.323,sx;NC,Pitt,35.525,-77.484,s;NE,Cherry,42.234,-101.374,s;SD,Harding,45.906,-103.462,s;WI,Rock,42.789,-89.087,s;WV,Summers,37.686,-80.793,sx
+Cox Stadium|CA,San Francisco,37.725,-122.478,p
+Cox Station|NV,Churchill,39.169,-118.540,x
+Cox Store|TN,Haywood,35.645,-89.452,x;TN,Jefferson,36.011,-83.468,x
+Cox Street Elementary School|MA,Middlesex,42.397,-71.541,s
+Cox Street School|MA,Middlesex,42.397,-71.541,s
+Cox Tank|AZ,Coconino,35.123,-111.851,l;AZ,Mohave,36.607,-113.474,l;NM,Chaves,32.724,-105.226,l;NM,Doña Ana,32.493,-106.798,l;NM,Doña Ana,32.640,-106.701,l;NM,Sierra,32.931,-106.944,l;NM,Sierra,33.361,-107.959,l;TX,Culberson,31.970,-104.888,l;TX,Jeff Davis,31.046,-104.110,l;TX,Kinney,29.151,-100.438,l;TX,Knox,33.596,-99.656,l;TX,Reeves,31.692,-104.020,l
+Cox Tunnels|OR,Grant,44.870,-118.386,n
+Cox United Methodist Church|OH,Licking,40.047,-82.442,c
+Cox View Cemetery|TN,Knox,35.997,-84.092,g
+Cox Volunteer Fire Department Station 6|GA,McIntosh,31.452,-81.558,
+Cox Windmill|NM,Lincoln,33.826,-105.653,;NM,Union,36.687,-103.929,;TX,Pecos,30.493,-102.655,;TX,Reeves,30.915,-103.537,
+Cox and Carver Cemetery|MS,Webster,33.661,-89.506,g
+Cox and Cox Mines|CO,Las Animas,37.257,-104.556,n
+Cox and Rose Mine|NV,Lander,39.493,-117.070,n
+Cox's Dam|NY,Westchester,41.214,-73.554,d
+Cox's Plant Farm|IN,Hendricks,39.669,-86.524,
+Cox's Row|DC,District of Columbia,38.907,-77.066,
+Cox-Atkin Tank|AZ,Mohave,36.606,-113.475,l
+Cox-Burton Graves|TX,Hamilton,31.773,-97.839,g
+Cox-Coyour Memorial Air Field|MN,Lake of the Woods,48.599,-95.187,a
+Cox-Davis School|TN,Smith,36.339,-86.029,s
+Cox-Grantham Airfield|NC,Wayne,35.292,-78.178,a
+Cox-Hubbard Cemetery|VA,Russell,36.986,-81.977,g
+Cox-Snow Music Center|IA,Marion,41.401,-92.920,
+Coxburg Cemetery|MS,Holmes,32.999,-90.210,g
+Coxcomb Hill|AZ,Coconino,35.325,-112.259,m;OR,Clatsop,46.181,-123.818,m
+Coxcomb Mountain|NC,Yancey,35.818,-82.373,m;WY,Park,44.372,-109.752,m
+Coxcomb Peak|CO,Ouray,38.080,-107.534,m
+Coxcomb Tunnel|CA,Riverside,33.879,-115.324,v
+Coxcombe Butte|MT,Meagher,46.723,-110.938,m
+Coxcy Gulch Mine|MT,Lewis and Clark,46.687,-111.644,n
+Coxe Cage|CT,New Haven,41.311,-72.962,
+Coxe Park|PA,Philadelphia,39.957,-75.176,p
+Coxe School|MO,Platte,39.468,-94.901,s
+Coxes Bay|MD,Queen Anne's,38.940,-76.312,b
+Coxes Creek Dam|PA,Somerset,40.012,-79.056,d
+Coxes Providence Church|TX,Milam,30.822,-96.829,c
+Coxes Providence Community Cemetery|TX,Milam,30.822,-96.820,g
+Coxes Valley Trail|PA,Mifflin,40.745,-77.607,t
+Coxey Church|AL,Limestone,34.797,-87.134,c
+Coxey Creek Trail|ID,Valley,45.192,-115.020,t
+Coxey Hill|CA,San Diego,33.159,-117.256,m
+Coxey Meadow|CA,San Bernardino,34.333,-117.069,q
+Coxey Pond|MN,St. Louis,47.998,-92.024,l
+Coxey Ranch|CA,San Bernardino,34.335,-117.069,x
+Coxhat Pond|NJ,Salem,39.529,-75.345,l
+Coxhat Pond Dam|NJ,Salem,39.530,-75.344,d
+Coxing Cemetery|NY,Ulster,41.832,-74.112,g
+Coxit Creek Trail|WA,Okanogan,48.688,-119.800,tx
+Coxit Mountain|WA,Okanogan,48.690,-119.846,m
+Coxs Bald|MO,Taney,36.674,-93.306,m
+Coxs Chapel|TN,Crockett,35.822,-89.015,c
+Coxs Chapel Cemetery|VA,Grayson,36.579,-81.228,g
+Coxs Corner|OR,Sherman,45.330,-120.789,
+Coxs Creek Dam|TX,Calhoun,28.664,-96.526,d
+Coxs Creek Reservoir|TX,Calhoun,28.665,-96.530,l
+Coxs Crossing|OR,Linn,44.659,-122.960,x
+Coxs Ferry|GA,Lee,31.896,-83.933,x;IN,Washington,38.761,-86.282,x;MS,Hinds,32.521,-90.486,;SC,Horry,33.793,-79.051,x
+Coxs Gap|TX,Coke,32.002,-100.373,w
+Coxs Hammock Airport|FL,Martin,27.072,-80.520,ax
+Coxs Hideaway Airport|PA,Bucks,40.217,-75.066,ax
+Coxs Lake|KY,Taylor,37.455,-85.335,l
+Coxs Landing|AL,Clarke,31.832,-88.167,
+Coxs Landing United Methodist Church|WV,Cabell,38.469,-82.304,c
+Coxs Mill|AL,Tuscaloosa,33.214,-87.326,x;MO,Lincoln,39.199,-91.175,x
+Coxs Pond|AL,Talladega,33.429,-86.143,l
+Coxs Ranch|UT,Beaver,38.194,-112.558,
+Coxs Station Historical Marker|KY,Nelson,37.889,-85.471,p
+Coxs Store|MS,Choctaw,33.406,-89.323,x
+Coxs Store Volunteer Fire Department|OK,Comanche,34.637,-98.213,
+Coxs Towing Company Lake Dam|MS,Washington,32.125,-91.018,d
+Coxs Well Airport|ID,Blaine,43.218,-113.229,a
+Coxsackie Ambulance Service|NY,Greene,42.356,-73.807,
+Coxsackie Correctional Facility|NY,Greene,42.344,-73.837,
+Coxsackie Fire Station Number 1|NY,Greene,42.360,-73.818,
+Coxsackie Fire Station Number 3|NY,Greene,42.360,-73.818,
+Coxsackie High School|NY,Greene,42.354,-73.802,s
+Coxsackie Island|NY,Greene,42.365,-73.794,i
+Coxsackie Lighthouse|NY,Greene,42.380,-73.795,
+Coxsackie Reservoir|NY,Greene,42.372,-73.865,l
+Coxsackie Theatre|NY,Greene,42.352,-73.796,
+Coxsackie Toll Plaza|NY,Greene,42.394,-73.827,
+Coxsackie Town Hall|NY,Greene,42.355,-73.819,
+Coxsackie Village Cemetery|NY,Greene,42.357,-73.811,g
+Coxsackie Village Wastewater Treatment Plant|NY,Greene,42.349,-73.793,
+Coxsackie Volunteer Fire Department  Hamilton Steamer Company 2|NY,Greene,42.356,-73.806,
+Coxsackie Yacht Club|NY,Greene,42.363,-73.797,
+Coxsackie-Athens Central School|NY,Greene,42.352,-73.809,s
+Coxton|PA,Luzerne,41.356,-75.799,
+Coxton Lake|PA,Wayne,41.862,-75.442,l
+Coxton Railroad Station|KY,Harlan,36.858,-83.270,x
+Coxwell Swamp|FL,Gulf,30.156,-85.287,q

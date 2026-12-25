@@ -1,0 +1,62 @@
+T C Almon Recreation Center|AL,Morgan,34.573,-86.936,
+T C Ayers Park|TX,Nueces,27.800,-97.409,p
+T C Drop Dam Reservoir|MT,Valley,47.985,-106.987,l
+T C Fambro Dam|TX,Stephens,32.710,-98.875,d
+T C Fambro Reservoir|TX,Stephens,32.710,-98.875,l
+T C Farms|WI,Grant,43.024,-90.677,
+T C Holbrook Elementary School|MI,Eaton,42.753,-84.755,s
+T C I Lake Dam|AL,Jefferson,33.442,-86.970,d
+T C Jester Park|TX,Harris,29.825,-95.455,p
+T C Knapp Elementary School|OH,Stark,40.771,-81.450,s
+T C Martin Elementary School|MD,Charles,38.539,-76.843,s
+T C Miller Elementary School|VA,Lynchburg (city),37.398,-79.167,s
+T C Morris Ranch|MT,Toole,48.872,-111.316,
+T C Moss Pond|SC,Calhoun,33.599,-80.701,l
+T C Null Dam|AL,Sumter,32.355,-88.035,d
+T C Null Lake|AL,Sumter,32.355,-88.035,l
+T C Passois Elementary School|MA,Worcester,42.598,-71.722,s
+T C Ranch|FL,Sarasota,27.344,-82.292,
+T C Steele Junior High School|IN,Marion,39.824,-86.016,s
+T C Stricklin Lake|TX,Zavala,28.853,-99.875,l
+T C Stricklin Lake Dam|TX,Zavala,28.852,-99.874,d
+T C Wilemon Elementary School|TX,Ellis,32.396,-96.849,s
+T C Williams High School - King Street Campus|VA,Alexandria (city),38.824,-77.085,s
+T C Williams High School - Minnie Howard Campus|VA,Alexandria (city),38.828,-77.095,s
+T C Winkle Prospect|AR,Izard,35.944,-91.833,n
+T Caffey Robertson Lake Dam|MS,DeSoto,34.858,-89.980,d
+T Caffey Robertson Pond Dam|MS,DeSoto,34.848,-88.982,d
+T Carl Buice School|GA,Gwinnett,34.106,-84.036,s
+T Claim|NM,Lincoln,33.496,-105.808,n
+T Claims|NM,San Miguel,35.629,-104.487,n
+T Coleman|TX,La Salle,28.130,-99.360,
+T Cook Pond Dam|MS,Neshoba,32.770,-89.035,d
+T Cribb Pond|SC,Spartanburg,35.040,-82.137,l
+T Cribb Pond Dam D-2175|SC,Spartanburg,35.040,-82.136,d
+T Cross K Ranch|CA,Riverside,34.002,-116.614,
+T Cross Ranch|CO,Park,38.775,-105.444,;WY,Fremont,43.710,-109.638,
+T Cross T Ranch|WY,Crook,44.775,-104.485,
+T and C Greenhouse|MD,Washington,39.689,-77.646,
+T-C Aggregates Quarry|CO,Pitkin,39.271,-106.885,n
+T-Cross Ranch|CO,Lincoln,38.952,-103.320,;CO,Lincoln,38.952,-106.321,
+TC Field|SD,Edmunds,45.450,-99.009,a
+TC Ranch|TX,Hudspeth,31.877,-105.166,
+TC Reservoir|OR,Malheur,43.068,-117.210,l
+TC Roberson High School|NC,Buncombe,35.486,-82.535,s
+TC Steele State Memorial|IN,Brown,39.131,-86.348,p
+TCJC-Northeast Campus Heliport|TX,Tarrant,32.847,-97.189,a
+TCJC-South Campus Heliport|TX,Tarrant,32.664,-97.286,a
+TCLP Tank|NM,Taos,36.389,-105.867,l
+TCN Behavioral Health Services - Xenia|OH,Greene,39.686,-83.937,
+TCU Recreation Center|TX,Tarrant,32.708,-97.364,p
+TCU Tank|TX,La Salle,28.404,-98.975,l
+Tchalchuitl Mines Historic Site|NM,Cibola,35.255,-107.986,
+Tchefuncta Country Club|LA,St. Tammany,30.428,-90.131,
+Tchefuncta Lighthouse|LA,St. Tammany,30.379,-90.169,x
+Tchefuncte Middle School|LA,St. Tammany,30.389,-90.102,s
+Tchoutacabouffa River Bridge|MS,Harrison,30.460,-88.939,r
+Tchula City Landing|MS,Holmes,33.186,-90.226,x
+Tchula Junction|MS,Holmes,33.161,-90.233,x
+Tchula Police Department|MS,Holmes,33.183,-90.223,
+Tchula Sewage Lagoon Dam|MS,Holmes,33.182,-90.233,d
+Tchula Volunteer Fire Department|MS,Holmes,33.182,-90.224,
+Tchulahoma Baptist Church|TN,Shelby,35.022,-89.959,c

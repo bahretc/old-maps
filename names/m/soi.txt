@@ -1,0 +1,810 @@
+Soil Conservation Service 1 Dam|TX,Jack,33.423,-98.104,d;TX,Jim Wells,27.925,-98.177,d
+Soil Conservation Service 11 Dam|TX,Jack,33.323,-98.004,d
+Soil Conservation Service 12 Dam|TX,Jack,33.302,-98.010,d
+Soil Conservation Service 2 Dam|TX,Duval,27.947,-98.310,d;TX,Jack,33.412,-98.089,d
+Soil Conservation Service 3 Dam|TX,Jack,33.407,-98.057,d
+Soil Conservation Service 3b Dam|TX,Jack,33.428,-98.059,d
+Soil Conservation Service 4 Dam|TX,Jim Wells,27.894,-98.167,d
+Soil Conservation Service 6 Dam|TX,Jack,33.340,-98.030,d;TX,Jim Wells,27.842,-98.210,d
+Soil Conservation Service 7 Dam|TX,Jim Wells,27.832,-98.179,d
+Soil Conservation Service 8 Dam|TX,Jim Wells,27.850,-98.185,d
+Soil Conservation Service 9 Dam|TX,Jack,33.332,-98.010,d;TX,Jim Wells,27.855,-98.142,d
+Soil Conservation Service Debris Basin 102|TX,Montague,33.775,-97.588,l
+Soil Conservation Service Debris Basin 102 Dam|TX,Montague,33.773,-97.589,d
+Soil Conservation Service Debris Basin 104|TX,Montague,33.768,-97.589,l
+Soil Conservation Service Debris Basin 104 Dam|TX,Montague,33.767,-97.587,d
+Soil Conservation Service Debris Basin 105|TX,Montague,33.767,-97.597,l
+Soil Conservation Service Debris Basin 105 Dam|TX,Montague,33.765,-97.597,d
+Soil Conservation Service Debris Basin 110|TX,Montague,33.656,-97.664,l
+Soil Conservation Service Debris Basin 110 Dam|TX,Montague,33.657,-97.664,d
+Soil Conservation Service Debris Basin 112|TX,Montague,33.744,-97.660,l
+Soil Conservation Service Debris Basin 112 Dam|TX,Montague,33.743,-97.660,d
+Soil Conservation Service Debris Basin 115|TX,Montague,33.671,-97.660,l
+Soil Conservation Service Debris Basin 115 Dam|TX,Montague,33.672,-97.660,d
+Soil Conservation Service Debris Basin 116|TX,Montague,33.674,-97.643,l
+Soil Conservation Service Debris Basin 116 Dam|TX,Montague,33.675,-97.644,d
+Soil Conservation Service Debris Basin 117|TX,Montague,33.682,-97.649,l
+Soil Conservation Service Debris Basin 117 Dam|TX,Montague,33.682,-97.649,d
+Soil Conservation Service Debris Basin 118|TX,Montague,33.680,-97.636,l
+Soil Conservation Service Debris Basin 118 Dam|TX,Montague,33.682,-97.637,d
+Soil Conservation Service Debris Basin 119|TX,Montague,33.688,-97.634,l
+Soil Conservation Service Debris Basin 119 Dam|TX,Montague,33.688,-97.634,d
+Soil Conservation Service Debris Basin 120|TX,Montague,33.683,-97.628,l
+Soil Conservation Service Debris Basin 120 Dam|TX,Montague,33.683,-97.629,d
+Soil Conservation Service Debris Basin 121|TX,Montague,33.690,-97.627,l
+Soil Conservation Service Debris Basin 121 Dam|TX,Montague,33.690,-97.627,d
+Soil Conservation Service Debris Basin 122|TX,Montague,33.750,-97.678,l
+Soil Conservation Service Debris Basin 122 Dam|TX,Montague,33.752,-97.677,d
+Soil Conservation Service Grade Stabilization Structure 102|TX,Hill,32.115,-97.180,d
+Soil Conservation Service Grade Stabilization Structure 103|TX,McLennan,31.778,-97.037,d
+Soil Conservation Service Grade Stabilization Structure 105|TX,Hill,32.108,-97.180,d
+Soil Conservation Service Grade Stabilization Structure 106|TX,Hill,32.103,-97.184,d
+Soil Conservation Service Grade Stabilization Structure 11-2|TX,Hill,32.140,-97.225,d
+Soil Conservation Service Grade Stabilization Structure 11-3|TX,Hill,32.122,-97.227,d
+Soil Conservation Service Grade Stabilization Structure 14-1|TX,Hill,32.140,-97.202,d
+Soil Conservation Service Grade Stabilization Structure 14-2|TX,Hill,32.127,-97.192,d
+Soil Conservation Service Grade Stabilization Structure 15-1|TX,Hill,32.073,-97.195,d
+Soil Conservation Service Grade Stabilization Structure 20-1|TX,Hill,32.042,-97.179,d
+Soil Conservation Service Grade Stabilization Structure 5-1|TX,Hill,31.885,-97.040,d
+Soil Conservation Service Lake|MD,Prince George's,39.012,-76.847,l
+Soil Conservation Service Lake 1|TX,Dickens,33.647,-100.905,l
+Soil Conservation Service Lake 21|TX,Hopkins,33.003,-95.740,l
+Soil Conservation Service Lake Dam|MD,Prince George's,39.013,-76.851,d
+Soil Conservation Service Land Stabilization Structure 3-7|TX,Montague,33.615,-97.640,d
+Soil Conservation Service Land Stabilization Structure 3-7 Reservoir|TX,Montague,33.615,-97.640,l
+Soil Conservation Service Sediment Control Structure 10-3|TX,Montague,33.442,-97.584,d
+Soil Conservation Service Sediment Control Structure 10-3 Reservoir|TX,Montague,33.442,-97.584,l
+Soil Conservation Service Sediment Control Structure 101|TX,Montague,33.632,-97.612,d
+Soil Conservation Service Sediment Control Structure 101 Reservoir|TX,Montague,33.632,-97.612,l
+Soil Conservation Service Sediment Control Structure 103|TX,Montague,33.623,-97.589,d;TX,Montague,33.623,-97.589,l
+Soil Conservation Service Sediment Control Structure 104|TX,Montague,33.620,-97.620,d
+Soil Conservation Service Sediment Control Structure 104 Reservoir|TX,Montague,33.620,-97.620,l
+Soil Conservation Service Sediment Control Structure 105|TX,Montague,33.600,-97.572,d
+Soil Conservation Service Sediment Control Structure 105 Reservoir|TX,Montague,33.600,-97.572,l
+Soil Conservation Service Sediment Control Structure 106|TX,Montague,33.613,-97.520,d
+Soil Conservation Service Sediment Control Structure 106 Reservoir|TX,Montague,33.613,-97.520,l
+Soil Conservation Service Sediment Control Structure 107|TX,Montague,33.587,-97.542,d
+Soil Conservation Service Sediment Control Structure 107 Reservoir|TX,Montague,33.587,-97.542,l
+Soil Conservation Service Sediment Control Structure 109|TX,Montague,33.558,-97.525,d
+Soil Conservation Service Sediment Control Structure 109 Reservoir|TX,Montague,33.558,-97.525,l
+Soil Conservation Service Sediment Control Structure 11-7|TX,Montague,33.437,-97.632,d
+Soil Conservation Service Sediment Control Structure 11-7 Reservoir|TX,Montague,33.437,-97.632,l
+Soil Conservation Service Sediment Control Structure 111|TX,Montague,33.535,-97.525,d
+Soil Conservation Service Sediment Control Structure 111 Reservoir|TX,Montague,33.535,-97.525,l
+Soil Conservation Service Sediment Control Structure 112|TX,Montague,33.535,-97.515,d
+Soil Conservation Service Sediment Control Structure 113|TX,Montague,33.530,-97.534,d
+Soil Conservation Service Sediment Control Structure 113 Reservoir|TX,Montague,33.530,-97.534,l
+Soil Conservation Service Sediment Control Structure 16-1|TX,Montague,33.517,-97.615,d
+Soil Conservation Service Sediment Control Structure 16-1 Reservoir|TX,Montague,33.517,-97.615,l
+Soil Conservation Service Sediment Control Structure 16-2|TX,Montague,33.500,-97.620,d
+Soil Conservation Service Sediment Control Structure 16-2 Reservoir|TX,Montague,33.500,-97.620,l
+Soil Conservation Service Sediment Control Structure 2-9|TX,Montague,33.590,-97.710,d
+Soil Conservation Service Sediment Control Structure 5-3a|TX,Montague,33.510,-97.709,d
+Soil Conservation Service Sediment Control Structure 5-3a Reservoir|TX,Montague,33.510,-97.709,l
+Soil Conservation Service Sediment Control Structure 7-6|TX,Montague,33.503,-97.600,d
+Soil Conservation Service Sediment Control Structure 8-1|TX,Montague,33.508,-97.684,d
+Soil Conservation Service Sediment Control Structure 8-1 Reservoir|TX,Montague,33.508,-97.684,l
+Soil Conservation Service Sediment Control Structure 9-3|TX,Montague,33.463,-97.630,d
+Soil Conservation Service Sediment Control Structure 9-3 Reservoir|TX,Montague,33.463,-97.630,l
+Soil Conservation Service Site 1 Dam|TX,Anderson,31.805,-95.850,d;TX,Bell,31.117,-97.767,d;TX,Bexar,29.472,-98.329,d;TX,Bexar,29.664,-98.600,d;TX,Blanco,30.112,-98.424,d;TX,Bosque,31.655,-97.637,d;TX,Briscoe,34.392,-101.084,d;TX,Brown,31.575,-99.125,d;TX,Brown,31.578,-98.984,d;TX,Brown,31.748,-99.012,d;TX,Brown,31.868,-98.794,d;TX,Callahan,32.202,-99.574,d;TX,Carson,35.302,-101.282,d;TX,Castro,34.337,-102.224,d;TX,Coke,31.977,-100.377,d;TX,Coleman,31.595,-99.275,d;TX,Collin,33.398,-96.514,d;TX,Comal,29.687,-98.287,d;TX,Comal,29.814,-98.049,d;TX,Comanche,32.088,-98.859,d;TX,Concho,31.312,-99.709,d;TX,Crockett,30.874,-101.212,d;TX,DeWitt,29.147,-97.272,d;TX,Dickens,33.645,-100.902,d;TX,Donley,34.763,-100.910,d;TX,Duval,27.975,-98.427,d;TX,Ellis,32.505,-96.945,d;TX,Erath,32.165,-98.342,d;TX,Erath,32.287,-98.457,d;TX,Erath,32.333,-98.309,d;TX,Gillespie,30.179,-98.595,d;TX,Grayson,33.478,-96.760,d;TX,Grayson,33.588,-96.384,d;TX,Hays,30.020,-97.879,d;TX,Hemphill,35.722,-100.509,d;TX,Henderson,32.100,-96.012,d;TX,Hill,31.820,-96.929,d;TX,Hill,31.822,-96.792,d;TX,Hood,32.527,-97.709,d;TX,Hudspeth,31.180,-105.699,d;TX,Hudspeth,31.265,-105.669,d;TX,Hudspeth,31.320,-105.817,d;TX,Hudspeth,31.338,-105.714,d;TX,Hudspeth,31.473,-105.757,d;TX,Hunt,33.035,-95.909,d;TX,Jack,33.072,-98.114,d;TX,Karnes,28.749,-97.804,d;TX,Karnes,28.770,-97.895,d;TX,Kaufman,32.433,-96.402,d;TX,Kaufman,32.673,-96.437,d;TX,Kendall,29.827,-98.770,d;TX,Kinney,29.325,-100.419,d;TX,Lamar,33.538,-95.315,d;TX,Lamar,33.608,-95.652,d;TX,Lamar,33.820,-95.817,d;TX,Lampasas,31.089,-98.267,d;TX,Lee,30.159,-96.844,d;TX,Leon,31.047,-96.122,d;TX,Madison,30.960,-95.907,d;TX,McCulloch,31.092,-99.365,d;TX,McCulloch,31.228,-99.120,d;TX,McCulloch,31.268,-99.157,d;TX,McLennan,31.355,-97.347,d;TX,McLennan,31.432,-97.130,d;TX,Mills,31.455,-98.452,d;TX,Mills,31.580,-98.655,d;TX,Montague,33.665,-97.489,d;TX,Montague,33.740,-97.557,d;TX,Navarro,32.275,-96.477,d;TX,Nolan,32.100,-100.169,d;TX,Parker,32.965,-97.887,d;TX,Presidio,30.300,-104.025,d;TX,Red River,33.622,-95.042,d;TX,Runnels,31.675,-99.742,d;TX,San Saba,31.380,-99.039,d;TX,Schleicher,30.777,-100.664,d;TX,Starr,26.562,-98.625,d;TX,Williamson,30.587,-97.882,d;TX,Wise,33.035,-97.815,d
+Soil Conservation Service Site 1 Reservoir|TX,Anderson,31.802,-95.852,l;TX,Bell,31.117,-97.767,l;TX,Bexar,29.474,-98.328,l;TX,Bexar,29.660,-98.599,l;TX,Blanco,30.113,-98.424,l;TX,Bosque,31.655,-97.645,l;TX,Briscoe,34.392,-101.084,l;TX,Brown,31.578,-98.984,l;TX,Brown,31.578,-99.128,l;TX,Brown,31.748,-99.015,l;TX,Brown,31.868,-98.796,l;TX,Carson,35.302,-101.283,l;TX,Castro,34.337,-102.224,l;TX,Coke,31.978,-100.378,l;TX,Coleman,31.594,-99.276,l;TX,Collin,33.398,-96.514,l;TX,Comal,29.687,-98.289,l;TX,Comal,29.814,-98.049,l;TX,Comanche,32.089,-98.863,l;TX,Concho,31.310,-99.710,l;TX,Crockett,30.874,-101.212,l;TX,DeWitt,29.146,-97.271,l;TX,Donley,34.765,-100.911,l;TX,Duval,27.975,-98.427,l;TX,Ellis,32.505,-96.945,l;TX,Erath,32.165,-98.342,l;TX,Erath,32.289,-98.457,l;TX,Erath,32.333,-98.309,l;TX,Gillespie,30.179,-98.595,l;TX,Grayson,33.478,-96.760,l;TX,Grayson,33.588,-96.384,l;TX,Hays,30.020,-97.881,l;TX,Hemphill,35.721,-100.514,l;TX,Henderson,32.100,-96.011,l;TX,Hill,31.820,-96.929,l;TX,Hill,31.822,-96.792,l;TX,Hood,32.527,-97.709,l;TX,Hunt,33.035,-95.909,l;TX,Jack,33.072,-98.114,l;TX,Jack,33.424,-98.103,l;TX,Jim Wells,27.925,-98.177,l;TX,Karnes,28.749,-97.804,l;TX,Karnes,28.771,-97.894,l;TX,Kaufman,32.474,-96.411,l;TX,Kaufman,32.682,-96.444,l;TX,Kendall,29.824,-98.774,l;TX,Kinney,29.325,-100.419,l;TX,Lamar,33.541,-95.317,l;TX,Lamar,33.820,-95.817,l;TX,Lampasas,31.091,-98.271,l;TX,Lee,30.158,-96.850,l;TX,Leon,31.047,-96.123,l;TX,Madison,30.963,-95.905,l;TX,McCulloch,31.090,-99.365,l;TX,McCulloch,31.228,-99.120,l;TX,McLennan,31.355,-97.348,l;TX,McLennan,31.432,-97.130,l;TX,Mills,31.455,-98.455,l;TX,Mills,31.582,-98.655,l;TX,Montague,33.665,-97.489,l;TX,Montague,33.739,-97.555,l;TX,Nolan,32.101,-100.172,l;TX,Presidio,30.300,-104.025,l;TX,Red River,33.627,-95.043,l;TX,Runnels,31.677,-99.740,l;TX,Schleicher,30.779,-100.663,l;TX,Starr,26.562,-98.625,l;TX,Williamson,30.587,-97.883,l;TX,Wise,33.032,-97.816,l
+Soil Conservation Service Site 10 Dam|TX,Bell,31.062,-97.595,d;TX,Bexar,29.305,-98.284,d;TX,Brown,31.798,-98.754,d;TX,Brown,32.068,-99.184,d;TX,Callahan,32.240,-99.429,d;TX,Coleman,31.635,-99.545,d;TX,Coleman,31.715,-99.445,d;TX,Coleman,32.042,-99.472,d;TX,Collin,33.283,-96.492,d;TX,Collin,33.318,-96.680,d;TX,Comanche,31.932,-98.772,d;TX,Concho,31.435,-99.777,d;TX,Dallas,32.548,-96.607,d;TX,Dallas,32.960,-96.562,d;TX,Dickens,33.525,-100.949,d;TX,Duval,27.807,-98.489,d;TX,Ellis,32.452,-96.897,d;TX,Ellis,32.497,-97.042,d;TX,Erath,32.072,-98.250,d;TX,Erath,32.138,-98.400,d;TX,Erath,32.235,-98.334,d;TX,Fannin,33.603,-96.272,d;TX,Fayette,30.072,-96.761,d;TX,Grayson,33.410,-96.810,d;TX,Grayson,33.457,-96.422,d;TX,Guadalupe,29.760,-97.930,d;TX,Hays,30.064,-97.800,d;TX,Hemphill,35.717,-100.314,d;TX,Karnes,28.842,-97.908,d;TX,Kaufman,32.785,-96.457,d;TX,Lamar,33.605,-95.587,d;TX,Lamar,33.775,-95.559,d;TX,Limestone,31.778,-96.665,d;TX,McCulloch,31.119,-99.512,d;TX,McLennan,31.400,-97.300,d;TX,McLennan,31.792,-97.047,d;TX,Milam,30.814,-97.224,d;TX,Montague,33.512,-97.842,d;TX,Montague,33.637,-97.540,d;TX,Palo Pinto,33.002,-98.112,d;TX,Parker,32.915,-97.867,d;TX,Red River,33.577,-95.024,d;TX,San Saba,31.274,-98.730,d;TX,San Saba,31.388,-99.000,d;TX,Sutton,30.637,-100.589,d;TX,Taylor,32.203,-100.104,d;TX,Terrell,30.187,-102.397,d;TX,Williamson,30.652,-97.250,d;TX,Wise,33.040,-97.655,d
+Soil Conservation Service Site 10 Reservoir|TX,Bell,31.063,-97.597,l;TX,Bexar,29.307,-98.282,l;TX,Brown,31.800,-98.754,l;TX,Brown,32.070,-99.186,l;TX,Callahan,32.242,-99.427,l;TX,Coleman,31.636,-99.546,l;TX,Coleman,31.715,-99.447,l;TX,Coleman,32.042,-99.472,l;TX,Collin,33.283,-96.492,l;TX,Collin,33.318,-96.680,l;TX,Comanche,31.932,-98.772,l;TX,Concho,31.436,-99.779,l;TX,Dallas,32.548,-96.608,l;TX,Dallas,32.960,-96.562,l;TX,Dickens,33.525,-100.949,l;TX,Duval,27.807,-98.489,l;TX,Ellis,32.452,-96.897,l;TX,Ellis,32.497,-97.042,l;TX,Erath,32.072,-98.250,l;TX,Erath,32.139,-98.401,l;TX,Erath,32.235,-98.334,l;TX,Fannin,33.603,-96.272,l;TX,Fayette,30.071,-96.766,l;TX,Grayson,33.410,-96.810,l;TX,Grayson,33.457,-96.422,l;TX,Guadalupe,29.763,-97.931,l;TX,Hays,30.066,-97.802,l;TX,Hemphill,35.717,-100.314,l;TX,Karnes,28.843,-97.909,l;TX,Kaufman,32.551,-96.414,l;TX,Kaufman,32.785,-96.457,l;TX,Lamar,33.607,-95.587,l;TX,Lamar,33.775,-95.559,l;TX,Limestone,31.775,-96.664,l;TX,McCulloch,31.119,-99.512,l;TX,McLennan,31.399,-97.304,l;TX,McLennan,31.792,-97.047,l;TX,Milam,30.812,-97.226,l;TX,Montague,33.512,-97.842,l;TX,Montague,33.637,-97.540,l;TX,Palo Pinto,33.002,-98.112,l;TX,Parker,32.915,-97.867,l;TX,Red River,33.578,-95.024,l;TX,San Saba,31.274,-98.730,l;TX,San Saba,31.388,-99.000,l;TX,Taylor,32.205,-100.104,l;TX,Terrell,30.186,-102.396,l;TX,Williamson,30.652,-97.252,l;TX,Wise,33.040,-97.655,l
+Soil Conservation Service Site 10-A Reservoir|TX,Collin,33.252,-96.750,l
+Soil Conservation Service Site 100 Dam|TX,Ellis,32.127,-96.844,d
+Soil Conservation Service Site 100 Reservoir|TX,Ellis,32.127,-96.844,l
+Soil Conservation Service Site 100a Dam|TX,Navarro,32.023,-96.834,d
+Soil Conservation Service Site 100a Reservoir|TX,Navarro,32.026,-96.835,l
+Soil Conservation Service Site 101 Dam|TX,Navarro,32.013,-96.827,d;TX,Van Zandt,32.658,-96.070,d
+Soil Conservation Service Site 101 Reservoir|TX,Hall,34.692,-100.787,l;TX,Navarro,32.014,-96.827,l;TX,Van Zandt,32.658,-96.070,l
+Soil Conservation Service Site 101a Dam|TX,Navarro,32.097,-96.825,d
+Soil Conservation Service Site 101a Reservoir|TX,Navarro,32.097,-96.825,l
+Soil Conservation Service Site 101c Dam|TX,Ellis,32.108,-96.829,d
+Soil Conservation Service Site 101c Reservoir|TX,Ellis,32.108,-96.829,l
+Soil Conservation Service Site 102 Dam|TX,Ellis,32.135,-96.784,d;TX,Van Zandt,32.680,-96.045,d
+Soil Conservation Service Site 102 Reservoir|TX,Ellis,32.135,-96.784,l;TX,Van Zandt,32.680,-96.045,l
+Soil Conservation Service Site 103 Dam|TX,Navarro,32.225,-96.335,d;TX,Van Zandt,32.675,-96.022,d
+Soil Conservation Service Site 103 Reservoir|TX,Navarro,32.225,-96.335,l;TX,Van Zandt,32.675,-96.022,l
+Soil Conservation Service Site 103b Dam|TX,Navarro,32.120,-96.770,d
+Soil Conservation Service Site 103b Reservoir|TX,Navarro,32.120,-96.770,l
+Soil Conservation Service Site 104 Dam|TX,Hall,34.707,-100.742,d;TX,Navarro,32.218,-96.329,d;TX,Van Zandt,32.663,-95.997,d
+Soil Conservation Service Site 104 Reservoir|TX,Navarro,32.218,-96.328,l;TX,Van Zandt,32.663,-95.997,l
+Soil Conservation Service Site 104a Dam|TX,Navarro,32.138,-96.737,d
+Soil Conservation Service Site 104a Reservoir|TX,Navarro,32.138,-96.737,l
+Soil Conservation Service Site 104b Dam|TX,Navarro,32.135,-96.750,d
+Soil Conservation Service Site 104b Reservoir|TX,Navarro,32.135,-96.750,l
+Soil Conservation Service Site 105 Dam|TX,Navarro,31.935,-96.699,d;TX,Navarro,32.217,-96.320,d;TX,Van Zandt,32.652,-96.009,d
+Soil Conservation Service Site 105 Reservoir|TX,Navarro,31.935,-96.699,l;TX,Navarro,32.216,-96.321,l;TX,Van Zandt,32.652,-96.009,l
+Soil Conservation Service Site 105a Dam|TX,Navarro,32.118,-96.722,d;TX,Van Zandt,32.628,-96.032,d
+Soil Conservation Service Site 105a Reservoir|TX,Navarro,32.118,-96.722,l;TX,Van Zandt,32.628,-96.032,l
+Soil Conservation Service Site 105b Dam|TX,Navarro,32.122,-96.709,d
+Soil Conservation Service Site 105b Reservoir|TX,Navarro,32.122,-96.709,l
+Soil Conservation Service Site 106 Dam|TX,Ellis,32.240,-96.819,d
+Soil Conservation Service Site 106 Reservoir|TX,Ellis,32.240,-96.819,l
+Soil Conservation Service Site 106a Dam|TX,Navarro,31.870,-96.735,d
+Soil Conservation Service Site 106a Reservoir|TX,Navarro,31.872,-96.736,l
+Soil Conservation Service Site 107 Dam|TX,Ellis,32.243,-96.799,d;TX,Hall,34.642,-100.755,d
+Soil Conservation Service Site 107 Reservoir|TX,Ellis,32.243,-96.799,l;TX,Hall,34.642,-100.758,l
+Soil Conservation Service Site 107a Dam|TX,Navarro,31.867,-96.714,d
+Soil Conservation Service Site 107a Reservoir|TX,Navarro,31.864,-96.716,l
+Soil Conservation Service Site 108 Dam|TX,Ellis,32.232,-96.780,d;TX,Navarro,31.885,-96.712,d
+Soil Conservation Service Site 108 Reservoir|TX,Ellis,32.232,-96.780,l;TX,Navarro,31.885,-96.714,l
+Soil Conservation Service Site 109 Dam|TX,Ellis,32.228,-96.770,d;TX,Navarro,31.887,-96.694,d;TX,Van Zandt,32.590,-96.030,d
+Soil Conservation Service Site 109 Reservoir|TX,Ellis,32.228,-96.770,l;TX,Navarro,31.886,-96.695,l;TX,Van Zandt,32.590,-96.030,l
+Soil Conservation Service Site 10a Dam|TX,Brown,31.883,-98.917,d;TX,Coleman,31.652,-99.224,d;TX,Grayson,33.622,-96.632,d;TX,Hunt,33.077,-95.887,d;TX,Montague,33.437,-97.577,d;TX,Williamson,30.587,-97.722,d
+Soil Conservation Service Site 10a Reservoir|TX,Brown,31.884,-98.917,l;TX,Coleman,31.651,-99.227,l;TX,Grayson,33.622,-96.632,l;TX,Hunt,33.077,-95.887,l;TX,Montague,33.437,-97.577,l;TX,Williamson,30.586,-97.723,l
+Soil Conservation Service Site 10b Dam|TX,Williamson,30.570,-97.714,d;TX,Wise,33.415,-97.562,d
+Soil Conservation Service Site 10b Reservoir|TX,Williamson,30.570,-97.715,l;TX,Wise,33.415,-97.562,l
+Soil Conservation Service Site 10c Dam|TX,Wise,33.403,-97.547,d
+Soil Conservation Service Site 10d Dam|TX,Wise,33.398,-97.535,d
+Soil Conservation Service Site 10d Reservoir|TX,Wise,33.398,-97.535,l
+Soil Conservation Service Site 10e Dam|TX,Montague,33.472,-97.587,d
+Soil Conservation Service Site 10e Reservoir|TX,Montague,33.472,-97.587,l
+Soil Conservation Service Site 11 Dam|TX,Bell,31.074,-97.580,d;TX,Bexar,29.602,-98.432,d;TX,Brown,31.758,-98.764,d;TX,Brown,31.865,-98.895,d;TX,Coleman,31.627,-99.564,d;TX,Coleman,31.710,-99.504,d;TX,Coleman,31.735,-99.552,d;TX,Coleman,32.050,-99.510,d;TX,Collin,33.275,-96.494,d;TX,Collin,33.302,-96.690,d;TX,Collin,33.395,-96.814,d;TX,Comanche,31.905,-98.775,d;TX,Dallas,32.947,-96.555,d;TX,Denton,33.200,-97.242,d;TX,Dickens,33.457,-100.899,d;TX,Duval,27.775,-98.482,d;TX,Ellis,32.435,-96.897,d;TX,Ellis,32.520,-97.049,d;TX,Erath,32.045,-98.259,d;TX,Erath,32.128,-98.397,d;TX,Erath,32.225,-98.310,d;TX,Erath,32.315,-98.082,d;TX,Fannin,33.613,-96.269,d;TX,Fayette,30.060,-96.749,d;TX,Grayson,33.427,-96.442,d;TX,Guadalupe,29.709,-97.919,d;TX,Hays,30.047,-97.775,d;TX,Hemphill,35.737,-100.280,d;TX,Karnes,28.862,-97.844,d;TX,Kaufman,32.482,-96.434,d;TX,Kaufman,32.680,-96.474,d;TX,McCulloch,31.104,-99.517,d;TX,McLennan,31.705,-96.997,d;TX,Medina,29.444,-99.379,d;TX,Montague,33.480,-97.839,d;TX,Parker,32.918,-97.845,d;TX,Red River,33.559,-95.035,d;TX,Rockwall,32.867,-96.360,d;TX,San Saba,31.274,-98.744,d;TX,Shelby,31.817,-94.394,d;TX,Sutton,30.609,-100.605,d;TX,Taylor,32.188,-100.097,d;TX,Williamson,30.540,-97.675,d
+Soil Conservation Service Site 11 Reservoir|TX,Bell,31.075,-97.581,l;TX,Bexar,29.602,-98.432,l;TX,Brown,31.758,-98.764,l;TX,Brown,31.867,-98.895,l;TX,Coleman,31.627,-99.566,l;TX,Coleman,31.735,-99.553,l;TX,Coleman,32.050,-99.510,l;TX,Collin,33.302,-96.690,l;TX,Collin,33.395,-96.814,l;TX,Comanche,31.905,-98.775,l;TX,Dallas,32.947,-96.555,l;TX,Dickens,33.449,-100.902,l;TX,Duval,27.775,-98.482,l;TX,Ellis,32.435,-96.897,l;TX,Ellis,32.520,-97.049,l;TX,Erath,32.045,-98.259,l;TX,Erath,32.129,-98.399,l;TX,Erath,32.225,-98.310,l;TX,Erath,32.315,-98.082,l;TX,Fannin,33.613,-96.269,l;TX,Fayette,30.059,-96.750,l;TX,Grayson,33.427,-96.442,l;TX,Guadalupe,29.708,-97.920,l;TX,Hemphill,35.741,-100.285,l;TX,Jack,33.324,-98.003,l;TX,Karnes,28.861,-97.846,l;TX,Kaufman,32.680,-96.474,l;TX,Lamar,33.608,-95.582,l;TX,McCulloch,31.104,-99.516,l;TX,McLennan,31.705,-96.997,l;TX,Medina,29.444,-99.379,l;TX,Montague,33.481,-97.838,l;TX,Red River,33.561,-95.037,l;TX,Rockwall,32.867,-96.360,l;TX,San Saba,31.274,-98.744,l;TX,Shelby,31.814,-94.395,l;TX,Taylor,32.190,-100.097,l;TX,Williamson,30.542,-97.675,l
+Soil Conservation Service Site 110 Dam|TX,Ellis,32.223,-96.760,d;TX,Navarro,31.893,-96.687,d;TX,Van Zandt,32.595,-96.059,d
+Soil Conservation Service Site 110 Reservoir|TX,Ellis,32.223,-96.760,l;TX,Navarro,31.893,-96.687,l;TX,Van Zandt,32.595,-96.059,l
+Soil Conservation Service Site 111 Dam|TX,Navarro,31.895,-96.684,d
+Soil Conservation Service Site 111 Reservoir|TX,Navarro,31.894,-96.683,l
+Soil Conservation Service Site 111 and 112 Dam|TX,Ellis,32.280,-96.804,d
+Soil Conservation Service Site 111 and 112 Reservoir|TX,Ellis,32.280,-96.804,l
+Soil Conservation Service Site 112 Dam|TX,Navarro,31.913,-96.690,d
+Soil Conservation Service Site 112 Reservoir|TX,Navarro,31.914,-96.692,l
+Soil Conservation Service Site 113 Dam|TX,Ellis,32.267,-96.785,d;TX,Navarro,31.907,-96.665,d;TX,Van Zandt,32.568,-96.035,d
+Soil Conservation Service Site 113 Reservoir|TX,Ellis,32.267,-96.785,l;TX,Navarro,31.905,-96.665,l;TX,Van Zandt,32.568,-96.035,l
+Soil Conservation Service Site 114 Dam|TX,Navarro,31.902,-96.647,d;TX,Van Zandt,32.543,-96.054,d
+Soil Conservation Service Site 114 Reservoir|TX,Navarro,31.900,-96.648,l;TX,Van Zandt,32.543,-96.054,l
+Soil Conservation Service Site 115 Dam|TX,Ellis,32.237,-96.715,d;TX,Navarro,31.898,-96.622,d
+Soil Conservation Service Site 115 Reservoir|TX,Ellis,32.237,-96.715,l;TX,Navarro,31.898,-96.622,l
+Soil Conservation Service Site 116 Dam|TX,Ellis,32.215,-96.714,d;TX,Navarro,31.903,-96.605,d
+Soil Conservation Service Site 116 Reservoir|TX,Ellis,32.215,-96.714,l;TX,Navarro,31.902,-96.607,l
+Soil Conservation Service Site 117 Dam|TX,Ellis,32.245,-96.699,d;TX,Kaufman,32.525,-96.107,d
+Soil Conservation Service Site 117 Reservoir|TX,Ellis,32.245,-96.699,l;TX,Kaufman,32.525,-96.107,l
+Soil Conservation Service Site 118 Dam|TX,Ellis,32.252,-96.695,d;TX,Navarro,31.937,-96.552,d
+Soil Conservation Service Site 118 Reservoir|TX,Ellis,32.252,-96.695,l;TX,Navarro,31.936,-96.554,l
+Soil Conservation Service Site 119a Dam|TX,Navarro,32.046,-96.748,d;TX,Navarro,32.147,-96.675,d
+Soil Conservation Service Site 119a Reservoir|TX,Navarro,32.045,-96.751,l;TX,Navarro,32.147,-96.675,l
+Soil Conservation Service Site 119b Dam|TX,Navarro,32.137,-96.672,d
+Soil Conservation Service Site 119b Reservoir|TX,Navarro,32.137,-96.672,l
+Soil Conservation Service Site 11a Dam|TX,Brown,32.040,-99.187,d;TX,Callahan,32.208,-99.502,d;TX,Kaufman,32.690,-96.475,d;TX,Wise,33.420,-97.604,d
+Soil Conservation Service Site 11a Reservoir|TX,Brown,32.040,-99.186,l;TX,Callahan,32.214,-99.504,l;TX,Kaufman,32.690,-96.475,l;TX,Wise,33.420,-97.604,l
+Soil Conservation Service Site 11b Dam|TX,Cooke,33.667,-97.094,d;TX,Kaufman,32.702,-96.475,d;TX,McLennan,31.392,-97.280,d;TX,Montague,33.435,-97.654,d
+Soil Conservation Service Site 11b Reservoir|TX,Cooke,33.667,-97.094,l;TX,Kaufman,32.702,-96.475,l;TX,McLennan,31.395,-97.279,l;TX,Montague,33.435,-97.654,l
+Soil Conservation Service Site 11c Dam|TX,McLennan,31.395,-97.290,d;TX,Montague,33.435,-97.642,d
+Soil Conservation Service Site 11c Reservoir|TX,McLennan,31.394,-97.292,l;TX,Montague,33.435,-97.642,l
+Soil Conservation Service Site 11d Dam|TX,Kaufman,32.718,-96.467,d;TX,Wise,33.427,-97.639,d
+Soil Conservation Service Site 11d Reservoir|TX,Kaufman,32.718,-96.467,l;TX,Wise,33.427,-97.639,l
+Soil Conservation Service Site 11e Dam|TX,McLennan,31.414,-97.262,d;TX,Wise,33.425,-97.634,d
+Soil Conservation Service Site 11e Reservoir|TX,McLennan,31.415,-97.263,l;TX,Wise,33.425,-97.634,l
+Soil Conservation Service Site 11f Dam|TX,Kaufman,32.717,-96.462,d;TX,Wise,33.422,-97.619,d
+Soil Conservation Service Site 11f Reservoir|TX,Kaufman,32.717,-96.462,l;TX,Wise,33.422,-97.619,l
+Soil Conservation Service Site 11g Dam|TX,Kaufman,32.707,-96.465,d;TX,Wise,33.407,-97.570,d
+Soil Conservation Service Site 11g Reservoir|TX,Kaufman,32.707,-96.465,l;TX,Wise,33.407,-97.570,l
+Soil Conservation Service Site 11h Dam|TX,Kaufman,32.692,-96.469,d
+Soil Conservation Service Site 11h Reservoir|TX,Kaufman,32.692,-96.469,l
+Soil Conservation Service Site 11k Dam|TX,Kaufman,32.687,-96.477,d
+Soil Conservation Service Site 11k Reservoir|TX,Kaufman,32.687,-96.477,l
+Soil Conservation Service Site 12 Dam|TX,Bell,31.077,-97.564,d;TX,Bexar,29.627,-98.392,d;TX,Brown,32.062,-99.192,d;TX,Callahan,32.188,-99.407,d;TX,Coleman,31.610,-99.560,d;TX,Coleman,31.685,-99.434,d;TX,Coleman,32.065,-99.574,d;TX,Collin,33.248,-96.514,d;TX,Collin,33.305,-96.670,d;TX,Collin,33.390,-96.822,d;TX,Comanche,31.787,-98.712,d;TX,Comanche,31.935,-98.720,d;TX,Cooke,33.663,-97.075,d;TX,Dallas,32.927,-96.555,d;TX,Denton,33.192,-97.215,d;TX,Dickens,33.477,-100.779,d;TX,Ellis,32.417,-96.902,d;TX,Erath,32.032,-98.229,d;TX,Erath,32.108,-98.417,d;TX,Erath,32.225,-98.280,d;TX,Fannin,33.615,-96.284,d;TX,Grayson,33.523,-96.519,d;TX,Guadalupe,29.714,-97.887,d;TX,Hays,30.035,-97.772,d;TX,Hemphill,35.740,-100.275,d;TX,Hopkins,33.035,-95.850,d;TX,Karnes,28.830,-97.922,d;TX,Lamar,33.610,-95.562,d;TX,Lamar,33.708,-95.454,d;TX,McCulloch,31.084,-99.537,d;TX,McLennan,31.379,-97.244,d;TX,McLennan,31.687,-96.995,d;TX,Montague,33.473,-97.815,d;TX,Montague,33.622,-97.515,d;TX,Navarro,31.815,-96.629,d;TX,Parker,32.890,-97.802,d;TX,Red River,33.586,-95.070,d;TX,San Saba,31.265,-98.754,d;TX,Shelby,31.772,-94.404,d;TX,Sutton,30.594,-100.614,d;TX,Williamson,30.430,-97.339,d;TX,Williamson,30.537,-97.704,d;TX,Wise,33.063,-97.820,d;TX,Wise,33.385,-97.572,d
+Soil Conservation Service Site 12 Reservoir|TX,Bell,31.078,-97.562,l;TX,Bexar,29.627,-98.392,l;TX,Brown,32.063,-99.194,l;TX,Callahan,32.192,-99.404,l;TX,Coleman,31.612,-99.562,l;TX,Coleman,31.684,-99.436,l;TX,Coleman,32.065,-99.574,l;TX,Collin,33.248,-96.514,l;TX,Collin,33.305,-96.670,l;TX,Collin,33.390,-96.822,l;TX,Comanche,31.788,-98.713,l;TX,Cooke,33.663,-97.075,l;TX,Dallas,32.927,-96.555,l;TX,Dickens,33.477,-100.780,l;TX,Ellis,32.417,-96.902,l;TX,Erath,32.032,-98.229,l;TX,Erath,32.109,-98.416,l;TX,Erath,32.225,-98.280,l;TX,Fannin,33.615,-96.284,l;TX,Grayson,33.523,-96.519,l;TX,Guadalupe,29.711,-97.887,l;TX,Hays,30.038,-97.776,l;TX,Hemphill,35.742,-100.278,l;TX,Hopkins,33.040,-95.845,l;TX,Jack,33.302,-98.010,l;TX,Karnes,28.829,-97.924,l;TX,Lamar,33.610,-95.562,l;TX,Lamar,33.708,-95.454,l;TX,McCulloch,31.083,-99.534,l;TX,McLennan,31.378,-97.244,l;TX,McLennan,31.687,-96.995,l;TX,Montague,33.475,-97.814,l;TX,Montague,33.622,-97.515,l;TX,Navarro,31.814,-96.629,l;TX,Red River,33.588,-95.072,l;TX,Shelby,31.774,-94.401,l;TX,Williamson,30.430,-97.339,l;TX,Williamson,30.537,-97.704,l;TX,Wise,33.064,-97.821,l;TX,Wise,33.385,-97.572,l
+Soil Conservation Service Site 120 Dam|TX,Kaufman,32.485,-96.102,d;TX,Navarro,32.054,-96.746,d
+Soil Conservation Service Site 120 Reservoir|TX,Kaufman,32.485,-96.102,l;TX,Navarro,32.056,-96.745,l
+Soil Conservation Service Site 121 Dam|TX,Navarro,32.055,-96.730,d;TX,Navarro,32.197,-96.617,d
+Soil Conservation Service Site 121 Reservoir|TX,Navarro,32.056,-96.727,l
+Soil Conservation Service Site 121a Dam|TX,Ellis,32.237,-96.585,d;TX,Kaufman,32.485,-96.114,d
+Soil Conservation Service Site 121a Reservoir|TX,Ellis,32.237,-96.585,l;TX,Kaufman,32.485,-96.114,l
+Soil Conservation Service Site 121c Dam|TX,Navarro,32.230,-96.560,d
+Soil Conservation Service Site 121d1 Dam|TX,Navarro,32.225,-96.550,d
+Soil Conservation Service Site 121d2 Dam|TX,Navarro,32.222,-96.544,d
+Soil Conservation Service Site 121e Dam|TX,Navarro,32.215,-96.530,d
+Soil Conservation Service Site 122-B Dam|TX,Navarro,32.198,-96.599,d
+Soil Conservation Service Site 122-B Reservoir|TX,Navarro,32.198,-96.599,l
+Soil Conservation Service Site 122a Dam|TX,Navarro,32.198,-96.594,d
+Soil Conservation Service Site 122a Reservoir|TX,Navarro,32.198,-96.594,l
+Soil Conservation Service Site 123 Dam|TX,Navarro,32.060,-96.707,d;TX,Van Zandt,32.552,-95.927,d
+Soil Conservation Service Site 123 Reservoir|TX,Navarro,32.062,-96.706,l;TX,Van Zandt,32.552,-95.927,l
+Soil Conservation Service Site 123-A Dam|TX,Navarro,32.195,-96.579,d
+Soil Conservation Service Site 123-A Reservoir|TX,Navarro,32.195,-96.579,l
+Soil Conservation Service Site 123-B Dam|TX,Navarro,32.188,-96.580,d
+Soil Conservation Service Site 123-B Reservoir|TX,Navarro,32.188,-96.580,l
+Soil Conservation Service Site 124 Dam|TX,Navarro,32.029,-96.702,d;TX,Navarro,32.187,-96.557,d;TX,Van Zandt,32.537,-95.940,d
+Soil Conservation Service Site 124 Reservoir|TX,Navarro,32.031,-96.702,l;TX,Van Zandt,32.537,-95.940,l
+Soil Conservation Service Site 124a-1 Dam|TX,Navarro,32.172,-96.532,d
+Soil Conservation Service Site 124a-1 Reservoir|TX,Navarro,32.172,-96.532,l
+Soil Conservation Service Site 125 Dam|TX,Ellis,32.268,-96.559,d
+Soil Conservation Service Site 125 Reservoir|TX,Ellis,32.268,-96.559,l
+Soil Conservation Service Site 126 Dam|TX,Ellis,32.257,-96.534,d;TX,Navarro,31.988,-96.675,d;TX,Van Zandt,32.528,-95.974,d
+Soil Conservation Service Site 126 Reservoir|TX,Ellis,32.257,-96.534,l;TX,Navarro,31.991,-96.675,l;TX,Van Zandt,32.528,-95.974,l
+Soil Conservation Service Site 127 Dam|TX,Navarro,31.982,-96.665,d;TX,Van Zandt,32.528,-95.997,d
+Soil Conservation Service Site 127 Reservoir|TX,Navarro,31.984,-96.664,l;TX,Van Zandt,32.528,-95.997,l
+Soil Conservation Service Site 127a Dam|TX,Navarro,32.243,-96.519,d
+Soil Conservation Service Site 127a Reservoir|TX,Navarro,32.243,-96.519,l
+Soil Conservation Service Site 128 Dam|TX,Navarro,32.207,-96.470,d;TX,Van Zandt,32.517,-96.015,d
+Soil Conservation Service Site 128 Reservoir|TX,Navarro,32.207,-96.470,l;TX,Van Zandt,32.517,-96.015,l
+Soil Conservation Service Site 129 Dam|TX,Navarro,31.969,-96.592,d;TX,Navarro,32.210,-96.460,d;TX,Van Zandt,32.518,-96.039,d
+Soil Conservation Service Site 129 Reservoir|TX,Navarro,31.970,-96.592,l;TX,Navarro,32.210,-96.460,l;TX,Van Zandt,32.518,-96.039,l
+Soil Conservation Service Site 12a Dam|TX,Taylor,32.110,-99.659,d
+Soil Conservation Service Site 12a Reservoir|TX,Taylor,32.111,-99.656,l
+Soil Conservation Service Site 12c Dam|TX,Coleman,32.053,-99.647,d;TX,Wise,33.382,-97.569,d
+Soil Conservation Service Site 12c Reservoir|TX,Coleman,32.056,-99.649,l;TX,Wise,33.382,-97.569,l
+Soil Conservation Service Site 12d Dam|TX,Wise,33.372,-97.559,d
+Soil Conservation Service Site 12d Reservoir|TX,Wise,33.372,-97.559,l
+Soil Conservation Service Site 12e1 Dam|TX,Coleman,32.005,-99.654,d
+Soil Conservation Service Site 12e1 Reservoir|TX,Coleman,32.002,-99.655,l
+Soil Conservation Service Site 12f Dam|TX,Coleman,32.042,-99.592,d
+Soil Conservation Service Site 12f Reservoir|TX,Coleman,32.042,-99.592,l
+Soil Conservation Service Site 13 Dam|TX,Bell,31.082,-97.555,d;TX,Brown,31.862,-98.849,d;TX,Coleman,31.590,-99.504,d;TX,Coleman,31.662,-99.392,d;TX,Collin,33.288,-96.675,d;TX,Collin,33.380,-96.475,d;TX,Comanche,31.777,-98.709,d;TX,Comanche,31.962,-98.647,d;TX,Denton,33.185,-97.207,d;TX,Ellis,32.418,-96.885,d;TX,Erath,32.017,-98.202,d;TX,Erath,32.090,-98.355,d;TX,Erath,32.242,-98.290,d;TX,Fannin,33.637,-96.255,d;TX,Guadalupe,29.821,-97.924,d;TX,Hopkins,33.039,-95.827,d;TX,Jack,33.295,-98.269,d;TX,Karnes,28.814,-97.877,d;TX,Lamar,33.600,-95.564,d;TX,Lamar,33.723,-95.415,d;TX,Limestone,31.794,-96.594,d;TX,McCulloch,31.074,-99.554,d;TX,Montague,33.473,-97.809,d;TX,Montague,33.620,-97.512,d;TX,Parker,32.883,-97.795,d;TX,Red River,33.598,-95.037,d;TX,Rockwall,32.848,-96.340,d;TX,Sutton,30.565,-100.630,d;TX,Williamson,30.440,-97.330,d;TX,Wise,33.075,-97.815,d;TX,Wise,33.432,-97.529,d
+Soil Conservation Service Site 13 Reservoir|TX,Bell,31.084,-97.555,l;TX,Brown,31.862,-98.846,l;TX,Coleman,31.589,-99.505,l;TX,Coleman,31.662,-99.396,l;TX,Collin,33.288,-96.675,l;TX,Collin,33.380,-96.475,l;TX,Comanche,31.778,-98.707,l;TX,Comanche,31.961,-98.647,l;TX,Denton,33.185,-97.207,l;TX,Ellis,32.418,-96.885,l;TX,Erath,32.017,-98.202,l;TX,Erath,32.091,-98.356,l;TX,Fannin,33.637,-96.255,l;TX,Hays,29.824,-97.930,l;TX,Hemphill,35.747,-100.239,l;TX,Hopkins,33.038,-95.829,l;TX,Jack,33.298,-98.270,l;TX,Karnes,28.814,-97.878,l;TX,Lamar,33.600,-95.564,l;TX,Lamar,33.723,-95.415,l;TX,Limestone,31.794,-96.595,l;TX,McCulloch,31.081,-99.554,l;TX,Montague,33.475,-97.809,l;TX,Montague,33.620,-97.512,l;TX,Red River,33.599,-95.038,l;TX,Rockwall,32.848,-96.340,l;TX,Williamson,30.440,-97.330,l;TX,Wise,33.075,-97.817,l;TX,Wise,33.432,-97.529,l
+Soil Conservation Service Site 130a Dam|TX,Van Zandt,32.487,-96.057,d
+Soil Conservation Service Site 130a Reservoir|TX,Van Zandt,32.487,-96.057,l
+Soil Conservation Service Site 130b Dam|TX,Kaufman,32.468,-96.077,d
+Soil Conservation Service Site 130b Reservoir|TX,Kaufman,32.468,-96.077,l
+Soil Conservation Service Site 131 Dam|TX,Navarro,32.180,-96.415,d;TX,Van Zandt,32.475,-96.067,d
+Soil Conservation Service Site 131 Reservoir|TX,Navarro,32.180,-96.415,l;TX,Van Zandt,32.475,-96.067,l
+Soil Conservation Service Site 134 Dam|TX,Navarro,32.063,-96.657,d;TX,Van Zandt,32.493,-95.957,d
+Soil Conservation Service Site 134 Reservoir|TX,Navarro,32.063,-96.657,l;TX,Van Zandt,32.493,-95.957,l
+Soil Conservation Service Site 1350 Dam|TX,Navarro,32.048,-96.617,d
+Soil Conservation Service Site 1350 Reservoir|TX,Navarro,32.050,-96.616,l
+Soil Conservation Service Site 135a Dam|TX,Navarro,32.083,-96.645,d;TX,Van Zandt,32.460,-96.002,d
+Soil Conservation Service Site 135a Reservoir|TX,Navarro,32.084,-96.647,l;TX,Van Zandt,32.460,-96.002,l
+Soil Conservation Service Site 135b Dam|TX,Navarro,32.067,-96.634,d;TX,Van Zandt,32.462,-95.994,d
+Soil Conservation Service Site 135b Reservoir|TX,Navarro,32.068,-96.634,l;TX,Van Zandt,32.462,-95.994,l
+Soil Conservation Service Site 135c Dam|TX,Van Zandt,32.483,-96.025,d
+Soil Conservation Service Site 135c Reservoir|TX,Van Zandt,32.483,-96.025,l
+Soil Conservation Service Site 136 Dam|TX,Navarro,32.025,-96.604,d;TX,Navarro,32.122,-96.527,d;TX,Van Zandt,32.473,-96.045,d
+Soil Conservation Service Site 136 Reservoir|TX,Navarro,32.025,-96.605,l;TX,Navarro,32.122,-96.527,l;TX,Van Zandt,32.473,-96.045,l
+Soil Conservation Service Site 137 Dam|TX,Van Zandt,32.452,-96.064,d
+Soil Conservation Service Site 137 Reservoir|TX,Van Zandt,32.452,-96.064,l
+Soil Conservation Service Site 137a Dam|TX,Navarro,32.042,-96.575,d
+Soil Conservation Service Site 137a Reservoir|TX,Navarro,32.043,-96.576,l
+Soil Conservation Service Site 137g Dam|TX,Navarro,32.058,-96.577,d
+Soil Conservation Service Site 137g Reservoir|TX,Navarro,32.064,-96.582,l
+Soil Conservation Service Site 138 Dam|TX,Navarro,32.063,-96.564,d;TX,Van Zandt,32.427,-96.069,d
+Soil Conservation Service Site 138 Reservoir|TX,Navarro,32.066,-96.564,l;TX,Van Zandt,32.427,-96.069,l
+Soil Conservation Service Site 139 Dam|TX,Navarro,32.105,-96.499,d;TX,Van Zandt,32.422,-96.060,d
+Soil Conservation Service Site 139 Reservoir|TX,Navarro,32.105,-96.499,l;TX,Van Zandt,32.422,-96.060,l
+Soil Conservation Service Site 13a Dam|TX,Bexar,29.605,-98.395,d;TX,Montague,33.475,-97.800,d;TX,San Saba,31.094,-98.835,d;TX,Taylor,32.160,-100.090,d;TX,Williamson,30.540,-97.750,d
+Soil Conservation Service Site 13a Reservoir|TX,Bexar,29.607,-98.396,l;TX,Montague,33.475,-97.801,l;TX,San Saba,31.094,-98.835,l;TX,Taylor,32.160,-100.090,l;TX,Williamson,30.541,-97.754,l
+Soil Conservation Service Site 13b Dam|TX,Bexar,29.605,-98.414,d
+Soil Conservation Service Site 13b Reservoir|TX,Bexar,29.605,-98.414,l
+Soil Conservation Service Site 13c Dam|TX,Montague,33.457,-97.785,d
+Soil Conservation Service Site 13c Reservoir|TX,Montague,33.457,-97.786,l
+Soil Conservation Service Site 13dam Dam|TX,Hemphill,35.745,-100.235,d
+Soil Conservation Service Site 14 Dam|TX,Bell,31.059,-97.537,d;TX,Brown,31.757,-98.717,d;TX,Brown,31.855,-98.872,d;TX,Caldwell,29.954,-97.744,d;TX,Coleman,31.573,-99.552,d;TX,Coleman,31.687,-99.314,d;TX,Collin,33.295,-96.659,d;TX,Collin,33.358,-96.485,d;TX,Comanche,31.983,-98.659,d;TX,Denton,33.163,-97.212,d;TX,Ellis,32.413,-96.867,d;TX,Erath,32.092,-98.352,d;TX,Erath,32.230,-98.254,d;TX,Fannin,33.650,-96.252,d;TX,Grayson,33.548,-96.555,d;TX,Guadalupe,29.803,-97.888,d;TX,Hall,34.722,-100.692,d;TX,Hopkins,33.029,-95.821,d;TX,Jack,33.293,-98.275,d;TX,Lamar,33.588,-95.572,d;TX,Lamar,33.762,-95.477,d;TX,McCulloch,31.072,-99.580,d;TX,McLennan,31.655,-97.020,d;TX,Montague,33.607,-97.504,d;TX,Navarro,31.830,-96.597,d;TX,Parker,32.898,-97.754,d;TX,Red River,33.570,-95.023,d;TX,Taylor,32.150,-100.090,d;TX,Williamson,30.542,-97.664,d;TX,Wise,33.097,-97.760,d;TX,Wise,33.432,-97.779,d
+Soil Conservation Service Site 14 Reservoir|TX,Bell,31.059,-97.537,l;TX,Brown,31.756,-98.715,l;TX,Brown,31.857,-98.871,l;TX,Caldwell,29.955,-97.745,l;TX,Coleman,31.572,-99.552,l;TX,Coleman,31.689,-99.314,l;TX,Collin,33.295,-96.659,l;TX,Collin,33.358,-96.485,l;TX,Comanche,31.983,-98.658,l;TX,Denton,33.163,-97.212,l;TX,Ellis,32.413,-96.867,l;TX,Erath,32.093,-98.352,l;TX,Erath,32.230,-98.254,l;TX,Fannin,33.650,-96.252,l;TX,Grayson,33.548,-96.555,l;TX,Guadalupe,29.805,-97.889,l;TX,Hall,34.722,-100.692,l;TX,Hemphill,35.718,-100.252,l;TX,Hopkins,33.028,-95.822,l;TX,Jack,33.293,-98.275,l;TX,Lamar,33.588,-95.572,l;TX,Lamar,33.762,-95.477,l;TX,McCulloch,31.070,-99.582,l;TX,McLennan,31.655,-97.020,l;TX,Montague,33.607,-97.504,l;TX,Navarro,31.833,-96.599,l;TX,Red River,33.570,-95.022,l;TX,Taylor,32.150,-100.089,l;TX,Williamson,30.546,-97.661,l;TX,Wise,33.097,-97.760,l;TX,Wise,33.433,-97.777,l
+Soil Conservation Service Site 140 Dam|TX,Navarro,32.067,-96.380,d;TX,Navarro,32.080,-96.557,d;TX,Van Zandt,32.417,-96.060,d
+Soil Conservation Service Site 140 Reservoir|TX,Navarro,32.067,-96.380,l;TX,Navarro,32.083,-96.556,l;TX,Van Zandt,32.417,-96.060,l
+Soil Conservation Service Site 141 Dam|TX,Navarro,32.063,-96.372,d
+Soil Conservation Service Site 141 Reservoir|TX,Navarro,32.063,-96.372,l
+Soil Conservation Service Site 143a Dam|TX,Navarro,32.018,-96.534,d
+Soil Conservation Service Site 143a Reservoir|TX,Navarro,32.018,-96.533,l
+Soil Conservation Service Site 14a Dam|TX,Hemphill,35.718,-100.237,d;TX,Navarro,31.840,-96.607,d;TX,Rockwall,32.827,-96.395,d;TX,San Saba,31.104,-98.864,d
+Soil Conservation Service Site 14a Reservoir|TX,Hemphill,35.716,-100.238,l;TX,Navarro,31.842,-96.610,l;TX,Rockwall,32.827,-96.395,l;TX,San Saba,31.104,-98.864,l
+Soil Conservation Service Site 14dam Dam|TX,Hemphill,35.720,-100.249,d
+Soil Conservation Service Site 15 Dam|TX,Bell,31.069,-97.505,d;TX,Brown,31.707,-98.735,d;TX,Brown,31.845,-98.859,d;TX,Caldwell,29.917,-97.704,d;TX,Coleman,31.548,-99.560,d;TX,Coleman,31.642,-99.354,d;TX,Collin,33.275,-96.662,d;TX,Collin,33.355,-96.480,d;TX,Cooke,33.590,-97.485,d;TX,Ellis,32.392,-96.879,d;TX,Erath,32.053,-98.347,d;TX,Erath,32.208,-98.170,d;TX,Falls,31.342,-97.089,d;TX,Fannin,33.663,-96.274,d;TX,Fayette,30.089,-96.644,d;TX,Grayson,33.550,-96.549,d;TX,Guadalupe,29.780,-97.896,d;TX,Hall,34.693,-100.675,d;TX,Hemphill,35.748,-100.182,d;TX,Hill,32.082,-97.185,d;TX,Jack,33.287,-98.290,d;TX,Kaufman,32.805,-96.384,d;TX,Lamar,33.767,-95.429,d;TX,McCulloch,31.097,-99.570,d;TX,McLennan,31.667,-97.050,d;TX,Navarro,31.851,-96.564,d;TX,Parker,32.883,-97.780,d;TX,San Saba,31.142,-98.835,d;TX,Shelby,31.750,-94.337,d;TX,Taylor,32.142,-100.090,d;TX,Taylor,32.202,-99.694,d;TX,Williamson,30.559,-97.612,d;TX,Wise,33.117,-97.780,d
+Soil Conservation Service Site 15 Reservoir|TX,Bell,31.066,-97.506,l;TX,Brown,31.844,-98.857,l;TX,Caldwell,29.915,-97.705,l;TX,Coleman,31.548,-99.562,l;TX,Coleman,31.643,-99.350,l;TX,Collin,33.275,-96.662,l;TX,Collin,33.355,-96.480,l;TX,Cooke,33.590,-97.485,l;TX,Ellis,32.392,-96.879,l;TX,Erath,32.055,-98.347,l;TX,Erath,32.208,-98.170,l;TX,Falls,31.342,-97.089,l;TX,Fannin,33.663,-96.274,l;TX,Fayette,30.091,-96.643,l;TX,Grayson,33.550,-96.549,l;TX,Guadalupe,29.781,-97.897,l;TX,Hall,34.695,-100.676,l;TX,Hemphill,35.750,-100.183,l;TX,Hill,32.082,-97.185,l;TX,Jack,33.288,-98.292,l;TX,Kaufman,32.805,-96.384,l;TX,Lamar,33.767,-95.429,l;TX,McCulloch,31.097,-99.571,l;TX,McLennan,31.667,-97.050,l;TX,Navarro,31.849,-96.567,l;TX,San Saba,31.142,-98.835,l;TX,Shelby,31.752,-94.334,l;TX,Taylor,32.141,-100.091,l;TX,Taylor,32.203,-99.693,l;TX,Williamson,30.559,-97.612,l;TX,Wise,33.116,-97.782,l
+Soil Conservation Service Site 15a Dam|TX,Hemphill,35.757,-100.169,d;TX,Hopkins,33.000,-95.835,d
+Soil Conservation Service Site 15a Reservoir|TX,Hemphill,35.759,-100.168,l;TX,Hopkins,33.000,-95.835,l
+Soil Conservation Service Site 16 Dam|TX,Brown,31.692,-98.745,d;TX,Collin,33.267,-96.659,d;TX,Collin,33.323,-96.470,d;TX,Collin,33.360,-96.812,d;TX,Concho,31.124,-99.607,d;TX,Cooke,33.572,-97.470,d;TX,Denton,33.233,-97.157,d;TX,Ellis,32.410,-96.970,d;TX,Falls,31.342,-97.047,d;TX,Grayson,33.580,-96.547,d;TX,Guadalupe,29.739,-97.862,d;TX,Hall,34.658,-100.710,d;TX,Hays,30.004,-97.740,d;TX,Hemphill,35.620,-100.475,d;TX,Jack,33.282,-98.279,d;TX,Lamar,33.780,-95.472,d;TX,Limestone,31.788,-96.625,d;TX,McLennan,31.702,-97.089,d;TX,Parker,32.868,-97.725,d;TX,Rockwall,32.813,-96.339,d;TX,San Saba,31.268,-98.810,d;TX,Taylor,32.120,-100.084,d;TX,Taylor,32.227,-99.717,d;TX,Williamson,30.569,-97.629,d;TX,Wise,33.413,-97.505,d
+Soil Conservation Service Site 16 Reservoir|TX,Brown,31.692,-98.745,l;TX,Collin,33.267,-96.659,l;TX,Collin,33.323,-96.470,l;TX,Collin,33.360,-96.812,l;TX,Concho,31.121,-99.606,l;TX,Cooke,33.572,-97.470,l;TX,Denton,33.233,-97.157,l;TX,Ellis,32.410,-96.970,l;TX,Falls,31.342,-97.047,l;TX,Grayson,33.580,-96.547,l;TX,Guadalupe,29.740,-97.862,l;TX,Hall,34.658,-100.710,l;TX,Hays,30.006,-97.741,l;TX,Jack,33.280,-98.277,l;TX,Lamar,33.780,-95.472,l;TX,Limestone,31.788,-96.625,l;TX,McLennan,31.702,-97.089,l;TX,Rockwall,32.813,-96.339,l;TX,Taylor,32.122,-100.083,l;TX,Taylor,32.228,-99.717,l;TX,Wheeler,35.619,-100.477,l;TX,Williamson,30.569,-97.632,l;TX,Wise,33.413,-97.505,l
+Soil Conservation Service Site 16-1 Dam|TX,Erath,32.018,-98.322,d
+Soil Conservation Service Site 16-1 Reservoir|TX,Erath,32.020,-98.321,l
+Soil Conservation Service Site 16-2 Dam|TX,Erath,32.025,-98.324,d
+Soil Conservation Service Site 16-2 Reservoir|TX,Erath,32.025,-98.323,l
+Soil Conservation Service Site 16a Dam|TX,Brown,31.828,-98.889,d;TX,Limestone,31.791,-96.618,d;TX,Parker,32.873,-97.735,d;TX,Rockwall,32.820,-96.312,d
+Soil Conservation Service Site 16a Reservoir|TX,Brown,31.827,-98.887,l;TX,Limestone,31.790,-96.618,l;TX,Parker,32.873,-97.735,l;TX,Rockwall,32.820,-96.312,l
+Soil Conservation Service Site 16b Dam|TX,Cooke,33.537,-97.100,d;TX,Hopkins,33.087,-95.757,d
+Soil Conservation Service Site 16b Reservoir|TX,Cooke,33.537,-97.100,l;TX,Hopkins,33.087,-95.757,l
+Soil Conservation Service Site 16c Dam|TX,Hopkins,33.085,-95.747,d
+Soil Conservation Service Site 16c Reservoir|TX,Hopkins,33.085,-95.747,l
+Soil Conservation Service Site 17 Dam|TX,Brown,31.797,-98.922,d;TX,Caldwell,30.000,-97.710,d;TX,Coleman,31.617,-99.387,d;TX,Collin,33.245,-96.639,d;TX,Collin,33.310,-96.479,d;TX,Cooke,33.560,-97.475,d;TX,Denton,33.360,-96.837,d;TX,Ellis,32.385,-96.934,d;TX,Erath,32.023,-98.337,d;TX,Erath,32.130,-98.167,d;TX,Fayette,30.015,-96.687,d;TX,Grayson,33.593,-96.519,d;TX,Hill,32.118,-97.089,d;TX,Hopkins,33.065,-95.740,d;TX,Jack,33.278,-98.250,d;TX,Lamar,33.812,-95.470,d;TX,Limestone,31.775,-96.587,d;TX,McCulloch,31.147,-99.597,d;TX,McLennan,31.347,-97.349,d;TX,McLennan,31.662,-97.065,d;TX,Parker,32.845,-97.739,d;TX,Taylor,32.093,-100.094,d;TX,Taylor,32.235,-99.724,d;TX,Wheeler,35.598,-100.427,d;TX,Williamson,30.519,-97.250,d;TX,Williamson,30.537,-97.625,d;TX,Wise,33.407,-97.477,d
+Soil Conservation Service Site 17 Reservoir|TX,Brown,31.797,-98.920,l;TX,Caldwell,30.000,-97.710,l;TX,Coleman,31.618,-99.388,l;TX,Collin,33.245,-96.639,l;TX,Collin,33.310,-96.479,l;TX,Cooke,33.560,-97.475,l;TX,Denton,33.360,-96.837,l;TX,Ellis,32.385,-96.934,l;TX,Erath,32.025,-98.337,l;TX,Erath,32.130,-98.167,l;TX,Fayette,30.015,-96.688,l;TX,Grayson,33.593,-96.519,l;TX,Hill,32.118,-97.089,l;TX,Hopkins,33.063,-95.740,l;TX,Jack,33.276,-98.251,l;TX,Lamar,33.812,-95.470,l;TX,Limestone,31.775,-96.587,l;TX,McCulloch,31.147,-99.597,l;TX,McLennan,31.347,-97.349,l;TX,McLennan,31.662,-97.065,l;TX,Taylor,32.093,-100.094,l;TX,Taylor,32.236,-99.725,l;TX,Wheeler,35.597,-100.433,l;TX,Williamson,30.516,-97.250,l;TX,Williamson,30.539,-97.626,l;TX,Wise,33.407,-97.477,l
+Soil Conservation Service Site 17a Dam|TX,Denton,33.242,-97.149,d;TX,Wheeler,35.598,-100.414,d;TX,Wise,33.395,-97.465,d
+Soil Conservation Service Site 17a Reservoir|TX,Denton,33.242,-97.149,l;TX,Wheeler,35.596,-100.413,l;TX,Wise,33.395,-97.465,l
+Soil Conservation Service Site 17a-1 Dam|TX,Mills,31.662,-98.640,d
+Soil Conservation Service Site 17a-1 Reservoir|TX,Mills,31.661,-98.641,l
+Soil Conservation Service Site 17b Dam|TX,Wheeler,35.592,-100.389,d
+Soil Conservation Service Site 17b Reservoir|TX,Wheeler,35.591,-100.388,l
+Soil Conservation Service Site 17b1 Dam|TX,Taylor,32.187,-99.820,d
+Soil Conservation Service Site 17b1 Reservoir|TX,Taylor,32.187,-99.820,l
+Soil Conservation Service Site 18 Dam|TX,Caldwell,29.979,-97.699,d;TX,Coleman,31.598,-99.324,d;TX,Coleman,31.622,-99.470,d;TX,Cooke,33.485,-97.090,d;TX,Erath,31.998,-98.314,d;TX,Erath,32.135,-98.149,d;TX,Grayson,33.500,-96.587,d;TX,Grayson,33.502,-96.682,d;TX,Hopkins,33.046,-95.740,d;TX,Jack,33.253,-98.185,d;TX,Kaufman,32.797,-96.389,d;TX,Lamar,33.815,-95.442,d;TX,Limestone,31.763,-96.594,d;TX,McLennan,31.347,-97.337,d;TX,McLennan,31.662,-97.075,d;TX,Mills,31.647,-98.664,d;TX,Montague,33.525,-97.784,d;TX,Parker,32.858,-97.717,d;TX,Runnels,31.998,-100.100,d;TX,Wheeler,35.612,-100.387,d;TX,Williamson,30.544,-97.580,d;TX,Williamson,30.574,-97.299,d
+Soil Conservation Service Site 18 Reservoir|TX,Caldwell,29.979,-97.699,l;TX,Coleman,31.599,-99.322,l;TX,Coleman,31.623,-99.469,l;TX,Erath,31.999,-98.312,l;TX,Erath,32.135,-98.149,l;TX,Grayson,33.500,-96.587,l;TX,Grayson,33.502,-96.682,l;TX,Hopkins,33.045,-95.740,l;TX,Jack,33.252,-98.186,l;TX,Kaufman,32.797,-96.389,l;TX,Lamar,33.815,-95.442,l;TX,Limestone,31.765,-96.597,l;TX,McLennan,31.346,-97.339,l;TX,McLennan,31.662,-97.075,l;TX,Mills,31.647,-98.663,l;TX,Montague,33.526,-97.783,l;TX,Runnels,31.999,-100.101,l;TX,Wheeler,35.612,-100.387,l;TX,Williamson,30.545,-97.582,l
+Soil Conservation Service Site 18a Dam|TX,Callahan,32.140,-99.289,d;TX,Collin,33.347,-96.767,d;TX,Menard,31.069,-99.672,d;TX,Nacogdoches,31.795,-94.439,d
+Soil Conservation Service Site 18a Reservoir|TX,Callahan,32.140,-99.289,l;TX,Collin,33.347,-96.767,l;TX,Menard,31.067,-99.674,l;TX,Nacogdoches,31.795,-94.437,l
+Soil Conservation Service Site 18a-1 Dam|TX,Wise,33.342,-97.594,d
+Soil Conservation Service Site 18b Dam|TX,Wise,33.340,-97.517,d
+Soil Conservation Service Site 18b Reservoir|TX,Wise,33.340,-97.517,l
+Soil Conservation Service Site 18c Dam|TX,Wise,33.328,-97.510,d
+Soil Conservation Service Site 18c Reservoir|TX,Wise,33.328,-97.510,l
+Soil Conservation Service Site 18d Dam|TX,Wise,33.325,-97.504,d
+Soil Conservation Service Site 18d Reservoir|TX,Wise,33.325,-97.504,l
+Soil Conservation Service Site 18e Dam|TX,Wise,33.322,-97.489,d
+Soil Conservation Service Site 18e Reservoir|TX,Wise,33.322,-97.489,l
+Soil Conservation Service Site 18f Dam|TX,Wise,33.347,-97.580,d
+Soil Conservation Service Site 18f Reservoir|TX,Wise,33.347,-97.580,l
+Soil Conservation Service Site 18g Dam|TX,Wise,33.343,-97.559,d
+Soil Conservation Service Site 18g Reservoir|TX,Wise,33.343,-97.559,l
+Soil Conservation Service Site 18h Dam|TX,Wise,33.335,-97.587,d
+Soil Conservation Service Site 18h Reservoir|TX,Wise,33.335,-97.587,l
+Soil Conservation Service Site 18i Dam|TX,Wise,33.335,-97.569,d
+Soil Conservation Service Site 18i Reservoir|TX,Wise,33.335,-97.569,l
+Soil Conservation Service Site 18j Dam|TX,Wise,33.327,-97.532,d
+Soil Conservation Service Site 18j Reservoir|TX,Wise,33.327,-97.532,l
+Soil Conservation Service Site 19 Dam|TX,Brown,31.758,-98.870,d;TX,Coleman,31.573,-99.362,d;TX,Coleman,31.628,-99.445,d;TX,Coleman,32.045,-99.345,d;TX,Collin,33.328,-96.835,d;TX,Concho,31.092,-99.687,d;TX,Cooke,33.522,-97.450,d;TX,Cooke,33.657,-97.399,d;TX,Ellis,32.353,-96.719,d;TX,Erath,31.967,-98.324,d;TX,Erath,32.115,-98.147,d;TX,Fayette,30.007,-96.705,d;TX,Grayson,33.483,-96.684,d;TX,Grayson,33.497,-96.592,d;TX,Hopkins,33.036,-95.739,d;TX,Jack,33.220,-98.237,d;TX,Kaufman,32.767,-96.385,d;TX,Limestone,31.690,-96.920,d;TX,Limestone,31.753,-96.604,d;TX,McLennan,31.367,-97.320,d;TX,Mills,31.640,-98.697,d;TX,Parker,32.822,-97.722,d;TX,Runnels,31.953,-100.080,d;TX,Taylor,32.088,-99.730,d;TX,Wheeler,35.612,-100.395,d;TX,Williamson,30.520,-97.599,d
+Soil Conservation Service Site 19 Reservoir|TX,Brown,31.760,-98.869,l;TX,Coleman,31.572,-99.360,l;TX,Coleman,31.629,-99.447,l;TX,Coleman,32.045,-99.346,l;TX,Collin,33.328,-96.835,l;TX,Concho,31.092,-99.689,l;TX,Cooke,33.522,-97.450,l;TX,Cooke,33.657,-97.399,l;TX,Ellis,32.353,-96.719,l;TX,Erath,31.970,-98.326,l;TX,Erath,32.115,-98.147,l;TX,Fayette,30.007,-96.708,l;TX,Grayson,33.483,-96.684,l;TX,Grayson,33.497,-96.592,l;TX,Hopkins,33.038,-95.740,l;TX,Jack,33.219,-98.239,l;TX,Kaufman,32.767,-96.385,l;TX,Limestone,31.690,-96.920,l;TX,Limestone,31.754,-96.605,l;TX,McLennan,31.368,-97.321,l;TX,Mills,31.641,-98.698,l;TX,Runnels,31.953,-100.081,l;TX,Taylor,32.088,-99.734,l;TX,Wheeler,35.613,-100.393,l;TX,Williamson,30.519,-97.599,l
+Soil Conservation Service Site 19a Dam|TX,Hill,32.070,-97.134,d
+Soil Conservation Service Site 19a Reservoir|TX,Hill,32.070,-97.134,l
+Soil Conservation Service Site 1a Dam|TX,Callahan,32.208,-99.265,d;TX,Collin,33.228,-96.719,d;TX,Hill,31.825,-96.930,d;TX,Montague,33.587,-97.765,d;TX,Montague,33.648,-97.639,d;TX,Rockwall,32.915,-96.390,d
+Soil Conservation Service Site 1a Reservoir|TX,Callahan,32.210,-99.267,l;TX,Collin,33.228,-96.719,l;TX,Hill,31.825,-96.930,l;TX,Montague,33.587,-97.765,l;TX,Montague,33.648,-97.639,l;TX,Rockwall,32.915,-96.390,l
+Soil Conservation Service Site 1b Dam|TX,Callahan,32.195,-99.242,d;TX,Collin,33.222,-96.749,d;TX,Montague,33.652,-97.630,d;TX,Rockwall,32.913,-96.395,d
+Soil Conservation Service Site 1b Reservoir|TX,Callahan,32.195,-99.242,l;TX,Collin,33.222,-96.749,l;TX,Montague,33.652,-97.630,l;TX,Rockwall,32.913,-96.395,l
+Soil Conservation Service Site 1b1 Dam|TX,Montague,33.610,-97.747,d
+Soil Conservation Service Site 1b1 Reservoir|TX,Montague,33.610,-97.747,l
+Soil Conservation Service Site 1b2 Dam|TX,Montague,33.607,-97.755,d
+Soil Conservation Service Site 1b2 Reservoir|TX,Montague,33.607,-97.755,l
+Soil Conservation Service Site 1c Dam|TX,Collin,33.238,-96.757,d;TX,Montague,33.583,-97.750,d
+Soil Conservation Service Site 1c Reservoir|TX,Collin,33.238,-96.757,l;TX,Montague,33.583,-97.750,l
+Soil Conservation Service Site 1da Dam|TX,Collin,33.252,-96.750,d
+Soil Conservation Service Site 1e Dam|TX,Montague,33.555,-97.744,d
+Soil Conservation Service Site 1e Reservoir|TX,Montague,33.555,-97.744,l
+Soil Conservation Service Site 1f Dam|TX,Montague,33.625,-97.755,d
+Soil Conservation Service Site 1f Reservoir|TX,Montague,33.625,-97.755,l
+Soil Conservation Service Site 1h Dam|TX,Montague,33.615,-97.774,d
+Soil Conservation Service Site 1h Reservoir|TX,Montague,33.615,-97.774,l
+Soil Conservation Service Site 1j Dam|TX,Montague,33.575,-97.734,d
+Soil Conservation Service Site 1j Reservoir|TX,Montague,33.575,-97.734,l
+Soil Conservation Service Site 1k Dam|TX,Montague,33.540,-97.735,d
+Soil Conservation Service Site 1k Reservoir|TX,Montague,33.540,-97.735,l
+Soil Conservation Service Site 2 Dam|TX,Anderson,31.790,-95.840,d;TX,Bell,31.159,-97.619,d;TX,Bexar,29.460,-98.334,d;TX,Bexar,29.659,-98.584,d;TX,Bosque,31.635,-97.544,d;TX,Briscoe,34.380,-101.087,d;TX,Brown,31.587,-99.155,d;TX,Brown,31.600,-98.979,d;TX,Brown,31.710,-99.024,d;TX,Callahan,32.207,-99.239,d;TX,Callahan,32.220,-99.570,d;TX,Clay,33.535,-98.047,d;TX,Coke,31.923,-100.334,d;TX,Coleman,31.618,-99.270,d;TX,Coleman,31.647,-99.689,d;TX,Coleman,31.768,-99.572,d;TX,Coleman,31.873,-99.215,d;TX,Collin,33.008,-96.412,d;TX,Collin,33.392,-96.505,d;TX,Comal,29.819,-98.034,d;TX,Comanche,32.080,-98.827,d;TX,Concho,31.328,-99.760,d;TX,Cooke,33.657,-97.469,d;TX,Crockett,30.807,-101.187,d;TX,DeWitt,29.127,-97.277,d;TX,Denton,33.333,-97.324,d;TX,Dickens,33.645,-100.892,d;TX,Donley,34.772,-100.899,d;TX,Duval,27.909,-98.364,d;TX,Ellis,32.438,-96.565,d;TX,Erath,32.170,-98.317,d;TX,Erath,32.289,-98.423,d;TX,Erath,32.307,-98.277,d;TX,Fannin,33.580,-96.359,d;TX,Gillespie,30.170,-98.602,d;TX,Grayson,33.460,-96.762,d;TX,Hale,34.307,-102.037,d;TX,Hamilton,31.685,-98.132,d;TX,Hays,29.985,-97.857,d;TX,Hemphill,35.718,-100.475,d;TX,Henderson,32.100,-95.994,d;TX,Hill,31.810,-96.789,d;TX,Hill,32.177,-97.284,d;TX,Hudspeth,31.255,-105.766,d;TX,Hunt,33.020,-95.912,d;TX,Karnes,28.769,-97.792,d;TX,Karnes,28.778,-97.905,d;TX,Kaufman,32.492,-96.434,d;TX,Kaufman,32.642,-96.434,d;TX,Kendall,29.807,-98.790,d;TX,Kinney,29.325,-100.405,d;TX,Lamar,33.613,-95.644,d;TX,Lamar,33.822,-95.805,d;TX,Lampasas,31.064,-98.264,d;TX,Lee,30.145,-96.814,d;TX,Madison,30.949,-95.905,d;TX,McCulloch,31.278,-99.140,d;TX,McLennan,31.347,-97.329,d;TX,McLennan,31.455,-97.144,d;TX,Mills,31.436,-98.490,d;TX,Mills,31.587,-98.625,d;TX,Montague,33.640,-97.615,d;TX,Montague,33.737,-97.542,d;TX,Navarro,32.273,-96.464,d;TX,Parker,32.985,-97.887,d;TX,Parmer,34.540,-102.897,d;TX,Red River,33.625,-95.057,d;TX,Rockwall,32.905,-96.394,d;TX,Rusk,31.942,-94.564,d;TX,San Saba,31.263,-99.074,d;TX,San Saba,31.393,-99.054,d;TX,Schleicher,30.720,-100.720,d;TX,Starr,26.520,-98.634,d;TX,Williamson,30.579,-97.840,d;TX,Williamson,30.620,-97.339,d;TX,Wise,33.027,-97.807,d
+Soil Conservation Service Site 2 Reservoir|TX,Anderson,31.788,-95.841,l;TX,Bexar,29.460,-98.334,l;TX,Bexar,29.659,-98.584,l;TX,Bosque,31.635,-97.547,l;TX,Briscoe,34.380,-101.088,l;TX,Brown,31.585,-99.156,l;TX,Brown,31.600,-98.979,l;TX,Brown,31.710,-99.026,l;TX,Callahan,32.208,-99.239,l;TX,Callahan,32.223,-99.573,l;TX,Clay,33.532,-98.049,l;TX,Coke,31.922,-100.335,l;TX,Coleman,31.618,-99.270,l;TX,Coleman,31.648,-99.688,l;TX,Coleman,31.771,-99.573,l;TX,Coleman,31.874,-99.215,l;TX,Collin,33.392,-96.505,l;TX,Comal,29.819,-98.034,l;TX,Comanche,32.080,-98.827,l;TX,Concho,31.328,-99.763,l;TX,Cooke,33.657,-97.469,l;TX,Crockett,30.807,-101.187,l;TX,DeWitt,29.127,-97.275,l;TX,Denton,33.333,-97.324,l;TX,Dickens,33.648,-100.891,l;TX,Donley,34.772,-100.899,l;TX,Duval,27.909,-98.364,l;TX,Duval,27.947,-98.310,l;TX,Ellis,32.440,-96.565,l;TX,Erath,32.170,-98.317,l;TX,Erath,32.292,-98.423,l;TX,Erath,32.307,-98.277,l;TX,Fannin,33.580,-96.359,l;TX,Gillespie,30.170,-98.602,l;TX,Grayson,33.460,-96.762,l;TX,Hale,34.307,-102.037,l;TX,Hamilton,31.685,-98.135,l;TX,Hays,29.984,-97.859,l;TX,Hemphill,35.715,-100.478,l;TX,Hill,31.811,-96.789,l;TX,Hill,32.177,-97.284,l;TX,Hunt,33.022,-95.912,l;TX,Jack,33.413,-98.088,l;TX,Karnes,28.768,-97.793,l;TX,Karnes,28.777,-97.906,l;TX,Kaufman,32.435,-96.400,l;TX,Kaufman,32.673,-96.437,l;TX,Kendall,29.806,-98.791,l;TX,Kinney,29.325,-100.405,l;TX,Lamar,33.613,-95.644,l;TX,Lamar,33.822,-95.805,l;TX,Lampasas,31.064,-98.267,l;TX,Lee,30.146,-96.815,l;TX,Madison,30.949,-95.903,l;TX,McCulloch,31.278,-99.141,l;TX,McLennan,31.346,-97.329,l;TX,McLennan,31.455,-97.144,l;TX,Mills,31.435,-98.493,l;TX,Montague,33.640,-97.615,l;TX,Montague,33.737,-97.542,l;TX,Parker,32.985,-97.887,l;TX,Parmer,34.540,-102.897,l;TX,Red River,33.626,-95.058,l;TX,Rockwall,32.905,-96.394,l;TX,Rusk,31.939,-94.563,l;TX,San Saba,31.263,-99.074,l;TX,Schleicher,30.723,-100.723,l;TX,Starr,26.520,-98.634,l;TX,Williamson,30.578,-97.843,l;TX,Wise,33.027,-97.807,l
+Soil Conservation Service Site 2-A Dam|TX,Comanche,31.853,-98.760,d
+Soil Conservation Service Site 2-A Reservoir|TX,Comanche,31.853,-98.761,l
+Soil Conservation Service Site 20 Dam|TX,Brown,31.752,-98.847,d;TX,Caldwell,29.939,-97.694,d;TX,Coleman,31.513,-99.384,d;TX,Coleman,31.578,-99.467,d;TX,Coleman,32.028,-99.319,d;TX,Coleman,32.078,-99.705,d;TX,Collin,33.312,-96.837,d;TX,Comanche,31.948,-98.312,d;TX,Concho,31.125,-99.749,d;TX,Ellis,32.342,-96.685,d;TX,Erath,32.102,-98.175,d;TX,Erath,32.203,-97.979,d;TX,Grayson,33.475,-96.699,d;TX,Grayson,33.485,-96.569,d;TX,Grayson,33.617,-96.502,d;TX,Hill,32.028,-97.164,d;TX,Jack,33.232,-98.220,d;TX,Limestone,31.738,-96.601,d;TX,McLennan,31.354,-97.309,d;TX,McLennan,31.687,-96.929,d;TX,Mills,31.635,-98.755,d;TX,Montague,33.515,-97.787,d;TX,Nacogdoches,31.819,-94.559,d;TX,Runnels,31.938,-100.110,d;TX,Wheeler,35.612,-100.350,d;TX,Williamson,30.517,-97.570,d;TX,Williamson,30.597,-97.244,d;TX,Wise,33.343,-97.459,d
+Soil Conservation Service Site 20 Reservoir|TX,Brown,31.752,-98.847,l;TX,Coleman,31.515,-99.385,l;TX,Coleman,31.580,-99.464,l;TX,Coleman,32.028,-99.319,l;TX,Coleman,32.076,-99.706,l;TX,Collin,33.312,-96.837,l;TX,Comanche,31.948,-98.312,l;TX,Concho,31.126,-99.753,l;TX,Ellis,32.342,-96.685,l;TX,Erath,32.102,-98.175,l;TX,Erath,32.203,-97.979,l;TX,Grayson,33.475,-96.699,l;TX,Grayson,33.485,-96.569,l;TX,Grayson,33.617,-96.502,l;TX,Hill,32.028,-97.164,l;TX,Jack,33.230,-98.219,l;TX,Limestone,31.737,-96.602,l;TX,McLennan,31.353,-97.305,l;TX,McLennan,31.687,-96.929,l;TX,Mills,31.635,-98.755,l;TX,Montague,33.515,-97.787,l;TX,Nacogdoches,31.818,-94.560,l;TX,Runnels,31.938,-100.110,l;TX,Wheeler,35.613,-100.353,l;TX,Williamson,30.514,-97.571,l;TX,Wise,33.343,-97.459,l
+Soil Conservation Service Site 20-A Reservoir|TX,Grayson,33.482,-96.697,l
+Soil Conservation Service Site 20a Dam|TX,Grayson,33.482,-96.697,d;TX,Limestone,31.735,-96.591,d;TX,Wise,33.307,-97.465,d
+Soil Conservation Service Site 20a Reservoir|TX,Limestone,31.735,-96.590,l;TX,Wise,33.307,-97.465,l
+Soil Conservation Service Site 21 Dam|TX,Brown,31.717,-98.837,d;TX,Caldwell,29.957,-97.654,d;TX,Callahan,32.127,-99.227,d;TX,Coleman,31.503,-99.339,d;TX,Coleman,32.037,-99.542,d;TX,Comanche,31.957,-98.284,d;TX,Concho,31.203,-99.725,d;TX,Cooke,33.472,-97.402,d;TX,Erath,32.103,-98.172,d;TX,Fayette,29.989,-96.782,d;TX,Grayson,33.463,-96.694,d;TX,Grayson,33.470,-96.565,d;TX,Grayson,33.625,-96.495,d;TX,Hopkins,33.003,-95.741,d;TX,Jack,33.258,-98.237,d;TX,Limestone,31.738,-96.581,d;TX,McLennan,31.369,-97.302,d;TX,McLennan,31.655,-96.932,d;TX,Nacogdoches,31.745,-94.522,d;TX,Parker,32.818,-97.687,d;TX,Wheeler,35.605,-100.305,d;TX,Williamson,30.505,-97.554,d;TX,Williamson,30.534,-97.227,d;TX,Wise,33.067,-97.679,d;TX,Wise,33.333,-97.439,d
+Soil Conservation Service Site 21 Reservoir|TX,Callahan,32.128,-99.228,l;TX,Coleman,31.502,-99.339,l;TX,Coleman,32.037,-99.542,l;TX,Comanche,31.959,-98.284,l;TX,Concho,31.201,-99.727,l;TX,Cooke,33.472,-97.402,l;TX,Erath,32.103,-98.172,l;TX,Fayette,29.990,-96.786,l;TX,Grayson,33.463,-96.694,l;TX,Grayson,33.470,-96.565,l;TX,Grayson,33.625,-96.495,l;TX,Jack,33.257,-98.239,l;TX,Limestone,31.737,-96.579,l;TX,McLennan,31.371,-97.303,l;TX,McLennan,31.655,-96.932,l;TX,Nacogdoches,31.741,-94.526,l;TX,Wheeler,35.605,-100.305,l;TX,Williamson,30.505,-97.555,l;TX,Wise,33.066,-97.680,l;TX,Wise,33.333,-97.439,l
+Soil Conservation Service Site 21a Dam|TX,Kaufman,32.757,-96.405,d;TX,Wise,33.312,-97.422,d
+Soil Conservation Service Site 21a Reservoir|TX,Kaufman,32.757,-96.405,l;TX,Wise,33.312,-97.422,l
+Soil Conservation Service Site 21b Dam|TX,Wise,33.300,-97.419,d
+Soil Conservation Service Site 21b Reservoir|TX,Wise,33.300,-97.419,l
+Soil Conservation Service Site 21c Dam|TX,Wise,33.277,-97.430,d
+Soil Conservation Service Site 21c Reservoir|TX,Wise,33.277,-97.430,l
+Soil Conservation Service Site 21d Dam|TX,Wise,33.285,-97.409,d
+Soil Conservation Service Site 21d Reservoir|TX,Wise,33.285,-97.409,l
+Soil Conservation Service Site 22 Dam|TX,Brown,31.633,-98.824,d;TX,Callahan,32.123,-99.244,d;TX,Coleman,31.490,-99.309,d;TX,Coleman,32.017,-99.482,d;TX,Comanche,31.950,-98.272,d;TX,Concho,31.173,-99.760,d;TX,Erath,32.078,-98.155,d;TX,Fayette,29.989,-96.770,d;TX,Grayson,33.450,-96.564,d;TX,Grayson,33.458,-96.694,d;TX,Hemphill,35.622,-100.322,d;TX,Hopkins,32.998,-95.777,d;TX,Jack,33.223,-98.290,d;TX,Limestone,31.741,-96.571,d;TX,McLennan,31.352,-97.297,d;TX,McLennan,31.643,-96.919,d;TX,Montague,33.605,-97.595,d;TX,Williamson,30.490,-97.540,d;TX,Williamson,30.542,-97.222,d;TX,Wise,33.072,-97.790,d
+Soil Conservation Service Site 22 Reservoir|TX,Brown,31.633,-98.824,l;TX,Callahan,32.123,-99.245,l;TX,Coleman,31.489,-99.309,l;TX,Coleman,32.016,-99.485,l;TX,Comanche,31.953,-98.271,l;TX,Concho,31.172,-99.762,l;TX,Erath,32.078,-98.155,l;TX,Fayette,29.991,-96.770,l;TX,Grayson,33.450,-96.564,l;TX,Grayson,33.458,-96.694,l;TX,Hemphill,35.622,-100.324,l;TX,Hopkins,32.998,-95.777,l;TX,Jack,33.223,-98.290,l;TX,Limestone,31.740,-96.571,l;TX,McLennan,31.351,-97.298,l;TX,McLennan,31.643,-96.919,l;TX,Montague,33.605,-97.595,l;TX,Williamson,30.489,-97.541,l;TX,Wise,33.070,-97.789,l
+Soil Conservation Service Site 22a Dam|TX,Montague,33.465,-97.747,d;TX,Parker,32.810,-97.717,d
+Soil Conservation Service Site 22a Reservoir|TX,Montague,33.465,-97.747,l
+Soil Conservation Service Site 23 Dam|TX,Brown,31.607,-98.792,d;TX,Caldwell,29.855,-97.625,d;TX,Callahan,32.095,-99.265,d;TX,Coleman,31.995,-99.455,d;TX,Comanche,31.930,-98.264,d;TX,Concho,31.207,-99.769,d;TX,Ellis,32.333,-96.787,d;TX,Erath,32.087,-98.139,d;TX,Fayette,29.982,-96.729,d;TX,Grayson,33.442,-96.569,d;TX,Grayson,33.623,-96.474,d;TX,Hopkins,33.003,-95.770,d;TX,Jack,33.248,-98.270,d;TX,Limestone,31.763,-96.575,d;TX,McLennan,31.360,-97.282,d;TX,McLennan,31.638,-96.919,d;TX,Montague,33.585,-97.577,d;TX,Parker,32.748,-97.645,d;TX,Williamson,30.555,-97.214,d;TX,Wise,33.265,-97.484,d
+Soil Conservation Service Site 23 Reservoir|TX,Brown,31.607,-98.792,l;TX,Caldwell,29.854,-97.627,l;TX,Callahan,32.095,-99.265,l;TX,Coleman,31.996,-99.459,l;TX,Comanche,31.932,-98.263,l;TX,Concho,31.207,-99.770,l;TX,Ellis,32.333,-96.787,l;TX,Erath,32.087,-98.139,l;TX,Fayette,29.985,-96.731,l;TX,Grayson,33.442,-96.569,l;TX,Grayson,33.623,-96.474,l;TX,Hopkins,33.002,-95.769,l;TX,Jack,33.247,-98.269,l;TX,Limestone,31.762,-96.575,l;TX,McLennan,31.362,-97.282,l;TX,McLennan,31.638,-96.919,l;TX,Montague,33.585,-97.577,l;TX,Parker,32.748,-97.645,l;TX,Wise,33.265,-97.484,l
+Soil Conservation Service Site 23a Dam|TX,Hemphill,35.650,-100.290,d;TX,Wise,33.273,-97.559,d
+Soil Conservation Service Site 23a Reservoir|TX,Hemphill,35.651,-100.293,l;TX,Wise,33.273,-97.559,l
+Soil Conservation Service Site 23b Dam|TX,Hemphill,35.643,-100.290,d;TX,Wise,33.267,-97.560,d
+Soil Conservation Service Site 23b Reservoir|TX,Hemphill,35.643,-100.293,l;TX,Wise,33.267,-97.560,l
+Soil Conservation Service Site 23d Dam|TX,Wise,33.287,-97.545,d
+Soil Conservation Service Site 23d Reservoir|TX,Wise,33.287,-97.545,l
+Soil Conservation Service Site 23e Dam|TX,Wise,33.267,-97.517,d
+Soil Conservation Service Site 23e Reservoir|TX,Wise,33.267,-97.517,l
+Soil Conservation Service Site 24 Dam|TX,Caldwell,29.895,-97.537,d;TX,Coleman,31.937,-99.419,d;TX,Coleman,32.037,-99.262,d;TX,Collin,33.217,-96.580,d;TX,Comanche,31.924,-98.237,d;TX,Concho,31.178,-99.817,d;TX,Ellis,32.320,-96.774,d;TX,Erath,32.048,-98.102,d;TX,Fayette,29.980,-96.697,d;TX,Grayson,33.407,-96.534,d;TX,Hemphill,35.665,-100.205,d;TX,Jack,33.242,-98.367,d;TX,Limestone,31.767,-96.566,d;TX,McLennan,31.347,-97.280,d;TX,McLennan,31.638,-96.955,d;TX,Milam,30.555,-97.174,d;TX,Montague,33.578,-97.560,d;TX,Parker,32.863,-97.837,d;TX,Wise,33.225,-97.517,d
+Soil Conservation Service Site 24 Reservoir|TX,Caldwell,29.894,-97.535,l;TX,Coleman,31.935,-99.419,l;TX,Coleman,32.037,-99.262,l;TX,Collin,33.217,-96.580,l;TX,Comanche,31.920,-98.240,l;TX,Concho,31.177,-99.816,l;TX,Ellis,32.320,-96.774,l;TX,Erath,32.048,-98.102,l;TX,Fayette,29.981,-96.698,l;TX,Grayson,33.407,-96.534,l;TX,Hemphill,35.665,-100.205,l;TX,Jack,33.242,-98.369,l;TX,Limestone,31.766,-96.566,l;TX,McLennan,31.347,-97.282,l;TX,McLennan,31.638,-96.955,l;TX,Milam,30.553,-97.172,l;TX,Montague,33.578,-97.560,l;TX,Parker,32.863,-97.837,l;TX,Wise,33.225,-97.517,l
+Soil Conservation Service Site 24a Dam|TX,Wise,33.267,-97.470,d
+Soil Conservation Service Site 24a Reservoir|TX,Wise,33.267,-97.470,l
+Soil Conservation Service Site 24b Dam|TX,Wise,33.235,-97.454,d
+Soil Conservation Service Site 24b Reservoir|TX,Wise,33.235,-97.454,l
+Soil Conservation Service Site 25 Dam|TX,Brown,31.638,-98.940,d;TX,Coleman,31.913,-99.354,d;TX,Concho,31.172,-99.827,d;TX,Erath,31.998,-98.087,d;TX,Erath,32.046,-98.394,d;TX,Fayette,29.952,-96.654,d;TX,Grayson,33.400,-96.537,d;TX,Grayson,33.680,-96.487,d;TX,Hemphill,35.690,-100.164,d;TX,Jack,33.237,-98.352,d;TX,Limestone,31.779,-96.552,d;TX,McLennan,31.340,-97.235,d;TX,McLennan,31.600,-96.907,d;TX,Montague,33.560,-97.559,d;TX,Parker,32.853,-97.839,d;TX,Williamson,30.577,-97.484,d;TX,Wise,33.273,-97.394,d
+Soil Conservation Service Site 25 Reservoir|TX,Coleman,31.911,-99.355,l;TX,Concho,31.170,-99.827,l;TX,Erath,31.998,-98.087,l;TX,Erath,32.047,-98.395,l;TX,Fayette,29.952,-96.656,l;TX,Grayson,33.400,-96.537,l;TX,Grayson,33.680,-96.487,l;TX,Hemphill,35.687,-100.162,l;TX,Jack,33.235,-98.354,l;TX,Limestone,31.779,-96.551,l;TX,McLennan,31.341,-97.236,l;TX,McLennan,31.600,-96.907,l;TX,Montague,33.560,-97.559,l;TX,Williamson,30.576,-97.486,l;TX,Wise,33.273,-97.394,l
+Soil Conservation Service Site 25a Dam|TX,Coleman,31.908,-99.474,d;TX,Parker,32.840,-97.827,d;TX,Wise,33.225,-97.414,d
+Soil Conservation Service Site 25a Reservoir|TX,Coleman,31.911,-99.477,l;TX,Parker,32.840,-97.827,l;TX,Wise,33.225,-97.414,l
+Soil Conservation Service Site 25b Dam|TX,Coleman,31.900,-99.444,d;TX,Denton,33.252,-97.387,d
+Soil Conservation Service Site 25b Reservoir|TX,Coleman,31.900,-99.445,l;TX,Denton,33.252,-97.387,l
+Soil Conservation Service Site 26 Dam|TX,Brown,32.052,-99.134,d;TX,Caldwell,29.877,-97.577,d;TX,Comanche,32.033,-98.407,d;TX,Concho,31.120,-99.827,d;TX,Erath,32.010,-98.075,d;TX,Fayette,29.990,-96.622,d;TX,Grayson,33.427,-96.689,d;TX,Grayson,33.540,-96.479,d;TX,Hemphill,35.717,-100.137,d;TX,Jack,33.253,-98.342,d;TX,McLennan,31.344,-97.229,d;TX,McLennan,31.587,-96.910,d;TX,Montague,33.553,-97.535,d;TX,Navarro,31.815,-96.547,d;TX,Parker,32.825,-97.797,d;TX,Wise,33.185,-97.419,d
+Soil Conservation Service Site 26 Reservoir|TX,Brown,32.053,-99.133,l;TX,Caldwell,29.879,-97.577,l;TX,Comanche,32.033,-98.407,l;TX,Concho,31.119,-99.828,l;TX,Erath,32.010,-98.075,l;TX,Fayette,29.991,-96.623,l;TX,Grayson,33.427,-96.689,l;TX,Grayson,33.540,-96.479,l;TX,Hemphill,35.717,-100.137,l;TX,Jack,33.253,-98.342,l;TX,McLennan,31.345,-97.230,l;TX,McLennan,31.587,-96.910,l;TX,Montague,33.553,-97.535,l;TX,Navarro,31.813,-96.546,l;TX,Wise,33.185,-97.419,l
+Soil Conservation Service Site 26a Dam|TX,Coleman,31.855,-99.277,d;TX,Grayson,33.425,-96.695,d;TX,Navarro,31.816,-96.556,d
+Soil Conservation Service Site 26a Reservoir|TX,Coleman,31.856,-99.277,l;TX,Grayson,33.425,-96.695,l;TX,Navarro,31.815,-96.554,l
+Soil Conservation Service Site 26a-1 Dam|TX,Brown,31.663,-98.862,d
+Soil Conservation Service Site 26a-1 Reservoir|TX,Brown,31.663,-98.861,l
+Soil Conservation Service Site 26b Dam|TX,Grayson,33.433,-96.699,d
+Soil Conservation Service Site 26b Reservoir|TX,Grayson,33.433,-96.699,l
+Soil Conservation Service Site 27 Dam|TX,Caldwell,29.834,-97.562,d;TX,Coleman,31.827,-99.229,d;TX,Concho,31.134,-99.847,d;TX,Erath,31.983,-98.112,d;TX,Falls,31.315,-97.200,d;TX,Grayson,33.420,-96.684,d;TX,Grayson,33.505,-96.537,d;TX,Grayson,33.555,-96.449,d;TX,Hemphill,35.738,-100.130,d;TX,Montague,33.520,-97.539,d;TX,Parker,32.815,-97.797,d
+Soil Conservation Service Site 27 Reservoir|TX,Caldwell,29.835,-97.560,l;TX,Coleman,31.827,-99.229,l;TX,Concho,31.133,-99.849,l;TX,Erath,31.983,-98.112,l;TX,Falls,31.315,-97.203,l;TX,Grayson,33.420,-96.684,l;TX,Grayson,33.505,-96.537,l;TX,Grayson,33.555,-96.449,l;TX,Hemphill,35.738,-100.130,l;TX,Montague,33.520,-97.539,l
+Soil Conservation Service Site 27a Dam|TX,Wise,33.192,-97.407,d
+Soil Conservation Service Site 27a Reservoir|TX,Wise,33.192,-97.407,l
+Soil Conservation Service Site 28 Dam|TX,Caldwell,29.857,-97.512,d;TX,Coleman,31.800,-99.265,d;TX,Collin,33.267,-96.447,d;TX,Concho,31.148,-99.880,d;TX,Grayson,33.408,-96.679,d;TX,Grayson,33.487,-96.547,d;TX,Hamilton,31.963,-98.100,d;TX,Hemphill,35.713,-100.127,d;TX,McLennan,31.369,-97.199,d;TX,McLennan,31.557,-96.939,d;TX,Montague,33.525,-97.509,d;TX,Parker,32.803,-97.785,d
+Soil Conservation Service Site 28 Reservoir|TX,Caldwell,29.859,-97.508,l;TX,Coleman,31.801,-99.266,l;TX,Collin,33.267,-96.447,l;TX,Concho,31.142,-99.877,l;TX,Grayson,33.408,-96.679,l;TX,Grayson,33.487,-96.547,l;TX,Hamilton,31.963,-98.100,l;TX,Hemphill,35.711,-100.126,l;TX,McLennan,31.366,-97.200,l;TX,McLennan,31.557,-96.939,l;TX,Montague,33.525,-97.509,l
+Soil Conservation Service Site 28a Dam|TX,Jack,33.247,-98.322,d
+Soil Conservation Service Site 28a Reservoir|TX,Jack,33.246,-98.321,l
+Soil Conservation Service Site 29 Dam|TX,Caldwell,29.849,-97.499,d;TX,Collin,33.260,-96.429,d;TX,Collin,33.390,-96.674,d;TX,Concho,31.120,-99.954,d;TX,Ellis,32.248,-96.632,d;TX,Fayette,29.925,-96.670,d;TX,Grayson,33.490,-96.550,d;TX,Grayson,33.573,-96.454,d;TX,Hemphill,35.753,-100.092,d;TX,McLennan,31.347,-97.019,d;TX,McLennan,31.575,-96.967,d;TX,Montague,33.502,-97.525,d;TX,Navarro,31.844,-96.515,d;TX,Parker,32.777,-97.772,d;TX,Williamson,30.525,-97.429,d;TX,Wise,33.163,-97.489,d
+Soil Conservation Service Site 29 Reservoir|TX,Caldwell,29.850,-97.497,l;TX,Collin,33.260,-96.429,l;TX,Collin,33.390,-96.674,l;TX,Concho,31.119,-99.954,l;TX,Ellis,32.248,-96.632,l;TX,Fayette,29.924,-96.671,l;TX,Grayson,33.490,-96.550,l;TX,Grayson,33.573,-96.454,l;TX,Hemphill,35.756,-100.092,l;TX,McLennan,31.347,-97.019,l;TX,McLennan,31.575,-96.967,l;TX,Montague,33.502,-97.525,l;TX,Navarro,31.844,-96.514,l;TX,Parker,32.777,-97.772,l;TX,Williamson,30.526,-97.432,l;TX,Wise,33.163,-97.489,l
+Soil Conservation Service Site 29a Dam|TX,Collin,33.380,-96.652,d
+Soil Conservation Service Site 29a Reservoir|TX,Collin,33.380,-96.652,l
+Soil Conservation Service Site 2a Dam|TX,Brown,31.725,-99.047,d;TX,Collin,33.248,-96.707,d;TX,Ellis,32.487,-96.930,d;TX,Nolan,32.122,-100.160,d
+Soil Conservation Service Site 2a Reservoir|TX,Brown,31.727,-99.050,l;TX,Collin,33.248,-96.707,l;TX,Ellis,32.487,-96.930,l;TX,Nolan,32.122,-100.161,l
+Soil Conservation Service Site 2a1 Dam|TX,Montague,33.548,-97.719,d
+Soil Conservation Service Site 2a1 Reservoir|TX,Montague,33.548,-97.719,l
+Soil Conservation Service Site 2b Dam|TX,Collin,33.227,-96.685,d;TX,Ellis,32.500,-96.937,d;TX,Montague,33.527,-97.720,d
+Soil Conservation Service Site 2b Reservoir|TX,Collin,33.227,-96.685,l;TX,Ellis,32.500,-96.937,l;TX,Montague,33.527,-97.720,l
+Soil Conservation Service Site 2c Dam|TX,Montague,33.523,-97.697,d
+Soil Conservation Service Site 2c Reservoir|TX,Montague,33.523,-97.697,l
+Soil Conservation Service Site 2d Dam|TX,Montague,33.523,-97.699,d
+Soil Conservation Service Site 2d Reservoir|TX,Montague,33.523,-97.699,l
+Soil Conservation Service Site 2e1 Dam|TX,Montague,33.620,-97.715,d
+Soil Conservation Service Site 2e1 Reservoir|TX,Montague,33.620,-97.715,l
+Soil Conservation Service Site 2f Dam|TX,Ellis,32.465,-96.927,d
+Soil Conservation Service Site 2f Reservoir|TX,Ellis,32.465,-96.927,l
+Soil Conservation Service Site 2k Dam|TX,Montague,33.627,-97.689,d
+Soil Conservation Service Site 2k Reservoir|TX,Montague,33.627,-97.689,l
+Soil Conservation Service Site 2l Dam|TX,Montague,33.623,-97.685,d
+Soil Conservation Service Site 2l Reservoir|TX,Montague,33.623,-97.685,l
+Soil Conservation Service Site 3 Dam|TX,Bell,31.129,-97.564,d;TX,Bexar,29.371,-98.333,d;TX,Bexar,29.459,-98.292,d;TX,Briscoe,34.397,-101.064,d;TX,Brown,31.595,-99.142,d;TX,Brown,31.600,-98.972,d;TX,Brown,31.678,-99.009,d;TX,Brown,31.843,-98.795,d;TX,Callahan,32.197,-99.224,d;TX,Coke,31.942,-100.302,d;TX,Coleman,31.650,-99.275,d;TX,Coleman,31.770,-99.517,d;TX,Coleman,31.802,-99.674,d;TX,Coleman,31.888,-99.235,d;TX,Collin,33.383,-96.494,d;TX,Comal,29.739,-98.159,d;TX,Comal,29.762,-98.020,d;TX,Concho,31.362,-99.745,d;TX,Cooke,33.653,-97.445,d;TX,Crockett,30.834,-101.269,d;TX,Dallas,32.612,-96.539,d;TX,Dickens,33.620,-100.910,d;TX,Duval,27.899,-98.439,d;TX,Ellis,32.432,-96.562,d;TX,Ellis,32.492,-96.980,d;TX,Erath,32.165,-98.305,d;TX,Erath,32.285,-98.435,d;TX,Erath,32.308,-98.275,d;TX,Gillespie,30.160,-98.625,d;TX,Grayson,33.430,-96.772,d;TX,Grayson,33.500,-96.465,d;TX,Hall,34.717,-100.867,d;TX,Hamilton,31.693,-98.129,d;TX,Hays,29.979,-97.857,d;TX,Hemphill,35.727,-100.449,d;TX,Henderson,32.075,-96.010,d;TX,Hill,31.797,-96.779,d;TX,Hill,32.147,-97.280,d;TX,Hudspeth,31.380,-105.862,d;TX,Hunt,33.020,-95.904,d;TX,Jack,33.057,-98.074,d;TX,Karnes,28.765,-97.764,d;TX,Karnes,28.772,-97.928,d;TX,Kaufman,32.633,-96.425,d;TX,Kendall,29.779,-98.784,d;TX,Lamar,33.597,-95.637,d;TX,Lamar,33.718,-95.664,d;TX,Lamar,33.818,-95.787,d;TX,Lampasas,31.044,-98.250,d;TX,McCulloch,31.283,-99.169,d;TX,McLennan,31.362,-97.329,d;TX,McLennan,31.445,-97.115,d;TX,Mills,31.525,-98.455,d;TX,Mills,31.580,-98.620,d;TX,Montague,33.567,-97.697,d;TX,Montague,33.648,-97.609,d;TX,Montague,33.727,-97.574,d;TX,Navarro,32.273,-96.442,d;TX,Parker,32.963,-97.839,d;TX,Parmer,34.403,-102.529,d;TX,Red River,33.643,-95.029,d;TX,Rockwall,32.897,-96.394,d;TX,Rusk,31.867,-94.597,d;TX,San Saba,31.262,-99.090,d;TX,San Saba,31.413,-99.000,d;TX,Starr,26.497,-98.639,d;TX,Sutton,30.695,-100.684,d;TX,Taylor,32.108,-100.145,d;TX,Taylor,32.238,-99.644,d;TX,Williamson,30.554,-97.805,d;TX,Williamson,30.639,-97.315,d
+Soil Conservation Service Site 3 Reservoir|TX,Bexar,29.371,-98.332,l;TX,Bexar,29.459,-98.295,l;TX,Briscoe,34.397,-101.064,l;TX,Brown,31.598,-99.145,l;TX,Brown,31.600,-98.972,l;TX,Brown,31.678,-99.014,l;TX,Brown,31.845,-98.797,l;TX,Callahan,32.197,-99.223,l;TX,Coke,31.942,-100.304,l;TX,Coleman,31.650,-99.275,l;TX,Coleman,31.771,-99.519,l;TX,Coleman,31.803,-99.673,l;TX,Coleman,31.890,-99.235,l;TX,Collin,33.383,-96.494,l;TX,Comal,29.739,-98.158,l;TX,Comal,29.762,-98.023,l;TX,Concho,31.360,-99.748,l;TX,Cooke,33.653,-97.445,l;TX,Crockett,30.834,-101.269,l;TX,Dallas,32.612,-96.538,l;TX,Dickens,33.620,-100.913,l;TX,Duval,27.899,-98.439,l;TX,Ellis,32.430,-96.565,l;TX,Ellis,32.492,-96.980,l;TX,Erath,32.287,-98.435,l;TX,Erath,32.308,-98.275,l;TX,Gillespie,30.160,-98.625,l;TX,Grayson,33.430,-96.772,l;TX,Grayson,33.500,-96.465,l;TX,Hall,34.717,-100.867,l;TX,Hamilton,31.694,-98.130,l;TX,Hays,29.977,-97.858,l;TX,Hemphill,35.728,-100.450,l;TX,Henderson,32.074,-96.009,l;TX,Hill,31.795,-96.780,l;TX,Hill,32.147,-97.280,l;TX,Hudspeth,31.381,-105.859,l;TX,Hunt,33.020,-95.902,l;TX,Jack,33.057,-98.074,l;TX,Jack,33.406,-98.056,l;TX,Karnes,28.765,-97.764,l;TX,Karnes,28.770,-97.931,l;TX,Kendall,29.779,-98.784,l;TX,Lamar,33.597,-95.637,l;TX,Lamar,33.718,-95.664,l;TX,Lamar,33.818,-95.787,l;TX,Lampasas,31.042,-98.249,l;TX,McCulloch,31.283,-99.169,l;TX,McLennan,31.362,-97.329,l;TX,McLennan,31.445,-97.115,l;TX,Mills,31.527,-98.459,l;TX,Mills,31.579,-98.618,l;TX,Montague,33.567,-97.697,l;TX,Montague,33.648,-97.609,l;TX,Montague,33.725,-97.574,l;TX,Parmer,34.403,-102.529,l;TX,Red River,33.644,-95.028,l;TX,Rockwall,32.897,-96.394,l;TX,Rusk,31.869,-94.595,l;TX,San Saba,31.262,-99.091,l;TX,San Saba,31.413,-99.000,l;TX,Starr,26.497,-98.639,l;TX,Sutton,30.699,-100.687,l;TX,Taylor,32.110,-100.144,l;TX,Taylor,32.239,-99.645,l;TX,Williamson,30.556,-97.808,l;TX,Williamson,30.639,-97.315,l
+Soil Conservation Service Site 30 Dam|TX,Brown,28.712,-100.392,d;TX,Collin,33.388,-96.645,d;TX,Concho,31.153,-99.967,d;TX,Falls,31.324,-97.080,d;TX,Fayette,29.917,-96.634,d;TX,Grayson,33.398,-96.390,d;TX,Grayson,33.457,-96.545,d;TX,Hemphill,35.755,-100.047,d;TX,Jack,33.273,-98.307,d;TX,Johnson,32.425,-97.259,d;TX,Montague,33.500,-97.504,d;TX,Navarro,31.860,-96.507,d;TX,Parker,32.780,-97.752,d;TX,Williamson,30.517,-97.402,d;TX,Wise,33.173,-97.484,d
+Soil Conservation Service Site 30 Reservoir|TX,Collin,33.388,-96.645,l;TX,Concho,31.152,-99.968,l;TX,Falls,31.326,-97.083,l;TX,Fayette,29.917,-96.637,l;TX,Grayson,33.398,-96.390,l;TX,Grayson,33.457,-96.545,l;TX,Hemphill,35.759,-100.049,l;TX,Jack,33.273,-98.308,l;TX,Johnson,32.425,-97.259,l;TX,Montague,33.500,-97.504,l;TX,Navarro,31.860,-96.506,l;TX,Williamson,30.517,-97.402,l;TX,Wise,33.173,-97.484,l
+Soil Conservation Service Site 31 Dam|TX,Brown,31.968,-98.902,d;TX,Caldwell,29.792,-97.554,d;TX,Coleman,31.863,-99.330,d;TX,Collin,33.372,-96.650,d;TX,Concho,31.168,-99.975,d;TX,Grayson,33.440,-96.524,d;TX,Hemphill,35.705,-100.035,d;TX,Jack,33.292,-98.259,d;TX,Johnson,32.420,-97.249,d;TX,Kaufman,32.672,-96.382,d;TX,Montague,33.497,-97.485,d;TX,Navarro,31.871,-96.568,d;TX,Parker,32.707,-97.714,d;TX,Williamson,30.512,-97.377,d;TX,Wise,33.147,-97.477,d
+Soil Conservation Service Site 31 Reservoir|TX,Brown,31.969,-98.900,l;TX,Caldwell,29.792,-97.554,l;TX,Coleman,31.861,-99.332,l;TX,Collin,33.372,-96.650,l;TX,Concho,31.169,-99.978,l;TX,Grayson,33.440,-96.524,l;TX,Hemphill,35.705,-100.035,l;TX,Jack,33.293,-98.258,l;TX,Johnson,32.420,-97.249,l;TX,Kaufman,32.672,-96.382,l;TX,Montague,33.497,-97.485,l;TX,Navarro,31.871,-96.567,l;TX,Williamson,30.511,-97.380,l;TX,Wise,33.147,-97.477,l
+Soil Conservation Service Site 31a Dam|TX,Grayson,33.400,-96.399,d
+Soil Conservation Service Site 31a Reservoir|TX,Grayson,33.400,-96.399,l
+Soil Conservation Service Site 32 Dam|TX,Brown,31.955,-98.907,d;TX,Coleman,31.867,-99.367,d;TX,Collin,33.355,-96.650,d;TX,Concho,31.197,-99.932,d;TX,Cooke,33.485,-97.475,d;TX,Grayson,33.477,-96.505,d;TX,Grayson,33.652,-96.450,d;TX,Hemphill,35.742,-100.004,d;TX,Johnson,32.422,-97.224,d;TX,Kaufman,32.665,-96.389,d;TX,Navarro,31.893,-96.554,d;TX,Parker,32.702,-97.704,d;TX,Williamson,30.454,-97.389,d
+Soil Conservation Service Site 32 Reservoir|TX,Brown,31.954,-98.907,l;TX,Callahan,32.200,-99.578,l;TX,Coleman,31.867,-99.369,l;TX,Collin,33.355,-96.650,l;TX,Concho,31.196,-99.934,l;TX,Cooke,33.485,-97.475,l;TX,Grayson,33.477,-96.505,l;TX,Grayson,33.652,-96.450,l;TX,Hemphill,35.738,-100.003,l;TX,Johnson,32.422,-97.224,l;TX,Kaufman,32.665,-96.389,l;TX,Navarro,31.893,-96.554,l;TX,Williamson,30.454,-97.388,l
+Soil Conservation Service Site 32a Dam|TX,Collin,33.352,-96.629,d
+Soil Conservation Service Site 32a Reservoir|TX,Collin,33.352,-96.629,l
+Soil Conservation Service Site 33 Dam|TX,Brown,31.948,-98.919,d;TX,Coleman,31.897,-99.539,d;TX,Collin,33.338,-96.647,d;TX,Collin,33.348,-96.392,d;TX,Concho,31.228,-99.889,d;TX,Cooke,33.478,-97.449,d;TX,Grayson,33.463,-96.494,d;TX,Grayson,33.650,-96.415,d;TX,Johnson,32.412,-97.302,d;TX,Kaufman,32.630,-96.387,d;TX,Navarro,31.906,-96.522,d;TX,Parker,32.702,-97.695,d;TX,Williamson,30.549,-97.317,d
+Soil Conservation Service Site 33 Reservoir|TX,Brown,31.947,-98.919,l;TX,Coleman,31.896,-99.540,l;TX,Collin,33.338,-96.647,l;TX,Collin,33.348,-96.392,l;TX,Concho,31.228,-99.891,l;TX,Cooke,33.478,-97.449,l;TX,Grayson,33.463,-96.494,l;TX,Grayson,33.650,-96.415,l;TX,Johnson,32.412,-97.302,l;TX,Kaufman,32.630,-96.387,l;TX,Navarro,31.904,-96.523,l;TX,Parker,32.702,-97.695,l
+Soil Conservation Service Site 33a Dam|TX,Johnson,32.417,-97.315,d
+Soil Conservation Service Site 33a Reservoir|TX,Johnson,32.417,-97.315,l
+Soil Conservation Service Site 34 Dam|TX,Brown,32.052,-99.117,d;TX,Caldwell,29.865,-97.755,d;TX,Collin,33.310,-96.625,d;TX,Concho,31.247,-99.870,d;TX,Cooke,33.472,-97.437,d;TX,Grayson,33.452,-96.507,d;TX,Johnson,32.393,-97.297,d;TX,Navarro,31.913,-96.519,d
+Soil Conservation Service Site 34 Reservoir|TX,Brown,32.052,-99.115,l;TX,Caldwell,29.868,-97.762,l;TX,Collin,33.310,-96.625,l;TX,Concho,31.248,-99.873,l;TX,Cooke,33.472,-97.437,l;TX,Grayson,33.452,-96.507,l;TX,Johnson,32.393,-97.297,l;TX,Navarro,31.913,-96.521,l
+Soil Conservation Service Site 34a Dam|TX,Coleman,31.908,-99.539,d;TX,Grayson,33.657,-96.430,d
+Soil Conservation Service Site 34a Reservoir|TX,Coleman,31.910,-99.541,l;TX,Grayson,33.657,-96.430,l
+Soil Conservation Service Site 35 Dam|TX,Coleman,31.880,-99.537,d;TX,Concho,31.228,-99.820,d;TX,Cooke,33.457,-97.435,d;TX,Grayson,33.448,-96.502,d;TX,Grayson,33.462,-96.657,d;TX,Johnson,32.405,-97.279,d;TX,Navarro,31.923,-96.518,d
+Soil Conservation Service Site 35 Reservoir|TX,Coleman,31.881,-99.539,l;TX,Concho,31.229,-99.819,l;TX,Cooke,33.457,-97.435,l;TX,Grayson,33.448,-96.502,l;TX,Grayson,33.462,-96.657,l;TX,Johnson,32.405,-97.279,l;TX,Navarro,31.920,-96.517,l
+Soil Conservation Service Site 35a Dam|TX,Grayson,33.498,-96.655,d
+Soil Conservation Service Site 35a Reservoir|TX,Grayson,33.498,-96.655,l
+Soil Conservation Service Site 36 Dam|TX,Coleman,31.872,-99.517,d;TX,Concho,31.273,-99.795,d;TX,Cooke,33.450,-97.400,d;TX,Grayson,33.433,-96.507,d;TX,Grayson,33.453,-96.657,d;TX,Johnson,32.382,-97.307,d;TX,Navarro,31.923,-96.475,d
+Soil Conservation Service Site 36 Reservoir|TX,Coleman,31.871,-99.519,l;TX,Concho,31.274,-99.795,l;TX,Cooke,33.450,-97.400,l;TX,Grayson,33.433,-96.507,l;TX,Johnson,32.382,-97.307,l;TX,Navarro,31.922,-96.475,l
+Soil Conservation Service Site 37 Dam|TX,Caldwell,29.770,-97.700,d;TX,Coleman,31.890,-99.642,d;TX,Concho,31.252,-99.775,d;TX,Denton,33.427,-97.360,d;TX,Grayson,33.418,-96.510,d;TX,Grayson,33.425,-96.652,d;TX,Hill,32.153,-97.066,d;TX,Johnson,32.375,-97.309,d
+Soil Conservation Service Site 37 Reservoir|TX,Caldwell,29.772,-97.702,l;TX,Coleman,31.890,-99.642,l;TX,Concho,31.252,-99.777,l;TX,Denton,33.427,-97.360,l;TX,Grayson,33.418,-96.510,l;TX,Grayson,33.425,-96.652,l;TX,Hill,32.152,-97.067,l;TX,Johnson,32.375,-97.309,l
+Soil Conservation Service Site 38 Dam|TX,Caldwell,29.692,-97.657,d;TX,Collin,33.398,-96.489,d;TX,Concho,31.248,-99.740,d;TX,Denton,33.413,-97.344,d;TX,Fannin,33.378,-96.359,d;TX,Grayson,33.398,-96.487,d;TX,Grayson,33.468,-96.625,d;TX,Hill,32.155,-97.044,d;TX,Johnson,32.367,-97.280,d
+Soil Conservation Service Site 38 Reservoir|TX,Caldwell,29.693,-97.658,l;TX,Concho,31.249,-99.742,l;TX,Denton,33.413,-97.344,l;TX,Fannin,33.378,-96.359,l;TX,Grayson,33.400,-96.488,l;TX,Grayson,33.468,-96.625,l;TX,Hill,32.156,-97.047,l;TX,Johnson,32.367,-97.280,l
+Soil Conservation Service Site 38a Dam|TX,Coleman,31.820,-99.442,d
+Soil Conservation Service Site 39 Dam|TX,Denton,33.393,-97.334,d;TX,Fannin,33.377,-96.350,d;TX,Grayson,33.433,-96.609,d;TX,Grayson,33.705,-96.534,d;TX,Hill,32.154,-97.028,d;TX,McCulloch,31.237,-99.560,d
+Soil Conservation Service Site 39 Reservoir|TX,Denton,33.393,-97.334,l;TX,Fannin,33.377,-96.350,l;TX,Grayson,33.433,-96.609,l;TX,Grayson,33.705,-96.534,l;TX,Hill,32.155,-97.024,l
+Soil Conservation Service Site 3a Dam|TX,Collin,32.992,-96.417,d;TX,Collin,33.200,-96.717,d;TX,Grayson,33.477,-96.472,d;TX,Montague,33.602,-97.667,d
+Soil Conservation Service Site 3a Reservoir|TX,Collin,32.992,-96.417,l;TX,Collin,33.200,-96.717,l;TX,Grayson,33.477,-96.472,l;TX,Montague,33.602,-97.667,l
+Soil Conservation Service Site 3b Dam|TX,Collin,32.985,-96.412,d;TX,Collin,33.197,-96.702,d;TX,Montague,33.607,-97.652,d
+Soil Conservation Service Site 3b Reservoir|TX,Collin,33.197,-96.702,l;TX,Jack,33.433,-98.058,l;TX,Montague,33.607,-97.652,l
+Soil Conservation Service Site 3c Dam|TX,Collin,33.195,-96.677,d;TX,Montague,33.568,-97.682,d;TX,Rockwall,32.970,-96.412,d
+Soil Conservation Service Site 3c Reservoir|TX,Collin,33.195,-96.677,l;TX,Montague,33.568,-97.682,l
+Soil Conservation Service Site 3d Dam|TX,Collin,33.192,-96.667,d
+Soil Conservation Service Site 3d Reservoir|TX,Collin,33.192,-96.667,l
+Soil Conservation Service Site 3e Dam|TX,Collin,33.188,-96.657,d;TX,Rockwall,32.965,-96.425,d
+Soil Conservation Service Site 3e Reservoir|TX,Collin,33.188,-96.657,l
+Soil Conservation Service Site 3f Dam|TX,Rockwall,32.955,-96.404,d
+Soil Conservation Service Site 3g Dam|TX,Rockwall,32.935,-96.412,d
+Soil Conservation Service Site 4 Dam|TX,Bexar,29.520,-98.329,d;TX,Bexar,29.624,-98.520,d;TX,Brown,31.568,-98.972,d;TX,Brown,31.633,-99.140,d;TX,Brown,31.843,-98.802,d;TX,Burnet,31.025,-98.245,d;TX,Callahan,32.237,-99.209,d;TX,Clay,33.528,-98.004,d;TX,Coke,32.003,-100.297,d;TX,Coleman,31.660,-99.275,d;TX,Coleman,31.785,-99.505,d;TX,Collin,33.017,-96.577,d;TX,Collin,33.222,-96.669,d;TX,Collin,33.377,-96.492,d;TX,Comal,29.651,-98.277,d;TX,Comal,29.742,-98.014,d;TX,Comanche,32.068,-98.745,d;TX,Concho,31.370,-99.760,d;TX,Cooke,33.627,-97.422,d;TX,Crockett,30.802,-101.187,d;TX,Dallas,32.622,-96.537,d;TX,Denton,33.307,-97.294,d;TX,Dickens,33.588,-100.932,d;TX,Duval,27.890,-98.379,d;TX,Ellis,32.437,-96.557,d;TX,Ellis,32.490,-96.967,d;TX,Erath,32.137,-98.339,d;TX,Erath,32.238,-98.462,d;TX,Erath,32.288,-98.257,d;TX,Fayette,30.114,-96.772,d;TX,Gillespie,30.184,-98.627,d;TX,Grayson,33.425,-96.769,d;TX,Hale,34.207,-101.797,d;TX,Hall,34.742,-100.854,d;TX,Hamilton,31.700,-98.132,d;TX,Hays,29.957,-97.820,d;TX,Hemphill,35.712,-100.429,d;TX,Henderson,32.052,-96.002,d;TX,Hunt,33.002,-95.894,d;TX,Jack,33.062,-98.059,d;TX,Karnes,28.815,-97.902,d;TX,Kendall,29.760,-98.789,d;TX,Lamar,33.617,-95.640,d;TX,Limestone,31.793,-96.752,d;TX,McCulloch,31.067,-99.445,d;TX,McCulloch,31.295,-99.130,d;TX,McLennan,31.334,-97.267,d;TX,McLennan,31.422,-97.109,d;TX,Mills,31.502,-98.453,d;TX,Mills,31.542,-98.614,d;TX,Montague,33.632,-97.594,d;TX,Montague,33.723,-97.584,d;TX,Navarro,32.250,-96.439,d;TX,Parker,32.962,-97.832,d;TX,Red River,33.627,-95.031,d;TX,Rockwall,32.892,-96.394,d;TX,Rockwall,32.945,-96.457,d;TX,San Saba,31.278,-99.082,d;TX,San Saba,31.412,-99.032,d;TX,Starr,26.440,-98.662,d;TX,Sutton,30.689,-100.692,d;TX,Williamson,30.535,-97.792,d;TX,Wise,33.032,-97.779,d
+Soil Conservation Service Site 4 Reservoir|TX,Bexar,29.522,-98.331,l;TX,Bexar,29.624,-98.520,l;TX,Brown,31.635,-99.141,l;TX,Brown,31.843,-98.802,l;TX,Burnet,31.024,-98.245,l;TX,Callahan,32.237,-99.209,l;TX,Clay,33.527,-98.005,l;TX,Coke,32.003,-100.299,l;TX,Coleman,31.662,-99.274,l;TX,Coleman,31.786,-99.507,l;TX,Collin,33.017,-96.577,l;TX,Collin,33.222,-96.669,l;TX,Collin,33.377,-96.492,l;TX,Comal,29.651,-98.275,l;TX,Comanche,32.067,-98.748,l;TX,Concho,31.369,-99.761,l;TX,Cooke,33.627,-97.422,l;TX,Crockett,30.802,-101.187,l;TX,Dallas,32.621,-96.536,l;TX,Denton,33.307,-97.294,l;TX,Dickens,33.590,-100.933,l;TX,Duval,27.890,-98.379,l;TX,Ellis,32.437,-96.557,l;TX,Ellis,32.490,-96.967,l;TX,Erath,32.137,-98.339,l;TX,Erath,32.240,-98.463,l;TX,Erath,32.288,-98.257,l;TX,Fayette,30.112,-96.770,l;TX,Gillespie,30.184,-98.627,l;TX,Grayson,33.425,-96.769,l;TX,Guadalupe,29.739,-98.016,l;TX,Hale,34.207,-101.797,l;TX,Hall,34.742,-100.854,l;TX,Hamilton,31.700,-98.133,l;TX,Hays,29.955,-97.820,l;TX,Hemphill,35.710,-100.435,l;TX,Henderson,32.052,-96.002,l;TX,Hunt,33.002,-95.895,l;TX,Jack,33.062,-98.059,l;TX,Jim Wells,27.894,-98.167,l;TX,Karnes,28.813,-97.904,l;TX,Kaufman,32.633,-96.425,l;TX,Kendall,29.759,-98.789,l;TX,Lamar,33.617,-95.640,l;TX,Limestone,31.792,-96.754,l;TX,McCulloch,31.295,-99.130,l;TX,McLennan,31.332,-97.269,l;TX,McLennan,31.422,-97.109,l;TX,Mills,31.503,-98.456,l;TX,Mills,31.542,-98.615,l;TX,Montague,33.632,-97.594,l;TX,Montague,33.721,-97.583,l;TX,Parker,32.962,-97.832,l;TX,Red River,33.627,-95.030,l;TX,Rockwall,32.892,-96.394,l;TX,Rockwall,32.945,-96.457,l;TX,San Saba,31.277,-99.083,l;TX,San Saba,31.412,-99.032,l;TX,Starr,26.440,-98.662,l;TX,Sutton,30.689,-100.694,l;TX,Williamson,30.534,-97.794,l;TX,Wise,33.029,-97.781,l
+Soil Conservation Service Site 40 Dam|TX,Denton,33.383,-97.295,d;TX,Fannin,33.357,-96.344,d;TX,Grayson,33.698,-96.545,d;TX,Hill,32.137,-97.030,d;TX,McCulloch,31.215,-99.527,d
+Soil Conservation Service Site 40 Reservoir|TX,Denton,33.383,-97.295,l;TX,Fannin,33.357,-96.344,l;TX,Grayson,33.698,-96.545,l;TX,Hill,32.137,-97.030,l;TX,McCulloch,31.216,-99.519,l
+Soil Conservation Service Site 41 Dam|TX,Denton,33.353,-97.274,d;TX,Hill,32.133,-97.002,d;TX,McCulloch,31.215,-99.510,d
+Soil Conservation Service Site 41 Reservoir|TX,Denton,33.353,-97.274,l;TX,Hill,32.131,-97.004,l
+Soil Conservation Service Site 42 Dam|TX,Collin,33.387,-96.589,d;TX,Denton,33.347,-97.254,d;TX,Hill,32.124,-96.994,d;TX,Johnson,32.372,-97.232,d
+Soil Conservation Service Site 42 Reservoir|TX,Collin,33.387,-96.589,l;TX,Denton,33.347,-97.254,l;TX,Hill,32.122,-96.995,l;TX,Johnson,32.372,-97.232,l
+Soil Conservation Service Site 43 Dam|TX,Collin,33.308,-96.352,d;TX,Collin,33.373,-96.597,d
+Soil Conservation Service Site 43 Reservoir|TX,Collin,33.308,-96.352,l;TX,Collin,33.373,-96.597,l
+Soil Conservation Service Site 43a Dam|TX,Cooke,33.513,-97.415,d;TX,Johnson,32.390,-97.189,d;TX,McCulloch,31.215,-99.454,d
+Soil Conservation Service Site 43a Reservoir|TX,Cooke,33.513,-97.415,l;TX,Johnson,32.390,-97.189,l
+Soil Conservation Service Site 43b Dam|TX,McCulloch,31.209,-99.442,d
+Soil Conservation Service Site 44 Dam|TX,Collin,33.363,-96.599,d;TX,Ellis,32.073,-96.933,d;TX,Johnson,32.345,-97.160,d;TX,McCulloch,31.200,-99.355,d
+Soil Conservation Service Site 44 Reservoir|TX,Collin,33.363,-96.599,l;TX,Ellis,32.072,-96.934,l;TX,Johnson,32.345,-97.160,l
+Soil Conservation Service Site 44a Dam|TX,Collin,33.287,-96.357,d;TX,Johnson,32.337,-97.150,d
+Soil Conservation Service Site 44a Reservoir|TX,Collin,33.287,-96.357,l;TX,Johnson,32.337,-97.150,l
+Soil Conservation Service Site 45 Dam|TX,Collin,33.350,-96.602,d;TX,Cooke,33.530,-97.377,d;TX,Fannin,33.385,-96.310,d;TX,Hemphill,35.633,-100.015,d;TX,Hill,32.057,-96.914,d;TX,McCulloch,31.222,-99.349,d
+Soil Conservation Service Site 45 Reservoir|TX,Collin,33.350,-96.602,l;TX,Cooke,33.530,-97.377,l;TX,Hemphill,35.631,-100.015,l;TX,Hill,32.055,-96.915,l
+Soil Conservation Service Site 46 Dam|TX,Collin,33.332,-96.567,d;TX,Cooke,33.478,-97.362,d;TX,Fannin,33.368,-96.309,d;TX,Hill,32.044,-96.900,d;TX,McCulloch,31.202,-99.324,d
+Soil Conservation Service Site 46 Reservoir|TX,Collin,33.332,-96.567,l;TX,Cooke,33.478,-97.362,l;TX,Fannin,33.368,-96.309,l;TX,Hill,32.043,-96.901,l
+Soil Conservation Service Site 47 Dam|TX,Collin,33.322,-96.587,d;TX,Cooke,33.442,-97.325,d;TX,Fannin,33.362,-96.304,d;TX,Navarro,32.049,-96.879,d
+Soil Conservation Service Site 47 Reservoir|TX,Collin,33.322,-96.587,l;TX,Cooke,33.442,-97.325,l;TX,Fannin,33.362,-96.304,l;TX,Navarro,32.052,-96.880,l
+Soil Conservation Service Site 48 Dam|TX,Collin,33.282,-96.599,d;TX,Collin,33.345,-96.314,d;TX,Cooke,33.458,-97.315,d;TX,Hill,32.037,-96.889,d
+Soil Conservation Service Site 48 Reservoir|TX,Collin,33.282,-96.599,l;TX,Collin,33.345,-96.314,l;TX,Cooke,33.458,-97.315,l;TX,Hill,32.036,-96.890,l
+Soil Conservation Service Site 49 Dam|TX,Collin,33.333,-96.315,d;TX,Denton,33.420,-97.314,d;TX,Hill,32.004,-96.857,d
+Soil Conservation Service Site 49 Reservoir|TX,Collin,33.333,-96.315,l;TX,Denton,33.420,-97.314,l;TX,Hill,32.003,-96.857,l
+Soil Conservation Service Site 49a Dam|TX,Ellis,32.378,-97.080,d
+Soil Conservation Service Site 49a Reservoir|TX,Ellis,32.378,-97.080,l
+Soil Conservation Service Site 4a Dam|TX,Brown,31.643,-98.970,d;TX,Grayson,33.508,-96.442,d;TX,Limestone,31.791,-96.743,d;TX,Nolan,32.192,-100.207,d;TX,Rockwall,32.935,-96.434,d;TX,Taylor,32.260,-99.654,d;TX,Williamson,30.625,-97.307,d
+Soil Conservation Service Site 4a Reservoir|TX,Grayson,33.508,-96.442,l;TX,Limestone,31.791,-96.744,l;TX,Nolan,32.193,-100.207,l;TX,Rockwall,32.935,-96.434,l;TX,Taylor,32.260,-99.652,l;TX,Williamson,30.625,-97.307,l
+Soil Conservation Service Site 4b Dam|TX,Brown,31.645,-98.997,d;TX,Grayson,33.505,-96.452,d;TX,Montague,33.598,-97.650,d;TX,Rockwall,32.948,-96.450,d
+Soil Conservation Service Site 4b Reservoir|TX,Brown,31.644,-98.996,l;TX,Grayson,33.505,-96.452,l;TX,Montague,33.598,-97.650,l
+Soil Conservation Service Site 4c Dam|TX,Montague,33.582,-97.642,d
+Soil Conservation Service Site 4c Reservoir|TX,Montague,33.582,-97.642,l
+Soil Conservation Service Site 5 Dam|TX,Bell,30.836,-97.336,d;TX,Bexar,29.349,-98.289,d;TX,Bexar,29.540,-98.330,d;TX,Bexar,29.639,-98.512,d;TX,Brazos,30.439,-96.172,d;TX,Briscoe,34.365,-100.992,d;TX,Brown,31.542,-98.969,d;TX,Brown,31.680,-99.059,d;TX,Callahan,32.217,-99.189,d;TX,Coke,31.958,-100.299,d;TX,Coleman,31.717,-99.265,d;TX,Coleman,31.778,-99.485,d;TX,Coleman,31.958,-99.327,d;TX,Collin,33.020,-96.562,d;TX,Collin,33.385,-96.519,d;TX,Comal,29.695,-98.269,d;TX,Crockett,30.780,-101.197,d;TX,Dallas,32.637,-96.549,d;TX,Dickens,33.578,-100.937,d;TX,Duval,27.857,-98.367,d;TX,Ellis,32.400,-96.549,d;TX,Ellis,32.455,-96.980,d;TX,Erath,32.135,-98.284,d;TX,Erath,32.237,-98.405,d;TX,Erath,32.293,-98.247,d;TX,Fannin,33.560,-96.314,d;TX,Fayette,30.099,-96.762,d;TX,Grayson,33.420,-96.769,d;TX,Hall,34.742,-100.822,d;TX,Hamilton,31.707,-98.132,d;TX,Hays,29.776,-97.981,d;TX,Hays,30.002,-97.839,d;TX,Hemphill,35.703,-100.400,d;TX,Hunt,32.999,-95.878,d;TX,Jack,33.043,-98.042,d;TX,Jim Wells,27.862,-98.114,d;TX,Karnes,28.799,-97.959,d;TX,Kaufman,32.597,-96.415,d;TX,Kaufman,32.603,-96.437,d;TX,Lamar,33.613,-95.629,d;TX,Lamar,33.720,-95.612,d;TX,Lampasas,31.090,-98.219,d;TX,Limestone,31.789,-96.739,d;TX,McCulloch,31.057,-99.479,d;TX,McCulloch,31.335,-99.120,d;TX,McLennan,31.330,-97.244,d;TX,Montague,33.535,-97.672,d;TX,Montague,33.633,-97.585,d;TX,Montague,33.657,-97.494,d;TX,Montague,33.738,-97.619,d;TX,Navarro,32.263,-96.404,d;TX,Nolan,32.202,-100.180,d;TX,Parker,32.958,-97.802,d;TX,Rockwall,32.885,-96.392,d;TX,Rusk,31.882,-94.522,d;TX,San Saba,31.288,-99.054,d;TX,San Saba,31.435,-99.032,d;TX,Starr,26.352,-98.687,d;TX,Sutton,30.685,-100.620,d;TX,Taylor,32.268,-99.640,d;TX,Williamson,30.577,-97.780,d;TX,Wise,33.038,-97.750,d
+Soil Conservation Service Site 5 Dam 1|TX,Concho,31.353,-99.807,d
+Soil Conservation Service Site 5 Dam 2|TX,Concho,31.352,-99.792,d
+Soil Conservation Service Site 5 Reservoir|TX,Bell,30.838,-97.335,l;TX,Bexar,29.350,-98.290,l;TX,Bexar,29.542,-98.329,l;TX,Bexar,29.639,-98.512,l;TX,Brazos,30.439,-96.172,l;TX,Briscoe,34.363,-100.992,l;TX,Brown,31.683,-99.060,l;TX,Callahan,32.218,-99.189,l;TX,Coke,31.960,-100.299,l;TX,Coleman,31.718,-99.267,l;TX,Coleman,31.778,-99.487,l;TX,Coleman,31.959,-99.327,l;TX,Collin,33.020,-96.562,l;TX,Collin,33.385,-96.519,l;TX,Comal,29.693,-98.269,l;TX,Comanche,32.083,-98.706,l;TX,Crockett,30.780,-101.197,l;TX,Dallas,32.636,-96.548,l;TX,Dickens,33.578,-100.943,l;TX,Duval,27.857,-98.367,l;TX,Ellis,32.401,-96.551,l;TX,Ellis,32.455,-96.980,l;TX,Erath,32.135,-98.284,l;TX,Erath,32.237,-98.405,l;TX,Erath,32.293,-98.247,l;TX,Fannin,33.560,-96.314,l;TX,Fayette,30.099,-96.763,l;TX,Grayson,33.420,-96.769,l;TX,Hall,34.742,-100.822,l;TX,Hamilton,31.707,-98.132,l;TX,Hays,29.781,-97.983,l;TX,Hays,30.005,-97.841,l;TX,Hemphill,35.703,-100.402,l;TX,Hunt,32.998,-95.879,l;TX,Jack,33.043,-98.042,l;TX,Jim Wells,27.862,-98.114,l;TX,Karnes,28.798,-97.958,l;TX,Lamar,33.613,-95.629,l;TX,Lamar,33.720,-95.612,l;TX,Lampasas,31.089,-98.217,l;TX,Limestone,31.788,-96.738,l;TX,McLennan,31.329,-97.245,l;TX,Montague,33.535,-97.672,l;TX,Montague,33.633,-97.585,l;TX,Montague,33.657,-97.494,l;TX,Montague,33.738,-97.618,l;TX,Navarro,32.263,-96.404,l;TX,Nolan,32.202,-100.181,l;TX,Rockwall,32.885,-96.392,l;TX,Rusk,31.883,-94.526,l;TX,San Saba,31.289,-99.055,l;TX,San Saba,31.435,-99.032,l;TX,Starr,26.352,-98.687,l;TX,Taylor,32.268,-99.640,l;TX,Williamson,30.578,-97.779,l;TX,Wise,33.038,-97.750,l
+Soil Conservation Service Site 5-1 Reservoir|TX,Concho,31.352,-99.808,l
+Soil Conservation Service Site 5-2 Reservoir|TX,Concho,31.350,-99.794,l
+Soil Conservation Service Site 50 Dam|TX,Collin,33.328,-96.320,d;TX,Denton,33.395,-97.274,d;TX,Hill,32.108,-97.037,d
+Soil Conservation Service Site 50 Reservoir|TX,Collin,33.328,-96.320,l;TX,Denton,33.395,-97.274,l;TX,Hill,32.108,-97.037,l
+Soil Conservation Service Site 50c Dam|TX,Kaufman,32.735,-96.244,d
+Soil Conservation Service Site 50c Reservoir|TX,Kaufman,32.735,-96.244,l
+Soil Conservation Service Site 51 Dam|TX,Denton,33.370,-97.240,d;TX,Hill,32.102,-97.038,d
+Soil Conservation Service Site 51 Reservoir|TX,Denton,33.370,-97.240,l;TX,Hill,32.103,-97.040,l
+Soil Conservation Service Site 52 Dam|TX,Cooke,33.437,-97.244,d;TX,Hill,32.097,-97.034,d
+Soil Conservation Service Site 52 Reservoir|TX,Cooke,33.437,-97.244,l;TX,Hill,32.097,-97.036,l
+Soil Conservation Service Site 53 Dam|TX,Collin,33.233,-96.580,d;TX,Denton,33.388,-97.205,d;TX,Ellis,32.353,-97.020,d;TX,Hill,32.094,-97.016,d
+Soil Conservation Service Site 53 Reservoir|TX,Collin,33.233,-96.580,l;TX,Denton,33.388,-97.205,l;TX,Ellis,32.353,-97.020,l;TX,Hill,32.096,-97.015,l
+Soil Conservation Service Site 54 Dam|TX,Ellis,32.322,-97.040,d;TX,Hill,32.087,-97.025,d
+Soil Conservation Service Site 54 Reservoir|TX,Ellis,32.322,-97.040,l;TX,Hill,32.087,-97.025,l
+Soil Conservation Service Site 55 Dam|TX,Ellis,32.338,-97.005,d;TX,Hill,32.074,-97.010,d
+Soil Conservation Service Site 55 Reservoir|TX,Ellis,32.338,-97.005,l;TX,Hill,32.073,-97.011,l
+Soil Conservation Service Site 55b Dam|TX,Denton,33.310,-97.205,d
+Soil Conservation Service Site 55b Reservoir|TX,Denton,33.310,-97.205,l
+Soil Conservation Service Site 56 Dam|TX,Ellis,32.327,-96.975,d;TX,Hill,32.080,-97.006,d
+Soil Conservation Service Site 56 Reservoir|TX,Ellis,32.327,-96.975,l;TX,Hill,32.081,-97.004,l
+Soil Conservation Service Site 57 Dam|TX,Hill,32.021,-96.909,d;TX,Johnson,32.332,-97.239,d;TX,Kaufman,32.648,-96.245,d
+Soil Conservation Service Site 57 Reservoir|TX,Hill,32.021,-96.911,l;TX,Johnson,32.332,-97.239,l;TX,Kaufman,32.648,-96.245,l
+Soil Conservation Service Site 58 Dam|TX,Hill,31.992,-96.884,d;TX,Johnson,32.323,-97.209,d;TX,Kaufman,32.632,-96.242,d
+Soil Conservation Service Site 58 Reservoir|TX,Hill,31.995,-96.883,l;TX,Johnson,32.323,-97.209,l;TX,Kaufman,32.632,-96.242,l
+Soil Conservation Service Site 59 Dam|TX,Hill,32.052,-97.040,d;TX,Hunt,33.352,-96.242,d;TX,Johnson,32.310,-97.229,d;TX,Kaufman,32.632,-96.247,d
+Soil Conservation Service Site 59 Reservoir|TX,Hill,32.051,-97.042,l;TX,Hunt,33.352,-96.242,l;TX,Johnson,32.310,-97.229,l;TX,Kaufman,32.632,-96.247,l
+Soil Conservation Service Site 5a Dam|TX,Bell,31.142,-97.700,d;TX,Clay,33.550,-97.994,d;TX,Coleman,31.703,-99.612,d;TX,Coleman,31.722,-99.275,d;TX,Collin,33.182,-96.642,d;TX,Cooke,33.642,-97.479,d;TX,Mills,31.570,-98.567,d;TX,Rockwall,32.875,-96.462,d
+Soil Conservation Service Site 5a Reservoir|TX,Bell,31.143,-97.701,l;TX,Clay,33.550,-97.996,l;TX,Coleman,31.704,-99.612,l;TX,Coleman,31.724,-99.279,l;TX,Collin,33.182,-96.642,l;TX,Cooke,33.642,-97.479,l;TX,Rockwall,32.875,-96.462,l
+Soil Conservation Service Site 5b Dam|TX,Cooke,33.630,-97.464,d;TX,Montague,33.558,-97.967,d;TX,Rockwall,32.882,-96.455,d
+Soil Conservation Service Site 5b Reservoir|TX,Cooke,33.630,-97.464,l;TX,Montague,33.560,-97.966,l;TX,Rockwall,32.882,-96.455,l
+Soil Conservation Service Site 5c Dam|TX,Rockwall,32.877,-96.444,d
+Soil Conservation Service Site 6 Dam|TX,Bell,30.840,-97.321,d;TX,Bexar,29.381,-98.292,d;TX,Brazos,30.435,-96.172,d;TX,Briscoe,34.367,-100.959,d;TX,Brown,31.612,-99.085,d;TX,Brown,31.785,-98.797,d;TX,Brown,31.923,-98.917,d;TX,Callahan,32.178,-99.194,d;TX,Callahan,32.268,-99.462,d;TX,Coke,31.942,-100.254,d;TX,Coleman,31.635,-99.614,d;TX,Coleman,31.740,-99.277,d;TX,Coleman,31.967,-99.354,d;TX,Collin,33.373,-96.525,d;TX,Concho,31.353,-99.829,d;TX,Crockett,30.757,-101.224,d;TX,Dallas,32.635,-96.562,d;TX,Dickens,33.578,-101.014,d;TX,Ellis,32.397,-96.534,d;TX,Ellis,32.455,-96.957,d;TX,Erath,32.117,-98.344,d;TX,Erath,32.235,-98.407,d;TX,Erath,32.255,-98.207,d;TX,Fayette,30.117,-96.744,d;TX,Grayson,33.408,-96.777,d;TX,Guadalupe,29.739,-97.975,d;TX,Hall,34.693,-100.800,d;TX,Hays,30.002,-97.822,d;TX,Hemphill,35.720,-100.399,d;TX,Hill,31.830,-96.733,d;TX,Hill,32.107,-97.280,d;TX,Hunt,32.990,-95.905,d;TX,Jack,33.025,-98.039,d;TX,Karnes,28.796,-97.965,d;TX,Kaufman,32.578,-96.430,d;TX,Lampasas,31.035,-98.229,d;TX,McCulloch,31.079,-99.472,d;TX,McLennan,31.324,-97.212,d;TX,McLennan,31.464,-97.090,d;TX,McLennan,31.773,-96.994,d;TX,Mills,31.507,-98.914,d;TX,Mills,31.523,-98.560,d;TX,Montague,33.487,-97.685,d;TX,Montague,33.527,-97.952,d;TX,Montague,33.668,-97.584,d;TX,Montague,33.713,-97.669,d;TX,Navarro,32.245,-96.372,d;TX,Nolan,32.200,-100.175,d;TX,Parker,32.948,-97.795,d;TX,Rockwall,32.840,-96.435,d;TX,Rockwall,32.878,-96.395,d;TX,San Saba,31.298,-99.020,d;TX,San Saba,31.337,-99.054,d;TX,Starr,26.350,-98.694,d;TX,Sutton,30.685,-100.629,d;TX,Williamson,30.487,-97.809,d;TX,Williamson,30.640,-97.300,d;TX,Wise,33.035,-97.734,d
+Soil Conservation Service Site 6 Reservoir|TX,Bell,30.843,-97.320,l;TX,Bexar,29.382,-98.293,l;TX,Brazos,30.436,-96.172,l;TX,Briscoe,34.367,-100.959,l;TX,Brown,31.615,-99.086,l;TX,Brown,31.787,-98.798,l;TX,Brown,31.923,-98.917,l;TX,Callahan,32.178,-99.194,l;TX,Callahan,32.269,-99.465,l;TX,Coke,31.949,-100.252,l;TX,Coleman,31.636,-99.614,l;TX,Coleman,31.741,-99.278,l;TX,Coleman,31.967,-99.354,l;TX,Collin,33.373,-96.525,l;TX,Concho,31.352,-99.831,l;TX,Crockett,30.757,-101.224,l;TX,Dallas,32.636,-96.562,l;TX,Dickens,33.578,-101.014,l;TX,Ellis,32.397,-96.533,l;TX,Ellis,32.455,-96.957,l;TX,Erath,32.117,-98.344,l;TX,Erath,32.238,-98.405,l;TX,Erath,32.255,-98.207,l;TX,Fayette,30.118,-96.742,l;TX,Grayson,33.408,-96.777,l;TX,Guadalupe,29.738,-97.977,l;TX,Hall,34.693,-100.800,l;TX,Hays,30.007,-97.822,l;TX,Hemphill,35.721,-100.401,l;TX,Hill,31.829,-96.734,l;TX,Hill,32.107,-97.280,l;TX,Hunt,32.992,-95.904,l;TX,Jack,33.025,-98.039,l;TX,Jack,33.342,-98.030,l;TX,Jim Wells,27.842,-98.210,l;TX,Karnes,28.794,-97.967,l;TX,Lampasas,31.035,-98.229,l;TX,McCulloch,31.071,-99.476,l;TX,McLennan,31.322,-97.213,l;TX,McLennan,31.464,-97.090,l;TX,McLennan,31.773,-96.994,l;TX,Mills,31.509,-98.910,l;TX,Mills,31.525,-98.559,l;TX,Montague,33.487,-97.685,l;TX,Montague,33.529,-97.950,l;TX,Montague,33.668,-97.584,l;TX,Montague,33.712,-97.668,l;TX,Nolan,32.202,-100.174,l;TX,Rockwall,32.840,-96.435,l;TX,Rockwall,32.878,-96.395,l;TX,San Saba,31.298,-99.020,l;TX,San Saba,31.337,-99.054,l;TX,Starr,26.350,-98.694,l;TX,Williamson,30.640,-97.301,l;TX,Wise,33.034,-97.733,l
+Soil Conservation Service Site 6-A Dam|TX,Bexar,29.479,-98.290,d
+Soil Conservation Service Site 6-A Reservoir|TX,Bexar,29.481,-98.292,l
+Soil Conservation Service Site 60 Dam|TX,Cooke,33.620,-97.402,d;TX,Hill,32.054,-97.033,d;TX,Hunt,33.335,-96.250,d;TX,Johnson,32.288,-97.195,d;TX,Kaufman,32.585,-96.260,d
+Soil Conservation Service Site 60 Reservoir|TX,Cooke,33.620,-97.402,l;TX,Hill,32.055,-97.032,l;TX,Hunt,33.335,-96.250,l;TX,Johnson,32.288,-97.195,l;TX,Kaufman,32.585,-96.260,l
+Soil Conservation Service Site 61 Dam|TX,Hill,32.038,-97.018,d;TX,Hunt,33.328,-96.260,d;TX,Johnson,32.287,-97.239,d;TX,Kaufman,32.543,-96.279,d
+Soil Conservation Service Site 61 Reservoir|TX,Hill,32.039,-97.020,l;TX,Hunt,33.328,-96.260,l;TX,Johnson,32.287,-97.239,l
+Soil Conservation Service Site 61a Dam|TX,Johnson,32.295,-97.252,d
+Soil Conservation Service Site 61a Reservoir|TX,Johnson,32.295,-97.252,l
+Soil Conservation Service Site 61cc Dam|TX,Cooke,33.628,-97.407,d
+Soil Conservation Service Site 61cc Reservoir|TX,Cooke,33.628,-97.407,l
+Soil Conservation Service Site 61d Dam|TX,Cooke,33.617,-97.440,d
+Soil Conservation Service Site 61d Reservoir|TX,Cooke,33.617,-97.440,l
+Soil Conservation Service Site 61f Dam|TX,Cooke,33.615,-97.429,d
+Soil Conservation Service Site 61f Reservoir|TX,Cooke,33.615,-97.429,l
+Soil Conservation Service Site 61g Dam|TX,Cooke,33.608,-97.419,d
+Soil Conservation Service Site 61g Reservoir|TX,Cooke,33.608,-97.419,l
+Soil Conservation Service Site 61k Dam|TX,Cooke,33.613,-97.350,d
+Soil Conservation Service Site 61k Reservoir|TX,Cooke,33.613,-97.350,l
+Soil Conservation Service Site 61l Dam|TX,Cooke,33.595,-97.340,d
+Soil Conservation Service Site 61l Reservoir|TX,Cooke,33.595,-97.340,l
+Soil Conservation Service Site 61q Dam|TX,Cooke,33.620,-97.200,d
+Soil Conservation Service Site 61q Reservoir|TX,Cooke,33.620,-97.200,l
+Soil Conservation Service Site 61t Dam|TX,Cooke,33.472,-97.094,d
+Soil Conservation Service Site 61t Reservoir|TX,Cooke,33.472,-97.094,l
+Soil Conservation Service Site 61u Dam|TX,Cooke,33.465,-97.097,d
+Soil Conservation Service Site 61u Reservoir|TX,Cooke,33.465,-97.097,l
+Soil Conservation Service Site 61v Dam|TX,Cooke,33.458,-97.097,d
+Soil Conservation Service Site 61v Reservoir|TX,Cooke,33.458,-97.097,l
+Soil Conservation Service Site 61w Dam|TX,Cooke,33.448,-97.099,d
+Soil Conservation Service Site 61w Reservoir|TX,Cooke,33.448,-97.099,l
+Soil Conservation Service Site 61x Dam|TX,Cooke,33.438,-97.095,d
+Soil Conservation Service Site 61x Reservoir|TX,Cooke,33.438,-97.095,l
+Soil Conservation Service Site 62 Dam|TX,Hill,32.029,-97.007,d;TX,Hunt,33.318,-96.255,d;TX,Johnson,32.280,-97.229,d
+Soil Conservation Service Site 62 Reservoir|TX,Hill,32.028,-97.008,l;TX,Hunt,33.318,-96.255,l;TX,Johnson,32.280,-97.229,l
+Soil Conservation Service Site 63 Dam|TX,Hill,32.002,-96.988,d;TX,Hunt,33.317,-96.267,d;TX,Johnson,32.262,-97.230,d;TX,Kaufman,32.562,-96.355,d
+Soil Conservation Service Site 63 Reservoir|TX,Hill,32.001,-96.991,l;TX,Hunt,33.317,-96.267,l;TX,Johnson,32.262,-97.230,l;TX,Kaufman,32.562,-96.355,l
+Soil Conservation Service Site 64a Dam|TX,Hunt,33.295,-96.249,d;TX,Johnson,32.292,-97.142,d
+Soil Conservation Service Site 64a Reservoir|TX,Hunt,33.295,-96.249,l;TX,Johnson,32.292,-97.142,l
+Soil Conservation Service Site 65 Dam|TX,Hill,31.985,-96.939,d;TX,Hunt,33.267,-96.249,d;TX,Kaufman,32.527,-96.355,d
+Soil Conservation Service Site 65 Reservoir|TX,Hill,31.986,-96.938,l;TX,Hunt,33.267,-96.249,l;TX,Kaufman,32.527,-96.355,l
+Soil Conservation Service Site 65a Dam|TX,Hill,32.230,-97.202,d
+Soil Conservation Service Site 65a Reservoir|TX,Hill,32.230,-97.202,l
+Soil Conservation Service Site 66 Dam|TX,Hill,31.983,-96.890,d;TX,Kaufman,32.518,-96.350,d
+Soil Conservation Service Site 66 Reservoir|TX,Hill,31.983,-96.892,l;TX,Kaufman,32.518,-96.350,l
+Soil Conservation Service Site 67 Dam|TX,Hunt,33.280,-96.275,d
+Soil Conservation Service Site 67 Reservoir|TX,Hunt,33.280,-96.275,l
+Soil Conservation Service Site 67a Dam|TX,Hill,32.195,-97.185,d
+Soil Conservation Service Site 67a Reservoir|TX,Hill,32.195,-97.185,l
+Soil Conservation Service Site 67b Dam|TX,Hill,32.198,-97.187,d
+Soil Conservation Service Site 67b Reservoir|TX,Hill,32.198,-97.187,l
+Soil Conservation Service Site 68 Dam|TX,Hill,31.972,-96.932,d;TX,Hill,32.217,-97.185,d;TX,Kaufman,32.498,-96.332,d
+Soil Conservation Service Site 68 Reservoir|TX,Hill,31.972,-96.932,l;TX,Hill,32.217,-97.185,l;TX,Kaufman,32.498,-96.332,l
+Soil Conservation Service Site 69 Dam|TX,Hunt,33.280,-96.292,d;TX,Kaufman,32.477,-96.325,d
+Soil Conservation Service Site 69 Reservoir|TX,Hunt,33.280,-96.292,l;TX,Kaufman,32.477,-96.325,l
+Soil Conservation Service Site 6a Dam|TX,Coleman,31.760,-99.444,d;TX,Hill,31.822,-96.733,d;TX,Lamar,33.602,-95.615,d;TX,Montague,33.483,-97.675,d
+Soil Conservation Service Site 6a Reservoir|TX,Coleman,31.762,-99.443,l;TX,Hill,31.820,-96.732,l;TX,Lamar,33.602,-95.615,l;TX,Montague,33.483,-97.675,l
+Soil Conservation Service Site 6a1 Dam|TX,Cooke,33.712,-97.445,d
+Soil Conservation Service Site 6a1 Reservoir|TX,Cooke,33.712,-97.445,l
+Soil Conservation Service Site 6b Dam|TX,Cooke,33.652,-97.382,d
+Soil Conservation Service Site 6b Reservoir|TX,Cooke,33.652,-97.382,l
+Soil Conservation Service Site 6e Dam|TX,Cooke,33.682,-97.410,d
+Soil Conservation Service Site 6e Reservoir|TX,Cooke,33.682,-97.410,l
+Soil Conservation Service Site 6h Dam|TX,Cooke,33.605,-97.395,d
+Soil Conservation Service Site 6h Reservoir|TX,Cooke,33.605,-97.395,l
+Soil Conservation Service Site 6i Dam|TX,Cooke,33.602,-97.369,d
+Soil Conservation Service Site 6i Reservoir|TX,Cooke,33.602,-97.369,l
+Soil Conservation Service Site 6j2 Dam|TX,Cooke,33.592,-97.352,d
+Soil Conservation Service Site 6j2 Reservoir|TX,Cooke,33.592,-97.352,l
+Soil Conservation Service Site 6k2 Dam|TX,Cooke,33.595,-97.334,d
+Soil Conservation Service Site 6k2 Reservoir|TX,Cooke,33.595,-97.334,l
+Soil Conservation Service Site 6l Dam|TX,Cooke,33.592,-97.312,d
+Soil Conservation Service Site 6l Reservoir|TX,Cooke,33.592,-97.312,l
+Soil Conservation Service Site 6m Dam|TX,Cooke,33.617,-97.384,d
+Soil Conservation Service Site 6m Reservoir|TX,Cooke,33.617,-97.384,l
+Soil Conservation Service Site 6n Dam|TX,Cooke,33.617,-97.394,d
+Soil Conservation Service Site 6n Reservoir|TX,Cooke,33.617,-97.394,l
+Soil Conservation Service Site 7 Dam|TX,Bell,30.810,-97.324,d;TX,Bell,31.107,-97.670,d;TX,Bexar,29.385,-98.281,d;TX,Briscoe,34.347,-100.957,d;TX,Brown,31.580,-99.052,d;TX,Brown,31.737,-99.204,d;TX,Brown,31.773,-98.799,d;TX,Callahan,32.175,-99.184,d;TX,Callahan,32.313,-99.470,d;TX,Coleman,31.653,-99.567,d;TX,Coleman,31.972,-99.369,d;TX,Collin,32.997,-96.567,d;TX,Collin,33.367,-96.525,d;TX,Comanche,31.980,-98.825,d;TX,Concho,31.375,-99.835,d;TX,Crockett,30.717,-101.160,d;TX,Denton,33.305,-97.365,d;TX,Dickens,33.575,-100.987,d;TX,Duval,27.854,-98.515,d;TX,Ellis,32.397,-96.525,d;TX,Ellis,32.448,-96.950,d;TX,Erath,32.108,-98.310,d;TX,Erath,32.197,-98.417,d;TX,Erath,32.230,-98.190,d;TX,Falls,31.334,-97.142,d;TX,Fannin,33.592,-96.312,d;TX,Fayette,30.130,-96.715,d;TX,Grayson,33.412,-96.792,d;TX,Grayson,33.453,-96.457,d;TX,Guadalupe,29.757,-97.962,d;TX,Hall,34.720,-100.780,d;TX,Hays,29.969,-97.795,d;TX,Hemphill,35.690,-100.394,d;TX,Hill,31.753,-96.959,d;TX,Hill,32.088,-97.280,d;TX,Hunt,32.987,-95.874,d;TX,Jack,33.028,-98.062,d;TX,Karnes,28.800,-97.967,d;TX,Kaufman,32.558,-96.425,d;TX,Lamar,33.595,-95.599,d;TX,Lamar,33.692,-95.522,d;TX,Lampasas,31.052,-98.192,d;TX,Limestone,31.786,-96.724,d;TX,McLennan,31.422,-97.084,d;TX,Mills,31.515,-98.560,d;TX,Montague,33.667,-97.575,d;TX,Montague,33.735,-97.650,d;TX,Parker,32.935,-97.807,d;TX,Red River,33.595,-95.026,d;TX,Rockwall,32.835,-96.430,d;TX,Rockwall,32.872,-96.395,d;TX,San Saba,31.285,-99.020,d;TX,San Saba,31.352,-98.992,d;TX,Shelby,31.910,-94.484,d;TX,Starr,26.357,-98.745,d;TX,Sutton,30.649,-100.675,d;TX,Taylor,32.208,-100.139,d;TX,Terrell,30.230,-102.442,d;TX,Williamson,30.507,-97.767,d;TX,Williamson,30.645,-97.290,d;TX,Wise,33.043,-97.720,d
+Soil Conservation Service Site 7 Reservoir|TX,Bell,30.809,-97.327,l;TX,Bell,31.107,-97.671,l;TX,Bexar,29.386,-98.281,l;TX,Briscoe,34.347,-100.957,l;TX,Brown,31.583,-99.051,l;TX,Brown,31.737,-99.201,l;TX,Brown,31.772,-98.800,l;TX,Callahan,32.175,-99.182,l;TX,Callahan,32.317,-99.481,l;TX,Coleman,31.655,-99.568,l;TX,Coleman,31.973,-99.370,l;TX,Collin,32.997,-96.567,l;TX,Collin,33.367,-96.525,l;TX,Comanche,31.980,-98.826,l;TX,Concho,31.375,-99.837,l;TX,Crockett,30.719,-101.159,l;TX,Denton,33.305,-97.365,l;TX,Dickens,33.577,-100.989,l;TX,Duval,27.854,-98.515,l;TX,Ellis,32.396,-96.525,l;TX,Ellis,32.448,-96.950,l;TX,Erath,32.108,-98.310,l;TX,Erath,32.197,-98.417,l;TX,Erath,32.230,-98.190,l;TX,Falls,31.333,-97.142,l;TX,Fannin,33.592,-96.312,l;TX,Fayette,30.133,-96.715,l;TX,Grayson,33.412,-96.792,l;TX,Grayson,33.453,-96.457,l;TX,Guadalupe,29.758,-97.961,l;TX,Hall,34.720,-100.780,l;TX,Hays,29.969,-97.795,l;TX,Hemphill,35.688,-100.395,l;TX,Hill,31.753,-96.959,l;TX,Hill,32.088,-97.280,l;TX,Hunt,32.987,-95.874,l;TX,Jack,33.028,-98.062,l;TX,Jim Wells,27.832,-98.179,l;TX,Karnes,28.800,-97.970,l;TX,Lamar,33.595,-95.599,l;TX,Lamar,33.692,-95.522,l;TX,Lampasas,31.052,-98.192,l;TX,Limestone,31.784,-96.725,l;TX,McLennan,31.422,-97.084,l;TX,Mills,31.515,-98.561,l;TX,Montague,33.667,-97.575,l;TX,Montague,33.733,-97.651,l;TX,Parker,32.935,-97.807,l;TX,Red River,33.595,-95.025,l;TX,Rockwall,32.835,-96.430,l;TX,Rockwall,32.872,-96.395,l;TX,San Saba,31.283,-99.021,l;TX,Shelby,31.911,-94.485,l;TX,Starr,26.357,-98.745,l;TX,Sutton,30.649,-100.678,l;TX,Taylor,32.208,-100.139,l;TX,Terrell,30.230,-102.442,l;TX,Williamson,30.646,-97.291,l;TX,Wise,33.042,-97.721,l
+Soil Conservation Service Site 70 Dam|TX,Collin,33.262,-96.302,d;TX,Kaufman,32.465,-96.314,d
+Soil Conservation Service Site 70 Reservoir|TX,Collin,33.262,-96.302,l;TX,Kaufman,32.465,-96.314,l
+Soil Conservation Service Site 71 Dam|TX,Collin,33.258,-96.307,d;TX,Kaufman,32.447,-96.305,d
+Soil Conservation Service Site 71 Reservoir|TX,Collin,33.258,-96.307,l;TX,Kaufman,32.447,-96.305,l
+Soil Conservation Service Site 71a Dam|TX,Hill,31.962,-96.920,d
+Soil Conservation Service Site 71a Reservoir|TX,Hill,31.962,-96.920,l
+Soil Conservation Service Site 72 Dam|TX,Hill,31.988,-97.042,d;TX,Hill,32.192,-97.127,d
+Soil Conservation Service Site 72 Reservoir|TX,Hill,31.989,-97.043,l;TX,Hill,32.192,-97.127,l
+Soil Conservation Service Site 72-A Dam|TX,Hill,32.177,-97.100,d
+Soil Conservation Service Site 72-A Reservoir|TX,Hill,32.177,-97.100,l
+Soil Conservation Service Site 73 Dam|TX,Collin,33.240,-96.320,d
+Soil Conservation Service Site 73 Reservoir|TX,Collin,33.240,-96.320,l
+Soil Conservation Service Site 74 Dam|TX,Hill,32.233,-97.110,d
+Soil Conservation Service Site 74 Reservoir|TX,Hill,32.233,-97.110,l
+Soil Conservation Service Site 75 Dam|TX,Collin,33.217,-96.334,d
+Soil Conservation Service Site 75 Reservoir|TX,Collin,33.217,-96.334,l
+Soil Conservation Service Site 75b Dam|TX,Ellis,32.265,-97.052,d
+Soil Conservation Service Site 75b Reservoir|TX,Ellis,32.265,-97.052,l
+Soil Conservation Service Site 76 Dam|TX,Collin,33.222,-96.332,d;TX,Kaufman,32.562,-96.244,d
+Soil Conservation Service Site 76 Reservoir|TX,Collin,33.222,-96.332,l;TX,Kaufman,32.562,-96.244,l
+Soil Conservation Service Site 77 Dam|TX,Collin,33.230,-96.347,d;TX,Ellis,32.252,-97.002,d
+Soil Conservation Service Site 77 Reservoir|TX,Collin,33.230,-96.347,l;TX,Ellis,32.252,-97.002,l
+Soil Conservation Service Site 77a Dam|TX,Kaufman,32.533,-96.247,d
+Soil Conservation Service Site 77a Reservoir|TX,Kaufman,32.533,-96.247,l
+Soil Conservation Service Site 78 Dam|TX,Ellis,32.238,-97.014,d;TX,Hill,31.907,-97.004,d
+Soil Conservation Service Site 78 Reservoir|TX,Ellis,32.238,-97.014,l;TX,Hill,31.905,-97.004,l
+Soil Conservation Service Site 79 Dam|TX,Collin,33.197,-96.364,d
+Soil Conservation Service Site 79 Reservoir|TX,Collin,33.197,-96.364,l
+Soil Conservation Service Site 790 Dam|TX,Ellis,32.260,-96.975,d
+Soil Conservation Service Site 790 Reservoir|TX,Ellis,32.260,-96.975,l
+Soil Conservation Service Site 79a Dam|TX,Ellis,32.248,-96.997,d
+Soil Conservation Service Site 79a Reservoir|TX,Ellis,32.248,-96.997,l
+Soil Conservation Service Site 79b Dam|TX,Ellis,32.252,-96.987,d
+Soil Conservation Service Site 79b Reservoir|TX,Ellis,32.252,-96.987,l
+Soil Conservation Service Site 7a Dam|TX,Coleman,31.718,-99.415,d;TX,Cooke,33.702,-97.362,d;TX,Montague,33.480,-97.667,d;TX,Navarro,32.222,-96.397,d
+Soil Conservation Service Site 7a Reservoir|TX,Coleman,31.720,-99.414,l;TX,Cooke,33.702,-97.362,l;TX,Montague,33.480,-97.667,l
+Soil Conservation Service Site 7b Dam|TX,Cooke,33.677,-97.340,d;TX,Montague,33.577,-97.620,d;TX,Navarro,32.217,-96.390,d
+Soil Conservation Service Site 7b Reservoir|TX,Cooke,33.677,-97.340,l;TX,Montague,33.577,-97.620,l
+Soil Conservation Service Site 7c Dam|TX,Cooke,33.658,-97.304,d;TX,Navarro,32.220,-96.377,d
+Soil Conservation Service Site 7c Reservoir|TX,Cooke,33.658,-97.304,l
+Soil Conservation Service Site 7d Dam|TX,Cooke,33.655,-97.282,d;TX,Montague,33.560,-97.609,d
+Soil Conservation Service Site 7d Reservoir|TX,Cooke,33.655,-97.282,l;TX,Montague,33.560,-97.609,l
+Soil Conservation Service Site 7f Dam|TX,Cooke,33.690,-97.339,d
+Soil Conservation Service Site 7f Reservoir|TX,Cooke,33.690,-97.339,l
+Soil Conservation Service Site 7g Dam|TX,Cooke,33.683,-97.329,d
+Soil Conservation Service Site 7g Reservoir|TX,Cooke,33.683,-97.329,l
+Soil Conservation Service Site 8 Dam|TX,Bell,30.814,-97.302,d;TX,Bell,31.097,-97.654,d;TX,Bexar,29.360,-98.272,d;TX,Bexar,29.645,-98.477,d;TX,Brown,31.575,-99.042,d;TX,Brown,31.747,-98.785,d;TX,Brown,31.777,-99.004,d;TX,Burnet,31.032,-98.212,d;TX,Caldwell,29.939,-97.762,d;TX,Callahan,32.165,-99.214,d;TX,Coleman,31.658,-99.529,d;TX,Coleman,31.700,-99.390,d;TX,Coleman,32.000,-99.400,d;TX,Collin,33.352,-96.504,d;TX,Concho,31.398,-99.790,d;TX,Dickens,33.555,-100.962,d;TX,Duval,27.817,-98.477,d;TX,Ellis,32.398,-96.517,d;TX,Ellis,32.442,-96.930,d;TX,Erath,32.105,-98.267,d;TX,Erath,32.174,-98.433,d;TX,Erath,32.278,-98.357,d;TX,Fannin,33.598,-96.304,d;TX,Grayson,33.450,-96.489,d;TX,Guadalupe,29.734,-97.959,d;TX,Hall,34.720,-100.762,d;TX,Hemphill,35.717,-100.367,d;TX,Hill,32.080,-97.275,d;TX,Karnes,28.840,-97.954,d;TX,Kaufman,32.558,-96.394,d;TX,Lamar,33.733,-95.534,d;TX,Limestone,31.783,-96.705,d;TX,McCulloch,31.385,-99.140,d;TX,McLennan,31.394,-97.227,d;TX,McLennan,31.740,-96.999,d;TX,Montague,33.448,-97.887,d;TX,Montague,33.658,-97.569,d;TX,Montague,33.742,-97.639,d;TX,Navarro,32.233,-96.362,d;TX,Palo Pinto,32.997,-98.060,d;TX,Parker,32.933,-97.777,d;TX,Red River,33.590,-95.035,d;TX,Rockwall,32.815,-96.442,d;TX,Rockwall,32.847,-96.394,d;TX,San Saba,31.280,-98.964,d;TX,Shelby,31.909,-94.479,d;TX,Sutton,30.600,-100.650,d;TX,Taylor,32.205,-100.135,d;TX,Terrell,30.212,-102.425,d;TX,Williamson,30.470,-97.745,d;TX,Williamson,30.630,-97.262,d;TX,Wise,33.052,-97.699,d
+Soil Conservation Service Site 8 Lake|TX,McCulloch,31.385,-99.141,l
+Soil Conservation Service Site 8 Reservoir|TX,Bell,30.811,-97.304,l;TX,Bell,31.099,-97.654,l;TX,Bexar,29.361,-98.271,l;TX,Bexar,29.645,-98.477,l;TX,Brown,31.577,-99.040,l;TX,Brown,31.777,-99.005,l;TX,Burnet,31.032,-98.212,l;TX,Caldwell,29.938,-97.762,l;TX,Callahan,32.165,-99.215,l;TX,Coleman,31.658,-99.524,l;TX,Coleman,31.700,-99.391,l;TX,Coleman,32.002,-99.400,l;TX,Collin,33.352,-96.504,l;TX,Concho,31.398,-99.791,l;TX,Dickens,33.555,-100.965,l;TX,Duval,27.817,-98.477,l;TX,Ellis,32.399,-96.518,l;TX,Ellis,32.442,-96.930,l;TX,Erath,32.105,-98.267,l;TX,Erath,32.174,-98.435,l;TX,Erath,32.278,-98.357,l;TX,Fannin,33.598,-96.304,l;TX,Grayson,33.450,-96.489,l;TX,Guadalupe,29.733,-97.959,l;TX,Hall,34.719,-100.761,l;TX,Hemphill,35.714,-100.370,l;TX,Hill,32.080,-97.275,l;TX,Jim Wells,27.850,-98.185,l;TX,Karnes,28.840,-97.956,l;TX,Kaufman,32.558,-96.425,l;TX,Lamar,33.733,-95.534,l;TX,Limestone,31.781,-96.706,l;TX,McLennan,31.396,-97.230,l;TX,McLennan,31.740,-96.999,l;TX,Montague,33.460,-97.871,l;TX,Montague,33.658,-97.569,l;TX,Montague,33.740,-97.637,l;TX,Palo Pinto,32.997,-98.060,l;TX,Red River,33.590,-95.037,l;TX,Rockwall,32.815,-96.442,l;TX,Rockwall,32.847,-96.394,l;TX,San Saba,31.280,-98.964,l;TX,Shelby,31.910,-94.477,l;TX,Sutton,30.600,-100.654,l;TX,Taylor,32.206,-100.135,l;TX,Terrell,30.213,-102.427,l;TX,Williamson,30.630,-97.264,l;TX,Wise,33.051,-97.699,l
+Soil Conservation Service Site 80 Dam|TX,Collin,33.190,-96.365,d;TX,Ellis,32.300,-96.949,d;TX,Hill,31.898,-96.979,d
+Soil Conservation Service Site 80 Reservoir|TX,Collin,33.190,-96.365,l;TX,Ellis,32.300,-96.949,l;TX,Hill,31.898,-96.981,l
+Soil Conservation Service Site 81 Dam|TX,Ellis,32.253,-96.954,d;TX,Hill,31.895,-96.964,d
+Soil Conservation Service Site 81 Reservoir|TX,Ellis,32.253,-96.954,l;TX,Hill,31.895,-96.964,l
+Soil Conservation Service Site 82 Dam|TX,Collin,33.143,-96.350,d;TX,Ellis,32.263,-96.935,d;TX,Hill,31.900,-96.947,d
+Soil Conservation Service Site 82 Reservoir|TX,Collin,33.143,-96.350,l;TX,Ellis,32.263,-96.935,l;TX,Hill,31.900,-96.947,l
+Soil Conservation Service Site 83 Dam|TX,Ellis,32.248,-96.932,d;TX,Hill,31.902,-96.937,d;TX,Kaufman,32.470,-96.275,d
+Soil Conservation Service Site 83 Reservoir|TX,Ellis,32.248,-96.932,l;TX,Hill,31.901,-96.936,l;TX,Kaufman,32.470,-96.275,l
+Soil Conservation Service Site 83a Dam|TX,Collin,33.152,-96.350,d
+Soil Conservation Service Site 84 Dam|TX,Ellis,32.262,-96.920,d;TX,Kaufman,32.453,-96.250,d
+Soil Conservation Service Site 84 Reservoir|TX,Ellis,32.262,-96.920,l;TX,Kaufman,32.453,-96.250,l
+Soil Conservation Service Site 85 Dam|TX,Kaufman,32.468,-96.225,d
+Soil Conservation Service Site 85 Reservoir|TX,Kaufman,32.468,-96.225,l
+Soil Conservation Service Site 85a Dam|TX,Collin,33.120,-96.370,d
+Soil Conservation Service Site 85a Reservoir|TX,Collin,33.120,-96.370,l
+Soil Conservation Service Site 85b Dam|TX,Collin,33.123,-96.364,d;TX,Ellis,32.217,-96.939,d
+Soil Conservation Service Site 85b Reservoir|TX,Collin,33.123,-96.364,l;TX,Ellis,32.217,-96.939,l
+Soil Conservation Service Site 86 Dam|TX,Ellis,32.238,-96.917,d;TX,Hill,31.900,-96.912,d
+Soil Conservation Service Site 86 Reservoir|TX,Ellis,32.238,-96.917,l;TX,Hill,31.900,-96.912,l
+Soil Conservation Service Site 87a Dam|TX,Kaufman,32.728,-96.174,d
+Soil Conservation Service Site 87a Reservoir|TX,Kaufman,32.728,-96.174,l
+Soil Conservation Service Site 88 Dam|TX,Hill,31.903,-96.880,d;TX,Kaufman,32.735,-96.190,d
+Soil Conservation Service Site 88 Reservoir|TX,Hill,31.904,-96.880,l;TX,Kaufman,32.735,-96.190,l
+Soil Conservation Service Site 89 Dam|TX,Ellis,32.223,-96.834,d;TX,Hill,31.897,-96.857,d;TX,Kaufman,32.715,-96.194,d
+Soil Conservation Service Site 89 Reservoir|TX,Ellis,32.223,-96.834,l;TX,Hill,31.896,-96.858,l;TX,Kaufman,32.715,-96.194,l
+Soil Conservation Service Site 8a Dam|TX,Collin,33.330,-96.707,d;TX,Ellis,32.400,-96.512,d;TX,Lamar,33.618,-95.600,d;TX,Montague,33.488,-97.612,d;TX,Wise,33.053,-97.692,d
+Soil Conservation Service Site 8a Reservoir|TX,Collin,33.330,-96.707,l;TX,Ellis,32.400,-96.512,l;TX,Lamar,33.618,-95.600,l;TX,Montague,33.488,-97.612,l;TX,Wise,33.052,-97.691,l
+Soil Conservation Service Site 8a-1 Dam|TX,San Saba,31.338,-98.969,d
+Soil Conservation Service Site 8b Dam|TX,Collin,33.398,-96.757,d;TX,Montague,33.472,-97.632,d;TX,Wise,33.060,-97.687,d
+Soil Conservation Service Site 8b Reservoir|TX,Collin,33.398,-96.757,l;TX,Montague,33.472,-97.632,l;TX,Wise,33.059,-97.687,l
+Soil Conservation Service Site 8b1 Dam|TX,Collin,33.352,-96.720,d
+Soil Conservation Service Site 8b1 Reservoir|TX,Collin,33.352,-96.720,l
+Soil Conservation Service Site 8c Dam|TX,Collin,33.365,-96.725,d
+Soil Conservation Service Site 8c Reservoir|TX,Collin,33.365,-96.725,l
+Soil Conservation Service Site 8d Dam|TX,Collin,33.365,-96.702,d;TX,Montague,33.450,-97.620,d
+Soil Conservation Service Site 8d Reservoir|TX,Collin,33.365,-96.702,l;TX,Montague,33.450,-97.620,l
+Soil Conservation Service Site 8e Dam|TX,Collin,33.350,-96.697,d
+Soil Conservation Service Site 8e Reservoir|TX,Collin,33.350,-96.697,l
+Soil Conservation Service Site 8f Dam|TX,Collin,33.338,-96.687,d
+Soil Conservation Service Site 8f Reservoir|TX,Collin,33.338,-96.687,l
+Soil Conservation Service Site 8g Dam|TX,Collin,33.385,-96.722,d
+Soil Conservation Service Site 8g Reservoir|TX,Collin,33.385,-96.722,l
+Soil Conservation Service Site 8h Dam|TX,Collin,33.365,-96.709,d
+Soil Conservation Service Site 8h Reservoir|TX,Collin,33.365,-96.709,l
+Soil Conservation Service Site 9 Dam|TX,Bell,31.089,-97.629,d;TX,Bexar,29.346,-98.277,d;TX,Brown,31.715,-98.780,d;TX,Callahan,32.305,-99.434,d;TX,Coleman,31.630,-99.525,d;TX,Coleman,31.687,-99.372,d;TX,Coleman,31.693,-99.204,d;TX,Coleman,32.038,-99.464,d;TX,Collin,33.315,-96.692,d;TX,Collin,33.320,-96.512,d;TX,Collin,33.387,-96.782,d;TX,Comanche,32.023,-98.662,d;TX,Concho,31.423,-99.790,d;TX,Cooke,33.667,-97.225,d;TX,Dickens,33.538,-100.960,d;TX,Duval,27.822,-98.567,d;TX,Ellis,32.427,-96.910,d;TX,Ellis,32.488,-97.054,d;TX,Ellis,32.538,-96.599,d;TX,Erath,32.083,-98.294,d;TX,Erath,32.155,-98.435,d;TX,Erath,32.260,-98.339,d;TX,Fayette,30.074,-96.783,d;TX,Grayson,33.485,-96.419,d;TX,Guadalupe,29.732,-97.939,d;TX,Hemphill,35.743,-100.345,d;TX,Hill,32.080,-97.274,d;TX,Jack,33.010,-98.090,d;TX,Karnes,28.866,-97.998,d;TX,Kaufman,32.550,-96.417,d;TX,Kaufman,32.803,-96.447,d;TX,Lampasas,31.070,-98.194,d;TX,McLennan,31.800,-97.039,d;TX,Milam,30.810,-97.252,d;TX,Montague,33.648,-97.559,d;TX,Montague,33.772,-97.675,d;TX,Navarro,32.210,-96.347,d;TX,Parker,32.920,-97.874,d;TX,Rains,32.958,-95.864,d;TX,San Saba,31.288,-98.892,d;TX,San Saba,31.373,-98.995,d;TX,Sutton,30.675,-100.559,d;TX,Taylor,32.173,-100.127,d;TX,Terrell,30.172,-102.414,d;TX,Williamson,30.484,-97.714,d;TX,Williamson,30.627,-97.242,d;TX,Wise,33.077,-97.714,d
+Soil Conservation Service Site 9 Reservoir|TX,Bell,31.089,-97.629,l;TX,Bexar,29.345,-98.276,l;TX,Brown,31.714,-98.781,l;TX,Callahan,32.304,-99.433,l;TX,Coleman,31.631,-99.524,l;TX,Coleman,31.690,-99.369,l;TX,Coleman,31.695,-99.205,l;TX,Collin,33.315,-96.692,l;TX,Collin,33.320,-96.512,l;TX,Collin,33.387,-96.782,l;TX,Comanche,32.021,-98.665,l;TX,Concho,31.423,-99.791,l;TX,Cooke,33.667,-97.225,l;TX,Dickens,33.540,-100.962,l;TX,Duval,27.822,-98.567,l;TX,Ellis,32.427,-96.910,l;TX,Ellis,32.488,-97.054,l;TX,Ellis,32.537,-96.599,l;TX,Erath,32.083,-98.294,l;TX,Erath,32.155,-98.433,l;TX,Erath,32.260,-98.339,l;TX,Fayette,30.073,-96.786,l;TX,Grayson,33.485,-96.419,l;TX,Guadalupe,29.729,-97.938,l;TX,Hemphill,35.745,-100.347,l;TX,Hill,32.080,-97.274,l;TX,Jack,33.010,-98.090,l;TX,Jack,33.334,-98.011,l;TX,Jim Wells,27.855,-98.142,l;TX,Karnes,28.864,-98.002,l;TX,Kaufman,32.558,-96.392,l;TX,Kaufman,32.803,-96.447,l;TX,Lampasas,31.071,-98.194,l;TX,McLennan,31.800,-97.039,l;TX,Milam,30.808,-97.252,l;TX,Montague,33.648,-97.559,l;TX,Montague,33.770,-97.677,l;TX,Navarro,32.208,-96.348,l;TX,Parker,32.920,-97.874,l;TX,Rains,32.958,-95.864,l;TX,San Saba,31.288,-98.892,l;TX,Taylor,32.177,-100.127,l;TX,Terrell,30.172,-102.415,l;TX,Wise,33.077,-97.713,l
+Soil Conservation Service Site 90 Dam|TX,Hill,31.885,-96.857,d;TX,Kaufman,32.695,-96.192,d
+Soil Conservation Service Site 90 Reservoir|TX,Hill,31.885,-96.857,l;TX,Kaufman,32.695,-96.192,l
+Soil Conservation Service Site 91-A Dam|TX,Hill,31.873,-96.865,d
+Soil Conservation Service Site 91-A Reservoir|TX,Hill,31.873,-96.866,l
+Soil Conservation Service Site 92 Dam|TX,Ellis,32.198,-96.815,d;TX,Kaufman,32.733,-96.097,d
+Soil Conservation Service Site 92 Reservoir|TX,Ellis,32.198,-96.815,l;TX,Kaufman,32.733,-96.097,l
+Soil Conservation Service Site 92a Dam|TX,Hill,31.817,-96.880,d
+Soil Conservation Service Site 92a Reservoir|TX,Hill,31.816,-96.880,l
+Soil Conservation Service Site 92c Dam|TX,Hill,31.823,-96.885,d
+Soil Conservation Service Site 92c Reservoir|TX,Hill,31.823,-96.885,l
+Soil Conservation Service Site 93 Dam|TX,Ellis,32.180,-96.787,d;TX,Hill,31.838,-96.860,d
+Soil Conservation Service Site 93 Reservoir|TX,Ellis,32.180,-96.787,l;TX,Hill,31.837,-96.859,l
+Soil Conservation Service Site 94 Dam|TX,Ellis,32.178,-96.755,d;TX,Hill,31.860,-96.845,d
+Soil Conservation Service Site 94 Reservoir|TX,Ellis,32.178,-96.755,l;TX,Hill,31.860,-96.845,l
+Soil Conservation Service Site 94c Dam|TX,Kaufman,32.690,-96.135,d
+Soil Conservation Service Site 94c Reservoir|TX,Kaufman,32.690,-96.135,l
+Soil Conservation Service Site 95 Dam|TX,Ellis,32.187,-96.727,d
+Soil Conservation Service Site 95 Reservoir|TX,Ellis,32.187,-96.727,l
+Soil Conservation Service Site 95a Dam|TX,Kaufman,32.665,-96.112,d
+Soil Conservation Service Site 95a Reservoir|TX,Kaufman,32.665,-96.112,l
+Soil Conservation Service Site 96 Dam|TX,Kaufman,32.647,-96.085,d
+Soil Conservation Service Site 96 Reservoir|TX,Kaufman,32.647,-96.085,l
+Soil Conservation Service Site 97 Dam|TX,Ellis,32.182,-96.999,d
+Soil Conservation Service Site 97 Reservoir|TX,Ellis,32.182,-96.999,l
+Soil Conservation Service Site 98 Dam|TX,Ellis,32.148,-96.965,d
+Soil Conservation Service Site 98 Reservoir|TX,Ellis,32.148,-96.965,l
+Soil Conservation Service Site 98a Dam|TX,Ellis,32.140,-96.949,d;TX,Navarro,32.018,-96.844,d
+Soil Conservation Service Site 98a Reservoir|TX,Ellis,32.140,-96.949,l;TX,Navarro,32.020,-96.845,l
+Soil Conservation Service Site 99 Dam|TX,Ellis,32.092,-96.870,d;TX,Navarro,32.038,-96.854,d
+Soil Conservation Service Site 99 Reservoir|TX,Ellis,32.092,-96.870,l;TX,Navarro,32.037,-96.856,l
+Soil Conservation Service Site 9a Dam|TX,Kaufman,32.793,-96.452,d;TX,Lamar,33.743,-95.567,d;TX,Limestone,31.767,-96.700,d;TX,Montague,33.535,-97.594,d
+Soil Conservation Service Site 9a Reservoir|TX,Kaufman,32.793,-96.452,l;TX,Lamar,33.743,-95.567,l;TX,Limestone,31.767,-96.699,l;TX,Montague,33.535,-97.594,l
+Soil Conservation Service Site 9b Dam|TX,Limestone,31.755,-96.683,d;TX,Montague,33.538,-97.580,d
+Soil Conservation Service Site 9b Reservoir|TX,Limestone,31.755,-96.685,l;TX,Montague,33.538,-97.580,l
+Soil Conservation Service Site 9c Dam|TX,Limestone,31.755,-96.678,d;TX,Montague,33.525,-97.602,d
+Soil Conservation Service Site 9c Reservoir|TX,Limestone,31.755,-96.679,l;TX,Montague,33.525,-97.602,l
+Soil Conservation Service Site 9d Dam|TX,Montague,33.523,-97.575,d
+Soil Conservation Service Site 9d Reservoir|TX,Montague,33.523,-97.575,l
+Soil Conservation Service Site Ca-1 Dam|TX,Dickens,33.705,-100.940,d
+Soil Conservation Service Site Ca-2 Dam|TX,Dickens,33.695,-100.947,d
+Soil Conservation Service Site Ca-3 Dam|TX,Dickens,33.645,-100.977,d
+Soil Conservation Service Site Ca-4 Dam|TX,Dickens,33.632,-100.977,d
+Soil Conservation Service Site Ca-5 Dam|TX,Dickens,33.628,-100.992,d
+Soil Conservation Service Site Dam Number 1|TX,Tom Green,31.635,-100.244,d
+Soil Conservation Service Site Eight Reservoir|TX,Brown,31.747,-98.786,l
+Soil Conservation Service Site Five Reservoir|TX,Brown,31.544,-98.965,l;TX,McCulloch,31.335,-99.120,l
+Soil Conservation Service Site Four Reservoir|TX,Brown,31.568,-98.970,l
+Soil Conservation Service Site I Reservoir|TX,Lamar,33.608,-95.652,l
+Soil Conservation Service Site Ii Dam|TX,Lamar,33.605,-95.582,d
+Soil Conservation Service Site Number 1 Dam|TX,Van Zandt,32.538,-95.855,d
+Soil Conservation Service Site Number 1 Reservoir|TX,Tom Green,31.636,-100.243,l;TX,Van Zandt,32.538,-95.855,l
+Soil Conservation Service Site Number 101 Dam|TX,Hall,34.692,-100.787,d
+Soil Conservation Service Site Number 102 Dam|TX,Hall,34.680,-100.784,d
+Soil Conservation Service Site Number 102 Reservoir|TX,Hall,34.681,-100.784,l
+Soil Conservation Service Site Number 103 Dam|TX,Hall,34.678,-100.769,d
+Soil Conservation Service Site Number 103 Reservoir|TX,Hall,34.678,-100.769,l
+Soil Conservation Service Site Number 104 Reservoir|TX,Hall,34.707,-100.742,l
+Soil Conservation Service Site Number 11 Reservoir|TX,Denton,33.200,-97.242,l
+Soil Conservation Service Site Number 12 Reservoir|TX,Denton,33.192,-97.215,l
+Soil Conservation Service Site Number 14 Dam|TX,Erath,32.410,-98.044,d
+Soil Conservation Service Site Number 14 Reservoir|TX,Erath,32.410,-98.044,l
+Soil Conservation Service Site Number 18 Reservoir|TX,Cooke,33.485,-97.090,l
+Soil Conservation Service Site Number 2 Dam|TX,Comal,29.675,-98.252,d;TX,Tom Green,31.622,-100.247,d
+Soil Conservation Service Site Number 2 Reservoir|TX,Comal,29.674,-98.250,l;TX,Tom Green,31.622,-100.249,l
+Soil Conservation Service Site Number 36 Reservoir|TX,Grayson,33.453,-96.657,l
+Soil Conservation Service Site Number 5 Dam|TX,Comanche,32.083,-98.705,d
+Soil Conservation Service Site Number 6 Dam|TX,Erath,32.350,-98.204,d
+Soil Conservation Service Site Number 6 Reservoir|TX,Erath,32.350,-98.204,l
+Soil Conservation Service Site Number 9 Dam|TX,Callahan,32.148,-99.164,d
+Soil Conservation Service Site Number 9 Reservoir|TX,Callahan,32.148,-99.164,l
+Soil Conservation Service Site One Reservoir|TX,Brown,31.605,-98.989,l
+Soil Conservation Service Site Six Reservoir|TX,Mills,31.507,-98.912,l
+Soil Conservation Service Site Three Reservoir|TX,Brown,31.594,-98.968,l
+Soil Conservation Service Site Two Reservoir|TX,Brown,31.594,-98.977,l
+Soil Erosion Lake|GA,Richmond,33.422,-82.122,l
+Soil Erosion Lake Dam|GA,Richmond,33.423,-82.123,d
+Soil and Water Conservancy District Dam|IN,Martin,38.768,-86.888,d
+Soileau Church|LA,Allen,30.584,-92.646,c
+Soileaus Cemetery|LA,Evangeline,30.678,-92.202,g
+Soille Bais Yaakov High School|NY,Kings,40.598,-73.952,s
+Soine Family Cemetery|ND,Williams,48.335,-103.195,g

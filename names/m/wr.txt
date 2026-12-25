@@ -1,0 +1,548 @@
+W R Belcher Airport|KY,Bath,38.057,-83.709,ax
+W R Bonsal Tailings Reservoir|NC,Anson,34.943,-79.938,l
+W R Bonsal Tailings Reservoir Dam|NC,Anson,34.943,-79.935,d
+W R Byron Airport|CA,Riverside,33.679,-114.642,a
+W R Carter Dam|AL,Conecuh,31.415,-87.225,d
+W R Castle Memorial School|KY,Johnson,37.863,-82.789,s
+W R Castle Volunteer Fire Department|KY,Johnson,37.864,-82.791,
+W R Cely Pond|SC,Greenville,34.872,-82.293,l
+W R Cely Pond Dam D-2892|SC,Greenville,34.872,-82.293,d
+W R Chapman Lake Dam Number 1|AL,Pike,31.847,-85.955,d
+W R Chapman Lake Dam Number 2|AL,Pike,31.815,-85.993,d
+W R Chapman Lake Number One|AL,Pike,31.846,-85.954,l
+W R Chapman Lake Number Two|AL,Pike,31.815,-85.993,l
+W R Clark Cemetery|MS,Jackson,30.531,-88.408,g
+W R Coile Middle School|GA,Clarke,33.989,-83.298,s
+W R Davies Student Union Building|WI,Eau Claire,44.797,-91.500,
+W R Farris Lake Dam|MS,Warren,32.133,-90.897,d;MS,Warren,32.180,-90.803,d
+W R Farris Pond Dam|MS,Warren,32.170,-90.817,d
+W R Grace Building|NY,New York,40.754,-73.983,
+W R Hatfield Intermediate School|TX,Denton,33.086,-97.289,s
+W R Hearst Foremans Headquarters|CA,San Luis Obispo,35.751,-121.294,x
+W R Hill House|TX,Collin,33.203,-96.621,
+W R James Senior Elementary School|NJ,Burlington,40.032,-74.900,s
+W R McKelvin Junior Dam|MS,Walthall,31.122,-90.127,d
+W R McKnight Ranch|NM,Chaves,33.785,-104.658,
+W R Murchie Science Building|MI,Genesee,43.019,-83.688,s
+W R Odum Dam|AL,Greene,32.825,-87.915,d
+W R Powell Elementary School|CA,Los Angeles,34.125,-117.886,s
+W R Ridgeway Family Relations Courthouse|CA,Sacramento,38.543,-121.407,
+W R Sherrer Lake|AL,Escambia,31.128,-87.109,l
+W R Thomas Middle School|FL,Miami-Dade,25.745,-80.406,s
+W R Turnipseed Dam|AL,Montgomery,32.188,-86.048,d
+W R Turnipseed Lake|AL,Montgomery,32.188,-86.048,l
+W R Watters School|RI,Providence,41.772,-71.359,s
+W R Winslow Memorial Home|NC,Pasquotank,36.291,-76.248,
+W R Woolrich Laboratory|TX,Travis,30.288,-97.736,
+W Ray McIntosh Elementary School|IL,Winnebago,42.283,-89.135,s
+W Reedy Dam|SD,Perkins,45.088,-102.097,d
+W Reiser Ranch|NE,Cherry,42.279,-100.507,
+W Reynolds Ranch|WY,Converse,43.167,-105.604,
+W Richardson Dam|SD,Meade,44.637,-102.059,d
+W Road Church|TN,Hamilton,35.133,-85.317,c
+W Robert and Marilyn Y Brewer Lecture Hall|OH,Hancock,41.054,-83.655,
+W. Reily Brown Elementary School|DE,Kent,39.132,-75.541,s
+WR Bush Elementary School|MI,Bay,43.603,-83.849,s
+WRC Flood Control Dam|SD,Marshall,45.788,-97.652,d;SD,Marshall,45.903,-97.580,d
+WRMF|FL,Brevard,28.599,-80.808,
+WRNJ Heliport|NJ,Morris,40.846,-74.803,a
+WROC - TV 8|NY,Monroe,43.154,-77.563,
+Wrack Meadow|MA,Worcester,42.366,-71.681,q
+Wraco Lodge Lake|MI,Roscommon,44.223,-84.772,l
+Wrage Ranch|NE,Cherry,42.366,-100.229,;TX,Glasscock,31.848,-101.738,
+Wrage Windmill|TX,Glasscock,31.800,-101.767,
+Wragg Square|SC,Charleston,32.789,-79.935,p
+Wragg Swamp|AL,Mobile,30.675,-88.130,q
+Wraggs Bay|SC,Georgetown,33.416,-79.292,q
+Wraggs Mall|SC,Charleston,32.791,-79.936,p
+Wraith Falls|WY,Park,44.937,-110.624,f
+Wraith Hill|MT,Deer Lodge,46.174,-113.221,m
+Wraith Hill Ski Area|MT,Deer Lodge,46.172,-113.212,
+Wranch School|NE,Washington,41.414,-96.098,s
+Wrangel Brook Dam|NJ,Ocean,39.973,-74.288,d
+Wrangle Butte|OR,Malheur,43.120,-117.814,m
+Wrangle Gap|OR,Jackson,42.050,-122.846,w
+Wrangle Hill|ID,Gooding,43.183,-114.838,m
+Wrangle Hill Industrial Park|DE,New Castle,39.590,-75.692,
+Wrangle Mountain|NV,Elko,41.937,-115.043,m
+Wrangle Recreation Site|OR,Jackson,42.051,-122.858,
+Wrangler Ditch Cemetery|MT,Carbon,45.395,-108.880,g
+Wrangler Lake|WY,Park,44.683,-110.436,l
+Wrangler Reservoir|MT,Phillips,47.776,-108.203,l
+Wrangler Windmill|CO,Weld,40.760,-104.631,
+Wranosky Park|TX,Nueces,27.661,-97.282,p
+Wrapes Spur|AR,Cross,35.288,-91.021,x
+Wrathall Pass|UT,Box Elder,41.024,-112.905,w
+Wrather Cemetery|TN,Rutherford,35.969,-86.377,g
+Wray - Greenwood Cemetery|VA,Franklin,37.011,-79.871,g
+Wray - Imeson Cemetery|IL,McHenry,42.462,-88.228,g
+Wray Airfield|MO,Nodaway,40.471,-94.716,a
+Wray Bridge|TN,Williamson,35.993,-86.903,r
+Wray Cemetery|KS,Norton,39.943,-100.151,g;TN,Bedford,35.690,-86.598,g;TN,Williamson,35.998,-86.900,g;TX,Young,33.137,-98.708,g;VA,Brunswick,36.648,-77.958,g;VA,Franklin,36.824,-79.951,g
+Wray Church|GA,Irwin,31.626,-83.060,c
+Wray Community District Hospital|CO,Yuma,40.076,-102.235,h
+Wray EMS|CO,Yuma,40.079,-102.225,
+Wray Fire and Rescue Department|CO,Yuma,40.080,-102.222,
+Wray Hall|OH,Athens,39.322,-82.094,
+Wray Junior High School|NC,Gaston,35.255,-81.193,s
+Wray Lake Dam|MO,Benton,38.285,-93.245,d
+Wray Mesa Mine|CO,Montrose,38.303,-109.009,n
+Wray Mine|OR,Grant,44.700,-118.653,n
+Wray Municipal Airport|CO,Yuma,40.098,-102.238,a
+Wray Park|LA,East Baton Rouge,30.494,-91.077,p;WI,Waukesha,43.050,-88.173,p
+Wray Police Department|CO,Yuma,40.078,-102.226,
+Wray School|PA,Jefferson,41.183,-78.888,s;WI,Calumet,44.030,-88.214,sx
+Wray Watershed District Number 1 Dam|CO,Yuma,40.075,-102.212,d
+Wray Watershed District Number 3 Dam|CO,Yuma,40.075,-102.220,d
+Wray Watershed District Number 4 Dam|CO,Yuma,40.072,-102.224,d
+Wray Watershed District Number 5 Dam|CO,Yuma,40.068,-102.230,d
+Wray Watershed District Number 6 Dam|CO,Yuma,40.067,-102.235,d
+Wray Watershed District Reservoir Number 1|CO,Yuma,40.075,-102.212,l
+Wray Watershed District Reservoir Number 3|CO,Yuma,40.075,-102.221,l
+Wray Watershed District Reservoir Number 4|CO,Yuma,40.072,-102.224,l
+Wray Watershed District Reservoir Number 5|CO,Yuma,40.068,-102.230,l
+Wray Watershed District Reservoir Number 6|CO,Yuma,40.067,-102.235,l
+Wray and Elaine Hall Dam|SD,Potter,44.993,-99.722,d
+Wray-Covington Cemetery|TN,Rutherford,35.845,-86.551,g
+Wrays Church|IN,Jackson,38.881,-86.219,c
+Wrays Crossroads|NC,Catawba,35.583,-81.440,
+Wrayville Church|IL,Rock Island,41.373,-90.967,cx
+Wreath Hill|WY,Campbell,44.440,-105.336,m
+Wreck Bay|LA,Plaquemines,29.615,-89.772,l
+Wreck Beach|CA,Monterey,36.235,-121.799,e
+Wreck Cove|MD,St. Mary's,38.165,-76.476,b;ME,Cumberland,43.678,-70.163,b
+Wreck Creek|NC,Dare,35.663,-75.486,b
+Wreck Island|ME,Hancock,44.126,-68.636,i;ME,Lincoln,43.910,-69.400,i;MI,Chippewa,46.031,-83.765,i;NY,Suffolk,41.282,-71.932,i;VA,Amherst,37.515,-78.896,i;VA,Northampton,37.273,-75.795,i
+Wreck Point|MI,Presque Isle,45.304,-83.434,;NC,Carteret,34.617,-76.539,
+Wreck Pond|NJ,Monmouth,40.141,-74.035,l
+Wreck Pond Dam|NJ,Monmouth,40.138,-74.028,d
+Wreck Rock|MA,Norfolk,42.286,-70.959,i
+Wreck of Northerner Historical Mark|CA,Humboldt,40.570,-124.352,p
+Wreckage Park Zoo|WA,Pacific,46.496,-124.040,p
+Wrede Community House|TX,Gillespie,30.231,-98.909,
+Wreden Ranch Dairy|CA,Kings,36.193,-119.606,
+Wredling Middle School|IL,Kane,41.949,-88.321,s
+Wredling Sports Complex|IL,Kane,41.949,-88.322,p
+Wregie Memorial Library|IA,Jones,41.984,-90.956,
+Wren Avenue Elementary School|CA,Contra Costa,37.981,-122.016,s
+Wren Bridge|IL,Fayette,39.130,-88.974,r
+Wren Cemetery|AL,Butler,31.725,-86.462,g;MS,Monroe,33.978,-88.601,g;OH,Van Wert,40.801,-84.777,g;OR,Benton,44.589,-123.429,g
+Wren Church|OH,Van Wert,40.779,-84.777,c;SC,Anderson,34.696,-82.533,c
+Wren Church of Christ|MS,Monroe,33.987,-88.620,c
+Wren Community Center and Library|MS,Monroe,33.971,-88.614,
+Wren Consolidated School|MS,Monroe,33.972,-88.614,s
+Wren Elementary School|AL,Lawrence,34.434,-87.295,sx
+Wren Fire Department and Emergency Medical Services Department|OH,Van Wert,40.800,-84.775,
+Wren Forest Service Station|OR,Benton,44.601,-123.425,
+Wren Guard Station|OR,Benton,44.602,-123.426,
+Wren Hall|MA,Middlesex,42.410,-71.122,
+Wren High School|SC,Anderson,34.722,-82.545,s
+Wren Hill Cemetery|IA,Lucas,41.092,-93.530,g
+Wren Hollow Elementary School|MO,St. Louis,38.577,-90.520,s
+Wren Knolls|CT,Fairfield,41.169,-73.558,m
+Wren Lake|GA,Harris,32.837,-84.849,l;MN,Cass,46.873,-93.898,l;MO,Butler,36.800,-90.413,l
+Wren Lake Dam|GA,Harris,32.837,-84.849,d;MO,Butler,36.798,-90.410,d
+Wren Middle School|SC,Anderson,34.725,-82.544,s
+Wren Mine|AR,Independence,35.895,-91.739,n
+Wren Mountain|AL,Lawrence,34.446,-87.336,m
+Wren Peak|CA,Fresno,36.838,-118.793,m
+Wren Presbyterian Church|MS,Monroe,33.975,-88.613,c
+Wren Primary School|SC,Anderson,34.725,-82.545,s
+Wren Reservoir|CO,Conejos,37.263,-106.215,l;MT,Blaine,47.914,-109.097,l
+Wren School|IA,Lucas,41.089,-93.526,s;KS,Marion,38.406,-97.040,sx
+Wren Tank|AZ,Greenlee,33.633,-109.416,l
+Wren Village Municipal Park|SC,Florence,33.864,-79.740,p
+Wren Volunteer Fire Department Station 1|MS,Monroe,33.971,-88.615,
+Wrenn|OR,Multnomah,45.497,-122.673,x
+Wrenn Cemetery|IL,Tazewell,40.716,-89.407,g;TX,Fannin,33.582,-96.359,g;TX,Kendall,29.827,-98.692,g
+Wrenn Farm Pond Dam D-1756|SC,Lancaster,34.768,-80.860,d
+Wrenn Gap|AL,Jefferson,33.555,-86.666,w
+Wrenn Middle School|TX,Bexar,29.423,-98.588,s
+Wrenn Village Shopping Center|NC,Wilson,35.752,-77.929,
+Wrenn's Turkey Farm|VA,Augusta,38.032,-79.226,
+Wrenns Dam|VA,Isle of Wight,37.025,-76.672,d
+Wrenns Mill|VA,Isle of Wight,37.025,-76.672,x
+Wrenns Millpond|VA,Isle of Wight,37.027,-76.674,l
+Wrens Cemetery|GA,Jefferson,33.211,-82.396,g;SC,Lancaster,34.845,-80.817,g
+Wrens Elementary School|GA,Jefferson,33.213,-82.386,s
+Wrens Fire Department|GA,Jefferson,33.209,-82.385,
+Wrens High School|GA,Jefferson,33.209,-82.392,s
+Wrens Memorial Airport|GA,Jefferson,33.224,-82.385,a
+Wrens Memorial Cemetery|GA,Jefferson,33.213,-82.393,g
+Wrens Police Department|GA,Jefferson,33.209,-82.385,
+Wrensch Park|NJ,Essex,40.847,-74.293,p
+Wrenshall|MN,Carlton,46.617,-92.379,
+Wrenshall Fire Department|MN,Carlton,46.620,-92.386,
+Wrenshall High School|MN,Carlton,46.617,-92.382,s
+Wrenshall Police Department|MN,Carlton,46.617,-92.382,
+Wrenshall Scenic Overlook|MN,Carlton,46.638,-92.315,p
+Wrentham|OR,Wasco,45.537,-120.992,x
+Wrentham Center Cemetery|MA,Norfolk,42.067,-71.325,g
+Wrentham Fire Department Station 1 Headquarters|MA,Norfolk,42.063,-71.329,
+Wrentham Fire Department Station 2|MA,Norfolk,42.033,-71.392,
+Wrentham Police Department|MA,Norfolk,42.064,-71.329,
+Wrentham State Forest|MA,Norfolk,42.042,-71.321,o
+Wrentham State School|MA,Norfolk,42.082,-71.322,s
+Wrenview School|KY,Garrard,37.538,-84.402,s
+Wrenwood|PA,Bucks,40.271,-74.992,
+Wrestling Bears Sculpture|DC,District of Columbia,38.929,-77.046,p
+Wrexham Park|OH,Franklin,39.952,-83.053,p
+Wrich Dam|NE,Washington,41.502,-96.121,d
+Wrich Reservoir|NE,Washington,41.502,-96.121,l
+Wrifton Art Center|WI,Outagamie,44.261,-88.398,
+Wright|IA,Mahaska,41.249,-92.526,x;MN,Carlton,46.673,-93.008,;MT,Wheatland,46.552,-109.836,x;OR,Jackson,42.090,-123.097,x
+Wright - Bartonsville Cemetery|VT,Windham,43.202,-72.552,g
+Wright - Pastoria Volunteer Fire Department|AR,Jefferson,34.436,-92.068,
+Wright - Tallmadge Fire Department Station 1|MI,Ottawa,43.037,-85.827,
+Wright - Tallmadge Fire Department Station 2|MI,Ottawa,42.990,-85.825,
+Wright - Waldron Fire and Ambulance Station 12|MI,Hillsdale,41.728,-84.418,
+Wright 3WR1787 Dam|WI,Iowa,43.142,-90.070,d
+Wright Airpark|KS,Dickinson,38.901,-97.212,ax
+Wright Airport|IL,Ford,40.444,-88.408,ax
+Wright Annex|NC,Pitt,35.607,-77.364,
+Wright Army Airfield (Fort Stewart)/Midcoast Regional Airport|GA,Liberty,31.884,-81.562,a
+Wright Avenue Park|IL,Cook,42.022,-88.255,p
+Wright Avenue School|MI,Gratiot,43.383,-84.665,s
+Wright Bridge|NC,Cleveland,35.428,-81.474,x;VA,Washington,36.657,-81.803,r
+Wright Brothers High School|CA,San Diego,32.718,-117.090,s
+Wright Brothers Materials Plant Dam|TX,Duval,27.422,-98.577,d
+Wright Brothers Materials Plant Reservoir|TX,Duval,27.422,-98.580,l
+Wright Brothers Memorial|OH,Greene,39.795,-84.089,p
+Wright Brothers National Memorial|NC,Dare,36.016,-75.670,p
+Wright Brothers National Memorial Visitor Center|NC,Dare,36.021,-75.668,p
+Wright Brothers Wind Tunnel|MA,Middlesex,42.360,-71.093,
+Wright Building|CT,New Haven,41.310,-72.929,
+Wright Burial Ground|RI,Providence,41.931,-71.456,g
+Wright Business School|OK,Oklahoma,35.392,-97.549,s
+Wright Butte|OR,Deschutes,43.667,-121.633,m
+Wright Cabin|AZ,Yavapai,34.219,-111.902,
+Wright Canon School|KS,Cowley,37.129,-96.996,sx
+Wright Canyon Tank|AZ,Mohave,35.319,-113.483,l
+Wright Career College|KS,Johnson,38.931,-94.634,s
+Wright Catholic Cemetery|MN,Carlton,46.670,-93.009,g
+Wright Cemetery|AL,Clarke,31.738,-87.572,g;AL,Fayette,33.567,-87.832,g;AL,Lauderdale,34.941,-87.464,g;AL,Macon,32.448,-85.444,g;AL,Madison,34.648,-86.420,g;AL,Morgan,34.518,-86.819,g;AR,Cleveland,34.011,-92.434,g;AR,Greene,36.208,-90.460,g;AR,Lafayette,33.316,-93.665,g;AR,Logan,35.284,-93.571,g;CT,Litchfield,41.873,-73.335,g;FL,Volusia,29.020,-81.336,g;GA,Chatham,32.093,-81.315,g;GA,Glynn,31.180,-81.628,g;GA,Greene,33.478,-83.057,g;GA,Harris,32.816,-84.946,g;GA,Troup,32.906,-84.880,g;GA,Troup,32.949,-84.902,g;IA,Benton,41.914,-92.265,g;IA,Cedar,41.757,-91.035,g;IA,Greene,42.023,-94.448,g;IA,Jefferson,40.953,-91.873,g;IA,Van Buren,40.641,-91.754,g;IL,Bond,38.963,-89.373,g;IL,Coles,39.380,-88.302,g;IL,Effingham,38.930,-88.612,g;IL,Fulton,40.445,-90.124,g;IL,Hancock,40.473,-90.996,g;IL,Jackson,37.786,-89.521,g;IL,Lawrence,38.603,-87.907,g;IL,Logan,40.072,-89.416,g;IL,Moultrie,39.541,-88.714,g;IL,Wayne,38.336,-88.339,g;IL,Wayne,38.587,-88.356,g;IN,Noble,41.424,-85.453,g;IN,Owen,39.269,-86.838,g;IN,Spencer,38.053,-87.053,g;IN,Steuben,41.562,-85.189,g;IN,Washington,38.561,-86.096,g;IN,Wells,40.603,-85.347,g;KY,Fulton,36.520,-88.907,g;KY,Hart,37.309,-85.707,g;KY,Morgan,37.923,-83.348,g;KY,Ohio,37.587,-86.797,g;KY,Trigg,36.974,-87.728,g;KY,Wayne,36.869,-84.780,g;KY,Webster,37.474,-87.659,g;LA,Winn,32.076,-92.439,g;MA,Hampshire,42.349,-72.970,g;MA,Middlesex,42.609,-71.467,g;MD,Caroline,38.691,-75.735,g;MI,Gratiot,43.415,-84.707,g;MI,Jackson,42.269,-84.708,g;MI,Kent,42.944,-85.382,g;MI,Lapeer,42.924,-83.143,g;MI,Livingston,42.524,-84.117,g;MI,Sanilac,43.553,-82.737,g;MN,Wright,45.064,-93.921,g;MO,Callaway,38.853,-92.011,g;MO,Cedar,37.768,-93.985,g;MO,Gentry,40.165,-94.250,g;MO,Miller,38.083,-92.513,g;MO,New Madrid,36.606,-89.517,g;MO,Newton,36.893,-94.097,g;MO,Pike,39.207,-91.273,g;MO,Pike,39.440,-91.270,g;MO,Warren,38.815,-91.368,g;MO,Washington,37.820,-90.908,g;MS,Franklin,31.593,-90.732,g;MS,Leake,32.903,-89.661,g;MS,Tate,34.630,-89.850,g;MS,Warren,32.151,-90.908,g;NC,Bladen,34.523,-78.490,g;NC,Columbus,34.093,-78.810,g;NC,Scotland,34.775,-79.547,g;NC,Scotland,34.791,-79.583,g;NC,Scotland,34.791,-79.584,g;NC,Scotland,34.804,-79.595,g;NC,Scotland,34.825,-79.592,g;NE,Cass,40.817,-96.408,g;NY,Oswego,43.405,-76.079,g;NY,St. Lawrence,44.915,-75.095,gx;OH,Brown,39.007,-83.851,g;OH,Madison,39.934,-83.362,g;OH,Meigs,39.031,-82.197,g;OH,Shelby,40.263,-84.310,g;OH,Van Wert,40.754,-84.436,g;OK,Lincoln,35.718,-96.877,g;PA,Huntingdon,40.343,-78.028,g;SC,Saluda,33.910,-81.839,g;TN,Anderson,36.199,-83.965,g;TN,Blount,35.879,-84.000,g;TN,Carter,36.208,-82.183,g;TN,Claiborne,36.440,-83.892,g;TN,Davidson,36.129,-86.570,g;TN,DeKalb,35.848,-85.643,g;TN,DeKalb,35.952,-85.816,g;TN,Dickson,36.133,-87.523,g;TN,Dyer,36.135,-89.351,g;TN,Fentress,36.348,-84.802,g;TN,Fentress,36.423,-85.056,g;TN,Fentress,36.514,-85.073,g;TN,Greene,36.188,-83.101,g;TN,Hamilton,35.240,-85.181,g;TN,Hardeman,35.051,-89.101,g;TN,Henry,36.303,-88.233,g;TN,Henry,36.353,-88.214,g;TN,Humphreys,35.928,-87.775,g;TN,Jefferson,36.160,-83.564,g;TN,Lewis,35.521,-87.480,g;TN,Lincoln,35.200,-86.767,g;TN,Maury,35.517,-87.108,g;TN,Scott,36.404,-84.602,g;TN,Scott,36.583,-84.307,g;TN,Sumner,36.536,-86.634,g;TN,Wayne,35.051,-87.788,g;TN,Williamson,35.998,-87.133,g;TN,Wilson,36.171,-86.530,g;TX,Erath,32.287,-98.205,g;TX,Live Oak,28.210,-97.951,g;TX,Newton,30.445,-93.867,g;TX,Parker,32.827,-97.733,g;TX,Polk,30.816,-95.067,g;TX,Rusk,32.234,-94.680,g;TX,Swisher,34.398,-101.714,g;VA,Brunswick,36.632,-77.861,g;VA,Franklin,36.988,-79.681,g;VA,Franklin,37.108,-79.920,g;VA,Suffolk (city),36.886,-76.444,g;VA,Wise,36.930,-82.335,g;VT,Addison,44.077,-73.253,gx;WV,Calhoun,38.882,-81.235,g;WV,Jackson,38.895,-81.551,g;WV,Mercer,37.360,-81.202,g;WV,Raleigh,37.873,-81.325,g;WV,Roane,38.780,-81.344,g;WV,Wood,39.238,-81.549,g;WY,Campbell,43.750,-105.476,g
+Wright Center On Aging|NY,New York,40.771,-73.954,
+Wright Chapel|AL,Geneva,31.106,-85.657,cx;AL,Lowndes,32.261,-86.642,c;AR,Saline,34.543,-92.590,c;AR,Sevier,34.000,-94.391,c;MO,Madison,37.415,-90.185,c;MO,Stone,36.935,-93.429,c;TN,Fayette,35.154,-89.619,c;VA,Washington,36.649,-81.786,c
+Wright Chapel Cemetery|AL,Geneva,31.106,-85.657,g;MO,Stone,36.936,-93.435,g
+Wright Charolais Farm|WI,Barron,45.237,-91.561,
+Wright Christian Academy|OK,Tulsa,36.161,-95.849,s
+Wright Church|AL,Geneva,31.033,-85.570,c;IA,Wright,42.863,-93.827,c;IL,Fulton,40.444,-90.123,c;MI,Ottawa,43.068,-85.888,c;MS,Franklin,31.593,-90.725,c;NY,Livingston,42.620,-77.634,c;VA,Caroline,38.023,-77.460,cx;WV,Calhoun,38.882,-81.235,c
+Wright Circle|NC,Pitt,35.607,-77.365,p
+Wright City Cemetery|OK,McCurtain,34.058,-94.996,g
+Wright City Christian Reform Cemetery|IA,Wright,42.863,-93.826,g
+Wright City East Elementary School|MO,Warren,38.827,-90.964,s
+Wright City Elementary School|MO,Warren,38.835,-91.041,s;OK,McCurtain,34.065,-95.005,s
+Wright City Fire Protection District Station 1|MO,Warren,38.828,-91.026,
+Wright City Fire Protection District Station 2|MO,Warren,38.732,-91.041,
+Wright City Fire Protection District Station 3|MO,Lincoln,38.876,-91.011,
+Wright City Fire Protection District Station 4|MO,Warren,38.765,-91.041,
+Wright City High School|MO,Warren,38.833,-91.031,s;OK,McCurtain,34.066,-95.005,s
+Wright City Junior High School|OK,McCurtain,34.065,-95.005,s
+Wright City Middle School|MO,Warren,38.835,-91.044,s
+Wright City Police Department|OK,McCurtain,34.068,-95.005,
+Wright City Volunteer Fire Department|OK,McCurtain,34.069,-95.005,
+Wright Community Cemetery|MN,Carlton,46.674,-93.002,g
+Wright Community Church|IA,Mahaska,41.249,-92.527,c
+Wright County Burying Grounds|IA,Wright,42.725,-93.921,g
+Wright County Courthouse|IA,Wright,42.732,-93.732,;MN,Wright,45.171,-93.878,
+Wright County Fairgrounds|MN,Wright,45.067,-94.075,
+Wright County Heritage Center|MN,Wright,45.205,-93.863,
+Wright County Jail|IA,Wright,42.726,-93.735,;MN,Wright,45.208,-93.864,
+Wright County Sheriff's Office|IA,Wright,42.726,-93.735,;MN,Wright,45.208,-93.865,;MO,Wright,37.250,-92.511,
+Wright County Waterfowl Production Area|IA,Wright,42.819,-93.677,p;MN,Wright,45.236,-93.788,p
+Wright Cove|NJ,Burlington,40.026,-74.996,b
+Wright Creek Church|MO,St. Clair,38.174,-93.598,c
+Wright Creek School|MO,St. Clair,38.174,-93.598,sx
+Wright Cuney Park|TX,Galveston,29.297,-94.813,p
+Wright Cutoff|MA,Hampden,42.180,-72.656,l
+Wright Dam|NC,Guilford,36.142,-80.901,d;NE,Adams,40.540,-98.472,d;PA,Montgomery,40.236,-75.227,d;VA,Prince George,37.105,-77.238,d
+Wright Dam Number 1|TX,Webb,27.455,-99.439,d
+Wright Dam Number 2|TX,Webb,27.470,-99.445,d
+Wright Dam Number 3|TX,Webb,27.470,-99.462,d
+Wright Dam Number 4|TX,Webb,27.459,-99.445,d
+Wright Denny Intermediate School|WV,Jefferson,39.287,-77.861,s
+Wright Divide|WY,Lincoln,42.008,-110.522,w
+Wright Elementary School|CA,Los Angeles,33.845,-118.355,sx;CA,Los Angeles,34.086,-118.022,s;CA,Sonoma,38.420,-122.774,s;FL,Okaloosa,30.437,-86.632,s;IA,Linn,42.018,-91.659,s;IA,Polk,41.540,-93.634,s;IL,Cook,41.893,-87.725,sx;KS,Ford,37.779,-99.887,s;LA,Madison,32.420,-91.196,s;OH,Greene,39.789,-84.038,s;OK,Tulsa,36.098,-95.978,s;OR,Marion,44.896,-123.048,s;PA,Erie,41.928,-79.638,s;SC,Anderson,34.399,-82.528,s;TX,Bexar,29.364,-98.494,s;TX,Cherokee,31.967,-95.278,s;TX,Lubbock,33.626,-101.849,s;TX,Ochiltree,36.383,-100.812,s
+Wright Executive Center|OH,Greene,39.776,-84.059,
+Wright Family Cemetery|AL,Chambers,32.906,-85.255,g;IL,Vermilion,40.099,-87.691,g
+Wright Family Farm|NY,Orange,41.290,-74.302,
+Wright Family Pioneer Cemetery|NY,Monroe,43.300,-77.826,g
+Wright Farms|IA,Plymouth,42.724,-96.017,;NY,Ulster,41.666,-74.135,
+Wright Field|AL,Houston,31.121,-85.192,ax;MD,Kent,39.277,-76.061,a
+Wright Field Airport|ND,Williams,48.188,-103.624,ax
+Wright Gap|NE,Banner,41.662,-103.523,w
+Wright Grove Baptist Church|TX,Harris,29.922,-95.506,c
+Wright Hall|AL,Pike,31.800,-85.956,;IA,Black Hawk,42.514,-92.459,;IL,McLean,40.513,-89.001,;MA,Hampshire,42.318,-72.637,;MI,Gratiot,43.379,-84.673,;TN,Davidson,36.133,-86.793,;VA,Rockingham,38.380,-78.971,
+Wright Hill|AZ,Coconino,35.299,-111.959,m;MA,Middlesex,42.478,-71.477,m;NH,Cheshire,43.064,-72.230,m;NH,Merrimack,43.298,-71.959,m;PA,Lackawanna,41.576,-75.762,m;PA,Sullivan,41.521,-76.534,m
+Wright House|VA,Montgomery,37.227,-80.426,
+Wright Hunter Cemetery|WV,Raleigh,37.765,-81.171,g
+Wright Island|AR,Independence,35.706,-91.531,i;ID,Owyhee,43.372,-116.630,i;LA,Bossier,32.492,-93.711,i;MI,Keweenaw,47.970,-88.827,i;NY,Westchester,40.893,-73.781,i;TN,Maury,35.579,-86.866,i;VA,James City,37.332,-76.866,i
+Wright Island Landing|VA,James City,37.341,-76.864,
+Wright Island Marina|NY,Westchester,40.893,-73.781,u
+Wright Junior - Senior High School|WY,Campbell,43.756,-105.492,s
+Wright Junior High School|OH,Cuyahoga,41.460,-81.764,s;TN,Davidson,36.100,-86.734,s;WY,Campbell,43.747,-105.471,s
+Wright Knob|NC,Haywood,35.625,-83.020,m;PA,York,40.112,-76.911,m
+Wright Knobs|TX,Llano,30.555,-98.863,m
+Wright Lake|AR,Arkansas,34.223,-91.180,l;CA,San Bernardino,34.360,-117.642,l;FL,Franklin,30.001,-85.001,l;FL,Okaloosa,30.771,-86.505,l;GA,Fayette,33.527,-84.535,l;MI,Branch,41.863,-84.951,l;MN,Becker,47.085,-95.798,l;MN,Otter Tail,46.295,-96.029,l;MO,Chariton,39.525,-92.932,l;MT,Carbon,45.029,-109.646,l;NC,Guilford,36.142,-80.901,l;ND,Rolette,48.551,-99.928,l;NY,Rensselaer,42.748,-73.671,l;TX,Bowie,33.483,-94.050,l;TX,Red River,33.935,-95.241,l;WA,Lewis,46.493,-121.576,l;WI,Bayfield,46.520,-91.479,l
+Wright Lake Dam|AR,Arkansas,34.225,-91.182,d;GA,Fayette,33.525,-84.535,d;MO,Bollinger,37.297,-90.072,d;MO,Callaway,38.845,-91.749,d;MO,Chariton,39.525,-92.934,d;TX,Bowie,33.482,-94.050,d
+Wright Lake Recreation Site|FL,Franklin,30.002,-85.003,
+Wright Lakes|CA,Tulare,36.625,-118.356,q
+Wright Landing|FL,Franklin,29.999,-85.009,
+Wright Landing Field|MO,Caldwell,39.591,-93.830,ax
+Wright Lease Mine|CO,Jefferson,39.665,-105.248,n
+Wright Lode Mine|MT,Judith Basin,47.084,-110.640,n
+Wright Marsh|WA,Pierce,47.075,-122.601,q
+Wright Memorial Bridge|NC,Currituck,36.088,-75.767,r
+Wright Memorial Hospital|MO,Grundy,40.068,-93.582,h
+Wright Memorial Library|AR,Greene,36.057,-90.501,
+Wright Memorial Methodist Episcopal Church|VA,Portsmouth (city),36.827,-76.300,c
+Wright Memorial United Methodist Church|OH,Licking,40.077,-82.415,c
+Wright Middle School|CA,Los Angeles,33.969,-118.404,s;SC,Abbeville,34.184,-82.367,s;WI,Dane,43.048,-89.400,s
+Wright Mine|AR,Pulaski,34.690,-92.243,n;CA,San Bernardino,34.343,-116.998,n;CO,Pitkin,39.254,-106.269,n;TN,Johnson,36.508,-81.954,n;TN,Lawrence,35.154,-87.515,n
+Wright Mineral Spring|GA,Walker,34.756,-85.304,
+Wright Mines|CO,Montrose,38.377,-108.740,n;KY,Livingston,37.311,-88.280,n
+Wright Mountain|AR,Van Buren,35.508,-92.289,m;CA,Fresno,36.327,-120.537,m;CA,San Bernardino,34.334,-117.633,m;TN,Bledsoe,35.575,-85.397,m;TN,Fentress,36.500,-84.980,m;TN,Scott,36.226,-84.532,m;TN,Scott,36.548,-84.349,m;WA,King,47.480,-121.468,m;WA,Okanogan,48.433,-119.695,m
+Wright Museum|NH,Carroll,43.589,-71.205,
+Wright Museum of Art|WI,Rock,42.502,-89.031,
+Wright Neck|MD,Queen Anne's,39.048,-76.140,
+Wright Nuclear Structure Laboratory|CT,New Haven,41.319,-72.921,
+Wright Number 1 Mine|CO,La Plata,37.263,-108.070,n
+Wright Number 2 Mine|CO,La Plata,37.263,-108.070,n
+Wright Number Two Pond|GA,Toombs,32.125,-82.314,l
+Wright Number Two Pond Dam|GA,Toombs,32.124,-82.313,d
+Wright Nursing Center|OH,Cuyahoga,41.484,-81.782,h
+Wright Observatory|NY,Otsego,42.458,-75.080,
+Wright Park|CO,Jefferson,39.722,-105.138,p;FL,Pinellas,27.949,-82.792,p;GA,Cobb,33.948,-84.554,p;IL,Cook,42.036,-87.748,p;KS,Ford,37.749,-100.022,p;MI,Gratiot,43.382,-84.664,p;NY,Chautauqua,42.498,-79.318,p;OH,Montgomery,39.716,-84.172,p;TX,Fayette,29.672,-96.913,p;WA,Pierce,47.260,-122.449,p
+Wright Park Beach|NY,Chautauqua,42.498,-79.321,e
+Wright Park Zoo|KS,Ford,37.749,-100.023,
+Wright Pass|LA,Plaquemines,29.067,-89.155,b
+Wright Patman Dam|TX,Bowie,33.316,-94.161,d
+Wright Patman Lake|TX,Bowie,33.249,-94.246,l
+Wright Patterson Air Force Base Fire / Emergency Medical Services Department|OH,Greene,39.818,-84.037,
+Wright Peak|CA,Lake,38.975,-122.766,m;NY,Essex,44.152,-73.980,m
+Wright Pearce Lot Cemetery|RI,Newport,41.542,-71.164,g
+Wright Petty Catfish Ponds Dam|MS,Scott,32.535,-89.468,d
+Wright Pit|WY,Campbell,43.723,-105.463,n
+Wright Place|NM,Rio Arriba,36.502,-106.676,
+Wright Point|AL,Marshall,34.560,-86.304,;NJ,Burlington,40.027,-74.996,
+Wright Pond|CT,Windham,41.748,-72.013,l;FL,Madison,30.503,-83.453,l;MA,Hampden,42.182,-72.658,l;NH,Coos,45.222,-71.230,l;NJ,Sussex,40.971,-74.705,l;VA,Prince George,37.109,-77.237,l
+Wright Ponds|MA,Middlesex,42.649,-71.814,l
+Wright Ponds-East Pond|WA,Okanogan,48.504,-120.151,l
+Wright Ponds-East Pond Dam|WA,Okanogan,48.503,-120.156,d
+Wright Ponds-West Pond|WA,Okanogan,48.504,-120.159,l
+Wright Ponds-West Pond Dam|WA,Okanogan,48.505,-120.160,d
+Wright Prospect|TN,Johnson,36.535,-81.747,n
+Wright Railroad Station|KY,Boyd,38.253,-82.587,x;KY,Lewis,38.526,-83.224,x
+Wright Ranch|NE,Cherry,42.252,-101.552,;NE,Grant,41.839,-101.649,;NM,De Baca,34.208,-104.774,;NM,De Baca,34.602,-104.165,;NV,Elko,40.236,-115.631,;NV,Elko,40.977,-115.013,;OR,Lake,42.380,-120.300,;TX,Potter,35.382,-101.686,;UT,Tooele,39.990,-112.615,;WY,Albany,41.066,-105.502,;WY,Albany,41.232,-105.570,;WY,Campbell,43.725,-105.565,
+Wright Ranch Airport|TX,Somervell,32.167,-97.834,a
+Wright Reservoir|MA,Plymouth,42.065,-70.705,l;NE,Adams,40.540,-98.472,l;VT,Windsor,43.646,-72.350,l
+Wright Reservoir Dam|MA,Plymouth,42.063,-70.703,d;VT,Windsor,43.646,-72.349,d
+Wright Residence Hall|VA,Lynchburg (city),37.438,-79.174,
+Wright Rock|MT,Granite,46.357,-113.611,
+Wright School|AL,Jefferson,33.619,-86.681,s;AL,Shelby,33.198,-86.545,sx;CA,Imperial,32.849,-115.575,s;CA,Los Angeles,33.914,-118.071,s;GA,Colquitt,31.155,-83.788,s;GA,Floyd,34.361,-85.141,sx;GA,Putnam,33.367,-83.456,sx;IL,Coles,39.387,-88.304,sx;IL,Fulton,40.560,-90.033,sx;IL,Lake,42.320,-87.984,sx;IL,Sangamon,39.860,-89.511,sx;IL,Shelby,39.523,-88.993,sx;IL,Williamson,37.638,-88.786,sx;IL,Winnebago,42.275,-89.310,sx;LA,East Baton Rouge,30.489,-91.163,s;MD,Dorchester,38.651,-75.724,sx;ME,Aroostook,46.914,-67.958,s;MI,Allegan,42.518,-85.761,s;MI,Gogebic,46.458,-90.160,s;MI,Jackson,42.266,-84.708,s;MI,Wayne,42.346,-83.081,s;MO,Caldwell,39.684,-93.848,s;MO,Cedar,37.775,-93.991,sx;MO,Jackson,38.902,-94.311,sx;MO,Macon,39.857,-92.670,sx;MO,Miller,38.277,-92.442,s;MO,Monroe,39.389,-92.234,sx;MO,Monroe,39.575,-91.934,sx;MO,Pike,39.235,-90.848,sx;MO,Randolph,39.395,-92.551,sx;MO,Randolph,39.418,-92.552,sx;MO,St. Louis,38.634,-90.413,s;MS,Quitman,34.216,-90.224,sx;MT,Fergus,46.882,-109.734,sx;MT,Phillips,48.691,-107.218,sx;MT,Treasure,46.178,-107.133,sx;NC,Durham,36.032,-78.889,s;NC,Wilkes,36.138,-81.105,s;ND,McLean,47.805,-101.937,s;NY,Steuben,42.356,-77.416,s;OH,Coshocton,40.200,-81.961,sx;OH,Fulton,41.672,-83.960,sx;OH,Licking,40.249,-82.535,sx;PA,Delaware,39.845,-75.387,s;PA,Luzerne,41.125,-75.926,s;PA,Philadelphia,40.009,-75.148,s;PA,Susquehanna,41.682,-75.699,s;SC,Orangeburg,33.385,-80.969,sx;TN,Bledsoe,35.670,-85.092,sx;TN,Fayette,35.155,-89.620,s;TN,Stewart,36.346,-87.856,sx;TX,Bexar,29.364,-98.492,s;TX,Cherokee,31.967,-95.277,s;VA,Chesapeake (city),36.821,-76.274,s;VT,Orleans,44.724,-72.272,s;WI,Marathon,44.963,-90.219,sx;WV,Mercer,37.344,-80.979,sx
+Wright School Park|OH,Greene,39.789,-84.039,p
+Wright Seminary|WA,Pierce,47.269,-122.460,s
+Wright Slave Cemetery|MO,Phelps,37.785,-91.831,g
+Wright Smith Wastewater Treatment Plant|AL,Mobile,30.719,-88.070,
+Wright Springs Windmill|NM,San Miguel,35.771,-104.233,
+Wright Square|GA,Chatham,32.078,-81.092,p
+Wright Stadium|NY,Otsego,42.460,-75.073,
+Wright Start Learning Center|TX,Bexar,29.539,-98.551,s
+Wright State University|OH,Greene,39.784,-84.064,s
+Wright State University - Lake Campus|OH,Mercer,40.546,-84.509,s
+Wright Station|WI,Jackson,44.414,-90.819,x
+Wright Sump|OR,Marion,44.996,-122.819,l
+Wright Tank|AZ,Coconino,35.679,-112.322,l;NM,Otero,32.481,-105.904,l
+Wright Tanks|AZ,Coconino,35.188,-111.972,l
+Wright Tavern|MA,Middlesex,42.460,-71.348,;MA,Middlesex,42.460,-71.349,x
+Wright Technical Center|MN,Wright,45.192,-93.873,s
+Wright Temple|MO,Jackson,39.080,-94.537,c
+Wright Town Hall|ND,Dickey,46.259,-98.274,
+Wright Township Police Department|PA,Luzerne,41.135,-75.906,
+Wright Township Volunteer Fire Department|IN,Greene,39.123,-87.184,
+Wright Township Volunteer Fire Department Station 189|PA,Luzerne,41.123,-75.930,
+Wright Trade School|CT,Fairfield,41.062,-73.548,s
+Wright View Church of the Nazarene|OH,Greene,39.797,-84.035,c
+Wright Volunteer Fire Department|MN,Carlton,46.670,-93.007,
+Wright Watson School|KY,Elliott,38.053,-83.103,s
+Wright Wharf|MD,Dorchester,38.668,-75.948,
+Wright Wildlife Area|IA,Adair,41.371,-94.275,p
+Wright Will Church|AL,Cherokee,34.223,-85.479,c
+Wright Windmill|NM,Hidalgo,32.367,-108.778,;NM,Luna,32.397,-107.364,
+Wright and Neathery Cemetery|IL,Fayette,38.989,-89.229,g
+Wright's Burying Ground - Cemetery|VA,Caroline,38.019,-77.462,g
+Wright's Cemetery|KY,Graves,36.768,-88.739,g;OK,Oklahoma,35.537,-97.414,g
+Wright's Corners Cemetery|NY,Niagara,43.227,-78.675,g
+Wright's Feedyard|NE,York,41.028,-97.670,
+Wright's Field|OH,Coshocton,40.189,-81.977,a
+Wright's Marina|NY,St. Lawrence,44.588,-75.652,
+Wright-Brink Dam|CO,Huerfano,37.560,-104.981,d
+Wright-Brink Reservoir|CO,Huerfano,37.560,-104.981,l
+Wright-Henderson-Duncan House|TX,Hood,32.435,-97.795,
+Wright-Palzkill 3SD78808 Dam|WI,Lafayette,42.797,-90.292,d
+Wright-Patterson Air Force Base|OH,Greene,39.818,-84.050,;OH,Greene,39.822,-84.037,a
+Wright-West Cemetery|TN,Robertson,36.577,-86.649,g
+Wrighter Lake|PA,Susquehanna,41.848,-75.476,l
+Wrightfield Cemetery|SC,Jasper,32.422,-80.915,g
+Wrightgate Industrial Park|OH,Montgomery,39.808,-84.105,
+Wrights|CA,Santa Clara,37.139,-121.947,
+Wrights African Methodist Episcopal Church|MD,Cecil,39.612,-75.826,c
+Wrights Airfield|OR,Linn,44.270,-123.008,ax
+Wrights Beach|CA,Sonoma,38.405,-123.099,e
+Wrights Branch Church|NC,Scotland,34.801,-79.608,c
+Wrights Bridge|GA,Banks,34.278,-83.373,r;GA,Terrell,31.843,-84.277,rx;NH,Sullivan,43.359,-72.259,r;NV,Lyon,38.760,-119.382,rx;OR,Clackamas,45.200,-122.581,r;VA,Brunswick,36.592,-77.767,r
+Wrights Cabin Campground|NM,Grant,32.913,-107.781,
+Wrights Cemetery|KY,Graves,36.768,-88.738,g;MD,Talbot,38.672,-76.027,g;NC,Scotland,34.910,-79.455,g;SC,Aiken,33.578,-81.636,g;SC,Laurens,34.675,-82.085,g;TX,Bastrop,30.104,-97.478,g
+Wrights Chapel|AL,Clay,33.240,-85.798,c;AL,Jackson,34.754,-85.905,c;AR,Clay,36.380,-90.216,c;AR,Sevier,33.869,-94.078,c;GA,Echols,30.671,-83.084,c;GA,Worth,31.372,-83.754,c;IL,St. Clair,38.592,-90.110,c;OK,Adair,35.913,-94.551,c;TN,Shelby,35.251,-89.774,c;VA,Caroline,38.018,-77.509,c
+Wrights Chapel Cemetery|AR,Sevier,33.875,-94.089,g;GA,Worth,31.372,-83.754,g;TX,Red River,33.569,-95.310,g
+Wrights Chapel Church of God and Christ|MS,Tallahatchie,34.013,-90.440,c
+Wrights Chapel Consolidated School|GA,Worth,31.372,-83.754,sx
+Wrights Chapel Methodist Church|KY,Pendleton,38.644,-84.236,cx
+Wrights Church|GA,Crawford,32.832,-84.121,cx;PA,Perry,40.536,-77.117,c;TN,Tipton,35.436,-89.655,c
+Wrights Community Hall|NE,Banner,41.584,-103.531,
+Wrights Corner Presbyterian Church|NY,Niagara,43.225,-78.676,c
+Wrights Corners|NY,Chautauqua,42.379,-79.099,;NY,Herkimer,42.987,-74.869,
+Wrights Corners School|NY,Niagara,43.223,-78.670,s
+Wrights Corners Volunteer Fire Company Station 1|NY,Niagara,43.216,-78.676,
+Wrights Corners Volunteer Fire Company Station 2|NY,Niagara,43.198,-78.736,
+Wrights Corners Volunteer Fire Company Station 3|NY,Niagara,43.181,-78.645,
+Wrights Cove|ME,Waldo,44.311,-68.962,b;VA,Northumberland,37.993,-76.506,b
+Wrights Creek Cemetery|TX,Llano,30.804,-98.670,g
+Wrights Creek Church|NC,Jackson,35.496,-83.256,c
+Wrights Dam|GA,Walton,33.792,-83.630,d;NJ,Ocean,39.931,-74.356,d;VA,Hanover,37.638,-77.243,d
+Wrights Ferry|IN,Knox,38.543,-87.352,x;TN,Knox,35.878,-84.004,x
+Wrights Ferry Church|TN,Knox,35.899,-84.016,c
+Wrights Ferry School|WI,Crawford,43.028,-91.017,sx
+Wrights Field|GA,Dooly,32.206,-83.787,ax
+Wrights Grove Cemetery|IL,Macon,40.036,-89.022,g
+Wrights Grove Church|GA,Monroe,33.047,-84.022,c
+Wrights Grove Church Cemetery|GA,Monroe,33.046,-84.023,g
+Wrights Hill|IN,Bartholomew,39.085,-85.877,m;WA,Spokane,47.549,-117.610,m
+Wrights Island|CT,Hartford,41.695,-72.628,ix;GA,Camden,30.824,-81.640,i;GA,McIntosh,31.360,-81.504,i;MA,Essex,42.866,-70.834,i;MO,Benton,38.274,-93.427,i;NH,Rockingham,42.866,-70.836,i;NY,Franklin,44.657,-74.318,i
+Wrights Lake|AL,Blount,34.030,-86.442,l;CA,El Dorado,38.849,-120.233,l;GA,Clayton,33.549,-84.336,l;GA,Fulton,33.714,-84.546,l;MI,Iosco,44.377,-83.583,l;MI,Osceola,43.849,-85.207,l
+Wrights Lake Campgorund|CA,El Dorado,38.843,-120.233,
+Wrights Lake Dam|GA,Fulton,33.715,-84.546,d
+Wrights Lake Park|MN,Hennepin,44.851,-93.249,p
+Wrights Lakes|AL,Lee,32.526,-85.028,l
+Wrights Landing|AL,Choctaw,31.834,-88.168,;AL,Lauderdale,34.893,-87.994,x;FL,Duval,30.512,-81.574,;MD,Dorchester,38.360,-76.089,;SC,Clarendon,33.540,-80.446,x
+Wrights Landing Marina|NY,Oswego,43.463,-76.521,u
+Wrights Mesa|CO,San Miguel,38.132,-108.302,m
+Wrights Mill|MO,Howell,36.532,-91.999,;SC,Anderson,34.553,-82.518,x;SC,Union,34.554,-81.679,x
+Wrights Mill Dam|NJ,Gloucester,39.685,-75.177,d
+Wrights Mill Road Elementary School|AL,Lee,32.590,-85.472,s
+Wrights Millpond|MD,Dorchester,38.611,-75.731,l;NJ,Gloucester,39.687,-75.175,l;SC,Aiken,33.575,-81.630,l;VA,Essex,37.836,-76.955,l
+Wrights Millpond Dam|VA,Essex,37.839,-76.953,d
+Wrights Mine|MT,Madison,45.444,-112.104,n
+Wrights Mountain|VT,Orange,44.044,-72.170,m;WA,Stevens,48.218,-117.767,m
+Wrights Mountain Cemetery|VT,Orange,44.045,-72.184,g
+Wrights Mountain Trail|VT,Orange,44.050,-72.169,t
+Wrights Park|MA,Middlesex,42.443,-71.100,p
+Wrights Peak|VA,Giles,37.477,-80.524,m
+Wrights Plantation|GA,Camden,30.761,-81.655,x
+Wrights Point|AR,Mississippi,35.911,-89.686,;ME,Cumberland,43.944,-70.741,
+Wrights Point Landing|AR,Mississippi,35.918,-89.662,
+Wrights Pond|CT,Middlesex,41.331,-72.468,l;MA,Middlesex,42.440,-71.106,l;MD,Worcester,38.269,-75.185,l;NC,Halifax,36.442,-77.684,l;NC,Hoke,34.975,-79.271,l;VA,Hanover,37.641,-77.244,l;VA,Spotsylvania,38.217,-77.673,l
+Wrights Pond Dam|CT,Middlesex,41.331,-72.468,d;MA,Middlesex,42.438,-71.106,d;NC,Halifax,36.442,-77.683,d;NC,Hoke,34.972,-79.270,d;VA,Spotsylvania,38.218,-77.667,d
+Wrights Reservoir|CO,Teller,38.800,-105.271,l;MA,Worcester,42.545,-71.970,l
+Wrights Reservoir Dam|MA,Worcester,42.550,-71.971,d
+Wrights Reservoirs|OR,Union,45.392,-118.055,l
+Wrights Ridge Trail|CA,Trinity,40.055,-123.030,t
+Wrights School|AL,St. Clair,33.699,-86.281,sx;GA,Madison,34.137,-83.278,sx
+Wrights Siding|PA,Venango,41.302,-79.664,x;SC,Oconee,34.737,-83.019,
+Wrights Store|MS,DeSoto,34.933,-90.013,;TN,Bedford,35.554,-86.564,x
+Wrights United Methodist Church|PA,Washington,40.247,-80.031,c
+Wrights Valley Church|VA,Tazewell,37.239,-81.325,c
+Wrights Valley Trail|CA,Trinity,40.043,-123.085,t
+Wrights Wharf|ME,Cumberland,43.650,-70.254,
+Wrightsboro Baptist Church|NC,New Hanover,34.294,-77.921,c
+Wrightsboro Cemetery|GA,McDuffie,33.550,-82.572,g
+Wrightsboro Elementary School|NC,New Hanover,34.292,-77.920,s
+Wrightsboro Methodist Church|GA,McDuffie,33.550,-82.572,c
+Wrightsburg Hill|KY,McLean,37.596,-87.397,m
+Wrightstone Elementary School|PA,Bucks,40.267,-74.993,s
+Wrightstone Fine Arts Building|NE,Red Willow,40.209,-100.619,
+Wrightstown Cemetery|MN,Otter Tail,46.268,-95.198,g;OH,Morgan,39.471,-81.972,g
+Wrightstown Elementary School|AZ,Pima,32.242,-110.801,s;WI,Brown,44.322,-88.158,s
+Wrightstown Fire Department|WI,Brown,44.328,-88.175,
+Wrightstown Friends Meeting Cemetery|PA,Bucks,40.266,-74.983,g
+Wrightstown High School|WI,Brown,44.317,-88.155,s
+Wrightstown Middle School|WI,Brown,44.320,-88.155,s
+Wrightstown Police Department|WI,Brown,44.322,-88.159,
+Wrightstown School|PA,Bucks,40.287,-75.002,sx
+Wrightstown Township Police Station|PA,Bucks,40.265,-74.995,
+Wrightstown Volunteer Fire Company 1|NJ,Burlington,40.036,-74.626,
+Wrightsville Airport|GA,Johnson,32.656,-82.696,ax
+Wrightsville Avenue Church of God|NC,New Hanover,34.230,-77.921,c
+Wrightsville Beach Elementary School|NC,New Hanover,34.212,-77.798,s
+Wrightsville Beach Fire Department|NC,New Hanover,34.216,-77.804,
+Wrightsville Beach Marina|NC,New Hanover,34.217,-77.813,u
+Wrightsville Beach Police Department|NC,New Hanover,34.215,-77.805,
+Wrightsville Beach Recreation Area|VT,Washington,44.324,-72.576,
+Wrightsville Bible Christian Church|OH,Morgan,39.478,-81.973,c
+Wrightsville Cemetery|PA,Warren,41.921,-79.429,g;WV,Kanawha,38.185,-81.566,g
+Wrightsville Church|GA,Greene,33.500,-83.219,c
+Wrightsville City Hall|GA,Johnson,32.729,-82.718,
+Wrightsville Dam|VT,Washington,44.311,-72.575,d
+Wrightsville Elementary School|GA,Johnson,32.727,-82.732,s
+Wrightsville Fire Department|GA,Johnson,32.728,-82.718,
+Wrightsville Fire and Rescue Station 41|PA,York,40.025,-76.529,
+Wrightsville Police Department|GA,Johnson,32.729,-82.719,;PA,York,40.025,-76.530,
+Wrightsville Primary School|GA,Johnson,32.722,-82.724,s
+Wrightsville Public Use Area|AR,Pulaski,34.579,-92.171,p
+Wrightsville Reservoir|VT,Washington,44.323,-72.573,l
+Wrightsville School|WI,Jackson,44.397,-90.823,sx
+Wrightsville Sewage Disposal Pond|GA,Johnson,32.719,-82.712,l
+Wrightsville Volunteer Fire Department|AR,Pulaski,34.630,-92.224,;PA,Warren,41.915,-79.424,
+Wrightwood Branch Chicago Public Library|IL,Cook,41.750,-87.686,
+Wrightwood Elementary School|CA,San Bernardino,34.361,-117.636,s
+Wrightwood Park|IL,Cook,41.928,-87.667,p
+Wrigley Baptist Church|TN,Hickman,35.902,-87.345,c
+Wrigley Botanical Gardens|CA,Los Angeles,33.329,-118.341,
+Wrigley Building|IL,Cook,41.890,-87.625,
+Wrigley Field|IL,Cook,41.948,-87.655,
+Wrigley Furnace|TN,Hickman,35.904,-87.352,x
+Wrigley Hill|UT,Sanpete,39.148,-111.364,m
+Wrigley Mesa|CO,Mesa,39.077,-109.021,m
+Wrigley Mine|AZ,Mohave,34.974,-114.384,n
+Wrigley Peak|AZ,Mohave,34.975,-114.386,m
+Wrigley Prospect|TN,Hickman,35.910,-87.349,n
+Wrigley Railroad Station|KY,Morgan,38.033,-83.271,x
+Wrigley Ranch|CA,Los Angeles,33.386,-118.452,
+Wrigley Reservoir|CA,Los Angeles,33.354,-118.352,l
+Wrigley Reservoir 104-026 Dam|CA,Los Angeles,33.353,-118.351,d
+Wrigley School|KY,Morgan,38.018,-83.259,sx;TN,Hickman,35.908,-87.358,s
+Wrigley Springs Dam|UT,Sanpete,39.090,-111.299,d
+Wrigley Springs Reservoir|UT,Sanpete,39.091,-111.300,l
+Wringer Lake|MN,Cook,47.677,-90.920,l
+Wrinkle Cemetery|MO,Pulaski,37.718,-92.387,g
+Wrinkle Cove Day Use Area|CA,Calaveras,38.176,-120.812,p
+Wrinkle Point|MA,Barnstable,41.656,-70.188,
+Wrist Point|TX,Hunt,32.877,-96.002,
+Wriston Cemetery|WV,Fayette,37.973,-81.290,g;WV,Fayette,37.975,-81.256,g;WV,Fayette,37.975,-81.280,g
+Wriston Knob|WV,Raleigh,37.911,-81.453,m
+Wriston Knob Lookout Tower|WV,Raleigh,37.911,-81.453,
+Wriston Quad|RI,Providence,41.824,-71.400,p
+Writers House|PA,Lancaster,40.047,-76.318,
+Writers Vista Park|CO,Arapahoe,39.573,-105.012,p
+Writing Center|VA,Norfolk (city),36.887,-76.311,
+Writing Rock Cemetery|ND,Divide,48.821,-103.846,g
+Writing Rock Church|ND,Divide,48.821,-103.847,c
+Writing Rock Park|ND,Divide,48.781,-103.859,p
+Wrockloff Mine|CO,Teller,38.738,-105.135,n
+Wroe-Bustin House|TX,Travis,30.272,-97.756,
+Wrong Cove|AZ,Mohave,35.613,-114.652,b
+Wrong Creek Guard Station|MT,Teton,47.881,-112.932,
+Wrong Lake|MT,Park,45.137,-109.964,l
+Wrong Mountain|AZ,Pima,32.113,-110.520,m
+Wronk Cemetery|WV,Wayne,38.211,-82.512,g
+Wroten Island|MD,Dorchester,38.326,-76.185,i
+Wroten Island Airport|MD,Dorchester,38.323,-76.197,ax
+Wroten Reservoir 1|OR,Malheur,42.900,-117.090,l
+Wroten Reservoir 2|OR,Malheur,42.866,-117.098,l
+Wroten and Carraway Cemetery|MS,Amite,31.330,-90.745,g
+Wroth Point|MD,Cecil,39.432,-75.994,
+Wroughton Dam|NE,Nuckolls,40.267,-98.089,d
+Wroughton Reservoir|NE,Nuckolls,40.268,-98.089,l
+Wrucke Cemetery|WI,Dodge,43.445,-88.664,g
+Wrye Peak|NM,Socorro,33.977,-106.331,m
+Wrye Ranch|NM,Socorro,33.983,-106.348,

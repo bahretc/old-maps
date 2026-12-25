@@ -1,0 +1,438 @@
+Key|IA,Bremer,42.658,-92.180,;TN,White,36.055,-85.462,
+Key Acres Dam|TN,White,35.968,-85.352,d
+Key Acres Lake|TN,White,35.967,-85.350,l
+Key Allegro|TX,Aransas,28.039,-97.028,i
+Key Allegro Isle Marina|TX,Aransas,28.043,-97.031,
+Key Bay|SC,Charleston,33.021,-79.457,b
+Key Biscayne|FL,Miami-Dade,25.698,-80.161,i
+Key Biscayne Chamber of Commerce|FL,Miami-Dade,25.691,-80.166,
+Key Biscayne Community School|FL,Miami-Dade,25.690,-80.167,s
+Key Biscayne Galleria|FL,Miami-Dade,25.685,-80.161,
+Key Biscayne K - 8 Center|FL,Miami-Dade,25.691,-80.167,s
+Key Biscayne Library|FL,Miami-Dade,25.696,-80.163,
+Key Biscayne Police Department|FL,Miami-Dade,25.691,-80.165,
+Key Biscayne Presbyterian Preschool|FL,Miami-Dade,25.697,-80.170,s
+Key Biscayne Shopping Center|FL,Miami-Dade,25.680,-80.189,
+Key Biscayne Yacht Club|FL,Miami-Dade,25.699,-80.169,
+Key Bridge|SC,McCormick,33.795,-82.144,r
+Key Bridge Hunt Camp|SC,McCormick,33.817,-82.151,
+Key Cabin Tank|TX,Brewster,29.729,-103.074,l
+Key Camp|AL,Walker,33.693,-87.251,
+Key Cave National Wildlife Refuge|AL,Lauderdale,34.755,-87.787,p
+Key Cemetery|AL,Lauderdale,34.751,-87.777,g;AL,Marion,34.151,-88.006,g;AL,Morgan,34.368,-86.815,g;AL,Morgan,34.390,-86.849,g;AL,Russell,32.371,-85.194,g;AL,Walker,33.721,-87.422,g;AR,Benton,36.300,-94.019,g;GA,Putnam,33.202,-83.435,g;KY,Hopkins,37.447,-87.598,g;LA,Natchitoches,31.437,-93.097,g;OH,Belmont,39.976,-80.874,g;OR,Umatilla,45.797,-118.446,g;TN,Anderson,36.034,-84.265,g;TN,Bedford,35.427,-86.329,g;TN,Clay,36.588,-85.452,g;TN,Henry,36.223,-88.258,g
+Key Center Library|WA,Pierce,47.338,-122.747,
+Key Center School|VA,Fairfax,38.780,-77.161,s
+Key Centre Shopping Center|GA,Richmond,33.506,-82.017,
+Key Church|TN,Sumner,36.390,-86.454,c
+Key Claims|NM,San Miguel,35.728,-104.447,n
+Key Colony Beach Police Department|FL,Monroe,24.721,-81.018,
+Key Colony Beach Shopping Center|FL,Monroe,24.759,-80.956,
+Key East and West Pit Mine|WA,Ferry,48.711,-118.556,n
+Key Elementary School|DC,District of Columbia,38.927,-77.101,s;GA,Muscogee,32.410,-84.968,s;MS,Hinds,32.268,-90.226,s;OK,Tulsa,36.081,-95.912,s;PA,Philadelphia,39.921,-75.161,s;TX,Tarrant,32.688,-97.153,s
+Key Estero Island Shops|FL,Lee,26.435,-81.936,
+Key Field|MS,Lauderdale,32.334,-88.746,a
+Key Flower Mine|NV,Nye,38.885,-117.738,n
+Key Ford|TN,Fentress,36.338,-84.805,
+Key Group Mine|CO,Dolores,37.693,-108.030,n
+Key Heights Baptist Church|TX,Ochiltree,36.398,-100.817,c
+Key Hill Church|AL,Walker,33.720,-87.422,c
+Key House|DC,District of Columbia,38.905,-77.069,x
+Key Iron Bank|MO,Crawford,37.808,-91.348,n
+Key Lake|TX,Red River,33.449,-94.825,l;WI,Oconto,45.269,-88.507,l
+Key Lake Dam|TX,Red River,33.447,-94.827,d
+Key Largo|FL,Monroe,25.180,-80.366,i
+Key Largo Anglers Club Pier Light|FL,Miami-Dade,25.310,-80.300,
+Key Largo Baptist Church|FL,Monroe,25.173,-80.375,c
+Key Largo Baptist Temple|FL,Monroe,25.099,-80.441,c
+Key Largo Beacon Number 22|FL,Monroe,25.146,-80.353,
+Key Largo Beacon Number 29|FL,Monroe,25.231,-80.289,
+Key Largo Beacon Number 33|FL,Monroe,25.136,-80.335,
+Key Largo Christian Academy|FL,Monroe,25.083,-80.457,s
+Key Largo Club|FL,Monroe,25.311,-80.296,
+Key Largo Convention Center|FL,Monroe,25.153,-80.388,
+Key Largo Hammocks Botanical State Park|FL,Monroe,25.281,-80.297,p
+Key Largo Marina|FL,Monroe,25.236,-80.433,u
+Key Largo National Marine Sanctuary|FL,Monroe,25.157,-80.244,p
+Key Largo School|FL,Monroe,25.152,-80.388,s
+Key Largo Volunteer Ambulance Corps|FL,Monroe,25.084,-80.452,
+Key Largo Volunteer Fire Department|FL,Monroe,25.135,-80.406,
+Key Largo Volunteer Fire Rescue Station 24|FL,Monroe,25.090,-80.445,
+Key Largo Volunteer Fire Rescue Station 25|FL,Monroe,25.173,-80.373,
+Key Lois|FL,Monroe,24.613,-81.473,i
+Key McLaughlin|FL,Monroe,25.518,-81.143,i
+Key Middle School|TX,Harris,29.813,-95.330,s;VA,Fairfax,38.780,-77.162,s
+Key Mine|AZ,Mohave,34.523,-113.373,n;CO,Park,39.270,-106.148,n;NM,Socorro,34.098,-107.190,n;NV,Elko,40.518,-116.010,n;WY,Campbell,43.503,-105.678,n
+Key Mountain|AR,Scott,34.796,-94.118,m
+Key Park|MN,Blue Earth,44.169,-93.975,p
+Key Peninsula|WA,Pierce,47.291,-122.775,
+Key Peninsula Middle School|WA,Pierce,47.307,-122.758,s
+Key Pittman Wildlife Management Area|NV,Lincoln,37.535,-115.223,p
+Key Plantation|AL,Lauderdale,34.756,-87.775,x
+Key Plaza|FL,Monroe,24.552,-81.769,
+Key Plaza Shopping Center|FL,Miami-Dade,25.674,-80.186,
+Key Point|FL,Charlotte,26.796,-82.063,
+Key Pond|FL,Putnam,29.529,-81.976,l
+Key Ranch|MT,Lewis and Clark,47.464,-112.453,;NM,De Baca,34.066,-104.577,;NM,De Baca,34.135,-104.592,
+Key Reed Gap|TN,Cumberland,35.798,-84.974,w
+Key Ridge Elementary School|OH,Belmont,39.987,-80.841,s
+Key Route Basin|CA,Alameda,37.816,-122.325,u
+Key School|GA,Fulton,33.733,-84.388,s;IL,Cook,41.890,-87.766,s;MD,Anne Arundel,38.930,-76.496,s;MI,Oakland,42.463,-83.177,s;SC,Marlboro,34.421,-79.561,sx;SC,Marlboro,34.441,-79.627,sx;WI,Barron,45.245,-91.880,sx
+Key Stadium|IN,Marion,39.710,-86.131,
+Key Station|TN,Johnson,36.378,-81.760,
+Key Store|AR,Phillips,34.418,-90.786,x
+Key Street Commercial Park|AL,Mobile,30.664,-88.128,
+Key Tank|NM,Otero,32.123,-105.824,l;NM,Otero,32.754,-105.378,l
+Key Tower|OH,Cuyahoga,41.501,-81.694,
+Key Way Airport|WA,Skamania,45.720,-121.886,a
+Key West|FL,Monroe,24.555,-81.791,i;MN,Polk,47.935,-96.783,x;OK,Lincoln,35.706,-96.627,
+Key West Baptist Temple|FL,Monroe,24.557,-81.804,c
+Key West Bight|FL,Monroe,24.563,-81.801,b
+Key West Cemetery|FL,Monroe,24.556,-81.795,g;KS,Coffey,38.405,-95.757,g;OK,Lincoln,35.705,-96.627,g
+Key West Corporation Industrial Center Park|MD,Montgomery,39.103,-77.192,
+Key West Country Club|FL,Monroe,24.575,-81.743,
+Key West Fire Department|IA,Dubuque,42.447,-90.682,
+Key West Fire Department Central Station|FL,Monroe,24.558,-81.787,
+Key West Fire Department Station 2|FL,Monroe,24.554,-81.801,
+Key West Fire Department Station 3|FL,Monroe,24.562,-81.765,
+Key West High School|FL,Monroe,24.555,-81.777,s
+Key West International Airport|FL,Monroe,24.553,-81.755,a
+Key West International Airport Fire Department|FL,Monroe,24.554,-81.756,
+Key West Mine|NV,Clark,36.619,-114.166,n
+Key West National Wildlife Refuge|FL,Monroe,24.559,-81.991,p
+Key West Naval Air Station/Boca Chica Field|FL,Monroe,24.580,-81.690,a
+Key West Police Department|FL,Monroe,24.558,-81.787,
+Key West Police Department Poinciana Substation|FL,Monroe,24.566,-81.759,
+Key West Police Department Substation|FL,Monroe,24.555,-81.800,
+Key West Research Center Industrial Park|MD,Montgomery,39.087,-77.196,
+Key West Skill Center|FL,Monroe,24.550,-81.804,s
+Key Who|FL,Monroe,24.683,-81.449,i
+Key and Anderson Iron Mine|MO,Crawford,37.815,-91.344,n
+Key and Seal Club|NJ,Mercer,40.349,-74.649,x
+Key to Faith Ministries|NY,Nassau,40.735,-73.445,c
+KeySpan Park|NY,Kings,40.574,-73.984,p
+Keya Paha County Fair Grounds|NE,Keya Paha,42.824,-99.749,
+Keya Paha County Fairground|NE,Keya Paha,42.864,-100.074,
+Keya Paha County High School|NE,Keya Paha,42.824,-99.749,s
+Keya Paha County Library|NE,Keya Paha,42.824,-99.749,
+Keya Paha County Sheriff's Office|NE,Keya Paha,42.825,-99.747,
+Keya Paha County Sheriffs Office|NE,Keya Paha,42.824,-99.749,
+Keya Paha Historical Society|NE,Keya Paha,42.824,-99.749,
+Keyboard Kids Preschool|NJ,Middlesex,40.451,-74.504,s
+Keyboard Pond|CT,Middlesex,41.380,-72.440,l
+Keyes Branch Mine Dam|MO,Washington,37.963,-90.752,d
+Keyes Branch Mine Tailings Pond|MO,Washington,37.964,-90.756,l
+Keyes Branch Stanislaus County Free Library|CA,Stanislaus,37.552,-120.910,
+Keyes Cemetery|IN,Miami,40.686,-85.996,g;IN,Warren,40.414,-87.350,g;OK,Washington,36.626,-95.898,g;TX,Tarrant,32.608,-97.522,g
+Keyes Chapel School|TN,Bedford,35.635,-86.480,sx
+Keyes Dam|AL,Calhoun,33.863,-85.857,d
+Keyes Elementary School|CA,Stanislaus,37.552,-120.909,s;OK,Cimarron,36.809,-102.256,s;TX,Dallas,32.830,-96.945,s
+Keyes Emergency Medical Services|OK,Cimarron,36.809,-102.252,
+Keyes Ferry|WV,Jefferson,39.288,-77.789,x
+Keyes Field|MD,Baltimore (city),39.367,-76.538,p
+Keyes Fire Department|OK,Cimarron,36.809,-102.252,
+Keyes Fire Protection District|CA,Stanislaus,37.553,-120.911,
+Keyes Ford|WV,Jefferson,39.288,-77.789,
+Keyes Helium Plant|OK,Cimarron,36.847,-102.192,
+Keyes Lake|AL,Calhoun,33.863,-85.857,l;MN,Otter Tail,46.694,-95.675,l;WI,Florence,45.899,-88.306,l;WI,Taylor,45.216,-90.510,l
+Keyes Lead Diggings|MO,Washington,37.962,-90.742,n
+Keyes Memorial Beach|MA,Barnstable,41.635,-70.291,e
+Keyes Mine|CA,Kern,35.630,-118.515,n;NV,Storey,39.313,-119.628,n
+Keyes Mountain|OR,Wheeler,44.594,-120.038,m;VT,Windsor,43.486,-72.573,m
+Keyes North Building|MA,Middlesex,42.342,-71.196,
+Keyes Park|MN,Anoka,45.051,-93.238,p
+Keyes Peak|CA,Tuolumne,38.140,-119.592,m
+Keyes Point|TN,Lauderdale,35.720,-89.918,
+Keyes Point Landing|TN,Lauderdale,35.721,-89.914,
+Keyes Police Department|OK,Cimarron,36.809,-102.252,
+Keyes Pond|MA,Middlesex,42.614,-71.464,l;ME,Oxford,44.143,-70.820,l
+Keyes Public Schools|OK,Cimarron,36.809,-102.256,s
+Keyes Ranch Airport|TX,Hays,30.288,-98.173,a
+Keyes School|CA,San Luis Obispo,35.732,-120.548,sx;MO,Miller,38.153,-92.399,sx;TX,Dallas,32.830,-96.944,s
+Keyes South Building|MA,Middlesex,42.342,-71.196,
+Keyes Swamp|MA,Franklin,42.467,-72.751,q
+Keyes' Ferry|MO,Marion,39.929,-91.426,
+Keyesport Access Area|IL,Clinton,38.733,-89.273,p
+Keyesport Cemetery|IL,Clinton,38.737,-89.276,g
+Keyesport Fire Protection District|IL,Bond,38.743,-89.273,
+Keyesport Marina|IL,Clinton,38.738,-89.274,
+Keyesport Pit|IL,Bond,38.746,-89.381,n
+Keyger Mountain|MO,Douglas,36.992,-92.851,m
+Keyho School|KY,Harrison,38.406,-84.317,sx
+Keyhole Airport|WY,Crook,44.349,-104.812,a
+Keyhole Dam|AZ,Mohave,36.207,-113.287,d;WY,Crook,44.382,-104.775,d;WY,Crook,44.382,-104.778,d
+Keyhole Ranch|WY,Crook,44.415,-104.749,
+Keyhole Reservoir|WY,Crook,44.357,-104.841,l
+Keyhole Windmill|NM,Eddy,32.177,-103.783,
+Keymar Airpark|MD,Carroll,39.620,-77.228,a
+Keynot Peak|CA,Inyo,36.708,-117.962,m
+Keynote Mine|MT,Madison,45.533,-112.199,n
+Keyport Bible Church|WA,Kitsap,47.702,-122.624,c
+Keyport Central Elementary School|NJ,Monmouth,40.430,-74.197,s
+Keyport Fire Department Keyport Engine Company / Keyport Hook and Ladder|NJ,Monmouth,40.438,-74.200,
+Keyport Fire Department Station 22 - 1 Eagle Hose Company|NJ,Monmouth,40.434,-74.210,
+Keyport Fire Department Station 22 - 3 Fire Patrol|NJ,Monmouth,40.439,-74.194,
+Keyport Fire Department Station 22 - 5 Liberty Hose Company 3|NJ,Monmouth,40.427,-74.196,
+Keyport Fire Department Station 22 - 6 Lincoln Hose Company 1|NJ,Monmouth,40.438,-74.194,
+Keyport Fire Department Station 22 - 7 Raritan Hose Company|NJ,Monmouth,40.434,-74.198,
+Keyport First Aid Squad|NJ,Monmouth,40.431,-74.196,
+Keyport Free Public Library|NJ,Monmouth,40.436,-74.201,
+Keyport Grammar School|NJ,Monmouth,40.434,-74.199,sx
+Keyport Harbor|NJ,Monmouth,40.445,-74.199,b
+Keyport High School|NJ,Monmouth,40.429,-74.196,s
+Keyport Lagoon|WA,Kitsap,47.696,-122.621,b
+Keyport Police Department|NJ,Monmouth,40.437,-74.204,
+Keyport Yacht Club|NJ,Monmouth,40.439,-74.198,
+Keyrock Church|WV,Wyoming,37.636,-81.516,c
+Keys Brothers Ranch|MT,Park,45.828,-110.564,
+Keys Camp|TX,Liberty,30.094,-94.542,
+Keys Cemetery|AL,Lawrence,34.468,-87.120,g;IL,Logan,40.143,-89.174,g;MS,Itawamba,34.202,-88.464,g;OH,Lawrence,38.518,-82.554,g;OK,Craig,36.714,-95.184,g;WV,Doddridge,39.319,-80.649,g
+Keys Chapel|MS,Kemper,32.629,-88.486,c
+Keys Chapel United Methodist Church|TN,Henderson,35.641,-88.393,c
+Keys Church|MS,Itawamba,34.201,-88.464,c
+Keys Creek Fishing Access|CA,Marin,38.232,-122.915,
+Keys Creek Summit|OR,Wheeler,44.553,-120.043,w
+Keys Dam Lower|CA,San Bernardino,34.333,-116.168,d
+Keys Dam Upper|CA,San Bernardino,34.200,-116.168,d
+Keys Deadening|MS,Sunflower,33.717,-90.553,
+Keys Elementary School|OK,Cherokee,35.797,-94.964,s
+Keys Emergency Medical Services|FL,Monroe,24.669,-81.359,
+Keys Ferry Acres Lake Dam|WV,Jefferson,39.288,-77.783,d
+Keys Fire Department Station 1|OK,Cherokee,35.794,-94.961,
+Keys Fire Department Station 2|OK,Cherokee,35.737,-94.983,
+Keys Gap|AR,Newton,35.974,-93.275,w;VA,Loudoun,39.262,-77.762,w
+Keys Gap Lean-to|WV,Jefferson,39.260,-77.765,
+Keys Gate Charter School|FL,Miami-Dade,25.451,-80.435,s
+Keys Gate Golf and Country Club|FL,Palm Beach,26.580,-80.141,
+Keys Golf Course|OH,Erie,41.401,-82.639,
+Keys Grace Academy|MI,Oakland,42.493,-83.114,s
+Keys Grove Church|GA,Burke,33.196,-82.244,c
+Keys High School|OK,Cherokee,35.790,-94.966,s
+Keys Lake|CA,San Bernardino,34.333,-116.168,l;LA,Livingston,30.355,-90.874,l;MS,Covington,31.658,-89.480,l;NE,Sheridan,42.418,-102.157,l
+Keys Learning Center|TX,Tarrant,32.822,-97.135,s
+Keys Memorial Church of God|RI,Newport,41.491,-71.313,c
+Keys Mill Dam|VA,Buena Vista (city),37.727,-79.369,d
+Keys Mission Church|OK,Cherokee,35.812,-94.977,c
+Keys Mountain|CA,Fresno,36.951,-119.484,m;OR,Wheeler,44.750,-120.051,m
+Keys Park|IL,Perry,38.013,-89.238,p
+Keys Pond|GA,Burke,33.186,-82.235,l
+Keys Pond Dam|GA,Burke,33.186,-82.235,d
+Keys Railroad Station|FL,Miami-Dade,25.627,-80.342,
+Keys Ranch|CA,San Bernardino,34.046,-116.169,;MT,Park,45.954,-110.516,;NE,Cherry,42.129,-100.365,
+Keys Reservoir|OR,Wheeler,44.726,-120.002,l
+Keys School|CA,Santa Clara,37.431,-122.127,s;OH,Pickaway,39.620,-83.087,sx;WV,Doddridge,39.321,-80.646,sx
+Keys Store|GA,Jasper,33.352,-83.830,x
+Keys Valley Church|TX,Bell,31.055,-97.516,c
+Keys View|CA,Riverside,33.927,-116.187,m
+Keys to Life Apostolic Church|MN,Mower,43.662,-92.972,c
+Keys to the Kingdom Christian School|MA,Plymouth,42.086,-71.019,s
+Keysa Airport|NY,Wyoming,42.597,-78.340,a
+Keysacker Cemetery|IN,Crawford,38.244,-86.538,g
+Keyser Airport|KS,Wabaunsee,39.163,-96.096,ax
+Keyser Brown Lake|MT,Carbon,45.088,-109.532,l
+Keyser Cemetery|TX,Mason,30.625,-98.982,g
+Keyser Church of the Brethren|WV,Mineral,39.437,-78.979,c
+Keyser Creek School|MT,Stillwater,45.783,-109.275,sx
+Keyser Dam|VT,Orange,43.952,-72.435,d
+Keyser Divide Trail|CO,Grand,39.871,-106.016,t
+Keyser Elementary School|OH,Lucas,41.640,-83.633,s
+Keyser Emergency Medical Services 1|WV,Mineral,39.436,-78.979,
+Keyser Headstart|WV,Mineral,39.443,-78.982,s
+Keyser Heights|KY,Pike,37.520,-82.573,
+Keyser High School|WV,Mineral,39.400,-79.021,s
+Keyser Hill|NH,Sullivan,43.386,-72.074,m
+Keyser Industrial Park|PA,Lackawanna,41.436,-75.680,
+Keyser McCoole Bridge|WV,Mineral,39.445,-78.973,r
+Keyser Mountain|VA,Rappahannock,38.736,-78.240,m
+Keyser Oak Shopping Center|PA,Lackawanna,41.444,-75.668,
+Keyser Path|VA,Page,38.775,-78.436,t
+Keyser Point|CT,Fairfield,41.071,-73.412,;MD,Worcester,38.369,-75.117,
+Keyser Police Department|WV,Mineral,39.441,-78.975,
+Keyser Pond|NH,Merrimack,43.179,-71.763,l;VT,Orange,43.950,-72.436,l
+Keyser Pond Campground|NH,Merrimack,43.179,-71.759,
+Keyser Presbyterian Church|WV,Mineral,39.436,-78.982,c
+Keyser Primary / Middle School|WV,Mineral,39.427,-78.989,s
+Keyser Railroad Station|KY,Pike,37.520,-82.573,x
+Keyser Reservoir|OR,Klamath,42.192,-121.551,l;WV,Mineral,39.389,-78.981,l
+Keyser Volunteer Fire Department Station 1|WV,Mineral,39.442,-78.981,
+Keyser Volunteer Fire Department Station 2|WV,Mineral,39.429,-78.996,
+Keyser-Mineral County Public Library|WV,Mineral,39.441,-78.974,
+Keyserkill Cemetery|NY,Schoharie,42.482,-74.349,g
+Keysor School|MO,St. Louis,38.592,-90.417,s
+Keyster Cemetery|WV,Gilmer,38.921,-80.879,g
+Keystone|IA,Benton,41.998,-92.199,x;KS,Dickinson,39.114,-97.297,x;NM,Sierra,33.474,-107.746,n
+Keystone - Lemoyne Fire and Rescue|NE,Keith,41.259,-101.696,
+Keystone Academy|IA,Scott,41.562,-90.587,s;NV,Clark,35.809,-115.624,s
+Keystone Airpark|FL,Clay,29.840,-82.045,a
+Keystone Airport|PA,Somerset,39.773,-79.211,a
+Keystone Ambulance Service|PA,Luzerne,41.268,-75.908,;SD,Pennington,43.902,-103.416,
+Keystone Anglers Club Lake|IL,Fulton,40.661,-90.197,l
+Keystone Anglers Club Lake Dam|IL,Fulton,40.663,-90.195,d
+Keystone Army Air Field|FL,Bradford,29.844,-82.051,x
+Keystone Assembly of God Church|CA,Los Angeles,33.829,-118.281,c
+Keystone At The Crossing Business Park|IN,Marion,39.919,-86.109,
+Keystone Baptist Church|IL,Cook,41.884,-87.727,c;NE,Adams,40.581,-98.408,c;TX,Tarrant,32.731,-97.248,c;WV,McDowell,37.415,-81.444,c;WV,McDowell,37.415,-81.447,c
+Keystone Bay|MI,Keweenaw,47.402,-87.749,b
+Keystone Beach|FL,Clay,29.780,-82.030,p
+Keystone Bible Chapel|NE,Douglas,41.286,-96.035,c
+Keystone Bridge|IA,Clayton,42.855,-91.404,r
+Keystone Camp|NC,Transylvania,35.227,-82.752,;OK,Pawnee,36.163,-96.416,;PA,Union,41.059,-77.077,x
+Keystone Cemetery|CA,Yuba,39.400,-121.226,g;IA,Benton,41.994,-92.218,g;KS,Dickinson,39.119,-97.292,g;KS,Logan,38.744,-100.869,g;OH,Jackson,39.014,-82.460,g
+Keystone Center|PA,Delaware,39.866,-75.361,
+Keystone Christian Academy|NE,Madison,42.031,-97.418,s;VA,Clarke,39.176,-78.064,s
+Keystone Christian Church|FL,Bradford,29.767,-82.053,c
+Keystone Church|FL,Hillsborough,28.099,-82.593,c;FL,Hillsborough,28.129,-82.566,c;FL,Hillsborough,28.142,-82.645,c;IN,Marion,39.874,-86.121,c;KS,Logan,38.743,-100.868,cx;MO,Clark,40.348,-91.550,cx;MO,Stone,36.762,-93.339,c;WI,Chippewa,45.171,-91.282,c
+Keystone Church of Hazelwood|PA,Allegheny,40.412,-79.942,c
+Keystone City Cemetery|IL,Madison,38.704,-89.772,g
+Keystone City Hall|IA,Benton,41.999,-92.198,;SD,Pennington,43.901,-103.411,
+Keystone College|PA,Lackawanna,41.559,-75.774,s
+Keystone Colliery|PA,Luzerne,41.278,-75.797,;PA,Luzerne,41.278,-75.798,nx
+Keystone Commons Residence Hall|PA,Lackawanna,41.559,-75.780,
+Keystone Community Center|FL,Miami-Dade,25.896,-80.161,
+Keystone Community Church|MI,Kent,42.953,-85.541,c;MI,Washtenaw,42.176,-83.796,c
+Keystone Congregational Church|WA,King,47.664,-122.331,c
+Keystone Corners|WA,Spokane,47.932,-117.521,
+Keystone Dairy|NY,St. Lawrence,44.774,-75.300,
+Keystone Dam|CO,Huerfano,37.824,-104.540,d;OK,Tulsa,36.149,-96.254,d;OK,Tulsa,36.150,-96.254,d;PA,Westmoreland,40.375,-79.391,d;WY,Carbon,41.343,-106.359,d
+Keystone Diversion Dam|NE,Keith,41.212,-101.636,d
+Keystone Drift Fence|MT,Beaverhead,44.831,-113.045,
+Keystone Dump|NV,White Pine,39.274,-114.978,
+Keystone Elementary School|IA,Benton,42.003,-92.199,s;OK,Tulsa,36.129,-96.257,s;PA,Clarion,41.238,-79.540,s;TN,Shelby,35.243,-89.953,s;TN,Washington,36.320,-82.338,s;WV,McDowell,37.413,-81.451,sx
+Keystone Estates|PA,Bucks,40.123,-74.938,
+Keystone Extension Mine|AZ,Mohave,35.340,-113.619,n
+Keystone Family Practice Center|IA,Benton,42.002,-92.198,h
+Keystone Farms Airport|LA,Grant,31.484,-92.662,a
+Keystone Field House|PA,Berks,40.509,-75.778,
+Keystone Fire Company Rehrersburg Station 27|PA,Berks,40.458,-76.246,
+Keystone Fire Department|IA,Benton,41.999,-92.198,
+Keystone Fire Department Station 2|OK,Tulsa,36.139,-96.292,
+Keystone Fire Department Station 3|OK,Tulsa,36.105,-96.244,
+Keystone First Responders|IA,Benton,41.998,-92.196,
+Keystone Gallery|KS,Logan,38.743,-100.869,
+Keystone Gap|CA,Sierra,39.537,-120.665,w
+Keystone Golf and Country Club|FL,Palm Beach,26.619,-80.215,
+Keystone Guard Station|WY,Albany,41.169,-106.275,
+Keystone Hall|PA,Berks,40.509,-75.779,;PA,Washington,40.064,-79.884,
+Keystone Harbor|WA,Island,48.158,-122.673,b
+Keystone Harbor Club Marina|FL,Miami-Dade,25.898,-80.160,u
+Keystone Hatcheries|IL,McHenry,42.493,-88.337,
+Keystone Heights Cemetery|FL,Clay,29.793,-82.045,g
+Keystone Heights Church of God|FL,Clay,29.802,-82.015,c
+Keystone Heights Clay Electric Substation|FL,Putnam,29.382,-81.515,
+Keystone Heights Electric Substation|FL,Alachua,29.604,-82.213,
+Keystone Heights Electrical Substation|FL,Alachua,29.569,-82.472,
+Keystone Heights Elementary School|FL,Clay,29.779,-82.037,s
+Keystone Heights High School Stadium|FL,Clay,29.781,-82.042,p
+Keystone Heights Junior - Senior High School|FL,Clay,29.779,-82.042,s
+Keystone Heights Junior/Senior High School|FL,Clay,29.780,-82.038,sx
+Keystone Heights Middle School|FL,Clay,29.780,-82.042,s
+Keystone Heights Municipal Building|FL,Clay,29.781,-82.031,
+Keystone Heights Public Library|FL,Clay,29.780,-82.030,
+Keystone Helicopter Corp/Toll Brothers Airport|PA,Montgomery,40.175,-75.155,ax
+Keystone High School|OH,Lorain,41.239,-82.117,s
+Keystone Hill|NV,White Pine,39.278,-114.968,m
+Keystone Hook and Ladder Company 1 Station 31|PA,Lebanon,40.374,-76.304,
+Keystone Industrial Park|IN,Marion,39.749,-86.118,;PA,Bucks,40.118,-74.884,;PA,Lackawanna,41.435,-75.605,
+Keystone Job Corp Center|PA,Luzerne,41.006,-75.986,
+Keystone Junior-Senior High School|PA,Clarion,41.232,-79.531,s
+Keystone Lake|AL,Russell,32.417,-84.998,l;FL,Clay,29.782,-82.034,l;FL,Hillsborough,28.133,-82.590,l;OK,Pawnee,36.190,-96.360,l;PA,Armstrong,40.751,-79.288,l;PA,Westmoreland,40.374,-79.383,l
+Keystone Landfill|PA,Adams,39.725,-77.037,
+Keystone Landing State Forest Campground|MI,Crawford,44.665,-84.627,
+Keystone Learning Services School|KS,Jefferson,39.230,-95.462,s
+Keystone Lock and Dam|LA,St. Martin,30.071,-91.829,d
+Keystone Lode Mine|SD,Custer,43.744,-103.703,n
+Keystone Log Pond|OR,Douglas,42.950,-123.304,lx
+Keystone Meadows|CA,Trinity,40.930,-123.166,
+Keystone Methodist Episcopal Church|WV,McDowell,37.413,-81.451,c
+Keystone Middle School|OH,Lorain,41.239,-82.115,s
+Keystone Mill|NV,Clark,35.802,-115.606,x;NV,Lander,39.505,-117.080,x
+Keystone Mine|AZ,Cochise,32.093,-110.059,n;AZ,Mohave,35.376,-114.153,n;AZ,Yavapai,34.051,-112.578,n;AZ,Yuma,33.044,-114.019,n;CA,Amador,38.418,-120.823,n;CA,Calaveras,37.984,-120.648,n;CA,Calaveras,38.087,-120.569,n;CA,Placer,39.051,-120.834,n;CA,San Luis Obispo,35.660,-121.076,n;CA,Sierra,39.554,-120.671,n;CO,Boulder,39.989,-105.367,n;CO,Custer,38.165,-105.434,n;CO,El Paso,38.868,-104.784,n;CO,Gilpin,39.811,-105.522,n;CO,Gunnison,38.869,-107.039,n;CO,Routt,40.300,-106.963,n;CO,Saguache,38.313,-106.144,n;CO,San Miguel,37.987,-108.929,n;CO,Summit,39.549,-105.906,n;ID,Custer,44.445,-114.333,n;MT,Deer Lodge,46.193,-113.066,n;MT,Lincoln,48.731,-115.880,n;MT,Madison,45.699,-112.319,n;MT,Madison,45.699,-112.323,n;MT,Mineral,47.273,-114.929,n;NV,Clark,35.834,-115.519,n;NV,Esmeralda,38.067,-117.257,n;NV,Eureka,39.924,-116.551,n;NV,Lander,39.508,-117.003,n;NV,Nye,38.446,-116.386,n;NV,Pershing,40.843,-118.118,n;NV,White Pine,39.220,-115.478,n;NV,White Pine,39.276,-114.966,n;OK,Coal,34.521,-96.265,n;OR,Baker,44.781,-117.309,n;OR,Grant,44.548,-118.703,n;PA,Clarion,41.006,-79.476,nx;SD,Pennington,43.899,-103.420,n;WA,Stevens,48.198,-117.906,n;WA,Stevens,48.320,-117.662,n;WA,Stevens,48.882,-117.530,n;WY,Albany,41.121,-106.229,n;WY,Albany,41.168,-106.160,n;WY,Albany,41.169,-106.262,n
+Keystone Mine and Fluorite Floatation Mill|KY,Crittenden,37.321,-88.170,n
+Keystone Montessori School|AZ,Maricopa,33.296,-112.061,s
+Keystone Mountain|CA,Sierra,39.540,-120.673,m;CO,Summit,39.559,-105.910,m;ID,Custer,44.432,-114.345,m;MT,Lincoln,48.708,-115.934,m
+Keystone Nevada Mine|NV,Washoe,39.663,-119.429,n
+Keystone Newport News Youth Center|VA,Newport News (city),37.205,-76.584,
+Keystone Number 2 Mine|NM,Colfax,36.630,-105.209,n
+Keystone Number 20 Mine|MT,Beaverhead,45.757,-112.938,n
+Keystone Nurse Care Center|IA,Benton,42.003,-92.198,h
+Keystone Oaks High School|PA,Allegheny,40.395,-80.037,s
+Keystone Oaks High School Library|PA,Allegheny,40.395,-80.037,
+Keystone Oaks Middle School|PA,Allegheny,40.389,-80.034,
+Keystone Oaks Middle School Library|PA,Allegheny,40.389,-80.034,
+Keystone Park|FL,Hillsborough,28.133,-82.576,p;IA,Cass,41.438,-94.764,p;IL,Cook,41.888,-87.822,p;IL,Cook,41.911,-87.727,p;IL,Cook,42.009,-87.730,p;MT,Hill,48.551,-109.667,p;NE,Douglas,41.299,-96.033,p;NJ,Middlesex,40.415,-74.362,p;PA,Northampton,40.724,-75.397,p
+Keystone Park Airport|PA,Cameron,41.508,-78.246,ax
+Keystone Park Dam|PA,Westmoreland,40.375,-79.390,d
+Keystone Peak|AZ,Pima,31.877,-111.215,m;MT,Mineral,47.294,-114.908,m
+Keystone Pilot Mine|CA,San Diego,33.085,-116.606,n
+Keystone Plaza Shopping Center|TX,Harris,29.816,-95.461,
+Keystone Pocket|TN,Lake,36.386,-89.447,b
+Keystone Point|MI,Keweenaw,47.393,-87.772,;WA,Chelan,47.636,-120.281,m
+Keystone Point Marina|FL,Miami-Dade,25.898,-80.159,
+Keystone Point Park|FL,Miami-Dade,25.897,-80.160,p
+Keystone Point Shopping Center|FL,Miami-Dade,25.806,-80.293,
+Keystone Police Department|SD,Pennington,43.896,-103.420,;WV,McDowell,37.415,-81.451,
+Keystone Pond|MI,Grand Traverse,44.691,-85.626,l
+Keystone Pond-Lake Ogallala|NE,Keith,41.211,-101.635,l
+Keystone Presbyterian Church|FL,Bradford,29.775,-82.052,c;TN,Washington,36.320,-82.339,c
+Keystone Prospect|NM,Rio Arriba,36.621,-106.111,n
+Keystone Public School|NE,Keith,41.220,-101.587,s
+Keystone Quality Transport|PA,Delaware,39.909,-75.332,
+Keystone Quarries|WV,Jefferson,39.285,-77.795,n
+Keystone Quarry|PA,Lackawanna,41.428,-75.594,n;PA,Luzerne,41.281,-75.805,n;SC,Spartanburg,34.917,-81.771,n
+Keystone Race Track|PA,Bucks,40.123,-74.951,
+Keystone Ranch|CA,Nevada,39.237,-121.262,;CO,Moffat,40.262,-108.166,;OR,Crook,44.303,-120.614,;TX,Frio,28.815,-98.916,
+Keystone Ranch Airport|TX,Tom Green,31.267,-100.463,a
+Keystone Ranger Station|WY,Albany,41.170,-106.251,
+Keystone Refuse Dump Mine Number 1 Dam|WV,McDowell,37.422,-81.453,d
+Keystone Refuse Impoundment|WV,McDowell,37.422,-81.453,l
+Keystone Reservoir|MT,Beaverhead,44.829,-113.028,l;WY,Carbon,41.344,-106.358,l
+Keystone Rock|WI,Adams,44.136,-89.731,m
+Keystone Sanitary Landfill|PA,Lackawanna,41.428,-75.593,
+Keystone School|CA,San Bernardino,34.036,-117.314,s;IL,McHenry,42.444,-88.336,sx;MO,Clark,40.348,-91.552,s;MO,Clinton,39.689,-94.328,sx;MO,Stone,36.763,-93.347,sx;MT,Mineral,47.268,-114.936,sx;PA,Bucks,40.500,-75.329,sx;PA,Delaware,39.914,-75.340,s;PA,Mercer,41.306,-80.446,s;TN,Macon,36.524,-86.108,s;TX,Bexar,29.453,-98.493,s;WI,Chippewa,45.171,-91.274,sx
+Keystone Shaft|NM,Grant,32.792,-108.084,nx;NV,Storey,39.277,-119.655,n
+Keystone Shaft Mine|CO,Teller,38.735,-105.169,n
+Keystone Shoppes Shopping Center|IN,Marion,39.911,-86.109,
+Keystone Ski Area|CO,Summit,39.591,-105.953,
+Keystone Square|NV,Washoe,39.528,-119.830,
+Keystone Square Museum|TX,Lampasas,31.066,-98.179,
+Keystone State Park|OK,Tulsa,36.141,-96.268,p;PA,Westmoreland,40.372,-79.383,p
+Keystone Station|MI,Grand Traverse,44.676,-85.626,x;NE,Keith,41.240,-101.574,
+Keystone Station Dam|PA,Armstrong,40.728,-79.290,d
+Keystone Stock Farm|WI,Richland,43.525,-90.315,
+Keystone Tank|AZ,Gila,33.921,-110.745,l;AZ,Pima,31.882,-111.213,l
+Keystone Tot Lot|FL,Miami-Dade,25.896,-80.161,p
+Keystone Town Hall|WV,McDowell,37.416,-81.448,
+Keystone Town Library|SD,Pennington,43.901,-103.411,
+Keystone Townhall|WI,Bayfield,46.531,-91.074,
+Keystone Trail|NE,Douglas,41.208,-96.016,t
+Keystone Treatment Center|SD,Lincoln,43.304,-96.580,
+Keystone Tunnel|NM,Taos,36.767,-105.339,n
+Keystone United Methodist Church|FL,Clay,29.774,-82.052,c
+Keystone Valley Fire Department - Central Station 8|PA,Chester,39.959,-75.919,
+Keystone Valley Fire Department - East Station 8|PA,Chester,39.965,-75.881,
+Keystone Valley Fire Department - West Station 8|PA,Chester,39.949,-75.974,
+Keystone Village|FL,Clay,29.790,-82.042,
+Keystone Volunteer Fire Company District 49 Station 1|PA,Schuylkill,40.904,-75.994,
+Keystone Volunteer Fire Department|OK,Tulsa,36.105,-96.278,;SD,Pennington,43.901,-103.412,;WV,McDowell,37.415,-81.451,
+Keystone Wildlife Managment Area|OK,Osage,36.188,-96.313,
+Keystone Yacht Club|NY,Nassau,40.621,-73.698,
+Keystone at the Crossing Shopping Center|IN,Marion,39.914,-86.108,
+Keystone-Eckman Negro High School|WV,McDowell,37.410,-81.461,sx
+Keystone-Western|NM,Rio Arriba,36.509,-106.046,n
+Keysville Airport|VA,Charlotte,37.038,-78.463,ax
+Keysville Cemetery|GA,Burke,33.235,-82.231,g
+Keysville Church|NC,Pitt,35.555,-77.025,c
+Keysville Community Cemetery|GA,Burke,33.241,-82.226,g
+Keysville Evangelical Lutheran Church|MD,Carroll,39.634,-77.256,c
+Keysville Evangelistic Church|GA,Burke,33.235,-82.231,c
+Keysville Reservoir|VA,Charlotte,37.057,-78.500,l
+Keysville School|MO,Crawford,37.868,-91.377,sx
+Keysville Union Church|MD,Carroll,39.634,-77.259,cx
+Keysville Volunteer Fire Department|VA,Charlotte,37.039,-78.484,
+Keytesville|MO,Chariton,39.413,-92.929,
+Keytesville City Cemetery|MO,Chariton,39.437,-92.941,g
+Keytesville Fire Department|MO,Chariton,39.434,-92.938,
+Keytesville Police Department|MO,Chariton,39.435,-92.939,
+Keyton Cemetery|AL,Coffee,31.283,-85.829,g
+Keyton Church|AL,Coffee,31.284,-85.825,c
+Keyton School|AL,Coffee,31.286,-85.824,sx
+Keyway Park|KS,Shawnee,39.056,-95.665,p

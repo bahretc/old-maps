@@ -1,0 +1,8 @@
+0.4 Reservoir|WI,Burnett,45.746,-92.302,l;WI,Kewaunee,44.347,-87.597,l;WI,Richland,43.235,-90.528,l;WI,Taylor,45.158,-90.483,l;WI,Taylor,45.189,-90.468,l
+0.42 Reservoir|WI,Sauk,43.557,-89.907,l
+0.44 Reservoir|WI,Richland,43.463,-90.282,l
+0.45 Reservoir|WI,Ozaukee,43.360,-87.978,l
+0.46 Reservoir|WI,Pierce,44.660,-92.155,l
+0.47 Reservoir|WI,Iowa,42.852,-89.867,l;WI,Trempealeau,44.534,-91.224,l
+0.48 Reservoir|WI,Juneau,43.690,-90.086,l
+0.49 Reservoir|WI,Grant,42.830,-90.462,l;WI,Sauk,43.372,-90.035,l

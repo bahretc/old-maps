@@ -1,0 +1,134 @@
+Green Cabin|AZ,Yuma,32.971,-114.122,;NV,Elko,41.056,-115.911,;WY,Fremont,43.492,-108.558,;WY,Park,44.245,-108.575,
+Green Cabin Dam|WY,Sheridan,44.572,-106.379,d
+Green Cabin Number 3 Dam|WY,Sheridan,44.567,-106.374,d
+Green Cabin Number 3 Reservoir|WY,Sheridan,44.565,-106.383,l
+Green Cabin Reservoir|WY,Sheridan,44.573,-106.391,l
+Green Cabins Site|CA,Ventura,34.499,-118.941,
+Green Camp|NM,Torrance,34.782,-105.980,
+Green Camp Cemetery|OH,Marion,40.529,-83.199,g
+Green Camp Gap|TN,Sevier,35.608,-83.656,w
+Green Camp Township Fire Department|OH,Marion,40.531,-83.211,
+Green Campbell Mine|MT,Madison,45.695,-112.331,n
+Green Can Tank|AZ,Santa Cruz,31.337,-111.026,l
+Green Canyon Forest Nursery|UT,Cache,41.767,-111.790,
+Green Canyon Group Camp|CA,San Bernardino,34.224,-116.806,p
+Green Canyon Lake|MT,Granite,46.053,-113.639,l
+Green Canyon Mines|CO,Las Animas,37.424,-104.688,n
+Green Canyon Pass|ID,Fremont,44.342,-111.537,w
+Green Canyon Ranch|WA,Kittitas,47.174,-120.639,
+Green Canyon Recreation Site|OR,Clackamas,45.284,-121.945,
+Green Castle Airport|IA,Johnson,41.754,-91.718,a
+Green Castle Cemetery|MO,Sullivan,40.259,-92.866,g
+Green Castle Community Fire Department|MO,Sullivan,40.262,-92.878,
+Green Castle Recreation Area|IA,Marshall,41.929,-92.859,p
+Green Castle School|MO,Harrison,40.308,-93.909,s
+Green Cemetery|AL,Calhoun,33.690,-86.075,g;AL,Calhoun,33.869,-85.732,g;AL,Crenshaw,31.722,-86.275,g;AL,DeKalb,34.459,-85.732,g;AL,DeKalb,34.502,-85.699,g;AL,Elmore,32.575,-86.104,g;AL,Jackson,34.635,-85.998,g;AL,Jackson,34.874,-86.216,g;AL,Lauderdale,34.998,-87.436,g;AL,Marion,34.024,-87.726,g;AL,Marion,34.232,-87.821,g;AL,St. Clair,33.828,-86.064,g;AR,Clay,36.464,-90.633,g;AR,Columbia,33.375,-93.218,g;AR,Johnson,35.520,-93.694,g;AR,Little River,33.810,-94.387,g;AR,Lonoke,35.009,-91.837,g;AR,Ouachita,33.705,-92.952,g;CT,Fairfield,41.045,-73.659,g;GA,Baldwin,33.140,-83.127,g;GA,Burke,33.203,-82.007,g;GA,Camden,30.866,-81.812,g;GA,Camden,30.950,-81.684,g;GA,Early,31.238,-84.987,g;GA,Effingham,32.292,-81.188,g;GA,Fulton,33.772,-84.527,g;GA,Henry,33.540,-84.084,g;GA,Lowndes,30.833,-83.150,g;GA,Rabun,34.884,-83.340,g;GA,Walton,33.752,-83.588,g;IA,Clarke,41.142,-93.725,g;IA,Dubuque,42.408,-90.606,gx;IA,Jasper,41.842,-92.800,g;IL,Crawford,38.889,-87.611,g;IL,Crawford,38.986,-87.611,g;IL,Scott,39.741,-90.539,g;IL,White,37.974,-88.235,g;IN,Fayette,39.558,-85.149,g;IN,Fayette,39.706,-85.106,g;IN,Jennings,38.938,-85.663,g;IN,Martin,38.566,-86.832,g;IN,Ripley,39.031,-85.179,g;IN,Rush,39.615,-85.512,g;KS,Clay,39.424,-96.989,g;KY,Garrard,37.542,-84.411,g;KY,Greenup,38.526,-82.825,g;KY,Harlan,36.904,-83.334,g;KY,Rowan,38.142,-83.607,g;LA,St. Tammany,30.315,-89.838,g;MA,Middlesex,42.525,-71.342,g;ME,York,43.589,-70.898,g;MI,Alpena,45.057,-83.748,g;MI,Eaton,42.587,-84.690,g;MI,Isabella,43.502,-84.837,g;MN,Freeborn,43.578,-93.357,g;MO,Andrew,39.833,-94.864,g;MO,Camden,38.016,-93.011,g;MO,Crawford,38.032,-91.479,g;MO,Maries,38.224,-91.849,g;MO,Pemiscot,36.088,-89.884,g;MO,Platte,39.302,-94.845,g;MO,Wayne,37.090,-90.520,g;MS,Copiah,31.986,-90.592,g;MS,Greene,31.064,-88.578,g;MS,Greene,31.066,-88.572,g;MS,Greene,31.146,-88.560,g;MS,Hinds,32.440,-90.248,g;MS,Holmes,32.990,-89.914,g;MS,Holmes,33.193,-89.938,g;MS,Jefferson,31.741,-91.225,g;MS,Jefferson,31.746,-91.191,g;MS,Tippah,34.718,-88.923,g;NC,Cleveland,35.408,-81.676,g;NC,Halifax,36.157,-77.846,g;NC,Harnett,35.440,-78.755,g;NC,Hertford,36.303,-76.918,g;NC,Nash,36.123,-77.879,g;NC,Watauga,36.145,-81.660,g;NH,Merrimack,43.114,-71.548,g;NJ,Gloucester,39.827,-75.143,g;NY,Broome,42.356,-75.970,g;NY,Cattaraugus,42.199,-78.649,g;NY,Montgomery,42.909,-74.218,g;NY,Montgomery,43.007,-74.736,g;PA,Armstrong,40.763,-79.552,g;SC,Aiken,33.651,-81.802,g;SC,Oconee,34.891,-83.012,g;TN,Bedford,35.438,-86.270,g;TN,Bedford,35.497,-86.250,g;TN,Campbell,36.414,-83.947,g;TN,Campbell,36.448,-83.997,g;TN,Carroll,36.030,-88.517,g;TN,Coffee,35.488,-86.217,g;TN,Coffee,35.702,-86.202,g;TN,Fayette,35.100,-89.305,g;TN,Franklin,35.132,-86.139,g;TN,Hancock,36.508,-83.166,g;TN,Hickman,35.820,-87.438,g;TN,Hickman,35.946,-87.302,g;TN,Lauderdale,35.666,-89.747,g;TN,Lawrence,35.210,-87.353,g;TN,Lincoln,35.135,-86.539,g;TN,Roane,35.932,-84.512,g;TN,Robertson,36.443,-86.954,g;TN,Robertson,36.569,-86.900,g;TN,Rutherford,35.893,-86.403,g;TN,Sevier,35.779,-83.404,g;TN,Sumner,36.416,-86.507,g;TN,Washington,36.214,-82.606,g;TN,Williamson,35.954,-87.185,g;TX,Cherokee,31.708,-95.035,g;TX,Kaufman,32.491,-96.419,g;TX,Leon,31.214,-96.220,g;TX,Smith,32.253,-95.250,g;VA,Lee,36.688,-83.032,g;VA,Scott,36.775,-82.634,g;VA,Tazewell,37.183,-81.446,g;VA,Tazewell,37.325,-81.349,g;VA,Wise,36.959,-82.503,g;WV,Kanawha,38.143,-81.550,g;WV,Marion,39.555,-80.400,g;WV,Mineral,39.367,-79.104,g;WV,Mineral,39.422,-78.960,g;WV,Roane,38.584,-81.375,g;WV,Webster,38.561,-80.490,g
+Green Center|CO,Jefferson,39.751,-105.221,
+Green Central Knoll Playground|NY,Kings,40.702,-73.933,p
+Green Central Park School|MN,Hennepin,44.940,-93.271,s
+Green Chapel|AL,DeKalb,34.462,-85.974,c;AL,Randolph,33.294,-85.426,c;GA,Clay,31.592,-84.887,c;IN,LaGrange,41.540,-85.423,c;IN,Ripley,39.040,-85.136,c;KY,Hart,37.203,-85.820,c;KY,Nelson,37.947,-85.184,c;LA,De Soto,31.873,-93.565,c;LA,West Carroll,32.830,-91.446,c;MS,Leflore,33.718,-90.220,c;MS,Noxubee,32.933,-88.366,c;MS,Sharkey,32.906,-90.860,c;NC,Harnett,35.408,-78.766,c;NC,Johnston,35.471,-78.324,c;NC,Richmond,34.845,-79.646,c;OH,Licking,40.125,-82.722,cx;OK,McCurtain,34.066,-94.946,c;TN,Lauderdale,35.666,-89.747,c;TX,Liberty,30.435,-94.817,c;VA,Brunswick,36.767,-77.934,c
+Green Chapel Cemetery|AL,Lee,32.574,-85.426,g;KY,Crittenden,37.483,-88.043,g;LA,St. Landry,30.576,-92.027,g;MO,Jackson,39.094,-94.153,g;NC,Richmond,34.845,-79.646,g;NJ,Warren,40.927,-74.997,g
+Green Chapel Christian Methodist Episcopal Church|AL,Hale,32.942,-87.628,c
+Green Chapel Church|AL,Shelby,33.102,-86.896,c
+Green Chapel Methodist Church|TN,Trousdale,36.391,-86.171,c
+Green Chapel Missionary Baptist Church|AL,Lee,32.573,-85.425,c
+Green Chapel Overcoming Church|NY,Dutchess,41.703,-73.932,c
+Green Chapel School|AL,DeKalb,34.463,-85.973,sx;TX,Fannin,33.731,-95.943,s
+Green Chiropractic Center|NE,Lancaster,40.823,-96.633,
+Green Church|IL,Marion,38.541,-88.792,cx;LA,West Carroll,32.832,-91.440,c;MI,Ionia,43.083,-85.174,c;MO,Pemiscot,36.088,-89.883,cx;MS,Lincoln,31.565,-90.478,c;MS,Tate,34.742,-90.130,c;TX,Karnes,28.730,-97.850,c;WV,Greenbrier,37.790,-80.646,c
+Green Church Bridge|VA,Sussex,36.882,-77.439,r
+Green City Cemetery|MO,Sullivan,40.277,-92.951,g
+Green City Fire Rescue|MO,Sullivan,40.276,-92.954,
+Green City Large Reservoir|MO,Sullivan,40.256,-92.961,l
+Green City Rural Fire Department|MO,Sullivan,40.266,-92.956,
+Green City Section 16 Dam|MO,Sullivan,40.265,-92.920,d
+Green City Section 18 Dam|MO,Sullivan,40.255,-92.964,d
+Green Cliff Top|GA,Union,34.724,-83.859,m
+Green Clinic Surgical Hospital|LA,Lincoln,32.517,-92.632,h
+Green College School|IL,Jefferson,38.284,-88.762,sx
+Green Copper|NM,Hidalgo,32.300,-108.748,n
+Green Copper Mine|MT,Silver Bow,46.006,-112.524,n;NV,Clark,35.852,-115.486,n
+Green Corners|PA,Susquehanna,41.708,-76.065,
+Green Corners Cemetery|MI,Lapeer,42.955,-83.427,g
+Green Corners Shopping Center|GA,Gwinnett,33.894,-84.194,
+Green Coulee Dam|MT,Garfield,47.543,-106.422,d
+Green Countrie Dam|PA,Delaware,40.008,-75.391,d
+Green Countrie Park|OH,Franklin,39.941,-83.150,p
+Green Country Airpark|OK,Ottawa,36.715,-94.853,a
+Green Country Christian Church|OK,Craig,36.648,-95.151,c;OK,Muskogee,35.735,-95.351,c
+Green Country Fire and Rescue|OK,Osage,36.207,-96.208,
+Green Country Technology Center|OK,Okmulgee,35.633,-95.936,s
+Green County Ambulance Service|KY,Green,37.261,-85.499,
+Green County Courthouse|WI,Green,42.602,-89.639,
+Green County Emergency Medical Services|WI,Green,42.600,-89.637,
+Green County Hospital|WI,Green,42.623,-89.657,h
+Green County Juvenile Restitution|NC,Greene,35.450,-77.684,
+Green County Sheriff's Office|KY,Green,37.261,-85.504,;WI,Green,42.607,-89.624,
+Green Cove|ME,Hancock,44.408,-68.723,b;WA,Thurston,47.098,-122.952,b
+Green Cove Cemetery|TN,Monroe,35.300,-84.119,g
+Green Cove Church|LA,West Carroll,32.890,-91.375,c;VA,Washington,36.625,-81.646,c
+Green Cove Mountain|NC,Ashe,36.503,-81.643,m
+Green Cove Plaza|FL,Clay,29.989,-81.681,
+Green Cove Point|FL,Clay,30.003,-81.681,
+Green Cove School|MO,Jasper,37.183,-94.267,sx;VA,Washington,36.626,-81.650,sx
+Green Cove Springs Assembly of God Church|FL,Clay,29.981,-81.694,c
+Green Cove Springs Elementary School|FL,Clay,29.992,-81.684,s
+Green Cove Springs Marina|FL,Clay,29.989,-81.663,u
+Green Cove Springs Police Department|FL,Clay,29.989,-81.686,
+Green Cove Springs Wastewater Treatment Plant|FL,Clay,30.007,-81.696,
+Green Cox School|MO,Cape Girardeau,37.141,-89.841,sx
+Green Craggie|OR,Curry,42.328,-124.095,m
+Green Crawford|NM,Doña Ana,32.783,-106.579,n
+Green Creek Campground|CA,Mono,38.111,-119.277,
+Green Creek Church|NC,Polk,35.251,-82.045,c;TX,Erath,32.155,-98.301,c;TX,Erath,32.165,-98.316,c;VA,Cumberland,37.325,-78.333,c
+Green Creek Dam Number 1|TX,Erath,32.164,-98.342,d
+Green Creek Dam Number 10|TX,Erath,32.072,-98.250,d
+Green Creek Dam Number 11|TX,Erath,32.047,-98.259,d
+Green Creek Dam Number 12|TX,Erath,32.031,-98.230,d
+Green Creek Dam Number 13|TX,Erath,32.016,-98.203,d
+Green Creek Dam Number 2|TX,Erath,32.172,-98.317,d
+Green Creek Dam Number 3|TX,Erath,32.166,-98.304,d
+Green Creek Dam Number 4|TX,Erath,32.136,-98.339,d
+Green Creek Dam Number 5|TX,Erath,32.137,-98.285,d
+Green Creek Dam Number 6|TX,Erath,32.117,-98.345,d
+Green Creek Dam Number 7|TX,Erath,32.109,-98.309,d
+Green Creek Dam Number 8|TX,Erath,32.105,-98.268,d
+Green Creek Dam Number 9|TX,Erath,32.084,-98.296,d
+Green Creek First Baptist Church Graveyard|NC,Polk,35.231,-82.050,g
+Green Creek Grade School|IL,Effingham,39.203,-88.524,s
+Green Creek Hunting Club|OH,Sandusky,41.435,-83.026,
+Green Creek Missionary Baptist Church Graveyard|NC,Polk,35.250,-82.046,g
+Green Creek Point|ID,Idaho,45.962,-115.881,m
+Green Creek Reservoir|MT,Rosebud,45.390,-106.309,l
+Green Creek School|VA,Cumberland,37.357,-78.338,sx;WI,St. Croix,45.194,-92.255,sx
+Green Creek Summer Home Area|CA,Mono,38.111,-119.275,
+Green Creek Summer Homes|WY,Park,44.438,-109.502,
+Green Creek Swamp|GA,Glynn,31.247,-81.662,q
+Green Creek Volunteer Fire Company 3|NJ,Cape May,39.047,-74.903,
+Green Creek Volunteer Fire Department Station 1|NC,Polk,35.226,-82.057,
+Green Creek Volunteer Fire Department Station 2|NC,Polk,35.211,-82.005,
+Green Crest Golf Course|OH,Butler,39.380,-84.361,
+Green Crest Memorial Park|OR,Yamhill,45.088,-123.394,g
+Green Crest Shopping Center|OH,Butler,39.415,-84.478,
+Green Crystals Number Three Claim|CO,Larimer,40.636,-105.342,n
+Green Cypress Baptist Church|GA,Evans,32.100,-81.876,c
+Green Cypress School|GA,Evans,32.100,-81.876,sx
+Green Cystals Number Four Claim|CO,Larimer,40.636,-105.342,n
+Green-Campbell Mine|MT,Madison,45.692,-112.331,n
+Green-Cook Cemetery|AL,Macon,32.380,-85.788,g
+Greencastle Antrim Elementary School|PA,Franklin,39.781,-77.721,s
+Greencastle Antrim Middle School|PA,Franklin,39.783,-77.725,s
+Greencastle Antrim Senior High School|PA,Franklin,39.784,-77.724,s
+Greencastle Baptist Church|KY,Jefferson,38.360,-85.615,c
+Greencastle Bridge|WV,Wirt,39.132,-81.377,r
+Greencastle Cemetery|IA,Jasper,41.743,-93.265,g;IA,Johnson,41.771,-91.691,g;KS,Sumner,37.403,-97.512,g;OH,Fairfield,39.774,-82.758,g;OH,Montgomery,39.735,-84.227,g;WV,Kanawha,38.061,-81.373,g
+Greencastle Elementary School|MD,Montgomery,39.080,-76.942,s
+Greencastle Fire Department|IN,Putnam,39.643,-86.864,
+Greencastle Junior High School|IN,Putnam,39.643,-86.861,s
+Greencastle Police Department|IN,Putnam,39.649,-86.866,;PA,Franklin,39.791,-77.726,
+Greencastle Reservoir|PA,Franklin,39.792,-77.689,l
+Greencastle School|IL,Adams,39.764,-91.166,sx;MO,Bates,38.070,-94.367,sx
+Greencastle Senior High School|IN,Putnam,39.644,-86.844,s
+Greencrest Park|WI,Racine,42.691,-87.813,p
+Greencroft Park|MI,Ingham,42.709,-84.553,p
+Greencroft Playground|NY,Richmond,40.552,-74.136,p

@@ -1,0 +1,344 @@
+LIFESTAR Ambulance|TX,Potter,35.201,-101.920,
+LIFESTAR Chicago|IL,Will,41.507,-88.194,
+Life Academy|CA,Alameda,37.785,-122.217,s;MN,Hennepin,44.808,-93.306,s;VA,Roanoke,37.347,-79.960,s
+Life Academy High School For Film And Music|NY,Kings,40.593,-73.986,s
+Life Academy of Georgia|GA,DeKalb,33.709,-84.120,s
+Life Ambulance|IN,Hancock,39.783,-85.805,;OH,Gallia,38.843,-82.267,;PA,Philadelphia,40.108,-75.042,
+Life Ambulance Service|OH,Athens,39.426,-82.218,
+Life Ambulance Service Incorporated|WV,Cabell,38.418,-82.435,
+Life Ambulance Service Station 1|TX,El Paso,31.942,-106.602,
+Life Ambulance Service Station 2|TX,El Paso,31.626,-106.268,
+Life Ambulance Service Station 3|TX,El Paso,31.504,-106.160,
+Life Ambulance Service Station 4|TX,El Paso,31.781,-106.419,
+Life Ambulance Service Station 5|TX,El Paso,31.680,-106.196,
+Life Ambulance Services Station 1|OH,Scioto,38.739,-82.987,
+Life Anew Community Church|CA,Los Angeles,33.896,-118.214,c
+Life Baptist Church|OK,Tulsa,36.083,-95.833,c;TX,Dallas,32.903,-96.574,c
+Life Bible Fellowship Church|CA,San Bernardino,34.029,-117.651,c
+Life Bridge Inner City Church|GA,Chatham,32.075,-81.086,c
+Life Building|NY,New York,40.747,-73.988,
+Life Care Ambulance Service|MI,St. Joseph,42.007,-85.453,;TX,Harris,29.803,-95.461,
+Life Care Center Las Vegas|NV,Clark,36.188,-115.227,h
+Life Care Center Paradise Valley|NV,Clark,36.107,-115.120,h
+Life Care Center at South Mountain|AZ,Maricopa,33.374,-112.069,
+Life Care Center of Bothell|WA,Snohomish,47.792,-122.241,
+Life Care Center of Burien|WA,King,47.486,-122.348,
+Life Care Center of Federal Way|WA,King,47.325,-122.319,
+Life Care Center of Inverrary|FL,Broward,26.178,-80.221,
+Life Care Center of Mount Vernon|WA,Skagit,48.420,-122.314,
+Life Care Center of North Glendale|AZ,Maricopa,33.608,-112.178,
+Life Care Center of Paradise Valley|AZ,Maricopa,33.639,-111.994,
+Life Care Center of Port Orchard|WA,Kitsap,47.517,-122.651,
+Life Care Center of Puyallup|WA,Pierce,47.183,-122.287,
+Life Care Center of Reno|NV,Washoe,39.445,-119.777,h
+Life Care Center of Scottsdale|AZ,Maricopa,33.585,-111.876,
+Life Care Center of Sierra Vista|AZ,Cochise,31.553,-110.275,
+Life Care Center of Skagit Valley|WA,Skagit,48.499,-122.266,
+Life Care Center of Tucson|AZ,Pima,32.320,-111.013,
+Life Care Center of Wichita Nursing Home|KS,Sedgwick,37.696,-97.270,
+Life Care Center of Yuma|AZ,Yuma,32.683,-114.644,
+Life Care EMS Station 1|TX,Parker,32.746,-97.785,
+Life Care Hospital|LA,Orleans,29.937,-90.103,h;TX,Hidalgo,26.288,-98.168,h
+Life Care Hospitals of Western Michigan|MI,Muskegon,43.239,-86.201,h
+Life Care Medical Ambulance|CO,Logan,40.620,-103.212,
+Life Care Plus Emergency Medical Services|TX,Hill,32.008,-97.111,
+Life Cathedral Church|MO,St. Louis (city),38.650,-90.263,c
+Life Cemetery|KS,Marshall,39.820,-96.463,g;WV,Webster,38.712,-80.362,g
+Life Center Academy School|NJ,Burlington,40.081,-74.791,s
+Life Center Cathedral|LA,Orleans,29.930,-90.028,c
+Life Center Church|TN,Shelby,35.195,-89.846,c
+Life Center Church of God|FL,Volusia,29.119,-81.344,c
+Life Center Church of Universal Awareness|IL,Cook,41.794,-87.627,c
+Life Center International Church|MO,St. Louis (city),38.654,-90.273,c
+Life Center Open Bible Church|WA,Clark,45.614,-122.562,c
+Life Center Specialty Hospital|TX,Grayson,33.674,-96.604,h
+Life Center of Brandon|FL,Hillsborough,27.938,-82.294,c
+Life Center of Galax|VA,Galax (city),36.659,-80.929,
+Life Challenge United Pentecostal Church|TX,Ector,31.896,-102.354,c
+Life Changers Christian Center|LA,East Baton Rouge,30.487,-91.077,c
+Life Changers Christian Church|AL,Coffee,31.295,-85.863,c
+Life Changing Christian Church|AL,Baldwin,30.622,-87.749,c
+Life Changing Church|MO,St. Louis (city),38.623,-90.231,c
+Life Changing Church of God|FL,Lake,28.913,-81.671,c
+Life Changing International Ministries|CA,San Diego,32.697,-117.086,c
+Life Changing Ministries|CA,San Bernardino,34.178,-117.296,c;FL,Marion,29.210,-82.147,c
+Life Charter School of Oak Cliff|TX,Dallas,32.691,-96.823,s
+Life Chiropractic College West|CA,Alameda,37.637,-122.118,s
+Life Christian Academy|CO,Adams,39.905,-105.049,s;ME,Hancock,44.504,-68.386,s;MO,Platte,39.311,-94.628,s;NC,Pender,34.454,-77.607,s;OK,Oklahoma,35.502,-97.264,s;VA,Chesterfield,37.292,-77.415,s
+Life Christian Center|CA,San Diego,32.610,-117.068,c;GA,Ware,31.203,-82.325,c;NV,Clark,36.192,-115.161,c;OR,Clackamas,45.434,-122.608,c
+Life Christian Church|MI,Livingston,42.630,-83.853,c
+Life Christian Ministries Incorporated Church|OK,Oklahoma,35.399,-97.319,c
+Life Christian School|OR,Washington,45.480,-122.895,s;WA,Pierce,47.245,-122.481,s
+Life Church|KS,Johnson,38.837,-94.833,c;KS,Lyon,38.421,-96.227,c;LA,Calcasieu,30.178,-93.374,c;LA,Lafayette,30.159,-92.088,c;LA,St. Tammany,30.405,-90.124,c;MI,Genesee,42.975,-83.670,c;MN,Hennepin,44.808,-93.306,c;NY,Oneida,43.246,-75.522,c;OR,Washington,45.479,-122.894,c;TN,Wilson,36.235,-86.429,c
+Life Church Northwest|WA,Snohomish,47.809,-122.304,c
+Life Church of God in Christ|CA,Riverside,34.002,-117.404,c;TN,Shelby,35.166,-90.038,c
+Life Church of Mobile|AL,Mobile,30.704,-88.245,c
+Life Church of the Assembly of God|TX,Chambers,29.810,-94.902,c
+Life Church of the Plains|KS,Butler,37.738,-96.972,c
+Life Community Church|FL,Lake,28.825,-81.696,c;NC,Durham,35.898,-78.895,c;TX,Dallas,32.794,-96.596,c;TX,Harris,29.652,-95.073,c
+Life Covenant Christian Academy|CA,San Bernardino,34.085,-117.454,s
+Life Covenant Ministries|TN,Davidson,36.194,-86.763,c
+Life Cycle Institute|DC,District of Columbia,38.938,-76.999,s
+Life Directions Center|CO,Denver,39.789,-105.032,
+Life Emergency Medical Services|MI,Kent,42.981,-85.637,;OH,Franklin,39.955,-83.016,;OK,Garfield,36.399,-97.882,
+Life Emergency Medical Services Ambulance Allegan|MI,Allegan,42.520,-85.858,
+Life Emergency Medical Services Croton Station|MI,Newaygo,43.446,-85.658,
+Life Emergency Medical Services Hart Station|MI,Oceana,43.717,-86.356,
+Life Emergency Medical Services Ionia County|MI,Ionia,42.983,-85.068,
+Life Emergency Medical Services Newaygo County|MI,Newaygo,43.559,-85.771,
+Life Emergency Medical Services of Hennessey|OK,Kingfisher,36.110,-97.898,
+Life Emergency Medical Services of Kalamazoo|MI,Kalamazoo,42.299,-85.576,
+Life Emergency Medical Services of Lake County Baldwin|MI,Lake,43.901,-85.852,
+Life Emergency Medical Services of Lake County Irons|MI,Lake,44.046,-85.842,
+Life Emergency Medical Services of Mason County|MI,Mason,43.949,-86.401,
+Life Emergency Medical Services of Newaygo County|MI,Newaygo,43.468,-85.962,
+Life Emergency Medical Station Grant Station|MI,Newaygo,43.336,-85.812,
+Life Enrichment Center|NC,Cleveland,35.277,-81.563,
+Life Evangelical Church|MD,Baltimore (city),39.327,-76.683,c
+Life Experience School|MA,Middlesex,42.243,-71.370,s
+Life Fellowship Church|FL,Hillsborough,28.025,-82.263,c;OR,Multnomah,45.577,-122.707,c
+Life Fellowship Community Church|LA,St. Charles,29.810,-90.429,c
+Life Flight|FL,Duval,30.316,-81.665,
+Life Flight 3 Indiana Regional Medical Center|PA,Indiana,40.607,-79.156,
+Life Flight 4 Butler County Airport Ambulance Service|PA,Butler,40.779,-79.948,
+Life Flight 5 Rostraver Airport|PA,Westmoreland,40.206,-79.837,
+Life Flight 6 Greensburg - Jeannette Regional Airport|PA,Westmoreland,40.379,-79.607,
+Life Flight Emergency Medical Services|IL,Peoria,40.672,-89.679,
+Life Flight Heliport|TX,Harris,29.761,-95.173,a
+Life Flight/Refuel Heliport|TX,Fort Bend,29.570,-95.438,a
+Life Force of Western Pennsylvania|PA,Mercer,41.414,-80.366,
+Life Gate Church|FL,Volusia,29.024,-81.273,c
+Life Gate Free Will Baptist Church|NC,Beaufort,35.396,-76.603,c
+Life Guard International|NV,Clark,35.976,-115.140,
+Life Hall|NJ,Passaic,40.861,-74.196,
+Life Harvest Christian Center|IL,Cook,41.874,-87.854,c
+Life Improvement Network Center|KS,Montgomery,37.035,-95.618,s
+Life In Christ Fellowship Church|CA,San Joaquin,37.800,-121.225,c
+Life Learning Academy Charter School|CA,San Francisco,37.825,-122.369,s
+Life Light Apostolic Church|NY,Kings,40.656,-73.935,c
+Life Light Deliverance Church|TX,Dallas,32.699,-96.797,c
+Life Light Missionary Baptist Church|LA,Jefferson,29.899,-90.100,c
+Life Line Ambulance|PA,Philadelphia,40.112,-75.049,
+Life Line Baptist Church|AR,Pulaski,34.669,-92.363,c;IL,Cook,41.867,-87.659,c
+Life Line Church|AR,Pulaski,34.670,-92.362,c;TX,Dallas,32.745,-96.636,c;TX,Dallas,32.745,-96.637,c
+Life Line Church of God in Christ|AZ,Maricopa,33.428,-112.080,c
+Life Line Emergency Medical Response Services|IL,Williamson,37.729,-88.937,
+Life Line Full Gospel Church|VA,Newport News (city),37.080,-76.498,c
+Life Line Hospital|OH,Jefferson,40.372,-80.701,h
+Life Line International Incorporated Church|OK,Tulsa,36.104,-95.985,c
+Life Line Kindergarten|AR,Pulaski,34.669,-92.363,s
+Life Line Medical Ambulance|OH,Morrow,40.441,-82.698,
+Life Line Outreach Ministries|FL,Duval,30.365,-81.661,c
+Life Line of Christ Ministries|FL,Orange,28.578,-81.429,c
+Life Link III Air Alexandria Ambulance|MN,Douglas,45.866,-95.391,
+Life Link III Air Ambulance Hibbing|MN,St. Louis,47.394,-92.845,
+Life Link III Air Medical Transport - Blaine Base|MN,Anoka,45.149,-93.218,
+Life Link III Hutchinson|MN,McLeod,44.860,-94.379,
+Life Link New Richmond Ambulance Service|WI,St. Croix,45.152,-92.544,
+Life Magazine Camp|NJ,Sussex,41.263,-74.737,x
+Life Management Center|IL,Winnebago,42.265,-89.005,s
+Life Mission Ministry|TN,Shelby,35.064,-90.072,c
+Life Pacific College|CA,Los Angeles,34.099,-117.830,s
+Life Point Assembly of God Church|KS,Bourbon,37.821,-94.705,c
+Life Point Church|MI,Kalamazoo,42.236,-85.641,c;NY,Oneida,43.116,-75.274,c
+Life Point Community Church|FL,Volusia,29.029,-81.335,c
+Life Pointe Church|KS,Johnson,38.856,-94.782,c
+Life Preserver Mine|NV,Nye,37.288,-116.786,n
+Life Raft Lake|MN,Cass,47.270,-94.442,l
+Life Restoration Church|NY,Orange,41.502,-74.011,c
+Life Run Cemetery|WV,Lewis,39.065,-80.403,g
+Life Saving Service Station|NC,Carteret,35.070,-76.061,x
+Life Saving Station Historical Marker|MI,Luce,46.698,-85.422,p
+Life School|TN,Henderson,35.625,-88.481,s
+Life School College Preparatory|AZ,Navajo,34.254,-110.036,s
+Life School College Preparatory Downtown Campus|AZ,Maricopa,33.413,-111.830,s
+Life Sciences Building|MA,Hampshire,42.371,-72.515,;MI,Ingham,42.718,-84.470,s;MN,St. Louis,46.817,-92.087,;TN,Shelby,35.117,-89.936,
+Life Sciences Institute|MI,Washtenaw,42.280,-83.734,s
+Life Skill Center|WI,Marathon,44.962,-89.652,s
+Life Skills Center of Denver|CO,Denver,39.732,-104.991,s
+Life Skills Center of Pontiac|MI,Oakland,42.634,-83.285,s
+Life Spring Church|KS,Johnson,38.743,-94.826,c
+Life Spring Family Church|OK,Garvin,34.736,-97.221,c
+Life Springs Community Church of the Nazarene|AZ,Cochise,32.277,-109.877,c
+Life Staff Ministries|WA,Kitsap,47.647,-122.521,c
+Life Star Ambulance Service|IL,Sangamon,39.805,-89.653,
+Life Star of Kansas Air Medical Services|KS,Shawnee,38.950,-95.676,
+Life Star of Kansas Medical Transport|KS,Geary,39.041,-96.840,
+Life Streams Medical Transportation|NJ,Passaic,40.889,-74.159,
+Life Tabernacle|AR,Pulaski,34.931,-92.169,c;AZ,Maricopa,33.455,-112.135,c;FL,Broward,25.992,-80.273,c;FL,Marion,29.191,-82.116,c;IN,Cass,40.773,-86.367,c;LA,Caddo,32.433,-93.834,c;OH,Erie,41.431,-82.707,c;OK,Oklahoma,35.438,-97.549,c;VA,Roanoke (city),37.268,-79.932,c
+Life Tabernacle Apostolic Church|CA,Los Angeles,33.925,-118.051,c;MI,Otsego,45.028,-84.738,c
+Life Tabernacle Church|IA,Johnson,41.624,-91.570,c;IL,Christian,39.555,-89.287,c;LA,East Baton Rouge,30.528,-91.142,c;LA,Lafourche,29.883,-90.723,c
+Life Tabernacle First United Pentecostal Church|MO,Jackson,38.962,-94.480,c
+Life Tabernacle Pentecostal Church|IA,Clinton,41.843,-90.190,c;MO,Jackson,39.060,-94.558,c;OK,Tulsa,36.076,-96.032,c
+Life Tabernacle United Pentecostal Church|TX,Cass,33.109,-94.177,c;TX,Tarrant,32.861,-97.267,c
+Life Tabernacle of the Apostolic Faith|FL,Duval,30.285,-81.753,c
+Life Tabernacle-United Methodist|NM,Bernalillo,35.063,-106.577,c
+Life Temple Church|NC,Mecklenburg,35.291,-80.838,c
+Life Temple Pentecostal|NM,Chaves,32.703,-103.136,c
+Life Trac Family Ministries|WA,Chelan,47.521,-120.467,c
+Life University|GA,Cobb,33.933,-84.515,s;GA,Cobb,33.933,-84.518,s
+Life and Liberty Church|TX,Tarrant,32.746,-97.281,c
+Life and Praise Temple|AL,DeKalb,34.817,-85.582,c
+Life in Christ Bilingual Church|AZ,Pima,32.175,-110.967,c
+Life in Christ Christian Center|FL,Duval,30.381,-81.697,
+Life in Christ Christian Church|MI,Shiawassee,42.998,-84.197,c
+Life in Christ Church|AZ,Cochise,31.563,-110.275,c;MI,St. Clair,42.963,-82.545,c
+Life in Christ Family Church|NY,Oneida,43.062,-75.367,c
+Life in Christ Fellowship|MI,St. Clair,42.876,-82.558,c
+Life in Christ Lutheran Church|AZ,Maricopa,33.619,-112.220,c;MN,Wright,45.242,-93.654,c
+Life in His Word Christian Center|VA,Virginia Beach (city),36.853,-76.173,c
+Life of Christ Christian Academy School|LA,Orleans,29.982,-90.069,s
+Life of Jericho Baptist Church|MO,St. Louis (city),38.676,-90.266,c
+LifeBrite Community Hospital of Early|GA,Early,31.374,-84.946,h
+LifeBrite Community Hospital of Stokes|NC,Stokes,36.418,-80.231,h
+LifeCare Ambulance|MI,Calhoun,42.323,-85.196,;OH,Erie,41.416,-82.362,
+LifeCare Ambulance - Elyria Station|OH,Lorain,41.366,-82.111,
+LifeCare Ambulance - Station 8 Wheelchair Unit|OH,Lorain,41.378,-82.078,
+LifeCare Ambulance Service Coeburn|VA,Wise,36.944,-82.463,
+LifeCare Ambulance Service Wise|VA,Wise,36.970,-82.601,
+LifeCare Ambulance Services|MI,Cass,41.872,-86.010,
+LifeCare Hospital of Plano|TX,Collin,33.065,-96.795,h
+LifeCare Hospitals of Dayton|OH,Montgomery,39.637,-84.249,h
+LifeCare Hospitals of Fort Worth|TX,Tarrant,32.679,-97.421,h
+LifeCare Hospitals of North Carolina|NC,Nash,35.975,-77.819,h
+LifeCare Hospitals of San Antonio|TX,Bexar,29.527,-98.590,h
+LifeCare Hospitals of Shreveport - Main Campus|LA,Caddo,32.403,-93.766,h
+LifeCare Hospitals of Shreveport - North Campus|LA,Caddo,32.482,-93.778,h
+LifeCare Hospitals of Shreveport Pierremont Campus|LA,Caddo,32.432,-93.708,h
+LifeCare Medical Center|MN,Roseau,48.839,-95.761,h
+LifeCare Medical Transports|VA,Stafford,38.365,-77.512,
+LifeEvac 3|VA,King and Queen,37.524,-76.761,
+LifeEvac I|VA,Dinwiddie,37.183,-77.503,
+LifeEvac II|VA,Stafford,38.398,-77.451,
+LifeHouse Community Church|AZ,Maricopa,33.629,-112.330,c
+LifeLine Ambulance|MI,Wayne,42.259,-83.182,
+LifeLine Ambulance Service|MA,Middlesex,42.498,-71.142,
+LifeLine Emergency Medical Services|AL,Madison,34.719,-86.602,
+LifeMed Emergency Medical Services|IN,Wabash,40.999,-85.779,
+LifeNet 5 Helicopter Base - Air Ambulance|FL,Polk,27.948,-81.783,
+LifePoint Christian Church|FL,Seminole,28.759,-81.322,c
+LifePointe Family Church|KY,Boone,38.923,-84.627,c
+LifeScape Hospital and School|SD,Minnehaha,43.529,-96.755,h
+LifeSports Center|PA,Berks,40.362,-75.912,
+LifeStar 4 - Southwest Helicopters - Decatur|TX,Wise,33.218,-97.594,
+LifeStar 5 - Southwest Helicopters - Glen Rose|TX,Somervell,32.242,-97.747,
+LifeStar Ambulance Service|IL,Morgan,39.728,-90.229,
+LifeStar Ambulance and Rescue|OH,Lucas,41.665,-83.532,
+Lifeboat United Methodist Church|MS,Monroe,33.824,-88.548,c
+Lifecare Ambulance Inc|OH,Lorain,41.449,-82.166,
+Lifecare Ambulance Service Branch County|MI,Branch,41.939,-84.987,
+Lifecare Ambulance Service Station 9|OH,Lorain,41.400,-82.224,
+Lifecare Hospital Chalmette|LA,St. Bernard,29.959,-89.964,h
+Lifecare Hospital New Orleans|LA,Orleans,29.938,-90.105,h
+Lifecare Hospital of Dallas|TX,Dallas,32.820,-96.849,hx
+Lifecare Hospitals of Chester County|PA,Chester,39.968,-75.601,h
+Lifecare Hospitals of North Texas - Dallas|TX,Dallas,32.817,-96.849,h
+Lifecare Hospitals of Pittsburgh|PA,Allegheny,40.447,-79.892,h
+Lifecare Hospitals of South Texas|TX,Hidalgo,26.288,-98.168,h
+Lifecare Hospitals of South Texas - McAllen Campus North|TX,Hidalgo,26.246,-98.198,h
+Lifecare Hospitals of South Texas - McAllen Campus South|TX,Hidalgo,26.182,-98.208,h
+Lifecare Hospitals of Wisconsin|WI,Waukesha,43.047,-88.267,h
+Lifecare Medical Services Cincinnati Substation|OH,Hamilton,39.282,-84.479,
+Lifecare Medical Services Columbus Substation|OH,Franklin,39.993,-82.923,
+Lifecare Medical Services Hamilton Substation|OH,Butler,39.417,-84.478,
+Lifecare Medical Services Medina Substation|OH,Medina,41.136,-81.855,
+Lifecare Medical Services Mount Vernon Substation|OH,Knox,40.389,-82.507,
+Lifecare Medical Services Toledo Substation|OH,Lucas,41.639,-83.606,
+Lifecross Ambulance|PA,Philadelphia,40.108,-75.042,
+Lifefleet|OH,Mahoning,40.958,-80.660,
+Lifeflight of Maine Bangor Medical Transport|ME,Penobscot,44.808,-68.752,
+Lifeflight of Maine Lewiston Medical Transport|ME,Androscoggin,44.103,-70.214,
+Lifegate Auburn Foursquare Church|WA,King,47.308,-122.225,c
+Lifegate Baptist Church|OR,Multnomah,45.521,-122.510,c
+Lifegate Christian Middle and High School|OR,Lane,44.072,-123.149,s
+Lifegate Christian School|NE,Douglas,41.262,-96.157,s
+Lifegate Church|AL,Marshall,34.381,-86.514,c;AZ,Pinal,33.413,-111.552,c;NC,Pitt,35.462,-77.273,c
+Lifegate Freewill Baptist Church|AR,Boone,36.238,-93.095,c
+Lifegate Ministries|IL,Peoria,40.733,-89.632,c
+Lifeguard Aeromed Air Ambulance Service|TX,Tarrant,32.818,-97.352,
+Lifeguard Air Ambulance|FL,Escambia,30.472,-87.181,
+Lifeguard Air Emergency Services|NM,Bernalillo,35.036,-106.620,
+Lifeguard Ambulance Service|AL,Mobile,30.687,-88.122,;TN,Hamilton,35.018,-85.278,
+Lifeguard Ambulance Service of Dallas|TX,Dallas,32.951,-96.834,
+Lifeguard Ambulance Service of Tennessee|TN,Davidson,36.151,-86.702,
+Lifeguard Ambulance Service of Tennessee Knoxville|TN,Knox,35.998,-83.895,
+Lifeguard Ambulance Service of Tennessee Rutherford|TN,Rutherford,35.883,-86.423,
+Lifeguard Ambulance Service of Tennessee Willia|TN,Williamson,35.905,-86.874,
+Lifeguard Ambulance of Florida Headquarters|FL,Santa Rosa,30.593,-87.080,
+Lifeguard Ambulence Corporation Medical Transport|OR,Washington,45.541,-122.955,
+Lifeguard Ground Transportation Pensacola|FL,Escambia,30.482,-87.197,
+Lifeland Cemetery|SC,Berkeley,33.446,-80.021,g
+Lifeline Ambulance Headquarters Station|WA,Chelan,47.431,-120.316,
+Lifeline Ambulance Service|CA,Los Angeles,33.994,-118.125,;IL,Winnebago,42.311,-89.047,
+Lifeline Ambulance Service Boone County Fire District 2|IL,Boone,42.276,-88.863,
+Lifeline Ambulance Service Christiansburg|VA,Montgomery,37.137,-80.377,
+Lifeline Ambulance Service Tazewell|VA,Tazewell,37.123,-81.497,
+Lifeline Ambulance Services|TX,Webb,27.545,-99.473,;TX,Webb,27.561,-99.468,
+Lifeline Ambulance Station 2|WA,Douglas,47.405,-120.285,
+Lifeline Ambulance Station 3|WA,Okanogan,48.390,-119.550,
+Lifeline Christian Church|OR,Multnomah,45.566,-122.675,c
+Lifeline Church of God in Christ|TX,Bowie,33.410,-94.060,c
+Lifeline Emergency Medical Services|AR,Crittenden,35.140,-90.179,
+Lifeline Fellowship Family Church|TX,Navarro,32.100,-96.469,c
+Lifeline Medical Services|NJ,Essex,40.752,-74.230,
+Lifeline Medical Transport|CA,Ventura,34.278,-119.291,;CA,Ventura,34.427,-119.289,
+Lifeline Missionary Baptist Church|AL,Jefferson,33.555,-86.823,c
+Lifeline Regional Ambulance|SC,Florence,33.876,-79.753,
+Lifeline Rio Grande Valley|TX,Hidalgo,26.250,-98.265,
+Lifeline Tabernacle|CA,Fresno,36.838,-119.796,c
+Lifelong Learning Center|MN,Anoka,45.315,-93.287,s;NE,Madison,42.048,-97.398,;SC,Florence,33.859,-79.758,s
+Lifenet|FL,Leon,30.399,-84.351,
+Lifenet 6 Lake|FL,Lake,28.826,-81.808,
+Lifenet 7 Osceola|FL,Osceola,28.295,-81.437,
+Lifenet Air Ambulance|AR,Miller,33.454,-93.998,
+Lifenet Air Medical Services|KS,Johnson,38.854,-94.735,
+Lifenet Ambulance - New Boston|TX,Bowie,33.475,-94.468,
+Lifenet Ambulance Service Post 70|TX,Cass,33.141,-94.161,
+Lifenet Emergency Medical Service|TX,Red River,33.607,-95.073,
+Lifenet Emergency Medical Services|AR,Garland,34.508,-93.056,
+Lifenet Tallahassee|FL,Leon,30.475,-84.231,
+Lifenet, Incorporated - Ashdown (Ambulance Services)|AR,Little River,33.664,-94.118,
+Lifenet, Incorporated - De Queen (Ambulance Services)|AR,Sevier,34.046,-94.324,
+Lifepath School of Massage Therapy|IL,Peoria,40.782,-89.621,s
+Lifepoint Church Bradshaw Mountain Campus|AZ,Yavapai,34.577,-112.287,c
+Lifepoint Church of the Nazarene|OH,Franklin,40.033,-83.104,c
+Lifepoint Community Church|FL,Hillsborough,28.152,-82.353,c
+Lifepoint Hospital|TN,Davidson,36.105,-86.764,h
+Lifepointe Christian Church|NC,Wake,35.896,-78.568,c
+Lifequest Church|AZ,Maricopa,33.313,-111.978,c
+Lifers Landing|IL,Hancock,40.248,-91.486,
+Lifeseed Christian Fellowship Church|CA,San Joaquin,37.954,-121.281,c
+Lifesource Adventist Fellowship|CO,Denver,39.652,-105.064,c
+Lifespring Church|SC,Florence,34.172,-79.802,c
+Lifestar Ambulance|CA,Tulare,36.211,-119.344,
+Lifestar Ambulance Service|IL,Madison,38.897,-90.186,;IL,Marion,38.537,-89.130,;OH,Lucas,41.636,-83.485,
+Lifestar Ambulance Service Courtland|VA,Southampton,36.705,-77.051,
+Lifestar Ambulance Service Emporia|VA,Emporia (city),36.693,-77.539,
+Lifestar Emergency Medical Service|NH,Carroll,43.826,-71.204,
+Lifestar Emergency Medical Services|OH,Crawford,40.815,-82.975,;WI,Washington,43.420,-88.199,
+Lifestat Ambulance Service|PA,Indiana,40.489,-79.451,
+Lifestream Worship Center|CA,Los Angeles,33.902,-118.070,c
+Lifeteam 20 Heliport|KS,Sedgwick,37.743,-97.224,a
+Lifeteam Emergency Medical Services|OH,Columbiana,40.623,-80.580,
+Lifetime Ambulance Services|TX,Harris,29.718,-95.508,
+Lifetime Emergency Medical Services|TX,Dallas,32.846,-96.596,
+Lifetime Fellowship Assembly|IA,Harrison,41.849,-95.593,c
+Lifewatch Air Ambulance|KS,Sedgwick,37.695,-97.297,
+Lifeway Church|AZ,Maricopa,33.460,-112.468,c;WA,King,47.322,-122.395,c
+Lifeway Emergency Medical Service|TX,Harris,29.679,-95.422,
+Liffick Cemetery|IL,Clark,39.368,-87.553,g
+Liffy Island|NJ,Morris,40.973,-74.615,i
+Liford Cemetery|TN,Claiborne,36.571,-83.511,g
+Lifsey House|FL,Hillsborough,28.056,-82.412,
+Lifsey Springs Volunteer Fire Department|GA,Pike,33.037,-84.376,
+Lift Crane Heliport|TX,Harris,29.637,-95.457,a
+Lift Lock|AL,Colbert,34.898,-88.067,dx
+Lift Number 1 Ski Trail|NM,Colfax,36.388,-105.273,t
+Lift Number 2 Ski Trail|NM,Colfax,36.388,-105.273,t
+Lift Number 4 Ski Trail|NM,Colfax,36.388,-105.273,t
+Lift Number Eight Ski Trail|NM,Colfax,36.388,-105.273,t
+Lift Number Five Ski Trail|NM,Colfax,36.388,-105.273,t
+Lift Number Three Ski Trail|NM,Colfax,36.388,-105.273,t
+Lift for Life Academy School|MO,St. Louis (city),38.609,-90.200,s
+Lifter Lake|MI,Mecosta,43.804,-85.217,l
+Liftwich Dam|CO,Moffat,40.533,-107.456,d

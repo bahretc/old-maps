@@ -1,0 +1,33 @@
+Poverty Airport|PA,Clinton,41.062,-77.432,a
+Poverty Bar Campground|CO,Routt,40.791,-106.891,
+Poverty Bay|MI,Cheboygan,45.461,-84.715,b;WA,King,47.348,-122.341,b
+Poverty Corners Waterhole|OR,Lake,42.939,-120.151,l
+Poverty Creek Horse Trail|VA,Montgomery,37.262,-80.493,t
+Poverty Creek Volunteer Fire Department Mobile Unit|NM,Sierra,33.353,-107.649,
+Poverty Flat Campground|ID,Valley,44.823,-115.704,
+Poverty Flat Ranch|UT,Sevier,38.531,-112.165,
+Poverty Flat Reservoir|ID,Blaine,43.390,-114.325,l
+Poverty Flat School|MT,Dawson,47.152,-104.837,sx
+Poverty Flat Tank|AZ,Maricopa,32.973,-112.224,l
+Poverty Flats|MT,Beaverhead,45.053,-113.241,q
+Poverty Hill|CA,Sierra,39.631,-120.974,m;MA,Worcester,42.362,-72.199,m;MN,Murray,44.089,-95.792,m;NY,Cattaraugus,42.309,-78.698,m;OR,Jackson,42.440,-122.563,m;SC,Edgefield,33.564,-82.013,m
+Poverty Hill Mine|CO,La Plata,37.391,-107.847,n
+Poverty Hill School|CA,Tuolumne,37.919,-120.413,s;NY,Erie,42.461,-78.862,sx
+Poverty Hill Ski Club|NY,Cattaraugus,42.316,-78.696,
+Poverty Hollow Airport|OR,Yamhill,45.157,-123.393,a
+Poverty Island|CT,New London,41.281,-72.333,i;MI,Delta,45.527,-86.665,i
+Poverty Island Area|MD,Harford,39.405,-76.219,
+Poverty Island Beach|CT,New London,41.280,-72.329,e
+Poverty Knob|NY,Tioga,42.086,-76.394,m;TX,Johnson,32.506,-97.206,m
+Poverty Knoll|AZ,Mohave,36.460,-113.441,m
+Poverty Lake|MN,Cook,47.968,-90.709,l;MN,Itasca,47.421,-93.706,l
+Poverty Lane Orchard|NH,Grafton,43.625,-72.296,
+Poverty Meadows|OR,Deschutes,43.661,-121.950,q
+Poverty Mesa|CO,Montrose,38.472,-107.619,m
+Poverty Mountain|AZ,Mohave,36.403,-113.499,m;CO,Fremont,38.403,-105.452,m;MA,Hampshire,42.407,-72.470,m;ME,Piscataquis,45.273,-69.375,m
+Poverty Point|AR,Arkansas,33.962,-91.138,;CA,Humboldt,40.902,-123.958,m;CT,New London,41.283,-72.333,;LA,Plaquemines,29.652,-89.952,;LA,West Carroll,32.637,-91.416,;MA,Nantucket,41.274,-70.085,;MA,Plymouth,41.950,-70.639,;MD,Dorchester,38.498,-76.268,;MS,Issaquena,32.946,-91.178,;NC,Onslow,34.568,-77.384,;SD,Meade,44.387,-102.346,m
+Poverty Point National Monument|LA,West Carroll,32.642,-91.408,p
+Poverty Point State Historic Site|LA,West Carroll,32.638,-91.407,p
+Poverty Pond|ME,Piscataquis,45.272,-69.388,l;NH,Merrimack,43.509,-71.801,l
+Poverty Ridge Camp Ground|NE,Boone,41.552,-98.147,
+Poverty Run School|OH,Muskingum,39.995,-82.140,sx;OH,Wyandot,40.978,-83.329,sx

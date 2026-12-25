@@ -1,0 +1,51 @@
+Little Ibex Lake|MT,Sanders,48.199,-115.739,l
+Little Ibex Peak|MT,Sanders,48.202,-115.750,m
+Little Ice Cream Cone Hill|AZ,Apache,36.436,-109.869,m
+Little Ida Church|MI,Wayne,42.252,-83.145,c
+Little Ida Lewis Rock|RI,Newport,41.480,-71.320,i
+Little Ida Mine|CO,San Juan,37.930,-107.595,n
+Little Illinois River Falls|OR,Josephine,42.239,-123.680,f
+Little Iman Lake|WA,Skamania,45.691,-121.912,l
+Little Independence Pond|NY,Herkimer,43.803,-74.958,l
+Little Indian Bog|ME,Somerset,45.482,-69.817,q
+Little Indian Camp|WY,Laramie,41.451,-104.601,
+Little Indian Creek Cemetery|IL,LaSalle,41.586,-88.763,g
+Little Indian Creek Church|KY,Knox,36.847,-83.997,c
+Little Indian Creek Dam|MO,Washington,38.152,-90.832,d
+Little Indian Creek Dam 13-A|NE,Gage,40.423,-96.719,d
+Little Indian Creek Dam 15-A|NE,Gage,40.408,-96.755,d
+Little Indian Creek Primitive Baptist Church|AL,Madison,34.786,-86.687,c
+Little Indian Creek Reservoir 13-A|NE,Gage,40.423,-96.718,l
+Little Indian Creek Reservoir 15|NE,Gage,40.409,-96.756,l
+Little Indian Creek Reservoir 3-D|NE,Gage,40.472,-96.747,l
+Little Indian Hill|ME,Somerset,45.427,-69.836,m
+Little Indian Lake|MI,Berrien,41.912,-86.282,l;MI,Menominee,45.757,-87.429,l
+Little Indian Lake Number One|AR,Pulaski,34.816,-92.248,l
+Little Indian Lake Number One Dam|AR,Pulaski,34.815,-92.248,d
+Little Indian Lake Number Two|AR,Pulaski,34.816,-92.248,l
+Little Indian Lake Number Two Dam|AR,Pulaski,34.817,-92.245,d
+Little Indian Number Six Mine|CO,Saguache,38.407,-106.326,n
+Little Indian Pond|ME,Piscataquis,46.261,-69.239,l;ME,Somerset,44.959,-69.358,l;ME,Somerset,44.965,-70.108,l;ME,Somerset,45.418,-69.835,l
+Little Indian School|OH,Guernsey,40.140,-81.681,sx
+Little Indian Tank|AZ,Navajo,35.051,-109.989,l
+Little Inky Lake|MN,Itasca,47.383,-93.444,l
+Little Inskip Hill|CA,Tehama,40.362,-121.959,m
+Little Ireland Cemetery|VT,Addison,44.196,-72.999,g
+Little Irish Mountain|VA,Pulaski,36.973,-80.696,m
+Little Iron Island|ME,Cumberland,43.834,-69.985,i
+Little Iron Lake|MN,Cook,48.064,-90.653,l
+Little Iron Mountain|MO,St. Francois,37.708,-90.635,m
+Little Ironsides Islands|NY,Jefferson,44.397,-75.846,i
+Little Isabella River Campground|MN,Lake,47.647,-91.425,
+Little Island|AL,Shelby,33.459,-86.657,i;AR,Chicot,33.475,-91.167,;AR,Phillips,34.198,-91.064,i;CA,Napa,38.180,-122.351,i;DC,District of Columbia,38.891,-77.059,i;GA,Charlton,30.719,-82.150,i;GA,Clinch,30.632,-82.562,i;GA,Ware,31.049,-82.355,i;ID,Madison,43.850,-111.890,i;IL,Alexander,37.134,-89.413,i;LA,Iberville,30.180,-91.361,i;LA,St. Mary,29.754,-91.254,i;LA,West Feliciana,30.808,-91.516,i;MA,Barnstable,41.610,-70.651,;MA,Barnstable,41.624,-70.402,;MA,Barnstable,41.679,-70.131,i;MA,Bristol,41.590,-70.954,i;MA,Bristol,41.796,-70.893,i;MA,Plymouth,41.701,-70.755,i;MA,Worcester,42.033,-71.834,i;MD,Anne Arundel,38.901,-76.505,i;MD,Anne Arundel,39.083,-76.462,i;MD,Queen Anne's,38.929,-76.286,i;ME,Cumberland,43.795,-69.889,i;ME,Hancock,44.597,-68.165,i;ME,Knox,43.863,-68.902,i;ME,Knox,44.055,-69.074,i;ME,Knox,44.103,-68.809,i;ME,Lincoln,43.870,-69.483,i;ME,Penobscot,45.384,-68.506,i;ME,Waldo,44.297,-68.891,i;MI,Charlevoix,45.788,-85.503,i;MI,Mackinac,45.972,-84.284,i;MS,Harrison,30.422,-88.887,i;NC,Brunswick,34.082,-78.301,i;NC,Pamlico,35.160,-76.602,i;NH,Belknap,43.569,-71.458,i;NH,Rockingham,43.072,-70.747,i;NH,Sullivan,43.371,-72.060,i;NJ,Ocean,39.577,-74.252,i;NV,Elko,41.953,-115.353,;NY,Cayuga,43.106,-76.475,i;NY,Jefferson,44.299,-75.695,i;NY,Oswego,43.237,-75.999,i;NY,Oswego,43.298,-76.390,i;NY,Suffolk,40.643,-73.403,i;PA,Luzerne,41.133,-76.139,i;RI,Bristol,41.734,-71.289,i;RI,Bristol,41.766,-71.301,i;TN,Humphreys,35.943,-88.000,ix;VA,New Kent,37.597,-77.063,i;WA,San Juan,48.518,-123.013,;WA,Wahkiakum,46.185,-123.378,i;WI,Grant,43.175,-90.643,i;WI,Oneida,45.595,-89.559,i
+Little Island Lake|FL,Bay,30.425,-85.671,l;MI,Iosco,44.337,-83.668,l;MI,Schoolcraft,46.196,-86.514,l;MN,Itasca,47.263,-93.076,l;MN,Itasca,47.513,-93.536,l;MN,Itasca,47.859,-93.331,l;MN,Pine,46.410,-92.731,l;WA,Mason,47.305,-123.062,l;WI,Bayfield,46.370,-91.504,l;WI,Marinette,45.426,-87.953,l
+Little Island Marina|MD,Anne Arundel,38.901,-76.507,
+Little Island Mountain|NV,Elko,41.718,-115.687,m
+Little Island Pond|ME,Franklin,45.271,-70.785,l;NH,Hillsborough,42.727,-71.288,l
+Little Island Pond Dam Number 3|ME,Franklin,45.268,-70.785,d
+Little Island Run School|WV,Wirt,39.105,-81.333,sx
+Little Islands|LA,Cameron,29.759,-92.712,i
+Little Israel Christian Ranch|AL,Colbert,34.611,-87.775,
+Little Israel Pond|MA,Barnstable,41.680,-70.283,l
+Little Italy|MA,Suffolk,42.366,-71.056,
+Little Ivy Church|NC,Madison,35.835,-82.520,c

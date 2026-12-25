@@ -1,0 +1,20 @@
+P M Delaubenfelds Dam|OR,Benton,44.440,-123.358,d
+P M Delaubenfelds Reservoir|OR,Benton,44.439,-123.357,l
+P M Johnston Dam Number One|AL,Pickens,33.153,-88.042,d
+P M Johnston Dam Number Two|AL,Pickens,33.145,-88.030,d
+P M Johnston Lake Number One|AL,Pickens,33.152,-88.035,l
+P M Johnston Lake Number Two|AL,Pickens,33.146,-88.031,l
+P M Miller Dam|OK,Woods,36.728,-98.912,d
+P M Miller Reservoir|OK,Woods,36.729,-98.913,l
+P M Norwood Dam|AL,Sumter,32.800,-88.192,d
+P M Ranch|AZ,Santa Cruz,31.646,-111.050,
+P M and B Quarry|IN,Lawrence,38.908,-86.531,n
+P Measells Lake Dam|MS,Newton,32.514,-89.142,d
+P Meike Ranch|WY,Johnson,43.704,-106.296,
+P Mine|IL,Grundy,41.262,-88.253,n
+P Munson Ranch|NE,McPherson,41.673,-100.779,
+P and M Bank Club Lake|TX,Robertson,30.851,-96.458,l
+P and M Bank Club Lake Dam|TX,Robertson,30.850,-96.459,d
+P and M Dairy|CA,Tulare,36.078,-119.360,;WI,Green,42.550,-89.722,
+PM Odd Fellows Park|IA,Cerro Gordo,43.117,-93.420,p
+PMC Hamilton Clinic|MT,Pondera,48.171,-111.949,h

@@ -1,0 +1,367 @@
+R A Tank|TX,Hall,34.497,-100.879,l
+Rat Bayou|LA,Plaquemines,29.693,-89.672,b;LA,Terrebonne,29.216,-91.046,b
+Rat Beach|CA,Los Angeles,33.804,-118.395,e
+Rat Branch Boating Site|TN,Carter,36.304,-82.118,
+Rat Butte|OR,Klamath,42.507,-121.541,m
+Rat Creek Recreation Site|ID,Custer,44.568,-114.847,
+Rat Farm (not official)|CA,Shasta,41.100,-121.412,
+Rat Farm Lake|MN,Becker,47.094,-95.899,l
+Rat Farm Pond|ID,Jefferson,43.939,-112.242,l
+Rat Fork Farm|OH,Miami,40.067,-84.050,
+Rat Hill|CA,Monterey,36.514,-121.939,m
+Rat House Lake|MN,Aitkin,46.867,-93.225,l
+Rat Island|CT,New London,41.354,-72.361,i;FL,Putnam,29.586,-81.627,i;ID,Bonner,48.199,-117.040,i;NY,Bronx,40.855,-73.781,i;RI,Washington,41.180,-71.572,i;SC,Charleston,32.690,-79.893,i;TN,Lake,36.386,-89.396,i
+Rat Island Pocket|TN,Lake,36.383,-89.395,b
+Rat Key|FL,Lee,26.632,-82.164,i
+Rat Lake|ID,Bingham,43.117,-111.684,l;MI,Luce,46.606,-85.344,l;MI,Ogemaw,44.440,-83.919,l;MN,Aitkin,46.719,-93.348,l;MN,Cass,46.558,-94.581,l;MN,Cass,46.629,-94.582,l;MN,Cass,47.046,-94.381,l;MN,Chisago,45.572,-93.016,l;MN,Cottonwood,43.972,-95.076,l;MN,Crow Wing,46.678,-94.313,l;MN,Itasca,47.632,-93.422,l;MN,Itasca,47.749,-93.357,l;MN,Lake,47.667,-91.451,l;MN,St. Louis,47.217,-92.368,l;MN,St. Louis,47.553,-93.009,l;MN,St. Louis,47.649,-92.611,l;MN,Todd,46.232,-94.743,l;MT,Gallatin,45.422,-111.175,l;ND,Mountrail,48.143,-102.662,l;NE,Brown,42.280,-100.117,l;NE,Cherry,42.432,-100.365,l;NE,Cherry,42.452,-100.647,l;NE,Cherry,42.459,-101.478,l;NE,Cherry,42.470,-101.938,l;NE,Cherry,42.944,-101.851,l;WA,Okanogan,48.181,-119.803,l;WA,Okanogan,48.214,-119.356,l;WI,Chippewa,45.203,-91.339,l;WI,Forest,45.687,-88.551,l;WI,Forest,45.822,-88.792,l;WY,Carbon,41.446,-106.195,l
+Rat Lake Dam|WA,Okanogan,48.177,-119.808,d
+Rat Mountain|CO,Rio Blanco,39.969,-107.374,m
+Rat Number 1 Dam|WY,Converse,43.280,-105.097,d
+Rat Number 1 Reservoir|WY,Converse,43.280,-105.097,l
+Rat Pocket|TN,Obion,36.439,-89.333,l
+Rat Pond|FL,Jackson,30.757,-85.039,l;NY,Franklin,44.355,-74.313,l
+Rat Rock Cove|CA,Marin,38.003,-122.464,b
+Rat Root Lake|MN,Koochiching,48.503,-93.279,l
+Rat Row|OH,Hamilton,39.096,-84.510,x
+Rat School|MO,Shannon,37.363,-91.262,s
+Rat Trap Gap|CA,Tehama,40.203,-122.929,w
+Rat Trap Gap Trailhead|CA,Tehama,40.201,-122.931,
+Rat Trap Gap Trailhead Parking|CA,Tehama,40.201,-122.931,
+Rat Trap Pass|WA,Snohomish,48.206,-121.384,w
+Rat and Beaver Lake State Wildlife Management Area|NE,Cherry,42.460,-100.659,p
+Rata High School|CA,Fresno,36.824,-119.817,s
+Rataiczak Airport|OH,Geauga,41.477,-81.317,a
+Ratama Windmill|TX,Aransas,28.193,-96.888,
+Ratamosa Windmill|TX,Jim Wells,27.498,-98.076,
+Ratchford's Ranch|MT,Valley,48.524,-107.018,;MT,Valley,48.572,-107.059,
+Ratcliff|KS,Gray,37.971,-100.373,x
+Ratcliff Airport|IN,Tippecanoe,40.273,-86.906,ax
+Ratcliff Baptist Church|TX,Houston,31.392,-95.139,c
+Ratcliff Cemetery|KY,Carter,38.230,-82.846,g;LA,Webster,32.637,-93.378,g;VA,Russell,36.980,-81.885,g;VA,Tazewell,36.998,-81.628,g;VA,Washington,36.705,-82.032,g;WV,Braxton,38.818,-80.612,g
+Ratcliff Chapel|VA,Buchanan,37.141,-82.108,c
+Ratcliff Church|IN,Jackson,38.906,-86.112,c;TX,San Augustine,31.506,-94.277,c
+Ratcliff Cove Baptist Church|NC,Haywood,35.499,-82.949,c
+Ratcliff Creek Church|KY,Pike,37.504,-82.494,c
+Ratcliff Dam|TX,Houston,31.387,-95.152,d
+Ratcliff Depot|TX,Houston,31.386,-95.144,x
+Ratcliff Hill|VA,Bath,38.129,-79.605,m
+Ratcliff Knob|VA,Washington,36.703,-82.049,m
+Ratcliff Lake|TX,Houston,31.390,-95.153,l
+Ratcliff Lake Recreation Site|TX,Houston,31.384,-95.154,
+Ratcliff Lake Trail|TX,Houston,31.390,-95.153,t
+Ratcliff Mountain|NC,Haywood,35.486,-82.927,m
+Ratcliff Ranch|NM,Guadalupe,35.013,-104.530,
+Ratcliff Ranch Airport|OK,Craig,36.727,-95.343,a
+Ratcliff Rural Fire Department|AR,Logan,35.309,-93.883,
+Ratcliff Rural Fire Substation|AR,Logan,35.246,-93.917,
+Ratcliff School|MO,Polk,37.615,-93.262,sx
+Ratcliff-Whitlow-Young Cemetery|VA,Franklin,36.856,-80.036,g
+Ratcliffe|KS,Doniphan,39.814,-95.227,x
+Ratcliffe Cove Cemetery|NC,Haywood,35.502,-82.947,g
+Ratcliffe Family Cemetery|VA,Fairfax (city),38.850,-77.313,g
+Ratcliffe Hall|VA,Newport News (city),37.063,-76.497,
+Ratcliffe Lake|AL,Wilcox,32.105,-87.597,l
+Ratcliffe Lease Mine|AR,Pulaski,34.699,-92.239,n
+Ratcliffe Mine|AR,Pulaski,34.700,-92.241,n;AR,Pulaski,34.701,-92.241,n
+Ratcliffe Old Workings Mine|AR,Pulaski,34.702,-92.240,n
+Ratcliffe School|TX,DeWitt,29.004,-97.374,s
+Ratcliffe Stadium|CA,Fresno,36.768,-119.790,p
+Ratcliffs Landing|MS,Yazoo,32.774,-90.533,
+Rate Homestead|WY,Fremont,42.494,-108.534,;WY,Washakie,43.513,-107.591,
+Rate Reservoir|WY,Fremont,42.835,-108.429,l
+Rate Sheep Camp|WY,Fremont,43.279,-107.778,;WY,Natrona,43.430,-107.275,
+Rate and Huson Dam|WY,Sheridan,44.683,-106.469,d
+Rate and Huson Reservoir|WY,Sheridan,44.649,-106.464,l
+Raters Corners|NY,Chautauqua,42.178,-79.673,
+Ratford Cemetery|AR,Madison,35.817,-93.526,g
+Rath Camp|SC,Jasper,32.477,-81.188,
+Rath Cemetery|MI,Monroe,41.956,-83.554,g
+Rath City Boot Hill Cemetery|TX,Stonewall,33.011,-100.181,g
+Rath Lake|SD,McPherson,45.896,-99.102,l
+Rath Park|NY,Nassau,40.703,-73.671,p
+Ratham Park|OH,Butler,39.523,-84.403,p
+Rathaus Hall|NY,Queens,40.737,-73.816,
+Rathbon Pond|RI,Washington,41.601,-71.620,l
+Rathbone Cemetery|NY,Steuben,42.126,-77.318,g
+Rathbone Lake|MT,Gallatin,44.850,-111.133,l
+Rathborne Swamp|LA,Lafourche,29.818,-90.680,q
+Rathbun|IA,Appanoose,40.798,-92.887,
+Rathbun And Chase Cemetery|NY,Cayuga,42.738,-76.605,g
+Rathbun Branch Kern County Library|CA,Kern,35.426,-119.024,
+Rathbun Cemetery|IA,Jackson,42.040,-90.556,g
+Rathbun Dam|IA,Appanoose,40.835,-92.870,d
+Rathbun Fish Hatchery|IA,Appanoose,40.831,-92.874,
+Rathbun Free Memorial Library|CT,Middlesex,41.453,-72.462,
+Rathbun Irrigation Number 1 Dam|WY,Hot Springs,43.517,-107.832,d
+Rathbun Irrigation Number 1 Reservoir|WY,Hot Springs,43.517,-107.832,l
+Rathbun Lake|IA,Appanoose,40.867,-93.009,l
+Rathbun Lake Airport|IA,Appanoose,40.852,-92.859,ax
+Rathbun Mentoal Health Center|IA,Wayne,40.758,-93.319,h
+Rathbun Pit|VT,Addison,44.077,-73.084,n
+Rathbun Pond|NY,Washington,43.424,-73.256,l
+Rathbun Ranch|WY,Hot Springs,43.546,-107.828,
+Rathbun Research Center|IA,Appanoose,40.831,-92.874,
+Rathbun School|PA,Elk,41.491,-78.466,s;WY,Crook,44.712,-104.800,s
+Rathbun State Resort Area|IA,Appanoose,40.880,-92.932,p
+Rathbun State Wildlife Area|IA,Lucas,40.899,-93.098,p
+Rathbun Station|PA,Elk,41.485,-78.438,
+Rathbunville School|NY,Washington,43.496,-73.378,s
+Rathburn Bridge|PA,Lehigh,40.556,-75.518,r
+Rathburn Cemetery|MO,Scotland,40.505,-92.006,g;NY,Chautauqua,42.521,-79.064,g
+Rathburn Lake|MI,Mason,43.884,-86.216,q
+Rathburn Mine|CA,Colusa,39.077,-122.449,n
+Rathburn School|MI,Oceana,43.626,-86.199,s
+Rathburn Station|TN,Hamilton,35.289,-85.169,
+Rathdrum Elementary School|ID,Kootenai,47.813,-116.894,s
+Rathdrum Mountain|ID,Kootenai,47.847,-116.927,m
+Rathdrum Police Department|ID,Kootenai,47.811,-116.897,
+Rathdrum Upper Elementary School|ID,Kootenai,47.812,-116.894,s
+Rather Cemetery|AL,Morgan,34.543,-86.987,g;TX,Shelby,31.689,-94.017,g;TX,Smith,32.179,-95.329,g
+Rather Ford Bridge|MS,Hinds,32.101,-90.570,r
+Rather House|TX,Travis,30.293,-97.733,
+Rather Junior High School|TX,Fannin,33.585,-96.179,s
+Rather Residence Hall|MI,Ingham,42.733,-84.497,
+Rather School|MI,Ionia,42.952,-85.067,s
+Rathermel School|WI,Adams,44.163,-89.618,sx
+Rathert Stadium|KS,Geary,39.037,-96.845,
+Rathgeber Ranch|TX,Wichita,33.847,-98.459,
+Rathhaus|VA,Roanoke,37.356,-79.942,
+Rathie Park|IL,DuPage,41.859,-88.118,p
+Rathje Park|IL,DuPage,41.859,-88.118,p
+Rathmann School|IL,Kankakee,41.162,-87.982,sx
+Rathole Mountain|VA,Botetourt,37.661,-79.774,m
+Ratigan Lake|MI,Kent,43.035,-85.430,l
+Ratine Campground|MT,Carbon,45.090,-109.324,
+Ratio Mountain|MT,Jefferson,46.024,-112.177,m
+Ratio School|AR,Phillips,34.257,-90.943,sx
+Ratkay Point|CA,San Diego,32.726,-117.258,
+Ratler Cemetery|TX,Mills,31.384,-98.761,g
+Ratlief Cemetery|TN,Lincoln,35.159,-86.433,g
+Ratliff|NM,Guadalupe,35.001,-104.502,
+Ratliff Airport|TX,Erath,32.264,-98.109,ax
+Ratliff Cemetery|AL,Morgan,34.536,-86.876,g;AR,Sharp,36.287,-91.322,g;KY,Floyd,37.545,-82.830,g;KY,Johnson,37.776,-82.848,g;KY,Pike,37.338,-82.392,g;MO,Reynolds,37.261,-90.973,g;TX,Williamson,30.811,-97.764,g;VA,Buchanan,37.182,-82.011,g;VA,Buchanan,37.272,-82.132,g;VA,Dickenson,37.083,-82.457,g
+Ratliff Chapel|MS,Hinds,32.362,-90.569,c;MS,Hinds,32.385,-90.568,cx
+Ratliff City Cemetery|OK,Carter,34.455,-97.513,g
+Ratliff City Police Department|OK,Carter,34.450,-97.515,
+Ratliff City Volunteer Fire Department|OK,Carter,34.449,-97.512,
+Ratliff Dam|TX,Llano,30.569,-98.802,d
+Ratliff Farms|OH,Ross,39.399,-83.329,
+Ratliff Ferry|MS,Madison,32.594,-89.840,
+Ratliff Industrial Park|AL,Morgan,34.608,-87.039,
+Ratliff Island|TN,Obion,36.493,-89.338,i
+Ratliff Lake|LA,West Feliciana,30.843,-91.497,l;MO,Harrison,40.197,-93.823,l;TX,Llano,30.569,-98.802,l;TX,San Saba,31.230,-98.670,l
+Ratliff Lake Dam|MO,Harrison,40.198,-93.824,d;MS,Oktibbeha,33.325,-88.707,d;TX,San Saba,31.230,-98.669,d
+Ratliff Landing|LA,West Feliciana,30.876,-91.513,
+Ratliff Millpond|SC,Kershaw,34.322,-80.385,l;SC,Kershaw,34.341,-80.394,l
+Ratliff Park|KY,Caldwell,37.099,-87.884,p;TX,Lubbock,33.546,-101.933,p
+Ratliff Pen Windmill|TX,King,33.530,-100.384,
+Ratliff Place|ID,Owyhee,42.074,-115.943,
+Ratliff Ranch|NM,Socorro,33.891,-106.244,x;TX,Ector,31.955,-102.353,;TX,Glasscock,31.806,-101.708,
+Ratliff School|KY,Knott,37.388,-82.919,sx;KY,Menifee,37.996,-83.575,sx
+Ratliff Stadium|TX,Ector,31.921,-102.365,p
+Ratliff Windmill|TX,Irion,31.206,-101.052,
+Ratliff and Sons Ranch Airport|AR,Scott,34.767,-94.059,ax
+Ratliffe Mine|AL,Jefferson,33.538,-86.639,n
+Ratliffs Ferry|MS,Madison,32.593,-89.840,x
+Ratlift Park|TX,Midland,32.022,-102.077,p
+Ratlum Mountain|CT,Hartford,41.889,-72.928,m
+Ratnour Bridge|NY,Onondaga,43.071,-76.031,r
+Raton Catholic School|NM,Colfax,36.903,-104.439,s
+Raton City Police Department|NM,Colfax,36.905,-104.440,
+Raton Downtown Historic District|NM,Colfax,36.903,-104.439,
+Raton Fire and Emergency Services|NM,Colfax,36.903,-104.439,
+Raton Group|NM,Taos,36.665,-105.432,n
+Raton High School|NM,Colfax,36.887,-104.452,s
+Raton Historical Marker|NM,Colfax,36.903,-104.439,p
+Raton Middle School|NM,Colfax,36.920,-104.439,s
+Raton Mine|NM,Colfax,36.634,-105.217,n
+Raton Municipal Airport/Crews Field|NM,Colfax,36.742,-104.502,a
+Raton Museum|NM,Colfax,36.903,-104.439,
+Raton Pass|NM,Colfax,36.991,-104.487,w
+Raton Pass Historical Marker|NM,Colfax,36.903,-104.439,p
+Raton Ranch|NM,Lincoln,33.538,-105.304,x
+Raton Trap Club|NM,Colfax,36.746,-104.507,
+Raton Tunnel|NM,Colfax,36.990,-104.489,v
+Raton Water Works|NM,Colfax,36.903,-104.439,
+Raton Weather Station|NM,Colfax,36.903,-104.439,;NM,Colfax,36.983,-104.384,
+Rats Windmill|NM,Quay,35.360,-103.069,
+Ratscat|NM,Otero,32.883,-106.347,
+Rattail Lake|MN,Hennepin,45.070,-93.725,l
+Rattail Lakes|MI,Osceola,43.816,-85.205,l
+Rattail Windmill|NM,Catron,34.552,-107.995,
+Rattalee Lake|MI,Oakland,42.778,-83.584,l
+Rattan Bay|NC,Carteret,35.048,-76.475,b
+Rattan Bridge|TN,Rhea,35.481,-84.957,r
+Rattan Cemetery|OK,Pushmataha,34.191,-95.401,g
+Rattan Creek Trail|TX,Travis,30.447,-97.757,t
+Rattan Elementary School|OK,Pushmataha,34.199,-95.421,s
+Rattan Fire Department|LA,Sabine,31.370,-93.518,;OK,Pushmataha,34.200,-95.413,
+Rattan High School|OK,Pushmataha,34.199,-95.421,s
+Rattan Junior High School|OK,Pushmataha,34.199,-95.421,s
+Rattan Police Department|OK,Pushmataha,34.198,-95.414,
+Rattan Trail|OK,Pushmataha,34.334,-95.377,t
+Ratteree Cemetery|TN,Henry,36.485,-88.092,g
+Rattle Cemetery|MO,Warren,38.766,-91.248,g
+Rattle Creek Cabin|ID,Bonner,48.325,-116.172,x
+Rattle Hill|NY,Sullivan,41.973,-74.769,m
+Rattle Lake|MN,Cook,48.054,-91.005,l
+Rattle Mountain|ID,Bonner,48.320,-116.083,m
+Rattle River Shelter|NH,Coos,44.380,-71.107,
+Rattle River Trail|NH,Coos,44.371,-71.111,t
+Rattle Rock Saddle|AZ,Cochise,31.900,-109.310,w
+Rattle Run Cemetery|MI,St. Clair,42.865,-82.598,g
+Rattle Slough|KY,Union,37.835,-87.886,l
+Rattle Snake Cove Recreation Site|AZ,Maricopa,33.849,-111.634,
+Rattle Snake Hill|TX,Tom Green,31.614,-100.353,m
+Rattle Snake Hill Cemetery|SD,Jackson,43.662,-101.444,g
+Rattle Snake Jack Mine|SD,Lawrence,44.329,-103.672,n
+Rattle Tank|NM,Rio Arriba,36.494,-106.814,l
+Rattle Trap|KY,Shelby,38.302,-85.044,
+Rattlebone Lake|MT,Lincoln,48.691,-114.810,l
+Rattleburg School|VA,Page,38.638,-78.378,sx
+Rattler Butte|ID,Blaine,43.440,-114.302,m
+Rattler Football Field|CO,Otero,37.972,-103.545,p
+Rattler Ford|NC,Graham,35.348,-83.904,
+Rattler Ford Campground|NC,Graham,35.359,-83.916,p
+Rattler Hill|NV,Clark,35.838,-115.501,m
+Rattler Lake|ND,Divide,48.861,-103.748,q
+Rattler Mine|AZ,Pinal,33.143,-110.886,n;CA,Riverside,34.027,-114.525,n;CO,Teller,38.731,-105.147,n
+Rattler Park|CO,Fremont,38.280,-105.746,p
+Rattler Pit Stadium|TX,Hood,32.387,-97.919,p
+Rattler Reservoir|ID,Gooding,43.072,-114.948,l;ID,Lincoln,43.179,-113.788,l
+Rattlers Civic Arena|TX,Potter,35.208,-101.831,p
+Rattlesnake|KS,Stafford,38.099,-98.635,x;NM,Sierra,32.942,-107.554,n;NV,Humboldt,40.976,-118.592,x
+Rattlesnake Basin Cabin|AZ,Greenlee,33.550,-109.314,
+Rattlesnake Bay|FL,Holmes,30.800,-85.609,q;FL,Holmes,30.847,-85.995,q;NC,Brunswick,34.272,-78.160,q;NC,Tyrrell,35.704,-76.056,b
+Rattlesnake Bluff|IL,White,38.142,-88.141,m
+Rattlesnake Bomber Base Museum|TX,Ward,31.542,-103.128,
+Rattlesnake Branch Recreation Area|TN,Cocke,35.838,-82.953,p
+Rattlesnake Bridge|CA,El Dorado,38.814,-121.091,rx;GA,Brantley,31.271,-82.104,rx
+Rattlesnake Burn|AZ,Coconino,35.000,-111.882,
+Rattlesnake Butte|CA,Modoc,41.333,-121.090,m;CA,Modoc,41.441,-120.732,m;CA,Santa Clara,37.397,-121.645,m;CA,Siskiyou,41.764,-121.975,m;CO,Douglas,39.197,-104.844,m;CO,El Paso,39.071,-104.512,m;CO,Routt,40.308,-107.026,m;CO,Routt,40.574,-107.018,m;ID,Blaine,43.254,-113.253,m;ID,Blaine,43.254,-114.346,m;ID,Owyhee,43.556,-116.990,m;ID,Power,42.752,-113.161,m;MT,Big Horn,45.275,-107.669,m;MT,Blaine,48.137,-109.093,m;MT,Cascade,47.188,-110.864,m;MT,Chouteau,48.025,-109.613,m;MT,Chouteau,48.074,-109.940,m;MT,Chouteau,48.162,-110.031,m;MT,Custer,46.458,-105.102,m;MT,Dawson,46.873,-104.597,m;MT,Fergus,47.272,-108.970,m;MT,Garfield,47.150,-107.518,m;MT,Hill,48.911,-110.284,m;MT,Park,45.020,-110.650,m;MT,Petroleum,46.873,-108.178,m;MT,Powder River,45.418,-105.636,m;MT,Sanders,47.633,-114.664,m;MT,Teton,47.757,-112.159,m;MT,Treasure,46.229,-107.083,m;MT,Yellowstone,45.908,-108.438,m;ND,Billings,47.037,-103.172,m;ND,Emmons,46.551,-100.496,m;ND,Grant,46.151,-101.432,m;ND,Morton,46.520,-100.665,m;ND,Slope,46.365,-103.294,m;NE,Dawes,42.749,-103.059,m;OR,Crook,44.211,-119.778,m;OR,Gilliam,45.338,-120.451,m;OR,Harney,42.453,-119.277,m;OR,Harney,43.138,-118.881,m;OR,Lane,43.937,-122.886,m;SD,Corson,45.706,-100.592,m;SD,Meade,44.761,-102.879,m;SD,Mellette,43.438,-100.420,m;SD,Tripp,43.452,-99.657,m;SD,Ziebach,44.950,-101.858,m;TX,Upton,31.144,-102.060,m;UT,Emery,38.589,-110.435,m;WY,Campbell,43.663,-105.526,m;WY,Carbon,41.811,-107.010,m
+Rattlesnake Buttes|MT,Rosebud,46.751,-107.744,m
+Rattlesnake Camp|CA,Trinity,40.983,-123.160,;CA,Trinity,41.023,-123.193,
+Rattlesnake Campground|CA,Monterey,36.369,-121.693,;ID,Elmore,43.584,-115.696,;ID,Valley,44.266,-115.880,;WA,Okanogan,48.650,-120.565,
+Rattlesnake Canyon 1029-003 Dam|CA,Orange,33.728,-117.743,d
+Rattlesnake Canyon Park|CA,Santa Barbara,34.467,-119.687,p
+Rattlesnake Claims|CO,San Miguel,38.128,-108.035,n
+Rattlesnake Cobble|NY,Warren,43.420,-73.729,m
+Rattlesnake Corral|NM,Sierra,33.183,-107.802,
+Rattlesnake Cove|AZ,Maricopa,33.848,-111.631,b;FL,Franklin,29.691,-84.794,b;NH,Carroll,43.776,-71.517,b;NV,Clark,35.325,-114.601,b
+Rattlesnake Cove Campground|AZ,Maricopa,33.848,-111.634,
+Rattlesnake Creek Bridge|MT,Missoula,46.868,-113.985,r;MT,Missoula,46.872,-113.983,r
+Rattlesnake Creek Campground|ID,Lemhi,45.048,-114.705,
+Rattlesnake Creek Dam|ID,Owyhee,42.284,-115.996,d
+Rattlesnake Creek Trail|CA,Monterey,36.378,-121.681,t;UT,Iron,37.660,-112.876,t
+Rattlesnake Crossing|CA,Fresno,37.365,-119.102,
+Rattlesnake Dam|AL,Walker,33.640,-87.185,d;AZ,Santa Cruz,31.540,-110.545,d;CO,Larimer,40.367,-105.299,d;MT,Prairie,46.680,-104.747,d;TX,El Paso,31.553,-106.097,d
+Rattlesnake Den|NY,Columbia,42.391,-73.438,m
+Rattlesnake Draw Historic Site|NM,Lea,32.802,-103.506,
+Rattlesnake Draw Reservoir|ID,Owyhee,42.203,-115.351,l
+Rattlesnake Falls|TN,Maury,35.449,-87.263,f
+Rattlesnake Ferry|IL,Jackson,37.626,-89.431,
+Rattlesnake Fire Protection District Station 251|CO,Elbert,39.539,-104.610,
+Rattlesnake Fire Protection District Station 252|CO,Elbert,39.506,-104.530,
+Rattlesnake Fire Protection District Station 253|CO,Elbert,39.499,-104.656,
+Rattlesnake Fire Protection District Station 254|CO,Elbert,39.535,-104.476,
+Rattlesnake Fire Trail|CA,Sonoma,38.769,-122.792,t
+Rattlesnake Flats Trail|CA,San Luis Obispo,35.260,-120.885,t
+Rattlesnake Forks|WA,Yakima,46.810,-121.068,
+Rattlesnake Gap|AL,Shelby,33.390,-86.562,w;AZ,Greenlee,33.094,-109.160,w;CA,Trinity,40.705,-123.098,w;NC,Macon,35.114,-83.564,w;TN,Cocke,35.848,-82.944,w;TX,Brown,32.018,-98.894,w;TX,Howard,32.320,-101.204,w;TX,Val Verde,29.759,-101.133,w
+Rattlesnake Gap Camp|AZ,Greenlee,33.098,-109.162,
+Rattlesnake Gap Tank|AZ,Greenlee,33.098,-109.162,l
+Rattlesnake Garfield Drift Fence|NV,Mineral,38.317,-118.431,
+Rattlesnake Group|NM,Sandoval,35.527,-106.920,n
+Rattlesnake Guard Station|WA,Yakima,46.808,-121.056,
+Rattlesnake Gulch Mine|MT,Madison,45.451,-112.140,n
+Rattlesnake Gulch Reservoir|OR,Douglas,43.594,-123.526,l
+Rattlesnake Gully|FL,DeSoto,27.035,-81.707,q
+Rattlesnake Hammock|FL,Collier,26.111,-81.707,i;FL,Polk,27.695,-81.161,i
+Rattlesnake Hill|AZ,Apache,35.177,-109.144,m;AZ,Mohave,35.201,-113.913,m;CA,Calaveras,38.178,-120.360,m;CA,Plumas,40.128,-121.062,m;CA,Shasta,41.060,-122.472,m;CO,Custer,38.107,-105.386,m;CO,La Plata,37.101,-107.636,m;CO,Saguache,38.094,-106.074,m;CT,Hartford,41.842,-72.916,m;CT,Litchfield,41.879,-73.326,m;CT,Litchfield,42.036,-73.311,m;CT,New Haven,41.474,-73.248,m;CT,Tolland,42.033,-72.407,m;CT,Windham,41.823,-72.135,m;CT,Windham,41.891,-71.867,m;DE,Sussex,38.780,-75.298,m;IL,Alexander,37.284,-89.240,m;KY,Caldwell,37.247,-87.878,m;MA,Berkshire,42.314,-73.302,m;MA,Essex,42.617,-71.133,m;MA,Franklin,42.506,-72.302,m;MA,Hampden,42.033,-72.340,m;MA,Middlesex,42.653,-71.780,m;MA,Norfolk,42.090,-71.143,m;MA,Norfolk,42.232,-71.038,m;MA,Worcester,42.388,-71.674,m;MA,Worcester,42.415,-71.678,m;MA,Worcester,42.442,-71.575,m;MA,Worcester,42.455,-72.253,m;MN,Wabasha,44.403,-92.154,m;MO,Jackson,38.944,-94.154,m;MO,Johnson,38.894,-93.665,m;MT,Cascade,47.505,-110.933,m;MT,Powder River,45.782,-105.304,m;ND,Morton,46.433,-101.161,m;ND,Morton,46.569,-101.032,m;NE,Dixon,42.695,-96.843,m;NE,Furnas,42.074,-103.758,m;NH,Hillsborough,43.139,-71.731,m;NH,Merrimack,43.075,-71.423,m;NH,Merrimack,43.229,-71.574,m;NH,Merrimack,43.235,-71.684,m;NH,Rockingham,42.950,-71.366,m;NH,Rockingham,43.026,-71.215,m;NH,Sullivan,43.281,-72.402,m;NM,Lincoln,34.242,-105.459,m;NM,Otero,32.370,-106.134,m;NM,Sierra,33.417,-107.368,m;NM,Torrance,34.569,-105.827,m;NV,Churchill,39.490,-118.752,m;NV,Douglas,38.852,-119.509,m;NY,Delaware,41.893,-75.160,m;NY,Orange,41.395,-74.006,m;OR,Union,45.012,-117.745,m;PA,Adams,39.969,-77.264,m;PA,Bucks,40.577,-75.206,m;PA,Elk,41.294,-78.571,m;TX,Coryell,31.116,-97.861,m;TX,Hemphill,35.793,-100.099,m;VT,Windsor,43.328,-72.430,m;WA,Spokane,47.781,-117.445,m;WY,Converse,42.644,-105.524,m;WY,Goshen,41.927,-104.092,m;WY,Natrona,42.917,-106.867,m
+Rattlesnake Hill State Wildlife Management Area|NY,Livingston,42.531,-77.881,p
+Rattlesnake Hills|MI,Montmorency,45.064,-84.265,m
+Rattlesnake Hills Research Natural Area|WA,Benton,46.448,-119.614,p
+Rattlesnake Island|CA,Lake,39.010,-122.679,i;FL,Baker,30.512,-82.368,i;FL,St. Johns,29.699,-81.230,i;FL,Volusia,28.891,-81.019,i;FL,Volusia,29.088,-81.173,i;MD,Worcester,38.093,-75.314,i;ME,Oxford,44.234,-70.899,i;MI,Cass,42.067,-86.176,i;NC,Currituck,36.258,-75.859,i;NH,Belknap,43.566,-71.288,i;NM,San Miguel,35.384,-104.231,i;NM,Sierra,33.193,-107.189,i;NY,Greene,42.376,-73.797,i;OH,Ottawa,41.679,-82.850,i;OK,McCurtain,33.995,-94.945,i;TX,Aransas,28.195,-96.832,i;TX,Baylor,33.750,-99.220,i;TX,Cameron,26.327,-97.329,i;TX,Matagorda,28.669,-96.038,i;TX,Wise,33.192,-97.858,i
+Rattlesnake Island Airport|OH,Ottawa,41.679,-82.847,a
+Rattlesnake Key|FL,Levy,29.159,-83.064,i;FL,Manatee,27.556,-82.619,i;FL,Monroe,25.167,-80.358,i
+Rattlesnake Knob|GA,Rabun,34.935,-83.346,m;GA,Towns,34.877,-83.685,m;GA,Towns,34.910,-83.840,m;GA,Towns,34.976,-83.644,m;GA,Union,34.708,-84.099,m;KY,Casey,37.427,-84.984,m;KY,Ohio,37.404,-86.649,m;MO,Butler,36.620,-90.582,m;NC,Buncombe,35.481,-82.267,m;NC,Cherokee,35.173,-83.777,m;NC,Henderson,35.400,-82.438,m;NC,Jackson,35.180,-83.134,m;NC,Jackson,35.185,-83.015,m;NC,Jackson,35.249,-83.296,m;NC,Macon,35.096,-83.219,m;NC,Macon,35.116,-83.560,m;NC,Macon,35.236,-83.534,m;NC,Macon,35.256,-83.679,m;NC,Swain,35.389,-83.402,m;NC,Swain,35.551,-83.399,m;NY,Essex,44.357,-73.778,m;OH,Ross,39.287,-82.856,m;OH,Ross,39.363,-82.834,m;WI,Sauk,43.624,-89.875,m;WV,Braxton,38.671,-80.982,m;WV,Calhoun,38.904,-81.194,m;WV,Logan,37.868,-81.999,m
+Rattlesnake Knoll|NV,White Pine,39.043,-114.515,m
+Rattlesnake Lake|AL,Walker,33.633,-87.183,l;AZ,Greenlee,33.515,-109.319,l;CA,Del Norte,41.701,-123.949,l;CA,Madera,37.478,-119.190,l;CA,Trinity,41.024,-123.193,l;FL,Bay,30.427,-85.657,l;FL,Orange,28.466,-81.406,l;FL,Polk,27.946,-81.666,l;ID,Idaho,45.582,-115.075,l;MI,Lake,43.869,-85.807,l;MS,Greene,31.002,-88.716,l;NE,Cherry,42.397,-101.917,l;SD,Ziebach,44.707,-101.715,l;TX,El Paso,31.553,-106.097,l;TX,Hays,30.106,-97.993,l;TX,Houston,31.097,-95.743,l;WA,Adams,46.832,-118.281,l;WA,Douglas,48.006,-119.190,l;WA,King,47.430,-121.775,l
+Rattlesnake Lumps|FL,Monroe,24.690,-81.533,i
+Rattlesnake Maintenance Station|NV,Nye,38.440,-116.171,
+Rattlesnake Marsh|WI,Wood,44.388,-90.307,q
+Rattlesnake Mesa|AZ,Coconino,34.989,-111.872,m;AZ,Graham,32.712,-110.325,m;CO,Rio Blanco,40.077,-107.789,m
+Rattlesnake Mine|AZ,Apache,36.900,-109.271,n;AZ,Gila,33.946,-111.427,n;CA,Nevada,39.458,-120.730,n;CA,Placer,39.079,-120.667,n;CA,San Bernardino,35.095,-115.083,n;CA,Shasta,40.561,-122.452,n;CO,Montrose,38.357,-109.045,n;CO,San Miguel,37.978,-108.979,n;GA,Dade,34.956,-85.519,n;NV,Esmeralda,37.274,-117.244,n;SD,Pennington,43.883,-103.371,n
+Rattlesnake Mound|IL,St. Clair,38.644,-90.063,m;TX,Brazoria,29.205,-95.111,m;WI,Adams,43.886,-89.834,m
+Rattlesnake Mountain|AL,Cleburne,33.756,-85.622,m;AR,Polk,34.463,-94.014,m;AR,Saline,34.830,-92.677,m;CA,Del Norte,41.625,-123.949,m;CA,Nevada,39.316,-120.531,m;CA,Riverside,34.033,-117.403,m;CA,San Bernardino,34.356,-117.086,m;CA,San Diego,32.621,-116.294,m;CA,Siskiyou,41.924,-123.239,m;CO,Fremont,38.324,-105.788,m;CT,Hartford,41.700,-72.833,m;GA,Union,34.778,-83.840,m;ID,Elmore,43.623,-115.580,m;MA,Franklin,42.598,-72.446,m;MA,Hampden,42.078,-72.185,m;ME,Cumberland,43.967,-70.485,m;ME,Oxford,43.859,-70.923,m;ME,Oxford,44.252,-70.967,m;ME,Oxford,44.270,-70.813,m;MT,Lewis and Clark,46.820,-112.023,m;NC,Ashe,36.379,-81.321,m;NC,Swain,35.493,-83.286,m;NH,Carroll,43.791,-71.189,m;NH,Carroll,44.029,-71.091,m;NH,Cheshire,42.815,-72.343,m;NH,Grafton,43.807,-71.840,m;NH,Strafford,43.466,-71.170,m;NJ,Sussex,41.132,-74.863,m;NV,Elko,40.252,-115.607,m;NV,Washoe,39.472,-119.758,m;NV,White Pine,39.733,-115.788,m;NY,Essex,44.251,-73.553,m;NY,Essex,44.403,-73.433,m;OK,Le Flore,34.780,-94.987,m;OR,Douglas,43.107,-122.424,m;TX,Blanco,30.449,-98.396,m;TX,Bosque,31.768,-97.812,m;TX,Bosque,31.774,-97.718,m;TX,Eastland,32.363,-98.512,m;TX,Kendall,30.014,-98.893,m;TX,Mitchell,32.104,-101.247,m;TX,Montague,33.511,-97.863,m;TX,Young,33.374,-98.475,m;UT,Utah,40.287,-111.427,m;VA,Fauquier,38.865,-78.043,m;VT,Windham,43.075,-72.691,m;WA,Benton,46.406,-119.611,m;WA,Ferry,48.246,-118.194,m;WA,King,47.451,-121.804,m;WA,Okanogan,48.843,-119.673,m;WA,Stevens,48.608,-117.963,m;WY,Park,44.588,-109.297,m
+Rattlesnake Mountain Farm|PA,Centre,40.926,-77.936,
+Rattlesnake Mountain Trail|NH,Grafton,43.811,-71.834,t
+Rattlesnake Mountain Tunnel|NC,Swain,35.519,-83.270,v
+Rattlesnake Mountains|TX,Brewster,29.246,-103.561,m
+Rattlesnake Mountains Mine|WY,Natrona,42.846,-107.349,n
+Rattlesnake Narrows|AR,Franklin,35.216,-94.030,w
+Rattlesnake National Recreation Area|MT,Missoula,47.029,-113.850,p
+Rattlesnake Number 1 Dam|WY,Johnson,44.498,-106.431,d
+Rattlesnake Number 1 Reservoir|WY,Johnson,44.500,-106.433,l
+Rattlesnake Number 2 Dam|MT,Wibaux,46.725,-104.310,d
+Rattlesnake Number Two Mine|CO,Montrose,38.194,-108.865,n
+Rattlesnake Park Mine|CO,Larimer,40.356,-105.298,n
+Rattlesnake Pass|AZ,Pima,32.376,-111.143,w;UT,Box Elder,41.897,-112.538,w;UT,Utah,40.077,-112.046,w;WY,Carbon,41.700,-106.583,w
+Rattlesnake Pasture Tank|AZ,Greenlee,33.094,-109.152,l
+Rattlesnake Peak|AZ,Cochise,31.427,-110.375,m;AZ,Cochise,31.909,-109.312,m;AZ,Pima,32.365,-110.811,m;CA,Los Angeles,34.272,-117.777,m;CA,Orange,33.817,-117.772,m;CA,Plumas,40.172,-120.743,m;CA,Sierra,39.683,-120.789,m;ID,Bannock,42.495,-112.326,m;ID,Idaho,45.213,-115.485,m;MA,Hampden,42.100,-72.418,m;NE,Sheridan,42.926,-102.477,m;NV,Clark,36.195,-114.215,m;UT,Beaver,38.335,-112.530,m;UT,Juab,39.815,-112.101,m;UT,Sanpete,39.195,-111.625,m
+Rattlesnake Peaks|WA,Yakima,46.752,-121.249,m
+Rattlesnake Petes Pond|SD,Perkins,45.057,-102.020,l
+Rattlesnake Placers|NM,Sierra,32.938,-107.561,n
+Rattlesnake Point|AZ,Navajo,34.340,-110.304,m;CA,Butte,39.470,-121.409,;CA,Tehama,40.275,-121.710,;CA,Trinity,40.328,-123.280,;CA,Tulare,36.424,-118.419,;ID,Clark,44.062,-112.708,m;ID,Idaho,45.556,-115.109,m;ID,Nez Perce,46.509,-116.560,;MD,Cecil,39.370,-75.920,;MD,Talbot,38.673,-76.122,;MN,Wabasha,44.201,-92.485,;ND,Grant,46.609,-101.879,;NY,Monroe,43.233,-77.616,;OR,Jackson,42.205,-122.611,m;OR,Klamath,42.346,-121.829,;TX,Aransas,28.056,-97.134,;TX,Brazoria,29.030,-95.218,;TX,Coryell,31.108,-97.885,;TX,Matagorda,28.620,-96.158,;TX,McCulloch,31.266,-99.535,m;UT,Sevier,38.927,-111.779,m;UT,Utah,40.147,-111.544,m;WA,Douglas,48.051,-119.691,m;WA,Okanogan,48.255,-119.754,m;WI,Crawford,43.164,-90.708,m
+Rattlesnake Point Cemetery|MD,Talbot,38.668,-76.117,g
+Rattlesnake Pond|FL,Lafayette,29.919,-83.223,q;NH,Strafford,43.356,-71.080,l;TX,San Saba,31.103,-98.675,l
+Rattlesnake Prospect|CA,Inyo,37.377,-118.619,n
+Rattlesnake Raceway|TX,Midland,31.913,-102.045,
+Rattlesnake Ranch|FL,Osceola,27.895,-81.104,;TX,Houston,31.129,-95.666,
+Rattlesnake Ranch Number One Upper Dam|UT,San Juan,37.289,-109.300,d
+Rattlesnake Ranch Number Two Dam|UT,San Juan,38.288,-109.307,d
+Rattlesnake Ranch Number Two Reservoir|UT,San Juan,38.288,-109.305,l
+Rattlesnake Ranger Station|WA,Yakima,46.816,-120.942,
+Rattlesnake Reservoir|AZ,Mohave,36.581,-113.438,l;CA,Orange,33.729,-117.739,l;ID,Owyhee,42.285,-115.998,l;MT,Yellowstone,45.900,-108.424,l;NV,Elko,41.910,-116.370,l;OR,Harney,43.025,-119.081,l;OR,Malheur,43.956,-118.040,l;OR,Malheur,44.108,-117.615,l;UT,Emery,38.926,-110.558,l
+Rattlesnake Reservoir Dam|MT,Yellowstone,45.900,-108.422,d
+Rattlesnake Reservoir Number 2|OR,Malheur,42.287,-117.567,l
+Rattlesnake Ridge Elementary School|AZ,Pima,32.358,-111.127,s;AZ,Pima,32.361,-111.123,s
+Rattlesnake Ridge Fire Station|KY,McCreary,36.715,-84.622,
+Rattlesnake Ridge Trail|TN,Unicoi,36.155,-82.331,t
+Rattlesnake Road|WA,Okanogan,48.488,-118.808,t
+Rattlesnake Rock|TN,Monroe,35.346,-84.058,m
+Rattlesnake Run School|PA,Chester,39.869,-75.956,s
+Rattlesnake School|KY,Carter,38.252,-83.048,sx;MO,Gentry,40.119,-94.320,sx;MT,Blaine,48.077,-109.096,sx;MT,Missoula,46.892,-113.967,s;MT,Rosebud,46.729,-107.671,sx;PA,Clarion,41.358,-79.381,s
+Rattlesnake Shaft|NV,Nye,38.704,-117.072,n
+Rattlesnake Slope State Wildlife Recreation Area|WA,Benton,46.360,-119.518,p
+Rattlesnake Springs|WA,Douglas,47.451,-119.759,l
+Rattlesnake Springs Cemetery|NM,Eddy,32.108,-104.460,g
+Rattlesnake Springs Historic District|NM,Eddy,32.176,-104.377,
+Rattlesnake Springs Picnic Area|NM,Eddy,32.111,-104.466,p
+Rattlesnake Springs Wayside Park|OR,Baker,44.527,-117.398,px
+Rattlesnake Summit|CA,Mendocino,39.785,-123.548,m;NV,Mineral,38.323,-118.411,w;UT,Millard,39.284,-113.702,m
+Rattlesnake Swamp|CT,Hartford,42.016,-72.701,q;NC,Brunswick,34.157,-78.323,q
+Rattlesnake Tank|AZ,Apache,35.126,-109.734,l;AZ,Cochise,31.571,-109.853,l;AZ,Coconino,34.991,-111.873,l;AZ,Coconino,35.095,-112.329,l;AZ,Graham,32.930,-109.581,l;AZ,Greenlee,33.102,-109.169,l;AZ,Greenlee,33.200,-109.464,l;AZ,Greenlee,33.513,-109.315,l;AZ,Navajo,34.385,-110.240,l;AZ,Navajo,34.613,-110.338,l;AZ,Navajo,34.869,-110.372,l;AZ,Pinal,32.671,-110.877,l;AZ,Santa Cruz,31.401,-111.163,l;AZ,Yavapai,34.770,-111.639,l;AZ,Yavapai,35.002,-112.336,l;NM,Catron,33.241,-108.797,l;NM,Catron,33.697,-108.793,l;NM,Doña Ana,31.944,-107.093,l;NM,Doña Ana,32.526,-107.249,l;NM,Hidalgo,31.414,-108.759,l;NM,Luna,32.422,-108.219,l;NM,San Miguel,35.356,-103.846,l;NM,San Miguel,35.367,-105.699,l;NM,Sandoval,35.709,-107.284,l;NM,Sierra,33.216,-107.632,l;NM,Socorro,33.747,-107.345,l;TX,Culberson,31.656,-104.732,l;TX,Hudspeth,31.643,-105.802,l;TX,Lamb,33.864,-102.499,l;TX,Mitchell,32.284,-100.972,l
+Rattlesnake Tanks|TX,El Paso,31.966,-106.418,l
+Rattlesnake Tanks Number Two|AZ,Greenlee,33.102,-109.170,l
+Rattlesnake Trail|CA,Del Norte,41.702,-123.949,t;CA,Los Angeles,34.243,-118.067,t;CA,Los Angeles,34.359,-117.888,t;CA,Santa Barbara,34.561,-119.856,t;ID,Valley,44.307,-115.798,t;NH,Carroll,43.778,-71.532,t;OR,Douglas,42.862,-122.754,t;OR,Harney,43.772,-118.817,t;PA,Centre,40.925,-78.017,t;PA,Clinton,41.471,-77.665,t;TN,Unicoi,36.156,-82.329,t;UT,Iron,38.142,-112.731,t;VA,Fauquier,38.862,-78.042,t;WA,Columbia,46.178,-117.679,t;WA,Yakima,46.709,-121.292,t;WV,Pocahontas,38.426,-79.733,t
+Rattlesnake Tunnel|CO,Larimer,40.366,-105.308,v
+Rattlesnake Water Hole Number One|ID,Blaine,43.268,-113.230,l
+Rattlesnake Water Hole Number Two|ID,Blaine,43.266,-113.218,l
+Rattlesnake Way|OR,Douglas,43.131,-122.403,t
+Rattlesnake Well|NM,Chaves,33.744,-104.363,
+Rattlesnake Wilderness|MT,Missoula,47.042,-113.887,
+Rattlesnake Windmill|AZ,Apache,35.018,-109.379,;NM,Chaves,33.031,-104.170,;NM,De Baca,34.195,-104.355,;NM,San Miguel,35.377,-103.854,;TX,Martin,32.189,-101.961,
+Rattletrap Cemetery|MS,Neshoba,32.928,-89.254,g
+Rattlewood Golf Course|MD,Montgomery,39.336,-77.199,
+Rattling Jack Mine|CO,Lake,39.258,-106.264,n
+Rattling Run Trail|PA,Dauphin,40.428,-76.781,t
+Rattling Valley Hill|CT,Middlesex,41.380,-72.422,m
+Ratto Ranch|NV,White Pine,39.554,-115.763,
+Ratto Theatre|CA,Amador,38.393,-120.803,
+Ratto Winery|CA,Sonoma,38.842,-122.989,
+Rattray Ranch|OR,Gilliam,45.164,-120.464,
+Ratts Cemetery|IN,Morgan,39.466,-86.564,g
+Rattz Lake|WI,Chippewa,45.197,-91.346,l
+Ratzburgs Army Dam|MT,Toole,48.243,-111.459,d
+Ratzlaff Reservoir|OR,Polk,44.793,-123.342,l

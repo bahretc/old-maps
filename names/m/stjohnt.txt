@@ -1,0 +1,107 @@
+Saint John Tank|AZ,Gila,33.508,-110.740,l;TX,Culberson,31.440,-104.526,l
+Saint John The Apostle Roman Catholic Church|VA,Loudoun,39.121,-77.561,c
+Saint John The Baptist Catholic Cemetery|MN,Dakota,44.672,-92.967,g
+Saint John The Baptist Catholic School|CA,Napa,38.303,-122.288,s
+Saint John The Baptist Cemetery|PA,Allegheny,40.385,-79.966,g;PA,Lackawanna,41.444,-75.614,g
+Saint John The Baptist Church|NY,Chautauqua,42.483,-79.336,c;OH,Hamilton,39.263,-84.814,c
+Saint John The Baptist Community Center|LA,Orleans,29.944,-90.078,
+Saint John The Baptist Episcopal Cemetery|SD,Buffalo,43.969,-99.270,g
+Saint John The Baptist Hall|NY,Broome,42.123,-75.948,
+Saint John The Baptist Parochial School|NY,Schenectady,42.814,-73.941,s
+Saint John The Baptist Roman Catholic Church|KY,Campbell,39.046,-84.485,c;NY,Columbia,42.412,-73.687,c;NY,Dutchess,41.704,-73.931,c;NY,Montgomery,42.942,-74.180,c;NY,Oneida,43.209,-75.454,c;NY,Rensselaer,42.894,-73.591,c;NY,Schenectady,42.814,-73.941,c
+Saint John The Baptist School|CA,Contra Costa,37.920,-122.314,s
+Saint John The Baptist Ukrainian Church|NY,Suffolk,40.925,-72.666,c
+Saint John The Evangelist Cemetery|MT,Fallon,46.356,-104.283,g
+Saint John The Evangelist Church|NY,Kings,40.661,-73.993,c;NY,Tioga,42.222,-76.181,c
+Saint John The Evangelist Parochial School|NY,Oneida,43.066,-75.286,s
+Saint John The Evangelist Roman Catholic Cemetery|PA,Fayette,39.897,-79.731,g;PA,Wayne,41.562,-75.249,g
+Saint John The Evangelist Roman Catholic Church|NY,Oneida,43.067,-75.286,c;NY,Orange,41.405,-74.325,c;NY,Schenectady,42.814,-73.932,c;NY,Suffolk,40.799,-72.787,c;NY,Suffolk,40.922,-72.663,c
+Saint John The Evangelist School|CA,Sacramento,38.643,-121.331,s;NY,Schenectady,42.814,-73.932,s;NY,Suffolk,40.922,-72.663,s
+Saint John Tunnel|CO,Teller,38.792,-105.014,v
+Saint John Tunnel Mine|CO,Summit,39.588,-105.890,n
+Saint John the Apostle Catholic Church|AL,Tallapoosa,32.950,-85.956,c;IL,DuPage,41.897,-87.994,c;KS,Barber,37.017,-98.482,c;KS,Stafford,38.003,-98.753,c;ND,Ward,48.238,-101.332,c;NE,Lancaster,40.820,-96.617,c;OR,Clackamas,45.354,-122.607,c;OR,Clackamas,45.354,-122.608,c
+Saint John the Apostle Catholic School|VA,Virginia Beach (city),36.750,-76.005,s
+Saint John the Apostle Church|CT,Windham,41.677,-71.917,c;TX,Tarrant,32.824,-97.222,c
+Saint John the Apostle Roman Catholic Church|NJ,Union,40.631,-74.282,c
+Saint John the Apostle School|FL,Miami-Dade,25.826,-80.272,s;IL,DuPage,41.896,-87.995,s;NJ,Union,40.626,-74.303,s;OR,Clackamas,45.355,-122.607,s
+Saint John the Apostle United Methodist Church|TX,Tarrant,32.659,-97.137,c
+Saint John the Baptist Byzantine Catholic Cemetery|PA,Allegheny,40.354,-80.029,g;PA,Carbon,40.827,-75.862,g;PA,Fayette,39.882,-79.701,g
+Saint John the Baptist Byzantine Catholic Church|OH,Cuyahoga,41.403,-81.694,c;OH,Jefferson,40.321,-80.608,c;PA,Allegheny,40.427,-79.981,c
+Saint John the Baptist Cathedral|PA,Allegheny,40.383,-79.942,c
+Saint John the Baptist Catholic Cemetery|IL,Carroll,42.080,-90.128,g;IL,Randolph,38.212,-90.012,g;IL,St. Clair,38.403,-89.994,g;MN,Dakota,44.764,-93.326,g;MN,Ramsey,45.062,-93.203,g;MT,Missoula,47.015,-114.215,g;ND,Morton,46.467,-100.775,g;ND,Walsh,48.209,-97.347,g;PA,Allegheny,40.488,-79.776,g;WI,St. Croix,45.072,-92.176,g
+Saint John the Baptist Catholic Church|AL,Madison,34.712,-86.725,c;AL,Montgomery,32.371,-86.299,c;AR,Monroe,34.885,-91.193,c;AR,Randolph,36.338,-90.910,c;AZ,Apache,34.506,-109.361,c;CA,Contra Costa,37.919,-122.314,c;CO,Boulder,40.165,-105.099,c;CT,New Haven,41.335,-72.936,c;FL,Broward,26.164,-80.137,c;FL,Marion,29.111,-82.447,c;FL,Putnam,29.400,-81.509,c;IL,Carroll,42.091,-90.151,c;IL,Cook,41.603,-87.634,c;IL,Cook,41.729,-87.546,c;IL,Cook,41.802,-87.648,c;IL,Cook,41.834,-87.669,cx;IL,DuPage,41.868,-88.157,c;IL,Madison,38.672,-89.860,c;IL,St. Clair,38.408,-89.995,c;IN,Lake,41.680,-87.501,c;KS,Cloud,39.593,-97.407,c;KS,Meade,37.286,-100.345,c;KS,Mitchell,39.459,-98.102,c;LA,East Baton Rouge,30.647,-91.155,c;LA,Sabine,31.569,-93.480,c;LA,St. John the Baptist,30.045,-90.559,c;LA,West Baton Rouge,30.385,-91.237,c;MI,Alpena,45.050,-83.460,c;MI,Saginaw,43.458,-83.932,c;MI,Washtenaw,42.246,-83.618,c;MN,Blue Earth,44.161,-94.006,c;MN,Hennepin,45.243,-93.515,c;MN,Scott,44.775,-93.338,c;MO,Franklin,38.484,-90.941,c;MT,Missoula,47.015,-114.230,c;NE,Boone,41.854,-98.075,c;NE,Cedar,42.698,-97.366,c;NE,Thurston,42.115,-96.708,c;NE,Washington,41.457,-96.025,c;NM,Santa Fe,35.687,-105.938,c;NY,Westchester,40.925,-73.868,c;OH,Allen,40.801,-84.387,c;OH,Lucas,41.716,-83.480,c;OH,Miami,39.959,-84.171,c;OR,Clackamas,45.444,-122.638,c;PA,Bucks,40.496,-75.179,c;TX,Fayette,29.787,-96.859,c;WI,Dane,43.190,-89.455,c;WI,Fond du Lac,43.877,-88.291,c;WI,Green Lake,43.852,-89.142,c;WI,Jefferson,43.007,-88.803,c;WI,Kenosha,42.634,-88.017,c;WI,Marathon,44.787,-89.551,c;WI,Marquette,43.792,-89.320,c;WI,Outagamie,44.502,-88.330,c
+Saint John the Baptist Catholic Church Cemetery|PA,Lackawanna,41.388,-75.701,g
+Saint John the Baptist Catholic Church Convent|PA,Allegheny,40.488,-79.778,
+Saint John the Baptist Catholic Church Historical Marker|MI,Livingston,42.631,-83.797,p;MI,Monroe,41.912,-83.401,p
+Saint John the Baptist Catholic Convent|MO,St. Louis (city),38.579,-90.265,
+Saint John the Baptist Catholic Elementary School|MO,St. Louis (city),38.580,-90.264,s
+Saint John the Baptist Catholic School|CA,Orange,33.679,-117.900,s;CA,Santa Clara,37.426,-121.906,s;CA,Sonoma,38.610,-122.867,s;CO,Boulder,40.165,-105.099,s;IL,St. Clair,38.408,-89.961,s;MD,Montgomery,39.058,-76.996,s;MN,Dakota,44.673,-92.967,s;MN,Hennepin,44.897,-93.560,s;MN,Ramsey,45.064,-93.189,s;MN,Scott,44.668,-93.625,s;MN,Scott,44.775,-93.337,s;OR,Clackamas,45.443,-122.636,s;PA,Bucks,40.496,-75.179,s;WI,Green Lake,43.851,-89.142,s;WI,Marathon,44.924,-89.966,s
+Saint John the Baptist Cemetery|IA,Dubuque,42.470,-90.834,g;IL,Madison,38.671,-89.854,g;IL,Will,41.539,-88.095,g;IN,Benton,40.675,-87.422,g;KS,Ness,38.342,-99.696,g;LA,St. John the Baptist,30.045,-90.559,g;MA,Bristol,41.623,-70.952,g;NY,Onondaga,43.042,-76.194,g;NY,Schenectady,42.804,-73.925,g;OH,Hocking,39.429,-82.529,g;PA,Allegheny,40.374,-79.804,g;PA,Beaver,40.674,-80.290,g;PA,Cambria,40.376,-78.673,g;PA,Lackawanna,41.426,-75.679,g;PA,Luzerne,41.167,-76.090,g;PA,Luzerne,41.327,-75.828,g;PA,Luzerne,41.346,-75.768,g;SD,Tripp,43.470,-100.083,g;VA,Albemarle,38.017,-78.657,g;VT,Bennington,42.928,-73.234,g;WI,Brown,44.573,-88.108,g;WI,Door,45.025,-87.292,g;WI,Marathon,44.714,-89.665,g;WI,Marquette,43.810,-89.316,g;WI,Ozaukee,43.479,-87.991,g
+Saint John the Baptist Cemetery Historical Marker|MI,Ionia,43.094,-84.840,p
+Saint John the Baptist Chapel|LA,Tangipahoa,30.599,-90.550,c
+Saint John the Baptist Church|CT,Fairfield,41.226,-73.158,c;FL,Duval,30.330,-81.637,c;IA,Dubuque,42.451,-90.850,c;IL,Stark,41.175,-89.660,c;LA,Evangeline,30.684,-92.287,c;LA,Iberville,30.116,-91.188,c;LA,Orleans,29.994,-90.075,c;LA,Plaquemines,29.767,-90.018,c;LA,Red River,32.195,-93.478,c;MD,Montgomery,39.058,-76.996,c;MN,Marshall,48.354,-96.718,c;MN,Scott,44.668,-93.625,c;MN,Washington,45.158,-92.993,c;MO,St. Louis (city),38.580,-90.264,c;MT,Garfield,47.320,-106.911,c;MT,Prairie,46.675,-104.957,cx;NE,Dawes,42.682,-103.400,c;NJ,Bergen,40.817,-73.995,c;NY,Erie,42.894,-78.865,c;NY,Erie,42.974,-78.855,c;NY,Greene,42.414,-74.028,c;PA,Allegheny,40.345,-79.830,c;PA,Philadelphia,40.025,-75.220,c;RI,Kent,41.686,-71.525,c;RI,Providence,41.898,-71.412,c;TX,Bexar,29.471,-98.492,c;VA,Albemarle,38.017,-78.658,c;WA,King,47.370,-122.132,c;WA,King,47.577,-122.386,c;WI,Brown,44.565,-88.084,c
+Saint John the Baptist Church Historical Marker|MI,Ionia,43.094,-84.840,p
+Saint John the Baptist Church Number 3|LA,Orleans,29.957,-90.127,c
+Saint John the Baptist Church of Charenton|LA,Iberia,29.909,-91.670,c
+Saint John the Baptist Diocesan High School|NY,Suffolk,40.695,-73.292,s
+Saint John the Baptist Elementary School|IN,St. Joseph,41.691,-86.300,s;MA,Essex,42.526,-70.931,s;NE,Boone,41.855,-98.076,s
+Saint John the Baptist Episcopal Church|AZ,Maricopa,33.655,-112.148,c;CA,San Joaquin,38.137,-121.277,c;CA,Santa Cruz,36.975,-121.947,c;FL,Orange,28.528,-81.421,c;IL,Wabash,38.413,-87.761,c;ME,Knox,44.078,-69.184,c;WI,Marathon,44.962,-89.627,c
+Saint John the Baptist Grade School|WI,Outagamie,44.502,-88.330,s;WI,Sheboygan,43.748,-87.984,s
+Saint John the Baptist Greek Catholic Cemetery|CT,Fairfield,41.320,-73.203,g
+Saint John the Baptist Greek Orthodox Church|IL,Cook,42.041,-87.866,c;NE,Douglas,41.254,-95.956,c;OR,Washington,45.513,-122.826,c
+Saint John the Baptist Holy Angels Catholic Church|DE,New Castle,39.684,-75.745,c
+Saint John the Baptist Melkite Catholic Church|IL,Cook,41.908,-87.896,c
+Saint John the Baptist Onaka Cemetery|SD,Faulk,45.195,-99.470,g
+Saint John the Baptist Orthodox Cemetery|PA,Clearfield,40.928,-78.202,g
+Saint John the Baptist Orthodox Church|IA,Linn,41.994,-91.614,c;NJ,Passaic,40.908,-74.190,c;NY,Monroe,43.137,-77.598,c;NY,Nassau,40.701,-73.594,c;OH,Mahoning,41.076,-80.576,c
+Saint John the Baptist Orthodox Church Cemetery|NJ,Middlesex,40.531,-74.289,g;PA,Cambria,40.381,-78.872,g
+Saint John the Baptist Parish Health Unit|LA,St. John the Baptist,30.066,-90.552,
+Saint John the Baptist Parish Library|LA,St. John the Baptist,30.075,-90.474,
+Saint John the Baptist Parish Library Edgard Branch|LA,St. John the Baptist,30.046,-90.582,
+Saint John the Baptist Parish Library Garyville Branch|LA,St. John the Baptist,30.058,-90.619,
+Saint John the Baptist Parish Library Reserve Branch|LA,St. John the Baptist,30.058,-90.564,
+Saint John the Baptist Polish National Catholic Church Cemetery|PA,Luzerne,40.946,-75.957,g
+Saint John the Baptist Preschool and Head Start|LA,Orleans,29.944,-90.078,s
+Saint John the Baptist Roman Catholic Cemetery|PA,Bucks,40.500,-75.205,g;PA,Cambria,40.674,-78.796,g;PA,Fayette,40.072,-79.740,g;PA,Lehigh,40.663,-75.500,g;PA,Luzerne,41.321,-75.823,g;PA,Westmoreland,40.094,-79.603,g
+Saint John the Baptist Roman Catholic Church|CA,Butte,39.726,-121.843,c;CA,Napa,38.303,-122.287,c;LA,Orleans,29.944,-90.078,c;NH,Hillsborough,42.996,-71.483,c;NJ,Hudson,40.736,-74.062,c;NJ,Middlesex,40.489,-74.440,c;NY,Erie,42.630,-78.736,c;NY,New York,40.749,-73.993,c;NY,Niagara,43.174,-78.684,c;OH,Franklin,39.977,-82.999,c;OH,Paulding,41.077,-84.728,c;OH,Summit,41.054,-81.510,c;WI,Sheboygan,43.748,-87.984,c
+Saint John the Baptist Roman Catholic Curch|NJ,Bergen,41.002,-74.043,c
+Saint John the Baptist Romanian Orthodox Cemetery|RI,Providence,41.995,-71.483,g
+Saint John the Baptist Russian Orthodox Church|NJ,Union,40.613,-74.277,c;NY,Rockland,41.113,-74.050,c
+Saint John the Baptist School|IN,Allen,41.043,-85.145,s;IN,Lake,41.680,-87.502,s;IN,Warrick,37.951,-87.414,s;MA,Franklin,42.160,-72.476,s;MN,Hennepin,44.897,-93.560,s;MN,Scott,44.776,-93.337,s;MO,Franklin,38.484,-90.940,s;NE,Cass,41.006,-95.904,s;NJ,Bergen,41.003,-74.044,s;NY,Erie,42.911,-78.524,s;NY,Erie,42.974,-78.854,s;NY,Westchester,40.924,-73.868,s;OH,Hamilton,39.263,-84.814,s;OH,Paulding,41.076,-84.728,s;OH,Summit,41.054,-81.511,s;PA,Allegheny,40.487,-79.776,s;PA,Fayette,39.900,-79.719,s;PA,Montgomery,40.039,-75.275,s;PA,Westmoreland,40.096,-79.591,s;RI,Kent,41.687,-71.523,s;UT,Salt Lake,40.533,-111.881,s;WI,Brown,44.565,-88.083,s;WI,Dane,43.189,-89.453,s;WI,Jefferson,43.007,-88.802,s
+Saint John the Baptist Serbian Eastern Orthodox Church|IL,Cook,41.885,-87.884,c
+Saint John the Baptist Serbian Orthodox Church|CA,San Francisco,37.780,-122.442,c
+Saint John the Baptist Slovak Catholic Cemetery|PA,Lehigh,40.618,-75.463,g
+Saint John the Baptist Ukrainian Catholic|PA,Allegheny,40.428,-79.992,c
+Saint John the Baptist Ukrainian Catholic Church|NY,Onondaga,43.048,-76.180,c
+Saint John the Baptist Ukrainian Church Social Hall|PA,Allegheny,40.345,-79.830,
+Saint John the Beloved Catholic Church|DE,New Castle,39.735,-75.658,c
+Saint John the Beloved School|DE,New Castle,39.735,-75.658,s
+Saint John the Divine Church|OH,Seneca,41.149,-83.417,c
+Saint John the Divine Eastern Orthodox Church|WV,Ohio,40.059,-80.723,c
+Saint John the Divine Episcopal Church|FL,Hillsborough,28.018,-82.416,c;RI,Washington,41.505,-71.423,c;TX,Harris,29.743,-95.427,c
+Saint John the Divine Episcopal Church of Burkburnett|TX,Wichita,34.080,-98.561,c
+Saint John the Divine Greek Orthodox Church|FL,Duval,30.306,-81.630,c
+Saint John the Divine Lutheran Church|IL,Cook,41.703,-87.679,c
+Saint John the Divine Orthodox Church|LA,Calcasieu,30.153,-93.243,c
+Saint John the Evangelical Lutheran Church|MI,Gladwin,43.916,-84.602,c
+Saint John the Evangelist Catholic Cemetery|KS,Barton,38.521,-98.794,g;MI,Genesee,42.802,-83.711,g;MI,Huron,43.722,-82.940,g;WA,Clark,45.700,-122.609,g
+Saint John the Evangelist Catholic Church|CT,Hartford,41.670,-72.764,c;FL,Escambia,30.417,-87.229,c;GA,Fulton,33.656,-84.399,c;IN,Lake,41.449,-87.471,c;KS,Barton,38.518,-98.777,c;KS,Butler,37.820,-96.857,c;LA,Iberia,29.916,-91.670,c;LA,Iberville,30.291,-91.235,c;MD,Frederick,39.416,-77.408,c;MD,Prince George's,38.767,-76.898,c;MS,Harrison,30.372,-89.093,c;NE,Douglas,41.306,-96.343,c;OH,Allen,40.843,-84.336,c
+Saint John the Evangelist Catholic School|GA,Fulton,33.656,-84.398,s
+Saint John the Evangelist Cemetery|LA,Iberia,29.913,-91.672,g;MD,Prince George's,38.768,-76.897,g;NY,Suffolk,40.924,-72.662,g;PA,Luzerne,41.317,-75.786,g
+Saint John the Evangelist Church|CA,Sacramento,38.643,-121.330,c;CT,Hartford,41.740,-72.716,c;KS,Douglas,38.961,-95.238,c;LA,Ascension,30.291,-90.977,c;MA,Middlesex,42.227,-71.520,c;MA,Plymouth,42.036,-70.673,c;MA,Plymouth,42.038,-70.671,c;MD,Montgomery,39.022,-77.044,c;MI,Bay,43.611,-83.838,c;MI,Marquette,46.488,-87.669,c;NH,Merrimack,43.199,-71.533,c;NJ,Middlesex,40.488,-74.440,c;NY,Monroe,43.210,-77.691,c;NY,Putnam,41.381,-73.728,c;NY,Ulster,42.081,-74.016,c;PA,Bucks,40.209,-74.819,c;SD,Dewey,45.352,-100.590,c;WI,Wood,44.391,-89.823,c
+Saint John the Evangelist Church Cemetery|NY,Dutchess,42.003,-73.913,g
+Saint John the Evangelist Elementary School|KS,Barton,38.518,-98.776,s
+Saint John the Evangelist Episcopal Church|CA,San Francisco,37.766,-122.421,c;CT,New Haven,41.492,-72.821,c;OR,Clackamas,45.443,-122.640,c;WI,Waupaca,44.394,-88.741,c
+Saint John the Evangelist Library|VA,Warren,38.950,-78.149,
+Saint John the Evangelist Lutheran School|NY,Kings,40.711,-73.943,s
+Saint John the Evangelist Mission|AZ,Maricopa,33.422,-111.894,c
+Saint John the Evangelist Regional Catholic School|PA,Fayette,39.898,-79.722,s
+Saint John the Evangelist Roman Catholic Church|CA,Los Angeles,33.985,-118.332,c;CA,San Francisco,37.734,-122.427,c;MD,Anne Arundel,39.071,-76.538,c;NH,Hillsborough,42.765,-71.438,c;NJ,Bergen,40.866,-73.985,c;NJ,Bergen,40.928,-73.995,c;NY,Erie,42.858,-78.812,c;NY,Westchester,41.033,-73.771,c;OH,Hamilton,39.199,-84.400,c;WV,Brooke,40.275,-80.610,c
+Saint John the Evangelist School|AZ,Pima,32.178,-110.978,s;CA,Los Angeles,33.984,-118.331,s;LA,Ascension,30.290,-90.960,s;MD,Anne Arundel,39.072,-76.538,s;MD,Prince George's,38.768,-76.898,s;MN,Ramsey,45.021,-93.085,s;NY,Monroe,43.194,-77.805,s;NY,Monroe,43.210,-77.691,s;NY,Putnam,41.382,-73.728,s;NY,Suffolk,40.798,-72.787,s;VA,Fauquier,38.720,-77.796,s;WI,Milwaukee,42.967,-88.020,s
+Saint John the Forerunner Orthodox Church|TX,Travis,30.422,-97.716,c
+Saint John the Great Baptist Church|MI,Wayne,42.388,-83.071,c
+Saint John the Martyr Catholic Church|NY,New York,40.769,-73.959,c
+Saint John the Nepomuc Roman Catholic Church|WI,Milwaukee,43.083,-87.960,c
+Saint John the Theologian Greek Orthodox Church|FL,Bay,30.178,-85.660,c;TX,Harris,29.536,-95.123,c
+Saint John the Theologian Serbian Orthodox Church|MO,St. Louis,38.586,-90.378,c
+St.John The Evangelist Catholic Church|FL,Levy,29.474,-82.840,c

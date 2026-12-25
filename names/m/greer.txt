@@ -1,0 +1,83 @@
+Greer - Bowen Cemetery|GA,Gwinnett,33.936,-84.183,g
+Greer Access Area|ID,Clearwater,46.392,-116.177,
+Greer Airport|MD,Carroll,39.679,-77.114,a;OR,Lane,44.194,-123.073,a
+Greer Branch Library|SC,Greenville,34.936,-82.228,
+Greer Bridge|NC,Watauga,36.251,-81.841,r
+Greer Campground|AZ,Apache,34.016,-109.452,;MO,Oregon,36.795,-91.330,
+Greer Cemetery|AL,Hale,32.494,-87.568,g;AL,Jackson,34.876,-85.807,g;AL,Lauderdale,34.845,-87.239,g;GA,Cobb,33.924,-84.605,g;IA,Wayne,40.583,-93.374,g;IL,Jackson,37.889,-89.221,g;KY,Pike,37.281,-82.608,g;LA,Richland,32.418,-91.717,g;MO,Johnson,38.644,-93.678,g;MO,Johnson,38.677,-93.760,g;MS,Walthall,31.349,-90.225,g;NC,Ashe,36.516,-81.598,g;NC,Ashe,36.543,-81.662,g;NC,Watauga,36.235,-81.746,g;NC,Watauga,36.342,-81.656,g;NM,Catron,34.557,-108.009,g;OH,Vinton,39.052,-82.379,g;TN,Bedford,35.437,-86.519,g;TN,Benton,36.115,-88.145,g;TN,Carter,36.137,-82.098,g;TN,Claiborne,36.427,-83.591,g;TN,Claiborne,36.499,-83.614,g;TN,Henry,36.208,-88.366,g;TN,Henry,36.351,-88.325,g;TN,Johnson,36.371,-81.737,g;TN,Johnson,36.408,-81.745,g;TN,Lincoln,35.320,-86.588,g;TN,Perry,35.773,-87.752,g;TN,Washington,36.221,-82.413,g;TX,Leon,31.075,-96.239,g;TX,Madison,31.070,-95.972,g;TX,San Augustine,31.600,-94.197,g;TX,Shackelford,32.596,-99.238,g;VA,Grayson,36.618,-81.524,g;VA,Scott,36.819,-82.575,g;WV,Mason,38.829,-82.040,g
+Greer Chapel|TN,Fentress,36.556,-85.000,c
+Greer Chapel African Methodist Episcopal Church|TN,Shelby,35.173,-89.954,c
+Greer Chapel Cemetery|TN,Fentress,36.556,-84.998,g
+Greer City Cemetery|SC,Greenville,34.939,-82.223,g
+Greer City Hall|SC,Greenville,34.938,-82.228,
+Greer Country Club|SC,Greenville,34.977,-82.222,
+Greer County Sheriff's Office|OK,Greer,34.873,-99.505,
+Greer County Special Ambulance Granite|OK,Greer,34.962,-99.381,
+Greer County Special Ambulance Service|OK,Greer,34.874,-99.505,
+Greer Crossing Campground|MO,Oregon,36.794,-91.329,
+Greer Crossing Launching Ramp|MO,Oregon,36.793,-91.331,
+Greer Downs|OK,Greer,34.890,-99.518,
+Greer Elementary School|CA,Sacramento,38.589,-121.409,s;GA,Glynn,31.278,-81.465,s
+Greer Family Cemetery|SC,Anderson,34.490,-82.465,g
+Greer Fire Department Headquarters|SC,Greenville,34.939,-82.228,
+Greer Fire Department Station 2|SC,Greenville,34.927,-82.256,
+Greer Fire District Bellinger Fire Station 1|AZ,Apache,34.004,-109.460,
+Greer Fire District Leeds Station 2|AZ,Apache,34.022,-109.451,
+Greer Ford|NC,Watauga,36.251,-81.841,;TN,Bledsoe,35.546,-85.234,
+Greer Forest Service Facility|AZ,Apache,34.020,-109.450,
+Greer Garson Thearte Center|NM,Santa Fe,35.657,-105.978,
+Greer High School|SC,Greenville,34.946,-82.225,s
+Greer Hill|FL,Pasco,28.297,-82.189,m
+Greer Island|ME,Knox,44.055,-68.785,i;TX,Tarrant,32.828,-97.462,i
+Greer Junior High School|AL,Monroe,31.644,-87.235,s
+Greer Knob|NC,Swain,35.516,-83.811,m;VA,Pittsylvania,36.993,-79.594,m
+Greer Lake|AL,Elmore,32.517,-86.285,l;GA,Newton,33.605,-83.769,l;KY,Hardin,37.654,-86.030,l;MN,Crow Wing,46.640,-94.054,l;TN,Claiborne,36.423,-83.587,l
+Greer Lake Dam|GA,Newton,33.607,-83.770,d;MN,Crow Wing,46.635,-94.065,d
+Greer Lakes|AZ,Apache,34.033,-109.436,l
+Greer Lakes Campground|AZ,Apache,34.028,-109.430,
+Greer Lakes Golf Resort|AZ,Apache,34.116,-109.309,
+Greer Lingle Middle School|AR,Benton,36.343,-94.133,s
+Greer Memorial Church|SC,Greenville,34.870,-82.283,c
+Greer Middle School|SC,Greenville,34.955,-82.237,s
+Greer Mill|MO,Oregon,36.786,-91.347,
+Greer Miller Landing Strip|KS,Butler,37.772,-97.040,ax
+Greer Mitchell School|PA,Butler,41.054,-79.945,s
+Greer Mountain|TN,Johnson,36.409,-81.750,m
+Greer Mountains|TX,Shackelford,32.616,-99.240,m
+Greer Park|IL,Fayette,38.973,-89.104,p;OK,Comanche,34.618,-98.439,p
+Greer Peak|WY,Fremont,43.420,-107.828,m
+Greer Plaza Shopping Center|SC,Greenville,34.944,-82.247,
+Greer Police Department|SC,Greenville,34.938,-82.228,
+Greer Pond|PA,Washington,40.300,-80.112,l
+Greer Ranch|CA,Imperial,33.263,-115.606,x;NM,Chaves,33.119,-104.225,;TX,Edwards,30.234,-100.102,;WY,Big Horn,44.269,-107.569,
+Greer Ranch Cemetery|TX,Edwards,30.233,-100.102,g
+Greer School|GA,Glynn,31.176,-81.501,s;GA,Glynn,31.177,-81.499,s;IL,Christian,39.633,-89.452,sx;IL,Gallatin,37.665,-88.319,sx;MO,Barton,37.619,-94.092,sx;MO,Oregon,36.773,-91.346,sx;MO,Scott,36.868,-89.650,sx;NY,Dutchess,41.729,-73.660,s;TN,Madison,35.575,-89.016,s;TX,Wharton,29.184,-96.280,s
+Greer Shopping Center|SC,Spartanburg,34.948,-82.209,
+Greer Street Church of God|TX,Bexar,29.389,-98.457,c
+Greer Tank|NM,Sierra,33.418,-107.984,l
+Greer Tunnel|PA,Washington,40.297,-80.115,v;TN,Claiborne,36.423,-83.590,v
+Greer and Robertson Cemetery|GA,Meriwether,32.948,-84.797,g
+Greer-Ferguson Cemetery|VA,Franklin,36.998,-79.909,g
+Greers Bog|ME,Waldo,44.410,-69.148,q
+Greers Chapel|GA,Cobb,33.998,-84.581,c;GA,Cobb,34.003,-84.578,c;TN,Claiborne,36.578,-83.608,c
+Greers Chapel United Methodist Church|NC,Davidson,35.745,-80.359,c
+Greers Church|AL,Hale,32.488,-87.576,c;AR,Columbia,33.313,-93.189,c
+Greers Ferry|AR,Cleburne,35.531,-92.013,x
+Greers Ferry Ambulance|AR,Cleburne,35.578,-92.174,
+Greers Ferry Dam|AR,Cleburne,35.521,-91.993,d
+Greers Ferry Fire Department Station 1|AR,Cleburne,35.577,-92.177,
+Greers Ferry Fire Department Station 2|AR,Cleburne,35.586,-92.127,
+Greers Ferry Fire Department Station 3|AR,Cleburne,35.542,-92.231,
+Greers Ferry Fire Department Station 4|AR,Cleburne,35.582,-92.079,
+Greers Ferry Lake|AR,Cleburne,35.532,-92.204,l
+Greers Ferry National Fish Hatchery|AR,Cleburne,35.513,-91.995,p
+Greers Ferry Nursery Pond|AR,Cleburne,35.575,-92.221,l
+Greers Ferry Nursery Pond Dam|AR,Cleburne,35.577,-92.220,d
+Greers Ferry Police Department|AR,Cleburne,35.577,-92.177,
+Greers Ford|VA,Bedford,37.095,-79.632,
+Greers Lake Dam|MS,Hinds,32.448,-90.567,d
+Greers Landing|AL,Mobile,31.160,-87.977,
+Greers Pond|SC,Greenville,34.765,-82.325,l;SC,Greenville,34.788,-82.323,l
+Greers School|AR,Columbia,33.300,-93.193,sx;TN,Claiborne,36.578,-83.609,sx
+Greersburg City Park Lake|IN,Decatur,39.331,-85.517,l
+Greersburg City Park Lake Dam|IN,Decatur,39.330,-85.515,d

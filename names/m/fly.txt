@@ -1,0 +1,382 @@
+Fly "N" K Airport|AR,White,35.215,-91.807,a
+Fly 'N' W Airport|OR,Marion,44.969,-122.942,a
+Fly 1 On Airport|TX,Wood,32.754,-95.522,a
+Fly Away Farm Airport|MD,Montgomery,39.228,-77.343,a
+Fly Bay|CA,Napa,38.207,-122.324,q
+Fly Branch School|KY,Lewis,38.601,-83.344,s
+Fly By Night Airport|OR,Jackson,42.247,-123.071,a
+Fly Camp|ID,Clearwater,46.855,-115.240,x
+Fly Cemetery|MT,Gallatin,45.894,-111.250,g;TN,Maury,35.790,-87.179,g;TN,Williamson,35.961,-86.631,g
+Fly Church|TN,Maury,35.788,-87.164,c
+Fly Creek Amish School|WI,Trempealeau,44.367,-91.277,s
+Fly Creek Campsite|ID,Lemhi,44.671,-114.555,
+Fly Creek Cemetery|KS,Cherokee,37.090,-94.985,g
+Fly Creek Church|AR,Washington,35.870,-94.387,c
+Fly Creek Cider Mill and Orchard|NY,Otsego,42.724,-74.979,
+Fly Creek Marina|AL,Baldwin,30.542,-87.900,
+Fly Creek Point|ID,Lemhi,44.681,-114.569,m
+Fly Creek Presbyterian Cemetery|NY,Otsego,42.717,-74.984,g
+Fly Creek Ranch|OR,Jefferson,44.565,-121.420,
+Fly Creek Reservoir|MT,Powder River,45.565,-105.938,l
+Fly Creek School|MO,Vernon,37.858,-94.092,sx;WI,Trempealeau,44.352,-91.221,sx
+Fly Creek Trail|OR,Umatilla,45.039,-118.514,t
+Fly Creek Valley Cemetery|NY,Otsego,42.713,-74.984,g
+Fly Creek Volunteer Fire Company|NY,Otsego,42.718,-74.983,
+Fly Ferry|OH,Monroe,39.565,-81.002,
+Fly Flat Campground|ID,Shoshone,47.113,-115.391,
+Fly Gap|AR,Franklin,35.747,-93.783,w;TX,Mason,30.847,-99.048,w
+Fly Gap Cemetery|TX,Mason,30.818,-99.059,g
+Fly Gap Mountain|AR,Franklin,35.755,-93.785,m
+Fly Gap School|TX,Mason,30.818,-99.058,s
+Fly Head|NV,Elko,41.791,-116.105,m
+Fly Heath|ME,Hancock,44.708,-68.260,q
+Fly Hill|ID,Clearwater,46.855,-115.241,m
+Fly Inn Number 2 Fire Department|OK,Caddo,35.203,-98.504,
+Fly Island|NY,Suffolk,40.940,-73.482,i
+Fly JLA Airport|OR,Clackamas,45.442,-122.323,a
+Fly Junior High School|TX,Zavala,28.687,-99.825,s
+Fly Lake|ID,Clearwater,46.883,-115.223,l;MN,Itasca,47.515,-93.585,l;MT,Missoula,47.088,-113.822,l;MT,Park,45.120,-109.969,l;OR,Jefferson,44.540,-121.431,l;OR,Klamath,42.581,-122.223,l;WA,Skagit,48.482,-121.289,l
+Fly Lake Lookout|OR,Jefferson,44.536,-121.434,
+Fly Mountain|NY,Ulster,41.892,-74.038,m
+Fly Peak|ID,Shoshone,47.083,-115.407,m
+Fly Pond|GA,Lowndes,30.669,-83.246,l;NY,Broome,42.048,-75.549,l;NY,Essex,43.975,-73.903,l;NY,Herkimer,43.748,-74.902,l;NY,Saratoga,43.270,-73.989,l;NY,Schoharie,42.593,-74.608,l
+Fly Ponds|NY,Hamilton,43.945,-74.666,l
+Fly Ranch|AZ,Gila,33.436,-110.902,;NV,Washoe,40.833,-119.335,
+Fly Reservoir|NV,Washoe,40.863,-119.335,l;OR,Crook,44.231,-120.204,l
+Fly Reservoir Dam|NV,Washoe,40.863,-119.336,d
+Fly Rod Lake|NC,Moore,35.261,-79.394,l
+Fly Rod Lake Dam|NC,Moore,35.262,-79.393,d
+Fly School|TN,Gibson,35.855,-88.821,s
+Fly Swamp|NY,Washington,43.022,-73.480,q
+Fly Swatter Number 1 Dam|MT,Carter,45.392,-104.089,d
+Fly Tank|TX,El Paso,31.826,-106.002,l
+Fly WM Airport|MT,Yellowstone,45.628,-108.825,a
+Fly for Fun Airport|WA,Clark,45.687,-122.522,a
+Fly in Acres 503 Dam|CA,Calaveras,38.245,-120.336,d
+Fly in Acres Reservoir|CA,Calaveras,38.246,-120.335,l
+Fly in Campground|MT,Lewis and Clark,47.477,-112.869,
+Fly in Ranches Airport|FL,Indian River,27.564,-80.499,a
+Fly'n R Ranch Airport|FL,Marion,28.984,-81.822,ax
+Fly-A-Way Farm Airport|OH,Delaware,40.250,-82.991,ax
+Fly-In-Lake|TX,Henderson,32.344,-95.883,l
+Fly-In-Lake Dam|TX,Henderson,32.343,-95.879,d
+Fly-N-D Landing Strip|NJ,Hunterdon,40.468,-75.002,a
+Fly-N-Fish Lodge Airport|TX,Harrison,32.709,-94.121,ax
+Fly-N-S Ranch Airport|GA,Hall,34.451,-83.789,a
+Fly-N-Ski Airport|TX,Hunt,33.186,-96.271,a
+Fly-in Picnic Grounds Airport|AZ,La Paz,33.669,-114.231,ax
+Flyaway Pond|MA,Bristol,42.070,-71.122,l
+Flybee Lake|OR,Harney,43.063,-119.397,l
+Flyblow Camp|CA,Trinity,40.269,-123.101,
+Flyblow Creek Dam|GA,Douglas,33.633,-84.832,d
+Flye Cemetery|ME,Hancock,44.288,-68.398,g
+Flye Island|ME,Hancock,44.254,-68.508,i
+Flye Point|ME,Hancock,44.268,-68.532,
+Flyer Park|NC,Gaston,35.292,-81.184,p
+Flyers Airpark|NC,Cumberland,35.218,-78.797,a
+Flyers Airport|IA,Black Hawk,42.418,-92.254,a
+Flyers Field|TX,Hunt,33.189,-96.192,a
+Flyers Park Airport|OH,Licking,40.155,-82.306,a
+Flyette Prairie|CA,Humboldt,41.048,-123.828,
+Flyin Armadillo Airport|TX,Jack,33.421,-98.193,a
+Flyin S Ranch|IN,Randolph,40.303,-84.984,
+Flyin Tiger Airport|TX,Brazoria,29.265,-95.412,a
+Flyin' B Airport|TX,Brazoria,29.538,-95.424,a
+Flying 'E' Airport|MO,Texas,37.352,-92.127,a
+Flying 'F' Farms Airport|FL,Suwannee,30.047,-83.004,ax
+Flying 'H' Ranch Airport|GA,Pike,33.115,-84.450,a
+Flying 'J' Ranch Airport|MO,Carter,37.039,-90.856,a
+Flying 'K' Airport|TX,Burnet,30.838,-97.950,a
+Flying 'K' Ranch Ultralight Airport|TX,Hidalgo,26.151,-97.884,a
+Flying 'O' Airport|WI,Marathon,44.926,-89.404,a
+Flying 'T' Ranch Airport|TX,Hunt,32.953,-96.228,a
+Flying 5B Ranch Airport|TX,Bosque,31.953,-97.835,a
+Flying 7H Ranch Airport|TX,Mills,31.431,-98.463,a
+Flying A Airport|MN,Fillmore,43.817,-92.331,ax
+Flying A Butte|MT,Chouteau,48.101,-109.822,m
+Flying A Ranch|CO,Pueblo,38.111,-104.159,;FL,Sarasota,26.978,-82.264,;WY,Sublette,43.180,-110.120,
+Flying A Ranch Airport|AZ,Maricopa,33.147,-112.267,ax;ID,Valley,44.818,-116.068,a;OK,McClain,35.091,-97.501,ax;OK,Pittsburg,34.832,-95.517,ax
+Flying Acres Airport|MD,Queen Anne's,39.181,-75.909,a;NY,Oneida,43.342,-75.357,ax;OH,Delaware,40.385,-83.109,ax;PA,Butler,41.073,-80.070,ax;TX,Harris,29.950,-95.600,ax
+Flying Acres Industrial Park|AZ,Pinal,32.949,-111.764,
+Flying Armadillo Field|TX,Bastrop,30.135,-97.143,a
+Flying Arrow Ranch Airport|MT,Silver Bow,45.916,-112.552,ax
+Flying B Airport|TX,Hopkins,33.015,-95.435,a;WA,Thurston,46.878,-122.601,a
+Flying B Ranch|AZ,Santa Cruz,31.512,-110.491,;CA,Sacramento,38.340,-121.441,
+Flying B Ranch Airport|CA,Sacramento,38.340,-121.437,a;FL,Okeechobee,27.396,-80.920,ax;IL,Vermilion,40.155,-87.674,ax;TX,Bosque,31.840,-97.406,ax;TX,Ellis,32.528,-96.944,ax;TX,Johnson,32.298,-97.149,ax
+Flying B Ranch Airstrip|TX,Taylor,32.484,-99.825,a
+Flying B Ranch Landing Strip|ID,Valley,44.967,-114.733,a
+Flying BJ Airport|NC,Iredell,35.814,-81.070,a
+Flying Bar H Ranch Airport|MO,Greene,37.174,-93.133,a
+Flying Baron Estates Airport|FL,Lake,28.802,-81.935,a
+Flying Bonefish Seaplane Base|FL,Monroe,24.769,-80.946,a
+Flying Bucket Ranch Airport|AZ,Maricopa,32.982,-112.287,a
+Flying Bull Airport|CA,Stanislaus,37.618,-121.168,a
+Flying Bull Ranch|TX,Edwards,29.810,-100.011,
+Flying Bull Ranch Airport|TX,Real,29.809,-100.013,a
+Flying Butte|AZ,Navajo,35.138,-110.232,m
+Flying C Airport|DE,Kent,39.144,-75.691,ax;TX,Denton,33.342,-97.270,a
+Flying C Farm Airport|FL,Suwannee,29.963,-82.874,a
+Flying C Farms Airport|KY,Shelby,38.329,-85.214,a
+Flying C Ranch|NM,Torrance,34.996,-105.378,x
+Flying C Ranch Airport|TX,Fort Bend,29.383,-95.683,a;TX,Washington,30.343,-96.307,ax
+Flying C's Plantation Airport|AL,Russell,32.417,-85.298,a
+Flying Cal Ute Rancheros Airport|UT,Iron,37.928,-112.771,a
+Flying Cap Valley Airport|TX,Tarrant,32.937,-97.136,ax
+Flying Carpet Airport|WA,Thurston,46.965,-122.797,ax
+Flying Change Farm|MD,Prince George's,38.755,-76.756,;NY,Ulster,41.817,-74.218,
+Flying Circus Aerodrome|VA,Fauquier,38.549,-77.715,a
+Flying Cloud Airport|MN,Hennepin,44.827,-93.457,a
+Flying Cloud Fields|MN,Hennepin,44.833,-93.468,p
+Flying Cloud Isle|CA,San Mateo,37.565,-122.263,i
+Flying Cloud Mine|CO,Teller,38.744,-105.132,n
+Flying Cloud Orchards|MA,Bristol,41.705,-70.892,
+Flying Cloud Ranch|MT,Beaverhead,45.696,-113.042,;NM,San Miguel,35.551,-105.502,
+Flying Cow Air Ranch Airport|FL,Okeechobee,27.154,-80.694,a
+Flying Crown Airport|IN,DeKalb,41.503,-84.879,a
+Flying D Airport|OK,Blaine,35.787,-98.599,a;TN,Hardeman,35.135,-89.183,a;TX,Llano,30.637,-98.749,a
+Flying D Paint Ranch|ND,Burleigh,46.940,-100.714,
+Flying D Ranch|TX,Borden,32.836,-101.389,
+Flying D Ranch Airport|CO,Huerfano,37.754,-104.651,a;OR,Douglas,43.382,-123.226,a;TX,Cooke,33.453,-97.274,a;TX,Val Verde,29.928,-100.838,ax
+Flying Dare's Ranch Airport|AZ,Yavapai,34.014,-113.201,a
+Flying Diamond Airport|AZ,Pima,31.937,-111.122,a
+Flying Diamond Landing Strip|NE,Cherry,42.740,-100.811,ax
+Flying Diamond Ranch|WY,Carbon,41.265,-106.746,
+Flying Dog Ranch Airstrip|CO,Rio Blanco,39.971,-107.610,a
+Flying Dollar Airport|PA,Monroe,41.216,-75.247,a
+Flying Dollar Ranch Airport|WI,Manitowoc,44.287,-87.796,a
+Flying Dutchman Mine|CA,Lassen,39.730,-120.133,n;UT,Tooele,39.919,-112.518,n
+Flying Dutchman Ranch Airport|FL,Marion,29.132,-82.122,a
+Flying E Airport|CO,Adams,39.959,-104.487,a;OR,Marion,44.846,-122.899,a
+Flying E Guest Ranch Airport|AZ,Maricopa,33.950,-112.801,ax
+Flying E Ranch Airport|TX,Parker,32.993,-97.673,ax
+Flying E Tank|AZ,Maricopa,33.952,-112.772,l
+Flying Eagle Airport|NV,Washoe,39.844,-119.693,a;PA,Northumberland,40.646,-76.812,a
+Flying Eagle Camp|FL,Manatee,27.517,-82.380,
+Flying Eagle Cove|UT,San Juan,37.320,-110.768,b
+Flying Eagle Estates Airport|OK,Washington,36.706,-95.837,a
+Flying Eagle Ranch Airport|TX,Hudspeth,31.775,-105.435,a
+Flying Eagle Tank|NM,Otero,32.451,-106.140,l
+Flying Ed Airport|ME,Washington,45.028,-67.312,a
+Flying Exotics Airport|FL,Marion,28.964,-81.779,ax
+Flying F Airport|NY,Niagara,43.081,-78.782,a;TX,Montague,33.883,-97.734,ax
+Flying F Ranch Airport|TX,Harris,29.986,-95.017,ax
+Flying F Ranch Lake|TX,DeWitt,29.220,-97.239,l
+Flying F Ranch Lake Dam|TX,DeWitt,29.220,-97.239,d
+Flying Feathers Airport|WI,Calumet,44.061,-88.195,a
+Flying Firemen Facility|WA,Spokane,47.967,-117.437,
+Flying Fish Mine|CO,Dolores,37.706,-108.074,n
+Flying Fish Rock|MA,Barnstable,41.711,-70.314,i
+Flying Fox Airport|PA,Wayne,41.538,-75.410,ax
+Flying Frog Field|GA,Coweta,33.274,-84.793,a
+Flying G Air Ranch|CO,Elbert,39.228,-104.470,a
+Flying G Airport|MO,Cass,38.546,-94.096,a;TX,Kaufman,32.645,-96.327,a;TX,Zavala,28.763,-100.078,a
+Flying G H Ranch Airport|TX,Bastrop,30.248,-97.083,a
+Flying G Ranch|CO,Jefferson,39.238,-105.346,;CO,Weld,40.529,-104.403,
+Flying G Ranch Airport|AR,Desha,33.694,-91.380,a;GA,Catoosa,34.868,-85.060,a;OK,Tulsa,36.118,-96.211,a
+Flying G Ranch Stolport|FL,Madison,30.418,-83.283,ax
+Flying Gluepie Ranch Airport|CA,Amador,38.467,-120.803,a
+Flying Goose Campgrounds|MN,Martin,43.651,-94.370,
+Flying Green Acres Landing Strip|IA,Dallas,41.514,-94.003,ax
+Flying H|NM,Chaves,33.005,-105.103,
+Flying H Airport|KS,Nemaha,39.754,-96.028,a;MT,Richland,47.777,-104.529,a;NM,Valencia,34.540,-106.778,a;OK,Pittsburg,34.826,-96.035,a;PA,Westmoreland,40.331,-79.130,ax;WI,Green,42.661,-89.737,a
+Flying H Farm Airport|MD,Frederick,39.500,-77.223,a;NC,Mecklenburg,35.117,-81.000,ax
+Flying H Farms Airport|KY,Henderson,37.794,-87.541,a
+Flying H Heliport|FL,Palm Beach,26.918,-80.199,ax
+Flying H Ranch|AZ,Cochise,31.396,-110.243,;AZ,Gila,33.789,-110.832,;ID,Owyhee,42.209,-116.182,;OK,Okmulgee,35.752,-96.154,a
+Flying H Ranch Airport|AL,Geneva,31.051,-85.685,a;ID,Bonner,48.236,-116.875,a;KS,Butler,37.624,-97.097,ax;NM,Chaves,33.027,-105.124,a;TX,Grayson,33.634,-96.940,a;TX,Llano,30.677,-98.526,a;TX,Williamson,30.657,-97.911,a;WA,Pierce,47.184,-122.120,a
+Flying H Ranch Inc Airport|GA,Lamar,33.198,-84.084,ax
+Flying H Skyport|NH,Carroll,43.687,-71.289,ax
+Flying H Tank|AZ,Coconino,35.383,-112.308,l
+Flying Hare Field|TX,Montgomery,30.391,-95.540,a
+Flying Harness Farms Airport|FL,Gilchrist,29.719,-82.843,a
+Flying Heart Ranch Airport|TX,McLennan,31.504,-97.078,ax
+Flying Heels Arena|CO,Grand,40.066,-105.924,
+Flying Heritage Collection|WA,Snohomish,47.899,-122.280,
+Flying High Farm|NY,Tompkins,42.483,-76.398,
+Flying Hill|ME,Penobscot,46.326,-68.650,m
+Flying Hills Corporate Center|PA,Berks,40.269,-75.919,
+Flying Hills Elementary School|CA,San Diego,32.812,-116.982,s
+Flying Hills Golf Course|PA,Berks,40.285,-75.923,
+Flying Hills Golf Range|CA,San Diego,32.828,-116.988,
+Flying Hills Swimming Pool|PA,Berks,40.280,-75.922,l
+Flying Horse Carousel|RI,Washington,41.308,-71.858,
+Flying Horse Farm Balloonport|VA,Loudoun,39.051,-77.777,a
+Flying Horse Ranch|CO,El Paso,39.030,-104.779,
+Flying I Ranch Airport|TN,Lauderdale,35.762,-89.551,a
+Flying Illini Airport|IL,Piatt,40.111,-88.684,a
+Flying J Airport|IN,Jasper,41.263,-87.131,ax;OH,Clark,39.815,-83.758,ax;TX,Comal,29.735,-98.378,a;WI,Polk,45.430,-92.617,a
+Flying J Airstrip|GA,Columbia,33.493,-82.163,ax
+Flying J Ranch|TX,Grimes,30.686,-96.101,
+Flying J Ranch Airport|AL,DeKalb,34.391,-85.662,a;AZ,Graham,32.847,-109.877,a;CO,Jefferson,39.542,-105.318,ax;LA,East Baton Rouge,30.624,-91.038,ax;OK,Cherokee,36.034,-95.080,a;TX,Uvalde,29.597,-99.847,a
+Flying J Ranch Landing Strip|LA,Vermilion,29.814,-92.352,ax
+Flying Joseph Ranch Airport|ID,Custer,44.440,-113.770,a
+Flying K Airport|TX,Parker,32.830,-97.779,a;TX,Randall,35.104,-102.038,a
+Flying K Bar J Ranch Airport|OR,Clackamas,45.443,-122.321,a
+Flying K Ranch|TX,Travis,30.549,-97.947,
+Flying K Ranch Airport|OR,Washington,45.435,-122.874,a;WA,Cowlitz,46.329,-122.886,a
+Flying L Airpark|TX,Johnson,32.547,-97.128,a
+Flying L Airport|IL,St. Clair,38.589,-89.802,ax;TX,Bandera,29.756,-99.149,a;WA,Klickitat,46.024,-121.276,a
+Flying L Ranch Airport|TX,Bandera,29.712,-99.046,ax;WA,Klickitat,46.008,-121.275,ax
+Flying L Skytel Airport|WY,Park,44.466,-109.473,ax
+Flying Lake|MN,Cook,48.075,-90.893,l
+Flying Lazy D Ranch Airport|CO,Elbert,39.162,-104.534,ax
+Flying Lazy S Ranch|CO,El Paso,38.868,-104.574,
+Flying M & M Ranch Airport|CO,Montrose,38.218,-108.212,a
+Flying M Aerodrome|PA,Lehigh,40.737,-75.707,a
+Flying M Airport|CA,Merced,37.358,-120.288,a;IN,Porter,41.561,-87.125,a;NC,Davidson,35.798,-80.397,a;OK,Marshall,34.004,-96.770,a;OR,Yamhill,45.362,-123.358,a;TX,Hunt,33.150,-96.276,a
+Flying M E Ranch|NV,Washoe,39.269,-119.837,
+Flying M Farm Airport|IL,Kendall,41.695,-88.296,ax
+Flying M Farms Airport|MD,Montgomery,39.260,-77.341,ax
+Flying M Ranch|AZ,Coconino,34.929,-111.417,;CA,Kings,36.297,-119.616,;CO,Delta,39.111,-107.532,;CO,Saguache,38.282,-106.750,;NM,Chaves,33.582,-103.548,;NV,Lyon,38.539,-118.945,;NV,Lyon,38.612,-118.997,;NV,Pershing,40.683,-118.142,;OR,Yamhill,45.363,-123.360,
+Flying M Ranch Airport|AL,Cherokee,34.323,-85.643,a;CO,Montrose,38.487,-107.676,a;PA,Mercer,41.216,-80.093,a;TX,Cherokee,31.840,-94.961,a;TX,Johnson,32.301,-97.201,a;UT,Beaver,38.301,-113.013,ax;WI,St. Croix,45.008,-92.595,ax
+Flying M Ranch Dam|IL,Washington,38.503,-89.195,d
+Flying M Ranch Lake|IL,Washington,38.504,-89.197,l
+Flying M Reservoir|OR,Yamhill,45.362,-123.352,l
+Flying M Tank|AZ,Coconino,34.925,-111.415,l
+Flying Machines Airstrip Ultralight Flightpark|AR,Carroll,36.315,-93.667,a
+Flying Mare Ranch|TX,Potter,34.929,-102.103,
+Flying Mist Isle|CA,San Mateo,37.562,-122.258,i
+Flying Moose Mountain|ME,Hancock,44.612,-68.623,m
+Flying Mountain|ME,Hancock,44.305,-68.314,m
+Flying Mountain Trail|ME,Hancock,44.306,-68.331,t
+Flying N Estates Airport|GA,Meriwether,33.177,-84.748,a
+Flying N Ranch Airport|CA,Tehama,40.346,-122.339,a;KS,Marion,38.538,-97.004,ax;OK,Lincoln,35.498,-97.021,ax
+Flying ND Ranch Airport|TX,McLennan,31.518,-97.502,ax
+Flying O Airport|PA,Armstrong,40.708,-79.344,ax;SC,Sumter,34.011,-80.268,a;TX,Ellis,32.293,-96.703,a;WI,Chippewa,45.180,-91.518,ax
+Flying Oaks Airport|TX,Tarrant,32.829,-97.536,a
+Flying P Airport|TX,Denton,33.149,-97.375,a
+Flying Palomino Ranch Airport|FL,Lake,28.878,-81.941,a
+Flying Pigs Farm|NY,Washington,43.086,-73.347,
+Flying Place|MA,Suffolk,42.340,-70.884,i
+Flying Point|CT,New Haven,41.259,-72.751,;MA,Essex,42.488,-70.841,;MD,Harford,39.443,-76.258,;ME,Cumberland,43.809,-70.071,;ME,Sagadahoc,43.882,-69.756,;NY,Suffolk,40.891,-72.345,
+Flying Point Cemetery|ME,Cumberland,43.842,-70.059,g;NY,Suffolk,40.893,-72.359,g
+Flying Point Marina|MD,Harford,39.440,-76.260,
+Flying Point Neck|ME,Cumberland,43.824,-70.063,
+Flying Point Park|MD,Harford,39.442,-76.258,p
+Flying Pond|ME,Kennebec,44.523,-69.992,l
+Flying Pond Dam|ME,Kennebec,44.515,-69.993,d
+Flying R Airport|CA,Sacramento,38.283,-121.256,ax;PA,Fulton,40.003,-78.092,a;UT,Weber,41.253,-111.711,a
+Flying R N Airport|KS,Sedgwick,37.860,-97.246,ax
+Flying R Ranch|AZ,Santa Cruz,31.416,-110.704,;WI,Chippewa,44.933,-91.515,
+Flying R Ranch Airport|TX,Comal,29.799,-98.085,a;WA,Spokane,47.503,-117.648,a
+Flying Ranch Number 1 Dam|OK,Le Flore,34.760,-94.995,d
+Flying Ranch Number 1 Reservoir|OK,Le Flore,34.761,-94.995,l
+Flying Ridge Airstrip|CT,Fairfield,41.368,-73.291,a
+Flying Rock Airpark|WA,Kittitas,47.155,-120.635,ax
+Flying S Air Ranch|TX,Brown,31.784,-98.909,a
+Flying S Farm Airport|TX,Denton,33.085,-97.349,a
+Flying S Ranch Airport|CA,Kern,35.408,-118.504,a;FL,Osceola,27.858,-81.001,a;IA,Humboldt,42.832,-94.014,ax;NC,Rowan,35.758,-80.735,a;ND,Ward,48.203,-101.405,a;OK,Roger Mills,35.580,-99.886,ax;TX,Grayson,33.577,-96.800,a;TX,Houston,31.355,-95.206,a;TX,Wise,33.133,-97.768,a;WI,Ozaukee,43.363,-87.889,ax
+Flying S Ranch Ultralight Flightpark|NV,Nye,36.307,-115.989,a
+Flying Seminole Ranch Airport|FL,Seminole,28.652,-81.155,ax
+Flying Shamrock Airport|MO,Callaway,39.037,-91.719,a
+Flying T Airport|KS,Jefferson,39.271,-95.314,a;SD,Fall River,43.387,-103.437,a
+Flying T Farm Airport|VA,Stafford,38.433,-77.470,a
+Flying T Ranch|WY,Fremont,43.640,-109.377,
+Flying T Ranch Airport|CA,San Diego,33.069,-116.752,a;MI,Tuscola,43.587,-83.211,ax;OR,Klamath,42.434,-121.350,a;TX,Collin,33.378,-96.448,a
+Flying Ten Airport|FL,Alachua,29.622,-82.509,a
+Flying Tiger Field|FL,Union,29.934,-82.415,a
+Flying Tigers Airport|TX,Lamar,33.653,-95.656,a
+Flying Tigers Museum|TX,Lamar,33.619,-95.674,
+Flying Tom Airport|OR,Benton,44.655,-123.212,a
+Flying U Airport|TX,Palo Pinto,32.839,-98.125,a
+Flying U Ranch Airport|IN,LaPorte,41.449,-86.791,a
+Flying UW Ranch|AZ,Pinal,32.894,-110.845,
+Flying V Airport|KS,Johnson,38.806,-94.863,ax;NE,Seward,40.870,-97.354,a;TX,Denton,33.347,-97.205,ax
+Flying V Crossing|MT,Fergus,47.548,-109.058,
+Flying V Maintenance Yard|AZ,Gila,33.904,-110.366,
+Flying V Number 1 Windmill|NM,Catron,34.180,-107.985,
+Flying V Number 2 Windmill|NM,Catron,34.206,-107.970,
+Flying V Pasture Tank|AZ,Gila,33.902,-110.340,l
+Flying V Ranch|AZ,Gila,34.033,-110.843,;TX,San Saba,31.088,-98.746,;WY,Weston,43.954,-104.192,
+Flying V Ranch Airport|MO,Callaway,38.917,-91.683,a;TX,Wharton,29.109,-96.399,a
+Flying V Tank|AZ,Pima,32.331,-110.855,l
+Flying V Tank Number One|AZ,Gila,33.870,-110.407,l
+Flying V Well|AZ,Gila,33.863,-110.430,
+Flying V Windmill|TX,San Saba,31.084,-98.753,
+Flying W Air Park Inc|AR,Sebastian,35.325,-94.187,ax
+Flying W Airport|AR,Miller,33.512,-94.016,a;MD,Somerset,38.197,-75.710,a;NJ,Burlington,39.934,-74.807,a;TX,Nolan,32.148,-100.159,a;TX,Taylor,32.367,-99.752,ax;TX,Willacy,26.451,-97.788,a;VA,Henrico,37.431,-77.394,a;VA,Russell,36.889,-82.299,a
+Flying W Airranch|FL,Sumter,28.681,-82.159,a
+Flying W Farms Airport|GA,Carroll,33.505,-85.183,a
+Flying W Heliport|TX,Johnson,32.522,-97.135,a
+Flying W Mountain|NM,Luna,31.922,-108.095,m
+Flying W Ranch|AZ,Cochise,32.296,-109.716,;AZ,Gila,34.107,-111.089,;CO,El Paso,38.927,-104.871,;KS,Chase,38.273,-96.731,;NM,Luna,31.925,-108.061,;TX,Dimmit,28.482,-99.431,
+Flying W Ranch Airport|CO,Delta,38.862,-107.820,a;ID,Bonner,48.189,-116.991,a;OK,Atoka,34.383,-96.292,ax;TN,Robertson,36.450,-87.006,ax;TX,Gonzales,29.687,-97.435,a
+Flying X Camp|MT,Rosebud,46.027,-106.736,
+Flying X Ranch|NM,Sierra,33.430,-107.354,
+Flying X Ranch Airport|AL,Shelby,33.153,-86.850,a;TX,Burnet,30.628,-98.083,ax
+Flying X River Ranch Airport|TX,Burnet,30.517,-98.174,a
+Flying Y J Ranch|CO,Washington,40.361,-103.278,
+Flying Y Ranch|NM,Sierra,32.589,-107.638,
+Flying Y Ranch Airport|ID,Adams,44.794,-116.532,a;MT,Park,45.431,-110.650,a
+Flying Y Service|MS,Tallahatchie,34.006,-90.425,a
+Flying Z Ranch Airport|IL,Winnebago,42.491,-89.357,a;KS,Miami,38.734,-94.799,a
+Flying b Airport|WI,Sauk,43.435,-89.880,ax
+Flying d Airport|WV,Berkeley,39.576,-77.930,ax
+Flying-A-Ranch Airport|FL,Nassau,30.601,-81.569,a;MI,Ottawa,43.105,-86.125,a
+Flying-H Airport|FL,Lake,28.878,-81.894,a
+Flying-N-Ranch Airport|ND,Richland,46.550,-96.789,ax
+Flyjivefly Airport|FL,Polk,27.845,-81.434,a
+Flynn|MO,Pulaski,37.739,-92.381,x;MT,Rosebud,46.294,-106.542,
+Flynn Airport|MN,Sherburne,45.318,-93.777,ax
+Flynn Annex|RI,Providence,41.809,-71.416,s
+Flynn Annex II|RI,Providence,41.811,-71.416,s
+Flynn Bay|NY,Jefferson,44.254,-76.137,b
+Flynn Brothers Playground|NY,Bronx,40.821,-73.912,p
+Flynn Brothers Ranch|MT,Beaverhead,45.119,-112.666,
+Flynn Building|MA,Middlesex,42.381,-71.409,
+Flynn Butte|ID,Latah,46.988,-116.647,m
+Flynn Cemetery|AR,Lonoke,34.491,-91.724,g;CO,El Paso,38.896,-104.524,g;IN,Greene,38.999,-86.734,g;KY,Estill,37.614,-83.933,g;KY,Wayne,36.894,-84.645,g;LA,East Feliciana,30.889,-91.002,g;NC,Columbus,34.342,-78.635,g;NC,Pender,34.398,-78.231,g;OK,Lincoln,35.941,-96.839,g;TN,Cumberland,35.854,-85.152,g;TX,Leon,31.141,-96.111,g
+Flynn Christian Fellowship Home|NC,Pitt,35.587,-77.387,
+Flynn Church|AR,Lonoke,34.490,-91.724,c;MI,Sanilac,43.286,-82.984,c
+Flynn Creek Picnic Area|SD,Custer,43.683,-103.542,
+Flynn Creek Ranch|ID,Idaho,45.914,-116.708,
+Flynn Creek Research Area|OR,Lincoln,44.546,-123.858,p
+Flynn Creek School|IL,Lake,42.213,-88.170,sx
+Flynn Dam|OR,Lake,42.278,-120.070,d
+Flynn Duck Club|CA,Merced,37.197,-120.653,
+Flynn Elementary School|CO,Adams,39.855,-105.035,s;WI,Eau Claire,44.803,-91.481,s
+Flynn Farm|MS,Tunica,34.751,-90.346,
+Flynn Ford|AR,Perry,34.946,-93.090,
+Flynn Gin Landing|AL,Clarke,31.428,-87.586,
+Flynn Hall|MD,Frederick,39.681,-77.353,;NY,Richmond,40.622,-74.090,
+Flynn Hill|MO,Wayne,37.109,-90.424,m;VT,Chittenden,44.557,-72.893,m;VT,Essex,44.547,-71.598,m
+Flynn Hills Opening|CA,Mendocino,39.170,-123.544,w
+Flynn Industrial Park|KS,Labette,37.371,-95.261,
+Flynn Island|MI,Roscommon,44.480,-84.726,i
+Flynn Lake|FL,Hillsborough,28.097,-82.439,l;MN,Crow Wing,46.523,-94.006,l;OR,Harney,43.008,-119.411,l;WI,Bayfield,46.354,-91.284,l;WI,Bayfield,46.492,-91.350,l;WI,Waupaca,44.454,-88.842,l
+Flynn Mine|NV,Mineral,39.021,-118.394,n
+Flynn Park|FL,Duval,30.149,-81.639,p
+Flynn Pond|ME,Washington,44.768,-67.953,l
+Flynn Ranch|CA,Tulare,35.843,-118.911,;NV,Eureka,40.079,-116.028,;OR,Lake,42.423,-119.905,;WY,Johnson,43.702,-106.619,
+Flynn Reservoir|OR,Lake,42.278,-120.073,l
+Flynn School|AR,Lonoke,34.491,-91.723,sx;IL,Knox,40.926,-90.195,sx;MI,Manistee,44.177,-86.326,s;MO,Johnson,38.721,-93.963,sx;MO,St. Louis,38.654,-90.323,s;MT,Valley,48.759,-106.358,sx;OH,Hardin,40.643,-83.724,sx;PA,Forest,41.443,-79.361,sx;PA,Susquehanna,41.851,-76.068,s;TN,Cumberland,35.858,-85.156,sx;VT,Windsor,43.854,-72.653,s;WI,Grant,43.162,-90.647,sx
+Flynn Student Recreation Center|MA,Middlesex,42.337,-71.167,
+Flynn Theatre|VT,Chittenden,44.475,-73.213,
+Flynn Valley Cemetery|MI,Alcona,44.828,-83.823,g
+Flynn Volunteer Fire Department|TX,Leon,31.151,-96.125,
+Flynn-Welch-Yates Number Three Oil Well Historic Site|NM,Eddy,32.842,-104.403,
+Flynns Beach|RI,Providence,41.982,-71.661,e
+Flynns Crossing|VA,Loudoun,39.010,-77.489,
+Flynns Lake|AL,Clarke,31.425,-87.601,q
+Flynns Lead Diggings|MO,Washington,38.093,-90.784,n
+Flynns Lick School|TN,Jackson,36.328,-85.713,sx
+Flynns Lick Volunteer Fire Department|TN,Jackson,36.322,-85.713,
+Flynns Noquochoke Seaplane Base|MA,Bristol,41.594,-71.065,a
+Flynns Pond|MA,Norfolk,42.164,-71.280,l
+Flynt Lake Number 1|TX,Parmer,34.448,-102.597,l
+Flynt Lake Number 1 Dam|TX,Parmer,34.448,-102.597,d
+Flynt Lake Number 2|TX,Parmer,34.440,-102.594,l
+Flynt Lake Number 2 Dam|TX,Parmer,34.440,-102.594,d
+Flynt Middle School|GA,Spalding,33.253,-84.292,s
+Flynt Mountain|MA,Hampden,42.118,-72.338,m
+Flynt Park|MS,Rankin,32.308,-90.138,p
+Flynt Ranch|TX,Andrews,32.093,-102.521,;TX,Martin,32.340,-102.122,
+Flynt School|MO,Audrain,39.094,-92.090,sx
+Flynt Street Middle School|GA,Spalding,33.251,-84.294,s
+Flyplassen Airport|WI,St. Croix,44.966,-92.295,a
+Flys Peak|AZ,Cochise,31.873,-109.284,m
+Flyspeck Waterhole|OR,Harney,42.991,-119.541,l
+Flythe Dam|VA,Spotsylvania,38.132,-77.696,d
+Flythe Pond|VA,Spotsylvania,38.134,-77.697,l
+Flytrap Butte|ID,Idaho,46.414,-115.050,m
+Flyway Farm|NY,Orleans,43.159,-78.419,

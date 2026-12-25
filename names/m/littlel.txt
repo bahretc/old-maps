@@ -1,0 +1,199 @@
+Little 'L' Ranch Airport|TX,Somervell,32.211,-97.644,a
+Little La Salle Island|MI,Mackinac,45.960,-84.344,i
+Little Labrador Pond|ME,Oxford,44.385,-70.415,l
+Little Lac Courte Oreilles|WI,Sawyer,45.885,-91.393,l
+Little Lacassine Bayou|LA,St. Mary,29.521,-91.375,b
+Little Laddie Tank|NM,Grant,32.410,-108.431,l
+Little Lagoon|AL,Baldwin,30.245,-87.756,l;CA,San Mateo,37.295,-122.309,l;LA,Concordia,31.712,-91.432,l;LA,St. Tammany,30.197,-89.750,l
+Little Laguna Lake|CA,San Diego,32.886,-116.454,l
+Little Lake|AL,Baldwin,30.274,-87.615,l;AL,Baldwin,31.088,-87.899,l;AR,Arkansas,34.419,-91.192,l;AR,Greene,36.263,-90.761,l;AR,Prairie,35.052,-91.657,l;AR,Union,33.025,-92.129,l;AR,White,35.393,-91.448,l;CA,Fresno,37.158,-119.045,l;CA,Fresno,37.296,-118.721,l;CA,Inyo,35.947,-117.903,l;CA,Los Angeles,33.929,-118.083,lx;CA,Mono,38.146,-119.446,l;CA,Riverside,33.728,-116.917,l;CA,Shasta,40.766,-121.396,l;CA,Trinity,40.982,-123.013,l;CA,Tulare,36.647,-118.704,l;FL,Citrus,28.746,-82.292,l;FL,Highlands,27.607,-81.255,l;FL,Hillsborough,28.115,-82.577,l;FL,Jefferson,30.577,-83.949,l;FL,Volusia,28.842,-81.176,l;GA,Bartow,34.349,-84.797,l;GA,Gilmer,34.625,-84.232,l;GA,Irwin,31.518,-83.333,l;GA,Seminole,30.916,-84.821,l;ID,Bonner,48.244,-116.673,l;ID,Clark,44.496,-112.154,l;ID,Minidoka,42.877,-113.640,l;IL,Cass,40.056,-90.154,l;IL,Schuyler,40.075,-90.414,l;IN,Clinton,40.351,-86.483,l;IN,Noble,41.396,-85.440,l;IN,Whitley,41.249,-85.404,l;LA,Franklin,31.944,-91.533,l;LA,Jefferson,29.507,-90.143,l;LA,LaSalle,31.554,-92.028,l;LA,Lafourche,29.240,-90.269,l;LA,Morehouse,32.573,-91.744,l;LA,Ouachita,32.464,-92.236,l;LA,St. Tammany,30.169,-89.601,l;LA,St. Tammany,30.637,-89.849,l;LA,Tensas,32.153,-91.461,l;ME,Washington,44.795,-67.194,l;MI,Alcona,44.529,-83.701,l;MI,Baraga,46.647,-88.559,l;MI,Chippewa,46.763,-85.007,l;MI,Delta,45.654,-86.700,l;MI,Delta,45.931,-86.649,l;MI,Ionia,42.809,-85.076,l;MI,Luce,46.713,-85.362,l;MI,Mackinac,46.170,-85.238,l;MI,Marquette,46.277,-87.350,l;MI,Marquette,46.513,-87.664,l;MI,Menominee,45.377,-87.482,l;MI,Montcalm,43.338,-85.307,l;MI,Newaygo,43.476,-85.863,l;MI,Oakland,42.838,-83.598,l;MI,Oakland,42.875,-83.129,l;MI,Presque Isle,45.399,-83.750,l;MI,Roscommon,44.194,-84.531,l;MI,Schoolcraft,46.178,-86.611,l;MI,St. Clair,42.609,-82.661,l;MN,Aitkin,46.634,-93.075,l;MN,Becker,46.851,-95.246,l;MN,Chisago,45.414,-92.793,l;MN,Cook,47.817,-90.277,l;MN,Cottonwood,43.990,-95.276,l;MN,Grant,46.087,-95.809,l;MN,Koochiching,47.962,-94.092,l;MN,Koochiching,48.333,-93.096,l;MN,Nicollet,44.296,-94.137,l;MN,Otter Tail,46.313,-95.948,l;MN,Pine,46.166,-93.037,l;MN,St. Louis,47.338,-92.344,l;MN,St. Louis,47.530,-92.148,l;MN,St. Louis,47.779,-91.826,l;MN,Wright,45.040,-94.240,l;MO,Dunklin,36.615,-90.141,lx;MO,Henry,38.458,-94.057,l;MS,Copiah,31.930,-90.173,l;MS,Hancock,30.343,-89.632,l;MS,Jackson,30.609,-88.611,l;MS,Warren,32.427,-90.603,l;MT,Beaverhead,45.305,-113.698,l;MT,Missoula,47.048,-113.925,l;NC,Craven,34.870,-76.990,l;NH,Carroll,43.894,-71.231,l;NM,Chaves,33.499,-104.853,l;NM,Lea,32.751,-103.765,l;NV,White Pine,39.076,-114.933,l;NY,Hamilton,43.418,-74.495,l;NY,Saratoga,43.189,-73.948,l;NY,Saratoga,43.305,-74.125,l;NY,St. Lawrence,44.361,-75.133,l;NY,Westchester,41.199,-73.860,l;OH,Defiance,41.405,-84.736,l;OR,Harney,42.958,-119.301,l;OR,Jefferson,44.463,-121.799,l;OR,Lane,44.167,-123.584,l;OR,Malheur,42.224,-117.086,l;OR,Marion,44.819,-121.796,l;PA,Carbon,41.032,-75.592,l;SC,Richland,33.786,-80.660,l;SC,Sumter,33.971,-80.599,l;SC,Williamsburg,33.517,-80.015,l;TN,Haywood,35.477,-89.155,l;TX,Eastland,32.273,-98.756,l;TX,Erath,32.502,-98.419,l;TX,Freestone,31.659,-95.805,l;TX,Harrison,32.525,-94.655,l;TX,Jefferson,29.714,-94.245,l;TX,Lee,30.370,-97.013,l;TX,Leon,31.538,-95.875,l;TX,Matagorda,29.159,-95.894,l;TX,Menard,30.833,-100.109,l;UT,Duchesne,40.352,-110.799,l;UT,Uintah,40.685,-109.525,l;VT,Rutland,43.433,-73.203,l;WA,Kittitas,47.168,-120.801,l;WA,Okanogan,48.299,-119.471,l;WA,Pierce,46.887,-122.470,l;WA,Snohomish,47.784,-122.108,l;WA,Snohomish,48.237,-122.003,l;WA,Yakima,46.545,-121.138,l;WI,Adams,43.812,-89.708,l;WI,Barron,45.398,-91.867,l;WI,Door,45.410,-86.941,l;WI,Marathon,44.778,-89.343,l;WI,Marquette,43.646,-89.585,l;WI,Waupaca,44.639,-88.961,l;WI,Waushara,44.112,-89.188,l
+Little Lake 817-002 Dam|CA,Riverside,33.729,-116.919,d
+Little Lake Agnes|FL,Polk,28.161,-81.807,l
+Little Lake Arrowhead|VA,Stafford,38.499,-77.547,l
+Little Lake Arrowhead Dam|VA,Stafford,38.497,-77.548,d
+Little Lake Barton|FL,Orange,28.557,-81.316,l
+Little Lake Batola|LA,Plaquemines,29.722,-89.782,l
+Little Lake Benoit|LA,Cameron,29.818,-92.732,l
+Little Lake Bryan|FL,Orange,28.380,-81.496,l
+Little Lake Bryant|FL,Marion,29.148,-81.899,l
+Little Lake Butte Des Morts|WI,Winnebago,44.213,-88.462,l
+Little Lake Butte Des Morts 6179|WI,Outagamie,44.253,-88.412,l
+Little Lake Campground|CA,Riverside,33.727,-116.918,;MI,Marquette,46.282,-87.334,
+Little Lake Cemetery|CA,Los Angeles,33.933,-118.078,g;CA,Mendocino,39.389,-123.332,g
+Little Lake Conway|FL,Orange,28.484,-81.360,q
+Little Lake Creek Church|MO,Wayne,37.138,-90.505,c
+Little Lake Creek School|MO,Wayne,37.132,-90.492,sx
+Little Lake Creek Wilderness|TX,Montgomery,30.484,-95.723,
+Little Lake Dam|GA,Bartow,34.350,-84.795,d;GA,Irwin,31.517,-83.333,d;MO,Jefferson,38.043,-90.542,d;MS,Alcorn,34.827,-88.388,d;MS,Rankin,32.203,-89.975,d;MT,Missoula,47.048,-113.924,d;NV,Nye,36.397,-116.336,d;TN,Haywood,35.477,-89.155,d;TX,Eastland,32.273,-98.755,d;TX,Leon,31.537,-95.877,d
+Little Lake Elementary School|CA,Riverside,33.743,-116.929,s
+Little Lake Ellen|MI,Iron,46.171,-88.159,l
+Little Lake Fairview|FL,Orange,28.592,-81.389,l
+Little Lake Farm|NY,Orleans,43.255,-78.136,
+Little Lake Fire Protection District Station 1|CA,Mendocino,39.413,-123.354,
+Little Lake Fire Protection District Station 2|CA,Mendocino,39.394,-123.343,
+Little Lake Geneva|FL,Clay,29.798,-82.005,l
+Little Lake George|FL,Putnam,29.451,-81.681,l
+Little Lake George Wilderness|FL,Putnam,29.457,-81.707,
+Little Lake Gospel Chapel|MI,Marquette,46.288,-87.338,c
+Little Lake Green Sills|FL,Putnam,29.644,-81.960,l
+Little Lake Hamilton|FL,Polk,28.071,-81.634,l
+Little Lake Harbor|MI,Luce,46.713,-85.361,b
+Little Lake Harris|FL,Lake,28.720,-81.754,l
+Little Lake Hattie|MN,Cass,46.825,-94.388,l
+Little Lake Howell|FL,Seminole,28.668,-81.281,l
+Little Lake Hubert|MN,Crow Wing,46.472,-94.256,
+Little Lake Jackson|FL,Leon,30.525,-84.360,l
+Little Lake Johanna|MN,Ramsey,45.036,-93.172,l
+Little Lake Johnson|FL,Clay,29.825,-81.949,l
+Little Lake Jumper|FL,Marion,29.209,-81.852,l
+Little Lake Kerr|FL,Marion,29.359,-81.752,l
+Little Lake Lafourche|LA,Richland,32.522,-91.863,l
+Little Lake Long|LA,Iberia,29.993,-91.552,l
+Little Lake Maule|FL,Miami-Dade,25.942,-80.141,l
+Little Lake Misere|LA,Cameron,29.920,-92.947,l
+Little Lake Moreau|LA,Pointe Coupee,30.953,-91.691,l
+Little Lake Nellie|FL,Lake,28.484,-81.770,l
+Little Lake Number One|MI,Lake,43.829,-85.846,l
+Little Lake Number Three|MI,Lake,43.834,-85.856,l
+Little Lake Number Two|MI,Lake,43.835,-85.852,l
+Little Lake Osakis|MN,Todd,45.953,-95.046,l
+Little Lake Oscar|MN,Douglas,45.819,-95.585,l
+Little Lake Park|CA,Los Angeles,33.933,-118.080,p
+Little Lake Pass|NV,Elko,40.837,-114.585,w
+Little Lake Placid|MI,Newaygo,43.471,-85.771,l
+Little Lake Pond|LA,Plaquemines,29.178,-89.206,b
+Little Lake School|CA,Los Angeles,33.935,-118.077,s
+Little Lake Slough|LA,LaSalle,31.573,-92.024,l
+Little Lake Station|MI,Marquette,46.288,-87.335,
+Little Lake Tank|NM,San Miguel,35.052,-105.386,l
+Little Lake Trail|OR,Jefferson,44.475,-121.761,t
+Little Lake Twenty|MI,Gladwin,43.943,-84.572,l
+Little Lake Waterhole|OR,Crook,43.954,-119.885,l
+Little Lake Weir|FL,Marion,29.019,-81.977,l
+Little Lake X|FL,Volusia,28.829,-80.908,l
+Little Lake in the Woods|MO,St. Charles,38.608,-90.870,l;OH,Carroll,40.560,-81.176,l
+Little Lake in the Woods Dam|MO,St. Charles,38.608,-90.872,d;OH,Carroll,40.559,-81.176,d
+Little Lakes|CA,Inyo,37.403,-118.754,l;CA,Tulare,36.647,-118.704,l;OR,Lake,42.090,-120.693,l
+Little Lakes Estates Dam|IN,Clinton,40.350,-86.483,d
+Little Lamb Childrens Center|WA,Pierce,47.250,-122.515,s
+Little Lamb Christian Pre-School|OH,Highland,39.201,-83.614,s
+Little Lamb Christian School|FL,Clay,30.166,-81.723,s;FL,Hillsborough,27.969,-82.421,s
+Little Lamb Church|SC,Horry,33.704,-79.122,c
+Little Lamb Community School|AZ,Maricopa,33.584,-111.801,s
+Little Lamb Nursery School|LA,Jefferson,29.976,-90.264,
+Little Lamb Preschool|NY,Richmond,40.631,-74.159,s
+Little Lambs Day Care and Learning Center Number 2|LA,East Baton Rouge,30.406,-91.150,s
+Little Lambs Preschool|OR,Multnomah,45.458,-122.712,s
+Little Lambs of God|LA,Jefferson,29.913,-90.143,
+Little Land Children's Learning Workshop|LA,East Baton Rouge,30.484,-91.087,s
+Little Landers Park|CA,Los Angeles,34.253,-118.288,p
+Little Lane Pond|ME,Somerset,45.925,-70.098,l;ME,Somerset,46.003,-69.980,l
+Little Lang Pond|ME,Somerset,45.535,-70.025,l
+Little Langford Lake|MI,Gogebic,46.275,-89.495,l
+Little Laramie Fire Department|WY,Albany,41.395,-105.902,
+Little Larch Mountain|WA,Thurston,46.957,-123.115,m
+Little Larcom Mountain|NH,Carroll,43.811,-71.315,m
+Little Lard Can Slough|FL,Hendry,26.288,-81.051,q
+Little Largon Lake|WI,Polk,45.618,-92.186,l
+Little Last Chance Canyon Scenic Area|CA,Plumas,39.875,-120.183,p
+Little Last Chance Canyon Special Interest Area|CA,Plumas,39.874,-120.180,o
+Little Last Chance Lake|CA,Plumas,39.776,-120.303,l
+Little Laurel Baptist Church|WV,Clay,38.540,-81.082,c
+Little Laurel Bay Church|SC,Beaufort,32.446,-80.782,c
+Little Laurel Church|NC,Ashe,36.462,-81.656,c;WV,Fayette,37.855,-80.973,c;WV,Lincoln,38.221,-82.126,c;WV,Nicholas,38.205,-80.559,c
+Little Laurel Community Church|KY,Leslie,36.966,-83.207,c
+Little Laurel Missionary Baptist Church Cemetery|WV,Clay,38.540,-81.083,g
+Little Laurel School|WV,Nicholas,38.205,-80.559,sx
+Little Laurel Trail Shelter|NC,Madison,36.018,-82.724,
+Little Lava Lake|OR,Deschutes,43.911,-121.757,l
+Little Lava Lake Boat Ramp|OR,Deschutes,43.911,-121.761,
+Little Lava Lake Recreation Site|OR,Deschutes,43.910,-121.762,
+Little Lawler Mountain|NY,Essex,44.334,-73.695,m
+Little Leadbetter Pond|ME,Piscataquis,46.246,-69.197,l
+Little Leaf Baptist Church|TN,Anderson,36.039,-84.334,c
+Little League Ball Field|FL,Palm Beach,26.451,-80.071,p
+Little League Ball Park|IA,Guthrie,41.686,-94.360,p;IA,Henry,40.972,-91.540,p
+Little League Baseball Headquarters and Museum|PA,Lycoming,41.231,-76.981,
+Little League Field|IA,Greene,42.020,-94.382,p;MI,Saginaw,43.522,-84.116,p
+Little League Fields|MN,Anoka,45.075,-93.255,p
+Little League Fields South|CT,New London,41.320,-72.158,p
+Little League Park|CA,Monterey,36.429,-121.323,p;CA,Sacramento,38.545,-121.419,p;IA,Boone,42.057,-93.894,p;IA,Dickinson,43.417,-95.099,p;IA,Jefferson,41.006,-91.949,p;MD,Frederick,39.428,-77.405,p;MN,Anoka,45.175,-93.254,p;NC,Pitt,35.601,-77.359,p;NE,Saline,40.621,-96.959,p;OR,Columbia,45.868,-122.807,p;SC,Sumter,33.916,-80.363,p;WI,Washington,43.236,-88.122,p
+Little Learners Montessori School|LA,Calcasieu,30.229,-93.320,s
+Little Leatherbark School|WV,Calhoun,38.812,-81.210,sx
+Little Leatherwood School|KY,Letcher,37.085,-83.063,s
+Little Ledge Mountain|VA,Greene,38.314,-78.453,m
+Little Lee Falls|OR,Washington,45.451,-123.264,f
+Little Leech Dam|MO,Boone,39.047,-92.435,d
+Little Leech Lake|MO,Boone,39.047,-92.435,l
+Little Leggett Placer Mine|ID,Idaho,45.832,-115.652,n
+Little Lehigh Dam|PA,Lehigh,40.597,-75.473,d
+Little Lehigh Island|NY,Jefferson,44.377,-75.899,i
+Little Lehigh Manor|PA,Lehigh,40.598,-75.473,
+Little Lehigh Park|PA,Lehigh,40.583,-75.484,p
+Little Leighton Lake|MN,Itasca,47.204,-93.742,l
+Little Lemmon Lake|TX,Dallas,32.704,-96.739,l
+Little Leonard Mine|CO,Dolores,37.692,-108.048,n
+Little Levels Emergency Ambulance Patrol|WV,Pocahontas,38.136,-80.212,
+Little Leverentz Lake|MI,Lake,43.907,-85.822,l
+Little Leverentz Lake Recreation Site|MI,Lake,43.905,-85.821,
+Little Lewis Lake|IA,Linn,42.145,-91.807,l
+Little Libby Lake|CA,San Diego,33.251,-117.308,l
+Little Library of Love|AZ,Maricopa,33.510,-111.988,
+Little Lick Campground|KY,Pulaski,36.965,-84.398,
+Little Lift Ski Trail|NM,Otero,32.951,-105.705,t
+Little Light House Church|NY,Monroe,43.165,-77.595,c
+Little Lights Learning Center|WA,Clark,45.679,-122.576,c
+Little Lillian Lake|MN,St. Louis,47.484,-92.061,l
+Little Lilly Pad Pond|NY,Hamilton,43.911,-74.775,l
+Little Lily Lake|ME,Washington,44.754,-67.455,l
+Little Lily Mine|CA,Modoc,41.957,-120.222,n
+Little Lime Island|MI,Chippewa,46.067,-83.975,i
+Little Linda Mine|NV,Pershing,40.298,-118.095,n
+Little Lines Island|ME,Sagadahoc,43.957,-69.823,i
+Little Links Lake|OR,Harney,43.177,-119.814,l
+Little Lithodendron Tank|AZ,Navajo,35.029,-109.942,l
+Little Little Cut Foot Sioux Lake|MN,Itasca,47.501,-94.024,l
+Little Liveoak Island|LA,Livingston,30.263,-90.599,i
+Little Livingston Mine|ID,Custer,44.146,-114.587,n
+Little Lo Tank|AZ,Coconino,35.519,-112.260,l
+Little Lobster Lake|ME,Piscataquis,45.887,-69.503,l
+Little Lobster Summit|OR,Benton,44.310,-123.636,w
+Little Lochloosa Lake|FL,Alachua,29.501,-82.154,l
+Little Locke Lake|SD,Oglala Lakota,43.003,-102.123,l
+Little Loco Tank|NM,Catron,33.422,-108.418,l
+Little Loella|NM,Socorro,34.083,-107.192,n
+Little Log Cabin|WI,Walworth,42.838,-88.744,
+Little Log Cabin Child Care|VA,York,37.198,-76.494,s
+Little Log Cabin Montessori School|ME,Cumberland,43.836,-70.430,s
+Little Log Lake|MI,Kalkaska,44.746,-85.143,l
+Little Logan Butte|CA,Shasta,40.658,-121.511,m
+Little Long Hill|UT,Rich,41.544,-111.188,m
+Little Long Hill Reservoir|UT,Rich,41.554,-111.178,l
+Little Long House|CO,Montezuma,37.169,-108.493,
+Little Long Lake|AR,Monroe,34.370,-91.083,l;IN,Noble,41.464,-85.260,l;LA,Caldwell,32.002,-91.909,l;MI,Barry,42.422,-85.444,l;MI,Branch,41.945,-85.051,l;MI,Clare,44.026,-84.786,l;MI,Genesee,42.852,-83.711,l;MI,Iosco,44.406,-83.855,l;MI,Osceola,44.023,-85.309,l;MN,Becker,46.831,-95.183,l;MN,Cass,46.433,-94.472,l;MN,Itasca,47.468,-93.595,l;MN,Otter Tail,46.663,-95.816,l;MN,St. Louis,47.165,-92.323,l;MN,St. Louis,47.938,-91.895,l;OK,Wagoner,36.040,-95.554,l;WI,Forest,45.425,-88.771,l;WI,Waupaca,44.629,-88.931,l;WY,Albany,41.376,-106.321,l
+Little Long Mountain|NC,Montgomery,35.501,-79.953,m
+Little Long Pond|MA,Plymouth,41.671,-70.662,l;MA,Plymouth,41.869,-70.613,l;ME,Hancock,44.638,-68.078,l;ME,York,43.407,-70.758,l;NH,Strafford,43.268,-71.026,l;NY,Franklin,44.388,-74.295,l;NY,Franklin,44.391,-74.381,l;NY,Orange,41.233,-74.128,l;NY,Suffolk,40.933,-72.321,l;NY,Suffolk,40.978,-72.296,l
+Little Longley Pond|ME,Piscataquis,46.146,-69.391,l
+Little Lookout Lake|ID,Elmore,43.607,-115.420,l
+Little Lookout Mountain|OR,Baker,44.693,-117.363,m;WA,Skamania,45.806,-122.101,m
+Little Lookout Trail|AZ,Coconino,35.076,-111.944,t
+Little Loon Island|NH,Carroll,43.760,-71.519,i
+Little Loon Lake|MI,Clare,43.878,-84.883,l;MN,St. Louis,48.275,-92.258,l;MT,Lincoln,48.076,-115.197,l
+Little Loon Pond|NH,Grafton,44.041,-71.635,l
+Little Loose Pond|ME,Oxford,44.138,-70.740,l
+Little Lost Creek State Forest|MO,Warren,38.776,-91.272,o
+Little Lost Lake|CO,Routt,40.469,-106.660,l;FL,Walton,30.561,-85.897,l;ID,Blaine,43.737,-114.660,l;ID,Shoshone,47.066,-115.941,l;MI,Dickinson,45.917,-87.936,l;MN,Beltrami,47.462,-94.597,l;MN,St. Louis,47.812,-92.447,l
+Little Lost River Access Area|ID,Butte,44.104,-113.237,
+Little Lost Ski Area|ID,Butte,43.833,-113.194,
+Little Lot School|TN,Hickman,35.788,-87.326,sx
+Little Louse Canyon Reservoir|OR,Malheur,42.203,-117.244,l
+Little Low Gap|GA,White,34.737,-83.791,w;VA,Smyth,36.843,-81.670,w
+Little Low Place|WV,Randolph,38.797,-79.571,w
+Little Lower Belt School|MT,Cascade,47.431,-110.914,sx
+Little Lucile Mine|NM,Hidalgo,32.167,-109.001,n
+Little Lucky Tank|NM,Chaves,33.058,-103.964,l
+Little Lyford Pond Camps|ME,Piscataquis,45.518,-69.358,
+Little Lyford Ponds|ME,Piscataquis,45.520,-69.360,l
+Little Lyman Lake|UT,Summit,40.935,-110.615,l
+Little Lyman Lake Campground|UT,Summit,40.935,-110.614,
+Little Lyons Falls|OH,Ashland,40.619,-82.329,f

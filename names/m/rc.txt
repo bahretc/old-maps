@@ -1,0 +1,63 @@
+R C A Chatham Station|MA,Barnstable,41.692,-69.956,
+R C Andrews Elementary School|TX,Floyd,33.987,-101.345,s
+R C Baker Memorial Museum|CA,Fresno,36.138,-120.360,
+R C Balfour Lower Dam|NC,Macon,35.089,-83.282,d
+R C Bannerman Learning Center|FL,Clay,29.997,-81.691,s
+R C Buckner Elementary School|TX,Dallas,32.717,-96.714,s
+R C Camp Lake Dam|MS,Neshoba,32.595,-89.250,d
+R C Edward Junior High School|SC,Pickens,34.731,-82.818,s
+R C Farm|CA,San Luis Obispo,35.188,-119.762,
+R C Fisher Campus|TX,Henderson,32.210,-95.861,s
+R C Ford Field Airport|OH,Lucas,41.702,-83.829,ax
+R C Haydon Elementary School|VA,Manassas (city),38.761,-77.490,s;VA,Manassas (city),38.763,-77.490,s
+R C Hinsdale Elementary School|KY,Kenton,39.008,-84.561,s
+R C Kreusler Park|FL,Palm Beach,26.616,-80.037,p
+R C Loflin Middle School|TX,Johnson,32.448,-97.384,s
+R C Longan Elementary School|VA,Henrico,37.641,-77.547,s
+R C Mallalieu Community Center|AR,Sebastian,35.392,-94.417,
+R C Malone Pond Dam|MS,Lauderdale,32.392,-88.638,d
+R C Marina|TN,Roane,35.834,-84.496,
+R C Miller Memorial Library|TX,Jefferson,33.305,-94.172,
+R C Mission School|ID,Lewis,46.313,-116.711,sx
+R C Molina Elementary School|NJ,Camden,39.951,-75.117,s
+R C Mothershead Number 1 Dam|MT,McCone,47.500,-106.167,d
+R C T Farm|OH,Miami,40.173,-84.076,
+R C Tank|NM,Sierra,33.116,-106.775,l
+R C Wahlert Sports Complex|IA,Dubuque,42.512,-90.690,
+R C Waters Elementary School|OH,Ottawa,41.510,-83.141,s
+R C Willis Water Treatment Facility|FL,Putnam,29.653,-81.682,
+R C Withers Tanks|NM,Socorro,33.701,-106.247,l
+R C and R J Lodge Prospect|NM,Doña Ana,32.448,-106.566,n
+R Campground|IA,Floyd,43.061,-92.665,
+R Carr Ranch|NE,Hooker,41.954,-101.403,
+R Carson Ranch|ND,McKenzie,47.426,-103.536,
+R Childress Ranch|TX,Crockett,30.420,-101.261,
+R Clark Number 1 Dam|SD,Dewey,45.422,-101.442,d
+R Clark Number 2 Dam|SD,Dewey,45.418,-101.439,d
+R Clark Number 3 Dam|SD,Dewey,45.427,-101.434,d
+R Clem Churchwell Elementary School|FL,Polk,28.105,-81.972,s
+R Colemans Pond|SC,Saluda,34.133,-81.750,l
+R Colemans Pond Dam|SC,Saluda,34.132,-81.750,d
+R Collins Dam|VA,Caroline,37.973,-77.378,d
+R Compton Dam|SD,Meade,44.785,-102.030,d
+R Connell Ranch|NE,McPherson,41.732,-101.081,
+R Cross Ranch|ND,McKenzie,47.674,-103.749,
+R Cullpepper Dam|AL,Dallas,32.125,-86.920,d
+R Cullpepper Lake|AL,Dallas,32.125,-86.920,l
+R-C Ranch|AZ,Pinal,32.760,-110.928,
+RC Kremmers Lake|IL,Washington,38.461,-89.476,l
+RC Zauel Memorial Library|MI,Saginaw,43.452,-83.014,
+RC and Celeste Wahlert Atrium|IA,Dubuque,42.509,-90.691,
+RCA Dome|IN,Marion,39.764,-86.163,x
+RCA Landing Strip|NJ,Gloucester,39.845,-75.091,ax
+RCA Pond|AZ,Mohave,36.703,-113.045,l
+RCA Princeton Heliport|NJ,Mercer,40.333,-74.632,a
+RCA Sommerville Heliport|NJ,Somerset,40.574,-74.667,a
+RCA-Lancaster Heliport|PA,Lancaster,40.057,-76.280,a
+RCR Yacht Marina|NY,Erie,42.869,-78.865,
+RCRV Park|MT,Jefferson,46.244,-112.120,
+Rc+d Project Pm83 Dam|NM,Taos,36.405,-105.564,d
+Rcha Everglades Day Care Center|FL,Miami-Dade,25.419,-80.504,
+Rcma Andrew Child Development Center|FL,Miami-Dade,25.433,-80.502,
+Rcma Centro Village Day Care Center|FL,Miami-Dade,25.438,-80.493,
+Rcma South Dade Day Care Center|FL,Miami-Dade,25.474,-80.412,

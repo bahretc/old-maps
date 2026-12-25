@@ -1,0 +1,1657 @@
+Unit 320 Reservoir|ND,McHenry,48.582,-100.670,l
+Unit 326 Reservoir|ND,McHenry,48.625,-100.725,l
+Unit 332 Reservoir|ND,Bottineau,48.671,-100.785,l
+Unit 341 Reservoir|ND,Bottineau,48.780,-100.872,l
+Unit 357 Reservoir|ND,Bottineau,48.987,-100.965,l
+Unit 41 Reservoir|ND,Renville,48.645,-101.775,l
+Unit 7 Fire Protection District Station 4|IL,Macoupin,39.089,-89.888,
+Unit 87 Reservoir|ND,Ward,48.467,-101.645,l
+Unit 96 Reservoir|ND,Ward,48.433,-101.645,l
+Unit East Tank|AZ,Coconino,34.991,-111.321,l
+Unit Lake|OR,Wallowa,45.202,-117.261,l
+Unit Nine Pond|OR,Harney,43.104,-118.854,l
+Unit Reservoir|OR,Harney,42.756,-119.457,l
+Unit Seven School|AZ,Maricopa,33.531,-112.163,s
+Unit Three Haulroad Dam|ID,Caribou,42.842,-111.419,d
+Unit Type House|UT,San Juan,37.385,-109.077,x
+Unitarian - Universalist Fellowship|MT,Missoula,46.860,-113.992,c
+Unitarian Baptist Church|IL,Cook,41.988,-87.704,c
+Unitarian Cemetery|MA,Nantucket,41.272,-70.109,g
+Unitarian Church|CO,Boulder,40.013,-105.284,cx;CT,Hartford,41.788,-72.714,c;CT,Windham,41.788,-71.950,c;IA,Scott,41.558,-90.542,c;IL,Kane,41.886,-88.307,c;IL,McLean,40.493,-88.968,c;LA,East Baton Rouge,30.443,-91.096,c;MA,Berkshire,42.442,-73.253,c;MA,Middlesex,42.391,-71.567,c;MA,Worcester,42.150,-71.508,c;ME,Penobscot,44.799,-68.773,c;ME,York,43.439,-70.778,c;MN,Otter Tail,46.276,-96.079,c;NE,Lancaster,40.799,-96.635,c;NM,Los Alamos,35.880,-106.269,c;NM,Los Alamos,35.888,-106.307,c;NY,New York,40.775,-73.958,c;VT,Chittenden,44.481,-73.213,c
+Unitarian Church In Summit|NJ,Union,40.719,-74.354,c
+Unitarian Church in Eugene|OR,Lane,44.012,-123.086,c
+Unitarian Church in Fort Lauderdale|FL,Broward,26.164,-80.193,c
+Unitarian Church in Jamaica Plain|MA,Suffolk,42.310,-71.116,c
+Unitarian Church in Westport|CT,Fairfield,41.176,-73.360,c
+Unitarian Church of Anne Arundel|MD,Anne Arundel,38.997,-76.519,c
+Unitarian Church of Arlington|VA,Arlington,38.868,-77.108,c
+Unitarian Church of Charleston|SC,Charleston,32.779,-79.934,c
+Unitarian Church of Clifton|KY,Jefferson,38.252,-85.704,c
+Unitarian Church of Emerson|TX,Harris,29.745,-95.480,c
+Unitarian Church of Evanston|IL,Cook,42.043,-87.689,c
+Unitarian Church of Franklin|NH,Merrimack,43.443,-71.650,c
+Unitarian Church of Hinsdale|IL,DuPage,41.805,-87.930,c
+Unitarian Church of Houlton|ME,Aroostook,46.125,-67.834,c
+Unitarian Church of Ithaca|NY,Tompkins,42.442,-76.496,c
+Unitarian Church of Montclair|NJ,Essex,40.815,-74.220,c
+Unitarian Church of Montpelier|VT,Washington,44.261,-72.575,c
+Unitarian Church of Rochester|NY,Monroe,43.153,-77.584,c
+Unitarian Church of Sharon|MA,Norfolk,42.123,-71.179,c
+Unitarian Church of Staten Island|NY,Richmond,40.643,-74.099,c
+Unitarian Church of Underwood|MN,Otter Tail,46.285,-95.871,c
+Unitarian Church of Wellesley|MA,Norfolk,42.312,-71.284,c
+Unitarian Church of Willmar|MN,Kandiyohi,45.119,-95.049,c
+Unitarian Church of Winchester|MA,Middlesex,42.451,-71.136,c
+Unitarian Churchyard Cemetery|ME,York,43.388,-70.537,g
+Unitarian Community Church|CA,Los Angeles,34.028,-118.484,c
+Unitarian Congregation Church|MA,Worcester,42.106,-71.555,c
+Unitarian Congregational Church|MA,Middlesex,42.458,-71.350,c
+Unitarian Elementary School|CA,Humboldt,40.835,-124.073,s
+Unitarian Fellowship|NY,Chemung,42.146,-76.928,c
+Unitarian Fellowship Church|AL,Lauderdale,34.804,-87.673,c;CA,Tulare,36.072,-119.013,c;CO,La Plata,37.272,-107.878,c;MN,Itasca,47.201,-93.531,c;NM,Otero,32.900,-105.960,c;NY,Westchester,41.200,-73.709,c;OH,Erie,41.455,-82.708,c;WV,Monongalia,39.644,-79.957,c
+Unitarian Fellowship of Alexandria|LA,Rapides,31.308,-92.454,c
+Unitarian Fellowship of Ames|IA,Story,42.032,-93.656,c
+Unitarian Fellowship of Houston|TX,Harris,29.797,-95.485,c
+Unitarian Fellowship of Huntington Church|WV,Cabell,38.413,-82.427,c
+Unitarian Fellowship of Poughkeepsie|NY,Dutchess,41.683,-73.918,c
+Unitarian Fellowship of the Peninsula Church|VA,Hampton (city),37.026,-76.342,c
+Unitarian First Church|MN,St. Louis,47.517,-92.534,c
+Unitarian First Parish Church|MA,Norfolk,42.280,-71.236,c
+Unitarian Free Church|WA,Whatcom,48.988,-122.746,c
+Unitarian Montessori School|NJ,Middlesex,40.454,-74.419,s
+Unitarian Society of Cleveland Church|OH,Cuyahoga,41.504,-81.631,c
+Unitarian Society of Menomonie|WI,Dunn,44.867,-91.918,c
+Unitarian Society of New Haven Church|CT,New Haven,41.357,-72.898,c
+Unitarian Society of Pomona Valley|CA,San Bernardino,34.087,-117.697,c
+Unitarian Society of Ridgewood|NJ,Bergen,40.981,-74.114,c
+Unitarian Society of Santa Barbara|CA,Santa Barbara,34.429,-119.707,c
+Unitarian Universal Fellowship|MT,Flathead,48.196,-114.313,c
+Unitarian Universalist Association|MN,Hennepin,44.963,-93.280,c
+Unitarian Universalist Church|AR,Pulaski,34.770,-92.377,c;CA,Los Angeles,34.151,-118.403,c;CA,Los Angeles,34.234,-118.258,c;CA,Ventura,34.284,-119.230,c;CA,Ventura,34.352,-119.065,c;CT,Fairfield,41.036,-73.528,c;CT,Fairfield,41.057,-73.537,c;CT,New Haven,41.536,-72.799,c;CT,New London,41.528,-72.076,c;FL,Hillsborough,28.047,-82.354,c;FL,Pinellas,27.943,-82.736,c;IA,Clinton,41.858,-90.190,c;IL,DuPage,41.804,-88.118,c;IL,Jo Daviess,42.351,-90.008,c;MA,Franklin,42.696,-72.456,c;MA,Hampden,42.098,-72.314,c;MA,Hampden,42.158,-72.326,c;MA,Middlesex,42.241,-71.370,c;MA,Middlesex,42.420,-71.114,c;MA,Nantucket,41.283,-70.099,c;MA,Norfolk,42.243,-70.948,c;MA,Plymouth,41.890,-70.912,c;MA,Worcester,42.305,-71.818,c;MA,Worcester,42.587,-71.806,c;ME,Aroostook,46.859,-68.011,c;ME,Cumberland,43.678,-70.360,c;ME,Cumberland,43.911,-69.964,c;ME,Cumberland,43.915,-69.966,c;ME,Hancock,44.539,-68.436,c;ME,York,43.498,-70.441,c;MI,Genesee,42.989,-83.734,c;MI,Grand Traverse,44.783,-85.574,c;MI,Houghton,47.119,-88.589,c;MI,Ingham,42.743,-84.483,c;MI,Midland,43.654,-84.226,c;MN,Cook,47.751,-90.334,c;MN,Olmsted,44.014,-92.488,c;MS,Harrison,30.410,-89.051,c;NH,Carroll,43.813,-71.036,c;NH,Hillsborough,42.835,-71.653,c;NH,Hillsborough,42.996,-71.458,c;NH,Strafford,43.140,-70.926,c;NJ,Somerset,40.568,-74.603,c;NM,Chaves,33.394,-104.523,c;NM,Doña Ana,32.312,-106.778,c;NM,Otero,32.900,-105.960,c;NY,Cayuga,42.941,-76.550,c;NY,Chautauqua,42.110,-79.239,c;NY,Chautauqua,42.439,-79.333,c;NY,Ontario,42.882,-77.339,c;NY,Otsego,42.456,-75.061,c;NY,Queens,40.759,-73.815,c;NY,Suffolk,40.891,-73.437,c;NY,Warren,43.336,-73.686,c;NY,Westchester,41.234,-73.913,c;OH,Preble,39.903,-84.674,c;OH,Washington,39.416,-81.453,c;OK,Comanche,34.606,-98.398,c;TX,Dallas,32.706,-96.884,c;VT,Windsor,43.309,-72.488,c;VT,Windsor,43.546,-72.426,c;WA,Pierce,47.206,-122.448,c;WI,Eau Claire,44.810,-91.497,c;WI,Kenosha,42.582,-87.821,c
+Unitarian Universalist Church Indian River|FL,St. Lucie,27.291,-80.344,c
+Unitarian Universalist Church Memory Garden|PA,Delaware,39.936,-75.397,g
+Unitarian Universalist Church of Akron|OH,Summit,41.131,-81.622,c
+Unitarian Universalist Church of Allegheny|PA,Allegheny,40.455,-80.011,c
+Unitarian Universalist Church of Amherst|NY,Erie,42.967,-78.718,c
+Unitarian Universalist Church of Brevard|FL,Brevard,28.076,-80.670,c
+Unitarian Universalist Church of Buffalo|NY,Erie,42.916,-78.876,c
+Unitarian Universalist Church of Clearwater|FL,Pinellas,27.957,-82.771,c
+Unitarian Universalist Church of Delaware County|PA,Delaware,39.936,-75.397,c
+Unitarian Universalist Church of East Aurora|NY,Erie,42.770,-78.631,c
+Unitarian Universalist Church of Fort Myers|FL,Lee,26.549,-81.818,c;FL,Lee,26.638,-81.865,c
+Unitarian Universalist Church of Fresno|CA,Fresno,36.792,-119.763,c
+Unitarian Universalist Church of God|MD,Washington,39.651,-77.728,c
+Unitarian Universalist Church of Hamburg|NY,Erie,42.718,-78.835,c
+Unitarian Universalist Church of Huntsville|AL,Madison,34.735,-86.577,c
+Unitarian Universalist Church of Loudoun|VA,Loudoun,39.051,-77.602,c
+Unitarian Universalist Church of Monterey|CA,Monterey,36.573,-121.908,c
+Unitarian Universalist Church of Nashua|NH,Hillsborough,42.765,-71.464,c
+Unitarian Universalist Church of Oak Park|IL,Cook,41.888,-87.797,c
+Unitarian Universalist Church of Saint Petersburg|FL,Pinellas,27.773,-82.651,c
+Unitarian Universalist Church of Silver Spring|MD,Montgomery,39.025,-76.980,c
+Unitarian Universalist Church of Tallahassee|FL,Leon,30.479,-84.278,c;FL,Leon,30.490,-84.276,c
+Unitarian Universalist Church of West Roxbury|MA,Suffolk,42.286,-71.155,c
+Unitarian Universalist Church of Westbrook|ME,Cumberland,43.677,-70.361,c
+Unitarian Universalist Church of the South Hills|PA,Allegheny,40.364,-80.048,c
+Unitarian Universalist Community Church|CA,Sacramento,38.496,-121.415,c
+Unitarian Universalist Congregation|NY,Saratoga,43.088,-73.782,c
+Unitarian Universalist Congregation Church|FL,Collier,26.135,-81.796,c
+Unitarian Universalist Congregation at Rock Tavern|NY,Orange,41.475,-74.141,c
+Unitarian Universalist Congregation of Las Vegas|NV,Clark,36.196,-115.096,c
+Unitarian Universalist Congregation of Phoenix|AZ,Maricopa,33.531,-111.992,c
+Unitarian Universalist Congregation of Rockland|NY,Rockland,41.171,-74.030,c
+Unitarian Universalist Congregation of South County|RI,Washington,41.498,-71.529,c
+Unitarian Universalist Fellowship|AR,Washington,36.074,-94.173,c;FL,Manatee,27.486,-82.593,c;IA,Des Moines,40.814,-91.106,c;KS,Johnson,38.993,-94.629,c;KS,Shawnee,39.029,-95.738,c;ND,Burleigh,46.824,-100.779,c;NY,Clinton,44.702,-73.460,c
+Unitarian Universalist Fellowship Church|AL,Mobile,30.690,-88.189,c;DE,New Castle,39.672,-75.764,c;FL,Bay,30.199,-85.668,c;FL,Polk,28.057,-81.972,c;GA,Gwinnett,33.906,-84.081,c;TX,Taylor,32.431,-99.748,c;WI,La Crosse,43.811,-91.250,c
+Unitarian Universalist Fellowship of Kern|CA,Kern,35.361,-118.941,c
+Unitarian Universalist Fellowship of Manhattan|KS,Riley,39.173,-96.538,c
+Unitarian Universalist Fellowship of Mankato|MN,Blue Earth,44.156,-93.978,c
+Unitarian Universalist Fellowship of Marion|FL,Marion,29.179,-82.118,c
+Unitarian Universalist Fellowship of North Central Iowa|IA,Cerro Gordo,43.153,-93.194,c
+Unitarian Universalist Fellowship of Raleigh|NC,Wake,35.801,-78.678,c
+Unitarian Universalist Fellowship of San Dieguito|CA,San Diego,32.992,-117.253,c
+Unitarian Universalist Fellowship of San Luis Obispo County|CA,San Luis Obispo,35.269,-120.657,c
+Unitarian Universalist Fellowship of Vero Beach|FL,Indian River,27.631,-80.414,c
+Unitarian Universalist Fellowship of Wayne County|OH,Wayne,40.838,-81.942,c
+Unitarian Universalist Fellowship of the Ojai Valley|CA,Ventura,34.445,-119.267,c
+Unitarian Universalist Live Oak Congregation|CA,Santa Barbara,34.416,-119.859,c
+Unitarian Universalist Meeting House of Provincetown|MA,Barnstable,42.050,-70.188,c
+Unitarian Universalist Parish House|IL,Cook,41.888,-87.800,
+Unitarian Universalist Society|CA,Sacramento,38.578,-121.409,c;IA,Johnson,41.661,-91.530,c;MA,Dukes,41.458,-70.603,c;MA,Worcester,42.578,-71.985,c;ME,Penobscot,44.804,-68.770,c;NH,Belknap,43.530,-71.476,c
+Unitarian Universalist Society of Black Hawk County|IA,Black Hawk,42.503,-92.411,c
+Unitarian Universalists Church|FL,Citrus,28.893,-82.470,c
+Unitarian Universalists Congregation of Thoreau|TX,Fort Bend,29.632,-95.570,c
+Unitarian of Rockville Church|MD,Montgomery,39.090,-77.163,c
+Unitarian-Universalist Church|NH,Cheshire,42.936,-72.277,c
+Unitarian-Universalist Fellowship Church|VA,Petersburg (city),37.233,-77.412,c
+Unitarin Church of Westboro|MA,Worcester,42.267,-71.615,c
+Unitarios Universalistas|CA,Santa Clara,37.289,-121.947,c
+Unitary Plan Wind Tunnel|CA,Santa Clara,37.412,-122.054,
+Unitas Stadium|MD,Baltimore,39.388,-76.616,p
+Unite State Potash Reserve|NM,Eddy,32.540,-104.051,
+United|FL,Palm Beach,26.913,-80.308,
+United - Westview Fire Station 23|MD,Frederick,39.383,-77.421,
+United Advent Christian Church|NC,New Hanover,34.149,-77.893,c
+United African Baptist Church|FL,Duval,30.281,-81.650,c
+United African Christian Fellowship Church|CA,San Diego,32.758,-117.076,c
+United African Methodist Episcopal Church|OH,Greene,39.686,-83.925,c
+United Agricultural Service Grain Elevator Number 1|KS,Russell,38.881,-99.021,
+United Agricultural Service Grain Elevator Number 2|KS,Barton,38.639,-98.963,
+United Agricultural Service Grain Elevator Number 3|KS,Barton,38.512,-98.775,
+United Agricultural Service Grain Elevator Number 4|KS,Russell,39.056,-98.539,
+United Agricultural Service Grain Elevator Number 5|KS,Barton,38.519,-98.937,
+United Agricultural Service Grain Elevator Number 6|KS,Barton,38.638,-98.829,
+United Agricultural Service Grain Elevator Number 7|KS,Ellis,38.850,-99.147,
+United Agricultural Service Grain Elevator Number 8|KS,Ellis,38.867,-99.079,
+United Air and Ground Ambulance|CA,Los Angeles,33.970,-118.356,
+United Ambulance Service|ME,Androscoggin,44.104,-70.193,;OH,Noble,39.747,-81.518,;TX,Harris,29.705,-95.509,
+United Ambulance Service Auburn Station|ME,Androscoggin,44.075,-70.255,
+United Ambulance Service Bridgton Division|ME,Cumberland,44.047,-70.714,
+United Ambulance of Cambridge|OH,Guernsey,40.015,-81.584,
+United American Freewill Baptist Church|FL,Polk,28.011,-81.900,c
+United Amo Cemetery|MN,Cottonwood,43.978,-95.282,g
+United Amo Church|MN,Cottonwood,43.978,-95.283,c
+United Apostolic Church|CA,Fresno,36.742,-119.798,c;CA,Sacramento,38.509,-121.452,c;CA,San Joaquin,37.958,-121.234,c;MD,Dorchester,38.556,-76.084,c;TX,Bexar,29.406,-98.463,c
+United Arizona Mine|AZ,Yavapai,34.201,-111.950,nx
+United Armenian Calvary Congregational Church|NY,Rensselaer,42.736,-73.681,c
+United Assembly For Christ Church|NC,Durham,35.989,-78.895,c
+United Assembly of Christ Church|DE,Sussex,38.752,-75.604,c
+United Astronomy Clubs of New Jersey Observatory|NJ,Warren,40.907,-74.927,
+United Auto Workers Family Education Center Fire Department|MI,Cheboygan,45.435,-84.292,
+United Bank Plaza Heliport|AZ,Maricopa,33.485,-112.075,a
+United Baptist Cemetery|OH,Lawrence,38.640,-82.403,g
+United Baptist Christian Church|MN,St. Louis,46.796,-92.088,c;NY,Niagara,43.179,-79.018,c
+United Baptist Church|CA,Los Angeles,33.829,-118.284,c;FL,Duval,30.326,-81.687,c;FL,Marion,29.374,-82.200,c;GA,Fulton,33.719,-84.407,c;MD,Baltimore (city),39.301,-76.595,c;MD,Prince George's,38.959,-76.877,c;ME,Aroostook,46.861,-68.009,c;ME,Hancock,44.541,-68.423,c;ME,Penobscot,44.934,-68.647,c;ME,Sagadahoc,43.925,-69.961,c;MS,Adams,31.585,-91.343,c;NC,Burke,35.741,-81.591,c;NH,Merrimack,43.201,-71.539,c;NY,Onondaga,43.041,-76.121,c;NY,Oswego,43.469,-76.392,c;OH,Butler,39.498,-84.413,c;OH,Franklin,40.004,-82.839,c;OH,Summit,41.082,-81.569,c;OK,Oklahoma,35.724,-97.425,c;RI,Newport,41.491,-71.312,c;SC,Horry,33.854,-78.814,c;TX,Jefferson,29.989,-93.964,c;TX,Montgomery,30.268,-95.139,c;VA,Chesterfield,37.532,-77.548,c;WI,Milwaukee,43.019,-87.951,c;WV,Cabell,38.414,-82.475,c;WV,Cabell,38.422,-82.388,c;WV,Logan,37.847,-82.013,c
+United Baptist Church of Dover|ME,Piscataquis,45.184,-69.224,c
+United Baptist Church of Lakeport|NH,Belknap,43.549,-71.463,c
+United Baptist Church of Madison|ME,Somerset,44.799,-69.883,c
+United Beaver Camperland|UT,Beaver,38.278,-112.616,p
+United Believers Community Church|MO,Jackson,38.990,-94.576,c
+United Bethel Cemetery|OH,Madison,40.109,-83.287,g
+United Bethel Methodist Church|MT,Madison,45.455,-112.197,c
+United Bible Missionary Church|OH,Franklin,39.950,-82.970,c
+United Bible Scholars Church|LA,East Baton Rouge,30.481,-91.159,c
+United Bible Temple|VA,Hampton (city),37.028,-76.343,c
+United Bible Way Church|MD,Baltimore (city),39.336,-76.661,c
+United Bibleway Church of God in Christ|FL,Volusia,29.277,-81.059,c
+United Bibleway Community Missionary Baptist Church|IL,Cook,41.686,-87.616,c
+United Bibleway Temple|VA,Newport News (city),36.976,-76.415,c
+United Brethern Church|FL,Volusia,29.253,-81.056,c
+United Brethren Camp|ID,Clearwater,46.530,-116.440,;IN,LaGrange,41.677,-85.600,p
+United Brethren Cemetery|IA,Benton,42.124,-91.975,g;IA,Madison,41.496,-93.905,g;IA,Polk,41.828,-93.776,g;MD,Frederick,39.698,-77.456,g;MI,St. Clair,43.028,-82.927,g;MN,Freeborn,43.558,-93.640,gx;MN,Renville,44.760,-95.117,g;MN,Sibley,44.659,-94.599,g;MO,Callaway,38.783,-91.956,g;OH,Adams,38.867,-83.392,g;OH,Hamilton,39.259,-84.631,g;OH,Harrison,40.405,-81.035,g;PA,Berks,40.420,-76.296,g;PA,Jefferson,41.036,-78.954,g;PA,Lebanon,40.318,-76.359,g;PA,Lehigh,40.590,-75.674,g;PA,Mercer,41.179,-80.437,g
+United Brethren Church|CA,Los Angeles,34.184,-118.329,c;IL,Jefferson,38.315,-88.910,cx;IL,Sangamon,39.843,-89.583,c;IL,Tazewell,40.620,-89.570,c;KS,Allen,37.923,-95.407,cx;KS,Jefferson,39.285,-95.571,c;KS,Montgomery,37.170,-95.692,cx;KS,Osborne,39.402,-98.821,c;KY,Metcalfe,36.983,-85.481,c;MI,Eaton,42.756,-85.004,c;MI,Gratiot,43.291,-84.606,c;MI,Hillsdale,41.909,-84.632,c;MI,Lapeer,43.227,-83.018,c;MI,Midland,43.474,-84.449,c;MI,Montcalm,43.126,-85.095,c;MI,St. Clair,43.028,-82.927,c;MN,Le Sueur,44.261,-93.586,cx;MO,Callaway,38.783,-91.956,cx;MT,Fallon,46.585,-104.085,cx;NE,Buffalo,40.764,-98.932,c;NE,Buffalo,40.946,-98.817,c;NE,Douglas,41.349,-95.996,c;NE,Frontier,40.371,-100.251,c;NE,Merrick,41.147,-98.174,c;NM,Rio Arriba,35.990,-106.083,cx;OH,Fulton,41.551,-84.390,c;OH,Morgan,39.761,-82.038,c;OH,Wood,41.227,-83.709,c;OK,Payne,36.090,-97.059,c;WI,Jefferson,43.098,-88.820,c;WI,Marquette,43.927,-89.310,c;WI,Outagamie,44.524,-88.425,c
+United Brethren Church Camp|MI,Montcalm,43.207,-84.858,
+United Brethren Church Cemetery|IN,Wayne,39.798,-85.069,g
+United Brethren Church of Christ of Glen Park|IN,Lake,41.526,-87.331,c
+United Brethren Church of Six Corners|OH,Defiance,41.325,-84.709,cx
+United Brethren in Christ Church|CT,New Haven,41.543,-73.046,c;IL,Winnebago,42.293,-89.106,c;KS,Dickinson,38.914,-97.212,c;KS,Nemaha,39.902,-95.805,c;MI,Livingston,42.663,-84.100,c
+United Brethren in Christ Church Cemetery|PA,Clearfield,40.788,-78.780,g
+United Brethren in Christ Faith Church|FL,Volusia,29.124,-81.024,c
+United Brick Corporation Brick Company|DC,District of Columbia,38.916,-76.968,
+United Brotherhood Cemetery|NJ,Cape May,39.242,-74.829,g
+United Brotherhood for Christ Church|GA,Fulton,33.755,-84.412,c
+United Brothers Synagogue|RI,Bristol,41.669,-71.273,c
+United Building|OH,Summit,41.085,-81.517,
+United Building Stone Quarry|CO,Boulder,40.225,-105.267,n
+United CA Bank Data Processing Operations Heliport|CA,Los Angeles,34.070,-118.293,a
+United Campus Ministries|IA,Polk,41.600,-93.654,
+United Campus Ministry|IA,Johnson,41.663,-91.533,c
+United Cape Cod Cranberry Company Dam Number 2|MA,Plymouth,41.960,-70.803,d
+United Cape Cod Cranberry Company Number 1|MA,Plymouth,41.962,-70.803,d
+United Cattle Ranch|NV,Nye,38.192,-115.826,
+United Cemetery|AR,Ashley,33.135,-91.895,g;MN,Goodhue,44.299,-92.681,g;MN,Otter Tail,46.311,-95.439,g;ND,Richland,46.065,-96.909,g;ND,Williams,48.388,-102.940,g;NE,Hamilton,40.930,-97.883,g;PA,Allegheny,40.509,-80.015,g;SD,Faulk,45.231,-98.834,g;SD,Kingsbury,44.269,-97.301,g;SD,Kingsbury,44.500,-97.129,g
+United Center Church|KS,McPherson,38.406,-97.483,c
+United Center School|KS,McPherson,38.406,-97.483,s
+United Cerebral Palsy Association of Miami Day Care Center|FL,Miami-Dade,25.788,-80.219,
+United Cerebral Palsy School for Children and Adults|NY,Bronx,40.858,-73.834,s
+United Cerebral Palsy School of Panama City|FL,Bay,30.161,-85.674,s
+United Cerebral Palsy of Greater New Orleans|LA,Jefferson,29.950,-90.135,
+United Cerebral Palsy of Pittsburgh|PA,Allegheny,40.452,-79.950,
+United Cerebral Palsy of Washington and Northern Virginia|DC,District of Columbia,38.951,-76.998,
+United Chapel African Methodist Episcopal Zion Church|NC,Sampson,34.891,-78.333,c
+United Childrens Hospital Heliport|MN,Ramsey,44.942,-93.110,a
+United Christ Church|PA,Chester,40.178,-75.548,c
+United Christian Academy|VT,Orleans,44.936,-72.213,s
+United Christian Assembly|VT,Chittenden,44.518,-72.957,c
+United Christian Church|AL,Etowah,34.021,-86.049,c;CA,Fresno,36.780,-119.823,c;KS,Osborne,39.440,-98.696,c;MS,Hinds,32.294,-90.214,c;MT,McCone,47.418,-105.584,c;NY,Jefferson,43.975,-75.618,c;OH,Hamilton,39.127,-84.495,c;WA,Grays Harbor,46.975,-123.823,c
+United Christian Church Rock Solid Ministries|KS,Osborne,39.440,-98.695,c
+United Christian Community Church|MO,St. Louis,38.739,-90.303,c
+United Christian Faith Ministries|LA,East Baton Rouge,30.495,-91.086,c
+United Christian Fellowship Child Development Center|LA,Calcasieu,30.242,-93.174,s
+United Christian Fellowship Church|GA,Chattooga,34.471,-85.354,c;LA,Calcasieu,30.242,-93.174,c;MI,St. Clair,42.937,-82.482,c;MN,Hennepin,45.034,-93.309,c
+United Christian Fellowship Temple|OH,Hamilton,39.105,-84.516,c
+United Christian Ministries Church|PA,Tioga,41.982,-77.344,c
+United Christian Parish of Reston|VA,Fairfax,38.939,-77.363,c
+United Christian Presbyterian Church|IA,Taylor,40.669,-94.721,c
+United Christian School|FL,Flagler,29.547,-81.233,s
+United Christian and Baptist Church|IA,Washington,41.486,-91.707,c
+United Christians New World|WI,Eau Claire,44.827,-91.516,c
+United Church|AL,Lawrence,34.551,-87.161,c;AL,Lawrence,34.641,-87.220,c;AL,Monroe,31.307,-87.496,c;AL,Talladega,33.155,-86.402,c;AR,Bradley,33.629,-92.063,c;AR,Nevada,33.702,-93.366,c;CT,New Haven,41.446,-73.064,c;FL,Dixie,29.748,-82.985,c;FL,Jackson,30.685,-85.238,c;FL,Suwannee,30.304,-82.960,c;GA,Bibb,32.888,-83.795,c;GA,Spalding,33.301,-84.291,c;GA,Telfair,31.900,-83.034,c;IA,Crawford,42.074,-95.099,c;IA,Floyd,42.922,-92.693,c;IA,Scott,41.634,-90.433,c;IA,Webster,42.524,-94.186,c;IL,Fayette,39.091,-88.908,c;IL,Henry,41.474,-90.320,c;IL,Henry,41.489,-90.323,c;IL,Marion,38.526,-89.012,c;LA,Bossier,32.534,-93.486,c;LA,LaSalle,31.596,-92.144,c;LA,Rapides,31.348,-92.195,c;LA,Rapides,31.417,-92.401,c;LA,Sabine,31.767,-93.645,c;LA,St. Tammany,30.495,-90.051,c;LA,Tangipahoa,30.442,-90.461,c;LA,Vernon,31.095,-93.494,c;MA,Hampden,42.120,-72.432,c;MA,Worcester,42.417,-71.675,c;ME,Lincoln,44.174,-69.543,c;MI,Osceola,43.900,-85.148,c;MN,Otter Tail,46.276,-95.179,c;MO,Crawford,37.976,-91.278,c;MO,Pemiscot,36.154,-89.951,c;MS,Grenada,33.733,-89.790,c;MS,Jasper,32.009,-89.013,c;MS,Lafayette,34.361,-89.583,c;MS,Marion,31.033,-89.802,c;NC,Brunswick,33.999,-78.525,c;NC,Cabarrus,35.352,-80.582,c;NC,Duplin,34.963,-77.957,c;NJ,Monmouth,40.226,-74.430,c;NM,Los Alamos,35.880,-106.269,c;NM,Luna,32.269,-107.758,c;NY,Bronx,40.818,-73.900,c;NY,New York,40.846,-73.938,c;NY,Oneida,43.336,-75.748,c;NY,Onondaga,43.229,-76.144,c;OH,Lorain,41.108,-82.220,c;OH,Ross,39.304,-82.782,c;OK,Adair,35.826,-94.625,c;OK,Beckham,35.393,-99.380,c;OK,Carter,34.429,-97.509,c;OK,Oklahoma,35.542,-97.424,c;PA,Beaver,40.485,-80.440,c;PA,Bucks,40.113,-74.957,c;PA,Lancaster,40.178,-76.309,c;PA,Union,40.967,-76.947,c;PA,York,40.108,-77.052,c;SC,Chesterfield,34.711,-80.229,c;SD,Turner,43.446,-97.062,c;TN,McMinn,35.431,-84.580,c;TN,Pickett,36.611,-85.105,c;TX,Grayson,33.674,-96.892,c;TX,Harris,29.917,-95.044,c;TX,Orange,30.195,-93.890,c;TX,Panola,32.154,-94.154,c;TX,Tyler,30.567,-94.164,c;VA,Hanover,37.935,-77.618,c;VT,Caledonia,44.503,-72.370,c;VT,Washington,44.114,-72.855,c;VT,Washington,44.153,-72.657,c;WI,Calumet,44.212,-88.085,c;WI,Outagamie,44.312,-88.556,c;WI,Racine,42.731,-88.071,c;WI,Rock,42.699,-88.875,c;WI,Shawano,44.706,-88.636,c
+United Church for All People|NC,Wake,35.774,-78.602,c
+United Church in Tallahassee|FL,Leon,30.446,-84.267,c
+United Church in Walpole|MA,Norfolk,42.144,-71.253,c
+United Church of Algiers|LA,Orleans,29.945,-90.046,c
+United Church of Altgeld Gardens|IL,Cook,41.658,-87.597,c
+United Church of Atwood|IL,Douglas,39.801,-88.462,c
+United Church of Auburn|NY,Cayuga,42.917,-76.555,c
+United Church of Avoca|IA,Pottawattamie,41.479,-95.340,c
+United Church of Bellows Falls|VT,Windham,43.135,-72.448,c
+United Church of Bennington|KS,Ottawa,39.032,-97.593,c
+United Church of Bernardston|MA,Franklin,42.671,-72.551,c
+United Church of Big Rapids|MI,Mecosta,43.697,-85.484,c
+United Church of Cabot|VT,Washington,44.404,-72.310,c
+United Church of Cape Vincent|NY,Jefferson,44.128,-76.335,c
+United Church of Chester|CT,Middlesex,41.401,-72.455,c
+United Church of Christ|AR,Pulaski,34.604,-92.330,c;CA,San Diego,32.679,-117.068,c;CA,San Diego,32.765,-117.106,c;CA,San Diego,32.786,-117.018,c;CA,San Diego,32.809,-117.234,c;CT,Fairfield,41.180,-73.213,c;CT,Litchfield,41.833,-73.077,c;CT,New Haven,41.202,-73.105,c;CT,New Haven,41.309,-72.926,c;CT,New Haven,41.485,-73.213,c;CT,New London,41.470,-72.183,c;DC,District of Columbia,38.898,-77.044,c;FL,Lake,28.804,-81.723,c;FL,Manatee,27.477,-82.583,c;FL,Volusia,28.951,-81.300,c;GA,Dade,34.870,-85.507,c;IA,Adair,41.203,-94.420,c;IA,Black Hawk,42.506,-92.470,c;IA,Buchanan,42.476,-91.733,c;IA,Butler,42.755,-92.795,c;IA,Calhoun,42.531,-94.535,c;IA,Cass,41.394,-95.005,c;IA,Crawford,42.163,-95.437,c;IA,Grundy,42.324,-92.598,c;IA,Hamilton,42.480,-93.643,c;IA,Jackson,42.069,-90.664,c;IA,Lee,40.641,-91.563,c;IA,Linn,42.204,-91.523,c;IA,Lyon,43.454,-96.434,c;IA,Marshall,42.104,-92.820,c;IA,Mitchell,43.283,-92.812,c;IA,Monona,41.931,-96.081,c;IA,Monona,42.206,-95.953,c;IA,Osceola,43.401,-95.748,c;IA,Pocahontas,42.581,-94.846,c;IA,Polk,41.664,-93.546,c;IA,Pottawattamie,41.465,-95.545,c;IA,Poweshiek,41.744,-92.724,c;IA,Sac,42.305,-95.052,c;IA,Story,42.027,-93.614,c;IA,Union,41.059,-94.366,c;IA,Van Buren,40.730,-91.962,c;IA,Woodbury,42.286,-95.895,c;IA,Wright,42.662,-93.917,c;IA,Wright,42.735,-93.734,c;IA,Wright,42.845,-93.613,c;IN,Lake,41.648,-87.454,c;MA,Hampden,42.129,-72.791,c;MA,Hampden,42.160,-72.485,c;MA,Middlesex,42.187,-71.303,c;MA,Middlesex,42.483,-71.515,c;MA,Plymouth,42.094,-70.951,c;ME,Sagadahoc,43.914,-69.832,c;MI,Allegan,42.645,-86.202,c;MI,Lenawee,42.070,-83.971,c;MI,Midland,43.634,-84.196,c;MI,Montcalm,43.440,-85.277,c;MI,Newaygo,43.416,-85.788,c;MN,Brown,44.310,-94.456,c;MN,Cass,46.930,-94.517,c;MN,Douglas,45.902,-95.362,c;MN,Lac qui Parle,45.001,-96.417,c;MN,Lac qui Parle,45.014,-96.197,c;MN,Pine,46.130,-92.866,c;MN,Sibley,44.550,-94.220,c;MN,Wabasha,44.384,-92.035,c;MN,Yellow Medicine,44.810,-95.541,c;NE,Boone,41.691,-98.003,c;NE,Buffalo,41.027,-98.915,c;NE,Clay,40.520,-98.056,c;NE,Clay,40.615,-98.096,c;NE,Dodge,41.667,-96.662,c;NE,Franklin,40.090,-98.756,c;NE,Frontier,40.633,-100.514,c;NE,Garfield,41.781,-99.133,c;NE,Grant,42.001,-101.762,c;NE,Hamilton,40.866,-98.006,c;NE,Johnson,40.367,-96.196,c;NE,Knox,42.467,-97.906,c;NE,Knox,42.732,-97.500,c;NE,Morrill,41.764,-103.324,c;NE,Pierce,42.197,-97.528,c;NE,Saline,40.653,-97.285,c;NE,Thomas,41.903,-100.269,c;NE,Thomas,41.978,-100.576,c;NE,Thomas,42.042,-100.830,c;NE,Washington,41.541,-96.136,c;NH,Cheshire,42.935,-72.279,c;NH,Coos,44.491,-71.569,c;NH,Rockingham,42.978,-70.845,c;NV,Clark,36.184,-115.116,c;NY,Clinton,44.990,-73.443,c;NY,Oneida,43.081,-75.271,c;NY,Onondaga,43.040,-76.067,c;NY,Onondaga,43.141,-76.222,c;NY,Wyoming,42.534,-78.425,c;PA,Montgomery,40.391,-75.493,c;RI,Kent,41.664,-71.455,c;RI,Newport,41.509,-71.173,c;RI,Providence,41.797,-71.358,c;RI,Providence,41.829,-71.395,c;RI,Providence,41.877,-71.379,c;RI,Providence,41.877,-71.387,c;RI,Providence,41.882,-71.391,c;SD,Jerauld,44.083,-98.575,c;VA,Fairfax,38.785,-77.099,c;WA,King,47.547,-122.301,c;WA,Whatcom,48.992,-122.748,c;WV,Raleigh,37.765,-81.174,c
+United Church of Christ - Hillcrest Congregational Worship|CO,Montrose,38.481,-107.857,c
+United Church of Christ Bethany Congregational|TX,Bexar,29.505,-98.538,c
+United Church of Christ Cemetery|MN,Washington,44.848,-92.882,g;MO,Morgan,38.586,-92.977,g;PA,Montgomery,40.252,-75.353,g;SD,Walworth,45.508,-99.895,g
+United Church of Christ Congregation|UT,Weber,41.202,-111.948,c
+United Church of Christ Congregational|MT,Teton,47.615,-111.980,c;MT,Teton,47.716,-111.687,c;NE,Fillmore,40.527,-97.603,c;NE,Hitchcock,40.175,-101.015,c;NE,Keith,41.094,-101.888,c
+United Church of Christ Congregational Church|MA,Middlesex,42.505,-71.199,c
+United Church of Christ Congregational Church of Weston|MA,Suffolk,42.342,-71.077,c
+United Church of Christ Connecticut Conference Archives|CT,Hartford,41.771,-72.707,
+United Church of Christ Library|CT,New Haven,41.504,-72.980,;NH,Cheshire,42.935,-72.279,
+United Church of Christ Scientist|CA,Los Angeles,34.038,-118.308,c
+United Church of Christ and Lutheran Cemetery|PA,Centre,40.924,-77.517,g
+United Church of Christ at North Gorham|ME,Cumberland,43.801,-70.451,c
+United Church of Christ of Maplewood|MO,St. Louis,38.618,-90.312,c
+United Church of Christ of Newport|WA,Pend Oreille,48.179,-117.045,c
+United Church of Cloverdale|CA,Sonoma,38.810,-123.021,c
+United Church of Colchester|VT,Chittenden,44.550,-73.153,c
+United Church of Copenhagen|NY,Lewis,43.895,-75.675,c
+United Church of DeRuyter|NY,Madison,42.755,-75.888,c
+United Church of Ellicottville|NY,Cattaraugus,42.277,-78.673,c
+United Church of Faith|IA,Keokuk,41.365,-91.953,c
+United Church of Fayetteville|NY,Onondaga,43.029,-76.007,c
+United Church of Ferndale|WA,Whatcom,48.851,-122.592,c
+United Church of First Congregational|MN,Clay,46.854,-96.766,c
+United Church of Fox Valley|IL,DuPage,41.739,-88.250,c
+United Church of Friendship|NY,Allegany,42.209,-78.132,c
+United Church of Gainesville|FL,Alachua,29.656,-82.343,c
+United Church of Garrettsville|OH,Portage,41.286,-81.096,c
+United Church of Gilmanton|NH,Belknap,43.418,-71.297,c
+United Church of God|MI,Eaton,42.737,-84.617,c;MN,Mower,43.679,-92.938,c;OH,Allen,40.730,-84.107,c;OH,Lucas,41.629,-83.526,c;TX,Upshur,32.584,-95.119,c;VA,Hampton (city),37.010,-76.381,c;WA,King,47.630,-122.321,c
+United Church of God - Seattle|WA,King,47.647,-122.145,c
+United Church of God International|TX,Dallas,32.601,-96.857,c
+United Church of God and Christ|MI,Saginaw,43.446,-83.919,c;OH,Lucas,41.641,-83.568,c
+United Church of God by Faith|FL,Orange,28.596,-81.354,c
+United Church of God in Christ|AR,Pulaski,34.769,-92.260,c;TX,Bowie,33.510,-94.613,c;TX,Travis,30.228,-97.702,c
+United Church of God of Deliverance|FL,Brevard,28.594,-80.815,c
+United Church of Grand Meadow|MN,Mower,43.706,-92.569,c
+United Church of Grannis|AR,Polk,34.250,-94.340,c
+United Church of Holiness|IL,Cook,41.778,-87.655,c
+United Church of Hope|MN,Renville,44.849,-94.814,c
+United Church of Hope Cemetery|MN,Renville,44.849,-94.813,g
+United Church of Hyde Park|IL,Cook,41.800,-87.590,c
+United Church of Irasburg|VT,Orleans,44.802,-72.279,c
+United Church of Jasper|NY,Steuben,42.125,-77.506,c
+United Church of Johnson|VT,Lamoille,44.636,-72.680,c
+United Church of Kensington|KS,Smith,39.768,-99.033,c
+United Church of Los Alamos|NM,Los Alamos,35.888,-106.307,c
+United Church of Ludlow|VT,Windsor,43.395,-72.697,c
+United Church of Lyndeborough|NH,Hillsborough,42.963,-71.783,c
+United Church of Manilla|IA,Crawford,41.888,-95.232,c
+United Church of Mapleton|MN,Blue Earth,43.926,-93.961,c
+United Church of Marco Island|FL,Collier,25.946,-81.703,c
+United Church of Marion|NY,Wayne,43.143,-77.188,c
+United Church of Milton|VT,Chittenden,44.639,-73.108,c
+United Church of Montbello|CO,Denver,39.784,-104.832,c
+United Church of Mount Morris|NY,Livingston,42.725,-77.877,c
+United Church of New Marlboro|MA,Berkshire,42.123,-73.231,c
+United Church of Newport|VT,Orleans,44.934,-72.210,c
+United Church of Norwood|MA,Norfolk,42.195,-71.201,c
+United Church of Oberlin|KS,Decatur,39.822,-100.527,c
+United Church of Ovid|MI,Clinton,43.005,-84.374,c
+United Church of Penacook|NH,Merrimack,43.281,-71.598,c
+United Church of Pender|NE,Thurston,42.107,-96.709,c
+United Church of Pittsford|NY,Monroe,43.082,-77.521,c
+United Church of Primghar|IA,O'Brien,43.091,-95.621,c
+United Church of Randolph|VT,Orange,43.924,-72.666,c
+United Church of Raymond|WA,Pacific,46.686,-123.731,c
+United Church of Religious Science|CA,Kern,35.623,-117.673,c;FL,Marion,29.174,-82.136,c
+United Church of Rockville Centre|NY,Nassau,40.669,-73.636,c
+United Church of Rogers Park|IL,Cook,42.008,-87.670,c
+United Church of Rowan|IA,Wright,42.741,-93.553,c
+United Church of Rowayton|CT,Fairfield,41.072,-73.445,c
+United Church of Sebastian|FL,Indian River,27.773,-80.502,c
+United Church of Spring Valley|NY,Rockland,41.113,-74.043,c
+United Church of Stonington|CT,New London,41.337,-71.906,c
+United Church of Sun City|AZ,Maricopa,33.587,-112.291,c
+United Church of Sun Lakes|AZ,Maricopa,33.214,-111.884,c
+United Church of Traverse City|MI,Grand Traverse,44.736,-85.519,c
+United Church of Underhill|VT,Chittenden,44.525,-72.945,c
+United Church of Walsenburg|CO,Huerfano,37.628,-104.783,c
+United Church of Ware|MA,Hampshire,42.264,-72.237,c
+United Church of Warner|NH,Merrimack,43.280,-71.813,c
+United Church of Warsaw North Church|NY,Wyoming,42.740,-78.132,c
+United Church of Warsaw South Church|NY,Wyoming,42.739,-78.132,c
+United Church of Wayland|MI,Allegan,42.674,-85.638,c
+United Church of West Rutland|VT,Rutland,43.594,-73.049,c
+United Church of Westford|VT,Chittenden,44.611,-73.013,c
+United Church of Westville|CT,New Haven,41.328,-72.963,c
+United Church of Winchester|NH,Cheshire,42.772,-72.384,c
+United Church of Woodhull|IL,Henry,41.180,-90.317,c
+United Church of the Brethren|WV,Randolph,38.928,-79.863,c
+United Church of the First Born|MD,Wicomico,38.395,-75.604,c
+United Church of the Good Shepherd|KS,Wyandotte,39.057,-94.669,c
+United Church of the Highlands|NY,Orange,41.372,-73.965,c
+United Church of the Medical Center|IL,Cook,41.874,-87.667,c
+United Church of the Nativity|NY,Erie,42.983,-78.859,c
+United Church of the Nazarene|FL,Orange,28.527,-81.277,c
+United Church of the Valley|CA,Riverside,33.557,-117.213,c
+United Church on the Lakeshore|MI,Allegan,42.646,-86.200,c
+United Clinics of Faribault County|MN,Faribault,43.768,-94.165,h
+United Co-op Elevator|IA,Hamilton,42.269,-93.927,;IA,Hamilton,42.391,-93.729,;NE,York,41.006,-97.606,
+United Co-op Incorporated Elevator|NE,Hamilton,40.879,-97.886,;NE,Hamilton,41.003,-98.010,;NE,Hamilton,41.076,-97.885,;NE,Polk,41.077,-97.784,;NE,Polk,41.111,-97.595,
+United Co-operative Elevator|IA,Hamilton,42.472,-93.837,
+United Coal Heliport|VA,Buchanan,37.297,-82.129,a
+United Communities Volunteer Fire Department Station 9|MD,Queen Anne's,38.881,-76.338,
+United Community Baptist Church|NY,Kings,40.660,-73.931,c
+United Community Church|CA,Los Angeles,34.143,-118.252,c;FL,Hillsborough,27.719,-82.356,c;MT,Rosebud,45.883,-106.625,c;NY,Jefferson,43.980,-75.608,c;OH,Geauga,41.462,-81.245,c
+United Community Church of Tupper Lake|NY,Franklin,44.222,-74.464,c
+United Community Church of the Nazarene|IN,Hendricks,39.701,-86.412,c
+United Community Elementary School|IA,Boone,42.027,-93.775,s
+United Community Ministries|IA,Dubuque,42.491,-90.711,c
+United Community Outreach Worship Center|TN,Shelby,35.202,-89.976,c
+United Community Pentecostal Church|MS,Hinds,32.307,-90.240,c
+United Comstock Merger Mill|NV,Storey,39.276,-119.665,
+United Congregation Church|CA,Los Angeles,34.071,-118.272,c
+United Congregational Christian Church|GA,Troup,33.029,-85.040,c;VA,Portsmouth (city),36.821,-76.387,c
+United Congregational Church|CT,Fairfield,41.113,-73.453,c;CT,Fairfield,41.173,-73.198,c;CT,Fairfield,41.178,-73.202,c;CT,New London,41.377,-71.849,c;CT,New London,41.526,-72.075,c;IA,Woodbury,42.234,-96.226,c;MA,Franklin,42.508,-72.712,c;MA,Hampden,42.205,-72.610,c;MA,Worcester,42.273,-71.801,c;MN,Todd,46.356,-94.793,c;MT,Silver Bow,45.986,-112.493,c;NE,Hall,40.916,-98.334,c;NH,Cheshire,43.013,-72.221,c
+United Congregational Church of Weston|MA,Suffolk,42.342,-71.077,c
+United Consol School|TX,Webb,27.573,-99.479,s
+United Copper Number 1 Mine|WA,Stevens,48.321,-117.664,n
+United Copper Number 2 Mine|WA,Stevens,48.317,-117.680,n
+United Covenant Church|CT,Fairfield,41.179,-73.408,c
+United Covenant of Hope Church of God|TX,Harris,29.821,-95.262,c
+United D D Hachar Elementary School|TX,Webb,27.462,-99.469,s
+United Dakota Presbyterian Church|MT,Roosevelt,48.089,-105.647,c
+United Day School|TX,Webb,27.517,-99.480,s
+United Deliverance Bible Center|DE,Sussex,38.555,-75.582,c
+United Divine Science Ministries|TX,Bexar,29.516,-98.548,c
+United Eastern Mine|AZ,Mohave,35.029,-114.385,n
+United Electronics Institute|FL,Hillsborough,27.961,-82.510,s
+United Elementary School|OH,Columbiana,40.783,-80.929,s;PA,Indiana,40.469,-79.042,s
+United Emanuel Church|NM,Taos,36.168,-105.684,c
+United Emergency Medical Services|IN,Lake,41.378,-87.445,
+United Emmanuel Lutheran Church|KS,Russell,38.715,-98.913,c
+United Empire Mine|CO,Boulder,40.064,-105.407,n
+United Engineering Center|NY,New York,40.752,-73.968,
+United Evangelical Church|MD,Baltimore (city),39.282,-76.571,c
+United Evangelical Covenant Church|MI,Delta,45.845,-87.019,c;MI,Marquette,46.498,-87.666,c
+United Evangelical Free Church|WA,King,47.687,-122.374,c
+United Evangelical Lutheran Church|IL,Cook,41.905,-87.784,c;NE,Dodge,41.666,-96.662,c
+United Faith Assembly of God|FL,Lake,28.847,-81.774,c
+United Faith Baptist Church|IL,Winnebago,42.286,-89.154,c;IN,Marion,39.655,-85.971,c
+United Faith Church of God|MD,Prince George's,38.884,-76.915,c
+United Faith Missionary Baptist Church|TX,Dallas,32.725,-96.712,c
+United Faith Missionary Church|TX,Tarrant,32.704,-97.280,c
+United Faith Pentecostal Church|MN,Hennepin,45.022,-93.290,c
+United Faith Tabernacle Baptist Church|IL,Cook,41.888,-87.756,c
+United Farmers Cooperative Elevator|IA,Lyon,43.344,-96.002,
+United Farmers Mercantile Coop Elevator|IA,Montgomery,40.978,-95.102,
+United Fellowship Baptist Church|NJ,Monmouth,40.223,-74.008,c
+United Fellowship Missionary Baptist Church|TN,Shelby,35.177,-89.976,c
+United Fellowship Tabernacle|CA,San Diego,32.704,-117.094,c
+United Fellowship of Jonesboro Church|AR,Craighead,35.834,-90.707,c
+United Fire Company|PA,Susquehanna,41.834,-75.876,
+United Fire and Rescue District Baldwin Station|WI,St. Croix,44.960,-92.376,
+United Fire and Rescue District Hammond Station|WI,St. Croix,44.969,-92.437,
+United Fire and Rescue District Woodville Station|WI,St. Croix,44.952,-92.289,
+United Fire and Rescue Services Station 11|PA,Mifflin,40.598,-77.576,
+United First Born Church of Jesus Christ|RI,Providence,41.843,-71.402,c
+United First Born of Jesus Church|RI,Providence,41.840,-71.403,c
+United First Church|IL,Lee,41.715,-89.328,c
+United First Parish Church|MA,Norfolk,42.251,-71.001,c;MA,Norfolk,42.262,-71.011,c
+United First Presbyterian Church|NJ,Hunterdon,40.441,-74.857,c
+United For Christ Church Day Care Center|NC,Durham,35.991,-78.874,
+United For Christ Outreach Center|NC,Durham,35.979,-78.873,c
+United Free Lutheran Church|MN,Roseau,48.693,-96.190,c
+United Free Will Baptist Church|OH,Cuyahoga,41.454,-81.701,c
+United Freeland Mine|CO,Clear Creek,39.765,-105.599,n
+United Freewill Baptist Church|AL,Calhoun,33.649,-85.869,c
+United Full Gospel of Christ Christian Center|FL,Duval,30.347,-81.633,c
+United Gas Company Pumping Station|PA,Jefferson,41.294,-79.120,
+United German and French Cemetery|NY,Erie,42.926,-78.788,g
+United Glorious Church of God in Christ|OH,Cuyahoga,41.486,-81.622,c
+United Gold Mine|CO,Clear Creek,39.759,-105.556,n
+United Gospel Temple Missionary Baptist Church|MI,Wayne,42.358,-83.189,c
+United Grain Corporation Elevator|MT,Roosevelt,48.107,-105.164,x
+United Grain Elevator|NE,Jefferson,40.060,-97.336,
+United Hebrew Brotherhood Cemetery|MN,Hennepin,44.875,-93.313,g
+United Hebrew Cemetery|MD,Baltimore,39.241,-76.672,g;MD,Baltimore,39.319,-76.519,g;MO,St. Louis,38.678,-90.340,g;NY,Richmond,40.568,-74.148,g
+United Hebrew Congregation of Talmed Torah|KY,Campbell,39.093,-84.494,cx
+United Hebrew School|MI,Wayne,42.427,-83.360,s;NJ,Hudson,40.673,-74.115,s
+United Heliport|OH,Hamilton,39.279,-84.359,a
+United Helpers Canton Nursing Home|NY,St. Lawrence,44.595,-75.182,
+United Helpers Nursing Home|NY,St. Lawrence,44.681,-75.516,
+United Helpers Orphan's Home|NY,St. Lawrence,44.688,-75.484,
+United High School|OH,Columbiana,40.784,-80.929,s;TX,Webb,27.589,-99.477,s
+United Holiness Church|AL,Mobile,30.673,-88.059,c;OH,Belmont,39.920,-80.819,c
+United Holiness Church of Christ Deliverance Center|FL,Marion,29.189,-82.154,c
+United Holiness Church of Christ Deliverence|SC,Orangeburg,33.467,-80.492,c
+United Holy Church|OH,Butler,39.395,-84.567,c
+United Holy Church of America|NJ,Monmouth,40.264,-74.281,c;NY,Orange,41.512,-74.006,c;OH,Trumbull,41.218,-80.794,c
+United Holy Church of Christ|OH,Tuscarawas,40.493,-81.454,c
+United Holy Temple Church|NC,Columbus,34.324,-78.823,c
+United Hook and Ladder Abbottstown Station 33|PA,Adams,39.887,-76.984,
+United Hospital|MN,Ramsey,44.943,-93.108,h
+United Hospital Center|WV,Harrison,39.328,-80.240,h
+United Hospital District|MN,Faribault,43.634,-94.100,h
+United Hospital District Adolescent Treatment Center of Winnebago|MN,Faribault,43.766,-94.179,
+United Hospitals Medical Center|NJ,Essex,40.757,-74.177,hx
+United House Of Prayer For All People|VA,Chesapeake (city),36.690,-76.167,c
+United House of Prayer|DC,District of Columbia,38.906,-77.020,c;GA,Chatham,32.035,-81.114,c;GA,Chatham,32.062,-81.110,c;GA,Chatham,32.097,-81.151,c;GA,Effingham,32.338,-81.386,c;GA,Evans,32.154,-81.985,c;KY,Jefferson,38.226,-85.819,c;LA,Orleans,29.944,-90.089,c;NC,Durham,35.994,-78.892,c;NC,Mecklenburg,35.353,-80.754,c;NC,Rowan,35.660,-80.468,c;NJ,Middlesex,40.595,-74.445,c;SC,Greenwood,34.183,-82.166,cx;SC,York,34.931,-81.036,c;VA,Hopewell (city),37.280,-77.295,c;VA,Norfolk (city),36.858,-76.278,c
+United House of Prayer Cemetery|NC,Mecklenburg,35.353,-80.754,g
+United House of Prayer Church|AL,Calhoun,33.645,-85.825,c;CT,Fairfield,41.053,-73.554,c;CT,New Haven,41.308,-72.933,c;MA,Hampden,42.113,-72.553,c
+United House of Prayer For All|DE,New Castle,39.707,-75.549,c
+United House of Prayer For All People|GA,Chatham,32.056,-81.117,c;GA,Chatham,32.090,-81.126,c
+United House of Prayer Holiness Church|VA,Richmond (city),37.533,-77.405,c
+United House of Prayer for All|NY,Erie,42.884,-78.852,c
+United House of Prayer for All People|CA,San Diego,32.707,-117.080,c;FL,Duval,30.333,-81.663,c;MO,St. Louis (city),38.673,-90.254,c;NC,Wake,35.772,-78.633,c;OH,Franklin,39.950,-82.953,c;OH,Franklin,39.953,-82.969,c;OH,Hamilton,39.145,-84.500,c;SC,Anderson,34.492,-82.642,c;VA,Newport News (city),36.996,-76.429,c;VA,Virginia Beach (city),36.802,-76.131,c
+United House of Prayer for all People|IL,Cook,41.815,-87.626,c;OR,Multnomah,45.581,-122.721,c
+United II Care Medical Transportation|NJ,Essex,40.762,-74.223,
+United Independent Methodist Church|DE,New Castle,39.758,-75.539,c
+United Industrial Park|KS,Johnson,38.889,-94.788,
+United Investors Park|KS,Johnson,39.012,-94.660,
+United Islamic Youth Cemetery|CA,San Bernardino,34.653,-117.391,g
+United Japanese Christian Church|CA,Fresno,36.724,-119.800,c
+United Jewish Cemetery|OH,Muskingum,39.949,-82.041,g
+United Jewish Cemetery - Clifton|OH,Hamilton,39.147,-84.529,g
+United Jewish Cemetery - Montgomery Cemetery|OH,Hamilton,39.243,-84.352,g
+United Jewish Cemetery - Walnut Hills|OH,Hamilton,39.140,-84.472,g
+United Jewish Center|CT,Fairfield,41.390,-73.453,c
+United Jewish Center Cemetery|CT,Fairfield,41.445,-73.395,g
+United Jewish Community Center|IL,Franklin,37.995,-88.921,
+United Joint High School|PA,Indiana,40.466,-79.045,s
+United Junction|OR,Multnomah,45.607,-122.791,x;OR,Multnomah,45.630,-122.823,
+United Kingdom and Missionary Baptist Church|MI,Wayne,42.345,-83.085,c
+United Korean Church of New York|NY,Kings,40.630,-74.026,c
+United Korean Presbyterian Church|OH,Hamilton,39.104,-84.517,c
+United Lakes Methodist Preschool|FL,Miami-Dade,25.908,-80.308,s
+United Latvian Evangelical Lutheran Church of Cleveland|OH,Cuyahoga,41.485,-81.802,c
+United Life Church|IL,Cook,41.896,-87.726,c;OK,Oklahoma,35.503,-97.601,c
+United Lifecare Ambulance Service|IL,Crawford,39.004,-87.740,
+United Lodge of Theosophist|CA,San Diego,32.756,-117.113,c
+United Lutheran Cemetery|IA,Winneshiek,43.292,-92.022,g;MN,Clearwater,47.792,-95.474,g;MN,Faribault,43.607,-93.678,g
+United Lutheran Church|CA,San Joaquin,37.819,-121.226,c;IA,Howard,43.491,-92.360,c;IA,Shelby,41.517,-95.447,c;MI,Baraga,46.762,-88.449,c;MI,Iron,46.097,-88.334,c;MI,Ottawa,42.972,-86.169,c;MN,Faribault,43.586,-93.922,c;MN,Faribault,43.746,-93.729,c;MN,Goodhue,44.562,-92.536,c;MN,Grant,45.989,-95.963,c;MN,Marshall,48.424,-95.788,c;ND,Richland,46.441,-97.177,c;NE,Cedar,42.428,-97.095,c;NE,Hamilton,40.885,-97.884,c;NE,Lancaster,40.848,-96.639,c;NY,Westchester,40.919,-73.814,c;WA,Pierce,47.188,-122.450,c
+United Lutheran Church of the Incarnation|WI,Milwaukee,43.082,-87.930,c
+United Market Shopping Center|CA,Tulare,36.546,-119.383,
+United Meadows Dairy|WI,Brown,44.340,-88.190,
+United Medical Center|DC,District of Columbia,38.836,-76.985,h;LA,Orleans,29.967,-90.039,h
+United Medical Center East|WY,Laramie,41.143,-104.784,h
+United Medical Center of New Orleans|LA,Orleans,29.967,-90.040,hx
+United Medical Healthwest New Orleans|LA,Jefferson,29.866,-90.031,h
+United Medical Rehabilitation Hospital|LA,Tangipahoa,30.464,-90.461,
+United Medical Response|IL,Marion,38.630,-88.944,
+United Medical Services|TX,Hidalgo,26.208,-98.208,
+United Medical Transport|PA,Philadelphia,40.109,-74.984,
+United Meethodist Church|OK,Blaine,35.849,-98.412,c
+United Memorial Gardens|MI,Washtenaw,42.346,-83.605,g
+United Memorial Medical Center|NY,Genesee,43.005,-78.177,h;TX,Harris,29.848,-95.408,h
+United Mennonite Church|IL,Peoria,40.680,-89.626,c
+United Methodist|IA,Dallas,41.756,-94.032,c
+United Methodist Archives and History Center|NJ,Morris,40.762,-74.424,
+United Methodist Camp|FL,Hendry,26.725,-81.539,;IA,Dickinson,43.424,-95.161,;LA,Allen,30.550,-92.932,;MT,Lake,47.901,-114.201,
+United Methodist Campus Center|LA,Orleans,29.940,-90.124,
+United Methodist Campus Ministries|KS,Lyon,38.414,-96.182,c
+United Methodist Campus Ministry|TX,Bexar,29.447,-98.497,c
+United Methodist Cemetery|IA,Kossuth,43.205,-94.426,g;MN,Chisago,45.342,-92.998,g;MN,Stearns,45.443,-95.010,g;ND,McHenry,47.965,-100.457,g;PA,Lackawanna,41.176,-75.587,g
+United Methodist Center|PA,Butler,40.684,-80.113,c
+United Methodist Centers Dam|VA,Goochland,37.647,-78.000,d
+United Methodist Central Illinois Conference Office|IL,McLean,40.490,-88.990,
+United Methodist Childrens Home|AL,Mobile,30.625,-88.226,
+United Methodist Christian Science Society Park City Community Church|UT,Summit,40.646,-111.496,c
+United Methodist Church|AR,Franklin,35.425,-93.730,c;AR,Van Buren,35.595,-92.278,c;CO,Delta,38.869,-107.596,c;CO,Montezuma,37.345,-108.295,c;CO,Montezuma,37.476,-108.500,c;CO,Montrose,38.481,-107.875,c;CO,Rio Grande,37.579,-106.148,c;CT,New Haven,41.308,-72.752,c;CT,New Haven,41.493,-73.056,c;FL,Hernando,28.507,-82.176,c;FL,Leon,30.470,-84.268,c;FL,Levy,29.447,-82.637,c;FL,Putnam,29.734,-81.888,c;IA,Adair,41.246,-94.670,c;IA,Adair,41.290,-94.564,c;IA,Adair,41.304,-94.468,c;IA,Adair,41.502,-94.643,c;IA,Adams,40.980,-94.737,c;IA,Allamakee,43.361,-91.220,c;IA,Benton,41.903,-91.922,c;IA,Benton,42.223,-91.870,c;IA,Boone,42.174,-94.104,c;IA,Bremer,42.646,-92.463,c;IA,Bremer,42.848,-92.095,c;IA,Buchanan,42.371,-91.844,c;IA,Buchanan,42.640,-92.049,c;IA,Buena Vista,42.603,-95.000,c;IA,Buena Vista,42.641,-95.199,c;IA,Buena Vista,42.673,-95.303,c;IA,Buena Vista,42.826,-95.166,c;IA,Buena Vista,42.862,-94.982,c;IA,Butler,42.710,-92.581,c;IA,Butler,42.751,-92.971,c;IA,Butler,42.833,-93.005,c;IA,Calhoun,42.270,-94.549,c;IA,Calhoun,42.378,-94.430,c;IA,Carroll,41.910,-95.064,c;IA,Carroll,42.064,-94.728,c;IA,Carroll,42.184,-94.691,c;IA,Cass,41.236,-95.142,c;IA,Cass,41.254,-94.770,c;IA,Cass,41.277,-94.868,c;IA,Cass,41.400,-94.887,c;IA,Cedar,41.673,-91.346,c;IA,Cedar,41.772,-91.130,c;IA,Cedar,41.887,-91.055,c;IA,Cedar,41.904,-91.253,c;IA,Cerro Gordo,42.916,-93.478,c;IA,Cerro Gordo,42.985,-93.192,c;IA,Cerro Gordo,43.126,-93.479,c;IA,Cerro Gordo,43.139,-93.381,c;IA,Cerro Gordo,43.209,-93.085,c;IA,Cherokee,42.861,-95.545,c;IA,Chickasaw,42.952,-92.538,c;IA,Chickasaw,43.061,-92.314,c;IA,Clarke,41.029,-93.767,c;IA,Clay,42.919,-95.342,c;IA,Clay,43.063,-95.287,c;IA,Clay,43.160,-95.329,c;IA,Clayton,42.646,-91.403,c;IA,Clayton,42.684,-91.537,c;IA,Clayton,42.784,-91.098,c;IA,Clinton,41.828,-90.534,c;IA,Clinton,42.003,-90.605,c;IA,Crawford,41.929,-95.494,c;IA,Crawford,42.068,-95.593,c;IA,Dallas,41.843,-94.222,c;IA,Dallas,41.854,-93.924,c;IA,Davis,40.725,-92.560,c;IA,Davis,40.754,-92.410,c;IA,Davis,40.798,-92.482,c;IA,Decatur,40.626,-93.932,c;IA,Decatur,40.739,-93.748,c;IA,Decatur,40.870,-93.793,c;IA,Delaware,42.347,-91.246,c;IA,Delaware,42.486,-91.453,c;IA,Des Moines,40.864,-91.315,c;IA,Des Moines,40.958,-91.156,c;IA,Dickinson,43.306,-94.972,c;IA,Dickinson,43.372,-95.126,c;IA,Dickinson,43.456,-95.322,c;IA,Emmet,43.397,-94.478,c;IA,Emmet,43.401,-94.834,c;IA,Fayette,42.748,-91.670,c;IA,Fayette,42.842,-91.800,c;IA,Fayette,42.862,-91.885,c;IA,Fayette,42.940,-91.950,c;IA,Fayette,42.965,-91.800,c;IA,Floyd,43.130,-92.906,c;IA,Floyd,43.145,-93.006,c;IA,Franklin,42.806,-93.477,c;IA,Fremont,40.687,-95.569,c;IA,Fremont,40.719,-95.482,c;IA,Fremont,40.749,-95.647,c;IA,Fremont,40.898,-95.671,c;IA,Greene,42.022,-94.544,c;IA,Greene,42.031,-94.236,c;IA,Greene,42.153,-94.477,c;IA,Greene,42.164,-94.255,c;IA,Grundy,42.221,-92.822,c;IA,Grundy,42.317,-92.600,c;IA,Grundy,42.464,-92.628,c;IA,Guthrie,41.509,-94.519,c;IA,Guthrie,41.692,-94.363,c;IA,Guthrie,41.846,-94.430,c;IA,Hancock,42.923,-93.616,c;IA,Hancock,42.937,-93.794,c;IA,Hancock,42.991,-93.955,c;IA,Hancock,43.007,-93.601,c;IA,Hancock,43.093,-93.810,c;IA,Hancock,43.097,-93.600,c;IA,Hancock,43.223,-93.792,c;IA,Hardin,42.359,-93.098,c;IA,Hardin,42.520,-93.383,c;IA,Hardin,42.552,-93.050,c;IA,Harrison,41.642,-95.789,c;IA,Harrison,41.738,-95.704,c;IA,Henry,40.928,-91.403,c;IA,Henry,40.969,-91.553,c;IA,Henry,41.058,-91.390,c;IA,Henry,41.127,-91.436,c;IA,Howard,43.361,-92.554,c;IA,Howard,43.376,-92.116,c;IA,Howard,43.448,-92.279,c;IA,Humboldt,42.829,-93.981,c;IA,Humboldt,42.869,-94.185,c;IA,Ida,42.343,-95.472,c;IA,Ida,42.487,-95.543,c;IA,Iowa,41.730,-92.298,c;IA,Jasper,41.525,-93.102,c;IA,Jasper,41.719,-92.907,c;IA,Johnson,41.724,-91.789,c;IA,Jones,41.984,-90.955,c;IA,Jones,42.106,-91.285,c;IA,Keokuk,41.332,-92.203,c;IA,Keokuk,41.401,-92.355,c;IA,Keokuk,41.455,-92.238,c;IA,Kossuth,43.087,-93.995,c;IA,Kossuth,43.199,-94.221,c;IA,Kossuth,43.220,-94.428,c;IA,Kossuth,43.379,-94.310,c;IA,Lee,40.531,-91.415,c;IA,Lee,40.641,-91.567,c;IA,Linn,41.924,-91.419,c;IA,Linn,42.058,-91.444,c;IA,Linn,42.205,-91.527,c;IA,Louisa,41.096,-91.254,c;IA,Louisa,41.100,-91.045,c;IA,Louisa,41.182,-91.187,c;IA,Louisa,41.258,-91.374,c;IA,Louisa,41.276,-91.361,c;IA,Louisa,41.328,-91.237,c;IA,Lyon,43.429,-96.172,c;IA,Madison,41.210,-93.844,c;IA,Madison,41.492,-94.122,c;IA,Mahaska,41.469,-92.653,c;IA,Marion,41.205,-92.883,c;IA,Marshall,42.016,-93.162,c;IA,Marshall,42.114,-93.156,c;IA,Mills,41.004,-95.584,c;IA,Mills,41.019,-95.401,c;IA,Mills,41.019,-95.799,c;IA,Mills,41.047,-95.743,c;IA,Mills,41.140,-95.432,c;IA,Mitchell,43.378,-92.924,c;IA,Monona,42.019,-95.966,c;IA,Monona,42.025,-96.101,c;IA,Montgomery,40.930,-94.977,c;IA,Montgomery,41.143,-94.985,c;IA,Montgomery,41.150,-95.166,c;IA,Muscatine,41.480,-91.308,c;IA,O'Brien,43.115,-95.746,c;IA,O'Brien,43.181,-95.852,c;IA,O'Brien,43.186,-95.468,c;IA,O'Brien,43.186,-95.487,c;IA,Osceola,43.411,-95.738,c;IA,Page,40.608,-95.292,c;IA,Page,40.654,-95.230,c;IA,Page,40.765,-95.372,c;IA,Palo Alto,42.936,-94.686,c;IA,Palo Alto,42.957,-94.447,c;IA,Palo Alto,43.039,-94.833,c;IA,Palo Alto,43.129,-94.901,c;IA,Plymouth,42.590,-95.969,c;IA,Plymouth,42.626,-96.294,c;IA,Plymouth,42.720,-96.251,c;IA,Pocahontas,42.735,-94.675,c;IA,Pocahontas,42.836,-94.701,c;IA,Pocahontas,42.846,-94.850,c;IA,Pocahontas,42.878,-94.621,c;IA,Polk,41.619,-93.533,c;IA,Polk,41.865,-93.700,c;IA,Pottawattamie,41.194,-95.425,c;IA,Pottawattamie,41.237,-95.418,c;IA,Pottawattamie,41.311,-95.397,c;IA,Pottawattamie,41.390,-95.362,c;IA,Poweshiek,41.744,-92.723,c;IA,Ringgold,40.714,-94.240,c;IA,Sac,42.307,-95.053,c;IA,Sac,42.422,-94.994,c;IA,Sac,42.464,-95.157,c;IA,Scott,41.553,-90.513,c;IA,Shelby,41.793,-95.207,c;IA,Shelby,41.823,-95.343,c;IA,Story,41.879,-93.684,c;IA,Story,41.892,-93.400,c;IA,Story,41.898,-93.533,c;IA,Story,41.903,-93.306,c;IA,Story,42.021,-93.451,c;IA,Tama,42.094,-92.675,c;IA,Tama,42.168,-92.309,c;IA,Tama,42.182,-92.719,c;IA,Taylor,40.669,-94.721,c;IA,Taylor,40.731,-94.900,c;IA,Union,41.061,-94.364,c;IA,Union,41.128,-94.053,c;IA,Van Buren,40.638,-91.739,c;IA,Van Buren,40.646,-92.068,c;IA,Van Buren,40.674,-92.163,c;IA,Van Buren,40.733,-91.965,c;IA,Van Buren,40.839,-92.087,c;IA,Van Buren,40.872,-92.153,c;IA,Van Buren,40.879,-91.947,c;IA,Warren,41.189,-93.384,c;IA,Washington,41.301,-91.693,c;IA,Washington,41.339,-91.818,c;IA,Wayne,40.684,-93.121,c;IA,Wayne,40.706,-93.365,c;IA,Wayne,40.759,-93.320,c;IA,Webster,42.263,-94.073,c;IA,Webster,42.281,-94.291,c;IA,Webster,42.424,-94.152,c;IA,Winnebago,43.261,-93.638,c;IA,Winnebago,43.388,-93.948,c;IA,Winneshiek,43.302,-91.788,c;IA,Woodbury,42.229,-95.931,c;IA,Woodbury,42.231,-96.098,c;IA,Woodbury,42.389,-95.864,c;IA,Woodbury,42.401,-96.364,c;IA,Woodbury,42.484,-96.075,c;IA,Worth,43.446,-93.218,c;IA,Wright,42.567,-93.844,c;IA,Wright,42.664,-93.907,c;IA,Wright,42.735,-93.731,c;IA,Wright,42.736,-93.922,c;IL,Fulton,40.700,-90.008,c;IL,Peoria,40.691,-89.788,c;IN,Jasper,41.204,-87.198,c;LA,West Feliciana,30.774,-91.385,c;MA,Hampshire,42.217,-72.598,c;MA,Middlesex,42.313,-71.221,c;MA,Middlesex,42.347,-71.206,c;ME,Aroostook,46.124,-67.834,c;ME,Oxford,44.407,-70.789,c;ME,Oxford,44.530,-70.546,c;ME,Penobscot,44.922,-68.674,c;ME,Penobscot,44.924,-69.265,c;ME,Piscataquis,45.170,-69.387,c;ME,Piscataquis,45.184,-69.225,c;ME,Sagadahoc,43.926,-69.814,c;ME,Sagadahoc,44.082,-69.802,c;ME,York,43.499,-70.446,c;ME,York,43.513,-70.384,c;MI,Alcona,44.685,-83.411,c;MI,Alger,46.410,-86.659,c;MI,Allegan,42.460,-85.694,c;MI,Allegan,42.483,-86.188,c;MI,Allegan,42.529,-85.853,c;MI,Arenac,44.053,-83.661,c;MI,Baraga,46.761,-88.451,c;MI,Barry,42.713,-85.463,c;MI,Bay,43.855,-83.972,c;MI,Berrien,41.793,-86.744,c;MI,Branch,41.942,-85.000,c;MI,Branch,42.067,-85.137,c;MI,Calhoun,42.144,-84.807,c;MI,Cass,41.909,-86.011,c;MI,Cass,42.027,-85.817,c;MI,Charlevoix,45.159,-85.123,c;MI,Cheboygan,45.476,-84.626,c;MI,Chippewa,46.157,-84.361,c;MI,Chippewa,46.608,-85.039,c;MI,Clinton,42.825,-84.567,c;MI,Clinton,43.089,-84.389,c;MI,Eaton,42.760,-84.991,c;MI,Emmet,45.374,-84.932,c;MI,Emmet,45.376,-84.937,c;MI,Emmet,45.431,-84.986,c;MI,Genesee,42.959,-83.823,c;MI,Gratiot,43.185,-84.602,c;MI,Gratiot,43.187,-84.474,c;MI,Gratiot,43.292,-84.605,c;MI,Gratiot,43.408,-84.476,c;MI,Hillsdale,41.990,-84.651,c;MI,Hillsdale,42.046,-84.759,c;MI,Huron,43.729,-83.270,c;MI,Huron,43.804,-82.998,c;MI,Huron,43.851,-83.371,c;MI,Ingham,42.744,-84.318,c;MI,Ionia,42.868,-84.902,c;MI,Ionia,43.096,-85.230,c;MI,Isabella,43.524,-84.691,c;MI,Jackson,42.378,-84.700,c;MI,Kent,43.152,-85.492,c;MI,Kent,43.161,-85.709,c;MI,Kent,43.221,-85.551,c;MI,Lenawee,41.867,-84.237,c;MI,Luce,46.353,-85.511,c;MI,Macomb,42.805,-83.013,c;MI,Marquette,46.281,-87.442,c;MI,Mason,43.955,-86.281,c;MI,Mason,43.955,-86.446,c;MI,Mecosta,43.749,-85.147,c;MI,Missaukee,44.334,-85.212,c;MI,Monroe,41.762,-83.607,c;MI,Montcalm,43.176,-84.846,c;MI,Montcalm,43.179,-85.255,c;MI,Montcalm,43.212,-85.069,c;MI,Oceana,43.611,-86.362,c;MI,Ontonagon,46.870,-89.312,c;MI,Osceola,43.871,-85.511,c;MI,Osceola,43.974,-85.500,c;MI,Osceola,44.038,-85.456,c;MI,Ottawa,43.057,-86.228,c;MI,Presque Isle,45.359,-84.224,c;MI,Roscommon,44.320,-84.770,c;MI,Saginaw,43.261,-84.230,c;MI,Sanilac,43.425,-82.673,c;MI,Shiawassee,42.911,-83.967,c;MI,St. Joseph,41.800,-85.643,c;MI,St. Joseph,41.847,-85.319,c;MI,St. Joseph,41.960,-85.324,c;MI,Tuscola,43.266,-83.529,c;MI,Tuscola,43.451,-83.693,c;MI,Tuscola,43.524,-83.547,c;MI,Van Buren,42.218,-85.902,c;MI,Van Buren,42.360,-85.880,c;MI,Washtenaw,42.183,-83.788,c;MI,Wexford,44.405,-85.713,c;MN,Aitkin,46.534,-93.708,c;MN,Aitkin,46.606,-93.308,c;MN,Becker,46.731,-95.700,c;MN,Becker,46.806,-95.496,c;MN,Beltrami,47.478,-94.881,c;MN,Big Stone,45.315,-96.448,c;MN,Big Stone,45.459,-96.439,c;MN,Blue Earth,43.926,-94.157,c;MN,Brown,44.241,-94.975,c;MN,Carver,44.771,-93.929,c;MN,Carver,44.812,-93.579,c;MN,Cass,47.381,-94.605,c;MN,Chippewa,44.952,-95.714,c;MN,Chisago,45.512,-92.976,c;MN,Cottonwood,43.864,-95.130,c;MN,Crow Wing,46.482,-93.957,c;MN,Dakota,44.731,-92.859,c;MN,Dodge,44.037,-92.755,c;MN,Douglas,45.867,-95.150,c;MN,Douglas,45.886,-95.347,c;MN,Faribault,43.506,-94.084,c;MN,Faribault,43.739,-93.726,c;MN,Faribault,43.767,-94.021,c;MN,Faribault,43.768,-94.168,c;MN,Fillmore,43.522,-91.771,c;MN,Fillmore,43.704,-92.268,c;MN,Freeborn,43.638,-93.393,c;MN,Freeborn,43.672,-93.575,c;MN,Goodhue,44.204,-92.646,c;MN,Goodhue,44.270,-92.992,c;MN,Grant,45.809,-96.139,c;MN,Hennepin,45.038,-93.766,c;MN,Houston,43.637,-91.497,c;MN,Itasca,47.229,-93.531,c;MN,Itasca,47.330,-93.196,c;MN,Itasca,47.334,-93.793,c;MN,Itasca,47.378,-93.165,c;MN,Jackson,43.624,-94.995,c;MN,Jackson,43.795,-95.322,c;MN,Kandiyohi,45.019,-95.240,c;MN,Kandiyohi,45.104,-95.053,c;MN,Kandiyohi,45.134,-94.779,c;MN,Lac qui Parle,45.015,-96.188,c;MN,Lac qui Parle,45.136,-96.287,c;MN,Le Sueur,44.219,-93.565,c;MN,Le Sueur,44.391,-93.727,c;MN,Le Sueur,44.452,-93.912,c;MN,Lincoln,44.259,-96.288,c;MN,Lincoln,44.508,-96.426,c;MN,Martin,43.654,-94.461,c;MN,Martin,43.655,-94.727,c;MN,Meeker,44.939,-94.698,c;MN,Morrison,46.336,-94.648,c;MN,Mower,43.745,-92.970,c;MN,Mower,43.776,-92.483,c;MN,Murray,43.986,-95.757,c;MN,Murray,43.997,-95.953,c;MN,Olmsted,44.034,-92.647,c;MN,Otter Tail,46.322,-95.443,c;MN,Otter Tail,46.391,-95.321,c;MN,Otter Tail,46.426,-95.555,c;MN,Otter Tail,46.506,-95.625,c;MN,Otter Tail,46.553,-95.714,c;MN,Otter Tail,46.593,-95.571,c;MN,Otter Tail,46.656,-95.807,c;MN,Pennington,48.117,-96.178,c;MN,Polk,47.666,-96.008,c;MN,Redwood,44.226,-95.267,c;MN,Redwood,44.413,-94.920,c;MN,Renville,44.525,-94.718,c;MN,Renville,44.743,-94.717,c;MN,Renville,44.775,-94.989,c;MN,Renville,44.790,-95.211,c;MN,Rock,43.655,-96.210,c;MN,Roseau,48.847,-95.754,c;MN,Sherburne,45.397,-93.874,c;MN,Sibley,44.609,-94.081,c;MN,St. Louis,46.801,-92.075,c;MN,St. Louis,47.419,-93.009,c;MN,St. Louis,47.462,-92.537,c;MN,St. Louis,47.532,-92.234,c;MN,St. Louis,47.904,-91.862,c;MN,Stearns,45.734,-94.955,c;MN,Steele,43.867,-93.051,c;MN,Steele,43.874,-93.304,c;MN,Steele,44.078,-93.207,c;MN,Todd,45.825,-94.746,c;MN,Todd,45.974,-94.856,c;MN,Todd,46.129,-94.953,c;MN,Todd,46.165,-95.040,c;MN,Todd,46.309,-95.086,c;MN,Todd,46.357,-94.793,c;MN,Wabasha,44.449,-92.270,c;MN,Watonwan,43.997,-94.627,c;MN,Watonwan,44.052,-94.417,c;MN,Wilkin,46.278,-96.590,c;MN,Winona,43.970,-92.064,c;MN,Yellow Medicine,44.653,-95.538,c;MO,Gasconade,38.364,-91.572,c;MO,Vernon,37.834,-94.371,c;MO,Washington,37.942,-90.727,c;MS,Forrest,31.302,-89.331,c;MT,Big Horn,45.733,-107.608,c;MT,Blaine,48.533,-108.784,c;MT,Blaine,48.592,-109.230,c;MT,Broadwater,46.322,-111.518,c;MT,Cascade,47.098,-110.839,c;MT,Daniels,48.791,-105.422,c;MT,Dawson,47.106,-104.714,c;MT,Dawson,47.643,-105.069,c;MT,Deer Lodge,46.128,-112.951,c;MT,Fergus,47.026,-108.803,c;MT,Fergus,47.065,-109.430,c;MT,Fergus,47.558,-109.377,c;MT,Gallatin,45.892,-111.552,c;MT,Lake,47.320,-114.094,c;MT,Lake,47.528,-114.103,c;MT,Lake,47.681,-114.159,c;MT,Petroleum,47.003,-108.353,c;MT,Roosevelt,48.144,-104.517,cx;MT,Sheridan,48.772,-104.561,c;MT,Teton,47.811,-112.175,c;MT,Valley,48.394,-107.086,c;MT,Valley,48.858,-106.406,c;MT,Wheatland,46.342,-109.525,cx;MT,Wheatland,46.679,-109.754,c;MT,Wibaux,46.985,-104.189,c;NE,Adams,40.589,-98.504,c;NE,Adams,40.622,-98.654,c;NE,Antelope,41.984,-98.081,c;NE,Antelope,42.069,-97.967,c;NE,Antelope,42.130,-98.028,c;NE,Antelope,42.170,-98.188,c;NE,Antelope,42.336,-98.243,c;NE,Boone,41.560,-98.145,c;NE,Boone,41.690,-98.018,c;NE,Box Butte,42.101,-102.870,c;NE,Box Butte,42.321,-103.075,c;NE,Boyd,42.830,-98.466,c;NE,Boyd,42.874,-98.701,c;NE,Brown,42.548,-99.863,c;NE,Brown,42.573,-100.057,c;NE,Buffalo,40.782,-98.731,c;NE,Buffalo,40.926,-99.390,c;NE,Buffalo,40.968,-99.086,c;NE,Buffalo,41.028,-98.913,c;NE,Burt,41.777,-96.223,c;NE,Burt,42.007,-96.250,c;NE,Butler,41.072,-97.203,c;NE,Butler,41.084,-97.020,c;NE,Butler,41.187,-97.003,c;NE,Butler,41.197,-97.298,c;NE,Butler,41.342,-97.242,c;NE,Cass,40.813,-95.923,c;NE,Cass,40.829,-95.992,c;NE,Cass,40.870,-96.141,c;NE,Cass,40.926,-96.280,c;NE,Cass,41.001,-96.159,c;NE,Cedar,42.428,-97.091,c;NE,Cherry,42.879,-100.541,c;NE,Cherry,42.936,-101.245,c;NE,Cheyenne,41.150,-102.636,c;NE,Cheyenne,41.217,-103.316,c;NE,Clay,40.621,-98.099,c;NE,Clay,40.679,-98.273,c;NE,Cuming,41.930,-96.809,c;NE,Cuming,41.988,-96.913,c;NE,Custer,41.142,-99.765,c;NE,Custer,41.288,-99.382,c;NE,Custer,41.289,-99.923,c;NE,Custer,41.396,-99.381,c;NE,Custer,41.426,-100.195,c;NE,Custer,41.484,-99.760,c;NE,Custer,41.643,-99.370,c;NE,Dakota,42.418,-96.418,c;NE,Dawes,42.686,-103.412,c;NE,Dawes,42.822,-102.998,c;NE,Dawson,40.706,-100.215,c;NE,Dawson,40.739,-99.538,c;NE,Dawson,41.014,-99.625,c;NE,Deuel,41.061,-102.074,c;NE,Deuel,41.093,-102.471,c;NE,Dixon,42.414,-96.846,c;NE,Dixon,42.416,-96.997,c;NE,Dixon,42.564,-96.708,c;NE,Dundy,40.051,-101.533,c;NE,Fillmore,40.417,-97.723,c;NE,Fillmore,40.527,-97.601,c;NE,Fillmore,40.637,-97.585,c;NE,Frontier,40.632,-100.515,c;NE,Frontier,40.663,-100.030,c;NE,Furnas,40.258,-99.633,c;NE,Furnas,40.283,-100.168,c;NE,Gage,40.122,-96.667,c;NE,Gage,40.266,-96.766,c;NE,Gage,40.286,-96.535,c;NE,Gage,40.458,-96.511,c;NE,Garden,41.331,-102.144,c;NE,Garden,41.407,-102.349,c;NE,Garfield,41.780,-99.137,c;NE,Gosper,40.590,-99.861,c;NE,Greeley,41.550,-98.530,c;NE,Hall,40.772,-98.370,c;NE,Hall,40.871,-98.468,c;NE,Hamilton,40.773,-98.158,c;NE,Hamilton,40.858,-98.003,c;NE,Hamilton,40.900,-98.213,c;NE,Harlan,40.099,-99.221,c;NE,Harlan,40.100,-99.362,c;NE,Hitchcock,40.148,-101.232,c;NE,Hitchcock,40.176,-101.010,c;NE,Hitchcock,40.232,-100.838,c;NE,Holt,42.401,-98.417,c;NE,Holt,42.530,-98.977,c;NE,Hooker,42.044,-101.050,c;NE,Howard,41.208,-98.468,c;NE,Howard,41.286,-98.568,c;NE,Jefferson,40.083,-97.098,c;NE,Jefferson,40.138,-97.180,c;NE,Johnson,40.461,-96.376,c;NE,Kearney,40.498,-98.941,c;NE,Keith,41.128,-101.719,c;NE,Keith,41.216,-101.584,c;NE,Keya Paha,42.824,-99.749,c;NE,Knox,42.467,-97.908,c;NE,Knox,42.497,-97.540,c;NE,Knox,42.597,-97.643,c;NE,Knox,42.597,-98.035,c;NE,Lincoln,40.838,-101.165,c;NE,Lincoln,41.022,-100.368,c;NE,Lincoln,41.159,-101.003,c;NE,Madison,41.748,-97.779,c;NE,Madison,41.826,-97.454,c;NE,Madison,41.999,-97.601,c;NE,Madison,42.029,-97.734,c;NE,McPherson,41.553,-100.958,c;NE,Merrick,41.107,-98.005,c;NE,Merrick,41.215,-97.836,c;NE,Merrick,41.222,-98.257,c;NE,Merrick,41.309,-97.658,c;NE,Morrill,41.758,-103.324,c;NE,Nance,41.364,-97.971,c;NE,Nance,41.449,-97.733,c;NE,Nemaha,40.338,-95.673,c;NE,Nemaha,40.398,-95.658,c;NE,Nemaha,40.411,-95.998,c;NE,Nemaha,40.480,-95.959,c;NE,Nemaha,40.523,-95.868,c;NE,Nuckolls,40.021,-98.068,c;NE,Otoe,40.593,-96.386,c;NE,Otoe,40.658,-96.183,c;NE,Otoe,40.683,-96.270,c;NE,Pawnee,40.111,-96.154,c;NE,Perkins,40.843,-101.731,c;NE,Phelps,40.527,-99.634,c;NE,Pierce,42.198,-97.530,c;NE,Pierce,42.353,-97.788,c;NE,Polk,41.077,-97.784,c;NE,Polk,41.116,-97.594,c;NE,Polk,41.178,-97.548,c;NE,Polk,41.197,-97.426,c;NE,Red Willow,40.202,-100.625,c;NE,Red Willow,40.234,-100.417,c;NE,Richardson,40.164,-95.944,c;NE,Rock,42.586,-99.538,c;NE,Saline,40.381,-97.077,c;NE,Saline,40.392,-97.197,c;NE,Saline,40.397,-96.922,c;NE,Saline,40.480,-96.962,c;NE,Saline,40.647,-97.112,c;NE,Saline,40.649,-97.286,c;NE,Sarpy,41.141,-96.234,c;NE,Saunders,41.040,-96.369,c;NE,Saunders,41.063,-96.645,c;NE,Scotts Bluff,41.940,-103.809,c;NE,Seward,40.773,-97.052,c;NE,Seward,40.896,-97.342,c;NE,Seward,40.920,-97.098,c;NE,Sheridan,42.684,-102.690,c;NE,Sheridan,42.718,-102.461,c;NE,Sheridan,42.805,-102.206,c;NE,Sherman,41.278,-98.966,c;NE,Stanton,41.952,-97.224,c;NE,Stanton,42.008,-97.052,c;NE,Thayer,40.012,-97.619,c;NE,Thayer,40.166,-97.586,c;NE,Thayer,40.313,-97.812,c;NE,Thayer,40.336,-97.566,c;NE,Valley,41.423,-99.126,c;NE,Valley,41.495,-98.773,c;NE,Valley,41.601,-98.929,c;NE,Washington,41.676,-96.217,c;NE,Wayne,42.176,-97.175,c;NE,Webster,40.093,-98.506,c;NE,Webster,40.322,-98.595,c;NE,Webster,40.330,-98.447,c;NE,York,40.743,-97.595,c;NH,Merrimack,43.191,-71.550,c;NH,Rockingham,43.070,-70.760,c;NY,Chenango,42.328,-75.771,c;NY,Monroe,43.127,-77.789,c;NY,Otsego,42.744,-75.185,c;NY,Schoharie,42.471,-74.444,c;NY,Westchester,40.978,-73.685,c;NY,Westchester,41.292,-73.917,c;OK,Beaver,36.815,-100.523,c;OK,Beckham,35.306,-99.640,c;OK,Caddo,35.537,-98.590,c;OK,Canadian,35.494,-97.715,c;OK,Cimarron,36.808,-102.255,c;OK,Ellis,36.133,-99.772,c;OK,Ellis,36.270,-99.880,c;OK,Grady,35.083,-98.088,c;OK,Grant,36.808,-97.736,c;OK,Haskell,35.259,-95.124,c;OK,Jackson,34.473,-99.652,c;OK,Kay,36.679,-97.307,c;OK,Le Flore,35.241,-94.621,c;OK,Lincoln,35.701,-96.881,c;OK,Love,33.937,-97.123,c;OK,McCurtain,34.004,-95.095,c;OK,Nowata,36.670,-95.637,c;OK,Osage,36.561,-96.164,c;OK,Tulsa,36.132,-95.901,c;OK,Tulsa,36.360,-96.001,c;OK,Woods,36.567,-98.880,c;OK,Woodward,36.438,-99.206,c;OR,Benton,44.314,-123.299,c;PA,Forest,41.491,-79.456,c;PA,Lancaster,39.896,-76.160,c;PA,Northumberland,40.966,-76.856,c;PA,Tioga,41.988,-77.312,c;SD,Edmunds,45.343,-99.687,c;SD,Jerauld,44.080,-98.573,c;TN,Polk,34.990,-84.364,c;TX,Atascosa,28.915,-98.546,c;TX,Bell,31.080,-97.608,c;TX,Harris,29.711,-95.350,c;TX,Hidalgo,26.206,-98.234,c;TX,Hidalgo,26.268,-98.237,c;TX,Jasper,30.667,-93.902,c;TX,Lamar,33.843,-95.718,c;TX,Llano,30.750,-98.678,c;TX,Tom Green,31.459,-100.438,c;TX,Williamson,30.841,-97.791,c;TX,Wood,32.661,-95.492,c;UT,Carbon,39.600,-110.807,c;VA,Alexandria (city),38.838,-77.116,c;VA,Fairfax,38.853,-77.179,c;WI,Washburn,45.653,-91.555,c
+United Methodist Church - Aldersgate|TX,Taylor,32.429,-99.748,c
+United Methodist Church - Elmwood West|TX,Taylor,32.436,-99.781,c
+United Methodist Church - Plum Street|TX,Taylor,32.454,-99.728,c
+United Methodist Church - Saint Johns|TX,Jefferson,29.899,-94.025,c
+United Methodist Church - Wichita Falls|TX,Wichita,33.909,-98.490,c
+United Methodist Church Acton|TX,Hood,32.435,-97.680,c
+United Methodist Church Albright|TX,Bexar,29.490,-98.377,c
+United Methodist Church Aldersgate|TX,Denton,33.021,-96.916,c
+United Methodist Church Cemetery|MI,Marquette,46.379,-87.241,g;NY,Delaware,42.287,-74.564,g;NY,Ulster,41.659,-73.955,g;SD,Edmunds,45.343,-99.687,g
+United Methodist Church Christ|TX,Tarrant,32.621,-97.371,c
+United Methodist Church Ebenezer|TX,Harris,29.816,-95.392,c
+United Methodist Church Historical Marker|MI,Lapeer,43.156,-83.410,p
+United Methodist Church In Wayne|NJ,Passaic,40.915,-74.259,c
+United Methodist Church Lakewood|TX,Harris,29.997,-95.589,c
+United Methodist Church Lynden|WA,Whatcom,48.945,-122.465,c
+United Methodist Church Memorial|TX,Travis,30.315,-97.692,c
+United Methodist Church North|OK,Oklahoma,35.491,-97.531,c
+United Methodist Church Of The Servant|KS,Johnson,38.857,-94.668,c
+United Methodist Church Oxford|TX,Bexar,29.530,-98.594,c
+United Methodist Church Parish|NM,Lincoln,33.545,-105.572,c
+United Methodist Church Pleasant Valley|TX,Potter,35.262,-101.831,c
+United Methodist Church Saint Andrews|TX,Harris,29.705,-95.294,c;TX,Navarro,32.095,-96.451,c;TX,Tarrant,32.655,-97.076,c
+United Methodist Church Saint Johns|TX,Bexar,29.474,-98.579,c;TX,Harris,29.746,-95.366,c
+United Methodist Church Saint Luke|TX,Navarro,32.110,-96.492,c
+United Methodist Church Saint Lukes|TX,Fort Bend,29.563,-95.813,c;TX,Midland,31.998,-102.111,c
+United Methodist Church Saint Marks|TX,Bexar,29.490,-98.535,c;TX,Midland,32.015,-102.077,c
+United Methodist Church Zion|FL,Marion,29.192,-82.153,c
+United Methodist Church at Pella|IA,Marion,41.400,-92.931,c
+United Methodist Church de Gethsemani|TX,Jefferson,29.924,-93.909,c
+United Methodist Church of Albany Park|IL,Cook,41.965,-87.706,c
+United Methodist Church of Altoona|FL,Lake,28.970,-81.647,c
+United Methodist Church of Anacortes|WA,Skagit,48.504,-122.625,c
+United Methodist Church of Anna|IL,Union,37.463,-89.247,c
+United Methodist Church of Apache|OK,Caddo,34.871,-98.374,c
+United Methodist Church of Atascadero|CA,San Luis Obispo,35.449,-120.634,c
+United Methodist Church of Auburn|IL,Sangamon,39.593,-89.748,c
+United Methodist Church of Berea|OH,Cuyahoga,41.371,-81.851,c
+United Methodist Church of Byron|IL,Ogle,42.127,-89.265,c;MI,Shiawassee,42.823,-83.941,c
+United Methodist Church of Camden|NY,Oneida,43.340,-75.749,c
+United Methodist Church of Casa Grande|AZ,Pinal,32.891,-111.741,c
+United Methodist Church of Cerro Gordo|IL,Piatt,39.894,-88.733,c
+United Methodist Church of Chagrin Falls|OH,Cuyahoga,41.429,-81.392,c
+United Methodist Church of Christ|IA,Benton,41.899,-92.277,c
+United Methodist Church of Cimarron|NM,Colfax,36.511,-104.920,c
+United Methodist Church of Clyde|NY,Wayne,43.086,-76.871,c
+United Methodist Church of Coleman|FL,Sumter,28.800,-82.068,c
+United Methodist Church of Covina|CA,Los Angeles,34.090,-117.899,c
+United Methodist Church of Cuba|NY,Allegany,42.218,-78.274,c
+United Methodist Church of Davenport|NY,Delaware,42.470,-74.846,c
+United Methodist Church of DeKalb|IL,DeKalb,41.932,-88.749,c
+United Methodist Church of Delta|OH,Fulton,41.583,-84.004,c
+United Methodist Church of Desoto|KS,Johnson,38.970,-94.959,c
+United Methodist Church of Elmwood Park|IL,Cook,41.934,-87.820,c
+United Methodist Church of Evansport|OH,Defiance,41.424,-84.398,c
+United Methodist Church of Fallbrook|CA,San Diego,33.348,-117.215,c
+United Methodist Church of Fox River Grove|IL,McHenry,42.199,-88.218,c
+United Methodist Church of Gaines|MI,Genesee,42.870,-83.917,c
+United Methodist Church of Gig Harbor|WA,Pierce,47.326,-122.586,c
+United Methodist Church of Girard|IL,Macoupin,39.446,-89.782,c
+United Methodist Church of Gladstone|NJ,Somerset,40.725,-74.667,c
+United Methodist Church of Glen Cove|NY,Nassau,40.868,-73.630,c
+United Methodist Church of Glendora|CA,Los Angeles,34.140,-117.864,c
+United Methodist Church of Gorham|NY,Ontario,42.797,-77.133,c
+United Methodist Church of Gowanda|NY,Cattaraugus,42.463,-78.939,c
+United Methodist Church of Greenville|NY,Greene,42.412,-74.067,c
+United Methodist Church of Hallam|NE,Lancaster,40.538,-96.787,c
+United Methodist Church of Hoquiam|WA,Grays Harbor,46.978,-123.890,c
+United Methodist Church of Islip|NY,Suffolk,40.728,-73.216,c
+United Methodist Church of Johnsonburg|NJ,Warren,40.966,-74.875,c
+United Methodist Church of Kent|OH,Portage,41.155,-81.361,c;WA,King,47.381,-122.194,c
+United Methodist Church of La Verne|CA,Los Angeles,34.109,-117.767,c
+United Methodist Church of Lahaska|PA,Bucks,40.349,-75.032,c
+United Methodist Church of Lakeside|MI,Berrien,41.848,-86.668,c
+United Methodist Church of Lamont|CA,Kern,35.267,-118.914,c
+United Methodist Church of Lenox|MA,Berkshire,42.440,-73.235,c
+United Methodist Church of Linden|MI,Genesee,42.814,-83.782,c
+United Methodist Church of Maquoketa|IA,Jackson,42.066,-90.681,c
+United Methodist Church of McMinnville|OR,Yamhill,45.209,-123.194,c
+United Methodist Church of Merced|CA,Merced,37.296,-120.464,c
+United Methodist Church of Minonk|IL,Woodford,40.904,-89.031,c
+United Methodist Church of Montebello|CA,Los Angeles,34.012,-118.113,c
+United Methodist Church of Morrisonville|IL,Christian,39.421,-89.457,c
+United Methodist Church of New Lenox|IL,Will,41.513,-87.972,c
+United Methodist Church of North Bend|OH,Hamilton,39.151,-84.745,c
+United Methodist Church of Oakville|WA,Grays Harbor,46.838,-123.233,c
+United Methodist Church of Odell|IL,Livingston,41.003,-88.522,c
+United Methodist Church of Orchard Park|NY,Erie,42.783,-78.747,c
+United Methodist Church of Paola|KS,Miami,38.570,-94.879,c
+United Methodist Church of Pawnee|IL,Sangamon,39.589,-89.580,c
+United Methodist Church of Peace|MN,Hennepin,44.887,-93.318,c
+United Methodist Church of Petaluma|CA,Sonoma,38.231,-122.638,c
+United Methodist Church of Redfield|KS,Bourbon,37.838,-94.880,c
+United Methodist Church of Ripley|NY,Chautauqua,42.266,-79.712,c
+United Methodist Church of Saint Cloud|FL,Osceola,28.249,-81.280,c
+United Methodist Church of Saint Johns|MO,St. Louis (city),38.651,-90.264,c
+United Methodist Church of Salado|TX,Bell,30.947,-97.538,c
+United Methodist Church of Sea Cliff|NY,Nassau,40.840,-73.639,c
+United Methodist Church of Southampton|NY,Suffolk,40.889,-72.391,c
+United Methodist Church of Spring Valley|NY,Rockland,41.111,-74.046,c
+United Methodist Church of Sturgeon Bay|WI,Door,44.836,-87.369,c
+United Methodist Church of Summit|NJ,Union,40.718,-74.361,c
+United Methodist Church of Sun Prairie|WI,Dane,43.192,-89.215,c
+United Methodist Church of Tabor Heights|OR,Multnomah,45.519,-122.600,c
+United Methodist Church of Uniondale|NY,Nassau,40.697,-73.595,c
+United Methodist Church of Uniontown|KS,Bourbon,37.849,-94.977,c
+United Methodist Church of Vienna|IL,Johnson,37.417,-88.896,c
+United Methodist Church of Virginia|MN,St. Louis,47.521,-92.547,c
+United Methodist Church of Wappingers|NY,Dutchess,41.597,-73.916,c
+United Methodist Church of Wasco|CA,Kern,35.594,-119.343,c
+United Methodist Church of Washburn|WI,Bayfield,46.673,-90.895,c
+United Methodist Church of Waterbury|CT,New Haven,41.542,-73.074,c
+United Methodist Church of Waverly|NY,Tioga,42.004,-76.541,c
+United Methodist Church of West Covina|CA,Los Angeles,34.062,-117.907,c
+United Methodist Church of Westfield|NY,Chautauqua,42.324,-79.575,c
+United Methodist Church of Woodbury|NY,Nassau,40.810,-73.471,c
+United Methodist Church of Woodsfield|OH,Monroe,39.764,-81.115,c
+United Methodist Church of Wyanet|IL,Bureau,41.366,-89.585,c
+United Methodist Church of the Cross|KS,Saline,38.814,-97.619,c
+United Methodist Church of the Redeemer|MD,Prince George's,38.829,-76.967,c
+United Methodist Church of the Savior|IN,Marion,39.869,-86.078,c
+United Methodist Community Center|OH,Mahoning,41.102,-80.630,
+United Methodist Community Church|MT,Hill,48.555,-110.422,c
+United Methodist Foundation|IL,Cook,41.791,-87.590,;NC,Wake,35.795,-78.646,c
+United Methodist Foundation of Western Pennsylvania|PA,Allegheny,40.440,-80.003,c
+United Methodist Foundation of the Northwest|WA,Chelan,47.521,-120.467,c
+United Methodist Hispanic Church|IA,Johnson,41.663,-91.533,c;MI,Kent,42.927,-85.665,c
+United Methodist Home|PA,Union,40.976,-76.883,
+United Methodist Home Assisted Living Facility|KS,Shawnee,39.049,-95.701,
+United Methodist Homes Doris L Patrick Campus|NY,Chenango,42.547,-75.528,
+United Methodist Inner City Mission|AL,Mobile,30.668,-88.056,c
+United Methodist Korean Church of Central Queens|NY,Queens,40.724,-73.897,c
+United Methodist Neighborhood Center|TN,Shelby,35.160,-90.038,
+United Methodist Office of Urban Ministries|TN,Shelby,35.138,-90.018,c
+United Methodist Parkview Church|NE,Dawson,40.861,-99.985,c
+United Methodist Presbyterian Church|MN,Traverse,45.595,-96.833,c;NE,Boone,41.570,-97.863,c;NE,Holt,42.258,-98.346,c
+United Methodist Preschool|PA,Westmoreland,40.429,-79.697,s
+United Methodist Prospectville Church|PA,Montgomery,40.210,-75.181,c
+United Methodist Temple|TX,Jefferson,29.928,-93.943,c;WV,Raleigh,37.776,-81.185,c
+United Methodist Trinity Church|TX,Harris,29.737,-95.361,c
+United Methodist-Canterbury Preschool|FL,Miami-Dade,25.718,-80.274,s
+United Middle School|TX,Webb,27.572,-99.480,s
+United Min Workers of America Building|DC,District of Columbia,38.902,-77.035,
+United Mine|NM,Taos,36.711,-105.757,n;NV,Carson City (city),39.111,-119.618,n
+United Mine Workers of America Building|DC,District of Columbia,38.902,-77.035,
+United Mines|CO,Boulder,40.019,-105.278,n
+United Mines Shaft|CO,Mineral,37.879,-106.934,n
+United Mining Company Mine|NV,Carson City (city),39.109,-119.664,n
+United Ministry of Delhi|NY,Delaware,42.278,-74.916,c
+United Mission|NY,Erie,42.544,-79.022,c
+United Mission Holiness Church|VA,Norfolk (city),36.835,-76.282,c
+United Missionary Baptist Church|AR,Saline,34.612,-92.538,c;FL,Marion,29.374,-82.200,c;IL,Cook,41.866,-87.731,c;IL,Cook,41.889,-87.716,c;KS,Bourbon,37.842,-94.703,c;MD,Dorchester,38.561,-76.084,c;MI,Saginaw,43.404,-83.906,c;MO,Jackson,39.077,-94.574,c;NY,Monroe,43.171,-77.577,c;OH,Cuyahoga,41.463,-81.621,c;OH,Lucas,41.662,-83.565,c;OH,Montgomery,39.768,-84.229,c;TN,Shelby,35.202,-89.976,c;TX,Dallas,32.691,-96.813,c;TX,Travis,30.281,-97.696,c
+United Missionary Church|MI,Lapeer,43.196,-83.012,c;OH,Darke,40.101,-84.625,c;OH,Shelby,40.298,-84.159,c
+United Missionary Tabernacle|FL,Duval,30.384,-81.692,c
+United Missions School|MI,Kalamazoo,42.131,-85.590,s
+United Missions of Maxima|TN,Davidson,36.123,-86.903,c
+United Nations Building|CA,San Diego,32.729,-117.154,
+United Nations Church|VA,Richmond (city),37.508,-77.494,c
+United Nations Headquarters|NY,New York,40.750,-73.968,
+United Nations International School|NY,New York,40.736,-73.975,s
+United Nations Park|CO,Denver,39.742,-104.987,p;WY,Laramie,41.134,-104.758,p
+United Nations Plaza|NY,New York,40.753,-73.968,
+United Nations School|NY,New York,40.755,-73.966,s
+United Nations Tablet (not official)|UT,San Juan,38.395,-109.711,m
+United Norwegian Church|SD,Deuel,44.568,-96.500,c
+United Norwegian Lutheran Cemetery|MN,Norman,47.165,-96.365,g
+United Nuclear Homestakes Partners Dam|NM,Valencia,35.242,-107.863,d
+United Nuclear-Homestake Mill|NM,Cibola,35.241,-107.855,n
+United Oaks School|MI,Oakland,42.457,-83.094,s
+United Oatman Mine|AZ,Mohave,34.984,-114.404,n
+United Oromo Church|WA,King,47.527,-122.322,c
+United Orthodox Hebrew Congregation|IN,Marion,39.862,-86.146,c
+United Orthodox Synagogue|IA,Woodbury,42.505,-96.403,c
+United Parcel Service Wastewater Treatment Facility|OR,Josephine,42.439,-123.285,
+United Parish|IA,Linn,42.281,-91.529,c;MA,Norfolk,42.340,-71.121,c
+United Parish Church|ME,Aroostook,46.770,-67.829,c
+United Parish in Brookline Church|MA,Norfolk,42.339,-71.125,c
+United Parish of Auburndale Church|MA,Middlesex,42.343,-71.249,c
+United Parish of Bowie Presbyterian Church|MD,Prince George's,38.925,-76.732,c
+United Parish of Carver|MA,Plymouth,41.887,-70.768,c
+United Parish of Lenora|KS,Norton,39.612,-100.001,c
+United Peace Baptist Church|OH,Cuyahoga,41.509,-81.628,c
+United Pentacostal Church|MI,Mason,43.959,-86.399,c;NM,Rio Arriba,35.989,-106.077,c;NM,Sierra,33.128,-107.253,c;WA,Douglas,47.402,-120.288,c
+United Pentecostal Apostolic Church|CA,Riverside,33.899,-117.562,c
+United Pentecostal Assembly Church|OH,Franklin,39.948,-83.054,c
+United Pentecostal Center Church|AL,Tuscaloosa,33.137,-87.544,c
+United Pentecostal Church|AL,Dale,31.340,-85.759,c;AL,Houston,31.197,-85.377,c;AL,Mobile,30.740,-88.224,c;AR,Desha,33.814,-91.325,c;AR,Hempstead,33.664,-93.602,c;AZ,Mohave,34.463,-114.270,c;CA,Alameda,37.747,-122.169,c;CA,Kern,35.376,-118.943,c;CA,Kern,35.392,-119.013,c;CA,Los Angeles,33.889,-118.116,c;CA,Los Angeles,34.069,-118.033,c;CA,Madera,37.123,-120.258,c;CA,Sacramento,38.630,-121.310,c;CA,San Bernardino,34.070,-117.631,c;CA,San Bernardino,34.530,-117.295,c;CA,San Diego,32.585,-117.108,c;CA,San Diego,32.736,-117.004,c;CA,San Diego,33.211,-117.257,c;CA,San Joaquin,37.793,-121.219,c;CA,San Joaquin,37.953,-121.234,c;CA,Santa Barbara,34.423,-119.680,c;CA,Santa Cruz,36.936,-121.776,c;CA,Sonoma,38.437,-122.709,c;CA,Tulare,36.147,-119.060,c;CA,Tulare,36.542,-119.378,c;CA,Ventura,34.154,-119.171,c;CA,Ventura,34.365,-119.058,c;CT,Hartford,41.668,-72.786,c;CT,Hartford,41.687,-72.940,c;CT,Hartford,41.690,-72.940,c;CT,New Haven,41.212,-73.059,c;FL,Lake,28.859,-81.912,c;FL,Leon,30.418,-84.264,c;FL,Marion,29.205,-82.129,c;FL,Okeechobee,27.239,-80.841,c;FL,Orange,28.654,-81.504,c;FL,Putnam,29.628,-81.692,c;FL,St. Lucie,27.342,-80.326,c;FL,Volusia,29.024,-81.269,c;FL,Volusia,29.024,-81.325,c;GA,Appling,31.774,-82.331,c;GA,Berrien,31.211,-83.242,c;GA,Irwin,31.669,-83.385,c;GA,Troup,33.072,-85.024,c;IA,Buchanan,42.467,-91.884,c;IA,Clay,43.139,-95.135,c;IA,Des Moines,40.796,-91.117,c;IA,Harrison,41.832,-95.925,c;IA,Jackson,42.066,-90.668,c;IA,Jasper,41.707,-93.046,c;IA,Monona,42.027,-96.089,c;IL,Livingston,40.877,-88.629,c;IL,Madison,38.709,-90.158,c;IN,Jasper,41.159,-87.159,c;IN,Lake,41.522,-87.269,c;IN,Porter,41.569,-87.201,c;IN,Porter,41.610,-87.075,c;KS,Montgomery,37.243,-95.711,c;LA,Acadia,30.270,-92.554,c;LA,Jefferson Davis,30.481,-92.700,c;LA,Lafayette,30.245,-92.010,c;LA,Lafourche,29.686,-90.553,c;LA,Morehouse,32.788,-91.899,c;LA,Ouachita,32.523,-92.267,c;LA,Rapides,31.286,-92.448,c;LA,Sabine,31.434,-93.310,c;LA,St. Landry,30.748,-91.852,c;LA,West Feliciana,30.784,-91.365,c;MA,Hampden,42.138,-72.600,c;ME,Aroostook,46.124,-67.838,c;ME,Aroostook,46.769,-67.845,c;ME,Penobscot,45.053,-68.586,c;MI,Calhoun,42.261,-84.861,c;MI,Dickinson,45.789,-87.908,c;MI,Saginaw,43.343,-83.850,c;MI,Shiawassee,43.012,-84.167,c;MN,Blue Earth,44.160,-94.010,c;MN,Crow Wing,46.331,-94.251,c;MN,Nobles,43.629,-95.603,c;MN,Stearns,45.541,-94.220,c;MS,Jackson,30.441,-88.830,c;MT,Big Horn,45.739,-107.610,c;MT,Gallatin,45.678,-111.031,c;MT,Hill,48.551,-109.674,c;MT,Lewis and Clark,46.592,-112.036,c;MT,Missoula,46.839,-114.037,c;MT,Park,45.670,-110.555,c;NE,Adams,40.578,-98.385,c;NE,Dodge,41.434,-96.502,c;NE,Keith,41.128,-101.717,c;NE,Lincoln,41.140,-100.792,c;NH,Hillsborough,42.779,-71.444,c;NH,Hillsborough,42.996,-71.453,c;NM,Bernalillo,35.063,-106.577,c;NM,Doña Ana,32.312,-106.778,c;NM,Eddy,32.842,-104.403,c;NM,Lea,32.944,-103.349,c;NM,Luna,32.269,-107.758,c;NM,McKinley,35.528,-108.743,c;NM,Quay,35.172,-103.725,c;NM,Rio Arriba,35.991,-106.081,c;NM,Roosevelt,34.186,-103.334,c;NY,Cattaraugus,42.102,-78.438,c;NY,Genesee,43.013,-78.192,c;NY,Jefferson,43.961,-75.856,c;OK,Bryan,33.996,-96.374,c;OK,Cleveland,35.258,-97.441,c;OK,Cleveland,35.320,-97.500,c;OK,Comanche,34.600,-98.401,c;OK,Craig,36.644,-95.158,c;OK,Creek,35.993,-96.098,c;OK,Garfield,36.405,-97.861,c;OK,Garvin,34.645,-97.159,c;OK,Grady,35.034,-97.948,c;OK,Hughes,35.080,-96.399,c;OK,Logan,35.878,-97.442,c;OK,McCurtain,34.028,-94.742,c;OK,Oklahoma,35.425,-97.561,c;OK,Oklahoma,35.478,-97.343,c;OK,Okmulgee,35.608,-95.862,c;OK,Okmulgee,35.616,-95.951,c;OK,Payne,35.983,-96.748,c;OK,Pittsburg,34.941,-95.770,c;OK,Pottawatomie,35.348,-96.904,c;OK,Roger Mills,35.813,-99.871,c;OK,Rogers,36.537,-95.427,c;OK,Tulsa,36.053,-95.772,c;OK,Tulsa,36.163,-95.999,c;OK,Tulsa,36.218,-95.959,c;OK,Woodward,36.432,-99.383,c;OR,Clackamas,45.340,-122.623,c;RI,Providence,41.790,-71.427,c;RI,Providence,41.811,-71.454,c;SC,Cherokee,35.074,-81.653,c;TX,Andrews,32.314,-102.548,c;TX,Bell,31.130,-97.727,c;TX,Camp,32.988,-94.960,c;TX,Coleman,31.812,-99.420,c;TX,Collin,33.017,-96.705,c;TX,Collin,33.196,-96.617,c;TX,Comanche,32.117,-98.534,c;TX,Crane,31.397,-102.350,c;TX,Denton,33.054,-97.004,c;TX,Eastland,32.403,-98.826,c;TX,El Paso,31.808,-106.253,c;TX,Gray,35.536,-100.983,c;TX,Harris,29.695,-95.195,c;TX,Harris,29.774,-95.116,c;TX,Jefferson,30.064,-94.153,c;TX,Jones,32.887,-100.125,c;TX,Matagorda,28.705,-96.211,c;TX,Montgomery,30.210,-95.748,c;TX,Moore,35.860,-101.975,c;TX,Ochiltree,36.401,-100.797,c;TX,San Saba,31.193,-98.722,c;TX,Tarrant,32.808,-97.443,c;TX,Taylor,32.475,-99.765,c;TX,Tom Green,31.475,-100.479,c;TX,Wichita,33.957,-98.676,c;TX,Wichita,34.030,-98.916,c;TX,Wise,33.206,-97.768,c;UT,Salt Lake,40.611,-111.890,c;UT,Weber,41.155,-112.030,c;VA,Arlington,38.897,-77.109,c;VT,Windham,42.850,-72.573,cx;WA,Clark,45.645,-122.660,c;WA,Cowlitz,46.161,-122.996,c;WA,Snohomish,47.782,-122.348,c;WA,Snohomish,47.983,-122.210,c;WI,Price,45.926,-90.458,c;WV,Marshall,39.929,-80.733,c
+United Pentecostal Church Apostolic Temple|TX,Collin,33.154,-96.803,c
+United Pentecostal Church Camp Ground|TX,Potter,35.266,-101.831,c
+United Pentecostal Church Christ Temple|TX,Bee,28.402,-97.742,c
+United Pentecostal Church Northside|TX,Potter,35.237,-101.818,c
+United Pentecostal Church South|OK,Oklahoma,35.408,-97.520,c
+United Pentecostal Church of Butte|MT,Silver Bow,46.000,-112.535,c
+United Pentecostal Church of Canyon|TX,Randall,34.979,-101.931,c
+United Pentecostal Church of Exeter|CA,Tulare,36.297,-119.148,c
+United Pentecostal Church of Gautier|MS,Jackson,30.405,-88.655,c
+United Pentecostal Church of Holden|LA,Livingston,30.505,-90.671,c
+United Pentecostal Church of Hollywood|FL,Broward,26.143,-80.050,c
+United Pentecostal Church of Ocala|FL,Marion,29.120,-82.178,c
+United Pentecostal Church of Orlando|FL,Orange,28.545,-81.362,c
+United Pentecostal Church of Pinehurst|TX,Orange,30.111,-93.784,c
+United Pentecostal Church of Saraland|AL,Mobile,30.830,-88.087,c
+United Pentecostal Church of Sunnyvale|CA,Santa Clara,37.352,-122.048,c
+United Pentecostal Church of Tyler|TX,Smith,32.323,-95.259,c
+United Pentecostal Church of West Palm Beach|FL,Palm Beach,26.685,-80.065,c
+United Pentecostal Gospel Lighthouse Church|NV,Clark,36.154,-115.212,c
+United Pentecostal Latin Church|NJ,Morris,40.887,-74.554,c
+United Pentecostal New Life Church|NM,Doña Ana,32.312,-106.778,c
+United Pentecostal Temple|TX,Dallas,32.697,-96.805,c
+United Peoples Church|MI,Jackson,42.231,-84.401,c
+United Perlite|NM,Taos,36.767,-105.951,n
+United Perlite Mine|NM,Taos,36.720,-105.920,n
+United Pilgrim Church|OH,Franklin,39.956,-83.012,cx;OH,Madison,39.990,-83.498,c
+United Planning Organization Number 1|DC,District of Columbia,38.915,-77.016,
+United Planning Organization Number 5|DC,District of Columbia,38.944,-77.064,
+United Plaza Shopping Center|IL,Cook,42.036,-87.960,
+United Prayer Band Church|GA,Fulton,33.726,-84.432,c
+United Prayer Deliverance Center|AR,Pulaski,34.754,-92.260,c
+United Prayer Temple|OH,Hamilton,39.175,-84.476,c
+United Prayer Temple Baptist Church|MI,Wayne,42.401,-83.134,c
+United Presbyterian Cemetery|IA,Van Buren,40.880,-91.944,g;PA,Armstrong,40.865,-79.230,g;PA,Franklin,40.244,-77.703,g
+United Presbyterian Church|IA,Crawford,42.019,-95.340,c;IA,Emmet,43.393,-94.705,c;IA,Hancock,43.101,-93.600,c;IA,Johnson,41.487,-91.427,c;IA,Lee,40.393,-91.380,c;IA,Lee,40.632,-91.310,c;IA,Ringgold,40.716,-94.237,c;IA,Sioux,43.190,-96.003,c;IA,Tama,42.191,-92.467,c;IA,Taylor,40.884,-94.564,c;IA,Washington,41.214,-91.538,c;IA,Washington,41.299,-91.690,c;IA,Wright,42.733,-93.734,c;IA,Wright,42.737,-93.918,c;ID,Canyon,43.576,-116.558,c;IL,Cook,41.596,-87.598,c;IL,Henry,41.180,-90.317,c;KS,Crawford,37.411,-94.708,cx;KS,Lyon,38.508,-96.264,c;KS,Marshall,39.681,-96.662,c;KS,Republic,39.824,-97.629,c;MI,Cass,41.912,-86.010,c;MI,Marquette,46.492,-87.669,c;MN,Cottonwood,44.044,-95.435,c;MN,Pipestone,44.092,-96.186,c;MN,Swift,45.192,-95.312,c;MN,Wright,45.091,-93.733,c;NE,Cedar,42.427,-97.093,c;NE,Dodge,41.466,-96.783,c;NE,Dundy,40.049,-101.534,c;NE,Gage,40.127,-96.669,c;NE,Keith,41.216,-101.584,c;NE,Keith,41.272,-101.813,c;NE,Madison,41.827,-97.454,c;NE,Pawnee,40.111,-96.153,c;NE,Sherman,41.277,-98.968,c;NY,Cortland,42.545,-75.899,c;NY,Delaware,42.174,-75.126,c;NY,Dutchess,41.851,-73.556,c;NY,Jefferson,43.946,-76.119,c;NY,Ontario,42.890,-77.283,c;NY,Schoharie,42.662,-74.313,c;NY,Steuben,42.327,-77.659,c;NY,Washington,43.089,-73.500,c;PA,Allegheny,40.564,-80.208,c;RI,Providence,41.836,-71.428,c;TX,Johnson,32.330,-97.414,c;VA,Richmond (city),37.540,-77.437,cx;WI,Barron,45.502,-91.736,c
+United Presbyterian Church Memorial Garden|CO,Morgan,40.261,-103.785,g
+United Presbyterian Church in Ingram|PA,Allegheny,40.445,-80.067,c
+United Presbyterian Church of Canehill|AR,Washington,35.910,-94.396,c
+United Presbyterian Church of Cuyahoga Falls|OH,Summit,41.150,-81.473,c
+United Presbyterian Church of Jetmore|KS,Hodgeman,38.087,-99.897,c
+United Presbyterian Church of Lyndhurst|NJ,Bergen,40.804,-74.122,c
+United Presbyterian Church of Middletown (First Presbyterian location)|NY,Orange,41.447,-74.419,c
+United Presbyterian Church of Middletown (Webb Horton Memorial location)|NY,Orange,41.445,-74.418,c
+United Presbyterian Church of Muscoda|WI,Grant,43.189,-90.442,c
+United Presbyterian Church of New Kensington|PA,Westmoreland,40.561,-79.764,c
+United Presbyterian Church of Sterling|KS,Rice,38.213,-98.207,c
+United Presbyterian Church of the Covenant|NY,New York,40.749,-73.972,c
+United Presbyterian Home|IA,Washington,41.298,-91.678,h
+United Presbyterian Homes|TX,Ellis,32.403,-96.878,
+United Protestant Church|IL,Lake,42.343,-88.041,c;MI,Huron,44.046,-82.996,c;MN,Lake,47.291,-91.279,c;NY,Washington,43.414,-73.488,c
+United Redeemer Lutheran Church|MN,Goodhue,44.294,-92.676,c
+United Reform Church|MN,Rock,43.525,-96.358,c
+United Reform Church of Lynden|WA,Whatcom,48.955,-122.461,c
+United Reformed Church|IA,Grundy,42.433,-92.926,c;IA,Lyon,43.273,-96.234,c;NJ,Somerset,40.570,-74.614,c;NY,Ulster,41.879,-74.045,c
+United Reformed Church of Greenville|NJ,Hudson,40.696,-74.091,c
+United Refuge Church of Our Lord Jesus Christ|SC,Orangeburg,33.486,-80.850,c
+United Regional Hospital and Emergency Room|TX,Wichita,33.903,-98.501,h
+United Regional Medical Center|TN,Coffee,35.468,-86.084,h
+United Rescue Service|MI,Clare,44.021,-84.799,
+United Rockville Lutheran Cemetery|PA,Armstrong,40.731,-79.438,g
+United Samaritans Medical Center-Sager Campus|IL,Vermilion,40.121,-87.621,h
+United Sand and Gravel Pit|CO,Mesa,39.070,-108.610,n
+United Sates Penitentiary McCreary|KY,McCreary,36.688,-84.389,
+United School|LA,Orleans,29.976,-90.046,s;MO,Franklin,38.520,-91.163,sx;OH,Auglaize,40.556,-84.063,s;SD,Meade,44.792,-102.246,s
+United School for Accelerated Learning|TX,Webb,27.571,-99.479,s
+United Schools|OH,Columbiana,40.783,-80.929,s
+United Separate Church|IN,Bartholomew,39.304,-85.874,c
+United Serbian Benevolent Society Hall|CA,Los Angeles,34.035,-118.171,
+United Society of Shakers Sabbathday Lake Library|ME,Cumberland,43.987,-70.366,
+United South Central High School|MN,Faribault,43.743,-93.729,s
+United South High School|TX,Webb,27.484,-99.458,s
+United South Middle School|TX,Webb,27.483,-99.458,s
+United Spirit Arena|TX,Lubbock,33.581,-101.887,p
+United State Court of Appeals First Circuit Satellite Library|RI,Providence,41.826,-71.411,
+United State Department of Agriculture|SC,Charleston,32.801,-80.065,
+United State Experimental Dairy Farm|TN,Marshall,35.415,-86.808,
+United State Fish and Wildlife River Testing Site|OR,Wallowa,45.903,-117.479,
+United State Forest Service Ashe Nursery|MS,Forrest,31.025,-89.164,
+United State Forest Service Silver Lake Campground|VT,Addison,43.897,-73.050,
+United State Lifesaving Station Museum|MD,Worcester,38.331,-75.086,
+United State Medical Center for Federal Prisoners|MO,Greene,37.178,-93.325,h
+United State Merchant Marine School|MS,Harrison,30.308,-89.291,s
+United State Naval Submarine Base Library|CT,New London,41.393,-72.090,
+United State Naval War College Library|RI,Newport,41.508,-71.330,
+United States 1 Allapattah Shopping Center|FL,Miami-Dade,25.625,-80.447,
+United States Adit|NM,Grant,32.823,-108.092,n
+United States Administative Security Penitentiary Florence|CO,Fremont,38.356,-105.095,
+United States Air Force 45th Medical Group Medical Center|FL,Brevard,28.214,-80.605,h
+United States Air Force Academy|CO,El Paso,38.998,-104.854,;CO,El Paso,39.009,-104.885,s
+United States Air Force Academy Cadet Area|CO,San Miguel,39.009,-104.890,
+United States Air Force Academy Cemetery|CO,El Paso,39.016,-104.855,g
+United States Air Force Academy Fire and Emergency Services Auxiliary Station 4|CO,El Paso,38.759,-104.303,
+United States Air Force Academy Fire and Emergency Services Station 1|CO,El Paso,38.976,-104.873,
+United States Air Force Academy Fire and Emergency Services Station 2|CO,El Paso,38.996,-104.880,
+United States Air Force Academy Fire and Emergency Services Station 3|CO,El Paso,38.969,-104.814,
+United States Air Force Academy Hospital|CO,El Paso,38.992,-104.885,h
+United States Air Force Academy Police Department|CO,El Paso,38.959,-104.833,
+United States Air Force Clinic Shaw|SC,Sumter,33.972,-80.489,h
+United States Air Force Eglin Regional Hospital|FL,Okaloosa,30.462,-86.555,h
+United States Air Force Hospital|FL,Hillsborough,27.843,-82.471,h;WA,Spokane,47.636,-117.651,h
+United States Air Force Hospital Langley|VA,Hampton (city),37.074,-76.358,h
+United States Air Force Hospital Library|NM,Curry,34.405,-103.205,;NM,Otero,32.839,-106.082,
+United States Air Force Keesler AFB Medical Center|MS,Harrison,30.413,-88.910,h
+United States Air Force Plant 42|CA,Los Angeles,34.624,-118.084,
+United States Air Force Plant 42 Fire Department Station 1 Headquarters|CA,Los Angeles,34.620,-118.078,
+United States Air Force Plant 42 Fire Department Station 2|CA,Los Angeles,34.636,-118.092,
+United States Air Force Regional Hospital|ND,Ward,48.417,-101.302,h
+United States Alcohol Tobacco and Firearms|MS,Harrison,30.438,-89.056,
+United States Appraisers Building|CA,San Francisco,37.796,-122.401,
+United States Arbor Mine|CA,San Bernardino,34.999,-115.042,n
+United States Armory and Arsenal at Harpers Ferry|WV,Jefferson,39.324,-77.731,x
+United States Army Aeromedical Center Lyster Army Hospital|AL,Dale,31.327,-85.724,h
+United States Army Air Defense Artillery Museum|TX,El Paso,31.795,-106.426,
+United States Army Air Warning Station Number 11|DE,Sussex,38.526,-75.107,x
+United States Army Air Warning Station Number 6|MA,Dukes,41.357,-70.738,x
+United States Army Aviation Museum|AL,Dale,31.324,-85.713,
+United States Army Building|NY,New York,40.703,-74.013,x
+United States Army Cold Regions Research and Enigneering Laboratory Library|NH,Grafton,43.724,-72.253,
+United States Army Corps of Engineers Albuquerque District Library|NM,Bernalillo,35.084,-106.651,
+United States Army Corps of Engineers Coralville Lake|IA,Johnson,41.725,-91.526,
+United States Army Detroit Arsenal Fire Division|MI,Macomb,42.498,-83.038,
+United States Army Engineer Museum|VA,Fairfax,38.694,-77.137,
+United States Army Hospital|KS,Geary,39.083,-96.773,h
+United States Army Medical Department Museum|TX,Bexar,29.461,-98.438,
+United States Army Publications Center|MD,Baltimore,39.338,-76.415,
+United States Army Records Center|MO,St. Louis,38.685,-90.366,
+United States Army Reserve Hospital|ME,Penobscot,44.807,-68.800,h;NC,Mecklenburg,35.219,-80.806,h
+United States Army Transportation Museum|VA,Newport News (city),37.166,-76.575,
+United States Army War College|PA,Cumberland,40.210,-77.175,s
+United States Assay Building|NY,New York,40.704,-74.008,x
+United States Atomic Energy Commission|TN,Roane,35.949,-84.308,
+United States Bancorp Helistop|OR,Multnomah,45.523,-122.676,a
+United States Bank Centerplace Building|MN,Olmsted,44.022,-92.465,
+United States Base Hospital Number 27|LA,Rapides,31.354,-92.437,hx
+United States Border Patrol|LA,Orleans,29.926,-90.015,
+United States Border Patrol Checkpoint|TX,Brewster,30.199,-103.579,;TX,Brooks,27.025,-98.138,;TX,Dimmit,28.626,-100.059,;TX,Hudspeth,31.191,-105.430,;TX,Jim Hogg,27.283,-98.693,;TX,Jim Hogg,27.297,-98.663,;TX,Maverick,28.797,-100.368,;TX,Uvalde,29.216,-99.942,;TX,Webb,27.443,-98.887,;TX,Webb,27.774,-98.846,;TX,Webb,28.006,-99.535,
+United States Border Patrol Del Rio Sector Headquarters|TX,Val Verde,29.393,-100.899,
+United States Border Patrol Field Operations Office|TX,Webb,27.586,-99.496,
+United States Border Patrol Havre Station|MT,Hill,48.528,-109.680,
+United States Border Patrol Malta Station|MT,Phillips,48.362,-107.877,
+United States Border Patrol Shelby Station|MT,Toole,48.534,-111.862,
+United States Border Patrol Station|TX,Brewster,30.350,-103.702,;TX,Culberson,31.035,-104.845,;TX,Dimmit,28.533,-99.825,;TX,Duval,27.881,-98.580,;TX,Edwards,30.015,-100.214,;TX,El Paso,31.581,-106.229,;TX,El Paso,31.711,-106.285,;TX,El Paso,31.873,-106.443,;TX,Hidalgo,26.153,-98.265,;TX,Hudspeth,31.172,-105.337,;TX,Hudspeth,31.277,-105.852,;TX,Jim Hogg,27.313,-98.668,;TX,Kinney,29.315,-100.426,;TX,La Salle,28.462,-99.233,;TX,Lubbock,33.584,-101.845,;TX,Maverick,28.735,-100.497,;TX,Midland,31.935,-102.212,;TX,Pecos,30.902,-102.885,;TX,Presidio,29.570,-104.371,;TX,Presidio,30.305,-104.019,;TX,Reeves,31.397,-103.493,;TX,Starr,26.308,-98.651,;TX,Starr,26.553,-99.144,;TX,Taylor,32.401,-99.747,;TX,Terrell,30.149,-102.423,;TX,Tom Green,31.363,-100.502,;TX,Uvalde,29.214,-99.752,;TX,Val Verde,29.371,-100.871,;TX,Val Verde,29.688,-101.176,;TX,Webb,27.588,-99.496,;TX,Webb,27.614,-99.477,;TX,Webb,27.701,-99.742,;TX,Zapata,26.896,-99.265,
+United States Border Patrol Substation|TX,Brewster,29.321,-103.208,;TX,Potter,35.225,-101.741,
+United States Botanic Garden|DC,District of Columbia,38.867,-76.998,
+United States Botanic Garden - Poplar Point Nursery|DC,District of Columbia,38.868,-76.997,
+United States Branch Bank|DC,District of Columbia,38.899,-77.034,x
+United States Bullion Depository|KY,Hardin,37.883,-85.965,
+United States Bureau of Indian Affairs - Lower Sioux Indian Tribal Law Enforcement Services|MN,Redwood,44.533,-94.996,
+United States Bureau of Indian Affairs Paiute Field Office|UT,Washington,37.111,-113.579,
+United States Bureau of Indian Affairs Uintah and Ouray Agency Police Department|UT,Uintah,40.283,-109.869,
+United States Bureau of Land Management Library|CO,Jefferson,39.717,-105.118,;NM,Bernalillo,35.084,-106.651,
+United States Bureau of Mines|NV,Washoe,39.544,-119.814,
+United States Bureau of Mines Appalachian Experiment Station|WV,Monongalia,39.670,-79.975,
+United States Bureau of Mines Experimental Station|PA,Allegheny,40.306,-79.978,
+United States Bureau of Reclamation Library|CO,Jefferson,39.722,-105.124,
+United States Bureau of Reclamation Pumping Plant E|OR,Klamath,42.047,-121.796,
+United States Bureau of Reclamation Pumping Plant F|OR,Klamath,42.078,-121.845,
+United States Cabin|WA,Whatcom,48.897,-121.448,
+United States Capitol|DC,District of Columbia,38.890,-77.009,
+United States Capitol Historical Society|DC,District of Columbia,38.893,-77.003,
+United States Cavalry Museum|KS,Geary,39.063,-96.782,
+United States Cemetery|NY,Allegany,42.008,-77.814,g
+United States Census Bureau|MD,Prince George's,38.848,-76.928,
+United States Chamber of Commerce Building|DC,District of Columbia,38.900,-77.037,
+United States Coast Guard - Air Station Sacramento|CA,Sacramento,38.512,-121.400,
+United States Coast Guard - Emerald Isle Station|NC,Carteret,34.648,-77.096,
+United States Coast Guard - Yankeetown Station|FL,Levy,29.032,-82.712,
+United States Coast Guard Academy|CT,New London,41.372,-72.101,s
+United States Coast Guard Academy Main Gate|CT,New London,41.380,-72.104,
+United States Coast Guard Academy Visitors Center|CT,New London,41.379,-72.101,
+United States Coast Guard Aids to Navigation Team Astoria|OR,Clatsop,46.208,-123.767,
+United States Coast Guard Air Facility Newport|OR,Lincoln,44.577,-124.063,
+United States Coast Guard Base Mayport Wharf|FL,Duval,30.388,-81.435,
+United States Coast Guard Cutter Orcas Station|OR,Coos,43.380,-124.217,
+United States Coast Guard Fire Department Elizabeth City|NC,Pasquotank,36.262,-76.190,
+United States Coast Guard Fire Department Station 4 Fort Macon|NC,Carteret,34.697,-76.681,
+United States Coast Guard Group Air Station Astoria|OR,Clatsop,46.153,-123.886,
+United States Coast Guard Group Air Station North Bend|OR,Coos,43.410,-124.242,
+United States Coast Guard Headquarters Building|DC,District of Columbia,38.864,-77.013,
+United States Coast Guard Historic District|SC,Charleston,32.758,-79.842,p
+United States Coast Guard Integrated Support Command|FL,Miami-Dade,25.771,-80.145,
+United States Coast Guard Integrated Support Command Miami Beach Wharves|FL,Miami-Dade,25.771,-80.145,
+United States Coast Guard Lifeboat Station Coos Bay|OR,Coos,43.345,-124.324,
+United States Coast Guard Manasquan Inlet Station|NJ,Ocean,40.103,-74.038,
+United States Coast Guard Motor Lifeboat Station Depoe Bay|OR,Lincoln,44.810,-124.059,
+United States Coast Guard Motor Lifeboat Station Yaquina Bay|OR,Lincoln,44.625,-124.059,
+United States Coast Guard Motor Lilfeboat Station Chetco River|OR,Curry,42.047,-124.268,
+United States Coast Guard Museum|CT,New London,41.371,-72.101,
+United States Coast Guard Oswego Life Boat Station|NY,Oswego,43.462,-76.516,
+United States Coast Guard Pier|CT,New London,41.351,-72.095,
+United States Coast Guard Station|MI,Houghton,47.125,-88.578,x
+United States Coast Guard Station Chetco River|OR,Curry,42.047,-124.268,
+United States Coast Guard Station Frankfort|MI,Benzie,44.631,-86.245,
+United States Coast Guard Station Heliport|TX,Cameron,26.073,-97.164,a
+United States Coast Guard Station Lighthouse|OH,Ottawa,41.629,-82.841,
+United States Coast Guard Station Port Canaveral Wharf|FL,Brevard,28.416,-80.622,
+United States Coast Guard Station Portland|OR,Multnomah,45.571,-122.722,
+United States Coast Guard Station Siuslaw|OR,Lane,44.002,-124.122,
+United States Coast Guard Station Tillamook Bay|OR,Tillamook,45.555,-123.917,;OR,Tillamook,45.559,-123.920,
+United States Coast Guard Station Umpqua River|OR,Douglas,43.682,-124.178,
+United States Coast Guard Support Center Governors Island|NY,New York,40.689,-74.020,x
+United States Coast Guard Training Center Petaluma Fire Department|CA,Sonoma,38.250,-122.796,
+United States Coast Guard Training Center Yorktown|VA,York,37.217,-76.477,
+United States Coast Guard Yards and Docks|MI,Chippewa,46.500,-84.338,
+United States Constitution Bicentennial Tree Historical Marker|IA,Jefferson,41.007,-91.940,p
+United States Corps of Engineers District Headquarters|LA,Orleans,29.936,-90.134,
+United States Corps of Engineers Headquarters|CA,Los Angeles,34.032,-118.053,
+United States Court House|DC,District of Columbia,38.891,-77.017,;GA,Chatham,32.078,-81.092,
+United States Court of Claims|DC,District of Columbia,38.900,-77.034,
+United States Court of Military Appeals|DC,District of Columbia,38.896,-77.018,
+United States Courthouse|IA,Polk,41.587,-93.615,;ME,Cumberland,43.659,-70.258,;NE,Douglas,41.261,-95.938,;TX,Harrison,32.544,-94.367,
+United States Courthouse Historic Site|NM,Santa Fe,35.687,-105.938,
+United States Courthouse and Federal Building|MN,Hennepin,44.978,-93.264,
+United States Courts Library Denver Branch|CO,Denver,39.749,-104.989,
+United States Custom House|MD,Baltimore (city),39.288,-76.609,;NH,Rockingham,43.077,-70.756,
+United States Custom and Immigration Building|AZ,Cochise,31.335,-109.948,
+United States Customhouse|CO,Denver,39.749,-104.988,;SC,Charleston,32.781,-79.926,;TX,Harris,29.758,-95.362,
+United States Customs House|CA,San Francisco,37.796,-122.401,;GA,Chatham,32.081,-81.091,;ME,Cumberland,43.657,-70.251,;ME,Sagadahoc,43.912,-69.813,
+United States Customs Office|ME,Aroostook,47.159,-67.933,
+United States Customs Office at Calais|ME,Washington,45.191,-67.283,
+United States Customs Office at Milltown|ME,Washington,45.169,-67.297,
+United States Customs Service|AR,Pulaski,34.732,-92.217,
+United States Customs Service Building|FL,Broward,25.996,-80.232,
+United States Customs Service Miami Wharf|FL,Miami-Dade,25.770,-80.190,
+United States Customs and Border Protection|TX,Webb,27.539,-99.469,
+United States Customs and Border Protection - Field Office - Pinecreek|MN,Roseau,48.999,-95.978,
+United States Customs and Border Protection - Port of Entry - Baudette|MN,Lake of the Woods,48.718,-94.594,
+United States Customs and Border Protection - Port of Entry - Crane Lake|MN,St. Louis,48.267,-92.488,
+United States Customs and Border Protection - Port of Entry - Grand Portage|MN,Cook,48.000,-89.589,
+United States Customs and Border Protection - Port of Entry - International Falls|MN,Koochiching,48.606,-93.403,
+United States Customs and Border Protection - Port of Entry - Lancaster|MN,Kittson,48.999,-96.801,
+United States Customs and Border Protection - Port of Entry - Roseau|MN,Roseau,48.999,-95.767,
+United States Customs and Border Protection - Port of Entry - Warroad Minnesota|MN,Roseau,48.997,-95.375,
+United States Customs and Border Protection Atlanta|GA,Clayton,33.641,-84.444,
+United States Customs and Border Protection Del Bonita Port of Entry|MT,Glacier,48.997,-112.789,
+United States Customs and Border Protection Field Office|TX,Harris,29.745,-95.410,
+United States Customs and Border Protection Morgan Port of Entry|MT,Phillips,48.998,-107.832,
+United States Customs and Border Protection Morristown Airport|NJ,Morris,40.797,-74.423,
+United States Customs and Border Protection Opheim Port of Entry|MT,Valley,48.999,-106.380,
+United States Customs and Border Protection Piegan Port of Entry|MT,Glacier,48.997,-113.380,
+United States Customs and Border Protection Port of Entry Astoria|OR,Clatsop,46.190,-123.829,
+United States Customs and Border Protection Port of Entry Brunswick|GA,Glynn,31.152,-81.487,
+United States Customs and Border Protection Port of Entry Coos Bay|OR,Coos,43.393,-124.239,
+United States Customs and Border Protection Port of Entry New York - Newark|NJ,Essex,40.736,-74.167,
+United States Customs and Border Protection Port of Entry Newport|OR,Lincoln,44.632,-124.046,
+United States Customs and Border Protection Port of Entry Salt Lake|UT,Salt Lake,40.787,-111.984,
+United States Customs and Border Protection Port of San Diego|CA,San Diego,32.718,-117.172,
+United States Customs and Border Protection Portland Deferred Inspection Site|OR,Multnomah,45.527,-122.678,
+United States Customs and Border Protection Raymond Port of Entry|MT,Sheridan,48.997,-104.575,
+United States Customs and Border Protection Roosville Port of Entry|MT,Lincoln,48.998,-115.057,
+United States Customs and Border Protection Scobey Port of Entry|MT,Daniels,48.998,-105.409,
+United States Customs and Border Protection Service Port Atlanta|GA,Clayton,33.636,-84.397,
+United States Customs and Border Protection Service Port Portland|OR,Multnomah,45.576,-122.575,
+United States Customs and Border Protection Service Port Savannah|GA,Chatham,32.081,-81.091,
+United States Customs and Border Protection Sweetgrass Port of Entry|MT,Toole,48.998,-111.960,
+United States Customs and Border Protection Whitlash Port of Entry|MT,Liberty,48.996,-111.259,
+United States Customs and Border Protection Wild Horse Port of Entry|MT,Hill,48.998,-110.216,
+United States Customs and Border Protection Willow Creek Port of Entry|MT,Hill,48.999,-109.732,
+United States Customs and Immigration Building|ME,Aroostook,47.358,-68.329,
+United States Defense Language Institute|CA,San Francisco,37.788,-122.475,s
+United States Dental Institute|IL,Cook,41.886,-87.634,s
+United States Department of Agriculture|NY,Suffolk,41.184,-72.188,
+United States Department of Agriculture Appalachian Fruit Research Station|WV,Jefferson,39.355,-77.876,
+United States Department of Agriculture Greenhouse|IA,Story,42.030,-93.641,
+United States Department of Agriculture Iroquois Light House|MI,Chippewa,46.483,-84.631,
+United States Department of Agriculture National Forest Services Elkhart|KS,Morton,37.006,-101.887,
+United States Department of Agriculture Plant Introduction Garden|CA,Butte,39.705,-121.789,
+United States Department of Agriculture Research Center|MD,Prince George's,39.032,-76.884,
+United States Department of Agriculture Salinity Laboratory|CA,Riverside,33.974,-117.322,
+United States Department of Agriculture and University of Idaho Research Center|ID,Twin Falls,42.547,-114.346,;ID,Twin Falls,42.547,-114.347,
+United States Department of Commerce Building|DC,District of Columbia,38.894,-77.033,
+United States Department of Energy Fire Station|OH,Pike,39.003,-83.003,
+United States Department of Energy National Atomic Museum Library|NM,Bernalillo,35.084,-106.651,
+United States Department of State Building|DC,District of Columbia,38.895,-77.048,
+United States Department of Veterans Affairs - Southern Nevada Healthcare System Henderson Clinic|NV,Clark,36.075,-115.081,h
+United States Department of Veterans Affairs - Southern Nevada Healthcare System Pahrump Clinic|NV,Nye,36.194,-115.976,h
+United States Department of the Interior Biological Laboratory|FL,Escambia,30.338,-87.159,
+United States Department of the Interior Bureau of Reclamation Library|CA,Sacramento,38.602,-121.397,
+United States Department of the Interior Museum|DC,District of Columbia,38.882,-77.043,
+United States Department of the Interior Patuxent Wildlife Research Center|MD,Prince George's,39.050,-76.804,
+United States Department of the Treasury Building|DC,District of Columbia,38.884,-77.021,
+United States Dept Agriculture Horticultural|CA,Fresno,36.724,-119.717,
+United States Dept of Agriculture Research Center|PA,Montgomery,40.078,-75.187,
+United States District Courthouse at Gulfport|MS,Harrison,30.370,-89.087,
+United States District Courthouse at Hattiesburg|MS,Forrest,31.328,-89.292,
+United States Drug Enforcement Administration|MS,Harrison,30.367,-89.097,
+United States Drug Enforcement Administration - Fayetteville Field Office|AR,Washington,36.093,-94.155,
+United States Drug Enforcement Administration - Fort Smith|AR,Sebastian,35.386,-94.427,
+United States Drug Enforcement Administration - Tampa District|FL,Hillsborough,27.944,-82.528,
+United States Drug Enforcement Administration Billings Office|MT,Yellowstone,45.783,-108.510,
+United States Drug Enforcement Administration Eugene|OR,Lane,44.053,-123.089,
+United States Drug Enforcement Administration Medford|OR,Jackson,42.342,-122.861,
+United States Drug Enforcement Administration Museum and Visitors Center|VA,Arlington,38.865,-77.058,
+United States Drug Enforcement Administration Office|TX,Galveston,29.544,-95.067,;TX,Smith,32.302,-95.292,
+United States Drug Enforcement Administration Portland|OR,Multnomah,45.514,-122.677,
+United States Drug Enforcement Agency|UT,Salt Lake,40.769,-111.881,
+United States Enrichment Corporation Paducah Fire Department|KY,McCracken,37.111,-88.814,
+United States Environmental Projection Agency Region 8 Technical Library|CO,Denver,39.752,-105.001,
+United States Equestrian Team Training Center|NJ,Somerset,40.715,-74.680,
+United States Experiment Station|ID,Clark,44.425,-111.799,
+United States Experimental Station|CA,Fresno,36.721,-119.716,
+United States Federal Reserve Money Museum|VA,Richmond (city),37.536,-77.441,
+United States Fish Hatchery|MA,Berkshire,42.155,-73.250,;NV,Clark,36.179,-115.186,x;WA,Jefferson,47.810,-122.914,
+United States Fish and Culture Development Center|MT,Gallatin,45.709,-110.990,
+United States Fish and Wildlife|OR,Klamath,42.237,-121.798,
+United States Fish and Wildlife Bald Knob National Wildlife Refuge Park Security|AR,White,35.276,-91.571,
+United States Fish and Wildlife Big Lake National Wildlife Refuge Park Security|AR,Mississippi,35.855,-90.137,
+United States Fish and Wildlife Cache River National Wildlife Refuge Park Security|AR,Woodruff,35.080,-91.361,
+United States Fish and Wildlife Felsenthal National Wildlife Refuge Park Security|AR,Ashley,33.150,-92.060,
+United States Fish and Wildlife Greers Ferry National Fish Hatchery Park Security|AR,Cleburne,35.514,-91.996,
+United States Fish and Wildlife Holla Bend National Wildlife Refuge Park Security|AR,Yell,35.163,-93.093,
+United States Fish and Wildlife Law Enforcement Missoula Office|MT,Missoula,46.872,-113.992,
+United States Fish and Wildlife Mammoth Springs National Fish Hatchery Park Security|AR,Fulton,36.495,-91.532,
+United States Fish and Wildlife Norfolk National Fish Hatchery Park Security|AR,Baxter,36.250,-92.243,
+United States Fish and Wildlife Overflow National Wildlife Refuge Park Security|AR,Ashley,33.148,-91.596,
+United States Fish and Wildlife Pond Creek National Wildlife Refuge Park Security|AR,Sevier,33.886,-94.199,
+United States Fish and Wildlife Service Dock|MI,Cheboygan,45.651,-84.471,
+United States Fish and Wildlife Service Fergus Falls Wetland Management District|MN,Otter Tail,46.238,-96.041,
+United States Fish and Wildlife Service Office of Law Enforcement|OR,Clackamas,45.323,-122.771,
+United States Fish and Wildlife Service Office of Law Enforcement Atlanta Port|GA,Clayton,33.635,-84.397,
+United States Fish and Wildlife Service Office of Law Enforcement Southeast Region|GA,DeKalb,33.846,-84.312,
+United States Fish and Wildlife Southeast Region Law Enforcement Park Security|AR,Pulaski,34.745,-92.279,
+United States Fish and Wildlife Wapanocca National Wildlife Refuge Park Security|AR,Crittenden,35.367,-90.253,
+United States Fish and Wildlife White River National Wildlife Refuge Park Security|AR,Arkansas,34.377,-91.127,
+United States Fishery Oceanography Center|CA,San Diego,32.871,-117.252,
+United States Forest Engineering Laboratory|MI,Houghton,47.117,-88.548,
+United States Forest Service|MI,Schoolcraft,45.948,-86.234,
+United States Forest Service - Diamond Lake Ranger District|OR,Douglas,43.261,-122.414,
+United States Forest Service - Dutch John Office|UT,Daggett,40.922,-109.392,
+United States Forest Service - Ouachita National Forest (Park Security)|AR,Garland,34.511,-93.053,
+United States Forest Service Administration Site|KY,Rowan,38.180,-83.446,
+United States Forest Service Aerial Fire Depot|MT,Missoula,46.925,-114.093,
+United States Forest Service Airport|UT,Salt Lake,40.753,-111.847,ax
+United States Forest Service Amador Ranger District Ambulance|CA,Amador,38.452,-120.527,
+United States Forest Service Angeles National Forest - Texas Canyon Fire Station|CA,Los Angeles,34.502,-118.452,
+United States Forest Service Angeles National Forest Station - Quail Lake|CA,Los Angeles,34.744,-118.712,
+United States Forest Service Angeles National Forest Station - San Francisquito Fire Station|CA,Los Angeles,34.533,-118.526,
+United States Forest Service Angeles National Forest Station Valyermo|CA,Los Angeles,34.445,-117.852,
+United States Forest Service Applegate Ranger District|OR,Jackson,42.150,-123.059,
+United States Forest Service Ash Creek Forest Service Station|CA,Siskiyou,41.262,-121.949,
+United States Forest Service Ashland Ranger District|OR,Jackson,42.183,-122.669,
+United States Forest Service Big Cedar Work Center|OK,Le Flore,34.649,-94.701,
+United States Forest Service Bloomfield|NM,San Juan,36.712,-107.970,
+United States Forest Service Bradley Work Center|SC,Greenwood,34.048,-82.247,
+United States Forest Service Camp 216|ID,Boundary,48.931,-116.659,
+United States Forest Service Center|CA,Los Angeles,34.147,-118.035,
+United States Forest Service Choctaw Work Center|OK,Le Flore,34.811,-94.642,
+United States Forest Service Cleveland National Forest Fire Station Descanso|CA,San Diego,32.834,-116.740,
+United States Forest Service Cleveland National Forest Fire Station San Juan|CA,Orange,33.592,-117.514,
+United States Forest Service Cleveland National Forest Station - Dripping Springs|CA,Riverside,33.464,-116.971,
+United States Forest Service Cleveland National Forest Station Cottonwood|CA,San Diego,32.722,-116.498,
+United States Forest Service Cleveland National Forest Station Valley Center|CA,San Diego,33.236,-117.023,
+United States Forest Service Clinic Heliport|UT,Garfield,37.517,-110.709,a
+United States Forest Service Continental Divide Training Center|NM,McKinley,35.390,-108.353,
+United States Forest Service Copper Boat Ramp|OR,Jackson,42.028,-123.149,
+United States Forest Service Crescent Ranger District|OR,Klamath,43.461,-121.697,
+United States Forest Service Deer Lodge Information Center|MT,Powell,46.408,-112.736,
+United States Forest Service Detroit Flats Boat Ramp|OR,Marion,44.729,-122.146,
+United States Forest Service Detroit Ranger District|OR,Marion,44.731,-122.175,
+United States Forest Service Dufur Ranger Station|OR,Wasco,45.457,-121.125,
+United States Forest Service Elk Lake Campground Boat Ramp|OR,Marion,44.822,-122.126,
+United States Forest Service Fiire Station Fillmore Ranger District|UT,Millard,38.963,-112.334,
+United States Forest Service Fire - Station Vernal|UT,Uintah,40.452,-109.519,
+United States Forest Service Fire Department|MS,Perry,31.084,-89.053,
+United States Forest Service Fire Department Apache - Sitgreaves National Forest|AZ,Apache,34.131,-109.288,
+United States Forest Service Fire Department Tonto National Forest|AZ,Gila,34.240,-111.307,
+United States Forest Service Fire Shop Cle Elum Ranger District|WA,Kittitas,47.198,-120.955,
+United States Forest Service Fire Station|MT,Sanders,47.544,-115.606,
+United States Forest Service Fire Station - Cedar City|UT,Iron,37.697,-113.085,
+United States Forest Service Fire Station - Ephraim Office|UT,Sanpete,39.371,-111.586,
+United States Forest Service Fire Station - Escalante Office|UT,Garfield,37.772,-111.615,
+United States Forest Service Fire Station - Manila Office|UT,Daggett,40.988,-109.724,
+United States Forest Service Fire Station - Moab Office|UT,Grand,38.574,-109.550,
+United States Forest Service Fire Station - Monticello Office|UT,San Juan,37.872,-109.335,
+United States Forest Service Fire Station - Office Duchesne|UT,Duchesne,40.160,-110.408,
+United States Forest Service Fire Station - Panguitch Office|UT,Garfield,37.823,-112.431,
+United States Forest Service Fire Station - Price Office|UT,Carbon,39.600,-110.820,
+United States Forest Service Fire Station - Saint George Office|UT,Washington,37.108,-113.580,
+United States Forest Service Fire Station - Stockmore Ranger District|UT,Duchesne,40.468,-110.831,
+United States Forest Service Fire Station Beaver Ranger District|UT,Beaver,38.266,-112.643,
+United States Forest Service Fire Station Fishlake National Forest|UT,Sevier,38.781,-112.083,
+United States Forest Service Fire Station Teasdale Work Station|UT,Wayne,38.285,-111.474,
+United States Forest Service Fort Rock Fire Center|OR,Deschutes,44.051,-121.305,
+United States Forest Service French Gulch Boat Ramp|OR,Jackson,42.048,-123.106,
+United States Forest Service Guard Station|OR,Morrow,45.358,-119.562,
+United States Forest Service Hart - Tish Boat Ramp|OR,Jackson,42.052,-123.125,
+United States Forest Service Headquarters|CA,Los Angeles,34.163,-118.133,;CA,Madera,37.090,-119.722,
+United States Forest Service Heber-Kamas Ranger District Fire Station|UT,Wasatch,40.478,-111.399,
+United States Forest Service Hebo Ranger District|OR,Tillamook,45.227,-123.859,
+United States Forest Service Heliport|CA,Mono,38.272,-119.289,a
+United States Forest Service Hiawatha National Forest|MI,Chippewa,46.464,-84.374,
+United States Forest Service Hood River Ranger District|OR,Hood River,45.534,-121.569,
+United States Forest Service Huron Shores Station|MI,Iosco,44.448,-83.348,
+United States Forest Service Kernville Station|CA,Kern,35.755,-118.418,
+United States Forest Service Lab|MT,Missoula,46.857,-113.984,
+United States Forest Service Lake Dam|MS,Benton,34.633,-89.183,d;MS,Benton,34.647,-89.150,d
+United States Forest Service Lassen National Forest|CA,Lassen,40.410,-120.640,
+United States Forest Service Law Enforcement Dillon Office|MT,Beaverhead,45.206,-112.643,
+United States Forest Service Law Enforcement Sheridan Office|MT,Madison,45.456,-112.196,
+United States Forest Service Law Enforcement Whitehall Office|MT,Jefferson,45.879,-112.103,
+United States Forest Service Los Padres National Forest Station 72 Ozena|CA,Ventura,34.684,-119.354,
+United States Forest Service Los Padres National Forest Station 73 - Apache Saddle|CA,Kern,34.860,-119.211,
+United States Forest Service Lyon Work Camp|MT,Madison,44.899,-111.598,
+United States Forest Service Mammoth Lakes Ranger Station|CA,Mono,37.647,-118.959,
+United States Forest Service Manistee Ranger Station|MI,Manistee,44.221,-86.313,
+United States Forest Service Manistique Ranger Station|MI,Schoolcraft,45.949,-86.239,
+United States Forest Service Marienville Ranger Station|PA,Forest,41.488,-79.103,
+United States Forest Service Markleeville Fire Station|CA,Alpine,38.694,-119.779,
+United States Forest Service McCloud Ranger Station|CA,Siskiyou,41.252,-122.128,
+United States Forest Service McKenzie River Ranger District|OR,Lane,44.179,-122.116,
+United States Forest Service Mendocino National Forest Alder Springs Work Center Fire Company|CA,Glenn,39.652,-122.728,
+United States Forest Service Mendocino National Forest Stonyford Work Center Fire Company|CA,Colusa,39.374,-122.547,
+United States Forest Service Mio Ranger District|MI,Oscoda,44.664,-84.127,
+United States Forest Service Mount Moosalamoo Campground|VT,Addison,43.919,-73.027,
+United States Forest Service North Umpqua Ranger District|OR,Douglas,43.298,-123.100,
+United States Forest Service North Umpqua Ranger District Steamboat Workstation|OR,Douglas,43.344,-122.738,
+United States Forest Service North Yuba Ranger Station|CA,Yuba,39.440,-121.071,
+United States Forest Service Oak Knoll Ranger Station|CA,Siskiyou,41.839,-122.850,
+United States Forest Service Ocoee Work Center|TN,Polk,35.117,-84.576,
+United States Forest Service Outdoor Classroom|CA,Plumas,40.319,-121.316,
+United States Forest Service Pecos / Las Vegas Ranger Station|NM,San Miguel,35.572,-105.676,
+United States Forest Service Prospect Ranger District|OR,Jackson,42.763,-122.489,
+United States Forest Service Rager Ranger Station|OR,Crook,44.229,-119.826,
+United States Forest Service Ranger Station|TN,Polk,35.099,-84.609,
+United States Forest Service Redmond Hotshots|OR,Deschutes,44.260,-121.149,
+United States Forest Service Saint Ignace Ranger District|MI,Mackinac,45.878,-84.832,
+United States Forest Service Sierra National Forest|CA,Fresno,36.749,-119.090,
+United States Forest Service Sisters Ranger District|OR,Deschutes,44.292,-121.554,
+United States Forest Service Six Rivers National Forest|CA,Humboldt,40.783,-124.186,
+United States Forest Service Stanislaus National Forest|CA,Tuolumne,37.983,-120.367,
+United States Forest Service Station|CA,Los Angeles,34.598,-118.722,;CA,Siskiyou,41.258,-123.322,
+United States Forest Service Tanker Base|NM,Bernalillo,35.055,-106.617,
+United States Forest Service Tatanka Hotshots|SD,Custer,43.709,-103.600,
+United States Forest Service Tennessee Forestry Division|TN,Dyer,36.143,-89.383,
+United States Forest Service Tiller Ranger District|OR,Douglas,42.926,-122.950,
+United States Forest Service Visitors Center|CA,El Dorado,38.937,-120.054,
+United States Forest Service Wambaugh|SC,Charleston,33.097,-79.469,
+United States Forest Service Watersmeet Ranger District|MI,Gogebic,46.275,-89.172,
+United States Forest Service West Fork Camp|MT,Madison,44.887,-111.584,
+United States Forest Service White Mountain Ranger Station|CA,Inyo,37.369,-118.395,
+United States Forest Service Whitman Ranger Station|OR,Baker,44.789,-117.843,
+United States Forest Service Wild Rivers Ranger District|OR,Josephine,42.431,-123.294,
+United States Forest Service Witherbee|SC,Berkeley,33.162,-79.829,
+United States Geological Survey Magnetic Observatory|AZ,Pima,32.247,-110.837,
+United States Geological Survey National Wetlands Research Center|LA,Lafayette,30.225,-92.045,
+United States Geological Survey Observatory|AZ,Coconino,35.099,-111.537,;AZ,Coconino,35.216,-111.634,
+United States Geological Survey Water Resources Division Library|NM,Bernalillo,35.084,-106.651,
+United States Government Building|IL,Cook,41.786,-87.580,x
+United States Government Causeway|DC,District of Columbia,38.899,-77.067,rx
+United States Government Drug Enforcement Administration Garden City|KS,Finney,37.989,-100.848,
+United States Government Drug Enforcement Administration Topeka|KS,Shawnee,39.053,-95.672,
+United States Government Military Cemetery|MI,Crawford,44.644,-84.756,g
+United States Government Quarry|AL,Colbert,34.745,-87.943,n
+United States Government Reservoir|CO,Huerfano,37.821,-104.486,l
+United States Government Tuberculosis Hospital|AL,Jackson,34.667,-86.021,hx
+United States Grant Mines|MT,Madison,45.282,-111.943,n
+United States Gypsum Perlite Mine|NM,Cibola,35.198,-107.845,n
+United States Health Public Hospital|IL,Cook,41.957,-87.648,h
+United States High Altitude Sports Center|MT,Silver Bow,45.964,-112.476,
+United States Highway 281 Historical Marker|NE,Holt,42.344,-98.651,p
+United States Highway 301 Industrial Park|FL,Hillsborough,28.022,-82.354,
+United States Highway 84 Shopping Center|GA,Seminole,31.040,-84.879,
+United States Hockey Hall of Fame|MN,St. Louis,47.472,-92.529,
+United States Holocaust Memorial Museum|DC,District of Columbia,38.887,-77.033,;FL,Palm Beach,26.365,-80.085,
+United States Hotel|CA,Mono,38.213,-119.012,x;DC,District of Columbia,38.892,-77.016,x
+United States Hydrologic Experiment Station|OH,Coshocton,40.370,-81.792,
+United States Immigration Station|CA,Los Angeles,33.727,-118.269,
+United States Immigration and Customs Enforcement|TX,Harris,29.937,-95.407,
+United States Immigration and Customs Enforcement Elizabeth Detention Facility|NJ,Union,40.666,-74.190,
+United States Information Agency|DC,District of Columbia,38.899,-77.041,
+United States Land Office Historical Marker|MI,St. Joseph,41.798,-85.644,p
+United States Livestock Experimental Farm|LA,Iberia,29.960,-91.711,
+United States Lock Number Eight Kentucky River|KY,Jessamine,37.746,-84.587,d
+United States Mag Corp Lake|AR,Independence,35.903,-91.673,l
+United States Mag Corp Lake Dam|AR,Independence,35.903,-91.673,d
+United States Main Post Office Security|MD,Baltimore (city),39.292,-76.605,
+United States Marina Hospital|WA,King,47.593,-122.315,h
+United States Marine Corps Band Hall|DC,District of Columbia,38.880,-76.994,
+United States Marine Corps Barracks and Company|DC,District of Columbia,38.880,-76.994,
+United States Marine Corps College of Continuing Education|VA,Prince William,38.521,-77.295,s
+United States Marine Corps Mountain Warfare Training Center Fire Department|CA,Mono,38.357,-119.513,
+United States Marine Hospital|CA,San Francisco,37.789,-122.475,hx;LA,Orleans,29.917,-90.125,h;ME,Cumberland,43.688,-70.247,h;TN,Shelby,35.123,-90.074,h
+United States Marshal Department|TN,Hamilton,35.045,-85.308,
+United States Marshal Service - Fort Smith|AR,Sebastian,35.386,-94.427,
+United States Marshal Service - Little Rock|AR,Pulaski,34.745,-92.278,
+United States Marshal's Office|TX,Harris,29.761,-95.367,;TX,Harrison,32.545,-94.367,;TX,Smith,32.352,-95.302,
+United States Marshal's Service|TX,Tom Green,31.461,-100.435,
+United States Marshal's Service Helena Office|MT,Lewis and Clark,46.584,-112.043,
+United States Marshal's Service Kansas City|KS,Wyandotte,39.117,-94.622,
+United States Marshal's Service Missoula Office|MT,Missoula,46.871,-113.992,
+United States Marshal's Service Salt Lake City|UT,Salt Lake,40.761,-111.892,
+United States Marshal's Service Topeka|KS,Shawnee,39.053,-95.670,
+United States Marshal's Service Utah District Office Ogden|UT,Weber,41.221,-111.973,
+United States Marshal's Service Wichita|KS,Sedgwick,37.692,-97.338,
+United States Marshals Service Baltimore Office|MD,Baltimore (city),39.287,-76.617,
+United States Marshals Service District Headquarters|OR,Multnomah,45.515,-122.677,
+United States Marshals Service Eugene|OR,Lane,44.052,-123.086,
+United States Marshals Service Medford|OR,Jackson,42.325,-122.877,
+United States Marshals Service Middle District of Georgia|GA,Bibb,32.837,-83.625,
+United States Marshals Service Newark District Headquarters|NJ,Essex,40.730,-74.173,
+United States Marshals Service Northern District of Georgia|GA,Fulton,33.753,-84.396,
+United States Marshals Service Southern District of Georgia|GA,Chatham,32.078,-81.093,
+United States Marshals Service Trenton|NJ,Mercer,40.221,-74.757,
+United States Merchant Marine Academy|NY,Nassau,40.812,-73.763,s
+United States Military Academy Library|NY,Orange,41.391,-73.955,
+United States Mine|AZ,Yavapai,34.913,-112.255,n;NM,Sierra,32.916,-107.723,n;UT,Tooele,40.157,-113.831,n
+United States Mint|PA,Philadelphia,39.962,-75.166,
+United States Mission|TX,Bexar,29.437,-98.489,c
+United States Mountain|CO,Ouray,37.957,-107.739,m
+United States National Bank|TX,Galveston,29.306,-94.793,
+United States National Park Service Desert View Wastewater Lagoons|AZ,Coconino,36.034,-111.820,
+United States National Park Service Park Security|AR,Garland,34.511,-93.053,
+United States National River Academy|AR,Phillips,34.396,-90.646,s
+United States National Ski Hall of Fame|MI,Marquette,46.503,-87.499,
+United States Naval Academy|MD,Anne Arundel,38.982,-76.483,s
+United States Naval Academy Bridge|MD,Anne Arundel,38.993,-76.487,r
+United States Naval Academy Dairy Farm|MD,Anne Arundel,39.058,-76.680,
+United States Naval Ammunition Depot|NE,Clay,40.542,-98.208,x
+United States Naval Clinic|NY,Kings,40.697,-73.971,h
+United States Naval Gunnery Range|NV,Pershing,40.492,-119.011,x
+United States Naval Health Clinic Charleston|SC,Charleston,32.858,-79.979,h
+United States Naval Health Clinic Patuxent River|MD,St. Mary's,38.275,-76.445,h
+United States Naval Home|PA,Philadelphia,39.944,-75.184,
+United States Naval Hospital|MA,Suffolk,42.393,-71.046,h;PA,Philadelphia,39.908,-75.179,h
+United States Naval Hospital Beaufort|SC,Beaufort,32.390,-80.682,h
+United States Naval Hospital Camp Lejeune|NC,Onslow,34.723,-77.358,h
+United States Naval Hospital Cherry Point|NC,Craven,34.895,-76.909,h
+United States Naval Hospital San Diego Heliport|CA,San Diego,32.725,-117.146,a
+United States Naval Observatory|DC,District of Columbia,38.922,-77.066,;DC,District of Columbia,38.922,-77.067,
+United States Naval Proving Grounds Dam|VA,King George,38.353,-77.041,d
+United States Naval Proving Grounds Pond|VA,King George,38.353,-77.041,l
+United States Naval Reserve Training Center|CA,Alameda,37.772,-122.245,s;CA,San Joaquin,37.955,-121.342,s;NY,Chautauqua,42.082,-79.254,
+United States Naval Shipyard Cemetery|ME,York,43.085,-70.737,g
+United States Naval Supply Center Pier|VA,York,37.289,-76.588,
+United States Naval War College|RI,Newport,41.508,-71.330,s
+United States Navay Pier 2|RI,Newport,41.528,-71.315,
+United States Navy Golf Course|CA,Monterey,36.591,-121.864,
+United States Navy Memorial|DC,District of Columbia,38.899,-77.022,p
+United States Navy Oceanographic Office|MD,Prince George's,38.846,-76.929,
+United States Navy Photo Interpretation Center|MD,Prince George's,38.851,-76.933,
+United States Navy Pier 1|RI,Newport,41.531,-71.316,
+United States Navy Radio Station|OR,Clatsop,46.153,-123.828,
+United States Navy Survival Training School|CA,San Diego,33.289,-116.646,s
+United States Number 2 Dam|MT,Powder River,45.163,-105.662,d
+United States Park Police - Ellis Island|NY,New York,40.700,-74.039,
+United States Park Police Department District 4|MD,Prince George's,38.995,-76.895,
+United States Park Police Eagles Nest Heliport|DC,District of Columbia,38.867,-76.992,a
+United States Park Police Headquarters - Anacostia Park|DC,District of Columbia,38.867,-76.994,
+United States Park Police Headquarters - East Potomac Park|DC,District of Columbia,38.876,-77.034,
+United States Park Service Campgrounds|NC,Hyde,35.109,-75.953,
+United States Park Service Docks|NC,Hyde,35.115,-75.986,
+United States Pecan Field Station|GA,Lee,31.750,-84.018,
+United States Penetentary at Big Sandy|KY,Martin,37.767,-82.657,
+United States Penitentiary Allenwood|PA,Union,41.132,-76.925,
+United States Penitentiary Atlanta|GA,Fulton,33.712,-84.368,
+United States Penitentiary Atwater|CA,Merced,37.386,-120.559,
+United States Penitentiary Big Sandy|KY,Martin,37.771,-82.646,
+United States Penitentiary Canaan|PA,Wayne,41.564,-75.419,
+United States Penitentiary Cemetery|KS,Leavenworth,39.331,-94.951,g
+United States Penitentiary Coleman I|FL,Sumter,28.774,-82.006,
+United States Penitentiary Coleman II|FL,Sumter,28.763,-82.001,
+United States Penitentiary Florence - High|CO,Fremont,38.362,-105.094,
+United States Penitentiary Hazleton|WV,Preston,39.673,-79.497,
+United States Penitentiary Leavenworth Kansas|KS,Leavenworth,39.330,-94.936,
+United States Penitentiary Lee|VA,Lee,36.702,-83.002,
+United States Penitentiary Lewisburg|PA,Union,40.987,-76.915,
+United States Penitentiary Lompoc|CA,Santa Barbara,34.678,-120.506,
+United States Penitentiary Marion|IL,Williamson,37.663,-88.984,
+United States Penitentiary Pollock|LA,Grant,31.470,-92.438,
+United States Penitentiary Terre Haute|IN,Vigo,39.408,-87.456,
+United States Penitentiary Thompson|IL,Carroll,41.973,-90.109,
+United States Penitentiary Tucson|AZ,Pima,32.083,-110.866,
+United States Penitentiary Yazoo City|MS,Yazoo,32.892,-90.444,
+United States Plant Introduction Station|FL,Miami-Dade,25.643,-80.293,
+United States Point|MN,Lake,48.102,-91.572,
+United States Pollution Control Heliport|UT,Tooele,40.673,-114.039,a
+United States Post Office and Courthouse Historic District|WV,Cabell,38.419,-82.443,p
+United States Postal Inspection Little Rock|AR,Pulaski,34.713,-92.198,
+United States Postal Service Building|DC,District of Columbia,38.893,-77.029,
+United States Postal Training Facility|MD,Montgomery,39.021,-77.186,
+United States Potash Company Refinery|NM,Eddy,32.313,-104.031,
+United States Powder Magazine|DC,District of Columbia,38.828,-77.025,x
+United States Prison Satellite Camp Leavenworth|KS,Leavenworth,39.332,-94.943,
+United States Property and Fiscal Office Heliport|MA,Middlesex,42.283,-71.366,a
+United States Public Health Science Indian Hospital Library|NM,McKinley,35.678,-108.151,
+United States Public Health Service Hospital|SC,Greenville,34.908,-82.367,hx;VA,Norfolk (city),36.902,-76.303,h
+United States Public Health Services Hospital|MD,Baltimore (city),39.325,-76.624,h
+United States Quarantine Station|CA,Los Angeles,33.722,-118.267,;NY,Richmond,40.612,-74.060,
+United States Reform School Farm|DC,District of Columbia,38.924,-76.952,sx
+United States Region II Social Security Administration Headquarters|NY,Queens,40.703,-73.801,
+United States Research Laboratory|DC,District of Columbia,38.938,-77.084,
+United States Reservation - Flat Top Experimental Forest|AL,Jefferson,33.642,-86.991,o
+United States Reservation Knolls Atomic Energy Plant|NY,Saratoga,43.041,-73.954,
+United States Reservation Pinellas Plant|FL,Pinellas,27.877,-82.755,
+United States School|PA,Potter,41.996,-77.817,s
+United States Secret Service|AR,Pulaski,34.748,-92.272,
+United States Secret Service Baltimore Office|MD,Baltimore (city),39.287,-76.615,
+United States Secret Service Salt Lake City|UT,Salt Lake,40.765,-111.893,
+United States Security Associates Fire and Emergency Services|NV,Nye,37.886,-116.763,
+United States Sheep Experiment Station|ID,Clark,44.284,-112.135,;MT,Beaverhead,44.567,-111.584,p
+United States Signal Service Building|DC,District of Columbia,38.898,-77.041,x
+United States Soldiers Home Library|DC,District of Columbia,38.943,-77.012,x
+United States Soldiers' and Airmen's Home National Cemetery|DC,District of Columbia,38.944,-77.009,g
+United States Steel Corporation|MI,Chippewa,46.494,-84.321,
+United States Steel Corporation Fairfield Works Fire Department|AL,Jefferson,33.481,-86.924,
+United States Steel Corportation|MI,Presque Isle,45.413,-83.788,
+United States Steel Emergency Services|PA,Bucks,40.182,-74.761,
+United States Steel Midwest Division Fire Department|IN,Porter,41.627,-87.173,
+United States Steel Mon Valley Works Fire and Rescue Department|PA,Allegheny,40.328,-79.904,
+United States Submarine World War II Veterans Memorial East|CT,New London,41.362,-72.084,p
+United States Sugar Cane Experimental Station|LA,Terrebonne,29.584,-90.729,
+United States Tax Court Building|DC,District of Columbia,38.895,-77.015,
+United States Tennessee Valley Authority Allen Fossil Plant|TN,Shelby,35.074,-90.149,
+United States Topographical Engineers Historical Marker|MI,Wayne,42.329,-83.042,p
+United States Treasury Mine|NM,Sierra,33.327,-107.715,n
+United States Tunnel|NM,Grant,32.825,-108.092,v
+United States Verterans Administration Medical Center|TX,Harris,29.700,-95.389,h
+United States Veterans Administration|CA,Los Angeles,34.058,-118.455,
+United States Veterans Administration Center|CA,Los Angeles,34.054,-118.446,
+United States Veterans Administration Hospital|MA,Plymouth,42.063,-71.054,h
+United States Veterans Administration Veterans Outreach Center|KY,Jefferson,38.231,-85.759,h
+United States Veterans Affairs Fire Department|NY,Steuben,42.349,-77.349,
+United States Veterans Hospital|CA,Los Angeles,34.326,-118.418,hx
+United States Veterans Medical Center|NE,Hall,40.943,-98.357,h
+United States War Veteran Colony Volunteer Fire Department|OK,Latimer,34.808,-95.309,
+United States Waterways Experiment Station|MS,Warren,32.300,-90.864,
+United States Weather Bureau Building|DC,District of Columbia,38.905,-77.052,;TX,Taylor,32.459,-99.739,
+United States Weather Bureau Station|CA,Los Angeles,34.744,-118.725,;OR,Umatilla,45.494,-118.401,;RI,Washington,41.179,-71.571,
+United States Weather Station|KY,Menifee,37.890,-83.579,;NC,Avery,36.095,-81.831,
+United States Windmill|NM,Roosevelt,33.812,-103.503,
+United States and Illinois|NM,Sierra,32.917,-107.724,n
+United Steam Fire Company Station 3|MD,Frederick,39.412,-77.411,
+United Synagogue|MN,Hennepin,44.948,-93.341,c
+United Synagogue of America|TX,Dallas,32.933,-96.839,c
+United Synagogue of America Building|NY,New York,40.740,-73.991,
+United Synagogue of Hoboken|NJ,Hudson,40.739,-74.033,c
+United Talmudical Academy|NY,Orange,41.339,-74.162,s
+United Talmudical Boys Academy|NY,Rockland,41.105,-74.047,s
+United Technical Center|WV,Harrison,39.311,-80.358,s
+United Technological Seminary of the Twin Cities|MN,Ramsey,45.058,-93.226,s
+United Technologies Center Maine Vocational Region 4|ME,Penobscot,44.821,-68.741,s
+United Technologies Hall|CT,Hartford,41.796,-72.718,
+United Technology Corporation Fire Department|CA,Santa Clara,37.234,-121.694,
+United Technology Corporation Heliport|CT,Hartford,41.766,-72.673,a
+United Telephone System Airstrip|OR,Hood River,45.713,-121.532,ax
+United Temple|VA,Poquoson (city),37.130,-76.392,c;VA,Surry,37.132,-77.021,cx
+United Temple Church|OK,Tulsa,36.196,-95.985,c
+United Temple Church of God in Christ|MI,Wayne,42.410,-83.170,c
+United Temple Free Will Baptist Church|IL,Cook,41.791,-87.625,c
+United Theatre|NY,Kings,40.694,-73.981,x
+United Theological Seminary|OH,Montgomery,39.778,-84.227,s
+United Tintic|UT,Juab,39.905,-112.094,n
+United Township High School|IL,Rock Island,41.515,-90.430,s
+United Tribes Technical College|ND,Burleigh,46.770,-100.759,s
+United Trinity Church|IA,Fremont,40.603,-95.652,c
+United University Church|CA,Los Angeles,34.023,-118.284,c
+United Valley Christian Academy|OR,Coos,43.190,-124.196,s
+United Valley Church|MN,Clearwater,47.737,-95.513,c
+United Verde Mine|AZ,Yavapai,34.750,-112.124,n;AZ,Yavapai,34.752,-112.121,n
+United Volunteer Fire Station 14|TN,Greene,36.333,-82.838,
+United Volunteer Fire and Rescue Station 135|PA,Allegheny,40.388,-79.805,
+United Warren Methodist Church|MD,Montgomery,39.165,-77.477,c
+United Way of Delaware Community Services Center|DE,New Castle,39.646,-75.716,
+United Way of Delaware Statewide Headquarters|DE,New Castle,39.743,-75.551,
+United Way of the Cross Church|MD,Wicomico,38.397,-75.613,c
+United We Stand Garden|NY,Bronx,40.805,-73.915,p
+United We Stand Missionary Baptist Church|TX,Dallas,32.807,-96.879,c
+United Weepah and Western Mines Corporation Mines|NV,Esmeralda,37.930,-117.560,n
+United Welders Incorporated|MI,Bay,43.615,-83.847,
+United Wesleyan Church|SC,Pickens,34.852,-82.645,c;VA,Fairfax,38.789,-77.130,c
+United Western Co-op Elevator|IA,Harrison,41.557,-95.883,;IA,Harrison,41.711,-96.024,;IA,Harrison,41.733,-95.704,
+United Western Mine|AZ,Mohave,35.034,-114.391,n;NM,McKinley,35.406,-107.841,n
+United Windmill|TX,Duval,27.503,-98.786,
+United With Christ|NY,Broome,42.140,-75.988,c
+United Zion Home Cemetery|PA,Lancaster,40.174,-76.306,g
+United by Faith Christian Church|MI,Isabella,43.520,-85.083,c
+United by Faith Lutheran Church|IL,Cook,41.716,-87.703,c
+United for Christ Evangelistic Movement|IL,Cook,41.768,-87.673,c
+United for Christ Missionary Baptist Church|IL,Cook,41.888,-87.756,c
+United for Success Academy|CA,Alameda,37.785,-122.217,s
+United in Christ Christian Foundation|CA,Sacramento,38.653,-121.438,c
+United in Christ Church|CA,Santa Clara,37.007,-121.566,c
+United in Christ Lutheran Cemetery|WI,Dane,43.271,-89.355,g
+United in Christ Lutheran Church|MI,Genesee,43.005,-83.717,c;MN,St. Louis,47.461,-92.537,c
+United of America Building|IL,Cook,41.886,-87.628,
+Uniterian-Universalist Fellowship Church|OK,Cleveland,35.211,-97.461,c
+Unites States Forest Service Hiawatha National Forest Rapid River Ranger Station|MI,Delta,45.926,-86.953,
+Unitia Cemetery|TN,Loudon,35.749,-84.175,g
+Unitia Methodist Church|TN,Loudon,35.747,-84.180,c
+Unitia Presbyterian Church|TN,Loudon,35.749,-84.175,c
+Unitia School|TN,Loudon,35.745,-84.205,sx
+Units 1-4 Bottom Ash Pond|OH,Washington,39.581,-81.673,l
+Units 1-4 Bottom Ash Pond Dam|OH,Washington,39.583,-81.675,d
+Unitus Plaza|OR,Multnomah,45.515,-122.680,
+Unity - Frost Prairie Rural Fire Department|AR,Ashley,33.113,-91.909,
+Unity Aerodrome|SC,Lancaster,34.805,-80.679,a
+Unity Area Ambulance|WI,Polk,45.531,-92.501,
+Unity Baptist Cemetery|OH,Monroe,39.643,-81.050,g
+Unity Baptist Church|AL,Cullman,34.161,-86.702,c;AL,Etowah,34.150,-86.026,c;AL,Fayette,33.793,-87.799,c;AL,Mobile,30.622,-88.127,c;AL,Tallapoosa,32.946,-85.989,c;AL,Tuscaloosa,33.173,-87.621,c;AR,Ashley,33.136,-91.895,c;AR,Clark,34.135,-93.109,c;AR,Greene,36.097,-90.488,c;AR,Hempstead,33.665,-93.596,c;DC,District of Columbia,38.925,-76.966,c;GA,Colquitt,31.185,-83.780,cx;GA,Heard,33.403,-85.181,c;GA,Houston,32.555,-83.638,c;GA,Richmond,33.465,-81.975,c;GA,Troup,33.030,-85.035,c;IL,Cook,41.866,-87.667,c;LA,Calcasieu,30.233,-93.201,c;MD,Howard,39.208,-76.706,c;MD,Howard,39.210,-76.731,c;MO,St. Louis,38.579,-90.404,c;MS,Attala,33.169,-89.731,c;MS,Forrest,31.303,-89.330,c;MS,Jackson,30.361,-88.526,c;MS,Jones,31.455,-89.286,c;MS,Marion,31.262,-89.848,c;MS,Washington,33.397,-91.025,c;NJ,Essex,40.767,-74.230,c;NV,Clark,36.171,-115.071,c;OH,Hamilton,39.135,-84.472,c;OH,Monroe,39.643,-81.051,c;OH,Montgomery,39.747,-84.239,c;OK,Oklahoma,35.486,-97.479,c;PA,Allegheny,40.398,-79.864,c;SC,Florence,34.129,-79.721,c;SC,Lancaster,34.547,-80.580,c;SC,Oconee,34.687,-83.250,c;SC,York,34.985,-81.429,c;TN,Shelby,35.105,-90.056,c;TX,Harris,29.787,-95.153,c;TX,Lubbock,33.591,-101.811,c;UT,Salt Lake,40.791,-111.925,c;VA,Petersburg (city),37.201,-77.389,c;VA,Prince George,37.246,-77.271,c;VA,Richmond (city),37.568,-77.475,c;WI,Milwaukee,43.062,-87.909,c
+Unity Baptist Church Graveyard|SC,Greenville,34.679,-82.257,g;SC,Oconee,34.687,-83.250,g;SC,Spartanburg,34.747,-81.958,g
+Unity Baptist Church of Anthony|FL,Marion,29.295,-82.121,c
+Unity Baptist Church of Stockbridge|GA,Henry,33.557,-84.237,c
+Unity Baptist Fellowship Church|IN,Marion,39.806,-86.102,c
+Unity Baptist Tabernacle|NY,Westchester,40.910,-73.833,c
+Unity Bible Baptist Church|MI,Berrien,42.101,-86.389,c
+Unity Brick Church Cemetery|OH,Columbiana,40.871,-80.573,g
+Unity Burial Ground|CT,Fairfield,41.236,-73.176,g
+Unity Catholic High School|IL,Cook,41.747,-87.618,s
+Unity Cemetery|AL,Coosa,33.005,-86.360,g;AL,DeKalb,34.587,-85.792,g;AL,Pickens,33.167,-88.060,g;AR,Clark,34.123,-93.105,g;GA,Bacon,31.672,-82.484,g;GA,Carroll,33.459,-85.294,g;GA,Floyd,34.169,-85.095,g;GA,Habersham,34.708,-83.525,g;GA,Heard,33.404,-85.181,g;GA,Lowndes,30.853,-83.111,g;IA,Johnson,41.619,-91.647,g;IL,Coles,39.467,-88.221,g;KY,Pendleton,38.748,-84.507,g;MN,Stearns,45.605,-94.973,g;MO,Audrain,39.104,-91.763,g;MO,Audrain,39.311,-91.738,g;MO,Scott,37.063,-89.496,g;MS,Amite,31.062,-90.891,g;MS,Attala,33.168,-89.731,g;MS,Lee,34.190,-88.597,g;MS,Lee,34.393,-88.569,g;MS,Lowndes,33.673,-88.328,g;MS,Pike,31.130,-90.540,g;NC,Edgecombe,35.947,-77.777,g;OH,Adams,38.892,-83.523,g;OH,Belmont,40.152,-80.972,g;OH,Brown,38.922,-83.947,g;OR,Baker,44.455,-118.240,g;PA,Lawrence,41.021,-80.186,g;PA,Mercer,41.203,-80.347,g;PA,Westmoreland,40.309,-79.419,g;TN,Bradley,35.175,-84.842,g;TN,Chester,35.506,-88.511,g;TN,Lawrence,35.278,-87.520,g;TN,Lincoln,35.245,-86.603,g;TN,Weakley,36.386,-88.671,g;TX,Johnson,32.493,-97.579,g
+Unity Center|TN,Davidson,36.132,-86.772,c;TX,Travis,30.355,-97.674,c
+Unity Center Church|IA,Linn,42.042,-91.734,c
+Unity Center of Muskogee Church|OK,Muskogee,35.753,-95.384,c
+Unity Center of Pittsburgh|PA,Allegheny,40.464,-79.943,c
+Unity Center of Practical Christianity|FL,Miami-Dade,25.705,-80.280,c;FL,Miami-Dade,25.877,-80.193,c
+Unity Center of Tacoma|WA,Pierce,47.239,-122.464,c
+Unity Center of Truth|IL,Cook,41.738,-87.564,c
+Unity Center of Tulsa|OK,Tulsa,36.136,-95.986,c
+Unity Chapel|IL,Coles,39.467,-88.221,c;MO,Caldwell,39.673,-93.831,cx;MO,St. Louis (city),38.691,-90.244,c;MS,Jones,31.477,-89.151,c;NC,Anson,34.985,-80.176,c;NC,Lincoln,35.500,-81.394,c;WI,Iowa,43.133,-90.061,c
+Unity Chapel of Light Church|CA,Santa Barbara,34.854,-120.417,c
+Unity Children University Daycare Center|WA,Pierce,47.202,-122.421,s
+Unity Children University III Daycare Center|WA,Pierce,47.202,-122.421,s
+Unity Christ Center|WI,Eau Claire,44.829,-91.534,c
+Unity Christ Church|CA,San Diego,33.165,-117.352,c;CA,San Luis Obispo,35.265,-120.635,c;MN,Hennepin,45.000,-93.331,c
+Unity Christ Church of Truth|AL,Mobile,30.643,-88.178,c
+Unity Christ Church of Wilmington|NC,New Hanover,34.226,-77.903,c
+Unity Christian Church|FL,Duval,30.370,-81.697,c;GA,Jackson,34.250,-83.606,c;MD,Baltimore (city),39.295,-76.641,c;MI,Genesee,42.952,-83.770,c;TN,Shelby,35.058,-90.039,c
+Unity Christian Church Cemetery|GA,Jackson,34.250,-83.606,g
+Unity Christian Church Disciples of Christ|FL,Lee,26.628,-81.841,c
+Unity Christian Fellowship Church|WI,Sheboygan,43.771,-87.713,c
+Unity Christian High School|IA,Sioux,43.003,-96.073,s;IL,Whiteside,41.869,-90.156,s;MI,Ottawa,42.873,-85.871,s
+Unity Church|AL,Autauga,32.602,-86.774,c;AL,Chilton,32.950,-86.707,c;AL,DeKalb,34.587,-85.794,c;AL,Fayette,33.563,-87.741,c;AL,Jefferson,33.468,-87.062,c;AL,Lowndes,32.325,-86.724,c;AL,Marion,34.251,-87.933,c;AL,St. Clair,33.611,-86.251,c;AL,Wilcox,31.881,-87.384,c;AR,Craighead,35.851,-90.825,c;AR,Howard,33.907,-93.847,c;AR,Pulaski,34.775,-92.376,c;AR,Scott,34.859,-94.288,c;AR,Sebastian,35.353,-94.395,c;AZ,Pima,32.275,-110.884,c;CA,Kern,35.623,-117.673,c;CA,Los Angeles,33.965,-118.210,c;CA,Los Angeles,34.095,-118.130,c;CA,Riverside,33.957,-117.392,c;CA,Riverside,34.017,-117.339,c;CO,Boulder,40.029,-105.265,c;CO,Mesa,39.099,-108.553,c;CT,Fairfield,41.156,-73.222,c;FL,Volusia,29.241,-81.040,c;FL,Washington,30.639,-85.872,c;GA,Bacon,31.672,-82.483,c;GA,Catoosa,34.985,-85.211,c;GA,Chattooga,34.429,-85.276,c;GA,Coweta,33.361,-84.822,c;GA,Floyd,34.169,-85.095,c;GA,Lowndes,30.854,-83.111,c;GA,Lowndes,30.872,-83.244,c;GA,Pickens,34.468,-84.609,c;GA,Seminole,31.061,-84.763,c;GA,Thomas,30.820,-83.784,c;IA,Johnson,41.625,-91.648,c;IA,Wayne,40.783,-93.500,c;ID,Cassia,42.494,-113.745,c;IL,Cook,41.893,-87.793,c;IL,Macon,39.838,-88.959,c;IN,Brown,39.302,-86.226,c;IN,Lake,41.572,-87.510,c;KY,Mercer,37.856,-84.835,c;KY,Muhlenberg,37.233,-87.314,c;KY,Pendleton,38.731,-84.487,c;LA,Jefferson,30.005,-90.174,c;MI,Muskegon,43.282,-86.223,c;MN,Olmsted,44.033,-92.479,c;MO,Nodaway,40.561,-94.764,cx;MO,Scott,37.063,-89.496,c;MS,Amite,31.066,-90.888,c;MS,Jefferson,31.799,-90.873,c;MS,Lawrence,31.387,-90.141,c;MS,Lee,34.190,-88.596,c;MS,Lee,34.206,-88.628,cx;MS,Lee,34.393,-88.569,c;MS,Montgomery,33.669,-89.585,c;MS,Pike,31.131,-90.541,c;MS,Tippah,34.807,-88.967,c;MS,Washington,33.341,-91.084,c;MS,Webster,33.650,-89.187,c;NC,Durham,36.010,-78.836,c;NC,Gaston,35.165,-81.299,c;NC,Johnston,35.280,-78.402,c;NC,Johnston,35.382,-78.486,c;NC,Lincoln,35.484,-80.984,c;NC,Union,34.866,-80.705,c;OH,Hamilton,39.102,-84.508,c;OH,Perry,39.792,-82.235,cx;OK,Hughes,35.160,-96.283,c;OK,McClain,34.914,-97.406,c;OK,Stephens,34.517,-97.969,c;PA,Mercer,41.203,-80.348,c;SC,Berkeley,33.414,-80.214,cx;SC,Greenville,34.678,-82.257,c;SC,Lancaster,34.812,-80.697,c;SC,Orangeburg,33.336,-80.372,c;SC,Orangeburg,33.383,-80.242,c;SC,Spartanburg,34.747,-81.958,c;SC,York,34.859,-81.369,cx;SD,Hutchinson,43.415,-97.620,c;TN,Bradley,35.175,-84.843,c;TN,Chester,35.505,-88.510,c;TN,Decatur,35.411,-88.157,c;TN,Giles,35.207,-86.921,c;TN,Knox,35.927,-84.165,c;TN,Lincoln,35.011,-86.669,c;TN,Lincoln,35.245,-86.603,cx;TN,McMinn,35.389,-84.572,cx;TN,Warren,35.747,-85.892,c;TN,Weakley,36.386,-88.670,c;TX,Bowie,33.442,-94.053,c;TX,Walker,30.580,-95.432,c;VA,Lunenburg,36.891,-78.191,c;VA,Patrick,36.584,-80.476,c;VA,Roanoke,37.330,-80.018,c;WA,Kitsap,47.799,-122.496,c;WV,Braxton,38.653,-80.947,c
+Unity Church Beginnings II Daycare Center|WA,King,47.620,-122.341,s
+Unity Church Cemetery|AL,Cherokee,34.277,-85.626,g;NC,Union,34.867,-80.704,g
+Unity Church Universal|MO,Jackson,39.103,-94.567,c
+Unity Church and Spiritual Center|NY,Onondaga,43.002,-76.151,c
+Unity Church for Positive Living|TN,Davidson,36.170,-86.666,c
+Unity Church in Green Valley|AZ,Pima,31.931,-110.991,c
+Unity Church in Lynnwood|WA,Snohomish,47.846,-122.270,c
+Unity Church in the Country|CA,San Diego,32.838,-116.777,c
+Unity Church of Ames|IA,Story,42.026,-93.613,c
+Unity Church of Anaheim|CA,Orange,33.829,-117.939,c
+Unity Church of Austin|TX,Travis,30.243,-97.778,c
+Unity Church of Beaverton|OR,Washington,45.483,-122.807,c
+Unity Church of Bellevue|WA,King,47.614,-122.122,c
+Unity Church of Bellingham|WA,Whatcom,48.785,-122.467,c
+Unity Church of Blue Water|MI,St. Clair,42.979,-82.445,c
+Unity Church of Bozeman|MT,Gallatin,45.658,-111.035,c
+Unity Church of Burlingame|CA,San Mateo,37.577,-122.346,c
+Unity Church of Central Brevard|FL,Brevard,28.441,-80.710,c
+Unity Church of Chicago|IL,Cook,41.906,-87.629,c
+Unity Church of Christianity|FL,Lee,26.638,-81.873,c;FL,Orange,28.604,-81.332,c;FL,Orange,28.614,-81.442,c;IL,Rock Island,41.466,-90.465,c;KS,Shawnee,39.051,-95.834,c;LA,East Baton Rouge,30.377,-91.018,c;NM,Bernalillo,35.155,-106.639,c;NY,Erie,42.918,-78.868,c;OH,Franklin,40.052,-82.989,c;OK,Tulsa,36.115,-95.938,c;TX,Dallas,32.829,-96.770,c;WI,Milwaukee,43.060,-87.887,c
+Unity Church of Crystal Lake|IL,McHenry,42.227,-88.289,c
+Unity Church of Daytona Beach|FL,Volusia,29.211,-81.029,c
+Unity Church of Denver|CO,Denver,39.663,-104.960,c
+Unity Church of Des Moines|IA,Polk,41.594,-93.660,c
+Unity Church of Escondido|CA,San Diego,33.112,-117.085,c
+Unity Church of Fort Pierce|FL,St. Lucie,27.449,-80.318,c
+Unity Church of Fresno|CA,Fresno,36.756,-119.809,c
+Unity Church of Gainesville|FL,Alachua,29.646,-82.326,c
+Unity Church of God|MA,Middlesex,42.401,-71.107,c;TN,Lawrence,35.278,-87.521,c
+Unity Church of God and Christ|IL,Cook,41.889,-87.748,c;NY,Erie,42.917,-78.854,c
+Unity Church of God in Christ|CO,Denver,39.753,-104.974,c;IL,Cook,41.768,-87.645,c;LA,Livingston,30.497,-90.865,c;OH,Summit,41.045,-81.564,c;OH,Summit,41.111,-81.515,c;TN,Shelby,35.042,-90.078,c
+Unity Church of Hartford|CT,Hartford,41.766,-72.722,c
+Unity Church of Hempstead|NY,Nassau,40.708,-73.624,c
+Unity Church of Inner Peace|MI,Marquette,46.553,-87.389,c
+Unity Church of Kenosha|WI,Kenosha,42.599,-87.821,c
+Unity Church of Kent|WA,King,47.381,-122.229,c
+Unity Church of Lawrence|KS,Douglas,38.968,-95.267,c
+Unity Church of Living Christianity|CA,San Diego,32.743,-116.968,c
+Unity Church of Manhattan|KS,Riley,39.191,-96.586,c
+Unity Church of Melbourne|FL,Brevard,28.132,-80.675,c
+Unity Church of Merced|CA,Merced,37.309,-120.476,c
+Unity Church of Mesa|AZ,Maricopa,33.394,-111.773,c
+Unity Church of Missoula|MT,Missoula,46.808,-114.029,c
+Unity Church of Mohave Valley|AZ,Mohave,35.092,-114.596,c
+Unity Church of Monterey|CA,Monterey,36.597,-121.901,c
+Unity Church of Muskegon|MI,Muskegon,43.216,-86.286,c
+Unity Church of Oak Park|IL,Cook,41.893,-87.793,c
+Unity Church of Ocala|FL,Marion,29.104,-82.036,c
+Unity Church of Omaha|NE,Douglas,41.263,-96.058,c
+Unity Church of Our Lord|NY,Suffolk,40.854,-72.967,c
+Unity Church of Overland Park|KS,Johnson,38.942,-94.687,c
+Unity Church of Palm Harbor|FL,Pinellas,28.068,-82.751,c
+Unity Church of Peace|MI,Kent,42.949,-85.517,c;MO,St. Louis,38.542,-90.281,c
+Unity Church of Peoria|IL,Peoria,40.726,-89.607,c
+Unity Church of Pompano Beach|FL,Broward,26.143,-80.184,c
+Unity Church of Port Townsend|WA,Jefferson,48.114,-122.763,c
+Unity Church of Portland|OR,Multnomah,45.519,-122.616,c
+Unity Church of Positive Thinking|MS,Hinds,32.379,-90.165,c
+Unity Church of Practical|OK,Oklahoma,35.514,-97.614,c
+Unity Church of Practical Christianity|AR,Jefferson,34.214,-92.011,c
+Unity Church of Prescott|AZ,Yavapai,34.540,-112.459,c
+Unity Church of Quincy|IL,Adams,39.919,-91.401,c
+Unity Church of Reading|PA,Berks,40.404,-75.919,c
+Unity Church of Richmond|CA,Contra Costa,37.936,-122.342,c
+Unity Church of Rochester|MI,Oakland,42.674,-83.144,c
+Unity Church of San Antonio|TX,Bexar,29.510,-98.467,c
+Unity Church of San Gabriel|CA,Los Angeles,34.098,-118.093,c
+Unity Church of Santa Barbara|CA,Santa Barbara,34.430,-119.707,c
+Unity Church of Savannah|GA,Chatham,32.033,-81.064,c
+Unity Church of Sedona|AZ,Yavapai,34.861,-111.812,c
+Unity Church of Stockton|CA,San Joaquin,37.961,-121.295,c
+Unity Church of Sun City|AZ,Maricopa,33.597,-112.279,c
+Unity Church of Tacoma|WA,Pierce,47.239,-122.464,c
+Unity Church of Today|FL,Hillsborough,28.099,-82.451,c;NE,Douglas,41.294,-96.074,c;WA,Skagit,48.421,-122.344,c
+Unity Church of Truth|MT,Cascade,47.491,-111.278,c
+Unity Church of Vermont|VT,Chittenden,44.463,-73.119,c
+Unity Church of Vero Beach|FL,Indian River,27.619,-80.429,c
+Unity Church of the Desert|NV,Clark,36.133,-115.279,c
+Unity Church of the Foothills|CA,Los Angeles,34.087,-117.913,c
+Unity Church of the Good Word|FL,Duval,30.313,-81.679,c
+Unity Church on the Space Coast|FL,Brevard,28.609,-80.826,c
+Unity College|ME,Waldo,44.604,-69.331,s
+Unity Community Hall|OR,Baker,44.438,-118.183,
+Unity Covered Bridge|OR,Lane,43.945,-122.776,r
+Unity Cumberland Presbyterian Church|KY,Marshall,36.772,-88.206,c
+Unity Daily Word Church|CA,San Diego,32.743,-117.085,c
+Unity Dam|OR,Baker,44.504,-118.180,d
+Unity District Library|MI,Tuscola,43.449,-83.697,
+Unity Drive School|NY,Suffolk,40.866,-73.083,s
+Unity Elementary School|GA,Meriwether,33.222,-84.749,s;GA,Troup,33.031,-85.041,s;IL,Massac,37.159,-88.618,s;ME,Waldo,44.612,-69.339,s;NH,Sullivan,43.295,-72.263,s;OH,Columbiana,40.865,-80.561,s;WI,Marathon,44.849,-90.313,s;WI,Polk,45.485,-92.466,s
+Unity Evangelical Church|WI,Milwaukee,42.988,-87.896,c
+Unity Evangelical Lutheran Church|PA,Allegheny,40.453,-79.886,c
+Unity FWB Church|NC,Pitt,35.575,-77.418,c
+Unity Faith Church|GA,Crisp,31.890,-83.805,c
+Unity Faith Temple of Christ|TN,Shelby,35.122,-90.041,c
+Unity Fellowship Baptist Church|IL,Cook,41.886,-87.745,c
+Unity Fellowship Christian Church|NC,Bladen,34.524,-78.591,c
+Unity Fellowship Church|CA,San Diego,32.750,-117.120,c
+Unity Fellowship Church of God in Christ|MI,Wayne,42.358,-83.213,c
+Unity Fellowship Church of Riverside|CA,Riverside,33.982,-117.349,c
+Unity Fire Department|ME,Waldo,44.615,-69.324,
+Unity Fire Department - Lancaster County Station 19|SC,Lancaster,34.795,-80.701,
+Unity First Church|OH,Lucas,41.683,-83.624,c
+Unity Forest State Park|OR,Baker,44.371,-118.113,p
+Unity Free Will Baptist Church|NC,Lenoir,35.110,-77.716,c
+Unity Freedom Baptist Church|NJ,Essex,40.731,-74.214,c
+Unity Freewill Baptist Church|AL,Cullman,34.297,-86.798,c
+Unity Gardens|NY,New York,40.809,-73.943,p
+Unity Grange|OH,Tuscarawas,40.565,-81.433,
+Unity Grove Baptist Church|GA,Henry,33.376,-84.078,c
+Unity Grove Cemetery|AL,Fayette,33.564,-87.741,g;AL,Pickens,33.471,-87.995,g
+Unity Grove Christian Methodist Episcopal Church|AL,Pickens,33.471,-87.995,c
+Unity Grove Church|NC,Moore,35.382,-79.554,c
+Unity Grove Elementary School|GA,Henry,33.374,-84.075,s
+Unity Grove Lower Cemetery|AL,Pickens,33.480,-87.976,g
+Unity Grove Methodist Church|AL,Pickens,33.480,-87.976,c
+Unity Grove Upper Cemetery|AL,Pickens,33.482,-87.974,g
+Unity Hall School|OH,Guernsey,39.986,-81.657,sx
+Unity Health - Specialty Care Advanced Care Hospital|AR,White,35.234,-91.731,h
+Unity Health White County Medical Center|AR,White,35.252,-91.697,h
+Unity High School|AZ,Maricopa,33.626,-112.128,s;IL,Adams,40.089,-91.291,s;IL,Champaign,39.994,-88.249,s;MN,St. Louis,46.789,-92.101,s;NC,Iredell,35.776,-80.860,s;WI,Polk,45.485,-92.466,s
+Unity Hill Baptist Church|AL,Cherokee,34.107,-85.580,c
+Unity Hill Missionary Baptist Church|TX,Travis,30.279,-97.705,c
+Unity Hill United Church|CT,Fairfield,41.234,-73.177,c
+Unity Hospital|CA,San Francisco,37.785,-122.439,h;IA,Muscatine,41.439,-91.076,s;MN,Anoka,45.106,-93.257,h;NY,Kings,40.671,-73.927,h;NY,Monroe,43.193,-77.705,h
+Unity House|MA,Hampshire,42.320,-72.636,
+Unity Island|NY,Erie,42.924,-78.903,i
+Unity Junction|PA,Allegheny,40.498,-79.786,
+Unity Junior High School|IL,Champaign,39.989,-88.254,s
+Unity Lake|FL,Lake,28.876,-81.878,l
+Unity Lake Number 1 Dam|MO,Jackson,38.948,-94.397,d
+Unity Lake Number 2 Dam|MO,Jackson,38.960,-94.397,d
+Unity Lake Number One|MO,Jackson,38.948,-94.394,l
+Unity Lake Number Two|MO,Jackson,38.958,-94.393,l
+Unity Lake State Recreation Site|OR,Baker,44.499,-118.187,p
+Unity Lake State Recreation Site Boat Ramp|OR,Baker,44.502,-118.184,
+Unity Landmark Church|AR,Saline,34.723,-92.768,c
+Unity Living Center|NY,Monroe,43.149,-77.637,
+Unity Lutheran Cemetery|SD,Hutchinson,43.415,-97.620,g
+Unity Lutheran Church|IA,Polk,41.606,-93.552,c;IL,Cook,41.981,-87.661,c;OH,Cuyahoga,41.432,-81.713,c;VA,Norfolk (city),36.856,-76.255,c
+Unity Lutheran Church of Bel-Nor|MO,St. Louis,38.708,-90.319,c
+Unity Medical Center|ND,Walsh,48.411,-97.414,h;TN,Coffee,35.497,-86.078,h
+Unity Memorial Church of God in Christ|CA,San Joaquin,37.940,-121.283,c
+Unity Methodist Church|GA,Troup,33.029,-85.036,c;MD,Dorchester,38.635,-75.865,cx;NC,Duplin,35.012,-78.004,c;SC,Union,34.703,-81.620,c
+Unity Middle School|WI,Polk,45.485,-92.466,s
+Unity Mine|CA,Trinity,40.862,-122.769,n;ID,Idaho,45.258,-115.683,n;IL,Jo Daviess,42.502,-90.411,n
+Unity Missionary Baptist Church|AL,Cherokee,34.275,-85.624,c;AL,Etowah,34.006,-86.021,c;AR,Jefferson,34.213,-92.016,c;AR,Pulaski,34.741,-92.342,c;AR,Sebastian,35.338,-94.419,c;CA,Santa Clara,37.370,-122.058,c;IL,Cook,41.883,-87.698,c;IL,Massac,37.128,-88.631,c;KS,Sedgwick,37.653,-97.289,c;MI,Calhoun,42.309,-85.196,c;MI,Van Buren,42.248,-85.899,c;TN,Davidson,36.214,-86.841,c;TX,Bowie,33.439,-94.072,c;TX,Coryell,31.132,-97.901,c;TX,El Paso,31.868,-106.435,c;TX,Gregg,32.511,-94.726,c;TX,Harris,29.832,-95.319,c;TX,Wichita,33.938,-98.547,c
+Unity Mountain|NH,Sullivan,43.328,-72.271,m
+Unity North Atlanta Church|GA,Cobb,34.053,-84.449,c
+Unity North Church|MN,Anoka,45.172,-93.269,c
+Unity Outreach Church of God in Christ|CA,Sacramento,38.505,-121.458,c
+Unity Park|CA,San Bernardino,34.059,-117.643,p;FL,Pinellas,27.776,-82.650,p;GA,Coffee,31.504,-82.858,p;GA,Troup,33.027,-85.035,p;IL,Cook,41.929,-87.713,p;MI,Saginaw,43.447,-83.916,p;MN,Isanti,45.494,-93.249,p;NE,Douglas,41.218,-95.940,p;NY,Bronx,40.831,-73.907,p;WI,Marathon,44.836,-90.311,p
+Unity Physician Clinic|IA,Muscatine,41.433,-91.054,h
+Unity Point Elementary School|IL,Jackson,37.671,-89.229,s
+Unity Point Health - Marshalltown Hospital|IA,Marshall,42.049,-92.906,h
+Unity Point Health - Methodist Hospital|IL,Peoria,40.701,-89.595,h
+Unity Point Health Finley Hospital|IA,Dubuque,42.496,-90.686,h
+Unity Pond|ME,Waldo,44.646,-69.330,l
+Unity Presbyterian Cemetery|OH,Perry,39.792,-82.235,g
+Unity Presbyterian Church|AL,Coosa,33.006,-86.359,c
+Unity Presbyterian Church Cemetery|PA,Allegheny,40.492,-79.784,g;VA,Patrick,36.585,-80.476,g
+Unity Progressive Missionary Church|LA,Tangipahoa,30.491,-90.475,c
+Unity Ranger Station|OR,Baker,44.435,-118.187,
+Unity Reformed Church|MI,Kent,42.633,-85.634,c;MI,Muskegon,43.158,-86.282,c
+Unity Reservoir|OR,Baker,44.507,-118.200,l;PA,Westmoreland,40.281,-79.498,l
+Unity Sanctuary Church of the Lord Jesus Christ|VA,Richmond (city),37.541,-77.416,c
+Unity School|AL,Jackson,34.759,-86.077,sx;GA,Catoosa,34.985,-85.211,s;GA,Floyd,34.166,-85.090,sx;GA,Heard,33.404,-85.182,sx;GA,Jackson,34.250,-83.607,sx;IA,Clinton,41.826,-90.587,sx;KY,Marshall,36.765,-88.212,s;MI,Kent,42.936,-85.338,s;MO,Jasper,37.304,-94.107,sx;MO,Nodaway,40.557,-94.773,sx;MO,St. Francois,37.760,-90.365,sx;MO,Ste. Genevieve,37.692,-90.205,s;MS,Attala,33.246,-89.393,sx;MS,Lafayette,34.276,-89.316,s;MT,Garfield,46.940,-107.458,sx;MT,Meagher,46.454,-111.034,sx;PA,Fayette,40.025,-79.737,s;SC,Lancaster,34.790,-80.713,sx;SC,Lancaster,34.797,-80.700,sx;SC,Orangeburg,33.337,-80.372,sx;SC,York,34.869,-81.374,sx;TN,Benton,35.874,-88.197,sx;TN,Cocke,36.008,-83.140,sx;TN,Decatur,35.410,-88.156,sx;TN,Henderson,35.663,-88.544,s;VA,Lunenburg,36.902,-78.154,sx;VA,Pittsylvania,36.685,-79.571,sx;WI,Fond du Lac,43.697,-88.547,sx;WV,Mercer,37.427,-81.041,sx
+Unity Service Ambulance|NJ,Gloucester,39.691,-75.269,
+Unity South Church|MN,Hennepin,44.859,-93.277,c
+Unity Southeast Church|MO,Jackson,39.007,-94.547,c
+Unity Southern Baptist Church|CA,San Joaquin,37.986,-121.325,c;MO,Washington,37.903,-90.694,c
+Unity Southern Methodist Church|FL,Madison,30.546,-83.368,c
+Unity Spirit Missionary Baptist Church|TX,Harris,29.900,-95.415,c
+Unity Spiritual Center Church|MS,Harrison,30.366,-89.153,c
+Unity Spiritual Church of the Seven Pillars of Truth|OH,Hamilton,39.229,-84.464,c
+Unity Springs Church|MS,Kemper,32.732,-88.855,c
+Unity Tabernacle|GA,Tift,31.421,-83.540,c
+Unity Tabernacle Church|IL,Cook,41.775,-87.664,c
+Unity Temple|IL,Cook,41.888,-87.799,c;IL,Cook,41.901,-87.636,c;IN,Lake,41.596,-87.335,c;LA,Orleans,29.927,-90.095,c;OH,Butler,39.402,-84.569,c;OH,Hamilton,39.142,-84.500,c
+Unity Temple Church of God|MI,Berrien,42.122,-86.421,c
+Unity Temple of Deliverance|FL,Levy,29.364,-82.439,c
+Unity Temple of Practical Christianity|CO,Denver,39.741,-104.964,c
+Unity Temple of Santa Cruz|CA,Santa Cruz,36.973,-122.019,c
+Unity Temple on the Plaza Church|MO,Jackson,39.042,-94.595,c
+Unity Tower|MO,Jackson,38.948,-94.408,
+Unity Trail|MN,Faribault,43.657,-94.110,t
+Unity Truth Center|MT,Park,45.660,-110.564,c
+Unity Truth Center Church|IL,Cook,41.807,-87.613,c
+Unity Tunnel|CO,San Juan,37.801,-107.619,n;NM,Socorro,34.055,-107.196,n
+Unity Unitarian Church|MN,Ramsey,44.943,-93.131,c
+Unity United Methodist Church|MO,St. Louis,38.603,-90.356,c
+Unity United Primitive Baptist Church|KY,Jefferson,38.232,-85.805,c
+Unity Valley Church|CA,Riverside,33.749,-116.968,c
+Unity Volunteer Ambulance Corps|ME,Waldo,44.613,-69.351,
+Unity Volunteer Fire Department|NH,Sullivan,43.293,-72.259,;OR,Baker,44.438,-118.183,
+Unity Volunteer Fire Department Station 233|PA,Allegheny,40.491,-79.770,
+Unity Wastewater Treatment Lagoon|OR,Baker,44.453,-118.187,
+Unity Way Church|CA,San Diego,33.185,-117.247,c
+Unity World Healing Center|OR,Clackamas,45.419,-122.667,c
+Unity and Charity Church|AL,Monroe,31.401,-87.306,c
+Unity in Bakersfield Church|CA,Kern,35.373,-119.025,c
+Unity in Christ Outreach Church|AL,Conecuh,31.432,-86.952,c
+Unity in God Missionary Baptist Church|TX,Harris,29.688,-95.370,c
+Unity in Huntington Church|NY,Suffolk,40.868,-73.439,c
+Unity in the Olympics Church|WA,Clallam,48.107,-123.375,c
+Unity in the Seven Hills Church|VA,Lynchburg (city),37.384,-79.186,c
+Unity of Ann Arbor Church|MI,Washtenaw,42.222,-83.679,c
+Unity of Bay City Church|MI,Bay,43.597,-83.873,c
+Unity of Faith Christian Church|NY,Albany,42.664,-73.846,c
+Unity of Faith Church|MI,Genesee,42.991,-83.693,c
+Unity of God Church|GA,Carroll,33.459,-85.295,c
+Unity of Greater Lansing Church|MI,Ingham,42.736,-84.526,c
+Unity of Greater Portland Church|ME,Cumberland,43.670,-70.302,c
+Unity of Kalamazoo Church|MI,Kalamazoo,42.261,-85.600,c
+Unity of Lima Center|OH,Allen,40.745,-84.129,c
+Unity of Louisville Church|KY,Jefferson,38.177,-85.774,c
+Unity of Love Baptist Church|IL,Cook,41.802,-87.645,c
+Unity of Love Church|IL,Cook,41.893,-87.767,c
+Unity of Love Missionary Baptist Church|IL,Cook,41.786,-87.645,c
+Unity of Love Outreach|LA,East Feliciana,30.868,-91.018,c
+Unity of Naples Church|FL,Collier,26.181,-81.793,c
+Unity of Ocala Church|FL,Marion,29.196,-82.122,c
+Unity of Richmond Church|VA,Richmond (city),37.546,-77.482,c
+Unity of Saint Cloud Church|MN,Benton,45.563,-94.152,c
+Unity of Tallahassee|FL,Leon,30.490,-84.337,c
+Unity of Tucson School|AZ,Pima,32.275,-110.884,s
+Unity of the Prairie Church|KS,Johnson,38.874,-94.793,c
+Unity of the Valley Church|MN,Scott,44.778,-93.330,c
+Unity-Christs Church|MA,Norfolk,42.342,-71.110,c
+UnityPoint Health - Meriter|WI,Dane,43.065,-89.401,h
+UnityPoint Health - Trinity Muscatine|IA,Muscatine,41.433,-91.055,h
+UnityPoint Health Keokuk Hospital|IA,Lee,40.407,-91.387,h
+Unityville Cemetery|SD,McCook,43.818,-97.469,g
+Unityville Volunteer Fire Company Station 32|PA,Lycoming,41.233,-76.515,

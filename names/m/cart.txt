@@ -1,0 +1,554 @@
+Car Top Butte|NM,Union,36.220,-103.395,m
+Cart Ambulance|MN,Hennepin,44.950,-93.272,
+Cart Cabin Tank|AZ,Coconino,34.526,-111.352,l
+Cart Creek Bridge|UT,Daggett,40.910,-109.435,r
+Cart Hill|UT,Cache,41.597,-111.969,m
+Cart Island|GA,Clinch,30.781,-82.694,i
+Cart Island Swamp|GA,Clinch,30.776,-82.693,q
+Carta Valley Cemetery|TX,Edwards,29.810,-100.687,g
+Cartagena Plaza|FL,Miami-Dade,25.705,-80.262,p
+Cartan Athletic Fields|CA,San Mateo,37.458,-122.195,p
+Cartaret Junior School|NJ,Essex,40.786,-74.256,s
+Cartaret Senior School|NJ,Essex,40.777,-74.261,s
+Cartecay Camp Ground|GA,Gilmer,34.635,-84.388,x
+Cartecay Church|GA,Gilmer,34.645,-84.390,c
+Cartecay Mountain|GA,Gilmer,34.686,-84.321,m
+Cartecay River Watershed Dam Number Seven|GA,Gilmer,34.625,-84.233,d
+Cartecay River Watershed Structure Number Five Dam|GA,Gilmer,34.667,-84.287,d
+Cartecay River Watershed Structure Number Six Dam|GA,Gilmer,34.638,-84.255,d
+Cartecay United Methodist Church Cemetery|GA,Gilmer,34.644,-84.389,g
+Cartecay Watershed Dam Number 10|GA,Gilmer,34.635,-84.367,d
+Cartecay Watershed Dam Number Eight|GA,Gilmer,34.628,-84.313,d
+Cartecay Watershed Dam Number One|GA,Gilmer,34.678,-84.338,d
+Cartecay Watershed Dam Number Three|GA,Gilmer,34.672,-84.317,d
+Cartee Lake|GA,Candler,32.466,-82.076,l
+Cartee Lake Dam|GA,Candler,32.464,-82.075,d
+Cartee School|MO,St. Francois,37.702,-90.445,s
+Carter|IA,Iowa,41.540,-92.046,x;MT,Chouteau,47.781,-110.956,;MT,Mineral,47.268,-114.936,x;NE,Harlan,40.194,-99.535,x;NM,Colfax,36.174,-103.621,;OR,Lane,43.907,-122.733,x
+Carter - Ellis Cemetery|IL,Moultrie,39.538,-88.645,g
+Carter - Powell Cemetery|MS,Amite,31.171,-90.552,g
+Carter 1 Dam|OK,Carter,34.215,-97.109,d
+Carter 1 Reservoir|OK,Carter,34.215,-97.109,l
+Carter Airport|FL,Orange,28.618,-81.509,a;WI,Brown,44.642,-88.213,a
+Carter Avenue Church of Christ|CA,Santa Clara,37.251,-121.909,c
+Carter Barron Amphitheater|DC,District of Columbia,38.950,-77.041,
+Carter Branch Cemetery|MS,Tishomingo,34.667,-88.137,g
+Carter Branch School|MS,Tishomingo,34.669,-88.154,sx;MS,Tishomingo,34.670,-88.154,s
+Carter Bridge|MT,Park,45.597,-110.567,r
+Carter Bridge Gravel Pit|OR,Clackamas,45.160,-122.180,n
+Carter Bridge Recreation Site|OR,Clackamas,45.168,-122.160,
+Carter Brook Camp|ME,Aroostook,47.144,-68.746,
+Carter Burial Plot|IA,Des Moines,40.761,-91.247,g
+Carter C Raymond Junior High School|LA,Rapides,31.094,-92.403,s
+Carter Cabin|CA,Siskiyou,41.027,-122.934,
+Carter Camp|IL,Fayette,39.153,-88.847,p;PA,Potter,41.628,-77.715,;TX,Winkler,31.930,-103.065,
+Carter Canyon Number Thirty four Trail|AZ,Graham,32.765,-109.981,t
+Carter Canyon Ranch|NE,Scotts Bluff,41.765,-103.817,
+Carter Canyon School|NE,Scotts Bluff,41.784,-103.792,s
+Carter Caves State Resort Park|KY,Carter,38.372,-83.119,p
+Carter Cemetery|AL,Autauga,32.623,-86.630,g;AL,Autauga,32.630,-86.739,g;AL,Colbert,34.788,-87.499,g;AL,Covington,31.438,-86.407,g;AL,Geneva,31.060,-85.853,g;AL,Lamar,34.024,-88.181,g;AL,Limestone,34.856,-86.795,g;AL,Marion,34.103,-88.063,g;AL,Pike,31.959,-86.148,g;AL,Washington,31.565,-88.412,g;AR,Ashley,33.170,-91.837,g;AR,Benton,36.333,-93.907,gx;AR,Clark,34.123,-93.168,g;AR,Cleveland,33.719,-92.112,g;AR,Faulkner,35.110,-92.304,g;AR,Jackson,35.599,-91.064,g;AR,Sebastian,35.261,-94.121,g;AR,White,35.382,-91.495,g;AR,Yell,34.965,-93.245,g;CA,Tehama,39.964,-121.995,g;FL,Levy,29.453,-82.784,g;FL,Marion,29.229,-82.234,g;GA,Appling,31.677,-82.336,g;GA,Appling,31.856,-82.342,g;GA,Echols,30.710,-83.116,g;GA,Echols,30.753,-83.062,g;GA,Jeff Davis,31.899,-82.437,g;GA,Talbot,32.700,-84.614,g;GA,Towns,34.929,-83.727,g;GA,Troup,32.928,-84.917,g;GA,Ware,31.043,-82.409,g;GA,Washington,32.820,-82.920,g;IA,Des Moines,40.926,-91.312,g;IL,Greene,39.265,-90.403,g;IL,LaSalle,41.598,-88.898,g;IL,Mason,40.168,-89.926,g;IN,Bartholomew,39.244,-85.941,g;IN,Clay,39.570,-87.196,g;IN,Porter,41.535,-86.984,g;IN,Steuben,41.558,-84.969,g;KY,Bath,38.112,-83.805,g;KY,Carter,38.341,-82.900,g;KY,Christian,36.740,-87.627,g;KY,Elliott,38.105,-83.183,g;KY,Graves,36.554,-88.513,g;KY,Jessamine,37.786,-84.539,g;KY,Knox,36.860,-84.048,g;KY,Lawrence,38.062,-82.762,g;KY,McCreary,36.741,-84.499,g;KY,Nicholas,38.223,-83.954,g;LA,Beauregard,30.408,-93.660,g;LA,Caddo,32.413,-93.771,g;LA,Claiborne,32.744,-93.213,g;LA,Morehouse,32.719,-91.877,g;LA,Union,32.648,-92.259,g;LA,Washington,30.927,-90.254,g;ME,Waldo,44.418,-69.337,g;MO,Gentry,40.308,-94.263,g;MO,Hickory,37.868,-93.367,gx;MO,Lincoln,38.904,-90.932,g;MO,Wright,37.235,-92.425,g;MS,Adams,31.422,-91.239,g;MS,George,30.735,-88.617,g;MS,Hinds,32.244,-90.433,g;MS,Jackson,30.535,-88.668,g;MS,Jackson,30.701,-88.756,g;MS,Jefferson Davis,31.458,-89.785,g;MS,Prentiss,34.682,-88.414,g;MT,Chouteau,47.786,-110.961,g;NC,Madison,35.831,-82.503,g;NC,Sampson,34.846,-78.179,g;NY,Steuben,42.238,-77.610,g;OH,Athens,39.374,-82.208,g;OK,Beckham,35.232,-99.518,g;OK,Texas,36.744,-101.399,g;PA,Delaware,39.848,-75.400,g;SC,Aiken,33.547,-81.858,g;SC,Bamberg,33.133,-80.926,g;SC,Florence,33.865,-79.608,g;SC,Horry,33.993,-78.855,g;TN,Anderson,36.022,-84.322,g;TN,Cannon,35.831,-86.139,g;TN,Carroll,36.045,-88.436,g;TN,Carter,36.354,-82.204,g;TN,Crockett,35.850,-89.312,g;TN,Dyer,36.016,-89.433,g;TN,Fayette,35.280,-89.452,g;TN,Franklin,35.204,-86.025,g;TN,Giles,35.271,-87.170,g;TN,Greene,36.301,-82.871,g;TN,Hardin,35.373,-88.241,g;TN,Hawkins,36.518,-82.957,g;TN,Henry,36.170,-88.176,g;TN,Henry,36.173,-88.448,g;TN,Henry,36.203,-88.268,g;TN,Henry,36.228,-88.278,g;TN,Henry,36.233,-88.366,g;TN,Humphreys,36.211,-87.885,g;TN,Humphreys,36.213,-87.874,g;TN,Jackson,36.248,-85.684,g;TN,Jefferson,36.048,-83.522,g;TN,Jefferson,36.143,-83.336,g;TN,Knox,35.968,-83.999,g;TN,Knox,36.056,-83.707,g;TN,Knox,36.063,-83.759,g;TN,Lauderdale,35.824,-89.448,g;TN,Lincoln,35.083,-86.449,g;TN,Loudon,35.676,-84.456,g;TN,McNairy,35.066,-88.400,g;TN,Monroe,35.395,-84.266,g;TN,Roane,35.900,-84.611,g;TN,Robertson,36.441,-86.682,g;TN,Robertson,36.451,-86.679,g;TN,Rutherford,35.930,-86.582,g;TN,Rutherford,35.983,-86.345,g;TN,Sumner,36.578,-86.230,g;TN,Washington,36.317,-82.482,g;TN,White,36.000,-85.573,g;TN,Williamson,35.785,-86.963,g;TN,Williamson,35.951,-86.983,g;TX,Grimes,30.846,-95.874,g;TX,Hunt,32.903,-96.020,g;TX,San Jacinto,30.671,-95.220,g;TX,Tyler,31.005,-94.334,g;TX,Van Zandt,32.477,-95.811,g;VA,Accomack,37.934,-75.356,g;VA,Alleghany,37.667,-80.212,g;VA,Carroll,36.693,-80.868,g;VA,Fauquier,38.835,-77.916,g;VA,Franklin,36.896,-80.021,g;VA,Franklin,36.917,-80.031,g;VA,Franklin,36.931,-80.040,g;VA,Franklin,36.972,-79.665,g;VA,Pittsylvania,36.924,-79.611,g;VA,Russell,36.879,-82.163,g;VA,Russell,36.911,-82.222,g;VA,Scott,36.651,-82.955,g;VA,Scott,36.659,-82.847,g;VA,Scott,36.671,-82.592,g;VA,Scott,36.680,-82.691,g;VA,Scott,36.691,-82.692,g;VA,Scott,36.693,-82.730,g;VA,Scott,36.702,-82.775,g;VA,Scott,36.706,-82.818,g;VA,Scott,36.728,-82.698,g;VA,Scott,36.740,-82.690,g;VA,Scott,36.741,-82.649,g;VA,Scott,36.749,-82.619,g;VA,Scott,36.755,-82.662,g;VA,Scott,36.808,-82.615,g;VA,Tazewell,37.208,-81.393,g;VA,Wise,36.901,-82.511,g;VA,Wise,36.981,-82.611,g;VT,Addison,44.188,-73.180,g;WI,Vernon,43.447,-90.767,g;WY,Uinta,41.317,-110.390,g
+Carter Chapel|AL,Jackson,34.601,-85.937,cx;GA,Bacon,31.543,-82.263,c;GA,Lanier,30.972,-83.072,c;LA,Bienville,32.410,-93.332,c;TN,Carroll,35.925,-88.574,c;TN,DeKalb,36.099,-85.807,c;TN,Fayette,35.277,-89.453,c;TN,Greene,36.245,-82.923,c;VA,Scott,36.806,-82.612,c
+Carter Chapel Baptist Church|TX,Cherokee,31.969,-95.275,c
+Carter Chapel Cemetery|VA,Scott,36.807,-82.612,g
+Carter Chapel Christian Methodist Episcopal Church|IN,Lake,41.586,-87.342,c;PA,Allegheny,40.453,-80.020,c
+Carter Chapel Church|TX,Ector,31.843,-102.357,c;TX,Jefferson,29.867,-93.945,c;TX,Potter,35.213,-101.840,c
+Carter Chapel Methodist Church|TX,Lubbock,33.604,-101.818,c;TX,Potter,35.213,-101.841,c
+Carter Chapel Primitive Baptist Church|TX,Potter,35.225,-101.851,c
+Carter Christian Methodist Episcopal Temple|AL,Fayette,33.684,-87.835,c
+Carter Church|MI,Benzie,44.622,-85.928,c;MS,Prentiss,34.679,-88.414,c;OK,Cherokee,35.790,-94.926,c;OK,Craig,36.700,-95.036,c
+Carter City Park|MT,Chouteau,47.781,-110.956,p
+Carter City Volunteer Fire Department|KY,Carter,38.429,-83.124,
+Carter Community Park|TN,Knox,36.019,-83.714,p
+Carter Corners|MI,Benzie,44.623,-85.937,;PA,Susquehanna,41.697,-76.078,
+Carter Country Club|NH,Grafton,43.635,-72.278,
+Carter County Courthouse|MT,Carter,45.888,-104.549,;TN,Carter,36.349,-82.211,
+Carter County Emergency Ambulance Service District|KY,Carter,38.331,-82.937,
+Carter County Fairgrounds|MT,Carter,45.891,-104.553,
+Carter County Health Department|TN,Carter,36.346,-82.220,
+Carter County High School|MT,Carter,45.891,-104.552,s
+Carter County Home|TN,Carter,36.360,-82.184,x
+Carter County Jail|OK,Carter,34.170,-97.129,;TN,Carter,36.348,-82.209,
+Carter County Landfill|TN,Carter,36.372,-82.195,
+Carter County Museum|MT,Carter,45.891,-104.546,
+Carter County Sheriff's Department|TN,Carter,36.349,-82.209,
+Carter County Sheriff's Office|KY,Carter,38.333,-82.952,;MO,Carter,36.995,-91.014,;MT,Carter,45.888,-104.549,;OK,Carter,34.163,-97.422,;OK,Carter,34.171,-97.129,
+Carter County Shopping Center|TN,Carter,36.346,-82.237,
+Carter Cove|ME,Hancock,44.319,-68.355,b;VA,Lancaster,37.658,-76.442,b
+Carter Cove Public Use Area|AR,Yell,34.961,-93.239,p
+Carter Covered Bridge|KY,Lawrence,38.091,-82.709,rx
+Carter Creek|MD,Queen Anne's,38.880,-76.358,b
+Carter Creek Bridge|UT,Daggett,40.857,-109.731,r
+Carter Creek Recreational Area|GA,Troup,33.181,-85.041,p
+Carter Creek School|MO,Carter,37.039,-90.954,sx;OH,Auglaize,40.517,-84.339,sx
+Carter Creek Trail|CA,Tehama,40.210,-121.413,t
+Carter Crossing Shopping Center|GA,Gwinnett,33.932,-84.221,
+Carter Dam|AL,Cleburne,33.560,-85.727,d;MT,Blaine,48.108,-108.959,d;SD,Tripp,43.392,-100.195,d;TN,Scott,36.488,-84.552,d;VA,Buckingham,37.622,-78.620,d;VA,Prince Edward,37.352,-78.581,d
+Carter Dam Reservoir|SD,Tripp,43.389,-100.192,l
+Carter Day Nursery|RI,Providence,41.807,-71.409,
+Carter Debris Dam|CA,Los Angeles,34.173,-118.056,d
+Carter Developmental Day Care|MA,Suffolk,42.340,-71.084,s
+Carter Dock|KY,Wayne,36.803,-84.996,
+Carter Dome|NH,Coos,44.267,-71.179,m
+Carter Dome Trail|NH,Coos,44.275,-71.176,t
+Carter Dunes Trail|OR,Douglas,43.858,-124.153,t
+Carter Elementary School|IL,Cook,41.790,-87.623,s;KS,Sedgwick,37.713,-97.282,sx;MI,Genesee,43.183,-83.889,s;TN,Knox,36.028,-83.715,s
+Carter Falls|NC,Wilkes,36.288,-80.885,f;WA,Lewis,46.765,-121.769,f
+Carter Family Cemetery|CO,Larimer,40.454,-105.206,g;GA,Walton,33.725,-83.854,g;VA,Prince William,38.829,-77.522,g
+Carter Farms|MD,Queen Anne's,39.096,-75.903,;NY,Clinton,44.747,-73.442,
+Carter Ferry|MT,Chouteau,47.761,-110.897,;VA,Scott,36.692,-82.690,;VA,Wythe,36.916,-80.832,x
+Carter Ferry Fishing Access Site|MT,Chouteau,47.757,-110.899,
+Carter Ferry Ford|VA,Scott,36.693,-82.690,
+Carter Field Airport|IA,Van Buren,40.806,-91.810,ax
+Carter Fire District|IN,Spencer,38.160,-86.990,
+Carter Ford|WV,Jefferson,39.265,-78.033,
+Carter Ford Cemetery|SC,Colleton,33.072,-80.923,g
+Carter Ford Church|SC,Colleton,33.072,-80.922,c
+Carter G Woodson Elementary School|GA,Fulton,33.773,-84.440,s;MD,Somerset,37.975,-75.849,s
+Carter G Woodson Elementary School of the Medical Arts|FL,Duval,30.377,-81.700,s
+Carter G Woodson House|DC,District of Columbia,38.911,-77.024,
+Carter G Woodson K - 8 School|FL,Hillsborough,28.031,-82.434,s
+Carter G Woodson Middle School|LA,Orleans,29.939,-90.091,sx;VA,Hopewell (city),37.291,-77.292,s
+Carter G Woodson National Historic Site|DC,District of Columbia,38.911,-77.024,p
+Carter G Woodson Park|VA,Hopewell (city),37.290,-77.291,p
+Carter Gap|KY,Bell,36.704,-83.767,w;NC,Clay,34.999,-83.494,w
+Carter Gap Appalachian Trail Shelter|NC,Macon,35.001,-83.497,
+Carter Gin|GA,Laurens,32.553,-82.729,x
+Carter Glass Bridge|VA,Amherst,37.412,-79.132,r
+Carter Glass Library|VA,Fairfax,38.952,-77.342,x
+Carter Glass Mansion|VA,Lynchburg (city),37.353,-79.179,
+Carter Glass School|VA,Pittsylvania,36.887,-79.204,sx
+Carter Grove Church|AL,Madison,34.947,-86.696,c;GA,Wayne,31.750,-82.071,cx
+Carter H Harrison Technical High School|IL,Cook,41.849,-87.697,sx
+Carter Hall|GA,Fulton,33.742,-84.387,;VA,Clarke,39.072,-78.030,
+Carter Hall East|OH,Lucas,41.655,-83.612,
+Carter Hall School|MO,Lincoln,39.039,-90.969,sx
+Carter Hall West|OH,Lucas,41.655,-83.613,
+Carter Harris Physical Plant|IL,McLean,40.517,-88.998,
+Carter Heights Golf Course|PA,Erie,41.973,-79.720,
+Carter High School|TN,Knox,36.027,-83.717,s
+Carter Hill|AL,Montgomery,31.967,-86.157,m;CT,Hartford,41.627,-72.466,m;KY,Caldwell,37.153,-87.817,m;MA,Worcester,42.461,-72.183,m;MA,Worcester,42.537,-71.786,m;ME,Cumberland,43.598,-70.439,m;ME,Oxford,44.064,-70.868,m;ME,Oxford,44.271,-70.641,m;NH,Cheshire,42.791,-72.028,m;NH,Cheshire,43.122,-72.050,m;VT,Franklin,44.945,-73.064,m;WA,Douglas,47.908,-119.681,
+Carter Hill Cemetery|MS,Perry,31.187,-88.966,g
+Carter Hill Christian Cemetery|GA,Barrow,33.951,-83.749,g
+Carter Hill Church|GA,Barrow,33.951,-83.749,c;MS,Perry,31.187,-88.966,c;VA,Albemarle,37.903,-78.546,cx
+Carter Hill Church of Christ|AL,Montgomery,32.362,-86.298,c
+Carter Hill Orchard|NH,Merrimack,43.234,-71.610,
+Carter Hill Plantation|SC,Kershaw,34.136,-80.546,x
+Carter Hill School|GA,Barrow,33.951,-83.749,sx;PA,Erie,41.972,-79.702,s
+Carter Homestead|OR,Harney,42.512,-118.765,
+Carter House|IL,Cook,42.034,-87.676,
+Carter House Museum|IA,Clayton,42.855,-91.402,
+Carter Industrial Park|PA,Chester,39.950,-75.589,
+Carter Island|GA,Baldwin,33.130,-83.201,i;GA,Elbert,34.099,-82.654,i;GA,Long,31.717,-81.880,i;TX,Palo Pinto,32.965,-98.413,i;VA,Wythe,36.925,-80.817,i
+Carter Jones Park|VA,Richmond (city),37.516,-77.461,p
+Carter Junior High School|MA,Worcester,42.533,-71.772,s;TX,Tarrant,32.724,-97.099,s
+Carter Knob|KY,Nelson,37.726,-85.613,m;KY,Pulaski,37.130,-84.827,m;TN,Carter,36.402,-82.223,m
+Carter Lake|AL,Clay,33.247,-85.697,l;AL,Conecuh,31.292,-87.045,l;AR,Faulkner,35.022,-92.437,l;CO,Eagle,39.372,-106.543,l;CO,Gunnison,38.620,-106.586,l;CO,Jefferson,39.910,-105.387,l;GA,Coweta,33.382,-84.668,l;GA,Lanier,30.967,-83.078,l;GA,Paulding,33.912,-84.795,l;GA,Screven,32.967,-81.612,l;GA,Turner,31.686,-83.512,l;GA,Turner,31.695,-83.511,l;GA,Worth,31.389,-83.803,l;MI,Alger,46.572,-86.069,l;MI,Barry,42.670,-85.309,l;MI,Roscommon,44.341,-84.405,l;MN,Beltrami,47.640,-94.648,l;MN,Sherburne,45.471,-94.024,l;MO,Wayne,37.110,-90.714,l;MS,Jackson,30.707,-88.642,l;MS,Yazoo,32.706,-90.113,l;MT,Missoula,47.025,-113.914,l;MT,Phillips,48.600,-107.458,l;NC,Guilford,36.235,-79.822,l;NC,Randolph,35.696,-79.724,l;NE,Douglas,41.302,-95.916,l;OH,Hamilton,39.276,-84.360,l;OH,Summit,41.123,-81.426,l;OK,Le Flore,35.195,-94.725,l;OK,Marshall,34.126,-96.799,l;OR,Douglas,43.853,-124.147,l;TN,Lincoln,35.055,-86.690,l;TN,Scott,36.490,-84.552,l;TX,Brazos,30.592,-96.250,l;TX,Guadalupe,29.667,-97.717,l;TX,Marion,32.740,-94.163,l;TX,Polk,30.903,-94.743,l;TX,Uvalde,29.187,-99.734,l;WA,Chelan,47.647,-120.861,l;WA,Pierce,47.133,-122.525,l
+Carter Lake Boat Ramp|OR,Douglas,43.856,-124.145,
+Carter Lake Chapel|TX,Montague,33.484,-97.859,c
+Carter Lake Dam|AL,Conecuh,31.292,-87.045,d;AR,Faulkner,35.023,-92.438,d;GA,Lanier,30.964,-83.077,d;GA,Paulding,33.912,-84.795,d;GA,Screven,32.967,-81.610,d;GA,Turner,31.684,-83.512,d;GA,Turner,31.695,-83.512,d;GA,Worth,31.390,-83.802,d;MO,Audrain,39.165,-91.994,d;MO,Sullivan,40.218,-92.950,d;MO,Washington,38.070,-90.643,d;MT,Missoula,47.027,-113.913,d;NC,Guilford,36.235,-79.821,d;NC,Randolph,35.695,-79.725,d;OH,Summit,41.123,-81.427,d;OK,Marshall,34.123,-96.795,d;TN,Lincoln,35.053,-86.692,d;TX,Brazos,30.595,-96.249,d;TX,Guadalupe,29.669,-97.715,d;TX,Polk,30.902,-94.740,d;TX,Uvalde,29.187,-99.734,d
+Carter Lake Dam Number 1|CO,Larimer,40.325,-105.212,d
+Carter Lake Dam Number 2|CO,Larimer,40.337,-105.211,d
+Carter Lake Dam Number 3|CO,Larimer,40.347,-105.212,d
+Carter Lake Dam Number One|NC,Chatham,35.677,-79.403,d
+Carter Lake Elementary School|IA,Pottawattamie,41.291,-95.916,s;WA,Pierce,47.129,-122.522,s
+Carter Lake Number 1|TX,Maverick,28.285,-100.267,l
+Carter Lake Number 1 Dam|TX,Maverick,28.285,-100.267,d
+Carter Lake Number 2|TX,Maverick,28.290,-100.286,l
+Carter Lake Number 2 Dam|TX,Maverick,28.289,-100.287,d
+Carter Lake Number One|NC,Chatham,35.677,-79.404,l
+Carter Lake Police Department|IA,Pottawattamie,41.286,-95.917,
+Carter Lake Recreation Site|OR,Douglas,43.857,-124.147,
+Carter Lake Reservoir|CO,Larimer,40.335,-105.218,l
+Carter Lake Section 10 Lower Dam|MO,Lafayette,39.155,-93.865,d
+Carter Lake Section 10 Upper Dam|MO,Lafayette,39.152,-93.874,d
+Carter Lake Section 11 Dam|MO,Lafayette,39.153,-93.854,d
+Carter Lake Section 25 Lower Dam|MO,Lafayette,39.200,-93.824,d
+Carter Lake Section 25 Upper Dam|MO,Lafayette,39.200,-93.829,d
+Carter Lake Trail|MN,Beltrami,47.638,-94.638,t
+Carter Lake Volunteer Fire Department|IA,Pottawattamie,41.286,-95.918,
+Carter Landing|FL,Calhoun,30.292,-85.148,;KY,Breckinridge,37.867,-86.593,;LA,Livingston,30.405,-90.580,
+Carter Lawrence School|TN,Davidson,36.143,-86.787,s
+Carter Lead Mine|MO,Crawford,38.162,-91.193,n
+Carter Ledge Trail|NH,Carroll,43.956,-71.239,t
+Carter Lot|ME,York,43.149,-70.718,g
+Carter Meadow Trail|CA,Tehama,40.202,-121.419,tx
+Carter Meadows Summit|CA,Siskiyou,41.220,-122.898,w
+Carter Memorial African Methodist Episcopal Church|CA,Fresno,36.742,-119.793,c
+Carter Memorial Baptist Church|IN,Marion,39.804,-86.175,c
+Carter Memorial Cemetery|MO,Jasper,37.172,-94.445,g
+Carter Memorial Christian Methodist Episcopal Church|IN,Lake,41.529,-87.344,c
+Carter Memorial Church|CA,San Bernardino,34.120,-117.323,c
+Carter Memorial Library|WI,Winnebago,44.039,-88.738,
+Carter Memorial Methodist Church|MA,Norfolk,42.295,-71.235,c
+Carter Mesa|NM,Rio Arriba,36.467,-107.404,m
+Carter Methodist Church|AL,Marion,34.103,-88.061,c;MT,Chouteau,47.781,-110.956,c
+Carter Metropolitan Christian Methodist Episcopal Church|IL,Vermilion,40.133,-87.623,c
+Carter Middle School|MI,Macomb,42.528,-83.004,s;TN,Knox,36.025,-83.717,s
+Carter Mill|AL,Geneva,31.060,-85.854,x;TN,Knox,36.020,-83.715,x
+Carter Mill School|MO,Reynolds,37.154,-90.800,sx
+Carter Mine|AL,Tuscaloosa,33.332,-87.225,n;CO,Gunnison,38.612,-106.595,n;WY,Uinta,41.240,-110.713,n
+Carter Moriah Trail|NH,Coos,44.308,-71.167,t
+Carter Mountain|AR,Franklin,35.607,-93.756,m;AR,Logan,35.218,-93.384,m;CO,Grand,40.291,-106.426,m;GA,Gordon,34.448,-84.689,m;MS,Lafayette,34.424,-89.646,m;MT,Chouteau,47.560,-110.525,m;NC,Buncombe,35.810,-82.464,m;OK,McCurtain,34.250,-94.776,m;TX,Cherokee,31.737,-95.047,m;VA,Patrick,36.628,-80.302,m;VA,Smyth,36.977,-81.486,m;WA,Okanogan,48.627,-119.564,m;WY,Park,44.197,-109.411,m
+Carter Mountain Ranch|CO,Grand,40.277,-106.407,
+Carter Mountain Weather Station|WY,Park,44.295,-109.310,
+Carter Mountains|TX,Lampasas,31.123,-98.270,m
+Carter Mudhole|NY,Hamilton,43.583,-74.749,q
+Carter Munsch Church|TX,Falls,31.234,-96.959,c
+Carter Nicholson Cemetery|LA,Morehouse,32.754,-91.912,g
+Carter Notch|NH,Coos,44.262,-71.195,w
+Carter Notch Hut|NH,Coos,44.259,-71.195,
+Carter Notch Trail|NH,Carroll,44.225,-71.188,t
+Carter Nubble|ME,Hancock,44.323,-68.346,m
+Carter Oak Crossing Shopping Center|GA,Gwinnett,33.906,-84.204,
+Carter Orchards|OR,Jackson,42.231,-122.798,
+Carter P Johnson Dam|NE,Sioux,42.682,-103.520,d
+Carter P Johnson Reservoir|NE,Sioux,42.683,-103.520,l
+Carter Park|GA,Berrien,31.200,-83.237,p;MT,Cascade,47.498,-111.302,p;NE,Adams,40.578,-98.396,p;OH,Logan,40.364,-83.735,p;OH,Wood,41.369,-83.623,p;TX,Harris,29.658,-95.307,p;VA,Hanover,37.748,-77.483,p;WA,Clark,45.645,-122.673,p
+Carter Park Baptist Church|OK,Oklahoma,35.450,-97.451,c
+Carter Park Church of Christ|OK,Oklahoma,35.448,-97.456,c
+Carter Park Elementary School|TX,Tarrant,32.684,-97.313,s
+Carter Park Safety Rest Area|OR,Grant,44.684,-119.096,
+Carter Park Site|TX,Tarrant,32.680,-97.309,p
+Carter Park United Methodist Church|TX,Tarrant,32.685,-97.306,c
+Carter Peak|TX,Brewster,29.277,-103.332,m;UT,Sevier,38.877,-111.876,m
+Carter Pit Mine|WY,Johnson,44.272,-106.661,n
+Carter Plantation|LA,Livingston,30.414,-90.578,
+Carter Plantation Golf Course|LA,Livingston,30.412,-90.574,
+Carter Plaza Shopping Center|SC,Barnwell,33.243,-81.365,
+Carter Point|ME,Hancock,44.287,-68.632,;MS,Washington,33.393,-91.192,;VA,Virginia Beach (city),36.905,-76.035,;WA,Skagit,48.641,-122.608,
+Carter Point Landing|AR,Chicot,33.417,-91.175,
+Carter Pond|FL,Marion,29.219,-82.294,l;GA,Lowndes,30.695,-83.170,l;IL,De Witt,40.210,-88.823,l;MA,Worcester,42.435,-72.184,l;NH,Hillsborough,43.182,-71.974,l;NY,Hamilton,43.811,-74.141,l;NY,Warren,43.731,-74.010,l;NY,Washington,43.164,-73.422,l;SC,Aiken,33.711,-81.538,l;WA,Kitsap,47.583,-122.705,l
+Carter Pond Dam|MA,Worcester,42.438,-72.181,d
+Carter Presidential Center|GA,Fulton,33.768,-84.355,
+Carter Prospect|AL,Clay,33.214,-85.695,n
+Carter Ranch|AZ,Yavapai,34.294,-112.557,;CA,Trinity,40.695,-123.076,;NM,De Baca,34.723,-104.158,;NV,Lander,39.433,-117.169,x;NV,Nye,38.621,-115.048,;OR,Grant,44.443,-118.629,;OR,Malheur,43.092,-117.086,;SD,Custer,43.582,-103.721,;WY,Park,44.394,-109.210,
+Carter Ranch Airport|TX,Gillespie,30.321,-98.915,a;TX,Leon,31.573,-95.767,a
+Carter Ranch Pond|TX,Liberty,30.163,-95.052,q
+Carter Refinery|IL,Fayette,39.091,-88.878,x;IL,Fayette,39.144,-88.857,x
+Carter Reservoir|MT,Phillips,47.836,-107.883,l;NV,Washoe,41.684,-119.926,l;OR,Harney,43.553,-119.117,l;OR,Malheur,43.117,-117.182,l
+Carter Reservoir Dam|NV,Washoe,41.677,-119.929,d
+Carter Ridge Church|KY,Pulaski,37.162,-84.801,c
+Carter Ridge School|TN,Henderson,35.717,-88.458,sx
+Carter Riverside High School|TX,Tarrant,32.784,-97.299,s
+Carter Road Bible Chapel|NJ,Mercer,40.335,-74.720,c
+Carter Road Church|TN,Knox,36.079,-83.881,c
+Carter Rockbridge Plaza Shopping Center|GA,Gwinnett,33.895,-84.200,
+Carter Run Church|VA,Fauquier,38.708,-77.887,cx
+Carter School|AL,DeKalb,34.250,-85.983,sx;AL,Pike,31.959,-86.129,sx;GA,Fulton,33.847,-84.356,s;GA,Lanier,30.961,-83.099,sx;GA,Talbot,32.690,-84.542,s;IL,Christian,39.480,-89.108,sx;IL,Clinton,38.664,-89.167,sx;IL,Jefferson,38.283,-89.077,sx;IL,Livingston,40.803,-88.451,sx;IL,Wayne,38.314,-88.306,sx;KY,Calloway,36.607,-88.317,s;KY,Elliott,38.108,-83.192,s;KY,Morgan,37.906,-83.356,sx;LA,Morehouse,32.582,-91.826,s;MA,Norfolk,42.297,-71.234,s;MI,Hillsdale,41.920,-84.670,s;MN,Wright,45.336,-93.972,s;MO,Audrain,39.234,-91.876,sx;MO,Boone,38.948,-92.188,sx;MO,Greene,37.212,-93.551,sx;MO,Linn,39.830,-92.934,s;MO,Monroe,39.354,-91.997,sx;MO,Nodaway,40.406,-95.027,s;MO,Pemiscot,36.414,-89.720,sx;MO,Polk,37.729,-93.201,s;MO,Wright,37.222,-92.437,s;MT,Carter,45.653,-104.090,sx;MT,Cascade,47.124,-111.484,sx;MT,Chouteau,47.783,-110.959,s;MT,Jefferson,46.539,-111.935,sx;MT,Mineral,47.268,-114.937,sx;NE,Harlan,40.195,-99.530,sx;NH,Merrimack,43.339,-71.587,s;NY,Oswego,43.273,-76.579,sx;NY,Steuben,42.232,-77.611,sx;OH,Delaware,40.262,-82.888,sx;OH,Richland,40.740,-82.590,sx;OH,Union,40.340,-83.439,sx;OH,Union,40.496,-83.363,sx;TN,Fayette,35.277,-89.453,s;TN,Henry,36.228,-88.241,sx;TX,Leon,31.031,-96.110,s;TX,Lubbock,33.590,-101.855,s;VA,Pittsylvania,36.723,-79.584,sx;VA,Smyth,36.880,-81.681,sx;VA,Wise,36.904,-82.516,s;WI,Green Lake,43.655,-89.021,s;WI,Richland,43.510,-90.540,sx
+Carter School House Cemetery|NY,Chenango,42.710,-75.360,g
+Carter School of Excellence|WI,Milwaukee,43.048,-87.938,s
+Carter Shields Place|TN,Blount,35.590,-83.799,
+Carter Shopping Center|AR,Desha,33.884,-91.484,;FL,Palm Beach,26.681,-80.663,
+Carter Siding|IL,Ogle,41.970,-89.645,p
+Carter Slough|MN,Dakota,44.715,-92.744,l;TX,Tarrant,32.877,-97.453,b
+Carter Softball Complex at Audubon Park|TX,Dallas,32.845,-96.617,p
+Carter Stadium|NC,Wake,35.801,-78.719,p
+Carter Station|NY,Herkimer,43.767,-74.954,
+Carter Store|AL,Madison,34.867,-86.685,x
+Carter Street Cemetery|VT,Rutland,43.715,-73.357,g
+Carter Street School|CT,Fairfield,41.151,-73.473,s
+Carter Street United Methodist Church|VA,Radford (city),37.125,-80.587,c
+Carter Sunset Memorial Gardens|MS,Tate,34.635,-89.722,g
+Carter Swamp|CT,Fairfield,41.150,-73.459,q
+Carter Tabernacle Christian Methodist Episcopal Church|FL,Orange,28.541,-81.415,c
+Carter Tank|AZ,Graham,32.790,-109.976,l;AZ,Yavapai,34.373,-112.582,l;AZ,Yavapai,34.874,-112.959,l;NM,Cibola,34.674,-107.621,l;NM,Doña Ana,32.405,-107.209,l
+Carter Temple African Methodist Episcopal Church|AL,Walker,33.825,-87.269,c
+Carter Temple Christian Methodist Episcopal Church|AR,Craighead,35.839,-90.699,c;IL,Cook,41.751,-87.623,c
+Carter Temple Church|TX,Dallas,32.775,-96.841,c;TX,Galveston,29.296,-94.810,c;TX,Galveston,29.296,-94.811,c;TX,Hunt,33.134,-96.097,c
+Carter Temple of New Jerusalem|TX,Tarrant,32.718,-97.244,c
+Carter Top|NC,Jackson,35.443,-83.251,m
+Carter Traditional Elementary School|KY,Jefferson,38.228,-85.815,s
+Carter Tunnel Mine|CO,Larimer,40.499,-105.219,n
+Carter Valley Landfill|TN,Hawkins,36.544,-82.788,
+Carter Volunteer Fire Company|MT,Chouteau,47.780,-110.962,
+Carter Volunteer Fire Department|OK,Beckham,35.219,-99.506,
+Carter Wayside|VA,Wythe,36.951,-80.902,p
+Carter Well|NM,Catron,34.504,-108.723,
+Carter Windmill|AZ,Yavapai,34.303,-112.740,;NM,Cibola,34.753,-108.850,;TX,Irion,31.190,-100.963,;TX,Upton,31.105,-101.968,
+Carter and Evans Lake|OH,Gallia,38.879,-82.248,l
+Carter and Evans Lake Dam|OH,Gallia,38.880,-82.247,d
+Carter and Harrell Dam|VA,Goochland,37.637,-77.780,d
+Carter and Harrell Lake|VA,Goochland,37.638,-77.781,l
+Carter and Moran Tunnels Mine|CO,Pitkin,39.358,-106.535,n
+Carter's Cemetery|CA,Tuolumne,37.969,-120.236,g
+Carter's Valley Volunteer Fire Department Station 1|TN,Hawkins,36.581,-82.659,
+Carter-Collier Cemetery|TN,Sumner,36.388,-86.508,g
+Carter-David East Dam|NE,Harlan,40.278,-99.460,d
+Carter-David East Reservoir|NE,Harlan,40.279,-99.460,l
+Carter-David West Dam|NE,Harlan,40.278,-99.462,d
+Carter-David West Reservoir|NE,Harlan,40.279,-99.463,l
+Carter-Dowling School|KY,Hart,37.282,-85.896,s
+Carter-Evans Cemetery|MS,Amite,31.027,-90.694,g
+Carter-Foster Cemetery|VA,Franklin,37.057,-79.706,g
+Carter-Gilmer House|VA,Charlottesville (city),38.031,-78.475,
+Carter-Parramore Junior High School|FL,Gadsden,30.581,-84.580,s
+Carter-Wilkerson Cemetery|VA,Carroll,36.768,-80.734,g
+Carter-Witherell Building|NH,Grafton,43.644,-72.253,
+Carteret Community College|NC,Carteret,34.724,-76.758,s
+Carteret Correctional Center|NC,Carteret,34.782,-76.845,
+Carteret County Civic Center|NC,Carteret,34.723,-76.760,
+Carteret County Criminal Court|NC,Carteret,34.721,-76.663,
+Carteret County Detention Center|NC,Carteret,34.720,-76.662,
+Carteret County Landfill|NC,Carteret,34.760,-76.897,
+Carteret County Museum of History|NC,Carteret,34.723,-76.760,
+Carteret County Public Library|NC,Carteret,34.719,-76.663,
+Carteret County Sheriff's Office|NC,Carteret,34.719,-76.662,
+Carteret Elementary School|NJ,Essex,40.778,-74.190,s
+Carteret Fire Department|NJ,Middlesex,40.593,-74.243,
+Carteret Fire Department Headquarters|NJ,Middlesex,40.576,-74.217,
+Carteret Fire Station Number 1|NJ,Middlesex,40.583,-74.217,
+Carteret First Aid Squad|NJ,Middlesex,40.582,-74.218,
+Carteret General Hospital|NC,Carteret,34.726,-76.755,h
+Carteret High School|NJ,Middlesex,40.581,-74.227,s
+Carteret Historical Museum|NC,Carteret,34.723,-76.752,
+Carteret Jewish Community Center|NJ,Middlesex,40.581,-74.222,
+Carteret Middle School|NJ,Middlesex,40.581,-74.233,s
+Carteret Park|NJ,Middlesex,40.579,-74.229,p;NJ,Union,40.659,-74.229,p
+Carteret Police Department|NJ,Middlesex,40.575,-74.218,
+Carteret Rod and Gun Club|NC,Carteret,34.804,-76.375,
+Carteret Shopping Center|NJ,Middlesex,40.588,-74.228,
+Carteret Street Park|NJ,Middlesex,40.571,-74.247,p
+Carteret Street United Methodist Church|SC,Beaufort,32.433,-80.670,c
+Carters Bight Landing|GA,Appling,31.862,-82.115,
+Carters Branch Volunteer Fire Department|MS,Tishomingo,34.670,-88.154,
+Carters Bridge|SC,Darlington,34.129,-80.131,r;VA,Albemarle,37.910,-78.542,;VA,Loudoun,39.013,-77.700,r
+Carters Bridge Fishing Access Site|MT,Park,45.595,-110.565,
+Carters Bridge Recreation Site|MT,Park,45.598,-110.567,
+Carters Bulkhead|FL,Brevard,28.031,-80.545,d
+Carters Cemetery|LA,Livingston,30.417,-90.577,g
+Carters Chapel|AR,Yell,34.966,-93.244,cx;GA,Appling,31.676,-82.236,c;GA,Laurens,32.552,-82.710,c;KY,Hopkins,37.340,-87.516,c;KY,Lawrence,38.073,-82.708,c;KY,Pendleton,38.785,-84.513,c;NC,Johnston,35.586,-78.229,c;TX,Cass,33.131,-94.283,c
+Carters Chapel Cemetery|GA,Bacon,31.543,-82.264,g;TN,Carroll,35.925,-88.573,g
+Carters Chapel Pentecostal Church of God|MS,Monroe,33.987,-88.498,c
+Carters Chapel School|GA,Appling,31.675,-82.237,sx
+Carters Christian Academy|WI,Milwaukee,43.107,-87.966,s
+Carters Church|SC,Georgetown,33.654,-79.317,c
+Carters Corners|PA,Erie,41.956,-79.874,
+Carters Court Shopping Center|TN,Williamson,35.916,-86.873,
+Carters Creek Bridge|VA,Lancaster,37.657,-76.407,r
+Carters Creek Church|IN,Orange,38.656,-86.321,c
+Carters Cross Country Ski Center|ME,Oxford,44.446,-70.795,
+Carters Crossing|SC,Lee,34.151,-80.305,r
+Carters Cut|FL,Brevard,28.159,-80.613,b
+Carters Dam|GA,Murray,34.613,-84.671,d
+Carters Day Camp Pond|VA,Prince William,38.564,-77.367,l
+Carters Day Camp Pond Dam|VA,Prince William,38.565,-77.366,d
+Carters Ferry|LA,Sabine,31.514,-93.719,x
+Carters Ford|VA,Hanover,37.788,-77.393,
+Carters Grove Baptist Cemetery|GA,Taliaferro,33.694,-82.944,g
+Carters Grove Baptist Church|GA,Taliaferro,33.694,-82.927,c
+Carters Grove Cemetery|GA,Taliaferro,33.694,-82.928,g
+Carters Grove Historical Home|VA,James City,37.207,-76.624,
+Carters Heliport|NY,Suffolk,40.800,-72.699,a
+Carters Hill|MA,Middlesex,42.483,-71.088,m
+Carters Hill Church|GA,Walton,33.791,-83.827,c
+Carters Hill School|GA,Walton,33.791,-83.827,sx
+Carters Institute|VA,Lee,36.641,-82.987,sx
+Carters Ironworks and Mill|TN,Carter,36.356,-82.221,x
+Carters Island|FL,Lake,28.514,-81.944,i;TN,Smith,36.268,-85.991,i
+Carters Island Ford|VA,Bedford,37.185,-79.718,
+Carters Lake|AL,Cleburne,33.560,-85.727,l;GA,Gilmer,34.616,-84.636,l;MI,Cass,41.827,-85.852,l;TX,Montgomery,30.197,-95.395,l
+Carters Landing|AL,Clarke,31.395,-87.711,x
+Carters Landing Public Use Area|OK,Cherokee,35.798,-94.893,p
+Carters Lookout|TX,Wood,32.885,-95.262,
+Carters Mill|VA,Hanover,37.730,-77.430,x;VA,King William,37.710,-77.144,x
+Carters Mill Bridge|KY,Graves,36.933,-88.544,r
+Carters Mill Cemetery|KY,Graves,36.931,-88.538,g
+Carters Mountain|NC,Wilkes,36.335,-81.125,m;VA,Albemarle,37.979,-78.490,m
+Carters Point|TX,Medina,29.549,-98.927,
+Carters Point Cemetery|ME,Hancock,44.287,-68.632,g
+Carters Pond|AL,Pike,31.792,-86.081,l;GA,Stewart,31.926,-84.862,l;MT,Fergus,47.143,-109.427,l;NJ,Morris,40.976,-74.395,l
+Carters Pond Dam|AL,Barbour,31.930,-85.137,d
+Carters Pond State Wildlife Management Area|NY,Washington,43.170,-73.421,p
+Carters Prairie|GA,Charlton,30.973,-82.162,q
+Carters Precinct|MS,Walthall,31.311,-90.171,x
+Carters Prospect|TN,Lewis,35.545,-87.579,n
+Carters Railroad Station|FL,Polk,28.046,-81.863,
+Carters Ranch|CA,San Luis Obispo,35.635,-120.195,x
+Carters Reregulation Dam|GA,Murray,34.603,-84.693,d
+Carters Reservoir Dam|MT,Phillips,47.835,-107.879,d
+Carters School|MS,Prentiss,34.679,-88.413,sx;NC,Nash,35.851,-77.899,sx
+Carters School House|MD,Cecil,39.678,-75.878,sx
+Carters Shopping Center|OK,Craig,36.642,-95.155,
+Carters Spur|MO,Wayne,36.953,-90.611,x
+Carters Station|NV,Douglas,38.836,-119.633,
+Carters Still|GA,Cook,31.059,-83.483,x
+Carters Store|MS,Lafayette,34.428,-89.644,x;NC,Nash,35.842,-77.918,x
+Carters Tabernacle Church of God|KY,Allen,36.658,-86.230,c
+Carters Temple|GA,Lowndes,30.822,-83.276,c;GA,Walton,33.804,-83.810,c;IL,Franklin,37.952,-88.791,c
+Carters Temple Church|TX,Harris,29.824,-95.320,c
+Carters Temple Church of God in Christ|MD,Baltimore (city),39.290,-76.629,c;TX,McLennan,31.567,-97.126,c
+Carters United Methodist Church|MD,Anne Arundel,38.738,-76.591,c
+Carters Valley School|TN,Greene,36.266,-82.911,sx;TN,Hawkins,36.509,-82.844,sx;TN,Hawkins,36.557,-82.710,s
+Carters Valley Volunteer Fire Department Station 2|TN,Hawkins,36.537,-82.782,
+Carters Wharf|VA,Richmond,38.072,-76.923,
+Carters Wharf Landing|VA,Richmond,38.072,-76.924,
+Cartersburg Fire Department|IN,Hendricks,39.698,-86.465,
+Cartersville|IA,Cerro Gordo,42.994,-93.087,x;MS,Tishomingo,34.733,-88.207,x
+Cartersville Airport|GA,Bartow,34.123,-84.850,a;KY,Garrard,37.537,-84.407,a
+Cartersville Baptist Church|AL,Talladega,33.382,-86.327,c;SC,Florence,34.083,-80.025,c;VA,Fairfax,38.943,-77.312,c
+Cartersville Baptist Church Cemetery|VA,Fairfax,38.943,-77.312,g
+Cartersville Cemetery|KY,Garrard,37.536,-84.395,g;VA,Cumberland,37.660,-78.113,g
+Cartersville Christian Church|KY,Garrard,37.539,-84.407,cx
+Cartersville Church|GA,Bartow,34.222,-84.817,c
+Cartersville City Hall|GA,Bartow,34.166,-84.797,
+Cartersville Country Club|GA,Bartow,34.214,-84.808,
+Cartersville Crossing Shopping Center|GA,Bartow,34.168,-84.787,
+Cartersville Elementary School|GA,Bartow,34.149,-84.814,s
+Cartersville Elevator Incorporated Elevator|IA,Cerro Gordo,42.994,-93.083,
+Cartersville Fire Department|KY,Garrard,37.537,-84.408,
+Cartersville Fire Department Station 1|GA,Bartow,34.178,-84.811,
+Cartersville Fire Department Station 2|GA,Bartow,34.211,-84.800,
+Cartersville Fire Department Station 3|GA,Bartow,34.149,-84.827,
+Cartersville Grade School|GA,Bartow,34.165,-84.805,sx
+Cartersville Guard Gate|NY,Monroe,43.079,-77.501,
+Cartersville High School|GA,Bartow,34.170,-84.790,s
+Cartersville Industrial Park North|GA,Bartow,34.183,-84.810,
+Cartersville Main Street Library|GA,Bartow,34.166,-84.798,
+Cartersville Medical Center|GA,Bartow,34.201,-84.795,h
+Cartersville Middle School|GA,Bartow,34.135,-84.822,s
+Cartersville Plaza Shopping Center|GA,Bartow,34.173,-84.789,
+Cartersville Police Department|GA,Bartow,34.177,-84.811,
+Cartersville Poor Farm|GA,Bartow,34.297,-84.733,
+Cartersville Primary School|GA,Bartow,34.150,-84.812,s
+Cartersville School|MS,Tishomingo,34.748,-88.176,s;SC,Florence,34.090,-80.038,sx
+Cartersville Village Shopping Center|GA,Bartow,34.164,-84.793,
+Cartersville Volunteer Fire Department|AL,DeKalb,34.757,-85.605,;VA,Cumberland,37.663,-78.093,
+Cartersville Volunteer Rescue Squad|VA,Cumberland,37.634,-78.140,
+Cartertown Cemetery|TN,Sevier,35.736,-83.484,g
+Cartertown Church|VA,Scott,36.725,-82.699,c
+Carterville|MA,Worcester,42.386,-71.642,x;MT,Rosebud,46.297,-106.467,x
+Carterville / Wolf Creek Cemetery|MT,Lewis and Clark,47.007,-112.085,g
+Carterville Baptist Church|MS,Forrest,31.321,-89.247,c
+Carterville Cemetery|MO,Jasper,37.168,-94.439,g
+Carterville Elementary School|IL,Williamson,37.764,-89.080,s;MO,Jasper,37.150,-94.440,s
+Carterville Fire Department|IL,Williamson,37.763,-89.077,;MO,Jasper,37.149,-94.443,
+Carterville High School|IL,Williamson,37.753,-89.075,s
+Carterville Police Department|IL,Williamson,37.762,-89.078,;MO,Jasper,37.145,-94.429,
+Carterville Pond|NY,Oswego,43.344,-75.901,l
+Carterville United Methodist Church|IL,Williamson,37.764,-89.079,c
+Carterville Waterworks|IL,Williamson,37.767,-89.056,
+Cartey and Mann Limestone Quarries|MO,Iron,37.584,-90.666,n
+Carthage|KS,Meade,37.304,-100.399,x
+Carthage Ambulance Service|SD,Miner,44.172,-97.717,
+Carthage Area Hospital|NY,Jefferson,43.987,-75.594,h
+Carthage Area Rescue Squad|NY,Jefferson,43.978,-75.612,
+Carthage Armory|NY,Jefferson,43.979,-75.559,
+Carthage Attendance Center|MS,Leake,32.745,-89.528,s
+Carthage Cemetery|IN,Rush,39.754,-85.558,g;ME,Franklin,44.608,-70.403,g;NM,Socorro,33.884,-106.726,g;OH,Athens,39.254,-81.902,g
+Carthage Christian Church|OH,Hamilton,39.196,-84.479,c
+Carthage Church|AL,Hale,32.998,-87.622,c;OH,Athens,39.253,-81.902,c
+Carthage Church of Christ|TN,Smith,36.257,-85.952,c
+Carthage City Hall|IL,Hancock,40.412,-91.135,;TX,Panola,32.158,-94.353,
+Carthage College|WI,Kenosha,42.622,-87.821,s;WI,Kenosha,42.624,-87.818,s
+Carthage Courthouse Square Historic District|IL,Hancock,40.413,-91.135,p
+Carthage Dam|SD,Miner,44.174,-97.710,d
+Carthage Elementary School|AR,Dallas,34.077,-92.551,s;IN,Henry,39.739,-85.566,s;KY,Campbell,38.934,-84.306,sx;MS,Leake,32.742,-89.533,s;NC,Moore,35.341,-79.416,s;NY,Jefferson,43.980,-75.599,s;OH,Hamilton,39.198,-84.479,s;TN,Smith,36.253,-85.948,s
+Carthage Female Academy|MS,Leake,32.742,-89.533,sx
+Carthage Fire Department|IL,Hancock,40.411,-91.135,;MO,Jasper,37.173,-94.314,;MS,Leake,32.750,-89.539,;NC,Moore,35.328,-79.406,;NY,Jefferson,43.973,-75.590,;SD,Miner,44.171,-97.717,;TN,Smith,36.252,-85.951,
+Carthage First Baptist Church|TN,Smith,36.254,-85.952,c
+Carthage Free Library|NY,Jefferson,43.980,-75.609,
+Carthage High School|AR,Dallas,34.077,-92.551,s;IL,Hancock,40.421,-91.133,s;MO,Jasper,37.146,-94.299,s;NY,Jefferson,43.982,-75.610,s
+Carthage Hospital|NY,Jefferson,43.982,-75.604,hx
+Carthage Junction|IL,Henderson,40.800,-91.087,
+Carthage Junior High School|IL,Hancock,40.421,-91.133,s;MO,Jasper,37.174,-94.310,s;MS,Leake,32.739,-89.551,s;MS,Leake,32.739,-89.553,s;TX,Panola,32.160,-94.348,s
+Carthage Lake|IL,Hancock,40.426,-91.154,l;IL,Henderson,40.798,-91.072,l
+Carthage Lake Dam Number Two|NC,Moore,35.328,-79.380,d
+Carthage Lake Number 1|IL,Hancock,40.430,-90.152,l
+Carthage Lake Number 1 Dam|IL,Hancock,40.430,-90.152,d
+Carthage Lake Number 2 Dam|IL,Hancock,40.429,-91.152,d
+Carthage Lake Number Two|NC,Moore,35.330,-79.379,l
+Carthage Landing|MS,Adams,31.534,-91.453,
+Carthage Mennonite Church|NY,Jefferson,43.978,-75.611,c
+Carthage Methodist Church|KY,Campbell,38.935,-84.309,c
+Carthage Middle School|MO,Jasper,37.163,-94.302,s;NY,Jefferson,43.986,-75.647,s
+Carthage Mine|TN,Smith,36.273,-85.978,n
+Carthage Point|MS,Adams,31.522,-91.473,
+Carthage Police Department|IL,Hancock,40.412,-91.135,;IN,Rush,39.739,-85.571,;MO,Jasper,37.176,-94.313,;MS,Leake,32.737,-89.536,;NC,Moore,35.328,-79.406,;NY,Jefferson,43.977,-75.609,;TN,Smith,36.253,-85.950,;TX,Panola,32.156,-94.343,
+Carthage Presbyterian Church|MS,Leake,32.740,-89.533,c
+Carthage Presbyterian Church Cemetery|AL,Hale,32.998,-87.621,g
+Carthage Primary School|TX,Panola,32.162,-94.352,s
+Carthage Public Library|SD,Miner,44.172,-97.717,
+Carthage Rescue Squad|NC,Moore,35.340,-79.407,
+Carthage Reservoir|NY,Lewis,43.976,-75.328,l
+Carthage Rural Fire Department|SD,Miner,44.172,-97.717,
+Carthage School|IA,Johnson,41.671,-91.425,sx;IL,Wayne,38.524,-88.467,sx
+Carthage Senior High School|NY,Jefferson,43.987,-75.646,s
+Carthage Sewage Lagoon Dam|MS,Leake,32.720,-89.538,d
+Carthage Technical Center|MO,Jasper,37.174,-94.301,s
+Carthage Tokay Farley Historical Marker|NM,Socorro,33.918,-106.866,p
+Carthage United Church of Christ|OH,Hamilton,39.198,-84.475,c
+Carthage United Methodist Church|MS,Leake,32.738,-89.534,c;TN,Smith,36.255,-85.951,c
+Carthage Volunteer Fire Department|AR,Dallas,34.075,-92.555,;IN,Rush,39.735,-85.573,;ME,Franklin,44.629,-70.450,;TX,Panola,32.156,-94.343,
+Carthage Youth Center|NY,Jefferson,43.979,-75.610,
+Carthage-Leake County Airport|MS,Leake,32.758,-89.529,a
+Carthage-Troy High School|OH,Athens,39.222,-81.795,s
+Carthagena|MD,St. Mary's,38.171,-76.475,x
+Carthagenia Church|OH,Highland,39.314,-83.649,c
+Carthagina Island|NH,Hillsborough,42.951,-71.467,i
+Carthay Center Elementary School|CA,Los Angeles,34.059,-118.369,s
+Carthay Circle Theatre|CA,Los Angeles,34.061,-118.368,x
+Carthens Ferry|AL,Cherokee,34.212,-85.535,x
+Carthill School|IL,Bond,38.815,-89.340,sx
+Cartie Lake|MN,Aitkin,46.626,-93.777,l
+Cartier Campgrounds|MI,Mason,43.975,-86.458,
+Cartier Field Stadium|IN,St. Joseph,41.698,-86.234,
+Cartier Lake|MI,Mason,44.030,-86.080,l
+Cartier Park|MI,Mason,43.975,-86.454,p
+Cartier Plaza|DC,District of Columbia,38.960,-77.086,
+Carting Island|CT,Fairfield,41.213,-73.113,i
+Cartland Cemetery|NH,Strafford,43.108,-71.027,g
+Cartledge Creek Church|NC,Richmond,35.013,-79.823,c
+Cartledge School|SC,Edgefield,33.871,-82.023,sx
+Cartledge Windmill|TX,Pecos,30.767,-103.312,
+Cartmell Gap|VA,Botetourt,37.575,-79.694,w
+Cartmell Hall|KY,Rowan,38.189,-83.431,
+Cartmill Cemetery|KY,Bath,38.172,-83.788,g;KY,Lawrence,38.043,-82.587,g
+Cartmill School|WI,Portage,44.613,-89.590,sx
+Cartney|OR,Linn,44.315,-123.168,
+Carton Ranch|OR,Lake,42.841,-121.167,
+Cartoogechaye Church|NC,Macon,35.133,-83.485,c
+Cartoon Art Museum|CA,San Francisco,37.779,-122.393,
+Cartoon Dog Lake|FL,DeSoto,27.104,-81.720,q
+Cartrell Hill|KY,Boyd,38.450,-82.619,m
+Cartrette Cemetery|NC,Columbus,34.077,-78.792,g
+Cartridge Pass|CA,Fresno,36.975,-118.488,w
+Cartright Park|IL,Cook,42.058,-87.725,p
+Cartter Pond|IL,Marion,38.565,-88.908,l
+Cartter Pond Dam|IL,Marion,38.564,-88.910,d
+Cartway Trail|MN,Pine,46.158,-92.853,t
+Cartwheel Airport|CO,Weld,40.208,-105.013,ax
+Cartwheel Bay|FL,St. Johns,30.069,-81.537,q;SC,Horry,34.146,-79.080,q
+Cartwheel Reservoir|CO,San Miguel,38.139,-108.146,l
+Cartwright Baptist Church|LA,Jackson,32.467,-92.455,c
+Cartwright Cemetery|IL,Hamilton,38.020,-88.603,g;KY,Clinton,36.755,-85.075,g;TX,San Augustine,31.526,-94.038,g;WV,Lincoln,38.216,-82.159,g;WV,Putnam,38.502,-81.802,g
+Cartwright Center|WI,La Crosse,43.813,-91.229,
+Cartwright Church of Christ|AL,Limestone,34.873,-87.066,c
+Cartwright Dam|OK,Custer,35.493,-98.625,d;TX,Henderson,32.047,-95.869,d
+Cartwright Family Cemetery|NC,Camden,36.278,-76.104,g
+Cartwright Fire Department|OK,Bryan,33.853,-96.564,
+Cartwright First Baptist Church|TN,Sequatchie,35.271,-85.466,c
+Cartwright Gap|TN,McMinn,35.366,-84.491,w
+Cartwright Hall|IA,Polk,41.602,-93.653,
+Cartwright High School|TX,Van Zandt,32.701,-96.011,s
+Cartwright Island|NY,Suffolk,41.026,-72.102,i
+Cartwright Knob|TN,McMinn,35.364,-84.493,m
+Cartwright Lake|TX,Henderson,32.045,-95.870,l
+Cartwright Lakes|MI,Hillsdale,41.810,-84.823,l
+Cartwright Mountain|AR,Crawford,35.707,-94.142,m
+Cartwright Park|IA,Des Moines,41.011,-91.162,p
+Cartwright Park Boat Ramp|OR,Clatsop,45.982,-123.927,
+Cartwright Pit|NC,Pasquotank,36.410,-76.324,n
+Cartwright Plaza Shopping Center|AZ,Maricopa,33.480,-112.170,
+Cartwright Pond Dam|MS,Prentiss,34.652,-88.603,d
+Cartwright Ranch|AZ,Maricopa,33.963,-111.866,;NM,Otero,32.576,-105.358,
+Cartwright Reservoir|OK,Custer,35.493,-98.625,l
+Cartwright School|AL,Limestone,34.880,-87.070,sx;AZ,Maricopa,33.480,-112.185,s;MI,Genesee,43.006,-83.555,s;MI,Oceana,43.531,-86.259,s;MO,Pettis,38.865,-93.130,s;TN,Smith,36.395,-85.866,sx
+Cartwright Station|KY,Marion,37.622,-85.261,x
+Cartwright Towers|CT,Fairfield,41.178,-73.219,
+Cartwright United Methodist Church|IL,Douglas,39.793,-88.366,c
+Cartwrights Station Historical Marker|KY,Marion,37.604,-85.251,p
+Carty Cemetery|KY,Knox,36.959,-83.865,g;MO,Dent,37.747,-91.624,g;MO,Reynolds,37.519,-90.934,g;VA,Russell,36.818,-82.308,g
+Carty Lake|WA,Clark,45.827,-122.753,l
+Carty Park|MN,Ramsey,44.950,-93.130,p
+Carty Reservoir|OR,Morrow,45.684,-119.813,l
+Carty West Dam|OR,Morrow,42.693,-119.821,d

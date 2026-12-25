@@ -1,0 +1,261 @@
+Card Aerodrome|TX,Hunt,33.261,-96.116,a
+Card Airfield|TX,Karnes,28.787,-97.764,a
+Card Campground|UT,Cache,41.764,-111.669,
+Card Canyon Guard Station|UT,Cache,41.766,-111.667,
+Card Cemetery|MI,Branch,41.855,-85.069,g;NY,Steuben,42.013,-77.520,g;PA,Bradford,41.808,-76.842,g;TN,Bedford,35.531,-86.612,g;TN,Hamilton,35.263,-85.167,g
+Card Cove|ME,Cumberland,43.794,-69.931,b;ME,Lincoln,43.818,-69.608,b
+Card Creek Cemetery|PA,Potter,41.784,-78.190,g
+Card Creek Church|KY,Pike,37.357,-82.264,c
+Card Creek Public Use Area|KS,Montgomery,37.257,-95.848,p
+Card Creek School|KS,Montgomery,37.241,-95.883,sx;PA,Potter,41.775,-78.183,s;PA,Potter,41.777,-78.184,s
+Card Dike|WY,Converse,42.749,-104.930,d
+Card Gymnasium|NC,Durham,35.997,-78.941,
+Card Lake|NE,Cherry,42.297,-101.915,l
+Card Lot|ME,York,43.194,-70.649,g
+Card Mountain|KY,Pike,37.367,-82.279,m
+Card Plot Cemetery|RI,Washington,41.556,-71.599,g
+Card Point|FL,Miami-Dade,25.323,-80.343,;MI,Keweenaw,47.887,-89.215,
+Card Pond|MA,Berkshire,42.326,-73.367,l;NY,Otsego,42.636,-75.202,l
+Card Pond Dam|MA,Berkshire,42.328,-73.366,d
+Card Ponds|RI,Washington,41.374,-71.568,l
+Card Ranch|NE,Cherry,42.300,-101.902,
+Card Reservoir|OR,Lake,42.200,-119.651,l
+Card School|NY,Steuben,42.013,-77.521,sx
+Card Sound|FL,Monroe,25.332,-80.311,b
+Card Sound Golf Club|FL,Lake,28.539,-81.827,
+Carda Impoundment Dam|MN,Kanabec,45.972,-93.325,d
+Carda Impoundment Reservoir|MN,Kanabec,45.972,-93.325,l
+Cardai Hill|WA,Clark,45.908,-122.728,
+Cardale Elementary School|PA,Fayette,39.957,-79.870,s
+Cardareva Ford|MO,Shannon,37.118,-91.132,x
+Cardareva Mountain|MO,Shannon,37.133,-91.125,m
+Cardareva School|MO,Shannon,37.113,-91.127,s
+Cardareva State Forest|MO,Shannon,37.123,-91.104,o;MO,Shannon,37.137,-91.126,o
+Carde Ranch|NM,Guadalupe,34.396,-105.080,
+Carden Academy of Santa Clara|CA,Santa Clara,37.333,-121.978,s
+Carden Arbor View School|CA,San Bernardino,34.119,-117.661,s
+Carden Bottom Church|AR,Pope,35.133,-93.026,c
+Carden Cemetery|AL,Pickens,33.413,-88.096,g;AL,Russell,32.295,-85.285,g;GA,Lamar,33.115,-84.155,g;TN,Coffee,35.518,-86.089,g;TN,Polk,35.069,-84.673,g;TN,Polk,35.070,-84.673,g;TN,Sullivan,36.544,-82.272,g
+Carden Christian Academy|CA,Sacramento,38.700,-121.280,s
+Carden Christian Academy Central|AZ,Pima,32.257,-110.893,s
+Carden Day School of San Jose Lower Campus|CA,Santa Clara,37.293,-121.922,s
+Carden Day School of San Jose Upper Campus|CA,Santa Clara,37.296,-121.913,s
+Carden Elementary School|CA,Ventura,34.236,-119.045,s
+Carden Gap|TN,Anderson,36.163,-84.004,w
+Carden Jackson School|TX,Brazoria,29.546,-95.261,s
+Carden Lake|MO,Crawford,37.946,-91.285,l
+Carden Lake Dam|MO,Crawford,37.945,-91.285,d
+Carden Point Public Use Area|AR,Yell,34.965,-93.191,p
+Carden Pond|GA,Crisp,31.917,-83.718,l
+Carden Pond Dam|GA,Crisp,31.919,-83.720,d
+Carden Prospect|TN,Carter,36.285,-82.147,n
+Carden School|CA,Fresno,36.817,-119.782,s;CA,Kern,35.377,-118.916,s;CA,Riverside,33.957,-117.382,s
+Carden School of Boise|ID,Ada,43.586,-116.180,s
+Carden School of Sacramento|CA,Sacramento,38.617,-121.393,s
+Carden School of Santa Cruz|CA,Santa Cruz,36.988,-121.994,s
+Carden School of Stockton|CA,San Joaquin,38.020,-121.327,s
+Carden Sunrise Elementary School|CA,Sacramento,38.705,-121.271,sx
+Carden Traditional School|AZ,Maricopa,33.648,-112.162,s
+Carden West School|CA,Alameda,37.690,-121.899,s
+Carden of the Peaks School|AZ,Coconino,35.280,-111.510,s
+Cardenal Driving School|IL,Cook,41.903,-87.695,s
+Cardenas|NM,De Baca,34.491,-104.847,
+Cardenas Butte|AZ,Coconino,36.059,-111.843,m
+Cardenas Elementary School|IL,Cook,41.848,-87.715,s
+Cardenas Learning Center|TX,Bexar,29.440,-98.558,s
+Cardenas Mexico Museum|NC,Union,34.863,-80.741,
+Cardenas Windmill|TX,Duval,27.419,-98.713,
+Cardens Bluff Campground|TN,Carter,36.309,-82.117,
+Cardens Bluff Mine|TN,Carter,36.306,-82.114,n
+Cardens Bluff School|TN,Carter,36.312,-82.121,sx
+Carder Cemetery|WV,Lewis,39.043,-80.714,g
+Carder Ranch|CA,Los Angeles,34.483,-118.113,
+Carder School|WV,Taylor,39.368,-80.071,sx
+Carderock Park|MD,Montgomery,38.977,-77.166,p
+Carderock Springs Elementary School|MD,Montgomery,38.983,-77.172,s
+Carders|WA,Spokane,47.672,-117.199,
+Cardesa Point Campsite|ME,Piscataquis,45.900,-69.274,
+Cardetti Lake|MO,Phelps,38.033,-91.564,l
+Cardetti Lake Dam|MO,Phelps,38.033,-91.563,d
+Cardiac Hill|CA,Marin,37.898,-122.601,m
+Cardiac Lake|OR,Lane,43.713,-122.092,l
+Cardiff|OR,Lane,44.053,-123.341,x;PA,Elk,41.265,-78.522,
+Cardiff Branch San Diego County Library|CA,San Diego,33.022,-117.283,
+Cardiff Brothers Airport|TX,Fort Bend,29.729,-95.850,ax
+Cardiff Cemetery|AL,Jefferson,33.656,-86.932,g;NY,Onondaga,42.886,-76.141,g;TN,Roane,35.890,-84.632,g
+Cardiff Church|TN,Roane,35.892,-84.624,c
+Cardiff Drift Mine|AL,Jefferson,33.639,-86.935,n
+Cardiff Elementary School|CA,San Diego,33.025,-117.283,s
+Cardiff Hill|MO,Marion,39.717,-91.363,m
+Cardiff Landing|MS,Warren,32.486,-90.818,x
+Cardiff Mine|CO,El Paso,38.859,-104.747,n;MI,Iron,46.114,-88.659,n;TN,Roane,35.900,-84.630,n;UT,Salt Lake,40.608,-111.652,n
+Cardiff School|TN,Roane,35.890,-84.620,sx
+Cardiff State Beach|CA,San Diego,33.010,-117.279,p
+Cardiff Volunteer Fire Company 1|NJ,Atlantic,39.417,-74.582,
+Cardiff Volunteer Fire Company 1 Station 2|NJ,Atlantic,39.413,-74.623,
+Cardiff-By-The-Sea Towne Centre Shopping Center|CA,San Diego,33.022,-117.282,
+Cardigan Camp|NH,Merrimack,43.531,-71.830,
+Cardigan Group Mine|CO,Clear Creek,39.744,-105.551,n
+Cardigan Mountain Orchard|NH,Grafton,43.624,-71.810,
+Cardigan Mountain School|NH,Grafton,43.676,-72.041,s
+Cardigan Peak|AZ,Pima,32.365,-112.910,m
+Cardigan Station|NH,Grafton,43.571,-71.972,
+Cardin Lake|GA,Colquitt,31.093,-83.602,l;MO,Crawford,37.913,-91.285,l;MO,Pulaski,37.952,-92.077,l
+Cardin Lake Dam|GA,Colquitt,31.094,-83.600,d;MO,Crawford,37.913,-91.283,d;MO,Pulaski,37.952,-92.077,d
+Cardinal|MT,Broadwater,46.121,-111.358,x
+Cardinal Bernardin Cancer Center|IL,Cook,41.858,-87.834,h
+Cardinal Center|NC,Forsyth,36.027,-80.294,
+Cardinal Cogen Center|CA,Santa Clara,37.430,-122.176,
+Cardinal Country Club|NC,Johnston,35.527,-78.191,;NE,Furnas,40.263,-99.631,
+Cardinal Country Club Dam|NC,Guilford,36.135,-79.916,d
+Cardinal Country Club Lake|NC,Guilford,36.135,-79.916,l
+Cardinal Cove|OK,Marshall,33.871,-96.759,b
+Cardinal Cove Fire District|OK,Marshall,33.864,-96.774,
+Cardinal Creek Country Club|NY,Monroe,43.219,-77.867,
+Cardinal Creek Golf Course|IL,St. Clair,38.554,-89.856,
+Cardinal Crest Park|WI,Waukesha,43.028,-88.069,p
+Cardinal Cushing Academy|MA,Essex,42.809,-70.962,s
+Cardinal Cushing Centers at Braintree School|MA,Norfolk,42.230,-71.003,s
+Cardinal Cushing Centers at Hanover School|MA,Plymouth,42.117,-70.820,s
+Cardinal Cushing College|MA,Norfolk,42.331,-71.143,s
+Cardinal Cushing Hospital|MA,Plymouth,42.098,-71.062,h
+Cardinal Dougherty High School|PA,Philadelphia,40.047,-75.122,sx
+Cardinal Drive Church of Christ|IL,Cook,42.086,-88.021,c
+Cardinal Elementary School|IA,Jackson,42.076,-90.652,s;IA,Wapello,40.914,-92.217,s;IA,Wapello,40.964,-92.239,s;NE,Dakota,42.462,-96.402,s
+Cardinal Farley Military Academy|NY,Dutchess,41.901,-73.945,sx
+Cardinal Field|IA,Clay,43.144,-95.126,p;TX,Lavaca,29.259,-96.985,a
+Cardinal Fly Ash Retention Dam|OH,Jefferson,40.268,-80.650,d
+Cardinal Fly Ash Retention Reservoir|OH,Jefferson,40.269,-80.652,l
+Cardinal Forest Elementary School|VA,Fairfax,38.792,-77.240,s
+Cardinal Forest Park|VA,Fairfax,38.786,-77.233,p
+Cardinal Forest Plaza Shopping Center|VA,Fairfax,38.781,-77.232,
+Cardinal Gap|NM,Catron,33.361,-108.804,m
+Cardinal Gibbons High School|FL,Broward,26.185,-80.108,s;MD,Baltimore (city),39.273,-76.670,s
+Cardinal Glennon Annex|MO,St. Louis (city),38.620,-90.239,h
+Cardinal Glennon Childrens Hospital|MO,St. Louis,38.573,-90.427,h
+Cardinal Glennon Heliport|MO,St. Louis (city),38.622,-90.239,a
+Cardinal Golf Club|VA,Prince George,37.223,-77.324,
+Cardinal Hall|DC,District of Columbia,38.932,-76.999,
+Cardinal Hayes High School|NY,Bronx,40.820,-73.925,s
+Cardinal Hayes Library|NY,Bronx,40.890,-73.900,
+Cardinal Hayes Memorial High School|NY,Bronx,40.829,-73.851,s
+Cardinal Hayes School For Special Children|NY,Dutchess,41.788,-73.685,s
+Cardinal Hickey Academy|MD,Calvert,38.709,-76.638,s
+Cardinal High School|OH,Geauga,41.466,-81.067,s
+Cardinal Hill Church|KY,Jefferson,38.136,-85.805,c
+Cardinal Hill Rehabilitation Hospital|KY,Fayette,38.047,-84.542,h
+Cardinal Hill Reservoir|KY,Jefferson,38.146,-85.804,l
+Cardinal Hills Golf Course|NY,Cattaraugus,42.171,-78.971,
+Cardinal Hills Park|MN,Wright,45.284,-93.781,p
+Cardinal House|VA,Harrisonburg (city),38.438,-78.863,
+Cardinal Industrial Park|VA,Loudoun,39.100,-77.541,
+Cardinal James Gibbons Statue|DC,District of Columbia,38.932,-77.036,p
+Cardinal Joint Fire District Station 1|OH,Mahoning,41.023,-80.764,
+Cardinal Joint Fire District Station 2|OH,Mahoning,41.047,-80.724,
+Cardinal Lake|CA,Fresno,37.000,-118.428,l;GA,Gwinnett,33.976,-84.129,l;SC,Greenville,34.943,-82.363,l
+Cardinal Lake Dam|GA,Cobb,33.863,-84.530,d;GA,Gwinnett,33.978,-84.130,d
+Cardinal Lake Dam D-2871|SC,Greenville,34.943,-82.363,d
+Cardinal Maida Academy|PA,Armstrong,40.600,-79.564,s
+Cardinal Market Park|OH,Union,40.233,-83.365,p
+Cardinal Marsh State Wildlife Area|IA,Winneshiek,43.331,-92.065,p
+Cardinal McCarrick High School|NJ,Middlesex,40.483,-74.284,s
+Cardinal McCloskey Convent|NY,Albany,42.642,-73.773,c
+Cardinal McCloskey School|NY,Westchester,41.006,-73.753,s
+Cardinal Meyer Library|WI,Fond du Lac,43.777,-88.421,
+Cardinal Middle - Senior High School|IA,Wapello,40.961,-92.238,s
+Cardinal Middle School|OH,Geauga,41.463,-81.071,s
+Cardinal Mindszenty Parochial High School|NY,Chautauqua,42.477,-79.334,sx
+Cardinal Mine|CA,Inyo,37.226,-118.604,n;MT,Powell,46.820,-113.270,n;NV,Mineral,38.368,-117.936,n
+Cardinal Montessori School|VA,Prince William,38.663,-77.259,s
+Cardinal Mooney High School|MI,St. Clair,42.712,-82.495,s;NY,Monroe,43.225,-77.663,s;OH,Mahoning,41.074,-80.652,s
+Cardinal Mountain|CA,Inyo,36.999,-118.413,m
+Cardinal Newman High School|CA,Sonoma,38.494,-122.741,s;FL,Palm Beach,26.607,-80.055,s;SC,Richland,34.020,-80.971,s
+Cardinal O'Connell School|MA,Middlesex,42.630,-71.308,s
+Cardinal O'Hara High School|NY,Erie,43.000,-78.862,s;PA,Delaware,39.948,-75.347,s
+Cardinal Oaks Park|CA,Sacramento,38.612,-121.340,p
+Cardinal Pacelli Elementary School|OH,Hamilton,39.127,-84.431,s
+Cardinal Park|MN,Kandiyohi,45.102,-95.078,p;MN,Martin,43.637,-94.456,p;NE,Dakota,42.454,-96.406,p
+Cardinal Park Shopping Center|KS,Barton,38.521,-98.781,
+Cardinal Peak|MT,Powell,47.380,-113.368,m;WA,Chelan,48.103,-120.613,m
+Cardinal Point Recreation Area|OK,Pittsburg,35.075,-95.690,p
+Cardinal Pond|NV,Churchill,39.595,-118.503,l
+Cardinal Power Plant|OH,Jefferson,40.252,-80.648,
+Cardinal Quarries|VA,Smyth,36.868,-81.439,n
+Cardinal Ridge Airport|WI,Dane,42.883,-89.752,a
+Cardinal Ridge Elementary School|VA,Loudoun,38.895,-77.517,s
+Cardinal Ridge Park|MN,Scott,44.711,-93.401,p
+Cardinal School|IL,Cook,42.086,-88.021,sx
+Cardinal Shehan Center|CT,Fairfield,41.184,-73.192,
+Cardinal Shehan Elementary School|MD,Baltimore (city),39.356,-76.589,s
+Cardinal Shelter|OH,Franklin,40.004,-82.990,
+Cardinal Shopping Center|AR,Ouachita,33.535,-92.850,
+Cardinal Spellman High School|MA,Plymouth,42.093,-70.993,s;NY,Bronx,40.883,-73.841,s
+Cardinal Spellman Philatelic Museum|MA,Middlesex,42.353,-71.305,
+Cardinal Spellman Philatelic Museum Library|MA,Middlesex,42.353,-71.305,
+Cardinal Spellman School|NE,Sarpy,41.127,-95.966,s
+Cardinal Stadium|KY,Jefferson,38.202,-85.743,p;TX,Jefferson,30.044,-94.070,p
+Cardinal Stadium - Del Valle|TX,Travis,30.213,-97.653,p
+Cardinal Stadium - Fort Worth Christian School|TX,Tarrant,32.858,-97.224,p
+Cardinal Stafford Library|CO,Denver,39.692,-104.948,
+Cardinal Stritch Catholic High School|OH,Lucas,41.631,-83.470,s
+Cardinal Stritch High School|IL,Cook,41.970,-87.774,s
+Cardinal Stritch University|WI,Milwaukee,43.140,-87.909,s
+Cardinal Valley Elementary School|KY,Fayette,38.054,-84.543,s
+Cardinal Village Church|NC,Onslow,34.789,-77.425,c
+Cardinal Wright Regional School Main Campus|PA,Allegheny,40.453,-80.007,
+Cardinals Nest Airport|IN,Shelby,39.523,-85.899,a
+Cardinals Plaza Shopping Center|NH,Strafford,43.323,-70.998,
+Cardine-Keith Dam|WY,Natrona,42.693,-106.122,d
+Cardine-Keith Reservoir|WY,Natrona,42.693,-106.122,l
+Cardinell Dam|WY,Carbon,42.380,-106.824,d
+Cardinell Number 2 Dam|WY,Carbon,42.353,-106.806,d
+Cardinell Number 2 Reservoir|WY,Carbon,42.353,-106.806,l
+Cardinell Reservoir|WY,Carbon,42.380,-106.824,l
+Cardinelle Mine|CA,Tuolumne,37.994,-120.462,n
+Cardines Field|RI,Newport,41.491,-71.316,p
+Carding Machine Hill|KY,Union,37.499,-87.962,m
+Carding Mill Pond|NH,Merrimack,43.348,-71.486,l
+Carding Millpond|MA,Middlesex,42.362,-71.466,l
+Cardington|PA,Delaware,39.948,-75.253,
+Cardington - Stonehurst Fire Company Station 36|PA,Delaware,39.954,-75.254,
+Cardington Fire Department|OH,Morrow,40.499,-82.897,
+Cardington Junior High School|OH,Morrow,40.496,-82.892,s
+Cardington Village Police Department|OH,Morrow,40.499,-82.897,
+Cardington-Stonhurst Elementary School|PA,Delaware,39.957,-75.254,s
+Cardiology Clinic|NE,Lancaster,40.797,-96.653,h
+Cardiovasculaar Thoracic Surgery Center|NE,Lancaster,40.797,-96.653,h
+Cardiovascular Associates Center|IA,Woodbury,42.544,-96.406,h
+Cardome Academy|KY,Scott,38.223,-84.567,s
+Cardon Cemetery|AR,Perry,34.986,-92.783,g
+Cardon Children's Medical Center|AZ,Maricopa,33.390,-111.877,h
+Cardoza Lake|CA,Stanislaus,37.646,-120.456,l
+Cardoza Playground|DC,District of Columbia,38.912,-77.025,p
+Cardoza Shopping Center|CA,San Joaquin,37.812,-121.217,
+Cardozo Education Campus|DC,District of Columbia,38.922,-77.028,s
+Cardozo Middle School|CA,Stanislaus,37.736,-120.932,s
+Cards Camp|RI,Washington,41.433,-71.597,
+Cards Grove School|IL,Montgomery,39.328,-89.196,sx
+Cards Lake|IA,Monona,41.974,-96.095,lx
+Cards Pond|MA,Bristol,42.030,-71.222,lx
+Cards Saw Mill|RI,Kent,41.633,-71.515,x
+Cards Switch|AL,Tuscaloosa,33.070,-87.591,x
+Cardsville Church|MS,Itawamba,34.148,-88.419,c
+Cardsville Volunteer Fire Department|MS,Itawamba,34.167,-88.404,
+Cardtown School|MD,Dorchester,38.537,-76.023,s
+Cardville Cemetery|ME,Penobscot,45.047,-68.578,g
+Cardville Church|ME,Penobscot,45.071,-68.595,c
+Cardwell|MT,Jefferson,45.860,-111.952,x
+Cardwell Bridge Fishing Access Site|MT,Madison,45.852,-111.952,
+Cardwell Cemetery|IL,Saline,37.888,-88.665,g;KY,Butler,37.223,-86.484,g;KY,Hopkins,37.344,-87.365,g;MO,Dunklin,36.052,-90.312,g;MO,Ripley,36.614,-90.668,gx;MO,Webster,37.104,-92.867,g;OK,Lincoln,35.696,-96.867,g;TN,Claiborne,36.391,-83.601,g;TN,Claiborne,36.402,-83.579,g;TN,Knox,36.069,-83.822,g;TN,Weakley,36.472,-88.536,g
+Cardwell Church|TN,Roane,35.833,-84.354,c
+Cardwell Dairy|OH,Gallia,38.976,-82.358,
+Cardwell Dam|AL,Etowah,33.937,-86.055,d
+Cardwell Lake|AL,Etowah,33.937,-86.055,l;TN,Knox,36.091,-83.970,l
+Cardwell Mine|CO,Clear Creek,39.742,-105.514,n
+Cardwell Mountain|TN,Warren,35.682,-85.680,m
+Cardwell Park|NM,Bernalillo,35.123,-106.602,p
+Cardwell Point|CA,Santa Barbara,34.022,-120.296,
+Cardwell Police Department|MO,Dunklin,36.049,-90.293,
+Cardwell Ranch|TX,Sutton,30.306,-100.122,
+Cardwell School|KY,Washington,37.824,-85.034,sx;MT,Jefferson,45.857,-111.952,s;MT,Stillwater,45.677,-109.357,sx
+Cardwell Volunteer Fire Department|MO,Dunklin,36.049,-90.293,

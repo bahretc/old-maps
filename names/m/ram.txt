@@ -1,0 +1,505 @@
+Ram Airport|PA,Washington,40.233,-80.166,ax
+Ram Ambulance|MA,Hampden,42.134,-72.629,
+Ram Bay|CT,Fairfield,41.056,-73.407,b
+Ram Butte|AZ,Navajo,35.287,-110.205,m
+Ram Head Point|RI,Washington,41.390,-71.498,
+Ram Hill|MA,Hampshire,42.393,-72.785,m;PA,Adams,39.975,-77.410,m
+Ram Hollow - Hoffman Wildlife Area|IA,Delaware,42.631,-91.167,p
+Ram Hollow Reservoir|PA,Clinton,41.202,-77.456,l
+Ram Island|CT,New London,41.313,-71.979,i;MA,Barnstable,41.523,-70.681,i;MA,Essex,42.476,-70.863,i;MA,Essex,42.559,-70.778,i;MA,Essex,42.643,-70.690,i;MA,Essex,42.825,-70.880,i;MA,Plymouth,41.618,-70.802,i;MA,Plymouth,41.699,-70.750,i;ME,Androscoggin,44.322,-70.185,i;ME,Cumberland,43.550,-70.260,i;ME,Cumberland,43.637,-70.187,i;ME,Cumberland,43.747,-69.965,i;ME,Hancock,44.134,-68.613,i;ME,Hancock,44.151,-68.387,i;ME,Hancock,44.366,-68.802,i;ME,Kennebec,44.569,-69.877,i;ME,Knox,43.925,-69.304,i;ME,Knox,43.965,-69.354,i;ME,Knox,43.996,-69.168,i;ME,Knox,44.096,-68.798,i;ME,Knox,44.105,-68.672,i;ME,Knox,44.137,-69.073,i;ME,Lincoln,43.803,-69.598,i;ME,Lincoln,43.980,-69.430,i;ME,Penobscot,44.908,-68.781,i;ME,Piscataquis,45.266,-69.208,i;ME,Sagadahoc,43.836,-69.798,i;ME,Sagadahoc,43.903,-69.751,i;ME,Sagadahoc,43.955,-69.834,i;ME,Somerset,44.614,-69.785,i;ME,Waldo,44.336,-68.923,i;ME,Washington,44.491,-67.631,i;ME,Washington,44.492,-67.705,i;ME,Washington,44.575,-67.394,i;ME,York,43.467,-70.357,i;MN,St. Louis,48.474,-93.032,i;NY,Suffolk,40.915,-72.444,i;NY,Suffolk,41.077,-72.286,i;OH,Lake,41.735,-81.270,i;RI,Washington,41.371,-71.620,i;RI,Washington,41.403,-71.498,i;WA,San Juan,48.477,-122.832,i
+Ram Island Ledge Light Station|ME,Cumberland,43.631,-70.187,
+Ram Island Light|ME,Sagadahoc,43.836,-69.797,
+Ram Island Light Station|ME,Lincoln,43.803,-69.599,
+Ram Island Point|ME,Piscataquis,45.265,-69.207,
+Ram Island Yacht Club|NY,Suffolk,41.071,-72.280,
+Ram Islands|MA,Essex,42.550,-70.780,i;ME,Lincoln,43.868,-69.689,i
+Ram Lake|CA,Fresno,37.064,-118.751,l;CA,Fresno,37.544,-118.922,l;MN,Cook,47.958,-90.450,l;MT,Stillwater,45.269,-109.766,l
+Ram Lake South Waterhole|OR,Deschutes,43.642,-120.385,l
+Ram Lake Waterhole|OR,Deschutes,43.645,-120.391,l
+Ram Mesa|NM,McKinley,35.634,-108.506,m;UT,San Juan,37.726,-110.046,m
+Ram Mine|CO,Montrose,38.370,-108.763,n
+Ram Mountain|MT,Granite,46.374,-113.582,m
+Ram Pass|WY,Sublette,43.286,-109.774,w
+Ram Pasture|MA,Nantucket,41.257,-70.168,
+Ram Point|CT,New London,41.329,-71.978,;RI,Washington,41.338,-71.829,;RI,Washington,41.381,-71.537,;RI,Washington,41.426,-71.497,
+Ram Stadium|WV,Jefferson,39.434,-77.806,
+Ram Tank|AZ,Coconino,34.456,-110.800,l
+Rama Road Elementary School|NC,Mecklenburg,35.170,-80.772,s
+Rama Shrine|AZ,Coconino,36.078,-111.924,m
+Ramada Camp Inn Lake|MO,Warren,38.780,-91.143,l
+Ramada Inn Heliport|WV,Raleigh,37.793,-81.212,a
+Ramadge Lake|NM,Chaves,33.846,-104.132,l
+Ramage Cemetery|KY,Livingston,37.085,-88.328,g
+Ramage Elementary School|WV,Boone,37.983,-81.823,s
+Ramage Peak|CA,Alameda,37.791,-122.069,m
+Ramage Ranch|WY,Fremont,43.421,-107.661,
+Ramah|NM,McKinley,35.121,-108.495,
+Ramah Baptist Church|AL,Lowndes,32.051,-86.559,c;AL,Monroe,31.613,-87.139,c;GA,Fayette,33.427,-84.463,cx;MS,Franklin,31.479,-90.645,c;TN,Lawrence,35.077,-87.331,c
+Ramah Camp|WI,Vilas,46.007,-89.348,
+Ramah Cemetery|AL,Barbour,32.106,-85.398,g;AL,Conecuh,31.330,-87.179,g;AL,Monroe,31.612,-87.139,g;AL,Pike,31.861,-85.727,g;CO,El Paso,39.118,-104.163,g;GA,Clinch,30.904,-82.656,g;GA,Pierce,31.411,-82.288,g;GA,Wilkinson,32.859,-83.341,g;LA,Natchitoches,32.126,-93.099,g;MS,Franklin,31.479,-90.645,g;NM,McKinley,35.126,-108.496,g;TN,Hardeman,35.051,-89.000,g
+Ramah Church|AL,Barbour,32.106,-85.399,c;AL,Conecuh,31.331,-87.179,c;AL,Pike,31.858,-85.753,c;GA,Clinch,30.903,-82.656,c;GA,Fulton,33.515,-84.661,c;GA,Fulton,33.527,-84.661,c;GA,Lamar,32.976,-84.073,c;GA,Marion,32.322,-84.526,c;GA,Pierce,31.411,-82.288,c;GA,Wilkinson,32.859,-83.340,c;NC,Mecklenburg,35.439,-80.802,c;TN,Hardeman,35.052,-89.000,c;TN,Wilson,36.042,-86.186,c;TX,Shelby,31.952,-94.216,c
+Ramah Church Cemetery|GA,Lamar,32.975,-84.074,g;GA,Marion,32.322,-84.526,g;NC,Mecklenburg,35.440,-80.801,g
+Ramah Detention Recreation Dam|CO,El Paso,39.098,-104.209,d
+Ramah Elementary School|NM,McKinley,35.133,-108.492,s
+Ramah Grove Church|NC,Anson,34.824,-79.990,c
+Ramah High School|NM,McKinley,35.133,-108.492,s
+Ramah Indian Tribal Lands|NM,McKinley,35.148,-108.522,
+Ramah Missionary Baptist Church|FL,Marion,29.069,-82.053,c
+Ramah Navajo Community Center|NM,Cibola,34.997,-108.409,
+Ramah Navajo Police Department|NM,Cibola,34.998,-108.411,
+Ramah Presbyterian Church|SC,York,35.085,-81.346,c
+Ramah Primitive Baptist Church|AL,Pike,31.861,-85.728,c
+Ramah Reservoir|CO,El Paso,39.096,-104.210,l;NM,McKinley,35.151,-108.483,l
+Ramah Reservoir Dam|NM,McKinley,35.145,-108.489,d
+Ramah School|GA,Pierce,31.427,-82.301,sx;OH,Cuyahoga,41.430,-81.566,s;TN,Lawrence,35.078,-87.331,sx
+Ramah Volunteer Fire and Rescue|NM,McKinley,35.132,-108.494,
+Ramah Weather Station|NM,McKinley,35.133,-108.492,
+Ramaker Learning Resource Library|IA,Sioux,42.999,-96.059,
+Ramakrishna Monastery|CA,Orange,33.674,-117.611,c
+Ramaley Biology Building|CO,Boulder,40.009,-105.270,
+Ramaley Park|MN,Ramsey,45.077,-93.020,p
+Ramalynn Academy|MN,Hennepin,44.844,-93.312,s
+Ramalynn Montessori Academy|MN,Hennepin,44.844,-93.310,s
+Ramalynn Montessori School|MN,Dakota,44.734,-93.215,s
+Ramanote Peak|AZ,Santa Cruz,31.449,-111.128,m
+Ramapo|OR,Multnomah,45.480,-122.531,x
+Ramapo College Emergency Medical Services|NJ,Bergen,41.083,-74.177,
+Ramapo College of New Jersey|NJ,Bergen,41.098,-74.176,s
+Ramapo Heliport|NY,Rockland,41.108,-74.025,a
+Ramapo High School|NJ,Bergen,40.998,-74.193,s;NY,Rockland,41.136,-74.062,s
+Ramapo Lake|NJ,Passaic,41.037,-74.266,l
+Ramapo Lake Dam|NJ,Bergen,41.037,-74.259,d
+Ramapo Lutheran Church Cemetery|NJ,Bergen,41.091,-74.153,g
+Ramapo Manor Nursing Center|NY,Rockland,41.102,-74.126,
+Ramapo Mountain State Forest|NJ,Passaic,41.048,-74.261,o
+Ramapo Reformed Church|NJ,Bergen,41.095,-74.153,c
+Ramapo Reformed Church Cemetery|NJ,Bergen,41.096,-74.153,g
+Ramapo Rest Area|NY,Rockland,41.147,-74.189,
+Ramapo Ridge Middle School|NJ,Bergen,41.085,-74.162,s
+Ramapo Ridge Psychiatric Hospital|NJ,Bergen,40.985,-74.171,h
+Ramapo Station|KS,Wyandotte,39.150,-94.642,x
+Ramapo Valley Ambulance Corps|NY,Rockland,41.112,-74.111,
+Ramapo-Dunderberg Trail|NY,Orange,41.239,-74.137,t
+Ramay Junior High School|AR,Washington,36.059,-94.190,s
+Ramaz School|NY,New York,40.779,-73.957,s
+Rambadt Memorial Park|MI,Osceola,43.885,-85.515,p
+Rambam Day School|GA,Chatham,32.030,-81.108,s
+Rambaud Lake|WY,Sublette,42.937,-109.522,l
+Rambaud Number 1 Dam|WY,Sweetwater,42.070,-108.631,d
+Rambaud Number 1 Reservoir|WY,Sweetwater,42.070,-108.631,l
+Rambaud Number 2 Dam|WY,Sweetwater,42.075,-108.574,d
+Rambaud Number 2 Reservoir|WY,Sweetwater,42.075,-108.574,l
+Rambaud Peak|CA,Fresno,37.039,-118.596,m
+Rambaut Dam|NJ,Bergen,40.998,-74.165,d
+Rambaut Lake|NJ,Bergen,40.998,-74.166,l
+Rambay Church|SC,Clarendon,33.657,-80.316,c
+Rambay School|SC,Clarendon,33.650,-80.323,sx
+Rambeaus Ferry|LA,LaSalle,31.672,-92.366,x
+Ramberg School|MT,Blaine,48.372,-109.063,sx
+Rambiker Falls|ID,Shoshone,47.019,-115.088,f
+Rambin School|LA,De Soto,31.916,-93.509,s
+Ramble Creek Baptist Church|TN,Benton,36.204,-88.078,c
+Ramble Creek Cemetery|TN,Benton,36.204,-88.078,g
+Ramble School|AR,Garland,34.524,-93.051,s
+Rambler Guard Station|WY,Carbon,41.148,-107.031,
+Rambler Hole|FL,Charlotte,26.846,-82.299,b
+Rambler Lode Mine|SD,Custer,43.746,-103.560,n
+Rambler Mine|CO,Boulder,39.947,-105.509,n;CO,Montrose,38.366,-108.750,n;CO,San Miguel,38.083,-108.750,n;NM,Luna,32.178,-108.096,n;NV,Clark,35.451,-114.916,n;NV,Lander,40.614,-117.089,n;WY,Albany,41.220,-106.282,n;WY,Carbon,41.159,-106.997,n;WY,Laramie,41.168,-105.221,n
+Rambler Park|IA,Jefferson,41.131,-92.084,p
+Rambler Point Mine|CO,Montrose,38.370,-108.763,n
+Rambler Recreation Center|PA,Philadelphia,40.002,-75.113,
+Rambler Rose Mine|CO,San Miguel,38.076,-108.750,n
+Ramblers Camp|MO,Stone,36.806,-93.474,x
+Ramblers Park|WA,Yakima,46.635,-120.593,
+Ramblewood|PA,Bucks,40.152,-74.897,
+Ramblewood Country Club|NJ,Burlington,39.923,-74.935,
+Ramblewood Elementary School|CA,Santa Clara,37.296,-121.811,s;FL,Broward,26.248,-80.244,s
+Ramblewood Farm|PA,Bucks,40.241,-75.039,
+Ramblewood Field|VA,Rockingham,38.413,-78.887,p
+Ramblewood Middle School|FL,Broward,26.237,-80.238,s
+Ramblewood Park|CT,New London,41.347,-71.988,p;MN,Kandiyohi,45.106,-95.057,p
+Ramblewood Plaza|FL,Broward,26.236,-80.236,
+Ramblewood Ski Trail|MI,Emmet,45.467,-84.899,t
+Ramblewood South Center|FL,Broward,25.984,-80.192,
+Rambling Hills Park|IL,Lake,42.213,-88.023,p
+Rambling River Park|MN,Dakota,44.641,-93.154,p
+Rambling Road Park|MI,Washtenaw,42.259,-83.591,p
+Rambling Rotors Heliport|OR,Union,45.317,-118.034,a
+Rambo Airfield|VA,Fauquier,38.526,-77.688,a
+Rambo Bridge|SC,Lexington,33.702,-81.284,r
+Rambo Cemetery|AR,Benton,36.303,-93.874,g;TN,Lincoln,35.186,-86.818,g;TN,Marshall,35.394,-86.760,g;TN,Marshall,35.396,-86.771,g;TX,Cass,32.898,-94.105,g
+Rambo Church|AR,Searcy,35.814,-92.664,c;MO,Phelps,37.629,-91.881,c
+Rambo House|IL,McLean,40.508,-88.993,
+Rambo Lake|TN,Lincoln,35.125,-86.535,l
+Rambo Lake Dam|TN,Lincoln,35.125,-86.534,d
+Rambo Mine|MO,Dallas,37.798,-92.982,n
+Rambo Mountain|TN,Knox,35.868,-83.912,m
+Rambo Point|TX,Coryell,31.262,-97.711,
+Rambo Ranch|AZ,Cochise,31.467,-110.241,
+Rambo Reservoir|OR,Benton,44.327,-123.413,l
+Rambo School|MO,Phelps,37.643,-91.880,s
+Rambo Tank|AZ,Coconino,35.620,-112.356,l
+Rambos Field|SC,Abbeville,34.103,-82.279,a
+Rambos Mill|SC,Lexington,33.702,-81.285,x
+Ramboz Peak|AZ,Gila,33.462,-110.781,m
+Rambrandt School|SD,Gregory,43.227,-99.268,s
+Ramcharger Dam|MT,Glacier,48.915,-112.224,d
+Ramco Claims Mine|CO,Dolores,37.693,-108.030,n
+Ramco Plaza Shopping Center|OH,Lucas,41.720,-83.588,
+Ramelli Ranch|CA,Plumas,39.823,-120.419,;CA,Plumas,39.825,-120.410,
+Ramer Baptist Church|TN,McNairy,35.072,-88.618,c
+Ramer Cemetery|IN,Cass,40.679,-86.284,g;IN,Miami,40.655,-85.970,g;TN,McNairy,35.078,-88.618,g
+Ramer Center School|WV,Berkeley,39.460,-77.969,sx
+Ramer Church|AL,Houston,31.034,-85.330,c;AL,Lowndes,32.136,-86.772,cx
+Ramer Elementary School|TN,McNairy,35.072,-88.618,s
+Ramer Field|WI,Pierce,44.846,-92.624,p
+Ramer Fire Department|TN,McNairy,35.071,-88.620,
+Ramer Lake|CA,Imperial,33.077,-115.512,l
+Ramer Memorial School|WV,Berkeley,39.460,-77.969,sx
+Ramer Pond|FL,Holmes,30.876,-85.923,q
+Ramer School|AR,Greene,36.245,-90.446,sx
+Ramer Tank|AZ,Gila,34.194,-110.800,l
+Ramers Chapel United Methodist Church|AR,Greene,36.235,-90.443,c
+Ramerth Airport|MN,Nobles,43.831,-95.556,ax
+Rames|OR,Clackamas,45.216,-122.620,x
+Rames Farm Pond|SC,Williamsburg,33.579,-79.439,l
+Rames Khayat Memorial Park|MS,Jackson,30.410,-88.543,p
+Rames Lake|ND,Rolette,48.959,-99.873,l
+Rameses School|TX,Bexar,29.423,-98.474,s
+Ramey - Hester Cemetery|GA,Walton,33.798,-83.651,g
+Ramey 1 Airport|OK,Stephens,34.614,-98.023,a
+Ramey Branch Church|KY,Johnson,37.874,-82.874,c
+Ramey Cemetery|AL,Hale,32.684,-87.708,g;KY,Rowan,38.065,-83.431,g;VA,Buchanan,37.351,-82.209,g;VA,Scott,36.754,-82.685,g;VA,Scott,36.816,-82.431,g;VA,Scott,36.851,-82.443,g;VA,Wise,36.926,-82.456,g;WV,Cabell,38.245,-82.278,g;WV,Lincoln,38.139,-82.270,g;WV,Wayne,38.135,-82.391,g
+Ramey Chapel|KY,Fleming,38.371,-83.535,c
+Ramey Chapel Cemetery|AL,Hale,32.817,-87.558,g
+Ramey Creek Picnic Area|KY,Rowan,38.096,-83.458,
+Ramey Elementary School|TX,Smith,32.360,-95.325,s
+Ramey Farm|MN,Redwood,44.459,-94.998,
+Ramey Hill|ID,Valley,44.831,-114.867,m
+Ramey House|TX,Smith,32.342,-95.299,
+Ramey Memorial Park|KY,Magoffin,37.751,-83.071,p
+Ramey Mines|CO,Las Animas,37.305,-104.592,n
+Ramey Mountain|GA,Towns,34.954,-83.810,m
+Ramey Park|MT,Lewis and Clark,46.594,-112.015,p
+Ramey School|MO,Harrison,40.522,-94.065,s;SD,Haakon,44.384,-101.980,s;TX,Smith,32.360,-95.324,s
+Ramey Tank|NM,Lincoln,33.478,-105.396,l
+Ramey Volunteer Fire Company Station 24|PA,Clearfield,40.800,-78.403,
+Rameys Chapel|AL,Hale,32.817,-87.556,c;MS,Lafayette,34.306,-89.462,cx
+Rameys Dock|TN,Perry,35.597,-88.023,
+Ramgoh Marina|FL,Broward,26.066,-80.207,u
+Ramhead Tank|AZ,Navajo,36.148,-110.148,l
+Ramhorn Campground|CA,Lassen,40.707,-120.252,
+Ramhurst Graded School|GA,Murray,34.696,-84.733,sx
+Ramirez Cemetery|TX,Brooks,26.939,-98.152,g;TX,Duval,27.298,-98.406,g;TX,Duval,27.604,-98.266,g;TX,Jim Hogg,26.897,-98.597,g;TX,Jim Hogg,26.965,-98.583,g
+Ramirez Cemetery DV - C034|TX,Duval,27.345,-98.410,g
+Ramirez Elementary School|TX,Hidalgo,26.215,-98.189,s;TX,La Salle,28.436,-99.241,s;TX,Lubbock,33.589,-101.860,s
+Ramirez Lake Dam|TX,Zapata,27.019,-99.357,d
+Ramirez Park|TX,Bexar,29.332,-98.531,p
+Ramirez Playground|NY,Kings,40.706,-73.936,p
+Ramirez Tank|TX,Presidio,30.401,-103.806,l
+Ramirez Unnamed Cemetery|TX,Duval,27.344,-98.413,g
+Ramirez Windmill|NM,Harding,35.496,-103.680,;TX,Goliad,28.566,-97.471,;TX,Jim Hogg,26.910,-98.840,
+Ramirito Ranch|TX,Jim Hogg,26.790,-98.594,
+Ramis School|SD,Gregory,43.010,-99.491,s
+Ramita Windmill|TX,Kenedy,27.008,-97.929,
+Rammage Cemetery|OK,Cimarron,36.507,-102.706,g
+Ramme Airport|IL,DeKalb,42.130,-88.701,ax
+Ramme School|IL,Livingston,41.035,-88.814,sx
+Rammed Earth House|DC,District of Columbia,38.925,-76.987,
+Rammell Mountain|WY,Teton,43.903,-110.902,m
+Rammler Golf and Country Club|MI,Macomb,42.576,-82.982,
+Ramola School|MS,Claiborne,31.963,-90.943,sx
+Ramon Baca House Historic Site|NM,Grant,32.628,-107.867,
+Ramon Esquerra Ranch|AZ,Mohave,34.255,-114.005,
+Ramon Garcia Recreation Center|CA,Los Angeles,34.027,-118.206,p
+Ramon Gorza Elementary School|CA,Kern,35.372,-118.953,s
+Ramon Jaramillo House and Barn Historic Site|NM,Rio Arriba,36.727,-106.533,
+Ramon Lakes|NM,Harding,36.157,-104.026,l;WA,Okanogan,48.987,-120.382,l
+Ramon Lucio Memorial Park|TX,Hays,29.875,-97.934,p
+Ramon Ranch|TX,La Salle,28.042,-99.306,
+Ramon Sanchez Cemetery|NM,Taos,36.181,-105.699,g
+Ramon Tank|AZ,Coconino,35.215,-111.988,l;AZ,Pima,32.183,-111.288,l;AZ,Yavapai,33.966,-112.406,l;NM,Catron,33.361,-108.320,l
+Ramon Windmill|NM,Harding,35.825,-103.734,;NM,Luna,31.886,-107.449,
+Ramona Air Attack Base|CA,San Diego,33.041,-116.909,
+Ramona Airport|CA,San Diego,33.040,-116.913,a
+Ramona Avenue Christian Center|CA,Los Angeles,34.111,-117.789,c
+Ramona Bowl Museum|CA,Riverside,33.720,-116.949,
+Ramona Branch San Diego County Library|CA,San Diego,33.039,-116.874,
+Ramona Campground|CA,Riverside,33.616,-116.661,
+Ramona Cemetery|OK,Washington,36.522,-95.921,g;SD,Lake,44.123,-97.210,g
+Ramona Chamber of Commerce|CA,San Diego,33.040,-116.870,
+Ramona Community Center|CA,San Diego,33.051,-116.859,
+Ramona Community Park|CA,San Diego,33.049,-116.864,p
+Ramona Convent Secondary School|CA,Los Angeles,34.074,-118.140,s
+Ramona Convent of the Holy Names|CA,Los Angeles,34.073,-118.140,c
+Ramona Dam|CO,Larimer,40.800,-105.606,d
+Ramona Duck Farm|CA,San Diego,33.068,-116.858,
+Ramona Elementary School|CA,Los Angeles,33.884,-118.135,s;CA,Los Angeles,33.909,-118.358,s;CA,Los Angeles,34.076,-118.129,s;CA,Los Angeles,34.092,-118.300,s;CA,Riverside,33.736,-116.945,s;CA,Riverside,33.920,-117.230,s;CA,San Bernardino,34.052,-117.713,s;CA,San Diego,33.042,-116.865,s;FL,Duval,30.313,-81.743,s;TX,El Paso,31.758,-106.389,s
+Ramona Falls|OR,Clackamas,45.380,-121.776,f
+Ramona Fire Department|OK,Washington,36.531,-95.921,;SD,Lake,44.120,-97.215,
+Ramona First Baptist Church|CA,San Diego,33.041,-116.866,c
+Ramona Gardens Park|CA,Los Angeles,34.056,-118.196,p;CA,San Luis Obispo,35.123,-120.620,p
+Ramona Guard Station|CA,San Diego,33.009,-116.957,
+Ramona Heli-Tack|CA,San Diego,33.041,-116.908,
+Ramona High School|CA,Riverside,33.941,-117.413,s;CA,San Diego,33.027,-116.869,s
+Ramona Junior High School|CA,San Bernardino,34.024,-117.705,s
+Ramona Lake|CA,Fresno,37.250,-118.782,l;MO,St. Louis,38.724,-90.323,l;MT,Madison,44.908,-111.415,l;OK,Washington,36.523,-95.927,l;UT,Summit,40.687,-111.010,l
+Ramona Landfill|CA,San Diego,33.085,-116.863,
+Ramona Middle School|CA,Los Angeles,34.116,-117.789,s
+Ramona Mine|AZ,Pinal,32.586,-111.898,n;CO,Teller,38.736,-105.143,n
+Ramona Opportunity High Alternative School|CA,Los Angeles,34.034,-118.192,s
+Ramona Park|CA,Los Angeles,33.873,-118.155,p;CA,Los Angeles,33.897,-118.050,p;MI,Genesee,43.029,-83.709,p
+Ramona Park Campground|WA,Chelan,47.958,-120.292,
+Ramona Park Church|FL,Columbia,30.083,-82.602,c
+Ramona Plaza Shopping Center|CA,Riverside,33.749,-116.958,
+Ramona Police Department|OK,Washington,36.532,-95.922,
+Ramona Post Office|MI,Newaygo,43.604,-85.802,sx
+Ramona Railroad Station|KY,Bell,36.772,-83.645,x
+Ramona School|CA,Los Angeles,33.898,-118.050,s
+Ramona Shopping Center|CA,San Diego,33.038,-116.874,
+Ramona Station|MI,Newaygo,43.604,-85.802,
+Ramona Town Center Shopping Center|CA,San Bernardino,34.056,-117.706,
+Ramona Trail|CA,Riverside,33.606,-116.666,t
+Ramona United Methodist Church|CA,San Diego,33.011,-116.909,c
+Ramona Wastewater Plant|KS,Marion,38.607,-97.059,
+Ramona-Alessandro Elementary School|CA,San Bernardino,34.113,-117.319,s
+Ramone Aponte Park|NY,New York,40.761,-73.989,p
+Ramons Tank|TX,El Paso,31.889,-106.097,l
+Ramos Cemetery|TX,Duval,27.343,-98.397,g
+Ramos Park|CA,Santa Clara,37.426,-122.109,p
+Ramot Lakes|PA,Monroe,41.083,-75.429,l
+Ramoth Baptist Church|VA,Stafford,38.422,-77.469,c
+Ramoth Baptist Church Cemetery|VA,Stafford,38.422,-77.470,g
+Ramoth Gilead Church|NC,Pasquotank,36.431,-76.397,c
+Ramp Church|WV,Summers,37.757,-80.806,c
+Ramp Gap|GA,Gilmer,34.727,-84.330,w;GA,Towns,34.886,-83.676,w
+Ramp Holiness Church|WV,Summers,37.751,-80.821,c
+Ramp Playground|PA,Philadelphia,40.048,-75.025,p
+Ramp Road Industrial Park|CT,Hartford,41.837,-72.934,
+Ramp Run|WV,Braxton,38.572,-80.669,
+Rampage Mountain|MT,Flathead,48.346,-113.589,m
+Rampart Dam|CO,El Paso,39.975,-104.962,d
+Rampart Emergency Medical Services|MI,Delta,45.756,-87.071,
+Rampart High School|CO,El Paso,38.949,-104.772,s
+Rampart Hills|CO,Montezuma,37.431,-108.199,m
+Rampart Lake|WA,Okanogan,48.822,-120.446,l
+Rampart Lakes|WA,Kittitas,47.416,-121.340,l
+Rampart Mountain|MT,Flathead,47.599,-113.247,m;MT,Jefferson,46.056,-112.472,m;NY,St. Lawrence,44.131,-74.726,m;WA,Chelan,48.035,-120.730,m
+Rampart Pass|WY,Park,44.248,-109.845,w
+Rampart Peak|WY,Sublette,43.202,-109.667,m
+Rampart Reservoir|CO,El Paso,38.981,-104.970,l
+Rampart Reservoir Recreation Area|CO,El Paso,38.976,-104.981,
+Rampike Hill|PA,Adams,39.985,-77.242,m
+Rampshire Lake|MO,Chariton,39.594,-93.263,l
+Rampton Cemetery|IA,Benton,42.187,-92.261,g
+Rampy Lake|TX,Anderson,31.994,-96.006,l;TX,Montgomery,30.392,-95.678,l
+Rampy Lake Dam|TX,Montgomery,30.392,-95.677,d
+Ramrock Mountain|GA,Union,34.673,-84.016,m
+Ramrod Key|FL,Monroe,24.661,-81.414,i
+Rams Athletic Field|CT,Windham,41.721,-71.913,p
+Rams Butte|OR,Lake,43.263,-120.035,m
+Rams Butte Reservoir|OR,Lake,43.269,-120.018,l
+Rams Field|AL,Hale,32.873,-87.734,p
+Rams Head|MA,Dukes,41.477,-70.786,;VT,Rutland,43.625,-72.823,m
+Rams Head Center Recreation Center|NC,Orange,35.906,-79.046,
+Rams Head Cove|NV,Clark,35.272,-114.596,b
+Rams Hill Country Club|CA,San Diego,33.186,-116.317,
+Rams Horn Dam|CO,Garfield,40.045,-107.051,d
+Rams Horn Lake|CO,Garfield,40.046,-107.049,l
+Rams Horn Mountain|CO,Larimer,40.332,-105.545,m
+Rams Horn Rock|MA,Essex,42.537,-70.871,i
+Rams Horn Tump|MD,Worcester,38.089,-75.327,i
+Rams Horn Tunnel|CO,Larimer,40.338,-105.545,v
+Rams Lake|VA,Spotsylvania,38.181,-77.756,l
+Rams Lake Dam|VA,Spotsylvania,38.182,-77.756,d
+Rams Pond|CT,Hartford,41.699,-72.598,l
+Rams Shopping Center|AZ,Pima,32.265,-110.914,
+Ramsaeur Mountain|GA,Gordon,34.430,-84.693,m
+Ramsak Airport|OK,Stephens,34.547,-97.908,a
+Ramsay|MT,Silver Bow,46.002,-112.681,
+Ramsay Camp|NH,Coos,44.922,-71.281,x
+Ramsay Dairy Farm|OH,Ashland,40.975,-82.329,
+Ramsay Elementary School|IA,Wright,42.850,-93.611,s
+Ramsay Hall|AL,Jefferson,33.483,-86.908,
+Ramsay High School|AL,Jefferson,33.498,-86.800,s;PA,Westmoreland,40.149,-79.548,s
+Ramsay Island|MI,Marquette,46.520,-88.054,i
+Ramsay Knox Dam|VA,Nelson,37.732,-78.710,d
+Ramsay Knox Pond|VA,Nelson,37.732,-78.709,l
+Ramsay Lake|MD,Anne Arundel,38.901,-76.500,b
+Ramsay Lakes|NE,Garden,41.851,-102.465,l
+Ramsay Memorial United Methodist Church|MS,Harrison,30.450,-89.051,c
+Ramsay Mountain|VA,Wythe,36.968,-80.936,m
+Ramsay Number One Mine|CO,Moffat,40.416,-107.266,n
+Ramsay Park|CA,Santa Cruz,36.916,-121.768,p
+Ramsay Ranch|WY,Sweetwater,41.203,-109.248,
+Ramsay Reservoir|CO,Montezuma,37.593,-108.246,l
+Ramsay School|MI,Grand Traverse,44.527,-85.778,;MT,Silver Bow,46.005,-112.687,s
+Ramsay Station|MI,Gogebic,46.474,-90.001,x
+Ramsaytown United Methodist Cemetery|PA,Jefferson,41.079,-79.079,g
+Ramsbottom Cowcamp|WY,Johnson,43.931,-106.845,
+Ramsbottom Dam|WY,Johnson,44.033,-106.629,d
+Ramsbottom Ranch|WY,Johnson,43.934,-106.789,
+Ramsbottom Reservoir|WY,Johnson,44.033,-106.629,l
+Ramsdale Place|NM,Lincoln,33.802,-105.723,
+Ramsdall Pond|MA,Worcester,42.554,-71.992,l
+Ramsdell Cove|ME,Washington,44.558,-67.768,b
+Ramsdell Elementary School|NY,Onondaga,43.068,-76.471,s
+Ramsdell Lake|WI,Forest,45.982,-88.718,l
+Ramsdell Lot|ME,York,43.207,-70.649,g;ME,York,43.227,-70.628,g;ME,York,43.237,-70.611,g
+Ramsdell Post|MT,Flathead,48.172,-114.190,x;MT,Lincoln,48.929,-115.055,x
+Ramsdell Theatre Historical Marker|MI,Manistee,44.246,-86.324,p
+Ramsdell Theatre Opera House|MI,Manistee,44.246,-86.324,
+Ramsden Lake|GA,DeKalb,33.798,-84.116,l
+Ramsden Lake Dam|GA,DeKalb,33.798,-84.117,d
+Ramsdill Cemetery|NY,Saratoga,43.048,-73.734,g
+Ramsell Mill|NV,Lyon,39.264,-119.640,
+Ramseur Cemetery|TX,Williamson,30.555,-97.217,g
+Ramseur Church|NC,Cleveland,35.365,-81.566,c
+Ramseur Elementary School|NC,Randolph,35.739,-79.653,s
+Ramseur Fire Department Station 4|NC,Randolph,35.733,-79.650,
+Ramseur Lake|NC,Randolph,35.733,-79.656,l
+Ramseur Lake Dam|NC,Randolph,35.733,-79.656,d
+Ramseur Police Department|NC,Randolph,35.732,-79.654,
+Ramseur School|NC,Cleveland,35.370,-81.570,s
+Ramsey|CA,Calaveras,38.372,-120.177,;IA,Kossuth,43.304,-94.030,;OR,Gilliam,45.691,-120.443,x;VA,Albemarle,38.035,-78.767,;WY,Carbon,41.893,-106.483,
+Ramsey - Stanley - King Cemetery|VA,Franklin,36.853,-79.971,g
+Ramsey Ambulance Corps|NJ,Bergen,41.056,-74.137,
+Ramsey Bar|CA,Butte,39.917,-121.428,
+Ramsey Bridge|TN,Bradley,35.056,-84.860,r
+Ramsey Cascades|TN,Sevier,35.708,-83.300,f
+Ramsey Cemetery|AL,Franklin,34.553,-87.695,g;AL,Macon,32.454,-85.801,g;AR,Izard,36.100,-91.785,g;AR,Sebastian,35.130,-94.357,g;AR,Sebastian,35.164,-94.357,g;AR,Stone,35.858,-92.318,g;GA,Brooks,30.735,-83.738,g;GA,Murray,34.696,-84.736,g;IA,Des Moines,40.930,-91.338,g;IL,Effingham,39.205,-88.574,g;IL,Hancock,40.303,-91.043,g;IN,Hendricks,39.639,-86.395,g;KS,Ness,38.575,-99.642,g;KY,Garrard,37.507,-84.467,g;KY,Hopkins,37.370,-87.646,g;KY,Wayne,36.804,-84.722,g;KY,Webster,37.435,-87.686,g;MO,Cape Girardeau,37.440,-89.742,g;MO,Maries,38.058,-91.943,g;MO,Miller,38.189,-92.365,g;MO,Phelps,37.967,-91.990,g;MO,Pulaski,37.733,-92.075,g;MS,Harrison,30.640,-88.906,g;MS,Jackson,30.709,-88.872,g;NC,Madison,35.826,-82.675,g;NC,Madison,35.833,-82.513,g;NC,Madison,35.849,-82.552,g;NC,Madison,35.865,-82.580,g;SC,Dillon,34.470,-79.469,g;SD,McCook,43.833,-97.242,g;TN,Bradley,35.191,-84.811,g;TN,Crockett,35.738,-89.067,g;TN,Hamblen,36.293,-83.189,g;TN,Lincoln,35.200,-86.681,g;TN,Maury,35.437,-86.974,g;TX,Erath,32.233,-98.289,g;VA,Dickenson,37.114,-82.320,g;VA,Franklin,36.845,-79.913,g;VA,Franklin,36.869,-79.898,g;VA,Franklin,36.891,-79.865,g;VA,Scott,36.855,-82.449,g;VT,Caledonia,44.575,-72.136,g;WI,Grant,42.782,-90.997,g;WI,Polk,45.296,-92.687,g;WV,Clay,38.441,-80.921,g
+Ramsey Chapel|IL,Effingham,39.204,-88.575,cx;MS,Harrison,30.675,-88.917,c;TN,Greene,36.171,-82.979,c
+Ramsey Church|AL,Macon,32.454,-85.801,c;IA,Kossuth,43.304,-94.030,c;SD,McCook,43.833,-97.228,c
+Ramsey City Hall|IL,Fayette,39.143,-89.107,
+Ramsey Country Club|NJ,Bergen,41.051,-74.133,
+Ramsey County Center West|MN,Ramsey,44.943,-93.095,
+Ramsey County Community Corrections Juvenile Detention Center|MN,Ramsey,44.948,-93.098,
+Ramsey County Courthouse|ND,Ramsey,48.114,-98.860,
+Ramsey County Jail|ND,Ramsey,48.107,-98.867,
+Ramsey County Sheriff's Office|MN,Ramsey,44.957,-93.086,;ND,Ramsey,48.107,-98.867,
+Ramsey County Waterfowl Production Area|ND,Ramsey,48.468,-98.601,p
+Ramsey Creek Church|MO,Pike,39.294,-90.915,c;MS,Harrison,30.633,-88.918,c
+Ramsey Creek County Park|NC,Mecklenburg,35.465,-80.901,p
+Ramsey Creek Diversion Channel|MO,Scott,37.219,-89.550,l
+Ramsey Dam|CO,Elbert,39.235,-104.317,d;MN,Mower,43.715,-92.960,d;VA,Bedford,37.452,-79.315,d
+Ramsey Elementary School|ID,Kootenai,47.716,-116.805,s;IL,Fayette,39.141,-89.113,s;MN,Anoka,45.244,-93.414,s;PA,Monroe,40.989,-75.194,s;WV,Mercer,37.268,-81.223,sx
+Ramsey Falls|MN,Redwood,44.546,-95.126,f
+Ramsey Family Cemetery|PA,Huntingdon,40.145,-77.940,g
+Ramsey Ferry|AR,Independence,35.758,-91.638,x;GA,Stephens,34.612,-83.233,x;SC,Oconee,34.612,-83.233,x;TN,Knox,35.960,-83.850,x
+Ramsey Fire Department|NJ,Bergen,41.057,-74.137,
+Ramsey Fire Department Station 1|MN,Anoka,45.244,-93.471,
+Ramsey Fire Department Station 2|MN,Anoka,45.248,-93.410,
+Ramsey Fire Protection District|IL,Fayette,39.141,-89.109,
+Ramsey Ford|MO,Pulaski,37.739,-92.073,
+Ramsey Ford Bridges|NC,Columbus,34.070,-78.688,r
+Ramsey Gap|NC,Madison,35.925,-82.815,w;VA,Augusta,38.075,-79.447,w;VA,Nelson,37.856,-78.962,w
+Ramsey Golf Club|MN,Mower,43.712,-92.961,
+Ramsey Hall|OR,Wasco,45.430,-121.234,
+Ramsey Heights Baptist Church|TN,Knox,35.977,-83.842,c
+Ramsey High School|CA,Riverside,33.918,-116.784,s;IL,Fayette,39.141,-89.115,s;NJ,Bergen,41.057,-74.135,s
+Ramsey Hill|AL,Calhoun,33.691,-85.790,m;AR,Independence,35.739,-91.630,m;NH,Cheshire,43.081,-72.395,m;PA,York,40.104,-76.889,m;TX,Cochran,33.738,-102.745,m
+Ramsey Hills Nature Trail|IL,Fayette,39.153,-89.136,t
+Ramsey Home|IA,Polk,41.606,-93.565,h
+Ramsey Homestead|WY,Fremont,42.794,-107.736,
+Ramsey Industrial Park|NJ,Bergen,41.074,-74.129,
+Ramsey International Fine Arts Elementary School|MN,Hennepin,44.913,-93.279,s
+Ramsey Island|IA,Louisa,41.263,-91.106,i;OR,Multnomah,45.629,-122.768,ix
+Ramsey Junior High School|AR,Sebastian,35.352,-94.411,s
+Ramsey Key|FL,Collier,25.899,-81.655,i
+Ramsey Knob|AR,Stone,35.966,-92.358,m
+Ramsey Lake|IL,Fayette,39.163,-89.131,l;MI,Delta,45.992,-86.755,l;MN,Wright,45.205,-93.989,l;MN,Wright,45.208,-93.996,l;MT,Lincoln,48.108,-115.610,l;OK,Canadian,35.514,-97.689,l;OR,Multnomah,45.630,-122.763,l;SC,Sumter,33.847,-80.560,l;TN,Grundy,35.329,-85.739,l
+Ramsey Lake Dam|IL,Fayette,39.160,-89.136,d;MN,Wright,45.205,-93.989,d;TN,Grundy,35.334,-85.737,d
+Ramsey Lake Golf Course|IL,Fayette,39.161,-89.108,
+Ramsey Lake State Park|IL,Fayette,39.164,-89.136,p
+Ramsey Landing|AR,White,35.452,-91.776,
+Ramsey Magnet School of Science|ID,Kootenai,47.716,-116.804,s
+Ramsey Memorial United Methodist Church|VA,Richmond (city),37.484,-77.503,c
+Ramsey Middle School|MN,Ramsey,44.941,-93.172,s
+Ramsey Mill Pond|MN,Mower,43.714,-92.958,l;NC,Chatham,35.620,-79.100,l
+Ramsey Mill Site|AR,Monroe,34.683,-91.353,
+Ramsey Millpond Dam|NC,Chatham,35.620,-79.100,d
+Ramsey Mine|AR,Saline,34.563,-92.501,n;AZ,La Paz,33.629,-113.979,n;NV,Lyon,39.465,-119.385,n;OR,Josephine,42.022,-123.529,n;OR,Josephine,42.420,-123.600,n
+Ramsey Mountain|ID,Lemhi,44.873,-113.582,m;NC,Buncombe,35.769,-82.497,m;TN,Cocke,36.071,-83.207,m;VA,Augusta,38.094,-78.817,m
+Ramsey Municipal Office|MN,Anoka,45.244,-93.411,
+Ramsey Park|MN,Nicollet,44.344,-93.963,p;MN,Redwood,44.546,-95.122,p;MN,Washington,45.054,-92.824,p;TX,Cameron,26.187,-97.662,p;TX,Cameron,26.188,-97.662,p;WI,Sauk,43.529,-90.022,p
+Ramsey Park Grange|OR,Wasco,45.430,-121.235,
+Ramsey Park Swayback Bridge|MN,Redwood,44.550,-95.125,r
+Ramsey Path|PA,Fulton,40.102,-77.934,t
+Ramsey Peak|AZ,Cochise,31.433,-110.335,m;CO,Larimer,40.525,-105.614,m;WA,Okanogan,48.561,-120.112,m;WY,Sweetwater,41.176,-109.257,m
+Ramsey Pioneer Cemetery|SD,McCook,43.842,-97.217,g
+Ramsey Plantation|LA,Pointe Coupee,30.654,-91.487,
+Ramsey Playground|TX,Travis,30.313,-97.744,p
+Ramsey Point|FL,Levy,29.135,-82.808,;KY,Wayne,36.954,-84.938,;WA,Pacific,46.568,-123.920,
+Ramsey Police Department|IL,Fayette,39.141,-89.109,;MN,Anoka,45.232,-93.459,;NJ,Bergen,41.058,-74.144,
+Ramsey Pond|FL,Hernando,28.587,-82.371,q;SC,Darlington,34.294,-79.916,l;SC,Oconee,34.614,-83.223,l
+Ramsey Ranch|KS,Cowley,37.191,-96.557,;OR,Harney,43.860,-119.343,
+Ramsey Reformed Cemetery|IA,Kossuth,43.305,-94.029,g
+Ramsey Rescue Squad|NJ,Bergen,41.057,-74.137,
+Ramsey Reservoir|CO,Elbert,39.235,-104.317,l
+Ramsey Residence Hall|KS,Johnson,38.876,-94.785,
+Ramsey Ridge Church|IN,Lawrence,38.943,-86.409,c
+Ramsey Ridge School|VA,Dickenson,37.111,-82.319,s
+Ramsey Road Church of Christ|AZ,Cochise,31.468,-110.255,c
+Ramsey Saddle|NM,Grant,32.773,-108.585,w
+Ramsey School|IL,Iroquois,40.726,-87.919,sx;KS,Stevens,37.257,-101.248,sx;MN,Chippewa,44.959,-95.720,s;MN,Freeborn,43.641,-93.367,s;MN,Ramsey,44.941,-93.172,s;MO,Pike,39.293,-90.916,sx;OH,Miami,39.998,-84.078,sx;OH,Preble,39.626,-84.741,sx;PA,Union,41.035,-76.945,s;TN,Hancock,36.544,-83.297,s;TN,Knox,35.977,-83.843,s;TX,Bastrop,30.321,-97.313,s;VA,Franklin,36.857,-79.977,sx;VA,Pittsylvania,36.983,-79.415,sx;WV,Clay,38.441,-80.923,sx
+Ramsey Slide Tank|AZ,Navajo,34.897,-109.910,l
+Ramsey Slough|AR,Independence,35.746,-91.647,l
+Ramsey Springs|OR,Lake,43.355,-120.457,x
+Ramsey Springs Boat Ramp|MS,Stone,30.774,-88.913,
+Ramsey Springs Volunteer Fire Department|MS,Stone,30.790,-88.918,
+Ramsey Square Shopping Center|NJ,Bergen,41.073,-74.138,
+Ramsey Street Church of Christ|TN,Davidson,36.177,-86.758,c
+Ramsey Street Elementary School|NC,Cumberland,35.079,-78.883,s
+Ramsey Summer Camp|CO,Moffat,40.360,-108.753,
+Ramsey Summit|NV,Storey,39.478,-119.401,w
+Ramsey Tank|AZ,Cochise,31.805,-110.344,l;AZ,Yavapai,34.497,-112.187,l;TX,Atascosa,28.668,-98.530,l;TX,Hudspeth,31.297,-105.360,l;TX,Reeves,31.209,-103.968,l
+Ramsey Township Cemetery|IA,Kossuth,43.311,-94.108,g
+Ramsey Trail|NH,Grafton,43.779,-71.543,t;PA,Huntingdon,40.588,-77.911,t;PA,Lycoming,41.313,-77.336,t
+Ramsey Vista Campground|AZ,Cochise,31.427,-110.305,
+Ramsey Vista Trail Head|AZ,Cochise,31.427,-110.303,t
+Ramsey Volunteer Fire Department Station 1|IN,Harrison,38.323,-86.154,
+Ramsey Volunteer Fire Department Station 2|IN,Harrison,38.316,-86.097,
+Ramsey Volunteer Fire Department Station 3|IN,Harrison,38.314,-86.215,
+Ramsey Volunteer Fire Department Westside|NJ,Bergen,41.055,-74.142,
+Ramsey Windmill|NM,Socorro,34.293,-107.641,
+Ramsey-Black Cemetery|KS,Morris,38.761,-96.646,g
+Ramsey-Comstock Mine|NV,Lyon,39.467,-119.384,n
+Ramsey-Fraser Lake|GA,Hall,34.334,-83.777,l
+Ramsey-Fraser Lake Dam|GA,Hall,34.333,-83.775,d
+Ramsey-Jarrett Bridge|GA,Stephens,34.611,-83.227,r;SC,Oconee,34.611,-83.227,r
+Ramseyer Hall|OH,Franklin,40.003,-83.010,
+Ramseys Draft Trail|VA,Augusta,38.359,-79.311,t
+Ramseys Draft Wilderness|VA,Augusta,38.344,-79.334,
+Ramseys Place|MO,Pulaski,37.738,-92.060,
+Ramseys Pond|SC,Hampton,32.677,-81.338,l
+Ramshead Island|NV,Clark,36.265,-114.403,i
+Ramshead Lake|MN,St. Louis,48.180,-92.112,l;WY,Teton,43.777,-110.764,l
+Ramshead Point|ME,York,43.142,-70.681,
+Ramshead Ski Trail|MI,Charlevoix,45.163,-84.938,t
+Ramshield Lake|WY,Teton,43.777,-110.764,l
+Ramshorn Bay|VA,Northampton,37.353,-75.879,b
+Ramshorn Camp Ground|CA,Sierra,39.539,-120.909,
+Ramshorn Guest Ranch|WY,Fremont,43.682,-109.767,
+Ramshorn Island|MD,Worcester,38.089,-75.327,i
+Ramshorn Island Park|MA,Worcester,42.273,-71.758,p
+Ramshorn Lake|ID,Lemhi,45.085,-114.613,l;MT,Gallatin,45.157,-111.111,l
+Ramshorn Lakes|WY,Fremont,43.708,-109.698,l
+Ramshorn Mine|ID,Custer,44.410,-114.362,n
+Ramshorn Mountain|ID,Custer,44.425,-114.357,m;MT,Madison,45.467,-111.945,m
+Ramshorn Peak|MT,Gallatin,45.155,-111.092,m;WY,Fremont,43.722,-109.727,m;WY,Sublette,43.228,-110.570,m
+Ramshorn Pond|MA,Worcester,42.155,-71.807,l
+Ramshorn Pond Dam|MA,Worcester,42.162,-71.805,d
+Ramshorn Summit|CA,Trinity,41.139,-122.600,m
+Ramshorn Trail|CA,Sierra,39.554,-120.911,t;WY,Fremont,43.694,-109.693,t;WY,Fremont,43.759,-109.797,t
+Ramshorn Tunnel Mine|CO,Clear Creek,39.729,-105.719,n
+Ramshorn on the Lakes Golf Course|MI,Newaygo,43.475,-85.932,
+Ramsier Farms|OH,Wayne,40.985,-81.805,
+Ramstein Lake|MO,Crawford,38.160,-91.202,l
+Ramstein Lake Dam|MO,Crawford,38.160,-91.202,d
+Ramstetter Ranch Mine|CO,Jefferson,39.791,-105.323,n
+Ramstetter Reservoir|CO,Jefferson,39.792,-105.229,l
+Ramsy Farm Airport|MI,Delta,45.839,-87.322,ax
+Ramtown Elementary School|NJ,Monmouth,40.115,-74.154,s
+Ramtown Fire Company Station 19 - 4|NJ,Monmouth,40.121,-74.146,
+Ramtown First Aid Squad|NJ,Monmouth,40.110,-74.151,
+Ramus School|SD,Hutchinson,43.284,-97.659,s

@@ -1,0 +1,103 @@
+C C A Heliport|OH,Hamilton,39.203,-84.307,a
+C C Blaney Elementary School|SC,Charleston,32.729,-80.288,s
+C C Blankenship Dam|TN,Bradley,35.153,-84.743,d
+C C Blankenship Lake|TN,Bradley,35.155,-84.745,l
+C C Burr School|MA,Middlesex,42.351,-71.242,s
+C C C Camp|MO,Howell,36.934,-92.050,x;MO,Oregon,36.722,-91.149,x;MO,Wayne,37.056,-90.474,x
+C C C Pond|UT,Emery,39.312,-110.774,l;VT,Windsor,43.817,-72.393,l
+C C C Pond Dam|VT,Windsor,43.817,-72.388,d
+C C C Reservoir|NV,Clark,35.843,-114.967,l
+C C C Tank|NM,Hidalgo,32.230,-108.776,l;NM,Otero,32.020,-105.437,l;NM,Sierra,33.116,-106.418,l;UT,Uintah,40.444,-109.646,l
+C C Camp Volunteer Fire Department Substation|NC,Surry,36.299,-80.747,
+C C Camp Windmill|NM,De Baca,34.294,-104.828,
+C C Carter|OR,Coos,43.058,-124.147,x
+C C Clarke Lake Dam|MS,Lincoln,31.525,-90.408,d
+C C Cook Iron Bank|MO,Crawford,37.794,-91.460,n
+C C Flyers Airport|TX,Collin,33.081,-96.736,ax
+C C Hall Monument|GA,Franklin,34.388,-83.226,p
+C C Hardy Intermediate School|TX,Montgomery,30.431,-95.490,s
+C C Herrington Lake Dam|MS,DeSoto,34.867,-89.757,d
+C C Hope Community Church|FL,Alachua,29.631,-82.424,c
+C C Johnson Prospect|AR,Independence,35.898,-91.701,n
+C C Lord Lake Dam|MS,Madison,32.797,-89.950,d
+C C Meneley Elementary School|NV,Douglas,38.903,-119.729,s
+C C Mountain|WA,Ferry,48.680,-118.314,m
+C C Porter Dam|OR,Clackamas,45.207,-122.545,d
+C C Porter Reservoir|OR,Clackamas,45.207,-122.545,l;OR,Klamath,42.328,-121.516,l
+C C Recreation Complex|MT,Roosevelt,48.150,-104.519,p
+C C Reservoir|NM,San Juan,36.901,-107.830,l;WY,Big Horn,44.219,-107.600,l;WY,Washakie,43.737,-107.419,l
+C C Ronnow Elementary School|NV,Clark,36.183,-115.101,s
+C C Smith Elementary School|AL,Lawrence,34.541,-87.518,s
+C C Spaulding Elementary School|NC,Durham,35.978,-78.906,s
+C C Tank|NM,Catron,34.222,-108.781,l;NM,Eddy,32.595,-104.590,l;NM,Grant,31.903,-108.275,l;NM,Sierra,32.975,-107.121,l;NM,Sierra,33.462,-107.676,l
+C C W Dam Number 6 Lake|AL,Talladega,33.470,-85.942,l
+C C Walsh House|TX,Tom Green,31.460,-100.452,
+C C Wells Elementary School|VA,Chesterfield,37.336,-77.440,s
+C C Wiese Ranch|NE,Cherry,42.145,-100.351,
+C C Woodmoor Number 4 Dam|CO,El Paso,39.107,-104.837,d
+C C Woodmoor Reservoir Number 4|CO,El Paso,39.107,-104.837,l
+C Chenault|TX,Webb,28.141,-99.689,
+C Christenson Ranch|ND,McKenzie,47.692,-104.001,
+C Christianson Ranch|ND,McKenzie,47.649,-103.204,
+C Clement Dam|SD,Hyde,44.633,-99.409,d
+C Cockran Mine|WY,Crook,44.889,-104.445,n
+C and C Beauty College|MT,Flathead,48.197,-114.316,s
+C and C Drilling Mine|CO,San Miguel,38.031,-108.641,n
+C and C Farm|TN,Lincoln,35.033,-86.754,
+C and C Farm and Ranch Supply Elevator|MT,Beaverhead,45.216,-112.638,
+C and C Shaft|NV,Storey,39.311,-119.644,n
+C.C. Cragin Dam|AZ,Coconino,34.555,-111.184,d
+C.C. Cragin Reservoir|AZ,Coconino,34.541,-111.193,l
+C.C. Gideon Tunnel|SD,Pennington,43.862,-103.438,v
+CC Braun Dam|ND,Morton,46.900,-101.887,d
+CC Farms|NY,Wayne,43.236,-77.199,
+CC Fireman Cabin|AZ,Apache,34.114,-109.628,
+CC Flat Tank|AZ,Apache,34.113,-109.642,l
+CC Forest Service Facility|AZ,Apache,34.114,-109.628,
+CC Lake|AZ,Apache,34.122,-109.653,l
+CC Lake Tank|AZ,Apache,34.121,-109.650,l
+CC Tank|AZ,Greenlee,33.336,-109.400,l;AZ,Maricopa,33.946,-111.818,l;NM,Chaves,33.651,-104.757,l;NM,Socorro,33.955,-106.646,l;NM,Torrance,34.466,-105.979,l
+CC Tank Number Five|AZ,Apache,34.116,-109.652,l
+CC Tank Number Four|AZ,Apache,34.115,-109.650,l
+CC Tank Number One|AZ,Apache,34.103,-109.639,l
+CC Tank Number Three|AZ,Apache,34.113,-109.647,l
+CC Tank Number Two|AZ,Apache,34.102,-109.643,l
+CC and M Airport|OK,Grant,36.797,-97.719,ax
+CC's Cosmetology College|OK,Tulsa,36.132,-95.848,s
+CCA Baldi Playground|PA,Philadelphia,40.092,-75.051,p
+CCAC Boyce Child Development Center|PA,Allegheny,40.452,-79.753,
+CCAC North Child Development Center|PA,Allegheny,40.562,-80.039,
+CCAC South Campus Child Development Center|PA,Allegheny,40.326,-79.929,
+CCC Airport|MO,Caldwell,39.733,-94.191,a
+CCC Bridge State Forest Campground|MI,Kalkaska,44.615,-84.991,
+CCC Camp|AR,Montgomery,34.460,-93.850,;CA,Nevada,39.386,-120.099,;MI,Alger,46.266,-86.631,;MI,Alger,46.342,-86.701,;MI,Alger,46.369,-86.778,;MI,Alger,46.401,-86.914,;MO,Barry,36.579,-93.826,;MO,Carter,36.945,-90.734,x;NM,Rio Arriba,36.296,-106.444,;NV,Clark,36.710,-114.712,x;NV,Nye,38.436,-115.023,;NY,Jefferson,44.045,-75.670,;PA,Elk,41.358,-78.818,x;PA,Elk,41.561,-78.854,x;PA,Elk,41.581,-78.546,x;PA,Forest,41.460,-79.186,x;PA,Forest,41.565,-79.231,x;PA,Jefferson,41.332,-79.100,x;PA,Lycoming,41.353,-77.354,;PA,McKean,41.694,-78.846,x;PA,Mifflin,40.761,-77.386,;PA,Perry,40.264,-77.562,x;PA,Perry,40.340,-77.593,x;PA,Union,40.902,-77.268,x;UT,Iron,37.891,-113.902,
+CCC Camp 3467|TN,Polk,34.995,-84.340,
+CCC Camp Boss|MO,Dent,37.633,-91.163,x
+CCC Camp Cordell Hull|TN,Unicoi,36.189,-82.335,
+CCC Camp Number 8N|NM,Sandoval,35.704,-106.937,
+CCC Camp Number F 7|NC,Madison,35.892,-82.824,
+CCC Camp Ravenna Nebraska Historical Marker|NE,Buffalo,41.014,-98.902,p
+CCC Camp Site|UT,Millard,39.348,-113.280,;UT,Tooele,40.037,-112.792,
+CCC Camp Site Point of Interest|MT,Missoula,47.109,-114.393,
+CCC Campground|ID,Shoshone,47.287,-116.122,;UT,Juab,39.857,-113.774,
+CCC Corral|UT,San Juan,37.434,-109.370,
+CCC Dam|AZ,Santa Cruz,31.611,-111.098,d;ND,Burke,48.801,-102.208,d;PA,Carbon,41.026,-75.692,d
+CCC Historic District|MO,Carter,36.946,-90.989,
+CCC Indian Division Number 1 Dam|MT,Phillips,47.728,-107.841,d
+CCC Indian Division Number 5 Dam|MT,Roosevelt,48.388,-105.129,d
+CCC One Tank|AZ,Gila,33.337,-110.807,l
+CCC Pond|UT,Beaver,38.213,-112.667,l;UT,Iron,38.095,-112.671,l;WI,Forest,45.534,-88.616,q
+CCC Pond Dam D-3695|SC,Orangeburg,33.588,-80.953,d
+CCC Ranch|NV,White Pine,39.172,-114.811,
+CCC Recreation Site|AZ,Maricopa,33.970,-111.866,
+CCC Reservoir|MT,Powder River,45.234,-105.204,l;MT,Powder River,45.459,-105.044,l;OR,Harney,42.980,-119.172,l;OR,Malheur,42.685,-117.066,l;UT,Beaver,38.417,-113.688,l;UT,Juab,39.576,-112.548,l;UT,San Juan,38.232,-109.375,l
+CCC Rock Pond|ID,Owyhee,42.116,-115.292,l
+CCC Tank|AZ,Greenlee,33.274,-109.364,l;AZ,Santa Cruz,31.465,-111.066,l;AZ,Yavapai,34.754,-112.225,l;NM,Catron,33.302,-108.866,l;NM,Catron,33.347,-108.159,l;NM,Catron,33.390,-108.985,l;NM,Chaves,33.644,-104.628,l;NM,Doña Ana,32.687,-106.762,l;NM,Eddy,32.344,-104.413,l;NM,Eddy,32.464,-104.708,l;NM,Eddy,32.958,-104.765,l;NM,Grant,32.649,-108.671,l;NM,Grant,32.880,-108.672,l;NM,Luna,31.911,-108.180,l;NM,Luna,32.141,-108.016,l;NM,Otero,32.008,-105.560,l;NM,Otero,32.213,-105.269,l;NM,Otero,32.241,-105.693,l;NM,Otero,32.418,-105.941,l;NM,Otero,32.833,-105.491,l;NM,Otero,32.890,-105.431,l;NM,Otero,33.045,-105.845,l;NM,Sierra,32.978,-106.803,l;NM,Sierra,32.995,-106.723,l;NM,Sierra,33.004,-107.411,l;NM,Sierra,33.438,-106.449,l;NM,Socorro,33.503,-107.246,l
+CCC Tank Number 1|NM,Eddy,32.175,-104.200,l
+CCC Tank Number 2|NM,Eddy,32.144,-104.238,l
+CCC Trail|KY,Morgan,38.151,-83.342,t;NM,Bernalillo,35.099,-106.408,t;UT,Emery,39.307,-111.239,t;UT,Emery,39.307,-111.249,t
+CCC Trail Reservoir|AZ,Mohave,36.687,-112.797,l
+CCC Two Tank|AZ,Gila,33.338,-110.805,l
+CCC tank|AZ,Maricopa,33.246,-112.515,l
+CCI Pit|WY,Goshen,42.037,-104.116,n
+Cc Camp Volunteer Fire Department|NC,Surry,36.282,-80.776,

@@ -1,0 +1,424 @@
+Place|NH,Strafford,43.3526,-71.0256,0
+Place Corners|NY,Greene,42.3670,-73.9915,0
+Place De Concorde|LA,Orleans,29.9002,-90.0095,0
+Placedo|TX,Victoria,28.6914,-96.8280,8
+Placentia|CA,Orange,33.8722,-117.8703,16
+Placer|OR,Josephine,42.6321,-123.3153,0
+Placer County|CA,,39.063,-120.718,c
+Placer One|CA,Placer,38.8191,-121.3343,0
+Placerdale|IL,Cook,41.6795,-87.6450,0
+Placerites|NV,Pershing,40.6716,-118.6738,0
+Placerville|CA,El Dorado,38.7296,-120.7985,13;CO,San Miguel,38.0167,-108.0534,9;ID,Boise,43.9432,-115.9471,6
+Places Corner|RI,Kent,41.6248,-71.5120,0
+Placid|LA,Webster,32.7626,-93.3932,x;TX,McCulloch,31.3254,-99.1845,0
+Placid Cove|UT,Davis,40.9124,-111.8860,0
+Placid Lakes|FL,Highlands,27.2414,-81.4070,0
+Placid Meadows|OH,Hamilton,39.1012,-84.6097,0
+Placida|FL,Charlotte,26.8323,-82.2648,0
+Placita|CO,Pitkin,39.1322,-107.2628,0
+Placitas|NM,Doña Ana,32.6651,-107.1686,6;NM,Rio Arriba,36.4459,-106.4417,0;NM,Sandoval,35.3070,-106.4247,14;NM,Sierra,33.3773,-107.4331,0
+Placitas Homesteads|NM,Sandoval,35.3081,-106.4903,0
+Plad|MO,Dallas,37.7486,-92.9755,0
+Plada Heights|TN,Lincoln,35.0715,-86.5694,0
+Plaice Cove|NH,Rockingham,42.9470,-70.7887,0
+Plain|MA,Middlesex,42.4834,-71.3717,0;MS,Rankin,32.2318,-90.1618,0;NM,Quay,34.8367,-103.5480,x;OH,Stark,40.8284,-81.3157,0;TX,Houston,31.4516,-95.1102,0;WA,Chelan,47.7626,-120.6573,0;WI,Sauk,43.2789,-90.0437,10
+Plain City|OH,Madison,40.1076,-83.2674,12;UT,Weber,41.2980,-112.0861,13
+Plain Dealing|LA,Bossier,32.9051,-93.6968,10
+Plain Grove|PA,Lawrence,41.0542,-80.1428,0;TN,Pickett,36.5195,-85.2291,0
+Plain View|AL,Jefferson,33.5745,-86.7714,0;AR,Jefferson,34.3015,-92.1043,0;NC,Richmond,35.1449,-79.7192,0;NC,Sampson,35.2485,-78.5553,13;VA,King and Queen,37.4960,-76.6677,0;VA,Powhatan,37.5382,-77.8883,0
+Plaincourtville|LA,Assumption,29.9894,-91.0587,0
+Plainedge|NY,Nassau,40.7173,-73.4837,10
+Plainfield|AR,Columbia,33.0479,-93.3188,0;CA,Yolo,38.5907,-121.7969,0;CT,Northeastern Connecticut,41.6765,-71.9151,0;FL,Hillsborough,27.9817,-82.4812,0;GA,Dodge,32.2888,-83.1121,0;IA,Bremer,42.8475,-92.5371,9;IL,Jasper,39.1037,-88.1353,0;IL,Will,41.6085,-88.2051,16;IN,Hendricks,39.7042,-86.3994,15;IN,LaPorte,41.7081,-86.4767,0;MA,Hampshire,42.5154,-72.9162,0;MA,Nantucket,41.2751,-69.9828,x;MD,Wicomico,38.3848,-75.5133,0;MI,Livingston,42.4970,-84.1075,0;NH,Sullivan,43.5342,-72.3562,9;NJ,Union,40.6337,-74.4074,16;OH,Coshocton,40.2095,-81.7196,7;PA,Cumberland,40.2031,-77.2900,9;PA,York,40.1698,-76.7644,0;TN,Blount,35.7698,-83.9588,0;VT,Washington,44.2781,-72.4265,8;WI,Waushara,44.2139,-89.4923,10
+Plainfield Center|NY,Otsego,42.8403,-75.1743,0
+Plainfield Heights|VA,Frederick,39.1359,-78.1928,0
+Plainfield Village|CT,Northeastern Connecticut,41.6752,-71.9247,10
+Plainfield addition|TN,Blount,35.7715,-83.9610,0
+Plains|CA,Madera,37.0236,-120.3491,x;FL,Highlands,27.4095,-81.1842,0;GA,Sumter,32.0341,-84.3927,9;KS,Meade,37.2603,-100.5927,10;LA,East Baton Rouge,30.6902,-91.2057,0;MI,Marquette,46.3255,-87.4049,0;MT,Sanders,47.4602,-114.8829,10;NJ,Sussex,41.1407,-74.7018,0;PA,Luzerne,41.2754,-75.8502,10;TX,Borden,32.9123,-101.6446,0;TX,Yoakum,33.1887,-102.8280,10
+Plains Assembly|TX,Floyd,33.8867,-101.3393,0
+Plains Junction|TX,Hall,34.5581,-100.4365,0
+Plains Mill|VA,Rockingham,38.6468,-78.7192,0
+Plainsboro|NJ,Middlesex,40.3334,-74.6004,0
+Plainsboro Center|NJ,Middlesex,40.3318,-74.5946,9
+Plainsburg|CA,Merced,37.2330,-120.3243,0;OH,Stark,40.6503,-81.6065,x
+Plainsman Terrace|IL,Will,41.5750,-88.1978,0
+Plainsville|PA,Luzerne,41.2904,-75.8496,0
+Plainview|AL,Cleburne,33.6654,-85.3933,0;AL,Dale,31.3674,-85.6130,0;AL,DeKalb,34.4831,-85.8205,0;AR,Arkansas,34.4890,-91.3182,0;AR,Logan,35.3148,-93.5896,0;AR,White,35.3126,-91.6771,0;AR,Yell,34.9895,-93.2974,9;CA,Tulare,36.1441,-119.1340,7;CO,Jefferson,39.8936,-105.2764,0;GA,Franklin,34.3668,-83.3560,0;GA,Warren,33.4179,-82.6265,0;GA,Whitfield,34.8779,-84.9444,0;IA,Scott,41.6684,-90.7826,8;IL,Macoupin,39.1592,-89.9898,0;LA,Livingston,30.5399,-90.9701,0;LA,Washington,30.7516,-89.9690,0;MN,Wabasha,44.1650,-92.1716,12;MO,Clinton,39.5950,-94.2347,0;MO,Macon,39.9273,-92.5507,0;MO,McDonald,36.6651,-94.2960,0;MS,Rankin,32.2043,-90.1543,0;NE,Pierce,42.3497,-97.7920,10;NY,Nassau,40.7765,-73.4673,12;OH,Monroe,39.6790,-81.1054,0;OK,Greer,35.0734,-99.7223,0;OK,McCurtain,34.1134,-95.1216,0;OK,Woods,36.8411,-99.2412,0;OR,Multnomah,45.6059,-122.8748,x;PA,Adams,39.9262,-77.1641,0;SD,Meade,44.6022,-102.1615,0;TN,Rutherford,35.6998,-86.3450,0;TN,Union,36.1807,-83.7933,11;TX,Denton,33.2918,-97.3156,0;TX,Hale,34.1848,-101.7068,14;TX,Haskell,33.0204,-99.8240,0;TX,Houston,31.2232,-95.2616,0;TX,Jones,32.8654,-99.9537,0;TX,Nacogdoches,31.5335,-94.5747,0;TX,Wharton,29.1133,-96.3244,0;VA,Roanoke,37.3243,-80.0270,0
+Plainview Colony|SD,Edmunds,45.5816,-99.0065,7
+Plainview Gardens|MD,Charles,38.5010,-76.7894,0
+Plainview Heights|SC,Greenville,34.8207,-82.4715,0;TN,Coffee,35.3509,-86.1936,0
+Plainville|CT,Capitol,41.6745,-72.8582,0;GA,Gordon,34.4051,-85.0372,8;IL,Adams,39.7859,-91.1854,8;IN,Daviess,38.8062,-87.1522,9;KS,Rooks,39.2347,-99.2982,11;MA,Bristol,41.6820,-70.9606,0;MA,Hampden,42.2126,-72.5745,x;MA,Hampshire,42.3776,-72.5495,0;MA,Norfolk,42.0043,-71.3328,0;NJ,Gloucester,39.5926,-75.0154,0;NJ,Somerset,40.4662,-74.6821,0;NY,Onondaga,43.1592,-76.4472,0;OH,Hamilton,39.1420,-84.3599,6;PA,Lebanon,40.2659,-76.5752,0;WI,Adams,43.7089,-89.8126,0
+Plainwell|MI,Allegan,42.4400,-85.6489,12
+Plairs|MS,Oktibbeha,33.5423,-88.8598,0
+Plaisance|LA,St. Landry,30.6124,-92.1262,0
+Plaisted|ME,Aroostook,47.0978,-68.5903,0
+Plaistow|NH,Rockingham,42.8365,-71.0948,0
+Plana|SD,Brown,45.5191,-98.3093,0
+Planada|CA,Merced,37.2908,-120.3185,10
+Plandome|NY,Nassau,40.8068,-73.7035,11
+Plandome Heights|FL,Hillsborough,28.0491,-82.4449,0;NY,Nassau,40.8026,-73.7043,10
+Plandome Manor|NY,Nassau,40.8162,-73.6974,10
+Plane Bank|PA,Cambria,40.4092,-78.6297,0
+Planebrook|PA,Chester,40.0396,-75.5738,0
+Planeport|TX,El Paso,31.8262,-106.4347,0
+Planet|AZ,La Paz,34.2475,-113.9649,0
+Plank|KY,Clay,37.0762,-83.6469,0;PA,Tioga,41.5712,-77.2461,0
+Plankinton|SD,Aurora,43.7155,-98.4851,10
+Plankton|OH,Crawford,40.9578,-83.0938,0
+Planktown|OH,Richland,40.9576,-82.5857,0
+Plano|AL,Cherokee,34.1143,-85.7275,0;CA,Tulare,36.0436,-119.0084,0;IA,Appanoose,40.7556,-93.0466,6;ID,Madison,43.8910,-111.8916,0;IL,Kendall,41.6628,-88.5370,14;IN,Morgan,39.4992,-86.6039,0;KY,Warren,36.8803,-86.4183,9;MO,Greene,37.1928,-93.5510,0;OH,Fayette,39.4909,-83.2866,0;SD,Hanson,43.8061,-97.9226,0;TX,Collin,33.0198,-96.6989,18
+Plant|AR,Van Buren,35.7237,-92.4604,0;TN,Humphreys,36.0164,-87.9125,0
+Plant City|AL,Chambers,32.8532,-85.1908,0;FL,Hillsborough,28.0186,-82.1129,15
+Plant City Heights|FL,Hillsborough,28.0236,-82.1276,0
+Plantana|IN,Hamilton,39.9892,-85.9911,0
+Plantation|FL,Broward,26.1276,-80.2331,17;FL,Monroe,24.9762,-80.5523,0;FL,Sarasota,27.0681,-82.3729,10;IL,Will,41.6836,-88.2014,0;KY,Jefferson,38.2834,-85.5911,10;MS,Attala,33.0974,-89.5092,0
+Plantation Acres|FL,Broward,26.1437,-80.3062,0;LA,Lafourche,29.8058,-90.8104,0;NC,Orange,35.9235,-79.0939,0
+Plantation Court|VA,Roanoke,37.3307,-79.9398,0
+Plantation Crossing|DE,Kent,39.2810,-75.6683,0
+Plantation Estates|FL,Hillsborough,27.9342,-82.2758,0;GA,Clarke,33.9084,-83.3077,0;GA,Paulding,33.9312,-84.8558,0;NC,Wake,35.7685,-78.7881,0;OH,Lawrence,38.4401,-82.3652,0;SC,Charleston,32.8155,-80.0195,0
+Plantation Gardens|FL,Broward,26.1298,-80.2375,0
+Plantation Heights|VA,York,37.2921,-76.7111,0
+Plantation Hills|GA,Dougherty,31.6077,-84.2380,0;TN,Knox,36.0026,-83.8977,0
+Plantation Homes|MS,Oktibbeha,33.4793,-88.8189,0
+Plantation Island|FL,Collier,25.8440,-81.3659,9
+Plantation Isles|FL,Broward,26.1023,-80.2281,0
+Plantation Key|FL,Monroe,24.9783,-80.5547,0
+Plantation Key Colony|FL,Monroe,24.9974,-80.5415,0
+Plantation Lakes|VA,Chesapeake (city),36.7639,-76.1978,0
+Plantation Manor|GA,Troup,32.9421,-85.0485,0
+Plantation Mobile Home Park|FL,Palm Beach,26.7026,-80.1323,7
+Plantation North|GA,Cobb,34.0279,-84.4046,0
+Plantation Oaks|GA,Camden,30.7527,-81.5226,0
+Plantation Oaks North Colonia|TX,Hidalgo,26.3253,-98.2603,0
+Plantation Park|FL,Broward,26.1190,-80.2270,0
+Plantation Pines Estates|VA,Prince William,38.6835,-77.4436,0
+Plantation Place|GA,Cobb,34.0054,-84.3999,0
+Plantation Point|AL,Jefferson,33.4126,-86.8239,0;GA,Camden,30.9455,-81.7409,0;SC,Horry,33.7268,-78.8761,0
+Plantation Ridge|SC,Dorchester,32.9552,-80.1534,0
+Plantation Trace|LA,East Baton Rouge,30.3991,-91.1587,0
+Plantation Walk|GA,Cherokee,34.0909,-84.6472,0;NC,Henderson,35.3285,-82.4748,0
+Plantation Way|LA,East Baton Rouge,30.6057,-91.0562,0
+Plantation Woods|GA,Gwinnett,33.9401,-84.0666,0
+Plantel|CA,Santa Clara,36.9661,-121.5319,x
+Planter|GA,Madison,34.1196,-83.3404,0;MI,Gogebic,46.5111,-89.9738,0
+Planters Grove|OH,Franklin,40.0553,-82.8372,0
+Planters Ridge|NC,Lee,35.4885,-79.2125,0;NC,Mecklenburg,35.2001,-80.6717,0
+Planters Walk|NC,Pitt,35.5760,-77.3419,0
+Planters Wharf|MD,Calvert,38.4271,-76.4858,0
+Planters Woods|DE,Kent,39.1828,-75.5967,0
+Plantersville|AL,Dallas,32.6568,-86.9244,0;AL,Talladega,33.3698,-86.2358,0;AR,Drew,33.7670,-91.8807,0;LA,Morehouse,32.8835,-91.7779,x;MS,Lee,34.2134,-88.6645,10;MS,Noxubee,33.1973,-88.3250,x;SC,Georgetown,33.5554,-79.2153,0;TX,Grimes,30.3330,-95.8619,9;VA,Lunenburg,36.9260,-78.4417,0
+Plants|OH,Meigs,38.9134,-81.9049,0
+Plants Corner|NY,Wyoming,42.7045,-78.4181,0
+Plantsite|AZ,Greenlee,33.0565,-109.3326,0
+Plantsville|CT,Capitol,41.5837,-72.8923,9;OH,Morgan,39.4523,-81.8757,0
+Plantz Corners|NY,Oswego,43.6662,-75.9113,0
+Plaquemine|LA,Iberville,30.2891,-91.2343,13
+Plaquemines Parish|LA,,29.381,-89.482,c
+Plaska|TX,Hall,34.6059,-100.6468,0
+Plaskett|CA,Monterey,35.9166,-121.4688,0
+Plasse|CA,Amador,38.6371,-120.1266,0
+Plaster City|CA,Imperial,32.7926,-115.8586,0
+Plasterco|VA,Washington,36.8607,-81.7907,0
+Plasterville|NY,Chenango,42.5862,-75.5218,0
+Plat|WI,Washington,43.2078,-88.2809,0
+Plata|AR,Montgomery,34.4526,-93.5469,0;TX,Presidio,29.8763,-104.0177,0
+Platanus|MO,Butler,36.5345,-90.2645,x
+Platation Acres|LA,East Baton Rouge,30.3832,-90.9932,0
+Platea|PA,Erie,41.9503,-80.3281,9
+Plateau|AL,Mobile,30.7363,-88.0639,0;NC,Catawba,35.5935,-81.3587,0;TN,Cumberland,36.0828,-85.1114,0
+Plateau Acres|OH,Clark,40.0109,-83.7091,0
+Plateau City|CO,Mesa,39.2372,-107.9817,0
+Platform|OH,Lawrence,38.5584,-82.3513,0
+Platina|CA,Shasta,40.3596,-122.8947,10;NV,Clark,35.8022,-115.5797,x
+Platner|CO,Washington,40.1553,-103.0674,0
+Plato|IA,Cedar,41.7381,-91.3085,0;IN,LaGrange,41.6423,-85.3316,0;KY,Pulaski,37.2329,-84.4177,0;MN,McLeod,44.7744,-94.0400,8;MO,Texas,37.5037,-92.2249,6;NY,Cattaraugus,42.3515,-78.6711,0;TN,Carter,36.1932,-82.1874,0;VA,Halifax,36.7965,-79.0483,0
+Plato Center|IL,Kane,42.0267,-88.4301,0
+Plato Corners|IL,Kane,41.9870,-88.4051,0
+Platora|NV,Humboldt,41.6638,-117.7576,0
+Platoro|CO,Conejos,37.3520,-106.5328,0
+Platow|MO,Wayne,37.1978,-90.7062,0
+Platt|FL,DeSoto,27.0920,-82.0018,0;TX,Angelina,31.4149,-94.6083,0;UT,Salt Lake,40.5497,-111.8299,0
+Platt Spring|SC,Horry,33.6257,-78.9653,0
+Platte|MN,Morrison,46.1055,-94.0822,0;SD,Charles Mix,43.3869,-98.8445,10
+Platte Center|NE,Platte,41.5375,-97.4884,8
+Platte City|MO,Platte,39.3703,-94.7825,12
+Platte Clove|NY,Greene,42.1345,-74.0888,0
+Platte Colony|SD,Charles Mix,43.4697,-99.1259,8
+Platte County|MO,,39.380,-94.774,c;NE,,41.571,-97.521,c;WY,,42.133,-104.966,c
+Platte Gardens|MO,Platte,39.3028,-94.6861,0
+Platte River|MI,Benzie,44.6617,-85.9339,0;MO,Buchanan,39.5503,-94.6958,0
+Platte Springs|CO,Park,39.0636,-105.3586,0
+Platte Woods|MO,Platte,39.2292,-94.6480,9
+Plattekill|NY,Ulster,41.6176,-74.0760,11
+Platten|NY,Orleans,43.3173,-78.3103,0
+Plattenville|LA,Assumption,29.9888,-91.0220,0
+Platter|OK,Bryan,33.9070,-96.5350,10
+Platteville|CO,Weld,40.2150,-104.8227,12;IA,Taylor,40.6400,-94.5566,0;WI,Grant,42.7342,-90.4785,14
+Plattford|NE,Sarpy,41.0500,-96.2086,x
+Plattin|MO,Jefferson,38.1312,-90.4115,0
+Platts Knoll|CT,Naugatuck Valley,41.4854,-72.8782,0
+Platts Mills|CT,Naugatuck Valley,41.5145,-73.0521,0
+Plattsburg|IN,Washington,38.7195,-86.0897,0;MO,Clinton,39.5656,-94.4480,11;MS,Winston,32.9415,-89.1926,0;OH,Clark,39.8962,-83.6116,0
+Plattsburgh|NY,Clinton,44.6995,-73.4529,14
+Plattsburgh West|NY,Clinton,44.6828,-73.5052,10
+Plattsmouth|NE,Cass,41.0114,-95.8822,13
+Plattston|OH,Fulton,41.5301,-84.0327,x
+Plattsville|CT,Greater Bridgeport,41.2229,-73.2562,9;OH,Shelby,40.2323,-84.0774,0;PA,Cambria,40.6923,-78.7459,0
+Plattville|IL,Kendall,41.5317,-88.3815,8
+Plaucheville|LA,Avoyelles,30.9655,-91.9818,8
+Play Port Mobile Home Village|CA,Orange,33.6350,-117.9373,0
+Playa Vista|CA,Los Angeles,33.9728,-118.4276,0
+Playa del Rey|CA,Los Angeles,33.9489,-118.4456,0
+Playas|NM,Hidalgo,31.9168,-108.5337,10
+Playcards|SC,Horry,34.0546,-79.0059,0
+Player|OK,Creek,36.0962,-96.6031,0
+Player Place|ID,Twin Falls,42.0199,-114.8175,0
+Playground Shores|AL,Marshall,34.4118,-86.2675,0
+Playland Estates|FL,Broward,26.0326,-80.2039,0
+Playland Isles|FL,Broward,26.0615,-80.2042,0
+Playland Village|FL,Broward,26.0743,-80.2248,0
+Plaza|ID,Gem,43.9113,-116.4329,0;ND,Mountrail,48.0258,-101.9610,8;WA,Spokane,47.3202,-117.3838,0
+Plaza 12 Garden Homes|LA,East Baton Rouge,30.4194,-91.0612,0
+Plaza Bernal Colonia|TX,El Paso,31.5851,-106.2694,0
+Plaza Blanca|NM,Rio Arriba,36.2525,-106.2761,0;NM,Rio Arriba,36.7039,-106.6084,0
+Plaza Borinquen|NY,Bronx,40.8084,-73.9210,0
+Plaza De Los Angeles|NY,Bronx,40.8204,-73.9135,0
+Plaza Hills|TN,Hamilton,35.1320,-85.2611,0
+Plaza Mobile Home Estates|CA,Orange,33.7056,-117.9062,0
+Plaza Park|NJ,Burlington,40.0679,-74.8754,0
+Plaza Terrace|FL,Hillsborough,27.9898,-82.4990,0
+Pleak|IL,Shelby,39.5956,-88.9384,0;TX,Fort Bend,29.4891,-95.8077,10
+Plear|NC,Pender,34.5960,-77.7955,0
+Pleasant|IN,Switzerland,38.8709,-85.1838,0;NC,Lincoln,35.5404,-81.2890,x;SC,Richland,34.1857,-81.0429,x;TN,Claiborne,36.4845,-83.8319,x;UT,Davis,40.8655,-111.8788,0
+Pleasant Acres|AL,Jefferson,33.4765,-86.9917,0;AL,Madison,34.8112,-86.5203,0;CT,Western Connecticut,41.4309,-73.4476,0;GA,Clayton,33.6465,-84.3410,0;GA,Cobb,33.7840,-84.5872,0;GA,Gwinnett,33.9270,-84.1205,0;IN,Hancock,39.8562,-85.9155,0;IN,Marion,39.8912,-86.1028,0;MD,Carroll,39.6670,-76.8955,0;MD,Wicomico,38.3760,-75.5496,0;MS,Oktibbeha,33.4490,-88.8126,0;NC,Cumberland,35.1188,-78.9011,0;UT,Weber,41.3244,-111.9947,0
+Pleasant Beach|MN,Todd,45.7780,-94.7353,0
+Pleasant Bend|OH,Henry,41.1803,-84.1899,0
+Pleasant Brook|GA,Hall,34.2176,-83.8291,0;NY,Otsego,42.7165,-74.7635,0
+Pleasant City|OH,Guernsey,39.9037,-81.5454,9
+Pleasant Corner|IA,Monroe,41.1042,-92.6780,0
+Pleasant Corners|NY,Niagara,43.2647,-78.8258,0;OH,Franklin,39.8440,-83.1269,0;PA,Lehigh,40.6834,-75.6905,0
+Pleasant Cove|MD,Kent,39.3682,-75.8394,0
+Pleasant Cove Village|VA,Northampton,37.5354,-75.9324,0
+Pleasant Creek|IA,Jackson,42.1995,-90.3826,0;WV,Barbour,39.2468,-80.0240,x
+Pleasant Dale|FL,Hillsborough,28.0631,-82.3991,0;MD,Carroll,39.6143,-77.0669,0;NE,Seward,40.7919,-96.9322,8;SC,Lancaster,34.7257,-80.6892,0
+Pleasant Estates|FL,Hillsborough,28.0857,-82.4615,0;MD,Frederick,39.4543,-77.3033,0
+Pleasant Exchange|TN,Henderson,35.7667,-88.2792,x
+Pleasant Farm|SC,Beaufort,32.4099,-80.7698,0
+Pleasant Farms|TX,Ector,31.6760,-102.3726,0
+Pleasant Field|AL,Walker,33.6668,-87.3022,0
+Pleasant Fields|MD,Montgomery,39.1537,-77.2705,0
+Pleasant Forest|AR,Pulaski,34.7887,-92.4077,0
+Pleasant Gap|AL,Cherokee,33.9876,-85.5200,0;MO,Bates,38.1728,-94.1822,0;PA,Centre,40.8681,-77.7467,10;VA,Pittsylvania,36.7029,-79.4453,0
+Pleasant Garden|NC,Guilford,35.9621,-79.7623,12;TN,Unicoi,36.1340,-82.3107,0
+Pleasant Gardens|IN,Putnam,39.5514,-86.9645,0;NC,McDowell,35.6890,-82.0782,0
+Pleasant Green|MO,Cooper,38.8061,-92.9627,0;VA,Goochland,37.6190,-77.8133,0
+Pleasant Green Estates|NC,Orange,36.0990,-78.9953,0;UT,Salt Lake,40.5038,-111.9605,0
+Pleasant Green Hill|KY,Christian,36.9292,-87.5272,0
+Pleasant Grove|AL,Chilton,32.9218,-86.7947,0;AL,Franklin,34.5715,-87.9181,0;AL,Jackson,34.9437,-85.9216,0;AL,Jefferson,33.4909,-86.9703,13;AL,Limestone,34.8695,-87.1617,0;AL,Marshall,34.2690,-86.3386,0;AL,Pickens,33.1404,-87.9247,0;AL,St. Clair,33.5212,-86.4091,0;AL,Talladega,33.5229,-86.1494,0;AL,Walker,33.8001,-87.3731,0;AR,Craighead,35.8606,-90.6496,0;AR,Stone,35.8165,-91.9093,11;AR,Union,33.0962,-92.5515,0;AR,Van Buren,35.4929,-92.6149,0;AR,Woodruff,35.3870,-91.2862,0;CA,Sutter,38.8238,-121.4838,0;CA,Tulare,36.0805,-119.1701,x;FL,Bradford,29.9747,-82.1432,0;FL,Escambia,30.3591,-87.3453,0;FL,Hillsborough,27.9056,-82.1704,0;FL,Walton,30.8241,-86.0636,0;FL,Walton,30.9691,-86.3547,0;GA,Catoosa,34.8817,-85.1383,0;GA,Grady,30.9780,-84.1688,0;GA,Spalding,33.2896,-84.1758,0;GA,Troup,32.9623,-84.9819,0;GA,Union,34.8420,-84.0232,0;GA,Whitfield,34.8295,-84.9419,0;IA,Des Moines,40.9675,-91.2879,0;IA,Dubuque,42.3897,-90.9262,0;IL,Johnson,37.4409,-89.0298,0;KS,Douglas,38.8556,-95.2697,0;KY,Anderson,38.0047,-85.1104,x;KY,Crittenden,37.3261,-88.2377,x;KY,Logan,36.7123,-86.9053,x;KY,McCracken,37.0557,-88.6789,x;KY,Washington,37.7517,-85.1725,0;LA,Caddo,32.5688,-93.9032,0;MD,Allegany,39.6779,-78.6828,10;MD,Baltimore,39.5440,-76.7980,0;MD,Frederick,39.3279,-77.2886,0;MD,Howard,39.1729,-76.8719,0;MN,Olmsted,43.8691,-92.3857,0;MO,Camden,37.9467,-92.8741,0;MO,Cooper,38.8686,-92.5519,0;MO,Ripley,36.7378,-90.8290,0;MS,Panola,34.4393,-90.0895,0;MS,Wayne,31.7096,-88.9228,0;NC,Alamance,36.1921,-79.3267,0;NC,Alleghany,36.4174,-81.2051,0;NC,Buncombe,35.6896,-82.5282,0;NC,Burke,35.6337,-81.5837,0;NC,Caswell,36.3893,-79.2670,0;NC,Duplin,35.0938,-77.8486,0;NC,Northampton,36.4393,-77.4444,0;NC,Washington,35.9249,-76.5902,0;NJ,Morris,40.7798,-74.8507,0;NJ,Ocean,40.1246,-74.3429,0;OH,Belmont,40.1503,-80.8423,0;OH,Muskingum,39.9520,-81.9590,11;OH,Ross,39.2287,-83.1321,0;OK,Seminole,35.2248,-96.7375,0;PA,Chester,39.9273,-75.5824,0;PA,Lancaster,39.7309,-76.1938,0;PA,Union,40.9326,-77.1325,0;PA,Washington,40.0765,-80.3567,0;PA,Westmoreland,40.1851,-79.2859,0;PA,York,39.8154,-76.4697,x;PA,York,40.1198,-76.7439,0;SC,Georgetown,33.4885,-79.4876,0;SC,Greenville,34.9065,-82.2334,0;SC,Sumter,33.9918,-80.0459,0;TN,Bedford,35.4176,-86.5375,0;TN,Cocke,35.8932,-83.1729,0;TN,Decatur,35.4290,-88.1620,0;TN,Franklin,35.2704,-86.2014,0;TN,Jefferson,36.0354,-83.6357,0;TN,Lincoln,35.0593,-86.6044,0;TN,Maury,35.4867,-86.9856,0;TN,Scott,36.5787,-84.4155,0;TN,Sumner,36.6000,-86.2253,0;TN,Wilson,36.1812,-86.5258,0;TX,Bastrop,30.3830,-97.3156,x;TX,Falls,31.1305,-96.9036,0;TX,Fannin,33.4318,-95.9077,0;TX,Hopkins,33.2082,-95.6494,0;TX,Lee,30.4744,-96.9614,x;TX,Limestone,31.4285,-96.6358,0;TX,Mills,31.3732,-98.4278,0;TX,Rusk,32.0213,-94.9555,0;TX,Wood,32.9260,-95.3983,0;UT,Utah,40.3641,-111.7385,15;VA,Halifax,36.7335,-79.0567,0;VA,Henry,36.6868,-80.0020,0;VA,Lunenburg,37.0007,-78.3711,0;VA,Mecklenburg,36.7651,-78.1789,0;VA,Pittsylvania,36.5446,-79.3942,0
+Pleasant Grove Acres|FL,Hillsborough,27.8826,-82.1682,0
+Pleasant Grove Estates|AL,Jefferson,33.4901,-86.9592,0;MD,Charles,38.5543,-77.1705,0
+Pleasant Groves|AL,Jackson,34.7376,-86.1976,9
+Pleasant Hall|PA,Franklin,40.0531,-77.6539,0
+Pleasant Heights|MD,Frederick,39.4532,-77.3092,0;OH,Columbiana,40.6323,-80.5890,0;OH,Jefferson,40.3626,-80.6251,0;VA,Smyth,36.8590,-81.7348,0
+Pleasant Hill|AL,Barbour,31.7449,-85.2335,0;AL,Bibb,32.9873,-87.1978,0;AL,Choctaw,31.9302,-88.2145,0;AL,Clarke,31.8474,-87.6356,0;AL,Dale,31.4293,-85.6744,0;AL,Dallas,32.1654,-86.9119,0;AL,DeKalb,34.4401,-85.8339,0;AL,Escambia,31.0632,-87.4911,0;AL,Etowah,34.1084,-86.0347,0;AL,Jackson,34.5637,-86.1330,0;AL,Jefferson,33.3309,-86.9961,0;AL,Macon,32.4585,-85.6158,0;AL,Pike,31.8590,-85.9463,0;AL,Talladega,33.2396,-86.2833,0;AL,Winston,34.2190,-87.4431,0;AR,Benton,36.3756,-94.1141,0;AR,Conway,35.3851,-92.5871,0;AR,Crawford,35.5218,-94.0491,0;AR,Cross,35.3454,-90.7196,0;AR,Garland,34.4556,-93.1616,0;AR,Independence,35.7776,-91.4204,0;AR,Logan,35.1765,-93.7646,0;AR,Logan,35.3373,-93.6141,0;AR,Miller,33.3196,-94.0274,0;AR,Nevada,33.8651,-93.4280,0;AR,Newton,35.8126,-93.1471,0;AR,Polk,34.4815,-94.4183,0;AR,Scott,34.9045,-94.1238,0;AR,Stone,35.9179,-92.2979,0;AR,Yell,34.8893,-93.5380,0;CA,Contra Costa,37.9480,-122.0608,15;DE,Kent,39.1047,-75.5177,0;DE,New Castle,39.7407,-75.7274,0;GA,Early,31.4035,-84.9994,x;GA,Fannin,34.9454,-84.2730,0;GA,Fulton,33.6001,-84.4710,0;GA,Gilmer,34.7540,-84.6022,0;GA,Grady,30.7210,-84.1666,x;GA,Gwinnett,33.9409,-84.1221,0;GA,Talbot,32.8062,-84.4988,0;GA,Terrell,31.8785,-84.4027,0;GA,Union,34.8943,-83.9863,0;IA,Polk,41.5839,-93.5199,14;IA,Van Buren,40.7270,-91.9580,x;IL,Jo Daviess,42.2650,-90.2354,x;IL,McLean,40.6131,-88.7470,0;IL,Pike,39.4434,-90.8724,10;IN,Hancock,39.8662,-85.6872,0;KY,Butler,37.1803,-86.8653,0;KY,Calloway,36.7139,-88.2934,0;KY,Christian,36.9073,-87.3686,0;KY,Crittenden,37.3278,-88.0483,x;KY,Hopkins,37.1567,-87.4364,x;KY,Muhlenberg,37.1743,-87.1527,x;LA,Bienville,32.4802,-93.0766,0;LA,Jackson,32.2065,-92.4335,0;LA,Lincoln,32.4827,-92.7335,0;LA,Natchitoches,31.9274,-93.3766,0;LA,Sabine,31.8199,-93.5143,9;LA,Winn,31.8293,-92.5696,x;MD,Baltimore,39.4293,-76.7922,0;MD,Cecil,39.6704,-75.9022,0;ME,Cumberland,43.5909,-70.2987,0;ME,Cumberland,43.7142,-70.2664,0;ME,Cumberland,43.8731,-70.0659,0;MO,Cass,38.7875,-94.2694,13;MS,Copiah,31.7243,-90.7368,0;MS,DeSoto,34.7834,-90.0945,0;MS,DeSoto,34.9145,-89.8945,0;MS,Lauderdale,32.2963,-88.6509,0;MS,Union,34.5320,-88.9445,0;NC,Alamance,35.8735,-79.4817,0;NC,Cherokee,35.1570,-84.2469,0;NC,Cleveland,35.2396,-81.4812,0;NC,Jones,35.0668,-77.5908,0;NC,Northampton,36.5321,-77.5355,0;NC,Wilkes,36.2574,-80.8834,11;NE,Custer,41.4803,-100.0785,0;NE,Saline,40.5867,-97.0817,0;NJ,Morris,40.8109,-74.6957,0;NM,Curry,34.5204,-103.0738,0;NY,Broome,42.2070,-75.7863,0;OH,Fairfield,39.6715,-82.5079,0;OH,Jefferson,40.4201,-80.6584,0;OH,Miami,40.0517,-84.3444,10;OK,McCurtain,33.7690,-94.6644,0;OR,Lane,43.9660,-122.9317,0;PA,Cambria,40.3620,-78.9234,0;PA,Clearfield,40.9051,-78.2408,0;PA,Clearfield,41.0073,-78.1303,0;PA,Erie,42.0739,-80.0020,0;PA,Fayette,40.0151,-79.5081,0;PA,Indiana,40.6423,-79.1356,0;PA,Lawrence,40.8890,-80.1942,0;PA,Lebanon,40.3362,-76.4416,9;SC,Georgetown,33.6813,-79.3681,0;SC,Greenville,35.0626,-82.2832,0;SC,Horry,33.9518,-79.1712,0;SC,Lancaster,34.6199,-80.6848,0;TN,Benton,35.9628,-88.2028,0;TN,Benton,36.1331,-88.1673,0;TN,Chester,35.4070,-88.4467,0;TN,Cumberland,35.9765,-85.1939,9;TN,Decatur,35.4829,-88.1511,0;TN,Greene,36.1357,-82.6465,0;TN,Hawkins,36.2857,-83.0646,0;TN,Henderson,35.6670,-88.3323,0;TN,Henry,36.1803,-88.1939,0;TN,Jefferson,35.9612,-83.4224,x;TN,Lauderdale,35.6704,-89.6573,0;TN,Macon,36.5684,-86.0719,0;TN,Meigs,35.6634,-84.7083,0;TN,Moore,35.2948,-86.3219,0;TN,Obion,36.3626,-89.0792,0;TN,Rutherford,35.7715,-86.5972,0;TN,Sevier,35.8509,-83.6263,0;TX,Cass,33.0532,-94.3971,0;TX,Eastland,32.2710,-98.9578,0;TX,Fort Bend,29.6550,-95.8913,0;TX,Milam,30.5299,-97.0703,0;TX,Nacogdoches,31.7774,-94.6419,0;TX,Polk,31.0088,-94.7977,11;TX,Travis,30.1910,-97.7775,0;TX,Yoakum,33.0223,-102.6638,0;VA,Suffolk (city),36.7165,-76.5819,0;VA,Tazewell,37.1868,-81.7465,0;WA,Cowlitz,46.2254,-122.8940,0;WA,King,47.6154,-121.9096,0;WI,Dane,42.9158,-89.2421,0;WV,Calhoun,38.9537,-81.0607,0;WV,Jackson,38.8776,-81.7371,0;WV,Wood,39.1870,-81.5915,0
+Pleasant Hill Landing|SC,Berkeley,33.2452,-79.5209,0
+Pleasant Hill Manor|MN,Blue Earth,44.2044,-93.8155,0
+Pleasant Hills|DE,New Castle,39.7112,-75.6233,0;GA,Oconee,33.9171,-83.5393,0;GA,Paulding,33.8212,-84.7258,0;LA,East Baton Rouge,30.5355,-91.1123,0;MA,Essex,42.4557,-71.0134,0;MD,Harford,39.4796,-76.3941,11;NC,Davidson,35.8426,-80.2734,0;OH,Hamilton,39.2359,-84.5249,8;PA,Allegheny,40.3356,-79.9606,13;PA,Dauphin,40.3195,-76.8072,0;PA,Dauphin,40.5662,-76.9186,0;SC,Charleston,32.9685,-80.0631,0;TN,Knox,35.9956,-84.0019,0;TN,Maury,35.5904,-87.1022,0;UT,Davis,41.0955,-111.9744,0
+Pleasant Hills Estates|OH,Summit,40.9140,-81.5013,0
+Pleasant Home|AR,Pike,34.0932,-93.6274,x;KY,Owen,38.5015,-84.9136,0;OH,Wayne,40.9156,-82.1090,0;OR,Multnomah,45.4640,-122.3365,0
+Pleasant Hope|MO,Polk,37.4631,-93.2727,9
+Pleasant Island|ME,Oxford,44.9978,-70.8367,0
+Pleasant Knoll|IL,Will,41.5450,-88.1539,0
+Pleasant Lake|IN,Steuben,41.5753,-85.0161,9;MA,Barnstable,41.7140,-70.0822,0;MI,Jackson,42.3800,-84.3491,0;MN,Stearns,45.4977,-94.2867,0;ND,Benson,48.3614,-99.8021,0
+Pleasant Lane|SC,Edgefield,33.9160,-81.9904,0
+Pleasant Manor|VA,Hampton (city),37.0171,-76.3666,0
+Pleasant Meadows|OH,Williams,41.4700,-84.6072,0;SC,Cherokee,35.0937,-81.6693,0
+Pleasant Mills|IN,Adams,40.7778,-84.8422,8;NJ,Atlantic,39.6398,-74.6613,0
+Pleasant Mound|IL,Bond,38.8631,-89.2904,0
+Pleasant Mount|MO,Miller,38.3764,-92.5227,0;PA,Wayne,41.7398,-75.4343,0
+Pleasant Neighborhood|KY,Owsley,37.4931,-83.7236,x
+Pleasant Oaks|MD,Frederick,39.4507,-77.3233,0
+Pleasant Plain|IA,Jefferson,41.1472,-91.8591,6;IN,Huntington,40.6967,-85.5453,0;OH,Warren,39.2795,-84.1122,7;SC,Lancaster,34.6163,-80.5678,0
+Pleasant Plains|AL,Houston,31.3043,-85.2297,0;AR,Independence,35.5501,-91.6262,8;IL,Sangamon,39.8728,-89.9212,10;MD,Anne Arundel,39.0084,-76.4438,0;NC,Columbus,34.2443,-78.6808,0;NC,Hertford,36.3496,-76.9802,0;NJ,Morris,40.6976,-74.4971,0;NJ,Ocean,40.0035,-74.2135,0;NJ,Somerset,40.4479,-74.5579,11;NY,Dutchess,41.8479,-73.8662,0;NY,Richmond,40.5240,-74.2157,0
+Pleasant Point|KY,Lincoln,37.3904,-84.6620,x;ME,Knox,43.9723,-69.2837,0;ME,Washington,44.9573,-67.0422,0;SC,Beaufort,32.4727,-80.6790,0;TN,Lawrence,35.1431,-87.3725,0;TX,Johnson,32.4860,-97.1975,0;VA,Norfolk (city),36.8307,-76.1974,0;VA,Surry,37.1754,-76.7805,0;WI,Green Lake,43.8372,-88.9362,0
+Pleasant Point Crossing|NY,Oswego,43.4987,-76.3344,0
+Pleasant Pond|ME,Somerset,45.2567,-69.9417,0
+Pleasant Prairie|IA,Muscatine,41.5245,-90.8721,0;MT,Daniels,48.5922,-105.0825,0;WI,Kenosha,42.5531,-87.9334,14
+Pleasant Prospect at Glen Elyn|MD,Harford,39.5404,-76.5016,0
+Pleasant Retreat|GA,White,34.5765,-83.8374,x;MO,Scotland,40.3673,-92.2171,0
+Pleasant Ridge|AL,Calhoun,33.7098,-85.6991,0;AL,Cullman,34.3040,-86.8150,0;AL,Franklin,34.5057,-87.6889,0;AL,Greene,33.0143,-88.0836,0;AL,Marion,34.1718,-87.9906,0;AL,Pike,31.6646,-86.0544,0;AR,Benton,36.3179,-94.0783,0;AR,Boone,36.2253,-92.9079,0;AR,Carroll,36.4817,-93.6441,0;AR,Pulaski,34.7959,-92.4065,0;FL,Walton,30.6930,-86.1741,0;IL,Fulton,40.6931,-90.3568,x;IL,Madison,38.7225,-89.9779,0;IN,Jasper,40.9339,-87.0742,0;IN,Jay,40.4828,-84.9794,0;KY,Campbell,38.8934,-84.4138,x;KY,Lawrence,38.0931,-84.0361,x;KY,Ohio,37.5984,-86.9872,11;MD,Frederick,39.4695,-77.3008,0;MI,Oakland,42.4711,-83.1421,11;MO,Barry,36.8964,-93.7916,0;MO,Harrison,40.1706,-94.0144,0;MO,Texas,37.3637,-92.1699,0;MS,Attala,33.0626,-89.7167,x;MS,Jones,31.6638,-89.2398,0;MS,Oktibbeha,33.3862,-89.0020,0;MS,Union,34.5690,-88.8367,0;NC,Pitt,35.4177,-77.4330,0;NC,Wilkes,36.3196,-80.8876,0;NY,Dutchess,41.6476,-73.6482,0;OH,Hamilton,39.1834,-84.4247,0;OH,Union,40.2320,-83.3105,0;PA,Fulton,39.9281,-78.1075,0;TN,Cannon,35.8798,-86.0358,0;TN,Knox,35.9915,-84.0135,0;TN,Putnam,36.0826,-85.3794,0;TX,Leon,31.1996,-95.9238,0;TX,Panola,32.1046,-94.3349,0;VA,Fairfax,38.8446,-77.2097,0;WI,Iowa,43.0547,-90.0735,0
+Pleasant Ridge Corners|NY,Clinton,44.6542,-73.4962,0
+Pleasant Run|KY,Logan,36.7662,-86.7901,x;KY,Marion,37.6174,-85.1573,x;MD,Baltimore,39.5382,-76.8094,0;MD,Montgomery,39.1418,-77.2355,0;NJ,Hunterdon,40.5615,-74.7929,0;OH,Hamilton,39.2998,-84.5636,10;PA,Montgomery,40.3484,-75.5416,0;TX,Dallas,32.6007,-96.8792,0;WV,Tucker,39.0443,-79.7234,0
+Pleasant Run Farm|OH,Hamilton,39.3031,-84.5480,9
+Pleasant Shade|TN,Smith,36.3781,-85.9497,0;VA,Greensville,36.7513,-77.6469,0
+Pleasant Site|AL,Franklin,34.5420,-88.0653,0
+Pleasant Springs|MD,Prince George's,38.6907,-76.9016,0;TX,Leon,31.3149,-95.9016,0
+Pleasant Union|KY,Carroll,38.5967,-85.1127,x;PA,Somerset,39.7637,-78.8700,0
+Pleasant Unity|PA,Westmoreland,40.2395,-79.4509,0
+Pleasant Vale|TN,Greene,36.2554,-82.6971,0;WV,Tucker,39.1654,-79.6320,0
+Pleasant Vale Corner|ME,Penobscot,44.9287,-69.3034,0
+Pleasant Valley|AL,Calhoun,33.8695,-85.8222,x;AL,Etowah,34.0015,-86.1272,0;AL,St. Clair,33.6132,-86.2536,0;AR,Carroll,36.3870,-93.6099,0;AR,Faulkner,35.1790,-92.4496,0;AR,Izard,36.1384,-92.1640,0;AR,Lafayette,33.1087,-93.8127,0;AR,Perry,34.9715,-92.6743,0;AR,Pope,35.4409,-93.1335,0;AR,Pulaski,34.7826,-92.4071,0;AR,Scott,34.8984,-94.0169,0;CA,El Dorado,38.6830,-120.6630,0;CT,Northwest Hills,41.9123,-72.9879,8;CT,Southeastern Connecticut,41.3715,-72.0734,0;GA,Bartow,34.3395,-84.8630,0;GA,Clayton,33.6184,-84.4469,0;GA,Gilmer,34.5745,-84.4588,0;IA,Scott,41.5698,-90.4232,0;ID,Ada,43.4446,-116.2471,0;IL,Jo Daviess,42.2259,-90.0271,0;IN,Martin,38.6320,-86.8014,0;IN,Porter,41.5694,-87.1397,0;IN,St. Joseph,41.6942,-86.0744,0;KS,Cowley,37.1125,-96.9689,x;KY,Clay,37.1898,-83.8227,x;KY,Marshall,36.8531,-88.4108,x;KY,Nicholas,38.3792,-83.9380,0;KY,Pike,37.4673,-82.5046,0;LA,Ouachita,32.5610,-92.3896,0;MA,Worcester,42.3556,-71.7690,0;MD,Allegany,39.7098,-78.6406,0;MD,Calvert,38.6676,-76.6027,0;MD,Carroll,39.6332,-77.0461,0;MD,Washington,39.3923,-77.6586,0;MD,Washington,39.6365,-77.5358,0;MI,Antrim,45.0578,-85.1603,0;MI,Midland,43.5098,-84.5881,0;MN,Carlton,46.5383,-92.3849,0;MO,Clay,39.2164,-94.4841,11;MO,Greene,37.2959,-93.2821,0;MO,Jasper,37.1548,-94.3424,0;MT,Chouteau,47.9500,-110.6841,x;MT,McCone,48.0570,-105.5811,x;NC,Cherokee,35.1106,-84.0163,0;ND,Walsh,48.3694,-97.8645,0;NE,Cedar,42.6128,-97.4267,0;NJ,Monmouth,40.3668,-74.2129,0;NJ,Morris,40.7487,-74.6313,0;NJ,Warren,40.7515,-75.0082,0;NM,Quay,35.0426,-103.3316,x;NV,Elko,40.7180,-115.5176,0;NV,Washoe,39.3524,-119.7760,0;NV,White Pine,39.6833,-114.0675,x;NY,Dutchess,41.7445,-73.8212,9;NY,Oneida,42.9187,-75.4330,0;NY,Steuben,42.3926,-77.2575,0;NY,Sullivan,41.8262,-75.0254,0;NY,Tompkins,42.5620,-76.3974,0;OH,Coshocton,40.2456,-81.8540,0;OH,Cuyahoga,41.3595,-81.6876,0;OH,Harrison,40.3306,-81.1507,x;OH,Knox,40.4903,-82.3527,x;OH,Lake,41.5912,-81.4023,0;OH,Muskingum,40.0178,-82.1254,x;OH,Pike,39.0612,-83.0930,0;OH,Ross,39.3726,-83.0402,0;OH,Stark,40.7801,-81.1526,x;OK,Logan,35.9895,-97.3006,0;OR,Baker,44.6743,-117.6305,0;OR,Josephine,42.5571,-123.3859,0;OR,Tillamook,45.3654,-123.8040,11;PA,Berks,40.4023,-76.0583,0;PA,Blair,40.5026,-78.3900,0;PA,Bucks,40.5212,-75.2927,0;PA,Fayette,40.0520,-79.5284,0;PA,Luzerne,41.2406,-76.2355,0;PA,Schuylkill,40.5629,-76.3708,0;PA,Westmoreland,40.3790,-79.6737,0;SC,Greenville,34.8021,-82.3962,0;SC,Lancaster,35.0018,-80.8556,0;TN,Lawrence,35.3029,-87.2217,0;TN,Macon,36.4603,-86.1194,0;TN,Obion,36.4078,-89.0406,0;TN,Sumner,36.5014,-86.6064,0;TN,Union,36.1945,-83.8299,0;TN,Washington,36.3482,-82.5160,0;TN,Wayne,35.0609,-87.7486,x;TX,Dallas,32.9529,-96.5700,0;TX,Garza,33.2715,-101.5043,0;TX,Hunt,33.1237,-96.2730,0;TX,Lamb,34.2987,-102.5605,0;TX,Potter,35.2581,-101.8310,0;TX,Wichita,33.9390,-98.5895,8;UT,Salt Lake,40.7044,-112.0416,0;VA,Buckingham,37.4679,-78.4703,0;VA,Loudoun,38.9121,-77.4758,0;VA,Roanoke (city),37.2579,-79.9420,0;VA,Rockingham,38.3848,-78.8972,0;VT,Lamoille,44.5926,-72.8626,0;WA,Klickitat,45.8346,-120.5917,0;WA,Whatcom,48.9065,-122.7046,0;WI,Vernon,43.7211,-91.1735,0;WV,Hancock,40.4273,-80.5373,0;WV,Marion,39.4554,-80.1417,12;WV,Marshall,39.9167,-80.6262,0;WV,Ohio,40.0690,-80.6809,0;WV,Preston,39.3423,-79.7815,0
+Pleasant Valley Colony|MT,Cascade,47.3390,-111.0486,7;SD,Moody,44.0601,-96.4683,8
+Pleasant Valley Crossing|TX,Hays,30.0005,-98.1997,0
+Pleasant Valley Crossroads|NJ,Monmouth,40.3454,-74.1949,0
+Pleasant Valley Estates|AR,Pulaski,34.7745,-92.4182,0;OH,Gallia,38.8423,-82.2454,0;PA,Monroe,40.9568,-75.5060,0;WV,Putnam,38.6109,-81.9793,0
+Pleasant Valley Homes|PA,Montgomery,40.0811,-75.3085,0
+Pleasant Valley Place|ID,Owyhee,42.5404,-116.8373,0
+Pleasant Valley Ranch Colonia|TX,Hidalgo,26.2404,-98.4072,0
+Pleasant Vally Development|SD,Brown,45.5189,-98.5798,0
+Pleasant View|AL,Cullman,34.2348,-86.7656,0;AR,Franklin,35.4837,-94.0177,0;AR,Pulaski,34.7898,-92.4210,0;CA,Tulare,35.8055,-118.6409,0;CO,Jefferson,39.7342,-105.1717,0;CO,Montezuma,37.5894,-108.7651,0;GA,Hall,34.2426,-83.9071,0;IA,Davis,40.8253,-92.3794,x;ID,Kootenai,47.6868,-117.0124,0;IL,Schuyler,40.1031,-90.4648,0;IN,Hamilton,39.9775,-85.9800,0;IN,Hamilton,40.0208,-86.1836,x;IN,Shelby,39.6634,-85.9416,8;KY,Hopkins,37.3132,-87.5629,x;KY,Whitley,36.6779,-84.1285,9;MD,Cecil,39.6682,-76.1158,0;MD,Frederick,39.2829,-77.4939,0;MD,Howard,39.2221,-76.7816,0;MI,Emmet,45.5072,-84.9145,0;MT,Dawson,47.0361,-104.9300,0;NC,Tyrrell,35.8893,-76.2327,0;NC,Wayne,35.3996,-77.9680,0;NY,Onondaga,43.1017,-76.2467,0;OH,Fayette,39.6651,-83.6333,0;OH,Greene,39.8076,-84.0158,0;OH,Miami,40.0254,-84.2152,0;OH,Stark,40.8312,-81.3415,0;PA,Armstrong,40.6106,-79.5739,9;PA,Centre,40.9262,-77.7783,0;PA,Dauphin,40.2634,-76.7316,0;PA,Franklin,39.9234,-77.6986,0;PA,Juniata,40.4567,-77.4917,0;PA,York,39.9029,-76.5902,0;RI,Providence,41.8889,-71.3778,0;SC,Florence,34.1213,-79.9656,x;SC,Horry,34.0932,-79.0648,0;SC,Pickens,34.9337,-82.6879,0;TN,Cannon,35.7415,-85.9950,0;TN,Cheatham,36.3942,-87.0367,12;TN,Greene,36.1709,-82.7496,0;TN,Loudon,35.8265,-84.2896,0;TN,Putnam,36.1545,-85.4866,0;TN,Rutherford,35.7701,-86.2847,0;UT,Davis,41.1494,-112.0327,0;UT,Utah,40.2608,-111.6560,0;UT,Weber,41.3183,-111.9922,13;VA,Amherst,37.6062,-79.2439,0;WV,Jackson,38.9226,-81.7882,0;WV,Lincoln,38.2495,-82.1904,0;WV,Marion,39.5490,-80.1206,0;WV,Wood,39.2098,-81.5785,0
+Pleasant View Acres|PA,Montgomery,40.2568,-75.5796,0
+Pleasant View Estates|MD,Washington,39.5904,-77.7678,0;TN,Cumberland,35.8606,-85.0130,0;UT,Salt Lake,40.6322,-111.9472,0
+Pleasant View Heights|PA,Washington,40.0906,-80.0817,0
+Pleasant View Lake|PA,Monroe,40.9176,-75.4599,0
+Pleasant View Ridge|CO,Boulder,40.1167,-105.0555,0
+Pleasant View Summit|PA,Luzerne,41.2123,-75.6635,0
+Pleasant View Village|IN,Bartholomew,39.3337,-85.9736,7;OH,Stark,40.8358,-81.3425,0
+Pleasant Walk|MD,Frederick,39.5398,-77.5861,0
+Pleasant Woods|DE,Kent,38.9357,-75.5007,0
+Pleasant view|TN,Hamblen,36.1837,-83.4277,0
+Pleasantdale|ME,Cumberland,43.6331,-70.2687,0;NJ,Essex,40.8104,-74.2604,9;NY,Rensselaer,42.7965,-73.6668,0;WV,Hampshire,39.2943,-78.5861,0;WV,Preston,39.5023,-79.6839,0;WY,Campbell,44.0761,-105.7195,0
+Pleasanton|CA,Alameda,37.6624,-121.8747,16;CO,Fremont,38.3650,-105.7478,0;IA,Decatur,40.5806,-93.7438,5;KS,Linn,38.1778,-94.7113,10;MI,Manistee,44.4736,-86.1209,0;NE,Buffalo,40.9675,-99.0865,9;NM,Catron,33.2723,-108.8728,10;OH,Athens,39.2406,-82.0932,0;TX,Atascosa,28.9672,-98.4786,13
+Pleasanton Acres|DE,Kent,39.2001,-75.5038,0
+Pleasants|WV,Pleasants,39.3240,-81.1804,0
+Pleasants County|WV,,39.371,-81.161,c
+Pleasantside|NY,Westchester,41.2776,-73.8960,0
+Pleasantview|GA,Muscogee,32.4507,-84.9066,0;ID,Oneida,42.1560,-112.3377,0;NJ,Somerset,40.4776,-74.6554,0
+Pleasantview Acres|TN,Hamblen,36.1793,-83.4332,0
+Pleasantville|DE,New Castle,39.6640,-75.6260,0;IA,Marion,41.3858,-93.2694,11;IN,Jackson,38.8634,-86.2053,0;IN,Sullivan,38.9670,-87.2503,8;MD,Anne Arundel,39.1909,-76.6286,0;MD,Harford,39.5457,-76.4416,0;MD,Washington,39.3398,-77.7378,0;NC,Moore,35.3196,-79.4661,0;NC,Rockingham,36.3774,-79.8375,0;NJ,Atlantic,39.3898,-74.5240,14;NJ,Cumberland,39.5446,-75.0491,0;NJ,Morris,40.7332,-74.4877,0;NY,Chautauqua,42.2609,-79.4284,0;NY,Westchester,41.1329,-73.7926,13;OH,Coshocton,40.2334,-81.9637,x;OH,Fairfield,39.8098,-82.5221,10;PA,Allegheny,40.6220,-79.7367,0;PA,Bedford,40.1797,-78.6133,8;PA,Venango,41.5923,-79.5795,10;TN,Hickman,35.6670,-87.6984,0;WI,Trempealeau,44.4536,-91.3049,0
+Pleasure Acres|UT,Salt Lake,40.6230,-111.8799,0
+Pleasure Beach|CT,Southeastern Connecticut,41.3101,-72.1454,0
+Pleasure Bend|LA,St. John the Baptist,29.9221,-90.6412,11
+Pleasure Heights|AR,Benton,36.2362,-94.0155,0
+Pleasure Point|CA,Santa Cruz,36.9597,-121.9700,9
+Pleasure Ridge Park|KY,Jefferson,38.1453,-85.8583,0
+Pleasure Valley|IN,Shelby,39.4009,-85.7086,0;WV,Barbour,39.1054,-79.8442,0
+Pleasureville|KY,Fleming,38.4781,-83.6035,0;KY,Shelby,38.3459,-85.1152,10;PA,York,39.9970,-76.7066,10
+Pledger|TX,Fisher,32.7590,-100.2882,0;TX,Matagorda,29.1825,-95.9086,0
+Pledger Parkway|GA,Walker,34.6834,-85.2958,0
+Plemons|TX,Hutchinson,35.8009,-101.3091,0
+Plentitude|GA,Jones,32.9685,-83.6416,x
+Plenty Bears|SD,Bennett,43.2731,-101.8421,0
+Plentywood|MT,Sheridan,48.7748,-104.5625,11
+Pless|AR,Pope,35.4042,-93.2652,x
+Pless Road|FL,Hillsborough,28.0954,-82.2207,0
+Plessis|IA,O'Brien,43.2336,-95.5481,0;NY,Jefferson,44.2703,-75.8544,8
+Pletcher|AL,Chilton,32.7029,-86.7850,0
+Pletchers Corners|NY,Niagara,43.1203,-78.9973,0
+Plettenberg|LA,West Feliciana,30.8780,-91.4923,0
+Plevna|AL,Madison,34.9618,-86.4167,0;IN,Howard,40.5359,-85.9761,0;KS,Reno,37.9722,-98.3087,6;MO,Knox,39.9737,-92.0863,10;MT,Fallon,46.4181,-104.5205,7;OR,Klamath,42.1374,-121.9136,x
+Plew|MO,Lawrence,37.1928,-94.0369,0
+Pleyto|CA,Monterey,35.8602,-120.9935,0;CA,Monterey,35.8611,-120.9971,x
+Plimptonville|MA,Norfolk,42.1598,-71.2370,0
+Pliny|OH,Medina,41.2153,-81.9035,x;WV,Putnam,38.6204,-81.9874,0
+Plomosa|AZ,La Paz,33.6342,-114.1180,0
+Plott Farm Addition|NC,Haywood,35.5121,-82.8515,0
+Plouff|FL,Hillsborough,28.0049,-82.5807,0
+Ploup|LA,Pointe Coupee,30.7052,-91.4829,0
+Plourde Mill|ME,Aroostook,47.1656,-68.6162,0
+Plover|IA,Pocahontas,42.8783,-94.6205,6;TX,Tarrant,32.5915,-97.4856,0;WI,Portage,44.4564,-89.5440,14
+Plover Lake Addition|OH,Williams,41.4314,-84.5361,0
+Plowed Neck|MA,Barnstable,41.7418,-70.4411,0
+Plowshare|GA,Carroll,33.5987,-85.1380,x
+Plowville|PA,Berks,40.2143,-75.9091,0
+Pluck|TX,Polk,31.0113,-94.7435,0
+Pluckemin|NJ,Somerset,40.6457,-74.6390,9
+Pluggys Town|OH,Delaware,40.3001,-83.0666,x
+Plugtown|WI,Crawford,43.2225,-90.7485,0
+Plum|KY,Bourbon,38.1790,-84.0313,0;PA,Allegheny,40.5003,-79.7495,15;TX,Fayette,29.9349,-96.9675,11
+Plum Bank Beach|CT,Lower Connecticut River Valley,41.2682,-72.3923,0
+Plum Bayou|AR,Jefferson,34.4668,-92.0557,x
+Plum Beach|RI,Washington,41.5243,-71.4159,0
+Plum Branch|SC,McCormick,33.8487,-82.2598,6
+Plum City|WI,Pierce,44.6291,-92.1924,9
+Plum Corner|PA,Venango,41.5320,-79.8648,0
+Plum Creek|KY,Campbell,38.8402,-84.3722,x;TN,Knox,35.9412,-84.1357,0;TX,Freestone,31.5982,-95.9855,0;VA,Montgomery,37.1298,-80.5006,10;VA,Washington,36.8112,-81.7412,0
+Plum Ford|MO,Franklin,38.2776,-90.9974,0
+Plum Grove|MS,Lowndes,33.3098,-88.4403,0;TX,Ellis,32.1957,-96.9894,0;TX,Liberty,30.2147,-95.0949,11
+Plum Grove Village|IL,Cook,42.0878,-88.0412,0
+Plum Hill|IL,Washington,38.3628,-89.5087,0
+Plum Island|MA,Essex,42.8126,-70.8134,0
+Plum Lick|KY,Montgomery,38.1411,-84.0423,x
+Plum Nelly|GA,Dade,34.7923,-85.4861,0
+Plum Orchard|FL,Wakulla,30.1516,-84.1479,0;GA,Newton,33.5973,-83.9632,0;WV,Jackson,38.7054,-81.6268,0
+Plum Orchard Landing|LA,Webster,32.4143,-93.3763,0
+Plum Point|MD,Calvert,38.6143,-76.5122,0;MS,DeSoto,34.9795,-89.9548,0;RI,Washington,41.5307,-71.4223,0;VA,New Kent,37.5165,-76.8136,0
+Plum Point Estates|NC,Onslow,34.7366,-77.4833,0
+Plum Ridge|TX,Angelina,31.0946,-94.1808,0
+Plum Run|DE,New Castle,39.7348,-75.7024,0;KY,Nelson,37.8997,-85.3903,x;PA,Fulton,39.7656,-78.1178,0;WV,Tyler,39.3748,-80.9996,0
+Plum Springs|AL,Talladega,33.6237,-86.0250,0;KY,Warren,37.0184,-86.3814,9
+Plum Tree|IN,Huntington,40.7423,-85.3925,0;VA,Louisa,38.0126,-77.7719,0
+Plum Trees|OR,Curry,42.8140,-124.3568,0
+Plum Valley|CA,Sierra,39.4485,-120.9608,0;IL,Will,41.4579,-87.5537,10;MO,Texas,37.3600,-92.0827,0
+Pluma|SD,Lawrence,44.3586,-103.7383,0
+Plumas|CA,Lassen,39.7566,-120.0833,0
+Plumas County|CA,,40.005,-120.839,c
+Plumas Eureka|CA,Plumas,39.7588,-120.7077,x;CA,Plumas,39.7897,-120.6507,11
+Plumas Lake|CA,Yuba,39.0207,-121.5580,13
+Plumb|WA,Thurston,46.9282,-122.8562,0
+Plumbago|CA,Sierra,39.4521,-120.8177,0
+Plumbrook|NY,St. Lawrence,44.8356,-74.9069,0
+Plumbs|CO,Weld,40.0878,-105.0439,0
+Plumbs Cross Roads|OH,Paulding,41.0087,-84.3899,x
+Plumbsock|NJ,Sussex,41.2187,-74.6707,0;PA,Washington,40.0251,-80.2540,0
+Plumbush|MA,Essex,42.7973,-70.8287,0
+Plumer|PA,Venango,41.4992,-79.6417,0
+Plumerville|AR,Conway,35.1601,-92.6407,10
+Plumfield|IL,Franklin,37.8914,-89.0067,0
+Plumfield Landing|SC,Darlington,34.5013,-79.8248,0
+Plumgar|MD,Montgomery,39.1751,-77.2344,0
+Plumlee|AR,Newton,36.0542,-93.2821,x
+Plumly|PA,Chester,39.9399,-75.5499,0
+Plumly Acres|PA,Chester,39.9415,-75.5494,0
+Plumly Farms|PA,Chester,39.9374,-75.5468,0
+Plummer|FL,Duval,30.4438,-81.8076,0;ID,Benewah,47.3352,-116.8885,10;IN,Greene,38.9817,-86.9725,0;MN,Red Lake,47.9114,-96.0417,8;MO,Cole,38.5614,-92.3227,0;PA,Fayette,39.8706,-79.8653,0
+Plummer Corner|MA,Worcester,42.1223,-71.6476,0;ME,Somerset,44.7803,-69.2875,0
+Plummer Crossing|TX,Wilson,29.1264,-97.9694,0
+Plummer Junction|ID,Benewah,47.3399,-116.8696,0
+Plummer Landing|ME,Cumberland,44.0595,-70.6831,0
+Plummer Mill|ME,Androscoggin,43.9837,-70.1009,0
+Plummer Point|WI,Winnebago,44.0875,-88.6293,0
+Plummers|FL,Duval,30.1897,-81.6315,0
+Plummers Landing|KY,Fleming,38.3190,-83.5610,0
+Plummers Mill|KY,Fleming,38.3006,-83.5696,0
+Plumnelly|FL,Hillsborough,28.0185,-82.4686,0
+Plumosa Village Colonia|TX,Hidalgo,26.1665,-98.1322,0
+Plumsock|PA,Chester,39.9726,-75.4627,0
+Plumsteadville|PA,Bucks,40.3873,-75.1466,11
+Plumtree|CA,Yolo,38.5724,-121.6111,x;NC,Avery,36.0271,-82.0079,0
+Plumtree Estates|MD,Harford,39.4979,-76.3430,0
+Plumville|KY,Mason,38.6015,-83.6744,0;MS,Yazoo,32.6682,-90.3084,x;PA,Indiana,40.7931,-79.1806,8
+Plumwood|OH,Madison,40.0081,-83.4155,9
+Plunket|SC,Aiken,33.6765,-81.6159,x
+Plunket Town|GA,Fulton,33.6521,-84.3944,0
+Plunkett|PA,Sullivan,41.4384,-76.7247,0
+Plunketts|AR,Prairie,34.9098,-91.4062,0
+Plunkettsville|VA,Staunton (city),38.1512,-79.0939,0
+Plunketville|OK,McCurtain,34.4143,-94.4885,0
+Plush|OR,Lake,42.4115,-119.9038,10
+Plutarch|KY,Magoffin,37.8398,-83.0879,0;NY,Ulster,41.7781,-74.0271,0
+Pluto|MS,Holmes,33.0535,-90.3812,0;WV,Raleigh,37.7104,-80.9923,0
+Pluvius|WA,Pacific,46.5482,-123.4090,0
+Plyer|NC,Stanly,35.3713,-80.2823,0
+Plyers Mill Estates|MD,Montgomery,39.0276,-77.0508,0
+Plymell|KS,Finney,37.8097,-100.8699,0
+Plymouth|CA,Amador,38.4819,-120.8447,10;CT,Naugatuck Valley,41.6720,-73.0529,0;DE,Kent,39.0312,-75.5616,0;FL,Orange,28.6922,-81.5473,0;IA,Cerro Gordo,43.2458,-93.1230,9;IA,Plymouth,42.7322,-96.2086,x;IA,Van Buren,40.6534,-91.7452,0;IL,Hancock,40.2917,-90.9190,9;IN,Marshall,41.3437,-86.3097,13;KS,Lyon,38.4139,-96.3322,0;MA,Plymouth,41.9584,-70.6673,11;ME,Penobscot,44.7673,-69.2103,0;MI,Gogebic,46.4647,-89.9796,0;MI,Wayne,42.3714,-83.4702,13;MN,Hennepin,45.0105,-93.4555,16;MO,Carroll,39.5967,-93.7019,0;MS,Lowndes,33.5232,-88.5017,x;NC,Washington,35.8668,-76.7486,12;NE,Jefferson,40.3031,-96.9889,9;NH,Grafton,43.7570,-71.6881,12;NY,Chenango,42.6170,-75.6024,0;OH,Ashtabula,41.8259,-80.7459,0;OH,Huron,40.9956,-82.6671,11;PA,Luzerne,41.2404,-75.9446,13;UT,Box Elder,41.8755,-112.1441,9;VA,Lunenburg,37.0004,-78.1644,0;VT,Windsor,43.5359,-72.7215,0;WA,Benton,45.9346,-119.3503,0;WI,Sheboygan,43.7486,-87.9770,13;WV,Putnam,38.5159,-81.8449,0
+Plymouth Center|OH,Ashtabula,41.8370,-80.7540,0
+Plymouth Colony|GA,DeKalb,33.8598,-84.2958,0;VA,Roanoke,37.3362,-79.9581,0
+Plymouth Country View Estates|WI,Sheboygan,43.7383,-87.9442,0
+Plymouth County|IA,,42.738,-96.214,c;MA,,41.987,-70.737,c
+Plymouth Court|FL,Hillsborough,27.9738,-82.4633,0
+Plymouth Gardens|PA,Montgomery,40.0817,-75.3025,0
+Plymouth Hills|PA,Montgomery,40.1173,-75.2897,0
+Plymouth Junction|IA,Cerro Gordo,43.2275,-93.1308,0;PA,Luzerne,41.2448,-75.9266,0
+Plymouth Knoll|OH,Stark,40.8162,-81.4780,0
+Plymouth Meadows|PA,Montgomery,40.1265,-75.2948,0
+Plymouth Meeting|PA,Montgomery,40.1023,-75.2743,11
+Plymouth Park|TN,Carter,36.2923,-82.3237,0;VA,Chesapeake (city),36.8196,-76.2513,0
+Plymouth Place|TX,Harris,29.8388,-95.3594,0
+Plymouth Union|VT,Windsor,43.5301,-72.7387,0
+Plymouth Valley|PA,Montgomery,40.1287,-75.3041,0
+Plymouth View|UT,Salt Lake,40.6619,-111.9374,0
+Plymouth Village|CA,San Bernardino,34.0436,-117.1717,0;KY,Jefferson,38.2387,-85.6480,0
+Plympton|MA,Plymouth,41.9529,-70.8145,0
+Plymptonville|PA,Clearfield,41.0459,-78.4456,10
+Plymtonville|PA,Clearfield,41.0359,-78.4395,0

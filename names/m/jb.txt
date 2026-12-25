@@ -1,0 +1,114 @@
+J & B Airport|WI,Richland,43.485,-90.620,a
+J B 'B' Grant Dam|CO,Jefferson,39.615,-105.082,d
+J B Airport|MT,Roosevelt,48.388,-105.333,ax
+J B Armstrong Lake Dam|MS,Lee,34.148,-88.713,d
+J B Aymons Landing|LA,Avoyelles,31.226,-92.090,x
+J B Blakeney House|TX,Tom Green,31.459,-100.445,
+J B Bradley Park|MI,Eaton,42.522,-84.655,p
+J B Chaddock House|TX,DeWitt,29.087,-97.285,
+J B Cobb Hall|VA,Charlottesville (city),38.032,-78.503,
+J B Cooke Dam|CO,Weld,40.465,-104.599,d
+J B Cooke Reservoir|CO,Weld,40.466,-104.599,l
+J B Dawson Number One Reservoir|CO,Routt,40.427,-107.223,l
+J B Dunnell Dam|MA,Franklin,42.667,-72.546,d
+J B Ellis Cemetery|WV,Logan,37.850,-82.036,g
+J B Farms|IL,Iroquois,40.648,-87.941,
+J B Farris House|TX,DeWitt,29.094,-97.289,
+J B Fillman Airport|IL,Grundy,41.217,-88.367,ax
+J B Fisher Elementary School|VA,Richmond (city),37.546,-77.583,s
+J B Greer Pond Dam D-2888|SC,Greenville,34.765,-82.325,d
+J B Harrell Dam|VA,Sussex,36.723,-77.445,d
+J B Harville School Away From School Number 1|LA,Caddo,32.433,-93.756,s
+J B Hendley Lake Dam|AL,Covington,31.024,-86.615,d
+J B Hill|SD,Harding,45.440,-103.140,m
+J B Hollis Dam|OK,Greer,34.980,-99.792,d
+J B Hollis Reservoir|OK,Greer,34.980,-99.792,l
+J B Island|MN,St. Louis,47.863,-92.242,i
+J B Johnson Nursing Center|DC,District of Columbia,38.902,-77.012,h
+J B Johnson Pond|SC,Spartanburg,35.057,-82.138,l
+J B Johnson Pond Dam D-3315|SC,Spartanburg,35.057,-82.138,d
+J B Kennedy Elementary School|IL,Cook,41.753,-87.762,s
+J B Layne School|TX,Comanche,31.903,-98.602,s
+J B Lode Mine|CO,Summit,39.594,-105.867,n
+J B Long and Company Number 2 Dam|MT,Lewis and Clark,47.410,-112.598,d
+J B Long and Company Number 3 Dam|MT,Lewis and Clark,47.473,-112.546,d
+J B Love Dam|SD,Corson,45.598,-100.695,d;SD,Corson,45.600,-100.624,d
+J B Love Number 2 Dam|SD,Corson,45.582,-100.689,d
+J B Malones Landing|AL,Clarke,31.726,-88.091,x
+J B Martin Middle School|LA,St. Charles,29.877,-90.428,s
+J B McGinnis Dam|SD,Perkins,45.132,-102.394,d
+J B McInnis Pond Dam|MS,Lauderdale,32.333,-88.565,d
+J B Mine|UT,Beaver,38.177,-113.794,n
+J B Moorhead House|TX,Ellis,32.322,-96.623,
+J B Nachman Elementary School|LA,Rapides,31.289,-92.485,s
+J B Nelson Elementary School|IL,Kane,41.847,-88.299,s
+J B Oakleaf Memorial Park|IL,Rock Island,41.401,-90.477,p
+J B Pass|SD,Harding,45.412,-103.220,w
+J B Passmore Elementary School|TX,Bexar,29.431,-98.624,s
+J B Powell Mine|TN,Wayne,35.106,-87.625,n
+J B Putnam Elementary School|OH,Clinton,39.298,-83.987,s
+J B Riner Dam|GA,Dooly,32.119,-83.820,d
+J B Rivers Dam|OK,Canadian,35.592,-97.820,d
+J B Rivers Reservoir|OK,Canadian,35.591,-97.820,l
+J B Runyan Ranch|NM,Chaves,32.908,-105.250,
+J B School|KY,Pike,37.379,-82.539,sx
+J B Simmons Bridge|AL,Coffee,31.413,-86.063,r
+J B Smith Hall|NJ,Middlesex,40.480,-74.444,
+J B Speed Art Museum|KY,Jefferson,38.218,-85.761,
+J B Stephens Elementary School|TX,Brown,31.723,-99.128,s
+J B Sutton Elementary School|AZ,Maricopa,33.459,-112.125,s
+J B Tank|NM,McKinley,35.424,-107.425,l;NM,San Miguel,35.367,-105.706,l
+J B Thomas Dam|AL,Hale,32.788,-87.477,d
+J B Thomas Lake|AL,Hale,32.789,-87.478,l
+J B Thomas Middle School|OR,Washington,45.525,-122.980,sx
+J B Thompson Prospect|AR,Independence,35.874,-91.633,n
+J B W Farms|IA,Ida,42.284,-95.593,
+J B Ward Elementary School|IL,Perry,38.015,-89.238,s
+J B Watkins Elementary School|VA,Chesterfield,37.496,-77.653,s
+J B Wheeler State Jail|TX,Hale,34.180,-101.646,
+J B White Lake|NC,Randolph,35.758,-79.933,l
+J B White Lake Dam|MS,Hinds,32.462,-90.495,d;MS,Hinds,32.472,-90.475,d;MS,Hinds,32.497,-90.492,d;NC,Randolph,35.757,-79.933,d
+J B White Pond Dam|MS,Hinds,32.462,-90.490,d;MS,Hinds,32.462,-90.500,d
+J B Williams Memorial Park|CT,Hartford,41.705,-72.555,p
+J B Wilson Landing|AL,Washington,31.583,-88.053,x
+J B Windmill|CO,Las Animas,37.600,-103.991,
+J B Younger Infirmary|LA,Vernon,31.171,-93.275,
+J B and R Haversland Dam|MT,Daniels,48.590,-105.522,d
+J Ballentine Pond|SC,Berkeley,33.161,-80.161,l
+J Bar A Ranch|AZ,Cochise,31.671,-109.404,
+J Bar Farms|OH,Pickaway,39.555,-83.010,
+J Bar L Ranch|OR,Grant,44.289,-118.961,
+J Bar Ranch|TX,Crane,31.525,-102.525,
+J Bar WC Ranch Airport|TX,Jones,32.815,-99.852,a
+J Barrett Dam|MT,Beaverhead,44.998,-113.198,d
+J Breeding|TX,Webb,28.075,-99.431,
+J Brenneman Ranch|NE,Grant,42.083,-101.847,
+J Bristow Lake|MO,Crawford,37.972,-91.383,l
+J Bristow Lake Dam|MO,Crawford,37.972,-91.382,d
+J Brite Ranch|TX,Val Verde,29.849,-101.085,
+J Brockman Pond Dam D-2788|SC,Spartanburg,34.815,-82.168,d
+J Brodie Smith Dam|NH,Coos,44.468,-71.175,d
+J Brodie Smith Reservoir|NH,Coos,44.468,-71.175,l
+J Brooks Brown Hall|FL,Duval,30.271,-81.508,
+J Brown Ranch|WY,Goshen,42.500,-104.573,
+J Bryan Floyd Community Center|SC,Horry,33.818,-78.699,
+J Building|NY,Rensselaer,42.733,-73.680,
+J and B Dairy Farms|WI,Lafayette,42.795,-90.084,
+J and B Farms|CA,Stanislaus,37.672,-120.711,
+J and B Group Mine|NV,Pershing,40.478,-118.770,n
+J and B Hog Farm|IN,Marshall,41.388,-86.458,
+J and B Lake|AR,Polk,34.563,-94.023,l
+J and B Lake Dam|AR,Polk,34.563,-94.025,d
+J and B Sky Ranch Airport|OH,Mahoning,41.117,-80.521,a
+J-B Airport|CA,San Joaquin,37.935,-121.016,a
+J-B Airstrip|OK,Garfield,36.525,-97.759,ax
+J-Bar Ranch Airport|TX,Crane,31.525,-102.525,a;TX,Grayson,33.577,-96.794,ax
+J. B. Crawley Mines|CO,San Miguel,37.919,-108.941,n
+J.B. Young Intermediate School|IA,Scott,41.537,-90.576,s
+JB Reservoir|OR,Grant,44.125,-118.323,l;UT,Tooele,40.360,-113.986,l
+JB Rodeo Arena|TX,Bell,30.914,-97.376,
+JB Tank|TX,Hudspeth,31.204,-105.594,l
+JBC Deposit Mine|WY,Platte,41.980,-105.125,n
+JBJ Ranch Airport|TX,Wise,33.308,-97.454,a
+JBM Mines Station|PA,Centre,41.043,-77.956,x
+JBR Airport|OH,Brown,38.911,-84.025,ax

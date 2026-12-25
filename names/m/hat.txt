@@ -1,0 +1,541 @@
+H A Tank|AZ,Coconino,34.865,-111.661,l
+Hat Butte|ID,Canyon,43.408,-116.597,m;OR,Harney,43.599,-119.881,m;OR,Malheur,43.271,-118.183,m;WY,Fremont,43.600,-109.819,m
+Hat Butte Waterhole|OR,Malheur,43.273,-118.183,l
+Hat Claim|NM,Lincoln,33.549,-105.822,n
+Hat Creek Breaks|WY,Niobrara,42.850,-104.250,
+Hat Creek Campground|CA,Shasta,40.668,-121.447,
+Hat Creek Church|VA,Campbell,37.116,-78.906,c;VA,Campbell,37.128,-78.888,c
+Hat Creek Club House|WY,Niobrara,42.944,-104.330,
+Hat Creek Forest Service Station|CA,Shasta,40.804,-121.514,
+Hat Creek Hill|CA,Shasta,40.654,-121.477,m
+Hat Creek Lakes|ID,Lemhi,44.878,-114.210,l
+Hat Creek Number 2 Diversion 97-109 Dam|CA,Shasta,40.950,-121.546,d
+Hat Creek Park|CA,Shasta,40.960,-121.558,p
+Hat Creek Public School|NE,Sioux,42.957,-103.681,s
+Hat Creek Ranger Station|CA,Shasta,41.004,-121.437,
+Hat Creek Rim Lookout|CA,Shasta,40.808,-121.414,
+Hat Creek School|VA,Campbell,37.128,-78.888,sx;WY,Carbon,41.636,-106.722,s
+Hat Creek Volunteer Fire Company Station 11|CA,Shasta,40.808,-121.513,
+Hat Crown|VT,Addison,43.932,-72.940,m
+Hat Field|MI,Ottawa,43.097,-86.091,a
+Hat Hill|CO,Moffat,40.614,-108.035,m
+Hat Island|IL,Calhoun,38.924,-90.656,i;ME,Hancock,44.143,-68.502,i;MI,Charlevoix,45.816,-85.300,i;MI,Keweenaw,47.983,-88.773,i;UT,Box Elder,41.070,-112.586,i;WA,Skagit,48.524,-122.548,i;WI,Door,45.102,-87.318,i
+Hat Island State Wildlife Management Area|UT,Box Elder,41.070,-112.586,p
+Hat Island Wildlife Refuge|UT,Box Elder,41.070,-112.586,p
+Hat Island Yacht Club|WA,Snohomish,48.021,-122.323,
+Hat Knoll|AZ,Mohave,36.591,-113.063,m
+Hat Knoll Tank|AZ,Mohave,36.583,-113.021,l
+Hat Lake|AR,White,35.216,-91.451,l;CA,Shasta,40.509,-121.466,l;MN,Lake,47.994,-91.101,l;OR,Lake,43.609,-119.911,l;WI,Lincoln,45.296,-89.709,l
+Hat Mesa|NM,Lea,32.480,-103.641,m
+Hat Mountain|AZ,Maricopa,32.635,-112.742,m;CA,Lassen,41.149,-120.127,m;CA,Shasta,40.507,-121.414,m;CA,Shasta,41.023,-122.199,m;CO,Gunnison,39.070,-107.158,m;CO,Saguache,38.019,-106.514,m;SD,Pennington,43.987,-103.815,m;SD,Pennington,44.109,-103.435,m;TX,Presidio,29.975,-103.848,m
+Hat One Powerhouse|CA,Shasta,40.929,-121.543,
+Hat Park|WY,Albany,41.272,-106.287,
+Hat Pass|WY,Sublette,42.954,-109.529,w
+Hat Peak|NV,Elko,41.905,-116.391,m;NV,Nye,38.437,-116.907,m
+Hat Point|MI,Huron,44.003,-83.115,;MN,Cook,47.964,-89.647,;OR,Wallowa,45.438,-116.662,m
+Hat Point Recreation Site|OR,Wallowa,45.436,-116.662,
+Hat Ranch|AZ,Coconino,35.175,-112.437,;AZ,Gila,33.730,-111.114,;NM,Otero,32.181,-105.590,;WY,Fremont,42.483,-107.616,;WY,Johnson,43.898,-106.881,
+Hat Ranch Tank|AZ,Yavapai,34.503,-111.844,l
+Hat Rapids 1903c239 Dam|WI,Oneida,45.572,-89.480,d
+Hat Rapids Flowage|WI,Oneida,45.572,-89.480,l
+Hat Rapids Flowage 1143|WI,Oneida,45.572,-89.480,l
+Hat Rock|AZ,Apache,36.712,-109.548,m;AZ,Navajo,36.991,-110.264,m;OR,Crook,44.184,-120.984,m;UT,Grand,39.331,-109.171,m;WA,Skamania,46.267,-121.819,m
+Hat Rock Cemetery|TN,Sevier,35.711,-83.422,g
+Hat Rock State Park|OR,Umatilla,45.915,-119.165,p
+Hat Rock State Park Boat Ramp|OR,Umatilla,45.918,-119.174,
+Hat Six Ranch|WY,Natrona,42.757,-106.156,
+Hat Tank|AZ,Coconino,35.095,-112.173,l;AZ,Coconino,35.206,-112.261,l
+Hat Top|OR,Malheur,43.640,-117.823,m
+Hat Top Mountain|NM,Hidalgo,31.398,-108.255,m;NM,Luna,31.965,-108.151,m
+Hat Top Tank|AZ,Cochise,32.339,-109.176,l
+Hat Two Powerhouse|CA,Shasta,40.961,-121.548,
+Hat Windmill|CO,Weld,40.682,-104.377,
+Hat-A Ranch|TX,Pecos,30.724,-102.213,
+Hat-Field Airport|CO,Larimer,40.510,-105.002,ax
+Hata Railroad Station|KY,Bell,36.787,-83.524,x
+Hatana Falls|WA,Jefferson,47.764,-123.254,f
+Hataway Field|AL,Coffee,31.250,-86.166,a
+Hatbill Park|FL,Brevard,28.606,-80.962,p
+Hatboro Baptist Cemetery|PA,Montgomery,40.178,-75.104,g
+Hatboro Baptist Church|PA,Montgomery,40.178,-75.106,c
+Hatboro Borough Hall|PA,Montgomery,40.171,-75.110,
+Hatboro Cemetery|PA,Montgomery,40.169,-75.106,g
+Hatboro Chamber of Commerce|PA,Montgomery,40.174,-75.108,
+Hatboro Memorial Park|PA,Montgomery,40.181,-75.112,p
+Hatboro Police Department|PA,Montgomery,40.178,-75.102,
+Hatboro Police Station|PA,Montgomery,40.171,-75.111,
+Hatboro Primitive Methodist Church|PA,Montgomery,40.174,-75.092,c
+Hatboro Station|PA,Montgomery,40.175,-75.103,
+Hatboro YMCA|PA,Montgomery,40.171,-75.111,
+Hatboro-Horsham Senior High School|PA,Montgomery,40.198,-75.164,s
+Hatbox Field|OK,Muskogee,35.746,-95.413,ax
+Hatcase Pond|ME,Hancock,44.737,-68.574,l
+Hatch Airport|OR,Marion,44.776,-122.851,a
+Hatch Ambulance|NM,Doña Ana,32.666,-107.162,
+Hatch Beach|MA,Barnstable,41.818,-70.004,e
+Hatch Bend Volunteer Fire Department|FL,Lafayette,29.846,-82.918,
+Hatch Bridge|NY,Saratoga,43.067,-73.936,r
+Hatch Brothers Tank|AZ,Coconino,36.924,-112.439,l
+Hatch Cabin|UT,Juab,39.357,-112.137,
+Hatch Cemetery|AL,Perry,32.595,-87.521,g;AR,Hempstead,33.558,-93.579,g;KS,Bourbon,37.832,-95.013,g;NY,Chautauqua,42.052,-79.292,g;NY,Orleans,43.258,-78.007,g;NY,Steuben,42.524,-77.431,g;NY,Wyoming,42.761,-78.169,g;OH,Washington,39.321,-81.849,g;PA,Crawford,41.662,-79.988,g;TX,Calhoun,28.589,-96.702,g;VT,Windham,42.822,-72.763,g
+Hatch City Cemetery|UT,Garfield,37.637,-112.445,g
+Hatch Corners|PA,Warren,41.893,-79.138,
+Hatch Cove|ME,Hancock,44.401,-68.793,b;ME,Kennebec,44.522,-69.810,b
+Hatch Elementary School|CA,San Mateo,37.463,-122.436,s
+Hatch Falls|ME,Piscataquis,45.283,-69.677,f
+Hatch Farm|VT,Addison,44.167,-73.332,
+Hatch Four Corners|CT,Litchfield,41.671,-73.388,
+Hatch High School|AL,Perry,32.445,-87.516,s
+Hatch Hill|ME,Oxford,44.162,-70.898,m;ME,Penobscot,45.083,-69.117,m;NY,Ontario,42.604,-77.394,m;NY,Washington,43.511,-73.325,m
+Hatch Hill Cemetery|PA,Bradford,41.599,-76.471,g
+Hatch Historical Marker|NM,Doña Ana,32.665,-107.153,p
+Hatch Hollow Church|PA,Erie,41.951,-79.823,c
+Hatch Hollow School|PA,Erie,41.952,-79.822,s
+Hatch Hose Company|NY,Steuben,42.558,-77.469,
+Hatch Laboratory|MA,Hampshire,42.392,-72.530,
+Hatch Lake|CA,Fresno,37.092,-119.064,l;MI,Otsego,44.898,-84.692,l;MN,Itasca,47.661,-93.752,l;MN,Rice,44.508,-93.480,l;MS,Tunica,34.608,-90.262,l;NM,Sandoval,36.198,-106.942,l;NY,Madison,42.835,-75.678,l;WA,Stevens,48.498,-117.807,l;WI,Waupaca,44.531,-89.115,l
+Hatch Landing|CT,Litchfield,41.892,-73.096,x;WI,Rusk,45.339,-91.325,
+Hatch Memorial Shell|MA,Suffolk,42.357,-71.074,
+Hatch Mesa|UT,Grand,38.952,-109.947,m
+Hatch Mine|NV,Humboldt,41.834,-117.573,n
+Hatch Mountain|PA,Bradford,41.630,-76.463,m;UT,Garfield,37.653,-112.556,m
+Hatch Municipal Airport|NM,Doña Ana,32.658,-107.190,a
+Hatch Nuclear Power Plant|GA,Appling,31.934,-82.344,
+Hatch Park|CA,Stanislaus,37.556,-120.908,p;FL,Suwannee,29.958,-82.921,p
+Hatch Point|ME,Hancock,44.568,-68.252,;ME,Sagadahoc,43.788,-69.786,;ME,Sagadahoc,44.065,-69.802,;NC,Onslow,34.552,-77.362,;NY,Essex,44.448,-73.377,;UT,San Juan,38.356,-109.601,m
+Hatch Point Campground|UT,San Juan,38.379,-109.612,
+Hatch Police Department|NM,Doña Ana,32.671,-107.164,
+Hatch Pond|CT,Litchfield,41.684,-73.478,l;CT,Litchfield,41.863,-73.468,l;MA,Berkshire,42.277,-73.357,l;MA,Plymouth,42.123,-70.768,l;MA,Plymouth,42.168,-70.882,l;NH,Carroll,43.899,-71.069,l;NY,Essex,43.971,-73.689,l
+Hatch Pond Dam|CT,Litchfield,41.860,-73.469,d
+Hatch Public Library|NM,Doña Ana,32.665,-107.153,
+Hatch Ranch|NE,Sioux,42.198,-103.916,;TX,Brewster,30.216,-103.254,;UT,Grand,38.949,-109.915,;UT,Tooele,40.303,-112.629,;UT,Tooele,40.434,-112.749,
+Hatch Reservoir|UT,Uintah,40.055,-109.265,l
+Hatch Reservoir Dam|NM,Sandoval,36.197,-106.944,d
+Hatch Rock|CT,New Haven,41.244,-72.705,i;NC,Onslow,34.554,-77.360,i;UT,San Juan,38.228,-109.457,m
+Hatch School|IL,Fulton,40.643,-90.419,sx;MA,Plymouth,42.071,-70.810,s;NE,Hooker,41.766,-101.128,s;OH,Lucas,41.560,-83.869,sx;PA,Crawford,41.659,-80.049,s;PA,Crawford,41.661,-79.987,s;PA,Crawford,41.724,-79.832,s;RI,Newport,41.468,-71.304,s
+Hatch State Experimental Station|MO,Marion,39.695,-91.402,
+Hatch Street Church of God in Christ|TX,Nueces,27.805,-97.410,c
+Hatch Tank|AZ,Coconino,36.785,-112.392,l
+Hatch Trading Post|UT,San Juan,37.392,-109.228,
+Hatch Trailer School|UT,San Juan,37.391,-109.228,s
+Hatch Valley Arroyos Site Five Dam|NM,Doña Ana,32.643,-107.139,d
+Hatch Valley Arroyos Site Four Dam|NM,Doña Ana,32.683,-107.089,d
+Hatch Valley Arroyos Site One Dam|NM,Doña Ana,32.723,-107.229,d
+Hatch Valley Arroyos Site Six Dam|NM,Doña Ana,32.762,-107.247,d
+Hatch Valley Arroyos Site Three Dam|NM,Doña Ana,32.702,-107.199,d
+Hatch Valley Arroyos Site Two Dam|NM,Doña Ana,32.718,-107.211,d
+Hatch Valley Elementary School|NM,Doña Ana,32.665,-107.153,s
+Hatch Valley High School|NM,Doña Ana,32.665,-107.153,s
+Hatch Valley Junior High School|NM,Doña Ana,32.665,-107.153,s
+Hatch Volunteer Fire Department|NM,Doña Ana,32.667,-107.153,;UT,Garfield,37.654,-112.433,
+Hatch Weather Station|NM,Doña Ana,32.665,-107.153,
+Hatch Well|NM,Harding,35.456,-103.413,
+Hatchaloosie Reservoir|CT,Litchfield,41.840,-73.191,l
+Hatchbend Apostolic Church|FL,Lafayette,29.876,-82.934,c
+Hatchbend Cemetery|FL,Lafayette,29.876,-82.934,g
+Hatche|AL,Hale,32.735,-87.668,x
+Hatche Cemetery|AL,Hale,32.735,-87.661,g
+Hatche School|AL,Hale,32.746,-87.673,sx
+Hatchechubbee Church|AL,Russell,32.269,-85.276,c
+Hatchechubbee Creek Park|AL,Russell,32.139,-85.064,p
+Hatchechubbee Volunteer Fire Department Station 1|AL,Russell,32.271,-85.276,
+Hatchechubbee Volunteer Fire Department Station 2|AL,Russell,32.194,-85.303,
+Hatcheetigbee Landing|AL,Washington,31.659,-88.091,x
+Hatchel Lake|TX,Bowie,33.570,-94.604,l
+Hatcher|MS,Clay,33.581,-89.017,x
+Hatcher Avenue Baptist Church|AL,Calhoun,33.798,-85.759,c
+Hatcher Baptist Church|VA,Cumberland,37.562,-78.300,c
+Hatcher Cemetery|AR,Mississippi,35.884,-89.882,g;FL,Walton,30.504,-86.177,g;MO,New Madrid,36.587,-89.556,g;MO,Sullivan,40.071,-93.183,g;OH,Logan,40.337,-83.610,g;TN,Overton,36.503,-85.225,g;TN,Sevier,35.737,-83.633,g;VA,Patrick,36.552,-80.431,g;WV,Jackson,38.667,-81.590,g;WV,Mercer,37.553,-81.073,g;WV,Mercer,37.554,-81.054,g
+Hatcher Creek Church|KY,Powell,37.865,-83.838,c
+Hatcher Dam|CO,Archuleta,37.313,-107.111,d
+Hatcher Graduate Library|MI,Washtenaw,42.276,-83.738,
+Hatcher Hall Cemetery|TN,Overton,36.506,-85.225,g
+Hatcher Hall Church|TN,Overton,36.505,-85.224,c
+Hatcher High School|AL,Cherokee,34.160,-85.686,s
+Hatcher Island|VA,Chesterfield,37.386,-77.365,i
+Hatcher Lake|GA,Clayton,33.543,-84.305,l;GA,Crawford,32.812,-83.972,l;GA,Mitchell,31.320,-84.035,l;GA,Paulding,33.858,-84.814,l
+Hatcher Lake Dam|GA,Clayton,33.543,-84.303,d;GA,Crawford,32.812,-83.972,d;GA,Mitchell,31.319,-84.038,d;GA,Paulding,33.857,-84.813,d
+Hatcher Lake East|GA,Paulding,33.861,-84.800,l
+Hatcher Lake East Dam|GA,Paulding,33.860,-84.800,d
+Hatcher Lake Number One|AR,Pulaski,34.910,-92.202,l
+Hatcher Lake Number One Dam|AR,Pulaski,34.910,-92.200,d
+Hatcher Lake Number Two|AR,Pulaski,34.908,-92.202,l
+Hatcher Lake Number Two Dam|AR,Pulaski,34.908,-92.200,d
+Hatcher Lakes|CO,Mineral,37.442,-106.917,l
+Hatcher Memorial Baptist Church|VA,Henrico,37.604,-77.472,c
+Hatcher Mesa|WY,Sweetwater,41.832,-108.966,m
+Hatcher Methodist Church|VA,Cumberland,37.562,-78.300,cx
+Hatcher Mine|TN,Maury,35.772,-87.001,n
+Hatcher Pass|MT,Carbon,45.172,-108.923,w
+Hatcher Point|AL,Baldwin,30.307,-87.540,
+Hatcher Point Mall Shopping Center|GA,Ware,31.199,-82.323,
+Hatcher Prospect|TN,Carter,36.460,-82.038,n
+Hatcher Pyrite Mine|TN,Carter,36.427,-82.040,n
+Hatcher S Seward Hall|VA,Chesterfield,37.236,-77.418,
+Hatcher School|AR,Mississippi,35.670,-90.232,s;KY,Boyd,38.477,-82.656,s;WV,Raleigh,37.553,-81.223,sx
+Hatcher Square Mall Shopping Center|GA,Baldwin,33.109,-83.258,
+Hatcher Swamp|NC,Edgecombe,35.895,-77.613,q
+Hatcher Union Church|WV,Mercer,37.365,-80.988,c
+Hatcher Village Shopping Center|AZ,Maricopa,33.571,-112.060,
+Hatcher Windmill|NM,Luna,32.024,-108.215,
+Hatchers Branch Church|GA,Burke,33.232,-81.945,c
+Hatchers Chapel|VA,Patrick,36.560,-80.464,c
+Hatchers Dairy Farm|VA,Powhatan,37.618,-78.064,
+Hatchers Hall School|TN,Overton,36.505,-85.225,sx
+Hatchers Lake|MN,Hubbard,47.298,-94.845,l
+Hatchers Landing|AL,Dallas,32.324,-87.016,x
+Hatchers Memorial Church|VA,Prince William,38.688,-77.501,c
+Hatchers Mill|GA,Burke,33.072,-81.880,x
+Hatchers Millpond|GA,Burke,33.072,-81.881,l
+Hatchers School|GA,Burke,33.231,-81.945,sx;VA,Patrick,36.559,-80.463,sx
+Hatchery|PA,Carbon,40.920,-75.556,x
+Hatchery Butte|ID,Fremont,44.268,-111.364,m
+Hatchery Campground|WA,Chelan,48.173,-120.588,
+Hatchery Cove|NV,Clark,36.081,-114.805,b
+Hatchery Dam|WI,Marinette,45.663,-88.267,d
+Hatchery Ford|ID,Fremont,44.217,-111.432,
+Hatchery Grange|WA,Grays Harbor,47.100,-123.473,
+Hatchery Hill Elementary School|NJ,Warren,40.844,-74.837,s
+Hatchery Lake|TX,Walker,30.740,-95.475,l
+Hatchery Lake Dam|TX,Walker,30.740,-95.475,d
+Hatchery Park|MD,Cecil,39.608,-75.813,p
+Hatchery RV Campground|WA,Lewis,46.679,-121.582,
+Hatchery School|WI,Dane,43.002,-89.428,s
+Hatchery Trailhead|AZ,Coconino,34.378,-111.100,
+Hatches Corners|OH,Ashtabula,41.883,-80.572,
+Hatches Harbor|MA,Barnstable,42.063,-70.237,b
+Hatches Orchard|NH,Carroll,43.958,-71.017,
+Hatches Pond Dam|NC,Wake,35.827,-78.848,d
+Hatches Wharf|MA,Essex,42.521,-71.887,
+Hatchet Campground|WY,Teton,43.824,-110.354,
+Hatchet Cemetery|AL,Clarke,31.895,-88.107,g;MS,Clay,33.784,-88.887,g
+Hatchet Cove|ME,Knox,43.978,-69.348,b
+Hatchet Creek / Pons Cemetery|FL,Alachua,29.717,-82.206,g
+Hatchet Creek Falls|CA,Shasta,40.875,-121.942,f
+Hatchet Creek Prospect|AL,Clay,33.264,-86.031,n
+Hatchet Creek School|MT,Prairie,46.877,-105.090,sx
+Hatchet Gap|NM,Hidalgo,31.721,-108.423,w
+Hatchet Grove Church|NC,Wake,35.814,-78.847,c
+Hatchet Hill|MA,Worcester,42.025,-72.081,m
+Hatchet Island|NY,Warren,43.619,-73.557,i
+Hatchet Lake|ID,Custer,44.069,-114.563,l;LA,Lafourche,29.346,-90.068,b;MI,Keweenaw,48.024,-88.846,l;MN,Clay,46.975,-96.410,l;MN,Lake,48.016,-91.252,l;MT,Carbon,45.037,-109.719,l;WA,King,47.496,-121.505,l;WI,Polk,45.658,-92.496,l;WY,Carbon,41.371,-106.330,l;WY,Fremont,43.043,-109.364,l
+Hatchet Lake Campground|MI,Keweenaw,48.021,-88.847,
+Hatchet Mountain|CA,Shasta,40.906,-121.829,m;ME,Knox,44.261,-69.176,m;WA,Lewis,46.400,-122.619,m
+Hatchet Mountain Pass|CA,Shasta,40.852,-121.767,w
+Hatchet Peak|CA,Tulare,35.941,-118.656,m;CA,Tulare,36.151,-118.830,m
+Hatchet Pond|CT,Windham,42.025,-72.090,l
+Hatchet Pond Dam|CT,Windham,42.026,-72.090,d
+Hatchet Ranch|NM,Hidalgo,31.700,-108.342,;NM,Otero,33.313,-106.082,
+Hatchet School|VA,Dickenson,37.055,-82.323,sx
+Hatchet Springs Church|AL,Coosa,33.022,-86.105,c
+Hatchet Springs School|AL,Coosa,33.019,-86.104,s
+Hatchet Vent Mine|AL,Coosa,32.880,-86.273,n
+Hatchetigbee Hills|AL,Washington,31.682,-88.096,m
+Hatchetigbee Lake|AL,Washington,31.667,-88.088,l
+Hatchetigbee Landing|AL,Washington,31.661,-88.081,x
+Hatchett Cemetery|AL,Limestone,34.696,-87.041,g;AL,Limestone,34.920,-86.800,g;TN,Bedford,35.638,-86.351,g;TN,Franklin,35.065,-86.204,g;TX,Erath,32.155,-98.064,g
+Hatchett Creek Baptist Church|AL,Clay,33.242,-86.039,c
+Hatchett Creek Cemetery|AL,Clay,33.126,-86.046,g;AL,Clay,33.243,-86.039,g
+Hatchett Creek Golf Club|AL,Coosa,33.055,-86.101,x
+Hatchett Creek Hunting Club|AL,Coosa,32.922,-86.256,
+Hatchett Creek Presbyterian Church|AL,Clay,33.125,-86.047,c
+Hatchett Hill|CT,Hartford,41.930,-72.746,m
+Hatchett Lake|TX,Callahan,32.366,-99.291,l
+Hatchett Lake Dam|TX,Callahan,32.367,-99.290,d
+Hatchett Lake Trail|MI,Keweenaw,48.030,-88.830,t
+Hatchett Point|CT,New London,41.283,-72.262,
+Hatchett School|TN,Franklin,35.066,-86.208,sx
+Hatchichapa|AL,Russell,32.350,-85.294,x
+Hatchie|MS,Tippah,34.701,-88.764,x
+Hatchie Cemetery|AR,Mississippi,35.871,-89.864,g;TN,Hardeman,35.203,-88.818,g
+Hatchie Chapel|MS,Alcorn,34.925,-88.766,c
+Hatchie Coon Hunting Lodge|AR,Poinsett,35.636,-90.456,
+Hatchie Coon Lake|AR,Poinsett,35.701,-90.410,q
+Hatchie National Wildlife Refuge|TN,Haywood,35.497,-89.216,p
+Hatchie Towhead|TN,Lauderdale,35.566,-89.896,i
+Hatching Pond|NY,Essex,44.105,-73.582,l
+Hatchitchapa|AL,Elmore,32.665,-86.094,x
+Hatchs Camp|UT,Uintah,39.735,-109.438,
+Hatchs Pond|NC,Wake,35.779,-78.468,l
+Hatchs Ranch Historic Site|NM,San Miguel,35.597,-105.201,
+Hatchs Thicket|MD,St. Mary's,38.256,-76.761,
+Hatchs Wharf|MA,Essex,42.521,-70.886,
+Hatcrown Point|MD,Wicomico,38.328,-75.882,
+Hate Cove|MA,Essex,42.753,-70.820,b
+Hateful Hill|VT,Rutland,43.473,-72.887,m
+Hateleys Bay|WI,Walworth,42.807,-88.405,b
+Hatfield|AL,Talladega,33.159,-86.367,x;KS,Finney,38.135,-100.964,x;MN,Pipestone,43.957,-96.195,x;NM,Quay,34.806,-103.401,;OR,Douglas,43.173,-123.216,x
+Hatfield - McCoy Trails Law Enforcement Division|WV,Logan,37.775,-81.935,
+Hatfield - Pilgrim Airport|MA,Hampshire,42.420,-72.593,ax
+Hatfield Airport|IN,Elkhart,41.667,-85.831,ax
+Hatfield Ambulance Service|MA,Hampshire,42.373,-72.597,
+Hatfield Association Lake|NC,Iredell,35.828,-80.843,l
+Hatfield Association Lake Dam|NC,Iredell,35.828,-80.843,d
+Hatfield Borough Hall|PA,Montgomery,40.277,-75.294,
+Hatfield Cabin|WY,Washakie,44.064,-107.238,
+Hatfield Cemetery|AR,Benton,36.325,-93.913,gx;AR,Crawford,35.600,-94.194,g;IA,Decatur,40.689,-93.717,g;IN,Allen,41.131,-85.179,g;IN,Parke,39.720,-87.145,g;KY,Casey,37.249,-85.031,g;KY,Pike,37.582,-82.180,g;KY,Russell,36.971,-84.883,g;LA,Avoyelles,30.974,-92.130,g;MO,Putnam,40.349,-92.723,g;MS,Wilkinson,31.083,-91.188,g;OH,Pike,39.170,-82.900,g;OH,Warren,39.406,-84.185,g;PA,Montgomery,40.288,-75.300,g;TN,Campbell,36.277,-84.176,g;TN,Campbell,36.475,-84.200,g;TN,Claiborne,36.543,-83.855,g;TN,Hancock,36.469,-83.287,g;TN,Scott,36.330,-84.384,g;TN,Sequatchie,35.328,-85.381,g;WI,Jackson,44.413,-90.743,g;WV,Boone,37.896,-81.650,g;WV,Cabell,38.358,-82.237,g;WV,Lincoln,38.115,-82.192,g;WV,Logan,37.704,-81.992,g;WV,Mingo,37.627,-81.901,g;WV,Mingo,37.633,-82.091,g;WV,Mingo,37.639,-81.941,g;WV,Mingo,37.657,-82.084,g;WV,Mingo,37.659,-82.097,g;WV,Mingo,37.664,-82.103,g;WV,Ritchie,39.086,-81.030,g
+Hatfield Center School|MA,Hampshire,42.373,-72.596,s
+Hatfield Church|MI,Newaygo,43.656,-85.587,c;MO,Howell,36.533,-91.748,cx
+Hatfield Church of the Brethren|PA,Montgomery,40.271,-75.286,c
+Hatfield Church of the Brethren Cemetery|PA,Montgomery,40.272,-75.285,g
+Hatfield Community Park|PA,Montgomery,40.282,-75.289,p
+Hatfield Dam|WI,Jackson,44.412,-90.722,d
+Hatfield Elementary School|AR,Polk,34.485,-94.376,s;MA,Hampshire,42.370,-72.598,s;NE,Lancaster,40.773,-96.657,s;PA,Fayette,39.879,-79.728,s
+Hatfield Fire Department|IN,Spencer,37.902,-87.217,;MA,Hampshire,42.373,-72.598,
+Hatfield Fire and Rescue|WI,Jackson,44.415,-90.730,
+Hatfield First Baptist Church|AR,Polk,34.487,-94.377,c
+Hatfield Ford|TN,Cumberland,35.968,-84.846,
+Hatfield Freewill Baptist Church|AR,Polk,34.486,-94.385,c
+Hatfield Gap|KY,Bell,36.601,-83.924,w;TN,Cumberland,35.972,-84.771,w
+Hatfield Hall|MA,Hampshire,42.319,-72.638,
+Hatfield High School|AR,Polk,34.484,-94.377,sx
+Hatfield House|PA,Chester,40.015,-75.844,
+Hatfield Island|WV,Logan,37.852,-81.996,i
+Hatfield Knob|OH,Ross,39.198,-83.121,m
+Hatfield Lake|AL,Limestone,34.761,-86.948,l;AR,Montgomery,34.580,-93.905,l;WI,St. Croix,45.138,-92.539,l
+Hatfield Lake Dam|AR,Montgomery,34.582,-93.902,d;WV,Cabell,38.383,-82.223,d
+Hatfield Marine Science Center - Oregon State University|OR,Lincoln,44.622,-124.046,s
+Hatfield Mine|NV,Lander,39.508,-117.003,n
+Hatfield Mountain|MT,Gallatin,46.090,-110.975,m;TN,Cumberland,35.963,-84.778,m;TN,Morgan,36.066,-84.730,m
+Hatfield Park|OK,Woods,36.808,-98.681,p;WA,Benton,46.212,-119.139,p;WI,St. Croix,45.136,-92.538,p
+Hatfield Plantation|TX,Washington,30.308,-96.176,
+Hatfield Point|NJ,Ocean,39.511,-74.332,
+Hatfield Police Department|MA,Hampshire,42.373,-72.597,
+Hatfield Prairie|CA,Humboldt,40.809,-123.908,
+Hatfield Public Library|MA,Hampshire,42.372,-72.597,
+Hatfield Railroad Station|KY,Pike,37.728,-82.368,x
+Hatfield Ranch|MT,Gallatin,46.120,-111.046,
+Hatfield Reservoir|CA,Lassen,40.946,-120.855,l
+Hatfield School|IL,Schuyler,40.053,-90.547,sx;KY,Pike,37.582,-82.180,sx;ME,Aroostook,46.074,-67.971,s;MO,Howell,36.530,-91.753,s;MO,Putnam,40.569,-93.317,sx;WI,Jackson,44.407,-90.772,sx
+Hatfield Seminary|AL,Greene,32.855,-87.905,sx
+Hatfield Station Fire District 4|AR,Polk,34.487,-94.378,
+Hatfield Swamp|NJ,Morris,40.841,-74.328,q
+Hatfield Town Hall|MA,Hampshire,42.373,-72.588,
+Hatfield Township Hall|PA,Montgomery,40.284,-75.284,
+Hatfield Township Police Department|PA,Montgomery,40.285,-75.286,
+Hatfield Township Police Station|PA,Montgomery,40.285,-75.285,
+Hatfield Tunnel Mine|NV,Lander,39.508,-117.003,n
+Hatfield Volunteer Fire Company Station 17|PA,Montgomery,40.284,-75.297,
+Hatfield Volunteer Fire Company Substation 17B|PA,Montgomery,40.271,-75.320,
+Hatfield Volunteer Fire Department|KY,Pike,37.703,-82.355,
+Hatfield and Luttrell Mine|TN,Hamilton,35.338,-85.167,n
+Hatfield-Government Center Station|OR,Washington,45.522,-122.991,
+Hatfield-McCoy Convention and Visitors Bureau|WV,Logan,37.847,-81.991,
+Hatfield-McCoy Trial Historical Marker|KY,Pike,37.480,-82.522,p
+Hatfields Lake|GA,Haralson,33.758,-85.098,l
+Hatham Bog|ME,Penobscot,45.711,-68.559,q
+Hathaway|MT,Rosebud,46.277,-106.196,
+Hathaway Bridge|FL,Bay,30.187,-85.743,r;ME,Penobscot,45.182,-68.578,r
+Hathaway Brown School|OH,Cuyahoga,41.482,-81.542,s
+Hathaway Cemetery|ME,Penobscot,45.061,-69.115,g;ME,Waldo,44.704,-69.236,g;MT,Rosebud,46.262,-106.219,g;NY,Ontario,42.962,-77.350,g;NY,Otsego,42.504,-75.187,g;OH,Logan,40.416,-83.544,g;TN,Carter,36.307,-82.195,g;VT,Windham,42.965,-72.858,g
+Hathaway Church|OH,Cuyahoga,41.399,-81.594,c;TN,Lake,36.227,-89.660,cx
+Hathaway City Park|OR,Clackamas,45.275,-122.751,p
+Hathaway Elementary School|WA,Clark,45.582,-122.346,s
+Hathaway Farms|OR,Tillamook,45.439,-123.858,
+Hathaway Fire Department|LA,Jefferson Davis,30.350,-92.700,
+Hathaway High School|LA,Jefferson Davis,30.351,-92.672,s
+Hathaway Hill|MA,Middlesex,42.407,-71.332,m;ME,Oxford,44.213,-70.596,m;TX,Scurry,32.795,-101.153,m
+Hathaway Home for Children|CA,Los Angeles,34.121,-118.172,
+Hathaway House|CT,Hartford,41.980,-72.652,;MA,Essex,42.521,-70.884,
+Hathaway Island|IN,Noble,41.485,-85.355,i;MD,Baltimore,39.217,-76.464,ix
+Hathaway Lake|MI,Barry,42.670,-85.387,l;PA,Susquehanna,41.805,-75.514,l
+Hathaway Mine|CO,Clear Creek,39.706,-105.745,n;CO,Saguache,38.405,-106.767,n
+Hathaway Mountain|AR,Marion,36.150,-92.484,m
+Hathaway Park|CA,Los Angeles,33.791,-118.325,p;CA,Santa Clara,37.297,-121.980,p;OH,Miami,39.957,-84.183,p;OK,Oklahoma,35.427,-97.498,p
+Hathaway Point|MA,Plymouth,41.935,-70.690,;VT,Franklin,44.780,-73.175,
+Hathaway Pond|MA,Plymouth,41.736,-70.797,l;MA,Plymouth,41.855,-70.579,l;MA,Worcester,42.178,-71.755,l;NY,Delaware,42.064,-75.282,l
+Hathaway Pond Dam|MA,Plymouth,41.733,-70.794,d;PA,Susquehanna,41.803,-75.516,d
+Hathaway Ponds|MA,Barnstable,41.683,-70.313,l
+Hathaway Ranch|CA,Los Angeles,34.476,-118.718,;CA,Ventura,34.415,-119.412,;SD,Mellette,43.827,-101.025,
+Hathaway Ranch Airport|WA,Franklin,46.558,-119.037,ax
+Hathaway Reservoir|MA,Berkshire,42.420,-73.185,l
+Hathaway Rest Area|MT,Rosebud,46.267,-106.306,
+Hathaway School|ME,Penobscot,45.062,-69.109,s;MT,Rosebud,46.281,-106.195,sx;MT,Rosebud,46.858,-107.231,sx;SD,Lawrence,44.505,-103.604,s;TN,Lake,36.227,-89.660,sx
+Hathaway Spring|WA,Klickitat,45.936,-121.199,l
+Hathaway Swamp|MA,Bristol,41.725,-70.933,q;NY,Essex,44.326,-73.608,q
+Hathaway Tower|WI,Milwaukee,43.054,-87.888,
+Hathaway-Hess Farm Historical Marker|MI,Oakland,42.628,-83.442,p
+Hathaways Drive-In|NY,Rensselaer,42.929,-73.338,
+Hathaways Pinnacle|NY,Steuben,42.263,-77.446,m
+Hathaways Tavern|VT,Franklin,44.824,-73.080,
+Hathcock Bay|FL,Liberty,30.090,-85.088,q
+Hathcock Cemetery|MS,Monroe,34.060,-88.294,g
+Hathcock Gap|AL,St. Clair,33.925,-86.332,w
+Hathcock Mine|AL,Jefferson,33.613,-87.083,n
+Hatherly Commons Shopping Center|MI,Macomb,42.554,-83.073,
+Hatherly Elementary School|MA,Plymouth,42.217,-70.762,s;MI,Macomb,42.552,-83.057,s
+Hatherly United Methodist Church|MA,Plymouth,42.144,-70.921,c
+Hatheway Environmental Resource Library|MA,Middlesex,42.409,-71.329,
+Hatheway Hall|IL,Madison,38.952,-90.194,
+Hathorn Baptist Church|MS,Jefferson Davis,31.394,-89.924,c
+Hathorn Cemetery|LA,Natchitoches,32.123,-93.115,g;ME,Knox,43.981,-69.271,g;MS,Jefferson Davis,31.465,-89.777,g;MS,Jefferson Davis,31.520,-89.673,g;MS,Jefferson Davis,31.527,-89.662,g
+Hathorn Cottage|WI,Pierce,44.852,-92.623,
+Hathorn Hall|ME,Androscoggin,44.107,-70.205,;WI,Pierce,44.852,-92.624,
+Hathorn House|NY,Saratoga,43.079,-73.779,x
+Hathorn Mountain|ME,Penobscot,45.968,-68.697,m
+Hathorn Pond|ME,Penobscot,46.007,-68.767,l
+Hathorn Ranch|NE,Cherry,42.891,-101.946,
+Hathorn School|MS,Jefferson Davis,31.393,-89.922,sx
+Hathorne Point|ME,Knox,43.986,-69.258,
+Hathway Landing|TN,Lake,36.241,-89.653,x
+Hatler Cemetery|KS,Wilson,37.493,-95.691,g;TN,Weakley,36.379,-88.717,g
+Hatler Chapel|TN,Weakley,36.384,-88.730,c
+Hatler Mill|CA,Tuolumne,38.040,-120.340,
+Hatler School|KS,Wilson,37.501,-95.693,sx
+Hatlers Camp Ground Methodist Church|TN,Weakley,36.395,-88.788,c
+Hatlers Chapel Cemetery|TN,Weakley,36.384,-88.729,g
+Hatlevig-Boyum Group Dam|MN,Fillmore,43.832,-91.887,d
+Hatley Area Fire and Ambulance District|WI,Marathon,44.887,-89.338,
+Hatley Attendance Center|MS,Monroe,33.976,-88.416,s
+Hatley Baptist Church|AR,Pope,35.383,-93.057,cx
+Hatley Cemetery|AR,Pope,35.383,-93.058,g;MO,Pemiscot,36.170,-89.830,g;TN,Benton,35.936,-88.066,g;TN,Carter,36.309,-82.007,g;TN,Hardin,35.124,-88.268,g;TN,Wilson,35.966,-86.044,g
+Hatley Cemetery 2|TN,Hardin,35.107,-88.256,g
+Hatley Church|GA,Crisp,31.897,-83.614,c
+Hatley Church of Christ|MS,Monroe,33.977,-88.418,c
+Hatley Elementary School|WI,Marathon,44.888,-89.336,s
+Hatley Gap|GA,Gilmer,34.817,-84.473,w
+Hatley Grove Church|NC,Stanly,35.214,-80.363,c
+Hatley Lake|LA,Union,32.708,-92.186,l
+Hatley Memorial Church|TX,Harrison,32.470,-94.534,c
+Hatley Missionary Baptist Church|MS,Monroe,33.977,-88.419,c
+Hatley Mountain|AR,Van Buren,35.561,-92.769,m
+Hatley Pond|TN,Hardin,35.124,-88.276,l
+Hatley School|AR,Pope,35.383,-93.060,sx
+Hatley Volunteer Fire Department|AR,Pope,35.386,-93.064,
+Hatley Volunteer Fire Department Station 1|MS,Monroe,33.977,-88.412,
+Hatley Volunteer Fire Department Station 2|MS,Monroe,34.009,-88.342,
+Hatley Windmill|TX,Coke,31.825,-100.552,;TX,Upton,31.638,-102.153,
+Hatmaker Cemetery|TN,Campbell,36.270,-84.113,g;TN,Campbell,36.475,-84.156,g
+Hatmaker Knob|TN,Campbell,36.286,-84.280,m
+Hatman Cemetery|TN,Henry,36.234,-88.333,g
+Hatoff Church|GA,Laurens,32.314,-82.808,cx
+Hatsett Rock|MA,Dukes,41.421,-70.497,i
+Hatt Butte|OR,Harney,43.248,-118.556,m
+Hatt Church|NC,Forsyth,36.126,-80.218,c
+Hatt Church of Christ|AL,Walker,33.700,-87.258,c
+Hatt Hill|MI,Jackson,42.156,-84.394,m
+Hatt Pond|MI,Leelanau,44.957,-85.909,l
+Hatt Ranch|NM,Lincoln,33.406,-105.459,
+Hatt Reservoir|UT,Emery,38.883,-110.366,l
+Hattan Butte|AZ,Coconino,36.136,-112.052,m
+Hattan Farms|OH,Highland,39.286,-83.510,
+Hattan Farms Airport|IL,Marshall,40.933,-89.121,a
+Hattaway Lake|GA,Clay,31.559,-84.872,l
+Hattaway Lake Dam|GA,Clay,31.559,-84.872,d
+Hattaway Mountain|NC,Stanly,35.376,-80.080,m
+Hattaways Gin|GA,Early,31.452,-84.800,x
+Hatten Cemetery|KY,Boyd,38.283,-82.595,g;MS,Madison,32.551,-90.218,g
+Hatten Lake|WA,Lincoln,47.598,-118.576,l
+Hatten Lake Dam|MS,Stone,30.812,-89.040,d
+Hatten Park|MO,Jasper,37.149,-94.482,p;WI,Waupaca,44.386,-88.756,p
+Hatten Well|WA,Garfield,46.299,-117.552,l
+Hatter Cemetery|KY,Casey,37.303,-84.798,g
+Hatter Cove|TX,Travis,30.418,-97.961,b
+Hatter Creek School|KY,Casey,37.288,-84.811,s
+Hatter School|AR,Pulaski,34.721,-92.203,sx
+Hatteras Bight|NC,Dare,35.224,-75.578,b
+Hatteras Fire Department|NC,Dare,35.219,-75.691,
+Hatteras Inlet Light|NC,Dare,35.193,-75.737,;NC,Dare,35.209,-75.732,
+Hatteras Island|NC,Dare,35.408,-75.487,i
+Hatteras Island Free Ferry|NC,Dare,35.203,-75.749,
+Hatteras Island Rescue Squad Station 35|NC,Dare,35.268,-75.543,
+Hatterman Hill|WY,Converse,42.637,-105.716,m
+Hattermann Farms|IA,O'Brien,42.942,-95.777,
+Hatters Bridge|NE,Cherry,42.358,-100.848,
+Hatters Landing|AL,Mobile,30.875,-88.029,x
+Hatters Mill|AL,Mobile,30.909,-88.051,x
+Hatters Park|CT,Fairfield,41.420,-73.450,p
+Hatters Pond|AL,Mobile,30.910,-88.067,l
+Hattertown Pond|CT,Fairfield,41.343,-73.471,l;CT,Fairfield,41.344,-73.302,l
+Hattertown Pond Dam|CT,Fairfield,41.343,-73.471,d
+Hattervig Cemetery|SD,Turner,43.192,-97.044,g
+Hattery Park|IA,Story,42.026,-93.453,p
+Hattie|AL,Lee,32.663,-85.235,x
+Hattie Carthan Garden|NY,Kings,40.690,-73.949,p
+Hattie Carthan Playground|NY,Kings,40.686,-73.946,p
+Hattie Church|GA,Houston,32.623,-83.685,c
+Hattie Clay Pits|NM,Bernalillo,35.001,-106.338,n
+Hattie Elston Area|IA,Dickinson,43.386,-95.127,p
+Hattie Ester Mine|CA,Tuolumne,37.928,-120.210,n
+Hattie Ferguson Mine|MT,Jefferson,46.326,-112.247,n;MT,Jefferson,46.332,-112.238,n
+Hattie G Wilson Branch Cobb County Public Library|GA,Cobb,33.955,-84.545,
+Hattie Green Mine|UT,Kane,37.160,-111.957,n
+Hattie Group Mine|CO,San Miguel,37.862,-107.795,n
+Hattie Lake|MI,Gogebic,46.258,-89.368,l
+Hattie Lake Dam|MN,Cass,46.810,-94.392,d
+Hattie Lee Mine|NM,Hidalgo,32.167,-109.001,n
+Hattie M Strong Hall|DC,District of Columbia,38.898,-77.047,
+Hattie M Strong Residence Hall - George Washington University|DC,District of Columbia,38.898,-77.047,
+Hattie Marshall Cemetery|VA,Carroll,36.866,-80.614,g
+Hattie Mill|NV,Lander,39.527,-117.066,x
+Hattie Mine|MT,Granite,46.482,-113.265,n
+Hattie Perry Park|LA,Caddo,32.461,-93.768,p
+Hattie Powers Park|TX,Washington,30.169,-96.409,p
+Hattie Rankin Moore Park|TX,Dallas,32.777,-96.837,p
+Hattie Sams Learning Center|MD,Baltimore (city),39.288,-76.672,s
+Hattie Sherwood Park|WI,Green Lake,43.842,-88.967,p
+Hattie Wheelock Grave|OR,Baker,44.897,-117.040,g
+Hatties Chapel|NC,Martin,35.902,-77.266,c
+Hatties Chapel Church|TN,Rutherford,35.723,-86.214,c
+Hattiesburg - Forrest County Industrial Park|MS,Forrest,31.257,-89.277,
+Hattiesburg Amtrak Station|MS,Forrest,31.327,-89.286,
+Hattiesburg Army Air Field|MS,Forrest,31.265,-89.253,x
+Hattiesburg Bobby L Chain Municipal Airport|MS,Forrest,31.270,-89.254,a
+Hattiesburg City Hall|MS,Forrest,31.326,-89.291,
+Hattiesburg Community Church|MS,Forrest,31.423,-89.321,c
+Hattiesburg Convalescent Center|MS,Forrest,31.319,-89.286,
+Hattiesburg Country Club|MS,Forrest,31.353,-89.384,
+Hattiesburg Crusade Baptist Church|MS,Forrest,31.336,-89.293,c
+Hattiesburg Crusaders Deliverance Baptist Church|MS,Forrest,31.336,-89.291,c
+Hattiesburg Fire Department Station 1|MS,Forrest,31.328,-89.294,
+Hattiesburg Fire Department Station 2|MS,Forrest,31.309,-89.287,
+Hattiesburg Fire Department Station 3|MS,Forrest,31.270,-89.251,
+Hattiesburg Fire Department Station 4|MS,Forrest,31.346,-89.329,
+Hattiesburg Fire Department Station 5|MS,Forrest,31.325,-89.282,
+Hattiesburg Fire Department Station 6|MS,Forrest,31.328,-89.346,
+Hattiesburg Fire Department Station 7|MS,Forrest,31.281,-89.321,
+Hattiesburg Fire Department Station 8|MS,Lamar,31.318,-89.394,
+Hattiesburg Fire Training Academy|MS,Forrest,31.270,-89.252,
+Hattiesburg Lagoon Dam|MS,Forrest,31.345,-89.268,d
+Hattiesburg North Lagoon|MS,Forrest,31.361,-89.336,
+Hattiesburg Police Department|MS,Forrest,31.317,-89.286,
+Hattiesburg Police Training Academy|MS,Forrest,31.271,-89.251,
+Hattiesburg South Lagoon|MS,Forrest,31.312,-89.268,
+Hattiesburg Zoo|MS,Forrest,31.323,-89.315,
+Hattiesburg/Laurel Regional Airport|MS,Jones,31.470,-89.335,a
+Hattlesburg Country Club|MS,Forrest,31.350,-89.379,
+Hattock Bay|NC,Bladen,34.508,-78.491,q
+Hatton|IA,Polk,41.783,-93.810,;MS,Yalobusha,34.090,-89.786,x
+Hatton Baptist Cemetery|AL,Colbert,34.770,-87.516,g
+Hatton Cemetery|IN,Fountain,40.280,-87.232,g;KY,Menifee,37.892,-83.696,g;MS,Jones,31.727,-89.398,g;WV,Wayne,38.229,-82.603,g
+Hatton Centennial Community Center|ND,Traill,47.637,-97.458,
+Hatton Chapel|MO,Boone,39.016,-92.415,c;MO,Grundy,40.169,-93.659,c;TN,Maury,35.697,-86.848,cx
+Hatton Chapel Cemetery|MO,Grundy,40.169,-93.660,g
+Hatton Church of Christ|AL,Lawrence,34.564,-87.415,c
+Hatton City Hall|ND,Traill,47.640,-97.461,
+Hatton Creek|MD,Charles,38.308,-76.859,b
+Hatton Creek Cemetery|KY,Powell,37.814,-83.862,g
+Hatton Creek Church|KY,Powell,37.818,-83.865,c
+Hatton Eielson Public Schoool|ND,Traill,47.641,-97.460,s
+Hatton Elementary School|AL,Colbert,34.756,-87.485,s;AL,Lawrence,34.563,-87.418,s;CT,Hartford,41.600,-72.855,s;OH,Summit,41.050,-81.458,s;TX,Orange,30.034,-93.854,s
+Hatton Ford|GA,Hart,34.471,-82.873,x;SC,Anderson,34.471,-82.873,x
+Hatton High School|AL,Lawrence,34.561,-87.415,s
+Hatton Hill|NY,Essex,44.412,-73.931,m
+Hatton Mountain|AL,Madison,34.607,-86.701,m
+Hatton Park|MI,Ottawa,43.067,-86.226,p
+Hatton Point|MD,Prince George's,38.721,-77.030,;VA,Portsmouth (city),36.852,-76.359,
+Hatton Ranch Airport|OK,Latimer,34.717,-95.175,ax
+Hatton School|IL,Logan,40.151,-89.282,sx;MT,Valley,48.707,-107.125,sx;VA,Albemarle,37.768,-78.514,sx;WI,Waupaca,44.264,-88.997,sx
+Hatton School and Public Library|ND,Traill,47.642,-97.460,
+Hatton Springs|WI,Langlade,45.179,-88.895,l
+Hatton Station|MI,Clare,43.923,-84.818,x
+Hatton Township Cemetery|MI,Clare,43.931,-84.818,g
+Hatton Volunteer Fire Department|AL,Lawrence,34.565,-87.414,;ND,Traill,47.637,-97.457,
+Hatton-Eielson Museum|ND,Traill,47.638,-97.456,
+Hatton-McCredie Elementary School|MO,Callaway,38.972,-92.009,s
+Hattons Church|VA,Augusta,38.013,-79.069,c
+Hattons Ferry|VA,Buckingham,37.758,-78.512,
+Hattons Pond|VA,Augusta,38.016,-79.073,l
+Hatville School|PA,Lancaster,40.032,-76.080,s
+Hatzalah Emergency Medical Services|NJ,Passaic,40.849,-74.133,
+Hatzolah Emergency Medical Services|NJ,Ocean,40.107,-74.224,

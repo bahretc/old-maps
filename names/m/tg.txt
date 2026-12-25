@@ -1,0 +1,22 @@
+T G AND Y Family Center|KS,Cowley,37.089,-97.039,
+T G Barr School|AZ,Maricopa,33.386,-112.037,s
+T G Clay Pond|NC,Beaufort,35.334,-76.720,l
+T G Clay Pond Dam Number Three|NC,Beaufort,35.329,-76.726,d
+T G Clay Pond Dam Number Two|NC,Beaufort,35.334,-76.725,d
+T G Clay Pond Number Three|NC,Beaufort,35.330,-76.726,l
+T G McCord Elementary School|TX,Wilbarger,34.139,-99.306,s
+T G Scott Elementary School|GA,Monroe,33.010,-83.920,s
+T G Slimes Pond Dam Number One|NC,Beaufort,35.342,-76.716,d
+T G Slimes Pond Number One|NC,Beaufort,35.343,-76.715,l
+T G Terry Elementary School|TX,Dallas,32.665,-96.829,s
+TGP 1 Heliport|TX,Nueces,27.745,-97.846,a
+TGP 17 Heliport|TX,Wharton,29.532,-96.146,a
+TGP 25 Heliport|TX,Montgomery,30.322,-95.162,a
+TGP 32 Heliport|TX,Jasper,30.984,-94.138,a
+TGP 409 Heliport|TX,Hidalgo,26.417,-98.137,a
+TGP Heliport|KY,Taylor,37.413,-85.394,a;MA,Hampden,42.035,-72.631,a
+TGP-245 Heliport|NY,Herkimer,42.873,-75.171,a
+TGP-254 Heliport|NY,Columbia,42.481,-73.563,a
+TGP-325 Heliport|NJ,Sussex,41.246,-74.646,a
+TGU Granville Public School|ND,McHenry,48.263,-100.844,s
+TGU Towner Public School|ND,McHenry,48.344,-100.401,s

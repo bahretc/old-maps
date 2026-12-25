@@ -1,0 +1,31 @@
+Oak Knob|CA,Humboldt,40.848,-123.615,m;CA,Shasta,41.139,-122.034,m;IN,Scott,38.595,-85.812,m;PA,Franklin,39.835,-77.535,m;PA,Susquehanna,41.678,-75.715,m;VA,Patrick,36.726,-80.457,m;VA,Rockingham,38.486,-79.133,m
+Oak Knoll|CA,Alameda,37.677,-121.789,m;CA,Glenn,39.788,-122.930,m;CA,San Luis Obispo,35.665,-121.240,m;ME,Penobscot,45.515,-68.755,m;NV,Lincoln,37.507,-114.076,m
+Oak Knoll Airport|ME,Cumberland,43.589,-70.366,ax
+Oak Knoll Athletic Complex|MN,Sherburne,45.312,-93.578,p
+Oak Knoll Baptist Chapel|OH,Marion,40.560,-83.148,c
+Oak Knoll Brook Deadwater|ME,Penobscot,45.527,-68.766,l
+Oak Knoll Campground|CA,San Diego,33.294,-116.902,;MI,Muskegon,43.466,-86.204,
+Oak Knoll Cemetery|CA,Alameda,37.677,-121.789,g;CA,Amador,38.426,-120.832,g;IL,Whiteside,41.849,-89.706,g;IL,Whiteside,41.850,-89.709,g;MA,Bristol,41.904,-71.249,g;MA,Hampden,42.161,-72.328,g;MN,Mille Lacs,45.575,-93.594,g;TX,Austin,29.945,-96.250,g;WI,Waukesha,42.874,-88.480,g;WI,Waukesha,42.951,-88.339,g
+Oak Knoll Country Club|LA,Tangipahoa,30.521,-90.402,
+Oak Knoll Elementary School|CA,San Mateo,37.430,-122.193,s;GA,Fulton,33.677,-84.474,s;IL,McHenry,42.214,-88.237,s;NJ,Gloucester,39.682,-74.996,s
+Oak Knoll Farm Airport|IL,Lake,42.294,-88.181,ax
+Oak Knoll Golf Course|IN,Lake,41.417,-87.389,;MN,Red Lake,47.878,-96.268,;OR,Jackson,42.180,-122.654,;OR,Polk,44.937,-123.159,
+Oak Knoll Industrial Park|KS,Sedgwick,37.645,-97.242,
+Oak Knoll Island|ME,Cumberland,44.084,-70.739,i
+Oak Knoll Memorial Garden Cemetery|GA,Floyd,34.269,-85.246,g
+Oak Knoll Middle School|VA,Hanover,37.686,-77.384,s
+Oak Knoll Naval Hospital|CA,Alameda,37.765,-122.147,hx
+Oak Knoll Park|CA,Orange,33.824,-118.034,p;IL,DuPage,41.931,-87.974,p
+Oak Knoll Pioneer Memorial Park|CA,Alameda,37.677,-121.788,p
+Oak Knoll Ranger Station|CA,Siskiyou,41.839,-122.851,
+Oak Knoll Recreation Area|CA,Calaveras,38.182,-120.792,p
+Oak Knoll Sanatorium|IL,Tazewell,40.538,-89.330,h
+Oak Knoll School|CA,Los Angeles,34.130,-118.145,s;MN,Freeborn,43.514,-93.390,s;MN,Hennepin,44.964,-93.421,s;NJ,Union,40.711,-74.367,s;TX,Tarrant,32.780,-97.287,s;WI,Chippewa,44.914,-91.630,sx;WI,Eau Claire,44.843,-91.247,sx;WI,Polk,45.225,-92.651,sx;WI,St. Croix,44.863,-92.664,sx;WI,Washington,43.391,-88.241,s
+Oak Knoll Shopping Center North|CA,Santa Barbara,34.866,-120.418,
+Oak Knoll Shopping Center South|CA,Santa Barbara,34.865,-120.417,
+Oak Knoll Tot Lot|OR,Yamhill,45.327,-122.971,p
+Oak Knoll Winery|OR,Washington,45.462,-122.984,
+Oak Knolls|CA,Sonoma,38.721,-123.047,m
+Oak Knolls Baptist Church|CA,Santa Barbara,34.866,-120.419,c
+Oak Knolls Golf Course|OH,Portage,41.175,-81.350,
+Oak Knolls Reservoir|CO,Montezuma,37.620,-108.367,l

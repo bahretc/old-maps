@@ -1,0 +1,420 @@
+North La Veta Pass|CO,Costilla,37.613,-105.191,w
+North LaMoure Church|ND,LaMoure,46.573,-98.088,c
+North Lafayette Elementary School|GA,Walker,34.716,-85.277,s
+North Lafayette Shopping Center|WV,Marshall,39.928,-80.750,
+North Lagoon|OR,Lincoln,44.907,-124.029,l
+North Laguna Tank|AZ,Coconino,35.988,-113.071,l
+North Laidlaw Butte|ID,Blaine,43.351,-113.530,m
+North Lake|AL,Jefferson,33.594,-86.749,l;AR,Crittenden,35.404,-90.110,l;AR,Fulton,36.255,-91.747,l;CA,Inyo,37.231,-118.614,l;CA,Orange,33.680,-117.797,l;CA,San Bernardino,34.746,-117.344,l;CA,San Bernardino,34.749,-117.344,l;CA,San Francisco,37.770,-122.503,l;CA,San Joaquin,38.008,-121.367,l;CO,Las Animas,37.244,-105.041,l;CO,Routt,40.723,-106.691,l;CT,Fairfield,41.100,-73.721,l;FL,Broward,26.016,-80.123,l;FL,Broward,26.182,-80.161,l;FL,Hillsborough,28.068,-82.483,l;FL,Marion,29.165,-81.876,l;FL,Miami-Dade,25.726,-80.420,l;GA,Charlton,30.938,-82.143,l;GA,DeKalb,33.855,-84.252,l;ID,,45.125,-115.927,l;ID,Jefferson,43.917,-112.397,l;ID,Valley,45.147,-115.915,l;IL,Kane,42.092,-88.235,l;IL,Knox,40.983,-90.125,l;IN,Johnson,39.354,-86.113,l;IN,Vigo,39.481,-87.439,l;LA,Lafourche,29.263,-90.174,l;LA,Vermilion,29.681,-92.129,l;MI,Alcona,44.570,-83.698,l;MI,Alger,46.537,-85.876,l;MI,Branch,41.964,-85.032,l;MI,Delta,45.649,-87.194,l;MI,Jackson,42.328,-84.514,l;MI,Lake,43.863,-85.832,l;MI,Marquette,46.501,-87.763,l;MI,Menominee,45.392,-87.483,l;MI,Muskegon,43.377,-86.181,l;MI,Newaygo,43.593,-86.028,l;MI,Tuscola,43.236,-83.429,l;MI,Van Buren,42.333,-85.825,l;MI,Van Buren,42.379,-86.071,l;MI,Washtenaw,42.393,-84.007,l;MI,Wexford,44.338,-85.381,l;MN,Cook,48.110,-90.572,l;MN,Goodhue,44.663,-92.687,l;MN,Martin,43.812,-94.749,l;MN,St. Louis,48.323,-92.249,l;MN,Stearns,45.636,-94.565,l;MN,Wright,45.273,-93.866,l;MN,Wright,45.336,-93.933,l;MO,Cass,38.690,-94.358,l;MS,Tunica,34.606,-90.530,l;MT,Sheridan,48.884,-104.067,l;NC,Brunswick,34.044,-78.055,l;ND,Divide,48.857,-103.956,l;ND,Divide,48.870,-103.965,l;ND,McHenry,48.366,-100.776,l;ND,Sheridan,47.382,-100.262,l;NE,Seward,40.914,-97.343,q;NM,Lea,32.419,-103.342,l;NM,Lea,33.396,-103.485,l;NM,Lincoln,33.760,-104.944,l;NM,Lincoln,33.864,-105.043,l;NM,Socorro,34.250,-107.633,l;NM,Socorro,34.256,-107.632,l;NV,Washoe,41.921,-119.345,l;NY,Greene,42.199,-74.041,l;NY,Herkimer,43.538,-74.928,l;NY,Westchester,41.151,-73.676,l;OR,Coos,43.587,-124.158,x;OR,Hood River,45.642,-121.758,l;OR,Klamath,42.661,-122.225,l;OR,Yamhill,45.216,-123.720,l;PA,Luzerne,41.292,-76.145,l;PA,Pike,41.212,-74.954,l;TX,Collin,33.152,-96.349,l;TX,Dallas,32.941,-96.980,l;TX,Henderson,32.097,-95.633,l;TX,Hidalgo,26.080,-98.139,l;TX,Martin,32.461,-102.042,l;TX,Red River,33.669,-95.050,l;UT,Box Elder,41.560,-112.039,l;UT,Rich,41.959,-111.060,l;WA,King,47.304,-122.290,l;WA,Kitsap,47.498,-122.690,l;WA,Okanogan,48.486,-120.590,l;WA,Snohomish,48.135,-121.520,l;WI,Barron,45.529,-92.104,l;WI,Florence,45.904,-88.138,l;WI,Rusk,45.451,-91.478,l;WI,Sawyer,46.121,-91.215,l;WI,Walworth,42.745,-88.636,l;WI,Waukesha,43.150,-88.382,l;WI,Waukesha,43.150,-88.383,l;WI,Waupaca,44.572,-89.132,l;WY,Sublette,42.756,-109.206,l
+North Lake - Selma|MO,Jefferson,38.196,-90.349,l
+North Lake 104-036 Dam|CA,Inyo,37.232,-118.611,d
+North Lake Baptist Church|FL,Marion,28.990,-81.978,c
+North Lake Basin State Wildlife Management Area|NE,Seward,40.916,-97.342,p
+North Lake Brownwood Volunteer Fire Department and Emergency Medical Services|TX,Brown,31.908,-99.019,
+North Lake Campground|CA,Inyo,37.227,-118.627,
+North Lake Cemetery|MI,Washtenaw,42.382,-84.007,g
+North Lake Center|KS,Johnson,38.944,-94.888,
+North Lake Chapel|FL,Lake,28.878,-81.782,c
+North Lake City Church of God|FL,Columbia,30.213,-82.637,c
+North Lake College Police Department|TX,Dallas,32.870,-96.968,
+North Lake Country Club|NC,Cleveland,35.307,-81.536,
+North Lake Dam|AR,Fulton,36.255,-91.747,d;CO,Las Animas,37.240,-105.037,d;GA,DeKalb,33.855,-84.255,d;IL,Kane,42.092,-88.235,d;MO,Cass,38.687,-94.359,d;NC,Brunswick,34.044,-78.053,d;PA,Pike,41.212,-74.956,d;TX,Dallas,32.947,-96.970,d;TX,Henderson,32.093,-95.634,d;TX,Red River,33.672,-95.047,d
+North Lake Dam D-2309|SC,Orangeburg,33.578,-80.951,d
+North Lake Desor Campground|MI,Keweenaw,47.981,-88.994,
+North Lake Elementary School|WI,Waukesha,43.156,-88.367,s
+North Lake Estates Lake Dam|IN,Vanderburgh,38.053,-87.652,d
+North Lake Fire Rescue Cross Lake Substation|ME,Aroostook,47.148,-68.355,
+North Lake Fireman's Park|WI,Waukesha,43.156,-88.369,p
+North Lake High School|MI,Macomb,42.530,-82.881,s
+North Lake Methodist Church Historical Marker|MI,Washtenaw,42.385,-84.009,p
+North Lake Middle School|WA,Snohomish,48.018,-122.066,s
+North Lake Okahumpka|FL,Sumter,28.849,-82.009,l
+North Lake Oscar|MN,Douglas,45.839,-95.628,l
+North Lake Park|CA,Orange,33.681,-117.794,p;IL,Macon,39.858,-88.876,p;MD,Wicomico,38.385,-75.600,p;MI,Berrien,42.011,-86.540,p;OH,Richland,40.767,-82.538,p;TX,Dallas,32.929,-96.980,p
+North Lake Picnic Site|CA,Inyo,37.230,-118.612,
+North Lake Pit|WI,Waukesha,43.164,-88.365,n
+North Lake Plaza Shopping Center|FL,Seminole,28.663,-81.381,
+North Lake Presbyterian Church|FL,Lake,28.937,-81.936,c
+North Lake Resort and Marina|OR,Coos,43.577,-124.160,;OR,Coos,43.577,-124.160,u
+North Lake School|OH,Logan,40.296,-83.894,sx;OR,Lake,43.245,-120.903,s;WA,Snohomish,48.018,-122.066,s
+North Lake School Number 4|ND,McHenry,48.386,-100.777,s
+North Lake Square Shopping Center|CA,Los Angeles,34.168,-118.133,
+North Lake Tahoe Fire Protection District Station 11|NV,Washoe,39.248,-119.955,
+North Lake Tahoe Fire Protection District Station 12|NV,Washoe,39.227,-120.004,
+North Lake Tahoe Fire Protection District Station 13|NV,Washoe,39.275,-119.947,
+North Lake Talmadge|FL,Volusia,29.047,-81.265,l
+North Lake Trail|CO,Routt,40.742,-106.723,t
+North Lake Trailhead|CA,Inyo,37.233,-118.599,
+North Lake Travis Fire and Rescue Station 104|TX,Travis,30.453,-97.987,
+North Lake Travis Fire and Rescue Station 105|TX,Travis,30.382,-97.998,
+North Lake United Methodist Church|MI,Washtenaw,42.385,-84.009,c
+North Lake Volunteer Fire Department|WI,Waukesha,43.156,-88.370,
+North Lake Wales|FL,Polk,27.909,-81.580,l
+North Lake Wildlife Management Area|ID,Jefferson,43.904,-112.423,p
+North Lake Windmill|NM,Socorro,34.251,-107.639,
+North Lakeland Airport|IN,Madison,40.019,-85.754,a
+North Lakeland Elementary School of Choice|FL,Polk,28.083,-81.960,s
+North Lakeland School|WI,Vilas,46.158,-89.803,s
+North Lakes|MI,Shiawassee,42.849,-84.225,l;MT,Glacier,48.974,-114.025,l;OR,Lake,42.278,-119.505,l
+North Lakes Academy Middle School|MN,Washington,45.287,-92.987,s
+North Lakes Fire and Rescue|ME,Aroostook,46.859,-68.019,
+North Lakes Park|TX,Denton,33.240,-97.154,p
+North Lakes Park Trail|TX,Denton,33.237,-97.155,t
+North Lakeside Cultural Center|IL,Cook,41.995,-87.655,
+North Lakeville School|MA,Plymouth,41.887,-70.969,s
+North Lakeville Station|MA,Plymouth,41.887,-70.974,x
+North Lamar High School|TX,Lamar,33.691,-95.552,s
+North Lamartine Cemetery|WI,Fond du Lac,43.766,-88.574,g
+North Lambert Reservoir|ID,Owyhee,42.309,-116.723,l
+North Lamoure Cemetery|ND,LaMoure,46.573,-98.089,g
+North Lamoure Pioneer Cemetery|ND,LaMoure,46.616,-98.118,g
+North Lancaster School|SC,Lancaster,34.750,-80.765,sx;SC,Lancaster,34.757,-80.768,sx
+North Land Municipal Ambulance|WI,Polk,45.571,-92.488,
+North Landing Elementary School|VA,Virginia Beach (city),36.740,-76.073,s
+North Landing Lake|GA,Cobb,34.059,-84.488,l
+North Landing Lake Dam|GA,Cobb,34.058,-84.492,d
+North Lane Plaza Shopping Center|FL,Orange,28.594,-81.451,
+North Lang Lake|WI,Burnett,45.982,-92.216,l
+North Lanier Baptist Church|GA,Forsyth,34.181,-84.150,c
+North Lansing Cemetery|NY,Tompkins,42.600,-76.496,g
+North Largo Tank|NM,Rio Arriba,36.903,-106.269,l
+North Larose Elementary School|LA,Lafourche,29.572,-90.396,s
+North Las Vegas Airport|NV,Clark,36.209,-115.200,a
+North Las Vegas Care Center|NV,Clark,36.217,-115.105,h
+North Las Vegas City Hall|NV,Clark,36.199,-115.117,
+North Las Vegas Fire Department Station 51|NV,Clark,36.204,-115.113,
+North Las Vegas Fire Department Station 52|NV,Clark,36.235,-115.116,
+North Las Vegas Fire Department Station 53|NV,Clark,36.225,-115.179,
+North Las Vegas Fire Department Station 54|NV,Clark,36.260,-115.154,
+North Las Vegas Fire Department Station 55|NV,Clark,36.264,-115.189,
+North Las Vegas Fire Department Station 56|NV,Clark,36.291,-115.186,
+North Las Vegas Fire Department Station 57|NV,Clark,36.273,-115.105,
+North Las Vegas Justice Center|NV,Clark,36.204,-115.160,
+North Las Vegas Library|NV,Clark,36.201,-115.118,
+North Las Vegas Police Department|NV,Clark,36.195,-115.125,
+North Las Vegas Public Safety Building Heliport|NV,Clark,36.196,-115.109,a
+North Las Vegas Recreation Center|NV,Clark,36.190,-115.124,
+North Las Vegas Regional Park|NV,Clark,36.272,-115.161,p
+North Las Vegas Senior Center|NV,Clark,36.204,-115.160,
+North Las Vegas Washburn Community Police Facility|NV,Clark,36.254,-115.190,
+North Lateral|NV,Storey,39.311,-119.645,v
+North Lauderdale Academy Charter School|FL,Broward,26.219,-80.221,s
+North Lauderdale Branch Library|FL,Broward,26.210,-80.214,
+North Lauderdale Christian School|FL,Broward,26.216,-80.207,s
+North Lauderdale City Hall|FL,Broward,26.222,-80.221,
+North Lauderdale Elementary School|FL,Broward,26.217,-80.226,s
+North Lauderdale Fire Rescue Station 34|FL,Broward,26.202,-80.203,
+North Lauderdale Fire Rescue Station 44|FL,Broward,26.210,-80.230,
+North Lauderdale Fire Station|FL,Broward,26.209,-80.230,
+North Lauderdale Market Place|FL,Broward,26.207,-80.221,
+North Lauderdale Square|FL,Broward,26.218,-80.228,
+North Laurel Church|NC,Burke,35.768,-81.562,c
+North Laurel Elementary School|DE,Sussex,38.564,-75.567,s
+North Laurel Shopping Center|MS,Jones,31.729,-89.141,
+North Laurinburg Elementary School|NC,Scotland,34.782,-79.445,s
+North Lawn|CA,Los Angeles,34.031,-118.277,p
+North Lawn Cemetery|IA,Webster,42.529,-94.176,g;IN,Hendricks,39.763,-86.407,g;MI,Hillsdale,41.983,-84.525,g;MO,Dent,37.667,-91.523,g;OH,Licking,40.244,-82.453,g;OH,Stark,40.852,-81.400,g
+North Lawn Elementary School|KS,Wilson,37.433,-95.682,s
+North Lawn Memorial Cemetery|IA,Clay,43.160,-95.146,g
+North Lawrence Christian Church|KS,Douglas,38.977,-95.225,c
+North Lawrence Church|OH,Stark,40.849,-81.622,c
+North Lawrence Fire Department|OH,Stark,40.843,-81.628,
+North Lawrence Fish and Game Club|OH,Stark,40.843,-81.643,
+North Lawrence Fish and Game Club Lake|OH,Stark,40.842,-81.646,l
+North Layton Junior High School|UT,Davis,41.090,-111.986,s
+North Le Valley School|MI,Ionia,43.018,-85.074,s
+North Lead Lake|NV,Churchill,39.614,-118.508,l
+North Lear Elementary School|OH,Lorain,41.409,-81.991,s
+North Lebanon Mennonite Church Cemetery|PA,Lebanon,40.379,-76.404,g
+North Lebanon Police Department|PA,Lebanon,40.366,-76.414,
+North Lebanon Second Baptist Church|ME,York,43.438,-70.885,c
+North Ledge|MA,Bristol,41.568,-70.887,i
+North Lee County Historical Center|IA,Lee,40.630,-91.315,
+North Lee Elementary School|TN,Bradley,35.209,-84.844,s
+North Leigh Creek Trail|WY,Teton,43.865,-110.939,t
+North Lemmerhirt Lake|MN,Otter Tail,46.276,-95.279,l
+North Lemmon Cemetery|ND,Adams,45.996,-102.246,g
+North Lemmon Lake|ND,Adams,46.010,-102.163,l
+North Lemmon Lake State Game Management Area|ND,Adams,46.013,-102.166,p
+North Lemmon School|ND,Adams,45.989,-102.186,s
+North Lemon Lake Dam|ND,Adams,46.017,-102.164,d
+North Lenoir Fire Department - Station 1|NC,Lenoir,35.325,-77.662,
+North Lenoir Fire and Rescue Station 2|NC,Lenoir,35.303,-77.647,
+North Lenoir Fire and Rescue Station 3|NC,Lenoir,35.236,-77.708,
+North Lenoir High School|NC,Lenoir,35.342,-77.676,s
+North Leominster Station|MA,Worcester,42.540,-71.740,
+North Leverett Baptist Church|MA,Franklin,42.509,-72.426,c
+North Lewis Center|AZ,Maricopa,33.423,-111.830,
+North Lewis Elementary School|LA,Iberia,30.009,-91.793,s
+North Lewis Shopping Center|OK,Tulsa,36.221,-95.959,
+North Lexington Triangle Fire Department Station 64|NC,Davidson,35.853,-80.200,
+North Liberal|OR,Clackamas,45.195,-122.586,x
+North Liberty|IA,Johnson,41.747,-91.603,
+North Liberty Cemetery|IA,Cedar,41.685,-91.229,g;MO,Laclede,37.849,-92.634,g;OH,Knox,40.538,-82.400,g;PA,Mercer,41.088,-80.099,g
+North Liberty Christian Church|IN,Marion,39.844,-86.266,c
+North Liberty Church|TX,Hopkins,33.198,-95.537,c
+North Liberty City Hall|IA,Johnson,41.749,-91.600,
+North Liberty Community Library|IA,Johnson,41.749,-91.606,
+North Liberty County Fire Department|TX,Liberty,30.450,-94.839,
+North Liberty Family Health Center|IA,Johnson,41.747,-91.607,h
+North Liberty Methodist Church|IA,Johnson,41.745,-91.618,c
+North Liberty Police Dept|IN,St. Joseph,41.535,-86.427,
+North Liberty School|AR,Franklin,35.645,-93.822,sx;IA,Warren,41.234,-93.499,s;IL,Shelby,39.419,-88.716,sx;IN,St. Joseph,41.539,-86.424,s;MO,Scotland,40.493,-92.207,s;TN,McMinn,35.499,-84.612,sx
+North Liberty Volunteer Fire Department|IA,Johnson,41.748,-91.599,
+North Light Interpretive Center|RI,Washington,41.229,-71.578,
+North Ligth Beach|RI,Washington,41.230,-71.575,e
+North Lilly School|IL,Wayne,38.420,-88.656,sx
+North Lily Shaft|UT,Utah,39.959,-112.071,n
+North Lima Church|OH,Mahoning,40.941,-80.653,c;WI,Rock,42.809,-88.827,c
+North Lima Mennonite Cemetery|OH,Mahoning,40.941,-80.653,g
+North Lima School|WI,Rusk,45.335,-91.392,sx
+North Lime Trailhead|CO,Mineral,37.697,-106.913,
+North Limestone Presbyterian Cemetery|IL,Peoria,40.696,-89.736,g
+North Limestone School|IL,Peoria,40.696,-89.735,s
+North Limington Dam|ME,York,43.749,-70.677,d
+North Lincoln Cemetery|MN,Blue Earth,44.094,-94.345,g
+North Lincoln Church|MI,Berrien,42.051,-86.470,c
+North Lincoln County Historical Museum|OR,Lincoln,44.929,-124.016,
+North Lincoln Elementary School|OH,Stark,40.927,-81.112,s
+North Lincoln Fire and Rescue District 1 Station 1200 Rose Lodge|OR,Lincoln,45.010,-123.881,
+North Lincoln Fire and Rescue District 1 Station 1300 Otis|OR,Lincoln,45.024,-123.947,
+North Lincoln Fire and Rescue District 1 Station 1400 Lincoln City North|OR,Lincoln,44.984,-124.008,
+North Lincoln Fire and Rescue District 1 Station 1500 Delake|OR,Lincoln,44.961,-124.012,
+North Lincoln Fire and Rescue District 1 Station 1600 Taft|OR,Lincoln,44.932,-124.019,
+North Lincoln Fire and Rescue District 1 Station 1700 Kernville|OR,Lincoln,44.885,-123.945,
+North Lincoln Hill Elementary School|PA,Clearfield,40.888,-78.236,s
+North Lincoln Industrial Park|IL,Champaign,40.139,-88.225,
+North Lincoln School|IL,Greene,39.241,-90.555,sx;MI,Berrien,42.058,-86.474,s;SD,Tripp,43.155,-99.593,s
+North Linden Baptist Church|OH,Franklin,40.023,-82.964,c
+North Linden Elementary School|OH,Franklin,40.046,-82.971,s
+North Lindenhurst Fire Station|NY,Suffolk,40.707,-73.386,
+North Lindstrom Lake|MN,Chisago,45.397,-92.851,l
+North Line Island|NY,Nassau,40.631,-73.483,i
+North Line Lake|MI,Ontonagon,46.362,-89.257,l
+North Links Golf Course|MN,Nicollet,44.195,-94.100,
+North Linn Elementary School|IA,Linn,42.292,-91.662,s
+North Linn High School|IA,Linn,42.291,-91.661,s
+North Linn Middle School|IA,Linn,42.291,-91.661,s
+North Linn Tank|NM,Hidalgo,32.191,-108.702,l
+North Lion Lake Campground|MT,Flathead,48.372,-114.035,
+North Lisbon School|WI,Waukesha,43.175,-88.211,sx
+North Lisbon Windmill|NM,Hidalgo,32.283,-108.544,
+North Little Lake|IN,Kosciusko,41.081,-85.902,l
+North Little League Park|MI,Saginaw,43.448,-84.013,p
+North Little Rock Advanced Life Support Rescue|AR,Pulaski,34.754,-92.226,
+North Little Rock Boys Club|AR,Pulaski,34.766,-92.268,
+North Little Rock Church of Christ|AR,Pulaski,34.770,-92.199,c
+North Little Rock City Hall|AR,Pulaski,34.756,-92.267,
+North Little Rock Fire Department Station 1|AR,Pulaski,34.761,-92.269,
+North Little Rock Fire Department Station 10|AR,Pulaski,34.770,-92.167,
+North Little Rock Fire Department Station 2|AR,Pulaski,34.754,-92.226,
+North Little Rock Fire Department Station 3|AR,Pulaski,34.769,-92.278,
+North Little Rock Fire Department Station 4|AR,Pulaski,34.812,-92.360,
+North Little Rock Fire Department Station 5|AR,Pulaski,34.787,-92.264,
+North Little Rock Fire Department Station 6|AR,Pulaski,34.788,-92.277,
+North Little Rock Fire Department Station 7|AR,Pulaski,34.798,-92.240,
+North Little Rock Fire Department Station 8|AR,Pulaski,34.811,-92.309,
+North Little Rock Fire Department Station 9|AR,Pulaski,34.816,-92.240,
+North Little Rock High School|AR,Pulaski,34.777,-92.269,s
+North Little Rock High School - East Campus|AR,Pulaski,34.787,-92.231,s
+North Little Rock Middle School|AR,Pulaski,34.788,-92.231,s
+North Little Rock Municipal Airport|AR,Pulaski,34.833,-92.259,a
+North Little Rock Police Department|AR,Pulaski,34.779,-92.269,
+North Little Rock Police Department Downtown Substation|AR,Pulaski,34.761,-92.267,
+North Little Rock Police Department Eastgate Office|AR,Pulaski,34.772,-92.261,
+North Little Rock Police Department Hemlock Courts Office|AR,Pulaski,34.756,-92.239,
+North Little Rock Police Department Lakewood Substation|AR,Pulaski,34.795,-92.230,
+North Little Rock Police Department Levy Substation|AR,Pulaski,34.797,-92.270,
+North Little Rock Police Department Parkhill Office|AR,Pulaski,34.787,-92.264,
+North Little Rock Police Department Rose City Substation|AR,Pulaski,34.760,-92.213,
+North Little Rock Police Department Silver City Court Office|AR,Pulaski,34.731,-92.266,
+North Little Rock Police Department South Substation|AR,Pulaski,34.757,-92.266,
+North Littlefield School|NH,Grafton,44.360,-71.803,sx
+North Littleton Cemetery|NH,Grafton,44.373,-71.798,g
+North Live Oak Elementary School|LA,Livingston,30.599,-90.946,s
+North Liveoak Windmill|TX,Irion,31.502,-101.063,
+North Livermore Cemetery|ME,Androscoggin,44.444,-70.220,g
+North Livermore Neighborhood Park|CA,Alameda,37.718,-121.745,p
+North Living Center|MI,Ottawa,42.969,-85.886,
+North Locust Point Marine Terminal|MD,Baltimore (city),39.271,-76.585,
+North Logan|OR,Clackamas,45.378,-122.422,x
+North Logan Cemetery|NE,Howard,41.366,-98.449,g
+North Logan Fire Department Station 120|UT,Cache,41.767,-111.805,
+North Logan Memorial Park Cemetery|UT,Cache,41.776,-111.781,g
+North Logan Mercy Hospital|AR,Logan,35.289,-93.725,h
+North Logan Reservoir|WY,Fremont,42.957,-107.931,l
+North Logan School|KY,Logan,37.064,-86.924,s;OR,Clackamas,45.374,-122.422,sx
+North Loggerhead Reservoir|OR,Harney,42.970,-119.390,l
+North Lombard Transit Center|OR,Multnomah,45.577,-122.682,
+North London Mill|CO,Park,39.294,-106.153,
+North London Mine|CO,Park,39.289,-106.164,n
+North Londonderry Elementary School|NH,Rockingham,42.919,-71.398,s
+North Londonderry Township Police Department|PA,Lebanon,40.322,-76.596,
+North Lone Elm School|KS,Johnson,38.986,-94.877,sx
+North Lone Jack Reservoir|CO,Pueblo,37.831,-104.379,l
+North Lone Lake|ID,Idaho,46.226,-115.180,l
+North Lone Pine Trail|CO,Larimer,40.783,-105.692,t
+North Lone Pine Trailhead|CO,Larimer,40.807,-105.670,
+North Long Beach Baptist Church|MS,Harrison,30.385,-89.188,c
+North Long Beach Christian Church|CA,Los Angeles,33.855,-118.179,c
+North Long Beach Foursquare Church|CA,Los Angeles,33.858,-118.177,c
+North Long Beach Methodist Church|CA,Los Angeles,33.858,-118.186,c
+North Long Lake|MN,Crow Wing,46.438,-94.241,l
+North Long Lake Rest Area|MN,Crow Wing,46.440,-94.303,
+North Long Point|UT,San Juan,37.845,-109.843,m
+North Long Tank|NM,Otero,32.957,-105.482,l
+North Longview Baptist Church|TX,Gregg,32.558,-94.752,c
+North Longview Street Baptist Church|TX,Gregg,32.404,-94.856,c
+North Lookout|PA,Schuylkill,40.641,-75.992,m
+North Lookout Butte Reservoir|OR,Malheur,42.170,-117.183,l
+North Lookout Mountain Fire Protection District|AL,DeKalb,34.578,-85.587,
+North Lookout Reservoir|ID,Owyhee,42.138,-116.542,l
+North Loon Lake Cemetery|NY,Steuben,42.505,-77.566,g
+North Loon Lake Church|NY,Steuben,42.505,-77.567,c
+North Loon Mountain|ID,Valley,45.112,-115.873,m
+North Loop Church of Christ|TX,Travis,30.324,-97.734,c
+North Loop Elementary School|TX,El Paso,31.735,-106.357,s
+North Loop Ministries|IL,Cook,41.894,-87.624,c
+North Loop School|TX,El Paso,31.735,-106.356,s
+North Loop Trail|OR,Linn,44.410,-121.852,t
+North Los Tanos Tank|NM,Guadalupe,35.007,-104.604,l
+North Lothair School|MT,Liberty,48.567,-111.211,sx
+North Lotus Lake Park|MN,Carver,44.884,-93.527,p
+North Louisiana Experimental Station|LA,Claiborne,32.753,-93.062,;LA,Ouachita,32.516,-92.345,
+North Louisiana Hill Farm Experiment Station|LA,Claiborne,32.754,-93.064,
+North Loup|NE,Valley,41.497,-98.766,
+North Loup Dam|NE,Garfield,41.791,-99.134,d;NE,Garfield,41.792,-99.130,d
+North Loup Elementary School|NE,Valley,41.493,-98.775,s
+North Loup Medical Center|NE,Valley,41.495,-98.773,h
+North Loup Project Historical Marker|NE,Garfield,41.839,-99.203,p
+North Loup Rural Fire Protection District|NE,Valley,41.494,-98.774,
+North Loup Scotia Public Schools|NE,Greeley,41.469,-98.700,s
+North Loup State Recreation Area|NE,Howard,41.261,-98.456,p
+North Loup Township Library|NE,Valley,41.495,-98.773,
+North Loup Trailer Park|NE,Valley,41.495,-98.773,
+North Love Baptist Church|IL,Winnebago,42.318,-88.988,c
+North Love Church|IL,Winnebago,42.318,-89.013,c
+North Lovell Cemetery|ME,Oxford,44.237,-70.881,g
+North Lovell Peak|NV,White Pine,39.859,-114.649,m
+North Lowell School|SD,Potter,45.224,-99.981,s
+North Lowndes Church|AL,Lowndes,32.290,-86.511,c
+North Lowndes Volunteer Fire Department Station 4|GA,Lowndes,30.905,-83.341,
+North Lowndes Volunteer Fire Department Station 4A|GA,Lowndes,30.993,-83.324,
+North Loxa School|IL,Coles,39.506,-88.267,sx
+North Lucero Ranch|NM,Doña Ana,32.694,-106.458,x
+North Lutheran Cemetery|NE,Fillmore,40.424,-97.443,g
+North Lyndeborough Cemetery|NH,Hillsborough,42.944,-71.754,g
+North Lynnwood Bible Chapel|WA,Snohomish,47.854,-122.277,c
+North Lyon County Fire Protection District - Station 61|NV,Lyon,39.607,-119.248,
+North Lyon County Fire Protection District - Station 62|NV,Lyon,39.586,-119.168,
+Northlake Baptist Church|WA,Cowlitz,46.147,-122.951,c
+Northlake Building|WA,King,47.655,-122.319,
+Northlake Campground|NM,Santa Fe,35.979,-105.915,
+Northlake Christian Church|WA,Snohomish,47.825,-122.236,c
+Northlake Christian Preschool|LA,St. Tammany,30.448,-90.091,s
+Northlake Christian School|LA,St. Tammany,30.447,-90.091,s
+Northlake Church|GA,Hall,34.401,-83.894,c
+Northlake Commerce Center|MD,Montgomery,39.177,-77.266,
+Northlake Commons Shopping Center|IL,Lake,42.191,-88.110,
+Northlake Community Church|WA,Whatcom,48.782,-122.411,c
+Northlake Elementary School|TX,Dallas,32.885,-96.721,s;TX,Dallas,32.926,-96.608,s;WA,Cowlitz,46.145,-122.944,s
+Northlake Fire Protection District|IL,Cook,41.908,-87.898,
+Northlake Golf and Country Club|GA,Lowndes,30.899,-83.355,x
+Northlake Lutheran Church|IL,Cook,41.910,-87.904,c;WA,King,47.764,-122.252,c
+Northlake Mall Shopping Center|GA,DeKalb,33.850,-84.255,
+Northlake Middle School|IL,Cook,41.903,-87.902,s
+Northlake Montessori and Child Care School|WA,King,47.756,-122.213,s
+Northlake Plaza Shopping Center|GA,Hall,34.328,-83.815,
+Northlake Police Department|IL,Cook,41.906,-87.901,
+Northlake Recreation Center|NY,Chautauqua,42.333,-79.585,p
+Northlake School|IL,DuPage,41.904,-87.901,s
+Northlake Square|FL,Palm Beach,26.782,-80.097,
+Northlake Square Shopping Center|GA,DeKalb,33.843,-84.249,
+Northlake Supports and Services Center|LA,Tangipahoa,30.517,-90.565,s
+Northlake Tower Festival Shopping Center|GA,DeKalb,33.846,-84.254,
+Northlake Unitarian Universalist Church|WA,King,47.673,-122.202,c
+Northlake Village Shopping Center|TN,Davidson,36.193,-86.619,
+Northland Arboretum|MN,Crow Wing,46.361,-94.229,p
+Northland Assembly of God|NY,Jefferson,44.084,-75.800,c
+Northland Baptist Church|AZ,Coconino,35.255,-111.556,c;MI,Alpena,44.948,-83.445,c;MI,Kent,43.039,-85.619,c
+Northland Bible Baptist Church|MN,Sherburne,45.517,-94.126,c
+Northland Career Center|MO,Platte,39.355,-94.771,s
+Northland Cemetery|ND,Ransom,46.589,-97.951,g
+Northland Center Shopping Center|MI,Oakland,42.451,-83.206,
+Northland Chapel Gardens Cemetery|MI,Marquette,46.539,-87.502,g
+Northland Chinese Christian Church|MO,Clay,39.220,-94.547,c
+Northland Christian Assembly of God|AZ,Coconino,35.183,-111.676,c
+Northland Christian Church|KS,Shawnee,39.103,-95.664,c;MO,Clay,39.181,-94.508,c
+Northland Christian Secondary School Football Field|TX,Harris,29.987,-95.495,p
+Northland Church|MI,Kent,43.104,-85.558,c
+Northland Church of Christ|MI,Newaygo,43.374,-85.801,c;OH,Franklin,40.063,-82.954,c;OH,Shelby,40.290,-84.175,c
+Northland Church of the Nazarene|OH,Franklin,40.066,-82.912,c
+Northland Church of the United Brethren in Christ|MI,Leelanau,44.824,-85.672,c
+Northland College|WI,Ashland,46.580,-90.874,s;WI,Ashland,46.581,-90.874,s
+Northland Community Church|FL,Orange,28.702,-81.341,c;MI,Missaukee,44.252,-85.214,c
+Northland Community and Technical College|MN,Pennington,48.125,-96.164,s
+Northland Cooperative Elevator|IA,Winnebago,43.337,-93.635,;IA,Winnebago,43.367,-93.773,;IA,Winnebago,43.484,-93.919,
+Northland Corners|MO,Clay,39.183,-94.578,
+Northland Country Club|MN,St. Louis,46.825,-92.048,
+Northland Estates Air Village Airport|WI,Rusk,45.469,-91.146,ax
+Northland Farm|NY,Genesee,42.996,-78.344,
+Northland Fire Department Station 1|MN,St. Louis,47.038,-92.472,
+Northland Fire Department Station 2|MN,St. Louis,47.088,-92.545,
+Northland Golf Club|MO,St. Louis,38.736,-90.273,
+Northland Hall|IL,Cook,41.953,-87.656,
+Northland High School|MN,Cass,47.058,-93.910,s;OH,Franklin,40.071,-82.966,s
+Northland Industrial Park|OH,Hamilton,39.282,-84.496,
+Northland Lutheran Cemetery|WI,Waupaca,44.598,-89.209,g
+Northland Lutheran High School|WI,Marathon,44.844,-89.630,s;WI,Marathon,44.954,-89.623,s
+Northland Mall|IL,DuPage,41.890,-88.104,
+Northland Mall Shopping Center|IL,Whiteside,41.806,-89.664,;MN,Washington,45.265,-92.984,;OH,Franklin,40.058,-82.974,
+Northland Manor Park|WI,Dane,43.147,-89.382,p
+Northland Medical Clinic|MN,Itasca,47.748,-93.650,h;MN,Koochiching,47.873,-94.281,h;MN,Koochiching,48.191,-93.806,h
+Northland Memorial Park|WI,Oneida,45.641,-89.335,g
+Northland Missionary Baptist Church|TX,Harris,29.879,-95.307,c
+Northland Municipal Ambulance Frederic|WI,Polk,45.658,-92.467,
+Northland Park|MN,Hennepin,45.160,-93.382,p;MN,Washington,45.058,-92.842,p
+Northland Pines High School|WI,Vilas,45.919,-89.246,s;WI,Vilas,45.936,-89.253,s
+Northland Pioneer College|AZ,Navajo,34.243,-110.053,s
+Northland Pioneer College Hopi Center|AZ,Navajo,35.812,-110.404,s
+Northland Pioneer College Little Colorado Campus|AZ,Navajo,35.021,-110.684,s
+Northland Pioneer College Little Colorado Campus Blunk Health Sciences Center|AZ,Navajo,35.020,-110.684,s
+Northland Pioneer College Little Colorado Campus Ruby Hall Building|AZ,Navajo,35.021,-110.683,s
+Northland Pioneer College Painted Desert Campus Nizhoni Learning Center|AZ,Navajo,34.930,-110.141,s
+Northland Pioneer College Painted Desert Campus Tawa Center|AZ,Navajo,34.930,-110.142,s
+Northland Pioneer College Painted Desert Campus Tiponi Community Center|AZ,Navajo,34.929,-110.142,
+Northland Pioneer College Saint Johns Center|AZ,Apache,34.506,-109.369,s
+Northland Pioneer College Silver Creek Campus Learning Center|AZ,Navajo,34.488,-110.081,s
+Northland Pioneer College Silver Creek Campus Performing Arts Center|AZ,Navajo,34.487,-110.082,
+Northland Pioneer College Silver Creek Campus Student Center|AZ,Navajo,34.488,-110.081,s
+Northland Pioneer College Springerville - Eagar Center|AZ,Apache,34.121,-109.292,s
+Northland Pioneer College White Mountain Campus|AZ,Navajo,34.243,-110.054,s
+Northland Pioneer College White Mountain Campus Cosmetology Building|AZ,Navajo,34.243,-110.054,s
+Northland Pioneer College White Mountain Campus Goldwater Center|AZ,Navajo,34.243,-110.053,s
+Northland Pioneer College White Mountain Campus Learning Center|AZ,Navajo,34.243,-110.055,s
+Northland Pioneer College White Mountain Campus Ponderosa Center|AZ,Navajo,34.243,-110.055,s
+Northland Plaza Shopping Center|NY,Jefferson,43.969,-75.878,;OH,Allen,40.766,-84.106,;OH,Clark,39.965,-83.784,;OH,Franklin,40.082,-82.946,
+Northland Preparatory Academy|AZ,Coconino,35.200,-111.606,s
+Northland Public Library|PA,Allegheny,40.572,-80.032,
+Northland Scholars Academy|WI,Marinette,45.581,-88.096,s
+Northland School|WI,Waupaca,44.617,-89.214,sx
+Northland Shopping Center|CA,Stanislaus,37.675,-120.994,;IL,Macon,39.876,-88.956,;KS,Shawnee,39.101,-95.663,;MI,Oakland,42.452,-83.206,;MO,St. Louis,38.729,-90.275,;NC,Buncombe,35.631,-82.554,;OH,Hamilton,39.253,-84.421,;SC,Spartanburg,34.963,-81.942,
+Northland Spuare Shopping Center|IA,Linn,42.026,-91.635,
+Northland Station|MI,Marquette,46.069,-87.590,x
+Northland Town Hall|ND,Ransom,46.586,-97.984,
+Northland United Methodist Church|MI,Mecosta,43.582,-85.460,c
+Northland Vietnam Veterans Memorial|MN,St. Louis,46.796,-92.084,p
+Northlawn Cemetery|NC,Alamance,36.115,-79.424,g
+Northlawn Junior High School|IL,LaSalle,41.137,-88.835,s
+Northlawn Memorial Gardens|OH,Summit,41.200,-81.504,g;TX,Moore,35.919,-101.976,g
+Northlawn Memory Gardens|OH,Delaware,40.152,-82.923,g
+Northlawn Memory Gardens Cemetery|IA,Hardin,42.486,-93.268,g
+Northlawn Residence Hall|VA,Rockingham,38.472,-78.880,
+Northlawn United Methodist Church|MI,Kent,43.010,-85.640,c
+Northley Middle School|PA,Delaware,39.871,-75.442,s
+Northline Baptist Church|TX,Harris,29.850,-95.390,c
+Northline Elementary SPARK Park Trail|TX,Harris,29.850,-95.387,t
+Northline Elementary School|TX,Harris,29.851,-95.387,s
+Northline Park|TX,Harris,29.862,-95.392,p
+Northline School|TX,Harris,29.851,-95.387,s
+Northline Shopping Center|TX,Harris,29.831,-95.380,;TX,Harris,29.832,-95.379,

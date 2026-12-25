@@ -1,0 +1,127 @@
+SE SE S13/NE NE S24 Mine|MT,Madison,45.569,-111.665,n
+SE SE Section 1 Mine|MT,Cascade,47.082,-110.650,n
+SE SE Section 10|MT,Lewis and Clark,46.453,-112.206,n
+SE SE Section 11 Mine|MT,Madison,45.417,-112.053,n;MT,Meagher,46.464,-110.684,n
+SE SE Section 13|MT,Lewis and Clark,46.437,-112.288,n
+SE SE Section 13 Mine|MT,Jefferson,45.921,-112.038,n;MT,Madison,45.655,-111.917,n
+SE SE Section 15 Mine|MT,Jefferson,46.008,-112.329,n;MT,Powell,46.437,-112.333,n
+SE SE Section 16 Mine|MT,Beaverhead,44.527,-112.819,n
+SE SE Section 17 Mine|MT,Silver Bow,45.657,-112.613,n
+SE SE Section 18 Mine|MT,Jefferson,45.921,-112.266,n;MT,Jefferson,46.831,-112.264,n;MT,Madison,45.482,-112.136,n
+SE SE Section 19 Mine|MT,Lewis and Clark,46.692,-111.641,n
+SE SE Section 21 Mine|MT,Jefferson,46.423,-112.228,n;MT,Judith Basin,46.779,-110.592,n
+SE SE Section 22 Mine|MT,Meagher,46.436,-110.704,n
+SE SE Section 25 Mine|MT,Madison,45.455,-111.906,n
+SE SE Section 26 Mine|MT,Broadwater,46.680,-111.440,n
+SE SE Section 28 Mine|MT,Lewis and Clark,46.851,-112.490,n
+SE SE Section 29 Mine|MT,Lewis and Clark,46.757,-112.371,n
+SE SE Section 3|MT,Lewis and Clark,46.472,-112.208,n
+SE SE Section 30 Mine|MT,Silver Bow,45.687,-112.632,n
+SE SE Section 31 Mine|MT,Broadwater,46.138,-111.768,n
+SE SE Section 32 Mine|MT,Deer Lodge,46.232,-112.454,n
+SE SE Section 33 Mine|MT,Judith Basin,47.011,-110.452,n
+SE SE Section 35 Mine|MT,Jefferson,46.397,-112.311,n;MT,Lewis and Clark,46.660,-112.066,n
+SE SE Section 36 Mine|MT,Granite,46.310,-113.662,n
+SE SE Section 4 Mine|MT,Lewis and Clark,46.994,-112.110,n
+SE SE Section 6 Mine|MT,Jefferson,46.469,-112.020,n;MT,Judith Basin,46.911,-110.371,n
+SE SE Section 7 Mine|MT,Broadwater,46.285,-111.641,n
+SE SW Section 1 Mine|MT,Granite,46.119,-113.286,n;MT,Jefferson,46.296,-111.923,n
+SE SW Section 10 Mine|MT,Lewis and Clark,46.894,-112.480,n
+SE SW Section 12 Mine|MT,Jefferson,45.933,-112.051,n;MT,Madison,45.673,-112.536,n
+SE SW Section 13 Mine|MT,Madison,45.228,-111.918,n
+SE SW Section 14 Mine|MT,Jefferson,46.004,-112.442,n;MT,Ravalli,45.656,-114.281,n
+SE SW Section 15 Mine|MT,Ravalli,46.445,-114.213,n
+SE SW Section 16 Mine|MT,Beaverhead,45.393,-112.847,n
+SE SW Section 19 Mine|MT,Silver Bow,46.078,-112.595,n
+SE SW Section 2 Mine|MT,Jefferson,46.379,-112.198,n;MT,Meagher,46.479,-110.693,n;MT,Silver Bow,45.688,-112.557,n
+SE SW Section 22 Mine|MT,Deer Lodge,46.169,-113.092,n
+SE SW Section 24 Mine|MT,Jefferson,45.819,-111.797,n
+SE SW Section 26 Mine|MT,Madison,45.542,-112.190,n
+SE SW Section 27 Mine|MT,Lewis and Clark,46.678,-112.226,n;MT,Lewis and Clark,46.850,-112.479,n
+SE SW Section 28 Mine|MT,Jefferson,46.324,-112.236,n
+SE SW Section 29 Mine|MT,Silver Bow,45.717,-112.621,n
+SE SW Section 3 Mine|MT,Jefferson,46.122,-112.461,n;MT,Madison,45.776,-112.083,n;MT,Ravalli,45.514,-114.302,n;MT,Silver Bow,45.685,-112.579,n
+SE SW Section 30 Mine|MT,Madison,45.454,-112.143,n
+SE SW Section 31 Mine|MT,Judith Basin,46.926,-110.504,n
+SE SW Section 32 Mine|MT,Jefferson,46.270,-112.261,n
+SE SW Section 33 Mine|MT,Broadwater,46.137,-111.736,n;MT,Deer Lodge,46.140,-113.235,n;MT,Lewis and Clark,46.745,-112.362,n
+SE SW Section 34 Mine|MT,Lewis and Clark,46.664,-112.098,n;MT,Meagher,46.491,-110.704,n
+SE SW Section 36 Mine|MT,Lewis and Clark,46.745,-112.299,n
+SE SW Section 4 Mine|MT,Lewis and Clark,46.908,-112.624,n;MT,Lewis and Clark,47.078,-112.744,n
+SE SW Section 5 Mine|MT,Jefferson,45.950,-112.255,n;MT,Madison,45.774,-112.123,n
+SE SW Section 7 Mine|MT,Jefferson,45.847,-112.272,n
+SE SW Section 8 Mine|MT,Powell,46.455,-112.380,n
+SE SW Section 9 Mine|MT,Lewis and Clark,46.453,-112.240,n;MT,Lewis and Clark,46.545,-112.114,n
+SE Section 1/Cal Creek Mine|MT,Madison,45.340,-112.037,n
+SE Section 12 Mine|MT,Granite,46.498,-113.167,n
+SE Section 14 Mine|MT,Granite,46.530,-113.069,n;MT,Park,45.049,-110.584,n
+SE Section 15 Mine|MT,Granite,46.531,-113.079,n;MT,Madison,45.658,-112.321,n
+SE Section 17 Mine|MT,Granite,46.000,-113.484,n
+SE Section 2 Mine|MT,Granite,46.824,-113.317,n
+SE Section 21 Mine|MT,Beaverhead,45.297,-112.958,n
+SE Section 22 Mine|MT,Sweet Grass,45.213,-110.217,n
+SE Section 23 Mine|MT,Park,45.300,-110.583,n
+SE Section 3 Mine|MT,Beaverhead,45.598,-112.934,n
+SE Section 33 Mine|MT,Granite,46.398,-113.108,n
+SE Section 5 Mine|MT,Beaverhead,47.167,-112.984,n;MT,Granite,46.475,-113.252,n
+SE Section 6 Mine|MT,Park,45.250,-110.663,n
+SE Section 8 Mine|MT,Flathead,47.936,-114.585,n
+SE Starved to Death-14 Mine|MT,Treasure,46.360,-107.060,n
+SE Storm Drainage Detention Dam|NM,Eddy,32.830,-104.391,d
+Sesa|FL,Jackson,30.741,-85.187,
+Sesachacha Pond|MA,Nantucket,41.296,-69.980,l
+Sesame Place Amusement Park|PA,Bucks,40.186,-74.873,p
+Sesame Street Child Care Center|FL,Miami-Dade,25.686,-80.398,;FL,Miami-Dade,25.779,-80.277,;FL,Miami-Dade,25.826,-80.249,
+Sesame Street Day Care Center|FL,Miami-Dade,25.826,-80.249,
+Sesmo Mine|CO,San Miguel,38.011,-108.956,n
+Sespe Condor Sanctuary|CA,Ventura,34.529,-118.933,p
+Sespe Creek Wild and Scenic River|CA,Ventura,34.565,-119.062,p
+Sespe Elementary School|CA,Ventura,34.401,-118.917,s
+Sespe Gorge|CA,Ventura,34.579,-119.258,w
+Sespe Park|CA,Ventura,34.404,-118.930,p
+Sespe Wilderness|CA,Ventura,34.586,-119.021,
+Sesqui|SC,Richland,34.080,-80.911,l
+Sesquicentennial Chapel|OH,Butler,39.507,-84.733,c
+Sesquicentennial Park|IA,Warren,41.360,-93.559,p;TN,Carroll,36.008,-88.384,p
+Sesquicentennial Pond|SC,Richland,34.085,-80.904,l
+Sesquicentennial State Park|SC,Richland,34.088,-80.903,p
+Sesser Fire Protection District|IL,Franklin,38.082,-89.054,
+Sesser Fire Protection District Station 2|IL,Franklin,38.067,-88.930,
+Sesser Lake|IL,Franklin,38.070,-89.035,l
+Sesser Public Use Area|IL,Franklin,38.096,-88.996,p
+Sesser-Valier High School|IL,Franklin,38.089,-89.050,s
+Session Cemetery|AL,Shelby,33.070,-86.827,g;TX,Freestone,31.771,-96.322,g
+Session Pass|WY,Uinta,41.562,-111.003,w
+Sessions Cemetery|MS,Adams,31.509,-91.224,g;MS,Adams,31.579,-91.245,g
+Sessions Chapel|AL,Shelby,33.077,-86.829,c
+Sessions Elementary School|CA,San Diego,32.809,-117.232,s
+Sessions Hill Neighborhood Cemetery|NY,Cortland,42.680,-76.131,g
+Sessions Lake|AR,Pulaski,34.951,-92.169,l;MI,Ionia,42.941,-85.128,l;SC,Horry,33.826,-78.930,l
+Sessions Lake Dam|AR,Pulaski,34.952,-92.170,d
+Sessions Landing|MS,Yazoo,32.823,-90.457,
+Sessions Lodge|SC,Horry,33.828,-78.913,
+Sessions Meadow Marsh|CT,Tolland,42.016,-72.169,l
+Sessions Meadow Marsh Dam|CT,Tolland,42.018,-72.168,d
+Sessions Point|MT,Lake,47.901,-114.200,
+Sessions Pond|AL,Coffee,31.243,-86.022,l;FL,Jefferson,30.616,-83.644,l;NH,Coos,44.705,-71.198,l
+Sessions Settlement Pioneer Cemetery|UT,Davis,40.875,-111.900,g
+Sessler Farm Cemetery|PA,Fayette,39.877,-79.800,g
+Sessoms Mill|NC,Hertford,36.253,-76.849,x
+Sessoms Volunteer Fire Station|GA,Bacon,31.486,-82.573,
+Sessums Cemetery|MS,Oktibbeha,33.418,-88.715,g
+Sessums Elementary School|FL,Hillsborough,27.834,-82.320,s
+Sessums Methodist Church|MS,Oktibbeha,33.418,-88.715,c
+Sessums-James House|TX,Harris,29.776,-95.400,
+Sestanovich Ranch|NV,Elko,40.322,-115.667,
+Sester Dam Number 1|OR,Multnomah,45.480,-122.320,d
+Sester Reservoir Number 1|OR,Multnomah,45.480,-122.322,l
+Sester Reservoirs|OR,Multnomah,45.481,-122.317,l
+Sesti Tgawaals Marsh|OR,Klamath,42.352,-121.914,q
+Sesti Tgawaals Point|OR,Klamath,42.354,-121.895,
+Sesti Tgawaals Wildlife Area|OR,Klamath,42.350,-121.918,
+Sestos Landing|MS,Yazoo,32.675,-90.546,
+Sesuit Beach|MA,Barnstable,41.756,-70.152,e
+Sesuit Creek Marshes|MA,Barnstable,41.747,-70.158,q
+Sesuit Harbor|MA,Barnstable,41.756,-70.155,u
+Sesuit Harbor West Jetty Light|MA,Barnstable,41.759,-70.156,
+Sesuit Neck|MA,Barnstable,41.753,-70.158,

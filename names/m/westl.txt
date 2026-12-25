@@ -1,0 +1,436 @@
+West L Tank|TX,Hudspeth,31.958,-105.719,l
+West La Verne Park|OR,Coos,43.260,-124.036,p
+West LaFayette School|GA,Walker,34.698,-85.284,s
+West Laboratory Elementary School|FL,Miami-Dade,25.719,-80.274,s
+West Lafayette Church of the Nazarene|OH,Coshocton,40.275,-81.747,c
+West Lafayette Elementary School|OH,Coshocton,40.273,-81.755,s
+West Lafayette Fire Department|OH,Coshocton,40.276,-81.750,
+West Lafayette Fire Department Station 1|IN,Tippecanoe,40.426,-86.909,
+West Lafayette Fire Department Station 2|IN,Tippecanoe,40.452,-86.915,
+West Lafayette Fire Department Station 3|IN,Tippecanoe,40.469,-86.920,
+West Lafayette Junior - Senior High School|IN,Tippecanoe,40.436,-86.912,s
+West Lafayette Police Department|OH,Coshocton,40.276,-81.751,
+West Lafayette Police Dept|IN,Tippecanoe,40.451,-86.918,
+West Lafayette Station|OH,Coshocton,40.298,-81.748,x
+West Lafayette United Methodist Church|OH,Coshocton,40.274,-81.753,c
+West Lagoon|IL,Cook,41.786,-87.584,l
+West Lake|AL,DeKalb,34.303,-85.909,l;AZ,Coconino,36.525,-112.379,l;CA,Fresno,37.200,-119.130,l;CA,Mono,38.091,-119.322,l;CO,Broomfield,39.937,-105.030,l;CO,Jefferson,39.773,-105.138,l;CO,Larimer,40.791,-105.569,l;CO,Ouray,38.109,-107.794,l;CT,Middlesex,41.599,-72.701,l;CT,New Haven,41.338,-72.732,l;FL,Broward,26.037,-80.124,l;FL,Hillsborough,28.065,-82.483,l;FL,Lake,28.557,-81.772,l;FL,Miami-Dade,25.208,-80.825,l;FL,Miami-Dade,25.940,-80.154,l;FL,Putnam,29.627,-81.971,l;FL,Seminole,28.710,-81.353,l;GA,Candler,32.296,-82.051,l;GA,Carroll,33.500,-85.268,l;GA,Gordon,34.417,-84.824,l;GA,Gordon,34.421,-84.815,l;GA,Haralson,33.736,-85.190,l;IA,Clarke,41.033,-93.806,l;IA,Des Moines,40.834,-91.152,l;IA,Lucas,41.021,-93.336,l;IL,Crawford,39.000,-87.802,l;IL,Lake,42.246,-87.890,l;IL,Tazewell,40.700,-89.453,l;IN,Marion,39.772,-86.267,l;KS,Harvey,37.927,-97.667,l;MA,Berkshire,42.132,-73.163,l;MA,Plymouth,42.009,-70.848,l;ME,Aroostook,46.402,-68.118,l;ME,Hancock,45.113,-68.197,l;MI,Barry,42.462,-85.151,l;MI,Chippewa,46.318,-84.999,l;MI,Crawford,44.530,-84.385,l;MI,Delta,46.009,-86.514,l;MI,Kalamazoo,42.186,-85.574,l;MI,Kent,42.965,-85.607,l;MI,Lapeer,42.930,-83.088,l;MI,Lapeer,43.104,-83.415,l;MI,Montcalm,43.328,-85.262,l;MI,Muskegon,43.370,-86.191,l;MI,Otsego,45.056,-84.795,l;MI,Van Buren,42.324,-85.842,l;MI,Washtenaw,42.362,-84.008,l;MN,Aitkin,46.748,-93.634,l;MN,Becker,46.814,-96.075,l;MN,Isanti,45.716,-93.402,l;MN,Meeker,45.303,-94.668,l;MN,Wright,45.327,-93.934,l;NC,Wayne,35.533,-77.938,l;ND,Sheridan,47.371,-100.279,l;ND,Stutsman,47.208,-99.230,l;NE,Holt,42.289,-98.934,l;NJ,Morris,40.977,-74.365,l;NV,Washoe,41.616,-119.656,l;NY,Essex,44.329,-73.981,l;NY,Fulton,43.170,-74.541,l;NY,Hamilton,43.597,-74.635,l;NY,Herkimer,43.756,-74.921,l;NY,Suffolk,40.764,-73.028,l;OH,Portage,41.198,-81.341,l;OK,Comanche,34.681,-98.504,l;OR,Clatsop,46.071,-123.912,l;OR,Clatsop,46.076,-123.914,;OR,Douglas,43.080,-122.236,l;OR,Marion,44.884,-122.076,l;SC,Sumter,33.895,-80.475,l;SD,Bennett,43.012,-101.964,l;TX,Brooks,27.205,-98.035,l;TX,Fisher,32.869,-100.172,l;TX,Hidalgo,26.073,-98.154,l;TX,Kaufman,32.558,-96.184,l;UT,Box Elder,41.696,-112.967,l;UT,Garfield,38.139,-111.530,l;WI,Bayfield,46.200,-91.348,l;WI,Bayfield,46.473,-91.326,l;WI,Chippewa,45.206,-91.370,l;WI,Columbia,43.542,-89.326,l;WI,Florence,45.899,-88.146,l;WI,Langlade,45.160,-88.780,l;WI,Manitowoc,43.932,-87.897,l;WI,Oneida,45.635,-89.947,l;WI,Washburn,45.771,-91.575,l
+West Lake Amelia Cemetery|MN,Pope,45.666,-95.303,g
+West Lake Andes Cemetery|SD,Charles Mix,43.199,-98.585,g
+West Lake Campground|CO,Larimer,40.790,-105.569,
+West Lake Cemetery|FL,Hamilton,30.492,-83.110,g;IA,Hancock,42.940,-93.737,g;SD,Lake,44.166,-96.919,g
+West Lake Church|FL,Hamilton,30.493,-83.109,c;MN,Kandiyohi,45.287,-95.204,c;TX,Jasper,30.963,-94.051,c
+West Lake Community Church|TX,Dallas,32.847,-96.572,c
+West Lake Country Club Lake|IL,Jersey,39.127,-90.475,l
+West Lake Country Club Lake Dam|IL,Jersey,39.127,-90.475,d
+West Lake County Park|IA,Scott,41.524,-90.681,p
+West Lake Dam|GA,Candler,32.297,-82.050,d;GA,Carroll,33.498,-85.268,d;GA,Gordon,34.419,-84.815,d;GA,Haralson,33.738,-85.192,d;IA,Clarke,41.041,-93.807,d;IL,Crawford,39.001,-87.804,d;IL,Tazewell,40.698,-89.452,d;MA,Berkshire,42.129,-73.161,d;MO,Adair,40.060,-92.490,d;MS,Calhoun,33.748,-89.342,d;MS,Lamar,31.309,-89.367,d;NC,Wayne,35.535,-77.936,d;NJ,Morris,40.975,-74.363,d;TX,Kaufman,32.558,-96.184,d;WA,Mason,47.355,-123.281,d
+West Lake Dam D-2054|SC,Sumter,33.895,-80.472,d
+West Lake Ellis|FL,Pasco,28.223,-82.463,l
+West Lake Farms|CA,Kings,36.122,-119.890,
+West Lake Fire Department Station 48|PA,Erie,42.097,-80.171,
+West Lake Fire Department Station 49|PA,Erie,42.099,-80.147,
+West Lake Hills City Hall|TX,Travis,30.291,-97.800,
+West Lake Hills Police Department|TX,Travis,30.291,-97.800,
+West Lake Hospital|FL,Seminole,28.711,-81.350,h
+West Lake Johanna Cemetery|MN,Pope,45.456,-95.256,g
+West Lake Johanna Church|MN,Pope,45.455,-95.255,c
+West Lake Junior High School|UT,Salt Lake,40.699,-111.974,s
+West Lake Limestone Volunteer Fire Department|TX,Limestone,31.377,-96.348,
+West Lake Lutheran Cemetery|MN,Kandiyohi,45.287,-95.204,g
+West Lake Mall Shopping Center|AL,Jefferson,33.396,-86.974,
+West Lake Marion Park|MN,Dakota,44.660,-93.285,p
+West Lake Marsh State Public Shooting Area|SD,Hamlin,44.631,-97.261,p
+West Lake Mountain|NY,Fulton,43.229,-74.545,m
+West Lake Padden Park|WA,Whatcom,48.702,-122.469,p
+West Lake Park|FL,Broward,26.030,-80.130,p;OH,Lorain,41.168,-82.229,p;TX,Dallas,32.772,-96.617,p;TX,Denton,33.111,-97.004,p
+West Lake Pit|CO,Jefferson,39.772,-105.142,n
+West Lake Plaza Shopping Center|MN,Washington,45.276,-92.999,
+West Lake Ponca|OK,Kay,36.733,-97.032,l
+West Lake Ranch|CA,Fresno,36.479,-119.930,x
+West Lake Recreation Area|AL,Chambers,32.969,-85.225,p
+West Lake Reservoir|CT,Fairfield,41.408,-73.507,l
+West Lake Reservoir Dam|CT,Fairfield,41.405,-73.498,d
+West Lake Road Cemetery|NY,Niagara,43.336,-78.723,g
+West Lake Road Fire Department|NY,Ontario,42.775,-76.979,
+West Lake Station|GA,Fulton,33.753,-84.445,
+West Lake Sylvia|MN,Wright,45.252,-94.214,l
+West Lake Tank|TX,Hudspeth,31.943,-105.878,l
+West Lake United Methodist Church|MS,Lamar,31.316,-89.365,c
+West Lake Windmill|TX,Val Verde,30.194,-101.096,
+West Lakefield Cemetery|MI,Luce,46.281,-85.782,g
+West Lakes|AL,Jefferson,33.392,-86.972,x;CA,Nevada,39.342,-120.333,l;IN,Noble,41.491,-85.415,l;TX,Wood,32.650,-95.279,l
+West Lakes Trail|MT,Flathead,48.700,-114.090,t
+West Lakeside Park|WI,Brown,44.633,-88.032,p
+West Lakeville Cemetery|OH,Ashtabula,41.925,-80.622,g
+West Lakewood Baptist Church|CA,Los Angeles,33.851,-118.146,c
+West Lamar School|TX,Lamar,33.631,-95.761,s
+West Lampeter Township Police Department|PA,Lancaster,39.989,-76.242,
+West Lancaster Plaza Shopping Center|CA,Los Angeles,34.661,-118.183,
+West Landing|FL,Nassau,30.562,-81.703,;NC,Lenoir,35.319,-77.469,;NY,Suffolk,40.965,-72.869,;VA,Virginia Beach (city),36.692,-76.067,
+West Lane Foursquare Church|CA,San Joaquin,37.997,-121.289,c
+West Lane School|IL,Winnebago,42.370,-88.970,sx
+West Lane Shopping Center|IN,Marion,39.881,-86.207,
+West Lanham Hills Fire Station Company 28|MD,Prince George's,38.952,-76.883,
+West Lanham Hills School|MD,Prince George's,38.951,-76.875,s
+West Lanham Hills Volunteer Fire Department Station 828|MD,Prince George's,38.952,-76.882,
+West Lanham Hills Volunteer Fire Department Station 848|MD,Prince George's,38.978,-76.861,
+West Lanham Shopping Center|MD,Prince George's,38.951,-76.888,
+West Lansing Church of Christ|MI,Eaton,42.726,-84.628,c
+West Larimore Tank|AZ,Mohave,36.526,-113.063,l
+West Las Vegas High School|NM,San Miguel,35.589,-105.224,s
+West Las Vegas Library|NV,Clark,36.195,-115.154,
+West Las Vegas Middle School|NM,San Miguel,35.594,-105.167,s
+West Latigo Tank|NM,Torrance,34.380,-106.307,l
+West Lauderdale Baptist Church|FL,Broward,26.105,-80.186,c
+West Lauderdale County Fire Department|TN,Lauderdale,35.749,-89.638,
+West Lauderdale Elementary School|MS,Lauderdale,32.499,-88.847,s
+West Lauderdale High School|MS,Lauderdale,32.498,-88.847,s
+West Lauderdale Junior High School|MS,Lauderdale,32.498,-88.847,s
+West Laurel Avenue Park|CO,Jefferson,39.578,-105.081,p
+West Laurel Baptist Church|MS,Jones,31.694,-89.145,c
+West Laurel Church of God|MS,Jones,31.713,-89.135,c
+West Laurel Heights Baptist Church|TX,Bexar,29.417,-98.583,c
+West Laurel Hill Cemetery|PA,Montgomery,40.015,-75.222,g
+West Laurel Industrial Park|KS,Montgomery,37.228,-95.734,
+West Laurel Park|MD,Prince George's,39.106,-76.891,p
+West Laurel School|DE,Sussex,38.556,-75.582,s
+West Laurel Shopping Center|CA,Monterey,36.697,-121.667,
+West Laurens Fire Department|NY,Otsego,42.530,-75.173,
+West Laurens High School|GA,Laurens,32.488,-82.947,s
+West Laurens Junior High School|GA,Laurens,32.489,-82.950,s
+West Lava Forest Camp|OR,Lane,44.247,-121.844,x
+West Lawn|VA,Charlottesville (city),38.035,-78.505,
+West Lawn Cemetery|IA,Carroll,42.065,-94.741,g;IA,Sioux,43.011,-96.066,g;IA,Webster,42.362,-94.068,g;IL,Jasper,38.992,-88.192,g;IL,Livingston,40.879,-88.279,g;IN,Wayne,39.914,-85.167,g;KY,Hopkins,37.414,-87.448,g;MO,Buchanan,39.588,-94.928,g;NC,Pasquotank,36.306,-76.254,g;NY,Broome,42.104,-75.952,g;OH,Ashtabula,41.536,-80.573,g;OH,Coshocton,40.260,-81.639,g;OH,Holmes,40.612,-81.701,g;OH,Stark,40.729,-81.096,g;OH,Tuscarawas,40.443,-81.709,g;OK,Okmulgee,35.441,-96.012,g;SD,Sanborn,43.896,-98.153,g;TN,Washington,36.336,-82.361,g;WI,Eau Claire,44.684,-91.134,g
+West Lawn Church|GA,Bibb,32.822,-83.685,c
+West Lawn Elementary School|NE,Hall,40.939,-98.360,s
+West Lawn Free Methodist Church|IL,Cook,41.776,-87.724,c
+West Lawn Memorial Cemetery|WI,Racine,42.722,-87.897,g
+West Lawn Memorial Gardens|KS,Shawnee,39.052,-95.815,g
+West Lawn Memorial Park|NC,Rowan,35.560,-80.592,g;OR,Lane,44.054,-123.176,g;TX,Castro,34.537,-102.362,g
+West Lawn Municipal Building|PA,Berks,40.328,-75.994,
+West Lawn Or Westlawn Cemetery|NE,Scotts Bluff,41.817,-103.685,g
+West Lawn Park|IL,Cook,41.773,-87.729,p;TX,Potter,35.196,-101.876,p
+West Lawn United Methodist Church|PA,Berks,40.328,-75.994,c
+West Lawrence Research Industrial Park|KS,Douglas,38.956,-95.309,
+West Layton Marshes|UT,Davis,41.042,-112.084,q
+West Leach Park|IA,Clay,43.136,-95.147,p
+West Lead|MI,Monroe,42.011,-83.199,b
+West Lead Cemetery|SD,Lawrence,44.348,-103.778,g
+West Leaf Lake|MN,Otter Tail,46.411,-95.491,l
+West Lebanon Baptist Church|NH,Grafton,43.645,-72.309,c
+West Lebanon Cemetery|IN,Warren,40.257,-87.378,g;PA,Indiana,40.601,-79.346,g
+West Lebanon Historic District|ME,York,43.382,-70.951,p
+West Lebanon Library|NH,Grafton,43.647,-72.311,
+West Lebanon Lutheran Cemetery|OH,Wayne,40.726,-81.665,g
+West Lebanon Plaza Shopping Center|NH,Grafton,43.634,-72.321,
+West Lebanon Station|PA,Indiana,40.585,-79.340,
+West Lebanon Town Marshal|IN,Warren,40.273,-87.386,
+West Lebanon Volunteer Fire Department|IN,Warren,40.273,-87.386,
+West Leck Windmill|TX,Winkler,31.908,-103.257,
+West Ledge|CT,Hartford,41.897,-72.874,m
+West Ledge Rehabilitation and Nursing Center|NY,Westchester,41.297,-73.891,
+West Lee Junior High School|NC,Lee,35.470,-79.219,s
+West Lee School|SC,Lee,34.163,-80.420,s
+West Leechburg Elementary School|PA,Armstrong,40.633,-79.620,s
+West Leechburg Reservoir Dam|PA,Carbon,40.852,-75.640,dx
+West Leechburg Volunteer Fire Station|PA,Westmoreland,40.634,-79.622,
+West Leechburg Water Authority Reservoir|PA,Westmoreland,40.640,-79.620,lx
+West Leeds Cemetery|ME,Androscoggin,44.294,-70.169,g
+West Leesville Elementary School|LA,Vernon,31.138,-93.280,s
+West Lehman Windmill|TX,Loving,31.823,-103.481,
+West Leipsic United Methodist Church|OH,Putnam,41.107,-84.002,c
+West Leisenring Volunteer Fire Department Station 41|PA,Fayette,39.955,-79.701,
+West Leisure Service Center|NV,Clark,36.194,-115.168,
+West Lenexa Seventh - Day Adventist Church|KS,Johnson,38.979,-94.871,c
+West Lenoir Baptist Church|NC,Caldwell,35.918,-81.560,c
+West Lenoir Elementary School|NC,Caldwell,35.910,-81.553,s
+West Lenox Cemetery|OH,Ashtabula,41.680,-80.780,g
+West Lenox Church|PA,Susquehanna,41.713,-75.704,c
+West Leonard Christian Church|MI,Kent,42.986,-85.695,c
+West Leonard School|MI,Kent,42.986,-85.702,s
+West Leroy Bible Church|MI,Calhoun,42.216,-85.286,c
+West Leroy Cemetery|MI,Calhoun,42.224,-85.282,g
+West Levant Church of God|ME,Penobscot,44.903,-69.011,c
+West Lexington Fire and Rescue Station 71|NC,Davidson,35.852,-80.279,
+West Leyden Cemetery|MA,Franklin,42.707,-72.656,g;NY,Lewis,43.477,-75.459,g
+West Leyden Elementary School|NY,Lewis,43.460,-75.466,s
+West Leyden Fire Department|NY,Lewis,43.459,-75.463,
+West Leyden High School|IL,Cook,41.927,-87.905,s
+West Liberty|IA,Muscatine,41.569,-91.261,
+West Liberty Airport|KY,Morgan,37.914,-83.252,a;TX,Liberty,30.057,-94.978,a
+West Liberty Branch Library|OH,Logan,40.254,-83.756,
+West Liberty Cemetery|IA,Mills,41.095,-95.754,g;IA,Poweshiek,41.574,-92.643,g;IL,Union,37.585,-89.125,g;KS,Bourbon,37.978,-94.657,g;KS,Chautauqua,37.279,-96.037,g;OK,Haskell,35.189,-95.419,g;PA,Allegheny,40.404,-80.023,g;PA,Butler,41.002,-80.059,g;WV,Ohio,40.168,-80.594,g
+West Liberty Christian Church|IA,Muscatine,41.578,-91.261,c;KY,Morgan,37.921,-83.258,c
+West Liberty Church|IA,Poweshiek,41.574,-92.643,c;IN,Fountain,40.026,-87.405,c;KS,McPherson,38.291,-97.852,c;MO,Putnam,40.487,-93.137,c;OK,Haskell,35.189,-95.419,c;VA,Patrick,36.756,-80.269,c
+West Liberty City Hall|IA,Muscatine,41.572,-91.264,
+West Liberty Country Club|IA,Muscatine,41.561,-91.276,
+West Liberty Elementary School|IA,Muscatine,41.576,-91.258,s;OH,Logan,40.254,-83.761,s;PA,Allegheny,40.403,-80.010,s;WV,Ohio,40.170,-80.598,s
+West Liberty Elementary School Library|PA,Allegheny,40.403,-80.010,
+West Liberty Fire Department|KY,Morgan,37.905,-83.274,;OH,Logan,40.254,-83.756,
+West Liberty High School|IA,Muscatine,41.578,-91.270,s;TX,Chambers,30.063,-94.800,s
+West Liberty Library|IA,Muscatine,41.572,-91.262,
+West Liberty Middle School|IA,Muscatine,41.575,-91.262,s
+West Liberty Police Department|IA,Muscatine,41.571,-91.264,;KY,Morgan,37.921,-83.260,;OH,Logan,40.254,-83.756,;WV,Ohio,40.170,-80.594,
+West Liberty Presbyterian Church|WV,Ohio,40.169,-80.593,c
+West Liberty School|CA,Butte,39.349,-121.725,s;IL,Clark,39.461,-87.881,sx;IL,Morgan,39.711,-90.093,sx;IL,Morgan,39.742,-90.328,sx;KS,Allen,37.951,-95.502,sx;KS,Bourbon,37.979,-94.641,s;MO,Douglas,36.928,-92.613,sx;MO,Howell,36.990,-92.059,s;MO,Lincoln,38.954,-90.822,sx;MO,Linn,39.983,-93.332,sx;MO,Putnam,40.486,-93.137,sx;OH,Morgan,39.567,-81.914,sx
+West Liberty School Number 1|IA,Mills,41.099,-95.739,s
+West Liberty School Number 2|IA,Mills,41.084,-95.743,s
+West Liberty School Number 3|IA,Mills,41.096,-95.766,s
+West Liberty Station|PA,Allegheny,40.398,-79.998,
+West Liberty United Methodist Church|IA,Muscatine,41.573,-91.263,c;KS,Bourbon,37.980,-94.640,c;MD,Baltimore,39.685,-76.597,c;MD,Howard,39.316,-76.929,c;OH,Logan,40.254,-83.758,c
+West Liberty University|WV,Ohio,40.162,-80.603,s
+West Liberty Volunteer Fire Department|IA,Muscatine,41.569,-91.262,;WV,Ohio,40.169,-80.591,
+West Liberty-Salem High School|OH,Champaign,40.217,-83.754,s
+West Library Station|PA,Allegheny,40.294,-80.029,
+West Lick School|MO,Audrain,39.303,-91.701,sx
+West Licking Joint Fire District Station 1 Headquarters|OH,Licking,40.006,-82.652,
+West Licking Joint Fire District Station 2|OH,Licking,39.960,-82.598,
+West Licking Joint Fire District Station 3|OH,Licking,39.988,-82.728,
+West Liebre Lookout|CA,Los Angeles,34.726,-118.702,
+West Light|OR,Clatsop,46.197,-123.724,
+West Lilac Bridge|CA,San Diego,33.301,-117.153,r
+West Lima Stock Farm|WI,Richland,43.542,-90.528,
+West Limb Mine|MT,Beaverhead,45.675,-112.777,n
+West Lime Hills|NM,Luna,31.898,-107.789,m
+West Limestone School|AL,Limestone,34.939,-87.124,s
+West Limestone Volunteer Fire Department|AL,Limestone,34.929,-87.118,
+West Lincoln|NE,Lancaster,40.838,-96.738,
+West Lincoln Attendance Center|MS,Lincoln,31.492,-90.569,s
+West Lincoln County Emergency Medical Services|KY,Lincoln,37.520,-84.814,
+West Lincoln Elementary School|NE,Lancaster,40.838,-96.730,s
+West Lincoln Junior High School|NC,Lincoln,35.488,-81.398,s
+West Lincoln Park|NE,Lancaster,40.838,-96.723,p
+West Lincoln Rescue Squad|NC,Lincoln,35.502,-81.431,
+West Lincoln School|IL,Greene,39.241,-90.579,sx;WI,Trempealeau,44.353,-91.371,sx
+West Lincoln Trail|AZ,Navajo,34.312,-110.511,t;AZ,Navajo,34.323,-110.495,t
+West Lincoln-Broadwell Elementary School|IL,Logan,40.157,-89.405,s
+West Lincolnton Church|NC,Lincoln,35.479,-81.281,c
+West Lincolnton School|NC,Lincoln,35.485,-81.390,s
+West Lincolnway Park|NE,Buffalo,40.697,-99.123,p
+West Lindsey Reservoir|MT,Carter,45.555,-104.095,l
+West Lindsey Reservoir Dam|MT,Carter,45.555,-104.097,d
+West Lindsey Shopping Center|OK,Cleveland,35.207,-97.469,
+West Line|AR,Sevier,34.016,-94.472,
+West Line Camp|TX,Reagan,31.307,-101.368,
+West Line Cemetery|AR,Sevier,34.012,-94.467,g
+West Line School|MO,Cass,38.631,-94.585,sx
+West Line Trap Windmill|TX,Reagan,31.295,-101.373,
+West Linn Cemetery|IA,Dallas,41.658,-94.249,g
+West Linn City Hall|OR,Clackamas,45.363,-122.647,
+West Linn High School|OR,Clackamas,45.363,-122.615,s
+West Linn Lutheran Church|OR,Clackamas,45.377,-122.634,c
+West Linn Municipal Court|OR,Clackamas,45.363,-122.647,
+West Linn Police Department|OR,Clackamas,45.360,-122.611,
+West Linn Public Library|OR,Clackamas,45.368,-122.614,
+West Linn Public Works|OR,Clackamas,45.357,-122.630,
+West Lisbon Lutheran Cemetery|IL,Kendall,41.477,-88.535,g
+West Lisbon Lutheran Church|IL,Kendall,41.476,-88.528,c
+West Little Owyhee Wild and Scenic River|OR,Malheur,42.208,-117.254,p
+West Littleton Cemetery|NH,Grafton,44.332,-71.920,g
+West Living Center|MI,Ottawa,42.918,-85.887,
+West Locke Church|MI,Ingham,42.744,-84.264,c
+West Lode|CO,Montrose,38.365,-108.754,n
+West Lodi Cemetery|NY,Seneca,42.613,-76.849,g
+West Log House|TX,Newton,30.554,-93.752,
+West Logan Baptist Church|WV,Logan,37.868,-81.986,c
+West Logan Elementary School|OH,Hocking,39.538,-82.429,s
+West Logan Police Department|WV,Logan,37.867,-81.986,
+West Logan Public School|WV,Logan,37.870,-81.987,sx
+West Londo Lake|MI,Iosco,44.354,-83.878,l
+West London Church|KY,Laurel,37.120,-84.110,c
+West Lone Pine Mine|MT,Beaverhead,45.700,-112.898,n
+West Long Branch Emergency Medical Services|NJ,Monmouth,40.287,-74.024,
+West Long Branch Fire Department Borough Chemical and Truck Company 1|NJ,Monmouth,40.283,-74.019,
+West Long Branch Fire Department West Long Branch Fire Company 1|NJ,Monmouth,40.300,-74.011,
+West Long Branch Police Department|NJ,Monmouth,40.300,-74.015,
+West Long Hill|CT,Middlesex,41.534,-72.672,m
+West Long Hollow Tank|AZ,Navajo,34.428,-110.445,l
+West Long Lake|MI,Branch,41.950,-85.049,l
+West Longfellow School|IN,Delaware,40.204,-85.374,s
+West Lonsdale Baptist Church|TN,Knox,35.973,-83.970,c
+West Look Cemetery|VT,Orleans,44.688,-72.191,g
+West Loop Church|PA,Blair,40.390,-78.334,c
+West Loop Horse Trail|NC,Harnett,35.487,-78.909,t
+West Loop Shopping Center|KS,Riley,39.191,-96.610,
+West Loraleno Windmill|TX,Starr,26.607,-98.478,
+West Los Angeles Baptist High School|CA,Los Angeles,34.042,-118.455,s
+West Los Angeles Buddhist Church|CA,Los Angeles,34.040,-118.445,c
+West Los Angeles Christian Center|CA,Los Angeles,34.019,-118.405,c
+West Los Angeles Church of Christ|CA,Los Angeles,34.033,-118.323,c
+West Los Angeles College|CA,Los Angeles,34.004,-118.387,s
+West Los Angeles Holiness Church|CA,Los Angeles,34.044,-118.450,c
+West Los Angeles Regional Branch Los Angeles Public Library|CA,Los Angeles,34.046,-118.450,
+West Lost Lake|CO,Garfield,40.074,-107.238,l;MI,Otsego,45.192,-84.411,l;MN,Otter Tail,46.386,-95.880,l
+West Lost Valley Tank|TX,Hudspeth,31.892,-105.760,l
+West Lot|RI,Providence,41.800,-71.658,g
+West Lot 1|TX,Harris,29.716,-95.406,
+West Lot 2|TX,Harris,29.718,-95.407,
+West Lot 3|TX,Harris,29.717,-95.408,
+West Lot 4|TX,Harris,29.715,-95.407,
+West Lot 5|TX,Harris,29.714,-95.408,
+West Louisiana Experimental Station|LA,Vernon,30.948,-93.277,
+West Low Gap|CA,Trinity,40.210,-123.073,w
+West Low Gap Trailhead|CA,Trinity,40.187,-123.034,
+West Low Gap Trailhead Parking|CA,Trinity,40.187,-123.034,
+West Lowndes Elementary School|MS,Lowndes,33.468,-88.494,s
+West Lowville Rural Cemetery|NY,Lewis,43.805,-75.557,g
+West Lubec Split Hill Cemetery|ME,Washington,44.826,-67.046,g
+West Lumberton Elementary School|NC,Robeson,34.623,-79.034,s
+West Lunenburg School|VT,Essex,44.465,-71.736,s
+West Luray Elementary School|VA,Page,38.663,-78.476,s
+West Luther Valley Church|WI,Rock,42.607,-89.326,c
+West Lutheran Cemetery|KS,Jewell,39.785,-98.269,g;MN,Faribault,43.841,-94.044,g
+West Lutheran High School|MN,Hennepin,45.018,-93.463,s
+West Lutherville Park|MD,Baltimore,39.430,-76.628,p
+West Lykens Valley Cemetery|PA,Dauphin,40.589,-76.879,g
+West Lynchburg Baptist Church|VA,Lynchburg (city),37.397,-79.171,c
+West Lynn School|IL,Perry,38.141,-89.181,sx
+West Lynn Station|MA,Essex,42.460,-70.952,x
+West Lyon Elementary School|IA,Lyon,43.392,-96.430,s
+West Lyon High School|IA,Lyon,43.391,-96.430,s
+West Lyon Junior High School|IA,Lyon,43.392,-96.430,s
+West Lyons Cemetery|MN,Wadena,46.571,-94.886,g
+Westlake Alternative School|TX,Travis,30.276,-97.815,s
+Westlake Ambulance Service|LA,Calcasieu,30.242,-93.255,
+Westlake Assembly of God Church|LA,Calcasieu,30.242,-93.256,c
+Westlake Branch Daly City Public Library|CA,San Mateo,37.697,-122.484,
+Westlake Branch Library|LA,Calcasieu,30.257,-93.258,
+Westlake Butte|CA,Modoc,41.434,-120.954,m
+Westlake Cemetery|WV,Fayette,38.137,-81.098,g
+Westlake Center|WA,King,47.613,-122.338,
+Westlake Christian Church|OH,Cuyahoga,41.463,-81.906,c
+Westlake Church|MS,Tunica,34.480,-90.454,c
+Westlake Church of Christ|IN,Marion,39.773,-86.271,c
+Westlake Church of God|LA,Calcasieu,30.263,-93.246,c
+Westlake City Hall|OH,Cuyahoga,41.460,-81.922,
+Westlake City Park|OR,Clackamas,45.425,-122.728,p
+Westlake Community Volunteer Fire Department|TX,Liberty,29.946,-94.843,
+Westlake Corporate Park|FL,Hillsborough,28.033,-82.538,
+Westlake County Park|OR,Lane,43.885,-124.114,p
+Westlake Department of Public Safety|TX,Tarrant,32.978,-97.206,
+Westlake Elementary School|CA,San Mateo,37.705,-122.479,s;CA,Santa Cruz,36.979,-122.049,s;CA,Ventura,34.144,-118.851,s;CA,Ventura,34.169,-118.828,s;IN,Marion,39.771,-86.276,s;OH,Clark,39.946,-84.037,s
+Westlake Farms Airport|CA,Kings,36.121,-119.892,a
+Westlake Fire Department - Station 1|OH,Cuyahoga,41.443,-81.948,
+Westlake Fire Department - Station 2|OH,Cuyahoga,41.457,-81.904,
+Westlake Golf Course|IL,Jersey,39.129,-90.342,;TX,Lubbock,33.565,-101.958,
+Westlake Golf and Country Club|VA,Franklin,37.133,-79.719,
+Westlake Gun Club|CA,Kern,35.759,-119.533,x
+Westlake Hall|IL,Peoria,40.697,-89.617,
+Westlake High School|CA,Ventura,34.162,-118.816,s;GA,Fulton,33.691,-84.579,s;LA,Calcasieu,30.261,-93.264,s;MD,Charles,38.622,-76.967,s;NY,Westchester,41.111,-73.767,s;OH,Cuyahoga,41.461,-81.928,s;TX,Travis,30.276,-97.816,s
+Westlake Hospital|IL,Cook,41.893,-87.849,h
+Westlake Island|OR,Malheur,44.245,-117.076,i
+Westlake Lake|CA,Los Angeles,34.140,-118.829,l
+Westlake Manor Park|OH,Summit,41.109,-81.574,p
+Westlake Marina|WA,King,47.637,-122.339,
+Westlake Medical Center|CA,Los Angeles,34.146,-118.821,hx
+Westlake Medical Center Heliport|CA,Los Angeles,34.142,-118.818,a
+Westlake Middle School|CA,Alameda,37.814,-122.261,s;CO,Broomfield,39.941,-105.019,s;PA,Erie,42.090,-80.184,s
+Westlake Mine|AZ,Gila,33.301,-110.859,n
+Westlake Municipal Building|LA,Calcasieu,30.242,-93.256,
+Westlake Park|CA,San Mateo,37.704,-122.484,p;CA,Santa Cruz,36.977,-122.046,p;CO,Broomfield,39.940,-105.021,p;IL,DuPage,41.946,-88.067,p;MT,Gallatin,45.689,-111.042,p;TX,Ector,31.858,-102.513,p
+Westlake Plaza Shopping Center|CA,Ventura,34.153,-118.826,;IL,DuPage,41.939,-88.082,
+Westlake Police Department|LA,Calcasieu,30.241,-93.256,;LA,Calcasieu,30.253,-93.262,;OH,Cuyahoga,41.461,-81.923,
+Westlake Presbyterian Church|MI,Calhoun,42.294,-85.228,c;OK,Oklahoma,35.497,-97.638,c
+Westlake Recreation Center|LA,Calcasieu,30.248,-93.260,p
+Westlake Reservoir 1073 Dam|CA,Los Angeles,34.132,-118.836,d
+Westlake Resort Boat Ramp|OR,Lane,43.885,-124.114,
+Westlake Revival Center|LA,Calcasieu,30.240,-93.250,c
+Westlake School|AR,Perry,34.933,-93.160,sx;MI,Calhoun,42.288,-85.229,s;NJ,Union,40.626,-74.338,s
+Westlake Seventh-day Adventist School|CA,Lake,39.121,-122.904,s
+Westlake Shopping Center|CA,San Mateo,37.700,-122.483,;IL,Peoria,40.741,-89.634,
+Westlake Stadium|TX,Travis,30.278,-97.814,p
+Westlake Town Hall|TX,Tarrant,32.983,-97.176,
+Westlake United Methodist Church|LA,Calcasieu,30.242,-93.255,c;OH,Cuyahoga,41.447,-81.929,c;TX,Travis,30.297,-97.822,c
+Westlake Village Golf Course|CA,Los Angeles,34.150,-118.814,
+Westlake Village Park|CO,Broomfield,39.932,-105.025,p
+Westlake Volunteer Fire Department|LA,Calcasieu,30.262,-93.267,;TX,Harris,29.801,-95.716,
+Westlake Waterhole|OR,Crook,43.888,-119.941,l
+Westlake Yachting Club|OH,Cuyahoga,41.484,-81.833,
+Westlakes Community Center|VA,Fairfax,39.037,-77.399,
+Westlakes Shopping Center|TX,Bexar,29.418,-98.649,
+Westland|OR,Umatilla,45.802,-119.373,x
+Westland Cemetery|ND,Rolette,48.711,-99.843,g;OH,Logan,40.292,-83.657,g;OH,Morgan,39.543,-81.908,g;PA,Washington,40.027,-79.969,g
+Westland Charter School|AZ,Maricopa,33.496,-112.203,s
+Westland Christian Academy|MI,Wayne,42.296,-83.376,s
+Westland Church|OH,Logan,40.291,-83.657,c
+Westland City Hall|MI,Wayne,42.322,-83.401,
+Westland College|CA,Fresno,36.838,-119.719,s
+Westland Crossings Shopping Center|MI,Wayne,42.342,-83.383,
+Westland Dam|OR,Umatilla,45.729,-119.193,d
+Westland Elementary School|UT,Salt Lake,40.620,-111.964,s
+Westland Fair Shopping Center|NV,Clark,36.157,-115.201,
+Westland Fire Department Station 1 Headquarters|MI,Wayne,42.341,-83.395,
+Westland Fire Department Station 2|MI,Wayne,42.346,-83.351,
+Westland Fire Department Station 3|MI,Wayne,42.275,-83.324,
+Westland Fire Department Station 4|MI,Wayne,42.295,-83.406,
+Westland Fire Department Station 5|MI,Wayne,42.296,-83.356,
+Westland Fire Prevention Division|MI,Wayne,42.317,-83.407,
+Westland Friends Church|IN,Hancock,39.743,-85.672,c
+Westland Gate House|NY,Westchester,40.935,-73.844,
+Westland Heights Baptist Church|TX,Tarrant,32.726,-97.491,c
+Westland High School|OH,Franklin,39.948,-83.150,s
+Westland Hill|MT,McCone,47.859,-106.182,m
+Westland Hills Park|NY,Albany,42.682,-73.797,p
+Westland Library|MI,Wayne,42.333,-83.390,
+Westland Mall|FL,Miami-Dade,25.799,-80.372,;FL,Miami-Dade,25.869,-80.318,;IA,Des Moines,40.821,-91.170,;NV,Clark,36.158,-115.207,
+Westland Mall Shopping Center|KY,Jefferson,38.123,-85.856,;KY,Jefferson,38.126,-85.855,x;OH,Franklin,39.951,-83.116,
+Westland Marina|FL,Brevard,28.620,-80.809,u
+Westland Middle School|MD,Montgomery,38.958,-77.110,s;MD,Montgomery,38.960,-77.109,s;OR,Benton,44.553,-123.288,sx
+Westland Mine|NM,Bernalillo,35.043,-106.714,n
+Westland Municipal Golf Course|MI,Wayne,42.306,-83.354,
+Westland Park|MI,Eaton,42.686,-84.646,p
+Westland Pit|NM,Bernalillo,35.050,-106.534,n
+Westland Plaza|CO,Jefferson,39.742,-105.124,;FL,Miami-Dade,25.871,-80.316,
+Westland Plaza Shopping Center|AL,Madison,34.721,-86.618,;MS,Hinds,32.307,-90.231,;WV,Cabell,38.409,-82.479,
+Westland Police Department|MI,Wayne,42.324,-83.403,
+Westland Promenade Shopping Center|FL,Miami-Dade,25.855,-80.319,
+Westland Rest Area|MI,Wayne,42.301,-83.442,
+Westland School|CA,Los Angeles,34.129,-118.486,s;MI,Wayne,42.419,-83.313,s;OH,Guernsey,39.959,-81.680,s;PA,Washington,40.281,-80.277,s;WI,Taylor,45.076,-90.862,sx
+Westland Shopping Center|LA,Jefferson,30.002,-90.239,;MS,Clay,33.606,-88.658,;NC,Rowan,35.662,-80.501,;VA,Henrico,37.627,-77.533,
+Westland Square Shopping Center|OH,Franklin,39.953,-83.131,
+Westland Town Center|CO,Jefferson,39.742,-105.117,
+Westlands Elementary School|MA,Middlesex,42.612,-71.341,s
+Westlane Junior High School|IN,Marion,39.885,-86.182,s
+Westlane Shopping Center|IN,Marion,39.867,-86.208,
+Westlaw Cemetery|KS,Wyandotte,39.111,-94.675,g
+Westlawn - Hillcrest Memorial Park|NE,Douglas,41.235,-95.999,g
+Westlawn Baptist Church|AL,Madison,34.715,-86.624,c;AL,Mobile,30.681,-88.103,c;MS,Pearl River,30.506,-89.711,c;OK,Oklahoma,35.467,-97.556,c;TX,Bexar,29.428,-98.558,c
+Westlawn Building|IA,Johnson,41.663,-91.543,
+Westlawn Cemetery|IN,Adams,40.592,-84.972,g;IN,Miami,40.864,-86.085,g;IN,St. Joseph,41.535,-86.441,g;IN,Sullivan,39.245,-87.391,g;MA,Berkshire,42.714,-73.213,;MA,Middlesex,42.542,-71.498,g;MA,Middlesex,42.571,-71.467,g;MA,Middlesex,42.618,-71.312,g;MI,Alcona,44.656,-83.312,g;MI,Lapeer,43.229,-83.224,g;MI,Wayne,42.286,-83.351,g;NH,Hillsborough,43.023,-71.612,g;OH,Portage,41.096,-81.380,g;OH,Portage,41.310,-81.248,g;OH,Stark,40.807,-81.395,g;OH,Wayne,40.697,-81.703,g;PA,Warren,41.944,-79.586,g;TX,Val Verde,29.362,-100.919,g
+Westlawn Cemetery and Mausoleum|IL,Cook,41.958,-87.827,g
+Westlawn Church of Christ|MI,Isabella,43.523,-84.699,c
+Westlawn Church of God|AL,Madison,34.716,-86.624,c
+Westlawn Congregational Church|TX,Bexar,29.428,-98.566,c
+Westlawn Court Church of Christ|TN,Davidson,36.139,-86.837,c
+Westlawn Elementary School|AL,Mobile,30.679,-88.118,s;AL,Morgan,34.611,-87.007,s;TX,Galveston,29.370,-94.992,s;VA,Fairfax,38.862,-77.183,s;WI,Ozaukee,43.287,-87.991,s
+Westlawn Gospel Chapel|IL,Cook,41.853,-87.712,c
+Westlawn Institute of Marine Technology|ME,Washington,44.907,-67.012,s
+Westlawn Intermediate School|TX,Bowie,33.436,-94.086,s
+Westlawn Junior High School|TX,Bowie,33.437,-94.085,s
+Westlawn Memorial Cemetery|GA,Walton,33.839,-83.731,g;LA,Jefferson,29.903,-90.041,g;NE,Hall,40.903,-98.390,g
+Westlawn Memorial Gardens|FL,Broward,26.092,-80.228,g
+Westlawn Memorial Park|TX,Hutchinson,35.631,-101.516,g
+Westlawn Middle School|AL,Madison,34.715,-86.625,s;AL,Tuscaloosa,33.187,-87.578,s
+Westlawn Missionary Baptist Church|TX,Bowie,33.436,-94.088,c
+Westlawn Park|TX,Galveston,29.368,-94.989,p
+Westlawn Playground|WI,Milwaukee,43.118,-87.990,p
+Westlawn Presbyterian Church|IA,Woodbury,42.500,-96.442,c
+Westlawn School of Safe Driving|IL,Cook,41.750,-87.720,s
+Westlawn Shopping Center|VA,Falls Church (city),38.869,-77.175,
+Westlawn South Cemetery|LA,Jefferson,29.896,-90.039,g
+Westlawn United Methodist Church|TX,Bexar,29.431,-98.557,c
+Westlea Park|IN,Grant,40.571,-85.687,p
+Westledge Elementary School|CT,Hartford,41.879,-72.865,s
+Westler Lake|IN,LaGrange,41.541,-85.403,l
+Westley Cemetery|AR,St. Francis,34.961,-90.920,g;ND,Griggs,47.370,-98.075,g;OH,Allen,40.801,-84.129,g
+Westlight Church|GA,Camden,30.939,-81.767,c
+Westline State Wildlife Management Area|MN,Redwood,44.420,-95.475,p
+Westling Dam|MT,Park,46.130,-110.531,d
+Westlink Christian Church|KS,Sedgwick,37.720,-97.465,c
+Westlink Church of Christ|KS,Sedgwick,37.693,-97.459,c
+Westlink Regular Baptist Church|KS,Sedgwick,37.695,-97.449,c
+Westlink Shopping Center|KS,Sedgwick,37.693,-97.446,
+Westlog Airstrip|OR,Coos,43.325,-124.201,ax
+Westlund Ranch|NV,Elko,40.720,-115.460,
+Westly Chapel|PA,Tioga,41.993,-77.312,c

@@ -1,0 +1,49 @@
+H C Barnes Nature Center|CT,Hartford,41.716,-72.939,
+H C Bergard Elementary School|PA,Lancaster,40.159,-76.397,s
+H C Brown Number 1 Dam|MT,Big Horn,45.187,-107.284,d
+H C Calhoun Dam|SD,Hughes,44.278,-99.897,d
+H C Carleston Elementary School|TX,Brazoria,29.553,-95.315,s
+H C Crittenden Middle School|NY,Westchester,41.127,-73.706,s
+H C Dam|WY,Natrona,42.618,-106.664,d
+H C Davis Elementary|MT,Glacier,48.634,-112.330,s
+H C Farmer Dam|AL,Mobile,30.494,-88.327,d
+H C Fisher Fishing Lake Number Three Dam|WV,Jackson,38.732,-81.710,d
+H C Henry Marina|WA,King,47.627,-122.335,
+H C Hofheimer II Library|VA,Virginia Beach (city),36.868,-76.188,
+H C Hudson Lake Dam|MS,Forrest,31.285,-89.300,d
+H C Jenkins Pond Dam|MS,Kemper,32.675,-88.725,d
+H C Reservoir|WY,Natrona,42.618,-106.664,l
+H C Seymore East Dam|SD,Dewey,45.102,-101.477,d
+H C Spinks Company Lake|TN,Henry,36.248,-88.400,l
+H C Spinks Company Lake Dam|TN,Henry,36.248,-88.400,d
+H C Storm Elementary School|IL,Kane,41.854,-88.323,s
+H C Umburn|TX,Dimmit,28.454,-99.920,
+H C Watkins Memorial Hospital|MS,Clarke,32.031,-88.726,h
+H C Williams Senior High School|NY,St. Lawrence,44.607,-75.169,s
+H Carroll Brooke Park|PA,Montgomery,40.107,-75.168,p
+H Chamberlin Dam|SD,Dewey,45.457,-100.399,d
+H Connell Ranch|NE,McPherson,41.715,-101.061,
+H Coombs Ranch|OR,Grant,44.438,-118.647,;OR,Grant,44.446,-118.778,
+H Cox Ranch|NE,Cherry,42.251,-101.354,
+H and C RV Park|MT,Lewis and Clark,46.756,-111.888,
+HCA Houston Healthcare Clear Lake|TX,Harris,29.541,-95.127,h
+HCA Houston Healthcare Kingwood|TX,Montgomery,30.050,-95.255,h
+HCA Houston Healthcare Tomball Hospital|TX,Harris,30.087,-95.624,h
+HCA Houston Healthcare West Hospital|TX,Harris,29.729,-95.594,h
+HCA Parkway Medical Center Heliport|GA,Douglas,33.778,-84.610,a
+HCA-L W Blake Hospital Heliport|FL,Manatee,27.483,-82.523,a
+HCA-New Port Richey Hospital Heliport|FL,Pasco,28.235,-82.718,a
+HCA-Raulerson Hospital Heliport|FL,Okeechobee,27.266,-80.830,a
+HCD Vickers Field|NJ,Salem,39.568,-75.085,ax
+HCHP Hospital|MA,Middlesex,42.345,-71.102,h;MA,Middlesex,42.375,-71.106,h
+HCMC Emergency Medical Services|MN,Hennepin,44.906,-93.462,;MN,Hennepin,44.972,-93.262,
+HCMC Emergency Medical Services Eden Prairie|MN,Hennepin,44.870,-93.486,
+HCMC Emergency Medical Services Hopkins|MN,Hennepin,44.919,-93.418,
+HCMC Emergency Medical Services Minnetonka|MN,Hennepin,44.940,-93.464,
+HCMC Emergency Medical Services Station 15|MN,Hennepin,45.017,-93.237,
+HCMC Emergency Medical Services Station 21|MN,Hennepin,44.934,-93.225,
+HCMC Emergency Medical Services Station 22|MN,Hennepin,44.948,-93.320,
+HCMC Emergency Medical Services Station 27|MN,Hennepin,44.905,-93.279,
+HCMC Emergency Medical Services Station 8|MN,Hennepin,44.855,-93.465,
+HCMC Medical Specialties Center|MN,Hennepin,44.971,-93.260,h
+Hcph Heliport|IA,Hamilton,42.459,-93.824,a

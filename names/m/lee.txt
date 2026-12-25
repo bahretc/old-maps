@@ -1,0 +1,878 @@
+Lee|KS,Jefferson,39.352,-95.188,x;ND,Nelson,47.687,-98.123,x;NM,McKinley,35.340,-107.681,
+Lee - Davis High School|VA,Hanover,37.613,-77.341,s
+Lee - Fendall House Museum|VA,Alexandria (city),38.809,-77.046,
+Lee - Jackson Elementary School|VA,Mathews,37.435,-76.328,s
+Lee - Jackson House|VA,Lexington (city),37.787,-79.444,
+Lee - Nash Burying Ground|GA,Gwinnett,33.872,-84.086,g
+Lee A Tolbert Community Academy|MO,Jackson,39.064,-94.568,s
+Lee Academy|AR,Lee,34.789,-90.794,s;ME,Penobscot,45.361,-68.287,s;TN,Jefferson,35.966,-83.451,sx
+Lee Acres Church of Christ|MS,Lee,34.240,-88.729,c
+Lee Acres United Methodist Church|MS,Lee,34.238,-88.723,c
+Lee Adkins Place|OR,Klamath,42.484,-121.032,
+Lee Airport|MD,Anne Arundel,38.942,-76.568,a;NY,Niagara,43.152,-78.666,ax;SD,Kingsbury,44.218,-97.608,a
+Lee Alley Cemetery|KY,Floyd,37.472,-82.636,g
+Lee Alley School|KY,Floyd,37.469,-82.635,s
+Lee Ambulance Service|MA,Berkshire,42.308,-73.251,
+Lee Anderson Dam|AL,Washington,31.468,-88.157,d;SD,Lyman,43.913,-99.907,d
+Lee Anderson Toll Bridge|TX,Houston,31.466,-95.090,rx
+Lee Antonello Elementary School|NV,Clark,36.268,-115.158,s
+Lee Ault Pumice Mine|NM,Sandoval,35.783,-106.501,n
+Lee Austin Park|MI,Ingham,42.580,-84.448,p
+Lee Avenue Baptist Church|TX,Tarrant,32.803,-97.357,c
+Lee Avenue School|NY,Nassau,40.759,-73.517,s
+Lee Avenue United Methodist Church|OH,Franklin,39.993,-82.964,c
+Lee Baptist Church|ME,Penobscot,45.361,-68.286,c
+Lee Barracks|NY,Orange,41.389,-73.957,
+Lee Baysden Pond|NC,Onslow,34.831,-77.668,l
+Lee Bell Park|CA,Solano,38.257,-122.040,p
+Lee Bell School|WV,Randolph,38.664,-79.981,sx
+Lee Biology Building|NC,Durham,35.974,-78.901,
+Lee Bottom Airport|IN,Jefferson,38.632,-85.443,a
+Lee Boulevard Baptist Church|FL,Lee,26.617,-81.679,c
+Lee Boulevard Shopping Center|FL,Lee,26.593,-81.743,;OK,Comanche,34.595,-98.408,
+Lee Boyer Ranch|NE,Hooker,42.033,-101.120,
+Lee Branch Library|GA,Dougherty,31.566,-84.168,
+Lee Bridge|AL,Randolph,33.438,-85.611,r;GA,Lowndes,30.859,-83.024,rx;NC,Johnston,35.390,-78.420,r
+Lee Britten Lake|AR,Independence,35.832,-91.534,l
+Lee Britten Lake Dam|AR,Independence,35.833,-91.533,d
+Lee Brown Ranch|CA,Del Norte,41.983,-123.963,x
+Lee Buckner School|TN,Williamson,35.747,-86.860,s
+Lee Building|MD,Prince George's,38.985,-76.940,
+Lee Burial Plot|IA,Des Moines,40.782,-91.270,g
+Lee Burneson Middle School|OH,Cuyahoga,41.456,-81.923,s
+Lee Burrows Dike Mine|SD,Custer,43.748,-103.525,n
+Lee Butte|AZ,Coconino,34.834,-111.537,m
+Lee Butte Tank|AZ,Coconino,34.834,-111.541,l
+Lee C Fine Memorial Airport|MO,Miller,38.100,-92.549,a
+Lee C Mine|CO,San Miguel,38.008,-108.978,n
+Lee Cabin|AZ,Greenlee,33.569,-109.178,
+Lee Calhoon 1 Dam|SD,Tripp,43.650,-99.972,d
+Lee Calhoon 2 Dam|SD,Tripp,43.665,-99.984,d
+Lee Callaway Bridge|AL,Baldwin,30.241,-87.738,r
+Lee Camp|CA,Plumas,40.419,-121.327,;CA,Tehama,40.091,-121.883,;IN,Shelby,39.541,-85.860,p
+Lee Canyon RV Camp|NV,Clark,36.309,-115.677,
+Lee Canyon Ski Area|NV,Clark,36.304,-115.680,
+Lee Cemetery|AL,Conecuh,31.540,-87.131,g;AL,Dale,31.392,-85.590,g;AL,Etowah,34.014,-86.169,g;AL,Lawrence,34.730,-87.360,g;AL,Lowndes,32.061,-86.681,g;AL,Madison,34.567,-86.517,g;AL,Sumter,32.675,-88.088,g;AR,Benton,36.478,-94.524,g;AR,Clark,34.101,-93.194,g;AR,Dallas,34.059,-92.375,g;AR,Jefferson,34.151,-92.223,g;AR,Johnson,35.485,-93.460,g;AR,Lincoln,34.065,-91.521,g;AR,Pike,34.146,-93.482,g;AR,Saline,34.581,-92.572,g;AR,Yell,34.746,-93.476,g;CO,Washington,39.881,-103.087,g;FL,Clay,29.857,-82.018,g;GA,Bulloch,32.470,-81.687,g;GA,Bulloch,32.581,-81.818,g;GA,Charlton,30.831,-82.332,g;GA,Screven,32.776,-81.474,g;GA,Wilkinson,32.840,-83.331,g;IA,Shelby,41.556,-95.297,g;IL,Brown,39.969,-90.908,g;IL,Cass,39.975,-90.348,g;IL,Fayette,38.832,-89.059,g;IL,Jackson,37.812,-89.513,g;IL,Perry,38.091,-89.231,g;IL,Wayne,38.524,-88.637,g;IN,Grant,40.638,-85.547,g;KY,Bell,36.681,-83.842,g;KY,Bullitt,37.885,-85.745,g;KY,Bullitt,37.897,-85.810,g;KY,Butler,37.093,-86.703,g;KY,Green,37.161,-85.559,g;KY,Knox,36.862,-84.058,g;KY,Logan,36.795,-87.055,g;KY,Muhlenberg,37.183,-87.224,g;KY,Pulaski,37.078,-84.761,g;KY,Rowan,38.192,-83.429,g;LA,Calcasieu,30.233,-93.640,g;LA,East Feliciana,30.906,-91.050,g;LA,Natchitoches,31.711,-93.038,g;LA,St. Helena,30.957,-90.736,g;LA,St. Tammany,30.633,-90.232,g;LA,Tangipahoa,30.736,-90.402,g;MA,Worcester,42.404,-72.131,g;ME,Piscataquis,45.200,-69.187,g;ME,Sagadahoc,43.855,-69.800,g;MI,Macomb,42.767,-82.916,g;MI,Sanilac,43.392,-82.649,g;MO,Greene,37.126,-93.194,g;MO,Johnson,38.764,-93.622,g;MO,Mississippi,36.706,-89.219,g;MO,Mississippi,36.895,-89.317,g;MO,New Madrid,36.643,-89.579,g;MO,Pettis,38.756,-93.084,g;MS,Clay,33.568,-88.511,g;MS,Franklin,31.486,-90.782,g;MS,George,30.823,-88.504,g;MS,Jefferson,31.638,-91.134,g;MS,Jefferson Davis,31.700,-89.884,g;MS,Jefferson Davis,31.733,-89.787,g;MS,Lamar,31.222,-89.449,g;MS,Neshoba,32.927,-89.218,g;MS,Noxubee,33.023,-88.779,g;MS,Pearl River,30.816,-89.369,g;MS,Pearl River,30.851,-89.355,g;MS,Scott,32.573,-89.671,g;MS,Simpson,31.855,-90.035,g;MS,Stone,30.798,-89.329,g;MS,Stone,30.859,-89.334,g;MT,Rosebud,45.779,-106.542,g;NC,Avery,36.140,-81.933,g;NC,Beaufort,35.271,-76.857,g;NC,Bladen,34.601,-78.511,g;NC,Robeson,34.442,-79.063,g;NC,Sampson,35.237,-78.577,g;NH,Carroll,43.747,-71.381,g;NY,Cortland,42.751,-75.948,g;OH,Carroll,40.539,-81.031,g;OH,Columbiana,40.738,-80.814,g;OH,Crawford,40.929,-83.051,g;OH,Hancock,40.950,-83.514,g;OH,Hardin,40.623,-83.488,g;OK,Muskogee,35.683,-95.669,g;OK,Texas,36.835,-101.510,g;PA,Tioga,41.908,-77.368,g;SC,Florence,33.877,-79.648,g;SC,Marion,34.297,-79.392,g;SC,Spartanburg,34.882,-81.871,g;SC,Union,34.535,-81.611,g;TN,Bedford,35.516,-86.338,g;TN,Bledsoe,35.710,-85.047,g;TN,Bradley,35.108,-84.994,g;TN,Bradley,35.247,-84.949,g;TN,Claiborne,36.415,-83.391,g;TN,Franklin,35.066,-86.293,g;TN,Hardin,35.311,-88.195,g;TN,Lincoln,35.192,-86.812,g;TN,Marion,35.010,-85.531,g;TN,Marshall,35.682,-86.648,g;TN,Maury,35.472,-87.047,g;TN,Overton,36.232,-85.295,g;TN,Putnam,36.155,-85.382,g;TN,Robertson,36.420,-87.000,g;TN,Rutherford,35.718,-86.212,g;TN,Rutherford,35.946,-86.562,g;TN,Sumner,36.485,-86.632,g;TX,Bexar,29.616,-98.675,g;TX,Dallas,32.655,-96.556,g;TX,Fannin,33.591,-96.023,g;TX,Freestone,31.919,-96.208,g;TX,Hunt,33.350,-96.279,g;TX,Rusk,32.143,-94.957,g;TX,San Augustine,31.275,-94.319,g;TX,Walker,30.608,-95.727,g;TX,Wood,32.936,-95.305,g;VA,Craig,37.440,-80.129,g;VA,Russell,36.849,-82.353,g;VA,York,37.241,-76.564,g;VT,Addison,44.109,-72.998,g;VT,Windham,42.826,-72.652,g
+Lee Center Business Park|VA,Loudoun,39.082,-77.530,
+Lee Center Cemetery|MI,Calhoun,42.408,-84.879,g
+Lee Center Church|IA,Franklin,42.601,-93.330,c
+Lee Center Fire Department|NY,Oneida,43.303,-75.514,
+Lee Chambers Fire Department Station 2|AL,Lee,32.729,-85.234,
+Lee Chambers Fire Department Station 3|AL,Lee,32.670,-85.146,
+Lee Chambers Fire Department Station 4|AL,Lee,32.696,-85.141,
+Lee Chambers Fire Department Station 5|AL,Lee,32.711,-85.179,
+Lee Chapel|AL,Geneva,31.010,-85.633,c;AL,Jefferson,33.523,-86.970,c;AR,Ashley,33.090,-91.487,cx;AR,Lee,34.801,-90.918,cx;GA,Bacon,31.447,-82.448,c;GA,Catoosa,34.901,-85.028,c;KY,Clinton,36.646,-85.186,c;LA,Caddo,32.819,-93.845,c;LA,Grant,31.550,-92.713,cx;LA,St. Tammany,30.627,-90.238,c;MS,Madison,32.662,-89.868,c;MS,Pearl River,30.670,-89.702,c;MS,Wayne,31.640,-88.732,c;NC,Cleveland,35.487,-81.694,c;NC,Columbus,34.327,-78.397,c;NC,Lee,35.576,-79.083,c;NC,Nash,35.777,-78.236,c;OK,Bryan,33.996,-96.353,c;VA,Fairfax,38.756,-77.276,cx;VA,Lexington (city),37.787,-79.441,c
+Lee Chapel African Methodist Episcopal Church|AR,Pulaski,34.776,-92.273,c;AR,Union,33.203,-92.652,c;OH,Hamilton,39.134,-84.462,c;TN,Davidson,36.171,-86.807,c
+Lee Chapel African Methodist Episcopal Learning Center|TN,Davidson,36.171,-86.806,
+Lee Chapel Cemetery|NC,Cleveland,35.486,-81.694,g;VA,Fairfax,38.755,-77.276,g
+Lee Chapel Church|TN,Monroe,35.572,-84.433,c;TX,Dallas,32.760,-96.747,c
+Lee Church|AR,Benton,36.478,-94.525,cx;MS,Clay,33.640,-88.698,c;NY,Albany,42.716,-74.146,c;OK,Sequoyah,35.572,-94.548,c
+Lee Church of God in Christ Temple|IN,Marion,39.776,-86.170,c
+Lee Circle|LA,Orleans,29.943,-90.073,
+Lee City|WY,Park,44.663,-109.732,
+Lee City Holiness House of Prayer|KY,Harlan,37.738,-83.334,c
+Lee City Park|OR,Marion,44.928,-123.017,p
+Lee Civic Center|FL,Lee,26.723,-81.764,
+Lee Coffman Ranch|WY,Natrona,43.312,-107.091,
+Lee College|TX,Harris,29.732,-94.978,s;TX,Harris,29.733,-95.015,s
+Lee Commercial Groves|FL,Hillsborough,27.843,-82.338,
+Lee Community Volunteer Fire Department|FL,Madison,30.423,-83.300,
+Lee Congregational Church|NH,Strafford,43.124,-71.010,c
+Lee Copeman Dam|MN,Fillmore,43.783,-92.800,d
+Lee Correctional Institution|SC,Lee,34.199,-80.226,
+Lee Correctional Institution Infirmary|SC,Lee,34.198,-80.226,h
+Lee County 4-H Center|IL,Lee,41.757,-89.312,
+Lee County Airport|VA,Lee,36.657,-83.216,a
+Lee County Airport-Butters Field|SC,Lee,34.243,-80.236,a
+Lee County Alternative Learning Center|FL,Lee,26.661,-81.845,s
+Lee County Ambulance Service|KY,Lee,37.574,-83.710,
+Lee County Board of Education|KY,Lee,37.579,-83.709,
+Lee County Career and Technical Center|VA,Lee,36.731,-83.086,s
+Lee County Church|AR,Lee,34.731,-90.945,c
+Lee County Constable's Office Precinct 1|TX,Lee,30.181,-96.937,
+Lee County Constable's Office Precinct 2|TX,Lee,30.181,-96.937,
+Lee County Courthouse|AR,Lee,34.775,-90.757,;GA,Lee,31.730,-84.173,;IA,Lee,40.398,-91.384,;IA,Lee,40.632,-91.310,;IL,Lee,41.842,-89.481,;MS,Lee,34.259,-88.705,;SC,Lee,34.217,-80.249,;VA,Lee,36.689,-83.110,
+Lee County Elementary School|GA,Lee,31.733,-84.167,s
+Lee County Emergency Management Office|FL,Lee,26.630,-81.810,
+Lee County Emergency Medical Services|FL,Lee,26.426,-81.789,;FL,Lee,26.438,-82.078,;FL,Lee,26.458,-81.780,;FL,Lee,26.468,-81.823,;FL,Lee,26.498,-81.858,;FL,Lee,26.502,-81.963,;FL,Lee,26.510,-81.898,;FL,Lee,26.533,-82.089,;FL,Lee,26.544,-81.851,;FL,Lee,26.547,-81.799,;FL,Lee,26.555,-81.905,;FL,Lee,26.562,-81.956,;FL,Lee,26.566,-82.007,;FL,Lee,26.603,-81.786,;FL,Lee,26.606,-81.857,;FL,Lee,26.607,-81.939,;FL,Lee,26.610,-81.840,;FL,Lee,26.614,-82.120,;FL,Lee,26.628,-81.874,;FL,Lee,26.639,-81.942,;FL,Lee,26.641,-81.865,;FL,Lee,26.651,-81.989,;FL,Lee,26.658,-81.844,;FL,Lee,26.671,-81.910,;FL,Lee,26.683,-81.951,;FL,Lee,26.694,-82.144,;FL,Lee,26.717,-81.801,;FL,Lee,26.735,-81.909,;FL,Lee,26.750,-82.261,;IA,Lee,40.637,-91.564,;SC,Lee,34.228,-80.259,
+Lee County Emergency Medical Services Century Station|GA,Lee,31.675,-84.173,
+Lee County Emergency Medical Services Fort Madison|IA,Lee,40.626,-91.330,
+Lee County Emergency Medical Services Keokuk|IA,Lee,40.405,-91.391,
+Lee County Emergency Medical Services Redbone Station|GA,Lee,31.653,-84.096,
+Lee County Emergency Medical Services Station 1|FL,Lee,26.564,-81.871,
+Lee County Emergency Medical Services Station 13|FL,Lee,26.376,-81.807,
+Lee County Emergency Medical Services Station 26|FL,Lee,26.672,-81.802,
+Lee County Emergency Medical Services Station 37|FL,Lee,26.330,-81.817,
+Lee County Emergency Medical Services Station 6|FL,Lee,26.336,-81.737,
+Lee County Fairgrounds|IA,Lee,40.647,-91.560,
+Lee County Farm|IA,Lee,40.462,-91.451,;IL,Lee,41.777,-89.425,x;MS,Lee,34.351,-88.654,x
+Lee County Fiesta Village Wastewater Treatment Facility|FL,Lee,26.542,-81.904,
+Lee County Fire Department Station 1 Leesburg|GA,Lee,31.745,-84.161,
+Lee County Fire Department Station 2|GA,Lee,31.675,-84.173,
+Lee County Fire Department Station 2 - Lynchburg|SC,Lee,34.057,-80.066,
+Lee County Fire Department Station 3 Palmyra|GA,Lee,31.640,-84.251,
+Lee County Fire Department Station 4 Smithville|GA,Lee,31.875,-84.241,
+Lee County Fire Department Station 5 Redbone|GA,Lee,31.653,-84.096,
+Lee County Fire Department Station 6 Chokee 1|GA,Lee,31.787,-84.054,
+Lee County Fire Department Station 7 Chokee 2|GA,Lee,31.866,-84.071,
+Lee County Health Center|SC,Lee,34.217,-80.248,
+Lee County High School|AL,Lee,32.613,-85.482,sx;GA,Lee,31.732,-84.168,s
+Lee County International Raceway|AL,Lee,32.528,-85.109,
+Lee County Jail|FL,Lee,26.642,-81.871,;GA,Lee,31.764,-84.189,;TX,Lee,30.103,-96.970,
+Lee County Landfill|IL,Lee,41.733,-89.396,
+Lee County Library|MS,Lee,34.259,-88.712,
+Lee County Library System North Fort Myers Public Library|FL,Lee,26.688,-81.887,
+Lee County Memorial Hospital|AR,Lee,34.776,-90.775,h;SC,Lee,34.228,-80.259,h
+Lee County Museum|TX,Lee,30.179,-96.936,
+Lee County Ortiz Jail Facilities|FL,Lee,26.634,-81.809,
+Lee County Port Authority|FL,Lee,26.543,-81.754,
+Lee County Port Authority Fire Rescue - Station 92|FL,Lee,26.532,-81.748,
+Lee County Port Authority Page Field Fire Department|FL,Lee,26.591,-81.864,
+Lee County Port Authority Police Department|FL,Lee,26.543,-81.754,
+Lee County Port Authority Southwest Florida International Airport Police Department|FL,Lee,26.528,-81.755,
+Lee County Public Lake|AL,Lee,32.550,-85.315,l
+Lee County Public Lake Dam|AL,Lee,32.548,-85.308,d
+Lee County Public Library|SC,Lee,34.218,-80.248,
+Lee County Public Library System Pine Island Public Library|FL,Lee,26.616,-82.120,
+Lee County Public Library System Riverdale Branch Library|FL,Lee,26.710,-81.720,
+Lee County Public Library System South County Regional Library|FL,Lee,26.434,-81.789,
+Lee County Rescue Squad Pennington Gap Unit|VA,Lee,36.760,-83.030,
+Lee County Rural Fire Department Bishopville|SC,Lee,34.217,-80.249,
+Lee County Rural Fire Department Black River|SC,Lee,34.077,-80.201,
+Lee County Rural Fire Department Cedar Creek|SC,Lee,34.227,-80.369,
+Lee County Rural Fire Department Headquarters|SC,Lee,34.217,-80.248,
+Lee County Rural Fire Department Red Hill|SC,Lee,34.191,-80.407,
+Lee County Rural Fire Department Station 3 Ashwood|SC,Lee,34.109,-80.312,
+Lee County Rural Fire Department Station 4|SC,Lee,34.295,-80.204,
+Lee County Rural Fire Department Turkey Creek Station|SC,Lee,34.313,-80.291,
+Lee County Rural Fire District Una Alcott|SC,Lee,34.254,-80.185,
+Lee County Sheriff's Office|AL,Lee,32.624,-85.404,;AR,Lee,34.775,-90.757,;FL,Lee,26.634,-81.810,;FL,Lee,26.642,-81.871,;GA,Lee,31.764,-84.189,;IL,Lee,41.812,-89.465,;KY,Lee,37.574,-83.710,;NC,Lee,35.468,-79.164,;TX,Lee,30.165,-96.945,;VA,Lee,36.689,-83.110,
+Lee County Sheriff's Office - Aviation Unit|FL,Lee,26.646,-81.706,
+Lee County Sheriff's Office - Fort Myers Beach Patrol|FL,Lee,26.454,-81.957,
+Lee County Sheriff's Office Boca Grande|FL,Lee,26.747,-82.261,
+Lee County Sheriff's Office Bonita Substation|FL,Lee,26.340,-81.778,
+Lee County Sheriff's Office Bravo East District|FL,Lee,26.608,-81.652,
+Lee County Sheriff's Office Central District|FL,Lee,26.529,-81.862,
+Lee County Sheriff's Office Charlie West District|FL,Lee,26.514,-81.937,
+Lee County Sheriff's Office Community Programs Unit|FL,Lee,26.633,-81.810,
+Lee County Sheriff's Office Delta South District|FL,Lee,26.329,-81.804,
+Lee County Sheriff's Office Dunbar Community Policing Annex|FL,Lee,26.643,-81.838,
+Lee County Sheriff's Office Echo Central District|FL,Lee,26.553,-81.871,
+Lee County Sheriff's Office Gulf District|FL,Lee,26.663,-82.154,
+Lee County Sheriff's Office North District|FL,Lee,26.667,-81.885,
+Lee County Sheriff's Posse|FL,Lee,26.716,-81.778,
+Lee County Special Education School|IL,Lee,41.772,-89.410,s
+Lee County Speedway|IA,Lee,40.647,-91.560,
+Lee County Sports Complex|FL,Lee,26.537,-81.843,p
+Lee County Sportsman Club Dam|MS,Lee,34.350,-88.568,d;MS,Lee,34.357,-88.575,d;MS,Lee,34.358,-88.573,d
+Lee County Training School|AR,Lee,34.769,-90.761,sx
+Lee County Vacational School|SC,Lee,34.225,-80.252,s
+Lee County Volunteer Fire Department|AR,Lee,34.774,-90.757,
+Lee Cove|TX,Liberty,29.994,-94.562,b
+Lee Creek Airport|IL,Boone,42.463,-88.878,a;NC,Beaufort,35.390,-76.785,a
+Lee Creek Bridge|AR,Crawford,35.646,-94.394,r;AR,Crawford,35.703,-94.327,r
+Lee Creek Campground|MT,Missoula,46.705,-114.537,
+Lee Creek Church|WV,Wood,39.098,-81.623,c
+Lee Creek Public Use Area|AR,Crawford,35.445,-94.376,p
+Lee Creek Reservoir|AR,Crawford,35.486,-94.415,l;MT,Rosebud,45.226,-106.309,l
+Lee Creek Volunteer Fire Department Station 1|OK,Sequoyah,35.572,-94.491,
+Lee Creek Volunteer Fire Department Station 2|OK,Sequoyah,35.551,-94.481,
+Lee Crower Dam Number 1|SD,Meade,44.513,-102.750,d
+Lee Dam|AL,Calhoun,33.880,-85.933,d;AZ,Coconino,35.654,-111.715,d;AZ,Graham,32.942,-109.832,d;ME,Penobscot,45.359,-68.285,d;SD,Dewey,45.121,-100.702,d
+Lee Dam Center for Fine Art|KS,Marshall,39.841,-96.647,
+Lee Davis Commercial Park|VA,Hanover,37.615,-77.339,
+Lee DeForest Hall|MD,Prince George's,39.047,-76.852,
+Lee Detention Dam|NM,Otero,32.108,-105.559,d
+Lee Dills Dam|MO,Osage,38.460,-91.832,d
+Lee Dills Lake|MO,Osage,38.460,-91.830,l
+Lee District Park|VA,Fairfax,38.772,-77.111,p
+Lee Eaton Elementary School|OH,Summit,41.337,-81.527,s
+Lee Edwards School|NC,Buncombe,35.572,-82.552,s
+Lee Elementary Magnet School|FL,Hillsborough,27.967,-82.457,s
+Lee Elementary School|AR,Washington,36.180,-94.134,s;CA,Los Angeles,33.788,-118.158,s;CA,Orange,33.796,-118.082,s;CA,San Diego,32.671,-117.058,s;IL,Cook,41.775,-87.729,s;KS,Riley,39.187,-96.593,s;MA,Berkshire,42.308,-73.248,s;MI,Barry,42.712,-85.479,s;MS,Hinds,32.243,-90.222,s;OK,Garvin,34.745,-97.229,s;OK,Oklahoma,35.435,-97.520,s;OK,Tulsa,36.134,-95.984,s;OR,Clackamas,45.254,-122.686,s;OR,Marion,44.874,-123.004,s;OR,Multnomah,45.538,-122.567,s;TX,Cameron,26.155,-97.826,s;TX,Dallas,32.854,-96.967,s;TX,Dallas,32.970,-96.973,s;TX,El Paso,31.851,-106.427,s;TX,Harris,29.779,-95.367,s;TX,Hidalgo,26.297,-98.176,s;TX,Maverick,28.709,-100.501,s;TX,Navarro,32.085,-96.487,s;TX,Taylor,32.463,-99.780,s;TX,Travis,30.294,-97.728,s
+Lee Experimental Forest|VA,Buckingham,37.496,-78.555,o
+Lee Falls|OR,Washington,45.465,-123.285,f;PA,Monroe,41.058,-75.210,f
+Lee Falls Special Area|SC,Oconee,34.898,-83.098,p
+Lee Family Cemetery|TX,Stonewall,33.093,-100.292,g;UT,Washington,37.471,-113.312,g
+Lee Farms|IL,Iroquois,40.696,-88.086,;OH,Montgomery,39.784,-84.463,;OH,Preble,39.829,-84.700,
+Lee Farms Airport|FL,Marion,29.333,-82.166,a;IN,Wells,40.595,-85.427,a
+Lee Field|NC,Orange,35.787,-78.679,p;NE,Red Willow,40.245,-100.332,a;NH,Hillsborough,43.029,-71.645,ax;VA,King William,37.561,-76.850,a
+Lee Field Airport|MI,Shiawassee,42.922,-84.282,ax
+Lee Fields Cemetery|NC,Yancey,35.780,-82.185,g
+Lee Fire Department Station 1 Headquarters|MA,Berkshire,42.308,-73.251,
+Lee Fire Department Station 2|MA,Berkshire,42.278,-73.277,
+Lee Fire and Rescue Department|NH,Strafford,43.124,-71.016,
+Lee Ford|TN,Anderson,36.032,-84.189,x;TN,Knox,35.956,-84.191,
+Lee Ford Bridge|TN,Franklin,35.215,-86.157,r
+Lee Forest Service Station|NV,Clark,36.319,-115.673,
+Lee Freshman High School|TX,Midland,32.027,-102.067,s
+Lee Gade Dam|MO,Gasconade,38.608,-91.380,d
+Lee Gap|AL,Clay,33.374,-85.766,w;AL,Madison,34.568,-86.504,w;KY,Bell,36.730,-83.776,w;NC,Haywood,35.589,-82.987,w;TX,Lampasas,31.252,-98.403,w
+Lee Garden Springs Cemetery|TX,Milam,30.675,-96.847,g
+Lee Garner Park|CA,Marin,38.108,-122.580,p
+Lee Gilmer Memorial Airport|GA,Hall,34.276,-83.832,a
+Lee Greer Shopping Center|TN,Henry,36.290,-88.312,
+Lee Grove Cemetery|IA,Page,40.718,-95.075,g
+Lee Grove Church|GA,Bulloch,32.418,-81.615,c
+Lee Guard Cabin|MT,Carbon,45.067,-108.782,
+Lee Guard Station|WY,Teton,43.490,-110.903,
+Lee H Kellogg School|CT,Litchfield,41.956,-73.359,s
+Lee Hall|CA,Placer,38.791,-121.213,;MA,Hampden,42.112,-72.558,;MI,Marquette,46.558,-87.399,;NY,Oswego,43.456,-76.538,;VA,Fredericksburg (city),38.303,-77.474,;WI,Walworth,42.842,-88.748,
+Lee Hall Church|VA,Newport News (city),37.202,-76.580,c
+Lee Hall Computing Center|NY,Otsego,42.465,-75.062,
+Lee Hall Elementary School|VA,Newport News (city),37.188,-76.571,s
+Lee Hall Industrial Park|VA,Newport News (city),37.193,-76.576,
+Lee Hall Mansion Museum|VA,Newport News (city),37.200,-76.576,
+Lee Hall Roadside Park|VA,Newport News (city),37.182,-76.554,p
+Lee Hall Station|VA,Newport News (city),37.194,-76.573,
+Lee Hamilton Elementary School|MO,St. Louis,38.757,-90.301,s
+Lee Haney Windmill|NM,De Baca,34.191,-104.590,
+Lee Hart Dam|AL,Cullman,34.153,-86.820,d
+Lee Heights Baptist Church|AL,Lauderdale,34.830,-87.623,c
+Lee Heights Church|TN,Loudon,35.827,-84.233,c
+Lee Heights Shopping Center|VA,Arlington,38.898,-77.119,
+Lee High School|AL,Madison,34.755,-86.574,s;AL,Montgomery,32.378,-86.272,s;AR,Lee,34.784,-90.780,s;CT,New Haven,41.300,-72.930,s;FL,Hamilton,30.518,-82.957,s;MA,Berkshire,42.306,-73.238,s;MI,Kent,42.932,-85.701,s;MS,Lowndes,33.515,-88.418,s;TX,Bexar,29.507,-98.516,s;TX,Midland,32.012,-102.129,s;VA,Fairfax,38.781,-77.170,s;VA,Lee,36.731,-83.089,s
+Lee High School - Goosecreek|TX,Harris,29.732,-94.989,s
+Lee High School - Houston|TX,Harris,29.731,-95.500,s
+Lee Highway Christian Academy|TN,Hamilton,35.047,-85.153,c
+Lee Highway Church of God|TN,Hamilton,35.047,-85.154,c
+Lee Hill|CO,Boulder,40.072,-105.354,m;GA,Chattahoochee,32.353,-84.897,m;MS,Lamar,31.218,-89.452,m;NM,Grant,32.797,-108.078,mx;PA,Lackawanna,41.572,-75.703,m;VT,Windsor,43.865,-72.729,m
+Lee Hill Baptist Church|LA,St. Tammany,30.644,-90.228,c
+Lee Hill Cemetery|NH,Strafford,43.123,-71.010,g
+Lee Hill Elementary School|VA,Spotsylvania,38.227,-77.460,s
+Lee Hill Industrial Park|VA,Spotsylvania,38.272,-77.454,
+Lee Hill Park|VA,Spotsylvania,38.232,-77.459,p
+Lee Hollow Mines|TN,Wayne,35.334,-87.647,n
+Lee Hollow Trail|PA,Clinton,41.457,-77.651,t
+Lee House|DC,District of Columbia,38.899,-77.039,;MO,St. Louis,38.645,-90.315,
+Lee Hugh Bay|NC,Pender,34.411,-78.074,q
+Lee I Milburn|NM,Torrance,34.785,-106.163,n
+Lee Industrial Park|GA,Cobb,33.775,-84.541,
+Lee Island|ME,Sagadahoc,43.832,-69.805,i;MO,Ste. Genevieve,38.108,-90.243,i;WA,San Juan,48.478,-123.069,i
+Lee Jiggs Campground|NV,Elko,40.550,-115.659,
+Lee Jones Ranch Mine|CO,Custer,38.176,-105.310,n
+Lee Junior High School|FL,Madison,30.416,-83.297,s;FL,Orange,28.584,-81.397,s;TX,Gray,35.564,-100.967,s;TX,Tom Green,31.450,-100.471,s;VA,Roanoke (city),37.268,-79.944,s
+Lee Knob|TN,Bledsoe,35.702,-85.039,m;TN,Putnam,36.158,-85.357,m;WV,Roane,38.662,-81.432,m
+Lee Koppelman Nature Preserve|NY,Suffolk,41.030,-71.987,p
+Lee Kornegay Junior High School|AZ,Gila,33.408,-110.835,s
+Lee L Caldwell Elementary School|IN,Lake,41.582,-87.455,s
+Lee L Driver Junior High School|IN,Randolph,40.171,-84.959,s
+Lee L Farms|WI,Manitowoc,44.303,-87.570,
+Lee Lake|CA,Fresno,37.501,-118.888,l;CA,Riverside,33.747,-117.441,l;CA,Sonoma,38.219,-122.498,l;CO,El Paso,38.957,-104.835,l;CO,Weld,40.548,-104.928,l;FL,Gilchrist,29.687,-82.757,l;FL,Lake,29.075,-81.466,l;GA,Bacon,31.530,-82.304,l;GA,Gordon,34.589,-84.969,l;GA,Talbot,32.657,-84.605,l;ID,Bonner,48.477,-116.822,l;IN,Vigo,39.351,-87.319,l;LA,Natchitoches,31.701,-93.039,q;LA,Red River,32.039,-93.417,l;MI,Calhoun,42.180,-85.119,l;MI,Newaygo,43.588,-85.575,l;MI,St. Joseph,41.778,-85.374,l;MN,Becker,46.860,-96.141,l;MN,Cass,46.823,-94.166,l;MN,Cass,46.846,-94.595,l;MN,Clay,46.862,-96.251,l;MN,Dakota,44.711,-93.288,l;MN,Grant,45.973,-95.874,l;MN,Grant,45.995,-95.858,l;MN,Itasca,47.457,-93.637,l;MN,Polk,47.575,-95.703,l;MO,Gentry,40.231,-94.327,l;MS,Hancock,30.529,-89.508,l;NC,Columbus,34.247,-78.609,q;NC,Forsyth,36.084,-80.120,l;ND,Bottineau,48.891,-100.272,l;OR,Wallowa,45.196,-117.281,l;PA,Armstrong,40.615,-79.579,l;SD,Marshall,45.727,-97.575,l;SD,Oglala Lakota,43.041,-102.328,l;TX,Archer,33.827,-98.428,l;TX,Gonzales,29.593,-97.291,l;TX,Henderson,32.252,-95.849,l;TX,Montgomery,30.190,-95.389,l;TX,Runnels,31.740,-99.933,l;TX,Washington,30.245,-96.533,l;UT,Wayne,38.180,-111.479,l;VA,Spotsylvania,38.303,-77.735,l;WA,Stevens,48.620,-117.999,l;WI,Bayfield,46.397,-91.313,l;WI,Jackson,44.189,-90.653,l;WI,Oneida,45.785,-89.720,l;WI,Polk,45.267,-92.531,l;WI,Richland,43.525,-90.197,l;WY,Sublette,42.899,-109.354,l
+Lee Lake 15|WI,Jackson,44.188,-90.647,l
+Lee Lake 20|WI,Richland,43.527,-90.206,l
+Lee Lake 818-002 Dam|CA,Riverside,33.750,-117.446,d
+Lee Lake Campground|MN,Clay,46.865,-96.239,
+Lee Lake Dam|GA,Bacon,31.530,-82.302,d;GA,Gordon,34.587,-84.967,d;GA,Talbot,32.658,-84.605,d;MS,Hancock,30.525,-89.507,d;MS,Hancock,30.527,-89.517,d;MS,Hancock,30.529,-89.518,d;MS,Pike,31.034,-90.538,d;NC,Forsyth,36.083,-80.121,d;TX,Archer,33.828,-98.427,d;TX,Henderson,32.252,-95.849,d;TX,Runnels,31.740,-99.935,d;TX,Washington,30.247,-96.534,d;VA,Spotsylvania,38.305,-77.735,d
+Lee Library Association|MA,Berkshire,42.306,-73.249,
+Lee Logan Camp|CA,Glenn,39.603,-122.880,
+Lee Long Bridge|AL,Wilcox,32.114,-87.398,r
+Lee M Fredman Memorial Library|MA,Middlesex,42.370,-71.259,
+Lee M Waid Elementary School|VA,Franklin,36.995,-79.879,s
+Lee Magby Tank|NM,Otero,32.035,-104.879,l
+Lee Magnet High School|LA,East Baton Rouge,30.406,-91.152,s
+Lee Mankin Dam|WY,Campbell,44.148,-105.772,d
+Lee Mankin Reservoir|WY,Campbell,44.153,-105.774,l
+Lee Manor Park|TX,Nueces,27.722,-97.345,p
+Lee Mansion|VA,York,37.240,-76.565,x
+Lee Marsh|VA,King William,37.541,-76.840,q
+Lee Massey Airport|WV,Fayette,38.129,-81.054,a
+Lee Mathson Middle School|CA,Santa Clara,37.351,-121.843,s
+Lee Maury School|VA,Caroline,38.047,-77.354,sx
+Lee McMillian Memorial Park|AR,Polk,34.575,-94.227,p
+Lee Meadows|NJ,Morris,40.840,-74.445,q
+Lee Medical Building|SD,Clay,42.782,-96.928,s
+Lee Medical Center|VA,Hanover,37.615,-77.338,h
+Lee Memorial African Methodist Episcopal Church|MD,Montgomery,39.032,-77.081,c;OH,Cuyahoga,41.533,-81.615,c
+Lee Memorial Baptist Church|DC,District of Columbia,38.982,-77.026,c
+Lee Memorial Chapel and Whitcomb Conservatory|NE,Saline,40.622,-96.935,
+Lee Memorial Church|GA,Screven,32.598,-81.550,cx
+Lee Memorial Garden Cemetery|FL,Lee,26.594,-81.749,g
+Lee Memorial Gardens|VA,Lee,36.723,-83.005,g
+Lee Memorial Hospital|FL,Lee,26.627,-81.874,h
+Lee Memorial Hospital Emergency Heliport|FL,Lee,26.642,-81.867,a
+Lee Memorial Hospital Heliport|AR,Lee,34.783,-90.779,a;MI,Cass,41.984,-86.116,a
+Lee Memorial Library|NJ,Bergen,41.029,-74.138,
+Lee Memorial Medical Care|MI,Cass,41.983,-86.116,h
+Lee Memorial Medical Group|MI,Cass,41.911,-86.012,h;MI,Cass,41.983,-86.116,h
+Lee Memorial Park|MS,Lee,34.176,-88.721,g;VA,Petersburg (city),37.197,-77.407,p
+Lee Memorial Pool|MA,Middlesex,42.365,-71.071,
+Lee Memorial United Methodist Church|CT,New London,41.541,-72.086,c;FL,Collier,26.114,-81.757,c
+Lee Memory Gardens Cemetery|NC,Lee,35.519,-79.179,g
+Lee Merriweather Dam|AL,Montgomery,32.245,-86.027,d
+Lee Metcalf Building|MT,Lewis and Clark,46.587,-112.014,
+Lee Metcalf National Wildlife Refuge|MT,Ravalli,46.561,-114.081,p
+Lee Metcalf National Wildlife Refuge Airport|MT,Ravalli,46.555,-114.074,ax
+Lee Metcalf Wilderness|MT,Madison,45.156,-111.400,;MT,Madison,45.517,-111.608,
+Lee Metcalf Wilderness (Monument Mountain Unit)|MT,Gallatin,44.957,-111.178,
+Lee Metcalf Wilderness (Spanish Peaks Unit)|MT,Gallatin,45.372,-111.343,
+Lee Metcalf Wilderness (Taylor-Hilgard Unit)|MT,Madison,45.044,-111.469,
+Lee Middle School|CA,Yolo,38.675,-121.785,s;FL,Orange,28.584,-81.397,s;GA,Coweta,33.362,-84.651,s;TX,Dallas,32.742,-97.000,s
+Lee Mill|GA,Terrell,31.891,-84.529,x;KY,Wayne,36.729,-84.972,x
+Lee Miller Ranch|NV,Elko,40.725,-115.434,
+Lee Mine|CO,Teller,38.737,-105.130,n;IL,Hardin,37.569,-88.298,n;NV,Nye,38.306,-117.295,n;PA,Luzerne,41.185,-76.006,n;WY,Natrona,42.906,-107.452,n;WY,Uinta,41.615,-110.544,n
+Lee Mines|CA,Inyo,36.444,-117.612,n
+Lee Mission Cemetery|OR,Marion,44.943,-123.010,g
+Lee Mock Mine|CO,San Miguel,38.018,-108.913,n
+Lee Monument|LA,Orleans,29.943,-90.073,p
+Lee Mountain|AR,Marion,36.278,-92.658,m;AR,Pope,35.440,-93.158,m;AR,Searcy,35.876,-92.449,m;AZ,Coconino,34.823,-111.717,m;AZ,Navajo,35.023,-110.239,m;AZ,Pinal,33.054,-110.678,m;GA,Stephens,34.643,-83.318,m;MO,Reynolds,37.507,-90.852,m;MT,Lewis and Clark,46.466,-112.276,m;MT,Lewis and Clark,46.479,-112.268,x;NC,Haywood,35.638,-82.873,m;NM,Sierra,32.716,-107.634,m;PA,Columbia,41.110,-76.263,m
+Lee Mountain Cemetery|AR,Marion,36.263,-92.701,g
+Lee Mountain Tanks|AZ,Navajo,35.012,-110.241,l
+Lee Mullins Lake Dam|MS,Copiah,31.737,-90.263,d
+Lee N and Grace Q Vedder Hall|PA,Union,40.959,-76.885,
+Lee Nobles Ranch|CA,Sonoma,38.666,-123.234,
+Lee Norse Number 2 Heliport|WV,Raleigh,37.783,-81.116,a
+Lee Norse Number Five Heliport|PA,Greene,39.842,-79.958,a
+Lee Norse Number One Heliport|PA,Washington,40.142,-79.891,a
+Lee Number 11 Dam|MT,Rosebud,46.788,-106.569,d
+Lee Number 12 Dam|MT,Rosebud,46.827,-106.556,d
+Lee Number 13 Dam|MT,Rosebud,46.787,-106.506,d
+Lee Number 6 Dam|MT,Rosebud,46.360,-106.702,d
+Lee Number 9 Dam|MT,Rosebud,45.992,-106.662,d
+Lee Number Five School|IA,Franklin,42.601,-93.329,sx
+Lee Number One Mine|AL,Clay,33.344,-85.885,n
+Lee Number Two Mine|AL,Clay,33.348,-85.886,n
+Lee Park|FL,Leon,30.453,-84.288,p;GA,Clayton,33.523,-84.359,p;IA,Story,42.031,-93.663,p;IL,Cook,41.735,-87.714,p;IL,Madison,38.673,-90.171,p;MN,Hennepin,45.022,-93.334,p;MS,Lowndes,33.508,-88.421,p;OK,Pittsburg,34.944,-95.760,p;PA,Montgomery,40.076,-75.287,p;SD,Brown,45.478,-98.500,p;TN,Shelby,35.140,-90.060,p;TX,Bowie,33.425,-94.053,p;VA,Charlottesville (city),38.032,-78.481,p
+Lee Park Cemetery|NE,Custer,41.402,-99.231,g
+Lee Park Golf Course|VA,Petersburg (city),37.191,-77.393,
+Lee Pass|UT,Washington,37.452,-113.190,w
+Lee Peak|ID,Custer,44.103,-114.629,m;NM,Hidalgo,32.324,-108.768,m;NV,Elko,40.626,-115.490,m;NV,Pershing,40.568,-117.842,m;OR,Klamath,42.641,-122.206,m
+Lee Peer Station|AL,Walker,33.701,-87.252,
+Lee Phillips Cemetery|KY,Wayne,36.819,-84.687,g
+Lee Place Church|AL,Lowndes,32.082,-86.556,cx
+Lee Playground|LA,Orleans,29.974,-90.015,p
+Lee Plaza East Shopping Center|TN,Hamilton,35.043,-85.167,
+Lee Plaza Shopping Center|GA,Fulton,33.623,-84.499,;VA,Fredericksburg (city),38.318,-77.471,;VA,Prince George,37.259,-77.325,
+Lee Point|MI,Leelanau,44.925,-85.600,
+Lee Police Department|MA,Berkshire,42.305,-73.249,;NH,Strafford,43.124,-71.016,
+Lee Pond|AL,Covington,31.467,-86.677,l;CT,Fairfield,41.159,-73.367,l;GA,Bulloch,32.428,-81.675,l;GA,Lanier,31.066,-83.104,q;GA,Screven,32.675,-81.697,l;MA,Berkshire,42.080,-73.456,l;MA,Norfolk,42.246,-71.224,l;MA,Worcester,42.047,-71.647,l;NC,Robeson,34.596,-78.960,l;VA,Gloucester,37.396,-76.507,l;VA,York,37.247,-76.559,l
+Lee Pond Brook Reservoir|MA,Berkshire,42.078,-73.465,l
+Lee Pond Dam|GA,Bulloch,32.427,-81.675,d;MA,Worcester,42.047,-71.643,d;MS,Lauderdale,32.558,-88.883,d
+Lee Pond Dam D-3209|SC,Chesterfield,34.577,-80.073,d
+Lee Price Camp|CA,Tuolumne,38.064,-120.076,
+Lee Public Library|NH,Strafford,43.124,-71.010,
+Lee Quarry|IL,Boone,42.157,-88.906,n
+Lee R Jackson Field|OH,Summit,41.073,-81.512,p
+Lee Railroad Station|KY,Clay,37.125,-83.792,x
+Lee Ranch|CA,Shasta,41.092,-121.366,;MT,Park,45.919,-110.597,;NM,Cibola,35.343,-107.664,;NM,Eddy,32.500,-104.579,;WY,Crook,44.768,-104.621,
+Lee Ranger District Office|VA,Shenandoah,38.831,-78.573,
+Lee Recreation Center|CA,San Francisco,37.735,-122.390,p;TN,Montgomery,36.636,-87.456,
+Lee Regional Medical Center|VA,Lee,36.749,-83.051,h
+Lee Reservoir|MA,Worcester,42.045,-71.662,l
+Lee Reservoir Dam|MA,Worcester,42.045,-71.660,d
+Lee Reservoirs|CO,Montrose,38.515,-108.312,l
+Lee Residence Hall|NC,Orange,35.786,-78.678,
+Lee Richardson Zoo|KS,Finney,37.958,-100.872,
+Lee Richmond Elementary School|CA,Kings,36.337,-119.631,s
+Lee Ridge Aviaries|NH,Strafford,43.132,-70.992,
+Lee Ridge Aviaries Reference Library|NH,Strafford,43.132,-70.992,
+Lee Ridge Church|AR,Dallas,34.073,-92.410,c;AR,Dallas,34.080,-92.409,c
+Lee Ridge Mines|TN,Wayne,35.345,-87.676,n
+Lee Ridge Trail|MT,Missoula,46.672,-114.516,t
+Lee River|MA,Bristol,41.708,-71.199,b
+Lee Road Cemetery|LA,St. Tammany,30.609,-90.113,g
+Lee Road Church|LA,St. Tammany,30.609,-90.112,c;SC,Greenville,34.905,-82.317,c
+Lee Road Junior High School|LA,St. Tammany,30.581,-90.076,s
+Lee Road Park|IN,Marion,39.868,-85.999,p
+Lee Road School|NY,Nassau,40.700,-73.525,s
+Lee Road Shopping Center|FL,Orange,28.594,-81.372,
+Lee Rosenwald School|SC,Beaufort,32.410,-80.499,sx
+Lee Roy Tank|NM,Rio Arriba,36.707,-106.011,l
+Lee Russell Tank|NM,Catron,33.905,-108.683,l
+Lee Sa Number 2 Dam|MT,Dawson,47.745,-105.176,d
+Lee School|AL,Lee,32.610,-85.434,s;AR,Benton,36.478,-94.524,sx;AR,Garland,34.505,-93.052,s;AR,Lincoln,34.008,-91.737,sx;AR,Pulaski,34.740,-92.316,s;AR,Pulaski,34.812,-92.525,sx;CA,Sacramento,38.425,-121.199,sx;CA,Sutter,38.865,-121.619,sx;FL,Hamilton,30.514,-82.959,s;FL,Lake,28.813,-81.880,s;FL,Miami-Dade,25.710,-80.293,s;GA,Effingham,32.467,-81.343,sx;GA,Walker,34.652,-85.278,s;IL,Clark,39.456,-87.969,sx;IL,Fulton,40.591,-90.397,sx;IL,Iroquois,40.807,-88.108,sx;IL,Madison,38.663,-89.660,sx;IL,Mercer,41.241,-90.780,sx;IL,Peoria,40.686,-89.616,s;IL,Tazewell,40.583,-89.308,sx;IL,Vermilion,40.291,-87.657,sx;KS,Labette,37.281,-95.350,sx;KY,Butler,37.302,-86.501,s;KY,Daviess,37.773,-87.131,s;KY,Graves,36.746,-88.632,s;MI,Macomb,42.806,-82.756,s;MI,Sanilac,43.495,-82.838,s;MI,Van Buren,42.135,-86.011,s;MI,Van Buren,42.186,-85.937,s;MI,Van Buren,42.331,-86.053,s;MN,Freeborn,43.710,-93.158,s;MN,Hennepin,45.022,-93.336,s;MN,Wright,45.197,-94.219,s;MO,Barry,36.878,-93.901,sx;MO,Chariton,39.411,-92.730,sx;MO,Cooper,38.764,-92.703,sx;MO,Lawrence,37.013,-93.834,sx;MO,Linn,39.951,-93.149,sx;MO,Polk,37.494,-93.351,sx;MO,Pulaski,37.954,-92.329,sx;MO,Sullivan,40.125,-93.069,sx;MS,Lamar,31.215,-89.448,sx;MS,Marshall,34.785,-89.564,sx;MS,Tate,34.743,-89.740,sx;MS,Wayne,31.637,-88.729,sx;MT,Rosebud,45.816,-106.444,sx;OH,Marion,40.658,-82.967,sx;OH,Union,40.279,-83.344,sx;OK,Comanche,34.633,-98.393,s;OK,Stephens,34.507,-97.947,s;TX,Dallas,32.824,-96.766,s;TX,Grayson,33.645,-96.611,s;TX,Jefferson,29.906,-93.910,s;TX,Navarro,32.084,-96.488,s;VA,Franklin,36.913,-79.883,sx;VA,Mecklenburg,36.798,-78.459,s;VA,Norfolk (city),36.862,-76.294,s;VA,Portsmouth (city),36.828,-76.314,s;WI,Calumet,44.081,-88.083,sx
+Lee School Park|OR,Marion,44.874,-123.004,p
+Lee Seminary|TN,Putnam,36.128,-85.540,c
+Lee Shaft|AZ,Santa Cruz,31.605,-110.844,n
+Lee Shaft Mine|CO,Clear Creek,39.770,-105.592,n
+Lee Shansky Camp|CA,Marin,37.885,-122.593,
+Lee Shoals Church|SC,Anderson,34.343,-82.558,c
+Lee Shopping Center|VA,Fairfax,38.776,-77.183,
+Lee Shore Marina|GA,Chatham,32.014,-80.988,u
+Lee Siding|MO,Pulaski,37.801,-92.109,
+Lee Spalding School|MI,Ionia,43.000,-84.996,s
+Lee Spring Church|TX,Henderson,32.153,-95.825,c;TX,Smith,32.225,-95.373,c
+Lee State Park|SC,Lee,34.206,-80.197,p
+Lee State Prison|GA,Lee,31.765,-84.193,
+Lee State Prison Fire Station|GA,Lee,31.765,-84.191,
+Lee Station|AL,Colbert,34.713,-87.658,x
+Lee Stock Tank|AZ,Santa Cruz,31.528,-110.539,l;NM,Cibola,35.341,-107.660,l
+Lee Store|AL,Shelby,33.433,-86.664,x
+Lee Street Alternative School|LA,Iberia,29.996,-91.812,sx
+Lee Street Baptist Church|AL,Coffee,31.323,-85.845,c;GA,Lowndes,30.834,-83.277,c;GA,Sumter,32.058,-84.227,c;TX,Castro,34.547,-102.314,c;VA,Bristol (city),36.597,-82.182,c;VA,Danville (city),36.577,-79.393,c
+Lee Street Bridge|WV,Kanawha,38.358,-81.641,r
+Lee Street Christian Reformed Church|MI,Kent,42.932,-85.699,c
+Lee Street Elementary School|GA,Clayton,33.524,-84.356,s
+Lee Street Field|MS,Harrison,30.402,-88.881,p
+Lee Street Memorial Baptist Church|MD,Baltimore (city),39.279,-76.612,c
+Lee Street Park|LA,Natchitoches,31.763,-93.096,p
+Lee Street Playground|WI,Eau Claire,44.804,-91.481,p
+Lee Street Presbyterian Church|OH,Marion,40.596,-83.150,c
+Lee Street School|GA,Fulton,33.739,-84.414,s;MA,Worcester,42.273,-71.815,s
+Lee Sturgeon Lake|NE,Box Butte,42.088,-102.649,l
+Lee Sualts Dam|MO,Callaway,38.803,-91.870,d
+Lee Summers Tank|AZ,Navajo,34.376,-110.331,l
+Lee Summit|CA,Plumas,39.880,-120.763,w
+Lee Tabernacle|SC,Florence,33.933,-79.801,c
+Lee Tank|AZ,Apache,33.844,-109.230,l;AZ,Apache,34.201,-109.696,l;AZ,Coconino,34.892,-111.683,l;AZ,Coconino,34.929,-111.543,l;AZ,Coconino,35.075,-112.066,l;AZ,Graham,32.834,-110.134,l;AZ,Greenlee,33.334,-109.421,l;NM,Chaves,32.711,-105.129,l;NM,Lincoln,33.829,-105.792,l;NM,Otero,32.474,-105.922,l;NM,Rio Arriba,36.346,-106.923,l;NM,Torrance,34.283,-105.600,l
+Lee Terminal|KY,Jefferson,38.185,-85.741,
+Lee Thomas Crossing|OR,Lake,42.605,-120.850,
+Lee Thomas Recreation Site|OR,Lake,42.590,-120.839,
+Lee Tower|IA,Fayette,42.840,-91.799,
+Lee Towhead|MO,Pemiscot,36.265,-89.547,i
+Lee Town Assembly Church|IA,Polk,41.602,-93.565,c
+Lee Town Church|MS,Pearl River,30.987,-89.370,c
+Lee Town Hall|MA,Berkshire,42.305,-73.248,
+Lee Township Cemetery|MI,Allegan,42.456,-86.061,g;MI,Midland,43.590,-84.430,g
+Lee Township Fire Department|MI,Midland,43.596,-84.429,
+Lee Township Fire Department Station 1|MI,Allegan,42.482,-86.090,
+Lee Township Hall|SD,Roberts,45.457,-96.885,
+Lee Turkey Farm|NJ,Mercer,40.265,-74.564,
+Lee University|TN,Bradley,35.166,-84.871,s
+Lee Valley Baptist Church|LA,Tangipahoa,30.665,-90.278,c
+Lee Valley Cemetery|TN,Hawkins,36.331,-83.152,g
+Lee Valley Church|NY,Oneida,43.287,-75.538,c;TN,Hawkins,36.330,-83.148,cx
+Lee Valley Dam|AZ,Apache,33.942,-109.499,d
+Lee Valley Park|NE,Douglas,41.273,-96.079,p
+Lee Valley Reservoir|AZ,Apache,33.941,-109.501,l
+Lee Valley Reservoir Boat Launch|AZ,Apache,33.943,-109.498,
+Lee Valley School|TN,Hawkins,36.340,-83.135,sx;TN,Hawkins,36.462,-83.144,sx
+Lee Vining Airport|CA,Mono,37.953,-119.105,a
+Lee Vining Elementary School|CA,Mono,37.956,-119.120,s
+Lee Vining High School|CA,Mono,37.961,-119.121,s
+Lee Vining Peak|CA,Mono,37.972,-119.199,m
+Lee Vining Ranger Station|CA,Mono,37.941,-119.128,
+Lee Vining Volunteer Fire Department|CA,Mono,37.958,-119.120,
+Lee Volunteer Fire Station|ME,Penobscot,45.360,-68.283,
+Lee W Smith Residence Hall|VA,Norfolk (city),36.847,-76.256,
+Lee Ward School|WV,Taylor,39.345,-80.038,sx
+Lee Ware Park|CA,Los Angeles,33.826,-118.065,p
+Lee Wildlife Management Area|FL,Lee,26.542,-81.791,p
+Lee Williams High School|AZ,Mohave,35.192,-114.060,s
+Lee Williams Memorial Airport|ID,Washington,44.461,-116.760,a
+Lee Windmill|CO,Weld,40.631,-104.359,;NM,Sierra,33.145,-107.582,;NV,Humboldt,41.061,-118.174,;TX,Aransas,28.263,-96.994,;TX,Motley,33.840,-100.732,
+Lee Winn School|ME,Penobscot,45.429,-68.319,s
+Lee Wood Picnic Area|CO,Rio Grande,37.473,-106.099,
+Lee Work Center|VA,Shenandoah,38.825,-78.564,
+Lee Wright Ranch|WY,Campbell,43.912,-105.624,
+Lee and Gordon Mill|GA,Walker,34.883,-85.267,
+Lee and Grant Park|IL,DuPage,41.806,-88.026,p
+Lee and Helene Sapp Fieldhouse|NE,Douglas,41.257,-96.009,
+Lee and Joe Jamail Texas Swimming Center - University of Texas|TX,Travis,30.280,-97.734,p
+Lee and Lund Mine|NV,Lander,39.508,-117.003,n
+Lee and Sanders Grist Mill|NV,Lyon,38.833,-119.190,x
+Lee and Thomas Beam Music Center|NV,Clark,36.110,-115.138,
+Lee's Airpark|KY,Pulaski,37.023,-84.733,a
+Lee's Airport|NC,Chowan,36.196,-76.661,a;WA,Spokane,47.888,-117.344,ax
+Lee's Cemetery|DE,New Castle,39.407,-75.658,g
+Lee's County Park|NJ,Morris,40.934,-74.630,p
+Lee's Creek Park|TX,Bexar,29.474,-98.565,p
+Lee's Dogpatch Airport|OH,Licking,39.953,-82.643,a
+Lee's Flying Park|MO,Jasper,37.232,-94.310,a
+Lee's Summit Cemetery|MO,Jackson,38.916,-94.364,g
+Lee's Summit Elementary School|MO,Jackson,38.915,-94.376,s
+Lee's Summit Fire Department Station 4|MO,Jackson,38.983,-94.370,
+Lee's Summit Fire Department Station 5|MO,Jackson,38.853,-94.388,
+Lee's Summit High School|MO,Jackson,38.904,-94.366,s
+Lee's Summit Medical Center|MO,Jackson,38.904,-94.333,h
+Lee's Summit Medical Center Summit Ridge Campus|MO,Jackson,38.923,-94.406,h
+Lee's Summit Municipal Airport|MO,Jackson,38.962,-94.375,a
+Lee's Summit North High School|MO,Jackson,38.929,-94.377,s
+Lee's Summit Police Department|MO,Jackson,38.931,-94.381,
+Lee's Summit West High School|MO,Jackson,38.873,-94.400,s
+Lee's Tae Kwon Do School|NY,Queens,40.761,-73.825,s
+Lee-Goldwell Cemetery|KY,Livingston,37.185,-88.353,g
+Lee-Graham Shopping Center|VA,Fairfax,38.876,-77.192,
+Lee-Harrison Shopping Center|VA,Fairfax,38.896,-77.139,
+Lee-Hi Industrial Park|VA,Fairfax,38.878,-77.234,
+Lee-Hi Shopping Center|VA,Salem (city),37.266,-80.020,
+Lee-Jackson House|VA,Lexington (city),37.787,-79.443,
+Lee-Jeffers School|NC,Person,36.438,-78.888,s
+Lee-Judson Plaza Shopping Center|OH,Cuyahoga,41.448,-81.564,
+Lee-Whedon Memorial Library|NY,Orleans,43.218,-78.389,
+Leech Cemetery|IA,Van Buren,40.784,-91.978,g;IL,Lawrence,38.787,-87.882,g;IL,Mercer,41.318,-90.903,g;NC,Johnston,35.581,-78.608,g
+Leech Ford|TN,Union,36.406,-83.840,x
+Leech Hill|KY,Caldwell,37.243,-87.925,m;PA,Potter,41.822,-77.666,m;VT,Orange,44.071,-72.320,m
+Leech Lake|CA,Mendocino,39.918,-123.087,l;MN,Cass,47.161,-94.408,l;MN,Cass,47.165,-94.638,;MN,Chisago,45.658,-93.043,l;MT,Park,45.048,-111.001,l;OR,Deschutes,43.921,-121.861,l;WA,Yakima,46.643,-121.387,l;WI,Sauk,43.508,-89.718,l
+Leech Lake Ambulance Service|MN,Cass,47.384,-94.609,
+Leech Lake Dam|MN,Cass,47.248,-94.222,d
+Leech Lake Dam Recreation Area|MN,Cass,47.245,-94.231,p
+Leech Lake Mountain|CA,Mendocino,39.924,-123.084,m
+Leech Lake Reservoir|MN,Cass,47.248,-94.222,l
+Leech Lake Tribal College|MN,Cass,47.380,-94.603,s
+Leech Lake Tribal Police Department|MN,Cass,47.384,-94.601,
+Leech Mine|NV,Lincoln,38.124,-114.362,n
+Leech Pond|FL,Gilchrist,29.627,-82.705,l;VT,Washington,44.421,-72.430,l
+Leech School|IL,Grundy,41.414,-88.461,sx;IL,Lawrence,38.798,-87.881,sx;PA,Jefferson,41.285,-79.086,s
+Leechburg Airport|PA,Armstrong,40.625,-79.575,ax
+Leechburg Area Elementary School|PA,Armstrong,40.632,-79.619,s
+Leechburg Area Junior / Senior High School|PA,Armstrong,40.628,-79.603,s
+Leechburg Borough Police Department|PA,Armstrong,40.626,-79.604,
+Leechburg Cemetery|PA,Armstrong,40.632,-79.606,g
+Leechburg Volunteer Fire Company Station 150|PA,Armstrong,40.625,-79.604,
+Leechburg-Crooked Creek Dam|PA,Westmoreland,40.642,-79.618,d
+Leeches Water Mill|KY,Garrard,37.617,-84.410,x
+Leed Tank|TX,Culberson,31.624,-104.680,l
+Leedale Baptist Church|TX,Harris,29.878,-95.297,c
+Leedey Ambulance Service|OK,Dewey,35.869,-99.346,
+Leedey Elementary School|OK,Dewey,35.868,-99.342,s
+Leedey Fire Department|OK,Dewey,35.868,-99.348,
+Leedey High School|OK,Dewey,35.869,-99.342,s
+Leedey Lake|OK,Dewey,35.846,-99.304,l
+Leedey Police Department|OK,Dewey,36.038,-98.964,
+Leedom Elementary School|PA,Delaware,39.878,-75.314,s
+Leedom Fire Company Station 70|PA,Delaware,39.873,-75.311,
+Leeds|IA,Woodbury,42.542,-96.355,x;KS,Chautauqua,37.235,-96.400,x
+Leeds Ambulance Service|ND,Benson,48.291,-99.442,
+Leeds Area Special Service District Fire Department|UT,Washington,37.245,-113.350,
+Leeds Avenue School|NJ,Atlantic,39.409,-74.510,s
+Leeds Building|OH,Hamilton,39.104,-84.515,;RI,Providence,41.827,-71.403,
+Leeds Campground|SC,Chester,34.673,-81.415,
+Leeds Cemetery|MD,Cecil,39.655,-75.876,g;ND,Benson,48.304,-99.437,g;UT,Washington,37.237,-113.369,g;VA,Fauquier,38.851,-77.997,g
+Leeds Center Cemetery|ME,Androscoggin,44.300,-70.118,g;WI,Columbia,43.325,-89.285,g
+Leeds Central School|ME,Androscoggin,44.296,-70.117,s
+Leeds Church|VA,Fauquier,38.850,-77.997,c
+Leeds City Hall|ND,Benson,48.290,-99.443,
+Leeds City Park|AL,Jefferson,33.545,-86.562,p
+Leeds Civic Center|AL,Jefferson,33.545,-86.564,
+Leeds Community Church|ME,Androscoggin,44.303,-70.131,c
+Leeds Creek|MD,Talbot,38.810,-76.183,b
+Leeds Creek Trail|WY,Fremont,43.516,-109.986,t
+Leeds Elementary School|AL,Jefferson,33.546,-86.548,s;IA,Woodbury,42.538,-96.369,s;MA,Hampshire,42.352,-72.699,s;MD,Cecil,39.647,-75.892,s;WI,Columbia,43.331,-89.307,s
+Leeds Fire Department|ME,Androscoggin,44.309,-70.123,;ND,Benson,48.291,-99.442,
+Leeds Fire Department Hose Company 1|NY,Greene,42.254,-73.894,
+Leeds Fire Department Station 2|AL,St. Clair,33.558,-86.522,
+Leeds Fire and Rescue Station 1|AL,Jefferson,33.543,-86.564,
+Leeds High School|AL,Jefferson,33.549,-86.536,s
+Leeds Hill|NH,Merrimack,43.514,-71.880,m
+Leeds Hill Iron Bank|MO,Iron,37.556,-90.630,n
+Leeds Island|OR,Douglas,43.718,-124.122,i
+Leeds Junction|MO,Jackson,39.045,-94.520,
+Leeds Junior High School|PA,Philadelphia,40.071,-75.174,s
+Leeds Mineral Well|AL,Jefferson,33.544,-86.526,
+Leeds Municipal Airport|ND,Benson,48.283,-99.397,a
+Leeds Park|IA,Woodbury,42.541,-96.362,p
+Leeds Plain Cemetery|ME,Androscoggin,44.243,-70.096,g
+Leeds Police Department|UT,Washington,37.237,-113.361,
+Leeds Pond|NY,Nassau,40.813,-73.701,l
+Leeds Pond Preserve|NY,Nassau,40.816,-73.701,p
+Leeds Presbyterian Church|AL,Jefferson,33.545,-86.547,c
+Leeds Public Library|ND,Benson,48.290,-99.443,
+Leeds Public School|ND,Benson,48.288,-99.434,s
+Leeds Ranch|NE,McPherson,41.551,-100.848,
+Leeds Reformed Church|NY,Greene,42.255,-73.900,c
+Leeds Rifle Range|SC,Chester,34.668,-81.413,
+Leeds School|LA,Allen,30.520,-92.711,s;MD,Cecil,39.647,-75.892,s;MO,Dent,37.536,-91.675,sx;SC,Chester,34.628,-81.394,sx
+Leeds School of Business|CO,Boulder,40.006,-105.263,
+Leeds State Wildlife Management Area|MN,Murray,44.005,-95.929,p
+Leeds United Methodist Church|MD,Cecil,39.652,-75.879,c
+Leeds Village Cemetery|NY,Greene,42.256,-73.903,g
+Leeds Volunteer Fire Department|SC,Chester,34.603,-81.380,
+Leeds and Northrup Company Heliport|PA,Montgomery,40.217,-75.279,a
+Leedy Cemetery|IN,Wabash,40.791,-85.680,g
+Leedy Police Department|OK,Dewey,35.867,-99.347,
+Leedy School|MT,Phillips,47.662,-107.596,sx
+Leef Knob|WV,Greenbrier,37.832,-80.723,m
+Leefe Mine|WY,Lincoln,42.833,-110.884,n
+Leefers Landing Strip|IL,Macoupin,39.313,-89.848,ax
+Leefield Baptist Church|GA,Bulloch,32.419,-81.615,c
+Leefield Volunteer Fire Department|GA,Bulloch,32.420,-81.614,
+Leegan Cemetery|TN,Benton,36.329,-88.078,g
+Leehmann Ranch|OR,Lake,42.194,-120.424,
+Leehmann Reservoir|OR,Harney,43.155,-119.740,l
+Leek Cemetery|AR,Lincoln,33.946,-91.868,g;MI,Ingham,42.671,-84.413,g
+Leek Dam|NE,Kimball,41.313,-103.734,d
+Leek Island|PA,Warren,41.841,-79.223,i
+Leek Lake|MN,Otter Tail,46.685,-95.855,l
+Leek Ranch|SD,Mellette,43.760,-100.924,
+Leek Reservoir|NE,Kimball,41.313,-103.734,l
+Leek Spring Hill|CA,El Dorado,38.629,-120.277,m
+Leek Spring Lookout|CA,El Dorado,38.629,-120.277,
+Leeke Lake|MI,Jackson,42.391,-84.142,l
+Leeks Lake|MI,Barry,42.695,-85.537,l
+Leeks Lodge|WY,Teton,43.931,-110.639,
+Leeks Pond|ID,Adams,44.724,-116.433,l
+Leelanau Christian Fellowship Church|MI,Grand Traverse,44.775,-85.768,c
+Leelanau Community Church|MI,Leelanau,44.979,-85.707,c
+Leelanau County Sheriff's Office|MI,Leelanau,44.994,-85.689,
+Leelanau Family Care|MI,Leelanau,44.968,-85.647,h
+Leelanau Historical Museum|MI,Leelanau,45.022,-85.759,
+Leelanau Memorial Health Center|MI,Leelanau,45.127,-85.620,h
+Leelanau Narrows Access Site|MI,Leelanau,44.981,-85.710,
+Leelanau Peninsula|MI,Leelanau,45.208,-85.542,
+Leelanau Pines Campground|MI,Leelanau,44.867,-85.730,
+Leelanau School Road Cemetery|MI,Leelanau,44.911,-85.971,g
+Leelanau State Park|MI,Leelanau,45.183,-85.569,p
+Leelanau Station|MI,Leelanau,44.982,-85.719,x
+Leelanau Township Fire Department|MI,Leelanau,45.138,-85.616,
+Leelanau Township Library|MI,Leelanau,45.130,-85.616,
+Leelanau Township Number One and Two Cemetery|MI,Leelanau,45.138,-85.621,g
+Leeland Station Elementary School|VA,Stafford,38.342,-77.440,s
+Leelinaw Ski Trail|MI,Gogebic,46.506,-89.968,t
+Leeman Field|VA,Lee,36.769,-83.029,p
+Leeman Lake|MN,St. Louis,46.834,-92.941,l
+Leeman Lakes|CO,Eagle,39.436,-106.719,l
+Leeman Ranch|NM,Eddy,32.021,-104.538,
+Leemans Corner School|TN,Wilson,36.132,-86.250,s
+Leemans Lake|CO,Weld,40.047,-104.649,l
+Leemans Lake Dam|CO,Weld,40.047,-104.647,d
+Leemar Farms|WI,Dodge,43.543,-88.461,
+Leemon Cemetery|AL,Morgan,34.490,-86.766,g
+Leemon Football Field|IL,St. Clair,38.607,-89.814,p
+Leemon School|IL,Iroquois,40.509,-87.820,sx
+Leemon Slough|AL,Morgan,34.552,-86.837,b
+Leemont Cemetery|VA,Danville (city),36.603,-79.384,g
+Leena Music Studio|NY,Queens,40.746,-73.891,s
+Leenerts Cemetery|IL,Adams,40.137,-90.970,g
+Leenthrop Memorial Cemetery|MN,Chippewa,44.920,-95.517,g
+Leeolou Alumni Center|VA,Harrisonburg (city),38.433,-78.860,
+Leep Creek Trail|UT,Washington,37.413,-113.356,t
+Leeper Bridge|KS,Wilson,37.655,-95.768,r
+Leeper Cemetery|KY,Livingston,37.151,-88.283,g;MO,Greene,37.393,-93.579,g;MO,Wayne,37.069,-90.690,g;TN,Henry,36.314,-88.374,g;TN,Loudon,35.761,-84.179,g;TN,Perry,35.768,-87.780,g
+Leeper Church|IL,Crawford,38.949,-87.838,c
+Leeper Hill|KY,Livingston,37.151,-88.281,m
+Leeper Lake|IL,Cass,40.057,-90.143,l;MN,Otter Tail,46.459,-95.957,l;OK,Love,33.736,-97.122,l
+Leeper Park|IN,St. Joseph,41.685,-86.254,p
+Leeper Pond|NJ,Passaic,41.154,-74.394,l
+Leeper Prairie Preserve|IA,Butler,42.739,-92.695,p
+Leeper School|MO,Greene,37.296,-93.607,sx;MO,Scotland,40.514,-92.237,sx;OH,Holmes,40.649,-81.861,s
+Leeper Stadium|TX,Cooke,33.613,-97.145,p
+Leeper Village|PA,Bucks,40.174,-74.833,
+Leepers Ferry|TN,Loudon,35.760,-84.183,x
+Leepertown Elementary School|IL,Bureau,41.289,-89.370,s
+Leepertown Township Public Library|IL,Bureau,41.290,-89.368,
+Leepin' Antelope Dam|MT,Chouteau,47.812,-111.171,d
+Leer Church|MI,Alpena,45.197,-83.720,c
+Leer Lutheran Church Cemetery|MI,Alpena,45.197,-83.719,g
+Lees Bridge|KY,Butler,37.044,-86.788,r;PA,Chester,39.738,-76.096,
+Lees Camp|CA,Inyo,36.579,-116.668,;OR,Tillamook,45.594,-123.540,
+Lees Cemetery|SC,Clarendon,33.713,-80.142,g
+Lees Chapel|AL,Blount,33.804,-86.563,c;AL,DeKalb,34.661,-85.742,c;AL,Jefferson,33.634,-86.915,c;AR,Independence,35.903,-91.642,c;AR,Johnson,35.527,-93.259,c;DE,New Castle,39.407,-75.660,c;GA,Baldwin,33.083,-83.242,c;GA,Carroll,33.520,-85.143,c;GA,Coweta,33.474,-84.647,cx;GA,Polk,33.966,-85.205,c;GA,Putnam,33.332,-83.432,cx;KY,Bath,38.156,-83.698,c;MS,Clarke,31.972,-88.528,c;MS,Jones,31.697,-88.986,c;NC,Guilford,36.146,-79.759,c;NC,Halifax,36.312,-77.889,c;NC,Johnston,35.393,-78.421,c;NC,Orange,36.180,-79.177,c;NC,Sampson,35.242,-78.550,c;OK,Sequoyah,35.366,-94.567,;TN,Stewart,36.539,-87.826,c;TX,Robertson,30.780,-96.534,c;VA,Chesterfield,37.299,-77.601,c
+Lees Chapel African Methodist Episcopal Church|AL,Lee,32.615,-85.472,c;VA,Chesapeake (city),36.724,-76.274,c
+Lees Chapel Assembly of God Church|AR,Johnson,35.527,-93.259,c
+Lees Chapel Baptist Church|MS,Hancock,30.558,-89.520,c;MS,Walthall,31.031,-90.040,c
+Lees Chapel Cemetery|AL,Geneva,31.010,-85.633,g;AR,Independence,35.791,-91.567,g;GA,Bacon,31.447,-82.448,g;GA,Carroll,33.520,-85.142,g;OK,Sequoyah,35.353,-94.574,g
+Lees Church|KY,Mason,38.520,-83.763,c;NC,Johnston,35.377,-78.389,c;NC,Johnston,35.565,-78.257,c
+Lees Corner Elementary School|VA,Fairfax,38.890,-77.411,s
+Lees Corner School|TN,Maury,35.697,-86.833,sx
+Lees Cove|VA,Lancaster,37.674,-76.336,b
+Lees Creek Church|LA,Washington,30.724,-89.866,c
+Lees Creek Dam|PA,Lackawanna,41.552,-75.545,d
+Lees Creek United Church of Christ|OH,Clinton,39.421,-83.650,c
+Lees Crossing|WI,Monroe,44.128,-90.698,
+Lees Crossing Shopping Center|GA,Troup,33.032,-85.063,
+Lees Crossroad Church|NC,Johnston,35.732,-78.398,c
+Lees Dairy Farm|WI,Richland,43.196,-90.225,
+Lees Dam|VA,Prince George,37.110,-77.325,d
+Lees Farm|OR,Polk,44.882,-123.337,x
+Lees Ferry|AL,Baldwin,30.623,-87.587,x;AL,Montgomery,32.320,-86.349,x;AR,Dallas,34.071,-92.366,x;AZ,Coconino,36.867,-111.595,x;TN,Anderson,36.030,-84.187,x
+Lees Field|MS,Tishomingo,30.536,-89.511,ax
+Lees Fishing Lake|WV,Lincoln,38.283,-82.135,l
+Lees Fishing Lake Dam|WV,Lincoln,38.283,-82.135,d
+Lees Flat|MS,Bolivar,33.603,-90.857,
+Lees Ford|KY,Pulaski,37.032,-84.674,x;TN,Bedford,35.461,-86.245,;TN,Franklin,35.215,-86.157,x
+Lees Ford Camp|VA,Henry,36.584,-79.924,
+Lees Ford Dock|KY,Pulaski,37.048,-84.672,
+Lees Gap|PA,Centre,40.963,-77.576,w;VA,Botetourt,37.517,-79.991,w
+Lees Grove Church|GA,Bulloch,32.412,-81.618,c;NC,Harnett,35.343,-78.610,c
+Lees Halfway House|MT,Cascade,47.314,-112.004,x
+Lees Hall|PA,Lehigh,40.586,-75.521,
+Lees Hill|DC,District of Columbia,38.913,-77.066,m;VA,Fredericksburg (city),38.282,-77.482,m;VT,Essex,44.535,-71.782,m
+Lees Hill Golfers Club|VA,Spotsylvania,38.239,-77.479,
+Lees Hill Professional Office Center|VA,Spotsylvania,38.248,-77.494,
+Lees Island|NY,Jefferson,44.318,-76.057,i
+Lees Lake|AL,Calhoun,33.883,-85.930,l;AL,Lee,32.585,-87.358,l;AL,Lee,32.589,-85.360,l;CA,Los Angeles,34.221,-118.629,l;GA,Fayette,33.502,-84.532,l;GA,Rockdale,33.683,-84.046,l;MT,Chouteau,48.149,-110.775,l;WI,Polk,45.536,-92.548,l
+Lees Lake Cemetery|TN,Lewis,35.600,-87.593,g
+Lees Lake Dam|GA,Fayette,33.502,-84.527,d;GA,Rockdale,33.685,-84.045,d
+Lees Landing|AL,Monroe,31.616,-87.553,x;NC,Pamlico,35.107,-76.933,;SC,Horry,33.845,-78.975,;TN,Jackson,36.388,-85.671,x
+Lees Landing United Methodist Church|LA,Tangipahoa,30.411,-90.321,c
+Lees Lane Baptist Church|KY,Jefferson,38.184,-85.855,c
+Lees Lodge|CA,Siskiyou,41.399,-122.465,x
+Lees Methodist Chapel|NC,Jones,34.975,-77.239,c
+Lees Mill|GA,Catoosa,34.843,-85.199,x;MD,Carroll,39.515,-77.024,;MS,Lauderdale,32.396,-88.614,x;VA,Pittsylvania,36.982,-79.507,x
+Lees Mill Covered Bridge|KY,Owen,38.446,-84.663,r
+Lees Mill Pond|NC,Scotland,34.823,-79.377,l
+Lees Mill Pond Dam|NC,Scotland,34.818,-79.375,d
+Lees Millpond|VA,Isle of Wight,36.682,-76.896,l;VA,Prince George,37.111,-77.332,l
+Lees Mine|AZ,Pinal,33.038,-110.680,n
+Lees Number One Pond|SC,Clarendon,33.577,-80.186,l
+Lees Number Three Pond Dam|SC,Clarendon,33.578,-80.178,l
+Lees Number Three Pond Dam D-3506|SC,Clarendon,33.578,-80.184,d
+Lees Number Two Pond|SC,Clarendon,33.579,-80.183,l
+Lees Old Mill|SC,Fairfield,34.554,-81.193,x
+Lees Peak|OR,Baker,44.943,-118.238,m
+Lees Point|ID,Kootenai,47.774,-116.681,
+Lees Point Landing|TN,Benton,35.906,-87.931,
+Lees Pond|AL,Madison,34.599,-86.667,l;CT,Fairfield,41.371,-73.470,l;NC,Richmond,34.918,-79.718,l;NH,Carroll,43.740,-71.399,l;NY,Sullivan,41.583,-74.757,l
+Lees Pond Dam|CT,Fairfield,41.157,-73.367,d
+Lees Ranch|UT,San Juan,37.268,-109.928,
+Lees Run Cemetery|OH,Harrison,40.264,-81.102,g
+Lees School|AL,Coffee,31.488,-86.073,sx;TN,Hawkins,36.580,-82.715,sx
+Lees Spring|NV,Eureka,39.558,-116.222,x
+Lees Station Church|TN,Bledsoe,35.562,-85.248,c
+Lees Store|AL,Clarke,31.625,-87.577,x;AR,Lonoke,35.056,-92.113,x
+Lees Summit Church|MO,Laclede,37.614,-92.834,c
+Lees Summit Community Christian School|MO,Jackson,38.893,-94.379,s
+Lees Summit Fire Department Station 1 Headquarters|MO,Jackson,38.914,-94.377,
+Lees Summit Fire Department Station 2|MO,Jackson,38.949,-94.360,
+Lees Summit Fire Department Station 3|MO,Jackson,38.913,-94.414,
+Lees Summit Fire Department Station 6|MO,Jackson,38.917,-94.318,
+Lees Summit Fire Department Station 7|MO,Jackson,38.892,-94.420,
+Lees Summit Heliport|MO,Jackson,38.922,-94.404,a
+Lees Summit Town Center Shopping Center|MO,Jackson,38.952,-94.364,
+Lees Tavern|KY,Woodford,38.123,-84.700,x
+Lees Wharf|MD,Anne Arundel,38.947,-76.554,;RI,Newport,41.482,-71.317,
+Lees Windmill|CO,Otero,37.687,-103.788,
+Lees-McRae College|NC,Avery,36.162,-81.876,s
+Leesburg Academy|VA,Loudoun,39.116,-77.563,sx
+Leesburg Airport Substation|FL,Lake,28.847,-81.812,
+Leesburg Animal Park|VA,Loudoun,39.085,-77.592,p
+Leesburg Army Air Field|FL,Lake,28.824,-81.807,x
+Leesburg Baptist Church|MS,Rankin,32.440,-89.755,c
+Leesburg Cemetery|GA,Lee,31.733,-84.155,g;ID,Lemhi,45.223,-114.117,g;KS,Stafford,37.899,-98.692,g;MS,Rankin,32.440,-89.756,g;TN,Washington,36.294,-82.544,g
+Leesburg Christian Center|FL,Lake,28.814,-81.905,c
+Leesburg Christian School|VA,Loudoun,39.031,-77.581,sx
+Leesburg Church|SC,Richland,33.999,-80.814,c;TN,Warren,35.672,-85.735,c
+Leesburg Church of God in Christ|FL,Lake,28.824,-81.916,c
+Leesburg Church of the Nazarene|FL,Lake,28.841,-81.900,c;VA,Loudoun,39.126,-77.588,c
+Leesburg City Hall|FL,Lake,28.812,-81.878,
+Leesburg Community Church|VA,Loudoun,39.106,-77.582,c
+Leesburg Corner Premium Outlets|VA,Loudoun,39.107,-77.538,
+Leesburg Country Club|VA,Loudoun,39.103,-77.583,
+Leesburg Criminal Investigations|FL,Lake,28.808,-81.874,
+Leesburg Deliverance Center|FL,Lake,28.826,-81.901,c
+Leesburg Elementary School|FL,Lake,28.801,-81.899,s;IN,Kosciusko,41.329,-85.850,s;VA,Loudoun,39.120,-77.549,s
+Leesburg Executive Airport|VA,Loudoun,39.079,-77.555,a
+Leesburg Fire Company Station 1|VA,Loudoun,39.115,-77.569,
+Leesburg Fire Department Station 31|SC,Richland,34.009,-80.704,
+Leesburg Fire Department Station 61|FL,Lake,28.810,-81.874,
+Leesburg Fire Department Station 62|FL,Lake,28.829,-81.895,
+Leesburg Fire Department Station 63|FL,Lake,28.826,-81.802,
+Leesburg Fire Department Station 64|FL,Lake,28.741,-81.892,
+Leesburg First Assembly of God|FL,Lake,28.855,-81.889,c
+Leesburg High School|FL,Lake,28.808,-81.889,s;VA,Loudoun,39.118,-77.566,sx
+Leesburg High School Stadium|FL,Lake,28.807,-81.889,
+Leesburg Historic District|VA,Loudoun,39.115,-77.565,p
+Leesburg Industrial Park|AL,Cherokee,34.182,-85.767,
+Leesburg International Airport|FL,Lake,28.825,-81.808,a
+Leesburg Montessori School|FL,Lake,28.817,-81.915,s
+Leesburg Park|AL,Cherokee,34.168,-85.786,p
+Leesburg Picciola Substation|FL,Lake,28.839,-81.892,
+Leesburg Pike Plaza Shopping Center|VA,Fairfax,38.848,-77.119,
+Leesburg Plaza Shopping Center|VA,Loudoun,39.109,-77.551,
+Leesburg Police Department|AL,Cherokee,34.179,-85.762,;FL,Lake,28.810,-81.875,;GA,Lee,31.733,-84.173,;OH,Highland,39.344,-83.555,;VA,Loudoun,39.111,-77.549,
+Leesburg Prairie|MS,Rankin,32.452,-89.762,l
+Leesburg Presbyterian Cemetery East|PA,Mercer,41.133,-80.219,g
+Leesburg Presbyterian Cemetery West|PA,Mercer,41.132,-80.220,g
+Leesburg Presbyterian Church|TN,Washington,36.294,-82.544,c;VA,Loudoun,39.116,-77.568,c
+Leesburg Regional Medical Center|FL,Lake,28.808,-81.868,h
+Leesburg School|NJ,Cumberland,39.264,-74.983,s;SC,Richland,34.021,-80.703,sx
+Leesburg Seventh Day Adventist Church|VA,Loudoun,39.108,-77.586,c
+Leesburg Spraying Airport|GA,Lee,31.771,-84.126,a
+Leesburg Station|MI,St. Joseph,42.066,-85.743,x
+Leesburg Town Hall|VA,Loudoun,39.115,-77.566,
+Leesburg Township Fire and Emergency Medical Services|OH,Union,40.355,-83.263,
+Leesburg Township Hall|OH,Union,40.355,-83.263,
+Leesburg United Methodist Church|VA,Loudoun,39.116,-77.567,c
+Leesburg United Methodist Church Cemetery|PA,Cumberland,40.068,-77.442,g
+Leesburg Volunteer Fire Company Station 20|VA,Loudoun,39.110,-77.549,
+Leesburg Volunteer Fire Department|AL,Cherokee,34.179,-85.762,;MS,Rankin,32.441,-89.785,
+Leesburg Water Treatment Plant|VA,Loudoun,39.113,-77.584,
+Leesburg-Magnetic Elementary School|OH,Union,40.351,-83.264,s
+Leesburgh|KS,Stafford,37.898,-98.692,x
+Leesch School|SD,Spink,44.955,-98.452,s
+Leesdale Siding|CA,Ventura,34.197,-119.100,
+Leese|WA,Okanogan,48.671,-119.170,
+Leese Fitch Adobe|CA,Sonoma,38.292,-122.459,
+Leeser Farms|WI,Grant,42.783,-90.656,
+Leesome Lake|WI,Washburn,45.770,-91.732,l
+Leeson Park|WI,Rock,42.513,-89.005,p
+Leeson Ranch|NM,Rio Arriba,36.349,-107.153,
+Leeson School|MT,Roosevelt,48.122,-104.300,sx
+Leesport Borough Hall|PA,Berks,40.446,-75.965,
+Leesport Cemetery|PA,Berks,40.451,-75.962,g
+Leesport Farmers Market|PA,Berks,40.454,-75.970,
+Leesport Lock House|PA,Berks,40.447,-75.967,
+Leesport Playground|PA,Berks,40.442,-75.966,p
+Leestown Middle School|KY,Fayette,38.072,-84.534,s
+Leesville Airport|LA,Vernon,31.168,-93.343,a
+Leesville Cemetery|CA,Colusa,39.174,-122.437,g;KY,Hart,37.439,-85.892,g;LA,Vernon,31.158,-93.264,g;OH,Carroll,40.455,-81.211,g;OH,Crawford,40.794,-82.791,g;SC,Laurens,34.506,-81.930,g;TX,DeWitt,29.167,-97.177,g
+Leesville Church|SC,Laurens,34.507,-81.931,c;TX,DeWitt,29.170,-97.182,c;TX,Red River,33.817,-95.201,c
+Leesville Church of the Nazarene|LA,Vernon,31.151,-93.263,c
+Leesville City Park|LA,Vernon,31.168,-93.271,p
+Leesville College Historic District|SC,Lexington,33.918,-81.511,p
+Leesville Community Recreation Center|LA,Vernon,31.151,-93.275,p
+Leesville Dam|CT,Middlesex,41.517,-72.483,d;OH,Fairfield,40.468,-81.195,d;VA,Pittsylvania,37.087,-79.401,d;VA,Pittsylvania,37.093,-79.402,d
+Leesville Elementary School|MO,Henry,38.320,-93.606,s;OH,Crawford,40.796,-82.787,s
+Leesville Fire Department|LA,Vernon,31.139,-93.263,
+Leesville Gap|CA,Colusa,39.190,-122.423,w
+Leesville High School|LA,Vernon,31.150,-93.257,s
+Leesville Industrial Park|LA,Vernon,31.121,-93.274,
+Leesville Junior High School|LA,Vernon,31.148,-93.258,s
+Leesville Lake|OH,Carroll,40.461,-81.179,l;VA,Campbell,37.062,-79.427,l
+Leesville Police Department|LA,Vernon,31.143,-93.264,
+Leesville Pond|CT,Middlesex,41.517,-72.483,l;MA,Worcester,42.228,-71.830,l
+Leesville Pond Dam|MA,Worcester,42.232,-71.835,d
+Leesville Rehabilitation Hospital|LA,Vernon,31.136,-93.267,
+Leesville Reservoir|VA,Pittsylvania,37.087,-79.401,l
+Leesville Residential Services Center|LA,Vernon,31.143,-93.269,s
+Leesville Road Church|VA,Campbell,37.309,-79.236,c
+Leesville Road Elementary School|NC,Wake,35.888,-78.719,s;VA,Campbell,37.328,-79.219,s
+Leesville Road High School|NC,Wake,35.890,-78.719,s
+Leesville Road Middle School|NC,Wake,35.888,-78.719,s
+Leesville School|MO,Henry,38.350,-93.544,sx
+Leesville Schoolhouse|TX,Gonzales,29.407,-97.733,s
+Leesville State Wildlife Area|OH,Carroll,40.511,-81.178,p
+Leesville State Wildlife Management Area|MO,Benton,38.319,-93.511,p
+Leesville Temple|VA,Campbell,37.127,-79.388,c
+Leesville United Methodist Church|SC,Lexington,33.919,-81.507,c
+Leesville Volunteer Fire Department|OH,Carroll,40.452,-81.213,
+Leesville Wildlife Area|OH,Carroll,40.477,-81.180,p
+Leesylvania Elementary School|VA,Prince William,38.604,-77.284,s
+Leesylvania State Park|VA,Prince William,38.591,-77.256,p
+Leet|SD,Sanborn,44.865,-98.310,x
+Leet Cemetery|NY,St. Lawrence,44.622,-75.036,g
+Leet Family Cemetery|KY,Fulton,36.565,-89.128,g
+Leet Ore Bed Pond|MA,Berkshire,42.335,-73.396,l
+Leet School|MT,Sheridan,48.708,-104.872,sx;WV,Lincoln,38.077,-82.083,sx
+Leet Township Police Department|PA,Allegheny,40.583,-80.210,
+Leete Hill Memorial Methodist Episcopal Church|GA,Troup,33.026,-85.024,c
+Leete Station|NV,Churchill,39.741,-119.060,x
+Leetes Island|CT,New Haven,41.263,-72.716,
+Leetes Island Quarry|CT,New Haven,41.258,-72.718,nx
+Leeth Creek Cemetery|OH,Pike,39.111,-83.150,g
+Leeth Creek School|OH,Pike,39.122,-83.149,sx
+Leeth Hill|AL,Walker,33.877,-87.063,m
+Leeton Elementary School|MO,Johnson,38.588,-93.696,s
+Leeton High School|MO,Johnson,38.587,-93.697,s
+Leeton Middle School|MO,Johnson,38.588,-93.696,s
+Leeton School|MO,Johnson,38.573,-93.642,sx
+Leetonia Fire Department|OH,Columbiana,40.879,-80.755,
+Leetonia High School|OH,Columbiana,40.882,-80.760,s
+Leetonia Police Department|OH,Columbiana,40.879,-80.755,
+Leetonia Wastewater Treatment Plant|OH,Columbiana,40.869,-80.768,
+Leetown Christian School|MS,Hancock,30.558,-89.519,s
+Leetown School|MS,Hancock,30.558,-89.519,s;VA,Frederick,39.227,-78.078,sx
+Leetown Volunteer Fire Department|MS,Hancock,30.529,-89.523,
+Leetsdale Borough Hall|PA,Allegheny,40.567,-80.212,
+Leetsdale Borough Police Department|PA,Allegheny,40.566,-80.209,
+Leetsdale Fire Department Station 309|PA,Allegheny,40.566,-80.209,
+Leetsdale Marketplace Shopping Center|CO,Denver,39.698,-104.904,
+Leetsdale Police Department|PA,Allegheny,40.567,-80.212,
+Leetsville Station|MI,Kalkaska,44.794,-85.144,
+Leevers Welcome Center|ND,Ramsey,48.128,-98.868,
+Leeville|SD,Lincoln,43.200,-96.787,x
+Leeville Bridge|LA,Lafourche,29.250,-90.208,r
+Leeville High School|TN,Wilson,36.190,-86.421,sx
+Leeville Recreation Center|MS,Forrest,31.393,-89.242,
+Leeward Air Ranch Airport|FL,Marion,29.091,-82.032,a
+Leeward Farm Airport|WI,Crawford,43.351,-90.676,a
+Leeward Municipal Marina|VA,Newport News (city),37.012,-76.454,u
+Leeward Park|LA,East Baton Rouge,30.393,-91.152,p
+Leeward Seine Beach|NC,Beaufort,35.501,-76.809,
+Leeward Winery|CA,Ventura,34.249,-119.193,
+Leewood Camp|OR,Clackamas,45.374,-122.324,
+Leewood Golf Club|NY,Westchester,40.970,-73.814,
+Leewood Park|VA,Fairfax,38.804,-77.188,p
+Leewood Yards|TN,Shelby,35.170,-89.956,
+Leezer Cemetery|WV,Wetzel,39.662,-80.415,g

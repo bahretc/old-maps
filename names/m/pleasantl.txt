@@ -1,0 +1,26 @@
+Pleasant Lake|AR,Little River,33.563,-94.048,l;CA,Siskiyou,41.530,-123.318,l;IA,Buena Vista,42.569,-95.009,l;IA,Dickinson,43.405,-95.028,l;IN,Noble,41.346,-85.469,l;IN,St. Joseph,41.516,-86.276,l;IN,Steuben,41.572,-85.012,l;MD,Anne Arundel,38.996,-76.443,l;ME,Aroostook,46.023,-68.162,l;ME,Oxford,44.037,-70.525,l;ME,Penobscot,44.885,-69.105,l;ME,Penobscot,44.888,-69.138,l;ME,Penobscot,46.161,-68.465,l;ME,Piscataquis,46.473,-69.180,l;ME,Washington,45.065,-67.472,l;ME,Washington,45.355,-67.919,l;MI,Barry,42.491,-85.384,l;MI,Cass,41.803,-86.090,l;MI,Hillsdale,41.880,-84.566,l;MI,Jackson,42.394,-84.348,l;MI,Lake,44.045,-86.029,l;MI,Lapeer,43.086,-83.425,l;MI,Livingston,42.514,-83.950,l;MI,Oakland,42.557,-83.415,l;MI,Oakland,42.641,-83.436,l;MI,St. Joseph,41.957,-85.705,l;MI,Washtenaw,42.203,-83.953,l;MI,Wexford,44.300,-85.477,l;MN,Cass,46.915,-94.473,l;MN,Crow Wing,46.670,-94.141,l;MN,Otter Tail,46.352,-95.891,l;MN,Otter Tail,46.547,-95.852,l;MN,Ramsey,45.097,-93.098,l;MN,Scott,44.606,-93.563,l;MN,St. Louis,47.392,-92.491,l;MN,Stearns,45.494,-94.286,l;MN,Wright,45.275,-94.125,l;MS,Leflore,33.445,-90.152,l;NH,Merrimack,43.426,-71.954,l;NH,Rockingham,43.192,-71.262,l;NY,Fulton,43.188,-74.600,l;NY,Jefferson,43.939,-75.686,l;NY,Lewis,43.689,-75.288,l;NY,Oswego,43.236,-76.225,l;NY,St. Lawrence,44.341,-74.855,l;NY,St. Lawrence,44.388,-75.604,l;NY,Westchester,41.128,-73.800,l;SD,Aurora,43.623,-98.513,l;UT,Garfield,38.094,-111.416,l;WI,Iron,46.256,-90.351,l;WI,Kenosha,42.517,-87.940,l;WI,Polk,45.292,-92.621,l;WI,Portage,44.325,-89.330,l;WI,Shawano,45.005,-89.221,l;WI,Walworth,42.788,-88.552,l;WI,Waushara,43.985,-89.552,l
+Pleasant Lake Campground|ME,Washington,45.059,-67.491,;MI,Jackson,42.401,-84.347,
+Pleasant Lake Cemetery|IN,Steuben,41.575,-85.009,g;NY,St. Lawrence,44.405,-75.592,g
+Pleasant Lake Chapel|MI,Wexford,44.294,-85.479,c
+Pleasant Lake Church|MI,Jackson,42.387,-84.339,c;MI,Jackson,42.412,-84.349,c
+Pleasant Lake Dam|ME,Washington,45.065,-67.472,d;NH,Merrimack,43.420,-71.940,d;NH,Rockingham,43.202,-71.271,d
+Pleasant Lake Elementary School|IN,Steuben,41.574,-85.013,s
+Pleasant Lake National Wildlife Refuge|ND,Benson,48.350,-99.805,p
+Pleasant Lake Rest Area|ND,Benson,48.340,-99.801,
+Pleasant Lake School|MI,Washtenaw,42.209,-83.957,s;MI,Wexford,44.294,-85.490,s;SD,Aurora,43.642,-98.664,s
+Pleasant Lake Shores Campground|ME,Penobscot,44.868,-69.126,
+Pleasant Lake State Game Management Area|IA,Dickinson,43.405,-95.027,p
+Pleasant Lake State Public Shooting Area|SD,Aurora,43.601,-98.535,p
+Pleasant Lake Station|MA,Barnstable,41.714,-70.082,x
+Pleasant Lake Townhall|SD,Aurora,43.636,-98.498,
+Pleasant Lane Baptist Church|AR,Ashley,33.165,-91.943,c;DC,District of Columbia,38.882,-76.999,c
+Pleasant Lane Church|SC,Edgefield,33.925,-82.010,c
+Pleasant Lane Elementary School|IL,DuPage,41.897,-88.016,s
+Pleasant Lane School|SC,Edgefield,33.925,-82.010,sx;SC,Edgefield,33.932,-82.008,sx
+Pleasant Lawn Cemetery|NY,Oswego,43.402,-76.140,g;SD,Charles Mix,43.242,-98.688,g
+Pleasant Lawn School|IA,Henry,41.017,-91.495,s;KS,Rawlins,39.973,-101.103,sx;WI,Racine,42.720,-88.090,s
+Pleasant Lawn Stock Farm|WI,Richland,43.227,-90.511,
+Pleasant Lea Elementary School|MO,Jackson,38.900,-94.390,s
+Pleasant Lea Middle School|MO,Jackson,38.899,-94.388,s
+Pleasant Love Missionary Baptist Church|MI,Genesee,43.094,-83.691,c
+Pleasantland Farm|IL,Tazewell,40.721,-89.356,

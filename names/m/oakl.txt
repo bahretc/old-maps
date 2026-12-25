@@ -1,0 +1,555 @@
+Oak - Land Junior High School|MN,Washington,44.961,-92.864,s
+Oak Lake|AR,Miller,33.192,-93.773,q;CA,San Diego,33.143,-117.273,l;GA,Columbia,33.494,-82.154,l;IA,Kossuth,43.124,-94.172,l;IL,Perry,38.012,-89.431,l;IN,Clark,38.556,-85.770,l;KY,Ballard,37.142,-89.047,l;MI,Oscoda,44.828,-84.246,l;MN,Becker,46.859,-95.901,l;MN,Carver,44.957,-93.797,l;MN,Cass,46.984,-94.401,l;MN,Hubbard,47.168,-94.714,l;MN,Itasca,47.609,-93.516,l;MN,Lincoln,44.537,-96.242,l;MN,Pine,46.387,-92.595,l;MN,Polk,47.662,-95.954,l;MN,Polk,47.662,-95.963,l;MO,Adair,40.142,-92.623,l;NE,Lancaster,40.832,-96.710,l;PA,Fayette,39.802,-79.559,l;SD,Brookings,44.516,-96.529,l;TX,McLennan,31.575,-97.009,l;WA,King,47.318,-122.035,l;WA,Mason,47.488,-123.008,l;WI,Burnett,45.934,-92.133,l;WI,Forest,45.475,-88.936,l;WI,Iron,46.286,-89.998,l;WI,Lincoln,45.275,-89.613,l;WI,Washburn,45.784,-91.771,l;WI,Washburn,46.018,-92.031,l
+Oak Lake Air Strip|MN,Polk,47.660,-95.945,a
+Oak Lake Baptist Church|WA,King,47.699,-122.347,c
+Oak Lake Campground|MN,Pine,46.380,-92.597,
+Oak Lake Church|MN,Pine,46.396,-92.593,c
+Oak Lake Community Cemetery|MN,Pine,46.397,-92.595,g
+Oak Lake Dam|GA,Columbia,33.496,-82.154,d;IA,Kossuth,43.127,-94.180,d;MO,Adair,40.140,-92.624,d;PA,Fayette,39.805,-79.560,d;TX,McLennan,31.574,-97.010,d
+Oak Lake Evangelical Free Church|NE,Lancaster,40.845,-96.720,c
+Oak Lake Girl Scout Camp|SD,Brookings,44.516,-96.529,p
+Oak Lake Orchard|MN,Carlton,46.399,-92.583,
+Oak Lake Outlet Dam|MN,Polk,47.662,-95.954,d
+Oak Lake Park|FL,Broward,26.040,-80.201,p
+Oak Lake Rest Area|MN,Polk,47.654,-95.961,
+Oak Lake School|MN,Carver,44.963,-93.798,sx
+Oak Lakes|ND,Rolette,48.963,-99.805,l
+Oak Land Cemetery|MN,Crow Wing,46.272,-94.305,g
+Oak Land Pentecostal Church|IL,Cook,41.764,-87.576,c
+Oak Landing|GA,Wayne,31.567,-81.757,
+Oak Lane|AL,Clay,33.490,-85.676,x
+Oak Lane Branch Library Free Library of Philadelphia|PA,Philadelphia,40.055,-75.138,
+Oak Lane Cemetery|IA,Mitchell,43.459,-92.940,g
+Oak Lane Country Club|CT,New Haven,41.320,-73.010,
+Oak Lane Dairy Farm|MN,Stearns,45.628,-94.998,
+Oak Lane Dam|AL,Morgan,34.408,-86.975,d
+Oak Lane Day School|PA,Montgomery,40.126,-75.257,s
+Oak Lane Golf Club|MI,Ingham,42.676,-84.172,
+Oak Lane Park|NJ,Passaic,40.943,-74.229,p
+Oak Lane Reservoir|PA,Philadelphia,40.049,-75.126,l
+Oak Lane School|NC,Person,36.274,-79.097,s
+Oak Lane Wellness and Rehabilitative Center|LA,St. Landry,30.500,-92.429,
+Oak Law School|MO,Pulaski,37.954,-92.389,sx
+Oak Lawn Alliance Church|IL,Cook,41.719,-87.728,c
+Oak Lawn Bible Chapel|IL,Cook,41.698,-87.728,c
+Oak Lawn Bible Church|IL,Cook,41.721,-87.755,c
+Oak Lawn Branch Cranston Public Library|RI,Providence,41.751,-71.486,
+Oak Lawn Branch Library|TX,Dallas,29.964,-96.812,
+Oak Lawn Cemetery|AL,Jackson,34.876,-85.606,g;FL,Columbia,30.194,-82.641,g;GA,Peach,32.546,-83.902,g;IA,Fayette,42.998,-91.965,g;IA,Howard,43.379,-92.090,g;IA,Sac,42.261,-94.886,g;IA,Van Buren,40.740,-91.960,g;IL,Lawrence,38.585,-87.652,g;IL,Livingston,41.094,-88.481,g;IL,Madison,38.760,-89.952,g;IN,Wells,40.875,-85.165,g;MI,St. Joseph,41.791,-85.416,g;MN,Freeborn,43.500,-93.502,g;MN,Marshall,48.188,-96.998,g;MO,DeKalb,39.892,-94.366,g;MO,Howell,36.724,-91.842,g;MO,Nodaway,40.361,-94.670,g;MO,Pulaski,37.852,-92.402,g;MS,Stone,30.715,-89.144,g;ND,Pembina,48.761,-97.928,g;NY,Ontario,42.917,-77.012,g;OH,Erie,41.441,-82.783,g;PA,Fayette,39.903,-79.741,g;PA,Jefferson,40.930,-78.937,g;TX,Burleson,30.362,-96.545,g;TX,Delta,33.368,-95.669,g;TX,Milam,30.657,-96.987,g;VA,Rockingham,38.391,-78.963,g;VA,Suffolk (city),36.733,-76.588,g;WI,Dane,43.254,-89.088,g;WI,Marquette,43.723,-89.351,g;WI,Sauk,43.591,-90.136,g
+Oak Lawn Cemetery and Mausoleum|PA,Luzerne,41.225,-75.915,g
+Oak Lawn Christian Church|IL,Cook,41.722,-87.756,c
+Oak Lawn Church|GA,Peach,32.531,-83.963,c;IA,Iowa,41.816,-92.202,c;NC,Forsyth,36.083,-80.164,c
+Oak Lawn Community Center|OK,Stephens,34.623,-98.019,
+Oak Lawn Community Church|IL,Cook,41.728,-87.781,c
+Oak Lawn Fire Department Station 1|IL,Cook,41.705,-87.731,
+Oak Lawn Fire Department Station 2|IL,Cook,41.722,-87.782,
+Oak Lawn Fire Department Station 3|IL,Cook,41.721,-87.754,
+Oak Lawn High School|IL,Cook,41.722,-87.768,s
+Oak Lawn Mausoleum and Memory Gardens|VA,Staunton (city),38.182,-79.084,g
+Oak Lawn Memorial Gardens|IL,Knox,41.012,-90.384,g;KS,Johnson,38.875,-94.759,g;PA,Adams,39.848,-77.278,g
+Oak Lawn Memorial Park|OR,Benton,44.543,-123.288,g
+Oak Lawn Methodist Episcopal Church South|TX,Dallas,32.808,-96.809,c
+Oak Lawn Park|MI,St. Joseph,41.791,-85.420,p;MS,Monroe,33.841,-88.582,g
+Oak Lawn Plantation|AL,Perry,32.420,-87.515,x;LA,Jefferson,29.963,-90.165,x
+Oak Lawn Police Department|IL,Cook,41.721,-87.753,
+Oak Lawn Public Library|IL,Cook,41.720,-87.753,
+Oak Lawn School|RI,Providence,41.746,-71.483,s;TX,Ellis,32.385,-96.836,s;WI,Dane,43.254,-89.088,sx;WI,Dodge,43.596,-88.775,s;WI,Dunn,45.134,-92.023,sx;WI,Fond du Lac,43.870,-88.870,sx;WI,Polk,45.224,-92.712,sx
+Oak Lawn Shopping Center|IL,Cook,41.719,-87.724,
+Oak Lawn United Methodist Church|TX,Dallas,32.808,-96.809,c
+Oak Lawn Village Hall|IL,Cook,41.721,-87.752,
+Oak Lawn Village Historic District|RI,Providence,41.750,-71.480,p
+Oak Lawn and Christian Hill Cemetery|PA,Lycoming,41.328,-76.938,g
+Oak Leaf Cemetery|MN,Anoka,45.371,-93.211,g
+Oak Leaf Center Business Park|IL,Will,41.513,-88.134,
+Oak Leaf Church|MS,Noxubee,33.123,-88.694,c
+Oak Leaf City Hall|TX,Ellis,32.521,-96.850,
+Oak Leaf Country Club|IL,Macoupin,39.444,-89.800,
+Oak Leaf Grange Hall|MN,Chisago,45.581,-93.064,
+Oak Leaf Hill Farm|NY,Dutchess,41.787,-73.624,
+Oak Leaf Island|CA,Glenn,39.426,-121.887,i
+Oak Leaf Mine|AL,Walker,33.763,-87.176,n
+Oak Leaf Park|MN,McLeod,44.758,-94.159,p
+Oak Leaf School|IL,Clark,39.313,-87.951,sx;WI,Outagamie,44.552,-88.368,sx;WI,Wood,44.548,-90.181,sx
+Oak Leaf West Park|MN,Dakota,44.782,-93.253,p
+Oak Ledge Camp|ME,Cumberland,43.855,-69.890,
+Oak Ledge Pond|CT,Litchfield,41.825,-73.474,l
+Oak Level|AL,Cullman,34.190,-86.721,;VA,Halifax,36.735,-79.106,
+Oak Level Baptist Church|AL,Cullman,34.189,-86.721,c
+Oak Level Baptist Church Cemetery|AL,Cullman,34.189,-86.721,g
+Oak Level Cemetery|KY,Calloway,36.600,-88.070,g;KY,Marshall,36.868,-88.466,g;NC,Vance,36.472,-78.322,g;VA,Halifax,36.733,-79.107,g
+Oak Level Church|AL,Cleburne,33.850,-85.480,c;GA,Houston,32.492,-83.739,cx;GA,Houston,32.521,-83.691,c;NC,Caswell,36.530,-79.161,c;NC,Franklin,36.039,-78.449,c;NC,Nash,35.876,-77.946,c;NC,Nash,35.949,-77.910,c;NC,Rockingham,36.260,-80.009,c;NC,Warren,36.475,-78.312,c;NC,Wilkes,36.305,-80.971,c;VA,Henry,36.798,-79.973,c;VA,Shenandoah,38.750,-78.508,c
+Oak Level Heights Baptist Church|FL,Orange,28.568,-81.544,c
+Oak Level Presbyterian Church|VA,Halifax,36.734,-79.107,c
+Oak Level School|NC,Nash,35.956,-77.903,sx;VA,Mecklenburg,36.626,-78.691,sx;VA,Pittsylvania,36.624,-79.650,sx
+Oak Level Volunteer Fire Department|VA,Halifax,36.739,-79.101,
+Oak Library|CT,Litchfield,41.587,-73.089,
+Oak Lodge Church|OK,Le Flore,35.260,-94.574,c
+Oak Lodge Sanitary District|OR,Clackamas,45.424,-122.652,
+Oak Log Cemetery|WV,Mingo,37.569,-81.872,g
+Oak Log Slough|AL,Tuscaloosa,33.339,-87.768,l
+Oak Long Missionary Baptist Church Cemetery|GA,Miller,31.086,-84.806,g
+OakLeaf Clinics - Eau Claire Medical Clinic|WI,Eau Claire,44.778,-91.446,h
+Oakla Church of God|KY,Bath,38.248,-83.727,c
+Oaklake Village Shopping Center|FL,Gadsden,30.625,-84.844,
+Oakland|IA,Pottawattamie,41.310,-95.397,;MD,St. Mary's,38.370,-76.582,;MN,Freeborn,43.673,-93.088,;NE,Burt,41.835,-96.468,;WA,Mason,47.230,-123.082,
+Oakland - Promise Land Volunteer Fire Department Station 1|AR,Marion,36.459,-92.576,
+Oakland 3 WR 1801 Dam|WI,Jefferson,43.000,-88.970,d
+Oakland Academy|MI,Kalamazoo,42.226,-85.612,s
+Oakland Acres Dam|IA,Jasper,41.718,-92.827,d
+Oakland Acres Golf Club|IA,Jasper,41.721,-92.821,
+Oakland Airport Police Department|CA,Alameda,37.730,-122.209,
+Oakland Alternative High School|WA,Pierce,47.230,-122.486,s
+Oakland Apartments|MN,St. Louis,46.822,-92.081,
+Oakland Army Terminal|CA,Alameda,37.817,-122.301,x
+Oakland Avenue Church|PA,Mercer,41.236,-80.499,c
+Oakland Avenue Historic District|RI,Providence,41.838,-71.445,p
+Oakland Avenue Missionary Baptist Church|MI,Wayne,42.367,-83.066,c
+Oakland Avenue Presbyterian Church|SC,York,34.936,-81.028,c
+Oakland Avenue School|NY,Fulton,43.053,-74.335,s;SC,Spartanburg,34.953,-81.922,sx
+Oakland Avenue Seventh Day Adventist Church|SC,Florence,34.207,-79.759,c
+Oakland Avenue United Methodist Church|MN,Hennepin,44.923,-93.266,c
+Oakland Aviation High School|CA,Alameda,37.734,-122.214,s
+Oakland Baptist Cemetery|GA,Marion,32.469,-84.539,g
+Oakland Baptist Church|AL,Limestone,34.730,-86.809,c;GA,Henry,33.427,-84.215,c;GA,Houston,32.594,-83.653,c;GA,Marion,32.469,-84.541,c;GA,Meriwether,33.107,-84.594,c;KY,Gallatin,38.726,-84.849,c;KY,Jefferson,38.219,-85.776,c;LA,Caddo,32.496,-93.723,c;LA,Jefferson,29.975,-90.254,c;LA,Rapides,31.174,-92.423,c;MS,Alcorn,34.906,-88.487,c;SC,Chesterfield,34.708,-80.111,c;SC,York,34.946,-81.033,c;TN,Grainger,36.178,-83.492,c;TN,Robertson,36.501,-86.829,c;VA,Alexandria (city),38.826,-77.087,c;VA,Roanoke (city),37.303,-79.946,c
+Oakland Baptist Church Cemetery|MS,Tippah,34.972,-88.979,g
+Oakland Bay|WA,Mason,47.230,-123.054,b
+Oakland Bay Junior High School|WA,Mason,47.233,-123.121,s
+Oakland Beach|NY,Westchester,40.959,-73.680,e;RI,Kent,41.684,-71.397,
+Oakland Beach Elementary School|RI,Kent,41.699,-71.399,s
+Oakland Beach Park|MN,Scott,44.737,-93.386,p
+Oakland Branch Library|OR,Douglas,43.424,-123.294,
+Oakland Building|NY,Queens,40.756,-73.758,
+Oakland Camp|CA,San Mateo,37.277,-122.281,
+Oakland Catholic High School|PA,Allegheny,40.448,-79.949,s
+Oakland Catholic High School Library|PA,Allegheny,40.448,-79.949,
+Oakland Cemetery|AL,Jefferson,33.496,-86.899,g;AL,Limestone,34.643,-86.949,g;AR,Baxter,36.491,-92.488,g;AR,Bradley,33.606,-92.055,g;AR,Dallas,33.821,-92.404,g;AR,Drew,33.635,-91.797,g;AR,Faulkner,35.157,-92.279,g;AR,Jackson,35.494,-91.446,g;AR,Pope,35.270,-93.131,g;AR,Pope,35.290,-92.920,g;AR,Prairie,34.786,-91.468,g;AR,Yell,35.025,-93.192,g;FL,Bay,30.167,-85.674,g;FL,Hillsborough,27.979,-82.419,g;FL,Leon,30.452,-84.286,g;FL,Madison,30.392,-83.510,g;FL,Polk,28.009,-81.733,g;GA,Dooly,32.258,-83.836,g;GA,Fulton,33.749,-84.373,g;GA,Greene,33.645,-83.251,g;GA,Telfair,32.084,-82.920,g;GA,Ware,31.229,-82.339,g;IA,Adams,41.033,-94.794,g;IA,Allamakee,43.258,-91.472,g;IA,Appanoose,40.682,-92.697,g;IA,Appanoose,40.735,-92.861,g;IA,Bremer,42.656,-92.457,g;IA,Clay,42.928,-95.344,g;IA,Clinton,41.897,-90.180,g;IA,Crawford,41.997,-95.348,g;IA,Dallas,41.522,-94.002,g;IA,Delaware,42.498,-91.456,g;IA,Grundy,42.221,-92.816,g;IA,Johnson,41.670,-91.519,g;IA,Johnson,41.813,-91.510,g;IA,Lee,40.402,-91.407,g;IA,Lee,40.498,-91.596,g;IA,Lee,40.625,-91.367,g;IA,Lee,40.625,-91.368,g;IA,Louisa,41.175,-91.303,g;IA,Louisa,41.344,-91.377,g;IA,Ringgold,40.669,-94.165,g;IA,Ringgold,40.893,-94.263,g;IA,Sac,42.427,-94.992,g;IA,Sac,42.432,-94.993,g;IA,Webster,42.522,-94.178,g;IA,Winnebago,43.277,-93.635,g;IL,Bureau,41.365,-89.483,g;IL,Coles,39.660,-88.026,g;IL,Hancock,40.339,-91.435,g;IL,Jackson,37.739,-89.230,g;IL,McHenry,42.318,-88.463,g;IL,Menard,40.000,-89.857,g;IL,Morgan,39.827,-90.554,g;IL,Stephenson,42.282,-89.663,g;IL,Winnebago,42.419,-89.312,g;IN,Montgomery,40.149,-87.017,g;IN,Newton,40.962,-87.451,g;IN,Parke,39.803,-87.372,g;IN,Wells,40.786,-85.086,g;KY,Campbell,38.858,-84.400,g;KY,Graves,36.584,-88.505,g;KY,Marshall,36.979,-88.480,g;KY,Mercer,37.761,-84.907,g;LA,Bossier,32.462,-93.522,g;LA,Caddo,32.509,-93.755,g;MA,Middlesex,42.692,-71.350,g;MA,Norfolk,42.145,-71.396,g;MA,Norfolk,42.184,-71.050,g;MD,Garrett,39.409,-79.403,g;MI,Muskegon,43.346,-86.236,g;MI,Oakland,42.702,-83.185,g;MN,Hennepin,44.985,-93.754,g;MN,McLeod,44.879,-94.370,g;MN,Morrison,45.965,-94.350,g;MN,Polk,47.554,-95.560,g;MN,Polk,47.736,-95.849,g;MN,Ramsey,44.969,-93.099,g;MN,Stearns,45.728,-94.928,g;MN,Washington,45.199,-92.781,g;MN,Winona,44.034,-91.767,g;MO,Boone,38.818,-92.308,g;MO,Clinton,39.463,-94.312,g;MO,Jackson,39.079,-94.220,g;MO,Jefferson,38.125,-90.665,g;MO,Randolph,39.419,-92.421,g;MO,Ste. Genevieve,37.830,-90.351,g;MS,Itawamba,34.285,-88.236,g;MS,Warren,32.384,-90.675,g;MS,Washington,33.442,-90.988,g;NC,Nash,35.962,-77.966,g;NC,Transylvania,35.112,-82.952,g;NH,Belknap,43.619,-71.539,g;NY,Livingston,42.573,-77.969,g;NY,Niagara,43.270,-78.994,g;NY,Suffolk,40.993,-72.294,g;NY,Westchester,40.939,-73.880,g;OH,Adams,39.008,-83.633,g;OH,Crawford,40.911,-82.782,g;OH,Darke,40.156,-84.504,g;OH,Morgan,39.509,-81.734,g;OH,Richland,40.872,-82.666,g;OH,Van Wert,40.989,-84.595,g;OK,Canadian,35.594,-97.877,g;OK,Le Flore,35.042,-94.631,g;OK,Marshall,34.099,-96.789,g;OR,Douglas,43.438,-123.304,g;PA,Armstrong,40.971,-79.347,g;PA,Indiana,40.765,-78.981,g;PA,Monroe,41.167,-75.276,g;PA,Philadelphia,40.024,-75.100,g;PA,Warren,41.833,-79.142,g;RI,Kent,41.694,-71.560,g;RI,Providence,41.784,-71.402,g;SC,Beaufort,32.408,-80.583,g;SC,Cherokee,35.060,-81.650,g;SC,Chesterfield,34.708,-80.112,g;SC,Orangeburg,33.372,-80.985,g;SD,Faulk,45.071,-99.492,g;TN,Blount,35.691,-84.040,g;TN,Davidson,36.273,-86.878,g;TN,Fayette,35.226,-89.516,g;TN,Grainger,36.177,-83.492,g;TN,Hardin,35.330,-88.217,g;TN,Jefferson,36.052,-83.472,g;TN,Monroe,35.615,-84.191,g;TN,Robertson,36.500,-86.830,g;TN,Washington,36.273,-82.621,g;TX,Comanche,32.142,-98.713,g;TX,Dallas,32.762,-96.757,g;TX,Grimes,30.390,-96.101,g;TX,Grimes,30.567,-95.941,g;TX,Hopkins,33.214,-95.779,g;TX,Johnson,32.267,-97.221,g;TX,Kaufman,32.737,-96.293,g;TX,Van Zandt,32.567,-95.760,g;VA,Carroll,36.642,-80.835,g;VA,Halifax,36.764,-78.775,g;VA,Hampton (city),37.034,-76.329,g;VA,King George,38.288,-77.321,g;VA,King George,38.338,-77.087,g;VA,Louisa,38.029,-78.012,g;VA,Richmond,37.906,-76.570,g;VA,Sussex,36.940,-77.166,g;VT,Windsor,43.312,-72.499,g;WI,Burnett,45.952,-92.314,g;WI,Chippewa,44.956,-90.926,g;WI,Pepin,44.492,-92.259,g;WI,St. Croix,45.177,-92.549,g;WV,Morgan,39.484,-78.247,g
+Oakland Cemetery and Mausoleum|PA,Indiana,40.613,-79.169,g
+Oakland Centennial City Park|IL,Coles,39.655,-88.028,p
+Oakland Center|GA,Gwinnett,33.953,-84.061,s
+Oakland Center Cemetery|WI,Jefferson,42.977,-88.953,g
+Oakland Center School|IL,Schuyler,40.234,-90.508,sx
+Oakland Chapel|MS,Warren,32.547,-90.736,c;OH,Lawrence,38.601,-82.564,c
+Oakland Chapel Cemetery|OH,Lawrence,38.602,-82.565,g
+Oakland Charter Academy|CA,Alameda,37.775,-122.213,s
+Oakland Charter High School|CA,Alameda,37.802,-122.270,s
+Oakland Children's Academy|MI,Oakland,42.549,-83.104,s
+Oakland Christian Church|IA,Pottawattamie,41.308,-95.396,c;IL,Coles,39.656,-88.028,c;KS,Shawnee,39.070,-95.637,c;KY,Franklin,38.343,-84.746,cx;VA,Suffolk (city),36.853,-76.590,c
+Oakland Christian Reformed Church|MI,Allegan,42.743,-85.920,c
+Oakland Christian Reformed Church Historical Marker|MI,Allegan,42.738,-85.920,p
+Oakland Christian School|MI,Oakland,42.689,-83.231,s
+Oakland Church|AL,Madison,34.780,-86.749,cx;AR,Jackson,35.493,-91.446,c;AR,Jefferson,34.233,-92.034,c;AR,Johnson,35.455,-93.425,c;AR,Washington,36.123,-94.102,c;FL,Okaloosa,30.423,-86.650,c;FL,Taylor,30.164,-83.803,c;GA,Chatham,32.033,-81.188,c;GA,Dooly,32.258,-83.836,cx;GA,Jeff Davis,31.901,-82.509,c;GA,Marion,32.452,-84.536,c;IA,Louisa,41.175,-91.303,c;IL,Greene,39.455,-90.350,cx;IL,Jefferson,38.169,-89.026,c;IN,Howard,40.446,-86.371,c;IN,Jay,40.553,-85.087,c;IN,Sullivan,38.970,-87.463,c;KY,Boyd,38.384,-82.638,c;KY,Boyd,38.400,-82.655,c;KY,Bracken,38.623,-84.082,c;KY,Campbell,38.973,-84.338,c;KY,Carter,38.397,-83.148,c;KY,Logan,36.653,-86.922,c;KY,Marshall,36.976,-88.476,c;KY,Muhlenberg,37.276,-87.001,c;KY,Pendleton,38.631,-84.233,c;KY,Trigg,36.779,-87.800,c;MN,Freeborn,43.674,-93.168,c;MO,Carroll,39.611,-93.479,c;MO,Greene,37.224,-93.188,c;MO,Harrison,40.321,-94.063,c;MO,Jefferson,38.125,-90.665,c;MO,Laclede,37.634,-92.541,c;MO,Lafayette,38.970,-93.843,cx;MO,Ralls,39.550,-91.667,c;MO,Texas,37.426,-92.089,cx;MS,Chickasaw,33.783,-89.042,cx;MS,Newton,32.424,-89.003,c;MS,Tippah,34.969,-88.976,c;MS,Warren,32.383,-90.676,c;NC,Gaston,35.276,-81.110,c;NC,Johnston,35.566,-78.528,c;NC,Wayne,35.409,-78.138,c;OH,Brown,38.994,-83.934,c;PA,Armstrong,40.969,-79.345,c;PA,Venango,41.505,-79.731,c;TN,Davidson,36.273,-86.877,c;TN,Hardin,35.330,-88.215,c;TN,Monroe,35.584,-84.432,c;TN,Montgomery,36.606,-87.276,c;TX,Hopkins,33.212,-95.767,c;TX,Rusk,32.156,-94.707,c;VA,Alleghany,37.802,-79.860,c;VA,Bedford,37.365,-79.392,c;VA,Carroll,36.643,-80.836,c;VA,Culpeper,38.404,-77.740,c;VA,King George,38.338,-77.081,c;VA,Louisa,37.758,-77.867,c;VA,Lunenburg,36.872,-78.140,c;VA,Pittsylvania,36.757,-79.388,c;VA,Prince George,37.138,-77.299,c;VA,Richmond,37.905,-76.569,c;VA,Richmond (city),37.497,-77.444,c;WI,Douglas,46.532,-91.993,c;WV,Hancock,40.460,-80.560,c;WV,Jefferson,39.267,-77.838,c
+Oakland Church of Christ|AL,Lauderdale,34.846,-87.802,c;AL,Limestone,34.823,-87.090,c;OR,Douglas,43.428,-123.287,c
+Oakland Church of God Cemetery|GA,Marion,32.452,-84.536,g
+Oakland Church of the Brethren|OH,Darke,40.153,-84.503,c;TN,Blount,35.690,-84.040,c
+Oakland Church of the Nazarene|IA,Linn,42.022,-91.684,c;KS,Shawnee,39.069,-95.636,c
+Oakland City Church|GA,Fulton,33.723,-84.424,c;GA,Fulton,33.724,-84.423,c
+Oakland City College|CA,Alameda,37.796,-122.258,s;CA,Alameda,37.842,-122.269,s;IN,Gibson,38.339,-87.352,s
+Oakland City Country Club|IN,Gibson,38.332,-87.355,
+Oakland City Elementary School|IN,Gibson,38.330,-87.352,s
+Oakland City Fire Department|IN,Gibson,38.340,-87.345,
+Oakland City Hall|CA,Alameda,37.805,-122.272,;OR,Douglas,43.424,-123.294,;TN,Fayette,35.227,-89.511,
+Oakland City Park|GA,Fulton,33.719,-84.429,p;NE,Burt,41.832,-96.478,p
+Oakland City Park Campground|NE,Burt,41.832,-96.478,
+Oakland City Police Department|IN,Gibson,38.339,-87.344,
+Oakland City Station|GA,Fulton,33.716,-84.425,
+Oakland City Townhall|MN,Freeborn,43.674,-93.089,
+Oakland Club|SC,Berkeley,33.453,-80.073,
+Oakland College|MS,Claiborne,31.879,-91.142,sx
+Oakland College Cemetery|MS,Claiborne,31.879,-91.143,g
+Oakland Colony School|CA,Tulare,36.155,-119.358,s
+Oakland Comm College Southeast Campus|MI,Oakland,42.484,-83.146,s
+Oakland Comm College at Orchard Ridge|MI,Oakland,42.493,-83.358,s
+Oakland Community Cemetery|GA,Gwinnett,33.952,-84.062,g
+Oakland Community Center|KS,Shawnee,39.067,-95.644,
+Oakland Community Center Community Police Department|KS,Shawnee,39.067,-95.644,
+Oakland Community College|MI,Oakland,42.493,-83.370,s;MI,Oakland,42.622,-83.430,s;MI,Oakland,42.645,-83.224,s
+Oakland Community Day School|CA,Alameda,37.788,-122.178,s
+Oakland Community Fire Protection District|IL,Coles,39.654,-88.027,
+Oakland Convention Center|CA,Alameda,37.802,-122.273,
+Oakland Convention Center Heliport|CA,Alameda,37.802,-122.275,a
+Oakland Corners|PA,Venango,41.535,-79.765,
+Oakland Country Club|IA,Pottawattamie,41.317,-95.391,
+Oakland County Administrative Offices|MI,Oakland,42.657,-83.332,
+Oakland County Cemetery|MI,Oakland,42.661,-83.327,g
+Oakland County Courthouse|MI,Oakland,42.655,-83.323,
+Oakland County Courthouse Historical Marker|MI,Oakland,42.655,-83.326,p
+Oakland County District Courthouse|MI,Oakland,42.462,-83.105,;MI,Oakland,42.470,-83.360,;MI,Oakland,42.579,-83.281,
+Oakland County Health Department|MI,Oakland,42.658,-83.332,
+Oakland County Historical Marker|MI,Oakland,42.655,-83.326,p
+Oakland County International Airport|MI,Oakland,42.663,-83.417,a
+Oakland County Research Library|MI,Oakland,42.656,-83.330,
+Oakland County Sheriff's Office|MI,Oakland,42.655,-83.323,
+Oakland County Sheriff's Office Commerce Township Substation|MI,Oakland,42.557,-83.517,
+Oakland Cove|MD,St. Mary's,38.163,-76.514,b
+Oakland Craig Elementary School|NE,Burt,41.836,-96.467,s
+Oakland Craig Senior High|NE,Burt,41.836,-96.464,s
+Oakland Crossing|MS,Washington,33.423,-90.922,x
+Oakland Cumberland Presbyterian Church|KY,Marshall,36.979,-88.479,c;TN,Washington,36.274,-82.622,c
+Oakland Dam|PA,Susquehanna,41.944,-75.617,d
+Oakland District Volunteer Fire Department|WV,Hancock,40.451,-80.580,
+Oakland Drive Christian Church|MI,Kalamazoo,42.210,-85.613,c
+Oakland Drive Church of Christ|TX,Taylor,32.482,-99.750,c
+Oakland Elementary School|CO,Denver,39.778,-104.819,s;GA,Gilmer,34.635,-84.388,s;GA,Henry,33.430,-84.197,s;IL,McLean,40.473,-88.969,s;IN,Madison,40.263,-85.833,s;IN,Tippecanoe,40.411,-86.872,s;MD,Garrett,39.408,-79.404,s;MS,Yalobusha,34.058,-89.918,s;NC,Rutherford,35.333,-81.923,s;OH,Guernsey,40.035,-81.582,s;OR,Douglas,43.428,-123.298,s;SC,Charleston,32.787,-80.036,s;SC,Sumter,33.986,-80.491,s;TN,Fayette,35.231,-89.517,s;VA,Carroll,36.643,-80.838,s;VA,Suffolk (city),36.848,-76.591,s
+Oakland Elevator|IA,Pottawattamie,41.289,-95.404,
+Oakland Evergreen Cemetery|WI,Jefferson,42.953,-88.954,g
+Oakland Executive Center|CA,Alameda,37.747,-122.205,
+Oakland Family Practice|NE,Burt,41.835,-96.466,h
+Oakland Farm|ME,York,43.111,-70.657,x;OH,Wayne,40.951,-81.863,;WI,Richland,43.301,-90.444,;WI,Richland,43.456,-90.613,;WI,Richland,43.530,-90.661,
+Oakland Farms|NY,Cayuga,43.053,-76.571,
+Oakland Farms Lake|MO,Cass,38.565,-94.459,l
+Oakland Farms Lake Dam|MO,Cass,38.565,-94.459,d
+Oakland Field|IL,Jackson,37.728,-89.231,p
+Oakland Fire Department|AL,Lauderdale,34.841,-87.798,;ME,Kennebec,44.548,-69.712,;NJ,Bergen,41.025,-74.239,
+Oakland Fire Department Engine 25|CA,Alameda,37.809,-122.191,
+Oakland Fire Department Station 1|CA,Alameda,37.808,-122.275,
+Oakland Fire Department Station 10|CA,Alameda,37.819,-122.252,
+Oakland Fire Department Station 12|CA,Alameda,37.799,-122.268,
+Oakland Fire Department Station 13|CA,Alameda,37.778,-122.228,
+Oakland Fire Department Station 15|CA,Alameda,37.816,-122.266,
+Oakland Fire Department Station 16|CA,Alameda,37.803,-122.230,
+Oakland Fire Department Station 17|CA,Alameda,37.786,-122.197,
+Oakland Fire Department Station 18|CA,Alameda,37.772,-122.207,
+Oakland Fire Department Station 19|CA,Alameda,37.846,-122.250,
+Oakland Fire Department Station 2|NJ,Bergen,41.037,-74.227,
+Oakland Fire Department Station 20|CA,Alameda,37.745,-122.170,
+Oakland Fire Department Station 21|CA,Alameda,37.790,-122.150,
+Oakland Fire Department Station 22|CA,Alameda,37.714,-122.222,
+Oakland Fire Department Station 23|CA,Alameda,37.770,-122.173,
+Oakland Fire Department Station 24|CA,Alameda,37.823,-122.203,
+Oakland Fire Department Station 26|CA,Alameda,37.751,-122.156,
+Oakland Fire Department Station 27|CA,Alameda,37.730,-122.201,
+Oakland Fire Department Station 28|CA,Alameda,37.751,-122.123,
+Oakland Fire Department Station 29|CA,Alameda,37.759,-122.198,
+Oakland Fire Department Station 3|CA,Alameda,37.811,-122.293,;NJ,Bergen,41.009,-74.242,
+Oakland Fire Department Station 4|CA,Alameda,37.790,-122.248,
+Oakland Fire Department Station 5|CA,Alameda,37.825,-122.276,
+Oakland Fire Department Station 6|CA,Alameda,37.840,-122.198,
+Oakland Fire Department Station 7|CA,Alameda,37.860,-122.234,
+Oakland Fire Department Station 8|CA,Alameda,37.837,-122.261,
+Oakland Fire Prevention Bureau|CA,Alameda,37.806,-122.273,
+Oakland Fire and Rescue Department|IA,Pottawattamie,41.301,-95.403,;TN,Fayette,35.227,-89.512,
+Oakland First Aid Squad|NJ,Bergen,41.021,-74.246,
+Oakland First Baptist Church|TN,Fayette,35.228,-89.515,c
+Oakland Free Methodist Church|OH,Columbiana,40.635,-80.543,c
+Oakland Friends Cemetery|PA,Chester,39.981,-75.617,g
+Oakland Golf Club|NE,Burt,41.834,-96.475,
+Oakland Golf Course|MD,Garrett,39.418,-79.415,
+Oakland Grade School|IL,Lake,42.443,-88.063,s
+Oakland Grove Baptist Church|MS,Jones,31.760,-88.950,c
+Oakland Grove Cemetery|MA,Barnstable,41.740,-70.604,g
+Oakland Grove Church|VA,Rockbridge,37.770,-79.652,cx
+Oakland Grove Mini Park|FL,Miami-Dade,25.853,-80.191,p
+Oakland Grove Presbyterian Cemetery|VA,Alleghany,37.802,-79.860,g
+Oakland Gun Club|CA,Merced,37.164,-120.889,
+Oakland Hall|IL,Macon,39.843,-88.972,
+Oakland Hebrew Day School|CA,Alameda,37.798,-122.170,s;CA,Alameda,37.829,-122.253,s
+Oakland Heights|NE,Burt,41.832,-96.457,h
+Oakland Heights Assembly of God Church|AR,Pope,35.268,-93.126,c
+Oakland Heights Baptist Church|MS,Lauderdale,32.360,-88.737,c
+Oakland Heights Cemetery|NC,Johnston,35.515,-78.339,g
+Oakland Heights Chapel|NC,Rowan,35.653,-80.453,c
+Oakland Heights Church|TX,Gregg,32.523,-94.741,c
+Oakland Heights Elementary School|AL,Pike,31.813,-85.962,s;AR,Pope,35.265,-93.129,s;MS,Lauderdale,32.361,-88.739,s
+Oakland Heights Lake Dam|MS,Lauderdale,32.362,-88.742,d
+Oakland Heights Park|NC,Rowan,35.658,-80.455,p
+Oakland Heights Playground|MA,Worcester,42.223,-71.778,p
+Oakland Heights School|FL,Okaloosa,30.425,-86.642,s
+Oakland Heights United Methodist Church|MS,Lauderdale,32.368,-88.740,c
+Oakland High School|CA,Alameda,37.804,-122.237,s;IL,Coles,39.659,-88.021,s;MS,Yalobusha,34.057,-89.918,s;OR,Douglas,43.428,-123.299,s;TN,Fayette,35.228,-89.518,sx;TN,Rutherford,35.883,-86.352,s
+Oakland Hill|NH,Rockingham,43.029,-70.968,m
+Oakland Hill Cemetery|TX,Colorado,29.611,-96.840,g
+Oakland Hills Country Club|MI,Oakland,42.543,-83.278,
+Oakland Hills Golf Club|MI,Calhoun,42.308,-85.075,;MI,Kalamazoo,42.190,-85.615,
+Oakland Hills Memorial Gardens Cemetery|MI,Oakland,42.498,-83.472,g
+Oakland Hospital|CA,Alameda,37.781,-122.231,h
+Oakland Hunting Club|SC,Charleston,32.812,-80.106,x
+Oakland Industrial Park|GA,Gwinnett,33.957,-84.075,;VA,Newport News (city),37.178,-76.576,
+Oakland Inner Harbor|CA,Alameda,37.793,-122.289,b
+Oakland Intermediate School|VA,Roanoke (city),37.301,-79.942,s
+Oakland International Academy|MI,Oakland,42.485,-83.331,s
+Oakland International Academy Elementary School|MI,Wayne,42.391,-83.041,s
+Oakland International High School|CA,Alameda,37.834,-122.260,s
+Oakland Junior High School|AL,Lauderdale,34.846,-87.794,s;MO,Boone,38.985,-92.305,s
+Oakland Lake|KY,Taylor,37.421,-85.122,l;MS,Tallahatchie,34.015,-90.188,l;NC,Gaston,35.258,-81.242,l;NY,Queens,40.759,-73.760,l;TX,Brazos,30.777,-96.239,l
+Oakland Lake Dam|TX,Brazos,30.779,-96.235,d
+Oakland Lake Park|TX,Tarrant,32.754,-97.259,p
+Oakland Lode|NM,Hidalgo,32.313,-108.748,n
+Oakland Lutheran Cemetery|MN,Freeborn,43.673,-93.169,g
+Oakland Lutheran Church|OH,Richland,40.814,-82.490,c
+Oakland Mall Shopping Center|MI,Oakland,42.537,-83.111,
+Oakland Manor Nursing Home|IA,Pottawattamie,41.317,-95.385,h
+Oakland Mapleville Fire Department|RI,Providence,41.960,-71.646,
+Oakland Meadow School|GA,Gwinnett,33.926,-83.999,s
+Oakland Medical Center|IA,Pottawattamie,41.310,-95.398,h
+Oakland Medical Clinic|NE,Burt,41.835,-96.459,h
+Oakland Memorial Cemetery|AR,Johnson,35.467,-93.476,g
+Oakland Memorial Chapel|MS,Claiborne,31.876,-91.140,c
+Oakland Memory Lanes Cemetery|IL,Cook,41.618,-87.574,g
+Oakland Mercy Hospital|NE,Burt,41.835,-96.459,h
+Oakland Methodist Cemetery|OH,Muskingum,39.790,-81.786,g;PA,Armstrong,40.722,-79.534,g
+Oakland Methodist Church|AR,Faulkner,35.157,-92.278,c;KY,Mercer,37.761,-84.907,cx;MD,Anne Arundel,38.816,-76.542,c;OH,Muskingum,39.791,-81.785,c;TN,Jefferson,36.051,-83.472,c;TN,Monroe,35.615,-84.192,c
+Oakland Middle Harbor|CA,Alameda,37.803,-122.330,b
+Oakland Military Institute|CA,Alameda,37.830,-122.273,s
+Oakland Mill|SC,Newberry,34.290,-81.631,
+Oakland Mills|IA,Henry,40.936,-91.617,x
+Oakland Mills Bridge|IA,Henry,40.936,-91.619,r
+Oakland Mills Cemetery|IA,Henry,40.934,-91.618,g
+Oakland Mills Church|KY,Nicholas,38.369,-84.037,c
+Oakland Mills Community Church|IA,Henry,40.938,-91.617,c
+Oakland Mills County Park|IA,Henry,40.931,-91.617,p
+Oakland Mills High School|MD,Howard,39.209,-76.839,s
+Oakland Mills Middle School|MD,Howard,39.207,-76.844,s
+Oakland Mills Shopping Center|MD,Howard,39.210,-76.844,
+Oakland Mills Uniting Church|MD,Howard,39.210,-76.847,c
+Oakland Mine|AZ,Yuma,33.354,-113.689,n;NV,Clark,35.475,-114.886,n
+Oakland Mole|CA,Alameda,37.809,-122.330,
+Oakland Montessori School|CA,Alameda,37.803,-122.215,s
+Oakland Mount Olive Church|MS,Sunflower,33.906,-90.458,c
+Oakland Municipal Court|OR,Douglas,43.424,-123.294,
+Oakland Museum|OR,Douglas,43.422,-123.298,
+Oakland Naval Air Station|CA,Alameda,37.737,-122.217,x
+Oakland Naval Supply Center|CA,Alameda,37.803,-122.316,x
+Oakland Oneida Valley Volunteer Fire Department Station 35|PA,Butler,40.894,-79.876,
+Oakland Outer Harbor|CA,Alameda,37.815,-122.321,b
+Oakland Park|AR,Jefferson,34.241,-92.039,p;IL,Cook,41.826,-87.604,p;IL,LaSalle,41.111,-88.829,p;LA,Lafayette,30.229,-92.039,p;ME,Knox,44.148,-69.081,;MI,Oakland,42.655,-83.284,p;MN,Itasca,47.229,-93.510,p;MN,Pennington,48.102,-96.181,p;NJ,Middlesex,40.545,-74.348,p;OH,Butler,39.508,-84.399,p;TX,Denton,33.097,-97.009,p
+Oakland Park Bridge|FL,Broward,26.167,-80.104,r
+Oakland Park Elementary School|FL,Broward,26.168,-80.135,s;IL,LaSalle,41.112,-88.830,s
+Oakland Park Fire Department Station 87|FL,Broward,26.174,-80.171,
+Oakland Park Fire Department Station 9|FL,Broward,26.174,-80.142,
+Oakland Park Fire Rescue Station 20|FL,Broward,26.186,-80.155,
+Oakland Park Nursing Home|MN,Pennington,48.102,-96.181,h
+Oakland Park Police Department|FL,Broward,26.174,-80.142,
+Oakland Park School|OH,Franklin,40.034,-82.983,s
+Oakland Park Shopping Center|FL,Broward,26.161,-80.172,;GA,Muscogee,32.416,-84.952,
+Oakland Park United Methodist Church|OH,Franklin,40.033,-82.987,c
+Oakland Place|AL,Baldwin,30.509,-87.815,
+Oakland Plantation|LA,East Feliciana,30.870,-91.196,;MS,Washington,33.420,-90.924,x;SC,Charleston,32.863,-79.781,;SC,Sumter,33.989,-80.494,
+Oakland Plaza|FL,Broward,26.195,-80.201,;NC,Rutherford,35.343,-81.918,;PA,Northampton,40.670,-75.347,
+Oakland Plaza Shopping Center|MI,Oakland,42.540,-83.102,
+Oakland Point Shopping Center|MI,Oakland,42.642,-83.329,
+Oakland Pointe Shopping Center|MI,Oakland,42.649,-83.316,
+Oakland Police Department|CA,Alameda,37.799,-122.275,;FL,Orange,28.554,-81.624,;FL,Orange,28.557,-81.627,;MD,Garrett,39.410,-79.406,;ME,Kennebec,44.548,-69.712,;NJ,Bergen,41.022,-74.246,;TN,Fayette,35.227,-89.512,;WI,Jefferson,43.008,-88.968,
+Oakland Pond|CA,Sierra,39.677,-120.684,l;SC,Sumter,33.988,-80.502,l
+Oakland Pond Dam|RI,Providence,41.960,-71.641,d
+Oakland Pond Dam D-1981|SC,Sumter,33.988,-80.501,d
+Oakland Presbyterian Church|FL,Orange,28.555,-81.625,c;OH,Butler,39.506,-84.398,cx;OH,Clark,39.921,-83.775,c
+Oakland Promise Land Volunteer Fire Department Station 2|AR,Marion,36.426,-92.537,
+Oakland Public Library|CA,Alameda,37.801,-122.264,;IA,Johnson,41.723,-91.790,;ME,Kennebec,44.546,-69.720,;NE,Burt,41.836,-96.466,
+Oakland Public Schools Special Education Office|CA,Alameda,37.819,-122.273,s
+Oakland Public Use Area|AR,Marion,36.444,-92.630,p
+Oakland Public Works|OR,Douglas,43.417,-123.299,
+Oakland Purity Baptist Church|FL,Orange,28.558,-81.630,c
+Oakland Recreation Camp|CA,Plumas,39.985,-120.907,;CA,Tuolumne,37.828,-120.007,
+Oakland Recreation Park|AL,Chambers,32.999,-85.221,p
+Oakland Revival Tabernacle|CA,Alameda,37.801,-122.272,c
+Oakland Ridge Church|LA,East Carroll,32.815,-91.259,c
+Oakland Ridge Club|LA,Orleans,29.979,-90.117,x
+Oakland Ridge Farm|MD,Anne Arundel,38.877,-76.610,
+Oakland Ridge Industrial Center|MD,Howard,39.229,-76.823,
+Oakland Road Bible Assembly|IA,Linn,42.013,-91.657,c
+Oakland Rural Fire Protection District|OR,Douglas,43.422,-123.297,
+Oakland School|AR,Baxter,36.361,-92.335,sx;AR,Faulkner,34.966,-92.291,sx;AR,Faulkner,35.157,-92.278,sx;AR,Marion,36.460,-92.576,s;AR,Pope,35.281,-92.934,sx;AR,Randolph,36.470,-90.827,sx;AR,Yell,35.020,-93.192,sx;CO,Douglas,39.370,-104.956,sx;FL,Duval,30.332,-81.638,s;GA,Cherokee,34.273,-84.299,sx;GA,Clay,31.589,-84.847,sx;GA,Henry,33.427,-84.216,sx;GA,Madison,34.103,-83.336,sx;GA,Murray,34.734,-84.791,sx;GA,Rockdale,33.631,-83.980,sx;IA,Monroe,40.964,-92.847,s;IL,Brown,39.946,-90.890,sx;IL,Cook,41.822,-87.608,s;IL,Fulton,40.430,-90.000,sx;IL,Greene,39.419,-90.169,sx;IL,Jefferson,38.165,-89.023,sx;IL,Jo Daviess,42.213,-90.135,sx;IL,Johnson,37.357,-88.834,sx;IL,Knox,40.728,-90.121,sx;IL,Macon,39.838,-88.973,s;IL,Macoupin,39.263,-89.814,sx;IL,Morgan,39.628,-90.247,sx;IL,Ogle,42.189,-89.189,sx;IL,Pike,39.468,-90.834,sx;IL,Shelby,39.248,-88.815,sx;IL,Wayne,38.308,-88.476,sx;IL,Wayne,38.348,-88.681,sx;IL,Wayne,38.371,-88.305,sx;IL,White,38.248,-88.040,sx;IN,Lake,41.254,-87.460,sx;KS,Allen,37.776,-95.424,sx;KS,Doniphan,39.696,-95.144,sx;KS,Woodson,37.901,-95.776,sx;KY,Campbell,38.842,-84.449,sx;KY,Carter,38.399,-83.138,sx;KY,Franklin,38.336,-84.759,sx;MA,Essex,42.720,-71.194,s;MI,Oakland,42.481,-83.116,s;MN,Polk,47.696,-95.739,s;MO,Boone,38.818,-92.307,sx;MO,Buchanan,39.747,-94.683,sx;MO,Caldwell,39.679,-94.149,sx;MO,Clinton,39.499,-94.479,s;MO,Dent,37.621,-91.665,s;MO,Greene,37.223,-93.190,sx;MO,Grundy,40.049,-93.746,sx;MO,Henry,38.433,-93.539,sx;MO,Holt,40.000,-95.172,sx;MO,Jackson,38.984,-94.389,s;MO,Jackson,39.080,-94.218,sx;MO,Jasper,37.113,-94.475,sx;MO,Johnson,38.713,-93.748,sx;MO,Laclede,37.634,-92.466,s;MO,Lafayette,38.971,-93.842,sx;MO,Lawrence,37.057,-93.735,sx;MO,Lewis,40.065,-91.852,s;MO,Mercer,40.436,-93.738,s;MO,Moniteau,38.800,-92.474,sx;MO,Morgan,38.560,-93.042,sx;MO,Pike,39.380,-91.035,sx;MO,Randolph,39.536,-92.522,sx;MO,St. Charles,38.848,-90.937,sx;MO,Ste. Genevieve,37.789,-90.136,sx;MO,Stone,36.698,-93.370,sx;MS,Alcorn,34.908,-88.489,s;MS,Attala,33.147,-89.710,sx;MS,Tippah,34.973,-88.980,s;NC,Sampson,35.144,-78.338,sx;NC,Sampson,35.281,-78.548,sx;NY,Sullivan,41.499,-74.646,sx;OH,Brown,38.998,-83.923,sx;OH,Greene,38.816,-83.629,sx;OH,Jackson,39.083,-82.714,sx;OH,Marion,40.575,-83.145,s;OH,Richland,40.681,-82.549,sx;PA,Allegheny,40.432,-79.954,s;PA,Clearfield,40.948,-78.541,sx;PA,Huntingdon,40.601,-78.161,sx;PA,Union,40.996,-76.910,s;PA,Venango,41.487,-79.802,s;SC,Bamberg,33.381,-81.182,sx;SC,Dillon,34.538,-79.365,sx;SC,Orangeburg,33.542,-81.255,s;SC,Spartanburg,35.075,-82.026,sx;TN,Bedford,35.447,-86.507,sx;TN,Henry,36.279,-88.226,sx;TN,Knox,36.033,-83.912,sx;TN,Robertson,36.501,-86.829,sx;TN,Union,36.261,-83.818,s;TN,Warren,35.680,-85.823,sx;TN,Wilson,36.269,-86.336,sx;TX,Red River,33.620,-94.964,s;VA,Albemarle,38.036,-78.308,s;VA,Culpeper,38.497,-78.153,sx;VA,Northumberland,37.891,-76.382,sx;WI,Barron,45.364,-91.591,sx;WI,Clark,44.872,-90.700,sx;WI,Douglas,46.532,-92.023,s;WI,Dunn,44.821,-91.710,sx;WI,Jefferson,42.940,-88.968,s;WI,Manitowoc,44.216,-87.580,sx;WI,Outagamie,44.536,-88.549,sx;WI,Portage,44.542,-89.370,sx;WI,Rusk,45.391,-91.512,sx;WI,Sauk,43.504,-90.104,sx;WI,St. Croix,45.137,-92.313,sx;WI,Waupaca,44.388,-89.143,sx;WV,Fayette,38.173,-81.306,sx;WV,Morgan,39.475,-78.222,sx;WV,Tyler,39.452,-80.679,sx
+Oakland School For The Arts|CA,Alameda,37.808,-122.270,s
+Oakland Schools Administration Building|CA,Alameda,37.796,-122.259,
+Oakland Seventh - Day Cemetery|WI,Jefferson,42.940,-88.969,g
+Oakland Sewage Treatment Plant|OR,Douglas,43.419,-123.307,
+Oakland Shopping Center|FL,Broward,26.183,-80.204,
+Oakland Southwest Airport|MI,Oakland,42.504,-83.622,a
+Oakland Springs Church|LA,Allen,30.642,-92.806,c
+Oakland Square Shopping Center|MI,Oakland,42.547,-83.103,
+Oakland Station|IL,Cook,41.801,-87.588,;MA,Middlesex,42.479,-71.111,x;OH,Mercer,40.442,-84.708,x;PA,Armstrong,40.938,-79.340,;PA,Mercer,41.217,-80.426,x;PA,Mercer,41.220,-80.420,
+Oakland Steiner School|MI,Oakland,42.623,-83.151,s
+Oakland Stock Farm|WI,Ozaukee,43.361,-87.928,
+Oakland Swimming Pool|IL,Coles,39.659,-88.036,p
+Oakland Technical Center Northeast|MI,Oakland,42.666,-83.263,s
+Oakland Technical Center Northwest|MI,Oakland,42.736,-83.467,s
+Oakland Technical Center Southeast|MI,Oakland,42.537,-83.178,s
+Oakland Technical Center Southwest|MI,Oakland,42.536,-83.517,s
+Oakland Technical High School|CA,Alameda,37.832,-122.255,s
+Oakland Terrace Elementary School|MD,Montgomery,39.029,-77.057,s
+Oakland Terrace Park|FL,Bay,30.169,-85.690,p
+Oakland Terrace School for the Visual and Performing Arts|FL,Bay,30.171,-85.691,s
+Oakland Theatre|NY,Orange,41.256,-74.360,x
+Oakland Town Hall|FL,Orange,28.557,-81.628,
+Oakland Township Elementary School|PA,Butler,40.903,-79.818,s
+Oakland Township Fire Department Station 1|MI,Oakland,42.735,-83.160,
+Oakland Township Fire Department Station 2|MI,Oakland,42.772,-83.139,
+Oakland Township Hall|MI,Oakland,42.733,-83.162,
+Oakland Township Volunteer Fire Department Station 13|PA,Venango,41.511,-79.779,
+Oakland Union Cemetery|KS,Cloud,39.364,-97.582,g
+Oakland United Methodist Church|AL,Lauderdale,34.840,-87.795,c;AL,Limestone,34.658,-86.949,c;IL,Coles,39.656,-88.027,c;KS,Shawnee,39.066,-95.641,c;MD,Carroll,39.411,-76.907,c;OH,Morgan,39.509,-81.734,c;SC,Dillon,34.539,-79.365,c;WV,Morgan,39.484,-78.248,c
+Oakland United Methodist Church Cemetery|SC,Dillon,34.539,-79.365,g
+Oakland United Presbyterian Church|KS,Shawnee,39.070,-95.636,c
+Oakland Unity High School|CA,Alameda,37.773,-122.185,s
+Oakland University|MI,Oakland,42.676,-83.218,s
+Oakland University Katke Cousins Golf Course|MI,Oakland,42.669,-83.196,
+Oakland University Police Department|MI,Oakland,42.671,-83.219,
+Oakland University R and S Sharf Golf Course|MI,Oakland,42.661,-83.195,
+Oakland Valley Campground|NY,Orange,41.479,-74.621,
+Oakland Valley Game Management Area|IA,Franklin,42.579,-93.440,p
+Oakland Valley Race Park|NY,Orange,41.474,-74.616,p
+Oakland Vein Mine|NM,Sierra,33.092,-107.234,n
+Oakland Village Shopping Center|GA,Gwinnett,33.858,-84.015,
+Oakland Village Square|FL,Broward,26.195,-80.251,
+Oakland Volunteer Fire Company Station 6|PA,Cambria,40.302,-78.887,
+Oakland Volunteer Fire Department|MS,Yalobusha,34.056,-89.911,;SC,Dillon,34.517,-79.380,;TN,Henry,36.275,-88.224,;TX,Colorado,29.602,-96.831,;WI,Douglas,46.532,-91.993,
+Oakland Volunteer Fire Department - Wayne County Station 14|NC,Wayne,35.409,-78.125,
+Oakland Volunteer Fire Department Station 40|MD,Garrett,39.409,-79.406,
+Oakland Volunteer Fire and Rescue|NE,Burt,41.838,-96.467,
+Oakland Water Treatment Plant|OR,Douglas,43.417,-123.299,
+Oakland Wesleyan Church|NY,Livingston,42.579,-77.966,c
+Oakland Woods West Bound Rest Area|MN,Freeborn,43.660,-93.110,
+Oakland and Fraternal Historic Cemetery Park|AR,Pulaski,34.728,-92.258,g
+Oakland's Fish Camp Boat Launch|OR,Lincoln,44.413,-123.998,
+Oakland-Bethlehem School|TN,Robertson,36.490,-86.799,s
+Oakland-Billard Park|KS,Shawnee,39.068,-95.646,p
+Oakland-Iowa River County Park|IA,Franklin,42.583,-93.467,p
+Oakland-Madill Cemetery|OK,Marshall,34.101,-96.784,g
+Oakland/Troy Airport|MI,Oakland,42.543,-83.178,a
+Oaklands Elementary School|MD,Prince George's,39.079,-76.850,s
+Oaklands Mansion|TN,Rutherford,35.856,-86.385,
+Oaklands Park|TN,Rutherford,35.855,-86.384,p
+Oaklands Residence|MI,Kalamazoo,42.284,-85.611,
+Oaklands United Presbyterian Church|MD,Prince George's,39.085,-76.847,c
+Oaklandvale School|MA,Essex,42.469,-71.030,s
+Oaklane Colony Elementary School|SD,Hanson,43.507,-97.744,s
+Oaklane Park|MN,Benton,45.602,-94.177,p
+Oaklane School|IL,Cook,42.136,-87.798,s
+Oaklane Station|PA,Delaware,39.922,-75.299,
+Oaklawn|OR,Yamhill,45.237,-123.082,x;VA,Albemarle,38.147,-78.477,
+Oaklawn Academy|WI,Dane,42.874,-89.018,s
+Oaklawn Avenue Church|LA,Lafayette,30.227,-92.030,c
+Oaklawn Bridge|LA,St. Mary,29.841,-91.455,r
+Oaklawn Cemetery|AR,Independence,35.764,-91.636,g;AR,Monroe,34.895,-91.198,g;AR,White,35.256,-91.731,g;CT,Fairfield,41.163,-73.275,g;FL,Duval,30.269,-81.646,g;FL,Duval,30.272,-81.641,g;FL,Hillsborough,27.955,-82.457,g;FL,Hillsborough,28.032,-82.125,g;IA,Pottawattamie,41.326,-95.382,g;IN,Wabash,41.007,-85.781,g;KS,Linn,38.350,-94.768,g;LA,St. Mary,29.848,-91.462,g;MD,Baltimore,39.289,-76.522,g;ME,Lincoln,43.868,-69.612,g;MI,Ingham,42.448,-84.174,g;MI,Lake,43.873,-85.803,g;MI,St. Clair,42.624,-82.540,g;MN,Rice,44.459,-93.138,g;MO,St. Francois,37.840,-90.490,g;MS,Amite,31.090,-91.057,g;MS,Forrest,31.326,-89.298,g;NC,Mecklenburg,35.252,-80.848,g;NC,Randolph,35.689,-79.824,g;NJ,Gloucester,39.769,-75.317,g;NY,Livingston,42.598,-77.799,g;NY,Suffolk,40.782,-72.928,g;OH,Monroe,39.766,-81.123,g;OK,Garvin,34.636,-97.157,g;OK,Murray,34.547,-96.983,g;OK,Tulsa,36.149,-95.978,g;SC,Anderson,34.558,-82.629,g;SC,Fairfield,34.381,-81.092,g;TN,Cumberland,35.949,-85.118,g;TX,Shelby,31.824,-94.151,g;TX,Wise,33.259,-97.574,g;WI,Winnebago,43.938,-88.488,g
+Oaklawn Chapel|GA,Gwinnett,33.952,-83.981,c
+Oaklawn Chapel Gardens|MI,Chippewa,46.283,-84.366,g
+Oaklawn Church|AR,Bradley,33.516,-92.246,c;MI,Montcalm,43.134,-84.966,c;TN,Cheatham,36.411,-87.088,c;TN,Franklin,35.176,-86.092,c;TN,Shelby,35.283,-90.037,c;TX,McLennan,31.595,-97.116,c;TX,Tarrant,32.696,-97.280,c;TX,Tarrant,32.700,-97.277,c;TX,Trinity,31.121,-95.102,c
+Oaklawn Church of the Nazarene|IL,Vermilion,40.134,-87.588,c
+Oaklawn Correctional Center|SC,Greenville,34.659,-82.337,
+Oaklawn Elementary School|AR,Garland,34.483,-93.065,s;CA,Shasta,40.556,-122.354,s;IN,White,40.738,-86.756,s;KS,Sedgwick,37.601,-97.294,s;NC,Lincoln,35.465,-81.253,s;TX,Tarrant,32.703,-97.279,s;WI,Dunn,44.879,-91.901,s;WI,Dunn,44.879,-91.902,s;WI,Winnebago,44.042,-88.540,s
+Oaklawn Health Care Center|MN,Blue Earth,44.162,-93.989,h
+Oaklawn Homes Public Housing|AL,Mobile,30.667,-88.060,
+Oaklawn Hospital|MI,Calhoun,42.274,-84.957,h
+Oaklawn Industrial Park|OH,Hamilton,39.164,-84.414,
+Oaklawn Jockey Club Ambulance Services|AR,Garland,34.484,-93.059,
+Oaklawn Language Academy|NC,Mecklenburg,35.251,-80.850,s
+Oaklawn Magnet School|AR,Garland,34.484,-93.065,s
+Oaklawn Manor|LA,St. Mary,29.850,-91.467,
+Oaklawn Memorial Cemetery|AL,Mobile,30.714,-88.074,g;TN,White,35.945,-85.511,g
+Oaklawn Memorial Church|GA,Coweta,33.332,-84.784,c
+Oaklawn Memorial Gardens|NC,Forsyth,36.074,-80.172,g;OK,Oklahoma,35.552,-97.339,g
+Oaklawn Memorial Gardens Cemetery|IN,Hamilton,39.931,-86.064,g
+Oaklawn Memorial Park|CA,Stanislaus,37.773,-120.849,g;FL,Seminole,28.785,-81.345,g;MS,Prentiss,34.677,-88.604,g;TX,Henderson,32.228,-95.807,g;TX,Val Verde,29.369,-100.825,g;TX,Val Verde,29.369,-100.826,p;TX,Wharton,29.242,-96.306,g;WV,Cabell,38.417,-82.308,g;WV,Ohio,40.147,-80.693,g
+Oaklawn Middle School|LA,Terrebonne,29.574,-90.688,s
+Oaklawn Park|TX,Titus,33.147,-94.976,p
+Oaklawn Pet Cemetery|FL,Miami-Dade,25.861,-80.232,g
+Oaklawn Place Baptist Church|KS,Sedgwick,37.606,-97.285,c
+Oaklawn Presbyterian Church|TX,Harris,29.745,-95.325,c
+Oaklawn Psychiatric Center|IN,Elkhart,41.604,-85.839,h
+Oaklawn Racetrack|AR,Garland,34.485,-93.059,
+Oaklawn Railroad Station|KY,Kenton,38.927,-84.454,x
+Oaklawn School|IL,Vermilion,40.133,-87.582,s;OH,Morrow,40.387,-82.814,sx;TX,Bowie,33.436,-94.078,s;TX,Tarrant,32.702,-97.279,s;WI,Iowa,42.991,-90.137,s
+Oaklawn United Methodist Church|AR,Garland,34.482,-93.061,c
+Oaklea Middle School|OR,Lane,44.227,-123.215,s
+Oakleaf Airport|SD,Minnehaha,43.583,-96.947,a
+Oakleaf Golf and Country Club|IA,Grundy,42.337,-92.634,
+Oakleaf Lake|MN,Nicollet,44.308,-94.016,l
+Oakleaf Memorial Park|IL,Rock Island,41.400,-90.476,g
+Oakleaf Wildlife Management Area|VA,Mecklenburg,36.613,-78.448,p
+Oakledge Camp|FL,Bay,30.407,-85.939,
+Oakleigh|AL,Mobile,30.681,-88.061,;VA,Albemarle,38.017,-78.752,
+Oakleigh Cove|MD,Baltimore,39.262,-76.473,b
+Oakleigh Elementary School|MD,Baltimore,39.394,-76.553,s
+Oakleigh Farms|MN,Redwood,44.535,-95.045,
+Oakleigh Junior High School|MI,Kent,42.985,-85.728,s
+Oakleigh Mountain|MO,Barry,36.551,-94.012,m
+Oakleigh Pet Cemetery|MD,Baltimore,39.391,-76.559,g
+Oakleigh School|MI,Kent,42.981,-85.723,s
+Oaklette United Methodist Church|VA,Chesapeake (city),36.824,-76.240,c
+Oakley|IA,Lucas,41.101,-93.365,x;VA,Fauquier,38.985,-77.866,
+Oakley Airport|TN,Davidson,36.171,-86.944,a
+Oakley Area Chamber of Commerce|KS,Logan,39.127,-100.854,
+Oakley Baptist Church|OH,Franklin,39.954,-83.060,c;OH,Hamilton,39.153,-84.432,c
+Oakley Branch Contra Costa County Library|CA,Contra Costa,37.997,-121.714,
+Oakley Brick Church|IL,Macon,39.895,-88.781,c
+Oakley Careers Center|SC,Berkeley,33.114,-80.018,s
+Oakley Cemetery|KS,Thomas,39.135,-100.834,g;KY,Morgan,37.977,-83.316,g;KY,Webster,37.451,-87.640,g;LA,Franklin,32.027,-91.636,g;OK,Dewey,35.964,-98.851,g;PA,Wyoming,41.607,-75.825,g;TN,DeKalb,36.064,-85.947,g;TN,Maury,35.785,-87.179,g;TN,Maury,35.841,-87.203,g;TN,Overton,36.277,-85.279,g;UT,Summit,40.723,-111.300,g
+Oakley Chapel Cemetery|AR,Benton,36.335,-94.174,g
+Oakley Chapel School|AR,Benton,36.335,-94.175,sx
+Oakley Chapel United Methodist Church|AR,Benton,36.335,-94.175,c
+Oakley Christian Church|KS,Logan,39.129,-100.852,c
+Oakley Church|AL,Jackson,34.940,-86.224,cx;AL,Madison,34.982,-86.393,c;DE,Sussex,38.807,-75.489,c;LA,Franklin,32.027,-91.637,c;MO,Callaway,38.631,-91.964,c;NC,Chatham,35.676,-79.473,c;PA,Fulton,39.819,-78.146,c;VA,Rappahannock,38.720,-78.238,c
+Oakley Church of Christ|KS,Logan,39.129,-100.853,c;OH,Hamilton,39.153,-84.434,c
+Oakley City Hall|CA,Contra Costa,37.997,-121.717,;KS,Logan,39.127,-100.853,
+Oakley City Jail|KS,Logan,39.127,-100.853,
+Oakley Community Church|KS,Logan,39.127,-100.844,c;MI,Saginaw,43.140,-84.167,c
+Oakley Corners|NY,Tioga,42.175,-76.156,
+Oakley Corners State Forest|NY,Tioga,42.180,-76.155,o
+Oakley Country Club|KS,Logan,39.121,-100.866,;MA,Middlesex,42.376,-71.169,
+Oakley Dam|GA,Fayette,33.267,-84.485,d;ID,Cassia,42.197,-113.917,d
+Oakley Eide Number 1 Dam|SD,Gregory,43.230,-99.224,d
+Oakley Eide Number 2 Dam|SD,Gregory,43.262,-99.282,d
+Oakley Eide Number 3 Dam|SD,Gregory,43.260,-99.290,d
+Oakley Elementary School|CA,Contra Costa,37.994,-121.717,s;GA,Fulton,33.557,-84.527,s;ID,Cassia,42.246,-113.890,s;KS,Logan,39.131,-100.855,s;NC,Buncombe,35.564,-82.513,s
+Oakley Estate|VA,Clarke,39.122,-78.064,
+Oakley Farms|OR,Marion,44.829,-122.829,
+Oakley Fire Department|ID,Cassia,42.243,-113.877,;KS,Logan,39.127,-100.853,
+Oakley Hall School|SC,Chester,34.751,-81.084,s
+Oakley Home Church|KY,Hopkins,37.450,-87.591,c
+Oakley Junior - Senior High School|ID,Cassia,42.244,-113.890,s
+Oakley Junior High School|MS,Jefferson Davis,31.691,-89.923,s
+Oakley Lake|AR,Jefferson,34.173,-92.088,l;GA,Fayette,33.267,-84.484,l
+Oakley Lake Dam|AR,Jefferson,34.173,-92.088,d;MS,Oktibbeha,33.395,-88.782,d
+Oakley Lake Number Two|AR,Jefferson,34.173,-92.088,l
+Oakley Lake Number Two Dam|AR,Jefferson,34.173,-92.087,d
+Oakley Landfill|KS,Logan,39.108,-100.839,
+Oakley Logan Alexander Fieldhouse|ME,Hancock,44.387,-68.803,
+Oakley Lookout|SC,Berkeley,33.100,-80.018,
+Oakley Methodist Cemetery|PA,Fulton,39.819,-78.147,g
+Oakley Middle School|KS,Logan,39.132,-100.854,s
+Oakley Mill|GA,Cobb,33.954,-84.443,x
+Oakley Mine|WY,Lincoln,41.756,-110.532,n
+Oakley Municipal Airport|ID,Cassia,42.233,-113.878,a;KS,Logan,39.117,-100.817,a
+Oakley Municipal Power Plant|KS,Logan,39.129,-100.848,
+Oakley Park|CA,Contra Costa,37.996,-121.717,p;CA,Santa Barbara,34.965,-120.451,p;IA,Lucas,41.101,-93.367,p;IL,Cook,41.804,-87.683,p;OH,Seneca,41.131,-83.177,p
+Oakley Park School|MI,Oakland,42.571,-83.463,s
+Oakley Plantation|LA,Iberville,30.271,-91.104,x
+Oakley Playground|OH,Hamilton,39.148,-84.426,p
+Oakley Playlot|IL,Cook,41.561,-87.553,p
+Oakley Police Department|CA,Contra Costa,37.997,-121.718,;KS,Logan,39.127,-100.853,
+Oakley Public Library|KS,Logan,39.128,-100.862,
+Oakley Quick Response Unit|ID,Cassia,42.244,-113.882,
+Oakley Ranch|CA,San Luis Obispo,35.071,-120.278,;CO,Park,38.918,-105.853,;WY,Converse,43.162,-105.259,
+Oakley School|AL,Jackson,34.946,-86.222,sx;OH,Highland,39.024,-83.833,sx;SC,Berkeley,33.124,-80.019,sx;VA,Brunswick,36.746,-77.881,sx;VA,Mecklenburg,36.703,-78.547,sx;WI,Green,42.523,-89.470,s
+Oakley Senior High School|KS,Logan,39.133,-100.855,s
+Oakley Square Church of God|OH,Hamilton,39.151,-84.435,c
+Oakley State Farm|MS,Hinds,32.218,-90.525,x
+Oakley Station|MI,Saginaw,43.141,-84.169,
+Oakley Street Park|NC,Alamance,36.075,-79.411,p
+Oakley Town Center Shopping Center|CA,Contra Costa,37.997,-121.731,
+Oakley Training School|MS,Hinds,32.219,-90.505,s
+Oakley United Church of Christ|OH,Hamilton,39.153,-84.428,c
+Oakley United Methodist Church|KS,Logan,39.132,-100.864,c;OH,Hamilton,39.154,-84.431,c
+Oakley Village Hall|MI,Saginaw,43.142,-84.167,
+Oakley W Best Middle School|MI,Wayne,42.273,-83.252,s
+Oakley Wastewater Treatment Facility|KS,Logan,39.118,-100.852,
+Oakley Wesleyan Church|KS,Logan,39.126,-100.864,c
+Oakley Wildlife Habitat Area East|ID,Cassia,42.230,-113.871,
+Oakleys Store|NC,Person,36.327,-78.873,x
+Oaklief Elementary School|OH,Hardin,40.650,-83.610,s
+Oaklimetal|MS,Benton,34.662,-89.115,x
+Oaklimeter Watershed LT 8-14 Dam|MS,Benton,34.633,-89.173,d
+Oaklimeter Watershed LT 8-16 Dam|MS,Benton,34.655,-89.212,d
+Oaklimeter Watershed LT 8-4|MS,Benton,34.667,-89.183,d
+Oaklimeter Watershed LT 8-5 Dam|MS,Benton,34.665,-89.155,d
+Oaklimeter Watershed LT 8-6 Dam|MS,Benton,34.670,-89.150,d
+Oaklimeter Watershed LT-8-12 Dam|MS,Benton,34.662,-89.117,d
+Oaklimeter Watershed LT-8-21 Dam|MS,Benton,34.613,-89.265,d
+Oaklimeter Watershed LT-8-35 Dam|MS,Benton,34.640,-89.258,d
+Oaklin Springs Baptist Cemetery|LA,Allen,30.638,-92.806,g
+Oaklog Gap|NC,Haywood,35.319,-82.838,w
+Oaklyn Elementary School|NJ,Camden,39.900,-75.085,s;PA,Northumberland,40.857,-76.759,s
+Oaklyn Fire Department Station 18-3|NJ,Camden,39.903,-75.079,
+Oaklyn Junior High School|NJ,Camden,39.900,-75.084,s
+Oaklyn Police Department|NJ,Camden,39.904,-75.078,
+Oaklynn Cemetery|FL,Volusia,28.980,-80.927,g

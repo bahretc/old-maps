@@ -1,0 +1,919 @@
+Saint  Catherine's Cemetery|SD,Hughes,44.209,-99.787,g
+Saint Cabrini Hospital|IL,Cook,41.871,-87.658,hx
+Saint Cabrini Nursing Home|NY,Westchester,41.008,-73.880,
+Saint Cabrini School|IL,Sangamon,39.813,-89.610,s
+Saint Caecilias School|NY,Wyoming,42.738,-78.417,s
+Saint Cajetan Catholic Church|CO,Denver,39.712,-105.043,c
+Saint Cajetan Roman Catholic Church|IL,Cook,41.689,-87.683,c
+Saint Cajetan School|CO,Denver,39.744,-105.006,sx;IL,Cook,41.689,-87.682,s
+Saint Cajetan's Catholic Church|CO,Denver,39.743,-105.005,cx
+Saint Cajetan's Center|CO,Denver,39.743,-105.005,
+Saint Callistus Catholic Church|CA,Orange,33.776,-117.898,c
+Saint Callistus Cemetery|PA,McKean,41.647,-78.813,g
+Saint Callistus Roman Catholic Church|IL,Cook,41.870,-87.680,c
+Saint Callistus School|CA,Orange,33.776,-117.898,s;PA,McKean,41.663,-78.808,s;PA,Philadelphia,39.974,-75.255,s
+Saint Calvary Church|GA,Grady,30.732,-84.338,c
+Saint Camillus Academy|KY,Knox,36.951,-84.085,s
+Saint Camillus Catholic Church|MD,Montgomery,39.010,-76.983,c
+Saint Camillus Cemetery|WI,Columbia,43.438,-89.592,g
+Saint Camillus Church|MA,Worcester,42.595,-71.803,c;NY,Queens,40.584,-73.821,c
+Saint Camillus Hospital|MA,Worcester,42.121,-71.672,h;WI,Milwaukee,43.036,-88.039,hx
+Saint Camillus Medical Center|TX,Tarrant,32.843,-97.188,h
+Saint Camillus Mission Rectory|ME,Cumberland,43.655,-70.268,c
+Saint Camillus Roman Catholic Church|IL,Cook,41.793,-87.755,c
+Saint Camillus School|IL,Cook,41.794,-87.756,s;NY,Queens,40.583,-73.820,s
+Saint Campbells Baptist Church|AL,Talladega,33.412,-86.311,c
+Saint Canice Cemetery|CA,Nevada,39.266,-121.024,g
+Saint Canice School|PA,Allegheny,40.415,-79.991,s
+Saint Caprina Church|LA,Pointe Coupee,30.568,-91.549,c
+Saint Cares School|NY,Richmond,40.546,-74.150,s
+Saint Carmel Cemetery|CA,San Diego,32.650,-116.365,g
+Saint Carthage Convent|IL,Cook,41.764,-87.631,
+Saint Carthage Roman Catholic Church|IL,Cook,41.761,-87.631,c
+Saint Carthage School|IL,Cook,41.761,-87.631,s
+Saint Carthages School|PA,Philadelphia,39.953,-75.248,s
+Saint Casimer Cemetery|MN,Faribault,43.746,-93.739,g;PA,Allegheny,40.358,-80.014,g
+Saint Casimir Catholic Cemetery|IL,Cook,41.689,-87.726,g
+Saint Casimir Catholic Church|CA,Los Angeles,34.109,-118.275,c;OH,Cuyahoga,41.524,-81.630,c;OH,Sandusky,41.353,-83.138,c;WI,Portage,44.569,-89.608,c
+Saint Casimir Catholic Parish Church|MN,Winona,44.053,-91.652,c
+Saint Casimir Cemetery|IL,LaSalle,41.157,-88.854,g;NY,Montgomery,42.931,-74.155,g;WI,Kenosha,42.606,-87.865,g
+Saint Casimir Church|IN,Lake,41.634,-87.514,c;MI,Ingham,42.715,-84.563,c;MI,Saginaw,43.407,-83.946,c;PA,Allegheny,40.427,-79.975,c
+Saint Casimir Convent|IL,Cook,41.771,-87.688,c
+Saint Casimir Elementary School|MA,Plymouth,42.102,-71.012,s;NJ,Burlington,40.035,-74.966,s
+Saint Casimir High School|IL,Cook,41.851,-87.702,s
+Saint Casimir Polish Roman Catholic Church|NY,Broome,42.111,-76.045,c
+Saint Casimir Roman Catholic Cemetery|PA,Luzerne,41.018,-75.904,g
+Saint Casimir Roman Catholic Church|IL,Cook,41.851,-87.702,c;NJ,Passaic,40.925,-74.160,c;WI,Milwaukee,43.066,-87.900,c
+Saint Casimir School|CA,Los Angeles,34.108,-118.275,s;IN,Lake,41.635,-87.513,s;MI,Ingham,42.715,-84.563,s;MI,Presque Isle,45.275,-83.697,s;MI,Wayne,42.334,-83.093,s;MN,Ramsey,44.975,-93.062,s;NH,Hillsborough,42.990,-71.458,s;NJ,Essex,40.723,-74.159,s;OH,Cuyahoga,41.524,-81.629,s;OH,Sandusky,41.353,-83.139,s;WI,Kenosha,42.599,-87.826,s
+Saint Casimir's Catholic Parish|MN,Faribault,43.742,-93.727,c
+Saint Casimir's Cemetery|MI,Presque Isle,45.276,-83.696,g;PA,Luzerne,41.226,-76.125,g;PA,Luzerne,41.314,-75.790,g
+Saint Casimir's Church|NY,Chemung,42.083,-76.837,c
+Saint Casimir's Convent|NY,Albany,42.661,-73.764,cx
+Saint Casimir's Parochial School|MN,Faribault,43.741,-93.729,s
+Saint Casimir's Polish Catholic Cemetery|NY,Monroe,43.193,-77.597,g
+Saint Casimir's Roman Catholic Church|IN,Lake,41.588,-87.354,c;NJ,Essex,40.723,-74.158,c;NY,Albany,42.660,-73.764,cx;NY,Chemung,42.101,-76.821,c
+Saint Casimir's Roman Catholic Lithuanian Church|NY,Montgomery,42.932,-74.181,c
+Saint Casimir's School|NY,Albany,42.661,-73.764,sx
+Saint Casimirs Catholic Church|IA,Woodbury,42.487,-96.376,c
+Saint Casimirs Cemetery|CT,New Haven,41.432,-72.838,g;NH,Hillsborough,42.702,-71.320,g;OH,Jefferson,40.213,-80.852,g
+Saint Casimirs Church|MA,Hampden,42.120,-72.741,c;WI,Kenosha,42.599,-87.825,c
+Saint Casimirs Polish Catholic Church|CT,New Haven,41.454,-72.830,c
+Saint Casimirs Roman Catholic Church|CT,New Haven,41.306,-72.918,c;MD,Baltimore (city),39.280,-76.578,c;OH,Mahoning,41.117,-80.668,c;RI,Bristol,41.730,-71.275,c
+Saint Casimirs School|IL,Cook,41.506,-87.624,sx;IN,St. Joseph,41.665,-86.269,s;MD,Baltimore (city),39.280,-76.577,s;NY,Chemung,42.102,-76.820,s;NY,Erie,42.869,-78.807,s;NY,Westchester,40.936,-73.892,s;OH,Mahoning,41.117,-80.668,s;PA,Erie,42.139,-80.057,s;WI,Portage,44.570,-89.608,sx
+Saint Casmirs Cemetery|PA,Cambria,40.332,-78.946,g
+Saint Casmirs Roman Catholic Church|NH,Hillsborough,42.762,-71.456,c
+Saint Caspar Cemetery|OH,Fulton,41.548,-84.156,g
+Saint Caspers Roman Catholic Church|OH,Fulton,41.551,-84.144,c
+Saint Cassian School|NJ,Essex,40.841,-74.204,s
+Saint Catharina Cemetery|KS,Ellis,38.923,-99.219,g
+Saint Catharine College|KY,Washington,37.708,-85.261,s
+Saint Catharine School|NJ,Monmouth,40.144,-74.030,s
+Saint Catharine's Cemetery|NJ,Monmouth,40.139,-74.048,g
+Saint Catharine's Church|NJ,Ocean,39.927,-74.077,c;NY,Rockland,41.058,-73.956,c
+Saint Catharines Cemetery|NY,Rockland,41.057,-73.972,g
+Saint Catharines Church|NJ,Monmouth,40.148,-74.029,c;NJ,Monmouth,40.365,-74.151,c
+Saint Catharines School|OH,Franklin,39.961,-82.923,s
+Saint Catherine Academy|NY,Bronx,40.859,-73.857,s
+Saint Catherine African Methodist Episcopal Zion Church|NY,Westchester,40.918,-73.787,c
+Saint Catherine Baptist Church|FL,Sumter,28.614,-82.137,c
+Saint Catherine Catholic Church|CA,Orange,33.538,-117.772,c;CO,Kit Carson,39.306,-102.253,c;FL,Highlands,27.488,-81.440,c;IL,Stephenson,42.301,-89.608,c;KS,Ellis,38.927,-99.217,c;LA,Ascension,30.101,-90.987,c;LA,Caddo,32.441,-93.752,c;LA,Jefferson,29.987,-90.143,c;MI,Gogebic,46.383,-89.696,c;MO,Jackson,38.934,-94.543,c;MT,Jefferson,46.233,-112.115,c;MT,Richland,47.850,-104.047,c;NE,Franklin,40.090,-98.757,c;NJ,Passaic,41.092,-74.266,c;OH,Hamilton,39.146,-84.592,c;OK,Tulsa,36.098,-96.021,c;WA,Wahkiakum,46.199,-123.382,c;WI,Walworth,42.503,-88.724,c
+Saint Catherine Catholic School|FL,Highlands,27.488,-81.440,s
+Saint Catherine Cemetery|IA,Dubuque,42.406,-90.593,g;IL,Macoupin,39.305,-90.074,g;LA,Avoyelles,31.170,-92.132,g;LA,West Baton Rouge,30.491,-91.259,g;MA,Middlesex,42.587,-71.464,g;MI,St. Clair,42.627,-82.542,g;MN,Redwood,44.551,-95.102,g;MN,Rock,43.670,-96.214,g;NE,Red Willow,40.241,-100.428,g;PA,Armstrong,40.646,-79.602,g;PA,Huntingdon,40.301,-77.870,g;SD,Mellette,43.667,-100.280,g;WI,Chippewa,45.121,-91.421,g;WI,Outagamie,44.568,-88.630,g;WI,Rock,42.530,-88.787,g
+Saint Catherine Center|IA,Plymouth,42.822,-96.058,s
+Saint Catherine Chapel|CO,Boulder,40.247,-105.536,c;LA,Pointe Coupee,30.646,-91.489,cx
+Saint Catherine Child Care Center|NY,Albany,42.666,-73.787,
+Saint Catherine Church|CT,New London,41.523,-71.981,c;IA,Plymouth,42.822,-96.056,c;IL,DeKalb,42.092,-88.688,c;IL,Macoupin,39.310,-90.078,c;LA,Avoyelles,31.028,-91.878,c;LA,Avoyelles,31.170,-92.132,c;LA,West Baton Rouge,30.496,-91.261,c;MI,Alpena,44.903,-83.490,c;MN,Rock,43.657,-96.208,c;MN,Scott,44.631,-93.429,c;MS,Newton,32.458,-89.262,c;NH,Rockingham,43.080,-70.782,c;NY,Warren,43.315,-73.645,c;RI,Newport,41.510,-71.170,c;SD,Charles Mix,43.002,-98.485,c;WI,Waukesha,43.175,-88.458,c
+Saint Catherine Convent|NY,Broome,42.145,-75.891,cx;NY,Ulster,41.986,-73.983,c
+Saint Catherine Creek National Wildlife Refuge|MS,Adams,31.402,-91.461,p
+Saint Catherine Elementary School|ND,Barnes,46.929,-97.999,s
+Saint Catherine Genoa Roman Catholic Church|IL,Cook,41.680,-87.639,c
+Saint Catherine Greek Orthodox Church|CO,Arapahoe,39.617,-104.886,c;MA,Norfolk,42.264,-71.022,c;NY,Tompkins,42.441,-76.501,c
+Saint Catherine Historical Marker|KY,Washington,37.709,-85.258,p
+Saint Catherine Hospital|IN,Lake,41.635,-87.449,h;KS,Finney,37.970,-100.869,h;WI,Kenosha,42.605,-87.822,h
+Saint Catherine Island|MD,Harford,39.589,-76.120,i;MD,St. Mary's,38.237,-76.794,i
+Saint Catherine Laboure Catholic|AZ,Yavapai,34.776,-112.454,c
+Saint Catherine Laboure Catholic Church|CA,Los Angeles,33.877,-118.340,c
+Saint Catherine Laboure Church|IL,Cook,42.083,-87.843,c;LA,Iberville,30.157,-91.321,c;MD,Montgomery,39.048,-77.066,c;MI,Jackson,42.168,-84.642,c
+Saint Catherine Laboure Hall|MD,Baltimore,39.358,-76.526,
+Saint Catherine Laboure School|CA,Los Angeles,33.878,-118.340,s;IL,Cook,42.083,-87.843,s;MD,Montgomery,39.048,-77.066,s
+Saint Catherine Labourne Catholic Church|CA,San Diego,32.818,-117.176,c
+Saint Catherine Lake|MN,Scott,44.627,-93.433,l
+Saint Catherine Leboure School|IL,St. Clair,38.561,-90.154,s
+Saint Catherine Medical Center Fountain Spring|PA,Schuylkill,40.770,-76.330,h
+Saint Catherine Memorial Hospital|LA,Orleans,30.071,-89.948,h
+Saint Catherine Mountain|VT,Rutland,43.461,-73.193,m
+Saint Catherine Regional Hospital|IN,Clark,38.474,-85.670,h
+Saint Catherine Roman Catholic Church|IN,Marion,39.737,-86.139,c
+Saint Catherine Roman Catholid Church|NH,Hillsborough,43.007,-71.453,c
+Saint Catherine School|CO,Adams,39.826,-104.910,sx;IL,Cook,41.680,-87.639,s;IL,Cook,41.882,-87.776,s;KS,Lyon,38.396,-96.193,s;LA,Ascension,30.098,-90.988,s;LA,Caddo,32.440,-93.752,s;MO,Linn,39.795,-92.991,sx;NH,Hillsborough,43.006,-71.453,s;NJ,Bergen,40.956,-74.131,s;OH,Hamilton,39.147,-84.592,s;OK,Tulsa,36.097,-96.022,s;PA,Allegheny,40.598,-79.967,s;WI,Milwaukee,43.067,-87.978,s
+Saint Catherine Siena School|KY,Campbell,39.098,-84.451,s
+Saint Catherine Sound|MD,St. Mary's,38.241,-76.786,b
+Saint Catherine Towhead|LA,Concordia,31.433,-91.520,i
+Saint Catherine United Methodist Church|FL,Sumter,28.613,-82.136,c
+Saint Catherine University|MN,Ramsey,44.925,-93.182,s
+Saint Catherine of Alexandria Church|IL,Cook,41.700,-87.723,c;NY,Kings,40.642,-73.991,c
+Saint Catherine of Alexandria School|CA,Riverside,33.946,-117.397,s;IL,Cook,41.700,-87.724,s;WI,Milwaukee,43.175,-88.004,s
+Saint Catherine of Genoa Roman Catholic|NY,Kings,40.653,-73.939,c
+Saint Catherine of Genoa School|NY,Kings,40.653,-73.939,s
+Saint Catherine of Siena Catholic Cemetery|CA,Contra Costa,38.017,-122.146,g
+Saint Catherine of Siena Catholic Church|AL,Mobile,30.695,-88.101,c;AZ,Maricopa,33.388,-112.073,c;CO,Denver,39.774,-105.025,c;FL,Pinellas,27.911,-82.787,c;GA,Cobb,34.028,-84.601,c;PA,Berks,40.328,-75.889,c;TX,Harris,29.805,-95.560,c;VA,Fairfax,38.987,-77.314,c;WV,Greenbrier,37.748,-80.471,c
+Saint Catherine of Siena Catholic School|AZ,Maricopa,33.388,-112.072,s;CO,Denver,39.775,-105.025,s;GA,Cobb,34.028,-84.600,s
+Saint Catherine of Siena Cemetery|PA,Clearfield,41.122,-78.778,g
+Saint Catherine of Siena Church|CA,San Bernardino,34.106,-117.366,c;CT,Fairfield,41.053,-73.583,c;FL,Miami-Dade,25.682,-80.368,c;FL,Miami-Dade,25.800,-80.232,c;IA,Polk,41.578,-93.563,c;IN,Lake,41.595,-87.447,c;KY,Campbell,39.098,-84.451,c;MI,Kalamazoo,42.202,-85.603,c;NJ,Essex,40.846,-74.227,c;NY,Tompkins,42.469,-76.471,c;PA,Allegheny,40.407,-80.027,c;PA,Lancaster,39.894,-76.161,c;VT,Chittenden,44.378,-73.227,c;WA,King,47.691,-122.320,c
+Saint Catherine of Siena Episcopal Church|TX,Fort Bend,29.582,-95.565,c
+Saint Catherine of Siena Immaculate Heart Catholic Church|AL,Jefferson,33.540,-86.886,c
+Saint Catherine of Siena Medical Center|NY,Suffolk,40.869,-73.223,h
+Saint Catherine of Siena Nursing Home|NY,Suffolk,40.868,-73.222,
+Saint Catherine of Siena Parish Church|MA,Hampden,42.123,-72.497,c
+Saint Catherine of Siena Regional School|NJ,Gloucester,39.664,-75.096,s
+Saint Catherine of Siena Roman Catholic Church|CA,Contra Costa,38.015,-122.135,c;IL,Cook,41.881,-87.775,c;IL,Kane,42.098,-88.287,c;NH,Grafton,44.213,-71.910,c;NY,Albany,42.657,-73.814,c;NY,Erie,42.832,-78.749,c;NY,New York,40.765,-73.957,c;PA,Berks,40.323,-75.833,c
+Saint Catherine of Siena School|CA,Contra Costa,38.015,-122.135,s;CA,Orange,33.520,-117.759,s;CA,San Mateo,37.576,-122.345,s;CA,Solano,38.110,-122.204,s;CT,Fairfield,41.245,-73.156,s;IN,Lake,41.595,-87.446,s;LA,Jefferson,29.987,-90.142,s;NJ,Essex,40.846,-74.227,s;NY,Albany,42.657,-73.814,s;NY,Nassau,40.709,-73.677,s;OH,Lucas,41.702,-83.570,s;PA,Berks,40.327,-75.891,s;PA,Montgomery,40.171,-75.147,s;WA,King,47.691,-122.320,s
+Saint Catherine of Sienna Church|MO,St. Louis,38.676,-90.310,c;NY,Queens,40.690,-73.763,c
+Saint Catherine of Sienna Roman Catholic Church|NY,Nassau,40.708,-73.676,c
+Saint Catherine of Sienna School|NY,Queens,40.689,-73.764,s
+Saint Catherine of Sweden Church|MA,Worcester,42.230,-71.793,c
+Saint Catherine's Academy|CA,Orange,33.835,-117.921,s
+Saint Catherine's Catholic Church|LA,St. Landry,30.465,-91.991,c;MN,Itasca,47.633,-94.136,c;MN,Redwood,44.533,-95.106,c;NY,Westchester,40.912,-73.812,c
+Saint Catherine's Catholic Church Cemetery|CA,Mariposa,37.504,-120.236,g
+Saint Catherine's Cemetery|MI,Alpena,44.905,-83.489,g;MN,Scott,44.631,-93.429,g;MN,Stearns,45.514,-94.594,g;SD,Kingsbury,44.224,-97.342,g
+Saint Catherine's Church|MI,Muskegon,43.192,-85.942,c;MI,St. Clair,42.619,-82.534,c;MN,Stearns,45.514,-94.597,c;NJ,Union,40.687,-74.215,c
+Saint Catherine's Infirmary|NJ,Essex,40.835,-74.274,h
+Saint Catherine's Island Fire Department|GA,Liberty,31.668,-81.158,
+Saint Catherine's Nursing Center|MD,Frederick,39.699,-77.325,
+Saint Catherine's Park|NY,New York,40.765,-73.959,p
+Saint Catherine's Roman Catholic Church|NY,Broome,42.146,-75.890,c;NY,Steuben,42.110,-77.226,c
+Saint Catherine's School|CA,Santa Clara,37.126,-121.661,s;MI,Muskegon,43.190,-85.940,s;MI,St. Clair,42.620,-82.534,s;NY,Broome,42.146,-75.890,s;VA,Richmond (city),37.572,-77.521,s
+Saint Catherine's of Lomice Cemetery|ND,Walsh,48.282,-98.210,g
+Saint Catherines Academy|CA,Solano,38.055,-122.156,sx;RI,Newport,41.475,-71.308,s
+Saint Catherines Catholic Cemetery|CA,Sonoma,38.469,-123.010,g;WI,Waukesha,43.175,-88.458,g
+Saint Catherines Catholic Church|CA,Riverside,33.946,-117.396,c;IA,Dubuque,42.506,-90.672,c;IL,Kane,42.098,-88.288,c;IL,Whiteside,41.670,-89.932,c;MT,Flathead,48.063,-114.073,c;OH,Cuyahoga,41.465,-81.621,c;OH,Lucas,41.701,-83.569,c;OK,Nowata,36.698,-95.638,c
+Saint Catherines Cemetery|CT,Hartford,41.906,-72.552,g;IA,Plymouth,42.823,-96.056,g;IN,Jennings,38.963,-85.690,g;MI,Muskegon,43.193,-85.941,g;ND,Barnes,46.925,-97.973,g;NH,Sullivan,43.231,-72.426,g;PA,Crawford,41.644,-79.716,g;PA,Lackawanna,41.332,-75.521,g;PA,Venango,41.342,-79.696,g;VT,Chittenden,44.377,-73.227,g
+Saint Catherines Church|AZ,Pinal,33.227,-112.171,c;CT,Fairfield,41.246,-73.156,c;CT,Hartford,41.892,-72.539,c;FL,Clay,30.166,-81.730,c;IL,Mercer,41.204,-90.749,c;LA,St. Landry,30.757,-92.003,c;MA,Middlesex,42.388,-71.108,c;MA,Middlesex,42.591,-71.476,c;ND,Walsh,48.281,-98.211,c;NE,Red Willow,40.234,-100.417,c;NJ,Gloucester,39.664,-75.094,c;NJ,Monmouth,40.354,-74.150,cx;OH,Mahoning,41.108,-80.992,c;SC,Aiken,33.347,-81.828,c;TX,Reeves,31.414,-103.497,c
+Saint Catherines Convent|CA,Solano,38.054,-122.155,c
+Saint Catherines Episcopal Church|FL,Duval,30.352,-81.707,c;FL,Hillsborough,27.977,-82.423,c
+Saint Catherines Golf Club|IL,Madison,38.843,-89.935,
+Saint Catherines Greek Orthodox Church|FL,Palm Beach,26.007,-80.057,c
+Saint Catherines Hall|IL,Mercer,41.204,-90.748,
+Saint Catherines High School|WI,Racine,42.718,-87.786,s
+Saint Catherines Home for Girls|WI,Milwaukee,43.039,-87.927,
+Saint Catherines Hospital|NE,Douglas,41.246,-95.927,h;NE,Red Willow,40.209,-100.631,h
+Saint Catherines Indian School|NM,Santa Fe,35.696,-105.946,s
+Saint Catherines Island|GA,Liberty,31.657,-81.151,i;LA,Orleans,30.110,-89.772,i
+Saint Catherines Library|WI,Brown,44.510,-88.016,
+Saint Catherines Living Center|ND,Richland,46.278,-96.610,
+Saint Catherines Mexican Catholic Church|KS,Lyon,38.396,-96.194,c
+Saint Catherines Rehabilitation Hospital|FL,Miami-Dade,25.890,-80.177,
+Saint Catherines Residence for Young Women|WI,Milwaukee,43.047,-87.898,
+Saint Catherines Roman Catholic Cemetery|PA,Lancaster,39.882,-76.148,g
+Saint Catherines Roman Catholic Church|CA,San Mateo,37.576,-122.345,c;IL,Kane,42.102,-88.286,cx;IL,Macoupin,39.501,-89.762,cx;NJ,Bergen,40.956,-74.131,c;NJ,Monmouth,40.439,-74.111,c;NY,Schoharie,42.597,-74.331,c;OH,Franklin,39.961,-82.924,c;WI,Milwaukee,43.068,-87.978,c
+Saint Catherines School|AL,Mobile,30.695,-88.102,s;CA,San Bernardino,34.106,-117.365,s;IL,Kane,42.103,-88.286,sx;IN,Marion,39.737,-86.139,s;MA,Norfolk,42.196,-71.201,s;MN,Rock,43.658,-96.207,s;NJ,Union,40.687,-74.213,s;NY,Kings,40.643,-73.993,s;NY,Rockland,41.057,-73.955,s;OH,Cuyahoga,41.465,-81.621,sx;PA,Lehigh,40.599,-75.496,s;PA,Philadelphia,40.054,-74.993,s;TX,Jefferson,29.927,-93.935,s
+Saint Catherines Sound|GA,Liberty,31.708,-81.157,b
+Saint Catherines of Alexandria Cemetery|MD,Charles,38.502,-77.059,g
+Saint Cecelia Cemetery|PA,Fayette,39.922,-79.662,g;WI,Ashland,46.017,-90.504,g
+Saint Cecelia Church|IL,Madison,38.754,-89.976,c
+Saint Cecelia Roman Catholic Church|NY,Jefferson,43.806,-76.027,c;WI,Columbia,43.625,-89.773,c
+Saint Cecelia School|NJ,Middlesex,40.574,-74.323,s;OH,Franklin,39.942,-83.141,s
+Saint Cecelia's Catholic Church|IA,Kossuth,43.072,-94.228,c
+Saint Cecelia's Roman Catholic Church|NJ,Middlesex,40.574,-74.322,c
+Saint Cecelias Catholic Church|MD,St. Mary's,38.191,-76.417,c
+Saint Cecelias Cemetery|NJ,Morris,40.908,-74.515,g
+Saint Cecelias Church|MA,Suffolk,42.347,-71.086,c
+Saint Cecelias School|FL,Pinellas,27.962,-82.780,s
+Saint Cecil Landing|LA,St. James,30.042,-90.843,
+Saint Cecila Church|MI,Clare,43.823,-84.768,c
+Saint Cecile Plantation|LA,St. James,30.034,-90.856,x
+Saint Cecilia Cathedral School|NE,Douglas,41.266,-95.971,s
+Saint Cecilia Catholic Cemetery|ND,Wells,47.760,-99.921,g
+Saint Cecilia Catholic Church|FL,Miami-Dade,25.778,-80.203,c;IA,Guthrie,41.694,-94.365,c;IA,O'Brien,43.184,-95.652,c;IL,Cook,41.813,-87.632,cx;IL,Madison,38.764,-89.970,c;IN,Jasper,41.187,-87.201,c;OH,Franklin,39.943,-83.142,c;OH,Hamilton,39.153,-84.430,c;OK,Rogers,36.320,-95.599,c;OR,Washington,45.482,-122.802,c;WA,Kitsap,47.637,-122.520,c;WA,Snohomish,48.240,-122.339,c
+Saint Cecilia Catholic Church Convent|TX,Bexar,29.400,-98.483,
+Saint Cecilia Catholic School|KS,Sedgwick,37.565,-97.374,s;WA,Kitsap,47.636,-122.521,s
+Saint Cecilia Cemetery|IA,O'Brien,43.171,-95.653,g;MA,Worcester,42.516,-71.733,g;MI,Clare,43.826,-84.759,g;MO,Osage,38.316,-92.164,g;NY,Genesee,43.067,-78.277,g;PA,Beaver,40.730,-80.268,g;PA,Chester,39.991,-75.811,g;PA,Fayette,39.984,-79.836,g
+Saint Cecilia Chapel|MD,Prince George's,38.971,-76.976,c
+Saint Cecilia Church|AL,Walker,33.854,-87.338,c;IA,Howard,43.220,-92.514,c;IA,Story,42.050,-93.629,c;KS,Sedgwick,37.565,-97.373,c;KY,Kenton,38.940,-84.545,c;MI,Iron,46.061,-88.627,c;NY,Montgomery,42.955,-74.377,c;PA,Wayne,41.698,-75.362,c
+Saint Cecilia Day Care Center|FL,Miami-Dade,25.848,-80.303,
+Saint Cecilia Elementary School|IA,Story,42.050,-93.629,s;NJ,Camden,39.957,-75.065,s
+Saint Cecilia Episcopal Church|FL,Hillsborough,27.992,-82.421,c
+Saint Cecilia Evangelization Church|CT,New Haven,41.555,-73.035,c
+Saint Cecilia Hall|MN,Winona,44.052,-91.667,
+Saint Cecilia Parish Center|IL,Clinton,38.536,-89.466,c
+Saint Cecilia Roman Catholic Church|CA,San Francisco,37.740,-122.474,c;MD,Baltimore (city),39.312,-76.673,c;NY,Onondaga,43.061,-76.213,c
+Saint Cecilia School|CA,Los Angeles,34.006,-118.300,s;CA,Orange,33.728,-117.825,s;CA,San Francisco,37.740,-122.474,s;IA,Story,42.024,-93.623,s;IL,Peoria,40.709,-89.601,s;KY,Kenton,38.940,-84.546,s;LA,Lafayette,30.149,-91.966,s;LA,Orleans,29.964,-90.033,s;MD,Baltimore (city),39.312,-76.673,s;MI,Wayne,42.373,-83.140,s;NJ,Hudson,40.756,-74.153,s;NY,Chemung,42.104,-76.804,s;NY,Kings,40.720,-73.942,s;OH,Hamilton,39.153,-84.429,s;PA,Westmoreland,40.259,-79.406,s;RI,Providence,41.888,-71.353,s;TX,Bexar,29.401,-98.484,s;TX,Dallas,32.750,-96.848,s;WI,Columbia,43.625,-89.774,s
+Saint Cecilia's Catholic Church|MI,Houghton,47.174,-88.429,c
+Saint Cecilia's Cemetery|IL,Clinton,38.536,-89.463,g;NY,Wyoming,42.738,-78.417,g
+Saint Cecilia's Church|IL,Cook,42.052,-87.971,c;MN,Clay,46.778,-96.651,c;MN,Itasca,47.377,-93.167,c;NJ,Bergen,40.899,-73.974,c;NJ,Hudson,40.756,-74.154,c;NY,Monroe,43.198,-77.561,c
+Saint Cecilia's Roman Catholic Church|NY,Chemung,42.104,-76.804,c;NY,Genesee,43.066,-78.277,c;NY,New York,40.792,-73.948,c;NY,Wyoming,42.737,-78.418,c
+Saint Cecilias Academy|TN,Davidson,36.133,-86.842,s
+Saint Cecilias Cathedral|NE,Douglas,41.267,-95.972,c
+Saint Cecilias Catholic Cemetery|ND,McHenry,48.340,-100.387,g
+Saint Cecilias Catholic Church|CA,Kings,36.010,-119.962,c;CA,Los Angeles,34.006,-118.300,c;FL,Lee,26.587,-81.885,c;LA,Orleans,29.964,-90.034,c;MO,Osage,38.314,-92.167,c;OH,Cuyahoga,41.465,-81.576,c;TX,Bexar,29.399,-98.483,c
+Saint Cecilias Cemetery|KY,Kenton,38.940,-84.547,g;PA,Luzerne,41.328,-75.826,g
+Saint Cecilias Church|CT,Fairfield,41.100,-73.533,c;KY,Jefferson,38.265,-85.791,c;MN,Ramsey,44.969,-93.200,c;NE,Adams,40.590,-98.386,c;TX,Dallas,32.749,-96.848,c;TX,Dallas,32.750,-96.848,c
+Saint Cecilias Convent|TN,Davidson,36.186,-86.800,c
+Saint Cecilias High School|DC,District of Columbia,38.889,-76.998,s
+Saint Cecilias Parish Church|MA,Hampden,42.148,-72.426,c
+Saint Cecilias Park|PA,Fayette,39.920,-79.658,p
+Saint Cecilias School|CT,Fairfield,41.100,-73.533,s;KY,Jefferson,38.265,-85.792,s;NE,Adams,40.589,-98.385,s;NJ,Bergen,40.899,-73.975,s;NY,Monroe,43.198,-77.561,s;OH,Cuyahoga,41.465,-81.576,s;OR,Washington,45.483,-122.803,s;PA,Philadelphia,40.077,-75.080,s;TX,Harris,29.779,-95.530,s
+Saint Cecilias South Cemetery|NY,Wyoming,42.732,-78.417,g
+Saint Cecillias Church|NM,Lea,32.129,-103.191,c
+Saint Celestine Church|IL,Cook,41.934,-87.818,c
+Saint Celestine School|IL,Cook,41.935,-87.818,s
+Saint Celments Bay|MD,St. Mary's,38.243,-76.727,b
+Saint Chads Anglican Church|TX,Bexar,29.551,-98.565,c
+Saint Chads Episcopal Church|FL,Hillsborough,27.920,-82.501,c;IL,Winnebago,42.322,-89.057,c;NM,Bernalillo,35.131,-106.587,c
+Saint Chapel Baptist Church|MS,Walthall,31.081,-90.256,c
+Saint Chapel Church of God in Christ|TX,Tarrant,32.723,-97.322,c
+Saint Chapter Cemetery|AL,Dallas,32.381,-87.354,g
+Saint Chapter Primitive Baptist Church|AL,Dallas,32.381,-87.354,c
+Saint Charbel Mission Cemetery|PA,Delaware,39.978,-75.395,gx
+Saint Charles|IA,Madison,41.288,-93.809,x;MN,Winona,43.965,-92.063,;MT,Meagher,46.366,-110.828,x
+Saint Charles African Methodist Episcopal Zion Church|NY,Rockland,41.029,-73.927,c
+Saint Charles Ambulance|MN,Winona,43.970,-92.065,
+Saint Charles Anglican Church|TX,Dallas,32.748,-97.027,c;WA,Kitsap,47.748,-122.640,c
+Saint Charles Apache Mission School|AZ,Gila,33.354,-110.452,s
+Saint Charles Athletic Center|MD,Charles,38.616,-76.901,p
+Saint Charles Athletic Field|IL,Kane,41.956,-88.349,p
+Saint Charles Avenue Baptist Church|LA,Orleans,29.937,-90.127,c
+Saint Charles Avenue Christian Church|LA,Orleans,29.932,-90.120,c
+Saint Charles Avenue Presbyterian Church|LA,Orleans,29.930,-90.118,c
+Saint Charles Baptist Church|DC,District of Columbia,38.944,-77.027,c
+Saint Charles Barromeo Church|FL,Broward,25.986,-80.155,c
+Saint Charles Bay|TX,Aransas,28.200,-96.939,b
+Saint Charles Behavior Reassign Success Academy|WI,Milwaukee,43.030,-88.019,s
+Saint Charles Bible Church|MN,Winona,43.972,-92.074,c
+Saint Charles Boromeo Roman Catholic Church|CA,Los Angeles,34.150,-118.367,c
+Saint Charles Boromeo School|IN,Monroe,39.163,-86.507,s
+Saint Charles Borremeo Seminary|NY,Richmond,40.587,-74.107,s
+Saint Charles Borromea Church|MT,Flathead,48.410,-114.338,c
+Saint Charles Borromen School|NJ,Essex,40.711,-74.203,s
+Saint Charles Borromeo Academy|CA,San Diego,32.744,-117.209,s
+Saint Charles Borromeo Catholic Cemetery|IL,Kane,42.080,-88.529,g;MN,Polk,47.775,-95.666,g
+Saint Charles Borromeo Catholic Church|FL,Broward,26.013,-80.164,c;FL,Orange,28.589,-81.394,c;IL,Cook,41.867,-87.679,cx;LA,East Baton Rouge,30.486,-91.127,c;LA,Jefferson Davis,30.366,-92.920,c;LA,Lafourche,29.754,-90.720,c;LA,St. Landry,30.420,-92.044,c;NE,Dodge,41.465,-96.777,c;OH,Hamilton,39.195,-84.481,c;OK,Oklahoma,35.522,-97.614,c;TX,Harris,29.848,-95.368,c;WI,Chippewa,44.938,-91.403,c
+Saint Charles Borromeo Catholic School|OK,Oklahoma,35.521,-97.614,s
+Saint Charles Borromeo Cemetery|LA,St. Charles,29.951,-90.377,g;LA,St. Landry,30.422,-92.042,g;NY,Niagara,43.260,-78.696,g;PA,Delaware,39.936,-75.288,g
+Saint Charles Borromeo Church|AZ,Maricopa,33.581,-112.244,c;CA,San Diego,32.743,-117.208,c;IL,Champaign,40.035,-87.957,c;IL,Coles,39.497,-88.173,c;IL,Cook,41.903,-87.878,c;IL,DuPage,41.932,-87.935,c;MA,Worcester,42.262,-71.847,c;ME,Cumberland,43.907,-69.986,c;MI,Cheboygan,45.573,-84.428,c;MI,Delta,45.926,-86.968,c;MT,Big Horn,45.430,-108.533,c;NY,Monroe,43.224,-77.644,c;NY,Niagara,43.338,-78.714,c;NY,Ulster,41.675,-74.134,c
+Saint Charles Borromeo Church Complex|RI,Providence,42.008,-71.514,c
+Saint Charles Borromeo Primary School|WI,Chippewa,44.938,-91.404,s
+Saint Charles Borromeo Roman Catholic Church|CA,Sacramento,38.483,-121.444,c;IL,Kane,42.098,-88.526,c;NJ,Somerset,40.422,-74.678,c;NY,Chemung,42.122,-76.827,c;NY,Kings,40.693,-73.994,c;NY,New York,40.820,-73.942,c
+Saint Charles Borromeo School|CA,Los Angeles,34.150,-118.367,s;CA,Sacramento,38.483,-121.445,s;CA,San Francisco,37.762,-122.416,s;FL,Charlotte,26.990,-82.093,s;IL,DuPage,41.932,-87.935,s;IL,Kane,42.098,-88.525,s;IN,Allen,41.111,-85.080,s;LA,St. Charles,29.950,-90.375,s;MN,Hennepin,45.018,-93.226,s;MO,Clay,39.211,-94.571,s;NJ,Burlington,39.989,-74.991,s;NM,Bernalillo,35.076,-106.627,s;NY,Monroe,43.225,-77.644,s;NY,New York,40.820,-73.942,s;NY,Onondaga,43.040,-76.203,s;WI,Grant,42.713,-90.985,s;WI,Milwaukee,42.942,-87.955,s
+Saint Charles Borromeo Seminary|PA,Montgomery,39.993,-75.259,s
+Saint Charles Borromeos School|KY,Jefferson,38.253,-85.797,s
+Saint Charles Borromero Church|NM,Bernalillo,35.063,-106.577,c
+Saint Charles Boys Home|WI,Milwaukee,43.031,-88.019,
+Saint Charles Business Park|IL,Kane,41.916,-88.282,
+Saint Charles Business Park North|MD,Charles,38.614,-76.912,
+Saint Charles Campground|ID,Bear Lake,42.113,-111.448,
+Saint Charles Catholic Cemetery|MI,Montcalm,43.189,-85.274,g;ND,Bowman,46.178,-103.414,g;SD,Todd,43.142,-100.902,g
+Saint Charles Catholic Church|AL,Calhoun,33.825,-85.758,c;CA,San Diego,32.579,-117.094,c;CA,San Mateo,37.495,-122.266,c;IL,Clark,39.297,-87.989,c;KY,Marion,37.594,-85.344,cx;MI,Branch,41.943,-85.007,c;MI,Monroe,41.995,-83.287,c;MI,Montcalm,43.176,-85.254,c;MN,Grant,45.805,-96.138,c;MN,Hennepin,44.985,-93.276,c;MN,Washington,45.020,-92.779,c;MN,Winona,43.970,-92.065,c;MS,Pearl River,30.532,-89.690,c;OH,Allen,40.737,-84.145,c;OH,Cuyahoga,41.403,-81.734,c;OH,Lucas,41.634,-83.589,c;OH,Mahoning,41.023,-80.666,c;OR,Curry,42.415,-124.416,c;TX,Llano,30.660,-98.447,c;VA,Arlington,38.885,-77.100,c;WA,Skagit,48.473,-122.351,c;WI,Grant,42.712,-90.984,c;WI,Racine,42.681,-88.298,c
+Saint Charles Catholic High School|LA,St. John the Baptist,30.076,-90.494,s
+Saint Charles Catholic School|MI,Monroe,41.995,-83.288,s;MI,Montcalm,43.176,-85.254,s;WA,Spokane,47.699,-117.451,s;WI,Waukesha,43.108,-88.338,s
+Saint Charles Cemetery|IA,Madison,41.282,-93.821,g;ID,Bear Lake,42.106,-111.397,g;IL,Mason,40.280,-90.066,g;IL,Washington,38.220,-89.199,g;IN,Ripley,39.106,-85.131,g;KS,Chautauqua,37.220,-96.128,g;KS,Doniphan,39.769,-95.097,g;KY,Carlisle,36.855,-88.868,g;KY,Marion,37.595,-85.345,g;LA,St. Charles,29.921,-90.374,g;MA,Worcester,42.028,-71.514,g;MD,Charles,38.601,-77.135,g;ME,Aroostook,47.184,-68.869,g;MI,Monroe,41.996,-83.283,g;MN,Grant,45.783,-96.115,g;MN,Washington,45.022,-92.786,g;MN,Wright,45.195,-93.992,g;MO,Macon,39.758,-92.560,g;ND,Dickey,46.137,-98.050,g;ND,Renville,48.734,-101.835,g;NH,Strafford,43.222,-70.892,g;NY,Suffolk,40.735,-73.407,g;OH,Butler,39.392,-84.741,g;OH,Clark,39.832,-83.624,g;PA,Clarion,41.003,-79.340,g;PA,Luzerne,41.193,-75.943,g;SD,Grant,45.292,-96.483,g;VT,Windham,43.116,-72.439,g;WI,Barron,45.310,-92.094,g;WI,Calumet,43.971,-88.174,g;WI,Fond du Lac,43.801,-88.371,g;WI,Grant,42.715,-90.976,g;WI,Oconto,44.952,-88.012,g;WI,Racine,42.674,-88.301,g
+Saint Charles Center Shopping Center|MO,St. Charles,38.771,-90.497,
+Saint Charles Chapel|MT,Lewis and Clark,46.601,-112.039,c;WI,Fond du Lac,43.800,-88.370,c
+Saint Charles Christian School|MN,Winona,43.971,-92.066,s
+Saint Charles Church|FL,Orange,28.575,-81.390,c;IA,Floyd,43.057,-92.790,c;KY,Carlisle,36.855,-88.867,c;LA,Acadia,30.407,-92.217,c;LA,Natchitoches,31.671,-93.010,c;LA,St. Charles,29.950,-90.375,c;LA,Terrebonne,29.484,-90.510,c;MD,Charles,38.602,-77.135,c;MD,Somerset,38.182,-75.937,c;MN,Polk,47.776,-95.666,c;MO,Clay,39.210,-94.569,c;MS,Adams,31.549,-91.220,c;NY,Dutchess,41.741,-73.575,c;OR,Multnomah,45.562,-122.620,c;PA,Cambria,40.495,-78.865,c;PA,Northampton,40.799,-75.348,c;PA,Westmoreland,40.236,-79.804,c;TN,White,35.883,-85.259,c
+Saint Charles Church of the Nazarene|MD,Charles,38.582,-76.862,c
+Saint Charles City - County Library|MO,St. Charles,38.573,-90.883,
+Saint Charles City Hall|IA,Madison,41.288,-93.809,;IL,Kane,41.914,-88.313,;MN,Winona,43.969,-92.065,
+Saint Charles College|LA,St. Landry,30.419,-92.043,s;MD,Howard,39.289,-76.887,sx
+Saint Charles Commercial Center|IL,Kane,41.899,-88.338,
+Saint Charles Community College|MO,St. Charles,38.744,-90.635,s
+Saint Charles Country Club|IL,Kane,41.934,-88.310,
+Saint Charles County Sheriff's Office|MO,St. Charles,38.822,-90.667,
+Saint Charles Creek Fish Trap|ID,Bear Lake,42.121,-111.359,
+Saint Charles Dam|CO,Pueblo,38.000,-105.044,d
+Saint Charles Elementary School|FL,Orange,28.548,-81.427,s;IA,Madison,41.288,-93.809,s;MA,Middlesex,42.476,-71.152,s;MI,Saginaw,43.299,-84.151,s;MN,Winona,43.985,-92.063,s;VA,Lee,36.804,-83.057,s;WI,Vernon,43.573,-91.225,s
+Saint Charles Episcopal Church|IL,Kane,41.924,-88.309,c;NE,Jefferson,40.137,-97.177,c
+Saint Charles Family Practice|MI,Saginaw,43.293,-84.145,h
+Saint Charles Fire Department Station 1|IL,Kane,41.915,-88.313,;MO,St. Charles,38.791,-90.485,
+Saint Charles Fire Department Station 2|IL,Kane,41.917,-88.279,;MO,St. Charles,38.764,-90.493,
+Saint Charles Fire Department Station 3|IL,Kane,41.912,-88.351,;MO,St. Charles,38.800,-90.505,
+Saint Charles Fire Department Station 4|MO,St. Charles,38.826,-90.484,
+Saint Charles Fire Department Station 5|MO,St. Charles,38.777,-90.526,
+Saint Charles Fire Station|AR,Arkansas,34.375,-91.136,
+Saint Charles Fire and Rescue|IA,Madison,41.288,-93.808,
+Saint Charles Fire and Rescue Department|MN,Winona,43.972,-92.063,
+Saint Charles Free Methodist Church|IL,Kane,41.913,-88.316,c
+Saint Charles General Hospital|LA,Orleans,29.926,-90.095,h;LA,Orleans,29.927,-90.095,hx
+Saint Charles Golf Course|MN,Winona,43.960,-92.054,
+Saint Charles Hall|MT,Lewis and Clark,46.601,-112.039,
+Saint Charles Health Center|LA,Orleans,29.927,-90.092,;MI,Saginaw,43.298,-84.139,h
+Saint Charles High School|IL,Kane,41.928,-88.281,s;MI,Saginaw,43.298,-84.154,s;MO,St. Charles,38.791,-90.489,s
+Saint Charles Hill|CA,Sierra,39.568,-120.912,m
+Saint Charles Historical Museum|IL,Kane,41.914,-88.313,;MI,Saginaw,43.296,-84.138,
+Saint Charles Hospital|IL,Madison,38.891,-90.171,h;NY,Suffolk,40.947,-73.061,h
+Saint Charles Hospital Heliport|NY,Suffolk,40.946,-73.060,a;OH,Lucas,41.635,-83.483,a
+Saint Charles Hotel|CO,Huerfano,37.623,-104.782,;DC,District of Columbia,38.892,-77.015,x
+Saint Charles Intensive Day Treatment School|WI,Milwaukee,43.030,-88.019,s
+Saint Charles Lake|WA,Skamania,46.290,-122.088,l
+Saint Charles Library|MN,Winona,43.985,-92.065,
+Saint Charles Lwanga Center|MO,St. Louis (city),38.681,-90.239,
+Saint Charles Lwango School|IL,Cook,41.812,-87.631,s
+Saint Charles Mall Shopping Center|IL,Kane,41.902,-88.335,
+Saint Charles Medical Center|MD,Charles,38.618,-76.920,h;OR,Deschutes,44.068,-121.269,h
+Saint Charles Medical Center Heliport|OR,Deschutes,44.067,-121.265,a;OR,Deschutes,44.068,-121.267,a
+Saint Charles Medical Center Redmond|OR,Deschutes,44.289,-121.170,h
+Saint Charles Medical Clinic|IA,Madison,41.288,-93.809,h
+Saint Charles Mesa Dam|CO,Pueblo,38.232,-104.562,d
+Saint Charles Mesa Number 2 Dam|CO,Pueblo,38.223,-104.511,d
+Saint Charles Mesa Reservoir|CO,Pueblo,38.232,-104.562,l
+Saint Charles Mesa Reservoir Number 2|CO,Pueblo,38.223,-104.511,l
+Saint Charles Methodist Church|OH,Butler,39.391,-84.741,c
+Saint Charles Middle School|KY,Marion,37.588,-85.345,s
+Saint Charles Mission School|MT,Big Horn,45.415,-108.555,s
+Saint Charles Number 2 Dam|CO,Pueblo,38.181,-104.638,d
+Saint Charles Number 3 Dam|CO,Pueblo,38.172,-104.651,d
+Saint Charles Nursing Home|KY,Kenton,39.048,-84.528,
+Saint Charles Parish|IA,Madison,41.288,-93.809,c
+Saint Charles Parish Church|NH,Strafford,43.200,-70.875,c
+Saint Charles Parish Hall|OH,Cuyahoga,41.402,-81.734,
+Saint Charles Parish Hospital|LA,St. Charles,29.924,-90.371,h
+Saint Charles Parish Library|LA,St. Charles,29.913,-90.344,
+Saint Charles Parish Library East Regional Branch|LA,St. Charles,29.951,-90.380,
+Saint Charles Parish Library Hahnville Branch|LA,St. Charles,29.963,-90.405,
+Saint Charles Parish Library Norco Branch|LA,St. Charles,30.002,-90.411,
+Saint Charles Parish Library Saint Rose Branch|LA,St. Charles,29.959,-90.305,
+Saint Charles Parish Park|LA,St. Charles,29.936,-90.376,p;LA,St. Charles,29.948,-90.369,p
+Saint Charles Parish Police Jury|LA,St. Charles,29.976,-90.390,
+Saint Charles Parish Satellite Center|LA,St. Charles,29.931,-90.384,s
+Saint Charles Parish Sheriff's Office|LA,St. Charles,29.964,-90.407,
+Saint Charles Parish Sheriff's Office - Training|LA,St. Charles,29.941,-90.354,
+Saint Charles Parish Sheriff's Office Communications|LA,St. Charles,29.963,-90.406,
+Saint Charles Park|MI,Midland,43.608,-84.247,p
+Saint Charles Peak|CO,Custer,38.020,-105.116,m
+Saint Charles Place Park|CO,Denver,39.770,-104.971,p
+Saint Charles Place Shopping Center|IL,Kane,41.903,-88.341,
+Saint Charles Plaza|LA,St. Charles,29.910,-90.362,;MO,St. Charles,38.785,-90.509,
+Saint Charles Police Department|AR,Arkansas,34.375,-91.136,;MI,Saginaw,43.299,-84.144,;MN,Winona,43.969,-92.065,;MO,St. Charles,38.776,-90.529,
+Saint Charles Public Library|IL,Kane,41.914,-88.308,;MI,Saginaw,43.299,-84.144,
+Saint Charles Ranch|CA,Sierra,39.563,-120.917,x
+Saint Charles Reservoir|CO,Pueblo,38.000,-105.044,l
+Saint Charles Reservoir Number 2|CO,Pueblo,38.176,-104.644,l
+Saint Charles Reservoir Number 3|CO,Pueblo,38.168,-104.656,l
+Saint Charles Retreat Center|CA,San Diego,32.579,-117.094,c
+Saint Charles Roman Catholic Church|MD,Baltimore,39.374,-76.726,c;VA,Northampton,37.268,-76.013,c
+Saint Charles School|CA,San Diego,32.580,-117.094,s;CA,San Mateo,37.496,-122.267,s;CT,Fairfield,41.176,-73.179,s;IL,Cook,41.903,-87.878,s;IN,Miami,40.754,-86.073,s;KY,Marion,37.593,-85.345,s;MA,Berkshire,42.466,-73.249,s;MA,Middlesex,42.370,-71.235,s;MD,Baltimore,39.268,-76.704,s;MD,Baltimore,39.374,-76.725,s;MI,Branch,41.942,-85.007,s;MI,Wayne,42.355,-83.002,s;NY,Richmond,40.564,-74.118,s;OH,Allen,40.737,-84.146,s;OH,Cuyahoga,41.403,-81.733,s;OH,Hamilton,39.195,-84.481,s;OH,Lucas,41.634,-83.589,s;OH,Mahoning,41.024,-80.667,s;OH,Montgomery,39.679,-84.154,s;OR,Multnomah,45.562,-122.620,sx;PA,Bucks,40.076,-74.957,s;PA,Delaware,39.937,-75.287,s;RI,Providence,41.812,-71.428,s;RI,Providence,42.008,-71.514,s;TX,Harris,29.847,-95.368,s;TX,Jefferson,29.964,-93.998,s;VA,Arlington,38.886,-77.100,s;WI,Racine,42.681,-88.281,s
+Saint Charles School Cemetery|VA,Arlington,38.885,-77.100,g
+Saint Charles Secondary School|MN,Winona,43.971,-92.054,s
+Saint Charles Seminary|OH,Franklin,39.969,-82.947,s;OH,Mercer,40.433,-84.562,s
+Saint Charles South Dam|IL,Kane,41.915,-88.317,d
+Saint Charles South Lake|IL,Kane,41.915,-88.317,l
+Saint Charles Specialty Rehabilitation Hospital|LA,St. Charles,29.924,-90.370,
+Saint Charles Square Shopping Center|IL,Kane,41.915,-88.307,
+Saint Charles Station|MI,Saginaw,43.292,-84.136,
+Saint Charles Street Elementary School|LA,Iberia,29.920,-91.673,s
+Saint Charles Surgical Hospital|LA,Orleans,29.937,-90.077,h
+Saint Charles Towne Center Shopping Center|MD,Charles,38.617,-76.926,
+Saint Charles Towne Plaza Shopping Center|MD,Charles,38.617,-76.929,
+Saint Charles Township Office|IL,Kane,41.916,-88.335,
+Saint Charles Trail|CO,Custer,38.003,-105.110,t
+Saint Charles United Methodist Church|LA,St. Charles,29.978,-90.377,c;MI,Saginaw,43.295,-84.142,c
+Saint Charles Volunteer Fire Department|KY,Hopkins,37.186,-87.556,;VA,Lee,36.804,-83.058,
+Saint Charles Waterfowl Observatory|MI,Saginaw,43.301,-84.140,p
+Saint Charles West High School|MO,St. Charles,38.801,-90.532,s
+Saint Charles Windmill|TX,Aransas,28.243,-96.922,
+Saint Charles Youth and Family Extended Education School|WI,Milwaukee,43.030,-88.019,s
+Saint Charles and Helena Church|MI,Genesee,43.176,-83.729,c
+Saint Charles of Borromeo Church|NY,Onondaga,43.039,-76.203,c
+Saint Charles the Martyr Anglican Church|MD,Anne Arundel,38.986,-76.550,c
+Saint Charlotte School|SC,McCormick,33.921,-82.422,sx
+Saint Charlottes Church|SC,McCormick,33.921,-82.422,c
+Saint Chretiennes Academy|MA,Essex,42.493,-70.895,s
+Saint Christina Cemetery|SD,Turner,43.390,-97.151,g
+Saint Christina School|NY,Otsego,42.694,-74.927,s
+Saint Christinas Convent|IL,Cook,41.692,-87.704,
+Saint Christine Catholic School|OH,Cuyahoga,41.591,-81.528,sx
+Saint Christine School|MI,Wayne,42.401,-83.262,s
+Saint Christines Catholic Church|OH,Cuyahoga,41.592,-81.528,c
+Saint Christines Church|OH,Mahoning,41.065,-80.699,c
+Saint Christines School|OH,Mahoning,41.067,-80.699,s
+Saint Christopers Catholic Church|TN,Dickson,36.085,-87.397,c
+Saint Christopher A Head Start School|LA,Lafayette,30.260,-92.041,s
+Saint Christopher Academy|WA,King,47.566,-122.384,s
+Saint Christopher B Head Start School|LA,Lafayette,30.260,-92.042,s
+Saint Christopher Catholic Church|AZ,Pima,32.438,-111.223,c;GA,Evans,32.155,-81.900,c;LA,Jefferson,29.977,-90.171,c;MI,St. Clair,42.916,-82.481,c;OH,Cuyahoga,41.478,-81.845,c;OH,Franklin,39.987,-83.044,c;UT,Kane,37.044,-112.529,c
+Saint Christopher Catholic School|NV,Clark,36.193,-115.124,s
+Saint Christopher Church|AL,Madison,34.779,-86.616,c;IL,Cook,41.626,-87.722,c;WI,Milwaukee,43.161,-87.926,c
+Saint Christopher Churchyard Cemetery|PA,Montgomery,40.033,-75.278,g
+Saint Christopher Columbite Plate|NM,Rio Arriba,36.524,-106.038,n
+Saint Christopher Day Care and Training Center|LA,Lafayette,30.296,-92.031,s
+Saint Christopher Episcopal Church|IL,Champaign,40.313,-88.133,c;IL,Cook,41.878,-87.790,c;MD,Anne Arundel,39.208,-76.655,c;NE,Dawson,40.867,-99.978,c;NY,Schoharie,42.684,-74.479,c;WA,Grays Harbor,46.889,-124.106,c
+Saint Christopher Key|FL,Pinellas,27.634,-82.722,i
+Saint Christopher Mine|AZ,Santa Cruz,31.481,-111.288,n
+Saint Christopher Parish|MI,Marquette,46.554,-87.438,c
+Saint Christopher Perlite Mine|CO,Rio Grande,37.523,-106.664,n
+Saint Christopher Roman Catholic Church|GA,Appling,31.772,-82.352,c;IN,Marion,39.788,-86.252,c
+Saint Christopher School|CA,Los Angeles,34.066,-117.931,s;CA,Santa Clara,37.284,-121.903,s;IL,Cook,41.627,-87.722,s;IN,Marion,39.787,-86.252,s;LA,Jefferson,29.977,-90.170,s;MI,St. Clair,42.916,-82.481,s;MI,Wayne,42.350,-83.207,s;NH,Hillsborough,42.772,-71.472,s;TX,Harris,29.804,-95.524,s
+Saint Christopher Statue|DC,District of Columbia,38.937,-76.986,p
+Saint Christopher Wayside Shrine|AL,Madison,34.754,-86.596,c
+Saint Christopher by the Sea Church|MD,Anne Arundel,39.080,-76.422,c;ME,York,43.140,-70.647,c
+Saint Christopher in the Bighorn|WY,Washakie,44.156,-107.193,c
+Saint Christopher of the Desert Church|CA,San Bernardino,34.127,-116.326,c
+Saint Christopher's Cemetery|UT,San Juan,37.285,-109.513,g
+Saint Christopher's Church|MI,Saginaw,43.366,-83.893,c;MN,Crow Wing,46.523,-94.286,c;NY,Nassau,40.652,-73.615,c
+Saint Christopher's Episcopal Church|AZ,Maricopa,33.580,-112.281,c;CA,Alameda,37.678,-122.117,c;KS,Sedgwick,37.653,-97.290,c
+Saint Christopher's Episcopal Church Columbarium|AZ,Maricopa,33.580,-112.281,g
+Saint Christopher's Roman Catholic Church|NY,Erie,43.027,-78.823,c
+Saint Christopher's School|NY,Erie,43.027,-78.823,s;VA,Richmond (city),37.580,-77.520,s
+Saint Christopher's and Saint Paul's Church|MI,Wayne,42.415,-83.246,c
+Saint Christophers By-The-River Church|OH,Cuyahoga,41.518,-81.405,c
+Saint Christophers Catholic Church|CA,Los Angeles,34.065,-117.929,c;CA,Riverside,33.924,-117.226,c;FL,Martin,27.058,-80.135,c;MD,Queen Anne's,38.971,-76.295,c;TX,Harris,29.687,-95.275,c
+Saint Christophers Church|CA,Santa Clara,37.284,-121.903,c;CT,Hartford,41.748,-72.603,c;FL,Dixie,29.591,-82.962,c;IN,Hamilton,39.979,-86.154,c;KY,Hardin,37.825,-85.932,c;NC,Bladen,34.640,-78.636,c;NH,Hillsborough,42.772,-71.472,c;NH,Rockingham,42.855,-71.096,c;NY,Broome,42.166,-75.897,c;NY,Cattaraugus,42.430,-78.484,c;NY,Dutchess,41.992,-73.879,c;NY,Monroe,43.114,-77.803,c;PA,Jefferson,41.021,-78.894,c;PA,Montgomery,40.035,-75.277,c
+Saint Christophers Convalescent Hospital and Sanitarium|CA,Los Angeles,33.791,-118.165,h
+Saint Christophers Episcopal Church|FL,Orange,28.625,-81.416,c;GA,Houston,32.464,-83.731,c;MA,Hampden,42.195,-72.577,c;MD,Prince George's,38.955,-76.873,c;MS,Hinds,32.385,-90.175,c;MT,Toole,48.505,-111.857,cx;OK,Oklahoma,35.458,-97.389,c;SC,Spartanburg,34.958,-81.897,c;TX,Bell,31.087,-97.735,c;TX,Dallas,32.851,-96.772,c;TX,El Paso,31.725,-106.364,c;TX,Harris,29.803,-95.524,c;TX,Lubbock,33.556,-101.877,c;TX,Travis,30.258,-97.889,c;VA,Fairfax,38.780,-77.196,c
+Saint Christophers Home For Babies|NY,Nassau,40.838,-73.644,
+Saint Christophers Hospital|PA,Philadelphia,39.991,-75.140,h
+Saint Christophers Hospital for Children|PA,Philadelphia,40.007,-75.125,h
+Saint Christophers Mission|UT,San Juan,37.286,-109.514,c
+Saint Christophers Roman Catholic Church|NY,Westchester,41.256,-73.935,c
+Saint Christophers School|CA,Riverside,33.924,-117.224,s;CT,Hartford,41.748,-72.601,s;NJ,Union,40.667,-74.351,s;NY,Dutchess,41.996,-73.887,s;NY,Nassau,40.652,-73.615,s;NY,Richmond,40.580,-74.106,s;NY,Westchester,41.007,-73.881,s;OH,Cuyahoga,41.477,-81.845,s;OH,Montgomery,39.893,-84.192,s;TX,Lubbock,33.556,-101.878,s
+Saint Christophers by the Sea Church|FL,Miami-Dade,25.699,-80.164,c
+Saint Christophers by the Sea Montessori School|FL,Miami-Dade,25.686,-80.171,s
+Saint Chrysostoms Church|MA,Norfolk,42.270,-71.021,c
+Saint Chrysostoms Episcopal Church|IL,Cook,41.908,-87.630,c
+Saint Church|AR,Poinsett,35.455,-90.385,cx;LA,Tensas,32.111,-91.127,c;PA,Crawford,41.781,-79.864,cx
+Saint Clair|IA,Monona,42.024,-95.729,;MN,Blue Earth,44.082,-93.864,x
+Saint Clair Area Fire Department|MI,St. Clair,42.823,-82.488,
+Saint Clair Associated Vocational Enterprises|IL,St. Clair,38.476,-89.906,s
+Saint Clair Avenue Baptist Church|OH,Butler,39.359,-84.557,c
+Saint Clair Baptist Church|LA,Rapides,31.238,-92.722,c;TN,Rhea,35.734,-84.808,c
+Saint Clair Borough Police Department|PA,Schuylkill,40.720,-76.191,
+Saint Clair Bottom|VA,Smyth,36.761,-81.646,
+Saint Clair Bottom Primitive Baptist Church|VA,Smyth,36.761,-81.646,c
+Saint Clair Brooks Memorial Park|VA,Stafford,38.320,-77.464,g
+Saint Clair Cemetery|AL,Madison,34.855,-86.396,g;IA,Monona,42.059,-95.709,g;IA,Montgomery,41.060,-95.205,g;LA,Jackson,32.337,-92.510,g;MO,Jackson,39.072,-94.172,g;NV,Churchill,39.415,-118.779,g;PA,Allegheny,40.387,-80.041,g;PA,Cambria,40.339,-78.961,g;PA,Westmoreland,40.298,-79.515,g;VA,Bedford,37.294,-79.778,g;VA,Botetourt,37.378,-79.848,g
+Saint Clair Childrens Center|PA,Allegheny,40.409,-79.973,
+Saint Clair Church|AR,Clark,33.945,-93.295,c;GA,Burke,33.146,-82.225,c;LA,Jackson,32.334,-92.514,c;MS,Coahoma,34.259,-90.513,c;NC,Beaufort,35.445,-76.718,c;PA,Montgomery,40.206,-75.573,c
+Saint Clair Church of Christ|MI,St. Clair,42.823,-82.493,c
+Saint Clair Correctional Facility|AL,St. Clair,33.745,-86.384,
+Saint Clair Country Club|IL,St. Clair,38.562,-90.052,;PA,Allegheny,40.331,-80.078,
+Saint Clair County Community College|MI,St. Clair,42.978,-82.428,s
+Saint Clair County Courthouse|AL,St. Clair,33.087,-86.286,;IL,St. Clair,38.513,-89.985,;MI,St. Clair,42.979,-82.421,
+Saint Clair County Farm|AL,St. Clair,33.799,-86.273,x
+Saint Clair County Farm Museum|MI,St. Clair,42.983,-82.655,
+Saint Clair County Farm and Nature Park|IL,St. Clair,38.423,-90.021,p
+Saint Clair County High School|AL,St. Clair,33.677,-86.398,s
+Saint Clair County Historical Society Museum|IL,St. Clair,38.513,-89.976,
+Saint Clair County Jail|IL,St. Clair,38.520,-89.991,;MI,St. Clair,42.979,-82.423,
+Saint Clair County Sheriff's Office|AL,St. Clair,33.585,-86.289,;IL,St. Clair,38.520,-89.991,;MI,St. Clair,42.943,-82.479,;MO,St. Clair,38.047,-93.701,
+Saint Clair County Training School|AL,St. Clair,33.577,-86.286,s
+Saint Clair Creek Bridge|MT,Lincoln,48.878,-115.052,r
+Saint Clair Elementary School|OH,Lake,41.730,-81.246,s;TN,Hawkins,36.329,-83.088,s
+Saint Clair Evans Academy|FL,Duval,30.373,-81.686,s
+Saint Clair Farm Pond|MD,Frederick,39.341,-77.223,l
+Saint Clair Farm Pond Dam|MD,Frederick,39.342,-77.225,d
+Saint Clair Fire Protection District Station 1|MO,Franklin,38.347,-90.982,
+Saint Clair Fire Protection District Station 2|MO,Franklin,38.309,-90.832,
+Saint Clair Fire Protection District Station 3|MO,Franklin,38.303,-90.941,
+Saint Clair Fire Protection District Station 4|MO,Franklin,38.246,-90.867,
+Saint Clair Flats State Wildlife Area|MI,St. Clair,42.588,-82.589,p
+Saint Clair Gravel Cemetery|IA,Butler,42.578,-92.703,g
+Saint Clair Grist Mill|AL,Jackson,34.720,-86.281,x
+Saint Clair Heights Park|OH,Hamilton,39.130,-84.549,p
+Saint Clair High School|MI,St. Clair,42.824,-82.512,s
+Saint Clair Historical Musuem|MI,St. Clair,42.824,-82.489,
+Saint Clair Hospital|IL,St. Clair,38.619,-90.143,h;PA,Allegheny,40.378,-80.067,h
+Saint Clair Inn Historical Marker|MI,St. Clair,42.828,-82.485,p
+Saint Clair Island|ME,Aroostook,47.114,-69.115,i
+Saint Clair Lake|FL,Hernando,28.445,-82.311,l;MI,Antrim,45.166,-85.231,l;MI,Marquette,46.329,-87.998,l;MN,Becker,46.803,-95.881,l;MN,Becker,47.022,-95.824,l;WI,Taylor,45.368,-90.161,l
+Saint Clair Landing|LA,St. James,30.058,-90.854,;LA,St. James,30.059,-90.856,
+Saint Clair Landing Shopping Center|MI,St. Clair,42.819,-82.505,;MI,St. Clair,42.820,-82.503,
+Saint Clair Lump|NC,Dare,35.663,-75.495,i
+Saint Clair Memorial Gardens|AL,St. Clair,33.652,-86.276,g
+Saint Clair Memorial Park|IL,St. Clair,38.589,-90.041,g
+Saint Clair Methodist Church|MT,Cascade,47.281,-111.681,cx
+Saint Clair Middle School|MI,St. Clair,42.847,-82.490,s
+Saint Clair Mine|ID,Lemhi,45.463,-114.448,n;MN,St. Louis,47.491,-92.841,n
+Saint Clair Mountain|AL,Blount,33.812,-86.501,m;AZ,Maricopa,33.923,-111.725,m
+Saint Clair Nursing Home|AL,St. Clair,33.578,-86.414,h
+Saint Clair Orchard|NC,Alexander,35.990,-81.206,
+Saint Clair Park|IL,St. Clair,38.583,-89.965,p;OH,Lake,41.642,-81.423,p;TN,Hawkins,36.329,-83.087,p;WA,Whatcom,48.756,-122.438,p
+Saint Clair Peak|AZ,Maricopa,33.898,-111.729,m;MT,Lincoln,48.930,-114.898,m
+Saint Clair Playground|MN,Ramsey,44.933,-93.125,p
+Saint Clair Police Department|MI,St. Clair,42.832,-82.503,;MO,Franklin,38.353,-90.981,
+Saint Clair Public Library|MI,St. Clair,42.978,-82.421,
+Saint Clair Recreation Center|OH,Cuyahoga,41.524,-81.647,p
+Saint Clair River Country Club|MI,St. Clair,42.836,-82.477,
+Saint Clair River Historical Marker|MI,St. Clair,42.647,-82.514,p
+Saint Clair Ross Cemetery|CO,Adams,39.921,-104.855,g
+Saint Clair School|GA,Burke,33.145,-82.225,s;LA,Rapides,31.237,-92.722,sx;MD,Dorchester,38.568,-76.085,s;MI,Wayne,42.380,-82.985,s;MN,Blue Earth,44.082,-93.859,s;MO,Howard,39.188,-92.479,sx;MT,Cascade,47.262,-111.694,sx;NC,Lee,35.481,-79.188,s;NV,Churchill,39.440,-118.810,sx;PA,Butler,40.894,-79.928,s;PA,Montgomery,40.243,-75.648,s;TN,Rhea,35.735,-84.809,s;VA,Tazewell,37.233,-81.318,sx
+Saint Clair Sheriff's Office|AL,St. Clair,33.838,-86.254,
+Saint Clair Shores Assembly of God Church|MI,Macomb,42.479,-82.905,c
+Saint Clair Shores Country Club|MI,Macomb,42.538,-82.896,
+Saint Clair Shores Fire Department Central Station 1|MI,Macomb,42.490,-82.897,
+Saint Clair Shores Fire Department North Station 3|MI,Macomb,42.525,-82.889,
+Saint Clair Shores Fire Department South Station 2|MI,Macomb,42.469,-82.897,
+Saint Clair Shores Library|MI,Macomb,42.496,-82.888,
+Saint Clair Shores Marina|AL,St. Clair,33.491,-86.295,
+Saint Clair Shores Park|MI,Macomb,42.474,-82.886,p
+Saint Clair Shores Police Department|MI,Macomb,42.496,-82.888,;MI,Macomb,42.496,-82.889,
+Saint Clair Special Emergency Services|IL,St. Clair,38.588,-90.169,
+Saint Clair Spiritual Church|LA,East Baton Rouge,30.425,-91.177,c
+Saint Clair Springs Childrens Home|OH,Preble,39.729,-84.647,
+Saint Clair Square Mall|IL,St. Clair,38.596,-89.981,
+Saint Clair Station|MI,St. Clair,42.823,-82.498,
+Saint Clair Street Bridge|OH,Preble,39.740,-84.639,r
+Saint Clair Street Historic District|OH,Lucas,41.647,-83.538,p
+Saint Clair Street Wesleyan Church|IN,Marion,39.777,-86.144,c
+Saint Clair Township - New Miami Life Squad - EMS|OH,Butler,39.446,-84.535,
+Saint Clair Township Fire Department|OH,Butler,39.446,-84.525,
+Saint Clair Township Police Department|OH,Columbiana,40.677,-80.579,
+Saint Clair Township Sewage Treatment Plant|IL,St. Clair,38.528,-89.980,
+Saint Clair Tunnel|MI,St. Clair,42.959,-82.423,v
+Saint Clair United Methodist Church|TN,Hawkins,36.329,-83.089,c
+Saint Clair Veterans Memorial Ambulance Station 1|PA,Schuylkill,40.721,-76.191,
+Saint Clair Volunteer Fire Department|MN,Blue Earth,44.084,-93.861,
+Saint Claire Catholic Church|FL,Palm Beach,26.845,-80.061,c
+Saint Claire Cemetery|AR,Phillips,34.306,-90.777,g
+Saint Claire Church|AR,Phillips,34.306,-90.786,c
+Saint Claire Club|CA,Santa Clara,37.340,-121.892,x
+Saint Claire Lake|FL,Lake,28.964,-81.440,l;FL,Polk,28.126,-81.747,l
+Saint Claire Landing|AR,Crittenden,35.242,-90.098,
+Saint Claire Plantation|LA,St. James,30.049,-90.859,x
+Saint Claire Regional Medical Center|KY,Rowan,38.181,-83.442,h
+Saint Claires Catholic Church|MS,Hancock,30.277,-89.374,c
+Saint Claires Episcopal Church|CA,Calaveras,38.207,-120.368,c
+Saint Claires Parochial School|MS,Hancock,30.277,-89.375,s
+Saint Clairs Great Scott Shopping Center|OH,Cuyahoga,41.553,-81.576,
+Saint Clairs High School|MA,Suffolk,42.282,-71.122,s
+Saint Clairsville Elementary School|OH,Belmont,40.081,-80.884,s
+Saint Clairsville High School|OH,Belmont,40.080,-80.896,s
+Saint Clairsville Middle School|OH,Belmont,40.080,-80.896,s
+Saint Clairsville Police Department|OH,Belmont,40.082,-80.901,
+Saint Clairsville Reservoir Number One|OH,Belmont,40.064,-80.920,l
+Saint Clairsville Reservoir Number Two|OH,Belmont,40.088,-80.917,l
+Saint Clara Catholic Cemetery|ND,Logan,46.400,-99.634,g
+Saint Clara Catholic Church|MN,Chippewa,44.959,-95.369,c
+Saint Clara Cemetery|IL,LaSalle,41.623,-88.771,g;WI,Grant,42.524,-90.547,g;WV,Doddridge,39.126,-80.705,g
+Saint Clara Headstart|IL,Cook,41.778,-87.596,s
+Saint Clara School|OH,Hamilton,39.198,-84.544,s
+Saint Clara and Saint Cyril Roman Catholic Church|IL,Cook,41.778,-87.596,c
+Saint Claras Baptist Church|IL,Cook,41.804,-87.634,c
+Saint Claras Catholic Church|NE,Nemaha,40.474,-95.734,c
+Saint Claras Church|ND,Logan,46.389,-99.633,c;WV,Doddridge,39.126,-80.705,c
+Saint Claras Hospital|IL,Logan,40.148,-89.370,h
+Saint Claras Orphanage|CO,Denver,39.757,-105.037,x
+Saint Clare Academy|OH,Lucas,41.711,-83.706,s
+Saint Clare Catholic Church|CA,Los Angeles,34.420,-118.478,c;IA,Page,40.742,-95.034,c;IL,Cook,41.794,-87.691,c;OH,Hamilton,39.198,-84.544,c
+Saint Clare Catholic School|IL,St. Clair,38.591,-89.913,s
+Saint Clare Cemetery|IL,Effingham,39.070,-88.749,g;MS,Tallahatchie,33.823,-90.277,g
+Saint Clare Church|CT,New Haven,41.254,-72.872,c;GA,Grady,30.904,-84.239,c;IL,St. Clair,38.590,-89.915,c;KY,Hardin,37.784,-85.774,c;MI,Oakland,42.471,-83.335,c;OR,Multnomah,45.463,-122.697,c;TX,Bexar,29.348,-98.556,c;TX,Bexar,29.349,-98.556,c
+Saint Clare Convent|OH,Hamilton,39.218,-84.478,c
+Saint Clare Elementary School|CA,Santa Clara,37.347,-121.943,s;WI,Brown,44.329,-88.165,s
+Saint Clare Hall|OH,Lucas,41.711,-83.706,
+Saint Clare Hospital|WA,Pierce,47.155,-122.502,h;WI,Green,42.608,-89.633,h;WI,Sauk,43.481,-89.730,h
+Saint Clare Hospital Heliport|WI,Sauk,43.481,-89.730,a
+Saint Clare Manor|LA,East Baton Rouge,30.459,-91.112,
+Saint Clare Residence Hall|CA,Santa Clara,37.352,-121.942,
+Saint Clare Retreat|CA,Santa Cruz,37.057,-121.961,c
+Saint Clare Roman Catholic Church|NY,Erie,42.868,-78.847,c;NY,Queens,40.668,-73.736,c;OH,Franklin,40.008,-83.009,c
+Saint Clare School|IL,McLean,40.466,-88.965,s;NY,Bronx,40.851,-73.858,s;OR,Multnomah,45.463,-122.696,s
+Saint Clare Walker Elementary School|VA,Middlesex,37.604,-76.561,s
+Saint Clare Walker Middle School|VA,Middlesex,37.591,-76.499,s
+Saint Clare de Montefalco School|IL,Cook,41.795,-87.690,sx
+Saint Clare of Assisi Cemetery|PA,Allegheny,40.294,-79.900,g
+Saint Clare of Assisi Parish|AZ,Maricopa,33.638,-112.429,c
+Saint Clare of Montefalco Catholic Church|MI,Wayne,42.391,-82.928,c
+Saint Clare of Montefalco School|MI,Wayne,42.391,-82.929,s
+Saint Clare of the Cross of Montefalco Hall|PA,Delaware,40.042,-75.344,
+Saint Clare's Episcopal Church|MI,Washtenaw,42.254,-83.725,c
+Saint Clare's Episcopal Church Chapel Columbarium|MI,Washtenaw,42.255,-83.724,g
+Saint Clare's Hospital|NJ,Morris,40.885,-74.576,h
+Saint Clare's Hospital Denville Campus|NJ,Morris,40.895,-74.465,h
+Saint Clare's Roman Catholic Church|NY,Bronx,40.851,-73.857,c
+Saint Clarence Creek|MD,St. Mary's,38.151,-76.329,b
+Saint Clares|FL,Palm Beach,26.841,-80.089,s
+Saint Clares Academy|NY,Westchester,40.985,-73.861,s
+Saint Clares Catholic Church|OH,Cuyahoga,41.521,-81.475,c
+Saint Clares Cemetery|WI,Waukesha,43.157,-88.357,g
+Saint Clares Church|GA,Dougherty,31.552,-84.155,c
+Saint Clares Convent|NY,Suffolk,40.949,-73.033,c
+Saint Clares High School|RI,Providence,42.002,-71.509,s
+Saint Clares Hospital|NJ,Morris,40.910,-74.426,;NJ,Sussex,41.207,-74.603,h
+Saint Clares Hospital Heliport|IL,Madison,38.891,-90.172,a
+Saint Clares Monastery|LA,Orleans,29.923,-90.125,c;MA,Essex,42.656,-71.244,c
+Saint Clares Roman Catholic Church|IL,Effingham,39.062,-88.756,c
+Saint Clares School|MD,Baltimore,39.317,-76.468,s;NY,Queens,40.669,-73.736,s;OH,Cuyahoga,41.521,-81.475,s
+Saint Clark Baptist Church|TX,Rusk,32.157,-94.790,c
+Saint Claude Heights School|LA,St. Bernard,29.959,-89.999,sx
+Saint Claude Park|ND,Rolette,48.965,-99.718,p
+Saint Clement Catholic Cemetery|MI,Emmet,45.561,-84.783,g;MN,Marshall,48.297,-95.600,g
+Saint Clement Catholic Church|CA,Kern,35.394,-118.978,c;FL,Broward,26.086,-80.141,c;MI,Emmet,45.554,-84.780,c;MI,Macomb,42.796,-83.012,c;OH,Hamilton,39.149,-84.500,c;WI,Sheboygan,43.752,-87.709,c
+Saint Clement Catholic High School|MI,Macomb,42.480,-83.025,s
+Saint Clement Catholic Parish Historical Marker|MI,Macomb,42.480,-83.027,p
+Saint Clement Cemetery|IA,Winneshiek,43.188,-91.964,g;MI,Macomb,42.481,-83.023,g;MO,Pike,39.281,-91.209,g;ND,Morton,46.942,-101.880,g;PA,Allegheny,40.606,-79.768,g
+Saint Clement Cemetery Historical Marker|MI,Macomb,42.481,-83.023,p
+Saint Clement Church|IN,Lake,41.521,-87.345,c;KY,Jefferson,38.122,-85.868,c;MO,St. Louis,38.609,-90.434,c;MT,Cascade,47.098,-110.839,c
+Saint Clement Elementary School|MA,Middlesex,42.403,-71.114,s
+Saint Clement Episcopal Church|VA,Alexandria (city),38.833,-77.086,c
+Saint Clement Episcopal School|VA,Alexandria (city),38.832,-77.085,s
+Saint Clement Mary Hofbauer Catholic Church|MD,Baltimore,39.320,-76.512,c
+Saint Clement Mary Hofbauer Elementary School|MD,Baltimore,39.320,-76.513,s
+Saint Clement Orthodox Church|IN,Lake,41.547,-87.338,cx
+Saint Clement Pope Church|NY,Queens,40.675,-73.800,c
+Saint Clement School|CA,Los Angeles,33.998,-118.478,s;MI,Macomb,42.754,-83.014,s;MI,Wayne,42.326,-83.185,s;OH,Hamilton,39.165,-84.501,s;WI,Grant,42.848,-90.713,s
+Saint Clement Shores Park|MD,St. Mary's,38.282,-76.699,p
+Saint Clement Vineyards|CA,Napa,38.522,-122.498,
+Saint Clement and Saint Michael's Church|NY,Richmond,40.631,-74.160,c
+Saint Clement of Ohrid Macedonian Church|NY,Queens,40.781,-73.844,c
+Saint Clement of Rome Church|LA,Jefferson,30.015,-90.175,c
+Saint Clement of Rome School|LA,Jefferson,30.015,-90.174,s
+Saint Clement's Catholic Church|AZ,Maricopa,33.629,-112.288,c;CA,Alameda,37.642,-122.059,c
+Saint Clement's College|NY,Saratoga,43.085,-73.765,sx
+Saint Clement's Episcopal Church|IL,Cook,41.612,-87.651,c;NJ,Monmouth,40.421,-74.095,c;NY,New York,40.761,-73.992,c
+Saint Clement's Mission House Cemetery|PA,Lancaster,40.186,-76.178,g
+Saint Clements Bay|MD,St. Mary's,38.233,-76.733,b
+Saint Clements Castle|CT,Middlesex,41.558,-72.565,
+Saint Clements Catholic Church|MN,Marshall,48.301,-95.618,c;OH,Cuyahoga,41.477,-81.795,c;OH,Lucas,41.718,-83.617,c;OH,Stark,40.725,-81.517,c;OK,Tulsa,35.939,-95.887,c
+Saint Clements Cemetery|IA,Dubuque,42.520,-90.962,g;IL,Peoria,40.871,-89.668,g;NJ,Monmouth,40.419,-74.096,g;OH,Stark,40.727,-81.517,g;PA,Washington,40.105,-80.015,g;WI,Grant,42.835,-90.738,g
+Saint Clements Chapel|FL,Leon,30.489,-84.266,c;MD,Washington,39.649,-77.998,c
+Saint Clements Church|CA,Alameda,37.859,-122.245,c;CT,Fairfield,41.034,-73.553,c;GA,Cherokee,34.195,-84.514,c;GA,Gordon,34.472,-84.970,c;IA,Winneshiek,43.188,-91.964,c;MD,Kent,39.308,-75.821,c;MN,Hennepin,45.012,-93.249,c;ND,Morton,46.943,-101.883,c;TX,El Paso,31.765,-106.488,c;WI,Grant,42.847,-90.712,c
+Saint Clements Episcopal Cemetery|MD,Kent,39.308,-75.821,g
+Saint Clements Episcopal Church|CA,Alameda,37.859,-122.245,c;CA,Los Angeles,33.977,-118.227,c;CA,Sacramento,38.605,-121.287,c;FL,Hillsborough,27.864,-82.518,c;MN,Ramsey,44.943,-93.137,c;NJ,Passaic,40.948,-74.154,c;TX,El Paso,31.765,-106.489,c;WA,King,47.589,-122.292,c
+Saint Clements Field|MI,Macomb,42.480,-83.020,p
+Saint Clements Island|MD,St. Mary's,38.211,-76.746,i
+Saint Clements Island Historic District|MD,St. Mary's,38.224,-76.752,p
+Saint Clements Island Lighthouse|MD,St. Mary's,38.213,-76.733,x
+Saint Clements Island-Potomac River Museum|MD,St. Mary's,38.225,-76.750,
+Saint Clements Regional Catholic School|NY,Saratoga,43.085,-73.767,s
+Saint Clements Roman Catholic Church|CA,Los Angeles,33.999,-118.478,c;IL,Cook,41.928,-87.646,c;IL,Hamilton,38.094,-88.529,c;NJ,Monmouth,40.395,-74.238,c;NY,Saratoga,43.085,-73.766,c
+Saint Clements School|CA,Alameda,37.643,-122.058,s;FL,Broward,26.164,-80.148,s;IL,Cook,41.928,-87.647,s;IN,Warrick,38.052,-87.270,s;MD,Baltimore,39.244,-76.662,s;MI,Macomb,42.480,-83.025,s;MO,St. Louis,38.609,-90.434,s;NY,Queens,40.676,-73.800,s;OH,Cuyahoga,41.477,-81.795,sx;OH,Lucas,41.719,-83.617,s;OH,Stark,40.725,-81.517,s;PA,Cambria,40.299,-78.942,s;PA,Lancaster,40.186,-76.177,s;PA,Philadelphia,39.918,-75.243,s
+Saint Clements Universalist Church|MA,Suffolk,42.347,-71.090,c
+Saint Clemith Church|LA,West Carroll,32.949,-91.423,c
+Saint Clere Cemetery|KS,Pottawatomie,39.363,-96.062,g
+Saint Cletus Church|IL,Cook,41.791,-87.876,c;LA,Jefferson,29.885,-90.045,c;MI,Macomb,42.486,-83.066,c
+Saint Cletus School|IL,Cook,41.792,-87.877,s;LA,Jefferson,29.884,-90.045,s;LA,Jefferson,29.885,-90.046,s;MI,Macomb,42.486,-83.065,s
+Saint Clothilda Cemetery|ND,Cavalier,48.626,-98.036,g
+Saint Clotilde Catholic Church|MN,Lyon,44.447,-95.793,c
+Saint Clotilde Cemetery|MN,Lyon,44.515,-95.745,g
+Saint Clotildes Roman Catholic Church|IL,Cook,41.741,-87.617,c
+Saint Clotildes School|IL,Cook,41.742,-87.617,s
+Saint Cloud Baptist Church|MN,Stearns,45.598,-94.251,c
+Saint Cloud Campground and RV Park|MN,Benton,45.568,-94.112,
+Saint Cloud Childrens Home|MN,Stearns,45.539,-94.156,
+Saint Cloud Christian School|MN,Stearns,45.553,-94.171,s
+Saint Cloud Christian Secondary School|MN,Stearns,45.548,-94.187,s
+Saint Cloud Church of God|MN,Stearns,45.538,-94.240,c
+Saint Cloud City Hall|MN,Stearns,45.559,-94.156,
+Saint Cloud Civic Center|MN,Stearns,45.562,-94.156,
+Saint Cloud Commons|WV,Cabell,38.404,-82.485,p
+Saint Cloud Country Club|MN,Stearns,45.519,-94.154,
+Saint Cloud Dam|MN,Stearns,45.547,-94.147,d
+Saint Cloud Ear Nose and Throat Clinic|MN,Morrison,45.967,-94.361,h;MN,Stearns,45.579,-94.181,h
+Saint Cloud Elementary School|NJ,Essex,40.771,-74.278,s
+Saint Cloud Express Care Center|MN,Stearns,45.586,-94.202,h
+Saint Cloud Fire / Rescue|FL,Osceola,28.249,-81.317,
+Saint Cloud Fire Department Station 1 Headquarters|MN,Stearns,45.560,-94.165,
+Saint Cloud Fire Department Station 2|MN,Stearns,45.566,-94.221,
+Saint Cloud Fire Department Station 3|MN,Sherburne,45.549,-94.135,
+Saint Cloud Fire Department Station 4|MN,Sherburne,45.539,-94.057,
+Saint Cloud Fire Department Station 5|MN,Stearns,45.504,-94.151,
+Saint Cloud Fire Rescue Department Station 31 Headquarters|FL,Osceola,28.249,-81.287,
+Saint Cloud Fire Rescue Department Station 32|FL,Osceola,28.225,-81.317,
+Saint Cloud Fire Rescue Department Station 33|FL,Osceola,28.197,-81.276,
+Saint Cloud High School|FL,Osceola,28.239,-81.280,s
+Saint Cloud Hill|TN,Davidson,36.145,-86.775,m
+Saint Cloud Historical Marker|MN,Sherburne,45.550,-94.119,p
+Saint Cloud Hospital|MN,Stearns,45.575,-94.169,h
+Saint Cloud Hospital Heliport|FL,Osceola,28.236,-81.302,a;MN,Stearns,45.546,-94.057,a
+Saint Cloud Medical Group Building|MN,Stearns,45.557,-94.168,h
+Saint Cloud Middle School|FL,Osceola,28.240,-81.275,s
+Saint Cloud Mines|NM,Sierra,33.321,-107.704,n
+Saint Cloud Missionary Baptist Church|FL,Osceola,28.249,-81.296,c
+Saint Cloud Municipal Park|MN,Stearns,45.556,-94.233,p
+Saint Cloud Orthodox Christian Church|MN,Stearns,45.551,-94.157,c
+Saint Cloud Orthopedic Associates Center|MN,Stearns,45.580,-94.182,h
+Saint Cloud Park|MN,Benton,45.569,-94.158,p
+Saint Cloud Police Department|FL,Osceola,28.250,-81.318,;MN,Stearns,45.559,-94.167,
+Saint Cloud Presbyterian Church|FL,Orange,28.249,-81.272,c;FL,Osceola,28.249,-81.279,c
+Saint Cloud Public Library|MN,Stearns,45.562,-94.157,
+Saint Cloud Quarry|MN,Stearns,45.549,-94.241,n
+Saint Cloud Regional Medical Center|FL,Osceola,28.244,-81.303,h
+Saint Cloud Shuler Memorial Seventh Day Adventist Church|FL,Osceola,28.249,-81.268,c
+Saint Cloud State University|MN,Stearns,45.553,-94.152,s
+Saint Cloud State Wildlife Areas|WI,Fond du Lac,43.830,-88.199,p
+Saint Cloud Surgical Center|MN,Stearns,45.579,-94.181,h
+Saint Cloud Technical College|MN,Stearns,45.579,-94.176,s
+Saint Cloud Unitarian Universalist Fellowship|MN,Stearns,45.542,-94.196,c
+Saint Cloud Veterans Affairs Health Care System Hospital|MN,Stearns,45.575,-94.214,h
+Saint Cloud Volunteer Fire Department|WI,Fond du Lac,43.822,-88.166,
+Saint Clouds Landing|MS,Leflore,33.519,-90.204,x
+Saint Clyde Church|MS,Newton,32.337,-89.196,c
+Saint Coleman School|FL,Broward,26.215,-80.103,s
+Saint Colemans Catholic Church|FL,Broward,26.278,-80.097,c;OH,Cuyahoga,41.476,-81.730,c
+Saint Colemans School|OH,Cuyahoga,41.476,-81.730,sx
+Saint Coletta Cemetery|WI,Jefferson,43.004,-88.780,g
+Saint Coletta Day School of Milwaukee|WI,Milwaukee,43.054,-87.982,s
+Saint Coletta School|MA,Plymouth,42.118,-70.820,s;WI,Jefferson,43.004,-88.781,s
+Saint Coletta School of Greater Washington|VA,Alexandria (city),38.805,-77.058,s
+Saint Colettas School|MA,Norfolk,42.229,-71.004,s
+Saint Colette Catholic Church|IL,Cook,42.070,-88.016,c
+Saint Colette School|IL,Cook,42.069,-88.017,s
+Saint Collumbkille Catholic Church|SD,Clay,43.072,-97.084,cx
+Saint Colman Catholic Church|OH,Fayette,39.536,-83.437,c
+Saint Colman Church|CT,Middlesex,41.522,-72.696,c
+Saint Colman Home|NY,Albany,42.748,-73.718,
+Saint Colman's Cemetery|WV,Raleigh,37.766,-80.921,g
+Saint Colman's School|NY,Albany,42.748,-73.718,sx
+Saint Colman-John Neumann School|PA,Delaware,40.004,-75.338,s
+Saint Colmans Catholic Church Convent|PA,Allegheny,40.415,-79.820,c
+Saint Colmans Cemetery|OH,Fayette,39.536,-83.425,g
+Saint Colmans Church|MI,Oakland,42.527,-83.340,c;NY,Ulster,41.956,-73.969,c
+Saint Colmans Roman Catholic Church|WV,Raleigh,37.766,-80.921,c
+Saint Colmans School|PA,Montgomery,40.005,-75.288,s
+Saint Columb's Episcopal Church|MS,Hinds,32.432,-90.140,c
+Saint Columba Catholic Cemetery|SD,Lyman,43.543,-99.423,g;SD,Yankton,43.096,-97.320,g
+Saint Columba Catholic Church|AL,Houston,31.229,-85.430,c;CA,San Diego,32.804,-117.134,c;CO,La Plata,37.284,-107.877,c;IL,LaSalle,41.351,-88.842,c;IL,Mason,40.203,-89.711,c;KS,Dickinson,38.685,-97.226,c;MD,Prince George's,38.784,-76.991,c
+Saint Columba Cemetery|IL,LaSalle,41.366,-88.820,g;MN,Murray,43.913,-95.771,g;NY,Livingston,42.967,-77.845,g
+Saint Columba Church|MN,Ramsey,44.961,-93.157,c;NY,Dutchess,41.580,-73.810,c;NY,Orange,41.364,-74.273,c;SD,Yankton,43.097,-97.319,c
+Saint Columba Mission Historical Marker|MN,Becker,47.110,-95.847,p
+Saint Columba Pre-School|CO,La Plata,37.283,-107.876,s
+Saint Columba Roman Catholic Church|IL,Cook,41.653,-87.541,c
+Saint Columba School|IL,Cook,41.652,-87.540,sx;IL,LaSalle,41.352,-88.842,s;KY,Jefferson,38.261,-85.809,s;MN,Ramsey,44.961,-93.156,s;NY,New York,40.748,-73.999,sx
+Saint Columba's Church|NJ,Essex,40.725,-74.180,c
+Saint Columba's Episcopal Mission Cemetery|MN,Becker,47.110,-95.847,g
+Saint Columba's Roman Catholic Church|NY,Livingston,42.977,-77.855,c
+Saint Columban Catholic Church|CA,Los Angeles,34.063,-118.264,c;CA,Orange,33.778,-117.943,c
+Saint Columban Cemetery|MN,Meeker,44.995,-94.538,g
+Saint Columban Church|MN,Fillmore,43.671,-92.086,c;MN,Meeker,44.995,-94.537,c
+Saint Columban School|CA,Orange,33.779,-117.943,s;MI,Oakland,42.534,-83.192,s;OH,Clermont,39.260,-84.246,s
+Saint Columban's Catholic Church|MN,Koochiching,48.399,-93.556,c
+Saint Columban's on the Lake|NY,Chautauqua,42.535,-79.231,c
+Saint Columban's on the Lake Assisted Living Facility|NY,Chautauqua,42.536,-79.231,
+Saint Columbans Retreat House|NY,Erie,42.703,-79.006,c
+Saint Columbans Seminary|NY,Chautauqua,42.536,-79.231,s;RI,Bristol,41.651,-71.266,s
+Saint Columbanus Cemetery|IA,Pottawattamie,41.343,-95.744,g;MN,Fillmore,43.681,-92.075,g
+Saint Columbanus Church|IA,Pottawattamie,41.343,-95.743,g;IL,Cook,41.765,-87.617,c;MN,Steele,43.867,-93.055,c
+Saint Columbanus Church Social Center|IL,Cook,41.764,-87.617,
+Saint Columbanus Rectory|IL,Cook,41.765,-87.617,
+Saint Columbanus School|IL,Cook,41.765,-87.617,s;NY,Westchester,41.313,-73.904,s
+Saint Columbas Cathedral|OH,Mahoning,41.104,-80.651,c
+Saint Columbas Cemetery|PA,Cambria,40.343,-78.945,g;RI,Newport,41.546,-71.305,g
+Saint Columbas Chapel|RI,Newport,41.507,-71.242,c
+Saint Columbas Episcopal Church|CA,Fresno,36.810,-119.809,c;DC,District of Columbia,38.948,-77.082,c;ME,Lincoln,43.853,-69.630,c;WA,King,47.362,-122.293,c
+Saint Columbas Episcopal Church Nursery School|DC,District of Columbia,38.948,-77.083,s
+Saint Columbas Roman Catholic Church|CA,Alameda,37.847,-122.285,c
+Saint Columbia Catholic Church|CA,Madera,37.121,-120.258,c
+Saint Columbia Catholic School|MD,Prince George's,38.783,-76.990,s
+Saint Columbia Cemetery|KS,Johnson,38.840,-94.910,g;KY,Hancock,37.932,-86.862,g
+Saint Columbia Church|MN,Becker,47.110,-95.847,c;WI,Washington,43.194,-88.261,c
+Saint Columbia Episcopal Church|IL,Cook,42.008,-88.150,c
+Saint Columbia School|CA,Alameda,37.847,-122.284,sx;CA,San Diego,32.804,-117.133,s;NY,Orange,41.364,-74.272,s;PA,Philadelphia,39.996,-75.170,s
+Saint Columbia-Iona Episcopal Church|OK,Tulsa,36.047,-95.887,c
+Saint Columbians Seminary|MA,Norfolk,42.231,-71.123,s
+Saint Columbine Cemetery|KS,Johnson,38.757,-94.992,g
+Saint Columbkill's Catholic Church|IA,Greene,42.153,-94.477,c
+Saint Columbkill's Catholic Church Cemetery|MN,Goodhue,44.420,-92.701,g
+Saint Columbkill's Roman Catholic Church|PA,Berks,40.328,-75.651,c
+Saint Columbkille Catholic Church|CA,Los Angeles,33.981,-118.274,c;FL,Lee,26.518,-81.955,c;IL,Cook,41.891,-87.669,c;NE,Sarpy,41.161,-96.041,c;NE,Sheridan,42.684,-102.690,c;OH,Clinton,39.446,-83.830,c
+Saint Columbkille Cemetery|IA,Clinton,41.934,-90.700,g;NY,Seneca,42.913,-76.783,g;PA,Allegheny,40.455,-80.252,g
+Saint Columbkille Church|MI,Huron,43.705,-83.099,c;WI,Dodge,43.307,-88.929,c
+Saint Columbkille Elementary School|IA,Dubuque,42.486,-90.675,s
+Saint Columbkille Parish School|OH,Cuyahoga,41.382,-81.689,s
+Saint Columbkille Roman Catholic Cemetery|MI,Huron,43.704,-83.100,g
+Saint Columbkille School|IL,Cook,41.892,-87.669,s;NE,Sarpy,41.161,-96.041,s;PA,Allegheny,40.448,-80.244,s
+Saint Columbkille's Cemetery|IA,Pocahontas,42.647,-94.845,g
+Saint Columbkilles Catholic Church|IA,Dubuque,42.486,-90.675,c
+Saint Columbkilles School|CA,Los Angeles,33.981,-118.275,s;MA,Suffolk,42.352,-71.153,s
+Saint Columbus Cemetery|NY,Orange,41.376,-74.248,g
+Saint Columbus Childrens Center|WA,King,47.362,-122.293,s
+Saint Columbus School|NJ,Essex,40.725,-74.180,s;NY,Schenectady,42.805,-73.937,sx
+Saint Columcille Catholic Church|IL,Moultrie,39.601,-88.613,c
+Saint Columkille Cemetery|WI,Jackson,44.169,-90.818,g
+Saint Columkille Church|WI,Jackson,44.170,-90.819,c
+Saint Columkills Church|MN,Goodhue,44.421,-92.702,c
+Saint Concordia Cemetery|KS,Cloud,39.559,-97.649,g
+Saint Conrad Friary|MD,Anne Arundel,39.014,-76.507,c
+Saint Constance Catholic Church|IL,Cook,41.970,-87.776,c
+Saint Constance Church|MI,Wayne,42.235,-83.246,c
+Saint Constance School|IL,Cook,41.970,-87.775,s
+Saint Constantine Ukrainian Catholic Church|MN,Hennepin,44.994,-93.260,c
+Saint Constantine and Eleua Romania Orthodox Church|IN,Marion,39.788,-86.214,c
+Saint Constantine and Helen Greek Orthodox Cathedral|VA,Richmond (city),37.562,-77.494,c
+Saint Constantine and Helen Greek Orthodox Church|MA,Middlesex,42.364,-71.105,c
+Saint Constantine and Saint Helen Church|IL,St. Clair,38.557,-89.994,c
+Saint Constantine and Saint Helen Greek Orthodox Church|IL,St. Clair,38.601,-90.079,c;MD,Anne Arundel,38.974,-76.504,c
+Saint Cornelia's Church|MN,Redwood,44.527,-94.967,c
+Saint Cornelia's Church Historical Marker|MN,Redwood,44.527,-94.967,p
+Saint Cornelius Catholic Church|CA,Contra Costa,37.935,-122.343,c;NE,Dakota,42.322,-96.489,c;TX,Karnes,28.885,-97.896,c
+Saint Cornelius Catholic School|CA,Contra Costa,37.934,-122.342,s;CA,Los Angeles,33.818,-118.125,s
+Saint Cornelius Cemetery|NE,Dakota,42.329,-96.494,g
+Saint Cornelius Chapel|NY,New York,40.688,-74.014,c
+Saint Cornelius Church|CA,Los Angeles,33.818,-118.125,c;MI,Lapeer,42.949,-83.126,c;NY,New York,40.761,-73.992,c;PA,Delaware,39.865,-75.557,c
+Saint Cornelius Elementary School|IL,Cook,41.976,-87.764,s
+Saint Cornelius Episcopal Church|KS,Ford,37.755,-100.018,c
+Saint Cornelius Rectory|IL,Cook,41.976,-87.764,
+Saint Cornelius and Cyprian's Catholic Cemetery|MI,Ingham,42.490,-84.306,g
+Saint Cosimo Damiano Roman Catholic Church|NY,Oneida,43.097,-75.211,c
+Saint Cosme Hill|MO,Perry,37.760,-89.697,m
+Saint Crispen Mine|WA,Stevens,48.942,-117.786,n
+Saint Crispin Charismatic Episcopal Church|TX,Harris,29.662,-95.237,c
+Saint Crispins Conference Center|OK,Seminole,35.228,-96.557,
+Saint Cristina School|IL,Cook,41.693,-87.705,s
+Saint Croix 2WP365 Dam|WI,Douglas,46.254,-91.922,d
+Saint Croix Ash Swamp State Natural Area|WI,Burnett,45.737,-92.816,p
+Saint Croix Camp|MN,Pine,46.089,-92.493,
+Saint Croix Catholic School|MN,Washington,45.051,-92.806,s
+Saint Croix Central Elementary School|WI,St. Croix,44.982,-92.552,s
+Saint Croix Central High School|WI,St. Croix,44.982,-92.448,s
+Saint Croix Central Middle School|WI,St. Croix,44.973,-92.438,s
+Saint Croix County Courthouse|WI,St. Croix,44.980,-92.755,
+Saint Croix County Sheriff's Office|WI,St. Croix,44.982,-92.723,
+Saint Croix County Waterfowl Production Area|WI,St. Croix,45.183,-92.483,p
+Saint Croix Emergency Medical Services|WI,St. Croix,44.974,-92.756,
+Saint Croix Falls 1903-C24 Dam|WI,Polk,45.412,-92.649,d
+Saint Croix Falls Cemetery|WI,Polk,45.407,-92.620,g
+Saint Croix Falls Elementary School|WI,Polk,45.411,-92.635,s
+Saint Croix Falls High School|WI,Polk,45.408,-92.634,s
+Saint Croix Falls Hydro Generating Station|WI,Polk,45.412,-92.647,
+Saint Croix Falls Middle School|WI,Polk,45.408,-92.634,s
+Saint Croix Falls Police Department|WI,Polk,45.402,-92.636,
+Saint Croix Falls Townhall|WI,Polk,45.398,-92.570,
+Saint Croix Falls Volunteer Fire Department|WI,Polk,45.403,-92.625,
+Saint Croix Flowage|WI,Douglas,46.256,-91.871,l
+Saint Croix Flowage 282|WI,Douglas,46.253,-91.927,l
+Saint Croix Golf Course|ME,Washington,45.176,-67.254,
+Saint Croix Haven Campgrounds|MN,Pine,46.026,-92.443,
+Saint Croix Health Center|WI,St. Croix,45.131,-92.563,
+Saint Croix Historical Society|ME,Washington,45.188,-67.280,
+Saint Croix Island|ME,Washington,45.128,-67.133,i
+Saint Croix Island International Historic Site|ME,Washington,45.129,-67.134,p
+Saint Croix Islands|MN,Washington,45.076,-92.797,i
+Saint Croix Islands State Wildlife Area|WI,St. Croix,45.159,-92.744,p
+Saint Croix Lake|ME,Aroostook,46.297,-68.196,l
+Saint Croix Law Center|MN,Washington,44.946,-92.771,
+Saint Croix Lutheran High and Middle School|MN,Dakota,44.909,-93.073,s
+Saint Croix Lutheran School|MN,Dakota,44.910,-93.076,s
+Saint Croix Mall|MN,Washington,45.033,-92.810,
+Saint Croix Mall Shopping Center|MN,Washington,45.034,-92.806,
+Saint Croix Montessori School|MN,Washington,44.951,-92.842,s
+Saint Croix National Scenic Riverway|WI,Washburn,45.980,-91.578,p
+Saint Croix Pit|WI,Burnett,45.787,-92.767,n
+Saint Croix Regional Medical Center|WI,Polk,45.409,-92.643,h
+Saint Croix Regional Technical Center School|ME,Washington,45.164,-67.242,s
+Saint Croix River Reservoir|ME,Washington,45.158,-67.401,l;ME,Washington,45.176,-67.293,l
+Saint Croix Seeps State Natural Area|WI,Burnett,45.687,-92.874,p
+Saint Croix State Forest|MN,Pine,46.063,-92.429,o
+Saint Croix State Park|MN,Pine,45.974,-92.584,p
+Saint Croix Travel Information Center|MN,Washington,44.952,-92.820,
+Saint Croix Tribal Hertel Fire Department|WI,Burnett,45.811,-92.206,
+Saint Croix Tribal Police Department|WI,Burnett,45.810,-92.206,
+Saint Croix Valley Alternative Learning Center|MN,Washington,45.031,-92.856,s
+Saint Croix Valley Area Learning Center|MN,Washington,45.031,-92.856,s
+Saint Croix Valley Congregation|MN,Washington,44.802,-92.963,c
+Saint Croix Valley United Methodist Church|MN,Washington,44.940,-92.770,c
+Saint Croix Wild River State Park|MN,Chisago,45.568,-92.876,p
+Saint Croix Wild and Scenic River|WI,Burnett,45.908,-92.676,p
+Saint Cronan Catholic Church|MO,St. Louis (city),38.626,-90.254,c
+Saint Cross Episcopal Church|CA,Los Angeles,33.867,-118.399,c
+Saint Cunegundis School|MI,Wayne,42.337,-83.147,s
+Saint Cuthbert Wharf|MD,St. Mary's,38.356,-76.502,
+Saint Cuthberts Episcopal Church|TX,Harris,29.894,-95.639,c
+Saint Cyprian Carthage Orthodox Church in America|VA,Richmond (city),37.588,-77.448,c
+Saint Cyprian Catholic Church|CA,Los Angeles,33.844,-118.133,c
+Saint Cyprian Church|IL,Cook,41.927,-87.830,c;NC,Macon,35.168,-83.402,c;NJ,Gloucester,39.697,-75.130,c
+Saint Cyprian Parish School|CA,Los Angeles,33.844,-118.132,s
+Saint Cyprian Roman Catholic Church|SC,Georgetown,33.374,-79.297,c
+Saint Cyprian School|IL,Cook,41.926,-87.831,s;MI,Wayne,42.184,-83.185,s;SC,Georgetown,33.374,-79.297,s
+Saint Cyprians Catholic Church|DC,District of Columbia,38.886,-76.989,c
+Saint Cyprians Church|GA,McIntosh,31.367,-81.432,c;NC,Granville,36.305,-78.589,c;PA,Erie,41.948,-79.960,c
+Saint Cyprians Episcopal Church|CA,San Francisco,37.779,-122.442,c;IL,Cook,41.938,-87.789,c;VA,Hampton (city),37.028,-76.348,c
+Saint Cyprians School|DC,District of Columbia,38.885,-76.995,sx
+Saint Cypril Catholic Church|IL,Cook,41.779,-87.590,cx
+Saint Cyr Mountain|VT,Orange,44.199,-72.372,m
+Saint Cyril - Methodius School|OH,Cuyahoga,41.477,-81.777,s
+Saint Cyril Catholic Church|MI,Barry,42.604,-85.093,c;OR,Clackamas,45.297,-122.772,c
+Saint Cyril Cemetery|KS,Rawlins,39.943,-101.110,g;ME,Androscoggin,44.017,-70.047,g
+Saint Cyril Church|KS,Rawlins,39.944,-101.110,c;MI,Allegan,42.646,-85.560,c;MT,Judith Basin,47.259,-110.493,c;TX,Fayette,29.730,-96.834,c;TX,Harris,29.736,-95.561,c
+Saint Cyril School|CA,Los Angeles,34.154,-118.474,s;IL,Cook,41.779,-87.589,s;MI,Wayne,42.395,-83.027,s;MN,Hennepin,45.001,-93.265,s;PA,Delaware,39.945,-75.260,s
+Saint Cyril Slovak Catholic Cemetery|NY,Broome,42.098,-75.950,g
+Saint Cyril and Method Cemetery|NY,Schenectady,42.786,-74.004,g
+Saint Cyril and Methodius Byzantine Catholic Church|FL,St. Lucie,27.421,-80.334,c
+Saint Cyril and Methodius Catholic Church|MT,Cascade,47.357,-111.165,cx;OH,Mahoning,41.100,-80.644,c;WI,Sheboygan,43.747,-87.713,c
+Saint Cyril and Methodius Church|MI,Macomb,42.595,-83.072,c;NE,Saunders,41.310,-96.808,c;TX,Nueces,27.728,-97.412,c
+Saint Cyril and Methodius Parochial School|NY,Broome,42.106,-75.925,s
+Saint Cyril and Methodius Roman Catholic Church|NY,Broome,42.106,-75.925,c;OH,Lorain,41.442,-82.141,c
+Saint Cyril and Saint Methodius Church|CT,Hartford,41.759,-72.673,c;ME,Androscoggin,43.999,-70.057,c
+Saint Cyril of Alexandria Church|PA,Allegheny,40.486,-80.037,c;TX,Harris,29.737,-95.559,c
+Saint Cyril of Alexandria School|AZ,Pima,32.244,-110.891,s;PA,Allegheny,40.486,-80.037,s
+Saint Cyril of Jerusalem Church|PA,Bucks,40.251,-75.083,c
+Saint Cyril of Jerusalem School|MI,Wayne,42.262,-83.234,s
+Saint Cyril's Cemetery|NY,Jefferson,44.330,-75.908,g
+Saint Cyril's Church|MI,Gratiot,43.133,-84.417,c
+Saint Cyril's Roman Catholic Church|NY,Jefferson,44.337,-75.916,c
+Saint Cyril's of Alexandria Roman Catholic Church|AZ,Pima,32.244,-110.892,c
+Saint Cyrils Academy|PA,Montour,40.963,-76.602,s
+Saint Cyrils Church|KS,Johnson,38.934,-94.723,c;KS,Wyandotte,39.102,-94.631,c
+Saint Cyrils Convent|CA,Alameda,37.774,-122.182,c
+Saint Cyrils Roman Catholic Church|CA,Alameda,37.774,-122.182,c;CA,Los Angeles,34.154,-118.473,c
+Saint Cyrils School|CA,Alameda,37.774,-122.182,sx;IL,Cook,41.671,-87.994,s;KS,Wyandotte,39.103,-94.632,s;OH,Lorain,41.441,-82.140,s;PA,Northampton,40.608,-75.370,s
+St Charles Airport|LA,St. Charles,29.957,-90.288,a;MO,St. Charles,38.846,-90.499,ax
+St Charles County Smartt Airport|MO,St. Charles,38.934,-90.428,a
+St Charles Elementary School|LA,Lafourche,29.752,-90.723,s
+St Charles Police Dept|IL,Kane,41.916,-88.314,
+St Clair County Airport|AL,St. Clair,33.556,-86.249,a
+St Clair County International Airport|MI,St. Clair,42.910,-82.526,a
+St Clair Regional Airport|MO,Franklin,38.373,-90.975,ax
+St Cloud Regional Airport|MN,Sherburne,45.547,-94.064,a
+St Croix Riviera Airport|WI,Pierce,44.844,-92.756,a
+St Croix Valley Airport|WI,Polk,45.264,-92.622,a
+St. Cyr Point|ME,Washington,45.182,-67.896,

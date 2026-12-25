@@ -1,0 +1,502 @@
+Mount Sabattis|NY,Hamilton,43.948,-74.411,m
+Mount Sacagawea|WY,Sublette,43.137,-109.624,m
+Mount Sacred Heart Convent|CT,New Haven,41.370,-72.931,c
+Mount Sacred Heart Schools|TX,Bexar,29.508,-98.506,s
+Mount Saginaw|MI,Keweenaw,48.062,-88.608,m
+Mount Sainai Church|NC,Alleghany,36.486,-80.981,c
+Mount Saint Agnes College|MD,Baltimore (city),39.370,-76.655,s
+Mount Saint Agnes Convent|MD,Baltimore (city),39.370,-76.655,c
+Mount Saint Alban|DC,District of Columbia,38.931,-77.071,m
+Mount Saint Alphonsus Seminary|NY,Ulster,41.840,-73.960,s
+Mount Saint Andrews|NJ,Bergen,40.953,-74.077,
+Mount Saint Benedict|PA,Erie,42.178,-79.975,m
+Mount Saint Benedict Academy|MN,Polk,47.774,-96.591,s
+Mount Saint Benedict Cemetery|CT,Hartford,41.815,-72.691,g
+Mount Saint Bernard Seminary|IA,Dubuque,42.513,-90.710,s
+Mount Saint Charles Cemetery|RI,Providence,41.944,-71.676,g
+Mount Saint Charles Ranch|WA,Spokane,47.987,-117.165,
+Mount Saint Charles School|RI,Providence,41.996,-71.502,s
+Mount Saint Church|NC,Cleveland,35.200,-81.601,c
+Mount Saint Clare Cemetery|IA,Clinton,41.851,-90.197,g
+Mount Saint Clements College|MO,Jefferson,38.128,-90.570,s
+Mount Saint Florence School|NY,Westchester,41.285,-73.905,s
+Mount Saint Frances Lake|IN,Floyd,38.333,-85.907,l
+Mount Saint Frances Lake Dam|IN,Floyd,38.333,-85.910,d
+Mount Saint Francis|CO,El Paso,38.949,-104.875,c
+Mount Saint Francis Cemetery|CO,El Paso,38.947,-104.870,g
+Mount Saint Francis Chapel|NY,Orange,41.479,-74.026,c
+Mount Saint Francis Child Care Center|RI,Providence,41.970,-71.475,
+Mount Saint Francis Church|NY,Westchester,41.283,-73.932,c
+Mount Saint Francis Convent|IL,Winnebago,42.308,-89.015,cx
+Mount Saint Francis Nursing Home for Nuns|IL,Winnebago,42.308,-89.015,
+Mount Saint Francis School|NJ,Passaic,41.133,-74.252,s
+Mount Saint Francis Seminary|IN,Floyd,38.336,-85.904,s
+Mount Saint Gertrude Academy|CO,Boulder,40.003,-105.281,sx
+Mount Saint Helena|CA,Sonoma,38.669,-122.633,m
+Mount Saint Helena Golf Course|CA,Napa,38.586,-122.590,
+Mount Saint Helens|WA,Skamania,46.191,-122.194,m
+Mount Saint Helens High School|WA,Lewis,46.490,-122.893,sx
+Mount Saint Helens National Volcanic Monument|WA,Skamania,46.253,-122.187,p
+Mount Saint Helens National Volcanic Monument Headquarters|WA,Clark,45.928,-122.380,
+Mount Saint Helens Viewpoint|WA,Skamania,46.086,-121.793,;WA,Skamania,46.285,-122.080,p
+Mount Saint Helens Visitors Center|WA,Lewis,46.523,-122.813,
+Mount Saint James Cemetery|CT,Litchfield,41.610,-73.110,g
+Mount Saint John|CA,Napa,38.438,-122.461,m;NJ,Somerset,40.732,-74.656,m;WY,Teton,43.782,-110.773,m
+Mount Saint Joseph Academy|GA,Richmond,33.475,-82.027,s;KY,Daviess,37.693,-87.325,sx;VT,Rutland,43.603,-72.984,s
+Mount Saint Joseph Academy Library|MA,Suffolk,42.352,-71.144,
+Mount Saint Joseph Cemetery|IA,Woodbury,42.381,-95.882,g;KS,Dickinson,38.943,-97.221,g;OH,Hamilton,39.099,-84.648,g;VT,Addison,44.143,-73.099,g
+Mount Saint Joseph Childrens Home|IL,Lake,42.225,-88.109,
+Mount Saint Joseph Conference and Retreat Center|KY,Daviess,37.693,-87.325,
+Mount Saint Joseph Convent|VT,Rutland,43.603,-72.986,c;WV,Ohio,40.114,-80.658,c
+Mount Saint Joseph Home|IL,Cook,41.670,-87.811,
+Mount Saint Joseph Motherhouse Historical Marker|KY,Daviess,37.695,-87.325,p
+Mount Saint Joseph School|CT,Hartford,41.768,-72.723,s
+Mount Saint Joseph Seminary|CA,Placer,38.782,-121.184,c
+Mount Saint Josephs Academy|MA,Suffolk,42.353,-71.144,s;NY,Erie,42.935,-78.844,s
+Mount Saint Josephs College|MD,Baltimore (city),39.281,-76.688,s
+Mount Saint Josephs Convent|OH,Cuyahoga,41.567,-81.531,s
+Mount Saint Josephs Convent Church|PA,Montgomery,40.095,-75.217,c
+Mount Saint Lawrence Novitiate|MA,Berkshire,42.335,-73.070,s
+Mount Saint Macrina Academy|PA,Fayette,39.910,-79.742,s
+Mount Saint Malo|LA,St. Bernard,29.877,-89.595,mx
+Mount Saint Mark Cemetery|ND,Bottineau,48.835,-100.462,g
+Mount Saint Martin's Young Women's Institute|KY,Campbell,39.085,-84.485,sx
+Mount Saint Mary Academy|AR,Pulaski,34.761,-92.329,s;IL,Kane,41.907,-88.312,s;NH,Hillsborough,43.014,-71.466,s
+Mount Saint Mary Academy High School|NJ,Somerset,40.649,-74.415,s
+Mount Saint Mary Cemetery|NV,Storey,39.314,-119.638,g;RI,Providence,41.856,-71.366,g
+Mount Saint Mary College|NH,Merrimack,43.093,-71.452,s
+Mount Saint Mary Early Childhood Center|NH,Hillsborough,42.989,-71.458,s
+Mount Saint Mary High School|OK,Oklahoma,35.437,-97.527,s
+Mount Saint Mary Park|IL,Kane,41.907,-88.309,p
+Mount Saint Mary's Academy|CA,Nevada,39.214,-121.068,s
+Mount Saint Mary's Cemetery|MO,Jackson,39.086,-94.536,g
+Mount Saint Mary's College - Chalon Campus|CA,Los Angeles,34.085,-118.482,s
+Mount Saint Mary's College Doheny Campus|CA,Los Angeles,34.029,-118.277,s
+Mount Saint Mary's Hospital and Health Center|NY,Niagara,43.154,-79.032,h
+Mount Saint Mary's University|MD,Frederick,39.682,-77.353,s
+Mount Saint Mary's University Department of Public Safety|MD,Frederick,39.684,-77.349,
+Mount Saint Marys Abbey|MA,Norfolk,42.040,-71.394,c
+Mount Saint Marys Academy|MA,Bristol,41.692,-71.162,s;NY,Erie,42.988,-78.875,s;NY,Orange,41.511,-74.014,s
+Mount Saint Marys Convent|VT,Chittenden,44.484,-73.198,c
+Mount Saint Marys School|OH,Hamilton,39.111,-84.562,s
+Mount Saint Marys Seminary|OH,Hamilton,39.173,-84.447,s
+Mount Saint Michael Academy|NY,Bronx,40.898,-73.843,s
+Mount Saint Michael Cemetery|WA,Spokane,47.736,-117.341,g
+Mount Saint Michael School|TX,Dallas,32.748,-96.893,s
+Mount Saint Nicholas|MT,Flathead,48.391,-113.551,m
+Mount Saint Patrick Cemetery|IL,Will,41.341,-87.960,g
+Mount Saint Peters Cemetery|CT,New Haven,41.306,-73.069,g
+Mount Saint Peters Church|PA,Westmoreland,40.563,-79.762,c
+Mount Saint Rita Convent|RI,Providence,42.012,-71.411,c
+Mount Saint Rose Hospital|MO,St. Louis,38.537,-90.273,h
+Mount Saint Scholastica Cemetery|KS,Atchison,39.552,-95.127,g
+Mount Saint Scholastica High School|KS,Atchison,39.555,-95.123,s
+Mount Saint Sepulchre|DC,District of Columbia,38.938,-76.985,m
+Mount Saint Ursula Academy|NY,Bronx,40.869,-73.886,s
+Mount Saint Vincent|NY,Bronx,40.913,-73.907,m
+Mount Saint Vincent Home|CO,Denver,39.774,-105.036,
+Mount Salem|OR,Lane,43.930,-122.644,m
+Mount Salem Baptist Cemetery|GA,Hall,34.158,-83.945,g
+Mount Salem Baptist Church|FL,Columbia,30.067,-82.701,c;LA,Ascension,30.094,-90.991,c;LA,Orleans,29.943,-90.090,c;MS,Choctaw,33.337,-89.159,c;TX,Victoria,28.802,-96.999,c;VA,Staunton (city),38.145,-79.083,c
+Mount Salem Cemetery|IN,Monroe,39.079,-86.540,g;LA,Pointe Coupee,30.857,-91.799,g;MO,Knox,39.987,-92.050,g;NJ,Hunterdon,40.606,-74.983,g;OH,Fulton,41.626,-84.382,g;VA,Albemarle,38.067,-78.657,g
+Mount Salem Church|AR,Logan,35.215,-93.582,c;DE,New Castle,39.765,-75.574,c;GA,Hall,34.158,-83.946,c;GA,Sumter,32.012,-84.305,c;GA,Whitfield,34.771,-85.096,c;KY,Laurel,37.106,-83.960,c;LA,Pointe Coupee,30.875,-91.791,c;MO,Knox,39.987,-92.050,c;MO,Laclede,37.649,-92.421,c;MO,Lewis,40.214,-91.938,c;MO,Macon,39.623,-92.486,c;MO,Macon,39.881,-92.318,c;MO,Randolph,39.390,-92.569,c;MS,Hinds,32.170,-90.314,c;MS,Kemper,32.857,-88.878,c;MS,Lincoln,31.691,-90.569,c;MS,Simpson,32.006,-90.065,c;MS,Simpson,32.015,-90.088,cx;MS,Yazoo,32.920,-90.426,c;NJ,Salem,39.626,-75.342,c;PA,Fayette,40.085,-79.481,c;SC,Calhoun,33.684,-80.707,c;TX,Refugio,28.515,-97.036,c;VA,Albemarle,38.067,-78.657,c;VA,Caroline,37.932,-77.369,c;VA,Essex,38.043,-77.020,c;VA,Frederick,39.219,-78.386,c;VA,Hanover,37.930,-77.592,c;WV,Putnam,38.410,-81.968,c
+Mount Salem Methodist Church|DE,New Castle,39.662,-75.562,c
+Mount Salem School|GA,Heard,33.321,-85.159,sx;GA,Sumter,32.012,-84.305,sx;MO,Laclede,37.642,-92.396,;MS,Yazoo,32.920,-90.427,s;SC,Calhoun,33.684,-80.708,sx;VA,Caroline,37.935,-77.366,sx
+Mount Salem Union American Methodist Episcopal Church|DE,New Castle,39.573,-75.593,c
+Mount Salem United African Methodist Episcopal Church|DE,New Castle,39.578,-75.594,c
+Mount Salem United Methodist Church Cemetery|DE,New Castle,39.663,-75.563,g;DE,New Castle,39.765,-75.576,g
+Mount Sally|CA,Los Angeles,34.272,-118.014,m;WI,Monroe,43.760,-90.560,m
+Mount Salus Christian Day School|MS,Hinds,32.337,-90.322,s
+Mount Salus Presbyterian Church|MS,Hinds,32.336,-90.321,c
+Mount Salvation Baptist Church|VA,Arlington,38.892,-77.126,c
+Mount Salyer|NV,Nye,36.803,-116.068,m
+Mount Sam Adams|NH,Coos,44.321,-71.300,m
+Mount Sampson|CA,Fresno,36.767,-119.097,m;ID,Idaho,45.328,-116.445,m
+Mount Samuel Church|MS,Noxubee,33.191,-88.740,c
+Mount San Antonio|CA,San Bernardino,34.289,-117.646,m
+Mount San Antonio College|CA,Los Angeles,34.047,-117.844,s
+Mount San Jacinto College|CA,Riverside,33.807,-116.970,s
+Mount San Jacinto High School|CA,Riverside,33.825,-116.475,s
+Mount San Jacinto State Park|CA,Riverside,33.810,-116.676,p
+Mount San Jacinto State Park Headquarters|CA,Riverside,33.748,-116.714,
+Mount San Jacinto State Wilderness|CA,Riverside,33.813,-116.669,
+Mount San Rafael Heliport|CO,Las Animas,37.188,-104.488,a
+Mount San Rafael Hospital|CO,Las Animas,37.173,-104.488,h
+Mount Sanders Mine|CO,Eagle,39.849,-106.614,n
+Mount Sandy Church Cemetery|GA,Emanuel,32.522,-82.281,g
+Mount Sanford|CT,New Haven,41.462,-72.948,m
+Mount Sanitas|CO,Boulder,40.036,-105.306,m
+Mount Sarah|VT,Orleans,44.613,-72.330,m
+Mount Sarah United Methodist Church|WV,Preston,39.274,-79.703,c
+Mount Sariah Church|LA,Webster,32.784,-93.445,c
+Mount Sarver Ball Field|WV,Monongalia,39.576,-79.878,p
+Mount Satchel School|MO,Laclede,37.819,-92.418,sx
+Mount Saul|WA,Chelan,48.002,-121.023,m
+Mount Savage|CA,Mariposa,37.510,-119.649,m
+Mount Savage Elementary School|MD,Allegany,39.701,-78.880,s
+Mount Savage Furnace|KY,Carter,38.267,-82.894,x
+Mount Savage Historic District|MD,Allegany,39.696,-78.879,p
+Mount Savage Railroad Station|KY,Carter,38.266,-82.895,x
+Mount Savage Volunteer Fire Company 1|MD,Allegany,39.695,-78.878,
+Mount Saviour Monastery|NY,Chemung,42.090,-76.938,c
+Mount Sawyer|WA,King,47.667,-121.224,m
+Mount Sceloporus|AZ,Cochise,31.901,-109.190,m
+Mount Schader|NV,Nye,36.462,-116.059,m
+Mount Schidler|WY,Sublette,42.660,-110.541,m
+Mount School|MI,Muskegon,43.387,-86.417,s;TX,Harrison,32.413,-94.355,s
+Mount Schurz|WY,Park,44.342,-110.071,m
+Mount Scilla Church|AL,Barbour,31.855,-85.402,c;AL,Barbour,31.992,-85.449,c
+Mount Scilla School|AL,Barbour,31.990,-85.449,s
+Mount Scorpion|NV,Clark,35.959,-114.943,m
+Mount Scott|NV,Washoe,39.262,-119.705,m;OK,Comanche,34.745,-98.532,m;OR,Clackamas,45.455,-122.551,m;OR,Klamath,42.923,-122.016,m;WA,Jefferson,47.841,-123.530,m
+Mount Scott Cemetery|OK,Comanche,34.776,-98.492,g
+Mount Scott Church of God|OR,Multnomah,45.470,-122.554,c
+Mount Scott Church of the Nazarene|OR,Multnomah,45.496,-122.605,c
+Mount Scott City Park|OR,Multnomah,45.482,-122.587,p
+Mount Scott Comache Mission|OK,Comanche,34.747,-98.457,c
+Mount Scott Community Center|OR,Multnomah,45.483,-122.589,
+Mount Scott Elementary School|OR,Clackamas,45.442,-122.565,s
+Mount Scott Kiowa Mission|OK,Comanche,34.773,-98.512,c
+Mount Scott Lookout|OR,Klamath,42.923,-122.016,
+Mount Scott Park Center for Learning High|OR,Multnomah,45.490,-122.599,s
+Mount Scott Park Presbyterian Church|OR,Multnomah,45.483,-122.588,c
+Mount Scott Picnic Area|OK,Comanche,34.736,-98.543,
+Mount Scott Trail|OR,Klamath,42.926,-122.032,t
+Mount Scott Tribal Cemetery|OK,Comanche,34.777,-98.501,g
+Mount Scotts Boy|OK,Comanche,34.740,-98.543,m
+Mount Scotty|MT,Lincoln,48.883,-114.825,m
+Mount Scowden|CA,Mono,38.008,-119.260,m
+Mount Seal Church|SC,Florence,33.921,-79.810,c
+Mount Seattle|WA,Jefferson,47.731,-123.578,m
+Mount Sedgwick|NM,Cibola,35.175,-108.095,m
+Mount Seeall|ME,Washington,45.115,-67.239,m
+Mount Sefrit|WA,Whatcom,48.892,-121.594,m
+Mount Selman Speed Bowl|TX,Cherokee,32.060,-95.321,
+Mount Senario College|WI,Rusk,45.455,-91.119,sx
+Mount Seneca|NY,Cattaraugus,42.018,-78.811,m
+Mount Senger|CA,Fresno,37.278,-118.858,m
+Mount Senore Baptist Church|TX,Houston,31.224,-95.251,c
+Mount Sentinel|MT,Missoula,46.852,-113.963,m;MT,Teton,48.126,-112.926,m
+Mount Sentinel Mine|MT,Missoula,46.855,-113.972,n
+Mount Sequoyah|AR,Washington,36.067,-94.146,m;NC,Swain,35.675,-83.288,m
+Mount Serene Cemetery|AL,Barbour,31.880,-85.338,g
+Mount Sexton Intermediate School|OR,Josephine,42.541,-123.381,s
+Mount Shade Church|AL,Madison,34.500,-86.261,c
+Mount Shady Cemetery|AL,Washington,31.381,-88.006,g;GA,Emanuel,32.520,-82.271,g
+Mount Shady Church|GA,Emanuel,32.521,-82.280,c;GA,Treutlen,32.362,-82.410,c
+Mount Shady Methodist Church|AL,Washington,31.381,-88.006,c
+Mount Shakspere|CA,Fresno,37.037,-118.533,m
+Mount Shank|NY,Schoharie,42.683,-74.499,m
+Mount Sharon Cemetery|PA,Delaware,39.928,-75.318,g;TN,Robertson,36.423,-86.896,g
+Mount Sharon Church|LA,Union,32.958,-92.450,c;WV,Marion,39.478,-80.048,c
+Mount Sharon Cumberland Presbyterian Church|TN,Robertson,36.424,-86.896,c
+Mount Sharon Methodist Church|KY,Todd,36.946,-87.088,c
+Mount Sharp|TX,Hays,30.100,-98.212,m
+Mount Sharp Cemetery|TX,Hays,30.100,-98.208,g
+Mount Shasta|CA,Siskiyou,41.409,-122.195,m
+Mount Shasta Ambulance|CA,Siskiyou,41.305,-122.310,
+Mount Shasta Branch Siskiyou County Public Library|CA,Siskiyou,41.318,-122.311,
+Mount Shasta City Fire Department Station 1|CA,Siskiyou,41.313,-122.313,
+Mount Shasta City Fire Department Station 2|CA,Siskiyou,41.312,-122.315,
+Mount Shasta City Hall|CA,Siskiyou,41.313,-122.313,
+Mount Shasta City Park|CA,Siskiyou,41.328,-122.326,p
+Mount Shasta Elementary School|CA,Siskiyou,41.313,-122.318,s
+Mount Shasta Fire Protection District Station 1|CA,Siskiyou,41.298,-122.317,
+Mount Shasta Fire Protection District Station 2|CA,Siskiyou,41.355,-122.373,
+Mount Shasta High School|CA,Siskiyou,41.322,-122.305,s
+Mount Shasta Mall Shopping Center|CA,Shasta,40.587,-122.356,
+Mount Shasta Memorial Park|CA,Siskiyou,41.318,-122.334,g
+Mount Shasta Mine|CA,Shasta,40.585,-122.529,n
+Mount Shasta Natural Landmark|CA,Siskiyou,41.414,-122.199,p
+Mount Shasta Nursery|CA,Siskiyou,41.261,-121.951,x
+Mount Shasta Pit|CA,Siskiyou,41.337,-122.340,n
+Mount Shasta Police Department|CA,Siskiyou,41.313,-122.313,
+Mount Shasta Silica Camp|CA,Shasta,41.016,-121.724,x
+Mount Shasta Ski Park Resort|CA,Siskiyou,41.322,-122.203,
+Mount Shasta State Fish Hatchery|CA,Siskiyou,41.308,-122.329,
+Mount Shasta Vista Volunteer Fire Company Station 1|CA,Siskiyou,41.567,-122.314,
+Mount Shasta Vista Volunteer Fire Company Station 2|CA,Siskiyou,41.590,-122.344,
+Mount Shasta Wilderness|CA,Siskiyou,41.421,-122.207,
+Mount Shasta Woods|CA,Siskiyou,41.596,-122.073,
+Mount Shavano|CO,Chaffee,38.619,-106.239,m
+Mount Shavano Hatchery|CO,Chaffee,38.544,-106.020,
+Mount Shavano State Wildlife Area|CO,Chaffee,38.545,-106.012,p
+Mount Shavery Cemetery|AR,Phillips,34.507,-90.992,g
+Mount Shavery Church|AR,Phillips,34.512,-90.991,c
+Mount Shaw|NH,Carroll,43.742,-71.273,m
+Mount Sheba Church|AL,Macon,32.484,-85.602,cx;NC,Buncombe,35.705,-82.592,c
+Mount Sheldon|WI,Richland,43.515,-90.665,m
+Mount Shep|OR,Douglas,43.003,-123.585,m
+Mount Shepherd Camp|NC,Randolph,35.758,-79.961,
+Mount Shepherd Church|NC,Randolph,35.742,-79.956,c
+Mount Sheridan|CO,Lake,39.209,-106.185,m;OK,Comanche,34.763,-98.589,m;WY,Teton,44.266,-110.529,m
+Mount Sheridan Trail|WY,Teton,44.278,-110.520,t
+Mount Sherman|CO,Lake,39.225,-106.170,m;OK,Comanche,34.689,-98.582,m
+Mount Sherman Cemetery|AR,Newton,36.016,-93.272,g
+Mount Sherman Church|KY,Larue,37.449,-85.653,c
+Mount Sherman Rural Fire Department|AR,Newton,36.009,-93.188,
+Mount Sherman School|AR,Newton,36.031,-93.255,sx
+Mount Sherman Volunteer Fire Department|AR,Newton,36.031,-93.256,
+Mount Sherman Volunteer Fire Department Low Gap Substation|AR,Newton,36.004,-93.314,
+Mount Sherman Volunteer Fire Department Shiloh Substation|AR,Newton,35.994,-93.320,
+Mount Sherrill|NY,Greene,42.176,-74.373,m
+Mount Shibell|AZ,Santa Cruz,31.509,-110.961,m
+Mount Shields|MT,Flathead,48.276,-113.516,m
+Mount Shilo Cemetery|ME,Aroostook,46.636,-67.867,g
+Mount Shiloh Cemetery|VA,Nelson,37.823,-78.728,g
+Mount Shiloh Church|AL,Escambia,31.019,-87.586,c;MS,Hinds,32.347,-90.610,c;NC,Beaufort,35.262,-76.809,c;PA,Berks,40.178,-75.917,c;VA,Appomattox,37.345,-78.919,c;VA,Nelson,37.823,-78.728,c
+Mount Shimer|CO,Pitkin,39.095,-106.728,m
+Mount Shinn|CA,Fresno,37.212,-118.919,m
+Mount Shinn Lake|CA,Fresno,37.206,-118.925,l
+Mount Shira Elk River Public Access Area|MO,McDonald,36.577,-94.465,
+Mount Shoemaker|MT,Missoula,47.352,-113.879,m
+Mount Shoshone|WY,Fremont,42.951,-109.212,m
+Mount Shuksan|WA,Whatcom,48.831,-121.603,m
+Mount Si|WA,King,47.508,-121.740,m
+Mount Si Golf Course|WA,King,47.518,-121.794,
+Mount Si High School|WA,King,47.522,-121.817,s
+Mount Si Transitional Health Center|WA,King,47.494,-121.786,
+Mount Siani Church|MS,Tunica,34.641,-90.393,c
+Mount Sidney|VA,Augusta,38.259,-78.969,m
+Mount Sidney Cemetery|KS,Leavenworth,39.002,-95.024,g
+Mount Sidney School|VA,Augusta,38.256,-78.962,s
+Mount Sidney United Methodist Church|VA,Augusta,38.256,-78.960,c
+Mount Siegel|NV,Douglas,38.890,-119.502,m
+Mount Sierra Career College|CA,Los Angeles,34.146,-118.135,s
+Mount Sierra College|CA,Los Angeles,34.141,-118.000,s
+Mount Signal|CO,Pueblo,38.059,-104.968,m
+Mount Signal Cemetery|AL,Shelby,33.358,-86.588,g
+Mount Signal Church|AL,Shelby,33.356,-86.590,c
+Mount Signal School|CA,Imperial,32.695,-115.639,s
+Mount Silah Church|AL,Macon,32.291,-85.916,c
+Mount Silcox|MT,Sanders,47.635,-115.281,m
+Mount Silex|CO,San Juan,37.670,-107.548,m
+Mount Sill|CA,Inyo,37.096,-118.503,m
+Mount Silliman|CA,Tulare,36.643,-118.697,m;NV,Elko,40.618,-115.455,m
+Mount Silverheels|CO,Park,39.339,-106.005,m
+Mount Simon|CO,Larimer,40.740,-105.393,m;WI,Eau Claire,44.833,-91.507,m
+Mount Simon Park|WI,Eau Claire,44.831,-91.501,p
+Mount Sina Church|SC,Colleton,32.907,-80.518,c
+Mount Sinai|MT,Golden Valley,46.174,-109.238,m;TN,Dickson,36.006,-87.404,;TX,Smith,32.507,-95.477,m
+Mount Sinai - Saint Francis Nursing Home|FL,Miami-Dade,25.878,-80.194,
+Mount Sinai - South Nassau Hospital|NY,Nassau,40.651,-73.631,h
+Mount Sinai African Methodist Episcopal Church Cemetery|TN,Shelby,35.309,-89.721,g
+Mount Sinai Baptist - Scott Hill Cemetery|KY,Hickman,36.664,-89.077,g
+Mount Sinai Baptist Church|AL,Autauga,32.550,-86.544,c;AL,Conecuh,31.392,-87.301,c;AL,Mobile,30.756,-88.114,c;AL,Montgomery,32.371,-86.291,cx;AL,Talladega,33.386,-86.263,c;AL,Washington,31.160,-88.006,c;CA,Los Angeles,34.041,-118.313,c;CA,Sacramento,38.519,-121.414,c;CA,San Diego,32.716,-117.106,c;DC,District of Columbia,38.912,-77.015,c;DE,New Castle,39.707,-75.551,c;FL,Duval,30.311,-81.644,c;FL,Indian River,27.674,-80.414,c;FL,Marion,29.411,-82.218,c;GA,Coweta,33.375,-84.812,c;GA,Haralson,33.756,-85.295,cx;GA,Washington,33.022,-82.989,c;IL,Cook,41.883,-87.698,c;IL,Lake,42.325,-87.861,c;IL,St. Clair,38.620,-90.150,c;LA,LaSalle,31.676,-92.242,c;LA,Orleans,29.942,-90.043,c;MA,Suffolk,42.285,-71.094,c;MD,Baltimore (city),39.305,-76.604,c;MD,Worcester,38.070,-75.565,c;MI,Saginaw,43.444,-83.924,c;MS,Amite,31.164,-90.716,c;MS,Rankin,32.221,-90.159,c;MS,Washington,33.393,-91.064,c;NC,Cleveland,35.200,-81.601,c;NE,Douglas,41.290,-95.982,c;NY,Kings,40.686,-73.958,c;NY,Nassau,40.677,-73.575,c;NY,Niagara,43.117,-79.039,c;OH,Hamilton,39.193,-84.400,c;OH,Mahoning,41.090,-80.630,c;OH,Richland,40.765,-82.514,c;SC,Aiken,33.718,-81.744,c;SC,Cherokee,35.116,-81.695,c;SC,Pickens,34.845,-82.688,c;TN,Shelby,35.102,-90.045,c;TX,Bexar,29.429,-98.451,c;TX,Dallas,32.687,-96.797,c;TX,Dallas,32.734,-96.704,c;TX,DeWitt,29.281,-97.149,c;TX,Deaf Smith,34.813,-102.408,c;TX,Ector,31.861,-102.350,c;TX,Hidalgo,26.165,-97.992,c;TX,Jefferson,30.140,-94.150,c;TX,Orange,30.101,-93.731,c;TX,Travis,30.317,-97.700,c;VA,Amherst,37.472,-79.142,c;VA,Madison,38.293,-78.336,c;VA,Richmond (city),37.537,-77.414,c;WA,Pierce,47.160,-122.579,c
+Mount Sinai Baptist Church Family Life Center|TX,Travis,30.317,-97.700,
+Mount Sinai Baptist Church Graveyard|SC,Greenville,34.937,-82.449,g
+Mount Sinai Cemetery|AL,Coosa,32.832,-86.391,g;AL,Henry,31.417,-85.375,g;AL,Lee,32.660,-85.509,g;AL,Tuscaloosa,33.030,-87.478,g;AR,Craighead,35.837,-90.737,g;FL,Bradford,29.856,-82.244,g;GA,Cobb,33.924,-84.520,g;GA,Colquitt,31.285,-83.948,g;GA,Floyd,34.314,-85.101,g;GA,Taylor,32.443,-84.237,g;GA,Washington,33.021,-82.984,g;IN,Vanderburgh,37.995,-87.618,g;KY,Estill,37.667,-83.855,g;LA,LaSalle,31.676,-92.242,g;LA,Washington,30.867,-89.997,g;MD,Worcester,38.006,-75.503,g;ME,Cumberland,43.689,-70.309,g;MI,St. Clair,43.017,-82.433,g;MO,Webster,37.284,-92.875,g;MS,Amite,31.164,-90.715,g;MS,Marion,31.295,-89.982,g;NC,Wilkes,36.126,-81.027,g;NE,Adams,40.598,-98.365,g;NE,Douglas,41.312,-96.032,g;NJ,Morris,40.871,-74.559,g;NJ,Ocean,40.099,-74.191,g;NY,Onondaga,43.025,-76.135,g;OH,Cuyahoga,41.569,-81.440,g;OH,Pike,39.141,-82.801,g;PA,Berks,40.299,-75.968,g;PA,Blair,40.522,-78.422,g;PA,Philadelphia,40.018,-75.070,g;SC,Greenwood,34.023,-82.273,g;SC,York,35.046,-81.411,g;TN,Fayette,35.365,-89.534,g;TN,Gibson,36.024,-88.954,g;TN,Lewis,35.572,-87.450,g;TX,Marion,32.768,-94.348,g;TX,Sabine,31.209,-93.664,g;VA,Orange,38.271,-77.912,g;VA,Rockingham,38.409,-78.864,g
+Mount Sinai Chapel|MO,Greene,37.168,-93.101,c
+Mount Sinai Christian Church|AR,Pulaski,34.758,-92.256,c;KY,Estill,37.669,-83.856,c
+Mount Sinai Christian Methodist Episcopal Church|GA,Meriwether,32.858,-84.623,c;LA,Jefferson,29.891,-90.070,c
+Mount Sinai Church|AL,Bullock,32.158,-85.644,c;AL,Chambers,32.783,-85.584,c;AL,Coosa,32.849,-86.032,c;AL,Dallas,32.239,-86.994,c;AL,Hale,32.533,-87.598,c;AL,Henry,31.417,-85.375,c;AL,Lee,32.661,-85.509,c;AL,Lowndes,32.190,-86.526,c;AL,Lowndes,32.288,-86.790,c;AL,Marshall,34.204,-86.336,c;AL,Monroe,31.769,-87.495,c;AL,Monroe,31.783,-87.150,c;AL,Montgomery,32.131,-86.352,c;AL,Pickens,33.218,-88.129,cx;AL,Pickens,33.220,-88.124,c;AL,Russell,32.281,-85.286,c;AL,Tuscaloosa,33.028,-87.584,c;AL,Tuscaloosa,33.030,-87.478,c;AL,Tuscaloosa,33.077,-87.513,c;AR,Hempstead,33.636,-93.697,c;AR,Lee,34.731,-90.874,c;AR,Pulaski,34.549,-92.093,c;AR,Union,33.217,-92.922,c;FL,Gadsden,30.522,-84.607,c;FL,Leon,30.422,-84.181,c;FL,Leon,30.529,-84.023,c;FL,Polk,28.061,-81.973,c;FL,Suwannee,30.196,-82.953,c;GA,Banks,34.389,-83.569,c;GA,Camden,31.042,-81.546,c;GA,Colquitt,31.285,-83.947,c;GA,Douglas,33.582,-84.896,c;GA,Emanuel,32.783,-82.334,c;GA,Floyd,34.313,-85.100,c;GA,Gwinnett,34.020,-83.976,c;GA,Liberty,31.782,-81.625,cx;GA,Long,31.743,-81.690,c;GA,Lumpkin,34.534,-83.952,c;GA,Meriwether,33.148,-84.532,c;GA,Polk,34.070,-84.987,c;GA,Taylor,32.453,-84.280,c;GA,Thomas,30.690,-84.013,c;GA,Worth,31.528,-83.855,c;IL,Winnebago,42.278,-89.146,c;IN,Dearborn,39.082,-85.000,c;IN,Perry,38.190,-86.692,c;LA,Bossier,32.293,-93.503,c;LA,Claiborne,32.920,-92.897,c;LA,Lincoln,32.571,-92.470,c;LA,Washington,30.866,-89.997,c;MO,Butler,36.708,-90.433,c;MO,Christian,37.026,-93.397,c;MO,Marion,39.944,-91.708,c;MO,Webster,37.284,-92.876,c;MS,Covington,31.659,-89.599,c;MS,George,30.957,-88.680,c;MS,Hinds,32.375,-90.253,c;MS,Hinds,32.375,-90.254,c;MS,Holmes,33.007,-89.993,c;MS,Holmes,33.249,-90.255,c;MS,Issaquena,32.871,-91.050,c;MS,Marion,31.295,-89.981,c;MS,Noxubee,33.068,-88.581,c;MS,Tunica,34.513,-90.459,c;NC,Catawba,35.703,-81.076,c;NC,Cleveland,35.287,-81.548,c;NC,Columbus,34.186,-78.798,c;NC,Henderson,35.366,-82.454,c;NC,Hertford,36.520,-77.071,c;NC,Hoke,34.948,-79.098,c;NC,Iredell,35.903,-80.840,c;NC,Macon,35.211,-83.512,c;NC,Onslow,34.765,-77.395,c;NC,Orange,35.995,-79.008,c;NC,Pamlico,35.137,-76.745,c;NC,Pender,34.560,-77.922,c;NC,Perquimans,36.250,-76.456,c;NC,Wilkes,36.125,-81.027,c;NY,Westchester,40.910,-73.840,c;OK,Choctaw,33.924,-95.704,c;SC,Allendale,33.124,-81.464,c;SC,Anderson,34.422,-82.752,c;SC,Anderson,34.720,-82.486,c;SC,Beaufort,32.653,-80.706,c;SC,Georgetown,33.498,-79.362,c;SC,Greenville,34.937,-82.449,c;SC,Greenwood,34.018,-82.265,c;SC,Oconee,34.808,-82.911,cx;SC,Spartanburg,34.923,-81.866,cx;SC,Sumter,33.767,-80.526,cx;SC,Sumter,33.948,-80.065,c;SC,York,35.046,-81.411,c;TN,Fayette,35.365,-89.534,c;TN,Gibson,36.025,-88.953,cx;TN,Henry,36.474,-88.233,c;TN,Houston,36.346,-87.722,c;TN,Lewis,35.581,-87.451,cx;TN,Shelby,35.303,-89.926,c;TN,Shelby,35.309,-89.721,c;TX,Jefferson,30.140,-94.149,c;VA,Accomack,38.004,-75.506,c;VA,Brunswick,36.721,-78.015,c;VA,Carroll,36.638,-80.885,c;VA,Chesterfield,37.502,-77.716,c;VA,Frederick,39.227,-78.078,c;VA,King William,37.760,-77.136,c;VA,Mecklenburg,36.680,-78.415,c;VA,Orange,38.271,-77.912,c;VA,Pittsylvania,36.691,-79.670,c;VA,Portsmouth (city),36.819,-76.308,c;VA,Prince George,37.200,-77.258,c;VA,Rockingham,38.409,-78.865,c;VA,Rockingham,38.437,-78.684,c;VA,Suffolk (city),36.637,-76.829,c;VA,Virginia Beach (city),36.812,-76.214,c;WV,Mercer,37.351,-81.293,c;WV,Wayne,37.980,-82.279,c
+Mount Sinai Church Cemetery|AR,Union,33.217,-92.922,g;GA,Lamar,33.112,-84.190,g
+Mount Sinai Church of God|KY,Jefferson,38.240,-85.806,c;MA,Middlesex,42.278,-71.399,c;SC,Darlington,34.352,-79.849,c
+Mount Sinai Church of God Graveyard|SC,Spartanburg,34.901,-81.753,g
+Mount Sinai Church of God in Christ|CA,Alameda,37.837,-122.277,c;CA,San Joaquin,37.946,-121.304,c;OH,Franklin,40.001,-82.954,cx;OH,Trumbull,41.179,-80.758,c;OR,Multnomah,45.549,-122.656,c;TX,Dallas,32.662,-96.819,c
+Mount Sinai Church of Jesus Christ|GA,Bacon,31.539,-82.462,c
+Mount Sinai Community Baptist Church|TX,Tarrant,32.684,-97.263,c;TX,Tarrant,32.695,-97.128,c
+Mount Sinai Congregation|WI,Marathon,44.981,-89.647,c
+Mount Sinai Congregational Church|NY,Suffolk,40.953,-73.019,c
+Mount Sinai Cumberland Presbyterian Church|TN,Davidson,36.197,-86.843,c
+Mount Sinai Deliverance Church|WA,Pierce,47.228,-122.436,c
+Mount Sinai Dispensary|NY,New York,40.767,-73.964,hx
+Mount Sinai Fire Baptized Holiness Church|OH,Columbiana,40.598,-80.657,c
+Mount Sinai Fire Department Sub Station|NY,Suffolk,40.922,-73.014,
+Mount Sinai Fire Station|NY,Suffolk,40.945,-73.022,
+Mount Sinai First Baptist Church|TX,Dallas,32.735,-96.811,c
+Mount Sinai Harbor|NY,Suffolk,40.956,-73.026,b
+Mount Sinai Holiness Church|IA,Woodbury,42.502,-96.416,c;NC,Wake,35.776,-78.629,c;SC,Florence,34.209,-79.763,c
+Mount Sinai Holy Church|NC,Onslow,34.747,-77.430,c
+Mount Sinai Holy Temple|OH,Franklin,39.985,-82.997,c
+Mount Sinai Home for Convalescents|MD,Baltimore (city),39.342,-76.668,h
+Mount Sinai Hospital|CA,Los Angeles,34.047,-118.181,h;FL,Miami-Dade,25.813,-80.140,h;IL,Cook,41.861,-87.694,h;IL,Cook,41.861,-87.695,hx;MN,Hennepin,44.960,-93.263,h;OH,Cuyahoga,41.510,-81.616,hx
+Mount Sinai House of Prayer|FL,Marion,29.193,-82.143,c
+Mount Sinai House of Prayer for All People|OH,Hamilton,39.115,-84.505,c
+Mount Sinai Jewish Cemetery|WY,Laramie,41.146,-104.813,g
+Mount Sinai Johnson Holy Temple Number 3|AL,Conecuh,31.288,-87.018,c
+Mount Sinai Lutheran Church|MI,Genesee,43.174,-83.880,c
+Mount Sinai Medical Center|FL,Miami-Dade,25.813,-80.140,h
+Mount Sinai Medical Center Heart Institute|FL,Miami-Dade,25.823,-80.131,h
+Mount Sinai Medical Center Heliport|FL,Miami-Dade,25.815,-80.141,a;OH,Cuyahoga,41.510,-81.618,a
+Mount Sinai Medical Center Hospital|NY,New York,40.789,-73.954,h
+Mount Sinai Memorial Park|CA,Los Angeles,34.151,-118.318,g;CA,Ventura,34.286,-118.667,g;FL,Miami-Dade,25.900,-80.216,g;VA,Prince George,37.250,-77.272,g
+Mount Sinai Methodist Cemetery|OH,Monroe,39.741,-80.892,g
+Mount Sinai Methodist Church|AL,Greene,33.045,-87.929,c;OH,Monroe,39.741,-80.892,c
+Mount Sinai Missionary Baptist Church|AL,Covington,31.410,-86.481,c;AL,Mobile,30.670,-88.049,c;CA,Los Angeles,33.742,-118.286,c;CA,Los Angeles,34.033,-118.305,c;FL,Escambia,30.422,-87.212,c;FL,Orange,28.537,-81.449,c;IL,Cook,41.715,-87.568,c;IL,Cook,41.786,-87.656,c;LA,Caddo,32.496,-93.772,c;MD,Dorchester,38.570,-76.084,c;MO,Jackson,39.061,-94.558,c;NV,Clark,36.200,-115.155,c;OH,Franklin,39.983,-82.948,c;TX,Harris,29.889,-95.322,c;TX,Tarrant,32.726,-97.309,c
+Mount Sinai Missionary Baptist Church Cemetery|GA,Camden,31.041,-81.547,g;MS,Winston,33.079,-89.014,g
+Mount Sinai Missionary Baptist Church Graveyard|SC,Cherokee,35.118,-81.698,g
+Mount Sinai Missionary Pentecostal Church of Christ|TX,Harris,29.909,-95.409,c
+Mount Sinai Number 1 Church|AL,Clarke,31.488,-87.821,c
+Mount Sinai Pentecostal Church|OH,Lucas,41.648,-83.581,c
+Mount Sinai Prayer Temple|FL,Leon,30.429,-84.312,c
+Mount Sinai Primitive Baptist Church|FL,Lee,26.640,-81.850,c;FL,Polk,28.060,-81.971,c;TN,Davidson,36.144,-86.789,c
+Mount Sinai Queens Hospital|NY,Queens,40.768,-73.925,h
+Mount Sinai Rehabilitation Hospital|CT,Hartford,41.800,-72.694,
+Mount Sinai Saint Luke's Hospital|NY,New York,40.805,-73.962,h
+Mount Sinai Satellite After School Center|FL,Miami-Dade,25.817,-80.137,
+Mount Sinai School|GA,Washington,33.022,-82.989,s;LA,Claiborne,32.921,-92.912,s;MO,Barry,36.670,-93.820,sx;MO,Camden,38.172,-92.868,sx;MO,Cooper,38.948,-92.748,sx;NY,Suffolk,40.937,-73.021,s;PA,Clearfield,41.104,-78.286,sx;SC,Cherokee,35.116,-81.695,sx;SC,Greenville,34.937,-82.450,sx;SC,Sumter,33.973,-80.067,sx;SC,Sumter,33.978,-80.072,sx;TN,Henry,36.466,-88.231,sx;TN,Shelby,35.309,-89.721,sx;VA,Amherst,37.468,-79.138,sx;WV,Wayne,37.981,-82.284,sx
+Mount Sinai Seventh Day Adventist Church|FL,Orange,28.532,-81.421,c;NY,Queens,40.721,-73.740,c
+Mount Sinai Seventh Day Adventist School|NJ,Mercer,40.238,-74.774,s
+Mount Sinai Spanish Methodist Church|NM,Luna,32.269,-107.758,c
+Mount Sinai Spiritual Church|AL,Etowah,34.026,-85.996,c
+Mount Sinai Synagogue|NY,New York,40.855,-73.934,c
+Mount Sinai True Church of God|VA,Roanoke (city),37.275,-79.958,c
+Mount Sinai United Christian Church|NY,Richmond,40.637,-74.083,c
+Mount Sinai United Holiness Church|NC,Sampson,34.987,-78.315,c
+Mount Sinai United Holy Church of America|OH,Summit,41.056,-81.508,c
+Mount Sinai United Methodist Church|OH,Richland,40.590,-82.427,c;TX,Brewster,30.354,-103.664,c
+Mount Sinai West Hospital|NY,New York,40.770,-73.987,h
+Mount Sinal Cemetery|AL,Pickens,33.218,-88.126,g
+Mount Sinia Cemetery|MS,Tunica,34.513,-90.459,g
+Mount Sinia Church|AL,Wilcox,32.148,-87.406,c
+Mount Sinyella|AZ,Coconino,36.300,-112.706,m
+Mount Sion Independent Lutheran Church|MN,Dodge,44.025,-92.749,c
+Mount Siskiwit|MI,Keweenaw,48.045,-88.774,m
+Mount Siyeh|MT,Glacier,48.728,-113.650,m
+Mount Sizer|CA,Santa Clara,37.214,-121.514,m
+Mount Skirgo Pond Dam|MA,Plymouth,42.080,-70.744,d
+Mount Skokomish|WA,Mason,47.591,-123.294,m
+Mount Skokomish Wilderness|WA,Mason,47.555,-123.275,
+Mount Skylight|NY,Essex,44.099,-73.931,m
+Mount Smith|TX,Bexar,29.688,-98.763,m
+Mount Smith Cemetery|PA,Bedford,40.070,-78.516,g
+Mount Sneffels|CO,Ouray,38.004,-107.792,m
+Mount Sneffels Wilderness|CO,Ouray,38.012,-107.874,
+Mount Sniffel|WY,Park,43.864,-109.305,m
+Mount Sniktau|CO,Clear Creek,39.678,-105.858,m
+Mount Snow|VT,Windham,42.959,-72.923,m
+Mount Snow Academy|VT,Windham,42.968,-72.892,s
+Mount Snow Conference Center|VT,Windham,42.971,-72.892,
+Mount Snow Golf Course|VT,Windham,42.935,-72.869,
+Mount Snow Ski Area|VT,Windham,42.964,-72.906,
+Mount Snow Ski Resort|VT,Windham,42.968,-72.895,
+Mount Snowy|MT,Lincoln,48.275,-115.654,m
+Mount Sod|MA,Dukes,41.506,-70.688,m
+Mount Solan School|IL,McDonough,40.526,-90.600,sx
+Mount Soledad Presbyterian Church|CA,San Diego,32.836,-117.247,c
+Mount Solitude|WY,Sublette,43.205,-109.696,m
+Mount Solitude Cemetery|ME,Waldo,44.576,-69.023,g
+Mount Solo|WA,Cowlitz,46.152,-122.997,m
+Mount Solo Cemetery|WA,Cowlitz,46.157,-123.015,g
+Mount Solomon|CA,Santa Barbara,34.835,-120.383,m
+Mount Solomons|CA,Fresno,37.106,-118.674,m
+Mount Solon Cemetery|WV,Wirt,38.936,-81.344,g
+Mount Solon Church|VA,Augusta,38.351,-79.108,c
+Mount Solon Volunteer Fire and Rescue Squad Company 21 Rescue 21|VA,Augusta,38.361,-79.091,
+Mount Solon Volunteer Rescue Squad|VA,Augusta,38.362,-79.092,
+Mount Sophia|PA,Monroe,41.115,-75.302,m
+Mount Sophie|MN,Cook,47.953,-89.835,m
+Mount Sopris|CO,Pitkin,39.263,-107.176,m
+Mount Sopris Tree Nursery|CO,Eagle,39.392,-107.097,
+Mount Sorenson|CA,San Bernardino,34.238,-117.156,m
+Mount Southington Ski Area|CT,Hartford,41.583,-72.925,
+Mount Spalding|CO,Clear Creek,39.600,-105.657,m
+Mount Spencer|CA,Fresno,37.155,-118.682,m
+Mount Spickard|WA,Whatcom,48.970,-121.241,m
+Mount Spickett|MA,Essex,42.497,-70.983,m
+Mount Spiritual Gospel Church|AL,Calhoun,33.665,-85.854,c
+Mount Spokane|WA,Spokane,47.921,-117.114,m
+Mount Spokane Fire Station|WA,Spokane,47.838,-117.191,
+Mount Spokane State Park|WA,Spokane,47.925,-117.116,p
+Mount Spokane West Airpark|WA,Spokane,47.966,-117.240,ax
+Mount Spoonhead|AZ,Coconino,36.188,-112.617,m
+Mount Spring Dam|PA,Luzerne,41.347,-76.233,d
+Mount Spring Lake|PA,Luzerne,41.340,-76.230,l
+Mount Springs Church|GA,Macon,32.205,-84.087,c
+Mount Springs School|GA,Fayette,33.347,-84.459,sx
+Mount Spruce School|PA,Bedford,40.000,-78.426,sx
+Mount Spry|UT,Washington,37.221,-112.964,m
+Mount Spur Cemetery|LA,Iberville,30.461,-91.489,g
+Mount Squam|NH,Carroll,43.816,-71.542,m
+Mount Squires|TN,Blount,35.563,-83.741,m
+Mount St Helen's Aero Ranch|WA,Cowlitz,45.993,-122.379,a
+Mount Stakes|CA,Stanislaus,37.322,-121.408,m
+Mount Stand Watie|NC,Swain,35.534,-83.334,m
+Mount Stanford|CA,Mono,37.489,-118.796,m;CA,Tulare,36.704,-118.396,m
+Mount Stanley Baptist Church|AL,Colbert,34.733,-87.441,cx
+Mount Stanley School|AL,Colbert,34.733,-87.441,sx
+Mount Stanton|NH,Carroll,44.098,-71.228,m
+Mount Stanton Trail|NH,Carroll,44.105,-71.256,t
+Mount Starr|CA,Inyo,37.429,-118.765,m
+Mount Starr King|CA,Mariposa,37.703,-119.518,m;NH,Coos,44.434,-71.433,m
+Mount Steel|WA,Jefferson,47.640,-123.336,m
+Mount Steele|WY,Carbon,41.838,-106.998,m
+Mount Stella|OR,Jackson,42.938,-122.435,m
+Mount Stephens|CA,Nevada,39.320,-120.323,m
+Mount Stephens Cemetery|GA,Hancock,33.435,-83.011,g
+Mount Stephens Church|GA,Hancock,33.435,-83.011,c
+Mount Stephens School|GA,Hancock,33.435,-83.011,sx
+Mount Sterling|IA,Van Buren,40.618,-91.932,x;MA,Berkshire,42.148,-73.465,m;MT,Lincoln,48.287,-115.241,m;NC,Haywood,35.702,-83.122,m
+Mount Sterling Baptist Church|AL,Choctaw,32.093,-88.160,c
+Mount Sterling Catholic Cemetery|IL,Brown,39.993,-90.776,g
+Mount Sterling Cemetery|IN,Crawford,38.304,-86.408,g;MO,Gasconade,38.487,-91.636,g;MO,Ralls,39.526,-91.396,g;OH,Muskingum,39.958,-82.146,g;UT,Cache,41.607,-111.906,g
+Mount Sterling Church|IL,Massac,37.137,-88.547,c;IN,Crawford,38.304,-86.407,c;KY,Montgomery,37.992,-83.943,c;LA,Union,32.832,-92.592,c;MO,Ralls,39.526,-91.396,cx;TX,Hopkins,33.201,-95.536,c
+Mount Sterling City Cemetery|IL,Brown,39.990,-90.759,g
+Mount Sterling Commercial Historic District|IL,Brown,39.985,-90.765,p
+Mount Sterling Community Center|AL,Choctaw,32.095,-88.164,
+Mount Sterling Elementary School|OH,Madison,39.719,-83.268,s
+Mount Sterling Fire Department|IL,Brown,39.988,-90.777,
+Mount Sterling Gap|NC,Haywood,35.700,-83.098,w
+Mount Sterling Historic District|OH,Madison,39.720,-83.265,p
+Mount Sterling Lookout|NC,Haywood,35.702,-83.122,
+Mount Sterling Lutheran Cemetery|WI,Crawford,43.318,-90.925,g
+Mount Sterling Methodist Church|AL,Choctaw,32.091,-88.164,c;OH,Muskingum,39.957,-82.145,c
+Mount Sterling Municipal Airport|IL,Brown,39.989,-90.802,a
+Mount Sterling Police Department|IL,Brown,39.986,-90.766,;KY,Montgomery,38.055,-83.943,
+Mount Sterling Public Library|IL,Brown,39.986,-90.764,
+Mount Sterling Quarry|IL,Brown,39.894,-90.803,n
+Mount Sterling School|KS,Bourbon,38.026,-95.024,sx;MO,Gasconade,38.450,-91.615,s
+Mount Sterling United Methodist Church|IA,Van Buren,40.674,-92.163,c;OH,Madison,39.718,-83.264,c
+Mount Sterling Water Plant|KY,Montgomery,38.063,-83.846,
+Mount Sterling-Montgomery County Airport|KY,Montgomery,38.058,-83.980,a
+Mount Stevens Cemetery|LA,Tangipahoa,30.595,-90.461,g
+Mount Stevenson|CA,Fresno,37.123,-119.327,m;WY,Park,44.402,-110.159,m
+Mount Stevenson Ranch|CA,Modoc,41.304,-120.082,
+Mount Stewart|CA,Tulare,36.570,-118.555,m;ID,Idaho,46.140,-115.971,m
+Mount Stickney|NH,Grafton,44.237,-71.457,m;WA,Snohomish,47.902,-121.609,m
+Mount Stimson|MT,Flathead,48.514,-113.610,m
+Mount Stirling|NV,Nye,36.453,-115.969,m
+Mount Stirling Church|VA,Charles City,37.407,-77.047,c
+Mount Stoddard|NH,Cheshire,43.054,-72.103,m
+Mount Stone|WA,Mason,47.606,-123.267,m
+Mount Stoneman 1-016 Dam|CA,Sacramento,38.698,-121.151,d
+Mount Stoney African Methodist Episcopal Zion Church|AL,Washington,31.507,-87.993,c
+Mount Storm Church|TN,Stewart,36.623,-87.786,cx
+Mount Storm Heliport|WV,Grant,39.231,-79.219,a
+Mount Storm King|WA,Clallam,48.055,-123.741,m
+Mount Storm Lake|WV,Grant,39.188,-79.261,l
+Mount Storm Park|OH,Hamilton,39.155,-84.533,p
+Mount Storm Power Station|WV,Grant,39.201,-79.263,
+Mount Storm Power Station Dam|WV,Grant,39.200,-79.250,d
+Mount Storm Power Station Fire Department and Rescue|WV,Grant,39.203,-79.264,
+Mount Storm Volunteer Fire Department|WV,Grant,39.277,-79.242,
+Mount Stratus|CO,Grand,40.390,-105.904,m
+Mount Streeter|CO,Moffat,40.266,-107.800,m
+Mount Stuart|WA,Chelan,47.475,-120.902,m;WA,San Juan,48.679,-123.212,m
+Mount Stuart Elementary School|WA,Kittitas,47.008,-120.559,s
+Mount Suappoa|AZ,Maricopa,33.333,-112.067,m
+Mount Success|NH,Coos,44.472,-71.039,m
+Mount Sugarloaf State Reservation|MA,Franklin,42.483,-72.583,p
+Mount Sulphur Cemetery|TN,Rhea,35.771,-84.822,g
+Mount Sumac Church|GA,Murray,34.945,-84.724,c
+Mount Summit Cemetery|IL,Randolph,37.891,-89.684,g;IN,Henry,40.004,-85.372,g
+Mount Summit Church|OH,Summit,41.043,-81.596,c
+Mount Summit School|IL,Randolph,37.891,-89.683,sx
+Mount Sumner School|IL,Jo Daviess,42.459,-90.134,sx
+Mount Sunapee State Park|NH,Merrimack,43.321,-72.062,p
+Mount Sunflower|KS,Wallace,39.022,-102.037,m
+Mount Sunny School|IL,Henry,41.489,-90.012,sx
+Mount Supeal School|LA,Claiborne,32.716,-93.057,s
+Mount Superior Church|AR,Columbia,33.154,-93.263,c;LA,Caddo,32.819,-93.978,c;LA,Claiborne,32.710,-93.048,c
+Mount Support|NH,Grafton,43.676,-72.256,m
+Mount Surat|MA,Dukes,41.495,-70.741,m
+Mount Surprise|NH,Carroll,44.084,-71.124,m;NH,Coos,44.362,-71.152,m
+Mount Susan|CO,Clear Creek,39.637,-105.473,m
+Mount Sutro|CA,San Francisco,37.758,-122.457,m
+Mount Swamp|VA,Caroline,38.200,-77.262,q
+Mount Swaney|MT,Flathead,48.409,-114.778,m
+Mount Sykes|OR,Polk,44.850,-123.496,m
+Mount Sylvan Church|NC,Durham,36.099,-78.911,c
+Mount Sylvania|OR,Multnomah,45.438,-122.722,m
+Mount Sylvia Church|TX,Titus,33.296,-94.939,c

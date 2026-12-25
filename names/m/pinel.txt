@@ -1,0 +1,194 @@
+Pine Lake|AL,Houston,31.154,-85.324,l;AL,Marshall,34.337,-86.541,l;AL,Pike,31.834,-85.839,l;AL,Tuscaloosa,33.435,-87.745,l;AR,Ouachita,33.647,-92.833,l;AZ,Apache,34.386,-109.776,l;AZ,Coconino,34.928,-111.374,l;AZ,Mohave,35.089,-113.869,l;AZ,Navajo,34.111,-109.931,l;CA,Inyo,37.352,-118.729,l;CA,Lassen,40.513,-121.165,l;CA,Siskiyou,41.403,-123.233,l;CA,Solano,38.051,-122.138,l;CT,New Haven,41.470,-72.748,l;FL,Hillsborough,28.061,-82.472,l;FL,Lake,28.937,-81.428,l;FL,Lee,26.462,-81.828,l;FL,Madison,30.315,-83.345,l;FL,Madison,30.539,-83.545,l;FL,Okaloosa,30.513,-86.472,l;FL,Putnam,29.619,-81.701,l;FL,Seminole,28.796,-81.337,l;GA,DeKalb,33.792,-84.206,l;GA,Dougherty,31.590,-84.191,l;GA,Forsyth,34.215,-84.159,l;GA,Forsyth,34.219,-84.244,l;GA,Hall,34.385,-83.926,l;GA,Harris,32.808,-85.053,l;IA,Hardin,42.382,-93.059,l;IL,Logan,40.045,-89.242,l;IL,Madison,38.692,-89.963,l;IL,Perry,38.014,-89.407,l;IL,Pike,39.622,-90.814,l;IL,Will,41.444,-87.706,l;IN,Adams,40.650,-85.023,l;IN,Clark,38.554,-85.767,l;IN,LaPorte,41.622,-86.749,l;IN,Scott,38.689,-85.679,l;LA,Grant,31.694,-92.364,l;MA,Plymouth,42.032,-70.722,l;MD,Montgomery,39.054,-77.039,l;MD,Montgomery,39.058,-77.043,l;ME,Washington,45.114,-67.226,l;MI,Barry,42.486,-85.526,l;MI,Barry,42.573,-85.392,l;MI,Berrien,41.837,-86.460,l;MI,Calhoun,42.195,-84.979,l;MI,Calhoun,42.397,-85.104,l;MI,Cass,41.833,-86.107,l;MI,Cass,42.000,-86.099,l;MI,Cass,42.054,-85.812,l;MI,Chippewa,45.927,-83.589,l;MI,Delta,46.148,-86.769,l;MI,Eaton,42.426,-84.939,l;MI,Genesee,42.796,-83.770,l;MI,Houghton,46.577,-88.796,l;MI,Houghton,46.982,-88.718,l;MI,Kent,43.219,-85.468,l;MI,Luce,46.587,-85.307,l;MI,Manistee,44.194,-86.004,l;MI,Marquette,46.260,-87.480,l;MI,Marquette,46.880,-87.876,l;MI,Mecosta,43.583,-85.141,l;MI,Mecosta,43.785,-85.285,l;MI,Oakland,42.590,-83.342,l;MI,Oakland,42.808,-83.321,l;MI,Oakland,42.836,-83.673,l;MI,St. Clair,42.985,-82.557,l;MI,Van Buren,42.109,-86.077,l;MN,Aitkin,46.186,-93.076,l;MN,Aitkin,46.442,-93.739,l;MN,Becker,46.916,-95.647,l;MN,Becker,47.010,-95.697,l;MN,Cass,47.025,-94.383,l;MN,Chisago,45.329,-92.850,l;MN,Chisago,45.674,-93.057,l;MN,Clearwater,47.694,-95.526,l;MN,Cook,47.895,-90.409,l;MN,Cook,48.062,-90.164,l;MN,Crow Wing,46.359,-93.891,l;MN,Crow Wing,46.638,-94.103,l;MN,Hubbard,47.136,-95.033,l;MN,Itasca,47.592,-93.559,l;MN,Itasca,47.738,-93.572,l;MN,Koochiching,47.911,-94.337,l;MN,Mahnomen,47.152,-95.786,l;MN,Mahnomen,47.183,-95.745,l;MN,Morrison,45.831,-94.633,l;MN,Otter Tail,46.543,-95.779,l;MN,Otter Tail,46.592,-95.505,l;MN,St. Louis,47.460,-91.794,l;MN,St. Louis,47.938,-92.248,l;MN,Stearns,45.651,-94.509,l;MO,Crawford,38.093,-91.276,l;MO,Grundy,40.082,-93.629,l;MO,Jefferson,38.408,-90.498,l;MT,Gallatin,45.546,-110.862,l;NC,Brunswick,34.035,-78.064,l;NC,Lenoir,35.298,-77.798,l;NC,Moore,35.254,-79.369,l;NC,Richmond,34.975,-79.573,l;NJ,Bergen,40.985,-74.065,l;NJ,Bergen,41.022,-74.006,l;NJ,Camden,39.816,-74.988,l;NJ,Ocean,40.009,-74.254,l;NM,Catron,34.131,-108.409,l;NM,Rio Arriba,36.558,-107.163,l;NY,Delaware,42.447,-74.928,l;NY,Essex,43.847,-74.249,l;NY,Fulton,43.197,-74.513,l;NY,Hamilton,43.417,-74.656,l;NY,Lewis,43.705,-75.147,l;NY,Suffolk,40.888,-72.967,l;NY,Sullivan,41.722,-74.955,l;NY,Washington,43.602,-73.460,l;NY,Westchester,41.247,-73.888,l;NY,Westchester,41.313,-73.578,l;OH,Fairfield,39.661,-82.600,l;OH,Geauga,41.460,-81.228,l;OH,Mahoning,40.917,-80.642,l;OH,Pike,39.046,-82.932,l;OH,Portage,41.299,-81.099,l;OH,Ross,39.386,-82.749,l;OH,Summit,40.991,-81.425,l;OH,Summit,41.247,-81.463,l;OH,Tuscarawas,40.432,-81.596,l;OK,McCurtain,33.957,-94.724,l;OK,McCurtain,33.959,-94.840,l;OK,McCurtain,34.015,-94.951,l;OR,Lake,43.501,-121.045,l;PA,Armstrong,40.656,-79.558,l;PA,Bradford,41.829,-76.678,l;PA,Pike,41.339,-75.273,l;PA,Somerset,40.216,-78.698,l;TN,Bledsoe,35.631,-85.283,l;TN,Fayette,35.127,-89.629,l;TN,Fayette,35.271,-89.637,l;TN,Henderson,35.562,-88.415,l;TN,Lawrence,35.439,-87.341,l;TN,Sumner,36.557,-86.350,l;TX,Bowie,33.270,-94.642,l;TX,Cherokee,31.944,-95.439,l;TX,Cherokee,32.032,-95.167,l;TX,Montgomery,30.363,-95.628,l;TX,Newton,30.522,-93.722,l;TX,Trinity,31.095,-95.111,l;UT,Garfield,37.740,-111.957,l;VA,Campbell,37.324,-79.174,l;VA,Mecklenburg,36.710,-78.143,l;VA,Pittsylvania,36.620,-79.544,l;VT,Windham,42.755,-72.879,l;WA,King,47.587,-122.045,l;WA,Mason,47.431,-123.478,l;WA,Whatcom,48.675,-122.444,l;WI,Barron,45.626,-91.947,l;WI,Bayfield,46.543,-91.350,l;WI,Bayfield,46.651,-91.237,l;WI,Burnett,45.679,-92.571,l;WI,Burnett,45.928,-92.165,l;WI,Douglas,46.508,-91.653,l;WI,Forest,45.677,-88.981,l;WI,Iron,46.261,-90.139,l;WI,Langlade,45.412,-89.248,l;WI,Lincoln,45.501,-89.438,l;WI,Marinette,45.368,-88.101,l;WI,Marquette,43.930,-89.574,l;WI,Menominee,44.878,-88.520,l;WI,Menominee,45.006,-88.553,l;WI,Oconto,45.263,-88.573,l;WI,Oneida,45.722,-89.372,l;WI,Oneida,45.825,-89.924,l;WI,Polk,45.252,-92.558,l;WI,Polk,45.352,-92.466,l;WI,Polk,45.587,-92.293,l;WI,Portage,44.325,-89.323,l;WI,Rusk,45.292,-91.459,l;WI,Rusk,45.549,-91.488,l;WI,Shawano,44.686,-88.658,l;WI,St. Croix,45.033,-92.378,l;WI,St. Croix,45.189,-92.713,l;WI,Vilas,46.002,-89.409,l;WI,Washburn,45.676,-91.960,l;WI,Waukesha,43.119,-88.384,l;WI,Waushara,44.130,-89.510,l;WI,Waushara,44.233,-89.162,l;WY,Sweetwater,41.061,-108.992,l
+Pine Lake 1028-003 Dam|CA,Solano,38.052,-122.139,d
+Pine Lake Airport|OH,Delaware,40.235,-82.919,ax
+Pine Lake Baptist Church|MS,Jackson,30.583,-88.722,c
+Pine Lake Big Dam|MN,Otter Tail,46.592,-95.505,d
+Pine Lake Camp|NY,Westchester,41.246,-73.886,;WI,Marquette,43.934,-89.574,
+Pine Lake Campground|UT,Garfield,37.744,-111.949,;WI,Forest,45.687,-88.985,
+Pine Lake Campground and Recreational Vehicle Park|NY,Fulton,43.191,-74.516,
+Pine Lake Cemetery|IN,LaPorte,41.637,-86.742,g;MI,Oakland,42.574,-83.337,g
+Pine Lake Chapel|MN,Aitkin,46.360,-93.755,c
+Pine Lake Country Club|IA,Hardin,42.374,-93.071,;MI,Oakland,42.593,-83.343,;NC,Mecklenburg,35.163,-80.685,
+Pine Lake Covenant Church|WA,King,47.594,-122.037,c
+Pine Lake Dam|AL,Marshall,34.352,-86.525,d;AL,Monroe,31.790,-87.260,d;AL,Tuscaloosa,33.433,-87.747,d;GA,Forsyth,34.212,-84.158,d;IL,Madison,38.690,-89.963,d;IL,Pike,39.623,-90.810,d;IN,Scott,38.687,-85.678,d;MA,Plymouth,42.033,-70.724,d;MN,Aitkin,46.442,-93.739,d;MO,Jefferson,38.408,-90.498,d;MS,Panola,34.392,-89.725,d;NC,Brunswick,34.034,-78.063,d;NC,Mecklenburg,35.210,-80.705,d;NC,Moore,35.257,-79.368,d;NC,Scotland,34.973,-79.575,d;NE,Lancaster,40.745,-96.615,d;NJ,Burlington,39.865,-74.849,d;OH,Mahoning,40.928,-80.643,d;OH,Pike,39.043,-82.933,d;OH,Ross,39.385,-82.748,d;OH,Summit,41.247,-81.465,d;OH,Tuscarawas,40.432,-81.595,d;TN,Bledsoe,35.625,-85.284,d;TN,Lawrence,35.437,-87.343,d;TN,Shelby,35.268,-89.640,d;TN,Sumner,36.557,-86.350,d;TX,Montgomery,30.364,-95.630,d;VA,Campbell,37.322,-79.174,d
+Pine Lake Elementary School|FL,Miami-Dade,25.614,-80.370,s;WI,Oneida,45.675,-89.428,s
+Pine Lake Estates Dam|OH,Fairfield,39.662,-82.598,d
+Pine Lake Fire Department|WI,Oneida,45.670,-89.424,
+Pine Lake Fire Rescue Department - Station 2|WI,Oneida,45.650,-89.343,
+Pine Lake Golf Club|SC,Anderson,34.460,-82.581,
+Pine Lake Golf Course|NE,Lancaster,40.744,-96.607,
+Pine Lake Middle School|WA,King,47.581,-122.034,s
+Pine Lake Natural Area|PA,Pike,41.337,-75.271,p
+Pine Lake Park|CA,San Francisco,37.736,-122.487,p;CT,Hartford,41.666,-72.905,p;IL,Will,41.444,-87.705,p;PA,Bucks,40.152,-74.821,p
+Pine Lake Park Dam|NJ,Ocean,40.007,-74.249,d
+Pine Lake Police Department|GA,DeKalb,33.788,-84.207,
+Pine Lake Reservoir|NE,Lancaster,40.744,-96.613,l
+Pine Lake School|MI,Oakland,42.582,-83.349,s;WI,Polk,45.267,-92.525,sx
+Pine Lake State Park|IA,Hardin,42.371,-93.078,p
+Pine Lake Tank|AZ,Coconino,34.927,-111.372,l
+Pine Lake Volunteer Fire Department|AZ,Mohave,35.093,-113.875,
+Pine Lake and 60th Park|NE,Lancaster,40.743,-96.632,p
+Pine Lakes|NY,Hamilton,43.531,-74.317,l;OR,Baker,45.037,-117.254,l;WA,Spokane,47.402,-117.542,l
+Pine Lakes Church|SC,Horry,33.723,-78.847,c
+Pine Lakes City Hall|FL,Broward,26.006,-80.278,
+Pine Lakes Country Club|FL,Okeechobee,27.368,-80.823,;FL,Volusia,28.940,-81.275,;IL,Tazewell,40.668,-89.465,;NC,Pasquotank,36.337,-76.240,;SC,Horry,33.732,-78.844,
+Pine Lakes Country Club North Pond|IL,Tazewell,40.672,-89.463,l
+Pine Lakes Country Club North Pond Dam|IL,Tazewell,40.672,-89.465,d
+Pine Lakes Country Club South Pond|IL,Tazewell,40.669,-89.463,l
+Pine Lakes Country Club South Pond Dam|IL,Tazewell,40.670,-89.465,d
+Pine Lakes Elementary School|FL,Broward,26.014,-80.278,s
+Pine Lakes Farm Airport|FL,Lake,28.945,-81.408,ax
+Pine Lakes Golf Club|OH,Morrow,40.544,-82.812,
+Pine Lakes Golf Course|FL,Clay,30.109,-81.721,
+Pine Lakes Golf and Country Club|TN,Blount,35.834,-83.962,
+Pine Lakes Shooting Preserve Lake|NC,Moore,35.270,-79.498,l
+Pine Land Cemetery|PA,Indiana,40.551,-78.918,g
+Pine Land Elementary School|WI,Adams,44.102,-89.806,s
+Pine Land Hunting Club|SC,Jasper,32.571,-81.182,
+Pine Landing|FL,Dixie,29.534,-82.980,;MD,St. Mary's,38.165,-76.478,;SC,Beaufort,32.443,-80.506,
+Pine Lane Intermediate School|CO,Douglas,39.543,-104.765,s
+Pine Lane Primary School|CO,Douglas,39.542,-104.765,s
+Pine Lawn Camp|NM,Catron,33.656,-108.877,
+Pine Lawn Cemetery|FL,Putnam,29.637,-81.869,g;GA,Bacon,31.590,-82.463,g;KS,Bourbon,37.798,-94.714,g;MO,Shannon,37.008,-91.318,g;MO,Texas,37.325,-91.951,g
+Pine Lawn Farms|AL,Madison,34.854,-86.515,;WI,Manitowoc,44.086,-87.844,
+Pine Lawn Gardens|GA,Early,31.322,-84.968,g
+Pine Lawn Glen Echo Baptist Church|MO,St. Louis,38.696,-90.278,c
+Pine Lawn Memorial Cemetery|FL,Miami-Dade,25.639,-80.383,g
+Pine Lawn Memorial Park|SD,Pennington,44.042,-103.247,g
+Pine Lawn Park|MN,Mower,43.711,-92.540,p
+Pine Lawn Park Structure Dam|MN,Mower,43.708,-92.542,d
+Pine Lawn Police Department|MO,St. Louis,38.693,-90.278,
+Pine Lawn Stock Farm|WI,Richland,43.223,-90.405,;WI,Richland,43.434,-90.436,
+Pine Ledge|CT,Fairfield,41.528,-73.488,e
+Pine Level Baptist Church|AL,Barbour,31.710,-85.526,c;AL,Washington,31.473,-88.151,c;MS,Greene,31.150,-88.609,c;SC,Jasper,32.701,-81.029,c
+Pine Level Campground Cemetery|FL,DeSoto,27.265,-81.998,g
+Pine Level Cemetery|AL,Autauga,32.583,-86.454,g;AL,Coffee,31.473,-86.183,g;AL,Washington,31.473,-88.152,g;FL,Santa Rosa,30.881,-87.174,g;FL,Sumter,28.936,-82.042,g;GA,Bacon,31.621,-82.502,g;GA,Taylor,32.548,-84.439,g
+Pine Level Church|AL,Butler,31.688,-86.894,c;AL,Butler,31.827,-86.699,c;AL,Covington,31.140,-86.244,c;AL,Covington,31.291,-86.610,c;AL,Escambia,31.046,-87.507,c;AL,Montgomery,32.067,-86.061,c;AL,Wilcox,31.988,-87.215,c;AL,Wilcox,32.065,-87.589,c;FL,Baker,30.469,-82.222,c;FL,Bradford,29.961,-82.169,c;FL,DeSoto,27.237,-82.002,c;FL,Santa Rosa,30.881,-87.174,c;FL,Suwannee,30.231,-83.198,c;FL,Taylor,30.070,-83.588,c;GA,Bacon,31.621,-82.501,c;GA,Ben Hill,31.683,-83.188,c;GA,Dodge,32.335,-83.155,c;GA,Dooly,32.058,-83.657,c;GA,Grady,30.987,-84.249,c;GA,Laurens,32.484,-82.758,c;GA,Macon,32.394,-84.093,c;GA,Marion,32.543,-84.445,c;GA,Talbot,32.645,-84.432,c;GA,Worth,31.350,-83.695,c;NC,Columbus,34.101,-78.693,c;TN,Blount,35.741,-83.887,c
+Pine Level Church Cemetery|GA,Grady,30.987,-84.249,g
+Pine Level Elementary School|AL,Butler,31.827,-86.699,sx
+Pine Level Fire Department|NC,Johnston,35.514,-78.245,
+Pine Level Methodist Church|AL,Autauga,32.583,-86.454,c
+Pine Level Police Department|NC,Johnston,35.512,-78.245,
+Pine Level Primitive Baptist Church|AL,Escambia,31.005,-87.484,c
+Pine Level School|AL,Butler,31.688,-86.894,s;AL,Coffee,31.472,-86.182,sx;AL,Dale,31.299,-85.777,sx;AL,Wilcox,31.944,-87.561,sx;MS,Greene,31.149,-88.609,sx;SC,Horry,33.957,-79.213,sx;SC,Jasper,32.705,-81.028,s
+Pine Level Volunteer Fire Department|AL,Autauga,32.584,-86.463,
+Pine Level Zion Church|AL,Russell,32.365,-85.375,c
+Pine Lick Church|KY,Lincoln,37.405,-84.810,c
+Pine Lick Knob|KY,Nelson,37.714,-85.481,m
+Pine Lilly School|AL,Geneva,31.074,-85.582,sx
+Pine Line Tree Farms|NY,Broome,42.063,-75.903,
+Pine Link Trail|NH,Coos,44.346,-71.238,t
+Pine Lodge|CT,Litchfield,41.837,-73.313,;NM,Lincoln,33.850,-105.674,n
+Pine Lodge California Department of Forestry Station|CA,Amador,38.546,-120.738,
+Pine Lodge Ranch|UT,San Juan,38.329,-109.124,
+Pine Log|CA,Tuolumne,38.070,-120.389,
+Pine Log Bay|NC,Columbus,34.362,-78.794,q
+Pine Log Bridge|FL,Franklin,29.924,-84.625,r;GA,Rockdale,33.687,-83.962,r;SC,Aiken,33.555,-81.483,r
+Pine Log Camp|NY,Warren,43.348,-73.829,
+Pine Log Campground|GA,Bartow,34.350,-84.725,
+Pine Log Cemetery|AR,Craighead,35.931,-90.605,g;GA,Bartow,34.348,-84.726,g;GA,Paulding,33.815,-84.904,g;MO,Ste. Genevieve,37.758,-90.182,g
+Pine Log Church|AR,Craighead,35.934,-90.606,c;AR,Logan,35.120,-94.113,c;GA,Paulding,33.815,-84.903,c;MO,Ste. Genevieve,37.758,-90.183,c
+Pine Log Community House|SC,Aiken,33.501,-81.818,
+Pine Log Community Volunteer Fire and Rescue|FL,Holmes,30.901,-85.956,
+Pine Log Elementary School|GA,Bartow,34.341,-84.749,s
+Pine Log Hole|MO,Oregon,36.590,-91.298,l
+Pine Log Island|FL,Dixie,29.643,-83.408,i
+Pine Log Lake|FL,Washington,30.559,-85.639,l;TX,Cherokee,31.733,-94.969,l
+Pine Log Mountain|GA,Cherokee,34.321,-84.641,m
+Pine Log Mountain Wildlife Management Area|GA,Bartow,34.292,-84.671,p
+Pine Log Park|GA,Rockdale,33.662,-83.998,p
+Pine Log Pond|FL,Jackson,30.894,-85.341,q
+Pine Log State Forest|FL,Bay,30.405,-85.861,o
+Pine Log Swamp|FL,Dixie,29.653,-83.373,q;FL,Washington,30.545,-85.654,q;NC,Columbus,34.328,-78.729,q
+Pine Log Tank|AZ,Greenlee,33.365,-109.258,l
+Pine Log Tributary Structure Number 21 Dam|GA,Bartow,34.343,-84.777,d
+Pine Log Tributary Structure Number 25 Dam|GA,Bartow,34.328,-84.675,d
+Pine Log Tributary Structure Number 66 Dam|GA,Bartow,34.308,-84.725,d
+Pine Log United Methodist Church|GA,Bartow,34.349,-84.725,c
+Pine Logging Camp|CA,Fresno,37.064,-119.164,
+Pine Loop Trail|OH,Preble,39.588,-84.749,t
+Pine Low Gap|WV,Ritchie,39.100,-80.968,w
+Pine Low Gap Church|WV,Ritchie,39.101,-80.956,c
+Pinel Clinic Hospital|MD,Howard,39.256,-76.795,h
+Pinelake Church|MS,Rankin,32.375,-90.026,c
+Pinelake Office Park|FL,Hillsborough,27.933,-82.291,
+Pinelake School|WI,Oneida,45.714,-89.382,sx
+Pineland Cemetery|FL,Madison,30.428,-83.430,g;ME,Cumberland,43.907,-70.251,g;TX,Sabine,31.256,-93.978,g
+Pineland Christian Academy|GA,Chatham,32.048,-81.185,s
+Pineland Church|FL,Madison,30.440,-83.376,c;GA,Chatham,32.047,-81.185,c;NC,Onslow,34.707,-77.554,c
+Pineland City Hall|TX,Sabine,31.249,-93.974,
+Pineland Country Club|SC,Marion,34.244,-79.181,
+Pineland Drive Park|GA,Decatur,30.891,-84.552,p
+Pineland Ferry|TN,Meigs,35.459,-84.904,x
+Pineland Hospital and Training Center|ME,Cumberland,43.903,-70.257,h
+Pineland Independent Church|GA,Chatham,32.047,-81.184,c
+Pineland Lake|TX,Smith,32.423,-95.131,l
+Pineland Lake Dam|TX,Smith,32.420,-95.132,d
+Pineland Learning Center Elementary School|NJ,Cumberland,39.435,-75.126,s
+Pineland Learning Center Middle School|NJ,Cumberland,39.436,-75.122,s
+Pineland Mall Shopping Center|SC,Beaufort,32.207,-80.703,
+Pineland Memorial Park|AL,Bibb,32.942,-87.089,g
+Pineland Municipal Airport|TX,Sabine,31.232,-93.982,a
+Pineland Park|PA,Berks,40.292,-75.815,p
+Pineland Plantation|GA,Lee,31.767,-84.248,
+Pineland Plantation Golf Club|SC,Sumter,33.910,-80.097,
+Pineland Police Department|TX,Sabine,31.249,-93.974,
+Pineland School|CA,Shasta,40.886,-121.909,s;GA,Colquitt,31.134,-83.776,s;SC,Horry,34.221,-79.102,s;WI,Clark,44.988,-90.699,sx
+Pineland Volunteer Fire Department|TX,Sabine,31.249,-93.973,
+Pinelands Christian School|FL,Miami-Dade,25.650,-80.326,s
+Pinelands Church|FL,Miami-Dade,25.579,-80.356,c
+Pinelands Regional High School|NJ,Ocean,39.611,-74.359,s
+Pinelands Regional Junior High School|NJ,Ocean,39.614,-74.360,s
+Pinelands Trail|FL,Miami-Dade,25.425,-80.680,t
+Pinelawn Cemetery|NC,Lenoir,35.263,-77.653,g;NY,Suffolk,40.746,-73.407,g;NY,Suffolk,40.763,-73.402,g
+Pinelawn Farm|WI,Grant,42.675,-90.486,
+Pinelawn Gardens Perpetual Care Cemetery|AL,Shelby,33.171,-86.605,g
+Pinelawn Memorial|FL,Miami-Dade,25.627,-80.365,g
+Pinelawn Memorial Park|GA,Bulloch,32.449,-81.819,p;WI,Milwaukee,43.094,-88.045,g
+Pinelawn Memorial Park and Garden Mausoleums|NY,Suffolk,40.747,-73.398,g
+Pinelawn Station|NY,Suffolk,40.745,-73.400,
+Pineleaf Church|MS,Copiah,31.768,-90.507,c
+Pineleaf Mine|CA,Plumas,39.977,-121.049,n
+Pinelevel|NC,Brunswick,34.127,-77.981,
+Pineline Farms|IL,Woodford,40.759,-89.182,
+Pinellas Army Air Field|FL,Pinellas,27.909,-82.689,x
+Pinellas Central Elementary School|FL,Pinellas,27.867,-82.711,s
+Pinellas County Criminal Administration|FL,Pinellas,27.902,-82.703,
+Pinellas County Government Facilities|FL,Pinellas,27.773,-82.640,
+Pinellas County Hospital|FL,Pinellas,27.894,-82.789,h
+Pinellas County Independent Private School|FL,Pinellas,27.860,-82.704,s
+Pinellas County Jail|FL,Pinellas,27.902,-82.705,
+Pinellas County Jewish Day School|FL,Pinellas,27.802,-82.714,s
+Pinellas County Mosquito Control Heliport|FL,Pinellas,27.876,-82.689,a
+Pinellas County Police Screening Services|FL,Pinellas,27.739,-82.678,
+Pinellas County Schools Police Department|FL,Pinellas,27.874,-82.744,
+Pinellas County Sheriff's Office|FL,Pinellas,27.894,-82.789,;FL,Pinellas,27.902,-82.703,;FL,Pinellas,27.905,-82.699,
+Pinellas County Sheriff's Office North District Station|FL,Pinellas,28.012,-82.784,
+Pinellas County Sherriffs Building Heliport|FL,Pinellas,27.892,-82.789,a
+Pinellas County State Aquatic Preserve|FL,Pinellas,27.792,-82.833,p
+Pinellas General Hospital|FL,Pinellas,27.891,-82.786,h
+Pinellas Juvenile Detention Center School|FL,Pinellas,27.900,-82.705,s
+Pinellas Marine Institute|FL,Pinellas,27.767,-82.740,s
+Pinellas National Wildlife Refuge|FL,Pinellas,27.667,-82.691,p
+Pinellas Park|FL,Pinellas,27.934,-82.808,p
+Pinellas Park Elementary School|FL,Pinellas,27.840,-82.705,s
+Pinellas Park Fire Department Station 21|FL,Pinellas,27.880,-82.675,
+Pinellas Park Fire Department Station 33|FL,Pinellas,27.846,-82.702,
+Pinellas Park Fire Department Station 34|FL,Pinellas,27.858,-82.728,
+Pinellas Park Fire Department Station 35|FL,Pinellas,27.875,-82.693,
+Pinellas Park High School|FL,Pinellas,27.881,-82.724,s
+Pinellas Park Middle School|FL,Pinellas,27.835,-82.735,s
+Pinellas Park Police Department|FL,Pinellas,27.842,-82.715,
+Pinellas Peninsula|FL,Pinellas,27.724,-82.661,
+Pinellas Preparatory Academy|FL,Pinellas,27.917,-82.793,s
+Pinellas Shopping Center|FL,Pinellas,27.916,-82.798,
+Pinellas Square|FL,Pinellas,27.838,-82.686,
+Pinellas Suncoast Fire and Rescue Station 26|FL,Pinellas,27.848,-82.843,
+Pinellas Suncoast Fire and Rescue Station 27|FL,Pinellas,27.881,-82.850,
+Pinellas Suncoast Fire and Rescue Station 28|FL,Pinellas,27.859,-82.825,
+Pinellas Technical Education Center - Saint Petersburg Campus|FL,Pinellas,27.761,-82.682,s
+Pinellas Vocational Technical Institute|FL,Pinellas,27.912,-82.719,s
+Pinello Elementary School|CO,El Paso,38.768,-104.756,s
+Pineloch Elementary School|FL,Orange,28.510,-81.394,s
+Pineloch School|FL,Orange,28.510,-81.394,s
+Pinelog Ferry|FL,Franklin,29.926,-84.624,

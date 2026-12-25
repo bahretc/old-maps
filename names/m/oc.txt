@@ -1,0 +1,942 @@
+O C Bailey Dormitory|AR,Clark,34.125,-93.050,
+O C Brown County Park|OR,Douglas,43.205,-123.232,p
+O C Fisher Dam|TX,Tom Green,31.484,-100.482,d
+O C Fisher Federal Building|TX,Tom Green,31.462,-100.435,
+O C Fisher Lake|TX,Tom Green,31.496,-100.514,l
+O C Group Mine|CO,Gunnison,38.560,-106.630,n
+O C Johnson Elementary School|AZ,Yuma,32.705,-114.634,s
+O Canaan Church|AL,Colbert,34.753,-88.064,c
+O Conner Airstrip|MI,Chippewa,46.370,-85.048,ax
+O Connor|MT,Meagher,46.472,-111.060,
+O Connor Dam Number 1|NE,Dawson,40.948,-99.729,d
+O Connor Dam Number 2|NE,Dawson,40.953,-99.717,d
+O Connor Reservoir Number 1|NE,Dawson,40.948,-99.729,l
+O Connor Reservoir Number 2|NE,Dawson,40.952,-99.719,l
+O Counting Dam|SD,Dewey,45.080,-101.400,d
+O and C Froholm Ranch|ND,McKenzie,48.053,-102.820,
+O and C Junction|NC,Durham,36.006,-78.842,
+O'Callaghan Park|NV,Clark,36.011,-114.980,p
+O'Callaghans Island|ID,Boundary,48.697,-116.309,i
+O'Connel Mine|NV,Elko,41.815,-114.534,n
+O'Connell Brothers Airport|CA,Imperial,32.962,-115.546,ax
+O'Connell College Preparatory School|TX,Galveston,29.297,-94.791,s
+O'Connell Dam|MO,Vernon,37.837,-94.445,d
+O'Connell Hall|CO,Denver,39.790,-105.032,;CT,Hartford,41.798,-72.714,;MT,Lewis and Clark,46.600,-112.040,
+O'Connell House|MA,Middlesex,42.334,-71.175,
+O'Connell Lake|CO,Archuleta,37.393,-107.196,l;MO,Vernon,37.837,-94.445,l;ND,Benson,48.182,-99.267,l
+O'Connell Middle School|CO,Jefferson,39.695,-105.079,s
+O'Connell Park|MA,Essex,42.700,-71.151,p;MA,Middlesex,42.419,-71.081,p
+O'Connell Pond|OK,Comanche,34.760,-98.308,l
+O'Connell Ranch|SD,Pennington,44.308,-102.027,
+O'Connell School|WI,Vernon,43.698,-90.652,sx
+O'Connell School at Sarah Fisher|MI,Oakland,42.500,-83.319,s
+O'Connell Tank|AZ,Coconino,36.006,-112.246,l
+O'Connell Unit Good Samaritan Hospital|OH,Hamilton,39.135,-84.520,h
+O'Conner|OK,Woods,36.560,-98.936,
+O'Conner Clinic|TX,Frio,28.891,-99.094,h
+O'Conner Elementary School|AZ,Maricopa,33.431,-111.726,s
+O'Conner Grove AME Zion Church Cemetery|NC,Gaston,35.255,-81.043,g
+O'Conner Homestead|OR,Harney,42.035,-118.690,
+O'Conner Hospital Library|CA,Santa Clara,37.328,-121.939,
+O'Conner Lake|MN,Cass,46.921,-94.028,l;WA,Skamania,46.352,-122.154,l
+O'Conner Meadow|OR,Klamath,43.147,-121.529,q
+O'Conner Mine|UT,Carbon,39.649,-111.186,n
+O'Conner Orchard|CA,Mendocino,39.621,-123.668,
+O'Conner Pond|MO,Marion,39.738,-91.468,l
+O'Conner Ranch|WY,Johnson,43.538,-106.466,;WY,Laramie,41.147,-105.001,
+O'Conner Reservoir|PA,Lackawanna,41.453,-75.545,l
+O'Conners Grove Church|NC,Gaston,35.254,-81.044,c
+O'Connor Building|MA,Middlesex,42.381,-71.118,
+O'Connor Cemetery|ME,York,43.236,-70.651,g;TN,White,36.015,-85.511,g;TX,Refugio,28.522,-97.073,g
+O'Connor Church|TN,White,36.015,-85.511,c
+O'Connor Complex|NY,Monroe,43.101,-77.519,
+O'Connor Field|IL,Winnebago,42.369,-89.353,a
+O'Connor Hall|CA,Santa Clara,37.350,-121.942,;NJ,Morris,40.781,-74.436,;NY,Delaware,42.273,-74.925,;NY,Suffolk,40.776,-73.025,
+O'Connor Hospital|CA,Santa Clara,37.328,-121.938,h;NY,Delaware,42.268,-74.916,h
+O'Connor House Museum Complex|NE,Dakota,42.295,-96.489,
+O'Connor Lake|MI,Ogemaw,44.398,-83.989,l
+O'Connor Lakes|CA,Sutter,38.998,-121.592,l
+O'Connor Landing Strip|MO,Clinton,39.535,-94.445,ax
+O'Connor Park|TX,Ector,31.835,-102.356,p
+O'Connor Ranch|CA,Santa Clara,37.114,-121.317,;MT,Garfield,47.183,-107.767,
+O'Connor Reservoir|OR,Klamath,42.297,-121.232,l
+O'Connor Residence Hall|NY,Broome,42.088,-75.965,
+O'Connor School|CA,San Mateo,37.460,-122.149,sx;IA,Wapello,40.971,-92.353,s;MT,Wibaux,47.064,-104.285,sx
+O'Connor Sports Center|OH,Hamilton,39.149,-84.477,
+O'Connor Trail|PA,Tioga,41.685,-77.503,t
+O'Connor-Proctor Building|TX,Victoria,28.809,-97.005,
+O'Connors Puddle Dam|OR,Klamath,42.550,-121.098,d
+O'Connors Puddle Reservoir|OR,Klamath,42.550,-121.095,l
+O'connell Island|IA,Des Moines,40.844,-91.089,i
+O-co-nee Lake|NY,Suffolk,40.718,-73.258,l
+O.C. Mine Number Two|CO,Gunnison,38.931,-107.470,n
+OC&E Woods Line State Trail|OR,Klamath,42.225,-121.782,t
+Ocains Pond|SC,Orangeburg,33.543,-80.863,l
+Ocal Church|NC,Wilson,35.704,-77.826,c
+Ocala|MS,Tippah,34.858,-88.860,x
+Ocala Amtrak Station|FL,Marion,29.192,-82.136,
+Ocala Baptist Temple|FL,Marion,29.231,-82.151,c
+Ocala Bible Chapel|FL,Marion,29.189,-82.131,c
+Ocala Bible College|FL,Marion,29.189,-82.130,s
+Ocala Christian Academy|FL,Marion,29.170,-82.087,s
+Ocala Church of God|FL,Marion,29.229,-82.148,c
+Ocala City Hall|FL,Marion,29.185,-82.134,
+Ocala Fire and Rescue Headquarters Station 1|FL,Marion,29.189,-82.133,
+Ocala Fire and Rescue Station 2|FL,Marion,29.162,-82.084,
+Ocala Fire and Rescue Station 3|FL,Marion,29.179,-82.152,
+Ocala Fire and Rescue Station 4|FL,Marion,29.168,-82.178,
+Ocala Fire and Rescue Station 5|FL,Marion,29.211,-82.104,
+Ocala Fire and Rescue Station 6|FL,Marion,29.135,-82.204,
+Ocala Golf Club|FL,Collier,25.999,-81.688,
+Ocala Grace Brethren Church|FL,Marion,29.193,-82.045,c
+Ocala Heliport|FL,Marion,29.171,-82.150,a
+Ocala Highlands School|FL,Marion,29.181,-82.086,s
+Ocala International Airport-Jim Taylor Field|FL,Marion,29.174,-82.221,a
+Ocala Junior Academy|FL,Marion,29.210,-82.117,s
+Ocala Korean Baptist Church|FL,Marion,29.109,-82.186,c
+Ocala Middle School|CA,Santa Clara,37.313,-121.785,s
+Ocala National Forest|FL,Marion,29.207,-81.740,o
+Ocala National Recreation Trail|FL,Putnam,29.246,-81.685,t
+Ocala Palms Fire / Rescue|FL,Marion,29.213,-82.206,
+Ocala Palms Golf and Country Club|FL,Collier,26.096,-81.700,
+Ocala Pentecostal Church of God in Christ|FL,Marion,29.186,-82.344,c
+Ocala Police Department|FL,Marion,29.202,-82.092,
+Ocala Police Department East District|FL,Marion,29.186,-82.118,
+Ocala Police Department Headquarters|FL,Marion,29.183,-82.142,
+Ocala Police Department West District|FL,Marion,29.186,-82.165,
+Ocala Pond|FL,Marion,29.131,-81.665,l
+Ocala Regional Medical Center|FL,Marion,29.175,-82.136,h
+Ocala Sand Pine Seed Orchard|FL,Marion,29.401,-81.805,
+Ocala School|GA,Jefferson,33.140,-82.355,sx
+Ocala Seventh Day Adventist Church|FL,Marion,29.191,-82.078,c
+Ocala Sewage Disposal Plant|FL,Marion,29.163,-82.077,;FL,Marion,29.200,-82.141,
+Ocala Shopping Center|FL,Marion,29.191,-82.099,
+Ocala Speedway|FL,Marion,29.283,-82.186,
+Ocala Springs Baptist Church|FL,Marion,29.239,-82.087,c
+Ocala Springs Elementary School|FL,Marion,29.247,-82.081,s
+Ocala Union Station|FL,Marion,29.193,-82.135,
+Ocala Water Reclamation Facility 2|FL,Marion,29.164,-82.078,
+Ocala West Shopping Center|FL,Marion,29.209,-82.131,
+Ocala West United Methodist Church|FL,Marion,29.070,-82.274,c
+Ocala Wildlife Management Area|FL,Marion,29.167,-81.791,p
+Ocala Word of Faith Church|FL,Marion,29.170,-82.199,c
+Ocala Word of Faith School|FL,Marion,29.171,-82.199,s
+Ocala Worship Center|FL,Marion,29.169,-82.138,c
+Ocala-Marion County Veterans Memorial Park|FL,Marion,29.187,-82.102,p
+Ocasek Natatorium|OH,Summit,41.075,-81.508,
+Ocate - Ojo Feliz Volunteer Fire Department|NM,Mora,36.175,-105.048,
+Ocate Catholic Cemetery|NM,Mora,36.173,-105.057,g
+Ocate Mission|NM,Mora,36.189,-105.061,c
+Ocate Peak|NM,Mora,36.166,-105.038,m
+Occanum Community Church|NY,Broome,42.098,-75.706,c
+Occident Elevator|MT,Big Horn,45.732,-107.612,x;MT,Fallon,46.585,-104.084,x;MT,McCone,47.301,-105.765,x;MT,Richland,47.694,-104.779,x;MT,Richland,47.711,-104.145,x;MT,Roosevelt,48.148,-104.919,x;MT,Valley,48.134,-106.357,x;MT,Wibaux,46.657,-104.074,x;MT,Wibaux,46.947,-104.107,x
+Occident Elevator Company Elevator|MT,Richland,47.681,-104.622,x
+Occident Mine|AZ,Mohave,35.727,-114.384,n
+Occidental Branch Sonoma County Library|CA,Sonoma,38.406,-122.947,
+Occidental College|CA,Los Angeles,34.127,-118.211,s
+Occidental Community Church|CA,Sonoma,38.407,-122.947,c
+Occidental Fire Department|CA,Sonoma,38.409,-122.948,
+Occidental Hotel|CA,Mono,38.212,-119.012,x
+Occidental Insurance Company Building|NM,Bernalillo,35.001,-106.626,
+Occidental Lode Mine|SD,Custer,43.767,-103.728,n
+Occidental Mill|NV,Storey,39.282,-119.630,x
+Occidental Mine|CA,Imperial,32.847,-114.776,n;CA,Placer,39.088,-120.829,n;CO,Boulder,40.073,-105.507,n;CO,Huerfano,37.540,-105.117,n;CO,Montrose,38.237,-108.773,n;MT,Madison,45.522,-112.044,n;MT,Madison,45.523,-112.046,n;NM,Hidalgo,31.753,-108.219,n;NV,Clark,35.710,-114.862,n;NV,Lander,39.508,-117.003,n
+Occidental Mines|NM,Hidalgo,31.753,-108.216,n
+Occidental Peak|CA,Los Angeles,34.235,-118.084,m
+Occidental Petroleum Heliport|CA,Los Angeles,34.059,-118.445,a
+Occidental Railroad Station|FL,Hamilton,30.399,-82.819,
+Occidental Ranch|CA,Humboldt,40.603,-124.312,
+Occidental School|CA,Merced,37.232,-121.067,sx;CA,Sonoma,38.426,-122.930,s
+Occidental Shaft|NV,Storey,39.287,-119.632,n
+Occidental Tunnel Mine|CO,San Juan,37.868,-107.549,n
+Occidental United Presbyterian Church|CA,Los Angeles,34.124,-118.221,c
+Occidental Wildlife Management Area|FL,Hamilton,30.448,-82.760,p
+Occohannock Elementary School|VA,Northampton,37.521,-75.816,s
+Occohannock Neck|VA,Northampton,37.519,-75.930,
+Occom Pond|NH,Grafton,43.711,-72.288,l
+Occom Ski and Skate Center|NH,Grafton,43.712,-72.286,
+Occoneechee Harbor|VA,Mecklenburg,36.638,-78.538,b
+Occoneechee Island|VA,Halifax,36.648,-78.584,ix
+Occoneechee Lake|NC,Rutherford,35.408,-82.203,l
+Occoneechee Lake Dam|NC,Rutherford,35.410,-82.200,d
+Occoneechee Mountain|NC,Orange,36.062,-79.122,m
+Occoneechee Scout Reservation|NC,Moore,35.348,-79.567,
+Occoneechee State Park|VA,Mecklenburg,36.628,-78.528,p
+Occooch Pond|MA,Dukes,41.335,-70.820,l
+Occoquan - Woodbridge - Lorton Volunteer Fire Department Station 12|VA,Prince William,38.636,-77.276,
+Occoquan - Woodbridge - Lorton Volunteer Fire Department Station 14|VA,Prince William,38.688,-77.314,
+Occoquan - Woodbridge - Lorton Volunteer Fire Department Station 2|VA,Prince William,38.663,-77.256,
+Occoquan Bay|VA,Fairfax,38.618,-77.227,b
+Occoquan Bay National Wildlife Refuge|VA,Prince William,38.644,-77.236,p
+Occoquan Church|VA,Fairfax,38.677,-77.229,cx
+Occoquan Dam|VA,Prince William,38.694,-77.277,d
+Occoquan Elementary School|VA,Prince William,38.672,-77.260,s
+Occoquan Historic District|VA,Prince William,38.684,-77.261,p
+Occoquan Main Dam|VA,Prince William,38.694,-77.277,d
+Occoquan Police Department|VA,Prince William,38.684,-77.261,
+Occoquan Pumping Dam|VA,Fairfax,38.690,-77.269,d
+Occoquan Reservoir|VA,Prince William,38.720,-77.338,l
+Occoquan Station|VA,Prince William,38.659,-77.249,x
+Occum Dam|CT,New London,41.597,-72.050,d
+Occum Playground|CT,New London,41.592,-72.050,p
+Occum Reservoir|CT,New London,41.597,-72.050,l
+Occum Volunteer Fire Department|CT,New London,41.593,-72.049,
+Occupational Education Center North|GA,DeKalb,33.942,-84.305,s
+Occupessatuxet Cove|RI,Kent,41.736,-71.385,b
+Occupy Church Number 1|LA,Rapides,30.974,-92.821,c
+Occupy Church Number 2|LA,Vernon,30.943,-92.850,c
+Occupy Number One Cemetery|LA,Rapides,30.973,-92.819,g
+Occupy School|LA,Rapides,30.965,-92.798,sx
+Ocean Academy Day School|NJ,Ocean,39.926,-74.173,s
+Ocean Academy School|NJ,Cape May,39.101,-74.798,s
+Ocean Acres Elementary School|NJ,Ocean,39.742,-74.281,s
+Ocean Acres Golf Course|NJ,Ocean,39.732,-74.270,
+Ocean Ambulatory Surgery Center|SC,Horry,33.756,-78.817,h
+Ocean Avenue Baptist Church|NJ,Hudson,40.711,-74.075,c
+Ocean Avenue Elementary School|NJ,Monmouth,40.436,-74.117,s
+Ocean Avenue Jewish Center|NY,Kings,40.598,-73.951,c
+Ocean Avenue Park|CA,Ventura,34.275,-119.278,p
+Ocean Avenue Presbyterian Church|CA,San Francisco,37.724,-122.436,c
+Ocean Avenue School|ME,Cumberland,43.677,-70.284,s;NY,Suffolk,40.906,-73.341,s
+Ocean Bay|FL,Baker,30.393,-82.358,q;SC,Horry,33.732,-78.993,q
+Ocean Bay Elementary School|SC,Horry,33.769,-78.865,s
+Ocean Bay Middle School|SC,Horry,33.767,-78.868,s
+Ocean Bay Park Fire District|NY,Suffolk,40.650,-73.141,
+Ocean Beach|CA,San Francisco,37.759,-122.511,e;CT,New London,41.308,-72.099,e
+Ocean Beach Branch San Diego Public Library|CA,San Diego,32.746,-117.247,
+Ocean Beach Christian Fellowship Church|WA,Pacific,46.351,-124.053,c
+Ocean Beach City Beach|CA,San Diego,32.740,-117.255,e
+Ocean Beach Community Park|CA,San Diego,32.744,-117.246,p
+Ocean Beach Elementary School|CA,San Diego,32.744,-117.254,s
+Ocean Beach Fire Department|NY,Suffolk,40.647,-73.156,
+Ocean Beach Fishing Pier|CA,San Diego,32.749,-117.256,
+Ocean Beach Hospital|WA,Pacific,46.312,-124.043,h
+Ocean Beach Hospital Heliport|WA,Pacific,46.312,-124.043,a
+Ocean Beach Lutheran Chapel|CA,San Diego,32.747,-117.243,c
+Ocean Beach Park|CA,San Diego,32.752,-117.252,p;CA,Santa Barbara,34.690,-120.602,p;CT,New London,41.311,-72.100,p
+Ocean Beach Recreation Center|CA,San Diego,32.744,-117.246,p
+Ocean Beach Recreation Site|OR,Lane,44.188,-124.114,
+Ocean Breeze Park|NY,Richmond,40.589,-74.081,p
+Ocean Breeze Plaza|FL,Martin,27.225,-80.214,
+Ocean Center|FL,Volusia,29.229,-81.011,
+Ocean Center Vocational School|NJ,Ocean,39.796,-74.247,s
+Ocean City - Wright Fire District Station 1|FL,Okaloosa,30.449,-86.614,
+Ocean City - Wright Fire District Station 2|FL,Okaloosa,30.447,-86.579,
+Ocean City - Wright Fire District Station 3|FL,Okaloosa,30.429,-86.637,
+Ocean City Baptist Church|MD,Worcester,38.332,-75.087,c
+Ocean City Branch Library|MD,Worcester,38.345,-75.080,
+Ocean City Christian School|MD,Worcester,38.338,-75.112,s
+Ocean City City Hall|MD,Worcester,38.335,-75.085,
+Ocean City District Courthouse|MD,Worcester,38.388,-75.067,
+Ocean City Elementary School|FL,Okaloosa,30.445,-86.610,s;MD,Worcester,38.347,-75.108,s
+Ocean City Fire Marshal's Office|MD,Worcester,38.335,-75.085,
+Ocean City Fire and Rescue Services Department Headquarters|NJ,Cape May,39.283,-74.572,
+Ocean City Fire and Rescue Services Department Station 2|NJ,Cape May,39.257,-74.605,
+Ocean City Fire and Rescue Services Department Station 3|NJ,Cape May,39.238,-74.626,
+Ocean City Golf and Yacht Club|MD,Worcester,38.252,-75.181,
+Ocean City High School|NJ,Cape May,39.280,-74.568,s
+Ocean City Inlet|MD,Worcester,38.325,-75.090,b
+Ocean City Municipal Airport|MD,Worcester,38.311,-75.120,a;NJ,Cape May,39.263,-74.607,a
+Ocean City Police Department|MD,Worcester,38.388,-75.067,;NJ,Cape May,39.279,-74.575,
+Ocean City Police Department Boardwalk Substation|MD,Worcester,38.328,-75.087,
+Ocean City Square Shopping Center|MD,Worcester,38.424,-75.058,
+Ocean City State Park|WA,Grays Harbor,47.033,-124.164,p
+Ocean City State School|MD,Worcester,38.335,-75.085,sx
+Ocean City Volunteer Fire Company Station 2|MD,Worcester,38.330,-75.087,
+Ocean City Volunteer Fire Company Station 3|MD,Worcester,38.345,-75.081,;MD,Worcester,38.395,-75.064,
+Ocean City Volunteer Fire Company Station 4|MD,Worcester,38.435,-75.055,
+Ocean City Volunteer Fire Company Station 5|MD,Worcester,38.345,-75.116,
+Ocean City Wastewater Treatment Plant|MD,Worcester,38.387,-75.069,
+Ocean County Airport|NJ,Ocean,39.927,-74.293,a
+Ocean County College|NJ,Ocean,40.008,-74.166,s
+Ocean County Courthouse|NJ,Ocean,39.953,-74.194,
+Ocean County Fire and First Aid Training Center|NJ,Ocean,39.798,-74.206,
+Ocean County Golf Course at Atlantis|NJ,Ocean,39.577,-74.356,
+Ocean County Golf Course at Forge Pond|NJ,Ocean,40.070,-74.143,
+Ocean County Jail|NJ,Ocean,39.954,-74.194,
+Ocean County Juvenile Detention Center|NJ,Ocean,40.006,-74.224,
+Ocean County Library|NJ,Ocean,39.953,-74.195,
+Ocean County Mall Shopping Center|NJ,Ocean,39.981,-74.178,
+Ocean County Memorial Park|NJ,Ocean,39.795,-74.228,g;NJ,Ocean,40.027,-74.180,g
+Ocean County Park|NJ,Ocean,40.095,-74.183,p
+Ocean County Police Academy|NJ,Ocean,40.090,-74.189,
+Ocean County Sheriff's Office|NJ,Ocean,39.953,-74.194,
+Ocean County Vocational Technical School Jackson Center|NJ,Ocean,40.059,-74.355,s
+Ocean County Vocational Technical School Marine Academy of Technology|NJ,Ocean,39.711,-74.257,s
+Ocean County Vocational Technical School Navy Lakehurst Center|NJ,Ocean,40.029,-74.314,s
+Ocean Course Golf Course|SC,Charleston,32.612,-80.022,
+Ocean Cove|CA,Sonoma,38.555,-123.304,b
+Ocean Crest Elementary School|OR,Coos,43.114,-124.417,s
+Ocean Day School|NJ,Ocean,40.094,-74.225,s
+Ocean District School|CA,Sonoma,38.432,-123.084,sx
+Ocean Downs Raceway|MD,Worcester,38.352,-75.161,
+Ocean Drive Church|SC,Horry,33.818,-78.680,c
+Ocean Drive Historic District|RI,Newport,41.455,-71.335,p
+Ocean Drive State Park|RI,Newport,41.453,-71.354,p
+Ocean Dunes Golf Links|OR,Lane,43.996,-124.089,
+Ocean Dunes High School|OR,Lane,43.954,-124.111,s
+Ocean Early Childhood Center Elementary School|NJ,Ocean,40.068,-74.127,s
+Ocean East Mall|FL,Martin,27.137,-80.181,
+Ocean Fire Company 1 Station 42|NJ,Ocean,40.092,-74.046,
+Ocean Forest Golf Club|GA,Glynn,31.212,-81.322,
+Ocean Front Auditorium|FL,Miami-Dade,25.780,-80.131,
+Ocean Gate Borough Police Department|NJ,Ocean,39.924,-74.140,
+Ocean Gate Elementary School|NJ,Ocean,39.924,-74.143,s
+Ocean Gate First Aid Squad|NJ,Ocean,39.925,-74.138,
+Ocean Gate Southern Baptist Church|CA,Los Angeles,33.910,-118.367,c
+Ocean Gate Volunteer Fire Company 1 Station 37|NJ,Ocean,39.924,-74.139,
+Ocean Grove Auditorium|NJ,Monmouth,40.214,-74.006,
+Ocean Grove Cemetery|SC,Charleston,32.785,-79.869,g
+Ocean Grove Charter School|CA,Santa Cruz,37.168,-122.135,s
+Ocean Grove Church|SC,Aiken,33.621,-81.599,c;SC,Charleston,33.001,-79.643,c
+Ocean Grove Fire Department|NJ,Monmouth,40.212,-74.006,
+Ocean Grove Fire District Eagle Hook and Ladder Company|NJ,Monmouth,40.213,-74.012,
+Ocean Grove First Aid Squad|NJ,Monmouth,40.212,-74.006,
+Ocean Grove School|SC,Aiken,33.571,-81.643,sx;SC,Aiken,33.620,-81.598,sx
+Ocean Hall|MD,St. Mary's,38.288,-76.801,
+Ocean Hammock Golf Club|FL,Collier,26.125,-81.758,
+Ocean Harbor|ME,Lincoln,43.824,-69.583,b
+Ocean Harbour Golf Links|NC,Brunswick,33.873,-78.563,
+Ocean Heights Church|NJ,Atlantic,39.397,-74.647,c
+Ocean Heights Station|NJ,Atlantic,39.329,-74.587,
+Ocean Hill Cemetery|ME,Lincoln,43.904,-69.481,g
+Ocean Hill Playground|NY,Kings,40.674,-73.912,p
+Ocean Hills Country Club|CA,San Diego,33.162,-117.258,
+Ocean Hole|FL,Madison,30.540,-83.471,q
+Ocean Home Farm|OR,Clatsop,46.047,-123.905,
+Ocean House|CA,Humboldt,40.431,-124.399,
+Ocean House Beach|RI,Washington,41.307,-71.856,e
+Ocean Isle Beach|NC,Brunswick,33.886,-78.437,e
+Ocean Isle Beach Fire Department|NC,Brunswick,33.900,-78.440,
+Ocean Isle Beach Police Department|NC,Brunswick,33.889,-78.438,
+Ocean Knoll Elementary School|CA,San Diego,33.041,-117.271,s
+Ocean Knoll Park|CA,Orange,33.466,-117.693,p
+Ocean Lake|CA,Marin,37.962,-122.786,l;TX,Van Zandt,32.761,-95.770,l;WY,Fremont,43.185,-108.602,l
+Ocean Lake Habitat Number 5 Dam|WY,Fremont,43.193,-109.131,d
+Ocean Lake Habitat Reservoir Number 5|WY,Fremont,43.193,-109.131,l
+Ocean Lake Loop|CA,Marin,37.958,-122.782,t
+Ocean Lake Park|OR,Tillamook,45.597,-123.945,x
+Ocean Lakes Elementary School|VA,Virginia Beach (city),36.785,-75.991,s
+Ocean Lakes Family Campground|SC,Horry,33.622,-78.961,
+Ocean Lakes High School|VA,Virginia Beach (city),36.772,-75.981,s
+Ocean Mall|FL,Palm Beach,26.805,-80.058,
+Ocean Meadows Golf Course|CA,Santa Barbara,34.419,-119.878,
+Ocean Palm Golf Course|FL,Collier,26.252,-81.781,
+Ocean Park|CA,San Luis Obispo,35.155,-120.677,p
+Ocean Park Branch Santa Monica Public Library|CA,Los Angeles,34.003,-118.484,
+Ocean Park Child Care Center|CA,Los Angeles,34.005,-118.480,s
+Ocean Park Church|FL,Duval,30.273,-81.390,c
+Ocean Park Community Church|WA,Pacific,46.496,-124.050,c
+Ocean Park Elementary School|WA,Pacific,46.488,-124.050,s
+Ocean Park Health Center|CA,San Francisco,37.762,-122.483,h
+Ocean Park Lutheran Church|WA,Pacific,46.476,-124.043,c
+Ocean Park Memorial Library|ME,York,43.500,-70.386,
+Ocean Park Pier|CA,Los Angeles,33.994,-118.486,;CA,Los Angeles,33.996,-118.484,x
+Ocean Park Plaza Shopping Center|CA,Los Angeles,34.019,-118.456,
+Ocean Park Rescue Squad|VA,Virginia Beach (city),36.907,-76.103,
+Ocean Park Timberland Library|WA,Pacific,46.488,-124.052,
+Ocean Park United Methodist Church|CA,Los Angeles,34.002,-118.482,c;WA,Pacific,46.492,-124.053,c
+Ocean Pines Country Club|MD,Worcester,38.392,-75.150,
+Ocean Pines Police Department|MD,Worcester,38.399,-75.160,
+Ocean Pines Volunteer Fire Department - Station 1100|MD,Worcester,38.379,-75.160,
+Ocean Pines Volunteer Fire Department North Station|MD,Worcester,38.399,-75.158,
+Ocean Pines Yacht Club|MD,Worcester,38.387,-75.130,
+Ocean Plaza|FL,Palm Beach,26.519,-80.049,
+Ocean Plaza Mall Shopping Center|MD,Worcester,38.410,-75.059,
+Ocean Point|UT,Garfield,38.019,-110.094,m
+Ocean Point Chapel|ME,Lincoln,43.814,-69.599,c
+Ocean Pond|FL,Baker,30.227,-82.437,l;FL,Dixie,29.651,-83.063,l;GA,Camden,30.941,-81.597,l;GA,Chatham,31.788,-81.058,l;GA,Clay,31.694,-85.065,l;GA,Lowndes,30.670,-83.202,l;GA,Wilcox,31.860,-83.257,l
+Ocean Pond Campground|FL,Baker,30.240,-82.433,
+Ocean Queen Mine|CO,Clear Creek,39.742,-105.514,n
+Ocean Ranch|CA,Humboldt,40.692,-124.274,
+Ocean Reef Club|FL,Monroe,25.314,-80.286,
+Ocean Reef Club Airport|FL,Monroe,25.321,-80.279,a
+Ocean Reef Club Golf Course|FL,Collier,26.281,-81.733,
+Ocean Reef Club Marina|FL,Monroe,25.312,-80.279,u
+Ocean Reef Public Safety Department and Fire Station|FL,Monroe,25.318,-80.280,
+Ocean Residential Group Center|NJ,Ocean,39.841,-74.185,h
+Ocean Resorts Golf Club|MD,Worcester,38.372,-75.189,
+Ocean Ridge Airport|CA,Mendocino,38.802,-123.530,a
+Ocean Ridge Hammock Park|FL,Palm Beach,26.534,-80.047,p
+Ocean Ridge Police Department|FL,Palm Beach,26.529,-80.049,
+Ocean Ridge Public Safety Department|FL,Palm Beach,26.529,-80.049,
+Ocean Road Elementary School|NJ,Ocean,40.083,-74.062,s
+Ocean Road Historic District|RI,Washington,41.414,-71.455,p
+Ocean School|PA,Clearfield,40.849,-78.364,s
+Ocean Shore Elementary School|CA,San Mateo,37.650,-122.490,s
+Ocean Shore State Recreation Area|OR,,46.223,-124.009,p
+Ocean Shores Baptist Church|WA,Grays Harbor,47.004,-124.162,c
+Ocean Shores Convention Center|WA,Grays Harbor,47.008,-124.163,
+Ocean Shores Elementary School|WA,Grays Harbor,46.977,-124.154,s
+Ocean Shores Fire Department|WA,Grays Harbor,47.001,-124.161,
+Ocean Shores Fire and Rescue 74|WA,Grays Harbor,46.953,-124.159,
+Ocean Shores Golf Course|WA,Grays Harbor,46.994,-124.156,
+Ocean Shores High School|CA,San Diego,33.201,-117.330,s
+Ocean Shores Marina|WA,Grays Harbor,46.949,-124.130,
+Ocean Shores Municipal Airport|WA,Grays Harbor,47.001,-124.143,a
+Ocean Shores Police Department|WA,Grays Harbor,47.001,-124.161,
+Ocean Shores Public Library|WA,Grays Harbor,47.000,-124.161,
+Ocean Shores Sewage Treatment Plant|WA,Grays Harbor,46.932,-124.157,
+Ocean Shores United Methodist Church|WA,Grays Harbor,47.002,-124.161,c
+Ocean Spray Station|MA,Suffolk,42.383,-70.974,x
+Ocean Springs Airport|MS,Jackson,30.390,-88.754,a
+Ocean Springs Church of Christ|MS,Jackson,30.417,-88.827,c
+Ocean Springs City Hall|MS,Jackson,30.411,-88.827,
+Ocean Springs City Park|MS,Jackson,30.404,-88.803,p
+Ocean Springs Community Center|MS,Jackson,30.411,-88.827,
+Ocean Springs Fire Department Station 2|MS,Jackson,30.411,-88.789,
+Ocean Springs Fire Department Station 3|MS,Jackson,30.416,-88.822,
+Ocean Springs First Baptist Church|MS,Jackson,30.412,-88.827,c
+Ocean Springs High School|MS,Jackson,30.412,-88.809,s
+Ocean Springs Hospital|MS,Jackson,30.414,-88.781,h
+Ocean Springs Junior High School|MS,Jackson,30.413,-88.808,s
+Ocean Springs Nursing Center|MS,Jackson,30.415,-88.778,
+Ocean Springs Police Department|MS,Jackson,30.409,-88.765,
+Ocean Springs Presbyterian Church|MS,Jackson,30.408,-88.829,c
+Ocean Springs Public Library|MS,Jackson,30.411,-88.827,
+Ocean Star-Offshore Energy Center|TX,Galveston,29.299,-94.822,
+Ocean State Plaza Shopping Center|RI,Bristol,41.720,-71.271,
+Ocean Terrace Public Beach|FL,Miami-Dade,25.861,-80.119,e
+Ocean Tides School|RI,Providence,41.853,-71.399,s
+Ocean Township Elementary School|NJ,Monmouth,40.263,-74.029,s
+Ocean Township Fire District 1|NJ,Monmouth,40.268,-74.020,
+Ocean Township Fire District 1 Oakhurst Independent Fire Company 2|NJ,Monmouth,40.251,-74.052,
+Ocean Township High School|NJ,Monmouth,40.267,-74.031,s
+Ocean Township Industrial Park|NJ,Monmouth,40.238,-74.043,
+Ocean Township Intermediate School|NJ,Monmouth,40.261,-74.063,s
+Ocean Township Police Department|NJ,Monmouth,40.254,-74.013,;NJ,Ocean,39.791,-74.198,
+Ocean Trail|ME,Hancock,44.321,-68.188,t
+Ocean Trail Convalescent Center|NC,Brunswick,33.931,-78.020,
+Ocean View|CA,Glenn,39.663,-122.854,
+Ocean View Baptist Church|VA,Norfolk (city),36.949,-76.253,c
+Ocean View Beach|LA,Cameron,29.756,-93.605,
+Ocean View Branch Library|CA,San Francisco,37.713,-122.457,
+Ocean View Cemetery|ME,Knox,44.022,-69.130,g;ME,York,43.319,-70.579,g;NC,Carteret,34.715,-76.652,g;NY,Richmond,40.561,-74.138,g;OR,Clatsop,46.152,-123.937,g;OR,Curry,42.948,-124.371,g;WA,Clallam,48.131,-123.509,g
+Ocean View Christian Academy|VA,Norfolk (city),36.950,-76.253,s
+Ocean View Church|NC,Brunswick,33.898,-78.477,c;NC,Brunswick,33.943,-78.298,c;SC,Horry,33.745,-78.821,c
+Ocean View Community Center|VA,Norfolk (city),36.949,-76.246,
+Ocean View Convalescent Center|WA,Pacific,46.367,-124.056,
+Ocean View Elementary School|CA,Alameda,37.887,-122.301,s;CA,Los Angeles,33.960,-118.018,s;CA,San Luis Obispo,35.124,-120.599,s;VA,Norfolk (city),36.955,-76.260,s
+Ocean View Farms|CA,Sonoma,38.508,-122.846,
+Ocean View Golf Course|VA,Norfolk (city),36.946,-76.251,
+Ocean View High School|CA,Orange,33.714,-118.001,s
+Ocean View Hill|MA,Barnstable,42.074,-70.205,m
+Ocean View Jewish Center|NY,Kings,40.576,-73.963,c
+Ocean View Memorial Gardens|OR,Coos,43.387,-124.261,g
+Ocean View Mine|CA,San Luis Obispo,35.698,-121.094,n
+Ocean View Park|CA,San Francisco,37.716,-122.458,p
+Ocean View Park Campground|ME,Sagadahoc,43.741,-69.791,
+Ocean View Plaza Shopping Center|CA,Orange,33.459,-117.653,
+Ocean View Police Department|DE,Sussex,38.538,-75.106,
+Ocean View Presbyterian Cemetery|DE,Sussex,38.545,-75.090,g
+Ocean View Presbyterian Church|VA,Norfolk (city),36.944,-76.257,c
+Ocean View Recreation Center|CA,San Francisco,37.716,-122.458,p
+Ocean View School|CA,Los Angeles,33.867,-118.399,sx;CA,Orange,33.715,-117.990,s;CA,Sonoma,38.372,-123.048,sx;CA,Sonoma,38.397,-123.094,s;CA,Sonoma,38.397,-123.094,sx;CA,Ventura,34.161,-119.145,s
+Ocean View Shopping Center|VA,Norfolk (city),36.949,-76.244,
+Ocean View Summit|CA,Santa Cruz,37.191,-122.234,m
+Ocean View Trail|CA,Marin,37.903,-122.574,t;CA,Ventura,34.477,-119.394,t
+Ocean View Volunteer Fire Company|NJ,Cape May,39.179,-74.761,
+Ocean View Volunteer Fire Department|NJ,Cape May,39.179,-74.730,
+Ocean Wave Mine|CO,Clear Creek,39.687,-105.698,n;CO,Fremont,38.387,-105.150,n;CO,Ouray,37.988,-107.790,n
+Ocean Wave School|IL,Macon,39.683,-88.906,sx;MO,Ralls,39.656,-91.413,sx
+Ocean Wave and Antelope|NM,Sierra,33.166,-107.723,n
+Ocean Woods Memorial Park|SC,Horry,33.669,-78.915,g
+Oceana Center Cemetery|MI,Oceana,43.642,-86.278,g
+Oceana Christian School|MI,Oceana,43.704,-86.377,s
+Oceana Country Club|MI,Oceana,43.639,-86.365,
+Oceana County Airport|MI,Oceana,43.643,-86.327,a
+Oceana County Courthouse|MI,Oceana,43.701,-86.363,
+Oceana County Emergency Ambulance Services Station 2|MI,Oceana,43.611,-86.363,
+Oceana County Emergency Ambulance Services Station 3|MI,Oceana,43.784,-86.427,
+Oceana County Fairgrounds|MI,Oceana,43.689,-86.366,
+Oceana County Historical Park and Museum|MI,Oceana,43.682,-86.422,
+Oceana County Medical Care|MI,Oceana,43.702,-86.354,h
+Oceana County Sheriff's Office|MI,Oceana,43.701,-86.363,
+Oceana High School|CA,San Mateo,37.638,-122.488,s;MI,Oceana,43.508,-86.351,s;WV,Wyoming,37.687,-81.625,sx
+Oceana Intermediate School|MI,Oceana,43.692,-86.359,s
+Oceana Middle School|WV,Wyoming,37.687,-81.625,s
+Oceana Naval Air Station Fire Department|VA,Virginia Beach (city),36.815,-76.027,
+Oceana Naval Air Station/Apollo Soucek Field|VA,Virginia Beach (city),36.815,-76.033,a
+Oceana Pier|NC,Carteret,34.696,-76.727,
+Oceana Police Department|WV,Wyoming,37.692,-81.633,
+Oceana Public Library|WV,Wyoming,37.696,-81.635,
+Oceana Theatre|NY,Kings,40.579,-73.958,
+Oceana Volunteer Fire Department|WV,Wyoming,37.692,-81.634,
+Oceana West Industrial Park|VA,Virginia Beach (city),36.821,-76.065,
+Oceanair Elementary School|VA,Norfolk (city),36.942,-76.251,s
+Oceanarium Bar Harbor|ME,Hancock,44.424,-68.364,
+Oceanic Bridge|NJ,Monmouth,40.381,-74.014,r
+Oceanic Volunteer Hook and Ladder Company Number 1|NY,Richmond,40.593,-74.188,
+Oceanie Mine|CA,San Luis Obispo,35.586,-121.000,n
+Oceanlake|OR,Tillamook,45.595,-123.947,x
+Oceanlake Dam|OR,Lincoln,44.982,-123.943,d
+Oceanlake Elementary School|OR,Lincoln,44.981,-124.003,s
+Oceano Campground|CA,San Luis Obispo,35.109,-120.627,
+Oceano County Airport|CA,San Luis Obispo,35.104,-120.625,a
+Oceano Dunes State Vehicular Recreation Area|CA,San Luis Obispo,35.038,-120.622,p
+Oceano Elementary School|CA,San Luis Obispo,35.103,-120.612,s
+Oceano Memorial Park|CA,San Luis Obispo,35.106,-120.627,p
+Oceanographic Institute|MA,Barnstable,41.524,-70.672,s
+Oceanographic Laboratories|WA,San Juan,48.547,-123.012,
+Oceanographic Pier Light|MA,Barnstable,41.525,-70.673,
+Oceanography and Physics Building|VA,Norfolk (city),36.885,-76.308,
+Oceanpointe Commercial Center|CA,San Diego,33.213,-117.349,
+Oceanport First Aid and Rescue Squad|NJ,Monmouth,40.314,-74.029,
+Oceanport Hook and Ladder Volunteer Fire Company|NJ,Monmouth,40.313,-74.033,
+Oceanport Police Department|NJ,Monmouth,40.322,-74.016,
+Oceans Behavioral Hospital Westbank|LA,Jefferson,29.866,-90.031,h
+Oceans Behavioral Hospital of Alexandria|LA,Rapides,31.324,-92.480,h
+Oceans Behavioral Hospital of Baton Rouge|LA,East Baton Rouge,30.459,-91.061,h
+Oceans Behavioral Hospital of Deridder|LA,Beauregard,30.842,-93.312,h
+Oceans Behavioral Hospital of Kenner - Greater New Orleans|LA,Jefferson,30.024,-90.258,h
+Oceans Behavioral Hospital of Kentwood|LA,Tangipahoa,30.937,-90.530,h
+Oceans Behavioral Hospital of Kentwood Hammond - Intensive Outpatient Program|LA,Tangipahoa,30.476,-90.479,h
+Oceans Behavioral Hospital of Lafayette|LA,Lafayette,30.251,-92.023,
+Oceans Behavioral Hospital of Lake Charles|LA,Calcasieu,30.176,-93.223,h
+Oceans Behavioral Hospital of Opelousas|LA,St. Landry,30.508,-92.073,h
+Oceans Hospital of Broussard|LA,Lafayette,30.138,-91.981,h
+Oceans Specialty Hospital of Gretna|LA,Jefferson,29.885,-90.030,h
+Oceanside Beach State Recreation Site|OR,Tillamook,45.461,-123.971,p
+Oceanside Care Center|NY,Nassau,40.640,-73.642,
+Oceanside Chamber of Commerce and Visitor Information Center|CA,San Diego,33.203,-117.384,
+Oceanside Charter School|NJ,Atlantic,39.364,-74.435,s
+Oceanside Christian Church|FL,Duval,30.331,-81.405,c
+Oceanside Church of Christ|FL,Duval,30.333,-81.419,c
+Oceanside City Beach|CA,San Diego,33.195,-117.385,e
+Oceanside City Hall|CA,San Diego,33.198,-117.379,
+Oceanside City Hospital|CA,San Diego,33.201,-117.378,h
+Oceanside Community Center|CA,San Diego,33.195,-117.384,
+Oceanside Extended Care Center|FL,Miami-Dade,25.779,-80.134,
+Oceanside Fire Department Salamander Hook Ladder and Bucket Company 1|NY,Nassau,40.646,-73.636,
+Oceanside Fire Department Station 1|CA,San Diego,33.198,-117.378,
+Oceanside Fire Department Station 2|CA,San Diego,33.177,-117.360,
+Oceanside Fire Department Station 3|CA,San Diego,33.201,-117.331,
+Oceanside Fire Department Station 4|CA,San Diego,33.180,-117.288,
+Oceanside Fire Department Station 5|CA,San Diego,33.249,-117.301,
+Oceanside Fire Department Station 6|CA,San Diego,33.241,-117.276,
+Oceanside Fire Department Station 7|CA,San Diego,33.218,-117.343,
+Oceanside Fire Department Station 8|CA,San Diego,33.207,-117.291,
+Oceanside Fire Department Terrace Hose and Chemical Company 3|NY,Nassau,40.648,-73.628,
+Oceanside First United Methodist Church|NY,Nassau,40.641,-73.651,c
+Oceanside Five Shopping Center|CA,San Diego,33.190,-117.360,
+Oceanside Gospel Lighthouse|CA,San Diego,33.210,-117.353,c
+Oceanside Harbor|CA,San Diego,33.208,-117.395,u
+Oceanside High School|CA,San Diego,33.197,-117.374,s;ME,Knox,44.116,-69.115,s
+Oceanside Library|NY,Nassau,40.641,-73.639,
+Oceanside Lutheran Church|NY,Nassau,40.641,-73.638,c
+Oceanside Middle School|ME,Knox,44.081,-69.187,s
+Oceanside Municipal Golf Course|CA,San Diego,33.259,-117.319,
+Oceanside Pier|CA,San Diego,33.193,-117.387,
+Oceanside Plaza|FL,Broward,26.227,-80.091,
+Oceanside Plaza Shopping Center|CA,San Diego,33.204,-117.362,
+Oceanside Police Department|CA,San Diego,33.226,-117.329,
+Oceanside Shopping Center|CA,San Diego,33.201,-117.333,
+Oceanside Station|NY,Nassau,40.635,-73.655,
+Oceanside Village Square Shopping Center|CA,San Diego,33.195,-117.354,
+Oceanside Volunteer Fire Department Columbia Engine Company 1|NY,Nassau,40.640,-73.641,
+Oceanside Volunteer Fire Department Oceanside Hose Company 1|NY,Nassau,40.642,-73.654,
+Oceanside Volunteer Fire Department Rescue Company 1|NY,Nassau,40.645,-73.642,
+Oceanside Volunteer Fire Department South Side Hose Company 2|NY,Nassau,40.624,-73.632,
+Oceanside Water Pollution Control Plant|CA,San Francisco,37.727,-122.505,
+Oceanside-Carlsbad Country Club|CA,San Diego,33.198,-117.365,
+Oceanview Baptist Church|CA,Monterey,36.606,-121.837,c
+Oceanview Cemetery|CA,Humboldt,40.772,-124.189,g;CA,San Diego,33.183,-117.367,g;ME,Lincoln,43.879,-69.628,g
+Oceanview Church|NJ,Monmouth,40.421,-74.064,c
+Oceanview Junior High School|CA,Ventura,34.147,-119.148,s
+Oceanview Park|CA,Santa Cruz,36.969,-122.013,p
+Oceanview Terrace|CA,San Diego,32.883,-117.243,
+Oceanville Kindergarten Learning Center School|NJ,Atlantic,39.464,-74.463,s
+Oceanville Volunteer Fire Company 1|NJ,Atlantic,39.471,-74.461,
+Oceanway 7th Grade Center|FL,Duval,30.468,-81.630,s
+Oceanway Assembly of God Church|FL,Duval,30.458,-81.634,c
+Oceanway Community Center|FL,Duval,30.459,-81.632,
+Oceanway Congregational Holiness Church|FL,Duval,30.473,-81.627,c
+Oceanway Elementary School|FL,Duval,30.461,-81.623,s
+Oceanway Plaza|FL,Duval,30.468,-81.716,
+Oceanway Sports Complex|FL,Duval,30.460,-81.631,
+Ocee Elementary School|GA,Fulton,34.053,-84.232,s
+Ocee Park|GA,Fulton,34.046,-84.241,p
+Oceola Lake|NY,Westchester,41.334,-73.798,l
+Oceola Mine|CA,Sierra,39.473,-120.839,n
+Oceola Number 1 Cemetery|OH,Crawford,40.844,-83.089,g
+Oceola Number 2 Cemetery|OH,Crawford,40.839,-83.093,g
+Oceola Number 3 Cemetery|OH,Crawford,40.841,-83.094,g
+Oceola United Methodist Church|OH,Crawford,40.844,-83.093,c
+Ocheda Lake|MN,Nobles,43.569,-95.608,l
+Ocheda Lake Dam|MN,Nobles,43.546,-95.637,d
+Ocheda Orchard|MN,Nobles,43.564,-95.571,
+Ochee Yahola County Park|IA,Worth,43.485,-93.265,p
+Ocheesee Pond|FL,Jackson,30.687,-85.000,l
+Ochelata Cemetery|OK,Washington,36.597,-95.995,g
+Ochelata Lake|OK,Washington,36.615,-96.950,l;OK,Washington,36.618,-95.967,l
+Ochelata Lake Dam|OK,Washington,36.618,-95.967,d
+Ochelata Volunteer Fire Department|OK,Washington,36.598,-95.980,
+Ocheleta Dam|OK,Washington,36.615,-96.950,d
+Ocheltree Baptist Church|KS,Johnson,38.769,-94.825,c
+Ocheltree Cemetery|IN,Knox,38.824,-87.448,g
+Ochenta Tank|NM,Quay,35.357,-103.604,l
+Ochento Windmill|TX,Jim Wells,27.443,-98.172,
+Ocheyedan|IA,Osceola,43.419,-95.533,
+Ocheyedan  Ambulance|IA,Osceola,43.416,-95.534,
+Ocheyedan 'Y' Rest Area|IA,Osceola,43.431,-95.534,
+Ocheyedan Christian School|IA,Osceola,43.416,-95.540,s
+Ocheyedan Community School|IA,Osceola,43.412,-95.534,s
+Ocheyedan Fire Department|IA,Osceola,43.416,-95.534,
+Ocheyedan Mound|IA,Osceola,43.403,-95.521,m
+Ocheyedan Mound Wildlife Area|IA,Osceola,43.403,-95.520,p
+Ocheyedan Pits Recreation Area|IA,Osceola,43.386,-95.533,p
+Ocheyedan Public Library|IA,Osceola,43.416,-95.535,
+Ocheyedan River State Game Refuge|IA,Clay,43.145,-95.252,p
+Ocheyedan Township Cemetery|IA,Osceola,43.412,-95.544,g
+Ocheyedan Well Wildlife Area|IA,Osceola,43.401,-95.564,p
+Ochiltree Cemetery|IA,Cedar,41.688,-91.056,g;TX,Ochiltree,36.277,-100.817,g
+Ochiltree County Constable's Office|TX,Ochiltree,36.395,-100.802,
+Ochiltree County Courthouse|TX,Ochiltree,36.395,-100.803,
+Ochiltree County Sheriffs Office|TX,Ochiltree,36.395,-100.802,
+Ochiltree General Hospital|TX,Ochiltree,36.370,-100.799,h
+Ochlawilla Church|GA,Brooks,30.647,-83.408,c;GA,Lowndes,30.692,-83.345,c
+Ochlocknee Bay Volunteer Fire Department Station 7|FL,Wakulla,29.981,-84.385,
+Ochlocknee Cemetery|GA,Thomas,30.980,-84.047,g
+Ochlocknee Church|GA,Grady,30.757,-84.093,c
+Ochlocknee Fire Department Station 8|GA,Thomas,30.972,-84.051,
+Ochlockonee Bay|FL,Franklin,29.969,-84.393,b
+Ochlockonee Fishery|FL,Franklin,29.971,-84.360,
+Ochlockonee Point|FL,Franklin,29.971,-84.342,
+Ochlockonee River State Park|FL,Wakulla,30.005,-84.479,p
+Ochlockonee River Wildlife Management Area|FL,Leon,30.500,-84.396,p
+Ochoa Cemetery|TX,Presidio,29.664,-104.499,g
+Ochoa Elementary School|AZ,Pima,32.203,-110.970,s;TX,Hidalgo,26.164,-98.052,s
+Ochoa Field|WA,Adams,46.857,-119.143,a
+Ochoa Weather Station|NM,Lea,32.192,-103.440,
+Ochocco Lake County Park Boat Ramp|OR,Crook,44.306,-120.703,
+Ochoco Agate Beds|OR,Crook,44.500,-120.458,n
+Ochoco Butte|OR,Wheeler,44.459,-120.300,m
+Ochoco Creek Park|OR,Crook,44.304,-120.840,p
+Ochoco Dam|OR,Crook,44.298,-120.726,d
+Ochoco Divide Recreation Site|OR,Wheeler,44.500,-120.386,
+Ochoco Divide Research Area|OR,Wheeler,44.483,-120.376,
+Ochoco Elementary School|OR,Crook,44.304,-120.859,s
+Ochoco Lake State Park|OR,Crook,44.305,-120.701,p
+Ochoco Mine|OR,Crook,44.417,-120.373,n
+Ochoco National Forest|OR,Wheeler,44.341,-119.880,o
+Ochoco National Forest Headquarters|OR,Crook,44.303,-120.807,;OR,Crook,44.303,-120.809,
+Ochoco Pass|OR,Crook,44.502,-120.387,w
+Ochoco Recreation Site|OR,Crook,44.400,-120.421,
+Ochoco Relift Pumping Plant|OR,Crook,44.338,-120.837,
+Ochoco Reservoir|OR,Crook,44.305,-120.692,l
+Ochoco Reservoir Public Fishing Area|OR,Crook,44.307,-120.709,p
+Ochoco State Park|OR,Crook,44.300,-120.870,p
+Ochoco West Sanitary District Sewage Treatment Lagoons|OR,Crook,44.396,-120.926,
+Ochopee Fire Rescue Station 60|FL,Collier,25.859,-81.384,
+Ochotto Lake|MN,Stearns,45.620,-94.448,l
+Ochre City|SD,Pennington,44.136,-103.657,x
+Ochre Hill Church|NC,Jackson,35.392,-83.150,c
+Ochre Mountain|UT,Tooele,40.133,-113.886,m
+Ochre Point|RI,Newport,41.469,-71.296,
+Ochre Point-Cliffs Historic District|RI,Newport,41.473,-71.303,p
+Ochre Pond|NY,Franklin,44.388,-74.341,l
+Ochre School|VA,Chesterfield,37.345,-77.334,sx
+Ochs Farm|IL,Jasper,38.927,-88.076,
+Ochs Fruit Farm|OH,Fairfield,39.745,-82.551,
+Ochs Grove School|GA,Long,31.837,-81.832,sx
+Ochs Orchards|NY,Orange,41.231,-74.366,
+Ochs Private Airport|OR,Jefferson,44.789,-120.958,a
+Ochs School|IL,Jasper,38.923,-88.075,sx
+Ochsner Baptist Medical Center|LA,Orleans,29.938,-90.105,h
+Ochsner Extended Care Hospital Kenner|LA,Jefferson,30.025,-90.272,h
+Ochsner Foundation Hospital|LA,Jefferson,29.963,-90.145,h
+Ochsner Foundation Hospital Heliport|LA,Jefferson,29.961,-90.146,a
+Ochsner Grain Company Incorporated Elevator|NE,Madison,41.828,-97.455,
+Ochsner Health Center - Covington|LA,St. Tammany,30.450,-90.142,h
+Ochsner Health Center Abita Springs|LA,St. Tammany,30.478,-90.038,h
+Ochsner Health Center Baton Rouge - Medical Center Drive|LA,East Baton Rouge,30.442,-91.002,h
+Ochsner Health Center Bluebonnet - Main Campus|LA,East Baton Rouge,30.393,-91.092,h
+Ochsner Health Center Bluebonnet Main Campus|LA,East Baton Rouge,30.394,-91.095,h
+Ochsner Health Center Central|LA,East Baton Rouge,30.552,-91.033,h
+Ochsner Health Center Denham Springs|LA,Livingston,30.511,-90.957,
+Ochsner Health Center East|LA,East Baton Rouge,30.435,-91.007,h
+Ochsner Health Center Hammond|LA,Tangipahoa,30.465,-90.456,h
+Ochsner Health Center Jefferson Place|LA,East Baton Rouge,30.422,-91.103,
+Ochsner Health Center Mandeville|LA,St. Tammany,30.369,-90.075,
+Ochsner Health Center Mid-City|LA,East Baton Rouge,30.448,-91.154,h
+Ochsner Health Center O'Neal Lane|LA,East Baton Rouge,30.442,-91.003,h
+Ochsner Health Center Prairieville|LA,Ascension,30.306,-90.974,h;LA,East Baton Rouge,30.348,-90.996,h
+Ochsner Health Center Slidell|LA,St. Tammany,30.290,-89.725,h
+Ochsner Heliport|NE,Madison,41.844,-97.417,a
+Ochsner Hospital Elmwood|LA,Jefferson,29.962,-90.184,
+Ochsner LSU Health System Monroe|LA,Ouachita,32.451,-92.107,h
+Ochsner Medical Center|LA,Jefferson,29.961,-90.145,h
+Ochsner Medical Center - Kenner|LA,Jefferson,30.025,-90.272,h
+Ochsner Medical Center Baton Rouge|LA,East Baton Rouge,30.443,-91.000,h
+Ochsner Medical Center North Shore|LA,St. Tammany,30.287,-89.743,h
+Ochsner Medical Center West Bank Campus|LA,Jefferson,29.885,-90.028,h
+Ochsner Park|WI,Sauk,43.471,-89.758,p
+Ochsner Saint Anne Hospital|LA,Lafourche,29.703,-90.566,h
+Ochsner University Hospital and Clinics|LA,Lafayette,30.217,-92.046,h
+Ochwilla Baptist Church|FL,Alachua,29.592,-82.085,c;FL,Putnam,29.630,-82.029,c
+Ochwilla Cemetery|FL,Putnam,29.630,-82.029,g
+Ochwilla Elementary School|FL,Putnam,29.630,-82.031,s
+Ocie Volunteer Fire Department|MO,Ozark,36.577,-92.748,
+Ocilla Baptist Church|GA,Irwin,31.596,-83.250,c
+Ocilla Chapel Baptist Church|GA,Irwin,31.598,-83.245,cx
+Ocilla City Cemetery|GA,Irwin,31.601,-83.245,g
+Ocilla City Hall|GA,Irwin,31.595,-83.250,
+Ocilla Country Club|GA,Irwin,31.620,-83.255,
+Ocilla Fire Department|GA,Irwin,31.596,-83.248,
+Ocilla Hospital|GA,Irwin,31.595,-83.251,hx
+Ocilla Police Department|GA,Irwin,31.591,-83.250,
+Ockanickon Scout Reserve|PA,Bucks,40.437,-75.087,p
+Ockawamick Central School|NY,Columbia,42.238,-73.694,s
+Ockel Farms Airport|DE,Sussex,38.750,-75.358,a
+Ockenga Pond|OH,Huron,41.238,-82.376,l
+Ockenga Pond Dam|OH,Huron,41.238,-82.377,d
+Ocker Church|TX,Bell,31.043,-97.157,c
+Ocker Hill School|PA,Franklin,40.091,-77.603,s
+Ocker School|PA,Snyder,40.837,-77.024,sx
+Ockerman Elementary School|KY,Boone,38.982,-84.654,s
+Ockerman Middle School|KY,Boone,38.983,-84.656,s
+Ockinga Center|NE,Buffalo,40.702,-99.106,
+Ocklawaha Bridge Baptist Church|FL,Marion,29.197,-81.919,c
+Ocklawaha Bridge Cemetery|FL,Marion,29.198,-81.918,g
+Ocklawaha Church of Christ|FL,Marion,29.044,-81.930,c
+Ocklawaha Community Cemetery|FL,Marion,29.045,-81.939,g
+Ocklawaha United Methodist Church|FL,Marion,29.043,-81.932,c
+Ockley Green Middle School|OR,Multnomah,45.567,-122.681,s
+Ocklocknee Church|GA,Colquitt,31.227,-83.832,cx
+Ockoocanganset Hill|MA,Middlesex,42.185,-71.596,m
+Ockway Bay|MA,Barnstable,41.588,-70.473,b
+Ocla Dam|WY,Fremont,43.197,-107.877,d
+Ocla Reservoir|WY,Fremont,43.198,-107.875,l;WY,Fremont,43.224,-107.910,l
+Oclare Mountain|NY,St. Lawrence,44.306,-74.971,m
+Oclare Swamp|NY,St. Lawrence,44.307,-74.963,q
+Ocmulgee Academy|GA,Telfair,31.942,-82.690,s
+Ocmulgee Baptist Church|AL,Perry,32.531,-87.103,c
+Ocmulgee Church|GA,Bibb,32.776,-83.562,c;GA,Dodge,32.256,-83.140,c
+Ocmulgee Flats Hunt Camp|GA,Jasper,33.180,-83.818,
+Ocmulgee National Monument|GA,Bibb,32.824,-83.590,p
+Ocmulgee River Trail|GA,Jasper,33.177,-83.823,t
+Oco|MS,Union,34.557,-89.191,x
+Ocoee Cemetery|FL,Orange,28.558,-81.538,g
+Ocoee Dam Number One|TN,Polk,35.095,-84.648,d
+Ocoee Elementary School|FL,Orange,28.565,-81.541,s
+Ocoee Fire Department Station 25|FL,Orange,28.562,-81.545,
+Ocoee Fire Department Station 26|FL,Orange,28.591,-81.514,
+Ocoee Fire Department Station 39|FL,Orange,28.534,-81.541,
+Ocoee Inn Boat Dock|TN,Polk,35.103,-84.634,
+Ocoee Middle School|FL,Orange,28.567,-81.543,s
+Ocoee Number Three Dam|TN,Polk,35.041,-84.466,d;TN,Polk,35.075,-84.483,d
+Ocoee Number Three Lake|TN,Polk,35.019,-84.440,l;TN,Polk,35.075,-84.483,l
+Ocoee Number Three Powerhouse|TN,Polk,35.074,-84.482,
+Ocoee Number Two Dam|TN,Polk,35.083,-84.491,d
+Ocoee Number Two Lake|TN,Polk,35.083,-84.491,l
+Ocoee Police Department|FL,Orange,28.549,-81.534,
+Ocoee Power Plant Number Two|TN,Polk,35.095,-84.534,
+Ocoee Ranger Station|TN,Polk,35.096,-84.649,;TN,Polk,35.099,-84.609,
+Ocoee School|TN,Polk,35.125,-84.713,sx
+Ocoee Shopping Center|FL,Orange,28.571,-81.548,
+Ocoee United Methodist Church|FL,Orange,28.567,-81.547,c
+Ocoee Wastewater Treatment Facility|FL,Orange,28.589,-81.521,
+Ocoee Water Treatment Plant|FL,Orange,28.590,-81.522,
+Ocoee Wildlife Management Area|TN,Polk,35.042,-84.567,p
+Ocoee Work Center|TN,Polk,35.116,-84.577,
+Ocohay|MS,Covington,31.767,-89.482,x
+Oconaluftee Lake|NC,Swain,35.445,-83.375,l
+Oconaluftee River Overlook|NC,Swain,35.513,-83.293,
+Oconaluftee Visitor Center|NC,Swain,35.513,-83.306,
+Oconee|NE,Platte,41.470,-97.519,
+Oconee Baptist Church|AL,Calhoun,33.616,-85.796,cx
+Oconee Baptist Church Cemetery|GA,Jackson,34.187,-83.564,g
+Oconee Bridge|GA,Toombs,32.082,-82.403,r
+Oconee Cemetery|AL,Calhoun,33.615,-85.795,g
+Oconee Church|GA,Greene,33.571,-83.296,c;GA,Jackson,34.186,-83.563,c;GA,Laurens,32.683,-83.012,c;GA,Oglethorpe,33.784,-83.269,c;GA,Putnam,33.343,-83.198,c
+Oconee Church of God|GA,Washington,32.866,-82.947,c
+Oconee Church of God Cemetery|GA,Washington,32.866,-82.947,g
+Oconee Country Club|SC,Oconee,34.688,-83.012,
+Oconee County Courthouse|GA,Oconee,33.863,-83.410,;SC,Oconee,34.765,-83.069,
+Oconee County Elementary School|GA,Oconee,33.872,-83.444,s
+Oconee County Emergency Services Mountain Rest Fire Station 4|SC,Oconee,34.843,-83.136,
+Oconee County Fire Department Station 1|GA,Oconee,33.879,-83.412,
+Oconee County Fire Department Station 2|GA,Oconee,33.779,-83.423,
+Oconee County Fire Department Station 4|GA,Oconee,33.912,-83.597,
+Oconee County Fire Department Station 5|GA,Oconee,33.787,-83.317,
+Oconee County Fire Department Station 6|GA,Oconee,33.827,-83.506,
+Oconee County Fire Department Station 7|GA,Oconee,33.939,-83.539,
+Oconee County Fire Department Station 8|GA,Oconee,33.912,-83.474,
+Oconee County High School|GA,Oconee,33.861,-83.456,s
+Oconee County Jail|GA,Oconee,33.868,-83.415,;SC,Oconee,34.765,-83.068,
+Oconee County Library|GA,Oconee,33.867,-83.414,;SC,Oconee,34.765,-83.073,
+Oconee County Middle School|GA,Oconee,33.874,-83.445,s
+Oconee County Primary School|GA,Oconee,33.872,-83.447,s
+Oconee County Regional Airport|SC,Oconee,34.671,-82.885,a
+Oconee County Rural Fire Department|SC,Oconee,34.724,-83.114,
+Oconee County Rural Fire Department Oak Way|SC,Oconee,34.599,-83.125,
+Oconee County Rural Fire Department Westminster|SC,Oconee,34.665,-83.098,
+Oconee County Sheriff's Office|GA,Oconee,33.868,-83.415,
+Oconee Creek School|SC,Oconee,34.822,-83.000,sx
+Oconee Dam|GA,Clarke,33.909,-83.362,d
+Oconee Hill Cemetery|GA,Clarke,33.948,-83.366,g
+Oconee Industrial Park|GA,Oconee,33.857,-83.401,
+Oconee Lake Hunt Camp|GA,Greene,33.647,-83.284,
+Oconee Medical Center Emergency Medical Services|SC,Oconee,34.694,-82.989,
+Oconee Memorial Hospital|SC,Oconee,34.695,-82.987,h
+Oconee Memorial Park|SC,Oconee,34.713,-83.002,g
+Oconee Mills|GA,Hall,34.290,-83.726,x
+Oconee Mound Cemetery|IL,Shelby,39.302,-89.101,g
+Oconee Mountain|SC,Oconee,34.866,-83.093,m
+Oconee National Forest|GA,Putnam,33.374,-83.480,o
+Oconee Plaza Shopping Center|GA,Oconee,33.873,-83.440,
+Oconee Police Department|GA,Washington,32.857,-82.959,
+Oconee Ranger Station|GA,Putnam,33.414,-83.373,
+Oconee Regional Library|GA,Laurens,32.538,-82.916,
+Oconee Regional Medical Center|GA,Baldwin,33.089,-83.246,h
+Oconee River Campground and Picnic Area|GA,Greene,33.721,-83.290,
+Oconee Riverview Park|GA,Laurens,32.526,-82.892,p
+Oconee School|GA,Clarke,33.952,-83.366,s
+Oconee Siding|GA,Baldwin,33.105,-83.215,x
+Oconee Springs Park|GA,Putnam,33.289,-83.199,p
+Oconee Square Shopping Center|SC,Oconee,34.691,-82.981,
+Oconee State Park|SC,Oconee,34.868,-83.103,p
+Oconee State Park Dam Number One D-1642|SC,Oconee,34.867,-83.103,d
+Oconee State Park Lake Number One|SC,Oconee,34.866,-83.103,l
+Oconee Station|SC,Oconee,34.846,-83.072,
+Oconee Station School|SC,Oconee,34.852,-83.075,sx
+Oconee Street Methodist Church|GA,Clarke,33.953,-83.366,c
+Oconee Vocational Center|SC,Oconee,34.713,-82.990,s
+Oconee Volunteer Fire Department|GA,Washington,32.857,-82.959,
+Oconee Work Center|GA,Putnam,33.413,-83.380,
+Oconnell Dam|NC,Harnett,35.225,-79.093,d
+Oconnor Elementary Magnet School|TX,Victoria,28.799,-96.967,s
+Oconomowoc Airport|WI,Waukesha,43.139,-88.472,a
+Oconomowoc Cemetery|WI,Waukesha,43.142,-88.451,g
+Oconomowoc City Hall|WI,Waukesha,43.111,-88.497,
+Oconomowoc Golf Course|WI,Waukesha,43.118,-88.465,
+Oconomowoc High School|WI,Waukesha,43.099,-88.489,s
+Oconomowoc Lake|WI,Waukesha,43.105,-88.469,l
+Oconomowoc Lake 1899C288 Dam|WI,Waukesha,43.105,-88.469,d
+Oconomowoc Lake 87|WI,Waukesha,43.099,-88.454,l
+Oconomowoc Lake City Hall|WI,Waukesha,43.084,-88.448,
+Oconomowoc Lake Police Department|WI,Waukesha,43.084,-88.449,
+Oconomowoc Memorial Hospital|WI,Waukesha,43.100,-88.487,h
+Oconomowoc Middle School|WI,Waukesha,43.104,-88.490,s
+Oconomowoc Police Department|WI,Waukesha,43.109,-88.490,
+Oconomowoc Public Library|WI,Waukesha,43.111,-88.503,
+Oconomowoc Town Police Department|WI,Waukesha,43.143,-88.460,
+Oconomowoc Wastewater Treatment Facility|WI,Waukesha,43.104,-88.505,
+Oconto Catholic Cemetery|WI,Oconto,44.884,-87.916,g
+Oconto City Hall|WI,Oconto,44.887,-87.866,
+Oconto City Park|NE,Custer,41.142,-99.763,p;WI,Oconto,44.859,-87.857,p
+Oconto County Courthouse|WI,Oconto,44.889,-87.866,
+Oconto County Hospital|WI,Oconto,44.884,-87.864,h
+Oconto County Jail|WI,Oconto,44.889,-87.866,
+Oconto County Sheriff's Office|WI,Oconto,44.890,-87.866,;WI,Oconto,45.308,-88.557,
+Oconto Elementary School|WI,Oconto,44.879,-87.872,s
+Oconto Falls Area Ambulance|WI,Oconto,44.865,-88.129,
+Oconto Falls Community Library|WI,Oconto,44.876,-88.145,
+Oconto Falls Elementary School|WI,Oconto,44.870,-88.129,s
+Oconto Falls Fire Department|WI,Oconto,44.881,-88.143,
+Oconto Falls High School|WI,Oconto,44.873,-88.128,s
+Oconto Falls Hospital|WI,Oconto,44.873,-88.142,hx
+Oconto Falls Police Department|WI,Oconto,44.880,-88.135,
+Oconto Falls Pond 729|WI,Oconto,44.880,-88.158,l
+Oconto Falls Wastewater Treatment Plant|WI,Oconto,44.868,-88.144,
+Oconto Fire and Rescue Department|WI,Oconto,44.887,-87.865,
+Oconto Gospel Chapel|WI,Oconto,44.888,-87.873,c
+Oconto High School|WI,Oconto,44.901,-87.871,s
+Oconto Library|NE,Custer,41.142,-99.764,
+Oconto Literacy Charter School|WI,Oconto,44.879,-87.872,s
+Oconto Marsh State Game Refuge|WI,Oconto,44.902,-87.848,p
+Oconto Marsh Wildlife Area 3WR350 Dam|WI,Oconto,44.907,-87.845,d
+Oconto Middle School|WI,Oconto,44.891,-87.871,s
+Oconto Police Department|WI,Oconto,44.887,-87.865,
+Oconto Public School|NE,Custer,41.140,-99.760,s
+Oconto Seed Orchards|WI,Oconto,45.217,-88.669,
+Oconto Utility Commission Wastewater Treatment Facility|WI,Oconto,44.886,-87.854,
+Oconto Volunteer Fire Department|NE,Custer,41.142,-99.765,
+Oconto Yacht Club|WI,Oconto,44.886,-87.851,
+Oconto-J Douglas Bake Municipal Airport|WI,Oconto,44.876,-87.912,a
+Oconton County Park Campground|WI,Oconto,45.134,-88.445,
+Ocooch Mountain Emergency Medical Service|WI,Crawford,43.338,-90.839,
+Ocopla Baptist Church|MS,Neshoba,32.756,-89.018,c
+Ocosta Elementary School|WA,Grays Harbor,46.862,-124.100,s
+Ocosta Junior and Senior High School|WA,Grays Harbor,46.864,-124.101,s
+Ocosta School District 172 Office|WA,Grays Harbor,46.863,-124.100,s
+Ocotillo Airport|CA,San Diego,33.145,-116.130,a
+Ocotillo Alternative School|AZ,Pinal,32.872,-111.758,s
+Ocotillo Badlands|CA,San Diego,33.119,-116.099,
+Ocotillo Branch Imperial County Free Library|CA,Imperial,32.738,-115.994,
+Ocotillo Branch Library|AZ,Maricopa,33.393,-112.076,
+Ocotillo Community Center|CA,Imperial,32.738,-115.994,
+Ocotillo Elementary School|AZ,Maricopa,33.534,-112.128,s;CA,Los Angeles,34.586,-118.154,s
+Ocotillo Golf Resort|AZ,Maricopa,33.253,-111.870,
+Ocotillo Hall|AZ,Maricopa,33.414,-111.932,
+Ocotillo Learning Center|AZ,Pima,32.148,-110.945,s
+Ocotillo Mine Group|AZ,La Paz,33.397,-113.963,n
+Ocotillo Plaza|NV,Clark,36.099,-115.118,
+Ocotillo Power Plant|AZ,Maricopa,33.426,-111.914,
+Ocotillo Ridge Elementary School|AZ,Pima,32.067,-110.704,s
+Ocotillo Siding|TX,Presidio,29.659,-104.195,;TX,Titus,33.147,-94.975,p
+Ocotillo Tank|AZ,Santa Cruz,31.644,-110.989,l;AZ,Yavapai,34.880,-112.058,l;NM,Socorro,33.665,-107.308,l;TX,Culberson,31.435,-104.715,l;TX,Jeff Davis,30.743,-104.541,l
+Ocotillo Wells State Vehicular Recreation Area|CA,San Diego,33.156,-116.168,p
+Ocotillo Wells Volunteer Fire Department|CA,San Diego,33.144,-116.140,
+Ocoya School|IL,Livingston,40.800,-88.681,sx
+Ocqueoc - Bearinger Fire Department|MI,Presque Isle,45.493,-84.093,
+Ocqueoc Baptist Church|MI,Presque Isle,45.365,-84.060,c
+Ocqueoc Cemetery|MI,Presque Isle,45.396,-84.041,g
+Ocqueoc Falls|MI,Presque Isle,45.396,-84.058,f
+Ocqueoc Falls State Forest Campground|MI,Presque Isle,45.396,-84.056,
+Ocqueoc Lake|MI,Presque Isle,45.474,-84.114,l
+Ocracoke Island|NC,Hyde,35.132,-75.905,i
+Ocracoke Island Airport|NC,Hyde,35.104,-75.963,a
+Ocracoke Light House|NC,Hyde,35.109,-75.986,
+Ocracoke Volunteer Fire Department|NC,Hyde,35.112,-75.977,
+Ocran Cemetery|VA,Dinwiddie,37.194,-77.554,g
+Ocran Church|VA,Dinwiddie,37.195,-77.554,c
+Ocre Grove Church|NC,Richmond,35.047,-79.588,c
+Octa Church|MO,Dunklin,36.183,-90.151,cx
+Octa Methodist Episcopal Church|OH,Fayette,39.605,-83.614,cx
+Octagon|MA,Hampshire,42.371,-72.518,;NJ,Morris,40.782,-74.436,
+Octagon Butte|AZ,Coconino,36.925,-111.000,m
+Octagon Cemetery|AL,Marengo,32.206,-87.756,g
+Octagon House|DC,District of Columbia,38.897,-77.041,;RI,Washington,41.463,-71.661,;WI,St. Croix,44.981,-92.755,
+Octagon School|IL,Henry,41.242,-90.007,sx
+Octagon State Memorial|OH,Licking,40.055,-82.443,p
+Octagon Station|AL,Marengo,32.221,-87.717,
+Octagonal House|DC,District of Columbia,38.915,-77.049,x
+Octagonal School|OH,Tuscarawas,40.641,-81.337,sx
+Octagonal School House|DE,Kent,39.195,-75.477,p
+Octagonal Schoolhouse|PA,Bucks,40.255,-75.006,s
+Octararo Forge|MD,Cecil,39.712,-76.121,x
+Octave Mine|AZ,Yavapai,34.144,-112.707,n
+Octave Pass|LA,Plaquemines,29.214,-89.211,b;LA,Plaquemines,29.285,-89.156,b
+Octave Pass North|LA,Plaquemines,29.289,-89.210,b
+Octave Pond|LA,Plaquemines,29.231,-89.197,b
+Octavia|NE,Butler,41.349,-97.059,x
+Octavia - Smithville Rural Fire Association Station 1|OK,Le Flore,34.529,-94.686,
+Octavia - Smithville Rural Fire Association Station 2|OK,McCurtain,34.468,-94.644,
+Octavia Cemetery|OK,Le Flore,34.516,-94.709,g
+Octavia Church|AL,Jackson,34.712,-85.794,c;KY,Pike,37.556,-82.282,c
+Octavia Community Church|NE,Butler,41.347,-97.058,c
+Octavia Fellen Public Library|NM,McKinley,35.528,-108.743,
+Octavia Fields Branch Library|TX,Harris,32.745,-95.266,
+Octavia Prospect|WY,Carbon,41.155,-107.050,n
+Octavia School|KY,Pike,37.549,-82.287,sx
+Octavio School|TX,Webb,27.483,-99.454,s
+Octavius V Catto Community School|NJ,Camden,39.949,-75.082,s
+October Mine|CO,Clear Creek,39.737,-105.562,n;NV,Mineral,38.346,-118.181,n
+October Mountain|MA,Berkshire,42.369,-73.216,m
+October Mountain State Forest|MA,Berkshire,42.350,-73.175,o
+Octonia Park|VA,Greene,38.333,-78.454,
+Octonia Rockshelter|VA,Greene,38.335,-78.448,x
+Octopuc Trees Trail|CA,Humboldt,41.138,-124.149,t
+Octopus Lake|MN,Cook,47.986,-90.846,l
+Octopus Mine|NV,Pershing,40.280,-118.200,n
+Octopus Pond|MD,Worcester,38.355,-75.113,b
+Octorara Church|PA,Lancaster,39.920,-76.088,c
+Octorara Middle and High School|PA,Chester,39.927,-75.947,s
+Octorara United Presbyterian Cemetery|PA,Lancaster,39.919,-76.088,g
+Octoraro Lake|PA,Chester,39.803,-76.037,l
+Octoraro Lakes|MD,Cecil,39.702,-76.126,l
+Octoraro Lakes Dam|MD,Cecil,39.702,-76.126,d
+Octoraro Pines|PA,Lancaster,39.815,-76.039,
+Ocumpaugh Mine|CO,San Miguel,37.952,-108.894,n
+Ocupi Church|LA,Rapides,30.966,-92.800,cx

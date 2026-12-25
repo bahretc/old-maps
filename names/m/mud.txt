@@ -1,0 +1,536 @@
+Mud|WV,Lincoln,38.095,-81.976,
+Mud 1085 Dam|CA,Fresno,36.563,-120.169,d
+Mud Acre School|IL,McDonough,40.322,-90.469,sx
+Mud Alley|FL,St. Johns,29.966,-81.555,b
+Mud Bank Mine|TN,Stewart,36.378,-87.974,n
+Mud Basin|TN,Obion,36.456,-89.341,l
+Mud Bay|FL,Collier,25.819,-81.326,b;FL,Collier,25.958,-81.602,b;FL,Monroe,25.278,-80.989,l;LA,Plaquemines,28.950,-89.407,b;LA,Plaquemines,29.490,-89.650,l;MI,Alcona,44.794,-83.578,b;MN,Lake,48.187,-91.053,b;MN,Scott,44.721,-93.446,b;MN,St. Louis,48.431,-92.930,b;NY,Jefferson,44.072,-76.335,b;SC,Georgetown,33.295,-79.205,b;VA,Accomack,37.930,-75.408,b;WA,Kitsap,47.592,-122.673,b;WA,San Juan,48.453,-122.843,b;WA,San Juan,48.751,-122.897,b;WI,Oneida,45.517,-89.188,b
+Mud Bayou|FL,Bay,30.241,-85.713,b;FL,Pinellas,27.678,-82.724,b;LA,Cameron,29.823,-93.394,b;LA,St. Mary,29.694,-91.619,l;MS,Hancock,30.261,-89.410,q;NE,Loup,41.942,-99.380,l
+Mud Bottom|TN,Giles,35.004,-87.101,
+Mud Bottom Lake|FL,Lake,28.618,-81.707,l
+Mud Branch School|MO,Carroll,39.471,-93.383,sx
+Mud Bridge|GA,Fayette,33.339,-84.389,rx;IL,Wayne,38.488,-88.699,r;MS,Quitman,34.169,-90.431,r;SC,Union,34.728,-81.713,r;TX,Nueces,27.641,-97.344,r
+Mud Brook Flowage|ME,Penobscot,45.812,-68.750,l
+Mud Brook Ridge|ME,Hancock,44.691,-68.125,m
+Mud Brook Trail|ME,Oxford,44.331,-70.942,t
+Mud Butte|MT,Carter,45.468,-104.074,m;MT,Stillwater,45.542,-109.735,m;MT,Yellowstone,46.216,-107.815,m;SD,Harding,45.728,-103.641,m;SD,Harding,45.783,-103.703,m;SD,Harding,45.833,-103.001,m;SD,Meade,44.970,-102.420,m;SD,Ziebach,44.881,-101.872,m;SD,Ziebach,44.881,-101.883,m;WY,Crook,44.996,-104.137,m
+Mud Butte Dam|SD,Harding,45.417,-103.969,d;SD,Harding,45.773,-103.999,d
+Mud Butte Fire Department|SD,Meade,45.006,-102.877,
+Mud Butte School|ND,Bowman,45.989,-103.869,s;SD,Harding,45.841,-102.977,s;SD,Meade,44.996,-102.877,s
+Mud Buttes|MT,Powder River,45.591,-105.004,m
+Mud Camp|KY,Cumberland,36.786,-85.541,
+Mud Camp Cemetery|KY,Cumberland,36.782,-85.522,g
+Mud Camp Church of Christ|KY,Cumberland,36.782,-85.511,c
+Mud Canyon Butte|UT,Garfield,37.565,-112.220,m
+Mud Cat Point|WA,Mason,47.154,-123.040,
+Mud Cat Tank|AZ,Gila,33.960,-110.322,l
+Mud Channel Country Club|MI,St. Clair,42.609,-82.584,
+Mud Church Cemetery|PA,Armstrong,40.726,-79.656,g
+Mud City School|VT,Lamoille,44.563,-72.678,s
+Mud College|IL,Warren,40.708,-90.691,sx;PA,Mercer,41.452,-80.393,s
+Mud College School|IL,LaSalle,41.310,-88.826,sx;MO,Grundy,40.222,-93.399,sx
+Mud Corners School|IL,Warren,40.825,-90.539,sx
+Mud Cove|CT,New London,41.328,-71.975,b;FL,St. Lucie,27.265,-80.327,b;MD,Charles,38.389,-76.896,b;ME,Aroostook,45.659,-67.941,b;ME,Hancock,44.208,-68.587,b;ME,Penobscot,45.306,-67.967,b;ME,Piscataquis,45.583,-69.528,b;ME,Piscataquis,45.884,-69.701,b;ME,Washington,45.595,-67.601,b;NJ,Ocean,39.647,-74.235,b;RI,Washington,41.360,-71.686,b
+Mud Cove Fishery|FL,Franklin,29.897,-84.358,
+Mud Creek|KS,Marion,38.440,-97.073,
+Mud Creek Assembly Grounds|NC,Henderson,35.268,-82.424,
+Mud Creek Baptist Church|AL,Jefferson,33.410,-87.158,c;KY,Floyd,37.616,-82.844,c
+Mud Creek Bay|MN,St. Louis,47.872,-92.179,b
+Mud Creek Boat Dock|AL,Jackson,34.756,-85.901,
+Mud Creek Boat Launch|OR,Wallowa,45.899,-117.473,
+Mud Creek Bridge|MT,Lake,47.580,-114.114,r
+Mud Creek Butte|CA,Plumas,40.373,-121.214,m
+Mud Creek Camp Ground|GA,Habersham,34.495,-83.610,
+Mud Creek Campground|MT,Flathead,48.858,-114.353,
+Mud Creek Cemetery|CA,Mendocino,39.655,-123.608,g;GA,Habersham,34.491,-83.613,g;GA,Habersham,34.494,-83.609,g;TX,Brown,31.821,-99.191,g;TX,Kinney,29.425,-100.645,g
+Mud Creek Church|GA,Habersham,34.494,-83.609,c;GA,Lanier,31.170,-83.001,c;KY,Floyd,37.519,-82.651,c;MS,Lee,34.382,-88.756,c;NC,Henderson,35.291,-82.452,c
+Mud Creek County Recreation Area|IA,Henry,40.851,-91.417,p
+Mud Creek Cove|FL,Putnam,29.458,-81.671,b
+Mud Creek D7777 Dam|WI,Florence,45.740,-88.458,d
+Mud Creek Dam|CA,Siskiyou,41.335,-122.110,d;TX,Smith,32.210,-95.145,d;VT,Grand Isle,44.968,-73.270,d
+Mud Creek Dam 2-A|NE,Gage,40.273,-96.578,d
+Mud Creek Dam 2-C|NE,Gage,40.298,-96.504,d
+Mud Creek Dam 2-D|NE,Gage,40.299,-96.496,d
+Mud Creek Dam 2-F|NE,Gage,40.285,-96.477,d
+Mud Creek Dam 2-H|NE,Gage,40.261,-96.479,d
+Mud Creek Dam 3-A|NE,Gage,40.184,-96.611,d
+Mud Creek Dam 4-4|NE,Gage,40.233,-96.569,d
+Mud Creek Dam 4-5|NE,Gage,40.222,-96.575,d
+Mud Creek Dam 4-8|NE,Gage,40.233,-96.592,d
+Mud Creek Dam 4-C|NE,Gage,40.209,-96.535,d
+Mud Creek Dam 4-D|NE,Gage,40.225,-96.531,l
+Mud Creek Dam 4-E|NE,Gage,40.238,-96.531,d
+Mud Creek Dam 4-J|NE,Gage,40.225,-96.587,d
+Mud Creek Dam 5-1|NE,Gage,40.261,-96.512,d
+Mud Creek Dam 5-A|NE,Gage,40.274,-96.534,d
+Mud Creek Dam Number 15m-28-1|TN,Haywood,35.623,-89.093,d
+Mud Creek Falls|MT,Lake,47.616,-114.006,f
+Mud Creek Fisherman Access|UT,Wasatch,40.202,-111.161,
+Mud Creek Gap|KY,Whitley,36.650,-83.962,w
+Mud Creek Harbor|WI,Calumet,44.053,-88.325,b
+Mud Creek Lake|TN,Haywood,35.623,-89.093,l
+Mud Creek Lake Dam|GA,Cobb,33.950,-84.650,d;GA,Cobb,33.951,-84.648,l
+Mud Creek Methodist Church|TN,Coffee,35.595,-86.014,c
+Mud Creek Mine|WY,Washakie,43.771,-107.827,n
+Mud Creek Number 5 Group Dam|MN,Pope,45.435,-95.205,d
+Mud Creek Point|NJ,Cape May,39.003,-74.818,
+Mud Creek Pond|VT,Grand Isle,44.978,-73.275,l
+Mud Creek Prairie|OH,Darke,40.084,-84.651,;OH,Sandusky,41.282,-83.319,
+Mud Creek Primitive Baptist Church|TN,Carroll,35.925,-88.369,c
+Mud Creek Public Shooting Area|AL,Jackson,34.794,-85.847,p
+Mud Creek Quarry|OR,Clackamas,45.252,-121.748,n
+Mud Creek Recreation Site|OR,Lake,42.282,-120.205,
+Mud Creek Reservoir 2-A|NE,Gage,40.274,-96.573,l
+Mud Creek Reservoir 2-C|NE,Gage,40.300,-96.504,l
+Mud Creek Reservoir 2-D|NE,Gage,40.301,-96.494,l
+Mud Creek Reservoir 2-F|NE,Gage,40.284,-96.477,l
+Mud Creek Reservoir 2-H|NE,Gage,40.259,-96.479,l
+Mud Creek Reservoir 3-A|NE,Gage,40.184,-96.609,l
+Mud Creek Reservoir 4-4|NE,Gage,40.234,-96.567,l
+Mud Creek Reservoir 4-5|NE,Gage,40.222,-96.575,l
+Mud Creek Reservoir 4-8|NE,Gage,40.235,-96.592,l
+Mud Creek Reservoir 4-C|NE,Gage,40.208,-96.534,l
+Mud Creek Reservoir 4-D Dam|NE,Gage,40.225,-96.532,d
+Mud Creek Reservoir 4-E|NE,Gage,40.239,-96.529,l
+Mud Creek Reservoir 4-J|NE,Gage,40.225,-96.587,d
+Mud Creek Reservoir 5-1|NE,Gage,40.261,-96.510,l
+Mud Creek Reservoir 5-A|NE,Gage,40.273,-96.532,l
+Mud Creek Reservoir Number One|OR,Malheur,43.101,-117.543,l
+Mud Creek Saddle|MT,Ravalli,45.747,-114.329,w
+Mud Creek School|AL,Franklin,34.520,-87.566,sx;GA,Habersham,34.495,-83.609,sx;GA,Habersham,34.509,-83.591,s;IL,Ogle,42.137,-89.433,sx;IL,Will,41.394,-87.970,sx;KS,Franklin,38.549,-95.360,sx;MO,Cole,38.678,-92.385,sx;MO,Gasconade,38.519,-91.628,sx;MS,Lee,34.410,-88.746,sx;VA,Grayson,36.589,-81.567,sx
+Mud Creek Site One Dam|AR,Independence,35.707,-91.458,d
+Mud Creek Site One Reservoir|AR,Independence,35.708,-91.459,l
+Mud Creek State Waterfowl Area|VT,Grand Isle,44.990,-73.271,p
+Mud Creek Tank|TX,Kinney,29.321,-100.682,l
+Mud Creek Valley School|TN,McNairy,35.306,-88.393,sx
+Mud Creek Volunteer Fire Department|KY,Floyd,37.478,-82.657,
+Mud Creek Volunteer Fire Department Station 2|KY,Floyd,37.409,-82.652,
+Mud Creek Watershed Dam Fifteen|TN,Weakley,36.264,-88.779,d
+Mud Creek Watershed Dam Five|TN,Weakley,36.283,-88.812,d
+Mud Creek Watershed Dam Number Seventeen|TN,Weakley,36.254,-88.827,d
+Mud Creek Watershed Lake Dam Nine|TN,Weakley,36.318,-88.728,d
+Mud Creek Watershed Lake Fifteen|TN,Weakley,36.262,-88.778,l
+Mud Creek Watershed Lake Five|TN,Weakley,36.287,-88.812,l
+Mud Creek Watershed Lake Nine|TN,Weakley,36.321,-88.725,l
+Mud Creek Watershed Lake Number Seventeen|TN,Weakley,36.252,-88.826,l
+Mud Cut|TN,Morgan,36.258,-84.650,w
+Mud Dock|VT,Addison,43.795,-73.357,
+Mud Draw Tank|TX,Borden,32.676,-101.526,l
+Mud Fish Pond|GA,Screven,32.685,-81.445,l
+Mud Flat|ID,Owyhee,42.175,-116.273,l;OR,Grant,43.997,-119.072,l;UT,Beaver,38.292,-112.475,l;WA,Yakima,46.621,-121.120,l
+Mud Flat Campground|CA,Tehama,39.827,-122.659,
+Mud Flat Creek Reservoir|OR,Malheur,42.644,-117.097,l
+Mud Flat Hill|ID,Owyhee,42.080,-115.101,m
+Mud Flat Lake|ID,Lincoln,43.105,-113.763,l;WI,Bayfield,46.489,-91.289,l
+Mud Flat Ranch|OR,Malheur,43.357,-117.613,
+Mud Flat Reservoir|CA,Lassen,40.439,-120.171,l;OR,Grant,44.144,-118.312,l;OR,Malheur,42.723,-117.286,l;UT,Millard,39.082,-113.185,l
+Mud Flat School|TN,Rutherford,35.955,-86.405,sx
+Mud Flat Tank|NM,Grant,32.962,-108.665,l;NM,Sandoval,35.735,-107.264,l
+Mud Flat Waterhole|OR,Malheur,42.715,-117.280,l
+Mud Fork Church|WV,Logan,37.845,-82.056,c;WV,Logan,37.881,-82.108,c
+Mud Fork Impoundment|WV,Logan,37.848,-82.075,l
+Mud Fork Refuse Dam|WV,Logan,37.848,-82.075,d
+Mud Fork School|VA,Tazewell,37.228,-81.436,sx
+Mud Gap|KY,Bell,36.878,-83.501,w;NC,Swain,35.530,-83.816,w;TN,Monroe,35.325,-84.033,w;WV,Boone,38.048,-81.901,w
+Mud Gauntlet Deadwater|ME,Piscataquis,45.525,-69.082,l
+Mud Gauntlet Falls|ME,Piscataquis,45.536,-69.033,f
+Mud Goose Lake Wildlife Management Area|MN,Cass,47.246,-93.995,p
+Mud Grass Islands|LA,St. Bernard,29.975,-89.363,i
+Mud Greenwood Pond|ME,Piscataquis,45.354,-69.388,l
+Mud Gulch Detention MG-1 Dam|CO,Fremont,38.465,-105.154,d
+Mud Gulch Detention MG-1 Reservoir|CO,Fremont,38.464,-105.152,l
+Mud Harbor Seaplane Base|MO,Camden,38.180,-92.690,a
+Mud Hen Lake|IA,Allamakee,43.148,-91.165,l;MN,Dakota,44.704,-92.738,l;MN,St. Louis,47.366,-92.308,l;WI,Burnett,45.777,-92.482,l
+Mud Hen Lake Wildlife Management Area|IA,Allamakee,43.151,-91.161,p
+Mud Hen Tank|AZ,Coconino,35.510,-111.690,l
+Mud Hill|CO,Mesa,39.344,-107.696,m;CO,Park,39.298,-105.725,m;FL,Washington,30.617,-85.620,m;MA,Hampshire,42.264,-72.771,m;NM,Union,36.802,-103.953,m;NY,Albany,42.491,-73.915,m;NY,Franklin,44.575,-74.337,m;NY,Oswego,43.396,-75.930,m
+Mud Hill School|OH,Knox,40.357,-82.530,sx;WV,Wirt,39.076,-81.385,sx
+Mud Hills|NV,Clark,36.427,-114.126,m
+Mud Hole|FL,Brevard,27.876,-80.472,b;ME,Washington,44.485,-67.586,b;NM,Sierra,33.460,-107.836,;VA,Northampton,37.167,-75.845,lx
+Mud Hole Fishery|NC,Hertford,36.458,-77.000,x
+Mud Hole Gap|KY,Knox,36.909,-83.617,w
+Mud Hole Heliport|LA,Vermilion,29.557,-92.442,a
+Mud Hole Island|FL,Pinellas,27.854,-82.597,i
+Mud Hole Lake|NE,Garden,41.786,-102.297,l
+Mud Hole Meadow|NJ,Salem,39.623,-75.483,q
+Mud Hole Point|ME,Washington,44.482,-67.573,
+Mud Hole Reservoir|WY,Sublette,42.476,-109.556,l
+Mud Hole Tank|AZ,Graham,32.631,-109.324,l
+Mud Hole Trail|ME,Washington,44.483,-67.574,t;PA,Lycoming,41.104,-77.115,t
+Mud Hollow School|WI,Lafayette,42.566,-89.975,s
+Mud Hollow Tank|AZ,Graham,32.863,-109.841,l
+Mud Island|AL,Elmore,32.473,-86.289,i;AR,Desha,33.688,-91.036,i;GA,Chatham,31.967,-80.960,i;IL,Adams,40.196,-91.497,i;IL,Hancock,40.376,-91.414,i;LA,Vermilion,29.783,-92.340,i;MI,Wayne,42.239,-83.141,i;MS,Bolivar,33.690,-91.035,i;NC,Carteret,34.966,-76.185,i;NH,Carroll,43.554,-71.205,i;NJ,Cape May,38.988,-74.832,i;OH,Fairfield,39.917,-82.521,i;SC,York,34.989,-81.479,i;SD,Roberts,45.346,-96.493,i;TN,Shelby,35.167,-90.053,i;TX,Aransas,27.944,-97.021,i;TX,Brazoria,29.088,-95.152,i;TX,Willacy,26.422,-97.393,i;VT,Addison,44.134,-73.372,i
+Mud Island Park|TN,Shelby,35.150,-90.058,p
+Mud Island School|IL,Kane,41.861,-88.490,sx
+Mud Ketch Tank|AZ,Coconino,35.308,-112.321,l
+Mud Key|FL,Pinellas,27.702,-82.728,i
+Mud Keys|FL,Monroe,24.672,-81.694,i
+Mud Lake|AR,Arkansas,34.149,-91.157,l;AR,Arkansas,34.263,-91.096,l;AR,Arkansas,34.333,-91.078,l;AR,Ashley,33.257,-92.042,l;AR,Bradley,33.234,-92.227,l;AR,Calhoun,33.345,-92.523,l;AR,Chicot,33.432,-91.159,l;AR,Desha,33.978,-91.413,l;AR,Hempstead,33.605,-93.798,l;AR,Jefferson,34.129,-91.579,l;AR,Lincoln,34.026,-91.450,l;AR,Monroe,34.560,-91.249,l;AR,Monroe,34.615,-91.312,l;AR,Prairie,34.932,-91.475,q;AR,St. Francis,34.928,-90.529,l;AR,Woodruff,35.167,-91.426,l;AZ,Coconino,34.923,-111.356,l;AZ,Coconino,35.056,-110.906,l;AZ,Coconino,36.635,-112.294,l;CA,Alpine,38.426,-119.968,l;CA,Alpine,38.437,-120.020,l;CA,Amador,38.610,-120.149,l;CA,Del Norte,41.910,-123.563,l;CA,El Dorado,39.019,-120.271,l;CA,Humboldt,40.797,-123.690,l;CA,Lassen,40.513,-120.992,l;CA,Marin,37.973,-122.757,l;CA,Mendocino,39.275,-123.368,l;CA,Modoc,41.202,-120.425,l;CA,Modoc,41.500,-121.176,l;CA,Modoc,41.661,-120.047,l;CA,Modoc,41.825,-120.593,l;CA,Modoc,41.883,-121.248,l;CA,Mono,38.338,-119.523,l;CA,Napa,38.400,-122.160,l;CA,Nevada,39.478,-120.588,l;CA,Placer,39.052,-120.258,l;CA,Plumas,39.697,-120.689,l;CA,Plumas,39.937,-121.208,l;CA,Plumas,39.945,-121.143,l;CA,Plumas,39.996,-121.336,l;CA,Plumas,40.176,-120.715,l;CA,Plumas,40.235,-121.250,l;CA,San Luis Obispo,35.063,-120.611,l;CA,Santa Clara,37.139,-121.576,l;CA,Shasta,40.628,-121.562,q;CA,Shasta,40.703,-121.401,q;CA,Sierra,39.623,-120.644,l;CA,Siskiyou,41.276,-123.199,l;CA,Siskiyou,41.752,-122.069,l;CA,Siskiyou,41.986,-121.984,l;CA,Trinity,40.102,-123.124,l;CA,Tuolumne,38.151,-119.904,l;CO,Boulder,39.978,-105.510,l;CO,Garfield,39.952,-107.118,l;CO,Jackson,40.435,-106.367,l;CO,Kiowa,38.332,-102.733,l;CO,Larimer,40.471,-105.030,l;CO,San Miguel,37.898,-107.759,l;CO,San Miguel,37.903,-108.389,l;FL,Collier,26.059,-81.125,l;FL,Flagler,29.407,-81.419,l;FL,Hardee,27.466,-81.856,l;FL,Highlands,27.562,-81.429,l;FL,Hillsborough,27.989,-82.148,l;FL,Lake,28.990,-81.373,l;FL,Manatee,27.409,-82.144,l;FL,Marion,29.300,-81.865,l;FL,Monroe,25.182,-80.936,l;FL,Orange,28.389,-81.291,l;FL,Orange,28.625,-81.360,l;FL,Orange,28.678,-81.546,l;FL,Orange,28.707,-81.597,l;FL,Pasco,28.296,-82.104,l;FL,Pasco,28.410,-82.161,q;FL,Pasco,28.428,-82.288,l;FL,Polk,27.848,-81.774,l;FL,Polk,28.169,-81.843,q;FL,Putnam,29.615,-81.705,l;FL,Sumter,28.635,-82.135,l;FL,Sumter,28.636,-82.107,l;FL,Taylor,30.268,-83.637,l;FL,Volusia,28.805,-81.143,l;GA,Brooks,30.704,-83.457,l;GA,Camden,31.056,-81.902,l;GA,Charlton,30.924,-82.161,l;GA,Ware,31.047,-82.292,l;IA,Clay,42.931,-94.932,l;IA,Clay,43.188,-94.916,l;IA,Dubuque,42.613,-90.703,l;IA,Linn,42.065,-91.776,l;ID,Bear Lake,42.140,-111.293,l;ID,Blaine,43.214,-114.177,l;ID,Boise,44.141,-116.141,l;ID,Bonner,48.193,-116.399,l;ID,Butte,43.985,-113.421,l;ID,Idaho,45.935,-114.987,l;ID,Idaho,46.260,-115.236,l;ID,Jefferson,43.887,-112.400,l;ID,Nez Perce,46.218,-116.846,l;ID,Shoshone,46.957,-115.607,l;ID,Teton,43.616,-111.075,l;ID,Valley,44.652,-115.497,l;IL,Cook,42.152,-88.215,l;IL,Gallatin,37.599,-88.164,l;IL,Lake,42.439,-88.187,l;IL,Mason,40.404,-89.952,l;IL,Sangamon,39.849,-89.562,l;IN,Fulton,41.034,-85.969,l;IN,Kosciusko,41.306,-86.007,l;IN,LaGrange,41.572,-85.223,l;IN,LaGrange,41.697,-85.629,l;IN,Marshall,41.192,-86.342,l;IN,Noble,41.320,-85.302,l;IN,Noble,41.334,-85.403,l;IN,Noble,41.524,-85.327,l;IN,Porter,41.521,-87.042,l;IN,Porter,41.579,-87.057,l;IN,St. Joseph,41.751,-86.374,l;IN,Steuben,41.601,-84.978,l;IN,Steuben,41.639,-85.059,l;IN,Steuben,41.754,-84.840,l;IN,Wabash,40.982,-85.856,l;IN,Whitley,41.248,-85.568,l;KY,Crittenden,37.412,-88.334,l;LA,Calcasieu,30.069,-93.325,l;LA,Calcasieu,30.110,-93.665,l;LA,Cameron,29.802,-93.454,l;LA,Cameron,29.942,-92.846,l;LA,Concordia,31.117,-91.675,l;LA,Concordia,31.641,-91.445,l;LA,Jefferson,29.469,-90.007,b;LA,Morehouse,32.898,-92.075,l;LA,St. Mary,29.576,-91.498,l;LA,St. Mary,29.754,-91.587,l;LA,Tensas,32.053,-91.195,l;LA,Tensas,32.231,-91.164,l;LA,Terrebonne,29.286,-90.912,l;LA,Vermilion,29.783,-92.123,l;LA,West Feliciana,30.670,-91.311,l;ME,Aroostook,45.927,-68.152,l;ME,Aroostook,46.009,-67.943,l;ME,Aroostook,46.033,-68.047,l;ME,Aroostook,46.164,-68.437,l;ME,Aroostook,46.929,-68.205,l;ME,Aroostook,47.022,-67.833,l;ME,Aroostook,47.083,-68.097,l;ME,Aroostook,47.124,-68.636,l;ME,Aroostook,47.154,-68.291,l;ME,Washington,44.966,-67.490,l;ME,Washington,45.116,-67.230,l;ME,Washington,45.672,-67.723,l;MI,Alger,46.397,-86.702,l;MI,Allegan,42.446,-85.978,l;MI,Allegan,42.535,-86.031,l;MI,Allegan,42.637,-85.606,l;MI,Alpena,45.044,-83.482,l;MI,Alpena,45.064,-83.361,l;MI,Antrim,44.896,-85.154,l;MI,Antrim,44.974,-85.350,l;MI,Antrim,45.022,-85.175,l;MI,Antrim,45.087,-85.147,l;MI,Antrim,45.179,-85.311,l;MI,Arenac,44.073,-83.741,l;MI,Barry,42.443,-85.194,l;MI,Barry,42.481,-85.389,l;MI,Barry,42.487,-85.270,l;MI,Barry,42.535,-85.389,l;MI,Barry,42.542,-85.266,l;MI,Benzie,44.704,-85.837,l;MI,Benzie,44.718,-86.130,l;MI,Berrien,41.829,-86.432,l;MI,Berrien,41.896,-86.229,l;MI,Berrien,42.017,-86.290,l;MI,Berrien,42.210,-86.246,l;MI,Branch,41.808,-85.263,l;MI,Calhoun,42.226,-84.955,l;MI,Calhoun,42.237,-85.237,l;MI,Calhoun,42.291,-85.144,l;MI,Calhoun,42.308,-85.048,l;MI,Calhoun,42.322,-85.063,l;MI,Calhoun,42.382,-85.120,l;MI,Calhoun,42.418,-85.032,l;MI,Cass,41.794,-85.911,l;MI,Cass,41.925,-86.084,l;MI,Cass,42.052,-85.822,l;MI,Charlevoix,45.163,-85.047,l;MI,Charlevoix,45.217,-85.089,l;MI,Charlevoix,45.255,-84.996,l;MI,Charlevoix,45.335,-85.167,l;MI,Cheboygan,45.233,-84.609,l;MI,Cheboygan,45.448,-84.305,l;MI,Cheboygan,45.491,-84.330,l;MI,Cheboygan,45.608,-84.599,l;MI,Cheboygan,45.611,-84.359,l;MI,Cheboygan,45.666,-84.683,l;MI,Chippewa,46.174,-85.029,l;MI,Chippewa,46.277,-84.502,l;MI,Chippewa,46.319,-85.098,l;MI,Clare,43.902,-84.653,l;MI,Clare,44.000,-84.951,l;MI,Clare,44.132,-84.770,l;MI,Clinton,42.791,-84.405,l;MI,Clinton,42.883,-84.736,l;MI,Clinton,42.906,-84.487,l;MI,Crawford,44.539,-84.648,l;MI,Delta,45.685,-86.679,l;MI,Delta,46.104,-86.939,l;MI,Dickinson,45.815,-88.075,l;MI,Dickinson,46.084,-87.841,l;MI,Dickinson,46.170,-87.851,l;MI,Eaton,42.516,-85.025,l;MI,Eaton,42.720,-85.070,l;MI,Eaton,42.750,-85.039,l;MI,Emmet,45.396,-84.902,l;MI,Genesee,42.804,-83.904,l;MI,Genesee,42.822,-83.856,l;MI,Genesee,42.849,-83.812,l;MI,Gladwin,44.041,-84.552,l;MI,Gladwin,44.149,-84.363,l;MI,Grand Traverse,44.574,-85.799,l;MI,Grand Traverse,44.644,-85.758,l;MI,Hillsdale,41.813,-84.515,l;MI,Hillsdale,41.833,-84.392,l;MI,Hillsdale,41.856,-84.794,l;MI,Houghton,46.907,-88.818,l;MI,Houghton,46.935,-88.592,l;MI,Houghton,47.129,-88.317,l;MI,Huron,43.681,-83.209,l;MI,Huron,43.909,-83.338,l;MI,Ingham,42.524,-84.548,l;MI,Ingham,42.553,-84.179,l;MI,Ingham,42.642,-84.547,l;MI,Ionia,42.801,-85.079,l;MI,Iosco,44.402,-83.774,l;MI,Iosco,44.404,-83.878,l;MI,Iosco,44.415,-83.808,l;MI,Iron,45.961,-88.140,l;MI,Iron,45.997,-88.429,l;MI,Iron,46.010,-88.658,l;MI,Iron,46.059,-88.280,l;MI,Iron,46.097,-88.414,l;MI,Iron,46.112,-88.290,l;MI,Isabella,43.487,-84.769,l;MI,Isabella,43.584,-85.076,l;MI,Isabella,43.692,-84.908,l;MI,Jackson,42.086,-84.148,l;MI,Jackson,42.113,-84.458,l;MI,Jackson,42.120,-84.684,l;MI,Jackson,42.138,-84.292,l;MI,Jackson,42.161,-84.179,l;MI,Jackson,42.194,-84.343,l;MI,Jackson,42.195,-84.405,l;MI,Jackson,42.288,-84.214,l;MI,Jackson,42.326,-84.283,l;MI,Jackson,42.382,-84.333,l;MI,Jackson,42.385,-84.379,l;MI,Kalamazoo,42.092,-85.515,l;MI,Kalamazoo,42.133,-85.506,l;MI,Kalamazoo,42.169,-85.704,l;MI,Kalamazoo,42.294,-85.743,l;MI,Kalkaska,44.667,-85.224,l;MI,Kalkaska,44.707,-85.314,l;MI,Kent,43.099,-85.653,l;MI,Keweenaw,47.433,-88.125,l;MI,Keweenaw,47.463,-87.836,l;MI,Keweenaw,47.962,-88.896,l;MI,Lake,43.858,-85.908,l;MI,Lapeer,42.898,-83.374,l;MI,Lapeer,42.983,-83.084,l;MI,Lapeer,43.077,-83.134,l;MI,Lapeer,43.091,-83.447,l;MI,Lapeer,43.097,-83.274,l;MI,Lapeer,43.223,-83.456,l;MI,Leelanau,45.172,-85.565,l;MI,Lenawee,41.974,-84.255,l;MI,Lenawee,42.056,-84.307,l;MI,Livingston,42.487,-84.005,l;MI,Livingston,42.516,-84.008,l;MI,Livingston,42.698,-84.011,l;MI,Luce,46.346,-85.658,l;MI,Luce,46.673,-85.673,l;MI,Mackinac,45.747,-84.438,l;MI,Mackinac,45.885,-84.814,l;MI,Mackinac,46.002,-85.659,l;MI,Mackinac,46.018,-84.365,l;MI,Mackinac,46.092,-85.575,l;MI,Manistee,44.166,-85.948,l;MI,Manistee,44.389,-86.033,l;MI,Manistee,44.502,-86.124,l;MI,Marquette,46.280,-88.038,l;MI,Marquette,46.295,-87.531,l;MI,Marquette,46.475,-87.934,l;MI,Marquette,46.487,-87.494,l;MI,Marquette,46.495,-87.977,l;MI,Marquette,46.549,-88.052,l;MI,Mason,43.838,-86.286,l;MI,Mason,44.056,-86.130,l;MI,Mason,44.113,-86.239,l;MI,Mecosta,43.617,-85.165,l;MI,Mecosta,43.639,-85.184,l;MI,Mecosta,43.706,-85.208,l;MI,Missaukee,44.343,-85.306,l;MI,Montcalm,43.136,-85.184,l;MI,Montcalm,43.240,-84.973,l;MI,Montcalm,43.242,-85.188,l;MI,Montcalm,43.272,-84.921,l;MI,Montcalm,43.282,-85.267,l;MI,Montcalm,43.371,-85.181,l;MI,Montcalm,43.427,-85.171,l;MI,Montcalm,43.446,-85.099,l;MI,Muskegon,43.262,-85.817,l;MI,Newaygo,43.488,-85.876,l;MI,Newaygo,43.598,-85.607,l;MI,Newaygo,43.633,-85.986,l;MI,Newaygo,43.639,-85.966,l;MI,Newaygo,43.709,-85.586,l;MI,Oakland,42.541,-83.487,l;MI,Oakland,42.581,-83.325,l;MI,Oakland,42.621,-83.550,l;MI,Oakland,42.636,-83.500,l;MI,Oakland,42.720,-83.278,l;MI,Oakland,42.806,-83.661,l;MI,Oakland,42.874,-83.391,l;MI,Oakland,42.880,-83.156,l;MI,Oceana,43.585,-86.117,l;MI,Oceana,43.759,-86.158,l;MI,Ogemaw,44.175,-84.349,l;MI,Ogemaw,44.194,-84.255,l;MI,Ogemaw,44.208,-83.906,l;MI,Ogemaw,44.210,-83.991,l;MI,Ogemaw,44.263,-83.949,l;MI,Ogemaw,44.314,-84.161,l;MI,Ogemaw,44.413,-83.923,l;MI,Ogemaw,44.440,-84.018,l;MI,Osceola,43.976,-85.453,l;MI,Osceola,44.009,-85.398,l;MI,Oscoda,44.757,-84.082,l;MI,Oscoda,44.835,-83.934,l;MI,Otsego,44.941,-84.476,l;MI,Otsego,45.192,-84.496,l;MI,Ottawa,42.771,-85.870,l;MI,Ottawa,43.104,-85.814,l;MI,Presque Isle,45.204,-84.178,l;MI,Presque Isle,45.323,-84.004,l;MI,Presque Isle,45.369,-83.717,l;MI,Presque Isle,45.500,-84.137,l;MI,Roscommon,44.397,-84.448,l;MI,Schoolcraft,46.032,-86.071,l;MI,Schoolcraft,46.500,-85.992,l;MI,St. Clair,42.614,-82.639,l;MI,St. Joseph,41.935,-85.727,l;MI,St. Joseph,41.959,-85.724,l;MI,St. Joseph,41.987,-85.296,l;MI,St. Joseph,42.060,-85.297,l;MI,Tuscola,43.226,-83.625,l;MI,Van Buren,42.078,-85.800,l;MI,Van Buren,42.101,-85.980,l;MI,Van Buren,42.126,-85.919,l;MI,Van Buren,42.205,-85.853,l;MI,Van Buren,42.244,-85.831,l;MI,Van Buren,42.271,-86.148,l;MI,Van Buren,42.278,-86.301,l;MI,Van Buren,42.409,-85.890,l;MI,Van Buren,42.417,-86.093,l;MI,Washtenaw,42.348,-84.128,l;MI,Washtenaw,42.414,-83.794,l;MN,Aitkin,46.641,-93.067,l;MN,Aitkin,46.690,-93.273,l;MN,Aitkin,46.811,-93.729,l;MN,Anoka,45.264,-93.020,l;MN,Anoka,45.347,-93.217,l;MN,Anoka,45.369,-93.391,l;MN,Anoka,45.400,-93.062,l;MN,Becker,46.757,-95.912,l;MN,Becker,46.786,-95.350,l;MN,Becker,46.833,-95.605,l;MN,Becker,46.837,-95.499,l;MN,Becker,46.839,-95.853,l;MN,Becker,46.894,-95.659,l;MN,Becker,46.920,-95.309,l;MN,Becker,46.948,-95.503,l;MN,Becker,46.994,-95.725,l;MN,Becker,46.995,-95.448,l;MN,Becker,47.009,-95.194,l;MN,Becker,47.076,-95.256,l;MN,Beltrami,47.850,-94.958,l;MN,Blue Earth,44.168,-93.817,l;MN,Blue Earth,44.226,-93.830,l;MN,Carlton,46.424,-92.413,l;MN,Carlton,46.471,-92.713,l;MN,Carver,44.942,-93.787,l;MN,Cass,46.447,-94.735,l;MN,Cass,46.493,-94.542,l;MN,Cass,46.511,-94.739,l;MN,Cass,46.699,-94.465,l;MN,Cass,46.829,-94.409,l;MN,Cass,46.910,-94.498,l;MN,Cass,47.022,-94.303,l;MN,Cass,47.069,-93.898,l;MN,Cass,47.256,-93.964,l;MN,Chisago,45.403,-92.969,l;MN,Chisago,45.454,-93.015,l;MN,Chisago,45.520,-93.019,l;MN,Chisago,45.619,-93.021,l;MN,Clearwater,47.293,-95.313,l;MN,Clearwater,47.429,-95.299,l;MN,Clearwater,47.454,-95.498,l;MN,Clearwater,47.512,-95.399,l;MN,Crow Wing,46.163,-93.834,l;MN,Crow Wing,46.176,-94.306,l;MN,Crow Wing,46.189,-93.897,l;MN,Crow Wing,46.220,-94.343,l;MN,Crow Wing,46.242,-94.211,l;MN,Crow Wing,46.335,-93.858,l;MN,Crow Wing,46.374,-94.063,l;MN,Crow Wing,46.391,-94.242,l;MN,Crow Wing,46.407,-94.119,l;MN,Crow Wing,46.412,-94.279,l;MN,Crow Wing,46.585,-94.089,l;MN,Crow Wing,46.658,-94.211,l;MN,Crow Wing,46.661,-93.943,l;MN,Crow Wing,46.683,-93.883,l;MN,Crow Wing,46.708,-94.220,l;MN,Crow Wing,46.791,-93.893,l;MN,Douglas,45.760,-95.483,l;MN,Douglas,45.781,-95.569,l;MN,Douglas,45.809,-95.444,l;MN,Douglas,45.843,-95.275,l;MN,Douglas,45.857,-95.461,l;MN,Freeborn,43.645,-93.426,l;MN,Grant,46.032,-96.151,l;MN,Hennepin,44.894,-93.742,l;MN,Hennepin,44.900,-93.566,l;MN,Hennepin,45.144,-93.434,l;MN,Houston,43.525,-91.256,l;MN,Hubbard,46.859,-94.755,l;MN,Hubbard,46.933,-94.994,l;MN,Hubbard,46.940,-95.055,l;MN,Hubbard,46.992,-94.722,l;MN,Hubbard,47.085,-94.913,l;MN,Hubbard,47.399,-94.681,l;MN,Isanti,45.472,-93.039,l;MN,Isanti,45.487,-93.458,l;MN,Isanti,45.550,-93.202,l;MN,Isanti,45.659,-93.265,l;MN,Itasca,47.040,-93.463,l;MN,Itasca,47.102,-93.527,l;MN,Itasca,47.226,-93.410,l;MN,Itasca,47.316,-93.287,l;MN,Itasca,47.488,-93.669,l;MN,Kanabec,45.897,-93.160,l;MN,Kanabec,45.898,-93.176,l;MN,Lac qui Parle,45.166,-96.343,l;MN,Lake,47.977,-91.672,l;MN,Le Sueur,44.298,-93.784,l;MN,Marshall,48.313,-96.014,l;MN,Martin,43.591,-94.477,l;MN,McLeod,44.815,-94.424,l;MN,McLeod,44.895,-94.178,l;MN,McLeod,44.952,-94.409,l;MN,Meeker,44.925,-94.639,q;MN,Meeker,45.021,-94.549,l;MN,Meeker,45.030,-94.448,l;MN,Meeker,45.065,-94.603,l;MN,Meeker,45.136,-94.420,q;MN,Meeker,45.195,-94.266,l;MN,Meeker,45.208,-94.489,l;MN,Mille Lacs,45.646,-93.525,l;MN,Morrison,45.916,-94.224,l;MN,Morrison,45.934,-94.449,l;MN,Morrison,46.015,-94.519,l;MN,Morrison,46.051,-94.300,l;MN,Morrison,46.100,-93.974,l;MN,Morrison,46.188,-94.632,l;MN,Morrison,46.201,-94.445,l;MN,Morrison,46.214,-94.501,l;MN,Morrison,46.284,-94.405,l;MN,Nicollet,44.274,-94.152,l;MN,Otter Tail,46.143,-96.038,l;MN,Otter Tail,46.179,-95.968,l;MN,Otter Tail,46.184,-95.450,l;MN,Otter Tail,46.354,-95.979,l;MN,Otter Tail,46.365,-95.823,l;MN,Otter Tail,46.441,-95.763,l;MN,Otter Tail,46.460,-95.878,l;MN,Otter Tail,46.471,-95.579,l;MN,Otter Tail,46.552,-95.540,l;MN,Otter Tail,46.579,-95.749,l;MN,Otter Tail,46.626,-95.588,l;MN,Otter Tail,46.663,-95.310,l;MN,Otter Tail,46.677,-95.210,l;MN,Otter Tail,46.688,-95.451,l;MN,Otter Tail,46.712,-95.632,l;MN,Pine,45.926,-92.882,l;MN,Pine,46.044,-92.474,l;MN,Pine,46.206,-92.927,l;MN,Pine,46.302,-92.884,l;MN,Pope,45.623,-95.154,q;MN,Ramsey,45.041,-93.138,l;MN,Renville,44.483,-94.665,l;MN,Rice,44.363,-93.422,l;MN,Roseau,48.688,-95.385,l;MN,Scott,44.582,-93.503,l;MN,Sherburne,45.380,-93.656,l;MN,Sibley,44.475,-94.509,l;MN,Sibley,44.481,-94.491,l;MN,Sibley,44.547,-94.211,l;MN,Sibley,44.632,-94.207,l;MN,Sibley,44.645,-94.251,l;MN,St. Louis,46.662,-92.209,l;MN,St. Louis,46.781,-92.862,l;MN,St. Louis,46.866,-92.349,l;MN,St. Louis,46.877,-92.123,l;MN,St. Louis,46.980,-92.381,l;MN,St. Louis,47.126,-91.921,l;MN,St. Louis,47.279,-92.254,l;MN,St. Louis,47.423,-92.526,l;MN,St. Louis,47.431,-91.831,l;MN,St. Louis,47.483,-92.519,l;MN,St. Louis,47.512,-92.582,l;MN,St. Louis,47.627,-92.008,l;MN,St. Louis,47.644,-92.110,l;MN,St. Louis,47.706,-91.986,l;MN,St. Louis,47.738,-92.159,l;MN,St. Louis,47.873,-91.869,l;MN,St. Louis,47.885,-92.105,l;MN,St. Louis,48.493,-92.769,l;MN,Stearns,45.336,-94.660,l;MN,Stearns,45.369,-94.529,l;MN,Stearns,45.418,-94.513,l;MN,Stearns,45.424,-94.341,l;MN,Stearns,45.508,-94.492,l;MN,Stearns,45.511,-94.267,l;MN,Stearns,45.537,-94.528,l;MN,Stearns,45.580,-94.561,l;MN,Stearns,45.747,-94.672,l;MN,Stevens,45.556,-96.087,q;MN,Stevens,45.682,-96.140,l;MN,Todd,45.834,-94.914,l;MN,Todd,45.876,-94.987,l;MN,Todd,45.906,-95.025,q;MN,Todd,45.913,-94.974,q;MN,Todd,45.968,-94.765,l;MN,Todd,46.020,-94.652,l;MN,Todd,46.119,-94.773,l;MN,Todd,46.273,-94.678,l;MN,Traverse,45.862,-96.573,l;MN,Wadena,46.697,-94.993,l;MN,Wadena,46.803,-94.866,l;MN,Washington,45.017,-92.972,l;MN,Washington,45.183,-92.872,l;MN,Watonwan,43.917,-94.796,l;MN,Winona,44.029,-91.603,l;MN,Wright,45.053,-93.899,q;MN,Wright,45.151,-94.151,l;MN,Wright,45.170,-94.021,l;MN,Wright,45.175,-93.729,l;MN,Wright,45.298,-93.840,l;MN,Yellow Medicine,44.674,-95.541,l;MO,Buchanan,39.564,-95.077,l;MO,Platte,39.336,-94.872,l;MO,St. Charles,38.883,-90.715,l;MS,Bolivar,33.568,-91.154,q;MS,Coahoma,34.330,-90.643,lx;MS,DeSoto,34.993,-90.206,l;MS,DeSoto,34.995,-90.207,l;MS,Holmes,33.268,-90.214,l;MS,Neshoba,32.836,-89.212,l;MS,Tate,34.682,-90.212,l;MS,Tunica,34.603,-90.537,l;MS,Tunica,34.618,-90.572,l;MS,Tunica,34.705,-90.343,l;MS,Yazoo,32.674,-90.194,l;MT,Beaverhead,44.609,-112.181,l;MT,Beaverhead,45.186,-113.443,l;MT,Beaverhead,45.653,-113.396,l;MT,Blaine,48.588,-108.613,l;MT,Flathead,47.639,-113.335,l;MT,Flathead,48.112,-113.995,l;MT,Flathead,48.461,-114.041,l;MT,Flathead,48.628,-114.214,l;MT,Garfield,46.885,-106.965,l;MT,Granite,46.232,-113.757,l;MT,Granite,46.325,-113.001,l;MT,Granite,46.325,-113.114,l;MT,Hill,48.846,-109.693,l;MT,Lake,47.617,-113.996,l;MT,Lincoln,48.425,-115.853,l;MT,Lincoln,48.857,-115.174,l;MT,Madison,45.561,-112.129,l;MT,Mineral,46.797,-114.844,l;MT,Park,45.067,-109.906,l;MT,Park,45.421,-110.864,l;MT,Park,45.680,-110.551,lx;MT,Phillips,48.445,-107.638,l;MT,Phillips,48.483,-107.575,lx;MT,Powell,46.388,-112.843,l;MT,Powell,47.076,-113.193,l;MT,Ravalli,46.162,-114.510,l;MT,Silver Bow,45.917,-112.899,l;MT,Toole,48.825,-112.126,l;MT,Valley,48.242,-106.150,q;ND,Barnes,46.859,-98.430,l;ND,Barnes,47.151,-98.408,l;ND,Benson,48.227,-99.569,l;ND,Benson,48.354,-99.765,l;ND,Bottineau,48.963,-100.364,l;ND,Bottineau,48.977,-100.318,l;ND,Kidder,46.678,-100.031,l;ND,Kidder,46.942,-99.704,l;ND,McIntosh,46.263,-99.387,l;ND,McLean,47.607,-100.993,l;ND,Sheridan,47.813,-100.230,l;ND,Stutsman,47.052,-99.347,l;ND,Stutsman,47.177,-98.819,l;NE,Cherry,42.429,-101.400,l;NE,Cherry,42.439,-100.936,l;NE,Cherry,42.921,-101.883,l;NM,Sierra,33.075,-107.758,l;NV,Churchill,39.516,-118.903,l;NV,Douglas,38.842,-119.735,l;NV,Elko,41.295,-116.918,l;NV,Humboldt,41.790,-119.302,l;NV,Nye,37.607,-117.008,l;NV,Nye,37.871,-117.067,l;NV,Washoe,39.294,-119.953,l;NV,Washoe,41.701,-119.907,l;NY,Chautauqua,42.354,-79.316,l;NY,Delaware,42.094,-74.774,l;NY,Delaware,42.449,-74.866,l;NY,Delaware,42.459,-74.806,l;NY,Delaware,42.475,-74.927,l;NY,Fulton,43.088,-74.418,l;NY,Fulton,43.144,-74.523,q;NY,Fulton,43.173,-74.527,l;NY,Fulton,43.213,-74.231,l;NY,Fulton,43.226,-74.366,l;NY,Hamilton,43.341,-74.453,l;NY,Hamilton,43.379,-74.521,l;NY,Hamilton,43.491,-74.497,l;NY,Hamilton,43.520,-74.430,l;NY,Hamilton,43.594,-74.611,l;NY,Herkimer,42.904,-74.901,l;NY,Herkimer,43.290,-74.797,l;NY,Herkimer,43.895,-74.970,l;NY,Jefferson,44.292,-75.809,l;NY,Lewis,43.483,-75.531,l;NY,Lewis,44.169,-75.426,l;NY,Onondaga,43.181,-76.410,l;NY,Putnam,41.424,-73.843,l;NY,Rensselaer,42.620,-73.609,l;NY,Schoharie,42.599,-74.616,l;NY,St. Lawrence,44.369,-75.601,l;NY,St. Lawrence,44.503,-75.462,l;NY,Steuben,42.471,-77.562,l;NY,Steuben,42.492,-77.279,l;OH,Ashland,40.949,-82.357,l;OH,Stark,40.882,-81.145,l;OH,Summit,40.970,-81.532,l;OH,Summit,41.230,-81.472,l;OH,Williams,41.648,-84.768,l;OR,Baker,44.967,-118.232,l;OR,Baker,44.973,-117.188,l;OR,Baker,45.058,-117.114,l;OR,Columbia,45.727,-122.806,l;OR,Coos,42.707,-124.128,l;OR,Deschutes,43.641,-120.417,l;OR,Douglas,43.187,-122.504,l;OR,Grant,44.276,-118.660,l;OR,Grant,44.301,-118.954,l;OR,Grant,44.771,-118.805,q;OR,Harney,43.261,-119.014,l;OR,Hood River,45.599,-121.790,l;OR,Klamath,42.520,-122.275,l;OR,Lake,42.200,-119.718,l;OR,Lake,42.262,-120.789,l;OR,Lane,43.821,-122.037,l;OR,Lane,43.938,-121.926,l;OR,Malheur,43.215,-117.852,l;PA,Crawford,41.554,-80.368,l;PA,Lancaster,40.056,-76.452,l;PA,Sullivan,41.374,-76.692,q;SD,Brule,43.826,-99.037,l;SD,Clark,44.637,-97.640,l;SD,Clark,44.855,-97.737,l;SD,Day,45.239,-97.623,l;SD,Deuel,44.773,-96.592,l;SD,Grant,45.009,-96.676,l;SD,Kingsbury,44.479,-97.591,l;SD,Lake,44.169,-96.977,l;SD,Lawrence,44.563,-103.998,l;SD,Marshall,45.727,-97.265,l;SD,Moody,43.999,-96.790,l;SD,Pennington,43.969,-103.919,l;SD,Pennington,44.110,-103.881,l;SD,Roberts,45.477,-96.918,l;SD,Spink,44.770,-98.511,l;SD,Spink,44.891,-98.602,l;SD,Turner,43.297,-97.047,l;SD,Union,42.536,-96.534,q;TN,Lake,36.245,-89.529,lx;TX,Anderson,31.645,-95.784,l;TX,Bowie,33.661,-94.660,l;TX,Calhoun,28.570,-96.608,l;TX,Chambers,29.855,-94.721,l;TX,Edwards,30.216,-100.212,l;TX,Gregg,32.469,-94.833,l;TX,Hardin,30.335,-94.099,l;TX,Harris,29.569,-95.072,l;TX,Henderson,32.252,-96.232,l;TX,Jefferson,29.581,-94.336,l;TX,Jefferson,29.713,-93.870,l;TX,Jefferson,29.772,-93.982,l;TX,Leon,31.444,-95.714,l;TX,Liberty,30.235,-94.826,l;TX,Liberty,30.291,-94.810,l;TX,Madison,30.975,-96.236,l;TX,Red River,33.916,-95.240,l;TX,Walker,30.862,-95.446,l;UT,Beaver,38.186,-112.448,l;UT,Beaver,38.244,-112.525,l;UT,Beaver,38.380,-112.402,l;UT,Box Elder,41.605,-112.287,l;UT,Duchesne,40.617,-110.585,l;UT,Garfield,37.882,-111.865,l;UT,Garfield,37.943,-111.915,q;UT,Garfield,38.008,-111.907,l;UT,Grand,38.576,-109.139,l;UT,Iron,37.859,-113.605,l;UT,Piute,38.283,-111.888,l;UT,Sevier,38.595,-112.016,l;UT,Sevier,38.805,-111.546,l;UT,Wayne,38.207,-111.647,l;WA,Clallam,47.958,-123.727,l;WA,Ferry,48.512,-118.208,l;WA,Ferry,48.672,-118.766,q;WA,Jefferson,47.854,-122.716,l;WA,King,47.274,-122.311,l;WA,King,47.320,-121.988,l;WA,King,47.660,-121.742,l;WA,Lewis,46.395,-121.617,l;WA,Okanogan,48.597,-119.630,q;WA,Okanogan,48.597,-119.632,l;WA,Okanogan,48.914,-119.478,l;WA,Okanogan,48.931,-119.339,l;WA,Pierce,46.922,-122.308,l;WA,Skagit,48.434,-122.649,l;WA,Skagit,48.462,-122.237,l;WA,Snohomish,48.149,-121.930,l;WA,Snohomish,48.156,-122.021,l;WA,Spokane,47.463,-117.706,q;WA,Stevens,48.279,-117.656,l;WA,Thurston,46.887,-122.862,l;WA,Whatcom,48.662,-122.450,l;WA,Whatcom,48.817,-122.205,l;WA,Whitman,47.187,-117.665,l;WA,Yakima,46.325,-120.558,l;WA,Yakima,46.772,-120.835,l;WI,Ashland,46.199,-90.884,l;WI,Ashland,46.275,-90.883,l;WI,Barron,45.286,-91.691,l;WI,Barron,45.364,-91.653,l;WI,Barron,45.396,-92.121,l;WI,Barron,45.512,-92.101,l;WI,Barron,45.566,-91.840,l;WI,Barron,45.574,-91.909,l;WI,Bayfield,46.434,-91.264,l;WI,Bayfield,46.551,-91.443,l;WI,Burnett,45.920,-92.318,l;WI,Burnett,45.997,-92.221,l;WI,Chippewa,45.062,-91.294,l;WI,Chippewa,45.184,-91.380,l;WI,Chippewa,45.224,-91.268,l;WI,Columbia,43.412,-89.291,l;WI,Columbia,43.551,-89.463,l;WI,Dane,42.998,-89.290,l;WI,Dane,43.105,-89.047,l;WI,Dane,43.291,-89.662,l;WI,Dodge,43.233,-88.879,l;WI,Door,45.117,-87.093,l;WI,Door,45.191,-87.364,l;WI,Douglas,46.313,-91.565,l;WI,Douglas,46.461,-92.088,l;WI,Florence,45.717,-88.117,l;WI,Florence,45.728,-88.608,l;WI,Florence,45.739,-88.455,l;WI,Florence,45.740,-88.458,l;WI,Florence,45.875,-88.459,l;WI,Florence,45.899,-88.538,l;WI,Florence,45.937,-88.246,l;WI,Fond du Lac,43.657,-88.223,l;WI,Forest,45.410,-88.760,l;WI,Forest,45.410,-88.789,l;WI,Forest,45.948,-88.700,l;WI,Iron,46.110,-89.958,l;WI,Iron,46.261,-90.244,l;WI,Jefferson,42.904,-88.901,l;WI,Jefferson,43.001,-88.569,q;WI,Jefferson,43.046,-88.922,l;WI,Jefferson,43.063,-88.573,l;WI,Kenosha,42.502,-88.037,l;WI,La Crosse,43.985,-91.396,l;WI,Langlade,45.056,-89.076,l;WI,Langlade,45.123,-88.859,l;WI,Langlade,45.150,-88.741,l;WI,Lincoln,45.290,-89.663,l;WI,Lincoln,45.517,-89.558,l;WI,Manitowoc,43.960,-88.000,l;WI,Marathon,44.919,-89.291,l;WI,Marinette,45.137,-88.186,l;WI,Marinette,45.199,-88.179,l;WI,Marinette,45.317,-87.814,l;WI,Marinette,45.359,-87.900,l;WI,Marinette,45.603,-88.131,l;WI,Marquette,43.694,-89.582,l;WI,Marquette,43.759,-89.410,l;WI,Marquette,43.812,-89.381,l;WI,Marquette,43.823,-89.296,l;WI,Marquette,43.868,-89.590,l;WI,Marquette,43.883,-89.343,l;WI,Marquette,43.885,-89.265,l;WI,Milwaukee,42.927,-87.962,l;WI,Monroe,44.128,-90.951,l;WI,Oconto,45.242,-88.567,l;WI,Oneida,45.676,-89.187,l;WI,Oneida,45.706,-89.330,l;WI,Oneida,45.706,-89.425,l;WI,Oneida,45.774,-89.134,l;WI,Oneida,45.799,-89.653,l;WI,Ozaukee,43.374,-88.021,l;WI,Pierce,44.579,-92.537,l;WI,Polk,45.293,-92.557,l;WI,Polk,45.318,-92.195,l;WI,Polk,45.318,-92.439,l;WI,Polk,45.386,-92.475,l;WI,Polk,45.425,-92.390,l;WI,Polk,45.429,-92.227,l;WI,Polk,45.463,-92.168,l;WI,Polk,45.532,-92.181,l;WI,Polk,45.609,-92.649,l;WI,Portage,44.425,-89.226,l;WI,Portage,44.675,-89.283,l;WI,Price,45.750,-90.662,l;WI,Price,45.808,-90.134,l;WI,Price,45.944,-90.521,l;WI,Price,45.953,-90.590,l;WI,Price,45.969,-90.636,l;WI,Sawyer,45.774,-91.501,l;WI,Sawyer,45.840,-91.479,l;WI,Sawyer,45.867,-91.005,l;WI,Sawyer,45.957,-91.522,l;WI,Sawyer,45.973,-90.946,l;WI,Sawyer,45.995,-91.246,l;WI,Sawyer,45.997,-91.249,l;WI,Shawano,44.800,-88.437,l;WI,Shawano,44.829,-88.299,l;WI,Shawano,44.931,-88.760,l;WI,Shawano,44.944,-89.219,l;WI,Taylor,45.053,-90.866,l;WI,Taylor,45.103,-90.691,l;WI,Taylor,45.122,-90.640,l;WI,Taylor,45.191,-90.451,l;WI,Taylor,45.210,-90.580,l;WI,Taylor,45.267,-90.342,l;WI,Taylor,45.340,-90.111,l;WI,Vilas,45.945,-89.438,l;WI,Vilas,45.984,-89.343,l;WI,Vilas,46.180,-89.608,l;WI,Washburn,45.733,-91.659,l;WI,Washburn,45.941,-91.622,l;WI,Washburn,45.952,-91.930,l;WI,Washburn,46.136,-92.029,l;WI,Washington,43.222,-88.187,l;WI,Washington,43.318,-88.285,l;WI,Waupaca,44.280,-89.170,l;WI,Waupaca,44.371,-89.179,l;WI,Waupaca,44.586,-88.870,l;WI,Waupaca,44.638,-89.098,l;WI,Waushara,44.108,-89.335,l;WI,Waushara,44.166,-89.140,l;WI,Waushara,44.194,-89.408,l;WY,Big Horn,44.511,-107.380,l;WY,Fremont,43.337,-109.428,l;WY,Fremont,43.473,-109.561,l;WY,Fremont,43.699,-109.954,l;WY,Fremont,43.713,-109.519,l;WY,Natrona,43.037,-106.195,l;WY,Sublette,42.684,-109.280,l;WY,Sublette,42.691,-110.535,l;WY,Sublette,42.926,-109.777,l;WY,Sublette,43.374,-109.935,l;WY,Sublette,43.376,-109.935,l;WY,Sweetwater,42.081,-108.181,l;WY,Teton,43.879,-110.231,l
+Mud Lake 129-005 Dam|CA,Modoc,41.550,-120.495,d
+Mud Lake Ambulance|ID,Jefferson,43.842,-112.479,
+Mud Lake Bog|MI,Berrien,41.829,-86.432,p
+Mud Lake Bog Nature Preserve|OH,Williams,41.648,-84.768,p
+Mud Lake Bog State Natural Area|WI,Waupaca,44.638,-89.098,p
+Mud Lake Campground|MT,Granite,46.234,-113.760,
+Mud Lake Cemetery|MI,Hillsdale,41.811,-84.514,g;WI,Rusk,45.311,-91.346,g
+Mud Lake Chapel|IN,Fulton,40.967,-86.172,c
+Mud Lake Church|MI,Montcalm,43.236,-84.974,c;MS,Panola,34.393,-90.171,c
+Mud Lake County Park|MN,Wright,45.151,-94.145,p
+Mud Lake Cow Camp|ID,Canyon,43.796,-116.557,
+Mud Lake Cutoff Trail|OR,Lane,43.939,-121.923,t
+Mud Lake Dam|AL,Tuscaloosa,33.227,-87.183,d;ID,Jefferson,43.873,-112.407,d;MN,Kanabec,45.897,-93.160,d;MT,Beaverhead,44.608,-112.181,d;MT,Beaverhead,45.653,-113.396,d;MT,Granite,46.325,-113.001,d;MT,Powell,46.388,-112.843,d;OR,Lake,42.212,-119.717,d;UT,Sevier,38.808,-111.546,d
+Mud Lake Falls|ME,Washington,45.689,-67.731,f
+Mud Lake Gravel Pit|SD,Pennington,44.111,-103.882,n
+Mud Lake Lean-to|NY,Hamilton,43.343,-74.455,
+Mud Lake Lookout|MN,Cass,47.277,-94.024,
+Mud Lake Mine|CO,Boulder,39.963,-105.510,n
+Mud Lake Mountain|MT,Flathead,47.642,-113.314,m;NY,Hamilton,43.353,-74.445,m;NY,Hamilton,43.378,-74.508,m;OR,Douglas,43.189,-122.497,m
+Mud Lake Number 4|TX,Calhoun,28.666,-96.543,l
+Mud Lake Number 4 Levee|TX,Calhoun,28.667,-96.540,d
+Mud Lake Number One|WI,Forest,45.490,-88.671,l
+Mud Lake Number Two|WI,Forest,45.486,-88.646,l
+Mud Lake Park|MN,Dakota,44.908,-93.100,p;MN,Hennepin,45.061,-93.460,p
+Mud Lake Recreation Site|OR,Union,44.965,-118.233,
+Mud Lake Reservoir|CA,Modoc,41.552,-120.495,l;OR,Lake,42.216,-119.713,l;SD,Brown,45.792,-98.253,q;UT,Juab,39.772,-113.680,l
+Mud Lake Reservoir Number Two|OR,Malheur,43.082,-117.493,l
+Mud Lake School|MI,Delta,45.693,-86.668,s;MO,Ralls,39.507,-91.376,sx;NY,Otsego,42.595,-74.681,sx;WI,Taylor,45.338,-90.119,sx
+Mud Lake State Forest Campground|MI,Clare,43.907,-85.078,
+Mud Lake State Natural Area|WI,Door,45.113,-87.096,p
+Mud Lake State Public Hunting Grounds|WI,Columbia,43.414,-89.285,p
+Mud Lake State Public Shooting Area|SD,Deuel,44.768,-96.591,p;SD,Grant,45.009,-96.675,p
+Mud Lake State Wildlife Area|WI,Door,45.117,-87.100,p
+Mud Lake State Wildlife Management Area|MN,Morrison,46.020,-94.513,p
+Mud Lake Strand|FL,Collier,26.263,-81.363,q
+Mud Lake Swamp|FL,Baker,30.200,-82.228,q;MI,Allegan,42.570,-86.129,q
+Mud Lake Tank|AZ,Coconino,34.640,-111.324,l;AZ,Coconino,34.919,-111.359,l
+Mud Lake Trail|OR,Deschutes,44.011,-121.726,t;OR,Grant,44.262,-118.634,t;OR,Lane,43.936,-121.924,t
+Mud Lake Trail System|MN,Cass,47.257,-94.069,t
+Mud Lake Wildlife Management Area|ID,Jefferson,43.899,-112.392,
+Mud Lake-Radley Creek Savanna State Natural Area|WI,Waupaca,44.281,-89.170,p
+Mud Lake/West Jefferson County Airport|ID,Jefferson,43.851,-112.502,a
+Mud Lakes|AR,Arkansas,34.166,-91.091,l;CA,El Dorado,39.020,-120.284,l;CA,Fresno,37.112,-119.076,l;CA,Madera,37.546,-119.418,l;CO,Park,39.553,-105.498,l;FL,Monroe,25.483,-81.055,l;MI,Charlevoix,45.125,-84.804,l;MI,Iron,46.123,-88.361,l;MI,Kalamazoo,42.369,-85.695,l;MI,Washtenaw,42.310,-84.102,l;NE,Morrill,41.823,-102.752,l;TX,Panola,32.283,-94.320,l;WA,Mason,47.127,-123.222,q;WY,Lincoln,42.049,-110.505,l
+Mud Landing|AL,Baldwin,30.925,-87.876,;FL,Wakulla,29.999,-84.435,
+Mud Lane School|IL,Livingston,41.068,-88.876,sx
+Mud Lick Bridge|KY,Fleming,38.424,-83.824,r
+Mud Lick Church|KY,Bath,38.093,-83.637,c;KY,Boone,38.879,-84.698,cx;KY,Clay,37.048,-83.618,c
+Mud Lick Hiking Trails|OH,Preble,39.577,-84.743,t
+Mud Lick Mountain|AR,Yell,34.765,-93.701,m
+Mud Lick School|KY,Clay,37.049,-83.659,s
+Mud Lick Youth Camp|KY,Bath,38.067,-83.657,
+Mud Mandall Lake|CO,Garfield,40.052,-107.113,l
+Mud Meadow|NV,Humboldt,41.329,-119.184,q
+Mud Meadow Reservoir|NV,Humboldt,41.322,-119.167,l
+Mud Meetinghouse|KY,Mercer,37.724,-84.863,c
+Mud Mill Cemetery|ME,Kennebec,44.294,-69.658,g
+Mud Millpond|DE,Kent,39.071,-75.740,l
+Mud Mills|OH,Portage,41.301,-81.202,x
+Mud Mine|WY,Sweetwater,41.281,-108.939,n
+Mud Minnow Lake|WI,Vilas,45.879,-89.258,l
+Mud Mountain|AZ,Mohave,36.676,-113.785,m;NM,Sierra,33.156,-107.308,m;WA,King,47.146,-121.939,m
+Mud Mountain Dam|WA,King,47.141,-121.933,d
+Mud Mountain Lake|WA,King,47.141,-121.933,l
+Mud Number One Tank|AZ,Yavapai,34.484,-111.580,l
+Mud Pass|LA,Cameron,29.792,-93.427,b;WY,Teton,43.424,-110.994,w
+Mud Path Bay|FL,Holmes,30.798,-85.714,q
+Mud Peak|WY,Teton,43.438,-111.017,m
+Mud Pike Church|IN,Daviess,38.889,-87.035,c;IN,Ripley,39.169,-85.234,c
+Mud Pike School|VA,Page,38.652,-78.483,sx
+Mud Point|CT,New London,41.333,-71.984,;FL,Miami-Dade,25.312,-80.374,;LA,Iberia,29.799,-91.848,;LA,Vermilion,29.721,-92.151,;MD,Somerset,38.071,-75.795,;TX,Calhoun,28.606,-96.484,;VA,Gloucester,37.323,-76.410,;VT,Grand Isle,44.932,-73.313,
+Mud Point School|MO,Ozark,36.527,-92.643,sx
+Mud Pond|AR,White,35.202,-91.462,l;CT,Litchfield,41.674,-73.457,l;FL,Alachua,29.487,-82.376,l;FL,Holmes,30.771,-85.865,l;FL,Holmes,30.808,-85.879,l;FL,Lake,29.055,-81.561,l;MA,Barnstable,41.726,-70.026,l;MA,Berkshire,42.219,-73.016,l;MA,Berkshire,42.221,-73.149,l;MA,Berkshire,42.238,-73.104,l;MA,Berkshire,42.367,-73.182,l;MA,Berkshire,42.420,-73.301,l;MA,Middlesex,42.304,-71.340,l;MA,Middlesex,42.573,-71.198,l;MA,Worcester,42.227,-72.057,l;MA,Worcester,42.304,-71.751,l;MA,Worcester,42.628,-72.083,l;ME,Androscoggin,44.070,-70.422,l;ME,Androscoggin,44.220,-70.298,l;ME,Androscoggin,44.226,-70.261,l;ME,Aroostook,45.876,-68.405,l;ME,Aroostook,45.963,-68.193,l;ME,Aroostook,46.039,-68.006,l;ME,Aroostook,46.212,-68.098,l;ME,Aroostook,46.631,-68.362,l;ME,Aroostook,46.713,-69.897,l;ME,Aroostook,46.770,-68.771,l;ME,Aroostook,46.778,-68.683,l;ME,Aroostook,46.838,-68.952,l;ME,Aroostook,46.947,-68.938,l;ME,Aroostook,47.345,-69.100,l;ME,Franklin,44.711,-70.233,l;ME,Franklin,44.844,-70.488,l;ME,Franklin,44.899,-70.641,l;ME,Franklin,45.165,-70.612,l;ME,Franklin,45.252,-70.494,l;ME,Franklin,45.380,-70.774,l;ME,Franklin,45.523,-70.680,l;ME,Hancock,44.634,-68.089,l;ME,Hancock,44.679,-68.720,l;ME,Hancock,44.713,-68.592,l;ME,Kennebec,44.156,-69.941,l;ME,Kennebec,44.199,-69.975,l;ME,Kennebec,44.485,-69.543,l;ME,Oxford,43.931,-70.758,l;ME,Oxford,44.095,-70.454,l;ME,Oxford,44.191,-70.465,l;ME,Oxford,44.212,-70.625,q;ME,Oxford,44.235,-70.922,l;ME,Oxford,44.241,-70.315,l;ME,Oxford,44.242,-70.780,l;ME,Oxford,44.294,-70.650,l;ME,Oxford,44.447,-70.434,l;ME,Penobscot,44.829,-69.146,l;ME,Penobscot,45.548,-68.121,l;ME,Penobscot,45.799,-68.669,l;ME,Penobscot,46.202,-68.711,l;ME,Piscataquis,45.098,-69.387,l;ME,Piscataquis,45.134,-69.508,l;ME,Piscataquis,45.286,-68.894,l;ME,Piscataquis,45.357,-69.296,l;ME,Piscataquis,45.363,-69.470,l;ME,Piscataquis,45.431,-69.254,l;ME,Piscataquis,45.434,-69.697,l;ME,Piscataquis,45.435,-69.513,l;ME,Piscataquis,45.559,-69.524,l;ME,Piscataquis,45.668,-69.011,l;ME,Piscataquis,45.800,-68.954,l;ME,Piscataquis,45.963,-69.287,l;ME,Piscataquis,46.179,-69.315,l;ME,Piscataquis,46.404,-69.596,l;ME,Somerset,44.759,-69.538,l;ME,Somerset,44.888,-69.509,l;ME,Somerset,44.919,-69.901,l;ME,Somerset,44.981,-69.751,l;ME,Somerset,45.005,-69.500,l;ME,Somerset,45.347,-69.732,l;ME,Somerset,45.360,-70.417,l;ME,Somerset,45.387,-69.915,l;ME,Somerset,45.446,-69.920,l;ME,Somerset,45.613,-70.452,l;ME,Somerset,45.616,-70.311,l;ME,Somerset,45.731,-70.126,l;ME,Somerset,45.739,-70.254,l;ME,Waldo,44.392,-69.427,l;ME,Waldo,44.411,-69.329,l;ME,York,43.393,-70.753,l;ME,York,43.613,-70.879,l;MI,Alcona,44.695,-83.376,l;MI,Oakland,42.509,-83.481,l;NH,Belknap,43.603,-71.545,l;NH,Cheshire,42.769,-72.304,l;NH,Cheshire,42.893,-72.018,l;NH,Cheshire,42.903,-72.018,l;NH,Coos,44.392,-71.518,l;NH,Coos,44.565,-71.276,l;NH,Coos,44.638,-71.156,l;NH,Coos,44.660,-71.109,l;NH,Coos,44.699,-71.276,l;NH,Coos,44.903,-71.303,l;NH,Coos,45.083,-71.378,l;NH,Coos,45.114,-71.278,l;NH,Grafton,43.566,-71.962,l;NH,Grafton,43.800,-72.039,l;NH,Grafton,43.897,-71.700,l;NH,Grafton,44.020,-71.861,l;NH,Grafton,44.109,-71.705,l;NH,Grafton,44.112,-71.816,l;NH,Hillsborough,42.951,-71.883,l;NH,Hillsborough,43.113,-71.842,l;NH,Hillsborough,43.140,-71.898,l;NH,Hillsborough,43.187,-71.996,l;NH,Merrimack,43.138,-71.835,l;NH,Merrimack,43.160,-71.771,l;NH,Merrimack,43.312,-71.772,l;NH,Merrimack,43.451,-71.831,l;NH,Rockingham,43.177,-71.284,l;NH,Sullivan,43.129,-72.067,l;NH,Sullivan,43.351,-72.079,l;NH,Sullivan,43.562,-72.318,l;NJ,Sussex,41.093,-74.604,l;NJ,Sussex,41.141,-74.516,l;NJ,Warren,40.979,-74.864,l;NJ,Warren,41.023,-74.911,l;NY,Broome,42.038,-75.582,l;NY,Cayuga,43.139,-76.663,l;NY,Cayuga,43.187,-76.591,l;NY,Chenango,42.358,-75.530,l;NY,Clinton,44.507,-73.836,l;NY,Clinton,44.562,-73.924,l;NY,Clinton,44.563,-73.671,l;NY,Clinton,44.589,-73.773,l;NY,Clinton,44.626,-73.821,l;NY,Clinton,44.754,-73.856,l;NY,Delaware,41.997,-74.960,l;NY,Dutchess,41.902,-73.809,l;NY,Essex,43.835,-73.593,l;NY,Essex,43.838,-74.146,l;NY,Essex,43.843,-74.228,l;NY,Essex,43.881,-74.256,l;NY,Essex,43.882,-73.939,l;NY,Essex,43.916,-73.555,l;NY,Essex,43.974,-73.563,l;NY,Essex,44.121,-73.509,l;NY,Essex,44.216,-73.896,l;NY,Essex,44.308,-73.542,l;NY,Essex,44.451,-73.501,l;NY,Franklin,44.360,-74.490,l;NY,Franklin,44.392,-74.358,l;NY,Franklin,44.461,-74.412,l;NY,Franklin,44.511,-74.536,l;NY,Franklin,44.522,-74.289,l;NY,Franklin,44.538,-74.095,l;NY,Franklin,44.662,-74.500,l;NY,Franklin,44.737,-74.065,l;NY,Hamilton,43.352,-74.599,l;NY,Hamilton,43.375,-74.675,l;NY,Hamilton,43.748,-74.198,q;NY,Hamilton,43.899,-74.452,l;NY,Hamilton,43.980,-74.722,l;NY,Hamilton,44.016,-74.423,l;NY,Herkimer,43.269,-74.724,l;NY,Herkimer,43.550,-74.937,l;NY,Herkimer,43.695,-74.860,l;NY,Herkimer,43.981,-74.924,l;NY,Lewis,43.975,-75.219,l;NY,Lewis,44.164,-75.374,l;NY,Livingston,42.882,-77.560,l;NY,Madison,42.805,-75.550,l;NY,Onondaga,42.988,-76.406,l;NY,Onondaga,42.999,-76.285,l;NY,Oswego,43.378,-76.550,l;NY,Oswego,43.442,-76.362,l;NY,Putnam,41.384,-73.723,l;NY,Rensselaer,42.566,-73.540,l;NY,St. Lawrence,44.103,-75.036,l;NY,St. Lawrence,44.175,-75.132,l;NY,St. Lawrence,44.233,-75.253,l;NY,St. Lawrence,44.257,-75.130,l;NY,St. Lawrence,44.273,-75.425,l;NY,St. Lawrence,44.411,-75.050,l;NY,St. Lawrence,44.420,-74.796,l;NY,St. Lawrence,44.585,-74.644,l;NY,Suffolk,41.289,-71.931,l;NY,Sullivan,41.550,-74.835,l;NY,Sullivan,41.672,-74.974,l;NY,Sullivan,41.880,-74.959,l;NY,Sullivan,41.891,-74.742,l;NY,Sullivan,41.948,-74.799,l;NY,Tompkins,42.547,-76.266,l;NY,Ulster,41.694,-74.312,l;NY,Warren,43.388,-73.614,q;NY,Warren,43.515,-73.984,l;NY,Warren,43.549,-73.769,l;NY,Warren,43.650,-74.086,l;NY,Warren,43.748,-74.011,l;NY,Washington,43.266,-73.427,l;NY,Washington,43.555,-73.490,l;NY,Washington,43.725,-73.448,l;NY,Wayne,43.153,-77.059,l;PA,Bradford,41.648,-76.816,l;PA,Bradford,41.662,-76.664,l;PA,Lackawanna,41.384,-75.527,l;PA,Lackawanna,41.611,-75.678,l;PA,Lackawanna,41.631,-75.548,l;PA,Luzerne,41.157,-76.009,l;PA,Luzerne,41.224,-75.680,l;PA,Pike,41.274,-75.185,l;PA,Susquehanna,41.671,-76.041,l;PA,Susquehanna,41.691,-75.812,l;PA,Susquehanna,41.710,-75.623,l;PA,Wayne,41.559,-75.146,l;PA,Wayne,41.635,-75.372,l;PA,Wayne,41.794,-75.331,l;PA,Wayne,41.815,-75.472,l;PA,Wayne,41.879,-75.335,l;VA,Rockingham,38.492,-79.113,l;VT,Addison,43.766,-73.270,l;VT,Bennington,42.832,-73.042,l;VT,Bennington,43.223,-72.873,l;VT,Caledonia,44.307,-72.213,l;VT,Caledonia,44.678,-72.139,l;VT,Essex,44.579,-71.739,l;VT,Essex,44.600,-71.815,l;VT,Essex,44.737,-71.672,l;VT,Essex,44.820,-71.821,l;VT,Lamoille,44.606,-72.504,l;VT,Lamoille,44.698,-72.520,l;VT,Lamoille,44.741,-72.471,l;VT,Orange,43.851,-72.253,l;VT,Orange,43.990,-72.700,l;VT,Orleans,44.578,-72.353,l;VT,Orleans,44.633,-72.232,l;VT,Orleans,44.639,-72.394,l;VT,Orleans,44.749,-72.024,l;VT,Orleans,44.770,-71.946,l;VT,Orleans,44.782,-72.240,l;VT,Orleans,44.886,-72.019,l;VT,Orleans,44.917,-72.044,l;VT,Orleans,44.929,-72.014,l;VT,Orleans,44.936,-72.029,l;VT,Rutland,43.744,-73.329,l;VT,Washington,44.277,-72.339,l;VT,Washington,44.394,-72.386,l;VT,Washington,44.432,-72.356,l;VT,Washington,44.488,-72.393,l
+Mud Pond Dam|NH,Cheshire,42.904,-72.017,d;NH,Coos,44.900,-71.301,d;NJ,Sussex,41.140,-74.520,d;PA,Bradford,41.653,-76.663,d
+Mud Pond Gap|VA,Rockingham,38.494,-79.105,w
+Mud Pond Gap Trail|VA,Rockingham,38.487,-79.104,t
+Mud Pond Lake|NH,Coos,44.593,-71.128,l
+Mud Pond Mountain|NY,Franklin,44.523,-74.083,m;NY,Hamilton,44.036,-74.434,m;PA,Pike,41.281,-75.176,m
+Mud Pond Swamp|NY,Sullivan,41.630,-74.915,q
+Mud Ponds|MA,Berkshire,42.348,-73.376,l;ME,Cumberland,43.853,-70.437,l;NY,Warren,43.563,-74.177,l;VT,Essex,44.828,-71.929,l
+Mud Portage Lake|MN,Cass,46.878,-94.379,l
+Mud Pot Dam|MT,Valley,47.852,-107.017,d
+Mud Pot Waterhole|OR,Harney,42.207,-119.301,l
+Mud Prairie Lake|FL,Marion,29.104,-81.885,l
+Mud Puddle Pit|OR,Malheur,43.110,-118.013,l
+Mud Puppy Lake|OR,Linn,44.685,-122.067,l
+Mud Reservoir|CO,Montezuma,37.506,-108.220,l;ID,Owyhee,42.074,-116.299,l;OR,Crook,44.300,-119.663,l;OR,Lake,42.201,-119.695,l
+Mud River Baptist Church|WV,Cabell,38.418,-82.240,c
+Mud River CSX Overpass|WV,Cabell,38.437,-82.163,r
+Mud River Cemetery|WV,Cabell,38.418,-82.240,g
+Mud River Covered Bridge|WV,Cabell,38.431,-82.140,r
+Mud River Dam|MN,Beltrami,47.885,-94.904,d
+Mud River Mine School|KY,Muhlenberg,37.135,-86.940,s
+Mud River Pool|MN,Marshall,48.364,-95.920,l;MN,Marshall,48.365,-95.927,l
+Mud River Reservoir|MN,Beltrami,47.885,-94.904,l
+Mud River Union School|KY,Muhlenberg,37.162,-86.980,s
+Mud River Valley School|KY,Logan,36.868,-86.832,s
+Mud River Volunteer Fire Department|WV,Lincoln,38.128,-82.007,
+Mud Road Farm|NY,Fulton,43.010,-74.509,
+Mud Run Cemetery|IL,Shelby,39.246,-88.898,g;OH,Clark,39.844,-83.939,g;OH,Tuscarawas,40.406,-81.462,g
+Mud Run Church|WV,Mason,38.713,-82.143,c
+Mud Run Dam|PA,Schuylkill,40.770,-76.230,d
+Mud Run Mountain|VA,Alleghany,37.704,-79.999,m
+Mud Run Park|OH,Summit,41.054,-81.574,p
+Mud Run Reservoir|MT,Valley,48.009,-106.636,l;PA,Schuylkill,40.769,-76.235,l
+Mud Run School|IL,Shelby,39.246,-88.900,sx;OH,Clermont,39.225,-84.270,sx;OH,Huron,41.109,-82.787,sx;OH,Noble,39.881,-81.373,sx;WV,Barbour,39.091,-79.918,sx;WV,Jackson,38.874,-81.686,sx
+Mud Run Swamp|PA,Luzerne,41.207,-75.788,q
+Mud School|IL,Winnebago,42.363,-89.238,sx;OH,Carroll,40.588,-81.070,sx;OH,Mahoning,41.025,-80.737,sx;PA,Fayette,40.113,-79.515,sx;WV,Boone,38.056,-81.939,s
+Mud Schoolhouse Corners|NY,Tompkins,42.574,-76.289,
+Mud Seep Tank|AZ,Coconino,35.113,-112.129,l
+Mud Slash School|KY,Monroe,36.749,-85.834,sx
+Mud Slough|CA,Merced,37.088,-120.795,l;IL,Hancock,40.273,-91.461,lx;IL,Mason,40.094,-90.101,l;IL,Rock Island,41.445,-90.781,l;MN,Martin,43.580,-94.571,l;MO,Lincoln,39.218,-90.731,l;OR,Multnomah,45.600,-122.701,l
+Mud Sock Cemetery|OH,Athens,39.397,-81.964,g
+Mud Spring|NV,Nye,36.935,-116.920,x;NV,Washoe,41.561,-119.549,l
+Mud Spring Butte|OR,Crook,44.132,-119.803,m
+Mud Spring Cabin|MT,Carbon,45.012,-108.834,
+Mud Spring Camp|OR,Klamath,42.105,-120.933,x
+Mud Spring Community Club|WA,Douglas,47.830,-119.813,
+Mud Spring Gap|CA,Tulare,36.471,-119.145,w
+Mud Spring Hills|UT,Iron,37.951,-113.184,m
+Mud Spring Knoll|AZ,Apache,34.212,-109.776,m
+Mud Spring Mesa|AZ,Graham,32.905,-110.200,m;NM,Catron,33.419,-109.047,m
+Mud Spring Mine|NV,Lander,40.375,-116.612,n;NV,Lander,40.387,-116.732,n
+Mud Spring Mountain|NM,Grant,32.979,-108.815,m;NM,Sierra,33.187,-107.789,m;OR,Klamath,42.079,-122.208,m
+Mud Spring Pond|OR,Baker,44.574,-118.131,l
+Mud Spring Ranch|CO,Garfield,39.803,-107.667,
+Mud Spring Reservoir|CO,Montezuma,37.498,-108.318,l;CO,Montrose,38.153,-108.136,l;OR,Harney,42.834,-119.260,l
+Mud Spring Reservoir Number 1|UT,Duchesne,40.520,-110.318,l
+Mud Spring Reservoir Number 3|UT,Duchesne,40.545,-110.309,l
+Mud Spring Station|NM,Rio Arriba,36.479,-106.865,x
+Mud Spring Tank|AZ,Coconino,34.959,-111.545,l;AZ,Navajo,33.596,-109.962,l;NM,Grant,32.973,-108.838,l;TX,Stephens,32.695,-98.599,l
+Mud Spring Trailhead|AZ,Maricopa,33.701,-111.363,
+Mud Spring Windmill|NM,Grant,32.986,-108.840,;TX,Mitchell,32.153,-100.957,
+Mud Springs|NV,Nye,39.000,-117.997,
+Mud Springs Canyon Tank|AZ,Greenlee,33.398,-109.460,l
+Mud Springs Corral|AZ,Greenlee,33.284,-109.154,;AZ,Greenlee,33.416,-109.449,;AZ,Greenlee,33.434,-109.433,
+Mud Springs Knoll|AZ,Graham,32.800,-109.837,m
+Mud Springs Lake|WY,Sweetwater,41.914,-107.706,l
+Mud Springs Mountain|NM,Grant,32.891,-107.904,m
+Mud Springs Placer Mine|NV,Lander,40.383,-116.732,n
+Mud Springs Pond|ID,Owyhee,42.948,-116.940,l
+Mud Springs Pony Express Station|NE,Morrill,41.483,-103.025,x
+Mud Springs Ranch|AZ,Cochise,31.515,-109.480,;NM,Hidalgo,32.758,-108.865,;NV,Pershing,40.516,-117.611,;WY,Sweetwater,41.317,-108.919,
+Mud Springs Recreation Site|OR,Crook,44.302,-119.647,
+Mud Springs Reservoir|ID,Lewis,46.199,-116.585,l;WY,Carbon,41.786,-106.665,l
+Mud Springs Saddle|NV,Lincoln,37.428,-114.195,w
+Mud Springs School|MT,Rosebud,46.792,-107.057,sx;NE,Morrill,41.486,-103.063,s
+Mud Springs Tank|AZ,Graham,32.801,-109.840,l
+Mud Springs Tank Number 1|NM,Sierra,33.181,-107.332,l
+Mud Springs Tank Number One|AZ,Greenlee,33.398,-109.437,l
+Mud Springs Tank Number Two|AZ,Greenlee,33.409,-109.454,l
+Mud Springs Trail Forty-nine|AZ,Greenlee,33.417,-109.450,t
+Mud Springs Underpass|AZ,Yavapai,34.065,-112.143,
+Mud Swamp|AL,Washington,31.360,-87.993,q;FL,Bradford,29.863,-82.314,q;FL,Lafayette,29.867,-83.246,q;FL,Liberty,30.059,-84.877,q;FL,Liberty,30.369,-85.016,q;FL,Washington,30.595,-85.642,q;GA,Lowndes,30.772,-83.339,q;GA,Pierce,31.328,-82.100,q;LA,St. Tammany,30.547,-89.858,q;PA,Carbon,40.984,-75.605,q
+Mud Swamp / New River Wilderness|FL,Liberty,30.064,-84.879,
+Mud Tank|AZ,Apache,33.608,-109.717,l;AZ,Apache,33.963,-109.380,l;AZ,Coconino,34.319,-110.776,l;AZ,Coconino,34.871,-111.089,l;AZ,Coconino,34.960,-111.628,l;AZ,Coconino,35.119,-112.196,l;AZ,Coconino,35.409,-112.699,l;AZ,Coconino,35.559,-112.179,l;AZ,Gila,33.865,-110.448,l;AZ,Graham,32.627,-109.329,l;AZ,Mohave,35.472,-113.573,l;AZ,Mohave,35.511,-113.553,l;AZ,Navajo,34.081,-110.651,l;AZ,Navajo,34.169,-110.068,l;AZ,Navajo,34.487,-110.676,l;AZ,Pima,31.717,-111.198,l;AZ,Pima,32.306,-110.691,l;AZ,Santa Cruz,31.370,-111.061,l;AZ,Yavapai,33.985,-112.417,l;AZ,Yavapai,34.494,-111.583,l;AZ,Yavapai,34.816,-112.711,l;NM,Catron,33.216,-108.846,l;NM,Catron,33.342,-108.969,l;NM,Catron,34.376,-108.103,l;NM,Socorro,33.808,-107.129,l;TX,Culberson,30.742,-104.885,l;TX,Jeff Davis,30.929,-104.327,l;TX,Zavala,29.086,-99.917,l
+Mud Tank Number Two|AZ,Yavapai,34.501,-111.576,l
+Mud Tanks Mesa|AZ,Yavapai,34.482,-111.628,m
+Mud Tanks Trail Fifty|AZ,Yavapai,34.494,-111.635,t
+Mud Tavern Hill|AL,Morgan,34.528,-87.085,m
+Mud Tavern School|TN,Davidson,36.153,-86.684,sx
+Mud Tavern Volunteer Fire Rescue Station 1|AL,Morgan,34.517,-87.080,
+Mud Tavern Volunteer Fire and Rescue Station 2|AL,Morgan,34.553,-87.078,
+Mud Tunnel|CA,Trinity,40.799,-122.924,v;KY,Lee,37.556,-83.573,v;VA,Alleghany,37.802,-80.059,v
+Mud Tunnel Hollow Mine|TN,Cocke,35.924,-83.096,n
+Mud Turtle Pond|NH,Grafton,43.863,-72.112,l;WI,Kenosha,42.624,-88.126,l
+Mud Turtle Reservoir|MT,Powder River,45.281,-105.970,l
+Mud Valley|GA,Clinch,30.890,-82.693,
+Mud Valley Cemetery|IL,Schuyler,40.182,-90.338,g
+Mud Valley Church|IL,Schuyler,40.182,-90.338,c
+Mud Valley School|OH,Holmes,40.479,-81.756,sx;OH,Holmes,40.538,-81.685,sx
+Mud Windmill|NV,Mineral,38.906,-118.250,
+Mud-Goose Lake|MN,Cass,47.268,-93.955,l
+Mud-Goose Lake Dam|MN,Cass,47.268,-93.955,d
+Mudbaden|MN,Scott,44.692,-93.618,
+Mudbridge Cemetery|GA,Pike,33.007,-84.290,g
+Mudbridge Church|GA,Pike,33.007,-84.290,c
+Mudcat Island|WI,Vernon,43.643,-91.239,i
+Mudcat Lake|GA,Irwin,31.552,-83.418,l
+Mudd Building|MA,Middlesex,42.362,-71.088,
+Mudd Butte Cemetery|SD,Meade,44.994,-102.861,g
+Mudd Cemetery|NC,Scotland,34.801,-79.613,g
+Mudd Chemistry Building|NY,Dutchess,41.686,-73.895,
+Mudd Hall|CA,Santa Clara,37.432,-122.173,;MA,Suffolk,42.336,-71.104,
+Mudd House|MO,St. Louis,38.644,-90.314,
+Mudd Lake|FL,Orange,28.354,-81.651,l;MI,Cass,41.843,-86.159,l;MI,Keweenaw,47.476,-87.948,l;MT,Deer Lodge,45.911,-113.416,l;NE,Logan,41.651,-100.436,l;TX,Bowie,33.291,-94.548,l
+Mudd Lake Dam|MO,Warren,38.870,-91.000,d
+Mudd Park Number 2|OK,Tulsa,36.084,-95.933,p
+Mudd Pond|VT,Rutland,43.737,-73.146,l
+Mudd School|MO,Monroe,39.529,-91.726,sx;MO,Montgomery,39.030,-91.287,sx
+Mudd's Vineyard|NY,Suffolk,41.061,-72.449,
+Mudderbach Tank|AZ,Coconino,35.867,-111.932,l
+Muddlety Elementary School|WV,Nicholas,38.368,-80.828,sx
+Muddlety United Methodist Church|WV,Nicholas,38.371,-80.820,c
+Mudds Landing|IL,Randolph,38.013,-90.054,
+Mudds Marsh|MD,Charles,38.363,-77.208,q
+Muddy|IA,Calhoun,42.369,-94.455,x;MS,Tippah,34.815,-88.922,x
+Muddy Bay|FL,Charlotte,26.953,-82.118,b;SC,Charleston,33.058,-79.416,b
+Muddy Bayou|MI,Clare,44.153,-84.872,q
+Muddy Bayou Cemetery|MS,Tallahatchie,34.066,-90.389,g
+Muddy Branch School|AL,Tuscaloosa,33.258,-87.348,sx;KY,Martin,37.821,-82.506,s
+Muddy Branch Square Shopping Center|MD,Montgomery,39.115,-77.217,
+Muddy Bridge Dock|RI,Providence,41.818,-71.405,x
+Muddy Bridge Mine|WY,Carbon,41.284,-107.705,n
+Muddy Brook Fire Department Station 75|CT,Windham,41.986,-71.990,
+Muddy Brook School|VT,Chittenden,44.453,-73.118,s
+Muddy Canyon Spring Tank|AZ,Greenlee,33.627,-109.054,l;AZ,Greenlee,33.627,-109.062,l
+Muddy Cemetery - West|MO,Daviess,39.993,-94.177,g
+Muddy Church|IL,Pope,37.152,-88.463,cx
+Muddy Corners|OH,Darke,40.036,-84.433,
+Muddy Cove|FL,Charlotte,26.971,-82.180,b;FL,Putnam,29.389,-81.676,b;MA,Dukes,41.372,-70.664,b;MA,Plymouth,41.751,-70.660,b;MD,Dorchester,38.243,-75.945,b;MD,Talbot,38.725,-76.297,b;NC,Jones,35.055,-77.152,b;VA,Isle of Wight,36.915,-76.515,b
+Muddy Cove Marshes|MA,Plymouth,41.755,-70.656,q
+Muddy Cove Pond|MA,Bristol,41.814,-71.131,l
+Muddy Cove Pond Dam|MA,Bristol,41.813,-71.129,d
+Muddy Creek|MD,Dorchester,38.161,-76.074,b;MD,Queen Anne's,38.971,-76.231,b;MD,Somerset,37.952,-75.885,b
+Muddy Creek Airport|OR,Baker,44.939,-118.014,a;OR,Benton,44.438,-123.310,a;PA,Greene,39.922,-79.948,a
+Muddy Creek B S A Dam|NC,McDowell,35.595,-81.868,d
+Muddy Creek B S A Lake|NC,McDowell,35.592,-81.871,l
+Muddy Creek Bay|OH,Ottawa,41.456,-83.002,b
+Muddy Creek Cemetery|MT,Big Horn,45.574,-106.741,g;PA,Butler,40.975,-79.974,g;PA,Lancaster,40.226,-76.083,g;TN,Sullivan,36.481,-82.365,g;UT,Emery,38.974,-111.216,g
+Muddy Creek Charter School|OR,Benton,44.460,-123.338,s
+Muddy Creek Church|MT,Big Horn,45.546,-106.749,c;NC,Forsyth,35.995,-80.364,c;PA,Greene,39.891,-80.058,c;PA,Lancaster,40.227,-76.085,c;TN,Sullivan,36.481,-82.365,c;TX,Wood,32.849,-95.425,c;VA,Powhatan,37.613,-78.061,c;WV,Greenbrier,37.770,-80.618,c
+Muddy Creek Church of God|AR,Montgomery,34.730,-93.503,c
+Muddy Creek Cow Camp|WY,Johnson,44.201,-106.941,
+Muddy Creek Dam|CO,Grand,40.402,-106.629,d;OR,Lake,42.194,-120.523,d
+Muddy Creek Dam Number 10|NE,Nemaha,40.276,-95.847,d
+Muddy Creek Falls|MD,Garrett,39.501,-79.418,f
+Muddy Creek Forks|PA,York,39.788,-76.302,
+Muddy Creek Guard Station|WY,Johnson,44.160,-106.913,
+Muddy Creek Lake Number Twenty-one|TN,Hardeman,35.011,-88.873,l
+Muddy Creek Marsh|MD,Anne Arundel,38.879,-76.554,q
+Muddy Creek Mills|VA,Cumberland,37.648,-78.081,
+Muddy Creek Mine|WY,Johnson,44.174,-106.790,n;WY,Natrona,42.714,-106.254,n
+Muddy Creek Number 36 Dam|MS,Tippah,34.833,-88.908,d
+Muddy Creek Number One Dam|VA,Buckingham,37.657,-78.533,d
+Muddy Creek Number Twenty-one Lake Dam|TN,Hardeman,35.015,-88.872,d
+Muddy Creek Number Two Dam|VA,Buckingham,37.665,-78.520,d
+Muddy Creek Old Order Mennonite Cemetery|PA,Lancaster,40.212,-76.084,g
+Muddy Creek P Baptist Church|NC,Duplin,34.857,-77.747,c
+Muddy Creek Presbyterian Cemetery|PA,Greene,39.891,-80.059,g
+Muddy Creek Reservoir|CO,Bent,37.750,-103.249,l;TX,Collin,33.019,-96.578,l;UT,Box Elder,41.624,-113.550,l
+Muddy Creek Reservoir Number 10|NE,Nemaha,40.278,-95.847,l
+Muddy Creek School|MT,Big Horn,45.578,-106.742,sx;MT,Cascade,47.406,-111.822,sx;OR,Baker,44.937,-118.034,sx;SC,Williamsburg,33.775,-79.411,s;TN,Loudon,35.827,-84.234,sx;WV,Tyler,39.476,-80.816,sx
+Muddy Creek Slough Bridge|MT,Cascade,47.423,-111.519,r
+Muddy Creek State Public Hunting Grounds|WI,Dunn,44.882,-91.752,p
+Muddy Creek State Wildlife Management Area|MN,Stevens,45.560,-95.976,p
+Muddy Creek Structure 2 Dam|MS,Tippah,34.812,-88.953,d
+Muddy Creek Structure 4 Dam|MS,Tippah,34.833,-89.007,d
+Muddy Creek Watershed Structure 1 Dam|MS,Tippah,34.793,-88.948,d
+Muddy Creek Watershed Structure 10A Dam|MS,Tippah,34.820,-88.903,d
+Muddy Creek Watershed Structure 23 Dam|MS,Tippah,34.810,-88.917,d
+Muddy Creek Watershed Structure 26 Dam|MS,Tippah,34.860,-88.897,d
+Muddy Creek Watershed Structure 5 Dam|MS,Tippah,34.850,-88.982,d
+Muddy Creek Watershed Structure 9 Dam|MS,Tippah,34.867,-88.938,d
+Muddy Creek-Portersville Elementary School|PA,Butler,40.923,-80.138,s
+Muddy Cut School|WV,Wood,39.171,-81.425,sx
+Muddy Dam|MT,Blaine,48.645,-108.319,d
+Muddy Fork|MO,Knox,40.081,-92.308,;NC,Cleveland,35.317,-81.415,x
+Muddy Fork Cemetery|MO,Clay,39.419,-94.370,g
+Muddy Fork Farm|OH,Wayne,40.827,-82.123,
+Muddy Fork Number 2 Dam|IN,Clark,38.485,-85.943,d
+Muddy Fork School|MO,Clay,39.419,-94.369,s;OH,Carroll,40.709,-81.076,sx;VA,Franklin,36.852,-79.878,sx
+Muddy Fork of Illinois Site Number 3 Dam|AR,Washington,35.970,-94.354,d
+Muddy Gap|AR,Madison,35.802,-93.602,w;AR,Pope,35.696,-93.101,w;CO,Las Animas,37.641,-103.282,w;TN,Hancock,36.478,-83.163,w;VA,Scott,36.651,-82.341,w;WY,Carbon,42.346,-107.462,w
+Muddy Gap Church|KY,Clay,37.143,-83.775,c
+Muddy Gap Junction|WY,Carbon,42.365,-107.441,
+Muddy Gap Mine|WY,Fremont,42.335,-107.511,n
+Muddy Gap School|VA,Scott,36.648,-82.339,sx
+Muddy Grove Church|MS,Washington,33.504,-91.058,c
+Muddy Guard Reservoir Number 1|WY,Johnson,44.177,-106.774,l
+Muddy Guard Reservoir Number 1 Dam|WY,Johnson,44.177,-106.774,d
+Muddy Guard Reservoir Number 2|WY,Johnson,44.184,-106.759,l
+Muddy Guard Reservoir Number 2 Dam|WY,Johnson,44.185,-106.756,d
+Muddy Hill|UT,Beaver,38.196,-112.912,m
+Muddy Hole Farm Park|VA,Fairfax,38.743,-77.114,p
+Muddy Hole Island|NJ,Cape May,39.065,-74.765,i
+Muddy Hole Marsh|MD,Wicomico,38.258,-75.857,q
+Muddy Hollow Trail|CA,Marin,38.043,-122.877,t
+Muddy Hook Cove|MD,Dorchester,38.260,-76.173,b
+Muddy Keyser Trail|CO,Grand,39.955,-106.004,t
+Muddy Lake|AR,Chicot,33.321,-91.237,l;AR,Little River,33.571,-93.993,l;FL,Walton,30.395,-86.059,l;IL,Washington,38.436,-89.645,l;LA,Bossier,32.426,-93.676,l;MI,Alger,46.282,-86.665,l;MS,Greene,31.121,-88.547,l;MS,Tippah,34.930,-88.972,l;MT,Big Horn,45.419,-106.833,l;OH,Portage,41.132,-81.288,l;OR,Coos,42.989,-124.453,l;TX,Colorado,29.543,-96.459,l;WI,Marathon,44.850,-89.323,l;WY,Sublette,42.651,-109.357,l
+Muddy Lake Dam|OH,Portage,41.138,-81.290,d
+Muddy Lane|MO,Livingston,39.938,-93.706,x
+Muddy Lane School|IL,McDonough,40.589,-90.772,sx
+Muddy Mills School|NE,Sherman,41.174,-99.205,sx
+Muddy Monument Peak|WY,Fremont,43.670,-109.198,m
+Muddy Mountain|MT,Meagher,46.668,-110.352,m;WY,Albany,41.172,-106.169,m;WY,Carbon,41.117,-107.537,m;WY,Natrona,42.681,-106.249,m
+Muddy Mountains Wilderness|NV,Clark,36.288,-114.715,;NV,Clark,36.292,-114.719,
+Muddy Neck|DE,Sussex,38.520,-75.084,
+Muddy Number 1 Dam|WY,Platte,42.602,-104.939,d
+Muddy Park|WY,Albany,41.174,-106.190,
+Muddy Pass|CO,Eagle,39.767,-106.605,w;CO,Jackson,40.377,-106.580,w
+Muddy Pass Dam|CO,Jackson,40.386,-106.602,d
+Muddy Pass Lake|CO,Jackson,40.387,-106.587,l
+Muddy Peak|NV,Clark,36.298,-114.693,m
+Muddy Point|IL,Coles,39.409,-88.301,x;NC,New Hanover,34.244,-77.969,;NE,Sherman,41.322,-98.913,m;UT,Kane,37.327,-112.711,m;VA,King and Queen,37.573,-76.798,
+Muddy Point School|IL,Coles,39.408,-88.322,sx
+Muddy Pond|CT,Windham,42.023,-72.031,l;KY,Union,37.661,-88.132,l;MA,Barnstable,41.666,-70.433,l;MA,Barnstable,41.696,-70.242,l;MA,Berkshire,42.387,-73.111,l;MA,Essex,42.609,-70.900,l;MA,Middlesex,42.348,-71.619,l;MA,Middlesex,42.504,-71.530,l;MA,Norfolk,42.115,-71.132,l;MA,Norfolk,42.158,-71.109,l;MA,Plymouth,41.913,-70.796,l;MA,Plymouth,41.956,-70.741,l;MA,Plymouth,42.019,-70.828,l;MA,Worcester,42.371,-72.022,l;MA,Worcester,42.414,-71.787,q;MA,Worcester,42.601,-71.888,l;ME,Hancock,44.669,-68.483,l;ME,Knox,44.281,-69.416,l;ME,Knox,44.311,-69.353,l;ME,Lincoln,44.024,-69.488,l;NH,Rockingham,42.914,-70.956,l;NH,Rockingham,43.074,-71.065,l;VT,Orange,44.109,-72.166,l;VT,Rutland,43.630,-73.004,l
+Muddy Pond Cemetery|TN,Overton,36.207,-85.106,g
+Muddy Pond Dam|MA,Plymouth,41.917,-70.796,d
+Muddy Pond School|TN,Overton,36.208,-85.108,sx
+Muddy Pond Volunteer Fire Department|TN,Overton,36.189,-85.135,
+Muddy Ranch|OR,Wasco,44.833,-120.485,;UT,Box Elder,41.680,-113.615,
+Muddy Reservoir|ID,Butte,43.367,-113.216,l;OR,Wallowa,45.739,-117.118,l;OR,Wasco,44.836,-120.480,l
+Muddy Reservoir Number 1|WY,Platte,42.604,-104.938,l
+Muddy River Church|KY,Logan,36.835,-86.806,c
+Muddy River Trail|WA,Skamania,46.187,-122.015,t
+Muddy River Viewpoint|WA,Skamania,46.123,-122.023,
+Muddy Run Airport|PA,Adams,39.803,-77.352,ax
+Muddy Run Cemetery|OH,Logan,40.245,-83.776,g
+Muddy Run Presbyterian Cemetery|PA,Lancaster,39.872,-76.271,g
+Muddy Run Recreation Dam|PA,Lancaster,39.843,-76.278,d
+Muddy Run Recreation Reservoir|PA,Lancaster,39.845,-76.279,l
+Muddy Run School|PA,Juniata,40.584,-77.424,s;PA,Northumberland,41.046,-76.802,sx;VA,Culpeper,38.532,-77.980,sx
+Muddy School|IL,Bond,39.014,-89.375,sx;MT,Rosebud,45.455,-106.728,sx;MT,Sheridan,48.664,-104.476,sx
+Muddy Slide Trail|CO,Routt,40.130,-106.754,t
+Muddy Spots Dam|MT,Cascade,47.655,-111.577,d
+Muddy Springs School|MS,Pike,31.143,-90.525,sx
+Muddy Swamp|LA,Concordia,31.345,-91.653,qx
+Muddy Tank|AZ,Coconino,35.501,-111.187,l;AZ,Greenlee,33.627,-109.053,l;AZ,Pinal,32.645,-110.958,l;NM,Catron,33.281,-108.866,l
+Muddy Valley School|CO,Grand,40.272,-106.469,s;MO,Harrison,40.399,-94.194,sx
+Muddy Waterhole|OR,Lake,43.099,-120.751,l
+Muddy Waters Field|MI,Hillsdale,41.931,-84.626,p
+Muddy Waters Park|IL,DuPage,41.773,-87.986,p
+Mudersbach|AZ,Coconino,35.399,-111.789,
+Mudersbach Mine|AZ,La Paz,33.805,-114.061,n
+Mudersbach Tank|AZ,Coconino,35.403,-111.796,l
+Mudge House|PA,Allegheny,40.447,-79.943,
+Mudge Pond|CT,Litchfield,41.903,-73.474,l
+Mudge Pond Town Beach|CT,Litchfield,41.911,-73.471,e
+Mudge School|KY,Meade,37.896,-85.992,s;MI,Branch,41.912,-84.883,s;NY,Cortland,42.533,-75.932,s
+Mudget Lake|MI,Newaygo,43.608,-85.770,l
+Mudget Mountain|NH,Coos,44.964,-71.381,m
+Mudgett Cemetery|ME,Penobscot,44.664,-69.111,g;ME,Waldo,44.678,-69.439,g;VT,Franklin,44.673,-72.972,g
+Mudgett Island|VT,Franklin,44.977,-73.161,i
+Mudgett Lake|WA,Stevens,48.039,-118.219,l
+Mudgetts Pond|NH,Grafton,43.768,-71.992,l
+Mudgetts Wilderness Study Area|NM,Eddy,32.202,-104.508,p
+Mudhen Lake|CA,Monterey,36.627,-121.731,l;WI,Oneida,45.735,-89.463,l
+Mudhole Bay|LA,Terrebonne,29.247,-91.024,l
+Mudhole Bayou|LA,Terrebonne,29.237,-91.034,b
+Mudhole Gap|VA,Shenandoah,38.916,-78.377,w
+Mudhole Lake|MN,St. Louis,46.987,-92.259,l;MN,St. Louis,48.129,-91.858,l;MT,Ravalli,45.778,-114.443,l;WA,Okanogan,48.562,-120.531,l
+Mudhole Mine|AZ,Yavapai,34.453,-112.383,n
+Mudhole Pond|NY,Lewis,43.686,-75.153,l;NY,Oneida,43.533,-75.192,l
+Mudhole Reservoir|OR,Crook,44.242,-120.198,l
+Mudhole School|WV,Mercer,37.443,-80.901,sx
+Mudhole Tank|AZ,Graham,33.539,-109.911,l;AZ,Mohave,36.610,-113.424,l;AZ,Navajo,34.310,-110.209,l;NM,Catron,33.707,-107.956,l
+Mudholes Point|UT,Kane,37.329,-111.238,m
+Mudhouse Cemetery|OH,Fairfield,39.750,-82.549,g
+Mudisland Point|TX,Aransas,27.924,-97.046,
+Mudjekeewis Mountain|OR,Klamath,42.746,-122.250,m
+Mudjekeewis Trail|OR,Jackson,42.743,-122.285,t
+Mudlake Cemetery|SC,Berkeley,33.338,-79.965,g
+Mudlake West Youth Group Camping Area|IL,Lake,42.439,-88.193,
+Mudlic Cemetery|PA,Armstrong,40.980,-79.275,g
+Mudlick Church|KY,Breathitt,37.663,-83.394,c
+Mudlick Mill|OH,Montgomery,39.615,-84.393,
+Mudlick Mountain|MO,Wayne,37.262,-90.524,m
+Mudlick School|KY,Leslie,37.218,-83.441,s;KY,Perry,37.337,-83.253,sx;KY,Pike,37.606,-82.227,sx;SC,Newberry,34.269,-81.863,sx;WV,Braxton,38.829,-80.559,sx;WV,Gilmer,38.820,-80.903,sx;WV,Harrison,39.215,-80.223,sx;WV,Marion,39.444,-80.037,sx;WV,Upshur,39.017,-80.260,sx
+Mudlick Trail|PA,Clinton,41.398,-77.736,t
+Mudlick Volunteer Fire Department|KY,Monroe,36.752,-85.778,
+Mudport Basin|OH,Coshocton,40.297,-81.860,l
+Mudro Lake|MN,St. Louis,48.036,-91.814,l
+Mudsill Mine|CO,Park,39.211,-106.117,n
+Mudstone Claims Mine|WY,Big Horn,44.462,-107.872,n;WY,Big Horn,44.494,-107.852,n
+Mudtown Lead Diggings|MO,Washington,38.015,-90.732,n
+Mudville School|SC,Berkeley,33.209,-80.258,sx
+Mudwall School|VA,Charlottesville (city),38.031,-78.489,sx

@@ -1,0 +1,7 @@
+T X Detention Dike Number 1|NM,Valencia,34.722,-107.301,d
+T X Diversion Dam Number Three|NM,Valencia,34.708,-107.301,d
+T X Mountain|NM,Grant,32.925,-108.228,m
+T X Ranch|NM,Cibola,34.856,-107.232,;NM,Colfax,36.431,-104.709,
+TX Tank|NM,Chaves,33.742,-104.489,l
+TXAerosport Aerodrome|TX,Grayson,33.538,-96.680,a
+Txnoname 1 Dam|TX,Childress,34.397,-100.229,d

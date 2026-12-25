@@ -1,0 +1,18 @@
+G C Acres|NY,Erie,42.815,-78.557,
+G C Donaldson Park|AL,Coffee,31.345,-85.865,p
+G C Johns Elementary School|AR,Chicot,33.105,-91.266,s
+G C Johns Lower Elementary School|AR,Chicot,33.119,-91.261,s
+G C Outlaw Dam|AL,Mobile,30.804,-88.155,d
+G C Richardson Dam|OK,Washington,36.637,-95.934,d
+G C Richardson Reservoir|OK,Washington,36.637,-95.934,l
+G Castro|AZ,Santa Cruz,31.454,-110.838,x
+G Cemetery|LA,Claiborne,32.680,-92.905,g
+G Coupland Ranch|NM,Socorro,33.518,-107.164,
+GC Henry Dam|VA,Loudoun,39.037,-77.874,d
+GC Number Seven Tank|NM,Catron,33.907,-108.471,l
+GC Number Six Tank|NM,Catron,33.917,-108.474,l
+GC Tank Number Five|NM,Catron,33.852,-108.441,l
+GC Tank Number Four|NM,Catron,33.836,-108.431,l
+GC Tank Number Three|NM,Catron,33.794,-108.460,l
+GC Tank Number Two|NM,Catron,33.799,-108.466,l
+Gc Lande Number 1 Dam|MT,Big Horn,45.387,-108.377,d

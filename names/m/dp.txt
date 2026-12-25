@@ -1,0 +1,14 @@
+D P Canal|LA,Plaquemines,29.805,-89.929,b
+D P Cooper Elementary School|SC,Williamsburg,33.499,-79.770,s
+D P Morris Elementary School|TX,Tarrant,32.619,-97.121,s
+D P Murphy Lake Dam|MS,Madison,32.675,-90.112,d
+D P Rolphing Company Mine|CO,Pitkin,39.195,-106.821,n
+D Peschel Pond|MN,Todd,45.830,-94.830,l
+D Peschel Pond Dam|MN,Todd,45.828,-94.825,d
+D Phillips Ranch|NE,Cherry,42.431,-101.468,
+D Pitts Dam|VA,Caroline,38.017,-77.268,d
+D Pool|MI,Schoolcraft,46.269,-85.989,l
+D-Pond|VA,Suffolk (city),36.553,-76.913,l
+D-Pond Dam|VA,Suffolk (city),36.553,-76.913,d
+DPS Heliport|TX,McLennan,31.640,-97.092,ax
+DPS-Tyler Heliport|TX,Smith,32.314,-95.239,a

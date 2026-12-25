@@ -1,0 +1,898 @@
+Lake - Cook Metra Station|IL,Cook,42.153,-87.842,
+Lake - Cook Plaza Shopping Center|IL,Cook,42.151,-87.838,
+Lake C|MI,Hillsdale,41.700,-84.687,l
+Lake C B Long|TX,Palo Pinto,32.580,-98.395,l;TX,Palo Pinto,32.582,-98.400,l
+Lake C B Long Dam|TX,Palo Pinto,32.580,-98.395,d
+Lake C Dam|OH,Williams,41.698,-84.688,d
+Lake CWM Dam|TX,Anderson,32.027,-95.687,d
+Lake Ca Reca|GA,Cobb,33.766,-84.570,l
+Lake Cable|KS,Reno,37.908,-98.179,l;OH,Stark,40.859,-81.455,l
+Lake Cable Dam|OH,Stark,40.857,-81.453,d
+Lake Cable Elementary School|OH,Stark,40.868,-81.448,s
+Lake Cachuma|CA,Santa Barbara,34.579,-119.944,l
+Lake Cachuma County Park|CA,Santa Barbara,34.576,-119.958,p
+Lake Cachuma Recreation Area|CA,Santa Barbara,34.574,-119.917,p
+Lake Cadillac|MI,Wexford,44.241,-85.427,l
+Lake Cahuilla|CA,Riverside,33.633,-116.274,l
+Lake Cahuilla County Park|CA,Riverside,33.623,-116.266,p
+Lake Cahuilla Park|CA,Riverside,33.634,-116.279,p
+Lake Cain|FL,Orange,28.485,-81.473,l
+Lake Caldwell|SC,Greenville,35.127,-82.377,l
+Lake Caldwell Dam D-3297|SC,Greenville,35.127,-82.377,d
+Lake Calebasse|LA,St. Bernard,29.689,-89.568,b
+Lake Calero|CA,Sacramento,38.520,-121.081,l
+Lake Calhoun|IL,Knox,41.107,-90.017,l;MN,Kandiyohi,45.273,-94.832,l
+Lake California Air Park|CA,Tehama,40.358,-122.215,a
+Lake Calion Dam|AR,Union,33.325,-92.528,d
+Lake Calm|FL,Hillsborough,28.142,-82.582,l
+Lake Calumet|IL,Cook,41.678,-87.588,l
+Lake Calydon|PA,Washington,40.148,-80.059,l
+Lake Cameahwait|WY,Fremont,43.299,-108.245,l
+Lake Cameahwait Dam|WY,Fremont,43.290,-108.259,d
+Lake Camelot|IL,Peoria,40.635,-89.756,l;MN,Hennepin,45.060,-93.459,l;TX,Tyler,30.667,-94.425,l
+Lake Camelot 3WR324 Dam|WI,Adams,44.210,-89.787,d
+Lake Camelot Dam|IL,Peoria,40.633,-89.753,d;TX,Tyler,30.667,-94.425,d
+Lake Cameoon RV Park and Campground|MN,Polk,47.671,-96.022,
+Lake Cameron|FL,Polk,28.162,-81.919,l;MT,Madison,45.214,-111.554,l
+Lake Camile|MN,Morrison,46.157,-94.517,l
+Lake Camille|CA,Napa,38.277,-122.253,l
+Lake Camille 1-005 Dam|CA,Napa,38.277,-122.255,d
+Lake Camille Shopping Center|FL,Lee,26.593,-81.728,
+Lake Camlon|GA,Coweta,33.428,-84.749,l
+Lake Cammack|NC,Alamance,36.177,-79.411,l
+Lake Cammack Dam|NC,Alamance,36.177,-79.411,d
+Lake Camp|FL,Polk,28.123,-81.738,l;WA,Yakima,46.192,-121.583,
+Lake Camp Fire Girls|WA,Kittitas,47.459,-120.943,l
+Lake Campbell|MN,Beltrami,47.623,-94.943,l;SD,Brookings,44.204,-96.845,;SD,Brookings,44.224,-96.841,l;SD,Campbell,45.741,-100.130,l;WA,Skagit,48.440,-122.609,l
+Lake Campbell Church|SD,Brookings,44.211,-96.886,c
+Lake Campbell Dam|SD,Campbell,45.741,-100.132,d
+Lake Campbell Resort|SD,Moody,44.193,-96.859,
+Lake Campground|CA,Los Angeles,34.391,-117.723,
+Lake Campo|LA,Plaquemines,29.664,-89.636,l
+Lake Campton|IL,Kane,41.952,-88.420,l
+Lake Canadohta|PA,Crawford,41.813,-79.838,l
+Lake Canal Number 1 Dam|CO,Weld,40.504,-104.936,d
+Lake Canal Reservoir Number 1|CO,Weld,40.506,-104.934,l
+Lake Candlewood|CT,Fairfield,41.501,-73.453,l
+Lake Candlewood Dam|CT,Litchfield,41.577,-73.438,d
+Lake Candlewood Dike|CT,Fairfield,41.428,-73.449,d
+Lake Candlewood Dike Number 2|CT,Litchfield,41.520,-73.435,d
+Lake Cannigo|KY,Nicholas,38.346,-84.040,l
+Lake Cannon|FL,Polk,28.038,-81.753,l
+Lake Canonchet|RI,Washington,41.435,-71.458,l
+Lake Canyon|FL,Polk,27.992,-81.943,l
+Lake Canyon Lake|MT,Beaverhead,44.813,-113.092,l
+Lake Canyon Park|CA,Sacramento,38.287,-121.293,p
+Lake Canyon Wildlife Management Area|UT,Duchesne,40.016,-110.682,p
+Lake Capitan|MT,Ravalli,46.014,-114.461,l
+Lake Capri|NY,Suffolk,40.697,-73.301,l
+Lake Capri Dam|GA,Rockdale,33.718,-84.053,d
+Lake Carasaljo|NJ,Ocean,40.093,-74.226,l
+Lake Carasaljo Dam|NJ,Ocean,40.088,-74.216,d
+Lake Carawood Dam|MO,Gasconade,38.555,-91.465,d
+Lake Cardinal|OH,Ashtabula,41.613,-80.886,l
+Lake Cardinal Dam|OH,Ashtabula,41.617,-80.892,d
+Lake Cardoza|MD,Queen Anne's,38.937,-76.361,l
+Lake Carey|PA,Wyoming,41.596,-75.929,l
+Lake Carey Dam|PA,Wyoming,41.582,-75.920,d
+Lake Carey Volunteer Fire Company|PA,Wyoming,41.595,-75.936,
+Lake Carie Yelleau|SC,Dorchester,33.015,-80.249,l
+Lake Carie Yelleau Dam D-2552|SC,Dorchester,33.017,-80.248,d
+Lake Carl Albert|OK,Latimer,34.772,-95.069,l
+Lake Carl Blackwell|OK,Payne,36.136,-97.228,l
+Lake Carl Etling|OK,Cimarron,36.848,-102.875,l
+Lake Carl Etling Dam|OK,Cimarron,36.852,-102.869,d
+Lake Carl Pleasant|AZ,Maricopa,33.839,-112.267,
+Lake Carleton Park|IL,DuPage,41.759,-88.047,p
+Lake Carlinville|IL,Macoupin,39.242,-89.853,l
+Lake Carlinville Dam|IL,Macoupin,39.243,-89.867,d
+Lake Carlos|MN,Douglas,45.965,-95.359,l
+Lake Carlos State Park|MN,Douglas,45.987,-95.328,p;MN,Douglas,45.997,-95.336,p
+Lake Carlton|FL,Orange,28.760,-81.657,l;GA,Gwinnett,33.844,-83.938,l;IL,Whiteside,41.845,-89.966,l;OK,Latimer,34.979,-95.362,l;SC,Pickens,34.922,-82.842,l;SC,Pickens,34.926,-82.822,l
+Lake Carlton Dam|GA,Gwinnett,33.841,-83.938,d;IL,Whiteside,41.843,-89.962,d
+Lake Carmel|MO,Cole,38.438,-92.365,l;NY,Putnam,41.459,-73.665,l
+Lake Carmel Dam|MO,Cole,38.438,-92.364,d
+Lake Carmel Fire Department Station 1|NY,Putnam,41.477,-73.672,
+Lake Carmel Volunteer Fire Department Station 2|NY,Putnam,41.495,-73.708,
+Lake Carmi|VT,Franklin,44.972,-72.876,l
+Lake Carmi Dam|VT,Franklin,44.988,-72.848,d
+Lake Carobeth|PA,Monroe,41.196,-75.368,l
+Lake Carol|FL,Pinellas,27.834,-82.792,l;GA,Fulton,33.679,-84.534,l;MN,Lake,47.940,-91.247,l
+Lake Carol-Dan|AR,Faulkner,35.096,-92.530,l
+Lake Carol-Dan Dam|AR,Faulkner,35.093,-92.532,d
+Lake Caroline|CO,Clear Creek,39.836,-105.688,l;FL,Bay,30.167,-85.682,l;FL,Polk,27.920,-81.590,l;GA,Emanuel,32.603,-82.303,l;MN,Wright,45.318,-94.196,l;MO,Boone,39.042,-92.347,l;VA,Caroline,37.985,-77.525,l;WA,Chelan,47.540,-120.864,l;WA,King,47.488,-121.507,l
+Lake Caroline Dam|CO,Clear Creek,39.835,-105.687,d;PA,Bucks,40.175,-74.855,d;VA,Caroline,37.986,-77.506,d
+Lake Carolyn|AL,Sumter,32.435,-88.331,l;ME,York,43.201,-70.595,l;TX,Dallas,32.868,-96.936,l
+Lake Carolyn Levee|TX,Dallas,32.862,-96.929,d
+Lake Carrie|FL,Highlands,27.337,-81.428,l
+Lake Carrier|MS,Panola,34.306,-90.173,x;MS,Panola,34.308,-90.173,l
+Lake Carrier School|MS,Panola,34.279,-90.154,s
+Lake Carroll|FL,Hillsborough,28.051,-82.488,l;GA,Carroll,33.595,-85.056,l;IL,Carroll,42.177,-89.883,l;VA,Shenandoah,38.817,-78.776,l;VA,Stafford,38.286,-77.426,l
+Lake Carroll Baptist Church|FL,Hillsborough,28.060,-82.482,c
+Lake Carroll Cemetery|FL,Hillsborough,28.059,-82.483,g
+Lake Carroll Dam|GA,Carroll,33.597,-85.064,d;IL,Carroll,42.180,-89.890,d;VA,Shenandoah,38.817,-78.771,d
+Lake Carroll Railroad Station|FL,Hillsborough,28.035,-82.525,
+Lake Carrona Number 1 Dam|AL,Macon,32.412,-85.833,d
+Lake Carrona Number 2 Dam|AL,Macon,32.412,-85.835,d
+Lake Carrona Number One|AL,Macon,32.413,-85.832,l
+Lake Carrona Number Two|AL,Macon,32.414,-85.836,l
+Lake Carter|FL,Orange,28.637,-81.539,l
+Lake Carthage|SD,Miner,44.182,-97.702,l
+Lake Casa Blanca|TX,Webb,27.549,-99.432,l
+Lake Cascade|CA,Contra Costa,37.892,-122.186,l;ID,Valley,44.599,-116.099,l
+Lake Casitas|CA,Ventura,34.379,-119.333,l
+Lake Casitas Recreation Area|CA,Ventura,34.393,-119.343,p
+Lake Casse|NY,Putnam,41.387,-73.710,l
+Lake Cassidy|FL,Holmes,30.817,-86.030,l;WA,Snohomish,48.052,-122.095,l
+Lake Cast-A-Line|OH,Clermont,39.245,-84.257,l
+Lake Cast-A-Line Dam|OH,Clermont,39.245,-84.258,d
+Lake Castle|MS,Madison,32.463,-90.147,l
+Lake Castle Dam|MS,Madison,32.463,-90.143,d
+Lake Catalina|FL,Miami-Dade,25.721,-80.331,l;FL,Miami-Dade,25.881,-80.318,l
+Lake Catalpa|PA,Luzerne,41.393,-75.957,l
+Lake Catalpa Dam|PA,Luzerne,41.393,-75.993,d
+Lake Catamount|CO,Routt,40.354,-106.807,l
+Lake Catamount Dam|CO,Routt,40.365,-106.801,d
+Lake Cataouatche|LA,St. Charles,29.840,-90.224,l
+Lake Catatoga|IL,Macoupin,39.187,-89.944,l
+Lake Catatoga Dam|IL,Macoupin,39.189,-89.947,d
+Lake Catch-em-all|MS,Jackson,30.397,-88.571,l
+Lake Cathance|ME,Washington,44.936,-67.409,l
+Lake Catharine|TX,Knox,33.539,-99.742,l
+Lake Catharine Dam|TX,Knox,33.533,-99.742,d
+Lake Cathay|AR,Calhoun,33.768,-92.495,l
+Lake Cathay Dam|AR,Calhoun,33.767,-92.495,d
+Lake Catherine|AR,Garland,34.454,-92.959,l;AR,Hot Spring,34.427,-92.887,l;CA,Madera,37.699,-119.207,l;FL,Jefferson,30.401,-83.968,l;FL,Lake,28.572,-81.862,l;FL,Marion,29.061,-81.834,l;FL,Orange,28.503,-81.412,l;FL,Orange,28.622,-81.371,l;FL,Seminole,28.642,-81.127,l;IL,Lake,42.486,-88.128,l;LA,Ouachita,32.327,-92.093,l;MS,Hinds,32.231,-90.261,l;MS,Lowndes,33.472,-88.431,l;NC,Onslow,34.820,-77.563,l;UT,Salt Lake,40.581,-111.593,l
+Lake Catherine Campground|FL,Marion,29.068,-81.833,
+Lake Catherine Dam|MS,Hinds,32.225,-90.263,d
+Lake Catherine State Park|AR,Hot Spring,34.427,-92.922,p
+Lake Catholic High School|OH,Lake,41.688,-81.376,s
+Lake Cathy|FL,Orange,28.520,-81.476,l
+Lake Catoma|AL,Cullman,34.211,-86.805,l
+Lake Catoma Dam|AL,Cullman,34.183,-86.805,d
+Lake Cavalier|MS,Madison,32.469,-90.221,l;VA,Portsmouth (city),36.794,-76.377,l
+Lake Cavalier Dam|MS,Madison,32.467,-90.225,d
+Lake Cavanaugh|WA,Skagit,48.321,-122.009,l
+Lake Cave City|AR,Sharp,35.974,-91.560,l
+Lake Cave City Dam|AR,Sharp,35.975,-91.558,d
+Lake Cavour|SD,Beadle,44.407,-98.053,l
+Lake Cawood|FL,Orange,28.485,-81.587,l
+Lake Cay Dee|FL,Orange,28.565,-81.345,l
+Lake Cayuga|FL,Broward,26.200,-80.098,l;PA,Wayne,41.665,-75.272,l
+Lake Cecil|AR,Franklin,36.467,-91.530,l;NY,Delaware,42.229,-75.272,l;TX,Montgomery,30.184,-95.730,l
+Lake Cecile|FL,Miami-Dade,25.890,-80.310,l;FL,Osceola,28.328,-81.478,l;FL,Seminole,28.673,-81.315,l
+Lake Cedar|MO,Cape Girardeau,37.325,-89.823,l
+Lake Celeste|GA,Jasper,33.500,-83.666,l;NY,Putnam,41.364,-73.900,l
+Lake Celeste Dam|GA,Jasper,33.498,-83.667,d
+Lake Celilo|WA,Klickitat,45.654,-121.026,l
+Lake Celina|IN,Perry,38.184,-86.621,l
+Lake Celina Recreation Site|IN,Perry,38.197,-86.606,
+Lake Cemetery|AL,Dallas,32.296,-87.160,g;AR,Pope,35.416,-93.119,g;CA,Lassen,40.264,-120.473,g;KS,Republic,39.966,-97.838,g;ME,Cumberland,43.926,-70.192,g;MI,Branch,41.913,-84.831,g;MI,Lake,43.887,-85.979,g;MO,Barton,37.495,-94.296,g;MS,Chickasaw,33.912,-88.881,g;MS,Hinds,32.370,-90.227,g;OH,Licking,40.196,-82.649,g;OH,Wood,41.589,-83.468,g;RI,Newport,41.575,-71.160,g;SD,Hutchinson,43.311,-97.916,g;WA,Asotin,46.216,-117.240,g;WV,Marion,39.424,-80.004,g
+Lake Center|FL,Osceola,28.278,-81.191,l;IA,Hamilton,42.246,-93.753,;IA,Hamilton,42.296,-93.752,x;TX,Shelby,31.735,-94.162,l
+Lake Center Athletic Park|CA,Los Angeles,33.937,-118.085,p
+Lake Center Cemetery|IA,Hamilton,42.248,-93.757,g
+Lake Center Church|MI,Kalamazoo,42.166,-85.580,c
+Lake Center Dam|MS,Marshall,34.695,-89.362,d;TX,Shelby,31.739,-94.160,d
+Lake Center Lodge|CA,Plumas,39.704,-120.660,;CA,Plumas,39.704,-120.661,
+Lake Center Mall|IA,Appanoose,40.742,-92.867,
+Lake Center Middle School|CA,Los Angeles,33.938,-118.083,s
+Lake Center School|MI,Kalamazoo,42.172,-85.568,s
+Lake Central High School|IN,Lake,41.467,-87.473,s
+Lake Central Project Mine|CO,Clear Creek,39.748,-105.527,n
+Lake Centralia|IL,Marion,38.557,-89.001,l
+Lake Centralia Dam|IL,Marion,38.559,-89.005,d
+Lake Cha-Vel|OH,Columbiana,40.667,-80.686,l
+Lake Cha-Vel Dam|OH,Columbiana,40.667,-80.685,d
+Lake Chabot|CA,Alameda,37.729,-122.117,l;CA,Solano,38.137,-122.235,l
+Lake Chabot 14-006 Dam|CA,Solano,38.140,-122.240,d
+Lake Chabot Municipal Golf Course|CA,Alameda,37.739,-122.122,
+Lake Chaffee|CT,Windham,41.939,-72.194,l
+Lake Chaffee Dam|CT,Windham,41.940,-72.191,d
+Lake Chalet|MI,Macomb,42.773,-82.797,l;WA,Pierce,47.233,-122.290,l
+Lake Chamberlain|CT,New Haven,41.399,-72.988,l
+Lake Chamberlain Dam|CT,New Haven,41.393,-72.988,d
+Lake Chambers|MD,Caroline,38.696,-75.763,l
+Lake Champagne|PA,Lackawanna,41.244,-75.546,l
+Lake Champagne Campground|VT,Orange,43.948,-72.606,
+Lake Champetra|MO,Boone,38.683,-92.235,l
+Lake Champetra Dam|MO,Boone,38.685,-92.232,d
+Lake Champion|NY,Sullivan,41.519,-74.828,l
+Lake Champlain|VT,Grand Isle,44.591,-73.306,l
+Lake Champlain Basin Science Center|VT,Chittenden,44.476,-73.221,
+Lake Champlain Maritime Museum|VT,Addison,44.200,-73.361,
+Lake Champlain Toll Bridge|NY,Essex,44.032,-73.424,r;VT,Addison,44.033,-73.423,r
+Lake Champlain Waldorf School|VT,Chittenden,44.387,-73.236,s
+Lake Chanute|AR,Fulton,36.293,-91.576,l
+Lake Chanute Dam|AR,Fulton,36.293,-91.575,d
+Lake Chaparral|KS,Linn,38.204,-94.879,l
+Lake Chaparral Dam|KS,Linn,38.207,-94.879,d
+Lake Chapeau|LA,Terrebonne,29.300,-91.255,l
+Lake Chapel|IN,Allen,41.155,-85.324,c;IN,St. Joseph,41.673,-86.296,c;NC,Pender,34.562,-78.122,c;NC,Pender,34.564,-78.120,l;SC,Florence,33.809,-79.488,c
+Lake Chapel Cemetery|SC,Florence,33.809,-79.488,g
+Lake Chapel Progressive Baptist Church|GA,Appling,31.478,-82.147,c
+Lake Chapin|FL,Orange,28.348,-81.644,l;MI,Berrien,41.935,-86.335,l
+Lake Chaplain|WA,Snohomish,47.959,-121.845,l
+Lake Chaplin|GA,Muscogee,32.563,-84.967,l
+Lake Chaplion Church|MS,Sunflower,33.382,-90.596,c
+Lake Chapman|WI,Marinette,45.687,-87.897,l
+Lake Chapot Park|CA,Alameda,37.731,-122.129,p
+Lake Chapparal|TX,Fayette,29.997,-96.857,l
+Lake Chapparal Dam|TX,Fayette,29.997,-96.859,d
+Lake Charca|TX,Johnson,32.435,-97.576,l
+Lake Charca Dam|TX,Johnson,32.433,-97.579,d
+Lake Charity|FL,Orange,28.635,-81.379,l
+Lake Charles|AL,Cleburne,33.676,-85.557,l;AL,Coffee,31.338,-85.836,l;AR,Lawrence,36.073,-91.148,l;CO,Eagle,39.462,-106.605,l;FL,Hillsborough,28.116,-82.481,l;FL,Lake,28.560,-81.742,l;FL,Marion,29.232,-81.906,l;FL,Polk,28.045,-82.005,l;FL,Volusia,29.034,-81.255,l;GA,DeKalb,33.840,-84.181,l;GA,Fulton,34.038,-84.383,l;IL,Lake,42.258,-87.965,l;IN,Porter,41.610,-87.095,l;KY,Mason,38.686,-83.799,l;LA,Calcasieu,30.228,-93.235,l;MI,Dickinson,46.237,-88.073,l;MN,Le Sueur,44.213,-93.678,l;MN,Otter Tail,46.273,-96.064,l;MS,Coahoma,34.125,-90.878,q;NC,Buncombe,35.479,-82.254,l;NC,Cumberland,34.966,-78.979,l;NC,Macon,35.079,-83.358,l;NY,Putnam,41.452,-73.570,l;VA,Virginia Beach (city),36.890,-76.120,l;WA,Chelan,47.691,-120.917,l
+Lake Charles Air Force Station|LA,Calcasieu,30.184,-93.175,x
+Lake Charles Army Air Field|LA,Calcasieu,30.217,-93.157,x
+Lake Charles Bible Church|LA,Calcasieu,30.175,-93.192,c
+Lake Charles Boston Academy of Learning School|LA,Calcasieu,30.220,-93.203,s
+Lake Charles Care Center|LA,Calcasieu,30.205,-93.222,
+Lake Charles Cemetery|MO,St. Louis,38.698,-90.324,g
+Lake Charles Christian School|LA,Calcasieu,30.177,-93.197,s
+Lake Charles City Courthouse|LA,Calcasieu,30.229,-93.216,
+Lake Charles City Hall|LA,Calcasieu,30.226,-93.217,
+Lake Charles City Wastewater Treatment Plant A|LA,Calcasieu,30.240,-93.219,
+Lake Charles Civic Center|LA,Calcasieu,30.229,-93.221,
+Lake Charles Country Club|LA,Calcasieu,30.174,-93.282,
+Lake Charles Dam|AL,Coffee,31.337,-85.834,d;GA,Fulton,34.037,-84.383,d;IL,Lake,42.255,-87.963,d;NC,Cumberland,34.965,-78.978,d;NC,Macon,35.078,-83.357,d
+Lake Charles East|IN,Steuben,41.700,-85.005,l
+Lake Charles Fire Department Central Fire Station|LA,Calcasieu,30.229,-93.205,
+Lake Charles Fire Department Station 3|LA,Calcasieu,30.249,-93.195,
+Lake Charles Fire Department Station 4|LA,Calcasieu,30.206,-93.228,
+Lake Charles Fire Department Station 5|LA,Calcasieu,30.203,-93.178,
+Lake Charles Fire Department Station 6|LA,Calcasieu,30.181,-93.210,
+Lake Charles Fire Department Station 7|LA,Calcasieu,30.179,-93.253,
+Lake Charles Fire Department Station 8|LA,Calcasieu,30.162,-93.282,
+Lake Charles Fire Station 2|LA,Calcasieu,30.228,-93.155,
+Lake Charles Heliport|LA,Calcasieu,30.137,-93.183,a
+Lake Charles Hilton Heliport|LA,Calcasieu,30.235,-93.223,a
+Lake Charles Historic District|LA,Calcasieu,30.225,-93.212,p
+Lake Charles Memorial Heliport|LA,Calcasieu,30.205,-93.197,a
+Lake Charles Memorial Hospital|LA,Calcasieu,30.204,-93.197,h
+Lake Charles Memorial Hospital For Women|LA,Calcasieu,30.140,-93.247,h
+Lake Charles Mental Health Center|LA,Calcasieu,30.183,-93.209,h
+Lake Charles Office Heliport|LA,Calcasieu,30.114,-93.212,a
+Lake Charles Police Department|LA,Calcasieu,30.227,-93.205,
+Lake Charles Police Service Center|LA,Calcasieu,30.175,-93.218,;LA,Calcasieu,30.235,-93.195,
+Lake Charles Radio Range Station|LA,Calcasieu,30.176,-93.147,
+Lake Charles Regional Airport|LA,Calcasieu,30.124,-93.220,a
+Lake Charles Revival Center|LA,Calcasieu,30.196,-93.196,c
+Lake Charles State Park|AR,Lawrence,36.065,-91.148,p
+Lake Charles Trail|CO,Eagle,39.462,-106.635,t
+Lake Charles Training Facility|LA,Calcasieu,30.172,-93.214,
+Lake Charles Wastewater Treatment Plants B and C|LA,Calcasieu,30.206,-93.239,
+Lake Charles West|IN,Steuben,41.703,-85.013,l
+Lake Charles Yacht Club|LA,Calcasieu,30.236,-93.241,
+Lake Charleston|IL,Coles,39.467,-88.146,l
+Lake Charleston Dam|AR,Franklin,35.283,-94.050,d
+Lake Charlevoix|MI,Charlevoix,45.248,-85.076,l
+Lake Charley|MN,Douglas,45.945,-95.406,l;MS,Rankin,32.166,-90.177,l
+Lake Charley Cemetery|MN,Douglas,45.944,-95.412,g
+Lake Charlie|ND,Walsh,48.529,-97.953,l
+Lake Charline|OR,Douglas,43.359,-122.115,l
+Lake Charlotte|FL,Highlands,27.433,-81.451,l;GA,DeKalb,33.678,-84.346,l;MN,Itasca,47.385,-93.582,l;MN,Martin,43.723,-94.460,l;MN,Stevens,45.620,-95.773,l;MN,Wright,45.151,-93.747,l;NY,Herkimer,43.367,-75.044,l;PA,Wayne,41.852,-75.256,l;TX,Chambers,29.868,-94.726,l
+Lake Charlotte Dam|GA,Fulton,33.678,-84.350,d;PA,Wayne,41.849,-75.251,d
+Lake Charlotte Nature Preserve|GA,Fulton,33.676,-84.352,p
+Lake Charlotte Park|MN,Todd,45.958,-94.856,p
+Lake Charlyle|MI,Arenac,44.059,-84.046,l
+Lake Charm|FL,Seminole,28.679,-81.196,l
+Lake Charmaine|TX,Tyler,30.674,-94.408,l
+Lake Charmaine Dam|TX,Tyler,30.672,-94.404,d
+Lake Charming|MD,Calvert,38.330,-76.417,l
+Lake Charnwood|MI,Oakland,42.616,-83.202,l
+Lake Charold|AL,Butler,31.769,-86.660,l
+Lake Chartreuse|NY,Hamilton,43.410,-74.389,l
+Lake Chasco|FL,Pasco,28.242,-82.710,l
+Lake Chase|FL,Orange,28.475,-81.522,l
+Lake Chateau|OH,Medina,41.214,-81.844,l
+Lake Chateau Dam|MO,Boone,38.915,-92.177,d;OH,Medina,41.213,-81.845,d
+Lake Chatuge Recreation Area|GA,Towns,34.955,-83.780,p
+Lake Chaubunagungamaug|MA,Worcester,42.041,-71.844,l
+Lake Chaugunagungamaug Dam|MA,Worcester,42.060,-71.857,d
+Lake Chautauga Dam|MS,Copiah,31.997,-90.367,d
+Lake Chautauqua|FL,Pinellas,28.004,-82.723,l;FL,Pinellas,28.084,-82.779,l;IL,Mason,40.368,-90.015,l;MS,Tippah,34.765,-89.041,l
+Lake Chawaukee|OH,Ashtabula,41.656,-80.975,l
+Lake Chaweva|WV,Kanawha,38.416,-81.787,l
+Lake Chaweva Dam|WV,Kanawha,38.417,-81.792,d
+Lake Cheatham|AR,Desha,33.811,-91.201,l
+Lake Chekika|FL,Miami-Dade,25.614,-80.584,l
+Lake Chelan|WA,Chelan,48.038,-120.355,l
+Lake Chelan Airport|WA,Chelan,47.866,-119.943,a
+Lake Chelan Community Hospital|WA,Chelan,47.845,-120.010,h
+Lake Chelan Dam|WA,Chelan,47.835,-120.012,d
+Lake Chelan Golf Course|WA,Chelan,47.852,-120.027,
+Lake Chelan Lutheran Church|WA,Chelan,47.844,-120.022,c
+Lake Chelan National Recreation Area|WA,Chelan,48.354,-120.684,p
+Lake Chelan State Park|WA,Chelan,47.871,-120.193,p
+Lake Chelan United Methodist Church|WA,Chelan,47.841,-120.016,c
+Lake Chelan Valley Emergency Medical Services|WA,Chelan,47.845,-120.010,;WA,Chelan,47.886,-120.162,
+Lake Chelan-Sawtooth Wilderness|WA,Okanogan,48.320,-120.482,
+Lake Chelton|FL,Orange,28.578,-81.349,l
+Lake Chemung|MI,Livingston,42.583,-83.849,l
+Lake Chemung Rest Area|MI,Livingston,42.580,-83.867,
+Lake Cheniere|LA,Lafourche,29.398,-90.363,l
+Lake Cheohee|SC,Oconee,34.929,-83.068,l
+Lake Cheohee Dam D-1632|SC,Oconee,34.929,-83.068,d
+Lake Cherful|GA,Cherokee,34.088,-84.420,l
+Lake Cherful Dam|GA,Cherokee,34.083,-84.421,l
+Lake Cherokee|AR,Sharp,36.304,-91.526,l;FL,Orange,28.533,-81.371,l;MO,Washington,37.833,-90.664,l;NC,Cherokee,35.062,-84.166,l;NJ,Morris,40.834,-74.600,l;SC,Cherokee,35.043,-81.575,l;SC,Oconee,34.909,-83.063,l;TX,Gregg,32.362,-94.605,l;TX,Rusk,32.367,-94.666,l
+Lake Cherokee Dam|AR,Sharp,36.308,-91.527,d;MO,Washington,37.833,-90.665,d;VA,Chesterfield,37.557,-77.579,d
+Lake Cherokee Picnic Area|NC,Cherokee,35.080,-84.162,
+Lake Cherokee Recreation Site|NC,Cherokee,35.065,-84.164,
+Lake Cherry|AL,Lee,32.496,-85.312,l
+Lake Cherryvale Dam D-1986|SC,Sumter,33.960,-80.450,d
+Lake Cherrywood|AR,Pulaski,34.828,-92.203,l
+Lake Cherrywood Dam|AR,Pulaski,34.831,-92.202,d
+Lake Chesbro|CA,Sacramento,38.510,-121.075,l
+Lake Chesdin|VA,Amelia,37.278,-77.662,l
+Lake Chesdin Golf Club|VA,Chesterfield,37.278,-77.646,
+Lake Chesley|SD,Hughes,44.396,-100.042,l
+Lake Cheston|TN,Franklin,35.210,-85.931,l
+Lake Chetac|OH,Warren,39.300,-84.346,l;WI,Sawyer,45.711,-91.498,l
+Lake Chetek|WI,Barron,45.316,-91.629,l
+Lake Chetlo|OR,Lane,43.756,-122.075,l
+Lake Chevalier Claim Historical Marker|MI,Iosco,44.413,-83.331,p
+Lake Chickasha|OK,Caddo,35.152,-98.153,l
+Lake Chickasha Dam|OK,Caddo,35.130,-98.132,d
+Lake Chicot|AR,Chicot,33.260,-91.222,l;AR,Chicot,33.285,-91.254,l;LA,Evangeline,30.801,-92.275,l;LA,Natchitoches,31.676,-93.069,q
+Lake Chicot Dam North|AR,Chicot,33.367,-91.255,d
+Lake Chicot State Park|AR,Chicot,33.370,-91.197,p
+Lake Chien|LA,Terrebonne,29.338,-90.444,b
+Lake Childress|TX,Childress,34.469,-100.357,l
+Lake Childress Dam|TX,Childress,34.472,-100.359,d
+Lake Chillisquaque|PA,Montour,41.107,-76.660,l
+Lake Chilton|FL,Highlands,27.632,-81.556,l
+Lake Chinnabee|AL,Clay,33.463,-85.876,l
+Lake Chinquapin|SC,Greenville,35.102,-82.415,l;SC,Greenwood,34.175,-82.217,l
+Lake Chipco|FL,Putnam,29.629,-81.892,l
+Lake Chipley|FL,Walton,30.759,-86.136,l
+Lake Chippewa|TN,Davidson,36.113,-86.989,l;WI,Sawyer,45.930,-91.199,l
+Lake Chloe|FL,Lake,28.843,-81.772,l;NY,Dutchess,41.854,-73.868,l
+Lake Choctaw|OH,Madison,39.959,-83.487,l;PA,Schuylkill,40.929,-76.130,l
+Lake Choctaw Dam|OH,Madison,39.965,-83.478,d;PA,Schuylkill,40.933,-76.125,d
+Lake Choctawhatchee|AL,Henry,31.669,-85.352,l
+Lake Chrisann|PA,Susquehanna,41.839,-75.799,l
+Lake Christene|MO,Butler,36.702,-90.478,l
+Lake Christene Dam|MO,Butler,36.702,-90.478,d
+Lake Christian Preschool and Kindergarten|FL,Lake,28.809,-81.899,s
+Lake Christina|ME,Aroostook,46.694,-67.891,l;MN,Douglas,46.091,-95.736,l
+Lake Christina Dam|ME,Aroostook,46.690,-67.894,d
+Lake Christine|IL,St. Clair,38.543,-89.958,l;VA,Virginia Beach (city),36.818,-75.972,l;WA,Pierce,46.778,-121.936,l
+Lake Christine Dam|IL,St. Clair,38.544,-89.960,d
+Lake Christopher|CA,El Dorado,38.910,-119.965,q;VA,Virginia Beach (city),36.790,-76.173,l
+Lake Chulavista|AL,Morgan,34.536,-87.060,l;AL,St. Clair,33.589,-86.357,l
+Lake Chulavista Dam|AL,Morgan,34.533,-87.062,d
+Lake Church|GA,Candler,32.389,-82.012,c;IA,Humboldt,42.775,-94.001,c;MO,Harrison,40.221,-93.771,cx;MS,Jones,31.697,-89.009,c;MS,Newton,32.365,-89.311,c;TX,Van Zandt,32.750,-95.808,l;WA,Snohomish,48.002,-122.112,c;WV,Logan,37.933,-81.907,c
+Lake Churchill|MD,Montgomery,39.188,-77.280,l
+Lake Cicott|IN,Cass,40.767,-86.534,l
+Lake Cindy|GA,Henry,33.415,-84.301,l;TX,Hemphill,35.714,-100.138,l
+Lake Cindy First Baptist Church|GA,Henry,33.423,-84.301,c
+Lake Cisco|TX,Eastland,32.440,-99.002,l
+Lake Cities Assembly of God Church|TX,Denton,33.120,-97.025,c
+Lake Cities Fire Department Station 1|TX,Denton,33.120,-97.027,
+Lake Cities Fire Department Station 2|TX,Denton,33.163,-97.066,
+Lake Citrus|FL,Pinellas,27.998,-82.752,l;FL,Polk,28.047,-81.731,l
+Lake City|CA,Trinity,41.018,-123.279,;IA,Calhoun,42.264,-94.731,x;MN,Wabasha,44.442,-92.272,;SD,Minnehaha,43.524,-96.956,x;WA,Stevens,48.677,-117.956,
+Lake City Air Force Station|TN,Campbell,36.198,-84.231,x
+Lake City Airpark|FL,Columbia,30.044,-82.604,a
+Lake City Ambulance Services|MN,Wabasha,44.448,-92.266,
+Lake City Amtrak Station|FL,Columbia,30.197,-82.652,
+Lake City Area Fire Department|MI,Missaukee,44.334,-85.215,
+Lake City Army Ammunition Plant|MO,Jackson,39.097,-94.248,
+Lake City Army Ammunition Plant Department of Defense|MO,Jackson,39.083,-94.278,
+Lake City Assembly of God Church|MI,Missaukee,44.349,-85.216,c
+Lake City Baptist Temple|FL,Columbia,30.126,-82.652,c
+Lake City Branch Seattle City Public Library|WA,King,47.719,-122.298,
+Lake City Bridge|IA,Calhoun,42.230,-94.755,r
+Lake City Cemetery|AR,Craighead,35.814,-90.428,g;CA,Modoc,41.645,-120.218,g;IA,Calhoun,42.272,-94.758,g;MI,Missaukee,44.346,-85.218,g;PA,Elk,41.366,-78.886,g;SD,Marshall,45.720,-97.391,g
+Lake City Chamber of Commerce|FL,Columbia,30.189,-82.638,
+Lake City Christian Church|WA,King,47.719,-122.308,c
+Lake City Church|MS,Tunica,34.467,-90.370,cx
+Lake City Church of Christ|FL,Columbia,30.163,-82.646,c
+Lake City Church of Christ School|SC,Florence,33.847,-79.768,s
+Lake City Church of Christ of the Apostolic Faith|SC,Florence,33.862,-79.773,c
+Lake City Church of God|FL,Columbia,30.189,-82.625,c
+Lake City Church of the Nazarene|FL,Columbia,30.129,-82.652,c
+Lake City City Hall|IA,Calhoun,42.269,-94.735,;MN,Wabasha,44.448,-92.266,;SC,Florence,33.872,-79.755,
+Lake City Clinic - Mayo Health|MN,Goodhue,44.459,-92.287,h
+Lake City Community Building|IA,Calhoun,42.269,-94.732,
+Lake City Community College|FL,Columbia,30.174,-82.567,s
+Lake City Community Hospital|SC,Florence,33.881,-79.761,h
+Lake City Concourse|MN,Wabasha,44.446,-92.261,p
+Lake City Correctional Facility|FL,Columbia,30.193,-82.508,
+Lake City Country Club|FL,Columbia,30.177,-82.614,;IA,Calhoun,42.268,-94.720,;MN,Goodhue,44.465,-92.297,;SC,Florence,33.872,-79.783,
+Lake City Crossing Shopping Center|GA,Clayton,33.613,-84.347,
+Lake City Elementary School|GA,Clayton,33.608,-84.355,s;SC,Florence,33.891,-79.768,s;TN,Anderson,36.220,-84.152,s;WA,Pierce,47.147,-122.553,s
+Lake City Fire Company Station 56|PA,Erie,42.015,-80.342,
+Lake City Fire Company Station 57|PA,Erie,42.025,-80.347,
+Lake City Fire Department|AR,Craighead,35.817,-90.444,;FL,Columbia,30.191,-82.639,;MN,Wabasha,44.448,-92.266,;SC,Florence,33.875,-79.753,
+Lake City Fire Protection District|CA,Modoc,41.645,-120.218,
+Lake City Fire Protection District Dixie Station|AR,Craighead,35.938,-90.452,
+Lake City First Baptist Church|SC,Florence,33.871,-79.753,c
+Lake City First Baptist School|SC,Florence,33.871,-79.753,s
+Lake City Gateway Airport|FL,Columbia,30.179,-82.574,a
+Lake City High School|MI,Missaukee,44.337,-85.211,s;SC,Florence,33.888,-79.766,s
+Lake City Hose Company Number 3|NY,Chautauqua,42.490,-79.323,
+Lake City Junction|MO,Jackson,39.119,-94.294,
+Lake City Junior Academy|ID,Kootenai,47.694,-116.785,s
+Lake City Junior High School|FL,Columbia,30.181,-82.628,s
+Lake City Lakes|WA,Stevens,48.672,-117.950,l
+Lake City Library|IA,Calhoun,42.268,-94.732,
+Lake City Mall|FL,Columbia,30.181,-82.673,
+Lake City Medical Center|FL,Columbia,30.184,-82.688,h
+Lake City Medical Clinic|IA,Calhoun,42.268,-94.734,h
+Lake City Middle School|MI,Missaukee,44.332,-85.206,s;TN,Anderson,36.209,-84.147,s
+Lake City Municipal Airport CJ Evans Field|SC,Florence,33.856,-79.767,a
+Lake City Municipal Complex|SC,Florence,33.877,-79.754,
+Lake City Nursing Home|MN,Goodhue,44.459,-92.287,h
+Lake City Park|MI,Missaukee,44.334,-85.215,p
+Lake City Pentecostal Holiness Church|SC,Florence,33.857,-79.763,c
+Lake City Police Department|AR,Craighead,35.817,-90.432,;FL,Columbia,30.191,-82.639,;GA,Clayton,33.606,-84.344,;IA,Calhoun,42.268,-94.734,;MN,Wabasha,44.448,-92.266,;PA,Erie,42.013,-80.343,;SC,Florence,33.878,-79.754,;SC,Williamsburg,33.871,-79.842,
+Lake City Presbyterian Cemetery|SC,Florence,33.870,-79.751,g
+Lake City Presbyterian Church|SC,Florence,33.871,-79.750,c;WA,King,47.717,-122.287,c
+Lake City Primary School|SC,Florence,33.874,-79.765,s
+Lake City Public Library|FL,Columbia,30.191,-82.636,;MN,Wabasha,44.449,-92.266,;SC,Florence,33.870,-79.751,
+Lake City School|PA,Elk,41.365,-78.885,s
+Lake City Seventh Day Adventist Church|FL,Columbia,30.184,-82.627,c;MI,Missaukee,44.337,-85.214,c
+Lake City Shopping Center|MT,Fallon,46.368,-104.275,;SC,Florence,33.876,-79.756,;WA,King,47.721,-122.294,
+Lake City Southern Baptist Church|MI,Missaukee,44.310,-85.225,c
+Lake City Station|MI,Missaukee,44.332,-85.209,x
+Lake City Union Church|IA,Calhoun,42.271,-94.735,c
+Lake City United Methodist Church|SC,Florence,33.875,-79.758,c
+Lake City Veterans Affairs Medical Center|FL,Columbia,30.182,-82.635,h
+Lake City Vocational Center|SC,Florence,33.887,-79.766,s
+Lake City Volunteer Fire Department|CO,Hinsdale,38.027,-107.316,;KS,Barber,37.355,-98.820,
+Lake City Wastewater Treatment Plant|SC,Florence,33.865,-79.730,
+Lake City-Columbia County Girls Club|FL,Columbia,30.191,-82.643,
+Lake City-Columbia County Historical Museum|FL,Columbia,30.189,-82.636,
+Lake Clagus|NE,Douglas,41.261,-96.328,l
+Lake Claiborne|LA,Claiborne,32.758,-92.961,l;MS,Claiborne,32.013,-90.992,l
+Lake Claiborne Dam|LA,Claiborne,32.740,-92.904,d;MS,Claiborne,32.008,-90.997,d
+Lake Claiborne State Park|LA,Claiborne,32.723,-92.920,p
+Lake Claire|CO,Gunnison,38.905,-106.340,l;FL,Bay,30.137,-85.647,l;FL,Orange,28.609,-81.203,l;MD,Anne Arundel,39.050,-76.448,l;ND,Eddy,47.614,-99.161,l
+Lake Claire Park|GA,DeKalb,33.766,-84.326,p
+Lake Claire Recreational Area|FL,Orange,28.607,-81.203,p
+Lake Clar-Re|WI,Portage,44.458,-89.526,l
+Lake Clara|FL,Lake,28.803,-81.893,lx;GA,Early,31.309,-84.964,l;MN,Cook,47.781,-90.739,l;MN,McLeod,44.816,-94.459,l;VT,Windham,42.796,-72.881,l;WI,Lincoln,45.436,-89.487,l;WI,Lincoln,45.511,-89.571,l
+Lake Clara Dam|GA,Early,31.311,-84.966,d;VT,Windham,42.795,-72.881,d
+Lake Claradean|MO,Cole,38.575,-92.284,l
+Lake Claradean Dam|MO,Cole,38.575,-92.284,d
+Lake Clare|MO,Jackson,38.888,-94.550,l
+Lake Claremore|OK,Rogers,36.340,-95.567,l
+Lake Clarice|WA,King,47.625,-121.185,l
+Lake Clark|AL,Madison,34.851,-86.641,l;FL,Sarasota,27.271,-82.496,l;TX,Ellis,32.330,-96.659,l
+Lake Clark Dam|TX,Ellis,32.325,-96.657,d
+Lake Clark Park|TX,Ellis,32.322,-96.660,p
+Lake Clarke|FL,Palm Beach,26.645,-80.074,l;PA,Lancaster,39.945,-76.454,l
+Lake Clarke Shores Police Department|FL,Palm Beach,26.650,-80.077,
+Lake Clarmar|AL,Lee,32.531,-85.084,l
+Lake Classen|MN,Hennepin,44.993,-93.605,l
+Lake Claude Bennett|MS,Jasper,32.102,-89.036,l
+Lake Claudette|FL,Orange,28.546,-81.327,l
+Lake Clause|LA,West Baton Rouge,30.570,-91.342,l
+Lake Clay|FL,Highlands,27.311,-81.349,l
+Lake Clayton|IL,Adams,40.014,-90.948,l;MN,Pine,45.941,-92.643,l
+Lake Clear|NY,Franklin,44.369,-74.253,l;SC,Kershaw,34.201,-80.604,l;TX,Smith,32.528,-95.198,l
+Lake Clear Church|NY,Franklin,44.363,-74.247,c
+Lake Clearwater|FL,Lake,28.978,-81.556,l
+Lake Cleburne|AL,Cleburne,33.607,-85.537,l
+Lake Cleburne Dam|AL,Cleburne,33.609,-85.539,d
+Lake Clementia|CA,Sacramento,38.506,-121.068,l
+Lake Clemo Dam|PA,Wayne,41.490,-75.319,d
+Lake Cleodis|LA,Vermilion,29.763,-92.084,l
+Lake Cleone|CA,Mendocino,39.489,-123.794,l
+Lake Cleveland|ID,Cassia,42.321,-113.650,l
+Lake Cleveland Dam|ID,Cassia,42.323,-113.648,d
+Lake Cliff|TX,Dallas,32.757,-96.819,l
+Lake Cliff Historic District|TX,Dallas,32.756,-96.819,
+Lake Cliff Park|TX,Dallas,32.757,-96.819,p
+Lake Cliff Park Dam|TX,Dallas,32.758,-96.819,d
+Lake Clifton|FL,Volusia,29.159,-81.345,l;MD,Baltimore (city),39.318,-76.586,lx
+Lake Clifton-Eastern High School|MD,Baltimore (city),39.318,-76.585,sx
+Lake Clinch|FL,Polk,27.743,-81.548,l
+Lake Clinch Airpark|FL,Polk,27.754,-81.559,a
+Lake Clinton|IL,De Witt,40.161,-88.817,l
+Lake Clopine|GA,Peach,32.465,-83.816,l
+Lake Clopine Dam|GA,Peach,32.466,-83.816,d
+Lake Clopton|TX,Ellis,32.462,-96.775,l
+Lake Clopton Dam|TX,Ellis,32.460,-96.775,d
+Lake Clough|FL,Volusia,28.994,-81.233,l;KY,Lyon,37.055,-88.124,l
+Lake Clovis|OR,Klamath,42.444,-122.242,l
+Lake Clyde|FL,Okaloosa,30.436,-86.581,l;GA,Carroll,33.516,-85.241,l
+Lake Clyde Dam|GA,Carroll,33.515,-85.245,d
+Lake Clydia Reservoir|CO,Dolores,37.714,-108.674,l
+Lake Clymer|KS,Butler,37.549,-96.688,l
+Lake Co-Be-Ac|MI,Roscommon,44.271,-84.703,l
+Lake Cochichewick|MA,Essex,42.703,-71.098,l
+Lake Cochichewick Outlet Dam|MA,Essex,42.688,-71.105,d
+Lake Cochituate|MA,Middlesex,42.319,-71.378,l
+Lake Cochituate Dam|MA,Middlesex,42.315,-71.385,d
+Lake Cochran|WA,Snohomish,47.919,-121.908,l
+Lake Cochrane|SD,Deuel,44.708,-96.478,l
+Lake Cock|LA,Vermilion,29.798,-92.007,l
+Lake Cockran|FL,Seminole,28.738,-81.138,q
+Lake Cocodrie|LA,Natchitoches,31.568,-92.828,q;LA,Terrebonne,29.607,-90.978,l
+Lake Coe|ND,Eddy,47.696,-98.697,l
+Lake Cohasset|NY,Orange,41.276,-74.118,l;OH,Mahoning,41.081,-80.684,l
+Lake Cohasset Dam|OH,Mahoning,41.082,-80.681,d
+Lake Cohoctah|MI,Livingston,42.693,-84.005,l
+Lake Cohoon|VA,Suffolk (city),36.757,-76.645,l
+Lake Cohoon Dam|VA,Suffolk (city),36.755,-76.628,d
+Lake Colby|FL,Volusia,28.964,-81.233,l;NY,Franklin,44.343,-74.153,l
+Lake Colby School|NY,Franklin,44.353,-74.141,s
+Lake Colden|NY,Essex,44.123,-73.979,l
+Lake Coldwater|KS,Comanche,37.249,-99.348,l
+Lake Coldwater Dam|KS,Comanche,37.243,-99.349,d
+Lake Cole Dam|MS,Forrest,31.374,-89.255,d
+Lake Colechester|IA,Warren,41.503,-93.688,l
+Lake Coleman|TX,Coleman,32.037,-99.512,l;TX,Hopkins,33.130,-95.620,l
+Lake Coleman Dam|TX,Hopkins,33.132,-95.620,d
+Lake Coleman Volunteer Fire Department|TX,Coleman,32.044,-99.467,
+Lake Collins|GA,Bulloch,32.515,-81.971,l;GA,Sumter,32.104,-84.252,l;VA,Portsmouth (city),36.813,-76.371,l
+Lake Collins Dam|GA,Sumter,32.098,-84.255,d
+Lake Colonial Estates|TN,Williamson,35.883,-86.707,l
+Lake Colonial Estates Dam|TN,Williamson,35.882,-86.707,d
+Lake Colorado City|TX,Mitchell,32.344,-100.930,l
+Lake Colorado City Dam|TX,Mitchell,32.318,-100.917,d
+Lake Colorado City State Park|TX,Mitchell,32.327,-100.940,p
+Lake Colorado City State Park Trail|TX,Mitchell,32.330,-100.930,t
+Lake Columbia|AR,Columbia,33.297,-93.378,l;MI,Jackson,42.092,-84.300,l;MS,Marion,31.187,-89.736,l;SC,Richland,34.175,-80.926,l;WI,Columbia,43.471,-89.422,l
+Lake Columbia D-0549 Dam|SC,Richland,34.175,-80.918,d
+Lake Columbia Dam|MS,Marion,31.184,-89.738,d
+Lake Columbine|MT,Sweet Grass,45.218,-110.144,l
+Lake Coma|FL,Gulf,30.089,-85.196,l;NC,Buncombe,35.463,-82.553,l
+Lake Comanche|TX,Comanche,31.825,-98.584,l;TX,Live Oak,28.564,-98.233,l
+Lake Comanche Dam|TX,Comanche,31.802,-98.579,d
+Lake Combie|CA,Placer,39.010,-121.052,l
+Lake Combie Pit|CA,Nevada,39.029,-121.027,n
+Lake Comcomly|WA,Skamania,46.022,-121.720,l
+Lake Comeaux|LA,St. Martin,30.394,-91.647,l
+Lake Comegys|DE,Sussex,38.703,-75.078,l
+Lake Comfort|NC,Hyde,35.442,-76.217,;TN,McMinn,35.526,-84.654,l
+Lake Commanche|IL,Sangamon,39.593,-89.627,l
+Lake Community Bible Church|MI,Lake,43.848,-85.962,c
+Lake Community Center|CA,Riverside,33.669,-117.331,
+Lake Community Free Church|MN,Douglas,45.903,-95.391,c
+Lake Community Hospital|FL,Lake,28.817,-81.876,h
+Lake Como|CO,Alamosa,37.570,-105.514,l;CO,San Juan,37.923,-107.625,l;CT,Hartford,41.723,-72.916,l;DE,Kent,39.291,-75.604,l;FL,Orange,28.536,-81.352,l;FL,Seminole,28.780,-81.331,l;IL,Johnson,37.588,-89.032,l;MA,Bristol,41.926,-71.358,l;ME,Somerset,44.952,-69.502,l;MN,Hennepin,44.904,-93.541,l;MN,Ramsey,44.980,-93.140,l;MT,Ravalli,46.055,-114.261,l;NJ,Monmouth,40.168,-74.022,l;NY,Cayuga,42.677,-76.303,l;OR,Klamath,42.344,-122.114,l;PA,Wayne,41.851,-75.349,l;SD,Clay,42.893,-96.882,lx;TX,Galveston,29.213,-94.950,l;TX,Tarrant,32.728,-97.399,l;WI,Chippewa,45.108,-91.505,l;WI,Walworth,42.600,-88.492,l
+Lake Como 48.25|WI,Chippewa,45.106,-91.499,l
+Lake Como Baptist Church|MS,Jasper,31.965,-89.215,c
+Lake Como Campground|MT,Ravalli,46.068,-114.250,
+Lake Como Cemetery|MS,Jasper,31.965,-89.216,g;TX,Tarrant,32.716,-97.411,g
+Lake Como Church of God in Christ|TX,Tarrant,32.722,-97.399,c
+Lake Como Community Hall|FL,Putnam,29.484,-81.573,
+Lake Como Dam|DE,Kent,39.297,-75.600,d;IL,Johnson,37.588,-89.030,d;PA,Wayne,41.850,-75.343,d;TX,Tarrant,32.727,-97.399,d
+Lake Como Elementary School|FL,Orange,28.531,-81.351,s
+Lake Como Park|FL,Orange,28.536,-81.354,p;TX,Tarrant,32.724,-97.396,p
+Lake Como Police Department|NJ,Monmouth,40.171,-74.027,
+Lake Como United Methodist Church|FL,Putnam,29.484,-81.573,c
+Lake Company Sanitation District 1081 Dam|CA,Lake,38.985,-122.626,d
+Lake Company Sanitation District 2 1081-002 Dam|CA,Lake,39.117,-122.922,d
+Lake Compounce Amusement Park|CT,Hartford,41.639,-72.924,p
+Lake Comus 67|WI,Walworth,42.637,-88.650,l
+Lake Cona Toma|IA,Cerro Gordo,43.155,-93.228,l
+Lake Conasauga|GA,Floyd,34.289,-85.237,l
+Lake Conasauga Campground|GA,Murray,34.860,-84.649,
+Lake Conasauga Dam|GA,Floyd,34.287,-85.235,d
+Lake Conception|TX,Hidalgo,26.180,-98.273,l
+Lake Concord|FL,Orange,28.557,-81.385,l;FL,Seminole,28.674,-81.335,l;NC,Cabarrus,35.481,-80.589,l
+Lake Concord Dam|MO,Clinton,39.557,-94.465,d;NC,Cabarrus,35.478,-80.585,d
+Lake Concordia|LA,Concordia,31.667,-91.510,l;MS,Bolivar,33.934,-90.992,l
+Lake Cone|FL,Orange,28.557,-80.961,l
+Lake Confusion|CA,Fresno,37.098,-118.761,l;FL,Polk,28.110,-81.650,l
+Lake Conine|FL,Polk,28.060,-81.725,l
+Lake Coniston|NH,Sullivan,43.447,-72.120,l
+Lake Conley|FL,Pasco,28.188,-82.753,l
+Lake Conlin|FL,Osceola,28.230,-81.117,l
+Lake Connie|GA,Carroll,33.624,-84.969,l;MN,Douglas,45.881,-95.358,l;WA,Jefferson,47.524,-123.593,l
+Lake Connie Dam|GA,Carroll,33.624,-84.966,d
+Lake Connie Jean|TX,Polk,30.520,-94.811,l
+Lake Connie Jean Dam|TX,Polk,30.517,-94.810,d
+Lake Conoy|MD,St. Mary's,38.059,-76.328,l
+Lake Conroe|TX,Montgomery,30.433,-95.596,l
+Lake Conroe Fire Department - First Responders|TX,Montgomery,30.360,-95.601,
+Lake Conroe Fire Department Station 31|TX,Montgomery,30.360,-95.601,
+Lake Conroe Fire Department Station 32|TX,Montgomery,30.320,-95.573,
+Lake Conroe Forest Dam|TX,Montgomery,30.360,-95.607,d
+Lake Considine|IA,Butler,42.717,-92.920,l
+Lake Constance|GA,Thomas,30.823,-84.046,l;NH,Grafton,44.003,-71.989,l;PA,Wayne,41.516,-75.154,l;WA,Jefferson,47.751,-123.142,l
+Lake Constance Dam|GA,Thomas,30.824,-84.045,d
+Lake Constantine|CO,Eagle,39.450,-106.456,l
+Lake Content|WI,Vilas,45.921,-89.511,l
+Lake Contos|MI,Gladwin,44.015,-84.562,l
+Lake Contrary|MO,Buchanan,39.721,-94.916,l
+Lake Contrary Elementary School|MO,Buchanan,39.712,-94.885,s
+Lake Contreras|AL,Calhoun,33.716,-85.933,l
+Lake Conway|AR,Faulkner,35.005,-92.389,l;FL,Orange,28.468,-81.349,l
+Lake Conway Dam|AR,Faulkner,34.961,-92.406,d
+Lake Conway North Seaplane Base|FL,Orange,28.479,-81.367,a
+Lake Conway Nursery Pond|AR,Faulkner,34.990,-92.383,l
+Lake Conway Nursey Pond Dam|AR,Faulkner,34.990,-92.383,d
+Lake Conway Woods Shopping Center|FL,Orange,28.482,-81.332,;FL,Orange,28.533,-81.331,
+Lake Cooley|FL,Lake,28.949,-81.673,l;SC,Spartanburg,35.001,-82.101,l
+Lake Cooper|FL,Polk,27.906,-81.596,l;TX,Archer,33.444,-98.789,l;TX,Harrison,32.702,-94.220,l
+Lake Cooper Dam|TX,Archer,33.448,-98.784,d
+Lake Cooper Reservoir|TX,Archer,33.448,-98.784,l
+Lake Copeland|FL,Orange,28.527,-81.375,l;OH,Columbiana,40.864,-80.728,l
+Lake Copeland Dam|OH,Columbiana,40.868,-80.728,d
+Lake Copiah|MS,Copiah,31.942,-90.407,l
+Lake Copiah Dam|MS,Copiah,31.950,-90.413,d
+Lake Copper|VA,Russell,36.869,-82.176,l
+Lake Copper Breaks|TX,Hardeman,34.108,-99.749,l
+Lake Coquille|LA,St. Bernard,29.737,-89.578,l
+Lake Cora|FL,Orange,28.724,-81.532,l;GA,Harris,32.589,-84.868,l;MI,Van Buren,42.203,-85.983,l
+Lake Cora Hills Golf Club|MI,Van Buren,42.214,-85.975,
+Lake Cora Lee|FL,Orange,28.626,-81.510,l
+Lake Cora Station|MI,Van Buren,42.208,-85.981,x
+Lake Corbin|VA,Newport News (city),37.069,-76.501,l
+Lake Cormorant|MS,DeSoto,34.888,-90.214,l
+Lake Cornelia|GA,Dougherty,31.593,-84.202,l;IA,Wright,42.787,-93.689,l;MN,Hennepin,44.883,-93.339,l
+Lake Cornelia Park|MN,Hennepin,44.885,-93.344,p
+Lake Cornelia State Game Management Area|IA,Wright,42.789,-93.689,p
+Lake Coronado|AR,Saline,34.654,-92.966,l
+Lake Coronado Dam|AR,Saline,34.655,-92.954,d
+Lake Coroni|FL,Orange,28.699,-81.495,l
+Lake Corpus Christi|TX,Live Oak,28.136,-97.909,l;TX,San Patricio,28.044,-97.865,l
+Lake Corpus Christi State Park|TX,San Patricio,28.062,-97.877,p
+Lake Corral|WA,Yakima,46.457,-121.410,l
+Lake Correctional Institution|FL,Lake,28.621,-81.766,
+Lake Corrier Dam|NC,Rowan,35.565,-80.609,d
+Lake Corriher|NC,Rowan,35.564,-80.612,l
+Lake Corrine|FL,Orange,28.573,-81.322,l
+Lake Corsicana|TX,Navarro,32.064,-96.312,l
+Lake Corsicana Dam|TX,Navarro,32.107,-96.355,d
+Lake Cortez|AR,Saline,34.681,-92.978,l;FL,Orange,28.676,-81.464,l;WA,Chelan,47.365,-120.227,l
+Lake Cortez Dam|AR,Garland,34.685,-92.970,d
+Lake Cosman|IL,Cook,42.011,-88.011,l
+Lake Cotoxen|NJ,Burlington,39.916,-74.806,l
+Lake Cottage Grove|IL,Cook,41.639,-87.601,l
+Lake Cottaquilla|AL,Calhoun,33.762,-85.714,l
+Lake Cotting|VA,Prince William,38.750,-77.412,l
+Lake Cottonwood|MN,Brown,44.286,-94.452,l
+Lake Coulterville|IL,Randolph,38.197,-89.597,l
+Lake Coulterville Dam|IL,Randolph,38.198,-89.597,d
+Lake Country Academy Charter School|WI,Sheboygan,43.794,-87.762,s
+Lake Country Baptist Church|WA,Snohomish,47.989,-122.112,c
+Lake Country Christian Academy|VA,Mecklenburg,36.625,-78.556,s
+Lake Country Christian Church|NY,Seneca,42.910,-76.855,c
+Lake Country Club|IA,Polk,41.608,-93.804,l
+Lake Country Congregational Church|WI,Waukesha,43.103,-88.353,c
+Lake Country Fire and Rescue Station 1|WI,Waukesha,43.060,-88.412,
+Lake Country Fire and Rescue Station 2|WI,Waukesha,43.098,-88.399,
+Lake Country Fire and Rescue Station 3|WI,Waukesha,43.120,-88.368,
+Lake Country Golf and Country Club|FL,Palm Beach,26.564,-80.081,
+Lake Country Lutheran High School|WI,Waukesha,43.109,-88.361,s
+Lake Country Pavilion Shopping Center|WI,Waukesha,43.084,-88.226,
+Lake Country Regional Airport|VA,Mecklenburg,36.597,-78.560,a
+Lake Country School|MN,Hennepin,44.934,-93.283,s;WI,Waukesha,43.100,-88.385,s
+Lake Country Victory High School|WI,Dodge,43.313,-88.521,s
+Lake Country Village Shopping Center|AZ,Maricopa,33.379,-111.923,
+Lake County Administration Building|FL,Lake,28.802,-81.730,
+Lake County Agricultural Center|FL,Lake,28.789,-81.748,
+Lake County Airport|CO,Lake,39.225,-106.316,a;OR,Lake,42.155,-120.405,a
+Lake County Arena|MN,Lake,47.026,-91.667,
+Lake County Childrens Home|IN,Lake,41.576,-87.341,
+Lake County Convalescent Home|IN,Lake,41.451,-87.367,h
+Lake County Court - Criminal|FL,Lake,28.802,-81.733,
+Lake County Court House|FL,Lake,28.802,-81.731,;MT,Lake,47.692,-114.161,
+Lake County Courthouse|CA,Lake,39.044,-122.916,;IL,Lake,42.360,-87.833,;IN,Lake,41.604,-87.338,;MI,Lake,43.900,-85.851,;MN,Lake,47.022,-91.671,;OH,Lake,41.725,-81.245,;SD,Lake,44.006,-97.112,;TN,Lake,36.378,-89.484,
+Lake County Courthouse and Circuit Court|OR,Lake,42.189,-120.345,
+Lake County Crippled Children and Adults Hospital|OH,Lake,41.728,-81.298,h
+Lake County Detention Center|FL,Lake,28.802,-81.733,
+Lake County Development Center|IN,Lake,41.539,-87.462,s
+Lake County Elementary School|CO,Lake,39.254,-106.296,s
+Lake County Emergency Medical Services|TN,Lake,36.381,-89.467,
+Lake County Engineer Heliport|OH,Lake,41.727,-81.285,a
+Lake County Fair Grounds|MN,Lake,47.042,-91.656,
+Lake County Fairground|IN,Lake,41.401,-87.369,
+Lake County Fairgrounds|CA,Lake,39.039,-122.918,p;OH,Lake,41.701,-81.271,;OR,Lake,42.196,-120.362,
+Lake County Fairgrounds - Camping|MN,Lake,47.042,-91.656,
+Lake County Fairgrounds Arena|OR,Lake,42.196,-120.362,
+Lake County Fire Department District 6 Station 5|FL,Lake,28.829,-81.933,
+Lake County Fire Department Station 111|FL,Lake,28.475,-81.906,
+Lake County Fire Department Station 59|FL,Lake,28.829,-81.933,
+Lake County Fire Department Station 70|FL,Lake,28.808,-81.836,
+Lake County Fire Department Station 72|FL,Lake,28.874,-81.751,
+Lake County Fire Protection District Station 65|CA,Lake,38.911,-122.607,
+Lake County Fire Protection District Station 70 Headquarters|CA,Lake,38.961,-122.635,
+Lake County Fire Protection District Station 71|CA,Lake,38.969,-122.660,
+Lake County Fire Protection District Station 72|CA,Lake,38.933,-122.624,
+Lake County Fire Rescue Station 10|FL,Lake,29.158,-81.558,
+Lake County Fire Rescue Station 109|FL,Lake,28.516,-81.763,
+Lake County Fire Rescue Station 11|FL,Lake,29.042,-81.640,
+Lake County Fire Rescue Station 110|FL,Lake,28.438,-81.802,
+Lake County Fire Rescue Station 112|FL,Lake,28.370,-81.686,
+Lake County Fire Rescue Station 13|FL,Lake,28.996,-81.538,
+Lake County Fire Rescue Station 14|FL,Lake,28.970,-81.647,
+Lake County Fire Rescue Station 15|FL,Lake,28.939,-81.431,
+Lake County Fire Rescue Station 19 - Support Services|FL,Lake,28.914,-81.673,
+Lake County Fire Rescue Station 21|FL,Lake,28.876,-81.541,
+Lake County Fire Rescue Station 27|FL,Lake,28.847,-81.633,
+Lake County Fire Rescue Station 39|FL,Lake,28.808,-81.536,
+Lake County Fire Rescue Station 52|FL,Lake,28.920,-81.926,
+Lake County Fire Rescue Station 53|FL,Lake,28.876,-81.912,
+Lake County Fire Rescue Station 71|FL,Lake,28.842,-81.770,
+Lake County Fire Rescue Station 76|FL,Lake,28.743,-81.808,
+Lake County Fire Rescue Station 78|FL,Lake,28.748,-81.686,
+Lake County Fire Rescue Station 82|FL,Lake,28.711,-81.861,
+Lake County Fire Rescue Station 83|FL,Lake,28.624,-81.701,
+Lake County Fire Station|CA,Lake,38.944,-122.666,
+Lake County Fire Station Supply|FL,Lake,28.898,-81.687,
+Lake County Fire/Rescue Station 14|FL,Lake,28.970,-81.647,
+Lake County Government Center|IN,Lake,41.448,-87.369,
+Lake County Greenhouse Garden|IN,Lake,41.420,-87.354,
+Lake County High School|CO,Lake,39.244,-106.304,s;TN,Lake,36.376,-89.473,s
+Lake County Historical Marker|MI,Lake,43.899,-85.852,p
+Lake County Historical Museum|FL,Lake,28.802,-81.731,;ND,Ward,48.680,-102.076,
+Lake County Home|OH,Lake,41.716,-81.223,x
+Lake County Hospital|OH,Lake,41.626,-81.433,h
+Lake County Jail|MN,Lake,47.022,-91.672,;OH,Lake,41.725,-81.245,;SD,Lake,44.006,-97.111,
+Lake County Judicial Center|FL,Lake,28.803,-81.733,
+Lake County Juvenile Center|IN,Lake,41.451,-87.371,
+Lake County Landfill|CO,Lake,39.226,-106.282,
+Lake County Libraries Christmas Valley Branch|OR,Lake,43.240,-120.681,
+Lake County Libraries Paisley Branch|OR,Lake,42.694,-120.545,
+Lake County Libraries Silver Lake Branch|OR,Lake,43.128,-121.049,
+Lake County Library Services|FL,Lake,28.789,-81.753,
+Lake County Library System Citrus Ridge Branch Library|FL,Polk,28.346,-81.665,
+Lake County Mental Retardation Center|OH,Lake,41.648,-81.358,h
+Lake County Museum|CA,Lake,39.044,-122.916,;OR,Lake,42.188,-120.345,
+Lake County Plaza Shopping Center|TX,Harris,29.997,-95.195,
+Lake County Poor Farm Cemetery|IL,Lake,42.300,-87.966,g
+Lake County Public Health Office|OR,Lake,42.190,-120.344,
+Lake County Public Library Lakeview Main Library|OR,Lake,42.189,-120.345,
+Lake County Public Library System Paisley Branch Library|FL,Lake,28.982,-81.543,
+Lake County Recreational Park|TN,Lake,36.369,-89.473,p
+Lake County Sanatorium|IL,Lake,42.352,-87.863,hx
+Lake County School Board|FL,Lake,28.812,-81.729,
+Lake County Search and Rescue|OR,Lake,42.189,-120.345,
+Lake County Sheriff Bureau-Id|IN,Lake,41.448,-87.370,
+Lake County Sheriff Highway Patrol Substation|IL,Lake,42.297,-87.957,
+Lake County Sheriff's Department|OR,Lake,42.189,-120.345,
+Lake County Sheriff's Department Substation|CA,Lake,38.757,-122.615,
+Lake County Sheriff's Office|CA,Lake,39.041,-122.928,;CO,Lake,39.248,-106.292,;FL,Lake,28.802,-81.731,;MI,Lake,43.901,-85.851,;MN,Lake,47.022,-91.672,;MT,Lake,47.692,-114.161,;OH,Lake,41.726,-81.245,;SD,Lake,44.006,-97.112,;TN,Lake,36.378,-89.484,
+Lake County Sheriff's Office - Astor Substation|FL,Lake,29.163,-81.524,
+Lake County Sheriff's Office - Aviation Unit|FL,Lake,28.828,-81.805,
+Lake County Sheriff's Office - Vehicles|FL,Lake,28.855,-81.666,
+Lake County Sheriff's Office Astor Substation|FL,Lake,29.163,-81.543,
+Lake County Sheriff's Office Clearlake Substation|CA,Lake,38.934,-122.620,
+Lake County Sheriff's Office East Chicago|IN,Lake,41.646,-87.445,
+Lake County Sheriff's Office Gary|IN,Lake,41.603,-87.338,
+Lake County Sheriff's Office Hammond|IN,Lake,41.617,-87.521,
+Lake County Sheriff's Office Jail|CO,Lake,39.248,-106.292,
+Lake County Sheriff's Office Lady Lake Substation|FL,Lake,28.940,-81.944,
+Lake County Sheriff's Office Lucerne Substation|CA,Lake,39.091,-122.796,
+Lake County Sheriff's Office Mall Substation|FL,Lake,28.825,-81.785,
+Lake County Sheriff's Office Minneola Substation|FL,Lake,28.579,-81.752,
+Lake County Sheriff's Office Montverde Substation|FL,Lake,28.599,-81.672,
+Lake County Sheriff's Office South Lake District - Clermont Substation|FL,Lake,28.547,-81.693,
+Lake County Sheriffs Department Shooting Range|IL,Lake,42.491,-87.940,
+Lake County Shopping Center|TN,Lake,36.377,-89.467,
+Lake County Solid Waste Facility|OH,Lake,41.768,-81.195,
+Lake County Tax Collector's Branch Office|FL,Lake,28.821,-81.696,
+Lake County Township Hall|SD,Codington,44.942,-97.168,
+Lake County Urology Center|MI,Cass,41.983,-86.116,h
+Lake County Urology Clinic|MI,St. Joseph,41.801,-85.403,h
+Lake County Vocational School|OH,Lake,41.649,-81.244,s
+Lake County Water Service Center|OH,Lake,41.762,-81.188,
+Lake County Waterfowl Production Area|MT,Lake,47.486,-114.187,p;SD,Lake,43.921,-97.324,p
+Lake County Yacht Club|OH,Lake,41.674,-81.427,
+Lake Court Park|GA,Cobb,33.868,-84.532,p
+Lake Couthard|ND,Bottineau,48.956,-100.445,l
+Lake Couzzens|CA,Santa Clara,37.190,-122.014,l
+Lake Couzzens Dam|CA,Santa Clara,37.190,-122.014,d
+Lake Cove School|LA,Evangeline,30.939,-92.444,sx
+Lake Cowden|MI,Kent,43.081,-85.408,l
+Lake Cowdrey|MN,Douglas,45.900,-95.418,l
+Lake Coweta|GA,Coweta,33.452,-84.775,l
+Lake Coweta Dam|GA,Coweta,33.454,-84.774,d
+Lake Cowles|ME,Piscataquis,45.945,-68.945,l
+Lake Crabtree|NC,Wake,35.837,-78.797,l
+Lake Crago|FL,Polk,28.094,-81.948,l
+Lake Craig|NC,Buncombe,35.582,-82.493,d
+Lake Crandall|SC,York,35.036,-80.919,l
+Lake Crandall Dam D-3646|SC,York,35.037,-80.920,d
+Lake Crawford|KS,Crawford,37.636,-94.813,l;NE,Dawes,42.666,-103.421,l;PA,Monroe,41.112,-75.268,l;SC,York,35.149,-81.343,l
+Lake Crawford Dam|PA,Monroe,41.110,-75.266,d
+Lake Crawford Dam D-3639|SC,York,35.148,-81.345,d
+Lake Creek|WI,Oneida,45.670,-89.405,l
+Lake Creek Campground|CO,Custer,38.265,-105.663,;MT,Lincoln,48.039,-115.490,;WA,Chelan,47.876,-121.013,;WA,Chelan,47.937,-120.516,;WY,Big Horn,44.210,-107.195,;WY,Park,44.921,-109.705,
+Lake Creek Campsite|ID,Custer,44.642,-115.180,
+Lake Creek Cemetery|IA,Calhoun,42.339,-94.663,g;KS,Labette,37.049,-95.241,g;MO,Pettis,38.582,-93.080,g;OR,Jackson,42.367,-122.551,g;TX,Palo Pinto,32.663,-98.336,g
+Lake Creek Church|GA,Polk,34.055,-85.211,c;GA,Polk,34.068,-85.218,c;IL,Williamson,37.800,-88.891,c;MO,Pettis,38.609,-93.082,c;TX,Archer,33.746,-98.474,c;TX,Houston,31.250,-95.268,c
+Lake Creek Community House|NC,Bladen,34.614,-78.326,
+Lake Creek Country Club|IA,Buena Vista,42.664,-95.267,
+Lake Creek Dam|CO,Lincoln,39.277,-103.669,d;CO,Routt,40.152,-106.872,d;MT,Lincoln,48.438,-115.876,d;OR,Jackson,42.376,-122.627,d;TX,McLennan,31.457,-96.987,d;WY,Hot Springs,43.760,-108.902,d
+Lake Creek Festival Shopping Center|TX,Williamson,30.461,-97.791,
+Lake Creek Fire and Rescue|OR,Lane,44.165,-123.574,;OR,Lane,44.195,-123.535,;OR,Lane,44.214,-123.495,
+Lake Creek Forest Camp|OR,Douglas,43.257,-122.170,;OR,Wallowa,45.333,-117.410,
+Lake Creek Guard Station|OR,Grant,44.207,-118.642,
+Lake Creek Historical Society Pioneer Hall Museum|OR,Jackson,42.421,-122.623,
+Lake Creek Lake|TX,McLennan,31.465,-96.978,l;WY,Carbon,41.502,-106.780,l
+Lake Creek Lakes|ID,Blaine,43.772,-114.328,l;ID,Idaho,45.609,-115.065,l
+Lake Creek Lodge|OR,Jefferson,44.446,-121.656,
+Lake Creek Mine|WY,Albany,41.142,-106.167,n
+Lake Creek Mines|WY,Albany,41.111,-106.231,n
+Lake Creek Organization Camp|OR,Grant,44.206,-118.642,
+Lake Creek Park|TX,Williamson,30.507,-97.668,p
+Lake Creek Ranch|ID,Lemhi,45.007,-113.936,
+Lake Creek Ranch Airport|CO,Fremont,38.291,-105.612,a
+Lake Creek Recreation Area|OR,Lane,44.155,-123.584,p
+Lake Creek Recreation Site|ID,Custer,43.768,-113.899,
+Lake Creek Reservoir|CO,Lincoln,39.277,-103.670,l;CO,Routt,40.152,-106.869,l;NV,Elko,41.939,-116.927,l;OR,Jackson,42.373,-122.628,l;WY,Hot Springs,43.761,-108.906,l
+Lake Creek Resort|WY,Albany,41.120,-106.229,
+Lake Creek Rural Fire District|OR,Jackson,42.421,-122.623,
+Lake Creek School|CO,Eagle,39.647,-106.606,s;GA,Polk,34.053,-85.232,s;IL,Alexander,37.123,-89.300,sx;KS,Labette,37.048,-95.242,sx;MO,Benton,38.512,-93.138,s;MO,Wayne,37.112,-90.567,sx;OR,Linn,44.363,-123.194,sx;WI,Oneida,45.666,-89.398,sx
+Lake Creek Trail|CO,Eagle,39.561,-106.630,t;MT,Lincoln,47.994,-115.505,t;MT,Lincoln,48.013,-115.508,t;OR,Grant,44.250,-118.651,t;OR,Grant,44.842,-118.615,t;WA,Clallam,48.034,-123.403,t
+Lake Creek Trailhead|WA,Okanogan,48.783,-120.162,
+Lake Creek Volunteer Fire Department|MO,Pettis,38.546,-93.103,
+Lake Creighton|NJ,Middlesex,40.567,-74.514,l
+Lake Crellin|MN,St. Louis,48.107,-92.310,l
+Lake Crenshaw|FL,Hillsborough,28.126,-82.496,l
+Lake Cresbard|SD,Faulk,45.174,-99.010,l
+Lake Crescent|FL,Orange,28.509,-81.560,l;WA,Clallam,48.060,-123.829,l
+Lake Crescent Ranger Station|WA,Clallam,48.058,-123.787,
+Lake Crest|LA,East Baton Rouge,30.421,-91.171,l
+Lake Crest Church|MI,Oakland,42.647,-83.406,c
+Lake Crest Elementary School|IL,Coles,39.658,-88.021,s
+Lake Crest Park|MN,Douglas,45.891,-95.344,p
+Lake Creswell|MS,Panola,34.412,-90.032,x;MS,Panola,34.418,-90.017,lx
+Lake Crews|FL,Highlands,27.296,-81.436,l
+Lake Crockett|TX,Fannin,33.735,-95.926,l
+Lake Crook|TX,Lamar,33.718,-95.585,l
+Lake Crook Dam|TX,Lamar,33.728,-95.567,d
+Lake Crosby|AL,Baldwin,30.928,-87.724,l;FL,Bradford,29.943,-82.157,l
+Lake Crow|AL,Clarke,31.888,-87.709,l
+Lake Crowell|FL,Orange,28.420,-81.496,l
+Lake Crowley|CA,Mono,37.610,-118.741,l
+Lake Crowley Campground|CA,Mono,37.573,-118.768,
+Lake Crystal|FL,Volusia,29.105,-81.299,l;GA,Muscogee,32.510,-84.888,l;MN,Blue Earth,44.107,-94.227,;MN,Blue Earth,44.109,-94.203,l;MT,Ravalli,45.859,-114.380,l
+Lake Crystal Area Ambulance|MN,Blue Earth,44.105,-94.221,
+Lake Crystal Cemetery|MN,Blue Earth,44.112,-94.211,g
+Lake Crystal City Hall|MN,Blue Earth,44.108,-94.218,
+Lake Crystal Elementary School|MN,Blue Earth,44.103,-94.212,s
+Lake Crystal Family Medicine Center|MN,Blue Earth,44.106,-94.218,h
+Lake Crystal Fire Department|MN,Blue Earth,44.105,-94.221,
+Lake Crystal Health Care Center|MN,Blue Earth,44.112,-94.214,h
+Lake Crystal Memorial High School|MN,Blue Earth,44.106,-94.217,s
+Lake Crystal Police Department|MN,Blue Earth,44.107,-94.219,
+Lake Crystal Public Library|MN,Blue Earth,44.108,-94.218,
+Lake Crystal Wellcome Memorial School|MN,Blue Earth,44.049,-94.165,s
+Lake Crystella|PA,Susquehanna,41.741,-75.949,l
+Lake Cuatro Caballo|LA,Plaquemines,29.694,-89.698,l
+Lake Cuheca|CT,New London,41.415,-72.147,l
+Lake Cuitin|WA,Chelan,47.632,-121.048,l
+Lake Culkin|MN,Lake,47.594,-91.756,l
+Lake Culpeper|VA,Warren,38.860,-78.170,l
+Lake Cumberland|KY,Pulaski,36.966,-84.733,l
+Lake Cumberland Boys Camp|KY,Wayne,36.853,-85.018,
+Lake Cumberland Regional Airport|KY,Pulaski,37.054,-84.616,a
+Lake Cumberland Regional Hospital|KY,Pulaski,37.086,-84.620,h
+Lake Cumberland State Park|KY,Russell,36.910,-85.062,p
+Lake Cummings|FL,Polk,28.085,-81.743,l
+Lake Cunningham|SC,Greenville,34.981,-82.264,l
+Lake Cunningham Fire Department Station 1|SC,Greenville,34.986,-82.276,
+Lake Cunningham Fire Department Station 2|SC,Greenville,35.037,-82.288,
+Lake Cunningham Fire Department Substation|SC,Greenville,34.962,-82.267,
+Lake Curry|CA,Napa,38.364,-122.128,l;LA,Concordia,31.306,-91.830,l
+Lake Curry 14 Dam|CA,Napa,38.357,-122.125,d
+Lake Curtis|NC,Henderson,35.284,-82.376,l
+Lake Cushman|WA,Mason,47.488,-123.266,l
+Lake Cushman State Park|WA,Mason,47.470,-123.223,p
+Lake Cushman State Park Campground|WA,Mason,47.464,-123.219,
+Lake Cuyamaca|CA,San Diego,32.989,-116.572,l
+Lake Cuyamaca 1076 Dam|CA,San Diego,32.989,-116.577,d
+Lake Cuyuna|MN,Crow Wing,46.518,-93.938,l
+Lake Cynthia|SC,Barnwell,33.336,-81.269,l
+Lake Cynthia 1411 Dam|CA,Napa,38.349,-122.281,d
+Lake Cynthia Dam D-3068|SC,Barnwell,33.335,-81.266,d
+Lake Cypress|GA,Dodge,32.016,-83.233,l
+Lake Cypress Dam|GA,Dodge,32.012,-83.238,d
+Lake Cypress Springs|TX,Franklin,33.059,-95.188,l
+Lake Cyrene Dam|MO,Boone,38.933,-92.309,d
+Lake Cyrus|MN,Stevens,45.602,-95.765,l
+Lakecamp Lake|CA,Fresno,37.257,-119.053,l
+Lakecrest Bible Baptist Church|KS,Butler,37.693,-96.978,c
+Lakecrest Community Baptist Church|FL,Brevard,28.147,-80.693,c
+Lakecrest Park|CO,Jefferson,39.847,-105.114,p
+Lakecrest Shopping Center|WA,King,47.394,-122.289,

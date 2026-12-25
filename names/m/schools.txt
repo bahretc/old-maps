@@ -1,0 +1,36 @@
+School Section Bay|MN,St. Louis,47.944,-92.001,b;MN,St. Louis,47.988,-91.948,b
+School Section Butte|SD,Jackson,43.704,-101.853,m
+School Section Cabin|OR,Wheeler,44.705,-120.089,
+School Section Camp|WY,Laramie,41.396,-104.725,
+School Section Dam|SD,Meade,44.258,-102.975,d;WY,Natrona,43.182,-106.216,d
+School Section Lake|CO,Huerfano,37.828,-104.503,l;ID,Minidoka,42.950,-113.544,l;MI,Allegan,42.558,-85.723,l;MI,Mecosta,43.600,-85.277,l;MI,Montcalm,43.259,-85.268,l;MI,Oceana,43.778,-86.099,l;MI,Van Buren,42.286,-86.177,l;MI,Van Buren,42.292,-85.945,l;MN,Freeborn,43.679,-93.421,l;MN,Stearns,45.330,-94.272,l;MN,Washington,45.139,-92.905,l;MN,Wright,45.077,-94.018,l;ND,Bottineau,48.989,-100.328,l;ND,Burke,48.598,-102.440,l;ND,Rolette,48.901,-99.925,l;ND,Rolette,48.944,-99.878,l;ND,Rolette,48.945,-99.997,l;NE,Cherry,42.238,-101.988,l;NE,Cherry,42.322,-101.644,l;NE,Garden,41.798,-102.418,l;NE,Garden,41.919,-102.608,l;NE,Sheridan,42.186,-102.515,l;OR,Lake,42.268,-119.669,l;OR,Multnomah,45.655,-122.806,l;WI,Marquette,43.953,-89.548,l;WI,Waukesha,42.984,-88.504,l;WI,Waupaca,44.549,-88.930,l
+School Section Lake 2WP284 Dam|WI,Waukesha,42.983,-88.509,d
+School Section Lake National Wildlife Refuge|ND,Rolette,48.946,-99.997,p
+School Section Lake Park|MI,Mecosta,43.600,-85.266,p
+School Section Lakes|NE,Sheridan,42.138,-102.584,l;SD,Sanborn,43.857,-97.854,l
+School Section Mine|CO,Fremont,38.472,-105.344,n;CO,Teller,38.742,-105.126,n;WY,Fremont,42.789,-107.570,n
+School Section Mountain|WY,Converse,42.476,-105.731,m
+School Section Number 5 Dam|SD,Haakon,44.613,-101.292,d
+School Section Pond|AZ,Mohave,36.652,-113.558,l
+School Section Ranch|UT,Kane,37.028,-112.178,
+School Section Reservoir|CO,Montezuma,37.505,-108.460,l;CO,Otero,37.788,-103.904,l;CO,Pueblo,37.958,-104.352,l;OR,Malheur,43.742,-117.942,l;WY,Big Horn,44.208,-108.517,l;WY,Natrona,43.180,-106.217,l
+School Section Table|OR,Malheur,43.739,-117.927,m
+School Section Tank|AZ,Mohave,36.474,-112.954,l;NM,Catron,33.695,-107.785,l;NM,Cibola,34.621,-107.417,l;NM,De Baca,34.145,-104.735,l;NM,Otero,32.564,-105.409,l;NM,Santa Fe,35.308,-105.722,l;NM,Sierra,33.045,-107.473,l;NM,Socorro,33.658,-106.140,l;NM,Socorro,33.832,-106.127,l;NM,Socorro,33.904,-106.190,l
+School Section Tanks|NM,Lea,32.417,-103.649,l
+School Section Well|NM,Chaves,33.756,-103.726,
+School Section Windmill|CO,Cheyenne,38.783,-102.943,;CO,Morgan,40.221,-103.535,;NM,De Baca,34.132,-104.526,;NM,De Baca,34.228,-104.429,;NM,De Baca,34.478,-104.631,;NM,Lincoln,34.177,-105.839,;NM,Otero,33.100,-105.884,
+School Section Windmills|NM,Harding,35.635,-103.619,
+School Sisters of Notre Dame Convent|LA,Orleans,29.965,-90.064,
+School Street Bridge|NY,Wayne,43.202,-77.025,r
+School Street Building Randolph Central School|NY,Cattaraugus,42.162,-78.979,sx
+School Street Cemetery|MA,Middlesex,42.638,-71.325,g
+School Street Church of God in Christ|FL,Volusia,29.202,-81.027,c
+School Street Elementary School|NC,Wayne,35.382,-78.004,s;NJ,Morris,40.907,-74.412,s
+School Street Junior High School|PA,McKean,41.960,-78.654,s
+School Street Parking Lot|MA,Norfolk,42.335,-71.122,
+School Street School|MA,Bristol,41.904,-71.091,s;MA,Hampden,42.104,-72.581,s;MA,Plymouth,41.894,-70.911,s;MA,Worcester,42.577,-71.988,s;ME,Penobscot,44.793,-68.768,s;NH,Grafton,43.641,-72.250,s;NH,Strafford,43.306,-70.968,s;NY,Suffolk,40.688,-73.376,s;VT,Chittenden,44.637,-73.110,s
+School Street Square Shopping Center|CT,Hartford,41.795,-72.620,
+School Street United Methodist Church|ME,Cumberland,43.685,-70.446,c
+Schools Center Annex|MI,Wayne,42.357,-83.065,s
+Schools Center Building|MI,Wayne,42.358,-83.065,
+Schools for the Deaf and Blind|MS,Hinds,32.314,-90.205,s

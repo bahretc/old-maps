@@ -1,0 +1,14 @@
+D T Blakeys Steam Mill|AL,Montgomery,32.368,-86.168,x
+D T Farms|IA,Dickinson,43.337,-95.034,
+D T Hannah Lake Dam|AL,Choctaw,32.135,-88.242,d
+D T K Farms|IA,Osceola,43.417,-95.523,
+D T Number 3 Dam|CO,Morgan,40.012,-103.991,d
+D T Reservoir Number 3|CO,Morgan,40.011,-103.990,l
+D T S Farms|IA,O'Brien,43.062,-95.569,
+D Talley Dam|SD,Meade,44.943,-102.400,d
+D Tank|AZ,Coconino,35.581,-112.921,l;TX,Hudspeth,31.924,-105.696,l
+D Timmons Dam|SD,Meade,44.637,-102.305,d
+D Trumble Dam|SD,Sully,44.658,-100.300,d
+DT Tank|AZ,Coconino,35.063,-112.218,l;AZ,Coconino,35.269,-112.144,l
+DTA Village|ME,Penobscot,44.903,-68.661,
+Dtokoah Point|WA,Clallam,48.372,-124.584,

@@ -1,0 +1,731 @@
+Mars Area Senior High School|PA,Butler,40.692,-79.980,s
+Mars Bluff Bridge|SC,Florence,34.190,-79.570,r
+Mars Bluff Firetower|SC,Florence,34.192,-79.627,
+Mars Bluff School|SC,Florence,34.187,-79.657,s
+Mars Borough Police Department|PA,Butler,40.699,-80.006,
+Mars Branch|SC,Allendale,32.933,-81.441,q
+Mars Bridge|SC,McCormick,34.013,-82.465,r
+Mars Cemetery|PA,Butler,40.708,-80.010,g;WV,Wayne,38.231,-82.312,g
+Mars Dam|MT,Hill,48.642,-109.589,d
+Mars Elementary School|MI,Berrien,41.945,-86.343,s
+Mars Estates Elementary School|MD,Baltimore,39.313,-76.451,s
+Mars Hill|AR,Lafayette,33.260,-93.534,;AZ,Coconino,35.202,-111.664,m;CA,Inyo,36.382,-116.853,m;IN,Marion,39.724,-86.231,m;ME,Aroostook,46.521,-67.814,m;TN,Marshall,35.371,-86.891,;VA,Bedford,37.087,-79.586,m
+Mars Hill Airport|ME,Aroostook,46.528,-67.875,a
+Mars Hill Baptist Church|AL,Calhoun,33.652,-85.850,c;AL,Perry,32.606,-87.263,cx;LA,LaSalle,31.665,-92.156,c;LA,Rapides,31.265,-92.431,c;MS,Amite,31.306,-90.625,c;OH,Hamilton,39.120,-84.524,c;TN,Lawrence,35.266,-87.290,c;TX,Tarrant,32.807,-97.363,c
+Mars Hill Bible Church|MI,Kent,42.901,-85.776,c
+Mars Hill Bible School|AL,Lauderdale,34.847,-87.659,s
+Mars Hill Cemetery|AL,Cleburne,33.840,-85.402,g;AL,Franklin,34.339,-87.696,g;AL,Monroe,31.594,-87.285,g;AL,Perry,32.606,-87.264,g;AR,Lafayette,33.262,-93.542,g;AR,Lee,34.893,-90.928,g;GA,Calhoun,31.573,-84.777,g;GA,Carroll,33.613,-84.936,g;GA,Cobb,34.025,-84.682,g;GA,Forsyth,34.152,-84.200,g;GA,Oconee,33.908,-83.471,g;IA,Wapello,40.899,-92.357,g;IN,Marion,39.713,-86.230,g;LA,Winn,31.719,-92.795,g;MO,Barry,36.875,-93.628,g;MS,Amite,31.305,-90.626,g;MS,Leake,32.843,-89.353,g;MS,Montgomery,33.628,-89.596,g;MS,Neshoba,32.715,-88.940,g;MS,Winston,32.943,-89.245,g;OH,Auglaize,40.630,-83.975,g;OK,Pottawatomie,35.160,-97.126,g;TN,Knox,35.934,-84.057,g;TN,Marshall,35.372,-86.891,g;TN,McMinn,35.391,-84.488,g;TN,McNairy,35.295,-88.461,g
+Mars Hill Church|AL,Chilton,32.956,-86.816,c;AL,Cleburne,33.842,-85.406,c;AL,Franklin,34.340,-87.696,cx;AL,Geneva,31.087,-85.851,c;AL,Hale,32.598,-87.716,c;AL,Hale,32.609,-87.550,c;AL,Hale,32.613,-87.696,c;AL,Jefferson,33.354,-86.845,c;AL,Marion,34.288,-87.879,c;AL,Pickens,33.247,-87.916,c;AR,Clay,36.364,-90.328,c;AR,Faulkner,35.103,-92.119,c;AR,Hempstead,33.731,-93.759,c;AR,Lee,34.893,-90.927,g;AR,Saline,34.488,-92.455,c;GA,Calhoun,31.574,-84.777,c;GA,Carroll,33.613,-84.936,c;GA,Cobb,34.037,-84.692,c;GA,Decatur,30.998,-84.392,c;GA,Dooly,32.147,-83.665,c;GA,Morgan,33.597,-83.555,c;GA,Oconee,33.908,-83.471,c;IA,Wapello,40.899,-92.357,c;KY,Warren,37.029,-86.639,c;LA,Winn,31.719,-92.796,c;MD,Baltimore,39.315,-76.456,c;ME,Aroostook,46.529,-67.872,c;MO,Barry,36.875,-93.629,c;MS,Forrest,31.422,-89.193,c;MS,Leake,32.844,-89.353,c;MS,Lincoln,31.425,-90.352,c;MS,Neshoba,32.716,-88.941,c;MS,Perry,30.925,-88.916,c;MS,Pike,31.256,-90.320,c;MS,Scott,32.297,-89.490,c;MS,Wilkinson,31.326,-91.260,c;MS,Winston,32.940,-89.253,c;MS,Winston,32.943,-89.246,c;NC,Bertie,36.203,-76.874,c;NC,Cumberland,34.931,-78.944,c;NC,Orange,36.110,-79.099,c;PA,Westmoreland,40.272,-79.742,c;SC,Greenwood,34.245,-82.222,c;TN,Hickman,35.717,-87.314,c;TN,Knox,35.943,-84.057,c;TN,McMinn,35.390,-84.488,c;TN,McNairy,35.294,-88.461,c;TN,Roane,35.864,-84.505,c;TN,Rutherford,35.751,-86.377,c;VA,Southampton,36.744,-77.189,c;VA,Sussex,36.972,-76.976,c;WA,King,47.590,-122.144,c;WV,Roane,38.599,-81.430,c
+Mars Hill Church Cemetery|GA,Decatur,30.997,-84.388,g;GA,Dooly,32.147,-83.665,g;GA,Morgan,33.597,-83.556,g
+Mars Hill Church of Christ|AL,Lauderdale,34.852,-87.660,c
+Mars Hill Community Center|TN,Rhea,35.711,-84.829,
+Mars Hill Cumberland Presbyterian Church|AR,Pope,35.278,-93.000,c
+Mars Hill Dam|ME,Aroostook,46.518,-67.866,d
+Mars Hill Fire Department|ME,Aroostook,46.515,-67.866,
+Mars Hill Graduate School|WA,Snohomish,47.800,-122.199,s
+Mars Hill Methodist Cemetery|TN,Lawrence,35.264,-87.290,g
+Mars Hill Missionary Baptist Church|AL,Monroe,31.594,-87.285,c;FL,Marion,29.249,-82.366,c;IL,Cook,41.874,-87.697,c;LA,Orleans,29.940,-90.086,c
+Mars Hill Nazarene Church|IN,Marion,39.704,-86.250,c
+Mars Hill Police Department|NC,Madison,35.831,-82.547,
+Mars Hill Pond|ME,Aroostook,46.518,-67.864,l
+Mars Hill Presbyterian Church|TN,Marshall,35.371,-86.891,c
+Mars Hill Reservoir|NC,Madison,35.942,-82.494,l
+Mars Hill Reservoir Dam|NC,Madison,35.945,-82.493,d
+Mars Hill School|AL,Fayette,33.711,-87.647,sx;AL,Franklin,34.340,-87.696,sx;AL,Lauderdale,34.855,-87.656,sx;GA,Dooly,32.147,-83.665,sx;IL,Wayne,38.268,-88.234,sx;MO,Barry,36.876,-93.628,sx;NC,Nash,36.056,-78.017,sx;TN,Lawrence,35.265,-87.289,sx;TN,Rhea,35.711,-84.829,sx;VA,Lancaster,37.712,-76.412,sx
+Mars Hill Seventh Day Adventist Church|FL,Seminole,28.513,-81.275,c
+Mars Hill Volunteer Fire Department|AR,Lafayette,33.259,-93.532,;MS,Amite,31.303,-90.629,;MS,Winston,32.939,-89.234,;NC,Madison,35.828,-82.548,
+Mars Knob|VA,Nelson,37.787,-78.958,m
+Mars Lake|WI,Oneida,45.582,-89.165,l
+Mars Mausoleum|TN,Giles,35.320,-87.047,g
+Mars Mine|CO,La Plata,37.392,-108.088,n;GA,Dade,34.974,-85.514,n
+Mars Mountain|NC,Wilkes,36.085,-81.298,m
+Mars Number One Mine|WY,Natrona,42.803,-107.491,n
+Mars Park|MT,Park,45.659,-110.584,p
+Mars Tank|NM,Otero,32.902,-105.507,l;NM,Rio Arriba,36.414,-106.843,l;TX,Webb,27.530,-99.400,l
+Mars Volunteer Fire Company|PA,Butler,40.696,-80.010,
+Marsa Tank|NM,Grant,32.897,-108.607,l
+Marsac Point|MI,St. Clair,42.684,-82.706,
+Marsac School|UT,Summit,40.644,-111.495,sx
+Marsala|CA,Kings,36.220,-119.834,x
+Marsalis Avenue Church|TX,Dallas,32.719,-96.814,c
+Marsalis Cemetery|MS,Amite,31.260,-90.657,g
+Marsalis Park|TX,Dallas,32.741,-96.816,p
+Marsalis Ponds|LA,Claiborne,32.687,-92.999,l
+Marsalis School|TX,Dallas,32.678,-96.814,s
+Marsatawa Country Club|IL,LaSalle,41.319,-88.705,x
+Marschall Meusebach Cemetery|TX,Gillespie,30.484,-98.998,g
+Marschner Building|TX,Galveston,29.308,-94.790,
+Marscot Park|MI,Ingham,42.666,-84.528,p
+Marsden Baptist Church|AR,Bradley,33.328,-92.223,c
+Marsden Cemetery|AR,Bradley,33.326,-92.223,g
+Marsden Diggins|IL,Jo Daviess,42.369,-90.408,n
+Marsden Lake|MN,Ramsey,45.095,-93.154,l
+Marsden Methodist Church|AR,Bradley,33.328,-92.224,c
+Marsden Park|WI,Grant,42.984,-90.647,p
+Marsden Station|NC,Beaufort,35.516,-77.107,
+Marsden Tract|MD,Montgomery,38.977,-77.218,
+Marsdenville|IA,Appanoose,40.738,-93.007,x
+Marse|NM,Mora,35.901,-105.143,;WY,Lincoln,42.150,-110.987,
+Marsee Cemetery|TN,Claiborne,36.537,-83.670,g
+Marseilles Area Ambulance Service|IL,LaSalle,41.328,-88.708,
+Marseilles Attendance Center|MI,Wayne,42.405,-82.918,s
+Marseilles City Police Department|IL,LaSalle,41.328,-88.708,
+Marseilles Dam|IL,LaSalle,41.323,-88.708,d
+Marseilles Elementary School|IL,LaSalle,41.324,-88.698,s;OH,Wyandot,40.700,-83.391,s
+Marseilles Fire Protection District|IL,LaSalle,41.328,-88.708,
+Marseilles Lock|IL,LaSalle,41.329,-88.754,d
+Marseilles Pool|IL,LaSalle,41.323,-88.708,l
+Marseilles State Fish and Wildlife Area|IL,LaSalle,41.288,-88.680,p
+Marseilles United Methodist Church|OH,Wyandot,40.700,-83.392,c
+Marseilles Volunteer Fire Department|OH,Wyandot,40.698,-83.391,
+Marsell Lake|UT,Duchesne,40.616,-110.836,l
+Marsellino Windmill|NM,Union,36.552,-103.871,
+Marsen Knob|GA,Rabun,34.927,-83.398,m
+Marsh|AZ,Pima,32.013,-110.588,;AZ,Pima,32.017,-110.588,x;IA,Louisa,41.102,-91.352,x;MI,Manistee,44.193,-86.253,;PA,Chester,40.143,-75.776,
+Marsh - Hopkins - Potter Cemetery|RI,Providence,41.964,-71.707,g
+Marsh Airstrip|AZ,Maricopa,33.468,-112.402,ax;FL,Indian River,27.582,-80.578,ax
+Marsh Avenue Park|OH,Hamilton,39.155,-84.444,p
+Marsh Bay|FL,Brevard,28.696,-80.763,b;ME,Waldo,44.602,-68.853,b;NC,Columbus,34.050,-78.697,q
+Marsh Bay Creek|FL,Brevard,28.690,-80.761,b
+Marsh Bay Point|FL,Brevard,28.700,-80.763,
+Marsh Bayou State Wildlife Management Area|LA,Evangeline,30.824,-92.578,p
+Marsh Baywood|NJ,Ocean,40.027,-74.084,q
+Marsh Berea Church|MS,Leflore,33.723,-90.323,c
+Marsh Botanical Gardens|CT,New Haven,41.313,-72.924,p
+Marsh Bridge Dam|ME,Lincoln,44.011,-69.598,d
+Marsh Bridges|ME,Cumberland,43.813,-70.154,r
+Marsh Brothers Airstrip|ND,McHenry,48.619,-100.985,a
+Marsh Building|CT,New Haven,41.314,-72.924,
+Marsh Butte|AZ,Coconino,36.121,-112.245,m
+Marsh Cemetery|AL,Wilcox,32.166,-87.439,g;AL,Wilcox,32.178,-87.452,g;AR,Arkansas,34.514,-91.301,g;ID,Clearwater,46.543,-116.011,g;IL,Winnebago,42.295,-89.034,g;IN,Jennings,38.936,-85.702,g;ME,Cumberland,43.901,-69.889,g;MN,Dakota,44.652,-92.832,g;MO,Dunklin,36.219,-90.071,g;MT,Dawson,46.883,-104.931,g;OH,Ashland,41.016,-82.209,g;OH,Washington,39.556,-81.557,g;SC,Edgefield,33.755,-81.870,g;SC,Edgefield,33.757,-81.869,g;TN,Bedford,35.460,-86.569,g;TN,Lincoln,35.315,-86.639,g;TN,Marshall,35.433,-86.869,g;TN,Rhea,35.659,-84.847,g;TN,Rhea,35.695,-84.850,g;TN,Rhea,35.713,-84.817,g;TX,Dallas,32.922,-96.866,g;TX,Smith,32.470,-95.204,g;VT,Franklin,44.955,-72.860,g;WV,Harrison,39.389,-80.461,g
+Marsh Center|ID,Bannock,42.508,-112.250,
+Marsh Center Cemetery|ID,Bannock,42.519,-112.195,g
+Marsh Chapel|MA,Middlesex,42.351,-71.107,c;TN,Jackson,36.311,-85.668,c
+Marsh Church|MD,Washington,39.596,-77.748,cx
+Marsh Corners|NY,Madison,42.770,-75.391,;PA,Warren,41.951,-79.163,
+Marsh Cove|ME,Knox,44.073,-68.663,b;ME,Knox,44.177,-68.824,b
+Marsh Cove Head|ME,Knox,44.070,-68.656,
+Marsh Cove Point|ME,Washington,44.457,-67.961,
+Marsh Creek 1007-002 Dam|CA,Contra Costa,37.890,-121.724,d
+Marsh Creek Airport|PA,Adams,39.822,-77.291,a
+Marsh Creek Church|PA,Adams,39.838,-77.294,cx;PA,Centre,41.049,-77.733,c;TN,Perry,35.597,-87.986,c
+Marsh Creek Mine|ID,Elmore,43.649,-115.186,n
+Marsh Creek Park|NC,Wake,35.824,-78.566,p
+Marsh Creek Pit Mine|WY,Sublette,43.063,-110.022,n
+Marsh Creek Pond|OR,Douglas,43.783,-123.642,l
+Marsh Creek Pool|MI,Schoolcraft,46.182,-86.062,l
+Marsh Creek Ranch|AZ,Gila,34.161,-111.024,
+Marsh Creek Recreation Site|ID,Custer,44.411,-115.185,
+Marsh Creek Reservoir|CA,Contra Costa,37.888,-121.726,l;PA,Chester,40.068,-75.724,l
+Marsh Creek School|PA,Tioga,41.787,-77.339,s
+Marsh Creek State Park|CA,Contra Costa,37.892,-121.721,p;PA,Chester,40.068,-75.733,p
+Marsh Creek State Park Boat Ramp|PA,Chester,40.065,-75.730,
+Marsh Creek Tank|AZ,Gila,34.172,-111.013,l
+Marsh Creek Trail|PA,Centre,41.074,-77.802,t
+Marsh Creek Transfer Camp|ID,Custer,44.410,-115.185,
+Marsh Dam|MT,Sheridan,48.767,-104.544,d;VA,Lancaster,37.830,-76.521,d;WY,Goshen,41.697,-104.426,d
+Marsh Edge Dairy|WI,Manitowoc,44.100,-87.918,
+Marsh Elder Island|NJ,Ocean,39.993,-74.080,i
+Marsh Elementary School|CO,Rio Grande,37.580,-106.139,s;IL,Cook,41.717,-87.553,s;IL,Winnebago,42.291,-89.034,s;IN,LaPorte,41.707,-86.891,s
+Marsh Falls|NV,Nye,38.988,-117.823,
+Marsh Farm|WI,Fond du Lac,43.682,-88.737,
+Marsh Farms|NC,Surry,36.338,-80.621,
+Marsh Field|MI,Muskegon,43.219,-86.242,p
+Marsh Field Airport|MD,Allegany,39.577,-78.918,ax
+Marsh Field Historical Marker|MI,Muskegon,43.219,-86.244,p
+Marsh Ford|MO,Madison,37.374,-90.455,x
+Marsh Ford Island|TN,Maury,35.608,-86.831,i
+Marsh Fork Elementary School|WV,Raleigh,37.878,-81.526,s
+Marsh Fork High School|WV,Raleigh,37.907,-81.529,sx
+Marsh Fork Public Library|WV,Raleigh,37.907,-81.528,
+Marsh Foundation School|OH,Van Wert,40.872,-84.566,s
+Marsh Grammar School|MA,Essex,42.728,-71.232,s
+Marsh Hall|MI,Berrien,41.966,-86.360,;VA,Richmond (city),37.579,-77.541,
+Marsh Harbor|ME,Lincoln,43.919,-69.431,b
+Marsh Hart Knob|WV,Roane,38.783,-81.518,m
+Marsh Hawk State Wildlife Management Area|NE,Fillmore,40.638,-97.721,p
+Marsh Head|ME,Hancock,44.262,-68.215,
+Marsh Hen Point|NC,Carteret,34.756,-76.615,
+Marsh Hill|CT,New Haven,41.268,-72.992,m;FL,Holmes,30.944,-85.597,m;ID,Benewah,47.053,-116.858,m;MA,Middlesex,42.687,-71.295,m;MD,Garrett,39.549,-79.369,m;ME,York,43.146,-70.777,m;NY,Steuben,42.177,-77.506,m;OR,Wasco,45.686,-121.341,m;VT,Addison,44.186,-73.237,m
+Marsh Hill Cemetery|NY,Steuben,42.177,-77.505,g
+Marsh Hill School|VA,Suffolk (city),36.602,-76.873,sx
+Marsh Hollow Trail|PA,Clinton,41.467,-77.814,t
+Marsh House|MA,Hampshire,42.377,-72.515,
+Marsh Iron Mine|MO,Crawford,37.950,-91.390,n
+Marsh Island|AL,Mobile,30.320,-88.224,i;AL,Mobile,30.390,-88.342,i;DE,Sussex,38.460,-75.055,ix;DE,Sussex,38.669,-75.127,i;FL,Franklin,29.743,-84.722,i;FL,Manatee,27.526,-82.476,i;GA,Chatham,31.930,-81.076,i;LA,Iberia,29.566,-91.846,i;MD,Charles,38.578,-77.184,i;ME,Lincoln,43.918,-69.426,i;ME,Penobscot,44.923,-68.662,i;ME,Washington,44.498,-67.725,i;ME,Washington,44.585,-67.490,i;MS,Harrison,30.427,-88.982,i;NC,Craven,35.147,-77.068,i;NC,Currituck,36.253,-75.853,i;NC,Hyde,35.355,-76.276,i;NY,Jefferson,44.364,-75.879,i;OR,Clatsop,46.219,-123.587,i;RI,Providence,41.758,-71.384,i;SC,Beaufort,32.491,-80.503,i;SC,Georgetown,33.278,-79.231,i;VA,Poquoson (city),37.152,-76.371,i;WA,Grant,47.104,-119.294,i;WA,King,47.646,-122.297,i
+Marsh Island Golf Course|DE,Sussex,38.694,-75.172,
+Marsh Island Light|OR,Clatsop,46.214,-123.618,
+Marsh Islands|SC,Georgetown,33.283,-79.229,i
+Marsh Junior High School|TX,Tarrant,32.767,-97.391,s
+Marsh Lake|AL,Blount,33.916,-86.615,l;AR,Drew,33.746,-91.963,l;CA,Fresno,37.032,-118.891,l;CA,Fresno,37.506,-118.980,l;CA,Inyo,37.422,-118.753,l;ID,Boundary,48.942,-116.788,l;ID,Idaho,45.662,-114.931,l;IL,Perry,38.013,-89.428,l;IL,Stark,41.163,-89.721,l;IN,Steuben,41.720,-84.987,l;MI,Cheboygan,45.256,-84.308,l;MI,Crawford,44.852,-84.612,l;MI,Delta,45.870,-86.698,l;MI,Dickinson,46.044,-87.664,l;MI,Gogebic,46.190,-89.250,l;MI,Hillsdale,41.720,-84.785,l;MI,Iron,46.072,-88.143,l;MI,Mackinac,46.110,-85.154,l;MI,Shiawassee,42.825,-84.292,l;MN,Carver,44.829,-93.680,l;MN,Cook,47.825,-90.826,l;MN,Cook,47.872,-90.189,l;MN,Hennepin,44.831,-93.326,l;MN,Hubbard,47.300,-94.944,l;MN,Swift,45.171,-96.094,l;MO,Saline,39.151,-93.149,l;MS,Jackson,30.385,-88.579,l;MT,Park,45.058,-109.872,l;NC,Union,34.962,-80.357,l;NE,Cherry,42.305,-101.001,l;NJ,Gloucester,39.563,-74.976,l;TN,Fayette,35.277,-89.268,l;TN,Marshall,35.378,-86.882,l;TX,Smith,32.505,-95.562,l;UT,Summit,40.957,-110.396,l;UT,Summit,40.962,-110.396,l;WI,Marinette,45.134,-88.140,l;WI,Menominee,45.026,-88.521,l;WI,Oconto,45.168,-88.223,l;WI,Pierce,44.621,-92.610,l;WI,Pierce,44.622,-92.608,l;WI,Polk,45.311,-92.200,l;WI,Polk,45.638,-92.307,l;WI,Rusk,45.326,-91.276,l;WI,Vilas,46.151,-89.227,l
+Marsh Lake Campground|UT,Summit,40.952,-110.395,
+Marsh Lake Dam|AR,Drew,33.745,-91.962,d;IL,Stark,41.163,-89.723,d;MN,Swift,45.171,-96.094,d;MO,Saline,39.150,-93.149,d;MT,Madison,45.628,-111.992,d;NC,Union,34.963,-80.358,d;TN,Fayette,35.277,-89.268,d;TN,Marshall,35.378,-86.882,d;TX,Smith,32.505,-95.564,d;UT,Summit,40.962,-110.396,d;WI,Marinette,45.133,-88.138,d
+Marsh Lake Park|MN,Hennepin,44.832,-93.324,p
+Marsh Lake Wetlands State Fish and Wildlife Area|IN,Steuben,41.717,-84.972,p
+Marsh Lakes|MI,Chippewa,46.748,-85.052,l;MI,Luce,46.500,-85.838,l;WA,Lewis,46.764,-121.646,l
+Marsh Landing|AL,Wilcox,32.043,-87.411,;CA,Contra Costa,38.019,-121.764,;GA,McIntosh,31.417,-81.296,;LA,Caldwell,32.197,-92.125,;NC,Jones,35.041,-77.285,
+Marsh Log Pond|OR,Curry,42.770,-124.463,l
+Marsh Market|VA,Accomack,37.906,-75.650,
+Marsh Meadow|CT,New Haven,41.271,-72.675,q
+Marsh Meadows Wildlife Preserve|RI,Newport,41.510,-71.370,p
+Marsh Memorial Administration Building|MA,Hampden,42.101,-72.557,
+Marsh Memorial Church|NC,Lee,35.486,-79.148,c;VA,Campbell,37.333,-79.215,c
+Marsh Memorial Park|FL,Lake,28.883,-81.706,g
+Marsh Memorial Sanctuary|NY,Westchester,41.184,-73.714,p
+Marsh Middle School|TX,Tarrant,32.766,-97.392,s
+Marsh Mine|MT,Jefferson,45.966,-112.316,n;MT,Jefferson,45.966,-112.320,n
+Marsh Mountain|AR,White,35.403,-91.849,m
+Marsh Number Ten|WI,Forest,45.696,-88.728,l
+Marsh Overlook Trail|NM,Sierra,33.806,-106.892,t
+Marsh Park|IL,Cook,42.010,-88.042,p;IL,Winnebago,42.289,-89.032,p;OH,Butler,39.329,-84.592,p;PA,Northumberland,41.017,-76.847,p;TX,Archer,33.692,-98.451,p;WA,King,47.666,-122.216,p
+Marsh Pass|AZ,Navajo,36.652,-110.430,w
+Marsh Peak|UT,Uintah,40.711,-109.828,m
+Marsh Plaza Shopping Center|IN,Hamilton,39.962,-86.117,
+Marsh Point|CT,Litchfield,41.711,-73.216,;FL,Franklin,29.769,-84.799,;FL,Lee,26.677,-81.855,;MD,St. Mary's,38.447,-76.645,;ME,Hancock,44.454,-68.003,;ME,Washington,44.657,-67.190,;MS,Jackson,30.386,-88.812,;NJ,Middlesex,40.504,-74.292,;NJ,Salem,39.584,-75.527,;NY,Jefferson,43.999,-76.188,;NY,Suffolk,41.004,-72.469,;RI,Kent,41.658,-71.409,;RI,Washington,41.369,-71.645,;TX,Calhoun,28.413,-96.764,;TX,Harris,29.532,-94.567,;VA,Essex,38.159,-77.090,;VA,Hampton (city),37.111,-76.368,;VA,Northampton,37.417,-75.700,;VA,Poquoson (city),37.169,-76.339,
+Marsh Point Airport|SC,Beaufort,32.462,-80.602,a
+Marsh Point Par Three Golf Course|MI,Bay,43.668,-83.913,
+Marsh Pond|AL,Blount,33.971,-86.625,l;CT,Hartford,41.925,-72.753,l;CT,Litchfield,41.704,-73.179,l;FL,Marion,29.113,-81.871,l;GA,Bulloch,32.560,-81.822,l;MA,Berkshire,42.172,-73.448,l;NH,Merrimack,43.245,-71.396,l;NH,Strafford,43.463,-71.181,l;NY,Broome,42.121,-75.539,l;NY,Essex,43.786,-73.820,l;NY,Essex,44.330,-73.879,l;NY,Franklin,44.518,-74.043,l;NY,Lewis,44.154,-75.417,l;NY,St. Lawrence,44.447,-74.929,l;OH,Tuscarawas,40.403,-81.537,l;PA,Wayne,41.431,-75.328,l;SC,Dorchester,32.953,-80.294,l;TX,Montgomery,30.197,-95.279,q
+Marsh Pond Dam|GA,Bulloch,32.562,-81.825,d;OH,Tuscarawas,40.402,-81.537,d
+Marsh Pond Mountain|NY,Essex,43.987,-73.777,m;NY,Franklin,44.516,-74.056,m
+Marsh Pond Wildlife Management Area|VT,Rutland,43.628,-73.242,p
+Marsh Ponds|MI,Antrim,45.076,-84.990,l;NY,St. Lawrence,44.267,-74.609,l;PA,McKean,41.738,-78.711,l
+Marsh Prairie Landing|MS,Leflore,33.698,-90.300,x
+Marsh Railroad Station|AZ,Pima,32.014,-110.588,
+Marsh Ranch|NM,Torrance,34.952,-106.152,
+Marsh Reservoir|OR,Douglas,43.181,-123.497,l;OR,Klamath,42.741,-121.199,l;WY,Carbon,42.241,-107.374,l
+Marsh Reservoir Number 2|WY,Goshen,41.697,-104.426,l
+Marsh Ridge Golf Course|MI,Otsego,44.964,-84.677,
+Marsh River Cemetery|MN,Norman,47.412,-96.817,g
+Marsh River Dam|ME,Waldo,44.609,-68.873,d
+Marsh Road Baptist Church|VA,Prince William,38.617,-77.259,c
+Marsh Road Dairy|WI,Manitowoc,44.112,-87.936,
+Marsh Road Pond|NH,Rockingham,43.033,-70.734,l
+Marsh Road Shopping Center|DE,New Castle,39.802,-75.506,
+Marsh Rock Creek|NC,Hyde,35.377,-76.489,b
+Marsh Run Cove|MD,Garrett,39.544,-79.354,b
+Marsh Run Pond Dam|PA,York,40.202,-76.838,d
+Marsh Run School|OH,Richland,40.915,-82.660,sx
+Marsh School|IL,Mercer,41.162,-90.812,sx;IL,Will,41.528,-88.075,s;IL,Winnebago,42.304,-89.009,sx;MI,Muskegon,43.213,-86.219,s;MI,Wayne,42.375,-83.224,s;MT,Dawson,46.891,-104.929,sx;MT,Sheridan,48.818,-104.420,sx;OK,Canadian,35.528,-97.955,s;TX,Smith,32.358,-95.303,s;VT,Windsor,43.420,-72.465,s;WV,Lewis,38.896,-80.399,sx
+Marsh Store|PA,Franklin,39.728,-77.663,
+Marsh Stream Reservoir|ME,Waldo,44.609,-68.873,l
+Marsh Swamp|FL,Volusia,28.950,-81.141,q
+Marsh Swamp Church|NC,Wilson,35.705,-78.072,c
+Marsh Tavern|NH,Hillsborough,42.753,-71.462,x
+Marsh Thoroughbred Farm|VA,Clarke,39.116,-78.038,
+Marsh Town Hall|ND,Barnes,46.848,-97.996,
+Marsh Trail|CA,Lake,38.922,-122.627,t;CA,Santa Cruz,37.104,-122.277,t;CA,Sonoma,38.416,-122.607,t
+Marsh Unit One|WA,Grant,46.961,-119.261,l
+Marsh Unit One Dam|WA,Grant,46.958,-119.261,d
+Marsh Valley High School|ID,Bannock,42.581,-112.181,s
+Marsh Valley Middle School|ID,Bannock,42.578,-112.180,s
+Marsh View Meadows|MI,Washtenaw,42.199,-83.722,p
+Marsh Wetlands State Nature Preserve|OH,Portage,41.279,-81.217,p
+Marsh Wood Lake|NC,Cumberland,34.859,-78.834,l
+Marsh Wood Lake Dam|NC,Cumberland,34.857,-78.835,d
+Marsh Woods Park|WI,Dane,43.004,-89.289,p
+Marsh's Free Museum|WA,Pacific,46.349,-124.055,
+Marsh-Billings-Rockefeller National Historical Park|VT,Windsor,43.633,-72.535,p
+Marsh-Miller Lake|WI,Chippewa,45.158,-91.387,l
+Marsh-Miller Lake 16|WI,Chippewa,45.140,-91.393,l
+Marsh-Smith House|TX,Angelina,31.342,-94.736,
+Marshak Hall|NY,New York,40.819,-73.950,
+Marshal Bonanza Mine|NM,Santa Fe,35.514,-106.118,n
+Marshal Branch School|KY,Letcher,37.206,-82.577,sx
+Marshal Chapel Cemetery|PA,Perry,40.583,-77.153,g
+Marshal Early Bridge|KY,Morgan,37.817,-82.894,r
+Marshal Foch Plaza|NY,Queens,40.678,-73.802,p
+Marshal Hale Memorial Hospital|CA,San Francisco,37.787,-122.454,h
+Marshal Meeks Number 3 Mine|TN,Marion,35.163,-85.654,n
+Marshal Point|MD,Charles,38.686,-77.100,
+Marshal Poultry Farm|OH,Darke,40.237,-84.505,
+Marshal Scottys Playland|CA,San Diego,32.842,-116.883,p
+Marshal and Magruder Pond|GA,Columbia,33.441,-82.345,l
+Marshal's Police Department|AZ,Santa Cruz,31.541,-110.752,
+Marshalek Reservoir|NE,Lancaster,41.038,-96.736,l
+Marshalek Road Dam|NE,Lancaster,41.037,-96.734,d
+Marshall|KS,Pawnee,38.276,-99.086,x;MN,Lyon,44.446,-95.789,;MO,Butler,36.744,-90.247,;WY,Albany,42.302,-105.851,
+Marshall - Cooper - Ridge Cemetery|PA,Bucks,40.489,-75.091,g
+Marshall - Parsons Family Cemetery|GA,Crawford,32.830,-84.000,g
+Marshall - Selley Cemetery|TN,Macon,36.523,-86.026,g
+Marshall / Harrison County Ambulance Service|TX,Harrison,32.548,-94.370,
+Marshall Academy of the Arts|CA,Los Angeles,33.818,-118.118,s
+Marshall Airport|OK,Bryan,34.042,-96.084,ax
+Marshall Alternative School|WA,King,47.677,-122.323,s
+Marshall Ambulance and Rescue|IL,Clark,39.395,-87.693,
+Marshall Area Christian High School|MN,Lyon,44.439,-95.797,s
+Marshall Area Christian School|MN,Lyon,44.458,-95.776,s
+Marshall Area Fire Fighters Ambulance Authority|MI,Calhoun,42.299,-84.965,
+Marshall Area Mine|WY,Albany,42.298,-105.857,n
+Marshall Army Airfield|KS,Geary,39.055,-96.764,a
+Marshall Ash Pond|NC,Catawba,35.605,-82.960,l
+Marshall Ash Pond Dam|NC,Catawba,35.605,-82.960,d
+Marshall Assembly of God Church|MI,Calhoun,42.272,-84.948,c
+Marshall Aurora Plaza Shopping Center|CO,Arapahoe,39.698,-104.808,
+Marshall Avenue Assembly of God Church|OH,Hamilton,39.133,-84.527,c
+Marshall Avenue Christian Church|IL,Coles,39.478,-88.386,c
+Marshall Baptist Camp|AL,Marshall,34.481,-86.262,
+Marshall Baptist Church|IL,Clark,39.390,-87.699,c;TX,Bexar,29.512,-98.623,c
+Marshall Bay|FL,Sumter,28.568,-82.065,q;NC,Bladen,34.725,-78.460,q
+Marshall Beach|CA,Marin,38.162,-122.915,e;WI,Dane,43.094,-89.482,e
+Marshall Bible Way Holiness Church|SC,Dillon,34.413,-79.372,c
+Marshall Bonanza Mine|NM,Santa Fe,35.515,-106.117,n
+Marshall Branch Church|KY,Pike,37.206,-82.582,c
+Marshall Branch School|KY,Pike,37.296,-82.668,s
+Marshall Bridge|TN,Marshall,35.576,-86.779,r
+Marshall Browning Hospital|IL,Perry,38.025,-89.236,h
+Marshall Browning Hospital Heliport|IL,Perry,38.026,-89.236,a
+Marshall Butte|AZ,Apache,33.835,-109.700,m;ID,Twin Falls,42.262,-115.029,m;OR,Wheeler,44.587,-120.114,m
+Marshall Butte Crossing|ID,Owyhee,42.236,-115.054,
+Marshall C Darnell Elementary School|NV,Clark,36.271,-115.303,s
+Marshall Cabin Area|KY,Marshall,36.933,-88.257,
+Marshall Canyon Golf Course|CA,Los Angeles,34.148,-117.749,
+Marshall Canyon Regional Park|CA,Los Angeles,34.155,-117.741,p
+Marshall Cemetery|AL,Elmore,32.515,-86.082,g;AL,Montgomery,32.428,-86.214,g;AR,Carroll,36.474,-93.590,g;AR,Madison,36.183,-93.729,g;GA,McDuffie,33.495,-82.419,g;GA,Monroe,33.037,-83.998,g;GA,Oconee,33.760,-83.379,g;IA,Louisa,41.142,-91.317,g;IA,Pocahontas,42.763,-94.893,g;IL,Clark,39.405,-87.710,g;IL,Will,41.538,-87.926,g;KS,Chautauqua,37.003,-96.202,g;KY,Boone,38.970,-84.796,g;KY,Logan,36.910,-86.854,g;KY,Magoffin,37.673,-82.997,g;KY,Magoffin,37.684,-82.988,g;KY,Nelson,37.720,-85.530,g;MD,Charles,38.685,-77.097,g;ME,Aroostook,46.564,-67.946,g;MI,Kent,43.086,-85.451,g;MN,Lyon,44.455,-95.773,g;MO,Johnson,38.875,-93.559,g;MO,Ozark,36.647,-92.168,g;MO,Saline,39.004,-93.032,g;MS,Carroll,33.437,-89.898,g;MS,Sunflower,33.763,-90.590,g;NC,Bladen,34.544,-78.425,g;NC,Madison,35.813,-82.677,g;NC,Stokes,36.409,-80.346,g;NH,Merrimack,43.256,-71.937,g;NY,Allegany,42.327,-78.192,g;NY,Herkimer,42.860,-74.912,g;OH,Scioto,38.761,-82.852,g;OK,Rogers,36.192,-95.729,g;OK,Wagoner,35.829,-95.340,g;SC,Sumter,33.852,-80.331,g;TN,Hawkins,36.538,-82.906,g;TX,Navarro,32.018,-96.565,g;TX,Smith,32.527,-95.255,g;VA,Carroll,36.660,-80.540,g;VA,Carroll,36.665,-80.545,g;VA,Carroll,36.682,-80.512,g;VA,Carroll,36.709,-80.554,g;VA,Carroll,36.749,-80.537,g;VA,Carroll,36.879,-80.727,g;VA,Carroll,36.884,-80.664,g;VA,Lunenburg,36.886,-78.100,g;VA,Page,38.606,-78.450,g;VA,Warren,38.945,-78.167,g;WA,Spokane,47.573,-117.531,g;WV,Monongalia,39.715,-80.181,g
+Marshall Cemetery Number 1|KY,Green,37.319,-85.443,g
+Marshall Center Cemetery|KS,Marshall,39.784,-96.539,g
+Marshall Center School|IA,Black Hawk,42.516,-92.465,;WI,Rusk,45.332,-90.988,sx
+Marshall Center Student Union|FL,Hillsborough,28.064,-82.413,
+Marshall Chapel|LA,De Soto,32.317,-93.764,c;NC,Clay,35.023,-83.665,c;SC,Greenwood,34.147,-82.063,c;TN,Madison,35.449,-88.901,c
+Marshall Chapel African Methodist Episcopal Church|VA,Lynchburg (city),37.404,-79.151,c
+Marshall Chapel Baptist Church|NC,Onslow,34.742,-77.324,c
+Marshall Chapel School|NC,Onslow,34.741,-77.324,s;SC,Greenwood,34.146,-82.061,sx
+Marshall Church|FL,Hillsborough,28.053,-82.340,c;GA,McDuffie,33.495,-82.420,c;GA,Putnam,33.343,-83.404,c;NC,Forsyth,36.182,-80.243,c
+Marshall Church Cemetery|MN,Mower,43.595,-92.689,g
+Marshall Church of Christ|MI,Calhoun,42.286,-84.935,c;OH,Highland,39.152,-83.489,c
+Marshall Church of the Nazarene|IL,Clark,39.384,-87.691,c
+Marshall City Cemetery|IL,Clark,39.405,-87.710,g
+Marshall City Hall|IL,Clark,39.391,-87.694,;MN,Lyon,44.448,-95.790,;TX,Harrison,32.542,-94.364,
+Marshall City Park|OR,Multnomah,45.455,-122.696,p;TX,Harrison,32.539,-94.371,p
+Marshall Clay Pit|CO,Boulder,40.019,-105.278,n
+Marshall College Field|CA,San Diego,32.882,-117.242,p
+Marshall Community Volunteer Fire Department|NC,Madison,35.797,-82.685,
+Marshall Conference Center|AL,Jefferson,33.497,-86.812,
+Marshall Corners|PA,Crawford,41.530,-80.434,
+Marshall Country Club|MI,Calhoun,42.184,-84.966,
+Marshall County Airport|IL,Marshall,41.021,-89.387,a;WV,Marshall,39.879,-80.740,a
+Marshall County Ambulance Service|SD,Marshall,45.788,-97.747,
+Marshall County Animal Shelter|WV,Marshall,39.910,-80.728,
+Marshall County Central High School|MN,Marshall,48.358,-96.333,s
+Marshall County Correctional Facility|MS,Marshall,34.796,-89.439,
+Marshall County Court House|IN,Marshall,41.344,-86.311,
+Marshall County Courthouse|AL,Marshall,34.268,-86.211,;AL,Marshall,34.359,-86.294,;IA,Marshall,42.049,-92.912,;KS,Marshall,39.841,-96.642,;MS,Marshall,34.768,-89.448,;SD,Marshall,45.791,-97.754,;TN,Marshall,35.450,-86.788,;WV,Marshall,39.919,-80.747,
+Marshall County Emergency Medical Service|TN,Marshall,35.437,-86.776,
+Marshall County Emergency Medical Services District|OK,Marshall,34.081,-96.779,
+Marshall County Fairgrounds|KS,Marshall,39.685,-96.666,;WV,Marshall,39.915,-80.729,p
+Marshall County Farm|AL,Marshall,34.347,-86.284,x;TN,Marshall,35.365,-86.801,x
+Marshall County Florian Park Campground|MN,Marshall,48.429,-96.654,
+Marshall County Health Center|MS,Marshall,34.769,-89.445,h
+Marshall County Health Department|KS,Marshall,39.841,-96.650,
+Marshall County Healthcare Center|SD,Marshall,45.789,-97.746,h
+Marshall County High School|AL,Marshall,34.353,-86.302,sx;TN,Marshall,35.460,-86.815,s
+Marshall County Historical Museum|IA,Marshall,42.048,-92.909,
+Marshall County Historical Society|KS,Marshall,39.841,-96.642,
+Marshall County Home|IA,Marshall,42.010,-93.059,
+Marshall County Hospital|KY,Marshall,36.867,-88.370,h;MS,Marshall,34.773,-89.435,h
+Marshall County Hospital Heliport|KY,Marshall,36.863,-88.353,a
+Marshall County Jail|IA,Marshall,42.010,-93.059,;MN,Marshall,48.196,-96.768,;OK,Marshall,34.093,-96.769,;SD,Marshall,45.791,-97.754,;WV,Marshall,39.919,-80.746,x
+Marshall County Memory Garden|KY,Marshall,36.908,-88.343,g
+Marshall County Nursing Home|AL,Marshall,34.287,-86.275,h
+Marshall County Park|AL,Marshall,34.380,-86.284,p
+Marshall County Plaza Shopping Center|TN,Marshall,35.455,-86.818,
+Marshall County Recreation Center and Golf Club|TN,Marshall,35.449,-86.813,
+Marshall County Rural Fire Department 9|KS,Marshall,39.701,-96.418,
+Marshall County School|MS,Marshall,34.948,-89.437,s
+Marshall County Senior Citizens Center|WV,Marshall,39.920,-80.743,
+Marshall County Sheriff|SD,Marshall,45.791,-97.754,
+Marshall County Sheriff's Department|IN,Marshall,41.351,-86.346,;TN,Marshall,35.451,-86.787,
+Marshall County Sheriff's Office|AL,Marshall,34.358,-86.293,;IA,Marshall,42.010,-93.059,;IL,Marshall,41.025,-89.407,;KS,Marshall,39.841,-96.642,;KY,Marshall,36.866,-88.356,;MN,Marshall,48.196,-96.768,;MS,Marshall,34.796,-89.439,;OK,Marshall,34.093,-96.769,;WV,Marshall,39.918,-80.746,
+Marshall County State Conservation Areas|IL,Marshall,40.991,-89.431,p
+Marshall County Technical School|AL,Marshall,34.305,-86.286,s
+Marshall County Vocational Center|TN,Marshall,35.461,-86.817,s
+Marshall County Waterfowl Production Area|MN,Marshall,48.420,-96.052,p;SD,Marshall,45.749,-97.434,p
+Marshall Covered Bridge|IN,Parke,39.883,-87.327,r
+Marshall Creek Campground|ID,Custer,44.254,-114.686,
+Marshall Creek Church|IL,Marion,38.692,-89.031,c
+Marshall Creek Dam|KS,Wyandotte,39.171,-94.772,d;VA,Westmoreland,38.057,-76.733,d
+Marshall Creek Park|TX,Denton,33.015,-97.178,p
+Marshall Creek Pond|VA,Westmoreland,38.057,-76.736,l
+Marshall Cummins Pond|MO,Vernon,37.925,-94.262,lx
+Marshall Cut|CA,Solano,38.074,-121.832,w
+Marshall Dam|CO,Adams,39.940,-104.916,d;MT,Prairie,46.618,-104.954,d;MT,Prairie,46.636,-104.955,d;NC,Davie,36.045,-80.538,d;NE,Dawes,42.875,-102.965,d;TX,Atascosa,28.802,-98.637,d;TX,Harris,29.990,-95.560,d;VA,Lunenburg,36.978,-78.236,d;VA,Richmond,37.832,-76.663,d;WI,Dane,43.168,-89.060,d
+Marshall Diggs Wildlife Area Dam - North|MO,Montgomery,39.073,-91.632,d
+Marshall Diggs Wildlife Area Lake|MO,Audrain,39.073,-91.634,l
+Marshall District Library|MI,Calhoun,42.271,-84.959,
+Marshall Draft Trail|VA,Bath,38.171,-79.543,t
+Marshall Draw Wildlife Management Area|UT,Daggett,40.773,-109.084,p
+Marshall Drive Baptist Church|NE,Douglas,41.207,-96.131,c
+Marshall Early Learning Center School|WI,Dane,43.164,-89.069,s
+Marshall Education Center|DC,District of Columbia,38.928,-76.956,s;TX,Brazoria,29.167,-95.437,s
+Marshall Elementary Magnet School|AZ,Coconino,35.207,-111.652,s
+Marshall Elementary School|AR,Searcy,35.907,-92.634,s;AZ,Pima,32.199,-110.799,s;CA,Alameda,37.522,-121.981,sx;CA,Alameda,37.699,-122.066,s;CA,Alameda,37.746,-122.141,s;CA,Fresno,36.635,-119.674,s;CA,Humboldt,40.788,-124.160,s;CA,Orange,33.733,-117.964,s;CA,San Diego,32.744,-117.088,s;CA,San Francisco,37.766,-122.419,s;GA,Clayton,33.594,-84.318,s;IA,Dubuque,42.523,-90.657,s;IL,Madison,38.710,-90.118,s;KS,Greenwood,37.829,-96.280,s;MS,Carroll,33.518,-89.913,s;MS,Hinds,32.264,-90.247,s;NC,Madison,35.796,-82.687,s;NJ,Essex,40.748,-74.248,s;OH,Highland,39.151,-83.485,s;OH,Lucas,41.629,-83.548,s;OK,McIntosh,35.460,-95.529,s;OK,Tulsa,36.082,-95.977,s;SC,Orangeburg,33.520,-80.860,s;TX,Nacogdoches,31.601,-94.662,s;WA,Snohomish,48.101,-122.173,s;WI,Dane,43.163,-89.074,s;WI,Rock,42.678,-89.018,s
+Marshall Estate Dam Number 1|TX,Chambers,29.760,-94.382,d
+Marshall Estate Dam Number 2|TX,Chambers,29.747,-94.372,d
+Marshall Estate Lake Number 1|TX,Chambers,29.764,-94.384,l
+Marshall Estate Lake Number 2|TX,Chambers,29.751,-94.369,l
+Marshall Evangelical Presbyterian Church|TX,Harrison,32.537,-94.312,c
+Marshall Falls|MI,Gogebic,46.417,-89.574,f;NV,Lander,39.483,-117.085,f;PA,Monroe,41.053,-75.136,f
+Marshall Family Cemetery|VA,Fairfax,38.761,-77.347,g
+Marshall Farm|MA,Worcester,42.601,-71.780,
+Marshall Ferry Cemetery|IL,White,37.999,-88.032,g
+Marshall Ferry Landing|AL,Clarke,31.462,-87.566,
+Marshall Field|IN,Marion,39.645,-85.981,ax;KY,Scott,38.188,-84.567,ax;MO,Polk,37.424,-93.207,a
+Marshall Field Estate|NY,Suffolk,40.918,-73.472,
+Marshall Field Music Building|NY,Westchester,40.936,-73.846,
+Marshall Fire Department|AR,Searcy,35.909,-92.628,;MI,Calhoun,42.274,-84.982,;MN,Lyon,44.443,-95.787,;MO,Saline,39.121,-93.202,;WI,Dane,43.166,-89.055,
+Marshall Fire Department Station 2|TX,Harrison,32.542,-94.334,
+Marshall Fire Department Station 4|TX,Harrison,32.521,-94.366,
+Marshall Fire Fighters Ambulance Service Tekonsha|MI,Calhoun,42.093,-84.986,
+Marshall Fire Protection District|IL,Clark,39.391,-87.694,
+Marshall First Extension Mine|NV,Lander,39.493,-117.070,n
+Marshall Flat Tank|AZ,Apache,34.208,-109.823,l
+Marshall Full Gospel Church|IL,Clark,39.390,-87.699,c
+Marshall Fundamental School|CA,Los Angeles,34.163,-118.113,s
+Marshall Gap|NM,Sierra,33.161,-107.511,w;VA,Scott,36.604,-82.942,w
+Marshall Gin|MS,Lowndes,33.484,-88.469,x
+Marshall Gin Landing|AL,Clarke,31.488,-87.581,
+Marshall Gold Discovery State Historic Park|CA,El Dorado,38.800,-120.894,p
+Marshall Gold Discovery State Historic Park Museum|CA,El Dorado,38.800,-120.892,
+Marshall Golf Club|MN,Lyon,44.439,-95.800,
+Marshall Greene Middle School|MI,Saginaw,43.252,-83.792,s
+Marshall Grove Church|GA,Washington,32.963,-82.864,c;TN,Sevier,35.787,-83.533,cx
+Marshall Gulch Picnic Area|AZ,Pima,32.429,-110.755,p
+Marshall Habilitation Center|MO,Saline,39.130,-93.181,s
+Marshall Habilitation Center Lake|MO,Saline,39.132,-93.181,l
+Marshall Hall|MA,Hampshire,42.392,-72.525,;MD,Charles,38.683,-77.098,;NY,Madison,42.896,-75.640,;NY,Onondaga,43.034,-76.136,;VA,Fredericksburg (city),38.300,-77.471,
+Marshall High School|AL,Conecuh,31.423,-86.952,s;AR,Searcy,35.909,-92.659,s;FL,Hillsborough,28.016,-82.108,s;MI,Calhoun,42.286,-84.958,s;MN,Hennepin,44.982,-93.235,s;MN,Olmsted,44.034,-92.484,s;MO,Saline,39.113,-93.210,s;OH,Cuyahoga,41.447,-81.792,s;OR,Deschutes,44.062,-121.300,s;TX,Bexar,29.514,-98.620,s;TX,Harrison,32.532,-94.355,s;VA,Fairfax,38.906,-77.212,s;WI,Dane,43.164,-89.076,s
+Marshall Hill|CA,Fresno,37.019,-119.574,m;NH,Coos,44.843,-71.431,m;TN,Carroll,35.951,-88.464,m
+Marshall Hill Church|TN,McMinn,35.512,-84.598,c
+Marshall Hill Elementary School|NJ,Passaic,41.135,-74.350,s
+Marshall Hill School|LA,Bossier,32.417,-93.545,sx;OK,McCurtain,33.816,-94.774,s;WI,Marathon,45.038,-89.618,sx
+Marshall Hills|TX,Frio,28.774,-98.867,m
+Marshall Historical Marker|MI,Calhoun,42.272,-84.964,p
+Marshall Hospital|CA,El Dorado,38.725,-120.791,h;NY,Rensselaer,42.719,-73.678,hx
+Marshall House|WA,Clark,45.628,-122.658,
+Marshall House Historical Marker|MI,Calhoun,42.272,-84.955,p
+Marshall I Diggs State Wildlife Management A|MO,Montgomery,39.066,-91.633,p
+Marshall Institute Church|MS,Marshall,34.978,-89.573,cx
+Marshall Internal and Family Medicine|MI,Eaton,42.447,-84.922,h
+Marshall Island|DE,Kent,39.247,-75.424,i;ME,Hancock,44.113,-68.508,i;NJ,Hunterdon,40.486,-75.065,i;OR,Lane,44.184,-123.148,i;PA,Allegheny,40.614,-80.021,i
+Marshall Island Access Boat Ramp|OR,Lane,44.189,-123.147,
+Marshall Junction State Wildlife Area|MO,Saline,38.942,-93.257,p
+Marshall Junior High School|IL,Clark,39.396,-87.701,s;MI,Wayne,42.306,-83.385,s;MI,Wayne,42.389,-83.307,s;MN,Lyon,44.451,-95.789,s;MN,Ramsey,44.944,-93.131,s;NM,Curry,34.405,-103.205,s;TX,Harris,29.781,-95.356,s;TX,Harrison,32.544,-94.373,s;WV,Cabell,38.423,-82.427,sx
+Marshall King Lake|IN,Scott,38.690,-85.806,l
+Marshall King Lake Dam|IN,Scott,38.692,-85.806,d
+Marshall Knob|TN,Greene,36.264,-82.789,m
+Marshall Knobs|TN,Rutherford,35.767,-86.392,m
+Marshall Lake|AZ,Coconino,35.120,-111.535,l;CA,Fresno,37.302,-118.876,l;CO,Boulder,39.947,-105.213,l;FL,Orange,28.678,-81.533,l;ID,Custer,44.158,-114.986,l;ID,Idaho,45.373,-115.896,l;MI,Barry,42.448,-85.338,l;MI,Isabella,43.752,-84.786,l;MN,Becker,46.835,-96.030,l;MN,Becker,46.841,-96.036,l;MN,Cass,47.041,-94.285,l;MN,Cook,47.939,-90.474,l;NC,Davie,36.045,-80.538,l;OH,Cuyahoga,41.476,-81.567,l;OK,Roger Mills,35.468,-99.673,l;PA,Allegheny,40.614,-80.021,l;PA,Monroe,41.045,-75.123,l;TX,Atascosa,28.803,-98.638,l;TX,Harris,29.986,-95.563,l;TX,Jasper,30.859,-93.970,l;UT,Duchesne,40.676,-110.874,l;WA,Pend Oreille,48.262,-117.075,l;WI,Forest,45.684,-88.900,l;WI,Vilas,46.093,-89.351,l
+Marshall Lake Dam|CO,Boulder,39.952,-105.211,d;MN,Becker,46.835,-96.030,d;MS,Neshoba,32.792,-89.022,d;PA,Monroe,41.043,-75.126,d;TX,Jasper,30.859,-93.970,d;WA,Pend Oreille,48.257,-117.076,d
+Marshall Lakes|FL,Liberty,30.050,-84.606,l
+Marshall Lakeside Country Club Dam|TX,Harrison,32.568,-94.292,d
+Marshall Lakeside Country Club Lake|TX,Harrison,32.568,-94.292,l
+Marshall Landing|LA,Caldwell,32.020,-91.985,
+Marshall Lane Elementary School|CA,Santa Clara,37.263,-121.997,s
+Marshall Lodge Memorial Hospital|VA,Lynchburg (city),37.407,-79.144,h
+Marshall Lutheran Church|MN,Mower,43.595,-92.689,c
+Marshall Lyon County Library|MN,Lyon,44.449,-95.790,
+Marshall M Fredericks Sculpture Museum|MI,Saginaw,43.514,-83.964,
+Marshall Marsh|CA,Marin,38.162,-122.894,q
+Marshall Math and Science Academy|PA,Dauphin,40.268,-76.846,s
+Marshall McCay Lake Dam|AL,Blount,33.863,-86.773,d
+Marshall Meadow|UT,Garfield,37.908,-112.239,l
+Marshall Medical Center|TN,Marshall,35.465,-86.785,h
+Marshall Medical Center North|AL,Marshall,34.365,-86.422,h
+Marshall Medical Center South|AL,Marshall,34.222,-86.161,h
+Marshall Medical Professional Center|AL,Marshall,34.299,-86.274,
+Marshall Memorial Cemetery|AL,Covington,31.292,-86.479,g
+Marshall Memorial Church|SC,Anderson,34.456,-82.661,c
+Marshall Memorial Municipal Airport|MO,Saline,39.097,-93.199,a
+Marshall Mesa Tank|AZ,Coconino,35.120,-111.563,l
+Marshall Methodist Episcopal Church|VA,Fauquier,38.863,-77.859,c
+Marshall Metro High School|IL,Cook,41.879,-87.707,s
+Marshall Middle School|CA,San Joaquin,37.924,-121.304,s;GA,DeKalb,33.724,-84.329,sx;IL,Winnebago,42.314,-89.046,s;KS,Sedgwick,37.711,-97.352,s;MA,Middlesex,42.570,-71.272,s;MI,Calhoun,42.271,-84.957,s;TX,Harris,29.781,-95.357,s;TX,Jefferson,30.091,-94.172,s;VA,Fauquier,38.874,-77.817,s;WI,Dane,43.165,-89.071,s;WI,Rock,42.693,-88.987,s
+Marshall Mill|AL,Geneva,31.146,-85.996,x;PA,Armstrong,40.619,-79.561,x
+Marshall Millpond|DE,Sussex,38.907,-75.413,l
+Marshall Millpond 72|WI,Dane,43.175,-89.071,l
+Marshall Millpond Dam|DE,Sussex,38.908,-75.413,d
+Marshall Mine|AR,Independence,35.873,-91.682,n;CA,El Dorado,38.689,-120.535,n;NV,Elko,41.780,-114.772,n;NV,Lander,39.493,-117.070,n
+Marshall Monument|GA,Columbia,33.545,-82.316,p
+Marshall Mountain|AZ,Apache,34.213,-109.831,m;ID,Idaho,45.374,-115.847,m;MT,Powell,47.289,-113.403,m;NY,Essex,44.299,-73.513,m
+Marshall Nature Area|MI,Washtenaw,42.314,-83.671,p
+Marshall Number 2 Dam|CO,Weld,40.301,-104.946,d
+Marshall Park|CA,Alameda,37.521,-121.982,p;CA,Sacramento,38.575,-121.469,p;FL,Pinellas,27.981,-82.790,p;IA,Dubuque,42.535,-90.720,p;MA,Worcester,42.598,-71.729,p;MA,Worcester,42.598,-71.730,p;MI,Ingham,42.742,-84.528,p;MS,Clay,33.610,-88.635,p;SC,Richland,34.020,-81.050,p;VA,Spotsylvania,38.191,-77.585,p;WI,Dane,43.092,-89.484,p
+Marshall Park Campground|CO,Mineral,37.789,-106.986,
+Marshall Pass|CO,Saguache,38.391,-106.247,w
+Marshall Pass Group Mine|CO,Saguache,38.382,-106.291,n
+Marshall Patterson Dam|AL,Escambia,31.030,-87.525,d
+Marshall Peak|AZ,Pima,32.424,-110.767,m;CA,San Bernardino,34.210,-117.303,m;ID,Camas,43.773,-114.890,m
+Marshall Performing Arts Center|MN,St. Louis,46.820,-92.083,
+Marshall Place|OR,Douglas,42.988,-122.953,x
+Marshall Placer|CO,Gilpin,39.859,-105.468,n
+Marshall Point|MD,Wicomico,38.421,-75.842,;ME,Knox,43.918,-69.261,;ME,Waldo,44.378,-68.903,;ME,Washington,44.716,-67.413,;ME,York,43.386,-70.425,
+Marshall Point Light Station|ME,Knox,43.917,-69.261,
+Marshall Point Lighthouse Museum|ME,Knox,43.918,-69.261,
+Marshall Police Department|AR,Searcy,35.907,-92.633,;IL,Clark,39.390,-87.693,;MI,Calhoun,42.285,-84.963,;MN,Lyon,44.451,-95.795,;MO,Saline,39.121,-93.201,;NC,Madison,35.796,-82.681,;TX,Harrison,32.563,-94.351,;WI,Dane,43.168,-89.067,
+Marshall Pomeroy Elementary School|CA,Santa Clara,37.454,-121.903,s
+Marshall Pond|FL,Levy,29.412,-82.609,l;GA,Columbia,33.549,-82.119,l;MA,Worcester,42.286,-71.806,l;ME,Oxford,44.177,-70.415,l;MI,Montmorency,44.868,-84.165,l;NH,Sullivan,43.317,-72.271,l;NJ,Sussex,41.146,-74.476,l;UT,Iron,38.059,-113.059,l
+Marshall Pond Dam|ME,Oxford,44.170,-70.403,d;NH,Sullivan,43.316,-72.271,d
+Marshall Primary School|NC,Madison,35.813,-82.696,s
+Marshall Public Library|IL,Clark,39.391,-87.696,;TX,Harrison,32.810,-94.363,
+Marshall R Parsons Farm Pond Dam|WV,Jackson,38.692,-81.642,d
+Marshall R Sanguinet House|TX,Tarrant,32.738,-97.391,
+Marshall Ranch|AZ,Mohave,36.436,-113.208,;CA,Nevada,39.269,-121.102,;CO,Park,38.785,-105.753,;TX,Val Verde,30.010,-101.477,
+Marshall Ranch Elementary School|AZ,Maricopa,33.600,-112.179,s
+Marshall Reservoir|CO,Adams,39.940,-104.916,l;MA,Worcester,42.594,-71.805,l;NE,Dawes,42.874,-102.966,l
+Marshall Reservoir Number 2|CO,Weld,40.300,-104.947,l
+Marshall Rest Area|MI,Calhoun,42.283,-84.914,
+Marshall Road Bridge|NY,Orleans,43.222,-78.421,r
+Marshall Road Center School|VA,Fairfax,38.882,-77.267,s
+Marshall Road Elementary School|VA,Fairfax,38.882,-77.267,s
+Marshall Road First Church of God|OH,Montgomery,39.686,-84.144,c
+Marshall Road School|PA,Beaver,40.680,-80.273,s
+Marshall Saddle|AZ,Pima,32.431,-110.776,w
+Marshall School|AR,Faulkner,35.030,-92.244,sx;CA,Marin,38.163,-122.889,s;CA,San Bernardino,34.035,-117.693,s;GA,McDuffie,33.482,-82.422,sx;IL,Coles,39.550,-88.190,sx;IL,Putnam,41.024,-89.369,sx;KY,Harrison,38.391,-84.299,s;MI,Kent,42.848,-85.707,s;MI,Macomb,42.501,-83.075,s;MI,Ottawa,43.076,-85.966,s;MI,Wayne,42.418,-83.380,s;MI,Wayne,42.441,-83.092,s;MN,Meeker,45.246,-94.706,s;MN,St. Louis,46.798,-92.107,s;MO,Bates,38.200,-94.234,sx;MO,Carroll,39.306,-93.720,sx;MO,Cass,38.628,-94.155,sx;MO,Lafayette,39.157,-93.882,sx;MO,Macon,39.632,-92.636,sx;MS,Sunflower,33.765,-90.595,sx;OH,Coshocton,40.254,-81.997,sx;OH,Scioto,38.798,-82.763,s;PA,Philadelphia,40.015,-75.087,s;SC,Anderson,34.523,-82.503,s;SD,Beadle,44.618,-98.302,s;TN,Madison,35.447,-88.900,sx;TX,Brazoria,29.167,-95.437,s;VA,Norfolk (city),36.863,-76.288,s;VA,Portsmouth (city),36.838,-76.313,s;VA,Wise,36.986,-82.416,sx;VT,Caledonia,44.653,-71.960,s;WI,Fond du Lac,43.729,-88.421,sx;WV,Hardy,39.149,-78.724,sx
+Marshall Scott Hall|WI,Fond du Lac,43.842,-88.845,
+Marshall Senior High School|CA,Los Angeles,34.108,-118.277,s;MN,Lyon,44.439,-95.785,s
+Marshall Seventh-Day Adventist Church|MI,Calhoun,42.275,-84.978,c
+Marshall Siding|OH,Scioto,38.875,-82.871,x
+Marshall Simonds Middle School|MA,Middlesex,42.501,-71.181,s
+Marshall Simonds Middle School Library|MA,Middlesex,42.501,-71.181,
+Marshall Ski Area|MT,Missoula,46.920,-113.907,
+Marshall Smith Lake Dam|MS,George,30.500,-88.565,d;MS,George,30.835,-88.568,d
+Marshall Soccer Complex|TX,Harrison,32.493,-94.272,p
+Marshall Space Flight Center|AL,Madison,34.644,-86.670,
+Marshall Springs Cemetery|TX,Titus,33.234,-95.079,g
+Marshall Square|CA,San Francisco,37.779,-122.416,p;PA,Chester,39.964,-75.607,p
+Marshall Square Historic District|AR,Pulaski,34.731,-92.264,p
+Marshall Square Mall|NY,Onondaga,43.042,-76.135,
+Marshall State Forest|NH,Hillsborough,42.740,-71.825,p
+Marshall State School Lake Dam|MO,Saline,39.132,-93.180,d
+Marshall Station|CA,Fresno,37.014,-119.569,;MI,Calhoun,42.268,-84.964,
+Marshall Steam Station|NC,Catawba,35.597,-80.964,
+Marshall Street Education Center|MD,Washington,39.659,-77.728,s
+Marshall Street Elementary School|PA,Montgomery,40.122,-75.352,s
+Marshall Street Park|CA,San Diego,33.184,-117.364,p;FL,Pinellas,28.002,-82.696,p
+Marshall Street School|MD,Washington,39.661,-77.731,s
+Marshall Swamp|FL,Bay,30.324,-85.962,q;FL,Marion,29.124,-81.982,q
+Marshall T Moore Elementary School|OK,Tulsa,36.058,-95.848,s
+Marshall T Patrick House|TX,Ellis,32.395,-96.855,
+Marshall Tank|AZ,Apache,34.216,-109.824,l;AZ,Coconino,35.592,-112.420,l;AZ,Mohave,35.594,-113.927,l;AZ,Navajo,35.109,-110.429,l;AZ,Yavapai,34.892,-111.874,l;NM,Catron,34.485,-108.441,l
+Marshall Terrace Park|MN,Hennepin,45.018,-93.273,p
+Marshall Town Hall|MI,Calhoun,42.271,-84.964,
+Marshall Township Fire Department|MI,Calhoun,42.269,-85.004,
+Marshall Township Volunteer Fire Company 1 Station 185|PA,Allegheny,40.655,-80.080,
+Marshall Township Volunteer Fire Department|OH,Highland,39.152,-83.484,
+Marshall Township Volunteer Fire Department and Emergency Medical Services|IN,Lawrence,38.961,-86.539,
+Marshall Tunnel|CO,Clear Creek,39.700,-105.703,n;WV,Wetzel,39.693,-80.497,v
+Marshall United Methodist Church|MI,Calhoun,42.286,-84.966,c;OH,Highland,39.152,-83.482,c;WI,Dane,43.166,-89.069,c
+Marshall University|WV,Cabell,38.423,-82.431,s
+Marshall University - Edwards School of Medicine|WV,Cabell,38.410,-82.428,s
+Marshall University - Graduate College|WV,Kanawha,38.357,-81.698,s
+Marshall University Police Department|WV,Cabell,38.422,-82.426,
+Marshall Upper Landing|AL,Clarke,31.663,-87.567,
+Marshall Vocational School|VA,Fauquier,38.869,-77.855,s
+Marshall Volunteer Fire Department|IN,Parke,39.847,-87.189,;OK,Logan,36.154,-97.625,
+Marshall Volunteer Fire Department Company 3|VA,Fauquier,38.867,-77.855,
+Marshall Volunteer Rescue Squad|VA,Fauquier,38.862,-77.864,
+Marshall Volunteer Rescue Squad Company 9|VA,Fauquier,38.862,-77.864,
+Marshall W Alworth Hall|MN,St. Louis,46.816,-92.086,
+Marshall W Errickson Elementary School|NJ,Monmouth,40.220,-74.279,s
+Marshall W Kennedy House|TX,Harris,29.792,-95.396,
+Marshall Wastewater Treatment Facility|WI,Dane,43.166,-89.054,
+Marshall Watershed Lake|NC,Madison,35.874,-82.679,l
+Marshall Well|AZ,Navajo,35.096,-110.354,l
+Marshall Williams Park|FL,Miami-Dade,25.709,-80.298,p
+Marshall Wythe Hall|VA,Williamsburg (city),37.265,-76.705,
+Marshall and Son Ranch|NE,Cherry,42.383,-101.575,
+Marshall and Vera Lea Rinker Building|FL,Orange,28.593,-81.351,
+Marshall's Airport|MA,Worcester,42.363,-71.822,a
+Marshall's Point State Natural Area|WI,Door,45.145,-87.034,p
+Marshall's Tree Farm|NY,Ulster,41.804,-74.223,
+Marshall-Bowman Cemetery|VA,Carroll,36.684,-80.465,g
+Marshall-Mabry Cemetery|VA,Carroll,36.746,-80.525,g
+Marshall-Nemaha School|KS,Nemaha,39.834,-96.063,s
+Marshall-Wythe Law Library|VA,Williamsburg (city),37.265,-76.705,
+Marshall-Wythe School of Law|VA,Williamsburg (city),37.265,-76.705,
+Marshallberg Volunteer Fire Department|NC,Carteret,34.728,-76.515,
+Marshallia Ranch|CA,Santa Barbara,34.790,-120.556,
+Marshalls|AZ,Santa Cruz,31.517,-110.867,x
+Marshalls Beach|VA,Northumberland,37.951,-76.356,e
+Marshalls Boston-Parker Plaza Shopping Center|MA,Hampden,42.142,-72.498,
+Marshalls Boulder Plaza|CO,Boulder,40.014,-105.257,
+Marshalls Cabin|CA,El Dorado,38.797,-120.893,
+Marshalls Cabins|CA,Mendocino,39.425,-123.144,
+Marshalls Church|SC,Kershaw,34.280,-80.433,c
+Marshalls Creek Fire Company Station 29|PA,Monroe,41.045,-75.129,
+Marshalls Falls|PA,Monroe,41.053,-75.136,f
+Marshalls Ferry|TN,Grainger,36.296,-83.326,x
+Marshalls Ford|TN,Grainger,36.271,-83.279,x
+Marshalls Home Depot Shopping Center|FL,Pinellas,27.939,-82.791,
+Marshalls Mill|GA,Bibb,32.765,-83.839,x;GA,Oconee,33.769,-83.396,x
+Marshalls Plaza Shopping Center|CA,Stanislaus,37.689,-120.994,;MO,St. Louis,38.512,-90.334,
+Marshalls Pond|NH,Hillsborough,42.724,-71.738,l
+Marshalls Pond Dam Number One|NC,Wake,35.948,-78.505,d
+Marshalls Pond Number One|NC,Wake,35.948,-78.505,l
+Marshalls Store|GA,Oconee,33.759,-83.377,x
+Marshallton Barrens|PA,Chester,39.951,-75.662,
+Marshallton United Methodist Church|DE,New Castle,39.727,-75.639,c
+Marshallton United Methodist Church Cemetery|PA,Chester,39.950,-75.676,g
+Marshalltown|IA,Marshall,42.043,-92.909,
+Marshalltown Area Catholic School|IA,Marshall,42.046,-92.913,s
+Marshalltown Cemetery|IA,Ringgold,40.719,-94.328,g
+Marshalltown Church of Christ|IA,Marshall,42.046,-92.904,c
+Marshalltown City Hall|IA,Marshall,42.050,-92.913,
+Marshalltown Colliseum|IA,Marshall,42.050,-92.914,
+Marshalltown Community College|IA,Marshall,42.001,-92.909,s
+Marshalltown Fire Department|IA,Marshall,42.047,-92.912,
+Marshalltown Foot and Ankle Clinic|IA,Marshall,42.049,-92.904,h
+Marshalltown High School|IA,Marshall,42.030,-92.908,s
+Marshalltown Medical Clinic|IA,Marshall,42.049,-92.907,h
+Marshalltown Municipal Airport|IA,Marshall,42.109,-92.916,a
+Marshalltown Pediatrics Clinic|IA,Marshall,42.049,-92.907,h
+Marshalltown Police Department|IA,Marshall,42.050,-92.913,
+Marshalltown Public Library|IA,Marshall,42.050,-92.913,
+Marshalltown Residential Center|IA,Marshall,42.031,-92.886,
+Marshalltown School|SD,Clay,42.928,-96.888,sx
+Marshalltown Speedway|IA,Marshall,42.032,-92.890,
+Marshallville Cemetery|OH,Wayne,40.899,-81.735,g
+Marshallville Church Cemetery|GA,Macon,32.455,-83.946,g
+Marshallville City Hall|GA,Macon,32.457,-83.942,
+Marshallville Fire Department|GA,Macon,32.462,-83.940,
+Marshallville Methodist Church|GA,Macon,32.456,-83.946,c
+Marshallville Police Department|GA,Macon,32.457,-83.941,
+Marshallville Volunteer Fire Department|OH,Wayne,40.900,-81.734,
+Marshalton|MS,Amite,31.146,-90.706,x
+Marshan Lake|MN,Anoka,45.170,-93.109,l
+Marshan Park|MN,Anoka,45.168,-93.118,p
+Marshbank Metropolitan Park|MI,Oakland,42.596,-83.394,p
+Marshbanks Cemetery|NC,Madison,35.868,-82.457,g
+Marshburg Cemetery|PA,McKean,41.856,-78.758,g
+Marshburn Cemeteries|NC,Bladen,34.686,-78.488,g
+Marshburn Cemetery|NC,Pender,34.603,-78.137,g
+Marshdale Airport|CO,Jefferson,39.583,-105.299,a
+Marshel Chapel|NC,Moore,35.223,-79.642,c
+Marshelder Island|NJ,Ocean,39.706,-74.164,i
+Marshelder Islands|NJ,Ocean,39.583,-74.235,i
+Marshelder Point|NJ,Ocean,39.552,-74.319,
+Marshelder Pond|NJ,Ocean,39.704,-74.190,l
+Marshell Diggs Wildlife Area South Dam|MO,Montgomery,39.068,-91.630,d
+Marshell Ranch|SD,Dewey,44.886,-100.911,
+Marshes Church|OH,Fairfield,39.805,-82.415,c
+Marshes Ponds|AL,Blount,33.886,-86.668,l
+Marshes of Glynn|GA,Glynn,31.147,-81.465,q
+Marshes of Glynn Baptist Church|GA,Glynn,31.159,-81.592,c
+Marshes of Glynn Overlook Park|GA,Glynn,31.152,-81.478,p
+Marshes of Glynn Park|GA,Glynn,31.155,-81.478,p
+Marshey Road Bridge|NY,Lewis,44.126,-75.329,r
+Marshfield Business Park|MD,Baltimore,39.328,-76.487,
+Marshfield Cemetery|MO,Webster,37.333,-92.913,g;OH,Athens,39.325,-82.211,g
+Marshfield Centre Station|MA,Plymouth,42.120,-70.713,x
+Marshfield City Hall|WI,Wood,44.665,-90.173,
+Marshfield Clinic|WI,Wood,44.662,-90.178,h
+Marshfield Clinic - Indianhead Center|WI,Barron,45.513,-91.734,h
+Marshfield Clinic Family Center|WI,Barron,45.509,-91.737,h
+Marshfield Country Club|MA,Plymouth,42.080,-70.711,
+Marshfield Fairgrounds|MA,Plymouth,42.099,-70.718,
+Marshfield Fire Department|VT,Washington,44.352,-72.346,
+Marshfield Fire Department Station 1|MA,Plymouth,42.096,-70.651,;MO,Webster,37.340,-92.907,
+Marshfield Fire Department Station 2|MA,Plymouth,42.147,-70.740,
+Marshfield Fire Department Station 3|MO,Webster,37.332,-92.933,
+Marshfield Fire Department Station 3 Headquarters|MA,Plymouth,42.096,-70.716,
+Marshfield Fire Protection District|MO,Webster,37.332,-92.904,
+Marshfield Fire and Rescue Department|WI,Wood,44.661,-90.169,
+Marshfield High School|MA,Plymouth,42.108,-70.738,s;WI,Wood,44.671,-90.156,s
+Marshfield Hills|MA,Plymouth,42.133,-70.758,m
+Marshfield Human Services Academy|WI,Wood,44.671,-90.156,s
+Marshfield K4 School|WI,Wood,44.659,-90.163,s
+Marshfield Medical Center|WI,Wood,44.677,-90.179,h
+Marshfield Medical Center - Park Falls|WI,Price,45.931,-90.441,h
+Marshfield Medical Center – Neillsville|WI,Clark,44.554,-90.616,h
+Marshfield Middle School|WI,Wood,44.658,-90.165,s
+Marshfield Mountain|VT,Washington,44.328,-72.312,m
+Marshfield Municipal Airport|WI,Wood,44.640,-90.188,a
+Marshfield Municipal Airport - George Harlow Field|MA,Plymouth,42.097,-70.675,a
+Marshfield Municipal Forest|VT,Washington,44.346,-72.312,o
+Marshfield Neck|MA,Plymouth,42.100,-70.683,
+Marshfield Number 6 Dam|VT,Washington,44.358,-72.305,d
+Marshfield Park|IL,Cook,41.735,-87.665,p
+Marshfield Plaza|MA,Plymouth,42.091,-70.706,
+Marshfield Plaza East|MA,Plymouth,42.093,-70.699,
+Marshfield Plaza East Shopping Center|MA,Plymouth,42.092,-70.703,
+Marshfield Police Department|MA,Plymouth,42.093,-70.694,;MO,Webster,37.336,-92.906,;WI,Wood,44.667,-90.175,
+Marshfield Public Library|WI,Wood,44.665,-90.172,
+Marshfield Senior High School|OR,Coos,43.360,-124.221,s
+Marshfield Shopping Center|MO,Webster,37.341,-92.933,
+Marshfield Station|MA,Plymouth,42.092,-70.704,x;VT,Washington,44.337,-72.355,
+Marshfield Sun Printing Museum|OR,Coos,43.375,-124.212,
+Marshfield Town Hall|MA,Plymouth,42.091,-70.709,
+Marshfield United Methodist Church|MA,Plymouth,42.036,-70.789,c
+Marshfield Village Shopping Center|MO,Webster,37.341,-92.934,
+Marshfield Wastewater Treatment Facility|WI,Wood,44.636,-90.132,
+Marshill Church|MS,Montgomery,33.629,-89.597,c;TX,Travis,30.177,-97.839,c
+Marshland School|WA,Snohomish,47.891,-122.143,;WI,Buffalo,44.087,-91.561,sx
+Marshman Lake|MI,Alger,46.525,-86.086,l;OR,Wallowa,45.401,-117.094,l
+Marshneck Point|RI,Washington,41.363,-71.647,
+Marshpoint Elementary School|GA,Chatham,32.040,-81.010,s
+Marshs Millpond|VA,Suffolk (city),36.558,-76.809,lx
+Marshtown Cemetery|PA,Warren,41.970,-79.201,g
+Marshtown Corners|PA,Warren,41.962,-79.201,
+Marshville Baptist Church|WV,Harrison,39.323,-80.466,c
+Marshville Cemetery|WV,Harrison,39.324,-80.466,g
+Marshville City Cemetery|NC,Union,34.999,-80.371,g
+Marshville Police Department|NC,Union,34.987,-80.369,
+Marshville Pond|MI,Oceana,43.578,-86.428,l
+Marshville Roadside Park|MI,Oceana,43.578,-86.430,p
+Marshville School|ME,Washington,44.603,-67.776,s
+Marshwood Colliery|PA,Lackawanna,41.435,-75.565,
+Marshwood Dam|PA,Lackawanna,41.432,-75.561,d
+Marshwood Great Works School|ME,York,43.225,-70.801,s
+Marshwood High School|ME,York,43.201,-70.797,s
+Marshwood Middle School|ME,York,43.153,-70.797,s;ME,York,43.225,-70.801,s
+Marshwood Reservoir|PA,Lackawanna,41.434,-75.559,l
+Marshy Bayou|FL,Pasco,28.182,-82.795,b
+Marshy Creek|MD,Queen Anne's,38.957,-76.229,b
+Marshy Lake|SD,Hyde,44.426,-99.575,l
+Marshy Meadows Farm|OH,Ashtabula,41.542,-80.930,
+Marshy Point|MD,Anne Arundel,38.908,-76.468,;MD,Baltimore,39.335,-76.357,;VA,Newport News (city),37.113,-76.610,
+Marshy Point Nursery|MD,Baltimore,39.339,-76.360,
+Marshy Reservoir|OR,Crook,44.202,-119.834,l
+Marsing - Homedale Cemetery|ID,Owyhee,43.546,-116.892,g
+Marsing Ambulance Service|ID,Owyhee,43.545,-116.807,
+Marsing Elementary School|ID,Owyhee,43.543,-116.813,s
+Marsing High School|ID,Owyhee,43.541,-116.813,s
+Marsing Middle School|ID,Owyhee,43.544,-116.813,s
+Marsing Rural Fire District|ID,Owyhee,43.545,-116.807,
+Marsland|NE,Dawes,42.444,-103.299,
+Marsland Cemetery|NE,Dawes,42.466,-103.284,g
+Marsland Public School|NE,Dawes,42.447,-103.303,s
+Marsland Slough|ND,Divide,48.842,-103.786,q
+Marson Club|AR,Lonoke,34.812,-91.768,
+Marson School|AR,Lonoke,34.813,-91.786,sx
+Marst Heath|ME,Washington,44.693,-67.704,q
+Marstan Farms|NY,Chenango,42.723,-75.763,
+Marsteller Airport|PA,York,39.733,-76.533,ax
+Marstellers Mill|GA,Walker,34.600,-85.152,x
+Marsters Bridge|OR,Douglas,43.291,-122.565,r
+Marsters Spring Recreation Site|OR,Lake,42.623,-120.605,
+Marston|SD,Sully,44.587,-100.164,x
+Marston Boathouse|RI,Providence,41.818,-71.405,
+Marston Building|RI,Providence,41.827,-71.398,
+Marston Campbell Park|CA,Alameda,37.810,-122.280,p
+Marston Cemetery|IL,Jersey,39.007,-90.234,g;ME,Cumberland,43.724,-70.274,g;ME,Kennebec,44.422,-69.950,g;ME,Lincoln,44.059,-69.686,g;ME,Oxford,43.966,-70.953,g
+Marston Elementary School|NH,Coos,44.475,-71.182,s
+Marston Hall|IA,Story,42.027,-93.650,;MA,Hampshire,42.395,-72.530,;MO,Clay,39.246,-94.412,
+Marston Hill|ME,Cumberland,43.887,-70.215,m;NH,Grafton,43.951,-71.924,m
+Marston Lake|CO,Denver,39.630,-105.068,l
+Marston Lake Dam|CO,Jefferson,39.636,-105.063,d
+Marston Mall Shopping Center|CA,San Diego,32.715,-117.161,
+Marston Meadow|ME,Penobscot,44.936,-68.871,q
+Marston Middle School|CA,San Diego,32.808,-117.199,s
+Marston Mills Heliport|MA,Barnstable,41.640,-70.407,a
+Marston Pass|WY,Fremont,43.949,-109.858,w
+Marston Pass Trail|WY,Fremont,43.941,-109.900,t
+Marston Point|CA,San Diego,32.727,-117.158,m;ME,Washington,44.652,-67.442,
+Marston Police Department|MO,New Madrid,36.519,-89.610,
+Marston Pond Dam|NH,Rockingham,43.120,-71.050,d
+Marston Poultry Farm|NC,Richmond,34.995,-79.595,
+Marston School|IL,Mercer,41.300,-90.802,sx;NH,Rockingham,42.940,-70.828,s
+Marston Shaft Number One Mine|WY,Sweetwater,41.637,-109.817,n
+Marston Volunteer Fire Department|MO,New Madrid,36.518,-89.609,
+Marstons Corner Baptist Church|ME,Androscoggin,44.053,-70.276,c
+Marstons Hill|ME,Androscoggin,44.159,-70.282,m
+Marsuella School|SC,Aiken,33.767,-81.640,sx

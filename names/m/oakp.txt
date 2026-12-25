@@ -1,0 +1,101 @@
+Oak Park|AL,Montgomery,32.368,-86.289,p;CA,Los Angeles,34.171,-117.994,p;CA,Marin,37.987,-122.571,p;CA,Monterey,36.336,-121.211,p;CA,Orange,33.839,-117.768,p;CA,Sacramento,38.259,-121.306,p;CA,Sacramento,38.542,-121.463,p;CA,Sacramento,38.548,-121.460,p;CA,San Diego,32.733,-117.084,p;CA,San Joaquin,37.984,-121.292,p;CA,Santa Barbara,34.429,-119.727,p;CA,Ventura,34.289,-118.819,p;CO,Jefferson,39.833,-105.117,p;FL,Miami-Dade,25.882,-80.209,p;IA,Cerro Gordo,43.159,-93.188,p;IA,Hardin,42.518,-93.260,p;IA,Muscatine,41.446,-91.043,p;IA,Webster,42.256,-94.069,p;IL,Cook,41.989,-88.192,p;IL,Cook,42.034,-87.818,p;IL,Cook,42.119,-88.018,p;KS,Johnson,38.939,-94.720,p;KS,Sedgwick,37.706,-97.354,p;MI,Eaton,42.561,-84.840,p;MI,Eaton,42.759,-84.752,p;MI,Genesee,43.039,-83.690,p;MI,Ingham,42.739,-84.541,p;MI,Midland,43.637,-84.222,p;MI,Wayne,42.323,-83.258,p;MN,Benton,45.697,-93.821,x;MN,Waseca,44.074,-93.500,p;MO,Jackson,39.047,-94.551,p;MO,Lawrence,36.971,-93.716,p;ND,Ward,48.238,-101.314,p;NE,Dawson,40.769,-99.745,p;NE,Douglas,41.207,-96.035,p;NH,Hillsborough,42.994,-71.459,p;OH,Mahoning,41.107,-80.639,p;OH,Stark,40.837,-81.355,p;OH,Summit,41.138,-81.499,p;OR,Washington,45.523,-123.021,x;TN,Shelby,35.343,-89.896,p;TX,Navarro,31.963,-96.692,p;TX,Nueces,27.801,-97.436,p;TX,Zavala,28.676,-99.838,p;WI,Dane,43.078,-89.106,;WI,Sauk,43.537,-89.998,p
+Oak Park - Carpenter Elementary School|KS,Johnson,38.946,-94.715,s
+Oak Park - River Forest Racquet Club|IL,Cook,41.888,-87.784,
+Oak Park Academy|IA,Story,42.010,-93.451,s
+Oak Park Alternative Education Center - Lessenger Campus|MI,Oakland,42.456,-83.174,s
+Oak Park Avenue Baptist Church|IL,Cook,41.836,-87.793,c
+Oak Park Avenue Metra Commuter Train Station|IL,Cook,41.576,-87.783,
+Oak Park Baptist Church|AL,Etowah,34.016,-86.034,c;AL,Madison,34.755,-86.551,c;AL,Morgan,34.586,-86.964,c;FL,Alachua,29.615,-82.393,c;FL,Alachua,29.635,-82.355,c;IN,Marion,39.744,-86.215,c;LA,Orleans,29.933,-90.007,c;OK,Washington,36.775,-96.001,c
+Oak Park Baptist Preschool Center|LA,Orleans,29.933,-90.007,s
+Oak Park Bible Church|IL,Carroll,42.091,-90.130,c
+Oak Park Branch San Diego Public Library|CA,San Diego,32.735,-117.080,
+Oak Park Branch Ventura County Library|CA,Ventura,34.179,-118.763,
+Oak Park Brethern in Christ Church|IA,Polk,41.676,-93.697,c
+Oak Park Campground|MN,Douglas,45.904,-95.515,
+Oak Park Care Center|IA,O'Brien,43.187,-95.846,h
+Oak Park Cemetery|CA,Los Angeles,34.086,-117.709,g;FL,Wakulla,30.127,-84.488,g;GA,Emanuel,32.364,-82.308,g;IL,De Witt,40.162,-88.969,g;IN,Noble,41.454,-85.585,g;IN,Starke,41.280,-86.627,g;MI,Ingham,42.741,-84.542,gx;MN,Anoka,45.286,-93.034,g;MN,Clearwater,47.644,-95.520,g;MN,Kandiyohi,45.069,-94.946,g;MN,Pennington,48.008,-95.780,g;OK,Lincoln,35.701,-96.904,g;PA,Lawrence,41.019,-80.328,g;TX,Brazoria,29.412,-95.239,g;TX,Harris,29.837,-95.325,g
+Oak Park Center Shopping Center|IL,Peoria,40.745,-89.604,
+Oak Park Christian Church|IL,Cook,41.876,-87.784,c
+Oak Park Christian Fellowship Church|CA,Sacramento,38.552,-121.471,c
+Oak Park Christian Reformed Church|IL,Cook,41.876,-87.792,c
+Oak Park Church|AR,Pulaski,34.678,-92.409,c;GA,Coffee,31.525,-82.817,c;GA,Emanuel,32.346,-82.303,c;IN,Clark,38.306,-85.698,c;MN,Clearwater,47.644,-95.519,c;MN,Kandiyohi,45.069,-94.947,c;MN,Marshall,48.224,-97.119,c;MN,Pennington,48.008,-95.780,c;TX,Dallas,32.716,-96.632,c
+Oak Park Church of God|AL,Mobile,30.619,-88.207,c;IL,Cook,41.866,-87.784,c
+Oak Park Church of the Nazarene|AR,Jefferson,34.198,-92.027,c
+Oak Park City Fire Department|GA,Emanuel,32.359,-82.314,
+Oak Park Club|IL,Cook,41.890,-87.794,
+Oak Park Community Center|CA,Sacramento,38.543,-121.464,
+Oak Park Community Church|MN,Anoka,45.163,-93.254,c
+Oak Park Country Club|IL,Cook,41.918,-87.828,
+Oak Park Department of Public Safety Fire Station|MI,Oakland,42.467,-83.184,
+Oak Park Department of Public Safety Police Department|MI,Oakland,42.467,-83.184,
+Oak Park Elementary School|AR,Jefferson,34.200,-92.031,s;CA,San Bernardino,34.035,-117.497,s;CA,San Diego,32.733,-117.083,s;FL,Brevard,28.636,-80.851,s;FL,Hillsborough,27.968,-82.407,s;FL,Lake,28.802,-81.890,s;IA,Polk,41.632,-93.625,s;IL,Kane,41.764,-88.285,s;LA,Calcasieu,30.206,-93.193,s;MN,Washington,45.041,-92.806,s;MS,Jones,31.673,-89.140,s;NY,Suffolk,40.763,-73.253,s;OK,Washington,36.777,-95.994,s;PA,Montgomery,40.255,-75.295,s;TX,Nueces,27.796,-97.437,s
+Oak Park Evangelical Lutheran Church|IL,Cook,41.878,-87.788,c;MN,Red Lake,47.839,-95.854,c
+Oak Park Fire Department Station 1|IL,Cook,41.888,-87.792,
+Oak Park Fire Department Station 2|IL,Cook,41.898,-87.781,
+Oak Park Fire Department Station 3|IL,Cook,41.871,-87.789,
+Oak Park Fire Marshal|MI,Oakland,42.466,-83.183,
+Oak Park Freewill Baptist Church|AR,Jefferson,34.199,-92.029,c
+Oak Park Head Start-Star Program|MI,Oakland,42.458,-83.187,s
+Oak Park Healthcare Center|LA,Calcasieu,30.205,-93.201,
+Oak Park Heights City Hall|MN,Washington,45.033,-92.820,r
+Oak Park Heights Police Department|MN,Washington,45.033,-92.820,
+Oak Park Heights School|MN,Washington,45.041,-92.805,s
+Oak Park Heights Shopping Center|CA,San Luis Obispo,35.133,-120.608,
+Oak Park High School|CA,Ventura,34.181,-118.763,s;MI,Oakland,42.465,-83.184,s;MO,Clay,39.237,-94.570,s
+Oak Park Hospital|CA,Los Angeles,33.960,-118.280,h
+Oak Park Junior College|IL,Cook,41.898,-87.783,sx
+Oak Park Junior High School|DE,New Castle,39.744,-75.600,s
+Oak Park Library|KS,Johnson,38.956,-94.713,
+Oak Park Mall|KS,Johnson,38.953,-94.719,;KS,Johnson,38.954,-94.719,;MN,Mower,43.683,-92.990,
+Oak Park Microsociety Elementary School|LA,Caddo,32.464,-93.812,s
+Oak Park Middle School|AL,Morgan,34.588,-86.966,s;FL,Lake,28.802,-81.897,s;LA,Calcasieu,30.203,-93.189,s
+Oak Park Missionary Baptist Church|MI,Oakland,42.454,-83.113,c
+Oak Park Nursing and Rehabilitation Center|TX,Bexar,29.501,-98.575,
+Oak Park Playground|AL,Madison,34.748,-86.551,p
+Oak Park Plaza|FL,Hillsborough,27.924,-82.294,
+Oak Park Plaza Shopping Center|CA,San Luis Obispo,35.131,-120.604,;MN,Anoka,45.167,-93.265,
+Oak Park Police Department|IL,Cook,41.880,-87.779,
+Oak Park Ponds Shopping Center|MN,Washington,45.037,-92.838,
+Oak Park Presbyterian Church|AL,Montgomery,32.363,-86.283,c;LA,Orleans,30.009,-90.075,c
+Oak Park Public Library|IL,Cook,41.889,-87.796,
+Oak Park Ranch|CA,Ventura,34.259,-118.712,
+Oak Park School|AL,Etowah,34.017,-86.043,s;CA,Contra Costa,37.935,-122.068,s;FL,Pinellas,27.849,-82.729,s;MI,Grand Traverse,44.762,-85.595,s;MI,Ingham,42.740,-84.539,s;OK,Woodward,36.430,-99.397,s;TX,Nueces,27.798,-97.432,s;WI,Dane,43.087,-89.110,s;WI,Iowa,42.836,-90.224,s;WI,Shawano,44.836,-88.602,s
+Oak Park Seventh Day Adventist Church|CA,San Diego,32.732,-117.084,c
+Oak Park Shopping Center|AL,Madison,34.749,-86.602,;LA,Calcasieu,30.205,-93.191,;LA,Jefferson,29.992,-90.155,;LA,Orleans,30.006,-90.075,;NC,Wake,35.854,-78.702,;ND,Ward,48.241,-101.313,
+Oak Park Shopping Plaza Shopping Center|MI,Oakland,42.461,-83.184,
+Oak Park Square Shopping Center|LA,Calcasieu,30.199,-93.179,
+Oak Park Swimming Pool|IL,Cook,41.888,-87.786,p
+Oak Park United Methodist Church|CA,Sacramento,38.550,-121.467,c;LA,Calcasieu,30.207,-93.196,c;OK,Washington,36.778,-95.993,c;TX,Lamar,33.661,-95.584,c;TX,Nueces,27.800,-97.435,c
+Oak Park Village Hall|IL,Cook,41.879,-87.779,
+Oak Park Village Shopping Center|AR,Jefferson,34.201,-92.030,
+Oak Park YMCA|IL,Cook,41.884,-87.803,
+Oak Park and River Forest High School|IL,Cook,41.890,-87.789,s
+Oak Patch Lake|WA,Mason,47.477,-122.916,q
+Oak Peak|NM,Socorro,33.866,-107.653,m
+Oak Place Hospital|TX,Harris,29.752,-95.379,h
+Oak Plain Cemetery|MI,Shiawassee,42.811,-84.292,g
+Oak Plain Church|NC,Sampson,34.838,-78.170,c
+Oak Plaza|NC,Granville,36.294,-78.598,
+Oak Plaza Shopping Center|AL,Mobile,30.765,-88.226,;AR,Washington,36.079,-94.174,;KS,Ellis,38.886,-99.321,;MS,Madison,32.433,-90.128,;TN,Coffee,35.460,-86.091,
+Oak Point|CA,Butte,39.927,-121.463,m;CT,Litchfield,41.514,-73.441,;MD,Anne Arundel,38.945,-76.464,;ME,Aroostook,46.780,-68.511,;ME,Aroostook,47.043,-68.553,;ME,Hancock,44.231,-68.606,;ME,Hancock,44.397,-68.424,;ME,Lincoln,43.848,-69.662,;ME,Waldo,44.678,-68.820,;ME,Washington,44.570,-67.832,;MI,Huron,43.975,-83.261,;MN,Cass,47.167,-94.574,;MN,Lake of the Woods,48.876,-94.686,;MN,St. Louis,48.076,-92.867,;NY,St. Lawrence,44.514,-75.754,;NY,St. Lawrence,44.568,-75.512,;NY,Steuben,42.415,-77.212,;OR,Columbia,46.182,-123.179,x;PA,Tioga,41.797,-77.361,m;SD,Gregory,43.141,-98.791,x;TX,Cherokee,31.915,-95.297,;WI,Ashland,46.661,-90.761,
+Oak Point Campground|IL,Pope,37.409,-88.662,p
+Oak Point Cemetery|IA,Van Buren,40.728,-92.142,g;ME,Hancock,44.398,-68.425,g;ME,Hancock,44.402,-68.419,g;WA,Cowlitz,46.188,-123.190,g
+Oak Point Community Church|WA,Cowlitz,46.192,-123.188,c
+Oak Point Day Use Area|IL,Lake,42.473,-88.174,
+Oak Point Department of Public Safety Fire Services|TX,Denton,33.191,-96.992,
+Oak Point Elementary School|MN,Hennepin,44.845,-93.447,s
+Oak Point Lake|MI,Huron,43.970,-83.254,l
+Oak Point Landing|SC,Beaufort,32.562,-80.650,
+Oak Point Meadow|ME,Washington,44.896,-67.506,q
+Oak Point Picnic Area|CA,Alameda,37.585,-121.694,;IL,Jackson,37.781,-89.384,
+Oak Point Police Department|TX,Denton,33.191,-96.992,
+Oak Point School|DE,Kent,39.101,-75.657,s;MN,Roseau,48.981,-96.375,sx;MO,Pettis,38.829,-93.387,s;VA,Smyth,36.789,-81.583,s
+Oak Point Yard|NY,Bronx,40.809,-73.898,
+Oak Pointe Country Club|MI,Livingston,42.532,-83.847,
+Oak Pointe Plaza Shopping Center|MI,Oakland,42.448,-83.472,;WI,Eau Claire,44.773,-91.434,
+Oak Pond|DE,Sussex,38.820,-75.262,l;FL,Levy,29.223,-82.404,l;FL,Wakulla,30.234,-84.136,l;GA,Baker,31.295,-84.406,l;ME,Washington,44.760,-67.944,l;ME,Washington,44.846,-67.845,l;NC,Currituck,36.450,-75.857,l
+Oak Pond Hills Park|MN,Dakota,44.795,-93.128,p
+Oak Prairie Church|AR,Prairie,34.921,-91.563,cx
+Oak Prairie School|AR,Prairie,34.920,-91.566,sx
+Oak Prairie Volunteer Fire Station|AR,Prairie,34.921,-91.563,
+Oakpark Centre Shopping Center|OH,Stark,40.799,-81.493,

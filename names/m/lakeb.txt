@@ -1,0 +1,445 @@
+Lake B|TX,Titus,33.093,-95.027,l
+Lake Babcock|NE,Platte,41.487,-97.366,l
+Lake Babcock and Lake North-Columbus Dam|NE,Platte,41.467,-97.367,d
+Lake Babcock-Lake North|NE,Platte,41.467,-97.367,l
+Lake Bacon|MI,Marquette,46.501,-87.660,l
+Lake Bacova|VA,Bath,38.052,-79.844,l
+Lake Bacova Dam|VA,Bath,38.052,-79.844,d
+Lake Badger|SD,Kingsbury,44.462,-97.177,l
+Lake Badus|SD,Lake,44.147,-97.150,l
+Lake Bagget|NC,Richmond,35.044,-79.623,l
+Lake Bailey|AR,Conway,35.129,-92.924,l;MI,Keweenaw,47.459,-88.092,l
+Lake Bailey Dam|AR,Conway,35.130,-92.925,d
+Lake Baker|MT,Fallon,46.363,-104.270,l;MT,Fallon,46.368,-104.272,l
+Lake Balboa|AR,Garland,34.627,-92.902,l
+Lake Balboa Park|CA,Los Angeles,34.184,-118.495,p
+Lake Bald Knob|AR,White,35.343,-91.592,l
+Lake Bald Knob Dam|AR,White,35.337,-91.590,d
+Lake Baldwin|FL,Orange,28.573,-81.323,l
+Lake Ballinger|WA,Snohomish,47.780,-122.331,l
+Lake Ballinger Dam|TX,Runnels,31.758,-100.045,d
+Lake Balmorhea|TX,Reeves,30.958,-103.672,l
+Lake Bancroft|MI,Marquette,46.494,-87.674,l
+Lake Bancroft Park|MI,Marquette,46.493,-87.677,p
+Lake Bank Cemetery|IL,Logan,39.951,-89.223,g
+Lake Baptist Church|MI,Clare,43.854,-85.004,c;OR,Clackamas,45.390,-122.733,c
+Lake Bar H Dam|MO,Clay,39.325,-94.479,d
+Lake Barbara|FL,Hillsborough,28.120,-82.536,l;IN,Bartholomew,39.086,-85.918,l;TX,Brazoria,29.028,-95.388,l;WI,Iron,46.259,-90.065,l
+Lake Barber|FL,Orange,28.501,-81.319,l
+Lake Barco|FL,Putnam,29.676,-82.009,l
+Lake Barcroft|VA,Fairfax,38.844,-77.150,l
+Lake Barcroft Dam|VA,Fairfax,38.843,-77.144,d
+Lake Barkley|KY,Trigg,36.829,-87.983,l;TN,Montgomery,36.535,-87.368,l
+Lake Barkley State Park|KY,Trigg,36.845,-87.923,p
+Lake Barkley State Park Airport|KY,Trigg,36.823,-87.905,a
+Lake Barksdale|AR,Clark,34.236,-93.365,l
+Lake Barlow|FL,Orange,28.584,-81.495,l
+Lake Barnabee|NY,Sullivan,41.768,-74.767,l
+Lake Barnegat|NJ,Ocean,39.844,-74.204,l
+Lake Barnegat Dam|NJ,Ocean,39.840,-74.201,d
+Lake Barney|WI,Dane,42.947,-89.410,l
+Lake Barre|LA,Terrebonne,29.256,-90.514,l
+Lake Barrett|CA,Mono,37.596,-119.007,l
+Lake Barrington|IL,Lake,42.215,-88.147,l
+Lake Barrington Village Hall|IL,Lake,42.211,-88.171,
+Lake Bars Leak|MI,Oakland,42.786,-83.634,l
+Lake Barstow|WY,Lincoln,42.785,-110.757,l
+Lake Bartho|FL,Orange,28.779,-81.511,q
+Lake Bartholomew|MI,Branch,41.877,-84.930,l
+Lake Barton|FL,Orange,28.551,-81.316,l;VA,Fairfax,38.795,-77.309,l
+Lake Barton Golf Course|KS,Barton,38.459,-98.780,
+Lake Barton Shopping Center|FL,Orange,28.559,-81.475,
+Lake Basgalore|NJ,Gloucester,39.733,-75.282,l
+Lake Basile|CT,Hartford,41.919,-72.785,l
+Lake Basile Dam|CT,Hartford,41.917,-72.784,d
+Lake Basin Recreation Area|CA,Plumas,39.705,-120.679,p
+Lake Bassola|KS,Allen,37.907,-95.407,l
+Lake Bassola Dam|KS,Allen,37.907,-95.406,d
+Lake Bastrop|TX,Bastrop,30.154,-97.285,l
+Lake Bastrop - North Shores Park|TX,Bastrop,30.169,-97.279,p
+Lake Bastrop - South Shores Park|TX,Bastrop,30.142,-97.286,p
+Lake Bastrop Dam|TX,Bastrop,30.155,-97.292,d
+Lake Bastrop Volunteer Fire Department|TX,Bastrop,30.185,-97.308,
+Lake Batola|LA,Plaquemines,29.666,-89.774,l
+Lake Bavaria|MN,Carver,44.837,-93.640,l
+Lake Bay|NC,Moore,35.192,-79.299,l
+Lake Baygall|TX,San Jacinto,30.444,-95.194,l
+Lake Bayou|AR,Phillips,34.217,-91.047,l;TX,Orange,30.146,-94.092,l
+Lake Bayou School|LA,Pointe Coupee,30.815,-91.793,sx
+Lake Bdesaka|SD,Roberts,45.709,-96.860,l
+Lake Beach Volunteer Fire Company Station 21|PA,Wayne,41.599,-75.153,
+Lake Beatrice|GA,Ben Hill,31.657,-83.247,l
+Lake Beatrice Dam|GA,Ben Hill,31.659,-83.248,d
+Lake Beauclair|FL,Lake,28.773,-81.660,l
+Lake Beaumont|OH,Ashtabula,41.686,-80.879,l
+Lake Beaumont Dam|OH,Ashtabula,41.685,-80.880,d
+Lake Beautiful|MN,Stearns,45.760,-94.609,l
+Lake Beauty|FL,Orange,28.523,-81.377,l;WA,Jefferson,47.716,-123.639,l
+Lake Beauty Camp|MN,Todd,46.004,-94.707,
+Lake Beauty Covenant Bible Church|MN,Todd,46.005,-94.706,c
+Lake Beaver Dam|MS,Lamar,31.140,-89.353,d;MS,Lamar,31.142,-89.362,d
+Lake Bebe|LA,Vermilion,29.768,-92.106,l
+Lake Becasse|LA,Terrebonne,29.224,-90.806,b
+Lake Becky|SC,Oconee,34.850,-83.115,l
+Lake Bed Reservoir|WY,Campbell,44.218,-105.620,l
+Lake Bed Waterhole|OR,Harney,42.929,-119.575,l;OR,Malheur,43.673,-118.207,l
+Lake Bedford|FL,Bradford,29.809,-82.051,l
+Lake Bedias|TX,Grimes,30.762,-95.960,l
+Lake Bedias Dam|TX,Grimes,30.760,-95.957,d
+Lake Beds|WA,Klickitat,46.009,-120.837,l
+Lake Bee|SC,Chesterfield,34.577,-80.238,l
+Lake Beecher|WA,Snohomish,47.851,-122.090,l
+Lake Beggs|FL,Orange,28.624,-81.462,l
+Lake Bel Air|RI,Providence,41.955,-71.582,l
+Lake Bel-Aire|IN,Lake,41.295,-87.398,l
+Lake Bell|FL,Lake,28.744,-81.674,l;FL,Orange,28.610,-81.379,l
+Lake Bella|MN,Nobles,43.511,-95.621,l
+Lake Bella State Wildlife Management Area|MN,Nobles,43.506,-95.617,p
+Lake Bellaire|MI,Antrim,44.953,-85.223,l
+Lake Belle|FL,Polk,27.882,-81.587,l;PA,Pike,41.280,-75.150,l
+Lake Belle East|FL,Polk,27.883,-81.583,l
+Lake Belle Taine|MN,Hubbard,46.943,-94.887,l
+Lake Belle View|WI,Dane,42.865,-89.537,l
+Lake Belle-Ann|MO,Warren,38.642,-90.972,l
+Lake Belle-Ann Dam|MO,Warren,38.642,-90.973,d
+Lake Bellevue|FL,Pinellas,27.947,-82.794,l
+Lake Belmar|FL,Miami-Dade,25.857,-80.174,l
+Lake Belmont|FL,Leon,30.538,-84.182,l
+Lake Belt Cemetery|MN,Martin,43.535,-94.675,g
+Lake Belva Deer|IA,Keokuk,41.381,-92.134,l
+Lake Bemidji|MN,Beltrami,47.506,-94.851,l
+Lake Bemidji State Park|MN,Beltrami,47.536,-94.823,p
+Lake Ben|AL,Montgomery,32.106,-86.022,l;MN,Pope,45.546,-95.403,l;WA,Jefferson,47.623,-123.372,l
+Lake Ben Cemetery|MN,Pope,45.547,-95.397,g
+Lake Bend|TX,Brazoria,29.033,-95.411,l
+Lake Bend Landing|AL,Hale,32.633,-87.813,
+Lake Bendine|AR,Pulaski,34.703,-92.332,l
+Lake Benjamin|TX,Knox,33.568,-99.801,l
+Lake Benjamin Dam|TX,Knox,33.567,-99.797,d
+Lake Bennet|FL,Orange,28.553,-81.534,l
+Lake Bennett|AR,Faulkner,35.286,-92.286,l;GA,Fayette,33.455,-84.497,l;ND,Bottineau,48.968,-100.335,l
+Lake Bennett Dam|AR,Faulkner,35.282,-92.285,d;GA,Fayette,33.449,-84.495,d
+Lake Benoit|LA,Cameron,29.824,-92.743,l
+Lake Benson|MI,Keweenaw,48.087,-88.632,l;NC,Johnston,35.610,-78.208,l;ND,Barnes,47.224,-98.232,l
+Lake Benson Dam|NC,Wake,35.662,-78.611,d
+Lake Bentley|FL,Polk,28.014,-81.927,l
+Lake Benton|IL,Franklin,38.057,-88.917,l;MN,Lincoln,44.263,-96.285,;MN,Lincoln,44.303,-96.219,l
+Lake Benton Camp|IL,Franklin,38.048,-88.905,p
+Lake Benton Dam|IL,Franklin,38.055,-88.916,d
+Lake Benton Fire Department|MN,Lincoln,44.261,-96.289,
+Lake Benton Health Clinic|MN,Lincoln,44.261,-96.286,h
+Lake Benton Library|MN,Lincoln,44.261,-96.287,
+Lake Benton Police Department|MN,Lincoln,44.261,-96.289,
+Lake Benton Public School|MN,Lincoln,44.261,-96.283,s
+Lake Bentonville|AR,Benton,36.351,-94.218,l
+Lake Bentonville Dam|AR,Benton,36.350,-94.220,d
+Lake Ber Al Dam|OH,Lorain,41.073,-82.255,d
+Lake Beresford|FL,Volusia,28.989,-81.346,l
+Lake Beresford Yacht Club Marina|FL,Volusia,28.993,-81.351,u
+Lake Berge|FL,Orange,28.559,-81.218,l
+Lake Bernadette|FL,Pasco,28.235,-82.234,l
+Lake Bernard Frank|MD,Montgomery,39.106,-77.113,l
+Lake Bernice|OR,Klamath,42.444,-122.244,l;WI,Fond du Lac,43.565,-88.303,l
+Lake Berry|FL,Orange,28.586,-81.333,l;SD,Gregory,43.084,-99.143,l
+Lake Berryessa|CA,Napa,38.587,-122.228,l
+Lake Berryessa Park Headquarters|CA,Napa,38.551,-122.232,
+Lake Berryessa Recreation Area|CA,Napa,38.576,-122.218,p
+Lake Berryessa Seaplane Base|CA,Napa,38.591,-122.260,a
+Lake Bertha|FL,Lake,28.695,-81.770,l;ND,Cass,46.760,-97.504,l
+Lake Bertie|AR,Fulton,36.391,-92.011,l
+Lake Bertie Dam|AR,Fulton,36.390,-92.010,d
+Lake Berwind|WV,McDowell,37.262,-81.704,l
+Lake Beshear|KY,Caldwell,37.123,-87.699,l
+Lake Bess|FL,Polk,27.967,-81.653,l;MN,Cass,47.047,-94.661,l
+Lake Bess Golf Club|FL,Palm Beach,26.594,-80.101,
+Lake Besser|MI,Alpena,45.072,-83.437,l
+Lake Bessie|FL,Orange,28.489,-81.526,l;ND,Bottineau,48.949,-100.362,l
+Lake Bessiola|FL,Marion,29.113,-81.864,l
+Lake Beth|AL,Perry,32.589,-87.383,l
+Lake Bethany|CT,New Haven,41.418,-72.968,l
+Lake Bethany Dam|CT,New Haven,41.413,-72.968,d
+Lake Bethel|FL,Volusia,28.848,-81.213,l
+Lake Bethel Cemetery|IN,Kosciusko,41.395,-85.663,g;IN,LaGrange,41.605,-85.225,g
+Lake Bethel Church|IN,LaGrange,41.605,-85.224,c
+Lake Bethesda Park|FL,Duval,30.433,-81.725,p
+Lake Bethlehem Baptist Church|LA,Caddo,32.546,-93.823,c
+Lake Betsy|MN,Meeker,45.275,-94.282,l;OH,Jefferson,40.310,-80.747,l
+Lake Bettie|GA,Irwin,31.602,-83.357,l
+Lake Betty|AL,Perry,32.600,-87.372,l;FL,Orange,28.639,-81.449,l
+Lake Beulah|FL,Orange,28.536,-81.564,l;FL,Polk,27.883,-81.772,l;FL,Polk,28.041,-81.969,l;MS,Bolivar,33.764,-91.016,l;WI,Walworth,42.822,-88.389,l
+Lake Beulah Dam|WI,Walworth,42.838,-88.382,d
+Lake Bevin|MS,Pike,31.274,-90.467,l
+Lake Bible Church|OR,Clackamas,45.421,-122.724,c
+Lake Bickerstaff|AL,Russell,32.377,-85.003,l
+Lake Bickerstaff Dam|AL,Russell,32.382,-85.005,d
+Lake Big Wolf|MI,Montmorency,44.869,-84.276,l
+Lake Bigeux|LA,St. Martin,30.337,-91.757,l
+Lake Bigler Lumber Company Sawmill|NV,Douglas,39.087,-119.942,x
+Lake Bill Waller|MS,Marion,31.192,-89.716,l
+Lake Billings Campground|MI,Wexford,44.412,-85.394,
+Lake Billiot|LA,Terrebonne,29.340,-90.389,l
+Lake Billy Chinook|OR,Jefferson,44.586,-121.365,l
+Lake Billy Chinook State Airport|OR,Jefferson,44.521,-121.320,a
+Lake Binder|IA,Adams,41.008,-94.711,l
+Lake Binder Park|IA,Taylor,40.715,-94.690,p
+Lake Binford|VA,Prince George,37.155,-77.208,l
+Lake Bingham|FL,Seminole,28.740,-81.310,l
+Lake Bingo|WI,Portage,44.386,-89.289,l
+Lake Bird|FL,Taylor,30.249,-83.622,
+Lake Biscuit|FL,Polk,27.766,-81.530,l
+Lake Bistineau|LA,Bossier,32.407,-93.391,l
+Lake Bistineau Dam|LA,Bossier,32.326,-93.426,d
+Lake Bistineau State Park|LA,Webster,32.444,-93.380,p
+Lake Black Dog|LA,Tensas,31.886,-91.432,l
+Lake Blackshear|GA,Sumter,31.950,-83.938,l
+Lake Blackshear Church|GA,Crisp,31.922,-83.891,c
+Lake Blackwell|OK,Kay,36.959,-97.414,l
+Lake Blackwell Dam|OK,Kay,36.950,-97.395,d
+Lake Blaine|MT,Flathead,48.245,-114.119,l
+Lake Blaine Resort Campground|MT,Flathead,48.242,-114.104,
+Lake Blaine School|MT,Flathead,48.259,-114.143,sx
+Lake Blanc|LA,Iberia,29.575,-91.796,l
+Lake Blanchard|UT,Summit,40.807,-110.405,l
+Lake Blanche|FL,Orange,28.481,-81.516,q;MN,Otter Tail,46.348,-95.659,l;UT,Salt Lake,40.606,-111.693,l
+Lake Blanchester|FL,Lake,28.910,-81.642,l
+Lake Blanton|FL,Polk,28.043,-82.002,l
+Lake Blass|WI,Sauk,43.596,-89.808,l
+Lake Blethen|WA,King,47.573,-121.606,l
+Lake Bliss|GA,Coweta,33.442,-84.665,l
+Lake Bliss Dam|GA,Coweta,33.442,-84.665,d
+Lake Bloomington|IL,McLean,40.631,-88.919,l;IL,Peoria,40.663,-89.935,l
+Lake Bloomington Dam|IL,McLean,40.661,-88.936,d
+Lake Blue|FL,Polk,28.048,-81.774,l
+Lake Blue Bird|GA,Peach,32.490,-83.843,l
+Lake Blue Bird Dam|GA,Peach,32.490,-83.842,d
+Lake Blue Ridge Recreation Site|GA,Fannin,34.846,-84.210,
+Lake Blue Water|IN,Blackford,40.558,-85.262,l
+Lake Blueberry|FL,Charlotte,26.935,-82.258,l
+Lake Bluff Campground|NY,Wayne,43.258,-76.921,
+Lake Bluff City Hall|IL,Lake,42.279,-87.844,
+Lake Bluff Elementary School|IL,Lake,42.284,-87.857,s;WI,Milwaukee,43.096,-87.890,s
+Lake Bluff Fire Department|IL,Lake,42.279,-87.845,
+Lake Bluff Golf Course|IL,Lake,42.284,-87.863,
+Lake Bluff Middle School|IL,Lake,42.275,-87.844,s
+Lake Bluff Police Department|IL,Lake,42.278,-87.844,
+Lake Bluff Trail|TN,Pickett,36.552,-84.804,t
+Lake Blythe|KY,Christian,36.926,-87.501,l
+Lake Blytheburn|PA,Luzerne,41.130,-75.953,l
+Lake Blytheburn Dam|PA,Luzerne,41.130,-75.958,d
+Lake Bo-No-Del|MO,Jefferson,38.310,-90.572,l
+Lake Bo-No-Del Dam|MO,Jefferson,38.310,-90.572,d
+Lake Bob Sandlin|TX,Titus,33.067,-95.051,l
+Lake Bob Sandlin State Park|TX,Titus,33.062,-95.095,p
+Lake Bob Sandlin State Park Trail|TX,Titus,33.061,-95.094,t
+Lake Bobben|GA,Berrien,31.407,-83.354,l
+Lake Bobben Dam|GA,Berrien,31.407,-83.354,d
+Lake Bobbie|AR,Hot Spring,34.392,-93.171,l
+Lake Boca Raton|FL,Palm Beach,26.344,-80.074,l
+Lake Bodana Dam|IN,Morgan,39.605,-86.433,d
+Lake Bodona|IN,Morgan,39.606,-86.434,l
+Lake Boehm|SD,Hyde,44.243,-99.412,l
+Lake Boeuf|LA,Lafourche,29.787,-90.624,l
+Lake Boggy Bayou|AR,Chicot,33.480,-91.239,l
+Lake Bogue Homo|MS,Jones,31.712,-89.014,l
+Lake Bogue Homo Dam|MS,Jones,31.702,-89.020,d
+Lake Bolivar|MS,Bolivar,33.607,-91.072,l
+Lake Bomoseen|VT,Rutland,43.633,-73.222,l
+Lake Bomoseen Campground|VT,Rutland,43.687,-73.187,
+Lake Bomossen Dam|VT,Rutland,43.605,-73.233,d
+Lake Bonair|CT,Tolland,41.914,-72.426,l
+Lake Bonair Dam|CT,Tolland,41.915,-72.430,d
+Lake Bonanza|TX,Montgomery,30.327,-95.624,l
+Lake Bonanza Airport|TX,Montgomery,30.333,-95.612,a
+Lake Bonanza Dam|TX,Montgomery,30.327,-95.624,d
+Lake Bonaparte|NY,Lewis,44.152,-75.394,l
+Lake Bonaventure|VA,Russell,36.944,-82.203,l
+Lake Bonaventure Dam|VA,Russell,36.948,-82.196,d
+Lake Bonham|TX,Fannin,33.651,-96.152,l
+Lake Bonham Dam|TX,Fannin,33.652,-96.130,d
+Lake Bonham Park|TX,Fannin,33.640,-96.138,p
+Lake Bonham Recreation Area|TX,Fannin,33.644,-96.136,
+Lake Bonin|PA,Bradford,41.877,-76.272,l
+Lake Bonita|AZ,Maricopa,33.731,-112.375,l;FL,Palm Beach,26.637,-80.095,l;ND,Foster,47.332,-99.089,l;NY,Saratoga,43.207,-73.766,l
+Lake Bonnet|FL,Orange,28.538,-81.534,l;FL,Polk,28.048,-81.977,l
+Lake Bonneville|OR,Hood River,45.722,-121.528,l
+Lake Bonneville Monument|UT,Cache,41.749,-111.748,p
+Lake Bonnie|AL,DeKalb,34.217,-86.038,l;FL,Polk,27.912,-81.551,l;MD,Caroline,39.023,-75.776,l
+Lake Bonnie Dam|MD,Caroline,39.020,-75.776,d
+Lake Bonnie Webb|MS,Rankin,32.158,-90.166,l
+Lake Bonny|FL,Polk,28.033,-81.927,l
+Lake Boomerang|FL,Polk,28.119,-81.627,l
+Lake Boon|MA,Middlesex,42.396,-71.495,l
+Lake Bordeaux|CA,Lake,38.745,-122.538,l
+Lake Boreham|UT,Duchesne,40.180,-110.175,l
+Lake Boren|OK,Creek,35.862,-96.097,l;WA,King,47.533,-122.165,l
+Lake Boren Dam|OK,Creek,35.862,-96.097,d
+Lake Borgne|LA,St. Bernard,30.028,-89.618,b
+Lake Boudreaux|LA,Terrebonne,29.402,-90.658,l
+Lake Boulevard Plaza Shopping Center|CA,Shasta,40.609,-122.379,
+Lake Bounds|MS,Clarke,31.883,-88.892,l
+Lake Boutin|MO,Cape Girardeau,37.454,-89.487,l
+Lake Boutin Dam|MO,Cape Girardeau,37.452,-89.488,d
+Lake Bowdoin|MT,Phillips,48.404,-107.685,l
+Lake Bowen|SC,Spartanburg,35.108,-82.016,l
+Lake Bowen Baptist Church Cemetery|SC,Spartanburg,35.089,-82.075,g
+Lake Bowie|TX,Liberty,30.322,-94.827,l;TX,Matagorda,28.942,-95.739,l
+Lake Bowles|FL,Polk,28.166,-81.919,l
+Lake Bowling|AL,Montgomery,32.267,-86.411,l;FL,Sumter,28.586,-82.155,l
+Lake Boxley|KY,Christian,36.889,-87.430,l
+Lake Boyce|NY,Rockland,41.248,-74.004,l
+Lake Boyd Callan|TX,Bell,31.010,-97.507,l
+Lake Bracken|IL,Knox,40.862,-90.357,l
+Lake Bracken Country Club|IL,Knox,40.862,-90.353,
+Lake Bracken Dam|IL,Knox,40.858,-90.349,d
+Lake Bracy|FL,Lake,28.894,-81.676,l
+Lake Braddock|VA,Fairfax,38.801,-77.272,l
+Lake Braddock Secondary School|VA,Fairfax,38.803,-77.266,s
+Lake Bradford|FL,Leon,30.405,-84.340,l;VA,Virginia Beach (city),36.922,-76.149,l
+Lake Bradford Baptist Church|FL,Leon,30.363,-84.333,c
+Lake Bradley|WA,Pierce,47.161,-122.284,l
+Lake Bradleyton|AL,Crenshaw,31.929,-86.254,l
+Lake Bradshaw|AR,Nevada,33.473,-93.227,l
+Lake Bradshaw Dam|AR,Nevada,33.473,-93.225,d
+Lake Brady Park|TX,McCulloch,31.134,-99.374,p
+Lake Braemar|MI,Oakland,42.749,-83.595,l
+Lake Braewood|IL,Kane,42.153,-88.309,l
+Lake Branch Cemetery|IL,Clinton,38.626,-89.579,g
+Lake Branch School|IL,Clinton,38.627,-89.578,sx
+Lake Brandon Plaza Shopping Center|FL,Hillsborough,27.922,-82.325,
+Lake Brandon Village Shopping Center|FL,Hillsborough,27.922,-82.321,
+Lake Brandt|NC,Guilford,36.172,-79.863,l
+Lake Brandt Church|NC,Guilford,36.167,-79.826,c
+Lake Brandt Dam|NC,Guilford,36.173,-79.839,d
+Lake Brantley|FL,Seminole,28.691,-81.422,l;GA,Morgan,33.668,-83.602,l
+Lake Brantley Dam|GA,Morgan,33.665,-83.600,d
+Lake Brantley High School|FL,Seminole,28.682,-81.423,s
+Lake Bratcher|TX,Bell,31.051,-97.822,l
+Lake Bray|MA,Hampden,42.267,-72.617,l
+Lake Bray Dam|MA,Hampden,42.268,-72.615,d
+Lake Brazos|TX,McLennan,31.552,-97.095,l
+Lake Brazos Dam|TX,McLennan,31.552,-97.095,d
+Lake Breckinridge|KY,Breckinridge,37.601,-86.545,l
+Lake Breeze|LA,West Feliciana,30.859,-91.650,l
+Lake Breeze Church|OH,Lorain,41.472,-82.114,c
+Lake Breeze Ski Lodge|TX,Guadalupe,29.597,-98.045,
+Lake Breeze Wood|FL,Charlotte,26.933,-82.323,l
+Lake Brekken|ND,McLean,47.546,-100.895,l
+Lake Brelsford|TX,Eastland,32.418,-98.832,l
+Lake Brenda|OH,Butler,39.420,-84.422,l;TX,Wood,32.696,-95.479,l
+Lake Brenda Dam|TX,Wood,32.697,-95.475,d
+Lake Brennand Dam|CO,Gunnison,38.913,-107.004,d
+Lake Brentwood|FL,Highlands,27.622,-81.511,l
+Lake Briarwood|MO,Jefferson,38.158,-90.588,l
+Lake Briarwood Dam|MO,Jefferson,38.158,-90.585,d
+Lake Bricker|MI,Branch,41.795,-84.948,l
+Lake Bridge|LA,Terrebonne,29.665,-91.041,
+Lake Bridgeport|TX,Wise,33.160,-97.868,l
+Lake Bridgeport City Hall|TX,Wise,33.202,-97.828,
+Lake Bridgeport Volunteer Fire Department|TX,Wise,33.203,-97.828,
+Lake Bridgeport Youth Camp|TX,Wise,33.241,-97.836,
+Lake Brigham|WA,Chelan,47.670,-120.921,l
+Lake Bright|FL,Lake,28.686,-81.897,l
+Lake Brimhall|UT,Wasatch,40.600,-111.539,l
+Lake Britt|FL,Orange,28.368,-81.621,l
+Lake Brittany|AR,Benton,36.467,-94.201,l;WI,Waukesha,42.908,-88.075,l
+Lake Brittany Dam|AR,Benton,36.470,-94.202,d
+Lake Brittle|VA,Fauquier,38.752,-77.694,l
+Lake Brittle Dam|VA,Fauquier,38.749,-77.689,d
+Lake Britton|CA,Shasta,41.021,-121.633,l;MS,Washington,33.075,-91.103,l
+Lake Brollier|OH,Morrow,40.560,-82.789,l
+Lake Bronson|MN,Kittson,48.724,-96.594,l;WA,Snohomish,47.929,-121.791,l
+Lake Bronson Airport|MN,Kittson,48.740,-96.663,a
+Lake Bronson Fire Department|MN,Kittson,48.735,-96.662,
+Lake Bronson State Park|MN,Kittson,48.725,-96.603,p
+Lake Brooker|FL,Hillsborough,28.159,-82.477,l
+Lake Brooklyn|FL,Clay,29.800,-82.029,l
+Lake Brooks|FL,Polk,28.125,-81.644,l;GA,Rockdale,33.736,-83.960,l;NC,Rutherford,35.442,-82.004,l
+Lake Brooks Dam|GA,Rockdale,33.736,-83.956,d;NC,Guilford,36.233,-79.720,d
+Lake Brophy|MN,Douglas,45.906,-95.441,l
+Lake Brophy County Park|MN,Douglas,45.903,-95.450,p
+Lake Broward|FL,Putnam,29.513,-81.592,l
+Lake Brown|AR,Fulton,36.292,-91.678,l;AR,Grant,34.283,-92.396,l;FL,Polk,28.120,-81.650,l;SC,Barnwell,33.254,-81.367,l
+Lake Brown Dam|AR,Fulton,36.292,-91.678,d;AR,Grant,34.283,-92.395,d
+Lake Brownwood|TX,Brown,31.872,-99.022,l
+Lake Brownwood State Park|TX,Brown,31.856,-99.023,p
+Lake Brownwood State Park Trail|TX,Brown,31.857,-99.021,t
+Lake Brownwood Volunteer Fire Department|TX,Brown,31.832,-99.097,
+Lake Bruin|LA,Tensas,32.006,-91.221,l
+Lake Bruin State Park|LA,Tensas,31.960,-91.201,p
+Lake Brunswick|OH,Medina,41.235,-81.812,l
+Lake Brunswick Dam|OH,Medina,41.235,-81.812,d
+Lake Bryan|FL,Orange,28.368,-81.496,l;WA,Whitman,46.587,-118.026,l
+Lake Bryan Trail|TX,Brazos,30.710,-96.465,t
+Lake Bryant|FL,Marion,29.144,-81.860,l;WA,Lewis,46.482,-122.420,l
+Lake Bryant Work Center|FL,Marion,29.174,-81.868,
+Lake Bryson|TX,Jack,33.189,-98.405,l
+Lake Bryson Dam|TX,Jack,33.187,-98.405,d
+Lake Bubida|MO,Pettis,38.684,-93.167,l
+Lake Buchanan|FL,Orange,28.497,-81.406,l;TX,Llano,30.818,-98.423,l
+Lake Buck|KY,Madison,37.671,-84.249,l
+Lake Buckeye|FL,Polk,28.040,-81.706,l
+Lake Buckhorn|FL,Marion,29.097,-81.866,l;GA,Carroll,33.699,-85.007,l;OH,Holmes,40.470,-81.908,l
+Lake Buckhorn Dam|OH,Holmes,40.460,-81.910,d
+Lake Bucktail|PA,Cameron,41.577,-78.204,l
+Lake Buel|MA,Berkshire,42.169,-73.276,l
+Lake Buena Vista Stolport|FL,Orange,28.396,-81.566,ax
+Lake Buffalo|SD,Ziebach,44.620,-101.994,l;WV,Pocahontas,38.533,-79.793,l;WY,Johnson,44.526,-107.308,l
+Lake Buffalo Dam|WV,Pocahontas,38.533,-79.793,d
+Lake Buffum|FL,Polk,27.797,-81.663,l
+Lake Buffum Church|FL,Polk,27.774,-81.695,c
+Lake Buhlow|LA,Rapides,31.335,-92.445,l
+Lake Buis|NC,Brunswick,34.018,-78.048,l
+Lake Bulger Dam|TX,Taylor,32.162,-99.885,d
+Lake Bullhead|WI,Bayfield,46.484,-91.268,l
+Lake Bully Camp|LA,Lafourche,29.445,-90.405,l
+Lake Bulow Campbell|GA,Newton,33.464,-83.869,l
+Lake Bundy|FL,Lake,28.861,-81.594,l
+Lake Burbank|FL,Polk,28.045,-81.922,l
+Lake Burch|SD,Gregory,43.391,-99.486,l
+Lake Burgan|MN,Douglas,45.848,-95.344,l
+Lake Burgundy|CA,Lake,38.750,-122.525,l
+Lake Burke|SD,Gregory,43.178,-99.254,l
+Lake Burkett|FL,Orange,28.610,-81.268,l
+Lake Burlington|NC,Alamance,36.217,-79.432,l
+Lake Burlington Sediment Pool|NC,Alamance,36.223,-79.411,l
+Lake Burlington Sediment Pool Number One Dam|NC,Alamance,36.223,-79.411,d
+Lake Burlington Sediment Pool Number Two|NC,Alamance,36.232,-79.400,l
+Lake Burlington Sediment Pool Number Two Dam|NC,Alamance,36.232,-79.400,d
+Lake Burnita|WI,Marquette,43.964,-89.560,l
+Lake Burns|FL,Lake,28.917,-81.643,l
+Lake Burnt Mills|VA,Isle of Wight,36.842,-76.650,l;VA,Suffolk (city),36.840,-76.628,l
+Lake Burnt Mills Dam|VA,Suffolk (city),36.839,-76.629,d
+Lake Burton|GA,Rabun,34.834,-83.554,l
+Lake Burton Game Management Area|GA,Rabun,34.863,-83.617,px
+Lake Buteau|WI,Lincoln,45.439,-89.476,l
+Lake Buteo|MO,Johnson,38.748,-93.581,l
+Lake Buteo Dam|MO,Johnson,38.747,-93.582,d
+Lake Butler|FL,Orange,28.488,-81.551,l;FL,Polk,28.086,-81.634,l
+Lake Butler Airport|FL,Union,29.991,-82.362,ax
+Lake Butler Chain|FL,Volusia,28.875,-81.184,l
+Lake Butler Church of God|FL,Union,30.020,-82.343,c
+Lake Butler Elementary School|FL,Union,30.017,-82.348,s
+Lake Butler Hospital|FL,Union,30.023,-82.327,h
+Lake Butler Middle School|FL,Union,30.018,-82.339,s
+Lake Butler Volunteer Fire Department|FL,Union,30.020,-82.345,
+Lake Butler Wildlife Management Area|FL,Baker,30.177,-82.359,p
+Lake Butler Wildlife Management Area Raiford Tract|FL,Bradford,30.084,-82.166,p
+Lake Butner|NC,Granville,36.167,-78.773,l
+Lake Butner Water Supply Dam|NC,Granville,36.167,-78.773,d
+Lake Buttahatchee|AL,Marion,34.114,-87.700,l
+Lake Butte|OR,Grant,44.580,-118.916,m;WA,Ferry,48.815,-118.734,l;WY,Park,44.512,-110.263,m
+Lake Butte des Morts|WI,Winnebago,44.070,-88.639,l
+Lake Butterfield|NY,Saratoga,43.051,-74.092,l
+Lake Buynak|FL,Orange,28.502,-81.570,l
+Lake By-Heck|TX,Marion,32.756,-94.479,l
+Lake Byllesbay Campground|MN,Dakota,44.517,-92.947,
+Lake Byllesby|MN,Dakota,44.516,-92.975,l
+Lake Byllesby County Park|MN,Dakota,44.517,-92.947,p
+Lake Byram|AL,Shelby,33.280,-86.668,l
+Lake Byrd|FL,Highlands,27.622,-81.518,l
+Lake Byrne|WA,Snohomish,48.111,-121.216,l
+Lake Byron|FL,Volusia,29.043,-81.257,l;MN,Meeker,44.981,-94.286,l;SD,Beadle,44.567,-98.137,l
+Lake Byron School|SD,Beadle,44.606,-98.139,s
+Lakebay Marina|WA,Pierce,47.258,-122.756,
+Lakebay School|WA,Pierce,47.266,-122.765,s
+Lakebed Waterhole|OR,Harney,43.330,-119.423,l;OR,Malheur,43.254,-118.173,l

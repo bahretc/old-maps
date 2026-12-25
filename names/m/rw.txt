@@ -1,0 +1,36 @@
+R W Borders Dam|OK,Hughes,34.878,-96.382,d
+R W Borders Reservoir|OK,Hughes,34.878,-96.382,l
+R W Clark Elementary School|PA,Fayette,39.913,-79.703,s
+R W Cokers Pond|SC,Kershaw,34.162,-80.828,l
+R W Cokers Pond Dam D-2516|SC,Kershaw,34.162,-80.830,d
+R W Denman Lake|TX,Smith,32.304,-95.008,l
+R W Denman Lake Dam|TX,Smith,32.303,-95.005,d
+R W Gregory Development Park|LA,Ouachita,32.491,-92.039,
+R W Lindsey School|GA,Houston,32.639,-83.616,s
+R W Miller Pond Dam D-3326|SC,Spartanburg,35.088,-82.053,d
+R W Reeves Prospect|AR,Independence,35.873,-91.780,n
+R W Stribling Lake Dam|MS,Madison,32.500,-90.200,d
+R Wahus Ranch|ND,McKenzie,47.971,-103.083,
+R Watson Pond Dam D-3129|SC,Anderson,34.355,-82.592,d
+R Wickham Number 1 Dam|OK,Roger Mills,35.767,-99.639,d
+R Wickham Number 1 Reservoir|OK,Roger Mills,35.767,-99.639,l
+R Wickham Number 2 Dam|OK,Roger Mills,35.748,-98.644,d
+R Wickham Number 2 Reservoir|OK,Roger Mills,35.748,-98.644,l
+R Wickham Number 3 Dam|OK,Roger Mills,35.743,-99.537,d
+R Wickham Number 3 Reservoir|OK,Roger Mills,35.743,-99.537,l
+R Wickham Number 4 Dam|OK,Roger Mills,36.765,-99.635,d
+R Wickham Number 4 Reservoir|OK,Roger Mills,36.765,-99.635,l
+R Wickham Number 5 Dam|OK,Roger Mills,35.722,-99.665,d
+R Wickham Number 5 Reservoir|OK,Roger Mills,35.722,-99.665,l
+R Wilbur Brown House|TX,Tom Green,31.460,-100.453,
+R Willey|MT,Beaverhead,45.537,-113.528,
+R Wills Dam|MT,Missoula,46.900,-113.618,d
+R Wobig Ranch|NE,Cherry,42.838,-101.262,
+R Wolf Ranch|ND,McKenzie,47.784,-103.734,
+R Wolff Dam|SD,Perkins,45.517,-101.109,d
+R Wray|TX,La Salle,28.294,-99.346,
+RW Taylor|TX,Dimmit,28.459,-99.781,
+RWB Applied Technology Laboratory|MD,Baltimore,39.250,-76.715,
+RWJ Airpark|TX,Chambers,29.761,-94.838,a
+RWPZ Number 25 Windmill|NM,Cibola,34.949,-108.604,
+RWR Landing Strip|KS,Wichita,38.631,-101.192,ax

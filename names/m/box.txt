@@ -1,0 +1,217 @@
+Box|OR,Benton,44.287,-123.723,x
+Box 21 Rescue Squad|OH,Montgomery,39.777,-84.196,
+Box Bar Campground|AZ,Maricopa,33.745,-111.661,
+Box Bar Place|NM,Catron,34.424,-107.791,
+Box Bar Ranch|AZ,Maricopa,33.740,-111.660,
+Box Bay|WY,Sublette,42.970,-109.793,b
+Box Bridge|MS,Alcorn,34.888,-88.795,rx
+Box Butte|NE,Box Butte,42.289,-102.759,m;NE,Sheridan,42.459,-102.622,m;OR,Deschutes,43.640,-121.187,m;SD,Jackson,43.596,-101.244,m
+Box Butte County Courthouse|NE,Box Butte,42.100,-102.870,
+Box Butte County Fairgrounds|NE,Box Butte,42.324,-103.080,
+Box Butte County Historical Marker|NE,Box Butte,42.326,-102.875,p
+Box Butte County Sheriff|NE,Box Butte,42.100,-102.870,
+Box Butte Dam|NE,Dawes,42.454,-103.078,d;NE,Dawes,42.458,-103.067,d
+Box Butte General Hospital|NE,Box Butte,42.117,-102.870,h
+Box Butte Medical Center|NE,Box Butte,42.117,-102.869,h
+Box Butte Reservoir|NE,Dawes,42.454,-103.078,d;NE,Dawes,42.459,-103.103,l
+Box Butte Reservoir Camping Area|NE,Dawes,42.462,-103.074,
+Box Butte Reservoir State Recreation Area|NE,Dawes,42.462,-103.074,p
+Box C Reservoir|WY,Natrona,42.992,-106.679,l
+Box Camp|CA,Siskiyou,41.355,-123.247,;CA,Siskiyou,41.605,-123.158,
+Box Camp Mountain|CA,Siskiyou,41.598,-123.180,m
+Box Canyon Dam|CA,Siskiyou,41.279,-122.329,d;CO,Morgan,40.393,-103.824,d;NM,Doña Ana,32.334,-106.909,d;OR,Jefferson,44.623,-121.426,d;WA,Pend Oreille,48.780,-117.413,d
+Box Canyon Dam Viewpoint|WA,Pend Oreille,48.780,-117.410,
+Box Canyon Deposit|NM,Socorro,34.154,-106.987,n
+Box Canyon Fire Station|CA,Ventura,34.248,-118.650,
+Box Canyon Guard Station|MT,Park,45.274,-110.249,
+Box Canyon Historic Site|NM,Hidalgo,31.949,-108.807,
+Box Canyon Horse Camp|OR,Lane,43.905,-122.082,
+Box Canyon Lake|CO,Eagle,39.832,-106.539,l;WA,Kittitas,47.413,-121.325,l
+Box Canyon Pass|WY,Lincoln,42.675,-110.617,w
+Box Canyon Picnic Area|WA,Lewis,46.760,-121.639,
+Box Canyon Placer|NV,Lander,40.518,-117.116,n
+Box Canyon Quarry|CO,Fremont,38.469,-105.929,n
+Box Canyon Ranch|NM,Eddy,32.551,-104.686,
+Box Canyon Reservoir|CO,Montezuma,37.458,-108.184,l;NV,Elko,41.125,-116.844,l;OR,Harney,42.175,-118.867,l;OR,Jefferson,44.623,-121.427,l;OR,Malheur,43.018,-117.237,l;OR,Malheur,43.637,-117.661,l;WA,Pend Oreille,48.780,-117.412,l
+Box Canyon Tank|AZ,Mohave,35.571,-113.504,l;AZ,Yavapai,34.303,-112.680,l;NM,Catron,34.066,-108.340,l;NM,Guadalupe,35.136,-104.677,l
+Box Canyon Tank Number Two|AZ,Mohave,35.570,-113.510,l
+Box Canyon Windmill|AZ,Yavapai,34.290,-112.691,;NM,Hidalgo,32.583,-108.863,m;TX,Reeves,30.862,-103.636,
+Box Car Center|TX,Limestone,31.606,-96.435,
+Box Car Mountain|ID,Idaho,45.926,-114.968,m
+Box Cattle Company|NM,Colfax,36.727,-104.367,
+Box Cemetery|AL,Fayette,33.881,-87.706,g;AL,St. Clair,33.742,-86.173,g;OK,Cleveland,34.971,-97.142,g;OK,Love,33.935,-97.317,g;OK,Sequoyah,35.585,-94.978,g;TN,Decatur,35.707,-88.173,g;TN,Humphreys,36.048,-87.921,g;TN,Humphreys,36.129,-87.908,g;TX,Cherokee,31.679,-95.218,g;TX,Houston,31.274,-95.423,g
+Box Chapel Methodist Church|MS,Alcorn,34.945,-88.469,c
+Box Church|TX,Limestone,31.468,-96.487,
+Box Cove|NV,Clark,35.499,-114.684,b
+Box Creek Ranch|WY,Converse,43.047,-105.420,
+Box Creek School|TX,Anderson,31.538,-95.684,s
+Box D Ranch|OR,Jackson,42.092,-122.369,
+Box Elder|AR,Mississippi,35.997,-90.159,;MT,Hill,48.318,-110.015,
+Box Elder Area Mine|WY,Albany,42.598,-105.389,n
+Box Elder Campground|UT,Box Elder,41.492,-111.944,;UT,Box Elder,41.494,-111.952,
+Box Elder Canyon State Wildlife Management Area|NE,Lincoln,41.029,-100.570,p
+Box Elder Cemetery|AR,Mississippi,35.993,-90.143,g;NE,Custer,41.124,-99.492,g;NE,Red Willow,40.308,-100.576,g
+Box Elder City Hall|SD,Pennington,44.133,-103.065,
+Box Elder County Sheriff's Office|UT,Box Elder,41.509,-112.035,
+Box Elder Creek Bay|MT,Garfield,47.779,-106.354,b
+Box Elder Creek Bridge|MT,Petroleum,47.070,-108.284,r
+Box Elder Creek Dam|MT,Sheridan,48.772,-104.552,d
+Box Elder Creek Dam 5-A|NE,Buffalo,40.832,-98.829,d
+Box Elder Creek Reservoir 5-A|NE,Buffalo,40.833,-98.831,l
+Box Elder Forks Campground|SD,Lawrence,44.198,-103.535,
+Box Elder Guard Station|UT,Salt Lake,40.698,-111.741,
+Box Elder Middle School|UT,Box Elder,41.510,-112.009,s
+Box Elder Number 1 Dam|CO,Larimer,40.788,-105.058,d
+Box Elder Number 2 Dam|MT,Dawson,47.140,-104.486,d
+Box Elder Number 3 Dam|CO,Larimer,40.727,-105.036,d
+Box Elder Number 5 Dam|CO,Larimer,40.783,-105.049,d
+Box Elder Pass|UT,Tooele,40.452,-112.587,w
+Box Elder Peak|UT,Box Elder,41.636,-112.013,m;UT,Utah,40.490,-111.696,m
+Box Elder Picnic Grounds|UT,Box Elder,41.491,-111.952,
+Box Elder Police Department|SD,Pennington,44.133,-103.064,
+Box Elder Reservoir|CO,Moffat,40.234,-108.602,l
+Box Elder Reservoir Number 2|CO,Moffat,40.235,-108.630,l
+Box Elder Reservoir Number 3|CO,Moffat,40.236,-108.659,l
+Box Elder Reservoir Number 4|CO,Moffat,40.240,-108.673,l
+Box Elder Reservoir Number 5|CO,Larimer,40.784,-105.050,l
+Box Elder Rural Fire District|MT,Hill,48.318,-110.015,
+Box Elder School|AR,Mississippi,35.981,-90.152,s;CO,Adams,39.856,-104.630,sx;IA,Lucas,41.051,-93.542,s;MT,Cascade,47.458,-111.089,sx;MT,Dawson,47.136,-104.307,sx;MT,Dawson,47.232,-104.507,sx;MT,Fergus,47.334,-108.738,sx;MT,Fergus,47.363,-109.470,sx;MT,Hill,48.317,-110.010,s;MT,Petroleum,46.946,-108.181,sx;MT,Petroleum,47.157,-108.434,sx;MT,Phillips,47.885,-107.684,sx;MT,Roosevelt,48.368,-105.441,sx;NE,Custer,41.306,-99.338,sx;WY,Converse,42.598,-105.889,s
+Box Elder Volunteer Fire Department|SD,Pennington,44.115,-103.078,
+Box Family Cemetery|TX,Houston,31.393,-95.423,g
+Box Grave|IA,Lee,40.656,-91.321,g
+Box Groves Cemetery|IA,Lee,40.642,-91.306,g
+Box Hall Plantation|GA,Thomas,30.829,-84.014,
+Box Hill|CT,Tolland,41.803,-72.455,m
+Box Hill Church|AL,Monroe,31.812,-87.049,cx
+Box Hill Square Shopping Center|MD,Harford,39.479,-76.309,
+Box Huckleberry Natural Area|PA,Perry,40.406,-77.174,p
+Box I Number 1 Dam|CO,Larimer,40.795,-105.064,d
+Box I Reservoir Number 1|CO,Larimer,40.795,-105.066,l
+Box K Dam|AZ,Coconino,35.907,-112.449,d
+Box K Ranch|AZ,Coconino,35.905,-112.446,;WY,Teton,43.854,-110.425,
+Box K Tank|AZ,Coconino,35.983,-112.453,l
+Box Lake|AR,Lee,34.644,-90.617,l;CA,Inyo,37.415,-118.754,l;CA,Shasta,40.721,-121.572,l;CO,Boulder,40.213,-105.649,l;ID,Valley,45.019,-115.981,l;NE,Arthur,41.672,-101.451,l;NE,Morrill,41.818,-102.867,l;NM,Lincoln,33.814,-105.439,l;OR,Columbia,45.959,-122.834,l;TX,Collin,33.155,-96.794,l;UT,Utah,39.936,-111.644,l;WI,Oneida,45.711,-89.389,l;WY,Teton,43.429,-110.484,l
+Box Lake Dam|ID,Valley,45.025,-115.983,d;TX,Collin,33.155,-96.794,d
+Box Lake Ranch|NE,Arthur,41.675,-101.468,
+Box Lake Trail|ID,Valley,45.013,-115.982,t
+Box Landing|GA,Charlton,31.030,-81.907,
+Box M Ranch|NM,Hidalgo,32.421,-108.826,
+Box Mountain|WA,Snohomish,48.225,-121.225,m
+Box Mountain Lakes|WA,Snohomish,48.224,-121.216,l
+Box Mountain Quarry|CT,Tolland,41.809,-72.459,n
+Box O Hills|AZ,Pinal,32.942,-111.127,m
+Box O Ranch|AZ,Pinal,32.948,-111.108,;OR,Jackson,42.055,-122.357,
+Box Office Dam|MT,Hill,48.487,-109.489,d
+Box Point|FL,Lee,26.490,-81.881,;GA,Long,31.566,-81.697,;NC,Pamlico,35.178,-76.644,
+Box Pond|MA,Norfolk,42.093,-71.493,l;RI,Providence,41.850,-71.424,lx
+Box Pond Dam|MA,Norfolk,42.102,-71.486,d
+Box Quarry|AL,Houston,31.261,-85.619,n
+Box R Farms|WA,Snohomish,47.877,-121.943,
+Box R Ranch|FL,Franklin,29.763,-85.088,
+Box Ranch|CO,Las Animas,37.248,-103.801,;NM,San Miguel,35.615,-105.298,
+Box Reservoir|UT,Uintah,40.551,-109.280,l
+Box S Ranch|CA,San Bernardino,34.444,-116.950,
+Box School|MO,Benton,38.188,-93.338,sx
+Box Shack Well|NM,Eddy,32.458,-104.801,
+Box Shopping Center|OK,Cherokee,35.915,-94.967,
+Box Spring|WA,Lincoln,47.370,-117.897,l
+Box Spring Loop|CA,Colusa,39.350,-122.722,t
+Box Spring Mountain|OK,Pushmataha,34.424,-95.530,m
+Box Spring Reservoir|OR,Harney,43.574,-119.333,l;OR,Malheur,43.540,-117.976,l;WY,Sweetwater,41.183,-109.969,l
+Box Spring School|GA,Talbot,32.582,-84.549,s
+Box Springs|CA,Riverside,33.933,-117.290,
+Box Springs 1003-007 Dam|CA,Riverside,33.958,-117.327,d
+Box Springs Butte|OR,Jefferson,44.637,-120.522,m
+Box Springs Cemetery|OK,Choctaw,34.062,-95.327,g
+Box Springs Church|GA,Talbot,32.551,-84.654,c;OK,Choctaw,34.062,-95.326,c
+Box Springs Dam|OR,Malheur,43.541,-117.976,d
+Box Springs Elementary School|CA,Riverside,33.947,-117.276,s
+Box Springs Lookout|CA,Riverside,33.962,-117.280,
+Box Springs Methodist Church|GA,Talbot,32.533,-84.659,c
+Box Springs Mountain|OK,Pushmataha,34.431,-95.674,m
+Box Springs Mountain Regional Park|CA,Riverside,33.965,-117.272,p
+Box Springs Number 1 Dam|CO,Crowley,38.428,-103.706,d
+Box Springs Number 2 Dam|CO,Crowley,38.420,-103.706,d
+Box Springs Number 3 Dam|CO,Crowley,38.415,-103.711,d
+Box Springs Number 4 Dam|CO,Crowley,38.408,-103.707,d
+Box Springs Number 5 Dam|CO,Crowley,38.382,-103.714,d
+Box Springs Reservoir Number 1|CO,Crowley,38.428,-103.703,l
+Box Springs Reservoir Number 2|CO,Crowley,38.422,-103.703,l
+Box Springs Reservoir Number 3|CO,Crowley,38.415,-103.708,l
+Box Springs Reservoir Number 4|CO,Crowley,38.406,-103.704,l
+Box Springs Reservoir Number 5|CO,Crowley,38.381,-103.712,l
+Box Springs School|AR,Yell,35.160,-93.384,sx
+Box Store|SC,Allendale,32.898,-81.411,x
+Box T Ranch|NE,Cherry,42.258,-100.688,
+Box T Tank|AZ,Yavapai,34.488,-111.898,l
+Box Tank|AZ,Gila,33.746,-110.183,l;AZ,Yavapai,34.870,-111.908,l;NM,Catron,33.239,-108.916,l;NM,Catron,33.257,-108.917,l;NM,De Baca,34.062,-104.508,l;NM,Otero,32.216,-104.922,l;NM,Rio Arriba,36.989,-107.320,l
+Box Town School|TN,Shelby,35.044,-90.124,sx
+Box Trap Tank|AZ,Gila,34.291,-111.241,l
+Box Windmill|TX,Jeff Davis,30.559,-104.210,
+Box X Cemetery|OK,Pontotoc,34.856,-96.807,g
+Box X Mine|MT,Beaverhead,45.150,-112.959,n
+Box Y Ranch|WY,Lincoln,42.922,-110.720,
+Box-Death Hollow Wilderness|UT,Garfield,37.904,-111.597,
+Boxam Cove|ME,Hancock,44.101,-68.510,b
+Boxberry School|ME,Oxford,44.190,-70.538,s
+Boxborough Fire Department|MA,Middlesex,42.481,-71.507,
+Boxborough Police Department|MA,Middlesex,42.481,-71.507,
+Boxcar|AZ,La Paz,33.691,-114.077,m
+Boxcar Camp|NM,Santa Fe,35.363,-106.228,
+Boxcar Cove|NV,Clark,36.124,-114.782,b
+Boxcar Hill|AZ,Coconino,35.254,-112.104,m
+Boxcar Windmill|NM,San Miguel,35.333,-103.974,;TX,King,33.746,-100.435,;TX,Midland,31.794,-102.155,;TX,Motley,34.042,-100.702,
+Boxdorfer School|MO,Perry,37.770,-89.800,s
+Boxelder Camp|SD,Lawrence,44.209,-103.550,
+Boxelder Cemetery|MT,Roosevelt,48.142,-105.261,g
+Boxelder Church|AR,Mississippi,35.993,-90.143,cx
+Boxelder Civilian Conservation Center|SD,Lawrence,44.210,-103.552,
+Boxelder Lake|MT,Sheridan,48.790,-104.551,l
+Boxelder Line School|WI,Fond du Lac,43.851,-88.623,s
+Boxelder Reservoir Number 1|CO,Larimer,40.789,-105.057,l
+Boxelder Reservoir Number Three|CO,Larimer,40.728,-105.035,l
+Boxelder Reservoir Number Two|CO,Larimer,40.783,-105.057,l
+Boxelder School|CO,Larimer,40.581,-104.982,s;IA,Mills,41.146,-95.523,s;IL,Cass,40.040,-90.233,sx;IL,Cook,42.017,-87.990,sx;MT,Carter,45.312,-104.814,sx;SD,Lawrence,44.224,-103.707,s;VA,Suffolk (city),36.657,-76.728,sx;WY,Converse,42.861,-105.872,s
+Boxelder Volunteer Fire Department|TX,Red River,33.481,-94.882,
+Boxell Lake|MN,Cass,47.003,-94.227,l
+Boxer Island|ME,Androscoggin,44.117,-70.214,i
+Boxer Mine|CO,Clear Creek,39.714,-105.642,n
+Boxes Cove Church|AL,Jackson,34.737,-86.122,c
+Boxes Cove School|AL,Jackson,34.736,-86.122,sx
+Boxes Creek School|AL,Fayette,33.840,-87.704,sx
+Boxes Point|MD,Kent,39.051,-76.212,
+Boxes Point Trail|MD,Kent,39.049,-76.212,t
+Boxford Fire Department East Station|MA,Essex,42.662,-70.999,
+Boxford Fire Department West Station|MA,Essex,42.711,-71.063,
+Boxford Police Department|MA,Essex,42.693,-71.014,
+Boxford State Forest|MA,Essex,42.644,-71.021,o
+Boxford Station|MA,Essex,42.675,-70.979,x
+Boxford Village Historic District|MA,Essex,42.664,-70.998,p
+Boxford Wildlife Sanctuary|MA,Essex,42.645,-71.004,p
+Boxholm|IA,Boone,42.178,-94.106,x
+Boxholm Fire Department|IA,Boone,42.176,-94.105,
+Boxholm Town Hall|IA,Boone,42.176,-94.106,
+Boxiron Pond|MD,Worcester,38.115,-75.345,lx
+Boxley Cemetery|TN,Williamson,35.914,-86.950,g
+Boxley Park|OH,Cuyahoga,41.515,-81.530,p
+Boxley Point|VA,Louisa,38.093,-77.826,
+Boxley Valley School|TN,Williamson,35.908,-86.939,s
+Boxs Cemetery|MS,Tippah,34.663,-88.796,g
+Boxs Mill|TN,Humphreys,36.166,-87.904,x
+Boxtown School|IL,Monroe,38.111,-90.168,sx
+Boxville Cemetery|KY,Union,37.628,-87.839,g
+Boxwell Reservation|TN,Wilson,36.314,-86.469,p
+Boxwood|NC,Stokes,36.403,-80.140,;VA,Albemarle,38.054,-78.536,
+Boxwood Alumnae House|VA,Amherst,37.557,-79.082,
+Boxwood Cemetery|NY,Orleans,43.233,-78.396,g
+Boxwood Church|NC,Davie,35.800,-80.506,c
+Boxwood Church of Christ|LA,Beauregard,30.631,-93.607,c
+Boxwood Farm|NJ,Monmouth,40.164,-74.076,x
+Boxwood Hall|NJ,Union,40.664,-74.210,
+Boxwood House|PA,Berks,40.510,-75.784,
+Boxwood Hunt Club Dam|VA,Henry,36.625,-79.745,d
+Boxwood Hunt Club Lake|VA,Henry,36.625,-79.745,l
+Boxwood Industrial Park|DE,New Castle,39.725,-75.578,
+Boxwood Lawn|VA,Albemarle,37.977,-78.707,
+Boxwood Wildlife Sanctuary|MA,Essex,42.644,-71.004,p
+Boxx Berry Farm|WA,Whatcom,48.867,-122.543,

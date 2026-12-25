@@ -1,0 +1,675 @@
+Homan|IA,Tama,42.062,-92.562,
+Homan Airport|PA,Centre,40.718,-77.963,a
+Homan Cemetery|IA,Adams,41.108,-94.709,g
+Homan Dairy|OH,Auglaize,40.523,-84.310,
+Homan Elementary School|CA,Fresno,36.775,-119.830,s;IN,Lake,41.493,-87.446,s
+Homan Falls|IL,Adams,39.998,-91.405,f
+Homan Farm Cemetery|IA,Jackson,42.144,-90.447,g
+Homan Field|MO,Pettis,38.664,-93.332,a
+Homan Hall|CA,Fresno,36.809,-119.752,
+Homan Junior High School|OK,McIntosh,35.283,-95.583,s
+Homan Lake|MI,Iron,46.125,-88.831,l
+Homan Park|OH,Warren,39.574,-84.332,p
+Homan School|FL,Clay,30.189,-81.717,s;PA,Crawford,41.790,-80.130,s
+Homan Station|IL,Adams,39.995,-91.410,x
+Homan Swine Farm|OH,Auglaize,40.436,-84.436,
+Homansville Pass|UT,Utah,39.986,-112.083,w
+Homansville Shaft|UT,Utah,39.976,-112.079,n
+Homberg Building|MA,Middlesex,42.360,-71.093,
+Homberg Point|MI,Chippewa,46.023,-83.831,
+Hombre Railroad Station|KY,Perry,37.172,-83.092,x
+Home|CO,Larimer,40.696,-105.692,;OR,Baker,44.527,-117.174,;SD,Turner,43.432,-96.993,x
+Home Acres First Church of God|OH,Lucas,41.694,-83.596,c
+Home Acres Park|MI,Kent,42.883,-85.661,p
+Home Acres Reformed Church|MI,Kent,42.885,-85.664,c
+Home Acres Sky Ranch Airport|MI,Missaukee,44.322,-85.175,a
+Home Again Farm|NY,Jefferson,44.204,-75.767,
+Home Again Ski Trail|MT,Flathead,48.485,-114.354,t
+Home Aid Cemetery|AL,Dallas,32.491,-86.902,g
+Home Atherton Rural Fire Department|MT,Silver Bow,45.976,-112.493,
+Home Avenue First Church of God|OH,Montgomery,39.751,-84.212,c
+Home Away From Home Academy School|NJ,Monmouth,40.393,-74.222,s
+Home Away From Home Child Care Center|TX,Bexar,29.393,-98.646,
+Home Away From Home Child Development Center|DC,District of Columbia,38.913,-77.017,
+Home Baptist Church|TN,Madison,35.608,-88.811,c
+Home Base Airport|PA,Washington,40.100,-80.066,ax
+Home Basin|TN,Obion,36.418,-89.327,l
+Home Bay|CA,Marin,38.064,-122.923,b
+Home Benevolent School|AL,Lee,32.622,-85.362,sx
+Home Branch Cemetery|SC,Clarendon,33.744,-80.317,g
+Home Branch Church|SC,Clarendon,33.744,-80.318,c
+Home Branch School|KY,Floyd,37.661,-82.650,sx;SC,Clarendon,33.757,-80.311,sx
+Home Building Institute|IL,Cook,41.775,-87.761,s
+Home Camp|NV,Washoe,41.360,-119.836,
+Home Canyon Campground|ID,Bear Lake,42.337,-111.223,
+Home Cemetery|GA,Pickens,34.528,-84.619,g;IL,Adams,40.015,-91.259,g;IL,St. Clair,38.515,-89.819,gx;KS,Marshall,39.835,-96.540,g;KS,Pottawatomie,39.505,-96.222,g;ME,York,43.363,-70.491,g;MI,Montcalm,43.419,-85.024,g;MN,Brown,44.305,-94.712,g;MO,Atchison,40.433,-95.384,g;MO,Perry,37.733,-89.868,g;NC,Sampson,35.012,-78.636,g;NE,Harlan,40.002,-99.581,g;WI,Monroe,43.735,-90.670,g
+Home Center|FL,Broward,26.106,-80.251,
+Home Center Mall Shopping Center|OH,Hamilton,39.288,-84.430,
+Home Center Shopping Center|OH,Montgomery,39.627,-84.175,
+Home Chapel|IN,Jefferson,38.769,-85.229,c
+Home Choice Academy|WA,Clark,45.641,-122.533,s
+Home Church|NC,Wilkes,36.226,-81.173,c
+Home Churches International|CA,Riverside,34.012,-117.486,c
+Home City Cemetery|KS,Marshall,39.853,-96.521,g
+Home City Sewer District Number 1|KS,Marshall,39.843,-96.512,
+Home Club Plaza Shopping Center|CA,Ventura,34.271,-118.778,
+Home Corral|NV,Churchill,39.361,-118.725,
+Home Creek Butte|MT,Powder River,45.602,-105.937,m;OR,Harney,42.556,-118.883,m
+Home Creek Ranch|OR,Harney,42.552,-118.946,
+Home Creek School|MT,Powder River,45.564,-106.005,sx;VA,Buchanan,37.354,-82.140,s;VA,Buchanan,37.362,-82.089,sx
+Home Creek Tank|AZ,Apache,33.795,-109.387,l
+Home Dam|WY,Albany,41.898,-105.781,d
+Home Depot Plaza|FL,Pinellas,27.790,-82.681,
+Home Depot Shopping Center|CA,Los Angeles,33.919,-118.009,
+Home Economics Building|NC,Pitt,35.606,-77.361,;NE,Lancaster,40.830,-96.669,;NM,Roosevelt,34.177,-103.347,
+Home Elementary School|IL,Cook,41.811,-87.798,s
+Home Elevator Company Elevator|IA,Sac,42.271,-95.093,
+Home Extension Mine|CO,Lake,39.249,-106.289,n
+Home Ferry School|TN,Shelby,35.325,-89.697,sx
+Home Free Academy|NY,Oneida,43.227,-75.455,s
+Home Free Airport|IL,Lee,41.803,-89.022,ax
+Home Garden Baptist Church|FL,Duval,30.391,-81.749,c
+Home Garden School|NV,Washoe,39.471,-119.774,sx
+Home Gardens Academy|CA,Riverside,33.877,-117.520,s
+Home Gardens Assembly of God Church|CA,Riverside,33.878,-117.520,cx
+Home Gardens Baptist Church|TX,Dallas,32.723,-96.712,c
+Home Gardens Church|TX,Dallas,32.723,-96.712,c
+Home Gardens Church of Christ|CA,Riverside,33.875,-117.524,c;OK,Tulsa,36.098,-95.994,c
+Home Guard Station|WA,Skamania,45.883,-121.993,
+Home Gulch Campground|MT,Lewis and Clark,47.615,-112.726,
+Home Harbor|ME,Knox,43.984,-69.074,b
+Home Hill|CA,Napa,38.240,-122.297,m;NH,Sullivan,43.559,-72.355,m;NY,Hamilton,43.995,-74.781,m
+Home Holding Cemetery|KS,Miami,38.651,-94.883,g
+Home Hospital|IN,Tippecanoe,40.418,-86.869,hx
+Home Hospital School|WA,King,47.268,-122.311,s
+Home Infirmary|TN,Montgomery,36.519,-87.363,hx
+Home Lake|CO,Lake,39.318,-106.349,l;IA,Decatur,40.630,-93.948,l;ID,Boise,43.869,-116.249,l;IL,Tazewell,40.585,-89.594,l;MN,Norman,47.205,-96.209,l;MN,St. Louis,48.116,-91.875,l;NE,Cherry,42.302,-102.038,l;NE,Garden,41.962,-102.661,l;SC,Clarendon,33.723,-80.043,l;SC,Marion,34.120,-79.237,l;WA,Jefferson,47.772,-123.164,l;WA,Skamania,45.717,-121.741,l
+Home Lake Dam|IL,Tazewell,40.587,-89.595,d
+Home Lake State Wildlife Management Area|MN,Norman,47.205,-96.212,p
+Home Landing|LA,Caldwell,32.074,-92.055,
+Home Landing Strip|NE,Hitchcock,40.119,-100.797,ax
+Home Links Golf Club|OH,Cuyahoga,41.394,-81.915,
+Home Meadows|MA,Plymouth,42.239,-70.879,q
+Home Mission Baptist Church|LA,Orleans,29.955,-90.101,c
+Home Mission Cemetery|AL,Sumter,32.500,-88.311,g
+Home Mission Holiness Church|TN,Davidson,36.172,-86.737,c
+Home Mission Pentecostal Tabernacle Church|IL,Cook,41.678,-87.634,c
+Home Mission Tabernacle|VA,Frederick,39.246,-78.202,c
+Home Missionary Baptist Church|MI,Genesee,43.133,-83.695,c
+Home Missionary Church|MD,Queen Anne's,39.227,-75.928,c
+Home Missionary Holiness Church|OH,Marion,40.594,-83.149,c
+Home Near School|AR,Columbia,33.264,-93.305,sx
+Home Oaks Cemetery|IL,Lake,42.443,-88.062,g
+Home Of Thomas Clay Historical Marker|KY,Daviess,37.820,-87.005,p
+Home Park|IN,Grant,40.536,-85.648,p;MS,Yazoo,32.940,-90.417,
+Home Park Cemetery|WI,Chippewa,44.935,-91.359,g
+Home Park Landing|MS,Yazoo,32.920,-90.423,
+Home Park Ranch|MT,Madison,45.080,-112.047,
+Home Park School|GA,Fulton,33.781,-84.397,s;MT,Madison,45.095,-112.087,sx
+Home Pasture Tank|TX,Pecos,30.532,-102.948,l
+Home Pasture Windmill|TX,Ector,31.741,-102.397,
+Home Place Church|AL,Blount,33.959,-86.431,c;IN,Hamilton,39.947,-86.144,c
+Home Place Dairy|VA,Rockingham,38.457,-78.998,
+Home Place Plantation|LA,Concordia,31.283,-91.564,;LA,St. James,29.984,-90.801,x
+Home Placers Mine|WY,Albany,41.201,-106.253,n
+Home Plantation|LA,West Baton Rouge,30.386,-91.246,
+Home Point|FL,Brevard,28.461,-80.601,;OR,Douglas,43.778,-124.126,
+Home Pond|IA,Decatur,40.626,-93.952,l;NY,Hamilton,43.746,-74.582,l;NY,Suffolk,41.094,-72.118,l
+Home Port Learning Center|WA,Whatcom,48.754,-122.485,s
+Home Ranch|CA,Lassen,40.280,-120.910,;CA,Marin,38.072,-122.907,;CA,San Diego,33.310,-117.342,;MT,Deer Lodge,45.945,-113.090,;MT,Madison,45.591,-111.378,;MT,Pondera,48.258,-112.373,;NM,Luna,32.015,-108.148,;NV,Clark,36.712,-114.711,;NV,Humboldt,41.337,-117.517,;NV,Humboldt,41.661,-117.877,;NV,Lander,40.471,-116.960,;NV,White Pine,39.410,-114.503,;UT,Rich,41.414,-111.223,
+Home Ranch Dam|CA,Marin,38.075,-122.904,d
+Home Ranch Tank|AZ,Graham,32.657,-110.275,l
+Home Reservoir|WY,Albany,41.898,-105.781,l
+Home Run Mine|NV,Lincoln,38.071,-114.621,n
+Home Run Ski Trail|MI,Emmet,45.462,-84.906,t
+Home School|CA,Los Angeles,34.153,-118.262,s;CA,San Luis Obispo,35.601,-121.108,sx;IL,Tazewell,40.371,-89.586,sx;MI,Calhoun,42.100,-85.197,s;SD,Turner,43.481,-96.963,s
+Home School Resource Center|WA,King,47.695,-122.341,s
+Home Stake Mine|MT,Powell,46.459,-112.308,n
+Home Station|NV,Churchill,39.808,-118.244,x
+Home Station Gap|NV,Lander,40.065,-117.454,w
+Home Station Ranch|NV,Pershing,40.139,-117.522,
+Home Street Middle School|CA,Inyo,37.363,-118.403,s
+Home Street Presbyterian Church|NY,Bronx,40.829,-73.889,c
+Home Sweet Home Cemetery|TN,Lawrence,35.053,-87.364,g
+Home Sweet Home Church|OK,Garvin,34.585,-97.334,c
+Home Sweet Home Mine|CO,Boulder,40.050,-105.367,n
+Home Sweet Home Museum|NY,Suffolk,40.957,-72.191,
+Home Sweet Home Shelter|WA,Jefferson,47.638,-123.306,
+Home Sweet Home of Athens|NY,Greene,42.263,-73.814,
+Home Sweet Home on the Hudson|NY,Greene,42.217,-73.858,
+Home Tank|AZ,Coconino,34.356,-110.810,l;AZ,Coconino,35.159,-111.775,l;AZ,Coconino,35.188,-111.496,l;AZ,Santa Cruz,31.492,-110.565,l;NM,Catron,33.678,-107.734,l;NM,Otero,32.707,-105.358,l;TX,Borden,32.648,-101.546,l;TX,Webb,27.655,-98.833,l;TX,Webb,27.682,-99.038,l;TX,Zavala,28.785,-99.653,l
+Home Tank Number One|AZ,Coconino,34.612,-111.512,l
+Home Tank Number Two|AZ,Coconino,34.617,-111.516,l
+Home Ticket Mine|CA,Placer,39.110,-120.616,n;NM,Grant,32.700,-108.177,n
+Home Township Fire Department|MI,Montcalm,43.407,-85.041,
+Home Township Library|MI,Montcalm,43.408,-85.041,
+Home Township Police Department|MI,Montcalm,43.409,-85.059,
+Home Union School|LA,Caddo,32.400,-93.930,s
+Home Valley Knoll|UT,Washington,37.385,-113.052,m
+Home Valley Lake|NE,Cherry,42.431,-101.669,l;NE,Garden,41.880,-102.644,l
+Home Valley Mall|IA,Calhoun,42.399,-94.639,
+Home View Church|GA,Polk,33.926,-85.056,cx
+Home Windmill|NM,Lea,33.305,-103.357,
+Home Wood School|WV,Wood,39.206,-81.622,sx
+Home for Aged Colored Females|MA,Suffolk,42.361,-71.063,
+Home for Boys Water Tank|KS,Ford,37.737,-99.995,l
+Home for Guiding Hands|CA,San Diego,32.859,-116.960,
+Home for Incurable Cancer|PA,Philadelphia,40.017,-75.147,h
+Home for Incurables|DC,District of Columbia,38.942,-77.074,
+Home for the Aged|IL,Cook,41.966,-87.831,h;NY,Columbia,42.247,-73.786,;PA,Butler,40.882,-79.722,;SD,Lawrence,44.494,-103.852,h;WI,Douglas,46.649,-92.008,h
+Home for the Aged of the Little Sisters|NY,Bronx,40.852,-73.887,
+Home for the Armenian Aged|CA,Los Angeles,34.031,-118.325,
+Home of Arthur Krock Historical Marker|KY,Barren,36.993,-85.905,p
+Home of Christ|CA,Los Angeles,34.381,-118.532,c
+Home of Christ Chinese Church|CA,Santa Clara,37.300,-122.021,c
+Home of Dr John Emerson and Slave Dred Scott Historical Marker|IA,Scott,41.521,-90.575,p
+Home of Eternity Cemetery|CA,San Bernardino,34.114,-117.285,g
+Home of Franklin D Roosevelt National Historic Site|NY,Dutchess,41.766,-73.926,p
+Home of Governor Leslie Historical Marker|KY,Barren,36.994,-85.906,p
+Home of Governor Morrow Historical Marker|KY,Pulaski,37.096,-84.603,p
+Home of Governor William Stone Historical Marker|IA,Marion,41.318,-93.091,p
+Home of Grace Church|MS,Jackson,30.547,-88.714,c
+Home of Grace for Women|AL,Mobile,30.769,-88.106,
+Home of Henry Clay|KY,Fayette,38.030,-84.479,
+Home of Hope|OK,Craig,36.656,-95.161,
+Home of I Willis Cole Historical Marker|KY,Jefferson,38.255,-85.790,p
+Home of John Audubon|PA,Montgomery,40.123,-75.445,
+Home of Judge Lorin N Hayes Historical Marker|IA,Marion,41.321,-93.097,p
+Home of Judge Roy Bean Law West of the Pecos|TX,Val Verde,29.810,-101.560,
+Home of Life Missionary Baptist Churcch|IL,Cook,41.768,-87.660,c
+Home of Lucy Furman Historical Marker|KY,Henderson,37.835,-87.592,p
+Home of Mercy|AL,Jefferson,33.527,-86.811,hx
+Home of Peace Cemetery|CA,Alameda,37.779,-122.203,g;CA,Sacramento,38.514,-121.439,g;CA,San Diego,32.705,-117.116,g;CA,San Mateo,37.678,-122.454,g;CA,Santa Cruz,36.974,-122.056,g;CO,Weld,40.887,-104.219,g;MT,Lewis and Clark,46.615,-112.051,g;WA,Pierce,47.177,-122.509,g
+Home of Peace Memorial Park|CA,Los Angeles,34.022,-118.176,g
+Home of Sequoyah|OK,Sequoyah,35.514,-94.652,
+Home of the Aged|TN,Davidson,36.183,-86.736,
+Home of the Good Shepherd|NV,Clark,36.286,-115.223,c
+Home of the Good Shepherd Assisted Living Center|NY,Saratoga,43.086,-73.819,
+Home of the Good Shepherd at Highpointe Assisted Living Center|NY,Saratoga,42.984,-73.789,
+Home of the Innocents Elementary School|KY,Jefferson,38.253,-85.733,s
+Home of the Innocents High School|KY,Jefferson,38.253,-85.733,s
+Home of the Peace Cemetery|ID,Ada,43.708,-116.469,g
+Home on the Range Ranch|ND,Golden Valley,46.946,-103.890,
+Home-Base Airport|MN,Swift,45.235,-95.921,ax
+Home/Hospital Instructional Program|FL,Miami-Dade,25.875,-80.268,s
+Homebased Competency Education|TX,Bexar,29.522,-98.458,s
+Homebound - Arlington|TX,Tarrant,32.726,-97.070,s
+Homebound Education|TX,Bexar,29.492,-98.602,s
+Homebound School - Amarillo|TX,Potter,35.188,-101.919,s
+Homebound School - Corpus Christi|TX,Nueces,27.796,-97.399,s
+Homebound School - Fort Worth|TX,Tarrant,32.732,-97.373,s
+Homebound School - Hurst|TX,Tarrant,32.837,-97.134,s
+Homebound School - Irving|TX,Dallas,32.801,-96.926,s
+Homebound School - Kingsville|TX,Kleberg,27.523,-97.873,s
+Homebound School - Levelland|TX,Hockley,33.582,-102.376,s
+Homebound School - North East|TX,Bexar,29.522,-98.458,s
+Homebound School - Northside|TX,Bexar,29.492,-98.602,s
+Homebound School - San Antonio|TX,Bexar,29.417,-98.488,s
+Homebound Schools - Austin|TX,Travis,30.273,-97.756,s
+Homebound Schools - Birdville|TX,Tarrant,32.806,-97.253,s
+Homebound Schools - Lubbock|TX,Lubbock,33.578,-101.855,s
+Homebound Special School|NV,Clark,36.145,-115.101,s
+Homebuilder Mine|ID,Kootenai,47.699,-116.562,n
+Homecoming Park|OH,Fulton,41.541,-84.151,p
+Homecrest Home|NY,Westchester,40.954,-73.850,
+Homecrest Playground|NY,Kings,40.586,-73.957,p
+Homecrest Presbyterian Church|NY,Kings,40.601,-73.957,c
+Homecroft Community and Learning Center|MN,Ramsey,44.902,-93.178,s
+Homecroft Elementary School|IN,Marion,39.667,-86.132,s
+Homecroft Park|MN,Ramsey,44.901,-93.178,p
+Homecroft Police Department|IN,Marion,39.694,-86.139,
+Homecroft School|MN,Ramsey,44.902,-93.179,s;MN,St. Louis,46.857,-92.110,s
+Homedale Elementary School|ID,Owyhee,43.621,-116.942,s
+Homedale Fire Department|ID,Owyhee,43.616,-116.935,
+Homedale High School|ID,Owyhee,43.618,-116.930,s
+Homedale Municipal Airport|ID,Owyhee,43.614,-116.921,a
+Homedale Police Department|ID,Owyhee,43.616,-116.936,
+Homedale School|LA,Jefferson,29.908,-90.075,s;MI,Genesee,43.034,-83.672,s;OH,Franklin,40.070,-83.021,s
+Homefront Church|MI,Ottawa,42.883,-85.802,c
+Homeland|WA,Snohomish,47.962,-122.179,
+Homeland Airport|VA,Culpeper,38.570,-77.935,ax
+Homeland Cemetery|GA,Charlton,30.849,-82.007,g;IL,Rock Island,41.513,-90.365,g;MO,Howell,36.670,-91.917,g;NH,Grafton,43.589,-71.747,g;OH,Portage,41.100,-81.235,g
+Homeland Church|MO,Howell,36.670,-91.916,cx;OH,Franklin,39.900,-83.066,c
+Homeland Church of God in Christ|TN,Shelby,35.177,-89.987,c
+Homeland Dairy|WI,Fond du Lac,43.699,-88.832,
+Homeland Mennonite Church|KS,Gray,37.547,-100.488,c
+Homeland Park|GA,Charlton,30.855,-82.009,p
+Homeland Park - John Wesley United Methodist Church|SC,Anderson,34.466,-82.652,c
+Homeland Park Baptist Church|SC,Anderson,34.471,-82.652,c
+Homeland Park Church of God|SC,Anderson,34.466,-82.662,c
+Homeland Park Elementary School|SC,Anderson,34.462,-82.656,s
+Homeland Pentecostal Church|GA,Charlton,30.854,-82.019,c
+Homeland Police Department|GA,Charlton,30.857,-82.021,
+Homeland School|MO,Howell,36.670,-91.916,sx
+Homeland Security School|MD,Baltimore (city),39.310,-76.677,s
+Homeland Security and Emergency Management Agency District of Columbia|DC,District of Columbia,38.854,-76.995,
+Homeland Shopping Center|MD,Baltimore (city),39.356,-76.611,
+Homeless Cemetery|MS,Jefferson,31.779,-90.918,g
+Homeli Cemetery|OR,Umatilla,45.685,-118.520,g
+Homelink School|WA,Snohomish,48.018,-122.066,s
+Homelode Mine|SD,Pennington,44.115,-103.583,n
+Homen Dairy Farms|CA,Merced,37.184,-120.595,
+Homen Jersey Farm|IA,Plymouth,42.763,-95.887,
+Homen Lutheran Cemetery|ND,Cavalier,48.949,-98.212,g
+Homen State Forest|ND,Bottineau,48.955,-100.258,o
+Homeopathic Hospital|DC,District of Columbia,38.906,-77.014,h;RI,Providence,41.835,-71.435,hx
+Homeopathy School of Colorado|CO,Boulder,40.030,-105.255,s
+Homeplace Cemetery|LA,Concordia,31.289,-91.575,g
+Homeplace Community Center|KY,Perry,37.387,-83.162,
+Homeplace Pit|CA,San Luis Obispo,35.315,-120.706,n
+Homeplace Special Care Center at Burlington|WA,Skagit,48.477,-122.319,
+Homeplace Special Care Center at Oak Harbor|WA,Island,48.292,-122.661,
+Homeport|VA,Warren,38.969,-78.122,
+Homeport Airport|WA,Spokane,47.524,-117.470,a
+Homeport Marina|AL,Baldwin,30.281,-87.685,
+Homer|NE,Dakota,42.322,-96.486,;NV,Lincoln,37.978,-114.219,x;OR,Marion,44.757,-122.430,x
+Homer A Crow Dam|AL,Clarke,31.887,-87.710,d
+Homer A Plessy Community School|LA,Orleans,29.961,-90.063,s
+Homer Academy And Union School|NY,Cortland,42.636,-76.181,s
+Homer Adkins Elementary School|AR,Pulaski,34.839,-92.137,s
+Homer Airport|IL,Champaign,40.026,-87.953,ax
+Homer Avenue United Methodist Church|NY,Cortland,42.603,-76.186,c
+Homer B Johnson Stadium|TX,Dallas,32.886,-96.617,p
+Homer Bach Softball Field|MN,Kandiyohi,45.133,-94.785,p
+Homer Bedal Homestead|ID,Owyhee,42.156,-115.674,
+Homer Brinson Lake|TX,Stonewall,33.319,-100.398,l
+Homer Brinson Lake Dam|TX,Stonewall,33.318,-100.394,d
+Homer Bryce Stadium|TX,Nacogdoches,31.626,-94.645,p
+Homer Building|DC,District of Columbia,38.898,-77.029,
+Homer Burgess Dam|NC,Jackson,35.447,-83.330,d
+Homer Burgess Lake|NC,Jackson,35.447,-83.328,l
+Homer Carpenter Dam|AL,Greene,33.003,-88.045,d
+Homer Cemetery|IA,Hamilton,42.368,-93.909,g;IN,Posey,38.133,-87.869,g;LA,Claiborne,32.795,-93.059,g;OH,Licking,40.253,-82.524,g;SD,Day,45.514,-97.838,g;TX,Angelina,31.279,-94.632,g
+Homer Chapel|MI,Midland,43.597,-84.324,c
+Homer Church|GA,Banks,34.326,-83.498,c;IA,Hamilton,42.371,-93.927,c;MI,Midland,43.597,-84.330,c;TX,Jasper,30.973,-94.204,c
+Homer City Cemetery|PA,Indiana,40.542,-79.164,g
+Homer City Police Department|PA,Indiana,40.540,-79.160,
+Homer City Volunteer Fire Department Station 180|PA,Indiana,40.542,-79.162,
+Homer Community High School|MI,Calhoun,42.142,-84.809,s
+Homer Community Schools|NE,Dakota,42.319,-96.494,s
+Homer Congregational Church|IL,Will,41.592,-87.979,c
+Homer Creek Cemetery|KS,Greenwood,37.926,-96.210,g
+Homer D Nelson Bridge|WV,Logan,37.927,-81.982,r
+Homer Davis Elementary School|AZ,Pima,32.285,-111.003,s
+Homer Drive Elementary School|TX,Jefferson,30.158,-94.169,s
+Homer Drive-In|NY,Cortland,42.666,-76.162,x
+Homer Elementary School|LA,Claiborne,32.795,-93.067,s;NY,Cortland,42.630,-76.191,s;OK,Pontotoc,34.788,-96.633,s
+Homer Faeller Dam|SD,Harding,45.248,-103.817,d
+Homer Fieldhouse|AL,Sumter,32.588,-88.189,
+Homer Fire Department|MI,Calhoun,42.146,-84.806,;NY,Cortland,42.635,-76.178,;OK,Pontotoc,34.782,-96.617,
+Homer Fire Protection District Station 1|IL,Champaign,40.040,-87.958,
+Homer Fire Protection District Station 2|IL,Champaign,40.034,-87.958,
+Homer Fire Station Historical Marker|MI,Calhoun,42.146,-84.807,p
+Homer G Phillips Hospital|MO,St. Louis (city),38.659,-90.236,hx
+Homer Gage Medical Library|MA,Worcester,42.278,-71.762,
+Homer Gap Reservoir|PA,Blair,40.572,-78.418,l
+Homer Grand Army of the Republic Cemetery|IL,Champaign,40.038,-87.950,g
+Homer Green|NY,Cortland,42.635,-76.179,p
+Homer Hensley Lake|MO,Gasconade,38.298,-91.483,l
+Homer High School|LA,Claiborne,32.793,-93.068,s
+Homer Hill|ME,Piscataquis,45.295,-69.515,m;NY,Cattaraugus,42.099,-78.461,m
+Homer Hill Cemetery|MS,Wilkinson,31.269,-91.135,g
+Homer Historic District|GA,Banks,34.334,-83.499,p;LA,Claiborne,32.791,-93.055,p
+Homer Iddings Elementary School|IN,Lake,41.488,-87.344,s
+Homer Intermediate School|NY,Cortland,42.644,-76.183,s
+Homer Junior High School|IL,Will,41.604,-87.928,s;LA,Claiborne,32.793,-93.066,s;NY,Cortland,42.643,-76.183,s
+Homer L Dodge House|MD,St. Mary's,38.191,-76.427,
+Homer Lake|CA,Lassen,40.221,-120.966,l;FL,Leon,30.370,-84.140,l;IL,Champaign,40.064,-87.988,l;MI,Calhoun,42.138,-84.823,l;MI,Oceana,43.628,-86.462,l;MN,Cook,47.903,-90.682,l
+Homer Lake Dam|IL,Champaign,40.065,-87.985,d
+Homer Landing|FL,Nassau,30.590,-81.558,
+Homer Long Elementary School|OK,Texas,36.694,-101.488,s
+Homer Lutheran Cemetery|OH,Medina,41.043,-82.096,g
+Homer Medical Center|MI,Calhoun,42.142,-84.808,h
+Homer Mine|MI,Iron,46.115,-88.657,n
+Homer Mountain|CA,San Bernardino,35.035,-114.920,m
+Homer Municipal Airport|LA,Claiborne,32.790,-93.004,a
+Homer Nash Kimball Elementary School|OH,Lake,41.769,-81.051,s
+Homer Number 1 Dam|MT,Carter,46.052,-104.564,d
+Homer Park|IL,Champaign,40.054,-87.958,p
+Homer Police Department|IL,Champaign,40.038,-87.952,;LA,Claiborne,32.791,-93.054,;MI,Calhoun,42.146,-84.806,
+Homer Pond|MA,Dukes,41.352,-70.627,l
+Homer Public Library|MI,Calhoun,42.146,-84.808,
+Homer Ranch|CA,Tulare,36.472,-119.025,
+Homer Ranch Airport|OK,Pushmataha,34.658,-95.071,ax
+Homer School|MO,Atchison,40.422,-95.331,sx;ND,Stutsman,46.834,-98.671,s;PA,Mercer,41.302,-80.338,s
+Homer Senior High School|NY,Cortland,42.630,-76.191,s
+Homer Station|MI,Calhoun,42.141,-84.804,x
+Homer Stone Mountain|VT,Rutland,43.395,-72.946,m
+Homer Stone Trail|VT,Rutland,43.406,-72.957,t
+Homer Street School|MA,Hampden,42.113,-72.555,s
+Homer Town Hall|NY,Cortland,42.639,-76.178,
+Homer Townhall|IA,Benton,42.051,-92.241,
+Homer Township Cemetery|MI,Midland,43.597,-84.323,g
+Homer Township Fire Department|MI,Midland,43.605,-84.331,
+Homer Township Fire Protection District Station 1|IL,Will,41.596,-87.979,
+Homer Township Fire Protection District Station 2|IL,Will,41.596,-87.924,
+Homer Township Fire Protection District Station 3|IL,Will,41.612,-88.018,
+Homer Township Public Library|IL,Will,41.614,-87.968,
+Homer United Methodist Church|IL,Champaign,40.033,-87.958,c;MN,Winona,44.021,-91.557,c
+Homer Verne Mine|NV,Humboldt,41.725,-118.661,n
+Homer Volunteer Fire Department|GA,Banks,34.330,-83.502,;LA,Claiborne,32.790,-93.056,;OH,Licking,40.252,-82.527,
+Homer Volunteer Fire and Rescue|NE,Dakota,42.321,-96.491,
+Homer W. Schulze Elementary School|TX,Bexar,29.331,-98.493,s
+Homer Wells Reservoir|ID,Owyhee,42.013,-116.630,l
+Homer Work Center|LA,Claiborne,32.803,-93.068,
+Homer Youngs Peak|MT,Beaverhead,45.311,-113.677,m
+Homer's Chapel Cemetery|OK,Choctaw,34.026,-95.929,g
+Homer-Pittard Campus School|TN,Rutherford,35.847,-86.375,s
+Homerding Park|IL,Cook,41.680,-87.789,p
+Homeridge Park|CA,Santa Clara,37.336,-121.982,p
+Homers Campground|ID,Valley,44.322,-115.648,
+Homers Chapel|NC,Buncombe,35.629,-82.337,c;OK,Choctaw,34.026,-95.929,c
+Homers Nose|CA,Tulare,36.385,-118.739,m
+Homers Pond|SC,Pickens,34.943,-82.592,l
+Homers Pond Dam D-1937|SC,Pickens,34.943,-82.592,d
+Homertown Park|PA,Northampton,40.695,-75.467,p
+Homerville Airport|GA,Clinch,31.053,-82.769,a
+Homerville Cemetery|NE,Gosper,40.467,-99.860,g
+Homerville City Hall|GA,Clinch,31.036,-82.748,
+Homerville Elementary School|GA,Clinch,31.035,-82.755,sx
+Homerville Fire Department|GA,Clinch,31.036,-82.749,
+Homerville Police Department|GA,Clinch,31.035,-82.751,
+Homerville State Prison|GA,Clinch,31.029,-82.760,x
+Homerville and Clinch County Recreation Park|GA,Clinch,31.047,-82.762,p
+Homes Cemetery|ID,Valley,44.699,-116.012,g;ND,Stutsman,46.994,-99.175,g
+Homes Fire Lode Forty-three|WY,Crook,44.476,-104.422,n
+Homes Gallup Bridge|OR,Douglas,43.658,-123.339,r
+Homes Lake|MT,Lincoln,48.757,-114.940,l
+Homes Ranch|WY,Laramie,41.428,-104.879,
+Homes School|OK,Tulsa,36.098,-95.977,s
+Homes Trail|WA,Skamania,45.860,-121.609,t
+Homesake Mine|NV,Esmeralda,37.797,-117.693,n
+Homesite Reservoir|OR,Baker,44.967,-117.638,l
+Homestake|MT,Jefferson,45.923,-112.411,;NM,Doña Ana,32.436,-106.598,n;UT,Juab,39.892,-112.104,n
+Homestake Camp|SD,Lawrence,44.406,-103.896,x
+Homestake Campground|CO,Eagle,39.495,-106.369,
+Homestake Consolidated Mine|NV,Lander,40.529,-117.142,n
+Homestake Creek Mine|CO,Eagle,39.500,-106.384,n
+Homestake F-33 Mine|NM,Cibola,35.219,-107.785,n
+Homestake Group Mine|NV,Clark,35.202,-114.596,n
+Homestake Lake|MT,Jefferson,45.920,-112.407,l
+Homestake Lookout|WY,Crook,44.223,-104.175,
+Homestake Mill|NM,Cibola,35.238,-107.855,;NV,Clark,35.348,-114.845,x;NV,Nye,36.939,-116.888,x
+Homestake Mine|AZ,Santa Cruz,31.421,-110.742,n;CA,Placer,39.003,-120.794,n;CA,San Diego,33.064,-116.549,n;CA,Siskiyou,41.360,-123.017,n;CO,Boulder,39.988,-105.386,n;CO,Chaffee,38.583,-105.917,n;CO,Clear Creek,39.742,-105.710,n;CO,Lake,39.351,-106.427,n;CO,Ouray,37.992,-107.643,n;CO,Pitkin,39.191,-106.829,n;CO,Teller,38.723,-105.120,n;ID,Boundary,48.631,-116.072,n;ID,Idaho,45.665,-115.525,n;MT,Deer Lodge,46.193,-113.066,n;MT,Granite,46.822,-113.336,n;MT,Meagher,46.467,-110.666,n;MT,Park,45.056,-109.946,n;NM,Hidalgo,32.318,-108.754,n;NM,Lincoln,33.557,-105.823,n;NM,Sierra,32.981,-107.528,n;NV,Lander,39.508,-117.003,n;NV,Lincoln,37.925,-114.072,n;NV,Lyon,38.918,-119.257,n;NV,Nye,36.939,-116.891,n;NV,White Pine,39.235,-115.518,n;UT,Iron,37.653,-113.353,n;UT,San Juan,38.231,-109.281,n;UT,San Juan,38.253,-109.291,n
+Homestake Mines|WY,Crook,44.773,-104.881,n
+Homestake Number 2 Mine|MT,Park,45.054,-109.948,n
+Homestake Pass|MT,Jefferson,45.922,-112.416,w
+Homestake Peak|CO,Lake,39.368,-106.415,m
+Homestake Peak School|CO,Eagle,39.619,-106.473,s
+Homestake Pit Number Five Mine|WY,Crook,44.764,-104.880,n
+Homestake Pit Number Four Mine|WY,Crook,44.779,-104.882,n
+Homestake Pit Number One Mine|WY,Crook,44.764,-104.880,n
+Homestake Pit Number Three Mine|WY,Crook,44.779,-104.882,n
+Homestake Pit Number Two Mine|WY,Crook,44.764,-104.880,n
+Homestake Project Dam|CO,Eagle,39.368,-106.463,d
+Homestake Property Mine|WY,Crook,44.689,-104.203,n
+Homestake Recreation Area|MT,Jefferson,45.920,-112.409,
+Homestake Reservoir|CO,Pitkin,39.358,-106.468,l
+Homestake Rest Area|MT,Jefferson,45.915,-112.377,
+Homestake School|WY,Crook,44.683,-104.602,s
+Homestake Shaft Mine|CO,Clear Creek,39.777,-105.540,n
+Homestake South|NM,Lincoln,33.749,-105.759,n
+Homestake Tunnel|CO,Pitkin,39.312,-106.451,v;NV,Lincoln,37.922,-114.445,n
+Homestake Tunnel Mine|CO,La Plata,37.604,-107.663,n
+Homestake Two Mine|WY,Crook,44.466,-104.755,n
+Homestake-New Mexico Partners Mine|NM,McKinley,35.405,-107.815,n
+Homestake-Sapin Mine Number 15|NM,McKinley,35.436,-107.878,n
+Homestake-Sapin Mine Number 23|NM,McKinley,35.429,-107.872,n
+Homestake-Sapin Mine Number 25|NM,McKinley,35.414,-107.851,n
+Homestar Shopping Center|CA,San Diego,33.040,-116.873,
+Homestead|IA,Iowa,41.759,-91.867,;KS,Chase,38.188,-96.713,;MI,Benzie,44.610,-86.018,;MT,Sheridan,48.421,-104.539,;WI,Florence,45.794,-88.198,;WV,Cabell,38.585,-82.246,
+Homestead / Wakefield Elementary School|MD,Harford,39.525,-76.341,s
+Homestead Acres|OH,Pickaway,39.583,-83.186,;WI,Dodge,43.487,-88.476,
+Homestead Acres Park Number 1|IN,Lake,41.438,-87.477,p
+Homestead Acres Park Number 2|IN,Lake,41.433,-87.483,p
+Homestead Air Force Base|FL,Miami-Dade,25.488,-80.384,x
+Homestead Air Force Vocational School|FL,Miami-Dade,25.478,-80.446,s
+Homestead Air Reserve Base|FL,Miami-Dade,25.484,-80.389,;FL,Miami-Dade,25.493,-80.386,a
+Homestead Air Reserve Base Fire Department|FL,Miami-Dade,25.490,-80.393,
+Homestead Airport|IN,Whitley,41.078,-85.387,a
+Homestead Army Air Field|FL,Miami-Dade,25.493,-80.388,x
+Homestead Assisted Living Facility|KS,Shawnee,39.041,-95.753,;LA,Terrebonne,29.590,-90.748,
+Homestead Assisted Living Residence of Leawood|KS,Johnson,38.898,-94.609,
+Homestead Assisted Living of Lenexa|KS,Johnson,38.970,-94.741,
+Homestead Baptist Church|NE,Gage,40.300,-96.746,c
+Homestead Bay|UT,Box Elder,41.485,-112.204,b
+Homestead Bayfront Marina|FL,Miami-Dade,25.462,-80.339,
+Homestead Bayfront Park|FL,Miami-Dade,25.462,-80.342,p
+Homestead Borough Hall|PA,Allegheny,40.402,-79.903,
+Homestead Borough Police Department|PA,Allegheny,40.408,-79.911,
+Homestead Bridge|PA,Allegheny,40.411,-79.919,r
+Homestead Butte|OR,Crook,44.043,-119.957,m;OR,Lake,43.489,-120.851,m
+Homestead Camp|OR,Lane,43.488,-122.524,
+Homestead Campground|ME,York,43.551,-70.529,;WA,Spokane,47.801,-117.064,
+Homestead Campgrounds|VT,Franklin,44.691,-73.107,
+Homestead Care Center|WI,Calumet,43.946,-88.092,
+Homestead Cemetery|ID,Bingham,42.908,-112.889,g;IL,Rock Island,41.399,-90.447,g;KS,Chase,38.202,-96.696,g;MI,Benzie,44.612,-85.997,g;MT,Sheridan,48.418,-104.487,g;ND,Richland,46.341,-97.071,g;OK,Blaine,36.151,-98.406,g;PA,Allegheny,40.397,-79.899,g;TN,Cumberland,35.910,-84.983,g
+Homestead Chamber of Commerce|FL,Miami-Dade,25.470,-80.479,
+Homestead Church|GA,Pierce,31.273,-82.285,c;MI,Benzie,44.624,-85.997,c;MS,Scott,32.223,-89.715,c;ND,Richland,46.341,-97.071,c;TN,Cumberland,35.898,-84.992,c
+Homestead Corner Tank|NM,McKinley,35.850,-107.372,l
+Homestead Corners|WA,Franklin,46.460,-119.111,
+Homestead Correctional Institution|FL,Miami-Dade,25.413,-80.500,
+Homestead Country Club|KS,Johnson,39.012,-94.633,
+Homestead Crater Mineral Dome|UT,Wasatch,40.524,-111.485,m
+Homestead Dairy|IN,Marshall,41.286,-86.280,
+Homestead Dam|MI,Benzie,44.597,-86.080,d;MT,Prairie,46.990,-105.559,d
+Homestead Elementary School|CO,Arapahoe,39.582,-104.910,s;NY,Nassau,40.727,-73.674,s;TN,Cumberland,35.904,-84.983,s;WV,Randolph,38.789,-79.905,s
+Homestead Elevator|MT,Sheridan,48.420,-104.541,
+Homestead Family YMCA Day Care Center|FL,Miami-Dade,25.477,-80.463,
+Homestead Farm|MD,Montgomery,39.111,-77.356,;NY,Dutchess,41.981,-73.849,;WI,Door,44.967,-87.335,;WI,Richland,43.336,-90.584,;WI,Richland,43.364,-90.473,
+Homestead Farms|WI,Buffalo,44.553,-91.962,
+Homestead Farms Airport|OK,Grant,36.692,-97.727,ax
+Homestead Farms Golf Resort|WA,Whatcom,48.961,-122.451,
+Homestead Field|WA,King,47.574,-122.231,p
+Homestead Flat|CA,Modoc,41.198,-120.165,l
+Homestead Flat Reservoir|WY,Fremont,42.920,-107.929,l
+Homestead Golf Club|NJ,Monmouth,40.154,-74.043,
+Homestead Golf Course|MI,Marquette,46.460,-87.339,;OH,Miami,39.957,-84.252,;PA,Lackawanna,41.601,-75.542,
+Homestead Healthcare Center|NE,Lancaster,40.765,-96.647,
+Homestead Hebrew Cemetery|PA,Allegheny,40.384,-79.886,g
+Homestead Heights Baptist Church|AR,Sebastian,35.421,-94.386,c
+Homestead Heights Church|NC,Durham,36.055,-78.906,c
+Homestead High School|CA,Santa Clara,37.336,-122.048,s;MT,Sheridan,48.423,-104.537,sx;TN,Cumberland,35.903,-84.985,sx;WI,Ozaukee,43.224,-87.972,s
+Homestead Hill|CA,Marin,37.891,-122.554,m;NM,Hidalgo,32.147,-108.548,m
+Homestead Hills Country Club|IL,Jefferson,38.341,-88.911,
+Homestead Hole|OR,Harney,43.406,-119.439,l
+Homestead Hollow Park|WI,Washington,43.233,-88.157,p
+Homestead Home|NE,Lancaster,40.765,-96.647,
+Homestead Home For The Aged|NY,Albany,42.672,-73.740,
+Homestead Hospital|FL,Miami-Dade,25.480,-80.430,h
+Homestead House|NC,Chowan,36.057,-76.610,
+Homestead House of Beatrice|NE,Gage,40.272,-96.722,h
+Homestead Hump|ID,Shoshone,47.116,-116.019,m
+Homestead Hunting Club|MI,Oscoda,44.753,-84.281,
+Homestead Inn Landing Field|OH,Erie,41.320,-82.609,ax
+Homestead Island|WA,Franklin,46.476,-119.257,i
+Homestead Island Fishing Access Site|MT,Stillwater,45.609,-108.887,
+Homestead Junior Academy|FL,Miami-Dade,25.481,-80.474,s
+Homestead Knoll|UT,Box Elder,41.162,-112.935,m
+Homestead Lake|KY,Hopkins,37.173,-87.551,l;MI,Luce,46.633,-85.461,l;MN,Itasca,47.690,-93.518,l;MN,Lake,47.644,-91.170,l;MT,Roosevelt,48.387,-104.568,l;NE,Cherry,42.465,-100.565,l;NE,Garden,41.887,-102.604,l;OR,Clackamas,45.337,-122.147,l;WA,Pend Oreille,48.134,-117.293,l;WI,Langlade,45.327,-88.765,l;WI,Lincoln,45.451,-89.470,l;WI,Marinette,45.465,-88.313,l;WI,Price,45.827,-90.649,l;WI,Vilas,46.083,-89.916,l
+Homestead Lake Dam|WA,Pend Oreille,48.133,-117.293,d
+Homestead Library|FL,Miami-Dade,25.475,-80.467,
+Homestead Living Hospital|WY,Fremont,43.025,-108.380,h
+Homestead Manor|FL,Miami-Dade,25.786,-80.197,
+Homestead Manor Assisted Living Center|MD,Caroline,38.891,-75.806,
+Homestead Manor Plantation|TN,Williamson,35.806,-86.904,x
+Homestead Meadow Picnic Area|CA,Sonoma,38.482,-122.572,
+Homestead Middle School|FL,Miami-Dade,25.476,-80.483,s
+Homestead Mine|CO,Mesa,38.613,-109.037,n;CO,Pitkin,39.216,-106.775,n;MT,Park,45.037,-110.604,n;NV,Lander,40.615,-117.025,n;NV,Mineral,38.362,-119.032,n;WI,Grant,42.741,-90.458,n
+Homestead Missionary Baptist Church|TX,Harris,29.886,-95.301,c
+Homestead Motorsports Complex|FL,Miami-Dade,25.450,-80.408,
+Homestead Movement Historical Marker|NE,Gage,40.300,-96.748,p
+Homestead National Monument|NE,Gage,40.288,-96.834,p
+Homestead National Monument Visitors Center|NE,Gage,40.291,-96.836,
+Homestead Number 2 Prospect Mine|SD,Custer,43.777,-103.605,n
+Homestead Number 3 Prospect Mine|SD,Custer,43.778,-103.611,n
+Homestead Number One Mine|CO,Mineral,37.885,-106.935,n
+Homestead Nursing Home|MN,Itasca,47.344,-93.792,h
+Homestead Orchard|IL,McHenry,42.361,-88.428,;MN,Hennepin,44.997,-93.725,
+Homestead Park|CA,Santa Clara,37.346,-121.991,p;CO,Jefferson,39.810,-105.059,p;IL,Macon,39.846,-89.085,p;IN,Lake,41.568,-87.454,p;MD,Harford,39.531,-76.329,p;MN,Olmsted,44.015,-92.443,p;OH,Mahoning,41.076,-80.640,p;WI,Florence,45.769,-88.324,p
+Homestead Park United Methodist Church|PA,Allegheny,40.377,-79.904,c
+Homestead Park United Methodist Church Kindergarten|PA,Allegheny,40.377,-79.904,s
+Homestead Place|MN,Swift,45.320,-95.604,h
+Homestead Place South|MN,Swift,45.306,-95.602,h
+Homestead Placer Mine|NV,Lander,40.615,-117.025,n
+Homestead Plantation|LA,West Baton Rouge,30.467,-91.215,x
+Homestead Plaza|FL,Miami-Dade,25.389,-80.478,
+Homestead Plaza Shopping Center|TX,Harris,29.861,-95.314,
+Homestead Police Department|FL,Miami-Dade,25.471,-80.479,
+Homestead Pond|FL,Washington,30.521,-85.704,l
+Homestead Ranch|WY,Park,44.109,-109.324,
+Homestead Recreation Site|OR,Lane,43.968,-122.161,
+Homestead Reservoir|CO,Pueblo,37.878,-104.376,l;MT,Prairie,46.991,-105.562,l;OR,Malheur,43.492,-117.434,l;WY,Washakie,43.822,-107.482,l
+Homestead Ridge Area|IA,Wright,42.567,-93.902,p
+Homestead Road Church of Christ|TX,Harris,29.826,-95.302,c
+Homestead School|CA,Marin,37.897,-122.543,s;MA,Norfolk,42.206,-70.961,s;MO,Douglas,36.831,-92.885,s;NY,Sullivan,41.465,-74.830,s;TN,Cumberland,35.913,-84.954,sx;WI,Dodge,43.275,-88.877,sx;WI,Marinette,45.121,-87.854,sx
+Homestead Senior High School|FL,Miami-Dade,25.450,-80.459,s
+Homestead Shopping Center|CA,Santa Clara,37.339,-121.995,;FL,Collier,26.524,-81.726,
+Homestead Ski Trail|MI,Iron,46.030,-88.708,t
+Homestead Square Shopping Center|CA,Santa Clara,37.336,-122.034,
+Homestead Station|MI,Benzie,44.610,-86.018,x
+Homestead Tank|AZ,Apache,34.250,-109.803,l;AZ,Cochise,31.620,-109.800,l;AZ,Cochise,31.732,-110.337,l;AZ,Coconino,34.674,-111.266,l;AZ,Coconino,36.072,-112.340,l;AZ,Navajo,34.585,-110.450,l;AZ,Pima,31.866,-111.177,l;AZ,Yavapai,34.400,-112.586,l;NM,Catron,33.568,-108.176,l;NM,Catron,34.337,-108.043,l;NM,Grant,32.148,-108.536,l;NM,Sierra,32.965,-107.186,l;NM,Sierra,33.160,-106.994,l;NM,Socorro,33.763,-107.106,l;TX,Ector,31.807,-102.767,l
+Homestead Town Square|FL,Miami-Dade,25.479,-80.463,
+Homestead Township Fire Department|MI,Benzie,44.663,-86.008,
+Homestead Township Hall|MI,Benzie,44.663,-86.004,
+Homestead Trail|CA,Marin,37.894,-122.552,t;NE,Gage,40.288,-96.834,t;OH,Athens,39.358,-82.047,t;TX,Travis,30.186,-97.721,t;VA,Bath,38.006,-79.823,t
+Homestead Transfer Station|PA,Allegheny,40.403,-79.919,
+Homestead United Methodist Church|MD,Baltimore (city),39.323,-76.597,c;MN,Olmsted,44.019,-92.446,c;NC,Mecklenburg,35.281,-80.919,c
+Homestead United Presbyterian Church|PA,Allegheny,40.407,-79.908,c
+Homestead Valley Farms|IA,Sioux,43.172,-96.072,
+Homestead Volunteer Fire Department|WI,Florence,45.790,-88.198,
+Homestead Volunteer Fire Department - Station 171|PA,Allegheny,40.406,-79.909,
+Homestead Windmill|AZ,Cochise,31.603,-109.790,;AZ,Yavapai,34.426,-112.667,;CO,Las Animas,37.487,-104.641,;NM,Catron,34.150,-107.831,;NM,Cibola,34.859,-107.300,;NM,Luna,32.449,-108.027,
+Homestead Yard|OH,Lucas,41.663,-83.466,
+Homestead of Auburn Assisted Living Facility|KS,Shawnee,38.912,-95.813,
+Homestead of Olathe North Assisted Living Facility|KS,Johnson,38.893,-94.782,
+Homestead of Olathe South Assisted Living Facility|KS,Johnson,38.892,-94.782,
+Homestead-Florida City Health Center|FL,Miami-Dade,25.469,-80.488,
+Homestead-Florida City Neighborhood Service Center|FL,Miami-Dade,25.462,-80.484,
+Homestead-Miami Speedway|FL,Miami-Dade,25.452,-80.409,
+Homesteader Grave|OR,Hood River,45.557,-121.582,g
+Homesteader Windmill|TX,Andrews,32.423,-102.921,
+Homesteaders Settlement Dam|MT,Chouteau,47.933,-110.261,d
+Homesteak Claim|NM,Lincoln,33.522,-105.828,n
+Homesteake Number 2|NM,Colfax,36.658,-105.205,n
+Homested Hotel|VA,Bath,37.993,-79.830,
+Homestretch Industrial Park|OH,Montgomery,39.843,-84.183,
+Homet Cemetery|PA,Bradford,41.698,-76.315,g
+Hometown Christian Church Disciplines of Christ|IL,Cook,41.735,-87.731,c
+Hometown Elementary School|IL,Cook,41.731,-87.732,s;WV,Putnam,38.536,-81.862,s
+Hometown Fire Protection District - R.T. Christopher Station|IL,Cook,41.729,-87.729,
+Hometown Mall|PA,Schuylkill,40.835,-75.989,
+Hometown Medical Center|IA,Henry,40.968,-91.554,h
+Hometown Police Department|IL,Cook,41.729,-87.730,
+Hometown Village Hall|IL,Cook,41.729,-87.730,
+Hometown Volunteer Fire Company District 25 Station 1|PA,Schuylkill,40.822,-75.984,
+Homeville Cemetery|PA,Chester,39.860,-75.988,g
+Homeville Elementary School|PA,Allegheny,40.388,-79.874,s
+Homeville Elementary School Library|PA,Allegheny,40.388,-79.874,
+Homeville School|VA,Sussex,36.934,-77.161,sx
+Homeville Volunteer Fire Company 1 Station 293|PA,Allegheny,40.390,-79.883,
+Homeward Bound Mine|CA,Nevada,39.188,-121.065,n;NV,Lander,39.508,-117.003,n
+Homeward Bound Quarry|CO,Pitkin,39.367,-107.021,n
+Homeward Cemetery|GA,Camden,31.139,-81.796,g
+Homeward Hills Park|MN,Hennepin,44.822,-93.429,p
+Homewood|OR,Columbia,45.885,-123.271,x
+Homewood Acres Fire Department|IL,Cook,41.557,-87.710,
+Homewood Baptist Church|IL,Cook,41.556,-87.681,c;LA,Rapides,31.305,-92.476,c
+Homewood Baptist Church Cemetery|PA,Armstrong,40.727,-79.562,g
+Homewood Branch Carnegie Free Library of Pittsburgh|PA,Allegheny,40.456,-79.900,
+Homewood Cabins and Campground|MI,Leelanau,45.124,-85.618,
+Homewood Cemetery|IA,Hamilton,42.332,-93.581,g;IA,Union,40.922,-94.043,g;PA,Allegheny,40.442,-79.908,g;PA,Beaver,40.810,-80.330,g
+Homewood Center Nursing Home|MD,Baltimore (city),39.364,-76.616,
+Homewood Christian Academy|IL,Cook,41.551,-87.695,s
+Homewood Christian and Community Church|KS,Franklin,38.514,-95.378,c
+Homewood Church|MS,Jasper,32.115,-88.948,c;NC,Mecklenburg,35.269,-80.798,c;PA,Armstrong,40.726,-79.560,c;SC,Horry,33.886,-79.050,c
+Homewood Church of Christ|AL,Jefferson,33.475,-86.796,c;PA,Allegheny,40.453,-79.889,c
+Homewood City Hall|AL,Jefferson,33.479,-86.789,
+Homewood Cove|MD,Anne Arundel,39.013,-76.432,b
+Homewood Elementary School|OH,Lorain,41.429,-82.112,sx;SC,Horry,33.873,-79.053,s
+Homewood Falls|PA,Beaver,40.814,-80.328,f
+Homewood Field|MD,Baltimore (city),39.333,-76.621,p
+Homewood Fire Department|IL,Cook,41.563,-87.666,
+Homewood Fire Station 1|AL,Jefferson,33.479,-86.797,
+Homewood Fire Station Number 2|AL,Jefferson,33.463,-86.818,
+Homewood Fire and Rescue Station 3|AL,Jefferson,33.447,-86.839,
+Homewood Fire and Rescue Station 4|AL,Jefferson,33.460,-86.794,
+Homewood Free Evangelical Church|IL,Rock Island,41.479,-90.457,c
+Homewood Friends Meeting House|MD,Baltimore (city),39.326,-76.617,c
+Homewood Golf Course|IA,Story,42.043,-93.607,
+Homewood Heights Elementary School|IL,Tazewell,40.641,-89.608,s
+Homewood House Museum|MD,Baltimore (city),39.330,-76.619,
+Homewood Junior High School|AL,Jefferson,33.478,-86.808,s
+Homewood Memorial Gardens|IL,Cook,41.566,-87.629,g
+Homewood Montessori Elementary School|PA,Allegheny,40.461,-79.898,s
+Homewood Montessori Elementary School Library|PA,Allegheny,40.455,-79.900,
+Homewood Park|CO,Jefferson,39.544,-105.201,p;OH,Lorain,41.436,-82.109,p;TX,Harris,29.754,-95.420,p
+Homewood Police Department|IL,Cook,41.563,-87.666,
+Homewood Public Library|AL,Jefferson,33.478,-86.790,;IL,Cook,41.564,-87.665,
+Homewood Recreational Vehicle Park|KS,Franklin,38.540,-95.378,
+Homewood Reformed Church|IL,Cook,41.554,-87.661,c
+Homewood Retirement Center|MD,Washington,39.606,-77.797,
+Homewood School|GA,Coweta,33.416,-84.946,sx;GA,Floyd,34.285,-85.131,sx;MD,Baltimore (city),39.353,-76.634,s;MD,Howard,39.237,-76.890,s;SC,Horry,33.898,-79.059,s
+Homewood Seaplane Base|CA,Placer,39.086,-120.161,a
+Homewood Senior High School|AL,Jefferson,33.461,-86.790,s
+Homewood Shopping Center|GA,Clarke,33.973,-83.415,
+Homewood Ski Area|CA,Placer,39.080,-120.167,
+Homewood Village Hall|IL,Cook,41.563,-87.666,
+Homewood Volunteer Fire Department|MS,Scott,32.234,-89.514,
+Homewood Volunteer Fire Department Station 19|PA,Beaver,40.813,-80.329,
+Homewood Winery|CA,Sonoma,38.245,-122.420,
+Homewood at Freedom Plaza|FL,Hillsborough,27.715,-82.368,
+Homewood-Brushton YWCA|PA,Allegheny,40.459,-79.903,
+Homewood-Capital View Park|MD,Montgomery,39.028,-77.059,p
+Homewood-Flossmoor High School|IL,Cook,41.545,-87.693,s
+Homewood-Flossmoor Tennis Club|IL,Cook,41.558,-87.688,
+Homeworth Volunteer Fire Department|OH,Columbiana,40.838,-81.067,
+Homeymeyer Mountain|TX,Washington,30.161,-96.668,m
+Homgik Art School|NY,Queens,40.769,-73.737,s
+Hominsto Cemetery|MT,Sanders,47.462,-114.678,g
+Hominy Cemetery|OK,Osage,36.435,-96.392,g
+Hominy Church|NC,Buncombe,35.539,-82.703,c
+Hominy Community Medical Trust Authority|OK,Osage,36.421,-96.391,
+Hominy Dam|OK,Osage,36.410,-96.414,d
+Hominy Fire Department|OK,Osage,36.417,-96.396,
+Hominy High School|OK,Osage,36.420,-96.388,s
+Hominy Hill|WV,Greenbrier,37.790,-80.424,m
+Hominy Hills Golf Course|NJ,Monmouth,40.273,-74.201,
+Hominy Indian Village Cemetery|OK,Osage,36.410,-96.388,g
+Hominy Middle School|OK,Osage,36.421,-96.388,s
+Hominy Mortar|IN,Jackson,39.007,-86.227,m
+Hominy Municipal Airport|OK,Osage,36.441,-96.389,a
+Hominy Municipal Lake|OK,Osage,36.405,-96.422,l
+Hominy Peak|WY,Teton,44.038,-110.905,m
+Hominy Police Department|OK,Osage,36.417,-96.396,
+Hominy Ranchers Rural Fire Department|OK,Osage,36.412,-96.379,
+Hominy Ridge Cemetery|PA,Jefferson,41.313,-79.181,g
+Hominy Ridge Lake|IN,Wabash,40.808,-85.685,l
+Hominy Ridge Lake Dam|IN,Wabash,40.810,-85.683,d
+Hominy Saddle|OR,Wallowa,45.561,-116.578,w
+Homiston School|WI,Fond du Lac,43.744,-88.496,sx
+Homly|OR,Umatilla,45.685,-118.514,
+Homme Dam|ND,Walsh,48.403,-97.792,d
+Homme Home for Boys|WI,Shawano,44.839,-89.164,
+Homme Lake|MN,Polk,47.510,-95.765,l;ND,Walsh,48.404,-97.791,l
+Homme Pond|WI,Shawano,44.843,-89.161,l
+Homme Youth and Family School|WI,Dane,42.920,-89.249,s
+Hommel Elementary School|TX,Tarrant,32.631,-97.285,s
+Hommocks School|NY,Westchester,40.934,-73.745,s
+Hommon Mountain|WV,Hardy,38.978,-78.763,m
+Homnear Church|AR,Columbia,33.265,-93.303,c
+Homochitto District Ranger Office|MS,Amite,31.129,-91.075,
+Homochitto National Forest|MS,Franklin,31.443,-90.941,o
+Homochitto State Wildlife Management Area|MS,Amite,31.367,-90.883,p
+Homola Dam|WA,Clark,45.833,-122.460,d
+Homosassa Bay|FL,Citrus,28.742,-82.714,b
+Homosassa Bay Entrance|FL,Citrus,28.690,-82.811,
+Homosassa Church of God|FL,Citrus,28.793,-82.572,c
+Homosassa Elementary School|FL,Citrus,28.782,-82.615,s
+Homosassa Point|FL,Citrus,28.774,-82.736,
+Homosassa Springs Shopping Center|FL,Citrus,28.804,-82.577,
+Homosassa Springs Wildlife State Park|FL,Citrus,28.800,-82.587,p
+Homosassa Square|FL,Citrus,28.797,-82.576,
+Hompegg Falls|WA,Columbia,46.165,-117.811,f
+Homrighausen Cemetery|IA,Clinton,41.809,-90.876,g
+Homstad School|WI,Vernon,43.711,-90.820,sx

@@ -1,0 +1,101 @@
+Rex|MT,Teton,47.667,-111.685,x;WA,Douglas,48.060,-119.121,
+Rex 4 Mine|IA,Monroe,41.112,-92.891,n
+Rex Aldrich Dam Number One|WA,Clallam,48.120,-123.130,d
+Rex Aldrich Dam Number Two|WA,Clallam,48.120,-123.131,d
+Rex Aldrich Reservoir|WA,Clallam,48.120,-123.130,l
+Rex Beach|FL,Pinellas,27.936,-82.803,p
+Rex Beach Hall|FL,Orange,28.593,-81.347,
+Rex Bell Elementary School|NV,Clark,36.141,-115.180,s
+Rex C Cauble Lake|TX,Leon,31.368,-95.731,l
+Rex C Cauble Lake Dam|TX,Leon,31.369,-95.730,d
+Rex Carbon Mine|CO,Fremont,38.282,-105.164,n
+Rex Cemetery|WI,Dodge,43.401,-88.597,g
+Rex Cline Cemetery|WV,Mingo,37.565,-81.877,g
+Rex Covered Bridge|PA,Lehigh,40.635,-75.613,r
+Rex Creek Shelter|WA,Chelan,48.180,-120.525,
+Rex Cusenbary Ranch|TX,Sutton,30.347,-100.576,
+Rex Dam|UT,Sevier,38.790,-111.776,d
+Rex Davis Ranch|SD,Harding,45.401,-104.039,
+Rex Elementary School|KS,Sedgwick,37.565,-97.365,s
+Rex Emergency Response Team|NC,Wake,35.818,-78.706,
+Rex Enright Athletic Center|SC,Richland,33.983,-81.020,
+Rex Gard Lake|MO,Shelby,39.872,-91.930,l
+Rex Grange Hall|WA,Douglas,48.060,-119.122,
+Rex Hale Campground|WY,Park,44.462,-109.740,
+Rex Hancock-Black Swamp Wildlife Management Area|AR,Woodruff,35.148,-91.290,p
+Rex Haven Lake Number One|GA,Jasper,33.382,-83.649,l
+Rex Haven Lake Number One Dam|GA,Jasper,33.383,-83.647,d
+Rex Haven Lake Number Two|GA,Jasper,33.379,-83.643,l
+Rex Haven Lake Number Two Dam|GA,Jasper,33.377,-83.643,d
+Rex Haven Lakes|GA,Jasper,33.379,-83.643,l
+Rex Hill|MO,Howell,36.658,-92.080,m
+Rex Hospital|NC,Wake,35.818,-78.704,h
+Rex Hotel Historic Site|NM,McKinley,35.528,-108.743,
+Rex L Meador Park|TX,Harris,29.570,-95.017,p
+Rex Lake|AL,Jefferson,33.502,-86.632,l;GA,Baker,31.393,-84.286,l;OH,Summit,40.969,-81.540,l;WA,Mason,47.260,-123.070,l;WY,Albany,41.327,-106.011,l
+Rex Lake Dam|AL,Jefferson,33.502,-86.630,d
+Rex Manor Playground|CA,Santa Clara,37.402,-122.089,p
+Rex Mathes School|IA,Polk,41.578,-93.723,s
+Rex Mill|NV,Elko,41.244,-116.798,
+Rex Mill Middle School|GA,Clayton,33.582,-84.283,s
+Rex Mine|CA,San Bernardino,34.972,-115.614,n;CO,Boulder,39.982,-105.123,n;CO,Lake,39.222,-106.248,n;MT,Jefferson,46.246,-111.949,n;NV,Elko,41.247,-116.785,n;NV,Elko,41.831,-115.411,n;WY,Fremont,42.764,-107.696,n
+Rex Mines|MO,Howell,36.627,-92.064,n
+Rex Montis Mine|CA,Inyo,36.790,-118.341,n
+Rex Mundi High School|IN,Vanderburgh,38.012,-87.573,sx
+Rex Number 4|IA,Monroe,41.112,-92.897,
+Rex Number One Placer Mine|NV,Lander,40.318,-116.714,n
+Rex Number Two Mine|TN,Campbell,36.399,-84.137,n
+Rex Number Two Placer Mine|NV,Lander,40.318,-116.714,n
+Rex Peak|UT,Rich,41.656,-111.094,m
+Rex Prospect|CA,San Bernardino,35.355,-115.544,n
+Rex Putnam High School|OR,Clackamas,45.400,-122.610,s
+Rex Quarry|CO,Larimer,40.790,-105.182,n
+Rex Ralph Elementary School|OH,Hamilton,39.238,-84.534,s
+Rex Ranch|AZ,Santa Cruz,31.701,-111.047,;UT,Rich,41.667,-111.125,
+Rex Ranch Airport|WI,Marquette,43.797,-89.268,ax
+Rex Ranier Dam|AL,Lee,32.703,-85.445,d
+Rex Reeves Elementary School|TX,Randall,34.973,-101.922,s
+Rex Reservoir|CA,Nevada,39.207,-121.137,l;CO,Delta,39.015,-107.657,l;OR,Grant,44.168,-118.939,l;UT,Cache,41.898,-111.507,l;UT,Sevier,38.788,-111.774,l
+Rex School|WA,Douglas,48.057,-119.149,;WI,Dodge,43.400,-88.598,sx
+Rex Sullivan Wildlife Area|IA,Adair,41.176,-94.595,p
+Rex Theatre|PA,Allegheny,40.429,-79.983,
+Rex Thirty-eight Mine|CO,Montrose,38.358,-108.729,n
+Rex Waldrop Dam|AL,Dallas,32.592,-86.960,d
+Rex Waldrop Lake|AL,Dallas,32.589,-86.960,l
+Rex-Pine Mine|NV,White Pine,38.918,-115.329,n
+Rex/Vindicator Mine|MT,Jefferson,46.014,-112.425,n
+Rexall Mine|CO,Clear Creek,39.781,-105.589,n
+Rexburg Cemetery|ID,Madison,43.849,-111.794,g
+Rexburg Police Department|ID,Madison,43.826,-111.783,
+Rexburg-Madison County Airport|ID,Madison,43.834,-111.805,a
+Rexcroft Farm|NY,Greene,42.261,-73.834,
+Rexfield|IA,Monroe,41.082,-92.959,x
+Rexford Airport|KS,Meade,37.446,-100.506,a
+Rexford Bench Campground|MT,Lincoln,48.902,-115.162,
+Rexford Cemetery|KS,Thomas,39.452,-100.738,g;MS,Simpson,32.042,-90.075,g;WI,Outagamie,44.416,-88.560,g
+Rexford Community Church|KS,Thomas,39.469,-100.744,c
+Rexford Dance Studio|IL,Peoria,40.744,-89.576,s
+Rexford Falls|NY,Chenango,42.679,-75.471,f
+Rexford Fire District|NY,Saratoga,42.863,-73.889,
+Rexford Lake|FL,Orange,28.352,-81.641,l;MI,Kent,43.208,-85.765,l
+Rexford Methodist Church|MS,Simpson,32.043,-90.074,c;NY,Saratoga,42.853,-73.889,c
+Rexford School|NY,Saratoga,42.856,-73.888,s;WI,Outagamie,44.403,-88.566,sx
+Rexford Trail|PA,Tioga,41.716,-77.491,t
+Rexford Tunnel|OH,Harrison,40.327,-80.948,v
+Rexford Wastewater Plant|KS,Thomas,39.466,-100.731,
+Rexland Acres Assembly of God Church|CA,Kern,35.307,-118.997,c
+Rexland Acres Park|CA,Kern,35.302,-118.996,p
+Rexland Acres Southern Baptist Church|CA,Kern,35.303,-119.003,c
+Rexleigh Bridge|NY,Washington,43.135,-73.356,r
+Rexmere Lakes|NY,Delaware,42.413,-74.628,l
+Rexmont Number Two Dam|PA,Lebanon,40.277,-76.358,d
+Rexmont Number Two Reservoir|PA,Lebanon,40.276,-76.358,l
+Rexroach Cemetery|WV,Ritchie,39.238,-81.226,g
+Rexroad Airport|WV,Barbour,39.136,-80.210,ax
+Rexroad Cemetery|WV,Lewis,38.885,-80.408,g
+Rexroth Trail|PA,Franklin,40.043,-77.781,t
+Rexs Pit Mine|WY,Sublette,43.053,-110.026,n
+Rexton Lake|MI,Mackinac,46.165,-85.236,l
+Rexton Mennonite Church|MI,Mackinac,46.161,-85.241,c
+Rexton Point|AL,Jackson,34.986,-85.749,
+Rexton Station|MI,Mackinac,46.163,-85.238,

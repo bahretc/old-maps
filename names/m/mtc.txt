@@ -1,0 +1,506 @@
+M T Calf Ranch|IA,O'Brien,43.028,-95.506,
+M and T Center|NY,Erie,42.888,-78.874,
+Mount Cabot|NH,Coos,44.506,-71.414,m
+Mount Cabot School|NH,Coos,44.488,-71.473,s
+Mount Cabot Trail|NH,Coos,44.490,-71.424,t
+Mount Caesar|CT,New London,41.347,-72.221,m;NH,Cheshire,42.869,-72.292,m
+Mount Caesar Cemetery|NH,Cheshire,42.872,-72.283,g
+Mount Caesar Elementary School|NH,Cheshire,42.875,-72.281,s
+Mount Caesar School|NH,Cheshire,42.875,-72.281,s
+Mount Caesar Union Library|NH,Cheshire,42.875,-72.281,
+Mount Caetano|NV,Lander,40.101,-116.678,m
+Mount Cairns|CO,Grand,40.236,-105.747,m
+Mount Callaghan|NV,Lander,39.710,-116.952,m
+Mount Callahan|CO,Garfield,39.440,-108.116,m
+Mount Calm Cemetery|TX,Hill,31.750,-96.894,g;TX,Limestone,31.733,-96.874,g
+Mount Calm Church|AR,Fulton,36.452,-91.994,c;LA,Claiborne,32.914,-92.797,c
+Mount Calm City Hall|TX,Hill,31.757,-96.880,
+Mount Calm Missionary Baptist Church|LA,Webster,32.605,-93.283,c;TX,Harris,29.852,-95.452,c
+Mount Calm School|LA,Claiborne,32.914,-92.797,s
+Mount Calm Volunteer Fire Department|TX,Hill,31.757,-96.879,
+Mount Calowahcan|MT,Lake,47.458,-113.943,m
+Mount Calvaire Cemetery|NH,Coos,44.488,-71.181,g
+Mount Calvary - Grace Lutheran School|WI,La Crosse,43.797,-91.232,s
+Mount Calvary African Methodist Episcopal Church|MD,Baltimore,39.398,-76.595,c;TX,Harris,29.857,-95.450,c
+Mount Calvary American Methodist Episcopal Church|DE,Sussex,38.643,-75.560,c
+Mount Calvary Apostolic Church|CO,Denver,39.709,-104.982,c;IN,Marion,39.833,-86.054,c;NY,Westchester,40.908,-73.848,c;OK,Okmulgee,35.632,-95.959,c;SC,Florence,34.138,-79.945,c
+Mount Calvary Assembly of God Church|UT,Salt Lake,40.664,-111.927,c
+Mount Calvary Baptist Cemetery|LA,Iberia,29.905,-91.662,g
+Mount Calvary Baptist Church|AL,Cherokee,34.493,-85.518,c;AL,Etowah,34.017,-86.078,c;AL,Jefferson,33.507,-86.824,c;AL,Jefferson,33.522,-86.811,cx;AL,Jefferson,33.538,-86.825,cx;AL,Jefferson,33.538,-86.879,c;AL,Jefferson,33.541,-86.829,c;AL,Lowndes,32.088,-86.527,c;AL,Marshall,34.271,-86.212,c;AL,Mobile,30.742,-88.088,c;AL,Mobile,30.759,-88.086,c;AL,Montgomery,32.353,-86.323,c;AL,Talladega,33.432,-85.998,c;AL,Tallapoosa,32.888,-85.966,c;AR,Jefferson,34.191,-91.998,c;AR,Pulaski,34.705,-92.250,c;AR,Union,33.193,-92.668,c;CA,Sacramento,38.629,-121.449,c;CA,San Joaquin,37.929,-121.270,c;DE,New Castle,39.454,-75.708,c;FL,Bay,30.160,-85.660,c;FL,Lake,28.814,-81.862,c;FL,Martin,27.192,-80.244,c;FL,Miami-Dade,25.832,-80.243,c;FL,Sarasota,27.356,-82.526,c;GA,Camden,31.100,-81.621,c;GA,Coweta,33.258,-84.696,c;GA,Crisp,31.968,-83.788,c;GA,Floyd,34.236,-85.164,c;GA,Forsyth,34.118,-84.175,c;GA,Lowndes,30.842,-83.278,c;GA,Richmond,33.462,-81.983,c;IL,Cook,41.692,-87.654,c;IN,Marion,39.654,-85.964,c;IN,Marion,39.807,-86.110,c;KY,Casey,37.309,-84.796,c;LA,Acadia,30.216,-92.385,c;LA,Calcasieu,30.241,-93.198,c;LA,East Baton Rouge,30.457,-91.158,c;LA,Iberia,29.906,-91.661,c;LA,Iberia,30.002,-91.821,c;LA,Orleans,29.980,-90.037,c;LA,Ouachita,32.471,-92.092,c;LA,Rapides,31.290,-92.416,c;LA,St. John the Baptist,30.061,-90.486,c;LA,Tangipahoa,30.650,-90.518,c;MA,Hampden,42.111,-72.603,c;MD,Baltimore (city),39.307,-76.596,c;MD,Montgomery,39.094,-77.144,c;MD,Prince George's,38.949,-76.855,c;MI,Berrien,41.832,-86.252,c;MI,Calhoun,42.255,-84.766,c;MI,Washtenaw,42.251,-83.575,c;MO,Jackson,38.999,-94.557,c;MS,Harrison,30.436,-89.136,c;MS,Lauderdale,32.369,-88.689,c;MS,Pearl River,30.522,-89.678,c;NJ,Bergen,40.900,-73.976,c;NM,Bernalillo,35.155,-106.640,c;NM,Quay,35.172,-103.725,c;NY,Albany,42.640,-73.761,c;NY,Nassau,40.760,-73.577,c;NY,Oneida,43.207,-75.456,c;OH,Cuyahoga,41.571,-81.573,c;OH,Hamilton,39.120,-84.533,c;OH,Knox,40.393,-82.487,c;OH,Montgomery,39.751,-84.244,c;OH,Richland,40.769,-82.515,c;OH,Sandusky,41.339,-83.121,c;OH,Summit,41.083,-81.536,c;OK,Choctaw,34.010,-95.531,c;SC,Chester,34.708,-81.206,c;SC,Greenville,34.838,-82.410,c;SC,Union,34.637,-81.788,c;TN,Knox,35.972,-83.902,c;TN,Shelby,35.175,-90.023,c;TX,Anderson,31.759,-95.644,c;TX,Bexar,29.419,-98.374,c;TX,Bexar,29.429,-98.450,c;TX,Denton,33.208,-97.120,c;TX,Galveston,29.291,-94.825,c;TX,Gregg,32.482,-94.714,c;TX,Harris,29.789,-95.406,c;TX,Henderson,32.215,-95.855,c;TX,Hidalgo,26.198,-98.171,c;TX,Jefferson,29.879,-93.950,c;TX,Lubbock,33.575,-101.853,c;TX,McLennan,31.572,-97.132,c;TX,Orange,30.095,-93.732,c;TX,Smith,32.341,-95.336,c;TX,Tarrant,32.741,-97.315,c;TX,Tarrant,32.741,-97.316,c;TX,Victoria,28.791,-97.004,c;VA,Albemarle,38.057,-78.606,c;VA,Fairfax,38.778,-77.070,c;VA,Fairfax (city),38.837,-77.312,c;VA,Hopewell (city),37.272,-77.313,c;VA,Madison,38.457,-78.248,c;VA,Newport News (city),36.992,-76.411,c;VA,Portsmouth (city),36.830,-76.307,c;VA,Richmond (city),37.521,-77.404,c;WA,Pierce,47.250,-122.448,c;WV,Kanawha,38.361,-81.622,c;WV,Mercer,37.372,-81.107,c
+Mount Calvary Baptist Church Cemetery|AL,Cherokee,34.494,-85.517,g;SC,Dillon,34.416,-79.329,g;SC,Spartanburg,35.007,-81.800,g
+Mount Calvary Baptist Church Graveyard|SC,Spartanburg,34.911,-81.834,g;SC,Union,34.638,-81.787,g
+Mount Calvary Brethren Cemetery|IN,Cass,40.778,-86.261,g
+Mount Calvary Catholic Cemetery|IA,Scott,41.563,-90.564,g;KS,Douglas,38.959,-95.215,g;KS,Jackson,39.471,-95.773,g;KS,Johnson,38.841,-94.815,g;KS,Pottawatomie,39.487,-96.408,g;NM,Colfax,36.890,-104.452,g;OR,Lane,44.020,-123.097,g;UT,Salt Lake,40.776,-111.855,g
+Mount Calvary Catholic Church|MD,Prince George's,38.853,-76.891,c
+Mount Calvary Catholic Church Cemetery|MD,Prince George's,38.853,-76.891,g
+Mount Calvary Cemetery|AL,Bullock,32.008,-85.649,g;AL,Coffee,31.351,-85.991,g;AL,Jefferson,33.735,-86.566,g;AL,Lauderdale,34.802,-87.690,g;AL,Perry,32.395,-87.511,g;AL,Shelby,33.284,-86.681,g;AR,Lincoln,34.124,-91.627,g;AR,Polk,34.577,-94.254,g;AR,Union,33.190,-92.665,g;CA,Alameda,37.718,-122.124,g;CO,Lincoln,39.145,-103.492,g;FL,Gadsden,30.694,-84.624,g;GA,Carroll,33.509,-84.925,g;GA,Coweta,33.256,-84.698,g;GA,Thomas,30.918,-83.820,g;IA,Bremer,42.840,-92.102,g;IA,Cherokee,42.764,-95.584,g;IA,Dubuque,42.531,-90.661,g;IA,Emmet,43.385,-94.503,g;IA,Fayette,42.930,-91.785,g;IA,Fremont,40.872,-95.421,g;IA,Greene,42.027,-94.232,g;IA,Humboldt,42.849,-94.180,g;IA,Johnson,41.730,-91.804,g;IA,Linn,42.010,-91.628,g;IA,Monroe,40.969,-93.051,g;IA,Muscatine,41.556,-91.271,g;ID,Canyon,43.548,-116.552,g;IL,Kankakee,41.117,-87.837,g;IL,LaSalle,41.320,-88.616,g;IL,St. Clair,38.551,-89.907,g;IL,Will,41.555,-88.054,g;IN,Clay,39.416,-87.155,g;IN,Huntington,40.906,-85.517,g;IN,Jasper,40.912,-87.156,g;IN,Knox,38.671,-87.537,g;IN,Newton,40.774,-87.286,g;IN,St. Joseph,41.572,-86.263,g;KS,Atchison,39.596,-95.131,g;KS,Cloud,39.592,-97.414,g;KS,Dickinson,38.639,-97.215,g;KS,Doniphan,39.760,-94.959,g;KS,Douglas,38.769,-95.205,g;KS,Franklin,38.622,-95.251,g;KS,Jefferson,39.091,-95.391,g;KS,Labette,37.358,-95.286,g;KS,Leavenworth,39.265,-94.922,g;KS,Lyon,38.528,-95.978,g;KS,Marion,38.230,-96.959,g;KS,Norton,39.651,-99.740,g;KS,Osage,38.651,-95.840,g;KS,Osage,38.753,-95.705,g;KS,Pottawatomie,39.202,-96.046,g;KS,Rawlins,39.814,-101.057,g;KS,Saline,38.839,-97.577,g;KS,Saline,38.925,-97.389,g;KS,Shawnee,39.053,-95.737,g;KS,Wyandotte,39.118,-94.677,g;KY,Hancock,37.900,-86.777,g;LA,Acadia,30.328,-92.229,g;LA,Ascension,30.158,-91.009,g;LA,Avoyelles,30.997,-91.848,g;LA,Bienville,32.568,-92.952,g;LA,Iberville,30.185,-91.149,g;LA,St. James,30.056,-90.890,g;LA,St. Landry,30.496,-92.372,g;MD,Anne Arundel,39.212,-76.604,g;ME,Androscoggin,44.009,-70.054,g;ME,Hancock,44.552,-68.394,g;MI,Barry,42.644,-85.308,g;MI,Ingham,42.694,-84.263,g;MI,Ionia,42.989,-84.849,g;MI,Kent,42.985,-85.704,g;MI,Lapeer,43.020,-83.086,g;MI,Leelanau,44.880,-85.777,g;MI,Muskegon,43.418,-86.373,g;MI,Oceana,43.748,-86.338,g;MI,Presque Isle,45.368,-83.776,g;MI,Saginaw,43.163,-84.120,g;MI,Washtenaw,42.334,-84.080,g;MN,Becker,46.985,-95.338,g;MN,Douglas,46.051,-95.313,g;MN,Houston,43.762,-91.362,g;MO,Franklin,38.506,-91.134,g;MO,Lawrence,36.950,-93.919,g;MO,Lawrence,36.955,-93.721,g;MO,Vernon,37.849,-94.373,g;MS,Pike,31.073,-90.477,g;MS,Sunflower,33.518,-90.747,g;MS,Winston,33.005,-89.231,g;NC,Randolph,35.710,-79.794,g;ND,LaMoure,46.356,-98.705,g;ND,Sargent,46.107,-97.800,g;NE,Douglas,41.267,-96.248,g;NH,Cheshire,42.906,-72.213,g;NH,Grafton,43.636,-72.256,g;NH,Hillsborough,42.838,-71.738,g;NH,Hillsborough,43.005,-71.486,g;NH,Hillsborough,43.008,-71.919,g;NH,Merrimack,43.315,-71.336,g;NJ,Atlantic,39.398,-74.551,g;NJ,Atlantic,39.399,-74.551,g;NJ,Gloucester,39.733,-75.237,g;NJ,Monmouth,40.226,-74.047,g;NJ,Morris,40.992,-74.341,g;NJ,Union,40.634,-74.235,g;NM,Bernalillo,35.102,-106.636,g;NM,San Miguel,35.604,-105.246,g;NM,Torrance,34.634,-106.236,g;NY,Erie,42.937,-78.788,g;NY,Niagara,43.155,-78.703,g;NY,Otsego,42.467,-75.009,g;NY,Ulster,41.944,-73.988,g;NY,Westchester,41.057,-73.785,g;OH,Adams,38.998,-83.611,g;OH,Athens,39.339,-82.102,g;OH,Belmont,40.021,-80.754,g;OH,Clark,40.012,-83.839,g;OH,Columbiana,40.863,-80.766,g;OH,Franklin,39.948,-83.024,g;OH,Guernsey,39.969,-81.560,g;OH,Guernsey,40.012,-81.626,g;OH,Jefferson,40.365,-80.646,g;OH,Knox,40.405,-82.485,g;OH,Licking,40.036,-82.403,g;OH,Madison,39.936,-83.277,g;OH,Muskingum,39.944,-82.032,g;OH,Putnam,40.899,-84.304,g;OR,Klamath,42.189,-121.662,g;OR,Marion,45.075,-122.794,g;OR,Multnomah,45.519,-122.736,g;PA,Allegheny,40.467,-80.083,g;PA,Clarion,41.064,-79.640,g;PA,Fayette,40.071,-79.378,g;PA,Monroe,40.993,-75.362,g;RI,Providence,41.920,-71.384,g;SC,Allendale,33.090,-81.238,g;SC,Berkeley,33.291,-79.787,g;SC,Orangeburg,33.535,-80.902,g;SD,Hand,44.783,-99.110,g;SD,Pennington,44.063,-103.260,g;TN,Madison,35.633,-88.807,g;TX,Brazos,30.690,-96.359,g;TX,Dallas,32.928,-96.779,g;TX,Refugio,28.302,-97.283,g;TX,Travis,30.285,-97.725,g;VA,Albemarle,38.058,-78.611,g;VA,Cumberland,37.607,-78.163,g;VA,Page,38.630,-78.424,g;VA,Portsmouth (city),36.826,-76.323,g;VA,Prince William,38.849,-77.553,g;VA,Richmond (city),37.534,-77.466,g;VT,Caledonia,44.433,-72.012,g;VT,Chittenden,44.488,-73.204,g;VT,Chittenden,44.518,-73.256,g;VT,Franklin,44.822,-73.091,g;WI,Brown,44.457,-88.099,g;WI,Waushara,44.214,-89.034,g;WV,Jackson,38.799,-81.687,g;WV,Marion,39.460,-80.223,g;WV,Monongalia,39.552,-79.942,g;WV,Ohio,40.060,-80.671,g;WV,Taylor,39.349,-80.017,g
+Mount Calvary Chapel|LA,St. Helena,30.653,-90.623,c
+Mount Calvary Christian Academy|IL,Cook,41.692,-87.652,s
+Mount Calvary Christian Academy of Higher Learning|OH,Mahoning,41.081,-80.660,s
+Mount Calvary Christian Bible Church|MI,Kalamazoo,42.306,-85.589,c
+Mount Calvary Christian Church|MD,Baltimore (city),39.302,-76.592,c
+Mount Calvary Christian Methodist Episcopal Church|NY,Westchester,40.911,-73.835,c
+Mount Calvary Church|AL,Barbour,32.053,-85.261,c;AL,Bullock,32.005,-85.650,c;AL,Dallas,32.355,-87.156,c;AL,DeKalb,34.557,-85.874,c;AL,Geneva,31.026,-85.515,c;AL,Marion,33.949,-87.801,c;AL,Perry,32.390,-87.509,c;AL,Pickens,33.224,-88.124,c;AL,St. Clair,33.681,-86.282,c;AL,Sumter,32.867,-88.324,cx;AR,Arkansas,34.527,-91.362,c;AR,Drew,33.485,-91.503,c;AR,Independence,35.586,-91.610,c;AR,Lincoln,34.124,-91.627,cx;FL,Gadsden,30.694,-84.624,c;FL,Polk,28.064,-81.967,c;GA,Baldwin,33.171,-83.382,c;GA,Ben Hill,31.737,-83.129,c;GA,Bleckley,32.514,-83.305,c;GA,Brantley,31.151,-82.152,c;GA,Carroll,33.509,-84.925,c;GA,Cherokee,34.292,-84.435,c;GA,Clay,31.522,-84.965,c;GA,Cobb,33.947,-84.609,c;GA,Coffee,31.564,-82.798,c;GA,Elbert,34.109,-82.861,cx;GA,Greene,33.475,-83.246,c;GA,Lamar,33.098,-84.238,c;GA,Laurens,32.361,-82.895,c;GA,Lee,31.667,-84.172,c;GA,Lowndes,30.734,-83.266,c;GA,Macon,32.417,-84.020,c;GA,Mitchell,31.434,-84.118,c;GA,Monroe,32.865,-83.892,cx;GA,Montgomery,32.091,-82.482,c;GA,Randolph,31.654,-84.633,c;GA,Spalding,33.333,-84.249,c;GA,Telfair,31.952,-82.807,c;GA,Thomas,30.918,-83.821,c;GA,Tift,31.480,-83.577,c;GA,Whitfield,34.938,-84.949,c;GA,Whitfield,34.939,-84.951,c;IN,Greene,39.083,-86.869,c;IN,Martin,38.730,-86.900,c;IN,Monroe,39.123,-86.490,c;IN,Owen,39.292,-86.919,c;IN,Sullivan,39.051,-87.358,c;KY,Russell,37.140,-85.053,c;LA,Acadia,30.339,-92.251,c;LA,Ascension,30.240,-90.989,c;LA,Avoyelles,30.997,-91.848,c;LA,East Feliciana,30.984,-90.976,c;LA,Iberville,30.187,-91.150,c;LA,St. James,30.057,-90.889,c;LA,Terrebonne,29.493,-90.573,c;MA,Hampden,42.086,-72.558,c;MA,Middlesex,42.475,-71.461,c;MD,Caroline,38.726,-75.915,c;MD,Harford,39.518,-76.193,c;MD,Montgomery,39.124,-76.965,c;MD,St. Mary's,38.475,-76.784,c;MI,Allegan,42.455,-86.073,c;MO,Crawford,38.145,-91.257,c;MO,Douglas,36.973,-92.725,cx;MO,Franklin,38.397,-90.821,c;MO,Greene,37.328,-93.117,c;MO,Maries,38.271,-91.797,c;MO,Morgan,38.354,-93.004,c;MO,Shannon,36.929,-91.603,c;MS,Bolivar,33.651,-90.659,c;MS,Holmes,33.085,-89.910,c;MS,Jasper,32.202,-89.296,c;MS,Pike,31.070,-90.481,c;MS,Scott,32.443,-89.341,c;MS,Sunflower,33.518,-90.738,c;MS,Washington,33.331,-91.109,c;MS,Winston,33.006,-89.232,c;NC,Avery,36.170,-81.855,c;NC,Bladen,34.567,-78.550,c;NC,Brunswick,34.256,-78.005,c;NC,Burke,35.670,-81.509,c;NC,Cabarrus,35.492,-80.600,c;NC,Cleveland,35.373,-81.618,c;NC,Columbus,34.442,-78.788,c;NC,Cumberland,34.973,-78.866,c;NC,Cumberland,34.985,-79.029,c;NC,Duplin,34.940,-78.071,c;NC,Greene,35.426,-77.584,c;NC,Greene,35.546,-77.820,c;NC,Greene,35.584,-77.779,c;NC,Halifax,36.137,-77.569,c;NC,Hoke,34.996,-79.241,c;NC,Iredell,36.045,-80.879,c;NC,Lincoln,35.519,-81.442,c;NC,McDowell,35.664,-82.035,c;NC,Pitt,35.614,-77.389,c;NC,Rowan,35.673,-80.492,c;NC,Surry,36.501,-80.580,c;NC,Vance,36.499,-78.433,c;NC,Wake,35.895,-78.478,c;NJ,Atlantic,39.443,-74.811,c;NJ,Camden,39.850,-75.070,c;NJ,Gloucester,39.732,-75.230,c;OH,Clark,39.957,-83.862,c;OH,Stark,40.774,-81.110,c;PA,Allegheny,40.522,-80.039,c;PA,Cambria,40.283,-78.865,c;PA,Lancaster,40.164,-76.606,c;PA,Somerset,39.978,-79.119,c;PA,Somerset,40.016,-79.160,c;PA,Washington,40.087,-80.075,c;PA,Washington,40.264,-80.476,c;RI,Providence,41.804,-71.413,c;SC,Abbeville,34.238,-82.303,c;SC,Allendale,33.087,-81.241,c;SC,Barnwell,33.409,-81.341,c;SC,Beaufort,32.234,-80.746,c;SC,Darlington,34.311,-80.068,c;SC,Dillon,34.415,-79.328,c;SC,Edgefield,33.878,-81.854,c;SC,Horry,33.901,-78.880,c;SC,Jasper,32.332,-81.100,c;SC,Kershaw,34.484,-80.682,c;SC,Lee,34.153,-80.425,c;SC,Orangeburg,33.535,-80.901,c;SC,Pickens,34.782,-82.622,c;SC,Richland,33.959,-80.975,cx;SC,Saluda,33.910,-81.563,c;SC,York,34.844,-80.986,c;TN,Davidson,36.242,-86.741,c;TN,Giles,35.180,-87.089,c;TN,Hamilton,35.100,-85.171,c;TN,Knox,36.039,-83.977,c;TN,Marion,35.220,-85.461,c;TX,Dallas,32.734,-96.690,c;TX,Galveston,29.291,-94.825,c;TX,Kaufman,32.744,-96.329,c;TX,Liberty,30.247,-94.693,c;TX,Liberty,30.262,-94.680,c;TX,Panola,32.105,-94.322,c;TX,Robertson,30.951,-96.588,c;TX,Victoria,28.791,-97.004,c;TX,Walker,30.723,-95.522,c;TX,Washington,30.237,-96.126,c;VA,Campbell,37.070,-78.893,c;VA,Caroline,38.026,-77.350,c;VA,Charlotte,36.992,-78.603,c;VA,Cumberland,37.607,-78.162,c;VA,Dinwiddie,37.043,-77.644,c;VA,Fairfax,38.778,-77.070,c;VA,Franklin,37.042,-79.874,c;VA,Greensville,36.755,-77.651,c;VA,Henry,36.723,-80.020,c;VA,Isle of Wight,36.922,-76.579,c;VA,Montgomery,37.155,-80.313,c;VA,New Kent,37.472,-77.103,c;VA,Northampton,37.535,-75.807,c;VA,Nottoway,37.231,-78.066,c;VA,Orange,38.251,-78.018,c;VA,Patrick,36.567,-80.480,cx;VA,Patrick,36.651,-80.274,c;VA,Pittsylvania,36.648,-79.684,c;VA,Powhatan,37.530,-77.849,c;VA,Prince William,38.849,-77.553,c;WV,Jackson,38.798,-81.688,cx;WV,Monongalia,39.551,-79.940,c
+Mount Calvary Church Cemetery|VA,Orange,38.251,-78.019,g
+Mount Calvary Church Charismatic Believers|LA,Lafayette,30.248,-92.029,c
+Mount Calvary Church of Christ Cemetery|VA,Shenandoah,38.873,-78.553,g
+Mount Calvary Church of God|NJ,Essex,40.735,-74.201,c;OH,Lucas,41.664,-83.493,c
+Mount Calvary Church of God Holiness|IL,Cook,41.788,-87.630,c
+Mount Calvary Church of God and Christ|OH,Hamilton,39.149,-84.505,c
+Mount Calvary Church of God in Christ|FL,Brevard,28.676,-80.843,c;IL,Cook,41.890,-87.763,c;IL,DuPage,41.839,-88.099,c;IL,McDonough,40.466,-90.650,c;IL,Stephenson,42.303,-89.607,c;LA,Orleans,29.978,-90.072,c;NY,Nassau,40.688,-73.612,c;NY,Ontario,42.872,-76.978,c;OH,Franklin,39.936,-82.969,c;OH,Trumbull,41.221,-80.799,c;TN,Shelby,35.091,-90.063,c;TX,Coleman,31.824,-99.416,c
+Mount Calvary Community Church|NE,Douglas,41.300,-95.993,c;VA,Fairfax,38.770,-77.153,c
+Mount Calvary Deliverance Church|CT,New Haven,41.332,-72.896,c
+Mount Calvary Episcopal Church|CA,Los Angeles,33.989,-118.350,c;MD,Baltimore (city),39.299,-76.622,c;PA,Cumberland,40.243,-76.926,c
+Mount Calvary Evangelical Lutheran Church|IA,Wright,42.664,-93.906,c;LA,Orleans,29.979,-90.080,c;SC,Aiken,33.774,-81.694,c;WI,La Crosse,43.797,-91.232,c;WI,Milwaukee,43.071,-87.979,c;WI,Outagamie,44.270,-88.329,c
+Mount Calvary Evangelical Lutheran School|WI,Waukesha,43.011,-88.258,s
+Mount Calvary Family Worship Center|UT,Salt Lake,40.704,-111.967,c
+Mount Calvary Fellowship Church|TX,Tom Green,31.429,-100.455,c
+Mount Calvary Fire Baptized Holiness Church|OH,Butler,39.390,-84.568,c
+Mount Calvary Fire Department / Mount Calvary Ambulance Service|WI,Fond du Lac,43.827,-88.240,
+Mount Calvary Free Will Baptist Church|FL,Volusia,29.024,-81.312,c
+Mount Calvary Holiness Church|MD,Wicomico,38.398,-75.470,c;SC,Berkeley,33.290,-79.788,c
+Mount Calvary Holy Church|DC,District of Columbia,38.962,-77.005,c;NC,Durham,35.991,-78.878,c;NC,Wake,35.737,-78.610,c;NY,Richmond,40.632,-74.129,c;OH,Franklin,39.973,-82.969,c
+Mount Calvary Holy Church Child Development Center|DC,District of Columbia,38.962,-77.006,
+Mount Calvary Holy Church of America|NY,Erie,42.939,-78.815,c;WI,Milwaukee,43.058,-87.919,c
+Mount Calvary Holy Church of Deliverance|DC,District of Columbia,38.962,-77.006,c
+Mount Calvary Independent Baptist Church|KY,Jefferson,38.154,-85.807,c
+Mount Calvary Independent Methodist Church|OH,Montgomery,39.781,-84.204,c
+Mount Calvary Interdenominational Church|IL,Cook,41.707,-87.628,c;IN,Lake,41.593,-87.359,c
+Mount Calvary Lutheran Church|AL,Mobile,30.666,-88.078,c;AZ,Maricopa,33.511,-112.082,c;CA,Los Angeles,34.058,-118.397,c;CA,Tuolumne,38.060,-120.199,c;CO,Denver,39.767,-104.959,c;CO,Gunnison,38.552,-106.928,c;IA,Montgomery,40.931,-94.974,c;IA,Warren,41.368,-93.560,c;IL,Cook,41.659,-87.654,c;IL,Cook,41.987,-87.700,c;IL,Macon,39.818,-88.955,c;IL,Peoria,40.720,-89.607,c;KS,Marshall,39.847,-96.636,c;KS,Pottawatomie,39.218,-96.308,c;MI,Macomb,42.459,-83.024,c;MI,Montcalm,43.176,-85.268,c;MN,Douglas,46.043,-95.293,c;MN,Hennepin,44.884,-93.251,c;MT,Lake,47.679,-114.168,c;MT,Rosebud,45.886,-106.628,c;NE,Douglas,41.252,-95.999,c;NE,Morrill,41.764,-103.326,c;NE,Nance,41.362,-97.971,c;NE,Phelps,40.449,-99.370,c;NY,Schuyler,42.346,-76.850,c;OH,Cuyahoga,41.459,-81.778,c;OK,Blaine,35.850,-98.416,c;PA,Erie,42.094,-80.105,c;TX,Bexar,29.490,-98.449,c;VA,Page,38.630,-78.423,c;VA,Shenandoah,38.745,-78.643,c;WI,Marathon,44.884,-89.619,c;WI,Rock,42.690,-89.035,c
+Mount Calvary Lutheran Church of Brentwood|MO,St. Louis,38.618,-90.357,c
+Mount Calvary Lutheran Elementary School|NE,Douglas,41.252,-95.991,s
+Mount Calvary Lutheran Preschool|MN,Hennepin,44.884,-93.251,s
+Mount Calvary Lutheran School|AZ,Coconino,35.227,-111.660,s;MI,Montcalm,43.176,-85.268,s;WI,Milwaukee,43.071,-87.979,s;WI,Outagamie,44.270,-88.329,s
+Mount Calvary Methodist Cemetery|PA,Adams,39.900,-77.353,g
+Mount Calvary Methodist Church|MD,Anne Arundel,38.821,-76.663,c
+Mount Calvary Methodist Protestant Church|WV,Monongalia,39.551,-79.940,cx
+Mount Calvary Missionary Baptist Church|AL,Coffee,31.363,-85.994,c;AR,Crittenden,35.140,-90.177,c;CA,Alameda,37.784,-122.236,c;CA,Riverside,33.999,-117.400,c;FL,Broward,26.237,-80.133,c;FL,Marion,29.132,-82.201,c;FL,Orange,28.528,-81.433,c;FL,Volusia,29.025,-80.930,c;GA,Grady,30.873,-84.214,c;IA,Black Hawk,42.508,-92.331,c;IL,Cook,41.642,-87.714,c;IL,Cook,41.866,-87.731,c;KY,Fayette,37.992,-84.374,c;MI,Genesee,43.058,-83.694,c;MS,Hinds,32.312,-90.293,c;NC,New Hanover,34.247,-77.940,c;PA,Westmoreland,40.569,-79.767,c;TN,Davidson,36.116,-86.742,c;TN,Davidson,36.163,-86.815,c;TN,Shelby,35.104,-90.051,c;TX,Harris,29.670,-95.358,c
+Mount Calvary Missionary Church|FL,Hendry,26.739,-80.944,c
+Mount Calvary Monastery|CA,Santa Barbara,34.458,-119.689,c
+Mount Calvary Pentecoastal Church|OH,Mahoning,41.082,-80.660,c
+Mount Calvary Pentecostal Church|DE,Sussex,38.857,-75.349,c
+Mount Calvary Polish Cemetery|MI,Cheboygan,45.562,-84.590,g
+Mount Calvary Presbyterian Church|AL,Jefferson,33.735,-86.566,c;SC,Spartanburg,34.803,-81.916,c
+Mount Calvary Presbyterian Church Graveyard|SC,Spartanburg,34.803,-81.916,g
+Mount Calvary Primitive Baptist Church|AL,Mobile,30.725,-88.111,c;TX,Travis,30.335,-97.696,c
+Mount Calvary School|AL,Dallas,32.063,-87.131,s;AL,Tuscaloosa,33.137,-87.329,sx;GA,Putnam,33.263,-83.368,sx;IL,Madison,38.948,-89.657,sx;IN,Allen,41.021,-85.170,s;MD,Harford,39.515,-76.192,sx;MD,Prince George's,38.852,-76.890,s;MI,Wayne,42.428,-82.975,s;MO,Andrew,40.018,-94.827,s;MO,St. Louis,38.619,-90.358,s;OH,Cuyahoga,41.459,-81.778,s;SC,Allendale,33.088,-81.241,sx;SC,Dillon,34.416,-79.328,sx;SC,Edgefield,33.878,-81.854,sx;SC,Horry,33.901,-78.880,sx;SC,Orangeburg,33.535,-80.902,sx;SC,Union,34.638,-81.788,sx;SC,York,34.844,-80.986,sx
+Mount Calvary Star Baptist Church|MD,Baltimore (city),39.311,-76.583,c
+Mount Calvary Station|NJ,Atlantic,39.399,-74.550,
+Mount Calvary Temple Church of God in Christ|DE,New Castle,39.744,-75.543,c
+Mount Calvary Third Baptist Church|LA,East Baton Rouge,30.430,-91.175,c
+Mount Calvary United Church of Christ|NC,Durham,35.968,-78.891,c
+Mount Calvary United Methodist Church|DE,Sussex,38.749,-75.602,c;MD,Anne Arundel,39.039,-76.495,c;MD,Wicomico,38.319,-75.614,c;MO,Jackson,39.102,-94.478,c;TX,Wichita,33.918,-98.489,c
+Mount Calvary Warriors Church|MO,St. Louis,38.676,-90.291,c
+Mount Calvary Way of the Cross Church|MD,Prince George's,38.893,-76.879,c
+Mount Calvary of the Pentecostal Faith Church|MD,Baltimore (city),39.303,-76.626,c
+Mount Calvert Church|NC,Durham,36.154,-78.871,c;NC,Richmond,34.925,-79.723,c
+Mount Calvert Point|MD,Prince George's,38.784,-76.713,
+Mount Calvery Baptist Church|OK,Comanche,34.593,-98.411,c
+Mount Calvery Cemetery|MS,Tallahatchie,33.863,-90.246,g;SC,Horry,33.897,-78.639,g
+Mount Calvery Church|GA,Hall,34.180,-83.906,c;MS,Tallahatchie,33.863,-90.246,c;SC,Horry,33.898,-78.651,c
+Mount Calvery Free Will Baptist Church|FL,Volusia,29.008,-81.317,c
+Mount Calvery School|AL,Lee,32.517,-85.470,sx
+Mount Calvin Church|GA,Putnam,33.263,-83.368,c
+Mount Cameahwait|MT,Flathead,48.228,-113.699,m
+Mount Cameron|CO,Park,39.346,-106.119,m;WA,Jefferson,47.825,-123.328,m
+Mount Cammerer|NC,Haywood,35.764,-83.161,m
+Mount Cammerer Lookout Tower|NC,Haywood,35.763,-83.161,
+Mount Cana Church|MS,Attala,32.964,-89.423,c;VA,Halifax,36.671,-78.809,c
+Mount Cana Missionary Baptist Church|CA,Contra Costa,37.934,-122.337,c
+Mount Canaan Baptist Church|AL,Talladega,33.434,-86.108,c;AR,Clark,33.914,-93.152,c;CA,Alameda,37.829,-122.275,c;FL,Duval,30.334,-81.718,c;FL,Escambia,30.425,-87.217,c;LA,Beauregard,30.855,-93.279,c;LA,Caddo,32.513,-93.765,c;LA,East Baton Rouge,30.493,-91.133,c;SC,Chesterfield,34.645,-80.397,c;TN,Hamilton,35.069,-85.247,c;TX,Harris,29.637,-95.326,c;TX,Harris,29.828,-95.284,c;TX,Lamar,33.648,-95.556,c
+Mount Canaan Chapel|KY,Powell,37.797,-83.839,c
+Mount Canaan Church|AL,Bullock,32.217,-85.604,c;AL,Covington,31.512,-86.445,c;AL,Crenshaw,31.919,-86.242,c;AL,Lowndes,32.323,-86.559,c;AL,Russell,32.189,-85.049,c;AL,Shelby,33.433,-86.444,c;AL,Wilcox,31.857,-87.051,c;AR,Lee,34.851,-91.083,c;AR,Monroe,34.850,-91.233,c;AR,Nevada,33.750,-93.289,cx;LA,Bossier,32.461,-93.531,c;LA,Bossier,32.667,-93.522,c;MS,Amite,31.258,-90.571,c;SC,Edgefield,33.626,-81.975,cx
+Mount Canaan Church Cemetery|SC,Chesterfield,34.645,-80.396,g
+Mount Canaan Elementary School|AL,Elmore,32.603,-86.210,s
+Mount Canaan Missionary Baptist Church|AL,Elmore,32.603,-86.208,c;FL,Marion,29.179,-82.054,c;LA,Tangipahoa,30.795,-90.468,c
+Mount Canaan School|AL,Bullock,32.217,-85.603,s
+Mount Canana Church|AL,Jefferson,33.649,-86.611,c
+Mount Canary Company Log Pond|OR,Lane,43.928,-124.029,l
+Mount Candy|CO,Routt,40.668,-106.909,m
+Mount Caney Church|AR,Nevada,33.751,-93.288,c
+Mount Canion Church|LA,Tangipahoa,30.796,-90.465,c
+Mount Canna Church|MS,Copiah,31.920,-90.484,c
+Mount Cannan Church|MS,Adams,31.587,-91.340,cx
+Mount Cannon|MT,Flathead,48.692,-113.775,m
+Mount Cannon Baptist Church|AR,Hempstead,33.679,-93.585,c;TX,Jefferson,30.121,-94.121,c
+Mount Cannon Church|MS,Pike,31.233,-90.268,c
+Mount Canoe|NJ,Mercer,40.333,-74.857,m
+Mount Capers Cemetery|TX,San Jacinto,30.825,-95.258,g
+Mount Carberry|NH,Coos,44.459,-71.166,m
+Mount Carbon|CO,Jefferson,39.649,-105.136,m;IL,Jackson,37.745,-89.320,m
+Mount Carbon Cemetery|IL,Jackson,37.747,-89.323,g;WV,Fayette,38.143,-81.291,g
+Mount Carbon Elementary School|CO,Jefferson,39.614,-105.142,s
+Mount Carbon Fire Company 1 Station 2|PA,Schuylkill,40.673,-76.192,
+Mount Carbon Fire Company District 53 Station 1|PA,Schuylkill,40.673,-76.192,
+Mount Cardigan|NH,Grafton,43.650,-71.915,m
+Mount Cardigan State Park|NH,Grafton,43.656,-71.910,p
+Mount Cardwell|UT,Wasatch,40.663,-110.911,m
+Mount Carey|MT,Madison,44.844,-112.075,m
+Mount Carey Church|AL,Bullock,32.182,-85.742,c;MS,Sunflower,33.580,-90.529,cx
+Mount Carillon|CA,Inyo,36.592,-118.278,m
+Mount Carlo|ME,Oxford,44.489,-71.008,m
+Mount Carlyle|VA,Highland,38.265,-79.565,m
+Mount Carman Cemetery|WV,Monroe,37.494,-80.770,g
+Mount Carman Church|WV,Monroe,37.500,-80.775,c
+Mount Carmel|AL,Crenshaw,32.021,-86.349,m;AL,Perry,32.706,-87.459,x;CA,Monterey,36.386,-121.788,m;CT,New Haven,41.430,-72.887,m;GA,Columbia,33.606,-82.413,m;KS,Crawford,37.464,-94.986,x;MA,Plymouth,41.919,-70.836,m;MO,Audrain,39.168,-91.489,x;OR,Baker,45.000,-118.039,x;TX,Johnson,32.421,-97.403,c;VT,Rutland,43.774,-72.920,m
+Mount Carmel - Holy Rosary School|NY,New York,40.797,-73.932,s
+Mount Carmel - Saint Benedicta School|NY,Richmond,40.633,-74.126,s
+Mount Carmel Academy|IN,Marion,39.836,-85.993,s;KS,Sedgwick,37.685,-97.379,sx;KS,Sedgwick,37.695,-97.238,s
+Mount Carmel Academy High School|LA,Orleans,30.019,-90.110,s
+Mount Carmel African Methodist Episcopal Church|NY,Westchester,40.908,-73.790,c;SC,Charleston,32.797,-79.951,c
+Mount Carmel African Methodist Episcopal Church Graveyard|SC,Laurens,34.647,-82.152,g
+Mount Carmel Area Rescue Squad Station 5|PA,Northumberland,40.799,-76.408,
+Mount Carmel Assembly of God Church|OH,Clermont,39.109,-84.301,c
+Mount Carmel Associate Reformed Presbyterian Church|MS,Marshall,34.951,-89.636,cx
+Mount Carmel Baptist Cemetery|MS,Winston,32.993,-89.067,g
+Mount Carmel Baptist Church|AL,Bibb,33.132,-87.130,c;AL,Bullock,32.105,-85.887,c;AL,Chilton,32.740,-86.833,c;AL,Chilton,32.865,-86.757,c;AL,Etowah,34.025,-86.026,c;AL,Greene,32.992,-87.981,c;AL,Houston,31.180,-85.233,c;AL,Mobile,30.727,-88.098,c;AL,Talladega,33.372,-86.326,c;AL,Winston,34.162,-87.466,c;CA,Alameda,37.807,-122.295,c;DC,District of Columbia,38.902,-77.015,c;FL,Alachua,29.659,-82.291,c;FL,Columbia,30.155,-82.719,c;FL,Duval,30.340,-81.651,c;FL,Orange,28.603,-81.371,c;FL,Volusia,29.263,-81.039,c;GA,Charlton,30.835,-82.001,c;GA,Crawford,32.680,-84.088,c;GA,Henry,33.470,-84.040,c;GA,Wilkes,33.727,-82.734,c;IL,Cook,41.894,-87.771,c;IL,Cook,42.052,-87.701,c;IL,Fulton,40.551,-90.028,c;IL,Lake,42.465,-87.878,c;IN,Marion,39.821,-86.073,c;KY,Clark,38.068,-84.103,c;KY,Jefferson,38.235,-85.771,c;LA,East Baton Rouge,30.463,-91.153,c;LA,East Baton Rouge,30.487,-91.137,c;LA,Iberia,29.891,-91.733,c;LA,Orleans,29.972,-90.018,c;LA,Orleans,29.980,-90.063,c;LA,Rapides,31.291,-92.447,c;LA,Sabine,31.469,-93.379,c;LA,Vernon,30.915,-93.447,c;LA,Washington,30.774,-89.849,c;MA,Plymouth,41.841,-70.748,c;MD,Baltimore (city),39.318,-76.614,c;MD,Cecil,39.605,-75.940,c;MD,Somerset,38.199,-75.688,c;MI,Genesee,43.061,-83.724,c;MO,Morgan,38.583,-92.884,c;MS,Forrest,31.335,-89.290,c;NC,Surry,36.543,-80.646,c;NE,Douglas,41.306,-95.952,c;NE,Sarpy,41.147,-95.929,c;NM,Doña Ana,32.312,-106.778,c;NY,Bronx,40.831,-73.897,c;NY,Kings,40.689,-73.932,c;NY,Putnam,41.428,-73.679,c;NY,Westchester,40.934,-73.893,c;OH,Franklin,39.918,-82.979,c;OH,Gallia,38.923,-82.292,c;OH,Hamilton,39.211,-84.389,c;OH,Summit,41.059,-81.487,c;OK,Garvin,34.649,-97.168,c;OK,Oklahoma,35.508,-97.490,c;SC,Florence,34.203,-79.770,cx;SC,Marion,34.208,-79.262,c;SC,Orangeburg,33.582,-80.820,c;SC,Pickens,34.898,-82.544,c;TN,Bradley,35.021,-84.936,c;TN,Davidson,36.174,-86.799,c;TX,Galveston,29.458,-95.049,c;TX,Harris,29.755,-95.379,c;TX,Harris,29.776,-95.321,c;TX,Lamar,33.665,-95.555,c;TX,McLennan,31.567,-97.151,c;TX,Midland,32.027,-102.069,c;TX,Smith,32.178,-95.241,c;TX,Tarrant,32.733,-97.311,c;VA,Danville (city),36.593,-79.378,c;VA,Lynchburg (city),37.426,-79.149,c;VA,Page,38.612,-78.455,c;VA,Page,38.664,-78.461,c;VA,Portsmouth (city),36.816,-76.329,c;VA,Richmond (city),37.528,-77.412,c;WI,Milwaukee,43.062,-87.935,c;WV,Harrison,39.168,-80.503,c
+Mount Carmel Baptist Church Cemetery|AL,Winston,34.162,-87.466,g;MO,Morgan,38.583,-92.884,g;NY,Putnam,41.429,-73.678,g;SC,Orangeburg,33.581,-80.820,g;VA,Page,38.613,-78.454,g
+Mount Carmel Baptist Church Graveyard|SC,Pickens,34.898,-82.544,g
+Mount Carmel Borough Police Department|PA,Northumberland,40.796,-76.415,
+Mount Carmel Camp|MN,Douglas,45.981,-95.362,
+Mount Carmel Camp Meeting Ground|SC,Lancaster,34.597,-80.779,
+Mount Carmel Campground|SC,McCormick,33.958,-82.539,
+Mount Carmel Catholic Cemetery|MI,Manistee,44.230,-86.326,g;ND,Cavalier,48.935,-98.388,g;PA,Allegheny,40.467,-79.879,g;WV,Wood,39.273,-81.522,g
+Mount Carmel Catholic Church|VT,Chittenden,44.317,-73.189,c
+Mount Carmel Catholic High School|LA,Iberia,30.006,-91.817,s
+Mount Carmel Cemetery|AL,Bibb,33.130,-87.130,g;AL,Bullock,32.105,-85.885,g;AL,Butler,31.736,-86.532,g;AL,Chilton,32.740,-86.832,g;AL,Chilton,32.865,-86.758,g;AL,Clay,33.167,-85.799,g;AL,Covington,31.471,-86.578,g;AL,Cullman,34.183,-86.751,g;AL,Dale,31.570,-85.442,g;AL,Geneva,31.164,-85.916,g;AL,Lamar,33.531,-88.022,g;AL,Marion,34.298,-87.988,g;AL,Morgan,34.326,-86.808,g;AL,St. Clair,33.607,-86.304,g;AL,Tuscaloosa,33.088,-87.773,g;AL,Walker,33.752,-87.184,g;AL,Washington,31.652,-88.284,g;AL,Wilcox,31.881,-87.281,g;AR,Chicot,33.099,-91.265,g;AR,Dallas,33.883,-92.778,g;AR,Lonoke,34.939,-92.008,g;AR,Pope,35.398,-93.265,g;AR,Sharp,35.995,-91.665,g;CA,Los Angeles,33.975,-118.144,g;CO,Baca,37.074,-102.379,g;FL,Columbia,30.154,-82.719,g;GA,Banks,34.347,-83.576,g;GA,Calhoun,31.588,-84.541,g;GA,Carroll,33.575,-84.974,g;GA,Carroll,33.790,-85.023,g;GA,Charlton,30.851,-82.001,g;GA,Crawford,32.775,-84.121,g;GA,Laurens,32.423,-83.058,g;GA,Marion,32.213,-84.465,g;GA,Walker,34.664,-85.310,g;GA,Walker,34.673,-85.481,g;IA,Harrison,41.567,-95.890,g;IA,Monroe,40.937,-92.888,g;IA,Woodbury,42.497,-96.369,g;IL,Adams,39.913,-91.311,g;IL,Cook,41.866,-87.908,g;IL,DeKalb,41.990,-88.702,g;IL,Edgar,39.769,-87.612,g;IL,Fayette,39.071,-88.999,g;IL,Fayette,39.155,-89.171,g;IL,Grundy,41.351,-88.466,g;IL,Shelby,39.348,-88.777,g;IL,St. Clair,38.584,-90.053,g;IN,Cass,40.866,-86.209,g;IN,Decatur,39.404,-85.356,g;IN,Franklin,39.407,-84.887,g;IN,Hancock,39.867,-85.806,g;IN,Madison,39.965,-85.791,g;IN,Marshall,41.337,-86.450,g;IN,Monroe,39.297,-86.670,g;IN,Vanderburgh,38.032,-87.570,g;IN,Washington,38.717,-86.250,g;KS,Crawford,37.427,-94.997,g;KS,Crawford,37.456,-94.679,g;KS,Linn,38.179,-94.780,g;KY,Calloway,36.736,-88.389,g;KY,Hopkins,37.471,-87.530,g;KY,Laurel,37.247,-84.057,g;KY,Marshall,36.890,-88.252,g;KY,McCracken,37.047,-88.629,g;KY,Nicholas,38.347,-84.081,g;KY,Pendleton,38.651,-84.496,g;LA,Evangeline,30.560,-92.300,g;LA,Iberville,30.280,-91.124,g;LA,Natchitoches,31.741,-93.353,g;MA,Hampshire,42.270,-72.249,g;MD,Anne Arundel,39.108,-76.463,g;MD,Baltimore (city),39.283,-76.546,g;MD,Charles,38.556,-77.001,g;MD,Prince George's,38.817,-76.766,g;ME,Cumberland,43.689,-70.307,g;MI,Mecosta,43.714,-85.516,g;MI,Wayne,42.213,-83.162,g;MI,Wexford,44.236,-85.397,g;MN,Douglas,46.006,-95.365,g;MN,Goodhue,44.597,-92.662,g;MO,Andrew,39.938,-94.881,g;MO,Barton,37.396,-94.199,g;MO,Boone,39.163,-92.365,g;MO,Christian,37.009,-93.464,g;MO,Clinton,39.588,-94.567,g;MO,Cole,38.440,-92.374,g;MO,Jackson,39.023,-94.471,g;MO,Knox,40.097,-92.208,g;MO,Oregon,36.511,-91.165,g;MS,Franklin,31.577,-91.044,g;MS,Grenada,33.690,-89.878,g;MS,Jefferson Davis,31.645,-89.794,g;MS,Jefferson Davis,31.678,-89.788,g;MS,Lauderdale,32.345,-88.595,g;MS,Lauderdale,32.537,-88.718,g;MS,Marshall,34.951,-89.636,g;MS,Neshoba,32.702,-89.185,g;MS,Prentiss,34.531,-88.577,g;MS,Rankin,32.276,-89.906,g;MS,Smith,32.175,-89.459,g;MT,Deer Lodge,46.124,-112.962,g;NC,Alexander,35.905,-81.186,g;NC,Alleghany,36.488,-81.294,g;NC,Davidson,35.845,-80.059,g;NC,Rockingham,36.445,-79.647,g;NC,Surry,36.543,-80.646,g;NC,Yadkin,36.150,-80.562,g;ND,Pierce,48.166,-100.045,g;NE,Howard,41.280,-98.733,g;NE,Lancaster,40.854,-96.702,g;NE,Seward,40.908,-96.930,g;NJ,Bergen,40.912,-73.966,g;NJ,Burlington,39.958,-74.974,g;NJ,Monmouth,40.289,-74.010,g;NM,Torrance,34.990,-106.049,g;NY,Chautauqua,42.527,-79.172,g;NY,Clinton,44.680,-73.462,g;NY,Fulton,43.015,-74.355,g;NY,Montgomery,42.928,-74.151,g;NY,Queens,40.694,-73.881,g;OH,Brown,38.992,-83.793,g;OH,Champaign,40.202,-83.669,g;OH,Fairfield,39.625,-82.680,g;OH,Fairfield,39.846,-82.693,g;OH,Gallia,38.707,-82.304,g;OH,Hocking,39.380,-82.677,g;OH,Jackson,39.106,-82.457,g;OH,Lucas,41.686,-83.546,g;OH,Morgan,39.635,-81.750,g;OH,Morgan,39.738,-81.798,g;OH,Perry,39.614,-82.078,g;OH,Ross,39.199,-83.203,g;OH,Ross,39.329,-82.873,g;OH,Tuscarawas,40.264,-81.341,g;OK,Noble,36.276,-97.302,g;OK,Noble,36.391,-97.336,g;PA,Adams,39.740,-77.089,g;PA,Beaver,40.618,-80.298,g;PA,Cambria,40.328,-78.844,g;PA,Cambria,40.664,-78.756,g;PA,Clearfield,40.934,-78.781,g;PA,Greene,39.772,-80.503,g;PA,Lackawanna,41.434,-75.622,g;PA,Lackawanna,41.588,-75.516,g;PA,Luzerne,41.316,-75.783,g;PA,Lycoming,41.247,-77.037,g;PA,Northumberland,40.787,-76.432,g;PA,Philadelphia,40.025,-75.072,g;PA,Somerset,40.155,-79.053,g;PA,Westmoreland,40.391,-79.354,g;SC,Colleton,33.000,-80.695,g;SC,Lancaster,34.596,-80.780,g;SC,Lancaster,34.620,-80.788,g;SC,McCormick,34.012,-82.510,g;SC,Oconee,34.968,-82.937,gx;SC,Sumter,34.042,-80.440,g;TN,Benton,36.060,-88.202,g;TN,Benton,36.287,-88.038,g;TN,Decatur,35.500,-88.000,g;TN,Dyer,36.129,-89.184,g;TN,Franklin,35.031,-86.278,g;TN,Giles,35.051,-87.098,g;TN,Hardin,35.368,-88.062,g;TN,Jefferson,36.010,-83.318,g;TN,Marshall,35.436,-86.803,g;TN,McNairy,35.343,-88.600,g;TN,Meigs,35.391,-84.878,g;TN,Robertson,36.551,-86.739,g;TN,Shelby,35.088,-90.020,g;TX,Fort Bend,29.594,-95.762,g;TX,Hunt,33.358,-96.052,g;TX,Parker,32.811,-97.871,g;TX,Wichita,34.112,-98.920,g;UT,Kane,37.247,-112.669,g;VA,Albemarle,38.185,-78.670,g;VA,Alleghany,37.788,-79.886,g;VA,Franklin,36.896,-79.732,g;VA,Frederick,39.032,-78.287,g;VA,Shenandoah,39.007,-78.424,g;VT,Chittenden,44.317,-73.190,g;WA,Snohomish,47.960,-122.124,g;WV,Berkeley,39.391,-78.189,g;WV,Harrison,39.169,-80.505,g;WV,Marion,39.500,-80.151,g;WV,Mason,38.706,-82.120,g;WV,Pleasants,39.426,-81.136,g;WV,Upshur,38.915,-80.189,g;WV,Wood,39.171,-81.368,g
+Mount Carmel Cemetery and Mausoleum|LA,West Feliciana,30.776,-91.388,g
+Mount Carmel Chapel|NM,Santa Fe,35.669,-105.920,c;TX,Bexar,29.229,-98.456,c
+Mount Carmel Children of God Church|IL,Cook,41.739,-87.660,c
+Mount Carmel Christian Academy|VA,Page,38.658,-78.510,s
+Mount Carmel Christian Church|KY,Bourbon,38.306,-84.304,c;KY,Clark,37.963,-84.268,c;KY,Laurel,37.240,-84.097,c
+Mount Carmel Christian Day School|KS,Wyandotte,39.128,-94.641,s
+Mount Carmel Christian Methodist Episcopal Church|IL,Cook,41.781,-87.658,c
+Mount Carmel Christian School|GA,DeKalb,33.828,-84.142,s
+Mount Carmel Christian Union Church|OH,Licking,40.012,-82.290,c
+Mount Carmel Church|AL,Blount,33.930,-86.429,c;AL,Blount,34.107,-86.325,c;AL,Butler,31.737,-86.532,c;AL,Clay,33.165,-85.798,c;AL,Dale,31.570,-85.442,c;AL,Dallas,32.383,-86.964,c;AL,DeKalb,34.393,-85.657,c;AL,Geneva,31.171,-86.001,c;AL,Jackson,34.939,-85.772,c;AL,Lamar,33.532,-88.023,c;AL,Lowndes,32.115,-86.741,cx;AL,Lowndes,32.152,-86.724,c;AL,Marion,34.298,-87.984,c;AL,Marion,34.306,-87.957,c;AL,Marshall,34.391,-86.370,c;AL,Montgomery,32.313,-86.372,c;AL,Perry,32.690,-87.458,c;AL,Pike,31.764,-85.867,c;AL,Randolph,33.350,-85.344,c;AL,Randolph,33.384,-85.403,c;AL,St. Clair,33.607,-86.303,c;AL,Sumter,32.559,-87.935,c;AL,Tallapoosa,32.869,-85.731,c;AL,Tuscaloosa,33.062,-87.508,c;AL,Wilcox,31.881,-87.281,cx;AR,Calhoun,33.452,-92.445,c;AR,Chicot,33.541,-91.437,c;AR,Columbia,33.217,-93.201,c;AR,Howard,34.029,-94.030,c;AR,Jackson,35.480,-91.513,c;AR,Lonoke,34.939,-92.008,c;AR,Monroe,34.635,-91.429,c;AR,Perry,35.051,-92.846,cx;AR,Pope,35.394,-93.241,cx;AR,Pulaski,34.659,-92.237,c;AR,Sevier,33.963,-94.152,c;AR,Washington,36.032,-94.463,cx;AR,Woodruff,35.344,-91.076,c;FL,Holmes,30.922,-85.702,c;FL,Palm Beach,26.942,-80.139,c;FL,Taylor,30.164,-83.621,c;GA,Baker,31.366,-84.397,c;GA,Banks,34.348,-83.575,c;GA,Bartow,34.301,-84.939,c;GA,Bleckley,32.541,-83.239,c;GA,Brooks,30.845,-83.541,c;GA,Burke,33.057,-81.951,c;GA,Calhoun,31.588,-84.541,c;GA,Carroll,33.575,-84.974,c;GA,Carroll,33.787,-85.021,c;GA,Cherokee,34.233,-84.587,c;GA,Columbia,33.607,-82.396,c;GA,Crawford,32.776,-84.121,c;GA,Crisp,31.884,-83.687,cx;GA,Douglas,33.724,-84.693,c;GA,Fannin,34.933,-84.189,c;GA,Fulton,33.704,-84.351,c;GA,Gordon,34.536,-84.765,c;GA,Gwinnett,33.969,-84.204,c;GA,Habersham,34.588,-83.533,c;GA,Henry,33.442,-84.252,c;GA,Henry,33.458,-84.196,c;GA,Jasper,33.247,-83.612,c;GA,Jenkins,32.663,-81.887,cx;GA,Jenkins,32.723,-82.025,c;GA,Laurens,32.388,-83.072,c;GA,Marion,32.212,-84.487,c;GA,Meriwether,33.172,-84.538,c;GA,Murray,34.811,-84.804,c;GA,Newton,33.526,-83.737,c;GA,Talbot,32.615,-84.645,c;GA,Tattnall,32.144,-82.102,c;GA,Telfair,31.841,-82.897,c;GA,Walker,34.673,-85.481,c;GA,Walker,34.753,-85.449,c;GA,Walton,33.827,-83.570,c;GA,Wheeler,32.183,-82.836,c;IL,Bond,38.771,-89.461,cx;IL,DuPage,41.736,-87.974,c;IL,Fayette,39.070,-89.000,c;IL,Fayette,39.156,-89.171,c;IL,Marion,38.723,-88.743,cx;IL,Pike,39.680,-90.925,cx;IL,Pope,37.540,-88.645,cx;IL,Shelby,39.348,-88.777,c;IN,Adams,40.615,-84.849,c;IN,Bartholomew,39.198,-86.044,c;IN,Blackford,40.387,-85.369,c;IN,Clay,39.387,-87.040,c;IN,Fountain,40.046,-87.403,c;IN,Hancock,39.924,-85.844,c;IN,Johnson,39.364,-86.139,c;IN,Ohio,38.902,-84.949,c;IN,Washington,38.471,-86.177,c;IN,Washington,38.663,-86.459,c;IN,Washington,38.717,-86.250,c;KY,Allen,36.699,-86.155,c;KY,Bullitt,37.839,-85.648,c;KY,Calloway,36.736,-88.390,c;KY,Franklin,38.341,-84.886,c;KY,Fulton,36.548,-88.925,c;KY,Ohio,37.554,-86.982,c;KY,Owen,38.596,-84.808,c;KY,Owsley,37.346,-83.764,c;KY,Pendleton,38.652,-84.496,c;KY,Pike,37.595,-82.274,c;KY,Taylor,37.426,-85.479,c;KY,Trimble,38.688,-85.326,c;LA,Assumption,29.887,-90.989,c;LA,Calcasieu,30.308,-93.313,c;LA,De Soto,32.048,-93.538,c;LA,East Feliciana,30.941,-90.958,c;LA,Iberville,30.280,-91.124,c;LA,Natchitoches,31.737,-93.361,c;LA,Pointe Coupee,30.992,-91.681,c;MA,Bristol,41.833,-71.301,c;MA,Hampshire,42.266,-72.239,c;MD,Baltimore,39.593,-76.735,c;MD,Frederick,39.395,-77.338,c;MD,Harford,39.494,-76.322,c;MD,Harford,39.548,-76.306,c;MD,Montgomery,39.221,-77.060,c;MN,Lake of the Woods,48.887,-95.090,c;MO,Adair,40.046,-92.722,c;MO,Adair,40.059,-92.776,c;MO,Barton,37.396,-94.199,c;MO,Bollinger,37.456,-90.054,c;MO,Callaway,38.805,-91.996,c;MO,Carroll,39.466,-93.664,c;MO,Carter,36.896,-90.797,c;MO,Cedar,37.605,-93.742,c;MO,Knox,40.098,-92.208,c;MO,McDonald,36.675,-94.265,c;MO,Miller,38.268,-92.583,c;MO,Oregon,36.511,-91.166,cx;MO,Pemiscot,36.291,-89.728,c;MO,Saline,39.210,-93.223,c;MS,Coahoma,34.188,-90.538,c;MS,Grenada,33.690,-89.876,c;MS,Humphreys,33.183,-90.575,cx;MS,Itawamba,34.362,-88.206,c;MS,Itawamba,34.407,-88.199,c;MS,Jefferson Davis,31.678,-89.788,c;MS,Lauderdale,32.345,-88.595,c;MS,Lauderdale,32.518,-88.497,c;MS,Lauderdale,32.537,-88.718,c;MS,Lincoln,31.671,-90.695,cx;MS,Lowndes,33.585,-88.446,c;MS,Marion,31.138,-89.857,c;MS,Neshoba,32.679,-88.916,c;MS,Neshoba,32.702,-89.186,c;MS,Noxubee,33.156,-88.624,c;MS,Pearl River,30.604,-89.575,c;MS,Rankin,32.276,-89.905,cx;MS,Scott,32.373,-89.686,c;MS,Smith,32.175,-89.460,c;MS,Tallahatchie,33.985,-90.376,c;MS,Washington,33.314,-90.896,c;MS,Washington,33.410,-91.048,c;MS,Wilkinson,31.213,-91.104,c;NC,Alexander,35.912,-81.187,c;NC,Anson,34.961,-80.290,c;NC,Bladen,34.650,-78.588,c;NC,Brunswick,33.927,-78.384,c;NC,Buncombe,35.464,-82.528,c;NC,Buncombe,35.628,-82.635,c;NC,Cabarrus,35.467,-80.461,c;NC,Cherokee,35.116,-84.226,c;NC,Dare,35.892,-75.769,c;NC,Forsyth,36.026,-80.294,c;NC,Granville,36.121,-78.539,c;NC,Guilford,36.028,-80.007,c;NC,Guilford,36.104,-79.826,c;NC,Jackson,35.327,-83.184,c;NC,Mitchell,35.926,-82.040,c;NC,Montgomery,35.365,-79.961,c;NC,Moore,35.344,-79.547,c;NC,Northampton,36.439,-77.402,c;NC,Orange,35.863,-79.026,c;NC,Pasquotank,36.420,-76.378,c;NC,Richmond,35.173,-79.757,c;NC,Robeson,34.509,-79.096,c;NC,Rockingham,36.447,-79.646,c;NC,Sampson,34.914,-78.258,c;NC,Sampson,35.037,-78.598,c;NC,Sampson,35.243,-78.494,c;NC,Swain,35.417,-83.476,c;NC,Union,34.948,-80.585,c;NC,Wayne,35.481,-77.962,c;NC,Wilkes,36.093,-81.225,c;NY,Monroe,43.164,-77.598,c;NY,Monroe,43.171,-77.586,c;OH,Athens,39.410,-81.897,c;OH,Champaign,40.203,-83.669,c;OH,Fairfield,39.846,-82.692,cx;OH,Hamilton,39.117,-84.442,c;OH,Hocking,39.381,-82.676,c;OH,Jackson,39.106,-82.456,c;OH,Mercer,40.568,-84.709,c;OH,Paulding,41.106,-84.679,cx;OH,Pike,39.013,-82.952,cx;OH,Ross,39.330,-82.873,c;OH,Sandusky,41.270,-82.941,c;OH,Scioto,38.638,-82.789,c;OH,Scioto,38.906,-82.831,c;OH,Tuscarawas,40.264,-81.342,c;OK,Atoka,34.200,-96.181,c;OK,Logan,36.059,-97.532,c;PA,Adams,39.849,-77.399,c;PA,Cambria,40.329,-78.844,c;PA,Fayette,40.099,-79.555,c;PA,Huntingdon,40.153,-77.966,c;PA,Somerset,39.770,-78.912,c;PA,Venango,41.355,-79.872,c;PA,Venango,41.516,-79.776,c;SC,Anderson,34.492,-82.640,c;SC,Berkeley,32.992,-80.036,c;SC,Berkeley,33.242,-79.968,c;SC,Calhoun,33.568,-80.755,c;SC,Calhoun,33.722,-80.779,c;SC,Colleton,33.001,-80.694,c;SC,Florence,34.156,-79.925,c;SC,Georgetown,33.540,-79.435,c;SC,Georgetown,33.547,-79.193,c;SC,Greenwood,34.013,-82.014,c;SC,Greenwood,34.195,-81.980,c;SC,Hampton,32.724,-81.121,c;SC,Horry,33.737,-78.938,c;SC,Lancaster,34.597,-80.779,c;SC,Laurens,34.647,-82.153,c;SC,Oconee,34.886,-83.004,c;SC,Oconee,34.966,-82.942,c;SC,Oconee,34.968,-82.937,cx;SC,Williamsburg,33.717,-79.517,c;TN,Benton,36.061,-88.202,c;TN,Benton,36.287,-88.037,c;TN,Bledsoe,35.695,-85.002,c;TN,Blount,35.671,-84.047,c;TN,Coffee,35.513,-85.945,c;TN,Decatur,35.501,-88.001,c;TN,Fayette,35.284,-89.268,c;TN,Franklin,35.031,-86.279,c;TN,Franklin,35.133,-86.214,c;TN,Greene,36.121,-82.817,c;TN,Hamblen,36.148,-83.338,c;TN,Hardin,35.369,-88.062,c;TN,Hawkins,36.434,-82.722,c;TN,Hawkins,36.546,-82.654,cx;TN,Jefferson,36.010,-83.318,c;TN,Johnson,36.451,-81.880,c;TN,Knox,36.021,-83.800,c;TN,Madison,35.748,-88.695,c;TN,Marshall,35.576,-86.691,c;TN,McNairy,35.342,-88.601,c;TN,Meigs,35.391,-84.879,c;TN,Montgomery,36.469,-87.149,c;TN,Polk,35.080,-84.328,c;TN,Robertson,36.551,-86.738,c;TN,Rutherford,35.717,-86.307,c;TN,Sequatchie,35.190,-85.354,c;TN,White,36.062,-85.516,c;TN,Williamson,35.750,-86.838,c;TX,Colorado,29.602,-96.426,c;TX,Grayson,33.457,-96.843,c;TX,Marion,32.833,-94.205,c;TX,Smith,32.179,-95.239,c;TX,Tyler,30.975,-94.264,c;VA,Albemarle,38.185,-78.669,c;VA,Amherst,37.547,-79.173,c;VA,Augusta,37.930,-79.198,c;VA,Bedford,37.420,-79.345,c;VA,Botetourt,37.615,-79.740,c;VA,Brunswick,36.851,-77.722,c;VA,Buckingham,37.426,-78.586,cx;VA,Charlotte,37.057,-78.852,c;VA,Clarke,39.030,-77.981,c;VA,Craig,37.450,-80.263,c;VA,Fauquier,38.528,-77.672,c;VA,Franklin,36.895,-79.732,c;VA,Grayson,36.698,-81.057,c;VA,Hanover,37.899,-77.537,c;VA,Hopewell (city),37.288,-77.297,c;VA,Isle of Wight,36.777,-76.843,c;VA,Lee,36.654,-83.497,c;VA,Lee,36.660,-83.389,c;VA,Rockingham,38.646,-78.931,c;VA,Shenandoah,39.007,-78.424,c;VA,Southampton,36.802,-76.980,c;VA,Warren,38.832,-78.322,c;VA,Wythe,36.824,-80.972,c;WV,Berkeley,39.391,-78.189,c;WV,Clay,38.485,-81.232,c;WV,Gilmer,38.817,-80.892,c;WV,Grant,39.081,-79.110,c;WV,Jackson,38.751,-81.597,c;WV,Kanawha,38.578,-81.539,c;WV,Mason,38.706,-82.121,c;WV,McDowell,37.374,-81.762,c;WV,Pocahontas,38.200,-79.943,c;WV,Preston,39.512,-79.559,cx;WV,Randolph,38.819,-79.854,c;WV,Upshur,38.913,-80.191,c
+Mount Carmel Church Cemetery|AL,Marshall,34.390,-86.369,g;GA,Coweta,33.406,-84.918,g;GA,Crawford,32.680,-84.087,g;GA,Newton,33.526,-83.737,g;SC,Greenwood,34.196,-81.980,g;SC,Spartanburg,34.987,-81.855,g
+Mount Carmel Church of Christ|AL,Limestone,34.803,-87.183,c;NY,Orange,41.535,-74.062,c
+Mount Carmel Church of God|LA,Orleans,29.979,-90.062,c;TN,Shelby,35.067,-90.080,c
+Mount Carmel Church of God in Christ|KS,Sedgwick,37.711,-97.319,c;MD,Baltimore (city),39.341,-76.686,c;TX,Grayson,33.648,-96.607,c;TX,Harris,29.868,-95.445,c
+Mount Carmel Church of the Brethren|NC,Alleghany,36.487,-81.294,c
+Mount Carmel Church of the Nazarene|CA,San Diego,32.961,-117.110,c
+Mount Carmel City Building|IL,Wabash,38.408,-87.760,
+Mount Carmel Community Cemetery|TN,Bradley,35.022,-84.937,g
+Mount Carmel Congregational Church|CT,New Haven,41.414,-72.902,c
+Mount Carmel Connection|OH,Franklin,39.974,-83.051,
+Mount Carmel Convent|IA,Dubuque,42.476,-90.657,c;LA,Iberia,30.008,-91.817,c;LA,Orleans,30.020,-90.109,c;LA,Vermilion,29.977,-92.136,c
+Mount Carmel Creek Cemetery|AR,Garland,34.406,-93.065,g
+Mount Carmel Cumberland Presbyterian Church|AR,Pope,35.397,-93.265,c;IL,McDonough,40.383,-90.807,cx;TN,Gibson,36.048,-89.044,cx
+Mount Carmel Dam|ND,Cavalier,48.909,-98.278,d
+Mount Carmel Deliverance Center Church|NY,Monroe,43.164,-77.601,c
+Mount Carmel East Hospital|OH,Franklin,39.977,-82.843,h
+Mount Carmel East Hospital Heliport|OH,Franklin,39.981,-82.842,a
+Mount Carmel Elementary School|GA,Douglas,33.741,-84.683,s;GA,Henry,33.441,-84.268,s;MS,Humphreys,33.186,-90.585,s
+Mount Carmel Evangelical Lutheran Church|MD,Washington,39.617,-77.998,c
+Mount Carmel Ferry|IL,Wabash,38.416,-87.744,
+Mount Carmel Fire Department|IL,Wabash,38.414,-87.768,;LA,Sabine,31.469,-93.381,
+Mount Carmel Freewill Baptist Church|SC,York,34.974,-81.326,c
+Mount Carmel Friends Church|NC,Yadkin,36.150,-80.562,c
+Mount Carmel Full Gospel Church|NY,Suffolk,40.741,-73.347,c
+Mount Carmel Graveyard|MD,Washington,39.473,-77.656,g
+Mount Carmel Guild Behavioral Healthcare System|NJ,Essex,40.737,-74.170,
+Mount Carmel Guild Social Services Center|NJ,Passaic,40.911,-74.167,
+Mount Carmel High School|CA,Los Angeles,33.976,-118.288,s;CA,San Diego,32.967,-117.122,s;IL,Cook,41.778,-87.590,s;IL,Wabash,38.409,-87.754,s;MD,Baltimore,39.322,-76.447,s;NY,Cayuga,42.916,-76.557,s
+Mount Carmel High School Baseball Field|TX,Harris,29.664,-95.310,p
+Mount Carmel High School Football Stadium|TX,Harris,29.665,-95.310,p
+Mount Carmel Historic District|SC,McCormick,34.009,-82.507,p
+Mount Carmel Holiness Church|FL,Columbia,30.199,-82.644,c;SC,Hampton,32.957,-81.168,c
+Mount Carmel Holly Church|OH,Franklin,39.984,-82.966,c
+Mount Carmel Holy Assembly Baptist Church|CA,Los Angeles,33.951,-118.270,c
+Mount Carmel Holy Temple|NC,Beaufort,35.705,-77.099,c
+Mount Carmel Home|NE,Buffalo,40.692,-99.088,h
+Mount Carmel Hospital|WA,Stevens,48.541,-117.893,h
+Mount Carmel House|NY,Schenectady,42.804,-73.943,x
+Mount Carmel Korean Baptist Church|OH,Hamilton,39.210,-84.389,c
+Mount Carmel Library|TN,Hawkins,36.547,-82.658,
+Mount Carmel Lutheran Church|CA,San Luis Obispo,35.293,-120.655,c;MN,Hennepin,45.024,-93.235,c;OR,Multnomah,45.453,-122.683,c
+Mount Carmel Mercy Hospital|MI,Oakland,42.488,-83.332,h
+Mount Carmel Methodist Church|AL,Cullman,34.182,-86.751,c;AL,Tuscaloosa,33.087,-87.773,c;AL,Washington,31.653,-88.285,c;AR,Faulkner,35.042,-92.191,c;AR,Saline,34.611,-92.533,c;GA,Coweta,33.406,-84.918,c;GA,Walker,34.664,-85.311,c;GA,Wayne,31.609,-81.883,cx;KY,Livingston,37.082,-88.238,cx;MS,Alcorn,34.979,-88.586,c;NC,Davidson,35.813,-80.325,c
+Mount Carmel Methodist Church Cemetery|GA,Bartow,34.302,-84.939,g;PA,Chester,40.191,-75.735,g
+Mount Carmel Mine|AL,Walker,33.686,-87.172,n
+Mount Carmel Missionary Baptist Church|AL,Morgan,34.326,-86.809,c;CA,Contra Costa,37.924,-122.355,c;CA,Los Angeles,34.039,-118.201,c;FL,Brevard,28.414,-80.760,c;FL,Citrus,28.901,-82.376,c;FL,Volusia,29.214,-81.034,c;IL,Cook,41.751,-87.646,c;IL,Winnebago,42.257,-89.113,c;KS,Shawnee,39.047,-95.658,c;KS,Wyandotte,39.057,-94.618,c;MO,Jackson,39.076,-94.539,c;MS,Warren,32.332,-90.876,c;OH,Clark,39.924,-83.812,c;TX,Bexar,29.438,-98.521,c;TX,Travis,30.263,-97.714,c
+Mount Carmel Monastery|MD,Charles,38.556,-77.000,c;WV,Ohio,40.074,-80.681,c
+Mount Carmel Municipal Airport|IL,Lawrence,38.611,-87.724,a
+Mount Carmel National Catholic Cemetery|PA,Cambria,40.420,-78.611,g
+Mount Carmel New Albany Surgical Hospital|OH,Franklin,40.087,-82.791,h
+Mount Carmel Number 2 Mine Station|PA,Clearfield,41.078,-78.122,
+Mount Carmel Park|CA,Los Angeles,33.976,-118.289,p;OH,Clermont,39.108,-84.305,p;SC,McCormick,33.968,-82.557,p;TN,Hawkins,36.551,-82.680,p
+Mount Carmel Parochial School|NY,Westchester,40.910,-73.842,s
+Mount Carmel Pentecostal Holiness Church|VA,Martinsville (city),36.692,-79.882,c
+Mount Carmel Pentecostal of the Apostolic Faith Church|AR,Pulaski,34.731,-92.325,c
+Mount Carmel Police Department|TN,Hawkins,36.546,-82.656,
+Mount Carmel Presbyterian Church|TN,Tipton,35.497,-89.648,c
+Mount Carmel Primitive Baptist Church|AL,Geneva,31.164,-85.916,c
+Mount Carmel Priory|CA,Los Angeles,33.977,-118.288,c
+Mount Carmel Public Library|IL,Wabash,38.415,-87.762,
+Mount Carmel Recreation Park|GA,Douglas,33.732,-84.659,p
+Mount Carmel Regional Medical Center Heliport|KS,Crawford,37.380,-94.686,a
+Mount Carmel Regular Baptist Church|VA,Page,38.663,-78.456,c
+Mount Carmel Ridge Missionary Baptist Church|IL,Cook,41.765,-87.638,c
+Mount Carmel Roman Catholic Church|CO,Las Animas,37.166,-104.521,c
+Mount Carmel Saint Ann's Hospital|OH,Franklin,40.115,-82.947,h
+Mount Carmel School|AL,Geneva,31.171,-86.000,s;AL,Jackson,34.938,-85.772,sx;AL,Madison,34.799,-86.500,sx;AL,Randolph,33.383,-85.402,s;AL,Tallapoosa,32.869,-85.731,sx;AR,Greene,36.082,-90.521,sx;AR,Pulaski,34.885,-92.240,sx;AR,Yell,35.020,-93.159,sx;AZ,Maricopa,33.424,-111.935,s;CA,Marin,37.908,-122.547,s;CA,San Joaquin,37.942,-121.148,sx;CO,Las Animas,37.167,-104.521,s;CT,New Haven,41.405,-72.898,s;GA,Coweta,33.405,-84.918,sx;GA,Crisp,31.897,-83.696,sx;GA,Laurens,32.399,-83.098,sx;GA,Walker,34.663,-85.311,sx;GA,Walker,34.758,-85.442,sx;IA,Mahaska,41.245,-92.848,s;IL,Adams,39.913,-91.312,sx;IL,Cook,41.496,-87.622,s;IL,Cook,41.940,-87.648,s;IL,Douglas,39.712,-88.064,sx;IL,Edgar,39.777,-87.614,sx;IL,Mason,40.402,-89.915,sx;IN,Franklin,39.349,-84.882,s;KS,Cowley,37.314,-97.007,sx;KS,Crawford,37.427,-94.997,sx;KY,Breathitt,37.601,-83.457,s;KY,Fleming,38.486,-83.634,sx;KY,Knox,36.918,-83.859,sx;KY,Monroe,36.721,-85.624,s;LA,Lafayette,30.221,-92.020,s;LA,Sabine,31.470,-93.381,sx;LA,Vermilion,29.981,-92.140,s;MA,Essex,42.725,-71.192,s;MA,Hampden,42.189,-72.607,s;MO,Adair,40.059,-92.776,sx;MO,Barton,37.396,-94.199,sx;MO,Clinton,39.587,-94.567,s;MO,Cole,38.445,-92.373,sx;MO,Henry,38.356,-93.886,sx;MO,Oregon,36.530,-91.172,s;MO,Randolph,39.583,-92.669,sx;MS,Grenada,33.689,-89.878,s;MS,Prentiss,34.529,-88.577,sx;NJ,Essex,40.722,-74.162,s;NJ,Essex,40.769,-74.232,s;NY,Bronx,40.858,-73.889,s;NY,Monroe,43.165,-77.598,s;NY,Westchester,41.054,-73.817,s;OH,Ashtabula,41.887,-80.785,s;OH,Greene,39.606,-83.784,sx;OH,Scioto,38.903,-82.843,sx;PA,Blair,40.515,-78.397,s;PA,York,39.841,-76.932,s;SC,Calhoun,33.568,-80.755,s;SC,Colleton,32.993,-80.697,s;SC,Colleton,33.000,-80.694,sx;SC,Hampton,32.723,-81.111,s;SC,Lancaster,34.597,-80.778,sx;SC,Laurens,34.649,-82.154,sx;TN,Decatur,35.498,-88.009,sx;TN,Greene,36.255,-82.952,sx;TN,Hickman,35.788,-87.530,sx;TN,Meigs,35.392,-84.878,sx;TN,Tipton,35.499,-89.636,sx;TN,Tipton,35.500,-89.650,sx;TN,Washington,36.156,-82.615,s;TN,Williamson,35.751,-86.838,s;TX,Harris,29.663,-95.309,s;TX,Tarrant,32.782,-97.351,s;VA,Albemarle,38.185,-78.670,sx;VA,Clarke,39.038,-77.976,sx;VA,Grayson,36.699,-81.058,sx;WV,Wood,39.171,-81.369,sx
+Mount Carmel Seminary|TX,Dallas,32.748,-96.901,s
+Mount Carmel Seventh Day Adventist Church|NY,Onondaga,43.032,-76.150,c
+Mount Carmel Shopping Center|CT,New Haven,41.404,-72.898,;TN,Hawkins,36.543,-82.659,
+Mount Carmel Square|NY,Kings,40.716,-73.952,p
+Mount Carmel State Forest|VT,Rutland,43.771,-72.920,o
+Mount Carmel Station|CT,New Haven,41.414,-72.904,;OH,Clermont,39.092,-84.301,x
+Mount Carmel Towers|NJ,Essex,40.762,-74.228,
+Mount Carmel Township Police Department|PA,Northumberland,40.798,-76.429,
+Mount Carmel Union Baptist Church|NC,Alleghany,36.431,-81.015,c;NC,Alleghany,36.557,-81.245,c
+Mount Carmel United Holy Church|OH,Montgomery,39.749,-84.231,c
+Mount Carmel United Methodist Church|AL,Dale,31.425,-85.487,c;AR,Craighead,35.795,-90.732,c;FL,Alachua,29.833,-82.610,c;KY,Christian,37.003,-87.633,c;KY,Marshall,36.891,-88.252,c;MD,Anne Arundel,39.107,-76.464,c;MD,Washington,39.473,-77.655,c;NC,Forsyth,36.255,-80.035,c;NC,Rockingham,36.377,-79.731,c;NC,Vance,36.300,-78.371,c;OH,Morgan,39.738,-81.797,c;SC,Charleston,32.797,-79.940,c;VA,Smyth,36.855,-81.474,c;WV,Pleasants,39.426,-81.136,c
+Mount Carmel United Methodist Church Cemetery|MD,Washington,39.617,-77.997,g;PA,Adams,39.849,-77.399,g
+Mount Carmel United Presbyterian Church|PA,Beaver,40.609,-80.283,c
+Mount Carmel Volunteer Fire Department|KY,Fleming,38.491,-83.624,;TN,Hawkins,36.546,-82.656,
+Mount Carmel Water Treatment Plant|IL,Wabash,38.406,-87.755,
+Mount Carmel West Hospital|OH,Franklin,39.958,-83.022,h
+Mount Carmen Cemetery|AR,Howard,33.997,-94.027,g
+Mount Carmen Church|GA,Marion,32.215,-84.459,c
+Mount Carmer Church|VA,Halifax,36.622,-79.039,c
+Mount Carmine|OR,Klamath,42.333,-122.083,m
+Mount Carmon Cemetery|MS,Newton,32.432,-88.960,g
+Mount Carmon Church|MS,Newton,32.433,-88.959,cx
+Mount Carnel Church|AR,Cleveland,34.055,-92.193,c
+Mount Carney Church|MO,Laclede,37.518,-92.368,c
+Mount Caroline Livermore|CA,Marin,37.861,-122.431,m
+Mount Carrick Cemetery|OH,Monroe,39.749,-81.054,g
+Mount Carrie|WA,Clallam,47.894,-123.649,m
+Mount Carrie Baptist Church|GA,Heard,33.210,-85.212,c
+Mount Carrigain|NH,Grafton,44.094,-71.447,m
+Mount Carrizo|CO,Las Animas,37.174,-103.107,m
+Mount Carroll Ambulance|IL,Carroll,42.093,-89.976,
+Mount Carroll Cemetery|IA,Chickasaw,43.060,-92.496,g;VA,Carroll,36.607,-80.784,g
+Mount Carroll Church|VA,Carroll,36.607,-80.783,c
+Mount Carroll Fire Protection District|IL,Carroll,42.095,-89.977,
+Mount Carroll High School|IL,Carroll,42.091,-89.977,s
+Mount Carroll Historic District|IL,Carroll,42.095,-89.978,p
+Mount Carroll Police Department|IL,Carroll,42.101,-89.979,
+Mount Carroll Quarry|IL,Carroll,42.085,-90.029,n
+Mount Carroll United Methodist Church|IL,Carroll,42.096,-89.979,c
+Mount Carter|MT,Flathead,48.892,-114.078,m
+Mount Cary|MA,Dukes,41.490,-70.748,m
+Mount Casey|ID,Bonner,48.429,-116.687,m
+Mount Casino|KS,Clark,37.229,-99.758,m
+Mount Cassell Cemetery|WV,Barbour,39.202,-79.863,g
+Mount Castle Church|WV,Barbour,39.202,-79.863,c
+Mount Castle School|AL,St. Clair,33.772,-86.191,sx
+Mount Castor|MA,Hampshire,42.348,-72.510,m
+Mount Catherine|UT,Millard,38.994,-112.196,m;WA,Kittitas,47.372,-121.427,m
+Mount Catherine Cemetery|IL,Jefferson,38.366,-89.052,g
+Mount Catherine Church|IL,Jefferson,38.365,-89.053,c
+Mount Cavalry Church of God and Christ|TX,Dallas,32.699,-96.802,c
+Mount Cavalry Lutheran School|WI,Calumet,44.209,-88.342,s
+Mount Cavanaugh|WA,Skagit,48.332,-122.061,m
+Mount Cayuga|NY,Cattaraugus,42.001,-78.800,m
+Mount Cazy Cemetery|MS,Bolivar,33.574,-90.991,g
+Mount Cecchino|NJ,Passaic,40.965,-74.199,m
+Mount Cecelia|MT,Cascade,47.257,-111.844,m
+Mount Cedar Church|SC,Williamsburg,33.729,-79.570,c
+Mount Cedara|OR,Columbia,45.900,-123.094,m
+Mount Cedric Wright|CA,Fresno,36.904,-118.388,m
+Mount Cedrum Cemetery|AL,Walker,33.725,-87.180,g
+Mount Celestial Church|MO,Boone,38.876,-92.420,c
+Mount Cella Baptist Church|NY,Bronx,40.842,-73.920,c
+Mount Cella Cemetery|LA,Madison,32.365,-91.128,g
+Mount Cello Church|FL,Jackson,30.696,-85.163,c
+Mount Cement|WA,San Juan,48.686,-123.030,m
+Mount Cemetery|AL,Lowndes,32.171,-86.823,g;IL,Clark,39.248,-87.964,g;IN,Orange,38.677,-86.532,g;MA,Hampshire,42.418,-72.875,g;ME,Waldo,44.707,-69.387,g;MO,Crawford,38.063,-91.470,g;TN,Sevier,35.968,-83.602,g;WV,Wood,39.217,-81.451,g
+Mount Center Church|MS,Hinds,32.297,-90.418,c;MS,Sunflower,33.328,-90.585,c
+Mount Center Missionary Baptist Church Cemetery|MS,Madison,32.495,-90.244,g
+Mount Centre Church|MS,Madison,32.495,-90.244,c
+Mount Cephus Church|MS,Kemper,32.607,-88.493,c
+Mount Chalchihuitl|NM,Santa Fe,35.470,-106.113,m
+Mount Chalchihuitl Turquois Mine|NM,Santa Fe,35.437,-106.125,n
+Mount Challenger|WA,Whatcom,48.836,-121.342,m
+Mount Chamberlin|CA,Tulare,36.534,-118.311,m
+Mount Champion|CO,Lake,39.132,-106.521,m
+Mount Chapel|GA,Emanuel,32.314,-82.270,c;WV,Fayette,38.144,-81.105,c
+Mount Chapel Baptist Church|AL,Covington,31.395,-86.314,c;MS,Hancock,30.287,-89.389,c
+Mount Chapel Cemetery|VA,Augusta,38.144,-79.161,g;WV,Fayette,38.144,-81.105,g
+Mount Chapel Church|AR,Pulaski,34.977,-92.167,c;KY,Carter,38.197,-82.949,c;SC,Clarendon,33.626,-80.216,c
+Mount Chapel Missionary Baptist Church|MO,St. Louis (city),38.662,-90.232,c
+Mount Chapel School|SC,Clarendon,33.626,-80.216,sx
+Mount Chapin|CO,Larimer,40.434,-105.702,m;MA,Hampden,42.122,-72.410,m
+Mount Chaplain|ME,Knox,44.067,-68.619,m
+Mount Chapman|CO,Gunnison,38.626,-106.386,m;TN,Sevier,35.687,-83.271,m
+Mount Charity Baptist Church|MI,Wayne,42.371,-83.115,c
+Mount Charity Church|MS,Leake,32.871,-89.498,c;MS,Madison,32.414,-90.101,c
+Mount Charity Missionary Baptist Church|FL,Duval,30.341,-81.656,c
+Mount Charity Missionary Baptist Church Cemetery|MS,Madison,32.414,-90.102,g
+Mount Charleston Elementary School|NV,Clark,36.259,-115.641,s;NV,Nye,36.182,-115.987,s
+Mount Charleston Fire Protection District Station 853|NV,Clark,36.260,-115.645,
+Mount Charleston Lodge|NV,Clark,36.258,-115.644,
+Mount Charleston National Recreation Trail|NV,Clark,36.250,-115.640,t
+Mount Charleston North Trailhead|NV,Clark,36.309,-115.613,
+Mount Charleston Wilderness|NV,Clark,36.278,-115.703,
+Mount Chase|ME,Penobscot,46.108,-68.478,m
+Mount Chauncey|CO,Grand,40.078,-106.000,m
+Mount Chauvenet|WY,Fremont,42.841,-109.159,m
+Mount Chaval|WA,Skagit,48.376,-121.326,m
+Mount Chenoweth|ID,Shoshone,47.215,-115.633,m
+Mount Chestnut Cemetery|PA,Butler,40.898,-79.979,g
+Mount Chevo|WY,Fremont,42.752,-109.051,m
+Mount Chipperfield|MT,Gallatin,45.327,-111.354,m
+Mount Chiquita|CO,Larimer,40.444,-105.689,m
+Mount Chisholm|MT,Gallatin,45.404,-110.930,m
+Mount Chittenden|WY,Park,44.547,-110.171,m
+Mount Chocorua|NH,Carroll,43.954,-71.273,m
+Mount Chocorua Scenic Area|NH,Carroll,43.952,-71.271,p
+Mount Christie|MI,Lapeer,42.885,-83.325,m;WA,Jefferson,47.698,-123.545,m
+Mount Christopher|ME,Oxford,44.372,-70.655,m
+Mount Chual|CA,Santa Clara,37.119,-121.834,m
+Mount Church|IL,Clark,39.248,-87.964,c;WA,Mason,47.470,-123.499,m
+Mount Cilla Church|GA,Pulaski,32.197,-83.366,c
+Mount Cille Springs Church|GA,Wilkinson,32.650,-83.218,c
+Mount Cilley|NH,Grafton,43.986,-71.722,m
+Mount Cilley Trail|NH,Grafton,44.000,-71.706,t
+Mount Cindy|CO,Jackson,40.418,-105.940,m
+Mount Cirrus|CO,Grand,40.435,-105.902,m
+Mount Clair Baptist Church|SC,Florence,33.866,-79.752,c
+Mount Clair Church|AL,Lowndes,32.053,-86.756,c
+Mount Clair School|AL,Lowndes,32.081,-86.761,s;WV,Marion,39.463,-80.041,s
+Mount Clair-Chestnut Ridge School|WV,Marshall,39.926,-80.558,sx
+Mount Clanery Baptist Church|TN,Shelby,35.066,-90.076,c
+Mount Clare Baptist Church|IL,Cook,41.926,-87.802,c;SC,Darlington,34.397,-79.817,c
+Mount Clare Independent Order of Odd Fellows Cemetery|WV,Harrison,39.218,-80.339,g
+Mount Clare Mansion|MD,Baltimore (city),39.279,-76.643,
+Mount Clare United Methodist Church|WV,Harrison,39.217,-80.345,c
+Mount Clare Volunteer Fire Department|WV,Harrison,39.216,-80.346,
+Mount Clarence King|CA,Fresno,36.834,-118.446,m
+Mount Claret Center|AZ,Maricopa,33.505,-111.964,
+Mount Clark|CA,Mariposa,37.696,-119.429,m;NC,Swain,35.548,-83.325,m;VT,Chittenden,44.479,-72.841,m;WA,Jefferson,47.836,-123.232,m
+Mount Clark Cemetery|IA,Linn,42.197,-91.537,g
+Mount Claron|UT,Iron,37.635,-113.303,m
+Mount Clavary Church of God|NJ,Passaic,40.911,-74.158,c
+Mount Clay|NH,Coos,44.286,-71.316,m
+Mount Clayton|NM,Union,36.538,-103.617,m;NV,Nye,37.967,-116.166,m
+Mount Claywood|WA,Jefferson,47.801,-123.370,m
+Mount Clear Baptist Church|NY,Suffolk,40.679,-73.419,c
+Mount Clear Church|AL,Lowndes,32.080,-86.762,c
+Mount Clearstone Community Church|IL,Cook,41.881,-87.712,c
+Mount Clef|CA,Ventura,34.234,-118.883,m
+Mount Clemens Apostolic Church|MI,Macomb,42.593,-82.882,c
+Mount Clemens Fire Department|MI,Macomb,42.597,-82.875,
+Mount Clemens High School|MI,Macomb,42.598,-82.886,s
+Mount Clemens Middle School|MI,Macomb,42.598,-82.886,s
+Mount Clemens Mineral Bath Industry Historical Marker|MI,Macomb,42.597,-82.880,p
+Mount Clemens Montessori Academy|MI,Macomb,42.586,-82.892,s
+Mount Clemens Police Department|MI,Macomb,42.596,-82.876,
+Mount Clemens Public Library|MI,Macomb,42.597,-82.884,
+Mount Clemens Station|MI,Macomb,42.599,-82.892,
+Mount Clement Church|SC,Abbeville,34.241,-82.481,c
+Mount Clendon Church|LA,Ouachita,32.502,-92.162,c
+Mount Cleveland|MT,Glacier,48.924,-113.848,m;VT,Addison,44.046,-72.908,m
+Mount Cleveland Baptist Church|AL,Talladega,32.426,-86.158,c
+Mount Cliff Mine|MT,Madison,45.668,-111.961,n
+Mount Cliffty Trail|WA,Kittitas,47.078,-121.186,t
+Mount Clifton Cemetery|VA,Shenandoah,38.761,-78.718,g
+Mount Clifton Church|FL,Wakulla,30.139,-84.387,c
+Mount Clifty|WA,Kittitas,47.106,-121.165,m
+Mount Clinton Apartments|VA,Rockingham,38.469,-78.875,
+Mount Clinton Church|VA,Rockingham,38.492,-78.971,c
+Mount Clinton Elementary School|VA,Rockingham,38.484,-78.960,s
+Mount Clinton Trail|NH,Coos,44.205,-71.357,t
+Mount Clough|NH,Grafton,44.029,-71.872,m
+Mount Cobb|PA,Lackawanna,41.409,-75.497,m;VT,Washington,44.301,-72.740,m
+Mount Cobb Cemetery|PA,Lackawanna,41.410,-75.503,g
+Mount Coe|ME,Piscataquis,45.934,-69.009,m
+Mount Coeur D Alene Lookout|ID,Kootenai,47.581,-116.689,
+Mount Coeur D Alene Picnic Area|ID,Kootenai,47.585,-116.693,
+Mount Coeur d'Alene|ID,Kootenai,47.581,-116.689,m
+Mount Coffin|WA,Cowlitz,46.129,-122.988,mx;WY,Lincoln,42.615,-110.627,m
+Mount Coilead Hunt Camp|GA,Putnam,33.361,-83.493,
+Mount Coland Cemetery|VA,Greene,38.347,-78.427,g
+Mount Coland Church|VA,Greene,38.346,-78.427,cx
+Mount Colburn|NY,Essex,44.321,-74.018,m
+Mount Colden|NY,Essex,44.127,-73.960,m
+Mount Colfax|NY,Washington,43.091,-73.395,m
+Mount Collier Church|MD,Allegany,39.643,-78.667,c
+Mount Collins|NC,Swain,35.587,-83.472,m
+Mount Collins Cemetery|PA,Forest,41.490,-79.463,g
+Mount Collins Shelter|TN,Sevier,35.594,-83.471,
+Mount Columbia|CO,Chaffee,38.904,-106.297,m
+Mount Colvin|NY,Essex,44.094,-73.835,m
+Mount Comfort|AR,Washington,36.093,-94.215,
+Mount Comfort Airpark|AR,Washington,36.091,-94.210,ax
+Mount Comfort Baptist Church|MS,Calhoun,34.016,-89.348,c
+Mount Comfort Cemetery|AR,Washington,36.093,-94.215,g;MS,Marshall,34.598,-89.545,g;TN,Carroll,35.875,-88.249,g;TN,Hardeman,35.165,-89.179,g;TX,Cherokee,31.809,-95.293,g;TX,Cherokee,32.057,-95.333,g;TX,Rusk,32.342,-94.904,g;VA,Fairfax,38.777,-77.090,g
+Mount Comfort Christian Methodist Episcopal Church|MS,Marshall,34.599,-89.545,c
+Mount Comfort Church|LA,Webster,32.701,-93.325,c;MO,Greene,37.326,-93.247,c;TX,Anderson,31.864,-95.581,c
+Mount Comfort Elementary School|IN,Hancock,39.828,-85.911,s
+Mount Comfort Missionary Baptist Church|TN,Carroll,35.876,-88.248,c
+Mount Comfort School|MO,Lawrence,37.151,-93.686,sx;MS,Marshall,34.598,-89.546,sx
+Mount Comfort United Methodist Church|IN,Hancock,39.829,-85.915,c;VA,Appomattox,37.477,-78.869,c
+Mount Commodoe Church|GA,Harris,32.612,-84.865,c
+Mount Common Church|LA,West Feliciana,30.962,-91.158,c
+Mount Como|NV,Douglas,39.021,-119.474,m
+Mount Conard|CA,Tehama,40.429,-121.501,m
+Mount Concert|NY,Dutchess,41.966,-73.761,m
+Mount Coney Church|AL,Bullock,32.069,-85.553,c
+Mount Conner|MT,Lincoln,48.328,-114.851,m
+Mount Conness|CA,Tuolumne,37.967,-119.321,m
+Mount Constance|WA,Jefferson,47.773,-123.127,m
+Mount Constitution|WA,San Juan,48.678,-122.831,m
+Mount Contention Schoolhouse|WV,Barbour,39.221,-79.965,sx
+Mount Coolidge|SD,Custer,43.745,-103.482,m
+Mount Coppin Square|CA,San Francisco,37.744,-122.481,p
+Mount Corcoran|CA,Tulare,36.539,-118.250,m
+Mount Corinth Missionary Baptist Church|TX,Harris,29.771,-95.322,c
+Mount Corinth United Methodist Church|TX,Harris,30.001,-95.286,c
+Mount Cornelia|FL,Duval,30.432,-81.427,m
+Mount Cornith Church|TX,Fort Bend,29.534,-95.466,c
+Mount Cosgriff|CO,Lake,39.097,-106.426,m
+Mount Cotter|CA,Fresno,36.819,-118.442,m
+Mount Cove Airport|GA,Walker,34.632,-85.449,ax
+Mount Cove Church|TX,Cherokee,31.769,-95.005,c
+Mount Cowen|MT,Park,45.389,-110.486,m
+Mount Crag|NH,Coos,44.420,-71.075,m;WA,Jefferson,47.766,-122.996,m
+Mount Craig|CO,Grand,40.219,-105.728,m;NC,Yancey,35.778,-82.262,m
+Mount Cramer|ID,Custer,44.011,-114.982,m
+Mount Cranmore Ski Area|NH,Carroll,44.056,-71.093,
+Mount Crawford|NH,Coos,44.137,-71.332,m
+Mount Creek Church|TN,Claiborne,36.387,-83.597,c
+Mount Crescent|NH,Coos,44.404,-71.294,m
+Mount Crescent Ski Area|IA,Pottawattamie,41.393,-95.864,
+Mount Cresson|NH,Cheshire,42.894,-72.288,m
+Mount Crest Church|TN,Bledsoe,35.656,-85.215,c;TN,Bledsoe,35.666,-85.231,c
+Mount Crest School|TN,Bledsoe,35.659,-85.225,sx
+Mount Crested Butte Police Department|CO,Gunnison,38.912,-106.966,
+Mount Crocker|CA,Mono,37.483,-118.825,m
+Mount Croghan Baptist Church|SC,Chesterfield,34.769,-80.224,c
+Mount Croghan Memorial Park|SC,Chesterfield,34.769,-80.224,g
+Mount Croghan Station|SC,Chesterfield,34.760,-80.231,x
+Mount Croghan United Methodist Church Cemetery|SC,Chesterfield,34.769,-80.224,g
+Mount Cromer|ME,Hancock,44.443,-68.021,m
+Mount Cromer Church|SC,Calhoun,33.559,-80.745,cx
+Mount Cromer School|SC,Calhoun,33.559,-80.745,sx
+Mount Crosby|NH,Grafton,43.738,-71.819,m;WY,Park,43.877,-109.334,m
+Mount Cross|WY,Fremont,42.881,-109.101,m
+Mount Cross Camp|CA,Santa Cruz,37.071,-122.087,
+Mount Cross Granite Quarry|CO,Chaffee,38.533,-106.001,n
+Mount Cross Lutheran Church|CA,Ventura,34.229,-119.074,c
+Mount Cross School|VA,Pittsylvania,36.637,-79.473,sx
+Mount Cross Volunteer Fire Department|VA,Pittsylvania,36.638,-79.479,
+Mount Crossman|CA,Amador,38.465,-120.533,m
+Mount Crowder|WA,Whatcom,48.798,-121.352,m
+Mount Cruiser|WA,Mason,47.564,-123.316,m
+Mount Cube|NH,Grafton,43.886,-72.023,m
+Mount Cube Ski Touring Center|NH,Grafton,43.895,-72.024,
+Mount Culmen Church|PA,Lancaster,40.156,-75.994,c
+Mount Culmen Evangelical Congregational Cemetery|PA,Lancaster,40.156,-75.991,g
+Mount Cumberland Cemetery|TN,McMinn,35.410,-84.550,g;TN,McMinn,35.636,-84.540,g
+Mount Cumberland Church|TN,McMinn,35.629,-84.539,c
+Mount Cumberland School|TN,McMinn,35.412,-84.552,sx
+Mount Cummins|OK,Comanche,34.733,-98.480,m
+Mount Cumulus|CO,Grand,40.410,-105.902,m
+Mount Curwood|MI,Baraga,46.703,-88.240,m
+Mount Cushman|NH,Grafton,43.959,-71.779,m;VT,Windsor,43.898,-72.765,m
+Mount Cushman State Park|VT,Windsor,43.892,-72.762,p
+Mount Custer|MT,Glacier,48.980,-114.058,m
+Mount Custer School|NE,Custer,41.444,-99.348,sx
+Mount Cutler|CO,El Paso,38.788,-104.877,m;ME,Oxford,43.873,-70.825,m
+Mount Cydonia|PA,Franklin,39.894,-77.513,m
+Mount Cyrene Baptist Church|LA,Iberville,30.244,-91.281,c

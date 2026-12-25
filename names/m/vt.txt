@@ -1,0 +1,15 @@
+V T Hill|AZ,Coconino,36.447,-112.134,m
+V T Jackson County Wayside|OR,Douglas,43.319,-123.221,p
+V T Lake|AZ,Coconino,36.447,-112.128,l
+V T Park Landing Strip|AZ,Coconino,36.386,-112.131,ax
+V T Ridge Number One Tank|AZ,Coconino,36.426,-112.156,l
+V T Ridge Number Two Tank|AZ,Coconino,36.402,-112.155,l
+V T Truck Pond Dam D-3266|SC,Anderson,34.520,-82.843,d
+V Taylor Pond|SC,Spartanburg,34.880,-81.996,l
+V-Two Dam|WY,Converse,42.997,-105.931,d
+V-Two Reservoir|WY,Converse,42.997,-105.931,l
+V-two Tank|AZ,Gila,33.680,-110.002,l
+VT Number 1 Dam|MT,Rosebud,46.692,-106.664,d
+VT Pasture Tank|AZ,Greenlee,33.416,-109.225,l
+VT Ranch|AZ,Greenlee,33.415,-109.234,
+VTOL Heliport|CO,Denver,39.742,-104.994,a

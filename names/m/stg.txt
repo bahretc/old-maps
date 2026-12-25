@@ -1,0 +1,389 @@
+Saint Gabriel Academy|MI,Wayne,42.311,-83.129,s
+Saint Gabriel Archangel Church|MO,Clay,39.182,-94.534,c
+Saint Gabriel Baptist Outreach Mission|OH,Hamilton,39.111,-84.519,c
+Saint Gabriel Byzantine Catholic Church|NV,Clark,36.065,-115.121,c
+Saint Gabriel Catholic Cemetery|IL,Cook,41.593,-87.734,g
+Saint Gabriel Catholic Church|AZ,Maricopa,33.782,-111.976,c;FL,Broward,26.148,-80.103,c;MI,Berrien,41.943,-86.340,c;NE,Sherman,41.091,-99.079,c;OH,Hamilton,39.273,-84.470,c;OH,Lake,41.678,-81.284,c;TX,Bexar,29.419,-98.580,c;WA,Kitsap,47.532,-122.629,c
+Saint Gabriel Catholic Church of Poway|CA,San Diego,32.979,-117.033,c
+Saint Gabriel Catholic School|MO,Clay,39.182,-94.533,s;WI,Washington,43.231,-88.259,s
+Saint Gabriel Cemetery|LA,Iberville,30.255,-91.101,g;MD,Montgomery,39.007,-77.226,g;MN,Murray,43.877,-95.583,g;MT,Blaine,48.607,-109.253,g;ND,Grant,46.190,-101.281,g;ND,Sioux,46.373,-100.932,g;PA,Columbia,41.240,-76.365,g
+Saint Gabriel Church|CT,Fairfield,41.090,-73.533,c;CT,Hartford,41.848,-72.646,c;LA,Iberville,30.267,-91.117,c;NJ,Monmouth,40.335,-74.230,c
+Saint Gabriel College|NJ,Ocean,40.110,-74.252,sx
+Saint Gabriel Community Church|TX,Smith,32.280,-95.362,c
+Saint Gabriel Convent|CT,Hartford,41.788,-72.715,s
+Saint Gabriel Eastern Orthodox Church|NE,Douglas,41.205,-95.961,c
+Saint Gabriel Elementary School|CA,San Francisco,37.739,-122.499,s;WI,Winnebago,44.186,-88.483,s
+Saint Gabriel Episcopal Church|FL,Brevard,28.606,-80.761,c
+Saint Gabriel Hall|PA,Montgomery,40.115,-75.450,
+Saint Gabriel Hill|PA,Columbia,41.240,-76.355,m
+Saint Gabriel Independent Ethiopian Church|CA,San Diego,32.755,-117.091,c
+Saint Gabriel Middle School|CT,Fairfield,41.091,-73.533,s
+Saint Gabriel Mission|LA,Iberville,30.259,-91.079,c
+Saint Gabriel Roman Catholic Cemetery|PA,Luzerne,40.946,-75.972,g
+Saint Gabriel Roman Catholic Church|CA,San Francisco,37.739,-122.498,c;IN,Marion,39.818,-86.264,c;LA,Iberville,30.254,-91.099,c
+Saint Gabriel School|CT,Hartford,41.852,-72.648,s;CT,New Haven,41.196,-73.092,s;DC,District of Columbia,38.944,-77.021,s;IL,Cook,41.812,-87.641,s;IN,Marion,39.818,-86.264,s;LA,Iberville,30.231,-91.108,sx;NC,Pitt,35.613,-77.386,s;NY,Bronx,40.886,-73.912,s;PA,Allegheny,40.356,-80.006,s;PA,Montgomery,40.251,-75.682,s
+Saint Gabriel Spiritual Church|NY,Kings,40.635,-73.948,c
+Saint Gabriel Wastewater Treatment Plant|LA,Iberville,30.253,-91.071,
+Saint Gabriel and All Angels Church|IA,Jefferson,41.006,-91.960,c
+Saint Gabriel the Archangel Church|KY,Jefferson,38.166,-85.599,c;LA,Orleans,30.013,-90.037,c;MO,St. Louis (city),38.588,-90.300,c
+Saint Gabriel's Anglican Church|NY,Queens,40.713,-73.764,c
+Saint Gabriel's Catholic Church|IA,Story,42.157,-93.297,c
+Saint Gabriel's Catholic School|NC,Mecklenburg,35.169,-80.806,s
+Saint Gabriel's Church|MI,Alcona,44.817,-83.303,c;NY,Westchester,40.912,-73.786,c
+Saint Gabriel's Community|ND,Burleigh,46.855,-100.782,
+Saint Gabriel's Episcopal Church|MI,Macomb,42.472,-82.959,c;PA,Berks,40.258,-75.729,c
+Saint Gabriel's Roman Catholic Church|NJ,Bergen,41.019,-74.097,c;NY,Queens,40.762,-73.872,c;NY,Schenectady,42.767,-73.939,c;NY,Steuben,42.409,-77.225,c
+Saint Gabriels Catholic Church|DC,District of Columbia,38.944,-77.020,c;IL,Cook,41.812,-87.642,c;MT,Blaine,48.589,-109.237,c;NC,Pitt,35.586,-77.414,c;VT,Lamoille,44.707,-72.548,c;WI,Crawford,43.058,-91.146,c
+Saint Gabriels Cemetery|MD,Allegany,39.522,-79.020,g;NJ,Monmouth,40.337,-74.229,g;PA,McKean,41.831,-78.294,g
+Saint Gabriels Chapel|NY,Albany,42.713,-73.710,c
+Saint Gabriels Church|MA,Plymouth,41.703,-70.764,c;MN,Murray,43.867,-95.601,c;NC,Duplin,35.116,-78.132,c;NC,Rutherford,35.375,-81.964,c;NY,Erie,42.861,-78.688,c
+Saint Gabriels Convent|MO,St. Louis (city),38.588,-90.298,c
+Saint Gabriels Episcopal Church|CA,Los Angeles,34.056,-118.123,c;CT,Hartford,41.616,-72.718,c;FL,Duval,30.391,-81.729,c;NY,Kings,40.658,-73.949,c;OR,Washington,45.556,-122.858,c
+Saint Gabriels Episcopal Church Cemetery|PA,Berks,40.257,-75.729,g
+Saint Gabriels Hill|NY,Westchester,41.294,-73.930,m
+Saint Gabriels Home|MD,Baltimore,39.243,-76.744,
+Saint Gabriels House|NY,Westchester,41.293,-73.927,
+Saint Gabriels Monastery|IA,Polk,41.630,-93.699,cx
+Saint Gabriels Roman Catholic Church|WI,Dodge,43.536,-88.998,c;WI,Milwaukee,43.013,-87.924,c
+Saint Gabriels School|AR,Garland,34.504,-93.044,s;KY,Jefferson,38.167,-85.599,s;MA,Suffolk,42.346,-71.145,s;MO,St. Louis (city),38.588,-90.299,s;NY,Queens,40.762,-73.872,s;NY,Ulster,41.782,-73.959,s;NY,Westchester,40.911,-73.787,s;OH,Hamilton,39.273,-84.469,s;OH,Lake,41.678,-81.283,s;PA,Allegheny,40.465,-80.033,s;PA,Delaware,39.890,-75.296,s;PA,Philadelphia,39.935,-75.194,s
+Saint Galilee Church|NC,Pamlico,35.168,-76.701,c;TX,Walker,30.714,-95.529,c
+Saint Galillee Baptist Church|MI,Wayne,42.400,-83.150,c
+Saint Gall Catholic Church|IL,Cook,41.791,-87.704,c
+Saint Gall Cemetery|IL,Kane,41.899,-88.472,g
+Saint Gall Convent|IL,Cook,41.792,-87.704,
+Saint Gall School|IL,Cook,41.793,-87.704,s
+Saint Gall's Catholic Church|MN,Traverse,46.009,-96.319,c
+Saint Gall's Church|IL,Kane,41.894,-88.473,c
+Saint Galls Cemetery|MN,Traverse,46.007,-96.314,g
+Saint Galls Church|NE,Garden,41.497,-102.620,c
+Saint Galls Roman Catholic Church|WI,Milwaukee,43.066,-87.914,c
+Saint Galls School|WI,Milwaukee,43.066,-87.914,s
+Saint Gaspars Catholic Cemetery|IN,Noble,41.506,-85.375,g
+Saint Gaspars Church|IN,Noble,41.511,-85.369,c
+Saint Gaudens National Historic Site|NH,Sullivan,43.498,-72.379,p
+Saint Gelasius Elementary School|IL,Cook,41.779,-87.589,sx
+Saint Gemmas School|MI,Wayne,42.384,-83.271,s
+Saint Genevieve Catholic Church|LA,Lafayette,30.231,-92.013,c;OH,Holmes,40.666,-81.779,c
+Saint Genevieve Catholic Elementary School|LA,Lafayette,30.232,-92.012,s;LA,Lafourche,29.790,-90.839,s
+Saint Genevieve Catholic Middle School|LA,Lafayette,30.244,-91.990,s
+Saint Genevieve Cemetery|MN,Anoka,45.165,-93.052,g;VT,Addison,43.885,-73.331,g
+Saint Genevieve Church|LA,Avoyelles,31.210,-92.027,c;LA,Lafourche,29.790,-90.839,c;LA,St. Tammany,30.269,-89.845,c;VT,Addison,43.894,-73.308,c
+Saint Genevieve County Memorial Hospital|MO,Ste. Genevieve,37.969,-90.055,h
+Saint Genevieve High School|CA,Los Angeles,34.222,-118.438,s
+Saint Genevieve School|IL,Cook,41.925,-87.748,s;MI,Wayne,42.394,-83.330,s
+Saint Genevieve's Catholic Church|CA,Los Angeles,34.222,-118.440,c
+Saint Genevieves Roman Catholic Church|IL,Cook,41.926,-87.748,c
+Saint Genevieves School|PA,Montgomery,40.102,-75.213,s
+Saint Geneview School|NJ,Union,40.670,-74.238,s
+Saint George - New Brighton Historic District|NY,Richmond,40.647,-74.085,p
+Saint George Academy|NY,New York,40.728,-73.990,s;WV,Tucker,39.163,-79.699,s
+Saint George Adult Learning Center|SC,Dorchester,33.185,-80.585,s
+Saint George Albanian Church|CT,Fairfield,41.241,-73.221,c
+Saint George Anglican Church|FL,Marion,29.175,-82.111,c
+Saint George Antiochian Church|CT,Fairfield,41.406,-73.469,c;MA,Middlesex,42.648,-71.322,c
+Saint George Antiochian Eastern Orthodox|IN,Marion,39.831,-86.104,c
+Saint George Antiochian Orthodox Cathedral|OH,Lucas,41.687,-83.634,c
+Saint George Antiochian Orthodox Christian Church|MN,Dakota,44.908,-93.075,c
+Saint George Antiochian Orthodox Church|AZ,Maricopa,33.579,-111.984,c;IL,Cook,41.901,-87.776,c;NY,Niagara,43.135,-79.000,c;OH,Summit,41.071,-81.503,c;OR,Multnomah,45.538,-122.496,c;PA,Allegheny,40.356,-80.111,c;PA,Allegheny,40.435,-79.953,c
+Saint George Baptist Church|SC,Orangeburg,33.465,-80.991,c
+Saint George Baptist Church Cemetery|SC,Orangeburg,33.464,-80.991,g
+Saint George Barber Marsh|MD,Anne Arundel,38.970,-76.607,q
+Saint George Beth El Church|MI,Genesee,43.050,-83.705,c
+Saint George Branch New York Public Library|NY,Richmond,40.642,-74.077,
+Saint George Bridge|WV,Tucker,39.165,-79.707,r
+Saint George Building|NY,Richmond,40.642,-74.078,
+Saint George Byelorussian Orthodox Catholic Church|IL,Cook,41.909,-87.691,c
+Saint George Byzantine Catholic Church|MI,Bay,43.590,-83.882,c
+Saint George Byzantine Church|NJ,Essex,40.724,-74.156,c
+Saint George Cathedral|NH,Hillsborough,42.991,-71.447,c
+Saint George Catholic Cemetery|MN,Nicollet,44.388,-94.532,g;SD,Bon Homme,43.155,-97.714,g;WI,Sheboygan,43.670,-87.799,g
+Saint George Catholic Church|CA,San Bernardino,34.068,-117.654,c;CT,Fairfield,41.168,-73.194,c;CT,New Haven,41.283,-72.684,c;GA,Coweta,33.388,-84.800,c;IL,Cook,41.573,-87.781,c;IL,Cook,41.721,-87.536,c;IL,Kankakee,41.192,-87.775,c;LA,East Baton Rouge,30.379,-91.070,c;MO,St. Louis,38.559,-90.302,c;UT,Washington,37.111,-113.589,c;WI,Kenosha,42.592,-87.821,c
+Saint George Catholic School|IL,Cook,41.572,-87.782,s;LA,East Baton Rouge,30.379,-91.070,s
+Saint George Cemetery|DE,Sussex,38.779,-75.149,g;GA,Charlton,30.530,-82.028,g;IL,Kankakee,41.191,-87.774,g;IL,St. Clair,38.549,-90.105,g;KS,Ellis,38.846,-99.142,g;KS,Pottawatomie,39.202,-96.416,g;MA,Middlesex,42.313,-71.409,g;MA,Worcester,42.084,-72.035,g;MI,Arenac,44.043,-84.028,g;MO,Gasconade,38.705,-91.446,g;ND,Griggs,47.457,-98.125,g;ND,Morton,46.372,-101.006,g;ND,Williams,48.300,-103.809,g;NY,Franklin,44.902,-74.177,g;NY,Suffolk,40.757,-72.882,g;PA,Allegheny,40.381,-79.987,g;SC,Dillon,34.317,-79.501,g;SC,Dorchester,33.186,-80.576,g;SD,Minnehaha,43.619,-96.941,g;TX,Live Oak,28.326,-98.105,g;WI,Kenosha,42.615,-87.824,g;WI,Sheboygan,43.848,-87.982,g
+Saint George Chapel|MD,Carroll,39.643,-76.877,c
+Saint George Church|DE,Sussex,38.498,-75.586,c;FL,Duval,30.413,-81.429,c;GA,Thomas,30.943,-83.905,c;IL,Clinton,38.537,-89.697,c;MA,Bristol,41.641,-71.049,c;NJ,Mercer,40.301,-74.869,c;NY,Erie,42.720,-78.682,c;SC,Dorchester,33.152,-80.552,c;VA,Newport News (city),37.152,-76.553,c;WA,King,47.555,-122.316,c;WI,Sheboygan,43.670,-87.800,c
+Saint George Church Ruins|SC,Dorchester,32.949,-80.170,c
+Saint George Church School|NY,Schenectady,42.818,-73.945,s
+Saint George City Cemetery|UT,Washington,37.107,-113.569,g
+Saint George City Hall|SC,Dorchester,33.188,-80.575,
+Saint George Coptic Church|FL,Volusia,29.230,-81.016,c
+Saint George Coptic Orthodox Church|CA,Los Angeles,33.891,-118.120,c;FL,Hillsborough,28.034,-82.481,c;MD,Montgomery,38.976,-77.160,c
+Saint George Creek|MD,St. Mary's,38.133,-76.486,b
+Saint George Dam|CO,Delta,38.814,-107.903,d
+Saint George Elementary School|GA,Charlton,30.525,-82.038,s;IL,Kankakee,41.191,-87.776,s;KS,Pottawatomie,39.197,-96.429,s;NY,New York,40.728,-73.990,s;SC,Dorchester,33.188,-80.574,s
+Saint George Episcopal Church|CT,New Haven,41.529,-73.113,c;FL,Lake,28.945,-81.953,c;GA,Spalding,33.250,-84.268,c;NH,Strafford,43.135,-70.925,c;NY,Schenectady,42.818,-73.945,c;TX,Bexar,29.531,-98.524,c;VA,Arlington,38.882,-77.104,c
+Saint George Episcopal Church Memorial Gardens|FL,Lake,28.945,-81.954,g
+Saint George Episcopal School|TX,Bexar,29.531,-98.524,s
+Saint George Evangelical Lutheran Church|MI,Livingston,42.529,-83.789,c
+Saint George Fire Department Number 1|SC,Dorchester,33.188,-80.576,
+Saint George Fire Department Number 2|SC,Dorchester,33.181,-80.552,
+Saint George Fire Department Station 1|UT,Washington,37.107,-113.562,
+Saint George Fire Department Station 2|UT,Washington,37.111,-113.583,
+Saint George Fire Department Station 3|UT,Washington,37.069,-113.550,
+Saint George Fire Department Station 4|UT,Washington,37.047,-113.606,
+Saint George Fire Department Station 5|UT,Washington,37.111,-113.620,
+Saint George Fire Department Station 6|UT,Washington,37.112,-113.531,
+Saint George Fire Department Station 61|LA,East Baton Rouge,30.366,-91.068,
+Saint George Fire Department Station 62|LA,East Baton Rouge,30.414,-91.084,
+Saint George Fire Department Station 63|LA,East Baton Rouge,30.388,-91.007,
+Saint George Fire Department Station 64|LA,East Baton Rouge,30.357,-90.991,
+Saint George Fire Department Station 65|LA,East Baton Rouge,30.356,-91.126,
+Saint George Fire Department Station 66|LA,East Baton Rouge,30.407,-91.004,
+Saint George Fire Department Station 67|LA,East Baton Rouge,30.367,-91.032,
+Saint George Fire Department Station 68|LA,East Baton Rouge,30.342,-91.029,
+Saint George Fire Department Station 7|UT,Washington,37.140,-113.625,
+Saint George Fire Department Station 8|UT,Washington,37.033,-113.606,
+Saint George Greek Orhodox Church|NM,Bernalillo,35.063,-106.577,c
+Saint George Greek Orthodox Church|CA,Fresno,36.770,-119.776,c;CT,Fairfield,41.154,-73.421,c;CT,Hartford,41.666,-72.791,c;IL,Cook,41.931,-87.654,c;LA,Caddo,32.495,-93.741,c;MA,Berkshire,42.454,-73.254,c;MA,Hampden,42.125,-72.618,c;MA,Middlesex,42.635,-71.333,c;MD,Worcester,38.405,-75.061,c;ME,Penobscot,44.798,-68.777,c;MI,Chippewa,46.496,-84.347,c;NH,Cheshire,42.933,-72.281,c;NJ,Monmouth,40.219,-74.007,c;NJ,Union,40.649,-74.216,c;OH,Stark,40.794,-81.520,c;SC,Greenville,34.856,-82.400,c;TN,Shelby,35.154,-90.019,c;TX,Jefferson,29.899,-93.922,c;VA,Lynchburg (city),37.422,-79.149,c;WV,Cabell,38.410,-82.444,c
+Saint George Harbor|MD,St. Mary's,38.146,-76.505,b;ME,Knox,43.983,-69.233,b
+Saint George Hellenic Greek Church|IN,Lake,41.480,-87.464,c
+Saint George Hellenic Orthodox Church|MI,Oakland,42.611,-83.268,c
+Saint George High School|IL,Cook,42.025,-87.682,sx;KS,Pottawatomie,39.193,-96.421,s
+Saint George Hill|VT,Addison,43.990,-73.276,m
+Saint George Island|FL,Franklin,29.656,-84.881,i;MD,St. Mary's,38.115,-76.479,i
+Saint George Island Beach|MD,St. Mary's,38.117,-76.483,e
+Saint George Island Bridge|MD,St. Mary's,38.136,-76.499,r
+Saint George Island East Volunteer Fire Department Station 1|FL,Franklin,29.665,-84.858,
+Saint George Island United Methodist Church|MD,St. Mary's,38.121,-76.481,c
+Saint George Island West Jetty Light 1|FL,Franklin,29.612,-84.958,
+Saint George Island West Volunteer Fire Department Station 2|FL,Franklin,29.649,-84.895,
+Saint George Lake|FL,Pinellas,28.062,-82.720,l;ME,Waldo,44.388,-69.336,l;MI,Houghton,46.517,-88.744,l;TN,Cumberland,35.987,-84.909,l
+Saint George Lake Dam|ME,Waldo,44.395,-69.311,d;TN,Cumberland,35.985,-84.910,d
+Saint George Lutheran Cemetery|MI,Livingston,42.558,-83.818,g
+Saint George Macedonian Orthodox Church|NY,Onondaga,43.016,-76.216,c
+Saint George Maronite Catholic Church|TX,Bexar,29.533,-98.606,c
+Saint George Melkite Greek Catholic Church|AL,Jefferson,33.492,-86.819,c;CA,Sacramento,38.594,-121.411,c
+Saint George Middle School|SC,Dorchester,33.195,-80.578,s
+Saint George Mine|CO,Clear Creek,39.747,-105.679,n;CO,Clear Creek,39.761,-105.684,n
+Saint George Mines|CA,Inyo,36.213,-117.459,n
+Saint George Municipal Airport|UT,Washington,37.091,-113.592,ax
+Saint George Municipal Airport Lifeflight|UT,Washington,37.101,-113.595,
+Saint George Orthodox Cathedral|MA,Worcester,42.268,-71.760,c
+Saint George Orthodox Catholic Church|NY,Erie,42.940,-78.860,c
+Saint George Orthodox Cemetery|IA,Linn,41.974,-91.647,g
+Saint George Orthodox Christian Cathedral|KS,Sedgwick,37.708,-97.250,c
+Saint George Orthodox Church|CA,Riverside,33.719,-116.372,c;CA,San Bernardino,34.139,-117.672,c;FL,Orange,28.543,-81.376,c;IA,Linn,41.995,-91.614,c;IL,Bureau,41.323,-89.198,c;MA,Norfolk,42.177,-71.207,c;NE,Buffalo,40.689,-99.072,c;OH,Cuyahoga,41.477,-81.691,c;PA,Allegheny,40.436,-79.953,c;TX,Harris,29.725,-95.431,c;WV,Kanawha,38.353,-81.636,c
+Saint George Parish Rectory|WI,Sheboygan,43.669,-87.800,
+Saint George Parish School|CA,San Joaquin,37.932,-121.288,s;WA,King,47.556,-122.317,s
+Saint George Pentecostal Holiness Church|SC,Dorchester,33.179,-80.572,c
+Saint George Playhouse|NY,Kings,40.697,-73.992,x
+Saint George Police Department|KS,Pottawatomie,39.190,-96.421,;MO,St. Louis,38.539,-90.313,;SC,Dorchester,33.174,-80.574,;SC,Dorchester,33.187,-80.575,;UT,Washington,37.113,-113.580,
+Saint George Public Library|SC,Dorchester,33.189,-80.571,
+Saint George RV Campground|UT,Washington,37.124,-113.539,
+Saint George Reef Lighthouse|CA,Del Norte,41.836,-124.374,
+Saint George Reservoir|CO,Delta,38.815,-107.903,l
+Saint George River Reservoir|ME,Waldo,44.336,-69.199,l
+Saint George Roman Catholic Church|OH,Hamilton,39.128,-84.512,cx
+Saint George Roman Catholic Parish|AZ,Pinal,33.402,-111.543,c
+Saint George School|CA,San Bernardino,34.066,-117.654,s;IL,Cook,41.836,-87.649,s;IN,Lake,41.480,-87.464,s;KY,Letcher,37.173,-82.633,sx;MA,Bristol,41.636,-71.055,s;ME,Aroostook,47.185,-68.601,s;ME,Knox,43.968,-69.213,s;MN,Brown,44.268,-94.458,s;NJ,Passaic,40.893,-74.156,s;OH,Cuyahoga,41.519,-81.645,s;OH,Hamilton,39.128,-84.513,s;SC,Orangeburg,33.480,-80.996,sx;TX,Tarrant,32.775,-97.297,s;VT,Chittenden,44.382,-73.125,s;WI,Sheboygan,43.670,-87.800,s
+Saint George Serbian Eastern Orthodox Church|OH,Hamilton,39.198,-84.556,c;OH,Stark,40.794,-81.395,c
+Saint George Serbian Orthodox Church|CA,Alameda,37.798,-122.265,cx;CA,San Diego,32.794,-117.202,c;IL,Will,41.517,-88.117,c;MI,Monroe,41.952,-83.380,c;MN,St. Louis,46.670,-92.231,c;OH,Lorain,41.440,-82.120,c
+Saint George Shaft|CA,Santa Clara,37.179,-121.847,n
+Saint George Sound|FL,Franklin,29.767,-84.740,b
+Saint George Syrian Cemetery|IL,Bureau,41.331,-89.223,g
+Saint George Syrian Orthodox Cemetery|PA,Cambria,40.377,-78.674,g
+Saint George Syrian Orthodox Church|CA,Los Angeles,34.296,-118.431,c;OH,Stark,40.808,-81.368,c
+Saint George Syrian Roman Catholic Church|WI,Milwaukee,43.043,-87.933,c
+Saint George Tank|AZ,Pima,31.978,-111.422,l
+Saint George Tropoforos Hellenic Orthodox Church|NY,New York,40.765,-73.985,c
+Saint George Ukrainian Byzantine Church|NE,Lancaster,40.845,-96.703,c
+Saint George Ukrainian Catholic Church|PA,Allegheny,40.478,-80.041,c
+Saint George United Methodist Church|KS,Pottawatomie,39.192,-96.420,c;SC,Dorchester,33.185,-80.570,c
+Saint George Village Cemetery|VT,Chittenden,44.385,-73.127,g
+Saint George Volunteer Fire Department|ME,Knox,43.966,-69.213,
+Saint George Volunteer Fire Station|ME,Knox,44.012,-69.174,
+Saint George Volunteer Fire Station Port Clyde|ME,Knox,43.932,-69.247,
+Saint George Wastewater Treatment Plant|KS,Pottawatomie,39.187,-96.422,
+Saint George West School|UT,Washington,37.109,-113.589,s
+Saint George and Matthias Episcopal Church|IL,Cook,41.693,-87.618,c
+Saint George the Martyr Eastern Orthodox Church|TX,Hidalgo,26.189,-98.193,c
+Saint George's Antiochian Orthodox Church|MI,Kent,42.957,-85.665,c
+Saint George's By The River Church|NJ,Monmouth,40.363,-73.978,c
+Saint George's Church|NJ,Essex,40.733,-74.279,c;NY,Franklin,44.901,-74.169,c;NY,Queens,40.773,-73.929,c;NY,Sullivan,41.779,-74.938,c
+Saint George's Episcopal Church|CA,Contra Costa,38.009,-121.799,c;CA,Los Angeles,33.917,-118.359,c;CA,Los Angeles,34.202,-118.197,c;CO,Arapahoe,39.651,-104.978,cx;ND,Burleigh,46.811,-100.786,c;NJ,Middlesex,40.378,-74.420,c;NY,Bronx,40.884,-73.864,c;NY,Kings,40.686,-73.948,c;NY,Nassau,40.707,-73.623,c;NY,Oneida,43.099,-75.241,c;NY,Orange,41.503,-74.010,c;NY,Queens,40.760,-73.831,c;NY,Saratoga,42.866,-73.798,c
+Saint George's Episcopal Church Cemetery|NY,Schenectady,42.817,-73.945,g;VA,Fredericksburg (city),38.303,-77.460,g
+Saint George's Episcopal Church Columbarium|ND,Burleigh,46.811,-100.786,g
+Saint George's Episcopal Church Memorial Gardens|PA,Delaware,39.994,-75.323,g
+Saint George's Episcopal School|GA,Lamar,33.117,-84.197,s
+Saint George's Greek Orthodox Church|IN,Lake,41.648,-87.451,c
+Saint George's Orthodox Church|NY,Oneida,43.094,-75.228,c;NY,Saratoga,43.303,-73.638,c;NY,Ulster,41.923,-74.014,c
+Saint George's Roman Catholic Church|NY,Niagara,43.087,-79.039,c;NY,Oneida,43.104,-75.236,c
+Saint George's Roman Catholic Lithuanian Church|NY,Monroe,43.174,-77.600,c
+Saint George's Roumanian Orthodox Church|IN,Lake,41.646,-87.447,cx
+Saint George's Ruthenian Greek Church|NY,New York,40.728,-73.990,c
+Saint George's School|WA,Spokane,47.768,-117.473,s
+Saint George's Ukrainian Catholic Church|NY,New York,40.728,-73.990,c
+Saint Georges Anglican Church|NC,Wake,35.804,-78.677,c
+Saint Georges Antiochian Orthodox Church|FL,Duval,30.264,-81.598,c
+Saint Georges Bulgarian Eastern Orthodox Church|OH,Lucas,41.649,-83.520,c
+Saint Georges Byzantine Catholic Church|OH,Mahoning,41.065,-80.688,c
+Saint Georges Catholic Church|CA,San Bernardino,34.077,-117.414,c;CA,San Joaquin,37.932,-121.287,c;MO,Osage,38.488,-91.854,c
+Saint Georges Cemetery|DE,New Castle,39.561,-75.669,g;DE,Sussex,38.549,-75.149,g;DE,Sussex,38.684,-75.219,g;GA,Thomas,30.943,-83.905,g;KS,Republic,39.871,-97.537,g;ME,York,43.135,-70.644,g;NY,Orange,41.497,-74.014,g;PA,Allegheny,40.343,-80.120,g;PA,Lackawanna,41.404,-75.742,g;VA,Albemarle,37.829,-78.533,g;VA,Page,38.536,-78.479,g;VT,Franklin,44.785,-72.804,g
+Saint Georges Chapel|MO,St. Louis (city),38.646,-90.249,c;WV,Jefferson,39.284,-77.875,cx
+Saint Georges Church|DE,Sussex,38.685,-75.219,c;IL,Cook,41.835,-87.649,c;IN,Shelby,39.364,-85.895,c;MD,Kent,39.300,-76.146,c;MD,Prince George's,38.939,-76.855,cx;MD,St. Mary's,38.195,-76.503,c;MD,St. Mary's,38.195,-76.521,c;ME,York,43.435,-70.773,c;NE,Saunders,41.432,-96.766,c;NJ,Salem,39.672,-75.504,c;NJ,Union,40.639,-74.248,c;NY,Rensselaer,42.837,-73.495,c;NY,Saratoga,42.865,-73.768,c;NY,Westchester,41.325,-73.850,c;OH,Summit,40.925,-81.636,c;PA,Delaware,39.994,-75.322,c;PA,Greene,39.855,-79.932,c;RI,Newport,41.495,-71.307,c;VA,Accomack,37.634,-75.811,c;VA,Fairfax,38.833,-77.301,c;VA,Page,38.536,-78.481,c;WV,Pendleton,38.859,-79.280,c
+Saint Georges Church Cemetery|PA,Greene,39.855,-79.932,g
+Saint Georges Convent|NH,Hillsborough,42.998,-71.461,c
+Saint Georges Country Club|NY,Suffolk,40.918,-73.111,
+Saint Georges Day School at Memphis|TN,Shelby,35.093,-89.937,s
+Saint Georges Episcopal Chapel Cemetery|MD,Prince George's,38.987,-76.820,g
+Saint Georges Episcopal Church|CA,Sacramento,38.648,-121.334,c;CT,Fairfield,41.176,-73.212,c;DC,District of Columbia,38.917,-77.014,c;FL,Manatee,27.424,-82.558,c;GA,Burke,33.040,-81.931,cx;IA,Plymouth,42.788,-96.164,c;IL,McDonough,40.459,-90.669,c;KY,Jefferson,38.238,-85.796,c;LA,Bossier,32.523,-93.698,c;LA,Orleans,29.926,-90.105,c;MA,Berkshire,42.306,-73.247,c;MA,Middlesex,42.434,-71.456,c;MD,Baltimore,39.256,-76.523,c;MD,Prince George's,38.987,-76.820,c;ME,York,43.135,-70.644,c;MN,Hennepin,44.949,-93.346,c;MO,Jackson,39.069,-94.572,cx;MS,Coahoma,34.204,-90.571,c;NY,Oneida,43.079,-75.277,c;OH,Montgomery,39.665,-84.160,c;TN,Davidson,36.119,-86.853,c;TN,Shelby,35.083,-89.788,c;TX,Galveston,29.398,-94.901,c;TX,Galveston,29.398,-94.902,c;TX,Randall,34.980,-101.916,c;VA,Fredericksburg (city),38.303,-77.460,c;WA,King,47.384,-122.048,c;WA,King,47.719,-122.306,c;WI,Milwaukee,43.068,-87.926,c
+Saint Georges Episcopal Church Kindergarten|TN,Davidson,36.119,-86.853,s
+Saint Georges Episcopal School|LA,Orleans,29.921,-90.100,s
+Saint Georges Greek Orthodox Church|CA,Kern,35.373,-119.006,c;MA,Worcester,42.077,-72.030,c
+Saint Georges Lithuanian Catholic Church|OH,Cuyahoga,41.519,-81.645,c
+Saint Georges Lithuanian Roman Catholic Church|NY,Albany,42.666,-73.762,c
+Saint Georges Methodist Church|DE,New Castle,39.556,-75.650,c
+Saint Georges Parish Cemetery|MD,St. Mary's,38.194,-76.503,g
+Saint Georges Parish Vestry House|MD,Harford,39.473,-76.205,
+Saint Georges Poplar Hill Episcopal Cemetery|MD,St. Mary's,38.195,-76.522,g
+Saint Georges Roman Catholic Church|CT,Fairfield,41.176,-73.214,c;NJ,Passaic,40.893,-74.156,c;OH,Columbiana,40.774,-80.772,c;RI,Providence,41.876,-71.381,c
+Saint Georges Roman Catholic School|NY,Chautauqua,42.485,-79.328,sx
+Saint Georges School|FL,Manatee,27.439,-82.564,s;IL,Cook,41.721,-87.536,s;MA,Hampden,42.158,-72.580,s;MS,Coahoma,34.200,-90.601,s;NH,Hillsborough,42.997,-71.460,s;PA,Erie,42.078,-80.091,s;RI,Newport,41.491,-71.274,s;TN,Shelby,35.083,-89.787,s
+Saint Georges School of Theology|TX,Bexar,29.551,-98.565,c
+Saint Georges Serbian Orthodox Church|IN,Lake,41.640,-87.447,c
+Saint Georges Spesutia Episcopal Church Cemetery|MD,Harford,39.474,-76.204,g
+Saint Georges Syrian Orthodox Church|DC,District of Columbia,38.903,-77.022,cx
+Saint Georges United Methodist Church|DE,New Castle,39.557,-75.650,c;DE,Sussex,38.549,-75.148,c;VA,Fairfax,38.824,-77.318,c
+Saint Georges United Methodist Church Preschool|VA,Fairfax,38.824,-77.318,s
+Saint Georges United Presbyterian Church|DE,New Castle,39.560,-75.667,c
+Saint Gerald Catholic School|NE,Douglas,41.208,-96.035,s
+Saint Gerald Majella Roman Catholic Church|NJ,Passaic,40.928,-74.188,c
+Saint Gerald Majella Roman Catholic School|NJ,Passaic,40.928,-74.189,s
+Saint Gerald Majella School|CA,Los Angeles,33.994,-118.420,s
+Saint Gerald School|IL,Cook,41.723,-87.760,s
+Saint Gerard Catholic Church|GA,Catoosa,34.945,-85.258,c;IL,Cook,41.596,-87.703,c;LA,East Baton Rouge,30.498,-91.153,c;OH,Allen,40.759,-84.106,c
+Saint Gerard Cemetery|ME,Aroostook,47.296,-68.142,g
+Saint Gerard Church|ME,Aroostook,47.308,-68.156,c;MI,Eaton,42.748,-84.611,c;MN,Hennepin,45.129,-93.345,c
+Saint Gerard High School|TX,Bexar,29.414,-98.461,s
+Saint Gerard Junior High School|TX,Bexar,29.412,-98.457,s
+Saint Gerard Magella Catholic Church|NY,Queens,40.712,-73.770,c
+Saint Gerard Majella Alternative School|LA,Orleans,29.966,-90.059,s
+Saint Gerard Majella Church|CA,Los Angeles,33.995,-118.419,c;MA,Norfolk,42.185,-71.123,c;PA,Allegheny,40.496,-79.818,c
+Saint Gerard Majella Elementary School|LA,East Baton Rouge,30.498,-91.152,s
+Saint Gerard Majella School|NY,Queens,40.712,-73.771,s
+Saint Gerard Mission House|MN,Pine,45.823,-93.052,
+Saint Gerard School|GA,Walker,34.942,-85.265,s;MI,Eaton,42.748,-84.611,s;MI,Wayne,42.438,-83.239,s;SC,Aiken,33.568,-81.703,s
+Saint Gerard School Alumni Field|TX,Bexar,29.414,-98.465,p
+Saint Gerard's Community of Care|ND,Richland,46.067,-96.903,
+Saint Gerard-Majella School|IL,Cook,41.596,-87.704,s
+Saint Gerards Catholic Church|LA,Catahoula,31.627,-91.816,c;NE,Douglas,41.208,-96.036,c;SC,Aiken,33.568,-81.704,c;VA,Roanoke (city),37.284,-79.951,c
+Saint Gerards Catholic Mission|SC,Aiken,33.561,-81.717,cx
+Saint Gerards Chapel|MD,Baltimore (city),39.276,-76.541,c
+Saint Gerards Church|MT,Cascade,47.510,-111.268,c;TX,Bexar,29.412,-98.458,c
+Saint Gerards College|OH,Allen,40.759,-84.107,s
+Saint Gerards Roman Catholic Church|WI,Milwaukee,42.989,-87.934,c
+Saint Gerards School|NY,Erie,42.923,-78.813,s;WI,Milwaukee,42.989,-87.935,s
+Saint Gerasimos Greek Orthodox Church|NY,New York,40.799,-73.965,c
+Saint Germain Campus Center|MA,Hampden,42.115,-72.521,
+Saint Germain Cemetery|WI,Vilas,45.914,-89.492,g
+Saint Germain Elementary School|WI,Vilas,45.915,-89.494,s
+Saint Germain Fire and Rescue Department|WI,Vilas,45.915,-89.488,
+Saint Germain Foundation|AZ,Maricopa,33.467,-112.069,;CO,Ouray,37.958,-107.661,;FL,Duval,30.307,-81.647,;FL,Miami-Dade,25.735,-80.262,c
+Saint Germain Foundation I Am Sanctuary|CA,San Diego,32.730,-117.161,c
+Saint Germain Pond|NY,Franklin,44.379,-74.263,l
+Saint Germaine Catholic Church|PA,Allegheny,40.342,-80.016,c
+Saint Germaine Church|IL,Cook,41.715,-87.729,c
+Saint Germaine School|IL,Cook,41.716,-87.728,s;MI,Macomb,42.502,-82.909,s;PA,Allegheny,40.341,-80.014,s
+Saint Germaine's Church|MI,Macomb,42.502,-82.909,c
+Saint Germaine's Home for Girls|NY,Westchester,41.284,-73.904,
+Saint Germains Church|WA,Mason,47.404,-123.153,c
+Saint Germanus Catholic Church|NE,Furnas,40.306,-99.903,c
+Saint Gertrude Academy|ID,Idaho,46.035,-116.391,sx;MD,Caroline,39.003,-75.887,s
+Saint Gertrude Catholic Cemetery|IL,Madison,38.825,-89.665,g
+Saint Gertrude Catholic Church|LA,St. Charles,29.826,-90.469,c;MO,Franklin,38.497,-91.050,c;OH,Hamilton,39.181,-84.365,c
+Saint Gertrude Catholic High School|VA,Goochland,37.581,-77.675,s
+Saint Gertrude Cemetery|MI,Macomb,42.511,-82.886,g;MN,Meeker,45.204,-94.459,g;MO,Franklin,38.499,-91.049,g;NM,Mora,35.964,-105.333,g;PA,Westmoreland,40.588,-79.574,g
+Saint Gertrude Church|LA,Jefferson Davis,30.140,-92.650,c;MI,Leelanau,45.136,-85.619,c;MN,Meeker,45.205,-94.459,c
+Saint Gertrude Convent|LA,St. Tammany,30.523,-90.120,c
+Saint Gertrude High School|MI,Macomb,42.503,-82.884,s
+Saint Gertrude School|IL,Cook,41.933,-87.866,s;IL,Cook,41.995,-87.666,s;OH,Hamilton,39.182,-84.364,s;TX,Kleberg,27.506,-97.864,s
+Saint Gertrude the Great Roman Catholic Church|OH,Hamilton,39.271,-84.412,c
+Saint Gertrude's Church|MI,Macomb,42.504,-82.883,c;NY,Queens,40.596,-73.770,c
+Saint Gertrude's Health Center|MN,Scott,44.772,-93.503,h
+Saint Gertrude's Mission Church|NJ,Ocean,39.943,-74.150,c
+Saint Gertrude's Roman Catholic Church|NY,Nassau,40.911,-73.567,c
+Saint Gertrude's School|MO,Franklin,38.497,-91.048,s
+Saint Gertrudes Catholic Cemetery|ND,Grant,46.282,-101.333,g
+Saint Gertrudes Catholic Church|CA,Los Angeles,33.967,-118.151,c
+Saint Gertrudes Cemetery|LA,St. Tammany,30.525,-90.122,g;NJ,Middlesex,40.598,-74.308,g;PA,Lebanon,40.356,-76.404,g
+Saint Gertrudes Church|CT,Hartford,41.822,-72.671,c;PA,Montgomery,40.071,-75.316,c
+Saint Gertrudes Convent|MD,Caroline,39.003,-75.885,c
+Saint Gertrudes Roman Catholic Church|CA,San Joaquin,37.956,-121.269,c;IL,Cook,41.995,-87.666,c
+Saint Gertrudes School|CA,Los Angeles,33.968,-118.152,s;CA,San Joaquin,37.956,-121.268,s;DC,District of Columbia,38.948,-76.987,s;PA,Montgomery,40.071,-75.316,s
+Saint Gilbert Church|PA,Westmoreland,40.208,-79.620,c
+Saint Gilbert School|IL,Lake,42.337,-88.041,s
+Saint Gilbert Terminal|MI,Wayne,42.355,-83.088,
+Saint Gilbert's Catholic Church|IL,Lake,42.337,-88.041,c
+Saint Giles Church|FL,Clay,30.147,-81.760,c;ME,Lincoln,44.200,-69.492,c;NC,Wake,35.855,-78.705,c;SC,Greenville,34.872,-82.312,c;VA,Richmond (city),37.572,-77.511,c
+Saint Giles Episcopal Church|IL,Cook,42.127,-87.854,c
+Saint Giles Hospital|NY,Nassau,40.711,-73.645,h
+Saint Giles Presbyterian Church|TX,Harris,29.841,-95.475,c;TX,Tarrant,32.717,-97.468,c
+Saint Giles Roman Catholic Church|IL,Cook,41.905,-87.792,c
+Saint Giles School|IL,Cook,41.904,-87.792,s
+Saint Gobki Cemetery|WI,Dodge,43.515,-88.480,g
+Saint Gregorio's Malankara Church|NY,Nassau,40.735,-73.697,c
+Saint Gregorios Malandra Orthodox Church|IL,Cook,41.887,-87.866,c
+Saint Gregorios Orthodox Church|NY,Nassau,40.697,-73.716,c
+Saint Gregory Antiochian Church|CA,San Diego,32.733,-117.105,c
+Saint Gregory Armenian Apostolic Church of Pasadena|CA,Los Angeles,34.146,-118.105,c
+Saint Gregory Armenian Church|MA,Hampden,42.154,-72.496,c
+Saint Gregory Armnian Church|NY,Westchester,41.001,-73.728,c
+Saint Gregory Barbarigo Catholic Elementary School|LA,Terrebonne,29.609,-90.718,s
+Saint Gregory Barbarigo Church|LA,Terrebonne,29.608,-90.718,c
+Saint Gregory Barbarigo School|LA,Terrebonne,29.608,-90.718,s;MO,Nodaway,40.343,-94.865,s;NY,Rockland,41.214,-73.999,s
+Saint Gregory Byzantine Catholic Church|MD,Prince George's,39.069,-76.919,c;PA,Allegheny,40.337,-80.065,c
+Saint Gregory Catholic Church|FL,Broward,26.127,-80.229,c
+Saint Gregory Catholic School|AZ,Maricopa,33.489,-112.099,s
+Saint Gregory Cemetery|KY,Nelson,37.894,-85.535,g;MN,Nicollet,44.450,-94.398,g;PA,Butler,40.789,-80.133,g;PA,Erie,42.195,-79.887,g;WI,Manitowoc,44.006,-87.928,g
+Saint Gregory Church|WI,Manitowoc,44.005,-87.927,c
+Saint Gregory Episcopal Church|NY,Ulster,42.038,-74.103,c
+Saint Gregory Grade School|IL,Cook,41.983,-87.671,s
+Saint Gregory High School|IL,Cook,41.983,-87.671,s
+Saint Gregory House|MN,Stearns,45.580,-94.395,
+Saint Gregory Nyssen Episcopal Church|CA,San Francisco,37.788,-122.425,c
+Saint Gregory Orthodox Church|AL,Tuscaloosa,33.205,-87.544,cx;NJ,Hunterdon,40.693,-74.937,c;OH,Franklin,40.009,-83.001,c
+Saint Gregory Preschool|IL,Cook,41.982,-87.673,s
+Saint Gregory Rectory|ME,Cumberland,43.922,-70.359,c
+Saint Gregory Roman Catholic Church|CA,San Mateo,37.540,-122.308,c;CT,Hartford,41.702,-72.912,c;IL,Cook,41.983,-87.672,c
+Saint Gregory Russian Orthodox Cemetery|PA,Allegheny,40.387,-79.887,g
+Saint Gregory School|CA,Los Angeles,34.055,-118.320,s;CA,San Mateo,37.540,-122.308,s;FL,Broward,26.124,-80.252,s;MA,Barnstable,41.561,-70.567,s;MI,Wayne,42.402,-83.136,s;NJ,Camden,39.855,-75.029,s;TX,Bexar,29.498,-98.544,s;WI,Manitowoc,44.005,-87.926,s
+Saint Gregory School For Boys|NY,Albany,42.721,-73.769,s
+Saint Gregory The Great Church|CA,Los Angeles,33.933,-118.035,c
+Saint Gregory The Great School|CA,Los Angeles,33.934,-118.035,s;NY,New York,40.790,-73.972,s
+Saint Gregory the Great Catholic Church|CA,San Diego,32.926,-117.077,c;KS,Marshall,39.844,-96.641,c;OH,Cuyahoga,41.518,-81.519,c
+Saint Gregory the Great Catholic School|VA,Virginia Beach (city),36.848,-76.166,s
+Saint Gregory the Great Church|CT,Fairfield,41.428,-73.440,c;MD,Baltimore (city),39.306,-76.644,c;MN,Ramsey,44.912,-93.170,c;NY,Queens,40.729,-73.725,c;TX,Bexar,29.497,-98.545,c;TX,Harris,29.864,-95.314,c
+Saint Gregory the Great Roman Catholic Church|NY,Erie,42.993,-78.728,c
+Saint Gregory the Great School|KS,Marshall,39.843,-96.641,s;NJ,Mercer,40.224,-74.638,s;NY,Erie,42.994,-78.728,s;WI,Milwaukee,42.987,-87.990,s
+Saint Gregory the Great Seminary|NE,Seward,40.870,-97.103,s
+Saint Gregory the Illuminator Armenian Church|CA,Fresno,36.632,-119.673,c
+Saint Gregory the Theologian Church|MA,Norfolk,42.123,-71.231,c
+Saint Gregory's Abbey Cemetery|MI,St. Joseph,41.975,-85.713,g;OK,Pottawatomie,35.367,-96.953,g
+Saint Gregory's Catholic Church|MI,Luce,46.353,-85.513,c;MN,Chisago,45.510,-92.979,c;MN,Nicollet,44.446,-94.396,c
+Saint Gregory's Church|NY,Broome,42.079,-75.914,c;NY,Wayne,43.142,-77.186,c;NY,Westchester,40.967,-73.715,c
+Saint Gregory's Episcopal Church|CA,Los Angeles,33.804,-118.111,c;CO,Jefferson,39.567,-105.071,c;FL,Palm Beach,26.352,-80.083,c;IL,Lake,42.168,-87.867,c;MI,Muskegon,43.188,-86.274,c
+Saint Gregory's Episcopal Church Memorial Courtyard Cemetery|MI,Muskegon,43.187,-86.274,g
+Saint Gregory's Orthodox Church|NY,Dutchess,41.641,-73.875,c
+Saint Gregory's Parish|MI,Oceana,43.700,-86.371,c
+Saint Gregory's Park|NY,New York,40.789,-73.972,p
+Saint Gregory's Retreat Center And Farm|NY,Oswego,43.487,-76.228,
+Saint Gregory's Roman Catholic Church|NY,Kings,40.672,-73.945,c
+Saint Gregorys Academy|PA,Lackawanna,41.382,-75.543,s;PA,Lackawanna,41.383,-75.543,
+Saint Gregorys Anglican Choir School|IL,Cook,41.879,-87.666,s
+Saint Gregorys Armenian Apostolic Church|IL,Cook,41.931,-87.793,c
+Saint Gregorys Byzantine Catholic Church|OH,Cuyahoga,41.476,-81.777,c
+Saint Gregorys Catholic Church|MS,Tate,34.619,-89.974,c;OK,Garfield,36.420,-97.902,c
+Saint Gregorys Cemetery|KS,Marshall,39.848,-96.621,g;OK,Pottawatomie,35.029,-97.122,g
+Saint Gregorys Church|AZ,Maricopa,33.489,-112.098,c;PA,Somerset,39.915,-78.922,c
+Saint Gregorys Episcopal Church|LA,Ascension,30.248,-90.923,c;TX,Tarrant,32.584,-97.130,c
+Saint Gregorys Priory|MI,St. Joseph,41.976,-85.713,c
+Saint Gregorys Roman Catholic Church|CA,Los Angeles,34.056,-118.320,c
+Saint Gregorys School|CT,Fairfield,41.429,-73.438,s;KY,Nelson,37.880,-85.533,s;NY,Kings,40.671,-73.946,s;NY,Queens,40.730,-73.722,s;OH,Cuyahoga,41.477,-81.779,s;PA,Erie,42.213,-79.844,s;PA,Philadelphia,39.976,-75.226,s;TX,Smith,32.345,-95.302,s
+Saint Gregorys Seminary|MA,Middlesex,42.332,-71.188,c;OH,Hamilton,39.084,-84.372,s
+Saint Gregorys University|OK,Pottawatomie,35.368,-96.954,s
+Saint Gregory’s Abbey|OK,Pottawatomie,35.367,-96.953,c
+Saint Gualberts School|NY,Erie,42.910,-78.793,s
+Saint-Gaudens National Historic Site|NH,Sullivan,43.499,-72.375,p
+St George Airport|SC,Dorchester,33.193,-80.510,a
+St George Island Airport|FL,Franklin,29.641,-84.912,a
+St George Regional Airport|UT,Washington,37.031,-113.510,a

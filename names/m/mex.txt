@@ -1,0 +1,115 @@
+Mex Mountain|ID,Idaho,46.327,-115.600,m
+Mex Mountain Work Center|ID,Idaho,46.326,-115.594,
+Mex Tex Mine|NM,Socorro,33.828,-106.367,n
+Mex-Tex Group|NM,Socorro,33.825,-106.039,n
+Mex-i-min-e Falls|MI,Gogebic,46.313,-89.054,f
+Mexhoma Cemetery|OK,Cimarron,36.721,-102.967,g
+Mexhoma Church|OK,Cimarron,36.720,-102.967,c
+Mexia Apostolic Overcoming Holiness Church|AL,Monroe,31.501,-87.376,c
+Mexia Baptist Church|AL,Monroe,31.508,-87.391,c
+Mexia Cemetery|AL,Monroe,31.508,-87.391,g
+Mexia Church|AL,Monroe,31.495,-87.415,c
+Mexia City Hall|TX,Limestone,31.681,-96.483,
+Mexia City Park|TX,Limestone,31.674,-96.479,p
+Mexia Country Club|TX,Limestone,31.639,-96.471,
+Mexia Country Club Lake|TX,Limestone,31.636,-96.472,l
+Mexia Country Club Lake Dam|TX,Limestone,31.635,-96.472,d
+Mexia Dam|TX,Callahan,32.377,-99.370,d
+Mexia Developmental Center|TX,Limestone,31.688,-96.476,s
+Mexia Fire Department|TX,Limestone,31.679,-96.482,
+Mexia High School|TX,Limestone,31.695,-96.475,s
+Mexia Middle School|TX,Limestone,31.687,-96.477,s
+Mexia Police Department|TX,Limestone,31.682,-96.484,
+Mexia State School|TX,Limestone,31.701,-96.537,s
+Mexia State School Fire Brigade|TX,Limestone,31.700,-96.536,
+Mexia Volunteer Fire Department|AL,Monroe,31.504,-87.396,
+Mexia-Limestone County Airport|TX,Limestone,31.640,-96.514,a
+Mexican American Community Services Agency Academia Calmecac|CA,Santa Clara,37.349,-121.840,s
+Mexican American Community Services El Portal Leadership Academy|CA,Santa Clara,37.015,-121.569,s
+Mexican Baptist Church|CA,Riverside,33.935,-117.397,c;TX,Cameron,26.187,-97.699,c;TX,Galveston,29.290,-94.831,c
+Mexican Baptist Mission Church|TX,Jackson,28.977,-96.654,c
+Mexican Butte|NV,Nye,38.325,-116.938,m
+Mexican Buttes|MT,Yellowstone,46.284,-107.681,m
+Mexican Calvary Church|MI,Lapeer,43.000,-83.072,cx
+Mexican Camp|CA,Santa Clara,37.174,-121.843,;NV,Nye,36.925,-117.050,x
+Mexican Canyon Railroad Trestle Historic Site|NM,Otero,32.957,-105.742,r
+Mexican Cemetery|MS,Bolivar,33.616,-90.850,g;TX,Colorado,29.669,-96.419,g;TX,Wise,33.220,-97.784,g;WY,Big Horn,44.844,-108.444,g
+Mexican Cemetery Association Cemetery|TX,Burleson,30.358,-96.551,g
+Mexican Christian Church|TX,Bexar,29.419,-98.517,c
+Mexican Congregational Church|CA,San Bernardino,34.014,-117.697,c;CA,San Bernardino,34.895,-117.020,c
+Mexican Consulate|AZ,Cochise,31.344,-109.554,
+Mexican Consulate Building|TX,El Paso,31.759,-106.484,
+Mexican Creek Dam|CO,Jackson,40.499,-106.492,d
+Mexican Creek Mine|WY,Fremont,42.859,-108.890,n
+Mexican Cry Mesa|AZ,Apache,36.564,-109.286,m
+Mexican Cry Mine|AZ,Apache,36.551,-109.310,n
+Mexican Cultural Institute|DC,District of Columbia,38.926,-77.036,
+Mexican Dam|AZ,Yavapai,35.123,-112.536,d;NV,Carson City (city),39.120,-119.707,d
+Mexican Fine Arts Center Museum|IL,Cook,41.856,-87.673,
+Mexican Flats Reservoir Number 1|WY,Carbon,41.328,-107.881,l
+Mexican Friends Church|CA,Los Angeles,33.978,-118.047,cx
+Mexican Gap|TX,Kimble,30.408,-100.102,w
+Mexican Gospel Mission|AZ,Maricopa,33.453,-112.122,c
+Mexican Hat|CA,San Bernardino,34.430,-114.845,m;NM,Hidalgo,32.141,-108.753,m
+Mexican Hat Hill|TX,Callahan,32.220,-99.146,m
+Mexican Hat Mountain|AZ,Cochise,31.803,-109.809,m
+Mexican Hat Prospect|CA,Inyo,36.972,-118.113,n
+Mexican Hat School|UT,San Juan,37.128,-109.886,s
+Mexican Hat Tank|AZ,Gila,34.135,-110.921,l
+Mexican Hay Lake|AZ,Apache,34.033,-109.357,l
+Mexican Hay Lake Dam|AZ,Apache,34.035,-109.417,d
+Mexican Hill|NM,McKinley,35.265,-108.568,m;TX,Yoakum,33.260,-103.011,m;WY,Big Horn,44.879,-107.987,m
+Mexican Jack Tank|AZ,Coconino,36.148,-112.495,l
+Mexican Joe Tank|AZ,Yavapai,34.004,-112.880,l
+Mexican Lake|AZ,Navajo,34.373,-109.989,l;CO,Huerfano,37.466,-105.053,l;NM,Colfax,36.477,-104.136,l;NM,Eddy,32.177,-104.104,l
+Mexican Lakes|WY,Hot Springs,43.577,-107.601,l
+Mexican Medical Ministries|CA,San Diego,32.643,-117.081,c
+Mexican Mill|NV,Storey,39.316,-119.641,x
+Mexican Mine|CA,Inyo,37.380,-118.181,n;CA,San Bernardino,34.948,-115.507,n;CA,Sierra,39.536,-120.851,n;CO,Lake,39.202,-106.494,n;NV,Nye,36.767,-116.641,n;NV,Storey,39.315,-119.647,n
+Mexican Mission Baptist Church|CA,Kings,36.330,-119.642,c
+Mexican Mountain|UT,Emery,39.006,-110.470,m
+Mexican Museum|CA,San Francisco,37.807,-122.431,
+Mexican Park|CO,Saguache,37.994,-106.414,l
+Mexican Pass|WY,Hot Springs,43.488,-108.443,w
+Mexican Place|WY,Fremont,43.449,-108.431,x
+Mexican Prisoners Grave|TX,Houston,31.452,-95.111,g
+Mexican Reservoir|CO,Jackson,40.499,-106.494,l
+Mexican Rest Peak|AZ,Navajo,35.226,-110.227,m
+Mexican School|CA,Orange,33.896,-117.925,sx
+Mexican Silver Prospect|CA,Inyo,36.873,-118.063,n
+Mexican Springs Weather Station|NM,McKinley,35.793,-108.827,
+Mexican Tank|AZ,Cochise,31.549,-109.078,;AZ,Coconino,34.977,-112.214,l;AZ,Coconino,35.648,-112.890,l;AZ,Coconino,35.945,-113.136,l;AZ,Gila,33.433,-110.939,l;AZ,Gila,34.117,-110.946,l;AZ,Graham,32.809,-109.994,l;AZ,Yavapai,34.788,-112.088,l;AZ,Yavapai,35.124,-112.534,l;NM,Lincoln,33.895,-105.188,l;NM,Socorro,34.261,-107.377,l;NM,Torrance,34.492,-106.399,l;TX,Archer,33.681,-98.515,l
+Mexican War Streets|PA,Allegheny,40.455,-80.011,
+Mexican Water Recreation Area|AZ,Apache,36.923,-109.610,p
+Mexican-Nest Tank|AZ,Yavapai,34.800,-113.075,l
+Mexicans in Minnesota Historical Marker|MN,Freeborn,43.669,-93.281,p
+Mexicayotl Academy|AZ,Santa Cruz,31.348,-110.928,s
+Mexico Airdrome|NY,Oswego,43.426,-76.193,a
+Mexico Bay|NY,Oswego,43.519,-76.299,b
+Mexico Beach Police Department|FL,Bay,29.941,-85.405,
+Mexico Beach Volunteer Fire Department|FL,Bay,29.941,-85.405,
+Mexico Cemetery|OH,Wyandot,40.987,-83.192,g;SC,Berkeley,33.445,-80.110,g
+Mexico Congregational Church|ME,Oxford,44.558,-70.545,c
+Mexico Corner Cemetery|ME,Oxford,44.559,-70.544,g
+Mexico Country Club|MO,Audrain,39.165,-91.859,
+Mexico Elementary School|NY,Oswego,43.462,-76.236,s
+Mexico Farms|MD,Allegany,39.596,-78.753,
+Mexico Farms Airport|MD,Allegany,39.605,-78.761,a
+Mexico Fire Department|IN,Miami,40.822,-86.115,;ME,Oxford,44.556,-70.542,
+Mexico Free Public Library|ME,Oxford,44.556,-70.541,
+Mexico High School|MO,Audrain,39.178,-91.891,s;NY,Oswego,43.461,-76.235,s
+Mexico Memorial Airport|MO,Audrain,39.158,-91.822,a
+Mexico Middle School|MO,Audrain,39.162,-91.897,s;NY,Oswego,43.464,-76.245,s
+Mexico Mine|CO,Mineral,37.884,-106.921,n
+Mexico Mines|CO,San Miguel,38.120,-108.817,n
+Mexico Point|NY,Oswego,43.524,-76.260,;UT,Grand,39.404,-109.368,m
+Mexico Police Department|ME,Oxford,44.556,-70.541,;MO,Audrain,39.174,-91.881,
+Mexico Primitive Cemetery|NY,Oswego,43.465,-76.213,g
+Mexico Public Library|NY,Oswego,43.459,-76.229,
+Mexico Ridge Trail|NH,Carroll,43.933,-71.339,t
+Mexico School|KY,Crittenden,37.235,-88.096,s;PA,Monroe,40.949,-75.375,sx
+Mexico Store|LA,Madison,32.342,-91.047,x
+Mexico Town Community Cemetery|PA,Juniata,40.535,-77.354,g
+Mexico Village Cemetery|NY,Oswego,43.463,-76.239,g
+Mexico Village Sewage Treatment Plant|NY,Oswego,43.467,-76.239,
+Mexico Volunteer Fire Department|NY,Oswego,43.460,-76.230,

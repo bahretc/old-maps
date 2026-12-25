@@ -1,0 +1,407 @@
+Oacoma|SD,Lyman,43.7961,-99.3957,9
+Oahe|SD,Hughes,44.4578,-100.5310,0
+Oahe Acres|SD,Hughes,44.4648,-100.3449,10
+Oak|AL,Baldwin,30.3180,-87.7064,0;FL,Marion,29.2522,-82.1156,0;GA,Lowndes,30.8880,-83.2760,0;IL,Pope,37.5764,-88.5178,0;MI,Wayne,42.3803,-83.2344,0;MO,DeKalb,39.8936,-94.5297,0;NE,Nuckolls,40.2370,-97.9034,6;OH,Monroe,39.7412,-80.9395,0;WV,Wood,39.1320,-81.6965,x
+Oak Acres|DE,Sussex,38.4946,-75.1119,0;MD,Frederick,39.4062,-77.3230,0;WV,Wood,39.2223,-81.6815,0
+Oak Alley|LA,St. James,29.9869,-90.7706,0
+Oak Beach|NY,Suffolk,40.6393,-73.2885,10
+Oak Bluff|GA,Glynn,31.2211,-81.5359,0
+Oak Bluffs|MA,Dukes,41.4543,-70.5620,10
+Oak Bottom|CA,Shasta,40.6490,-122.5831,x
+Oak Bower|AR,Hot Spring,34.2837,-93.1652,0;GA,Hart,34.3837,-82.8660,x
+Oak Bowery|AL,Chambers,32.7507,-85.4363,0;MS,Jasper,31.8910,-89.0934,x;MS,Jones,31.6193,-89.3892,0
+Oak Bowery Heights|AL,Lee,32.6774,-85.3905,0
+Oak Brook|IL,DuPage,41.8328,-87.9290,13
+Oak Brook West|TX,Harris,29.5773,-95.1336,0
+Oak Center|MN,Wabasha,44.3539,-92.4005,0;WI,Fond du Lac,43.6608,-88.6001,0
+Oak Chase|GA,Cobb,34.0229,-84.3999,0
+Oak City|NC,Martin,35.9638,-77.3080,8;TN,Sevier,35.8987,-83.7027,0;UT,Millard,39.3750,-112.3355,9
+Oak Cliff|TX,Dallas,32.7393,-96.8111,0
+Oak Cliff Acres|TX,Comal,29.8066,-98.5120,0
+Oak Cliffs|NC,Cabarrus,35.3718,-80.4526,0
+Oak Cluster|LA,East Baton Rouge,30.5149,-91.0090,0
+Oak Colonia|TX,Hidalgo,26.3192,-98.0092,0
+Oak Corner|SC,Berkeley,33.1691,-79.7081,0;VA,Caroline,37.9971,-77.3164,0
+Oak Court|MD,Anne Arundel,38.9834,-76.5514,0
+Oak Creek|AZ,Yavapai,34.7792,-111.7632,0;CO,Routt,40.2750,-106.9584,10;GA,Paulding,33.8515,-84.8402,0;MS,Hinds,32.2585,-90.3056,0;OR,Douglas,43.2665,-123.2081,x;SC,Greenville,34.8357,-82.2512,0;SC,Lexington,34.0215,-81.1373,0;SC,Pickens,34.8023,-82.5438,0;SC,Spartanburg,34.9315,-81.8557,0;UT,Sanpete,39.6747,-111.4344,0;WI,Milwaukee,42.8859,-87.8631,15
+Oak Creek Canyon|AZ,Coconino,34.9444,-111.7528,14
+Oak Creek Estates|GA,Cobb,34.0312,-84.5155,0;UT,Weber,41.1661,-111.9469,0
+Oak Creek Hills|CA,El Dorado,38.7141,-121.0769,0;UT,Salt Lake,40.6055,-111.7999,0
+Oak Creek Mobilodge|AZ,Coconino,34.8523,-111.7658,0
+Oak Creek Residential Area|UT,Washington,37.2105,-112.9872,0
+Oak Creek Village|TX,Harris,30.0035,-95.4818,0
+Oak Crest|FL,Hillsborough,28.0174,-82.3913,0;MD,Prince George's,39.0857,-76.8614,0;NC,Forsyth,36.1387,-80.2823,0;NC,Wilson,35.7696,-77.8994,0;SC,Greenville,34.8248,-82.4410,0;SC,Lexington,33.9904,-81.1645,0
+Oak Crest Park Addition|UT,Weber,41.2149,-111.9411,0
+Oak Crossing|AL,Jefferson,33.5259,-86.5461,0
+Oak Dale|AL,Lee,32.6915,-85.3711,0;FL,Hillsborough,28.0202,-82.1113,0;MD,Harford,39.5543,-76.2925,0;SC,Darlington,34.3163,-79.8553,0;TN,Overton,36.4192,-85.2058,0
+Oak Dale Crossroads|NC,Columbus,34.4199,-78.8184,0
+Oak Dale Heights|FL,Hillsborough,28.0089,-82.3708,0
+Oak Dale Landing|LA,Tensas,31.8288,-91.5682,0
+Oak Dale Manor|GA,Paulding,33.9307,-84.7897,0
+Oak Drive|DE,Sussex,38.5904,-75.3052,0
+Oak Estates|MD,Charles,38.5015,-76.7850,0
+Oak Flat|AR,Van Buren,35.7687,-92.5502,x;TX,Angelina,31.2744,-94.5146,0;TX,Nacogdoches,31.8024,-94.7955,0;TX,Rusk,31.9474,-94.7669,0;WV,Pendleton,38.6596,-79.2128,0
+Oak Forest|AL,Jefferson,33.6023,-86.7819,0;AR,Lee,34.8029,-90.9082,0;AR,Lonoke,34.9501,-91.9576,0;AR,Phillips,34.5348,-90.6121,0;AR,Pulaski,34.7420,-92.3296,0;FL,Hillsborough,28.0197,-82.3707,0;GA,Chatham,32.0180,-81.0657,0;GA,Clayton,33.5571,-84.3663,0;GA,Clayton,33.6357,-84.3944,0;IL,Cook,41.6028,-87.7439,15;IN,Franklin,39.3848,-85.0852,0;KY,Allen,36.7159,-86.0983,0;LA,East Baton Rouge,30.4844,-91.0776,0;LA,Terrebonne,29.6316,-90.9329,0;MD,Baltimore,39.2609,-76.7430,0;NC,Buncombe,35.4918,-82.5279,0;NC,Johnston,35.3574,-78.4244,0;NC,Wayne,35.3585,-77.9400,0;PA,Greene,39.8420,-80.2390,0;SC,Charleston,32.7866,-79.9995,0;SC,Florence,34.1818,-79.8642,0;SC,Spartanburg,34.9096,-81.9943,0;TX,Gonzales,29.4988,-97.5847,0;TX,Harris,29.8281,-95.4524,0;VA,Chesterfield,37.2485,-77.4767,0;VA,Cumberland,37.5365,-78.1939,0;VA,Hanover,37.6754,-77.3516,0
+Oak Forest Estates|DE,Kent,39.1843,-75.7033,0;NC,Wake,35.8596,-78.5875,0
+Oak Forest One|UT,Davis,41.0888,-111.9280,0
+Oak Forest Park|MD,Baltimore,39.2621,-76.7478,0
+Oak Forest Two|UT,Davis,41.0972,-111.9147,0
+Oak Forrest|MS,Lamar,31.2885,-89.4301,0
+Oak Gardens|FL,Hillsborough,27.9915,-82.4172,0
+Oak Gardens Estates|CA,Tuolumne,37.9902,-120.2752,0
+Oak Glen|CA,Humboldt,40.2824,-123.7411,0;CA,San Bernardino,34.0495,-116.9478,13;FL,Hillsborough,27.9806,-82.2715,0;NJ,Monmouth,40.1693,-74.1974,0;NJ,Ocean,39.9862,-74.1496,0
+Oak Glen Place|TX,Harris,29.9043,-95.3887,0
+Oak Grove|AL,Autauga,32.6224,-86.5455,0;AL,Calhoun,33.8884,-85.9158,x;AL,Chilton,32.9910,-86.7589,0;AL,DeKalb,34.6573,-85.6294,0;AL,Franklin,34.4129,-87.5792,0;AL,Geneva,31.0871,-85.7744,0;AL,Hale,32.5462,-87.6775,0;AL,Jefferson,33.4548,-87.1536,0;AL,Lawrence,34.5579,-87.4511,0;AL,Limestone,34.9187,-86.8558,0;AL,Madison,34.5145,-86.4380,0;AL,Marshall,34.5701,-86.1711,0;AL,Mobile,30.8571,-88.1819,0;AL,Perry,32.5349,-87.1205,x;AL,Talladega,33.1918,-86.2994,9;AL,Tuscaloosa,33.2157,-87.4961,0;AR,Benton,36.2881,-94.0285,0;AR,Carroll,36.4702,-93.4281,9;AR,Cleveland,33.9490,-92.0324,0;AR,Cleveland,33.9973,-92.3871,0;AR,Crawford,35.4212,-94.2944,0;AR,Hot Spring,34.3484,-92.9041,0;AR,Johnson,35.6154,-93.6921,0;AR,Little River,33.6987,-94.1830,0;AR,Little River,33.8543,-94.4066,0;AR,Lonoke,34.9306,-91.9118,0;AR,Nevada,33.5984,-93.2418,0;AR,Perry,34.9659,-92.7143,0;AR,Pope,35.3590,-92.9593,11;AR,Pulaski,34.8423,-92.3249,0;AR,Sevier,33.8859,-94.1335,0;AR,Sevier,34.0837,-94.3869,0;AR,Washington,36.1898,-94.1871,0;AR,Yell,35.1959,-93.2171,0;AZ,Mohave,36.1528,-113.5838,0;CA,Butte,39.4271,-121.6052,0;CA,Calaveras,38.1169,-120.8869,0;CA,San Diego,33.3850,-116.7892,0;CA,Tulare,36.4505,-118.7920,0;CA,Yuba,39.3421,-121.3205,x;CO,Montrose,38.4600,-107.9281,0;DE,Kent,39.1565,-75.4894,0;DE,Sussex,38.6609,-75.7063,0;FL,Escambia,30.9088,-87.4275,0;FL,Gadsden,30.6919,-84.7333,0;FL,Gulf,29.7905,-85.2969,0;FL,Hardee,27.4823,-81.8715,0;FL,Hillsborough,28.0080,-82.4870,0;FL,Okaloosa,30.9249,-86.5675,0;FL,Sumter,28.6000,-82.0434,0;GA,Carroll,33.5215,-85.0755,0;GA,Cherokee,34.0920,-84.6152,0;GA,DeKalb,33.8251,-84.2930,0;GA,Grady,31.0546,-84.2377,x;GA,Montgomery,32.1299,-82.5265,0;GA,Newton,33.5723,-83.7730,0;GA,Oconee,33.9434,-83.5518,0;GA,Peach,32.5293,-83.7924,0;GA,Troup,32.8935,-84.8702,0;GA,Troup,32.9049,-84.9230,0;GA,Wilkes,33.7282,-82.5665,0;IL,Cass,40.0195,-90.4146,0;IL,Lake,42.2964,-87.9167,0;IL,Rock Island,41.4106,-90.5707,9;IN,Posey,37.8362,-88.0217,0;IN,Starke,41.2878,-86.4861,0;KY,Adair,37.1072,-85.1954,x;KY,Bullitt,37.9775,-85.7301,0;KY,Christian,36.6650,-87.4428,13;KY,Jackson,37.3754,-83.9037,x;KY,Logan,36.9174,-86.8270,x;KY,McCracken,36.9889,-88.6884,0;KY,Ohio,37.3442,-86.7547,0;KY,Simpson,36.7379,-86.5234,x;LA,Ascension,30.3180,-90.9748,0;LA,Cameron,29.7569,-93.1140,0;LA,Grant,31.5202,-92.5424,0;LA,Lincoln,32.4965,-92.8660,0;LA,Natchitoches,31.7738,-93.1491,0;LA,Sabine,31.7874,-93.6449,0;LA,West Carroll,32.8610,-91.3884,10;MA,Middlesex,42.4348,-71.0745,0;MD,Anne Arundel,39.0682,-76.5289,0;MD,Cecil,39.7143,-76.0849,0;MD,Prince George's,38.8743,-76.7766,0;MI,Livingston,42.7003,-83.9319,0;MI,Oakland,42.6203,-83.2391,0;MI,Otsego,44.9725,-84.6825,0;MN,Anoka,45.3408,-93.3269,13;MO,Jackson,39.0050,-94.1294,13;MO,Madison,37.5728,-90.3948,0;MS,Chickasaw,34.0448,-89.0695,x;MS,Holmes,33.2510,-90.3093,0;MS,Jones,31.5363,-89.2078,0;MS,Kemper,32.6743,-88.5645,0;MS,Lamar,31.2860,-89.4145,10;MS,Perry,31.0363,-88.9742,0;NC,Brunswick,33.9941,-78.3047,0;NC,Cherokee,35.2081,-83.8835,0;NC,Durham,35.9815,-78.8206,0;NC,Guilford,36.0479,-79.7989,0;NC,Jones,35.0340,-77.2436,0;NC,Macon,35.2801,-83.4468,0;NC,Onslow,34.7668,-77.4122,0;NC,Pasquotank,36.2788,-76.2260,0;NC,Surry,36.4837,-80.7567,0;NC,Surry,36.4901,-80.5745,0;NC,Watauga,36.2249,-81.7090,0;NJ,Hunterdon,40.5343,-74.9543,0;NM,Grant,32.6309,-108.3448,0;OH,Franklin,39.8874,-83.0850,0;OH,Washington,39.4487,-81.4665,0;OK,Murray,34.6148,-96.9670,0;OK,Ottawa,36.9178,-94.7116,0;OK,Pawnee,36.2054,-96.3381,6;OR,Clackamas,45.4168,-122.6401,11;OR,Hood River,45.6626,-121.5887,0;PA,Adams,39.7318,-77.1136,0;PA,Clearfield,40.9551,-78.2086,0;PA,Monroe,41.0479,-75.1146,0;PA,Montour,41.0079,-76.7191,0;PA,Washington,40.1934,-80.2706,0;PA,Westmoreland,40.2595,-79.2014,0;SC,Aiken,33.7490,-81.5243,0;SC,Calhoun,33.7782,-80.9668,0;SC,Charleston,32.9030,-80.0156,0;SC,Dillon,34.3515,-79.5426,0;SC,Florence,34.1410,-79.5695,0;SC,Georgetown,33.3860,-79.4606,0;SC,Lexington,33.9719,-81.1439,12;TN,Campbell,36.2509,-84.1449,0;TN,Carter,36.2982,-82.2579,0;TN,Chester,35.4029,-88.5817,0;TN,Claiborne,36.5537,-83.4974,0;TN,Clay,36.5970,-85.7033,0;TN,Cumberland,35.8042,-85.0361,0;TN,Dickson,36.0076,-87.4822,0;TN,Franklin,35.2573,-86.0000,0;TN,Giles,35.0956,-87.1164,0;TN,Hamilton,35.0206,-85.2816,0;TN,Hardin,35.2745,-88.2298,0;TN,Henderson,35.6578,-88.3350,0;TN,Henry,36.3878,-88.1681,0;TN,Jefferson,36.0387,-83.3510,0;TN,Knox,36.0423,-83.8782,0;TN,Lauderdale,35.6334,-89.8215,0;TN,Lewis,35.4548,-87.5389,0;TN,Loudon,35.8023,-84.3152,0;TN,Madison,35.6056,-88.8959,0;TN,Marion,35.1267,-85.5161,0;TN,Marion,35.2409,-85.6891,0;TN,Monroe,35.5776,-84.3119,0;TN,Overton,36.3759,-85.2616,0;TN,Polk,35.1812,-84.6197,0;TN,Shelby,35.2045,-89.8148,0;TN,Sumner,36.5706,-86.3800,10;TN,Union,36.3534,-83.8188,0;TN,Warren,35.6998,-85.9625,0;TN,Washington,36.4118,-82.4246,12;TX,Bowie,33.5362,-94.6880,0;TX,Cass,33.0626,-94.2052,0;TX,Ellis,32.2593,-96.5836,0;TX,Hopkins,33.3057,-95.5552,0;TX,Kaufman,32.5351,-96.3194,10;TX,San Jacinto,30.4405,-95.2152,0;TX,Tarrant,32.5796,-97.2925,0;TX,Wood,32.8215,-95.3449,0;VA,Campbell,37.2582,-79.1645,0;VA,Carroll,36.7823,-80.9026,0;VA,Chesapeake (city),36.7326,-76.2399,0;VA,Loudoun,38.9840,-77.4039,10;VA,Montgomery,37.1135,-80.3664,0;VA,Northumberland,37.8421,-76.4236,0;VA,Suffolk (city),36.6604,-76.8447,0;VA,Washington,36.6446,-82.1801,0;VA,Westmoreland,38.1818,-76.9969,0;WI,Dodge,43.3861,-88.7457,0;WI,Eau Claire,44.6725,-91.6052,x;WV,Marion,39.4468,-80.2926,x;WV,Mercer,37.3873,-81.0634,0;WV,Pendleton,38.6260,-79.3548,0
+Oak Grove Estates|AL,Jefferson,33.4590,-86.8269,0;GA,Cherokee,34.0932,-84.6047,0;LA,St. Tammany,30.3199,-89.7445,0;SC,Lexington,33.9807,-81.1582,0;VA,Goochland,37.6671,-77.6836,0
+Oak Grove Farms|VA,Roanoke (city),37.2521,-80.0348,0
+Oak Grove Heights|AR,Greene,36.1209,-90.5107,10;MO,Greene,37.1739,-93.1185,0;TN,Knox,35.9673,-84.1119,0
+Oak Grove Inn|NC,Johnston,35.5674,-78.1911,0
+Oak Grove Park|MS,Lee,34.2021,-88.6645,0
+Oak Grove Village|MA,Bristol,41.7026,-71.1259,0;MO,Franklin,38.2256,-91.1513,9
+Oak Hall|PA,Centre,40.7940,-77.8025,0;VA,Accomack,37.9365,-75.5460,9;WI,Dane,42.9506,-89.4371,0
+Oak Hampton|TN,Williamson,36.0384,-86.8603,0
+Oak Harbor|FL,Duval,30.3602,-81.4248,0;GA,Hall,34.3834,-83.8663,0;LA,St. Tammany,30.2296,-89.7926,0;OH,Ottawa,41.5067,-83.1466,11;TX,Harris,29.6995,-95.5996,0;WA,Island,48.2932,-122.6432,15
+Oak Haven|GA,Paulding,33.9926,-84.7716,0;MD,Wicomico,38.4279,-75.5674,0
+Oak Haven Acres|SC,Sumter,33.9127,-80.4106,0;TN,Henry,36.4284,-88.1178,0
+Oak Haven Estates|CA,Riverside,33.4398,-117.0950,0
+Oak Heights|FL,Hillsborough,27.9986,-82.4245,0
+Oak Hill|AL,DeKalb,34.3159,-86.0294,0;AL,Etowah,34.1118,-85.8605,x;AL,Lauderdale,34.8784,-87.6759,0;AL,Talladega,33.5851,-85.8144,0;AL,Walker,33.8593,-87.2881,0;AL,Wilcox,31.9210,-87.0828,3;AR,Carroll,36.4773,-93.6985,0;AR,Howard,34.0521,-94.0602,x;CA,Los Angeles,34.0653,-118.7851,0;FL,Duval,30.2464,-81.7512,0;FL,Hillsborough,27.9616,-82.3053,0;FL,Hillsborough,28.0264,-82.1293,0;FL,Volusia,28.8644,-80.8545,11;GA,Calhoun,31.6027,-84.4771,0;GA,Cobb,33.8065,-84.6135,0;GA,Douglas,33.7973,-84.6655,0;GA,Gilmer,34.6509,-84.4294,0;GA,Newton,33.5387,-84.0099,0;GA,Paulding,34.0070,-84.7635,0;IL,Peoria,40.7875,-89.8665,0;IN,Gibson,38.3045,-87.3745,0;KS,Clay,39.2483,-97.3414,5;KY,Hopkins,37.2106,-87.4567,0;KY,Jessamine,37.7579,-84.5980,x;KY,Morgan,38.0703,-83.2940,x;KY,Pulaski,37.0581,-84.6463,0;LA,De Soto,32.0129,-93.7480,0;LA,East Baton Rouge,30.4482,-91.0745,0;MA,Worcester,42.2584,-71.7898,0;MD,Baltimore,39.3859,-76.6316,0;ME,Androscoggin,44.0504,-70.4087,0;ME,Cumberland,43.5898,-70.3339,12;ME,Hancock,44.3962,-68.6886,0;ME,Lincoln,43.8951,-69.6800,0;MI,Manistee,44.2244,-86.3040,8;MO,Crawford,38.2059,-91.4207,0;MS,Pontotoc,34.3229,-88.9473,0;NC,Burke,35.7787,-81.7559,0;NC,Caldwell,35.9032,-81.4151,0;NC,Granville,36.4388,-78.7203,0;NC,Henderson,35.3662,-82.4376,0;NC,Macon,35.1715,-83.4077,0;NC,Scotland,34.9554,-79.3937,0;NJ,Monmouth,40.3668,-74.1343,0;NJ,Monmouth,40.3818,-74.0746,0;NJ,Ocean,40.0132,-74.1421,0;NY,Greene,42.4098,-74.1524,0;NY,Washington,42.9709,-73.4040,0;OH,Jackson,38.8940,-82.5735,10;OH,Knox,40.4142,-82.2410,0;OK,McCurtain,34.0409,-94.8358,0;PA,Allegheny,40.4259,-79.8128,0;PA,Clearfield,41.1528,-78.1220,0;PA,Lackawanna,41.3659,-75.7163,0;PA,Lancaster,39.7821,-76.0897,0;PA,Venango,41.4128,-79.8398,0;SC,Aiken,33.4440,-81.6946,0;SC,Berkeley,33.1877,-80.0187,0;SC,Georgetown,33.5418,-79.0645,0;TN,Carter,36.2348,-82.2151,0;TN,Cocke,36.0026,-82.9865,0;TN,Cumberland,35.9895,-85.0100,0;TN,Davidson,36.0878,-86.7831,12;TN,Henry,36.4381,-88.0886,0;TN,Lawrence,35.1637,-87.2742,0;TN,Marshall,35.4554,-86.7125,0;TN,Morgan,36.1690,-84.5322,0;TN,Overton,36.2698,-85.3375,0;TN,Pickett,36.6023,-85.2208,0;TN,Roane,35.7434,-84.6194,0;TN,Rutherford,35.8762,-86.3583,0;TN,Sullivan,36.5712,-82.1993,0;TN,Washington,36.3545,-82.5921,0;TX,Jasper,30.7991,-94.1130,0;TX,Johnson,32.3349,-97.3700,0;TX,Rusk,32.2740,-94.6949,0;TX,Travis,30.2355,-97.8600,0;UT,Davis,41.0841,-111.9169,0;VA,Albemarle,38.0051,-78.5231,0;VA,Augusta,38.0510,-78.9239,0;VA,Fairfax,38.9258,-77.4016,0;VA,Grayson,36.5990,-81.3379,0;VA,Henrico,37.5629,-77.3991,0;VA,Page,38.7346,-78.4128,0;VA,Pittsylvania,36.5546,-79.5967,0;VA,Roanoke (city),37.2549,-79.9659,0;WI,Jefferson,42.9358,-88.5868,0;WV,Calhoun,38.9223,-81.0184,0;WV,Fayette,37.9723,-81.1487,13;WV,Grant,39.1368,-79.1523,0;WV,Jackson,38.7915,-81.7099,0
+Oak Hill Corner|VA,Surry,37.1593,-77.0694,0
+Oak Hill Court|NC,Henderson,35.3862,-82.5629,0
+Oak Hill Estates|FL,Hillsborough,27.9568,-82.1395,0;MD,Charles,38.5890,-76.9886,0;MD,Montgomery,39.1265,-76.9705,0;MD,Worcester,38.2132,-75.2927,0;TN,Davidson,36.0476,-86.7911,0;VA,Chesterfield,37.2371,-77.5330,0;VA,Halifax,36.7376,-78.9053,0;VA,Prince William,38.6862,-77.4180,0
+Oak Hill Farms|GA,Newton,33.5454,-83.9707,0;VA,Prince William,38.6651,-77.4250,0
+Oak Hill Junction|WV,Fayette,37.9823,-81.1743,0
+Oak Hill Landing|NY,Columbia,42.1943,-73.8504,0
+Oak Hill North|TN,Hamilton,35.1467,-85.2613,0
+Oak Hill Park|FL,Duval,30.2450,-81.7779,0;MA,Middlesex,42.2945,-71.1856,0
+Oak Hill Village|OH,Lake,41.6570,-81.3998,0
+Oak Hill-Piney|OK,Delaware,36.3787,-94.7266,11
+Oak Hills|AL,Jefferson,33.4901,-86.9022,0;CA,Monterey,36.7777,-121.7161,0;CA,San Bernardino,34.3831,-117.3814,14;GA,Fayette,33.4982,-84.4758,0;IA,Des Moines,40.7603,-91.1480,10;IL,St. Clair,38.6381,-89.9807,0;LA,East Baton Rouge,30.3627,-91.0879,0;NC,Orange,35.9710,-79.0192,0;NC,Rockingham,36.3115,-79.6903,0;OR,Washington,45.5412,-122.8412,10;PA,Butler,40.8248,-79.9131,11;SC,Greenville,34.8765,-82.4471,0;TN,Greene,36.1520,-82.8010,0;TN,Roane,35.8773,-84.5083,0;UT,Davis,40.8649,-111.8744,0;UT,Weber,41.2166,-111.9308,0;VA,Mecklenburg,36.6749,-78.6117,0;VA,Pittsylvania,36.5907,-79.4700,0
+Oak Hills Addition|SD,Yankton,42.8667,-97.5328,0
+Oak Hills Estates|TN,Roane,35.9856,-84.3333,0
+Oak Hills Place|LA,East Baton Rouge,30.3599,-91.0876,0
+Oak Hollow|AL,Lee,32.5635,-85.4649,0;DE,New Castle,39.6634,-75.6427,0;FL,Hillsborough,28.1515,-82.4269,0;MD,Anne Arundel,39.1082,-76.5472,0;SC,Greenville,34.9437,-82.3693,0;UT,Davis,41.0930,-111.9097,0
+Oak Hollow Lake|NC,Forsyth,36.0354,-80.0053,0
+Oak Hurst|SC,Spartanburg,34.9315,-81.8951,0
+Oak Island|MA,Suffolk,42.4251,-70.9870,0;NC,Brunswick,33.9166,-78.1611,13;TX,Bexar,29.2277,-98.5597,0;TX,Chambers,29.6613,-94.6896,10
+Oak Island Junction|NJ,Essex,40.7123,-74.1460,0
+Oak Knoll|CA,Los Angeles,34.1245,-118.1359,0;CA,Napa,38.3582,-122.3350,0;FL,Hillsborough,28.0066,-82.4456,0;FL,Manatee,27.5117,-82.2776,0;MN,Hennepin,44.9714,-93.4280,0;OH,Marion,40.5612,-83.1457,0;WI,Dane,42.9428,-89.2187,0;WI,Waukesha,42.8686,-88.3379,0
+Oak Knoll Estates|FL,Leon,30.5238,-84.2663,0;SC,Dorchester,33.0013,-80.1723,0;TX,Harris,29.9172,-95.2834,0
+Oak Knoll Village|AZ,Yavapai,34.5153,-112.4446,0
+Oak Knolls|GA,Houston,32.4888,-83.7880,0;MD,Charles,38.5801,-76.9903,0
+Oak Lake|GA,Columbia,33.4924,-82.1482,0
+Oak Landing|FL,Duval,30.2536,-81.4343,0;FL,Hillsborough,27.9103,-82.2677,0;LA,Morehouse,32.9615,-91.7173,0;MD,Anne Arundel,39.0848,-76.5302,0
+Oak Lane|IL,Will,41.4792,-88.1997,0;PA,Delaware,39.9057,-75.2846,0;PA,Montgomery,40.0565,-75.1213,9;UT,Davis,40.9736,-111.8799,0
+Oak Lane Colony|SD,Hanson,43.5103,-97.7439,9
+Oak Lane Heights|UT,Davis,41.0411,-111.9252,0
+Oak Lane Manor|DE,New Castle,39.7932,-75.5302,0;PA,Montgomery,40.0518,-75.1113,0
+Oak Lawn|AL,Jefferson,33.5815,-86.7528,0;IL,Cook,41.7109,-87.7581,16;NC,Cabarrus,35.4896,-80.7684,x;NC,Lenoir,35.2613,-77.5422,0;VA,Greensville,36.8188,-77.6144,0
+Oak Lea|MD,Howard,39.2776,-76.8564,0
+Oak Leaf|AL,Madison,34.6870,-86.6205,0;TX,Ellis,32.5204,-96.8547,11
+Oak Ledge|FL,Hillsborough,28.1220,-82.4510,0
+Oak Level|AL,Calhoun,33.8904,-85.9630,0;AL,Cleburne,33.8495,-85.4780,0;GA,Bryan,31.8558,-81.2251,0;KY,Marshall,36.8670,-88.4656,0;VA,Henry,36.8154,-79.9356,12
+Oak Lodge|IN,LaGrange,41.5948,-85.2025,0
+Oak Manor|OH,Stark,40.8003,-81.4700,0;PA,York,39.9173,-76.6775,0;VA,Montgomery,37.2232,-80.4473,0
+Oak Manor Estates|LA,St. Tammany,30.3080,-89.8481,0
+Oak Meadows|OH,Williams,41.4576,-84.5952,0;OH,Wood,41.5353,-83.5952,0
+Oak Mill|NE,Nuckolls,40.2258,-97.8759,0
+Oak Mills|KS,Atchison,39.4456,-95.0105,0
+Oak Mont|FL,Hillsborough,27.9106,-82.2789,0
+Oak Mont Woods|FL,Hillsborough,27.9168,-82.2744,0
+Oak Mound|MO,Ozark,36.6823,-92.1782,0
+Oak Mountain|GA,Carroll,33.5607,-85.0208,0;GA,Harris,32.7426,-84.7252,0
+Oak Mountain Spring|GA,Talbot,32.7562,-84.6905,x
+Oak Openings|IL,Kane,41.9331,-88.4645,0
+Oak Orchard|DE,Sussex,38.5962,-75.1727,0;MD,Frederick,39.4918,-77.1539,0;NY,Onondaga,43.2059,-76.2124,0;NY,Orleans,43.2742,-78.3325,0;WI,Oconto,44.7814,-87.9259,0
+Oak Orchard Estates|NY,Orleans,43.2556,-78.1994,0
+Oak Park|AL,Jefferson,33.5757,-86.7692,0;AL,Madison,34.7490,-86.5525,0;AL,Montgomery,32.3674,-86.2789,0;AR,Sebastian,35.4306,-94.3916,0;CA,Sacramento,38.5513,-121.4711,0;CA,San Luis Obispo,35.6477,-120.6907,0;CA,Ventura,34.1792,-118.7629,12;CO,Jefferson,39.8358,-105.1211,0;FL,Hillsborough,27.9686,-82.4043,0;FL,Wakulla,30.1024,-84.4957,0;GA,Coffee,31.5233,-82.8174,0;GA,Emanuel,32.3582,-82.3146,9;GA,Walker,34.7090,-85.2744,0;IL,Cook,41.8850,-87.7845,16;IN,Clark,38.3056,-85.6964,0;LA,East Baton Rouge,30.4594,-91.0720,0;MD,Baltimore,39.2368,-76.6772,0;MD,Frederick,39.4784,-77.5894,0;MI,Calhoun,42.3584,-85.2569,0;MI,Oakland,42.4595,-83.1827,15;MN,Anoka,45.1680,-93.2658,0;MN,Benton,45.6977,-93.8180,0;NC,Buncombe,35.4479,-82.5082,0;NC,Cherokee,35.1162,-84.2321,0;NC,Forsyth,36.1926,-80.3876,0;OH,Harrison,40.2517,-80.9987,0;OH,Pickaway,39.6140,-82.8941,0;OR,Marion,44.9643,-122.9837,0;PA,Montgomery,40.2451,-75.3030,0;PA,Northumberland,40.9140,-76.7602,0;SC,Berkeley,33.1452,-80.0623,0;SC,Horry,33.7196,-78.8492,0;TN,Franklin,35.3459,-86.2180,0;TN,Knox,36.0614,-83.9314,0;TN,Washington,36.3507,-82.3424,0;TX,Harris,29.6769,-95.0238,0;VA,Fairfax,38.8026,-77.0891,0;VA,Salem (city),37.3010,-80.0200,0;WA,Clark,45.5821,-122.3884,0
+Oak Park Estates|CA,Calaveras,38.1880,-120.6619,0;FL,Hillsborough,27.9640,-82.3982,0;SD,Minnehaha,43.7305,-96.4920,0;TN,Putnam,36.2001,-85.4711,0
+Oak Park Heights|FL,Hillsborough,28.0285,-82.1334,0;MN,Washington,45.0314,-92.7930,12
+Oak Park Manor|ME,Penobscot,45.6239,-68.5564,0
+Oak Park Terrace|WI,Dane,43.1336,-89.3531,0
+Oak Park Trails|TX,Harris,29.7498,-95.7487,0
+Oak Path|FL,Hillsborough,28.1445,-82.4320,0
+Oak Plains|TN,Montgomery,36.4292,-87.1692,0
+Oak Point|FL,Broward,26.0484,-80.1883,0;GA,DeKalb,33.9615,-84.3444,0;GA,Oconee,33.8437,-83.3310,0;IL,Clark,39.2111,-87.9761,0;MI,Jackson,42.1928,-84.2558,0;MN,Roseau,48.9692,-96.4053,x;NY,St. Lawrence,44.5142,-75.7514,0;TN,Wilson,36.0612,-86.2867,x;TX,Denton,33.1901,-96.9917,13;WA,Cowlitz,46.1909,-123.1887,0
+Oak Point Acres|DE,Kent,39.0993,-75.6613,0
+Oak Pointe|FL,Hillsborough,28.0052,-82.1287,0
+Oak Regency|FL,Hillsborough,27.9243,-82.2787,0
+Oak Ridge|AL,Coffee,31.3410,-85.8591,0;AL,Morgan,34.4782,-86.9950,0;AL,St. Clair,33.6009,-86.2794,0;AL,Tuscaloosa,33.1871,-87.5831,0;AR,Craighead,35.8940,-90.7840,0;FL,Orange,28.4711,-81.4245,11;GA,Clayton,33.5640,-84.3060,0;GA,Coweta,33.3626,-84.6680,0;GA,Oconee,33.9037,-83.4677,0;IL,Lake,42.1575,-88.0917,0;IL,Woodford,40.8114,-89.4376,0;KY,Bullitt,37.6085,-86.1057,x;KY,Butler,37.3496,-86.6162,0;KY,Daviess,37.7400,-87.0400,0;KY,Edmonson,37.2948,-86.2389,0;KY,Kenton,38.9690,-84.5038,0;KY,Lewis,38.4690,-83.4963,x;KY,Lewis,38.4696,-83.5119,x;KY,Simpson,36.8205,-86.5425,x;LA,Jackson,32.3821,-92.5093,0;LA,Morehouse,32.6240,-91.7729,7;LA,St. Tammany,30.2802,-89.8095,0;LA,Tangipahoa,30.5382,-90.4084,0;MD,Harford,39.5473,-76.3355,0;MD,Montgomery,39.1937,-77.3083,0;MD,Washington,39.6154,-77.7508,0;ME,York,43.4356,-70.4298,0;MI,Chippewa,46.2886,-84.2100,0;MO,Barry,36.7123,-93.7924,0;MO,Cape Girardeau,37.5012,-89.7298,8;MO,Pemiscot,36.0301,-89.8418,0;MO,Vernon,37.8592,-94.1488,0;MS,Attala,33.2404,-89.5084,x;MS,Warren,32.4813,-90.7065,0;NC,Guilford,36.1735,-79.9889,13;NC,Orange,36.0740,-79.0547,0;NC,Rowan,35.6496,-80.4603,0;NC,Stokes,36.5029,-80.1298,0;NJ,Ocean,39.9732,-74.2246,0;NJ,Passaic,41.0462,-74.4860,13;NY,Montgomery,42.7965,-74.3401,0;OH,Montgomery,39.6584,-84.1374,0;OH,Stark,40.8398,-81.5046,0;OK,Osage,36.8970,-96.1130,0;PA,Armstrong,41.0076,-79.2959,0;PA,Clearfield,40.8495,-78.4964,0;SC,Charleston,32.8563,-80.0393,0;SC,Williamsburg,33.4210,-79.6442,0;TN,Anderson,36.0104,-84.2696,15;TX,Cooke,33.6482,-97.0383,8;TX,Fannin,33.4812,-95.9716,0;TX,Kaufman,32.6574,-96.2622,11;TX,Nacogdoches,31.5716,-94.5413,0;VA,Nelson,37.7090,-78.8767,0;VA,Pittsylvania,36.5815,-79.5459,0;VA,Roanoke,37.3218,-80.0462,0;VA,Stafford,38.3098,-77.4077,0;VA,Suffolk (city),36.7232,-76.6422,0;WV,Fayette,38.0751,-81.1095,0
+Oak Ridge Acres|UT,Weber,41.1924,-111.8941,0
+Oak Ridge East|VA,Suffolk (city),36.7276,-76.6372,0
+Oak Ridge Estates|NJ,Ocean,39.9707,-74.2240,0;VA,Prince William,38.6785,-77.4244,0;VA,Suffolk (city),36.7251,-76.6483,0;WI,Sauk,43.1703,-90.0819,0
+Oak Ridge Manor|MD,Anne Arundel,39.1496,-76.6180,0
+Oak Ridge North|IL,Lake,42.1647,-88.0890,0;TX,Montgomery,30.1602,-95.4444,12
+Oak Ridge Park|AL,Jefferson,33.5395,-86.7400,0;FL,Putnam,29.6358,-81.9534,0;LA,Jefferson,29.9905,-90.1284,0;LA,St. Bernard,29.9121,-89.8917,0;NC,Richmond,34.9138,-79.7731,0;NY,Orange,41.4694,-74.5864,0
+Oak Ridge Terrace|FL,Hillsborough,27.9856,-82.3331,0
+Oak Ridge Village|CA,El Dorado,38.6793,-121.0763,0
+Oak Row|VA,Richmond,38.0601,-76.8819,0
+Oak Run|CA,Shasta,40.6852,-122.0247,11;IL,Knox,40.9634,-90.1451,11;OH,Franklin,40.0076,-83.1434,0
+Oak Run Estates|FL,Hillsborough,28.0119,-82.3991,0
+Oak Shade|NJ,Burlington,39.8693,-74.7329,0;PA,Lancaster,39.8045,-76.1125,0;TX,Polk,30.5344,-94.5785,0;VA,Fauquier,38.5815,-77.7889,0
+Oak Shade Park|MI,Lenawee,42.0684,-84.1605,0
+Oak Shadows|DE,Kent,39.1840,-75.4886,0;FL,Hillsborough,27.8831,-82.4890,0
+Oak Shadows Place|LA,East Baton Rouge,30.5219,-91.0326,0
+Oak Shores|CA,San Luis Obispo,35.7607,-120.9828,12
+Oak Springs|AZ,Apache,35.4756,-109.1276,7;CA,San Bernardino,34.3632,-117.1059,0;FL,Hillsborough,28.0302,-82.4426,0;MD,Montgomery,39.0793,-76.9816,0;NV,Nye,37.2194,-116.0578,x
+Oak Summit|MD,Baltimore,39.3948,-76.5147,0;PA,Montgomery,40.0951,-75.1596,0
+Oak Terrace|FL,Hillsborough,28.0270,-82.4409,0;FL,Polk,27.8392,-81.9773,0;ME,York,43.0893,-70.7578,0;MN,Hennepin,44.8961,-93.4705,0;TX,Montgomery,30.0885,-95.2241,0;VA,Albemarle,38.0649,-78.4967,0
+Oak Terrace Estates|MN,Olmsted,44.0006,-92.4306,0
+Oak Thicket Acres|LA,Bossier,32.5640,-93.6182,0
+Oak Trace|FL,Hillsborough,28.0245,-82.5496,0
+Oak Trail|FL,Hillsborough,28.0204,-82.4997,0
+Oak Trail Shores|TX,Hood,32.4887,-97.8342,11
+Oak Tree|FL,Hillsborough,27.9846,-82.4214,0;NJ,Middlesex,40.5779,-74.3765,0;PA,Indiana,40.8106,-79.0500,0;TN,Williamson,35.9903,-87.0939,0
+Oak Tree Corner|VA,Fauquier,38.6282,-77.7139,0
+Oak Tree Crossroads|IN,Franklin,39.3723,-85.0030,0
+Oak Tree Park|FL,Orange,28.7539,-81.5589,0
+Oak Tree Village|CA,El Dorado,38.7068,-121.0752,0
+Oak Vale|MS,Lawrence,31.4385,-89.9645,0
+Oak Valley|CA,Yuba,39.4985,-121.0380,0;FL,Hillsborough,27.9862,-82.2961,0;IL,Will,41.5972,-87.9328,0;KS,Elk,37.3434,-96.0100,0;LA,East Baton Rouge,30.4330,-91.0990,0;MD,Baltimore,39.6626,-76.5889,0;NJ,Gloucester,39.8012,-75.1624,9;RI,Providence,41.9657,-71.5998,0;TN,Rutherford,35.9590,-86.5161,0;TX,Navarro,32.0335,-96.5130,9
+Oak View|CA,Ventura,34.4000,-119.3001,11;SC,Greenville,34.9173,-82.2882,0;TN,Blount,35.7840,-83.8285,0
+Oak View Estates|UT,Weber,41.1855,-111.9358,0
+Oak View Homes|GA,Clayton,33.6384,-84.3449,0
+Oak View Terrace|FL,Hillsborough,28.0178,-82.5491,0
+Oak View Village|MD,Howard,39.1729,-76.8291,0
+Oak Villa|FL,Hillsborough,27.9712,-82.4608,0;NC,Hertford,36.3735,-76.9469,0
+Oak Village|AL,Hale,32.8976,-87.7647,0;CA,Ventura,34.3922,-118.9634,0;GA,Clayton,33.5857,-84.4085,0;GA,Gwinnett,34.0062,-84.0180,0;TX,Victoria,28.7192,-97.1503,0
+Oak Way|UT,Davis,40.8741,-111.8735,0
+Oak Wells|AZ,Pinal,32.7890,-110.9376,0
+Oak West|MD,Howard,39.2801,-76.8078,0
+Oak Wood East|PA,Montgomery,40.2634,-75.3014,0
+Oak Wood Estates|TN,Henry,36.4876,-88.0736,0
+Oak Wood Heights|UT,Weber,41.2069,-111.9463,0
+Oak Wood Shores|MI,Iosco,44.2117,-83.5536,0
+Oak Woods|NC,Transylvania,35.2779,-82.6535,0
+Oak at Wasatch Place|UT,Salt Lake,40.6013,-111.7947,0
+Oak-Ta-Hah|OK,Muskogee,35.5881,-95.5122,x
+Oakahalla|AL,Walker,33.7151,-87.0761,0
+Oakalla|TX,Burnet,30.9863,-97.9253,0
+Oakatee|SC,Berkeley,33.0418,-80.0790,0
+Oakbar|CA,Siskiyou,41.8374,-122.9386,0
+Oakbluff|MD,Anne Arundel,38.9396,-76.5427,0
+Oakboro|NC,Stanly,35.2257,-80.3290,11
+Oakbourne|PA,Chester,39.9404,-75.5780,0
+Oakbriar|FL,Hillsborough,27.9466,-82.2824,0
+Oakbrook|GA,Newton,33.5451,-83.9980,0;KY,Boone,38.9998,-84.6852,11;LA,East Baton Rouge,30.3732,-91.0790,0;NY,Rockland,41.1120,-74.0104,0;PA,Berks,40.3212,-75.9345,0;SC,Dorchester,32.9585,-80.1720,0;WV,Wood,39.1806,-81.5207,0
+Oakbrook Estates|TX,Brazoria,29.5398,-95.2551,0
+Oakbrook Forest|GA,Gwinnett,33.9890,-84.0224,0
+Oakbrook Station|GA,Gwinnett,33.9279,-84.1919,0
+Oakbrook Terrace|IL,DuPage,41.8500,-87.9645,11;PA,Berks,40.3176,-75.9462,0
+Oakbrooke|VA,Stafford,38.4669,-77.4354,0
+Oakbury|MN,Washington,44.9489,-92.9338,0
+Oakchia|AL,Choctaw,32.2985,-88.0106,0
+Oakcliff Park|UT,Salt Lake,40.6724,-111.7974,0
+Oakcliff Park Two|UT,Salt Lake,40.6666,-111.8008,0
+Oakcliff Villas|MS,Lee,34.2654,-88.6709,0
+Oakcreek Estates|UT,Salt Lake,40.6044,-111.8185,0
+Oakcrest|GA,Bulloch,32.4543,-81.7559,0;IL,Clark,39.3845,-87.7078,0;LA,East Baton Rouge,30.4794,-91.0943,0;NC,New Hanover,34.2154,-77.8555,0;OH,Clark,39.9473,-83.7710,0;SC,Charleston,32.7241,-79.9609,0;UT,Davis,40.8505,-111.8716,0;UT,Salt Lake,40.6372,-111.8238,0;VA,Alexandria (city),38.8273,-77.0878,0
+Oakcrest Estates|UT,Davis,41.1158,-112.0563,0
+Oakdale|AL,Etowah,34.0932,-85.9550,0;AL,Limestone,34.8209,-86.9119,0;AL,Tuscaloosa,33.1923,-87.5953,0;AR,Lincoln,33.7926,-91.6271,x;CA,Stanislaus,37.7666,-120.8472,15;CT,Southeastern Connecticut,41.4662,-72.1573,0;DE,New Castle,39.6659,-75.6977,0;FL,Hillsborough,27.9634,-82.4541,0;FL,Jackson,30.7105,-85.1852,0;GA,Charlton,30.8258,-82.0173,0;GA,Chatham,32.0180,-81.1004,0;GA,Cobb,33.8187,-84.4977,0;GA,Dougherty,31.5852,-84.0746,0;GA,Fayette,33.3593,-84.5313,0;IA,Johnson,41.7064,-91.6029,0;IL,Washington,38.2617,-89.5015,8;IN,Jennings,39.0198,-85.5619,0;IN,Miami,40.7684,-86.0536,0;KY,Breathitt,37.5559,-83.5171,0;KY,Jefferson,38.1965,-85.7769,0;KY,Jessamine,37.8648,-84.6263,x;KY,McCracken,37.0359,-88.5670,0;LA,Allen,30.8160,-92.6604,13;MA,Hampden,42.2043,-72.6245,0;MA,Norfolk,42.2404,-71.1523,0;MA,Plymouth,41.7584,-70.7078,0;MA,Worcester,42.3904,-71.7934,0;MD,Anne Arundel,39.1148,-76.6386,0;MD,Baltimore,39.3390,-76.4083,0;MD,Montgomery,39.1304,-77.0711,0;ME,Cumberland,43.6609,-70.2812,0;MN,Washington,44.9630,-92.9649,15;MO,Reynolds,37.3406,-91.0651,x;MO,Shelby,39.7606,-91.9329,0;NC,Craven,35.0915,-77.0997,0;NC,Cumberland,35.0382,-78.9539,0;NC,Greene,35.4257,-77.8091,0;NC,Guilford,35.9818,-79.9284,0;NC,Mecklenburg,35.3018,-80.8948,0;NC,Pitt,35.5718,-77.4175,0;NC,Wilkes,36.0940,-81.3376,0;ND,Dunn,47.4731,-102.8649,0;NE,Antelope,42.0697,-97.9692,8;NY,Columbia,42.2512,-73.7801,0;NY,Suffolk,40.7440,-73.1387,11;OH,Athens,39.5217,-82.0940,0;OH,Delaware,40.3303,-83.0771,0;OH,Hamilton,39.2112,-84.6058,0;OH,Montgomery,39.6909,-84.1341,0;OH,Putnam,41.1328,-83.9577,x;OR,Polk,44.9054,-123.3804,0;PA,Allegheny,40.3981,-80.1856,10;PA,Luzerne,40.9920,-75.9202,0;SC,Anderson,34.5329,-82.8460,0;SC,Florence,34.1738,-79.8870,0;SC,York,34.8801,-81.0512,0;TN,Macon,36.5645,-86.1225,0;TN,Morgan,35.9856,-84.5533,8;TN,Putnam,36.2184,-85.5611,0;TN,Robertson,36.4748,-86.7122,0;TN,White,35.9123,-85.4922,0;TX,Franklin,33.2734,-95.3033,0;TX,Hopkins,33.2821,-95.5172,0;TX,Liberty,30.2919,-94.9780,0;UT,Salt Lake,40.6466,-111.8410,0;UT,Salt Lake,40.7824,-111.9235,0;VA,Gloucester,37.2788,-76.5119,0;VA,Roanoke (city),37.3207,-79.9498,0;VA,Rockbridge,37.7362,-79.5967,0;VA,Suffolk (city),36.7376,-76.5536,0;WI,Monroe,43.9597,-90.3818,8;WV,Harrison,39.4493,-80.3959,0
+Oakdale Acres|AL,Limestone,34.8165,-86.9097,0;MD,Wicomico,38.4312,-75.5705,0;SC,York,34.8774,-81.0520,0
+Oakdale Estates|GA,Douglas,33.6565,-84.8041,0;SC,Dorchester,32.9960,-80.2132,0;WI,Racine,42.6653,-87.9481,0
+Oakdale Farms|NC,Orange,36.0513,-79.1025,0;VA,Norfolk (city),36.9221,-76.2569,0
+Oakdale Forest|NC,Mecklenburg,35.3024,-80.9151,0
+Oakdale Manor|CT,Naugatuck Valley,41.4445,-73.2523,0;MD,Carroll,39.5926,-76.8633,0
+Oakdale Park|MS,Lowndes,33.6043,-88.4287,0
+Oakdale Riverview Estates|FL,Hillsborough,27.8696,-82.2628,0
+Oakdale Woods|GA,Gwinnett,33.9251,-83.9805,0
+Oakellar|FL,Hillsborough,27.8964,-82.4978,0
+Oakengate|GA,DeKalb,33.8195,-84.2188,0
+Oakenwald|IL,Cook,41.8328,-87.6106,0
+Oakes|ND,Dickey,46.1386,-98.0904,11;NY,Ulster,41.6881,-73.9499,0
+Oakes Corner|ME,Knox,44.2873,-69.2695,0
+Oakesdale|WA,Whitman,47.1282,-117.2427,9
+Oakeson Villa|UT,Salt Lake,40.6555,-111.9683,0
+Oakey Bay|SC,Horry,33.8438,-79.1331,0
+Oakey Grove|AL,Henry,31.4885,-85.2599,0
+Oakfield|GA,Worth,31.7780,-83.9713,0;IA,Audubon,41.5333,-94.9078,0;ME,Aroostook,46.0989,-68.1500,11;NY,Erie,42.9717,-78.9684,0;NY,Genesee,43.0659,-78.2697,11;OH,Perry,39.6592,-82.1160,0;OH,Trumbull,41.4089,-80.8498,0;TN,Madison,35.7134,-88.7939,0;WI,Fond du Lac,43.6861,-88.5465,10
+Oakford|FL,Hillsborough,27.9472,-82.4942,0;IL,Menard,40.1025,-89.9632,8;IN,Howard,40.4192,-86.1042,0;PA,Bucks,40.1484,-74.9638,0
+Oakforest|NC,Wilson,35.7396,-77.9436,0
+Oakfuskee|AL,Tallapoosa,32.8168,-85.8736,x
+Oakfuskudshi|AL,Tallapoosa,32.9696,-85.6458,x
+Oakglen|IL,Cook,41.5631,-87.5584,0
+Oakgrove|AR,Carroll,36.4562,-93.4366,0;NC,Cleveland,35.2732,-81.4245,0;OH,Clark,39.8517,-83.8891,0;OH,Guernsey,40.1406,-81.2284,0;OH,Meigs,38.9915,-81.9079,x;PA,Perry,40.3001,-77.2789,0;SC,Charleston,32.6268,-80.2129,0
+Oakham|MA,Worcester,42.3529,-72.0454,0
+Oakhaven|AR,Hempstead,33.7293,-93.6207,6;FL,Hillsborough,28.0043,-82.4110,0
+Oakhaven Farms|NC,Rockingham,36.4687,-79.5322,0;VA,Chesterfield,37.4390,-77.6150,0
+Oakhaven Park|UT,Davis,40.8672,-111.8744,0
+Oakhaven Village|UT,Davis,40.8727,-111.8738,0
+Oakhill|GA,Cobb,33.7818,-84.5633,0;GA,Hall,34.2593,-83.7541,0;GA,Henry,33.5604,-84.2302,0;LA,Natchitoches,31.7621,-93.1479,0;MD,Anne Arundel,39.0857,-76.5691,0;MO,Barry,36.5009,-93.7102,0;VA,Dinwiddie,37.1935,-77.4558,0
+Oakhurst|AL,Jefferson,33.5559,-86.8367,0;AR,Dallas,33.8807,-92.6910,x;AZ,Maricopa,33.6425,-111.9518,0;CA,Fresno,36.7491,-119.4382,x;CA,Madera,37.3280,-119.6493,14;FL,Duval,30.3877,-81.6734,0;FL,Hillsborough,28.0002,-82.4209,0;FL,Pinellas,27.8392,-82.8018,x;GA,Chatham,31.9955,-81.1240,0;GA,DeKalb,33.7634,-84.3108,0;MD,Baltimore,39.4154,-76.4900,0;MD,Montgomery,39.1041,-76.9379,0;MI,Tuscola,43.6397,-83.6061,0;NC,Mecklenburg,35.1960,-80.7809,0;NC,Pitt,35.5916,-77.3211,0;NJ,Monmouth,40.2709,-74.0162,10;OK,Tulsa,36.0754,-96.0644,12;PA,Cambria,40.3581,-78.9445,0;SC,Lancaster,34.5802,-80.6467,0;TN,Blount,35.7629,-83.9541,0;TN,Hamilton,35.0029,-85.2641,0;TX,San Jacinto,30.7371,-95.3161,10;VA,Petersburg (city),37.2001,-77.3719,0
+Oakhurst Acres|FL,Pinellas,27.8642,-82.8373,0
+Oakhurst Addition|AR,Ashley,33.1193,-91.9724,0
+Oakhurst Manor|NJ,Monmouth,40.2604,-74.0121,0
+Oakhurst River Estates|NC,Onslow,34.7618,-77.4714,0
+Oakhurst Shores|FL,Pinellas,27.8253,-82.7998,0;TX,Harris,29.6319,-95.0223,0
+Oakhurst Terrace|FL,Pinellas,27.8531,-82.8248,0
+Oakington|MD,Harford,39.5032,-76.1144,0
+Oakington Manor|MD,Harford,39.5123,-76.1275,0
+Oakla|KY,Bath,38.2481,-83.7249,0
+Oaklake|TX,McLennan,31.5724,-97.0133,0
+Oaklan|FL,Hillsborough,27.9073,-82.2878,0
+Oakland|AL,Chambers,33.0137,-85.2388,0;AL,Lauderdale,34.8418,-87.7989,0;AL,Limestone,34.7293,-86.8069,0;AL,Limestone,34.8276,-87.0853,0;AR,Marion,36.4609,-92.5710,10;CA,Alameda,37.8044,-122.2708,19;CT,Capitol,41.8062,-72.5179,0;DE,New Castle,39.6807,-75.7649,0;FL,Hillsborough,27.9639,-82.4544,0;FL,Orange,28.5550,-81.6331,12;GA,Clay,31.5874,-84.8477,0;GA,Gilmer,34.6343,-84.3874,0;GA,Lee,31.6741,-84.2599,0;GA,Marion,32.4568,-84.5374,0;GA,Meriwether,33.1085,-84.5910,0;IA,Franklin,42.5811,-93.4433,0;IA,Pottawattamie,41.3092,-95.3967,11;IL,Coles,39.6539,-88.0261,9;IL,Cook,41.8231,-87.6039,0;KS,Shawnee,39.0667,-95.6364,0;KY,Bracken,38.6216,-84.0679,x;KY,Campbell,38.9729,-84.3384,x;KY,Logan,36.6536,-86.9224,x;KY,Mercer,37.7608,-84.9074,x;KY,Warren,37.0420,-86.2483,8;KY,Washington,37.6959,-85.1668,x;LA,Bossier,32.4682,-93.5096,0;LA,Pointe Coupee,30.5946,-91.4090,0;LA,Union,32.9957,-92.3507,0;MA,Bristol,41.9112,-71.1384,0;MD,Anne Arundel,38.8143,-76.5438,0;MD,Baltimore,39.7126,-76.6902,0;MD,Caroline,38.9887,-75.8760,0;MD,Carroll,39.4187,-76.8839,0;MD,Garrett,39.4079,-79.4067,11;MD,Prince George's,38.8609,-76.9103,0;ME,Kennebec,44.5403,-69.7220,12;MI,Allegan,42.7389,-85.9192,0;MN,Freeborn,43.6739,-93.0888,0;MO,Laclede,37.6364,-92.5593,0;MO,Lafayette,38.9670,-93.8424,x;MO,St. Louis,38.5764,-90.3857,10;MS,Itawamba,34.2829,-88.2325,0;MS,Pike,31.2616,-90.5007,0;MS,Yalobusha,34.0557,-89.9165,9;NC,Cumberland,35.1218,-78.8772,0;NC,Nash,35.9949,-78.0394,0;NC,Robeson,34.8388,-78.9606,0;NC,Rowan,35.6599,-80.4501,0;NC,Transylvania,35.1134,-82.9754,0;NC,Union,34.9679,-80.5367,0;NE,Burt,41.8358,-96.4670,10;NJ,Bergen,41.0132,-74.2643,14;NJ,Salem,39.5987,-75.3413,0;NY,Livingston,42.5778,-77.9703,0;OH,Butler,39.4623,-84.3488,0;OH,Butler,39.5067,-84.4002,0;OH,Clinton,39.4828,-83.9127,0;OH,Fairfield,39.5984,-82.7566,0;OH,Franklin,40.0515,-82.7774,0;OH,Jackson,39.0842,-82.7129,0;OH,Montgomery,39.7445,-84.1433,0;OH,Muskingum,39.9403,-81.9782,x;OK,Marshall,34.1001,-96.7939,10;OR,Douglas,43.4221,-123.2984,10;PA,Allegheny,40.4420,-79.9626,0;PA,Cambria,40.3065,-78.8875,10;PA,Chester,40.0204,-75.6416,0;PA,Lawrence,40.9898,-80.3695,10;PA,Mercer,41.2364,-80.2187,0;PA,Susquehanna,41.9501,-75.6049,9;RI,Providence,41.9573,-71.6478,0;SC,Charleston,32.7855,-80.0351,0;SC,Sumter,33.9829,-80.4884,9;TN,Fayette,35.2290,-89.5151,13;TN,Grainger,36.1779,-83.4916,0;TN,Henry,36.2778,-88.2295,0;TN,Jefferson,36.0509,-83.4716,0;TN,Knox,36.0317,-83.9107,0;TN,Maury,35.6459,-86.9033,x;TN,Putnam,36.2009,-85.5180,0;TN,Robertson,36.5006,-86.8306,0;TN,Sumner,36.3978,-86.3408,0;TN,Warren,35.6842,-85.8194,0;TN,Washington,36.2715,-82.6207,0;TN,Wilson,36.2709,-86.3425,0;TX,Brazoria,28.9919,-95.4438,0;TX,Cherokee,31.8143,-95.2194,0;TX,Colorado,29.6016,-96.8300,0;TX,Fannin,33.6709,-96.1553,0;TX,Jack,33.4190,-98.2903,0;TX,Van Zandt,32.5712,-95.7555,0;VA,Henrico,37.4971,-77.4053,0;VA,James City,37.3683,-76.7892,0;VA,Louisa,38.0885,-78.0456,0;VA,Pittsylvania,36.8137,-79.3900,0;VA,Roanoke (city),37.2890,-79.9314,0;VA,Suffolk (city),36.8515,-76.5897,0;VT,Franklin,44.7431,-73.0849,0;WA,Mason,47.2270,-123.0663,0;WA,Pierce,47.2312,-122.4893,0;WI,Burnett,45.9374,-92.3688,0;WI,Jefferson,42.9767,-88.9557,0;WV,Fayette,38.1732,-81.3046,0;WV,Morgan,39.4812,-78.2517,0
+Oakland Acres|IA,Jasper,41.7172,-92.8205,7;MD,Caroline,38.9834,-75.8649,0;MD,Charles,38.5021,-76.7794,0;MD,Wicomico,38.3073,-75.5635,0
+Oakland Addition|KY,Boyd,38.3960,-82.6020,x
+Oakland Beach|RI,Kent,41.6926,-71.3989,0
+Oakland Center|IL,Schuyler,40.2339,-90.5085,0
+Oakland City|IN,Gibson,38.3387,-87.3450,11
+Oakland City Junction|IN,Pike,38.3317,-87.3014,0
+Oakland County|MI,,42.660,-83.386,c
+Oakland Crossroads|SC,Dillon,34.5391,-79.3662,0
+Oakland Estates|AL,Houston,31.2732,-85.3963,0;MD,Charles,38.5160,-76.9658,0;TN,Rutherford,35.8840,-86.3561,0;TX,Bexar,29.5377,-98.6000,0;VA,Roanoke,37.3301,-79.9434,0
+Oakland Gardens|CT,Capitol,41.7326,-72.7837,0;CT,Capitol,41.7426,-72.7862,0;NY,Queens,40.7540,-73.7660,0;TN,Washington,36.3434,-82.3582,0
+Oakland Heights|AR,Jefferson,34.2720,-92.1293,0;FL,Hillsborough,28.0427,-82.1291,0;GA,Bartow,34.2123,-84.7952,0;MA,Worcester,42.2251,-71.7801,0;NC,Davie,35.9012,-80.6895,0;NC,Iredell,35.7926,-80.9067,0;NC,Rutherford,35.3321,-81.9193,0;SC,Horry,33.7435,-78.8303,0;TN,Montgomery,36.5442,-87.4172,0;WI,Dane,43.0661,-89.4121,0
+Oakland Hill|MD,Anne Arundel,39.0462,-76.4708,0
+Oakland Hills|FL,Hillsborough,27.9723,-82.3832,0;MD,Carroll,39.4134,-76.9016,0
+Oakland Mills|IA,Henry,40.9361,-91.6166,0;MD,Howard,39.2187,-76.8439,0;NJ,Monmouth,40.2332,-74.3443,0;PA,Juniata,40.6145,-77.3169,0
+Oakland North|GA,Gwinnett,33.9437,-84.0563,0
+Oakland Park|FL,Broward,26.1723,-80.1320,15;FL,Hillsborough,27.9968,-82.4250,0;FL,Lake,28.8039,-81.6773,0;GA,Chatham,32.0349,-81.0754,0;GA,Muscogee,32.4132,-84.9605,0;MD,Baltimore,39.3718,-76.7675,0;MO,Jasper,37.1128,-94.4761,0;NC,Gaston,35.2737,-81.1817,0;NC,Rowan,35.7004,-80.4214,0;VA,Northampton,37.5107,-75.8213,0
+Oakland Place|UT,Salt Lake,40.7169,-111.8913,0
+Oakland Plaza|TX,Harris,29.6794,-95.3008,0
+Oakland Square|MA,Plymouth,42.0362,-70.8000,0
+Oakland Terrace|VA,Roanoke (city),37.2904,-79.9320,0
+Oakland Vale|MA,Essex,42.4718,-71.0314,0
+Oakland Valley|NY,Sullivan,41.5070,-74.6491,0
+Oakland Village|TN,Washington,36.3468,-82.3596,0
+Oakland and Fairview|VA,Stafford,38.3671,-77.4459,0
+Oaklandon|IN,Marion,39.8728,-85.9569,0
+Oaklands|MA,Middlesex,42.6334,-71.2856,0;MD,Talbot,38.7393,-76.1002,0;VA,Goochland,37.6918,-77.8525,0
+Oaklane|PA,Montgomery,40.0551,-75.1230,0
+Oaklane Estates|FL,Hillsborough,27.8998,-82.2477,0
+Oaklawn|AR,Desha,33.9112,-91.4307,0;GA,Brooks,30.8494,-83.7377,0;GA,Coweta,33.3298,-84.7808,0;KS,Sedgwick,37.6103,-97.2970,0;LA,St. Mary,29.8413,-91.4526,0;LA,St. Tammany,30.2988,-89.9212,0;MD,Prince George's,38.7729,-76.9508,0;MS,Claiborne,32.0052,-90.9979,0;OR,Clackamas,45.1193,-122.7295,0;RI,Providence,41.7520,-71.4773,0;SC,Sumter,33.9471,-80.3456,0;TN,Cheatham,36.4103,-87.0881,0;TN,Putnam,36.1715,-85.4833,0;TN,Shelby,35.2843,-90.0401,0;VA,Culpeper,38.4662,-78.0044,0
+Oaklawn Addition|TN,Blount,35.7459,-83.9416,0
+Oaklawn Beechwood|MI,Ottawa,42.8050,-86.1145,0
+Oaklawn-Sunview|KS,Sedgwick,37.6084,-97.2985,8
+Oakleaf|UT,Davis,40.8469,-111.8969,0
+Oakleaf Estates|LA,Natchitoches,31.7638,-93.1368,0;TN,Williamson,35.8801,-86.8689,0
+Oakleaf Plantation|FL,Clay,30.1740,-81.8364,13
+Oakledge Park|VT,Chittenden,44.4531,-73.2296,0
+Oaklee Village|MD,Baltimore (city),39.2679,-76.6850,0
+Oakleigh|MD,Baltimore,39.4051,-76.5589,0;PA,Dauphin,40.2581,-76.8205,0
+Oakleigh Estates|AL,Mobile,30.8188,-88.0856,0;TN,Sullivan,36.5737,-82.2565,0
+Oakleigh Forest|MD,Anne Arundel,39.0796,-76.5386,0
+Oakleigh Manor|MD,Baltimore,39.3954,-76.5561,0
+Oakleigh Ridge|MD,Carroll,39.6987,-76.9258,0
+Oaklett Estates|MD,Washington,39.6887,-77.8247,0
+Oaklette|VA,Chesapeake (city),36.8268,-76.2383,0
+Oakley|AL,Bibb,32.9912,-86.9022,0;CA,Contra Costa,37.9974,-121.7125,16;DE,Sussex,38.8065,-75.4888,0;IA,Lucas,41.1011,-93.3652,0;ID,Cassia,42.2432,-113.8820,10;IL,Macon,39.8761,-88.8059,0;IN,Miami,40.7020,-86.0125,0;KS,Logan,39.1333,-100.8638,11;KY,Laurel,37.2384,-84.0977,0;LA,Assumption,29.8738,-91.0120,0;LA,Franklin,31.9982,-91.6198,0;LA,Iberville,30.2691,-91.1040,0;MD,St. Mary's,38.2729,-76.7397,0;MI,Saginaw,43.1397,-84.1680,8;MO,Reynolds,37.1489,-90.9554,0;MS,Hinds,32.2176,-90.5032,0;NC,Buncombe,35.5621,-82.5101,0;NC,Pitt,35.7579,-77.2866,0;OH,Hamilton,39.1537,-84.4249,0;PA,Susquehanna,41.7367,-75.7544,0;SC,Berkeley,33.1241,-80.0190,0;TN,Overton,36.5078,-85.3105,0;UT,Salt Lake,40.7905,-111.9338,0;UT,Summit,40.7147,-111.3007,11;VA,Essex,37.7749,-76.7550,0;WI,Green,42.5270,-89.4679,0;WY,Lincoln,41.7510,-110.5261,7
+Oakley Home|KY,Hopkins,37.4506,-87.5915,x
+Oakley Landing|LA,Franklin,32.0313,-91.6198,0;VA,Richmond,37.7987,-76.6525,0
+Oakley Park|MI,Oakland,42.5689,-83.4966,0;UT,Salt Lake,40.7877,-111.9327,0
+Oakley Square|OH,Hamilton,39.1512,-84.4336,0
+Oakliff Store|KY,Hopkins,37.4482,-87.5320,x
+Oaklyn|FL,Hillsborough,27.9472,-82.4922,0;NJ,Camden,39.9009,-75.0846,12;PA,Northumberland,40.8584,-76.7541,0;TN,Cumberland,35.9612,-85.0680,0
+Oaklyn Manor|MD,Harford,39.4293,-76.3763,0
+Oakman|AL,Walker,33.7134,-87.3886,10;GA,Gordon,34.5665,-84.7083,0;OK,Pontotoc,34.8323,-96.6170,0;TN,Grainger,36.3490,-83.5605,x
+Oakmeadows West|FL,Hillsborough,28.0869,-82.5661,0
+Oakmont|CA,Sonoma,38.4407,-122.6044,0;DE,New Castle,39.7112,-75.5524,0;LA,St. Tammany,30.3224,-89.8240,0;MD,Anne Arundel,39.0390,-76.4783,0;MD,Harford,39.5357,-76.4283,0;MD,Montgomery,39.0037,-77.1133,0;MO,Taney,36.5326,-93.2785,0;NC,Pitt,35.5868,-77.3564,0;OH,Wood,41.5417,-83.5972,0;PA,Allegheny,40.5217,-79.8423,13;PA,Dauphin,40.2518,-76.6897,0;PA,Delaware,39.9871,-75.3080,0;SC,Beaufort,32.4016,-80.7679,0;SC,Dorchester,32.9654,-80.1445,0;SC,Oconee,34.7801,-83.0304,0;SC,Orangeburg,33.5668,-80.9520,0;TN,Wilson,36.2076,-86.5139,0;WV,Mineral,39.3668,-79.1884,0;WV,Ohio,40.0623,-80.6765,0
+Oakmont Acres|UT,Davis,41.0472,-111.9083,0
+Oakmont Creek|OH,Miami,40.0345,-84.2245,0
+Oakmont Estates|NC,Caldwell,35.8468,-81.5443,0
+Oakmont Hills|WV,Ohio,40.0676,-80.6720,0
+Oakmont Manor|FL,Hillsborough,27.9138,-82.2788,0;MD,Montgomery,39.1329,-77.1833,0
+Oakmont Park|FL,Hillsborough,27.9113,-82.2752,0
+Oakmont Village|OH,Franklin,39.9296,-83.1493,0
+Oakmount|NC,Wake,35.8168,-78.5678,0
+Oakmulgee|AL,Perry,32.7965,-87.0439,0
+Oaknolia|LA,East Feliciana,30.7330,-90.9907,0
+Oaknoll|DE,Kent,39.0335,-75.5554,0
+Oakpark|VA,Madison,38.3668,-78.1600,0
+Oakpoint|OH,Lorain,41.4356,-82.2485,x
+Oakport|MN,Clay,46.9319,-96.7790,0
+Oakrest|FL,Hillsborough,28.0380,-82.1649,0
+Oakridge|FL,Hillsborough,27.9609,-82.4544,0;MD,Cecil,39.6571,-75.8113,0;MD,Frederick,39.3345,-77.3175,0;MN,Winona,44.1208,-91.9199,0;MS,Lee,34.2687,-88.7242,0;OK,Tulsa,36.0751,-96.0358,0;OR,Lane,43.7465,-122.4617,12;PA,York,39.9365,-76.7089,0;SC,Lexington,33.9168,-81.2232,0;TN,Montgomery,36.3942,-87.4583,0;WI,Pierce,44.5883,-92.3955,0
+Oakridge Country Club Estates|UT,Davis,40.9986,-111.9180,0
+Oakridge Estates|AR,Lonoke,35.0159,-92.0026,0;MS,Clay,33.6321,-88.6889,0
+Oakridge Farms|UT,Davis,41.0027,-111.9230,0
+Oakridge Heights|UT,Salt Lake,40.5755,-111.8152,0
+Oakridge Highlands|UT,Davis,41.0094,-111.9291,0
+Oakridge Manor|FL,Hillsborough,27.9060,-82.2671,0;UT,Davis,40.8666,-111.8605,0
+Oakridge Overlook|VA,Stafford,38.4126,-77.4995,0
+Oakridge Place|UT,Davis,41.0005,-111.9113,0
+Oakridge Pointe|VA,Stafford,38.4853,-77.4401,0
+Oakridge Ranches|CA,Riverside,33.6061,-116.9753,0
+Oakridge Village|UT,Davis,41.0080,-111.9197,0
+Oakryn|PA,Lancaster,39.7768,-76.1413,0
+Oaks|CA,San Luis Obispo,35.1189,-120.5949,0;KY,Bell,36.7226,-83.5563,0;KY,McCracken,36.9684,-88.5442,0;LA,Claiborne,32.9201,-93.1188,0;MD,St. Mary's,38.4987,-76.7766,0;MO,Clay,39.1964,-94.5697,7;MS,Madison,32.7999,-89.9770,0;NC,Orange,35.9535,-79.2572,0;OK,Delaware,36.1662,-94.8547,8;OR,Douglas,43.1873,-123.3620,0;PA,Montgomery,40.1318,-75.4596,10;TX,Bee,28.6089,-98.0317,0
+Oaks Corner|MN,Lake of the Woods,48.4244,-94.9500,0
+Oaks Corners|NY,Ontario,42.9323,-77.0125,0
+Oaks Crossroads|SC,Orangeburg,33.4585,-80.6245,0
+Oaks Heights|AL,Pike,31.8168,-85.9636,0
+Oaks West|NC,Guilford,36.0382,-79.8864,0
+Oaks at Riverview|FL,Hillsborough,28.0173,-82.4572,0
+Oaks at Valrico|FL,Hillsborough,27.9643,-82.2562,0
+Oaks at Windemere|FL,Hillsborough,28.1333,-82.4382,0
+Oaks of Atascocita|TX,Harris,30.0050,-95.1830,0
+Oaks of Clear Creek|TX,Galveston,29.4987,-95.0906,0
+Oaks of Cumberland|GA,Cobb,33.8918,-84.4730,0
+Oaks of Devonshire|TX,Harris,30.0509,-95.4511,0
+Oaks of Harford|MD,Harford,39.4651,-76.3227,0
+Oaks of Inwood|TX,Harris,29.8659,-95.4610,0
+Oaks of Parsonage|MD,Baltimore,39.6540,-76.7086,0
+Oaks of Severna Park|MD,Anne Arundel,39.0940,-76.5700,0
+Oaks of Shenandoah|VA,Prince William,38.6532,-77.4617,0
+Oakshade|OH,Fulton,41.6689,-84.1522,0;VA,Culpeper,38.5996,-77.9550,0
+Oakshire Manor|LA,Terrebonne,29.6469,-90.7568,0
+Oakside|MO,Shannon,37.1073,-91.6524,0
+Oaksmith Acres|NC,Carteret,34.7338,-76.7674,0
+Oaksville|NY,Otsego,42.7248,-75.0049,0
+Oakthorpe|OH,Fairfield,39.8056,-82.4360,0
+Oakton|GA,Cobb,33.9676,-84.5722,0;GA,Walker,34.5995,-85.2869,0;IL,Cook,42.0267,-87.6712,0;KY,Hickman,36.6634,-89.0673,0;MO,Barton,37.4581,-94.3541,0;NC,Robeson,34.4954,-79.0489,0;VA,Fairfax,38.8809,-77.3008,13;WV,Clay,38.4879,-81.0473,0
+Oaktown|IN,Knox,38.8712,-87.4414,9
+Oaktree|VA,York,37.3335,-76.7047,0
+Oaktree Hollow|PA,Bucks,40.1479,-74.8404,0
+Oakvale|MO,Jefferson,38.0917,-90.4601,0;NY,St. Lawrence,44.3981,-75.7311,0;TN,Sumner,36.3126,-86.6156,0;WV,Mercer,37.3343,-80.9626,7
+Oakview|MD,Montgomery,39.0162,-76.9808,0;MO,Clay,39.2086,-94.5683,9;NC,Guilford,35.9932,-80.0250,0;NC,Wake,35.8363,-78.6061,0;OH,Allen,40.6939,-84.2102,0;TN,Decatur,35.7901,-88.0028,x;TN,Haywood,35.6473,-89.3167,0;TN,Sullivan,36.5573,-82.3401,0;VA,Bedford,37.3613,-79.2622,0;WV,Monongalia,39.6667,-79.9703,0
+Oakview Estates|FL,Hillsborough,27.9844,-82.0870,0
+Oakview Heights|WV,Wayne,38.3912,-82.5827,0
+Oakview Park|SC,Charleston,32.7421,-79.9826,0
+Oakville|AL,Jefferson,33.5745,-86.6980,0;AL,Lawrence,34.4454,-87.1622,0;CA,Napa,38.4369,-122.4022,10;CT,Naugatuck Valley,41.5934,-73.0854,11;GA,Terrell,31.8527,-84.4641,0;IA,Louisa,41.0998,-91.0446,8;IN,Delaware,40.0792,-85.3905,7;KY,Logan,36.7489,-86.8756,0;LA,Plaquemines,29.7830,-90.0265,0;MD,Somerset,38.2215,-75.6205,0;MD,St. Mary's,38.3912,-76.6436,0;MI,Monroe,42.0814,-83.5808,0;MO,Pemiscot,36.1537,-89.8965,0;MO,St. Louis,38.4701,-90.3046,13;NC,Warren,36.4976,-78.1005,0;NJ,Atlantic,39.3621,-74.7566,0;NY,Suffolk,40.8590,-72.6095,0;PA,Cumberland,40.1262,-77.4553,0;PA,Westmoreland,40.3437,-79.7020,0;TN,Shelby,35.0651,-89.9409,0;TX,Live Oak,28.4492,-98.1019,0;VA,Appomattox,37.4318,-78.8561,0;WA,Grays Harbor,46.8404,-123.2324,10
+Oakvista Park|UT,Davis,40.8616,-111.8688,0
+Oakway|SC,Oconee,34.6012,-83.0257,0
+Oakwilde|TX,Harris,29.8814,-95.3498,0
+Oakwood|AL,Jefferson,33.3907,-86.9644,0;AL,Jefferson,33.5682,-86.9378,0;AL,Madison,34.7462,-86.6089,0;AL,Madison,34.7590,-86.6694,0;AR,Garland,34.7109,-93.3932,x;AR,Lee,34.7301,-90.7479,0;FL,Hillsborough,28.0043,-82.4520,0;GA,Hall,34.2276,-83.8843,13;GA,Newton,33.5482,-83.9744,0;IA,Floyd,43.0091,-92.7771,0;IL,Vermilion,40.1161,-87.7784,10;IN,LaPorte,41.6784,-86.7864,0;IN,Steuben,41.5498,-84.9136,0;LA,St. Tammany,30.2516,-89.7834,0;MD,Anne Arundel,38.9171,-76.4741,0;MD,Cecil,39.6990,-76.1800,0;MD,Charles,38.5673,-77.0336,0;MD,Charles,38.6165,-76.9614,0;MD,Harford,39.5409,-76.2227,0;ME,Waldo,44.6490,-69.3539,0;MI,Kalamazoo,42.2564,-85.6200,0;MI,Oakland,42.8675,-83.3366,0;MI,St. Joseph,41.7956,-85.5519,0;MO,Clay,39.2019,-94.5702,8;MO,Marion,39.6853,-91.3968,0;NC,Guilford,36.0399,-79.8498,0;NC,Onslow,34.7927,-77.3661,0;ND,Walsh,48.4269,-97.2954,0;NJ,Ocean,40.1412,-74.2576,0;NY,Cayuga,42.8895,-76.6472,0;NY,Richmond,40.5640,-74.1160,0;OH,Cuyahoga,41.3653,-81.5079,12;OH,Guernsey,39.9831,-81.5598,0;OH,Montgomery,39.7253,-84.1741,13;OH,Paulding,41.0956,-84.3805,9;OK,Dewey,35.9317,-98.7051,6;PA,Lawrence,41.0106,-80.3795,11;SC,Aiken,33.5165,-81.5862,0;SC,Lexington,33.9765,-81.1540,0;SC,Spartanburg,34.9440,-82.2026,0;SC,York,35.1054,-81.0631,0;TN,Bradley,35.2215,-84.8113,0;TN,Hamblen,36.1962,-83.3602,0;TN,Montgomery,36.5359,-87.5795,0;TN,Rutherford,35.7606,-86.4069,0;TN,Rutherford,35.8415,-86.5042,0;TX,Leon,31.5849,-95.8491,9;VA,Arlington,38.8973,-77.1625,0;VA,Buchanan,37.2134,-82.0062,0;VA,Fairfax,38.7187,-77.0955,0;VA,Fairfax,38.7937,-77.1325,0;VA,Norfolk (city),36.9085,-76.2441,0;VA,Rockingham,38.5187,-78.7178,0;WI,Milwaukee,42.8581,-87.9245,0;WI,Winnebago,44.0464,-88.6029,0;WV,Kanawha,38.3423,-81.6637,0
+Oakwood Acres|NC,Carteret,34.7491,-76.6266,0;NC,Davidson,35.6596,-80.2353,0;OH,Madison,39.9428,-83.2869,0;SC,York,34.9713,-81.0067,0;UT,Salt Lake,40.6466,-111.8435,0
+Oakwood Beach|NJ,Salem,39.5551,-75.5185,0;NY,Richmond,40.5526,-74.1143,0
+Oakwood Court|MN,Chisago,45.5056,-92.9794,0
+Oakwood Estates|AL,Mobile,30.6452,-88.1756,0;FL,Hillsborough,27.9982,-82.1265,0;IL,Will,41.5164,-88.1653,0;MS,Oktibbeha,33.4418,-88.8995,0;NC,Wake,35.7821,-78.4850,0;SC,Anderson,34.5584,-82.6646,0;TN,Williamson,35.8820,-86.8606,0;WV,Putnam,38.4520,-81.9218,0;WV,Wood,39.2954,-81.4540,0
+Oakwood Farms|PA,Chester,40.1711,-75.6031,0
+Oakwood Forest|FL,Hillsborough,27.9074,-82.2187,0;LA,East Baton Rouge,30.4669,-91.0601,0;VA,Alleghany,37.7979,-80.0081,0
+Oakwood Glen|TX,Harris,30.0348,-95.5055,0
+Oakwood Heights|FL,Hillsborough,27.9391,-82.2743,0;IL,Madison,38.8817,-90.0684,0
+Oakwood Heights Station|NY,Richmond,40.5648,-74.1271,0
+Oakwood Hills|DE,New Castle,39.7626,-75.6677,0;IL,McHenry,42.2464,-88.2429,11
+Oakwood Knoll|FL,Hillsborough,27.9107,-82.2541,0
+Oakwood Knolls|MD,Montgomery,38.9854,-77.1286,0
+Oakwood Lakes|NJ,Burlington,39.8729,-74.8316,0
+Oakwood Landing|LA,Franklin,32.0607,-91.5748,0
+Oakwood Manor|FL,Hillsborough,28.0268,-82.4765,0;GA,Henry,33.5071,-84.2430,0;MD,Anne Arundel,39.1473,-76.6191,0;MO,Clay,39.1969,-94.5644,0
+Oakwood One and Three|UT,Salt Lake,40.7797,-111.9183,0
+Oakwood Overlook|MD,Howard,39.2509,-76.9850,0
+Oakwood Park|IN,Kosciusko,41.4114,-85.7383,0;MD,Anne Arundel,39.1421,-76.6108,0;MO,Clay,39.2033,-94.5738,8;NJ,Union,40.7095,-74.4068,0;OH,Washington,39.4329,-81.4501,0;PA,Cumberland,40.2406,-76.9589,0;SC,Beaufort,32.4210,-80.6418,0;VA,Montgomery,37.1274,-80.3931,0
+Oakwood Ravine|FL,Hillsborough,27.9100,-82.2556,0
+Oakwood Station|IA,Polk,41.9372,-93.5163,x
+Oakwood Terrace|NY,Saratoga,42.9917,-73.8494,0;TN,Davidson,36.0734,-86.6742,0
+Oakwood Two|UT,Salt Lake,40.7786,-111.9216,0
+Oakwood Villa|FL,Duval,30.3180,-81.5790,0;FL,Hillsborough,28.0134,-82.5018,0
+Oakwood Village|MD,Baltimore,39.3612,-76.7941,0;OH,Clark,39.9673,-83.7788,0;OH,Montgomery,39.5922,-84.2450,0
+Oakwood at Plymouth|PA,Montgomery,40.1099,-75.3002,0
+Oakwoods|AR,Drew,33.5751,-91.8010,x;NC,Wilkes,36.1149,-81.1340,0
+Oakworth|AL,Morgan,34.5904,-86.9897,0
+Oaky|GA,Effingham,32.5249,-81.3909,0
+Oaky Streak|AL,Butler,31.5782,-86.5536,0
+Oark|AR,Johnson,35.6895,-93.5724,8
+Oasis|CA,Mendocino,38.9827,-123.0039,0;CA,Riverside,33.4659,-116.0989,14;GA,Fannin,34.9154,-84.4821,0;IA,Johnson,41.7061,-91.3854,0;LA,Rapides,31.4132,-92.7149,0;MO,Lincoln,39.0828,-90.7471,0;MO,Taney,36.5387,-93.2996,x;NM,Sierra,32.9245,-107.3172,10;NV,Elko,41.0285,-114.4870,0;UT,Millard,39.2938,-112.6283,8
+Oates|MO,Reynolds,37.5628,-91.0565,0
+Oates Prairie|TX,Harris,29.7969,-95.2424,0
+Oateston|AL,Barbour,31.7621,-85.3744,0
+Oatfield|OR,Clackamas,45.4115,-122.6125,11
+Oatka|NY,Wyoming,42.7173,-78.0889,0
+Oatland|SC,Georgetown,33.4952,-79.3473,0
+Oatlands|VA,Loudoun,39.0293,-77.6211,0
+Oatman|AZ,Mohave,35.0264,-114.3836,7
+Oatmeal|TX,Burnet,30.6969,-98.0945,0
+Oats|SC,Darlington,34.2535,-80.0776,0
+Oatsville|IN,Pike,38.4070,-87.4075,0
+Oatville|KS,Sedgwick,37.6222,-97.3892,0

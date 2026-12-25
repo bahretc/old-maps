@@ -1,0 +1,828 @@
+Saint MArys Church|LA,Natchitoches,31.534,-92.947,cx
+Saint Mary|IA,Linn,41.907,-91.449,;NE,Johnson,40.424,-96.290,
+Saint Mary - Basha Catholic School|AZ,Maricopa,33.314,-111.846,s
+Saint Mary - Corwin Medical Center|CO,Pueblo,38.234,-104.623,h
+Saint Mary - Rogers Memorial Hospital|AR,Benton,36.332,-94.129,h;AR,Benton,36.333,-94.134,h
+Saint Mary - Saint Michael School|WI,Manitowoc,44.095,-87.862,s
+Saint Mary Academy|NH,Strafford,43.192,-70.874,s
+Saint Mary Academy Charter School|TX,Bee,28.407,-97.745,s
+Saint Mary African Methodist Episcopal Church|AR,Drew,33.634,-91.862,c;GA,Upson,32.896,-84.324,c;IL,Cook,41.799,-87.627,c;LA,West Baton Rouge,30.361,-91.263,c
+Saint Mary Annes Episcopal Church|MD,Cecil,39.596,-75.942,c
+Saint Mary Armenian Apostolic Church|DC,District of Columbia,38.955,-77.082,c
+Saint Mary Armenian Church|CA,Orange,33.651,-117.906,c
+Saint Mary Assumption Byzantine Catholic Cemetery|PA,Fayette,39.921,-79.844,g
+Saint Mary Assumption Church|NH,Belknap,43.446,-71.593,c
+Saint Mary Assumption School|NJ,Mercer,40.205,-74.749,s
+Saint Mary Baptist Church|AL,Coffee,31.343,-85.878,c;AL,Houston,31.144,-85.088,c;AR,Garland,34.505,-93.040,c;CA,San Diego,32.706,-117.137,c;FL,Brevard,28.674,-80.845,c;LA,Caddo,32.498,-93.779,c;LA,Caddo,32.554,-93.829,c;LA,Iberville,30.176,-91.164,c;LA,Jefferson,29.890,-90.113,c;LA,Lincoln,32.513,-92.643,c;LA,Ouachita,32.510,-92.105,c;LA,St. Charles,29.929,-90.368,c;OH,Hamilton,39.111,-84.507,c;SC,Abbeville,34.322,-82.389,c;TX,Harris,29.774,-95.407,c;TX,Smith,32.578,-95.565,c;VA,Amherst,37.707,-79.070,c
+Saint Mary Blessed Sacrament Church|NY,Oneida,43.083,-75.232,c
+Saint Mary Byzantine Catholic Cemetery|PA,Cambria,40.245,-78.836,g
+Saint Mary Byzantine Catholic Church|OH,Ottawa,41.541,-82.723,c
+Saint Mary Camp|CT,Windham,42.025,-72.029,
+Saint Mary Campground|MT,Glacier,48.752,-113.442,
+Saint Mary Cathedral|MI,Ingham,42.736,-84.556,c
+Saint Mary Cathedral School|IN,Tippecanoe,40.418,-86.883,s
+Saint Mary Catholic Cemetery|CT,New Haven,41.339,-73.090,g;IL,DeKalb,41.938,-88.747,g;IL,Lake,42.267,-87.834,g;IL,Lake,42.294,-88.069,g;IL,McHenry,42.161,-88.425,g;OH,Huron,41.254,-82.392,g;OH,Stark,40.803,-81.523,g;PA,Allegheny,40.469,-79.952,g
+Saint Mary Catholic Cemetery Historical Marker|MI,Oakland,42.501,-83.144,p
+Saint Mary Catholic Cemetery and Mausoleums|IL,Cook,41.732,-87.716,g
+Saint Mary Catholic Central High School|MI,Monroe,41.920,-83.398,s
+Saint Mary Catholic Church|FL,Escambia,30.453,-87.217,c;GA,Elbert,34.110,-82.875,c;IA,Crawford,41.931,-95.493,c;IL,Cook,41.830,-87.817,c;IL,DeKalb,41.908,-88.602,c;IL,DeKalb,41.933,-88.748,c;IL,McHenry,42.318,-88.450,c;IL,Ogle,42.018,-89.332,c;IL,Saline,37.815,-88.442,c;KS,Finney,37.970,-100.880,c;MD,Allegany,39.640,-78.758,c;MD,Charles,38.540,-76.837,c;MD,Prince George's,38.947,-76.890,c;MD,Washington,39.645,-77.725,c;MI,Berrien,41.799,-86.612,c;MI,Dickinson,45.784,-87.908,c;MI,Jackson,42.245,-84.406,c;MI,Kalamazoo,42.301,-85.564,c;MI,Livingston,42.444,-83.934,c;MS,Hinds,32.311,-90.224,c;NC,New Hanover,34.232,-77.944,c;NE,Boone,41.623,-98.238,c;NE,Cuming,41.842,-96.707,c;NE,Dakota,42.387,-96.589,c;NE,Franklin,40.077,-99.141,c;NE,Harlan,40.129,-99.455,c;NE,Johnson,40.425,-96.291,c;NE,Lancaster,40.738,-96.844,c;NE,Lancaster,40.988,-96.666,c;NE,Richardson,40.131,-95.831,c;NE,Saunders,41.397,-96.611,c;NE,Thayer,40.245,-97.389,c;OH,Butler,39.512,-84.362,c;OH,Champaign,40.112,-83.749,c;OH,Cuyahoga,41.381,-81.527,c;OH,Delaware,40.298,-83.065,c;OH,Lake,41.730,-81.244,c;OH,Marion,40.592,-83.130,c;OH,Montgomery,39.753,-84.168,c;OH,Warren,39.563,-84.302,c;UT,Weber,41.217,-112.006,c;WA,Grays Harbor,46.979,-123.819,c;WI,Calumet,44.030,-88.161,c;WI,Kewaunee,44.531,-87.703,c;WI,Manitowoc,44.322,-87.630,c;WI,Rock,42.769,-88.942,c;WI,Winnebago,44.019,-88.529,c;WV,Ohio,40.046,-80.724,c
+Saint Mary Catholic Community|MT,Lewis and Clark,46.594,-112.011,c
+Saint Mary Catholic Middle School|WI,Winnebago,44.213,-88.482,s
+Saint Mary Catholic School|CA,Los Angeles,34.042,-118.215,s;IA,Humboldt,42.725,-94.212,s;KS,Finney,37.970,-100.880,s;KS,Harvey,38.053,-97.345,s;KS,Sedgwick,37.564,-97.234,s;MD,Washington,39.645,-77.725,s;MI,Ingham,42.690,-84.280,s;MI,Livingston,42.444,-83.934,s;MI,Macomb,42.601,-82.878,s;MI,Oakland,42.485,-83.149,s;MI,Wayne,42.071,-83.246,s;OR,Marion,44.803,-122.788,s;WI,Calumet,44.137,-88.161,s;WI,Sheboygan,43.724,-87.816,s
+Saint Mary Cemetery|AR,Lafayette,33.118,-93.690,g;CA,Alameda,37.835,-122.243,g;CA,Sacramento,38.529,-121.426,g;CT,Middlesex,41.550,-72.631,g;CT,New London,41.364,-72.126,g;CT,Windham,41.925,-71.916,g;IA,Clayton,42.682,-91.522,g;IA,Delaware,42.485,-91.577,g;IL,DeKalb,41.890,-88.602,g;IL,Peoria,40.948,-89.754,g;IL,Saline,37.822,-88.456,g;KS,Bourbon,37.732,-94.896,g;KS,Marion,38.552,-97.135,g;LA,Calcasieu,30.317,-93.639,g;LA,Catahoula,31.603,-91.835,g;LA,Concordia,31.683,-91.444,g;LA,Orleans,29.944,-90.050,g;LA,Orleans,29.950,-90.120,g;MA,Hampshire,42.338,-72.654,g;MA,Middlesex,42.651,-71.269,g;MI,Kent,42.955,-85.352,g;MI,Saginaw,43.248,-84.026,g;MI,Wayne,42.282,-83.373,g;MN,Big Stone,45.552,-96.699,g;MN,Morrison,45.793,-94.451,g;MN,Roseau,48.768,-96.022,g;MN,Waseca,44.027,-93.592,g;MO,Barton,37.496,-94.297,g;MO,Henry,38.270,-93.993,g;MO,Macon,39.776,-92.762,g;MO,New Madrid,36.600,-89.547,g;MS,Jefferson Davis,31.755,-89.941,g;MS,Marshall,34.641,-89.303,g;MT,Missoula,46.887,-113.998,g;MT,Missoula,46.887,-113.999,g;NE,Buffalo,40.858,-99.055,g;NE,Custer,41.148,-99.765,g;NE,Douglas,41.204,-95.965,g;NE,Howard,41.350,-98.654,g;NE,Johnson,40.428,-96.290,g;NE,Sioux,42.687,-103.874,g;NH,Hillsborough,43.125,-71.907,g;NJ,Middlesex,40.431,-74.405,g;OH,Butler,39.355,-84.558,g;OH,Hamilton,39.167,-84.488,g;OH,Mercer,40.407,-84.784,g;OH,Portage,41.152,-81.256,g;OK,Oklahoma,35.539,-97.177,g;PA,Allegheny,40.386,-80.070,g;PA,Berks,40.560,-75.981,g;PA,Lackawanna,41.444,-75.613,g;SD,Aurora,43.593,-98.425,g;SD,Union,42.852,-96.788,g;TX,Archer,33.575,-98.442,g;TX,Gillespie,30.289,-98.886,g;TX,Karnes,28.964,-97.905,g;WI,Door,44.716,-87.478,g;WI,Manitowoc,44.098,-87.865,g;WI,Outagamie,44.245,-88.442,g;WI,Racine,42.674,-88.286,g;WI,Rock,42.774,-88.967,g;WI,Waupaca,44.671,-88.900,g
+Saint Mary Cemetery and Cremation Columbarium|IL,DuPage,41.897,-87.950,g
+Saint Mary Central Catholic High School|OH,Erie,41.451,-82.712,s
+Saint Mary Central High School|WI,Winnebago,44.212,-88.484,s
+Saint Mary Central School|WV,Harrison,39.279,-80.334,s
+Saint Mary Chapel|TX,Frio,28.656,-99.328,c
+Saint Mary Christian Methodist Episcopal Church|AR,Cross,35.229,-90.798,c
+Saint Mary Church|AL,Mobile,30.373,-88.153,c;AL,Wilcox,31.989,-87.149,c;AR,Crittenden,35.017,-90.385,c;AR,Lafayette,33.119,-93.690,c;AR,Ouachita,33.697,-92.811,c;CO,Elbert,39.186,-104.198,c;CT,Hartford,41.672,-72.782,c;GA,Decatur,30.803,-84.416,cx;GA,Dougherty,31.445,-84.020,c;GA,Mitchell,31.312,-84.183,c;IN,Lake,41.532,-87.427,c;IN,Randolph,40.201,-84.812,c;LA,Ascension,30.201,-91.051,c;LA,Bossier,32.903,-93.764,c;LA,Calcasieu,30.318,-93.647,c;LA,Concordia,31.684,-91.444,c;LA,East Carroll,32.808,-91.203,c;LA,Evangeline,30.613,-92.279,c;LA,Lafayette,30.197,-92.040,c;LA,Orleans,29.961,-90.061,c;LA,Red River,32.158,-93.479,c;LA,Richland,32.406,-91.766,c;LA,Sabine,31.292,-93.629,cx;LA,St. Helena,30.780,-90.651,c;LA,St. Landry,30.591,-91.954,c;LA,West Feliciana,30.892,-91.353,c;ME,Cumberland,43.677,-70.362,c;MI,Alpena,45.065,-83.427,c;MI,Kent,42.936,-85.345,c;MI,Macomb,42.845,-82.874,c;MI,Saginaw,43.415,-84.240,c;MI,Sanilac,43.430,-82.550,c;MI,Washtenaw,42.305,-84.011,c;MN,Morrison,45.790,-94.450,c;MS,Clarke,31.920,-88.783,c;MS,Marshall,34.641,-89.304,c;MS,Newton,32.415,-89.141,c;MS,Sunflower,33.727,-90.498,c;MS,Tunica,34.526,-90.200,c;MS,Webster,33.554,-89.355,c;MT,Hill,48.256,-109.788,c;NC,Brunswick,34.145,-78.095,c;NC,Greene,35.393,-77.761,c;NC,Hyde,35.424,-76.240,c;NC,Onslow,34.792,-77.507,c;NC,Pitt,35.686,-77.359,c;NH,Sullivan,43.383,-72.372,c;NM,McKinley,35.859,-108.761,c;NY,Genesee,42.876,-78.025,c;OH,Preble,39.636,-84.644,c;PA,Bucks,40.121,-74.866,c;PA,Chester,40.030,-75.609,c;SC,Richland,34.128,-80.944,cx;TN,Stewart,36.494,-88.029,c;TX,Blanco,29.994,-98.392,c;TX,Bowie,33.463,-94.422,c;TX,Brazoria,29.141,-95.809,c;TX,Chambers,29.850,-94.629,c;TX,Grimes,30.369,-95.871,c;TX,Harrison,32.436,-94.400,c;TX,Lee,30.281,-96.684,c;TX,Matagorda,28.847,-96.121,c;TX,Smith,32.556,-95.363,c;WI,Brown,44.372,-87.949,c;WI,Racine,42.713,-88.115,c
+Saint Mary Church Cemetery|NJ,Middlesex,40.478,-74.292,g
+Saint Mary Church Historical Marker|MI,Cheboygan,45.644,-84.469,p;MI,Washtenaw,42.149,-84.042,p
+Saint Mary Church and Priory|CT,New Haven,41.311,-72.921,c
+Saint Mary Church of Albee|MI,Saginaw,43.256,-84.027,c
+Saint Mary Church of God in Christ|IL,Cook,41.873,-87.758,c;MS,Jackson,30.364,-88.553,c;TX,Tarrant,32.803,-97.369,c
+Saint Mary Convent|WI,Outagamie,44.327,-88.537,c
+Saint Mary Coptic Church|NC,Wake,35.827,-78.570,c
+Saint Mary Coptic Church of Delaware|MD,Cecil,39.581,-75.826,c
+Saint Mary Coptic Orthodox Church|CA,San Bernardino,34.504,-117.343,c;DE,New Castle,39.572,-75.695,c;NJ,Middlesex,40.435,-74.461,c
+Saint Mary Cortic Orthodox Church|MD,Howard,39.141,-76.822,c
+Saint Mary Country Club|LA,St. Mary,29.722,-91.241,
+Saint Mary Czestochowa Cemetery|PA,Allegheny,40.360,-79.811,g
+Saint Mary Czestochowa Roman Catholic Church|PA,Allegheny,40.346,-79.848,c
+Saint Mary Desert Valley Hospital Heliport|CA,San Bernardino,34.543,-117.269,a
+Saint Mary Development Center|MD,St. Mary's,38.359,-76.586,s
+Saint Mary Elementary School|IA,Delaware,42.486,-91.460,s;IN,LaPorte,41.711,-86.903,s;IN,Rush,39.612,-85.442,s;MA,Hampden,42.125,-72.745,s;MN,Dakota,44.603,-92.934,s;NE,Pierce,42.361,-97.594,s;NJ,Middlesex,40.483,-74.285,s;OH,Erie,41.451,-82.712,s;SD,Minnehaha,43.527,-96.721,s;WI,Dodge,43.494,-88.541,s;WI,Winnebago,44.204,-88.444,s
+Saint Mary Episcopal Church|AL,Covington,31.313,-86.467,c;CA,San Diego,32.763,-117.116,c;IL,McHenry,42.235,-88.331,c
+Saint Mary Evangelical Lutheran Church|MD,Carroll,39.683,-77.049,c
+Saint Mary Falls|MT,Glacier,48.668,-113.615,f
+Saint Mary Freewill Baptist Church|FL,Duval,30.323,-81.783,c
+Saint Mary Freewill Baptist Church Number One|MS,Pike,31.224,-90.455,c
+Saint Mary Gate of Heaven Roman Catholic Church|NY,Queens,40.686,-73.840,c
+Saint Mary Gate of Heaven School|NY,Queens,40.685,-73.839,s
+Saint Mary Grade School|IA,Plymouth,42.813,-95.972,s;WI,Langlade,45.143,-89.161,s;WI,Wood,44.629,-90.013,s
+Saint Mary Hall|MN,Stearns,45.581,-94.393,;PA,Allegheny,40.511,-80.101,;TX,Bexar,29.451,-98.493,s
+Saint Mary Help of Christians Catholic Church|WV,Preston,39.443,-79.547,c
+Saint Mary Help of Christians Cemetery|MN,Stearns,45.479,-94.149,g
+Saint Mary Help of Christians Church|MN,Stearns,45.480,-94.151,c;WI,Milwaukee,43.019,-87.988,c
+Saint Mary High School|IL,Cook,41.868,-87.677,s;MA,Hampden,42.125,-72.746,s;MN,Renville,44.767,-94.900,s
+Saint Mary Hospital|CO,Pueblo,38.258,-104.627,h;IL,Adams,39.935,-91.393,h;NJ,Hudson,40.741,-74.034,h
+Saint Mary Hospital Airport|KS,Riley,39.189,-96.586,a
+Saint Mary Hospital Emergency Heliport|IL,Adams,39.949,-91.407,a
+Saint Mary Hospital of Port Arthur Heliport|TX,Jefferson,29.909,-93.921,a
+Saint Mary House of Prayer|NY,Queens,40.738,-73.893,c
+Saint Mary House of Study|TX,Dallas,32.850,-96.926,s
+Saint Mary Immaculate Conception School|IA,Clayton,42.781,-91.098,s
+Saint Mary Immaculate Roman Catholic Church|CA,Lake,39.047,-122.916,c
+Saint Mary Lake|MT,Glacier,48.702,-113.484,l;MT,Ravalli,46.505,-114.280,l
+Saint Mary Lake Trail|MT,Glacier,48.680,-113.518,t
+Saint Mary Magalene School|CO,Denver,39.758,-105.053,sx
+Saint Mary Magdalen Catholic Church|DE,New Castle,39.794,-75.548,c;LA,Vermilion,29.975,-92.138,c;MI,Livingston,42.570,-83.753,c
+Saint Mary Magdalen Cemetery|IL,Perry,38.203,-89.363,g;LA,Vermilion,29.975,-92.137,g;PA,Northampton,40.674,-75.208,g;PA,Wayne,41.587,-75.261,g
+Saint Mary Magdalen Church|FL,Miami-Dade,25.940,-80.125,c;MA,Middlesex,42.687,-71.399,c;MI,Kent,42.870,-85.634,c;MO,St. Louis (city),38.589,-90.276,c;PA,Wayne,41.256,-75.347,c
+Saint Mary Magdalen De Pazzi Shopping Center|PA,Philadelphia,39.938,-75.158,s
+Saint Mary Magdalen Elementary School|NJ,Cumberland,39.403,-75.041,s
+Saint Mary Magdalen Roman Catholic Church|CA,Los Angeles,34.054,-118.378,c;CA,Ventura,34.216,-119.036,c
+Saint Mary Magdalen School|CA,Ventura,34.216,-119.037,s;CT,Litchfield,41.591,-73.082,s;DE,New Castle,39.794,-75.549,s;IL,Cook,41.743,-87.559,s;LA,Jefferson,29.986,-90.206,s;PA,Delaware,39.947,-75.409,s;TX,Bexar,29.477,-98.523,s;WA,Snohomish,47.920,-122.222,s;WY,Washakie,44.009,-107.955,s
+Saint Mary Magdalena School|MI,Kent,42.870,-85.633,s
+Saint Mary Magdalene Catholic Cemetery|TX,Kinney,29.315,-100.404,g
+Saint Mary Magdalene Catholic Church|CO,Denver,39.758,-105.052,c;FL,Seminole,28.671,-81.362,c;IL,Cook,41.742,-87.559,c;OH,Franklin,39.946,-83.077,c;TX,Harris,29.992,-95.258,c;WI,Waupaca,44.356,-89.082,c
+Saint Mary Magdalene Cemetery|NE,Douglas,41.204,-95.985,g;PA,Allegheny,40.396,-79.901,g;SD,Oglala Lakota,43.514,-102.474,g;WI,Jefferson,43.069,-88.781,g;WI,Waupaca,44.351,-89.090,g
+Saint Mary Magdalene Church|CA,San Diego,32.780,-117.200,c;NE,Douglas,41.259,-95.941,c;WI,Milwaukee,42.998,-87.937,c
+Saint Mary Magdalene Episcopal Church|FL,Broward,26.238,-80.241,c;MO,Jackson,38.907,-94.608,c;OH,Warren,39.341,-84.217,c;TN,Lincoln,35.154,-86.569,c
+Saint Mary Magdalene Lutheran Church|MN,Scott,44.746,-93.343,c
+Saint Mary Magdalene Old Roman Catholic Church|IL,Cook,41.962,-87.663,c
+Saint Mary Magdalene Orthodox Christian Mission|KS,Riley,39.173,-96.571,c
+Saint Mary Magdalene Orthodox Church|MI,Genesee,42.925,-83.603,c
+Saint Mary Magdalene School|CA,Los Angeles,34.055,-118.378,s;MI,Oakland,42.469,-83.102,s;OH,Franklin,39.945,-83.077,s;OH,Lake,41.642,-81.460,s
+Saint Mary Magdalenes Catholic Church|NY,Queens,40.677,-73.753,c
+Saint Mary Magdalenes Roman Catholic Church|CA,Alameda,37.884,-122.272,c
+Saint Mary Magdalenes School|NY,Erie,42.910,-78.838,s
+Saint Mary Magdalens Church|TX,Bexar,29.477,-98.523,c
+Saint Mary Magdeline Roman Catholic Church|NY,Wayne,43.219,-76.816,cx
+Saint Mary Magdeline School|CA,San Diego,32.779,-117.199,s
+Saint Mary Medical Center|CA,Los Angeles,33.780,-118.186,h;CA,San Bernardino,34.541,-117.266,h;IN,Lake,41.513,-87.261,h;PA,Bucks,40.203,-74.924,h
+Saint Mary Medical Center Airport|IN,Lake,41.600,-87.349,a
+Saint Mary Medical Center Heliport|CA,Los Angeles,33.779,-118.187,a
+Saint Mary Mercy Livonia Hospital|MI,Wayne,42.394,-83.404,h
+Saint Mary Methodist Church Cemetery|GA,Troup,33.173,-84.922,g
+Saint Mary Middle School|WI,Outagamie,44.274,-88.276,s
+Saint Mary Middle School Campus of Monroe Catholic Elementary Schools|MI,Monroe,41.920,-83.396,s
+Saint Mary Mission|MT,Glacier,48.860,-113.437,c;MT,Powell,46.581,-112.929,c;MT,Ravalli,46.509,-114.098,
+Saint Mary Missionary Baptist Church|FL,Hillsborough,27.956,-82.508,c;FL,Lee,26.638,-81.839,c;FL,Orange,28.436,-81.372,c;MS,Leflore,33.496,-90.325,c
+Saint Mary Mother of Jesus School|NY,Kings,40.601,-73.991,s
+Saint Mary Nativity Cemetery|IL,Will,41.565,-88.101,g
+Saint Mary Orthodox Christian Church|KS,Sedgwick,37.681,-97.356,c;NE,Douglas,41.297,-96.074,c
+Saint Mary Orthodox Church|DC,District of Columbia,38.942,-77.014,c;WV,Monongalia,39.634,-79.962,c
+Saint Mary Our Lady of Perpetual Help School|MD,Howard,39.238,-76.769,s
+Saint Mary Parish|IA,Lyon,43.454,-96.434,c;MO,Lincoln,38.971,-91.131,c
+Saint Mary Parish Alternative Program School|LA,St. Mary,29.755,-91.405,s
+Saint Mary Parish Church|CT,Fairfield,41.028,-73.627,c
+Saint Mary Parish Courthouse|LA,St. Mary,29.791,-91.500,
+Saint Mary Parish Health Unit|LA,St. Mary,29.708,-91.198,
+Saint Mary Parish Historical Marker|MI,Ingham,42.690,-84.281,p
+Saint Mary Parish Library Amelia Branch|LA,St. Mary,29.666,-91.103,
+Saint Mary Parish Library Bayou Vista Branch|LA,St. Mary,29.686,-91.260,
+Saint Mary Parish Library Patterson Branch|LA,St. Mary,29.694,-91.306,
+Saint Mary Parish Library West End Branch|LA,St. Mary,29.839,-91.544,
+Saint Mary Parish Office|LA,St. Mary,29.791,-91.502,
+Saint Mary Parish Police Jury|LA,St. Mary,29.574,-91.538,;LA,St. Mary,29.761,-91.433,;LA,St. Mary,29.826,-91.527,
+Saint Mary Parish School|WI,Milwaukee,42.949,-88.033,s;WI,Ozaukee,43.500,-87.819,s;WI,Waukesha,43.180,-88.112,s
+Saint Mary Parish Sheriff's Office|LA,St. Mary,29.693,-91.188,;LA,St. Mary,29.744,-91.436,;LA,St. Mary,29.791,-91.499,
+Saint Mary Parish Sheriff's Office - Motor Pool|LA,St. Mary,29.770,-91.480,
+Saint Mary Parish Sheriff's Office - Narcotics Division|LA,St. Mary,29.690,-91.272,
+Saint Mary Parish Volunteer Fire Department  Louisa / Port of West Saint Mary Community Station 4|LA,St. Mary,29.776,-91.757,
+Saint Mary Parish Volunteer Fire Department Central Station / Four Corners Community Station 1|LA,St. Mary,29.852,-91.637,
+Saint Mary Parish Volunteer Fire Department Glencoe Community Substation 3|LA,St. Mary,29.814,-91.667,
+Saint Mary Parish Volunteer Fire Department Sorrel Community Sub Station 2|LA,St. Mary,29.891,-91.615,
+Saint Mary Peak|MT,Ravalli,46.512,-114.244,m
+Saint Mary Peak Trail|MT,Ravalli,46.507,-114.222,t
+Saint Mary Perpetual Help High School|IL,Cook,41.836,-87.653,s
+Saint Mary Perpetual Help Roman Catholic Church|IL,Cook,41.836,-87.653,c
+Saint Mary Plantation|LA,Iberville,30.198,-91.178,x;LA,St. James,30.101,-90.907,;LA,West Baton Rouge,30.344,-91.250,x
+Saint Mary Plaza Shopping Center|LA,St. Mary,29.701,-91.202,
+Saint Mary Point|TX,Harris,29.733,-95.039,
+Saint Mary Police Department|MO,Ste. Genevieve,37.877,-89.947,
+Saint Mary Preschool|FL,Martin,27.198,-80.226,s
+Saint Mary Primitive Baptist Church|TN,Hamilton,35.044,-85.238,c
+Saint Mary Queen of Angels Catholic Church|KS,Russell,38.886,-98.859,c
+Saint Mary Queen of Creation Church|MI,Macomb,42.679,-82.736,c
+Saint Mary Queen of Creation School|MI,Macomb,42.678,-82.736,s
+Saint Mary Queen of the Universe Catholic Church|KS,Saline,38.812,-97.607,c
+Saint Mary Queen of the Universe School|KS,Pottawatomie,39.233,-96.084,s
+Saint Mary Refuge of Sinners Catholic Church|MD,Dorchester,38.582,-76.092,c
+Saint Mary Regional Junior-Senior High School|MA,Essex,42.463,-70.949,s
+Saint Mary Regional Medical Center|ME,Androscoggin,44.102,-70.200,h
+Saint Mary Roman Catholic Church|IN,Marion,39.773,-86.150,c;OH,Erie,41.420,-82.363,c;OH,Fairfield,39.713,-82.599,c;OH,Lorain,41.463,-82.176,c;PA,Berks,40.522,-75.773,c;PA,Berks,40.556,-75.982,c
+Saint Mary Roman Catholic Hungarian Church Cemetery|PA,Somerset,40.244,-78.834,g
+Saint Mary Sacred Heart School|MA,Bristol,41.982,-71.335,s
+Saint Mary School|AR,Pulaski,34.770,-92.280,s;AZ,Mohave,35.191,-114.054,s;CA,Imperial,32.787,-115.574,s;CA,Sacramento,38.559,-121.435,s;CA,Santa Clara,37.014,-121.574,s;CO,El Paso,38.836,-104.827,s;CT,New Haven,41.226,-73.048,s;CT,New Haven,41.539,-72.805,s;CT,New London,41.337,-72.100,s;CT,Windham,41.923,-71.912,s;IA,Black Hawk,42.341,-92.328,s;IA,Des Moines,40.827,-91.162,s;IA,Jefferson,41.011,-91.967,s;IL,Champaign,39.908,-88.227,s;IL,Cook,41.776,-87.734,s;IL,Cook,41.804,-87.675,s;IL,Cook,41.860,-87.792,s;IL,Cook,41.958,-87.778,s;IL,DuPage,41.887,-88.200,s;IL,Marion,38.527,-89.130,s;IL,St. Clair,38.518,-90.004,s;IN,Decatur,39.335,-85.481,s;IN,Delaware,40.195,-85.414,s;IN,Huntington,40.886,-85.498,s;IN,Lake,41.530,-87.427,s;IN,Lake,41.634,-87.482,s;IN,Lake,41.677,-87.495,s;KY,Campbell,38.956,-84.389,s;MA,Hampden,42.048,-72.582,s;MA,Hampshire,42.256,-72.239,s;ME,Penobscot,44.797,-68.775,s;MI,Ingham,42.736,-84.557,s;MI,Wayne,42.274,-83.197,s;MO,New Madrid,36.604,-89.557,x;MO,New Madrid,36.604,-89.574,x;MS,Wilkinson,31.217,-91.515,sx;MT,Phillips,48.353,-107.877,s;NE,Butler,41.259,-97.128,s;NH,Sullivan,43.375,-72.341,s;NJ,Burlington,40.147,-74.709,s;NJ,Gloucester,39.679,-74.988,s;NM,Bernalillo,35.087,-106.654,s;NM,Valencia,34.663,-106.776,s;NY,Bronx,40.888,-73.864,s;NY,St. Lawrence,44.601,-75.169,s;OH,Darke,40.100,-84.635,s;OH,Hamilton,39.110,-84.512,s;OH,Lorain,41.364,-82.105,s;OH,Williams,41.446,-84.750,s;PA,Chester,40.141,-75.516,s;RI,Providence,41.789,-71.466,s;RI,Providence,41.817,-71.436,s;RI,Providence,41.871,-71.388,s;TN,Smith,36.162,-85.822,sx;TX,Bexar,29.426,-98.490,s;TX,Colorado,29.407,-96.383,s;TX,Cooke,33.633,-97.148,s;TX,Galveston,29.514,-95.079,s;TX,Gillespie,30.277,-98.877,s;TX,Harris,29.720,-95.368,s;TX,Robertson,31.171,-96.672,s;WI,Clark,44.768,-90.599,s;WI,Clark,44.907,-90.318,s;WI,Columbia,43.539,-89.465,s;WI,Fond du Lac,43.692,-88.359,s;WI,Grant,42.737,-90.478,s;WI,Kewaunee,44.532,-87.703,s;WI,Kewaunee,44.612,-87.433,s;WI,Marathon,44.928,-89.839,s;WI,Rock,42.685,-89.021,s;WI,St. Croix,45.121,-92.544,s
+Saint Mary School of Piscataway|MD,Prince George's,38.705,-76.968,s
+Saint Mary Star of the Sea Catholic Cemetery|MD,Dorchester,38.386,-76.249,g
+Saint Mary Star of the Sea Church|FL,Monroe,24.638,-81.791,c;MN,St. Louis,46.793,-92.097,c
+Saint Mary Star of the Sea Church Historical Marker|MI,Jackson,42.245,-84.406,p
+Saint Mary Star of the Sea Roman Catholic Church|IL,Cook,41.776,-87.734,c;RI,Washington,41.392,-71.484,c
+Saint Mary Star of the Sea School|MA,Essex,42.550,-70.879,s;MA,Suffolk,42.383,-71.019,s;OR,Clatsop,46.186,-123.828,s;VA,Hampton (city),37.016,-76.317,s
+Saint Mary Training and Evaluation Center|LA,St. Mary,29.686,-91.222,s
+Saint Mary Triple Divide Campground|MT,Glacier,48.757,-113.436,
+Saint Mary Ukrainian Catholic Cemetery|PA,Blair,40.516,-78.421,g
+Saint Mary Ukrainian Orthodox Church|OK,Oklahoma,35.568,-97.291,c
+Saint Mary Ukranian Church|NH,Hillsborough,42.994,-71.457,c
+Saint Mary United Methodist Church|AL,Choctaw,32.117,-88.118,c
+Saint Mary Volunteer Fire Department|MO,Ste. Genevieve,37.866,-89.951,
+Saint Mary and Archangel Michael Coptic Orthodox Church|NH,Hillsborough,42.764,-71.458,c
+Saint Mary and Joseph Catholic Church|IA,Lee,40.633,-91.317,c;MO,St. Louis (city),38.558,-90.249,c
+Saint Mary and Joseph Cemetery|IL,Iroquois,40.998,-87.917,g
+Saint Mary and Josephs Church|IL,Iroquois,40.998,-87.912,c
+Saint Mary and Saint Antonios Coptic Orthodox Church|NY,Queens,40.706,-73.908,c
+Saint Mary and Saint Antonious Church|WI,Racine,42.764,-88.211,c
+Saint Mary and Saint George Coptic Orthodox Church|IA,Pottawattamie,41.265,-95.846,c
+Saint Mary and Saint James Cemetery|IL,Winnebago,42.291,-89.075,g
+Saint Mary and Saint Joseph Church|MI,Dickinson,45.819,-88.070,c
+Saint Mary and Saint Martha Episcopal Church|GA,Gwinnett,34.071,-83.898,c
+Saint Mary and Saint Mena Orthodox Church|RI,Providence,41.792,-71.452,c
+Saint Mary and Saint Mina Coptic Church|NY,Onondaga,43.044,-76.164,c
+Saint Mary and Saint Patrick Cemetery|NE,Lancaster,41.017,-96.661,g
+Saint Mary in the Snow Roman Catholic Church|NY,Ulster,42.077,-73.946,c
+Saint Mary of Angels School|LA,Orleans,29.962,-90.035,s
+Saint Mary of Carmel Church|TX,Dallas,32.777,-96.848,c
+Saint Mary of Celle Church|IL,Cook,41.860,-87.792,c
+Saint Mary of Celle School|IL,Cook,41.860,-87.791,s
+Saint Mary of Czestochowa Church|CT,Middlesex,41.554,-72.650,c;IL,Cook,41.838,-87.746,c
+Saint Mary of Czestochowa Roman Catholic Church Historical Marker|MI,Huron,43.955,-82.957,p
+Saint Mary of Czestochowa School|CT,Middlesex,41.554,-72.649,s;IL,Cook,41.838,-87.746,sx
+Saint Mary of Egypt Orthodox Church|MO,Jackson,39.070,-94.571,c
+Saint Mary of Gostyn Cemetery|IL,DuPage,41.801,-87.998,g
+Saint Mary of Guadalupe Church|WA,Clark,45.823,-122.682,c
+Saint Mary of Loretta School|AL,Montgomery,32.374,-86.306,s
+Saint Mary of Lourdes Church|WI,Dane,42.857,-89.537,c
+Saint Mary of Mercy Church|PA,Allegheny,40.442,-80.004,c
+Saint Mary of Mount Carmel Catholic Church|IL,Cook,41.771,-87.668,cx
+Saint Mary of Mount Carmel Cemetery|IA,Black Hawk,42.342,-92.329,g;PA,Lackawanna,41.417,-75.631,g;WI,Portage,44.470,-89.375,g
+Saint Mary of Mount Carmel Church|WI,Portage,44.472,-89.375,c
+Saint Mary of Mount Carmel Parish Church|NY,Oneida,43.100,-75.218,c
+Saint Mary of Mount Carmel School|IL,Cook,41.771,-87.668,s;NY,Oneida,43.100,-75.218,s
+Saint Mary of Mount Virgin Church|NJ,Middlesex,40.483,-74.449,c
+Saint Mary of Mount Virgin School|NJ,Middlesex,40.484,-74.450,s
+Saint Mary of Nazareth Church|IA,Polk,41.644,-93.684,c
+Saint Mary of Nazareth Hospital Heliport|IL,Cook,41.903,-87.683,a
+Saint Mary of Nazareth Hospital School of Nursing|IL,Cook,41.902,-87.684,s
+Saint Mary of Ostrabrama Church|NJ,Middlesex,40.450,-74.378,c
+Saint Mary of Perpetual Help Elementary School|IL,Cook,41.836,-87.653,s
+Saint Mary of Pine Bluff Cemetery|WI,Dane,43.056,-89.659,g
+Saint Mary of Providence Cemetery|PA,Chester,40.110,-75.838,g
+Saint Mary of Redford Elementary School|MI,Wayne,42.397,-83.206,s;MI,Wayne,42.398,-83.205,s
+Saint Mary of Redford High School|MI,Wayne,42.398,-83.206,s
+Saint Mary of Sorrows Catholic Church|VA,Fairfax,38.813,-77.310,c
+Saint Mary of Sorrows School|NY,Erie,42.902,-78.843,s
+Saint Mary of the Angels|FL,Orange,28.474,-81.364,c;FL,Orange,28.604,-81.375,c
+Saint Mary of the Angels Camp|NY,Orange,41.550,-74.084,
+Saint Mary of the Angels Catholic Community|AZ,Navajo,34.123,-109.935,c
+Saint Mary of the Angels Cemetery|MO,Chariton,39.656,-92.782,g
+Saint Mary of the Angels Church|IN,LaGrange,41.556,-85.228,c;LA,Orleans,29.978,-90.036,c;NY,Erie,42.968,-78.752,c
+Saint Mary of the Angels Convent|IL,Cook,41.915,-87.672,c
+Saint Mary of the Angels Home|NY,Nassau,40.821,-73.487,
+Saint Mary of the Angels Lithuanian Roman Catholic Church|NY,Kings,40.711,-73.960,cx
+Saint Mary of the Angels Roman Catholic Church|IL,Cook,41.915,-87.672,c
+Saint Mary of the Angels School|CA,Mendocino,39.139,-123.210,s;IL,Cook,41.914,-87.672,s;LA,Orleans,29.978,-90.035,sx
+Saint Mary of the Annunciation Church|MA,Middlesex,42.454,-71.068,c
+Saint Mary of the Annunciation School|MA,Essex,42.568,-70.948,s
+Saint Mary of the Assumption|NY,Erie,42.905,-78.680,c
+Saint Mary of the Assumption Catholic Cemetery|PA,Philadelphia,40.038,-75.227,g
+Saint Mary of the Assumption Catholic Church|MD,Prince George's,38.819,-76.748,c;OH,Lake,41.668,-81.334,c
+Saint Mary of the Assumption Cemetery|NJ,Union,40.654,-74.219,g;PA,Clearfield,41.104,-78.216,g;PA,Philadelphia,40.038,-75.227,g
+Saint Mary of the Assumption Church|CA,Santa Barbara,34.952,-120.430,c;DE,New Castle,39.783,-75.685,c;IL,Jasper,38.932,-88.025,c;MA,Middlesex,42.682,-71.348,c;MA,Norfolk,42.335,-71.119,c;NJ,Union,40.659,-74.218,c;TX,Tarrant,32.730,-97.331,c
+Saint Mary of the Assumption Churchyard|PA,Chester,40.140,-75.515,g
+Saint Mary of the Assumption Convent|MA,Norfolk,42.335,-71.119,c
+Saint Mary of the Assumption High School|NJ,Union,40.658,-74.216,s
+Saint Mary of the Assumption Parish|MT,Madison,45.354,-112.121,c
+Saint Mary of the Assumption School|CA,Santa Barbara,34.951,-120.431,s;IN,St. Joseph,41.638,-86.281,s;MA,Norfolk,42.335,-71.119,s
+Saint Mary of the Bay Cemetery|RI,Bristol,41.723,-71.276,g
+Saint Mary of the Bay Roman Catholic Church|RI,Bristol,41.726,-71.282,c
+Saint Mary of the Cataract Church|NY,Niagara,43.085,-79.057,c
+Saint Mary of the Cliff Church|WI,Marinette,45.395,-88.269,c
+Saint Mary of the Crown Catholic Church|CO,Garfield,39.394,-107.203,c
+Saint Mary of the Desert Church|CA,Kern,34.866,-118.158,c
+Saint Mary of the Falls Catholic Church|OH,Cuyahoga,41.372,-81.902,c
+Saint Mary of the Falls School|OH,Cuyahoga,41.372,-81.903,s
+Saint Mary of the Hills Church|MA,Middlesex,42.262,-71.090,c
+Saint Mary of the Hills Elementary School|MA,Suffolk,42.262,-71.087,s
+Saint Mary of the Immaculate Conception Church|VA,Norfolk (city),36.847,-76.282,c
+Saint Mary of the Immaculate Conception Roman Catholic Church|NY,Kings,40.710,-73.948,c;OH,Lorain,41.449,-82.034,c
+Saint Mary of the Immaculate Conception School|WI,Outagamie,44.327,-88.537,s
+Saint Mary of the Isle Roman Catholic Church|NY,Nassau,40.588,-73.654,c
+Saint Mary of the Lake Catholic Church|WI,Dane,43.155,-89.422,c
+Saint Mary of the Lake Cemetery|MN,Ramsey,45.098,-93.032,g;NJ,Ocean,40.048,-74.225,g;WI,Dane,43.155,-89.421,g
+Saint Mary of the Lake Church|IN,Lake,41.600,-87.265,c;MI,Berrien,41.791,-86.752,c;MN,Hennepin,44.980,-93.429,c;WI,Oconto,45.237,-88.352,c
+Saint Mary of the Lake Roman Catholic Church|IL,Cook,41.959,-87.656,c;NY,Schuyler,42.377,-76.870,c
+Saint Mary of the Lake School|IL,Cook,41.959,-87.656,s;IN,Lake,41.600,-87.265,s;MI,Berrien,41.793,-86.753,s;MN,Hennepin,44.980,-93.430,s;NY,Erie,42.754,-78.889,s;WI,Dane,43.156,-89.422,s
+Saint Mary of the Lake Seminary|IL,Cook,42.011,-87.806,s
+Saint Mary of the Lakes Catholic Church|FL,Lake,28.846,-81.683,c
+Saint Mary of the Lakes Cemetery|MN,Becker,46.718,-95.961,g
+Saint Mary of the Lakes Church|MN,Becker,46.717,-95.961,c;NJ,Burlington,39.873,-74.817,c
+Saint Mary of the Lakes School|NJ,Burlington,39.901,-74.827,s
+Saint Mary of the Mill Cemetery|MD,Prince George's,39.108,-76.855,g
+Saint Mary of the Mills Roman Catholic Church|MD,Prince George's,39.108,-76.856,c
+Saint Mary of the Mountain Church|CA,Colusa,39.375,-122.548,c
+Saint Mary of the Nativity Church|WI,Dane,43.167,-89.066,c
+Saint Mary of the Palms School|CA,Alameda,37.529,-121.928,sx
+Saint Mary of the Pines Academy|MS,Pike,31.058,-90.463,s
+Saint Mary of the Pines Catholic Church|LA,Caddo,32.403,-93.788,c;MS,Pike,31.058,-90.463,c
+Saint Mary of the Pines Cemetery|MS,Pike,31.059,-90.462,g
+Saint Mary of the Plains College|KS,Ford,37.776,-100.010,sx
+Saint Mary of the Plains Hospital Heliport|TX,Lubbock,33.574,-101.901,a
+Saint Mary of the Rosary Catholic Cemetery|WA,Stevens,48.282,-117.694,g
+Saint Mary of the Sea Church|NJ,Hudson,40.658,-74.125,c
+Saint Mary of the Seven Dolors Church|NE,Pierce,42.361,-97.594,c
+Saint Mary of the Snow Cemetery|NY,Ulster,42.063,-73.952,g
+Saint Mary of the Snow School|NY,Ulster,42.078,-73.947,s
+Saint Mary of the Snows Episcopal Church|WI,Vilas,45.917,-89.244,c
+Saint Mary of the Valley Elementary School|OR,Washington,45.488,-122.828,s
+Saint Mary of the Visitation Church Cemetery Old|ME,Aroostook,46.126,-67.826,g
+Saint Mary of the Wood Church|IL,Peoria,40.927,-89.755,c
+Saint Mary of the Woods Catholic Cemetery|MI,Kalkaska,44.780,-85.304,g
+Saint Mary of the Woods Cemetery|KY,Daviess,37.661,-86.871,g
+Saint Mary of the Woods Church|IL,Cook,42.008,-87.778,c
+Saint Mary of the Woods Lake Dam|IN,Vigo,39.508,-87.453,d
+Saint Mary of the Woods Rectory|IL,Cook,42.008,-87.777,
+Saint Mary of the Woods School|IL,Cook,42.008,-87.778,s
+Saint Mary on the Lake Catholic Church|MI,Lenawee,41.966,-84.304,c
+Saint Mary our Mother School|NY,Chemung,42.167,-76.839,s
+Saint Mary the Angels Convent|LA,Orleans,29.979,-90.036,c
+Saint Mary the Protectoress Ukrainian Orthodox Church|NY,Monroe,43.214,-77.608,c
+Saint Mary the Theotokos Church|MN,St. Louis,46.737,-92.173,c
+Saint Mary the Virgin American Episcopal Church|FL,Palm Beach,26.028,-80.062,c
+Saint Mary the Virgin Catholic Church|TX,Tarrant,32.756,-97.123,c
+Saint Mary the Virgin Church|ME,Cumberland,43.779,-70.181,c
+Saint Mary the Virgin Episcopal Church|CA,San Francisco,37.796,-122.437,c;MD,Worcester,38.075,-75.565,c;ME,Cumberland,43.714,-70.228,c
+Saint Mary the Virgin Mother Catholic Church|SC,Darlington,34.378,-80.075,c
+Saint Mary the Virgin Protestant Episcopal Church|MD,Baltimore (city),39.310,-76.671,c
+Saint Mary's - Saint Anthony's Church|KS,Wyandotte,39.112,-94.626,c
+Saint Mary's - Saint Patrick's Cemetery|PA,York,39.938,-76.719,g
+Saint Mary's Academy|CA,Los Angeles,33.969,-118.345,s;CO,Arapahoe,39.634,-104.961,s;NY,Clinton,44.985,-73.446,s;NY,Columbia,42.252,-73.793,s;NY,Herkimer,43.044,-74.854,sx;NY,St. Lawrence,44.700,-75.487,s;OR,Wasco,45.602,-121.202,s;VA,Norfolk (city),36.847,-76.282,s
+Saint Mary's Academy - Elementary and Secondary|LA,Orleans,30.015,-90.007,s
+Saint Mary's Academy Elementary School|NY,Rensselaer,42.904,-73.347,s
+Saint Mary's Ambulance Service|IL,Kankakee,41.162,-87.882,
+Saint Mary's And Saint Joseph's Church|NY,St. Lawrence,44.938,-74.890,c
+Saint Mary's Anglican Catholic Church|CO,Denver,39.675,-104.955,c
+Saint Mary's Annunciation Cemetery|PA,Luzerne,41.277,-75.910,g
+Saint Mary's Anthiocian Orthodox Cemetery|PA,Luzerne,41.222,-75.914,g
+Saint Mary's Apostolic School|WV,Pleasants,39.417,-81.184,s
+Saint Mary's Assumption Cemetery|PA,Luzerne,41.328,-75.774,g
+Saint Mary's Assumption School|LA,Avoyelles,30.987,-92.055,s
+Saint Mary's Baptist Church|FL,Marion,29.221,-82.058,c
+Saint Mary's Basilica|AZ,Maricopa,33.451,-112.069,c
+Saint Mary's Bechyn Cemetery|MN,Renville,44.650,-95.074,g
+Saint Mary's Building|NY,Westchester,41.290,-73.902,
+Saint Mary's Byzantine Catholic Cemetery|PA,Cambria,40.331,-78.700,g;PA,Lackawanna,41.399,-75.714,g;PA,Luzerne,41.018,-75.905,g;PA,Luzerne,41.274,-75.908,g;PA,Luzerne,41.279,-75.843,g;PA,Luzerne,41.282,-75.907,g;PA,Luzerne,41.348,-75.974,g;PA,Westmoreland,40.320,-79.353,g
+Saint Mary's Byzantine Catholic Church|NJ,Hudson,40.710,-74.065,c
+Saint Mary's Byzantine Catholic Church Cemetery|PA,Carbon,40.869,-75.787,g
+Saint Mary's Byzantine Church|IN,Lake,41.677,-87.496,c
+Saint Mary's Byzantine Rite Catholic Cemetery|PA,Luzerne,40.948,-75.958,g
+Saint Mary's Byzantine Rite Cemetery|PA,Schuylkill,40.783,-76.049,g
+Saint Mary's Calvary Catholic Cemetery|MN,Lyon,44.253,-95.606,g
+Saint Mary's CareFlight Medical Transport|CO,Mesa,39.090,-108.563,
+Saint Mary's Cathedral|KS,Sedgwick,37.693,-97.335,c;MI,Otsego,45.033,-84.683,c;MI,Saginaw,43.426,-83.934,c;MN,Stearns,45.559,-94.161,c;NY,St. Lawrence,44.699,-75.486,c
+Saint Mary's Cathedral School|FL,Miami-Dade,25.843,-80.200,s;TX,Potter,35.202,-101.849,s
+Saint Mary's Catholic Cemetery|CA,Lake,39.007,-122.913,g;CA,Riverside,33.961,-116.824,g;IA,Carroll,41.978,-94.821,g;IA,Des Moines,40.977,-91.055,g;IL,Sangamon,39.748,-89.956,g;MA,Bristol,41.922,-71.088,g;MI,Berrien,42.145,-86.292,g;MI,Huron,43.721,-82.801,g;MI,Ionia,43.037,-85.253,g;MI,Kent,42.869,-85.528,g;MI,Lapeer,43.199,-83.117,g;MI,Newaygo,43.468,-85.663,g;MI,Saginaw,43.295,-84.150,g;MI,Washtenaw,42.145,-84.057,g;MN,Becker,47.049,-95.213,g;MN,Goodhue,44.369,-92.514,g;MN,Nicollet,44.348,-94.267,g;MN,Pine,46.318,-92.834,g;NY,Niagara,43.174,-78.719,g;OK,Kay,36.688,-97.104,g;PA,Berks,40.557,-75.977,g;PA,Elk,41.436,-78.572,g;SD,Charles Mix,43.039,-98.178,g;SD,Hyde,44.507,-99.422,g;SD,Potter,45.079,-99.776,g;SD,Roberts,45.388,-96.842,g;SD,Turner,43.437,-97.260,g;VA,Norfolk (city),36.874,-76.280,g;WI,Calumet,44.084,-88.303,g;WI,Dane,42.951,-89.403,g;WI,Kewaunee,44.617,-87.432,g;WI,Marathon,44.924,-89.840,g;WI,Monroe,43.962,-90.506,g
+Saint Mary's Catholic Church|AL,Geneva,31.040,-85.866,c;AL,Mobile,30.690,-88.071,c;AZ,Maricopa,33.314,-111.848,c;CA,Orange,33.870,-117.931,c;CO,Arapahoe,39.595,-105.017,c;FL,Pinellas,27.766,-82.638,c;IA,Buchanan,42.603,-91.645,c;IA,Buchanan,42.621,-91.900,c;IA,Calhoun,42.269,-94.744,c;IA,Calhoun,42.549,-94.681,c;IA,Delaware,42.485,-91.459,c;IA,Grundy,42.464,-92.628,c;IA,Hamilton,42.485,-93.544,c;IA,Hardin,42.367,-93.100,c;IA,Hardin,42.557,-93.044,c;IA,Marshall,42.047,-92.914,c;IA,Monona,42.167,-95.787,c;IA,Polk,41.795,-93.529,c;IA,Poweshiek,41.745,-92.724,c;IA,Tama,41.990,-92.380,c;IA,Woodbury,42.237,-95.717,c;IA,Woodbury,42.281,-95.894,c;IL,Cook,42.039,-87.888,c;IN,Allen,41.077,-85.133,c;KS,Elk,37.364,-96.302,c;KS,Ellis,38.942,-99.557,c;KS,Harvey,38.053,-97.345,c;KS,Hodgeman,37.985,-99.642,c;KS,Osborne,39.509,-98.538,c;KS,Smith,39.785,-98.791,c;KS,Sumner,37.281,-97.169,c;KS,Wichita,38.488,-101.212,c;KY,Campbell,38.958,-84.388,c;MI,Berrien,41.825,-86.263,c;MI,Charlevoix,45.311,-85.259,c;MI,Clinton,42.931,-84.799,c;MI,Eaton,42.551,-84.829,c;MI,Ingham,42.690,-84.281,c;MI,Leelanau,44.979,-85.713,c;MI,Lenawee,41.895,-84.033,c;MI,Marquette,46.818,-87.728,c;MI,Mecosta,43.710,-85.486,c;MI,Oscoda,44.652,-84.130,c;MI,St. Clair,42.828,-82.490,c;MI,St. Clair,43.009,-82.438,c;MI,Van Buren,42.216,-85.886,c;MN,Big Stone,45.558,-96.712,c;MN,Brown,44.309,-94.454,c;MN,Douglas,45.888,-95.375,c;MN,Fillmore,43.843,-92.189,c;MN,Goodhue,44.401,-92.624,c;MN,Houston,43.762,-91.565,c;MN,Itasca,47.321,-93.318,c;MN,Itasca,47.397,-93.076,c;MN,Kandiyohi,45.114,-95.057,c;MN,Lyon,44.236,-95.623,c;MN,Murray,43.995,-95.951,c;MN,Nobles,43.522,-96.017,c;MN,Roseau,48.785,-96.011,c;MN,Roseau,48.907,-95.314,c;MN,Scott,44.794,-93.524,c;MN,Sibley,44.612,-94.085,c;MN,St. Louis,47.072,-92.732,c;MN,Washington,45.052,-92.809,c;MN,Watonwan,44.052,-94.411,c;MN,Wilkin,46.266,-96.590,c;MN,Winona,44.053,-91.672,c;MN,Wright,45.068,-93.970,c;MS,Harrison,30.470,-88.979,c;ND,Burleigh,46.807,-100.780,c;NJ,Bergen,40.945,-73.993,c;NJ,Morris,40.886,-74.579,c;NJ,Somerset,40.540,-74.588,cx;NY,Broome,42.100,-75.905,c;NY,Chautauqua,42.255,-79.504,c;NY,Jefferson,44.085,-75.809,c;NY,Madison,42.830,-75.548,c;NY,Orange,41.430,-74.170,c;NY,Saratoga,43.019,-74.028,c;NY,Schenectady,42.811,-73.928,c;NY,Warren,43.309,-73.641,c;NY,Wyoming,42.572,-78.343,c;WA,Island,48.215,-122.686,c;WA,Pacific,46.337,-124.054,c;WA,Skagit,48.488,-122.606,c;WA,Snohomish,48.075,-122.174,c
+Saint Mary's Catholic Church Cemetery|AR,Jefferson,34.324,-91.943,g;IL,Rock Island,41.510,-90.456,g;MD,Charles,38.539,-76.839,g;MN,Dakota,44.603,-92.936,g;VA,Fairfax,38.803,-77.326,g
+Saint Mary's Catholic Church Columbarium|WY,Laramie,41.138,-104.818,g
+Saint Mary's Catholic Church Historical Marker|MI,Otsego,45.029,-84.677,p
+Saint Mary's Catholic Church Ulm Hall|TX,Galveston,29.392,-94.898,c
+Saint Mary's Catholic Church of the Byzantine Rite|NY,New York,40.733,-73.985,c
+Saint Mary's Catholic Community Cemetery|MN,Morrison,46.109,-94.082,g
+Saint Mary's Catholic Elementary School|VT,Addison,44.012,-73.175,s
+Saint Mary's Catholic High School|AZ,Maricopa,33.475,-112.069,s
+Saint Mary's Catholic Institute|NY,Montgomery,42.936,-74.187,sx
+Saint Mary's Catholic Parish|MI,Bay,43.609,-83.898,c;MN,Faribault,43.769,-94.164,c
+Saint Mary's Catholic School|CA,Humboldt,40.880,-124.100,s;CA,Los Angeles,34.568,-118.100,s;GA,Floyd,34.246,-85.159,s;IA,Appanoose,40.726,-92.868,s;MI,Charlevoix,45.311,-85.259,s;MI,Mecosta,43.710,-85.486,s;MI,Van Buren,42.216,-85.885,s;MN,Brown,44.305,-94.723,s;MN,Houston,43.632,-91.494,s;MN,Lyon,44.236,-95.624,s;MN,Pine,45.824,-92.974,s;MN,Watonwan,44.052,-94.411,s;OK,Comanche,34.608,-98.398,s;OK,Kay,36.700,-97.076,s;OK,Logan,35.881,-97.420,s;TX,Cameron,25.931,-97.502,s;VA,Henrico,37.602,-77.586,s;WA,Spokane,47.654,-117.209,s;WY,Laramie,41.137,-104.824,s
+Saint Mary's Cemetery|CO,El Paso,39.118,-104.293,g;CT,Hartford,41.767,-72.896,g;CT,New London,41.348,-71.916,g;DC,District of Columbia,38.919,-77.005,g;IA,Black Hawk,42.418,-92.218,g;IA,Bremer,42.727,-92.457,g;IA,Clinton,41.842,-90.227,g;IA,Franklin,42.557,-93.036,g;IA,Marion,41.434,-92.916,g;IA,Muscatine,41.426,-91.064,g;IA,Muscatine,41.578,-91.028,g;IA,Plymouth,42.808,-95.978,g;IA,Shelby,41.652,-95.523,g;IL,Cook,42.121,-87.809,g;IL,Iroquois,40.953,-87.652,g;IL,Jasper,38.925,-88.025,g;IL,LaSalle,41.054,-89.041,g;IL,Lee,41.699,-89.150,g;IL,Logan,40.146,-89.421,g;IL,McLean,40.478,-89.021,g;IL,Mercer,41.100,-90.917,g;IL,Ogle,41.998,-89.578,g;IL,Ogle,42.003,-89.377,g;IL,Ogle,42.125,-89.274,g;IL,Warren,40.922,-90.645,g;IL,Woodford,40.793,-89.380,g;IN,Floyd,38.305,-85.811,g;KS,Bourbon,37.842,-94.741,g;KS,Cowley,37.239,-96.973,g;KS,Doniphan,39.690,-95.318,g;KS,Ellis,38.942,-99.549,g;KS,Geary,39.009,-96.853,g;KS,Jefferson,39.344,-95.447,g;KS,Lyon,38.296,-95.951,g;KS,Miami,38.613,-94.676,g;KS,Ness,38.566,-99.641,g;KS,Rice,38.349,-98.351,g;KS,Rush,38.646,-99.180,g;KS,Wichita,38.482,-101.207,g;KY,Campbell,38.956,-84.388,g;MA,Berkshire,42.309,-73.263,g;MA,Bristol,41.671,-71.163,g;MA,Bristol,42.033,-71.190,g;MA,Essex,42.536,-70.911,g;MA,Franklin,42.687,-72.446,g;MA,Hampshire,42.248,-72.243,g;MA,Middlesex,42.431,-71.084,g;MA,Middlesex,42.565,-71.596,g;MA,Norfolk,42.073,-71.239,g;MA,Plymouth,41.877,-70.901,g;MA,Plymouth,42.188,-70.732,g;MA,Suffolk,42.290,-71.080,g;MA,Worcester,42.088,-71.629,g;MA,Worcester,42.353,-71.869,g;MD,Frederick,39.348,-77.616,g;MD,Howard,39.245,-76.766,g;MI,Grand Traverse,44.586,-85.635,g;MI,Kent,43.079,-85.611,g;MI,Macomb,42.693,-82.755,g;MI,Oakland,42.595,-83.594,g;MI,Ottawa,43.045,-85.844,g;MI,Shiawassee,42.955,-84.120,g;MN,Brown,44.306,-94.720,g;MN,Hennepin,44.921,-93.259,g;MN,Hennepin,45.023,-93.225,g;MN,Nobles,43.522,-96.034,g;MN,Renville,44.768,-94.905,g;MN,Scott,44.720,-93.543,g;MO,Lawrence,36.937,-93.997,g;ND,Bottineau,48.981,-101.290,g;ND,Burleigh,46.815,-100.755,g;ND,Kidder,47.136,-99.613,g;ND,Rolette,48.850,-100.041,g;ND,Stark,46.859,-102.992,g;NJ,Mercer,40.210,-74.722,g;NJ,Middlesex,40.525,-74.275,g;NJ,Morris,40.882,-74.578,g;NY,Dutchess,41.605,-73.925,g;NY,Dutchess,41.872,-73.694,g;NY,Oneida,42.985,-75.248,g;NY,Oneida,43.087,-75.215,g;NY,Oneida,43.232,-75.873,g;NY,Onondaga,43.087,-76.002,g;NY,Orange,41.434,-74.162,g;NY,Saratoga,42.994,-73.848,g;NY,Saratoga,43.242,-73.842,g;NY,Sullivan,41.843,-75.007,g;NY,Wyoming,42.574,-78.343,g;OH,Erie,41.443,-82.729,g;OH,Hamilton,39.233,-84.542,g;OR,Benton,44.579,-123.291,g;OR,Hood River,45.685,-121.528,g;PA,Allegheny,40.344,-79.836,g;PA,Allegheny,40.469,-80.088,g;PA,Allegheny,40.496,-79.997,g;PA,Allegheny,40.505,-79.935,g;PA,Berks,40.314,-75.937,g;PA,Cambria,40.379,-78.674,g;PA,Clarion,41.391,-79.256,g;PA,Fayette,39.961,-79.865,g;PA,Huntingdon,40.206,-77.879,g;PA,Indiana,40.435,-79.107,g;PA,Lancaster,40.047,-76.299,g;PA,Luzerne,41.309,-75.869,g;PA,Tioga,41.672,-77.058,g;PA,Washington,40.326,-80.184,g;PA,Westmoreland,40.320,-79.404,g;RI,Bristol,41.686,-71.272,g;RI,Kent,41.687,-71.519,g;RI,Newport,41.497,-71.313,g;SD,Grant,45.012,-96.579,g;SD,Lyman,43.893,-99.605,g;SD,Lyman,44.077,-99.582,g;SD,McCook,43.718,-97.410,g;SD,Spink,45.028,-98.594,g;SD,Todd,43.189,-101.132,g;TX,Grayson,33.614,-96.603,g;TX,McLennan,31.775,-97.087,g;TX,Randall,34.942,-102.116,g;TX,Robertson,31.173,-96.672,g;VA,Alexandria (city),38.794,-77.048,g;VT,Rutland,43.597,-73.273,g;WA,Snohomish,48.075,-122.174,g;WI,Calumet,44.040,-88.162,g;WI,Calumet,44.132,-88.165,g;WI,Columbia,43.563,-89.475,g;WI,Dane,42.940,-89.383,g;WI,Dane,43.166,-89.053,g;WI,Dodge,43.401,-88.687,g;WI,Dodge,43.590,-88.452,g;WI,Fond du Lac,43.700,-88.362,g;WI,Iowa,42.872,-90.174,g;WI,Kewaunee,44.531,-87.705,g;WI,Manitowoc,44.146,-87.964,g;WI,Manitowoc,44.211,-88.035,g;WI,Outagamie,44.266,-88.288,g;WI,Ozaukee,43.408,-87.879,g;WI,Pepin,44.621,-91.970,g;WI,Sheboygan,43.720,-87.824,g;WI,Waukesha,43.178,-88.078,g;WI,Winnebago,44.223,-88.446,g
+Saint Mary's Cemetery Addition|MN,Ramsey,45.031,-92.994,g
+Saint Mary's Cemetery and Mausoleum|PA,Lackawanna,41.526,-75.605,g
+Saint Mary's Cemetery of Winona|MN,Winona,44.021,-91.619,g
+Saint Mary's Central Catholic High School|MA,Worcester,42.251,-71.797,s
+Saint Mary's Central Grade School|WV,Harrison,39.279,-80.334,s
+Saint Mary's Chapel|NY,Westchester,40.927,-73.787,c
+Saint Mary's Chinese Language School|CA,San Francisco,37.798,-122.412,s
+Saint Mary's Church|IA,Des Moines,40.826,-91.162,c;IA,Des Moines,40.943,-91.184,c;IA,Guthrie,41.679,-94.501,c;IA,Washington,41.483,-91.582,c;IL,Lake,42.154,-87.964,c;IL,Lake,42.249,-87.843,c;IL,Lee,41.694,-89.146,c;IL,Will,41.463,-87.696,c;KS,Rawlins,39.910,-100.787,c;MI,Calhoun,42.271,-84.963,c;MI,Chippewa,46.498,-84.341,c;MI,Crawford,44.665,-84.718,c;MI,Genesee,42.960,-83.829,c;MI,Genesee,43.039,-83.665,c;MI,Genesee,43.113,-83.694,c;MI,Gratiot,43.380,-84.664,c;MI,Huron,43.723,-82.799,c;MI,Kent,42.972,-85.680,c;MI,Mason,43.954,-86.221,c;MI,Montcalm,43.180,-84.846,c;MI,Muskegon,43.236,-86.240,c;MI,Ontonagon,46.735,-89.177,c;MI,Ottawa,42.754,-85.788,c;MI,Ottawa,43.076,-86.190,c;MI,Shiawassee,42.841,-84.178,c;MI,Shiawassee,42.915,-83.977,c;MN,Brown,44.304,-94.723,c;MN,Dakota,44.603,-92.935,c;MN,Houston,43.631,-91.494,c;MN,Itasca,47.334,-93.793,c;MN,Lake,47.291,-91.284,c;MN,Le Sueur,44.391,-93.729,c;MN,Morrison,45.973,-94.358,c;MN,Nobles,43.624,-95.598,c;MN,Pine,46.318,-92.835,c;MN,Polk,47.579,-95.741,c;MN,Renville,44.766,-94.899,c;MN,Stearns,45.672,-94.808,c;MN,Stearns,45.732,-94.472,c;MN,Stevens,45.572,-96.180,c;MN,Todd,45.974,-94.858,c;MN,Wabasha,44.447,-92.269,c;MN,Winona,44.072,-91.940,c;NJ,Essex,40.811,-74.147,c;NJ,Hudson,40.723,-74.043,c;NJ,Morris,40.895,-74.482,c;NJ,Passaic,41.002,-74.290,c;NY,Allegany,42.466,-77.776,c;NY,Cattaraugus,42.330,-78.868,c;NY,Columbia,42.361,-73.734,c;NY,Erie,43.037,-78.696,c;NY,Essex,43.846,-73.426,c;NY,Franklin,44.833,-74.506,c;NY,Monroe,43.153,-77.606,c;NY,Niagara,43.168,-78.695,c;NY,Oswego,43.232,-75.885,c;NY,Rensselaer,42.515,-73.607,c;NY,Rockland,41.199,-73.971,c;NY,Ulster,41.602,-73.974,c;NY,Washington,43.403,-73.264,c;NY,Wyoming,42.659,-78.084,c;WA,Spokane,47.958,-117.477,c
+Saint Mary's Church Cemetery|MI,Menominee,45.677,-87.753,g;PA,Allegheny,40.505,-79.937,g;PA,Blair,40.470,-78.216,g;SD,Oglala Lakota,43.316,-102.567,g
+Saint Mary's Church Historical Marker|MI,Shiawassee,42.841,-84.178,p;MI,St. Clair,42.827,-82.490,p;MI,Wayne,42.336,-83.041,p
+Saint Mary's Church of Champlain|NY,Clinton,44.985,-73.448,c
+Saint Mary's Church of Manchester|MI,Washtenaw,42.149,-84.042,c
+Saint Mary's Church of Manhattanville|NY,New York,40.815,-73.956,c
+Saint Mary's Clinic|MI,Saginaw,43.184,-84.116,h
+Saint Mary's Colgan Junior High / High School|KS,Crawford,37.416,-94.702,s
+Saint Mary's College|IN,St. Joseph,41.707,-86.257,s;MI,Oakland,42.594,-83.359,s
+Saint Mary's College Alternative Learning Center|MD,St. Mary's,38.272,-76.611,s
+Saint Mary's College High School|CA,Alameda,37.884,-122.284,s
+Saint Mary's College of California|CA,Contra Costa,37.843,-122.109,s
+Saint Mary's College of Maryland Office of Public Safety|MD,St. Mary's,38.188,-76.424,
+Saint Mary's Convent|MN,Nobles,43.625,-95.598,c;NJ,Middlesex,40.483,-74.283,c;NY,Chemung,42.077,-76.806,cx;NY,Cortland,42.604,-76.180,cx;NY,Herkimer,43.044,-74.853,cx;NY,Ontario,42.891,-77.282,cx;NY,Steuben,42.142,-77.062,cx;NY,Ulster,41.922,-73.988,cx
+Saint Mary's Coptic Orthodox Church|WA,Snohomish,47.813,-122.288,c
+Saint Mary's County Detention Center|MD,St. Mary's,38.303,-76.628,
+Saint Mary's County Evening High School|MD,St. Mary's,38.328,-76.676,s
+Saint Mary's County Home and Hospital|MD,St. Mary's,38.305,-76.634,s
+Saint Mary's County Library - Charlotte Hall Branch|MD,St. Mary's,38.474,-76.776,
+Saint Mary's County Library - Leonardtown Branch|MD,St. Mary's,38.307,-76.631,
+Saint Mary's County Sheriff's Office|MD,St. Mary's,38.305,-76.629,;MD,St. Mary's,38.306,-76.631,
+Saint Mary's Covered Bridge|PA,Huntingdon,40.206,-77.878,r
+Saint Mary's Czestochowa Cemetery|PA,Lackawanna,41.493,-75.570,g
+Saint Mary's Dominican High School|LA,Orleans,29.957,-90.114,s
+Saint Mary's Elementary School|CA,Santa Clara,37.224,-121.984,s;GA,Camden,30.727,-81.546,s;KS,Crawford,37.417,-94.701,s;MD,Anne Arundel,38.975,-76.489,s;MI,Chippewa,46.497,-84.342,s;NY,Nassau,40.792,-73.697,s;SD,McCook,43.727,-97.389,s;SD,Minnehaha,43.827,-96.708,s;WI,Eau Claire,44.807,-91.440,s
+Saint Mary's Emergency Medical Services|MN,Becker,46.815,-95.842,
+Saint Mary's Emergency Medical Services Training Center|WI,Dane,43.057,-89.398,
+Saint Mary's Episcopal Cemetery|MN,Washington,44.827,-92.799,g;NY,Suffolk,41.073,-72.331,g;SD,Roberts,45.549,-97.058,g
+Saint Mary's Episcopal Church|IL,Cook,42.007,-87.833,c;KS,Cherokee,37.077,-94.636,c;MI,Wexford,44.255,-85.388,c;NJ,Monmouth,40.438,-74.201,c;NJ,Passaic,40.939,-74.185,c;NY,Bronx,40.813,-73.923,cx;NY,Cattaraugus,42.158,-78.711,c;NY,Cattaraugus,42.465,-78.937,c;NY,Kings,40.693,-73.961,c;NY,Orange,41.196,-74.186,c;NY,Richmond,40.635,-74.108,c;NY,Suffolk,40.677,-73.417,c;NY,Suffolk,40.832,-73.119,c;NY,Suffolk,40.859,-72.514,c;NY,Westchester,41.125,-73.861,c;PA,Erie,42.154,-80.016,c
+Saint Mary's Episcopal Church Cemetery|AZ,Maricopa,33.532,-112.143,g
+Saint Mary's Episcopal Churchyard Cemetery|RI,Newport,41.548,-71.261,g
+Saint Mary's Episcopal School|OK,Oklahoma,35.684,-97.471,s;PA,Delaware,40.043,-75.385,s
+Saint Mary's Ethiopian Orthodox Tewahedo Church|AZ,Maricopa,33.396,-112.095,c
+Saint Mary's Family Cemetery|IA,Clinton,41.965,-90.328,g
+Saint Mary's Garden Cemetery|SD,Mellette,43.508,-100.522,g
+Saint Mary's Grade School|KS,Saline,38.812,-97.605,s;NJ,Camden,39.896,-75.124,s
+Saint Mary's Greek Catholic Cemetery|PA,Schuylkill,40.715,-76.073,g
+Saint Mary's Greek Cemetery|PA,Allegheny,40.476,-80.091,g
+Saint Mary's Greek Orthodox Cemetery|PA,Lackawanna,41.377,-75.687,g
+Saint Mary's Hall|DC,District of Columbia,38.912,-77.074,;NY,Bronx,40.817,-73.917,;NY,Bronx,40.868,-73.888,;NY,Chautauqua,42.484,-79.332,;NY,Franklin,44.852,-74.287,;NY,Livingston,42.800,-77.815,x;NY,Onondaga,43.047,-76.090,;NY,Westchester,40.930,-73.898,
+Saint Mary's Hall Doane Academy School|NJ,Burlington,40.079,-74.867,s
+Saint Mary's Hannah Catholic Church|MI,Grand Traverse,44.585,-85.635,c
+Saint Mary's Healthcare Amsterdam Memorial Campus|NY,Montgomery,42.959,-74.188,h
+Saint Mary's Help of Christians Catholic Church|KS,Russell,38.883,-99.024,c
+Saint Mary's Help of Christians Church|NY,Queens,40.739,-73.892,c
+Saint Mary's High School|CA,San Joaquin,38.005,-121.306,s;IA,Plymouth,42.810,-95.968,s;MD,Anne Arundel,38.975,-76.489,s;NY,Nassau,40.791,-73.699,s;SD,Minnehaha,43.828,-96.708,s
+Saint Mary's Historical Marker|MI,Berrien,41.825,-86.264,p
+Saint Mary's Historical Museum|MI,Huron,43.723,-82.799,
+Saint Mary's Home for Disabled Children|VA,Norfolk (city),36.852,-76.195,h
+Saint Mary's Hospital|GA,Clarke,33.947,-83.405,h;ID,Idaho,46.051,-116.353,h;NY,Kings,40.673,-73.926,hx;NY,Montgomery,42.954,-74.216,h;VA,Henrico,37.584,-77.512,h;WI,Dane,43.059,-89.402,h
+Saint Mary's Hospital - Superior|WI,Douglas,46.698,-92.102,h
+Saint Mary's Hospital Historical Marker|MI,Saginaw,43.422,-83.940,p
+Saint Mary's Hospital and Medical Center|CO,Mesa,39.090,-108.563,h
+Saint Mary's Hospital for Children|NY,Queens,40.777,-73.768,h
+Saint Mary's House|MD,Kent,39.221,-76.071,
+Saint Mary's Immaculate Cemetery|IL,Will,41.622,-88.195,g
+Saint Mary's Immaculate Conception Cemetery|PA,Jefferson,41.108,-78.887,g
+Saint Mary's Indian Cemetery|MI,Cheboygan,45.489,-84.703,g
+Saint Mary's Indian Orthodox Church|NY,Rockland,41.113,-74.149,c
+Saint Mary's Institute Elementary School|NY,Montgomery,42.943,-74.170,s
+Saint Mary's Jacobite Syriac Orthodox Church|CO,Denver,39.703,-105.031,c
+Saint Mary's Junior High School|SD,Minnehaha,43.828,-96.708,s
+Saint Mary's Junior-Senior High School|NJ,Hudson,40.723,-74.043,s
+Saint Mary's Lithuanian National Catholic Cemetery|PA,Bucks,40.114,-74.939,g
+Saint Mary's Malankara Orthodox Church|NY,Suffolk,40.731,-73.095,c
+Saint Mary's Malankara Syrian Orthodox Church|MI,Macomb,42.476,-83.260,c
+Saint Mary's Medical Center|MI,Bay,43.622,-83.913,h;MI,Chippewa,46.494,-84.325,h;MI,Saginaw,43.249,-83.757,h;MO,Jackson,39.026,-94.264,h;WV,Cabell,38.432,-82.401,h
+Saint Mary's Medical Center Sun Valley Clinic|NV,Washoe,39.585,-119.781,h
+Saint Mary's Medical Center at Galena|NV,Washoe,39.391,-119.770,h
+Saint Mary's Medical Park|AZ,Pima,32.227,-111.004,
+Saint Mary's Medical Plaza|AZ,Pima,32.227,-111.002,
+Saint Mary's Middle School|GA,Camden,30.754,-81.573,s
+Saint Mary's Mission|MN,Beltrami,47.876,-95.017,c
+Saint Mary's Mission Cemetery|MI,Menominee,45.234,-87.714,g
+Saint Mary's Mission School|MN,Beltrami,47.876,-95.017,s
+Saint Mary's Nativity Catholic Church|IL,Will,41.537,-88.085,c
+Saint Mary's Nativity Cemetery|LA,Lafourche,29.733,-90.628,g
+Saint Mary's Nativity Church|NY,Lewis,43.461,-75.463,c;NY,Queens,40.754,-73.814,c
+Saint Mary's Nativity Roman Catholic Cemetery|PA,Fayette,39.903,-79.696,g
+Saint Mary's Nativity School|LA,Lafourche,29.732,-90.628,s
+Saint Mary's Nursing Center|MN,Becker,46.814,-95.843,h
+Saint Mary's Old Visitation Cemetery|PA,Lackawanna,41.471,-75.619,g
+Saint Mary's Orthodox Cemetery|RI,Providence,41.977,-71.483,g
+Saint Mary's Orthodox Christian Church|NY,Queens,40.749,-73.902,c
+Saint Mary's Orthodox Church|IL,Cook,41.717,-87.790,c;NY,Erie,42.881,-78.726,c;NY,Kings,40.627,-74.032,c
+Saint Mary's Orthodox Greek Catholic Cemetery|PA,Lackawanna,41.497,-75.650,g
+Saint Mary's Parish|MN,Morrison,45.806,-94.571,c
+Saint Mary's Parish Center|NY,Franklin,44.826,-74.522,c
+Saint Mary's Parish Church|MI,Monroe,41.919,-83.396,c
+Saint Mary's Parish Historical Marker|MI,Clinton,42.930,-84.799,p
+Saint Mary's Parish School|MN,Faribault,43.769,-94.163,s
+Saint Mary's Park|MI,Midland,43.649,-84.258,p;MI,Monroe,41.919,-83.399,p;MN,Hennepin,44.984,-93.429,p;NJ,Hudson,40.795,-74.016,p
+Saint Mary's Parochial School|IL,LaSalle,41.330,-89.123,s;NJ,Warren,40.857,-74.829,s;NY,Cayuga,42.932,-76.569,s;NY,Cortland,42.605,-76.180,s;NY,Fulton,43.051,-74.343,s;NY,Nassau,40.791,-73.636,s;NY,Oneida,43.108,-75.286,s;NY,Oneida,43.214,-75.459,sx;NY,Ontario,42.891,-77.282,s;NY,Orange,41.374,-74.690,s;NY,Oswego,43.457,-76.518,s;NY,Otsego,42.457,-75.060,s;NY,Schenectady,42.811,-73.929,sx;NY,Washington,43.302,-73.587,s
+Saint Mary's Picnic Grove|PA,Berks,40.296,-75.917,
+Saint Mary's Playground|NY,Kings,40.676,-73.998,p
+Saint Mary's Police Department|KS,Pottawatomie,39.194,-96.074,
+Saint Mary's Polish Catholic Cemetery|MI,Huron,43.955,-82.956,g
+Saint Mary's Polish National Catholic Cemetery|PA,Luzerne,41.354,-75.764,g
+Saint Mary's Polish National Cemetery|PA,Somerset,40.153,-79.040,g
+Saint Mary's Polish Roman Catholic Church|NY,Orleans,43.250,-78.178,c
+Saint Mary's Preparatory School|MI,Oakland,42.594,-83.359,s
+Saint Mary's Pro-Cathedral Historical Marker|MI,Chippewa,46.499,-84.341,p
+Saint Mary's Public School|OR,Marion,45.068,-122.793,s
+Saint Mary's Rectory Historical Marker|MI,St. Clair,42.827,-82.490,p;MI,Wayne,42.336,-83.040,p
+Saint Mary's Regional Health Center|MN,Becker,46.815,-95.845,h
+Saint Mary's Regional Medical Center|AR,Pope,35.284,-93.150,h;NV,Washoe,39.533,-119.818,h;OK,Garfield,36.394,-97.871,h
+Saint Mary's Regional Medical Center Health Sciences Library|ME,Androscoggin,44.102,-70.200,
+Saint Mary's Regional School|NJ,Atlantic,39.471,-74.921,s
+Saint Mary's Residential Traning School|LA,Rapides,31.351,-92.562,s
+Saint Mary's Roman Catholic Cemetery|NJ,Somerset,40.664,-74.432,g;PA,Armstrong,40.760,-79.518,g;PA,Carbon,40.935,-75.926,g;PA,McKean,41.903,-78.338,g
+Saint Mary's Roman Catholic Church|CO,Huerfano,37.623,-104.779,c;IA,Lee,40.715,-91.454,c;IN,Lake,41.634,-87.481,c;NJ,Bergen,40.830,-74.105,c;NJ,Hudson,40.794,-74.015,c;NJ,Middlesex,40.483,-74.283,c;NJ,Middlesex,40.511,-74.265,c;NJ,Monmouth,40.413,-74.101,c;NJ,Passaic,40.921,-74.185,c;NJ,Somerset,40.663,-74.432,c;NJ,Union,40.610,-74.278,c;NJ,Union,40.611,-74.424,c;NY,Albany,42.652,-73.753,c;NY,Albany,42.778,-73.713,c;NY,Bronx,40.881,-73.865,c;NY,Cayuga,42.932,-76.570,c;NY,Chautauqua,42.484,-79.333,c;NY,Chemung,42.077,-76.806,c;NY,Columbia,42.249,-73.790,c;NY,Cortland,42.604,-76.181,c;NY,Dutchess,41.605,-73.923,c;NY,Fulton,43.051,-74.343,c;NY,Genesee,42.997,-78.187,c;NY,Greene,42.353,-73.804,c;NY,Herkimer,43.034,-75.074,c;NY,Herkimer,43.044,-74.853,c;NY,Jefferson,44.239,-76.086,c;NY,Livingston,42.560,-77.693,c;NY,Livingston,42.800,-77.815,c;NY,Nassau,40.806,-73.646,c;NY,New York,40.716,-73.986,c;NY,Oneida,43.094,-75.226,c;NY,Oneida,43.108,-75.285,c;NY,Oneida,43.214,-75.459,c;NY,Onondaga,43.153,-76.330,c;NY,Ontario,42.891,-77.283,c;NY,Orange,41.374,-74.691,c;NY,Orange,41.507,-74.014,c;NY,Orleans,43.223,-78.389,c;NY,Orleans,43.226,-78.027,c;NY,Oswego,43.456,-76.518,c;NY,Otsego,42.458,-75.060,c;NY,Otsego,42.697,-74.927,c;NY,Queens,40.743,-73.954,c;NY,Richmond,40.616,-74.067,c;NY,Saratoga,42.792,-73.681,c;NY,Saratoga,42.824,-73.730,c;NY,Saratoga,43.006,-73.850,c;NY,Seneca,42.909,-76.865,c;NY,St. Lawrence,44.517,-75.181,c;NY,St. Lawrence,44.601,-75.169,c;NY,St. Lawrence,44.673,-74.978,c;NY,Steuben,42.142,-77.062,c;NY,Steuben,42.332,-77.316,c;NY,Suffolk,40.730,-73.196,c;NY,Ulster,41.922,-73.987,c;NY,Washington,43.404,-73.263,c;NY,Westchester,40.911,-73.847,c
+Saint Mary's Roman Catholic Church Cemetery|PA,Lackawanna,41.372,-75.697,g
+Saint Mary's Roman Catholic Elementary School|NY,Herkimer,43.034,-75.072,s
+Saint Mary's Roman Catholic School|NY,Jefferson,44.239,-76.086,s;NY,Oswego,43.323,-76.413,s;NY,Westchester,40.930,-73.899,s
+Saint Mary's Russian Orthodox Cemetery|PA,Carbon,40.827,-75.860,g
+Saint Mary's Russian Orthodox Church|IN,Lake,41.586,-87.350,c;NY,Broome,42.113,-75.935,c;NY,Onondaga,43.029,-76.095,c;NY,Westchester,40.952,-73.891,c
+Saint Mary's School|CA,San Francisco,37.796,-122.405,s;ID,Latah,46.737,-116.991,s;IL,Lake,42.222,-87.873,s;IL,Will,41.461,-87.696,s;KS,Ellis,38.942,-99.557,s;LA,Natchitoches,31.769,-93.077,s;MD,Charles,38.540,-76.838,s;MI,Clinton,42.931,-84.799,s;MI,Eaton,42.551,-84.829,s;MI,Grand Traverse,44.585,-85.634,s;MI,Leelanau,44.980,-85.713,s;MI,Otsego,45.030,-84.677,s;MI,Ottawa,43.076,-86.190,s;MI,Shiawassee,42.915,-83.976,s;MN,Douglas,45.888,-95.375,s;MN,Nobles,43.625,-95.598,s;MN,Stearns,45.672,-94.807,s;MN,Steele,44.077,-93.227,s;MN,Todd,45.974,-94.858,s;MN,Wilkin,46.265,-96.589,s;NJ,Morris,40.888,-74.580,s;NJ,Morris,40.895,-74.482,s;NJ,Passaic,41.002,-74.289,s;NY,Broome,42.099,-75.905,s;NY,Essex,43.846,-73.425,s;NY,Oneida,43.045,-75.381,s;NY,Orange,41.507,-74.014,s;NY,Orleans,43.223,-78.390,s;NY,Otsego,42.460,-75.016,s;NY,Rensselaer,42.724,-73.692,s;NY,Saratoga,42.792,-73.681,s;NY,Seneca,42.909,-76.865,s;NY,St. Lawrence,44.597,-75.170,sx;OH,Washington,39.428,-81.464,s;VT,Rutland,43.597,-73.269,s;WA,Grays Harbor,46.980,-123.820,s;WI,Grant,42.888,-90.924,s;WI,Lincoln,45.473,-89.725,s;WI,Racine,42.676,-88.281,s;WI,Washington,43.441,-88.184,s
+Saint Mary's School Historical Marker|MI,Macomb,42.601,-82.880,p;MI,Wayne,42.335,-83.041,p
+Saint Mary's School for the Deaf|NY,Erie,42.931,-78.847,s
+Saint Mary's School of Medford|OR,Jackson,42.314,-122.837,s
+Saint Mary's Springs Academy - Elementary School|WI,Fond du Lac,43.786,-88.384,s
+Saint Mary's Springs Academy - Elementary and Middle Campus|WI,Fond du Lac,43.781,-88.444,s
+Saint Mary's Star of the Sea Church|WA,Jefferson,48.118,-122.766,c
+Saint Mary's Star of the Sea Roman Catholic Church|NY,Kings,40.677,-73.998,c
+Saint Mary's Star of the Sea School|NJ,Hudson,40.658,-74.125,s;NY,Queens,40.601,-73.752,s
+Saint Mary's Student Parish|MI,Washtenaw,42.278,-83.743,c
+Saint Mary's Syro Malab Catholic Church|NY,Nassau,40.706,-73.643,c
+Saint Mary's Ukrainian Catholic Cemetery|PA,Armstrong,40.747,-79.521,g;PA,Montgomery,40.082,-75.103,g
+Saint Mary's Ukrainian Catholic Church|NJ,Middlesex,40.585,-74.224,c;NY,Herkimer,43.025,-74.978,c;NY,Niagara,43.091,-79.029,c
+Saint Mary's Ukrainian Greek Catholic Church|NJ,Middlesex,40.496,-74.454,c
+Saint Mary's Ukrainian Orthodox Church Cemetery|PA,Lehigh,40.625,-75.465,g
+Saint Mary's University Gymnasium|MN,Winona,44.044,-91.697,
+Saint Mary's University Parish|MI,Isabella,43.588,-84.776,c
+Saint Mary's University of Minnesota|MN,Winona,44.046,-91.695,s
+Saint Mary's Urgent Care Center at Mae Anne|NV,Washoe,39.528,-119.885,h
+Saint Mary's Urgent Care Medical Center|NV,Washoe,39.565,-119.705,h
+Saint Mary's Villa Cemetery|PA,Lackawanna,41.375,-75.564,g
+Saint Mary's Visitation Catholic Church Cemetery|MI,Allegan,42.755,-85.788,g
+Saint Mary's Wilderness|VA,Augusta,37.927,-79.107,
+Saint Mary's and Saint Andrew's Church|NY,Ulster,41.715,-74.398,c
+Saint Mary's and Saint Charles' Church|MI,Cheboygan,45.645,-84.468,c
+Saint Mary's and Saint Joseph's Cemetery|CT,New London,41.548,-72.053,g
+Saint Mary's and Saint Rita's Catholic Cemetery|PA,Adams,39.777,-77.380,g
+Saint Mary's by the Sea Church|CA,Orange,33.663,-118.004,c
+Saint Mary's by the Sea Episcopal Church|NJ,Ocean,40.088,-74.051,c
+Saint Mary's of Littleton School|CO,Arapahoe,39.596,-105.018,s
+Saint Mary's of Michigan - Saginaw|MI,Saginaw,43.424,-83.938,h
+Saint Mary's of Michigan-Guardian Angel Respite Care|MI,Saginaw,43.515,-83.956,h
+Saint Mary's of Michigan-Heritage Family Physicians|MI,Saginaw,43.451,-83.987,h
+Saint Mary's of Michigan-McLeod Drive|MI,Saginaw,43.475,-83.966,h
+Saint Mary's of Michigan-Saginaw Valley Pediatrics|MI,Saginaw,43.417,-84.028,h
+Saint Mary's of Michigan-Towne Centre|MI,Saginaw,43.473,-83.968,h
+Saint Mary's of Sorrow Roman Catholic Church|NY,Erie,42.901,-78.843,c
+Saint Mary's of the Assumption Cemetery|PA,Allegheny,40.555,-79.935,g
+Saint Mary's of the Assumption Church|NY,Richmond,40.640,-74.138,c
+Saint Mary's of the Lake Cemetery|WI,Door,45.069,-87.146,g
+Saint Mary's of the Lake Church|NJ,Ocean,40.090,-74.215,c;NY,Clinton,44.721,-73.391,c;NY,Wayne,43.211,-77.285,c
+Saint Mary's of the Lake Roman Catholic Church|NY,Onondaga,42.951,-76.431,c
+Saint Mary's of the Mountain Church Cemetery|NY,Greene,42.204,-74.200,g
+Saint Mary's of the Woods Church|MI,Kalkaska,44.743,-85.165,c
+Saint Mary's of the Woods Parish|MI,Muskegon,43.376,-86.249,c
+Saint Mary-Corwin Hospital Heliport|CO,Pueblo,38.234,-104.624,a
+Saint Mary-Immaculate Conception Elementary School|MA,Essex,42.721,-71.142,s
+Saint Mary-Patrick School|WI,Manitowoc,44.154,-87.961,s
+Saint Mary-Saint Alphonsus Regional Catholic School|NY,Warren,43.310,-73.642,s
+Saint Mary-of-the-Woods College|IN,Vigo,39.511,-87.461,s
+Saint Mary-of-the-Woods Lake|IN,Morgan,39.573,-86.421,l
+Saint Maryland Church|GA,Calhoun,31.505,-84.524,c;GA,Early,31.346,-84.910,c;MS,Tate,34.656,-90.190,c
+Saint Marys|IA,Warren,41.308,-93.730,x;NV,Pershing,40.696,-118.208,x;OR,Washington,45.490,-122.822,x;OR,Washington,45.500,-122.832,x;OR,Washington,45.503,-122.832,x;SD,Miner,44.068,-97.630,x
+Saint Marys - Assumption Cemetery|MN,Hennepin,45.037,-93.385,g
+Saint Marys Abbey|MD,St. Mary's,38.402,-76.632,c
+Saint Marys Academy|CA,Los Angeles,33.988,-118.330,sx;IL,Hancock,40.551,-91.385,s;IL,Lake,42.276,-87.924,sx;IN,St. Joseph,41.638,-86.229,s;KS,Sedgwick,37.672,-97.291,s;KY,McCracken,37.088,-88.600,s;LA,Natchitoches,31.760,-93.090,sx;MD,St. Mary's,38.298,-76.631,s;MI,Monroe,41.923,-83.402,s;MT,Powell,46.396,-112.730,sx;ND,Ramsey,48.115,-98.848,s;NM,Grant,32.784,-108.283,s;OR,Multnomah,45.513,-122.681,s;TX,Travis,30.300,-97.723,s;VA,Alexandria (city),38.828,-77.066,sx;WA,Lewis,46.468,-122.824,s
+Saint Marys Academy Historic District|NM,Grant,32.770,-108.280,
+Saint Marys Academy and College|KS,Pottawatomie,39.192,-96.061,s
+Saint Marys African Methodist Episcopal Church|AL,Hale,32.666,-87.558,c
+Saint Marys Albanian Orthodox Church|MA,Worcester,42.294,-71.831,c
+Saint Marys Ambulance Service|TX,Hidalgo,26.157,-97.991,
+Saint Marys Anglican Church|DE,New Castle,39.765,-75.524,c;FL,Polk,28.018,-81.728,c;TX,Collin,33.020,-96.693,c
+Saint Marys Annex School|CA,Orange,33.884,-117.898,s
+Saint Marys Annunciation School|CA,San Joaquin,37.963,-121.300,s
+Saint Marys Antiochian Church|RI,Providence,41.876,-71.381,c
+Saint Marys Area Ambulance Service|PA,Elk,41.428,-78.578,
+Saint Marys Area High School|PA,Elk,41.403,-78.551,s
+Saint Marys Assumption Byzantine Catholic Church|IL,Will,41.543,-88.066,c
+Saint Marys Assumption Church|LA,Orleans,29.930,-90.074,c;MO,St. Louis (city),38.618,-90.209,c
+Saint Marys Assumption School|CA,San Joaquin,37.960,-121.288,s
+Saint Marys Assyrian Church|CA,Santa Clara,37.229,-121.806,c
+Saint Marys Assyrian Orthodox Church|MA,Worcester,42.276,-71.730,c
+Saint Marys Baptist Church|AL,Perry,32.469,-87.426,c;AL,Talladega,33.618,-86.070,c;FL,Hamilton,30.602,-83.107,c;FL,Orange,28.486,-81.330,c;FL,St. Johns,29.884,-81.311,c;GA,Burke,33.019,-81.614,c;GA,Chatham,32.085,-81.114,c;LA,Avoyelles,31.160,-92.092,c;LA,East Baton Rouge,30.460,-91.155,c;LA,Livingston,30.510,-90.753,c;MD,Montgomery,38.987,-77.030,c;MI,Washtenaw,42.230,-83.627,c;MS,Washington,33.404,-91.031,c;OH,Lucas,41.648,-83.553,c;TX,McLennan,31.540,-96.841,c;WI,Milwaukee,43.068,-87.915,c
+Saint Marys Bay|CA,Contra Costa,37.921,-121.589,b
+Saint Marys Bible Baptist Church|KS,Pottawatomie,39.197,-96.070,c
+Saint Marys Boys Home|OR,Washington,45.493,-122.846,
+Saint Marys Bridge|ND,Ward,48.401,-101.527,r
+Saint Marys Byzantine Catholic Cemetery|OH,Ottawa,41.541,-82.722,g;PA,Cambria,40.345,-78.959,g
+Saint Marys Byzantine Catholic Church|IL,Cook,41.804,-87.675,c;OH,Cuyahoga,41.429,-81.708,c;OH,Mahoning,41.095,-80.690,c;WV,Monongalia,39.616,-79.920,c
+Saint Marys Camp|MI,Macomb,42.875,-82.743,
+Saint Marys Care Center|MN,McLeod,44.971,-94.049,h
+Saint Marys Carpatho-Russian Eastern Christian Church|NY,Broome,42.113,-76.042,c
+Saint Marys Cathedral|CA,San Francisco,37.784,-122.425,c;FL,Miami-Dade,25.844,-80.200,c;IL,Peoria,40.698,-89.585,c;MA,Bristol,41.699,-71.158,c;MS,Adams,31.558,-91.401,c;NE,Hall,40.922,-98.343,c;TX,Galveston,29.304,-94.790,c;TX,Travis,30.271,-97.740,c
+Saint Marys Catholic Cathedral|OR,Multnomah,45.524,-122.688,c
+Saint Marys Catholic Cemetery|IA,Black Hawk,42.419,-92.218,g;IA,Clayton,43.022,-91.184,g;IA,Emmet,43.398,-94.505,g;IA,Monona,42.156,-95.782,g;IL,Effingham,39.178,-88.656,g;IL,Macoupin,39.003,-89.917,g;IL,Madison,38.819,-89.959,g;IL,Tazewell,40.383,-89.529,g;IN,Dubois,38.419,-87.000,g;IN,Harrison,38.237,-85.980,g;IN,Randolph,40.224,-84.824,g;KS,Cloud,39.357,-97.825,g;KS,Cloud,39.596,-97.885,g;MD,Montgomery,39.220,-77.381,g;ND,Hettinger,46.550,-102.864,g;ND,Sargent,46.096,-97.644,g;NM,San Juan,36.733,-107.969,g;OH,Fulton,41.671,-83.913,g;OH,Lawrence,38.612,-82.685,g;OH,Lorain,41.449,-82.035,g;PA,Armstrong,40.804,-79.340,g;PA,Centre,41.030,-77.953,g;PA,Clinton,41.299,-77.880,g;PA,Dauphin,40.202,-76.723,g;PA,Luzerne,41.339,-75.750,g;SD,Dewey,45.155,-100.634,g;SD,Hand,44.895,-98.728,g;WI,Dodge,43.487,-88.546,g;WI,Manitowoc,44.321,-87.632,g;WI,Taylor,45.046,-90.516,g;WI,Wood,44.630,-90.013,g
+Saint Marys Catholic Cemetery Original|PA,Jefferson,41.147,-79.088,g
+Saint Marys Catholic Cemetery of Little Turkey|IA,Chickasaw,43.126,-92.101,g
+Saint Marys Catholic Church|AL,Geneva,31.037,-85.865,c;AL,Jefferson,33.475,-86.907,c;AL,Lee,32.650,-85.385,c;AR,Clark,34.124,-93.064,c;AR,Greene,36.058,-90.488,c;AR,Independence,35.771,-91.649,c;AR,Pulaski,34.769,-92.279,c;CA,Humboldt,40.879,-124.100,c;CA,Kern,35.401,-119.472,c;CA,Kern,35.769,-119.241,c;CA,Los Angeles,34.042,-118.215,c;CA,Los Angeles,34.568,-118.101,c;CA,Sacramento,38.560,-121.434,c;CA,San Bernardino,34.063,-117.482,c;CA,Solano,38.352,-121.993,c;CO,Bent,38.065,-103.222,c;CO,Montrose,38.477,-107.871,c;DC,District of Columbia,38.900,-77.019,c;DE,New Castle,39.739,-75.544,c;FL,Hillsborough,27.945,-82.500,c;GA,Berrien,31.201,-83.238,c;IA,Appanoose,40.727,-92.868,c;IA,Cass,41.446,-94.766,c;IA,Cedar,41.909,-91.257,c;IA,Clay,43.156,-95.328,c;IA,Clayton,42.684,-91.541,c;IA,Clayton,42.781,-91.098,c;IA,Dickinson,43.430,-95.101,c;IA,Dubuque,42.508,-90.667,c;IA,Emmet,43.400,-94.482,c;IA,Fremont,40.606,-95.654,c;IA,Humboldt,42.725,-94.213,c;IA,Iowa,41.659,-92.007,c;IA,Jefferson,41.011,-91.967,c;IA,Louisa,41.181,-91.185,cx;IA,Marion,41.401,-92.925,c;IA,Montgomery,41.018,-95.215,c;IA,Muscatine,41.588,-91.008,c;IA,Page,40.765,-95.372,c;IA,Palo Alto,42.935,-94.687,c;IA,Pottawattamie,41.477,-95.338,c;IA,Sac,42.253,-94.874,c;IA,Sac,42.415,-94.999,c;IA,Shelby,41.653,-95.522,c;IA,Shelby,41.727,-95.474,c;IA,Sioux,42.999,-96.481,c;IA,Sioux,43.204,-96.291,c;IA,Wapello,41.020,-92.410,c;IA,Warren,41.191,-93.385,c;IL,Bureau,41.323,-89.301,c;IL,Christian,39.517,-89.060,c;IL,Christian,39.546,-89.295,c;IL,Clark,39.388,-87.695,c;IL,DeKalb,41.984,-88.689,c;IL,DuPage,41.801,-87.998,c;IL,Edgar,39.618,-87.695,c;IL,Ford,40.463,-88.103,c;IL,Franklin,38.092,-89.058,c;IL,Hancock,40.401,-91.350,c;IL,Jo Daviess,42.419,-90.429,c;IL,Livingston,40.881,-88.629,c;IL,Madison,38.726,-89.955,c;IL,Madison,38.793,-89.947,c;IL,Marion,38.527,-89.130,c;IL,Montgomery,39.173,-89.655,c;IL,Montgomery,39.442,-89.648,c;IL,Ogle,41.988,-89.578,c;IL,Ogle,42.126,-89.254,c;IL,Pike,39.608,-90.803,c;IL,Rock Island,41.515,-90.433,c;IL,Wabash,38.410,-87.763,c;IL,Whiteside,41.791,-89.699,c;IL,Whiteside,41.809,-89.965,c;IL,Winnebago,42.312,-89.360,c;IL,Woodford,40.742,-89.018,c;KS,Washington,39.570,-97.280,c;KY,Bullitt,38.076,-85.676,c;LA,Avoyelles,30.987,-92.056,c;LA,Franklin,32.161,-91.716,c;LA,Pointe Coupee,30.693,-91.436,c;MD,Montgomery,39.221,-77.381,c;ME,Androscoggin,44.092,-70.219,c;ME,Aroostook,46.679,-68.016,c;ME,Penobscot,44.820,-68.804,c;ME,Penobscot,44.881,-68.674,c;ME,Penobscot,45.369,-68.504,c;ME,Sagadahoc,43.916,-69.824,c;MO,Osage,38.674,-91.770,c;MO,Shelby,39.683,-92.038,c;MS,Jackson,30.387,-88.623,c;MS,Tishomingo,34.813,-88.188,c;MS,Warren,32.353,-90.871,c;MS,Yazoo,32.847,-90.413,c;MT,Liberty,48.511,-110.967,c;MT,Park,45.660,-110.547,c;MT,Phillips,48.353,-107.876,c;MT,Stillwater,45.640,-109.254,c;NC,Wayne,35.387,-77.969,c;NE,Boyd,42.874,-98.701,c;NE,Buffalo,40.968,-99.086,c;NE,Butler,41.258,-97.128,c;NE,Cass,40.846,-96.301,c;NE,Cheyenne,41.407,-102.974,c;NE,Clay,40.604,-97.860,c;NE,Custer,41.141,-99.762,c;NE,Fillmore,40.482,-97.729,c;NE,Hall,40.823,-98.607,c;NE,Hamilton,40.871,-98.006,c;NE,Hooker,42.040,-101.047,c;NE,Lancaster,40.809,-96.701,c;NE,Madison,42.032,-97.442,c;NE,Otoe,40.678,-95.852,c;NE,Sarpy,41.135,-95.904,c;NE,Sherman,41.118,-98.832,c;NE,Wayne,42.237,-97.013,c;NH,Hillsborough,43.113,-71.915,c;OH,Butler,39.399,-84.564,c;OH,Butler,39.510,-84.740,c;OH,Clark,39.924,-83.829,c;OH,Cuyahoga,41.366,-81.868,c;OH,Cuyahoga,41.560,-81.573,c;OH,Darke,40.100,-84.635,c;OH,Defiance,41.280,-84.362,c;OH,Erie,41.451,-82.714,c;OH,Fulton,41.672,-83.903,c;OH,Hamilton,39.110,-84.512,c;OH,Highland,39.200,-83.612,c;OH,Mahoning,41.012,-80.674,c;OH,Miami,40.151,-84.246,c;OH,Muskingum,40.040,-82.069,c;OH,Paulding,41.179,-84.742,c;OH,Putnam,41.097,-83.990,c;OH,Richland,40.770,-82.506,c;OH,Ross,39.331,-82.981,c;OH,Sandusky,41.305,-82.980,c;OH,Sandusky,41.319,-83.272,c;OH,Scioto,38.734,-83.002,c;OH,Seneca,41.117,-83.184,c;OH,Stark,40.781,-81.383,c;OH,Stark,40.802,-81.523,c;OH,Trumbull,41.238,-80.815,c;OH,Van Wert,40.862,-84.566,c;OH,Washington,39.421,-81.456,c;OH,Williams,41.446,-84.749,c;OH,Wyandot,40.815,-83.420,c;OK,Custer,35.507,-98.975,c;OK,Grant,36.808,-97.738,c;OK,Kay,36.739,-97.063,c;OK,Logan,35.883,-97.419,c;OR,Lane,43.945,-124.105,c;PA,Montgomery,40.074,-75.301,c;SC,Hampton,32.862,-81.107,c;SC,York,34.917,-81.040,c;TN,Anderson,36.016,-84.253,c;TN,Davidson,36.166,-86.781,c;TN,Hardeman,35.256,-89.006,c;TN,Lawrence,35.032,-87.415,cx;TN,Madison,35.652,-88.854,c;TN,Sevier,35.708,-83.518,c;TN,Shelby,35.151,-90.048,c;TN,Washington,36.319,-82.349,c;TX,Bexar,29.425,-98.491,c;TX,Bowie,33.463,-94.423,c;TX,Cooke,33.631,-97.148,c;TX,Erath,32.088,-98.340,c;TX,Freestone,31.628,-96.281,c;TX,Gillespie,30.277,-98.877,c;TX,Grayson,33.629,-96.607,c;TX,Gregg,32.533,-94.738,c;TX,Harris,29.720,-95.369,c;TX,Jefferson,29.878,-93.931,c;TX,Limestone,31.686,-96.481,c;TX,Nueces,27.868,-97.618,c;TX,Orange,30.098,-93.738,c;TX,Randall,34.957,-102.108,c;TX,San Saba,31.196,-98.726,c;TX,Tarrant,32.730,-97.331,c;TX,Tarrant,32.731,-97.330,c;TX,Victoria,28.796,-97.007,c;TX,Washington,30.162,-96.397,c;TX,Young,33.089,-98.571,c;UT,Summit,40.640,-111.495,c;VA,Alexandria (city),38.785,-77.044,c;VA,Fredericksburg (city),38.301,-77.459,c;VA,Norton (city),36.933,-82.635,c;VA,Wythe,36.952,-81.081,c;VT,Lamoille,44.645,-72.881,c;VT,Windsor,43.299,-72.480,c;WI,Calumet,44.138,-88.161,c;WI,Clark,44.568,-90.590,c;WI,Clark,44.907,-90.318,c;WI,Dodge,43.493,-88.541,c;WI,Dodge,43.565,-88.910,c;WI,Dodge,43.590,-88.451,c;WI,Florence,45.924,-88.247,c;WI,Grant,42.983,-90.655,c;WI,Kewaunee,44.612,-87.433,c;WI,Marathon,44.954,-89.623,c;WI,Marinette,45.053,-87.759,c;WI,Monroe,43.980,-90.508,c;WI,Racine,42.676,-88.281,c;WI,Richland,43.341,-90.386,c;WI,Sheboygan,43.724,-87.816,c;WI,Vernon,43.560,-90.898,c;WI,Vilas,45.985,-89.527,c;WI,Waukesha,43.046,-88.076,c;WI,Waupaca,44.678,-88.881,c;WI,Wood,44.628,-90.013,c;WV,Logan,37.824,-82.060,c
+Saint Marys Catholic Church Cemetery|IA,Allamakee,43.370,-91.525,g;MD,Charles,38.435,-76.911,g
+Saint Marys Catholic Church Historical Marker|NE,Valley,41.681,-99.006,p
+Saint Marys Catholic Church Youth Ministry|TX,Gillespie,30.277,-98.877,c
+Saint Marys Catholic Church of Escondido|CA,San Diego,33.111,-117.074,c
+Saint Marys Catholic Church of Piscataway Cemetery|MD,Prince George's,38.705,-76.967,g
+Saint Marys Catholic Church of the Assumption|TX,McLennan,31.550,-97.141,c
+Saint Marys Catholic School|AZ,Coconino,35.202,-111.649,s;FL,Brevard,28.655,-80.845,s;IA,Shelby,41.727,-95.474,s;IL,Kane,42.035,-88.276,s;IL,Madison,38.793,-89.947,s;IL,Rock Island,41.515,-90.433,s;KS,Bourbon,37.835,-94.711,s;OR,Linn,44.631,-123.106,s;PA,Montgomery,40.074,-75.301,s;TN,Madison,35.651,-88.854,s;WV,Harrison,39.280,-80.326,s
+Saint Marys Cemetery|AL,Greene,32.966,-87.838,g;AL,Hale,32.666,-87.557,g;AR,Conway,35.297,-92.735,g;AR,Greene,36.045,-90.511,g;AR,Lee,34.893,-90.483,g;AR,Mississippi,35.514,-90.228,g;AR,Phillips,34.482,-90.712,g;AR,Sebastian,35.310,-94.309,g;CA,Humboldt,40.571,-124.254,g;CA,Humboldt,40.877,-124.087,g;CA,Santa Clara,37.012,-121.588,g;CA,Tehama,40.172,-122.253,g;CT,Fairfield,41.063,-73.623,g;CT,Fairfield,41.296,-73.499,g;CT,Fairfield,41.359,-73.416,g;CT,Hartford,41.682,-72.766,g;CT,Hartford,41.783,-72.598,g;CT,Hartford,41.931,-72.653,g;CT,Litchfield,41.691,-73.003,g;CT,Litchfield,42.007,-73.204,g;CT,Middlesex,41.269,-72.508,g;CT,New Haven,41.220,-73.042,g;FL,Flagler,29.396,-81.195,g;FL,Liberty,30.300,-84.770,g;GA,Bulloch,32.587,-81.809,g;GA,Thomas,30.880,-83.962,g;IA,Adair,41.288,-94.680,g;IA,Allamakee,43.468,-91.531,g;IA,Benton,42.169,-92.048,g;IA,Benton,42.262,-91.868,g;IA,Buchanan,42.616,-91.899,g;IA,Buena Vista,42.647,-95.165,g;IA,Butler,42.885,-92.799,g;IA,Calhoun,42.273,-94.757,g;IA,Calhoun,42.556,-94.689,g;IA,Cedar,41.755,-91.151,g;IA,Chickasaw,43.054,-92.322,g;IA,Chickasaw,43.113,-92.423,g;IA,Chickasaw,43.126,-92.102,g;IA,Clarke,41.019,-93.604,g;IA,Clayton,42.769,-91.131,g;IA,Dallas,41.700,-93.971,g;IA,Decatur,40.676,-93.656,g;IA,Delaware,42.497,-91.459,g;IA,Des Moines,40.824,-91.169,g;IA,Des Moines,40.943,-91.190,g;IA,Dubuque,42.299,-91.023,g;IA,Fayette,43.058,-92.026,g;IA,Fremont,40.617,-95.662,g;IA,Greene,41.878,-94.316,g;IA,Grundy,42.427,-92.613,g;IA,Hamilton,42.478,-93.588,g;IA,Hancock,42.994,-93.947,g;IA,Hardin,42.363,-93.090,g;IA,Humboldt,42.713,-94.208,g;IA,Iowa,41.652,-91.996,g;IA,Johnson,41.737,-91.493,g;IA,Johnson,41.806,-91.491,g;IA,Keokuk,41.373,-91.957,g;IA,Lyon,43.341,-96.312,g;IA,Lyon,43.460,-96.446,g;IA,Mills,41.152,-95.851,g;IA,Monona,42.058,-95.710,g;IA,Monroe,41.021,-92.825,g;IA,Monroe,41.107,-93.052,g;IA,Montgomery,41.045,-95.228,g;IA,Osceola,43.315,-95.803,g;IA,Palo Alto,42.956,-94.698,g;IA,Ringgold,40.680,-94.395,g;IA,Sac,42.261,-94.885,g;IA,Shelby,41.733,-95.481,g;IA,Sioux,42.960,-96.176,g;IA,Sioux,42.990,-96.017,g;IA,Sioux,43.186,-96.288,g;IA,Tama,41.990,-92.356,g;IA,Warren,41.311,-93.732,g;IA,Winneshiek,43.121,-91.866,g;IA,Woodbury,42.250,-95.719,g;IA,Woodbury,42.295,-95.876,g;IL,Bureau,41.278,-89.538,g;IL,Champaign,39.908,-88.229,g;IL,Champaign,39.981,-88.257,g;IL,Champaign,40.093,-88.244,g;IL,Christian,39.519,-89.060,g;IL,Clark,39.385,-87.702,g;IL,Clinton,38.607,-89.660,g;IL,Clinton,38.619,-89.363,g;IL,Cook,42.072,-87.894,g;IL,Edgar,39.633,-87.695,g;IL,Effingham,39.202,-88.526,g;IL,Franklin,37.994,-89.003,g;IL,Fulton,40.404,-90.144,g;IL,Fulton,40.547,-90.038,g;IL,Grundy,41.457,-88.270,g;IL,Henry,41.525,-89.945,g;IL,Jefferson,38.333,-88.923,g;IL,Jersey,39.112,-90.460,g;IL,Jo Daviess,42.321,-90.222,g;IL,Jo Daviess,42.421,-90.446,g;IL,Kane,42.089,-88.361,g;IL,Knox,40.949,-90.324,g;IL,LaSalle,41.122,-88.845,g;IL,Lake,42.154,-87.965,g;IL,Lake,42.171,-87.826,g;IL,Lake,42.345,-87.831,g;IL,Lee,41.585,-89.446,g;IL,Lee,41.600,-89.305,g;IL,Lee,41.643,-89.223,g;IL,Livingston,40.877,-88.594,g;IL,Livingston,40.978,-88.425,g;IL,McHenry,42.351,-88.270,g;IL,Monroe,38.140,-90.131,g;IL,Peoria,40.693,-89.634,g;IL,Peoria,40.785,-89.948,g;IL,Pulaski,37.119,-89.203,g;IL,Randolph,37.924,-89.821,g;IL,Stephenson,42.304,-89.808,g;IL,Wabash,38.419,-87.777,g;IL,Whiteside,41.634,-89.784,g;IL,Will,41.535,-87.888,g;IL,Winnebago,42.438,-89.347,g;IL,Woodford,40.761,-89.026,g;IN,Clay,39.605,-87.166,g;IN,Decatur,39.330,-85.476,g;IN,Jennings,39.014,-85.632,g;IN,Lake,41.414,-87.375,g;IN,Lake,41.547,-87.397,g;IN,Lake,41.589,-87.463,g;IN,Madison,40.095,-85.684,g;IN,Noble,41.375,-85.239,g;IN,Tippecanoe,40.396,-86.916,g;KS,Harvey,38.042,-97.329,g;KS,Nemaha,39.887,-96.098,g;KS,Rawlins,39.916,-100.800,g;KS,Russell,38.892,-99.022,g;KS,Sedgwick,37.707,-97.643,g;KS,Washington,39.615,-97.275,g;KS,Woodson,37.856,-95.600,g;KY,Grant,38.521,-84.572,g;KY,Kenton,39.044,-84.550,g;LA,Ascension,30.201,-91.051,g;LA,Avoyelles,31.165,-92.094,g;LA,De Soto,31.917,-93.492,g;LA,Pointe Coupee,30.943,-91.724,g;LA,St. Charles,29.906,-90.386,g;MA,Bristol,41.639,-70.960,g;MA,Bristol,41.974,-71.310,g;MA,Essex,42.571,-70.877,g;MA,Essex,42.711,-71.181,g;MA,Essex,42.822,-70.909,g;MA,Hampden,42.147,-72.729,g;MA,Hampshire,42.364,-72.695,g;MA,Middlesex,42.207,-71.415,g;MA,Middlesex,42.327,-71.258,g;MA,Middlesex,42.339,-71.559,g;MA,Nantucket,41.276,-70.108,g;MA,Norfolk,42.089,-71.409,g;MA,Norfolk,42.170,-71.033,g;MA,Norfolk,42.177,-71.128,g;MA,Norfolk,42.308,-71.244,g;MA,Suffolk,42.259,-71.156,g;MA,Worcester,42.080,-72.023,g;MA,Worcester,42.155,-71.508,g;MA,Worcester,42.253,-72.010,g;MD,Allegany,39.570,-78.969,g;MD,Allegany,39.603,-78.734,g;MD,Anne Arundel,38.976,-76.507,g;MD,Baltimore (city),39.336,-76.634,g;MD,Baltimore (city),39.353,-76.617,g;MD,Carroll,39.685,-77.049,g;MD,Harford,39.692,-76.416,g;ME,Aroostook,46.676,-68.009,g;ME,Aroostook,46.693,-68.010,g;ME,Aroostook,47.032,-68.598,g;ME,Kennebec,44.316,-69.787,g;ME,Kennebec,44.320,-69.833,g;ME,York,43.472,-70.480,g;MI,Bay,43.873,-84.104,g;MI,Branch,41.858,-85.194,g;MI,Calhoun,42.277,-84.939,g;MI,Charlevoix,45.301,-85.256,g;MI,Clinton,42.928,-84.812,g;MI,Genesee,42.949,-83.842,g;MI,Jackson,42.227,-84.231,g;MI,Kent,43.272,-85.497,g;MI,Leelanau,44.976,-85.704,g;MI,Lenawee,41.888,-84.034,g;MI,Livingston,42.454,-83.950,g;MI,Montcalm,43.185,-84.851,g;MI,Muskegon,43.218,-86.256,g;MI,Otsego,45.028,-84.653,g;MI,Saginaw,43.415,-84.201,g;MI,Sanilac,43.395,-82.676,g;MI,St. Clair,42.695,-82.688,g;MI,St. Clair,42.822,-82.517,g;MI,St. Clair,42.848,-82.494,g;MI,St. Clair,42.903,-82.511,g;MI,Van Buren,42.208,-85.885,g;MI,Wayne,42.066,-83.227,g;MN,Becker,46.991,-95.908,g;MN,Benton,45.713,-94.112,g;MN,Clay,46.655,-96.440,g;MN,Douglas,45.883,-95.407,g;MN,Faribault,43.719,-93.924,g;MN,Faribault,43.759,-94.192,g;MN,Fillmore,43.623,-91.741,g;MN,Fillmore,43.827,-92.149,g;MN,Freeborn,43.795,-93.154,g;MN,Houston,43.778,-91.537,g;MN,Kanabec,45.857,-93.287,g;MN,Kandiyohi,45.107,-95.063,g;MN,Kandiyohi,45.142,-94.782,g;MN,Le Sueur,44.395,-93.739,g;MN,Mille Lacs,45.759,-93.630,g;MN,Morrison,45.802,-94.557,g;MN,Morrison,45.962,-94.350,g;MN,Nobles,43.624,-95.574,g;MN,Nobles,43.745,-96.014,g;MN,Nobles,43.842,-95.463,g;MN,Norman,47.198,-96.652,g;MN,Ramsey,45.028,-92.994,g;MN,Redwood,44.480,-95.338,g;MN,Roseau,48.888,-95.320,g;MN,Sibley,44.626,-94.092,g;MN,Stearns,45.671,-94.803,g;MN,Stearns,45.731,-94.488,g;MN,Stevens,45.558,-96.200,g;MN,Wabasha,44.201,-91.900,g;MN,Wabasha,44.440,-92.280,g;MN,Wilkin,46.283,-96.579,g;MN,Wright,45.069,-93.981,g;MO,Buchanan,39.797,-94.630,g;MO,Cape Girardeau,37.320,-89.539,g;MO,Carroll,39.384,-93.486,g;MO,Greene,37.204,-93.325,g;MO,Harrison,40.552,-93.838,g;MO,Lincoln,38.986,-91.130,g;MO,Lincoln,39.005,-91.076,g;MO,Macon,39.724,-92.465,g;MO,Marion,39.724,-91.388,g;MO,New Madrid,36.617,-89.548,g;MO,Randolph,39.423,-92.417,g;MO,Saline,39.137,-93.305,g;MO,Shelby,39.684,-92.036,g;MO,St. Louis,38.762,-90.384,g;MO,Ste. Genevieve,37.876,-89.968,g;MS,Leflore,33.766,-90.378,g;MS,Tallahatchie,33.830,-90.308,g;MT,Ravalli,46.509,-114.099,g;ND,Barnes,47.178,-98.061,g;ND,Benson,48.335,-99.697,g;ND,Billings,47.103,-103.203,g;ND,Burke,48.888,-102.567,g;ND,Cavalier,48.652,-98.818,g;ND,Emmons,46.025,-100.000,g;ND,Golden Valley,46.736,-103.990,g;ND,Morton,46.517,-100.595,g;ND,Nelson,47.830,-98.430,g;ND,Stark,46.887,-102.324,g;ND,Stutsman,46.886,-99.278,g;ND,Stutsman,47.218,-98.637,g;ND,Ward,48.372,-101.557,g;ND,Williams,48.618,-102.929,g;NE,Antelope,42.033,-97.854,g;NE,Boyd,42.868,-98.698,g;NE,Buffalo,40.976,-99.092,g;NE,Butler,41.060,-97.233,g;NE,Butler,41.243,-97.118,g;NE,Butler,41.394,-96.928,g;NE,Cherry,42.930,-101.093,g;NE,Cheyenne,41.403,-102.964,g;NE,Colfax,41.699,-97.242,g;NE,Custer,41.677,-99.405,g;NE,Dakota,42.377,-96.590,g;NE,Dodge,41.597,-96.721,g;NE,Gage,40.146,-96.681,g;NE,Otoe,40.693,-95.868,g;NE,Pierce,42.366,-97.610,g;NE,Richardson,40.131,-95.842,g;NE,Saunders,41.068,-96.841,g;NE,Saunders,41.393,-96.695,g;NE,Sheridan,42.673,-102.704,g;NE,Sheridan,42.717,-102.444,g;NE,Thayer,40.220,-97.389,g;NH,Rockingham,43.057,-70.789,g;NH,Strafford,43.182,-70.872,g;NH,Strafford,43.288,-70.966,g;NJ,Atlantic,39.523,-74.930,g;NJ,Bergen,40.888,-74.090,g;NJ,Essex,40.768,-74.196,g;NJ,Morris,40.823,-74.423,g;NJ,Union,40.627,-74.411,g;NM,Chaves,33.438,-104.488,g;NY,Allegany,42.057,-78.176,g;NY,Allegany,42.231,-78.036,g;NY,Allegany,42.470,-77.775,g;NY,Chautauqua,42.472,-79.318,g;NY,Chemung,42.167,-76.837,g;NY,Clinton,44.980,-73.451,g;NY,Columbia,42.350,-73.743,g;NY,Cortland,42.607,-76.201,g;NY,Erie,43.033,-78.688,g;NY,Essex,43.838,-73.435,g;NY,Franklin,44.823,-74.522,g;NY,Franklin,44.985,-74.503,g;NY,Genesee,42.871,-78.024,g;NY,Greene,42.337,-73.796,g;NY,Herkimer,43.027,-74.941,g;NY,Herkimer,43.052,-74.867,g;NY,Jefferson,44.064,-75.825,g;NY,Lewis,43.563,-75.438,g;NY,Livingston,42.788,-77.810,g;NY,Monroe,43.085,-77.430,g;NY,Montgomery,42.958,-74.228,g;NY,Nassau,40.618,-73.733,g;NY,Oneida,43.034,-75.383,g;NY,Oneida,43.227,-75.481,g;NY,Onondaga,42.957,-76.436,g;NY,Onondaga,43.036,-76.077,g;NY,Onondaga,43.081,-76.000,g;NY,Onondaga,43.156,-76.345,g;NY,Ontario,42.787,-77.532,g;NY,Ontario,42.895,-77.013,g;NY,Orange,41.365,-74.683,g;NY,Orange,41.521,-74.237,g;NY,Orleans,43.239,-78.397,g;NY,Oswego,43.319,-76.400,g;NY,Otsego,42.670,-74.953,g;NY,Rensselaer,42.726,-73.662,g;NY,Rensselaer,42.886,-73.349,g;NY,Richmond,40.594,-74.082,g;NY,Richmond,40.597,-74.082,g;NY,Saratoga,42.804,-73.682,g;NY,Saratoga,43.020,-74.046,g;NY,Saratoga,43.293,-73.627,g;NY,Schenectady,42.806,-73.915,g;NY,Schuyler,42.375,-76.879,g;NY,Seneca,42.905,-76.877,g;NY,St. Lawrence,44.608,-75.148,g;NY,St. Lawrence,44.608,-75.180,g;NY,St. Lawrence,44.656,-74.970,g;NY,St. Lawrence,44.678,-75.478,g;NY,St. Lawrence,44.835,-75.129,g;NY,Steuben,42.086,-77.667,g;NY,Steuben,42.373,-77.660,g;NY,Ulster,41.623,-73.990,g;NY,Ulster,41.938,-73.995,g;NY,Westchester,40.960,-73.861,g;NY,Westchester,40.996,-73.681,g;NY,Wyoming,42.659,-78.088,g;NY,Wyoming,42.694,-78.454,g;OH,Belmont,40.093,-80.746,g;OH,Belmont,40.116,-81.024,g;OH,Brown,38.941,-83.830,g;OH,Columbiana,40.849,-80.558,g;OH,Cuyahoga,41.373,-81.891,g;OH,Cuyahoga,41.378,-81.858,g;OH,Cuyahoga,41.419,-81.800,g;OH,Cuyahoga,41.430,-81.643,g;OH,Cuyahoga,41.471,-81.712,g;OH,Darke,40.124,-84.607,g;OH,Fairfield,39.690,-82.603,g;OH,Hardin,40.646,-83.589,g;OH,Henry,41.239,-84.146,g;OH,Highland,39.212,-83.611,g;OH,Huron,41.260,-82.580,g;OH,Lorain,41.298,-82.070,g;OH,Lorain,41.393,-82.133,g;OH,Mahoning,41.100,-80.701,g;OH,Marion,40.575,-83.127,g;OH,Mercer,40.361,-84.631,g;OH,Mercer,40.454,-84.654,g;OH,Paulding,41.188,-84.460,g;OH,Putnam,40.926,-84.340,g;OH,Putnam,41.091,-83.972,g;OH,Sandusky,41.306,-82.981,g;OH,Sandusky,41.313,-83.267,g;OH,Sandusky,41.324,-83.197,g;OH,Seneca,41.121,-83.150,g;OH,Trumbull,41.227,-80.804,g;OH,Tuscarawas,40.420,-81.350,g;OH,Van Wert,40.795,-84.751,g;OH,Washington,39.273,-81.689,g;OH,Wayne,40.779,-81.933,g;OH,Wyandot,40.817,-83.417,g;OH,Wyandot,40.964,-83.378,g;OK,Carter,34.149,-97.136,g;OK,Grant,36.855,-97.598,g;OR,Marion,44.874,-122.873,g;PA,Armstrong,40.680,-79.679,g;PA,Armstrong,40.835,-79.524,g;PA,Armstrong,40.993,-79.625,g;PA,Beaver,40.766,-80.350,g;PA,Berks,40.316,-75.939,g;PA,Blair,40.509,-78.389,g;PA,Bucks,40.312,-75.124,g;PA,Butler,40.831,-79.818,g;PA,Cambria,40.342,-78.946,g;PA,Cambria,40.413,-78.756,g;PA,Cambria,40.483,-78.545,g;PA,Cambria,40.487,-78.830,g;PA,Cambria,40.628,-78.635,g;PA,Cambria,40.640,-78.756,g;PA,Chester,39.826,-75.820,g;PA,Clearfield,40.807,-78.398,g;PA,Clinton,41.145,-77.467,g;PA,Columbia,41.060,-76.268,g;PA,Greene,39.944,-79.963,g;PA,Lackawanna,41.386,-75.663,g;PA,Lawrence,41.016,-80.368,g;PA,Lebanon,40.339,-76.413,g;PA,Luzerne,41.142,-76.133,g;PA,Luzerne,41.169,-76.042,g;PA,Luzerne,41.177,-76.041,g;PA,Luzerne,41.197,-75.995,g;PA,Luzerne,41.220,-75.921,g;PA,Luzerne,41.231,-75.971,g;PA,Mercer,41.265,-80.508,g;PA,Northumberland,40.788,-76.465,g;PA,Westmoreland,40.587,-79.696,g;SC,Aiken,33.566,-81.771,g;SC,Dillon,34.401,-79.351,g;SD,Brookings,44.234,-96.466,g;SD,Brown,45.486,-98.476,g;SD,Codington,44.891,-97.084,g;SD,Douglas,43.370,-98.112,g;SD,Gregory,43.082,-98.942,g;SD,Hamlin,44.601,-97.471,g;SD,Hanson,43.649,-97.786,g;TN,Franklin,35.175,-85.941,g;TN,Lawrence,35.031,-87.415,g;TN,Monroe,35.487,-84.457,g;TX,Brazoria,29.150,-95.802,g;TX,Carson,35.221,-101.116,g;TX,Donley,34.919,-100.884,g;TX,Falls,31.123,-97.117,g;TX,Orange,30.130,-93.754,g;TX,Refugio,28.451,-96.876,g;TX,Waller,30.033,-95.945,g;TX,Williamson,30.580,-97.404,g;VA,Caroline,38.089,-77.502,g;VA,Goochland,37.587,-77.630,g;VT,Chittenden,44.397,-72.991,g;VT,Franklin,44.923,-73.117,g;VT,Franklin,44.982,-72.919,g;VT,Orleans,44.928,-72.220,g;VT,Rutland,43.804,-73.077,g;VT,Windsor,43.315,-72.500,g;WA,Yakima,46.376,-120.740,g;WI,Brown,44.500,-87.822,g;WI,Buffalo,44.134,-91.716,g;WI,Chippewa,44.956,-90.927,g;WI,Clark,44.568,-90.587,g;WI,Clark,44.764,-90.588,g;WI,Dodge,43.443,-88.859,g;WI,Door,44.730,-87.662,g;WI,Fond du Lac,43.852,-88.629,g;WI,Fond du Lac,43.911,-88.204,g;WI,Forest,45.658,-88.888,g;WI,Grant,42.754,-90.963,g;WI,Iron,46.443,-90.182,g;WI,Jackson,44.438,-90.902,g;WI,Jefferson,42.885,-88.595,g;WI,Juneau,43.703,-89.937,g;WI,Kewaunee,44.660,-87.714,g;WI,La Crosse,43.896,-90.989,g;WI,Oneida,45.509,-89.071,g;WI,Polk,45.389,-92.306,g;WI,Price,45.539,-90.116,g;WI,Richland,43.339,-90.220,g;WI,Rusk,45.475,-91.272,g;WI,Rusk,45.589,-90.712,g;WI,Shawano,44.773,-88.843,g;WI,Sheboygan,43.558,-87.985,g;WI,Washington,43.352,-88.066,g;WI,Waukesha,43.088,-88.269,g;WV,Lewis,39.118,-80.626,g;WV,Mineral,39.440,-78.996,g
+Saint Marys Central Elementary School|MA,Worcester,42.251,-71.798,s
+Saint Marys Central High School|ND,Burleigh,46.816,-100.788,s
+Saint Marys Chamber of Commerce|KS,Pottawatomie,39.195,-96.073,
+Saint Marys Chapel|IL,McHenry,42.362,-88.238,c;IN,Perry,37.966,-86.767,c;NY,Oswego,43.441,-76.572,c;PA,York,40.022,-76.528,c;WI,Milwaukee,43.058,-87.955,c
+Saint Marys Childrens Garden|NV,Washoe,39.531,-119.823,s
+Saint Marys Chinese Mission|CA,San Francisco,37.794,-122.408,c
+Saint Marys Christian Methodist Episcopal Church|LA,Morehouse,32.774,-91.926,c
+Saint Marys Church|AL,Baldwin,30.665,-87.894,c;AL,Baldwin,30.836,-87.878,c;AL,Bullock,32.277,-85.896,cx;AL,Dallas,32.278,-87.266,c;AL,Houston,31.042,-85.360,c;AL,Houston,31.099,-85.467,cx;AL,Sumter,32.955,-88.298,c;AL,Wilcox,32.192,-87.463,c;AR,Desha,33.854,-91.212,c;AR,Franklin,35.453,-93.759,c;AR,Jefferson,34.325,-91.943,c;AR,Mississippi,35.514,-90.227,c;AR,Mississippi,35.945,-89.735,c;AR,Phillips,34.481,-90.711,c;AR,Phillips,34.493,-90.694,c;AR,Sebastian,35.323,-94.310,c;AR,White,35.333,-92.107,c;CA,Kern,35.772,-119.235,c;CO,El Paso,39.113,-104.292,c;CT,Fairfield,41.050,-73.525,c;CT,Fairfield,41.115,-73.415,c;CT,Fairfield,41.373,-73.420,c;CT,Hartford,41.700,-72.733,c;CT,Hartford,41.761,-72.891,c;CT,Hartford,41.930,-72.630,c;CT,Middlesex,41.573,-72.636,c;CT,New Haven,41.100,-73.049,c;CT,New Haven,41.324,-73.091,c;CT,New Haven,41.500,-73.048,c;CT,New London,41.338,-71.906,c;CT,New London,41.342,-72.013,c;CT,New London,41.611,-71.975,c;CT,Windham,41.713,-72.210,c;CT,Windham,41.924,-71.911,c;DE,Sussex,38.744,-75.602,c;FL,Alachua,29.849,-82.504,c;FL,Baker,30.281,-82.139,c;FL,Gadsden,30.516,-84.699,c;FL,Gadsden,30.667,-84.314,c;FL,Hillsborough,27.936,-82.087,c;FL,Jackson,30.895,-85.406,c;FL,Manatee,27.490,-82.563,c;FL,Manatee,27.586,-82.433,c;FL,Washington,30.762,-85.798,c;GA,Baldwin,33.160,-83.367,c;GA,Bibb,32.934,-83.706,cx;GA,Bulloch,32.366,-81.655,c;GA,Bulloch,32.586,-81.808,c;GA,Burke,33.018,-81.614,c;GA,Candler,32.430,-82.128,cx;GA,Clarke,34.001,-83.352,c;GA,Decatur,30.790,-84.388,c;GA,Early,31.295,-84.778,c;GA,Effingham,32.285,-81.254,c;GA,Lowndes,30.910,-83.070,c;GA,Miller,31.195,-84.646,c;GA,Montgomery,32.154,-82.525,c;GA,Randolph,31.644,-84.835,cx;GA,Richmond,33.472,-82.028,c;GA,Seminole,30.917,-84.937,c;GA,Sumter,32.068,-84.231,c;GA,Thomas,30.880,-83.962,c;GA,Treutlen,32.469,-82.544,c;IA,Adair,41.288,-94.680,c;IA,Allamakee,43.332,-91.424,c;IA,Allamakee,43.370,-91.525,c;IA,Allamakee,43.471,-91.508,c;IA,Benton,42.150,-92.023,c;IA,Black Hawk,42.517,-92.334,c;IA,Boone,42.181,-93.855,c;IA,Bremer,42.724,-92.468,c;IA,Buena Vista,42.641,-95.197,c;IA,Butler,42.894,-92.806,c;IA,Chickasaw,43.127,-92.100,c;IA,Clayton,43.018,-91.183,c;IA,Clinton,41.963,-90.330,c;IA,Des Moines,40.977,-91.055,c;IA,Fayette,43.059,-92.039,c;IA,Greene,41.878,-94.316,c;IA,Grundy,42.424,-92.593,c;IA,Johnson,41.488,-91.429,c;IA,Johnson,41.663,-91.531,c;IA,Johnson,41.721,-91.793,c;IA,Johnson,41.737,-91.493,c;IA,Keokuk,41.329,-92.201,c;IA,Keokuk,41.365,-91.955,c;IA,Lee,40.576,-91.601,c;IA,Mahaska,41.295,-92.642,c;IA,Monroe,41.026,-92.817,c;IA,Muscatine,41.418,-91.057,c;IA,Scott,41.525,-90.594,c;IA,Sioux,42.988,-96.015,c;IA,Warren,41.248,-93.367,c;IL,Clinton,38.602,-89.685,c;IL,Cook,41.729,-87.789,c;IL,DuPage,41.887,-88.200,c;IL,Grundy,41.457,-88.265,c;IL,Henry,41.529,-89.960,c;IL,Jersey,39.112,-90.473,c;IL,LaSalle,41.237,-88.741,c;IL,Lake,42.295,-88.068,c;IL,Lee,41.599,-89.304,cx;IL,Marshall,41.049,-89.053,c;IL,Peoria,40.788,-89.750,c;IL,Randolph,37.976,-89.881,c;IL,Rock Island,41.508,-90.569,c;IL,Sangamon,39.593,-89.580,c;IL,Shelby,39.551,-88.810,c;IL,Vermilion,40.046,-87.638,c;IL,Whiteside,41.632,-89.784,c;IL,Winnebago,42.272,-89.098,c;IN,Adams,40.586,-84.825,c;IN,Daviess,38.708,-86.943,c;IN,Jay,40.373,-85.203,c;IN,Lake,41.416,-87.361,c;IN,Lake,41.535,-87.336,c;IN,Parke,39.607,-87.163,c;KY,Butler,37.290,-86.499,c;KY,Hopkins,37.331,-87.499,c;KY,Kenton,38.815,-84.456,c;LA,Bienville,32.298,-93.281,c;LA,Bossier,32.907,-93.740,c;LA,Cameron,30.011,-93.243,c;LA,De Soto,31.917,-93.491,c;LA,Lafourche,29.734,-90.628,c;LA,Natchitoches,31.510,-92.752,c;LA,Natchitoches,31.562,-93.013,c;LA,Natchitoches,31.621,-92.944,c;LA,Natchitoches,31.628,-92.955,cx;LA,Natchitoches,31.752,-93.060,c;LA,Pointe Coupee,30.941,-91.722,c;LA,Red River,32.089,-93.271,c;LA,Webster,32.453,-93.438,c;LA,West Baton Rouge,30.344,-91.247,c;MA,Barnstable,41.703,-70.309,c;MA,Berkshire,42.458,-73.238,c;MA,Bristol,41.949,-71.212,c;MA,Essex,42.721,-71.002,c;MA,Hampden,42.159,-72.468,c;MA,Middlesex,42.201,-71.431,c;MA,Middlesex,42.342,-71.561,c;MA,Middlesex,42.454,-71.132,c;MA,Norfolk,42.060,-71.249,c;MA,Norfolk,42.232,-71.331,c;MA,Worcester,42.145,-71.517,c;MA,Worcester,42.213,-72.101,c;MA,Worcester,42.235,-71.706,c;MA,Worcester,42.354,-71.872,c;MD,Baltimore,39.313,-76.721,c;MD,Charles,38.434,-76.910,c;MD,Charles,38.598,-77.168,c;MD,Frederick,39.348,-77.616,c;MD,Harford,39.488,-76.318,c;MD,Harford,39.691,-76.415,c;MD,Montgomery,39.080,-77.077,c;MD,Montgomery,39.081,-77.144,c;MD,Prince George's,38.705,-76.967,c;MD,Prince George's,38.760,-76.758,c;MD,Somerset,38.217,-75.590,c;MD,St. Mary's,38.101,-76.366,c;MD,St. Mary's,38.200,-76.496,c;MD,St. Mary's,38.474,-76.767,c;MD,Wicomico,38.311,-75.864,c;ME,Aroostook,47.032,-68.596,c;ME,York,43.496,-70.459,c;MI,Bay,43.868,-84.074,c;MI,Berrien,42.195,-86.398,c;MI,Cheboygan,45.509,-84.717,c;MI,Huron,43.955,-82.956,c;MI,Ionia,43.038,-85.253,c;MI,Lapeer,43.199,-83.116,c;MI,Newaygo,43.468,-85.664,c;MI,Oakland,42.591,-83.441,c;MI,Oakland,42.597,-83.579,c;MI,Oakland,42.744,-83.284,c;MI,Ottawa,43.045,-85.844,c;MN,Freeborn,43.805,-93.170,c;MN,St. Louis,47.852,-92.679,c;MN,Wright,45.013,-93.852,c;MO,Franklin,38.422,-90.888,c;MS,Adams,31.610,-91.277,c;MS,Amite,31.014,-90.880,c;MS,Bolivar,33.860,-90.693,cx;MS,Clarke,32.177,-88.811,c;MS,Coahoma,34.033,-90.555,c;MS,Copiah,31.955,-90.323,c;MS,DeSoto,34.867,-90.028,c;MS,Holmes,32.977,-89.926,c;MS,Jefferson Davis,31.750,-89.955,c;MS,Leflore,33.766,-90.378,cx;MS,Marion,31.367,-89.745,c;MS,Panola,34.329,-89.939,c;MS,Rankin,32.355,-90.040,c;MS,Sunflower,33.857,-90.614,cx;MS,Tallahatchie,34.073,-90.381,c;MS,Union,34.489,-89.045,c;MS,Washington,33.336,-90.880,c;MS,Washington,33.347,-90.910,c;MT,Ravalli,46.509,-114.098,c;NC,Ashe,36.378,-81.493,c;NC,Cleveland,35.278,-81.526,c;NC,Craven,35.253,-77.285,c;NC,Lenoir,35.274,-77.590,c;NC,Nash,35.808,-78.131,c;NC,Orange,36.118,-79.000,c;NC,Pender,34.547,-77.917,c;NC,Pender,34.551,-78.128,c;NC,Scotland,34.814,-79.551,c;NC,Vance,36.222,-78.404,c;NC,Wake,35.683,-78.787,c;NC,Washington,35.851,-76.422,c;NC,Wayne,35.197,-78.071,c;NC,Wilson,35.627,-78.095,c;ND,Barnes,47.178,-98.061,c;ND,Grant,46.160,-101.708,c;ND,Stark,46.860,-102.991,c;ND,Stark,46.860,-102.992,c;NE,Cedar,42.426,-97.091,c;NE,Cherry,42.928,-101.103,c;NE,Colfax,41.447,-97.063,c;NE,Colfax,41.669,-96.956,c;NE,Colfax,41.707,-97.240,c;NE,Dakota,41.323,-97.514,c;NE,Douglas,41.205,-95.966,c;NE,Gage,40.050,-96.803,c;NE,Lincoln,40.838,-101.165,c;NE,Logan,42.323,-103.306,c;NE,Platte,41.643,-97.460,c;NE,Richardson,40.160,-95.497,c;NE,Saunders,41.040,-96.372,c;NE,Sheridan,42.856,-102.534,c;NH,Merrimack,43.225,-71.717,c;NH,Strafford,43.199,-70.878,c;NH,Strafford,43.300,-70.975,c;NJ,Atlantic,39.472,-74.921,c;NJ,Camden,39.886,-74.963,c;NJ,Camden,39.907,-74.965,c;NJ,Cumberland,39.468,-75.128,c;NJ,Gloucester,39.574,-75.047,c;NJ,Middlesex,40.347,-74.535,c;NJ,Monmouth,40.290,-74.177,cx;NJ,Monmouth,40.301,-74.175,c;NM,San Juan,36.714,-107.993,c;NY,Broome,42.086,-75.818,c;NY,Erie,42.588,-78.792,c;NY,Essex,43.800,-73.942,c;NY,Franklin,44.740,-74.291,c;NY,Greene,42.140,-73.922,c;NY,Greene,42.204,-74.200,c;NY,Greene,42.363,-74.078,c;NY,Oneida,43.441,-75.747,c;NY,Rensselaer,42.667,-73.504,c;NY,Steuben,42.083,-77.660,c;NY,Sullivan,41.759,-74.895,c;NY,Sullivan,41.844,-75.008,c;NY,Tioga,42.277,-76.357,c;NY,Westchester,41.173,-73.633,c;OH,Carroll,40.635,-81.242,c;OH,Clermont,38.963,-84.067,c;OH,Lawrence,38.612,-82.683,c;OK,Tulsa,36.093,-95.974,c;PA,Armstrong,40.972,-79.539,c;PA,Blair,40.470,-78.216,c;PA,Clearfield,40.805,-78.401,c;PA,Dauphin,40.225,-76.827,c;PA,Fayette,39.864,-79.874,c;PA,Franklin,40.214,-77.706,c;PA,Huntingdon,40.206,-77.878,cx;PA,Jefferson,41.156,-79.083,c;PA,Lackawanna,41.468,-75.619,c;PA,McKean,41.903,-78.339,c;PA,Monroe,41.120,-75.359,c;PA,Montgomery,40.270,-75.466,c;PA,Somerset,40.141,-79.044,c;PA,Washington,40.051,-79.932,c;PA,Washington,40.203,-79.931,c;PA,Wayne,41.396,-75.305,c;PA,Westmoreland,40.159,-79.880,c;PA,Westmoreland,40.230,-79.465,c;PA,Westmoreland,40.309,-79.364,c;PA,Westmoreland,40.353,-79.494,c;PA,Westmoreland,40.353,-79.517,c;PA,York,39.903,-76.968,c;RI,Bristol,41.670,-71.277,c;RI,Kent,41.694,-71.521,c;RI,Newport,41.484,-71.313,c;RI,Newport,41.547,-71.261,c;RI,Providence,41.790,-71.463,c;RI,Washington,41.456,-71.664,c;SC,Aiken,33.558,-81.720,c;SC,Anderson,34.488,-82.638,c;SC,Barnwell,33.122,-81.593,c;SC,Charleston,32.691,-80.230,c;SC,Charleston,32.810,-80.120,c;SC,Clarendon,33.743,-80.150,c;SC,Colleton,32.719,-80.656,c;SC,Edgefield,33.790,-81.930,c;SC,Fairfield,34.517,-81.187,cx;SC,Georgetown,33.358,-79.647,c;SC,Georgetown,33.524,-79.266,c;SC,Horry,33.734,-78.938,c;SC,Jasper,32.535,-81.156,c;SC,Marion,34.098,-79.368,c;SC,McCormick,34.024,-82.433,c;SC,Newberry,34.214,-81.657,c;SC,Williamsburg,33.547,-79.766,c;SC,Williamsburg,33.727,-79.900,c;SC,Williamsburg,33.757,-79.576,c;SD,Dewey,45.334,-100.691,c;SD,Haakon,44.459,-101.677,c;SD,Oglala Lakota,43.314,-102.569,c;SD,Roberts,45.548,-97.061,c;SD,Todd,43.274,-100.980,c;SD,Union,42.851,-96.786,c;TN,Davidson,36.164,-86.780,c;TN,Hardin,35.385,-88.211,c;TN,Monroe,35.487,-84.456,c;TN,Shelby,35.186,-89.975,c;TN,Smith,36.154,-85.829,c;TN,Warren,35.570,-85.681,c;TX,Bastrop,29.906,-97.346,c;TX,Bastrop,30.066,-97.624,c;TX,Burleson,30.534,-96.701,c;TX,Dallam,36.272,-102.878,c;TX,Galveston,29.387,-94.905,c;TX,Lavaca,29.448,-96.997,c;TX,Robertson,30.878,-96.597,c;TX,Tarrant,32.782,-97.345,c;TX,Walker,30.800,-95.397,c;TX,Wilson,29.236,-97.974,c;VA,Caroline,38.098,-77.395,c;VA,Chesapeake (city),36.779,-76.412,c;VA,Fairfax,38.803,-77.326,c;VA,Goochland,37.587,-77.629,c;VA,Henrico,37.602,-77.586,c;VA,Nelson,37.705,-78.874,c;VA,Northampton,37.514,-75.932,c;VA,Northumberland,37.815,-76.279,c;VA,Orange,38.223,-78.296,c;VA,Prince William,38.663,-77.405,c;VA,Shenandoah,38.746,-78.685,c;VA,Suffolk (city),36.571,-76.670,c;VA,Surry,37.037,-76.953,c;VT,Addison,44.011,-73.175,c;VT,Washington,44.146,-72.656,c;WA,King,47.597,-122.306,c;WI,Brown,44.302,-87.888,c;WI,Dodge,43.378,-88.521,c;WI,Door,44.748,-87.471,c;WI,Fond du Lac,43.774,-88.738,c;WI,Fond du Lac,43.851,-88.628,c;WI,Jefferson,43.019,-88.579,c;WI,Lafayette,42.652,-90.250,c;WI,Manitowoc,44.095,-87.862,c;WI,Outagamie,44.474,-88.448,c;WI,Pierce,44.724,-92.358,cx;WI,Polk,45.389,-92.305,c;WI,Portage,44.521,-89.427,c;WI,Portage,44.614,-89.511,c;WI,Rusk,45.556,-90.720,c;WI,Taylor,45.046,-90.517,c;WI,Washington,43.278,-88.241,c;WI,Waukesha,43.023,-88.463,c;WV,Hardy,39.090,-79.028,c;WV,Lewis,39.124,-80.621,c;WV,Webster,38.367,-80.598,c;WY,Laramie,41.136,-104.816,c
+Saint Marys Church Cemetery|IA,Scott,41.525,-90.596,g;NY,Oneida,43.441,-75.747,g;SD,Dewey,45.333,-100.692,g
+Saint Marys Church Grade School|IL,Vermilion,40.045,-87.638,s
+Saint Marys Church of Branford|CT,New Haven,41.282,-72.815,c
+Saint Marys Church of God Prophecy|GA,Camden,30.759,-81.576,c
+Saint Marys Church of God in Christ|IL,Cook,41.806,-87.620,c
+Saint Marys Church of Mercy|PA,Allegheny,40.440,-80.006,c
+Saint Marys Church of Springfield|MA,Hampden,42.145,-72.553,c
+Saint Marys Church of the Annunciation Catholic Church|MA,Middlesex,42.368,-71.100,c
+Saint Marys Church of the Assumption|MA,Norfolk,42.335,-71.119,c;TX,Fayette,29.670,-97.067,c
+Saint Marys Church of the Immaculate Conception|OH,Noble,39.724,-81.415,c;OH,Wayne,40.805,-81.934,c;RI,Providence,41.873,-71.397,c
+Saint Marys Church of the Maternity Cemetery|PA,Luzerne,41.308,-75.862,g
+Saint Marys Church of the Maternity Cemetery Old|PA,Luzerne,41.224,-75.874,g
+Saint Marys Church of the Nazarene|WV,Pleasants,39.388,-81.208,c
+Saint Marys Church of the Visitation|CT,Middlesex,41.276,-72.531,c
+Saint Marys City Hall|GA,Camden,30.726,-81.547,;KS,Pottawatomie,39.193,-96.074,
+Saint Marys City Historic Park|MD,St. Mary's,38.174,-76.431,p
+Saint Marys College|KY,Marion,37.570,-85.345,s;MD,Howard,39.250,-76.766,s;MD,St. Mary's,38.188,-76.427,s;MI,Oakland,42.594,-83.357,s;MO,St. Charles,38.812,-90.698,s;NC,Wake,35.783,-78.653,s
+Saint Marys College Historical Marker|KY,Marion,37.579,-85.347,p
+Saint Marys College of the Pacific|CA,Solano,38.052,-122.154,sx
+Saint Marys Community Center|TX,Bastrop,30.061,-97.606,
+Saint Marys Congregational Church|LA,Vermilion,29.971,-92.134,cx
+Saint Marys Convent|CA,Kern,35.145,-119.456,c;CT,New Haven,41.554,-73.035,c;IL,Rock Island,41.516,-90.432,c;LA,Caddo,32.515,-93.750,c;MD,Anne Arundel,38.975,-76.489,c;NE,Cuming,41.842,-96.706,c;NJ,Bergen,40.831,-74.104,c;NY,Orange,41.373,-74.690,cx;NY,Ulster,41.820,-74.237,c;WI,Milwaukee,43.068,-87.958,c;WI,Outagamie,44.259,-88.414,c;WI,Rusk,45.455,-91.112,c;WV,Cabell,38.433,-82.401,c
+Saint Marys Correctional Center|WV,Pleasants,39.431,-81.171,
+Saint Marys County Courthouse|MD,St. Mary's,38.289,-76.636,
+Saint Marys County Government Center|MD,St. Mary's,38.304,-76.631,
+Saint Marys County Technical Center|MD,St. Mary's,38.272,-76.611,s
+Saint Marys Covent|IL,Fulton,40.560,-90.030,c
+Saint Marys Crompton Rectory Cemetery|RI,Kent,41.687,-71.519,g
+Saint Marys Dam|AZ,Apache,33.993,-109.322,d
+Saint Marys Diocesan High School|MO,Jackson,39.097,-94.416,s
+Saint Marys Early Childhood Center School|NJ,Middlesex,40.510,-74.266,s
+Saint Marys Education Center|SC,York,34.917,-81.040,s
+Saint Marys Elementary School|AZ,Maricopa,33.451,-112.070,s;GA,Muscogee,32.443,-84.920,s;IL,Clinton,38.603,-89.685,s;IL,Lee,41.837,-89.482,s;IL,Whiteside,41.791,-89.698,s;IN,Harrison,38.238,-85.982,s;LA,Natchitoches,31.770,-93.077,s;MO,Jasper,37.064,-94.519,s;NE,Holt,42.460,-98.649,s;NE,Wayne,42.236,-97.012,s;OH,Tuscarawas,40.395,-81.336,s;WV,Pleasants,39.390,-81.203,s
+Saint Marys Episcopal Cathedral|TN,Shelby,35.147,-90.036,c
+Saint Marys Episcopal Cemetery|MD,Worcester,38.075,-75.566,g;PA,Armstrong,40.972,-79.540,g
+Saint Marys Episcopal Chapel Cemetery|MD,Prince George's,38.585,-76.724,g
+Saint Marys Episcopal Church|AL,Jefferson,33.499,-86.797,c;AL,Walker,33.833,-87.272,c;AR,Garland,34.508,-93.050,c;AR,Union,33.217,-92.659,c;AZ,Maricopa,33.532,-112.143,c;CA,Fresno,36.736,-119.679,c;CA,Los Angeles,34.028,-118.400,c;CA,Los Angeles,34.054,-118.299,c;CA,Napa,38.295,-122.295,c;CA,Orange,33.542,-117.781,c;CA,Sacramento,38.453,-121.363,c;CA,San Joaquin,37.812,-121.199,c;CT,Hartford,41.770,-72.521,c;CT,Hartford,41.986,-72.535,c;DC,District of Columbia,38.899,-77.051,c;FL,Duval,30.347,-81.656,c;FL,Lee,26.329,-81.792,c;FL,Madison,30.470,-83.414,c;FL,Marion,29.055,-82.055,c;FL,Martin,27.198,-80.242,c;FL,Putnam,29.648,-81.639,c;FL,Volusia,29.207,-81.021,c;GA,Richmond,33.466,-81.978,c;LA,St. Bernard,29.948,-89.962,c;LA,St. Mary,29.794,-91.502,c;LA,West Feliciana,30.966,-91.470,c;MD,Baltimore (city),39.335,-76.634,c;MD,Prince George's,38.585,-76.724,c;MO,Jackson,39.098,-94.575,c;MS,Hinds,32.351,-90.457,c;MS,Warren,32.353,-90.873,c;MT,Phillips,48.356,-107.866,c;NE,Otoe,40.676,-95.857,c;NE,Washington,41.542,-96.136,c;NH,Merrimack,43.282,-71.600,c;NM,Bernalillo,35.131,-106.587,c;NY,Suffolk,41.072,-72.332,c;NY,Westchester,41.156,-73.772,c;NY,Westchester,41.322,-73.854,c;OH,Cuyahoga,41.472,-81.617,c;OH,Highland,39.205,-83.610,c;OH,Warren,39.530,-84.089,c;OK,Oklahoma,35.654,-97.477,c;PA,Berks,40.349,-75.935,c;RI,Providence,41.817,-71.381,c;TN,Dyer,36.034,-89.391,c;TX,Bowie,33.445,-94.080,c;TX,Harris,29.997,-95.614,c;TX,Hill,32.012,-97.123,c;TX,Howard,32.248,-101.469,c;UT,Utah,40.237,-111.660,c;VA,Arlington,38.904,-77.128,c;VA,Clarke,39.153,-77.981,c;VA,Tazewell,37.251,-81.273,c;VA,Westmoreland,38.252,-76.964,c;WA,Pierce,47.160,-122.520,c;WI,Monroe,43.977,-90.507,c;WI,Taylor,45.136,-90.349,cx
+Saint Marys Episcopal Church Cemetery|PA,Chester,40.166,-75.780,g
+Saint Marys Episcopal Churchyard|NJ,Burlington,40.077,-74.862,g
+Saint Marys Episcopal School Library|TN,Shelby,35.129,-89.908,
+Saint Marys Falls|CO,El Paso,38.771,-104.918,f;MI,Chippewa,46.508,-84.363,f;NY,Otsego,42.512,-75.292,f
+Saint Marys Family Walk-In Center|NV,Washoe,39.466,-119.783,h
+Saint Marys Farm|WA,Okanogan,48.367,-119.482,
+Saint Marys Fire Department|IA,Warren,41.308,-93.731,;KS,Pottawatomie,39.191,-96.069,;OH,Auglaize,40.546,-84.392,
+Saint Marys First Baptist Church|WV,Pleasants,39.390,-81.202,c
+Saint Marys Fish Farm|OH,Auglaize,40.527,-84.417,
+Saint Marys Free Will Baptist Church|NC,Craven,35.107,-77.039,c
+Saint Marys Friary|IL,Woodford,40.793,-89.367,c;OH,Mahoning,40.914,-80.686,c
+Saint Marys Girls Camp|CA,Santa Cruz,37.102,-121.984,
+Saint Marys Glacier Lodge|CO,Clear Creek,39.830,-105.637,
+Saint Marys Golf Club|WV,Pleasants,39.427,-81.175,
+Saint Marys Grade School|KS,Pottawatomie,39.187,-96.061,s;WI,Outagamie,44.530,-88.729,s
+Saint Marys Grand Holy Tabernacle Church|MO,Jackson,39.087,-94.520,c
+Saint Marys Graveyard|MD,Washington,39.644,-77.725,g
+Saint Marys Greek Catholic Church|IL,Madison,38.691,-90.154,c;NY,Steuben,42.144,-77.064,c;OH,Summit,41.070,-81.490,c;WI,Milwaukee,43.019,-87.928,c
+Saint Marys Greek Orthodox Church|AR,Garland,34.495,-93.057,c;MN,Hennepin,44.940,-93.303,c;RI,Providence,41.975,-71.463,c;WI,Rock,42.508,-89.031,c
+Saint Marys Grove Cemetery|NC,Johnston,35.502,-78.538,g
+Saint Marys Grove Church|NC,Johnston,35.495,-78.540,c
+Saint Marys Hall|MA,Middlesex,42.337,-71.170,;MN,Winona,44.046,-91.695,;OH,Hancock,41.039,-83.660,;OH,Montgomery,39.740,-84.177,;TX,Bexar,29.528,-98.424,;WI,Douglas,46.725,-92.092,;WI,Milwaukee,42.914,-87.866,
+Saint Marys Health Center Heliport|MO,Callaway,38.592,-92.167,a
+Saint Marys Heliport|CT,New Haven,41.552,-73.036,a;IL,Macon,39.827,-88.931,a;MO,St. Louis,38.631,-90.311,a;NY,Niagara,43.154,-79.030,a
+Saint Marys Helistop|AZ,Pima,32.226,-111.000,a
+Saint Marys Help of Christians Cemetery|PA,Luzerne,41.339,-75.784,g;WI,Jefferson,43.019,-88.580,g
+Saint Marys Help of Christians School|SC,Aiken,33.560,-81.716,s
+Saint Marys High School|CT,New Haven,41.313,-72.919,s;MA,Worcester,42.143,-71.516,s;MI,Macomb,42.601,-82.879,s;MS,Hinds,32.311,-90.225,s;NE,Holt,42.460,-98.649,s;NJ,Bergen,40.830,-74.105,s;NJ,Passaic,40.921,-74.188,s;NY,Erie,42.906,-78.679,s;TX,Orange,30.113,-93.744,s;WV,Pleasants,39.424,-81.179,s
+Saint Marys Hill|NV,Mineral,38.269,-118.892,m;WY,Carbon,41.795,-106.841,m
+Saint Marys Hill Hospital|WI,Milwaukee,43.016,-87.954,hx
+Saint Marys Hills Plaza Shopping Center|GA,Muscogee,32.453,-84.941,
+Saint Marys Historic District|GA,Camden,30.722,-81.550,p
+Saint Marys Historical Society Indian Pay Station and Museum|KS,Pottawatomie,39.192,-96.062,
+Saint Marys Holiness Church|SC,Berkeley,33.408,-79.983,c;SC,Williamsburg,33.660,-79.834,c
+Saint Marys Holy Church|DE,Sussex,38.713,-75.392,c
+Saint Marys Home|IA,Dubuque,42.516,-90.708,h;RI,Providence,41.850,-71.465,c
+Saint Marys Home for the Aged|IL,Clinton,38.615,-89.364,;NJ,Camden,39.886,-74.964,;PA,Erie,42.117,-80.059,;WI,Manitowoc,44.080,-87.673,
+Saint Marys Hospital|CT,New Haven,41.553,-73.037,h;FL,Palm Beach,26.626,-80.069,h;IL,Alexander,37.004,-89.179,h;IL,LaSalle,41.347,-89.092,h;KS,Lyon,38.416,-96.185,h;KS,Riley,39.183,-96.573,h;MN,Hennepin,44.967,-93.237,h;MT,Madison,45.294,-111.946,hx;MT,Pondera,48.170,-111.946,hx;NE,Lincoln,41.132,-100.756,h;NE,Scotts Bluff,41.882,-103.665,h;NJ,Essex,40.768,-74.231,hx;NJ,Passaic,40.852,-74.129,h;NM,Chaves,33.376,-104.522,h;NY,Monroe,43.149,-77.637,h;NY,Onondaga,43.079,-76.146,h;OH,Hamilton,39.110,-84.528,hx;PA,Lackawanna,41.395,-75.656,h;PA,Philadelphia,39.976,-75.132,h;SC,Anderson,34.526,-82.661,h;TN,Gibson,35.823,-88.905,h;TX,Lubbock,33.577,-101.873,h;WI,Brown,44.506,-88.007,h;WI,Douglas,46.726,-92.091,h;WI,Jefferson,43.191,-88.711,h;WI,Marathon,44.980,-89.620,h;WI,Monroe,43.945,-90.814,h;WI,Oneida,45.639,-89.375,h;WV,Harrison,39.280,-80.344,hx;WV,Mercer,37.262,-81.221,hx
+Saint Marys Hospital Elevated Heliport|NY,Montgomery,42.954,-74.215,a
+Saint Marys Hospital Heliport|FL,Palm Beach,26.757,-80.061,a;GA,Clarke,33.948,-83.405,a;IL,Kankakee,41.122,-87.872,a;IL,LaSalle,41.114,-88.835,a;MI,Kent,42.958,-85.663,a;MI,Saginaw,43.426,-83.938,a;MN,Olmsted,44.019,-92.433,a;MN,St. Louis,46.793,-92.098,a;NE,Otoe,40.680,-95.862,a;NV,Washoe,39.533,-119.819,a;VA,Wise,36.944,-82.625,a;WI,Brown,44.532,-88.066,a;WV,Cabell,38.431,-82.400,a
+Saint Marys Hospital Medical Center Heliport|WI,Dane,43.058,-89.405,a
+Saint Marys Hospital Ozaukee Heliport|WI,Ozaukee,43.396,-87.876,a
+Saint Marys Hospital School of Nursing|NY,Montgomery,42.953,-74.215,s
+Saint Marys Hospital and Medical Center Heliport|CO,Mesa,39.091,-108.560,a
+Saint Marys Hospital of Milwaukee Heliport|WI,Milwaukee,43.062,-87.879,a
+Saint Marys Immaculate Conception Catholic Church|WI,Washington,43.441,-88.184,c
+Saint Marys Immaculate Conception Cemetery New|PA,Jefferson,41.144,-79.090,g
+Saint Marys Immaculate Conception Church|KS,Jefferson,39.346,-95.465,c
+Saint Marys Immaculate Conception Roman Catholic Church|IL,Madison,38.891,-90.178,c
+Saint Marys In Tuxedo Church Cemetery|NY,Orange,41.197,-74.185,g
+Saint Marys Industrial Park|MD,St. Mary's,38.320,-76.552,
+Saint Marys Industrial School|MD,Baltimore (city),39.273,-76.669,sx
+Saint Marys Infant Home|VA,Norfolk (city),36.848,-76.283,s
+Saint Marys Institute|GA,Walker,34.718,-85.430,sx
+Saint Marys Island|MA,Barnstable,41.631,-70.400,;MN,St. Louis,47.906,-92.372,i
+Saint Marys Junior / Senior High School|KS,Pottawatomie,39.186,-96.058,s
+Saint Marys Kewaunee Area Memorial Hospital Heliport|WI,Kewaunee,44.450,-87.511,a
+Saint Marys Knoll|ID,Bonneville,43.446,-112.492,m
+Saint Marys Lake|AZ,Apache,33.994,-109.321,l;CO,Clear Creek,39.833,-105.646,l;IL,Lake,42.281,-87.991,l;IN,St. Joseph,41.703,-86.245,l;IN,Vigo,39.508,-87.455,l;MD,St. Mary's,38.255,-76.544,l;MI,Calhoun,42.379,-85.182,l;MI,Mason,43.836,-86.293,l;MN,St. Louis,47.428,-92.513,l;MN,Traverse,45.620,-96.497,l;MT,Lake,47.260,-113.930,l;MT,Lake,47.261,-113.923,l;ND,Barnes,46.848,-98.156,l
+Saint Marys Lake Campground|MT,Lake,47.267,-113.936,
+Saint Marys Lake Dam|CO,Clear Creek,39.833,-105.647,d;IL,Lake,42.283,-87.980,d
+Saint Marys Lake Wayside Park|MN,St. Louis,47.421,-92.521,p
+Saint Marys Land Cemetery|GA,Calhoun,31.505,-84.525,g
+Saint Marys Lombard Cemetery|IL,DuPage,41.842,-88.026,g
+Saint Marys Lutheran Church|WI,Kenosha,42.558,-87.833,c
+Saint Marys Lutheran Church Cemetery|MD,Carroll,39.683,-77.050,g
+Saint Marys Lyceum|NJ,Middlesex,40.511,-74.265,sx
+Saint Marys Macedonian Eastern Orthodox Church|OH,Franklin,39.970,-82.906,c
+Saint Marys Marina|OH,Auglaize,40.541,-84.420,
+Saint Marys Maryville Cemetery|ND,Rolette,48.755,-99.749,g
+Saint Marys Medical Center Airport|IN,Vanderburgh,37.964,-87.504,a
+Saint Marys Medical Center Evansville Campus|IN,Vanderburgh,37.965,-87.504,h
+Saint Marys Medical Center Heliport|WI,Racine,42.731,-87.828,a
+Saint Marys Medical Center and Childrens Hospital|FL,Palm Beach,26.756,-80.062,h
+Saint Marys Medical Mall|KY,Jefferson,38.151,-85.834,
+Saint Marys Methodist Church|AL,Greene,32.967,-87.840,c;MD,Talbot,38.762,-76.075,c
+Saint Marys Methodist Episcopal Church|GA,Elbert,34.093,-82.864,cx
+Saint Marys Middle School|MD,Anne Arundel,38.975,-76.489,s
+Saint Marys Mine|CA,Mariposa,37.464,-120.232,n;CO,Pitkin,39.245,-106.281,n;UT,Beaver,38.330,-113.151,n
+Saint Marys Mission|MI,Menominee,45.234,-87.713,c;ND,Rolette,48.850,-100.040,c;SD,Todd,43.295,-100.666,x;WA,Okanogan,48.374,-119.449,c
+Saint Marys Mission Church|NC,Burke,35.760,-81.721,c
+Saint Marys Mission House|IL,Cook,42.117,-87.807,c
+Saint Marys Missionary Baptist Church|CA,Solano,38.099,-122.241,c;FL,Lake,28.810,-81.636,c;IL,Cook,41.780,-87.651,c
+Saint Marys Missionary Church School|AR,Lee,34.893,-90.485,s
+Saint Marys Monastery|NJ,Morris,40.785,-74.529,c
+Saint Marys Mother of Jesus Roman Catholic Church|NY,Kings,40.601,-73.990,c
+Saint Marys Mount Carmel Church|MI,Manistee,44.255,-86.327,c
+Saint Marys Municipal Power Plant|OH,Auglaize,40.546,-84.389,
+Saint Marys Nativity Orthodox Cemetery|PA,Fayette,39.841,-79.922,g
+Saint Marys Nativity School|IL,Will,41.536,-88.085,s
+Saint Marys New Catholic Cemetery|NY,Steuben,42.082,-77.660,g
+Saint Marys North Cemetery|CO,Huerfano,37.659,-104.792,g
+Saint Marys Novitiate|OH,Mercer,40.364,-84.631,s
+Saint Marys Nursing Home|MD,St. Mary's,38.298,-76.636,h
+Saint Marys Old Cemetery|CT,Hartford,41.677,-72.783,g
+Saint Marys Orphan Asylum|LA,Orleans,29.960,-90.035,x
+Saint Marys Orphan Asylum for Females|OH,Cuyahoga,41.503,-81.692,x
+Saint Marys Orphanage|LA,Lafayette,30.223,-92.025,;MD,Baltimore (city),39.342,-76.634,;NJ,Essex,40.748,-74.233,;TN,Davidson,36.128,-86.850,
+Saint Marys Orthodox Catholic Church|NJ,Hudson,40.671,-74.118,c
+Saint Marys Orthodox Cemetery|IL,Franklin,37.891,-89.106,g;PA,Columbia,40.810,-76.342,g
+Saint Marys Orthodox Church|MA,Middlesex,42.367,-71.105,c;MI,Dickinson,45.809,-88.071,c
+Saint Marys Our Lady Help of Christians Cemetery|PA,Luzerne,41.103,-76.010,g
+Saint Marys Our Lady of the Isle Roman Catholic Church|MA,Nantucket,41.283,-70.100,c
+Saint Marys Overcoming Church of God Apostolic Pentecostal|GA,Fulton,33.739,-84.430,c
+Saint Marys Parish|IA,Cedar,41.767,-91.127,c
+Saint Marys Parish Center|CO,Montrose,38.477,-107.870,
+Saint Marys Parish Church|MA,Franklin,42.585,-72.310,c;MA,Middlesex,42.454,-71.068,c;VT,Franklin,44.810,-73.080,c
+Saint Marys Parish Hall|OK,Grant,36.807,-97.737,c
+Saint Marys Parish House|MD,Baltimore (city),39.337,-76.633,c;OH,Lucas,41.659,-83.535,
+Saint Marys Parish School|ME,Penobscot,44.820,-68.805,s
+Saint Marys Park|IA,Floyd,43.063,-92.675,p;IL,Alexander,37.010,-89.186,p;IL,LaSalle,41.348,-89.094,p;MN,Olmsted,44.021,-92.478,p;NY,Albany,42.666,-73.784,p;NY,Bronx,40.811,-73.912,p
+Saint Marys Parochial School|IL,Cook,42.044,-87.686,s
+Saint Marys Pass|CA,Alpine,38.348,-119.655,w
+Saint Marys Pastoral Center|MA,Norfolk,42.170,-71.036,c;MA,Worcester,42.296,-71.710,
+Saint Marys Peak|CA,Merced,36.888,-121.148,m;WY,Fremont,42.361,-108.444,m
+Saint Marys Pine Church Cemetery|VA,Shenandoah,38.745,-78.684,g
+Saint Marys Playground|CA,San Francisco,37.734,-122.422,p;MS,Harrison,30.405,-88.935,p
+Saint Marys Point|LA,Plaquemines,29.429,-89.938,
+Saint Marys Police Department|GA,Camden,30.750,-81.553,;OH,Auglaize,40.546,-84.392,;PA,Elk,41.431,-78.557,;WV,Pleasants,39.391,-81.205,
+Saint Marys Polish National Catholic Cemetery|WI,Taylor,45.075,-90.734,g
+Saint Marys Polish National Catholic Church|OH,Cuyahoga,41.415,-81.694,c;WI,Milwaukee,43.012,-87.986,c
+Saint Marys Pond|NY,Oswego,43.424,-76.032,l;RI,Newport,41.555,-71.270,l
+Saint Marys Pond Dam|RI,Newport,41.555,-71.273,d
+Saint Marys Press Building|MN,Winona,44.045,-91.693,
+Saint Marys Primitive Baptist Church|FL,Leon,30.424,-84.296,c
+Saint Marys Priory|IL,Hancock,40.551,-91.386,c
+Saint Marys Protestant Cemetery|PA,Elk,41.435,-78.554,g
+Saint Marys Protestant Episcopal Church|GA,Glynn,31.150,-81.491,c
+Saint Marys Public Golf Course|KS,Pottawatomie,39.190,-96.052,
+Saint Marys Public Library|GA,Camden,30.741,-81.553,
+Saint Marys Rectory|ME,Aroostook,47.032,-68.596,
+Saint Marys Redfield Clinic|NV,Washoe,39.489,-119.781,h
+Saint Marys Regional Park|OR,Washington,45.503,-122.846,px
+Saint Marys Residential Training School|LA,Rapides,31.351,-92.561,s
+Saint Marys River State Park|MD,St. Mary's,38.268,-76.499,p
+Saint Marys River Watershed Number 1 Dam|MD,Allegany,38.252,-76.535,d
+Saint Marys Roman Catholic Cemetery|NY,Steuben,42.127,-77.038,g;PA,Fayette,39.869,-79.885,g;PA,Fayette,40.011,-79.893,g
+Saint Marys Roman Catholic Church|AR,Garland,34.518,-93.058,c;AZ,Mohave,35.192,-114.054,c;CA,Alameda,37.802,-122.278,c;CA,Imperial,32.789,-115.555,c;CA,Los Angeles,33.976,-118.041,c;CA,San Bernardino,34.066,-117.188,c;CA,San Diego,32.677,-117.103,c;CA,Santa Barbara,34.951,-120.431,c;CA,Santa Clara,37.015,-121.573,c;CA,Stanislaus,37.770,-120.850,c;CA,Tulare,36.336,-119.291,c;CT,Fairfield,41.281,-73.504,c;CT,New London,41.530,-72.060,c;CT,New London,41.616,-72.089,c;DC,District of Columbia,38.899,-77.019,cx;GA,Floyd,34.258,-85.164,c;IA,Plymouth,42.813,-95.971,c;ID,Latah,46.734,-116.994,c;IL,Adams,39.918,-91.404,c;IL,Clinton,38.613,-89.373,c;IL,Cook,42.044,-87.687,c;IL,Fulton,40.557,-90.032,c;IL,Henry,41.243,-89.930,c;IL,Jefferson,38.318,-88.908,c;IL,Kane,41.754,-88.309,c;IL,Kane,42.036,-88.276,c;IL,Kankakee,41.122,-87.867,c;IL,LaSalle,41.330,-89.124,c;IL,Logan,40.146,-89.369,c;IL,Macoupin,39.278,-89.887,c;IL,McHenry,42.170,-88.427,c;IL,McLean,40.476,-88.999,c;IL,Randolph,37.912,-89.825,c;IL,St. Clair,38.623,-90.165,cx;IL,Stephenson,42.293,-89.616,c;IL,Union,37.457,-89.248,c;MD,Anne Arundel,38.975,-76.488,c;MD,Baltimore (city),39.357,-76.610,c;MD,Dorchester,38.574,-76.077,c;ME,Aroostook,46.126,-67.827,c;ME,Oxford,44.133,-70.492,c;NJ,Somerset,40.564,-74.541,c;NY,Dutchess,41.534,-73.910,c;NY,Montgomery,42.935,-74.188,c;NY,Nassau,40.792,-73.698,c;NY,Rensselaer,42.725,-73.691,c;NY,Washington,43.302,-73.587,c;OH,Adams,38.692,-83.607,c;OH,Allen,40.896,-83.892,c;OH,Ashtabula,41.944,-80.564,c;OH,Belmont,40.079,-80.906,c;OH,Franklin,39.854,-82.882,c;OH,Franklin,39.949,-82.995,c;OH,Hamilton,39.139,-84.438,c;OH,Huron,41.246,-82.623,c;OH,Lorain,41.364,-82.107,c;OH,Lucas,41.667,-83.543,c;OH,Pike,39.124,-82.981,c;OH,Summit,41.066,-81.527,c;OH,Summit,41.240,-81.440,c;OH,Trumbull,41.193,-80.975,c;PA,Berks,40.330,-75.913,c;PA,Westmoreland,40.565,-79.763,c;SC,Charleston,32.782,-79.933,c;SC,Clarendon,33.610,-80.351,c;SC,Georgetown,33.369,-79.281,c;SC,Greenville,34.852,-82.403,c;SC,Greenwood,34.202,-82.161,c;TN,Madison,35.613,-88.814,cx;VA,Bedford,37.332,-79.524,c;VA,Montgomery,37.232,-80.415,c;VA,Suffolk (city),36.728,-76.594,c;WI,Barron,45.539,-92.022,c;WI,Brown,44.448,-88.056,c;WI,Calumet,44.179,-88.066,c;WI,Chippewa,44.962,-90.936,c;WI,Columbia,43.530,-89.302,c;WI,Columbia,43.539,-89.464,c;WI,Fond du Lac,43.781,-88.445,c;WI,Grant,42.737,-90.478,c;WI,Iron,46.448,-90.186,c;WI,Kenosha,42.568,-87.856,c;WI,Langlade,45.143,-89.162,c;WI,Lincoln,45.473,-89.725,c;WI,Manitowoc,44.087,-87.675,c;WI,Milwaukee,42.914,-87.867,c;WI,Milwaukee,43.042,-87.908,c;WI,Oneida,45.636,-89.409,c;WI,Outagamie,44.259,-88.413,c;WI,Outagamie,44.274,-88.276,c;WI,Ozaukee,43.392,-87.870,c;WI,Rock,42.686,-89.021,c;WI,Winnebago,44.034,-88.742,c;WI,Winnebago,44.204,-88.443,c;WV,Monongalia,39.658,-79.986,c
+Saint Marys Romanian Church|MN,Ramsey,44.967,-93.108,c
+Saint Marys Romanian Orthodox Church|OH,Cuyahoga,41.465,-81.800,c;OH,Cuyahoga,41.484,-81.728,c;OR,Multnomah,45.519,-122.525,c
+Saint Marys Russian Orthodox Cemetery|NY,Broome,42.117,-75.936,g
+Saint Marys Russian Orthodox Church|CT,New Haven,41.599,-73.025,c;IL,Madison,38.681,-90.153,c
+Saint Marys Russian Orthodox Greek Catholic Cemetery|CT,New Haven,41.561,-73.006,g
+Saint Marys School|AL,Dale,31.292,-85.726,sx;AL,Greene,32.949,-87.832,sx;AL,Houston,31.236,-85.369,s;AL,Jefferson,33.476,-86.908,s;AL,Mobile,30.686,-88.217,s;AL,Mobile,30.691,-88.071,s;AR,Greene,36.059,-90.488,s;AR,Lee,34.893,-90.483,sx;AR,Phillips,34.494,-90.694,s;AR,Sebastian,35.323,-94.310,s;CA,Alameda,37.802,-122.278,sx;CA,Kern,35.146,-119.457,s;CA,Kern,35.772,-119.234,s;CA,Los Angeles,33.977,-118.041,s;CA,Los Angeles,34.042,-118.215,s;CA,Monterey,36.680,-121.612,s;CA,Orange,33.870,-117.932,sx;CA,San Bernardino,34.066,-117.189,s;CA,San Bernardino,34.540,-117.262,s;CA,San Diego,32.673,-117.101,s;CA,San Diego,33.112,-117.072,s;CA,Santa Clara,37.329,-121.882,s;CO,Huerfano,37.623,-104.778,s;CO,Montrose,38.481,-107.870,s;CT,Fairfield,41.050,-73.526,s;CT,Fairfield,41.166,-73.177,s;CT,Fairfield,41.282,-73.505,s;CT,Fairfield,41.374,-73.387,s;CT,Hartford,41.672,-72.783,s;CT,Hartford,41.933,-72.631,s;CT,Middlesex,41.698,-72.733,s;CT,New Haven,41.283,-72.816,s;CT,New Haven,41.324,-73.090,s;CT,New Haven,41.326,-72.923,s;CT,New Haven,41.326,-73.089,s;CT,New London,41.353,-72.100,s;CT,New London,41.531,-72.060,s;DC,District of Columbia,38.899,-77.019,sx;FL,Miami-Dade,25.843,-80.200,s;FL,Okaloosa,30.409,-86.619,s;FL,Washington,30.766,-85.800,s;GA,Greene,33.515,-83.001,sx;GA,Richmond,33.472,-81.966,sx;IA,Black Hawk,42.517,-92.334,s;IA,Dubuque,42.508,-90.668,s;IA,Floyd,42.965,-92.869,s;IA,Humboldt,42.725,-94.212,s;IA,Keokuk,41.329,-92.201,s;IA,Lee,40.633,-91.317,s;IA,Muscatine,41.418,-91.057,sx;IA,Sac,42.252,-94.874,s;IA,Scott,41.525,-90.594,s;IA,Winneshiek,43.120,-91.865,s;ID,Ada,43.632,-116.223,s;IL,Adams,39.918,-91.404,s;IL,Clinton,38.614,-89.372,s;IL,Coles,39.485,-88.379,s;IL,Cook,41.645,-87.614,s;IL,Cook,41.646,-87.614,s;IL,Cook,41.830,-87.818,s;IL,Cook,42.039,-87.888,s;IL,DeKalb,41.933,-88.748,s;IL,DeKalb,41.983,-88.689,s;IL,DuPage,41.753,-87.962,s;IL,DuPage,41.801,-87.997,s;IL,Edgar,39.618,-87.693,s;IL,Fulton,40.560,-90.030,s;IL,Jefferson,38.318,-88.908,s;IL,Jersey,39.113,-90.474,sx;IL,Kane,41.754,-88.312,s;IL,Kendall,41.670,-88.540,s;IL,LaSalle,41.124,-88.834,s;IL,Lake,42.154,-87.963,s;IL,Lake,42.249,-87.843,s;IL,Livingston,40.882,-88.628,s;IL,Madison,38.686,-90.153,s;IL,McHenry,42.318,-88.451,s;IL,McLean,40.476,-89.001,s;IL,Montgomery,39.172,-89.654,s;IL,Ogle,42.027,-89.352,s;IL,Peoria,40.788,-89.750,s;IL,Perry,38.193,-89.278,sx;IL,Randolph,37.912,-89.825,s;IL,Rock Island,41.508,-90.569,s;IL,Saline,37.815,-88.441,s;IL,St. Clair,38.623,-90.165,sx;IL,Stephenson,42.292,-89.615,s;IL,Wabash,38.409,-87.762,s;IL,Will,41.520,-88.043,s;IL,Will,41.534,-87.896,s;IL,Will,41.597,-88.200,s;IL,Williamson,37.804,-89.030,s;IL,Winnebago,42.272,-89.098,sx;IL,Woodford,40.792,-89.367,s;IN,Benton,40.564,-87.490,s;IN,Clinton,40.279,-86.516,s;IN,Floyd,38.289,-85.816,s;IN,Lake,41.415,-87.360,s;IN,Lake,41.603,-87.505,s;IN,Madison,40.105,-85.675,s;IN,Madison,40.266,-85.686,s;IN,Marion,39.772,-86.149,s;IN,Posey,37.969,-87.566,s;KS,Labette,37.343,-95.280,s;LA,Natchitoches,31.546,-92.916,sx;LA,Natchitoches,31.769,-93.077,s;MA,Berkshire,42.307,-73.243,s;MA,Berkshire,42.457,-73.237,sx;MA,Bristol,41.627,-70.924,s;MA,Bristol,41.699,-71.158,s;MA,Bristol,41.907,-71.094,s;MA,Bristol,41.981,-71.333,s;MA,Essex,42.521,-70.890,s;MA,Essex,42.549,-70.879,s;MA,Middlesex,42.453,-71.069,s;MA,Middlesex,42.455,-71.133,s;MA,Norfolk,42.125,-71.109,s;MA,Norfolk,42.169,-71.033,s;MA,Norfolk,42.247,-71.030,s;MA,Norfolk,42.248,-71.167,s;MA,Worcester,42.081,-72.037,s;MA,Worcester,42.296,-71.711,s;MD,Allegany,39.640,-78.759,s;MD,Baltimore (city),39.358,-76.611,s;MD,Montgomery,39.081,-77.144,s;MD,Prince George's,38.947,-76.889,s;MD,Prince George's,39.108,-76.855,s;ME,Kennebec,44.313,-69.783,s;MI,Allegan,42.755,-85.787,s;MI,Bay,43.606,-83.899,s;MI,Berrien,41.824,-86.263,s;MI,Branch,41.873,-85.204,s;MI,Calhoun,42.270,-84.962,s;MI,Genesee,42.961,-83.829,s;MI,Genesee,43.040,-83.666,s;MI,Genesee,43.114,-83.694,s;MI,Gratiot,43.381,-84.664,s;MI,Huron,43.723,-82.799,s;MI,Jackson,42.245,-84.405,s;MI,Kalamazoo,42.301,-85.565,s;MI,Kent,42.972,-85.679,s;MI,Saginaw,43.416,-84.240,s;MI,Saginaw,43.426,-83.935,s;MI,St. Clair,42.822,-82.491,s;MN,Brown,44.308,-94.453,s;MN,Ramsey,44.952,-93.089,s;MN,Ramsey,44.967,-93.108,s;MN,Ramsey,45.083,-93.015,s;MN,Rice,44.295,-93.263,s;MN,Scott,44.794,-93.523,s;MN,Stearns,45.559,-94.162,s;MN,Stevens,45.587,-95.909,s;MN,Winona,44.053,-91.673,s;MO,Buchanan,39.779,-94.859,s;MO,Cape Girardeau,37.301,-89.527,s;MO,Franklin,38.421,-90.889,sx;MO,Howell,36.719,-91.834,s;MO,Jackson,38.914,-94.374,s;MO,Nodaway,40.242,-94.641,s;MO,St. Louis (city),38.575,-90.251,s;MO,St. Louis (city),38.696,-90.245,s;MS,DeSoto,34.868,-90.028,sx;MS,Lowndes,33.498,-88.386,s;MS,Marshall,34.777,-89.439,s;MS,Union,34.490,-89.043,s;MT,Cascade,47.509,-111.295,s;MT,Fergus,47.062,-109.428,sx;NC,Guilford,36.065,-79.769,s;NC,New Hanover,34.232,-77.944,s;NC,Wayne,35.387,-77.969,s;ND,Burleigh,46.807,-100.780,s;ND,Cass,46.883,-96.789,s;ND,Grand Forks,47.920,-97.029,s;ND,Hettinger,46.536,-102.868,s;NE,Cedar,42.809,-97.248,s;NE,Douglas,41.204,-95.967,s;NE,Lancaster,40.809,-96.700,s;NE,Sarpy,41.136,-95.905,s;NE,Valley,41.608,-98.934,s;NH,Merrimack,43.443,-71.647,s;NH,Strafford,43.238,-70.822,s;NJ,Bergen,40.945,-73.993,s;NJ,Bergen,40.974,-73.966,s;NJ,Camden,39.945,-75.117,s;NJ,Essex,40.811,-74.147,s;NJ,Hudson,40.794,-74.015,s;NJ,Monmouth,40.414,-74.102,s;NJ,Somerset,40.564,-74.541,s;NJ,Union,40.609,-74.279,s;NJ,Union,40.611,-74.423,s;NJ,Warren,40.664,-75.155,s;NY,Chemung,42.077,-76.806,s;NY,Dutchess,41.535,-73.910,s;NY,Dutchess,41.605,-73.923,s;NY,Dutchess,41.701,-73.924,s;NY,Erie,42.664,-78.826,s;NY,Erie,42.887,-78.865,s;NY,Erie,42.904,-78.674,s;NY,Erie,43.037,-78.696,s;NY,Kings,40.677,-73.998,s;NY,Kings,40.710,-73.948,s;NY,Onondaga,43.153,-76.329,s;NY,Queens,40.686,-73.838,s;NY,Queens,40.706,-73.802,s;NY,Queens,40.743,-73.954,s;NY,Queens,40.753,-73.813,s;NY,Richmond,40.615,-74.068,s;NY,Richmond,40.640,-74.137,s;NY,Saratoga,43.006,-73.850,s;NY,St. Lawrence,44.674,-74.973,s;NY,St. Lawrence,44.938,-74.890,s;NY,Suffolk,40.729,-73.195,s;NY,Westchester,41.002,-73.670,s;NY,Westchester,41.255,-73.690,s;NY,Westchester,41.293,-73.932,s;NY,Wyoming,42.699,-78.449,s;OH,Ashtabula,41.944,-80.565,s;OH,Belmont,40.079,-80.906,s;OH,Belmont,40.097,-80.721,s;OH,Butler,39.398,-84.555,s;OH,Butler,39.511,-84.361,s;OH,Champaign,40.112,-83.750,s;OH,Cuyahoga,41.371,-81.854,s;OH,Cuyahoga,41.429,-81.708,s;OH,Cuyahoga,41.561,-81.573,s;OH,Defiance,41.280,-84.362,s;OH,Delaware,40.298,-83.065,s;OH,Erie,41.421,-82.363,s;OH,Fairfield,39.713,-82.598,s;OH,Franklin,39.949,-82.994,s;OH,Geauga,41.622,-81.147,s;OH,Hamilton,39.139,-84.439,s;OH,Huron,41.246,-82.623,s;OH,Lake,41.667,-81.333,s;OH,Lake,41.731,-81.244,sx;OH,Lorain,41.449,-82.034,s;OH,Lorain,41.464,-82.177,s;OH,Marion,40.592,-83.130,s;OH,Miami,40.151,-84.247,s;OH,Putnam,41.097,-83.989,s;OH,Richland,40.770,-82.507,s;OH,Richland,40.787,-82.454,s;OH,Ross,39.333,-82.981,s;OH,Sandusky,41.306,-82.980,s;OH,Sandusky,41.318,-83.273,s;OH,Scioto,38.735,-83.002,s;OH,Seneca,41.118,-83.185,s;OH,Stark,40.781,-81.383,s;OH,Stark,40.802,-81.523,s;OH,Summit,41.067,-81.527,s;OH,Trumbull,41.238,-80.813,s;OH,Van Wert,40.862,-84.567,s;OH,Wayne,40.805,-81.934,s;OK,Comanche,34.608,-98.397,sx;OK,Oklahoma,35.654,-97.477,s;OR,Lane,44.048,-123.097,sx;PA,Allegheny,40.435,-80.014,s;PA,Allegheny,40.464,-80.067,s;PA,Allegheny,40.496,-79.937,s;PA,Allegheny,40.555,-79.931,s;PA,Blair,40.431,-78.388,s;PA,Clarion,41.390,-79.256,s;PA,Dauphin,40.199,-76.724,s;PA,Elk,41.430,-78.570,s;PA,Fayette,39.904,-79.731,s;PA,Lackawanna,41.372,-75.697,s;PA,Lackawanna,41.468,-75.619,s;PA,Lawrence,41.001,-80.350,s;PA,Montgomery,40.153,-75.210,s;PA,Philadelphia,39.927,-75.222,s;PA,Philadelphia,40.003,-75.168,s;PA,Philadelphia,40.028,-75.223,s;RI,Providence,41.790,-71.364,s;SC,Barnwell,33.121,-81.593,sx;SC,Clarendon,33.741,-80.322,sx;SC,Darlington,34.379,-80.075,s;SC,Dorchester,33.184,-80.513,sx;SC,Georgetown,33.368,-79.282,s;SC,Greenville,34.853,-82.403,s;SC,McCormick,34.023,-82.432,s;SC,Williamsburg,33.542,-79.755,sx;SD,Brown,45.468,-98.481,s;TN,Anderson,36.016,-84.252,s;TN,Franklin,35.174,-85.943,sx;TN,Lawrence,35.033,-87.415,sx;TN,Shelby,35.130,-89.907,s;TN,Shelby,35.151,-90.047,s;TN,Washington,36.320,-82.349,s;TX,Bell,31.088,-97.349,s;TX,El Paso,31.763,-106.504,s;TX,Galveston,29.304,-94.790,s;TX,Jefferson,29.877,-93.931,s;TX,McLennan,31.551,-97.141,s;TX,Tarrant,32.730,-97.331,s;TX,Tom Green,31.442,-100.435,s;TX,Washington,30.157,-96.382,s;VA,Amherst,37.707,-79.071,sx;WA,Lewis,46.720,-122.962,s;WA,Skagit,48.488,-122.607,s;WI,Brown,44.313,-88.055,s;WI,Dane,43.056,-89.657,s;WI,Eau Claire,44.807,-91.439,s;WI,Iron,46.449,-90.186,s;WI,Marathon,44.954,-89.623,s;WI,Milwaukee,42.914,-87.868,s;WI,Milwaukee,43.019,-87.988,s;WI,Ozaukee,43.392,-87.869,s;WI,Pierce,44.746,-92.642,s;WI,Richland,43.342,-90.386,s;WI,Waukesha,43.046,-88.075,s;WI,Winnebago,44.020,-88.528,s;WV,Ohio,40.047,-80.724,s;WV,Webster,38.485,-80.367,sx
+Saint Marys School - Martensdale|IA,Warren,41.308,-93.730,s
+Saint Marys School of Littleton|CO,Arapahoe,39.616,-105.017,s
+Saint Marys School of Nursing|WV,Cabell,38.433,-82.401,s
+Saint Marys Schools|IA,Buena Vista,42.640,-95.197,s
+Saint Marys Scrubby Bluff  Wastewater Treatment Plant|GA,Camden,30.749,-81.649,
+Saint Marys Seaplane Base|WV,Pleasants,39.414,-81.200,a
+Saint Marys Seminary|CA,Santa Barbara,34.459,-119.694,s;IL,Cook,41.680,-87.967,s;IL,McHenry,42.230,-88.344,s;KS,Pottawatomie,39.192,-96.059,sx;MD,Baltimore (city),39.296,-76.623,s;MD,Baltimore (city),39.361,-76.640,s;MO,Perry,37.727,-89.887,s;OH,Cuyahoga,41.523,-81.625,s;TX,Harris,29.777,-95.477,s
+Saint Marys Serbian Orthodox Church|PA,Allegheny,40.294,-79.881,c
+Saint Marys Sewage Treatment Plant|OH,Auglaize,40.551,-84.394,
+Saint Marys Spiritual Church|OH,Montgomery,39.742,-84.214,c
+Saint Marys Springs Academy|WI,Fond du Lac,43.785,-88.384,s
+Saint Marys Square|CA,San Francisco,37.792,-122.405,p;MD,Talbot,38.783,-76.223,p
+Saint Marys Square Museum|MD,Talbot,38.784,-76.222,
+Saint Marys Square Shopping Center|MD,St. Mary's,38.259,-76.464,
+Saint Marys Stadium|OH,Summit,41.059,-81.539,
+Saint Marys Star of the Sea Catholic Church|MD,Worcester,38.330,-75.087,c
+Saint Marys Star of the Sea Church|MD,Dorchester,38.386,-76.249,c
+Saint Marys Star of the Sea Roman Catholic Church|CA,San Diego,33.197,-117.379,c;MD,Baltimore (city),39.274,-76.609,c;NY,Bronx,40.854,-73.790,c;VA,Hampton (city),37.004,-76.312,c
+Saint Marys Star of the Sea School|CA,San Diego,33.189,-117.372,s;MD,Baltimore (city),39.275,-76.609,s;MD,Charles,38.619,-77.088,s;NY,Bronx,40.854,-73.790,s
+Saint Marys Station|WY,Fremont,42.478,-108.361,x
+Saint Marys Street Bridge|WV,Taylor,39.340,-80.025,r
+Saint Marys Substation|OR,Washington,45.503,-122.837,
+Saint Marys Tank|AZ,Apache,33.985,-109.309,l
+Saint Marys Temple Church of God in Christ|LA,Jefferson,29.958,-90.133,c
+Saint Marys Township Fire Department|OH,Auglaize,40.506,-84.434,;OH,Auglaize,40.538,-84.358,
+Saint Marys Twin Grove German Cemetery|IL,Lee,41.766,-89.020,g
+Saint Marys Ukrainian Catholic Church|OH,Cuyahoga,41.470,-81.612,c
+Saint Marys Ukrainian Orthodox Cemetery|CT,Hartford,41.685,-72.797,g
+Saint Marys Ukrainian Orthodox Church|PA,Allegheny,40.474,-80.057,c
+Saint Marys Ukranian Catholic Church|CT,Windham,41.716,-72.208,c
+Saint Marys Ukranian Church|CT,Hartford,41.672,-72.779,c;CT,New London,41.571,-72.337,c
+Saint Marys United Church of Christ|MD,Carroll,39.684,-77.047,c
+Saint Marys United Free Will Baptist Church|CT,New Haven,41.306,-72.934,c
+Saint Marys United Methodist Church|KS,Pottawatomie,39.196,-96.071,c;WV,Raleigh,37.770,-81.166,c
+Saint Marys United Presbyterian Church|WV,Pleasants,39.391,-81.206,c
+Saint Marys University|TX,Bexar,29.453,-98.561,s
+Saint Marys University Tennis Center|MN,Winona,44.051,-91.667,
+Saint Marys Vassar Health Clinic|MI,Tuscola,43.377,-83.601,h
+Saint Marys Villa|IA,Black Hawk,42.517,-92.336,c;PA,Lackawanna,41.376,-75.557,
+Saint Marys Villa Academy|NY,Rockland,41.144,-74.225,s
+Saint Marys Volunteer Fire Department|WV,Pleasants,39.391,-81.205,
+Saint Marys Wastewater Treatment Facility|KS,Pottawatomie,39.187,-96.075,
+Saint Marys Water Pollution Control Plant|GA,Camden,30.723,-81.543,
+Saint Marys Water Treatment Plant|OH,Auglaize,40.527,-84.389,
+Saint Marys White Chapel|VA,Lancaster,37.747,-76.552,c
+Saint Marys Whitechapel Cemetery|VA,Lancaster,37.747,-76.552,g
+Saint Marys and Saint Patricks Church|WI,Manitowoc,44.154,-87.961,c
+Saint Marys by the Highway Episcopal Church|NC,Rockingham,36.468,-79.762,c
+Saint Marys by the Sea Church|ME,Hancock,44.288,-68.284,c
+Saint Marys by the Sea Episcopal Church|CA,Monterey,36.621,-121.914,c
+Saint Marys in the Field School|NY,Westchester,41.067,-73.783,s
+Saint Marys in the Valley Episcopal Church|CA,San Diego,33.034,-116.865,c
+Saint Marys of Lacona Cemetery|IA,Warren,41.199,-93.386,g
+Saint Marys of Ostrabrama School|NJ,Middlesex,40.449,-74.378,s
+Saint Marys of Pine Bluff Catholic Church|WI,Dane,43.056,-89.657,c
+Saint Marys of Providence|PA,Chester,40.111,-75.837,
+Saint Marys of the Angels Convent|IL,Rock Island,41.502,-90.558,c
+Saint Marys of the Angels Roman Catholic Church|NY,Cattaraugus,42.075,-78.431,c;WI,Brown,44.501,-88.002,c
+Saint Marys of the Assumption Roman Catholic Church|OH,Cuyahoga,41.483,-81.708,c
+Saint Marys of the Assumption School|MD,Prince George's,38.825,-76.749,s
+Saint Marys of the Lake Church|AR,Crittenden,34.947,-90.329,c
+Saint Marys of the Lake Seminary|IL,Lake,42.281,-88.001,s
+Saint Marys of the Mount Church|PA,Allegheny,40.435,-80.011,c
+Saint Marys of the Mountain Episcopal Church|VT,Windham,42.865,-72.863,c
+Saint Marys of the Mountains Catholic Church|CA,Amador,38.482,-120.850,c
+Saint Marys of the Valley Church|CA,San Bernardino,34.116,-116.436,c
+Saint Marys of the Woods Catholic Church|OH,Logan,40.467,-83.891,c
+Saint Marys of the Woods School|KY,Breckinridge,37.712,-86.521,s
+Saint Marys on the Severn Church|MD,Anne Arundel,39.048,-76.575,c
+Saint Marys-Ringling Hospital|WI,Sauk,43.477,-89.742,hx
+Saint MarysTraditional Catholic Church|WA,Pierce,47.131,-122.443,c
+Saint Mary’s Catholic School|MT,Park,45.660,-110.549,s
+Saint Mary’s Cemetery|LA,Iberville,30.201,-91.204,g
+Saint Mary’s Orthodox Catholic Cemetery|NY,Broome,42.117,-76.040,g
+St Mary's Airpark|KS,Pottawatomie,39.270,-96.062,a
+St Mary's County Regional Airport|MD,St. Mary's,38.314,-76.551,a
+St Marys Airport|GA,Camden,30.749,-81.559,ax
+St Marys Municipal Airport|PA,Elk,41.412,-78.503,a
+St. Mary's Indian Orthodox Church|VA,Loudoun,39.042,-77.485,c
+St. Marys Hospital|TX,Galveston,29.310,-94.775,h

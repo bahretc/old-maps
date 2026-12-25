@@ -1,0 +1,416 @@
+San Jacino Park|TX,Ector,31.857,-102.393,p
+San Jacinto Alternative High School|CA,Riverside,33.770,-116.941,s
+San Jacinto Assembly of God Church|TX,Potter,35.221,-101.866,c
+San Jacinto Baptist Church|TX,Harris,29.685,-95.124,c;TX,Potter,35.219,-101.910,c
+San Jacinto Branch Riverside City and County Public Library|CA,Riverside,33.781,-116.959,
+San Jacinto Church|TX,Harris,29.684,-95.124,c
+San Jacinto City Administration Building|CA,Riverside,33.784,-116.958,
+San Jacinto City Hall|CA,Riverside,33.784,-116.958,
+San Jacinto College Central Campus|TX,Harris,29.660,-95.115,s
+San Jacinto College Central Soccer Stadium and Track|TX,Harris,29.657,-95.114,p
+San Jacinto College North|TX,Harris,29.810,-95.181,s
+San Jacinto College North Baseball Field|TX,Harris,29.814,-95.182,p
+San Jacinto College North Gymnasium|TX,Harris,29.812,-95.181,
+San Jacinto College Police Department|TX,Harris,29.653,-95.112,
+San Jacinto College South Baseball Field|TX,Harris,29.583,-95.205,p
+San Jacinto Community Center|CA,Riverside,33.781,-116.959,
+San Jacinto Community Church|TX,Potter,35.210,-101.864,c
+San Jacinto County Constable's Office Precinct 1|TX,San Jacinto,30.591,-95.129,
+San Jacinto County Constable's Office Precinct 2|TX,San Jacinto,30.498,-94.997,
+San Jacinto County Constable's Office Precinct 3|TX,San Jacinto,30.483,-95.194,
+San Jacinto County Constable's Office Precinct 4|TX,San Jacinto,30.747,-95.217,
+San Jacinto County First Responders|TX,San Jacinto,30.748,-95.218,
+San Jacinto County Jail|TX,San Jacinto,30.577,-95.127,
+San Jacinto County Sheriff's Office|TX,San Jacinto,30.591,-95.130,
+San Jacinto Dam|CA,Riverside,33.796,-117.000,d;TX,Harris,29.918,-95.136,d
+San Jacinto Elementary School|CA,Riverside,33.787,-116.964,s;TX,Dallas,32.758,-96.686,s;TX,Ector,31.857,-102.390,s;TX,Harris,29.706,-95.115,s;TX,Harris,29.725,-95.002,s;TX,Liberty,30.064,-94.800,s;TX,Montgomery,30.196,-95.344,s;TX,Potter,35.213,-101.875,s;TX,Tom Green,31.470,-100.425,s
+San Jacinto Elementary School (closed)|TX,Galveston,29.299,-94.789,s
+San Jacinto High School|TX,Harris,29.738,-95.377,s
+San Jacinto Intermediate School|TX,Harris,29.688,-95.168,s
+San Jacinto Junior High School|TX,Harris,29.688,-95.167,s;TX,Midland,32.008,-102.101,s
+San Jacinto Lake|NJ,Bergen,41.027,-74.138,l
+San Jacinto Memorial Park|TX,Harris,29.773,-95.160,g
+San Jacinto Methodist Hospital Heliport|TX,Harris,29.738,-94.980,a;TX,Harris,29.769,-94.979,a
+San Jacinto Mine|CO,Pitkin,39.137,-106.824,n
+San Jacinto Monument|TX,Harris,29.750,-95.081,p
+San Jacinto Mountain|TX,Presidio,29.755,-103.955,m
+San Jacinto Museum of History|TX,Harris,29.744,-95.080,
+San Jacinto Old Jail Museum|TX,San Jacinto,30.584,-95.129,
+San Jacinto Park|FL,Miami-Dade,25.758,-80.268,p;TX,Galveston,29.299,-94.787,p;TX,Harris,30.028,-95.255,p;TX,Potter,35.218,-101.873,p
+San Jacinto Parking Garage|TX,Travis,30.288,-97.733,
+San Jacinto Peak|CA,Riverside,33.815,-116.680,m
+San Jacinto Police Department|CA,Riverside,33.782,-116.960,
+San Jacinto Ranch|NV,Elko,41.874,-114.692,;TX,Presidio,29.742,-103.987,
+San Jacinto Reservoir|CA,Riverside,33.800,-116.997,l
+San Jacinto Residence Hall|TX,Travis,30.282,-97.734,
+San Jacinto Ridge Truck Trail|CA,Riverside,33.766,-116.794,t
+San Jacinto River Park|CA,Riverside,33.819,-116.971,p
+San Jacinto School|TX,Briscoe,34.653,-101.441,s;TX,Dallas,32.757,-96.686,s;TX,Ector,31.857,-102.391,s;TX,El Paso,31.762,-106.475,s;TX,Galveston,29.299,-94.789,s;TX,Harris,29.706,-95.115,s;TX,Potter,35.214,-101.874,s;TX,Tom Green,31.470,-100.423,s
+San Jacinto Senior High School|CA,Riverside,33.794,-116.966,s
+San Jacinto Shopping Center|CA,Riverside,33.780,-116.960,;TX,Harris,29.800,-94.984,
+San Jacinto Square|TX,El Paso,31.760,-106.489,p
+San Jacinto State Park|TX,Harris,29.749,-95.082,p
+San Jacinto Towne Center Shopping Center|CA,Riverside,33.773,-116.958,
+San Jacinto Valley Cemetery|CA,Riverside,33.760,-116.961,g
+San Jacinto Wilderness|CA,Riverside,33.723,-116.659,
+San Jacipto Work Center|TX,San Jacinto,30.492,-95.140,
+San Jasinto Cemetery|TX,Goliad,28.642,-97.536,g
+San Javier de Ajuera Windmill|TX,Jim Hogg,27.006,-98.469,
+San Jeong Hyon Alliance Church|NY,Nassau,40.725,-73.657,c
+San Joaquin - West Perrine|FL,Miami-Dade,25.587,-80.381,
+San Joaquin Airport|CA,Fresno,36.603,-120.219,a
+San Joaquin Cemetery|CA,Sacramento,38.439,-121.403,g;CA,San Joaquin,37.972,-121.287,g
+San Joaquin City|CA,San Joaquin,37.670,-121.266,
+San Joaquin City Hall|CA,Fresno,36.606,-120.185,
+San Joaquin City Park|CA,Fresno,36.606,-120.189,p
+San Joaquin College of Law|CA,Fresno,36.825,-119.698,s
+San Joaquin Community Hospital|CA,Kern,35.383,-119.021,h
+San Joaquin Community Hospital Heliport|CA,Kern,35.383,-119.021,a
+San Joaquin Country Club|CA,Fresno,36.850,-119.853,
+San Joaquin County Fairgrounds|CA,San Joaquin,37.940,-121.262,p
+San Joaquin County Health Center|CA,San Joaquin,37.950,-121.269,h
+San Joaquin County Human Services Agency|CA,San Joaquin,37.952,-121.285,
+San Joaquin County Juvenile Hall Community School|CA,San Joaquin,37.883,-121.291,s
+San Joaquin County Law Library|CA,San Joaquin,37.954,-121.288,
+San Joaquin County Psychiatric Health Facility|CA,San Joaquin,37.968,-121.288,h
+San Joaquin County Sheriff's Office|CA,San Joaquin,37.886,-121.297,
+San Joaquin County Sheriff's Office Lodi|CA,San Joaquin,38.136,-121.276,
+San Joaquin County Sheriff's Office Manteca|CA,San Joaquin,37.799,-121.214,
+San Joaquin County Sherrifs Facility|CA,San Joaquin,37.884,-121.301,
+San Joaquin County Special Education School|CA,San Joaquin,38.006,-121.232,s
+San Joaquin Delta College|CA,San Joaquin,37.976,-121.311,s;CA,San Joaquin,37.996,-121.318,s
+San Joaquin Delta College Farm Laboratory|CA,San Joaquin,37.832,-121.223,
+San Joaquin Depot Sharpe|CA,San Joaquin,37.841,-121.269,
+San Joaquin Depot Tracy|CA,San Joaquin,37.716,-121.390,
+San Joaquin Elementary School|CA,Fresno,36.610,-120.187,s;CA,Orange,33.617,-117.743,s
+San Joaquin Experimental Range|CA,Madera,37.099,-119.740,o
+San Joaquin Freshwater Marsh Reserve|CA,Orange,33.656,-117.854,p
+San Joaquin General Hospital|CA,San Joaquin,37.887,-121.282,h
+San Joaquin General Hospital Heliport|CA,San Joaquin,37.887,-121.286,a
+San Joaquin Gun Club|CA,Kern,35.761,-119.500,;CA,Orange,33.654,-117.863,
+San Joaquin Harbor|CA,Contra Costa,38.020,-121.759,u
+San Joaquin Helicopters Heliport|CA,Tulare,35.791,-119.231,a
+San Joaquin High School|CA,Kern,35.671,-119.233,s
+San Joaquin Memorial High School|CA,Fresno,36.763,-119.780,s
+San Joaquin Mine|CA,Madera,37.252,-119.331,n
+San Joaquin Mines|CA,Madera,37.247,-119.348,n
+San Joaquin Mountain|CA,Mono,37.719,-119.106,m
+San Joaquin Peak|CA,San Benito,36.905,-121.262,m
+San Joaquin Reservoir|CA,Orange,33.617,-117.842,l
+San Joaquin Reservoir 1029 Dam|CA,Orange,33.620,-117.843,d
+San Joaquin River Gorge Management Area|CA,Fresno,37.088,-119.547,p
+San Joaquin River National Wildlife Refuge|CA,Stanislaus,37.638,-121.196,p
+San Joaquin School|CA,San Joaquin,37.729,-121.177,s
+San Joaquin Sprayers Incorporated Heliport|CA,Tulare,35.793,-119.185,a
+San Joaquin Substation|CA,Fresno,36.621,-120.180,
+San Joaquin Valley College|CA,Tulare,36.328,-119.384,s
+San Joaquin Valley College - Bakersfield|CA,Kern,35.353,-119.062,s
+San Joaquin Valley College - Fresno|CA,Fresno,36.830,-119.784,s
+San Joaquin Valley College - Fresno Aviation|CA,Fresno,36.774,-119.725,s
+San Joaquin Valley College - Modesto Campus|CA,Stanislaus,37.668,-120.990,s
+San Joaquin Valley College - Rancho Cucamonga|CA,San Bernardino,34.113,-117.572,s
+San Joaquin Valley National Cemetery|CA,Merced,37.114,-121.080,g
+San Joaquin Valley Rehabilitation Hospital|CA,Fresno,36.840,-119.761,h
+San Joaquinto|NV,Pershing,40.494,-118.535,x
+San Jon Cemetery|NM,Quay,35.113,-103.335,g
+San Jon Fire Department|NM,Quay,35.107,-103.330,
+San Jon High School|NM,Quay,35.108,-103.329,s
+San Jon Hill|NM,Quay,34.988,-103.350,m
+San Jon Volunteer Ambulance Service|NM,Quay,35.107,-103.330,
+San Jon Weather Station|NM,Quay,35.108,-103.329,
+San Jon elementary School|NM,Quay,35.108,-103.329,s
+San Jose|NM,Grant,32.628,-107.867,c;NM,McKinley,35.109,-107.586,
+San Jose - Witcher Cemetery|TX,Milam,30.662,-96.975,g
+San Jose Baptist Church|FL,Duval,30.258,-81.643,c
+San Jose Bible College|CA,Santa Clara,37.331,-121.869,s
+San Jose Burial Park|TX,Bexar,29.345,-98.474,g
+San Jose Cabin|NM,Socorro,33.507,-107.346,
+San Jose Catholic Church|FL,Duval,30.248,-81.626,c;FL,Duval,30.278,-81.650,c;TX,El Paso,31.722,-106.351,c
+San Jose Catholic Church Cemetery|NM,Catron,34.132,-108.324,g
+San Jose Catholic Church Historic Site|NM,Doña Ana,32.122,-106.708,c
+San Jose Catholic Mission|FL,Volusia,29.206,-81.450,c
+San Jose Catholic School|FL,Duval,30.248,-81.623,s;FL,Duval,30.248,-81.624,s
+San Jose Cemetery|AZ,Graham,32.819,-109.589,g;CO,Otero,37.719,-103.507,g;NM,Bernalillo,35.059,-106.641,g;NM,Cibola,35.037,-107.393,g;NM,Doña Ana,32.115,-106.705,g;NM,Guadalupe,34.934,-104.670,g;NM,San Miguel,35.579,-105.227,g;NM,San Miguel,35.870,-105.419,g;TX,Duval,27.979,-98.246,g;TX,Goliad,28.848,-97.352,g;TX,Hidalgo,26.202,-98.409,g;TX,Kerr,29.970,-98.932,g;TX,Starr,26.671,-98.526,g;TX,Victoria,28.636,-96.935,g
+San Jose Center of Latino Arts|CA,Santa Clara,37.328,-121.884,
+San Jose Christian Reformed Church|CA,Santa Clara,37.249,-121.911,c
+San Jose Christian School|CA,Santa Clara,37.292,-121.927,s
+San Jose Church|CO,Pueblo,38.191,-104.302,c;NM,Eddy,32.410,-104.231,c;NM,Luna,32.621,-107.877,c;NM,San Miguel,35.856,-105.428,c;NM,Sierra,32.848,-107.317,c;TX,Bexar,29.363,-98.481,c;TX,El Paso,31.782,-106.526,c;TX,Jim Wells,27.588,-98.189,c
+San Jose Church Cemetery|CO,Pueblo,38.191,-104.295,g
+San Jose Church of Christ|FL,Duval,30.274,-81.637,c
+San Jose City College|CA,Santa Clara,37.316,-121.927,s
+San Jose Civic Auditorium|CA,Santa Clara,37.331,-121.890,
+San Jose Community Christian School|CA,Santa Clara,37.347,-121.845,s
+San Jose Community Middle and High School|CA,Santa Clara,37.351,-121.872,s
+San Jose Community Theater|CA,Santa Clara,37.330,-121.892,
+San Jose Conservation Corps Charter School|CA,Santa Clara,37.302,-121.843,s;CA,Santa Clara,37.372,-121.897,s
+San Jose Continuation High School|CA,Santa Clara,37.349,-121.871,s
+San Jose Convention Center|CA,Santa Clara,37.330,-121.889,
+San Jose Country Club|CA,Santa Clara,37.388,-121.821,;FL,Charlotte,26.888,-82.287,;FL,Duval,30.242,-81.624,
+San Jose Creek Water Reclamation Plant|CA,Los Angeles,34.035,-118.023,
+San Jose Cursillo Center|NM,Bernalillo,35.063,-106.577,c
+San Jose Dam|NM,San Miguel,35.412,-105.490,d
+San Jose Downtown Historic District|CA,Santa Clara,37.336,-121.888,p
+San Jose Elementary School|CA,Los Angeles,34.082,-117.750,s;CA,Los Angeles,34.262,-118.457,s;FL,Duval,30.265,-81.630,s;FL,Pinellas,28.030,-82.783,s
+San Jose Episcopal Church|FL,Duval,30.244,-81.626,c;FL,Duval,30.257,-81.639,c;VA,Arlington,38.882,-77.104,c
+San Jose Episcopal Day School|FL,Duval,30.244,-81.627,s
+San Jose Evergreen Community College|CA,Santa Clara,37.301,-121.771,s
+San Jose Fire Department Station 1|CA,Santa Clara,37.339,-121.895,
+San Jose Fire Department Station 10|CA,Santa Clara,37.318,-121.944,
+San Jose Fire Department Station 11|CA,Santa Clara,37.290,-121.764,
+San Jose Fire Department Station 12|CA,Santa Clara,37.243,-121.849,
+San Jose Fire Department Station 13|CA,Santa Clara,37.267,-121.866,
+San Jose Fire Department Station 14|CA,Santa Clara,37.302,-121.980,
+San Jose Fire Department Station 15|CA,Santa Clara,37.301,-122.023,
+San Jose Fire Department Station 16|CA,Santa Clara,37.328,-121.832,
+San Jose Fire Department Station 17|CA,Santa Clara,37.247,-121.885,
+San Jose Fire Department Station 18|CA,Santa Clara,37.273,-121.829,
+San Jose Fire Department Station 2|CA,Santa Clara,37.365,-121.831,
+San Jose Fire Department Station 20 San Jose International Airport|CA,Santa Clara,37.358,-121.918,
+San Jose Fire Department Station 21|CA,Santa Clara,37.352,-121.799,
+San Jose Fire Department Station 22|CA,Santa Clara,37.222,-121.868,
+San Jose Fire Department Station 23|CA,Santa Clara,37.402,-121.879,
+San Jose Fire Department Station 24|CA,Santa Clara,37.313,-121.800,
+San Jose Fire Department Station 25|CA,Santa Clara,37.427,-121.968,
+San Jose Fire Department Station 26|CA,Santa Clara,37.307,-121.849,
+San Jose Fire Department Station 27|CA,Santa Clara,37.233,-121.772,
+San Jose Fire Department Station 28|CA,Santa Clara,37.199,-121.825,
+San Jose Fire Department Station 29|CA,Santa Clara,37.401,-121.934,
+San Jose Fire Department Station 3|CA,Santa Clara,37.323,-121.878,
+San Jose Fire Department Station 30|CA,Santa Clara,37.325,-121.896,
+San Jose Fire Department Station 31|CA,Santa Clara,37.315,-121.774,
+San Jose Fire Department Station 4|CA,Santa Clara,37.315,-121.923,
+San Jose Fire Department Station 5|CA,Santa Clara,37.366,-121.899,
+San Jose Fire Department Station 6|CA,Santa Clara,37.301,-121.904,
+San Jose Fire Department Station 7|CA,Santa Clara,37.341,-121.917,
+San Jose Fire Department Station 8|CA,Santa Clara,37.344,-121.874,
+San Jose Fire Department Station 9|CA,Santa Clara,37.263,-121.916,
+San Jose Fire Department Training Center|CA,Santa Clara,37.326,-121.901,
+San Jose Fire Protection District|IL,Mason,40.304,-89.604,
+San Jose Fire Station 19 Battalion 21|CA,Santa Clara,37.399,-121.847,
+San Jose Ford Motor Assembly Plant|CA,Santa Clara,37.416,-121.898,x
+San Jose Friends Church|CA,Santa Clara,37.342,-121.929,c
+San Jose Group|NM,Sandoval,35.288,-106.439,n
+San Jose Gun Club|CA,Merced,37.127,-120.835,
+San Jose High Academy Plus|CA,Santa Clara,37.350,-121.872,s
+San Jose Hospital|CA,Santa Clara,37.343,-121.877,hx
+San Jose Island|TX,Aransas,28.000,-96.934,i
+San Jose Island Airport|TX,Aransas,27.944,-96.984,a
+San Jose Job Corps Center|CA,Santa Clara,37.367,-121.820,s
+San Jose Lakes|NM,Sandoval,36.134,-107.000,l
+San Jose Medical Group Hospital - Willow Glen Branch|CA,Santa Clara,37.318,-121.909,h
+San Jose Middle School|CA,Marin,38.076,-122.569,s
+San Jose Mill|NV,White Pine,39.861,-114.934,
+San Jose Mine|CA,Mariposa,37.272,-120.024,n;MT,Granite,46.820,-113.335,n;NM,Grant,32.776,-108.105,n
+San Jose Mission|NM,Cibola,35.035,-107.388,c;TX,Bexar,29.362,-98.480,c
+San Jose Mission Cemetery|TX,Bexar,29.363,-98.489,g
+San Jose Mountain|NM,Grant,32.775,-108.112,m
+San Jose Municipal Baseball Stadium|CA,Santa Clara,37.320,-121.862,p
+San Jose Municipal Golf Course|CA,Santa Clara,37.377,-121.887,
+San Jose Museum of Art|CA,Santa Clara,37.334,-121.890,
+San Jose Museum of Quilts|CA,Santa Clara,37.328,-121.884,
+San Jose New Life Mission Church|CA,Santa Clara,37.266,-121.932,c
+San Jose Number Thirteen Claim|NM,Santa Fe,35.938,-106.012,n
+San Jose Parish|NM,Bernalillo,35.063,-106.577,c
+San Jose Plaza|FL,Duval,30.176,-81.629,
+San Jose Plaza Shopping Center|FL,Duval,30.260,-81.644,
+San Jose Police Department|CA,Santa Clara,37.349,-121.906,;IL,Mason,40.303,-89.604,
+San Jose Police Department Airport Division|CA,Santa Clara,37.358,-121.917,
+San Jose Pumping Station|NM,Bernalillo,35.001,-106.501,
+San Jose Ranch|TX,Frio,28.671,-98.939,;TX,McMullen,28.188,-98.687,;TX,Webb,27.346,-98.933,
+San Jose Ranch Cemetery|TX,Hidalgo,26.278,-97.920,g
+San Jose Recreation Camp|CA,Tuolumne,37.824,-120.004,
+San Jose School|CA,Kings,36.353,-119.887,s;CA,Los Angeles,34.050,-117.913,s;CA,Marin,38.064,-122.536,sx;FL,Duval,30.248,-81.624,s;TX,Bexar,29.361,-98.478,s;TX,Tarrant,32.780,-97.347,s;TX,Travis,30.242,-97.763,s
+San Jose Shopping Center|FL,Seminole,28.619,-81.314,
+San Jose Southern Baptist Church|AZ,Cochise,31.388,-109.920,c
+San Jose Speedway|CA,Santa Clara,37.329,-121.820,
+San Jose State University|CA,Santa Clara,37.336,-121.883,s
+San Jose State University Monterey County Center|CA,Monterey,36.654,-121.638,s
+San Jose Swimming Pool|IA,Dubuque,42.507,-90.681,
+San Jose Tank|NM,Rio Arriba,36.727,-106.260,l;TX,Starr,26.753,-98.749,l
+San Jose Trail|NM,Rio Arriba,36.140,-106.859,t
+San Jose Tunnel|NV,White Pine,39.866,-114.927,n
+San Jose Windmill|TX,Hidalgo,26.479,-98.168,;TX,Kenedy,26.750,-97.567,;TX,Starr,26.753,-98.739,
+San Jose Winery|CA,Santa Barbara,34.454,-119.807,
+San Jose de Armijo Cemetery|NM,Bernalillo,35.054,-106.712,g
+San Jose de Gracia Cemetery|NM,Taos,36.131,-105.759,g
+San Jose de Laguna Mission Historical Marker|NM,Cibola,35.037,-107.383,p
+San Jose de la Laguna Mission Church and Convento Historic Site|NM,Cibola,35.043,-107.384,c
+San Jose de las Huertas Historic Site|NM,Sandoval,35.307,-106.425,
+San Jose de los Llantos Windmill|TX,Kenedy,26.622,-97.959,
+San Jose-Santa Clara Water Pollution Control Plant|CA,Santa Clara,37.433,-121.946,
+San Juan Apostle Church|TX,Tarrant,32.695,-97.336,c
+San Juan Archaeological Research Center Library|NM,San Juan,36.728,-108.219,
+San Juan Arm|UT,San Juan,37.217,-110.667,b
+San Juan Baptist Church|WA,Jefferson,48.113,-122.796,c
+San Juan Basin Field|NM,San Juan,36.864,-107.634,
+San Juan Basin Historical Marker|NM,Rio Arriba,36.803,-107.238,p
+San Juan Batista Church Cemetery|NM,Union,36.118,-103.608,g
+San Juan Bautisa Cemetery|CO,Fremont,38.379,-105.106,g
+San Juan Bautista Catholic Church|OH,Cuyahoga,41.483,-81.710,c;TX,El Paso,31.775,-106.422,c
+San Juan Bautista Cemetery|CA,San Benito,36.847,-121.545,g
+San Juan Bautista City Hall|CA,San Benito,36.845,-121.537,
+San Juan Bautista City Library|CA,San Benito,36.847,-121.541,
+San Juan Bautista Historic District|CA,San Benito,36.846,-121.537,p
+San Juan Bautista Lutheran Church|AZ,Pima,32.141,-110.954,c
+San Juan Bautista State Historic Park|CA,San Benito,36.846,-121.537,p
+San Juan Brady Park|TX,Bexar,29.405,-98.529,p
+San Juan CCDC|NM,San Juan,36.728,-108.218,s
+San Juan Camp|NM,Rio Arriba,36.769,-107.449,
+San Juan Campground|WA,Snohomish,47.889,-121.366,
+San Juan Capistrano - Orange County Sheriff's Department|CA,Orange,33.492,-117.665,
+San Juan Capistrano Branch Orange County Public Library|CA,Orange,33.505,-117.663,
+San Juan Catholic Mission|FL,Suwannee,29.961,-82.924,c
+San Juan Cemetery|CO,Las Animas,37.123,-104.744,g;CO,Las Animas,37.127,-104.738,g;NM,San Miguel,35.146,-105.365,g;TX,Caldwell,29.882,-97.843,g;TX,Guadalupe,29.665,-97.963,g;TX,Hidalgo,26.168,-98.165,g
+San Juan Channel|WA,San Juan,48.572,-123.019,b
+San Juan Chief Mine|CO,San Juan,37.958,-107.589,n
+San Juan Choices Charter School|CA,Sacramento,38.597,-121.384,s
+San Juan Church|NM,Mora,36.158,-105.116,c;NM,Socorro,34.511,-106.768,c
+San Juan City Hall|TX,Hidalgo,26.187,-98.156,
+San Juan City Park|TX,Hidalgo,26.187,-98.155,p
+San Juan College|NM,San Juan,36.728,-108.219,s;NM,San Juan,36.770,-108.170,s
+San Juan College Library|NM,San Juan,36.728,-108.219,
+San Juan Community Church|UT,San Juan,37.866,-109.339,c
+San Juan Community College Library|NM,San Juan,36.728,-108.219,
+San Juan Corral|NM,Socorro,33.649,-107.313,
+San Juan County Archaeological Research Center|NM,San Juan,36.707,-108.013,
+San Juan County Courthouse|WA,San Juan,48.536,-123.019,
+San Juan County Courthouse Annex|WA,San Juan,48.535,-123.020,
+San Juan County Emergency Medical Services - Bluff|UT,San Juan,37.284,-109.554,
+San Juan County Fire District 1 - Valley Station 1|NM,San Juan,36.747,-108.375,
+San Juan County Fire District 1 - Valley Station 2|NM,San Juan,36.735,-108.367,
+San Juan County Fire District 1 - Valley Station 3|NM,San Juan,36.760,-108.476,
+San Juan County Fire District 1 Valley Station 4|NM,San Juan,36.735,-108.327,
+San Juan County Fire District 10 - Navajo Dam|NM,San Juan,36.805,-107.691,
+San Juan County Fire District 11 Dzilth - Na - O - Dith - Hle|NM,San Juan,36.394,-107.839,
+San Juan County Fire District 14 Ojo Amarillo|NM,San Juan,36.713,-108.242,
+San Juan County Fire District 2 - Flora Vista Station 3|NM,San Juan,36.873,-108.040,
+San Juan County Fire District 2 / Orcas Island Fire and Rescue Station 21 Eastsound / Headquarters|WA,San Juan,48.702,-122.908,
+San Juan County Fire District 2 / Orcas Island Fire and Rescue Station 22 Westsound|WA,San Juan,48.631,-122.946,
+San Juan County Fire District 2 / Orcas Island Fire and Rescue Station 23 Rosario|WA,San Juan,48.655,-122.866,
+San Juan County Fire District 2 / Orcas Island Fire and Rescue Station 24 Deer Harbor / Spring Point|WA,San Juan,48.626,-123.001,
+San Juan County Fire District 2 / Orcas Island Fire and Rescue Station 25 Olga / Obstruction Pass|WA,San Juan,48.620,-122.824,
+San Juan County Fire District 2 / Orcas Island Fire and Rescue Station 26 Orcas|WA,San Juan,48.601,-122.923,
+San Juan County Fire District 2 / Orcas Island Fire and Rescue Station 27 - Doe Bay|WA,San Juan,48.645,-122.781,
+San Juan County Fire District 2 Flora Vista Station 1|NM,San Juan,36.817,-108.058,
+San Juan County Fire District 2 Flora Vista Station 2|NM,San Juan,36.800,-108.090,
+San Juan County Fire District 3 - Cedar Hill Station 1|NM,San Juan,36.940,-107.887,
+San Juan County Fire District 3 - Cedar Hill Station 2|NM,San Juan,36.859,-107.980,
+San Juan County Fire District 4 - La Plata Station 1|NM,San Juan,36.931,-108.191,
+San Juan County Fire District 4 - La Plata Station 2|NM,San Juan,36.831,-108.229,
+San Juan County Fire District 4 Station 42|WA,San Juan,48.445,-122.862,
+San Juan County Fire District 5 - Blanco / Navajo|NM,San Juan,36.724,-107.828,
+San Juan County Fire District 5 Shaw Island Volunteer Fire Department|WA,San Juan,48.572,-122.940,
+San Juan County Fire District 6 - Station 1 Lee Acres|NM,San Juan,36.698,-108.096,
+San Juan County Fire District 7 - Center Point|NM,San Juan,36.874,-107.947,
+San Juan County Fire District 8 - Hart Valley Station 1|NM,San Juan,36.789,-108.035,
+San Juan County Fire District 8 - Hart Valley Station 2|NM,San Juan,36.743,-108.137,
+San Juan County Fire District 9 Sullivan Road|NM,San Juan,36.697,-107.937,
+San Juan County Fire Protection District 4 Station 41|WA,San Juan,48.522,-122.910,
+San Juan County Fire Protection District 4 Station 43|WA,San Juan,48.551,-122.875,
+San Juan County Fire Protection District 4 Station 44|WA,San Juan,48.495,-122.899,
+San Juan County Sheriff's Office|CO,San Juan,37.815,-107.662,;UT,San Juan,37.869,-109.342,;WA,San Juan,48.536,-123.019,
+San Juan County Sheriff's Office Aztec|NM,San Juan,36.824,-108.022,
+San Juan County Sheriff's Office Kirtland|NM,San Juan,36.742,-108.359,
+San Juan County Sheriff's Office Lopez Substation|WA,San Juan,48.522,-122.910,
+San Juan Cove|CA,San Diego,32.780,-117.249,b
+San Juan Day School|NM,Rio Arriba,36.053,-106.071,s
+San Juan Del Rio Catholic School|FL,St. Johns,30.085,-81.636,s
+San Juan Diego Middle School|WI,Racine,42.735,-87.788,s
+San Juan Elementary School|CA,Orange,33.735,-117.811,s;NM,Rio Arriba,36.053,-106.047,s
+San Juan Emergency Medical Services|UT,San Juan,37.624,-109.479,
+San Juan Emergency Medical Services - Blanding|UT,San Juan,37.638,-109.483,
+San Juan Emergency Medical Services - La Sal|UT,San Juan,38.307,-109.272,
+San Juan Emergency Medical Services - Monticello|UT,San Juan,37.871,-109.344,
+San Juan Fellowship United Methodist Church|TX,Dallas,32.801,-96.756,c
+San Juan Fire Department - Bluff Station|UT,San Juan,37.284,-109.554,
+San Juan Fire Department - Eastland Station|UT,San Juan,37.802,-109.135,
+San Juan Fire Department - La Sal|UT,San Juan,38.307,-109.272,
+San Juan Fire Department - Mexican Hat Station|UT,San Juan,37.151,-109.859,
+San Juan Fire Department - Montezuma Creek Station|UT,San Juan,37.260,-109.306,
+San Juan Fire Department - Pack Creek Station|UT,San Juan,38.438,-109.361,
+San Juan Fire Department Monument Valley Station|UT,San Juan,36.999,-110.177,
+San Juan Fire Department Station 1|TX,Hidalgo,26.187,-98.155,
+San Juan Fire Department Station 2|TX,Hidalgo,26.218,-98.150,
+San Juan Forest Service Facility|NV,Nye,39.120,-117.275,
+San Juan Heading|NM,Valencia,34.591,-106.747,
+San Juan Headstart|IL,Winnebago,42.277,-89.118,s
+San Juan High School|CA,Sacramento,38.679,-121.287,s;UT,San Juan,37.630,-109.477,s
+San Juan Hill|AZ,Pima,32.095,-110.480,m;CA,San Bernardino,33.914,-117.738,m;NV,Storey,39.462,-119.403,m;UT,San Juan,37.227,-109.695,m;WA,Snohomish,47.860,-121.342,m
+San Juan Hills Country Club|CA,Orange,33.496,-117.653,
+San Juan Historic District|NM,Grant,32.761,-107.905,
+San Juan Historical Museum|WA,San Juan,48.533,-123.024,
+San Juan Hospital|UT,San Juan,37.874,-109.350,h
+San Juan Hospital Heliport|UT,San Juan,37.872,-109.342,a
+San Juan Island|WA,San Juan,48.541,-123.086,i
+San Juan Island Dam Number One|WA,San Juan,48.545,-123.095,d
+San Juan Island Dam Number Two|WA,San Juan,48.560,-123.088,d
+San Juan Island Emergency Medical Services Frank Wilson Emergency Medical Services Building|WA,San Juan,48.527,-123.030,
+San Juan Island Fire Department Bailer Hill Station 33|WA,San Juan,48.497,-123.113,
+San Juan Island Fire Department Cape San Juan Station 32|WA,San Juan,48.465,-122.966,
+San Juan Island Fire Department Eagle Crest Station 36|WA,San Juan,48.561,-123.092,
+San Juan Island Fire Department Friday Harbor Station 31|WA,San Juan,48.523,-123.023,
+San Juan Island Fire Department Roche Harbor Station 35|WA,San Juan,48.612,-123.148,
+San Juan Island Library|WA,San Juan,48.537,-123.030,
+San Juan Island National Historical Park|WA,San Juan,48.462,-123.005,p
+San Juan Island Transfer Station Solid Waste Facility|WA,San Juan,48.555,-123.033,
+San Juan Island Yacht Club|WA,San Juan,48.538,-123.017,
+San Juan Islands|WA,San Juan,48.583,-122.968,i
+San Juan Islands Museum of Art|WA,San Juan,48.535,-123.016,
+San Juan Islands National Monument|WA,San Juan,48.433,-122.820,p
+San Juan Islands National Wildlife Refuge|WA,San Juan,48.746,-122.837,p
+San Juan Islands Wilderness|WA,San Juan,48.746,-122.837,
+San Juan Lake|AZ,Apache,34.142,-109.673,l
+San Juan Log Ponds|OR,Grant,44.420,-118.971,l
+San Juan Loop Trailhead|CA,Riverside,33.613,-117.427,
+San Juan Mesa|NM,Chaves,33.961,-103.883,m
+San Juan Middle School|TX,Hidalgo,26.179,-98.169,s
+San Juan Mine|AZ,Graham,32.947,-109.651,n;CA,Nevada,39.352,-121.134,n;CO,Dolores,37.706,-108.074,n;CO,Gilpin,39.791,-105.525,n;CO,La Plata,37.260,-107.897,n;CO,San Miguel,37.825,-107.868,n;NM,Luna,32.396,-107.710,n;NM,Sandoval,35.823,-106.970,n;NV,Storey,39.459,-119.400,n
+San Juan Mission|NM,San Juan,36.716,-108.228,c
+San Juan Mission Cemetery|NM,San Juan,36.716,-108.233,g
+San Juan National Forest|CO,La Plata,37.494,-107.650,o
+San Juan North Shopping Center|NM,San Juan,36.748,-108.200,
+San Juan Number 2 Cemetery|TX,Caldwell,29.743,-97.750,g
+San Juan Oaks Golf Club|CA,San Benito,36.821,-121.461,
+San Juan Park|AZ,Pima,32.201,-111.010,p;CA,Orange,33.904,-117.928,p;CA,Sacramento,38.665,-121.287,p;TX,El Paso,31.777,-106.421,p;WA,San Juan,48.543,-123.161,p
+San Juan Park Campground|WA,San Juan,48.543,-123.160,
+San Juan Pass|AZ,Pima,31.931,-111.621,w
+San Juan Peak|NM,Socorro,33.664,-107.332,m
+San Juan Pit|NM,Rio Arriba,36.008,-106.090,n;NM,San Juan,36.725,-108.405,n;NM,San Juan,36.823,-108.201,n
+San Juan Placer Claim|UT,Kane,37.198,-110.893,x
+San Juan Plaza|NM,San Juan,36.740,-108.175,;TX,Starr,26.382,-98.815,p
+San Juan Plaza Shopping Center|AZ,Pima,32.251,-110.961,;CA,Sacramento,38.680,-121.294,
+San Juan Police Department - Administration|TX,Hidalgo,26.187,-98.156,
+San Juan Police Department - Northside Station|TX,Hidalgo,26.218,-98.150,
+San Juan Police Department - Southside Station|TX,Hidalgo,26.176,-98.154,
+San Juan Power Generation Dam|NM,San Juan,36.783,-108.442,d
+San Juan Power Generation Reservoir|NM,San Juan,36.783,-108.442,l
+San Juan Public Library|TX,Hidalgo,26.185,-98.160,
+San Juan Pueblo Community Library|NM,Rio Arriba,36.053,-106.071,
+San Juan Queen Mine|CO,San Juan,37.912,-107.575,n
+San Juan Ranch|AZ,Pima,31.837,-111.267,;CA,Merced,37.081,-120.659,;CA,San Luis Obispo,35.512,-120.206,;CO,Hinsdale,37.782,-107.144,;CO,Hinsdale,38.044,-107.303,;NM,Luna,31.946,-107.634,;TX,Webb,27.767,-99.561,
+San Juan Regional Medical Center|NM,San Juan,36.724,-108.217,h
+San Juan Regional Medical Center Library|NM,San Juan,36.728,-108.219,
+San Juan Regional Rehabilitation Hospital|NM,San Juan,36.726,-108.216,
+San Juan Rehabilitation and Care Center|WA,Skagit,48.505,-122.612,
+San Juan River Bridge Historic Site|NM,San Juan,36.786,-108.687,r
+San Juan Rocks|CA,Orange,33.459,-117.716,i
+San Juan SDA School|NM,San Juan,36.728,-108.219,s
+San Juan Saddle|NM,Socorro,33.648,-107.350,w
+San Juan School|CA,San Benito,36.842,-121.531,s;TX,El Paso,31.777,-106.419,s;TX,Travis,30.254,-97.713,s
+San Juan Shaft Mine|UT,San Juan,38.230,-109.273,n
+San Juan Spring|AZ,Pima,31.923,-111.673,
+San Juan Station|CA,Orange,33.592,-117.514,
+San Juan Stock Driveway|CO,Conejos,37.340,-106.614,t
+San Juan Tank|AZ,Pima,31.832,-111.264,l;AZ,Pima,32.017,-111.293,l;TX,El Paso,31.897,-106.125,l;TX,Webb,27.767,-99.555,l
+San Juan Tanks|AZ,Apache,34.131,-109.686,l
+San Juan Theatre|NY,New York,40.839,-73.940,x
+San Juan Trail|AZ,Pima,32.200,-111.011,t;CA,Orange,33.611,-117.496,t
+San Juan Tunnel|CO,Clear Creek,39.672,-105.808,n
+San Juan Underground Test Mine|NM,San Juan,36.770,-108.440,n
+San Juan United Methodist Church|TX,Hale,34.183,-101.699,c
+San Juan Windmill|TX,Brooks,27.066,-98.063,;TX,Brooks,27.194,-98.240,;TX,Jim Hogg,26.883,-98.515,;TX,Jim Hogg,27.022,-98.815,;TX,Jim Hogg,27.040,-98.599,;TX,Starr,26.666,-98.721,
+San Juan Windmills|TX,Jim Hogg,26.784,-98.717,
+San Juan de Los Lagos Church|TX,Bexar,29.422,-98.536,c
+San Juan del rio Church|FL,St. Johns,30.085,-81.636,c
+San Julian School|CA,Santa Barbara,34.526,-120.335,sx
+San Justo Reservoir|CA,San Benito,36.821,-121.444,l

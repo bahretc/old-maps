@@ -1,0 +1,119 @@
+Doe Bay|SC,Horry,34.169,-79.106,q;WA,San Juan,48.638,-122.783,b
+Doe Branch Park|TX,Denton,33.182,-96.944,px
+Doe Branch School|NC,Madison,35.852,-82.783,s
+Doe Butte|OR,Klamath,43.034,-121.427,m
+Doe Camp|OR,Curry,42.920,-124.267,;OR,Harney,42.837,-118.616,
+Doe Cemetery|NH,Belknap,43.607,-71.467,g;NH,Rockingham,43.064,-71.000,g
+Doe Creek|NC,Hyde,35.365,-76.241,b
+Doe Creek Campground|OR,Josephine,42.658,-123.647,
+Doe Creek Cemetery|IN,Putnam,39.501,-86.841,g
+Doe Creek Church|TN,Henderson,35.470,-88.248,c
+Doe Creek Lake|TN,White,35.958,-85.307,l;TN,White,35.959,-85.303,l
+Doe Creek Lake Dam|TN,White,35.958,-85.307,d
+Doe Creek Middle School|IN,Hancock,39.752,-85.912,s
+Doe Creek School|KY,Estill,37.671,-83.930,s;TN,Henderson,35.470,-88.247,sx
+Doe Dam|WY,Converse,43.073,-105.489,d
+Doe Eddy|GA,Long,31.645,-81.792,b
+Doe Elementary School|TN,Johnson,36.437,-81.913,s
+Doe Gap|MO,Madison,37.523,-90.469,w;OR,Curry,42.131,-123.871,w
+Doe Head Swamp|FL,Bay,30.343,-85.971,q
+Doe Hill|ME,Piscataquis,45.265,-69.534,m;VA,Highland,38.387,-79.520,m
+Doe Hill Mountain|NC,Avery,35.971,-81.973,m
+Doe Hill School|VA,Highland,38.433,-79.446,sx
+Doe Hollow Gap|VA,Tazewell,37.175,-81.346,w
+Doe Island|ME,Penobscot,45.270,-68.711,i;MN,Mille Lacs,46.202,-93.507,i;OR,Jackson,42.244,-122.408,i;OR,Malheur,43.353,-117.308,i;WA,San Juan,48.633,-122.787,i
+Doe Island Marine State Park|WA,San Juan,48.633,-122.787,p
+Doe Knob|NC,Clay,35.082,-83.601,m;NC,Swain,35.526,-83.820,m
+Doe Knoll|UT,Wasatch,40.239,-111.201,m
+Doe Lake|CA,Fresno,37.043,-118.502,l;CA,Napa,38.594,-122.474,l;CA,Trinity,41.168,-122.801,l;CA,Tuolumne,38.036,-119.468,l;FL,Marion,29.038,-81.822,l;FL,Orange,28.375,-81.640,l;GA,Brantley,31.180,-81.869,l;ID,Idaho,46.002,-115.088,l;ID,Lemhi,45.098,-114.599,l;LA,East Carroll,32.979,-91.203,l;MI,Alger,46.260,-86.677,l;MI,Cheboygan,45.211,-84.495,l;MI,Iron,46.412,-88.987,l;MN,Cass,46.357,-94.605,l;MN,Cook,48.026,-90.781,l;MN,Hubbard,46.951,-94.683,l;MN,Itasca,47.519,-93.645,l;MN,Itasca,47.576,-93.508,l;WA,Stevens,48.261,-117.827,l;WI,Vilas,46.226,-89.632,l
+Doe Lake Boat Ramp|FL,Marion,29.037,-81.826,
+Doe Lake Camp|FL,Marion,29.041,-81.821,
+Doe Lake Campground|FL,Marion,29.038,-81.826,
+Doe Landing|SC,Berkeley,33.278,-79.606,
+Doe Library|CA,Alameda,37.872,-122.259,
+Doe Mountain|AZ,Yavapai,34.891,-111.859,m;CA,Tehama,40.349,-121.506,m;OR,Benton,44.433,-123.591,m;OR,Lake,42.462,-120.572,m;OR,Linn,44.366,-122.501,m;TN,Johnson,36.427,-81.867,m;VA,Giles,37.355,-80.569,m;WA,Okanogan,48.725,-120.188,m
+Doe Mountain Ski Area|PA,Berks,40.475,-75.629,
+Doe Orchards|MA,Middlesex,42.545,-71.577,
+Doe Peak|AZ,Maricopa,33.942,-112.179,m;CA,Glenn,39.710,-122.657,m;CA,Siskiyou,41.506,-121.741,m;OR,Jackson,42.014,-122.776,m
+Doe Point|ID,Boise,43.755,-116.096,m;NH,Belknap,43.610,-71.460,;OR,Jackson,42.393,-122.325,;OR,Wallowa,45.510,-116.781,m;SC,Beaufort,32.432,-80.562,
+Doe Point Recreation Site|OR,Jackson,42.393,-122.324,
+Doe Point Reservoir|CO,Dolores,37.723,-108.718,l
+Doe Pond|FL,Marion,29.019,-81.731,l;FL,Marion,29.441,-82.377,l;FL,Sumter,28.626,-82.042,l;MA,Hampden,42.176,-72.702,l;ME,Piscataquis,45.272,-69.546,l;NY,Herkimer,43.687,-74.838,l;NY,Herkimer,43.795,-74.955,l;NY,Oneida,43.510,-75.197,l
+Doe Pond Church|SC,Allendale,33.040,-81.435,c
+Doe Ponds|TX,Hardin,30.451,-94.573,l
+Doe Reseeding Reservoir|CO,Dolores,37.679,-108.712,l
+Doe Reservoir|OR,Crook,44.282,-120.023,l;OR,Malheur,43.372,-117.833,l;WY,Converse,43.075,-105.493,l
+Doe Ridge Baptist Church|NC,Watauga,36.256,-81.697,c
+Doe Ridge Trail|CA,San Mateo,37.209,-122.310,t;CA,Trinity,40.117,-123.092,t
+Doe River Church|TN,Carter,36.316,-82.199,c
+Doe Rock|CA,Mendocino,38.892,-122.969,m
+Doe Run Cemetery|MO,Reynolds,37.151,-90.849,g;VA,Patrick,36.618,-80.546,g
+Doe Run Christian Church|VA,Franklin,36.972,-79.817,c
+Doe Run Church|MO,Reynolds,37.193,-90.910,cx;PA,Chester,39.949,-75.792,c;VA,Patrick,36.618,-80.546,c
+Doe Run Creek Historic District Historical Marker|KY,Meade,37.949,-86.138,p
+Doe Run Elementary School|PA,Lancaster,40.174,-76.372,s
+Doe Run Fire Protection District|MO,St. Francois,37.744,-90.495,
+Doe Run Friends Cemetery|PA,Chester,39.889,-75.872,g
+Doe Run Lake Park|KY,Kenton,38.987,-84.558,p
+Doe Run Lead Mines|MO,St. Francois,37.743,-90.501,n
+Doe Run Memorial Cemetery|MO,St. Francois,37.745,-90.488,g
+Doe Run Mill|KY,Meade,37.960,-86.121,
+Doe Run Presbyterian Cemetery|PA,Chester,39.949,-75.790,g
+Doe Run School|MO,Ralls,39.586,-91.446,sx
+Doe Run Station|PA,Chester,39.916,-75.835,
+Doe Run Trail|PA,Lycoming,41.526,-76.891,t
+Doe Spring Guard Station|OR,Harney,43.801,-119.770,
+Doe Station|TN,Johnson,36.376,-81.937,x
+Doe Swamp|NY,Lewis,44.052,-75.263,q;OR,Coos,42.866,-123.913,q
+Doe Tank|AZ,Coconino,35.320,-112.310,l;AZ,Coconino,35.400,-112.465,l;AZ,Gila,33.926,-110.675,l;AZ,Navajo,34.368,-110.345,l;AZ,Yavapai,34.135,-111.802,l;AZ,Yavapai,34.451,-111.745,l;AZ,Yavapai,34.742,-111.647,l;NM,Catron,33.348,-108.975,l;NM,Catron,33.525,-107.865,l;NM,Lincoln,33.866,-105.817,l
+Doe Valley Church|TN,Johnson,36.453,-81.899,c
+Doe Valley Lake|KY,Meade,37.984,-86.103,l
+Doe Valley Mine|TN,Johnson,36.434,-81.922,n
+Doe Valley School|TN,Johnson,36.447,-81.896,sx
+Doe Valley Volunteer Fire Department|TN,Johnson,36.451,-81.899,
+Doeblin School|MO,St. Charles,38.716,-90.933,sx
+Doecher Cemetery|MO,Gasconade,38.641,-91.510,g
+Doedyns Elementary School|TX,Hidalgo,26.202,-98.153,s
+Doedyns School|TX,Hidalgo,26.198,-98.154,s
+Doefoot Mountain|VA,Amherst,37.758,-79.146,m
+Doehead Bay|NC,Columbus,34.361,-78.414,q
+Doehead Mountain|OR,Douglas,43.204,-122.618,m
+Doelger Ranch|CA,Sonoma,38.590,-123.012,
+Doelle Lakes|WA,Chelan,47.693,-121.007,l
+Doelle School|WI,Buffalo,44.188,-91.622,sx
+Doelz Dam|CO,Ouray,38.208,-107.766,d
+Doelz Reservoir|CO,Ouray,38.208,-107.765,l
+Doemel Point|WI,Winnebago,44.037,-88.510,
+Doeneir Field|IL,LaSalle,41.557,-89.115,
+Doer Mine|ID,Latah,46.881,-116.572,n
+Doer School|MO,Franklin,38.348,-91.119,s
+Doerfler Lake|MN,Wright,45.091,-94.037,l
+Doerfler School|WI,Milwaukee,43.020,-87.952,s
+Doerhoefer Park|IL,DuPage,41.812,-88.017,p
+Doering E12.129 Dam|WI,Lincoln,45.360,-89.517,d
+Doering Farms Airfield|WI,Washington,43.199,-88.333,a
+Doering School|OH,Auglaize,40.605,-84.268,sx;WI,Lincoln,45.236,-89.467,sx
+Doerings Port Airport|IL,Whiteside,41.686,-89.903,ax
+Doernbecher Childrens Hospital|OR,Multnomah,45.498,-122.686,h
+Doerner Creek Reservoir|OR,Douglas,43.242,-123.528,l
+Doerner Reservoir|OR,Douglas,43.296,-123.484,l
+Doerr Lake|MI,Huron,43.966,-83.255,l
+Doerr Park|CA,Santa Clara,37.274,-121.917,p
+Doerr School|MI,Saginaw,43.422,-83.900,s
+Doerre Intermediate School|TX,Harris,30.030,-95.549,s
+Doerrs Pond|CT,Hartford,41.652,-72.793,l
+Doersch Dam|OK,Ellis,36.547,-99.780,d
+Doersch Reservoir|OK,Ellis,36.547,-99.782,l
+Doerun Baptist Church|GA,Colquitt,31.319,-83.920,c
+Doerun City Cemetery|GA,Colquitt,31.324,-83.915,g
+Doerun Elementary School|GA,Colquitt,31.322,-83.916,s
+Doerun High School|GA,Colquitt,31.322,-83.915,sx
+Doerun Police Dept|GA,Colquitt,31.320,-83.920,
+Doerun Public School|GA,Colquitt,31.323,-83.917,sx
+Does Hammock|VA,Accomack,37.905,-75.890,i
+Doesitall Dam|MT,Liberty,48.725,-111.134,d
+Doeskin Butte|OR,Klamath,43.055,-121.406,m
+Doeskin Hill|MA,Middlesex,42.346,-71.456,m
+Doeskin School|IL,Hamilton,38.188,-88.390,sx
+Doeskin Tank|AZ,Yavapai,34.467,-111.693,l
+Doeville School|TN,Johnson,36.403,-81.966,sx
