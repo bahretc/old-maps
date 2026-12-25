@@ -114,7 +114,7 @@
       const was = cur(), left = new Map(live); live = new Map();
       next.forEach(s => { let k = left.has(s.key) && (s.kind !== 'map' || left.get(s.key).stop.id === s.id || same(left.get(s.key).stop, s)) ? s.key : null; if (!k && s.kind === 'map') k = [...left.keys()].find(k => left.get(k).stop && same(left.get(k).stop, s)); if (k) { const l = left.get(k); left.delete(k); if (l.stop) l.stop = s; live.set(s.key, l); } });
       const y = wantYear ?? (was ? (was.kind === 'today' ? 9999 : was.year) : null); stops = next;
-      let i = wantId ? next.findIndex(s => s.id === wantId) : -1; if (i < 0) i = y === null ? Math.max(0, next.findIndex(s => s.kind !== 'map' || s.cls < 3)) : next.reduce((m, s, k) => { const d = Math.abs((s.kind === 'today' ? 9999 : s.year) - y); return d < m[0] ? [d, k] : m; }, [1e9, 0])[1];
+      let i = wantId ? next.findIndex(s => s.id === wantId && (y === null || s.year === y)) : -1; if (i < 0) i = y === null ? Math.max(0, next.findIndex(s => s.kind !== 'map' || s.cls < 3)) : next.reduce((m, s, k) => { const d = Math.abs((s.kind === 'today' ? 9999 : s.year) - y); return d < m[0] ? [d, k] : m; }, [1e9, 0])[1];
       left.forEach(l => { if (l === shown && !ghost) { ghost = l; shown = null; order(l, 0); fade(l, 1); } else { if (l === shown) shown = null; map.removeLayer(l); } });
       cancelAnimationFrame(anim); pos = goal = i; drawBar(); ensure(i); paint(); label(); settle();
       if (!old.length) tell('No old maps here. They cover the lower 48 states.'); else if (said === 'none') hush();
