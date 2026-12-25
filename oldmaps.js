@@ -20,13 +20,33 @@ const OldMaps = (() => {
       return (lat, lon) => { const q = r(lat * R), th = n * (lon * R - lon0); return [fe + q * Math.sin(th), fn + r0 - q * Math.cos(th)]; }; }
     throw Error('projection ' + kind);
   };
-  // --- reading files: a few requests at a time, each asked for once
-  let busy = 0; const line = [], next = () => { while (busy < 6 && line.length) { const j = line.pop(); if (j.want && j.want.every(w => w.gone)) { j.no(Error('not needed')); continue; } busy++; j.go().finally(() => { busy--; next(); }); } };
-  const range = (url, a, b, want, whole = true) => new Promise((ok, no) => { const go = async () => { for (let i = 0; ; i++) try { const r = await fetch(url, { headers: { Range: `bytes=${a}-${b}` }, cache: 'no-store' }); if (r.status !== 206) throw Error('HTTP ' + r.status); OldMaps.stats.requests++; const d = await r.arrayBuffer(); if (whole && d.byteLength !== b - a + 1) throw Error('cut short'); OldMaps.stats.bytes += d.byteLength; ok(new Uint8Array(d)); return; } catch (x) { if (i > 1) { no(x); return; } await new Promise(z => setTimeout(z, 400 * (i + 1))); } }; line.push({ go, no, want }); next(); });
+  // --- reading files: six requests at a time (a browser opens no more to this store), the newest first, each piece asked for once.
+  // A read that falls silent is dropped and asked for again: after 12 seconds, or after 6 when others are waiting for its place. One that nobody needs any more gives up its place at once.
+  const line = [], reads = new Set(); let tick = 0;
+  const unwanted = j => j.want.every(w => w.gone), drop = (j, why) => { if (!j.why) { j.why = why; j.ctl.abort(); } };
+  const tend = () => {
+    clearTimeout(tick); const now = Date.now(), full = line.length > 0 && reads.size > 5;
+    reads.forEach(j => { if (line.length && unwanted(j)) drop(j, 'not needed'); else if (now - j.heard > (full ? 6000 : 12000)) { OldMaps.stats.slow++; drop(j, 'slow'); } });
+    while (reads.size < 6 && line.length) { const j = line.pop(); if (unwanted(j)) j.no(Error('not needed')); else read(j); }
+    if (reads.size) tick = setTimeout(tend, 1000);
+  };
+  const read = async j => {
+    let x = null; j.why = ''; j.heard = Date.now(); j.ctl = new AbortController(); reads.add(j);
+    try {
+      const r = await fetch(j.url, { headers: { Range: `bytes=${j.a}-${j.b}` }, cache: 'no-store', signal: j.ctl.signal }); if (r.status !== 206) throw Error('HTTP ' + r.status); OldMaps.stats.requests++;
+      const d = new Uint8Array(j.b - j.a + 1), body = r.body.getReader(); let n = 0; for (;;) { j.heard = Date.now(); const p = await body.read(); if (p.done) break; OldMaps.stats.heard = Date.now(); d.set(p.value, n); n += p.value.length; }
+      if (j.whole && n < d.length) throw Error('cut short'); OldMaps.stats.bytes += n; j.ok(n < d.length ? d.slice(0, n) : d);
+    } catch (e) { x = e; }
+    reads.delete(j); const why = j.why;
+    if (x) { if (why === 'not needed' || unwanted(j)) j.no(Error('not needed')); else if (why !== 'again' && ++j.tries > 2) j.no(why ? Error(why) : x); else setTimeout(() => { why === 'slow' ? line.unshift(j) : line.push(j); tend(); }, why ? 0 : 400 * j.tries); }
+    tend();
+  };
+  const nudge = loud => reads.forEach(j => { if (Date.now() - j.heard > (loud ? 1000 : 4000)) drop(j, 'again'); }); // the signal is back, or someone tapped Try again (loud): start over with whatever has been silent
+  const range = (url, a, b, want, whole = true) => new Promise((ok, no) => { line.push({ url, a, b, want, whole, ok, no, tries: 0 }); tend(); });
   const heads = new Map(), pieces = new Map(); let held = 0;
-  const head = path => { if (!heads.has(path)) heads.set(path, open(path).catch(x => { heads.delete(path); throw x; })); return heads.get(path); };
-  const open = async path => {
-    const url = STORE + path, b = await range(url, 0, 32767, null, false), v = new DataView(b.buffer); if (v.getUint16(0) !== 0x4949 || v.getUint16(2, true) !== 42) throw Error('not a map file');
+  const head = (path, who = {}) => { let h = heads.get(path); if (h) { if (h.want) h.want.push(who); return h; } const want = [who]; h = open(path, want).then(m => { h.want = null; return m; }, x => { heads.delete(path); throw x; }); h.want = want; heads.set(path, h); return h; };
+  const open = async (path, want) => {
+    const url = STORE + path, b = await range(url, 0, 32767, want, false), v = new DataView(b.buffer); if (v.getUint16(0) !== 0x4949 || v.getUint16(2, true) !== 42) throw Error('not a map file');
     const size = { 1: 1, 2: 1, 3: 2, 4: 4, 12: 8, 16: 8 }, levels = []; let off = v.getUint32(4, true), geo = null;
     while (off) { const n = v.getUint16(off, true), t = {}; for (let i = 0; i < n; i++) { const p = off + 2 + 12 * i, ty = v.getUint16(p + 2, true), ct = v.getUint32(p + 4, true), z = size[ty] || 1; t[v.getUint16(p, true)] = [ty, ct, z * ct > 4 ? v.getUint32(p + 8, true) : p + 8]; }
       const arr = k => { if (!t[k]) return []; const [ty, ct, o] = t[k]; if (o + ct * size[ty] > b.length) throw Error('header too long'); return Array.from({ length: ct }, (_, i) => ty === 3 ? v.getUint16(o + 2 * i, true) : ty === 4 ? v.getUint32(o + 4 * i, true) : ty === 12 ? v.getFloat64(o + 8 * i, true) : b[o + i]); };
@@ -55,7 +75,7 @@ const OldMaps = (() => {
   const lat = (y, z) => Math.atan(Math.sinh(Math.PI * (1 - 2 * y / 2 ** z))) / R, lon = (x, z) => x / 2 ** z * 360 - 180;
   const prepare = (n, z, x, y, s, who) => ready(n, z, x, y, s, who).catch(e => { if (e.message === 'not needed' && !who.gone) return ready(n, z, x, y, s, who); throw e; });
   const ready = async (n, z, x, y, s, who) => {
-    const [ou, ov] = s.off || [0, 0], m = await head(s.path), at = (a, b) => m.at(a - ou, b - ov), A = at(lat(y, z), lon(x, z)), B = at(lat(y, z), lon(x + 1, z)), C = at(lat(y + 1, z), lon(x, z)), D = at(lat(y + 1, z), lon(x + 1, z)), per = Math.hypot(B[0] - A[0], B[1] - A[1]) / n;
+    const [ou, ov] = s.off || [0, 0], m = await head(s.path, who), at = (a, b) => m.at(a - ou, b - ov), A = at(lat(y, z), lon(x, z)), B = at(lat(y, z), lon(x + 1, z)), C = at(lat(y + 1, z), lon(x, z)), D = at(lat(y + 1, z), lon(x + 1, z)), per = Math.hypot(B[0] - A[0], B[1] - A[1]) / n;
     let k = 0; while (k + 1 < m.levels.length && m.levels[k + 1].s <= per * 1.25) k++; const l = m.levels[k], q = l.s, xs = [A[0], B[0], C[0], D[0]], ys = [A[1], B[1], C[1], D[1]], cl = (v, a, b) => Math.max(a, Math.min(b, v));
     const [N, S, W, E] = s.edge, mx = (W + E) / 2, my = (N + S) / 2, cut = [[N, W], [N, mx], [N, E], [my, E], [S, E], [S, mx], [S, W], [my, W]].map(p => m.px(p[0] - ou, p[1] - ov));
     const x0 = Math.max(Math.min(...xs), Math.min(...cut.map(p => p[0]))) / q - 2, x1 = Math.min(Math.max(...xs), Math.max(...cut.map(p => p[0]))) / q + 2, y0 = Math.max(Math.min(...ys), Math.min(...cut.map(p => p[1]))) / q - 2, y1 = Math.min(Math.max(...ys), Math.max(...cut.map(p => p[1]))) / q + 2; if (x1 <= x0 || y1 <= y0) return () => {};
@@ -66,6 +86,6 @@ const OldMaps = (() => {
     return ctx => { ctx.save(); ctx.beginPath(); cut.forEach(([u, v], i) => ctx[i ? 'lineTo' : 'moveTo'](T[0] * u + T[2] * v + T[4], T[1] * u + T[3] * v + T[5])); ctx.closePath(); ctx.clip(); ctx.imageSmoothingQuality = 'high'; ctx.transform(...T); ctx.transform(q, 0, 0, q, c0 * l.tw * q, r0 * l.th * q); ctx.drawImage(o, 0, 0); ctx.restore(); o.width = 0; };
   };
   const draw = async (ctx, n, z, x, y, s) => (await prepare(n, z, x, y, s, {}))(ctx);
-  return { prepare, draw, head, toOld, project, stats: { requests: 0, bytes: 0, again: 0, mended: 0 }, tile: { lat, lon }, STORE };
+  return { prepare, draw, head, sweep: tend, nudge, toOld, project, stats: { heard: 0, requests: 0, bytes: 0, slow: 0, again: 0, mended: 0 }, tile: { lat, lon }, STORE };
 })();
 if (typeof module !== 'undefined') module.exports = OldMaps;

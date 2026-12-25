@@ -505,7 +505,7 @@ San Felipe Pueblo|NM,Sandoval,35.4339,-106.4467,13
 San Fernando|CA,Los Angeles,34.2819,-118.4390,15;TX,Starr,26.4033,-98.8351,4
 San Fernando Colonia|TX,Starr,26.4053,-98.8364,0
 San Fidel|NM,Cibola,35.0823,-107.5992,11
-San Francisco|CA,Marin,37.7272,-123.0322,20;CA,San Francisco,37.7750,-122.4194,0;NM,Socorro,34.3959,-106.8392,0;TX,Brewster,29.8935,-102.4040,0
+San Francisco|CA,San Francisco,37.7750,-122.4194,20;NM,Socorro,34.3959,-106.8392,0;TX,Brewster,29.8935,-102.4040,0
 San Francisco County|CA,,37.778,-122.443,c
 San Francisco Plaza|NM,Catron,33.6934,-108.7662,0
 San Francisco Potano|FL,Alachua,29.8836,-82.5665,x

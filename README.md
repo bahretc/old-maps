@@ -4,11 +4,17 @@ Old government maps of any spot in the lower 48 states, lined up with today. Dra
 
 **This is a rough test page.** It draws straight from free public map servers. There are no accounts and no ads, and it doesn't record what you do.
 
+The page is hosted on GitHub Pages. GitHub, like most web hosts, logs the IP addresses of visitors ([what GitHub says about it](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection)). The maps and photos come from the public servers listed below, so those servers see which area you look at, and an address you type goes to the Census Bureau to be looked up.
+
 ## Where things come from
 
 - **Old maps and place names:** US Geological Survey.
 - **Street names, addresses and towns:** US Census Bureau. This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau.
 - **Photos:** USGS and USDA, NC OneMap, VGIN, Florida DEP, the University of South Florida, and the DC Office of the Chief Technology Officer ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), cropped and resized).
 - **Map viewer:** Leaflet, see `lib/LICENSE.txt`. **Lettering:** Overpass, see `font/LICENSE.txt`.
+
+## Accessibility
+
+Built and checked against WCAG 2.1 AA: it works with a keyboard alone, with large text, in dark mode and with high-contrast settings, and nothing depends on color alone. There is a "Black and white, stronger lines" switch for old maps that are hard to read. It has been checked with automated tools and by hand in a browser, but not yet with real screen readers. If something doesn't work for you, please open an issue.
 
 Old maps can be off by a few hundred feet, so don't use them to find a property line.

@@ -15,25 +15,31 @@
 </head>
 <body>
 <main>
+ <h1 class="sr">Old maps of where you are</h1>
+ <p id="hear" class="sr" aria-live="polite"></p>
  <div class="stage">
-  <div id="map" aria-label="Map"></div>
+  <div id="map" role="application" aria-roledescription="map" aria-label="Map" aria-describedby="keys"></div>
+  <p id="keys" class="sr">Arrow keys move the map. Plus and minus zoom. Enter puts a pin in the middle.</p>
 
   <div class="top">
-    <form id="find" role="search">
+    <form id="find" role="search" onsubmit="window.early = 1; return false">
       <input id="q" type="search" enterkeyhint="search" autocomplete="off" autocorrect="off" autocapitalize="words" spellcheck="false" placeholder="Address or place" aria-label="Address or place">
       <button class="go" aria-label="Search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5.5 5.5"/></svg></button>
     </form>
     <button id="places" type="button">Places</button>
   </div>
   <ul id="hits" aria-label="Places found" hidden></ul>
-  <p id="say" role="status" hidden></p>
+  <p id="say" hidden></p>
 
   <div class="low">
     <div class="tools">
       <button id="names" type="button" aria-pressed="false"><i></i>Street names</button>
-      <button id="me" type="button" aria-label="Show where I am"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="1.6" class="f"/><path d="M12 1.5V6M12 18v4.5M1.5 12H6M18 12h4.5"/></svg></button>
+      <div class="side">
+      <div class="zoom"><button id="zin" type="button" aria-label="Zoom in"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button><button id="zout" type="button" aria-label="Zoom out"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button></div>
+      <button id="me" type="button" aria-pressed="false" aria-label="Show where I am"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="1.6" class="f"/><path d="M12 1.5V6M12 18v4.5M1.5 12H6M18 12h4.5"/></svg></button>
+      </div>
     </div>
-    <section id="card" hidden>
+    <section id="card" aria-label="About this spot" hidden>
       <div class="text"><h2></h2><p></p>
       <div class="row"><button id="here" type="button">Where I am now</button><button id="browse" type="button">Pick a place</button></div></div>
       <button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
@@ -42,14 +48,15 @@
  </div>
  <section class="panel">
   <div id="busy" hidden></div>
-  <div class="head"><p id="now"><b></b> <span></span></p><div class="two"><button id="sendb" type="button">Send</button><button id="about" type="button">About</button></div></div>
+  <div class="head"><button id="now" type="button" aria-haspopup="dialog" aria-describedby="all"><b></b> <span></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></button><span id="all" hidden>Opens a list of every year here</span><div class="two"><button id="sendb" type="button">Send</button><button id="about" type="button">About</button></div></div>
   <p id="sub"></p>
-  <div id="bar" role="slider" tabindex="0" aria-label="Year"><div class="segs"></div><div class="grip"><i></i></div></div>
+  <div class="slide"><button id="older" type="button" aria-label="Older"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><div id="bar" role="slider" tabindex="0" aria-label="Year"><div class="segs"></div><div class="grip"><i></i></div></div><button id="newer" type="button" aria-label="Newer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
   <div id="ticks"></div>
  </section>
 </main>
 
 <dialog id="list" aria-label="Places worth a look"><header><h2>Places worth a look</h2><button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header><nav></nav><div class="body"></div></dialog>
+<dialog id="years" aria-label="Every year here"><header><h2>Every year here</h2><button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header><div class="body"></div></dialog>
 <dialog id="send" aria-label="Then and now"><header><h2>Then and now</h2><button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header><div class="body"></div></dialog>
 <dialog id="info" aria-label="About this map"><header><h2>About this map</h2><button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header><div class="body"></div></dialog>
 
