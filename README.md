@@ -10,7 +10,8 @@ The page is hosted on GitHub Pages. GitHub, like most web hosts, logs the IP add
 
 - **Old maps and place names:** US Geological Survey.
 - **Street names, addresses and towns:** US Census Bureau. This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau.
-- **Photos:** USGS and USDA, NC OneMap, VGIN, Florida DEP, the University of South Florida, and the DC Office of the Chief Technology Officer ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), cropped and resized).
+- **Photos:** USGS and USDA, NC OneMap, the North Carolina Department of Transportation, VGIN, Florida DEP, the University of South Florida, and the DC Office of the Chief Technology Officer ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), cropped and resized).
+- **More old maps and photos:** county, city, state, university and library servers, OldInsuranceMaps.net and others. Each one is credited next to its year and on [the sources page](https://bahretc.github.io/old-maps/sources.html), with its terms. Some allow free, non-commercial use only.
 - **Map viewer:** Leaflet, see `lib/LICENSE.txt`. **Lettering:** Overpass, see `font/LICENSE.txt`.
 
 ## Accessibility
