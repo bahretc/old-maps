@@ -3,13 +3,13 @@
 (window.YEARS ||= []).push(kit => {
   const { L, map, file, Tiles, Cut, Squares, cutUrl, fine, M, inside, within, changed } = kit;
   // rough boxes: which list to get. us: the whole country, looked at last
-  const BOX = { nc: [-84.4, 33.7, -75.3, 36.7], va: [-83.8, 36.4, -75.1, 39.6], dc: [-77.2, 38.75, -76.85, 39.05], ca: [-124.6, 32.4, -114, 42.1], fl: [-87.8, 24.3, -79.8, 31.1], us: [-125, 24, -66, 50] };
+  const BOX = { nc: [-84.4, 33.7, -75.3, 36.7], va: [-83.8, 36.4, -75.1, 39.6], dc: [-77.2, 38.75, -76.85, 39.05], ca: [-124.6, 32.4, -114, 42.1], fl: [-87.8, 24.3, -79.8, 31.1], ny: [-79.8, 40.45, -71.8, 45.05], us: [-125, 24, -66, 50] };
   const lists = new Map(), list = k => { if (!lists.has(k)) { lists.set(k, null); const go = n => file(`more/${k}.json`).then(d => { lists.set(k, d.map(open)); changed(); }, () => setTimeout(go, [4000, 15000, 60000][Math.min(n, 2)], n + 1)); go(0); } return lists.get(k) || []; };
   const ring = (a, k) => { const out = []; let x = 0, y = 0; for (let i = 0; i < a.length; i += 2) out.push([(x += a[i]) / k, (y += a[i + 1]) / k]); return out; };
   const open = e => { if (e.f) { e.f = e.f.map(a => ring(a, 1e4)); const p = e.f.flat(), x = p.map(q => q[0]), y = p.map(q => q[1]); e.v = [Math.min(...x), Math.min(...y), Math.max(...x), Math.max(...y)]; } else if (e.v) e.v = e.v.map(v => v / 1e4); if (e.g) e.g = new Map(e.g.map(r => [r[0], r.slice(1)])); return e; };
   const G = .0009, over = (e, x, y) => { // is there something of this one at the spot? f: its outlines (a hole is an outline inside an outline). g: rows of small squares
     if (e.v && (x < e.v[0] || x > e.v[2] || y < e.v[1] || y > e.v[3])) return false;
-    if (e.g) { const r = e.g.get(Math.floor(y / G)), c = Math.floor(x / G); if (!r) return false; for (let i = 0; i < r.length; i += 2) if (c >= r[i] && c <= r[i + 1]) return true; return false; }
+    if (e.g) { const w = e.gc || G, r = e.g.get(Math.floor(y / w)), c = Math.floor(x / w); if (!r) return false; for (let i = 0; i < r.length; i += 2) if (c >= r[i] && c <= r[i + 1]) return true; return false; }
     return !e.f || e.f.filter(p => inside(p, x, y)).length % 2 > 0;
   };
 
@@ -40,9 +40,10 @@
   };
 
   // --- town maps that are still in separate sheets: every sheet is cut to its own outline, or its margins would cover the next one ----
+  const FIX = 'https://bahretc.github.io/old-maps/more/fix/'; // 30 atlas pages whose outline crossed itself, so the map server refused them. These are the library's own records with the outline redrawn; the server reads them from here
   const oim = u => u.replace(/(\{y\})\.png\?/, '$1.webp?'); // their server also draws WebP: a tenth of the size of PNG, and still see-through outside the sheet
   const TILE = /\/cog\/tiles\/WebMercatorQuad\/\{z\}\/\{x\}\/\{y\}\.\w+\?tilesize=\d+&/;
-  const sets = new Map(), set = e => { if (!sets.has(e.q)) sets.set(e.q, file(`more/t/${e.q}.json`).then(d => d.s.map(([u, b, m]) => { const s = { u: oim(d.u + u), b: b.map(v => v / 1e5), m: m.map(a => ring(a, 1e5)) }, [l, dn] = merc(s.b[1], s.b[0]), [r, t] = merc(s.b[3], s.b[2]); s.B = [l, dn, r, t]; s.d = Math.max(r - l, t - dn); s.w = TILE.test(s.u); return s; })).catch(x => { sets.delete(e.q); throw x; })); return sets.get(e.q); };
+  const sets = new Map(), set = e => { if (!sets.has(e.q)) sets.set(e.q, file(`more/t/${e.q}.json`).then(d => d.s.map(([u, b, m]) => { const s = { u: u[0] === '!' ? `https://allmaps.xyz/{z}/{x}/{y}@2x.png?url=${FIX}${u.slice(1)}.json` : oim(d.u + u + (d.v || '')), b: b.map(v => v / 1e5), m: m.map(a => ring(a, 1e5)) }, [l, dn] = merc(s.b[1], s.b[0]), [r, t] = merc(s.b[3], s.b[2]); s.B = [l, dn, r, t]; s.d = Math.max(r - l, t - dn); s.w = TILE.test(s.u); return s; })).catch(x => { sets.delete(e.q); throw x; })); return sets.get(e.q); };
   // far out, one small picture of the whole sheet does for every square it touches: one request a sheet, not one for each square of each sheet
   const whole = (s, need) => s.u.replace(TILE, `/cog/preview.webp?max_size=${need <= 150 ? 128 : need <= 300 ? 256 : need <= 620 ? 512 : 1024}&`);
   const parts = (S, b, px, z) => { const far = [], close = []; for (const s of S) { if (s.B[0] >= b[2] || s.B[2] <= b[0] || s.B[1] >= b[3] || s.B[3] <= b[1]) continue; (s.w && s.d * px <= 1300 ? far : close).push(s); } return far.map(s => ({ s, u: whole(s, s.d * px), b: s.B })).concat(cuts(close, b, z)); };
@@ -50,7 +51,7 @@
   const pics = new Map(); let held = 0;
   const pic = u => {
     let o = pics.get(u); if (o) { pics.delete(u); pics.set(u, o); return o.p; } o = { n: 0 };
-    o.p = (async () => { for (let i = 1; ; i++) try { const b = await within(20000 * i, signal => fetch(i > 1 ? `${u}&try=${i}` : u, { signal }).then(r => Send.gone(r) ? null : r.ok && !Send.broken(r) ? r.blob() : Promise.reject(Error('HTTP ' + r.status)))), im = b && await createImageBitmap(b); if (im && pics.get(u) === o) { held += o.n = im.width * im.height; for (const [k, q] of pics) { if (held <= 24e6 || q === o) break; if (!q.n) continue; held -= q.n; pics.delete(k); } } return im; } catch (x) { if (i > 2) throw x; await new Promise(k => setTimeout(k, 500 * i)); } })();
+    o.p = (async () => { for (let i = 1; ; i++) try { const b = await within(20000 * i, signal => fetch(i > 1 ? `${u}${u.includes('?') ? '&' : '?'}try=${i}` : u, { signal }).then(r => Send.gone(r) ? null : r.ok && !Send.broken(r) ? r.blob() : Promise.reject(Error('HTTP ' + r.status)))), im = b && await createImageBitmap(b); if (im && pics.get(u) === o) { held += o.n = im.width * im.height; for (const [k, q] of pics) { if (held <= 24e6 || q === o) break; if (!q.n) continue; held -= q.n; pics.delete(k); } } return im; } catch (x) { if (i > 2) throw x; await new Promise(k => setTimeout(k, 500 * i)); } })();
     pics.set(u, o); o.p.catch(() => { if (pics.get(u) === o) pics.delete(u); }); return o.p;
   };
   const lonX = x => x / M * 180, latY = y => Math.atan(Math.sinh(y / M * Math.PI)) * 180 / Math.PI;

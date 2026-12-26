@@ -13,10 +13,11 @@ const Pick = (() => {
   const meets = (s, b) => s.edge[0] > b[1] && s.edge[1] < b[0] && s.edge[2] < b[3] && s.edge[3] > b[2];
   // in such a strip the moved sheet still counts for the spot, unless a neighbour covers it
   const bare = (list, s, lat, lon) => s.base && over(s.base, lat, lon) && !list.some(q => over(q, lat, lon) && score(q, s) < 1e9);
+  const again = s => !!s.late && s.late - s.year > 12; // a late reprint
   // stops for one spot, oldest first
   const stops = (list, lat, lon, max, must) => {
-    const here = list.filter(s => !isAir(s) && (over(s, lat, lon) || bare(list, s, lat, lon))), by = new Map(); if (!here.length) return [];
-    here.forEach(s => { const o = by.get(s.year); if (!o || s.id === must || (o.id !== must && s.scale < o.scale)) by.set(s.year, s); });
+    const all = list.filter(s => !isAir(s) && (over(s, lat, lon) || bare(list, s, lat, lon))), here = all.filter(s => s.id === must || !again(s) || !all.some(q => !again(q) && q.cls === s.cls && Math.abs(q.year - s.year) <= 12)), by = new Map(); if (!here.length) return [];
+    here.forEach(s => { const o = by.get(s.year); if (!o || s.id === must || (o.id !== must && (s.scale < o.scale || s.scale === o.scale && again(o) && !again(s)))) by.set(s.year, s); });
     let a = [...by.values()].sort((p, q) => p.year - q.year); const drop = s => { a = a.filter(q => q !== s); };
     for (;;) { let k = -1, g = 5; for (let i = 0; i + 1 < a.length; i++) { const d = a[i + 1].year - a[i].year; if (d < g) { g = d; k = i; } } if (k < 0) break; const p = a[k], q = a[k + 1]; drop(p.id === must ? q : q.id === must ? p : p.cls !== q.cls ? (p.cls > q.cls ? p : q) : q); }
     // a zoomed-out map only earns a stop when it is a good deal older than the first close one
@@ -38,6 +39,6 @@ const Pick = (() => {
   const fill = (list, b, t) => cover(list, b, t).map(q => q[0]);
   // the other time on screen: a year more than 5 from the stop's own that fills over a tenth of the view, and whether that map may be far off. null if there is none
   const mix = (list, b, t) => { const by = new Map(); cover(list, b, t).forEach(([s, a]) => { if (s.under !== 2 && Math.abs(s.year - t.year) > 5) { const o = by.get(s.year) || [s.year, 0, 0]; o[1] |= s.rough; o[2] += a; by.set(s.year, o); } }); const o = [...by.values()].sort((p, q) => q[2] - p[2])[0]; return o && o[2] > .1 ? o.slice(0, 2) : null; };
-  return { sheet, stops, airs, isAir, fill, mix, over, cls };
+  return { again, sheet, stops, airs, isAir, fill, mix, over, cls };
 })();
 if (typeof module !== 'undefined') module.exports = Pick;
