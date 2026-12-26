@@ -2,7 +2,7 @@
 // The lists are in hist/, cut into small squares, and only the squares on screen are fetched. Who made which list is on sources.html.
 (window.EXTRAS ||= []).push(kit => {
   const { $, el, map, L, file, hear, tell, hush, card, shut, every, go, CALM } = kit, NM = 5280;
-  const sw = $('#hist'), more = $('#near'), D = $('#facts');
+  const sw = $('#hist'), gw = $('#gone'), more = $('#near'), D = $('#facts');
   map.createPane('lines').style.zIndex = 360; map.createPane('facts').style.zIndex = 590; ['lines', 'facts'].forEach(p => map.getPane(p).setAttribute('aria-hidden', 'true')); // everything on the map is in the list too, and that is the way in for keys and screen readers
 
   // --- symbols: told apart by their shape, never by color alone. A dashed frame with a stroke through it: gone --------------------
@@ -16,8 +16,13 @@
   const art = it => `<svg viewBox="0 0 28 28" aria-hidden="true" class="sym${it.G ? ' gone' : ''}"><rect x="1" y="1" width="26" height="26" rx="3" class="plate"/>${ART[it.k] || ART.old}${it.G ? '<path d="M3 25L25 3" class="cut"/>' : ''}</svg>`;
   const GROUPS = [['all', 'Everything', () => true], ['sign', 'Signs', it => it.k === 'sign'], ['gone', 'Gone', it => !!it.G || !!it.M], ['war', 'War', it => it.k === 'war'], ['photo', 'Old photos', it => it.k === 'photo'], ['old', 'Old buildings', it => !it.G && !it.M && /old|church|school|work|town|grave/.test(it.k)], ['way', 'Trails, rails, water', it => /trail|rail|road|water/.test(it.k)]];
 
+  // What's gone: a switch of its own, without wars, graves, signs and trails
+  const OUT = /\b(burials?|mounds?|archaeolog\w*|cemeter\w*|graves? ?yards?|graveyards?|battle\w*|rancherias?|middens?|rock ?shelters?|shelter|petroglyphs?|village site)\b|^(camp|fort) /i, NOT = /^(Old mine|Old trail|Old cemetery|Old name|Land tract|Former camp)/;
+  const lost = it => !!(it.G || it.M) && /^(old|church|school|town|work|road|water|rail)$/.test(it.k) && !OUT.test(it.t) && !NOT.test(it.n || '');
+  const GONE = [['all', 'Everything', () => true], ['work', 'Mills and works', it => it.k === 'work'], ['road', 'Bridges and roads', it => it.k === 'road'], ['water', 'Ferries and water', it => it.k === 'water'], ['rail', 'Railroads', it => it.k === 'rail'], ['school', 'Schools', it => it.k === 'school'], ['town', 'Towns', it => it.k === 'town'], ['old', 'Houses, stores, churches', it => it.k === 'old' || it.k === 'church']];
+
   // --- the lists ----------------------------------------------------------------------------------------------------------------
-  let on = false, group = 'all', job = 0, src = [], late = 0, here = [], sel = null, count = 0;
+  let on = false, only = false, group = 'all', part = 'all', job = 0, src = [], late = 0, here = [], sel = null, count = 0;
   const got = new Map(), get = k => { if (!got.has(k)) { const p = file(`hist/${k}.json`); got.set(k, p); p.catch(() => got.delete(k)); } return got.get(k); };
   const ring = a => { const out = []; let x = 0, y = 0; for (let i = 0; i < a.length; i += 2) out.push([(y += a[i + 1]) / 5e4, (x += a[i]) / 5e4]); return out; };
   const squares = (b, n) => { const out = []; for (let i = Math.floor(b.getSouth() * n); i <= Math.floor(b.getNorth() * n); i++) for (let j = Math.floor(b.getWest() * n); j <= Math.floor(b.getEast() * n); j++) out.push(`${i}_${j}`); return out; };
@@ -41,11 +46,11 @@
   // --- on the map ---------------------------------------------------------------------------------------------------------------
   let extra = null; const marks = new Map(), drawn = new Map(), GAP = 50; // GAP: symbols keep this far apart, so each can be tapped. The ones without room show up when zoomed in, and are in the list
   const icon = it => L.divIcon({ className: 'fact' + (it === sel ? ' sel' : ''), html: art(it), iconSize: [44, 44], iconAnchor: [22, 22] });
-  const line = it => {
+  const line = (it, slim) => {
     const area = it.A, g = L.layerGroup(), P = it.l.map(ring), o = { pane: 'lines', interactive: false, lineCap: 'butt', lineJoin: 'round' };
     if (area) { g.addLayer(L.polygon(P, { ...o, color: '#fff', weight: 6, opacity: .85, fill: false })); g.addLayer(L.polygon(P, { ...o, color: '#111', weight: 2.5, dashArray: '10 6', fillColor: '#111', fillOpacity: .07 })); if (it.c) g.addLayer(L.polygon(it.c.map(ring), { ...o, color: '#111', weight: 1.5, dashArray: '2 5', fill: false })); return g; }
     const dash = { trail: ['12 7', 3.5], rail: ['3 9', 9], water: [null, 2.5], road: ['3 6', 3.5] }[it.k] || ['12 7', 3];
-    g.addLayer(L.polyline(P, { ...o, color: '#fff', weight: it.k === 'rail' ? 12 : 8, opacity: .85 })); if (it.k === 'rail') g.addLayer(L.polyline(P, { ...o, color: '#111', weight: 2 })); g.addLayer(L.polyline(P, { ...o, color: '#111', weight: dash[1], dashArray: dash[0] }));
+    g.addLayer(L.polyline(P, { ...o, color: '#fff', weight: slim ? 5 : it.k === 'rail' ? 12 : 8, opacity: .85 })); if (it.k === 'rail') g.addLayer(L.polyline(P, { ...o, color: '#111', weight: slim ? 1.5 : 2 })); g.addLayer(L.polyline(P, { ...o, color: '#111', weight: slim ? dash[1] / 2 + .5 : dash[1], dashArray: slim && it.k === 'rail' ? '2 12' : dash[0] })); g.slim = slim;
     const tap = L.polyline(P, { pane: 'lines', color: '#000', opacity: 0, weight: 28, bubblingMouseEvents: false }); tap.on('click', e => open(it, e.latlng)); g.addLayer(tap); return g;
   };
   const meets = (it, b) => it.v && it.v[0] < b.getEast() && it.v[2] > b.getWest() && it.v[1] < b.getNorth() && it.v[3] > b.getSouth();
@@ -54,13 +59,13 @@
     const my = ++job; if (!on) { clear(); return; } if (!map._loaded) return; // remembered as on: the first move of the map draws it
     const b = map.getBounds().pad(.12); let r; clearTimeout(late); if (!marks.size) late = setTimeout(() => { more.textContent = 'Loading…'; more.hidden = false; }, 500);
     try { r = await load(b); } catch { r = { all: [], bad: 1 }; } clearTimeout(late); if (my !== job) return;
-    const pick = GROUPS.find(g => g[0] === group)[2], z = map.getZoom(), view = map.getBounds(), all = r.all.filter(pick), dots = all.filter(it => it.a), spots = new Map(), put = new Set();
+    const pick = only ? it => lost(it) && GONE.find(g => g[0] === part)[2](it) : GROUPS.find(g => g[0] === group)[2], z = map.getZoom(), view = map.getBounds(), all = r.all.filter(pick), dots = all.filter(it => it.a), spots = new Map(), put = new Set();
     dots.sort((p, q) => (q === sel) - (p === sel) || (p.o1 || 2) - (q.o1 || 2)); // the one picked always has a place, then signs, then the rest
     for (const it of dots) { const p = map.project(it.a, z), i = Math.floor(p.x / GAP), j = Math.floor(p.y / GAP); let free = true; for (let a = -1; a < 2 && free; a++) for (let c = -1; c < 2 && free; c++) for (const q of spots.get(`${i + a}_${j + c}`) || []) if (Math.abs(q.x - p.x) < GAP && Math.abs(q.y - p.y) < GAP) { free = false; break; } if (!free) continue; const k = `${i}_${j}`; spots.has(k) ? spots.get(k).push(p) : spots.set(k, [p]); if (b.contains(it.a)) put.add(it); }
     marks.forEach((m, it) => { if (!put.has(it)) { m.remove(); marks.delete(it); } }); put.forEach(it => { if (!marks.has(it)) { const m = L.marker(it.a, { icon: icon(it), pane: 'facts', keyboard: false, riseOnHover: true }).addTo(map); m.on('click', () => open(it)); marks.set(it, m); } });
-    const wide = 256 * 2 ** z / 360, ways = all.filter(it => it.l && !it.e && meets(it, b) && !(it.h && z < it.h) && Math.max(it.v[2] - it.v[0], it.v[3] - it.v[1]) * wide > 14); /* e: an outline that shows only when its place is opened. A line smaller than a symbol says nothing */ drawn.forEach((g, it) => { if (!ways.includes(it) || it.f && z > it.f) { g.remove(); drawn.delete(it); } }); ways.forEach(it => { if (!drawn.has(it) && !(it.f && z > it.f)) drawn.set(it, line(it).addTo(map)); });
+    const wide = 256 * 2 ** z / 360, ways = all.filter(it => it.l && !it.e && meets(it, b) && !(it.h && z < it.h) && Math.max(it.v[2] - it.v[0], it.v[3] - it.v[1]) * wide > 14); /* e: an outline that shows only when its place is opened. A line smaller than a symbol says nothing */ const slim = ways.reduce((n, it) => n + (it.A ? 0 : it.l.length), 0) > 12; drawn.forEach((g, it) => { if (!ways.includes(it) || !it.A && g.slim !== slim || it.f && z > it.f) { g.remove(); drawn.delete(it); } }); ways.forEach(it => { if (!drawn.has(it) && !(it.f && z > it.f)) drawn.set(it, line(it, slim).addTo(map)); });
     const lines = new Map(); ways.filter(it => !it.a || !view.contains(it.a)).filter(it => !(it.f && z > it.f)).forEach(it => { const k = it.s + it.t; if (!lines.has(k)) lines.set(k, it); }); here = [...dots.filter(it => view.contains(it.a)), ...lines.values()]; count = here.length; more.hidden = false; more.textContent = count ? `List (${count})` : 'List';
-    if (r.bad) tell('Part of the history places didn’t load.', 'Try again', () => draw(true), 0); if (say) hear(count ? `${count} history ${count === 1 ? 'place' : 'places'} on this map. The list button goes through them.` : 'No history places in view. Zoom out or move the map.'); if (D.open) rows();
+    if (r.bad) tell('Part of the history places didn’t load.', 'Try again', () => draw(true), 0); if (say && only && z < 12.5) tell('Zoom in to see what’s gone.', 'Zoom in', () => map.setZoom(14), 9000); else if (say) hear(count ? `${count} ${only ? 'gone' : 'history'} ${count === 1 ? 'place' : 'places'} on this map. The List button above goes through them.` : only ? 'Nothing on the lists here. Zoom out or move the map.' : 'No history places in view. Zoom out or move the map.'); if (D.open) rows();
     if (sel?.l && !sel.e && !sel.a && extra) { extra.remove(); extra = bold(sel).addTo(map); } // pieces that came into view
   };
 
@@ -80,7 +85,7 @@
   const both = (a, b) => { const s = map.getSize(), c = $('#card'), low = c.hidden ? 20 : c.offsetHeight + 30; map.fitBounds(L.latLngBounds([a, b]).pad(.15), { paddingTopLeft: [40, 100], paddingBottomRight: [70, Math.min(low + $('.tools').offsetHeight, s.y - 220)], maxZoom: Math.max(map.getZoom(), 17), animate: false }); };
   // which year shows it best. Gone: the last photo from before it went, or the oldest one when nobody noted a date. Otherwise the first map or photo after the year the words speak of
   const best = (all, it) => {
-    const c = all.filter(s => s.kind !== 'today' && !(s.kind === 'map' && s.cls === 3) && !s.wide); if (!c.length) return null; const by = (l, f) => l.reduce((m, s) => m === null || f(s) < f(m) ? s : m, null);
+    const c = all.filter(s => s.kind !== 'today' && !s.bare && !(s.kind === 'map' && s.cls === 3) && !s.wide); if (!c.length) return null; const by = (l, f) => l.reduce((m, s) => m === null || f(s) < f(m) ? s : m, null);
     if (it.G || it.M) { const lo = it.y || 0, stood = it.b ?? (it.z ? it.z - 1 : null), fit = c.filter(s => s.year >= lo && (stood === null || s.year <= stood)), pics = fit.filter(s => s.kind === 'photo'), l = pics.length ? pics : fit; return l.length ? by(l, s => it.b ? -s.year : s.year) : null; }
     if (!it.y) return null; const after = c.filter(s => s.year >= it.y); return after.length ? by(after, s => s.year + (s.kind === 'photo' ? .5 : 0)) : by(c, s => -s.year);
   };
@@ -103,7 +108,7 @@
   // off to the year that shows it best: the card shrinks, so the map can be seen
   const there = (it, y, spot, at) => {
     const back = el('button', 'Back to the details'), row = el('div', '', 'row'); back.type = 'button'; back.onclick = () => open(it, at, true); row.append(back);
-    card(it.t, `This is the ${y.name || y.year} ${y.kind === 'photo' ? 'photo' : 'map'}.${it.a ? ' The symbol marks the spot.' : ''}`, false, [row], done); pickOut(it); if (it.l) extra = (it.e ? line(it) : bold(it)).addTo(map);
+    card(it.t, `${it.a ? 'The symbol marks the spot. ' : ''}Drag the bar to see it in other years.`, false, [row], done); pickOut(it); if (it.l) extra = (it.e ? line(it) : bold(it)).addTo(map);
     go(y, () => aim(spot, Math.max(map.getZoom(), 15))); back.focus({ preventScroll: true });
   };
   const open = async (it, at, keys) => {
@@ -131,14 +136,14 @@
   // --- the list -----------------------------------------------------------------------------------------------------------------
   const rows = () => {
     const c = map.getCenter(), mid = [c.lat, c.lng], L1 = here.map(it => ({ it, w: it.a ? from(mid, it.a) : null })).sort((p, q) => (p.w ? p.w.ft : 1e9) - (q.w ? q.w.ft : 1e9)), cap = 60;
-    D.querySelector('nav').replaceChildren(...GROUPS.map(([k, t]) => { const b = el('button', t); b.type = 'button'; b.setAttribute('aria-pressed', k === group); b.onclick = () => { group = k; try { localStorage.setItem('hist-group', k); } catch {} shut(); draw().then(() => D.querySelector('nav [aria-pressed=true]')?.focus()); }; return b; }));
+    D.querySelector('h2').textContent = only ? 'What’s gone here' : 'History on this map'; D.setAttribute('aria-label', D.querySelector('h2').textContent); D.querySelector('nav').replaceChildren(...(only ? GONE : GROUPS).map(([k, t]) => { const b = el('button', t); b.type = 'button'; b.setAttribute('aria-pressed', k === (only ? part : group)); b.onclick = () => { if (only) part = k; else group = k; try { localStorage.setItem(only ? 'gone-part' : 'hist-group', k); } catch {} shut(); draw().then(() => D.querySelector('nav [aria-pressed=true]')?.focus()); }; return b; }));
     const out = L1.slice(0, cap).map(({ it, w }) => { const b = el('button'), d = el('div'), i = el('i'); b.type = 'button'; i.innerHTML = art(it); d.append(el('b', it.t), ' ', el('span', [it.n || src[it.s]?.n, w ? w.ft < 100 ? 'in the middle of the map' : `${feet(w.ft)} ${way(w.d)}` : 'crosses this map'].filter(Boolean).join(', '))); b.append(i, d); b.onclick = () => { D.close(); open(it, c, true); }; return b; });
-    if (!out.length) out.push(el('p', group === 'all' ? 'Nothing in view. Zoom out or move the map.' : 'None of these in view. Zoom out, move the map, or pick Everything.')); else if (L1.length > cap) out.push(el('p', `These are the ${cap} closest to the middle of the map. Zoom in or move the map for the rest.`));
+    if (!out.length) out.push(el('p', (only ? part : group) === 'all' ? 'Nothing in view. Zoom out or move the map.' : 'None of these in view. Zoom out, move the map, or pick Everything.')); else if (L1.length > cap) out.push(el('p', `These are the ${cap} closest to the middle of the map. Zoom in or move the map for the rest.`));
     if (map.getZoom() < 12.5) out.push(el('p', 'Zoom in for old buildings and places that are gone.')); D.querySelector('.body').replaceChildren(...out);
   };
   more.onclick = () => { rows(); D.showModal(); D.querySelector('.body').scrollTop = 0; };
-  const turn = (v, say) => { on = v; sw.setAttribute('aria-pressed', v); more.hidden = !v; try { localStorage.setItem('hist', v ? 1 : 0); } catch {} if (!v && sel) shut(); draw(say); kit.fit(); };
-  sw.onclick = () => turn(!on, true); map.on('moveend', () => draw()); addEventListener('online', () => draw());
-  try { const g = localStorage.getItem('hist-group'); if (GROUPS.some(q => q[0] === g)) group = g; if (localStorage.getItem('hist') === '1') turn(true); } catch {}
+  const turn = (v, say, just = false) => { on = v; only = v && just; sw.setAttribute('aria-pressed', v && !just); gw.setAttribute('aria-pressed', only); more.hidden = !v; try { localStorage.setItem('hist', v && !just ? 1 : 0); localStorage.setItem('gone', only ? 1 : 0); } catch {} if (sel) shut(); draw(say); kit.fit(); };
+  sw.onclick = () => turn(!on || only, true); gw.onclick = () => turn(!only, true, true); map.on('moveend', () => draw()); addEventListener('online', () => draw());
+  try { const g = localStorage.getItem('hist-group'); if (GROUPS.some(q => q[0] === g)) group = g; const p = localStorage.getItem('gone-part'); if (GONE.some(q => q[0] === p)) part = p; if (localStorage.getItem('hist') === '1') turn(true); else if (localStorage.getItem('gone') === '1') turn(true, false, true); } catch {}
   return { open, draw, get marks() { return marks; }, get here() { return here; }, get src() { return src; } };
 });
