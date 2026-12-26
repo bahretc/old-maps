@@ -1,4 +1,4 @@
-NDNU|CA,San Mateo,37.5171,-122.2848,y8,Notre Dame de Namur University;CA,San Mateo,37.5171,-122.2848,y8,Notre Dame de Namur University;CA,San Mateo,37.5171,-122.2848,y8,Notre Dame de Namur University;CA,San Mateo,37.5171,-122.2848,y8,Notre Dame de Namur University
-NDMU|MD,Baltimore (city),39.3506,-76.6197,y11,Notre Dame of Maryland University;MD,Baltimore (city),39.3506,-76.6197,y11,Notre Dame of Maryland University;MD,Baltimore (city),39.3506,-76.6197,y11,Notre Dame of Maryland University;MD,Baltimore (city),39.3506,-76.6197,y11,Notre Dame of Maryland University
-NDSCS|ND,Richland,46.2722,-96.6074,y11,North Dakota State College of Science;ND,Richland,46.2722,-96.6074,y11,North Dakota State College of Science;ND,Richland,46.2722,-96.6074,y11,North Dakota State College of Science;ND,Richland,46.2722,-96.6074,y11,North Dakota State College of Science
-NDSU|ND,Cass,46.8931,-96.8008,y14,North Dakota State University;ND,Cass,46.8931,-96.8008,y14,North Dakota State University;ND,Cass,46.8931,-96.8008,y14,North Dakota State University;ND,Cass,46.8931,-96.8008,y14,North Dakota State University
+NDNU|CA,San Mateo,37.5171,-122.2848,y8,Notre Dame de Namur University
+NDMU|MD,Baltimore (city),39.3506,-76.6197,y11,Notre Dame of Maryland University
+NDSCS|ND,Richland,46.2722,-96.6074,y11,North Dakota State College of Science
+NDSU|ND,Cass,46.8931,-96.8008,y14,North Dakota State University

@@ -23,7 +23,7 @@ Ozone Park|NY,Queens,40.6768,-73.8437,0
 Ozone Pines|LA,St. Tammany,30.3119,-89.7351,0
 Ozone Woods|LA,St. Tammany,30.2933,-89.8431,0
 Ozora|MO,Ste. Genevieve,37.8645,-90.0346,12
-Ozarka College|AR,Izard,36.0530,-91.8964,y11;AR,Izard,36.0530,-91.8964,y11;AR,Izard,36.0530,-91.8964,y11;AR,Izard,36.0530,-91.8964,y11
-Ozarks|AR,Johnson,35.4763,-93.4672,y8,University of the Ozarks;AR,Johnson,35.4763,-93.4672,y8,University of the Ozarks;AR,Johnson,35.4763,-93.4672,y8,University of the Ozarks;AR,Johnson,35.4763,-93.4672,y8,University of the Ozarks
-Ozarks Technical Community College|MO,Greene,37.2165,-93.2800,y14;MO,Greene,37.2165,-93.2800,y14;MO,Greene,37.2165,-93.2800,y14;MO,Greene,37.2165,-93.2800,y14
-Ozark Christian College|MO,Jasper,37.1032,-94.5106,y8;MO,Jasper,37.1032,-94.5106,y8;MO,Jasper,37.1032,-94.5106,y8;MO,Jasper,37.1032,-94.5106,y8
+Ozarka College|AR,Izard,36.0530,-91.8964,y11
+Ozarks|AR,Johnson,35.4763,-93.4672,y8,University of the Ozarks
+Ozarks Technical Community College|MO,Greene,37.2165,-93.2800,y14
+Ozark Christian College|MO,Jasper,37.1032,-94.5106,y8

@@ -26,7 +26,7 @@ Dubarry Estates|PA,Delaware,40.0306,-75.3948,0
 Dubberly|LA,Webster,32.5368,-93.2424,8
 Dubbs|MS,Tunica,34.5684,-90.3737,0
 Dubina|TX,Fayette,29.7288,-96.8330,0
-Dublin|AL,Montgomery,32.0321,-86.1591,0;AR,Logan,35.3620,-93.4713,0;AZ,Graham,32.8962,-109.8342,0;CA,Alameda,37.7022,-121.9358,16;FL,Lake,28.7894,-81.6267,0;GA,Laurens,32.5404,-82.9038,14;IN,Wayne,39.8123,-85.2089,9;KY,Graves,36.7253,-88.8023,0;MD,Harford,39.6509,-76.2666,0;MI,Manistee,44.1795,-85.9315,0;MS,Coahoma,34.0723,-90.4907,7;NC,Bladen,34.6568,-78.7264,8;NH,Cheshire,42.9076,-72.0626,0;NY,Seneca,42.9948,-76.9222,0;NY,Westchester,40.9814,-73.6958,0;OH,Franklin,40.0992,-83.1141,16;OH,Mahoning,41.0031,-80.7856,0;PA,Bucks,40.3718,-75.2016,11;TX,Erath,32.0851,-98.3420,12;VA,Pulaski,37.1057,-80.6853,11;VA,Pulaski,37.1069,-80.6866,z9;VA,Pulaski,37.1069,-80.6866,z9;VA,Pulaski,37.1069,-80.6866,z9
+Dublin|AL,Montgomery,32.0321,-86.1591,0;AR,Logan,35.3620,-93.4713,0;AZ,Graham,32.8962,-109.8342,0;CA,Alameda,37.7022,-121.9358,16;FL,Lake,28.7894,-81.6267,0;GA,Laurens,32.5404,-82.9038,14;IN,Wayne,39.8123,-85.2089,9;KY,Graves,36.7253,-88.8023,0;MD,Harford,39.6509,-76.2666,0;MI,Manistee,44.1795,-85.9315,0;MS,Coahoma,34.0723,-90.4907,7;NC,Bladen,34.6568,-78.7264,8;NH,Cheshire,42.9076,-72.0626,0;NY,Seneca,42.9948,-76.9222,0;NY,Westchester,40.9814,-73.6958,0;OH,Franklin,40.0992,-83.1141,16;OH,Mahoning,41.0031,-80.7856,0;PA,Bucks,40.3718,-75.2016,11;TX,Erath,32.0851,-98.3420,12;VA,Pulaski,37.1057,-80.6853,11;VA,Pulaski,37.1069,-80.6866,z9
 Dublin Chase|PA,Montgomery,40.1454,-75.1817,0
 Dublin Crossing|PA,Montgomery,40.1616,-75.1682,0
 Dublin Estates|PA,Montgomery,40.1502,-75.1889,0
@@ -279,7 +279,7 @@ Dundee|AL,Geneva,31.1205,-85.6716,0;FL,Polk,28.0225,-81.6192,13;IA,Delaware,42.5
 Dundee Acres|SC,Marlboro,34.6040,-79.7084,0
 Dundee Place|UT,Weber,41.2124,-111.9497,0
 Dundee Road Acres|IL,Cook,42.1408,-87.8450,0
-Dundee Village|MD,Baltimore,39.3473,-76.3827,0;NY,Yates,42.5231,-76.9737,z9;NY,Yates,42.5231,-76.9737,z9;NY,Yates,42.5231,-76.9737,z9
+Dundee Village|MD,Baltimore,39.3473,-76.3827,0;NY,Yates,42.5231,-76.9737,z9
 Dunderberg Mill|CA,Mono,38.1038,-119.2504,0
 Dundon|WV,Clay,38.4598,-81.0687,0
 Dundore|PA,Snyder,40.7287,-76.8558,0
@@ -365,7 +365,7 @@ Dunmoor Woods|MD,Howard,39.2584,-76.8561,0
 Dunmor|KY,Muhlenberg,37.0737,-86.9961,11
 Dunmore|MT,Big Horn,45.6786,-107.5045,0;PA,Lackawanna,41.4198,-75.6324,14;WV,Pocahontas,38.3596,-79.8809,0
 Dunmovin|CA,Inyo,36.0886,-117.9612,0
-Dunn|AL,Pike,31.8452,-85.8961,0;AR,Cross,35.2693,-90.5721,x;AR,Randolph,36.2406,-91.1057,0;CA,San Bernardino,35.0450,-116.4378,0;FL,Hillsborough,27.9497,-82.1929,0;GA,Fannin,34.9437,-84.4599,0;GA,Forsyth,34.2382,-84.1263,0;IL,Moultrie,39.6261,-88.6917,0;IN,Benton,40.5639,-87.4639,0;LA,Richland,32.4643,-91.5785,0;MO,New Madrid,36.4095,-89.9337,0;MO,Texas,37.1412,-92.1904,0;NC,Harnett,35.3063,-78.6089,13;TN,Lawrence,35.1942,-87.3400,0;TX,Scurry,32.5671,-100.8854,0;NC,Harnett,35.3080,-78.6098,z9;NC,Harnett,35.3080,-78.6098,z9;NC,Harnett,35.3080,-78.6098,z9;NC,Harnett,35.3080,-78.6098,z9
+Dunn|AL,Pike,31.8452,-85.8961,0;AR,Cross,35.2693,-90.5721,x;AR,Randolph,36.2406,-91.1057,0;CA,San Bernardino,35.0450,-116.4378,0;FL,Hillsborough,27.9497,-82.1929,0;GA,Fannin,34.9437,-84.4599,0;GA,Forsyth,34.2382,-84.1263,0;IL,Moultrie,39.6261,-88.6917,0;IN,Benton,40.5639,-87.4639,0;LA,Richland,32.4643,-91.5785,0;MO,New Madrid,36.4095,-89.9337,0;MO,Texas,37.1412,-92.1904,0;NC,Harnett,35.3063,-78.6089,13;TN,Lawrence,35.1942,-87.3400,0;TX,Scurry,32.5671,-100.8854,0;NC,Harnett,35.3080,-78.6098,z9
 Dunn Brook|NY,Oneida,43.3873,-75.3816,0
 Dunn Center|ND,Dunn,47.3536,-102.6205,8
 Dunn Chapel|GA,Columbia,33.6568,-82.3368,0;TN,Dickson,36.2987,-87.3931,0
@@ -453,7 +453,7 @@ Duplin County|NC,,34.937,-77.933,c
 Dupo|IL,St. Clair,38.5162,-90.2104,12
 Dupont|CO,Adams,39.8380,-104.9119,0;DE,Kent,39.1946,-75.5635,0;FL,Flagler,29.4269,-81.2226,0;IN,Jefferson,38.8901,-85.5141,8;LA,Avoyelles,30.9294,-91.9479,0;LA,Pointe Coupee,30.6444,-91.4796,0;MN,Hennepin,45.0958,-93.5988,0;OH,Putnam,41.0564,-84.3044,8;PA,Luzerne,41.3251,-75.7455,11;TN,Sevier,35.8262,-83.7021,0
 Dupont Center|FL,St. Johns,29.7564,-81.3131,0
-Dupont Circle|DC,District of Columbia,38.9084,-77.0441,0;DC,District of Columbia,38.9108,-77.0436,z9;DC,District of Columbia,38.9108,-77.0436,z9;DC,District of Columbia,38.9108,-77.0436,z9
+Dupont Circle|DC,District of Columbia,38.9084,-77.0441,0;DC,District of Columbia,38.9108,-77.0436,z9
 Dupont City|WV,Kanawha,38.2695,-81.5654,7
 Dupont Heights|MD,Prince George's,38.8621,-76.9244,0
 Dupont Manor|DE,Kent,39.1965,-75.5488,0;WV,Wood,39.2542,-81.6057,0
@@ -551,7 +551,7 @@ Dutch Chapel|KY,Clinton,38.4674,-84.3756,x
 Dutch Corner|PA,Bedford,40.0898,-78.4278,0
 Dutch Corners|OH,Carroll,40.5112,-81.0376,0;WI,Lincoln,45.2355,-89.5493,0
 Dutch Creek|NV,Mineral,38.6346,-118.7543,x
-Dutch Flat|CA,Placer,39.2060,-120.8377,9;CA,Placer,39.2046,-120.8358,z9;CA,Placer,39.2046,-120.8358,z9;CA,Placer,39.2046,-120.8358,z9
+Dutch Flat|CA,Placer,39.2060,-120.8377,9;CA,Placer,39.2046,-120.8358,z9
 Dutch Flats|NY,Wyoming,42.7723,-78.2633,0
 Dutch Fork|SC,Oconee,34.7607,-83.0477,0
 Dutch Gap|VA,Chesterfield,37.3599,-77.4153,0
@@ -599,15 +599,15 @@ Duveneck|CA,Santa Clara,37.4497,-122.1322,0;WI,Manitowoc,44.0169,-87.7118,0
 Duvic|LA,Plaquemines,29.3136,-89.3853,0
 Duwamish|WA,King,47.5070,-122.2910,0
 Duxbury|MA,Plymouth,42.0418,-70.6723,10;MN,Pine,46.1277,-92.5088,0;SD,Spink,45.2411,-98.4951,0;VT,Washington,44.3270,-72.7526,0
-DUofC|CA,Marin,37.9813,-122.5121,y11,Dominican University of California;CA,Marin,37.9813,-122.5121,y11,Dominican University of California;CA,Marin,37.9813,-122.5121,y11,Dominican University of California;CA,Marin,37.9813,-122.5121,y11,Dominican University of California
-DU|CO,Denver,39.6780,-104.9633,y14,University of Denver;OH,Licking,40.0715,-82.5233,y11,Denison University;CO,Denver,39.6780,-104.9633,y14,University of Denver;OH,Licking,40.0715,-82.5233,y11,Denison University;CO,Denver,39.6780,-104.9633,y14,University of Denver;OH,Licking,40.0715,-82.5233,y11,Denison University;CO,Denver,39.6780,-104.9633,y14,University of Denver;OH,Licking,40.0715,-82.5233,y11,Denison University
-Dunwoody College of Technology|MN,Hennepin,44.9728,-93.2906,y11;MN,Hennepin,44.9728,-93.2906,y11;MN,Hennepin,44.9728,-93.2906,y11;MN,Hennepin,44.9728,-93.2906,y11
-Dutchess Community College|NY,Dutchess,41.7242,-73.9047,y13;NY,Dutchess,41.7242,-73.9047,y13;NY,Dutchess,41.7242,-73.9047,y13;NY,Dutchess,41.7242,-73.9047,y13
-Dutchess|NY,Dutchess,41.7242,-73.9047,y13,Dutchess Community College;NY,Dutchess,41.7242,-73.9047,y13,Dutchess Community College;NY,Dutchess,41.7242,-73.9047,y13,Dutchess Community College;NY,Dutchess,41.7242,-73.9047,y13,Dutchess Community College
-Duke University|NC,Durham,36.0011,-78.9376,y14;NC,Durham,36.0011,-78.9376,y14;NC,Durham,36.0011,-78.9376,y14;NC,Durham,36.0011,-78.9376,y14
-Durham Technical Community College|NC,Durham,35.9748,-78.8817,y13;NC,Durham,35.9748,-78.8817,y13;NC,Durham,35.9748,-78.8817,y13;NC,Durham,35.9748,-78.8817,y13
-Duquesne University|PA,Allegheny,40.4359,-79.9931,y13;PA,Allegheny,40.4359,-79.9931,y13;PA,Allegheny,40.4359,-79.9931,y13;PA,Allegheny,40.4359,-79.9931,y13
-Durham Cotton Mills Village|NC,Durham,35.9773,-78.8809,z9;NC,Durham,35.9773,-78.8809,z9;NC,Durham,35.9773,-78.8809,z9;NC,Durham,35.9773,-78.8809,z9
-DUMBO|NY,Kings,40.7033,-73.9877,z9;NY,Kings,40.7033,-73.9877,z9;NY,Kings,40.7033,-73.9877,z9;NY,Kings,40.7033,-73.9877,z9
-Dunnellon Boomtown|FL,Marion,29.0517,-82.4632,z9;FL,Marion,29.0517,-82.4632,z9;FL,Marion,29.0517,-82.4632,z9
-Durkee Gardens|FL,Duval,30.3491,-81.6736,z9;FL,Duval,30.3491,-81.6736,z9;FL,Duval,30.3491,-81.6736,z9
+DUofC|CA,Marin,37.9813,-122.5121,y11,Dominican University of California
+DU|CO,Denver,39.6780,-104.9633,y14,University of Denver;OH,Licking,40.0715,-82.5233,y11,Denison University
+Dunwoody College of Technology|MN,Hennepin,44.9728,-93.2906,y11
+Dutchess Community College|NY,Dutchess,41.7242,-73.9047,y13
+Dutchess|NY,Dutchess,41.7242,-73.9047,y13,Dutchess Community College
+Duke University|NC,Durham,36.0011,-78.9376,y14
+Durham Technical Community College|NC,Durham,35.9748,-78.8817,y13
+Duquesne University|PA,Allegheny,40.4359,-79.9931,y13
+Durham Cotton Mills Village|NC,Durham,35.9773,-78.8809,z9
+DUMBO|NY,Kings,40.7033,-73.9877,z9
+Dunnellon Boomtown|FL,Marion,29.0517,-82.4632,z9
+Durkee Gardens|FL,Duval,30.3491,-81.6736,z9

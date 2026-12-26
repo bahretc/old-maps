@@ -2,6 +2,6 @@ Udall|KS,Cowley,37.3875,-97.1142,9;MO,Ozark,36.5440,-92.2588,0
 Udall Landing|MO,Ozark,36.5431,-92.2890,0
 Udell|IA,Appanoose,40.7808,-92.7421,5;MI,Manistee,44.2336,-86.0915,0
 Udina|IL,Kane,42.0434,-88.3762,0
-UD|DE,New Castle,39.6796,-75.7528,y15,University of Delaware;DE,New Castle,39.6796,-75.7528,y15,University of Delaware;DE,New Castle,39.6796,-75.7528,y15,University of Delaware;DE,New Castle,39.6796,-75.7528,y15,University of Delaware
-UDM|MI,Wayne,42.4142,-83.1392,y13,University of Detroit Mercy;MI,Wayne,42.4142,-83.1392,y13,University of Detroit Mercy;MI,Wayne,42.4142,-83.1392,y13,University of Detroit Mercy;MI,Wayne,42.4142,-83.1392,y13,University of Detroit Mercy
-UDub|WA,King,47.6554,-122.3051,y15,University of Washington at Seattle Campus;WA,King,47.6554,-122.3051,y15,University of Washington at Seattle Campus;WA,King,47.6554,-122.3051,y15,University of Washington at Seattle Campus;WA,King,47.6554,-122.3051,y15,University of Washington at Seattle Campus
+UD|DE,New Castle,39.6796,-75.7528,y15,University of Delaware
+UDM|MI,Wayne,42.4142,-83.1392,y13,University of Detroit Mercy
+UDub|WA,King,47.6554,-122.3051,y15,University of Washington at Seattle Campus

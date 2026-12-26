@@ -240,7 +240,7 @@ Dominick|AL,Hale,32.7949,-87.5319,0
 Dominicks|SC,Greenwood,34.0951,-82.0690,x
 Dominion|CO,Boulder,40.1430,-105.1269,0;MD,Queen Anne's,38.9471,-76.2811,0;TX,Bexar,29.6569,-98.6164,0;VA,Lee,36.8109,-83.0713,0
 Dominion Heights|VA,Arlington,38.8929,-77.1078,0
-Dominion Hills|SC,Berkeley,32.9155,-79.9962,0;SC,Richland,33.9577,-80.9023,0;VA,Arlington,38.8759,-77.1411,0;VA,Arlington,38.8779,-77.1420,z9;VA,Arlington,38.8779,-77.1420,z9;VA,Arlington,38.8779,-77.1420,z9
+Dominion Hills|SC,Berkeley,32.9155,-79.9962,0;SC,Richland,33.9577,-80.9023,0;VA,Arlington,38.8759,-77.1411,0;VA,Arlington,38.8779,-77.1420,z9
 Domino|TX,Cass,33.2651,-94.1152,6
 Dominos Acres|MD,Carroll,39.5557,-76.9058,0
 Domke Lake Resort|WA,Chelan,48.1840,-120.5943,0
@@ -543,7 +543,7 @@ Dougan Town|KY,Cumberland,36.8003,-85.3639,0
 Doughboy|NE,Cherry,42.6131,-101.2771,0
 Dougherty|CA,Alameda,37.7110,-121.9097,0;GA,Dawson,34.3823,-84.0649,0;IA,Cerro Gordo,42.9222,-93.0421,6;OK,Murray,34.3995,-97.0556,8;PA,Cambria,40.6176,-78.4606,0;TX,Floyd,33.9417,-101.0865,0;TX,Rains,32.9557,-95.7691,0
 Dougherty County|GA,,31.533,-84.216,c
-Dougherty Heights|NC,Watauga,36.2085,-81.6843,0;NC,Buncombe,35.6184,-82.3246,z9;NC,Buncombe,35.6184,-82.3246,z9;NC,Buncombe,35.6184,-82.3246,z9;NC,Buncombe,35.6184,-82.3246,z9
+Dougherty Heights|NC,Watauga,36.2085,-81.6843,0;NC,Buncombe,35.6184,-82.3246,z9
 Dougherty Place|LA,East Baton Rouge,30.4738,-91.1379,0
 Doughertys Corners|MI,Kalamazoo,42.2956,-85.7164,0
 Doughertys Mills|PA,Butler,41.0378,-80.0298,0
@@ -575,7 +575,7 @@ Douglass Hills|KY,Jefferson,38.2378,-85.5527,12
 Douglass Park|VA,Arlington,38.8498,-77.0930,0
 Douglass Ridge|OR,Clackamas,45.3426,-122.3018,0
 Douglassville|PA,Berks,40.2579,-75.7263,9;PA,Northampton,40.7751,-75.3363,x;TX,Cass,33.1921,-94.3535,8
-Douglaston|NY,Queens,40.7687,-73.7471,0;NY,Queens,40.7762,-73.7496,z9;NY,Queens,40.7760,-73.7501,z9;NY,Queens,40.7760,-73.7501,z9;NY,Queens,40.7760,-73.7501,z9
+Douglaston|NY,Queens,40.7687,-73.7471,0;NY,Queens,40.7762,-73.7496,z9;NY,Queens,40.7760,-73.7501,z9
 Douglasville|AL,Baldwin,30.8660,-87.7855,0;AL,Jefferson,33.5543,-86.7983,0;AR,Pulaski,34.7145,-92.3599,0;GA,Douglas,33.7515,-84.7477,15;GA,Early,31.3599,-84.6702,0
 Douglynn Farms|MD,Worcester,38.3979,-75.1746,0
 Douglynne Woods|MD,Worcester,38.3490,-75.2124,0
@@ -714,68 +714,68 @@ Doziers|TN,Cheatham,36.2037,-86.9914,x
 Doziers Corner|VA,Chesapeake (city),36.7590,-76.2744,0
 Doña Ana|NM,Doña Ana,32.3895,-106.8139,9
 Doña Ana County|NM,,32.353,-106.833,c
-Dominican University of California|CA,Marin,37.9813,-122.5121,y11;CA,Marin,37.9813,-122.5121,y11;CA,Marin,37.9813,-122.5121,y11;CA,Marin,37.9813,-122.5121,y11
-Dominican School of Philosophy & Theology|CA,Alameda,37.8811,-122.2646,y8;CA,Alameda,37.8811,-122.2646,y8;CA,Alameda,37.8811,-122.2646,y8;CA,Alameda,37.8811,-122.2646,y8
-Dongguk University Los Angeles|CA,Los Angeles,34.0660,-118.2895,y8;CA,Los Angeles,34.0660,-118.2895,y8;CA,Los Angeles,34.0660,-118.2895,y8;CA,Los Angeles,34.0660,-118.2895,y8
-Dominican University|IL,Cook,41.9027,-87.8230,y11;IL,Cook,41.9027,-87.8230,y11;IL,Cook,41.9027,-87.8230,y11;IL,Cook,41.9027,-87.8230,y11
-Dominican|IL,Cook,41.9027,-87.8230,y11,Dominican University;IL,Cook,41.9027,-87.8230,y11,Dominican University;NY,New York,40.8477,-73.9344,z9;IL,Cook,41.9027,-87.8230,y11,Dominican University;NY,New York,40.8477,-73.9344,z9;IL,Cook,41.9027,-87.8230,y11,Dominican University;NY,New York,40.8477,-73.9344,z9
-Dordt University|IA,Sioux,43.0825,-96.1666,y11;IA,Sioux,43.0825,-96.1666,y11;IA,Sioux,43.0825,-96.1666,y11;IA,Sioux,43.0825,-96.1666,y11
-Dodge City Community College|KS,Ford,37.7769,-100.0375,y11;KS,Ford,37.7769,-100.0375,y11;KS,Ford,37.7769,-100.0375,y11;KS,Ford,37.7769,-100.0375,y11
-Donnelly College|KS,Wyandotte,39.1123,-94.6498,y8;KS,Wyandotte,39.1123,-94.6498,y8;KS,Wyandotte,39.1123,-94.6498,y8;KS,Wyandotte,39.1123,-94.6498,y8
-Doane University|NE,Saline,40.6230,-96.9509,y11;NE,Saline,40.6230,-96.9509,y11;NE,Saline,40.6230,-96.9509,y11;NE,Saline,40.6230,-96.9509,y11
-Dominican University New York|NY,Rockland,41.0474,-73.9506,y11;NY,Rockland,41.0474,-73.9506,y11;NY,Rockland,41.0474,-73.9506,y11;NY,Rockland,41.0474,-73.9506,y11
-Dolphins|TX,Brazoria,29.3962,-95.2407,y13,Alvin Community College;TX,Brazoria,29.3962,-95.2407,y13,Alvin Community College;TX,Brazoria,29.3962,-95.2407,y13,Alvin Community College;TX,Brazoria,29.3962,-95.2407,y13,Alvin Community College
-Doral College|FL,Miami-Dade,25.7981,-80.3765,y8;FL,Miami-Dade,25.7981,-80.3765,y8;FL,Miami-Dade,25.7981,-80.3765,y8;FL,Miami-Dade,25.7981,-80.3765,y8
-Downtown Burlington|NC,Alamance,36.0929,-79.4374,z9;NC,Alamance,36.0929,-79.4374,z9;NC,Alamance,36.0929,-79.4374,z9;NC,Alamance,36.0929,-79.4374,z9
-Downtown Taylorsville|NC,Alexander,35.9232,-81.1744,z9;NC,Alexander,35.9232,-81.1744,z9;NC,Alexander,35.9232,-81.1744,z9;NC,Alexander,35.9232,-81.1744,z9
-Downtown Sparta|NC,Alleghany,36.5054,-81.1208,z9;NC,Alleghany,36.5054,-81.1208,z9;NC,Alleghany,36.5054,-81.1208,z9;NC,Alleghany,36.5054,-81.1208,z9
-Downtown Asheville|NC,Buncombe,35.5954,-82.5527,z9;NC,Buncombe,35.5954,-82.5527,z9;NC,Buncombe,35.5954,-82.5527,z9;NC,Buncombe,35.5954,-82.5527,z9
-Downtown Mocksville|NC,Davie,35.8941,-80.5618,z9;NC,Davie,35.8941,-80.5618,z9;NC,Davie,35.8941,-80.5618,z9;NC,Davie,35.8941,-80.5618,z9
-Downtown Durham|NC,Durham,35.9956,-78.9002,z9;NC,Durham,35.9956,-78.9002,z9;NC,Durham,35.9956,-78.9002,z9;NC,Durham,35.9956,-78.9002,z9
-Downtown North|NC,Forsyth,36.1015,-80.2457,z9;NC,Forsyth,36.1015,-80.2457,z9;NC,Forsyth,36.1015,-80.2457,z9;NC,Forsyth,36.1015,-80.2457,z9
-Downtown Winston-Salem|NC,Forsyth,36.0988,-80.2480,z9;NC,Forsyth,36.0988,-80.2480,z9;NC,Forsyth,36.0988,-80.2480,z9;NC,Forsyth,36.0988,-80.2480,z9
-Downtown Gastonia|NC,Gaston,35.2622,-81.1839,z9;NC,Gaston,35.2622,-81.1839,z9;NC,Gaston,35.2622,-81.1839,z9;NC,Gaston,35.2622,-81.1839,z9
-DowntownSylva|NC,Jackson,35.3736,-83.2236,z9;NC,Jackson,35.3736,-83.2236,z9;NC,Jackson,35.3736,-83.2236,z9;NC,Jackson,35.3736,-83.2236,z9
-Downtown Selma|NC,Johnston,35.5358,-78.2835,z9;NC,Johnston,35.5358,-78.2835,z9;NC,Johnston,35.5358,-78.2835,z9;NC,Johnston,35.5358,-78.2835,z9
-Downtown Smithfield|NC,Johnston,35.5106,-78.3459,z9;NC,Johnston,35.5106,-78.3459,z9;NC,Johnston,35.5106,-78.3459,z9;NC,Johnston,35.5106,-78.3459,z9
-Downtown Sanford|NC,Lee,35.4803,-79.1781,z9;NC,Lee,35.4803,-79.1781,z9;NC,Lee,35.4803,-79.1781,z9;NC,Lee,35.4803,-79.1781,z9
-Downtown Franklin|NC,Macon,35.1820,-83.3806,z9;NC,Macon,35.1820,-83.3806,z9;NC,Macon,35.1820,-83.3806,z9;NC,Macon,35.1820,-83.3806,z9
-Downtown Spruce Pine|NC,Mitchell,35.9163,-82.0697,z9;NC,Mitchell,35.9163,-82.0697,z9;NC,Mitchell,35.9163,-82.0697,z9;NC,Mitchell,35.9163,-82.0697,z9
-Downtown Tryon|NC,Polk,35.2089,-82.2385,z9;NC,Polk,35.2089,-82.2385,z9;NC,Polk,35.2089,-82.2385,z9;NC,Polk,35.2089,-82.2385,z9
-Downtown Roseboro|NC,Sampson,34.9526,-78.5112,z9;NC,Sampson,34.9526,-78.5112,z9;NC,Sampson,34.9526,-78.5112,z9;NC,Sampson,34.9526,-78.5112,z9
-Downtown Albemarle|NC,Stanly,35.3501,-80.1993,z9;NC,Stanly,35.3501,-80.1993,z9;NC,Stanly,35.3501,-80.1993,z9;NC,Stanly,35.3501,-80.1993,z9
-Downtown Elkin|NC,Surry,36.2441,-80.8507,z9;NC,Surry,36.2441,-80.8507,z9;NC,Surry,36.2441,-80.8507,z9;NC,Surry,36.2441,-80.8507,z9
-Downtown Garner|NC,Wake,35.7073,-78.6053,z9;NC,Wake,35.7073,-78.6053,z9;NC,Wake,35.7073,-78.6053,z9;NC,Wake,35.7073,-78.6053,z9
-Downtown Wake Forest|NC,Wake,35.9779,-78.5098,z9;NC,Wake,35.9779,-78.5098,z9;NC,Wake,35.9779,-78.5098,z9;NC,Wake,35.9779,-78.5098,z9
-Downtown Wilkesboro|NC,Wilkes,36.1487,-81.1504,z9;NC,Wilkes,36.1487,-81.1504,z9;NC,Wilkes,36.1487,-81.1504,z9;NC,Wilkes,36.1487,-81.1504,z9
-Douglaston Hill|NY,Queens,40.7696,-73.7466,z9;NY,Queens,40.7677,-73.7450,z9;NY,Queens,40.7677,-73.7450,z9;NY,Queens,40.7677,-73.7450,z9
-Dorrance Brooks Square|NY,New York,40.8190,-73.9461,z9;NY,New York,40.8189,-73.9461,z9;NY,New York,40.8189,-73.9461,z9;NY,New York,40.8189,-73.9461,z9
-Downtown Hollister|CA,San Benito,36.8501,-121.4018,z9;CA,San Benito,36.8501,-121.4018,z9;CA,San Benito,36.8501,-121.4018,z9
-Downtown Oakland|CA,Alameda,37.8046,-122.2709,z9;CA,Alameda,37.8046,-122.2709,z9;CA,Alameda,37.8046,-122.2709,z9
-Downtown Woodland|CA,Yolo,38.6776,-121.7734,z9;CA,Yolo,38.6776,-121.7734,z9;CA,Yolo,38.6776,-121.7734,z9
-Downtown Boca Grande|FL,Lee,26.7503,-82.2615,z9;FL,Lee,26.7503,-82.2615,z9;FL,Lee,26.7503,-82.2615,z9
-Downtown Bonifay|FL,Holmes,30.7925,-85.6796,z9;FL,Holmes,30.7925,-85.6796,z9;FL,Holmes,30.7925,-85.6796,z9
-Downtown Carrabelle|FL,Franklin,29.8504,-84.6641,z9;FL,Franklin,29.8504,-84.6641,z9;FL,Franklin,29.8504,-84.6641,z9
-Downtown DeLand|FL,Volusia,29.0276,-81.3046,z9;FL,Volusia,29.0276,-81.3046,z9;FL,Volusia,29.0276,-81.3046,z9
-Downtown Jacksonville|FL,Duval,30.3285,-81.6560,z9;FL,Duval,30.3285,-81.6560,z9;FL,Duval,30.3285,-81.6560,z9
-Downtown LaBelle|FL,Hendry,26.7668,-81.4373,z9;FL,Hendry,26.7668,-81.4373,z9;FL,Hendry,26.7668,-81.4373,z9
-Downtown Miami|FL,Miami-Dade,25.7752,-80.1921,z9;FL,Miami-Dade,25.7752,-80.1921,z9;FL,Miami-Dade,25.7752,-80.1921,z9
-Downtown Sarasota|FL,Sarasota,27.3380,-82.5414,z9;FL,Sarasota,27.3380,-82.5414,z9;FL,Sarasota,27.3380,-82.5414,z9
-Downtown St. Petersburg|FL,Pinellas,27.7764,-82.6383,z9;FL,Pinellas,27.7764,-82.6383,z9;FL,Pinellas,27.7764,-82.6383,z9
-Downtown Wauchula|FL,Hardee,27.5468,-81.8149,z9;FL,Hardee,27.5468,-81.8149,z9;FL,Hardee,27.5468,-81.8149,z9
-Downtown Winter Haven|FL,Polk,28.0220,-81.7301,z9;FL,Polk,28.0220,-81.7301,z9;FL,Polk,28.0220,-81.7301,z9
-Downtown Winter Park|FL,Orange,28.6051,-81.3516,z9;FL,Orange,28.6051,-81.3516,z9;FL,Orange,28.6051,-81.3516,z9
-Downtown Greensboro|NC,Guilford,36.0718,-79.7907,z9;NC,Guilford,36.0718,-79.7907,z9;NC,Guilford,36.0718,-79.7907,z9
-Downtown Mount Holly|NC,Gaston,35.2975,-81.0164,z9;NC,Gaston,35.2975,-81.0164,z9;NC,Gaston,35.2975,-81.0164,z9
-Downtown Albany|NY,Albany,42.6501,-73.7522,z9;NY,Albany,42.6501,-73.7522,z9;NY,Albany,42.6501,-73.7522,z9
-Downtown Cohoes|NY,Albany,42.7735,-73.7004,z9;NY,Albany,42.7735,-73.7004,z9;NY,Albany,42.7735,-73.7004,z9
-Downtown Gloversville|NY,Fulton,43.0508,-74.3448,z9;NY,Fulton,43.0508,-74.3448,z9;NY,Fulton,43.0508,-74.3448,z9
-Downtown Ossining|NY,Westchester,41.1617,-73.8616,z9;NY,Westchester,41.1617,-73.8616,z9;NY,Westchester,41.1617,-73.8616,z9
-Douthat State Park|VA,Alleghany,37.8950,-79.8105,z9;VA,Alleghany,37.8950,-79.8105,z9;VA,Alleghany,37.8950,-79.8105,z9
-Downtown Chilhowie|VA,Smyth,36.7983,-81.6812,z9;VA,Smyth,36.7983,-81.6812,z9;VA,Smyth,36.7983,-81.6812,z9
-Downtown Danville|VA,Danville (city),36.5875,-79.3936,z9;VA,Danville (city),36.5875,-79.3936,z9;VA,Danville (city),36.5875,-79.3936,z9
-Downtown Hopewell|VA,Hopewell (city),37.3040,-77.2837,z9;VA,Hopewell (city),37.3040,-77.2837,z9;VA,Hopewell (city),37.3040,-77.2837,z9
-Downtown Norfolk Financial|VA,Norfolk (city),36.8451,-76.2886,z9;VA,Norfolk (city),36.8451,-76.2886,z9;VA,Norfolk (city),36.8451,-76.2886,z9
-Downtown Norfolk|VA,Norfolk (city),36.8483,-76.2908,z9;VA,Norfolk (city),36.8483,-76.2908,z9;VA,Norfolk (city),36.8483,-76.2908,z9
-Downtown Portsmouth|VA,Portsmouth (city),36.8360,-76.3050,z9;VA,Portsmouth (city),36.8360,-76.3050,z9;VA,Portsmouth (city),36.8360,-76.3050,z9
-Downtown Salem|VA,Salem (city),37.2936,-80.0565,z9;VA,Salem (city),37.2936,-80.0565,z9;VA,Salem (city),37.2936,-80.0565,z9
+Dominican University of California|CA,Marin,37.9813,-122.5121,y11
+Dominican School of Philosophy & Theology|CA,Alameda,37.8811,-122.2646,y8
+Dongguk University Los Angeles|CA,Los Angeles,34.0660,-118.2895,y8
+Dominican University|IL,Cook,41.9027,-87.8230,y11
+Dominican|IL,Cook,41.9027,-87.8230,y11,Dominican University;NY,New York,40.8477,-73.9344,z9
+Dordt University|IA,Sioux,43.0825,-96.1666,y11
+Dodge City Community College|KS,Ford,37.7769,-100.0375,y11
+Donnelly College|KS,Wyandotte,39.1123,-94.6498,y8
+Doane University|NE,Saline,40.6230,-96.9509,y11
+Dominican University New York|NY,Rockland,41.0474,-73.9506,y11
+Dolphins|TX,Brazoria,29.3962,-95.2407,y13,Alvin Community College
+Doral College|FL,Miami-Dade,25.7981,-80.3765,y8
+Downtown Burlington|NC,Alamance,36.0929,-79.4374,z9
+Downtown Taylorsville|NC,Alexander,35.9232,-81.1744,z9
+Downtown Sparta|NC,Alleghany,36.5054,-81.1208,z9
+Downtown Asheville|NC,Buncombe,35.5954,-82.5527,z9
+Downtown Mocksville|NC,Davie,35.8941,-80.5618,z9
+Downtown Durham|NC,Durham,35.9956,-78.9002,z9
+Downtown North|NC,Forsyth,36.1015,-80.2457,z9
+Downtown Winston-Salem|NC,Forsyth,36.0988,-80.2480,z9
+Downtown Gastonia|NC,Gaston,35.2622,-81.1839,z9
+DowntownSylva|NC,Jackson,35.3736,-83.2236,z9
+Downtown Selma|NC,Johnston,35.5358,-78.2835,z9
+Downtown Smithfield|NC,Johnston,35.5106,-78.3459,z9
+Downtown Sanford|NC,Lee,35.4803,-79.1781,z9
+Downtown Franklin|NC,Macon,35.1820,-83.3806,z9
+Downtown Spruce Pine|NC,Mitchell,35.9163,-82.0697,z9
+Downtown Tryon|NC,Polk,35.2089,-82.2385,z9
+Downtown Roseboro|NC,Sampson,34.9526,-78.5112,z9
+Downtown Albemarle|NC,Stanly,35.3501,-80.1993,z9
+Downtown Elkin|NC,Surry,36.2441,-80.8507,z9
+Downtown Garner|NC,Wake,35.7073,-78.6053,z9
+Downtown Wake Forest|NC,Wake,35.9779,-78.5098,z9
+Downtown Wilkesboro|NC,Wilkes,36.1487,-81.1504,z9
+Douglaston Hill|NY,Queens,40.7696,-73.7466,z9;NY,Queens,40.7677,-73.7450,z9
+Dorrance Brooks Square|NY,New York,40.8190,-73.9461,z9;NY,New York,40.8189,-73.9461,z9
+Downtown Hollister|CA,San Benito,36.8501,-121.4018,z9
+Downtown Oakland|CA,Alameda,37.8046,-122.2709,z9
+Downtown Woodland|CA,Yolo,38.6776,-121.7734,z9
+Downtown Boca Grande|FL,Lee,26.7503,-82.2615,z9
+Downtown Bonifay|FL,Holmes,30.7925,-85.6796,z9
+Downtown Carrabelle|FL,Franklin,29.8504,-84.6641,z9
+Downtown DeLand|FL,Volusia,29.0276,-81.3046,z9
+Downtown Jacksonville|FL,Duval,30.3285,-81.6560,z9
+Downtown LaBelle|FL,Hendry,26.7668,-81.4373,z9
+Downtown Miami|FL,Miami-Dade,25.7752,-80.1921,z9
+Downtown Sarasota|FL,Sarasota,27.3380,-82.5414,z9
+Downtown St. Petersburg|FL,Pinellas,27.7764,-82.6383,z9
+Downtown Wauchula|FL,Hardee,27.5468,-81.8149,z9
+Downtown Winter Haven|FL,Polk,28.0220,-81.7301,z9
+Downtown Winter Park|FL,Orange,28.6051,-81.3516,z9
+Downtown Greensboro|NC,Guilford,36.0718,-79.7907,z9
+Downtown Mount Holly|NC,Gaston,35.2975,-81.0164,z9
+Downtown Albany|NY,Albany,42.6501,-73.7522,z9
+Downtown Cohoes|NY,Albany,42.7735,-73.7004,z9
+Downtown Gloversville|NY,Fulton,43.0508,-74.3448,z9
+Downtown Ossining|NY,Westchester,41.1617,-73.8616,z9
+Douthat State Park|VA,Alleghany,37.8950,-79.8105,z9
+Downtown Chilhowie|VA,Smyth,36.7983,-81.6812,z9
+Downtown Danville|VA,Danville (city),36.5875,-79.3936,z9
+Downtown Hopewell|VA,Hopewell (city),37.3040,-77.2837,z9
+Downtown Norfolk Financial|VA,Norfolk (city),36.8451,-76.2886,z9
+Downtown Norfolk|VA,Norfolk (city),36.8483,-76.2908,z9
+Downtown Portsmouth|VA,Portsmouth (city),36.8360,-76.3050,z9
+Downtown Salem|VA,Salem (city),37.2936,-80.0565,z9

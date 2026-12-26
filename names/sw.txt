@@ -74,7 +74,7 @@ Swanquarter|NC,Hyde,35.4063,-76.3291,0
 Swans|MD,Anne Arundel,38.7996,-76.5269,0;OH,Licking,40.0626,-82.3499,0
 Swans Corner|VA,Caroline,37.9468,-77.4328,0
 Swans Island|ME,Hancock,44.1451,-68.4517,0
-Swansboro|NC,Onslow,34.6877,-77.1191,12;NC,Onslow,34.6878,-77.1191,z9;NC,Onslow,34.6878,-77.1191,z9;NC,Onslow,34.6878,-77.1191,z9;NC,Onslow,34.6878,-77.1191,z9
+Swansboro|NC,Onslow,34.6877,-77.1191,12;NC,Onslow,34.6878,-77.1191,z9
 Swansea|AZ,La Paz,34.1700,-113.8460,0;CA,Inyo,36.5247,-117.9040,0;IL,St. Clair,38.5339,-89.9890,14;MA,Bristol,41.7482,-71.1898,0;NV,White Pine,39.2249,-115.5023,x;SC,Lexington,33.7382,-81.0979,10
 Swansea Center|MA,Bristol,41.7418,-71.1928,0
 Swansea Manor|VA,Newport News (city),37.0833,-76.4503,0
@@ -293,16 +293,16 @@ Swords Creek|VA,Russell,37.0362,-81.9179,0
 Swormville|NY,Erie,43.0384,-78.6973,0
 Swoyersville|PA,Luzerne,41.2917,-75.8746,12
 Swygert|IL,Livingston,40.9117,-88.5295,0
-SWIC|IL,St. Clair,38.5164,-89.9245,y13,Southwestern Illinois College;IL,St. Clair,38.5164,-89.9245,y13,Southwestern Illinois College;IL,St. Clair,38.5164,-89.9245,y13,Southwestern Illinois College;IL,St. Clair,38.5164,-89.9245,y13,Southwestern Illinois College
-SWCC|IA,Union,41.0734,-94.3809,y11,Southwestern Community College;MS,Pike,31.2951,-90.4433,y11,Southwest Mississippi Community College;VA,Tazewell,37.0062,-81.7967,y11,Southwest Virginia Community College;IA,Union,41.0734,-94.3809,y11,Southwestern Community College;MS,Pike,31.2951,-90.4433,y11,Southwest Mississippi Community College;VA,Tazewell,37.0062,-81.7967,y11,Southwest Virginia Community College;IA,Union,41.0734,-94.3809,y11,Southwestern Community College;MS,Pike,31.2951,-90.4433,y11,Southwest Mississippi Community College;VA,Tazewell,37.0062,-81.7967,y11,Southwest Virginia Community College;IA,Union,41.0734,-94.3809,y11,Southwestern Community College;MS,Pike,31.2951,-90.4433,y11,Southwest Mississippi Community College;VA,Tazewell,37.0062,-81.7967,y11,Southwest Virginia Community College
-SWOSU|OK,Custer,35.5353,-98.7078,y13,Southwestern Oklahoma State University;OK,Custer,35.5353,-98.7078,y13,Southwestern Oklahoma State University;OK,Custer,35.5353,-98.7078,y13,Southwestern Oklahoma State University;OK,Custer,35.5353,-98.7078,y13,Southwestern Oklahoma State University
-Swarthmore College|PA,Delaware,39.9052,-75.3543,y11;PA,Delaware,39.9052,-75.3543,y11;PA,Delaware,39.9052,-75.3543,y11;PA,Delaware,39.9052,-75.3543,y11
-Swat|PA,Delaware,39.9052,-75.3543,y11,Swarthmore College;PA,Delaware,39.9052,-75.3543,y11,Swarthmore College;PA,Delaware,39.9052,-75.3543,y11,Swarthmore College;PA,Delaware,39.9052,-75.3543,y11,Swarthmore College
-SWU|SC,Pickens,34.7281,-82.7616,y8,Southern Wesleyan University;SC,Pickens,34.7281,-82.7616,y8,Southern Wesleyan University;SC,Pickens,34.7281,-82.7616,y8,Southern Wesleyan University;SC,Pickens,34.7281,-82.7616,y8,Southern Wesleyan University
-SWTX|TX,Uvalde,29.2197,-99.7412,y13,Southwest Texas College;TX,Uvalde,29.2197,-99.7412,y13,Southwest Texas College;TX,Uvalde,29.2197,-99.7412,y13,Southwest Texas College;TX,Uvalde,29.2197,-99.7412,y13,Southwest Texas College
-SWT|TX,Hays,29.8889,-97.9430,y15,Texas State University;TX,Hays,29.8889,-97.9430,y15,Texas State University;TX,Hays,29.8889,-97.9430,y15,Texas State University;TX,Hays,29.8889,-97.9430,y15,Texas State University
-SWTSU|TX,Hays,29.8889,-97.9430,y15,Texas State University;TX,Hays,29.8889,-97.9430,y15,Texas State University;TX,Hays,29.8889,-97.9430,y15,Texas State University;TX,Hays,29.8889,-97.9430,y15,Texas State University
-SWVCC|VA,Tazewell,37.0062,-81.7967,y11,Southwest Virginia Community College;VA,Tazewell,37.0062,-81.7967,y11,Southwest Virginia Community College;VA,Tazewell,37.0062,-81.7967,y11,Southwest Virginia Community College;VA,Tazewell,37.0062,-81.7967,y11,Southwest Virginia Community College
-Sweet Briar College|VA,Amherst,37.5567,-79.0810,y8;VA,Amherst,37.5567,-79.0810,y8;VA,Amherst,37.5567,-79.0810,y8;VA,Amherst,37.5567,-79.0810,y8
-SWCDHoward College - SWCD|TX,Howard,32.2265,-101.5029,y8,Southwest College for the Deaf;TX,Howard,32.2265,-101.5029,y8,Southwest College for the Deaf;TX,Howard,32.2265,-101.5029,y8,Southwest College for the Deaf;TX,Howard,32.2265,-101.5029,y8,Southwest College for the Deaf
-Sweeney Estate|NY,Niagara,43.0284,-78.8669,z9;NY,Niagara,43.0284,-78.8669,z9;NY,Niagara,43.0284,-78.8669,z9
+SWIC|IL,St. Clair,38.5164,-89.9245,y13,Southwestern Illinois College
+SWCC|IA,Union,41.0734,-94.3809,y11,Southwestern Community College;MS,Pike,31.2951,-90.4433,y11,Southwest Mississippi Community College;VA,Tazewell,37.0062,-81.7967,y11,Southwest Virginia Community College
+SWOSU|OK,Custer,35.5353,-98.7078,y13,Southwestern Oklahoma State University
+Swarthmore College|PA,Delaware,39.9052,-75.3543,y11
+Swat|PA,Delaware,39.9052,-75.3543,y11,Swarthmore College
+SWU|SC,Pickens,34.7281,-82.7616,y8,Southern Wesleyan University
+SWTX|TX,Uvalde,29.2197,-99.7412,y13,Southwest Texas College
+SWT|TX,Hays,29.8889,-97.9430,y15,Texas State University
+SWTSU|TX,Hays,29.8889,-97.9430,y15,Texas State University
+SWVCC|VA,Tazewell,37.0062,-81.7967,y11,Southwest Virginia Community College
+Sweet Briar College|VA,Amherst,37.5567,-79.0810,y8
+SWCDHoward College - SWCD|TX,Howard,32.2265,-101.5029,y8,Southwest College for the Deaf
+Sweeney Estate|NY,Niagara,43.0284,-78.8669,z9

@@ -36,5 +36,5 @@ Ebro|FL,Washington,30.4480,-85.8741,8;MN,Clearwater,47.4955,-95.5295,9
 Ebush|OH,Ross,39.3112,-83.1199,x
 Eby|IN,Warrick,38.1420,-87.2614,0;KY,Carter,38.4390,-83.2043,0;WV,Taylor,39.3190,-79.8992,0
 Ebys Mill|IA,Jones,42.1997,-91.0590,0
-EBIC|NY,Livingston,42.9097,-77.6152,y8,Elim Bible Institute and College;NY,Livingston,42.9097,-77.6152,y8,Elim Bible Institute and College;NY,Livingston,42.9097,-77.6152,y8,Elim Bible Institute and College;NY,Livingston,42.9097,-77.6152,y8,Elim Bible Institute and College
-Eberhard Faber Pencil Company|NY,Kings,40.7302,-73.9587,z9;NY,Kings,40.7302,-73.9587,z9;NY,Kings,40.7302,-73.9587,z9;NY,Kings,40.7302,-73.9587,z9
+EBIC|NY,Livingston,42.9097,-77.6152,y8,Elim Bible Institute and College
+Eberhard Faber Pencil Company|NY,Kings,40.7302,-73.9587,z9

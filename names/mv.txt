@@ -1,2 +1,2 @@
-MVCC|IL,Cook,41.6946,-87.8369,y14,Moraine Valley Community College;NY,Oneida,43.0768,-75.2194,y13,Mohawk Valley Community College;IL,Cook,41.6946,-87.8369,y14,Moraine Valley Community College;NY,Oneida,43.0768,-75.2194,y13,Mohawk Valley Community College;IL,Cook,41.6946,-87.8369,y14,Moraine Valley Community College;NY,Oneida,43.0768,-75.2194,y13,Mohawk Valley Community College;IL,Cook,41.6946,-87.8369,y14,Moraine Valley Community College;NY,Oneida,43.0768,-75.2194,y13,Mohawk Valley Community College
-MVNU|OH,Knox,40.3729,-82.4711,y11,Mount Vernon Nazarene University;OH,Knox,40.3729,-82.4711,y11,Mount Vernon Nazarene University;OH,Knox,40.3729,-82.4711,y11,Mount Vernon Nazarene University;OH,Knox,40.3729,-82.4711,y11,Mount Vernon Nazarene University
+MVCC|IL,Cook,41.6946,-87.8369,y14,Moraine Valley Community College;NY,Oneida,43.0768,-75.2194,y13,Mohawk Valley Community College
+MVNU|OH,Knox,40.3729,-82.4711,y11,Mount Vernon Nazarene University

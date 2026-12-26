@@ -2,7 +2,7 @@ Mc Arthur|ID,Boundary,48.5235,-116.4335,0
 Mc Gregor|PA,Armstrong,40.9381,-79.2203,0
 McAdam|VA,Pulaski,37.0304,-80.7248,0;WA,Franklin,46.6968,-118.4222,0
 McAdams|MS,Attala,33.0212,-89.6884,0;PA,Washington,40.3862,-80.2678,0
-McAdenville|NC,Gaston,35.2593,-81.0754,10;NC,Gaston,35.2608,-81.0807,z9;NC,Gaston,35.2608,-81.0807,z9;NC,Gaston,35.2608,-81.0807,z9;NC,Gaston,35.2608,-81.0807,z9
+McAdenville|NC,Gaston,35.2593,-81.0754,10;NC,Gaston,35.2608,-81.0807,z9
 McAding|AL,Talladega,33.5612,-85.8311,0
 McAdoo|PA,Schuylkill,40.9101,-75.9913,11;TX,Dickens,33.7340,-101.0063,0
 McAdoo Acres Colonia|TX,El Paso,31.6382,-106.2511,0
@@ -433,7 +433,7 @@ McIllwain|TN,Benton,35.8628,-88.0798,0
 McIndoe Falls|VT,Caledonia,44.2615,-72.0626,0
 McInnis|SC,Marlboro,34.5524,-79.5126,x
 McIntire|IA,Mitchell,43.4358,-92.5938,7
-McIntosh|AL,Washington,31.2663,-88.0314,8;FL,Marion,29.4489,-82.2220,9;GA,Liberty,31.8258,-81.5237,0;KY,Hopkins,37.1428,-87.4617,x;MN,Polk,47.6369,-95.8864,9;MO,Pike,39.4042,-90.9735,0;NM,Torrance,34.8648,-106.0517,14;SD,Corson,45.9214,-101.3496,7;WA,Thurston,46.8629,-122.7776,0;FL,Marion,29.4493,-82.2196,z9;FL,Marion,29.4493,-82.2196,z9;FL,Marion,29.4493,-82.2196,z9
+McIntosh|AL,Washington,31.2663,-88.0314,8;FL,Marion,29.4489,-82.2220,9;GA,Liberty,31.8258,-81.5237,0;KY,Hopkins,37.1428,-87.4617,x;MN,Polk,47.6369,-95.8864,9;MO,Pike,39.4042,-90.9735,0;NM,Torrance,34.8648,-106.0517,14;SD,Corson,45.9214,-101.3496,7;WA,Thurston,46.8629,-122.7776,0;FL,Marion,29.4493,-82.2196,z9
 McIntosh Corner|GA,Fayette,33.3907,-84.5610,0
 McIntosh Country Acres|FL,Hillsborough,28.0096,-82.2434,0
 McIntosh County|GA,,31.484,-81.376,c;ND,,46.112,-99.441,c;OK,,35.374,-95.667,c
@@ -699,31 +699,31 @@ McWhorter|GA,Douglas,33.6132,-84.8366,0;KY,Laurel,37.2343,-83.9999,0;WV,Harrison
 McWilliams|AL,Wilcox,31.8310,-87.0939,0;PA,Armstrong,40.9659,-79.2520,0
 McWillie|OK,Alfalfa,36.5359,-98.3545,0
 McZena|OH,Ashland,40.6973,-82.1374,0
-McCormick Theological Seminary|IL,Cook,41.7979,-87.5860,y8;IL,Cook,41.7979,-87.5860,y8;IL,Cook,41.7979,-87.5860,y8;IL,Cook,41.7979,-87.5860,y8
-McHenry County College|IL,McHenry,42.2591,-88.3690,y13;IL,McHenry,42.2591,-88.3690,y13;IL,McHenry,42.2591,-88.3690,y13;IL,McHenry,42.2591,-88.3690,y13
-MCC|IL,McHenry,42.2591,-88.3690,y13,McHenry County College;KS,Riley,39.1848,-96.5794,y8,Manhattan Christian College;MS,Lauderdale,32.3674,-88.7328,y11,Meridian Community College;TX,McLennan,31.5895,-97.1712,y13,McLennan Community College;IL,McHenry,42.2591,-88.3690,y13,McHenry County College;KS,Riley,39.1848,-96.5794,y8,Manhattan Christian College;MS,Lauderdale,32.3674,-88.7328,y11,Meridian Community College;TX,McLennan,31.5895,-97.1712,y13,McLennan Community College;IL,McHenry,42.2591,-88.3690,y13,McHenry County College;KS,Riley,39.1848,-96.5794,y8,Manhattan Christian College;MS,Lauderdale,32.3674,-88.7328,y11,Meridian Community College;TX,McLennan,31.5895,-97.1712,y13,McLennan Community College;IL,McHenry,42.2591,-88.3690,y13,McHenry County College;KS,Riley,39.1848,-96.5794,y8,Manhattan Christian College;MS,Lauderdale,32.3674,-88.7328,y11,Meridian Community College;TX,McLennan,31.5895,-97.1712,y13,McLennan Community College
-McHenrey|IL,McHenry,42.2591,-88.3690,y13,McHenry County College;IL,McHenry,42.2591,-88.3690,y13,McHenry County College;IL,McHenry,42.2591,-88.3690,y13,McHenry County College;IL,McHenry,42.2591,-88.3690,y13,McHenry County College
-McKendree University|IL,St. Clair,38.6082,-89.8168,y11;IL,St. Clair,38.6082,-89.8168,y11;IL,St. Clair,38.6082,-89.8168,y11;IL,St. Clair,38.6082,-89.8168,y11
-McPherson College|KS,McPherson,38.3714,-97.6430,y8;KS,McPherson,38.3714,-97.6430,y8;KS,McPherson,38.3714,-97.6430,y8;KS,McPherson,38.3714,-97.6430,y8
-McNeese State University|LA,Calcasieu,30.1782,-93.2172,y13;LA,Calcasieu,30.1782,-93.2172,y13;LA,Calcasieu,30.1782,-93.2172,y13;LA,Calcasieu,30.1782,-93.2172,y13
-McNeese|LA,Calcasieu,30.1782,-93.2172,y13,McNeese State University;LA,Calcasieu,30.1782,-93.2172,y13,McNeese State University;LA,Calcasieu,30.1782,-93.2172,y13,McNeese State University;LA,Calcasieu,30.1782,-93.2172,y13,McNeese State University
-MCHP|ME,Androscoggin,44.1005,-70.2173,y8,Maine College of Health Professions;ME,Androscoggin,44.1005,-70.2173,y8,Maine College of Health Professions;ME,Androscoggin,44.1005,-70.2173,y8,Maine College of Health Professions;ME,Androscoggin,44.1005,-70.2173,y8,Maine College of Health Professions
-McDaniel College|MD,Carroll,39.5842,-77.0020,y11;MD,Carroll,39.5842,-77.0020,y11;MD,Carroll,39.5842,-77.0020,y11;MD,Carroll,39.5842,-77.0020,y11
-MCPHS University|MA,Norfolk,42.3368,-71.1012,y13;MA,Norfolk,42.3368,-71.1012,y13;MA,Norfolk,42.3368,-71.1012,y13;MA,Norfolk,42.3368,-71.1012,y13
-MCLA|MA,Berkshire,42.6914,-73.1028,y8,Massachusetts College of Liberal Arts;MA,Berkshire,42.6914,-73.1028,y8,Massachusetts College of Liberal Arts;MA,Berkshire,42.6914,-73.1028,y8,Massachusetts College of Liberal Arts;MA,Berkshire,42.6914,-73.1028,y8,Massachusetts College of Liberal Arts
-MCAD|MN,Hennepin,44.9570,-93.2747,y8,Minneapolis College of Art and Design;MN,Hennepin,44.9570,-93.2747,y8,Minneapolis College of Art and Design;MN,Hennepin,44.9570,-93.2747,y8,Minneapolis College of Art and Design;MN,Hennepin,44.9570,-93.2747,y8,Minneapolis College of Art and Design
-MC|MS,Hinds,32.3355,-90.3298,y11,Mississippi College;MS,Hinds,32.3355,-90.3298,y11,Mississippi College;MS,Hinds,32.3355,-90.3298,y11,Mississippi College;MS,Hinds,32.3355,-90.3298,y11,Mississippi College
-MCC-KC|MO,Jackson,39.0687,-94.5897,y14,Metropolitan Community College-Kansas City;MO,Jackson,39.0687,-94.5897,y14,Metropolitan Community College-Kansas City;MO,Jackson,39.0687,-94.5897,y14,Metropolitan Community College-Kansas City;MO,Jackson,39.0687,-94.5897,y14,Metropolitan Community College-Kansas City
-MCNY|NY,New York,40.7087,-74.0147,y8,Metropolitan College of New York;NY,New York,40.7087,-74.0147,y8,Metropolitan College of New York;NY,New York,40.7087,-74.0147,y8,Metropolitan College of New York;NY,New York,40.7087,-74.0147,y8,Metropolitan College of New York
-McDowell Technical Community College|NC,McDowell,35.6563,-81.9621,y11;NC,McDowell,35.6563,-81.9621,y11;NC,McDowell,35.6563,-81.9621,y11;NC,McDowell,35.6563,-81.9621,y11
-McLennan Community College|TX,McLennan,31.5895,-97.1712,y13;TX,McLennan,31.5895,-97.1712,y13;TX,McLennan,31.5895,-97.1712,y13;TX,McLennan,31.5895,-97.1712,y13
-McMurry University|TX,Taylor,32.4298,-99.7487,y11;TX,Taylor,32.4298,-99.7487,y11;TX,Taylor,32.4298,-99.7487,y11;TX,Taylor,32.4298,-99.7487,y11
-McMurry College|TX,Taylor,32.4298,-99.7487,y11,McMurry University;TX,Taylor,32.4298,-99.7487,y11,McMurry University;TX,Taylor,32.4298,-99.7487,y11,McMurry University;TX,Taylor,32.4298,-99.7487,y11,McMurry University
-McM|TX,Taylor,32.4298,-99.7487,y11,McMurry University;TX,Taylor,32.4298,-99.7487,y11,McMurry University;TX,Taylor,32.4298,-99.7487,y11,McMurry University;TX,Taylor,32.4298,-99.7487,y11,McMurry University
-McM University|TX,Taylor,32.4298,-99.7487,y11,McMurry University;TX,Taylor,32.4298,-99.7487,y11,McMurry University;TX,Taylor,32.4298,-99.7487,y11,McMurry University;TX,Taylor,32.4298,-99.7487,y11,McMurry University
-McM College|TX,Taylor,32.4298,-99.7487,y11,McMurry University;TX,Taylor,32.4298,-99.7487,y11,McMurry University;TX,Taylor,32.4298,-99.7487,y11,McMurry University;TX,Taylor,32.4298,-99.7487,y11,McMurry University
-McMurry|TX,Taylor,32.4298,-99.7487,y11,McMurry University;TX,Taylor,32.4298,-99.7487,y11,McMurry University;TX,Taylor,32.4298,-99.7487,y11,McMurry University;TX,Taylor,32.4298,-99.7487,y11,McMurry University
-MCTC|WV,Cabell,38.3926,-82.4582,y11,Mountwest Community and Technical College;WV,Cabell,38.3926,-82.4582,y11,Mountwest Community and Technical College;WV,Cabell,38.3926,-82.4582,y11,Mountwest Community and Technical College;WV,Cabell,38.3926,-82.4582,y11,Mountwest Community and Technical College
-McCrorey Heights|NC,Mecklenburg,35.2484,-80.8507,z9;NC,Mecklenburg,35.2484,-80.8507,z9;NC,Mecklenburg,35.2484,-80.8507,z9;NC,Mecklenburg,35.2484,-80.8507,z9
-McMillan Park Reservoir|DC,District of Columbia,38.9248,-77.0144,z9;DC,District of Columbia,38.9248,-77.0144,z9;DC,District of Columbia,38.9248,-77.0144,z9
-McKownville-Country Club Highlands|NY,Albany,42.6813,-73.8345,z9;NY,Albany,42.6813,-73.8345,z9;NY,Albany,42.6813,-73.8345,z9
+McCormick Theological Seminary|IL,Cook,41.7979,-87.5860,y8
+McHenry County College|IL,McHenry,42.2591,-88.3690,y13
+MCC|IL,McHenry,42.2591,-88.3690,y13,McHenry County College;KS,Riley,39.1848,-96.5794,y8,Manhattan Christian College;MS,Lauderdale,32.3674,-88.7328,y11,Meridian Community College;TX,McLennan,31.5895,-97.1712,y13,McLennan Community College
+McHenrey|IL,McHenry,42.2591,-88.3690,y13,McHenry County College
+McKendree University|IL,St. Clair,38.6082,-89.8168,y11
+McPherson College|KS,McPherson,38.3714,-97.6430,y8
+McNeese State University|LA,Calcasieu,30.1782,-93.2172,y13
+McNeese|LA,Calcasieu,30.1782,-93.2172,y13,McNeese State University
+MCHP|ME,Androscoggin,44.1005,-70.2173,y8,Maine College of Health Professions
+McDaniel College|MD,Carroll,39.5842,-77.0020,y11
+MCPHS University|MA,Norfolk,42.3368,-71.1012,y13
+MCLA|MA,Berkshire,42.6914,-73.1028,y8,Massachusetts College of Liberal Arts
+MCAD|MN,Hennepin,44.9570,-93.2747,y8,Minneapolis College of Art and Design
+MC|MS,Hinds,32.3355,-90.3298,y11,Mississippi College
+MCC-KC|MO,Jackson,39.0687,-94.5897,y14,Metropolitan Community College-Kansas City
+MCNY|NY,New York,40.7087,-74.0147,y8,Metropolitan College of New York
+McDowell Technical Community College|NC,McDowell,35.6563,-81.9621,y11
+McLennan Community College|TX,McLennan,31.5895,-97.1712,y13
+McMurry University|TX,Taylor,32.4298,-99.7487,y11
+McMurry College|TX,Taylor,32.4298,-99.7487,y11,McMurry University
+McM|TX,Taylor,32.4298,-99.7487,y11,McMurry University
+McM University|TX,Taylor,32.4298,-99.7487,y11,McMurry University
+McM College|TX,Taylor,32.4298,-99.7487,y11,McMurry University
+McMurry|TX,Taylor,32.4298,-99.7487,y11,McMurry University
+MCTC|WV,Cabell,38.3926,-82.4582,y11,Mountwest Community and Technical College
+McCrorey Heights|NC,Mecklenburg,35.2484,-80.8507,z9
+McMillan Park Reservoir|DC,District of Columbia,38.9248,-77.0144,z9
+McKownville-Country Club Highlands|NY,Albany,42.6813,-73.8345,z9

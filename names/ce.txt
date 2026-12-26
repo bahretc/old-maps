@@ -334,7 +334,7 @@ Centersville|TN,Greene,36.2773,-82.6729,0;TN,Loudon,35.7145,-84.2074,0
 Centerton|AR,Benton,36.3598,-94.2852,15;IN,Morgan,39.5150,-86.3950,6;NJ,Burlington,39.9957,-74.8729,0;NJ,Salem,39.5254,-75.1677,0;OH,Huron,41.0834,-82.7532,0
 Centertown|KY,Ohio,37.4173,-86.9961,9;MO,Cole,38.6186,-92.4124,8;PA,Mercer,41.2287,-80.0445,0;TN,Warren,35.7251,-85.9205,8;VT,Windsor,43.6609,-72.3812,0
 Centerview|KS,Edwards,37.8153,-99.2684,0;KY,Breckinridge,37.6309,-86.3086,0;MO,Johnson,38.7442,-93.8452,8;NC,Cabarrus,35.4907,-80.6184,0;OH,Monroe,39.5445,-81.0346,x;OK,Pottawatomie,35.4337,-96.6653,0;TN,Hardin,35.2854,-88.1736,0;TX,Leon,31.2527,-95.8077,0
-Centerville|AL,Conecuh,31.4002,-86.8789,0;AL,Cullman,34.2762,-86.9294,0;AR,Faulkner,35.2731,-92.2565,0;AR,Hempstead,33.6443,-93.4893,0;AR,Jackson,35.8117,-91.2224,0;AR,Yell,35.1129,-93.1688,11;AZ,Yavapai,34.7597,-112.0565,0;CA,Alpine,38.6310,-119.7232,x;CA,Butte,39.7877,-121.6553,0;CA,Fresno,36.7338,-119.4979,12;CA,Humboldt,40.5749,-124.3481,x;CA,Shasta,40.5182,-122.4853,12;CA,Sierra,39.4546,-120.8344,x;CO,Chaffee,38.7089,-106.0917,0;CT,South Central Connecticut,41.3840,-72.9070,0;DE,New Castle,39.8215,-75.6166,0;FL,Leon,30.5571,-84.1763,0;GA,Charlton,30.8430,-81.9687,x;GA,Cherokee,34.3479,-84.3105,x;GA,Early,31.2749,-84.8960,0;GA,Elbert,34.2065,-82.8915,0;GA,Gwinnett,33.8037,-84.0430,0;GA,Houston,32.6301,-83.6896,13;GA,Talbot,32.6949,-84.4555,0;GA,Wilkes,33.8012,-82.9226,0;IA,Appanoose,40.7342,-92.8741,12;IA,Boone,42.0928,-93.9355,0;ID,Boise,43.9127,-115.8923,0;IL,Calhoun,38.9303,-90.5718,0;IL,Grundy,41.2564,-88.2940,x;IL,Knox,41.0645,-90.0543,0;IL,Macoupin,39.1009,-89.9782,0;IL,Morgan,39.5584,-90.0293,0;IL,Piatt,40.1234,-88.4962,0;IL,White,38.2006,-88.1661,0;IN,Spencer,37.9942,-87.0633,0;IN,Wayne,39.8178,-84.9964,11;KS,Linn,38.2209,-95.0141,10;KY,Bourbon,38.2240,-84.3913,0;KY,Clark,38.0077,-84.0732,x;KY,Crittenden,37.2278,-88.0752,x;KY,Fayette,37.9790,-84.3630,0;LA,Evangeline,30.8932,-92.3099,0;LA,St. Mary,29.7597,-91.4284,9;MA,Barnstable,41.6487,-70.3481,0;MA,Essex,42.5807,-70.8412,0;MA,Worcester,42.0732,-71.6126,0;MD,Frederick,39.3365,-77.3297,0;MD,Frederick,39.5245,-77.2716,0;ME,Washington,44.7056,-67.6789,0;MN,Anoka,45.1630,-93.0558,12;MN,Winona,43.9430,-91.6357,0;MO,Reynolds,37.4350,-90.9585,7;MS,Carroll,33.4543,-90.0351,0;MS,Itawamba,34.3643,-88.5092,0;MT,Beaverhead,45.1552,-112.9786,x;MT,Cascade,47.0597,-110.6458,x;MT,Cascade,47.3897,-111.1427,9;MT,Madison,45.4458,-112.4217,x;MT,Silver Bow,46.0250,-112.5358,0;NC,Franklin,36.1863,-78.1055,10;NE,Lancaster,40.6539,-96.7431,0;NJ,Hunterdon,40.5384,-74.7541,0;NJ,Mercer,40.3465,-74.7641,0;NJ,Monmouth,40.4148,-74.1576,0;NM,Union,35.7975,-103.0899,0;NV,Douglas,38.9105,-119.7793,0;NV,White Pine,39.7433,-114.6089,x;NY,Allegany,42.4798,-78.2497,0;NY,Delaware,42.0151,-75.1318,0;NY,Oswego,43.5478,-76.0444,0;NY,Suffolk,40.9695,-72.6918,0;NY,Ulster,42.0843,-74.0132,0;OH,Belmont,39.9759,-80.9654,0;OH,Brown,39.0809,-83.9524,0;OH,Gallia,38.8979,-82.4458,6;OH,Marion,40.4948,-83.2433,0;OH,Medina,41.1001,-82.1424,x;OH,Montgomery,39.6284,-84.1594,15;OH,Morgan,39.6398,-81.6237,0;OH,Wayne,40.6684,-82.0410,0;OK,Kiowa,34.7253,-99.1059,0;OK,Pittsburg,34.8668,-95.5178,0;OR,Washington,45.5512,-123.0643,x;PA,Bedford,39.8295,-78.6497,0;PA,Bucks,40.3284,-75.0629,0;PA,Crawford,41.7362,-79.7631,7;PA,Indiana,40.3895,-79.0734,x;PA,Lancaster,40.0604,-76.3908,0;PA,Perry,40.5570,-77.0500,0;PA,Washington,40.0454,-79.9756,12;PA,Westmoreland,40.1592,-79.6937,0;PA,Westmoreland,40.2459,-79.6350,0;PA,York,39.8009,-76.7377,0;RI,Kent,41.6965,-71.5226,0;RI,Washington,41.5223,-71.7465,0;SC,Anderson,34.5321,-82.7040,12;SC,Charleston,32.7341,-79.9687,0;SC,Dillon,34.4115,-79.4923,0;SC,Dorchester,32.9957,-80.1704,0;SD,Turner,43.1194,-96.9614,10;TN,Hickman,35.7790,-87.4670,12;TN,Wilson,36.2895,-86.2067,0;TX,Dallas,32.8776,-96.6203,0;TX,Leon,31.2580,-95.9783,10;TX,Trinity,31.1805,-95.0430,0;UT,Davis,40.9180,-111.8722,14;VA,Accomack,37.7574,-75.6210,0;VA,Augusta,38.3385,-79.0056,0;VA,Bedford,37.3740,-79.4995,0;VA,Goochland,37.6710,-77.6875,0;VA,Halifax,36.6454,-78.8636,0;VA,Halifax,36.7357,-78.9183,0;VA,James City,37.3168,-76.7891,0;VA,Montgomery,37.1698,-80.5384,0;VT,Lamoille,44.6192,-72.5862,0;VT,Windsor,43.6765,-72.3865,0;WA,Klickitat,45.7532,-120.9048,11;WI,Grant,43.0169,-90.4285,0;WI,St. Croix,44.8669,-92.4135,0;WI,Trempealeau,44.0700,-91.4513,0;WV,Tyler,39.4320,-80.8401,0;WV,Wayne,38.2615,-82.5296,0;NC,Forsyth,36.0734,-80.2335,z9;NC,Forsyth,36.0734,-80.2335,z9;NC,Forsyth,36.0734,-80.2335,z9;NC,Forsyth,36.0734,-80.2335,z9
+Centerville|AL,Conecuh,31.4002,-86.8789,0;AL,Cullman,34.2762,-86.9294,0;AR,Faulkner,35.2731,-92.2565,0;AR,Hempstead,33.6443,-93.4893,0;AR,Jackson,35.8117,-91.2224,0;AR,Yell,35.1129,-93.1688,11;AZ,Yavapai,34.7597,-112.0565,0;CA,Alpine,38.6310,-119.7232,x;CA,Butte,39.7877,-121.6553,0;CA,Fresno,36.7338,-119.4979,12;CA,Humboldt,40.5749,-124.3481,x;CA,Shasta,40.5182,-122.4853,12;CA,Sierra,39.4546,-120.8344,x;CO,Chaffee,38.7089,-106.0917,0;CT,South Central Connecticut,41.3840,-72.9070,0;DE,New Castle,39.8215,-75.6166,0;FL,Leon,30.5571,-84.1763,0;GA,Charlton,30.8430,-81.9687,x;GA,Cherokee,34.3479,-84.3105,x;GA,Early,31.2749,-84.8960,0;GA,Elbert,34.2065,-82.8915,0;GA,Gwinnett,33.8037,-84.0430,0;GA,Houston,32.6301,-83.6896,13;GA,Talbot,32.6949,-84.4555,0;GA,Wilkes,33.8012,-82.9226,0;IA,Appanoose,40.7342,-92.8741,12;IA,Boone,42.0928,-93.9355,0;ID,Boise,43.9127,-115.8923,0;IL,Calhoun,38.9303,-90.5718,0;IL,Grundy,41.2564,-88.2940,x;IL,Knox,41.0645,-90.0543,0;IL,Macoupin,39.1009,-89.9782,0;IL,Morgan,39.5584,-90.0293,0;IL,Piatt,40.1234,-88.4962,0;IL,White,38.2006,-88.1661,0;IN,Spencer,37.9942,-87.0633,0;IN,Wayne,39.8178,-84.9964,11;KS,Linn,38.2209,-95.0141,10;KY,Bourbon,38.2240,-84.3913,0;KY,Clark,38.0077,-84.0732,x;KY,Crittenden,37.2278,-88.0752,x;KY,Fayette,37.9790,-84.3630,0;LA,Evangeline,30.8932,-92.3099,0;LA,St. Mary,29.7597,-91.4284,9;MA,Barnstable,41.6487,-70.3481,0;MA,Essex,42.5807,-70.8412,0;MA,Worcester,42.0732,-71.6126,0;MD,Frederick,39.3365,-77.3297,0;MD,Frederick,39.5245,-77.2716,0;ME,Washington,44.7056,-67.6789,0;MN,Anoka,45.1630,-93.0558,12;MN,Winona,43.9430,-91.6357,0;MO,Reynolds,37.4350,-90.9585,7;MS,Carroll,33.4543,-90.0351,0;MS,Itawamba,34.3643,-88.5092,0;MT,Beaverhead,45.1552,-112.9786,x;MT,Cascade,47.0597,-110.6458,x;MT,Cascade,47.3897,-111.1427,9;MT,Madison,45.4458,-112.4217,x;MT,Silver Bow,46.0250,-112.5358,0;NC,Franklin,36.1863,-78.1055,10;NE,Lancaster,40.6539,-96.7431,0;NJ,Hunterdon,40.5384,-74.7541,0;NJ,Mercer,40.3465,-74.7641,0;NJ,Monmouth,40.4148,-74.1576,0;NM,Union,35.7975,-103.0899,0;NV,Douglas,38.9105,-119.7793,0;NV,White Pine,39.7433,-114.6089,x;NY,Allegany,42.4798,-78.2497,0;NY,Delaware,42.0151,-75.1318,0;NY,Oswego,43.5478,-76.0444,0;NY,Suffolk,40.9695,-72.6918,0;NY,Ulster,42.0843,-74.0132,0;OH,Belmont,39.9759,-80.9654,0;OH,Brown,39.0809,-83.9524,0;OH,Gallia,38.8979,-82.4458,6;OH,Marion,40.4948,-83.2433,0;OH,Medina,41.1001,-82.1424,x;OH,Montgomery,39.6284,-84.1594,15;OH,Morgan,39.6398,-81.6237,0;OH,Wayne,40.6684,-82.0410,0;OK,Kiowa,34.7253,-99.1059,0;OK,Pittsburg,34.8668,-95.5178,0;OR,Washington,45.5512,-123.0643,x;PA,Bedford,39.8295,-78.6497,0;PA,Bucks,40.3284,-75.0629,0;PA,Crawford,41.7362,-79.7631,7;PA,Indiana,40.3895,-79.0734,x;PA,Lancaster,40.0604,-76.3908,0;PA,Perry,40.5570,-77.0500,0;PA,Washington,40.0454,-79.9756,12;PA,Westmoreland,40.1592,-79.6937,0;PA,Westmoreland,40.2459,-79.6350,0;PA,York,39.8009,-76.7377,0;RI,Kent,41.6965,-71.5226,0;RI,Washington,41.5223,-71.7465,0;SC,Anderson,34.5321,-82.7040,12;SC,Charleston,32.7341,-79.9687,0;SC,Dillon,34.4115,-79.4923,0;SC,Dorchester,32.9957,-80.1704,0;SD,Turner,43.1194,-96.9614,10;TN,Hickman,35.7790,-87.4670,12;TN,Wilson,36.2895,-86.2067,0;TX,Dallas,32.8776,-96.6203,0;TX,Leon,31.2580,-95.9783,10;TX,Trinity,31.1805,-95.0430,0;UT,Davis,40.9180,-111.8722,14;VA,Accomack,37.7574,-75.6210,0;VA,Augusta,38.3385,-79.0056,0;VA,Bedford,37.3740,-79.4995,0;VA,Goochland,37.6710,-77.6875,0;VA,Halifax,36.6454,-78.8636,0;VA,Halifax,36.7357,-78.9183,0;VA,James City,37.3168,-76.7891,0;VA,Montgomery,37.1698,-80.5384,0;VT,Lamoille,44.6192,-72.5862,0;VT,Windsor,43.6765,-72.3865,0;WA,Klickitat,45.7532,-120.9048,11;WI,Grant,43.0169,-90.4285,0;WI,St. Croix,44.8669,-92.4135,0;WI,Trempealeau,44.0700,-91.4513,0;WV,Tyler,39.4320,-80.8401,0;WV,Wayne,38.2615,-82.5296,0;NC,Forsyth,36.0734,-80.2335,z9
 Centerville Acres|UT,Davis,40.9116,-111.8738,0
 Centerville Corner|NM,Union,35.7967,-103.1269,0
 Centerville District|CA,Alameda,37.5541,-121.9991,0
@@ -352,7 +352,7 @@ Central Barren|IN,Harrison,38.3642,-86.0964,0
 Central Bridge|NY,Schoharie,42.7112,-74.3387,11
 Central Camp|CA,Madera,37.3494,-119.4837,0
 Central City|AL,Coffee,31.2432,-85.8849,0;AR,Sebastian,35.3193,-94.2522,9;CO,Gilpin,39.8019,-105.5142,0;FL,Liberty,30.1883,-84.9257,0;IA,Linn,42.2039,-91.5241,10;IL,Grundy,41.2378,-88.2817,0;IL,Marion,38.5489,-89.1270,10;KY,Muhlenberg,37.2939,-87.1233,12;MO,Jasper,37.0856,-94.5836,0;MT,Madison,45.3013,-111.9564,x;NE,Merrick,41.1158,-98.0017,12;OH,Licking,40.0342,-82.4702,x;PA,Centre,40.9501,-77.7967,0;PA,Somerset,40.1106,-78.8020,10;SD,Lawrence,44.3658,-103.7724,7
-Central College|OH,Franklin,40.1020,-82.8882,0;IA,Marion,41.4015,-92.9222,y11;IA,Marion,41.4015,-92.9222,y11;IA,Marion,41.4015,-92.9222,y11;IA,Marion,41.4015,-92.9222,y11
+Central College|OH,Franklin,40.1020,-82.8882,0;IA,Marion,41.4015,-92.9222,y11
 Central Court|FL,Hillsborough,27.9688,-82.4559,0
 Central Cove|ID,Canyon,43.6071,-116.8626,0
 Central Crossroads|SC,Clarendon,33.8879,-79.9128,0
@@ -380,7 +380,7 @@ Central Northeast|DC,District of Columbia,38.8959,-76.9414,0
 Central Nyack|NY,Rockland,41.0940,-73.9501,0
 Central Oak Heights|PA,Union,41.0115,-76.8702,0
 Central Pacolet|SC,Spartanburg,34.9135,-81.7484,8
-Central Park|GA,Glynn,31.1680,-81.3870,0;IL,Cook,41.8856,-87.7306,0;LA,St. Tammany,30.2544,-89.7656,0;MS,Monroe,33.8209,-88.5598,0;NH,Strafford,43.2334,-70.8820,0;NJ,Salem,39.6598,-75.5146,0;TX,Harris,29.7414,-95.3065,0;VA,Chesterfield,37.3865,-77.4308,0;WA,Grays Harbor,46.9734,-123.6924,11;WI,Douglas,46.7133,-92.0721,0;FL,Palm Beach,26.6772,-80.0514,z9;FL,Palm Beach,26.6772,-80.0514,z9;FL,Palm Beach,26.6772,-80.0514,z9
+Central Park|GA,Glynn,31.1680,-81.3870,0;IL,Cook,41.8856,-87.7306,0;LA,St. Tammany,30.2544,-89.7656,0;MS,Monroe,33.8209,-88.5598,0;NH,Strafford,43.2334,-70.8820,0;NJ,Salem,39.6598,-75.5146,0;TX,Harris,29.7414,-95.3065,0;VA,Chesterfield,37.3865,-77.4308,0;WA,Grays Harbor,46.9734,-123.6924,11;WI,Douglas,46.7133,-92.0721,0;FL,Palm Beach,26.6772,-80.0514,z9
 Central Park Addition|UT,Davis,41.1074,-112.0161,0;UT,Weber,41.2083,-111.9752,0
 Central Park Annex|UT,Weber,41.2083,-111.9780,0
 Central Park Estates|UT,Salt Lake,40.6911,-111.9891,0
@@ -409,7 +409,7 @@ Centre Creek Estates|PA,Chester,40.1724,-75.5866,0
 Centre Grove|NJ,Cumberland,39.3565,-75.1218,12
 Centre Hall|PA,Centre,40.8476,-77.6861,10
 Centre Heights|VA,Fairfax,38.8409,-77.4550,0
-Centre Hill|PA,Centre,40.8187,-77.6467,0;VA,Petersburg (city),37.2299,-77.4003,z9;VA,Petersburg (city),37.2299,-77.4003,z9;VA,Petersburg (city),37.2299,-77.4003,z9
+Centre Hill|PA,Centre,40.8187,-77.6467,0;VA,Petersburg (city),37.2299,-77.4003,z9
 Centre Island|NY,Nassau,40.9018,-73.5198,9
 Centre Mills|MA,Bristol,41.9751,-71.1848,0
 Centre Plaza Shopping Center|PA,Bucks,40.1105,-74.9351,0
@@ -466,70 +466,70 @@ Cestos|OK,Dewey,36.1442,-99.0937,0
 Cetronia|PA,Lehigh,40.5868,-75.5296,9
 Ceylon|GA,Camden,30.9616,-81.6507,0;IN,Adams,40.6067,-84.9533,0;MN,Martin,43.5336,-94.6316,8;OH,Erie,41.3717,-82.4938,0;PA,Greene,39.8620,-79.9806,0
 César Chávez|TX,Hidalgo,26.3034,-98.1153,10
-Central Alabama Community College|AL,Tallapoosa,32.9248,-85.9453,y11;AL,Tallapoosa,32.9248,-85.9453,y11;AL,Tallapoosa,32.9248,-85.9453,y11;AL,Tallapoosa,32.9248,-85.9453,y11
-Central Arizona College|AZ,Pinal,32.9571,-111.6525,y13;AZ,Pinal,32.9571,-111.6525,y13;AZ,Pinal,32.9571,-111.6525,y13;AZ,Pinal,32.9571,-111.6525,y13
-Central Baptist College|AR,Faulkner,35.0838,-92.4450,y8;AR,Faulkner,35.0838,-92.4450,y8;AR,Faulkner,35.0838,-92.4450,y8;AR,Faulkner,35.0838,-92.4450,y8
-Cerritos College|CA,Los Angeles,33.8869,-118.0973,y15;CA,Los Angeles,33.8869,-118.0973,y15;CA,Los Angeles,33.8869,-118.0973,y15;CA,Los Angeles,33.8869,-118.0973,y15
-Cerro Coso Community College|CA,Kern,35.5675,-117.6677,y13;CA,Kern,35.5675,-117.6677,y13;CA,Kern,35.5675,-117.6677,y13;CA,Kern,35.5675,-117.6677,y13
-Central Connecticut State University|CT,Capitol,41.6925,-72.7660,y13;CT,Capitol,41.6925,-72.7660,y13;CT,Capitol,41.6925,-72.7660,y13;CT,Capitol,41.6925,-72.7660,y13
-Central Florida|FL,Marion,29.1661,-82.1757,y13,College of Central Florida;FL,Marion,29.1661,-82.1757,y13,College of Central Florida;FL,Marion,29.1661,-82.1757,y13,College of Central Florida;FL,Marion,29.1661,-82.1757,y13,College of Central Florida
-Central FL College|FL,Marion,29.1661,-82.1757,y13,College of Central Florida;FL,Marion,29.1661,-82.1757,y13,College of Central Florida;FL,Marion,29.1661,-82.1757,y13,College of Central Florida;FL,Marion,29.1661,-82.1757,y13,College of Central Florida
-Central Fla Coll|FL,Marion,29.1661,-82.1757,y13,College of Central Florida;FL,Marion,29.1661,-82.1757,y13,College of Central Florida;FL,Marion,29.1661,-82.1757,y13,College of Central Florida;FL,Marion,29.1661,-82.1757,y13,College of Central Florida
-Central Fla College|FL,Marion,29.1661,-82.1757,y13,College of Central Florida;FL,Marion,29.1661,-82.1757,y13,College of Central Florida;FL,Marion,29.1661,-82.1757,y13,College of Central Florida;FL,Marion,29.1661,-82.1757,y13,College of Central Florida
-CEI|ID,Bonneville,43.4860,-111.9855,y11,College of Eastern Idaho;ID,Bonneville,43.4860,-111.9855,y11,College of Eastern Idaho;ID,Bonneville,43.4860,-111.9855,y11,College of Eastern Idaho;ID,Bonneville,43.4860,-111.9855,y11,College of Eastern Idaho
-Central Christian College of Kansas|KS,McPherson,38.3580,-97.6686,y8;KS,McPherson,38.3580,-97.6686,y8;KS,McPherson,38.3580,-97.6686,y8;KS,McPherson,38.3580,-97.6686,y8
-Central Christian College|KS,McPherson,38.3580,-97.6686,y8,Central Christian College of Kansas;KS,McPherson,38.3580,-97.6686,y8,Central Christian College of Kansas;KS,McPherson,38.3580,-97.6686,y8,Central Christian College of Kansas;KS,McPherson,38.3580,-97.6686,y8,Central Christian College of Kansas
-Centre College|KY,Boyle,37.6457,-84.7794,y11;KY,Boyle,37.6457,-84.7794,y11;KY,Boyle,37.6457,-84.7794,y11;KY,Boyle,37.6457,-84.7794,y11
-Centre College of Kentucky|KY,Boyle,37.6457,-84.7794,y11,Centre College;KY,Boyle,37.6457,-84.7794,y11,Centre College;KY,Boyle,37.6457,-84.7794,y11,Centre College;KY,Boyle,37.6457,-84.7794,y11,Centre College
-Central Louisiana Technical Community College|LA,Rapides,31.3105,-92.4467,y11;LA,Rapides,31.3105,-92.4467,y11;LA,Rapides,31.3105,-92.4467,y11;LA,Rapides,31.3105,-92.4467,y11
-Centenary College of Louisiana|LA,Caddo,32.4833,-93.7308,y8;LA,Caddo,32.4833,-93.7308,y8;LA,Caddo,32.4833,-93.7308,y8;LA,Caddo,32.4833,-93.7308,y8
-Central Maine Community College|ME,Androscoggin,44.1343,-70.2355,y11;ME,Androscoggin,44.1343,-70.2355,y11;ME,Androscoggin,44.1343,-70.2355,y11;ME,Androscoggin,44.1343,-70.2355,y11
-Central Maine Technical College|ME,Androscoggin,44.1343,-70.2355,y11,Central Maine Community College;ME,Androscoggin,44.1343,-70.2355,y11,Central Maine Community College;ME,Androscoggin,44.1343,-70.2355,y11,Central Maine Community College;ME,Androscoggin,44.1343,-70.2355,y11,Central Maine Community College
-Cecil College|MD,Cecil,39.6422,-75.9559,y11;MD,Cecil,39.6422,-75.9559,y11;MD,Cecil,39.6422,-75.9559,y11;MD,Cecil,39.6422,-75.9559,y11
-Central Michigan University|MI,Isabella,43.5912,-84.7752,y14;MI,Isabella,43.5912,-84.7752,y14;MI,Isabella,43.5912,-84.7752,y14;MI,Isabella,43.5912,-84.7752,y14
-Central Lakes College-Brainerd|MN,Crow Wing,46.3460,-94.2165,y11;MN,Crow Wing,46.3460,-94.2165,y11;MN,Crow Wing,46.3460,-94.2165,y11;MN,Crow Wing,46.3460,-94.2165,y11
-Century College|MN,Washington,45.0418,-92.9821,y13;MN,Washington,45.0418,-92.9821,y13;MN,Washington,45.0418,-92.9821,y13;MN,Washington,45.0418,-92.9821,y13
-Central Christian College of the Bible|MO,Randolph,39.3960,-92.4273,y8;MO,Randolph,39.3960,-92.4273,y8;MO,Randolph,39.3960,-92.4273,y8;MO,Randolph,39.3960,-92.4273,y8
-Center for Ministry Leadership|MO,St. Louis,38.6431,-90.4513,y8,Covenant Theological Seminary;MO,St. Louis,38.6431,-90.4513,y8,Covenant Theological Seminary;MO,St. Louis,38.6431,-90.4513,y8,Covenant Theological Seminary;MO,St. Louis,38.6431,-90.4513,y8,Covenant Theological Seminary
-Central Community College|NE,Hall,40.8896,-98.3725,y13;NE,Hall,40.8896,-98.3725,y13;NE,Hall,40.8896,-98.3725,y13;NE,Hall,40.8896,-98.3725,y13
-Centenary University|NJ,Warren,40.8476,-74.8336,y11;NJ,Warren,40.8476,-74.8336,y11;NJ,Warren,40.8476,-74.8336,y11;NJ,Warren,40.8476,-74.8336,y11
-Central New Mexico Community College|NM,Bernalillo,35.0719,-106.6289,y14;NM,Bernalillo,35.0719,-106.6289,y14;NM,Bernalillo,35.0719,-106.6289,y14;NM,Bernalillo,35.0719,-106.6289,y14
-Central Yeshiva Tomchei Tmimim Lubavitz|NY,Kings,40.6697,-73.9388,y8;NY,Kings,40.6697,-73.9388,y8;NY,Kings,40.6697,-73.9388,y8;NY,Kings,40.6697,-73.9388,y8
-Central Carolina Community College|NC,Lee,35.4719,-79.1436,y13;NC,Lee,35.4719,-79.1436,y13;NC,Lee,35.4719,-79.1436,y13;NC,Lee,35.4719,-79.1436,y13
-Central Piedmont Community College|NC,Mecklenburg,35.2178,-80.8298,y15;NC,Mecklenburg,35.2178,-80.8298,y15;NC,Mecklenburg,35.2178,-80.8298,y15;NC,Mecklenburg,35.2178,-80.8298,y15
-Cedarville University|OH,Greene,39.7492,-83.8147,y13;OH,Greene,39.7492,-83.8147,y13;OH,Greene,39.7492,-83.8147,y13;OH,Greene,39.7492,-83.8147,y13
-Central Ohio Technical College|OH,Licking,40.0693,-82.4474,y11;OH,Licking,40.0693,-82.4474,y11;OH,Licking,40.0693,-82.4474,y11;OH,Licking,40.0693,-82.4474,y11
-Central State University|OH,Greene,39.7158,-83.8802,y11;OH,Greene,39.7158,-83.8802,y11;OH,Greene,39.7158,-83.8802,y11;OH,Greene,39.7158,-83.8802,y11
-Central Oregon Community College|OR,Deschutes,44.0714,-121.3486,y11;OR,Deschutes,44.0714,-121.3486,y11;OR,Deschutes,44.0714,-121.3486,y11;OR,Deschutes,44.0714,-121.3486,y11
-Cedar Crest College|PA,Lehigh,40.5863,-75.5192,y11;PA,Lehigh,40.5863,-75.5192,y11;PA,Lehigh,40.5863,-75.5192,y11;PA,Lehigh,40.5863,-75.5192,y11
-Central Carolina Technical College|SC,Sumter,33.9333,-80.3710,y11;SC,Sumter,33.9333,-80.3710,y11;SC,Sumter,33.9333,-80.3710,y11;SC,Sumter,33.9333,-80.3710,y11
-Central Carolina|SC,Sumter,33.9333,-80.3710,y11,Central Carolina Technical College;SC,Sumter,33.9333,-80.3710,y11,Central Carolina Technical College;SC,Sumter,33.9333,-80.3710,y11,Central Carolina Technical College;SC,Sumter,33.9333,-80.3710,y11,Central Carolina Technical College
-Central Carolina Tech|SC,Sumter,33.9333,-80.3710,y11,Central Carolina Technical College;SC,Sumter,33.9333,-80.3710,y11,Central Carolina Technical College;SC,Sumter,33.9333,-80.3710,y11,Central Carolina Technical College;SC,Sumter,33.9333,-80.3710,y11,Central Carolina Technical College
-Central Texas College|TX,Coryell,31.1205,-97.8108,y13;TX,Coryell,31.1205,-97.8108,y13;TX,Coryell,31.1205,-97.8108,y13;TX,Coryell,31.1205,-97.8108,y13
-Central Virginia Community College|VA,Lynchburg (city),37.3588,-79.1842,y11;VA,Lynchburg (city),37.3588,-79.1842,y11;VA,Lynchburg (city),37.3588,-79.1842,y11;VA,Lynchburg (city),37.3588,-79.1842,y11
-Centra College|VA,Lynchburg (city),37.4051,-79.1741,y8;VA,Lynchburg (city),37.4051,-79.1741,y8;VA,Lynchburg (city),37.4051,-79.1741,y8;VA,Lynchburg (city),37.4051,-79.1741,y8
-Central Washington University|WA,Kittitas,47.0027,-120.5384,y14;WA,Kittitas,47.0027,-120.5384,y14;WA,Kittitas,47.0027,-120.5384,y14;WA,Kittitas,47.0027,-120.5384,y14
-Centralia College|WA,Lewis,46.7150,-122.9606,y11;WA,Lewis,46.7150,-122.9606,y11;WA,Lewis,46.7150,-122.9606,y11;WA,Lewis,46.7150,-122.9606,y11
-Central Seattle|WA,King,47.6167,-122.3212,y13,Seattle Central College;WA,King,47.6167,-122.3212,y13,Seattle Central College;WA,King,47.6167,-122.3212,y13,Seattle Central College;WA,King,47.6167,-122.3212,y13,Seattle Central College
-Central Wyoming College|WY,Fremont,43.0306,-108.4267,y11;WY,Fremont,43.0306,-108.4267,y11;WY,Fremont,43.0306,-108.4267,y11;WY,Fremont,43.0306,-108.4267,y11
-Central Wyoming Community College|WY,Fremont,43.0306,-108.4267,y11,Central Wyoming College;WY,Fremont,43.0306,-108.4267,y11,Central Wyoming College;WY,Fremont,43.0306,-108.4267,y11,Central Wyoming College;WY,Fremont,43.0306,-108.4267,y11,Central Wyoming College
-Central Pennsylvania Institute of Science and Technology|PA,Centre,40.8822,-77.7409,y8;PA,Centre,40.8822,-77.7409,y8;PA,Centre,40.8822,-77.7409,y8;PA,Centre,40.8822,-77.7409,y8
-Central Georgia Technical College|GA,Houston,32.5453,-83.6676,y14;GA,Houston,32.5453,-83.6676,y14;GA,Houston,32.5453,-83.6676,y14;GA,Houston,32.5453,-83.6676,y14
-Central Yeshiva Beth Joseph|NY,Kings,40.6154,-73.9594,y8;NY,Kings,40.6154,-73.9594,y8;NY,Kings,40.6154,-73.9594,y8;NY,Kings,40.6154,-73.9594,y8
-Cedarock Park|NC,Alamance,35.9907,-79.4422,z9;NC,Alamance,35.9907,-79.4422,z9;NC,Alamance,35.9907,-79.4422,z9;NC,Alamance,35.9907,-79.4422,z9
-Central School|NC,Cleveland,35.2425,-81.3415,z9;NC,Cleveland,35.2425,-81.3415,z9;NC,Cleveland,35.2425,-81.3415,z9;NC,Cleveland,35.2425,-81.3415,z9
-Central Shelby|NC,Cleveland,35.2900,-81.5416,z9;NC,Cleveland,35.2900,-81.5416,z9;NC,Cleveland,35.2900,-81.5416,z9;NC,Cleveland,35.2900,-81.5416,z9
-Cedar Grove Rural Crossroad|NC,Orange,36.1700,-79.1698,z9;NC,Orange,36.1700,-79.1698,z9;NC,Orange,36.1700,-79.1698,z9;NC,Orange,36.1700,-79.1698,z9
-Central Leaksville|NC,Rockingham,36.4922,-79.7684,z9;NC,Rockingham,36.4922,-79.7684,z9;NC,Rockingham,36.4922,-79.7684,z9;NC,Rockingham,36.4922,-79.7684,z9
-Central Ridgewood|NY,Queens,40.7035,-73.8988,z9;NY,Queens,40.7038,-73.8981,z9;NY,Queens,40.7038,-73.8981,z9;NY,Queens,40.7038,-73.8981,z9
-Central Sunset Park|NY,Kings,40.6456,-74.0075,z9;NY,Kings,40.6456,-74.0075,z9;NY,Kings,40.6456,-74.0075,z9;NY,Kings,40.6456,-74.0075,z9
-Central Embarcadero Piers|CA,San Francisco,37.7993,-122.3961,z9;CA,San Francisco,37.7993,-122.3961,z9;CA,San Francisco,37.7993,-122.3961,z9
-Central-Cocoanut|FL,Sarasota,27.3518,-82.5438,z9;FL,Sarasota,27.3518,-82.5438,z9;FL,Sarasota,27.3518,-82.5438,z9
-Cedar Grove Rural Crossroads|NC,Orange,36.1702,-79.1694,z9;NC,Orange,36.1702,-79.1694,z9;NC,Orange,36.1702,-79.1694,z9
-Center Square-Hudson-Park|NY,Albany,42.6524,-73.7649,z9;NY,Albany,42.6524,-73.7649,z9;NY,Albany,42.6524,-73.7649,z9
-Central Harlem North|NY,New York,40.8177,-73.9401,z9;NY,New York,40.8177,-73.9401,z9;NY,New York,40.8177,-73.9401,z9
-Central Lansingburgh|NY,Rensselaer,42.7736,-73.6758,z9;NY,Rensselaer,42.7736,-73.6758,z9;NY,Rensselaer,42.7736,-73.6758,z9
-Central Naples|NY,Ontario,42.6182,-77.4000,z9;NY,Ontario,42.6182,-77.4000,z9;NY,Ontario,42.6182,-77.4000,z9
-Central Park West|NY,New York,40.7825,-73.9727,z9;NY,New York,40.7825,-73.9727,z9;NY,New York,40.7825,-73.9727,z9
-Central Troy|NY,Rensselaer,42.7290,-73.6911,z9;NY,Rensselaer,42.7290,-73.6911,z9;NY,Rensselaer,42.7290,-73.6911,z9
-Centreville-Fentress|VA,Chesapeake (city),36.6990,-76.1774,z9;VA,Chesapeake (city),36.6990,-76.1774,z9;VA,Chesapeake (city),36.6990,-76.1774,z9
+Central Alabama Community College|AL,Tallapoosa,32.9248,-85.9453,y11
+Central Arizona College|AZ,Pinal,32.9571,-111.6525,y13
+Central Baptist College|AR,Faulkner,35.0838,-92.4450,y8
+Cerritos College|CA,Los Angeles,33.8869,-118.0973,y15
+Cerro Coso Community College|CA,Kern,35.5675,-117.6677,y13
+Central Connecticut State University|CT,Capitol,41.6925,-72.7660,y13
+Central Florida|FL,Marion,29.1661,-82.1757,y13,College of Central Florida
+Central FL College|FL,Marion,29.1661,-82.1757,y13,College of Central Florida
+Central Fla Coll|FL,Marion,29.1661,-82.1757,y13,College of Central Florida
+Central Fla College|FL,Marion,29.1661,-82.1757,y13,College of Central Florida
+CEI|ID,Bonneville,43.4860,-111.9855,y11,College of Eastern Idaho
+Central Christian College of Kansas|KS,McPherson,38.3580,-97.6686,y8
+Central Christian College|KS,McPherson,38.3580,-97.6686,y8,Central Christian College of Kansas
+Centre College|KY,Boyle,37.6457,-84.7794,y11
+Centre College of Kentucky|KY,Boyle,37.6457,-84.7794,y11,Centre College
+Central Louisiana Technical Community College|LA,Rapides,31.3105,-92.4467,y11
+Centenary College of Louisiana|LA,Caddo,32.4833,-93.7308,y8
+Central Maine Community College|ME,Androscoggin,44.1343,-70.2355,y11
+Central Maine Technical College|ME,Androscoggin,44.1343,-70.2355,y11,Central Maine Community College
+Cecil College|MD,Cecil,39.6422,-75.9559,y11
+Central Michigan University|MI,Isabella,43.5912,-84.7752,y14
+Central Lakes College-Brainerd|MN,Crow Wing,46.3460,-94.2165,y11
+Century College|MN,Washington,45.0418,-92.9821,y13
+Central Christian College of the Bible|MO,Randolph,39.3960,-92.4273,y8
+Center for Ministry Leadership|MO,St. Louis,38.6431,-90.4513,y8,Covenant Theological Seminary
+Central Community College|NE,Hall,40.8896,-98.3725,y13
+Centenary University|NJ,Warren,40.8476,-74.8336,y11
+Central New Mexico Community College|NM,Bernalillo,35.0719,-106.6289,y14
+Central Yeshiva Tomchei Tmimim Lubavitz|NY,Kings,40.6697,-73.9388,y8
+Central Carolina Community College|NC,Lee,35.4719,-79.1436,y13
+Central Piedmont Community College|NC,Mecklenburg,35.2178,-80.8298,y15
+Cedarville University|OH,Greene,39.7492,-83.8147,y13
+Central Ohio Technical College|OH,Licking,40.0693,-82.4474,y11
+Central State University|OH,Greene,39.7158,-83.8802,y11
+Central Oregon Community College|OR,Deschutes,44.0714,-121.3486,y11
+Cedar Crest College|PA,Lehigh,40.5863,-75.5192,y11
+Central Carolina Technical College|SC,Sumter,33.9333,-80.3710,y11
+Central Carolina|SC,Sumter,33.9333,-80.3710,y11,Central Carolina Technical College
+Central Carolina Tech|SC,Sumter,33.9333,-80.3710,y11,Central Carolina Technical College
+Central Texas College|TX,Coryell,31.1205,-97.8108,y13
+Central Virginia Community College|VA,Lynchburg (city),37.3588,-79.1842,y11
+Centra College|VA,Lynchburg (city),37.4051,-79.1741,y8
+Central Washington University|WA,Kittitas,47.0027,-120.5384,y14
+Centralia College|WA,Lewis,46.7150,-122.9606,y11
+Central Seattle|WA,King,47.6167,-122.3212,y13,Seattle Central College
+Central Wyoming College|WY,Fremont,43.0306,-108.4267,y11
+Central Wyoming Community College|WY,Fremont,43.0306,-108.4267,y11,Central Wyoming College
+Central Pennsylvania Institute of Science and Technology|PA,Centre,40.8822,-77.7409,y8
+Central Georgia Technical College|GA,Houston,32.5453,-83.6676,y14
+Central Yeshiva Beth Joseph|NY,Kings,40.6154,-73.9594,y8
+Cedarock Park|NC,Alamance,35.9907,-79.4422,z9
+Central School|NC,Cleveland,35.2425,-81.3415,z9
+Central Shelby|NC,Cleveland,35.2900,-81.5416,z9
+Cedar Grove Rural Crossroad|NC,Orange,36.1700,-79.1698,z9
+Central Leaksville|NC,Rockingham,36.4922,-79.7684,z9
+Central Ridgewood|NY,Queens,40.7035,-73.8988,z9;NY,Queens,40.7038,-73.8981,z9
+Central Sunset Park|NY,Kings,40.6456,-74.0075,z9
+Central Embarcadero Piers|CA,San Francisco,37.7993,-122.3961,z9
+Central-Cocoanut|FL,Sarasota,27.3518,-82.5438,z9
+Cedar Grove Rural Crossroads|NC,Orange,36.1702,-79.1694,z9
+Center Square-Hudson-Park|NY,Albany,42.6524,-73.7649,z9
+Central Harlem North|NY,New York,40.8177,-73.9401,z9
+Central Lansingburgh|NY,Rensselaer,42.7736,-73.6758,z9
+Central Naples|NY,Ontario,42.6182,-77.4000,z9
+Central Park West|NY,New York,40.7825,-73.9727,z9
+Central Troy|NY,Rensselaer,42.7290,-73.6911,z9
+Centreville-Fentress|VA,Chesapeake (city),36.6990,-76.1774,z9

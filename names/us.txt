@@ -10,16 +10,16 @@ Usta|SD,Perkins,45.2203,-102.1629,0
 Ustane|MS,Amite,31.2868,-90.8315,0
 Ustick|ID,Ada,43.6335,-116.3218,0;IL,Whiteside,41.8839,-89.9921,0
 Uswick|PA,Wayne,41.4506,-75.2474,0
-USD|CA,San Diego,32.7708,-117.1921,y13,University of San Diego;SD,Clay,42.7860,-96.9253,y14,University of South Dakota;CA,San Diego,32.7708,-117.1921,y13,University of San Diego;SD,Clay,42.7860,-96.9253,y14,University of South Dakota;CA,San Diego,32.7708,-117.1921,y13,University of San Diego;SD,Clay,42.7860,-96.9253,y14,University of South Dakota;CA,San Diego,32.7708,-117.1921,y13,University of San Diego;SD,Clay,42.7860,-96.9253,y14,University of South Dakota
-USC|CA,Los Angeles,34.0213,-118.2842,y15,University of Southern California;CA,Los Angeles,34.0213,-118.2842,y15,University of Southern California;CA,Los Angeles,34.0213,-118.2842,y15,University of Southern California;CA,Los Angeles,34.0213,-118.2842,y15,University of Southern California
-USJ|CT,Capitol,41.7810,-72.7297,y11,University of Saint Joseph;CT,Capitol,41.7810,-72.7297,y11,University of Saint Joseph;CT,Capitol,41.7810,-72.7297,y11,University of Saint Joseph;CT,Capitol,41.7810,-72.7297,y11,University of Saint Joseph
-USI|IN,Vanderburgh,37.9624,-87.6772,y13,University of Southern Indiana;IN,Vanderburgh,37.9624,-87.6772,y13,University of Southern Indiana;IN,Vanderburgh,37.9624,-87.6772,y13,University of Southern Indiana;IN,Vanderburgh,37.9624,-87.6772,y13,University of Southern Indiana
-USF|IN,Allen,41.0872,-85.1772,y11,University of Saint Francis at Fort Wayne;IN,Allen,41.0872,-85.1772,y11,University of Saint Francis at Fort Wayne;IN,Allen,41.0872,-85.1772,y11,University of Saint Francis at Fort Wayne;IN,Allen,41.0872,-85.1772,y11,University of Saint Francis at Fort Wayne
-USNA|MD,Anne Arundel,38.9805,-76.4817,y11,United States Naval Academy;MD,Anne Arundel,38.9805,-76.4817,y11,United States Naval Academy;MD,Anne Arundel,38.9805,-76.4817,y11,United States Naval Academy;MD,Anne Arundel,38.9805,-76.4817,y11,United States Naval Academy
-USW|NM,Lea,32.7755,-103.1869,y11,University of the Southwest;NM,Lea,32.7755,-103.1869,y11,University of the Southwest;NM,Lea,32.7755,-103.1869,y11,University of the Southwest;NM,Lea,32.7755,-103.1869,y11,University of the Southwest
-USMMA|NY,Nassau,40.8136,-73.7630,y8,United States Merchant Marine Academy;NY,Nassau,40.8136,-73.7630,y8,United States Merchant Marine Academy;NY,Nassau,40.8136,-73.7630,y8,United States Merchant Marine Academy;NY,Nassau,40.8136,-73.7630,y8,United States Merchant Marine Academy
-USAO|OK,Grady,35.0314,-97.9564,y11,University of Science and Arts of Oklahoma;OK,Grady,35.0314,-97.9564,y11,University of Science and Arts of Oklahoma;OK,Grady,35.0314,-97.9564,y11,University of Science and Arts of Oklahoma;OK,Grady,35.0314,-97.9564,y11,University of Science and Arts of Oklahoma
-USC Aiken|SC,Aiken,33.5727,-81.7676,y11,University of South Carolina Aiken;SC,Aiken,33.5727,-81.7676,y11,University of South Carolina Aiken;SC,Aiken,33.5727,-81.7676,y11,University of South Carolina Aiken;SC,Aiken,33.5727,-81.7676,y11,University of South Carolina Aiken
-USCA|SC,Aiken,33.5727,-81.7676,y11,University of South Carolina Aiken;SC,Aiken,33.5727,-81.7676,y11,University of South Carolina Aiken;SC,Aiken,33.5727,-81.7676,y11,University of South Carolina Aiken;SC,Aiken,33.5727,-81.7676,y11,University of South Carolina Aiken
-USC Beaufort|SC,Beaufort,32.3033,-80.9736,y11,University of South Carolina Beaufort;SC,Beaufort,32.3033,-80.9736,y11,University of South Carolina Beaufort;SC,Beaufort,32.3033,-80.9736,y11,University of South Carolina Beaufort;SC,Beaufort,32.3033,-80.9736,y11,University of South Carolina Beaufort
-Usonia|NY,Westchester,41.1293,-73.7478,z9;NY,Westchester,41.1293,-73.7478,z9;NY,Westchester,41.1293,-73.7478,z9
+USD|CA,San Diego,32.7708,-117.1921,y13,University of San Diego;SD,Clay,42.7860,-96.9253,y14,University of South Dakota
+USC|CA,Los Angeles,34.0213,-118.2842,y15,University of Southern California
+USJ|CT,Capitol,41.7810,-72.7297,y11,University of Saint Joseph
+USI|IN,Vanderburgh,37.9624,-87.6772,y13,University of Southern Indiana
+USF|IN,Allen,41.0872,-85.1772,y11,University of Saint Francis at Fort Wayne
+USNA|MD,Anne Arundel,38.9805,-76.4817,y11,United States Naval Academy
+USW|NM,Lea,32.7755,-103.1869,y11,University of the Southwest
+USMMA|NY,Nassau,40.8136,-73.7630,y8,United States Merchant Marine Academy
+USAO|OK,Grady,35.0314,-97.9564,y11,University of Science and Arts of Oklahoma
+USC Aiken|SC,Aiken,33.5727,-81.7676,y11,University of South Carolina Aiken
+USCA|SC,Aiken,33.5727,-81.7676,y11,University of South Carolina Aiken
+USC Beaufort|SC,Beaufort,32.3033,-80.9736,y11,University of South Carolina Beaufort
+Usonia|NY,Westchester,41.1293,-73.7478,z9

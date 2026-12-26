@@ -13,13 +13,13 @@ Apache Wye|OK,Caddo,35.0437,-98.3567,0
 Apalache|SC,Spartanburg,34.9612,-82.2121,0
 Apalachee|GA,Morgan,33.6865,-83.4310,0
 Apalachia|TN,Polk,35.1681,-84.3227,0
-Apalachicola|FL,Franklin,29.7258,-84.9832,11;FL,Franklin,29.7288,-84.9929,z9;FL,Franklin,29.7288,-84.9929,z9;FL,Franklin,29.7288,-84.9929,z9
+Apalachicola|FL,Franklin,29.7258,-84.9832,11;FL,Franklin,29.7288,-84.9929,z9
 Apalachin|NY,Tioga,42.0695,-76.1547,11
 Apalatchukla|AL,Russell,32.2918,-84.9583,x
 Apalco|AR,Lafayette,33.3585,-93.4602,0
 Apalona|IN,Perry,38.1545,-86.6322,0
 Apaquogue|NY,Suffolk,40.9429,-72.2120,0
-Apex|AR,Sebastian,34.9998,-94.4361,0;AZ,Coconino,35.9430,-112.1857,0;CA,El Dorado,38.7268,-120.8233,0;CO,Gilpin,39.8656,-105.5702,x;KY,Christian,37.0975,-87.3411,0;MO,Lincoln,39.1109,-90.7551,0;MT,Beaverhead,45.3819,-112.7072,0;NC,Wake,35.7327,-78.8503,16;NV,Clark,36.3291,-114.9278,0;NY,Delaware,42.0673,-75.2491,0;OH,Harrison,40.4103,-80.9093,0;NC,Wake,35.7308,-78.8516,z9;NC,Wake,35.7308,-78.8516,z9;NC,Wake,35.7308,-78.8516,z9;NC,Wake,35.7308,-78.8516,z9
+Apex|AR,Sebastian,34.9998,-94.4361,0;AZ,Coconino,35.9430,-112.1857,0;CA,El Dorado,38.7268,-120.8233,0;CO,Gilpin,39.8656,-105.5702,x;KY,Christian,37.0975,-87.3411,0;MO,Lincoln,39.1109,-90.7551,0;MT,Beaverhead,45.3819,-112.7072,0;NC,Wake,35.7327,-78.8503,16;NV,Clark,36.3291,-114.9278,0;NY,Delaware,42.0673,-75.2491,0;OH,Harrison,40.4103,-80.9093,0;NC,Wake,35.7308,-78.8516,z9
 Apex Lake Estates|FL,Hillsborough,28.0952,-82.4483,0
 Apgah|WV,Kanawha,38.4254,-81.3026,x
 Apgar|MT,Flathead,48.5277,-113.9932,0
@@ -41,7 +41,7 @@ Apolonia|TX,Grimes,30.4933,-95.9100,0
 Aponaug|MS,Attala,33.0585,-89.6195,x
 Aponi-vi|AZ,Navajo,35.8814,-110.7140,0
 Apopka|FL,Orange,28.6806,-81.5095,16
-Appalachia|NH,Coos,44.3712,-71.2892,0;VA,Wise,36.9068,-82.7818,10;VA,Wise,36.9042,-82.7840,z9;VA,Wise,36.9042,-82.7840,z9;VA,Wise,36.9042,-82.7840,z9
+Appalachia|NH,Coos,44.3712,-71.2892,0;VA,Wise,36.9068,-82.7818,10;VA,Wise,36.9042,-82.7840,z9
 Appalachian|AL,Blount,33.8848,-86.4019,0
 Appalokia|IL,Morgan,39.5903,-89.9879,x
 Appaloosa West|IL,Kane,41.9025,-88.4162,0
@@ -107,7 +107,7 @@ Appling County|GA,,31.749,-82.289,c
 Appling Woods|FL,Hillsborough,28.0416,-82.1970,0
 Appolds|MD,Frederick,39.6273,-77.3217,0
 Appomattoc|VA,Chesterfield,37.3418,-77.2733,x
-Appomattox|VA,Appomattox,37.3571,-78.8253,11;VA,Appomattox,37.3774,-78.7964,x;VA,Appomattox,37.3532,-78.8289,z9;VA,Appomattox,37.3532,-78.8289,z9;VA,Appomattox,37.3532,-78.8289,z9
+Appomattox|VA,Appomattox,37.3571,-78.8253,11;VA,Appomattox,37.3774,-78.7964,x;VA,Appomattox,37.3532,-78.8289,z9
 Appomattox County|VA,,37.372,-78.813,c
 Apponagansett|MA,Bristol,41.6015,-70.9620,0
 Apponaug|RI,Kent,41.7004,-71.4598,0
@@ -127,7 +127,7 @@ Aptos Hills-Larkin Valley|CA,Santa Cruz,36.9635,-121.8352,13
 Aptus|MO,Washington,38.0403,-90.8485,0
 Apulia|NY,Onondaga,42.8240,-76.0535,0
 Apulia Station|NY,Onondaga,42.8187,-76.0724,0
-Appalachian State University|NC,Watauga,36.2155,-81.6806,y15;NC,Watauga,36.2155,-81.6806,y15;NC,Watauga,36.2155,-81.6806,y15;NC,Watauga,36.2155,-81.6806,y15
-Appalachian Bible College|WV,Raleigh,37.8533,-81.1989,y8;WV,Raleigh,37.8533,-81.1989,y8;WV,Raleigh,37.8533,-81.1989,y8;WV,Raleigh,37.8533,-81.1989,y8
-Appalachian School of Law|VA,Buchanan,37.2777,-82.0956,y8;VA,Buchanan,37.2777,-82.0956,y8;VA,Buchanan,37.2777,-82.0956,y8;VA,Buchanan,37.2777,-82.0956,y8
-Appalachian College of Pharmacy|VA,Buchanan,37.2116,-82.0062,y8;VA,Buchanan,37.2116,-82.0062,y8;VA,Buchanan,37.2116,-82.0062,y8;VA,Buchanan,37.2116,-82.0062,y8
+Appalachian State University|NC,Watauga,36.2155,-81.6806,y15
+Appalachian Bible College|WV,Raleigh,37.8533,-81.1989,y8
+Appalachian School of Law|VA,Buchanan,37.2777,-82.0956,y8
+Appalachian College of Pharmacy|VA,Buchanan,37.2116,-82.0062,y8

@@ -150,7 +150,7 @@ Napier|IA,Boone,41.9797,-93.7180,0;KY,Leslie,36.9845,-83.2855,0;MI,Berrien,42.09
 Napier Field|AL,Dale,31.3155,-85.4541,9
 Napiersville|PA,Lancaster,40.1826,-76.1063,0
 Naplate|IL,LaSalle,41.3336,-88.8781,9
-Naples|CA,Los Angeles,33.7545,-118.1237,0;CA,Santa Barbara,34.4408,-119.9590,0;FL,Collier,26.1420,-81.7948,14;ID,Boundary,48.5710,-116.3924,0;IL,Scott,39.7573,-90.6073,7;KY,Greenup,38.4359,-82.7696,0;LA,Avoyelles,31.0271,-91.7460,x;ME,Cumberland,43.9717,-70.6092,11;NC,Henderson,35.3926,-82.5007,0;NY,Ontario,42.6153,-77.4025,10;SD,Clark,44.7716,-97.5117,5;TX,Morris,33.2032,-94.6802,10;UT,Uintah,40.4269,-109.4993,11;VA,Highland,38.3693,-79.6973,x;FL,Collier,26.1336,-81.8044,z9;FL,Collier,26.1336,-81.8044,z9;FL,Collier,26.1336,-81.8044,z9
+Naples|CA,Los Angeles,33.7545,-118.1237,0;CA,Santa Barbara,34.4408,-119.9590,0;FL,Collier,26.1420,-81.7948,14;ID,Boundary,48.5710,-116.3924,0;IL,Scott,39.7573,-90.6073,7;KY,Greenup,38.4359,-82.7696,0;LA,Avoyelles,31.0271,-91.7460,x;ME,Cumberland,43.9717,-70.6092,11;NC,Henderson,35.3926,-82.5007,0;NY,Ontario,42.6153,-77.4025,10;SD,Clark,44.7716,-97.5117,5;TX,Morris,33.2032,-94.6802,10;UT,Uintah,40.4269,-109.4993,11;VA,Highland,38.3693,-79.6973,x;FL,Collier,26.1336,-81.8044,z9
 Naples Manor|FL,Collier,26.0887,-81.7262,9;MD,Montgomery,39.1009,-77.0263,0
 Naples Park|FL,Collier,26.2618,-81.8093,10
 Napoleon|AL,Randolph,33.3240,-85.3591,0;IN,Ripley,39.2048,-85.3308,8;KY,Gallatin,38.7603,-84.7888,0;MI,Jackson,42.1606,-84.2461,11;MO,Lafayette,39.1314,-94.0708,8;MS,Hancock,30.3263,-89.6276,0;ND,Logan,46.5083,-99.7712,10;OH,Henry,41.3923,-84.1252,13
@@ -189,7 +189,7 @@ Narragansett Terrace|RI,Newport,41.5501,-71.3828,0
 Narrow Beach|VA,Westmoreland,38.1229,-76.6372,0
 Narrow Creek|MA,Nantucket,41.2807,-70.2175,x
 Narrow Ridge|NC,Moore,35.1204,-79.5581,0
-Narrows|AL,Jackson,34.9076,-86.0305,x;KY,Ohio,37.5673,-86.7300,0;MD,Queen Anne's,38.9701,-76.2427,0;OR,Harney,43.2790,-118.9622,0;VA,Giles,37.3315,-80.8112,11;VA,Roanoke,37.2054,-79.9589,0;VA,Giles,37.3293,-80.8115,z9;VA,Giles,37.3293,-80.8115,z9;VA,Giles,37.3293,-80.8115,z9
+Narrows|AL,Jackson,34.9076,-86.0305,x;KY,Ohio,37.5673,-86.7300,0;MD,Queen Anne's,38.9701,-76.2427,0;OR,Harney,43.2790,-118.9622,0;VA,Giles,37.3315,-80.8112,11;VA,Roanoke,37.2054,-79.9589,0;VA,Giles,37.3293,-80.8115,z9
 Narrows Branch|KY,Pike,37.6097,-82.2491,x
 Narrows Creek|MO,Macon,39.6648,-92.4196,x;PA,Clearfield,41.1348,-78.7003,0
 Narrows Park|MD,Allegany,39.6668,-78.8003,0
@@ -223,7 +223,7 @@ Nashotah|WI,Waukesha,43.0978,-88.4023,10
 Nashport|OH,Muskingum,40.0706,-82.1757,11
 Nashtown|KY,Lewis,38.5092,-83.5327,0
 Nashua|CA,Monterey,36.7413,-121.7658,0;FL,Putnam,29.5186,-81.6709,0;IA,Chickasaw,42.9528,-92.5363,11;MN,Wilkin,46.0375,-96.3081,6;MO,Clay,39.3006,-94.5800,0;MT,Valley,48.1322,-106.3564,8;NH,Hillsborough,42.7654,-71.4676,16;PA,Lawrence,41.0787,-80.3990,0
-Nashville|AR,Howard,33.9457,-93.8471,12;CA,El Dorado,38.5788,-120.8452,0;GA,Berrien,31.2074,-83.2502,12;IA,Jackson,42.0625,-90.7838,0;ID,Franklin,42.0494,-111.8086,0;IL,Washington,38.3437,-89.3806,12;IN,Brown,39.2073,-86.2511,10;IN,Hancock,39.9284,-85.6594,0;KS,Kingman,37.4417,-98.4226,6;MI,Barry,42.6028,-85.0931,11;MO,Barton,37.3745,-94.4908,0;MO,Boone,38.8203,-92.3981,x;MS,Lowndes,33.3265,-88.3236,x;NC,Nash,35.9746,-77.9655,13;NE,Washington,41.4064,-95.9967,0;NV,Washoe,39.7891,-119.8302,0;NY,Chautauqua,42.4581,-79.0761,0;NY,Niagara,43.0773,-78.8659,0;OH,Darke,40.0920,-84.7444,0;OH,Holmes,40.5962,-82.1121,8;OH,Miami,39.9653,-84.2797,0;OR,Lincoln,44.6535,-123.6084,0;PA,Indiana,40.7967,-78.9270,0;PA,York,39.8993,-76.8525,0;TN,Davidson,36.1659,-86.7844,19;TX,Milam,30.8258,-96.6529,x;VT,Chittenden,44.4520,-72.9385,0;WI,Forest,45.5227,-89.0248,0;NC,Nash,35.9736,-77.9652,z9;NC,Nash,35.9736,-77.9652,z9;NC,Nash,35.9736,-77.9652,z9;NC,Nash,35.9736,-77.9652,z9
+Nashville|AR,Howard,33.9457,-93.8471,12;CA,El Dorado,38.5788,-120.8452,0;GA,Berrien,31.2074,-83.2502,12;IA,Jackson,42.0625,-90.7838,0;ID,Franklin,42.0494,-111.8086,0;IL,Washington,38.3437,-89.3806,12;IN,Brown,39.2073,-86.2511,10;IN,Hancock,39.9284,-85.6594,0;KS,Kingman,37.4417,-98.4226,6;MI,Barry,42.6028,-85.0931,11;MO,Barton,37.3745,-94.4908,0;MO,Boone,38.8203,-92.3981,x;MS,Lowndes,33.3265,-88.3236,x;NC,Nash,35.9746,-77.9655,13;NE,Washington,41.4064,-95.9967,0;NV,Washoe,39.7891,-119.8302,0;NY,Chautauqua,42.4581,-79.0761,0;NY,Niagara,43.0773,-78.8659,0;OH,Darke,40.0920,-84.7444,0;OH,Holmes,40.5962,-82.1121,8;OH,Miami,39.9653,-84.2797,0;OR,Lincoln,44.6535,-123.6084,0;PA,Indiana,40.7967,-78.9270,0;PA,York,39.8993,-76.8525,0;TN,Davidson,36.1659,-86.7844,19;TX,Milam,30.8258,-96.6529,x;VT,Chittenden,44.4520,-72.9385,0;WI,Forest,45.5227,-89.0248,0;NC,Nash,35.9736,-77.9652,z9
 Nashville Center|MN,Martin,43.8341,-94.3077,0
 Nashwauk|MN,Itasca,47.3802,-93.1683,10
 Naskeag|ME,Hancock,44.2345,-68.5320,0
@@ -294,7 +294,7 @@ Natrona|IL,Mason,40.2709,-89.6323,0;KS,Pratt,37.7120,-98.6648,0;PA,Allegheny,40.
 Natrona County|WY,,42.962,-106.798,c
 Natrona Heights|PA,Allegheny,40.6234,-79.7298,10
 Natura|OK,Okmulgee,35.7401,-95.9355,0
-Natural Bridge|AL,Winston,34.0934,-87.6020,5;NY,Jefferson,44.0690,-75.4938,10;VA,Rockbridge,37.6301,-79.5431,0;VA,Rockbridge,37.6300,-79.5431,z9;VA,Rockbridge,37.6300,-79.5431,z9;VA,Rockbridge,37.6300,-79.5431,z9
+Natural Bridge|AL,Winston,34.0934,-87.6020,5;NY,Jefferson,44.0690,-75.4938,10;VA,Rockbridge,37.6301,-79.5431,0;VA,Rockbridge,37.6300,-79.5431,z9
 Natural Bridge Junction|MO,St. Louis,38.7576,-90.4332,0
 Natural Bridge Station|VA,Rockbridge,37.6210,-79.5059,0
 Natural Dam|AR,Crawford,35.6487,-94.3947,0;NY,St. Lawrence,44.3373,-75.5030,0
@@ -362,7 +362,7 @@ Navilleton|IN,Floyd,38.3817,-85.9386,0
 Navina|OK,Logan,35.7989,-97.5603,0
 Naviska|AZ,Pima,32.4926,-111.2551,0
 Navo|TX,Denton,33.2207,-96.9300,0
-Navy|MT,Beaverhead,45.4846,-112.6959,0;VA,Fairfax,38.8898,-77.3780,10;MD,Anne Arundel,38.9805,-76.4817,y11,United States Naval Academy;MD,Anne Arundel,38.9805,-76.4817,y11,United States Naval Academy;MD,Anne Arundel,38.9805,-76.4817,y11,United States Naval Academy;MD,Anne Arundel,38.9805,-76.4817,y11,United States Naval Academy
+Navy|MT,Beaverhead,45.4846,-112.6959,0;VA,Fairfax,38.8898,-77.3780,10;MD,Anne Arundel,38.9805,-76.4817,y11,United States Naval Academy
 Navy Heights|OR,Clatsop,46.1898,-123.7793,0
 Navy Park Housing Project|OH,Cuyahoga,41.4573,-81.7401,x
 Navy Point|FL,Escambia,30.3799,-87.2933,0
@@ -380,34 +380,34 @@ Naytahwaush|MN,Mahnomen,47.2627,-95.6261,11
 Nazareth|KY,Nelson,37.8481,-85.4727,0;PA,Northampton,40.7404,-75.3096,13;TX,Castro,34.5442,-102.1027,8
 Nazareth College|NY,Monroe,43.1031,-77.5193,7
 Nazlini|AZ,Apache,35.8964,-109.4487,12
-NACC|AL,Jackson,34.5455,-85.9117,y11,Northeast Alabama Community College;AL,Jackson,34.5455,-85.9117,y11,Northeast Alabama Community College;AL,Jackson,34.5455,-85.9117,y11,Northeast Alabama Community College;AL,Jackson,34.5455,-85.9117,y11,Northeast Alabama Community College
-NAU|AZ,Coconino,35.1884,-111.6537,y15,Northern Arizona University;AZ,Coconino,35.1884,-111.6537,y15,Northern Arizona University;AZ,Coconino,35.1884,-111.6537,y15,Northern Arizona University;AZ,Coconino,35.1884,-111.6537,y15,Northern Arizona University
-National Park College|AR,Garland,34.5127,-93.1192,y11;AR,Garland,34.5127,-93.1192,y11;AR,Garland,34.5127,-93.1192,y11;AR,Garland,34.5127,-93.1192,y11
-Napa Valley College|CA,Napa,38.2741,-122.2744,y11;CA,Napa,38.2741,-122.2744,y11;CA,Napa,38.2741,-122.2744,y11;CA,Napa,38.2741,-122.2744,y11
-National University|CA,San Diego,32.8293,-117.1273,y15;CA,San Diego,32.8293,-117.1273,y15;CA,San Diego,32.8293,-117.1273,y15;CA,San Diego,32.8293,-117.1273,y15
-Naval Postgraduate School|CA,Monterey,36.5972,-121.8742,y11;CA,Monterey,36.5972,-121.8742,y11;CA,Monterey,36.5972,-121.8742,y11;CA,Monterey,36.5972,-121.8742,y11
-Naropa University|CO,Boulder,40.0142,-105.2670,y11;CO,Boulder,40.0142,-105.2670,y11;CO,Boulder,40.0142,-105.2670,y11;CO,Boulder,40.0142,-105.2670,y11
-Nazarene Bible College|CO,El Paso,38.8624,-104.7581,y8;CO,El Paso,38.8624,-104.7581,y8;CO,El Paso,38.8624,-104.7581,y8;CO,El Paso,38.8624,-104.7581,y8
-National Louis University|IL,Cook,41.8801,-87.6247,y13;IL,Cook,41.8801,-87.6247,y13;IL,Cook,41.8801,-87.6247,y13;IL,Cook,41.8801,-87.6247,y13
-National University of Health Sciences|IL,DuPage,41.8617,-88.0132,y8;IL,DuPage,41.8617,-88.0132,y8;IL,DuPage,41.8617,-88.0132,y8;IL,DuPage,41.8617,-88.0132,y8
-National College of Chiropractic|IL,DuPage,41.8617,-88.0132,y8,National University of Health Sciences;IL,DuPage,41.8617,-88.0132,y8,National University of Health Sciences;IL,DuPage,41.8617,-88.0132,y8,National University of Health Sciences;IL,DuPage,41.8617,-88.0132,y8,National University of Health Sciences
-Naperville University|IL,DuPage,41.7758,-88.1428,y11,North Central College;IL,DuPage,41.7758,-88.1428,y11,North Central College;IL,DuPage,41.7758,-88.1428,y11,North Central College;IL,DuPage,41.7758,-88.1428,y11,North Central College
-Nazarene Theological Seminary|MO,Jackson,39.0093,-94.5658,y8;MO,Jackson,39.0093,-94.5658,y8;MO,Jackson,39.0093,-94.5658,y8;MO,Jackson,39.0093,-94.5658,y8
-Nashua Community College|NH,Hillsborough,42.7946,-71.5235,y11;NH,Hillsborough,42.7946,-71.5235,y11;NH,Hillsborough,42.7946,-71.5235,y11;NH,Hillsborough,42.7946,-71.5235,y11
-Navajo Technical University|NM,McKinley,35.6874,-108.1494,y11;NM,McKinley,35.6874,-108.1494,y11;NM,McKinley,35.6874,-108.1494,y11;NM,McKinley,35.6874,-108.1494,y11
-Navajo Tech|NM,McKinley,35.6874,-108.1494,y11,Navajo Technical University;NM,McKinley,35.6874,-108.1494,y11,Navajo Technical University;NM,McKinley,35.6874,-108.1494,y11,Navajo Technical University;NM,McKinley,35.6874,-108.1494,y11,Navajo Technical University
-Nassau Community College|NY,Nassau,40.7289,-73.5953,y14;NY,Nassau,40.7289,-73.5953,y14;NY,Nassau,40.7289,-73.5953,y14;NY,Nassau,40.7289,-73.5953,y14
-Nazareth University|NY,Monroe,43.1016,-77.5186,y11;NY,Monroe,43.1016,-77.5186,y11;NY,Monroe,43.1016,-77.5186,y11;NY,Monroe,43.1016,-77.5186,y11
-Nash Community College|NC,Nash,35.9768,-77.8983,y11;NC,Nash,35.9768,-77.8983,y11;NC,Nash,35.9768,-77.8983,y11;NC,Nash,35.9768,-77.8983,y11
-National University of Natural Medicine|OR,Multnomah,45.5019,-122.6766,y8;OR,Multnomah,45.5019,-122.6766,y8;OR,Multnomah,45.5019,-122.6766,y8;OR,Multnomah,45.5019,-122.6766,y8
-Nashville State Community College|TN,Davidson,36.1349,-86.8573,y13;TN,Davidson,36.1349,-86.8573,y13;TN,Davidson,36.1349,-86.8573,y13;TN,Davidson,36.1349,-86.8573,y13
-Navarro College|TX,Navarro,32.0761,-96.4987,y13;TX,Navarro,32.0761,-96.4987,y13;TX,Navarro,32.0761,-96.4987,y13;TX,Navarro,32.0761,-96.4987,y13
-Nashotah House|WI,Waukesha,43.0822,-88.4237,y8;WI,Waukesha,43.0822,-88.4237,y8;WI,Waukesha,43.0822,-88.4237,y8;WI,Waukesha,43.0822,-88.4237,y8
-NationsUniversity|LA,Orleans,29.9492,-90.0702,y11;LA,Orleans,29.9492,-90.0702,y11;LA,Orleans,29.9492,-90.0702,y11;LA,Orleans,29.9492,-90.0702,y11
-NASA Ames Wind Tunnel|CA,Santa Clara,37.4161,-122.0617,z9;CA,Santa Clara,37.4161,-122.0617,z9;CA,Santa Clara,37.4161,-122.0617,z9
-Napa Abajo-Fuller Park|CA,Napa,38.2938,-122.2877,z9;CA,Napa,38.2938,-122.2877,z9;CA,Napa,38.2938,-122.2877,z9
-Naval Air Station San Diego|CA,San Diego,32.7117,-117.1950,z9;CA,San Diego,32.7117,-117.1950,z9;CA,San Diego,32.7117,-117.1950,z9
-National Mall|DC,District of Columbia,38.8883,-77.0362,z9;DC,District of Columbia,38.8883,-77.0362,z9;DC,District of Columbia,38.8883,-77.0362,z9
-Nags Head Beach Cottages|NC,Dare,35.9605,-75.6260,z9;NC,Dare,35.9605,-75.6260,z9;NC,Dare,35.9605,-75.6260,z9
-Naples Viniculture|NY,Ontario,42.6244,-77.3981,z9;NY,Ontario,42.6244,-77.3981,z9;NY,Ontario,42.6244,-77.3981,z9
-NASA Langley Research Center|VA,Hampton (city),37.0921,-76.3685,z9;VA,Hampton (city),37.0921,-76.3685,z9;VA,Hampton (city),37.0921,-76.3685,z9
+NACC|AL,Jackson,34.5455,-85.9117,y11,Northeast Alabama Community College
+NAU|AZ,Coconino,35.1884,-111.6537,y15,Northern Arizona University
+National Park College|AR,Garland,34.5127,-93.1192,y11
+Napa Valley College|CA,Napa,38.2741,-122.2744,y11
+National University|CA,San Diego,32.8293,-117.1273,y15
+Naval Postgraduate School|CA,Monterey,36.5972,-121.8742,y11
+Naropa University|CO,Boulder,40.0142,-105.2670,y11
+Nazarene Bible College|CO,El Paso,38.8624,-104.7581,y8
+National Louis University|IL,Cook,41.8801,-87.6247,y13
+National University of Health Sciences|IL,DuPage,41.8617,-88.0132,y8
+National College of Chiropractic|IL,DuPage,41.8617,-88.0132,y8,National University of Health Sciences
+Naperville University|IL,DuPage,41.7758,-88.1428,y11,North Central College
+Nazarene Theological Seminary|MO,Jackson,39.0093,-94.5658,y8
+Nashua Community College|NH,Hillsborough,42.7946,-71.5235,y11
+Navajo Technical University|NM,McKinley,35.6874,-108.1494,y11
+Navajo Tech|NM,McKinley,35.6874,-108.1494,y11,Navajo Technical University
+Nassau Community College|NY,Nassau,40.7289,-73.5953,y14
+Nazareth University|NY,Monroe,43.1016,-77.5186,y11
+Nash Community College|NC,Nash,35.9768,-77.8983,y11
+National University of Natural Medicine|OR,Multnomah,45.5019,-122.6766,y8
+Nashville State Community College|TN,Davidson,36.1349,-86.8573,y13
+Navarro College|TX,Navarro,32.0761,-96.4987,y13
+Nashotah House|WI,Waukesha,43.0822,-88.4237,y8
+NationsUniversity|LA,Orleans,29.9492,-90.0702,y11
+NASA Ames Wind Tunnel|CA,Santa Clara,37.4161,-122.0617,z9
+Napa Abajo-Fuller Park|CA,Napa,38.2938,-122.2877,z9
+Naval Air Station San Diego|CA,San Diego,32.7117,-117.1950,z9
+National Mall|DC,District of Columbia,38.8883,-77.0362,z9
+Nags Head Beach Cottages|NC,Dare,35.9605,-75.6260,z9
+Naples Viniculture|NY,Ontario,42.6244,-77.3981,z9
+NASA Langley Research Center|VA,Hampton (city),37.0921,-76.3685,z9

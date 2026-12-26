@@ -1,4 +1,4 @@
 Xanadu|UT,Salt Lake,40.6672,-111.9119,0
 Xavier|KS,Leavenworth,39.2772,-94.9091,0
-Xavier University of Louisiana|LA,Orleans,29.9642,-90.1073,y11;LA,Orleans,29.9642,-90.1073,y11;LA,Orleans,29.9642,-90.1073,y11;LA,Orleans,29.9642,-90.1073,y11
-Xavier University|OH,Hamilton,39.1495,-84.4746,y13;OH,Hamilton,39.1495,-84.4746,y13;OH,Hamilton,39.1495,-84.4746,y13;OH,Hamilton,39.1495,-84.4746,y13
+Xavier University of Louisiana|LA,Orleans,29.9642,-90.1073,y11
+Xavier University|OH,Hamilton,39.1495,-84.4746,y13

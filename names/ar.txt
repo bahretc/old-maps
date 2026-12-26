@@ -55,7 +55,7 @@ Arbor Glen|PA,Montgomery,40.1734,-75.1655,0;VA,Stafford,38.4587,-77.4622,0
 Arbor Greene|FL,Hillsborough,28.1381,-82.3265,0;MD,Calvert,38.6912,-76.6311,0
 Arbor Grove|AR,Lawrence,36.0184,-91.0476,0
 Arbor Heights|TN,Washington,36.3168,-82.3874,0;WA,King,47.5173,-122.3768,0
-Arbor Hill|IA,Adair,41.3667,-94.3183,0;VA,Augusta,38.0999,-79.1525,0;NY,Albany,42.6576,-73.7511,z9;NY,Albany,42.6576,-73.7511,z9;NY,Albany,42.6576,-73.7511,z9
+Arbor Hill|IA,Adair,41.3667,-94.3183,0;VA,Augusta,38.0999,-79.1525,0;NY,Albany,42.6576,-73.7511,z9
 Arbor Hills|NC,Pitt,35.5729,-77.3141,0;OH,Wood,41.6003,-83.5538,0
 Arbor Lakes|FL,Hillsborough,28.0901,-82.5901,0
 Arbor Meadows|VA,Suffolk (city),36.8699,-76.4636,0;VA,Suffolk (city),36.8740,-76.4597,0
@@ -97,13 +97,13 @@ Arbyrd|MO,Dunklin,36.0509,-90.2387,9
 Arcade|CA,Sacramento,38.6105,-121.3831,0;CA,Yolo,38.4757,-121.5797,0;GA,Jackson,34.0779,-83.5616,11;NY,Wyoming,42.5340,-78.4231,11;TX,Ector,31.8029,-102.4460,0
 Arcade Acres|WI,Fond du Lac,43.8586,-88.8709,0
 Arcade Row|IL,Cook,41.6906,-87.6092,0
-Arcadia|AL,Tuscaloosa,33.2029,-87.4936,0;AR,Hempstead,33.8423,-93.4660,0;CA,Los Angeles,34.1397,-118.0353,16;FL,DeSoto,27.2159,-81.8584,13;IA,Carroll,42.0872,-95.0461,9;IL,Morgan,39.8392,-90.2448,0;IN,Hamilton,40.1759,-86.0217,11;KS,Crawford,37.6420,-94.6238,8;LA,Bienville,32.5490,-92.9202,11;MD,Anne Arundel,39.0959,-76.4288,0;MI,Manistee,44.4931,-86.2318,9;MO,Iron,37.5881,-90.6290,9;MS,Issaquena,32.6487,-91.1257,x;NC,Davidson,35.9474,-80.3084,0;NC,Forsyth,36.0710,-80.2459,0;NE,Valley,41.4233,-99.1262,8;OH,Hancock,41.1084,-83.5169,9;OK,Oklahoma,35.6667,-97.3267,7;OR,Malheur,43.9243,-116.9854,0;PA,Indiana,40.7812,-78.8525,0;RI,Washington,41.5557,-71.6967,0;SC,Spartanburg,34.9582,-81.9907,10;TN,Sullivan,36.5854,-82.4579,0;TX,Galveston,29.3833,-95.1202,0;TX,Shelby,31.7632,-94.3405,0;UT,Davis,40.9036,-111.8847,0;UT,Duchesne,40.2225,-110.2374,0;VA,Botetourt,37.5454,-79.6239,0;VA,Spotsylvania,38.1065,-77.5297,0;WA,King,47.3823,-122.0082,0;WA,Mason,47.1979,-122.9396,0;WI,Trempealeau,44.2527,-91.5015,12;FL,DeSoto,27.2162,-81.8600,z9;FL,DeSoto,27.2162,-81.8600,z9;FL,DeSoto,27.2162,-81.8600,z9
+Arcadia|AL,Tuscaloosa,33.2029,-87.4936,0;AR,Hempstead,33.8423,-93.4660,0;CA,Los Angeles,34.1397,-118.0353,16;FL,DeSoto,27.2159,-81.8584,13;IA,Carroll,42.0872,-95.0461,9;IL,Morgan,39.8392,-90.2448,0;IN,Hamilton,40.1759,-86.0217,11;KS,Crawford,37.6420,-94.6238,8;LA,Bienville,32.5490,-92.9202,11;MD,Anne Arundel,39.0959,-76.4288,0;MI,Manistee,44.4931,-86.2318,9;MO,Iron,37.5881,-90.6290,9;MS,Issaquena,32.6487,-91.1257,x;NC,Davidson,35.9474,-80.3084,0;NC,Forsyth,36.0710,-80.2459,0;NE,Valley,41.4233,-99.1262,8;OH,Hancock,41.1084,-83.5169,9;OK,Oklahoma,35.6667,-97.3267,7;OR,Malheur,43.9243,-116.9854,0;PA,Indiana,40.7812,-78.8525,0;RI,Washington,41.5557,-71.6967,0;SC,Spartanburg,34.9582,-81.9907,10;TN,Sullivan,36.5854,-82.4579,0;TX,Galveston,29.3833,-95.1202,0;TX,Shelby,31.7632,-94.3405,0;UT,Davis,40.9036,-111.8847,0;UT,Duchesne,40.2225,-110.2374,0;VA,Botetourt,37.5454,-79.6239,0;VA,Spotsylvania,38.1065,-77.5297,0;WA,King,47.3823,-122.0082,0;WA,Mason,47.1979,-122.9396,0;WI,Trempealeau,44.2527,-91.5015,12;FL,DeSoto,27.2162,-81.8600,z9
 Arcadia Farm|VA,Clarke,39.1315,-77.9139,0
 Arcadia Heights|SC,Spartanburg,34.9562,-81.9998,0
 Arcadia Lakes|SC,Richland,34.0538,-80.9612,10
 Arcadia Park|TX,Dallas,32.7496,-96.9106,0
 Arcadia Shores|MD,Talbot,38.7640,-76.1605,0;TN,Hamilton,35.3640,-85.0583,0
-Arcadia University|PA,Montgomery,40.0915,-75.1652,6;PA,Montgomery,40.0926,-75.1639,y11;PA,Montgomery,40.0926,-75.1639,y11;PA,Montgomery,40.0926,-75.1639,y11;PA,Montgomery,40.0926,-75.1639,y11
+Arcadia University|PA,Montgomery,40.0915,-75.1652,6;PA,Montgomery,40.0926,-75.1639,y11
 Arcadia at Inverness Glen|PA,Montgomery,40.1294,-75.0815,0
 Arcadian|MI,Houghton,47.1558,-88.5560,0
 Arcadian Heights|OH,Summit,40.9786,-81.4360,0
@@ -187,7 +187,7 @@ Ardick|GA,McIntosh,31.4613,-81.4334,0
 Ardilla|AL,Houston,31.1416,-85.1513,0;AL,Houston,31.1757,-85.3602,0
 Ardis Heights|TX,Hunt,33.1393,-96.0730,0
 Arditta|MO,Howell,36.6165,-92.0627,0
-Ardmore|AL,Limestone,34.9920,-86.8469,11;GA,Effingham,32.4952,-81.4287,0;IN,St. Joseph,41.6892,-86.3175,10;MD,Prince George's,38.9334,-76.8519,0;MO,Macon,39.6431,-92.5357,0;NC,Forsyth,36.0849,-80.2739,0;OK,Carter,34.1743,-97.1436,15;PA,Montgomery,40.0068,-75.2855,10;SD,Fall River,43.0194,-103.6563,8;TN,Giles,34.9920,-86.8467,10;VA,Fairfax (city),38.8443,-77.3150,0;VA,Roanoke,37.3482,-79.9328,0;NC,Forsyth,36.0836,-80.2760,z9;NC,Forsyth,36.0836,-80.2760,z9;NC,Forsyth,36.0836,-80.2760,z9;NC,Forsyth,36.0836,-80.2760,z9
+Ardmore|AL,Limestone,34.9920,-86.8469,11;GA,Effingham,32.4952,-81.4287,0;IN,St. Joseph,41.6892,-86.3175,10;MD,Prince George's,38.9334,-76.8519,0;MO,Macon,39.6431,-92.5357,0;NC,Forsyth,36.0849,-80.2739,0;OK,Carter,34.1743,-97.1436,15;PA,Montgomery,40.0068,-75.2855,10;SD,Fall River,43.0194,-103.6563,8;TN,Giles,34.9920,-86.8467,10;VA,Fairfax (city),38.8443,-77.3150,0;VA,Roanoke,37.3482,-79.9328,0;NC,Forsyth,36.0836,-80.2760,z9
 Ardmore Estates|AL,Madison,34.7518,-86.6406,0;NJ,Monmouth,40.2062,-74.2246,0
 Ardmore Park|PA,Delaware,39.9940,-75.2974,0
 Ardoch|ND,Walsh,48.2072,-97.3423,5
@@ -326,8 +326,8 @@ Arlington Beach|SD,Brookings,44.5339,-97.0978,0
 Arlington County|VA,,38.879,-77.101,c
 Arlington Drive|AL,Tuscaloosa,33.1876,-87.5328,0
 Arlington Estates|SC,Richland,34.1213,-81.0468,0
-Arlington Forest|VA,Arlington,38.8687,-77.1130,0;VA,Roanoke,37.2101,-80.0189,0;VA,Arlington,38.8711,-77.1186,z9;VA,Arlington,38.8711,-77.1186,z9;VA,Arlington,38.8711,-77.1186,z9
-Arlington Heights|CA,Los Angeles,34.0422,-118.3189,0;FL,Hillsborough,27.9780,-82.4615,0;IL,Cook,42.0884,-87.9806,16;IL,Sangamon,39.8198,-89.6015,0;MA,Middlesex,42.4204,-71.1801,0;OH,Hamilton,39.2151,-84.4555,10;OH,Trumbull,41.1864,-80.9684,0;OH,Washington,39.4259,-81.4779,0;PA,Monroe,40.9901,-75.2163,12;TX,Harris,29.6479,-95.2135,0;TX,Nueces,27.8350,-97.5667,0;UT,Weber,41.2324,-111.9497,0;VA,Arlington,38.8696,-77.0922,0;WA,Snohomish,48.2020,-122.0621,12;VA,Arlington,38.8678,-77.0927,z9;VA,Arlington,38.8678,-77.0927,z9;VA,Arlington,38.8678,-77.0927,z9
+Arlington Forest|VA,Arlington,38.8687,-77.1130,0;VA,Roanoke,37.2101,-80.0189,0;VA,Arlington,38.8711,-77.1186,z9
+Arlington Heights|CA,Los Angeles,34.0422,-118.3189,0;FL,Hillsborough,27.9780,-82.4615,0;IL,Cook,42.0884,-87.9806,16;IL,Sangamon,39.8198,-89.6015,0;MA,Middlesex,42.4204,-71.1801,0;OH,Hamilton,39.2151,-84.4555,10;OH,Trumbull,41.1864,-80.9684,0;OH,Washington,39.4259,-81.4779,0;PA,Monroe,40.9901,-75.2163,12;TX,Harris,29.6479,-95.2135,0;TX,Nueces,27.8350,-97.5667,0;UT,Weber,41.2324,-111.9497,0;VA,Arlington,38.8696,-77.0922,0;WA,Snohomish,48.2020,-122.0621,12;VA,Arlington,38.8678,-77.0927,z9
 Arlington Heights North|FL,Hillsborough,27.9807,-82.4615,0
 Arlington Heights West|FL,Hillsborough,27.9788,-82.4661,0
 Arlington Hills|UT,Salt Lake,40.7824,-111.8491,0;VA,Roanoke,37.2121,-80.0178,0
@@ -336,7 +336,7 @@ Arlington Knolls|OH,Summit,40.9687,-81.4977,0;PA,Lehigh,40.6568,-75.4969,0
 Arlington Oaks|FL,Hillsborough,28.0825,-82.5015,0
 Arlington Park|FL,Broward,26.3070,-80.1070,0;GA,Bibb,32.8171,-83.6796,0;NH,Rockingham,42.8304,-71.2239,0;PA,York,39.9051,-76.6855,0;UT,Salt Lake,40.6683,-112.0041,0;UT,Salt Lake,40.7799,-111.8460,0
 Arlington Station|CA,Riverside,33.9142,-117.4412,0
-Arlington Village|VA,Arlington,38.8618,-77.0853,0;VA,Arlington,38.8599,-77.0834,z9;VA,Arlington,38.8599,-77.0834,z9;VA,Arlington,38.8599,-77.0834,z9
+Arlington Village|VA,Arlington,38.8618,-77.0853,0;VA,Arlington,38.8599,-77.0834,z9
 Arlington Woods|OH,Wood,41.2876,-83.6527,0
 Arlingwood|VA,Arlington,38.9276,-77.1219,0
 Arlins|VT,Essex,44.9228,-71.5112,0
@@ -615,38 +615,38 @@ Arvondale|WV,Randolph,38.6945,-80.2665,0
 Arvonia|KS,Osage,38.4806,-95.8697,0;VA,Buckingham,37.6835,-78.3414,0
 Ary|KY,Perry,37.3665,-83.1507,0
 Arzina|WA,Stevens,48.4399,-118.1186,0
-Arizona State University Campus Immersion|AZ,Maricopa,33.4177,-111.9344,y15;AZ,Maricopa,33.4177,-111.9344,y15;AZ,Maricopa,33.4177,-111.9344,y15;AZ,Maricopa,33.4177,-111.9344,y15
-Arizona Western College|AZ,Yuma,32.6893,-114.4960,y13;AZ,Yuma,32.6893,-114.4960,y13;AZ,Yuma,32.6893,-114.4960,y13;AZ,Yuma,32.6893,-114.4960,y13
-Arizona Western|AZ,Yuma,32.6893,-114.4960,y13,Arizona Western College;AZ,Yuma,32.6893,-114.4960,y13,Arizona Western College;AZ,Yuma,32.6893,-114.4960,y13,Arizona Western College;AZ,Yuma,32.6893,-114.4960,y13,Arizona Western College
-Arizona Christian University|AZ,Maricopa,33.6230,-112.1818,y11;AZ,Maricopa,33.6230,-112.1818,y11;AZ,Maricopa,33.6230,-112.1818,y11;AZ,Maricopa,33.6230,-112.1818,y11
-Arkansas Little Rock|AR,Pulaski,34.7233,-92.3398,y13,University of Arkansas at Little Rock;AR,Pulaski,34.7233,-92.3398,y13,University of Arkansas at Little Rock;AR,Pulaski,34.7233,-92.3398,y13,University of Arkansas at Little Rock;AR,Pulaski,34.7233,-92.3398,y13,University of Arkansas at Little Rock
-Arkansas Baptist College|AR,Pulaski,34.7348,-92.2906,y8;AR,Pulaski,34.7348,-92.2906,y8;AR,Pulaski,34.7348,-92.2906,y8;AR,Pulaski,34.7348,-92.2906,y8
-Arkansas State University at Beebe|AR,White,35.0742,-91.8954,y11;AR,White,35.0742,-91.8954,y11;AR,White,35.0742,-91.8954,y11;AR,White,35.0742,-91.8954,y11
-Arkansas State University-Beebe|AR,White,35.0742,-91.8954,y11,Arkansas State University at Beebe;AR,White,35.0742,-91.8954,y11,Arkansas State University at Beebe;AR,White,35.0742,-91.8954,y11,Arkansas State University at Beebe;AR,White,35.0742,-91.8954,y11,Arkansas State University at Beebe
-Arkansas State University|AR,Craighead,35.8424,-90.6800,y14;AR,Craighead,35.8424,-90.6800,y14;AR,Craighead,35.8424,-90.6800,y14;AR,Craighead,35.8424,-90.6800,y14
-Arkansas Tech University|AR,Pope,35.2961,-93.1372,y13;AR,Pope,35.2961,-93.1372,y13;AR,Pope,35.2961,-93.1372,y13;AR,Pope,35.2961,-93.1372,y13
-Arkansas Tech|AR,Pope,35.2961,-93.1372,y13,Arkansas Tech University;AR,Pope,35.2961,-93.1372,y13,Arkansas Tech University;AR,Pope,35.2961,-93.1372,y13,Arkansas Tech University;AR,Pope,35.2961,-93.1372,y13,Arkansas Tech University
-Arkansas State University Mid-South|AR,Crittenden,35.1457,-90.2228,y11;AR,Crittenden,35.1457,-90.2228,y11;AR,Crittenden,35.1457,-90.2228,y11;AR,Crittenden,35.1457,-90.2228,y11
-Arkansas Northeastern College|AR,Mississippi,35.8986,-89.9210,y11;AR,Mississippi,35.8986,-89.9210,y11;AR,Mississippi,35.8986,-89.9210,y11;AR,Mississippi,35.8986,-89.9210,y11
-Arkansas State University Three Rivers|AR,Hot Spring,34.3787,-92.8214,y11;AR,Hot Spring,34.3787,-92.8214,y11;AR,Hot Spring,34.3787,-92.8214,y11;AR,Hot Spring,34.3787,-92.8214,y11
-ARC|CA,Sacramento,38.6508,-121.3497,y15,American River College;CA,Sacramento,38.6508,-121.3497,y15,American River College;CA,Sacramento,38.6508,-121.3497,y15,American River College;CA,Sacramento,38.6508,-121.3497,y15,American River College
-Art Center College of Design|CA,Los Angeles,34.1690,-118.1851,y11;CA,Los Angeles,34.1690,-118.1851,y11;CA,Los Angeles,34.1690,-118.1851,y11;CA,Los Angeles,34.1690,-118.1851,y11
-Arapahoe Community College|CO,Arapahoe,39.6075,-105.0186,y14;CO,Arapahoe,39.6075,-105.0186,y14;CO,Arapahoe,39.6075,-105.0186,y14;CO,Arapahoe,39.6075,-105.0186,y14
-ARCC|MN,Hennepin,45.1730,-93.3517,y13,Anoka-Ramsey Community College;MN,Hennepin,45.1730,-93.3517,y13,Anoka-Ramsey Community College;MN,Hennepin,45.1730,-93.3517,y13,Anoka-Ramsey Community College;MN,Hennepin,45.1730,-93.3517,y13,Anoka-Ramsey Community College
-Arnot Ogden Medical Center|NY,Chemung,42.1012,-76.8281,y8;NY,Chemung,42.1012,-76.8281,y8;NY,Chemung,42.1012,-76.8281,y8;NY,Chemung,42.1012,-76.8281,y8
-Art Academy of Cincinnati|OH,Hamilton,39.1088,-84.5139,y8;OH,Hamilton,39.1088,-84.5139,y8;OH,Hamilton,39.1088,-84.5139,y8;OH,Hamilton,39.1088,-84.5139,y8
-Arlington Baptist University|TX,Tarrant,32.7395,-97.1560,y8;TX,Tarrant,32.7395,-97.1560,y8;TX,Tarrant,32.7395,-97.1560,y8;TX,Tarrant,32.7395,-97.1560,y8
-Arkansas State University at Mountain Home|AR,Baxter,36.3205,-92.3886,y11;AR,Baxter,36.3205,-92.3886,y11;AR,Baxter,36.3205,-92.3886,y11;AR,Baxter,36.3205,-92.3886,y11
-Arkansas State University-Mountain Home|AR,Baxter,36.3205,-92.3886,y11,Arkansas State University at Mountain Home;AR,Baxter,36.3205,-92.3886,y11,Arkansas State University at Mountain Home;AR,Baxter,36.3205,-92.3886,y11,Arkansas State University at Mountain Home;AR,Baxter,36.3205,-92.3886,y11,Arkansas State University at Mountain Home
-Arkansas State University at Newport|AR,Jackson,35.6405,-91.1906,y11;AR,Jackson,35.6405,-91.1906,y11;AR,Jackson,35.6405,-91.1906,y11;AR,Jackson,35.6405,-91.1906,y11
-Arkansas State University-Newport|AR,Jackson,35.6405,-91.1906,y11,Arkansas State University at Newport;AR,Jackson,35.6405,-91.1906,y11,Arkansas State University at Newport;AR,Jackson,35.6405,-91.1906,y11,Arkansas State University at Newport;AR,Jackson,35.6405,-91.1906,y11,Arkansas State University at Newport
-Arizona State University Digital Immersion|AZ,Maricopa,33.4635,-111.9245,y15;AZ,Maricopa,33.4635,-111.9245,y15;AZ,Maricopa,33.4635,-111.9245,y15;AZ,Maricopa,33.4635,-111.9245,y15
-Arkansas Colleges of Health Education|AR,Sebastian,35.3174,-94.3191,y8;AR,Sebastian,35.3174,-94.3191,y8;AR,Sebastian,35.3174,-94.3191,y8;AR,Sebastian,35.3174,-94.3191,y8
-Arkansas College of Osteopathic Medicine|AR,Sebastian,35.3174,-94.3191,y8,Arkansas Colleges of Health Education;AR,Sebastian,35.3174,-94.3191,y8,Arkansas Colleges of Health Education;AR,Sebastian,35.3174,-94.3191,y8,Arkansas Colleges of Health Education;AR,Sebastian,35.3174,-94.3191,y8,Arkansas Colleges of Health Education
-ARCOM|AR,Sebastian,35.3174,-94.3191,y8,Arkansas Colleges of Health Education;AR,Sebastian,35.3174,-94.3191,y8,Arkansas Colleges of Health Education;AR,Sebastian,35.3174,-94.3191,y8,Arkansas Colleges of Health Education;AR,Sebastian,35.3174,-94.3191,y8,Arkansas Colleges of Health Education
-Areas removed from Downtown Greensboro|NC,Guilford,36.0695,-79.7897,z9;NC,Guilford,36.0695,-79.7897,z9;NC,Guilford,36.0695,-79.7897,z9;NC,Guilford,36.0695,-79.7897,z9
-Arena Cove|CA,Mendocino,38.9148,-123.7090,z9;CA,Mendocino,38.9148,-123.7090,z9;CA,Mendocino,38.9148,-123.7090,z9
-Arroyo Seco Parkway|CA,Los Angeles,34.1022,-118.1990,z9;CA,Los Angeles,34.1022,-118.1990,z9;CA,Los Angeles,34.1022,-118.1990,z9
-Armory Square|NY,Onondaga,43.0477,-76.1547,z9;NY,Onondaga,43.0477,-76.1547,z9;NY,Onondaga,43.0477,-76.1547,z9
-Arvine Heights|NY,Monroe,43.1261,-77.6369,z9;NY,Monroe,43.1261,-77.6369,z9;NY,Monroe,43.1261,-77.6369,z9
-Arlington National Cemetery|VA,Arlington,38.8826,-77.0650,z9;VA,Arlington,38.8826,-77.0650,z9;VA,Arlington,38.8826,-77.0650,z9
+Arizona State University Campus Immersion|AZ,Maricopa,33.4177,-111.9344,y15
+Arizona Western College|AZ,Yuma,32.6893,-114.4960,y13
+Arizona Western|AZ,Yuma,32.6893,-114.4960,y13,Arizona Western College
+Arizona Christian University|AZ,Maricopa,33.6230,-112.1818,y11
+Arkansas Little Rock|AR,Pulaski,34.7233,-92.3398,y13,University of Arkansas at Little Rock
+Arkansas Baptist College|AR,Pulaski,34.7348,-92.2906,y8
+Arkansas State University at Beebe|AR,White,35.0742,-91.8954,y11
+Arkansas State University-Beebe|AR,White,35.0742,-91.8954,y11,Arkansas State University at Beebe
+Arkansas State University|AR,Craighead,35.8424,-90.6800,y14
+Arkansas Tech University|AR,Pope,35.2961,-93.1372,y13
+Arkansas Tech|AR,Pope,35.2961,-93.1372,y13,Arkansas Tech University
+Arkansas State University Mid-South|AR,Crittenden,35.1457,-90.2228,y11
+Arkansas Northeastern College|AR,Mississippi,35.8986,-89.9210,y11
+Arkansas State University Three Rivers|AR,Hot Spring,34.3787,-92.8214,y11
+ARC|CA,Sacramento,38.6508,-121.3497,y15,American River College
+Art Center College of Design|CA,Los Angeles,34.1690,-118.1851,y11
+Arapahoe Community College|CO,Arapahoe,39.6075,-105.0186,y14
+ARCC|MN,Hennepin,45.1730,-93.3517,y13,Anoka-Ramsey Community College
+Arnot Ogden Medical Center|NY,Chemung,42.1012,-76.8281,y8
+Art Academy of Cincinnati|OH,Hamilton,39.1088,-84.5139,y8
+Arlington Baptist University|TX,Tarrant,32.7395,-97.1560,y8
+Arkansas State University at Mountain Home|AR,Baxter,36.3205,-92.3886,y11
+Arkansas State University-Mountain Home|AR,Baxter,36.3205,-92.3886,y11,Arkansas State University at Mountain Home
+Arkansas State University at Newport|AR,Jackson,35.6405,-91.1906,y11
+Arkansas State University-Newport|AR,Jackson,35.6405,-91.1906,y11,Arkansas State University at Newport
+Arizona State University Digital Immersion|AZ,Maricopa,33.4635,-111.9245,y15
+Arkansas Colleges of Health Education|AR,Sebastian,35.3174,-94.3191,y8
+Arkansas College of Osteopathic Medicine|AR,Sebastian,35.3174,-94.3191,y8,Arkansas Colleges of Health Education
+ARCOM|AR,Sebastian,35.3174,-94.3191,y8,Arkansas Colleges of Health Education
+Areas removed from Downtown Greensboro|NC,Guilford,36.0695,-79.7897,z9
+Arena Cove|CA,Mendocino,38.9148,-123.7090,z9
+Arroyo Seco Parkway|CA,Los Angeles,34.1022,-118.1990,z9
+Armory Square|NY,Onondaga,43.0477,-76.1547,z9
+Arvine Heights|NY,Monroe,43.1261,-77.6369,z9
+Arlington National Cemetery|VA,Arlington,38.8826,-77.0650,z9

@@ -35,9 +35,9 @@ Gwynn Oaks|PA,Montgomery,40.1733,-75.2194,0
 Gwynn Park|MD,Prince George's,38.7076,-76.8572,0
 Gwynnbrook|MD,Baltimore,39.4440,-76.7816,0
 Gwynneville|IN,Shelby,39.6609,-85.6480,7
-GWU|DC,District of Columbia,38.8992,-77.0484,y15,George Washington University;NC,Cleveland,35.2473,-81.6681,y11,Gardner-Webb University;DC,District of Columbia,38.8992,-77.0484,y15,George Washington University;NC,Cleveland,35.2473,-81.6681,y11,Gardner-Webb University;DC,District of Columbia,38.8992,-77.0484,y15,George Washington University;NC,Cleveland,35.2473,-81.6681,y11,Gardner-Webb University;DC,District of Columbia,38.8992,-77.0484,y15,George Washington University;NC,Cleveland,35.2473,-81.6681,y11,Gardner-Webb University
-GW|DC,District of Columbia,38.8992,-77.0484,y15,George Washington University;DC,District of Columbia,38.8992,-77.0484,y15,George Washington University;DC,District of Columbia,38.8992,-77.0484,y15,George Washington University;DC,District of Columbia,38.8992,-77.0484,y15,George Washington University
-Gwinnett Technical College|GA,Gwinnett,33.9628,-84.0662,y14;GA,Gwinnett,33.9628,-84.0662,y14;GA,Gwinnett,33.9628,-84.0662,y14;GA,Gwinnett,33.9628,-84.0662,y14
-Gwinnett Tech|GA,Gwinnett,33.9628,-84.0662,y14,Gwinnett Technical College;GA,Gwinnett,33.9628,-84.0662,y14,Gwinnett Technical College;GA,Gwinnett,33.9628,-84.0662,y14,Gwinnett Technical College;GA,Gwinnett,33.9628,-84.0662,y14,Gwinnett Technical College
-Gwynedd Mercy University|PA,Montgomery,40.1977,-75.2372,y11;PA,Montgomery,40.1977,-75.2372,y11;PA,Montgomery,40.1977,-75.2372,y11;PA,Montgomery,40.1977,-75.2372,y11
-Gwynn's Island|VA,Mathews,37.4976,-76.2856,z9;VA,Mathews,37.4976,-76.2856,z9;VA,Mathews,37.4976,-76.2856,z9
+GWU|DC,District of Columbia,38.8992,-77.0484,y15,George Washington University;NC,Cleveland,35.2473,-81.6681,y11,Gardner-Webb University
+GW|DC,District of Columbia,38.8992,-77.0484,y15,George Washington University
+Gwinnett Technical College|GA,Gwinnett,33.9628,-84.0662,y14
+Gwinnett Tech|GA,Gwinnett,33.9628,-84.0662,y14,Gwinnett Technical College
+Gwynedd Mercy University|PA,Montgomery,40.1977,-75.2372,y11
+Gwynn's Island|VA,Mathews,37.4976,-76.2856,z9

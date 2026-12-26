@@ -267,7 +267,7 @@ High Country Acres|FL,Hillsborough,27.9838,-82.2262,0
 High Creek|IA,Fremont,40.5875,-95.4505,0
 High Crossing|NJ,Burlington,39.7693,-74.6440,0
 High Crossroads|NC,Nash,35.8071,-78.0450,0
-High Falls|GA,Monroe,33.1757,-84.0255,0;KY,Wolfe,37.7298,-83.5838,0;NC,Moore,35.4838,-79.5217,0;NY,Greene,42.1623,-73.9676,0;NY,Lewis,43.9231,-75.3721,0;NY,Ulster,41.8268,-74.1263,10;NY,Ulster,41.8269,-74.1279,z9;NY,Ulster,41.8269,-74.1279,z9;NY,Ulster,41.8269,-74.1279,z9
+High Falls|GA,Monroe,33.1757,-84.0255,0;KY,Wolfe,37.7298,-83.5838,0;NC,Moore,35.4838,-79.5217,0;NY,Greene,42.1623,-73.9676,0;NY,Lewis,43.9231,-75.3721,0;NY,Ulster,41.8268,-74.1263,10;NY,Ulster,41.8269,-74.1279,z9
 High Flats|NY,St. Lawrence,44.5934,-74.8888,0
 High Forest|AL,Tuscaloosa,33.2290,-87.5511,0;MN,Olmsted,43.8450,-92.5499,8
 High Gate|MO,Maries,38.1578,-91.6749,0
@@ -316,7 +316,7 @@ High School Heights|FL,Hillsborough,27.9837,-82.4315,0;VA,Stafford,38.3314,-77.4
 High School Park|LA,Calcasieu,30.4591,-93.4252,0
 High Shoals|AL,Randolph,33.2340,-85.3413,0;GA,Morgan,33.8210,-83.5060,0;NC,Gaston,35.4026,-81.2023,9
 High Sierra Park|CA,Tuolumne,38.0819,-120.1474,0
-High Springs|FL,Alachua,29.8269,-82.5968,13;GA,Turner,31.6813,-83.7866,x;FL,Alachua,29.8300,-82.6001,z9;FL,Alachua,29.8300,-82.6001,z9;FL,Alachua,29.8300,-82.6001,z9
+High Springs|FL,Alachua,29.8269,-82.5968,13;GA,Turner,31.6813,-83.7866,x;FL,Alachua,29.8300,-82.6001,z9
 High Tower Estates|OH,Summit,40.9434,-81.4808,0
 High Valley|ID,Valley,44.2241,-116.1549,0;TX,San Saba,31.0827,-98.5361,0;WA,King,47.4923,-122.0701,0
 High View|NY,Sullivan,41.5576,-74.4577,0;UT,Weber,41.1519,-111.9291,0;WV,Hampshire,39.2307,-78.4083,0
@@ -349,7 +349,7 @@ Highgate Springs|KY,Jefferson,38.2153,-85.6402,0;VT,Franklin,44.9795,-73.1054,8
 Highgrove|CA,Riverside,34.0158,-117.3334,11;KY,Nelson,37.9831,-85.4863,0
 Highhouse|PA,Fayette,39.8662,-79.8098,0
 Highjinks|AZ,Pinal,32.5712,-110.7384,0
-Highland|AL,Chilton,32.7932,-86.6733,0;AL,Clay,33.3557,-85.8255,0;AR,Pike,34.0354,-93.7721,0;AR,Polk,34.6270,-93.9633,0;AR,Sharp,36.2759,-91.5240,10;CA,San Bernardino,34.1283,-117.2087,16;CA,Santa Cruz,37.1063,-121.9338,x;CO,Boulder,40.2389,-105.0833,0;CT,Lower Connecticut River Valley,41.5657,-72.7382,0;FL,Clay,30.1125,-82.0457,0;FL,Hillsborough,28.0129,-82.3955,0;IA,Clayton,42.8939,-91.5971,0;IL,Madison,38.7395,-89.6712,13;IN,Lake,41.5536,-87.4520,15;IN,Vanderburgh,38.0398,-87.5731,11;IN,Vermillion,39.7945,-87.3959,0;IN,Washington,38.6495,-86.1275,0;KS,Doniphan,39.8597,-95.2697,10;KS,Leavenworth,39.2139,-94.8308,0;KY,Lincoln,37.4281,-84.6538,0;KY,Simpson,36.7067,-86.4392,0;LA,East Carroll,32.8562,-91.2184,0;LA,Tensas,31.8379,-91.4857,0;MA,Suffolk,42.2854,-71.1567,0;MD,Frederick,39.5209,-77.5180,0;MD,Harford,39.6665,-76.3730,x;MD,Howard,39.1790,-76.9575,11;MD,Prince George's,38.9387,-76.9539,0;MI,Oakland,42.6381,-83.6172,0;MI,Osceola,44.1456,-85.2664,0;MN,Fillmore,43.6808,-91.8702,0;MN,Lake,47.2049,-91.7193,0;MN,Wright,45.1230,-94.0328,0;MO,Perry,37.6645,-89.8915,0;NV,Elko,40.5141,-115.9973,x;NV,Lincoln,37.9286,-114.5372,x;NY,Ulster,41.7209,-73.9601,12;OH,Highland,39.3445,-83.5974,8;OR,Clackamas,45.2482,-122.4093,0;PA,Allegheny,40.4723,-79.9195,0;PA,Allegheny,40.5565,-80.0392,0;PA,Berks,40.3112,-76.0936,0;PA,Bradford,41.7373,-76.5291,0;PA,Philadelphia,40.0712,-75.2113,0;PA,Westmoreland,40.3615,-79.5256,0;SC,Greenville,35.0876,-82.3209,0;SC,Orangeburg,33.5277,-80.8731,0;TN,Fentress,36.2687,-85.0988,0;TN,Jackson,36.3626,-85.7739,0;TN,Obion,36.4117,-89.0170,0;TN,Overton,36.2940,-85.2633,0;TN,Sumner,36.6245,-86.3730,0;TN,Wayne,35.2320,-87.7375,0;TN,Wayne,35.3237,-87.5856,0;TX,Dallas,32.8768,-96.9153,0;TX,Erath,32.1549,-98.4459,0;TX,Johnson,32.1721,-97.5497,0;TX,McLennan,31.5346,-97.3517,0;UT,Salt Lake,40.7044,-112.1069,0;UT,Utah,40.4500,-111.7702,14;VA,Pulaski,37.1648,-80.6787,0;WA,Asotin,46.4036,-117.0691,0;WA,Benton,46.1315,-119.1142,0;WA,Clark,45.9096,-122.6187,0;WA,Spokane,47.6941,-117.5305,0;WI,Iowa,43.0467,-90.3798,10;WV,Marion,39.4354,-80.2537,0;WV,Ritchie,39.3037,-81.0518,0;CA,San Bernardino,34.1287,-117.2084,z9;CA,San Bernardino,34.1287,-117.2084,z9;CA,San Bernardino,34.1287,-117.2084,z9
+Highland|AL,Chilton,32.7932,-86.6733,0;AL,Clay,33.3557,-85.8255,0;AR,Pike,34.0354,-93.7721,0;AR,Polk,34.6270,-93.9633,0;AR,Sharp,36.2759,-91.5240,10;CA,San Bernardino,34.1283,-117.2087,16;CA,Santa Cruz,37.1063,-121.9338,x;CO,Boulder,40.2389,-105.0833,0;CT,Lower Connecticut River Valley,41.5657,-72.7382,0;FL,Clay,30.1125,-82.0457,0;FL,Hillsborough,28.0129,-82.3955,0;IA,Clayton,42.8939,-91.5971,0;IL,Madison,38.7395,-89.6712,13;IN,Lake,41.5536,-87.4520,15;IN,Vanderburgh,38.0398,-87.5731,11;IN,Vermillion,39.7945,-87.3959,0;IN,Washington,38.6495,-86.1275,0;KS,Doniphan,39.8597,-95.2697,10;KS,Leavenworth,39.2139,-94.8308,0;KY,Lincoln,37.4281,-84.6538,0;KY,Simpson,36.7067,-86.4392,0;LA,East Carroll,32.8562,-91.2184,0;LA,Tensas,31.8379,-91.4857,0;MA,Suffolk,42.2854,-71.1567,0;MD,Frederick,39.5209,-77.5180,0;MD,Harford,39.6665,-76.3730,x;MD,Howard,39.1790,-76.9575,11;MD,Prince George's,38.9387,-76.9539,0;MI,Oakland,42.6381,-83.6172,0;MI,Osceola,44.1456,-85.2664,0;MN,Fillmore,43.6808,-91.8702,0;MN,Lake,47.2049,-91.7193,0;MN,Wright,45.1230,-94.0328,0;MO,Perry,37.6645,-89.8915,0;NV,Elko,40.5141,-115.9973,x;NV,Lincoln,37.9286,-114.5372,x;NY,Ulster,41.7209,-73.9601,12;OH,Highland,39.3445,-83.5974,8;OR,Clackamas,45.2482,-122.4093,0;PA,Allegheny,40.4723,-79.9195,0;PA,Allegheny,40.5565,-80.0392,0;PA,Berks,40.3112,-76.0936,0;PA,Bradford,41.7373,-76.5291,0;PA,Philadelphia,40.0712,-75.2113,0;PA,Westmoreland,40.3615,-79.5256,0;SC,Greenville,35.0876,-82.3209,0;SC,Orangeburg,33.5277,-80.8731,0;TN,Fentress,36.2687,-85.0988,0;TN,Jackson,36.3626,-85.7739,0;TN,Obion,36.4117,-89.0170,0;TN,Overton,36.2940,-85.2633,0;TN,Sumner,36.6245,-86.3730,0;TN,Wayne,35.2320,-87.7375,0;TN,Wayne,35.3237,-87.5856,0;TX,Dallas,32.8768,-96.9153,0;TX,Erath,32.1549,-98.4459,0;TX,Johnson,32.1721,-97.5497,0;TX,McLennan,31.5346,-97.3517,0;UT,Salt Lake,40.7044,-112.1069,0;UT,Utah,40.4500,-111.7702,14;VA,Pulaski,37.1648,-80.6787,0;WA,Asotin,46.4036,-117.0691,0;WA,Benton,46.1315,-119.1142,0;WA,Clark,45.9096,-122.6187,0;WA,Spokane,47.6941,-117.5305,0;WI,Iowa,43.0467,-90.3798,10;WV,Marion,39.4354,-80.2537,0;WV,Ritchie,39.3037,-81.0518,0;CA,San Bernardino,34.1287,-117.2084,z9
 Highland Acres|DE,Kent,39.1209,-75.5219,10;DE,Sussex,38.7654,-75.1552,0;DE,Sussex,38.7676,-75.1466,0;LA,Natchitoches,31.7724,-93.1491,0;MD,Howard,39.1593,-76.9455,0;NC,Cumberland,35.0502,-78.8511,0;NC,Lee,35.5077,-79.2175,0;SC,Anderson,34.5121,-82.6196,0;TN,Blount,35.7373,-83.9916,0;TN,Sumner,36.3070,-86.6361,0
 Highland Acres Homes|TX,Harris,29.8729,-95.4413,0
 Highland Addition|TX,Parker,32.9368,-97.6306,0;UT,Weber,41.2094,-111.9458,0
@@ -397,7 +397,7 @@ Highland Meadows|DE,New Castle,39.7862,-75.6719,0;MS,Hinds,32.3529,-90.1445,0;NM
 Highland Memorial Park Colonia|TX,Hidalgo,26.2234,-97.9933,0
 Highland Mills|GA,Spalding,33.2779,-84.2827,0;NY,Orange,41.3470,-74.1263,0
 Highland Oaks|FL,Hillsborough,27.9835,-82.3327,0;GA,Camden,30.7583,-81.5220,0;GA,Oconee,33.9098,-83.4079,0
-Highland Park|AL,Colbert,34.7334,-87.6709,0;AL,Jefferson,33.4896,-86.8161,0;AL,Pike,31.7899,-85.9580,0;AZ,Cochise,31.4507,-109.9409,0;AZ,Yavapai,34.5592,-112.5691,0;CA,Alameda,37.7977,-122.2275,0;CA,Los Angeles,34.1120,-118.1990,0;CA,Nevada,39.1846,-121.0277,0;CA,Sacramento,38.5577,-121.4886,0;CO,Arapahoe,39.7214,-104.8600,0;CO,Denver,39.7608,-105.0181,0;CO,Mesa,39.0919,-108.4815,0;CO,Park,39.4989,-105.5292,0;CT,Capitol,41.7651,-72.4959,0;FL,Hillsborough,28.0774,-82.6133,0;FL,Polk,27.8650,-81.5617,8;FL,Seminole,28.7928,-81.2709,0;GA,Chatham,32.0097,-81.1004,0;GA,Dougherty,31.5724,-84.1838,0;GA,Glynn,31.2272,-81.5357,0;GA,Muscogee,32.4879,-84.9369,0;GA,Richmond,33.4599,-82.0318,0;IA,Sioux,43.0547,-96.3434,0;IL,Lake,42.1817,-87.8003,15;KS,Shawnee,39.0244,-95.6636,0;KY,Jefferson,38.1845,-85.7530,0;KY,Whitley,36.7493,-84.1588,0;LA,De Soto,32.0229,-93.6896,0;LA,Ouachita,32.5335,-92.1404,0;LA,Terrebonne,29.6488,-90.7651,0;MA,Hampden,42.2223,-72.6204,0;MD,Cecil,39.6196,-76.0794,0;MD,Prince George's,38.9051,-76.8972,0;MD,Wicomico,38.3457,-75.5671,0;MD,Worcester,38.3207,-75.1885,0;ME,Oxford,44.0431,-70.9415,0;MI,Kalamazoo,42.3959,-85.4197,0;MI,Wayne,42.4056,-83.0969,13;MS,Monroe,33.9987,-88.4787,0;NC,Richmond,34.9143,-79.6759,0;NC,Scotland,34.7424,-79.5056,0;NC,Wake,35.7785,-78.7731,0;NC,Wilkes,36.1582,-81.1279,0;NJ,Camden,39.8887,-75.1080,0;NJ,Middlesex,40.4959,-74.4243,14;NY,Niagara,43.1962,-78.6742,0;OH,Butler,39.4161,-84.5778,0;OH,Franklin,39.8943,-83.0709,0;OH,Hamilton,39.0906,-84.6186,0;OH,Mercer,40.5439,-84.5319,0;OH,Scioto,38.6351,-82.8477,0;OH,Wayne,40.8219,-81.9178,0;PA,Bucks,40.3468,-75.3007,0;PA,Cumberland,40.2318,-76.9014,0;PA,Delaware,39.9654,-75.2716,0;PA,Erie,42.0901,-80.1284,0;PA,Mifflin,40.6209,-77.5680,9;PA,Northampton,40.6587,-75.2632,0;SC,Berkeley,32.9177,-80.0184,0;SC,Florence,34.1696,-79.7859,x;SC,Orangeburg,33.4257,-80.8809,0;SC,Spartanburg,35.0632,-82.0890,0;TN,Campbell,36.3604,-84.1358,0;TN,Hamilton,35.0287,-85.2722,0;TN,Knox,36.0506,-83.9255,0;TN,Loudon,35.8106,-84.2555,0;TN,Maury,35.6053,-87.0406,0;TN,Sullivan,36.5368,-82.5215,0;TX,Dallas,32.8335,-96.7919,13;VA,Hopewell (city),37.2946,-77.2978,0;VA,Montgomery,37.1212,-80.4145,0;VA,Montgomery,37.2237,-80.3917,0;VA,Pulaski,37.1226,-80.6648,0;VA,Richmond (city),37.5729,-77.4314,0;VA,Warren,38.9101,-78.2256,0;WA,King,47.5284,-122.3526,0;WI,Fond du Lac,43.8942,-88.3476,0;WV,Randolph,38.9459,-79.8534,0;NY,Essex,44.3368,-74.1254,z9;NY,Essex,44.3368,-74.1254,z9;NY,Essex,44.3368,-74.1254,z9
+Highland Park|AL,Colbert,34.7334,-87.6709,0;AL,Jefferson,33.4896,-86.8161,0;AL,Pike,31.7899,-85.9580,0;AZ,Cochise,31.4507,-109.9409,0;AZ,Yavapai,34.5592,-112.5691,0;CA,Alameda,37.7977,-122.2275,0;CA,Los Angeles,34.1120,-118.1990,0;CA,Nevada,39.1846,-121.0277,0;CA,Sacramento,38.5577,-121.4886,0;CO,Arapahoe,39.7214,-104.8600,0;CO,Denver,39.7608,-105.0181,0;CO,Mesa,39.0919,-108.4815,0;CO,Park,39.4989,-105.5292,0;CT,Capitol,41.7651,-72.4959,0;FL,Hillsborough,28.0774,-82.6133,0;FL,Polk,27.8650,-81.5617,8;FL,Seminole,28.7928,-81.2709,0;GA,Chatham,32.0097,-81.1004,0;GA,Dougherty,31.5724,-84.1838,0;GA,Glynn,31.2272,-81.5357,0;GA,Muscogee,32.4879,-84.9369,0;GA,Richmond,33.4599,-82.0318,0;IA,Sioux,43.0547,-96.3434,0;IL,Lake,42.1817,-87.8003,15;KS,Shawnee,39.0244,-95.6636,0;KY,Jefferson,38.1845,-85.7530,0;KY,Whitley,36.7493,-84.1588,0;LA,De Soto,32.0229,-93.6896,0;LA,Ouachita,32.5335,-92.1404,0;LA,Terrebonne,29.6488,-90.7651,0;MA,Hampden,42.2223,-72.6204,0;MD,Cecil,39.6196,-76.0794,0;MD,Prince George's,38.9051,-76.8972,0;MD,Wicomico,38.3457,-75.5671,0;MD,Worcester,38.3207,-75.1885,0;ME,Oxford,44.0431,-70.9415,0;MI,Kalamazoo,42.3959,-85.4197,0;MI,Wayne,42.4056,-83.0969,13;MS,Monroe,33.9987,-88.4787,0;NC,Richmond,34.9143,-79.6759,0;NC,Scotland,34.7424,-79.5056,0;NC,Wake,35.7785,-78.7731,0;NC,Wilkes,36.1582,-81.1279,0;NJ,Camden,39.8887,-75.1080,0;NJ,Middlesex,40.4959,-74.4243,14;NY,Niagara,43.1962,-78.6742,0;OH,Butler,39.4161,-84.5778,0;OH,Franklin,39.8943,-83.0709,0;OH,Hamilton,39.0906,-84.6186,0;OH,Mercer,40.5439,-84.5319,0;OH,Scioto,38.6351,-82.8477,0;OH,Wayne,40.8219,-81.9178,0;PA,Bucks,40.3468,-75.3007,0;PA,Cumberland,40.2318,-76.9014,0;PA,Delaware,39.9654,-75.2716,0;PA,Erie,42.0901,-80.1284,0;PA,Mifflin,40.6209,-77.5680,9;PA,Northampton,40.6587,-75.2632,0;SC,Berkeley,32.9177,-80.0184,0;SC,Florence,34.1696,-79.7859,x;SC,Orangeburg,33.4257,-80.8809,0;SC,Spartanburg,35.0632,-82.0890,0;TN,Campbell,36.3604,-84.1358,0;TN,Hamilton,35.0287,-85.2722,0;TN,Knox,36.0506,-83.9255,0;TN,Loudon,35.8106,-84.2555,0;TN,Maury,35.6053,-87.0406,0;TN,Sullivan,36.5368,-82.5215,0;TX,Dallas,32.8335,-96.7919,13;VA,Hopewell (city),37.2946,-77.2978,0;VA,Montgomery,37.1212,-80.4145,0;VA,Montgomery,37.2237,-80.3917,0;VA,Pulaski,37.1226,-80.6648,0;VA,Richmond (city),37.5729,-77.4314,0;VA,Warren,38.9101,-78.2256,0;WA,King,47.5284,-122.3526,0;WI,Fond du Lac,43.8942,-88.3476,0;WV,Randolph,38.9459,-79.8534,0;NY,Essex,44.3368,-74.1254,z9
 Highland Park Estates|MN,Houston,43.6347,-91.4968,0;OH,Athens,39.2917,-82.1563,0;OH,Seneca,41.1031,-83.1983,0
 Highland Park Heights|LA,East Baton Rouge,30.3824,-91.1376,0
 Highland Park Magna|UT,Salt Lake,40.7069,-112.1119,0
@@ -410,7 +410,7 @@ Highland Rim|TN,Lincoln,35.0840,-86.5978,0
 Highland Rim Terrace|TN,Sumner,36.5598,-86.5125,0
 Highland Road Estates|LA,East Baton Rouge,30.3777,-91.1293,0
 Highland Shore|WI,Winnebago,44.0508,-88.6307,0
-Highland Springs|CA,Lake,38.9371,-122.9069,0;CA,Riverside,33.9695,-116.9422,0;IN,Hamilton,39.9317,-85.9264,0;KY,Barren,37.1314,-86.0258,0;OH,Summit,41.2603,-81.4668,0;TN,Grainger,36.2295,-83.6427,0;VA,Henrico,37.5460,-77.3278,12;VA,Henrico,37.5466,-77.3230,z9;VA,Henrico,37.5466,-77.3230,z9;VA,Henrico,37.5466,-77.3230,z9
+Highland Springs|CA,Lake,38.9371,-122.9069,0;CA,Riverside,33.9695,-116.9422,0;IN,Hamilton,39.9317,-85.9264,0;KY,Barren,37.1314,-86.0258,0;OH,Summit,41.2603,-81.4668,0;TN,Grainger,36.2295,-83.6427,0;VA,Henrico,37.5460,-77.3278,12;VA,Henrico,37.5466,-77.3230,z9
 Highland Square|LA,Caddo,32.5754,-93.7863,0
 Highland Station|OH,Highland,39.3359,-83.5933,0;OR,Marion,44.9576,-123.0284,x
 Highland Terrace|DE,Sussex,38.6968,-75.3938,0;FL,Hillsborough,27.9245,-82.5133,0;OH,Belmont,40.1097,-80.9064,0;OH,Belmont,40.1106,-80.9056,0;SC,Charleston,32.8880,-80.0220,0
@@ -441,7 +441,7 @@ Highlandtown|MD,Baltimore (city),39.2865,-76.5689,0;OH,Columbiana,40.6342,-80.75
 Highlandville|IA,Winneshiek,43.4422,-91.6685,0;MA,Essex,42.7940,-71.0817,0;MO,Christian,36.9328,-93.2805,10
 Highlawn|WV,Kanawha,38.3765,-81.8093,0
 Highley Heights|MO,St. Francois,37.8814,-90.5173,0
-Highline|WA,King,47.4734,-122.3243,0;WA,King,47.3882,-122.3031,y13,Highline College;WA,King,47.3882,-122.3031,y13,Highline College;WA,King,47.3882,-122.3031,y13,Highline College;WA,King,47.3882,-122.3031,y13,Highline College
+Highline|WA,King,47.4734,-122.3243,0;WA,King,47.3882,-122.3031,y13,Highline College
 Highmoor|IL,Lake,42.1997,-87.8423,0
 Highmore|SD,Hyde,44.5214,-99.4415,9
 Highmound|AL,Blount,34.1440,-86.3789,0
@@ -498,7 +498,7 @@ Hiland|WY,Natrona,43.1152,-107.3490,0
 Hiland Park|FL,Bay,30.2010,-85.6269,0;VA,Hampton (city),37.0440,-76.3369,0
 Hilander Park|VA,Washington,36.6551,-82.0821,0
 Hilarita|CA,Marin,37.8841,-122.4719,0
-Hilbert|WI,Calumet,44.1403,-88.1640,10;WV,Wirt,38.9223,-81.3671,0;NY,Erie,42.7546,-78.8203,y8,Hilbert College;NY,Erie,42.7546,-78.8203,y8,Hilbert College;NY,Erie,42.7546,-78.8203,y8,Hilbert College;NY,Erie,42.7546,-78.8203,y8,Hilbert College
+Hilbert|WI,Calumet,44.1403,-88.1640,10;WV,Wirt,38.9223,-81.3671,0;NY,Erie,42.7546,-78.8203,y8,Hilbert College
 Hilbert Junction|WI,Calumet,44.1461,-88.1595,0
 Hilborn|PA,Lycoming,41.4856,-77.4964,0
 Hilburn|TX,Castro,34.3656,-102.0905,0;WI,Walworth,42.7883,-88.3551,0
@@ -681,7 +681,7 @@ Hills Terrace|PA,Schuylkill,40.8162,-76.1497,0
 Hills and Dales|KY,Jefferson,38.3012,-85.6247,7;OH,Stark,40.8298,-81.4448,8;TN,Bradley,35.1917,-84.9180,0
 Hills of Hope|AR,Hempstead,33.6568,-93.5663,0
 Hills-A-Rolling|GA,Cherokee,34.0932,-84.6458,0
-Hillsboro|AL,Lawrence,34.6393,-87.1917,9;AL,Madison,34.9390,-86.4233,0;AR,Union,33.1357,-92.4979,0;CO,Weld,40.3328,-104.8644,0;GA,Jasper,33.1799,-83.6410,0;IA,Henry,40.8367,-91.7157,7;IA,Louisa,41.2875,-91.3627,x;IL,Montgomery,39.1612,-89.4937,12;IN,Fountain,40.1089,-87.1856,9;IN,Henry,39.9681,-85.3316,0;KS,Marion,38.3520,-97.2045,11;KY,Fleming,38.2934,-83.6588,0;MD,Caroline,38.9168,-75.9388,7;MO,Jefferson,38.2323,-90.5629,12;MS,Scott,32.4593,-89.5115,13;MT,Carbon,45.1000,-108.2329,0;ND,Traill,47.4039,-97.0620,11;NH,Hillsborough,43.1148,-71.8951,0;NM,Sierra,32.9209,-107.5670,10;NY,Oneida,43.3273,-75.8294,0;OH,Highland,39.2023,-83.6116,13;OH,Jefferson,40.3334,-80.6251,0;OR,Washington,45.5229,-122.9898,17;PA,Somerset,40.1820,-78.8542,0;PA,Washington,40.0684,-80.0464,0;TN,Coffee,35.4126,-85.9703,11;TX,Hill,32.0110,-97.1300,13;VA,King and Queen,37.7101,-76.9827,0;VA,Loudoun,39.1982,-77.7228,7;WI,Vernon,43.6522,-90.3440,10;WV,Pocahontas,38.1354,-80.2131,8;VA,Loudoun,39.1983,-77.7248,z9;VA,Loudoun,39.1983,-77.7248,z9;VA,Loudoun,39.1983,-77.7248,z9
+Hillsboro|AL,Lawrence,34.6393,-87.1917,9;AL,Madison,34.9390,-86.4233,0;AR,Union,33.1357,-92.4979,0;CO,Weld,40.3328,-104.8644,0;GA,Jasper,33.1799,-83.6410,0;IA,Henry,40.8367,-91.7157,7;IA,Louisa,41.2875,-91.3627,x;IL,Montgomery,39.1612,-89.4937,12;IN,Fountain,40.1089,-87.1856,9;IN,Henry,39.9681,-85.3316,0;KS,Marion,38.3520,-97.2045,11;KY,Fleming,38.2934,-83.6588,0;MD,Caroline,38.9168,-75.9388,7;MO,Jefferson,38.2323,-90.5629,12;MS,Scott,32.4593,-89.5115,13;MT,Carbon,45.1000,-108.2329,0;ND,Traill,47.4039,-97.0620,11;NH,Hillsborough,43.1148,-71.8951,0;NM,Sierra,32.9209,-107.5670,10;NY,Oneida,43.3273,-75.8294,0;OH,Highland,39.2023,-83.6116,13;OH,Jefferson,40.3334,-80.6251,0;OR,Washington,45.5229,-122.9898,17;PA,Somerset,40.1820,-78.8542,0;PA,Washington,40.0684,-80.0464,0;TN,Coffee,35.4126,-85.9703,11;TX,Hill,32.0110,-97.1300,13;VA,King and Queen,37.7101,-76.9827,0;VA,Loudoun,39.1982,-77.7228,7;WI,Vernon,43.6522,-90.3440,10;WV,Pocahontas,38.1354,-80.2131,8;VA,Loudoun,39.1983,-77.7248,z9
 Hillsboro Acres|TN,Williamson,35.9751,-86.8808,0
 Hillsboro Beach|FL,Broward,26.2940,-80.0789,11
 Hillsboro Center|NH,Hillsborough,43.1451,-71.9337,0
@@ -695,7 +695,7 @@ Hillsboro Pines|FL,Broward,26.3262,-80.1948,7
 Hillsboro Ranches|FL,Broward,26.3209,-80.1820,0
 Hillsboro Upper Village|NH,Hillsborough,43.1306,-71.9759,0
 Hillsboro Valley|TN,Williamson,36.0356,-86.8792,0
-Hillsborough|AR,Pulaski,34.7718,-92.4238,0;CA,San Mateo,37.5741,-122.3794,13;IN,Hamilton,39.9389,-85.9822,0;MD,Prince George's,39.1196,-76.8961,0;NC,Orange,36.0754,-79.0997,13;NH,Hillsborough,43.1156,-71.8968,10;NJ,Somerset,40.4776,-74.6268,12;SC,Greenville,34.7873,-82.3026,0;NC,Orange,36.0770,-79.0995,z9;NC,Orange,36.0770,-79.0995,z9;NC,Orange,36.0770,-79.0995,z9;NC,Orange,36.0770,-79.0995,z9
+Hillsborough|AR,Pulaski,34.7718,-92.4238,0;CA,San Mateo,37.5741,-122.3794,13;IN,Hamilton,39.9389,-85.9822,0;MD,Prince George's,39.1196,-76.8961,0;NC,Orange,36.0754,-79.0997,13;NH,Hillsborough,43.1156,-71.8968,10;NJ,Somerset,40.4776,-74.6268,12;SC,Greenville,34.7873,-82.3026,0;NC,Orange,36.0770,-79.0995,z9
 Hillsborough Avenue Farms|FL,Hillsborough,27.9981,-82.3268,0
 Hillsborough County|FL,,27.891,-82.371,c;NH,,42.915,-71.716,c
 Hillsborough Estates|UT,Salt Lake,40.6041,-111.8008,0
@@ -743,7 +743,7 @@ Hillsmere Shores|MD,Anne Arundel,38.9401,-76.4950,0
 Hillstead|MD,Baltimore,39.4076,-76.6747,0
 Hillstream|DE,New Castle,39.7696,-75.7372,0
 Hillsview|OR,Clackamas,45.4554,-122.4140,0;PA,Westmoreland,40.2787,-79.1728,0;SD,McPherson,45.6647,-99.5585,2;TN,McMinn,35.3887,-84.8013,0
-Hillsville|MA,Worcester,42.2612,-72.0106,0;PA,Lawrence,41.0078,-80.4967,10;SC,Spartanburg,34.6626,-81.9665,0;VA,Carroll,36.7626,-80.7348,11;VA,Carroll,36.7655,-80.7366,z9;VA,Carroll,36.7655,-80.7366,z9;VA,Carroll,36.7655,-80.7366,z9
+Hillsville|MA,Worcester,42.2612,-72.0106,0;PA,Lawrence,41.0078,-80.4967,10;SC,Spartanburg,34.6626,-81.9665,0;VA,Carroll,36.7626,-80.7348,11;VA,Carroll,36.7655,-80.7366,z9
 Hillswood|AL,Tuscaloosa,33.1846,-87.4792,0
 Hilltop|AL,Jefferson,33.3426,-86.9300,0;AZ,Cochise,31.9945,-109.2776,0;AZ,Mohave,35.2081,-114.0250,0;CO,Douglas,39.4517,-104.6814,0;GA,Pike,33.1040,-84.4360,9;IA,Black Hawk,42.4761,-92.2705,0;IL,Menard,40.0259,-89.8754,0;IL,St. Clair,38.5923,-90.0512,0;KS,Greenwood,38.0556,-96.0397,0;KY,Grant,38.6053,-84.5733,0;KY,Grayson,37.3951,-86.1072,0;KY,Logan,36.6642,-86.7792,0;KY,Mercer,37.7401,-85.0058,x;LA,Jackson,32.3410,-92.7018,0;MD,Carroll,39.3837,-76.9325,0;MD,Howard,39.2729,-76.8011,0;MI,Grand Traverse,44.6117,-85.6562,0;MN,Anoka,45.0533,-93.2474,10;MO,Barry,36.6542,-93.8560,0;MO,Scott,37.2317,-89.5068,0;NC,Guilford,36.0307,-79.8845,0;NJ,Camden,39.8246,-75.0674,0;NV,Lander,40.4146,-116.8004,0;OH,Monroe,39.6967,-81.1534,0;OH,Trumbull,41.1637,-80.7373,9;PA,Bucks,40.4926,-75.3788,0;SC,Spartanburg,34.9821,-81.9637,10;TN,Bedford,35.3748,-86.3594,0;TN,Henry,36.3409,-88.3439,0;TN,Montgomery,36.4687,-87.3906,0;TN,Rutherford,35.9723,-86.5336,0;TX,Bexar,29.3119,-98.3978,0;TX,Frio,28.6930,-99.1759,10;TX,Gillespie,30.3977,-98.9687,0;TX,Starr,26.4040,-98.9207,5;UT,Davis,40.8838,-111.8660,0;UT,Salt Lake,40.5444,-111.8466,0;VA,Martinsville (city),36.6912,-79.8503,0;WA,King,47.5545,-122.1421,0;WV,Fayette,37.9429,-81.1509,9
 Hilltop Acres|DE,Sussex,38.8484,-75.4294,0;FL,Hillsborough,28.0875,-82.5353,0;MA,Plymouth,41.7987,-70.9564,0;NC,Carteret,34.7857,-76.8772,0;NC,Wilkes,36.1987,-81.1481,0;PA,Lancaster,40.0332,-76.2680,0;SC,Chester,34.6838,-81.2059,0;TN,Cumberland,35.7687,-85.0958,0;TX,Harris,29.8634,-95.5792,0
@@ -877,7 +877,7 @@ Hipes|VA,Botetourt,37.6540,-79.9162,0
 Hipple|LA,Calcasieu,30.2280,-93.1471,0
 Hippo|KY,Floyd,37.5326,-82.8688,0
 Hipsleys Mill|MD,Howard,39.2765,-77.1050,0
-Hiram|AR,Cleburne,35.4692,-91.8679,0;GA,Paulding,33.8757,-84.7622,12;KY,Harlan,36.9665,-83.0471,0;ME,Oxford,43.8787,-70.8034,0;MI,Montcalm,43.3447,-85.4833,0;MO,Wayne,37.1789,-90.3148,0;MS,Tallahatchie,34.0634,-90.2812,0;MS,Wilkinson,31.2285,-91.1262,0;OH,Portage,41.3126,-81.1437,10;PA,Fulton,40.0534,-78.0853,0;TX,Kaufman,32.6435,-96.1083,0;WV,Preston,39.2932,-79.9323,0;OH,Portage,41.3107,-81.1440,y11,Hiram College;OH,Portage,41.3107,-81.1440,y11,Hiram College;OH,Portage,41.3107,-81.1440,y11,Hiram College;OH,Portage,41.3107,-81.1440,y11,Hiram College
+Hiram|AR,Cleburne,35.4692,-91.8679,0;GA,Paulding,33.8757,-84.7622,12;KY,Harlan,36.9665,-83.0471,0;ME,Oxford,43.8787,-70.8034,0;MI,Montcalm,43.3447,-85.4833,0;MO,Wayne,37.1789,-90.3148,0;MS,Tallahatchie,34.0634,-90.2812,0;MS,Wilkinson,31.2285,-91.1262,0;OH,Portage,41.3126,-81.1437,10;PA,Fulton,40.0534,-78.0853,0;TX,Kaufman,32.6435,-96.1083,0;WV,Preston,39.2932,-79.9323,0;OH,Portage,41.3107,-81.1440,y11,Hiram College
 Hiram Rapids|OH,Portage,41.3401,-81.1662,0
 Hiramsburg|OH,Noble,39.8084,-81.5957,0
 Hird|OK,Pontotoc,34.8106,-96.6520,0
@@ -933,31 +933,31 @@ Hixon|AL,Monroe,31.5729,-87.4261,0;AL,Sumter,32.5457,-88.2247,0;MN,Polk,47.8175,
 Hixson|TN,Hamilton,35.1406,-85.2327,0
 Hixton|WI,Jackson,44.3858,-91.0143,9
 Hixville|MA,Bristol,41.6818,-71.0314,0
-HIU|CA,Orange,33.8762,-117.8857,y11,Hope International University;CA,Orange,33.8762,-117.8857,y11,Hope International University;CA,Orange,33.8762,-117.8857,y11,Hope International University;CA,Orange,33.8762,-117.8857,y11,Hope International University
-Hillsborough Community College|FL,Hillsborough,27.9349,-82.4563,y15;FL,Hillsborough,27.9349,-82.4563,y15;FL,Hillsborough,27.9349,-82.4563,y15;FL,Hillsborough,27.9349,-82.4563,y15
-Highland Community College|IL,Stephenson,42.2833,-89.6734,y11;KS,Doniphan,39.8600,-95.2715,y11;IL,Stephenson,42.2833,-89.6734,y11;KS,Doniphan,39.8600,-95.2715,y11;IL,Stephenson,42.2833,-89.6734,y11;KS,Doniphan,39.8600,-95.2715,y11;IL,Stephenson,42.2833,-89.6734,y11;KS,Doniphan,39.8600,-95.2715,y11
-HILLTOPPERS|KY,Warren,36.9850,-86.4568,y14,Western Kentucky University;KY,Warren,36.9850,-86.4568,y14,Western Kentucky University;KY,Warren,36.9850,-86.4568,y14,Western Kentucky University;KY,Warren,36.9850,-86.4568,y14,Western Kentucky University
-Hillsdale College|MI,Hillsdale,41.9337,-84.6332,y11;MI,Hillsdale,41.9337,-84.6332,y11;MI,Hillsdale,41.9337,-84.6332,y11;MI,Hillsdale,41.9337,-84.6332,y11
-Hinds Community College|MS,Hinds,32.2561,-90.4161,y13;MS,Hinds,32.2561,-90.4161,y13;MS,Hinds,32.2561,-90.4161,y13;MS,Hinds,32.2561,-90.4161,y13
-Highlands College of Montana Tech|MT,Silver Bow,45.9381,-112.5094,y8;MT,Silver Bow,45.9381,-112.5094,y8;MT,Silver Bow,45.9381,-112.5094,y8;MT,Silver Bow,45.9381,-112.5094,y8
-Hilbert College|NY,Erie,42.7546,-78.8203,y8;NY,Erie,42.7546,-78.8203,y8;NY,Erie,42.7546,-78.8203,y8;NY,Erie,42.7546,-78.8203,y8
-High Point University|NC,Guilford,35.9720,-79.9947,y13;NC,Guilford,35.9720,-79.9947,y13;NC,Guilford,35.9720,-79.9947,y13;NC,Guilford,35.9720,-79.9947,y13
-Hiedelberg College|OH,Seneca,41.1148,-83.1684,y11,Heidelberg University;OH,Seneca,41.1148,-83.1684,y11,Heidelberg University;OH,Seneca,41.1148,-83.1684,y11,Heidelberg University;OH,Seneca,41.1148,-83.1684,y11,Heidelberg University
-Hiedelburg College|OH,Seneca,41.1148,-83.1684,y11,Heidelberg University;OH,Seneca,41.1148,-83.1684,y11,Heidelberg University;OH,Seneca,41.1148,-83.1684,y11,Heidelberg University;OH,Seneca,41.1148,-83.1684,y11,Heidelberg University
-Hiedelberg University|OH,Seneca,41.1148,-83.1684,y11,Heidelberg University;OH,Seneca,41.1148,-83.1684,y11,Heidelberg University;OH,Seneca,41.1148,-83.1684,y11,Heidelberg University;OH,Seneca,41.1148,-83.1684,y11,Heidelberg University
-Hiram College|OH,Portage,41.3107,-81.1440,y11;OH,Portage,41.3107,-81.1440,y11;OH,Portage,41.3107,-81.1440,y11;OH,Portage,41.3107,-81.1440,y11
-Hill College|TX,Hill,32.0109,-97.0883,y11;TX,Hill,32.0109,-97.0883,y11;TX,Hill,32.0109,-97.0883,y11;TX,Hill,32.0109,-97.0883,y11
-Highline College|WA,King,47.3882,-122.3031,y13;WA,King,47.3882,-122.3031,y13;WA,King,47.3882,-122.3031,y13;WA,King,47.3882,-122.3031,y13
-High Tech High Graduate School of Education|CA,San Diego,32.7320,-117.2177,y8;CA,San Diego,32.7320,-117.2177,y8;CA,San Diego,32.7320,-117.2177,y8;CA,San Diego,32.7320,-117.2177,y8
-High Top Colony|NC,Buncombe,35.5921,-82.3325,z9;NC,Buncombe,35.5921,-82.3325,z9;NC,Buncombe,35.5921,-82.3325,z9;NC,Buncombe,35.5921,-82.3325,z9
-Hickory Southwest Downtown|NC,Catawba,35.7314,-81.3408,z9;NC,Catawba,35.7314,-81.3408,z9;NC,Catawba,35.7314,-81.3408,z9;NC,Catawba,35.7314,-81.3408,z9
-High Point Schools|NC,Guilford,35.9571,-80.0196,z9;NC,Guilford,35.9571,-80.0196,z9;NC,Guilford,35.9571,-80.0196,z9;NC,Guilford,35.9571,-80.0196,z9
-Highland Cotton Mill Village|NC,Guilford,35.9357,-80.0101,z9;NC,Guilford,35.9357,-80.0101,z9;NC,Guilford,35.9357,-80.0101,z9;NC,Guilford,35.9357,-80.0101,z9
-High Hampton Inn|NC,Jackson,35.0988,-83.0819,z9;NC,Jackson,35.0988,-83.0819,z9;NC,Jackson,35.0988,-83.0819,z9;NC,Jackson,35.0988,-83.0819,z9
-Hill-Grainger|NC,Lenoir,35.2711,-77.5792,z9;NC,Lenoir,35.2711,-77.5792,z9;NC,Lenoir,35.2711,-77.5792,z9;NC,Lenoir,35.2711,-77.5792,z9
-Highlands North|NC,Macon,35.0581,-83.1949,z9;NC,Macon,35.0581,-83.1949,z9;NC,Macon,35.0581,-83.1949,z9;NC,Macon,35.0581,-83.1949,z9
-Hi-Mount|NC,Wake,35.8100,-78.6286,z9;NC,Wake,35.8100,-78.6286,z9;NC,Wake,35.8100,-78.6286,z9;NC,Wake,35.8100,-78.6286,z9
-Highland Cotton Mills Village|NC,Guilford,35.9361,-80.0101,z9;NC,Guilford,35.9361,-80.0101,z9;NC,Guilford,35.9361,-80.0101,z9
-Hillsdale Hamlet|NY,Columbia,42.1831,-73.5223,z9;NY,Columbia,42.1831,-73.5223,z9;NY,Columbia,42.1831,-73.5223,z9
-Hicksford-Emporia|VA,Emporia (city),36.6861,-77.5428,z9;VA,Emporia (city),36.6861,-77.5428,z9;VA,Emporia (city),36.6861,-77.5428,z9
-Highland Park Plaza|VA,Henrico,37.5750,-77.4157,z9;VA,Henrico,37.5750,-77.4157,z9;VA,Henrico,37.5750,-77.4157,z9
+HIU|CA,Orange,33.8762,-117.8857,y11,Hope International University
+Hillsborough Community College|FL,Hillsborough,27.9349,-82.4563,y15
+Highland Community College|IL,Stephenson,42.2833,-89.6734,y11;KS,Doniphan,39.8600,-95.2715,y11
+HILLTOPPERS|KY,Warren,36.9850,-86.4568,y14,Western Kentucky University
+Hillsdale College|MI,Hillsdale,41.9337,-84.6332,y11
+Hinds Community College|MS,Hinds,32.2561,-90.4161,y13
+Highlands College of Montana Tech|MT,Silver Bow,45.9381,-112.5094,y8
+Hilbert College|NY,Erie,42.7546,-78.8203,y8
+High Point University|NC,Guilford,35.9720,-79.9947,y13
+Hiedelberg College|OH,Seneca,41.1148,-83.1684,y11,Heidelberg University
+Hiedelburg College|OH,Seneca,41.1148,-83.1684,y11,Heidelberg University
+Hiedelberg University|OH,Seneca,41.1148,-83.1684,y11,Heidelberg University
+Hiram College|OH,Portage,41.3107,-81.1440,y11
+Hill College|TX,Hill,32.0109,-97.0883,y11
+Highline College|WA,King,47.3882,-122.3031,y13
+High Tech High Graduate School of Education|CA,San Diego,32.7320,-117.2177,y8
+High Top Colony|NC,Buncombe,35.5921,-82.3325,z9
+Hickory Southwest Downtown|NC,Catawba,35.7314,-81.3408,z9
+High Point Schools|NC,Guilford,35.9571,-80.0196,z9
+Highland Cotton Mill Village|NC,Guilford,35.9357,-80.0101,z9
+High Hampton Inn|NC,Jackson,35.0988,-83.0819,z9
+Hill-Grainger|NC,Lenoir,35.2711,-77.5792,z9
+Highlands North|NC,Macon,35.0581,-83.1949,z9
+Hi-Mount|NC,Wake,35.8100,-78.6286,z9
+Highland Cotton Mills Village|NC,Guilford,35.9361,-80.0101,z9
+Hillsdale Hamlet|NY,Columbia,42.1831,-73.5223,z9
+Hicksford-Emporia|VA,Emporia (city),36.6861,-77.5428,z9
+Highland Park Plaza|VA,Henrico,37.5750,-77.4157,z9

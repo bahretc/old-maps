@@ -11,6 +11,6 @@ Afton Center|IL,DeKalb,41.8492,-88.7737,0
 Afton Hills|VA,Danville (city),36.6412,-79.3970,0
 Afton Junction|IA,Union,41.0167,-94.1236,x
 Afton Oaks|LA,East Baton Rouge,30.4213,-91.0393,0
-AFI Conservatory|CA,Los Angeles,34.1077,-118.3100,y8,American Film Institute Conservatory;CA,Los Angeles,34.1077,-118.3100,y8,American Film Institute Conservatory;CA,Los Angeles,34.1077,-118.3100,y8,American Film Institute Conservatory;CA,Los Angeles,34.1077,-118.3100,y8,American Film Institute Conservatory
-AFIT|OH,Greene,39.7822,-84.0826,y11,Air Force Institute of Technology-Graduate School of Engineering & Management;OH,Greene,39.7822,-84.0826,y11,Air Force Institute of Technology-Graduate School of Engineering & Management;OH,Greene,39.7822,-84.0826,y11,Air Force Institute of Technology-Graduate School of Engineering & Management;OH,Greene,39.7822,-84.0826,y11,Air Force Institute of Technology-Graduate School of Engineering & Management
-African Burial Ground & The Commons|NY,New York,40.7133,-74.0056,z9;NY,New York,40.7133,-74.0056,z9;NY,New York,40.7133,-74.0056,z9;NY,New York,40.7133,-74.0056,z9
+AFI Conservatory|CA,Los Angeles,34.1077,-118.3100,y8,American Film Institute Conservatory
+AFIT|OH,Greene,39.7822,-84.0826,y11,Air Force Institute of Technology-Graduate School of Engineering & Management
+African Burial Ground & The Commons|NY,New York,40.7133,-74.0056,z9

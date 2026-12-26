@@ -1,4 +1,4 @@
-SUNY Oswego|NY,Oswego,43.4563,-76.5419,8;NY,Oswego,43.4543,-76.5408,y13,State University of New York at Oswego;NY,Oswego,43.4543,-76.5408,y13,State University of New York at Oswego;NY,Oswego,43.4543,-76.5408,y13,State University of New York at Oswego;NY,Oswego,43.4543,-76.5408,y13,State University of New York at Oswego
+SUNY Oswego|NY,Oswego,43.4563,-76.5419,8;NY,Oswego,43.4543,-76.5408,y13,State University of New York at Oswego
 Suamico|WI,Brown,44.6319,-88.0393,14
 Suarez|FL,Hillsborough,27.9727,-82.4748,0
 Sub Rosa|AR,Franklin,35.3918,-93.9466,x
@@ -71,7 +71,7 @@ Suffield|CT,Capitol,41.9818,-72.6506,0;OH,Portage,41.0231,-81.3473,11
 Suffield Corner|MA,Hampden,42.0626,-72.6315,0
 Suffield Depot|CT,Capitol,41.9812,-72.6498,10
 Suffield Station|OH,Portage,41.0217,-81.3729,0
-Suffolk|MS,Franklin,31.4613,-90.9662,0;MT,Fergus,47.4669,-109.3557,0;VA,Suffolk (city),36.7282,-76.5836,17;VA,Suffolk (city),36.7304,-76.5809,z9;VA,Suffolk (city),36.7304,-76.5809,z9;VA,Suffolk (city),36.7304,-76.5809,z9
+Suffolk|MS,Franklin,31.4613,-90.9662,0;MT,Fergus,47.4669,-109.3557,0;VA,Suffolk (city),36.7282,-76.5836,17;VA,Suffolk (city),36.7304,-76.5809,z9
 Suffolk County|MA,,42.349,-70.986,c;NY,,40.940,-72.685,c
 Suffolk Downs|GA,Fulton,33.5990,-84.5924,0
 Suffolk Downs Station|MA,Suffolk,42.3898,-70.9978,0
@@ -92,7 +92,7 @@ Sugar Creek Ranch|IL,Johnson,37.5723,-88.9273,0
 Sugar Creek Villas|SC,Greenville,34.8890,-82.2762,0
 Sugar Forks|TN,Jefferson,36.0243,-83.4038,0
 Sugar Grove|AR,Logan,35.0820,-93.8013,0;IL,Kane,41.7614,-88.4437,13;IL,Mercer,41.2350,-90.7318,0;IL,Schuyler,40.0295,-90.5718,0;IN,Harrison,38.1178,-85.9111,0;KY,Butler,37.0900,-86.6650,0;KY,Cumberland,36.8598,-85.4165,x;KY,Lincoln,37.4581,-84.5663,0;KY,Logan,36.9012,-86.7456,x;MI,Mason,44.0050,-86.2795,0;NC,Watauga,36.2579,-81.7882,0;OH,Fairfield,39.6265,-82.5485,9;OH,Jefferson,40.5078,-80.6570,0;OH,Miami,40.0795,-84.3524,0;OH,Scioto,38.7120,-83.0610,0;PA,Warren,41.9826,-79.3387,9;TN,Bradley,35.0731,-84.8147,0;TN,Roane,35.9140,-84.4652,0;TN,Sumner,36.6270,-86.2675,0;VA,Montgomery,37.1018,-80.3287,0;VA,Smyth,36.7757,-81.4123,11;WI,Vernon,43.4258,-90.6837,0;WV,Pendleton,38.5112,-79.3217,0
-Sugar Hill|GA,Bartow,34.3109,-84.6860,x;GA,Dooly,32.2890,-83.6538,0;GA,Fannin,34.7701,-84.1732,0;GA,Gwinnett,34.1065,-84.0335,15;GA,Hall,34.2265,-83.7363,0;KY,Pulaski,37.1270,-84.5544,0;ME,Aroostook,46.4359,-67.8022,0;MS,Montgomery,33.5493,-89.5867,0;NC,McDowell,35.5846,-82.0423,0;NC,Scotland,34.7577,-79.4589,0;NH,Grafton,44.2145,-71.8009,0;NH,Grafton,44.2153,-71.7995,0;NY,New York,40.8275,-73.9433,0;PA,Jefferson,41.2431,-78.8778,0;PA,Washington,40.1523,-80.3101,0;SC,Berkeley,33.2079,-80.0456,0;SC,Dorchester,33.2127,-80.6609,0;SC,Oconee,34.7682,-82.9443,0;TN,Hardeman,35.2268,-89.0401,0;TN,Perry,35.5517,-87.8206,0;VA,Campbell,37.0751,-78.9167,0;NY,New York,40.8272,-73.9429,z9;NY,New York,40.8272,-73.9429,z9;NY,New York,40.8272,-73.9429,z9
+Sugar Hill|GA,Bartow,34.3109,-84.6860,x;GA,Dooly,32.2890,-83.6538,0;GA,Fannin,34.7701,-84.1732,0;GA,Gwinnett,34.1065,-84.0335,15;GA,Hall,34.2265,-83.7363,0;KY,Pulaski,37.1270,-84.5544,0;ME,Aroostook,46.4359,-67.8022,0;MS,Montgomery,33.5493,-89.5867,0;NC,McDowell,35.5846,-82.0423,0;NC,Scotland,34.7577,-79.4589,0;NH,Grafton,44.2145,-71.8009,0;NH,Grafton,44.2153,-71.7995,0;NY,New York,40.8275,-73.9433,0;PA,Jefferson,41.2431,-78.8778,0;PA,Washington,40.1523,-80.3101,0;SC,Berkeley,33.2079,-80.0456,0;SC,Dorchester,33.2127,-80.6609,0;SC,Oconee,34.7682,-82.9443,0;TN,Hardeman,35.2268,-89.0401,0;TN,Perry,35.5517,-87.8206,0;VA,Campbell,37.0751,-78.9167,0;NY,New York,40.8272,-73.9429,z9
 Sugar Hill Farms|PA,Montgomery,40.1914,-75.4747,0
 Sugar Hills|IN,Hancock,39.8612,-85.8228,0
 Sugar Hollow|TN,Carter,36.1682,-82.0776,0;VT,Rutland,43.7620,-73.0229,0
@@ -102,7 +102,7 @@ Sugar Island|IL,Kankakee,41.0064,-87.8236,0;WI,Dodge,43.2258,-88.5798,0
 Sugar Junction|CO,Rio Grande,37.5678,-106.1125,0;FL,Hendry,26.7365,-80.9206,0
 Sugar Lake|MO,Buchanan,39.5472,-95.0544,0;MO,Platte,39.5125,-95.0180,0
 Sugar Land|TX,Fort Bend,29.6197,-95.6349,17
-Sugar Loaf|ID,Jerome,42.6813,-114.3778,0;MI,Marquette,46.5891,-87.4451,0;NY,Orange,41.3209,-74.2854,0;NY,Orange,41.3188,-74.2861,z9;NY,Orange,41.3188,-74.2861,z9;NY,Orange,41.3188,-74.2861,z9
+Sugar Loaf|ID,Jerome,42.6813,-114.3778,0;MI,Marquette,46.5891,-87.4451,0;NY,Orange,41.3209,-74.2854,0;NY,Orange,41.3188,-74.2861,z9
 Sugar Loaf Chase|DE,New Castle,39.4829,-75.6433,0
 Sugar Loaf Estates|VA,Roanoke,37.2404,-80.0328,0
 Sugar Loaf Farms|VA,Roanoke,37.2360,-80.0278,0
@@ -222,7 +222,7 @@ Sumei Circle|SC,Kershaw,34.1257,-80.7551,0
 Sumer Hill|TX,Henderson,32.3368,-95.8208,0
 Sumerall|LA,Iberia,30.0133,-91.8462,0
 Sumerco|WV,Lincoln,38.2312,-81.9115,0
-Sumerduck|VA,Fauquier,38.4601,-77.7280,0;VA,Fauquier,38.4599,-77.7262,z9;VA,Fauquier,38.4599,-77.7262,z9;VA,Fauquier,38.4599,-77.7262,z9
+Sumerduck|VA,Fauquier,38.4601,-77.7280,0;VA,Fauquier,38.4599,-77.7262,z9
 Sumerson|PA,Elk,41.3265,-78.3322,0
 Sumiton|AL,Walker,33.7557,-87.0500,11
 Summer|NC,Cumberland,35.1007,-78.9970,0
@@ -259,7 +259,7 @@ Summer Wood|UT,Davis,41.0124,-111.9049,0
 Summerdale|AL,Baldwin,30.4877,-87.6997,11;IL,Cook,41.9775,-87.6709,0;NY,Chautauqua,42.2139,-79.5703,0;PA,Cumberland,40.3090,-76.9275,0;PA,Philadelphia,40.0326,-75.0891,0
 Summerdean|VA,Augusta,38.0751,-79.2561,0;VA,Roanoke,37.3465,-79.9442,0
 Summerdean Gardens|VA,Roanoke,37.3418,-79.9350,0
-Summerfield|AL,Dallas,32.5207,-87.0417,0;AL,Tuscaloosa,33.2076,-87.4631,0;FL,Marion,29.0086,-82.0348,0;IL,St. Clair,38.5973,-89.7518,8;IL,Will,41.5581,-88.2125,0;KS,Marshall,39.9972,-96.3503,7;LA,Ascension,30.3238,-90.8409,0;LA,Claiborne,32.9126,-92.8293,0;LA,Grant,31.5799,-92.7215,0;MD,Anne Arundel,39.1321,-76.5144,0;MD,Baltimore,39.4354,-76.5200,x;MD,Prince George's,38.9045,-76.8683,11;MO,Maries,38.2837,-91.8049,0;NC,Edgecombe,35.9082,-77.5694,0;NC,Guilford,36.2087,-79.9048,13;NC,Pitt,35.5682,-77.4027,0;NJ,Warren,40.7876,-75.0430,0;OH,Delaware,40.1770,-82.9967,0;OH,Noble,39.7967,-81.3359,8;OK,Le Flore,34.8987,-94.8661,0;TN,Grundy,35.2537,-85.7991,0;TX,Castro,34.7381,-102.5072,7;TX,Fort Bend,29.6387,-95.6764,0;TX,Upshur,32.7201,-95.0261,0;UT,Davis,41.0769,-111.9699,0;UT,Salt Lake,40.6283,-111.8752,0;VA,Augusta,38.0946,-78.9736,0;NC,Guilford,36.2081,-79.9061,z9;NC,Guilford,36.2081,-79.9061,z9;NC,Guilford,36.2081,-79.9061,z9;NC,Guilford,36.2081,-79.9061,z9
+Summerfield|AL,Dallas,32.5207,-87.0417,0;AL,Tuscaloosa,33.2076,-87.4631,0;FL,Marion,29.0086,-82.0348,0;IL,St. Clair,38.5973,-89.7518,8;IL,Will,41.5581,-88.2125,0;KS,Marshall,39.9972,-96.3503,7;LA,Ascension,30.3238,-90.8409,0;LA,Claiborne,32.9126,-92.8293,0;LA,Grant,31.5799,-92.7215,0;MD,Anne Arundel,39.1321,-76.5144,0;MD,Baltimore,39.4354,-76.5200,x;MD,Prince George's,38.9045,-76.8683,11;MO,Maries,38.2837,-91.8049,0;NC,Edgecombe,35.9082,-77.5694,0;NC,Guilford,36.2087,-79.9048,13;NC,Pitt,35.5682,-77.4027,0;NJ,Warren,40.7876,-75.0430,0;OH,Delaware,40.1770,-82.9967,0;OH,Noble,39.7967,-81.3359,8;OK,Le Flore,34.8987,-94.8661,0;TN,Grundy,35.2537,-85.7991,0;TX,Castro,34.7381,-102.5072,7;TX,Fort Bend,29.6387,-95.6764,0;TX,Upshur,32.7201,-95.0261,0;UT,Davis,41.0769,-111.9699,0;UT,Salt Lake,40.6283,-111.8752,0;VA,Augusta,38.0946,-78.9736,0;NC,Guilford,36.2081,-79.9061,z9
 Summerfield Crossing|NC,Orange,35.9438,-79.0228,0
 Summerfield Crossings|FL,Hillsborough,27.7949,-82.3313,0
 Summerfield Farms|MD,Baltimore,39.4318,-76.5286,0
@@ -559,7 +559,7 @@ Sunnyside Acres|DE,Kent,39.2882,-75.5984,0;SC,Anderson,34.5859,-82.6707,0
 Sunnyside Division|VA,Stafford,38.3322,-77.4774,0
 Sunnyside Estates|CA,Riverside,33.7011,-116.2483,0;TN,Williamson,36.0223,-86.8764,0
 Sunnyside Farms|PA,Montgomery,40.1471,-75.4045,0
-Sunnyside Gardens|NY,Queens,40.7478,-73.9183,0;TX,Harris,29.6570,-95.3525,0;NY,Queens,40.7479,-73.9166,z9;NY,Queens,40.7469,-73.9141,z9;NY,Queens,40.7469,-73.9141,z9;NY,Queens,40.7469,-73.9141,z9
+Sunnyside Gardens|NY,Queens,40.7478,-73.9183,0;TX,Harris,29.6570,-95.3525,0;NY,Queens,40.7479,-73.9166,z9;NY,Queens,40.7469,-73.9141,z9
 Sunnyside Junction|UT,Carbon,39.5255,-110.5729,0
 Sunnyside Village|DE,Kent,39.2771,-75.6065,0
 Sunnyside-Tahoe City|CA,Placer,39.1483,-120.1709,11
@@ -644,7 +644,7 @@ Sunset Heights|FL,Hillsborough,28.0156,-82.1591,0;GA,Hall,34.3418,-83.8182,0;MD,
 Sunset Hill|GA,Douglas,33.7509,-84.7041,0;MD,Carroll,39.4515,-76.9925,0;WA,King,47.6757,-122.3985,0
 Sunset Hill Downs|NY,Saratoga,43.2639,-73.5983,0
 Sunset Hill Garden|NJ,Somerset,40.4368,-74.5871,0
-Sunset Hills|AZ,Maricopa,33.6278,-112.0357,0;CA,San Bernardino,34.4956,-117.2223,0;GA,Clayton,33.5698,-84.2685,0;GA,Paulding,33.9137,-84.8080,0;IL,Will,41.5158,-88.1956,0;MO,St. Louis,38.5389,-90.4073,13;NC,Guilford,36.0740,-79.8228,0;NC,Mecklenburg,35.3063,-80.8745,0;NC,Rockingham,36.4974,-79.8114,0;TN,Hamblen,36.1993,-83.3454,0;TN,Sullivan,36.5112,-82.5146,0;UT,Davis,40.9797,-111.8797,0;UT,Salt Lake,40.6763,-112.0266,0;VA,Fairfax,38.9548,-77.3497,0;VA,Roanoke (city),37.2535,-80.0317,0;NC,Guilford,36.0742,-79.8225,z9;NC,Guilford,36.0742,-79.8225,z9;NC,Guilford,36.0742,-79.8225,z9;NC,Guilford,36.0742,-79.8225,z9
+Sunset Hills|AZ,Maricopa,33.6278,-112.0357,0;CA,San Bernardino,34.4956,-117.2223,0;GA,Clayton,33.5698,-84.2685,0;GA,Paulding,33.9137,-84.8080,0;IL,Will,41.5158,-88.1956,0;MO,St. Louis,38.5389,-90.4073,13;NC,Guilford,36.0740,-79.8228,0;NC,Mecklenburg,35.3063,-80.8745,0;NC,Rockingham,36.4974,-79.8114,0;TN,Hamblen,36.1993,-83.3454,0;TN,Sullivan,36.5112,-82.5146,0;UT,Davis,40.9797,-111.8797,0;UT,Salt Lake,40.6763,-112.0266,0;VA,Fairfax,38.9548,-77.3497,0;VA,Roanoke (city),37.2535,-80.0317,0;NC,Guilford,36.0742,-79.8225,z9
 Sunset Hollow|UT,Davis,40.8541,-111.8610,0
 Sunset Homes|SC,Sumter,33.9010,-80.3837,0
 Sunset Knoll|MD,Baltimore,39.4118,-76.6583,0;MD,Cecil,39.6501,-76.0280,0
@@ -658,7 +658,7 @@ Sunset Mill Village|AL,Dallas,32.4043,-87.0511,0
 Sunset Mountain|AL,Jefferson,33.5584,-86.9069,0
 Sunset North|AZ,Maricopa,33.6231,-112.0868,0
 Sunset Palisades|CA,San Luis Obispo,35.1733,-120.6996,0
-Sunset Park|FL,Hillsborough,27.9195,-82.5243,0;GA,Chatham,32.0349,-81.0659,0;KS,Riley,39.1758,-96.5961,0;KS,Sedgwick,37.5772,-97.3392,0;ME,Cumberland,43.6173,-70.3128,0;NC,New Hanover,34.2024,-77.9472,0;NC,New Hanover,34.2020,-77.9464,z9;NC,New Hanover,34.2020,-77.9464,z9;NY,Kings,40.6439,-74.0074,z9;NC,New Hanover,34.2020,-77.9464,z9;NY,Kings,40.6439,-74.0074,z9;NC,New Hanover,34.2020,-77.9464,z9;NY,Kings,40.6439,-74.0074,z9
+Sunset Park|FL,Hillsborough,27.9195,-82.5243,0;GA,Chatham,32.0349,-81.0659,0;KS,Riley,39.1758,-96.5961,0;KS,Sedgwick,37.5772,-97.3392,0;ME,Cumberland,43.6173,-70.3128,0;NC,New Hanover,34.2024,-77.9472,0;NC,New Hanover,34.2020,-77.9464,z9;NY,Kings,40.6439,-74.0074,z9
 Sunset Park Estates|AL,Montgomery,32.4079,-86.2872,0
 Sunset Park Isles|FL,Hillsborough,27.9229,-82.5290,0
 Sunset Parkway|IN,Jackson,38.9634,-85.9058,0
@@ -856,70 +856,70 @@ Suwannee Springs|FL,Suwannee,30.3941,-82.9374,0
 Suwannee Valley|FL,Columbia,30.2991,-82.7082,0
 Suydam|FL,Hillsborough,28.1592,-82.4382,0
 Suzie Trace|FL,Hillsborough,28.1370,-82.4256,0
-SUNO|LA,Orleans,30.0262,-90.0449,y11,Southern University at New Orleans;LA,Orleans,30.0262,-90.0449,y11,Southern University at New Orleans;LA,Orleans,30.0262,-90.0449,y11,Southern University at New Orleans;LA,Orleans,30.0262,-90.0449,y11,Southern University at New Orleans
-SUSLA|LA,Caddo,32.5456,-93.8346,y11,Southern University at Shreveport;LA,Caddo,32.5456,-93.8346,y11,Southern University at Shreveport;LA,Caddo,32.5456,-93.8346,y11,Southern University at Shreveport;LA,Caddo,32.5456,-93.8346,y11,Southern University at Shreveport
-Sullivan Technical College|LA,St. Tammany,30.3791,-89.8992,y13,Northshore Technical Community College;LA,St. Tammany,30.3791,-89.8992,y13,Northshore Technical Community College;LA,St. Tammany,30.3791,-89.8992,y13,Northshore Technical Community College;LA,St. Tammany,30.3791,-89.8992,y13,Northshore Technical Community College
-SU|MD,Wicomico,38.3465,-75.6048,y13,Salisbury University;PA,Cumberland,40.0579,-77.5223,y13,Shippensburg University of Pennsylvania;TX,Williamson,30.6343,-97.6657,y11,Southwestern University;VA,Frederick,39.1674,-78.1574,y11,Shenandoah University;MD,Wicomico,38.3465,-75.6048,y13,Salisbury University;PA,Cumberland,40.0579,-77.5223,y13,Shippensburg University of Pennsylvania;TX,Williamson,30.6343,-97.6657,y11,Southwestern University;VA,Frederick,39.1674,-78.1574,y11,Shenandoah University;MD,Wicomico,38.3465,-75.6048,y13,Salisbury University;PA,Cumberland,40.0579,-77.5223,y13,Shippensburg University of Pennsylvania;TX,Williamson,30.6343,-97.6657,y11,Southwestern University;VA,Frederick,39.1674,-78.1574,y11,Shenandoah University;MD,Wicomico,38.3465,-75.6048,y13,Salisbury University;PA,Cumberland,40.0579,-77.5223,y13,Shippensburg University of Pennsylvania;TX,Williamson,30.6343,-97.6657,y11,Southwestern University;VA,Frederick,39.1674,-78.1574,y11,Shenandoah University
-Suffolk University|MA,Suffolk,42.3579,-71.0609,y13;MA,Suffolk,42.3579,-71.0609,y13;MA,Suffolk,42.3579,-71.0609,y13;MA,Suffolk,42.3579,-71.0609,y13
-Summit Christian College|NE,Scotts Bluff,41.8293,-103.6757,y8;NE,Scotts Bluff,41.8293,-103.6757,y8;NE,Scotts Bluff,41.8293,-103.6757,y8;NE,Scotts Bluff,41.8293,-103.6757,y8
-SUNY Adirondack|NY,Warren,43.3518,-73.6548,y11;NY,Warren,43.3518,-73.6548,y11;NY,Warren,43.3518,-73.6548,y11;NY,Warren,43.3518,-73.6548,y11
-SUNY Broome Community College|NY,Broome,42.1359,-75.9081,y13;NY,Broome,42.1359,-75.9081,y13;NY,Broome,42.1359,-75.9081,y13;NY,Broome,42.1359,-75.9081,y13
-SUNY Corning Community College|NY,Steuben,42.1167,-77.0721,y11;NY,Steuben,42.1167,-77.0721,y11;NY,Steuben,42.1167,-77.0721,y11;NY,Steuben,42.1167,-77.0721,y11
-SUNY Orange|NY,Orange,41.4386,-74.4260,y13,Orange County Community College;NY,Orange,41.4386,-74.4260,y13,Orange County Community College;NY,Orange,41.4386,-74.4260,y13,Orange County Community College;NY,Orange,41.4386,-74.4260,y13,Orange County Community College
-SUNY Schenectady County Community College|NY,Schenectady,42.8144,-73.9500,y11,Schenectady County Community College;NY,Schenectady,42.8144,-73.9500,y11,Schenectady County Community College;NY,Schenectady,42.8144,-73.9500,y11,Schenectady County Community College;NY,Schenectady,42.8144,-73.9500,y11,Schenectady County Community College
-SUNY Schenectady|NY,Schenectady,42.8144,-73.9500,y11,Schenectady County Community College;NY,Schenectady,42.8144,-73.9500,y11,Schenectady County Community College;NY,Schenectady,42.8144,-73.9500,y11,Schenectady County Community College;NY,Schenectady,42.8144,-73.9500,y11,Schenectady County Community College
-Sullivan County Community College|NY,Sullivan,41.7641,-74.6678,y11;NY,Sullivan,41.7641,-74.6678,y11;NY,Sullivan,41.7641,-74.6678,y11;NY,Sullivan,41.7641,-74.6678,y11
-SUNY Sullivan|NY,Sullivan,41.7641,-74.6678,y11,Sullivan County Community College;NY,Sullivan,41.7641,-74.6678,y11,Sullivan County Community College;NY,Sullivan,41.7641,-74.6678,y11,Sullivan County Community College;NY,Sullivan,41.7641,-74.6678,y11,Sullivan County Community College
-SUNY College of Technology at Alfred|NY,Allegany,42.2553,-77.7946,y11;NY,Allegany,42.2553,-77.7946,y11;NY,Allegany,42.2553,-77.7946,y11;NY,Allegany,42.2553,-77.7946,y11
-SUNY College of Technology at Canton|NY,St. Lawrence,44.6041,-75.1829,y11;NY,St. Lawrence,44.6041,-75.1829,y11;NY,St. Lawrence,44.6041,-75.1829,y11;NY,St. Lawrence,44.6041,-75.1829,y11
-SUNY Canton|NY,St. Lawrence,44.6041,-75.1829,y11,SUNY College of Technology at Canton;NY,St. Lawrence,44.6041,-75.1829,y11,SUNY College of Technology at Canton;NY,St. Lawrence,44.6041,-75.1829,y11,SUNY College of Technology at Canton;NY,St. Lawrence,44.6041,-75.1829,y11,SUNY College of Technology at Canton
-SUNY College of Technology at Delhi|NY,Delaware,42.2699,-74.9246,y11;NY,Delaware,42.2699,-74.9246,y11;NY,Delaware,42.2699,-74.9246,y11;NY,Delaware,42.2699,-74.9246,y11
-SUNY Delhi|NY,Delaware,42.2699,-74.9246,y11,SUNY College of Technology at Delhi;NY,Delaware,42.2699,-74.9246,y11,SUNY College of Technology at Delhi;NY,Delaware,42.2699,-74.9246,y11,SUNY College of Technology at Delhi;NY,Delaware,42.2699,-74.9246,y11,SUNY College of Technology at Delhi
-SUNY College of Agriculture and Technology at Cobleskill|NY,Schoharie,42.6725,-74.4983,y11;NY,Schoharie,42.6725,-74.4983,y11;NY,Schoharie,42.6725,-74.4983,y11;NY,Schoharie,42.6725,-74.4983,y11
-SUNY Cobleskill|NY,Schoharie,42.6725,-74.4983,y11,SUNY College of Agriculture and Technology at Cobleskill;NY,Schoharie,42.6725,-74.4983,y11,SUNY College of Agriculture and Technology at Cobleskill;NY,Schoharie,42.6725,-74.4983,y11,SUNY College of Agriculture and Technology at Cobleskill;NY,Schoharie,42.6725,-74.4983,y11,SUNY College of Agriculture and Technology at Cobleskill
-SUNY College of Technology at Farmingdale|NY,Suffolk,40.7542,-73.4283,y14,Farmingdale State College;NY,Suffolk,40.7542,-73.4283,y14,Farmingdale State College;NY,Suffolk,40.7542,-73.4283,y14,Farmingdale State College;NY,Suffolk,40.7542,-73.4283,y14,Farmingdale State College
-SUNY Morrisville|NY,Madison,42.8940,-75.6406,y11;NY,Madison,42.8940,-75.6406,y11;NY,Madison,42.8940,-75.6406,y11;NY,Madison,42.8940,-75.6406,y11
-SUNY at Albany|NY,Albany,42.6855,-73.8247,y14,University at Albany;NY,Albany,42.6855,-73.8247,y14,University at Albany;NY,Albany,42.6855,-73.8247,y14,University at Albany;NY,Albany,42.6855,-73.8247,y14,University at Albany
-SUNY Buffalo|NY,Erie,43.0009,-78.7895,y15,University at Buffalo;NY,Erie,43.0009,-78.7895,y15,University at Buffalo;NY,Erie,43.0009,-78.7895,y15,University at Buffalo;NY,Erie,43.0009,-78.7895,y15,University at Buffalo
-SUNY Stony Brook State University of New York at Stony Brook|NY,Suffolk,40.9148,-73.1205,y15,Stony Brook University;NY,Suffolk,40.9148,-73.1205,y15,Stony Brook University;NY,Suffolk,40.9148,-73.1205,y15,Stony Brook University;NY,Suffolk,40.9148,-73.1205,y15,Stony Brook University
-SUNY College of Environmental Science and Forestry|NY,Onondaga,43.0348,-76.1387,y11;NY,Onondaga,43.0348,-76.1387,y11;NY,Onondaga,43.0348,-76.1387,y11;NY,Onondaga,43.0348,-76.1387,y11
-SUNY Polytechnic Institute|NY,Oneida,43.1377,-75.2298,y11;NY,Oneida,43.1377,-75.2298,y11;NY,Oneida,43.1377,-75.2298,y11;NY,Oneida,43.1377,-75.2298,y11
-SUNY Poly|NY,Oneida,43.1377,-75.2298,y11,SUNY Polytechnic Institute;NY,Oneida,43.1377,-75.2298,y11,SUNY Polytechnic Institute;NY,Oneida,43.1377,-75.2298,y11,SUNY Polytechnic Institute;NY,Oneida,43.1377,-75.2298,y11,SUNY Polytechnic Institute
-SUNY Brockport|NY,Monroe,43.2119,-77.9472,y13;NY,Monroe,43.2119,-77.9472,y13;NY,Monroe,43.2119,-77.9472,y13;NY,Monroe,43.2119,-77.9472,y13
-SUNY Buffalo State University|NY,Erie,42.9338,-78.8821,y13;NY,Erie,42.9338,-78.8821,y13;NY,Erie,42.9338,-78.8821,y13;NY,Erie,42.9338,-78.8821,y13
-SUNY Cortland|NY,Cortland,42.5980,-76.1887,y13,State University of New York at Cortland;NY,Cortland,42.5980,-76.1887,y13,State University of New York at Cortland;NY,Cortland,42.5980,-76.1887,y13,State University of New York at Cortland;NY,Cortland,42.5980,-76.1887,y13,State University of New York at Cortland
-SUNY at Fredonia|NY,Chautauqua,42.4522,-79.3374,y11;NY,Chautauqua,42.4522,-79.3374,y11;NY,Chautauqua,42.4522,-79.3374,y11;NY,Chautauqua,42.4522,-79.3374,y11
-SUNY College at Geneseo|NY,Livingston,42.7966,-77.8219,y11;NY,Livingston,42.7966,-77.8219,y11;NY,Livingston,42.7966,-77.8219,y11;NY,Livingston,42.7966,-77.8219,y11
-SUNY Geneseo|NY,Livingston,42.7966,-77.8219,y11,SUNY College at Geneseo;NY,Livingston,42.7966,-77.8219,y11,SUNY College at Geneseo;NY,Livingston,42.7966,-77.8219,y11,SUNY College at Geneseo;NY,Livingston,42.7966,-77.8219,y11,SUNY College at Geneseo
-SUNY Oneonta|NY,Otsego,42.4689,-75.0636,y13;NY,Otsego,42.4689,-75.0636,y13;NY,Otsego,42.4689,-75.0636,y13;NY,Otsego,42.4689,-75.0636,y13
-SUNY College at Potsdam|NY,St. Lawrence,44.6621,-74.9738,y11;NY,St. Lawrence,44.6621,-74.9738,y11;NY,St. Lawrence,44.6621,-74.9738,y11;NY,St. Lawrence,44.6621,-74.9738,y11
-SUNY-Potsdam|NY,St. Lawrence,44.6621,-74.9738,y11,SUNY College at Potsdam;NY,St. Lawrence,44.6621,-74.9738,y11,SUNY College at Potsdam;NY,St. Lawrence,44.6621,-74.9738,y11,SUNY College at Potsdam;NY,St. Lawrence,44.6621,-74.9738,y11,SUNY College at Potsdam
-SUNY at Purchase College|NY,Westchester,41.0472,-73.7020,y11;NY,Westchester,41.0472,-73.7020,y11;NY,Westchester,41.0472,-73.7020,y11;NY,Westchester,41.0472,-73.7020,y11
-SUNY College of Optometry|NY,New York,40.7545,-73.9822,y8;NY,New York,40.7545,-73.9822,y8;NY,New York,40.7545,-73.9822,y8;NY,New York,40.7545,-73.9822,y8
-SUNY Optometry|NY,New York,40.7545,-73.9822,y8,SUNY College of Optometry;NY,New York,40.7545,-73.9822,y8,SUNY College of Optometry;NY,New York,40.7545,-73.9822,y8,SUNY College of Optometry;NY,New York,40.7545,-73.9822,y8,SUNY College of Optometry
-SUNY State College of Optometry|NY,New York,40.7545,-73.9822,y8,SUNY College of Optometry;NY,New York,40.7545,-73.9822,y8,SUNY College of Optometry;NY,New York,40.7545,-73.9822,y8,SUNY College of Optometry;NY,New York,40.7545,-73.9822,y8,SUNY College of Optometry
-SUNY Old Westbury|NY,Nassau,40.7990,-73.5719,y11;NY,Nassau,40.7990,-73.5719,y11;NY,Nassau,40.7990,-73.5719,y11;NY,Nassau,40.7990,-73.5719,y11
-SUNY Plattsburgh|NY,Clinton,44.6929,-73.4665,y11,State University of New York at Plattsburgh;NY,Clinton,44.6929,-73.4665,y11,State University of New York at Plattsburgh;NY,Clinton,44.6929,-73.4665,y11,State University of New York at Plattsburgh;NY,Clinton,44.6929,-73.4665,y11,State University of New York at Plattsburgh
-SUNY Downstate Health Sciences University|NY,Kings,40.6539,-73.9455,y11;NY,Kings,40.6539,-73.9455,y11;NY,Kings,40.6539,-73.9455,y11;NY,Kings,40.6539,-73.9455,y11
-SUNY Maritime College|NY,Bronx,40.8072,-73.7953,y11;NY,Bronx,40.8072,-73.7953,y11;NY,Bronx,40.8072,-73.7953,y11;NY,Bronx,40.8072,-73.7953,y11
-SUNY Upstate Medical University|NY,Onondaga,43.0418,-76.1400,y11,Upstate Medical University;NY,Onondaga,43.0418,-76.1400,y11,Upstate Medical University;NY,Onondaga,43.0418,-76.1400,y11,Upstate Medical University;NY,Onondaga,43.0418,-76.1400,y11,Upstate Medical University
-SUNY Upstate|NY,Onondaga,43.0418,-76.1400,y11,Upstate Medical University;NY,Onondaga,43.0418,-76.1400,y11,Upstate Medical University;NY,Onondaga,43.0418,-76.1400,y11,Upstate Medical University;NY,Onondaga,43.0418,-76.1400,y11,Upstate Medical University
-SUNY Ulster|NY,Ulster,41.8512,-74.1287,y11,Ulster County Community College;NY,Ulster,41.8512,-74.1287,y11,Ulster County Community College;NY,Ulster,41.8512,-74.1287,y11,Ulster County Community College;NY,Ulster,41.8512,-74.1287,y11,Ulster County Community College
-SUNY Westchester Community College|NY,Westchester,41.0685,-73.7897,y13;NY,Westchester,41.0685,-73.7897,y13;NY,Westchester,41.0685,-73.7897,y13;NY,Westchester,41.0685,-73.7897,y13
-Surry Community College|NC,Surry,36.3843,-80.7168,y11;NC,Surry,36.3843,-80.7168,y11;NC,Surry,36.3843,-80.7168,y11;NC,Surry,36.3843,-80.7168,y11
-Susquehanna University|PA,Snyder,40.7975,-76.8753,y11;PA,Snyder,40.7975,-76.8753,y11;PA,Snyder,40.7975,-76.8753,y11;PA,Snyder,40.7975,-76.8753,y11
-Susquahanna|PA,Snyder,40.7975,-76.8753,y11,Susquehanna University;PA,Snyder,40.7975,-76.8753,y11,Susquehanna University;PA,Snyder,40.7975,-76.8753,y11,Susquehanna University;PA,Snyder,40.7975,-76.8753,y11,Susquehanna University
-Susquehana|PA,Snyder,40.7975,-76.8753,y11,Susquehanna University;PA,Snyder,40.7975,-76.8753,y11,Susquehanna University;PA,Snyder,40.7975,-76.8753,y11,Susquehanna University;PA,Snyder,40.7975,-76.8753,y11,Susquehanna University
-Sumter Tech|SC,Sumter,33.9333,-80.3710,y11,Central Carolina Technical College;SC,Sumter,33.9333,-80.3710,y11,Central Carolina Technical College;SC,Sumter,33.9333,-80.3710,y11,Central Carolina Technical College;SC,Sumter,33.9333,-80.3710,y11,Central Carolina Technical College
-Sul Ross State University|TX,Brewster,30.3631,-103.6515,y11;TX,Brewster,30.3631,-103.6515,y11;TX,Brewster,30.3631,-103.6515,y11;TX,Brewster,30.3631,-103.6515,y11
-Sul Ross|TX,Brewster,30.3631,-103.6515,y11,Sul Ross State University;TX,Brewster,30.3631,-103.6515,y11,Sul Ross State University;TX,Brewster,30.3631,-103.6515,y11,Sul Ross State University;TX,Brewster,30.3631,-103.6515,y11,Sul Ross State University
-Sussex County Community College|NJ,Sussex,41.0676,-74.7581,y11;NJ,Sussex,41.0676,-74.7581,y11;NJ,Sussex,41.0676,-74.7581,y11;NJ,Sussex,41.0676,-74.7581,y11
-Suffolk County Community College|NY,Suffolk,40.8490,-73.0562,y14;NY,Suffolk,40.8490,-73.0562,y14;NY,Suffolk,40.8490,-73.0562,y14;NY,Suffolk,40.8490,-73.0562,y14
-SUA|CA,Orange,33.5545,-117.7353,y8,Soka University of America;CA,Orange,33.5545,-117.7353,y8,Soka University of America;CA,Orange,33.5545,-117.7353,y8,Soka University of America;CA,Orange,33.5545,-117.7353,y8,Soka University of America
-SUM Bible College and Theological Seminary|CA,Sacramento,38.6208,-121.0548,y8;CA,Sacramento,38.6208,-121.0548,y8;CA,Sacramento,38.6208,-121.0548,y8;CA,Sacramento,38.6208,-121.0548,y8
-Sunset Avenue Public Works|NC,Nash,35.9511,-77.8197,z9;NC,Nash,35.9511,-77.8197,z9;NC,Nash,35.9511,-77.8197,z9;NC,Nash,35.9511,-77.8197,z9
-Sullivan-Thompson|NY,New York,40.7259,-74.0025,z9;NY,New York,40.7259,-74.0025,z9;NY,New York,40.7259,-74.0025,z9;NY,New York,40.7259,-74.0025,z9
-Sunset Park North|NY,Kings,40.6469,-74.0047,z9;NY,Kings,40.6469,-74.0047,z9;NY,Kings,40.6469,-74.0047,z9;NY,Kings,40.6469,-74.0047,z9
-Sunset Park South|NY,Kings,40.6421,-74.0152,z9;NY,Kings,40.6421,-74.0152,z9;NY,Kings,40.6421,-74.0152,z9;NY,Kings,40.6421,-74.0152,z9
-Sunray Agricultural|VA,Chesapeake (city),36.7743,-76.4184,z9;VA,Chesapeake (city),36.7743,-76.4184,z9;VA,Chesapeake (city),36.7743,-76.4184,z9
-Sussex County Courthouse|VA,Sussex,36.9156,-77.2793,z9;VA,Sussex,36.9156,-77.2793,z9;VA,Sussex,36.9156,-77.2793,z9
+SUNO|LA,Orleans,30.0262,-90.0449,y11,Southern University at New Orleans
+SUSLA|LA,Caddo,32.5456,-93.8346,y11,Southern University at Shreveport
+Sullivan Technical College|LA,St. Tammany,30.3791,-89.8992,y13,Northshore Technical Community College
+SU|MD,Wicomico,38.3465,-75.6048,y13,Salisbury University;PA,Cumberland,40.0579,-77.5223,y13,Shippensburg University of Pennsylvania;TX,Williamson,30.6343,-97.6657,y11,Southwestern University;VA,Frederick,39.1674,-78.1574,y11,Shenandoah University
+Suffolk University|MA,Suffolk,42.3579,-71.0609,y13
+Summit Christian College|NE,Scotts Bluff,41.8293,-103.6757,y8
+SUNY Adirondack|NY,Warren,43.3518,-73.6548,y11
+SUNY Broome Community College|NY,Broome,42.1359,-75.9081,y13
+SUNY Corning Community College|NY,Steuben,42.1167,-77.0721,y11
+SUNY Orange|NY,Orange,41.4386,-74.4260,y13,Orange County Community College
+SUNY Schenectady County Community College|NY,Schenectady,42.8144,-73.9500,y11,Schenectady County Community College
+SUNY Schenectady|NY,Schenectady,42.8144,-73.9500,y11,Schenectady County Community College
+Sullivan County Community College|NY,Sullivan,41.7641,-74.6678,y11
+SUNY Sullivan|NY,Sullivan,41.7641,-74.6678,y11,Sullivan County Community College
+SUNY College of Technology at Alfred|NY,Allegany,42.2553,-77.7946,y11
+SUNY College of Technology at Canton|NY,St. Lawrence,44.6041,-75.1829,y11
+SUNY Canton|NY,St. Lawrence,44.6041,-75.1829,y11,SUNY College of Technology at Canton
+SUNY College of Technology at Delhi|NY,Delaware,42.2699,-74.9246,y11
+SUNY Delhi|NY,Delaware,42.2699,-74.9246,y11,SUNY College of Technology at Delhi
+SUNY College of Agriculture and Technology at Cobleskill|NY,Schoharie,42.6725,-74.4983,y11
+SUNY Cobleskill|NY,Schoharie,42.6725,-74.4983,y11,SUNY College of Agriculture and Technology at Cobleskill
+SUNY College of Technology at Farmingdale|NY,Suffolk,40.7542,-73.4283,y14,Farmingdale State College
+SUNY Morrisville|NY,Madison,42.8940,-75.6406,y11
+SUNY at Albany|NY,Albany,42.6855,-73.8247,y14,University at Albany
+SUNY Buffalo|NY,Erie,43.0009,-78.7895,y15,University at Buffalo
+SUNY Stony Brook State University of New York at Stony Brook|NY,Suffolk,40.9148,-73.1205,y15,Stony Brook University
+SUNY College of Environmental Science and Forestry|NY,Onondaga,43.0348,-76.1387,y11
+SUNY Polytechnic Institute|NY,Oneida,43.1377,-75.2298,y11
+SUNY Poly|NY,Oneida,43.1377,-75.2298,y11,SUNY Polytechnic Institute
+SUNY Brockport|NY,Monroe,43.2119,-77.9472,y13
+SUNY Buffalo State University|NY,Erie,42.9338,-78.8821,y13
+SUNY Cortland|NY,Cortland,42.5980,-76.1887,y13,State University of New York at Cortland
+SUNY at Fredonia|NY,Chautauqua,42.4522,-79.3374,y11
+SUNY College at Geneseo|NY,Livingston,42.7966,-77.8219,y11
+SUNY Geneseo|NY,Livingston,42.7966,-77.8219,y11,SUNY College at Geneseo
+SUNY Oneonta|NY,Otsego,42.4689,-75.0636,y13
+SUNY College at Potsdam|NY,St. Lawrence,44.6621,-74.9738,y11
+SUNY-Potsdam|NY,St. Lawrence,44.6621,-74.9738,y11,SUNY College at Potsdam
+SUNY at Purchase College|NY,Westchester,41.0472,-73.7020,y11
+SUNY College of Optometry|NY,New York,40.7545,-73.9822,y8
+SUNY Optometry|NY,New York,40.7545,-73.9822,y8,SUNY College of Optometry
+SUNY State College of Optometry|NY,New York,40.7545,-73.9822,y8,SUNY College of Optometry
+SUNY Old Westbury|NY,Nassau,40.7990,-73.5719,y11
+SUNY Plattsburgh|NY,Clinton,44.6929,-73.4665,y11,State University of New York at Plattsburgh
+SUNY Downstate Health Sciences University|NY,Kings,40.6539,-73.9455,y11
+SUNY Maritime College|NY,Bronx,40.8072,-73.7953,y11
+SUNY Upstate Medical University|NY,Onondaga,43.0418,-76.1400,y11,Upstate Medical University
+SUNY Upstate|NY,Onondaga,43.0418,-76.1400,y11,Upstate Medical University
+SUNY Ulster|NY,Ulster,41.8512,-74.1287,y11,Ulster County Community College
+SUNY Westchester Community College|NY,Westchester,41.0685,-73.7897,y13
+Surry Community College|NC,Surry,36.3843,-80.7168,y11
+Susquehanna University|PA,Snyder,40.7975,-76.8753,y11
+Susquahanna|PA,Snyder,40.7975,-76.8753,y11,Susquehanna University
+Susquehana|PA,Snyder,40.7975,-76.8753,y11,Susquehanna University
+Sumter Tech|SC,Sumter,33.9333,-80.3710,y11,Central Carolina Technical College
+Sul Ross State University|TX,Brewster,30.3631,-103.6515,y11
+Sul Ross|TX,Brewster,30.3631,-103.6515,y11,Sul Ross State University
+Sussex County Community College|NJ,Sussex,41.0676,-74.7581,y11
+Suffolk County Community College|NY,Suffolk,40.8490,-73.0562,y14
+SUA|CA,Orange,33.5545,-117.7353,y8,Soka University of America
+SUM Bible College and Theological Seminary|CA,Sacramento,38.6208,-121.0548,y8
+Sunset Avenue Public Works|NC,Nash,35.9511,-77.8197,z9
+Sullivan-Thompson|NY,New York,40.7259,-74.0025,z9
+Sunset Park North|NY,Kings,40.6469,-74.0047,z9
+Sunset Park South|NY,Kings,40.6421,-74.0152,z9
+Sunray Agricultural|VA,Chesapeake (city),36.7743,-76.4184,z9
+Sussex County Courthouse|VA,Sussex,36.9156,-77.2793,z9

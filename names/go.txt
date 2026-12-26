@@ -213,7 +213,7 @@ Goldsmith|GA,Jeff Davis,31.7835,-82.6790,x;IN,Tipton,40.2895,-86.1492,7;NY,Frank
 Goldson|GA,Taylor,32.5610,-84.2588,0;OR,Lane,44.1632,-123.3426,0
 Goldstake|WA,Ferry,48.9205,-118.2111,0
 Goldstein|FL,Hillsborough,28.0359,-82.4865,0
-Goldston|NC,Chatham,35.5932,-79.3284,8;NC,Chatham,35.5925,-79.3282,z9;NC,Chatham,35.5925,-79.3282,z9;NC,Chatham,35.5925,-79.3282,z9;NC,Chatham,35.5925,-79.3282,z9
+Goldston|NC,Chatham,35.5932,-79.3284,8;NC,Chatham,35.5925,-79.3282,z9
 Goldstone|CA,San Bernardino,35.2972,-116.9139,0;MT,Hill,48.8997,-110.5325,0
 Goldthwaite|TX,Mills,31.4499,-98.5709,11
 Goldtown|WV,Jackson,38.6118,-81.6529,0
@@ -395,8 +395,8 @@ Goodville|MO,Douglas,37.0314,-92.2952,0;PA,Juniata,40.5926,-77.2003,0;PA,Lancast
 Goodwater|AL,Coosa,33.0657,-86.0533,10;AZ,Navajo,34.9920,-109.9448,0;FL,Hillsborough,27.9838,-82.4481,0;KY,Pulaski,37.0754,-84.3733,0;MS,Clarke,31.9163,-88.8600,0;OK,McCurtain,33.9101,-94.5733,0
 Goodway|AL,Monroe,31.3368,-87.4258,0
 Goodwell|OK,Texas,36.5953,-101.6366,10
-Goodwill|LA,Webster,32.5888,-93.4327,0;LA,West Carroll,32.7790,-91.5618,0;MD,Worcester,38.0707,-75.4916,0;SD,Roberts,45.5669,-97.0701,0;TX,Burleson,30.6416,-96.6272,0;TX,Washington,30.2422,-96.1850,0;WV,Mercer,37.3543,-81.2895,0;VA,Prince William,38.5975,-77.3556,z9;VA,Prince William,38.5975,-77.3556,z9;VA,Prince William,38.5975,-77.3556,z9
-Goodwin|AR,St. Francis,34.9381,-91.0210,12;AZ,Yavapai,34.3559,-112.3799,0;ME,Aroostook,46.8137,-67.8889,0;NE,Dakota,42.4553,-96.6553,0;OH,Monroe,39.6798,-80.9115,0;OH,Paulding,41.0920,-84.4577,x;OK,Ellis,36.1967,-99.9351,0;SD,Deuel,44.8791,-96.8487,7;TX,San Augustine,31.4260,-94.2705,0;WV,Upshur,38.9279,-80.1604,0;CT,Capitol,41.7430,-72.6403,y11,Goodwin University;CT,Capitol,41.7430,-72.6403,y11,Goodwin University;CT,Capitol,41.7430,-72.6403,y11,Goodwin University;CT,Capitol,41.7430,-72.6403,y11,Goodwin University
+Goodwill|LA,Webster,32.5888,-93.4327,0;LA,West Carroll,32.7790,-91.5618,0;MD,Worcester,38.0707,-75.4916,0;SD,Roberts,45.5669,-97.0701,0;TX,Burleson,30.6416,-96.6272,0;TX,Washington,30.2422,-96.1850,0;WV,Mercer,37.3543,-81.2895,0;VA,Prince William,38.5975,-77.3556,z9
+Goodwin|AR,St. Francis,34.9381,-91.0210,12;AZ,Yavapai,34.3559,-112.3799,0;ME,Aroostook,46.8137,-67.8889,0;NE,Dakota,42.4553,-96.6553,0;OH,Monroe,39.6798,-80.9115,0;OH,Paulding,41.0920,-84.4577,x;OK,Ellis,36.1967,-99.9351,0;SD,Deuel,44.8791,-96.8487,7;TX,San Augustine,31.4260,-94.2705,0;WV,Upshur,38.9279,-80.1604,0;CT,Capitol,41.7430,-72.6403,y11,Goodwin University
 Goodwin Corner|ME,Kennebec,44.6198,-69.5764,0;ME,Somerset,44.8190,-69.3078,0
 Goodwin Crossing|GA,DeKalb,33.8576,-84.3405,x
 Goodwin Heights Number 1 Colonia|TX,Hidalgo,26.2592,-98.3864,0
@@ -427,7 +427,7 @@ Goolsby Pointe|FL,Hillsborough,27.8524,-82.3042,0
 Goose Bay|NY,Jefferson,44.3667,-75.8463,0
 Goose City|VT,Windham,42.9612,-72.7915,0
 Goose Corner|NH,Carroll,43.6006,-71.2440,0
-Goose Creek|KY,Jefferson,38.3162,-85.6486,8;NC,Camden,36.2282,-76.0280,0;SC,Berkeley,32.9810,-80.0326,16;VA,Loudoun,39.1140,-77.6939,z9;VA,Loudoun,39.1140,-77.6939,z9;VA,Loudoun,39.1140,-77.6939,z9
+Goose Creek|KY,Jefferson,38.3162,-85.6486,8;NC,Camden,36.2282,-76.0280,0;SC,Berkeley,32.9810,-80.0326,16;VA,Loudoun,39.1140,-77.6939,z9
 Goose Creek Heights|SC,Berkeley,32.9830,-80.0362,0
 Goose Creek Lake|MO,Ste. Genevieve,37.9800,-90.3527,11
 Goose Creek Village|VA,Loudoun,39.0444,-77.5230,8
@@ -467,7 +467,7 @@ Gorda|CA,Monterey,35.9325,-121.4688,0
 Gorder|UT,Weber,40.1666,-111.9174,0
 Gordo|AL,Pickens,33.3201,-87.9028,11
 Gordola|CA,Santa Cruz,36.9752,-122.1344,0
-Gordon|AL,Houston,31.1413,-85.0966,8;CA,Fresno,36.8961,-119.7299,0;FL,Hillsborough,27.9389,-82.1126,0;FL,Walton,30.8896,-86.2799,0;GA,Wilkinson,32.8821,-83.3324,11;IL,Crawford,39.0081,-87.6847,0;KS,Butler,37.5886,-96.9906,0;KY,Letcher,36.9929,-83.0243,0;KY,Muhlenberg,37.2256,-87.2947,x;LA,Beauregard,30.4844,-93.3232,0;LA,Claiborne,32.9874,-93.0335,0;LA,St. Landry,30.8296,-91.8101,0;ME,Penobscot,45.5301,-68.2842,x;MI,Marquette,46.4844,-87.2274,0;MS,Claiborne,31.8968,-90.9723,0;MT,Cascade,47.6294,-111.6466,0;NE,Sheridan,42.8047,-102.2032,10;OH,Darke,39.9306,-84.5086,8;PA,Schuylkill,40.7518,-76.3361,10;TN,Giles,35.2042,-87.0506,0;TX,Palo Pinto,32.5485,-98.3692,9;WA,Whitman,46.7635,-118.0227,0;WI,Douglas,46.2469,-91.7985,10;WV,Boone,37.9870,-81.6954,0;GA,Lamar,33.0457,-84.1545,y11,Gordon State College;GA,Lamar,33.0457,-84.1545,y11,Gordon State College;GA,Lamar,33.0457,-84.1545,y11,Gordon State College;GA,Lamar,33.0457,-84.1545,y11,Gordon State College
+Gordon|AL,Houston,31.1413,-85.0966,8;CA,Fresno,36.8961,-119.7299,0;FL,Hillsborough,27.9389,-82.1126,0;FL,Walton,30.8896,-86.2799,0;GA,Wilkinson,32.8821,-83.3324,11;IL,Crawford,39.0081,-87.6847,0;KS,Butler,37.5886,-96.9906,0;KY,Letcher,36.9929,-83.0243,0;KY,Muhlenberg,37.2256,-87.2947,x;LA,Beauregard,30.4844,-93.3232,0;LA,Claiborne,32.9874,-93.0335,0;LA,St. Landry,30.8296,-91.8101,0;ME,Penobscot,45.5301,-68.2842,x;MI,Marquette,46.4844,-87.2274,0;MS,Claiborne,31.8968,-90.9723,0;MT,Cascade,47.6294,-111.6466,0;NE,Sheridan,42.8047,-102.2032,10;OH,Darke,39.9306,-84.5086,8;PA,Schuylkill,40.7518,-76.3361,10;TN,Giles,35.2042,-87.0506,0;TX,Palo Pinto,32.5485,-98.3692,9;WA,Whitman,46.7635,-118.0227,0;WI,Douglas,46.2469,-91.7985,10;WV,Boone,37.9870,-81.6954,0;GA,Lamar,33.0457,-84.1545,y11,Gordon State College
 Gordon Acres|GA,Cobb,33.8090,-84.6060,0
 Gordon Beach|MI,Berrien,41.8281,-86.7031,0
 Gordon Corner|ME,Penobscot,45.0331,-69.2012,0;VA,Mecklenburg,36.7232,-78.2806,0
@@ -491,7 +491,7 @@ Gordons Corner|MD,Prince George's,38.8326,-76.9400,0;NJ,Monmouth,40.3179,-74.305
 Gordons South Lawn Addition|UT,Salt Lake,40.6819,-111.8910,0
 Gordonsburg|TN,Lewis,35.5698,-87.4239,0
 Gordonston|GA,Chatham,32.0552,-81.0662,0
-Gordonsville|AL,Lowndes,32.1629,-86.7325,0;KY,Logan,36.8400,-87.0189,0;MN,Freeborn,43.5127,-93.2535,0;TN,Smith,36.1726,-85.9297,10;VA,Orange,38.1374,-78.1878,11;VA,Orange,38.1361,-78.1874,z9;VA,Orange,38.1361,-78.1874,z9;VA,Orange,38.1361,-78.1874,z9
+Gordonsville|AL,Lowndes,32.1629,-86.7325,0;KY,Logan,36.8400,-87.0189,0;MN,Freeborn,43.5127,-93.2535,0;TN,Smith,36.1726,-85.9297,10;VA,Orange,38.1374,-78.1878,11;VA,Orange,38.1361,-78.1874,z9
 Gordonton|NC,Person,36.2810,-79.1270,0
 Gordontown|NC,Davidson,35.7557,-80.1087,0
 Gordonville|AL,Lowndes,32.1520,-86.7154,8;FL,Polk,27.9459,-81.8004,0;MI,Midland,43.5678,-84.3694,0;MO,Cape Girardeau,37.3112,-89.6793,9;PA,Lancaster,40.0201,-76.1336,9;SC,Williamsburg,33.6868,-79.4453,0;TX,Grayson,33.7957,-96.8531,0
@@ -551,7 +551,7 @@ Goslants Mill|VT,Caledonia,44.4645,-72.2193,0
 Goslee Mill|DE,Sussex,38.7184,-75.1888,0
 Gosnell|AR,Mississippi,35.9598,-89.9720,11;MD,Carroll,39.4020,-77.0966,0
 Gospel Grove|IN,Vigo,39.4764,-87.2928,0
-Gospel Hill|TX,Walker,30.8291,-95.3552,0;VA,Staunton (city),38.1520,-79.0667,z9;VA,Staunton (city),38.1520,-79.0667,z9;VA,Staunton (city),38.1520,-79.0667,z9
+Gospel Hill|TX,Walker,30.8291,-95.3552,0;VA,Staunton (city),38.1520,-79.0667,z9
 Gospel Ridge|MO,Pulaski,37.8214,-92.1591,0
 Gosper County|NE,,40.515,-99.831,c
 Gospoda|AR,Prairie,34.8887,-91.4951,0
@@ -635,25 +635,25 @@ Gower Springs|GA,Hall,34.3154,-83.8293,x
 Gowins|IL,Pope,37.4437,-88.4678,0
 Gowrie|IA,Webster,42.2805,-94.2908,10
 Gozar|TX,Reeves,31.2135,-103.9285,0
-Golden Gate University|CA,San Francisco,37.7894,-122.3990,y11;CA,San Francisco,37.7894,-122.3990,y11;CA,San Francisco,37.7894,-122.3990,y11;CA,San Francisco,37.7894,-122.3990,y11
-Golden West College|CA,Orange,33.7325,-118.0026,y14;CA,Orange,33.7325,-118.0026,y14;CA,Orange,33.7325,-118.0026,y14;CA,Orange,33.7325,-118.0026,y14
-Golden Buffs|CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder;CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder;CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder;CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder
-Goodwin University|CT,Capitol,41.7430,-72.6403,y11;CT,Capitol,41.7430,-72.6403,y11;CT,Capitol,41.7430,-72.6403,y11;CT,Capitol,41.7430,-72.6403,y11
-Goldey-Beacom College|DE,New Castle,39.7415,-75.6896,y11;DE,New Castle,39.7415,-75.6896,y11;DE,New Castle,39.7415,-75.6896,y11;DE,New Castle,39.7415,-75.6896,y11
-Gordon State College|GA,Lamar,33.0457,-84.1545,y11;GA,Lamar,33.0457,-84.1545,y11;GA,Lamar,33.0457,-84.1545,y11;GA,Lamar,33.0457,-84.1545,y11
-Governors State University|IL,Will,41.4491,-87.7164,y11;IL,Will,41.4491,-87.7164,y11;IL,Will,41.4491,-87.7164,y11;IL,Will,41.4491,-87.7164,y11
-Goshen College|IN,Elkhart,41.5636,-85.8278,y8;IN,Elkhart,41.5636,-85.8278,y8;IN,Elkhart,41.5636,-85.8278,y8;IN,Elkhart,41.5636,-85.8278,y8
-Goucher College|MD,Baltimore,39.4102,-76.5948,y11;MD,Baltimore,39.4102,-76.5948,y11;MD,Baltimore,39.4102,-76.5948,y11;MD,Baltimore,39.4102,-76.5948,y11
-Gordon College|MA,Essex,42.5906,-70.8215,y11;MA,Essex,42.5906,-70.8215,y11;MA,Essex,42.5906,-70.8215,y11;MA,Essex,42.5906,-70.8215,y11
-Gordon-Conwell Theological Seminary|MA,Essex,42.6135,-70.8464,y11;MA,Essex,42.6135,-70.8464,y11;MA,Essex,42.6135,-70.8464,y11;MA,Essex,42.6135,-70.8464,y11
-Gordon-Conwell Seminary|MA,Essex,42.6135,-70.8464,y11,Gordon-Conwell Theological Seminary;MA,Essex,42.6135,-70.8464,y11,Gordon-Conwell Theological Seminary;MA,Essex,42.6135,-70.8464,y11,Gordon-Conwell Theological Seminary;MA,Essex,42.6135,-70.8464,y11,Gordon-Conwell Theological Seminary
-Gordon Cromwell Theological Seminary|MA,Essex,42.6135,-70.8464,y11,Gordon-Conwell Theological Seminary;MA,Essex,42.6135,-70.8464,y11,Gordon-Conwell Theological Seminary;MA,Essex,42.6135,-70.8464,y11,Gordon-Conwell Theological Seminary;MA,Essex,42.6135,-70.8464,y11,Gordon-Conwell Theological Seminary
-GOCC|MI,St. Joseph,41.8925,-85.4969,y11,Glen Oaks Community College;MI,St. Joseph,41.8925,-85.4969,y11,Glen Oaks Community College;MI,St. Joseph,41.8925,-85.4969,y11,Glen Oaks Community College;MI,St. Joseph,41.8925,-85.4969,y11,Glen Oaks Community College
-Gogebic Community College|MI,Gogebic,46.4719,-90.1656,y8;MI,Gogebic,46.4719,-90.1656,y8;MI,Gogebic,46.4719,-90.1656,y8;MI,Gogebic,46.4719,-90.1656,y8
-Gods Bible School and College|OH,Hamilton,39.1153,-84.5057,y8;OH,Hamilton,39.1153,-84.5057,y8;OH,Hamilton,39.1153,-84.5057,y8;OH,Hamilton,39.1153,-84.5057,y8
-Good Samaritan College of Nursing and Health Science|OH,Hamilton,39.1403,-84.5212,y8;OH,Hamilton,39.1403,-84.5212,y8;OH,Hamilton,39.1403,-84.5212,y8;OH,Hamilton,39.1403,-84.5212,y8
-Good Samaritan College|OH,Hamilton,39.1403,-84.5212,y8,Good Samaritan College of Nursing and Health Science;OH,Hamilton,39.1403,-84.5212,y8,Good Samaritan College of Nursing and Health Science;OH,Hamilton,39.1403,-84.5212,y8,Good Samaritan College of Nursing and Health Science;OH,Hamilton,39.1403,-84.5212,y8,Good Samaritan College of Nursing and Health Science
-Gonzaga University|WA,Spokane,47.6665,-117.4006,y13;WA,Spokane,47.6665,-117.4006,y13;WA,Spokane,47.6665,-117.4006,y13;WA,Spokane,47.6665,-117.4006,y13
-Golden Belt|NC,Durham,35.9898,-78.8881,z9;NC,Durham,35.9898,-78.8881,z9;NC,Durham,35.9898,-78.8881,z9;NC,Durham,35.9898,-78.8881,z9
-Governors Island|NY,Kings,40.6904,-74.0165,z9;NY,Kings,40.6904,-74.0165,z9;NY,Kings,40.6904,-74.0165,z9;NY,Kings,40.6904,-74.0165,z9
-Gowanda Village|NY,Cattaraugus,42.4631,-78.9366,z9;NY,Cattaraugus,42.4631,-78.9366,z9;NY,Cattaraugus,42.4631,-78.9366,z9
+Golden Gate University|CA,San Francisco,37.7894,-122.3990,y11
+Golden West College|CA,Orange,33.7325,-118.0026,y14
+Golden Buffs|CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder
+Goodwin University|CT,Capitol,41.7430,-72.6403,y11
+Goldey-Beacom College|DE,New Castle,39.7415,-75.6896,y11
+Gordon State College|GA,Lamar,33.0457,-84.1545,y11
+Governors State University|IL,Will,41.4491,-87.7164,y11
+Goshen College|IN,Elkhart,41.5636,-85.8278,y8
+Goucher College|MD,Baltimore,39.4102,-76.5948,y11
+Gordon College|MA,Essex,42.5906,-70.8215,y11
+Gordon-Conwell Theological Seminary|MA,Essex,42.6135,-70.8464,y11
+Gordon-Conwell Seminary|MA,Essex,42.6135,-70.8464,y11,Gordon-Conwell Theological Seminary
+Gordon Cromwell Theological Seminary|MA,Essex,42.6135,-70.8464,y11,Gordon-Conwell Theological Seminary
+GOCC|MI,St. Joseph,41.8925,-85.4969,y11,Glen Oaks Community College
+Gogebic Community College|MI,Gogebic,46.4719,-90.1656,y8
+Gods Bible School and College|OH,Hamilton,39.1153,-84.5057,y8
+Good Samaritan College of Nursing and Health Science|OH,Hamilton,39.1403,-84.5212,y8
+Good Samaritan College|OH,Hamilton,39.1403,-84.5212,y8,Good Samaritan College of Nursing and Health Science
+Gonzaga University|WA,Spokane,47.6665,-117.4006,y13
+Golden Belt|NC,Durham,35.9898,-78.8881,z9
+Governors Island|NY,Kings,40.6904,-74.0165,z9
+Gowanda Village|NY,Cattaraugus,42.4631,-78.9366,z9

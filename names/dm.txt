@@ -1,3 +1,3 @@
-DMACC|IA,Polk,41.7073,-93.6116,y15,Des Moines Area Community College;IA,Polk,41.7073,-93.6116,y15,Des Moines Area Community College;IA,Polk,41.7073,-93.6116,y15,Des Moines Area Community College;IA,Polk,41.7073,-93.6116,y15,Des Moines Area Community College
-DMC|TX,Nueces,27.7636,-97.4076,y14,Del Mar College;TX,Nueces,27.7636,-97.4076,y14,Del Mar College;TX,Nueces,27.7636,-97.4076,y14,Del Mar College;TX,Nueces,27.7636,-97.4076,y14,Del Mar College
-DMU|VA,Fairfax,38.9797,-77.4376,y8,Divine Mercy University;VA,Fairfax,38.9797,-77.4376,y8,Divine Mercy University;VA,Fairfax,38.9797,-77.4376,y8,Divine Mercy University;VA,Fairfax,38.9797,-77.4376,y8,Divine Mercy University
+DMACC|IA,Polk,41.7073,-93.6116,y15,Des Moines Area Community College
+DMC|TX,Nueces,27.7636,-97.4076,y14,Del Mar College
+DMU|VA,Fairfax,38.9797,-77.4376,y8,Divine Mercy University

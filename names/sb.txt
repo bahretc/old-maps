@@ -1,4 +1,4 @@
-SBCC|CA,Santa Barbara,34.4068,-119.6980,y14,Santa Barbara City College;CA,Santa Barbara,34.4068,-119.6980,y14,Santa Barbara City College;CA,Santa Barbara,34.4068,-119.6980,y14,Santa Barbara City College;CA,Santa Barbara,34.4068,-119.6980,y14,Santa Barbara City College
-SBTS|KY,Jefferson,38.2482,-85.6876,y11,Southern Baptist Theological Seminary;KY,Jefferson,38.2482,-85.6876,y11,Southern Baptist Theological Seminary;KY,Jefferson,38.2482,-85.6876,y11,Southern Baptist Theological Seminary;KY,Jefferson,38.2482,-85.6876,y11,Southern Baptist Theological Seminary
-SBC|MO,Clay,39.1857,-94.5732,y11,Midwestern Baptist Theological Seminary;MO,Clay,39.1857,-94.5732,y11,Midwestern Baptist Theological Seminary;MO,Clay,39.1857,-94.5732,y11,Midwestern Baptist Theological Seminary;MO,Clay,39.1857,-94.5732,y11,Midwestern Baptist Theological Seminary
-SBSTM|NY,Monroe,43.1022,-77.5263,y8,St Bernard's School of Theology and Ministry;NY,Monroe,43.1022,-77.5263,y8,St Bernard's School of Theology and Ministry;NY,Monroe,43.1022,-77.5263,y8,St Bernard's School of Theology and Ministry;NY,Monroe,43.1022,-77.5263,y8,St Bernard's School of Theology and Ministry
+SBCC|CA,Santa Barbara,34.4068,-119.6980,y14,Santa Barbara City College
+SBTS|KY,Jefferson,38.2482,-85.6876,y11,Southern Baptist Theological Seminary
+SBC|MO,Clay,39.1857,-94.5732,y11,Midwestern Baptist Theological Seminary
+SBSTM|NY,Monroe,43.1022,-77.5263,y8,St Bernard's School of Theology and Ministry

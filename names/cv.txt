@@ -1,3 +1,3 @@
 C V Junction|PA,Tioga,41.9823,-77.1233,0
-CVCC|AL,Russell,32.4239,-85.0315,y11,Chattahoochee Valley Community College;NC,Catawba,35.6997,-81.2879,y11,Catawba Valley Community College;AL,Russell,32.4239,-85.0315,y11,Chattahoochee Valley Community College;NC,Catawba,35.6997,-81.2879,y11,Catawba Valley Community College;AL,Russell,32.4239,-85.0315,y11,Chattahoochee Valley Community College;NC,Catawba,35.6997,-81.2879,y11,Catawba Valley Community College;AL,Russell,32.4239,-85.0315,y11,Chattahoochee Valley Community College;NC,Catawba,35.6997,-81.2879,y11,Catawba Valley Community College
-CVTC|WI,Eau Claire,44.7949,-91.5057,y13,Chippewa Valley Technical College;WI,Eau Claire,44.7949,-91.5057,y13,Chippewa Valley Technical College;WI,Eau Claire,44.7949,-91.5057,y13,Chippewa Valley Technical College;WI,Eau Claire,44.7949,-91.5057,y13,Chippewa Valley Technical College
+CVCC|AL,Russell,32.4239,-85.0315,y11,Chattahoochee Valley Community College;NC,Catawba,35.6997,-81.2879,y11,Catawba Valley Community College
+CVTC|WI,Eau Claire,44.7949,-91.5057,y13,Chippewa Valley Technical College

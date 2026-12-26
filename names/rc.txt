@@ -4,10 +4,10 @@ R C Babb Colonia Number 3 and 4|TX,Hidalgo,26.1315,-97.9764,0
 R C Hunter|UT,Weber,41.1930,-111.9669,0
 R C W Colonia|TX,Hidalgo,26.3392,-98.2033,0
 R Corner|WA,Clallam,48.0940,-123.2749,0
-RCTC|MN,Olmsted,44.0145,-92.4232,y13,Rochester Community and Technical College;MN,Olmsted,44.0145,-92.4232,y13,Rochester Community and Technical College;MN,Olmsted,44.0145,-92.4232,y13,Rochester Community and Technical College;MN,Olmsted,44.0145,-92.4232,y13,Rochester Community and Technical College
-RCBC|NJ,Burlington,39.9722,-74.8945,y13,Rowan College at Burlington County;NJ,Burlington,39.9722,-74.8945,y13,Rowan College at Burlington County;NJ,Burlington,39.9722,-74.8945,y13,Rowan College at Burlington County;NJ,Burlington,39.9722,-74.8945,y13,Rowan College at Burlington County
-RCSJ - Cumberland Campus|NJ,Cumberland,39.4405,-75.0578,y11,Rowan College of South Jersey-Cumberland Campus;NJ,Cumberland,39.4405,-75.0578,y11,Rowan College of South Jersey-Cumberland Campus;NJ,Cumberland,39.4405,-75.0578,y11,Rowan College of South Jersey-Cumberland Campus;NJ,Cumberland,39.4405,-75.0578,y11,Rowan College of South Jersey-Cumberland Campus
-RCSJ - Gloucester Campus|NJ,Gloucester,39.7813,-75.1213,y13,Rowan College of South Jersey-Gloucester Campus;NJ,Gloucester,39.7813,-75.1213,y13,Rowan College of South Jersey-Gloucester Campus;NJ,Gloucester,39.7813,-75.1213,y13,Rowan College of South Jersey-Gloucester Campus;NJ,Gloucester,39.7813,-75.1213,y13,Rowan College of South Jersey-Gloucester Campus
-R-CCC|NC,Hertford,36.3248,-77.0237,y8,Roanoke-Chowan Community College;NC,Hertford,36.3248,-77.0237,y8,Roanoke-Chowan Community College;NC,Hertford,36.3248,-77.0237,y8,Roanoke-Chowan Community College;NC,Hertford,36.3248,-77.0237,y8,Roanoke-Chowan Community College
-RCC|NC,Rockingham,36.3887,-79.7584,y11,Rockingham Community College;VA,Gloucester,37.5644,-76.6239,y11,Rappahannock Community College;NC,Rockingham,36.3887,-79.7584,y11,Rockingham Community College;VA,Gloucester,37.5644,-76.6239,y11,Rappahannock Community College;NC,Rockingham,36.3887,-79.7584,y11,Rockingham Community College;VA,Gloucester,37.5644,-76.6239,y11,Rappahannock Community College;NC,Rockingham,36.3887,-79.7584,y11,Rockingham Community College;VA,Gloucester,37.5644,-76.6239,y11,Rappahannock Community College
-RC|VA,Lynchburg (city),37.4373,-79.1719,y8,Randolph College;VA,Lynchburg (city),37.4373,-79.1719,y8,Randolph College;VA,Lynchburg (city),37.4373,-79.1719,y8,Randolph College;VA,Lynchburg (city),37.4373,-79.1719,y8,Randolph College
+RCTC|MN,Olmsted,44.0145,-92.4232,y13,Rochester Community and Technical College
+RCBC|NJ,Burlington,39.9722,-74.8945,y13,Rowan College at Burlington County
+RCSJ - Cumberland Campus|NJ,Cumberland,39.4405,-75.0578,y11,Rowan College of South Jersey-Cumberland Campus
+RCSJ - Gloucester Campus|NJ,Gloucester,39.7813,-75.1213,y13,Rowan College of South Jersey-Gloucester Campus
+R-CCC|NC,Hertford,36.3248,-77.0237,y8,Roanoke-Chowan Community College
+RCC|NC,Rockingham,36.3887,-79.7584,y11,Rockingham Community College;VA,Gloucester,37.5644,-76.6239,y11,Rappahannock Community College
+RC|VA,Lynchburg (city),37.4373,-79.1719,y8,Randolph College

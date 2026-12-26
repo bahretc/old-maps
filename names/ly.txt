@@ -126,7 +126,7 @@ Lynndyl|UT,Millard,39.5191,-112.3758,7
 Lynne|FL,Marion,29.1925,-81.9173,0
 Lynnette Estates|FL,Hillsborough,28.0573,-82.4887,0
 Lynnewood Gardens|PA,Montgomery,40.0728,-75.1484,0
-Lynnfield|DE,New Castle,39.7890,-75.5080,0;MA,Essex,42.5390,-71.0481,13;OR,Yamhill,45.2012,-123.1996,y11,Linfield University;OR,Yamhill,45.2012,-123.1996,y11,Linfield University;OR,Yamhill,45.2012,-123.1996,y11,Linfield University;OR,Yamhill,45.2012,-123.1996,y11,Linfield University
+Lynnfield|DE,New Castle,39.7890,-75.5080,0;MA,Essex,42.5390,-71.0481,13;OR,Yamhill,45.2012,-123.1996,y11,Linfield University
 Lynnhaven|FL,Hillsborough,27.8763,-82.3134,0;UT,Davis,40.8855,-111.8880,0;VA,Hampton (city),37.0482,-76.4094,0;VA,Virginia Beach (city),36.8376,-76.0685,0
 Lynnhaven Acres|VA,Virginia Beach (city),36.8538,-76.0688,0
 Lynnhaven Colony|VA,Virginia Beach (city),36.9076,-76.0705,0
@@ -163,9 +163,9 @@ Lyon Corner|NY,Jefferson,43.8492,-76.0777,0
 Lyon County|IA,,43.380,-96.210,c;KS,,38.456,-96.153,c;KY,,37.019,-88.083,c;MN,,44.413,-95.839,c;NV,,39.021,-119.189,c
 Lyon Manor|MI,Roscommon,44.4614,-84.7439,0
 Lyon Mountain|NY,Clinton,44.7248,-73.9115,13
-Lyon Park|VA,Arlington,38.8807,-77.0903,0;VA,Arlington,38.8794,-77.0903,z9;VA,Arlington,38.8794,-77.0903,z9;VA,Arlington,38.8794,-77.0903,z9
+Lyon Park|VA,Arlington,38.8807,-77.0903,0;VA,Arlington,38.8794,-77.0903,z9
 Lyon Valley|PA,Lehigh,40.6290,-75.6702,0
-Lyon Village|VA,Arlington,38.8948,-77.0950,0;VA,Arlington,38.8924,-77.0939,z9;VA,Arlington,38.8924,-77.0939,z9;VA,Arlington,38.8924,-77.0939,z9
+Lyon Village|VA,Arlington,38.8948,-77.0950,0;VA,Arlington,38.8924,-77.0939,z9
 Lyona|KS,Dickinson,38.8619,-96.9258,0;PA,Crawford,41.6934,-79.9681,0
 Lyondale|ID,Kootenai,47.6077,-116.8510,x
 Lyons|CO,Boulder,40.2247,-105.2714,11;FL,Hillsborough,27.9645,-82.4564,0;GA,Toombs,32.2044,-82.3218,12;IA,Clinton,41.8673,-90.1862,0;IL,Cook,41.8134,-87.8181,13;IN,Greene,38.9892,-87.0822,9;KS,Rice,38.3450,-98.2017,12;KY,Larue,37.6778,-85.6125,0;LA,Iberia,29.8841,-91.6998,0;LA,Jackson,32.1599,-92.4840,0;MI,Ionia,42.9820,-84.9469,10;MO,Laclede,37.5659,-92.4946,0;NC,Granville,36.1474,-78.7247,0;ND,Morton,46.8111,-101.0532,0;NE,Burt,41.9375,-96.4773,10;NJ,Somerset,40.6854,-74.5471,11;NY,Wayne,43.0642,-76.9902,12;OH,Fulton,41.6995,-84.0702,9;OK,Adair,35.7512,-94.7111,0;OR,Linn,44.7746,-122.6151,10;PA,Berks,40.4820,-75.7577,9;SD,Minnehaha,43.7230,-96.8678,8;TX,Burleson,30.3863,-96.5633,11;VA,Wise,37.0137,-82.4677,0;WA,Spokane,47.6804,-117.5763,0;WI,Walworth,42.6511,-88.3584,10
@@ -198,15 +198,15 @@ Lytten|KY,Elliott,38.1045,-83.2210,0
 Lytton|CA,Sonoma,38.6594,-122.8717,0;IA,Sac,42.4230,-94.8597,8;OH,Fulton,41.6573,-83.9552,0;WV,Pleasants,39.4598,-81.0779,x
 Lytton Springs|TX,Caldwell,30.0047,-97.6125,0
 Lyttonsville|MD,Montgomery,39.0015,-77.0539,0
-Lyon College|AR,Independence,35.7776,-91.6254,y8;AR,Independence,35.7776,-91.6254,y8;AR,Independence,35.7776,-91.6254,y8;AR,Independence,35.7776,-91.6254,y8
-Lynn University|FL,Palm Beach,26.3860,-80.1228,y11;FL,Palm Beach,26.3860,-80.1228,y11;FL,Palm Beach,26.3860,-80.1228,y11;FL,Palm Beach,26.3860,-80.1228,y11
-Lynfield|OR,Yamhill,45.2012,-123.1996,y11,Linfield University;OR,Yamhill,45.2012,-123.1996,y11,Linfield University;OR,Yamhill,45.2012,-123.1996,y11,Linfield University;OR,Yamhill,45.2012,-123.1996,y11,Linfield University
-Lynfield College|OR,Yamhill,45.2012,-123.1996,y11,Linfield University;OR,Yamhill,45.2012,-123.1996,y11,Linfield University;OR,Yamhill,45.2012,-123.1996,y11,Linfield University;OR,Yamhill,45.2012,-123.1996,y11,Linfield University
-Lynnfield College|OR,Yamhill,45.2012,-123.1996,y11,Linfield University;OR,Yamhill,45.2012,-123.1996,y11,Linfield University;OR,Yamhill,45.2012,-123.1996,y11,Linfield University;OR,Yamhill,45.2012,-123.1996,y11,Linfield University
-Lynfield University|OR,Yamhill,45.2012,-123.1996,y11,Linfield University;OR,Yamhill,45.2012,-123.1996,y11,Linfield University;OR,Yamhill,45.2012,-123.1996,y11,Linfield University;OR,Yamhill,45.2012,-123.1996,y11,Linfield University
-Lynnfield University|OR,Yamhill,45.2012,-123.1996,y11,Linfield University;OR,Yamhill,45.2012,-123.1996,y11,Linfield University;OR,Yamhill,45.2012,-123.1996,y11,Linfield University;OR,Yamhill,45.2012,-123.1996,y11,Linfield University
-Lycoming College|PA,Lycoming,41.2467,-77.0000,y11;PA,Lycoming,41.2467,-77.0000,y11;PA,Lycoming,41.2467,-77.0000,y11;PA,Lycoming,41.2467,-77.0000,y11
-Lynchburg Randolph|VA,Lynchburg (city),37.4373,-79.1719,y8,Randolph College;VA,Lynchburg (city),37.4373,-79.1719,y8,Randolph College;VA,Lynchburg (city),37.4373,-79.1719,y8,Randolph College;VA,Lynchburg (city),37.4373,-79.1719,y8,Randolph College
-Lynncote|NC,Polk,35.2212,-82.2420,z9;NC,Polk,35.2212,-82.2420,z9;NC,Polk,35.2212,-82.2420,z9;NC,Polk,35.2212,-82.2420,z9
-Lyons Ranches|CA,Humboldt,41.1605,-123.9055,z9;CA,Humboldt,41.1605,-123.9055,z9;CA,Humboldt,41.1605,-123.9055,z9
-Lyons Downtown|NY,Wayne,43.0658,-76.9934,z9;NY,Wayne,43.0658,-76.9934,z9;NY,Wayne,43.0658,-76.9934,z9
+Lyon College|AR,Independence,35.7776,-91.6254,y8
+Lynn University|FL,Palm Beach,26.3860,-80.1228,y11
+Lynfield|OR,Yamhill,45.2012,-123.1996,y11,Linfield University
+Lynfield College|OR,Yamhill,45.2012,-123.1996,y11,Linfield University
+Lynnfield College|OR,Yamhill,45.2012,-123.1996,y11,Linfield University
+Lynfield University|OR,Yamhill,45.2012,-123.1996,y11,Linfield University
+Lynnfield University|OR,Yamhill,45.2012,-123.1996,y11,Linfield University
+Lycoming College|PA,Lycoming,41.2467,-77.0000,y11
+Lynchburg Randolph|VA,Lynchburg (city),37.4373,-79.1719,y8,Randolph College
+Lynncote|NC,Polk,35.2212,-82.2420,z9
+Lyons Ranches|CA,Humboldt,41.1605,-123.9055,z9
+Lyons Downtown|NY,Wayne,43.0658,-76.9934,z9

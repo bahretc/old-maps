@@ -337,7 +337,7 @@ Labette|KS,Labette,37.2306,-95.1836,6
 Labette County|KS,,37.191,-95.298,c
 Labish Center|OR,Marion,45.0318,-122.9137,0
 Labish Village|OR,Marion,45.0193,-122.9723,5
-Laboratory|NC,Lincoln,35.4343,-81.2601,0;PA,Washington,40.1551,-80.2134,9;NC,Lincoln,35.4392,-81.2570,z9;NC,Lincoln,35.4392,-81.2570,z9;NC,Lincoln,35.4392,-81.2570,z9;NC,Lincoln,35.4392,-81.2570,z9
+Laboratory|NC,Lincoln,35.4343,-81.2601,0;PA,Washington,40.1551,-80.2134,9;NC,Lincoln,35.4392,-81.2570,z9
 Laborcita|NM,Socorro,33.9459,-106.8686,0
 Laborde|PA,Clearfield,41.0253,-78.6520,0
 Labuco|AL,Jefferson,33.6096,-87.0892,0
@@ -433,7 +433,7 @@ Lady Lake Estates|FL,Hillsborough,28.1555,-82.5699,0
 Lady of the Lake|UT,Salt Lake,40.6058,-111.5880,0
 Ladysmith|KS,Clay,39.2714,-97.1845,0;VA,Caroline,38.0176,-77.5153,0;WI,Rusk,45.4630,-91.1040,12
 Ladysmith Village|VA,Caroline,38.0262,-77.5199,0
-Lafayette|AL,Chambers,32.8998,-85.4011,0;CA,Contra Costa,37.8858,-122.1180,15;CO,Boulder,39.9936,-105.0897,15;FL,Leon,30.4280,-84.2163,0;IA,Linn,42.1469,-91.6802,0;IA,Louisa,41.2875,-91.3627,x;IL,Stark,41.1081,-89.9715,0;IN,Tippecanoe,40.4167,-86.8753,16;LA,Lafayette,30.2241,-92.0198,17;LA,Orleans,29.9238,-90.0806,x;MN,Nicollet,44.4466,-94.3953,9;NJ,Sussex,41.0984,-74.6885,0;OH,Allen,40.7603,-83.9486,9;OH,Madison,39.9376,-83.4066,9;OH,Medina,41.0992,-81.9351,0;OK,Haskell,35.1740,-95.1036,0;OR,Yamhill,45.2443,-123.1148,12;PA,McKean,41.7937,-78.6797,0;PA,Montgomery,40.0529,-75.2688,0;RI,Washington,41.5707,-71.4773,0;TN,Macon,36.5212,-86.0264,13;TN,Putnam,36.1859,-85.7161,0;VA,Montgomery,37.2362,-80.2114,9;VA,Montgomery,37.2353,-80.2107,z9;VA,Montgomery,37.2353,-80.2107,z9;VA,Montgomery,37.2353,-80.2107,z9
+Lafayette|AL,Chambers,32.8998,-85.4011,0;CA,Contra Costa,37.8858,-122.1180,15;CO,Boulder,39.9936,-105.0897,15;FL,Leon,30.4280,-84.2163,0;IA,Linn,42.1469,-91.6802,0;IA,Louisa,41.2875,-91.3627,x;IL,Stark,41.1081,-89.9715,0;IN,Tippecanoe,40.4167,-86.8753,16;LA,Lafayette,30.2241,-92.0198,17;LA,Orleans,29.9238,-90.0806,x;MN,Nicollet,44.4466,-94.3953,9;NJ,Sussex,41.0984,-74.6885,0;OH,Allen,40.7603,-83.9486,9;OH,Madison,39.9376,-83.4066,9;OH,Medina,41.0992,-81.9351,0;OK,Haskell,35.1740,-95.1036,0;OR,Yamhill,45.2443,-123.1148,12;PA,McKean,41.7937,-78.6797,0;PA,Montgomery,40.0529,-75.2688,0;RI,Washington,41.5707,-71.4773,0;TN,Macon,36.5212,-86.0264,13;TN,Putnam,36.1859,-85.7161,0;VA,Montgomery,37.2362,-80.2114,9;VA,Montgomery,37.2353,-80.2107,z9
 Lafayette Annex|VA,Norfolk (city),36.8776,-76.2636,0
 Lafayette Corners|NY,Tompkins,42.5934,-76.2872,0
 Lafayette County|AR,,33.242,-93.607,c;FL,,29.986,-83.181,c;MO,,39.066,-93.785,c;MS,,34.357,-89.485,c;WI,,42.660,-90.132,c
@@ -444,7 +444,7 @@ Lafayette Parish|LA,,30.207,-92.064,c
 Lafayette Park|NC,Wayne,35.3141,-78.0414,0;PA,Montgomery,40.0918,-75.3963,0
 Lafayette Shores|VA,Norfolk (city),36.8846,-76.2655,0
 Lafayette Springs|MS,Lafayette,34.3173,-89.2612,0
-Lafayette Square|CA,Los Angeles,34.0431,-118.3319,0;MO,St. Louis (city),38.6195,-90.2146,0;VA,James City,37.3125,-76.7569,0;DC,District of Columbia,38.8987,-77.0363,z9;DC,District of Columbia,38.8987,-77.0363,z9;DC,District of Columbia,38.8987,-77.0363,z9
+Lafayette Square|CA,Los Angeles,34.0431,-118.3319,0;MO,St. Louis (city),38.6195,-90.2146,0;VA,James City,37.3125,-76.7569,0;DC,District of Columbia,38.8987,-77.0363,z9
 Lafayette Village|SC,Kershaw,34.2988,-80.6073,0
 Lafayettes Crossing|MD,Harford,39.6796,-76.2302,0
 Lafayetteville|NY,Dutchess,41.9581,-73.7462,0;PA,Bedford,40.2017,-78.4536,0
@@ -479,7 +479,7 @@ Lagoon Beach|MI,Bay,43.6611,-83.8900,0
 Lagoon Heights|MA,Dukes,41.4501,-70.5792,0
 Lagoona Beach|MN,Big Stone,45.3664,-96.4856,0
 Lagos del Sol|AL,Montgomery,32.2604,-86.3483,0
-Lagrange|IN,LaGrange,41.6417,-85.4166,11;ME,Penobscot,45.1667,-68.8445,0;NY,Orange,41.4487,-74.2854,0;NY,Wyoming,42.8017,-78.0136,0;OH,Lorain,41.2373,-82.1199,12;PA,Philadelphia,40.0768,-75.0396,0;VA,Culpeper,38.4415,-77.8530,0;NC,Lenoir,35.3079,-77.7903,z9;NC,Lenoir,35.3079,-77.7903,z9;NC,Lenoir,35.3079,-77.7903,z9;NC,Lenoir,35.3079,-77.7903,z9
+Lagrange|IN,LaGrange,41.6417,-85.4166,11;ME,Penobscot,45.1667,-68.8445,0;NY,Orange,41.4487,-74.2854,0;NY,Wyoming,42.8017,-78.0136,0;OH,Lorain,41.2373,-82.1199,12;PA,Philadelphia,40.0768,-75.0396,0;VA,Culpeper,38.4415,-77.8530,0;NC,Lenoir,35.3079,-77.7903,z9
 Lagrangeville|NY,Dutchess,41.6509,-73.7629,0
 Lagro|IN,Wabash,40.8381,-85.7303,8
 Laguardo|TN,Wilson,36.2964,-86.4436,0
@@ -736,7 +736,7 @@ Lake Havasu City|AZ,Mohave,34.4839,-114.3225,16
 Lake Haven|GA,Hall,34.3901,-83.8163,0;NC,Mecklenburg,35.1449,-80.6873,0;VA,Bedford,37.0593,-79.5775,0
 Lake Hayes|LA,Caddo,32.4315,-93.9080,0
 Lake Heights|WA,King,47.5590,-122.1840,0
-Lake Helen|FL,Volusia,28.9808,-81.2334,12;FL,Volusia,28.9886,-81.2338,z9;FL,Volusia,28.9886,-81.2338,z9;FL,Volusia,28.9886,-81.2338,z9
+Lake Helen|FL,Volusia,28.9808,-81.2334,12;FL,Volusia,28.9886,-81.2338,z9
 Lake Helen Residence|KY,Pike,37.4155,-82.4951,x
 Lake Henry|MN,Stearns,45.4605,-94.7964,6
 Lake Heritage|PA,Adams,39.8095,-77.1839,10
@@ -794,7 +794,7 @@ Lake Lac La Belle|WI,Jefferson,43.1308,-88.5445,0
 Lake Lafayette|MO,Lafayette,38.9458,-93.9713,8
 Lake Lakengren|OH,Preble,39.6884,-84.6935,11
 Lake Land'Or|VA,Caroline,38.0175,-77.5532,12
-Lake Landing|NC,Hyde,35.4799,-76.0763,0;NC,Hyde,35.4678,-76.0650,z9;NC,Hyde,35.4678,-76.0650,z9;NC,Hyde,35.4678,-76.0650,z9;NC,Hyde,35.4678,-76.0650,z9
+Lake Landing|NC,Hyde,35.4799,-76.0763,0;NC,Hyde,35.4678,-76.0650,z9
 Lake Lanier|SC,Greenville,35.1904,-82.2318,0
 Lake Lanier Vista|GA,Gwinnett,34.1473,-84.0202,0
 Lake Las Vegas|NV,Clark,36.1029,-114.9296,0
@@ -1037,7 +1037,7 @@ Lake Villas|GA,Fulton,33.9870,-84.2902,0
 Lake Vista|MS,Bolivar,33.6090,-91.0629,0;TN,Hamilton,35.0784,-85.1769,0
 Lake Waccamaw|NC,Columbus,34.3191,-78.5000,10
 Lake Waconda|NE,Cass,40.8430,-95.8530,6
-Lake Wales|FL,Polk,27.9014,-81.5859,14;FL,Polk,27.9022,-81.5876,z9;FL,Polk,27.9022,-81.5876,z9;FL,Polk,27.9022,-81.5876,z9
+Lake Wales|FL,Polk,27.9014,-81.5859,14;FL,Polk,27.9022,-81.5876,z9
 Lake Wallenpaupack Estate|PA,Pike,41.3648,-75.3341,0
 Lake Wallenpaupack Estates|PA,Pike,41.3640,-75.3273,9
 Lake Washington|MS,Washington,33.1862,-91.0715,x;WV,Putnam,38.4112,-82.0032,0
@@ -1197,7 +1197,7 @@ Lakesville|MD,Dorchester,38.3487,-76.1411,0
 Laketon|IN,Wabash,40.9742,-85.8358,9;KY,Carlisle,36.8634,-89.1017,0;MI,Luce,46.3428,-85.7485,0;PA,Luzerne,41.3656,-76.0577,0;TX,Gray,35.5437,-100.6329,0
 Laketon Heights|PA,Allegheny,40.4640,-79.8550,0
 Laketown|KY,Daviess,37.8773,-87.3002,x;UT,Rich,41.8255,-111.3224,8
-Lakeview|AL,Calhoun,33.6134,-85.8216,0;AL,Colbert,34.7895,-87.6167,0;AL,Covington,31.1668,-86.4972,x;AL,DeKalb,34.3909,-85.9783,7;AL,Lauderdale,34.8520,-87.5667,0;AL,Lawrence,34.7026,-87.1539,0;AL,Marshall,34.3304,-86.3222,0;AL,St. Clair,33.5798,-86.3139,0;AL,Tuscaloosa,33.1929,-87.5333,0;AR,Baxter,36.3687,-92.5454,10;AR,Phillips,34.4168,-90.8009,0;AR,Yell,35.1340,-93.0232,0;AZ,Coconino,34.9092,-111.4471,0;CA,Kern,35.0947,-119.1096,0;CA,Los Angeles,34.5575,-118.1434,0;CA,Nevada,39.3282,-120.2635,0;CA,Riverside,33.8386,-117.1181,11;CA,San Diego,32.8428,-116.9042,0;CO,Jefferson,39.7811,-105.0756,0;FL,Broward,26.2995,-80.1600,0;GA,Bibb,32.8746,-83.7693,0;GA,Catoosa,34.9792,-85.2588,11;GA,Floyd,34.2745,-85.2750,0;GA,Peach,32.5779,-83.7496,0;IA,Sac,42.3069,-95.0517,0;ID,Bonner,47.9702,-116.4466,0;IL,Madison,38.7989,-90.0829,0;IN,LaGrange,41.5459,-85.2208,0;KY,Kenton,39.0387,-84.5286,0;LA,Caddo,32.5232,-93.8293,9;LA,Natchitoches,31.5785,-92.9527,0;LA,Orleans,30.0046,-90.1081,0;MA,Middlesex,42.4029,-71.2412,0;MA,Worcester,42.2668,-71.7592,0;MD,Carroll,39.4134,-76.9100,0;MD,Howard,39.1307,-76.8733,0;MI,Berrien,41.8334,-86.6928,0;MI,Calhoun,42.2984,-85.2111,0;MI,Houghton,47.2738,-88.4737,0;MI,Montcalm,43.4464,-85.2742,10;MO,Miller,38.2145,-92.6230,0;MO,Ray,39.3225,-93.7769,0;MO,Stone,36.6967,-93.3688,0;MS,DeSoto,34.9880,-90.1365,7;MS,Lee,34.2862,-88.7167,0;MT,Beaverhead,44.5994,-111.8105,9;MT,Gallatin,44.8046,-111.2408,0;MT,Valley,48.0028,-106.4978,x;NC,Alamance,36.1551,-79.4234,0;NC,Davidson,35.7396,-80.3698,0;NC,Moore,35.2438,-79.3086,0;NE,Platte,41.4991,-97.3737,8;NV,Carson City (city),39.2082,-119.8055,0;NV,Lander,39.2449,-117.5315,x;NY,Chenango,42.4320,-75.8655,0;NY,Nassau,40.6854,-73.6526,9;NY,Oswego,43.5128,-76.4249,0;OH,Carroll,40.5576,-81.2362,0;OH,Logan,40.4848,-83.9230,10;OH,Noble,39.9220,-81.4332,0;OH,Summit,40.9981,-81.5235,0;OK,Logan,35.7978,-97.4253,0;OR,Lake,42.1888,-120.3458,11;PA,Susquehanna,41.8640,-75.6177,0;SC,Berkeley,32.9113,-79.9951,0;SC,Richland,34.0232,-80.9548,0;SD,Todd,43.1036,-100.7482,0;TN,Blount,35.8234,-84.0624,0;TN,Franklin,35.0318,-86.0305,0;TN,Hamblen,36.1915,-83.3116,0;TN,Roane,35.8551,-84.5466,0;TN,Robertson,36.5548,-86.8094,0;TX,Dallas,32.7104,-96.9853,0;TX,Floyd,33.8767,-101.2574,0;TX,Franklin,33.2957,-95.2455,0;TX,Hall,34.6748,-100.6993,6;TX,Jefferson,29.9135,-93.8985,0;TX,Lynn,33.3265,-102.0504,0;TX,Orange,30.2202,-94.1085,0;TX,Swisher,34.5295,-101.9202,0;TX,Tarrant,32.8943,-97.4620,0;UT,Davis,41.1172,-112.0230,0;UT,Utah,40.2580,-111.7124,0;VA,Amherst,37.4346,-79.1072,0;VA,Colonial Heights (city),37.2696,-77.4253,0;VA,Prince William,38.7884,-77.6144,0;WA,Grant,47.3740,-119.5023,10;WA,Pierce,47.1593,-122.4982,0;WI,Dane,42.9753,-89.3721,0;WI,La Crosse,43.8972,-91.2629,x;NC,Moore,35.2398,-79.3106,z9;NC,Moore,35.2398,-79.3106,z9;NC,Moore,35.2398,-79.3106,z9;NC,Moore,35.2398,-79.3106,z9
+Lakeview|AL,Calhoun,33.6134,-85.8216,0;AL,Colbert,34.7895,-87.6167,0;AL,Covington,31.1668,-86.4972,x;AL,DeKalb,34.3909,-85.9783,7;AL,Lauderdale,34.8520,-87.5667,0;AL,Lawrence,34.7026,-87.1539,0;AL,Marshall,34.3304,-86.3222,0;AL,St. Clair,33.5798,-86.3139,0;AL,Tuscaloosa,33.1929,-87.5333,0;AR,Baxter,36.3687,-92.5454,10;AR,Phillips,34.4168,-90.8009,0;AR,Yell,35.1340,-93.0232,0;AZ,Coconino,34.9092,-111.4471,0;CA,Kern,35.0947,-119.1096,0;CA,Los Angeles,34.5575,-118.1434,0;CA,Nevada,39.3282,-120.2635,0;CA,Riverside,33.8386,-117.1181,11;CA,San Diego,32.8428,-116.9042,0;CO,Jefferson,39.7811,-105.0756,0;FL,Broward,26.2995,-80.1600,0;GA,Bibb,32.8746,-83.7693,0;GA,Catoosa,34.9792,-85.2588,11;GA,Floyd,34.2745,-85.2750,0;GA,Peach,32.5779,-83.7496,0;IA,Sac,42.3069,-95.0517,0;ID,Bonner,47.9702,-116.4466,0;IL,Madison,38.7989,-90.0829,0;IN,LaGrange,41.5459,-85.2208,0;KY,Kenton,39.0387,-84.5286,0;LA,Caddo,32.5232,-93.8293,9;LA,Natchitoches,31.5785,-92.9527,0;LA,Orleans,30.0046,-90.1081,0;MA,Middlesex,42.4029,-71.2412,0;MA,Worcester,42.2668,-71.7592,0;MD,Carroll,39.4134,-76.9100,0;MD,Howard,39.1307,-76.8733,0;MI,Berrien,41.8334,-86.6928,0;MI,Calhoun,42.2984,-85.2111,0;MI,Houghton,47.2738,-88.4737,0;MI,Montcalm,43.4464,-85.2742,10;MO,Miller,38.2145,-92.6230,0;MO,Ray,39.3225,-93.7769,0;MO,Stone,36.6967,-93.3688,0;MS,DeSoto,34.9880,-90.1365,7;MS,Lee,34.2862,-88.7167,0;MT,Beaverhead,44.5994,-111.8105,9;MT,Gallatin,44.8046,-111.2408,0;MT,Valley,48.0028,-106.4978,x;NC,Alamance,36.1551,-79.4234,0;NC,Davidson,35.7396,-80.3698,0;NC,Moore,35.2438,-79.3086,0;NE,Platte,41.4991,-97.3737,8;NV,Carson City (city),39.2082,-119.8055,0;NV,Lander,39.2449,-117.5315,x;NY,Chenango,42.4320,-75.8655,0;NY,Nassau,40.6854,-73.6526,9;NY,Oswego,43.5128,-76.4249,0;OH,Carroll,40.5576,-81.2362,0;OH,Logan,40.4848,-83.9230,10;OH,Noble,39.9220,-81.4332,0;OH,Summit,40.9981,-81.5235,0;OK,Logan,35.7978,-97.4253,0;OR,Lake,42.1888,-120.3458,11;PA,Susquehanna,41.8640,-75.6177,0;SC,Berkeley,32.9113,-79.9951,0;SC,Richland,34.0232,-80.9548,0;SD,Todd,43.1036,-100.7482,0;TN,Blount,35.8234,-84.0624,0;TN,Franklin,35.0318,-86.0305,0;TN,Hamblen,36.1915,-83.3116,0;TN,Roane,35.8551,-84.5466,0;TN,Robertson,36.5548,-86.8094,0;TX,Dallas,32.7104,-96.9853,0;TX,Floyd,33.8767,-101.2574,0;TX,Franklin,33.2957,-95.2455,0;TX,Hall,34.6748,-100.6993,6;TX,Jefferson,29.9135,-93.8985,0;TX,Lynn,33.3265,-102.0504,0;TX,Orange,30.2202,-94.1085,0;TX,Swisher,34.5295,-101.9202,0;TX,Tarrant,32.8943,-97.4620,0;UT,Davis,41.1172,-112.0230,0;UT,Utah,40.2580,-111.7124,0;VA,Amherst,37.4346,-79.1072,0;VA,Colonial Heights (city),37.2696,-77.4253,0;VA,Prince William,38.7884,-77.6144,0;WA,Grant,47.3740,-119.5023,10;WA,Pierce,47.1593,-122.4982,0;WI,Dane,42.9753,-89.3721,0;WI,La Crosse,43.8972,-91.2629,x;NC,Moore,35.2398,-79.3106,z9
 Lakeview Acres|AR,Faulkner,35.1279,-92.4285,0;IL,Madison,38.7125,-89.9529,0;KY,Fayette,38.0081,-84.4824,0;NC,Orange,36.1099,-79.2503,0;OH,Clark,39.9484,-83.6627,0;SC,York,34.9743,-81.0498,0
 Lakeview Assembly|TX,Anderson,31.6585,-95.6861,0
 Lakeview Beach|AL,Jackson,34.5679,-86.1269,0
@@ -1250,7 +1250,7 @@ Lakewood Heights|AL,Russell,32.4976,-85.0285,0;GA,Cobb,34.0695,-84.6966,0;GA,Ful
 Lakewood Highlands|CA,Tuolumne,38.0546,-120.2188,0
 Lakewood Hills|AL,Jefferson,33.4443,-86.8108,0;FL,Hillsborough,27.9567,-82.3083,0;IN,Vanderburgh,38.0023,-87.5136,0;SC,Spartanburg,34.9665,-82.2054,0
 Lakewood Manor|AL,Madison,34.7843,-86.5958,0;FL,Hillsborough,28.0013,-82.4487,0
-Lakewood Park|CA,Tuolumne,38.0516,-120.2135,0;FL,St. Lucie,27.4814,-80.3742,0;FL,St. Lucie,27.5431,-80.4023,12;IA,Scott,41.5792,-90.6765,0;MA,Worcester,42.5293,-71.8787,0;MS,Lee,34.2237,-88.6445,0;ND,Ramsey,48.0717,-98.9296,0;NY,Suffolk,40.9183,-72.7242,0;TN,Coffee,35.6486,-86.1354,12;NC,Durham,35.9856,-78.9256,z9;NC,Durham,35.9856,-78.9256,z9;NC,Durham,35.9856,-78.9256,z9;NC,Durham,35.9856,-78.9256,z9
+Lakewood Park|CA,Tuolumne,38.0516,-120.2135,0;FL,St. Lucie,27.4814,-80.3742,0;FL,St. Lucie,27.5431,-80.4023,12;IA,Scott,41.5792,-90.6765,0;MA,Worcester,42.5293,-71.8787,0;MS,Lee,34.2237,-88.6445,0;ND,Ramsey,48.0717,-98.9296,0;NY,Suffolk,40.9183,-72.7242,0;TN,Coffee,35.6486,-86.1354,12;NC,Durham,35.9856,-78.9256,z9
 Lakewood Pines|NC,Pitt,35.5857,-77.3814,0
 Lakewood Place|FL,Hillsborough,28.0191,-82.1411,0
 Lakewood Ranch|FL,Manatee,27.3863,-82.4332,15
@@ -1617,7 +1617,7 @@ Lansdowne Park|VA,Roanoke (city),37.2835,-79.9803,0
 Lansdowne Town Center|VA,Loudoun,39.0815,-77.4957,0
 Lanse|PA,Clearfield,40.9751,-78.1295,10
 Lansford|ND,Bottineau,48.6289,-101.3757,8;PA,Carbon,40.8318,-75.8824,12
-Lansing|AR,Crittenden,35.2504,-90.3868,0;FL,DeSoto,27.2567,-81.8890,0;IA,Allamakee,43.3622,-91.2165,10;IL,Cook,41.5648,-87.5389,15;KS,Leavenworth,39.2486,-94.9002,13;MI,Ingham,42.7325,-84.5555,17;MN,Mower,43.7452,-92.9702,9;NC,Ashe,36.4993,-81.5109,7;NY,Oswego,43.4431,-76.4499,0;NY,Tompkins,42.4842,-76.4799,12;OH,Belmont,40.0756,-80.7901,8;TX,Harrison,32.5079,-94.6263,0;WV,Fayette,38.0734,-81.0657,0;NC,Ashe,36.5000,-81.5105,z9;NC,Ashe,36.5000,-81.5105,z9;NC,Ashe,36.5000,-81.5105,z9;NC,Ashe,36.5000,-81.5105,z9
+Lansing|AR,Crittenden,35.2504,-90.3868,0;FL,DeSoto,27.2567,-81.8890,0;IA,Allamakee,43.3622,-91.2165,10;IL,Cook,41.5648,-87.5389,15;KS,Leavenworth,39.2486,-94.9002,13;MI,Ingham,42.7325,-84.5555,17;MN,Mower,43.7452,-92.9702,9;NC,Ashe,36.4993,-81.5109,7;NY,Oswego,43.4431,-76.4499,0;NY,Tompkins,42.4842,-76.4799,12;OH,Belmont,40.0756,-80.7901,8;TX,Harrison,32.5079,-94.6263,0;WV,Fayette,38.0734,-81.0657,0;NC,Ashe,36.5000,-81.5105,z9
 Lansing Station|NY,Tompkins,42.5770,-76.6094,0
 Lansingburgh|NY,Rensselaer,42.7845,-73.6696,0
 Lansingville|NY,Tompkins,42.5978,-76.5541,0
@@ -1996,12 +1996,12 @@ Laurel Lakes|SC,Aiken,33.5724,-81.9179,0;VA,Henrico,37.6490,-77.5150,0
 Laurel Lea|LA,East Baton Rouge,30.3755,-91.1209,0;UT,Weber,41.1822,-112.0491,0
 Laurel Manor|VA,Virginia Beach (city),36.8549,-76.0188,0
 Laurel Meadows|SC,Lexington,34.0007,-81.1423,0
-Laurel Mills|VA,Rappahannock,38.6482,-78.0892,0;VA,Rappahannock,38.6517,-78.0881,z9;VA,Rappahannock,38.6517,-78.0881,z9;VA,Rappahannock,38.6517,-78.0881,z9
+Laurel Mills|VA,Rappahannock,38.6482,-78.0892,0;VA,Rappahannock,38.6517,-78.0881,z9
 Laurel Mountain|PA,Westmoreland,40.2112,-79.1850,7
 Laurel Mountain Park|PA,Westmoreland,40.2112,-79.1850,0
 Laurel Mountain Village|PA,Somerset,40.1690,-79.1395,0
 Laurel Oaks|MD,Prince George's,39.0959,-76.8758,0
-Laurel Park|MA,Hampshire,42.3584,-72.6412,0;NC,Henderson,35.3137,-82.4935,11;NC,Watauga,36.1246,-81.6809,0;NJ,Middlesex,40.4571,-74.3135,0;PA,Union,40.8706,-77.1830,0;RI,Bristol,41.7187,-71.2631,0;SC,Charleston,32.7530,-79.9743,0;TN,Putnam,36.1742,-85.4661,0;VA,Henrico,37.6432,-77.4994,0;VA,Henry,36.6887,-79.8006,10;FL,Sarasota,27.3338,-82.5349,z9;FL,Sarasota,27.3338,-82.5349,z9;FL,Sarasota,27.3338,-82.5349,z9
+Laurel Park|MA,Hampshire,42.3584,-72.6412,0;NC,Henderson,35.3137,-82.4935,11;NC,Watauga,36.1246,-81.6809,0;NJ,Middlesex,40.4571,-74.3135,0;PA,Union,40.8706,-77.1830,0;RI,Bristol,41.7187,-71.2631,0;SC,Charleston,32.7530,-79.9743,0;TN,Putnam,36.1742,-85.4661,0;VA,Henrico,37.6432,-77.4994,0;VA,Henry,36.6887,-79.8006,10;FL,Sarasota,27.3338,-82.5349,z9
 Laurel Park Villas|NC,Henderson,35.3107,-82.4840,0
 Laurel Point|WV,Monongalia,39.6192,-80.0081,0
 Laurel Ridge|LA,Iberville,30.1624,-91.1170,0;NY,Orange,41.2336,-74.2050,0;OH,Muskingum,39.9924,-82.0074,0;TN,Bradley,35.1812,-84.8916,0;UT,Salt Lake,40.5813,-111.9872,0;VA,Montgomery,37.2685,-80.4484,0
@@ -2052,7 +2052,7 @@ Laurie|MO,Morgan,38.1992,-92.8335,10
 Laurier|WA,Ferry,48.9988,-118.2242,5
 Laurin|MT,Madison,45.3527,-112.1180,0
 Laurin Lake|NC,Scotland,34.7393,-79.5131,0
-Laurinburg|NC,Scotland,34.7740,-79.4628,14;NC,Scotland,34.7763,-79.4621,z9;NC,Scotland,34.7763,-79.4621,z9;NC,Scotland,34.7763,-79.4621,z9;NC,Scotland,34.7763,-79.4621,z9
+Laurinburg|NC,Scotland,34.7740,-79.4628,14;NC,Scotland,34.7763,-79.4621,z9
 Laurium|MI,Houghton,47.2374,-88.4432,11
 Laurys Station|PA,Lehigh,40.7232,-75.5302,10
 Lautz|TX,Sherman,36.1873,-102.0318,0
@@ -2143,7 +2143,7 @@ Lawrence Estates|GA,Douglas,33.8021,-84.6310,0;UT,Salt Lake,40.5763,-111.9424,0
 Lawrence Furnace|OH,Lawrence,38.6442,-82.6743,0
 Lawrence Hill|MD,Baltimore,39.3821,-76.4500,0
 Lawrence Junction|PA,Lawrence,40.9678,-80.3778,0
-Lawrence Park|NY,Westchester,40.9404,-73.8485,0;PA,Dauphin,40.3456,-76.8008,0;PA,Delaware,39.9682,-75.3413,0;PA,Erie,42.1523,-80.0231,10;NY,Westchester,40.9401,-73.8306,z9;NY,Westchester,40.9401,-73.8306,z9;NY,Westchester,40.9401,-73.8306,z9
+Lawrence Park|NY,Westchester,40.9404,-73.8485,0;PA,Dauphin,40.3456,-76.8008,0;PA,Delaware,39.9682,-75.3413,0;PA,Erie,42.1523,-80.0231,10;NY,Westchester,40.9401,-73.8306,z9
 Lawrence Springs|TX,Van Zandt,32.6426,-95.7875,0
 Lawrence Welk Resort Village|CA,San Diego,33.2317,-117.1398,0
 Lawrenceburg|IA,Warren,41.2272,-93.5485,0;IN,Dearborn,39.0909,-84.8500,12;KY,Anderson,38.0373,-84.8966,14;MO,Lawrence,37.2445,-93.6602,0;PA,Armstrong,41.0912,-79.6848,0;TN,Lawrence,35.2423,-87.3347,14
@@ -2151,7 +2151,7 @@ Lawrenceburg Junction|IN,Dearborn,39.1306,-84.8425,0
 Lawrenceport|IN,Lawrence,38.7512,-86.3878,8
 Lawrences Mill|GA,Pike,32.9835,-84.4996,0
 Lawrenceton|MO,Ste. Genevieve,37.9651,-90.3051,0
-Lawrenceville|AL,Henry,31.6577,-85.2691,0;AR,Monroe,34.5093,-91.1810,0;GA,Gwinnett,33.9562,-83.9880,15;IL,Lawrence,38.7292,-87.6817,12;IN,Dearborn,39.2778,-85.0394,0;KY,Grant,38.5681,-84.6499,0;NJ,Mercer,40.2973,-74.7296,9;NY,Greene,42.2281,-73.9832,0;NY,St. Lawrence,44.7751,-74.6496,0;NY,Ulster,41.8406,-74.1029,0;OH,Clark,39.9867,-83.8785,8;OH,Tuscarawas,40.6501,-81.4443,x;PA,Allegheny,40.4676,-79.9606,0;PA,Lackawanna,41.3559,-75.7477,0;PA,Tioga,41.9976,-77.1261,9;VA,Brunswick,36.7576,-77.8469,10;WV,Hancock,40.6176,-80.5437,0;VA,Brunswick,36.7587,-77.8478,z9;VA,Brunswick,36.7587,-77.8478,z9;VA,Brunswick,36.7587,-77.8478,z9
+Lawrenceville|AL,Henry,31.6577,-85.2691,0;AR,Monroe,34.5093,-91.1810,0;GA,Gwinnett,33.9562,-83.9880,15;IL,Lawrence,38.7292,-87.6817,12;IN,Dearborn,39.2778,-85.0394,0;KY,Grant,38.5681,-84.6499,0;NJ,Mercer,40.2973,-74.7296,9;NY,Greene,42.2281,-73.9832,0;NY,St. Lawrence,44.7751,-74.6496,0;NY,Ulster,41.8406,-74.1029,0;OH,Clark,39.9867,-83.8785,8;OH,Tuscarawas,40.6501,-81.4443,x;PA,Allegheny,40.4676,-79.9606,0;PA,Lackawanna,41.3559,-75.7477,0;PA,Tioga,41.9976,-77.1261,9;VA,Brunswick,36.7576,-77.8469,10;WV,Hancock,40.6176,-80.5437,0;VA,Brunswick,36.7587,-77.8478,z9
 Lawrenceville Hills|VA,Brunswick,36.7438,-77.8586,0
 Lawrie|OK,Logan,35.9567,-97.4234,0
 Lawry|ME,Knox,44.0056,-69.3431,0
@@ -2243,93 +2243,93 @@ Lazy Oak Corner|VA,Surry,37.1185,-76.8952,0
 Lazy Oaks|FL,Hillsborough,28.0563,-82.2248,0
 Lazy V Lake Acres|AL,St. Clair,33.6368,-86.4514,0
 Lazy Y U|AZ,Mohave,35.1369,-113.9685,13
-Lawson State Community College|AL,Jefferson,33.4508,-86.8888,y11;AL,Jefferson,33.4508,-86.8888,y11;AL,Jefferson,33.4508,-86.8888,y11;AL,Jefferson,33.4508,-86.8888,y11
-LaPaz Community College District|AZ,Yuma,32.6893,-114.4960,y13,Arizona Western College;AZ,Yuma,32.6893,-114.4960,y13,Arizona Western College;AZ,Yuma,32.6893,-114.4960,y13,Arizona Western College;AZ,Yuma,32.6893,-114.4960,y13,Arizona Western College
-La Paz Counties Community College District|AZ,Yuma,32.6893,-114.4960,y13,Arizona Western College;AZ,Yuma,32.6893,-114.4960,y13,Arizona Western College;AZ,Yuma,32.6893,-114.4960,y13,Arizona Western College;AZ,Yuma,32.6893,-114.4960,y13,Arizona Western College
-Laguna College of Art and Design|CA,Orange,33.5614,-117.7726,y8;CA,Orange,33.5614,-117.7726,y8;CA,Orange,33.5614,-117.7726,y8;CA,Orange,33.5614,-117.7726,y8
-Lake Tahoe Community College|CA,El Dorado,38.9268,-119.9726,y11;CA,El Dorado,38.9268,-119.9726,y11;CA,El Dorado,38.9268,-119.9726,y11;CA,El Dorado,38.9268,-119.9726,y11
-Laney College|CA,Alameda,37.7973,-122.2628,y13;CA,Alameda,37.7973,-122.2628,y13;CA,Alameda,37.7973,-122.2628,y13;CA,Alameda,37.7973,-122.2628,y13
-Lassen Community College|CA,Lassen,40.4321,-120.6333,y11;CA,Lassen,40.4321,-120.6333,y11;CA,Lassen,40.4321,-120.6333,y11;CA,Lassen,40.4321,-120.6333,y11
-Latin American Bible Institute|CA,Los Angeles,34.0310,-117.9896,y8;CA,Los Angeles,34.0310,-117.9896,y8;CA,Los Angeles,34.0310,-117.9896,y8;CA,Los Angeles,34.0310,-117.9896,y8
-LABI College|CA,Los Angeles,34.0310,-117.9896,y8,Latin American Bible Institute;CA,Los Angeles,34.0310,-117.9896,y8,Latin American Bible Institute;CA,Los Angeles,34.0310,-117.9896,y8,Latin American Bible Institute;CA,Los Angeles,34.0310,-117.9896,y8,Latin American Bible Institute
-La Sierra University|CA,Riverside,33.9107,-117.5001,y11;CA,Riverside,33.9107,-117.5001,y11;CA,Riverside,33.9107,-117.5001,y11;CA,Riverside,33.9107,-117.5001,y11
-LA Pierce College|CA,Los Angeles,34.1839,-118.5751,y14,Los Angeles Pierce College;CA,Los Angeles,34.1839,-118.5751,y14,Los Angeles Pierce College;CA,Los Angeles,34.1839,-118.5751,y14,Los Angeles Pierce College;CA,Los Angeles,34.1839,-118.5751,y14,Los Angeles Pierce College
-LAPC|CA,Los Angeles,34.1839,-118.5751,y14,Los Angeles Pierce College;CA,Los Angeles,34.1839,-118.5751,y14,Los Angeles Pierce College;CA,Los Angeles,34.1839,-118.5751,y14,Los Angeles Pierce College;CA,Los Angeles,34.1839,-118.5751,y14,Los Angeles Pierce College
-LA Valley College|CA,Los Angeles,34.1752,-118.4217,y14,Los Angeles Valley College;CA,Los Angeles,34.1752,-118.4217,y14,Los Angeles Valley College;CA,Los Angeles,34.1752,-118.4217,y14,Los Angeles Valley College;CA,Los Angeles,34.1752,-118.4217,y14,Los Angeles Valley College
-L.A. County School of Nursing|CA,Los Angeles,34.0626,-118.2119,y8,Los Angeles County College of Nursing and Allied Health;CA,Los Angeles,34.0626,-118.2119,y8,Los Angeles County College of Nursing and Allied Health;CA,Los Angeles,34.0626,-118.2119,y8,Los Angeles County College of Nursing and Allied Health;CA,Los Angeles,34.0626,-118.2119,y8,Los Angeles County College of Nursing and Allied Health
-Lamar Community College|CO,Prowers,38.0689,-102.6161,y8;CO,Prowers,38.0689,-102.6161,y8;CO,Prowers,38.0689,-102.6161,y8;CO,Prowers,38.0689,-102.6161,y8
-Lake-Sumter State College|FL,Lake,28.8286,-81.7972,y13;FL,Lake,28.8286,-81.7972,y13;FL,Lake,28.8286,-81.7972,y13;FL,Lake,28.8286,-81.7972,y13
-LaGrange College|GA,Troup,33.0386,-85.0431,y8;GA,Troup,33.0386,-85.0431,y8;GA,Troup,33.0386,-85.0431,y8;GA,Troup,33.0386,-85.0431,y8
-Lanier Technical College|GA,Hall,34.3303,-83.7781,y13;GA,Hall,34.3303,-83.7781,y13;GA,Hall,34.3303,-83.7781,y13;GA,Hall,34.3303,-83.7781,y13
-Lake Forest College|IL,Lake,42.2496,-87.8275,y11;IL,Lake,42.2496,-87.8275,y11;IL,Lake,42.2496,-87.8275,y11;IL,Lake,42.2496,-87.8275,y11
-Lake Forest Graduate School of Management|IL,Lake,42.2434,-87.8932,y8;IL,Lake,42.2434,-87.8932,y8;IL,Lake,42.2434,-87.8932,y8;IL,Lake,42.2434,-87.8932,y8
-Lake Land College|IL,Coles,39.4170,-88.3808,y11;IL,Coles,39.4170,-88.3808,y11;IL,Coles,39.4170,-88.3808,y11;IL,Coles,39.4170,-88.3808,y11
-Lakeview College of Nursing|IL,Vermilion,40.1386,-87.6444,y8;IL,Vermilion,40.1386,-87.6444,y8;IL,Vermilion,40.1386,-87.6444,y8;IL,Vermilion,40.1386,-87.6444,y8
-Labette Community College|KS,Labette,37.3391,-95.2554,y11;KS,Labette,37.3391,-95.2554,y11;KS,Labette,37.3391,-95.2554,y11;KS,Labette,37.3391,-95.2554,y11
-LA Tech|LA,Lincoln,32.5283,-92.6500,y14,Louisiana Tech University;LA,Lincoln,32.5283,-92.6500,y14,Louisiana Tech University;LA,Lincoln,32.5283,-92.6500,y14,Louisiana Tech University;LA,Lincoln,32.5283,-92.6500,y14,Louisiana Tech University
-Landing School|ME,York,43.3805,-70.5036,y8;ME,York,43.3805,-70.5036,y8;ME,York,43.3805,-70.5036,y8;ME,York,43.3805,-70.5036,y8
-Laboure College of Healthcare|MA,Norfolk,42.2609,-71.0583,y8;MA,Norfolk,42.2609,-71.0583,y8;MA,Norfolk,42.2609,-71.0583,y8;MA,Norfolk,42.2609,-71.0583,y8
-Lasell University|MA,Middlesex,42.3421,-71.2435,y11;MA,Middlesex,42.3421,-71.2435,y11;MA,Middlesex,42.3421,-71.2435,y11;MA,Middlesex,42.3421,-71.2435,y11
-Lawrence Memorial Hospital School of Nursing|MA,Middlesex,42.4258,-71.1110,y8;MA,Middlesex,42.4258,-71.1110,y8;MA,Middlesex,42.4258,-71.1110,y8;MA,Middlesex,42.4258,-71.1110,y8
-Lawrence Memorial|MA,Middlesex,42.4258,-71.1110,y8,Lawrence Memorial Hospital School of Nursing;MA,Middlesex,42.4258,-71.1110,y8,Lawrence Memorial Hospital School of Nursing;MA,Middlesex,42.4258,-71.1110,y8,Lawrence Memorial Hospital School of Nursing;MA,Middlesex,42.4258,-71.1110,y8,Lawrence Memorial Hospital School of Nursing
-Lake Michigan College|MI,Berrien,42.0973,-86.3934,y11;MI,Berrien,42.0973,-86.3934,y11;MI,Berrien,42.0973,-86.3934,y11;MI,Berrien,42.0973,-86.3934,y11
-Lake Superior State University|MI,Chippewa,46.4928,-84.3656,y11;MI,Chippewa,46.4928,-84.3656,y11;MI,Chippewa,46.4928,-84.3656,y11;MI,Chippewa,46.4928,-84.3656,y11
-Lansing Community College|MI,Ingham,42.7384,-84.5516,y13;MI,Ingham,42.7384,-84.5516,y13;MI,Ingham,42.7384,-84.5516,y13;MI,Ingham,42.7384,-84.5516,y13
-Lawrence Technological University|MI,Oakland,42.4741,-83.2500,y11;MI,Oakland,42.4741,-83.2500,y11;MI,Oakland,42.4741,-83.2500,y11;MI,Oakland,42.4741,-83.2500,y11
-Lake Superior College|MN,St. Louis,46.7846,-92.1452,y11;MN,St. Louis,46.7846,-92.1452,y11;MN,St. Louis,46.7846,-92.1452,y11;MN,St. Louis,46.7846,-92.1452,y11
-Lakes Region Community College|NH,Belknap,43.5076,-71.4626,y8;NH,Belknap,43.5076,-71.4626,y8;NH,Belknap,43.5076,-71.4626,y8;NH,Belknap,43.5076,-71.4626,y8
-LaGuardia|NY,Queens,40.7445,-73.9351,y14,CUNY LaGuardia Community College;NY,Queens,40.7445,-73.9351,y14,CUNY LaGuardia Community College;NY,Queens,40.7445,-73.9351,y14,CUNY LaGuardia Community College;NY,Queens,40.7445,-73.9351,y14,CUNY LaGuardia Community College
-LaGuardia CC|NY,Queens,40.7445,-73.9351,y14,CUNY LaGuardia Community College;NY,Queens,40.7445,-73.9351,y14,CUNY LaGuardia Community College;NY,Queens,40.7445,-73.9351,y14,CUNY LaGuardia Community College;NY,Queens,40.7445,-73.9351,y14,CUNY LaGuardia Community College
-LaGuardia Community College|NY,Queens,40.7445,-73.9351,y14,CUNY LaGuardia Community College;NY,Queens,40.7445,-73.9351,y14,CUNY LaGuardia Community College;NY,Queens,40.7445,-73.9351,y14,CUNY LaGuardia Community College;NY,Queens,40.7445,-73.9351,y14,CUNY LaGuardia Community College
-Lake Region State College|ND,Ramsey,48.1279,-98.8690,y11;ND,Ramsey,48.1279,-98.8690,y11;ND,Ramsey,48.1279,-98.8690,y11;ND,Ramsey,48.1279,-98.8690,y11
-Lake Erie College|OH,Lake,41.7178,-81.2518,y11;OH,Lake,41.7178,-81.2518,y11;OH,Lake,41.7178,-81.2518,y11;OH,Lake,41.7178,-81.2518,y11
-Lakeland Community College|OH,Lake,41.6375,-81.3647,y11;OH,Lake,41.6375,-81.3647,y11;OH,Lake,41.6375,-81.3647,y11;OH,Lake,41.6375,-81.3647,y11
-Lakeland College|OH,Lake,41.6375,-81.3647,y11,Lakeland Community College;OH,Lake,41.6375,-81.3647,y11,Lakeland Community College;OH,Lake,41.6375,-81.3647,y11,Lakeland Community College;OH,Lake,41.6375,-81.3647,y11,Lakeland Community College
-Langston University|OK,Logan,35.9440,-97.2603,y11;OK,Logan,35.9440,-97.2603,y11;OK,Logan,35.9440,-97.2603,y11;OK,Logan,35.9440,-97.2603,y11
-Lane Community College|OR,Lane,44.0093,-123.0326,y13;OR,Lane,44.0093,-123.0326,y13;OR,Lane,44.0093,-123.0326,y13;OR,Lane,44.0093,-123.0326,y13
-La Roche University|PA,Allegheny,40.5686,-80.0149,y11;PA,Allegheny,40.5686,-80.0149,y11;PA,Allegheny,40.5686,-80.0149,y11;PA,Allegheny,40.5686,-80.0149,y11
-La Salle University|PA,Philadelphia,40.0380,-75.1531,y11;PA,Philadelphia,40.0380,-75.1531,y11;PA,Philadelphia,40.0380,-75.1531,y11;PA,Philadelphia,40.0380,-75.1531,y11
-Lackawanna College|PA,Lackawanna,41.4116,-75.6590,y11;PA,Lackawanna,41.4116,-75.6590,y11;PA,Lackawanna,41.4116,-75.6590,y11;PA,Lackawanna,41.4116,-75.6590,y11
-Lafayette College|PA,Northampton,40.6996,-75.2098,y11;PA,Northampton,40.6996,-75.2098,y11;PA,Northampton,40.6996,-75.2098,y11;PA,Northampton,40.6996,-75.2098,y11
-Lancaster Bible College|PA,Lancaster,40.0753,-76.2878,y11;PA,Lancaster,40.0753,-76.2878,y11;PA,Lancaster,40.0753,-76.2878,y11;PA,Lancaster,40.0753,-76.2878,y11
-Lancaster Theological Seminary|PA,Lancaster,40.0452,-76.3176,y8;PA,Lancaster,40.0452,-76.3176,y8;PA,Lancaster,40.0452,-76.3176,y8;PA,Lancaster,40.0452,-76.3176,y8
-Lander University|SC,Greenwood,34.1999,-82.1647,y11;SC,Greenwood,34.1999,-82.1647,y11;SC,Greenwood,34.1999,-82.1647,y11;SC,Greenwood,34.1999,-82.1647,y11
-Lake Area Technical College|SD,Codington,44.9017,-97.0952,y11;SD,Codington,44.9017,-97.0952,y11;SD,Codington,44.9017,-97.0952,y11;SD,Codington,44.9017,-97.0952,y11
-LATC|SD,Codington,44.9017,-97.0952,y11,Lake Area Technical College;SD,Codington,44.9017,-97.0952,y11,Lake Area Technical College;SD,Codington,44.9017,-97.0952,y11,Lake Area Technical College;SD,Codington,44.9017,-97.0952,y11,Lake Area Technical College
-Lake Area Tech|SD,Codington,44.9017,-97.0952,y11,Lake Area Technical College;SD,Codington,44.9017,-97.0952,y11,Lake Area Technical College;SD,Codington,44.9017,-97.0952,y11,Lake Area Technical College;SD,Codington,44.9017,-97.0952,y11,Lake Area Technical College
-Lane College|TN,Madison,35.6274,-88.8065,y8;TN,Madison,35.6274,-88.8065,y8;TN,Madison,35.6274,-88.8065,y8;TN,Madison,35.6274,-88.8065,y8
-Lamar University|TX,Jefferson,30.0427,-94.0722,y14;TX,Jefferson,30.0427,-94.0722,y14;TX,Jefferson,30.0427,-94.0722,y14;TX,Jefferson,30.0427,-94.0722,y14
-Lamar State College-Orange|TX,Orange,30.0922,-93.7322,y11;TX,Orange,30.0922,-93.7322,y11;TX,Orange,30.0922,-93.7322,y11;TX,Orange,30.0922,-93.7322,y11
-Lamar State College-Port Arthur|TX,Jefferson,29.8804,-93.9259,y11;TX,Jefferson,29.8804,-93.9259,y11;TX,Jefferson,29.8804,-93.9259,y11;TX,Jefferson,29.8804,-93.9259,y11
-Laredo College|TX,Webb,27.5065,-99.5208,y14;TX,Webb,27.5065,-99.5208,y14;TX,Webb,27.5065,-99.5208,y14;TX,Webb,27.5065,-99.5208,y14
-Laurel Ridge Community College|VA,Frederick,39.0360,-78.2673,y13;VA,Frederick,39.0360,-78.2673,y13;VA,Frederick,39.0360,-78.2673,y13;VA,Frederick,39.0360,-78.2673,y13
-Lake Washington Institute of Technology|WA,King,47.7051,-122.1671,y11;WA,King,47.7051,-122.1671,y11;WA,King,47.7051,-122.1671,y11;WA,King,47.7051,-122.1671,y11
-Lakeland University|WI,Sheboygan,43.8416,-87.8834,y11;WI,Sheboygan,43.8416,-87.8834,y11;WI,Sheboygan,43.8416,-87.8834,y11;WI,Sheboygan,43.8416,-87.8834,y11
-Lakeshore Technical College|WI,Manitowoc,43.9248,-87.7545,y11;WI,Manitowoc,43.9248,-87.7545,y11;WI,Manitowoc,43.9248,-87.7545,y11;WI,Manitowoc,43.9248,-87.7545,y11
-Lawrence University|WI,Outagamie,44.2613,-88.3978,y11;WI,Outagamie,44.2613,-88.3978,y11;WI,Outagamie,44.2613,-88.3978,y11;WI,Outagamie,44.2613,-88.3978,y11
-Laramie County Community College|WY,Laramie,41.1043,-104.7788,y11;WY,Laramie,41.1043,-104.7788,y11;WY,Laramie,41.1043,-104.7788,y11;WY,Laramie,41.1043,-104.7788,y11
-Landmark College|VT,Windham,42.9772,-72.5125,y8;VT,Windham,42.9772,-72.5125,y8;VT,Windham,42.9772,-72.5125,y8;VT,Windham,42.9772,-72.5125,y8
-Lac Courte Oreilles Ojibwe University|WI,Sawyer,45.9423,-91.3650,y8;WI,Sawyer,45.9423,-91.3650,y8;WI,Sawyer,45.9423,-91.3650,y8;WI,Sawyer,45.9423,-91.3650,y8
-Las Positas College|CA,Alameda,37.7109,-121.8006,y13;CA,Alameda,37.7109,-121.8006,y13;CA,Alameda,37.7109,-121.8006,y13;CA,Alameda,37.7109,-121.8006,y13
-Lake Erie College of Osteopathic Medicine|PA,Erie,42.0807,-80.1060,y11;PA,Erie,42.0807,-80.1060,y11;PA,Erie,42.0807,-80.1060,y11;PA,Erie,42.0807,-80.1060,y11
-Lancaster County Career and Technology Center|PA,Lancaster,39.9848,-76.2662,y8;PA,Lancaster,39.9848,-76.2662,y8;PA,Lancaster,39.9848,-76.2662,y8;PA,Lancaster,39.9848,-76.2662,y8
-Lamar Institute of Technology|TX,Jefferson,30.0479,-94.0771,y13;TX,Jefferson,30.0479,-94.0771,y13;TX,Jefferson,30.0479,-94.0771,y13;TX,Jefferson,30.0479,-94.0771,y13
-Lakewood University|OH,Cuyahoga,41.5301,-81.5613,y8;OH,Cuyahoga,41.5301,-81.5613,y8;OH,Cuyahoga,41.5301,-81.5613,y8;OH,Cuyahoga,41.5301,-81.5613,y8
-Larkin University|FL,Miami-Dade,25.9431,-80.2005,y8;FL,Miami-Dade,25.9431,-80.2005,y8;FL,Miami-Dade,25.9431,-80.2005,y8;FL,Miami-Dade,25.9431,-80.2005,y8
-Ladies' Mile|NY,New York,40.7399,-73.9919,z9;NY,New York,40.7399,-73.9919,z9;NY,New York,40.7399,-73.9919,z9;NY,New York,40.7399,-73.9919,z9
-La Jolla Park Coastal|CA,San Diego,32.8485,-117.2747,z9;CA,San Diego,32.8485,-117.2747,z9;CA,San Diego,32.8485,-117.2747,z9
-Larkspur Downtown|CA,Marin,37.9346,-122.5350,z9;CA,Marin,37.9346,-122.5350,z9;CA,Marin,37.9346,-122.5350,z9
-Laws Narrow Gauge Railroad|CA,Inyo,37.4016,-118.3482,z9;CA,Inyo,37.4016,-118.3482,z9;CA,Inyo,37.4016,-118.3482,z9
-Langston Golf Course|DC,District of Columbia,38.9038,-76.9643,z9;DC,District of Columbia,38.9038,-76.9643,z9;DC,District of Columbia,38.9038,-76.9643,z9
-Lake Adair-Lake Concord|FL,Orange,28.5597,-81.3908,z9;FL,Orange,28.5597,-81.3908,z9;FL,Orange,28.5597,-81.3908,z9
-Lake Eola Heights|FL,Orange,28.5495,-81.3706,z9;FL,Orange,28.5495,-81.3706,z9;FL,Orange,28.5495,-81.3706,z9
-Lake Lawsona|FL,Orange,28.5429,-81.3629,z9;FL,Orange,28.5429,-81.3629,z9;FL,Orange,28.5429,-81.3629,z9
-Lake Lillian Neighborhood|FL,Marion,29.0621,-82.0517,z9;FL,Marion,29.0621,-82.0517,z9;FL,Marion,29.0621,-82.0517,z9
-Lamolithic|FL,Sarasota,27.2692,-82.5554,z9;FL,Sarasota,27.2692,-82.5554,z9;FL,Sarasota,27.2692,-82.5554,z9
-Laroe Family Homestead|FL,Lake,28.8542,-81.6539,z9;FL,Lake,28.8542,-81.6539,z9;FL,Lake,28.8542,-81.6539,z9
-Lakeside Mills|NC,Alamance,36.1051,-79.4388,z9;NC,Alamance,36.1051,-79.4388,z9;NC,Alamance,36.1051,-79.4388,z9
-Lake George Battlefield Park|NY,Warren,43.4175,-73.7036,z9;NY,Warren,43.4175,-73.7036,z9;NY,Warren,43.4175,-73.7036,z9
-Laburnum Park|VA,Richmond (city),37.5814,-77.4562,z9;VA,Richmond (city),37.5814,-77.4562,z9;VA,Richmond (city),37.5814,-77.4562,z9
-Lake Anne Village Center|VA,Fairfax,38.9663,-77.3385,z9;VA,Fairfax,38.9663,-77.3385,z9;VA,Fairfax,38.9663,-77.3385,z9
-Langley Fork|VA,Fairfax,38.9463,-77.1595,z9;VA,Fairfax,38.9463,-77.1595,z9;VA,Fairfax,38.9463,-77.1595,z9
-Laurel Industrial School|VA,Henrico,37.6433,-77.5100,z9;VA,Henrico,37.6433,-77.5100,z9;VA,Henrico,37.6433,-77.5100,z9
+Lawson State Community College|AL,Jefferson,33.4508,-86.8888,y11
+LaPaz Community College District|AZ,Yuma,32.6893,-114.4960,y13,Arizona Western College
+La Paz Counties Community College District|AZ,Yuma,32.6893,-114.4960,y13,Arizona Western College
+Laguna College of Art and Design|CA,Orange,33.5614,-117.7726,y8
+Lake Tahoe Community College|CA,El Dorado,38.9268,-119.9726,y11
+Laney College|CA,Alameda,37.7973,-122.2628,y13
+Lassen Community College|CA,Lassen,40.4321,-120.6333,y11
+Latin American Bible Institute|CA,Los Angeles,34.0310,-117.9896,y8
+LABI College|CA,Los Angeles,34.0310,-117.9896,y8,Latin American Bible Institute
+La Sierra University|CA,Riverside,33.9107,-117.5001,y11
+LA Pierce College|CA,Los Angeles,34.1839,-118.5751,y14,Los Angeles Pierce College
+LAPC|CA,Los Angeles,34.1839,-118.5751,y14,Los Angeles Pierce College
+LA Valley College|CA,Los Angeles,34.1752,-118.4217,y14,Los Angeles Valley College
+L.A. County School of Nursing|CA,Los Angeles,34.0626,-118.2119,y8,Los Angeles County College of Nursing and Allied Health
+Lamar Community College|CO,Prowers,38.0689,-102.6161,y8
+Lake-Sumter State College|FL,Lake,28.8286,-81.7972,y13
+LaGrange College|GA,Troup,33.0386,-85.0431,y8
+Lanier Technical College|GA,Hall,34.3303,-83.7781,y13
+Lake Forest College|IL,Lake,42.2496,-87.8275,y11
+Lake Forest Graduate School of Management|IL,Lake,42.2434,-87.8932,y8
+Lake Land College|IL,Coles,39.4170,-88.3808,y11
+Lakeview College of Nursing|IL,Vermilion,40.1386,-87.6444,y8
+Labette Community College|KS,Labette,37.3391,-95.2554,y11
+LA Tech|LA,Lincoln,32.5283,-92.6500,y14,Louisiana Tech University
+Landing School|ME,York,43.3805,-70.5036,y8
+Laboure College of Healthcare|MA,Norfolk,42.2609,-71.0583,y8
+Lasell University|MA,Middlesex,42.3421,-71.2435,y11
+Lawrence Memorial Hospital School of Nursing|MA,Middlesex,42.4258,-71.1110,y8
+Lawrence Memorial|MA,Middlesex,42.4258,-71.1110,y8,Lawrence Memorial Hospital School of Nursing
+Lake Michigan College|MI,Berrien,42.0973,-86.3934,y11
+Lake Superior State University|MI,Chippewa,46.4928,-84.3656,y11
+Lansing Community College|MI,Ingham,42.7384,-84.5516,y13
+Lawrence Technological University|MI,Oakland,42.4741,-83.2500,y11
+Lake Superior College|MN,St. Louis,46.7846,-92.1452,y11
+Lakes Region Community College|NH,Belknap,43.5076,-71.4626,y8
+LaGuardia|NY,Queens,40.7445,-73.9351,y14,CUNY LaGuardia Community College
+LaGuardia CC|NY,Queens,40.7445,-73.9351,y14,CUNY LaGuardia Community College
+LaGuardia Community College|NY,Queens,40.7445,-73.9351,y14,CUNY LaGuardia Community College
+Lake Region State College|ND,Ramsey,48.1279,-98.8690,y11
+Lake Erie College|OH,Lake,41.7178,-81.2518,y11
+Lakeland Community College|OH,Lake,41.6375,-81.3647,y11
+Lakeland College|OH,Lake,41.6375,-81.3647,y11,Lakeland Community College
+Langston University|OK,Logan,35.9440,-97.2603,y11
+Lane Community College|OR,Lane,44.0093,-123.0326,y13
+La Roche University|PA,Allegheny,40.5686,-80.0149,y11
+La Salle University|PA,Philadelphia,40.0380,-75.1531,y11
+Lackawanna College|PA,Lackawanna,41.4116,-75.6590,y11
+Lafayette College|PA,Northampton,40.6996,-75.2098,y11
+Lancaster Bible College|PA,Lancaster,40.0753,-76.2878,y11
+Lancaster Theological Seminary|PA,Lancaster,40.0452,-76.3176,y8
+Lander University|SC,Greenwood,34.1999,-82.1647,y11
+Lake Area Technical College|SD,Codington,44.9017,-97.0952,y11
+LATC|SD,Codington,44.9017,-97.0952,y11,Lake Area Technical College
+Lake Area Tech|SD,Codington,44.9017,-97.0952,y11,Lake Area Technical College
+Lane College|TN,Madison,35.6274,-88.8065,y8
+Lamar University|TX,Jefferson,30.0427,-94.0722,y14
+Lamar State College-Orange|TX,Orange,30.0922,-93.7322,y11
+Lamar State College-Port Arthur|TX,Jefferson,29.8804,-93.9259,y11
+Laredo College|TX,Webb,27.5065,-99.5208,y14
+Laurel Ridge Community College|VA,Frederick,39.0360,-78.2673,y13
+Lake Washington Institute of Technology|WA,King,47.7051,-122.1671,y11
+Lakeland University|WI,Sheboygan,43.8416,-87.8834,y11
+Lakeshore Technical College|WI,Manitowoc,43.9248,-87.7545,y11
+Lawrence University|WI,Outagamie,44.2613,-88.3978,y11
+Laramie County Community College|WY,Laramie,41.1043,-104.7788,y11
+Landmark College|VT,Windham,42.9772,-72.5125,y8
+Lac Courte Oreilles Ojibwe University|WI,Sawyer,45.9423,-91.3650,y8
+Las Positas College|CA,Alameda,37.7109,-121.8006,y13
+Lake Erie College of Osteopathic Medicine|PA,Erie,42.0807,-80.1060,y11
+Lancaster County Career and Technology Center|PA,Lancaster,39.9848,-76.2662,y8
+Lamar Institute of Technology|TX,Jefferson,30.0479,-94.0771,y13
+Lakewood University|OH,Cuyahoga,41.5301,-81.5613,y8
+Larkin University|FL,Miami-Dade,25.9431,-80.2005,y8
+Ladies' Mile|NY,New York,40.7399,-73.9919,z9
+La Jolla Park Coastal|CA,San Diego,32.8485,-117.2747,z9
+Larkspur Downtown|CA,Marin,37.9346,-122.5350,z9
+Laws Narrow Gauge Railroad|CA,Inyo,37.4016,-118.3482,z9
+Langston Golf Course|DC,District of Columbia,38.9038,-76.9643,z9
+Lake Adair-Lake Concord|FL,Orange,28.5597,-81.3908,z9
+Lake Eola Heights|FL,Orange,28.5495,-81.3706,z9
+Lake Lawsona|FL,Orange,28.5429,-81.3629,z9
+Lake Lillian Neighborhood|FL,Marion,29.0621,-82.0517,z9
+Lamolithic|FL,Sarasota,27.2692,-82.5554,z9
+Laroe Family Homestead|FL,Lake,28.8542,-81.6539,z9
+Lakeside Mills|NC,Alamance,36.1051,-79.4388,z9
+Lake George Battlefield Park|NY,Warren,43.4175,-73.7036,z9
+Laburnum Park|VA,Richmond (city),37.5814,-77.4562,z9
+Lake Anne Village Center|VA,Fairfax,38.9663,-77.3385,z9
+Langley Fork|VA,Fairfax,38.9463,-77.1595,z9
+Laurel Industrial School|VA,Henrico,37.6433,-77.5100,z9

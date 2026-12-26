@@ -1,7 +1,7 @@
 C T Lewis Acres|FL,Hillsborough,27.9624,-82.1734,0
-CT State|CT,Capitol,41.7684,-72.6727,y15,Connecticut State Community College;CT,Capitol,41.7684,-72.6727,y15,Connecticut State Community College;CT,Capitol,41.7684,-72.6727,y15,Connecticut State Community College;CT,Capitol,41.7684,-72.6727,y15,Connecticut State Community College
-CTU|IL,Cook,41.7979,-87.5860,y8,Catholic Theological Union at Chicago;IL,Cook,41.7979,-87.5860,y8,Catholic Theological Union at Chicago;IL,Cook,41.7979,-87.5860,y8,Catholic Theological Union at Chicago;IL,Cook,41.7979,-87.5860,y8,Catholic Theological Union at Chicago
-CTS|MO,St. Louis,38.6431,-90.4513,y8,Covenant Theological Seminary;MO,St. Louis,38.6431,-90.4513,y8,Covenant Theological Seminary;MO,St. Louis,38.6431,-90.4513,y8,Covenant Theological Seminary;MO,St. Louis,38.6431,-90.4513,y8,Covenant Theological Seminary
-CTC|OH,Hamilton,39.1499,-84.5369,y13,Cincinnati State Technical and Community College;OH,Hamilton,39.1499,-84.5369,y13,Cincinnati State Technical and Community College;OH,Hamilton,39.1499,-84.5369,y13,Cincinnati State Technical and Community College;OH,Hamilton,39.1499,-84.5369,y13,Cincinnati State Technical and Community College
-CTI|PA,Cambria,40.3017,-78.9470,y8,Commonwealth Technical Institute;PA,Cambria,40.3017,-78.9470,y8,Commonwealth Technical Institute;PA,Cambria,40.3017,-78.9470,y8,Commonwealth Technical Institute;PA,Cambria,40.3017,-78.9470,y8,Commonwealth Technical Institute
-CTX|TX,Travis,30.4202,-97.8357,y11,Concordia University Texas;TX,Travis,30.4202,-97.8357,y11,Concordia University Texas;TX,Travis,30.4202,-97.8357,y11,Concordia University Texas;TX,Travis,30.4202,-97.8357,y11,Concordia University Texas
+CT State|CT,Capitol,41.7684,-72.6727,y15,Connecticut State Community College
+CTU|IL,Cook,41.7979,-87.5860,y8,Catholic Theological Union at Chicago
+CTS|MO,St. Louis,38.6431,-90.4513,y8,Covenant Theological Seminary
+CTC|OH,Hamilton,39.1499,-84.5369,y13,Cincinnati State Technical and Community College
+CTI|PA,Cambria,40.3017,-78.9470,y8,Commonwealth Technical Institute
+CTX|TX,Travis,30.4202,-97.8357,y11,Concordia University Texas

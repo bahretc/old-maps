@@ -17,4 +17,4 @@ Ewings Mill|PA,Indiana,40.5753,-78.9923,0
 Ewingsville|PA,Allegheny,40.3995,-80.1126,0;TN,Wilson,35.9742,-86.1736,x
 Ewington|IL,Effingham,39.1017,-88.5973,0;IN,Decatur,39.3264,-85.5680,0;KY,Montgomery,38.0834,-83.9013,0;OH,Gallia,39.0095,-82.3529,0
 Ewingville|MD,Cecil,39.6973,-75.9072,x;MD,Queen Anne's,39.2009,-75.9824,0;NJ,Mercer,40.2771,-74.7807,0;TN,Williamson,35.9217,-86.8578,0
-EWU|WA,Spokane,47.4907,-117.5838,y14,Eastern Washington University;WA,Spokane,47.4907,-117.5838,y14,Eastern Washington University;WA,Spokane,47.4907,-117.5838,y14,Eastern Washington University;WA,Spokane,47.4907,-117.5838,y14,Eastern Washington University
+EWU|WA,Spokane,47.4907,-117.5838,y14,Eastern Washington University

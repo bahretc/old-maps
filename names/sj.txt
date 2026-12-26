@@ -1,3 +1,3 @@
-SJCL|CA,Fresno,36.8245,-119.6977,y8,San Joaquin College of Law;CA,Fresno,36.8245,-119.6977,y8,San Joaquin College of Law;CA,Fresno,36.8245,-119.6977,y8,San Joaquin College of Law;CA,Fresno,36.8245,-119.6977,y8,San Joaquin College of Law
-SJC|MD,Anne Arundel,38.9816,-76.4914,y8,St. John's College;NM,San Juan,36.7704,-108.1695,y13,San Juan College;MD,Anne Arundel,38.9816,-76.4914,y8,St. John's College;NM,San Juan,36.7704,-108.1695,y13,San Juan College;MD,Anne Arundel,38.9816,-76.4914,y8,St. John's College;NM,San Juan,36.7704,-108.1695,y13,San Juan College;MD,Anne Arundel,38.9816,-76.4914,y8,St. John's College;NM,San Juan,36.7704,-108.1695,y13,San Juan College
-SJCC|NM,San Juan,36.7704,-108.1695,y13,San Juan College;NM,San Juan,36.7704,-108.1695,y13,San Juan College;NM,San Juan,36.7704,-108.1695,y13,San Juan College;NM,San Juan,36.7704,-108.1695,y13,San Juan College
+SJCL|CA,Fresno,36.8245,-119.6977,y8,San Joaquin College of Law
+SJC|MD,Anne Arundel,38.9816,-76.4914,y8,St. John's College;NM,San Juan,36.7704,-108.1695,y13,San Juan College
+SJCC|NM,San Juan,36.7704,-108.1695,y13,San Juan College

@@ -90,7 +90,7 @@ Pratts Corner|CT,Capitol,41.5582,-72.8534,0;MA,Bristol,42.0173,-71.0945,0
 Pratts Fork|OH,Athens,39.1923,-82.0171,0
 Pratts Hollow|NY,Madison,42.9228,-75.6027,0
 Prattsburg|GA,Talbot,32.7126,-84.3577,0;IN,Ripley,39.1617,-85.1880,0
-Prattsburgh|NY,Steuben,42.5240,-77.2889,10;NY,Steuben,42.5227,-77.2896,z9;NY,Steuben,42.5227,-77.2896,z9;NY,Steuben,42.5227,-77.2896,z9
+Prattsburgh|NY,Steuben,42.5240,-77.2889,10;NY,Steuben,42.5227,-77.2896,z9
 Prattsville|AR,Grant,34.3148,-92.5535,8;NY,Greene,42.3148,-74.4329,11;OH,Vinton,39.2387,-82.3913,0;UT,Sevier,38.7741,-112.0146,0
 Prattville|AL,Autauga,32.4640,-86.4597,15;CA,Plumas,40.2088,-121.1566,9;MA,Bristol,41.9390,-71.0800,0;MI,Hillsdale,41.7823,-84.3997,0;OK,Tulsa,36.1045,-96.1186,0;PA,Bradford,41.8467,-76.1316,0;TX,Delta,33.4240,-95.5894,0
 Prattville Junction|AL,Elmore,32.4674,-86.3427,0
@@ -235,7 +235,7 @@ Prices|AL,Calhoun,33.8904,-85.6958,0;TX,Cherokee,31.8993,-95.4275,0
 Prices Branch|MO,Montgomery,38.9512,-91.3377,0
 Prices Corner|DE,New Castle,39.7371,-75.6221,0
 Prices Creek|KY,Adair,37.0365,-85.5062,x
-Prices Fork|VA,Montgomery,37.2098,-80.4901,10;VA,Montgomery,37.2092,-80.4911,z9;VA,Montgomery,37.2092,-80.4911,z9;VA,Montgomery,37.2092,-80.4911,z9
+Prices Fork|VA,Montgomery,37.2098,-80.4901,10;VA,Montgomery,37.2092,-80.4911,z9
 Prices Landing|SC,Colleton,32.9774,-80.4179,0
 Prices Mill|KY,Simpson,36.6814,-86.7300,0
 Prices Store|SC,Pickens,34.9893,-82.7574,x;VA,Amherst,37.4785,-79.1178,0
@@ -378,8 +378,8 @@ Proctors corner|MA,Worcester,42.2551,-71.9648,0
 Proctorsville|VT,Windsor,43.3823,-72.6384,9
 Proctorville|MO,Caldwell,39.6692,-93.7777,0;NC,Robeson,34.4766,-79.0364,7;OH,Lawrence,38.4370,-82.3771,9
 Proebstel|WA,Clark,45.6687,-122.4818,0
-Professorville|CA,Santa Clara,37.4366,-122.1469,0;CA,Santa Clara,37.4412,-122.1524,z9;CA,Santa Clara,37.4412,-122.1524,z9;CA,Santa Clara,37.4412,-122.1524,z9
-Proffit|VA,Albemarle,38.1087,-78.4242,0;VA,Albemarle,38.1103,-78.4242,z9;VA,Albemarle,38.1103,-78.4242,z9;VA,Albemarle,38.1103,-78.4242,z9
+Professorville|CA,Santa Clara,37.4366,-122.1469,0;CA,Santa Clara,37.4412,-122.1524,z9
+Proffit|VA,Albemarle,38.1087,-78.4242,0;VA,Albemarle,38.1103,-78.4242,z9
 Proffitt|TX,Young,33.1921,-98.8731,0
 Proffitt Crossing|TX,Young,33.2315,-98.8842,0
 Profit Acres|MD,Frederick,39.3007,-77.5080,0
@@ -404,15 +404,15 @@ Propst Crossroads|NC,Catawba,35.6274,-81.3756,0
 Propst Highlands|MS,Lowndes,33.5618,-88.4306,0
 Propstburg|WV,Pendleton,38.6010,-79.2592,0
 Prosit|MN,St. Louis,46.9980,-92.6177,0
-Prospect|AL,Walker,33.9326,-87.4458,0;CT,Naugatuck Valley,41.5023,-72.9787,0;GA,Franklin,34.4434,-83.3879,0;GA,Jasper,33.4090,-83.7610,0;IL,Champaign,40.3195,-88.2128,0;IN,Orange,38.5781,-86.6142,9;KS,Butler,37.8070,-96.7892,0;KS,Sedgwick,37.6345,-97.4470,0;KY,Jefferson,38.3439,-85.5981,12;KY,Muhlenberg,37.2494,-87.1337,x;LA,Grant,31.4505,-92.4876,10;LA,St. Charles,29.9858,-90.3876,0;MD,Harford,39.6904,-76.3027,0;ME,Waldo,44.5531,-68.8648,0;MS,Chickasaw,33.8576,-88.9514,x;MS,Newton,32.5524,-89.2690,0;NC,Brunswick,34.0477,-78.3286,0;NC,Robeson,34.7332,-79.2298,11;NJ,Gloucester,39.7937,-75.3685,0;NV,Eureka,39.4549,-116.0170,x;NY,Oneida,43.3042,-75.1521,8;OH,Highland,39.1351,-83.5638,0;OH,Marion,40.4503,-83.1885,10;OR,Jackson,42.7510,-122.4889,11;PA,Butler,40.9045,-80.0464,10;PA,Cambria,40.3345,-78.9122,0;TN,Benton,36.0951,-88.1556,0;TN,Blount,35.8115,-83.8024,0;TN,Bradley,35.1770,-84.9183,0;TN,Giles,35.0298,-87.0031,10;TN,Haywood,35.4565,-89.2756,0;TN,Lincoln,35.0806,-86.5631,0;TN,Loudon,35.7281,-84.4241,0;TN,McMinn,35.3676,-84.4196,0;TX,Clay,33.4829,-98.1914,0;TX,Marion,32.8415,-94.3663,0;TX,Rains,32.8937,-95.8114,0;VA,Prince Edward,37.3029,-78.5592,0;WI,Waukesha,42.9445,-88.1590,0;CA,Los Angeles,34.1585,-118.1615,z9;CA,Los Angeles,34.1585,-118.1615,z9;CA,Los Angeles,34.1585,-118.1615,z9
+Prospect|AL,Walker,33.9326,-87.4458,0;CT,Naugatuck Valley,41.5023,-72.9787,0;GA,Franklin,34.4434,-83.3879,0;GA,Jasper,33.4090,-83.7610,0;IL,Champaign,40.3195,-88.2128,0;IN,Orange,38.5781,-86.6142,9;KS,Butler,37.8070,-96.7892,0;KS,Sedgwick,37.6345,-97.4470,0;KY,Jefferson,38.3439,-85.5981,12;KY,Muhlenberg,37.2494,-87.1337,x;LA,Grant,31.4505,-92.4876,10;LA,St. Charles,29.9858,-90.3876,0;MD,Harford,39.6904,-76.3027,0;ME,Waldo,44.5531,-68.8648,0;MS,Chickasaw,33.8576,-88.9514,x;MS,Newton,32.5524,-89.2690,0;NC,Brunswick,34.0477,-78.3286,0;NC,Robeson,34.7332,-79.2298,11;NJ,Gloucester,39.7937,-75.3685,0;NV,Eureka,39.4549,-116.0170,x;NY,Oneida,43.3042,-75.1521,8;OH,Highland,39.1351,-83.5638,0;OH,Marion,40.4503,-83.1885,10;OR,Jackson,42.7510,-122.4889,11;PA,Butler,40.9045,-80.0464,10;PA,Cambria,40.3345,-78.9122,0;TN,Benton,36.0951,-88.1556,0;TN,Blount,35.8115,-83.8024,0;TN,Bradley,35.1770,-84.9183,0;TN,Giles,35.0298,-87.0031,10;TN,Haywood,35.4565,-89.2756,0;TN,Lincoln,35.0806,-86.5631,0;TN,Loudon,35.7281,-84.4241,0;TN,McMinn,35.3676,-84.4196,0;TX,Clay,33.4829,-98.1914,0;TX,Marion,32.8415,-94.3663,0;TX,Rains,32.8937,-95.8114,0;VA,Prince Edward,37.3029,-78.5592,0;WI,Waukesha,42.9445,-88.1590,0;CA,Los Angeles,34.1585,-118.1615,z9
 Prospect Bay|MD,Queen Anne's,38.9182,-76.2024,0
 Prospect Crossroads|SC,Florence,33.8313,-79.5548,0
 Prospect Ferry|ME,Waldo,44.5670,-68.8053,0
 Prospect Grove|MO,Scotland,40.5264,-91.9821,0
 Prospect Harbor|ME,Hancock,44.4090,-68.0261,0
-Prospect Heights|CO,Fremont,38.4264,-105.2375,0;FL,Hillsborough,27.9381,-82.3824,0;IL,Cook,42.0953,-87.9376,14;MD,Harford,39.5634,-76.3116,0;NJ,Mercer,40.2482,-74.7641,0;NY,Rensselaer,42.6173,-73.7396,0;UT,Weber,41.1958,-111.9586,0;NY,Kings,40.6777,-73.9691,z9;NY,Kings,40.6796,-73.9718,z9;NY,Kings,40.6796,-73.9718,z9;NY,Kings,40.6796,-73.9718,z9
+Prospect Heights|CO,Fremont,38.4264,-105.2375,0;FL,Hillsborough,27.9381,-82.3824,0;IL,Cook,42.0953,-87.9376,14;MD,Harford,39.5634,-76.3116,0;NJ,Mercer,40.2482,-74.7641,0;NY,Rensselaer,42.6173,-73.7396,0;UT,Weber,41.1958,-111.9586,0;NY,Kings,40.6777,-73.9691,z9;NY,Kings,40.6796,-73.9718,z9
 Prospect Heights Addition|IL,Fulton,40.5650,-90.0234,0
-Prospect Hill|KY,Simpson,36.7943,-86.6278,x;MA,Plymouth,41.9440,-70.8231,0;MO,St. Louis,38.7376,-90.2193,0;NC,Caswell,36.2493,-79.1908,0;NY,Orange,41.4587,-74.6385,0;NY,Saratoga,42.8006,-73.6821,0;OH,Gallia,38.8992,-82.2443,x;OH,Hamilton,39.1153,-84.5063,0;PA,Lackawanna,41.4856,-75.5785,0;TN,Cannon,35.8028,-86.0353,x;VT,Rutland,43.6570,-72.9737,0;NY,Erie,42.9033,-78.8958,z9;NY,Erie,42.9033,-78.8958,z9;NY,Erie,42.9033,-78.8958,z9
+Prospect Hill|KY,Simpson,36.7943,-86.6278,x;MA,Plymouth,41.9440,-70.8231,0;MO,St. Louis,38.7376,-90.2193,0;NC,Caswell,36.2493,-79.1908,0;NY,Orange,41.4587,-74.6385,0;NY,Saratoga,42.8006,-73.6821,0;OH,Gallia,38.8992,-82.2443,x;OH,Hamilton,39.1153,-84.5063,0;PA,Lackawanna,41.4856,-75.5785,0;TN,Cannon,35.8028,-86.0353,x;VT,Rutland,43.6570,-72.9737,0;NY,Erie,42.9033,-78.8958,z9
 Prospect Hills|MD,Carroll,39.3640,-76.8941,0;MD,Dorchester,38.6337,-75.8494,0;VA,Roanoke (city),37.2399,-79.9623,0
 Prospect Park|KS,Sedgwick,37.6278,-97.4212,0;NJ,Mercer,40.2404,-74.7663,0;NJ,Passaic,40.9370,-74.1743,13;PA,Cameron,41.5170,-78.2156,9;PA,Delaware,39.8879,-75.3082,13;PA,Northampton,40.6654,-75.2749,0;UT,Salt Lake,40.7344,-111.9369,0
 Prospect Place|FL,Hillsborough,27.9865,-82.4501,0
@@ -498,29 +498,29 @@ Pryor Ridge|AR,Howard,34.3346,-94.2169,x
 Pryorsburg|KY,Graves,36.6867,-88.7142,10
 Pryortown|IL,Pulaski,37.1903,-89.1487,0
 Pryse|KY,Estill,37.6539,-83.8725,0
-Prescott College|AZ,Yavapai,34.5452,-112.4772,y8;AZ,Yavapai,34.5452,-112.4772,y8;AZ,Yavapai,34.5452,-112.4772,y8;AZ,Yavapai,34.5452,-112.4772,y8
-Prescot College|AZ,Yavapai,34.5452,-112.4772,y8,Prescott College;AZ,Yavapai,34.5452,-112.4772,y8,Prescott College;AZ,Yavapai,34.5452,-112.4772,y8,Prescott College;AZ,Yavapai,34.5452,-112.4772,y8,Prescott College
-Prescott University|AZ,Yavapai,34.5452,-112.4772,y8,Prescott College;AZ,Yavapai,34.5452,-112.4772,y8,Prescott College;AZ,Yavapai,34.5452,-112.4772,y8,Prescott College;AZ,Yavapai,34.5452,-112.4772,y8,Prescott College
-Prescott Center for Alternative Education|AZ,Yavapai,34.5452,-112.4772,y8,Prescott College;AZ,Yavapai,34.5452,-112.4772,y8,Prescott College;AZ,Yavapai,34.5452,-112.4772,y8,Prescott College;AZ,Yavapai,34.5452,-112.4772,y8,Prescott College
-Prairie State College|IL,Cook,41.5253,-87.6389,y11;IL,Cook,41.5253,-87.6389,y11;IL,Cook,41.5253,-87.6389,y11;IL,Cook,41.5253,-87.6389,y11
-Principia College|IL,Jersey,38.9488,-90.3503,y8;IL,Jersey,38.9488,-90.3503,y8;IL,Jersey,38.9488,-90.3503,y8;IL,Jersey,38.9488,-90.3503,y8
-Pratt Community College|KS,Pratt,37.6545,-98.7145,y11;KS,Pratt,37.6545,-98.7145,y11;KS,Pratt,37.6545,-98.7145,y11;KS,Pratt,37.6545,-98.7145,y11
-Prince George's Community College|MD,Prince George's,38.8887,-76.8246,y14;MD,Prince George's,38.8887,-76.8246,y14;MD,Prince George's,38.8887,-76.8246,y14;MD,Prince George's,38.8887,-76.8246,y14
-Prince George's|MD,Prince George's,38.8887,-76.8246,y14,Prince George's Community College;MD,Prince George's,38.8887,-76.8246,y14,Prince George's Community College;MD,Prince George's,38.8887,-76.8246,y14,Prince George's Community College;MD,Prince George's,38.8887,-76.8246,y14,Prince George's Community College
-Princeton Theological Seminary|NJ,Mercer,40.3458,-74.6664,y8;NJ,Mercer,40.3458,-74.6664,y8;NJ,Mercer,40.3458,-74.6664,y8;NJ,Mercer,40.3458,-74.6664,y8
-Princeton Seminary|NJ,Mercer,40.3458,-74.6664,y8,Princeton Theological Seminary;NJ,Mercer,40.3458,-74.6664,y8,Princeton Theological Seminary;NJ,Mercer,40.3458,-74.6664,y8,Princeton Theological Seminary;NJ,Mercer,40.3458,-74.6664,y8,Princeton Theological Seminary
-Princeton University|NJ,Mercer,40.3487,-74.6594,y13;NJ,Mercer,40.3487,-74.6594,y13;NJ,Mercer,40.3487,-74.6594,y13;NJ,Mercer,40.3487,-74.6594,y13
-Pratt Institute-Main|NY,Kings,40.6913,-73.9643,y13;NY,Kings,40.6913,-73.9643,y13;NY,Kings,40.6913,-73.9643,y13;NY,Kings,40.6913,-73.9643,y13
-Pratt Institute|NY,Kings,40.6913,-73.9643,y13,Pratt Institute-Main;NY,Kings,40.6913,-73.9643,y13,Pratt Institute-Main;NY,Kings,40.6913,-73.9643,y13,Pratt Institute-Main;NY,Kings,40.6913,-73.9643,y13,Pratt Institute-Main
-Providence College|RI,Providence,41.8427,-71.4374,y11;RI,Providence,41.8427,-71.4374,y11;RI,Providence,41.8427,-71.4374,y11;RI,Providence,41.8427,-71.4374,y11
-Presbyterian College|SC,Laurens,34.4658,-81.8745,y11;SC,Laurens,34.4658,-81.8745,y11;SC,Laurens,34.4658,-81.8745,y11;SC,Laurens,34.4658,-81.8745,y11
-Prairie View A & M University|TX,Waller,30.0924,-95.9895,y13;TX,Waller,30.0924,-95.9895,y13;TX,Waller,30.0924,-95.9895,y13;TX,Waller,30.0924,-95.9895,y13
-Providence Christian College|CA,Los Angeles,34.1493,-118.1411,y8;CA,Los Angeles,34.1493,-118.1411,y8;CA,Los Angeles,34.1493,-118.1411,y8;CA,Los Angeles,34.1493,-118.1411,y8
-Presidio Graduate School|CA,Marin,37.9696,-122.5650,y8;CA,Marin,37.9696,-122.5650,y8;CA,Marin,37.9696,-122.5650,y8;CA,Marin,37.9696,-122.5650,y8
-Presbyterian Theological Seminary in America|CA,Los Angeles,33.8886,-118.0471,y8;CA,Los Angeles,33.8886,-118.0471,y8;CA,Los Angeles,33.8886,-118.0471,y8;CA,Los Angeles,33.8886,-118.0471,y8
-Proximity Park|NC,Buncombe,35.6137,-82.5434,z9;NC,Buncombe,35.6137,-82.5434,z9;NC,Buncombe,35.6137,-82.5434,z9;NC,Buncombe,35.6137,-82.5434,z9
-Prospect Park South|NY,Kings,40.6461,-73.9668,z9;NY,Kings,40.6461,-73.9666,z9;NY,Kings,40.6461,-73.9666,z9;NY,Kings,40.6461,-73.9666,z9
-Prospect Lefferts Gardens|NY,Kings,40.6606,-73.9560,z9;NY,Kings,40.6617,-73.9537,z9;NY,Kings,40.6617,-73.9537,z9;NY,Kings,40.6617,-73.9537,z9
-Prospect Park-Southland Park|FL,Palm Beach,26.6834,-80.0519,z9;FL,Palm Beach,26.6834,-80.0519,z9;FL,Palm Beach,26.6834,-80.0519,z9
-Prince Georges County Courthouse|VA,Prince George,37.2222,-77.2869,z9;VA,Prince George,37.2222,-77.2869,z9;VA,Prince George,37.2222,-77.2869,z9
-Prince William Forest Park|VA,Prince William,38.5943,-77.3786,z9;VA,Prince William,38.5943,-77.3786,z9;VA,Prince William,38.5943,-77.3786,z9
+Prescott College|AZ,Yavapai,34.5452,-112.4772,y8
+Prescot College|AZ,Yavapai,34.5452,-112.4772,y8,Prescott College
+Prescott University|AZ,Yavapai,34.5452,-112.4772,y8,Prescott College
+Prescott Center for Alternative Education|AZ,Yavapai,34.5452,-112.4772,y8,Prescott College
+Prairie State College|IL,Cook,41.5253,-87.6389,y11
+Principia College|IL,Jersey,38.9488,-90.3503,y8
+Pratt Community College|KS,Pratt,37.6545,-98.7145,y11
+Prince George's Community College|MD,Prince George's,38.8887,-76.8246,y14
+Prince George's|MD,Prince George's,38.8887,-76.8246,y14,Prince George's Community College
+Princeton Theological Seminary|NJ,Mercer,40.3458,-74.6664,y8
+Princeton Seminary|NJ,Mercer,40.3458,-74.6664,y8,Princeton Theological Seminary
+Princeton University|NJ,Mercer,40.3487,-74.6594,y13
+Pratt Institute-Main|NY,Kings,40.6913,-73.9643,y13
+Pratt Institute|NY,Kings,40.6913,-73.9643,y13,Pratt Institute-Main
+Providence College|RI,Providence,41.8427,-71.4374,y11
+Presbyterian College|SC,Laurens,34.4658,-81.8745,y11
+Prairie View A & M University|TX,Waller,30.0924,-95.9895,y13
+Providence Christian College|CA,Los Angeles,34.1493,-118.1411,y8
+Presidio Graduate School|CA,Marin,37.9696,-122.5650,y8
+Presbyterian Theological Seminary in America|CA,Los Angeles,33.8886,-118.0471,y8
+Proximity Park|NC,Buncombe,35.6137,-82.5434,z9
+Prospect Park South|NY,Kings,40.6461,-73.9668,z9;NY,Kings,40.6461,-73.9666,z9
+Prospect Lefferts Gardens|NY,Kings,40.6606,-73.9560,z9;NY,Kings,40.6617,-73.9537,z9
+Prospect Park-Southland Park|FL,Palm Beach,26.6834,-80.0519,z9
+Prince Georges County Courthouse|VA,Prince George,37.2222,-77.2869,z9
+Prince William Forest Park|VA,Prince William,38.5943,-77.3786,z9

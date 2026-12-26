@@ -51,5 +51,5 @@ Etties-Burg|OH,Paulding,41.0931,-84.3608,x
 Ettrick|VA,Chesterfield,37.2402,-77.4300,11;WI,Trempealeau,44.1683,-91.2690,9
 Etty|KY,Pike,37.2528,-82.6785,0
 Etzler Grove Heights|FL,Hillsborough,28.0023,-82.4417,0
-ETSU|TN,Washington,36.3016,-82.3670,y14,East Tennessee State University;TN,Washington,36.3016,-82.3670,y14,East Tennessee State University;TN,Washington,36.3016,-82.3670,y14,East Tennessee State University;TN,Washington,36.3016,-82.3670,y14,East Tennessee State University
-ETS|MI,Wayne,42.3441,-83.0553,y8,Ecumenical Theological Seminary;MI,Wayne,42.3441,-83.0553,y8,Ecumenical Theological Seminary;MI,Wayne,42.3441,-83.0553,y8,Ecumenical Theological Seminary;MI,Wayne,42.3441,-83.0553,y8,Ecumenical Theological Seminary
+ETSU|TN,Washington,36.3016,-82.3670,y14,East Tennessee State University
+ETS|MI,Wayne,42.3441,-83.0553,y8,Ecumenical Theological Seminary

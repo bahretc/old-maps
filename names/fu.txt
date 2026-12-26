@@ -54,14 +54,14 @@ Fulton Bridge|AL,Marion,34.0884,-88.0123,0
 Fulton Center|IL,Fulton,40.5098,-90.1235,x
 Fulton County|AR,,36.382,-91.818,c;GA,,33.790,-84.467,c;IL,,40.473,-90.207,c;IN,,41.047,-86.264,c;KY,,36.554,-89.188,c;NY,,43.114,-74.422,c;OH,,41.602,-84.130,c;PA,,39.925,-78.113,c
 Fulton Crossroads|SC,Sumter,33.7279,-80.5104,0
-Fulton Heights|NC,Rowan,35.6607,-80.4887,0;OH,Stark,40.8248,-81.4021,0;NC,Rowan,35.6615,-80.4899,z9;NC,Rowan,35.6615,-80.4899,z9;NC,Rowan,35.6615,-80.4899,z9;NC,Rowan,35.6615,-80.4899,z9
+Fulton Heights|NC,Rowan,35.6607,-80.4887,0;OH,Stark,40.8248,-81.4021,0;NC,Rowan,35.6615,-80.4899,z9
 Fulton Run|PA,Indiana,40.6642,-79.2025,0
 Fulton Springs|AL,Jefferson,33.6184,-86.8017,0
 Fulton Wells|CA,Los Angeles,33.9428,-118.0826,0
 Fultondale|AL,Jefferson,33.6048,-86.7939,13
 Fultondale Estates|AL,Jefferson,33.6059,-86.7900,0
 Fultonham|NY,Schoharie,42.5684,-74.3954,0;OH,Muskingum,39.8556,-82.1415,7
-Fultonville|NY,Montgomery,42.9479,-74.3704,10;NY,Montgomery,42.9451,-74.3703,z9;NY,Montgomery,42.9451,-74.3703,z9;NY,Montgomery,42.9451,-74.3703,z9
+Fultonville|NY,Montgomery,42.9479,-74.3704,10;NY,Montgomery,42.9451,-74.3703,z9
 Fults|IL,Monroe,38.1662,-90.2159,5
 Fultz|KY,Carter,38.2829,-83.0121,0
 Funderberg|OH,Clark,39.9306,-84.0005,x
@@ -118,12 +118,12 @@ Futheyville|MS,Grenada,33.7812,-89.7762,0
 Futrell|KY,McCracken,37.0917,-88.6895,0
 Future City|IL,Alexander,37.0289,-89.1881,0;KY,McCracken,37.0626,-88.8017,0
 Futurity|CO,Chaffee,38.7364,-105.9539,0
-Fuller Theological Seminary|CA,Los Angeles,34.1478,-118.1403,y11;CA,Los Angeles,34.1478,-118.1403,y11;CA,Los Angeles,34.1478,-118.1403,y11;CA,Los Angeles,34.1478,-118.1403,y11
-Fullerton College|CA,Orange,33.8755,-117.9183,y14;CA,Orange,33.8755,-117.9183,y14;CA,Orange,33.8755,-117.9183,y14;CA,Orange,33.8755,-117.9183,y14
-Fulton-Montgomery Community College|NY,Montgomery,42.9838,-74.2975,y11;NY,Montgomery,42.9838,-74.2975,y11;NY,Montgomery,42.9838,-74.2975,y11;NY,Montgomery,42.9838,-74.2975,y11
-Furman University|SC,Greenville,34.9247,-82.4405,y11;SC,Greenville,34.9247,-82.4405,y11;SC,Greenville,34.9247,-82.4405,y11;SC,Greenville,34.9247,-82.4405,y11
-Future Generations University|WV,Pendleton,38.7091,-79.4054,y8;WV,Pendleton,38.7091,-79.4054,y8;WV,Pendleton,38.7091,-79.4054,y8;WV,Pendleton,38.7091,-79.4054,y8
-Fuquay Springs|NC,Wake,35.5803,-78.7986,z9;NC,Wake,35.5803,-78.7986,z9;NC,Wake,35.5803,-78.7986,z9;NC,Wake,35.5803,-78.7986,z9
-Fulton Ferry|NY,Kings,40.7035,-73.9933,z9;NY,Kings,40.7035,-73.9933,z9;NY,Kings,40.7035,-73.9933,z9;NY,Kings,40.7035,-73.9933,z9
-Fullerwood Park|FL,St. Johns,29.9168,-81.3189,z9;FL,St. Johns,29.9168,-81.3189,z9;FL,St. Johns,29.9168,-81.3189,z9
-Fulton-Nassau|NY,New York,40.7103,-74.0078,z9;NY,New York,40.7103,-74.0078,z9;NY,New York,40.7103,-74.0078,z9
+Fuller Theological Seminary|CA,Los Angeles,34.1478,-118.1403,y11
+Fullerton College|CA,Orange,33.8755,-117.9183,y14
+Fulton-Montgomery Community College|NY,Montgomery,42.9838,-74.2975,y11
+Furman University|SC,Greenville,34.9247,-82.4405,y11
+Future Generations University|WV,Pendleton,38.7091,-79.4054,y8
+Fuquay Springs|NC,Wake,35.5803,-78.7986,z9
+Fulton Ferry|NY,Kings,40.7035,-73.9933,z9
+Fullerwood Park|FL,St. Johns,29.9168,-81.3189,z9
+Fulton-Nassau|NY,New York,40.7103,-74.0078,z9

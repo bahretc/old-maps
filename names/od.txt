@@ -49,5 +49,5 @@ Odra|LA,Natchitoches,31.5971,-92.8363,0
 Odricks Corner|VA,Fairfax,38.9387,-77.2314,0
 Odum|GA,Wayne,31.6660,-82.0279,9;TN,Wilson,36.3295,-86.3675,x
 Odyssey|MD,Calvert,38.7454,-76.6294,0
-ODU|OH,Franklin,39.9928,-82.9407,y11,Ohio Dominican University;VA,Norfolk (city),36.8864,-76.3067,y15,Old Dominion University;OH,Franklin,39.9928,-82.9407,y11,Ohio Dominican University;VA,Norfolk (city),36.8864,-76.3067,y15,Old Dominion University;OH,Franklin,39.9928,-82.9407,y11,Ohio Dominican University;VA,Norfolk (city),36.8864,-76.3067,y15,Old Dominion University;OH,Franklin,39.9928,-82.9407,y11,Ohio Dominican University;VA,Norfolk (city),36.8864,-76.3067,y15,Old Dominion University
-Odessa College|TX,Ector,31.8668,-102.3835,y13;TX,Ector,31.8668,-102.3835,y13;TX,Ector,31.8668,-102.3835,y13;TX,Ector,31.8668,-102.3835,y13
+ODU|OH,Franklin,39.9928,-82.9407,y11,Ohio Dominican University;VA,Norfolk (city),36.8864,-76.3067,y15,Old Dominion University
+Odessa College|TX,Ector,31.8668,-102.3835,y13

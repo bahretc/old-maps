@@ -25,7 +25,7 @@ Pacheco Village|NM,Mora,35.9631,-105.3836,0
 Pachin Mills|NY,Dutchess,41.9954,-73.6582,0
 Pachitla|GA,Randolph,31.7629,-84.6813,0
 Pachuta|MS,Clarke,32.0404,-88.8848,8
-Pacific|CA,El Dorado,38.7602,-120.5071,0;MO,Franklin,38.4820,-90.7415,13;TN,Jackson,36.3539,-85.5791,x;WA,King,47.2645,-122.2501,13;CA,San Joaquin,37.9814,-121.3123,y13,University of the Pacific;OR,Washington,45.5214,-123.1088,y11,Pacific University;CA,San Joaquin,37.9814,-121.3123,y13,University of the Pacific;OR,Washington,45.5214,-123.1088,y11,Pacific University;CA,San Joaquin,37.9814,-121.3123,y13,University of the Pacific;OR,Washington,45.5214,-123.1088,y11,Pacific University;CA,San Joaquin,37.9814,-121.3123,y13,University of the Pacific;OR,Washington,45.5214,-123.1088,y11,Pacific University
+Pacific|CA,El Dorado,38.7602,-120.5071,0;MO,Franklin,38.4820,-90.7415,13;TN,Jackson,36.3539,-85.5791,x;WA,King,47.2645,-122.2501,13;CA,San Joaquin,37.9814,-121.3123,y13,University of the Pacific;OR,Washington,45.5214,-123.1088,y11,Pacific University
 Pacific Beach|CA,San Diego,32.7978,-117.2403,0;WA,Grays Harbor,47.2090,-124.2032,10
 Pacific City|IA,Mills,41.0478,-95.8003,0;OR,Tillamook,45.2023,-123.9629,11;WA,Pacific,46.2837,-124.0554,x
 Pacific County|WA,,46.551,-123.780,c
@@ -105,7 +105,7 @@ Padroni|CO,Logan,40.7778,-103.1727,9
 Padua|IL,McLean,40.4503,-88.7640,0;MN,Stearns,45.6141,-95.0570,0;OH,Mercer,40.5084,-84.7839,0
 Paducah|KY,McCracken,37.0834,-88.6000,15;MS,Washington,33.4148,-91.0168,x;TX,Cottle,34.0123,-100.3021,10
 Padus|WI,Forest,45.4930,-88.6643,0
-Paeonian Springs|VA,Loudoun,39.1493,-77.6192,0;VA,Loudoun,39.1487,-77.6172,z9;VA,Loudoun,39.1487,-77.6172,z9;VA,Loudoun,39.1487,-77.6172,z9
+Paeonian Springs|VA,Loudoun,39.1493,-77.6192,0;VA,Loudoun,39.1487,-77.6172,z9
 Paepcke|AR,Mississippi,35.9890,-89.9898,x
 Paerdegat|NY,Kings,40.6293,-73.9065,0
 Pagari|ID,Lincoln,43.1180,-114.0728,0
@@ -212,7 +212,7 @@ Palacios Estates Colonia|TX,Cameron,26.1465,-97.6614,0
 Palafox|TX,Webb,27.8000,-99.8720,0
 Palarm|AR,Faulkner,34.9051,-92.4477,0
 Palatine|IL,Cook,42.1103,-88.0342,16;NJ,Salem,39.5534,-75.1810,0;WV,Marion,39.4793,-80.1373,0
-Palatine Bridge|NY,Montgomery,42.9109,-74.5740,10;NY,Montgomery,42.9131,-74.5762,z9;NY,Montgomery,42.9131,-74.5762,z9;NY,Montgomery,42.9131,-74.5762,z9
+Palatine Bridge|NY,Montgomery,42.9109,-74.5740,10;NY,Montgomery,42.9131,-74.5762,z9
 Palatka|AR,Clay,36.4664,-90.6579,0;FL,Putnam,29.6486,-81.6376,13;MI,Iron,46.0497,-88.6240,0
 Palatkee|GA,Evans,32.1502,-81.7932,x
 Palato|GA,Jasper,33.3829,-83.7443,0
@@ -336,9 +336,9 @@ Palmerton East|PA,Carbon,40.8051,-75.6019,0
 Palmertown|CT,Southeastern Connecticut,41.4476,-72.1309,0;PA,Indiana,40.4715,-79.1814,0
 Palmerville|NC,Stanly,35.4274,-80.1176,0;NY,St. Lawrence,44.4176,-75.1280,0;SC,Berkeley,33.2541,-79.6476,0
 Palmetal|TX,Cameron,26.1959,-97.6633,0
-Palmetto|AL,Pickens,33.4840,-87.9778,0;CA,Plumas,39.8238,-121.3191,0;FL,Manatee,27.5214,-82.5723,14;GA,Fulton,33.5179,-84.6697,12;GA,Oglethorpe,33.9060,-82.9229,0;LA,Bossier,32.3971,-93.5577,0;LA,St. Landry,30.7174,-91.9093,7;MD,Somerset,38.2240,-75.6458,0;MO,Greene,37.1423,-93.0955,0;MS,Lee,34.1918,-88.7809,0;SC,Darlington,34.2521,-79.8273,0;TN,Bedford,35.4920,-86.6644,0;TX,Fort Bend,29.5358,-95.4663,0;VA,Patrick,36.5551,-80.2167,x;FL,Manatee,27.5156,-82.5774,z9;FL,Manatee,27.5156,-82.5774,z9;FL,Manatee,27.5156,-82.5774,z9
+Palmetto|AL,Pickens,33.4840,-87.9778,0;CA,Plumas,39.8238,-121.3191,0;FL,Manatee,27.5214,-82.5723,14;GA,Fulton,33.5179,-84.6697,12;GA,Oglethorpe,33.9060,-82.9229,0;LA,Bossier,32.3971,-93.5577,0;LA,St. Landry,30.7174,-91.9093,7;MD,Somerset,38.2240,-75.6458,0;MO,Greene,37.1423,-93.0955,0;MS,Lee,34.1918,-88.7809,0;SC,Darlington,34.2521,-79.8273,0;TN,Bedford,35.4920,-86.6644,0;TX,Fort Bend,29.5358,-95.4663,0;VA,Patrick,36.5551,-80.2167,x;FL,Manatee,27.5156,-82.5774,z9
 Palmetto Bay|FL,Miami-Dade,25.6218,-80.3248,15
-Palmetto Beach|AL,Baldwin,30.2477,-87.8397,0;OH,Ashtabula,41.8584,-80.9281,0;FL,Hillsborough,27.9501,-82.4315,z9;FL,Hillsborough,27.9501,-82.4315,z9;FL,Hillsborough,27.9501,-82.4315,z9
+Palmetto Beach|AL,Baldwin,30.2477,-87.8397,0;OH,Ashtabula,41.8584,-80.9281,0;FL,Hillsborough,27.9501,-82.4315,z9
 Palmetto Bluff|SC,Beaufort,32.2080,-80.8843,0
 Palmetto Downs|SC,Greenville,34.8585,-82.2826,0
 Palmetto Dunes|SC,Beaufort,32.1788,-80.7151,0
@@ -443,7 +443,7 @@ Panfilo Martinez Colonia|TX,Hidalgo,26.1565,-98.0464,0
 Pangburn|AR,White,35.4267,-91.8368,9
 Panguitch|UT,Garfield,37.8228,-112.4358,11
 Panguitch Lake Resort|UT,Garfield,37.7080,-112.6416,0
-Panhandle|AL,Perry,32.6862,-87.0258,0;GA,Taylor,32.5579,-84.1816,0;KY,Breathitt,37.5568,-83.3832,0;OH,Adams,38.8112,-83.6060,0;OH,Jefferson,40.3587,-80.8687,0;TX,Carson,35.3456,-101.3804,11;TX,Cass,33.2212,-94.3460,0;OK,Texas,36.5945,-101.6385,y11,Oklahoma Panhandle State University;OK,Texas,36.5945,-101.6385,y11,Oklahoma Panhandle State University;OK,Texas,36.5945,-101.6385,y11,Oklahoma Panhandle State University;OK,Texas,36.5945,-101.6385,y11,Oklahoma Panhandle State University
+Panhandle|AL,Perry,32.6862,-87.0258,0;GA,Taylor,32.5579,-84.1816,0;KY,Breathitt,37.5568,-83.3832,0;OH,Adams,38.8112,-83.6060,0;OH,Jefferson,40.3587,-80.8687,0;TX,Carson,35.3456,-101.3804,11;TX,Cass,33.2212,-94.3460,0;OK,Texas,36.5945,-101.6385,y11,Oklahoma Panhandle State University
 Panhandle Corners|OH,Licking,40.0767,-82.6888,0
 Panic|PA,Jefferson,41.0362,-78.9473,0
 Panier|VA,Spotsylvania,38.1810,-77.7636,0
@@ -618,7 +618,7 @@ Parham|AR,Arkansas,34.5407,-91.5040,x;MS,Monroe,34.0098,-88.3406,0;TN,Cumberland
 Parhams|GA,Franklin,34.4268,-83.2404,0;LA,Catahoula,31.4677,-91.7865,0
 Paria|UT,Kane,37.2483,-111.9491,0
 Parina|KY,Bracken,38.6314,-84.0455,x
-Paris|AR,Greene,36.1801,-90.4557,x;AR,Logan,35.2920,-93.7299,12;CA,Los Angeles,34.4719,-118.1809,0;IA,Davis,40.7886,-92.5924,0;IA,Linn,42.2350,-91.4582,x;IA,Linn,42.2386,-91.5791,0;ID,Bear Lake,42.2271,-111.4010,9;IL,Edgar,39.6111,-87.6961,13;IN,Jennings,38.8242,-85.6339,0;KY,Bourbon,38.2098,-84.2530,13;MD,Calvert,38.7026,-76.5827,0;ME,Oxford,44.2598,-70.5006,0;MI,Mecosta,43.7734,-85.5025,9;MO,Monroe,39.4809,-92.0013,10;MS,Lafayette,34.1787,-89.4598,10;MT,McCone,47.2911,-106.1589,x;NC,Anson,34.9207,-80.0206,x;NH,Coos,44.6512,-71.3209,x;NY,Oneida,43.0006,-75.3138,0;OH,Portage,41.1664,-81.0512,0;OH,Stark,40.7976,-81.1648,0;OR,Lane,44.2526,-123.7707,0;OR,Malheur,43.9388,-117.3274,x;PA,Washington,40.4037,-80.5126,10;SC,Greenville,34.8940,-82.3623,x;TN,Henry,36.3020,-88.3267,13;TX,Lamar,33.6609,-95.5555,15;VA,Fauquier,39.0046,-77.9514,7;WI,Kenosha,42.6336,-88.0515,0;VA,Fauquier,39.0057,-77.9526,z9;VA,Fauquier,39.0057,-77.9526,z9;VA,Fauquier,39.0057,-77.9526,z9
+Paris|AR,Greene,36.1801,-90.4557,x;AR,Logan,35.2920,-93.7299,12;CA,Los Angeles,34.4719,-118.1809,0;IA,Davis,40.7886,-92.5924,0;IA,Linn,42.2350,-91.4582,x;IA,Linn,42.2386,-91.5791,0;ID,Bear Lake,42.2271,-111.4010,9;IL,Edgar,39.6111,-87.6961,13;IN,Jennings,38.8242,-85.6339,0;KY,Bourbon,38.2098,-84.2530,13;MD,Calvert,38.7026,-76.5827,0;ME,Oxford,44.2598,-70.5006,0;MI,Mecosta,43.7734,-85.5025,9;MO,Monroe,39.4809,-92.0013,10;MS,Lafayette,34.1787,-89.4598,10;MT,McCone,47.2911,-106.1589,x;NC,Anson,34.9207,-80.0206,x;NH,Coos,44.6512,-71.3209,x;NY,Oneida,43.0006,-75.3138,0;OH,Portage,41.1664,-81.0512,0;OH,Stark,40.7976,-81.1648,0;OR,Lane,44.2526,-123.7707,0;OR,Malheur,43.9388,-117.3274,x;PA,Washington,40.4037,-80.5126,10;SC,Greenville,34.8940,-82.3623,x;TN,Henry,36.3020,-88.3267,13;TX,Lamar,33.6609,-95.5555,15;VA,Fauquier,39.0046,-77.9514,7;WI,Kenosha,42.6336,-88.0515,0;VA,Fauquier,39.0057,-77.9526,z9
 Paris Court East|OH,Champaign,40.1247,-83.9558,0
 Paris Court West|OH,Champaign,40.1339,-83.9814,0
 Paris Crossing|IN,Jennings,38.8295,-85.6480,9
@@ -709,14 +709,14 @@ Park Rose|UT,Salt Lake,40.7874,-111.9433,0
 Park Row|IL,Cook,41.8664,-87.6237,0
 Park Royale|CA,Orange,33.7920,-117.8842,0
 Park Settlement|TN,Sevier,35.7209,-83.6935,0
-Park Slope|CO,Jefferson,39.7933,-105.0908,0;NY,Kings,40.6701,-73.9860,0;NY,Kings,40.6654,-73.9813,z9;NY,Kings,40.6718,-73.9763,z9;NY,Kings,40.6718,-73.9763,z9;NY,Kings,40.6718,-73.9763,z9
+Park Slope|CO,Jefferson,39.7933,-105.0908,0;NY,Kings,40.6701,-73.9860,0;NY,Kings,40.6654,-73.9813,z9;NY,Kings,40.6718,-73.9763,z9
 Park South|GA,Fulton,33.6312,-84.4944,0
 Park Spring|NC,Caswell,36.4660,-79.4128,0
 Park Springs|NM,San Miguel,35.2620,-104.9286,0;TX,Wise,33.4054,-97.8189,0
 Park Station|TN,Maury,35.5267,-86.9167,0
 Park Terrace|NC,Forsyth,36.1179,-80.2084,0;NY,Broome,42.0698,-75.9130,0;NY,Tioga,42.0106,-76.4997,0
 Park Valley|KY,Clay,37.0776,-83.7789,x;UT,Box Elder,41.8174,-113.3292,0
-Park View|CO,Arapahoe,39.6128,-104.7497,0;DC,District of Columbia,38.9321,-77.0236,0;FL,Hillsborough,27.9725,-82.4555,0;FL,Seminole,28.7775,-81.2662,0;IA,Scott,41.6942,-90.5457,10;PA,Allegheny,40.5017,-79.9312,0;UT,Davis,40.8805,-111.8841,0;VA,Rockingham,38.4662,-78.8806,0;WV,Taylor,39.3176,-80.0281,0;VA,Portsmouth (city),36.8428,-76.3112,z9;VA,Portsmouth (city),36.8428,-76.3112,z9;VA,Portsmouth (city),36.8428,-76.3112,z9
+Park View|CO,Arapahoe,39.6128,-104.7497,0;DC,District of Columbia,38.9321,-77.0236,0;FL,Hillsborough,27.9725,-82.4555,0;FL,Seminole,28.7775,-81.2662,0;IA,Scott,41.6942,-90.5457,10;PA,Allegheny,40.5017,-79.9312,0;UT,Davis,40.8805,-111.8841,0;VA,Rockingham,38.4662,-78.8806,0;WV,Taylor,39.3176,-80.0281,0;VA,Portsmouth (city),36.8428,-76.3112,z9
 Park View Commons|CA,San Francisco,37.7658,-122.4530,0
 Park View Estates|CO,Arapahoe,39.7217,-104.8333,0;MD,Montgomery,39.2584,-77.2078,0;UT,Davis,41.0324,-111.9019,0
 Park View Heights|IN,Miami,40.7414,-86.0497,0;NC,Rowan,35.6835,-80.4789,0;PA,Centre,40.9178,-77.7581,0
@@ -794,7 +794,7 @@ Parkertown Mill|GA,Hart,34.4540,-83.0432,0
 Parkerville|FL,Santa Rosa,30.6241,-86.8483,0;GA,Worth,31.4396,-83.9307,0;KS,Morris,38.7639,-96.6614,6;MA,Middlesex,42.5523,-71.4384,0
 Parkesburg|PA,Chester,39.9587,-75.9194,12
 Parkeville|IN,Parke,39.8170,-87.0845,0;MS,Noxubee,33.0210,-88.6098,x
-Parkfairfax|VA,Alexandria (city),38.8371,-77.0794,0;VA,Alexandria (city),38.8368,-77.0796,z9;VA,Alexandria (city),38.8368,-77.0796,z9;VA,Alexandria (city),38.8368,-77.0796,z9
+Parkfairfax|VA,Alexandria (city),38.8371,-77.0794,0;VA,Alexandria (city),38.8368,-77.0796,z9
 Parkfield|CA,Monterey,35.8997,-120.4327,0;MD,Carroll,39.4915,-76.9622,0
 Parkfield Junction|CA,Fresno,36.0819,-120.4804,0
 Parkglen|VA,Arlington,38.8559,-77.1164,0
@@ -975,7 +975,7 @@ Parson Mill|NY,Lewis,43.4495,-75.5666,0
 Parsonage|VA,Russell,36.8359,-82.2474,0
 Parsonage Corner|ME,York,43.3081,-70.6862,0
 Parsonage Point|SC,Charleston,32.8341,-80.0415,0
-Parsons|AL,St. Clair,33.6279,-86.5003,0;KS,Labette,37.3403,-95.2611,13;MO,Sullivan,40.0786,-93.2719,0;MS,Grenada,33.7334,-90.0318,0;PA,Luzerne,41.2601,-75.8419,0;TN,Decatur,35.6498,-88.1267,11;WV,Tucker,39.0965,-79.6809,10;CA,Los Angeles,33.9566,-118.4166,y11,Otis College of Art and Design;CA,Los Angeles,33.9566,-118.4166,y11,Otis College of Art and Design;CA,Los Angeles,33.9566,-118.4166,y11,Otis College of Art and Design;CA,Los Angeles,33.9566,-118.4166,y11,Otis College of Art and Design
+Parsons|AL,St. Clair,33.6279,-86.5003,0;KS,Labette,37.3403,-95.2611,13;MO,Sullivan,40.0786,-93.2719,0;MS,Grenada,33.7334,-90.0318,0;PA,Luzerne,41.2601,-75.8419,0;TN,Decatur,35.6498,-88.1267,11;WV,Tucker,39.0965,-79.6809,10;CA,Los Angeles,33.9566,-118.4166,y11,Otis College of Art and Design
 Parsons Beach|NY,Queens,40.7720,-73.7512,0
 Parsons Glen|PA,Montgomery,40.2027,-75.2415,0
 Parsons Grove|AZ,Pinal,32.8245,-110.4762,0
@@ -1367,68 +1367,68 @@ Paytes|VA,Spotsylvania,38.2274,-77.8328,0
 Payton|GA,Fulton,33.8065,-84.4666,x;KY,Morgan,37.8023,-83.2991,0;TX,Blanco,30.1138,-98.3053,0
 Payton Crossing|OK,Atoka,34.2918,-95.8916,0
 Paytonville|IL,Grundy,41.3367,-88.4312,0
-Pacific Christian of Ministry and Biblical Studies|CA,Orange,33.8762,-117.8857,y11,Hope International University;CA,Orange,33.8762,-117.8857,y11,Hope International University;CA,Orange,33.8762,-117.8857,y11,Hope International University;CA,Orange,33.8762,-117.8857,y11,Hope International University
-Palo Alto University|CA,San Mateo,37.3822,-122.1874,y11;CA,San Mateo,37.3822,-122.1874,y11;CA,San Mateo,37.3822,-122.1874,y11;CA,San Mateo,37.3822,-122.1874,y11
-Pacific Graduate School of Psychology|CA,San Mateo,37.3822,-122.1874,y11,Palo Alto University;CA,San Mateo,37.3822,-122.1874,y11,Palo Alto University;CA,San Mateo,37.3822,-122.1874,y11,Palo Alto University;CA,San Mateo,37.3822,-122.1874,y11,Palo Alto University
-Pacific Oaks College|CA,Los Angeles,34.1534,-118.1513,y11;CA,Los Angeles,34.1534,-118.1513,y11;CA,Los Angeles,34.1534,-118.1513,y11;CA,Los Angeles,34.1534,-118.1513,y11
-Pacific School of Religion|CA,Alameda,37.8767,-122.2632,y8;CA,Alameda,37.8767,-122.2632,y8;CA,Alameda,37.8767,-122.2632,y8;CA,Alameda,37.8767,-122.2632,y8
-Pacific States University|CA,Los Angeles,34.0613,-118.2984,y8;CA,Los Angeles,34.0613,-118.2984,y8;CA,Los Angeles,34.0613,-118.2984,y8;CA,Los Angeles,34.0613,-118.2984,y8
-Pacific Union College|CA,Napa,38.5706,-122.4403,y8;CA,Napa,38.5706,-122.4403,y8;CA,Napa,38.5706,-122.4403,y8;CA,Napa,38.5706,-122.4403,y8
-Pacific University|CA,San Joaquin,37.9814,-121.3123,y13,University of the Pacific;OR,Washington,45.5214,-123.1088,y11;CA,San Joaquin,37.9814,-121.3123,y13,University of the Pacific;OR,Washington,45.5214,-123.1088,y11;CA,San Joaquin,37.9814,-121.3123,y13,University of the Pacific;OR,Washington,45.5214,-123.1088,y11;CA,San Joaquin,37.9814,-121.3123,y13,University of the Pacific;OR,Washington,45.5214,-123.1088,y11
-Palo Verde College|CA,Riverside,33.6615,-114.6517,y11;CA,Riverside,33.6615,-114.6517,y11;CA,Riverside,33.6615,-114.6517,y11;CA,Riverside,33.6615,-114.6517,y11
-Palomar College|CA,San Diego,33.1495,-117.1840,y14;CA,San Diego,33.1495,-117.1840,y14;CA,San Diego,33.1495,-117.1840,y14;CA,San Diego,33.1495,-117.1840,y14
-Pasadena City College|CA,Los Angeles,34.1446,-118.1182,y15;CA,Los Angeles,34.1446,-118.1182,y15;CA,Los Angeles,34.1446,-118.1182,y15;CA,Los Angeles,34.1446,-118.1182,y15
-Palm Beach Atlantic University|FL,Palm Beach,26.7044,-80.0525,y11;FL,Palm Beach,26.7044,-80.0525,y11;FL,Palm Beach,26.7044,-80.0525,y11;FL,Palm Beach,26.7044,-80.0525,y11
-Palm Beach Atlantic|FL,Palm Beach,26.7044,-80.0525,y11,Palm Beach Atlantic University;FL,Palm Beach,26.7044,-80.0525,y11,Palm Beach Atlantic University;FL,Palm Beach,26.7044,-80.0525,y11,Palm Beach Atlantic University;FL,Palm Beach,26.7044,-80.0525,y11,Palm Beach Atlantic University
-Palm Beach State College|FL,Palm Beach,26.6126,-80.0865,y15;FL,Palm Beach,26.6126,-80.0865,y15;FL,Palm Beach,26.6126,-80.0865,y15;FL,Palm Beach,26.6126,-80.0865,y15
-Pasco-Hernando State College|FL,Pasco,28.2751,-82.6467,y13;FL,Pasco,28.2751,-82.6467,y13;FL,Pasco,28.2751,-82.6467,y13;FL,Pasco,28.2751,-82.6467,y13
-Paine College|GA,Richmond,33.4695,-81.9932,y8;GA,Richmond,33.4695,-81.9932,y8;GA,Richmond,33.4695,-81.9932,y8;GA,Richmond,33.4695,-81.9932,y8
-Parkland College|IL,Champaign,40.1320,-88.2904,y13;IL,Champaign,40.1320,-88.2904,y13;IL,Champaign,40.1320,-88.2904,y13;IL,Champaign,40.1320,-88.2904,y13
-Palmer College of Chiropractic|IA,Scott,41.5290,-90.5746,y11;IA,Scott,41.5290,-90.5746,y11;IA,Scott,41.5290,-90.5746,y11;IA,Scott,41.5290,-90.5746,y11
-Park University|MO,Platte,39.1893,-94.6790,y13;MO,Platte,39.1893,-94.6790,y13;MO,Platte,39.1893,-94.6790,y13;MO,Platte,39.1893,-94.6790,y13
-Passaic County Community College|NJ,Passaic,40.9184,-74.1688,y11;NJ,Passaic,40.9184,-74.1688,y11;NJ,Passaic,40.9184,-74.1688,y11;NJ,Passaic,40.9184,-74.1688,y11
-Parsons The New School for Design|NY,New York,40.7355,-73.9971,y13,New School;NY,New York,40.7355,-73.9971,y13,New School;NY,New York,40.7355,-73.9971,y13,New School;NY,New York,40.7355,-73.9971,y13,New School
-Pace University|NY,New York,40.7110,-74.0047,y14;NY,New York,40.7110,-74.0047,y14;NY,New York,40.7110,-74.0047,y14;NY,New York,40.7110,-74.0047,y14
-Paul Smiths College of Arts and Science|NY,Franklin,44.4340,-74.2527,y8;NY,Franklin,44.4340,-74.2527,y8;NY,Franklin,44.4340,-74.2527,y8;NY,Franklin,44.4340,-74.2527,y8
-Paul Smith's College|NY,Franklin,44.4340,-74.2527,y8,Paul Smiths College of Arts and Science;NY,Franklin,44.4340,-74.2527,y8,Paul Smiths College of Arts and Science;NY,Franklin,44.4340,-74.2527,y8,Paul Smiths College of Arts and Science;NY,Franklin,44.4340,-74.2527,y8,Paul Smiths College of Arts and Science
-Pamlico Community College|NC,Pamlico,35.0684,-76.8337,y8;NC,Pamlico,35.0684,-76.8337,y8;NC,Pamlico,35.0684,-76.8337,y8;NC,Pamlico,35.0684,-76.8337,y8
-Payne Theological Seminary|OH,Greene,39.7153,-83.8849,y8;OH,Greene,39.7153,-83.8849,y8;OH,Greene,39.7153,-83.8849,y8;OH,Greene,39.7153,-83.8849,y8
-Panhandle State|OK,Texas,36.5945,-101.6385,y11,Oklahoma Panhandle State University;OK,Texas,36.5945,-101.6385,y11,Oklahoma Panhandle State University;OK,Texas,36.5945,-101.6385,y11,Oklahoma Panhandle State University;OK,Texas,36.5945,-101.6385,y11,Oklahoma Panhandle State University
-Pacific Northwest College of Art|OR,Multnomah,45.5268,-122.6782,y8;OR,Multnomah,45.5268,-122.6782,y8;OR,Multnomah,45.5268,-122.6782,y8;OR,Multnomah,45.5268,-122.6782,y8
-Pac U|OR,Washington,45.5214,-123.1088,y11,Pacific University;OR,Washington,45.5214,-123.1088,y11,Pacific University;OR,Washington,45.5214,-123.1088,y11,Pacific University;OR,Washington,45.5214,-123.1088,y11,Pacific University
-PacificU|OR,Washington,45.5214,-123.1088,y11,Pacific University;OR,Washington,45.5214,-123.1088,y11,Pacific University;OR,Washington,45.5214,-123.1088,y11,Pacific University;OR,Washington,45.5214,-123.1088,y11,Pacific University
-Pacific University Oregon|OR,Washington,45.5214,-123.1088,y11,Pacific University;OR,Washington,45.5214,-123.1088,y11,Pacific University;OR,Washington,45.5214,-123.1088,y11,Pacific University;OR,Washington,45.5214,-123.1088,y11,Pacific University
-PAFA|PA,Philadelphia,39.9557,-75.1635,y8,Pennsylvania Academy of the Fine Arts;PA,Philadelphia,39.9557,-75.1635,y8,Pennsylvania Academy of the Fine Arts;PA,Philadelphia,39.9557,-75.1635,y8,Pennsylvania Academy of the Fine Arts;PA,Philadelphia,39.9557,-75.1635,y8,Pennsylvania Academy of the Fine Arts
-Panola College|TX,Panola,32.1562,-94.3564,y11;TX,Panola,32.1562,-94.3564,y11;TX,Panola,32.1562,-94.3564,y11;TX,Panola,32.1562,-94.3564,y11
-Paris Junior College|TX,Lamar,33.6509,-95.5292,y11;TX,Lamar,33.6509,-95.5292,y11;TX,Lamar,33.6509,-95.5292,y11;TX,Lamar,33.6509,-95.5292,y11
-Paul Quinn College|TX,Dallas,32.6788,-96.7558,y8;TX,Dallas,32.6788,-96.7558,y8;TX,Dallas,32.6788,-96.7558,y8;TX,Dallas,32.6788,-96.7558,y8
-Patrick & Henry Community College|VA,Martinsville (city),36.7379,-79.8711,y11;VA,Martinsville (city),36.7379,-79.8711,y11;VA,Martinsville (city),36.7379,-79.8711,y11;VA,Martinsville (city),36.7379,-79.8711,y11
-Patrick &Henry CC P&HCC P&H|VA,Martinsville (city),36.7379,-79.8711,y11,Patrick & Henry Community College;VA,Martinsville (city),36.7379,-79.8711,y11,Patrick & Henry Community College;VA,Martinsville (city),36.7379,-79.8711,y11,Patrick & Henry Community College;VA,Martinsville (city),36.7379,-79.8711,y11,Patrick & Henry Community College
-Paul D Camp Community College|VA,Franklin (city),36.6745,-76.9376,y11;VA,Franklin (city),36.6745,-76.9376,y11;VA,Franklin (city),36.6745,-76.9376,y11;VA,Franklin (city),36.6745,-76.9376,y11
-Pacific Lutheran University|WA,Pierce,47.1452,-122.4404,y11;WA,Pierce,47.1452,-122.4404,y11;WA,Pierce,47.1452,-122.4404,y11;WA,Pierce,47.1452,-122.4404,y11
-Parker University|TX,Dallas,32.8803,-96.8936,y11;TX,Dallas,32.8803,-96.8936,y11;TX,Dallas,32.8803,-96.8936,y11;TX,Dallas,32.8803,-96.8936,y11
-Palo Alto College|TX,Bexar,29.3230,-98.5435,y14;TX,Bexar,29.3230,-98.5435,y14;TX,Bexar,29.3230,-98.5435,y14;TX,Bexar,29.3230,-98.5435,y14
-Paradise Valley Community College|AZ,Maricopa,33.6521,-112.0099,y13;AZ,Maricopa,33.6521,-112.0099,y13;AZ,Maricopa,33.6521,-112.0099,y13;AZ,Maricopa,33.6521,-112.0099,y13
-Pacific Bible College|OR,Jackson,42.3262,-122.8806,y8;OR,Jackson,42.3262,-122.8806,y8;OR,Jackson,42.3262,-122.8806,y8;OR,Jackson,42.3262,-122.8806,y8
-Patrick Henry College|VA,Loudoun,39.1387,-77.6909,y8;VA,Loudoun,39.1387,-77.6909,y8;VA,Loudoun,39.1387,-77.6909,y8;VA,Loudoun,39.1387,-77.6909,y8
-Pacific Northwest University of Health Sciences|WA,Yakima,46.6029,-120.4560,y8;WA,Yakima,46.6029,-120.4560,y8;WA,Yakima,46.6029,-120.4560,y8;WA,Yakima,46.6029,-120.4560,y8
-Pacific Rim Christian University|HI,,21.3282,-157.8884,y8;HI,,21.3282,-157.8884,y8;HI,,21.3282,-157.8884,y8;HI,,21.3282,-157.8884,y8
-Pacific Northwest Christian College|WA,Benton,46.2121,-119.1620,y8;WA,Benton,46.2121,-119.1620,y8;WA,Benton,46.2121,-119.1620,y8;WA,Benton,46.2121,-119.1620,y8
-Pathways College|AZ,Maricopa,33.4722,-112.0655,y8;AZ,Maricopa,33.4722,-112.0655,y8;AZ,Maricopa,33.4722,-112.0655,y8;AZ,Maricopa,33.4722,-112.0655,y8
-Patterson School|NC,Caldwell,36.0138,-81.5196,z9;NC,Caldwell,36.0138,-81.5196,z9;NC,Caldwell,36.0138,-81.5196,z9;NC,Caldwell,36.0138,-81.5196,z9
-Palmer Memorial Institute|NC,Guilford,36.0679,-79.6231,z9;NC,Guilford,36.0679,-79.6231,z9;NC,Guilford,36.0679,-79.6231,z9;NC,Guilford,36.0679,-79.6231,z9
-Pasadena Playhouse|CA,Los Angeles,34.1462,-118.1389,z9;CA,Los Angeles,34.1462,-118.1389,z9;CA,Los Angeles,34.1462,-118.1389,z9
-Palatka North|FL,Putnam,29.6507,-81.6301,z9;FL,Putnam,29.6507,-81.6301,z9;FL,Putnam,29.6507,-81.6301,z9
-Palatka Ravine Gardens|FL,Putnam,29.6335,-81.6465,z9;FL,Putnam,29.6335,-81.6465,z9;FL,Putnam,29.6335,-81.6465,z9
-Palatka South|FL,Putnam,29.6448,-81.6349,z9;FL,Putnam,29.6448,-81.6349,z9;FL,Putnam,29.6448,-81.6349,z9
-Pan American Airways|FL,Miami-Dade,25.8070,-80.2788,z9;FL,Miami-Dade,25.8070,-80.2788,z9;FL,Miami-Dade,25.8070,-80.2788,z9
-Parrot Jungle|FL,Miami-Dade,25.6728,-80.2844,z9;FL,Miami-Dade,25.6728,-80.2844,z9;FL,Miami-Dade,25.6728,-80.2844,z9
-Pass-A-Grille|FL,Pinellas,27.6969,-82.7367,z9;FL,Pinellas,27.6969,-82.7367,z9;FL,Pinellas,27.6969,-82.7367,z9
-Paddy’s Market|NY,New York,40.7555,-73.9944,z9;NY,New York,40.7555,-73.9944,z9;NY,New York,40.7555,-73.9944,z9
-Pakatakan Artists Colony|NY,Delaware,42.1429,-74.6232,z9;NY,Delaware,42.1429,-74.6232,z9;NY,Delaware,42.1429,-74.6232,z9
-Palmyra Village|NY,Wayne,43.0653,-77.2328,z9;NY,Wayne,43.0653,-77.2328,z9;NY,Wayne,43.0653,-77.2328,z9
-Park Square|NY,Cattaraugus,42.3373,-78.4573,z9;NY,Cattaraugus,42.3373,-78.4573,z9;NY,Cattaraugus,42.3373,-78.4573,z9
-Parkside East|NY,Erie,42.9379,-78.8513,z9;NY,Erie,42.9379,-78.8513,z9;NY,Erie,42.9379,-78.8513,z9
-Parkside West|NY,Erie,42.9379,-78.8694,z9;NY,Erie,42.9379,-78.8694,z9;NY,Erie,42.9379,-78.8694,z9
-Pastures|NY,Albany,42.6440,-73.7541,z9;NY,Albany,42.6440,-73.7541,z9;NY,Albany,42.6440,-73.7541,z9
-Pasture Point|VA,Hampton (city),37.0339,-76.3412,z9;VA,Hampton (city),37.0339,-76.3412,z9;VA,Hampton (city),37.0339,-76.3412,z9
+Pacific Christian of Ministry and Biblical Studies|CA,Orange,33.8762,-117.8857,y11,Hope International University
+Palo Alto University|CA,San Mateo,37.3822,-122.1874,y11
+Pacific Graduate School of Psychology|CA,San Mateo,37.3822,-122.1874,y11,Palo Alto University
+Pacific Oaks College|CA,Los Angeles,34.1534,-118.1513,y11
+Pacific School of Religion|CA,Alameda,37.8767,-122.2632,y8
+Pacific States University|CA,Los Angeles,34.0613,-118.2984,y8
+Pacific Union College|CA,Napa,38.5706,-122.4403,y8
+Pacific University|CA,San Joaquin,37.9814,-121.3123,y13,University of the Pacific;OR,Washington,45.5214,-123.1088,y11
+Palo Verde College|CA,Riverside,33.6615,-114.6517,y11
+Palomar College|CA,San Diego,33.1495,-117.1840,y14
+Pasadena City College|CA,Los Angeles,34.1446,-118.1182,y15
+Palm Beach Atlantic University|FL,Palm Beach,26.7044,-80.0525,y11
+Palm Beach Atlantic|FL,Palm Beach,26.7044,-80.0525,y11,Palm Beach Atlantic University
+Palm Beach State College|FL,Palm Beach,26.6126,-80.0865,y15
+Pasco-Hernando State College|FL,Pasco,28.2751,-82.6467,y13
+Paine College|GA,Richmond,33.4695,-81.9932,y8
+Parkland College|IL,Champaign,40.1320,-88.2904,y13
+Palmer College of Chiropractic|IA,Scott,41.5290,-90.5746,y11
+Park University|MO,Platte,39.1893,-94.6790,y13
+Passaic County Community College|NJ,Passaic,40.9184,-74.1688,y11
+Parsons The New School for Design|NY,New York,40.7355,-73.9971,y13,New School
+Pace University|NY,New York,40.7110,-74.0047,y14
+Paul Smiths College of Arts and Science|NY,Franklin,44.4340,-74.2527,y8
+Paul Smith's College|NY,Franklin,44.4340,-74.2527,y8,Paul Smiths College of Arts and Science
+Pamlico Community College|NC,Pamlico,35.0684,-76.8337,y8
+Payne Theological Seminary|OH,Greene,39.7153,-83.8849,y8
+Panhandle State|OK,Texas,36.5945,-101.6385,y11,Oklahoma Panhandle State University
+Pacific Northwest College of Art|OR,Multnomah,45.5268,-122.6782,y8
+Pac U|OR,Washington,45.5214,-123.1088,y11,Pacific University
+PacificU|OR,Washington,45.5214,-123.1088,y11,Pacific University
+Pacific University Oregon|OR,Washington,45.5214,-123.1088,y11,Pacific University
+PAFA|PA,Philadelphia,39.9557,-75.1635,y8,Pennsylvania Academy of the Fine Arts
+Panola College|TX,Panola,32.1562,-94.3564,y11
+Paris Junior College|TX,Lamar,33.6509,-95.5292,y11
+Paul Quinn College|TX,Dallas,32.6788,-96.7558,y8
+Patrick & Henry Community College|VA,Martinsville (city),36.7379,-79.8711,y11
+Patrick &Henry CC P&HCC P&H|VA,Martinsville (city),36.7379,-79.8711,y11,Patrick & Henry Community College
+Paul D Camp Community College|VA,Franklin (city),36.6745,-76.9376,y11
+Pacific Lutheran University|WA,Pierce,47.1452,-122.4404,y11
+Parker University|TX,Dallas,32.8803,-96.8936,y11
+Palo Alto College|TX,Bexar,29.3230,-98.5435,y14
+Paradise Valley Community College|AZ,Maricopa,33.6521,-112.0099,y13
+Pacific Bible College|OR,Jackson,42.3262,-122.8806,y8
+Patrick Henry College|VA,Loudoun,39.1387,-77.6909,y8
+Pacific Northwest University of Health Sciences|WA,Yakima,46.6029,-120.4560,y8
+Pacific Rim Christian University|HI,,21.3282,-157.8884,y8
+Pacific Northwest Christian College|WA,Benton,46.2121,-119.1620,y8
+Pathways College|AZ,Maricopa,33.4722,-112.0655,y8
+Patterson School|NC,Caldwell,36.0138,-81.5196,z9
+Palmer Memorial Institute|NC,Guilford,36.0679,-79.6231,z9
+Pasadena Playhouse|CA,Los Angeles,34.1462,-118.1389,z9
+Palatka North|FL,Putnam,29.6507,-81.6301,z9
+Palatka Ravine Gardens|FL,Putnam,29.6335,-81.6465,z9
+Palatka South|FL,Putnam,29.6448,-81.6349,z9
+Pan American Airways|FL,Miami-Dade,25.8070,-80.2788,z9
+Parrot Jungle|FL,Miami-Dade,25.6728,-80.2844,z9
+Pass-A-Grille|FL,Pinellas,27.6969,-82.7367,z9
+Paddy’s Market|NY,New York,40.7555,-73.9944,z9
+Pakatakan Artists Colony|NY,Delaware,42.1429,-74.6232,z9
+Palmyra Village|NY,Wayne,43.0653,-77.2328,z9
+Park Square|NY,Cattaraugus,42.3373,-78.4573,z9
+Parkside East|NY,Erie,42.9379,-78.8513,z9
+Parkside West|NY,Erie,42.9379,-78.8694,z9
+Pastures|NY,Albany,42.6440,-73.7541,z9
+Pasture Point|VA,Hampton (city),37.0339,-76.3412,z9

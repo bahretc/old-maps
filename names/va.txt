@@ -111,7 +111,7 @@ Vallamont Hills|PA,Lycoming,41.2559,-77.0233,0
 Valle|AZ,Coconino,35.6536,-112.1385,15
 Valle Alto Number 1 Colonia|TX,Hidalgo,26.1042,-98.2322,0
 Valle Alto Number 2 Colonia|TX,Hidalgo,26.1015,-98.2322,0
-Valle Crucis|NC,Watauga,36.2093,-81.7784,11;NC,Watauga,36.2125,-81.7865,z9;NC,Watauga,36.2125,-81.7865,z9;NC,Watauga,36.2125,-81.7865,z9;NC,Watauga,36.2125,-81.7865,z9
+Valle Crucis|NC,Watauga,36.2093,-81.7784,11;NC,Watauga,36.2125,-81.7865,z9
 Valle Escondido|NM,Taos,36.3664,-105.3808,0
 Valle Escondido Colonia|TX,Cameron,25.8765,-97.3841,0
 Valle Hermosa Colonia|TX,Cameron,25.8734,-97.3883,0;TX,Starr,26.3815,-98.7872,0
@@ -164,12 +164,12 @@ Valley Down Two|UT,Salt Lake,40.6855,-111.9922,0
 Valley Downs|KY,Jefferson,38.1140,-85.8730,0
 Valley Estates|AL,Monroe,31.5496,-87.2983,0;NC,Wake,35.8707,-78.6736,0;UT,Salt Lake,40.7069,-111.9702,0
 Valley Fair Estates|UT,Salt Lake,40.6505,-111.8619,0
-Valley Falls|KS,Jefferson,39.3433,-95.4603,10;MA,Worcester,42.2398,-71.8556,x;NY,Rensselaer,42.9034,-73.5626,9;OR,Lake,42.4840,-120.2819,0;PA,Montgomery,40.1118,-75.0546,0;RI,Providence,41.9068,-71.3906,11;SC,Spartanburg,35.0160,-81.9748,12;WV,Marion,39.3895,-80.0876,0;NY,Rensselaer,42.9020,-73.5617,z9;NY,Rensselaer,42.9020,-73.5617,z9;NY,Rensselaer,42.9020,-73.5617,z9
+Valley Falls|KS,Jefferson,39.3433,-95.4603,10;MA,Worcester,42.2398,-71.8556,x;NY,Rensselaer,42.9034,-73.5626,9;OR,Lake,42.4840,-120.2819,0;PA,Montgomery,40.1118,-75.0546,0;RI,Providence,41.9068,-71.3906,11;SC,Spartanburg,35.0160,-81.9748,12;WV,Marion,39.3895,-80.0876,0;NY,Rensselaer,42.9020,-73.5617,z9
 Valley Farms|AZ,Pinal,32.9884,-111.4473,0;MI,Clinton,42.7842,-84.5428,0;TX,Navarro,32.3079,-96.4055,0
 Valley Farms Estates|IN,Hamilton,39.9458,-85.9931,0
 Valley Ford|CA,Sonoma,38.3180,-122.9242,11;OH,Meigs,39.1667,-82.2446,0
 Valley Forest|GA,Clayton,33.5851,-84.4574,0
-Valley Forge|AL,Shelby,33.2548,-86.8353,0;GA,Richmond,33.3932,-82.0354,0;MO,St. Francois,37.7853,-90.3735,x;PA,Chester,40.0971,-75.4696,0;PA,York,39.9845,-76.7075,0;TN,Carter,36.3065,-82.1932,11;PA,Chester,40.1178,-75.5469,y8,University of Valley Forge;PA,Chester,40.1178,-75.5469,y8,University of Valley Forge;PA,Chester,40.1178,-75.5469,y8,University of Valley Forge;PA,Chester,40.1178,-75.5469,y8,University of Valley Forge
+Valley Forge|AL,Shelby,33.2548,-86.8353,0;GA,Richmond,33.3932,-82.0354,0;MO,St. Francois,37.7853,-90.3735,x;PA,Chester,40.0971,-75.4696,0;PA,York,39.9845,-76.7075,0;TN,Carter,36.3065,-82.1932,11;PA,Chester,40.1178,-75.5469,y8,University of Valley Forge
 Valley Forge Acres|PA,Montgomery,40.0834,-75.3646,0
 Valley Forge Estates|PA,Montgomery,40.0780,-75.3818,0
 Valley Forge Homes|PA,Montgomery,40.0884,-75.3730,0
@@ -543,7 +543,7 @@ Variadero|NM,San Miguel,35.3881,-104.4594,0
 Varick Homes|NY,Orange,41.5047,-74.0075,0
 Variety Grove Estates|FL,Hillsborough,28.0027,-82.4214,0
 Varilla|KY,Bell,36.7395,-83.5999,0
-Varina|IA,Pocahontas,42.6580,-94.8978,6;VA,Henrico,37.4496,-77.3450,0;NC,Wake,35.5932,-78.7944,z9;NC,Wake,35.5932,-78.7944,z9;NC,Wake,35.5932,-78.7944,z9;NC,Wake,35.5932,-78.7944,z9
+Varina|IA,Pocahontas,42.6580,-94.8978,6;VA,Henrico,37.4496,-77.3450,0;NC,Wake,35.5932,-78.7944,z9
 Varina Farm|VA,Henrico,37.3818,-77.3361,0
 Varina Gardens|VA,Henrico,37.4396,-77.3594,0
 Varina Grove|VA,Henrico,37.4432,-77.3486,0
@@ -586,7 +586,7 @@ Vasper|TN,Campbell,36.2712,-84.1949,0
 Vass|NC,Moore,35.2563,-79.2822,10
 Vassalboro|ME,Kennebec,44.4592,-69.6775,0
 Vassar|ID,Latah,46.8291,-116.6171,0;KS,Osage,38.6472,-95.6225,12;MI,Tuscola,43.3720,-83.5833,11;MS,Monroe,33.8371,-88.4250,x
-Vassar College|NY,Dutchess,41.6871,-73.8923,9;NY,Dutchess,41.6869,-73.8951,y11;NY,Dutchess,41.6869,-73.8951,y11;NY,Dutchess,41.6869,-73.8951,y11;NY,Dutchess,41.6869,-73.8951,y11
+Vassar College|NY,Dutchess,41.6871,-73.8923,9;NY,Dutchess,41.6869,-73.8951,y11
 Vasser|MS,Monroe,33.8318,-88.5584,0
 Vastine|CO,Rio Grande,37.6344,-106.1034,0
 Vastus|MO,Butler,36.5512,-90.4082,0
@@ -623,24 +623,24 @@ Vawter Park|IN,Kosciusko,41.3875,-85.6925,0
 Vay|ID,Bonner,48.1155,-116.7780,0
 Vaya Chin|AZ,Pima,32.3473,-112.3268,0
 Vayland|SD,Hand,44.4936,-98.7990,0
-Vanguard University of Southern California|CA,Orange,33.6627,-117.9009,y11;CA,Orange,33.6627,-117.9009,y11;CA,Orange,33.6627,-117.9009,y11;CA,Orange,33.6627,-117.9009,y11
-Vanguard University|CA,Orange,33.6627,-117.9009,y11,Vanguard University of Southern California;CA,Orange,33.6627,-117.9009,y11,Vanguard University of Southern California;CA,Orange,33.6627,-117.9009,y11,Vanguard University of Southern California;CA,Orange,33.6627,-117.9009,y11,Vanguard University of Southern California
-Valencia College|FL,Orange,28.5208,-81.4643,y15;FL,Orange,28.5208,-81.4643,y15;FL,Orange,28.5208,-81.4643,y15;FL,Orange,28.5208,-81.4643,y15
-Valdosta State University|GA,Lowndes,30.8474,-83.2893,y14;GA,Lowndes,30.8474,-83.2893,y14;GA,Lowndes,30.8474,-83.2893,y14;GA,Lowndes,30.8474,-83.2893,y14
-Valdosta State|GA,Lowndes,30.8474,-83.2893,y14,Valdosta State University;GA,Lowndes,30.8474,-83.2893,y14,Valdosta State University;GA,Lowndes,30.8474,-83.2893,y14,Valdosta State University;GA,Lowndes,30.8474,-83.2893,y14,Valdosta State University
-Valdosta State College|GA,Lowndes,30.8474,-83.2893,y14,Valdosta State University;GA,Lowndes,30.8474,-83.2893,y14,Valdosta State University;GA,Lowndes,30.8474,-83.2893,y14,Valdosta State University;GA,Lowndes,30.8474,-83.2893,y14,Valdosta State University
-VanderCook College of Music|IL,Cook,41.8368,-87.6291,y8;IL,Cook,41.8368,-87.6291,y8;IL,Cook,41.8368,-87.6291,y8;IL,Cook,41.8368,-87.6291,y8
-Valparaiso University|IN,Porter,41.4622,-87.0402,y11;IN,Porter,41.4622,-87.0402,y11;IN,Porter,41.4622,-87.0402,y11;IN,Porter,41.4622,-87.0402,y11
-Valpo|IN,Porter,41.4622,-87.0402,y11,Valparaiso University;IN,Porter,41.4622,-87.0402,y11,Valparaiso University;IN,Porter,41.4622,-87.0402,y11,Valparaiso University;IN,Porter,41.4622,-87.0402,y11,Valparaiso University
-Vaughn College of Aeronautics and Technology|NY,Queens,40.7683,-73.8817,y11;NY,Queens,40.7683,-73.8817,y11;NY,Queens,40.7683,-73.8817,y11;NY,Queens,40.7683,-73.8817,y11
-Vance-Granville Community College|NC,Vance,36.3239,-78.4877,y11;NC,Vance,36.3239,-78.4877,y11;NC,Vance,36.3239,-78.4877,y11;NC,Vance,36.3239,-78.4877,y11
-Valley City State University|ND,Barnes,46.9185,-98.0039,y11;ND,Barnes,46.9185,-98.0039,y11;ND,Barnes,46.9185,-98.0039,y11;ND,Barnes,46.9185,-98.0039,y11
-Valley Forge Military College|PA,Chester,40.0537,-75.3821,y8;PA,Chester,40.0537,-75.3821,y8;PA,Chester,40.0537,-75.3821,y8;PA,Chester,40.0537,-75.3821,y8
-Vanderbilt University|TN,Davidson,36.1466,-86.8034,y14;TN,Davidson,36.1466,-86.8034,y14;TN,Davidson,36.1466,-86.8034,y14;TN,Davidson,36.1466,-86.8034,y14
-VA Wesleyan|VA,Virginia Beach (city),36.8684,-76.1861,y11,Virginia Wesleyan University;VA,Virginia Beach (city),36.8684,-76.1861,y11,Virginia Wesleyan University;VA,Virginia Beach (city),36.8684,-76.1861,y11,Virginia Wesleyan University;VA,Virginia Beach (city),36.8684,-76.1861,y11,Virginia Wesleyan University
-Valor Christian College|OH,Franklin,39.8916,-82.8297,y8;OH,Franklin,39.8916,-82.8297,y8;OH,Franklin,39.8916,-82.8297,y8;OH,Franklin,39.8916,-82.8297,y8
-Vanguard Park|NC,Wake,35.8070,-78.6395,z9;NC,Wake,35.8070,-78.6395,z9;NC,Wake,35.8070,-78.6395,z9;NC,Wake,35.8070,-78.6395,z9
-Vardell Family Cottages|NC,Watauga,36.1267,-81.6780,z9;NC,Watauga,36.1267,-81.6780,z9;NC,Watauga,36.1267,-81.6780,z9;NC,Watauga,36.1267,-81.6780,z9
-Vallejo Old City|CA,Solano,38.1017,-122.2508,z9;CA,Solano,38.1017,-122.2508,z9;CA,Solano,38.1017,-122.2508,z9
-Valhalla Highlands|NY,Putnam,41.4774,-73.9335,z9;NY,Putnam,41.4774,-73.9335,z9;NY,Putnam,41.4774,-73.9335,z9
-Van Houten's Landing|NY,Rockland,41.1008,-73.9163,z9;NY,Rockland,41.1008,-73.9163,z9;NY,Rockland,41.1008,-73.9163,z9
+Vanguard University of Southern California|CA,Orange,33.6627,-117.9009,y11
+Vanguard University|CA,Orange,33.6627,-117.9009,y11,Vanguard University of Southern California
+Valencia College|FL,Orange,28.5208,-81.4643,y15
+Valdosta State University|GA,Lowndes,30.8474,-83.2893,y14
+Valdosta State|GA,Lowndes,30.8474,-83.2893,y14,Valdosta State University
+Valdosta State College|GA,Lowndes,30.8474,-83.2893,y14,Valdosta State University
+VanderCook College of Music|IL,Cook,41.8368,-87.6291,y8
+Valparaiso University|IN,Porter,41.4622,-87.0402,y11
+Valpo|IN,Porter,41.4622,-87.0402,y11,Valparaiso University
+Vaughn College of Aeronautics and Technology|NY,Queens,40.7683,-73.8817,y11
+Vance-Granville Community College|NC,Vance,36.3239,-78.4877,y11
+Valley City State University|ND,Barnes,46.9185,-98.0039,y11
+Valley Forge Military College|PA,Chester,40.0537,-75.3821,y8
+Vanderbilt University|TN,Davidson,36.1466,-86.8034,y14
+VA Wesleyan|VA,Virginia Beach (city),36.8684,-76.1861,y11,Virginia Wesleyan University
+Valor Christian College|OH,Franklin,39.8916,-82.8297,y8
+Vanguard Park|NC,Wake,35.8070,-78.6395,z9
+Vardell Family Cottages|NC,Watauga,36.1267,-81.6780,z9
+Vallejo Old City|CA,Solano,38.1017,-122.2508,z9
+Valhalla Highlands|NY,Putnam,41.4774,-73.9335,z9
+Van Houten's Landing|NY,Rockland,41.1008,-73.9163,z9

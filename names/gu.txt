@@ -62,7 +62,7 @@ Guilds Acres|VA,Hanover,37.6932,-77.2858,0
 Guilds Woods|AL,Tuscaloosa,33.2160,-87.5545,0
 Guilford|AR,Pulaski,34.6348,-92.3640,x;CT,South Central Connecticut,41.2890,-72.6818,0;FL,Union,30.0547,-82.4123,0;IL,Jo Daviess,42.4175,-90.3004,0;IN,Dearborn,39.1681,-84.9119,0;KS,Wilson,37.5992,-95.7197,0;MD,Baltimore (city),39.3348,-76.6180,0;MD,Howard,39.1698,-76.8305,0;ME,Piscataquis,45.1689,-69.3845,10;MO,Nodaway,40.1703,-94.7364,6;NC,Guilford,36.0768,-79.8981,0;NY,Chenango,42.4042,-75.4896,10;OH,Columbiana,40.7917,-80.8662,0;PA,Franklin,39.9173,-77.5995,10;VA,Accomack,37.8248,-75.6516,0;VA,Fairfax,38.7823,-77.1275,0;VA,Loudoun,39.0063,-77.4285,0;VA,Roanoke (city),37.2979,-79.9270,0;VT,Windham,42.8179,-72.5765,0
 Guilford Center|CT,South Central Connecticut,41.2805,-72.6762,10;ME,Piscataquis,45.1928,-69.3484,0;NY,Chenango,42.4054,-75.4621,0;VT,Windham,42.7923,-72.6248,0
-Guilford College|NC,Guilford,36.0918,-79.8873,0;NC,Guilford,36.0942,-79.8877,y11;NC,Guilford,36.0942,-79.8877,y11;NC,Guilford,36.0942,-79.8877,y11;NC,Guilford,36.0942,-79.8877,y11
+Guilford College|NC,Guilford,36.0918,-79.8873,0;NC,Guilford,36.0942,-79.8877,y11
 Guilford County|NC,,36.079,-79.789,c
 Guilford Downs|MD,Howard,39.2293,-76.8400,0
 Guilford Gardens|MD,Howard,39.1709,-76.8289,0
@@ -285,12 +285,12 @@ Guyson|ND,Logan,46.2975,-99.2054,0
 Guysville|OH,Athens,39.2901,-81.9235,0
 Guyton|GA,Effingham,32.3363,-81.3915,12;LA,Ouachita,32.4132,-92.3774,0;MO,Clinton,39.5144,-94.3238,0
 Guzman Colonia|TX,Zapata,26.9084,-99.2634,0
-GU|DC,District of Columbia,38.9088,-77.0735,y15,Georgetown University;DC,District of Columbia,38.9088,-77.0735,y15,Georgetown University;DC,District of Columbia,38.9088,-77.0735,y15,Georgetown University;DC,District of Columbia,38.9088,-77.0735,y15,Georgetown University
-Gulf Coast State College|FL,Bay,30.1855,-85.7279,y13;FL,Bay,30.1855,-85.7279,y13;FL,Bay,30.1855,-85.7279,y13;FL,Bay,30.1855,-85.7279,y13
-Gupton Jones College of Funeral Service|GA,DeKalb,33.7107,-84.1798,y8;GA,DeKalb,33.7107,-84.1798,y8;GA,DeKalb,33.7107,-84.1798,y8;GA,DeKalb,33.7107,-84.1798,y8
-Gustavus Adolphus College|MN,Nicollet,44.3236,-93.9722,y11;MN,Nicollet,44.3236,-93.9722,y11;MN,Nicollet,44.3236,-93.9722,y11;MN,Nicollet,44.3236,-93.9722,y11
-Guilford Technical Community College|NC,Guilford,35.9985,-79.9206,y14;NC,Guilford,35.9985,-79.9206,y14;NC,Guilford,35.9985,-79.9206,y14;NC,Guilford,35.9985,-79.9206,y14
-Gulf Coast Bible College|OK,Cleveland,35.3478,-97.5783,y11,Mid-America Christian University;OK,Cleveland,35.3478,-97.5783,y11,Mid-America Christian University;OK,Cleveland,35.3478,-97.5783,y11,Mid-America Christian University;OK,Cleveland,35.3478,-97.5783,y11,Mid-America Christian University
-Guttman|NY,New York,40.7528,-73.9841,y11,CUNY Stella and Charles Guttman Community College;NY,New York,40.7528,-73.9841,y11,CUNY Stella and Charles Guttman Community College;NY,New York,40.7528,-73.9841,y11,CUNY Stella and Charles Guttman Community College;NY,New York,40.7528,-73.9841,y11,CUNY Stella and Charles Guttman Community College
-Guttman Community College|NY,New York,40.7528,-73.9841,y11,CUNY Stella and Charles Guttman Community College;NY,New York,40.7528,-73.9841,y11,CUNY Stella and Charles Guttman Community College;NY,New York,40.7528,-73.9841,y11,CUNY Stella and Charles Guttman Community College;NY,New York,40.7528,-73.9841,y11,CUNY Stella and Charles Guttman Community College
-Gulfview Hotel|FL,Okaloosa,30.4036,-86.6126,z9;FL,Okaloosa,30.4036,-86.6126,z9;FL,Okaloosa,30.4036,-86.6126,z9
+GU|DC,District of Columbia,38.9088,-77.0735,y15,Georgetown University
+Gulf Coast State College|FL,Bay,30.1855,-85.7279,y13
+Gupton Jones College of Funeral Service|GA,DeKalb,33.7107,-84.1798,y8
+Gustavus Adolphus College|MN,Nicollet,44.3236,-93.9722,y11
+Guilford Technical Community College|NC,Guilford,35.9985,-79.9206,y14
+Gulf Coast Bible College|OK,Cleveland,35.3478,-97.5783,y11,Mid-America Christian University
+Guttman|NY,New York,40.7528,-73.9841,y11,CUNY Stella and Charles Guttman Community College
+Guttman Community College|NY,New York,40.7528,-73.9841,y11,CUNY Stella and Charles Guttman Community College
+Gulfview Hotel|FL,Okaloosa,30.4036,-86.6126,z9

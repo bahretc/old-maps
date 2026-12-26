@@ -3,7 +3,7 @@ Bubenzer|LA,Rapides,30.9669,-92.2160,0
 Bubona|IA,Emmet,43.3272,-94.6597,x
 Buccaneer Bay|NE,Cass,41.0530,-95.9550,10
 Bucell Junction|FL,Taylor,30.0697,-83.5557,0
-Buchanan|CA,Tuolumne,37.9146,-120.1885,0;CO,Logan,40.8319,-103.1685,0;FL,Hardee,27.4120,-81.7926,0;GA,DeKalb,33.9154,-84.2635,x;GA,Haralson,33.8026,-85.1886,10;IA,Cedar,41.7650,-91.2468,0;IN,Floyd,38.2162,-85.8994,0;KY,Lawrence,38.2440,-82.6107,0;MI,Berrien,41.8273,-86.3611,12;MO,Bollinger,37.2112,-90.1923,0;ND,Stutsman,47.0625,-98.8290,6;NM,De Baca,34.4320,-104.7925,x;NY,Westchester,41.2620,-73.9382,11;OH,Pike,39.1498,-83.1235,0;OR,Harney,43.6424,-118.6285,0;TN,Henry,36.4370,-88.2084,9;TX,Johnson,32.4071,-97.4539,x;VA,Botetourt,37.5274,-79.6798,10;VA,Botetourt,37.5288,-79.6796,z9;VA,Botetourt,37.5288,-79.6796,z9;VA,Botetourt,37.5288,-79.6796,z9
+Buchanan|CA,Tuolumne,37.9146,-120.1885,0;CO,Logan,40.8319,-103.1685,0;FL,Hardee,27.4120,-81.7926,0;GA,DeKalb,33.9154,-84.2635,x;GA,Haralson,33.8026,-85.1886,10;IA,Cedar,41.7650,-91.2468,0;IN,Floyd,38.2162,-85.8994,0;KY,Lawrence,38.2440,-82.6107,0;MI,Berrien,41.8273,-86.3611,12;MO,Bollinger,37.2112,-90.1923,0;ND,Stutsman,47.0625,-98.8290,6;NM,De Baca,34.4320,-104.7925,x;NY,Westchester,41.2620,-73.9382,11;OH,Pike,39.1498,-83.1235,0;OR,Harney,43.6424,-118.6285,0;TN,Henry,36.4370,-88.2084,9;TX,Johnson,32.4071,-97.4539,x;VA,Botetourt,37.5274,-79.6798,10;VA,Botetourt,37.5288,-79.6796,z9
 Buchanan Corner|IN,Clay,39.1925,-87.2033,0
 Buchanan County|IA,,42.471,-91.838,c;MO,,39.660,-94.806,c;VA,,37.267,-82.036,c
 Buchanan Dam|TX,Llano,30.7399,-98.4311,12
@@ -91,13 +91,13 @@ Buckhorn Springs Manor|FL,Hillsborough,27.8989,-82.2509,0
 Buckhorn Tavern|GA,Lumpkin,34.5231,-84.0374,0
 Buckhorn Trace|FL,Hillsborough,27.9123,-82.2423,0
 Buckhout Corners|NY,Westchester,41.1332,-73.8187,0
-Buckingham|AL,Lauderdale,34.8365,-87.6781,0;CO,Larimer,40.5905,-105.0661,0;CO,Weld,40.6214,-103.9777,0;CT,Capitol,41.7123,-72.5223,0;FL,Hillsborough,27.9168,-82.2340,0;FL,Lee,26.6751,-81.7320,14;GA,Newton,33.5390,-84.0269,0;IA,Tama,42.2105,-92.4794,x;IA,Tama,42.2625,-92.4477,0;ID,Payette,43.9891,-116.8935,0;IL,Kankakee,41.0470,-88.1753,8;KY,Floyd,37.3693,-82.7393,0;MT,Meagher,46.5169,-111.1666,0;NJ,Ocean,39.9312,-74.4474,0;OH,Perry,39.5917,-82.1376,0;PA,Bucks,40.3237,-75.0599,0;TX,Dallas,32.9365,-96.7250,0;VA,Arlington,38.8734,-77.1066,0;VA,Buckingham,37.5501,-78.5556,0;VA,Chesterfield,37.5082,-77.6775,0;VA,Arlington,38.8752,-77.1052,z9;VA,Arlington,38.8752,-77.1052,z9;VA,Arlington,38.8752,-77.1052,z9
+Buckingham|AL,Lauderdale,34.8365,-87.6781,0;CO,Larimer,40.5905,-105.0661,0;CO,Weld,40.6214,-103.9777,0;CT,Capitol,41.7123,-72.5223,0;FL,Hillsborough,27.9168,-82.2340,0;FL,Lee,26.6751,-81.7320,14;GA,Newton,33.5390,-84.0269,0;IA,Tama,42.2105,-92.4794,x;IA,Tama,42.2625,-92.4477,0;ID,Payette,43.9891,-116.8935,0;IL,Kankakee,41.0470,-88.1753,8;KY,Floyd,37.3693,-82.7393,0;MT,Meagher,46.5169,-111.1666,0;NJ,Ocean,39.9312,-74.4474,0;OH,Perry,39.5917,-82.1376,0;PA,Bucks,40.3237,-75.0599,0;TX,Dallas,32.9365,-96.7250,0;VA,Arlington,38.8734,-77.1066,0;VA,Buckingham,37.5501,-78.5556,0;VA,Chesterfield,37.5082,-77.6775,0;VA,Arlington,38.8752,-77.1052,z9
 Buckingham Acres|WV,Greenbrier,37.8012,-80.4317,0
 Buckingham Camp|NV,Lander,40.6130,-117.0726,0
 Buckingham Circle|VA,Albemarle,38.0296,-78.5306,0
 Buckingham County|VA,,37.572,-78.529,c
 Buckingham Court|OH,Knox,40.3862,-82.4616,0
-Buckingham Courthouse|VA,Buckingham,37.5559,-78.5514,9;VA,Buckingham,37.5517,-78.5516,z9;VA,Buckingham,37.5517,-78.5516,z9;VA,Buckingham,37.5517,-78.5516,z9
+Buckingham Courthouse|VA,Buckingham,37.5559,-78.5514,9;VA,Buckingham,37.5517,-78.5516,z9
 Buckingham Estates|VA,Roanoke,37.3118,-80.0650,0
 Buckingham Heights|DE,New Castle,39.8065,-75.4969,0;TN,Greene,36.1554,-82.7999,0
 Buckingham Hills|MD,Frederick,39.3251,-77.4189,0
@@ -110,7 +110,7 @@ Buckingham View|MD,Carroll,39.5584,-76.9761,0
 Buckingham Village|NJ,Gloucester,39.7604,-75.1371,0
 Buckingham West|FL,Alachua,29.6586,-82.4351,0
 Buckingham at Tampa Palms|FL,Hillsborough,28.1032,-82.3702,0
-Buckland|CT,Capitol,41.7962,-72.5506,0;MA,Franklin,42.5923,-72.7918,0;NC,Gates,36.4743,-76.7613,0;OH,Auglaize,40.6228,-84.2600,8;VA,Prince William,38.7804,-77.6739,0;VA,Prince William,38.7790,-77.6783,z9;VA,Prince William,38.7790,-77.6783,z9;VA,Prince William,38.7790,-77.6783,z9
+Buckland|CT,Capitol,41.7962,-72.5506,0;MA,Franklin,42.5923,-72.7918,0;NC,Gates,36.4743,-76.7613,0;OH,Auglaize,40.6228,-84.2600,8;VA,Prince William,38.7804,-77.6739,0;VA,Prince William,38.7790,-77.6783,z9
 Buckland Forest|VA,Roanoke,37.3560,-79.9748,0
 Buckland Four Corners|MA,Franklin,42.5648,-72.8037,0
 Bucklands Station|NV,Lyon,39.2946,-119.2515,x
@@ -508,7 +508,7 @@ Burford|TX,Marion,32.7860,-94.3832,0
 Burfordville|MO,Cape Girardeau,37.3676,-89.8070,8
 Burg|AR,Howard,34.2371,-94.0702,0;OK,Atoka,34.5806,-95.9961,0
 Burgan|SC,Horry,33.8377,-79.2164,x;SC,Horry,33.8502,-79.1945,0
-Burgaw|NC,Pender,34.5521,-77.9261,12;NC,Pender,34.5522,-77.9263,z9;NC,Pender,34.5522,-77.9263,z9;NC,Pender,34.5522,-77.9263,z9;NC,Pender,34.5522,-77.9263,z9
+Burgaw|NC,Pender,34.5521,-77.9261,12;NC,Pender,34.5522,-77.9263,z9
 Burgdorf|ID,Idaho,45.2771,-115.9129,0
 Burge Terrace|IN,Marion,39.7434,-85.9964,0
 Burgee|MD,Frederick,39.3562,-77.5567,0
@@ -844,7 +844,7 @@ Bushkill|PA,Pike,41.0934,-75.0018,0
 Bushkill Center|PA,Northampton,40.7937,-75.3246,0
 Bushland|TX,Potter,35.1920,-102.0646,12
 Bushman Acres|AZ,Navajo,35.0242,-110.6801,0
-Bushnell|FL,Sumter,28.6650,-82.1129,12;GA,Coffee,31.5602,-82.9599,0;IL,McDonough,40.5528,-90.5062,11;KS,Sumner,37.3617,-97.1600,0;MO,Barton,37.4970,-94.1511,0;NE,Kimball,41.2322,-103.8919,7;OH,Ashtabula,41.8628,-80.5715,0;SD,Brookings,44.3286,-96.6425,6;OR,Lane,44.0475,-123.0798,y8,Bushnell University;OR,Lane,44.0475,-123.0798,y8,Bushnell University;OR,Lane,44.0475,-123.0798,y8,Bushnell University;OR,Lane,44.0475,-123.0798,y8,Bushnell University
+Bushnell|FL,Sumter,28.6650,-82.1129,12;GA,Coffee,31.5602,-82.9599,0;IL,McDonough,40.5528,-90.5062,11;KS,Sumner,37.3617,-97.1600,0;MO,Barton,37.4970,-94.1511,0;NE,Kimball,41.2322,-103.8919,7;OH,Ashtabula,41.8628,-80.5715,0;SD,Brookings,44.3286,-96.6425,6;OR,Lane,44.0475,-123.0798,y8,Bushnell University
 Bushnell Basin|NY,Monroe,43.0595,-77.4742,0
 Bushnellsville|NY,Ulster,42.1534,-74.4149,0
 Bushong|KS,Lyon,38.6431,-96.2572,5;KY,Monroe,36.7415,-85.6896,0
@@ -1001,24 +1001,24 @@ Buzzards Bay|MA,Barnstable,41.7454,-70.6181,10
 Buzzards Crossroads|NC,Bertie,36.1596,-76.8950,0
 Buzzards Roost|MO,Monroe,39.4712,-91.7943,0
 Buzzville|IL,Mason,40.3662,-89.9904,0
-Butte College|CA,Butte,39.6498,-121.6448,y14;CA,Butte,39.6498,-121.6448,y14;CA,Butte,39.6498,-121.6448,y14;CA,Butte,39.6498,-121.6448,y14
-Buffs|CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder;CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder;CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder;CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder
-Buffalos|CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder;CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder;CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder;CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder
-Buffaloes|CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder;CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder;CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder;CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder
-BUF|FL,Jackson,30.9627,-85.5039,y8,Baptist University of Florida;FL,Jackson,30.9627,-85.5039,y8,Baptist University of Florida;FL,Jackson,30.9627,-85.5039,y8,Baptist University of Florida;FL,Jackson,30.9627,-85.5039,y8,Baptist University of Florida
-Butler University|IN,Marion,39.8374,-86.1722,y13;IN,Marion,39.8374,-86.1722,y13;IN,Marion,39.8374,-86.1722,y13;IN,Marion,39.8374,-86.1722,y13
-Buena Vista University|IA,Buena Vista,42.6423,-95.2085,y11;IA,Buena Vista,42.6423,-95.2085,y11;IA,Buena Vista,42.6423,-95.2085,y11;IA,Buena Vista,42.6423,-95.2085,y11
-BU|KS,Douglas,38.7787,-95.1873,y11,Baker University;MA,Middlesex,42.3511,-71.1079,y15,Boston University;KS,Douglas,38.7787,-95.1873,y11,Baker University;MA,Middlesex,42.3511,-71.1079,y15,Boston University;KS,Douglas,38.7787,-95.1873,y11,Baker University;MA,Middlesex,42.3511,-71.1079,y15,Boston University;KS,Douglas,38.7787,-95.1873,y11,Baker University;MA,Middlesex,42.3511,-71.1079,y15,Boston University
-Butler Community College|KS,Butler,37.8067,-96.8830,y13;KS,Butler,37.8067,-96.8830,y13;KS,Butler,37.8067,-96.8830,y13;KS,Butler,37.8067,-96.8830,y13
-Butler CC|KS,Butler,37.8067,-96.8830,y13,Butler Community College;KS,Butler,37.8067,-96.8830,y13,Butler Community College;KS,Butler,37.8067,-96.8830,y13,Butler Community College;KS,Butler,37.8067,-96.8830,y13,Butler Community College
-Bunker Hill Community College|MA,Suffolk,42.3748,-71.0693,y13;MA,Suffolk,42.3748,-71.0693,y13;MA,Suffolk,42.3748,-71.0693,y13;MA,Suffolk,42.3748,-71.0693,y13
-Buffalo State University|NY,Erie,42.9338,-78.8821,y13,SUNY Buffalo State University;NY,Erie,42.9338,-78.8821,y13,SUNY Buffalo State University;NY,Erie,42.9338,-78.8821,y13,SUNY Buffalo State University;NY,Erie,42.9338,-78.8821,y13,SUNY Buffalo State University
-Bushnell University|OR,Lane,44.0475,-123.0798,y8;OR,Lane,44.0475,-123.0798,y8;OR,Lane,44.0475,-123.0798,y8;OR,Lane,44.0475,-123.0798,y8
-Bucknell University|PA,Union,40.9543,-76.8826,y11;PA,Union,40.9543,-76.8826,y11;PA,Union,40.9543,-76.8826,y11;PA,Union,40.9543,-76.8826,y11
-Bucks County Community College|PA,Bucks,40.2391,-74.9658,y13;PA,Bucks,40.2391,-74.9658,y13;PA,Bucks,40.2391,-74.9658,y13;PA,Bucks,40.2391,-74.9658,y13
-Butler County Community College|PA,Butler,40.8294,-79.9114,y11;PA,Butler,40.8294,-79.9114,y11;PA,Butler,40.8294,-79.9114,y11;PA,Butler,40.8294,-79.9114,y11
-Bungalow Heaven|CA,Los Angeles,34.1611,-118.1283,z9;CA,Los Angeles,34.1611,-118.1283,z9;CA,Los Angeles,34.1611,-118.1283,z9
-Buffalo Veterans Hospital|NY,Erie,42.9509,-78.8123,z9;NY,Erie,42.9509,-78.8123,z9;NY,Erie,42.9509,-78.8123,z9
-Buckingham Female Collegiate Institute|VA,Buckingham,37.5829,-78.3735,z9;VA,Buckingham,37.5829,-78.3735,z9;VA,Buckingham,37.5829,-78.3735,z9
-Buena Vista Downtown|VA,Buena Vista (city),37.7340,-79.3548,z9;VA,Buena Vista (city),37.7340,-79.3548,z9;VA,Buena Vista (city),37.7340,-79.3548,z9
-Burke's Garden|VA,Tazewell,37.0968,-81.3426,z9;VA,Tazewell,37.0968,-81.3426,z9;VA,Tazewell,37.0968,-81.3426,z9
+Butte College|CA,Butte,39.6498,-121.6448,y14
+Buffs|CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder
+Buffalos|CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder
+Buffaloes|CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder
+BUF|FL,Jackson,30.9627,-85.5039,y8,Baptist University of Florida
+Butler University|IN,Marion,39.8374,-86.1722,y13
+Buena Vista University|IA,Buena Vista,42.6423,-95.2085,y11
+BU|KS,Douglas,38.7787,-95.1873,y11,Baker University;MA,Middlesex,42.3511,-71.1079,y15,Boston University
+Butler Community College|KS,Butler,37.8067,-96.8830,y13
+Butler CC|KS,Butler,37.8067,-96.8830,y13,Butler Community College
+Bunker Hill Community College|MA,Suffolk,42.3748,-71.0693,y13
+Buffalo State University|NY,Erie,42.9338,-78.8821,y13,SUNY Buffalo State University
+Bushnell University|OR,Lane,44.0475,-123.0798,y8
+Bucknell University|PA,Union,40.9543,-76.8826,y11
+Bucks County Community College|PA,Bucks,40.2391,-74.9658,y13
+Butler County Community College|PA,Butler,40.8294,-79.9114,y11
+Bungalow Heaven|CA,Los Angeles,34.1611,-118.1283,z9
+Buffalo Veterans Hospital|NY,Erie,42.9509,-78.8123,z9
+Buckingham Female Collegiate Institute|VA,Buckingham,37.5829,-78.3735,z9
+Buena Vista Downtown|VA,Buena Vista (city),37.7340,-79.3548,z9
+Burke's Garden|VA,Tazewell,37.0968,-81.3426,z9

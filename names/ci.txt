@@ -23,7 +23,7 @@ Cienega Springs|AZ,La Paz,34.1886,-114.2247,11
 Cienegas Terrace|TX,Val Verde,29.3675,-100.9437,11
 Cienegas Terrace Colonia|TX,Val Verde,29.3683,-100.9504,0
 Cieneguilla|NM,Santa Fe,35.5956,-106.1236,0
-Cifax|VA,Bedford,37.4110,-79.4075,0;VA,Bedford,37.4173,-79.4086,z9;VA,Bedford,37.4173,-79.4086,z9;VA,Bedford,37.4173,-79.4086,z9
+Cifax|VA,Bedford,37.4110,-79.4075,0;VA,Bedford,37.4173,-79.4086,z9
 Cilley|NC,Caldwell,36.0426,-81.4701,x;OH,Hamilton,39.1834,-84.7777,x
 Cilleyville|NH,Merrimack,43.4306,-71.8662,0
 Cima|CA,San Bernardino,35.2378,-115.4992,0;TX,Tyler,30.9402,-94.4019,0
@@ -39,7 +39,7 @@ Cimmaron|FL,Hillsborough,27.9106,-82.2387,0;LA,East Baton Rouge,30.5566,-91.0251
 Cimmaron South|TX,Harris,29.7659,-95.7556,0
 Cimota City|KY,McCracken,37.0923,-88.8562,0
 Cincinnati|AR,Washington,36.0373,-94.5111,12;IA,Appanoose,40.6308,-92.9246,8;IL,Wayne,38.4009,-88.5120,0;IN,Greene,39.0200,-86.7289,0;IN,Parke,39.8570,-87.2261,0;MO,Ralls,39.5634,-91.5943,0;OH,Hamilton,39.1035,-84.5153,18
-Cincinnatus|NY,Cortland,42.5423,-75.8958,0;NY,Cortland,42.5425,-75.9024,z9;NY,Cortland,42.5425,-75.9024,z9;NY,Cortland,42.5425,-75.9024,z9
+Cincinnatus|NY,Cortland,42.5423,-75.8958,0;NY,Cortland,42.5425,-75.9024,z9
 Cinclare|LA,West Baton Rouge,30.3963,-91.2301,0
 Cinclare Landing|LA,West Baton Rouge,30.3921,-91.2246,x
 Cinco|CA,Kern,35.2633,-118.0362,0;LA,St. Martin,30.0974,-91.8423,x;WV,Kanawha,38.3370,-81.4662,0
@@ -153,7 +153,7 @@ City Line|NY,Kings,40.6762,-73.8871,0
 City Mills|MA,Norfolk,42.1084,-71.3545,0
 City Park|UT,Salt Lake,40.7586,-111.9199,0
 City Park Addition|UT,Weber,41.1844,-111.9669,0
-City Point|CT,South Central Connecticut,41.2832,-72.9284,0;FL,Brevard,28.4061,-80.7553,0;MA,Suffolk,42.3362,-71.0287,0;ME,Waldo,44.4512,-69.0350,0;VA,Hopewell (city),37.3168,-77.2775,x;WI,Jackson,44.3522,-90.3215,0;VA,Hopewell (city),37.3149,-77.2753,z9;VA,Hopewell (city),37.3149,-77.2753,z9;VA,Hopewell (city),37.3149,-77.2753,z9
+City Point|CT,South Central Connecticut,41.2832,-72.9284,0;FL,Brevard,28.4061,-80.7553,0;MA,Suffolk,42.3362,-71.0287,0;ME,Waldo,44.4512,-69.0350,0;VA,Hopewell (city),37.3168,-77.2775,x;WI,Jackson,44.3522,-90.3215,0;VA,Hopewell (city),37.3149,-77.2753,z9
 City Terrace|CA,Los Angeles,34.0500,-118.1828,0
 City View|OK,Greer,34.8415,-99.3520,0;PA,Allegheny,40.4753,-80.0006,0;SC,Greenville,34.8615,-82.4315,8
 City View Addition|UT,Salt Lake,40.7861,-111.8958,0;UT,Weber,41.2316,-111.9463,0;WV,Logan,37.8495,-82.0021,0
@@ -171,34 +171,34 @@ Civano|AZ,Pima,32.1554,-110.7726,0
 Civer|IL,Fulton,40.5242,-90.1076,x
 Civil Bend|MO,Daviess,39.9972,-94.1002,0;OR,Douglas,43.1068,-123.4248,x
 Civit|OK,Garvin,34.7892,-97.1256,0
-CIIS|CA,San Francisco,37.7749,-122.4161,y11,California Institute of Integral Studies;CA,San Francisco,37.7749,-122.4161,y11,California Institute of Integral Studies;CA,San Francisco,37.7749,-122.4161,y11,California Institute of Integral Studies;CA,San Francisco,37.7749,-122.4161,y11,California Institute of Integral Studies
-Citrus College|CA,Los Angeles,34.1354,-117.8865,y14;CA,Los Angeles,34.1354,-117.8865,y14;CA,Los Angeles,34.1354,-117.8865,y14;CA,Los Angeles,34.1354,-117.8865,y14
-City College of San Francisco|CA,San Francisco,37.7260,-122.4512,y14;CA,San Francisco,37.7260,-122.4512,y14;CA,San Francisco,37.7260,-122.4512,y14;CA,San Francisco,37.7260,-122.4512,y14
-City Colleges of Chicago-Kennedy-King College|IL,Cook,41.7803,-87.6434,y11;IL,Cook,41.7803,-87.6434,y11;IL,Cook,41.7803,-87.6434,y11;IL,Cook,41.7803,-87.6434,y11
-City Colleges of Chicago-Malcolm X College|IL,Cook,41.8781,-87.6753,y13;IL,Cook,41.8781,-87.6753,y13;IL,Cook,41.8781,-87.6753,y13;IL,Cook,41.8781,-87.6753,y13
-City Colleges of Chicago-Olive-Harvey College|IL,Cook,41.7100,-87.5892,y11;IL,Cook,41.7100,-87.5892,y11;IL,Cook,41.7100,-87.5892,y11;IL,Cook,41.7100,-87.5892,y11
-City Colleges of Chicago-Harry S Truman College|IL,Cook,41.9645,-87.6591,y13;IL,Cook,41.9645,-87.6591,y13;IL,Cook,41.9645,-87.6591,y13;IL,Cook,41.9645,-87.6591,y13
-City Colleges of Chicago-Richard J Daley College|IL,Cook,41.7560,-87.7240,y13;IL,Cook,41.7560,-87.7240,y13;IL,Cook,41.7560,-87.7240,y13;IL,Cook,41.7560,-87.7240,y13
-City Colleges of Chicago-Harold Washington College|IL,Cook,41.8861,-87.6266,y13;IL,Cook,41.8861,-87.6266,y13;IL,Cook,41.8861,-87.6266,y13;IL,Cook,41.8861,-87.6266,y13
-City Colleges of Chicago-Wilbur Wright College|IL,Cook,41.9588,-87.7879,y13;IL,Cook,41.9588,-87.7879,y13;IL,Cook,41.9588,-87.7879,y13;IL,Cook,41.9588,-87.7879,y13
-CIA|NY,Dutchess,41.7458,-73.9332,y11,Culinary Institute of America;OH,Cuyahoga,41.5104,-81.6024,y8,Cleveland Institute of Art;NY,Dutchess,41.7458,-73.9332,y11,Culinary Institute of America;OH,Cuyahoga,41.5104,-81.6024,y8,Cleveland Institute of Art;NY,Dutchess,41.7458,-73.9332,y11,Culinary Institute of America;OH,Cuyahoga,41.5104,-81.6024,y8,Cleveland Institute of Art;NY,Dutchess,41.7458,-73.9332,y11,Culinary Institute of America;OH,Cuyahoga,41.5104,-81.6024,y8,Cleveland Institute of Art
-City|NY,New York,40.8198,-73.9485,y14,CUNY City College;NY,New York,40.8198,-73.9485,y14,CUNY City College;NY,New York,40.8198,-73.9485,y14,CUNY City College;NY,New York,40.8198,-73.9485,y14,CUNY City College
-City College|NY,New York,40.8198,-73.9485,y14,CUNY City College;NY,New York,40.8198,-73.9485,y14,CUNY City College;NY,New York,40.8198,-73.9485,y14,CUNY City College;NY,New York,40.8198,-73.9485,y14,CUNY City College
-City College of New York|NY,New York,40.8198,-73.9485,y14,CUNY City College;NY,New York,40.8198,-73.9485,y14,CUNY City College;NY,New York,40.8198,-73.9485,y14,CUNY City College;NY,New York,40.8198,-73.9485,y14,CUNY City College
-City Tech|NY,Kings,40.6955,-73.9879,y14,CUNY New York City College of Technology;NY,Kings,40.6955,-73.9879,y14,CUNY New York City College of Technology;NY,Kings,40.6955,-73.9879,y14,CUNY New York City College of Technology;NY,Kings,40.6955,-73.9879,y14,CUNY New York City College of Technology
-Cincinnati College of Mortuary Science|OH,Hamilton,39.2066,-84.5056,y8;OH,Hamilton,39.2066,-84.5056,y8;OH,Hamilton,39.2066,-84.5056,y8;OH,Hamilton,39.2066,-84.5056,y8
-Cincinnati State Technical and Community College|OH,Hamilton,39.1499,-84.5369,y13;OH,Hamilton,39.1499,-84.5369,y13;OH,Hamilton,39.1499,-84.5369,y13;OH,Hamilton,39.1499,-84.5369,y13
-Cincinnati State|OH,Hamilton,39.1499,-84.5369,y13,Cincinnati State Technical and Community College;OH,Hamilton,39.1499,-84.5369,y13,Cincinnati State Technical and Community College;OH,Hamilton,39.1499,-84.5369,y13,Cincinnati State Technical and Community College;OH,Hamilton,39.1499,-84.5369,y13,Cincinnati State Technical and Community College
-Cincy State|OH,Hamilton,39.1499,-84.5369,y13,Cincinnati State Technical and Community College;OH,Hamilton,39.1499,-84.5369,y13,Cincinnati State Technical and Community College;OH,Hamilton,39.1499,-84.5369,y13,Cincinnati State Technical and Community College;OH,Hamilton,39.1499,-84.5369,y13,Cincinnati State Technical and Community College
-CIM|OH,Cuyahoga,41.5124,-81.6089,y8,Cleveland Institute of Music;OH,Cuyahoga,41.5124,-81.6089,y8,Cleveland Institute of Music;OH,Cuyahoga,41.5124,-81.6089,y8,Cleveland Institute of Music;OH,Cuyahoga,41.5124,-81.6089,y8,Cleveland Institute of Music
-Citadel Military College of South Carolina|SC,Charleston,32.7972,-79.9588,y11;SC,Charleston,32.7972,-79.9588,y11;SC,Charleston,32.7972,-79.9588,y11;SC,Charleston,32.7972,-79.9588,y11
-CIU|SC,Richland,34.0755,-81.0744,y11,Columbia International University;SC,Richland,34.0755,-81.0744,y11,Columbia International University;SC,Richland,34.0755,-81.0744,y11,Columbia International University;SC,Richland,34.0755,-81.0744,y11,Columbia International University
-Cisco College|TX,Eastland,32.4011,-98.9852,y11;TX,Eastland,32.4011,-98.9852,y11;TX,Eastland,32.4011,-98.9852,y11;TX,Eastland,32.4011,-98.9852,y11
-City University of Seattle|WA,King,47.6174,-122.3446,y11;WA,King,47.6174,-122.3446,y11;WA,King,47.6174,-122.3446,y11;WA,King,47.6174,-122.3446,y11
-CityU|WA,King,47.6174,-122.3446,y11,City University of Seattle;WA,King,47.6174,-122.3446,y11,City University of Seattle;WA,King,47.6174,-122.3446,y11,City University of Seattle;WA,King,47.6174,-122.3446,y11,City University of Seattle
-City Vision University|MO,Jackson,39.1012,-94.5695,y8;MO,Jackson,39.1012,-94.5695,y8;MO,Jackson,39.1012,-94.5695,y8;MO,Jackson,39.1012,-94.5695,y8
-CIAM|CA,Los Angeles,34.0825,-118.1505,y8,California Institute of Advanced Management;CA,Los Angeles,34.0825,-118.1505,y8,California Institute of Advanced Management;CA,Los Angeles,34.0825,-118.1505,y8,California Institute of Advanced Management;CA,Los Angeles,34.0825,-118.1505,y8,California Institute of Advanced Management
-Citrus Square|CA,Los Angeles,34.0751,-118.3413,z9;CA,Los Angeles,34.0751,-118.3413,z9;CA,Los Angeles,34.0751,-118.3413,z9
-City of Alachua Downtown|FL,Alachua,29.7900,-82.4947,z9;FL,Alachua,29.7900,-82.4947,z9;FL,Alachua,29.7900,-82.4947,z9
-City Hall|NY,Monroe,43.1546,-77.6137,z9;NY,Monroe,43.1546,-77.6137,z9;NY,Monroe,43.1546,-77.6137,z9
-City of Fairfax|VA,Fairfax (city),38.8468,-77.3069,z9;VA,Fairfax (city),38.8468,-77.3069,z9;VA,Fairfax (city),38.8468,-77.3069,z9
+CIIS|CA,San Francisco,37.7749,-122.4161,y11,California Institute of Integral Studies
+Citrus College|CA,Los Angeles,34.1354,-117.8865,y14
+City College of San Francisco|CA,San Francisco,37.7260,-122.4512,y14
+City Colleges of Chicago-Kennedy-King College|IL,Cook,41.7803,-87.6434,y11
+City Colleges of Chicago-Malcolm X College|IL,Cook,41.8781,-87.6753,y13
+City Colleges of Chicago-Olive-Harvey College|IL,Cook,41.7100,-87.5892,y11
+City Colleges of Chicago-Harry S Truman College|IL,Cook,41.9645,-87.6591,y13
+City Colleges of Chicago-Richard J Daley College|IL,Cook,41.7560,-87.7240,y13
+City Colleges of Chicago-Harold Washington College|IL,Cook,41.8861,-87.6266,y13
+City Colleges of Chicago-Wilbur Wright College|IL,Cook,41.9588,-87.7879,y13
+CIA|NY,Dutchess,41.7458,-73.9332,y11,Culinary Institute of America;OH,Cuyahoga,41.5104,-81.6024,y8,Cleveland Institute of Art
+City|NY,New York,40.8198,-73.9485,y14,CUNY City College
+City College|NY,New York,40.8198,-73.9485,y14,CUNY City College
+City College of New York|NY,New York,40.8198,-73.9485,y14,CUNY City College
+City Tech|NY,Kings,40.6955,-73.9879,y14,CUNY New York City College of Technology
+Cincinnati College of Mortuary Science|OH,Hamilton,39.2066,-84.5056,y8
+Cincinnati State Technical and Community College|OH,Hamilton,39.1499,-84.5369,y13
+Cincinnati State|OH,Hamilton,39.1499,-84.5369,y13,Cincinnati State Technical and Community College
+Cincy State|OH,Hamilton,39.1499,-84.5369,y13,Cincinnati State Technical and Community College
+CIM|OH,Cuyahoga,41.5124,-81.6089,y8,Cleveland Institute of Music
+Citadel Military College of South Carolina|SC,Charleston,32.7972,-79.9588,y11
+CIU|SC,Richland,34.0755,-81.0744,y11,Columbia International University
+Cisco College|TX,Eastland,32.4011,-98.9852,y11
+City University of Seattle|WA,King,47.6174,-122.3446,y11
+CityU|WA,King,47.6174,-122.3446,y11,City University of Seattle
+City Vision University|MO,Jackson,39.1012,-94.5695,y8
+CIAM|CA,Los Angeles,34.0825,-118.1505,y8,California Institute of Advanced Management
+Citrus Square|CA,Los Angeles,34.0751,-118.3413,z9
+City of Alachua Downtown|FL,Alachua,29.7900,-82.4947,z9
+City Hall|NY,Monroe,43.1546,-77.6137,z9
+City of Fairfax|VA,Fairfax (city),38.8468,-77.3069,z9

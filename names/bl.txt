@@ -23,7 +23,7 @@ Black Cat Ridge|TX,Harris,30.0427,-95.2469,0
 Black Center|AL,Marshall,34.4518,-86.4028,0;TN,Benton,36.0709,-88.0873,0
 Black Corner|ME,Hancock,44.3429,-68.6739,0
 Black Corners|IA,Dallas,41.6883,-94.0233,0;NY,Chautauqua,42.3942,-79.1981,0
-Black Creek|AL,Etowah,34.1759,-85.8777,0;AL,Jefferson,33.5571,-87.1214,0;AL,Jefferson,33.6143,-86.7811,0;FL,Clay,30.0669,-81.8165,x;FL,Leon,30.5083,-84.0882,0;GA,Bryan,32.1665,-81.4895,0;KY,Powell,37.8905,-83.9270,x;LA,Grant,31.6899,-92.5696,x;NC,Wilson,35.6352,-77.9330,9;NY,Allegany,42.2756,-78.2264,0;SC,Berkeley,33.2849,-80.2576,0;TN,Scott,36.3809,-84.6058,0;VA,Southampton,36.7715,-76.9250,0;WI,Outagamie,44.4775,-88.4507,10;NC,Wilson,35.6285,-77.8890,z9;NC,Wilson,35.6285,-77.8890,z9;NC,Wilson,35.6285,-77.8890,z9;NC,Wilson,35.6285,-77.8890,z9
+Black Creek|AL,Etowah,34.1759,-85.8777,0;AL,Jefferson,33.5571,-87.1214,0;AL,Jefferson,33.6143,-86.7811,0;FL,Clay,30.0669,-81.8165,x;FL,Leon,30.5083,-84.0882,0;GA,Bryan,32.1665,-81.4895,0;KY,Powell,37.8905,-83.9270,x;LA,Grant,31.6899,-92.5696,x;NC,Wilson,35.6352,-77.9330,9;NY,Allegany,42.2756,-78.2264,0;SC,Berkeley,33.2849,-80.2576,0;TN,Scott,36.3809,-84.6058,0;VA,Southampton,36.7715,-76.9250,0;WI,Outagamie,44.4775,-88.4507,10;NC,Wilson,35.6285,-77.8890,z9
 Black Creek Falls|AL,Etowah,34.0384,-86.0208,x
 Black Creek Junction|PA,Carbon,40.9318,-75.8224,0
 Black Creek Village|NY,Niagara,43.0864,-78.9498,0
@@ -177,13 +177,13 @@ Blacks Ford|FL,St. Johns,30.0472,-81.5604,0
 Blacks Glen|MD,Frederick,39.5182,-77.5944,0
 Blacks Still|FL,Hamilton,30.4669,-82.8021,0
 Blacksboro|GA,Upson,32.9343,-84.2616,x
-Blacksburg|SC,Cherokee,35.1212,-81.5159,11;VA,Montgomery,37.2296,-80.4139,15;VA,Rockbridge,37.8187,-79.3192,0;VA,Washington,36.7543,-81.8204,0;VA,Montgomery,37.2317,-80.4125,z9;VA,Montgomery,37.2317,-80.4125,z9;VA,Montgomery,37.2317,-80.4125,z9
+Blacksburg|SC,Cherokee,35.1212,-81.5159,11;VA,Montgomery,37.2296,-80.4139,15;VA,Rockbridge,37.8187,-79.3192,0;VA,Washington,36.7543,-81.8204,0;VA,Montgomery,37.2317,-80.4125,z9
 Blackshear|GA,Pierce,31.3061,-82.2421,12
 Blackshear Place|GA,Hall,34.2209,-83.8610,0
 Blacksher|AL,Baldwin,31.2107,-87.7383,0
 Blacksmith Corner|VA,York,37.2307,-76.5675,0
 Blackstock|SC,Chester,34.5585,-81.1523,0
-Blackstone|IL,Livingston,41.0845,-88.6909,0;MA,Worcester,42.0179,-71.5412,0;ME,Aroostook,46.9556,-68.2339,0;PA,Westmoreland,40.6620,-79.6520,0;VA,Nottoway,37.0804,-77.9972,12;VA,Nottoway,37.0761,-78.0025,z9;VA,Nottoway,37.0761,-78.0025,z9;VA,Nottoway,37.0761,-78.0025,z9
+Blackstone|IL,Livingston,41.0845,-88.6909,0;MA,Worcester,42.0179,-71.5412,0;ME,Aroostook,46.9556,-68.2339,0;PA,Westmoreland,40.6620,-79.6520,0;VA,Nottoway,37.0804,-77.9972,12;VA,Nottoway,37.0761,-78.0025,z9
 Blackstone at Bay Park|FL,Hillsborough,27.7227,-82.4123,0
 Blackstrap|ME,Cumberland,43.7687,-70.3306,0
 Blacksville|GA,Henry,33.4337,-84.1488,0;WV,Monongalia,39.7201,-80.2120,7
@@ -197,7 +197,7 @@ Blackwater|AZ,Pinal,33.0312,-111.5826,14;DE,Sussex,38.5459,-75.1621,0;FL,Hillsbo
 Blackwater Beach|DE,Sussex,38.5801,-75.1577,0
 Blackwater Cove|DE,Sussex,38.5576,-75.1355,0
 Blackwater Village|DE,Sussex,38.5559,-75.1594,0
-Blackwell|AR,Conway,35.2223,-92.8413,0;GA,Jasper,33.3665,-83.6813,0;ID,Kootenai,47.6977,-116.8080,0;KY,Grant,38.7543,-84.6051,x;MO,St. Francois,38.0437,-90.6240,0;NC,Caswell,36.4426,-79.4636,0;OK,Kay,36.8045,-97.2828,13;PA,Tioga,41.5565,-77.3791,0;TX,Nolan,32.0868,-100.3176,8;VA,Washington,36.8287,-81.8565,0;WI,Forest,45.5141,-88.6126,0;VA,Richmond,37.5148,-77.4452,z9;VA,Richmond,37.5148,-77.4452,z9;VA,Richmond,37.5148,-77.4452,z9
+Blackwell|AR,Conway,35.2223,-92.8413,0;GA,Jasper,33.3665,-83.6813,0;ID,Kootenai,47.6977,-116.8080,0;KY,Grant,38.7543,-84.6051,x;MO,St. Francois,38.0437,-90.6240,0;NC,Caswell,36.4426,-79.4636,0;OK,Kay,36.8045,-97.2828,13;PA,Tioga,41.5565,-77.3791,0;TX,Nolan,32.0868,-100.3176,8;VA,Washington,36.8287,-81.8565,0;WI,Forest,45.5141,-88.6126,0;VA,Richmond,37.5148,-77.4452,z9
 Blackwell Chase|GA,Cobb,34.0432,-84.5180,0
 Blackwell Corner|ME,Somerset,44.8353,-69.8162,0
 Blackwell Crossing|TX,Brown,31.8549,-99.1959,0
@@ -472,7 +472,7 @@ Blooming Prairie|MN,Steele,43.8666,-93.0510,11
 Blooming Rose|KY,Crittenden,37.3506,-88.2777,x;MD,Garrett,39.6567,-79.4392,0;MO,Phelps,37.6128,-91.9727,0
 Blooming Valley|PA,Crawford,41.6812,-80.0409,8
 Bloomingburg|NY,Sullivan,41.5543,-74.4396,10;OH,Fayette,39.6051,-83.3955,10
-Bloomingdale|DC,District of Columbia,38.9168,-77.0114,0;FL,Hillsborough,27.8936,-82.2404,12;GA,Chatham,32.1324,-81.2990,12;IL,DuPage,41.9575,-88.0809,14;IN,Parke,39.8334,-87.2497,8;KY,Clark,37.8870,-84.1269,0;MA,Worcester,42.2640,-71.7703,0;MD,Queen Anne's,38.9726,-76.1233,0;MI,Van Buren,42.3828,-85.9570,9;NC,Robeson,34.4407,-79.0203,0;NJ,Passaic,41.0020,-74.3265,13;NJ,Somerset,40.4976,-74.6474,0;NY,Essex,44.4078,-74.0871,0;OH,Jefferson,40.3428,-80.8181,7;PA,Carbon,40.8248,-75.8502,0;PA,Lancaster,40.0798,-76.3027,0;PA,Luzerne,41.2384,-76.1985,0;SD,Clay,42.9244,-96.9567,0;TN,Sullivan,36.5845,-82.4893,13;WI,Vernon,43.6430,-90.7776,0;DC,District of Columbia,38.9166,-77.0110,z9;DC,District of Columbia,38.9166,-77.0110,z9;DC,District of Columbia,38.9166,-77.0110,z9
+Bloomingdale|DC,District of Columbia,38.9168,-77.0114,0;FL,Hillsborough,27.8936,-82.2404,12;GA,Chatham,32.1324,-81.2990,12;IL,DuPage,41.9575,-88.0809,14;IN,Parke,39.8334,-87.2497,8;KY,Clark,37.8870,-84.1269,0;MA,Worcester,42.2640,-71.7703,0;MD,Queen Anne's,38.9726,-76.1233,0;MI,Van Buren,42.3828,-85.9570,9;NC,Robeson,34.4407,-79.0203,0;NJ,Passaic,41.0020,-74.3265,13;NJ,Somerset,40.4976,-74.6474,0;NY,Essex,44.4078,-74.0871,0;OH,Jefferson,40.3428,-80.8181,7;PA,Carbon,40.8248,-75.8502,0;PA,Lancaster,40.0798,-76.3027,0;PA,Luzerne,41.2384,-76.1985,0;SD,Clay,42.9244,-96.9567,0;TN,Sullivan,36.5845,-82.4893,13;WI,Vernon,43.6430,-90.7776,0;DC,District of Columbia,38.9166,-77.0110,z9
 Bloomingdale Oaks|FL,Hillsborough,27.8915,-82.2566,0
 Bloomingdale Ridge|FL,Hillsborough,27.8860,-82.3250,0
 Bloomingdale Trails|FL,Hillsborough,27.8917,-82.3005,0
@@ -488,7 +488,7 @@ Bloomington Springs|TN,Putnam,36.1964,-85.6203,0
 Bloomingvale|SC,Williamsburg,33.5504,-79.6067,0
 Bloomingville|OH,Erie,41.3551,-82.7271,10
 Bloomsburg|PA,Berks,40.4295,-76.0133,0;PA,Columbia,41.0037,-76.4549,14
-Bloomsbury|MD,Baltimore,39.2640,-76.7297,0;NJ,Hunterdon,40.6540,-75.0866,10;NC,Wake,35.8081,-78.6482,z9;NC,Wake,35.8081,-78.6482,z9;NC,Wake,35.8081,-78.6482,z9;NC,Wake,35.8081,-78.6482,z9
+Bloomsbury|MD,Baltimore,39.2640,-76.7297,0;NJ,Hunterdon,40.6540,-75.0866,10;NC,Wake,35.8081,-78.6482,z9
 Bloomsbury Square|MD,Anne Arundel,38.9807,-76.4925,0
 Bloomsdale|MO,Ste. Genevieve,38.0095,-90.2179,9
 Bloomsdorf|PA,Centre,40.7567,-77.8831,0
@@ -616,7 +616,7 @@ Blue Point|IL,Effingham,39.1195,-88.7101,0;IL,Wayne,38.5425,-88.4892,0;ME,Cumber
 Blue Pond|AL,Calhoun,33.6118,-85.8041,0;AL,Cherokee,34.2370,-85.7202,0;KY,Fulton,36.5284,-89.2571,0
 Blue Rapids|KS,Marshall,39.6819,-96.6597,10
 Blue Ribbon Acres|UT,Salt Lake,40.6730,-111.8319,0
-Blue Ridge|AL,Elmore,32.4926,-86.1905,12;AZ,Coconino,34.6339,-111.1104,14;GA,Fannin,34.8640,-84.3241,10;IL,Piatt,40.2678,-88.4881,0;IN,Shelby,39.5192,-85.6355,8;MO,Harrison,40.1922,-93.9355,0;MS,Jasper,31.8960,-89.1473,0;NC,Henderson,35.3504,-82.3629,0;NY,Essex,43.9573,-73.7846,0;PA,Bucks,40.1312,-74.8663,0;SC,Greenville,35.0423,-82.3051,0;TN,Sullivan,36.5543,-82.2185,0;TX,Collin,33.2979,-96.4016,10;TX,Falls,31.2763,-96.7414,0;VA,Botetourt,37.3785,-79.8070,12;WA,King,47.7015,-122.3754,0;VA,Augusta,38.2791,-78.9375,y11,Blue Ridge Community College;VA,Augusta,38.2791,-78.9375,y11,Blue Ridge Community College;VA,Augusta,38.2791,-78.9375,y11,Blue Ridge Community College;VA,Augusta,38.2791,-78.9375,y11,Blue Ridge Community College
+Blue Ridge|AL,Elmore,32.4926,-86.1905,12;AZ,Coconino,34.6339,-111.1104,14;GA,Fannin,34.8640,-84.3241,10;IL,Piatt,40.2678,-88.4881,0;IN,Shelby,39.5192,-85.6355,8;MO,Harrison,40.1922,-93.9355,0;MS,Jasper,31.8960,-89.1473,0;NC,Henderson,35.3504,-82.3629,0;NY,Essex,43.9573,-73.7846,0;PA,Bucks,40.1312,-74.8663,0;SC,Greenville,35.0423,-82.3051,0;TN,Sullivan,36.5543,-82.2185,0;TX,Collin,33.2979,-96.4016,10;TX,Falls,31.2763,-96.7414,0;VA,Botetourt,37.3785,-79.8070,12;WA,King,47.7015,-122.3754,0;VA,Augusta,38.2791,-78.9375,y11,Blue Ridge Community College
 Blue Ridge Acres|VA,Albemarle,38.0312,-78.7997,0;VT,Rutland,43.6340,-72.9621,0;WV,Jefferson,39.2862,-77.7728,0
 Blue Ridge Court|VA,Montgomery,37.1271,-80.3803,0
 Blue Ridge Downs|VA,Clarke,39.0446,-78.0300,0
@@ -677,7 +677,7 @@ Bluebonnet Ridge|LA,East Baton Rouge,30.3674,-91.1004,0
 Bluecast|IN,Allen,41.1542,-84.8694,0
 Bluecreek|WA,Stevens,48.3188,-117.8211,0
 Bluecutt Estates|MS,Lowndes,33.5329,-88.4303,0
-Bluefield|FL,Martin,27.2000,-80.5873,0;NC,Bladen,34.5249,-78.6020,0;TN,Rutherford,35.9384,-86.5555,0;VA,Tazewell,37.2526,-81.2712,12;WV,Mercer,37.2698,-81.2223,13;VA,Tazewell,37.2531,-81.2695,z9;VA,Tazewell,37.2531,-81.2695,z9;VA,Tazewell,37.2531,-81.2695,z9
+Bluefield|FL,Martin,27.2000,-80.5873,0;NC,Bladen,34.5249,-78.6020,0;TN,Rutherford,35.9384,-86.5555,0;VA,Tazewell,37.2526,-81.2712,12;WV,Mercer,37.2698,-81.2223,13;VA,Tazewell,37.2531,-81.2695,z9
 Bluefield Heights|VA,Roanoke (city),37.2510,-79.9695,0
 Bluegrass|ND,Morton,46.9492,-101.5818,0;TN,Hamblen,36.1687,-83.3841,0
 Bluegrass Estates|MD,Washington,39.6995,-77.6180,0
@@ -689,7 +689,7 @@ Bluehole|KY,Clay,37.1004,-83.7563,0
 Bluehouse Corners|SC,Colleton,32.7702,-80.6993,0
 Bluejacket|OK,Craig,36.7998,-95.0711,8
 Bluelight|WA,Klickitat,46.0412,-120.1773,0
-Bluemont|VA,Loudoun,39.1112,-77.8339,0;VA,Loudoun,39.1109,-77.8328,z9;VA,Loudoun,39.1109,-77.8328,z9;VA,Loudoun,39.1109,-77.8328,z9
+Bluemont|VA,Loudoun,39.1112,-77.8339,0;VA,Loudoun,39.1109,-77.8328,z9
 Bluemont Estates|VA,Bedford,37.3921,-79.2450,0
 Bluemont Hill|KS,Riley,39.1928,-96.5600,0
 Bluemont Junction|VA,Arlington,38.8748,-77.1333,0
@@ -775,29 +775,29 @@ Blythewood|SC,Richland,34.2143,-80.9740,13
 Blythewood Estates|KY,Madison,37.5897,-84.3009,x
 Blythwood|LA,Iberville,30.1996,-91.2076,0
 Blyton|IL,Fulton,40.5642,-90.2765,0
-Black River Technical College|AR,Randolph,36.2398,-90.9510,y11;AR,Randolph,36.2398,-90.9510,y11;AR,Randolph,36.2398,-90.9510,y11;AR,Randolph,36.2398,-90.9510,y11
-Black Hawk College|IL,Rock Island,41.4773,-90.4478,y11;IL,Rock Island,41.4773,-90.4478,y11;IL,Rock Island,41.4773,-90.4478,y11;IL,Rock Island,41.4773,-90.4478,y11
-Blackburn College|IL,Macoupin,39.2879,-89.8702,y8;IL,Macoupin,39.2879,-89.8702,y8;IL,Macoupin,39.2879,-89.8702,y8;IL,Macoupin,39.2879,-89.8702,y8
-Blessing Rieman College of Nursing and Health Sciences|IL,Adams,39.9496,-91.3575,y8;IL,Adams,39.9496,-91.3575,y8;IL,Adams,39.9496,-91.3575,y8;IL,Adams,39.9496,-91.3575,y8
-Blessing-Rieman|IL,Adams,39.9496,-91.3575,y8,Blessing Rieman College of Nursing and Health Sciences;IL,Adams,39.9496,-91.3575,y8,Blessing Rieman College of Nursing and Health Sciences;IL,Adams,39.9496,-91.3575,y8,Blessing Rieman College of Nursing and Health Sciences;IL,Adams,39.9496,-91.3575,y8,Blessing Rieman College of Nursing and Health Sciences
-Bluegrass Community and Technical College|KY,Fayette,38.0614,-84.4999,y14;KY,Fayette,38.0614,-84.4999,y14;KY,Fayette,38.0614,-84.4999,y14;KY,Fayette,38.0614,-84.4999,y14
-blc|MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College;MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College;MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College;MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College
-Blue Mountain Christian University|MS,Tippah,34.6721,-89.0292,y8;MS,Tippah,34.6721,-89.0292,y8;MS,Tippah,34.6721,-89.0292,y8;MS,Tippah,34.6721,-89.0292,y8
-Blackfeet Community College|MT,Glacier,48.5519,-113.0094,y8;MT,Glacier,48.5519,-113.0094,y8;MT,Glacier,48.5519,-113.0094,y8;MT,Glacier,48.5519,-113.0094,y8
-Bloomfield College of Montclair State University|NJ,Essex,40.7951,-74.1943,y8;NJ,Essex,40.7951,-74.1943,y8;NJ,Essex,40.7951,-74.1943,y8;NJ,Essex,40.7951,-74.1943,y8
-Bladen Community College|NC,Bladen,34.6447,-78.7311,y11;NC,Bladen,34.6447,-78.7311,y11;NC,Bladen,34.6447,-78.7311,y11;NC,Bladen,34.6447,-78.7311,y11
-Blue Ridge Community College|NC,Henderson,35.3080,-82.4255,y11;VA,Augusta,38.2791,-78.9375,y11;NC,Henderson,35.3080,-82.4255,y11;VA,Augusta,38.2791,-78.9375,y11;NC,Henderson,35.3080,-82.4255,y11;VA,Augusta,38.2791,-78.9375,y11;NC,Henderson,35.3080,-82.4255,y11;VA,Augusta,38.2791,-78.9375,y11
-Bluffton University|OH,Allen,40.8956,-83.8994,y8;OH,Allen,40.8956,-83.8994,y8;OH,Allen,40.8956,-83.8994,y8;OH,Allen,40.8956,-83.8994,y8
-Blue Mountain Community College|OR,Umatilla,45.6773,-118.8169,y11;OR,Umatilla,45.6773,-118.8169,y11;OR,Umatilla,45.6773,-118.8169,y11;OR,Umatilla,45.6773,-118.8169,y11
-Black Hills State University|SD,Lawrence,44.4949,-103.8710,y11;SD,Lawrence,44.4949,-103.8710,y11;SD,Lawrence,44.4949,-103.8710,y11;SD,Lawrence,44.4949,-103.8710,y11
-Blinn College District|TX,Washington,30.1605,-96.4085,y14;TX,Washington,30.1605,-96.4085,y14;TX,Washington,30.1605,-96.4085,y14;TX,Washington,30.1605,-96.4085,y14
-Bluefield University|VA,Tazewell,37.2446,-81.2462,y8;VA,Tazewell,37.2446,-81.2462,y8;VA,Tazewell,37.2446,-81.2462,y8;VA,Tazewell,37.2446,-81.2462,y8
-Bluefield State University|WV,Mercer,37.2657,-81.2390,y11;WV,Mercer,37.2657,-81.2390,y11;WV,Mercer,37.2657,-81.2390,y11;WV,Mercer,37.2657,-81.2390,y11
-Blackhawk Technical College|WI,Rock,42.5932,-89.0163,y11;WI,Rock,42.5932,-89.0163,y11;WI,Rock,42.5932,-89.0163,y11;WI,Rock,42.5932,-89.0163,y11
-Blue Ridge Community and Technical College|WV,Berkeley,39.4353,-78.0019,y11;WV,Berkeley,39.4353,-78.0019,y11;WV,Berkeley,39.4353,-78.0019,y11;WV,Berkeley,39.4353,-78.0019,y11
-Black Mountain College|NC,Buncombe,35.6335,-82.3717,z9;NC,Buncombe,35.6335,-82.3717,z9;NC,Buncombe,35.6335,-82.3717,z9;NC,Buncombe,35.6335,-82.3717,z9
-Black Mountain Downtown|NC,Buncombe,35.6164,-82.3205,z9;NC,Buncombe,35.6164,-82.3205,z9;NC,Buncombe,35.6164,-82.3205,z9;NC,Buncombe,35.6164,-82.3205,z9
-Blue Ridge Assembly|NC,Buncombe,35.5878,-82.3392,z9;NC,Buncombe,35.5878,-82.3392,z9;NC,Buncombe,35.5878,-82.3392,z9;NC,Buncombe,35.5878,-82.3392,z9
-Bloomvale|NY,Dutchess,41.8011,-73.7549,z9;NY,Dutchess,41.8011,-73.7549,z9;NY,Dutchess,41.8011,-73.7549,z9
-Blydenburgh Park|NY,Suffolk,40.8434,-73.2256,z9;NY,Suffolk,40.8434,-73.2256,z9;NY,Suffolk,40.8434,-73.2256,z9
-Blair Tobacco Storage Warehouse Complex|VA,Richmond (city),37.5104,-77.4553,z9;VA,Richmond (city),37.5104,-77.4553,z9;VA,Richmond (city),37.5104,-77.4553,z9
+Black River Technical College|AR,Randolph,36.2398,-90.9510,y11
+Black Hawk College|IL,Rock Island,41.4773,-90.4478,y11
+Blackburn College|IL,Macoupin,39.2879,-89.8702,y8
+Blessing Rieman College of Nursing and Health Sciences|IL,Adams,39.9496,-91.3575,y8
+Blessing-Rieman|IL,Adams,39.9496,-91.3575,y8,Blessing Rieman College of Nursing and Health Sciences
+Bluegrass Community and Technical College|KY,Fayette,38.0614,-84.4999,y14
+blc|MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College
+Blue Mountain Christian University|MS,Tippah,34.6721,-89.0292,y8
+Blackfeet Community College|MT,Glacier,48.5519,-113.0094,y8
+Bloomfield College of Montclair State University|NJ,Essex,40.7951,-74.1943,y8
+Bladen Community College|NC,Bladen,34.6447,-78.7311,y11
+Blue Ridge Community College|NC,Henderson,35.3080,-82.4255,y11;VA,Augusta,38.2791,-78.9375,y11
+Bluffton University|OH,Allen,40.8956,-83.8994,y8
+Blue Mountain Community College|OR,Umatilla,45.6773,-118.8169,y11
+Black Hills State University|SD,Lawrence,44.4949,-103.8710,y11
+Blinn College District|TX,Washington,30.1605,-96.4085,y14
+Bluefield University|VA,Tazewell,37.2446,-81.2462,y8
+Bluefield State University|WV,Mercer,37.2657,-81.2390,y11
+Blackhawk Technical College|WI,Rock,42.5932,-89.0163,y11
+Blue Ridge Community and Technical College|WV,Berkeley,39.4353,-78.0019,y11
+Black Mountain College|NC,Buncombe,35.6335,-82.3717,z9
+Black Mountain Downtown|NC,Buncombe,35.6164,-82.3205,z9
+Blue Ridge Assembly|NC,Buncombe,35.5878,-82.3392,z9
+Bloomvale|NY,Dutchess,41.8011,-73.7549,z9
+Blydenburgh Park|NY,Suffolk,40.8434,-73.2256,z9
+Blair Tobacco Storage Warehouse Complex|VA,Richmond (city),37.5104,-77.4553,z9

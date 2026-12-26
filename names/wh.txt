@@ -7,13 +7,13 @@ Whaley Corner|TX,Fort Bend,29.4461,-95.6741,0
 Whaley Drain|MI,Eaton,42.6534,-84.6764,0
 Whaleys Corners|DE,Sussex,38.6523,-75.4302,0
 Whaleys Crossroads|DE,Sussex,38.5321,-75.4502,0
-Whaleyville|MD,Worcester,38.3968,-75.3021,9;VA,Suffolk (city),36.5882,-76.6847,0;VA,Suffolk (city),36.5906,-76.6828,z9;VA,Suffolk (city),36.5906,-76.6828,z9;VA,Suffolk (city),36.5906,-76.6828,z9
+Whaleyville|MD,Worcester,38.3968,-75.3021,9;VA,Suffolk (city),36.5882,-76.6847,0;VA,Suffolk (city),36.5906,-76.6828,z9
 Whallonsburg|NY,Essex,44.2642,-73.4029,0
 Whalom|MA,Worcester,42.5751,-71.7467,0
 Whalons Addition|UT,Salt Lake,40.7524,-111.9238,0
 Wham|LA,Ouachita,32.6263,-91.9235,0
 Wharncliffe|WV,Mingo,37.5554,-81.9657,0
-Wharton|AR,Madison,36.0248,-93.6305,0;NJ,Morris,40.8932,-74.5818,13;OH,Wyandot,40.8614,-83.4616,8;PA,Philadelphia,39.9268,-75.1571,0;PA,Potter,41.5317,-78.0197,0;TX,Wharton,29.3116,-96.1027,13;WV,Boone,37.9034,-81.6773,0;PA,Philadelphia,39.9509,-75.1939,y15,University of Pennsylvania;PA,Philadelphia,39.9509,-75.1939,y15,University of Pennsylvania;PA,Philadelphia,39.9509,-75.1939,y15,University of Pennsylvania;PA,Philadelphia,39.9509,-75.1939,y15,University of Pennsylvania
+Wharton|AR,Madison,36.0248,-93.6305,0;NJ,Morris,40.8932,-74.5818,13;OH,Wyandot,40.8614,-83.4616,8;PA,Philadelphia,39.9268,-75.1571,0;PA,Potter,41.5317,-78.0197,0;TX,Wharton,29.3116,-96.1027,13;WV,Boone,37.9034,-81.6773,0;PA,Philadelphia,39.9509,-75.1939,y15,University of Pennsylvania
 Wharton County|TX,,29.278,-96.222,c
 Wharton Furnace|PA,Fayette,39.8251,-79.6362,0
 Wharton Grove|VA,Lancaster,37.6554,-76.4555,x
@@ -254,7 +254,7 @@ White Cone|AZ,Navajo,35.6053,-110.0682,0
 White Corners|NY,Madison,42.9081,-75.6035,0;WI,Crawford,43.0675,-91.0779,0
 White Cottage|OH,Muskingum,39.8717,-82.0976,0
 White County|AR,,35.256,-91.746,c;GA,,34.646,-83.747,c;IL,,38.087,-88.180,c;IN,,40.750,-86.865,c;TN,,35.926,-85.455,c
-White Creek|NY,Washington,42.9701,-73.2912,0;WI,Adams,43.8258,-89.8548,0;NY,Washington,42.9732,-73.2890,z9;NY,Washington,42.9732,-73.2890,z9;NY,Washington,42.9732,-73.2890,z9
+White Creek|NY,Washington,42.9701,-73.2912,0;WI,Adams,43.8258,-89.8548,0;NY,Washington,42.9732,-73.2890,z9
 White Creek Manor|DE,Sussex,38.5537,-75.1035,0
 White Cross|NC,Orange,35.9218,-79.1875,0
 White Crossroads|AL,Randolph,33.1957,-85.3433,0
@@ -369,7 +369,7 @@ White Plantation|LA,Lafourche,29.8163,-90.9118,0
 White Point Beach|MD,St. Mary's,38.2237,-76.6202,0
 White Point Landing|SC,Charleston,32.6371,-80.2770,0
 White Pond|NC,Robeson,34.4377,-79.1959,0;SC,Aiken,33.4265,-81.4740,0;SC,Horry,34.0935,-78.9261,0
-White Post|VA,Clarke,39.0571,-78.1036,0;VA,Clarke,39.0571,-78.1043,z9;VA,Clarke,39.0571,-78.1043,z9;VA,Clarke,39.0571,-78.1043,z9
+White Post|VA,Clarke,39.0571,-78.1036,0;VA,Clarke,39.0571,-78.1043,z9
 White Pump|VA,Loudoun,39.0726,-77.7558,0
 White River|AR,Desha,33.8834,-91.0690,0;CA,Tulare,35.8111,-118.8429,0;IN,Gibson,38.3942,-87.7531,0;NV,Nye,38.6277,-115.0481,x;SD,Mellette,43.5681,-100.7454,9;WI,Ashland,46.5358,-90.8507,0
 White River City|CO,Rio Blanco,40.0908,-108.2243,0
@@ -398,7 +398,7 @@ White Signal|NM,Grant,32.5559,-108.3662,12
 White Signboard Crossroad|AL,Randolph,33.2498,-85.3841,0
 White Spot|CA,Nevada,39.2813,-121.0108,0
 White Spring|PA,Dauphin,40.3998,-76.8455,0
-White Springs|FL,Hamilton,30.3297,-82.7590,10;FL,Liberty,30.4202,-84.9152,0;PA,Union,40.8831,-77.0878,0;FL,Hamilton,30.3332,-82.7623,z9;FL,Hamilton,30.3332,-82.7623,z9;FL,Hamilton,30.3332,-82.7623,z9
+White Springs|FL,Hamilton,30.3297,-82.7590,10;FL,Liberty,30.4202,-84.9152,0;PA,Union,40.8831,-77.0878,0;FL,Hamilton,30.3332,-82.7623,z9
 White Star|MI,Gladwin,43.9806,-84.3658,0
 White Station|MD,Charles,38.5812,-76.9497,0;TN,Shelby,35.1020,-89.8598,0
 White Stick|WV,Raleigh,37.7990,-81.1454,x
@@ -579,7 +579,7 @@ Whitley|LA,De Soto,32.1668,-93.9941,x;VA,Isle of Wight,36.8854,-76.7594,0
 Whitley City|KY,McCreary,36.7234,-84.4705,11
 Whitley County|IN,,41.139,-85.505,c;KY,,36.758,-84.145,c
 Whitley Gardens|CA,San Luis Obispo,35.6591,-120.5077,10
-Whitley Heights|CA,Los Angeles,34.1069,-118.3336,0;NC,Johnston,35.5554,-78.3861,0;CA,Los Angeles,34.1074,-118.3351,z9;CA,Los Angeles,34.1074,-118.3351,z9;CA,Los Angeles,34.1074,-118.3351,z9
+Whitley Heights|CA,Los Angeles,34.1069,-118.3336,0;NC,Johnston,35.5554,-78.3861,0;CA,Los Angeles,34.1074,-118.3351,z9
 Whitley Place|NC,Johnston,35.4266,-78.2633,0
 Whitleys Crossroads|VA,Isle of Wight,36.8696,-76.7794,0
 Whitleyville|TN,Jackson,36.4453,-85.6719,0
@@ -626,7 +626,7 @@ Whitpain Hills|PA,Montgomery,40.1701,-75.3035,0
 Whitpain Manor|PA,Montgomery,40.1522,-75.3112,0
 Whitpain Woods|PA,Montgomery,40.1656,-75.3167,0
 Whits Point|VA,Mecklenburg,36.5529,-78.3669,0
-Whitsett|KY,Perry,37.3150,-83.1670,x;NC,Guilford,36.0712,-79.5645,9;PA,Fayette,40.1042,-79.7506,0;TX,Live Oak,28.6342,-98.2720,0;NC,Guilford,36.0687,-79.5633,z9;NC,Guilford,36.0687,-79.5633,z9;NC,Guilford,36.0687,-79.5633,z9;NC,Guilford,36.0687,-79.5633,z9
+Whitsett|KY,Perry,37.3150,-83.1670,x;NC,Guilford,36.0712,-79.5645,9;PA,Fayette,40.1042,-79.7506,0;TX,Live Oak,28.6342,-98.2720,0;NC,Guilford,36.0687,-79.5633,z9
 Whitsitt|AL,Hale,32.6010,-87.5922,0
 Whitson|AL,Tuscaloosa,33.5687,-87.4078,0;NC,Mitchell,36.0909,-82.3035,0;TX,Coryell,31.3338,-97.4406,0
 Whitson Ridge|VA,Stafford,38.4661,-77.4418,0
@@ -674,19 +674,19 @@ Whorton|AL,Cherokee,34.1307,-85.5066,0
 Whortonsville|NC,Pamlico,35.0957,-76.6285,0
 Why|AZ,Pima,32.2654,-112.7397,13;AZ,Pima,32.2687,-112.7388,0
 Whyte|MN,Lake,47.4516,-91.5621,0;WV,Randolph,38.9890,-79.8315,0
-Whittier College|CA,Los Angeles,33.9788,-118.0323,y8;CA,Los Angeles,33.9788,-118.0323,y8;CA,Los Angeles,33.9788,-118.0323,y8;CA,Los Angeles,33.9788,-118.0323,y8
-Wheaton College|IL,DuPage,41.8702,-88.0996,y11;IL,DuPage,41.8702,-88.0996,y11;IL,DuPage,41.8702,-88.0996,y11;IL,DuPage,41.8702,-88.0996,y11
-Wheaton College (Massachusetts)|MA,Bristol,41.9666,-71.1840,y11;MA,Bristol,41.9666,-71.1840,y11;MA,Bristol,41.9666,-71.1840,y11;MA,Bristol,41.9666,-71.1840,y11
-White Mountains Community College|NH,Coos,44.5035,-71.1585,y8;NH,Coos,44.5035,-71.1585,y8;NH,Coos,44.5035,-71.1585,y8;NH,Coos,44.5035,-71.1585,y8
-Wharton School of Business|PA,Philadelphia,39.9509,-75.1939,y15,University of Pennsylvania;PA,Philadelphia,39.9509,-75.1939,y15,University of Pennsylvania;PA,Philadelphia,39.9509,-75.1939,y15,University of Pennsylvania;PA,Philadelphia,39.9509,-75.1939,y15,University of Pennsylvania
-Wharton County Junior College|TX,Wharton,29.3238,-96.0858,y13;TX,Wharton,29.3238,-96.0858,y13;TX,Wharton,29.3238,-96.0858,y13;TX,Wharton,29.3238,-96.0858,y13
-Whatcom Community College|WA,Whatcom,48.7939,-122.4933,y11;WA,Whatcom,48.7939,-122.4933,y11;WA,Whatcom,48.7939,-122.4933,y11;WA,Whatcom,48.7939,-122.4933,y11
-Whitman College|WA,Walla Walla,46.0698,-118.3315,y11;WA,Walla Walla,46.0698,-118.3315,y11;WA,Walla Walla,46.0698,-118.3315,y11;WA,Walla Walla,46.0698,-118.3315,y11
-Whitworth University|WA,Spokane,47.7534,-117.4167,y11;WA,Spokane,47.7534,-117.4167,y11;WA,Spokane,47.7534,-117.4167,y11;WA,Spokane,47.7534,-117.4167,y11
-Whitworth College|WA,Spokane,47.7534,-117.4167,y11,Whitworth University;WA,Spokane,47.7534,-117.4167,y11,Whitworth University;WA,Spokane,47.7534,-117.4167,y11,Whitworth University;WA,Spokane,47.7534,-117.4167,y11,Whitworth University
-Wheeling University|WV,Ohio,40.0709,-80.6908,y8;WV,Ohio,40.0709,-80.6908,y8;WV,Ohio,40.0709,-80.6908,y8;WV,Ohio,40.0709,-80.6908,y8
-White Earth Tribal and Community College|MN,Mahnomen,47.3175,-95.9531,y8;MN,Mahnomen,47.3175,-95.9531,y8;MN,Mahnomen,47.3175,-95.9531,y8;MN,Mahnomen,47.3175,-95.9531,y8
-Whitworth University-Adult Degree Programs|WA,Spokane,47.7516,-117.4116,y8;WA,Spokane,47.7516,-117.4116,y8;WA,Spokane,47.7516,-117.4116,y8;WA,Spokane,47.7516,-117.4116,y8
-White Oak New Town|NC,Guilford,36.1066,-79.7789,z9;NC,Guilford,36.1066,-79.7789,z9;NC,Guilford,36.1066,-79.7789,z9;NC,Guilford,36.1066,-79.7789,z9
-Wheeler Hill|NY,Dutchess,41.5787,-73.9465,z9;NY,Dutchess,41.5787,-73.9465,z9;NY,Dutchess,41.5787,-73.9465,z9
-Wharf Area|VA,Staunton (city),38.1475,-79.0726,z9;VA,Staunton (city),38.1475,-79.0726,z9;VA,Staunton (city),38.1475,-79.0726,z9
+Whittier College|CA,Los Angeles,33.9788,-118.0323,y8
+Wheaton College|IL,DuPage,41.8702,-88.0996,y11
+Wheaton College (Massachusetts)|MA,Bristol,41.9666,-71.1840,y11
+White Mountains Community College|NH,Coos,44.5035,-71.1585,y8
+Wharton School of Business|PA,Philadelphia,39.9509,-75.1939,y15,University of Pennsylvania
+Wharton County Junior College|TX,Wharton,29.3238,-96.0858,y13
+Whatcom Community College|WA,Whatcom,48.7939,-122.4933,y11
+Whitman College|WA,Walla Walla,46.0698,-118.3315,y11
+Whitworth University|WA,Spokane,47.7534,-117.4167,y11
+Whitworth College|WA,Spokane,47.7534,-117.4167,y11,Whitworth University
+Wheeling University|WV,Ohio,40.0709,-80.6908,y8
+White Earth Tribal and Community College|MN,Mahnomen,47.3175,-95.9531,y8
+Whitworth University-Adult Degree Programs|WA,Spokane,47.7516,-117.4116,y8
+White Oak New Town|NC,Guilford,36.1066,-79.7789,z9
+Wheeler Hill|NY,Dutchess,41.5787,-73.9465,z9
+Wharf Area|VA,Staunton (city),38.1475,-79.0726,z9

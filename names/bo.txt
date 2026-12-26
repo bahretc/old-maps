@@ -63,7 +63,7 @@ Bodega Bay|CA,Sonoma,38.3332,-123.0481,12
 Boden|FL,Volusia,28.8350,-81.1259,0;IL,Mercer,41.2584,-90.5871,0;OH,Guernsey,40.1151,-81.7023,0;TX,Potter,35.3992,-102.0638,0
 Bodenham|TN,Giles,35.2337,-87.1558,0
 Bodfish|CA,Kern,35.5880,-118.4920,12;ME,Piscataquis,45.3742,-69.4301,0
-Bodie|CA,Mono,38.2121,-119.0121,0;WA,Okanogan,48.8327,-118.8967,0;CA,Mono,38.2122,-119.0085,z9;CA,Mono,38.2122,-119.0085,z9;CA,Mono,38.2122,-119.0085,z9
+Bodie|CA,Mono,38.2121,-119.0121,0;WA,Okanogan,48.8327,-118.8967,0;CA,Mono,38.2122,-119.0085,z9
 Bodieville Colonia|TX,Pecos,30.9090,-102.8704,0
 Bodin|LA,St. Mary,29.8380,-91.6126,0
 Bodine Colonia|TX,Hidalgo,26.2284,-98.3083,0
@@ -239,7 +239,7 @@ Bomont|WV,Clay,38.4498,-81.2323,0
 Bomoseen|VT,Rutland,43.6437,-73.1987,0
 Bon|AZ,Pinal,32.9714,-111.9085,0;KY,Whitley,36.7234,-84.1916,0
 Bon Acre|NY,Rensselaer,42.6442,-73.5758,0
-Bon Air|AL,Talladega,33.2637,-86.3355,7;FL,Hillsborough,27.9419,-82.5051,0;LA,Calcasieu,30.1908,-93.0257,0;NC,Forsyth,36.1285,-80.2420,0;NJ,Camden,39.9693,-75.0229,0;PA,Allegheny,40.4067,-80.0059,0;PA,Cambria,40.3379,-78.8689,0;PA,Delaware,39.9671,-75.3182,0;TN,Sumner,36.5948,-86.3580,0;TN,White,35.9412,-85.3625,10;VA,Arlington,38.8732,-77.1266,0;VA,Chesterfield,37.5249,-77.5578,12;VA,Chesterfield,37.5263,-77.5569,z9;VA,Chesterfield,37.5263,-77.5569,z9;VA,Chesterfield,37.5263,-77.5569,z9
+Bon Air|AL,Talladega,33.2637,-86.3355,7;FL,Hillsborough,27.9419,-82.5051,0;LA,Calcasieu,30.1908,-93.0257,0;NC,Forsyth,36.1285,-80.2420,0;NJ,Camden,39.9693,-75.0229,0;PA,Allegheny,40.4067,-80.0059,0;PA,Cambria,40.3379,-78.8689,0;PA,Delaware,39.9671,-75.3182,0;TN,Sumner,36.5948,-86.3580,0;TN,White,35.9412,-85.3625,10;VA,Arlington,38.8732,-77.1266,0;VA,Chesterfield,37.5249,-77.5578,12;VA,Chesterfield,37.5263,-77.5569,z9
 Bon Air Estates|KY,Jefferson,38.2128,-85.6577,0;OH,Carroll,40.6603,-81.1304,0
 Bon Air Hills|KY,Franklin,38.1929,-84.8252,0
 Bon Air Manor|VA,Chesterfield,37.5140,-77.5411,0
@@ -491,7 +491,7 @@ Boonsboro|MD,Caroline,38.9501,-75.8599,0;MD,Washington,39.5062,-77.6525,12;VA,Be
 Boonshill|TN,Lincoln,35.2126,-86.7419,0
 Boonsville|TX,Wise,33.0685,-97.8634,0
 Boonton|NJ,Morris,40.9026,-74.4071,13
-Boonville|CA,Mendocino,39.0091,-123.3661,12;IN,Warrick,38.0492,-87.2742,13;MO,Cooper,38.9736,-92.7432,13;NC,Yadkin,36.2326,-80.7081,10;NY,Oneida,43.4837,-75.3366,11;TN,Polk,35.0548,-84.3730,x;TX,Brazos,30.6708,-96.3247,0;NY,Oneida,43.4858,-75.3318,z9;NY,Oneida,43.4858,-75.3318,z9;NY,Oneida,43.4858,-75.3318,z9
+Boonville|CA,Mendocino,39.0091,-123.3661,12;IN,Warrick,38.0492,-87.2742,13;MO,Cooper,38.9736,-92.7432,13;NC,Yadkin,36.2326,-80.7081,10;NY,Oneida,43.4837,-75.3366,11;TN,Polk,35.0548,-84.3730,x;TX,Brazos,30.6708,-96.3247,0;NY,Oneida,43.4858,-75.3318,z9
 Boos|IL,Jasper,38.9300,-88.1109,0
 Booser|MO,Butler,36.5912,-90.5026,x
 Booster|AR,Searcy,35.7495,-92.6602,0
@@ -720,7 +720,7 @@ Boulder Vista|GA,Cobb,33.8023,-84.5749,0
 Boulevard|CA,San Diego,32.6637,-116.2736,11;OH,Lucas,41.6881,-83.5074,0;UT,Salt Lake,40.6794,-111.8405,0
 Boulevard Estates|TX,Harris,29.6811,-95.0468,0;VA,Fairfax,38.8671,-77.2611,0;VA,Salem (city),37.2799,-80.0175,0
 Boulevard Gardens|CA,Orange,33.7269,-117.9906,0;FL,Broward,26.1233,-80.1800,8
-Boulevard Heights|FL,Hillsborough,27.8943,-82.4907,0;MD,Prince George's,38.8698,-76.9333,0;VA,Chesterfield,37.2882,-77.4028,0;CA,Los Angeles,34.0604,-118.3204,z9;CA,Los Angeles,34.0604,-118.3204,z9;CA,Los Angeles,34.0604,-118.3204,z9
+Boulevard Heights|FL,Hillsborough,27.8943,-82.4907,0;MD,Prince George's,38.8698,-76.9333,0;VA,Chesterfield,37.2882,-77.4028,0;CA,Los Angeles,34.0604,-118.3204,z9
 Boulevard Manor|PA,Luzerne,41.2467,-75.8308,0;VA,Virginia Beach (city),36.8479,-76.1674,0
 Boulevard Park|MD,Anne Arundel,39.1015,-76.4775,0;WA,King,47.4893,-122.3151,10
 Boulevard Villas|FL,Hillsborough,27.9149,-82.3490,0
@@ -776,7 +776,7 @@ Bovee Road Colonia|TX,El Paso,31.6371,-106.2855,0
 Bovey|MN,Itasca,47.2955,-93.4188,10
 Bovill|ID,Latah,46.8588,-116.3935,8
 Bovina|CO,Lincoln,39.2803,-103.3852,0;MS,Warren,32.3521,-90.7348,11;NY,Delaware,42.2695,-74.7268,0;TX,Parmer,34.5137,-102.8830,11
-Bovina Center|NY,Delaware,42.2620,-74.7846,0;NY,Delaware,42.2610,-74.7881,z9;NY,Delaware,42.2610,-74.7881,z9;NY,Delaware,42.2610,-74.7881,z9
+Bovina Center|NY,Delaware,42.2620,-74.7846,0;NY,Delaware,42.2610,-74.7881,z9
 Bovine|AR,Ashley,33.1785,-91.8818,0;MI,Baraga,46.7225,-88.4278,0
 Bow|KY,Cumberland,36.7626,-85.3450,0;PA,Indiana,40.4603,-79.3595,0;WA,Skagit,48.5618,-122.3982,10
 Bow Bog|NH,Merrimack,43.1206,-71.5115,0
@@ -860,7 +860,7 @@ Bowleys Quarters|MD,Baltimore,39.3354,-76.3902,11
 Bowlin|MS,Attala,33.0849,-89.7765,x;WV,Fayette,37.9940,-81.1245,0
 Bowlin Spring|OK,Craig,36.6190,-95.3778,0
 Bowling|TN,Cumberland,35.9445,-84.9458,0
-Bowling Green|FL,Hardee,27.6384,-81.8240,11;GA,Oglethorpe,33.7621,-83.1365,x;IL,Woodford,40.6631,-89.1729,x;IN,Clay,39.3831,-87.0117,8;KY,Warren,36.9903,-86.4436,16;MD,Allegany,39.6237,-78.8045,9;MO,Pike,39.3420,-91.1951,12;MS,Holmes,33.1626,-89.9131,0;OH,Wood,41.3748,-83.6513,15;PA,Delaware,39.9193,-75.3805,0;SC,York,35.1499,-81.2123,0;UT,Salt Lake,40.6694,-111.9438,0;VA,Caroline,38.0496,-77.3466,10;VA,Roanoke (city),37.3237,-79.9498,0;VA,Caroline,38.0509,-77.3498,z9;VA,Caroline,38.0509,-77.3498,z9;VA,Caroline,38.0509,-77.3498,z9
+Bowling Green|FL,Hardee,27.6384,-81.8240,11;GA,Oglethorpe,33.7621,-83.1365,x;IL,Woodford,40.6631,-89.1729,x;IN,Clay,39.3831,-87.0117,8;KY,Warren,36.9903,-86.4436,16;MD,Allegany,39.6237,-78.8045,9;MO,Pike,39.3420,-91.1951,12;MS,Holmes,33.1626,-89.9131,0;OH,Wood,41.3748,-83.6513,15;PA,Delaware,39.9193,-75.3805,0;SC,York,35.1499,-81.2123,0;UT,Salt Lake,40.6694,-111.9438,0;VA,Caroline,38.0496,-77.3466,10;VA,Roanoke (city),37.3237,-79.9498,0;VA,Caroline,38.0509,-77.3498,z9
 Bowling Heights|NC,Craven,35.0629,-77.0294,0
 Bowling Landing|MD,Prince George's,38.6848,-76.7016,0
 Bowling Springs|VA,Patrick,36.7224,-80.2387,x
@@ -939,7 +939,7 @@ Boxwood Hills|TN,Knox,35.9006,-84.1346,0;VA,Roanoke,37.2446,-80.1053,0
 Boxwood Village|MD,Prince George's,39.0098,-76.8886,0
 Boy|TN,Campbell,36.3509,-84.0321,x
 Boy River|MN,Cass,47.1680,-94.1222,5
-Boyce|KY,Warren,36.8320,-86.3794,0;LA,Rapides,31.3905,-92.6693,10;NH,Merrimack,43.2954,-71.5767,0;PA,Allegheny,40.3178,-80.1101,0;TN,Hamilton,35.0770,-85.2572,0;TX,Ellis,32.3782,-96.7378,0;VA,Clarke,39.0932,-78.0594,10;VA,Clarke,39.0934,-78.0611,z9;VA,Clarke,39.0934,-78.0611,z9;VA,Clarke,39.0934,-78.0611,z9
+Boyce|KY,Warren,36.8320,-86.3794,0;LA,Rapides,31.3905,-92.6693,10;NH,Merrimack,43.2954,-71.5767,0;PA,Allegheny,40.3178,-80.1101,0;TN,Hamilton,35.0770,-85.2572,0;TX,Ellis,32.3782,-96.7378,0;VA,Clarke,39.0932,-78.0594,10;VA,Clarke,39.0934,-78.0611,z9
 Boyce Lawn|SC,Greenville,34.8501,-82.3901,0
 Boyceville|WI,Dunn,45.0436,-92.0410,10
 Boyd|AL,Sumter,32.6196,-88.3042,0;AR,Lonoke,34.5390,-91.9257,x;AR,Miller,33.3418,-93.9274,0;FL,Taylor,30.1891,-83.6065,0;IA,Chickasaw,43.0125,-92.2580,0;IL,Jefferson,38.4137,-89.0134,0;IN,Rush,39.7187,-85.5511,0;KS,Barton,38.5186,-98.8484,0;KY,Harrison,38.5506,-84.3941,0;MN,Lac qui Parle,44.8486,-95.9031,7;MO,Dallas,37.5020,-93.0758,0;MT,Carbon,45.4577,-109.0665,7;MT,Roosevelt,48.2084,-104.6650,x;NM,Doña Ana,32.3226,-106.5736,0;NV,Lincoln,37.4377,-114.5672,0;OK,Beaver,36.7034,-100.8282,0;OR,Wasco,45.4893,-121.0823,0;PA,Northumberland,40.9356,-76.5980,0;SC,Jasper,32.4455,-80.8962,0;SC,Newberry,34.2363,-81.5615,0;TN,Knox,35.8459,-84.1769,0;TX,Fannin,33.6520,-96.1797,0;TX,Wise,33.0787,-97.5653,11;WI,Chippewa,44.9519,-91.0349,9;WV,Upshur,38.8362,-80.3926,x
@@ -967,7 +967,7 @@ Boyds Store|VA,Halifax,36.5551,-79.0597,0
 Boydston|TX,Gray,35.1828,-101.0085,0
 Boydstown|PA,Butler,40.9378,-79.8462,0
 Boydsville|AR,Clay,36.3342,-90.3837,0;KY,Graves,36.5020,-88.5234,0;MO,Callaway,38.8159,-92.1105,0;OH,Belmont,40.0648,-80.7662,0
-Boydton|VA,Mecklenburg,36.6676,-78.3875,8;VA,Mecklenburg,36.6665,-78.3893,z9;VA,Mecklenburg,36.6665,-78.3893,z9;VA,Mecklenburg,36.6665,-78.3893,z9
+Boydton|VA,Mecklenburg,36.6676,-78.3875,8;VA,Mecklenburg,36.6665,-78.3893,z9
 Boydtown|KY,Scott,38.2842,-84.5027,0;PA,Northumberland,40.7881,-76.5297,0;WI,Crawford,43.1105,-90.8037,0
 Boydville|GA,Grady,30.8816,-84.3552,0;GA,Stephens,34.5401,-83.3663,0;WV,Berkeley,39.4487,-77.9733,0
 Boyer|IA,Crawford,42.1819,-95.2353,0;ID,Bonner,48.3230,-116.4438,0;MO,Wright,37.3162,-92.5516,0;MS,Sunflower,33.5368,-90.6379,0;NV,Churchill,39.9582,-117.8676,0;OH,Mahoning,40.9442,-80.7290,0;OR,Tillamook,45.0701,-123.7268,0;PA,Allegheny,40.3151,-80.0301,0;WV,Pocahontas,38.4890,-79.8006,0
@@ -988,7 +988,7 @@ Boyette Ridge Estates|FL,Hillsborough,27.8362,-82.2600,0
 Boyette Springs|FL,Hillsborough,27.8503,-82.2868,0
 Boykin|AL,Covington,31.5102,-86.5733,0;AL,Escambia,31.1460,-86.8744,0;AL,Wilcox,32.0779,-87.2814,11;GA,Miller,31.1046,-84.6866,11;SC,Kershaw,34.1168,-80.5815,12;SC,Marlboro,34.7327,-79.6442,0
 Boykins|VA,Southampton,36.5832,-77.2000,9
-Boylan Heights|NC,Wake,35.7757,-78.6508,0;NC,Wake,35.7745,-78.6521,z9;NC,Wake,35.7745,-78.6521,z9;NC,Wake,35.7745,-78.6521,z9;NC,Wake,35.7745,-78.6521,z9
+Boylan Heights|NC,Wake,35.7757,-78.6508,0;NC,Wake,35.7745,-78.6521,z9
 Boyle|AR,Stone,36.0442,-92.2029,x;IL,Greene,39.2834,-90.5773,0;KS,Jefferson,39.3403,-95.3528,0;KY,Casey,37.2573,-84.9670,x;MS,Bolivar,33.7040,-90.7265,9
 Boyle County|KY,,37.624,-84.867,c
 Boyle Heights|CA,Los Angeles,34.0339,-118.2054,0
@@ -1023,32 +1023,32 @@ Bozeman|MT,Gallatin,45.6797,-111.0386,16
 Bozman|MD,Talbot,38.7701,-76.2711,0
 Bozoo|WV,Monroe,37.4629,-80.8223,0
 Bozuretown|NJ,Burlington,39.8268,-74.6890,0
-Boise Bible College|ID,Ada,43.6587,-116.2913,y8;ID,Ada,43.6587,-116.2913,y8;ID,Ada,43.6587,-116.2913,y8;ID,Ada,43.6587,-116.2913,y8
-Boise State University|ID,Ada,43.6043,-116.2033,y15;ID,Ada,43.6043,-116.2033,y15;ID,Ada,43.6043,-116.2033,y15;ID,Ada,43.6043,-116.2033,y15
-Boise State|ID,Ada,43.6043,-116.2033,y15,Boise State University;ID,Ada,43.6043,-116.2033,y15,Boise State University;ID,Ada,43.6043,-116.2033,y15,Boise State University;ID,Ada,43.6043,-116.2033,y15,Boise State University
-Boyce College|KY,Jefferson,38.2482,-85.6876,y11,Southern Baptist Theological Seminary;KY,Jefferson,38.2482,-85.6876,y11,Southern Baptist Theological Seminary;KY,Jefferson,38.2482,-85.6876,y11,Southern Baptist Theological Seminary;KY,Jefferson,38.2482,-85.6876,y11,Southern Baptist Theological Seminary
-Bossier Parish Community College|LA,Bossier,32.5396,-93.6469,y13;LA,Bossier,32.5396,-93.6469,y13;LA,Bossier,32.5396,-93.6469,y13;LA,Bossier,32.5396,-93.6469,y13
-Bowdoin College|ME,Cumberland,43.9071,-69.9639,y11;ME,Cumberland,43.9071,-69.9639,y11;ME,Cumberland,43.9071,-69.9639,y11;ME,Cumberland,43.9071,-69.9639,y11
-Bowie State University|MD,Prince George's,39.0182,-76.7597,y13;MD,Prince George's,39.0182,-76.7597,y13;MD,Prince George's,39.0182,-76.7597,y13;MD,Prince George's,39.0182,-76.7597,y13
-Boston Baptist College|MA,Suffolk,42.2540,-71.1103,y8;MA,Suffolk,42.2540,-71.1103,y8;MA,Suffolk,42.2540,-71.1103,y8;MA,Suffolk,42.2540,-71.1103,y8
-Boston Architectural College|MA,Suffolk,42.3485,-71.0858,y8;MA,Suffolk,42.3485,-71.0858,y8;MA,Suffolk,42.3485,-71.0858,y8;MA,Suffolk,42.3485,-71.0858,y8
-Boston Architectural Center|MA,Suffolk,42.3485,-71.0858,y8,Boston Architectural College;MA,Suffolk,42.3485,-71.0858,y8,Boston Architectural College;MA,Suffolk,42.3485,-71.0858,y8,Boston Architectural College;MA,Suffolk,42.3485,-71.0858,y8,Boston Architectural College
-Boston Graduate School of Psychoanalysis Inc|MA,Norfolk,42.3391,-71.1332,y8;MA,Norfolk,42.3391,-71.1332,y8;MA,Norfolk,42.3391,-71.1332,y8;MA,Norfolk,42.3391,-71.1332,y8
-Boston College|MA,Middlesex,42.3362,-71.1692,y14;MA,Middlesex,42.3362,-71.1692,y14;MA,Middlesex,42.3362,-71.1692,y14;MA,Middlesex,42.3362,-71.1692,y14
-Boston University|MA,Middlesex,42.3511,-71.1079,y15;MA,Middlesex,42.3511,-71.1079,y15;MA,Middlesex,42.3511,-71.1079,y15;MA,Middlesex,42.3511,-71.1079,y15
-Boston U|MA,Middlesex,42.3511,-71.1079,y15,Boston University;MA,Middlesex,42.3511,-71.1079,y15,Boston University;MA,Middlesex,42.3511,-71.1079,y15,Boston University;MA,Middlesex,42.3511,-71.1079,y15,Boston University
-Boricua College|NY,New York,40.8334,-73.9458,y8;NY,New York,40.8334,-73.9458,y8;NY,New York,40.8334,-73.9458,y8;NY,New York,40.8334,-73.9458,y8
-Borough of Manhattan CC|NY,New York,40.7188,-74.0118,y15,CUNY Borough of Manhattan Community College;NY,New York,40.7188,-74.0118,y15,CUNY Borough of Manhattan Community College;NY,New York,40.7188,-74.0118,y15,CUNY Borough of Manhattan Community College;NY,New York,40.7188,-74.0118,y15,CUNY Borough of Manhattan Community College
-Borough of Manhattan Community College|NY,New York,40.7188,-74.0118,y15,CUNY Borough of Manhattan Community College;NY,New York,40.7188,-74.0118,y15,CUNY Borough of Manhattan Community College;NY,New York,40.7188,-74.0118,y15,CUNY Borough of Manhattan Community College;NY,New York,40.7188,-74.0118,y15,CUNY Borough of Manhattan Community College
-Bonas|NY,Cattaraugus,42.0802,-78.4811,y11,St Bonaventure University;NY,Cattaraugus,42.0802,-78.4811,y11,St Bonaventure University;NY,Cattaraugus,42.0802,-78.4811,y11,St Bonaventure University;NY,Cattaraugus,42.0802,-78.4811,y11,St Bonaventure University
-Bowling Green State University-Firelands|OH,Erie,41.3976,-82.5943,y11;OH,Erie,41.3976,-82.5943,y11;OH,Erie,41.3976,-82.5943,y11;OH,Erie,41.3976,-82.5943,y11
-Bowling Green State University|OH,Wood,41.3755,-83.6409,y14;OH,Wood,41.3755,-83.6409,y14;OH,Wood,41.3755,-83.6409,y14;OH,Wood,41.3755,-83.6409,y14
-Bowling Green State University-Main Campus|OH,Wood,41.3755,-83.6409,y14,Bowling Green State University;OH,Wood,41.3755,-83.6409,y14,Bowling Green State University;OH,Wood,41.3755,-83.6409,y14,Bowling Green State University;OH,Wood,41.3755,-83.6409,y14,Bowling Green State University
-Bob Jones University|SC,Greenville,34.8740,-82.3658,y11;SC,Greenville,34.8740,-82.3658,y11;SC,Greenville,34.8740,-82.3658,y11;SC,Greenville,34.8740,-82.3658,y11
-Bon Secours Memorial College of Nursing|VA,Henrico,37.6467,-77.4336,y8;VA,Henrico,37.6467,-77.4336,y8;VA,Henrico,37.6467,-77.4336,y8;VA,Henrico,37.6467,-77.4336,y8
-Bon Secours St Mary's Hospital School of Medical Imaging|VA,Henrico,37.6467,-77.4336,y8;VA,Henrico,37.6467,-77.4336,y8;VA,Henrico,37.6467,-77.4336,y8;VA,Henrico,37.6467,-77.4336,y8
-Bolivar Technical College|MO,Polk,37.6238,-93.4216,y8;MO,Polk,37.6238,-93.4216,y8;MO,Polk,37.6238,-93.4216,y8;MO,Polk,37.6238,-93.4216,y8
-Bolick|NC,Catawba,35.6975,-81.2198,z9;NC,Catawba,35.6975,-81.2198,z9;NC,Catawba,35.6975,-81.2198,z9;NC,Catawba,35.6975,-81.2198,z9
-Boerum Hill|NY,Kings,40.6856,-73.9860,z9;NY,Kings,40.6859,-73.9864,z9;NY,Kings,40.6859,-73.9864,z9;NY,Kings,40.6859,-73.9864,z9
-Borough Hall Skyscraper|NY,Kings,40.6927,-73.9910,z9;NY,Kings,40.6927,-73.9910,z9;NY,Kings,40.6927,-73.9910,z9;NY,Kings,40.6927,-73.9910,z9
-Boca Chita Key|FL,Miami-Dade,25.5242,-80.1749,z9;FL,Miami-Dade,25.5242,-80.1749,z9;FL,Miami-Dade,25.5242,-80.1749,z9
+Boise Bible College|ID,Ada,43.6587,-116.2913,y8
+Boise State University|ID,Ada,43.6043,-116.2033,y15
+Boise State|ID,Ada,43.6043,-116.2033,y15,Boise State University
+Boyce College|KY,Jefferson,38.2482,-85.6876,y11,Southern Baptist Theological Seminary
+Bossier Parish Community College|LA,Bossier,32.5396,-93.6469,y13
+Bowdoin College|ME,Cumberland,43.9071,-69.9639,y11
+Bowie State University|MD,Prince George's,39.0182,-76.7597,y13
+Boston Baptist College|MA,Suffolk,42.2540,-71.1103,y8
+Boston Architectural College|MA,Suffolk,42.3485,-71.0858,y8
+Boston Architectural Center|MA,Suffolk,42.3485,-71.0858,y8,Boston Architectural College
+Boston Graduate School of Psychoanalysis Inc|MA,Norfolk,42.3391,-71.1332,y8
+Boston College|MA,Middlesex,42.3362,-71.1692,y14
+Boston University|MA,Middlesex,42.3511,-71.1079,y15
+Boston U|MA,Middlesex,42.3511,-71.1079,y15,Boston University
+Boricua College|NY,New York,40.8334,-73.9458,y8
+Borough of Manhattan CC|NY,New York,40.7188,-74.0118,y15,CUNY Borough of Manhattan Community College
+Borough of Manhattan Community College|NY,New York,40.7188,-74.0118,y15,CUNY Borough of Manhattan Community College
+Bonas|NY,Cattaraugus,42.0802,-78.4811,y11,St Bonaventure University
+Bowling Green State University-Firelands|OH,Erie,41.3976,-82.5943,y11
+Bowling Green State University|OH,Wood,41.3755,-83.6409,y14
+Bowling Green State University-Main Campus|OH,Wood,41.3755,-83.6409,y14,Bowling Green State University
+Bob Jones University|SC,Greenville,34.8740,-82.3658,y11
+Bon Secours Memorial College of Nursing|VA,Henrico,37.6467,-77.4336,y8
+Bon Secours St Mary's Hospital School of Medical Imaging|VA,Henrico,37.6467,-77.4336,y8
+Bolivar Technical College|MO,Polk,37.6238,-93.4216,y8
+Bolick|NC,Catawba,35.6975,-81.2198,z9
+Boerum Hill|NY,Kings,40.6856,-73.9860,z9;NY,Kings,40.6859,-73.9864,z9
+Borough Hall Skyscraper|NY,Kings,40.6927,-73.9910,z9
+Boca Chita Key|FL,Miami-Dade,25.5242,-80.1749,z9

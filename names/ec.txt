@@ -78,11 +78,11 @@ Ectonville|MO,Clay,39.3678,-94.4780,0
 Ector|TX,Fannin,33.5773,-96.2733,10
 Ector County|TX,,31.869,-102.543,c
 Ecusta|NC,Transylvania,35.2723,-82.7062,0
-ECC|CA,Los Angeles,33.8852,-118.3299,y15,El Camino Community College District;IL,Kane,42.0181,-88.3219,y14,Elgin Community College;CA,Los Angeles,33.8852,-118.3299,y15,El Camino Community College District;IL,Kane,42.0181,-88.3219,y14,Elgin Community College;CA,Los Angeles,33.8852,-118.3299,y15,El Camino Community College District;IL,Kane,42.0181,-88.3219,y14,Elgin Community College;CA,Los Angeles,33.8852,-118.3299,y15,El Camino Community College District;IL,Kane,42.0181,-88.3219,y14,Elgin Community College
-ECSU|CT,Southeastern Connecticut,41.7217,-72.2188,y11,Eastern Connecticut State University;NC,Pasquotank,36.2780,-76.2140,y11,Elizabeth City State University;CT,Southeastern Connecticut,41.7217,-72.2188,y11,Eastern Connecticut State University;NC,Pasquotank,36.2780,-76.2140,y11,Elizabeth City State University;CT,Southeastern Connecticut,41.7217,-72.2188,y11,Eastern Connecticut State University;NC,Pasquotank,36.2780,-76.2140,y11,Elizabeth City State University;CT,Southeastern Connecticut,41.7217,-72.2188,y11,Eastern Connecticut State University;NC,Pasquotank,36.2780,-76.2140,y11,Elizabeth City State University
-Eckerd College|FL,Pinellas,27.7158,-82.6870,y11;FL,Pinellas,27.7158,-82.6870,y11;FL,Pinellas,27.7158,-82.6870,y11;FL,Pinellas,27.7158,-82.6870,y11
-EC|IL,Woodford,40.7148,-89.2696,y8,Eureka College;NY,Chemung,42.0961,-76.8135,y8,Elmira College;IL,Woodford,40.7148,-89.2696,y8,Eureka College;NY,Chemung,42.0961,-76.8135,y8,Elmira College;IL,Woodford,40.7148,-89.2696,y8,Eureka College;NY,Chemung,42.0961,-76.8135,y8,Elmira College;IL,Woodford,40.7148,-89.2696,y8,Eureka College;NY,Chemung,42.0961,-76.8135,y8,Elmira College
-ECTC|KY,Hardin,37.6929,-85.8799,y13,Elizabethtown Community and Technical College;KY,Hardin,37.6929,-85.8799,y13,Elizabethtown Community and Technical College;KY,Hardin,37.6929,-85.8799,y13,Elizabethtown Community and Technical College;KY,Hardin,37.6929,-85.8799,y13,Elizabethtown Community and Technical College
-ECU|NC,Pitt,35.6072,-77.3683,y15,East Carolina University;OK,Pontotoc,34.7719,-96.6638,y11,East Central University;NC,Pitt,35.6072,-77.3683,y15,East Carolina University;OK,Pontotoc,34.7719,-96.6638,y11,East Central University;NC,Pitt,35.6072,-77.3683,y15,East Carolina University;OK,Pontotoc,34.7719,-96.6638,y11,East Central University;NC,Pitt,35.6072,-77.3683,y15,East Carolina University;OK,Pontotoc,34.7719,-96.6638,y11,East Central University
-Ecumenical Theological Seminary|MI,Wayne,42.3441,-83.0553,y8;MI,Wayne,42.3441,-83.0553,y8;MI,Wayne,42.3441,-83.0553,y8;MI,Wayne,42.3441,-83.0553,y8
-Ecclesia College|AR,Washington,36.2141,-94.2366,y8;AR,Washington,36.2141,-94.2366,y8;AR,Washington,36.2141,-94.2366,y8;AR,Washington,36.2141,-94.2366,y8
+ECC|CA,Los Angeles,33.8852,-118.3299,y15,El Camino Community College District;IL,Kane,42.0181,-88.3219,y14,Elgin Community College
+ECSU|CT,Southeastern Connecticut,41.7217,-72.2188,y11,Eastern Connecticut State University;NC,Pasquotank,36.2780,-76.2140,y11,Elizabeth City State University
+Eckerd College|FL,Pinellas,27.7158,-82.6870,y11
+EC|IL,Woodford,40.7148,-89.2696,y8,Eureka College;NY,Chemung,42.0961,-76.8135,y8,Elmira College
+ECTC|KY,Hardin,37.6929,-85.8799,y13,Elizabethtown Community and Technical College
+ECU|NC,Pitt,35.6072,-77.3683,y15,East Carolina University;OK,Pontotoc,34.7719,-96.6638,y11,East Central University
+Ecumenical Theological Seminary|MI,Wayne,42.3441,-83.0553,y8
+Ecclesia College|AR,Washington,36.2141,-94.2366,y8

@@ -2,7 +2,7 @@ Keaches Corners|NY,Chautauqua,42.4917,-79.1625,0
 Keachi|LA,De Soto,32.1680,-93.9145,8
 Keal Run|PA,Indiana,40.8770,-78.8323,0
 Keams Canyon|AZ,Navajo,35.8125,-110.1951,13
-Kean University|NJ,Union,40.6778,-74.2332,8;NJ,Union,40.6780,-74.2335,y14;NJ,Union,40.6780,-74.2335,y14;NJ,Union,40.6780,-74.2335,y14;NJ,Union,40.6780,-74.2335,y14
+Kean University|NJ,Union,40.6778,-74.2332,8;NJ,Union,40.6780,-74.2335,y14
 Keans|OH,Portage,41.0623,-81.0318,x
 Keansburg|NJ,Monmouth,40.4418,-74.1299,13
 Kearney|AL,Calhoun,33.8854,-85.7083,x;AR,Jefferson,34.4132,-92.1721,0;MD,Garrett,39.3432,-79.3223,0;MO,Clay,39.3678,-94.3622,13;MS,Yazoo,32.7532,-90.7290,0;NC,Franklin,36.2246,-78.2733,0;NE,Buffalo,40.6995,-99.0815,15;NM,Otero,32.9818,-105.9919,0;PA,Bedford,40.1404,-78.2228,0;PA,Bucks,40.0718,-74.9696,0
@@ -109,7 +109,7 @@ Keepville|PA,Erie,41.8684,-80.3948,0
 Keese|TN,Fentress,36.2528,-84.9402,x;TN,Franklin,35.2059,-86.0983,0
 Keese Mill|NY,Franklin,44.4326,-74.2968,0
 Keesee|CO,Bent,38.1364,-102.7788,0
-Keeseville|NY,Essex,44.5050,-73.4801,12;NY,Essex,44.5053,-73.4818,z9;NY,Essex,44.5053,-73.4818,z9;NY,Essex,44.5053,-73.4818,z9
+Keeseville|NY,Essex,44.5050,-73.4801,12;NY,Essex,44.5053,-73.4818,z9
 Keesler Corners|NY,Montgomery,42.9176,-74.6796,0
 Keeter|TX,Wise,33.0346,-97.6131,0
 Keeter Park|NC,Carteret,34.7471,-76.7394,0
@@ -306,7 +306,7 @@ Ken Gardens|GA,Dougherty,31.6138,-84.1832,0
 Ken Mar Gardens Mobile Home Park|CA,San Luis Obispo,35.1055,-120.5899,0
 Ken Wye|KY,Ohio,37.3456,-86.9533,0
 Ken-Mar Manor|MD,Carroll,39.3962,-76.9947,0
-Kenansville|FL,Osceola,27.8764,-80.9878,0;NC,Duplin,34.9624,-77.9622,10;NC,Duplin,34.9616,-77.9639,z9;NC,Duplin,34.9616,-77.9639,z9;NC,Duplin,34.9616,-77.9639,z9;NC,Duplin,34.9616,-77.9639,z9
+Kenansville|FL,Osceola,27.8764,-80.9878,0;NC,Duplin,34.9624,-77.9622,10;NC,Duplin,34.9616,-77.9639,z9
 Kenaston|ND,Ward,48.6186,-102.1127,0
 Kenawood|KY,Fayette,38.0584,-84.4516,0
 Kenberma|MA,Plymouth,42.2834,-70.8745,0
@@ -419,7 +419,7 @@ Kennerdell|PA,Venango,41.2664,-79.8406,11
 Kennersley|MD,Queen Anne's,39.1468,-76.0344,0
 Kennesaw|GA,Cobb,34.0234,-84.6155,15
 Kennesaw Acres|GA,Cobb,34.0262,-84.6569,0
-Kennesaw State University|GA,Cobb,34.0379,-84.5826,8;GA,Cobb,34.0388,-84.5831,y15;GA,Cobb,34.0388,-84.5831,y15;GA,Cobb,34.0388,-84.5831,y15;GA,Cobb,34.0388,-84.5831,y15
+Kennesaw State University|GA,Cobb,34.0379,-84.5826,8;GA,Cobb,34.0388,-84.5831,y15
 Kenneth|IN,Cass,40.7612,-86.4731,0;KS,Johnson,38.8550,-94.6119,0;MI,Mackinac,46.0986,-84.9312,0;MN,Rock,43.7536,-96.0725,6;PA,Fayette,40.0654,-79.8523,0
 Kenneth City|FL,Pinellas,27.8156,-82.7201,12
 Kennett|CA,Shasta,40.7415,-122.4075,x;MO,Dunklin,36.2362,-90.0556,13
@@ -529,7 +529,7 @@ Kenvir|KY,Harlan,36.8537,-83.1571,8
 Kenwells|NY,Hamilton,43.6551,-74.6591,x
 Kenwick Place|VA,Roanoke,37.2176,-80.0059,0
 Kenwick Village|PA,Lancaster,40.0926,-76.3116,0
-Kenwood|AL,Jefferson,33.4034,-86.8417,0;AR,Conway,35.1998,-92.8127,0;CA,Sonoma,38.4138,-122.5461,12;GA,Fayette,33.5115,-84.4360,0;GA,Muscogee,32.5046,-84.9249,0;IA,Crawford,42.0086,-95.5100,0;IL,Champaign,40.1061,-88.2945,0;IL,Cook,41.8092,-87.5975,0;KY,Jefferson,38.1645,-85.7691,0;MA,Middlesex,42.6612,-71.2634,0;MD,Baltimore,39.2715,-76.7108,0;MD,Baltimore,39.3407,-76.5055,0;MD,Montgomery,38.9709,-77.1053,0;MO,Knox,40.1956,-92.2871,0;MT,Lewis and Clark,46.6069,-112.0703,x;NY,Albany,42.6237,-73.7732,0;NY,Madison,43.0581,-75.6121,0;OH,Hamilton,39.2106,-84.3672,11;OH,Harrison,40.2506,-80.9106,0;OK,Delaware,36.3145,-94.9858,15;PA,Beaver,40.7490,-80.2970,0;PA,Indiana,40.6467,-78.9453,0;SC,Spartanburg,34.9287,-81.9498,0;TN,Montgomery,36.5781,-87.3906,0;TX,Dallas,32.7121,-96.9039,0;VA,Fairfax,38.8387,-77.1941,0;VA,Hanover,37.7090,-77.4992,0;VA,Hopewell (city),37.2807,-77.3153,0;VA,Roanoke (city),37.2857,-79.9034,0;WA,King,47.7304,-122.2982,0;FL,Pinellas,27.7795,-82.6678,z9;FL,Pinellas,27.7795,-82.6678,z9;FL,Pinellas,27.7795,-82.6678,z9
+Kenwood|AL,Jefferson,33.4034,-86.8417,0;AR,Conway,35.1998,-92.8127,0;CA,Sonoma,38.4138,-122.5461,12;GA,Fayette,33.5115,-84.4360,0;GA,Muscogee,32.5046,-84.9249,0;IA,Crawford,42.0086,-95.5100,0;IL,Champaign,40.1061,-88.2945,0;IL,Cook,41.8092,-87.5975,0;KY,Jefferson,38.1645,-85.7691,0;MA,Middlesex,42.6612,-71.2634,0;MD,Baltimore,39.2715,-76.7108,0;MD,Baltimore,39.3407,-76.5055,0;MD,Montgomery,38.9709,-77.1053,0;MO,Knox,40.1956,-92.2871,0;MT,Lewis and Clark,46.6069,-112.0703,x;NY,Albany,42.6237,-73.7732,0;NY,Madison,43.0581,-75.6121,0;OH,Hamilton,39.2106,-84.3672,11;OH,Harrison,40.2506,-80.9106,0;OK,Delaware,36.3145,-94.9858,15;PA,Beaver,40.7490,-80.2970,0;PA,Indiana,40.6467,-78.9453,0;SC,Spartanburg,34.9287,-81.9498,0;TN,Montgomery,36.5781,-87.3906,0;TX,Dallas,32.7121,-96.9039,0;VA,Fairfax,38.8387,-77.1941,0;VA,Hanover,37.7090,-77.4992,0;VA,Hopewell (city),37.2807,-77.3153,0;VA,Roanoke (city),37.2857,-79.9034,0;WA,King,47.7304,-122.2982,0;FL,Pinellas,27.7795,-82.6678,z9
 Kenwood Acres|FL,Hillsborough,27.9222,-82.2507,0;NC,Lenoir,35.2960,-77.6144,0;SC,Florence,34.1765,-79.6831,0
 Kenwood Beach|MD,Calvert,38.4979,-76.5033,0
 Kenwood Estates|CA,Nevada,39.1543,-121.0686,0;FL,Palm Beach,26.6276,-80.1152,7;NC,Orange,36.1482,-79.1358,0
@@ -541,7 +541,7 @@ Kenwood Hills|OH,Hamilton,39.1673,-84.3822,0;VA,Lynchburg (city),37.3646,-79.235
 Kenwood Knolls|NC,Henderson,35.2829,-82.4760,0;OH,Hamilton,39.2167,-84.3752,0
 Kenwood Park|MD,Baltimore,39.3379,-76.5133,0;MD,Montgomery,38.9776,-77.1180,0
 Kenwood Villa|UT,Salt Lake,40.5930,-111.8735,0
-Kenyon|AR,Jackson,35.7923,-91.2235,0;ID,Cassia,42.4155,-113.8703,0;MN,Goodhue,44.2722,-92.9855,11;RI,Washington,41.4470,-71.6256,0;VA,Suffolk (city),36.7335,-76.6550,0;OH,Knox,40.3744,-82.3980,y11,Kenyon College;OH,Knox,40.3744,-82.3980,y11,Kenyon College;OH,Knox,40.3744,-82.3980,y11,Kenyon College;OH,Knox,40.3744,-82.3980,y11,Kenyon College
+Kenyon|AR,Jackson,35.7923,-91.2235,0;ID,Cassia,42.4155,-113.8703,0;MN,Goodhue,44.2722,-92.9855,11;RI,Washington,41.4470,-71.6256,0;VA,Suffolk (city),36.7335,-76.6550,0;OH,Knox,40.3744,-82.3980,y11,Kenyon College
 Kenyon Colonia Number 1|TX,Hidalgo,26.3084,-98.1222,0
 Kenyon Colonia Number 2|TX,Hidalgo,26.3092,-98.1233,0
 Kenyon Corner|CO,Larimer,40.6394,-105.0728,0
@@ -609,7 +609,7 @@ Kernville|CA,Kern,35.7141,-118.4368,x;CA,Kern,35.7547,-118.4254,13;OR,Lincoln,44
 Kerper City|CO,Saguache,38.2828,-106.1422,0
 Kerr|AR,Lonoke,34.7868,-92.0585,0;MN,St. Louis,47.4235,-92.9799,0;MO,Caldwell,39.6783,-94.1313,0;MS,Choctaw,33.1273,-89.2698,0;MT,Lake,47.6797,-114.1915,9;NC,Sampson,34.6563,-78.2819,0;OH,Gallia,38.8729,-82.2607,0;OH,Monroe,39.7762,-81.1348,0;PA,Armstrong,40.7348,-79.6450,0
 Kerr Addition|PA,Clearfield,41.0337,-78.4231,0
-Kerr City|FL,Marion,29.3703,-81.7831,0;FL,Marion,29.3738,-81.7778,z9;FL,Marion,29.3738,-81.7778,z9;FL,Marion,29.3738,-81.7778,z9
+Kerr City|FL,Marion,29.3703,-81.7831,0;FL,Marion,29.3738,-81.7778,z9
 Kerr Corner|OH,Delaware,40.4192,-83.2488,0
 Kerr County|TX,,30.061,-99.350,c
 Kerr Hill|MI,Lapeer,42.8961,-83.3961,0
@@ -728,7 +728,7 @@ Key Hill|AL,Walker,33.7189,-87.4228,0
 Key Largo|FL,Monroe,25.0865,-80.4473,13
 Key Largo Park|FL,Monroe,25.1046,-80.4331,0
 Key Vista|FL,Pasco,28.1941,-82.7698,9
-Key West|FL,Monroe,24.5557,-81.7826,15;IA,Dubuque,42.4489,-90.6840,0;MN,Polk,47.9347,-96.7834,0;VA,Albemarle,38.0574,-78.4408,0;FL,Monroe,24.5616,-81.8014,z9;FL,Monroe,24.5616,-81.8014,z9;FL,Monroe,24.5616,-81.8014,z9
+Key West|FL,Monroe,24.5557,-81.7826,15;IA,Dubuque,42.4489,-90.6840,0;MN,Polk,47.9347,-96.7834,0;VA,Albemarle,38.0574,-78.4408,0;FL,Monroe,24.5616,-81.8014,z9
 Key West Landings|FL,Hillsborough,27.8622,-82.3657,0
 Key Woods Ranch|FL,Hillsborough,28.0428,-82.1757,0
 Keya Paha County|NE,,42.879,-99.712,c
@@ -789,7 +789,7 @@ Keystone Shores|FL,Hillsborough,28.1373,-82.6004,0
 Keystone Shores Estates|FL,Hillsborough,28.1185,-82.5769,0
 Keystone Terrace|FL,Hillsborough,28.1343,-82.5788,0
 Keystone Tourist Court|FL,Miami-Dade,25.8342,-80.1911,0
-Keysville|FL,Hillsborough,27.8692,-82.0956,0;GA,Burke,33.2338,-82.2323,8;MD,Carroll,39.6340,-77.2586,0;MO,Crawford,37.8753,-91.3890,0;VA,Charlotte,37.0404,-78.4833,10;VA,Rappahannock,38.7571,-78.0347,0;VA,Charlotte,37.0406,-78.4835,z9;VA,Charlotte,37.0406,-78.4835,z9;VA,Charlotte,37.0406,-78.4835,z9
+Keysville|FL,Hillsborough,27.8692,-82.0956,0;GA,Burke,33.2338,-82.2323,8;MD,Carroll,39.6340,-77.2586,0;MO,Crawford,37.8753,-91.3890,0;VA,Charlotte,37.0404,-78.4833,10;VA,Rappahannock,38.7571,-78.0347,0;VA,Charlotte,37.0406,-78.4835,z9
 Keysville Estates|FL,Hillsborough,27.8676,-82.0773,0
 Keytesville|MO,Chariton,39.4345,-92.9382,9
 Keyton|AL,Coffee,31.2827,-85.8255,0;AR,Clark,33.9707,-93.2199,x
@@ -800,38 +800,38 @@ Keywaydin|MD,Howard,39.2604,-76.8164,0
 Keywood|VA,Washington,36.8248,-81.7907,0
 Kezar Falls|ME,Oxford,43.8079,-70.8890,9
 Kezer Seminary|NH,Merrimack,43.3448,-71.5106,0
-Keiser University-Ft Lauderdale|FL,Broward,26.1859,-80.1640,y15;FL,Broward,26.1859,-80.1640,y15;FL,Broward,26.1859,-80.1640,y15;FL,Broward,26.1859,-80.1640,y15
-Kentucky Mountain Bible College|KY,Breathitt,37.6034,-83.4388,y8;KY,Breathitt,37.6034,-83.4388,y8;KY,Breathitt,37.6034,-83.4388,y8;KY,Breathitt,37.6034,-83.4388,y8
-Kentucky State University|KY,Franklin,38.2014,-84.8554,y11;KY,Franklin,38.2014,-84.8554,y11;KY,Franklin,38.2014,-84.8554,y11;KY,Franklin,38.2014,-84.8554,y11
-Kentucky Wesleyan College|KY,Daviess,37.7445,-87.1197,y8;KY,Daviess,37.7445,-87.1197,y8;KY,Daviess,37.7445,-87.1197,y8;KY,Daviess,37.7445,-87.1197,y8
-Kentucky Christian University|KY,Carter,38.3388,-82.9456,y8;KY,Carter,38.3388,-82.9456,y8;KY,Carter,38.3388,-82.9456,y8;KY,Carter,38.3388,-82.9456,y8
-Kennebec Valley Community College|ME,Somerset,44.5941,-69.6116,y11;ME,Somerset,44.5941,-69.6116,y11;ME,Somerset,44.5941,-69.6116,y11;ME,Somerset,44.5941,-69.6116,y11
-Kettering University|MI,Genesee,43.0125,-83.7128,y11;MI,Genesee,43.0125,-83.7128,y11;MI,Genesee,43.0125,-83.7128,y11;MI,Genesee,43.0125,-83.7128,y11
-Kellogg Community College|MI,Calhoun,42.3356,-85.1773,y11;MI,Calhoun,42.3356,-85.1773,y11;MI,Calhoun,42.3356,-85.1773,y11;MI,Calhoun,42.3356,-85.1773,y11
-Kenrick Glennon Seminary|MO,St. Louis,38.5846,-90.3240,y8;MO,St. Louis,38.5846,-90.3240,y8;MO,St. Louis,38.5846,-90.3240,y8;MO,St. Louis,38.5846,-90.3240,y8
-Keene State College|NH,Cheshire,42.9265,-72.2793,y11;NH,Cheshire,42.9265,-72.2793,y11;NH,Cheshire,42.9265,-72.2793,y11;NH,Cheshire,42.9265,-72.2793,y11
-Kean|NJ,Union,40.6780,-74.2335,y14,Kean University;NJ,Union,40.6780,-74.2335,y14,Kean University;NJ,Union,40.6780,-74.2335,y14,Kean University;NJ,Union,40.6780,-74.2335,y14,Kean University
-Kehilath Yakov Rabbinical Seminary|NY,Westchester,41.2205,-73.8149,y8;NY,Westchester,41.2205,-73.8149,y8;NY,Westchester,41.2205,-73.8149,y8;NY,Westchester,41.2205,-73.8149,y8
-Keuka College|NY,Yates,42.6153,-77.0906,y11;NY,Yates,42.6153,-77.0906,y11;NY,Yates,42.6153,-77.0906,y11;NY,Yates,42.6153,-77.0906,y11
-Kent State University at Ashtabula|OH,Ashtabula,41.8883,-80.8304,y11;OH,Ashtabula,41.8883,-80.8304,y11;OH,Ashtabula,41.8883,-80.8304,y11;OH,Ashtabula,41.8883,-80.8304,y11
-Kent State University at East Liverpool|OH,Columbiana,40.6170,-80.5767,y11;OH,Columbiana,40.6170,-80.5767,y11;OH,Columbiana,40.6170,-80.5767,y11;OH,Columbiana,40.6170,-80.5767,y11
-Kent State University at Stark|OH,Stark,40.8686,-81.4373,y11;OH,Stark,40.8686,-81.4373,y11;OH,Stark,40.8686,-81.4373,y11;OH,Stark,40.8686,-81.4373,y11
-Kent State University at Trumbull|OH,Trumbull,41.2787,-80.8362,y11;OH,Trumbull,41.2787,-80.8362,y11;OH,Trumbull,41.2787,-80.8362,y11;OH,Trumbull,41.2787,-80.8362,y11
-Kent State University at Tuscarawas|OH,Tuscarawas,40.4677,-81.4077,y11;OH,Tuscarawas,40.4677,-81.4077,y11;OH,Tuscarawas,40.4677,-81.4077,y11;OH,Tuscarawas,40.4677,-81.4077,y11
-Kent State University at Salem|OH,Columbiana,40.8641,-80.8355,y11;OH,Columbiana,40.8641,-80.8355,y11;OH,Columbiana,40.8641,-80.8355,y11;OH,Columbiana,40.8641,-80.8355,y11
-Kent State University at Kent|OH,Portage,41.1467,-81.3425,y15;OH,Portage,41.1467,-81.3425,y15;OH,Portage,41.1467,-81.3425,y15;OH,Portage,41.1467,-81.3425,y15
-Kent State University at Geauga|OH,Geauga,41.4837,-81.1431,y11;OH,Geauga,41.4837,-81.1431,y11;OH,Geauga,41.4837,-81.1431,y11;OH,Geauga,41.4837,-81.1431,y11
-Kenyon College|OH,Knox,40.3744,-82.3980,y11;OH,Knox,40.3744,-82.3980,y11;OH,Knox,40.3744,-82.3980,y11;OH,Knox,40.3744,-82.3980,y11
-Kettering College|OH,Montgomery,39.6951,-84.1920,y8;OH,Montgomery,39.6951,-84.1920,y8;OH,Montgomery,39.6951,-84.1920,y8;OH,Montgomery,39.6951,-84.1920,y8
-Keystone College|PA,Wyoming,41.5590,-75.7775,y8;PA,Wyoming,41.5590,-75.7775,y8;PA,Wyoming,41.5590,-75.7775,y8;PA,Wyoming,41.5590,-75.7775,y8
-Keck Graduate Institute|CA,Los Angeles,34.0933,-117.7235,y8;CA,Los Angeles,34.0933,-117.7235,y8;CA,Los Angeles,34.0933,-117.7235,y8;CA,Los Angeles,34.0933,-117.7235,y8
-Keck Graduate Institute of Applied Life Sciences|CA,Los Angeles,34.0933,-117.7235,y8,Keck Graduate Institute;CA,Los Angeles,34.0933,-117.7235,y8,Keck Graduate Institute;CA,Los Angeles,34.0933,-117.7235,y8,Keck Graduate Institute;CA,Los Angeles,34.0933,-117.7235,y8,Keck Graduate Institute
-Keweenaw Bay Ojibwa Community College|MI,Baraga,46.7645,-88.4471,y8;MI,Baraga,46.7645,-88.4471,y8;MI,Baraga,46.7645,-88.4471,y8;MI,Baraga,46.7645,-88.4471,y8
-Keser Torah-Mayan Hatalmud|NJ,Ocean,40.0984,-74.1703,y8;NJ,Ocean,40.0984,-74.1703,y8;NJ,Ocean,40.0984,-74.1703,y8;NJ,Ocean,40.0984,-74.1703,y8
-Kennedy University of Baptist|FL,Miami-Dade,25.7754,-80.1917,y8;FL,Miami-Dade,25.7754,-80.1917,y8;FL,Miami-Dade,25.7754,-80.1917,y8;FL,Miami-Dade,25.7754,-80.1917,y8
-Kenworth|NC,Catawba,35.7280,-81.3292,z9;NC,Catawba,35.7280,-81.3292,z9;NC,Catawba,35.7280,-81.3292,z9;NC,Catawba,35.7280,-81.3292,z9
-Kennedy Memorial Home|NC,Lenoir,35.2431,-77.6860,z9;NC,Lenoir,35.2431,-77.6860,z9;NC,Lenoir,35.2431,-77.6860,z9;NC,Lenoir,35.2431,-77.6860,z9
-Kesler Mfg. Co. - Cannon Mills Plant #7|NC,Rowan,35.6647,-80.4583,z9;NC,Rowan,35.6647,-80.4583,z9;NC,Rowan,35.6647,-80.4583,z9;NC,Rowan,35.6647,-80.4583,z9
-Kennedy Mine|CA,Amador,38.3631,-120.7773,z9;CA,Amador,38.3631,-120.7773,z9;CA,Amador,38.3631,-120.7773,z9
-Kemper Street Industrial|VA,Lynchburg (city),37.4025,-79.1553,z9;VA,Lynchburg (city),37.4025,-79.1553,z9;VA,Lynchburg (city),37.4025,-79.1553,z9
-Kernstown Battlefield|VA,Frederick,39.1453,-78.2009,z9;VA,Frederick,39.1453,-78.2009,z9;VA,Frederick,39.1453,-78.2009,z9
+Keiser University-Ft Lauderdale|FL,Broward,26.1859,-80.1640,y15
+Kentucky Mountain Bible College|KY,Breathitt,37.6034,-83.4388,y8
+Kentucky State University|KY,Franklin,38.2014,-84.8554,y11
+Kentucky Wesleyan College|KY,Daviess,37.7445,-87.1197,y8
+Kentucky Christian University|KY,Carter,38.3388,-82.9456,y8
+Kennebec Valley Community College|ME,Somerset,44.5941,-69.6116,y11
+Kettering University|MI,Genesee,43.0125,-83.7128,y11
+Kellogg Community College|MI,Calhoun,42.3356,-85.1773,y11
+Kenrick Glennon Seminary|MO,St. Louis,38.5846,-90.3240,y8
+Keene State College|NH,Cheshire,42.9265,-72.2793,y11
+Kean|NJ,Union,40.6780,-74.2335,y14,Kean University
+Kehilath Yakov Rabbinical Seminary|NY,Westchester,41.2205,-73.8149,y8
+Keuka College|NY,Yates,42.6153,-77.0906,y11
+Kent State University at Ashtabula|OH,Ashtabula,41.8883,-80.8304,y11
+Kent State University at East Liverpool|OH,Columbiana,40.6170,-80.5767,y11
+Kent State University at Stark|OH,Stark,40.8686,-81.4373,y11
+Kent State University at Trumbull|OH,Trumbull,41.2787,-80.8362,y11
+Kent State University at Tuscarawas|OH,Tuscarawas,40.4677,-81.4077,y11
+Kent State University at Salem|OH,Columbiana,40.8641,-80.8355,y11
+Kent State University at Kent|OH,Portage,41.1467,-81.3425,y15
+Kent State University at Geauga|OH,Geauga,41.4837,-81.1431,y11
+Kenyon College|OH,Knox,40.3744,-82.3980,y11
+Kettering College|OH,Montgomery,39.6951,-84.1920,y8
+Keystone College|PA,Wyoming,41.5590,-75.7775,y8
+Keck Graduate Institute|CA,Los Angeles,34.0933,-117.7235,y8
+Keck Graduate Institute of Applied Life Sciences|CA,Los Angeles,34.0933,-117.7235,y8,Keck Graduate Institute
+Keweenaw Bay Ojibwa Community College|MI,Baraga,46.7645,-88.4471,y8
+Keser Torah-Mayan Hatalmud|NJ,Ocean,40.0984,-74.1703,y8
+Kennedy University of Baptist|FL,Miami-Dade,25.7754,-80.1917,y8
+Kenworth|NC,Catawba,35.7280,-81.3292,z9
+Kennedy Memorial Home|NC,Lenoir,35.2431,-77.6860,z9
+Kesler Mfg. Co. - Cannon Mills Plant #7|NC,Rowan,35.6647,-80.4583,z9
+Kennedy Mine|CA,Amador,38.3631,-120.7773,z9
+Kemper Street Industrial|VA,Lynchburg (city),37.4025,-79.1553,z9
+Kernstown Battlefield|VA,Frederick,39.1453,-78.2009,z9

@@ -1,8 +1,8 @@
 N C Love Addition|TN,Washington,36.3143,-82.3596,0
-NCC|IL,DuPage,41.7758,-88.1428,y11,North Central College;NH,Hillsborough,42.7946,-71.5235,y11,Nashua Community College;IL,DuPage,41.7758,-88.1428,y11,North Central College;NH,Hillsborough,42.7946,-71.5235,y11,Nashua Community College;IL,DuPage,41.7758,-88.1428,y11,North Central College;NH,Hillsborough,42.7946,-71.5235,y11,Nashua Community College;IL,DuPage,41.7758,-88.1428,y11,North Central College;NH,Hillsborough,42.7946,-71.5235,y11,Nashua Community College
-NCMC|MI,Emmet,45.3617,-84.9542,y11,North Central Michigan College;MO,Grundy,40.0781,-93.6174,y11,North Central Missouri College;MI,Emmet,45.3617,-84.9542,y11,North Central Michigan College;MO,Grundy,40.0781,-93.6174,y11,North Central Missouri College;MI,Emmet,45.3617,-84.9542,y11,North Central Michigan College;MO,Grundy,40.0781,-93.6174,y11,North Central Missouri College;MI,Emmet,45.3617,-84.9542,y11,North Central Michigan College;MO,Grundy,40.0781,-93.6174,y11,North Central Missouri College
-NCAT|NC,Guilford,36.0728,-79.7734,y14,North Carolina A & T State University;NC,Guilford,36.0728,-79.7734,y14,North Carolina A & T State University;NC,Guilford,36.0728,-79.7734,y14,North Carolina A & T State University;NC,Guilford,36.0728,-79.7734,y14,North Carolina A & T State University
-NC State|NC,Wake,35.7851,-78.6745,y15,North Carolina State University at Raleigh;NC,Wake,35.7851,-78.6745,y15,North Carolina State University at Raleigh;NC,Wake,35.7851,-78.6745,y15,North Carolina State University at Raleigh;NC,Wake,35.7851,-78.6745,y15,North Carolina State University at Raleigh
-NCSU|NC,Wake,35.7851,-78.6745,y15,North Carolina State University at Raleigh;NC,Wake,35.7851,-78.6745,y15,North Carolina State University at Raleigh;NC,Wake,35.7851,-78.6745,y15,North Carolina State University at Raleigh;NC,Wake,35.7851,-78.6745,y15,North Carolina State University at Raleigh
-NC State University|NC,Wake,35.7851,-78.6745,y15,North Carolina State University at Raleigh;NC,Wake,35.7851,-78.6745,y15,North Carolina State University at Raleigh;NC,Wake,35.7851,-78.6745,y15,North Carolina State University at Raleigh;NC,Wake,35.7851,-78.6745,y15,North Carolina State University at Raleigh
-NCTC|TX,Cooke,33.6188,-97.1658,y13,North Central Texas College;TX,Cooke,33.6188,-97.1658,y13,North Central Texas College;TX,Cooke,33.6188,-97.1658,y13,North Central Texas College;TX,Cooke,33.6188,-97.1658,y13,North Central Texas College
+NCC|IL,DuPage,41.7758,-88.1428,y11,North Central College;NH,Hillsborough,42.7946,-71.5235,y11,Nashua Community College
+NCMC|MI,Emmet,45.3617,-84.9542,y11,North Central Michigan College;MO,Grundy,40.0781,-93.6174,y11,North Central Missouri College
+NCAT|NC,Guilford,36.0728,-79.7734,y14,North Carolina A & T State University
+NC State|NC,Wake,35.7851,-78.6745,y15,North Carolina State University at Raleigh
+NCSU|NC,Wake,35.7851,-78.6745,y15,North Carolina State University at Raleigh
+NC State University|NC,Wake,35.7851,-78.6745,y15,North Carolina State University at Raleigh
+NCTC|TX,Cooke,33.6188,-97.1658,y13,North Central Texas College

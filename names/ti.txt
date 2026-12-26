@@ -247,7 +247,7 @@ Timberon|NM,Otero,32.6209,-105.6941,14
 Timbers|AL,Mobile,30.6705,-88.1875,0;AL,Montgomery,32.3974,-86.2386,0
 Timberton|LA,St. James,30.0771,-90.8329,x
 Timberview|MD,Howard,39.2096,-76.7480,0
-Timberville|OH,Paulding,41.0484,-84.3808,x;VA,Rockingham,38.6390,-78.7739,12;VA,Rockingham,38.6409,-78.7717,z9;VA,Rockingham,38.6409,-78.7717,z9;VA,Rockingham,38.6409,-78.7717,z9
+Timberville|OH,Paulding,41.0484,-84.3808,x;VA,Rockingham,38.6390,-78.7739,12;VA,Rockingham,38.6409,-78.7717,z9
 Timberwick|TN,Hamilton,35.1565,-85.2388,0
 Timberwood Estates|GA,Gwinnett,34.0840,-83.9155,0
 Timberwood Park|TX,Bexar,29.7058,-98.4784,14
@@ -408,7 +408,7 @@ Tivett|TX,Liberty,29.9877,-94.7419,0
 Tivis|VA,Dickenson,37.2468,-82.3724,0
 Tivoli|NY,Dutchess,42.0584,-73.9093,10;PA,Lycoming,41.2981,-76.6913,0;TX,Refugio,28.4553,-96.8880,9
 Tivydale|TX,Gillespie,30.2508,-99.0995,0
-TI|IL,Cook,42.0101,-87.7609,y8,Hebrew Theological College;IL,Cook,42.0101,-87.7609,y8,Hebrew Theological College;IL,Cook,42.0101,-87.7609,y8,Hebrew Theological College;IL,Cook,42.0101,-87.7609,y8,Hebrew Theological College
-Tiffin University|OH,Seneca,41.1183,-83.1842,y11;OH,Seneca,41.1183,-83.1842,y11;OH,Seneca,41.1183,-83.1842,y11;OH,Seneca,41.1183,-83.1842,y11
-Tidewater Community College|VA,Norfolk (city),36.8501,-76.2914,y14;VA,Norfolk (city),36.8501,-76.2914,y14;VA,Norfolk (city),36.8501,-76.2914,y14;VA,Norfolk (city),36.8501,-76.2914,y14
-Tillamook Bay Community College|OR,Tillamook,45.4566,-123.8136,y8;OR,Tillamook,45.4566,-123.8136,y8;OR,Tillamook,45.4566,-123.8136,y8;OR,Tillamook,45.4566,-123.8136,y8
+TI|IL,Cook,42.0101,-87.7609,y8,Hebrew Theological College
+Tiffin University|OH,Seneca,41.1183,-83.1842,y11
+Tidewater Community College|VA,Norfolk (city),36.8501,-76.2914,y14
+Tillamook Bay Community College|OR,Tillamook,45.4566,-123.8136,y8

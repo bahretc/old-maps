@@ -28,6 +28,6 @@ Azure Estates|FL,Hillsborough,28.0624,-82.4372,0
 Azure Vista|CA,San Diego,32.7195,-117.2631,0
 Azusa|CA,Los Angeles,34.1336,-117.9076,16
 Azwell|WA,Chelan,47.9371,-119.8765,0
-AZ Western|AZ,Yuma,32.6893,-114.4960,y13,Arizona Western College;AZ,Yuma,32.6893,-114.4960,y13,Arizona Western College;AZ,Yuma,32.6893,-114.4960,y13,Arizona Western College;AZ,Yuma,32.6893,-114.4960,y13,Arizona Western College
-AZ Western College|AZ,Yuma,32.6893,-114.4960,y13,Arizona Western College;AZ,Yuma,32.6893,-114.4960,y13,Arizona Western College;AZ,Yuma,32.6893,-114.4960,y13,Arizona Western College;AZ,Yuma,32.6893,-114.4960,y13,Arizona Western College
-Azusa Pacific University|CA,Los Angeles,34.1300,-117.8884,y13;CA,Los Angeles,34.1300,-117.8884,y13;CA,Los Angeles,34.1300,-117.8884,y13;CA,Los Angeles,34.1300,-117.8884,y13
+AZ Western|AZ,Yuma,32.6893,-114.4960,y13,Arizona Western College
+AZ Western College|AZ,Yuma,32.6893,-114.4960,y13,Arizona Western College
+Azusa Pacific University|CA,Los Angeles,34.1300,-117.8884,y13

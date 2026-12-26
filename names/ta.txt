@@ -21,8 +21,8 @@ Table Rock|MD,Garrett,39.3015,-79.4173,0;MO,Phelps,37.9637,-91.9966,0;MO,Taney,3
 Tabler|OK,Grady,35.0442,-97.8198,0
 Tablers Station|WV,Berkeley,39.3987,-78.0108,0
 Tablow|KY,Washington,37.8648,-85.0141,0
-Tabor|AL,Etowah,34.1515,-85.9180,0;CO,Boulder,40.0514,-105.0741,0;IA,Fremont,40.8983,-95.6714,10;IL,De Witt,40.1806,-89.1348,0;KS,Republic,39.8569,-97.5170,0;KY,Adair,37.0590,-85.3066,x;MN,Polk,48.0791,-96.8628,0;NJ,Morris,40.8712,-74.4799,0;OH,Carroll,40.5531,-81.1526,0;OK,Creek,35.8018,-96.2636,0;PA,Philadelphia,40.0387,-75.1421,0;SC,Oconee,34.5940,-83.1413,0;SD,Bon Homme,42.9486,-97.6590,9;TN,Cumberland,36.0223,-85.0430,0;TN,Roane,35.7229,-84.6349,x;TX,Brazos,30.7957,-96.3711,0;WI,Racine,42.8156,-87.8351,0;KS,Marion,38.3486,-97.1998,y8,Tabor College;KS,Marion,38.3486,-97.1998,y8,Tabor College;KS,Marion,38.3486,-97.1998,y8,Tabor College;KS,Marion,38.3486,-97.1998,y8,Tabor College
-Tabor City|NC,Columbus,34.1488,-78.8767,12;NC,Columbus,34.1485,-78.8768,z9;NC,Columbus,34.1485,-78.8768,z9;NC,Columbus,34.1485,-78.8768,z9;NC,Columbus,34.1485,-78.8768,z9
+Tabor|AL,Etowah,34.1515,-85.9180,0;CO,Boulder,40.0514,-105.0741,0;IA,Fremont,40.8983,-95.6714,10;IL,De Witt,40.1806,-89.1348,0;KS,Republic,39.8569,-97.5170,0;KY,Adair,37.0590,-85.3066,x;MN,Polk,48.0791,-96.8628,0;NJ,Morris,40.8712,-74.4799,0;OH,Carroll,40.5531,-81.1526,0;OK,Creek,35.8018,-96.2636,0;PA,Philadelphia,40.0387,-75.1421,0;SC,Oconee,34.5940,-83.1413,0;SD,Bon Homme,42.9486,-97.6590,9;TN,Cumberland,36.0223,-85.0430,0;TN,Roane,35.7229,-84.6349,x;TX,Brazos,30.7957,-96.3711,0;WI,Racine,42.8156,-87.8351,0;KS,Marion,38.3486,-97.1998,y8,Tabor College
+Tabor City|NC,Columbus,34.1488,-78.8767,12;NC,Columbus,34.1485,-78.8768,z9
 Tabor Estates|GA,Paulding,33.9398,-84.7727,0
 Tabors|VA,Tazewell,37.2573,-81.3782,0
 Taborton|NY,Rensselaer,42.6462,-73.4851,0
@@ -116,7 +116,7 @@ Tajo|NM,Socorro,34.0431,-106.8528,x
 Take In Hollow|WV,Raleigh,37.7319,-81.2176,0
 Takilma|OR,Josephine,42.0515,-123.6195,12
 Takitezy|PA,Venango,41.4134,-79.9195,0
-Takoma Park|MD,Montgomery,38.9779,-77.0075,14;DC,District of Columbia,38.9754,-77.0195,z9;DC,District of Columbia,38.9754,-77.0195,z9;DC,District of Columbia,38.9754,-77.0195,z9
+Takoma Park|MD,Montgomery,38.9779,-77.0075,14;DC,District of Columbia,38.9754,-77.0195,z9
 Takomah Trail|FL,Hillsborough,28.0393,-82.4027,0
 Tala Apopka|FL,Orange,28.4669,-81.1831,x
 Talache|ID,Bonner,48.1407,-116.4852,0
@@ -184,7 +184,7 @@ Talladega County|AL,,33.380,-86.166,c
 Talladega Springs|AL,Talladega,33.1215,-86.4433,7
 Tallahala|MS,Perry,31.3866,-89.1231,0
 Tallahasse - Yuchi|FL,Volusia,29.0669,-81.3665,x
-Tallahassee|FL,Leon,30.4383,-84.2807,18;GA,Jeff Davis,31.9191,-82.5690,0;FL,Leon,30.4465,-84.2794,z9;FL,Leon,30.4465,-84.2794,z9;FL,Leon,30.4465,-84.2794,z9
+Tallahassee|FL,Leon,30.4383,-84.2807,18;GA,Jeff Davis,31.9191,-82.5690,0;FL,Leon,30.4465,-84.2794,z9
 Tallahatchie County|MS,,33.950,-90.173,c
 Tallahatta Springs|AL,Clarke,31.9096,-87.8767,0
 Tallahoma|MS,Jasper,32.1232,-89.1206,x
@@ -416,8 +416,8 @@ Tapiola|MI,Houghton,46.9247,-88.6265,0
 Tapleyville|MA,Essex,42.5543,-70.9481,0
 Taplin|ID,Nez Perce,46.1521,-116.9313,0;WV,Logan,37.7584,-81.8957,0
 Tapoco|NC,Graham,35.4434,-83.9368,0
-Tappahannock|VA,Essex,37.9254,-76.8591,11;VA,Essex,37.9278,-76.8582,z9;VA,Essex,37.9278,-76.8582,z9;VA,Essex,37.9278,-76.8582,z9
-Tappan|MI,St. Clair,42.9661,-82.4827,0;NY,Rockland,41.0220,-73.9474,11;OH,Harrison,40.3573,-81.2076,0;WV,Taylor,39.3762,-80.1581,0;NY,Rockland,41.0228,-73.9494,z9;NY,Rockland,41.0228,-73.9494,z9;NY,Rockland,41.0228,-73.9494,z9
+Tappahannock|VA,Essex,37.9254,-76.8591,11;VA,Essex,37.9278,-76.8582,z9
+Tappan|MI,St. Clair,42.9661,-82.4827,0;NY,Rockland,41.0220,-73.9474,11;OH,Harrison,40.3573,-81.2076,0;WV,Taylor,39.3762,-80.1581,0;NY,Rockland,41.0228,-73.9494,z9
 Tappan Corners|NH,Rockingham,42.9106,-70.9898,0
 Tappan Hill|NY,Orange,41.4050,-74.1889,0
 Tappen|ND,Kidder,46.8750,-99.6365,8
@@ -449,7 +449,7 @@ Tarawa Terrace II|NC,Onslow,34.7338,-77.3786,0
 Tarawood|FL,Hillsborough,28.0749,-82.4943,0
 Tarawoods|NC,Mecklenburg,35.1635,-80.6737,0
 Tarbellville|VT,Rutland,43.4087,-72.8412,0
-Tarboro|GA,Camden,31.0177,-81.8054,0;NC,Edgecombe,35.8968,-77.5358,13;SC,Jasper,32.5318,-81.1543,0;NC,Edgecombe,35.8997,-77.5347,z9;NC,Edgecombe,35.8997,-77.5347,z9;NC,Edgecombe,35.8997,-77.5347,z9;NC,Edgecombe,35.8997,-77.5347,z9
+Tarboro|GA,Camden,31.0177,-81.8054,0;NC,Edgecombe,35.8968,-77.5358,13;SC,Jasper,32.5318,-81.1543,0;NC,Edgecombe,35.8997,-77.5347,z9
 Tarbox Corner|RI,Kent,41.6418,-71.5465,0
 Tarentum|AL,Pike,31.6393,-85.8788,0;PA,Allegheny,40.6015,-79.7598,12
 Tarhe Town|OH,Fairfield,39.7078,-82.5993,x
@@ -476,7 +476,7 @@ Tarpley|AL,Jefferson,33.4448,-86.8908,0;TN,Giles,35.1423,-86.9933,0;TX,Bandera,2
 Tarpon|FL,Hillsborough,28.0397,-82.5665,0;VA,Dickenson,37.1859,-82.3513,0
 Tarpon Bay|SC,Horry,33.7241,-78.9528,0
 Tarpon Point|FL,Sarasota,27.0220,-82.2768,0
-Tarpon Springs|FL,Pinellas,28.1461,-82.7568,15;FL,Pinellas,28.1459,-82.7548,z9;FL,Pinellas,28.1459,-82.7548,z9;FL,Pinellas,28.1459,-82.7548,z9
+Tarpon Springs|FL,Pinellas,28.1461,-82.7568,15;FL,Pinellas,28.1459,-82.7548,z9
 Tarrallton|VA,Norfolk (city),36.9207,-76.2199,0
 Tarrant|AL,Jefferson,33.5834,-86.7728,13;TX,Tarrant,32.8168,-97.0772,0;WI,Pepin,44.5966,-91.8432,0
 Tarrant County|TX,,32.772,-97.291,c
@@ -658,7 +658,7 @@ Taylors Woods|GA,Muscogee,32.4515,-84.9105,0
 Taylorsburg|OH,Montgomery,39.8328,-84.2933,0
 Taylorshire|NY,Erie,42.7453,-78.6559,0
 Taylorsport|KY,Boone,39.0998,-84.6933,0
-Taylorstown|PA,Washington,40.1598,-80.3781,9;VA,Loudoun,39.2543,-77.5747,0;VA,Loudoun,39.2579,-77.5745,z9;VA,Loudoun,39.2579,-77.5745,z9;VA,Loudoun,39.2579,-77.5745,z9
+Taylorstown|PA,Washington,40.1598,-80.3781,9;VA,Loudoun,39.2543,-77.5747,0;VA,Loudoun,39.2579,-77.5745,z9
 Taylorstown Station|PA,Washington,40.1501,-80.3712,0
 Taylorsville|CA,Plumas,40.0754,-120.8397,11;GA,Bartow,34.0862,-84.9874,8;IA,Fayette,42.7672,-91.6468,0;IN,Bartholomew,39.2959,-85.9508,9;KY,Spencer,38.0317,-85.3425,10;MD,Carroll,39.4579,-77.0866,0;MS,Hinds,32.2260,-90.2387,0;MS,Smith,31.8296,-89.4281,10;NC,Alexander,35.9218,-81.1765,11;OH,Highland,39.0773,-83.7341,0;OH,Montgomery,39.8642,-84.1663,0;PA,Bucks,40.2887,-74.8785,0;PA,Indiana,40.7112,-78.9764,0;TN,Maury,35.6359,-87.2742,0;TN,Wilson,36.2756,-86.1997,0;TX,Caldwell,29.8961,-97.4981,0;UT,Salt Lake,40.6677,-111.9388,16;VA,Hanover,37.8271,-77.4591,0
 Taylorsville Beach|NC,Alexander,35.8282,-81.2037,0
@@ -669,31 +669,31 @@ Taylorville|AL,Tuscaloosa,33.1435,-87.5472,0;AR,Woodruff,35.2973,-91.1376,x;CA,M
 Taylorville Heights|AL,Tuscaloosa,33.1432,-87.5458,0
 Taylorwood Estates|AL,Tuscaloosa,33.1276,-87.5186,0;VA,Chesapeake (city),36.8363,-76.4247,0
 Taymouth|MI,Saginaw,43.2428,-83.8739,0
-Tazewell|GA,Marion,32.3804,-84.4408,10;IL,Tazewell,40.4845,-89.3326,0;TN,Claiborne,36.4543,-83.5694,11;TX,Hopkins,33.0568,-95.6200,0;VA,Mecklenburg,36.6046,-78.2086,x;VA,Tazewell,37.1148,-81.5196,12;VA,Tazewell,37.1158,-81.5228,z9;VA,Tazewell,37.1158,-81.5228,z9;VA,Tazewell,37.1158,-81.5228,z9
+Tazewell|GA,Marion,32.3804,-84.4408,10;IL,Tazewell,40.4845,-89.3326,0;TN,Claiborne,36.4543,-83.5694,11;TX,Hopkins,33.0568,-95.6200,0;VA,Mecklenburg,36.6046,-78.2086,x;VA,Tazewell,37.1148,-81.5196,12;VA,Tazewell,37.1158,-81.5228,z9
 Tazewell County|IL,,40.508,-89.513,c;VA,,37.125,-81.561,c
-Talladega College|AL,Talladega,33.4335,-86.1127,y8;AL,Talladega,33.4335,-86.1127,y8;AL,Talladega,33.4335,-86.1127,y8;AL,Talladega,33.4335,-86.1127,y8
-Taft College|CA,Kern,35.1493,-119.4598,y11;CA,Kern,35.1493,-119.4598,y11;CA,Kern,35.1493,-119.4598,y11;CA,Kern,35.1493,-119.4598,y11
-Tallahassee State College|FL,Leon,30.4439,-84.3390,y14;FL,Leon,30.4439,-84.3390,y14;FL,Leon,30.4439,-84.3390,y14;FL,Leon,30.4439,-84.3390,y14
-Talmudic College of Florida|FL,Miami-Dade,25.8120,-80.1363,y8;FL,Miami-Dade,25.8120,-80.1363,y8;FL,Miami-Dade,25.8120,-80.1363,y8;FL,Miami-Dade,25.8120,-80.1363,y8
-Talmudic University of Florida|FL,Miami-Dade,25.8120,-80.1363,y8,Talmudic College of Florida;FL,Miami-Dade,25.8120,-80.1363,y8,Talmudic College of Florida;FL,Miami-Dade,25.8120,-80.1363,y8,Talmudic College of Florida;FL,Miami-Dade,25.8120,-80.1363,y8,Talmudic College of Florida
-Taylor University|IN,Grant,40.4562,-85.4970,y11;IN,Grant,40.4562,-85.4970,y11;IN,Grant,40.4562,-85.4970,y11;IN,Grant,40.4562,-85.4970,y11
-Tabor College|KS,Marion,38.3486,-97.1998,y8;KS,Marion,38.3486,-97.1998,y8;KS,Marion,38.3486,-97.1998,y8;KS,Marion,38.3486,-97.1998,y8
-Talmudical Academy-New Jersey|NJ,Monmouth,40.2175,-74.2502,y8;NJ,Monmouth,40.2175,-74.2502,y8;NJ,Monmouth,40.2175,-74.2502,y8;NJ,Monmouth,40.2175,-74.2502,y8
-Talmudical Seminary Oholei Torah|NY,Kings,40.6701,-73.9458,y8;NY,Kings,40.6701,-73.9458,y8;NY,Kings,40.6701,-73.9458,y8;NY,Kings,40.6701,-73.9458,y8
-Talmudical Institute of Upstate New York|NY,Monroe,43.1471,-77.5749,y8;NY,Monroe,43.1471,-77.5749,y8;NY,Monroe,43.1471,-77.5749,y8;NY,Monroe,43.1471,-77.5749,y8
-Talmudical Yeshiva of Philadelphia|PA,Philadelphia,39.9892,-75.2480,y8;PA,Philadelphia,39.9892,-75.2480,y8;PA,Philadelphia,39.9892,-75.2480,y8;PA,Philadelphia,39.9892,-75.2480,y8
-Tarleton State University|TX,Erath,32.2178,-98.2190,y14;TX,Erath,32.2178,-98.2190,y14;TX,Erath,32.2178,-98.2190,y14;TX,Erath,32.2178,-98.2190,y14
-Tarleton|TX,Erath,32.2178,-98.2190,y14,Tarleton State University;TX,Erath,32.2178,-98.2190,y14,Tarleton State University;TX,Erath,32.2178,-98.2190,y14,Tarleton State University;TX,Erath,32.2178,-98.2190,y14,Tarleton State University
-Tarleton State|TX,Erath,32.2178,-98.2190,y14,Tarleton State University;TX,Erath,32.2178,-98.2190,y14,Tarleton State University;TX,Erath,32.2178,-98.2190,y14,Tarleton State University;TX,Erath,32.2178,-98.2190,y14,Tarleton State University
-Tarrant County College District|TX,Tarrant,32.7574,-97.3371,y15;TX,Tarrant,32.7574,-97.3371,y15;TX,Tarrant,32.7574,-97.3371,y15;TX,Tarrant,32.7574,-97.3371,y15
-Tarrant County College|TX,Tarrant,32.7574,-97.3371,y15,Tarrant County College District;TX,Tarrant,32.7574,-97.3371,y15,Tarrant County College District;TX,Tarrant,32.7574,-97.3371,y15,Tarrant County College District;TX,Tarrant,32.7574,-97.3371,y15,Tarrant County College District
-Tacoma Community College|WA,Pierce,47.2446,-122.5248,y13;WA,Pierce,47.2446,-122.5248,y13;WA,Pierce,47.2446,-122.5248,y13;WA,Pierce,47.2446,-122.5248,y13
-Talmudical Seminary of Bobov|NY,Kings,40.6345,-73.9954,y8;NY,Kings,40.6345,-73.9954,y8;NY,Kings,40.6345,-73.9954,y8;NY,Kings,40.6345,-73.9954,y8
-Tapoco Lodge|NC,Graham,35.4435,-83.9403,z9;NC,Graham,35.4435,-83.9403,z9;NC,Graham,35.4435,-83.9403,z9;NC,Graham,35.4435,-83.9403,z9
-Taylor Park|NC,Surry,36.5155,-80.6099,z9;NC,Surry,36.5155,-80.6099,z9;NC,Surry,36.5155,-80.6099,z9;NC,Surry,36.5155,-80.6099,z9
-Talmadge Park Estates|CA,San Diego,32.7616,-117.0940,z9;CA,San Diego,32.7616,-117.0940,z9;CA,San Diego,32.7616,-117.0940,z9
-Tampa Heights|FL,Hillsborough,27.9654,-82.4572,z9;FL,Hillsborough,27.9654,-82.4572,z9;FL,Hillsborough,27.9654,-82.4572,z9
-Tarpon Springs Greektown|FL,Pinellas,28.1513,-82.7601,z9;FL,Pinellas,28.1513,-82.7601,z9;FL,Pinellas,28.1513,-82.7601,z9
-Tangier Island|VA,Accomack,37.8294,-75.9910,z9;VA,Accomack,37.8294,-75.9910,z9;VA,Accomack,37.8294,-75.9910,z9
-Tauxemont|VA,Fairfax,38.7469,-77.0549,z9;VA,Fairfax,38.7469,-77.0549,z9;VA,Fairfax,38.7469,-77.0549,z9
-Tazewill|VA,Tazewell,37.1175,-81.5206,z9;VA,Tazewell,37.1175,-81.5206,z9;VA,Tazewell,37.1175,-81.5206,z9
+Talladega College|AL,Talladega,33.4335,-86.1127,y8
+Taft College|CA,Kern,35.1493,-119.4598,y11
+Tallahassee State College|FL,Leon,30.4439,-84.3390,y14
+Talmudic College of Florida|FL,Miami-Dade,25.8120,-80.1363,y8
+Talmudic University of Florida|FL,Miami-Dade,25.8120,-80.1363,y8,Talmudic College of Florida
+Taylor University|IN,Grant,40.4562,-85.4970,y11
+Tabor College|KS,Marion,38.3486,-97.1998,y8
+Talmudical Academy-New Jersey|NJ,Monmouth,40.2175,-74.2502,y8
+Talmudical Seminary Oholei Torah|NY,Kings,40.6701,-73.9458,y8
+Talmudical Institute of Upstate New York|NY,Monroe,43.1471,-77.5749,y8
+Talmudical Yeshiva of Philadelphia|PA,Philadelphia,39.9892,-75.2480,y8
+Tarleton State University|TX,Erath,32.2178,-98.2190,y14
+Tarleton|TX,Erath,32.2178,-98.2190,y14,Tarleton State University
+Tarleton State|TX,Erath,32.2178,-98.2190,y14,Tarleton State University
+Tarrant County College District|TX,Tarrant,32.7574,-97.3371,y15
+Tarrant County College|TX,Tarrant,32.7574,-97.3371,y15,Tarrant County College District
+Tacoma Community College|WA,Pierce,47.2446,-122.5248,y13
+Talmudical Seminary of Bobov|NY,Kings,40.6345,-73.9954,y8
+Tapoco Lodge|NC,Graham,35.4435,-83.9403,z9
+Taylor Park|NC,Surry,36.5155,-80.6099,z9
+Talmadge Park Estates|CA,San Diego,32.7616,-117.0940,z9
+Tampa Heights|FL,Hillsborough,27.9654,-82.4572,z9
+Tarpon Springs Greektown|FL,Pinellas,28.1513,-82.7601,z9
+Tangier Island|VA,Accomack,37.8294,-75.9910,z9
+Tauxemont|VA,Fairfax,38.7469,-77.0549,z9
+Tazewill|VA,Tazewell,37.1175,-81.5206,z9

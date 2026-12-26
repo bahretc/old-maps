@@ -144,7 +144,7 @@ Queen Tree Landing|MD,St. Mary's,38.4221,-76.6236,0
 Queen Valley|AZ,Pinal,33.2987,-111.2896,13
 Queen Village|PA,Philadelphia,39.9343,-75.1485,0
 Queendale|KY,Clay,37.0112,-83.5310,0
-Queens|KY,Lewis,38.6337,-83.4388,0;NY,Queens,40.7498,-73.7976,0;WV,Upshur,38.8570,-80.1367,0;NY,Queens,40.7364,-73.8201,y14,CUNY Queens College;NC,Mecklenburg,35.1891,-80.8335,y11,Queens University of Charlotte;NY,Queens,40.7364,-73.8201,y14,CUNY Queens College;NC,Mecklenburg,35.1891,-80.8335,y11,Queens University of Charlotte;NY,Queens,40.7364,-73.8201,y14,CUNY Queens College;NC,Mecklenburg,35.1891,-80.8335,y11,Queens University of Charlotte;NY,Queens,40.7364,-73.8201,y14,CUNY Queens College;NC,Mecklenburg,35.1891,-80.8335,y11,Queens University of Charlotte
+Queens|KY,Lewis,38.6337,-83.4388,0;NY,Queens,40.7498,-73.7976,0;WV,Upshur,38.8570,-80.1367,0;NY,Queens,40.7364,-73.8201,y14,CUNY Queens College;NC,Mecklenburg,35.1891,-80.8335,y11,Queens University of Charlotte
 Queens Acres|NC,Caldwell,35.9326,-81.5101,0
 Queens Chapel Manor|MD,Prince George's,38.9587,-76.9611,0
 Queens County|NY,,40.655,-73.841,c
@@ -233,7 +233,7 @@ Quince Orchard Knolls|MD,Montgomery,39.1057,-77.2503,0
 Quince Orchard Manor|MD,Montgomery,39.1287,-77.2525,0
 Quince Orchard Valley|MD,Montgomery,39.1348,-77.2544,0
 Quince View Meadows|MD,Calvert,38.7015,-76.5955,0
-Quincy|CA,Plumas,39.9368,-120.9472,11;FL,Gadsden,30.5871,-84.5832,13;IA,Adams,41.0403,-94.7903,0;IL,Adams,39.9356,-91.4099,15;IN,Owen,39.4537,-86.7125,0;KS,Greenwood,37.8820,-95.9928,0;KY,Lewis,38.6240,-83.1307,0;MA,Norfolk,42.2529,-71.0023,17;MI,Branch,41.9442,-84.8839,11;MO,Hickory,38.0084,-93.4724,0;MS,Monroe,33.9098,-88.3670,0;NH,Grafton,43.7876,-71.7745,0;OH,Logan,40.2992,-83.9688,9;OR,Columbia,46.1437,-123.1601,0;PA,Franklin,39.8034,-77.5744,0;TN,Crockett,35.8340,-89.0812,0;WA,Grant,47.2343,-119.8526,13;WI,Adams,43.8764,-89.9562,x;FL,Gadsden,30.5924,-84.5756,z9;FL,Gadsden,30.5924,-84.5756,z9;FL,Gadsden,30.5924,-84.5756,z9
+Quincy|CA,Plumas,39.9368,-120.9472,11;FL,Gadsden,30.5871,-84.5832,13;IA,Adams,41.0403,-94.7903,0;IL,Adams,39.9356,-91.4099,15;IN,Owen,39.4537,-86.7125,0;KS,Greenwood,37.8820,-95.9928,0;KY,Lewis,38.6240,-83.1307,0;MA,Norfolk,42.2529,-71.0023,17;MI,Branch,41.9442,-84.8839,11;MO,Hickory,38.0084,-93.4724,0;MS,Monroe,33.9098,-88.3670,0;NH,Grafton,43.7876,-71.7745,0;OH,Logan,40.2992,-83.9688,9;OR,Columbia,46.1437,-123.1601,0;PA,Franklin,39.8034,-77.5744,0;TN,Crockett,35.8340,-89.0812,0;WA,Grant,47.2343,-119.8526,13;WI,Adams,43.8764,-89.9562,x;FL,Gadsden,30.5924,-84.5756,z9
 Quincy Center|MA,Norfolk,42.2459,-71.0078,0
 Quincy Hollow|PA,Bucks,40.1537,-74.8621,0
 Quincy Junction|CA,Plumas,39.9632,-120.8983,0;IL,Pike,39.4512,-91.0251,0
@@ -260,7 +260,7 @@ Quinneville|NY,Broome,42.2492,-75.7738,0
 Quinney|WI,Calumet,44.0144,-88.3073,0
 Quinnimont|WV,Fayette,37.8546,-81.0445,0
 Quinnipiac|CT,South Central Connecticut,41.4334,-72.8340,0
-Quinnipiac University|CT,South Central Connecticut,41.4201,-72.8936,8;CT,South Central Connecticut,41.4189,-72.8941,y13;CT,South Central Connecticut,41.4189,-72.8941,y13;CT,South Central Connecticut,41.4189,-72.8941,y13;CT,South Central Connecticut,41.4189,-72.8941,y13
+Quinnipiac University|CT,South Central Connecticut,41.4201,-72.8936,8;CT,South Central Connecticut,41.4189,-72.8941,y13
 Quinns|MT,Sanders,47.3247,-114.8018,0
 Quinns Corner|PA,Pike,41.3165,-74.8460,0
 Quinns Crossroad|SC,Sumter,33.9893,-80.3451,0
@@ -301,16 +301,16 @@ Quivero|AZ,Coconino,35.5325,-112.1907,0
 Qulin|MO,Butler,36.5959,-90.2473,9
 Quoddy|ME,Washington,44.9295,-67.0303,0
 Quofaloma|MS,Holmes,33.1048,-90.3462,0
-Quogue|NY,Suffolk,40.8232,-72.6095,11;NY,Suffolk,40.8176,-72.6035,z9;NY,Suffolk,40.8176,-72.6035,z9;NY,Suffolk,40.8176,-72.6035,z9
+Quogue|NY,Suffolk,40.8232,-72.6095,11;NY,Suffolk,40.8176,-72.6035,z9
 Quonochontaug|RI,Washington,41.3357,-71.7084,10
 Quonochontaug Beach|RI,Washington,41.3323,-71.7245,x
 Quote|MO,Carroll,39.5392,-93.6833,0
-Quincy University|IL,Adams,39.9389,-91.3860,y11;IL,Adams,39.9389,-91.3860,y11;IL,Adams,39.9389,-91.3860,y11;IL,Adams,39.9389,-91.3860,y11
-Quincy College|MA,Norfolk,42.2524,-71.0035,y11;MA,Norfolk,42.2524,-71.0035,y11;MA,Norfolk,42.2524,-71.0035,y11;MA,Norfolk,42.2524,-71.0035,y11
-Quinsigamond Community College|MA,Worcester,42.3138,-71.7950,y13;MA,Worcester,42.3138,-71.7950,y13;MA,Worcester,42.3138,-71.7950,y13;MA,Worcester,42.3138,-71.7950,y13
-Queens College|NY,Queens,40.7364,-73.8201,y14,CUNY Queens College;NY,Queens,40.7364,-73.8201,y14,CUNY Queens College;NY,Queens,40.7364,-73.8201,y14,CUNY Queens College;NY,Queens,40.7364,-73.8201,y14,CUNY Queens College
-Queensborough CC|NY,Queens,40.7555,-73.7567,y14,CUNY Queensborough Community College;NY,Queens,40.7555,-73.7567,y14,CUNY Queensborough Community College;NY,Queens,40.7555,-73.7567,y14,CUNY Queensborough Community College;NY,Queens,40.7555,-73.7567,y14,CUNY Queensborough Community College
-Queensborough Community College|NY,Queens,40.7555,-73.7567,y14,CUNY Queensborough Community College;NY,Queens,40.7555,-73.7567,y14,CUNY Queensborough Community College;NY,Queens,40.7555,-73.7567,y14,CUNY Queensborough Community College;NY,Queens,40.7555,-73.7567,y14,CUNY Queensborough Community College
-Queens University of Charlotte|NC,Mecklenburg,35.1891,-80.8335,y11;NC,Mecklenburg,35.1891,-80.8335,y11;NC,Mecklenburg,35.1891,-80.8335,y11;NC,Mecklenburg,35.1891,-80.8335,y11
-Quad C|TX,Collin,33.1624,-96.6389,y15,Collin County Community College District;TX,Collin,33.1624,-96.6389,y15,Collin County Community College District;TX,Collin,33.1624,-96.6389,y15,Collin County Community College District;TX,Collin,33.1624,-96.6389,y15,Collin County Community College District
-Quantico Marine Corps Base|VA,Prince William,38.5190,-77.3050,z9;VA,Prince William,38.5190,-77.3050,z9;VA,Prince William,38.5190,-77.3050,z9
+Quincy University|IL,Adams,39.9389,-91.3860,y11
+Quincy College|MA,Norfolk,42.2524,-71.0035,y11
+Quinsigamond Community College|MA,Worcester,42.3138,-71.7950,y13
+Queens College|NY,Queens,40.7364,-73.8201,y14,CUNY Queens College
+Queensborough CC|NY,Queens,40.7555,-73.7567,y14,CUNY Queensborough Community College
+Queensborough Community College|NY,Queens,40.7555,-73.7567,y14,CUNY Queensborough Community College
+Queens University of Charlotte|NC,Mecklenburg,35.1891,-80.8335,y11
+Quad C|TX,Collin,33.1624,-96.6389,y15,Collin County Community College District
+Quantico Marine Corps Base|VA,Prince William,38.5190,-77.3050,z9

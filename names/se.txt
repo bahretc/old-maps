@@ -27,11 +27,11 @@ Sea Trail Plantation|NC,Brunswick,33.9002,-78.4995,0
 Sea View|MA,Plymouth,42.1395,-70.7134,0
 SeaTac|WA,King,47.4537,-122.3218,15
 Seabeck|WA,Kitsap,47.6395,-122.8285,11
-Seaboard|AL,Washington,31.3213,-88.1886,0;NC,Northampton,36.4902,-77.4414,9;VA,Tazewell,37.1404,-81.7823,0;NC,Northampton,36.4877,-77.4416,z9;NC,Northampton,36.4877,-77.4416,z9;NC,Northampton,36.4877,-77.4416,z9;NC,Northampton,36.4877,-77.4416,z9
+Seaboard|AL,Washington,31.3213,-88.1886,0;NC,Northampton,36.4902,-77.4414,9;VA,Tazewell,37.1404,-81.7823,0;NC,Northampton,36.4877,-77.4416,z9
 Seabold|WA,Kitsap,47.7007,-122.5574,0
 Seaborne Estates|MD,Anne Arundel,39.1154,-76.5233,0
 Seabreak|DE,Sussex,38.5537,-75.0580,0
-Seabreeze|DE,Sussex,38.6959,-75.0816,0;FL,Hillsborough,27.9269,-82.4862,0;FL,Volusia,29.2328,-81.0137,0;MD,Dorchester,38.5662,-76.2638,0;SC,Horry,33.5860,-79.0161,0;FL,Volusia,29.2352,-81.0141,z9;FL,Volusia,29.2352,-81.0141,z9;FL,Volusia,29.2352,-81.0141,z9
+Seabreeze|DE,Sussex,38.6959,-75.0816,0;FL,Hillsborough,27.9269,-82.4862,0;FL,Volusia,29.2328,-81.0137,0;MD,Dorchester,38.5662,-76.2638,0;SC,Horry,33.5860,-79.0161,0;FL,Volusia,29.2352,-81.0141,z9
 Seabright|CA,Santa Cruz,36.9661,-122.0077,0;MD,Worcester,38.3782,-75.1363,0
 Seabron|FL,Hillsborough,28.0078,-82.4481,0
 Seabrook|GA,Liberty,31.7436,-81.3287,0;LA,Orleans,30.0285,-90.0262,0;LA,Orleans,30.0319,-90.0134,0;MA,Barnstable,41.5829,-70.4995,8;MD,Prince George's,38.9679,-76.8450,11;NH,Rockingham,42.8948,-70.8712,0;NJ,Cumberland,39.5018,-75.2191,0;SC,Beaufort,32.5280,-80.7665,12;SC,Colleton,32.5263,-80.4073,0;TX,Harris,29.5641,-95.0255,14
@@ -125,7 +125,7 @@ Seaside Villas|DE,Sussex,38.4804,-75.0513,0
 Seasons Trace|VA,James City,37.3175,-76.7611,0
 Seasons of East Meadow|NY,Nassau,40.7142,-73.5764,0
 Seat Pleasant|MD,Prince George's,38.8962,-76.9066,12
-Seatack|VA,Virginia Beach (city),36.8415,-75.9963,0;VA,Virginia Beach (city),36.8470,-75.9956,z9;VA,Virginia Beach (city),36.8470,-75.9956,z9;VA,Virginia Beach (city),36.8470,-75.9956,z9
+Seatack|VA,Virginia Beach (city),36.8415,-75.9963,0;VA,Virginia Beach (city),36.8470,-75.9956,z9
 Seaton|AR,Lonoke,34.6015,-91.8112,0;IL,Mercer,41.1023,-90.8015,8;MO,Phelps,37.8078,-91.6024,0;SC,Berkeley,33.1177,-80.0095,0;TN,Blount,35.7320,-83.8707,0;TX,Bell,31.0577,-97.2161,0
 Seaton Spring|TN,Sevier,35.8115,-83.4957,0
 Seatons Grove|WA,Okanogan,48.0238,-118.9511,0
@@ -170,7 +170,7 @@ Seborn|GA,Fulton,33.8887,-84.3980,0
 Sebowisha|TN,Smith,36.1381,-85.8689,0
 Seboyeta|NM,Cibola,35.2012,-107.3892,11
 Sebree|ID,Elmore,43.1857,-115.7906,0;KY,Webster,37.6070,-87.5286,11;MO,Howard,39.1270,-92.5310,0
-Sebrell|VA,Southampton,36.7838,-77.1275,0;VA,Southampton,36.7837,-77.1296,z9;VA,Southampton,36.7837,-77.1296,z9;VA,Southampton,36.7837,-77.1296,z9
+Sebrell|VA,Southampton,36.7838,-77.1275,0;VA,Southampton,36.7837,-77.1296,z9
 Sebring|FL,Highlands,27.4956,-81.4409,14;MD,Howard,39.2012,-76.8664,0;OH,Mahoning,40.9228,-81.0190,12;PA,Tioga,41.5951,-77.1100,0
 Sebring Shores|FL,Highlands,27.5320,-81.4748,0
 Secane|PA,Delaware,39.9140,-75.3021,0
@@ -646,8 +646,8 @@ Seville Colony|MT,Glacier,48.6961,-112.5815,8
 Seville Park Number 1 Colonia|TX,Hidalgo,26.2692,-98.1533,0
 Sewal|IA,Wayne,40.6442,-93.2588,0
 Sewall's Point|FL,Martin,27.1995,-80.2023,11
-Sewanee|TN,Franklin,35.2031,-85.9211,11;TN,Franklin,35.2047,-85.9202,y11,University of the South;TN,Franklin,35.2047,-85.9202,y11,University of the South;TN,Franklin,35.2047,-85.9202,y11,University of the South;TN,Franklin,35.2047,-85.9202,y11,University of the South
-Seward|IL,Winnebago,42.2389,-89.3579,0;KS,Stafford,38.1778,-98.7948,5;MD,Dorchester,38.4471,-76.0808,0;NC,Forsyth,36.1865,-80.3692,0;NE,Seward,40.9070,-97.0989,13;NY,Schoharie,42.7209,-74.6088,0;OH,Fulton,41.6998,-84.0363,0;OK,Logan,35.7981,-97.4884,6;PA,Westmoreland,40.4142,-79.0200,9;NE,Seward,40.9149,-97.0891,y11,Concordia University-Nebraska;NE,Seward,40.9149,-97.0891,y11,Concordia University-Nebraska;NE,Seward,40.9149,-97.0891,y11,Concordia University-Nebraska;NE,Seward,40.9149,-97.0891,y11,Concordia University-Nebraska
+Sewanee|TN,Franklin,35.2031,-85.9211,11;TN,Franklin,35.2047,-85.9202,y11,University of the South
+Seward|IL,Winnebago,42.2389,-89.3579,0;KS,Stafford,38.1778,-98.7948,5;MD,Dorchester,38.4471,-76.0808,0;NC,Forsyth,36.1865,-80.3692,0;NE,Seward,40.9070,-97.0989,13;NY,Schoharie,42.7209,-74.6088,0;OH,Fulton,41.6998,-84.0363,0;OK,Logan,35.7981,-97.4884,6;PA,Westmoreland,40.4142,-79.0200,9;NE,Seward,40.9149,-97.0891,y11,Concordia University-Nebraska
 Seward County|KS,,37.193,-100.851,c;NE,,40.872,-97.140,c
 Seward Junction|TX,Williamson,30.6538,-97.8756,0
 Seward Park|WA,King,47.5508,-122.2608,0
@@ -686,41 +686,41 @@ Seymourville|LA,Iberville,30.2774,-91.2237,0;WV,Grant,39.0571,-79.1089,0
 Seyoc|PA,Perry,40.2987,-77.6494,0
 Seyppel|AR,Crittenden,34.8998,-90.2970,0
 Señorito|NM,Sandoval,35.9781,-106.9148,0
-Selma University|AL,Dallas,32.4204,-87.0324,y8;AL,Dallas,32.4204,-87.0324,y8;AL,Dallas,32.4204,-87.0324,y8;AL,Dallas,32.4204,-87.0324,y8
-SEARK College|AR,Jefferson,34.2103,-92.0259,y8,Southeast Arkansas College;AR,Jefferson,34.2103,-92.0259,y8,Southeast Arkansas College;AR,Jefferson,34.2103,-92.0259,y8,Southeast Arkansas College;AR,Jefferson,34.2103,-92.0259,y8,Southeast Arkansas College
-Seminoles|FL,Leon,30.4431,-84.2951,y15,Florida State University;FL,Leon,30.4431,-84.2951,y15,Florida State University;FL,Leon,30.4431,-84.2951,y15,Florida State University;FL,Leon,30.4431,-84.2951,y15,Florida State University
-Seminole State College of Florida|FL,Seminole,28.7455,-81.3080,y14;FL,Seminole,28.7455,-81.3080,y14;FL,Seminole,28.7455,-81.3080,y14;FL,Seminole,28.7455,-81.3080,y14
-Seminole State|FL,Seminole,28.7455,-81.3080,y14,Seminole State College of Florida;FL,Seminole,28.7455,-81.3080,y14,Seminole State College of Florida;FL,Seminole,28.7455,-81.3080,y14,Seminole State College of Florida;FL,Seminole,28.7455,-81.3080,y14,Seminole State College of Florida
-SEU|FL,Polk,28.0297,-81.9184,y14,Southeastern University;NJ,Morris,40.7818,-74.4382,y8,Saint Elizabeth University;FL,Polk,28.0297,-81.9184,y14,Southeastern University;NJ,Morris,40.7818,-74.4382,y8,Saint Elizabeth University;FL,Polk,28.0297,-81.9184,y14,Southeastern University;NJ,Morris,40.7818,-74.4382,y8,Saint Elizabeth University;FL,Polk,28.0297,-81.9184,y14,Southeastern University;NJ,Morris,40.7818,-74.4382,y8,Saint Elizabeth University
-Seward County Community College|KS,Seward,37.0598,-100.9177,y11;KS,Seward,37.0598,-100.9177,y11;KS,Seward,37.0598,-100.9177,y11;KS,Seward,37.0598,-100.9177,y11
-Seton Hall University|NJ,Essex,40.7423,-74.2460,y13;NJ,Essex,40.7423,-74.2460,y13;NJ,Essex,40.7423,-74.2460,y13;NJ,Essex,40.7423,-74.2460,y13
-SENMC|NM,Eddy,32.4420,-104.2655,y11,Southeast New Mexico College;NM,Eddy,32.4420,-104.2655,y11,Southeast New Mexico College;NM,Eddy,32.4420,-104.2655,y11,Southeast New Mexico College;NM,Eddy,32.4420,-104.2655,y11,Southeast New Mexico College
-SEBTS|NC,Wake,35.9819,-78.5138,y11,Southeastern Baptist Theological Seminary;NC,Wake,35.9819,-78.5138,y11,Southeastern Baptist Theological Seminary;NC,Wake,35.9819,-78.5138,y11,Southeastern Baptist Theological Seminary;NC,Wake,35.9819,-78.5138,y11,Southeastern Baptist Theological Seminary
-Seminole State College|OK,Seminole,35.2495,-96.7049,y11;OK,Seminole,35.2495,-96.7049,y11;OK,Seminole,35.2495,-96.7049,y11;OK,Seminole,35.2495,-96.7049,y11
-Seton Hill University|PA,Westmoreland,40.3094,-79.5574,y11;PA,Westmoreland,40.3094,-79.5574,y11;PA,Westmoreland,40.3094,-79.5574,y11;PA,Westmoreland,40.3094,-79.5574,y11
-Sesquehanna|PA,Snyder,40.7975,-76.8753,y11,Susquehanna University;PA,Snyder,40.7975,-76.8753,y11,Susquehanna University;PA,Snyder,40.7975,-76.8753,y11,Susquehanna University;PA,Snyder,40.7975,-76.8753,y11,Susquehanna University
-Sentara College of Health Sciences|VA,Chesapeake (city),36.7770,-76.2433,y8;VA,Chesapeake (city),36.7770,-76.2433,y8;VA,Chesapeake (city),36.7770,-76.2433,y8;VA,Chesapeake (city),36.7770,-76.2433,y8
-Sentara College|VA,Chesapeake (city),36.7770,-76.2433,y8,Sentara College of Health Sciences;VA,Chesapeake (city),36.7770,-76.2433,y8,Sentara College of Health Sciences;VA,Chesapeake (city),36.7770,-76.2433,y8,Sentara College of Health Sciences;VA,Chesapeake (city),36.7770,-76.2433,y8,Sentara College of Health Sciences
-Seattle South|WA,King,47.5475,-122.3527,y13,South Seattle College;WA,King,47.5475,-122.3527,y13,South Seattle College;WA,King,47.5475,-122.3527,y13,South Seattle College;WA,King,47.5475,-122.3527,y13,South Seattle College
-Sea South|WA,King,47.5475,-122.3527,y13,South Seattle College;WA,King,47.5475,-122.3527,y13,South Seattle College;WA,King,47.5475,-122.3527,y13,South Seattle College;WA,King,47.5475,-122.3527,y13,South Seattle College
-Seattle Central College|WA,King,47.6167,-122.3212,y13;WA,King,47.6167,-122.3212,y13;WA,King,47.6167,-122.3212,y13;WA,King,47.6167,-122.3212,y13
-Sea Central|WA,King,47.6167,-122.3212,y13,Seattle Central College;WA,King,47.6167,-122.3212,y13,Seattle Central College;WA,King,47.6167,-122.3212,y13,Seattle Central College;WA,King,47.6167,-122.3212,y13,Seattle Central College
-Seattle CC|WA,King,47.6167,-122.3212,y13,Seattle Central College;WA,King,47.6167,-122.3212,y13,Seattle Central College;WA,King,47.6167,-122.3212,y13,Seattle Central College;WA,King,47.6167,-122.3212,y13,Seattle Central College
-Seattle Central CC|WA,King,47.6167,-122.3212,y13,Seattle Central College;WA,King,47.6167,-122.3212,y13,Seattle Central College;WA,King,47.6167,-122.3212,y13,Seattle Central College;WA,King,47.6167,-122.3212,y13,Seattle Central College
-Seattle Pacific University|WA,King,47.6502,-122.3617,y11;WA,King,47.6502,-122.3617,y11;WA,King,47.6502,-122.3617,y11;WA,King,47.6502,-122.3617,y11
-Seattle University|WA,King,47.6089,-122.3189,y13;WA,King,47.6089,-122.3189,y13;WA,King,47.6089,-122.3189,y13;WA,King,47.6089,-122.3189,y13
-Seattle U|WA,King,47.6089,-122.3189,y13,Seattle University;WA,King,47.6089,-122.3189,y13,Seattle University;WA,King,47.6089,-122.3189,y13,Seattle University;WA,King,47.6089,-122.3189,y13,Seattle University
-Seminar L'moros Bais Yaakov|NY,Kings,40.6349,-73.9854,y8;NY,Kings,40.6349,-73.9854,y8;NY,Kings,40.6349,-73.9854,y8;NY,Kings,40.6349,-73.9854,y8
-Seattle Institute of East Asian Medicine|WA,King,47.5449,-122.3254,y8;WA,King,47.5449,-122.3254,y8;WA,King,47.5449,-122.3254,y8;WA,King,47.5449,-122.3254,y8
-Seattle School of Theology & Psychology|WA,King,47.6134,-122.3509,y8;WA,King,47.6134,-122.3509,y8;WA,King,47.6134,-122.3509,y8;WA,King,47.6134,-122.3509,y8
-Seabury-Western Theological Seminary|IL,Cook,41.7857,-87.5912,y8,Bexley Hall Seabury Western Theological Seminary Federation Inc.;IL,Cook,41.7857,-87.5912,y8,Bexley Hall Seabury Western Theological Seminary Federation Inc.;IL,Cook,41.7857,-87.5912,y8,Bexley Hall Seabury Western Theological Seminary Federation Inc.;IL,Cook,41.7857,-87.5912,y8,Bexley Hall Seabury Western Theological Seminary Federation Inc.
-Seminary Bnos Chaim|NJ,Ocean,40.0856,-74.2010,y8;NJ,Ocean,40.0856,-74.2010,y8;NJ,Ocean,40.0856,-74.2010,y8;NJ,Ocean,40.0856,-74.2010,y8
-Seventh Avenue Depot|NC,Henderson,35.3212,-82.4574,z9;NC,Henderson,35.3212,-82.4574,z9;NC,Henderson,35.3212,-82.4574,z9;NC,Henderson,35.3212,-82.4574,z9
-Sebring Downtown|FL,Highlands,27.4957,-81.4411,z9;FL,Highlands,27.4957,-81.4411,z9;FL,Highlands,27.4957,-81.4411,z9
-Seabord|NC,Northampton,36.4877,-77.4424,z9;NC,Northampton,36.4877,-77.4424,z9;NC,Northampton,36.4877,-77.4424,z9
-Second and Ostrander|NY,Suffolk,40.9199,-72.6612,z9;NY,Suffolk,40.9199,-72.6612,z9;NY,Suffolk,40.9199,-72.6612,z9
-Seneca Avenue East|NY,Queens,40.6999,-73.9014,z9;NY,Queens,40.6999,-73.9014,z9;NY,Queens,40.6999,-73.9014,z9
-Seneca Falls Village|NY,Seneca,42.9093,-76.7994,z9;NY,Seneca,42.9093,-76.7994,z9;NY,Seneca,42.9093,-76.7994,z9
-Seneca River Crossing Canals|NY,Cayuga,43.0099,-76.7112,z9;NY,Cayuga,43.0099,-76.7112,z9;NY,Cayuga,43.0099,-76.7112,z9
-Seneca-Onderdonk-Woodward|NY,Queens,40.7026,-73.9042,z9;NY,Queens,40.7026,-73.9042,z9;NY,Queens,40.7026,-73.9042,z9
-Seashore State Park|VA,Virginia Beach (city),36.9083,-76.0212,z9;VA,Virginia Beach (city),36.9083,-76.0212,z9;VA,Virginia Beach (city),36.9083,-76.0212,z9
+Selma University|AL,Dallas,32.4204,-87.0324,y8
+SEARK College|AR,Jefferson,34.2103,-92.0259,y8,Southeast Arkansas College
+Seminoles|FL,Leon,30.4431,-84.2951,y15,Florida State University
+Seminole State College of Florida|FL,Seminole,28.7455,-81.3080,y14
+Seminole State|FL,Seminole,28.7455,-81.3080,y14,Seminole State College of Florida
+SEU|FL,Polk,28.0297,-81.9184,y14,Southeastern University;NJ,Morris,40.7818,-74.4382,y8,Saint Elizabeth University
+Seward County Community College|KS,Seward,37.0598,-100.9177,y11
+Seton Hall University|NJ,Essex,40.7423,-74.2460,y13
+SENMC|NM,Eddy,32.4420,-104.2655,y11,Southeast New Mexico College
+SEBTS|NC,Wake,35.9819,-78.5138,y11,Southeastern Baptist Theological Seminary
+Seminole State College|OK,Seminole,35.2495,-96.7049,y11
+Seton Hill University|PA,Westmoreland,40.3094,-79.5574,y11
+Sesquehanna|PA,Snyder,40.7975,-76.8753,y11,Susquehanna University
+Sentara College of Health Sciences|VA,Chesapeake (city),36.7770,-76.2433,y8
+Sentara College|VA,Chesapeake (city),36.7770,-76.2433,y8,Sentara College of Health Sciences
+Seattle South|WA,King,47.5475,-122.3527,y13,South Seattle College
+Sea South|WA,King,47.5475,-122.3527,y13,South Seattle College
+Seattle Central College|WA,King,47.6167,-122.3212,y13
+Sea Central|WA,King,47.6167,-122.3212,y13,Seattle Central College
+Seattle CC|WA,King,47.6167,-122.3212,y13,Seattle Central College
+Seattle Central CC|WA,King,47.6167,-122.3212,y13,Seattle Central College
+Seattle Pacific University|WA,King,47.6502,-122.3617,y11
+Seattle University|WA,King,47.6089,-122.3189,y13
+Seattle U|WA,King,47.6089,-122.3189,y13,Seattle University
+Seminar L'moros Bais Yaakov|NY,Kings,40.6349,-73.9854,y8
+Seattle Institute of East Asian Medicine|WA,King,47.5449,-122.3254,y8
+Seattle School of Theology & Psychology|WA,King,47.6134,-122.3509,y8
+Seabury-Western Theological Seminary|IL,Cook,41.7857,-87.5912,y8,Bexley Hall Seabury Western Theological Seminary Federation Inc.
+Seminary Bnos Chaim|NJ,Ocean,40.0856,-74.2010,y8
+Seventh Avenue Depot|NC,Henderson,35.3212,-82.4574,z9
+Sebring Downtown|FL,Highlands,27.4957,-81.4411,z9
+Seabord|NC,Northampton,36.4877,-77.4424,z9
+Second and Ostrander|NY,Suffolk,40.9199,-72.6612,z9
+Seneca Avenue East|NY,Queens,40.6999,-73.9014,z9
+Seneca Falls Village|NY,Seneca,42.9093,-76.7994,z9
+Seneca River Crossing Canals|NY,Cayuga,43.0099,-76.7112,z9
+Seneca-Onderdonk-Woodward|NY,Queens,40.7026,-73.9042,z9
+Seashore State Park|VA,Virginia Beach (city),36.9083,-76.0212,z9

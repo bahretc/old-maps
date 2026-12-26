@@ -1,3 +1,3 @@
-NTC|MN,Beltrami,47.4527,-94.8540,y8,Northwest Technical College;WI,Marathon,44.9865,-89.6464,y13,Northcentral Technical College;MN,Beltrami,47.4527,-94.8540,y8,Northwest Technical College;WI,Marathon,44.9865,-89.6464,y13,Northcentral Technical College;MN,Beltrami,47.4527,-94.8540,y8,Northwest Technical College;WI,Marathon,44.9865,-89.6464,y13,Northcentral Technical College;MN,Beltrami,47.4527,-94.8540,y8,Northwest Technical College;WI,Marathon,44.9865,-89.6464,y13,Northcentral Technical College
-NTC-Bemidji|MN,Beltrami,47.4527,-94.8540,y8,Northwest Technical College;MN,Beltrami,47.4527,-94.8540,y8,Northwest Technical College;MN,Beltrami,47.4527,-94.8540,y8,Northwest Technical College;MN,Beltrami,47.4527,-94.8540,y8,Northwest Technical College
-NTCC|TX,Titus,33.1049,-94.8819,y11,Northeast Texas Community College;TX,Titus,33.1049,-94.8819,y11,Northeast Texas Community College;TX,Titus,33.1049,-94.8819,y11,Northeast Texas Community College;TX,Titus,33.1049,-94.8819,y11,Northeast Texas Community College
+NTC|MN,Beltrami,47.4527,-94.8540,y8,Northwest Technical College;WI,Marathon,44.9865,-89.6464,y13,Northcentral Technical College
+NTC-Bemidji|MN,Beltrami,47.4527,-94.8540,y8,Northwest Technical College
+NTCC|TX,Titus,33.1049,-94.8819,y11,Northeast Texas Community College

@@ -25,9 +25,9 @@ Iowa Hill|CA,Placer,39.1085,-120.8594,0
 Iowa Junction|IA,Washington,41.4925,-91.5352,x;IL,Henderson,40.6873,-91.0601,0
 Iowa Park|TX,Wichita,33.9515,-98.6687,13
 Iowa Point|KS,Doniphan,39.9283,-95.2386,0
-Iowa Valley Community College District|IA,Hardin,42.5275,-93.2659,y8,Ellsworth Community College;IA,Marshall,42.0007,-92.9094,y11,Marshalltown Community College;IA,Hardin,42.5275,-93.2659,y8,Ellsworth Community College;IA,Marshall,42.0007,-92.9094,y11,Marshalltown Community College;IA,Hardin,42.5275,-93.2659,y8,Ellsworth Community College;IA,Marshall,42.0007,-92.9094,y11,Marshalltown Community College;IA,Hardin,42.5275,-93.2659,y8,Ellsworth Community College;IA,Marshall,42.0007,-92.9094,y11,Marshalltown Community College
-Iowa Central Community College|IA,Webster,42.4901,-94.2030,y11;IA,Webster,42.4901,-94.2030,y11;IA,Webster,42.4901,-94.2030,y11;IA,Webster,42.4901,-94.2030,y11
-Iowa Lakes Community College|IA,Emmet,43.4014,-94.8357,y11;IA,Emmet,43.4014,-94.8357,y11;IA,Emmet,43.4014,-94.8357,y11;IA,Emmet,43.4014,-94.8357,y11
-Iowa State University|IA,Story,42.0262,-93.6485,y15;IA,Story,42.0262,-93.6485,y15;IA,Story,42.0262,-93.6485,y15;IA,Story,42.0262,-93.6485,y15
-Iowa Western Community College|IA,Pottawattamie,41.2722,-95.7980,y13;IA,Pottawattamie,41.2722,-95.7980,y13;IA,Pottawattamie,41.2722,-95.7980,y13;IA,Pottawattamie,41.2722,-95.7980,y13
-Iona University|NY,Westchester,40.9257,-73.7880,y11;NY,Westchester,40.9257,-73.7880,y11;NY,Westchester,40.9257,-73.7880,y11;NY,Westchester,40.9257,-73.7880,y11
+Iowa Valley Community College District|IA,Hardin,42.5275,-93.2659,y8,Ellsworth Community College;IA,Marshall,42.0007,-92.9094,y11,Marshalltown Community College
+Iowa Central Community College|IA,Webster,42.4901,-94.2030,y11
+Iowa Lakes Community College|IA,Emmet,43.4014,-94.8357,y11
+Iowa State University|IA,Story,42.0262,-93.6485,y15
+Iowa Western Community College|IA,Pottawattamie,41.2722,-95.7980,y13
+Iona University|NY,Westchester,40.9257,-73.7880,y11

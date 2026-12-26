@@ -4,7 +4,7 @@ Toad Suck|AR,Perry,35.0756,-92.5599,0
 Toadlena|NM,San Juan,36.2370,-108.8926,0
 Toadtown|CA,Butte,39.8879,-121.5905,0
 Toadvine|AL,Jefferson,33.4996,-87.1556,0
-Toano|NV,Elko,41.1316,-114.4231,x;VA,James City,37.3799,-76.8041,0;VA,James City,37.3805,-76.8038,z9;VA,James City,37.3805,-76.8038,z9;VA,James City,37.3805,-76.8038,z9
+Toano|NV,Elko,41.1316,-114.4231,x;VA,James City,37.3799,-76.8041,0;VA,James City,37.3805,-76.8038,z9
 Toano Trace|VA,James City,37.3733,-76.8039,0
 Toast|NC,Surry,36.5004,-80.6265,10
 Tobacco|MT,Lincoln,48.8311,-114.9771,0;MT,Lincoln,48.9200,-115.0566,x;VA,Brunswick,36.8899,-77.9375,0
@@ -41,7 +41,7 @@ Toco|TX,Lamar,33.6548,-95.6461,7
 Tocoi|FL,St. Johns,29.8450,-81.5579,0
 Tocowa|MS,Panola,34.2237,-90.0598,0
 Tocsin|IN,Wells,40.8303,-85.1091,8
-Todd|AR,Lincoln,33.9145,-91.7515,x;LA,St. Mary,29.7083,-91.4637,0;MO,Morgan,38.3178,-92.9855,x;NC,Ashe,36.3096,-81.5954,0;NE,Cass,40.8811,-95.9303,0;OK,Craig,36.6667,-95.0533,0;PA,Huntingdon,40.2601,-78.0764,0;TX,Grimes,30.2680,-95.8397,0;NC,Ashe,36.3094,-81.5969,z9;NC,Ashe,36.3094,-81.5969,z9;NC,Ashe,36.3094,-81.5969,z9;NC,Ashe,36.3094,-81.5969,z9
+Todd|AR,Lincoln,33.9145,-91.7515,x;LA,St. Mary,29.7083,-91.4637,0;MO,Morgan,38.3178,-92.9855,x;NC,Ashe,36.3096,-81.5954,0;NE,Cass,40.8811,-95.9303,0;OK,Craig,36.6667,-95.0533,0;PA,Huntingdon,40.2601,-78.0764,0;TX,Grimes,30.2680,-95.8397,0;NC,Ashe,36.3094,-81.5969,z9
 Todd Acres|AL,Mobile,30.5794,-88.1347,0;FL,Hillsborough,28.0635,-82.2315,0
 Todd City|TX,Anderson,31.9191,-95.4777,0
 Todd Colonia Number 3|TX,Hidalgo,26.0873,-97.9642,0
@@ -176,7 +176,7 @@ Tomaselli Estates|NY,Saratoga,42.9797,-73.8575,0
 Tomasino Mill|NM,Socorro,34.2526,-106.6734,0
 Tomato|AR,Mississippi,35.8437,-89.7412,0
 Tomb|PA,Lycoming,41.2484,-77.3272,0
-Tomball|TX,Harris,30.0972,-95.6161,14;TX,Montgomery,30.1874,-95.4881,y15,Lone Star College System;TX,Montgomery,30.1874,-95.4881,y15,Lone Star College System;TX,Montgomery,30.1874,-95.4881,y15,Lone Star College System;TX,Montgomery,30.1874,-95.4881,y15,Lone Star College System
+Tomball|TX,Harris,30.0972,-95.6161,14;TX,Montgomery,30.1874,-95.4881,y15,Lone Star College System
 Tomberlin|AR,Lonoke,34.5159,-91.8715,0
 Tombigbee|AL,Marengo,32.4082,-87.6667,x
 Tomboy|CO,San Miguel,37.9367,-107.7545,x
@@ -578,19 +578,19 @@ Toyei|AZ,Apache,35.7025,-109.9382,8
 Toyon|CA,Calaveras,38.2049,-120.7655,0
 Tozier Corner|MA,Essex,42.7584,-71.1709,0
 Toziers Corner|NY,Wyoming,42.7376,-78.3622,0
-Toccoa Falls College|GA,Stephens,34.5934,-83.3576,y11;GA,Stephens,34.5934,-83.3576,y11;GA,Stephens,34.5934,-83.3576,y11;GA,Stephens,34.5934,-83.3576,y11
-Towson University|MD,Baltimore,39.3936,-76.6112,y14;MD,Baltimore,39.3936,-76.6112,y14;MD,Baltimore,39.3936,-76.6112,y14;MD,Baltimore,39.3936,-76.6112,y14
-Tougaloo College|MS,Hinds,32.4030,-90.1608,y11;MS,Hinds,32.4030,-90.1608,y11;MS,Hinds,32.4030,-90.1608,y11;MS,Hinds,32.4030,-90.1608,y11
-Tompkins Cortland Community College|NY,Tompkins,42.5020,-76.2876,y11;NY,Tompkins,42.5020,-76.2876,y11;NY,Tompkins,42.5020,-76.2876,y11;NY,Tompkins,42.5020,-76.2876,y11
-Tompkins Cortland|NY,Tompkins,42.5020,-76.2876,y11,Tompkins Cortland Community College;NY,Tompkins,42.5020,-76.2876,y11,Tompkins Cortland Community College;NY,Tompkins,42.5020,-76.2876,y11,Tompkins Cortland Community College;NY,Tompkins,42.5020,-76.2876,y11,Tompkins Cortland Community College
-Torah Temimah Talmudical Seminary|NY,Richmond,40.5578,-74.1688,y8;NY,Richmond,40.5578,-74.1688,y8;NY,Richmond,40.5578,-74.1688,y8;NY,Richmond,40.5578,-74.1688,y8
-Touro University|NY,New York,40.7568,-73.9870,y14;NY,New York,40.7568,-73.9870,y14;NY,New York,40.7568,-73.9870,y14;NY,New York,40.7568,-73.9870,y14
-Tohono O'odham Community College|AZ,Pima,31.9899,-111.7154,y11;AZ,Pima,31.9899,-111.7154,y11;AZ,Pima,31.9899,-111.7154,y11;AZ,Pima,31.9899,-111.7154,y11
-Toyota Technological Institute at Chicago|IL,Cook,41.7847,-87.5927,y8;IL,Cook,41.7847,-87.5927,y8;IL,Cook,41.7847,-87.5927,y8;IL,Cook,41.7847,-87.5927,y8
-Touro University Worldwide|CA,Orange,33.8087,-118.0578,y11;CA,Orange,33.8087,-118.0578,y11;CA,Orange,33.8087,-118.0578,y11;CA,Orange,33.8087,-118.0578,y11
-Touro University California|CA,Solano,38.0855,-122.2639,y11;CA,Solano,38.0855,-122.2639,y11;CA,Solano,38.0855,-122.2639,y11;CA,Solano,38.0855,-122.2639,y11
-Touro University Nevada|NV,Clark,36.0432,-115.0240,y11;NV,Clark,36.0432,-115.0240,y11;NV,Clark,36.0432,-115.0240,y11;NV,Clark,36.0432,-115.0240,y11
-Town of Halifax|NC,Halifax,36.3275,-77.5906,z9;NC,Halifax,36.3275,-77.5906,z9;NC,Halifax,36.3275,-77.5906,z9;NC,Halifax,36.3275,-77.5906,z9
-Town of Barton Heights|VA,Richmond,37.5620,-77.4324,z9;VA,Richmond,37.5620,-77.4324,z9;VA,Richmond,37.5620,-77.4324,z9
-Town of Bermuda Hundred|VA,Chesterfield,37.3427,-77.2724,z9;VA,Chesterfield,37.3427,-77.2724,z9;VA,Chesterfield,37.3427,-77.2724,z9
-Town of Surry|VA,Surry,37.1386,-76.8351,z9;VA,Surry,37.1386,-76.8351,z9;VA,Surry,37.1386,-76.8351,z9
+Toccoa Falls College|GA,Stephens,34.5934,-83.3576,y11
+Towson University|MD,Baltimore,39.3936,-76.6112,y14
+Tougaloo College|MS,Hinds,32.4030,-90.1608,y11
+Tompkins Cortland Community College|NY,Tompkins,42.5020,-76.2876,y11
+Tompkins Cortland|NY,Tompkins,42.5020,-76.2876,y11,Tompkins Cortland Community College
+Torah Temimah Talmudical Seminary|NY,Richmond,40.5578,-74.1688,y8
+Touro University|NY,New York,40.7568,-73.9870,y14
+Tohono O'odham Community College|AZ,Pima,31.9899,-111.7154,y11
+Toyota Technological Institute at Chicago|IL,Cook,41.7847,-87.5927,y8
+Touro University Worldwide|CA,Orange,33.8087,-118.0578,y11
+Touro University California|CA,Solano,38.0855,-122.2639,y11
+Touro University Nevada|NV,Clark,36.0432,-115.0240,y11
+Town of Halifax|NC,Halifax,36.3275,-77.5906,z9
+Town of Barton Heights|VA,Richmond,37.5620,-77.4324,z9
+Town of Bermuda Hundred|VA,Chesterfield,37.3427,-77.2724,z9
+Town of Surry|VA,Surry,37.1386,-76.8351,z9

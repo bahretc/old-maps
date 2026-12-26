@@ -145,7 +145,7 @@ Chamouni|PA,Fayette,40.0587,-79.8731,0
 Champ|MD,Somerset,38.1604,-75.8077,0;MO,Audrain,39.1206,-91.9296,0;MO,St. Louis,38.7414,-90.4451,3;TN,Lincoln,35.1554,-86.3853,0;VA,Dinwiddie,36.9765,-77.7706,0
 Champ Mills Estates|VA,Prince William,38.6968,-77.4097,0
 Champ d'Asile|TX,Liberty,30.0752,-94.8169,x
-Champagne|CA,San Bernardino,34.0345,-117.5634,0;LA,St. Martin,30.3021,-91.8484,0;IL,Champaign,40.1047,-88.2291,y15,University of Illinois Urbana at Champaign;IL,Champaign,40.1047,-88.2291,y15,University of Illinois Urbana at Champaign;IL,Champaign,40.1047,-88.2291,y15,University of Illinois Urbana at Champaign;IL,Champaign,40.1047,-88.2291,y15,University of Illinois Urbana at Champaign
+Champagne|CA,San Bernardino,34.0345,-117.5634,0;LA,St. Martin,30.3021,-91.8484,0;IL,Champaign,40.1047,-88.2291,y15,University of Illinois Urbana at Champaign
 Champagne Fountain|CA,Santa Clara,37.2758,-122.0086,0
 Champagnolle|AR,Union,33.3110,-92.5218,0
 Champaign|IL,Champaign,40.1164,-88.2434,16
@@ -251,7 +251,7 @@ Chaparral West|UT,Salt Lake,40.6944,-112.0880,0
 Chaparrito|TX,Starr,26.3408,-98.7354,6
 Chaparrito Colonia|TX,Starr,26.3415,-98.7364,0
 Chapatalito|NM,Santa Fe,35.3464,-105.9811,x
-Chapel|MO,Howell,36.9356,-91.6754,0;MO,Putnam,40.5406,-92.7296,0;OH,Ashtabula,41.7817,-80.8095,0;PA,Berks,40.4362,-75.5455,0;UT,Davis,40.8980,-111.8822,0;WV,Braxton,38.7476,-80.8048,0;VA,Clarke,39.1191,-78.0082,z9;VA,Clarke,39.1191,-78.0082,z9;VA,Clarke,39.1191,-78.0082,z9
+Chapel|MO,Howell,36.9356,-91.6754,0;MO,Putnam,40.5406,-92.7296,0;OH,Ashtabula,41.7817,-80.8095,0;PA,Berks,40.4362,-75.5455,0;UT,Davis,40.8980,-111.8822,0;WV,Braxton,38.7476,-80.8048,0;VA,Clarke,39.1191,-78.0082,z9
 Chapel Acres|VA,Fairfax,38.7415,-77.2453,0
 Chapel Creek|SC,Georgetown,33.4752,-79.1387,0
 Chapel Creek Villas|SC,Georgetown,33.4657,-79.1445,0
@@ -260,7 +260,7 @@ Chapel Forest|VA,Roanoke (city),37.2354,-79.9531,0
 Chapel Gap|KY,Lincoln,37.4203,-84.5408,x
 Chapel Heights|MD,Carroll,39.5468,-77.0236,0;VA,Stafford,38.2851,-77.3513,0
 Chapel Heights Estates|GA,Carroll,33.5437,-85.0708,0
-Chapel Hill|AL,Chambers,32.9946,-85.4330,0;AL,Choctaw,32.2399,-88.1886,0;AL,Covington,31.0293,-86.2311,0;AL,Jefferson,33.3987,-86.7978,0;AL,Walker,33.8173,-87.2103,0;AL,Washington,31.6935,-88.4403,0;AR,Howard,33.9954,-93.8655,0;AR,Sevier,34.0343,-94.3963,0;DE,New Castle,39.7015,-75.7310,0;FL,Palm Beach,26.4981,-80.0742,0;GA,DeKalb,33.6784,-84.2069,0;GA,Douglas,33.6862,-84.7158,0;GA,Floyd,34.2401,-85.1349,0;IA,Scott,41.4923,-90.6474,x;IL,Lake,42.1781,-88.1001,0;IN,Marion,39.7750,-86.2819,0;IN,Monroe,38.9984,-86.4492,0;KY,Allen,36.7198,-86.2928,0;MD,Baltimore,39.4376,-76.6602,0;MD,Calvert,38.5210,-76.6125,0;MD,Prince George's,38.7234,-76.9825,0;MO,Lafayette,38.9175,-94.0583,0;MS,Attala,33.2623,-89.4681,x;MS,Hinds,32.1143,-90.5137,0;NC,Madison,35.9429,-82.7088,0;NC,Orange,35.9132,-79.0558,16;NJ,Monmouth,40.3973,-74.0704,0;OH,Perry,39.6237,-82.0535,0;SC,Berkeley,33.3466,-80.1095,x;TN,Henderson,35.5987,-88.4867,0;TN,Marshall,35.6265,-86.6933,11;TN,Maury,35.6337,-87.2517,0;TX,Smith,32.3113,-95.1919,0;UT,Davis,41.0944,-111.9430,0;VA,Alexandria (city),38.8193,-77.0878,0;NC,Orange,35.9144,-79.0444,z9;NC,Orange,35.9144,-79.0444,z9;NC,Orange,35.9144,-79.0444,z9;NC,Orange,35.9144,-79.0444,z9
+Chapel Hill|AL,Chambers,32.9946,-85.4330,0;AL,Choctaw,32.2399,-88.1886,0;AL,Covington,31.0293,-86.2311,0;AL,Jefferson,33.3987,-86.7978,0;AL,Walker,33.8173,-87.2103,0;AL,Washington,31.6935,-88.4403,0;AR,Howard,33.9954,-93.8655,0;AR,Sevier,34.0343,-94.3963,0;DE,New Castle,39.7015,-75.7310,0;FL,Palm Beach,26.4981,-80.0742,0;GA,DeKalb,33.6784,-84.2069,0;GA,Douglas,33.6862,-84.7158,0;GA,Floyd,34.2401,-85.1349,0;IA,Scott,41.4923,-90.6474,x;IL,Lake,42.1781,-88.1001,0;IN,Marion,39.7750,-86.2819,0;IN,Monroe,38.9984,-86.4492,0;KY,Allen,36.7198,-86.2928,0;MD,Baltimore,39.4376,-76.6602,0;MD,Calvert,38.5210,-76.6125,0;MD,Prince George's,38.7234,-76.9825,0;MO,Lafayette,38.9175,-94.0583,0;MS,Attala,33.2623,-89.4681,x;MS,Hinds,32.1143,-90.5137,0;NC,Madison,35.9429,-82.7088,0;NC,Orange,35.9132,-79.0558,16;NJ,Monmouth,40.3973,-74.0704,0;OH,Perry,39.6237,-82.0535,0;SC,Berkeley,33.3466,-80.1095,x;TN,Henderson,35.5987,-88.4867,0;TN,Marshall,35.6265,-86.6933,11;TN,Maury,35.6337,-87.2517,0;TX,Smith,32.3113,-95.1919,0;UT,Davis,41.0944,-111.9430,0;VA,Alexandria (city),38.8193,-77.0878,0;NC,Orange,35.9144,-79.0444,z9
 Chapel Hill Estates|IL,Cook,42.1322,-87.8181,0
 Chapel Hill Manor|PA,Montgomery,40.1063,-75.0648,0
 Chapel Hills|MD,Harford,39.5590,-76.1702,0;VA,Albemarle,38.0682,-78.4764,0
@@ -430,7 +430,7 @@ Charlotteville|GA,Montgomery,32.0113,-82.5224,0;NY,Queens,40.7558,-73.9033,x;NY,
 Charlottsville|IL,Lawrence,38.8348,-87.7550,x;PA,Blair,40.6448,-78.2770,6
 Charloumyr|MD,Carroll,39.5543,-77.0719,0
 Charlson|ND,McKenzie,48.0603,-102.8713,0
-Charlton|MA,Worcester,42.1356,-71.9701,0;MD,Washington,39.6301,-77.8942,7;MS,Madison,32.5818,-90.1284,0;NY,Saratoga,42.9334,-73.9690,0;PA,Clinton,41.1784,-77.3505,0;VA,Craig,37.5829,-80.0112,0;NY,Saratoga,42.9341,-73.9648,z9;NY,Saratoga,42.9341,-73.9648,z9;NY,Saratoga,42.9341,-73.9648,z9
+Charlton|MA,Worcester,42.1356,-71.9701,0;MD,Washington,39.6301,-77.8942,7;MS,Madison,32.5818,-90.1284,0;NY,Saratoga,42.9334,-73.9690,0;PA,Clinton,41.1784,-77.3505,0;VA,Craig,37.5829,-80.0112,0;NY,Saratoga,42.9341,-73.9648,z9
 Charlton City|MA,Worcester,42.1459,-71.9884,0
 Charlton County|GA,,30.782,-82.138,c
 Charlton Depot|MA,Worcester,42.1731,-71.9787,0
@@ -527,7 +527,7 @@ Chateauguay|VT,Windsor,43.6603,-72.6948,0
 Chateaux Loire|FL,Hillsborough,28.1483,-82.5065,0
 Chatfield|AR,Crittenden,35.0059,-90.3973,0;GA,Wilkes,33.9007,-82.8615,x;MN,Fillmore,43.8455,-92.1891,12;OH,Crawford,40.9503,-82.9449,8;TX,Navarro,32.2415,-96.4075,0
 Chatfield Corner|NY,Saratoga,43.1081,-73.9426,0
-Chatham|DE,New Castle,39.8043,-75.5163,0;FL,Monroe,25.7143,-81.2440,0;IL,Cook,41.7411,-87.6125,0;IL,Sangamon,39.6762,-89.7045,14;KY,Bracken,38.7153,-84.0188,0;LA,Jackson,32.3063,-92.4504,9;MA,Barnstable,41.6821,-69.9597,11;MD,Harford,39.5323,-76.2605,0;MD,Howard,39.2821,-76.8358,0;MD,Prince George's,38.9871,-76.9589,0;MI,Alger,46.3477,-86.9290,8;MN,Kittson,48.7153,-96.9233,x;MS,Washington,33.1007,-91.0979,0;NH,Carroll,44.1645,-71.0112,0;NJ,Morris,40.7409,-74.3838,13;NY,Columbia,42.3643,-73.5948,11;OH,Licking,40.1576,-82.4535,0;OH,Medina,41.0995,-82.0243,0;PA,Chester,39.8534,-75.8216,0;VA,Pittsylvania,36.8257,-79.3981,10;PA,Allegheny,40.4484,-79.9261,y11,Chatham University;PA,Allegheny,40.4484,-79.9261,y11,Chatham University;VA,Pittsylvania,36.8247,-79.3971,z9;PA,Allegheny,40.4484,-79.9261,y11,Chatham University;VA,Pittsylvania,36.8247,-79.3971,z9;PA,Allegheny,40.4484,-79.9261,y11,Chatham University;VA,Pittsylvania,36.8247,-79.3971,z9
+Chatham|DE,New Castle,39.8043,-75.5163,0;FL,Monroe,25.7143,-81.2440,0;IL,Cook,41.7411,-87.6125,0;IL,Sangamon,39.6762,-89.7045,14;KY,Bracken,38.7153,-84.0188,0;LA,Jackson,32.3063,-92.4504,9;MA,Barnstable,41.6821,-69.9597,11;MD,Harford,39.5323,-76.2605,0;MD,Howard,39.2821,-76.8358,0;MD,Prince George's,38.9871,-76.9589,0;MI,Alger,46.3477,-86.9290,8;MN,Kittson,48.7153,-96.9233,x;MS,Washington,33.1007,-91.0979,0;NH,Carroll,44.1645,-71.0112,0;NJ,Morris,40.7409,-74.3838,13;NY,Columbia,42.3643,-73.5948,11;OH,Licking,40.1576,-82.4535,0;OH,Medina,41.0995,-82.0243,0;PA,Chester,39.8534,-75.8216,0;VA,Pittsylvania,36.8257,-79.3981,10;PA,Allegheny,40.4484,-79.9261,y11,Chatham University;VA,Pittsylvania,36.8247,-79.3971,z9
 Chatham Center|NY,Columbia,42.4181,-73.6140,0
 Chatham Circle|NC,Pitt,35.6104,-77.3616,0
 Chatham City|GA,Chatham,32.1005,-81.1543,0
@@ -555,7 +555,7 @@ Chatsworth Acres|LA,East Baton Rouge,30.3707,-91.1195,0
 Chatsworth Lake Manor|CA,Ventura,34.2408,-118.6370,0
 Chatsworth Village|CT,Capitol,41.9384,-72.7940,0
 Chatt|TX,Hill,31.9438,-97.0897,0
-Chattahoochee|FL,Gadsden,30.7052,-84.8430,12;GA,Fulton,33.8084,-84.4819,0;FL,Gadsden,30.6990,-84.8439,z9;FL,Gadsden,30.6990,-84.8439,z9;FL,Gadsden,30.6990,-84.8439,z9
+Chattahoochee|FL,Gadsden,30.7052,-84.8430,12;GA,Fulton,33.8084,-84.4819,0;FL,Gadsden,30.6990,-84.8439,z9
 Chattahoochee County|GA,,32.347,-84.787,c
 Chattahoochee Heights|GA,Cobb,33.9684,-84.3974,0
 Chattahoochee Hills|GA,Fulton,33.5506,-84.7605,12
@@ -581,7 +581,7 @@ Chatwood|PA,Chester,39.9665,-75.5894,0
 Chatwood Place|TX,Harris,29.8422,-95.2572,0
 Chaudiere Casse|LA,St. Charles,29.7302,-90.3326,0
 Chauga Heights|SC,Oconee,34.6751,-83.1418,0
-Chaumont|KY,Edmonson,37.1287,-86.0666,0;NY,Jefferson,44.0670,-76.1302,9;NY,Jefferson,44.0679,-76.1330,z9;NY,Jefferson,44.0679,-76.1330,z9;NY,Jefferson,44.0679,-76.1330,z9
+Chaumont|KY,Edmonson,37.1287,-86.0666,0;NY,Jefferson,44.0670,-76.1302,9;NY,Jefferson,44.0679,-76.1330,z9
 Chauncey|GA,Clinch,30.9135,-82.6971,0;GA,Dodge,32.1046,-83.0646,8;IL,Lawrence,38.8353,-87.8709,0;MI,Kent,43.0503,-85.5503,0;NY,Westchester,41.0026,-73.8565,0;OH,Athens,39.3978,-82.1293,10;WV,Logan,37.7662,-81.9876,10
 Chaunessy|SC,Greenville,34.8337,-82.2579,0
 Chausse|ID,Bear Lake,42.1808,-111.0838,0;MT,Carter,46.0617,-104.7491,x
@@ -644,7 +644,7 @@ Chelford|AR,Mississippi,35.5167,-90.2368,0
 Chelly Landing|LA,Franklin,32.1643,-91.5679,0
 Chelmsford|MA,Middlesex,42.5998,-71.3673,0
 Chelmsford Center|MA,Middlesex,42.5958,-71.3522,0
-Chelsea|AL,Madison,34.6906,-86.6100,0;AL,Shelby,33.3401,-86.6303,14;FL,Hillsborough,27.9836,-82.4653,0;GA,Chattooga,34.5234,-85.4402,0;IA,Tama,41.9192,-92.3946,8;IN,Jefferson,38.6506,-85.5250,0;KS,Butler,37.9039,-96.7747,0;KY,Hopkins,37.5237,-87.4271,x;MA,Suffolk,42.3918,-71.0328,15;MD,Harford,39.4196,-76.2227,0;ME,Kennebec,44.2503,-69.7173,0;MI,Washtenaw,42.3181,-84.0205,12;MT,Roosevelt,48.1331,-105.3383,0;NY,Dutchess,41.5537,-73.9668,0;NY,New York,40.7465,-74.0015,0;NY,Richmond,40.6007,-74.1949,0;OK,Rogers,36.5356,-95.4325,11;PA,Delaware,39.8671,-75.4680,0;SC,Beaufort,32.3544,-80.8882,0;SD,Faulk,45.1686,-98.7395,4;VA,Goochland,37.7051,-77.8567,0;VA,Newport News (city),37.1996,-76.5747,0;VT,Orange,43.9898,-72.4476,9;WA,King,47.7129,-122.2860,0;WI,Taylor,45.2902,-90.3074,8;WV,Hancock,40.4901,-80.5990,0;NY,New York,40.7454,-74.0034,z9;NY,New York,40.7454,-74.0036,z9;NY,New York,40.7454,-74.0036,z9;NY,New York,40.7454,-74.0036,z9
+Chelsea|AL,Madison,34.6906,-86.6100,0;AL,Shelby,33.3401,-86.6303,14;FL,Hillsborough,27.9836,-82.4653,0;GA,Chattooga,34.5234,-85.4402,0;IA,Tama,41.9192,-92.3946,8;IN,Jefferson,38.6506,-85.5250,0;KS,Butler,37.9039,-96.7747,0;KY,Hopkins,37.5237,-87.4271,x;MA,Suffolk,42.3918,-71.0328,15;MD,Harford,39.4196,-76.2227,0;ME,Kennebec,44.2503,-69.7173,0;MI,Washtenaw,42.3181,-84.0205,12;MT,Roosevelt,48.1331,-105.3383,0;NY,Dutchess,41.5537,-73.9668,0;NY,New York,40.7465,-74.0015,0;NY,Richmond,40.6007,-74.1949,0;OK,Rogers,36.5356,-95.4325,11;PA,Delaware,39.8671,-75.4680,0;SC,Beaufort,32.3544,-80.8882,0;SD,Faulk,45.1686,-98.7395,4;VA,Goochland,37.7051,-77.8567,0;VA,Newport News (city),37.1996,-76.5747,0;VT,Orange,43.9898,-72.4476,9;WA,King,47.7129,-122.2860,0;WI,Taylor,45.2902,-90.3074,8;WV,Hancock,40.4901,-80.5990,0;NY,New York,40.7454,-74.0034,z9;NY,New York,40.7454,-74.0036,z9
 Chelsea Beach|MD,Anne Arundel,39.1021,-76.5200,0
 Chelsea Court|MD,Wicomico,38.3590,-75.5674,0
 Chelsea Cove|NY,Dutchess,41.6132,-73.7477,7;UT,Davis,40.8541,-111.8666,0
@@ -813,7 +813,7 @@ Cherry View|UT,Davis,41.0280,-111.9002,0
 Cherry Walk Estates|MD,Wicomico,38.3993,-75.7858,0
 Cherry Wood|MD,Cecil,39.6618,-75.8563,0
 Cherrybrook|TN,Knox,36.0129,-84.0116,0
-Cherrydale|TN,Greene,36.1662,-82.8043,0;VA,Arlington,38.8971,-77.1083,0;VA,Hanover,37.6260,-77.3247,0;VA,Arlington,38.8963,-77.1092,z9;VA,Arlington,38.8963,-77.1092,z9;VA,Arlington,38.8963,-77.1092,z9
+Cherrydale|TN,Greene,36.1662,-82.8043,0;VA,Arlington,38.8971,-77.1083,0;VA,Hanover,37.6260,-77.3247,0;VA,Arlington,38.8963,-77.1092,z9
 Cherrydale West|VA,Hanover,37.6276,-77.3269,0
 Cherryfield|MD,Charles,38.3685,-77.2219,x;ME,Washington,44.6073,-67.9258,0;NC,Transylvania,35.1737,-82.8046,0
 Cherryland|CA,Alameda,37.6794,-122.1033,10
@@ -835,7 +835,7 @@ Chesaco Park|MD,Baltimore,39.3134,-76.4958,0
 Chesaning|MI,Saginaw,43.1847,-84.1150,11
 Chesapeake|MO,Lawrence,37.1170,-93.6816,8;OH,Lawrence,38.4279,-82.4571,10;VA,Chesapeake (city),36.8190,-76.2749,18;VA,Northampton,37.3079,-75.9519,0;WV,Kanawha,38.2234,-81.5362,10;WV,Marion,39.5070,-80.1520,0
 Chesapeake Acres|MD,Harford,39.5090,-76.1805,0
-Chesapeake Beach|MD,Calvert,38.6862,-76.5347,13;VA,Northumberland,37.8410,-76.2502,0;VA,Virginia Beach (city),36.9154,-76.1202,0;VA,Virginia Beach (city),36.9154,-76.1262,z9;VA,Virginia Beach (city),36.9154,-76.1262,z9;VA,Virginia Beach (city),36.9154,-76.1262,z9
+Chesapeake Beach|MD,Calvert,38.6862,-76.5347,13;VA,Northumberland,37.8410,-76.2502,0;VA,Virginia Beach (city),36.9154,-76.1202,0;VA,Virginia Beach (city),36.9154,-76.1262,z9
 Chesapeake City|MD,Cecil,39.5309,-75.8074,10
 Chesapeake Cove|MD,Cecil,39.5765,-75.8588,0
 Chesapeake Cove Estates|MD,Calvert,38.3768,-76.4155,0
@@ -909,7 +909,7 @@ Chesterfield Court|VA,Richmond (city),37.4729,-77.4761,0
 Chesterfield Court House|VA,Chesterfield,37.3771,-77.5050,0
 Chesterfield Estates|AL,Mobile,30.7219,-88.1394,0;SC,Greenville,34.7223,-82.4343,0;VA,Culpeper,38.5137,-78.0114,0
 Chesterfield Gardens|MD,Anne Arundel,39.1298,-76.5219,0
-Chesterfield Heights|FL,Hillsborough,27.9879,-82.4394,0;NC,Pasquotank,36.2829,-76.2510,0;VA,Norfolk (city),36.8430,-76.2575,z9;VA,Norfolk (city),36.8430,-76.2575,z9;VA,Norfolk (city),36.8430,-76.2575,z9
+Chesterfield Heights|FL,Hillsborough,27.9879,-82.4394,0;NC,Pasquotank,36.2829,-76.2510,0;VA,Norfolk (city),36.8430,-76.2575,z9
 Chesterfield Plaza|MD,Anne Arundel,39.1287,-76.5275,0
 Chesterfield Shores|MI,Macomb,42.6700,-82.7613,0
 Chesterfield Village|VA,Chesterfield,37.5071,-77.5358,0
@@ -917,7 +917,7 @@ Chesterhaven Beach|MD,Queen Anne's,38.9787,-76.2750,0
 Chesterhill|OH,Morgan,39.4884,-81.8660,8
 Chesterland|OH,Geauga,41.5223,-81.3379,13
 Chesterton|IN,Hamilton,39.9289,-86.1208,0;IN,Porter,41.6106,-87.0642,14
-Chestertown|MD,Kent,39.2090,-76.0666,12;NY,Warren,43.6526,-73.8010,11;NY,Warren,43.6519,-73.8011,z9;NY,Warren,43.6519,-73.8011,z9;NY,Warren,43.6519,-73.8011,z9
+Chestertown|MD,Kent,39.2090,-76.0666,12;NY,Warren,43.6526,-73.8010,11;NY,Warren,43.6519,-73.8011,z9
 Chestervale|IL,Logan,40.0923,-89.3218,0
 Chesterville|IL,Douglas,39.7034,-88.3912,0;IN,Dearborn,39.0678,-85.0522,0;MD,Kent,39.2759,-75.9152,0;ME,Franklin,44.5512,-70.0862,0;MS,Pontotoc,34.2865,-88.8256,0;OH,Morrow,40.4801,-82.6835,8;PA,Chester,39.7779,-75.8108,0;TX,Colorado,29.6100,-96.2075,0;WV,Wood,39.1556,-81.4982,0
 Chesterville Forest|MD,Kent,39.2684,-75.8933,0
@@ -940,7 +940,7 @@ Chestnut Glen|AL,Shelby,33.2848,-86.9197,0
 Chestnut Grove|AL,Coffee,31.5971,-85.9136,0;DE,Kent,39.1696,-75.5716,0;KY,Bath,38.0444,-83.8026,x;KY,Daviess,37.8778,-86.9310,x;KY,Shelby,38.3001,-85.2638,0;KY,Whitley,36.9252,-84.1810,x;MD,Frederick,39.4662,-77.2825,0;MD,Washington,39.4095,-77.6955,0;NC,Alleghany,36.5035,-81.0731,0;NC,Stokes,36.3226,-80.3848,0;PA,Clearfield,41.0251,-78.6600,0;PA,Indiana,40.6412,-79.1317,0;PA,Lycoming,41.1854,-76.5841,0;TN,Grundy,35.5112,-85.8172,0;TN,Hancock,36.5223,-83.1121,0;TN,Perry,35.6301,-87.8095,0;TN,Robertson,36.4134,-86.9075,0;TN,Stewart,36.5576,-87.8689,0;TN,Sumner,36.5359,-86.5294,0;TN,Union,36.2884,-83.7516,0;VA,Albemarle,38.1815,-78.4845,0;VA,Buckingham,37.4201,-78.6061,0;VA,Lancaster,37.8224,-76.4394,0
 Chestnut Grove Cottage Area|OH,Guernsey,39.9351,-81.4201,0
 Chestnut Grove Estates|VA,Frederick,39.3215,-78.2283,0
-Chestnut Hill|AL,Tuscaloosa,33.2751,-87.6011,0;GA,Carroll,33.7068,-84.9636,x;GA,Cobb,34.0698,-84.5708,0;GA,Hall,34.1987,-83.8610,0;IN,Clark,38.4759,-85.9327,0;IN,Hamilton,39.9403,-85.9553,0;MA,Middlesex,42.3307,-71.1662,0;MD,Baltimore,39.4054,-76.6197,0;MD,Harford,39.6129,-76.3533,0;MD,Howard,39.2890,-76.7914,0;MD,Wicomico,38.4251,-75.5619,0;NC,Ashe,36.5054,-81.3523,0;NC,Henderson,35.4748,-82.3426,0;PA,Dauphin,40.2509,-76.7839,0;PA,Erie,42.0812,-80.0909,0;PA,Lancaster,40.0482,-76.4394,0;PA,Lehigh,40.4976,-75.4996,0;PA,Northampton,40.7126,-75.2143,11;PA,Philadelphia,40.0771,-75.2074,0;PA,York,39.9220,-76.6627,0;PA,York,40.0637,-77.0855,0;TN,Benton,36.0928,-88.0056,0;TN,Cumberland,35.9620,-84.9097,0;TN,Jefferson,35.9301,-83.3402,0;TN,Sumner,36.5542,-86.4000,0;TN,Williamson,35.9770,-86.8242,0;VA,Chesterfield,37.4590,-77.5872,0;VA,Fairfax,38.8321,-77.2297,0;VA,James City,37.2514,-76.8069,0;VA,King George,38.2993,-77.1108,0;VA,Richmond,37.5626,-77.4219,0;WV,Hancock,40.4145,-80.5503,0;NC,Buncombe,35.6031,-82.5491,z9;NC,Buncombe,35.6031,-82.5491,z9;NC,Buncombe,35.6031,-82.5491,z9;NC,Buncombe,35.6031,-82.5491,z9
+Chestnut Hill|AL,Tuscaloosa,33.2751,-87.6011,0;GA,Carroll,33.7068,-84.9636,x;GA,Cobb,34.0698,-84.5708,0;GA,Hall,34.1987,-83.8610,0;IN,Clark,38.4759,-85.9327,0;IN,Hamilton,39.9403,-85.9553,0;MA,Middlesex,42.3307,-71.1662,0;MD,Baltimore,39.4054,-76.6197,0;MD,Harford,39.6129,-76.3533,0;MD,Howard,39.2890,-76.7914,0;MD,Wicomico,38.4251,-75.5619,0;NC,Ashe,36.5054,-81.3523,0;NC,Henderson,35.4748,-82.3426,0;PA,Dauphin,40.2509,-76.7839,0;PA,Erie,42.0812,-80.0909,0;PA,Lancaster,40.0482,-76.4394,0;PA,Lehigh,40.4976,-75.4996,0;PA,Northampton,40.7126,-75.2143,11;PA,Philadelphia,40.0771,-75.2074,0;PA,York,39.9220,-76.6627,0;PA,York,40.0637,-77.0855,0;TN,Benton,36.0928,-88.0056,0;TN,Cumberland,35.9620,-84.9097,0;TN,Jefferson,35.9301,-83.3402,0;TN,Sumner,36.5542,-86.4000,0;TN,Williamson,35.9770,-86.8242,0;VA,Chesterfield,37.4590,-77.5872,0;VA,Fairfax,38.8321,-77.2297,0;VA,James City,37.2514,-76.8069,0;VA,King George,38.2993,-77.1108,0;VA,Richmond,37.5626,-77.4219,0;WV,Hancock,40.4145,-80.5503,0;NC,Buncombe,35.6031,-82.5491,z9
 Chestnut Hill Cove|MD,Anne Arundel,39.1701,-76.5414,0
 Chestnut Hill Estates|DE,New Castle,39.6793,-75.7066,0;MD,Howard,39.2926,-76.7983,0
 Chestnut Hill Meeting House|MA,Worcester,42.0451,-71.5781,0
@@ -1123,7 +1123,7 @@ Childersburg|AL,Talladega,33.2782,-86.3550,12
 Childrens Village of the Hartford Orphan Asylum|CT,Capitol,41.7868,-72.7115,0
 Childress|AR,Craighead,35.9617,-90.3423,0;TN,Sullivan,36.4279,-82.2635,0;TX,Childress,34.4265,-100.2040,12;VA,Goochland,37.8210,-77.9844,0;VA,Montgomery,37.0562,-80.5045,0
 Childress County|TX,,34.529,-100.208,c
-Childs|AZ,Pima,32.4528,-112.8435,0;FL,Highlands,27.2098,-81.3448,0;MD,Cecil,39.6462,-75.8716,0;MN,Wilkin,46.0655,-96.5345,0;MT,Sanders,47.7785,-115.4868,0;NY,Orleans,43.2867,-78.1917,0;PA,Lackawanna,41.5559,-75.5202,0;SC,Richland,33.9513,-80.9609,0;WV,Wetzel,39.6026,-80.7784,0;NY,Orleans,43.2861,-78.1935,z9;NY,Orleans,43.2861,-78.1935,z9;NY,Orleans,43.2861,-78.1935,z9
+Childs|AZ,Pima,32.4528,-112.8435,0;FL,Highlands,27.2098,-81.3448,0;MD,Cecil,39.6462,-75.8716,0;MN,Wilkin,46.0655,-96.5345,0;MT,Sanders,47.7785,-115.4868,0;NY,Orleans,43.2867,-78.1917,0;PA,Lackawanna,41.5559,-75.5202,0;SC,Richland,33.9513,-80.9609,0;WV,Wetzel,39.6026,-80.7784,0;NY,Orleans,43.2861,-78.1935,z9
 Childs Acres|KS,Sedgwick,37.7722,-97.4217,0
 Childs Addition|UT,Weber,41.2116,-111.9752,0
 Childs Cove|VA,Spotsylvania,38.1311,-77.8525,0
@@ -1236,7 +1236,7 @@ Chipley Park|NC,Iredell,35.8437,-80.9040,0
 Chipman|NY,St. Lawrence,44.7812,-75.1960,0;TN,Sumner,36.4487,-86.2792,0
 Chipman Corners|NY,Cayuga,42.6328,-76.3752,0
 Chipmunk|NY,Cattaraugus,42.0570,-78.5753,0
-Chipola|FL,Calhoun,30.5052,-85.1183,0;LA,St. Helena,30.9221,-90.8032,0;FL,Jackson,30.7892,-85.2314,y11,Chipola College;FL,Jackson,30.7892,-85.2314,y11,Chipola College;FL,Jackson,30.7892,-85.2314,y11,Chipola College;FL,Jackson,30.7892,-85.2314,y11,Chipola College
+Chipola|FL,Calhoun,30.5052,-85.1183,0;LA,St. Helena,30.9221,-90.8032,0;FL,Jackson,30.7892,-85.2314,y11,Chipola College
 Chipola Terrace|FL,Jackson,30.8274,-85.1658,0
 Chippendale|MD,Cecil,39.6604,-75.8677,0
 Chippenham Village|VA,Richmond (city),37.5338,-77.5361,0
@@ -1459,7 +1459,7 @@ Chubbuck|CA,San Bernardino,34.3650,-115.2861,0;ID,Bannock,42.9207,-112.4661,14
 Chuckanut|WA,Whatcom,48.6657,-122.4838,0
 Chuckanut Junction|WA,Skagit,48.4859,-122.3357,0
 Chuckanut Village|WA,Whatcom,48.7009,-122.4938,0
-Chuckatuck|VA,Suffolk (city),36.8618,-76.5802,0;VA,Suffolk (city),36.8614,-76.5782,z9;VA,Suffolk (city),36.8614,-76.5782,z9;VA,Suffolk (city),36.8614,-76.5782,z9
+Chuckatuck|VA,Suffolk (city),36.8618,-76.5802,0;VA,Suffolk (city),36.8614,-76.5782,z9
 Chuckery|OH,Union,40.1117,-83.3905,0
 Chuckery Corners|NY,Oneida,43.0323,-75.3291,0
 Chuckey|TN,Greene,36.2159,-82.6882,0
@@ -1506,7 +1506,7 @@ Church Creek|DE,Kent,39.0799,-75.4787,0;MD,Dorchester,38.5021,-76.1522,7;SC,Char
 Church Creek Point|VA,Northampton,37.4682,-75.9310,0
 Church Crossroads|NC,Martin,35.7913,-77.1830,0
 Church Heights|UT,Davis,40.8602,-111.8902,0
-Church Hill|AL,Tallapoosa,32.6485,-85.7480,x;DE,New Castle,39.7723,-75.6733,0;GA,Marion,32.1632,-84.5455,0;KY,Christian,36.8023,-87.5722,0;MD,Frederick,39.3440,-77.4750,0;MD,Frederick,39.5262,-77.5542,0;MD,Queen Anne's,39.1412,-75.9855,10;MS,Webster,33.5515,-89.2873,0;NC,Warren,36.4793,-78.0447,0;PA,Chester,40.1107,-75.8497,0;PA,Fayette,39.8798,-79.8812,0;PA,Forest,41.5667,-79.3823,0;PA,Franklin,39.8381,-77.8619,0;PA,Mifflin,40.6820,-77.5986,10;SC,Berkeley,33.1113,-80.0187,x;TN,Hawkins,36.5223,-82.7135,13;TX,Cherokee,31.9889,-95.3217,0;TX,Rusk,32.1910,-94.6652,0;VA,Richmond (city),37.5349,-77.4219,0;VA,Richmond (city),37.5376,-77.4086,0;VA,Russell,36.8184,-82.1537,0;NY,Saratoga,42.8255,-73.7268,z9;NY,Saratoga,42.8255,-73.7268,z9;NY,Saratoga,42.8255,-73.7268,z9
+Church Hill|AL,Tallapoosa,32.6485,-85.7480,x;DE,New Castle,39.7723,-75.6733,0;GA,Marion,32.1632,-84.5455,0;KY,Christian,36.8023,-87.5722,0;MD,Frederick,39.3440,-77.4750,0;MD,Frederick,39.5262,-77.5542,0;MD,Queen Anne's,39.1412,-75.9855,10;MS,Webster,33.5515,-89.2873,0;NC,Warren,36.4793,-78.0447,0;PA,Chester,40.1107,-75.8497,0;PA,Fayette,39.8798,-79.8812,0;PA,Forest,41.5667,-79.3823,0;PA,Franklin,39.8381,-77.8619,0;PA,Mifflin,40.6820,-77.5986,10;SC,Berkeley,33.1113,-80.0187,x;TN,Hawkins,36.5223,-82.7135,13;TX,Cherokee,31.9889,-95.3217,0;TX,Rusk,32.1910,-94.6652,0;VA,Richmond (city),37.5349,-77.4219,0;VA,Richmond (city),37.5376,-77.4086,0;VA,Russell,36.8184,-82.1537,0;NY,Saratoga,42.8255,-73.7268,z9
 Church Hill Estates|MD,Frederick,39.5176,-77.5664,0;UT,Davis,41.0680,-111.9519,0
 Church Hill Heights|SC,York,34.9838,-81.0692,0
 Church Hill Village|DE,Kent,38.9346,-75.4758,0
@@ -1539,70 +1539,70 @@ Churubusco|IN,Whitley,41.2306,-85.3194,11;NY,Clinton,44.9539,-73.9315,0
 Chutum Vaya|AZ,Pima,31.7165,-111.6468,0
 Chuwut Murk|AZ,Pima,31.8873,-112.1457,0
 Chł'ach'alqw Landing|ID,Kootenai,47.4597,-116.8238,0
-Chattahoochee Valley Community College|AL,Russell,32.4239,-85.0315,y11;AL,Russell,32.4239,-85.0315,y11;AL,Russell,32.4239,-85.0315,y11;AL,Russell,32.4239,-85.0315,y11
-Chabot College|CA,Alameda,37.6425,-122.1056,y14;CA,Alameda,37.6425,-122.1056,y14;CA,Alameda,37.6425,-122.1056,y14;CA,Alameda,37.6425,-122.1056,y14
-Chaffey College|CA,San Bernardino,34.1477,-117.5739,y15;CA,San Bernardino,34.1477,-117.5739,y15;CA,San Bernardino,34.1477,-117.5739,y15;CA,San Bernardino,34.1477,-117.5739,y15
-Chapman University|CA,Orange,33.7930,-117.8525,y13;CA,Orange,33.7930,-117.8525,y13;CA,Orange,33.7930,-117.8525,y13;CA,Orange,33.7930,-117.8525,y13
-Charles R Drew University of Medicine and Science|CA,Los Angeles,33.9257,-118.2428,y8;CA,Los Angeles,33.9257,-118.2428,y8;CA,Los Angeles,33.9257,-118.2428,y8;CA,Los Angeles,33.9257,-118.2428,y8
-Church Divinity School of the Pacific|CA,Alameda,37.8762,-122.2611,y8;CA,Alameda,37.8762,-122.2611,y8;CA,Alameda,37.8762,-122.2611,y8;CA,Alameda,37.8762,-122.2611,y8
-CHC--Crafton Hills College|CA,San Bernardino,34.0392,-117.1012,y13,Crafton Hills College;CA,San Bernardino,34.0392,-117.1012,y13,Crafton Hills College;CA,San Bernardino,34.0392,-117.1012,y13,Crafton Hills College;CA,San Bernardino,34.0392,-117.1012,y13,Crafton Hills College
-Charter Oak State College|CT,Capitol,41.6668,-72.7812,y11;CT,Capitol,41.6668,-72.7812,y11;CT,Capitol,41.6668,-72.7812,y11;CT,Capitol,41.6668,-72.7812,y11
-Chipola College|FL,Jackson,30.7892,-85.2314,y11;FL,Jackson,30.7892,-85.2314,y11;FL,Jackson,30.7892,-85.2314,y11;FL,Jackson,30.7892,-85.2314,y11
-Chipola Junior College|FL,Jackson,30.7892,-85.2314,y11,Chipola College;FL,Jackson,30.7892,-85.2314,y11,Chipola College;FL,Jackson,30.7892,-85.2314,y11,Chipola College;FL,Jackson,30.7892,-85.2314,y11,Chipola College
-Chattahoochee Technical College|GA,Cobb,33.9291,-84.5537,y14;GA,Cobb,33.9291,-84.5537,y14;GA,Cobb,33.9291,-84.5537,y14;GA,Cobb,33.9291,-84.5537,y14
-Chaminade University of Honolulu|HI,,21.2900,-157.8079,y11;HI,,21.2900,-157.8079,y11;HI,,21.2900,-157.8079,y11;HI,,21.2900,-157.8079,y11
-Chicago School at Chicago|IL,Cook,41.8883,-87.6338,y11;IL,Cook,41.8883,-87.6338,y11;IL,Cook,41.8883,-87.6338,y11;IL,Cook,41.8883,-87.6338,y11
-Chicago State University|IL,Cook,41.7184,-87.6094,y11;IL,Cook,41.7184,-87.6094,y11;IL,Cook,41.7184,-87.6094,y11;IL,Cook,41.7184,-87.6094,y11
-Chicago Theological Seminary|IL,Cook,41.7857,-87.5912,y8;IL,Cook,41.7857,-87.5912,y8;IL,Cook,41.7857,-87.5912,y8;IL,Cook,41.7857,-87.5912,y8
-Champaign-Urbana|IL,Champaign,40.1047,-88.2291,y15,University of Illinois Urbana at Champaign;IL,Champaign,40.1047,-88.2291,y15,University of Illinois Urbana at Champaign;IL,Champaign,40.1047,-88.2291,y15,University of Illinois Urbana at Champaign;IL,Champaign,40.1047,-88.2291,y15,University of Illinois Urbana at Champaign
-Champagne-Urbana|IL,Champaign,40.1047,-88.2291,y15,University of Illinois Urbana at Champaign;IL,Champaign,40.1047,-88.2291,y15,University of Illinois Urbana at Champaign;IL,Champaign,40.1047,-88.2291,y15,University of Illinois Urbana at Champaign;IL,Champaign,40.1047,-88.2291,y15,University of Illinois Urbana at Champaign
-Christian Theological Seminary|IN,Marion,39.8327,-86.1786,y8;IN,Marion,39.8327,-86.1786,y8;IN,Marion,39.8327,-86.1786,y8;IN,Marion,39.8327,-86.1786,y8
-Chesapeake College|MD,Talbot,38.9522,-76.0837,y11;MD,Talbot,38.9522,-76.0837,y11;MD,Talbot,38.9522,-76.0837,y11;MD,Talbot,38.9522,-76.0837,y11
-Charles Stewart Mott Community College|MI,Genesee,43.0199,-83.6724,y13,Mott Community College;MI,Genesee,43.0199,-83.6724,y13,Mott Community College;MI,Genesee,43.0199,-83.6724,y13,Mott Community College;MI,Genesee,43.0199,-83.6724,y13,Mott Community College
-Chief Dull Knife College|MT,Rosebud,45.6256,-106.6646,y8;MT,Rosebud,45.6256,-106.6646,y8;MT,Rosebud,45.6256,-106.6646,y8;MT,Rosebud,45.6256,-106.6646,y8
-Chadron State College|NE,Dawes,42.8199,-103.0016,y11;NE,Dawes,42.8199,-103.0016,y11;NE,Dawes,42.8199,-103.0016,y11;NE,Dawes,42.8199,-103.0016,y11
-CHI Health School of Radiologic Technology|NE,Douglas,41.3221,-96.0204,y8;NE,Douglas,41.3221,-96.0204,y8;NE,Douglas,41.3221,-96.0204,y8;NE,Douglas,41.3221,-96.0204,y8
-Chowan University|NC,Hertford,36.4363,-77.0991,y8;NC,Hertford,36.4363,-77.0991,y8;NC,Hertford,36.4363,-77.0991,y8;NC,Hertford,36.4363,-77.0991,y8
-Christ College of Nursing and Health Sciences|OH,Hamilton,39.1218,-84.5096,y8;OH,Hamilton,39.1218,-84.5096,y8;OH,Hamilton,39.1218,-84.5096,y8;OH,Hamilton,39.1218,-84.5096,y8
-Chemeketa Community College|OR,Marion,44.9787,-122.9781,y13;OR,Marion,44.9787,-122.9781,y13;OR,Marion,44.9787,-122.9781,y13;OR,Marion,44.9787,-122.9781,y13
-Chatham University|PA,Allegheny,40.4484,-79.9261,y11;PA,Allegheny,40.4484,-79.9261,y11;PA,Allegheny,40.4484,-79.9261,y11;PA,Allegheny,40.4484,-79.9261,y11
-Chestnut Hill College|PA,Montgomery,40.0868,-75.2287,y11;PA,Montgomery,40.0868,-75.2287,y11;PA,Montgomery,40.0868,-75.2287,y11;PA,Montgomery,40.0868,-75.2287,y11
-CHC|PA,Montgomery,40.0868,-75.2287,y11,Chestnut Hill College;PA,Montgomery,40.0868,-75.2287,y11,Chestnut Hill College;PA,Montgomery,40.0868,-75.2287,y11,Chestnut Hill College;PA,Montgomery,40.0868,-75.2287,y11,Chestnut Hill College
-Cheyney University of Pennsylvania|PA,Delaware,39.9323,-75.5293,y8;PA,Delaware,39.9323,-75.5293,y8;PA,Delaware,39.9323,-75.5293,y8;PA,Delaware,39.9323,-75.5293,y8
-Charleston Southern University|SC,Charleston,32.9830,-80.0726,y11;SC,Charleston,32.9830,-80.0726,y11;SC,Charleston,32.9830,-80.0726,y11;SC,Charleston,32.9830,-80.0726,y11
-CHARLESTON SOUTHERN|SC,Charleston,32.9830,-80.0726,y11,Charleston Southern University;SC,Charleston,32.9830,-80.0726,y11,Charleston Southern University;SC,Charleston,32.9830,-80.0726,y11,Charleston Southern University;SC,Charleston,32.9830,-80.0726,y11,Charleston Southern University
-Chattanooga State Community College|TN,Hamilton,35.1002,-85.2374,y13;TN,Hamilton,35.1002,-85.2374,y13;TN,Hamilton,35.1002,-85.2374,y13;TN,Hamilton,35.1002,-85.2374,y13
-Christian Brothers University|TN,Shelby,35.1274,-89.9832,y11;TN,Shelby,35.1274,-89.9832,y11;TN,Shelby,35.1274,-89.9832,y11;TN,Shelby,35.1274,-89.9832,y11
-Champlain College|VT,Chittenden,44.4733,-73.2027,y11;VT,Chittenden,44.4733,-73.2027,y11;VT,Chittenden,44.4733,-73.2027,y11;VT,Chittenden,44.4733,-73.2027,y11
-Christopher Newport University|VA,Newport News (city),37.0625,-76.4944,y11;VA,Newport News (city),37.0625,-76.4944,y11;VA,Newport News (city),37.0625,-76.4944,y11;VA,Newport News (city),37.0625,-76.4944,y11
-Chippewa Valley Technical College|WI,Eau Claire,44.7949,-91.5057,y13;WI,Eau Claire,44.7949,-91.5057,y13;WI,Eau Claire,44.7949,-91.5057,y13;WI,Eau Claire,44.7949,-91.5057,y13
-Chandler-Gilbert Community College|AZ,Maricopa,33.2939,-111.7959,y14;AZ,Maricopa,33.2939,-111.7959,y14;AZ,Maricopa,33.2939,-111.7959,y14;AZ,Maricopa,33.2939,-111.7959,y14
-Chicago School-College of Nursing|TX,Collin,32.9798,-96.7572,y8;TX,Collin,32.9798,-96.7572,y8;TX,Collin,32.9798,-96.7572,y8;TX,Collin,32.9798,-96.7572,y8
-Chicago School of Professional Psychology-College of Nursing|TX,Collin,32.9798,-96.7572,y8,Chicago School-College of Nursing;TX,Collin,32.9798,-96.7572,y8,Chicago School-College of Nursing;TX,Collin,32.9798,-96.7572,y8,Chicago School-College of Nursing;TX,Collin,32.9798,-96.7572,y8,Chicago School-College of Nursing
-Charlotte Christian College and Theological Seminary|NC,Mecklenburg,35.1597,-80.7372,y8;NC,Mecklenburg,35.1597,-80.7372,y8;NC,Mecklenburg,35.1597,-80.7372,y8;NC,Mecklenburg,35.1597,-80.7372,y8
-Chicago School at Anaheim|CA,Orange,33.8046,-117.8823,y8;CA,Orange,33.8046,-117.8823,y8;CA,Orange,33.8046,-117.8823,y8;CA,Orange,33.8046,-117.8823,y8
-Chicago School at Los Angeles|CA,Los Angeles,34.0495,-118.2570,y11;CA,Los Angeles,34.0495,-118.2570,y11;CA,Los Angeles,34.0495,-118.2570,y11;CA,Los Angeles,34.0495,-118.2570,y11
-Chicago School at Washington DC|DC,District of Columbia,38.9016,-77.0331,y8;DC,District of Columbia,38.9016,-77.0331,y8;DC,District of Columbia,38.9016,-77.0331,y8;DC,District of Columbia,38.9016,-77.0331,y8
-Chicago School at Xavier University of Louisiana|LA,Orleans,29.9642,-90.1073,y8;LA,Orleans,29.9642,-90.1073,y8;LA,Orleans,29.9642,-90.1073,y8;LA,Orleans,29.9642,-90.1073,y8
-Chicago School at San Diego|CA,San Diego,32.7186,-117.1671,y8;CA,San Diego,32.7186,-117.1671,y8;CA,San Diego,32.7186,-117.1671,y8;CA,San Diego,32.7186,-117.1671,y8
-Champion Christian College|AR,Garland,34.4996,-93.0659,y8;AR,Garland,34.4996,-93.0659,y8;AR,Garland,34.4996,-93.0659,y8;AR,Garland,34.4996,-93.0659,y8
-Chicago School at Dallas|TX,Denton,33.0216,-96.8327,y8;TX,Denton,33.0216,-96.8327,y8;TX,Denton,33.0216,-96.8327,y8;TX,Denton,33.0216,-96.8327,y8
-Chicago School of Professional Psychology at Dallas|TX,Denton,33.0216,-96.8327,y8,Chicago School at Dallas;TX,Denton,33.0216,-96.8327,y8,Chicago School at Dallas;TX,Denton,33.0216,-96.8327,y8,Chicago School at Dallas;TX,Denton,33.0216,-96.8327,y8,Chicago School at Dallas
-Christ Mission College|TX,Bexar,29.5434,-98.7070,y8;TX,Bexar,29.5434,-98.7070,y8;TX,Bexar,29.5434,-98.7070,y8;TX,Bexar,29.5434,-98.7070,y8
-Cherryville Downtown|NC,Gaston,35.3796,-81.3787,z9;NC,Gaston,35.3796,-81.3787,z9;NC,Gaston,35.3796,-81.3787,z9;NC,Gaston,35.3796,-81.3787,z9
-Charlton-King-Vandam|NY,New York,40.7274,-74.0040,z9;NY,New York,40.7274,-74.0037,z9;NY,New York,40.7274,-74.0037,z9;NY,New York,40.7274,-74.0037,z9
-Chaires Community|FL,Leon,30.4370,-84.1191,z9;FL,Leon,30.4370,-84.1191,z9;FL,Leon,30.4370,-84.1191,z9
-Chautauqua Institution|NY,Chautauqua,42.2093,-79.4671,z9;NY,Chautauqua,42.2093,-79.4671,z9;NY,Chautauqua,42.2093,-79.4671,z9
-Cherry Valley Village|NY,Otsego,42.7980,-74.7501,z9;NY,Otsego,42.7980,-74.7501,z9;NY,Otsego,42.7980,-74.7501,z9
-Chili-West|NY,Monroe,43.1478,-77.6437,z9;NY,Monroe,43.1478,-77.6437,z9;NY,Monroe,43.1478,-77.6437,z9
-Chilton Avenue-Orchard Parkway|NY,Niagara,43.1022,-79.0548,z9;NY,Niagara,43.1022,-79.0548,z9;NY,Niagara,43.1022,-79.0548,z9
-Chinatown and Little Italy|NY,New York,40.7212,-73.9967,z9;NY,New York,40.7212,-73.9967,z9;NY,New York,40.7212,-73.9967,z9
-Church Park|NY,Orange,41.4042,-74.3220,z9;NY,Orange,41.4042,-74.3220,z9;NY,Orange,41.4042,-74.3220,z9
-Churchill Park|NY,Delaware,42.4153,-74.6257,z9;NY,Delaware,42.4153,-74.6257,z9;NY,Delaware,42.4153,-74.6257,z9
-Chandler Court and Pollard Park|VA,Williamsburg (city),37.2680,-76.7097,z9;VA,Williamsburg (city),37.2680,-76.7097,z9;VA,Williamsburg (city),37.2680,-76.7097,z9
-Charlottesville Downtown Mall|VA,Charlottesville (city),38.0301,-78.4793,z9;VA,Charlottesville (city),38.0301,-78.4793,z9;VA,Charlottesville (city),38.0301,-78.4793,z9
-Chase City Warehouse and|VA,Mecklenburg,36.7996,-78.4590,z9;VA,Mecklenburg,36.7996,-78.4590,z9;VA,Mecklenburg,36.7996,-78.4590,z9
-Chesterfield Highlands|VA,Colonial Heights (city),37.2477,-77.4077,z9;VA,Colonial Heights (city),37.2477,-77.4077,z9;VA,Colonial Heights (city),37.2477,-77.4077,z9
-Chestnut Hill-Plateau|VA,Richmond,37.5633,-77.4211,z9;VA,Richmond,37.5633,-77.4211,z9;VA,Richmond,37.5633,-77.4211,z9
-Christiansburg Downtown|VA,Montgomery,37.1296,-80.4105,z9;VA,Montgomery,37.1296,-80.4105,z9;VA,Montgomery,37.1296,-80.4105,z9
-Church Hill North|VA,Richmond (city),37.5330,-77.4156,z9;VA,Richmond (city),37.5330,-77.4156,z9;VA,Richmond (city),37.5330,-77.4156,z9
+Chattahoochee Valley Community College|AL,Russell,32.4239,-85.0315,y11
+Chabot College|CA,Alameda,37.6425,-122.1056,y14
+Chaffey College|CA,San Bernardino,34.1477,-117.5739,y15
+Chapman University|CA,Orange,33.7930,-117.8525,y13
+Charles R Drew University of Medicine and Science|CA,Los Angeles,33.9257,-118.2428,y8
+Church Divinity School of the Pacific|CA,Alameda,37.8762,-122.2611,y8
+CHC--Crafton Hills College|CA,San Bernardino,34.0392,-117.1012,y13,Crafton Hills College
+Charter Oak State College|CT,Capitol,41.6668,-72.7812,y11
+Chipola College|FL,Jackson,30.7892,-85.2314,y11
+Chipola Junior College|FL,Jackson,30.7892,-85.2314,y11,Chipola College
+Chattahoochee Technical College|GA,Cobb,33.9291,-84.5537,y14
+Chaminade University of Honolulu|HI,,21.2900,-157.8079,y11
+Chicago School at Chicago|IL,Cook,41.8883,-87.6338,y11
+Chicago State University|IL,Cook,41.7184,-87.6094,y11
+Chicago Theological Seminary|IL,Cook,41.7857,-87.5912,y8
+Champaign-Urbana|IL,Champaign,40.1047,-88.2291,y15,University of Illinois Urbana at Champaign
+Champagne-Urbana|IL,Champaign,40.1047,-88.2291,y15,University of Illinois Urbana at Champaign
+Christian Theological Seminary|IN,Marion,39.8327,-86.1786,y8
+Chesapeake College|MD,Talbot,38.9522,-76.0837,y11
+Charles Stewart Mott Community College|MI,Genesee,43.0199,-83.6724,y13,Mott Community College
+Chief Dull Knife College|MT,Rosebud,45.6256,-106.6646,y8
+Chadron State College|NE,Dawes,42.8199,-103.0016,y11
+CHI Health School of Radiologic Technology|NE,Douglas,41.3221,-96.0204,y8
+Chowan University|NC,Hertford,36.4363,-77.0991,y8
+Christ College of Nursing and Health Sciences|OH,Hamilton,39.1218,-84.5096,y8
+Chemeketa Community College|OR,Marion,44.9787,-122.9781,y13
+Chatham University|PA,Allegheny,40.4484,-79.9261,y11
+Chestnut Hill College|PA,Montgomery,40.0868,-75.2287,y11
+CHC|PA,Montgomery,40.0868,-75.2287,y11,Chestnut Hill College
+Cheyney University of Pennsylvania|PA,Delaware,39.9323,-75.5293,y8
+Charleston Southern University|SC,Charleston,32.9830,-80.0726,y11
+CHARLESTON SOUTHERN|SC,Charleston,32.9830,-80.0726,y11,Charleston Southern University
+Chattanooga State Community College|TN,Hamilton,35.1002,-85.2374,y13
+Christian Brothers University|TN,Shelby,35.1274,-89.9832,y11
+Champlain College|VT,Chittenden,44.4733,-73.2027,y11
+Christopher Newport University|VA,Newport News (city),37.0625,-76.4944,y11
+Chippewa Valley Technical College|WI,Eau Claire,44.7949,-91.5057,y13
+Chandler-Gilbert Community College|AZ,Maricopa,33.2939,-111.7959,y14
+Chicago School-College of Nursing|TX,Collin,32.9798,-96.7572,y8
+Chicago School of Professional Psychology-College of Nursing|TX,Collin,32.9798,-96.7572,y8,Chicago School-College of Nursing
+Charlotte Christian College and Theological Seminary|NC,Mecklenburg,35.1597,-80.7372,y8
+Chicago School at Anaheim|CA,Orange,33.8046,-117.8823,y8
+Chicago School at Los Angeles|CA,Los Angeles,34.0495,-118.2570,y11
+Chicago School at Washington DC|DC,District of Columbia,38.9016,-77.0331,y8
+Chicago School at Xavier University of Louisiana|LA,Orleans,29.9642,-90.1073,y8
+Chicago School at San Diego|CA,San Diego,32.7186,-117.1671,y8
+Champion Christian College|AR,Garland,34.4996,-93.0659,y8
+Chicago School at Dallas|TX,Denton,33.0216,-96.8327,y8
+Chicago School of Professional Psychology at Dallas|TX,Denton,33.0216,-96.8327,y8,Chicago School at Dallas
+Christ Mission College|TX,Bexar,29.5434,-98.7070,y8
+Cherryville Downtown|NC,Gaston,35.3796,-81.3787,z9
+Charlton-King-Vandam|NY,New York,40.7274,-74.0040,z9;NY,New York,40.7274,-74.0037,z9
+Chaires Community|FL,Leon,30.4370,-84.1191,z9
+Chautauqua Institution|NY,Chautauqua,42.2093,-79.4671,z9
+Cherry Valley Village|NY,Otsego,42.7980,-74.7501,z9
+Chili-West|NY,Monroe,43.1478,-77.6437,z9
+Chilton Avenue-Orchard Parkway|NY,Niagara,43.1022,-79.0548,z9
+Chinatown and Little Italy|NY,New York,40.7212,-73.9967,z9
+Church Park|NY,Orange,41.4042,-74.3220,z9
+Churchill Park|NY,Delaware,42.4153,-74.6257,z9
+Chandler Court and Pollard Park|VA,Williamsburg (city),37.2680,-76.7097,z9
+Charlottesville Downtown Mall|VA,Charlottesville (city),38.0301,-78.4793,z9
+Chase City Warehouse and|VA,Mecklenburg,36.7996,-78.4590,z9
+Chesterfield Highlands|VA,Colonial Heights (city),37.2477,-77.4077,z9
+Chestnut Hill-Plateau|VA,Richmond,37.5633,-77.4211,z9
+Christiansburg Downtown|VA,Montgomery,37.1296,-80.4105,z9
+Church Hill North|VA,Richmond (city),37.5330,-77.4156,z9

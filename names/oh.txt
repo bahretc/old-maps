@@ -24,31 +24,31 @@ Ohmer Park|OH,Montgomery,39.7417,-84.1522,0
 Ohoopee|GA,Toombs,32.1802,-82.2196,7
 Ohop|WA,Pierce,46.9457,-122.1907,0
 Ohop Bob|WA,Pierce,46.8720,-122.3382,0
-Ohlone College|CA,Alameda,37.5299,-121.9118,y13;CA,Alameda,37.5299,-121.9118,y13;CA,Alameda,37.5299,-121.9118,y13;CA,Alameda,37.5299,-121.9118,y13
-OHCC|MN,Beltrami,47.4258,-94.9015,y8,Oak Hills Christian College;MN,Beltrami,47.4258,-94.9015,y8,Oak Hills Christian College;MN,Beltrami,47.4258,-94.9015,y8,Oak Hills Christian College;MN,Beltrami,47.4258,-94.9015,y8,Oak Hills Christian College
-Ohr Hameir Theological Seminary|NY,Westchester,41.2687,-73.8898,y8;NY,Westchester,41.2687,-73.8898,y8;NY,Westchester,41.2687,-73.8898,y8;NY,Westchester,41.2687,-73.8898,y8
-Ohio Christian University|OH,Pickaway,39.6132,-82.9049,y11;OH,Pickaway,39.6132,-82.9049,y11;OH,Pickaway,39.6132,-82.9049,y11;OH,Pickaway,39.6132,-82.9049,y11
-Ohio Dominican University|OH,Franklin,39.9928,-82.9407,y11;OH,Franklin,39.9928,-82.9407,y11;OH,Franklin,39.9928,-82.9407,y11;OH,Franklin,39.9928,-82.9407,y11
-Ohio Northern University|OH,Hardin,40.7662,-83.8274,y11;OH,Hardin,40.7662,-83.8274,y11;OH,Hardin,40.7662,-83.8274,y11;OH,Hardin,40.7662,-83.8274,y11
-Ohio State University Agricultural Technical Institute|OH,Wayne,40.7752,-81.9229,y8;OH,Wayne,40.7752,-81.9229,y8;OH,Wayne,40.7752,-81.9229,y8;OH,Wayne,40.7752,-81.9229,y8
-Ohio State University at Lima Campus|OH,Allen,40.7385,-84.0238,y8;OH,Allen,40.7385,-84.0238,y8;OH,Allen,40.7385,-84.0238,y8;OH,Allen,40.7385,-84.0238,y8
-Ohio State University-Lima Campus|OH,Allen,40.7385,-84.0238,y8,Ohio State University at Lima Campus;OH,Allen,40.7385,-84.0238,y8,Ohio State University at Lima Campus;OH,Allen,40.7385,-84.0238,y8,Ohio State University at Lima Campus;OH,Allen,40.7385,-84.0238,y8,Ohio State University at Lima Campus
-Ohio State University at Mansfield Campus|OH,Richland,40.7965,-82.5802,y8;OH,Richland,40.7965,-82.5802,y8;OH,Richland,40.7965,-82.5802,y8;OH,Richland,40.7965,-82.5802,y8
-Ohio State University-Mansfield Campus|OH,Richland,40.7965,-82.5802,y8,Ohio State University at Mansfield Campus;OH,Richland,40.7965,-82.5802,y8,Ohio State University at Mansfield Campus;OH,Richland,40.7965,-82.5802,y8,Ohio State University at Mansfield Campus;OH,Richland,40.7965,-82.5802,y8,Ohio State University at Mansfield Campus
-Ohio State University at Marion Campus|OH,Marion,40.5778,-83.0906,y8;OH,Marion,40.5778,-83.0906,y8;OH,Marion,40.5778,-83.0906,y8;OH,Marion,40.5778,-83.0906,y8
-Ohio State University-Marion Campus|OH,Marion,40.5778,-83.0906,y8,Ohio State University at Marion Campus;OH,Marion,40.5778,-83.0906,y8,Ohio State University at Marion Campus;OH,Marion,40.5778,-83.0906,y8,Ohio State University at Marion Campus;OH,Marion,40.5778,-83.0906,y8,Ohio State University at Marion Campus
-Ohio State University at Newark Campus|OH,Licking,40.0693,-82.4474,y11;OH,Licking,40.0693,-82.4474,y11;OH,Licking,40.0693,-82.4474,y11;OH,Licking,40.0693,-82.4474,y11
-Ohio State University-Newark Campus|OH,Licking,40.0693,-82.4474,y11,Ohio State University at Newark Campus;OH,Licking,40.0693,-82.4474,y11,Ohio State University at Newark Campus;OH,Licking,40.0693,-82.4474,y11,Ohio State University at Newark Campus;OH,Licking,40.0693,-82.4474,y11,Ohio State University at Newark Campus
-Ohio State University|OH,Franklin,39.9998,-83.0075,y15;OH,Franklin,39.9998,-83.0075,y15;OH,Franklin,39.9998,-83.0075,y15;OH,Franklin,39.9998,-83.0075,y15
-Ohio State University-Main Campus|OH,Franklin,39.9998,-83.0075,y15,Ohio State University;OH,Franklin,39.9998,-83.0075,y15,Ohio State University;OH,Franklin,39.9998,-83.0075,y15,Ohio State University;OH,Franklin,39.9998,-83.0075,y15,Ohio State University
-Ohio University-Eastern Campus|OH,Belmont,40.0734,-80.9761,y11;OH,Belmont,40.0734,-80.9761,y11;OH,Belmont,40.0734,-80.9761,y11;OH,Belmont,40.0734,-80.9761,y11
-Ohio University-Chillicothe Campus|OH,Ross,39.3294,-83.0022,y11;OH,Ross,39.3294,-83.0022,y11;OH,Ross,39.3294,-83.0022,y11;OH,Ross,39.3294,-83.0022,y11
-Ohio University-Southern Campus|OH,Lawrence,38.5248,-82.6669,y11;OH,Lawrence,38.5248,-82.6669,y11;OH,Lawrence,38.5248,-82.6669,y11;OH,Lawrence,38.5248,-82.6669,y11
-Ohio University-Lancaster Campus|OH,Fairfield,39.7388,-82.5861,y11;OH,Fairfield,39.7388,-82.5861,y11;OH,Fairfield,39.7388,-82.5861,y11;OH,Fairfield,39.7388,-82.5861,y11
-Ohio University|OH,Athens,39.3268,-82.1010,y15;OH,Athens,39.3268,-82.1010,y15;OH,Athens,39.3268,-82.1010,y15;OH,Athens,39.3268,-82.1010,y15
-Ohio University-Main Campus|OH,Athens,39.3268,-82.1010,y15,Ohio University;OH,Athens,39.3268,-82.1010,y15,Ohio University;OH,Athens,39.3268,-82.1010,y15,Ohio University;OH,Athens,39.3268,-82.1010,y15,Ohio University
-Ohio University-Zanesville Campus|OH,Muskingum,39.9610,-82.0311,y11;OH,Muskingum,39.9610,-82.0311,y11;OH,Muskingum,39.9610,-82.0311,y11;OH,Muskingum,39.9610,-82.0311,y11
-Ohio Wesleyan University|OH,Delaware,40.2960,-83.0698,y11;OH,Delaware,40.2960,-83.0698,y11;OH,Delaware,40.2960,-83.0698,y11;OH,Delaware,40.2960,-83.0698,y11
-OHSU|OR,Multnomah,45.4988,-122.6861,y11,Oregon Health & Science University;OR,Multnomah,45.4988,-122.6861,y11,Oregon Health & Science University;OR,Multnomah,45.4988,-122.6861,y11,Oregon Health & Science University;OR,Multnomah,45.4988,-122.6861,y11,Oregon Health & Science University
-Ohio Institute of Allied Health|OH,Montgomery,39.8455,-84.1408,y8;OH,Montgomery,39.8455,-84.1408,y8;OH,Montgomery,39.8455,-84.1408,y8;OH,Montgomery,39.8455,-84.1408,y8
-Ohel Margulia Seminary|NY,Rockland,41.1218,-74.0652,y8;NY,Rockland,41.1218,-74.0652,y8;NY,Rockland,41.1218,-74.0652,y8;NY,Rockland,41.1218,-74.0652,y8
+Ohlone College|CA,Alameda,37.5299,-121.9118,y13
+OHCC|MN,Beltrami,47.4258,-94.9015,y8,Oak Hills Christian College
+Ohr Hameir Theological Seminary|NY,Westchester,41.2687,-73.8898,y8
+Ohio Christian University|OH,Pickaway,39.6132,-82.9049,y11
+Ohio Dominican University|OH,Franklin,39.9928,-82.9407,y11
+Ohio Northern University|OH,Hardin,40.7662,-83.8274,y11
+Ohio State University Agricultural Technical Institute|OH,Wayne,40.7752,-81.9229,y8
+Ohio State University at Lima Campus|OH,Allen,40.7385,-84.0238,y8
+Ohio State University-Lima Campus|OH,Allen,40.7385,-84.0238,y8,Ohio State University at Lima Campus
+Ohio State University at Mansfield Campus|OH,Richland,40.7965,-82.5802,y8
+Ohio State University-Mansfield Campus|OH,Richland,40.7965,-82.5802,y8,Ohio State University at Mansfield Campus
+Ohio State University at Marion Campus|OH,Marion,40.5778,-83.0906,y8
+Ohio State University-Marion Campus|OH,Marion,40.5778,-83.0906,y8,Ohio State University at Marion Campus
+Ohio State University at Newark Campus|OH,Licking,40.0693,-82.4474,y11
+Ohio State University-Newark Campus|OH,Licking,40.0693,-82.4474,y11,Ohio State University at Newark Campus
+Ohio State University|OH,Franklin,39.9998,-83.0075,y15
+Ohio State University-Main Campus|OH,Franklin,39.9998,-83.0075,y15,Ohio State University
+Ohio University-Eastern Campus|OH,Belmont,40.0734,-80.9761,y11
+Ohio University-Chillicothe Campus|OH,Ross,39.3294,-83.0022,y11
+Ohio University-Southern Campus|OH,Lawrence,38.5248,-82.6669,y11
+Ohio University-Lancaster Campus|OH,Fairfield,39.7388,-82.5861,y11
+Ohio University|OH,Athens,39.3268,-82.1010,y15
+Ohio University-Main Campus|OH,Athens,39.3268,-82.1010,y15,Ohio University
+Ohio University-Zanesville Campus|OH,Muskingum,39.9610,-82.0311,y11
+Ohio Wesleyan University|OH,Delaware,40.2960,-83.0698,y11
+OHSU|OR,Multnomah,45.4988,-122.6861,y11,Oregon Health & Science University
+Ohio Institute of Allied Health|OH,Montgomery,39.8455,-84.1408,y8
+Ohel Margulia Seminary|NY,Rockland,41.1218,-74.0652,y8

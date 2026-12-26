@@ -42,7 +42,7 @@ Jugs Corners|OH,Morrow,40.6809,-82.6455,0
 Jugtown|MD,Washington,39.6126,-77.5939,8;NC,Buncombe,35.5576,-82.7229,0;NC,Moore,35.5082,-79.6500,0;PA,Blair,40.3362,-78.3270,6;PA,Bucks,40.5373,-75.0754,0;PA,Franklin,39.8418,-77.6050,0
 Jugville|KY,Grayson,37.4631,-86.5989,0;MI,Newaygo,43.5342,-85.8606,0
 Juhl|MI,Sanilac,43.3597,-82.9463,0
-Juilliard|TX,Potter,35.3187,-101.8096,0;NY,New York,40.7737,-73.9829,y11,Juilliard School;NY,New York,40.7737,-73.9829,y11,Juilliard School;NY,New York,40.7737,-73.9829,y11,Juilliard School;NY,New York,40.7737,-73.9829,y11,Juilliard School
+Juilliard|TX,Potter,35.3187,-101.8096,0;NY,New York,40.7737,-73.9829,y11,Juilliard School
 Jules|IL,Cass,39.9681,-90.2604,0
 Jules Verne Park|FL,Hillsborough,27.8885,-82.4839,0
 Julesburg|CO,Sedgwick,40.9883,-102.2644,10;MO,Schuyler,40.4617,-92.6060,0
@@ -153,9 +153,9 @@ Justisville|VA,Accomack,37.7960,-75.6860,0
 Justus|OH,Stark,40.7045,-81.5790,0;PA,Lackawanna,41.5023,-75.6399,0
 Jutkosky Court|NY,Columbia,42.2147,-73.7478,0
 Jutland|NJ,Hunterdon,40.6229,-74.9643,0
-JU|FL,Duval,30.3532,-81.6046,y11,Jacksonville University;FL,Duval,30.3532,-81.6046,y11,Jacksonville University;FL,Duval,30.3532,-81.6046,y11,Jacksonville University;FL,Duval,30.3532,-81.6046,y11,Jacksonville University
-Judson University|IL,Kane,42.0618,-88.2913,y8;IL,Kane,42.0618,-88.2913,y8;IL,Kane,42.0618,-88.2913,y8;IL,Kane,42.0618,-88.2913,y8
-Juilliard School|NY,New York,40.7737,-73.9829,y11;NY,New York,40.7737,-73.9829,y11;NY,New York,40.7737,-73.9829,y11;NY,New York,40.7737,-73.9829,y11
-Juniata College|PA,Huntingdon,40.5005,-78.0173,y11;PA,Huntingdon,40.5005,-78.0173,y11;PA,Huntingdon,40.5005,-78.0173,y11;PA,Huntingdon,40.5005,-78.0173,y11
-Jung Tao School of Classical Chinese Medicine|NC,Watauga,36.2632,-81.7853,y8;NC,Watauga,36.2632,-81.7853,y8;NC,Watauga,36.2632,-81.7853,y8;NC,Watauga,36.2632,-81.7853,y8
-Justice University|AZ,Maricopa,33.2656,-111.7874,y8;AZ,Maricopa,33.2656,-111.7874,y8;AZ,Maricopa,33.2656,-111.7874,y8;AZ,Maricopa,33.2656,-111.7874,y8
+JU|FL,Duval,30.3532,-81.6046,y11,Jacksonville University
+Judson University|IL,Kane,42.0618,-88.2913,y8
+Juilliard School|NY,New York,40.7737,-73.9829,y11
+Juniata College|PA,Huntingdon,40.5005,-78.0173,y11
+Jung Tao School of Classical Chinese Medicine|NC,Watauga,36.2632,-81.7853,y8
+Justice University|AZ,Maricopa,33.2656,-111.7874,y8

@@ -337,40 +337,40 @@ Inwood Terrace|TX,Harris,29.6718,-95.3526,0
 Inwood West|TX,Harris,29.8879,-95.4888,0
 Inyo County|CA,,36.511,-117.411,c
 Inyokern|CA,Kern,35.6469,-117.8126,13
-Indian River State College|FL,St. Lucie,27.4242,-80.3587,y14;FL,St. Lucie,27.4242,-80.3587,y14;FL,St. Lucie,27.4242,-80.3587,y14;FL,St. Lucie,27.4242,-80.3587,y14
-Interdenominational Theological Center|GA,Fulton,33.7523,-84.4092,y8;GA,Fulton,33.7523,-84.4092,y8;GA,Fulton,33.7523,-84.4092,y8;GA,Fulton,33.7523,-84.4092,y8
-Institute for Clinical Social Work|IL,Cook,41.9724,-87.6628,y8;IL,Cook,41.9724,-87.6628,y8;IL,Cook,41.9724,-87.6628,y8;IL,Cook,41.9724,-87.6628,y8
-Indiana University-Indianapolis|IN,Marion,39.7729,-86.1722,y15;IN,Marion,39.7729,-86.1722,y15;IN,Marion,39.7729,-86.1722,y15;IN,Marion,39.7729,-86.1722,y15
-Indiana Institute of Technology|IN,Allen,41.0784,-85.1165,y11;IN,Allen,41.0784,-85.1165,y11;IN,Allen,41.0784,-85.1165,y11;IN,Allen,41.0784,-85.1165,y11
-Indiana Tech|IN,Allen,41.0784,-85.1165,y11,Indiana Institute of Technology;IN,Allen,41.0784,-85.1165,y11,Indiana Institute of Technology;IN,Allen,41.0784,-85.1165,y11,Indiana Institute of Technology;IN,Allen,41.0784,-85.1165,y11,Indiana Institute of Technology
-Indiana State University|IN,Vigo,39.4691,-87.4078,y13;IN,Vigo,39.4691,-87.4078,y13;IN,Vigo,39.4691,-87.4078,y13;IN,Vigo,39.4691,-87.4078,y13
-Indiana State ISU|IN,Vigo,39.4691,-87.4078,y13,Indiana State University;IN,Vigo,39.4691,-87.4078,y13,Indiana State University;IN,Vigo,39.4691,-87.4078,y13,Indiana State University;IN,Vigo,39.4691,-87.4078,y13,Indiana State University
-Indiana University-Kokomo|IN,Howard,40.4601,-86.1320,y11;IN,Howard,40.4601,-86.1320,y11;IN,Howard,40.4601,-86.1320,y11;IN,Howard,40.4601,-86.1320,y11
-Indiana University-South Bend|IN,St. Joseph,41.6653,-86.2220,y11;IN,St. Joseph,41.6653,-86.2220,y11;IN,St. Joseph,41.6653,-86.2220,y11;IN,St. Joseph,41.6653,-86.2220,y11
-Indiana University-Bloomington|IN,Monroe,39.1661,-86.5266,y15;IN,Monroe,39.1661,-86.5266,y15;IN,Monroe,39.1661,-86.5266,y15;IN,Monroe,39.1661,-86.5266,y15
-Indiana University-Northwest|IN,Lake,41.5573,-87.3372,y11;IN,Lake,41.5573,-87.3372,y11;IN,Lake,41.5573,-87.3372,y11;IN,Lake,41.5573,-87.3372,y11
-Indiana University-Southeast|IN,Floyd,38.3452,-85.8200,y11;IN,Floyd,38.3452,-85.8200,y11;IN,Floyd,38.3452,-85.8200,y11;IN,Floyd,38.3452,-85.8200,y11
-Indiana University-East|IN,Wayne,39.8687,-84.8819,y11;IN,Wayne,39.8687,-84.8819,y11;IN,Wayne,39.8687,-84.8819,y11;IN,Wayne,39.8687,-84.8819,y11
-Indiana Wesleyan University-Marion|IN,Grant,40.5179,-85.6675,y11;IN,Grant,40.5179,-85.6675,y11;IN,Grant,40.5179,-85.6675,y11;IN,Grant,40.5179,-85.6675,y11
-Indian Hills Community College|IA,Wapello,41.0451,-92.3947,y11;IA,Wapello,41.0451,-92.3947,y11;IA,Wapello,41.0451,-92.3947,y11;IA,Wapello,41.0451,-92.3947,y11
-Indian Hills College|IA,Wapello,41.0451,-92.3947,y11,Indian Hills Community College;IA,Wapello,41.0451,-92.3947,y11,Indian Hills Community College;IA,Wapello,41.0451,-92.3947,y11,Indian Hills Community College;IA,Wapello,41.0451,-92.3947,y11,Indian Hills Community College
-Independence Community College|KS,Montgomery,37.1956,-95.7205,y8;KS,Montgomery,37.1956,-95.7205,y8;KS,Montgomery,37.1956,-95.7205,y8;KS,Montgomery,37.1956,-95.7205,y8
-Inc|MI,Wayne,42.3752,-83.1117,y8,Sacred Heart Major Seminary;MO,Jackson,39.1012,-94.5695,y8,City Vision University;FL,Hillsborough,28.0188,-82.5824,y8,Faith Theological Seminary and Christian College;MI,Wayne,42.3752,-83.1117,y8,Sacred Heart Major Seminary;MO,Jackson,39.1012,-94.5695,y8,City Vision University;FL,Hillsborough,28.0188,-82.5824,y8,Faith Theological Seminary and Christian College;MI,Wayne,42.3752,-83.1117,y8,Sacred Heart Major Seminary;MO,Jackson,39.1012,-94.5695,y8,City Vision University;FL,Hillsborough,28.0188,-82.5824,y8,Faith Theological Seminary and Christian College;MI,Wayne,42.3752,-83.1117,y8,Sacred Heart Major Seminary;MO,Jackson,39.1012,-94.5695,y8,City Vision University;FL,Hillsborough,28.0188,-82.5824,y8,Faith Theological Seminary and Christian College
-Inver Hills Community College|MN,Dakota,44.8286,-93.0553,y11;MN,Dakota,44.8286,-93.0553,y11;MN,Dakota,44.8286,-93.0553,y11;MN,Dakota,44.8286,-93.0553,y11
-Institute of American Indian Arts|NM,Santa Fe,35.5866,-106.0100,y8,Institute of American Indian and Alaska Native Culture and Arts Development;NM,Santa Fe,35.5866,-106.0100,y8,Institute of American Indian and Alaska Native Culture and Arts Development;NM,Santa Fe,35.5866,-106.0100,y8,Institute of American Indian and Alaska Native Culture and Arts Development;NM,Santa Fe,35.5866,-106.0100,y8,Institute of American Indian and Alaska Native Culture and Arts Development
-Indiana University of Pennsylvania|PA,Indiana,40.6175,-79.1593,y13;PA,Indiana,40.6175,-79.1593,y13;PA,Indiana,40.6175,-79.1593,y13;PA,Indiana,40.6175,-79.1593,y13
-Indiana University of Pennsylvania-Main Campus|PA,Indiana,40.6175,-79.1593,y13,Indiana University of Pennsylvania;PA,Indiana,40.6175,-79.1593,y13,Indiana University of Pennsylvania;PA,Indiana,40.6175,-79.1593,y13,Indiana University of Pennsylvania;PA,Indiana,40.6175,-79.1593,y13,Indiana University of Pennsylvania
-Incarnate Word|TX,Bexar,29.4671,-98.4658,y13,University of the Incarnate Word;TX,Bexar,29.4671,-98.4658,y13,University of the Incarnate Word;TX,Bexar,29.4671,-98.4658,y13,University of the Incarnate Word;TX,Bexar,29.4671,-98.4658,y13,University of the Incarnate Word
-Incarnate|TX,Bexar,29.4671,-98.4658,y13,University of the Incarnate Word;TX,Bexar,29.4671,-98.4658,y13,University of the Incarnate Word;TX,Bexar,29.4671,-98.4658,y13,University of the Incarnate Word;TX,Bexar,29.4671,-98.4658,y13,University of the Incarnate Word
-International Baptist College and Seminary|AZ,Maricopa,33.2738,-111.8796,y8;AZ,Maricopa,33.2738,-111.8796,y8;AZ,Maricopa,33.2738,-111.8796,y8;AZ,Maricopa,33.2738,-111.8796,y8
-International Institute for Restorative Practices|PA,Northampton,40.6213,-75.3822,y8;PA,Northampton,40.6213,-75.3822,y8;PA,Northampton,40.6213,-75.3822,y8;PA,Northampton,40.6213,-75.3822,y8
-Institute of Taoist Education and Acupuncture|CO,Boulder,39.9877,-105.1394,y8;CO,Boulder,39.9877,-105.1394,y8;CO,Boulder,39.9877,-105.1394,y8;CO,Boulder,39.9877,-105.1394,y8
-Institute of World Politics|DC,District of Columbia,38.9105,-77.0361,y8;DC,District of Columbia,38.9105,-77.0361,y8;DC,District of Columbia,38.9105,-77.0361,y8;DC,District of Columbia,38.9105,-77.0361,y8
-Institute for Doctoral Studies in the Visual Arts|ME,Cumberland,43.6614,-70.2517,y8;ME,Cumberland,43.6614,-70.2517,y8;ME,Cumberland,43.6614,-70.2517,y8;ME,Cumberland,43.6614,-70.2517,y8
-Indiana Wesleyan University-National & Global|IN,Grant,40.5107,-85.6776,y14;IN,Grant,40.5107,-85.6776,y14;IN,Grant,40.5107,-85.6776,y14;IN,Grant,40.5107,-85.6776,y14
-Institute of Buddhist Studies|CA,Alameda,37.8667,-122.2661,y8;CA,Alameda,37.8667,-122.2661,y8;CA,Alameda,37.8667,-122.2661,y8;CA,Alameda,37.8667,-122.2661,y8
-Indiana Tech - CPS|IN,Allen,41.0784,-85.1165,y11,Indiana Institute of Technology-College of Professional Studies;IN,Allen,41.0784,-85.1165,y11,Indiana Institute of Technology-College of Professional Studies;IN,Allen,41.0784,-85.1165,y11,Indiana Institute of Technology-College of Professional Studies;IN,Allen,41.0784,-85.1165,y11,Indiana Institute of Technology-College of Professional Studies
-Institute of Lutheran Theology|SD,Brookings,44.3089,-96.7895,y8;SD,Brookings,44.3089,-96.7895,y8;SD,Brookings,44.3089,-96.7895,y8;SD,Brookings,44.3089,-96.7895,y8
-Indian Bible College|AZ,Coconino,35.2178,-111.6157,y8;AZ,Coconino,35.2178,-111.6157,y8;AZ,Coconino,35.2178,-111.6157,y8;AZ,Coconino,35.2178,-111.6157,y8
-Inspiration Heights|CA,San Diego,32.7499,-117.1850,z9;CA,San Diego,32.7499,-117.1850,z9;CA,San Diego,32.7499,-117.1850,z9
-Inglewood and Thurston|NY,Monroe,43.1405,-77.6531,z9;NY,Monroe,43.1405,-77.6531,z9;NY,Monroe,43.1405,-77.6531,z9
+Indian River State College|FL,St. Lucie,27.4242,-80.3587,y14
+Interdenominational Theological Center|GA,Fulton,33.7523,-84.4092,y8
+Institute for Clinical Social Work|IL,Cook,41.9724,-87.6628,y8
+Indiana University-Indianapolis|IN,Marion,39.7729,-86.1722,y15
+Indiana Institute of Technology|IN,Allen,41.0784,-85.1165,y11
+Indiana Tech|IN,Allen,41.0784,-85.1165,y11,Indiana Institute of Technology
+Indiana State University|IN,Vigo,39.4691,-87.4078,y13
+Indiana State ISU|IN,Vigo,39.4691,-87.4078,y13,Indiana State University
+Indiana University-Kokomo|IN,Howard,40.4601,-86.1320,y11
+Indiana University-South Bend|IN,St. Joseph,41.6653,-86.2220,y11
+Indiana University-Bloomington|IN,Monroe,39.1661,-86.5266,y15
+Indiana University-Northwest|IN,Lake,41.5573,-87.3372,y11
+Indiana University-Southeast|IN,Floyd,38.3452,-85.8200,y11
+Indiana University-East|IN,Wayne,39.8687,-84.8819,y11
+Indiana Wesleyan University-Marion|IN,Grant,40.5179,-85.6675,y11
+Indian Hills Community College|IA,Wapello,41.0451,-92.3947,y11
+Indian Hills College|IA,Wapello,41.0451,-92.3947,y11,Indian Hills Community College
+Independence Community College|KS,Montgomery,37.1956,-95.7205,y8
+Inc|MI,Wayne,42.3752,-83.1117,y8,Sacred Heart Major Seminary;MO,Jackson,39.1012,-94.5695,y8,City Vision University;FL,Hillsborough,28.0188,-82.5824,y8,Faith Theological Seminary and Christian College
+Inver Hills Community College|MN,Dakota,44.8286,-93.0553,y11
+Institute of American Indian Arts|NM,Santa Fe,35.5866,-106.0100,y8,Institute of American Indian and Alaska Native Culture and Arts Development
+Indiana University of Pennsylvania|PA,Indiana,40.6175,-79.1593,y13
+Indiana University of Pennsylvania-Main Campus|PA,Indiana,40.6175,-79.1593,y13,Indiana University of Pennsylvania
+Incarnate Word|TX,Bexar,29.4671,-98.4658,y13,University of the Incarnate Word
+Incarnate|TX,Bexar,29.4671,-98.4658,y13,University of the Incarnate Word
+International Baptist College and Seminary|AZ,Maricopa,33.2738,-111.8796,y8
+International Institute for Restorative Practices|PA,Northampton,40.6213,-75.3822,y8
+Institute of Taoist Education and Acupuncture|CO,Boulder,39.9877,-105.1394,y8
+Institute of World Politics|DC,District of Columbia,38.9105,-77.0361,y8
+Institute for Doctoral Studies in the Visual Arts|ME,Cumberland,43.6614,-70.2517,y8
+Indiana Wesleyan University-National & Global|IN,Grant,40.5107,-85.6776,y14
+Institute of Buddhist Studies|CA,Alameda,37.8667,-122.2661,y8
+Indiana Tech - CPS|IN,Allen,41.0784,-85.1165,y11,Indiana Institute of Technology-College of Professional Studies
+Institute of Lutheran Theology|SD,Brookings,44.3089,-96.7895,y8
+Indian Bible College|AZ,Coconino,35.2178,-111.6157,y8
+Inspiration Heights|CA,San Diego,32.7499,-117.1850,z9
+Inglewood and Thurston|NY,Monroe,43.1405,-77.6531,z9

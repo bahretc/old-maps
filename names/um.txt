@@ -10,22 +10,22 @@ Umpire|AR,Howard,34.2790,-94.0508,0;MO,Wright,37.1798,-92.6060,0
 Umpqua|OR,Douglas,43.3654,-123.4684,0
 Umpqua City|OR,Douglas,43.7096,-124.1651,x
 Umtanum|WA,Kittitas,46.8648,-120.4798,0
-UMA|ME,Kennebec,44.3377,-69.7964,y11,University of Maine at Augusta;ME,Kennebec,44.3377,-69.7964,y11,University of Maine at Augusta;ME,Kennebec,44.3377,-69.7964,y11,University of Maine at Augusta;ME,Kennebec,44.3377,-69.7964,y11,University of Maine at Augusta
-UMA-Bangor|ME,Kennebec,44.3377,-69.7964,y11,University of Maine at Augusta;ME,Kennebec,44.3377,-69.7964,y11,University of Maine at Augusta;ME,Kennebec,44.3377,-69.7964,y11,University of Maine at Augusta;ME,Kennebec,44.3377,-69.7964,y11,University of Maine at Augusta
-UMF|ME,Franklin,44.6669,-70.1471,y11,University of Maine at Farmington;ME,Franklin,44.6669,-70.1471,y11,University of Maine at Farmington;ME,Franklin,44.6669,-70.1471,y11,University of Maine at Farmington;ME,Franklin,44.6669,-70.1471,y11,University of Maine at Farmington
-UMFK|ME,Aroostook,47.2504,-68.5893,y11,University of Maine at Fort Kent;ME,Aroostook,47.2504,-68.5893,y11,University of Maine at Fort Kent;ME,Aroostook,47.2504,-68.5893,y11,University of Maine at Fort Kent;ME,Aroostook,47.2504,-68.5893,y11,University of Maine at Fort Kent
-UMPI|ME,Aroostook,46.6723,-68.0163,y11,University of Maine at Presque Isle;ME,Aroostook,46.6723,-68.0163,y11,University of Maine at Presque Isle;ME,Aroostook,46.6723,-68.0163,y11,University of Maine at Presque Isle;ME,Aroostook,46.6723,-68.0163,y11,University of Maine at Presque Isle
-UMGC|MD,Prince George's,38.9127,-76.8476,y15,University of Maryland Global Campus;MD,Prince George's,38.9127,-76.8476,y15,University of Maryland Global Campus;MD,Prince George's,38.9127,-76.8476,y15,University of Maryland Global Campus;MD,Prince George's,38.9127,-76.8476,y15,University of Maryland Global Campus
-UMBC|MD,Baltimore,39.2567,-76.7116,y14,University of Maryland at Baltimore County;MD,Baltimore,39.2567,-76.7116,y14,University of Maryland at Baltimore County;MD,Baltimore,39.2567,-76.7116,y14,University of Maryland at Baltimore County;MD,Baltimore,39.2567,-76.7116,y14,University of Maryland at Baltimore County
-UMES|MD,Somerset,38.2074,-75.6869,y11,University of Maryland Eastern Shore;MD,Somerset,38.2074,-75.6869,y11,University of Maryland Eastern Shore;MD,Somerset,38.2074,-75.6869,y11,University of Maryland Eastern Shore;MD,Somerset,38.2074,-75.6869,y11,University of Maryland Eastern Shore
-UMass Amherst|MA,Hampshire,42.3860,-72.5267,y15,University of Massachusetts at Amherst;MA,Hampshire,42.3860,-72.5267,y15,University of Massachusetts at Amherst;MA,Hampshire,42.3860,-72.5267,y15,University of Massachusetts at Amherst;MA,Hampshire,42.3860,-72.5267,y15,University of Massachusetts at Amherst
-UMass Dartmouth|MA,Bristol,41.6287,-71.0046,y13,University of Massachusetts at Dartmouth;MA,Bristol,41.6287,-71.0046,y13,University of Massachusetts at Dartmouth;MA,Bristol,41.6287,-71.0046,y13,University of Massachusetts at Dartmouth;MA,Bristol,41.6287,-71.0046,y13,University of Massachusetts at Dartmouth
-U Michigan Ann Arbor|MI,Washtenaw,42.2784,-83.7348,y15,University of Michigan at Ann Arbor;MI,Washtenaw,42.2784,-83.7348,y15,University of Michigan at Ann Arbor;MI,Washtenaw,42.2784,-83.7348,y15,University of Michigan at Ann Arbor;MI,Washtenaw,42.2784,-83.7348,y15,University of Michigan at Ann Arbor
-UM-Dearborn|MI,Wayne,42.3173,-83.2314,y13,University of Michigan at Dearborn;MI,Wayne,42.3173,-83.2314,y13,University of Michigan at Dearborn;MI,Wayne,42.3173,-83.2314,y13,University of Michigan at Dearborn;MI,Wayne,42.3173,-83.2314,y13,University of Michigan at Dearborn
-UM-Flint|MI,Genesee,43.0187,-83.6903,y13,University of Michigan at Flint;MI,Genesee,43.0187,-83.6903,y13,University of Michigan at Flint;MI,Genesee,43.0187,-83.6903,y13,University of Michigan at Flint;MI,Genesee,43.0187,-83.6903,y13,University of Michigan at Flint
-UM Western|MT,Beaverhead,45.2083,-112.6393,y11,University of Montana at Western;MT,Beaverhead,45.2083,-112.6393,y11,University of Montana at Western;MT,Beaverhead,45.2083,-112.6393,y11,University of Montana at Western;MT,Beaverhead,45.2083,-112.6393,y11,University of Montana at Western
-UMW|MT,Beaverhead,45.2083,-112.6393,y11,University of Montana at Western;MT,Beaverhead,45.2083,-112.6393,y11,University of Montana at Western;MT,Beaverhead,45.2083,-112.6393,y11,University of Montana at Western;MT,Beaverhead,45.2083,-112.6393,y11,University of Montana at Western
-UMSV|NY,Westchester,40.9137,-73.9089,y11,University of Mount Saint Vincent;NY,Westchester,40.9137,-73.9089,y11,University of Mount Saint Vincent;NY,Westchester,40.9137,-73.9089,y11,University of Mount Saint Vincent;NY,Westchester,40.9137,-73.9089,y11,University of Mount Saint Vincent
-UMary|ND,Morton,46.7238,-100.7527,y11,University of Mary;ND,Morton,46.7238,-100.7527,y11,University of Mary;ND,Morton,46.7238,-100.7527,y11,University of Mary;ND,Morton,46.7238,-100.7527,y11,University of Mary
-Umpqua Community College|OR,Douglas,43.2893,-123.3325,y11;OR,Douglas,43.2893,-123.3325,y11;OR,Douglas,43.2893,-123.3325,y11;OR,Douglas,43.2893,-123.3325,y11
-UMHB|TX,Bell,31.0668,-97.4635,y11,University of Mary Hardin at Baylor;TX,Bell,31.0668,-97.4635,y11,University of Mary Hardin at Baylor;TX,Bell,31.0668,-97.4635,y11,University of Mary Hardin at Baylor;TX,Bell,31.0668,-97.4635,y11,University of Mary Hardin at Baylor
+UMA|ME,Kennebec,44.3377,-69.7964,y11,University of Maine at Augusta
+UMA-Bangor|ME,Kennebec,44.3377,-69.7964,y11,University of Maine at Augusta
+UMF|ME,Franklin,44.6669,-70.1471,y11,University of Maine at Farmington
+UMFK|ME,Aroostook,47.2504,-68.5893,y11,University of Maine at Fort Kent
+UMPI|ME,Aroostook,46.6723,-68.0163,y11,University of Maine at Presque Isle
+UMGC|MD,Prince George's,38.9127,-76.8476,y15,University of Maryland Global Campus
+UMBC|MD,Baltimore,39.2567,-76.7116,y14,University of Maryland at Baltimore County
+UMES|MD,Somerset,38.2074,-75.6869,y11,University of Maryland Eastern Shore
+UMass Amherst|MA,Hampshire,42.3860,-72.5267,y15,University of Massachusetts at Amherst
+UMass Dartmouth|MA,Bristol,41.6287,-71.0046,y13,University of Massachusetts at Dartmouth
+U Michigan Ann Arbor|MI,Washtenaw,42.2784,-83.7348,y15,University of Michigan at Ann Arbor
+UM-Dearborn|MI,Wayne,42.3173,-83.2314,y13,University of Michigan at Dearborn
+UM-Flint|MI,Genesee,43.0187,-83.6903,y13,University of Michigan at Flint
+UM Western|MT,Beaverhead,45.2083,-112.6393,y11,University of Montana at Western
+UMW|MT,Beaverhead,45.2083,-112.6393,y11,University of Montana at Western
+UMSV|NY,Westchester,40.9137,-73.9089,y11,University of Mount Saint Vincent
+UMary|ND,Morton,46.7238,-100.7527,y11,University of Mary
+Umpqua Community College|OR,Douglas,43.2893,-123.3325,y11
+UMHB|TX,Bell,31.0668,-97.4635,y11,University of Mary Hardin at Baylor

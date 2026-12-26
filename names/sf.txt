@@ -1,7 +1,7 @@
-SFBU|CA,Alameda,37.4851,-121.9279,y8,San Francisco Bay University;CA,Alameda,37.4851,-121.9279,y8,San Francisco Bay University;CA,Alameda,37.4851,-121.9279,y8,San Francisco Bay University;CA,Alameda,37.4851,-121.9279,y8,San Francisco Bay University
-SFCM|CA,San Francisco,37.7755,-122.4203,y8,San Francisco Conservatory of Music;CA,San Francisco,37.7755,-122.4203,y8,San Francisco Conservatory of Music;CA,San Francisco,37.7755,-122.4203,y8,San Francisco Conservatory of Music;CA,San Francisco,37.7755,-122.4203,y8,San Francisco Conservatory of Music
-SFCC|NM,Santa Fe,35.6059,-105.9981,y11,Santa Fe Community College;NM,Santa Fe,35.6059,-105.9981,y11,Santa Fe Community College;NM,Santa Fe,35.6059,-105.9981,y11,Santa Fe Community College;NM,Santa Fe,35.6059,-105.9981,y11,Santa Fe Community College
-SFC|NY,Kings,40.6902,-73.9866,y11,St. Francis College;NY,Kings,40.6902,-73.9866,y11,St. Francis College;NY,Kings,40.6902,-73.9866,y11,St. Francis College;NY,Kings,40.6902,-73.9866,y11,St. Francis College
-SFASU|TX,Nacogdoches,31.6211,-94.6491,y14,Stephen F Austin State University;TX,Nacogdoches,31.6211,-94.6491,y14,Stephen F Austin State University;TX,Nacogdoches,31.6211,-94.6491,y14,Stephen F Austin State University;TX,Nacogdoches,31.6211,-94.6491,y14,Stephen F Austin State University
-SFA|TX,Nacogdoches,31.6211,-94.6491,y14,Stephen F Austin State University;TX,Nacogdoches,31.6211,-94.6491,y14,Stephen F Austin State University;TX,Nacogdoches,31.6211,-94.6491,y14,Stephen F Austin State University;TX,Nacogdoches,31.6211,-94.6491,y14,Stephen F Austin State University
-SFBC&TS|FL,Broward,26.3029,-80.1345,y8,South Florida Bible College and Theological Seminary;FL,Broward,26.3029,-80.1345,y8,South Florida Bible College and Theological Seminary;FL,Broward,26.3029,-80.1345,y8,South Florida Bible College and Theological Seminary;FL,Broward,26.3029,-80.1345,y8,South Florida Bible College and Theological Seminary
+SFBU|CA,Alameda,37.4851,-121.9279,y8,San Francisco Bay University
+SFCM|CA,San Francisco,37.7755,-122.4203,y8,San Francisco Conservatory of Music
+SFCC|NM,Santa Fe,35.6059,-105.9981,y11,Santa Fe Community College
+SFC|NY,Kings,40.6902,-73.9866,y11,St. Francis College
+SFASU|TX,Nacogdoches,31.6211,-94.6491,y14,Stephen F Austin State University
+SFA|TX,Nacogdoches,31.6211,-94.6491,y14,Stephen F Austin State University
+SFBC&TS|FL,Broward,26.3029,-80.1345,y8,South Florida Bible College and Theological Seminary

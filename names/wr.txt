@@ -62,8 +62,8 @@ Wrightwood|CA,San Bernardino,34.3608,-117.6334,12
 Wrigley|CA,Los Angeles,33.8044,-118.1975,0;KY,Morgan,38.0184,-83.2713,0;TN,Hickman,35.9009,-87.3475,9
 Wriley|GA,Wilkinson,32.8485,-83.1582,0
 Wriston|WV,Fayette,38.0132,-81.2034,0
-Wright Institute|CA,Alameda,37.8682,-122.2532,y8;CA,Alameda,37.8682,-122.2532,y8;CA,Alameda,37.8682,-122.2532,y8;CA,Alameda,37.8682,-122.2532,y8
-Wright State University|OH,Greene,39.7806,-84.0649,y14;OH,Greene,39.7806,-84.0649,y14;OH,Greene,39.7806,-84.0649,y14;OH,Greene,39.7806,-84.0649,y14
-Wright State University-Main Campus|OH,Greene,39.7806,-84.0649,y14,Wright State University;OH,Greene,39.7806,-84.0649,y14,Wright State University;OH,Greene,39.7806,-84.0649,y14,Wright State University;OH,Greene,39.7806,-84.0649,y14,Wright State University
-Wright State University at Lake Campus|OH,Mercer,40.5461,-84.5092,y11;OH,Mercer,40.5461,-84.5092,y11;OH,Mercer,40.5461,-84.5092,y11;OH,Mercer,40.5461,-84.5092,y11
-Wright State University-Lake Campus|OH,Mercer,40.5461,-84.5092,y11,Wright State University at Lake Campus;OH,Mercer,40.5461,-84.5092,y11,Wright State University at Lake Campus;OH,Mercer,40.5461,-84.5092,y11,Wright State University at Lake Campus;OH,Mercer,40.5461,-84.5092,y11,Wright State University at Lake Campus
+Wright Institute|CA,Alameda,37.8682,-122.2532,y8
+Wright State University|OH,Greene,39.7806,-84.0649,y14
+Wright State University-Main Campus|OH,Greene,39.7806,-84.0649,y14,Wright State University
+Wright State University at Lake Campus|OH,Mercer,40.5461,-84.5092,y11
+Wright State University-Lake Campus|OH,Mercer,40.5461,-84.5092,y11,Wright State University at Lake Campus

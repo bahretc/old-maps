@@ -33,7 +33,7 @@ Rhode Island|NY,Chenango,42.6790,-75.7996,0;TX,Freestone,31.8154,-96.2314,0
 Rhode Island Corner|VT,Chittenden,44.3612,-73.0740,0
 Rhodelia|KY,Meade,38.0070,-86.4205,0;TN,Union,36.3487,-83.8994,x
 Rhodell|WV,Raleigh,37.6087,-81.3057,8
-Rhodes|AL,Butler,31.5782,-86.6916,0;FL,Hillsborough,28.0603,-82.2882,0;IA,Marshall,41.9255,-93.1863,8;IN,Vermillion,39.6095,-87.4131,0;LA,Iberville,30.3063,-91.1215,0;MI,Gladwin,43.9017,-84.1761,0;MS,Perry,31.4321,-88.9656,0;MT,Flathead,48.2791,-114.4743,9;NC,Bertie,36.1704,-77.1241,0;NV,Mineral,38.2783,-118.0971,x;OH,Stark,40.7706,-81.5548,x;VA,Isle of Wight,36.7663,-76.7916,0;TN,Shelby,35.1544,-89.9908,y11,Rhodes College;TN,Shelby,35.1544,-89.9908,y11,Rhodes College;TN,Shelby,35.1544,-89.9908,y11,Rhodes College;TN,Shelby,35.1544,-89.9908,y11,Rhodes College
+Rhodes|AL,Butler,31.5782,-86.6916,0;FL,Hillsborough,28.0603,-82.2882,0;IA,Marshall,41.9255,-93.1863,8;IN,Vermillion,39.6095,-87.4131,0;LA,Iberville,30.3063,-91.1215,0;MI,Gladwin,43.9017,-84.1761,0;MS,Perry,31.4321,-88.9656,0;MT,Flathead,48.2791,-114.4743,9;NC,Bertie,36.1704,-77.1241,0;NV,Mineral,38.2783,-118.0971,x;OH,Stark,40.7706,-81.5548,x;VA,Isle of Wight,36.7663,-76.7916,0;TN,Shelby,35.1544,-89.9908,y11,Rhodes College
 Rhodes Crossroads|SC,Colleton,32.9588,-80.7098,0;SC,Lee,34.0057,-80.1737,0
 Rhodes Point|MD,Somerset,37.9743,-76.0410,0
 Rhodes Town|TN,Henderson,35.5098,-88.4573,0
@@ -56,12 +56,12 @@ Rhyne|AR,Clay,36.3581,-90.1395,0;NC,Mecklenburg,35.2940,-80.9734,0
 Rhyne Crossroad|NC,Pender,34.5554,-78.0086,0
 Rhyolite|NV,Nye,36.9038,-116.8292,0
 Rhyse|MO,Dent,37.5692,-91.6863,0
-RHCCD|CA,Los Angeles,34.0198,-118.0335,y14,Rio Hondo College;CA,Los Angeles,34.0198,-118.0335,y14,Rio Hondo College;CA,Los Angeles,34.0198,-118.0335,y14,Rio Hondo College;CA,Los Angeles,34.0198,-118.0335,y14,Rio Hondo College
-RHC|CA,Los Angeles,34.0198,-118.0335,y14,Rio Hondo College;CA,Los Angeles,34.0198,-118.0335,y14,Rio Hondo College;CA,Los Angeles,34.0198,-118.0335,y14,Rio Hondo College;CA,Los Angeles,34.0198,-118.0335,y14,Rio Hondo College
-RHCHP|CO,Adams,39.7882,-105.0308,y11,Regis University;CO,Adams,39.7882,-105.0308,y11,Regis University;CO,Adams,39.7882,-105.0308,y11,Regis University;CO,Adams,39.7882,-105.0308,y11,Regis University
-R-HIT|IN,Vigo,39.4836,-87.3267,y11,Rose-Hulman Institute of Technology;IN,Vigo,39.4836,-87.3267,y11,Rose-Hulman Institute of Technology;IN,Vigo,39.4836,-87.3267,y11,Rose-Hulman Institute of Technology;IN,Vigo,39.4836,-87.3267,y11,Rose-Hulman Institute of Technology
-Rhodes State College|OH,Allen,40.7383,-84.0263,y11,James A. Rhodes State College;OH,Allen,40.7383,-84.0263,y11,James A. Rhodes State College;OH,Allen,40.7383,-84.0263,y11,James A. Rhodes State College;OH,Allen,40.7383,-84.0263,y11,James A. Rhodes State College
-Rhode Island College|RI,Providence,41.8424,-71.4656,y13;RI,Providence,41.8424,-71.4656,y13;RI,Providence,41.8424,-71.4656,y13;RI,Providence,41.8424,-71.4656,y13
-Rhode Island School of Design|RI,Providence,41.8271,-71.4093,y11;RI,Providence,41.8271,-71.4093,y11;RI,Providence,41.8271,-71.4093,y11;RI,Providence,41.8271,-71.4093,y11
-Rhodes College|TN,Shelby,35.1544,-89.9908,y11;TN,Shelby,35.1544,-89.9908,y11;TN,Shelby,35.1544,-89.9908,y11;TN,Shelby,35.1544,-89.9908,y11
-Rhinebeck Village|NY,Dutchess,41.9296,-73.9095,z9;NY,Dutchess,41.9296,-73.9095,z9;NY,Dutchess,41.9296,-73.9095,z9
+RHCCD|CA,Los Angeles,34.0198,-118.0335,y14,Rio Hondo College
+RHC|CA,Los Angeles,34.0198,-118.0335,y14,Rio Hondo College
+RHCHP|CO,Adams,39.7882,-105.0308,y11,Regis University
+R-HIT|IN,Vigo,39.4836,-87.3267,y11,Rose-Hulman Institute of Technology
+Rhodes State College|OH,Allen,40.7383,-84.0263,y11,James A. Rhodes State College
+Rhode Island College|RI,Providence,41.8424,-71.4656,y13
+Rhode Island School of Design|RI,Providence,41.8271,-71.4093,y11
+Rhodes College|TN,Shelby,35.1544,-89.9908,y11
+Rhinebeck Village|NY,Dutchess,41.9296,-73.9095,z9

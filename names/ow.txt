@@ -86,8 +86,8 @@ Owsley County|KY,,37.419,-83.683,c
 Owyhee|ID,Ada,43.4182,-116.2007,0;NV,Elko,41.9477,-116.0987,15;OR,Malheur,43.7949,-117.0552,0
 Owyhee County|ID,,42.581,-116.170,c
 Owyhee Heights|ID,Owyhee,43.6246,-116.9907,0
-OWU|OH,Delaware,40.2960,-83.0698,y11,Ohio Wesleyan University;OK,Washington,36.7175,-95.9567,y8,Oklahoma Wesleyan University;OH,Delaware,40.2960,-83.0698,y11,Ohio Wesleyan University;OK,Washington,36.7175,-95.9567,y8,Oklahoma Wesleyan University;OH,Delaware,40.2960,-83.0698,y11,Ohio Wesleyan University;OK,Washington,36.7175,-95.9567,y8,Oklahoma Wesleyan University;OH,Delaware,40.2960,-83.0698,y11,Ohio Wesleyan University;OK,Washington,36.7175,-95.9567,y8,Oklahoma Wesleyan University
-Owens Community College|OH,Wood,41.5880,-83.5386,y13;OH,Wood,41.5880,-83.5386,y13;OH,Wood,41.5880,-83.5386,y13;OH,Wood,41.5880,-83.5386,y13
-Owens State Community College|OH,Wood,41.5880,-83.5386,y13,Owens Community College;OH,Wood,41.5880,-83.5386,y13,Owens Community College;OH,Wood,41.5880,-83.5386,y13,Owens Community College;OH,Wood,41.5880,-83.5386,y13,Owens Community College
-Owensboro Community and Technical College|KY,Daviess,37.7174,-87.0829,y11;KY,Daviess,37.7174,-87.0829,y11;KY,Daviess,37.7174,-87.0829,y11;KY,Daviess,37.7174,-87.0829,y11
-Owego Central|NY,Tioga,42.1024,-76.2613,z9;NY,Tioga,42.1024,-76.2613,z9;NY,Tioga,42.1024,-76.2613,z9
+OWU|OH,Delaware,40.2960,-83.0698,y11,Ohio Wesleyan University;OK,Washington,36.7175,-95.9567,y8,Oklahoma Wesleyan University
+Owens Community College|OH,Wood,41.5880,-83.5386,y13
+Owens State Community College|OH,Wood,41.5880,-83.5386,y13,Owens Community College
+Owensboro Community and Technical College|KY,Daviess,37.7174,-87.0829,y11
+Owego Central|NY,Tioga,42.1024,-76.2613,z9

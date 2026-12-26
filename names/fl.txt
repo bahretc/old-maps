@@ -15,7 +15,7 @@ Flagg Center|IL,Ogle,41.9406,-89.1223,0
 Flagg Meadows|MD,Carroll,39.4904,-76.9116,0
 Flagg Spring|KY,Campbell,38.8856,-84.2647,0
 Flaggy Meadow|WV,Monongalia,39.5715,-80.0342,0
-Flagler|CO,Kit Carson,39.2930,-103.0672,9;IA,Marion,41.3247,-93.0219,0;FL,St. Johns,29.8927,-81.3149,y11,Flagler College;FL,St. Johns,29.8927,-81.3149,y11,Flagler College;FL,St. Johns,29.8927,-81.3149,y11,Flagler College;FL,St. Johns,29.8927,-81.3149,y11,Flagler College
+Flagler|CO,Kit Carson,39.2930,-103.0672,9;IA,Marion,41.3247,-93.0219,0;FL,St. Johns,29.8927,-81.3149,y11,Flagler College
 Flagler Beach|FL,Flagler,29.4750,-81.1270,12
 Flagler Corners|NY,Saratoga,42.8548,-73.7946,0
 Flagler County|FL,,29.471,-81.293,c
@@ -51,7 +51,7 @@ Flanner Beach|NC,Craven,34.9838,-76.9483,0
 Flasher|ND,Morton,46.4561,-101.2326,8
 Flat|AR,Newton,35.9595,-92.9860,0;MO,Phelps,37.7453,-91.9290,0;TX,Coryell,31.3088,-97.6300,9
 Flat Branch|GA,Gilmer,34.7693,-84.4899,0;NC,Gates,36.4132,-76.7000,0;NC,Harnett,35.3135,-78.8845,0;TN,Grundy,35.3067,-85.7080,0
-Flat Creek|AL,Jefferson,33.6443,-87.0925,0;GA,Hall,34.2459,-83.9299,0;ID,Benewah,47.2321,-116.4913,0;KY,Hopkins,37.2629,-87.4725,x;LA,Winn,31.9713,-92.3910,0;MO,Barry,36.7615,-93.6130,x;NC,Buncombe,35.7529,-82.5465,0;NY,Montgomery,42.8429,-74.5015,0;NY,Schoharie,42.4301,-74.4015,0;TN,Bedford,35.3912,-86.4083,0;TN,Overton,36.3851,-85.3822,0;VA,Campbell,37.2374,-79.2673,z9;VA,Campbell,37.2374,-79.2673,z9;VA,Campbell,37.2374,-79.2673,z9
+Flat Creek|AL,Jefferson,33.6443,-87.0925,0;GA,Hall,34.2459,-83.9299,0;ID,Benewah,47.2321,-116.4913,0;KY,Hopkins,37.2629,-87.4725,x;LA,Winn,31.9713,-92.3910,0;MO,Barry,36.7615,-93.6130,x;NC,Buncombe,35.7529,-82.5465,0;NY,Montgomery,42.8429,-74.5015,0;NY,Schoharie,42.4301,-74.4015,0;TN,Bedford,35.3912,-86.4083,0;TN,Overton,36.3851,-85.3822,0;VA,Campbell,37.2374,-79.2673,z9
 Flat Ford|GA,Cook,31.2213,-83.5038,0
 Flat Fork|KY,Magoffin,37.8379,-83.0285,0;TX,Shelby,31.8810,-94.2110,0
 Flat Gap|NC,Burke,35.7204,-81.5712,0;TN,Jefferson,36.0623,-83.4777,0;VA,Wise,37.0743,-82.7029,0
@@ -67,7 +67,7 @@ Flat Prairie|TX,Fannin,33.4626,-95.9783,x
 Flat Ravine|CA,Placer,39.1341,-120.5185,x
 Flat Ridge|OH,Guernsey,40.1303,-81.6732,0;VA,Grayson,36.6971,-81.3457,0
 Flat River|MO,St. Francois,37.8501,-90.5168,0
-Flat Rock|AL,Conecuh,31.4835,-86.8333,0;AL,Jackson,34.7698,-85.6944,0;AL,Lawrence,34.5368,-87.4853,0;AZ,Apache,36.0056,-109.5557,0;GA,Greene,33.4646,-83.1318,x;GA,Muscogee,32.5510,-84.8705,0;GA,Putnam,33.2374,-83.3174,0;ID,Fremont,44.5005,-111.3363,0;IL,Crawford,38.9017,-87.6717,8;IN,Shelby,39.3642,-85.8317,8;KY,Butler,37.0631,-86.7380,x;KY,Caldwell,37.2337,-87.9659,0;KY,McCreary,36.7967,-84.4847,0;KY,Menifee,37.8626,-83.4961,x;KY,Rockcastle,37.3609,-84.2710,0;KY,Shelby,38.2862,-85.4164,x;KY,Simpson,36.6759,-86.5619,0;KY,Todd,36.9239,-87.2752,x;MI,Delta,45.8258,-87.1835,0;MI,Wayne,42.0964,-83.2919,13;MS,Franklin,31.4077,-91.0932,0;NC,Henderson,35.2712,-82.4415,12;NC,Stokes,36.3835,-80.3953,0;NC,Surry,36.5124,-80.5698,11;NC,Vance,36.3913,-78.3678,0;OH,Seneca,41.2359,-82.8602,7;OK,Sequoyah,35.4273,-94.6183,0;PA,Centre,40.8251,-78.1064,0;PA,Fayette,39.7698,-79.4767,0;SC,Anderson,34.4240,-82.6518,0;SC,Kershaw,34.4704,-80.6340,0;SC,Union,34.8618,-81.5948,x;TN,Lewis,35.5834,-87.5528,x;TN,Morgan,36.1528,-84.8666,0;TN,Smith,36.2256,-86.1028,0;TN,Wilson,36.1631,-86.3144,0;TX,Upton,31.2260,-101.8493,0;VA,Powhatan,37.5226,-77.8233,0;VA,Scott,36.6104,-82.8418,0;NC,Henderson,35.2747,-82.4580,z9;NC,Henderson,35.2747,-82.4580,z9;NC,Henderson,35.2747,-82.4580,z9;NC,Henderson,35.2747,-82.4580,z9
+Flat Rock|AL,Conecuh,31.4835,-86.8333,0;AL,Jackson,34.7698,-85.6944,0;AL,Lawrence,34.5368,-87.4853,0;AZ,Apache,36.0056,-109.5557,0;GA,Greene,33.4646,-83.1318,x;GA,Muscogee,32.5510,-84.8705,0;GA,Putnam,33.2374,-83.3174,0;ID,Fremont,44.5005,-111.3363,0;IL,Crawford,38.9017,-87.6717,8;IN,Shelby,39.3642,-85.8317,8;KY,Butler,37.0631,-86.7380,x;KY,Caldwell,37.2337,-87.9659,0;KY,McCreary,36.7967,-84.4847,0;KY,Menifee,37.8626,-83.4961,x;KY,Rockcastle,37.3609,-84.2710,0;KY,Shelby,38.2862,-85.4164,x;KY,Simpson,36.6759,-86.5619,0;KY,Todd,36.9239,-87.2752,x;MI,Delta,45.8258,-87.1835,0;MI,Wayne,42.0964,-83.2919,13;MS,Franklin,31.4077,-91.0932,0;NC,Henderson,35.2712,-82.4415,12;NC,Stokes,36.3835,-80.3953,0;NC,Surry,36.5124,-80.5698,11;NC,Vance,36.3913,-78.3678,0;OH,Seneca,41.2359,-82.8602,7;OK,Sequoyah,35.4273,-94.6183,0;PA,Centre,40.8251,-78.1064,0;PA,Fayette,39.7698,-79.4767,0;SC,Anderson,34.4240,-82.6518,0;SC,Kershaw,34.4704,-80.6340,0;SC,Union,34.8618,-81.5948,x;TN,Lewis,35.5834,-87.5528,x;TN,Morgan,36.1528,-84.8666,0;TN,Smith,36.2256,-86.1028,0;TN,Wilson,36.1631,-86.3144,0;TX,Upton,31.2260,-101.8493,0;VA,Powhatan,37.5226,-77.8233,0;VA,Scott,36.6104,-82.8418,0;NC,Henderson,35.2747,-82.4580,z9
 Flat Rock Estates|GA,Muscogee,32.5390,-84.8913,0
 Flat Rock Forest|NC,Henderson,35.2776,-82.4429,0
 Flat Rock Park|IN,Bartholomew,39.2528,-85.9155,0
@@ -187,7 +187,7 @@ Flinns Crossroads|SC,Darlington,34.3238,-80.0415,0
 Flint|AR,Benton,36.2237,-94.4683,x;GA,Mitchell,31.3166,-84.1791,0;ID,Owyhee,42.9165,-116.7829,0;IL,Hamilton,38.0634,-88.6273,0;IN,Steuben,41.6501,-85.1272,0;KY,Calloway,36.6958,-88.3074,x;KY,Letcher,37.0509,-82.9335,0;MD,Frederick,39.6579,-77.4436,0;MI,Genesee,43.0125,-83.6875,16;NY,Ontario,42.8578,-77.1061,0;NY,Ulster,41.6373,-74.1365,0;OH,Franklin,40.1273,-83.0057,0;OK,Delaware,36.1873,-94.7080,0;TX,Smith,32.2040,-95.3486,0;WA,Yakima,46.4462,-120.3453,0;WV,Doddridge,39.3340,-80.6632,0;WV,Randolph,38.8537,-79.7301,0
 Flint City|AL,Morgan,34.5231,-86.9703,0
 Flint Creek|OK,Delaware,36.1773,-94.7408,12
-Flint Hill|AL,Jefferson,33.3551,-87.0064,0;AL,Tallapoosa,32.9265,-85.9091,0;GA,Newton,33.6704,-83.8510,0;GA,Talbot,32.8226,-84.6446,0;KY,Hardin,37.4984,-85.9905,0;MD,Frederick,39.3137,-77.3972,0;MO,Ralls,39.6239,-91.3832,0;MO,St. Charles,38.8551,-90.8612,9;MS,Lowndes,33.7162,-88.2756,0;NC,Montgomery,35.4782,-79.9148,0;NC,Randolph,35.8018,-79.9236,0;NC,Yadkin,36.1751,-80.4778,0;OH,Mahoning,41.0728,-80.6465,0;SC,Fairfield,34.4076,-80.9509,0;SC,York,34.9090,-81.0495,0;TX,Anderson,31.8452,-95.4672,0;VA,Bedford,37.2579,-79.6373,0;VA,Loudoun,39.0696,-77.7400,0;VA,Pittsylvania,36.7954,-79.4942,0;VA,Rappahannock,38.7629,-78.1000,10;VA,Rappahannock,38.7703,-78.1004,z9;VA,Rappahannock,38.7703,-78.1004,z9;VA,Rappahannock,38.7703,-78.1004,z9
+Flint Hill|AL,Jefferson,33.3551,-87.0064,0;AL,Tallapoosa,32.9265,-85.9091,0;GA,Newton,33.6704,-83.8510,0;GA,Talbot,32.8226,-84.6446,0;KY,Hardin,37.4984,-85.9905,0;MD,Frederick,39.3137,-77.3972,0;MO,Ralls,39.6239,-91.3832,0;MO,St. Charles,38.8551,-90.8612,9;MS,Lowndes,33.7162,-88.2756,0;NC,Montgomery,35.4782,-79.9148,0;NC,Randolph,35.8018,-79.9236,0;NC,Yadkin,36.1751,-80.4778,0;OH,Mahoning,41.0728,-80.6465,0;SC,Fairfield,34.4076,-80.9509,0;SC,York,34.9090,-81.0495,0;TX,Anderson,31.8452,-95.4672,0;VA,Bedford,37.2579,-79.6373,0;VA,Loudoun,39.0696,-77.7400,0;VA,Pittsylvania,36.7954,-79.4942,0;VA,Rappahannock,38.7629,-78.1000,10;VA,Rappahannock,38.7703,-78.1004,z9
 Flint Lake|FL,Hillsborough,28.0714,-82.2539,0
 Flint Springs|AR,Fulton,36.3998,-91.9290,0;KY,Ohio,37.3434,-86.7136,0;TN,Bradley,35.0345,-84.9061,0
 Flint Town|NY,Oneida,43.3995,-75.4402,0;WV,Roane,38.7493,-81.4976,0
@@ -232,14 +232,14 @@ Floradale|PA,Adams,39.9587,-77.2483,0
 Florahome|FL,Putnam,29.7327,-81.8834,0
 Floral|AR,Independence,35.5873,-91.7571,9;KS,Cowley,37.3528,-96.9209,0;KY,Hancock,37.7867,-86.8108,0
 Floral Bluff|FL,Duval,30.3430,-81.6079,0
-Floral City|FL,Citrus,28.7500,-82.2968,14;FL,Citrus,28.7508,-82.2906,z9;FL,Citrus,28.7508,-82.2906,z9;FL,Citrus,28.7508,-82.2906,z9
+Floral City|FL,Citrus,28.7500,-82.2968,14;FL,Citrus,28.7508,-82.2906,z9
 Floral College|NC,Robeson,34.7785,-79.3184,0
 Floral Crest|AL,Jackson,34.8737,-85.5902,0
 Floral Estates|NY,Saratoga,43.0981,-73.7183,0
 Floral Gardens|FL,Hillsborough,28.0821,-82.4640,0
 Floral Grove Estates|UT,Davis,40.9777,-111.8786,0
 Floral Hill|GA,Wilkes,33.8340,-82.6251,0;NJ,Morris,40.7295,-74.4060,0
-Floral Park|CT,Lower Connecticut River Valley,41.3212,-72.3593,0;MT,Silver Bow,45.9860,-112.4936,0;NY,Nassau,40.7237,-73.7049,14;CA,Orange,33.7652,-117.8731,z9;CA,Orange,33.7652,-117.8731,z9;CA,Orange,33.7652,-117.8731,z9
+Floral Park|CT,Lower Connecticut River Valley,41.3212,-72.3593,0;MT,Silver Bow,45.9860,-112.4936,0;NY,Nassau,40.7237,-73.7049,14;CA,Orange,33.7652,-117.8731,z9
 Florala|AL,Covington,31.0052,-86.3280,11
 Floraland Acres|FL,Hillsborough,28.0828,-82.5479,0
 Florary|GA,Dougherty,31.5835,-84.1866,0
@@ -288,7 +288,7 @@ Florida Avenue Heights|FL,Hillsborough,28.0102,-82.4606,0
 Florida Beach|FL,Bay,30.2010,-85.8513,0
 Florida City|FL,Miami-Dade,25.4479,-80.4792,14
 Florida Gardens|FL,Palm Beach,26.6092,-80.1703,0
-Florida Gulf Coast University|FL,Lee,26.4641,-81.7665,11;FL,Lee,26.4636,-81.7726,y14;FL,Lee,26.4636,-81.7726,y14;FL,Lee,26.4636,-81.7726,y14;FL,Lee,26.4636,-81.7726,y14
+Florida Gulf Coast University|FL,Lee,26.4641,-81.7665,11;FL,Lee,26.4636,-81.7726,y14
 Florida Hills|FL,Lake,28.9467,-81.4253,0
 Florida Junction|GA,Chatham,32.0705,-81.1296,0
 Florida Park|PA,Delaware,39.9782,-75.4294,0
@@ -302,7 +302,7 @@ Floridatown|FL,Santa Rosa,30.5813,-87.1547,8
 Floridaville|NY,Cayuga,43.2387,-76.4872,0
 Florien|LA,Sabine,31.4438,-93.4574,9
 Florin|CA,Sacramento,38.4960,-121.4088,12;PA,Lancaster,40.1084,-76.5330,0
-Floris|IA,Davis,40.8650,-92.3330,7;OK,Beaver,36.8697,-100.7113,0;VA,Fairfax,38.9371,-77.4128,11;VA,Fairfax,38.9374,-77.4071,z9;VA,Fairfax,38.9374,-77.4071,z9;VA,Fairfax,38.9374,-77.4071,z9
+Floris|IA,Davis,40.8650,-92.3330,7;OK,Beaver,36.8697,-100.7113,0;VA,Fairfax,38.9371,-77.4128,11;VA,Fairfax,38.9374,-77.4071,z9
 Florissant|CO,Teller,38.9458,-105.2894,8;MO,St. Louis,38.7892,-90.3226,16
 Floriston|CA,Nevada,39.3946,-120.0213,9
 Floritan|FL,Polk,27.9034,-81.6245,0
@@ -353,7 +353,7 @@ Flowing Wells|AZ,Pima,32.2940,-111.0098,11
 Flowood|MS,Rankin,32.3096,-90.1390,13
 Flows Store|NC,Cabarrus,35.2990,-80.5576,0
 Floy|AL,DeKalb,34.3801,-85.9266,x;TX,Fayette,29.7830,-97.0992,0;UT,Grand,38.9244,-109.9360,0
-Floyd|AL,Elmore,32.6001,-86.0172,0;AR,White,35.1948,-91.9676,12;CA,Fresno,36.7349,-119.9929,0;GA,Cobb,33.8470,-84.5855,0;IA,Floyd,43.1278,-92.7363,8;KY,Pulaski,37.2509,-84.6524,0;LA,West Carroll,32.6776,-91.4059,0;MD,Garrett,39.5043,-79.1556,0;MI,Midland,43.5892,-84.4092,0;MO,Ray,39.1925,-94.1108,0;MO,Washington,37.9542,-90.9487,0;MS,Washington,33.2560,-90.7320,0;NM,Roosevelt,34.2142,-103.5805,6;NY,Oneida,43.2198,-75.3343,0;SC,Darlington,34.3710,-79.9037,0;TX,Hunt,33.1487,-96.2450,0;VA,Floyd,36.9112,-80.3201,9;VA,Floyd,36.9121,-80.3187,z9;VA,Floyd,36.9121,-80.3187,z9;VA,Floyd,36.9121,-80.3187,z9
+Floyd|AL,Elmore,32.6001,-86.0172,0;AR,White,35.1948,-91.9676,12;CA,Fresno,36.7349,-119.9929,0;GA,Cobb,33.8470,-84.5855,0;IA,Floyd,43.1278,-92.7363,8;KY,Pulaski,37.2509,-84.6524,0;LA,West Carroll,32.6776,-91.4059,0;MD,Garrett,39.5043,-79.1556,0;MI,Midland,43.5892,-84.4092,0;MO,Ray,39.1925,-94.1108,0;MO,Washington,37.9542,-90.9487,0;MS,Washington,33.2560,-90.7320,0;NM,Roosevelt,34.2142,-103.5805,6;NY,Oneida,43.2198,-75.3343,0;SC,Darlington,34.3710,-79.9037,0;TX,Hunt,33.1487,-96.2450,0;VA,Floyd,36.9112,-80.3201,9;VA,Floyd,36.9121,-80.3187,z9
 Floyd County|GA,,34.263,-85.214,c;IA,,43.060,-92.789,c;IN,,38.319,-85.907,c;KY,,37.557,-82.746,c;TX,,34.072,-101.303,c;VA,,36.932,-80.363,c
 Floyd Crossing|IA,Floyd,43.0911,-92.7421,0
 Floyd Grove|GA,Muscogee,32.4815,-84.9019,0
@@ -388,7 +388,7 @@ Fluvanna|NY,Chautauqua,42.1192,-79.2920,0;TX,Scurry,32.8857,-101.1487,10
 Fluvanna County|VA,,37.842,-78.277,c
 Flux|UT,Tooele,40.6813,-112.5547,0
 Fly|OH,Monroe,39.5648,-81.0084,0;TN,Maury,35.7895,-87.1586,0
-Fly Creek|NY,Otsego,42.7184,-74.9832,10;NY,Otsego,42.7226,-74.9751,z9;NY,Otsego,42.7226,-74.9751,z9;NY,Otsego,42.7226,-74.9751,z9
+Fly Creek|NY,Otsego,42.7184,-74.9832,10;NY,Otsego,42.7226,-74.9751,z9
 Fly Gap|AR,Franklin,35.7523,-93.8052,x
 Fly Summit|NY,Washington,43.0126,-73.4843,0
 Fly-In Acres|CA,Calaveras,38.2319,-120.3371,0
@@ -402,42 +402,42 @@ Flynn|AR,Lincoln,33.9709,-91.5854,0;AR,Woodruff,35.1515,-91.3048,x;CA,San Bernar
 Flynn Junction|NE,Harlan,40.1314,-99.5162,0
 Flynns Lick|TN,Jackson,36.3264,-85.7136,0
 Flynt|MS,Jones,31.6982,-89.1842,0
-FLC|CO,La Plata,37.2759,-107.8674,y11,Fort Lewis College;CA,Sacramento,38.6614,-121.1275,y14,Folsom Lake College;CO,La Plata,37.2759,-107.8674,y11,Fort Lewis College;CA,Sacramento,38.6614,-121.1275,y14,Folsom Lake College;CO,La Plata,37.2759,-107.8674,y11,Fort Lewis College;CA,Sacramento,38.6614,-121.1275,y14,Folsom Lake College;CO,La Plata,37.2759,-107.8674,y11,Fort Lewis College;CA,Sacramento,38.6614,-121.1275,y14,Folsom Lake College
-Florida SouthWestern State College|FL,Lee,26.5524,-81.8871,y14;FL,Lee,26.5524,-81.8871,y14;FL,Lee,26.5524,-81.8871,y14;FL,Lee,26.5524,-81.8871,y14
-Florida Agricultural and Mechanical University|FL,Leon,30.4285,-84.2902,y13;FL,Leon,30.4285,-84.2902,y13;FL,Leon,30.4285,-84.2902,y13;FL,Leon,30.4285,-84.2902,y13
-Florida A&M University|FL,Leon,30.4285,-84.2902,y13,Florida Agricultural and Mechanical University;FL,Leon,30.4285,-84.2902,y13,Florida Agricultural and Mechanical University;FL,Leon,30.4285,-84.2902,y13,Florida Agricultural and Mechanical University;FL,Leon,30.4285,-84.2902,y13,Florida Agricultural and Mechanical University
-Florida Atlantic University|FL,Palm Beach,26.3724,-80.1030,y15;FL,Palm Beach,26.3724,-80.1030,y15;FL,Palm Beach,26.3724,-80.1030,y15;FL,Palm Beach,26.3724,-80.1030,y15
-Florida State College at Jacksonville|FL,Duval,30.3349,-81.6599,y15;FL,Duval,30.3349,-81.6599,y15;FL,Duval,30.3349,-81.6599,y15;FL,Duval,30.3349,-81.6599,y15
-Flagler College|FL,St. Johns,29.8927,-81.3149,y11;FL,St. Johns,29.8927,-81.3149,y11;FL,St. Johns,29.8927,-81.3149,y11;FL,St. Johns,29.8927,-81.3149,y11
-Florida College|FL,Hillsborough,28.0349,-82.3833,y8;FL,Hillsborough,28.0349,-82.3833,y8;FL,Hillsborough,28.0349,-82.3833,y8;FL,Hillsborough,28.0349,-82.3833,y8
-Florida Hospital College|FL,Orange,28.5761,-81.3677,y11,AdventHealth University;FL,Orange,28.5761,-81.3677,y11,AdventHealth University;FL,Orange,28.5761,-81.3677,y11,AdventHealth University;FL,Orange,28.5761,-81.3677,y11,AdventHealth University
-Florida Institute of Technology|FL,Brevard,28.0658,-80.6231,y13;FL,Brevard,28.0658,-80.6231,y13;FL,Brevard,28.0658,-80.6231,y13;FL,Brevard,28.0658,-80.6231,y13
-Florida Tech|FL,Brevard,28.0658,-80.6231,y13,Florida Institute of Technology;FL,Brevard,28.0658,-80.6231,y13,Florida Institute of Technology;FL,Brevard,28.0658,-80.6231,y13,Florida Institute of Technology;FL,Brevard,28.0658,-80.6231,y13,Florida Institute of Technology
-Florida International University|FL,Miami-Dade,25.7573,-80.3739,y15;FL,Miami-Dade,25.7573,-80.3739,y15;FL,Miami-Dade,25.7573,-80.3739,y15;FL,Miami-Dade,25.7573,-80.3739,y15
-Florida Memorial University|FL,Miami-Dade,25.9183,-80.2708,y11;FL,Miami-Dade,25.9183,-80.2708,y11;FL,Miami-Dade,25.9183,-80.2708,y11;FL,Miami-Dade,25.9183,-80.2708,y11
-Florida Southern College|FL,Polk,28.0324,-81.9482,y11;FL,Polk,28.0324,-81.9482,y11;FL,Polk,28.0324,-81.9482,y11;FL,Polk,28.0324,-81.9482,y11
-Florida Southern|FL,Polk,28.0324,-81.9482,y11,Florida Southern College;FL,Polk,28.0324,-81.9482,y11,Florida Southern College;FL,Polk,28.0324,-81.9482,y11,Florida Southern College;FL,Polk,28.0324,-81.9482,y11,Florida Southern College
-Florida State University|FL,Leon,30.4431,-84.2951,y15;FL,Leon,30.4431,-84.2951,y15;FL,Leon,30.4431,-84.2951,y15;FL,Leon,30.4431,-84.2951,y15
-Florida State|FL,Leon,30.4431,-84.2951,y15,Florida State University;FL,Leon,30.4431,-84.2951,y15,Florida State University;FL,Leon,30.4431,-84.2951,y15,Florida State University;FL,Leon,30.4431,-84.2951,y15,Florida State University
-Fla. State University|FL,Leon,30.4431,-84.2951,y15,Florida State University;FL,Leon,30.4431,-84.2951,y15,Florida State University;FL,Leon,30.4431,-84.2951,y15,Florida State University;FL,Leon,30.4431,-84.2951,y15,Florida State University
-Fla. State|FL,Leon,30.4431,-84.2951,y15,Florida State University;FL,Leon,30.4431,-84.2951,y15,Florida State University;FL,Leon,30.4431,-84.2951,y15,Florida State University;FL,Leon,30.4431,-84.2951,y15,Florida State University
-Fl State University|FL,Leon,30.4431,-84.2951,y15,Florida State University;FL,Leon,30.4431,-84.2951,y15,Florida State University;FL,Leon,30.4431,-84.2951,y15,Florida State University;FL,Leon,30.4431,-84.2951,y15,Florida State University
-Fl State|FL,Leon,30.4431,-84.2951,y15,Florida State University;FL,Leon,30.4431,-84.2951,y15,Florida State University;FL,Leon,30.4431,-84.2951,y15,Florida State University;FL,Leon,30.4431,-84.2951,y15,Florida State University
-Florida State Seminoles|FL,Leon,30.4431,-84.2951,y15,Florida State University;FL,Leon,30.4431,-84.2951,y15,Florida State University;FL,Leon,30.4431,-84.2951,y15,Florida State University;FL,Leon,30.4431,-84.2951,y15,Florida State University
-Florida State University Seminoles|FL,Leon,30.4431,-84.2951,y15,Florida State University;FL,Leon,30.4431,-84.2951,y15,Florida State University;FL,Leon,30.4431,-84.2951,y15,Florida State University;FL,Leon,30.4431,-84.2951,y15,Florida State University
-Floridia State University|FL,Leon,30.4431,-84.2951,y15,Florida State University;FL,Leon,30.4431,-84.2951,y15,Florida State University;FL,Leon,30.4431,-84.2951,y15,Florida State University;FL,Leon,30.4431,-84.2951,y15,Florida State University
-Florda State University|FL,Leon,30.4431,-84.2951,y15,Florida State University;FL,Leon,30.4431,-84.2951,y15,Florida State University;FL,Leon,30.4431,-84.2951,y15,Florida State University;FL,Leon,30.4431,-84.2951,y15,Florida State University
-Florida State Univerisity|FL,Leon,30.4431,-84.2951,y15,Florida State University;FL,Leon,30.4431,-84.2951,y15,Florida State University;FL,Leon,30.4431,-84.2951,y15,Florida State University;FL,Leon,30.4431,-84.2951,y15,Florida State University
-Flordia State University|FL,Leon,30.4431,-84.2951,y15,Florida State University;FL,Leon,30.4431,-84.2951,y15,Florida State University;FL,Leon,30.4431,-84.2951,y15,Florida State University;FL,Leon,30.4431,-84.2951,y15,Florida State University
-Florida State Unversity|FL,Leon,30.4431,-84.2951,y15,Florida State University;FL,Leon,30.4431,-84.2951,y15,Florida State University;FL,Leon,30.4431,-84.2951,y15,Florida State University;FL,Leon,30.4431,-84.2951,y15,Florida State University
-Florida Gateway College|FL,Columbia,30.1753,-82.5679,y11;FL,Columbia,30.1753,-82.5679,y11;FL,Columbia,30.1753,-82.5679,y11;FL,Columbia,30.1753,-82.5679,y11
-Flint Hills Technical College|KS,Lyon,38.4189,-96.2241,y11;KS,Lyon,38.4189,-96.2241,y11;KS,Lyon,38.4189,-96.2241,y11;KS,Lyon,38.4189,-96.2241,y11
-Fletcher Technical Community College|LA,Terrebonne,29.6909,-90.8117,y11;LA,Terrebonne,29.6909,-90.8117,y11;LA,Terrebonne,29.6909,-90.8117,y11;LA,Terrebonne,29.6909,-90.8117,y11
-Flathead Valley Community College|MT,Flathead,48.2274,-114.3273,y11;MT,Flathead,48.2274,-114.3273,y11;MT,Flathead,48.2274,-114.3273,y11;MT,Flathead,48.2274,-114.3273,y11
-Florence-Darlington Technical College|SC,Darlington,34.2439,-79.8147,y11;SC,Darlington,34.2439,-79.8147,y11;SC,Darlington,34.2439,-79.8147,y11;SC,Darlington,34.2439,-79.8147,y11
-Florida Institute of Technology-Online|FL,Brevard,28.0658,-80.6231,y8;FL,Brevard,28.0658,-80.6231,y8;FL,Brevard,28.0658,-80.6231,y8;FL,Brevard,28.0658,-80.6231,y8
-Florida Tech - Online|FL,Brevard,28.0658,-80.6231,y8,Florida Institute of Technology-Online;FL,Brevard,28.0658,-80.6231,y8,Florida Institute of Technology-Online;FL,Brevard,28.0658,-80.6231,y8,Florida Institute of Technology-Online;FL,Brevard,28.0658,-80.6231,y8,Florida Institute of Technology-Online
-Florida Polytechnic University|FL,Polk,28.1501,-81.8460,y11;FL,Polk,28.1501,-81.8460,y11;FL,Polk,28.1501,-81.8460,y11;FL,Polk,28.1501,-81.8460,y11
-Florida Poly|FL,Polk,28.1501,-81.8460,y11,Florida Polytechnic University;FL,Polk,28.1501,-81.8460,y11,Florida Polytechnic University;FL,Polk,28.1501,-81.8460,y11,Florida Polytechnic University;FL,Polk,28.1501,-81.8460,y11,Florida Polytechnic University
-Floyd Bennett Field|NY,Queens,40.5881,-73.8917,z9;NY,Queens,40.5881,-73.8917,z9;NY,Queens,40.5881,-73.8917,z9
-Fluvanna County Courthouse|VA,Fluvanna,37.8616,-78.2661,z9;VA,Fluvanna,37.8616,-78.2661,z9;VA,Fluvanna,37.8616,-78.2661,z9
+FLC|CO,La Plata,37.2759,-107.8674,y11,Fort Lewis College;CA,Sacramento,38.6614,-121.1275,y14,Folsom Lake College
+Florida SouthWestern State College|FL,Lee,26.5524,-81.8871,y14
+Florida Agricultural and Mechanical University|FL,Leon,30.4285,-84.2902,y13
+Florida A&M University|FL,Leon,30.4285,-84.2902,y13,Florida Agricultural and Mechanical University
+Florida Atlantic University|FL,Palm Beach,26.3724,-80.1030,y15
+Florida State College at Jacksonville|FL,Duval,30.3349,-81.6599,y15
+Flagler College|FL,St. Johns,29.8927,-81.3149,y11
+Florida College|FL,Hillsborough,28.0349,-82.3833,y8
+Florida Hospital College|FL,Orange,28.5761,-81.3677,y11,AdventHealth University
+Florida Institute of Technology|FL,Brevard,28.0658,-80.6231,y13
+Florida Tech|FL,Brevard,28.0658,-80.6231,y13,Florida Institute of Technology
+Florida International University|FL,Miami-Dade,25.7573,-80.3739,y15
+Florida Memorial University|FL,Miami-Dade,25.9183,-80.2708,y11
+Florida Southern College|FL,Polk,28.0324,-81.9482,y11
+Florida Southern|FL,Polk,28.0324,-81.9482,y11,Florida Southern College
+Florida State University|FL,Leon,30.4431,-84.2951,y15
+Florida State|FL,Leon,30.4431,-84.2951,y15,Florida State University
+Fla. State University|FL,Leon,30.4431,-84.2951,y15,Florida State University
+Fla. State|FL,Leon,30.4431,-84.2951,y15,Florida State University
+Fl State University|FL,Leon,30.4431,-84.2951,y15,Florida State University
+Fl State|FL,Leon,30.4431,-84.2951,y15,Florida State University
+Florida State Seminoles|FL,Leon,30.4431,-84.2951,y15,Florida State University
+Florida State University Seminoles|FL,Leon,30.4431,-84.2951,y15,Florida State University
+Floridia State University|FL,Leon,30.4431,-84.2951,y15,Florida State University
+Florda State University|FL,Leon,30.4431,-84.2951,y15,Florida State University
+Florida State Univerisity|FL,Leon,30.4431,-84.2951,y15,Florida State University
+Flordia State University|FL,Leon,30.4431,-84.2951,y15,Florida State University
+Florida State Unversity|FL,Leon,30.4431,-84.2951,y15,Florida State University
+Florida Gateway College|FL,Columbia,30.1753,-82.5679,y11
+Flint Hills Technical College|KS,Lyon,38.4189,-96.2241,y11
+Fletcher Technical Community College|LA,Terrebonne,29.6909,-90.8117,y11
+Flathead Valley Community College|MT,Flathead,48.2274,-114.3273,y11
+Florence-Darlington Technical College|SC,Darlington,34.2439,-79.8147,y11
+Florida Institute of Technology-Online|FL,Brevard,28.0658,-80.6231,y8
+Florida Tech - Online|FL,Brevard,28.0658,-80.6231,y8,Florida Institute of Technology-Online
+Florida Polytechnic University|FL,Polk,28.1501,-81.8460,y11
+Florida Poly|FL,Polk,28.1501,-81.8460,y11,Florida Polytechnic University
+Floyd Bennett Field|NY,Queens,40.5881,-73.8917,z9
+Fluvanna County Courthouse|VA,Fluvanna,37.8616,-78.2661,z9

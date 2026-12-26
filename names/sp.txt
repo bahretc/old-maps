@@ -14,7 +14,7 @@ Spafford Valley|NY,Onondaga,42.8231,-76.2402,0
 Spahns Addition|OH,Jefferson,40.3717,-80.6534,0
 Spain|GA,Brooks,30.8646,-83.5379,0;SD,Marshall,45.7030,-97.7859,0;TN,Henderson,35.8048,-88.5106,x
 Spainville|VA,Nottoway,37.1888,-77.9161,0
-Spalding|GA,Macon,32.2932,-83.9977,0;ID,Nez Perce,46.4468,-116.8174,0;MI,Menominee,45.6958,-87.5110,0;MO,Ralls,39.6187,-91.5265,0;NE,Greeley,41.6889,-98.3634,9;NM,Luna,32.4493,-107.9675,0;SC,Kershaw,34.2746,-80.5920,x;KY,Jefferson,38.2424,-85.7577,y11,Spalding University;KY,Jefferson,38.2424,-85.7577,y11,Spalding University;KY,Jefferson,38.2424,-85.7577,y11,Spalding University;KY,Jefferson,38.2424,-85.7577,y11,Spalding University
+Spalding|GA,Macon,32.2932,-83.9977,0;ID,Nez Perce,46.4468,-116.8174,0;MI,Menominee,45.6958,-87.5110,0;MO,Ralls,39.6187,-91.5265,0;NE,Greeley,41.6889,-98.3634,9;NM,Luna,32.4493,-107.9675,0;SC,Kershaw,34.2746,-80.5920,x;KY,Jefferson,38.2424,-85.7577,y11,Spalding University
 Spalding Corner|CA,Shasta,41.1304,-121.5803,0
 Spalding County|GA,,33.261,-84.284,c
 Spalding Hills|GA,Fulton,33.9768,-84.3080,0
@@ -158,7 +158,7 @@ Spelterville|IN,Vigo,39.5278,-87.3984,0
 Spelts|NE,Valley,41.5967,-98.8473,0
 Spence|CA,Monterey,36.6127,-121.5666,0;GA,Grady,31.0327,-84.1643,0;KS,Washington,39.9325,-96.9364,0;MD,Worcester,38.1621,-75.3096,0
 Spence Jucntion|AR,Newton,35.7876,-93.0635,0
-Spencer|AL,Bibb,32.9448,-87.2464,0;AR,Baxter,36.2548,-92.2452,x;IA,Clay,43.1414,-95.1444,13;ID,Clark,44.3605,-112.1869,5;IL,Pike,39.7109,-91.2660,0;IL,Will,41.4981,-87.9417,0;IN,Owen,39.2867,-86.7625,11;KS,Shawnee,39.0578,-95.5322,0;LA,Union,32.7401,-92.1318,0;MA,Worcester,42.2440,-71.9923,10;MI,Kalkaska,44.6414,-85.1148,0;MO,Lawrence,37.1845,-93.7024,0;MS,Washington,33.0182,-90.9762,0;NC,Rowan,35.6924,-80.4348,12;NE,Boyd,42.8739,-98.7015,9;NV,Lander,39.7099,-116.7676,x;NY,Tioga,42.2098,-76.4933,9;OH,Medina,41.1003,-82.1232,9;OH,Muskingum,40.0578,-81.8868,0;OK,Oklahoma,35.5228,-97.3773,12;SD,McCook,43.7275,-97.5931,7;TN,Van Buren,35.7473,-85.4666,11;VA,Henry,36.6199,-80.0073,0;WI,Marathon,44.7577,-90.2968,11;WV,Roane,38.8020,-81.3510,11;NC,Rowan,35.6919,-80.4351,z9;NC,Rowan,35.6919,-80.4351,z9;NC,Rowan,35.6919,-80.4351,z9;NC,Rowan,35.6919,-80.4351,z9
+Spencer|AL,Bibb,32.9448,-87.2464,0;AR,Baxter,36.2548,-92.2452,x;IA,Clay,43.1414,-95.1444,13;ID,Clark,44.3605,-112.1869,5;IL,Pike,39.7109,-91.2660,0;IL,Will,41.4981,-87.9417,0;IN,Owen,39.2867,-86.7625,11;KS,Shawnee,39.0578,-95.5322,0;LA,Union,32.7401,-92.1318,0;MA,Worcester,42.2440,-71.9923,10;MI,Kalkaska,44.6414,-85.1148,0;MO,Lawrence,37.1845,-93.7024,0;MS,Washington,33.0182,-90.9762,0;NC,Rowan,35.6924,-80.4348,12;NE,Boyd,42.8739,-98.7015,9;NV,Lander,39.7099,-116.7676,x;NY,Tioga,42.2098,-76.4933,9;OH,Medina,41.1003,-82.1232,9;OH,Muskingum,40.0578,-81.8868,0;OK,Oklahoma,35.5228,-97.3773,12;SD,McCook,43.7275,-97.5931,7;TN,Van Buren,35.7473,-85.4666,11;VA,Henry,36.6199,-80.0073,0;WI,Marathon,44.7577,-90.2968,11;WV,Roane,38.8020,-81.3510,11;NC,Rowan,35.6919,-80.4351,z9
 Spencer Brook|MN,Isanti,45.5219,-93.4405,0
 Spencer Corner|PA,Pike,41.2759,-74.9063,0
 Spencer Corners|NY,Dutchess,41.9634,-73.5023,0
@@ -184,7 +184,7 @@ Spencers Corners|PA,Lackawanna,41.6048,-75.5663,0
 Spencers Grove|IA,Benton,42.2844,-91.8691,0
 Spencers Mill|TN,Dickson,35.9856,-87.2303,0
 Spencers Wharf|MD,St. Mary's,38.3212,-76.4788,0
-Spencertown|NY,Columbia,42.3234,-73.5459,0;PA,Tioga,41.6184,-76.8989,0;NY,Columbia,42.3249,-73.5473,z9;NY,Columbia,42.3249,-73.5473,z9;NY,Columbia,42.3249,-73.5473,z9
+Spencertown|NY,Columbia,42.3234,-73.5459,0;PA,Tioga,41.6184,-76.8989,0;NY,Columbia,42.3249,-73.5473,z9
 Spencerville|IN,DeKalb,41.2831,-84.9219,10;MD,Montgomery,39.1143,-76.9783,10;NM,San Juan,36.8200,-108.0581,12;OH,Allen,40.7089,-84.3536,11;OK,Choctaw,34.1423,-95.3583,0
 Spencerville Knolls|MD,Montgomery,39.1215,-76.9719,0
 Spences Corner|NC,Camden,36.3510,-76.1958,0
@@ -194,7 +194,7 @@ Sperry|CA,San Bernardino,35.7416,-116.2222,0;FL,Hillsborough,27.9939,-82.4435,0;
 Sperry Chalets|MT,Flathead,48.6050,-113.7857,0
 Sperry Grove Estates|FL,Hillsborough,27.9951,-82.4388,0
 Sperry Springs|NJ,Sussex,40.9557,-74.6485,0
-Sperryville|NY,Lewis,43.7731,-75.3066,0;VA,Rappahannock,38.6571,-78.2261,9;VA,Rappahannock,38.6574,-78.2267,z9;VA,Rappahannock,38.6574,-78.2267,z9;VA,Rappahannock,38.6574,-78.2267,z9
+Sperryville|NY,Lewis,43.7731,-75.3066,0;VA,Rappahannock,38.6571,-78.2261,9;VA,Rappahannock,38.6574,-78.2267,z9
 Sphinx|MT,Park,45.1710,-110.8780,0
 Sphinx Park|CO,Jefferson,39.4244,-105.3150,0
 Spica|KS,Thomas,39.2067,-100.9154,0
@@ -363,7 +363,7 @@ Sprigg|WV,Mingo,37.6287,-82.1974,0
 Spriggs Mill|AR,Jackson,35.4526,-91.3199,0
 Spring|PA,Crawford,41.7967,-80.3265,0;TX,Harris,30.0799,-95.4172,14
 Spring Acres|SC,Darlington,34.3293,-79.8817,0
-Spring Arbor|MI,Jackson,42.2050,-84.5527,11;MI,Jackson,42.2066,-84.5561,y11,Spring Arbor University;MI,Jackson,42.2066,-84.5561,y11,Spring Arbor University;MI,Jackson,42.2066,-84.5561,y11,Spring Arbor University;MI,Jackson,42.2066,-84.5561,y11,Spring Arbor University
+Spring Arbor|MI,Jackson,42.2050,-84.5527,11;MI,Jackson,42.2066,-84.5561,y11,Spring Arbor University
 Spring Bank|AR,Miller,33.0910,-93.8663,x;PA,Centre,40.9234,-77.4830,0;VA,Fairfax,38.7821,-77.0755,0
 Spring Bank Park|WI,Monroe,44.0066,-90.6210,0
 Spring Bay|IL,Woodford,40.8245,-89.5223,9
@@ -422,7 +422,7 @@ Spring Hill Farms|MD,Harford,39.5243,-76.4033,0
 Spring Hill Heights|AL,Lee,32.6390,-85.4294,0
 Spring Hills|IN,Marion,39.8362,-86.1936,0;SC,Spartanburg,35.0337,-81.9737,0;TX,Montgomery,30.1199,-95.4247,0
 Spring Hollow|IN,Marion,39.9228,-86.1647,0;UT,Davis,41.0680,-111.9663,0;UT,Salt Lake,40.5527,-111.8888,0
-Spring Hope|NC,Craven,35.1952,-76.9794,0;NC,Nash,35.9452,-78.1119,10;NC,Wayne,35.3021,-78.0386,0;NC,Nash,35.9457,-78.1095,z9;NC,Nash,35.9457,-78.1095,z9;NC,Nash,35.9457,-78.1095,z9;NC,Nash,35.9457,-78.1095,z9
+Spring Hope|NC,Craven,35.1952,-76.9794,0;NC,Nash,35.9452,-78.1119,10;NC,Wayne,35.3021,-78.0386,0;NC,Nash,35.9457,-78.1095,z9
 Spring House|PA,Montgomery,40.1854,-75.2277,11
 Spring Lake|AR,Garland,34.4820,-92.9905,x;DE,Sussex,38.7051,-75.0871,0;FL,Hernando,28.4936,-82.3029,11;GA,Muscogee,32.5446,-84.9333,0;GA,Rabun,34.9801,-83.3082,0;IN,Hancock,39.7767,-85.8530,8;LA,Claiborne,32.7335,-93.0552,0;ME,Somerset,45.2301,-70.2845,0;MI,Ottawa,43.0770,-86.1970,11;MN,Isanti,45.5422,-93.0658,0;MN,Itasca,47.6424,-93.8680,0;MN,Scott,44.7064,-93.4633,0;NC,Cumberland,35.1679,-78.9728,13;NC,Mecklenburg,35.3129,-80.8673,0;NC,Wilson,35.7574,-77.9250,0;NJ,Monmouth,40.1534,-74.0282,11;NY,Cayuga,43.1256,-76.6880,0;RI,Kent,41.6798,-71.5759,0;SC,Kershaw,34.2746,-80.7348,0;SC,Lexington,34.0032,-81.1568,0;SC,Spartanburg,34.9287,-81.8415,0;SC,Sumter,33.8832,-80.3915,0;TN,Shelby,35.2470,-89.8709,0;UT,Utah,40.0011,-111.7463,10;WI,Waushara,44.0233,-89.1587,0
 Spring Lake Colony|SD,Kingsbury,44.2363,-97.1758,8
@@ -506,7 +506,7 @@ Springers Station|TN,Lawrence,35.1390,-87.3870,0
 Springersville|IN,Fayette,39.6573,-85.0539,0
 Springerton|IL,White,38.1795,-88.3542,7
 Springerville|AZ,Apache,34.1334,-109.2859,11
-Springfield|AL,Clarke,31.8338,-87.7619,0;AL,Elmore,32.5182,-86.3747,0;AL,Lauderdale,34.8881,-87.3881,0;AL,Randolph,33.2121,-85.3172,0;AR,Conway,35.2676,-92.5577,10;AR,Mississippi,35.9140,-90.2657,x;CA,Tuolumne,38.0208,-120.4124,0;CO,Baca,37.4083,-102.6144,10;FL,Bay,30.1533,-85.6113,13;FL,Duval,30.3458,-81.6534,0;GA,Cherokee,34.0945,-84.5085,0;GA,Clayton,33.5965,-84.3069,0;GA,DeKalb,33.9393,-84.3233,0;GA,Dougherty,31.5877,-84.2713,0;GA,Early,31.1452,-84.9411,x;GA,Effingham,32.3724,-81.3115,12;GA,Hancock,33.4137,-82.9432,0;GA,Newton,33.5848,-83.9716,0;GA,Richmond,33.4737,-82.0823,0;GA,Taliaferro,33.6279,-82.9490,0;ID,Bingham,43.0816,-112.6819,0;IL,Sangamon,39.8017,-89.6437,17;IN,LaPorte,41.7153,-86.7775,0;IN,Posey,38.0425,-87.8703,0;KY,Washington,37.6853,-85.2222,12;LA,Livingston,30.4291,-90.5487,9;MA,Hampden,42.1015,-72.5898,17;MD,Calvert,38.7587,-76.6580,0;MD,Montgomery,38.9673,-77.1147,0;MD,Prince George's,38.9929,-76.7994,0;MD,Talbot,38.7362,-76.0816,0;ME,Penobscot,45.3962,-68.1356,0;MI,Calhoun,42.3264,-85.2392,12;MI,Oakland,42.7495,-83.4736,0;MN,Brown,44.2388,-94.9758,11;MO,Greene,37.2153,-93.2982,17;MS,Jefferson,31.7474,-91.1904,x;NC,Guilford,35.9329,-79.9873,0;NC,Mecklenburg,35.1651,-80.9006,0;NC,Scotland,34.7829,-79.5328,0;NC,Wilkes,36.3562,-81.1873,x;NE,Sarpy,41.0819,-96.1345,11;NH,Sullivan,43.4951,-72.0334,0;NJ,Burlington,40.0432,-74.6454,0;NJ,Union,40.7049,-74.3172,8;NY,Otsego,42.8362,-74.8535,0;OH,Clark,39.9242,-83.8088,16;OR,Lane,44.0462,-123.0220,16;PA,Bradford,41.8492,-76.7458,0;PA,Delaware,39.9307,-75.3202,0;SC,Beaufort,32.4794,-80.6304,0;SC,Charleston,32.8368,-80.0545,0;SC,Orangeburg,33.4968,-81.2793,9;SD,Bon Homme,42.8542,-97.8973,11;TN,Blount,35.7712,-83.9360,0;TN,Robertson,36.5092,-86.8850,14;TX,Anderson,31.9868,-95.8052,0;TX,Jim Wells,27.7520,-98.1945,0;TX,Limestone,31.6596,-96.4828,0;VA,Albemarle,38.1321,-78.4278,0;VA,Danville (city),36.5640,-79.4334,0;VA,Fairfax,38.7893,-77.1872,12;VA,Fauquier,38.9087,-77.9747,0;VA,Page,38.7046,-78.4461,0;VA,Rockbridge,37.6274,-79.5873,0;VA,Westmoreland,38.2190,-76.9855,0;VA,York,37.2707,-76.6347,0;VT,Windsor,43.2984,-72.4823,11;WI,Walworth,42.6417,-88.4120,9;WV,Hampshire,39.4506,-78.6936,10;FL,Duval,30.3434,-81.6532,z9;FL,Duval,30.3434,-81.6532,z9;FL,Duval,30.3434,-81.6532,z9
+Springfield|AL,Clarke,31.8338,-87.7619,0;AL,Elmore,32.5182,-86.3747,0;AL,Lauderdale,34.8881,-87.3881,0;AL,Randolph,33.2121,-85.3172,0;AR,Conway,35.2676,-92.5577,10;AR,Mississippi,35.9140,-90.2657,x;CA,Tuolumne,38.0208,-120.4124,0;CO,Baca,37.4083,-102.6144,10;FL,Bay,30.1533,-85.6113,13;FL,Duval,30.3458,-81.6534,0;GA,Cherokee,34.0945,-84.5085,0;GA,Clayton,33.5965,-84.3069,0;GA,DeKalb,33.9393,-84.3233,0;GA,Dougherty,31.5877,-84.2713,0;GA,Early,31.1452,-84.9411,x;GA,Effingham,32.3724,-81.3115,12;GA,Hancock,33.4137,-82.9432,0;GA,Newton,33.5848,-83.9716,0;GA,Richmond,33.4737,-82.0823,0;GA,Taliaferro,33.6279,-82.9490,0;ID,Bingham,43.0816,-112.6819,0;IL,Sangamon,39.8017,-89.6437,17;IN,LaPorte,41.7153,-86.7775,0;IN,Posey,38.0425,-87.8703,0;KY,Washington,37.6853,-85.2222,12;LA,Livingston,30.4291,-90.5487,9;MA,Hampden,42.1015,-72.5898,17;MD,Calvert,38.7587,-76.6580,0;MD,Montgomery,38.9673,-77.1147,0;MD,Prince George's,38.9929,-76.7994,0;MD,Talbot,38.7362,-76.0816,0;ME,Penobscot,45.3962,-68.1356,0;MI,Calhoun,42.3264,-85.2392,12;MI,Oakland,42.7495,-83.4736,0;MN,Brown,44.2388,-94.9758,11;MO,Greene,37.2153,-93.2982,17;MS,Jefferson,31.7474,-91.1904,x;NC,Guilford,35.9329,-79.9873,0;NC,Mecklenburg,35.1651,-80.9006,0;NC,Scotland,34.7829,-79.5328,0;NC,Wilkes,36.3562,-81.1873,x;NE,Sarpy,41.0819,-96.1345,11;NH,Sullivan,43.4951,-72.0334,0;NJ,Burlington,40.0432,-74.6454,0;NJ,Union,40.7049,-74.3172,8;NY,Otsego,42.8362,-74.8535,0;OH,Clark,39.9242,-83.8088,16;OR,Lane,44.0462,-123.0220,16;PA,Bradford,41.8492,-76.7458,0;PA,Delaware,39.9307,-75.3202,0;SC,Beaufort,32.4794,-80.6304,0;SC,Charleston,32.8368,-80.0545,0;SC,Orangeburg,33.4968,-81.2793,9;SD,Bon Homme,42.8542,-97.8973,11;TN,Blount,35.7712,-83.9360,0;TN,Robertson,36.5092,-86.8850,14;TX,Anderson,31.9868,-95.8052,0;TX,Jim Wells,27.7520,-98.1945,0;TX,Limestone,31.6596,-96.4828,0;VA,Albemarle,38.1321,-78.4278,0;VA,Danville (city),36.5640,-79.4334,0;VA,Fairfax,38.7893,-77.1872,12;VA,Fauquier,38.9087,-77.9747,0;VA,Page,38.7046,-78.4461,0;VA,Rockbridge,37.6274,-79.5873,0;VA,Westmoreland,38.2190,-76.9855,0;VA,York,37.2707,-76.6347,0;VT,Windsor,43.2984,-72.4823,11;WI,Walworth,42.6417,-88.4120,9;WV,Hampshire,39.4506,-78.6936,10;FL,Duval,30.3434,-81.6532,z9
 Springfield Acres|GA,Henry,33.5048,-84.2474,0;TN,Sullivan,36.5229,-82.2082,0
 Springfield Center|NY,Otsego,42.8290,-74.8765,12
 Springfield Corners|WI,Dane,43.1919,-89.5665,0
@@ -530,7 +530,7 @@ Springfield Terrace|VA,York,37.2728,-76.6622,0
 Springford Village|PA,Dauphin,40.2918,-76.7722,0
 Springhaven|GA,Laurens,32.4474,-83.0310,x;MD,Charles,38.6412,-76.9205,0;NC,Stanly,35.3693,-80.1620,0;PA,Lebanon,40.2751,-76.2952,0
 Springhaven Woods|MD,Charles,38.6371,-76.9230,0
-Springhill|AL,Clay,33.3104,-85.9219,0;AR,Faulkner,35.1887,-92.3924,0;AR,Saline,34.6334,-92.5085,0;FL,Santa Rosa,30.7472,-86.9225,13;GA,Newton,33.5371,-83.9132,0;GA,Worth,31.5232,-83.9860,0;IN,Decatur,39.4334,-85.4211,x;KY,Warren,36.9762,-86.4797,0;LA,Washington,30.8080,-90.1001,0;LA,Webster,33.0060,-93.4668,12;MD,Charles,38.5046,-76.9847,0;MD,Harford,39.5873,-76.1830,0;MO,Livingston,39.8736,-93.6438,0;MS,Jones,31.7446,-89.2142,0;MT,Gallatin,45.8394,-111.0347,11;OH,Summit,40.9627,-81.4876,0;OK,Wagoner,35.8132,-95.5708,0;PA,Fayette,39.7315,-79.8028,0;SC,Richland,34.0877,-80.9537,0;VA,James City,37.2808,-76.7833,0;VA,Richmond (city),37.5258,-77.4548,z9;VA,Richmond (city),37.5258,-77.4548,z9;VA,Richmond (city),37.5258,-77.4548,z9
+Springhill|AL,Clay,33.3104,-85.9219,0;AR,Faulkner,35.1887,-92.3924,0;AR,Saline,34.6334,-92.5085,0;FL,Santa Rosa,30.7472,-86.9225,13;GA,Newton,33.5371,-83.9132,0;GA,Worth,31.5232,-83.9860,0;IN,Decatur,39.4334,-85.4211,x;KY,Warren,36.9762,-86.4797,0;LA,Washington,30.8080,-90.1001,0;LA,Webster,33.0060,-93.4668,12;MD,Charles,38.5046,-76.9847,0;MD,Harford,39.5873,-76.1830,0;MO,Livingston,39.8736,-93.6438,0;MS,Jones,31.7446,-89.2142,0;MT,Gallatin,45.8394,-111.0347,11;OH,Summit,40.9627,-81.4876,0;OK,Wagoner,35.8132,-95.5708,0;PA,Fayette,39.7315,-79.8028,0;SC,Richland,34.0877,-80.9537,0;VA,James City,37.2808,-76.7833,0;VA,Richmond (city),37.5258,-77.4548,z9
 Springhill Estates|GA,Douglas,33.7176,-84.6849,0
 Springhill Farms|MD,Baltimore,39.4751,-76.7022,0
 Springhill Lake|AL,Tuscaloosa,33.1557,-87.4864,0;MD,Prince George's,39.0021,-76.9030,0
@@ -642,29 +642,29 @@ Spyglass Hill|GA,Fayette,33.3934,-84.5688,0;IN,Hamilton,39.9544,-85.9850,0
 Spyglass at River Bend|FL,Hillsborough,27.6878,-82.4317,0
 Spyker|LA,Morehouse,32.7424,-91.9537,0
 Spyrock|CA,Mendocino,39.8765,-123.4439,0
-Spring Hill College|AL,Mobile,30.6948,-88.1382,y8;AL,Mobile,30.6948,-88.1382,y8;AL,Mobile,30.6948,-88.1382,y8;AL,Mobile,30.6948,-88.1382,y8
-SPC|FL,Pinellas,27.7733,-82.6366,y15,St Petersburg College;FL,Pinellas,27.7733,-82.6366,y15,St Petersburg College;FL,Pinellas,27.7733,-82.6366,y15,St Petersburg College;FL,Pinellas,27.7733,-82.6366,y15,St Petersburg College
-Spelman College|GA,Fulton,33.7453,-84.4115,y11;GA,Fulton,33.7453,-84.4115,y11;GA,Fulton,33.7453,-84.4115,y11;GA,Fulton,33.7453,-84.4115,y11
-Spertus College|IL,Cook,41.8739,-87.6248,y8;IL,Cook,41.8739,-87.6248,y8;IL,Cook,41.8739,-87.6248,y8;IL,Cook,41.8739,-87.6248,y8
-Spertus Institute of Jewish Studies|IL,Cook,41.8739,-87.6248,y8,Spertus College;IL,Cook,41.8739,-87.6248,y8,Spertus College;IL,Cook,41.8739,-87.6248,y8,Spertus College;IL,Cook,41.8739,-87.6248,y8,Spertus College
-Spertus Institute for Jewish Learning and Leadership|IL,Cook,41.8739,-87.6248,y8,Spertus College;IL,Cook,41.8739,-87.6248,y8,Spertus College;IL,Cook,41.8739,-87.6248,y8,Spertus College;IL,Cook,41.8739,-87.6248,y8,Spertus College
-Spoon River College|IL,Fulton,40.5280,-90.0723,y11;IL,Fulton,40.5280,-90.0723,y11;IL,Fulton,40.5280,-90.0723,y11;IL,Fulton,40.5280,-90.0723,y11
-Spoon|IL,Fulton,40.5280,-90.0723,y11,Spoon River College;IL,Fulton,40.5280,-90.0723,y11,Spoon River College;IL,Fulton,40.5280,-90.0723,y11,Spoon River College;IL,Fulton,40.5280,-90.0723,y11,Spoon River College
-Spoon River|IL,Fulton,40.5280,-90.0723,y11,Spoon River College;IL,Fulton,40.5280,-90.0723,y11,Spoon River College;IL,Fulton,40.5280,-90.0723,y11,Spoon River College;IL,Fulton,40.5280,-90.0723,y11,Spoon River College
-Spalding University|KY,Jefferson,38.2424,-85.7577,y11;KY,Jefferson,38.2424,-85.7577,y11;KY,Jefferson,38.2424,-85.7577,y11;KY,Jefferson,38.2424,-85.7577,y11
-Springfield College|MA,Hampden,42.1022,-72.5566,y11;MA,Hampden,42.1022,-72.5566,y11;MA,Hampden,42.1022,-72.5566,y11;MA,Hampden,42.1022,-72.5566,y11
-Springfield Technical Community College|MA,Hampden,42.1088,-72.5785,y13;MA,Hampden,42.1088,-72.5785,y13;MA,Hampden,42.1088,-72.5785,y13;MA,Hampden,42.1088,-72.5785,y13
-Spartans|MI,Ingham,42.7321,-84.4761,y15,Michigan State University;MI,Ingham,42.7321,-84.4761,y15,Michigan State University;MI,Ingham,42.7321,-84.4761,y15,Michigan State University;MI,Ingham,42.7321,-84.4761,y15,Michigan State University
-Spring Arbor University|MI,Jackson,42.2066,-84.5561,y11;MI,Jackson,42.2066,-84.5561,y11;MI,Jackson,42.2066,-84.5561,y11;MI,Jackson,42.2066,-84.5561,y11
-Spring Arbor College|MI,Jackson,42.2066,-84.5561,y11,Spring Arbor University;MI,Jackson,42.2066,-84.5561,y11,Spring Arbor University;MI,Jackson,42.2066,-84.5561,y11,Spring Arbor University;MI,Jackson,42.2066,-84.5561,y11,Spring Arbor University
-Spring Arber Unviversity|MI,Jackson,42.2066,-84.5561,y11,Spring Arbor University;MI,Jackson,42.2066,-84.5561,y11,Spring Arbor University;MI,Jackson,42.2066,-84.5561,y11,Spring Arbor University;MI,Jackson,42.2066,-84.5561,y11,Spring Arbor University
-Spring Arber|MI,Jackson,42.2066,-84.5561,y11,Spring Arbor University;MI,Jackson,42.2066,-84.5561,y11,Spring Arbor University;MI,Jackson,42.2066,-84.5561,y11,Spring Arbor University;MI,Jackson,42.2066,-84.5561,y11,Spring Arbor University
-Spring Arbor Collage|MI,Jackson,42.2066,-84.5561,y11,Spring Arbor University;MI,Jackson,42.2066,-84.5561,y11,Spring Arbor University;MI,Jackson,42.2066,-84.5561,y11,Spring Arbor University;MI,Jackson,42.2066,-84.5561,y11,Spring Arbor University
-Spurgeon College|MO,Clay,39.1857,-94.5732,y11,Midwestern Baptist Theological Seminary;MO,Clay,39.1857,-94.5732,y11,Midwestern Baptist Theological Seminary;MO,Clay,39.1857,-94.5732,y11,Midwestern Baptist Theological Seminary;MO,Clay,39.1857,-94.5732,y11,Midwestern Baptist Theological Seminary
-SPU|NJ,Hudson,40.7271,-74.0715,y11,Saint Peter's University;WA,King,47.6502,-122.3617,y11,Seattle Pacific University;NJ,Hudson,40.7271,-74.0715,y11,Saint Peter's University;WA,King,47.6502,-122.3617,y11,Seattle Pacific University;NJ,Hudson,40.7271,-74.0715,y11,Saint Peter's University;WA,King,47.6502,-122.3617,y11,Seattle Pacific University;NJ,Hudson,40.7271,-74.0715,y11,Saint Peter's University;WA,King,47.6502,-122.3617,y11,Seattle Pacific University
-Spartanburg Methodist College|SC,Spartanburg,34.9551,-81.9709,y11;SC,Spartanburg,34.9551,-81.9709,y11;SC,Spartanburg,34.9551,-81.9709,y11;SC,Spartanburg,34.9551,-81.9709,y11
-Spartanburg Community College|SC,Spartanburg,34.9746,-81.9898,y13;SC,Spartanburg,34.9746,-81.9898,y13;SC,Spartanburg,34.9746,-81.9898,y13;SC,Spartanburg,34.9746,-81.9898,y13
-Spokane Community College|WA,Spokane,47.6740,-117.3601,y13;WA,Spokane,47.6740,-117.3601,y13;WA,Spokane,47.6740,-117.3601,y13;WA,Spokane,47.6740,-117.3601,y13
-Spokane Falls Community College|WA,Spokane,47.6767,-117.4635,y11;WA,Spokane,47.6767,-117.4635,y11;WA,Spokane,47.6767,-117.4635,y11;WA,Spokane,47.6767,-117.4635,y11
-Spread Out|NC,Haywood,35.4950,-82.9844,z9;NC,Haywood,35.4950,-82.9844,z9;NC,Haywood,35.4950,-82.9844,z9;NC,Haywood,35.4950,-82.9844,z9
-Spray Industrial|NC,Rockingham,36.5120,-79.7530,z9;NC,Rockingham,36.5120,-79.7530,z9;NC,Rockingham,36.5120,-79.7530,z9;NC,Rockingham,36.5120,-79.7530,z9
+Spring Hill College|AL,Mobile,30.6948,-88.1382,y8
+SPC|FL,Pinellas,27.7733,-82.6366,y15,St Petersburg College
+Spelman College|GA,Fulton,33.7453,-84.4115,y11
+Spertus College|IL,Cook,41.8739,-87.6248,y8
+Spertus Institute of Jewish Studies|IL,Cook,41.8739,-87.6248,y8,Spertus College
+Spertus Institute for Jewish Learning and Leadership|IL,Cook,41.8739,-87.6248,y8,Spertus College
+Spoon River College|IL,Fulton,40.5280,-90.0723,y11
+Spoon|IL,Fulton,40.5280,-90.0723,y11,Spoon River College
+Spoon River|IL,Fulton,40.5280,-90.0723,y11,Spoon River College
+Spalding University|KY,Jefferson,38.2424,-85.7577,y11
+Springfield College|MA,Hampden,42.1022,-72.5566,y11
+Springfield Technical Community College|MA,Hampden,42.1088,-72.5785,y13
+Spartans|MI,Ingham,42.7321,-84.4761,y15,Michigan State University
+Spring Arbor University|MI,Jackson,42.2066,-84.5561,y11
+Spring Arbor College|MI,Jackson,42.2066,-84.5561,y11,Spring Arbor University
+Spring Arber Unviversity|MI,Jackson,42.2066,-84.5561,y11,Spring Arbor University
+Spring Arber|MI,Jackson,42.2066,-84.5561,y11,Spring Arbor University
+Spring Arbor Collage|MI,Jackson,42.2066,-84.5561,y11,Spring Arbor University
+Spurgeon College|MO,Clay,39.1857,-94.5732,y11,Midwestern Baptist Theological Seminary
+SPU|NJ,Hudson,40.7271,-74.0715,y11,Saint Peter's University;WA,King,47.6502,-122.3617,y11,Seattle Pacific University
+Spartanburg Methodist College|SC,Spartanburg,34.9551,-81.9709,y11
+Spartanburg Community College|SC,Spartanburg,34.9746,-81.9898,y13
+Spokane Community College|WA,Spokane,47.6740,-117.3601,y13
+Spokane Falls Community College|WA,Spokane,47.6767,-117.4635,y11
+Spread Out|NC,Haywood,35.4950,-82.9844,z9
+Spray Industrial|NC,Rockingham,36.5120,-79.7530,z9

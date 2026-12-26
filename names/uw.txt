@@ -1,11 +1,11 @@
 Uwharrie|NC,Montgomery,35.4151,-80.0037,0
-UWA|AL,Sumter,32.5881,-88.1863,y13,University of West Alabama;AL,Sumter,32.5881,-88.1863,y13,University of West Alabama;AL,Sumter,32.5881,-88.1863,y13,University of West Alabama;AL,Sumter,32.5881,-88.1863,y13,University of West Alabama
-UW-Seattle|WA,King,47.6554,-122.3051,y15,University of Washington at Seattle Campus;WA,King,47.6554,-122.3051,y15,University of Washington at Seattle Campus;WA,King,47.6554,-122.3051,y15,University of Washington at Seattle Campus;WA,King,47.6554,-122.3051,y15,University of Washington at Seattle Campus
-UW|WA,King,47.6554,-122.3051,y15,University of Washington at Seattle Campus;WY,Albany,41.3118,-105.5793,y14,University of Wyoming;WA,King,47.6554,-122.3051,y15,University of Washington at Seattle Campus;WY,Albany,41.3118,-105.5793,y14,University of Wyoming;WA,King,47.6554,-122.3051,y15,University of Washington at Seattle Campus;WY,Albany,41.3118,-105.5793,y14,University of Wyoming;WA,King,47.6554,-122.3051,y15,University of Washington at Seattle Campus;WY,Albany,41.3118,-105.5793,y14,University of Wyoming
-UWM|WI,Milwaukee,43.0768,-87.8805,y15,University of Wisconsin at Milwaukee;WI,Milwaukee,43.0768,-87.8805,y15,University of Wisconsin at Milwaukee;WI,Milwaukee,43.0768,-87.8805,y15,University of Wisconsin at Milwaukee;WI,Milwaukee,43.0768,-87.8805,y15,University of Wisconsin at Milwaukee
-UW-Stevens Point|WI,Portage,44.5296,-89.5709,y13,University of Wisconsin at Stevens Point;WI,Portage,44.5296,-89.5709,y13,University of Wisconsin at Stevens Point;WI,Portage,44.5296,-89.5709,y13,University of Wisconsin at Stevens Point;WI,Portage,44.5296,-89.5709,y13,University of Wisconsin at Stevens Point
-UWB|WA,King,47.7598,-122.1913,y13,University of Washington at Bothell Campus;WA,King,47.7598,-122.1913,y13,University of Washington at Bothell Campus;WA,King,47.7598,-122.1913,y13,University of Washington at Bothell Campus;WA,King,47.7598,-122.1913,y13,University of Washington at Bothell Campus
-UW-Bothell|WA,King,47.7598,-122.1913,y13,University of Washington at Bothell Campus;WA,King,47.7598,-122.1913,y13,University of Washington at Bothell Campus;WA,King,47.7598,-122.1913,y13,University of Washington at Bothell Campus;WA,King,47.7598,-122.1913,y13,University of Washington at Bothell Campus
-UWT|WA,Pierce,47.2446,-122.4385,y11,University of Washington at Tacoma Campus;WA,Pierce,47.2446,-122.4385,y11,University of Washington at Tacoma Campus;WA,Pierce,47.2446,-122.4385,y11,University of Washington at Tacoma Campus;WA,Pierce,47.2446,-122.4385,y11,University of Washington at Tacoma Campus
-UW-Tacoma|WA,Pierce,47.2446,-122.4385,y11,University of Washington at Tacoma Campus;WA,Pierce,47.2446,-122.4385,y11,University of Washington at Tacoma Campus;WA,Pierce,47.2446,-122.4385,y11,University of Washington at Tacoma Campus;WA,Pierce,47.2446,-122.4385,y11,University of Washington at Tacoma Campus
-UWest|CA,Los Angeles,34.0460,-118.0830,y8,University of the West;CA,Los Angeles,34.0460,-118.0830,y8,University of the West;CA,Los Angeles,34.0460,-118.0830,y8,University of the West;CA,Los Angeles,34.0460,-118.0830,y8,University of the West
+UWA|AL,Sumter,32.5881,-88.1863,y13,University of West Alabama
+UW-Seattle|WA,King,47.6554,-122.3051,y15,University of Washington at Seattle Campus
+UW|WA,King,47.6554,-122.3051,y15,University of Washington at Seattle Campus;WY,Albany,41.3118,-105.5793,y14,University of Wyoming
+UWM|WI,Milwaukee,43.0768,-87.8805,y15,University of Wisconsin at Milwaukee
+UW-Stevens Point|WI,Portage,44.5296,-89.5709,y13,University of Wisconsin at Stevens Point
+UWB|WA,King,47.7598,-122.1913,y13,University of Washington at Bothell Campus
+UW-Bothell|WA,King,47.7598,-122.1913,y13,University of Washington at Bothell Campus
+UWT|WA,Pierce,47.2446,-122.4385,y11,University of Washington at Tacoma Campus
+UW-Tacoma|WA,Pierce,47.2446,-122.4385,y11,University of Washington at Tacoma Campus
+UWest|CA,Los Angeles,34.0460,-118.0830,y8,University of the West

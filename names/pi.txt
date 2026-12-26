@@ -95,7 +95,7 @@ Piegan|MT,Glacier,48.4347,-112.6945,0
 Pieplant Mill|CO,Gunnison,38.9380,-106.5595,0
 Pier Cove|MI,Allegan,42.5859,-86.2261,0
 Piera|MS,Lafayette,34.5418,-89.6918,0
-Pierce|CA,Solano,38.1255,-122.1005,0;CO,Weld,40.6355,-104.7552,10;FL,Hillsborough,27.9829,-82.4481,0;FL,Polk,27.8350,-81.9715,0;ID,Clearwater,46.4910,-115.7990,9;KY,Green,37.1864,-85.6077,0;ND,Burleigh,46.7900,-100.6923,0;ND,Slope,46.3522,-103.0713,0;NE,Pierce,42.1992,-97.5267,11;NM,Hidalgo,31.4562,-108.3403,0;OH,Muskingum,39.8937,-81.8835,x;OK,McIntosh,35.4348,-95.7164,0;PA,Allegheny,40.2656,-79.9562,0;TN,Carter,36.3512,-82.0432,0;TX,Wharton,29.2391,-96.2000,0;WA,Benton,46.6349,-119.4522,0;WV,Tucker,39.1737,-79.5103,0;NH,Cheshire,42.7801,-72.0580,y11,Franklin Pierce University;NH,Cheshire,42.7801,-72.0580,y11,Franklin Pierce University;NH,Cheshire,42.7801,-72.0580,y11,Franklin Pierce University;NH,Cheshire,42.7801,-72.0580,y11,Franklin Pierce University
+Pierce|CA,Solano,38.1255,-122.1005,0;CO,Weld,40.6355,-104.7552,10;FL,Hillsborough,27.9829,-82.4481,0;FL,Polk,27.8350,-81.9715,0;ID,Clearwater,46.4910,-115.7990,9;KY,Green,37.1864,-85.6077,0;ND,Burleigh,46.7900,-100.6923,0;ND,Slope,46.3522,-103.0713,0;NE,Pierce,42.1992,-97.5267,11;NM,Hidalgo,31.4562,-108.3403,0;OH,Muskingum,39.8937,-81.8835,x;OK,McIntosh,35.4348,-95.7164,0;PA,Allegheny,40.2656,-79.9562,0;TN,Carter,36.3512,-82.0432,0;TX,Wharton,29.2391,-96.2000,0;WA,Benton,46.6349,-119.4522,0;WV,Tucker,39.1737,-79.5103,0;NH,Cheshire,42.7801,-72.0580,y11,Franklin Pierce University
 Pierce Acres|SC,Spartanburg,34.9585,-81.8540,0
 Pierce Bridge|NH,Grafton,44.2726,-71.6312,0
 Pierce Canyon Crossing|NM,Eddy,32.1893,-103.9780,0
@@ -371,7 +371,7 @@ Pine Haven|AL,Baldwin,30.7321,-87.7930,0;AR,Saline,34.5648,-92.4896,0;GA,Glynn,3
 Pine Haven Motor Home Park|NY,Rensselaer,42.5186,-73.6789,0
 Pine Haven Shores|AL,Lauderdale,34.8570,-87.3600,0
 Pine Heights|GA,Richmond,33.4196,-82.0098,0;VA,Henrico,37.5185,-77.2789,0
-Pine Hill|AL,Cullman,34.2184,-86.8953,0;AL,Randolph,33.4671,-85.4111,0;AL,Wilcox,31.9796,-87.5881,9;CA,Humboldt,40.7646,-124.1745,0;CT,Capitol,41.8623,-72.8118,0;CT,Western Connecticut,41.0807,-73.6340,0;GA,Cherokee,34.1001,-84.5260,0;GA,Grady,30.7224,-84.2782,0;GA,Jefferson,32.9493,-82.3993,0;GA,Muscogee,32.4279,-84.9358,0;GA,Worth,31.4471,-83.7038,0;KY,Montgomery,38.1071,-83.9047,x;KY,Rockcastle,37.3295,-84.2633,0;MD,Montgomery,39.0432,-76.9778,0;ME,York,43.2315,-70.5973,0;MI,Sanilac,43.3584,-82.5405,x;MS,Lee,34.2618,-88.7412,0;NC,Moore,35.0485,-79.4061,0;NC,Onslow,34.7824,-77.3750,0;NC,Surry,36.3490,-80.5895,0;NJ,Camden,39.7843,-74.9921,13;NY,Erie,42.9201,-78.7934,0;NY,Oneida,43.3076,-75.6521,0;NY,Orleans,43.1826,-78.2689,0;NY,Ulster,42.1331,-74.4802,10;OH,Carroll,40.5573,-81.1873,0;OH,Carroll,40.5667,-80.8679,0;PA,Armstrong,40.8165,-79.5323,0;PA,Schuylkill,40.6993,-76.2855,0;PA,Somerset,39.8873,-78.9897,0;RI,Washington,41.5779,-71.6273,0;SC,Orangeburg,33.5213,-81.0484,0;TN,Bradley,35.0684,-84.9780,0;TN,Clay,36.5684,-85.6464,0;TN,Hamilton,35.1690,-85.2511,0;TN,Henry,36.4709,-88.1428,0;TN,Marion,35.2445,-85.5561,0;TN,Scott,36.5065,-84.4710,0;TX,Cherokee,31.9921,-95.0133,0;TX,Hopkins,33.0610,-95.3202,0;TX,Walker,30.6796,-95.5633,0;VA,Hanover,37.6485,-77.3222,0;NY,Ulster,42.1347,-74.4802,z9;NY,Ulster,42.1347,-74.4802,z9;NY,Ulster,42.1347,-74.4802,z9
+Pine Hill|AL,Cullman,34.2184,-86.8953,0;AL,Randolph,33.4671,-85.4111,0;AL,Wilcox,31.9796,-87.5881,9;CA,Humboldt,40.7646,-124.1745,0;CT,Capitol,41.8623,-72.8118,0;CT,Western Connecticut,41.0807,-73.6340,0;GA,Cherokee,34.1001,-84.5260,0;GA,Grady,30.7224,-84.2782,0;GA,Jefferson,32.9493,-82.3993,0;GA,Muscogee,32.4279,-84.9358,0;GA,Worth,31.4471,-83.7038,0;KY,Montgomery,38.1071,-83.9047,x;KY,Rockcastle,37.3295,-84.2633,0;MD,Montgomery,39.0432,-76.9778,0;ME,York,43.2315,-70.5973,0;MI,Sanilac,43.3584,-82.5405,x;MS,Lee,34.2618,-88.7412,0;NC,Moore,35.0485,-79.4061,0;NC,Onslow,34.7824,-77.3750,0;NC,Surry,36.3490,-80.5895,0;NJ,Camden,39.7843,-74.9921,13;NY,Erie,42.9201,-78.7934,0;NY,Oneida,43.3076,-75.6521,0;NY,Orleans,43.1826,-78.2689,0;NY,Ulster,42.1331,-74.4802,10;OH,Carroll,40.5573,-81.1873,0;OH,Carroll,40.5667,-80.8679,0;PA,Armstrong,40.8165,-79.5323,0;PA,Schuylkill,40.6993,-76.2855,0;PA,Somerset,39.8873,-78.9897,0;RI,Washington,41.5779,-71.6273,0;SC,Orangeburg,33.5213,-81.0484,0;TN,Bradley,35.0684,-84.9780,0;TN,Clay,36.5684,-85.6464,0;TN,Hamilton,35.1690,-85.2511,0;TN,Henry,36.4709,-88.1428,0;TN,Marion,35.2445,-85.5561,0;TN,Scott,36.5065,-84.4710,0;TX,Cherokee,31.9921,-95.0133,0;TX,Hopkins,33.0610,-95.3202,0;TX,Walker,30.6796,-95.5633,0;VA,Hanover,37.6485,-77.3222,0;NY,Ulster,42.1347,-74.4802,z9
 Pine Hill Acres|MA,Bristol,41.7140,-70.9467,0;SC,Beaufort,32.4480,-80.6487,0
 Pine Hill Estates|AR,Lonoke,34.9106,-91.9501,0;FL,Alachua,29.6622,-82.4562,0;LA,Caddo,32.5479,-93.8432,0;MD,Charles,38.5779,-76.9025,0;MD,Frederick,39.3354,-77.6705,0;MS,Webster,33.5357,-89.2820,0
 Pine Hill Farms|MD,Baltimore,39.5148,-76.7228,0
@@ -544,7 +544,7 @@ Pinehaven|MS,Lowndes,33.4787,-88.3959,0;NM,McKinley,35.3328,-108.6704,12
 Pinehaven Acres|SC,Greenville,34.9232,-82.3454,0
 Pinehaven Estates|GA,Troup,33.0446,-85.0863,0;MS,Hinds,32.3765,-90.3195,0
 Pinehill|NM,Cibola,34.9992,-108.4112,11;SC,Dorchester,33.0413,-80.2315,0;TX,Rusk,32.1046,-94.6052,0
-Pinehurst|AL,Tuscaloosa,33.2135,-87.5597,0;CA,Fresno,36.6952,-119.0165,0;FL,Hillsborough,27.9096,-82.4919,0;GA,Charlton,30.8327,-81.9854,0;GA,Cobb,34.0712,-84.6555,0;GA,DeKalb,33.6854,-84.2255,0;GA,Dooly,32.1960,-83.7630,8;GA,Glynn,31.2280,-81.5190,0;GA,Henry,33.5443,-84.2108,0;ID,Adams,45.2527,-116.3343,0;ID,Shoshone,47.5388,-116.2374,11;KY,Fayette,38.0723,-84.4572,0;MA,Middlesex,42.5293,-71.2281,11;MD,Anne Arundel,39.1176,-76.4336,0;MD,Baltimore,39.3734,-76.6186,0;MD,Frederick,39.4176,-77.2972,0;MD,Harford,39.5871,-76.3969,0;MD,Worcester,38.3840,-75.1505,0;MS,Lee,34.2751,-88.7267,0;MS,Monroe,33.8298,-88.5606,0;NC,Caldwell,35.8526,-81.6065,0;NC,Henderson,35.3451,-82.4612,0;NC,Moore,35.1954,-79.4695,14;NJ,Atlantic,39.4785,-74.5496,0;NY,Erie,42.7323,-78.9350,0;OH,Washington,39.4073,-81.4987,0;OR,Jackson,42.1176,-122.3661,0;PA,Beaver,40.6040,-80.1845,0;SC,Aiken,33.5326,-81.9704,0;SC,Greenville,34.9054,-82.4257,0;SC,Greenwood,34.2162,-82.0648,0;SC,Sumter,33.9535,-80.3387,0;TX,Montgomery,30.1710,-95.6824,12;TX,Orange,30.1072,-93.7746,11;VA,Portsmouth (city),36.8457,-76.3727,0;WA,King,47.7165,-122.3082,0;WA,Snohomish,47.9359,-122.2057,0;WI,Chippewa,44.8583,-91.4627,0;NC,Moore,35.1954,-79.4685,z9;NC,Moore,35.1954,-79.4685,z9;NC,Moore,35.1954,-79.4685,z9;NC,Moore,35.1954,-79.4685,z9
+Pinehurst|AL,Tuscaloosa,33.2135,-87.5597,0;CA,Fresno,36.6952,-119.0165,0;FL,Hillsborough,27.9096,-82.4919,0;GA,Charlton,30.8327,-81.9854,0;GA,Cobb,34.0712,-84.6555,0;GA,DeKalb,33.6854,-84.2255,0;GA,Dooly,32.1960,-83.7630,8;GA,Glynn,31.2280,-81.5190,0;GA,Henry,33.5443,-84.2108,0;ID,Adams,45.2527,-116.3343,0;ID,Shoshone,47.5388,-116.2374,11;KY,Fayette,38.0723,-84.4572,0;MA,Middlesex,42.5293,-71.2281,11;MD,Anne Arundel,39.1176,-76.4336,0;MD,Baltimore,39.3734,-76.6186,0;MD,Frederick,39.4176,-77.2972,0;MD,Harford,39.5871,-76.3969,0;MD,Worcester,38.3840,-75.1505,0;MS,Lee,34.2751,-88.7267,0;MS,Monroe,33.8298,-88.5606,0;NC,Caldwell,35.8526,-81.6065,0;NC,Henderson,35.3451,-82.4612,0;NC,Moore,35.1954,-79.4695,14;NJ,Atlantic,39.4785,-74.5496,0;NY,Erie,42.7323,-78.9350,0;OH,Washington,39.4073,-81.4987,0;OR,Jackson,42.1176,-122.3661,0;PA,Beaver,40.6040,-80.1845,0;SC,Aiken,33.5326,-81.9704,0;SC,Greenville,34.9054,-82.4257,0;SC,Greenwood,34.2162,-82.0648,0;SC,Sumter,33.9535,-80.3387,0;TX,Montgomery,30.1710,-95.6824,12;TX,Orange,30.1072,-93.7746,11;VA,Portsmouth (city),36.8457,-76.3727,0;WA,King,47.7165,-122.3082,0;WA,Snohomish,47.9359,-122.2057,0;WI,Chippewa,44.8583,-91.4627,0;NC,Moore,35.1954,-79.4685,z9
 Pinehurst Acres|NC,Cleveland,35.3149,-81.5304,0
 Pinehurst Beach|MA,Plymouth,41.7468,-70.7098,0
 Pinehurst Circle|DC,District of Columbia,38.9709,-77.0803,0
@@ -616,7 +616,7 @@ Pineview Hills|IL,Will,41.6236,-87.9161,0;NC,Wake,35.7718,-78.7075,0;SC,Berkeley
 Pineview Lakes|SC,Chester,34.6835,-81.1970,0
 Pineview Terrace|TX,Harris,29.8131,-95.8126,0
 Pinevillage North|TX,Harris,29.9016,-95.3083,0
-Pineville|AL,Monroe,31.7427,-87.1772,0;AR,Izard,36.1628,-92.1071,7;CT,Northeastern Connecticut,41.8829,-71.8512,0;FL,Escambia,30.8988,-87.5825,0;GA,Marion,32.2549,-84.6202,0;KY,Bell,36.7620,-83.6949,11;LA,Rapides,31.3224,-92.4343,14;MN,St. Louis,47.5360,-92.2941,0;MO,McDonald,36.5945,-94.3841,10;MS,Smith,32.1352,-89.4028,0;NC,Mecklenburg,35.0832,-80.8923,13;NY,Oswego,43.5290,-76.0391,0;PA,Bucks,40.2962,-75.0057,0;PA,Warren,41.6320,-79.5053,0;SC,Berkeley,33.4282,-80.0292,0;TN,Hamblen,36.2248,-83.2468,0;TN,Hamilton,35.0695,-85.3302,0;VA,Rockingham,38.3437,-78.7934,0;VA,Suffolk (city),36.6715,-76.8208,0;WV,Wyoming,37.5832,-81.5370,9;NC,Mecklenburg,35.0857,-80.8909,z9;NC,Mecklenburg,35.0857,-80.8909,z9;NC,Mecklenburg,35.0857,-80.8909,z9;NC,Mecklenburg,35.0857,-80.8909,z9
+Pineville|AL,Monroe,31.7427,-87.1772,0;AR,Izard,36.1628,-92.1071,7;CT,Northeastern Connecticut,41.8829,-71.8512,0;FL,Escambia,30.8988,-87.5825,0;GA,Marion,32.2549,-84.6202,0;KY,Bell,36.7620,-83.6949,11;LA,Rapides,31.3224,-92.4343,14;MN,St. Louis,47.5360,-92.2941,0;MO,McDonald,36.5945,-94.3841,10;MS,Smith,32.1352,-89.4028,0;NC,Mecklenburg,35.0832,-80.8923,13;NY,Oswego,43.5290,-76.0391,0;PA,Bucks,40.2962,-75.0057,0;PA,Warren,41.6320,-79.5053,0;SC,Berkeley,33.4282,-80.0292,0;TN,Hamblen,36.2248,-83.2468,0;TN,Hamilton,35.0695,-85.3302,0;VA,Rockingham,38.3437,-78.7934,0;VA,Suffolk (city),36.6715,-76.8208,0;WV,Wyoming,37.5832,-81.5370,9;NC,Mecklenburg,35.0857,-80.8909,z9
 Pineville Junction|LA,Rapides,31.3121,-92.4274,0
 Pinewald|NJ,Ocean,39.8957,-74.1729,0
 Pinewell|VA,Norfolk (city),36.9494,-76.2508,0
@@ -888,7 +888,7 @@ Pittmantown|VA,Suffolk (city),36.5682,-76.8188,0
 Pittock|PA,Allegheny,40.4870,-80.0845,0
 Pitts|AR,Poinsett,35.6745,-91.0315,0;GA,Dodge,32.1591,-83.0379,0;GA,Jones,32.9307,-83.5018,0;GA,Wilcox,31.9446,-83.5407,8;KY,Estill,37.7092,-83.8838,0;MS,Pike,31.1891,-90.4126,0;PA,Tioga,41.7442,-77.2700,0;UT,Salt Lake,40.7572,-111.9124,0
 Pitts Point|KY,Bullitt,37.9167,-85.8261,0
-Pittsboro|IN,Hendricks,39.8639,-86.4669,12;MS,Calhoun,33.9404,-89.3376,7;NC,Chatham,35.7201,-79.1772,12;NC,Chatham,35.7232,-79.1765,z9;NC,Chatham,35.7232,-79.1765,z9;NC,Chatham,35.7232,-79.1765,z9;NC,Chatham,35.7232,-79.1765,z9
+Pittsboro|IN,Hendricks,39.8639,-86.4669,12;MS,Calhoun,33.9404,-89.3376,7;NC,Chatham,35.7201,-79.1772,12;NC,Chatham,35.7232,-79.1765,z9
 Pittsburg|AL,Lawrence,34.5254,-87.2059,0;CA,Contra Costa,38.0280,-121.8847,16;CO,Gunnison,38.9522,-107.0625,0;FL,Polk,27.6539,-81.5026,0;GA,DeKalb,33.8807,-84.2194,0;IA,Van Buren,40.7464,-91.9918,0;IL,Fayette,38.8714,-89.2117,0;IL,Williamson,37.7770,-88.8495,9;IN,Carroll,40.5928,-86.7017,7;KS,Crawford,37.4109,-94.7050,14;KY,Laurel,37.1601,-84.1041,0;MI,Shiawassee,42.8925,-84.2219,0;MO,Hickory,37.8339,-93.3005,0;NC,Rowan,35.8251,-80.7003,0;NH,Coos,45.0512,-71.3915,0;OK,Pittsburg,34.7132,-95.8500,7;OR,Columbia,45.9007,-123.1523,0;SC,Greenwood,33.9868,-82.0032,0;TX,Camp,32.9954,-94.9658,12;UT,Piute,38.5053,-112.2594,0
 Pittsburg County|OK,,34.924,-95.748,c
 Pittsburg Landing|MI,Cheboygan,45.3992,-84.6431,0;TN,Hardin,35.1523,-88.3228,0
@@ -905,7 +905,7 @@ Pittsville Manor|MD,Wicomico,38.3929,-75.4135,0
 Pittsylvania County|VA,,36.821,-79.397,c
 Pittville|CA,Shasta,41.0485,-121.3344,0;PA,Philadelphia,40.0573,-75.1446,0
 Pittwood|IL,Iroquois,40.8609,-87.7295,0
-Pitzer|IA,Madison,41.3739,-94.1858,0;CA,Los Angeles,34.1041,-117.7067,y11,Pitzer College;CA,Los Angeles,34.1041,-117.7067,y11,Pitzer College;CA,Los Angeles,34.1041,-117.7067,y11,Pitzer College;CA,Los Angeles,34.1041,-117.7067,y11,Pitzer College
+Pitzer|IA,Madison,41.3739,-94.1858,0;CA,Los Angeles,34.1041,-117.7067,y11,Pitzer College
 Piute|CA,Kern,35.4000,-118.4009,x;NV,Lander,40.6963,-117.0026,0
 Piute County|UT,,38.337,-112.127,c
 Pivahn-hon-kya-pi|AZ,Navajo,35.8894,-110.6996,0
@@ -915,31 +915,31 @@ Pizona|CA,Mono,37.9716,-118.5582,0
 Piñon|CO,Montrose,38.2667,-108.4006,0;CO,Pueblo,38.4333,-104.6075,0;NM,Otero,32.6182,-105.3944,12
 Piñon Acres|CO,La Plata,37.2278,-107.8173,0
 Piñon Hills|CA,San Bernardino,34.4333,-117.6467,14
-Pinal County Community College|AZ,Pinal,32.9571,-111.6525,y13,Central Arizona College;AZ,Pinal,32.9571,-111.6525,y13,Central Arizona College;AZ,Pinal,32.9571,-111.6525,y13,Central Arizona College;AZ,Pinal,32.9571,-111.6525,y13,Central Arizona College
-Pima Community College|AZ,Pima,32.2221,-110.8867,y14;AZ,Pima,32.2221,-110.8867,y14;AZ,Pima,32.2221,-110.8867,y14;AZ,Pima,32.2221,-110.8867,y14
-Pima County Community College District|AZ,Pima,32.2221,-110.8867,y14,Pima Community College;AZ,Pima,32.2221,-110.8867,y14,Pima Community College;AZ,Pima,32.2221,-110.8867,y14,Pima Community College;AZ,Pima,32.2221,-110.8867,y14,Pima Community College
-Pierce College|CA,Los Angeles,34.1839,-118.5751,y14,Los Angeles Pierce College;WA,Pierce,47.1721,-122.5709,y13,Pierce College District;CA,Los Angeles,34.1839,-118.5751,y14,Los Angeles Pierce College;WA,Pierce,47.1721,-122.5709,y13,Pierce College District;CA,Los Angeles,34.1839,-118.5751,y14,Los Angeles Pierce College;WA,Pierce,47.1721,-122.5709,y13,Pierce College District;CA,Los Angeles,34.1839,-118.5751,y14,Los Angeles Pierce College;WA,Pierce,47.1721,-122.5709,y13,Pierce College District
-Pitzer College|CA,Los Angeles,34.1041,-117.7067,y11;CA,Los Angeles,34.1041,-117.7067,y11;CA,Los Angeles,34.1041,-117.7067,y11;CA,Los Angeles,34.1041,-117.7067,y11
-Pikes Peak State College|CO,El Paso,38.7643,-104.7873,y14;CO,El Paso,38.7643,-104.7873,y14;CO,El Paso,38.7643,-104.7873,y14;CO,El Paso,38.7643,-104.7873,y14
-Piedmont University|GA,Habersham,34.5660,-83.5421,y11;GA,Habersham,34.5660,-83.5421,y11;GA,Habersham,34.5660,-83.5421,y11;GA,Habersham,34.5660,-83.5421,y11
-Pittsburg State University|KS,Crawford,37.3921,-94.7025,y13;KS,Crawford,37.3921,-94.7025,y13;KS,Crawford,37.3921,-94.7025,y13;KS,Crawford,37.3921,-94.7025,y13
-Pitt State|KS,Crawford,37.3921,-94.7025,y13,Pittsburg State University;KS,Crawford,37.3921,-94.7025,y13,Pittsburg State University;KS,Crawford,37.3921,-94.7025,y13,Pittsburg State University;KS,Crawford,37.3921,-94.7025,y13,Pittsburg State University
-Pine Technical & Community College|MN,Pine,45.8187,-92.9683,y11;MN,Pine,45.8187,-92.9683,y11;MN,Pine,45.8187,-92.9683,y11;MN,Pine,45.8187,-92.9683,y11
-Piedmont Community College|NC,Person,36.4317,-78.9806,y8;NC,Person,36.4317,-78.9806,y8;NC,Person,36.4317,-78.9806,y8;NC,Person,36.4317,-78.9806,y8
-Pitt Community College|NC,Pitt,35.5506,-77.4072,y13;NC,Pitt,35.5506,-77.4072,y13;NC,Pitt,35.5506,-77.4072,y13;NC,Pitt,35.5506,-77.4072,y13
-Pitt-Bradford|PA,McKean,41.9434,-78.6737,y11,University of Pittsburgh at Bradford;PA,McKean,41.9434,-78.6737,y11,University of Pittsburgh at Bradford;PA,McKean,41.9434,-78.6737,y11,University of Pittsburgh at Bradford;PA,McKean,41.9434,-78.6737,y11,University of Pittsburgh at Bradford
-Pittsburgh Institute of Aeronautics|PA,Allegheny,40.3508,-79.9266,y8;PA,Allegheny,40.3508,-79.9266,y8;PA,Allegheny,40.3508,-79.9266,y8;PA,Allegheny,40.3508,-79.9266,y8
-Pittsburgh Institute of Mortuary Science Inc|PA,Allegheny,40.4592,-79.9305,y8;PA,Allegheny,40.4592,-79.9305,y8;PA,Allegheny,40.4592,-79.9305,y8;PA,Allegheny,40.4592,-79.9305,y8
-PIMS|PA,Allegheny,40.4592,-79.9305,y8,Pittsburgh Institute of Mortuary Science Inc;PA,Allegheny,40.4592,-79.9305,y8,Pittsburgh Institute of Mortuary Science Inc;PA,Allegheny,40.4592,-79.9305,y8,Pittsburgh Institute of Mortuary Science Inc;PA,Allegheny,40.4592,-79.9305,y8,Pittsburgh Institute of Mortuary Science Inc
-Pittsburgh Theological Seminary|PA,Allegheny,40.4673,-79.9214,y8;PA,Allegheny,40.4673,-79.9214,y8;PA,Allegheny,40.4673,-79.9214,y8;PA,Allegheny,40.4673,-79.9214,y8
-Piedmont Technical College|SC,Greenwood,34.2074,-82.1206,y13;SC,Greenwood,34.2074,-82.1206,y13;SC,Greenwood,34.2074,-82.1206,y13;SC,Greenwood,34.2074,-82.1206,y13
-Piedmont Virginia Community College|VA,Albemarle,38.0069,-78.4837,y13;VA,Albemarle,38.0069,-78.4837,y13;VA,Albemarle,38.0069,-78.4837,y13;VA,Albemarle,38.0069,-78.4837,y13
-Pierce College District|WA,Pierce,47.1721,-122.5709,y13;WA,Pierce,47.1721,-122.5709,y13;WA,Pierce,47.1721,-122.5709,y13;WA,Pierce,47.1721,-122.5709,y13
-Pillar College|NJ,Essex,40.7385,-74.1692,y8;NJ,Essex,40.7385,-74.1692,y8;NJ,Essex,40.7385,-74.1692,y8;NJ,Essex,40.7385,-74.1692,y8
-Pierpont Community and Technical College|WV,Marion,39.4322,-80.1923,y11;WV,Marion,39.4322,-80.1923,y11;WV,Marion,39.4322,-80.1923,y11;WV,Marion,39.4322,-80.1923,y11
-Pineville Mill Village|NC,Mecklenburg,35.0821,-80.8943,z9;NC,Mecklenburg,35.0821,-80.8943,z9;NC,Mecklenburg,35.1026,-80.8946,z9;NC,Mecklenburg,35.0821,-80.8943,z9;NC,Mecklenburg,35.1026,-80.8946,z9;NC,Mecklenburg,35.0821,-80.8943,z9;NC,Mecklenburg,35.1026,-80.8946,z9
-Pilot Mountain Downtown|NC,Surry,36.3851,-80.4673,z9;NC,Surry,36.3851,-80.4673,z9;NC,Surry,36.3851,-80.4673,z9;NC,Surry,36.3851,-80.4673,z9
-Pisgah Home|CA,Los Angeles,34.1104,-118.1875,z9;CA,Los Angeles,34.1104,-118.1875,z9;CA,Los Angeles,34.1104,-118.1875,z9
-Pigeon Key|FL,Monroe,24.7042,-81.1550,z9;FL,Monroe,24.7042,-81.1550,z9;FL,Monroe,24.7042,-81.1550,z9
-Pittsford Village|NY,Monroe,43.0900,-77.5176,z9;NY,Monroe,43.0900,-77.5176,z9;NY,Monroe,43.0900,-77.5176,z9
-Piedmont Camp Meeting Grounds|VA,Montgomery,37.1040,-80.2172,z9;VA,Montgomery,37.1040,-80.2172,z9;VA,Montgomery,37.1040,-80.2172,z9
+Pinal County Community College|AZ,Pinal,32.9571,-111.6525,y13,Central Arizona College
+Pima Community College|AZ,Pima,32.2221,-110.8867,y14
+Pima County Community College District|AZ,Pima,32.2221,-110.8867,y14,Pima Community College
+Pierce College|CA,Los Angeles,34.1839,-118.5751,y14,Los Angeles Pierce College;WA,Pierce,47.1721,-122.5709,y13,Pierce College District
+Pitzer College|CA,Los Angeles,34.1041,-117.7067,y11
+Pikes Peak State College|CO,El Paso,38.7643,-104.7873,y14
+Piedmont University|GA,Habersham,34.5660,-83.5421,y11
+Pittsburg State University|KS,Crawford,37.3921,-94.7025,y13
+Pitt State|KS,Crawford,37.3921,-94.7025,y13,Pittsburg State University
+Pine Technical & Community College|MN,Pine,45.8187,-92.9683,y11
+Piedmont Community College|NC,Person,36.4317,-78.9806,y8
+Pitt Community College|NC,Pitt,35.5506,-77.4072,y13
+Pitt-Bradford|PA,McKean,41.9434,-78.6737,y11,University of Pittsburgh at Bradford
+Pittsburgh Institute of Aeronautics|PA,Allegheny,40.3508,-79.9266,y8
+Pittsburgh Institute of Mortuary Science Inc|PA,Allegheny,40.4592,-79.9305,y8
+PIMS|PA,Allegheny,40.4592,-79.9305,y8,Pittsburgh Institute of Mortuary Science Inc
+Pittsburgh Theological Seminary|PA,Allegheny,40.4673,-79.9214,y8
+Piedmont Technical College|SC,Greenwood,34.2074,-82.1206,y13
+Piedmont Virginia Community College|VA,Albemarle,38.0069,-78.4837,y13
+Pierce College District|WA,Pierce,47.1721,-122.5709,y13
+Pillar College|NJ,Essex,40.7385,-74.1692,y8
+Pierpont Community and Technical College|WV,Marion,39.4322,-80.1923,y11
+Pineville Mill Village|NC,Mecklenburg,35.0821,-80.8943,z9;NC,Mecklenburg,35.1026,-80.8946,z9
+Pilot Mountain Downtown|NC,Surry,36.3851,-80.4673,z9
+Pisgah Home|CA,Los Angeles,34.1104,-118.1875,z9
+Pigeon Key|FL,Monroe,24.7042,-81.1550,z9
+Pittsford Village|NY,Monroe,43.0900,-77.5176,z9
+Piedmont Camp Meeting Grounds|VA,Montgomery,37.1040,-80.2172,z9

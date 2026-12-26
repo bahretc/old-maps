@@ -1,14 +1,14 @@
 M-S Colonia|TX,Hidalgo,26.2684,-98.3422,0
-MSU Denver|CO,Denver,39.7442,-105.0050,y14,Metropolitan State University of Denver;CO,Denver,39.7442,-105.0050,y14,Metropolitan State University of Denver;CO,Denver,39.7442,-105.0050,y14,Metropolitan State University of Denver;CO,Denver,39.7442,-105.0050,y14,Metropolitan State University of Denver
-MSM|GA,Fulton,33.7429,-84.4119,y8,Morehouse School of Medicine;GA,Fulton,33.7429,-84.4119,y8,Morehouse School of Medicine;GA,Fulton,33.7429,-84.4119,y8,Morehouse School of Medicine;GA,Fulton,33.7429,-84.4119,y8,Morehouse School of Medicine
-MSP|MI,Oakland,42.4914,-83.3596,y8,Michigan School of Psychology;MI,Oakland,42.4914,-83.3596,y8,Michigan School of Psychology;MI,Oakland,42.4914,-83.3596,y8,Michigan School of Psychology;MI,Oakland,42.4914,-83.3596,y8,Michigan School of Psychology
-MSU|MI,Ingham,42.7321,-84.4761,y15,Michigan State University;MT,Gallatin,45.6667,-111.0488,y14,Montana State University;ND,Ward,48.2470,-101.2986,y11,Minot State University;MI,Ingham,42.7321,-84.4761,y15,Michigan State University;MT,Gallatin,45.6667,-111.0488,y14,Montana State University;ND,Ward,48.2470,-101.2986,y11,Minot State University;MI,Ingham,42.7321,-84.4761,y15,Michigan State University;MT,Gallatin,45.6667,-111.0488,y14,Montana State University;ND,Ward,48.2470,-101.2986,y11,Minot State University;MI,Ingham,42.7321,-84.4761,y15,Michigan State University;MT,Gallatin,45.6667,-111.0488,y14,Montana State University;ND,Ward,48.2470,-101.2986,y11,Minot State University
-M State|MN,Otter Tail,46.2892,-96.0973,y13,Minnesota State Community and Technical College;MN,Otter Tail,46.2892,-96.0973,y13,Minnesota State Community and Technical College;MN,Otter Tail,46.2892,-96.0973,y13,Minnesota State Community and Technical College;MN,Otter Tail,46.2892,-96.0973,y13,Minnesota State Community and Technical College
-MSU Moorhead|MN,Clay,46.8672,-96.7595,y11,Minnesota State University Moorhead;MN,Clay,46.8672,-96.7595,y11,Minnesota State University Moorhead;MN,Clay,46.8672,-96.7595,y11,Minnesota State University Moorhead;MN,Clay,46.8672,-96.7595,y11,Minnesota State University Moorhead
-MSUM|MN,Clay,46.8672,-96.7595,y11,Minnesota State University Moorhead;MN,Clay,46.8672,-96.7595,y11,Minnesota State University Moorhead;MN,Clay,46.8672,-96.7595,y11,Minnesota State University Moorhead;MN,Clay,46.8672,-96.7595,y11,Minnesota State University Moorhead
-MSU Billings|MT,Yellowstone,45.7969,-108.5230,y11,Montana State University Billings;MT,Yellowstone,45.7969,-108.5230,y11,Montana State University Billings;MT,Yellowstone,45.7969,-108.5230,y11,Montana State University Billings;MT,Yellowstone,45.7969,-108.5230,y11,Montana State University Billings
-MSU-Bottineau|ND,Bottineau,48.8325,-100.4411,y11,Dakota College at Bottineau;ND,Bottineau,48.8325,-100.4411,y11,Dakota College at Bottineau;ND,Bottineau,48.8325,-100.4411,y11,Dakota College at Bottineau;ND,Bottineau,48.8325,-100.4411,y11,Dakota College at Bottineau
-MSCC|TN,Moore,35.3659,-86.2992,y13,Motlow State Community College;TN,Moore,35.3659,-86.2992,y13,Motlow State Community College;TN,Moore,35.3659,-86.2992,y13,Motlow State Community College;TN,Moore,35.3659,-86.2992,y13,Motlow State Community College
-MSU Texas|TX,Wichita,33.8748,-98.5194,y13,Midwestern State University;TX,Wichita,33.8748,-98.5194,y13,Midwestern State University;TX,Wichita,33.8748,-98.5194,y13,Midwestern State University;TX,Wichita,33.8748,-98.5194,y13,Midwestern State University
-MSTC|WI,Wood,44.3911,-89.7838,y11,Mid-State Technical College;WI,Wood,44.3911,-89.7838,y11,Mid-State Technical College;WI,Wood,44.3911,-89.7838,y11,Mid-State Technical College;WI,Wood,44.3911,-89.7838,y11,Mid-State Technical College
-MSOE|WI,Milwaukee,43.0454,-87.9077,y11,Milwaukee School of Engineering;WI,Milwaukee,43.0454,-87.9077,y11,Milwaukee School of Engineering;WI,Milwaukee,43.0454,-87.9077,y11,Milwaukee School of Engineering;WI,Milwaukee,43.0454,-87.9077,y11,Milwaukee School of Engineering
+MSU Denver|CO,Denver,39.7442,-105.0050,y14,Metropolitan State University of Denver
+MSM|GA,Fulton,33.7429,-84.4119,y8,Morehouse School of Medicine
+MSP|MI,Oakland,42.4914,-83.3596,y8,Michigan School of Psychology
+MSU|MI,Ingham,42.7321,-84.4761,y15,Michigan State University;MT,Gallatin,45.6667,-111.0488,y14,Montana State University;ND,Ward,48.2470,-101.2986,y11,Minot State University
+M State|MN,Otter Tail,46.2892,-96.0973,y13,Minnesota State Community and Technical College
+MSU Moorhead|MN,Clay,46.8672,-96.7595,y11,Minnesota State University Moorhead
+MSUM|MN,Clay,46.8672,-96.7595,y11,Minnesota State University Moorhead
+MSU Billings|MT,Yellowstone,45.7969,-108.5230,y11,Montana State University Billings
+MSU-Bottineau|ND,Bottineau,48.8325,-100.4411,y11,Dakota College at Bottineau
+MSCC|TN,Moore,35.3659,-86.2992,y13,Motlow State Community College
+MSU Texas|TX,Wichita,33.8748,-98.5194,y13,Midwestern State University
+MSTC|WI,Wood,44.3911,-89.7838,y11,Mid-State Technical College
+MSOE|WI,Milwaukee,43.0454,-87.9077,y11,Milwaukee School of Engineering

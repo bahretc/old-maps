@@ -74,7 +74,7 @@ Cyrene|GA,Decatur,30.9627,-84.6921,0;MO,Pike,39.2864,-91.1065,0
 Cyril|AL,Choctaw,32.1782,-88.4223,0;OK,Caddo,34.8965,-98.2006,10
 Cyrs|ME,Somerset,44.9498,-69.4731,0
 Cyrus|KY,Magoffin,37.7937,-83.0402,0;MN,Pope,45.6147,-95.7381,8;MO,Stoddard,36.6595,-90.0557,0;NC,Onslow,34.7207,-77.5789,0;PA,Venango,41.2398,-79.8092,0;WV,Wayne,38.3054,-82.5727,0
-Cypress College|CA,Orange,33.8283,-118.0251,y14;CA,Orange,33.8283,-118.0251,y14;CA,Orange,33.8283,-118.0251,y14;CA,Orange,33.8283,-118.0251,y14
-Cy-Fair|TX,Montgomery,30.1874,-95.4881,y15,Lone Star College System;TX,Montgomery,30.1874,-95.4881,y15,Lone Star College System;TX,Montgomery,30.1874,-95.4881,y15,Lone Star College System;TX,Montgomery,30.1874,-95.4881,y15,Lone Star College System
-Cypress Avenue East|NY,Queens,40.7017,-73.9082,z9;NY,Queens,40.7017,-73.9082,z9;NY,Queens,40.7017,-73.9082,z9
-Cypress Avenue West|NY,Queens,40.7042,-73.9125,z9;NY,Queens,40.7042,-73.9125,z9;NY,Queens,40.7042,-73.9125,z9
+Cypress College|CA,Orange,33.8283,-118.0251,y14
+Cy-Fair|TX,Montgomery,30.1874,-95.4881,y15,Lone Star College System
+Cypress Avenue East|NY,Queens,40.7017,-73.9082,z9
+Cypress Avenue West|NY,Queens,40.7042,-73.9125,z9

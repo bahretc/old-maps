@@ -67,7 +67,7 @@ Clardy|TX,Lamar,33.5259,-95.4322,0
 Clare|IA,Webster,42.5872,-94.3455,7;IL,DeKalb,42.0161,-88.8293,0;IN,Hamilton,40.1153,-85.9611,0;KS,Johnson,38.8270,-94.8714,0;KY,Allen,36.7150,-86.3947,0;LA,Sabine,31.3255,-93.6046,0;MI,Clare,43.8195,-84.7686,12;NY,St. Lawrence,44.4015,-75.0624,0;OH,Hamilton,39.1395,-84.3769,0
 Clare County|MI,,43.988,-84.848,c
 Clare Mill|CA,Mendocino,39.4163,-123.4281,0
-Claremont|CA,Alameda,37.8558,-122.2494,0;CA,Los Angeles,34.0967,-117.7198,15;IL,Richland,38.7195,-87.9714,7;MD,Baltimore (city),39.2743,-76.6555,x;MN,Dodge,44.0444,-92.9977,9;MS,Coahoma,34.1207,-90.5240,0;NC,Catawba,35.7146,-81.1462,11;NC,Henderson,35.2629,-82.4357,0;NH,Sullivan,43.3767,-72.3468,14;NM,Catron,33.4112,-108.7798,0;NY,Westchester,41.1695,-73.8485,0;OH,Belmont,40.0473,-80.8576,0;SC,Sumter,33.9738,-80.5595,0;SD,Brown,45.6719,-98.0157,7;TN,Hamilton,35.0095,-85.2600,0;VA,Arlington,38.8432,-77.1047,0;VA,Surry,37.2279,-76.9641,8;WV,Fayette,37.9182,-81.0509,0;VA,Arlington,38.8469,-77.1060,z9;VA,Arlington,38.8469,-77.1060,z9;VA,Arlington,38.8469,-77.1060,z9
+Claremont|CA,Alameda,37.8558,-122.2494,0;CA,Los Angeles,34.0967,-117.7198,15;IL,Richland,38.7195,-87.9714,7;MD,Baltimore (city),39.2743,-76.6555,x;MN,Dodge,44.0444,-92.9977,9;MS,Coahoma,34.1207,-90.5240,0;NC,Catawba,35.7146,-81.1462,11;NC,Henderson,35.2629,-82.4357,0;NH,Sullivan,43.3767,-72.3468,14;NM,Catron,33.4112,-108.7798,0;NY,Westchester,41.1695,-73.8485,0;OH,Belmont,40.0473,-80.8576,0;SC,Sumter,33.9738,-80.5595,0;SD,Brown,45.6719,-98.0157,7;TN,Hamilton,35.0095,-85.2600,0;VA,Arlington,38.8432,-77.1047,0;VA,Surry,37.2279,-76.9641,8;WV,Fayette,37.9182,-81.0509,0;VA,Arlington,38.8469,-77.1060,z9
 Claremont Colony|SD,Hamlin,44.7129,-96.9527,8
 Claremont Cottages|IL,Cook,41.8681,-87.6848,0
 Claremont Junction|NH,Sullivan,43.3684,-72.3779,0
@@ -188,7 +188,7 @@ Clarkston|GA,DeKalb,33.8095,-84.2396,14;MI,Oakland,42.7359,-83.4188,0;MT,Gallati
 Clarkston Heights|WA,Asotin,46.3963,-117.0824,0
 Clarkston Heights-Vineland|WA,Asotin,46.3754,-117.0920,13
 Clarkstown|NJ,Atlantic,39.4351,-74.7152,0;PA,Lycoming,41.1987,-76.7255,0
-Clarksville|AL,Clarke,31.7290,-87.8931,0;AR,Johnson,35.4715,-93.4666,13;CA,El Dorado,38.6549,-121.0524,0;DE,Sussex,38.5490,-75.1477,0;FL,Calhoun,30.4369,-85.1860,0;FL,Duval,30.1211,-81.4843,0;IA,Butler,42.7847,-92.6677,10;ID,Kootenai,47.7538,-116.7330,0;IL,Clark,39.4517,-87.7978,0;IL,McLean,40.6506,-88.8484,0;IN,Clark,38.2967,-85.7600,14;IN,Hamilton,40.0323,-85.9125,0;KY,Clark,37.8526,-84.0786,x;MD,Howard,39.2065,-76.9430,0;MI,Ionia,42.8423,-85.2425,9;MO,Pike,39.3706,-90.9051,9;NJ,Hunterdon,40.7015,-74.9432,0;NJ,Mercer,40.2965,-74.6802,0;NV,Pershing,40.3127,-118.4938,x;NY,Albany,42.5759,-73.9640,0;OH,Clinton,39.4015,-83.9813,9;OH,Defiance,41.4223,-84.7680,x;OH,Perry,39.7053,-82.2913,0;OK,Wagoner,35.8257,-95.5141,8;OR,Baker,44.4913,-117.6799,0;PA,Greene,39.9729,-80.0439,8;TN,Montgomery,36.5298,-87.3595,18;TX,Cameron,25.9576,-97.1527,x;TX,Red River,33.6107,-95.0527,11;VA,Mecklenburg,36.6240,-78.5569,10;VA,Washington,36.7987,-81.7651,0;VA,Mecklenburg,36.6227,-78.5574,z9;VA,Mecklenburg,36.6227,-78.5574,z9;VA,Mecklenburg,36.6227,-78.5574,z9
+Clarksville|AL,Clarke,31.7290,-87.8931,0;AR,Johnson,35.4715,-93.4666,13;CA,El Dorado,38.6549,-121.0524,0;DE,Sussex,38.5490,-75.1477,0;FL,Calhoun,30.4369,-85.1860,0;FL,Duval,30.1211,-81.4843,0;IA,Butler,42.7847,-92.6677,10;ID,Kootenai,47.7538,-116.7330,0;IL,Clark,39.4517,-87.7978,0;IL,McLean,40.6506,-88.8484,0;IN,Clark,38.2967,-85.7600,14;IN,Hamilton,40.0323,-85.9125,0;KY,Clark,37.8526,-84.0786,x;MD,Howard,39.2065,-76.9430,0;MI,Ionia,42.8423,-85.2425,9;MO,Pike,39.3706,-90.9051,9;NJ,Hunterdon,40.7015,-74.9432,0;NJ,Mercer,40.2965,-74.6802,0;NV,Pershing,40.3127,-118.4938,x;NY,Albany,42.5759,-73.9640,0;OH,Clinton,39.4015,-83.9813,9;OH,Defiance,41.4223,-84.7680,x;OH,Perry,39.7053,-82.2913,0;OK,Wagoner,35.8257,-95.5141,8;OR,Baker,44.4913,-117.6799,0;PA,Greene,39.9729,-80.0439,8;TN,Montgomery,36.5298,-87.3595,18;TX,Cameron,25.9576,-97.1527,x;TX,Red River,33.6107,-95.0527,11;VA,Mecklenburg,36.6240,-78.5569,10;VA,Washington,36.7987,-81.7651,0;VA,Mecklenburg,36.6227,-78.5574,z9
 Clarksville City|TX,Gregg,32.5296,-94.9030,10
 Clarksville Hill|PA,Washington,39.9823,-80.0389,0
 Clarksville Meadows|MD,Howard,39.1878,-76.9131,0
@@ -291,7 +291,7 @@ Clays Prairie|IL,Edgar,39.6870,-87.5634,0
 Clays Ranchettes|UT,Weber,41.1958,-112.0483,0
 Claysburg|OH,Preble,39.6264,-84.7597,x;PA,Blair,40.2967,-78.4497,10
 Claysville|AL,Marshall,34.4079,-86.2719,0;IL,Sangamon,39.8673,-89.9004,0;IN,Washington,38.6226,-86.2894,0;KY,Harrison,38.5192,-84.1852,0;MD,Montgomery,39.1940,-77.1244,0;MO,Boone,38.6614,-92.2594,0;MO,Clay,39.3944,-94.2141,0;OH,Guernsey,39.9362,-81.6704,0;PA,Washington,40.1179,-80.4103,9;TN,Cumberland,35.9692,-85.1494,0;WV,Mineral,39.3490,-79.0564,0
-Clayton|AL,Barbour,31.8782,-85.4497,11;AR,Nevada,33.6262,-93.4399,x;CA,Contra Costa,37.9410,-121.9358,13;CA,Los Angeles,34.0300,-118.0259,x;CA,Placer,38.9080,-121.3122,0;DE,Kent,39.2907,-75.6344,12;FL,Hillsborough,27.9353,-82.2836,0;GA,Rabun,34.8781,-83.4010,11;IA,Clayton,42.9039,-91.1474,6;ID,Custer,44.2591,-114.4004,4;IL,Adams,40.0314,-90.9607,9;IN,Hendricks,39.6892,-86.5225,10;KS,Norton,39.7375,-100.1776,5;LA,Concordia,31.7227,-91.5432,9;LA,Union,32.8635,-92.5449,x;MA,Berkshire,42.0475,-73.2872,0;MD,Harford,39.4504,-76.3547,0;MI,Lenawee,41.8634,-84.2363,8;MO,St. Louis,38.6426,-90.3237,14;MS,Tunica,34.6001,-90.4165,0;NC,Johnston,35.6507,-78.4564,15;NJ,Gloucester,39.6601,-75.0921,13;NM,Union,36.4517,-103.1841,11;NY,Jefferson,44.2395,-76.0858,11;OH,Adams,38.7437,-83.6755,0;OH,Miami,40.1509,-84.3755,0;OH,Montgomery,39.8631,-84.3605,14;OK,Pushmataha,34.5895,-95.3527,9;PA,Berks,40.4182,-75.5735,0;SC,Fairfield,34.4879,-81.4190,0;SD,Hutchinson,43.4436,-97.6578,0;TN,Obion,36.4592,-89.2387,0;TX,Panola,32.0982,-94.4749,0;UT,Salt Lake,40.6372,-111.8716,0;WA,Stevens,47.9968,-117.5583,10;WI,Polk,45.3313,-92.1713,9;WV,Summers,37.7235,-80.7290,0;WY,Converse,42.8539,-105.7517,0;NC,Johnston,35.6522,-78.4572,z9;NC,Johnston,35.6522,-78.4572,z9;NY,Jefferson,44.2419,-76.0892,z9;NC,Johnston,35.6522,-78.4572,z9;NY,Jefferson,44.2419,-76.0892,z9;NC,Johnston,35.6522,-78.4572,z9;NY,Jefferson,44.2419,-76.0892,z9
+Clayton|AL,Barbour,31.8782,-85.4497,11;AR,Nevada,33.6262,-93.4399,x;CA,Contra Costa,37.9410,-121.9358,13;CA,Los Angeles,34.0300,-118.0259,x;CA,Placer,38.9080,-121.3122,0;DE,Kent,39.2907,-75.6344,12;FL,Hillsborough,27.9353,-82.2836,0;GA,Rabun,34.8781,-83.4010,11;IA,Clayton,42.9039,-91.1474,6;ID,Custer,44.2591,-114.4004,4;IL,Adams,40.0314,-90.9607,9;IN,Hendricks,39.6892,-86.5225,10;KS,Norton,39.7375,-100.1776,5;LA,Concordia,31.7227,-91.5432,9;LA,Union,32.8635,-92.5449,x;MA,Berkshire,42.0475,-73.2872,0;MD,Harford,39.4504,-76.3547,0;MI,Lenawee,41.8634,-84.2363,8;MO,St. Louis,38.6426,-90.3237,14;MS,Tunica,34.6001,-90.4165,0;NC,Johnston,35.6507,-78.4564,15;NJ,Gloucester,39.6601,-75.0921,13;NM,Union,36.4517,-103.1841,11;NY,Jefferson,44.2395,-76.0858,11;OH,Adams,38.7437,-83.6755,0;OH,Miami,40.1509,-84.3755,0;OH,Montgomery,39.8631,-84.3605,14;OK,Pushmataha,34.5895,-95.3527,9;PA,Berks,40.4182,-75.5735,0;SC,Fairfield,34.4879,-81.4190,0;SD,Hutchinson,43.4436,-97.6578,0;TN,Obion,36.4592,-89.2387,0;TX,Panola,32.0982,-94.4749,0;UT,Salt Lake,40.6372,-111.8716,0;WA,Stevens,47.9968,-117.5583,10;WI,Polk,45.3313,-92.1713,9;WV,Summers,37.7235,-80.7290,0;WY,Converse,42.8539,-105.7517,0;NC,Johnston,35.6522,-78.4572,z9;NY,Jefferson,44.2419,-76.0892,z9
 Clayton Center|IA,Clayton,42.8833,-91.3268,0;NY,Jefferson,44.1917,-76.0422,0
 Clayton County|GA,,33.542,-84.358,c;IA,,42.845,-91.341,c
 Clayton Hill II|PA,Montgomery,40.2635,-75.2446,0
@@ -321,7 +321,7 @@ Clear Creek County|CO,,39.689,-105.644,c
 Clear Creek Crossing|TX,Galveston,29.5076,-95.1122,0
 Clear Creek Estates|AL,Talladega,33.4479,-86.2833,0
 Clear Creek Furnace|KY,Bath,38.0501,-83.5891,0
-Clear Creek Springs|KY,Bell,36.7270,-83.7269,0;KY,Bell,36.7252,-83.7277,y8,Clear Creek Baptist Bible College;KY,Bell,36.7252,-83.7277,y8,Clear Creek Baptist Bible College;KY,Bell,36.7252,-83.7277,y8,Clear Creek Baptist Bible College;KY,Bell,36.7252,-83.7277,y8,Clear Creek Baptist Bible College
+Clear Creek Springs|KY,Bell,36.7270,-83.7269,0;KY,Bell,36.7252,-83.7277,y8,Clear Creek Baptist Bible College
 Clear Fork|KY,Knott,37.2832,-83.0823,x;VA,Bland,37.2121,-81.1873,0;WV,Wyoming,37.6309,-81.6829,0
 Clear Fork Junction|WV,McDowell,37.4490,-81.7398,0
 Clear Lake|AR,Grant,34.3140,-92.2190,0;AR,Mississippi,35.8634,-89.8734,0;IA,Cerro Gordo,43.1380,-93.3794,13;IL,Cass,40.0506,-90.3090,0;IL,Sangamon,39.8137,-89.5687,0;IN,Steuben,41.7375,-84.8333,8;LA,Natchitoches,31.8818,-92.9615,x;MN,Sherburne,45.4450,-93.9989,9;OK,Beaver,36.6889,-100.2721,0;OR,Marion,45.0354,-123.0209,0;SD,Deuel,44.7458,-96.6826,10;SD,Marshall,45.7012,-97.3524,9;TX,Collin,33.0782,-96.4953,0;TX,Harris,29.5534,-95.1276,0;UT,Millard,39.1183,-112.7374,0;WA,Pierce,46.9284,-122.3050,12;WA,Skagit,48.4643,-122.2340,11;WI,Polk,45.2519,-92.2713,10
@@ -446,7 +446,7 @@ Clemson Forest|SC,Oconee,34.6695,-82.8799,0
 Clemson Gardens|SC,Pickens,34.6843,-82.8104,0
 Clemson Heights|SC,Pickens,34.6645,-82.8388,0
 Clemson Terrace|SC,Dorchester,33.0502,-80.2006,0
-Clemson University|SC,Pickens,34.6756,-82.8352,10;SC,Pickens,34.6794,-82.8351,y15;SC,Pickens,34.6794,-82.8351,y15;SC,Pickens,34.6794,-82.8351,y15;SC,Pickens,34.6794,-82.8351,y15
+Clemson University|SC,Pickens,34.6756,-82.8352,10;SC,Pickens,34.6794,-82.8351,y15
 Clemsons Corners|NY,Seneca,42.8506,-76.8494,0
 Clemsonville|MD,Frederick,39.5218,-77.1791,0
 Clemtown|WV,Barbour,39.2326,-79.9773,0
@@ -481,7 +481,7 @@ Cleveland Heights|GA,Dougherty,31.5863,-84.1741,0;OH,Cuyahoga,41.5201,-81.5562,1
 Cleveland Hill|NY,Erie,42.9448,-78.7842,0
 Cleveland Meadows|AL,Montgomery,32.3307,-86.3236,0
 Cleveland Mills|AL,Perry,32.7043,-87.1989,0;NC,Cleveland,35.4993,-81.6451,x
-Cleveland Park|DC,District of Columbia,38.9362,-77.0655,0;FL,Hillsborough,27.9438,-82.4889,0;DC,District of Columbia,38.9353,-77.0646,z9;DC,District of Columbia,38.9353,-77.0646,z9;DC,District of Columbia,38.9353,-77.0646,z9
+Cleveland Park|DC,District of Columbia,38.9362,-77.0655,0;FL,Hillsborough,27.9438,-82.4889,0;DC,District of Columbia,38.9353,-77.0646,z9
 Cleveland Park Estates|MD,Charles,38.5837,-76.9303,0
 Cleveland Spring|NC,Cleveland,35.2771,-81.4962,x
 Cleveland Station|GA,Clarke,33.9493,-83.5085,0
@@ -541,12 +541,12 @@ Cliffwood Beach|NJ,Monmouth,40.4421,-74.2168,9
 Cliffyville|OH,Noble,39.7062,-81.3323,x
 Clifside|NV,Elko,40.9160,-114.2772,0
 Clift Acres|AL,Madison,34.7031,-86.7378,0
-Clifton|AL,Limestone,34.9904,-87.1028,x;AZ,Greenlee,33.0509,-109.2962,12;CA,Los Angeles,33.8275,-118.3797,0;CO,Mesa,39.0919,-108.4490,12;FL,Seminole,28.7092,-81.2692,0;GA,DeKalb,33.7621,-84.3330,0;ID,Franklin,42.1899,-112.0080,9;IL,Iroquois,40.9353,-87.9345,10;IN,Marion,39.8162,-86.1830,0;IN,Union,39.6903,-84.9558,0;KS,Washington,39.5672,-97.2786,9;KY,Boyle,37.6495,-84.6880,0;KY,Campbell,39.0826,-84.4852,0;KY,Woodford,38.0862,-84.8261,0;LA,Rapides,31.3052,-92.8713,0;LA,Washington,30.9255,-90.1798,0;MA,Essex,42.4834,-70.8800,0;MD,Frederick,39.4207,-77.4858,0;MD,Talbot,38.7682,-76.0580,0;ME,Penobscot,44.8167,-68.5111,0;MN,St. Louis,46.8813,-91.9205,0;MO,Oregon,36.5567,-91.5301,0;MO,Schuyler,40.4273,-92.4844,0;MS,Jefferson,31.8349,-91.0446,0;MS,Scott,32.4663,-89.5665,0;NC,Ashe,36.4468,-81.5709,0;ND,Pierce,47.8911,-100.0343,0;NJ,Passaic,40.8584,-74.1638,16;NV,Lander,39.4983,-117.0795,x;NY,Monroe,43.0523,-77.8147,0;NY,Richmond,40.6201,-74.0771,0;OH,Clark,39.7970,-83.8255,7;OH,Hamilton,39.1501,-84.5180,0;OH,Washington,39.5395,-81.5518,0;OK,Lincoln,35.5159,-96.9120,0;OR,Clatsop,46.2109,-123.4624,0;PA,Allegheny,40.3312,-80.0681,0;PA,Dauphin,40.2290,-76.7241,0;PA,Lackawanna,41.2229,-75.5477,0;SC,Spartanburg,34.9796,-81.8179,9;TN,Wayne,35.3870,-87.9953,11;TX,Bosque,31.7824,-97.5767,12;TX,Van Zandt,32.7829,-95.9827,0;UT,Tooele,40.1044,-113.8172,0;VA,Fairfax,38.7801,-77.3867,8;VA,Orange,38.2835,-78.0281,0;VA,Russell,37.0296,-81.8304,0;WI,Monroe,43.8791,-90.3568,0;WV,Mason,39.0023,-82.0415,7;WY,Weston,43.6408,-104.0944,0;VA,Fairfax,38.7797,-77.3860,z9;VA,Fairfax,38.7797,-77.3860,z9;VA,Fairfax,38.7797,-77.3860,z9
+Clifton|AL,Limestone,34.9904,-87.1028,x;AZ,Greenlee,33.0509,-109.2962,12;CA,Los Angeles,33.8275,-118.3797,0;CO,Mesa,39.0919,-108.4490,12;FL,Seminole,28.7092,-81.2692,0;GA,DeKalb,33.7621,-84.3330,0;ID,Franklin,42.1899,-112.0080,9;IL,Iroquois,40.9353,-87.9345,10;IN,Marion,39.8162,-86.1830,0;IN,Union,39.6903,-84.9558,0;KS,Washington,39.5672,-97.2786,9;KY,Boyle,37.6495,-84.6880,0;KY,Campbell,39.0826,-84.4852,0;KY,Woodford,38.0862,-84.8261,0;LA,Rapides,31.3052,-92.8713,0;LA,Washington,30.9255,-90.1798,0;MA,Essex,42.4834,-70.8800,0;MD,Frederick,39.4207,-77.4858,0;MD,Talbot,38.7682,-76.0580,0;ME,Penobscot,44.8167,-68.5111,0;MN,St. Louis,46.8813,-91.9205,0;MO,Oregon,36.5567,-91.5301,0;MO,Schuyler,40.4273,-92.4844,0;MS,Jefferson,31.8349,-91.0446,0;MS,Scott,32.4663,-89.5665,0;NC,Ashe,36.4468,-81.5709,0;ND,Pierce,47.8911,-100.0343,0;NJ,Passaic,40.8584,-74.1638,16;NV,Lander,39.4983,-117.0795,x;NY,Monroe,43.0523,-77.8147,0;NY,Richmond,40.6201,-74.0771,0;OH,Clark,39.7970,-83.8255,7;OH,Hamilton,39.1501,-84.5180,0;OH,Washington,39.5395,-81.5518,0;OK,Lincoln,35.5159,-96.9120,0;OR,Clatsop,46.2109,-123.4624,0;PA,Allegheny,40.3312,-80.0681,0;PA,Dauphin,40.2290,-76.7241,0;PA,Lackawanna,41.2229,-75.5477,0;SC,Spartanburg,34.9796,-81.8179,9;TN,Wayne,35.3870,-87.9953,11;TX,Bosque,31.7824,-97.5767,12;TX,Van Zandt,32.7829,-95.9827,0;UT,Tooele,40.1044,-113.8172,0;VA,Fairfax,38.7801,-77.3867,8;VA,Orange,38.2835,-78.0281,0;VA,Russell,37.0296,-81.8304,0;WI,Monroe,43.8791,-90.3568,0;WV,Mason,39.0023,-82.0415,7;WY,Weston,43.6408,-104.0944,0;VA,Fairfax,38.7797,-77.3860,z9
 Clifton Beach|TX,Chambers,29.5113,-94.9771,0
 Clifton Chase|OH,Franklin,39.9300,-83.1516,0
 Clifton City|MO,Cooper,38.7647,-93.0413,0
 Clifton Crossing|LA,Rapides,31.2343,-92.8221,0
-Clifton Forge|NC,Cumberland,34.9763,-78.9422,0;VA,Alleghany,37.8162,-79.8245,12;VA,Alleghany,37.8164,-79.8239,z9;VA,Alleghany,37.8164,-79.8239,z9;VA,Alleghany,37.8164,-79.8239,z9
+Clifton Forge|NC,Cumberland,34.9763,-78.9422,0;VA,Alleghany,37.8162,-79.8245,12;VA,Alleghany,37.8164,-79.8239,z9
 Clifton Gardens|FL,Hillsborough,27.9356,-82.3031,0;NY,Saratoga,42.8471,-73.7826,9
 Clifton Heights|MA,Plymouth,42.0570,-71.0300,0;MO,St. Louis (city),38.6092,-90.2862,0;NY,Erie,42.7359,-78.9167,0;OH,Hamilton,39.1356,-84.5249,0;PA,Delaware,39.9293,-75.2963,13;VA,Roanoke (city),37.2954,-79.9117,0
 Clifton Hill|MO,Randolph,39.4381,-92.6663,6
@@ -597,7 +597,7 @@ Clines Island|MO,Stoddard,36.9039,-89.7937,0
 Clingman|NC,Wilkes,36.1785,-80.9279,0
 Clint|CA,Fresno,36.4313,-119.7735,0;TX,El Paso,31.5923,-106.2241,10
 Clint Village|UT,Davis,41.1486,-112.0438,0
-Clinton|AL,Greene,32.9137,-87.9925,0;AR,Van Buren,35.5915,-92.4604,11;CA,Alameda,37.7963,-122.2514,x;CA,Amador,38.3760,-120.6683,0;CT,Lower Connecticut River Valley,41.2787,-72.5276,11;GA,Jones,32.9987,-83.5554,0;IA,Clinton,41.8445,-90.1887,15;IL,De Witt,40.1536,-88.9645,13;IN,Ripley,39.2106,-85.1319,0;IN,Vermillion,39.6570,-87.3981,12;KS,Douglas,38.9117,-95.3905,0;KY,Hickman,36.6673,-88.9934,10;LA,East Feliciana,30.8657,-91.0157,10;MA,Worcester,42.4168,-71.6828,10;MD,Prince George's,38.7651,-76.8983,14;ME,Kennebec,44.6378,-69.5031,12;MI,Lenawee,42.0720,-83.9716,11;MI,Macomb,42.5870,-82.9199,0;MN,Big Stone,45.4602,-96.4337,9;MO,Henry,38.3686,-93.7783,13;MO,Phelps,37.8137,-91.5596,0;MS,Hinds,32.3415,-90.3218,15;MT,Missoula,46.7691,-113.7126,11;NC,Davie,35.7568,-80.4601,0;NC,Sampson,34.9979,-78.3233,13;NE,Sheridan,42.7600,-102.3493,5;NJ,Essex,40.8793,-74.3149,0;NJ,Hunterdon,40.6368,-74.9099,11;NJ,Passaic,41.0715,-74.4504,0;NV,Lander,39.3971,-117.0518,x;NY,New York,40.7653,-73.9939,0;NY,Oneida,43.0484,-75.3785,11;OH,Clinton,39.4659,-83.7516,0;OH,Franklin,40.0406,-82.9607,0;OH,Knox,40.4126,-82.4996,x;OH,Summit,40.9267,-81.6304,10;OK,Custer,35.5156,-98.9673,13;PA,Allegheny,40.4895,-80.2945,9;PA,Armstrong,40.7065,-79.5864,8;PA,Butler,40.7242,-79.7856,0;PA,Fayette,40.0492,-79.4631,0;SC,Laurens,34.4726,-81.8807,13;TN,Anderson,36.1034,-84.1319,13;TX,Hunt,33.1035,-96.2358,0;UT,Davis,41.1397,-112.0505,15;UT,Utah,40.3869,-111.9358,0;VA,Cumberland,37.5426,-78.1256,0;WA,Island,47.9784,-122.3557,9;WI,Rock,42.5578,-88.8651,11;WV,Boone,37.8826,-81.6515,0;WV,Ohio,40.1240,-80.6262,0;NC,Sampson,34.9978,-78.3244,z9;NC,Sampson,34.9978,-78.3244,z9;NC,Sampson,34.9978,-78.3244,z9;NC,Sampson,34.9978,-78.3244,z9
+Clinton|AL,Greene,32.9137,-87.9925,0;AR,Van Buren,35.5915,-92.4604,11;CA,Alameda,37.7963,-122.2514,x;CA,Amador,38.3760,-120.6683,0;CT,Lower Connecticut River Valley,41.2787,-72.5276,11;GA,Jones,32.9987,-83.5554,0;IA,Clinton,41.8445,-90.1887,15;IL,De Witt,40.1536,-88.9645,13;IN,Ripley,39.2106,-85.1319,0;IN,Vermillion,39.6570,-87.3981,12;KS,Douglas,38.9117,-95.3905,0;KY,Hickman,36.6673,-88.9934,10;LA,East Feliciana,30.8657,-91.0157,10;MA,Worcester,42.4168,-71.6828,10;MD,Prince George's,38.7651,-76.8983,14;ME,Kennebec,44.6378,-69.5031,12;MI,Lenawee,42.0720,-83.9716,11;MI,Macomb,42.5870,-82.9199,0;MN,Big Stone,45.4602,-96.4337,9;MO,Henry,38.3686,-93.7783,13;MO,Phelps,37.8137,-91.5596,0;MS,Hinds,32.3415,-90.3218,15;MT,Missoula,46.7691,-113.7126,11;NC,Davie,35.7568,-80.4601,0;NC,Sampson,34.9979,-78.3233,13;NE,Sheridan,42.7600,-102.3493,5;NJ,Essex,40.8793,-74.3149,0;NJ,Hunterdon,40.6368,-74.9099,11;NJ,Passaic,41.0715,-74.4504,0;NV,Lander,39.3971,-117.0518,x;NY,New York,40.7653,-73.9939,0;NY,Oneida,43.0484,-75.3785,11;OH,Clinton,39.4659,-83.7516,0;OH,Franklin,40.0406,-82.9607,0;OH,Knox,40.4126,-82.4996,x;OH,Summit,40.9267,-81.6304,10;OK,Custer,35.5156,-98.9673,13;PA,Allegheny,40.4895,-80.2945,9;PA,Armstrong,40.7065,-79.5864,8;PA,Butler,40.7242,-79.7856,0;PA,Fayette,40.0492,-79.4631,0;SC,Laurens,34.4726,-81.8807,13;TN,Anderson,36.1034,-84.1319,13;TX,Hunt,33.1035,-96.2358,0;UT,Davis,41.1397,-112.0505,15;UT,Utah,40.3869,-111.9358,0;VA,Cumberland,37.5426,-78.1256,0;WA,Island,47.9784,-122.3557,9;WI,Rock,42.5578,-88.8651,11;WV,Boone,37.8826,-81.6515,0;WV,Ohio,40.1240,-80.6262,0;NC,Sampson,34.9978,-78.3244,z9
 Clinton Acres|MD,Prince George's,38.7298,-76.8775,0
 Clinton Beach|CT,Lower Connecticut River Valley,41.2665,-72.5004,0
 Clinton Center|IA,Wayne,40.6092,-93.3847,x
@@ -608,14 +608,14 @@ Clinton Falls|IN,Putnam,39.7192,-86.9639,0;MN,Steele,44.1389,-93.2469,0
 Clinton Furnace|WV,Monongalia,39.5159,-79.9665,0
 Clinton Grove|NH,Hillsborough,43.0781,-71.7584,0
 Clinton Heights|FL,Pasco,28.3297,-82.1895,0;MD,Prince George's,38.7609,-76.8636,0;NY,Rensselaer,42.6190,-73.7340,0
-Clinton Hill|NY,Kings,40.6897,-73.9653,0;NY,Kings,40.6872,-73.9655,z9;NY,Kings,40.6880,-73.9649,z9;NY,Kings,40.6880,-73.9649,z9;NY,Kings,40.6880,-73.9649,z9
+Clinton Hill|NY,Kings,40.6897,-73.9653,0;NY,Kings,40.6872,-73.9655,z9;NY,Kings,40.6880,-73.9649,z9
 Clinton Hills|MD,Prince George's,38.7146,-76.9636,0;NC,Guilford,36.0524,-79.7781,0
 Clinton Hollow|NY,Dutchess,41.8451,-73.8160,0
 Clinton Mills|NY,Clinton,44.9606,-73.8802,0
 Clinton Park|NY,Clinton,44.6628,-73.4419,x;NY,Rensselaer,42.6242,-73.7285,0;SC,York,34.9079,-81.0551,0;TX,Harris,29.7405,-95.2574,0;WA,Pierce,47.1679,-122.5285,0
 Clinton Stock Yards|IA,Clinton,41.8167,-90.2226,0
 Clinton View|TX,Harris,29.7420,-95.2681,0
-Clinton Village|MI,Clinton,42.7959,-84.5314,0;NH,Hillsborough,43.0409,-71.9642,0;NY,Oneida,43.0458,-75.3788,z9;NY,Oneida,43.0458,-75.3788,z9;NY,Oneida,43.0458,-75.3788,z9
+Clinton Village|MI,Clinton,42.7959,-84.5314,0;NH,Hillsborough,43.0409,-71.9642,0;NY,Oneida,43.0458,-75.3788,z9
 Clinton Woods|MD,Prince George's,38.7390,-76.8997,0;NY,Orange,41.2414,-74.2028,0
 Clintondale|NY,Ulster,41.6948,-74.0513,12;PA,Clinton,41.0173,-77.5208,8
 Clintondale Station|NY,Ulster,41.7165,-74.0593,0
@@ -710,7 +710,7 @@ Clover Hill Estates|TN,Blount,35.7015,-84.0438,0
 Clover Hills|UT,Salt Lake,40.5758,-111.9841,0
 Clover Leaf Lakes|NJ,Atlantic,39.4704,-74.7104,0
 Clover Lick|WV,Pocahontas,38.3310,-79.9709,0
-Clover Park|PA,Berks,40.3111,-75.9543,0;WA,Pierce,47.1604,-122.5207,0;WA,Pierce,47.1761,-122.4979,y11,Clover Park Technical College;WA,Pierce,47.1761,-122.4979,y11,Clover Park Technical College;WA,Pierce,47.1761,-122.4979,y11,Clover Park Technical College;WA,Pierce,47.1761,-122.4979,y11,Clover Park Technical College
+Clover Park|PA,Berks,40.3111,-75.9543,0;WA,Pierce,47.1604,-122.5207,0;WA,Pierce,47.1761,-122.4979,y11,Clover Park Technical College
 Clover Pointe Estates|FL,Hillsborough,28.0553,-82.1851,0
 Clover Reach|GA,Fayette,33.3809,-84.5744,0
 Clover Ridge|UT,Salt Lake,40.5397,-111.9255,0
@@ -816,48 +816,48 @@ Clymer Center|NY,Chautauqua,42.0534,-79.5778,0
 Clymer Hill|NY,Chautauqua,42.0609,-79.6150,0
 Clymers|IN,Cass,40.7075,-86.4489,0
 Clyo|GA,Effingham,32.4841,-81.2671,0
-Claremont Graduate University|CA,Los Angeles,34.1036,-117.7137,y11;CA,Los Angeles,34.1036,-117.7137,y11;CA,Los Angeles,34.1036,-117.7137,y11;CA,Los Angeles,34.1036,-117.7137,y11
-Claremont McKenna College|CA,Los Angeles,34.1022,-117.7112,y11;CA,Los Angeles,34.1022,-117.7112,y11;CA,Los Angeles,34.1022,-117.7112,y11;CA,Los Angeles,34.1022,-117.7112,y11
-Claremont School of Theology|CA,Los Angeles,34.0649,-118.4325,y8;CA,Los Angeles,34.0649,-118.4325,y8;CA,Los Angeles,34.0649,-118.4325,y8;CA,Los Angeles,34.0649,-118.4325,y8
-Clark Atlanta University|GA,Fulton,33.7476,-84.4126,y11;GA,Fulton,33.7476,-84.4126,y11;GA,Fulton,33.7476,-84.4126,y11;GA,Fulton,33.7476,-84.4126,y11
-Clayton State University|GA,Clayton,33.5941,-84.3282,y13;GA,Clayton,33.5941,-84.3282,y13;GA,Clayton,33.5941,-84.3282,y13;GA,Clayton,33.5941,-84.3282,y13
-Clarke University|IA,Dubuque,42.5095,-90.6905,y8;IA,Dubuque,42.5095,-90.6905,y8;IA,Dubuque,42.5095,-90.6905,y8;IA,Dubuque,42.5095,-90.6905,y8
-Cloud County Community College|KS,Cloud,39.5542,-97.6641,y11;KS,Cloud,39.5542,-97.6641,y11;KS,Cloud,39.5542,-97.6641,y11;KS,Cloud,39.5542,-97.6641,y11
-Clear Creek Baptist Bible College|KY,Bell,36.7252,-83.7277,y8;KY,Bell,36.7252,-83.7277,y8;KY,Bell,36.7252,-83.7277,y8;KY,Bell,36.7252,-83.7277,y8
-Clear Creek Mountain Preachers Bible School|KY,Bell,36.7252,-83.7277,y8,Clear Creek Baptist Bible College;KY,Bell,36.7252,-83.7277,y8,Clear Creek Baptist Bible College;KY,Bell,36.7252,-83.7277,y8,Clear Creek Baptist Bible College;KY,Bell,36.7252,-83.7277,y8,Clear Creek Baptist Bible College
-Clear Creek Baptist School|KY,Bell,36.7252,-83.7277,y8,Clear Creek Baptist Bible College;KY,Bell,36.7252,-83.7277,y8,Clear Creek Baptist Bible College;KY,Bell,36.7252,-83.7277,y8,Clear Creek Baptist Bible College;KY,Bell,36.7252,-83.7277,y8,Clear Creek Baptist Bible College
-Clark University|MA,Worcester,42.2500,-71.8234,y11;MA,Worcester,42.2500,-71.8234,y11;MA,Worcester,42.2500,-71.8234,y11;MA,Worcester,42.2500,-71.8234,y11
-Cleary University|MI,Livingston,42.5866,-83.8800,y11;MI,Livingston,42.5866,-83.8800,y11;MI,Livingston,42.5866,-83.8800,y11;MI,Livingston,42.5866,-83.8800,y11
-Cleary College|MI,Livingston,42.5866,-83.8800,y11,Cleary University;MI,Livingston,42.5866,-83.8800,y11,Cleary University;MI,Livingston,42.5866,-83.8800,y11,Cleary University;MI,Livingston,42.5866,-83.8800,y11,Cleary University
-Cleveland University-Kansas City|KS,Johnson,38.9320,-94.6791,y8;KS,Johnson,38.9320,-94.6791,y8;KS,Johnson,38.9320,-94.6791,y8;KS,Johnson,38.9320,-94.6791,y8
-Clarkson College|NE,Douglas,41.2592,-95.9748,y11;NE,Douglas,41.2592,-95.9748,y11;NE,Douglas,41.2592,-95.9748,y11;NE,Douglas,41.2592,-95.9748,y11
-Clovis Community College|NM,Curry,34.4025,-103.1659,y11;CA,Fresno,36.8869,-119.7313,y14;NM,Curry,34.4025,-103.1659,y11;CA,Fresno,36.8869,-119.7313,y14;NM,Curry,34.4025,-103.1659,y11;CA,Fresno,36.8869,-119.7313,y14;NM,Curry,34.4025,-103.1659,y11;CA,Fresno,36.8869,-119.7313,y14
-Clarkson University|NY,St. Lawrence,44.6627,-74.9994,y11;NY,St. Lawrence,44.6627,-74.9994,y11;NY,St. Lawrence,44.6627,-74.9994,y11;NY,St. Lawrence,44.6627,-74.9994,y11
-Clinton Community College|NY,Clinton,44.6484,-73.4397,y11;NY,Clinton,44.6484,-73.4397,y11;NY,Clinton,44.6484,-73.4397,y11;NY,Clinton,44.6484,-73.4397,y11
-Cleveland Community College|NC,Cleveland,35.2798,-81.4929,y11;NC,Cleveland,35.2798,-81.4929,y11;NC,Cleveland,35.2798,-81.4929,y11;NC,Cleveland,35.2798,-81.4929,y11
-Clark State College|OH,Clark,39.8964,-83.7998,y13;OH,Clark,39.8964,-83.7998,y13;OH,Clark,39.8964,-83.7998,y13;OH,Clark,39.8964,-83.7998,y13
-Cleveland Institute of Art|OH,Cuyahoga,41.5104,-81.6024,y8;OH,Cuyahoga,41.5104,-81.6024,y8;OH,Cuyahoga,41.5104,-81.6024,y8;OH,Cuyahoga,41.5104,-81.6024,y8
-Cleveland Institute of Music|OH,Cuyahoga,41.5124,-81.6089,y8;OH,Cuyahoga,41.5124,-81.6089,y8;OH,Cuyahoga,41.5124,-81.6089,y8;OH,Cuyahoga,41.5124,-81.6089,y8
-Cleveland State University|OH,Cuyahoga,41.5023,-81.6744,y14;OH,Cuyahoga,41.5023,-81.6744,y14;OH,Cuyahoga,41.5023,-81.6744,y14;OH,Cuyahoga,41.5023,-81.6744,y14
-Claremore Junior College|OK,Rogers,36.3214,-95.6357,y11,Rogers State University;OK,Rogers,36.3214,-95.6357,y11,Rogers State University;OK,Rogers,36.3214,-95.6357,y11,Rogers State University;OK,Rogers,36.3214,-95.6357,y11,Rogers State University
-Clackamas Community College|OR,Clackamas,45.3232,-122.5743,y13;OR,Clackamas,45.3232,-122.5743,y13;OR,Clackamas,45.3232,-122.5743,y13;OR,Clackamas,45.3232,-122.5743,y13
-Clatsop Community College|OR,Clatsop,46.1831,-123.8233,y8;OR,Clatsop,46.1831,-123.8233,y8;OR,Clatsop,46.1831,-123.8233,y8;OR,Clatsop,46.1831,-123.8233,y8
-Claflin University|SC,Orangeburg,33.4984,-80.8543,y11;SC,Orangeburg,33.4984,-80.8543,y11;SC,Orangeburg,33.4984,-80.8543,y11;SC,Orangeburg,33.4984,-80.8543,y11
-Clinton College|SC,York,34.9137,-81.0435,y8;SC,York,34.9137,-81.0435,y8;SC,York,34.9137,-81.0435,y8;SC,York,34.9137,-81.0435,y8
-Cleveland State Community College|TN,Bradley,35.2001,-84.8793,y11;TN,Bradley,35.2001,-84.8793,y11;TN,Bradley,35.2001,-84.8793,y11;TN,Bradley,35.2001,-84.8793,y11
-Clarendon College|TX,Donley,34.9446,-100.9024,y11;TX,Donley,34.9446,-100.9024,y11;TX,Donley,34.9446,-100.9024,y11;TX,Donley,34.9446,-100.9024,y11
-Clark College|WA,Clark,45.6361,-122.6513,y13;WA,Clark,45.6361,-122.6513,y13;WA,Clark,45.6361,-122.6513,y13;WA,Clark,45.6361,-122.6513,y13
-Clover Park Technical College|WA,Pierce,47.1761,-122.4979,y11;WA,Pierce,47.1761,-122.4979,y11;WA,Pierce,47.1761,-122.4979,y11;WA,Pierce,47.1761,-122.4979,y11
-Clover Pk|WA,Pierce,47.1761,-122.4979,y11,Clover Park Technical College;WA,Pierce,47.1761,-122.4979,y11,Clover Park Technical College;WA,Pierce,47.1761,-122.4979,y11,Clover Park Technical College;WA,Pierce,47.1761,-122.4979,y11,Clover Park Technical College
-Clover Park Tech|WA,Pierce,47.1761,-122.4979,y11,Clover Park Technical College;WA,Pierce,47.1761,-122.4979,y11,Clover Park Technical College;WA,Pierce,47.1761,-122.4979,y11,Clover Park Technical College;WA,Pierce,47.1761,-122.4979,y11,Clover Park Technical College
-Clary Sage College|OK,Tulsa,36.1171,-95.9038,y8;OK,Tulsa,36.1171,-95.9038,y8;OK,Tulsa,36.1171,-95.9038,y8;OK,Tulsa,36.1171,-95.9038,y8
-Claremont Lincoln University|CA,Los Angeles,34.0943,-117.7161,y8;CA,Los Angeles,34.0943,-117.7161,y8;CA,Los Angeles,34.0943,-117.7161,y8;CA,Los Angeles,34.0943,-117.7161,y8
-Claremont High School|NC,Catawba,35.7369,-81.3331,z9;NC,Catawba,35.7369,-81.3331,z9;NC,Catawba,35.7369,-81.3331,z9;NC,Catawba,35.7369,-81.3331,z9
-Clarkson Corners|NY,Monroe,43.2334,-77.9247,z9;NY,Monroe,43.2334,-77.9247,z9;NY,Monroe,43.2334,-77.9247,z9
-Clermont Civic|NY,Columbia,42.0872,-73.8257,z9;NY,Columbia,42.0872,-73.8257,z9;NY,Columbia,42.0872,-73.8257,z9
-Clermont Estates|NY,Ulster,42.1020,-73.9144,z9;NY,Ulster,42.1020,-73.9144,z9;NY,Ulster,42.1020,-73.9144,z9
-Clifton Springs Sanitarium|NY,Ontario,42.9612,-77.1367,z9;NY,Ontario,42.9612,-77.1367,z9;NY,Ontario,42.9612,-77.1367,z9
-Clinton Hill South|NY,Kings,40.6812,-73.9612,z9;NY,Kings,40.6812,-73.9612,z9;NY,Kings,40.6812,-73.9612,z9
-Clinton-Columbia|NY,Chemung,42.0926,-76.8153,z9;NY,Chemung,42.0926,-76.8153,z9;NY,Chemung,42.0926,-76.8153,z9
-Clyde Downtown|NY,Wayne,43.0841,-76.8692,z9;NY,Wayne,43.0841,-76.8692,z9;NY,Wayne,43.0841,-76.8692,z9
-Clifford-New Glasgow|VA,Amherst,37.6332,-79.0237,z9;VA,Amherst,37.6332,-79.0237,z9;VA,Amherst,37.6332,-79.0237,z9
+Claremont Graduate University|CA,Los Angeles,34.1036,-117.7137,y11
+Claremont McKenna College|CA,Los Angeles,34.1022,-117.7112,y11
+Claremont School of Theology|CA,Los Angeles,34.0649,-118.4325,y8
+Clark Atlanta University|GA,Fulton,33.7476,-84.4126,y11
+Clayton State University|GA,Clayton,33.5941,-84.3282,y13
+Clarke University|IA,Dubuque,42.5095,-90.6905,y8
+Cloud County Community College|KS,Cloud,39.5542,-97.6641,y11
+Clear Creek Baptist Bible College|KY,Bell,36.7252,-83.7277,y8
+Clear Creek Mountain Preachers Bible School|KY,Bell,36.7252,-83.7277,y8,Clear Creek Baptist Bible College
+Clear Creek Baptist School|KY,Bell,36.7252,-83.7277,y8,Clear Creek Baptist Bible College
+Clark University|MA,Worcester,42.2500,-71.8234,y11
+Cleary University|MI,Livingston,42.5866,-83.8800,y11
+Cleary College|MI,Livingston,42.5866,-83.8800,y11,Cleary University
+Cleveland University-Kansas City|KS,Johnson,38.9320,-94.6791,y8
+Clarkson College|NE,Douglas,41.2592,-95.9748,y11
+Clovis Community College|NM,Curry,34.4025,-103.1659,y11;CA,Fresno,36.8869,-119.7313,y14
+Clarkson University|NY,St. Lawrence,44.6627,-74.9994,y11
+Clinton Community College|NY,Clinton,44.6484,-73.4397,y11
+Cleveland Community College|NC,Cleveland,35.2798,-81.4929,y11
+Clark State College|OH,Clark,39.8964,-83.7998,y13
+Cleveland Institute of Art|OH,Cuyahoga,41.5104,-81.6024,y8
+Cleveland Institute of Music|OH,Cuyahoga,41.5124,-81.6089,y8
+Cleveland State University|OH,Cuyahoga,41.5023,-81.6744,y14
+Claremore Junior College|OK,Rogers,36.3214,-95.6357,y11,Rogers State University
+Clackamas Community College|OR,Clackamas,45.3232,-122.5743,y13
+Clatsop Community College|OR,Clatsop,46.1831,-123.8233,y8
+Claflin University|SC,Orangeburg,33.4984,-80.8543,y11
+Clinton College|SC,York,34.9137,-81.0435,y8
+Cleveland State Community College|TN,Bradley,35.2001,-84.8793,y11
+Clarendon College|TX,Donley,34.9446,-100.9024,y11
+Clark College|WA,Clark,45.6361,-122.6513,y13
+Clover Park Technical College|WA,Pierce,47.1761,-122.4979,y11
+Clover Pk|WA,Pierce,47.1761,-122.4979,y11,Clover Park Technical College
+Clover Park Tech|WA,Pierce,47.1761,-122.4979,y11,Clover Park Technical College
+Clary Sage College|OK,Tulsa,36.1171,-95.9038,y8
+Claremont Lincoln University|CA,Los Angeles,34.0943,-117.7161,y8
+Claremont High School|NC,Catawba,35.7369,-81.3331,z9
+Clarkson Corners|NY,Monroe,43.2334,-77.9247,z9
+Clermont Civic|NY,Columbia,42.0872,-73.8257,z9
+Clermont Estates|NY,Ulster,42.1020,-73.9144,z9
+Clifton Springs Sanitarium|NY,Ontario,42.9612,-77.1367,z9
+Clinton Hill South|NY,Kings,40.6812,-73.9612,z9
+Clinton-Columbia|NY,Chemung,42.0926,-76.8153,z9
+Clyde Downtown|NY,Wayne,43.0841,-76.8692,z9
+Clifford-New Glasgow|VA,Amherst,37.6332,-79.0237,z9

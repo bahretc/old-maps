@@ -180,15 +180,15 @@ Yountville|CA,Napa,38.4016,-122.3608,12
 Youth|GA,Walton,33.7854,-83.8560,0
 Yow Mill|NC,Randolph,35.5524,-79.7225,0
 Yowell|TX,Delta,33.3454,-95.8602,0
-Young Harris College|GA,Towns,34.9335,-83.8459,y11;GA,Towns,34.9335,-83.8459,y11;GA,Towns,34.9335,-83.8459,y11;GA,Towns,34.9335,-83.8459,y11
-York University|NE,York,40.8695,-97.5794,y8;NE,York,40.8695,-97.5794,y8;NE,York,40.8695,-97.5794,y8;NE,York,40.8695,-97.5794,y8
-York College|NY,Queens,40.7016,-73.7963,y13,CUNY York College;NY,Queens,40.7016,-73.7963,y13,CUNY York College;NY,Queens,40.7016,-73.7963,y13,CUNY York College;NY,Queens,40.7016,-73.7963,y13,CUNY York College
-Youngstown State University|OH,Mahoning,41.1049,-80.6466,y14;OH,Mahoning,41.1049,-80.6466,y14;OH,Mahoning,41.1049,-80.6466,y14;OH,Mahoning,41.1049,-80.6466,y14
-York College of Pennsylvania|PA,York,39.9461,-76.7280,y11;PA,York,39.9461,-76.7280,y11;PA,York,39.9461,-76.7280,y11;PA,York,39.9461,-76.7280,y11
-York Technical College|SC,York,34.9344,-80.9953,y11;SC,York,34.9344,-80.9953,y11;SC,York,34.9344,-80.9953,y11;SC,York,34.9344,-80.9953,y11
-Yo San University of Traditional Chinese Medicine|CA,Los Angeles,33.9933,-118.4428,y8;CA,Los Angeles,33.9933,-118.4428,y8;CA,Los Angeles,33.9933,-118.4428,y8;CA,Los Angeles,33.9933,-118.4428,y8
-Yo San University|CA,Los Angeles,33.9933,-118.4428,y8,Yo San University of Traditional Chinese Medicine;CA,Los Angeles,33.9933,-118.4428,y8,Yo San University of Traditional Chinese Medicine;CA,Los Angeles,33.9933,-118.4428,y8,Yo San University of Traditional Chinese Medicine;CA,Los Angeles,33.9933,-118.4428,y8,Yo San University of Traditional Chinese Medicine
-York County Community College|ME,York,43.3068,-70.5908,y11;ME,York,43.3068,-70.5908,y11;ME,York,43.3068,-70.5908,y11;ME,York,43.3068,-70.5908,y11
-Young Americans College of the Performing Arts|CA,Riverside,33.8592,-117.5425,y8;CA,Riverside,33.8592,-117.5425,y8;CA,Riverside,33.8592,-117.5425,y8;CA,Riverside,33.8592,-117.5425,y8
-York-Chester|NC,Gaston,35.2548,-81.1879,z9;NC,Gaston,35.2548,-81.1879,z9;NC,Gaston,35.2548,-81.1879,z9;NC,Gaston,35.2548,-81.1879,z9
-Yosemite Village|CA,Tuolumne,37.7486,-119.5893,z9;CA,Tuolumne,37.7486,-119.5893,z9;CA,Tuolumne,37.7486,-119.5893,z9
+Young Harris College|GA,Towns,34.9335,-83.8459,y11
+York University|NE,York,40.8695,-97.5794,y8
+York College|NY,Queens,40.7016,-73.7963,y13,CUNY York College
+Youngstown State University|OH,Mahoning,41.1049,-80.6466,y14
+York College of Pennsylvania|PA,York,39.9461,-76.7280,y11
+York Technical College|SC,York,34.9344,-80.9953,y11
+Yo San University of Traditional Chinese Medicine|CA,Los Angeles,33.9933,-118.4428,y8
+Yo San University|CA,Los Angeles,33.9933,-118.4428,y8,Yo San University of Traditional Chinese Medicine
+York County Community College|ME,York,43.3068,-70.5908,y11
+Young Americans College of the Performing Arts|CA,Riverside,33.8592,-117.5425,y8
+York-Chester|NC,Gaston,35.2548,-81.1879,z9
+Yosemite Village|CA,Tuolumne,37.7486,-119.5893,z9

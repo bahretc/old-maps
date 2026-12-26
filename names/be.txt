@@ -242,7 +242,7 @@ Beaud|LA,Pointe Coupee,30.7069,-91.4934,0
 Beaudry|AR,Garland,34.7131,-92.9918,x
 Beaufont Hills|VA,Richmond (city),37.5115,-77.5080,0
 Beauford|MN,Blue Earth,44.0075,-93.9586,0
-Beaufort|MO,Franklin,38.4209,-91.1890,0;NC,Carteret,34.7182,-76.6638,12;NJ,Essex,40.8179,-74.3296,0;SC,Beaufort,32.4316,-80.6698,14;NC,Carteret,34.7116,-76.6676,z9;NC,Carteret,34.7116,-76.6676,z9;NC,Carteret,34.7116,-76.6676,z9;NC,Carteret,34.7116,-76.6676,z9
+Beaufort|MO,Franklin,38.4209,-91.1890,0;NC,Carteret,34.7182,-76.6638,12;NJ,Essex,40.8179,-74.3296,0;SC,Beaufort,32.4316,-80.6698,14;NC,Carteret,34.7116,-76.6676,z9
 Beaufort County|NC,,35.487,-76.845,c;SC,,32.357,-80.692,c
 Beaufort Estates|VA,Chesterfield,37.5104,-77.5439,0
 Beaufort Farms|PA,Dauphin,40.3243,-76.8850,0
@@ -401,9 +401,9 @@ Beddington|ME,Washington,44.8481,-68.0620,0
 Bedell|NY,Delaware,42.1951,-74.5502,0
 Bedell Crossing|ME,York,43.1029,-70.6756,0
 Bedfield|OR,Klamath,42.1277,-121.4636,x
-Bedford|AL,Lamar,33.7959,-88.2070,0;IA,Taylor,40.6669,-94.7214,11;IL,Pike,39.5292,-90.5843,0;IN,Lawrence,38.8612,-86.4872,14;KY,Trimble,38.5926,-85.3177,9;LA,Madison,32.2410,-91.0151,0;MA,Middlesex,42.4906,-71.2762,0;MI,Calhoun,42.3953,-85.2322,0;MO,Livingston,39.6961,-93.3730,0;MT,Broadwater,46.3630,-111.5505,0;NC,Pitt,35.5579,-77.3836,0;NH,Hillsborough,42.9465,-71.5159,0;NY,Westchester,41.2043,-73.6437,11;OH,Cuyahoga,41.3931,-81.5365,14;PA,Bedford,40.0187,-78.5039,11;TN,Bedford,35.4637,-86.5736,0;TX,Tarrant,32.8440,-97.1431,16;VA,Bedford,37.3343,-79.5231,13;WA,Pacific,46.6612,-123.4679,0;WY,Lincoln,42.8994,-110.9333,12;NY,Kings,40.6830,-73.9485,z9;VA,Bedford,37.3376,-79.5213,z9;NY,Kings,40.6830,-73.9485,z9;VA,Bedford,37.3376,-79.5213,z9;NY,Kings,40.6830,-73.9485,z9;VA,Bedford,37.3376,-79.5213,z9;NY,Kings,40.6830,-73.9485,z9
+Bedford|AL,Lamar,33.7959,-88.2070,0;IA,Taylor,40.6669,-94.7214,11;IL,Pike,39.5292,-90.5843,0;IN,Lawrence,38.8612,-86.4872,14;KY,Trimble,38.5926,-85.3177,9;LA,Madison,32.2410,-91.0151,0;MA,Middlesex,42.4906,-71.2762,0;MI,Calhoun,42.3953,-85.2322,0;MO,Livingston,39.6961,-93.3730,0;MT,Broadwater,46.3630,-111.5505,0;NC,Pitt,35.5579,-77.3836,0;NH,Hillsborough,42.9465,-71.5159,0;NY,Westchester,41.2043,-73.6437,11;OH,Cuyahoga,41.3931,-81.5365,14;PA,Bedford,40.0187,-78.5039,11;TN,Bedford,35.4637,-86.5736,0;TX,Tarrant,32.8440,-97.1431,16;VA,Bedford,37.3343,-79.5231,13;WA,Pacific,46.6612,-123.4679,0;WY,Lincoln,42.8994,-110.9333,12;NY,Kings,40.6830,-73.9485,z9;VA,Bedford,37.3376,-79.5213,z9
 Bedford Center|NY,Westchester,41.2201,-73.6582,0
-Bedford Corners|NY,Cattaraugus,42.0545,-78.3114,0;NY,Cattaraugus,42.0545,-78.3098,z9;NY,Cattaraugus,42.0545,-78.3098,z9;NY,Cattaraugus,42.0545,-78.3098,z9
+Bedford Corners|NY,Cattaraugus,42.0545,-78.3114,0;NY,Cattaraugus,42.0545,-78.3098,z9
 Bedford County|PA,,40.007,-78.490,c;TN,,35.514,-86.459,c;VA,,37.315,-79.524,c
 Bedford Four Corners|NY,Westchester,41.1984,-73.6782,0
 Bedford Heights|OH,Cuyahoga,41.4170,-81.5273,13
@@ -673,7 +673,7 @@ Belgravia|MD,Baltimore (city),39.3509,-76.5341,0
 Belgravia Terrace|IL,Cook,41.9167,-87.6395,0
 Belgreen|AL,Franklin,34.4748,-87.8664,10
 Belgrove|WV,Jackson,38.7093,-81.5771,0
-Belhaven|NC,Beaufort,35.5402,-76.6230,10;NC,Beaufort,35.5379,-76.6210,z9;NC,Beaufort,35.5379,-76.6210,z9;NC,Beaufort,35.5379,-76.6210,z9;NC,Beaufort,35.5379,-76.6210,z9
+Belhaven|NC,Beaufort,35.5402,-76.6230,10;NC,Beaufort,35.5379,-76.6210,z9
 Belhaven Beach|MD,Anne Arundel,39.1276,-76.4777,0
 Belhaven Woods|MD,Anne Arundel,39.1398,-76.4833,0
 Belian Village|PA,Lackawanna,41.3445,-75.7060,0
@@ -880,7 +880,7 @@ Belleview Heights|FL,Marion,29.0205,-82.0698,0;OH,Ross,39.3187,-83.0043,0;PA,Eri
 Belleville|AL,Conecuh,31.4299,-87.1091,0;AR,Yell,35.0931,-93.4485,8;IL,St. Clair,38.5201,-89.9840,15;IN,Hendricks,39.6773,-86.4883,9;KS,Republic,39.8245,-97.6325,11;LA,Avoyelles,31.1571,-92.0979,0;MI,Wayne,42.2048,-83.4852,12;MO,Cole,38.5006,-92.4574,x;MO,Jasper,37.1245,-94.5905,0;MS,Perry,31.2124,-89.1264,0;NJ,Essex,40.7937,-74.1501,0;NV,Mineral,38.2191,-118.1798,x;NY,Jefferson,43.7834,-76.1194,9;OK,Love,33.9257,-97.5436,0;PA,Mifflin,40.6051,-77.7256,10;RI,Washington,41.5540,-71.4687,0;TN,Lincoln,35.2729,-86.5539,0;VA,Suffolk (city),36.8651,-76.4358,0;WI,Dane,42.8597,-89.5382,11;WV,Wood,39.1242,-81.7354,0
 Belleville Meadows|VA,Suffolk (city),36.8599,-76.4366,0;VA,Suffolk (city),36.8610,-76.4372,0
 Belleville North|MI,Wayne,42.2228,-83.4819,0
-Bellevue|AL,Dallas,32.4376,-87.3803,0;AL,Etowah,34.0345,-86.0219,0;AR,Perry,34.9318,-92.7016,x;AZ,Gila,33.3320,-110.9434,0;CA,Merced,37.3611,-120.4899,x;CA,Sonoma,38.4019,-122.7136,0;DC,District of Columbia,38.8268,-77.0197,0;DE,New Castle,39.7709,-75.4835,0;GA,Bibb,32.8585,-83.6916,0;GA,Burke,32.9304,-82.0210,0;IA,Jackson,42.2586,-90.4229,11;ID,Blaine,43.4635,-114.2606,11;IL,Peoria,40.6845,-89.6801,11;KY,Campbell,39.1064,-84.4788,12;KY,Mercer,37.7396,-84.7267,x;LA,Bossier,32.6732,-93.5221,0;LA,Calcasieu,30.1924,-93.0843,0;LA,Caldwell,32.1129,-92.0493,0;LA,Plaquemines,29.6185,-89.8903,0;MA,Suffolk,42.2876,-71.1453,0;MD,Talbot,38.7035,-76.1844,0;MI,Eaton,42.4434,-85.0180,10;NE,Sarpy,41.1367,-95.8908,16;NY,Erie,42.8934,-78.7339,0;NY,Schenectady,42.7942,-73.9696,0;OH,Huron,41.2737,-82.8416,13;OR,Yamhill,45.1154,-123.3162,0;PA,Allegheny,40.4940,-80.0517,13;PA,Washington,40.1645,-80.2539,0;PA,York,39.7607,-76.3986,0;TN,Davidson,36.0648,-86.9394,0;TN,Shelby,35.0890,-89.9648,0;TX,Clay,33.6365,-98.0139,8;VA,Bedford,37.3599,-79.3720,0;WA,King,47.6104,-122.2007,17;WI,Brown,44.4442,-87.9201,14;VA,Bedford,37.3655,-79.3729,z9;VA,Bedford,37.3655,-79.3729,z9;VA,Bedford,37.3655,-79.3729,z9
+Bellevue|AL,Dallas,32.4376,-87.3803,0;AL,Etowah,34.0345,-86.0219,0;AR,Perry,34.9318,-92.7016,x;AZ,Gila,33.3320,-110.9434,0;CA,Merced,37.3611,-120.4899,x;CA,Sonoma,38.4019,-122.7136,0;DC,District of Columbia,38.8268,-77.0197,0;DE,New Castle,39.7709,-75.4835,0;GA,Bibb,32.8585,-83.6916,0;GA,Burke,32.9304,-82.0210,0;IA,Jackson,42.2586,-90.4229,11;ID,Blaine,43.4635,-114.2606,11;IL,Peoria,40.6845,-89.6801,11;KY,Campbell,39.1064,-84.4788,12;KY,Mercer,37.7396,-84.7267,x;LA,Bossier,32.6732,-93.5221,0;LA,Calcasieu,30.1924,-93.0843,0;LA,Caldwell,32.1129,-92.0493,0;LA,Plaquemines,29.6185,-89.8903,0;MA,Suffolk,42.2876,-71.1453,0;MD,Talbot,38.7035,-76.1844,0;MI,Eaton,42.4434,-85.0180,10;NE,Sarpy,41.1367,-95.8908,16;NY,Erie,42.8934,-78.7339,0;NY,Schenectady,42.7942,-73.9696,0;OH,Huron,41.2737,-82.8416,13;OR,Yamhill,45.1154,-123.3162,0;PA,Allegheny,40.4940,-80.0517,13;PA,Washington,40.1645,-80.2539,0;PA,York,39.7607,-76.3986,0;TN,Davidson,36.0648,-86.9394,0;TN,Shelby,35.0890,-89.9648,0;TX,Clay,33.6365,-98.0139,8;VA,Bedford,37.3599,-79.3720,0;WA,King,47.6104,-122.2007,17;WI,Brown,44.4442,-87.9201,14;VA,Bedford,37.3655,-79.3729,z9
 Bellevue Acres|CO,Jefferson,39.6217,-105.1422,0
 Bellevue Estates|MD,Prince George's,38.6623,-77.0047,0
 Bellevue Forest|VA,Arlington,38.9143,-77.1136,0
@@ -961,7 +961,7 @@ Belmar Estates|MD,Carroll,39.4390,-77.0997,0
 Belmar Park|PA,Lawrence,41.0064,-80.3767,0
 Belmena|TX,Milam,30.9088,-96.9086,0
 Belmond|IA,Wright,42.8461,-93.6141,11
-Belmont|AL,Limestone,34.7912,-86.9936,0;AL,Sumter,32.5587,-87.9425,0;AR,Crawford,35.5598,-94.1785,x;CA,San Mateo,37.5202,-122.2758,15;FL,Hamilton,30.4983,-82.7507,0;FL,Hillsborough,27.9639,-82.4501,0;GA,DeKalb,33.7234,-84.1663,0;GA,Hall,34.1857,-83.7613,0;GA,Oconee,33.8396,-83.2877,0;GA,Terrell,31.8196,-84.4585,x;ID,Kootenai,47.9260,-116.6396,0;IL,DuPage,41.7928,-88.0378,0;IN,Brown,39.1520,-86.3472,0;IN,Henry,39.9217,-85.3497,0;IN,Marion,39.7523,-86.1950,0;KS,Kingman,37.5236,-97.9892,0;KS,Shawnee,39.0472,-95.6336,0;KY,Bracken,38.6051,-84.1192,x;KY,Bullitt,37.8965,-85.7136,0;KY,Harrison,38.3895,-84.3085,0;LA,Sabine,31.7163,-93.5091,13;LA,St. James,30.0191,-90.7793,0;LA,West Baton Rouge,30.4988,-91.2357,0;MA,Middlesex,42.3959,-71.1787,12;MD,Baltimore,39.3073,-76.7539,0;MD,Wicomico,38.3704,-75.5719,0;MI,Kent,43.0756,-85.6092,0;MS,Tishomingo,34.5098,-88.2092,11;MS,Wayne,31.5688,-88.4839,0;MT,Golden Valley,46.2313,-108.9888,0;MT,Lewis and Clark,46.6624,-112.3156,x;NC,Gaston,35.2429,-81.0373,14;NC,Halifax,36.4649,-77.6797,0;NC,Iredell,35.7721,-80.8540,0;NC,Mecklenburg,35.2346,-80.8142,0;NC,Rockingham,36.3340,-79.6861,0;NC,Rowan,35.6851,-80.4845,0;NE,Dawes,42.5497,-103.3566,0;NE,Lancaster,40.8461,-96.7031,0;NH,Belknap,43.4454,-71.4779,10;NV,Nye,38.5960,-116.8742,0;NY,Allegany,42.2231,-78.0345,10;NY,Bronx,40.8553,-73.8864,0;OH,Belmont,40.0292,-81.0390,9;OH,Butler,39.3801,-84.5255,0;OH,Montgomery,39.7295,-84.1397,0;PA,Cambria,40.2873,-78.8895,10;PA,Philadelphia,39.9657,-75.2024,0;PA,Schuylkill,40.7084,-76.1480,0;SC,Richland,34.0660,-81.0137,0;SC,York,35.0107,-81.0640,x;TN,Anderson,36.2456,-84.0308,0;TN,Coffee,35.4215,-86.1128,0;TN,Fayette,35.3890,-89.4859,0;TN,Jefferson,36.0104,-83.3174,0;TN,Lawrence,35.2545,-87.3375,0;TN,Montgomery,36.5200,-87.2978,0;TX,Gonzales,29.5233,-97.6839,0;VA,Charlottesville (city),38.0229,-78.4733,0;VA,Loudoun,39.0648,-77.5100,11;VA,Montgomery,37.1629,-80.4470,0;VA,Spotsylvania,38.1537,-77.8661,0;VA,Stafford,38.3241,-77.4729,0;VA,Warren,38.9023,-78.1997,0;VT,Rutland,43.4156,-72.8223,0;WA,Whitman,47.0879,-117.1624,0;WI,Lafayette,42.7361,-90.3343,10;WV,Pleasants,39.3795,-81.2584,10;NC,Gaston,35.2431,-81.0402,z9;NC,Gaston,35.2431,-81.0402,z9;VA,Roanoke (city),37.2687,-79.9325,z9;NC,Gaston,35.2431,-81.0402,z9;VA,Roanoke (city),37.2687,-79.9325,z9;NC,Gaston,35.2431,-81.0402,z9;VA,Roanoke (city),37.2687,-79.9325,z9
+Belmont|AL,Limestone,34.7912,-86.9936,0;AL,Sumter,32.5587,-87.9425,0;AR,Crawford,35.5598,-94.1785,x;CA,San Mateo,37.5202,-122.2758,15;FL,Hamilton,30.4983,-82.7507,0;FL,Hillsborough,27.9639,-82.4501,0;GA,DeKalb,33.7234,-84.1663,0;GA,Hall,34.1857,-83.7613,0;GA,Oconee,33.8396,-83.2877,0;GA,Terrell,31.8196,-84.4585,x;ID,Kootenai,47.9260,-116.6396,0;IL,DuPage,41.7928,-88.0378,0;IN,Brown,39.1520,-86.3472,0;IN,Henry,39.9217,-85.3497,0;IN,Marion,39.7523,-86.1950,0;KS,Kingman,37.5236,-97.9892,0;KS,Shawnee,39.0472,-95.6336,0;KY,Bracken,38.6051,-84.1192,x;KY,Bullitt,37.8965,-85.7136,0;KY,Harrison,38.3895,-84.3085,0;LA,Sabine,31.7163,-93.5091,13;LA,St. James,30.0191,-90.7793,0;LA,West Baton Rouge,30.4988,-91.2357,0;MA,Middlesex,42.3959,-71.1787,12;MD,Baltimore,39.3073,-76.7539,0;MD,Wicomico,38.3704,-75.5719,0;MI,Kent,43.0756,-85.6092,0;MS,Tishomingo,34.5098,-88.2092,11;MS,Wayne,31.5688,-88.4839,0;MT,Golden Valley,46.2313,-108.9888,0;MT,Lewis and Clark,46.6624,-112.3156,x;NC,Gaston,35.2429,-81.0373,14;NC,Halifax,36.4649,-77.6797,0;NC,Iredell,35.7721,-80.8540,0;NC,Mecklenburg,35.2346,-80.8142,0;NC,Rockingham,36.3340,-79.6861,0;NC,Rowan,35.6851,-80.4845,0;NE,Dawes,42.5497,-103.3566,0;NE,Lancaster,40.8461,-96.7031,0;NH,Belknap,43.4454,-71.4779,10;NV,Nye,38.5960,-116.8742,0;NY,Allegany,42.2231,-78.0345,10;NY,Bronx,40.8553,-73.8864,0;OH,Belmont,40.0292,-81.0390,9;OH,Butler,39.3801,-84.5255,0;OH,Montgomery,39.7295,-84.1397,0;PA,Cambria,40.2873,-78.8895,10;PA,Philadelphia,39.9657,-75.2024,0;PA,Schuylkill,40.7084,-76.1480,0;SC,Richland,34.0660,-81.0137,0;SC,York,35.0107,-81.0640,x;TN,Anderson,36.2456,-84.0308,0;TN,Coffee,35.4215,-86.1128,0;TN,Fayette,35.3890,-89.4859,0;TN,Jefferson,36.0104,-83.3174,0;TN,Lawrence,35.2545,-87.3375,0;TN,Montgomery,36.5200,-87.2978,0;TX,Gonzales,29.5233,-97.6839,0;VA,Charlottesville (city),38.0229,-78.4733,0;VA,Loudoun,39.0648,-77.5100,11;VA,Montgomery,37.1629,-80.4470,0;VA,Spotsylvania,38.1537,-77.8661,0;VA,Stafford,38.3241,-77.4729,0;VA,Warren,38.9023,-78.1997,0;VT,Rutland,43.4156,-72.8223,0;WA,Whitman,47.0879,-117.1624,0;WI,Lafayette,42.7361,-90.3343,10;WV,Pleasants,39.3795,-81.2584,10;NC,Gaston,35.2431,-81.0402,z9;VA,Roanoke (city),37.2687,-79.9325,z9
 Belmont Acres|MD,Caroline,38.6801,-75.9430,0;PA,Dauphin,40.3268,-76.8005,0;SC,Cherokee,35.0571,-81.6645,0;TN,Washington,36.3307,-82.3938,0;VA,Campbell,37.3210,-79.2456,0
 Belmont Addition|TN,Blount,35.7634,-83.9399,0
 Belmont Corner|ME,Waldo,44.3973,-69.1356,0;PA,Wayne,41.7406,-75.4563,0
@@ -1035,7 +1035,7 @@ Belvedere Manor|GA,Jones,32.8724,-83.5777,0
 Belvedere Park|FL,Hillsborough,27.9540,-82.5104,0;GA,DeKalb,33.7548,-84.2674,12;GA,Muscogee,32.4607,-84.9041,0
 Belvedere Place|FL,Hillsborough,27.9733,-82.4491,0
 Belvedere Woodland|MD,St. Mary's,38.2396,-76.5663,0
-Belvidere|DE,New Castle,39.7221,-75.6155,0;ID,Valley,44.4754,-116.0335,0;IL,Boone,42.2639,-88.8443,15;KS,Kiowa,37.4503,-99.0801,0;MA,Middlesex,42.6390,-71.2898,0;MO,Jackson,38.8581,-94.5241,0;NC,Perquimans,36.2688,-76.5358,0;NE,Thayer,40.2519,-97.5578,6;NJ,Warren,40.8298,-75.0777,11;NY,Allegany,42.2542,-78.0592,0;OH,Stark,40.8289,-81.4140,0;PA,Chester,40.0251,-75.6463,0;SD,Jackson,43.8319,-101.2715,5;TN,Franklin,35.1293,-86.1867,8;NC,Perquimans,36.2686,-76.5361,z9;NC,Perquimans,36.2686,-76.5361,z9;NC,Perquimans,36.2686,-76.5361,z9;NC,Perquimans,36.2686,-76.5361,z9
+Belvidere|DE,New Castle,39.7221,-75.6155,0;ID,Valley,44.4754,-116.0335,0;IL,Boone,42.2639,-88.8443,15;KS,Kiowa,37.4503,-99.0801,0;MA,Middlesex,42.6390,-71.2898,0;MO,Jackson,38.8581,-94.5241,0;NC,Perquimans,36.2688,-76.5358,0;NE,Thayer,40.2519,-97.5578,6;NJ,Warren,40.8298,-75.0777,11;NY,Allegany,42.2542,-78.0592,0;OH,Stark,40.8289,-81.4140,0;PA,Chester,40.0251,-75.6463,0;SD,Jackson,43.8319,-101.2715,5;TN,Franklin,35.1293,-86.1867,8;NC,Perquimans,36.2686,-76.5361,z9
 Belvidere Center|VT,Lamoille,44.7500,-72.6912,0
 Belvidere Junction|VT,Lamoille,44.7370,-72.7426,0
 Belvidere Mills|MN,Goodhue,44.4525,-92.5094,0
@@ -1173,7 +1173,7 @@ Benndale|MS,George,30.8716,-88.8070,10
 Benner Corner|ME,Lincoln,44.1565,-69.3189,0
 Bennet|NE,Lancaster,40.6800,-96.5064,10
 Bennets Crossroads|VA,Brunswick,36.9046,-77.8872,0
-Bennett|AR,Nevada,33.6012,-93.3688,x;CO,Adams,39.7589,-104.4275,12;FL,Bay,30.3919,-85.5321,0;IA,Cedar,41.7403,-90.9738,8;IL,Vermilion,40.0642,-87.8061,0;ME,Aroostook,46.1134,-68.1111,0;MN,Itasca,47.4160,-93.0849,0;MO,Ripley,36.7337,-91.0046,0;MS,Hancock,30.5585,-89.4292,x;NC,Chatham,35.5654,-79.5436,11;NJ,Cape May,38.9834,-74.9013,0;NM,Lea,32.0679,-103.2110,0;SC,Charleston,32.8621,-80.0256,0;TX,Parker,32.7190,-98.0478,0;UT,Uintah,40.3738,-109.9354,0;WI,Douglas,46.4486,-91.8535,0;WV,Gilmer,38.8168,-80.8920,x;WV,Lewis,38.8912,-80.5654,0;NC,Guilford,36.0675,-79.7800,y8,Bennett College;NC,Guilford,36.0675,-79.7800,y8,Bennett College;NC,Guilford,36.0675,-79.7800,y8,Bennett College;NC,Guilford,36.0675,-79.7800,y8,Bennett College
+Bennett|AR,Nevada,33.6012,-93.3688,x;CO,Adams,39.7589,-104.4275,12;FL,Bay,30.3919,-85.5321,0;IA,Cedar,41.7403,-90.9738,8;IL,Vermilion,40.0642,-87.8061,0;ME,Aroostook,46.1134,-68.1111,0;MN,Itasca,47.4160,-93.0849,0;MO,Ripley,36.7337,-91.0046,0;MS,Hancock,30.5585,-89.4292,x;NC,Chatham,35.5654,-79.5436,11;NJ,Cape May,38.9834,-74.9013,0;NM,Lea,32.0679,-103.2110,0;SC,Charleston,32.8621,-80.0256,0;TX,Parker,32.7190,-98.0478,0;UT,Uintah,40.3738,-109.9354,0;WI,Douglas,46.4486,-91.8535,0;WV,Gilmer,38.8168,-80.8920,x;WV,Lewis,38.8912,-80.5654,0;NC,Guilford,36.0675,-79.7800,y8,Bennett College
 Bennett Acres|FL,Hillsborough,28.0497,-82.2254,0;TN,Bradley,35.1009,-84.8708,0
 Bennett Bay Landing|LA,Rapides,30.9624,-92.4618,0
 Bennett Corner|VA,Suffolk (city),36.8318,-76.5088,0
@@ -1204,7 +1204,7 @@ Benning|DC,District of Columbia,38.8951,-76.9489,0;MN,Blue Earth,44.2033,-93.995
 Benning Heights|DC,District of Columbia,38.8818,-76.9361,0
 Benning Hills|GA,Muscogee,32.4121,-84.9352,0
 Benning Park|GA,Muscogee,32.4324,-84.9405,0
-Bennington|ID,Bear Lake,42.3910,-111.3216,12;IL,Edwards,38.5242,-88.1314,0;IN,Switzerland,38.8589,-85.1405,0;KS,Ottawa,39.0306,-97.5942,9;MD,Montgomery,39.1515,-77.2372,0;MI,Shiawassee,42.9353,-84.2419,0;NE,Douglas,41.3647,-96.1578,11;NH,Hillsborough,43.0031,-71.9245,8;NY,Wyoming,42.8370,-78.3975,0;OK,Bryan,34.0045,-96.0378,8;VT,Bennington,42.8781,-73.1968,12;VT,Bennington,42.9195,-73.2378,y8,Bennington College;VT,Bennington,42.9195,-73.2378,y8,Bennington College;VT,Bennington,42.9195,-73.2378,y8,Bennington College;VT,Bennington,42.9195,-73.2378,y8,Bennington College
+Bennington|ID,Bear Lake,42.3910,-111.3216,12;IL,Edwards,38.5242,-88.1314,0;IN,Switzerland,38.8589,-85.1405,0;KS,Ottawa,39.0306,-97.5942,9;MD,Montgomery,39.1515,-77.2372,0;MI,Shiawassee,42.9353,-84.2419,0;NE,Douglas,41.3647,-96.1578,11;NH,Hillsborough,43.0031,-71.9245,8;NY,Wyoming,42.8370,-78.3975,0;OK,Bryan,34.0045,-96.0378,8;VT,Bennington,42.8781,-73.1968,12;VT,Bennington,42.9195,-73.2378,y8,Bennington College
 Bennington County|VT,,43.035,-73.093,c
 Bennington Mill|VA,Grayson,36.7235,-81.2290,0
 Bennington Place|OH,Butler,39.3017,-84.3764,0
@@ -1231,7 +1231,7 @@ Bensalem|PA,Bucks,40.1046,-74.9513,0
 Bensenville|IL,DuPage,41.9550,-87.9401,14
 Bensley|VA,Chesterfield,37.4468,-77.4433,11
 Bensley Village|VA,Chesterfield,37.4368,-77.4458,0
-Benson|AL,Etowah,34.0473,-86.1583,x;AL,Tallapoosa,32.7643,-85.8772,x;AZ,Cochise,31.9679,-110.2945,12;FL,Hillsborough,27.9556,-82.3032,0;IA,Black Hawk,42.5425,-92.5421,0;IL,Woodford,40.8506,-89.1223,9;KY,Franklin,38.2070,-84.9594,0;LA,De Soto,31.8663,-93.6938,0;MD,Harford,39.5054,-76.3864,0;MD,Howard,39.2740,-76.9505,0;ME,Piscataquis,45.3595,-69.2956,0;MI,Wexford,44.2086,-85.4970,0;MN,Swift,45.3150,-95.6000,12;MO,Linn,39.8975,-92.8585,0;MS,Jones,31.5485,-89.2189,0;NC,Johnston,35.3821,-78.5486,12;NM,Roosevelt,34.2004,-103.7902,x;NY,Hamilton,43.2520,-74.2785,0;PA,Somerset,40.2084,-78.9278,7;UT,Cache,41.7874,-111.9302,14;VT,Rutland,43.7070,-73.3112,11;WI,Burnett,45.7172,-92.8558,0;WV,Harrison,39.1620,-80.5518,0;NC,Johnston,35.3822,-78.5471,z9;NC,Johnston,35.3822,-78.5471,z9;NC,Johnston,35.3822,-78.5471,z9;NC,Johnston,35.3822,-78.5471,z9
+Benson|AL,Etowah,34.0473,-86.1583,x;AL,Tallapoosa,32.7643,-85.8772,x;AZ,Cochise,31.9679,-110.2945,12;FL,Hillsborough,27.9556,-82.3032,0;IA,Black Hawk,42.5425,-92.5421,0;IL,Woodford,40.8506,-89.1223,9;KY,Franklin,38.2070,-84.9594,0;LA,De Soto,31.8663,-93.6938,0;MD,Harford,39.5054,-76.3864,0;MD,Howard,39.2740,-76.9505,0;ME,Piscataquis,45.3595,-69.2956,0;MI,Wexford,44.2086,-85.4970,0;MN,Swift,45.3150,-95.6000,12;MO,Linn,39.8975,-92.8585,0;MS,Jones,31.5485,-89.2189,0;NC,Johnston,35.3821,-78.5486,12;NM,Roosevelt,34.2004,-103.7902,x;NY,Hamilton,43.2520,-74.2785,0;PA,Somerset,40.2084,-78.9278,7;UT,Cache,41.7874,-111.9302,14;VT,Rutland,43.7070,-73.3112,11;WI,Burnett,45.7172,-92.8558,0;WV,Harrison,39.1620,-80.5518,0;NC,Johnston,35.3822,-78.5471,z9
 Benson Acres|SC,Florence,34.1660,-79.8470,0
 Benson Corner|ND,LaMoure,46.4858,-98.2015,0
 Benson County|ND,,48.069,-99.366,c
@@ -1264,7 +1264,7 @@ Bentgrass Farms|GA,Fulton,34.1629,-84.2780,0
 Bentheim|MI,Allegan,42.7095,-85.9189,0
 Benthill|VA,Hanover,37.6879,-77.3400,0
 Bentivar|VA,Albemarle,38.1001,-78.4261,0
-Bentley|IA,Pottawattamie,41.3769,-95.6203,9;IL,Hancock,40.3445,-91.1118,5;KS,Sedgwick,37.8861,-97.5170,9;LA,Grant,31.5157,-92.4882,0;MI,Bay,43.9481,-84.1344,0;ND,Hettinger,46.3292,-102.0635,0;OH,Trumbull,41.2098,-80.5220,x;OK,Atoka,34.2148,-96.0789,8;WY,Weston,44.1236,-104.6750,0;MA,Middlesex,42.3860,-71.2228,y13,Bentley University;MA,Middlesex,42.3860,-71.2228,y13,Bentley University;MA,Middlesex,42.3860,-71.2228,y13,Bentley University;MA,Middlesex,42.3860,-71.2228,y13,Bentley University
+Bentley|IA,Pottawattamie,41.3769,-95.6203,9;IL,Hancock,40.3445,-91.1118,5;KS,Sedgwick,37.8861,-97.5170,9;LA,Grant,31.5157,-92.4882,0;MI,Bay,43.9481,-84.1344,0;ND,Hettinger,46.3292,-102.0635,0;OH,Trumbull,41.2098,-80.5220,x;OK,Atoka,34.2148,-96.0789,8;WY,Weston,44.1236,-104.6750,0;MA,Middlesex,42.3860,-71.2228,y13,Bentley University
 Bentley Creek|PA,Bradford,41.9465,-76.7133,0
 Bentley Estates|MD,Baltimore,39.6848,-76.6816,0
 Bentley Hills|AL,Jefferson,33.5134,-86.7444,0;MD,Baltimore,39.6829,-76.6816,0
@@ -1383,7 +1383,7 @@ Berkeley Place|WV,Berkeley,39.4507,-77.9600,0
 Berkeley Ridge|DE,New Castle,39.7821,-75.6802,0
 Berkeley Shores|NJ,Ocean,39.9126,-74.1329,0
 Berkeley Springs|WV,Morgan,39.6270,-78.2272,0
-Berkeley Square|FL,Hillsborough,28.0546,-82.6249,0;NY,Franklin,44.3266,-74.1311,z9;NY,Franklin,44.3266,-74.1311,z9;NY,Franklin,44.3266,-74.1311,z9
+Berkeley Square|FL,Hillsborough,28.0546,-82.6249,0;NY,Franklin,44.3266,-74.1311,z9
 Berkeley Village|NC,Wayne,35.3613,-77.9453,0
 Berkeleys Green|VA,James City,37.2489,-76.8028,0
 Berkey|OH,Lucas,41.7156,-83.8394,8
@@ -1476,7 +1476,7 @@ Berrien County|GA,,31.276,-83.230,c;MI,,41.996,-86.685,c
 Berrien Springs|MI,Berrien,41.9464,-86.3389,11
 Berriman Place|FL,Hillsborough,27.9079,-82.4958,0
 Berry|AL,Fayette,33.6598,-87.6000,10;AR,Baxter,36.1681,-92.2235,x;AZ,Mohave,35.2528,-113.9719,0;FL,Polk,28.3189,-81.8620,0;IL,Sangamon,39.7131,-89.4709,0;KY,Harrison,38.5206,-84.3844,8;MD,Charles,38.6487,-76.9569,0;TN,Dickson,36.1756,-87.3870,0
-Berry College|GA,Floyd,34.2910,-85.1878,10;GA,Floyd,34.2904,-85.1892,y11;GA,Floyd,34.2904,-85.1892,y11;GA,Floyd,34.2904,-85.1892,y11;GA,Floyd,34.2904,-85.1892,y11
+Berry College|GA,Floyd,34.2910,-85.1878,10;GA,Floyd,34.2904,-85.1892,y11
 Berry Creek|CA,Butte,39.6452,-121.4033,15
 Berry Ford|MO,Dallas,37.8642,-92.8794,x
 Berry Glenn|CA,Humboldt,41.3173,-124.0412,0
@@ -1515,7 +1515,7 @@ Berrysburg|PA,Dauphin,40.6020,-76.8119,8
 Berrysville|OH,Highland,39.1284,-83.5585,0
 Berryton|GA,Chattooga,34.4501,-85.3863,0;KS,Shawnee,38.9408,-95.6316,0
 Berrytown|DE,Kent,39.0126,-75.5941,0;KY,Jefferson,38.2692,-85.5191,0;PA,Bradford,41.8901,-76.7669,0;VA,Rockingham,38.3685,-78.6570,0
-Berryville|AR,Carroll,36.3648,-93.5680,12;GA,Effingham,32.4285,-81.2587,0;IL,Richland,38.5995,-87.9286,0;IL,Union,37.4570,-89.2879,0;MI,Jackson,42.4053,-84.4872,0;MS,Yazoo,32.7487,-90.1662,0;NY,Montgomery,42.9617,-74.4151,0;TN,Davidson,36.2214,-86.6239,0;TX,Henderson,32.0885,-95.4719,10;VA,Clarke,39.1518,-77.9822,12;WV,Morgan,39.6156,-78.2297,0;VA,Clarke,39.1506,-77.9825,z9;VA,Clarke,39.1506,-77.9825,z9;VA,Clarke,39.1506,-77.9825,z9
+Berryville|AR,Carroll,36.3648,-93.5680,12;GA,Effingham,32.4285,-81.2587,0;IL,Richland,38.5995,-87.9286,0;IL,Union,37.4570,-89.2879,0;MI,Jackson,42.4053,-84.4872,0;MS,Yazoo,32.7487,-90.1662,0;NY,Montgomery,42.9617,-74.4151,0;TN,Davidson,36.2214,-86.6239,0;TX,Henderson,32.0885,-95.4719,10;VA,Clarke,39.1518,-77.9822,12;WV,Morgan,39.6156,-78.2297,0;VA,Clarke,39.1506,-77.9825,z9
 Berrywood|MD,Anne Arundel,39.0890,-76.5430,0
 Berrywood Village|MD,Carroll,39.5070,-76.8728,0
 Berrywood West|MD,Anne Arundel,39.0884,-76.5514,0
@@ -1598,10 +1598,10 @@ Bete Grise|MI,Keweenaw,47.3888,-87.9551,0
 Beth Eden|SC,Newberry,34.3532,-81.6226,0
 Beth Grove|AL,Autauga,32.6279,-86.8667,x
 Bethalto|IL,Madison,38.9092,-90.0407,13
-Bethania|NC,Forsyth,36.1824,-80.3381,8;NC,Forsyth,36.1806,-80.3381,z9;NC,Forsyth,36.1806,-80.3381,z9;NC,Forsyth,36.1806,-80.3381,z9;NC,Forsyth,36.1806,-80.3381,z9
+Bethania|NC,Forsyth,36.1824,-80.3381,8;NC,Forsyth,36.1806,-80.3381,z9
 Bethania Station|NC,Forsyth,36.1696,-80.2903,0
 Bethanna|KY,Magoffin,37.7754,-83.1835,0
-Bethany|AR,Howard,34.0776,-94.0199,0;CT,South Central Connecticut,41.4218,-72.9970,0;FL,Manatee,27.4742,-82.2643,0;GA,Baker,31.3077,-84.5996,0;GA,Decatur,30.8574,-84.7241,0;GA,Fayette,33.5273,-84.5430,0;GA,Morgan,33.5310,-83.4235,0;IL,Moultrie,39.6456,-88.7381,10;IN,Bartholomew,39.1739,-86.0653,0;IN,Morgan,39.5325,-86.3758,7;IN,Parke,39.8542,-87.1472,0;KY,Caldwell,37.1710,-87.8792,x;KY,Clinton,38.4077,-84.7375,x;KY,Jefferson,38.0984,-85.8722,0;KY,Wolfe,37.6504,-83.4735,0;LA,Caddo,32.3732,-94.0427,0;MN,Winona,44.0241,-91.9115,0;MO,Dunklin,36.6117,-90.0693,0;MO,Harrison,40.2683,-94.0283,12;MS,Lee,34.5054,-88.7292,0;NC,Davidson,35.9574,-80.1642,x;NC,Rockingham,36.3074,-79.8586,0;NE,Lancaster,40.8325,-96.6333,0;OH,Butler,39.3845,-84.3736,0;OK,Oklahoma,35.5187,-97.6323,14;OR,Marion,45.0123,-122.8179,0;OR,Washington,45.5579,-122.8676,12;PA,Wayne,41.6131,-75.2843,8;SC,McCormick,33.8496,-82.1507,x;SC,York,35.1171,-81.3062,0;TN,Greene,36.0870,-82.7232,0;TN,Warren,35.7065,-85.8542,0;TX,Panola,32.3732,-94.0432,0;VA,Wythe,36.8437,-80.8804,0;WV,Brooke,40.2056,-80.5567,10;MN,Hennepin,44.7955,-93.3718,y8,Bethany Global University;MN,Hennepin,44.7955,-93.3718,y8,Bethany Global University;MN,Hennepin,44.7955,-93.3718,y8,Bethany Global University;MN,Hennepin,44.7955,-93.3718,y8,Bethany Global University
+Bethany|AR,Howard,34.0776,-94.0199,0;CT,South Central Connecticut,41.4218,-72.9970,0;FL,Manatee,27.4742,-82.2643,0;GA,Baker,31.3077,-84.5996,0;GA,Decatur,30.8574,-84.7241,0;GA,Fayette,33.5273,-84.5430,0;GA,Morgan,33.5310,-83.4235,0;IL,Moultrie,39.6456,-88.7381,10;IN,Bartholomew,39.1739,-86.0653,0;IN,Morgan,39.5325,-86.3758,7;IN,Parke,39.8542,-87.1472,0;KY,Caldwell,37.1710,-87.8792,x;KY,Clinton,38.4077,-84.7375,x;KY,Jefferson,38.0984,-85.8722,0;KY,Wolfe,37.6504,-83.4735,0;LA,Caddo,32.3732,-94.0427,0;MN,Winona,44.0241,-91.9115,0;MO,Dunklin,36.6117,-90.0693,0;MO,Harrison,40.2683,-94.0283,12;MS,Lee,34.5054,-88.7292,0;NC,Davidson,35.9574,-80.1642,x;NC,Rockingham,36.3074,-79.8586,0;NE,Lancaster,40.8325,-96.6333,0;OH,Butler,39.3845,-84.3736,0;OK,Oklahoma,35.5187,-97.6323,14;OR,Marion,45.0123,-122.8179,0;OR,Washington,45.5579,-122.8676,12;PA,Wayne,41.6131,-75.2843,8;SC,McCormick,33.8496,-82.1507,x;SC,York,35.1171,-81.3062,0;TN,Greene,36.0870,-82.7232,0;TN,Warren,35.7065,-85.8542,0;TX,Panola,32.3732,-94.0432,0;VA,Wythe,36.8437,-80.8804,0;WV,Brooke,40.2056,-80.5567,10;MN,Hennepin,44.7955,-93.3718,y8,Bethany Global University
 Bethany Beach|DE,Sussex,38.5396,-75.0552,10;MI,Berrien,41.8914,-86.6181,0
 Bethany Center|NY,Genesee,42.9039,-78.1333,0
 Bethany Cooperative Community|LA,East Baton Rouge,30.5741,-91.1348,0
@@ -1616,7 +1616,7 @@ Bethany Wood|CT,South Central Connecticut,41.4529,-72.9787,0
 Bethard|TX,Dallas,32.9037,-96.6914,0
 Bethayres|PA,Montgomery,40.1140,-75.0710,0
 Betheden|MS,Winston,33.2198,-88.9409,0
-Bethel|AL,Barbour,31.6282,-85.6819,0;AL,Calhoun,33.8640,-85.9847,0;AL,Cleburne,33.8001,-85.3797,0;AL,Colbert,34.7551,-87.4589,0;AL,Conecuh,31.7007,-86.9141,0;AL,Cullman,34.1945,-86.9828,0;AL,Lauderdale,34.9773,-87.2278,x;AL,Limestone,34.9331,-86.8197,0;AL,Randolph,33.3862,-85.3041,0;AL,Sumter,32.7299,-88.2792,x;AL,Talladega,33.4912,-86.1328,0;AL,Walker,33.6432,-87.4000,0;AL,Wilcox,32.1410,-87.4750,0;AL,Winston,34.1736,-87.5769,x;AR,Clark,34.0195,-93.2877,0;AR,Columbia,33.4243,-93.3277,0;AR,Drew,33.7848,-91.9407,0;AR,Greene,35.9878,-90.5293,0;AR,Howard,34.2676,-94.0299,x;AR,Pope,35.2490,-93.1091,0;AR,Yell,35.2256,-93.2230,0;CT,Southeastern Connecticut,41.5470,-71.9079,0;CT,Western Connecticut,41.3712,-73.4140,12;DE,Kent,39.2343,-75.5816,0;DE,Sussex,38.4540,-75.3555,0;DE,Sussex,38.5707,-75.6194,8;FL,Wakulla,30.2521,-84.3241,0;GA,Appling,31.8233,-82.1482,0;GA,Clay,31.6796,-84.9591,0;GA,Coffee,31.4663,-82.8815,0;GA,Effingham,32.4138,-81.3548,0;GA,Fayette,33.3607,-84.5658,x;GA,Glynn,31.2180,-81.6637,x;GA,Grady,30.7538,-84.2946,0;GA,Jasper,33.3448,-83.7543,0;GA,Turner,31.6585,-83.5666,0;IA,Louisa,41.3731,-91.4835,x;IL,Clay,38.7042,-88.6881,x;IL,Morgan,39.7764,-90.4248,0;IL,Vermilion,39.8973,-87.5445,0;IN,Delaware,40.2500,-85.5339,0;IN,Wayne,39.9867,-84.8302,0;KS,Wyandotte,39.1444,-94.7586,0;KY,Bath,38.2451,-83.8680,0;KY,Calloway,36.6429,-88.2717,x;KY,Jackson,37.4165,-84.1126,x;KY,Marshall,36.9336,-88.2790,0;LA,Natchitoches,31.7893,-93.0513,0;LA,Rapides,30.9219,-92.7096,0;MD,Carroll,39.5462,-76.9191,0;MD,Cecil,39.5334,-75.7824,0;MD,Frederick,39.5007,-77.4411,0;MD,Frederick,39.5701,-77.2094,0;MD,Garrett,39.4451,-79.1186,0;MD,Somerset,38.1851,-75.8608,x;ME,Oxford,44.4042,-70.7906,10;MI,Branch,41.8328,-85.0736,0;MN,Anoka,45.4039,-93.2677,9;MO,Shelby,39.8767,-92.0241,7;MS,Benton,34.7229,-89.1359,0;MS,Chickasaw,33.8496,-89.0017,x;MS,Covington,31.5404,-89.4065,0;MS,Covington,31.6507,-89.4084,0;MS,Marion,31.4335,-89.7001,0;MS,Newton,32.2821,-89.1945,0;NC,Caswell,36.4535,-79.4517,0;NC,Columbus,34.1241,-78.7128,0;NC,Haywood,35.4734,-82.8960,0;NC,Madison,35.8832,-82.4771,0;NC,Perquimans,36.1065,-76.5258,x;NC,Perquimans,36.1140,-76.4816,0;NC,Pitt,35.8071,-77.3789,10;NC,Watauga,36.2935,-81.8493,0;NM,Roosevelt,34.2287,-103.4747,0;NY,Dutchess,41.9545,-73.6337,0;NY,Sullivan,41.6834,-74.8713,0;OH,Clermont,38.9637,-84.0808,11;OH,Madison,39.7303,-83.3935,0;OH,Pike,39.0095,-83.1238,0;OK,Comanche,34.5942,-98.1592,0;OK,McCurtain,34.3598,-94.8374,0;OR,Lane,44.0651,-123.1326,0;OR,Polk,45.0404,-123.1848,0;PA,Allegheny,40.3442,-80.0428,0;PA,Berks,40.4745,-76.2913,9;PA,Lancaster,39.8159,-76.1547,0;PA,Mercer,41.1926,-80.3884,0;PA,Sullivan,41.5537,-76.6074,0;PA,Wayne,41.5640,-75.1896,0;RI,Washington,41.4287,-71.7906,0;SC,Abbeville,34.1173,-82.3823,0;SC,Georgetown,33.4413,-79.4915,0;SC,York,35.1013,-81.1501,x;TN,Anderson,36.1712,-84.0766,0;TN,Benton,36.0978,-88.0653,0;TN,Blount,35.6787,-83.7338,0;TN,Carroll,36.0356,-88.4487,0;TN,Cheatham,36.3714,-87.1783,0;TN,DeKalb,35.8584,-85.8508,0;TN,Giles,35.0018,-87.0533,0;TN,Haywood,35.7437,-89.2792,0;TN,Maury,35.8015,-87.1183,0;TN,Montgomery,36.6295,-87.4339,0;TN,Obion,36.3234,-89.3620,x;TN,Perry,35.5884,-87.8436,0;TN,Rutherford,35.9315,-86.4303,0;TN,Rutherford,35.9656,-86.3650,0;TX,Anderson,31.9202,-95.9202,0;TX,Dallas,32.9601,-96.9767,0;TX,Henderson,32.2860,-95.8450,0;TX,Hopkins,33.0787,-95.4091,0;TX,Parker,32.6962,-97.8228,0;TX,Runnels,31.6515,-99.9087,0;TX,Upshur,32.6926,-94.7638,0;VA,Clarke,39.0309,-78.0433,0;VA,Fauquier,38.7662,-77.8158,0;VA,Highland,38.2479,-79.6498,0;VA,Prince William,38.6554,-77.3069,0;VA,Warren,38.9429,-78.2589,0;VA,Washington,36.6754,-81.8779,0;VT,Windsor,43.8334,-72.6340,10;WA,Kitsap,47.4940,-122.6312,11;WI,Wood,44.5405,-90.0899,0;WV,Mercer,37.2712,-81.1673,x;TN,Carroll,36.1378,-88.5168,y11,Bethel University;TN,Carroll,36.1378,-88.5168,y11,Bethel University;TN,Carroll,36.1378,-88.5168,y11,Bethel University;TN,Carroll,36.1378,-88.5168,y11,Bethel University
+Bethel|AL,Barbour,31.6282,-85.6819,0;AL,Calhoun,33.8640,-85.9847,0;AL,Cleburne,33.8001,-85.3797,0;AL,Colbert,34.7551,-87.4589,0;AL,Conecuh,31.7007,-86.9141,0;AL,Cullman,34.1945,-86.9828,0;AL,Lauderdale,34.9773,-87.2278,x;AL,Limestone,34.9331,-86.8197,0;AL,Randolph,33.3862,-85.3041,0;AL,Sumter,32.7299,-88.2792,x;AL,Talladega,33.4912,-86.1328,0;AL,Walker,33.6432,-87.4000,0;AL,Wilcox,32.1410,-87.4750,0;AL,Winston,34.1736,-87.5769,x;AR,Clark,34.0195,-93.2877,0;AR,Columbia,33.4243,-93.3277,0;AR,Drew,33.7848,-91.9407,0;AR,Greene,35.9878,-90.5293,0;AR,Howard,34.2676,-94.0299,x;AR,Pope,35.2490,-93.1091,0;AR,Yell,35.2256,-93.2230,0;CT,Southeastern Connecticut,41.5470,-71.9079,0;CT,Western Connecticut,41.3712,-73.4140,12;DE,Kent,39.2343,-75.5816,0;DE,Sussex,38.4540,-75.3555,0;DE,Sussex,38.5707,-75.6194,8;FL,Wakulla,30.2521,-84.3241,0;GA,Appling,31.8233,-82.1482,0;GA,Clay,31.6796,-84.9591,0;GA,Coffee,31.4663,-82.8815,0;GA,Effingham,32.4138,-81.3548,0;GA,Fayette,33.3607,-84.5658,x;GA,Glynn,31.2180,-81.6637,x;GA,Grady,30.7538,-84.2946,0;GA,Jasper,33.3448,-83.7543,0;GA,Turner,31.6585,-83.5666,0;IA,Louisa,41.3731,-91.4835,x;IL,Clay,38.7042,-88.6881,x;IL,Morgan,39.7764,-90.4248,0;IL,Vermilion,39.8973,-87.5445,0;IN,Delaware,40.2500,-85.5339,0;IN,Wayne,39.9867,-84.8302,0;KS,Wyandotte,39.1444,-94.7586,0;KY,Bath,38.2451,-83.8680,0;KY,Calloway,36.6429,-88.2717,x;KY,Jackson,37.4165,-84.1126,x;KY,Marshall,36.9336,-88.2790,0;LA,Natchitoches,31.7893,-93.0513,0;LA,Rapides,30.9219,-92.7096,0;MD,Carroll,39.5462,-76.9191,0;MD,Cecil,39.5334,-75.7824,0;MD,Frederick,39.5007,-77.4411,0;MD,Frederick,39.5701,-77.2094,0;MD,Garrett,39.4451,-79.1186,0;MD,Somerset,38.1851,-75.8608,x;ME,Oxford,44.4042,-70.7906,10;MI,Branch,41.8328,-85.0736,0;MN,Anoka,45.4039,-93.2677,9;MO,Shelby,39.8767,-92.0241,7;MS,Benton,34.7229,-89.1359,0;MS,Chickasaw,33.8496,-89.0017,x;MS,Covington,31.5404,-89.4065,0;MS,Covington,31.6507,-89.4084,0;MS,Marion,31.4335,-89.7001,0;MS,Newton,32.2821,-89.1945,0;NC,Caswell,36.4535,-79.4517,0;NC,Columbus,34.1241,-78.7128,0;NC,Haywood,35.4734,-82.8960,0;NC,Madison,35.8832,-82.4771,0;NC,Perquimans,36.1065,-76.5258,x;NC,Perquimans,36.1140,-76.4816,0;NC,Pitt,35.8071,-77.3789,10;NC,Watauga,36.2935,-81.8493,0;NM,Roosevelt,34.2287,-103.4747,0;NY,Dutchess,41.9545,-73.6337,0;NY,Sullivan,41.6834,-74.8713,0;OH,Clermont,38.9637,-84.0808,11;OH,Madison,39.7303,-83.3935,0;OH,Pike,39.0095,-83.1238,0;OK,Comanche,34.5942,-98.1592,0;OK,McCurtain,34.3598,-94.8374,0;OR,Lane,44.0651,-123.1326,0;OR,Polk,45.0404,-123.1848,0;PA,Allegheny,40.3442,-80.0428,0;PA,Berks,40.4745,-76.2913,9;PA,Lancaster,39.8159,-76.1547,0;PA,Mercer,41.1926,-80.3884,0;PA,Sullivan,41.5537,-76.6074,0;PA,Wayne,41.5640,-75.1896,0;RI,Washington,41.4287,-71.7906,0;SC,Abbeville,34.1173,-82.3823,0;SC,Georgetown,33.4413,-79.4915,0;SC,York,35.1013,-81.1501,x;TN,Anderson,36.1712,-84.0766,0;TN,Benton,36.0978,-88.0653,0;TN,Blount,35.6787,-83.7338,0;TN,Carroll,36.0356,-88.4487,0;TN,Cheatham,36.3714,-87.1783,0;TN,DeKalb,35.8584,-85.8508,0;TN,Giles,35.0018,-87.0533,0;TN,Haywood,35.7437,-89.2792,0;TN,Maury,35.8015,-87.1183,0;TN,Montgomery,36.6295,-87.4339,0;TN,Obion,36.3234,-89.3620,x;TN,Perry,35.5884,-87.8436,0;TN,Rutherford,35.9315,-86.4303,0;TN,Rutherford,35.9656,-86.3650,0;TX,Anderson,31.9202,-95.9202,0;TX,Dallas,32.9601,-96.9767,0;TX,Henderson,32.2860,-95.8450,0;TX,Hopkins,33.0787,-95.4091,0;TX,Parker,32.6962,-97.8228,0;TX,Runnels,31.6515,-99.9087,0;TX,Upshur,32.6926,-94.7638,0;VA,Clarke,39.0309,-78.0433,0;VA,Fauquier,38.7662,-77.8158,0;VA,Highland,38.2479,-79.6498,0;VA,Prince William,38.6554,-77.3069,0;VA,Warren,38.9429,-78.2589,0;VA,Washington,36.6754,-81.8779,0;VT,Windsor,43.8334,-72.6340,10;WA,Kitsap,47.4940,-122.6312,11;WI,Wood,44.5405,-90.0899,0;WV,Mercer,37.2712,-81.1673,x;TN,Carroll,36.1378,-88.5168,y11,Bethel University
 Bethel Acres|OK,Pottawatomie,35.3087,-97.0256,12
 Bethel Chapel|AR,Polk,34.3932,-94.3294,0
 Bethel Church|VA,Isle of Wight,36.9543,-76.7141,0
@@ -1658,7 +1658,7 @@ Bethsaida|AL,Franklin,34.5537,-87.5567,0;MS,Neshoba,32.6762,-89.0348,0;TX,Cass,3
 Bethsaida West|GA,Fulton,33.5612,-84.4860,0
 Bethsaida Woods|GA,Clayton,33.5615,-84.4433,0
 Bethsalem|TN,McMinn,35.3898,-84.5672,0
-Bethune|CA,San Bernardino,34.0797,-117.3067,0;CO,Kit Carson,39.3042,-102.4246,8;SC,Kershaw,34.4149,-80.3487,8;FL,Volusia,29.2072,-81.0329,y11,Bethune-Cookman University;FL,Volusia,29.2072,-81.0329,y11,Bethune-Cookman University;FL,Volusia,29.2072,-81.0329,y11,Bethune-Cookman University;FL,Volusia,29.2072,-81.0329,y11,Bethune-Cookman University
+Bethune|CA,San Bernardino,34.0797,-117.3067,0;CO,Kit Carson,39.3042,-102.4246,8;SC,Kershaw,34.4149,-80.3487,8;FL,Volusia,29.2072,-81.0329,y11,Bethune-Cookman University
 Bethune Beach|FL,Volusia,28.9492,-80.8378,0
 Bethwood|MD,Howard,39.2893,-76.8511,0
 Beto Junction|KS,Coffey,38.4056,-95.6919,0
@@ -1747,7 +1747,7 @@ Beverly Glen|CA,Los Angeles,34.1078,-118.4456,0
 Beverly Heights|GA,Muscogee,32.5279,-84.8966,0;GA,Oconee,33.9190,-83.4396,0;GA,Richmond,33.5176,-82.0521,0;NC,Iredell,35.8093,-80.9042,0;PA,Berks,40.3086,-75.9953,0;PA,Lebanon,40.4059,-76.4747,0;TN,Davidson,36.0917,-86.7122,0;VA,Campbell,37.1210,-79.3081,0;VA,Pittsylvania,36.8196,-79.4100,0;VA,Salem (city),37.2871,-80.1120,0
 Beverly Heights North|VA,Roanoke,37.2910,-80.1167,0
 Beverly Hill|IN,Porter,41.5489,-86.9856,0;TX,Collin,33.0693,-96.4897,0
-Beverly Hills|AR,Hempstead,33.6557,-93.5935,0;CA,Los Angeles,34.0736,-118.4004,15;CO,Douglas,39.4747,-104.8774,0;CO,Douglas,39.4750,-104.8797,0;FL,Citrus,28.9169,-82.4582,11;FL,Duval,30.4111,-81.7079,0;GA,Clayton,33.5923,-84.3485,0;GA,Hall,34.3248,-83.8682,0;GA,Walker,34.9692,-85.2711,0;IL,Cook,41.7120,-87.6720,0;KS,Wyandotte,39.1578,-94.7352,0;KY,Boyle,37.6448,-84.7594,0;LA,St. Tammany,30.2663,-89.7520,0;MD,Baltimore (city),39.3393,-76.5702,0;MI,Marquette,46.5135,-87.6068,0;MI,Oakland,42.5239,-83.2233,13;MO,St. Louis,38.7001,-90.2923,9;NC,Alamance,36.1035,-79.4172,0;NC,Buncombe,35.5857,-82.5046,0;OH,Clermont,39.1903,-84.2735,0;OH,Jefferson,40.3770,-80.6504,0;PA,Blair,40.5312,-78.4142,0;PA,Delaware,39.9596,-75.2788,0;PA,York,39.9512,-76.6991,0;SC,Anderson,34.4932,-82.6818,0;SC,Berkeley,33.0157,-80.0323,0;SC,Orangeburg,33.4832,-80.9043,0;SC,Pickens,34.9001,-82.5498,0;TN,Putnam,36.1473,-85.4666,0;TX,McLennan,31.5216,-97.1539,11;VA,Montgomery,37.1265,-80.4023,0;VA,Newport News (city),37.0776,-76.5150,0;WV,Cabell,38.4023,-82.4021,0;WV,Cabell,38.4065,-82.4052,0;WV,Marion,39.4798,-80.1687,0;NC,Alamance,36.0990,-79.4255,z9;NC,Alamance,36.0990,-79.4255,z9;NC,Alamance,36.0990,-79.4255,z9;NC,Alamance,36.0990,-79.4255,z9
+Beverly Hills|AR,Hempstead,33.6557,-93.5935,0;CA,Los Angeles,34.0736,-118.4004,15;CO,Douglas,39.4747,-104.8774,0;CO,Douglas,39.4750,-104.8797,0;FL,Citrus,28.9169,-82.4582,11;FL,Duval,30.4111,-81.7079,0;GA,Clayton,33.5923,-84.3485,0;GA,Hall,34.3248,-83.8682,0;GA,Walker,34.9692,-85.2711,0;IL,Cook,41.7120,-87.6720,0;KS,Wyandotte,39.1578,-94.7352,0;KY,Boyle,37.6448,-84.7594,0;LA,St. Tammany,30.2663,-89.7520,0;MD,Baltimore (city),39.3393,-76.5702,0;MI,Marquette,46.5135,-87.6068,0;MI,Oakland,42.5239,-83.2233,13;MO,St. Louis,38.7001,-90.2923,9;NC,Alamance,36.1035,-79.4172,0;NC,Buncombe,35.5857,-82.5046,0;OH,Clermont,39.1903,-84.2735,0;OH,Jefferson,40.3770,-80.6504,0;PA,Blair,40.5312,-78.4142,0;PA,Delaware,39.9596,-75.2788,0;PA,York,39.9512,-76.6991,0;SC,Anderson,34.4932,-82.6818,0;SC,Berkeley,33.0157,-80.0323,0;SC,Orangeburg,33.4832,-80.9043,0;SC,Pickens,34.9001,-82.5498,0;TN,Putnam,36.1473,-85.4666,0;TX,McLennan,31.5216,-97.1539,11;VA,Montgomery,37.1265,-80.4023,0;VA,Newport News (city),37.0776,-76.5150,0;WV,Cabell,38.4023,-82.4021,0;WV,Cabell,38.4065,-82.4052,0;WV,Marion,39.4798,-80.1687,0;NC,Alamance,36.0990,-79.4255,z9
 Beverly Junction|WA,Kittitas,46.8312,-119.9498,0
 Beverly Knoll|LA,Jefferson,29.9821,-90.1542,0
 Beverly Knolls|MD,Calvert,38.6043,-76.6075,0
@@ -1790,103 +1790,103 @@ Beyersville|TX,Williamson,30.5099,-97.3297,0
 Beyerville|AZ,Santa Cruz,31.3904,-110.8784,8
 Beyles Riverside Plot|UT,Salt Lake,40.7322,-111.9222,0
 Bezer|MS,Smith,31.9710,-89.4903,0
-Bevill State Community College|AL,Walker,33.8371,-87.2653,y11;AL,Walker,33.8371,-87.2653,y11;AL,Walker,33.8371,-87.2653,y11;AL,Walker,33.8371,-87.2653,y11
-Berkeley School of Theology|CA,Alameda,37.8653,-122.2561,y8;CA,Alameda,37.8653,-122.2561,y8;CA,Alameda,37.8653,-122.2561,y8;CA,Alameda,37.8653,-122.2561,y8
-Bethesda University|CA,Orange,33.8423,-117.9413,y8;CA,Orange,33.8423,-117.9413,y8;CA,Orange,33.8423,-117.9413,y8;CA,Orange,33.8423,-117.9413,y8
-Berkeley campus|CA,Alameda,37.8719,-122.2605,y15,University of California Berkeley;CA,Alameda,37.8719,-122.2605,y15,University of California Berkeley;CA,Alameda,37.8719,-122.2605,y15,University of California Berkeley;CA,Alameda,37.8719,-122.2605,y15,University of California Berkeley
-Berkeley City College|CA,Alameda,37.8698,-122.2699,y13;CA,Alameda,37.8698,-122.2699,y13;CA,Alameda,37.8698,-122.2699,y13;CA,Alameda,37.8698,-122.2699,y13
-Bethune-Cookman University|FL,Volusia,29.2072,-81.0329,y11;FL,Volusia,29.2072,-81.0329,y11;FL,Volusia,29.2072,-81.0329,y11;FL,Volusia,29.2072,-81.0329,y11
-Bethune-Cookman|FL,Volusia,29.2072,-81.0329,y11,Bethune-Cookman University;FL,Volusia,29.2072,-81.0329,y11,Bethune-Cookman University;FL,Volusia,29.2072,-81.0329,y11,Bethune-Cookman University;FL,Volusia,29.2072,-81.0329,y11,Bethune-Cookman University
-Bethune-Cookman College|FL,Volusia,29.2072,-81.0329,y11,Bethune-Cookman University;FL,Volusia,29.2072,-81.0329,y11,Bethune-Cookman University;FL,Volusia,29.2072,-81.0329,y11,Bethune-Cookman University;FL,Volusia,29.2072,-81.0329,y11,Bethune-Cookman University
-Beulah Heights University|GA,Fulton,33.7370,-84.3577,y8;GA,Fulton,33.7370,-84.3577,y8;GA,Fulton,33.7370,-84.3577,y8;GA,Fulton,33.7370,-84.3577,y8
-Belleville Area College|IL,St. Clair,38.5164,-89.9245,y13,Southwestern Illinois College;IL,St. Clair,38.5164,-89.9245,y13,Southwestern Illinois College;IL,St. Clair,38.5164,-89.9245,y13,Southwestern Illinois College;IL,St. Clair,38.5164,-89.9245,y13,Southwestern Illinois College
-Bethany Theological Seminary|IN,Wayne,39.8262,-84.9107,y8;IN,Wayne,39.8262,-84.9107,y8;IN,Wayne,39.8262,-84.9107,y8;IN,Wayne,39.8262,-84.9107,y8
-Beis HaMidrash L'Torah|IL,Cook,42.0101,-87.7609,y8,Hebrew Theological College;IL,Cook,42.0101,-87.7609,y8,Hebrew Theological College;IL,Cook,42.0101,-87.7609,y8,Hebrew Theological College;IL,Cook,42.0101,-87.7609,y8,Hebrew Theological College
-Benedictine University|IL,DuPage,41.7776,-88.0973,y11;IL,DuPage,41.7776,-88.0973,y11;IL,DuPage,41.7776,-88.0973,y11;IL,DuPage,41.7776,-88.0973,y11
-Bethel University|IN,St. Joseph,41.6784,-86.1947,y11;MN,Ramsey,45.0577,-93.1617,y11;TN,Carroll,36.1378,-88.5168,y11;IN,St. Joseph,41.6784,-86.1947,y11;MN,Ramsey,45.0577,-93.1617,y11;TN,Carroll,36.1378,-88.5168,y11;IN,St. Joseph,41.6784,-86.1947,y11;MN,Ramsey,45.0577,-93.1617,y11;TN,Carroll,36.1378,-88.5168,y11;IN,St. Joseph,41.6784,-86.1947,y11;MN,Ramsey,45.0577,-93.1617,y11;TN,Carroll,36.1378,-88.5168,y11
-Benedictine College|KS,Atchison,39.5731,-95.1139,y11;KS,Atchison,39.5731,-95.1139,y11;KS,Atchison,39.5731,-95.1139,y11;KS,Atchison,39.5731,-95.1139,y11
-Bethany College|KS,McPherson,38.5806,-97.6737,y8;WV,Brooke,40.2058,-80.5601,y8;KS,McPherson,38.5806,-97.6737,y8;WV,Brooke,40.2058,-80.5601,y8;KS,McPherson,38.5806,-97.6737,y8;WV,Brooke,40.2058,-80.5601,y8;KS,McPherson,38.5806,-97.6737,y8;WV,Brooke,40.2058,-80.5601,y8
-Bethel College-North Newton|KS,Harvey,38.0752,-97.3433,y8;KS,Harvey,38.0752,-97.3433,y8;KS,Harvey,38.0752,-97.3433,y8;KS,Harvey,38.0752,-97.3433,y8
-Bellarmine University|KY,Jefferson,38.2193,-85.7050,y11;KY,Jefferson,38.2193,-85.7050,y11;KY,Jefferson,38.2193,-85.7050,y11;KY,Jefferson,38.2193,-85.7050,y11
-Berea College|KY,Madison,37.5720,-84.2929,y11;KY,Madison,37.5720,-84.2929,y11;KY,Madison,37.5720,-84.2929,y11;KY,Madison,37.5720,-84.2929,y11
-Bentley University|MA,Middlesex,42.3860,-71.2228,y13;MA,Middlesex,42.3860,-71.2228,y13;MA,Middlesex,42.3860,-71.2228,y13;MA,Middlesex,42.3860,-71.2228,y13
-Berklee College of Music|MA,Suffolk,42.3466,-71.0894,y13;MA,Suffolk,42.3466,-71.0894,y13;MA,Suffolk,42.3466,-71.0894,y13;MA,Suffolk,42.3466,-71.0894,y13
-Berkshire Community College|MA,Berkshire,42.4597,-73.3147,y11;MA,Berkshire,42.4597,-73.3147,y11;MA,Berkshire,42.4597,-73.3147,y11;MA,Berkshire,42.4597,-73.3147,y11
-Benjamin Franklin Cummings Institute of Technology|MA,Suffolk,42.3460,-71.0702,y8;MA,Suffolk,42.3460,-71.0702,y8;MA,Suffolk,42.3460,-71.0702,y8;MA,Suffolk,42.3460,-71.0702,y8
-Benjamin Franklin Institute of Technology|MA,Suffolk,42.3460,-71.0702,y8,Benjamin Franklin Cummings Institute of Technology;MA,Suffolk,42.3460,-71.0702,y8,Benjamin Franklin Cummings Institute of Technology;MA,Suffolk,42.3460,-71.0702,y8,Benjamin Franklin Cummings Institute of Technology;MA,Suffolk,42.3460,-71.0702,y8,Benjamin Franklin Cummings Institute of Technology
-Bemidji Technical College|MN,Beltrami,47.4527,-94.8540,y8,Northwest Technical College;MN,Beltrami,47.4527,-94.8540,y8,Northwest Technical College;MN,Beltrami,47.4527,-94.8540,y8,Northwest Technical College;MN,Beltrami,47.4527,-94.8540,y8,Northwest Technical College
-Bemidji Tech|MN,Beltrami,47.4527,-94.8540,y8,Northwest Technical College;MN,Beltrami,47.4527,-94.8540,y8,Northwest Technical College;MN,Beltrami,47.4527,-94.8540,y8,Northwest Technical College;MN,Beltrami,47.4527,-94.8540,y8,Northwest Technical College
-Bemidji State University|MN,Beltrami,47.4823,-94.8741,y11;MN,Beltrami,47.4823,-94.8741,y11;MN,Beltrami,47.4823,-94.8741,y11;MN,Beltrami,47.4823,-94.8741,y11
-Bethany Lutheran College|MN,Blue Earth,44.1666,-93.9908,y8;MN,Blue Earth,44.1666,-93.9908,y8;MN,Blue Earth,44.1666,-93.9908,y8;MN,Blue Earth,44.1666,-93.9908,y8
-bethany|MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College;MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College;MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College;MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College
-bethnay|MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College;MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College;MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College;MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College
-bethany lutheran|MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College;MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College;MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College;MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College
-bethnay lutheran|MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College;MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College;MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College;MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College
-bethany luthern|MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College;MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College;MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College;MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College
-bethnay luthern|MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College;MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College;MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College;MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College
-bethany college|MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College;MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College;MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College;MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College
-bethnay college|MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College;MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College;MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College;MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College
-bethany collage|MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College;MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College;MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College;MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College
-bethnay collage|MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College;MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College;MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College;MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College
-bethnay lutheran college|MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College;MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College;MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College;MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College
-bethany luthern college|MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College;MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College;MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College;MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College
-bethnay luthern college|MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College;MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College;MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College;MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College
-bethel lutheran college|MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College;MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College;MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College;MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College
-bethany lutheran collage|MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College;MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College;MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College;MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College
-bethnay lutheran collage|MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College;MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College;MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College;MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College
-bethany luthern collage|MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College;MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College;MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College;MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College
-bethnay luthern collage|MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College;MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College;MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College;MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College
-Belhaven University|MS,Hinds,32.3184,-90.1692,y11;MS,Hinds,32.3184,-90.1692,y11;MS,Hinds,32.3184,-90.1692,y11;MS,Hinds,32.3184,-90.1692,y11
-Bellevue University|NE,Sarpy,41.1502,-95.9176,y14;NE,Sarpy,41.1502,-95.9176,y14;NE,Sarpy,41.1502,-95.9176,y14;NE,Sarpy,41.1502,-95.9176,y14
-Bergan Mercy School of Radiologic Technology|NE,Douglas,41.3221,-96.0204,y8,CHI Health School of Radiologic Technology;NE,Douglas,41.3221,-96.0204,y8,CHI Health School of Radiologic Technology;NE,Douglas,41.3221,-96.0204,y8,CHI Health School of Radiologic Technology;NE,Douglas,41.3221,-96.0204,y8,CHI Health School of Radiologic Technology
-Bergen Community College|NJ,Bergen,40.9518,-74.0888,y14;NJ,Bergen,40.9518,-74.0888,y14;NJ,Bergen,40.9518,-74.0888,y14;NJ,Bergen,40.9518,-74.0888,y14
-Beth Medrash Govoha|NJ,Ocean,40.0957,-74.2213,y13;NJ,Ocean,40.0957,-74.2213,y13;NJ,Ocean,40.0957,-74.2213,y13;NJ,Ocean,40.0957,-74.2213,y13
-Beth Hamedrash Shaarei Yosher Institute|NY,Kings,40.6354,-73.9812,y8;NY,Kings,40.6354,-73.9812,y8;NY,Kings,40.6354,-73.9812,y8;NY,Kings,40.6354,-73.9812,y8
-Belanger School of Nursing|NY,Schenectady,42.8030,-73.9159,y8;NY,Schenectady,42.8030,-73.9159,y8;NY,Schenectady,42.8030,-73.9159,y8;NY,Schenectady,42.8030,-73.9159,y8
-Beaufort County Community College|NC,Beaufort,35.5336,-76.9654,y11;NC,Beaufort,35.5336,-76.9654,y11;NC,Beaufort,35.5336,-76.9654,y11;NC,Beaufort,35.5336,-76.9654,y11
-Belmont Abbey College|NC,Gaston,35.2607,-81.0413,y11;NC,Gaston,35.2607,-81.0413,y11;NC,Gaston,35.2607,-81.0413,y11;NC,Gaston,35.2607,-81.0413,y11
-Bennett College|NC,Guilford,36.0675,-79.7800,y8;NC,Guilford,36.0675,-79.7800,y8;NC,Guilford,36.0675,-79.7800,y8;NC,Guilford,36.0675,-79.7800,y8
-Belmont College|OH,Belmont,40.0769,-80.9649,y11;OH,Belmont,40.0769,-80.9649,y11;OH,Belmont,40.0769,-80.9649,y11;OH,Belmont,40.0769,-80.9649,y11
-Beaver College|PA,Montgomery,40.0926,-75.1639,y11,Arcadia University;PA,Montgomery,40.0926,-75.1639,y11,Arcadia University;PA,Montgomery,40.0926,-75.1639,y11,Arcadia University;PA,Montgomery,40.0926,-75.1639,y11,Arcadia University
-Behrend College|PA,Erie,42.1194,-79.9838,y11,Pennsylvania State University-Penn State Erie-Behrend College;PA,Erie,42.1194,-79.9838,y11,Pennsylvania State University-Penn State Erie-Behrend College;PA,Erie,42.1194,-79.9838,y11,Pennsylvania State University-Penn State Erie-Behrend College;PA,Erie,42.1194,-79.9838,y11,Pennsylvania State University-Penn State Erie-Behrend College
-Benedict College|SC,Richland,34.0129,-81.0204,y11;SC,Richland,34.0129,-81.0204,y11;SC,Richland,34.0129,-81.0204,y11;SC,Richland,34.0129,-81.0204,y11
-Belmont University|TN,Davidson,36.1356,-86.7948,y13;TN,Davidson,36.1356,-86.7948,y13;TN,Davidson,36.1356,-86.7948,y13;TN,Davidson,36.1356,-86.7948,y13
-Bennington College|VT,Bennington,42.9195,-73.2378,y8;VT,Bennington,42.9195,-73.2378,y8;VT,Bennington,42.9195,-73.2378,y8;VT,Bennington,42.9195,-73.2378,y8
-Bellevue College|WA,King,47.5840,-122.1501,y14;WA,King,47.5840,-122.1501,y14;WA,King,47.5840,-122.1501,y14;WA,King,47.5840,-122.1501,y14
-Bellingham Technical College|WA,Whatcom,48.7662,-122.5122,y11;WA,Whatcom,48.7662,-122.5122,y11;WA,Whatcom,48.7662,-122.5122,y11;WA,Whatcom,48.7662,-122.5122,y11
-Bellingham Vocational Technical Institute|WA,Whatcom,48.7662,-122.5122,y11,Bellingham Technical College;WA,Whatcom,48.7662,-122.5122,y11,Bellingham Technical College;WA,Whatcom,48.7662,-122.5122,y11,Bellingham Technical College;WA,Whatcom,48.7662,-122.5122,y11,Bellingham Technical College
-Bellin College|WI,Brown,44.4683,-87.9217,y8;WI,Brown,44.4683,-87.9217,y8;WI,Brown,44.4683,-87.9217,y8;WI,Brown,44.4683,-87.9217,y8
-Beloit College|WI,Rock,42.5040,-89.0293,y11;WI,Rock,42.5040,-89.0293,y11;WI,Rock,42.5040,-89.0293,y11;WI,Rock,42.5040,-89.0293,y11
-Beacon College|FL,Lake,28.8113,-81.8742,y8;FL,Lake,28.8113,-81.8742,y8;FL,Lake,28.8113,-81.8742,y8;FL,Lake,28.8113,-81.8742,y8
-Bexley Hall Seminary|IL,Cook,41.7857,-87.5912,y8,Bexley Hall Seabury Western Theological Seminary Federation Inc.;IL,Cook,41.7857,-87.5912,y8,Bexley Hall Seabury Western Theological Seminary Federation Inc.;IL,Cook,41.7857,-87.5912,y8,Bexley Hall Seabury Western Theological Seminary Federation Inc.;IL,Cook,41.7857,-87.5912,y8,Bexley Hall Seabury Western Theological Seminary Federation Inc.
-Bexley Hall|IL,Cook,41.7857,-87.5912,y8,Bexley Hall Seabury Western Theological Seminary Federation Inc.;IL,Cook,41.7857,-87.5912,y8,Bexley Hall Seabury Western Theological Seminary Federation Inc.;IL,Cook,41.7857,-87.5912,y8,Bexley Hall Seabury Western Theological Seminary Federation Inc.;IL,Cook,41.7857,-87.5912,y8,Bexley Hall Seabury Western Theological Seminary Federation Inc.
-Bexley Hall Episcopal Seminary|IL,Cook,41.7857,-87.5912,y8,Bexley Hall Seabury Western Theological Seminary Federation Inc.;IL,Cook,41.7857,-87.5912,y8,Bexley Hall Seabury Western Theological Seminary Federation Inc.;IL,Cook,41.7857,-87.5912,y8,Bexley Hall Seabury Western Theological Seminary Federation Inc.;IL,Cook,41.7857,-87.5912,y8,Bexley Hall Seabury Western Theological Seminary Federation Inc.
-Bexley Institute|IL,Cook,41.7857,-87.5912,y8,Bexley Hall Seabury Western Theological Seminary Federation Inc.;IL,Cook,41.7857,-87.5912,y8,Bexley Hall Seabury Western Theological Seminary Federation Inc.;IL,Cook,41.7857,-87.5912,y8,Bexley Hall Seabury Western Theological Seminary Federation Inc.;IL,Cook,41.7857,-87.5912,y8,Bexley Hall Seabury Western Theological Seminary Federation Inc.
-Beis Medrash Heichal Dovid|NY,Queens,40.5968,-73.7516,y8;NY,Queens,40.5968,-73.7516,y8;NY,Queens,40.5968,-73.7516,y8;NY,Queens,40.5968,-73.7516,y8
-Be'er Yaakov Talmudic Seminary|NY,Rockland,41.1382,-74.0296,y8;NY,Rockland,41.1382,-74.0296,y8;NY,Rockland,41.1382,-74.0296,y8;NY,Rockland,41.1382,-74.0296,y8
-Bet Medrash Gadol Ateret Torah|NY,Kings,40.6078,-73.9699,y8;NY,Kings,40.6078,-73.9699,y8;NY,Kings,40.6078,-73.9699,y8;NY,Kings,40.6078,-73.9699,y8
-Bethlehem College & Seminary|MN,Hennepin,44.9689,-93.2554,y8;MN,Hennepin,44.9689,-93.2554,y8;MN,Hennepin,44.9689,-93.2554,y8;MN,Hennepin,44.9689,-93.2554,y8
-Beth Medrash Meor Yitzchok|NY,Rockland,41.1009,-74.0608,y8;NY,Rockland,41.1009,-74.0608,y8;NY,Rockland,41.1009,-74.0608,y8;NY,Rockland,41.1009,-74.0608,y8
-Bethany Global University|MN,Hennepin,44.7955,-93.3718,y8;MN,Hennepin,44.7955,-93.3718,y8;MN,Hennepin,44.7955,-93.3718,y8;MN,Hennepin,44.7955,-93.3718,y8
-Bethany College of Missions|MN,Hennepin,44.7955,-93.3718,y8,Bethany Global University;MN,Hennepin,44.7955,-93.3718,y8,Bethany Global University;MN,Hennepin,44.7955,-93.3718,y8,Bethany Global University;MN,Hennepin,44.7955,-93.3718,y8,Bethany Global University
-Beth Medrash of Asbury Park|NJ,Ocean,40.0437,-74.2108,y8;NJ,Ocean,40.0437,-74.2108,y8;NJ,Ocean,40.0437,-74.2108,y8;NJ,Ocean,40.0437,-74.2108,y8
-Bellemont Mill Village|NC,Alamance,36.0264,-79.4421,z9;NC,Alamance,36.0264,-79.4421,z9;NC,Alamance,36.0264,-79.4421,z9;NC,Alamance,36.0264,-79.4421,z9
-Bethabara|NC,Forsyth,36.1546,-80.2982,z9;NC,Forsyth,36.1546,-80.2982,z9;NC,Forsyth,36.1546,-80.2982,z9;NC,Forsyth,36.1546,-80.2982,z9
-Belmont Abbey|NC,Gaston,35.2615,-81.0430,z9;NC,Gaston,35.2615,-81.0430,z9;NC,Gaston,35.2615,-81.0430,z9;NC,Gaston,35.2615,-81.0430,z9
-Bessemer City Downtown|NC,Gaston,35.2844,-81.2840,z9;NC,Gaston,35.2844,-81.2840,z9;NC,Gaston,35.2844,-81.2840,z9;NC,Gaston,35.2844,-81.2840,z9
-Berry O'Kelly|NC,Wake,35.7924,-78.6953,z9;NC,Wake,35.7924,-78.6953,z9;NC,Wake,35.7924,-78.6953,z9;NC,Wake,35.7924,-78.6953,z9
-Beverley Square West|NY,Kings,40.6427,-73.9657,z9;NY,Kings,40.6427,-73.9657,z9;NY,Kings,40.6427,-73.9657,z9;NY,Kings,40.6427,-73.9657,z9
-Ben Gefvert Ranch|CA,Fresno,36.7381,-119.8783,z9;CA,Fresno,36.7381,-119.8783,z9;CA,Fresno,36.7381,-119.8783,z9
-Berkeley High School Campus|CA,Alameda,37.8677,-122.2710,z9;CA,Alameda,37.8677,-122.2710,z9;CA,Alameda,37.8677,-122.2710,z9
-Beverly Fairfax|CA,Los Angeles,34.0789,-118.3569,z9;CA,Los Angeles,34.0789,-118.3569,z9;CA,Los Angeles,34.0789,-118.3569,z9
-Beaux Arts Park|NY,Suffolk,40.9006,-73.4082,z9;NY,Suffolk,40.9006,-73.4082,z9;NY,Suffolk,40.9006,-73.4082,z9
-Bedford Village|NY,Westchester,41.2040,-73.6389,z9;NY,Westchester,41.2040,-73.6389,z9;NY,Westchester,41.2040,-73.6389,z9
-Bellport Village|NY,Suffolk,40.7576,-72.9377,z9;NY,Suffolk,40.7576,-72.9377,z9;NY,Suffolk,40.7576,-72.9377,z9
-Berkeley Park Subdivision|NY,Onondaga,43.0320,-76.1268,z9;NY,Onondaga,43.0320,-76.1268,z9;NY,Onondaga,43.0320,-76.1268,z9
-Berkshire Village|NY,Tioga,42.3062,-76.1869,z9;NY,Tioga,42.3062,-76.1869,z9;NY,Tioga,42.3062,-76.1869,z9
-Bear's Den|VA,Clarke,39.1081,-77.8519,z9;VA,Clarke,39.1081,-77.8519,z9;VA,Clarke,39.1081,-77.8519,z9
-Belfield-Emporia|VA,Emporia (city),36.6925,-77.5389,z9;VA,Emporia (city),36.6925,-77.5389,z9;VA,Emporia (city),36.6925,-77.5389,z9
-Ben Venue|VA,Rappahannock,38.7360,-78.0721,z9;VA,Rappahannock,38.7360,-78.0721,z9;VA,Rappahannock,38.7360,-78.0721,z9
-Berkley North|VA,Norfolk (city),36.8353,-76.2807,z9;VA,Norfolk (city),36.8353,-76.2807,z9;VA,Norfolk (city),36.8353,-76.2807,z9
-Berkleytown|VA,Hanover,37.7687,-77.4745,z9;VA,Hanover,37.7687,-77.4745,z9;VA,Hanover,37.7687,-77.4745,z9
-Beverley|VA,Staunton (city),38.1493,-79.0726,z9;VA,Staunton (city),38.1493,-79.0726,z9;VA,Staunton (city),38.1493,-79.0726,z9
+Bevill State Community College|AL,Walker,33.8371,-87.2653,y11
+Berkeley School of Theology|CA,Alameda,37.8653,-122.2561,y8
+Bethesda University|CA,Orange,33.8423,-117.9413,y8
+Berkeley campus|CA,Alameda,37.8719,-122.2605,y15,University of California Berkeley
+Berkeley City College|CA,Alameda,37.8698,-122.2699,y13
+Bethune-Cookman University|FL,Volusia,29.2072,-81.0329,y11
+Bethune-Cookman|FL,Volusia,29.2072,-81.0329,y11,Bethune-Cookman University
+Bethune-Cookman College|FL,Volusia,29.2072,-81.0329,y11,Bethune-Cookman University
+Beulah Heights University|GA,Fulton,33.7370,-84.3577,y8
+Belleville Area College|IL,St. Clair,38.5164,-89.9245,y13,Southwestern Illinois College
+Bethany Theological Seminary|IN,Wayne,39.8262,-84.9107,y8
+Beis HaMidrash L'Torah|IL,Cook,42.0101,-87.7609,y8,Hebrew Theological College
+Benedictine University|IL,DuPage,41.7776,-88.0973,y11
+Bethel University|IN,St. Joseph,41.6784,-86.1947,y11;MN,Ramsey,45.0577,-93.1617,y11;TN,Carroll,36.1378,-88.5168,y11
+Benedictine College|KS,Atchison,39.5731,-95.1139,y11
+Bethany College|KS,McPherson,38.5806,-97.6737,y8;WV,Brooke,40.2058,-80.5601,y8
+Bethel College-North Newton|KS,Harvey,38.0752,-97.3433,y8
+Bellarmine University|KY,Jefferson,38.2193,-85.7050,y11
+Berea College|KY,Madison,37.5720,-84.2929,y11
+Bentley University|MA,Middlesex,42.3860,-71.2228,y13
+Berklee College of Music|MA,Suffolk,42.3466,-71.0894,y13
+Berkshire Community College|MA,Berkshire,42.4597,-73.3147,y11
+Benjamin Franklin Cummings Institute of Technology|MA,Suffolk,42.3460,-71.0702,y8
+Benjamin Franklin Institute of Technology|MA,Suffolk,42.3460,-71.0702,y8,Benjamin Franklin Cummings Institute of Technology
+Bemidji Technical College|MN,Beltrami,47.4527,-94.8540,y8,Northwest Technical College
+Bemidji Tech|MN,Beltrami,47.4527,-94.8540,y8,Northwest Technical College
+Bemidji State University|MN,Beltrami,47.4823,-94.8741,y11
+Bethany Lutheran College|MN,Blue Earth,44.1666,-93.9908,y8
+bethany|MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College
+bethnay|MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College
+bethany lutheran|MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College
+bethnay lutheran|MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College
+bethany luthern|MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College
+bethnay luthern|MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College
+bethany college|MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College
+bethnay college|MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College
+bethany collage|MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College
+bethnay collage|MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College
+bethnay lutheran college|MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College
+bethany luthern college|MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College
+bethnay luthern college|MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College
+bethel lutheran college|MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College
+bethany lutheran collage|MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College
+bethnay lutheran collage|MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College
+bethany luthern collage|MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College
+bethnay luthern collage|MN,Blue Earth,44.1666,-93.9908,y8,Bethany Lutheran College
+Belhaven University|MS,Hinds,32.3184,-90.1692,y11
+Bellevue University|NE,Sarpy,41.1502,-95.9176,y14
+Bergan Mercy School of Radiologic Technology|NE,Douglas,41.3221,-96.0204,y8,CHI Health School of Radiologic Technology
+Bergen Community College|NJ,Bergen,40.9518,-74.0888,y14
+Beth Medrash Govoha|NJ,Ocean,40.0957,-74.2213,y13
+Beth Hamedrash Shaarei Yosher Institute|NY,Kings,40.6354,-73.9812,y8
+Belanger School of Nursing|NY,Schenectady,42.8030,-73.9159,y8
+Beaufort County Community College|NC,Beaufort,35.5336,-76.9654,y11
+Belmont Abbey College|NC,Gaston,35.2607,-81.0413,y11
+Bennett College|NC,Guilford,36.0675,-79.7800,y8
+Belmont College|OH,Belmont,40.0769,-80.9649,y11
+Beaver College|PA,Montgomery,40.0926,-75.1639,y11,Arcadia University
+Behrend College|PA,Erie,42.1194,-79.9838,y11,Pennsylvania State University-Penn State Erie-Behrend College
+Benedict College|SC,Richland,34.0129,-81.0204,y11
+Belmont University|TN,Davidson,36.1356,-86.7948,y13
+Bennington College|VT,Bennington,42.9195,-73.2378,y8
+Bellevue College|WA,King,47.5840,-122.1501,y14
+Bellingham Technical College|WA,Whatcom,48.7662,-122.5122,y11
+Bellingham Vocational Technical Institute|WA,Whatcom,48.7662,-122.5122,y11,Bellingham Technical College
+Bellin College|WI,Brown,44.4683,-87.9217,y8
+Beloit College|WI,Rock,42.5040,-89.0293,y11
+Beacon College|FL,Lake,28.8113,-81.8742,y8
+Bexley Hall Seminary|IL,Cook,41.7857,-87.5912,y8,Bexley Hall Seabury Western Theological Seminary Federation Inc.
+Bexley Hall|IL,Cook,41.7857,-87.5912,y8,Bexley Hall Seabury Western Theological Seminary Federation Inc.
+Bexley Hall Episcopal Seminary|IL,Cook,41.7857,-87.5912,y8,Bexley Hall Seabury Western Theological Seminary Federation Inc.
+Bexley Institute|IL,Cook,41.7857,-87.5912,y8,Bexley Hall Seabury Western Theological Seminary Federation Inc.
+Beis Medrash Heichal Dovid|NY,Queens,40.5968,-73.7516,y8
+Be'er Yaakov Talmudic Seminary|NY,Rockland,41.1382,-74.0296,y8
+Bet Medrash Gadol Ateret Torah|NY,Kings,40.6078,-73.9699,y8
+Bethlehem College & Seminary|MN,Hennepin,44.9689,-93.2554,y8
+Beth Medrash Meor Yitzchok|NY,Rockland,41.1009,-74.0608,y8
+Bethany Global University|MN,Hennepin,44.7955,-93.3718,y8
+Bethany College of Missions|MN,Hennepin,44.7955,-93.3718,y8,Bethany Global University
+Beth Medrash of Asbury Park|NJ,Ocean,40.0437,-74.2108,y8
+Bellemont Mill Village|NC,Alamance,36.0264,-79.4421,z9
+Bethabara|NC,Forsyth,36.1546,-80.2982,z9
+Belmont Abbey|NC,Gaston,35.2615,-81.0430,z9
+Bessemer City Downtown|NC,Gaston,35.2844,-81.2840,z9
+Berry O'Kelly|NC,Wake,35.7924,-78.6953,z9
+Beverley Square West|NY,Kings,40.6427,-73.9657,z9
+Ben Gefvert Ranch|CA,Fresno,36.7381,-119.8783,z9
+Berkeley High School Campus|CA,Alameda,37.8677,-122.2710,z9
+Beverly Fairfax|CA,Los Angeles,34.0789,-118.3569,z9
+Beaux Arts Park|NY,Suffolk,40.9006,-73.4082,z9
+Bedford Village|NY,Westchester,41.2040,-73.6389,z9
+Bellport Village|NY,Suffolk,40.7576,-72.9377,z9
+Berkeley Park Subdivision|NY,Onondaga,43.0320,-76.1268,z9
+Berkshire Village|NY,Tioga,42.3062,-76.1869,z9
+Bear's Den|VA,Clarke,39.1081,-77.8519,z9
+Belfield-Emporia|VA,Emporia (city),36.6925,-77.5389,z9
+Ben Venue|VA,Rappahannock,38.7360,-78.0721,z9
+Berkley North|VA,Norfolk (city),36.8353,-76.2807,z9
+Berkleytown|VA,Hanover,37.7687,-77.4745,z9
+Beverley|VA,Staunton (city),38.1493,-79.0726,z9

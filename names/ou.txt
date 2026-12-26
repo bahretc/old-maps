@@ -29,9 +29,9 @@ Outlook|MT,Sheridan,48.8875,-104.7777,6;WA,Yakima,46.3312,-120.0912,6
 Outpost Estates|CA,Los Angeles,34.1108,-118.3439,0
 Outville|OH,Licking,39.9951,-82.5957,0
 Outwood|PA,Schuylkill,40.5443,-76.4761,0
-OU|AL,Madison,34.7563,-86.6527,y11,Oakwood University;MI,Oakland,42.6746,-83.2164,y14,Oakland University;OK,Cleveland,35.2094,-97.4442,y15,University of Oklahoma at Norman Campus;AL,Madison,34.7563,-86.6527,y11,Oakwood University;MI,Oakland,42.6746,-83.2164,y14,Oakland University;OK,Cleveland,35.2094,-97.4442,y15,University of Oklahoma at Norman Campus;AL,Madison,34.7563,-86.6527,y11,Oakwood University;MI,Oakland,42.6746,-83.2164,y14,Oakland University;OK,Cleveland,35.2094,-97.4442,y15,University of Oklahoma at Norman Campus;AL,Madison,34.7563,-86.6527,y11,Oakwood University;MI,Oakland,42.6746,-83.2164,y14,Oakland University;OK,Cleveland,35.2094,-97.4442,y15,University of Oklahoma at Norman Campus
-Ouachita Baptist University|AR,Clark,34.1261,-93.0525,y11;AR,Clark,34.1261,-93.0525,y11;AR,Clark,34.1261,-93.0525,y11;AR,Clark,34.1261,-93.0525,y11
-OUKS - Ottawa|KS,Franklin,38.6032,-95.2642,y8,Ottawa University-Ottawa;KS,Franklin,38.6032,-95.2642,y8,Ottawa University-Ottawa;KS,Franklin,38.6032,-95.2642,y8,Ottawa University-Ottawa;KS,Franklin,38.6032,-95.2642,y8,Ottawa University-Ottawa
-Our Lady of the Lake University|TX,Bexar,29.4262,-98.5436,y11;TX,Bexar,29.4262,-98.5436,y11;TX,Bexar,29.4262,-98.5436,y11;TX,Bexar,29.4262,-98.5436,y11
-OU Online|KS,Johnson,38.9321,-94.6355,y8,Ottawa University-Online;KS,Johnson,38.9321,-94.6355,y8,Ottawa University-Online;KS,Johnson,38.9321,-94.6355,y8,Ottawa University-Online;KS,Johnson,38.9321,-94.6355,y8,Ottawa University-Online
-OUAZ-Surprise|AZ,Maricopa,33.6289,-112.3682,y8,Ottawa University-Surprise;AZ,Maricopa,33.6289,-112.3682,y8,Ottawa University-Surprise;AZ,Maricopa,33.6289,-112.3682,y8,Ottawa University-Surprise;AZ,Maricopa,33.6289,-112.3682,y8,Ottawa University-Surprise
+OU|AL,Madison,34.7563,-86.6527,y11,Oakwood University;MI,Oakland,42.6746,-83.2164,y14,Oakland University;OK,Cleveland,35.2094,-97.4442,y15,University of Oklahoma at Norman Campus
+Ouachita Baptist University|AR,Clark,34.1261,-93.0525,y11
+OUKS - Ottawa|KS,Franklin,38.6032,-95.2642,y8,Ottawa University-Ottawa
+Our Lady of the Lake University|TX,Bexar,29.4262,-98.5436,y11
+OU Online|KS,Johnson,38.9321,-94.6355,y8,Ottawa University-Online
+OUAZ-Surprise|AZ,Maricopa,33.6289,-112.3682,y8,Ottawa University-Surprise

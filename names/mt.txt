@@ -1,11 +1,11 @@
-Mount|NJ,Burlington,39.6854,-74.6057,0;OH,Hamilton,39.0959,-84.6395,y11,Mount St. Joseph University;OH,Hamilton,39.0959,-84.6395,y11,Mount St. Joseph University;OH,Hamilton,39.0959,-84.6395,y11,Mount St. Joseph University;OH,Hamilton,39.0959,-84.6395,y11,Mount St. Joseph University
+Mount|NJ,Burlington,39.6854,-74.6057,0;OH,Hamilton,39.0959,-84.6395,y11,Mount St. Joseph University
 Mount Adams|AR,Arkansas,34.4884,-91.2565,0;OH,Hamilton,39.1092,-84.4961,0
 Mount Aerial|KY,Allen,36.7534,-86.3928,0
 Mount Aetna|MD,Washington,39.6023,-77.6242,10;PA,Berks,40.4193,-76.2952,8
 Mount Air|MD,Charles,38.4357,-77.0064,0;OH,Franklin,40.1326,-83.0363,0;PA,Lawrence,40.9017,-80.4415,0
 Mount Air Estates|UT,Davis,41.0877,-111.9519,0
 Mount Aire|UT,Salt Lake,40.7261,-111.7172,0
-Mount Airy|GA,Habersham,34.5187,-83.5007,11;LA,St. John the Baptist,30.0513,-90.6379,0;MD,Carroll,39.3762,-77.1547,13;MO,Randolph,39.3770,-92.6349,0;NC,Surry,36.4993,-80.6073,13;NJ,Hunterdon,40.3987,-74.9071,0;NV,Lander,39.5035,-117.3795,0;NY,Westchester,41.2179,-73.8790,0;OH,Hamilton,39.1914,-84.5702,0;PA,Berks,40.2603,-75.7876,0;PA,Clarion,41.0942,-79.5220,0;PA,Lancaster,40.0662,-76.0174,0;PA,Lancaster,40.2390,-76.2283,0;PA,Philadelphia,40.0640,-75.1866,0;PA,York,40.0990,-76.9066,0;TN,Pickett,36.5467,-85.0838,0;TN,Sequatchie,35.4403,-85.3483,0;VA,Bedford,37.1051,-79.4122,0;VA,Charles City,37.3513,-76.9180,0;VA,Pittsylvania,36.9429,-79.1922,0;VA,Shenandoah,38.7198,-78.6289,0;NC,Surry,36.4993,-80.6070,z9;NC,Surry,36.4993,-80.6070,z9;NC,Surry,36.4993,-80.6070,z9;NC,Surry,36.4993,-80.6070,z9
+Mount Airy|GA,Habersham,34.5187,-83.5007,11;LA,St. John the Baptist,30.0513,-90.6379,0;MD,Carroll,39.3762,-77.1547,13;MO,Randolph,39.3770,-92.6349,0;NC,Surry,36.4993,-80.6073,13;NJ,Hunterdon,40.3987,-74.9071,0;NV,Lander,39.5035,-117.3795,0;NY,Westchester,41.2179,-73.8790,0;OH,Hamilton,39.1914,-84.5702,0;PA,Berks,40.2603,-75.7876,0;PA,Clarion,41.0942,-79.5220,0;PA,Lancaster,40.0662,-76.0174,0;PA,Lancaster,40.2390,-76.2283,0;PA,Philadelphia,40.0640,-75.1866,0;PA,York,40.0990,-76.9066,0;TN,Pickett,36.5467,-85.0838,0;TN,Sequatchie,35.4403,-85.3483,0;VA,Bedford,37.1051,-79.4122,0;VA,Charles City,37.3513,-76.9180,0;VA,Pittsylvania,36.9429,-79.1922,0;VA,Shenandoah,38.7198,-78.6289,0;NC,Surry,36.4993,-80.6070,z9
 Mount Airy Center|OH,Hamilton,39.1667,-84.5813,0
 Mount Airy Estates|MD,Carroll,39.4187,-77.1441,0;MD,Frederick,39.3973,-77.2330,0
 Mount Airy Overview Estates|MD,Frederick,39.3959,-77.1880,0
@@ -77,7 +77,7 @@ Mount Dallas|PA,Bedford,40.0120,-78.3950,0
 Mount DeSales|MD,Baltimore,39.2829,-76.7252,0
 Mount Dell|UT,Davis,41.0594,-111.9477,0
 Mount Denson|TN,Robertson,36.5431,-86.8889,0
-Mount Dora|FL,Lake,28.8025,-81.6445,14;NM,Union,36.5195,-103.4891,0;FL,Lake,28.8034,-81.6427,z9;FL,Lake,28.8034,-81.6427,z9;FL,Lake,28.8034,-81.6427,z9
+Mount Dora|FL,Lake,28.8025,-81.6445,14;NM,Union,36.5195,-103.4891,0;FL,Lake,28.8034,-81.6427,z9
 Mount Eagle|PA,Centre,40.9820,-77.7056,7
 Mount Eaton|OH,Wayne,40.6945,-81.7032,7
 Mount Echo|WV,Ohio,40.1023,-80.5295,0
@@ -85,7 +85,7 @@ Mount Eden|CA,Alameda,37.6360,-122.1000,0;KY,Spencer,38.0562,-85.1511,0
 Mount Elba|AR,Cleveland,33.8509,-92.1585,0
 Mount Elliott Springs|VA,Augusta,38.1268,-79.2834,0
 Mount Emmons|UT,Duchesne,40.3477,-110.2752,0
-Mount Energy|NC,Granville,36.1254,-78.6414,0;NC,Granville,36.1254,-78.6421,z9;NC,Granville,36.1254,-78.6421,z9;NC,Granville,36.1254,-78.6421,z9;NC,Granville,36.1254,-78.6421,z9
+Mount Energy|NC,Granville,36.1254,-78.6414,0;NC,Granville,36.1254,-78.6421,z9
 Mount Enon|FL,Hillsborough,28.0372,-82.0723,0
 Mount Enterprise|TX,Rusk,31.9179,-94.6810,9
 Mount Ephraim|MD,Montgomery,39.2459,-77.3986,0;NJ,Camden,39.8784,-75.0927,12;OH,Noble,39.8473,-81.4179,0
@@ -154,7 +154,7 @@ Mount Ida|AR,Montgomery,34.5568,-93.6341,10;MA,Suffolk,42.3043,-71.0628,0;VA,Ale
 Mount Idaho|ID,Idaho,45.9038,-116.0821,0
 Mount Independence|PA,Fayette,39.9312,-79.6445,0
 Mount Ivy|NY,Rockland,41.1868,-74.0349,10
-Mount Jackson|CA,Sonoma,38.5132,-122.9050,0;IN,Marion,39.7653,-86.2067,0;PA,Lawrence,40.9623,-80.4353,10;VA,Shenandoah,38.7459,-78.6422,11;VA,Shenandoah,38.7456,-78.6429,z9;VA,Shenandoah,38.7456,-78.6429,z9;VA,Shenandoah,38.7456,-78.6429,z9
+Mount Jackson|CA,Sonoma,38.5132,-122.9050,0;IN,Marion,39.7653,-86.2067,0;PA,Lawrence,40.9623,-80.4353,10;VA,Shenandoah,38.7459,-78.6422,11;VA,Shenandoah,38.7456,-78.6429,z9
 Mount Jefferson|AL,Lee,32.7096,-85.3724,0;OH,Shelby,40.2425,-84.3333,0
 Mount Jewett|PA,McKean,41.7256,-78.6384,10
 Mount Jordan Meadows|UT,Salt Lake,40.5847,-111.8877,0
@@ -201,7 +201,7 @@ Mount Mourne|NC,Iredell,35.5432,-80.8473,0
 Mount Nebo|AL,Dallas,32.2899,-87.0525,0;AR,Yell,35.2190,-93.2524,0;MS,Kemper,32.7029,-88.7070,0;PA,Allegheny,40.5528,-80.1051,0;PA,Lancaster,39.8837,-76.3250,0;PA,Westmoreland,40.1223,-79.6070,0;TN,Blount,35.7259,-83.8399,x;TN,Lawrence,35.0576,-87.5372,0;TN,Maury,35.6501,-87.1656,0;VA,Accomack,37.6746,-75.8030,0;VA,Chesterfield,37.5107,-77.5794,0;WV,Nicholas,38.2001,-80.8512,0;WV,Preston,39.6023,-79.7078,0
 Mount Ogden Addition|UT,Weber,41.1966,-111.9408,0
 Mount Ogden Park Estates|UT,Weber,41.2111,-111.9380,0
-Mount Olive|AL,Barbour,31.9324,-85.4222,x;AL,Blount,33.9162,-86.7158,0;AL,Butler,31.5785,-86.8480,0;AL,Calhoun,33.7126,-86.0889,0;AL,Coosa,33.0696,-86.1350,12;AL,DeKalb,34.8479,-85.6233,0;AL,Jefferson,33.6709,-86.8561,13;AL,Lauderdale,34.8326,-87.3203,0;AL,Lauderdale,34.9418,-88.0848,x;AL,Marshall,34.4570,-86.5567,0;AL,Randolph,33.1515,-85.4880,0;AL,Tuscaloosa,33.2993,-87.6508,0;AR,Ashley,33.3723,-91.6821,0;AR,Bradley,33.4290,-92.0590,0;AR,Conway,35.1967,-92.5552,0;AR,Howard,33.9496,-93.9069,x;AR,Izard,36.0006,-92.0929,8;AR,Poinsett,35.4826,-90.4129,0;AR,Washington,36.0017,-93.9513,0;FL,Marion,29.2016,-82.2848,0;GA,Thomas,30.8155,-84.0521,x;GA,Twiggs,32.5835,-83.3874,0;IL,Macoupin,39.0723,-89.7273,11;IN,Martin,38.7987,-86.6942,0;KY,Casey,37.2795,-84.7658,0;KY,Lee,37.6151,-83.7302,0;KY,Union,37.6290,-88.0901,x;LA,Bienville,32.3313,-92.8040,0;LA,Lincoln,32.5551,-92.6593,0;MO,Johnson,38.9006,-93.6949,0;MS,Amite,31.3438,-90.7101,0;MS,Covington,31.7613,-89.6551,10;MS,Franklin,31.3552,-90.9354,0;MS,Jones,31.7443,-89.0523,0;NC,Bladen,34.5882,-78.5867,0;NC,Columbus,34.4246,-78.7970,0;NC,Henderson,35.2357,-82.4748,0;NC,Hyde,35.5760,-76.4702,0;NC,Stokes,36.3279,-80.3364,0;NC,Wayne,35.1966,-78.0664,12;NJ,Morris,40.8515,-74.7329,0;OH,Clermont,38.8867,-84.0919,0;PA,Allegheny,40.4145,-79.9714,0;SC,Horry,34.1468,-79.0325,0;SC,Laurens,34.3801,-82.1534,0;TN,Grundy,35.5176,-85.6855,0;TN,Knox,35.9081,-83.9391,0;TN,Marion,35.2017,-85.5469,0;TN,Rutherford,35.8723,-86.4305,x;TN,Rutherford,35.8876,-86.4408,0;TX,Jackson,29.0669,-96.6944,0;TX,Lavaca,29.3927,-97.1000,0;VA,Northumberland,37.7937,-76.3658,0;VA,Shenandoah,38.9779,-78.4572,8;WV,Fayette,38.2379,-81.2334,0;WV,Mason,38.5245,-82.0685,0;WV,Mercer,37.4121,-81.1945,0;WV,Roane,38.8218,-81.4273,0;NC,Wayne,35.1955,-78.0671,z9;NC,Wayne,35.1955,-78.0671,z9;NC,Wayne,35.1955,-78.0671,z9;NC,Wayne,35.1955,-78.0671,z9
+Mount Olive|AL,Barbour,31.9324,-85.4222,x;AL,Blount,33.9162,-86.7158,0;AL,Butler,31.5785,-86.8480,0;AL,Calhoun,33.7126,-86.0889,0;AL,Coosa,33.0696,-86.1350,12;AL,DeKalb,34.8479,-85.6233,0;AL,Jefferson,33.6709,-86.8561,13;AL,Lauderdale,34.8326,-87.3203,0;AL,Lauderdale,34.9418,-88.0848,x;AL,Marshall,34.4570,-86.5567,0;AL,Randolph,33.1515,-85.4880,0;AL,Tuscaloosa,33.2993,-87.6508,0;AR,Ashley,33.3723,-91.6821,0;AR,Bradley,33.4290,-92.0590,0;AR,Conway,35.1967,-92.5552,0;AR,Howard,33.9496,-93.9069,x;AR,Izard,36.0006,-92.0929,8;AR,Poinsett,35.4826,-90.4129,0;AR,Washington,36.0017,-93.9513,0;FL,Marion,29.2016,-82.2848,0;GA,Thomas,30.8155,-84.0521,x;GA,Twiggs,32.5835,-83.3874,0;IL,Macoupin,39.0723,-89.7273,11;IN,Martin,38.7987,-86.6942,0;KY,Casey,37.2795,-84.7658,0;KY,Lee,37.6151,-83.7302,0;KY,Union,37.6290,-88.0901,x;LA,Bienville,32.3313,-92.8040,0;LA,Lincoln,32.5551,-92.6593,0;MO,Johnson,38.9006,-93.6949,0;MS,Amite,31.3438,-90.7101,0;MS,Covington,31.7613,-89.6551,10;MS,Franklin,31.3552,-90.9354,0;MS,Jones,31.7443,-89.0523,0;NC,Bladen,34.5882,-78.5867,0;NC,Columbus,34.4246,-78.7970,0;NC,Henderson,35.2357,-82.4748,0;NC,Hyde,35.5760,-76.4702,0;NC,Stokes,36.3279,-80.3364,0;NC,Wayne,35.1966,-78.0664,12;NJ,Morris,40.8515,-74.7329,0;OH,Clermont,38.8867,-84.0919,0;PA,Allegheny,40.4145,-79.9714,0;SC,Horry,34.1468,-79.0325,0;SC,Laurens,34.3801,-82.1534,0;TN,Grundy,35.5176,-85.6855,0;TN,Knox,35.9081,-83.9391,0;TN,Marion,35.2017,-85.5469,0;TN,Rutherford,35.8723,-86.4305,x;TN,Rutherford,35.8876,-86.4408,0;TX,Jackson,29.0669,-96.6944,0;TX,Lavaca,29.3927,-97.1000,0;VA,Northumberland,37.7937,-76.3658,0;VA,Shenandoah,38.9779,-78.4572,8;WV,Fayette,38.2379,-81.2334,0;WV,Mason,38.5245,-82.0685,0;WV,Mercer,37.4121,-81.1945,0;WV,Roane,38.8218,-81.4273,0;NC,Wayne,35.1955,-78.0671,z9
 Mount Olive Circle|AL,Talladega,33.4271,-86.0675,0
 Mount Olive Manor|MD,Wicomico,38.3087,-75.5033,0
 Mount Olive Terrace|VA,Goochland,37.6649,-77.7111,0
@@ -226,7 +226,7 @@ Mount Perry|OH,Perry,39.8787,-82.2199,0
 Mount Pilgrim|AR,Pulaski,34.8945,-92.4415,0;NC,Martin,36.0099,-77.3361,0
 Mount Pisgah|GA,Catoosa,34.8459,-85.1791,0;IN,LaGrange,41.6031,-85.2436,0;KY,Warren,37.1609,-86.5880,x;KY,Wayne,36.6590,-84.8147,0;MD,Charles,38.5337,-77.1128,0;ME,Lincoln,43.8531,-69.6217,0;NC,Rutherford,35.4685,-81.8859,x;NJ,Sussex,41.1509,-74.7652,0;OH,Clermont,38.9837,-84.2319,0;SC,Berkeley,33.1413,-80.3070,0;SC,Kershaw,34.5582,-80.4451,0;TN,White,35.8495,-85.5936,0;VA,Augusta,38.2535,-79.0028,0;WV,Grant,39.2898,-79.1714,0
 Mount Pisgah Estates|GA,Cobb,33.8012,-84.5885,0
-Mount Pleasant|AL,Cleburne,33.7409,-85.5086,0;AL,Colbert,34.7709,-87.6070,x;AL,Monroe,31.3335,-87.6958,0;AL,Randolph,33.3126,-85.3930,0;AR,Ashley,33.2485,-91.6151,0;AR,Boone,36.1820,-93.0343,x;AR,Fulton,36.2926,-91.8857,0;AR,Izard,35.9617,-91.7557,9;AR,Miller,33.3771,-93.9813,0;AR,Nevada,33.4587,-93.4938,0;CA,Sierra,39.6124,-120.9786,0;DC,District of Columbia,38.9307,-77.0408,0;DE,New Castle,39.5109,-75.7113,0;FL,Gadsden,30.6574,-84.6910,0;FL,Wakulla,30.1394,-84.3882,0;GA,Baldwin,32.9832,-83.2471,0;GA,Banks,34.3679,-83.4421,0;GA,Chatham,31.9474,-81.1462,0;GA,Decatur,30.9752,-84.5032,0;GA,Decatur,31.0241,-84.4602,0;GA,Evans,32.1841,-81.8573,0;GA,Wayne,31.4341,-81.6793,0;IA,Henry,40.9636,-91.5579,13;IL,Cook,41.8339,-87.6689,0;IL,Union,37.4520,-89.0737,0;IN,Cass,40.8492,-86.3247,0;IN,Delaware,40.0889,-85.3058,0;IN,Johnson,39.4603,-86.1194,0;IN,Martin,38.6520,-86.8922,0;IN,Perry,38.1217,-86.5178,0;KY,Adair,37.1506,-85.2877,x;KY,Ohio,37.4112,-86.7511,0;KY,Robertson,38.4920,-84.0179,x;KY,Trimble,38.6131,-85.3838,0;LA,Caldwell,32.1357,-92.1807,0;LA,East Baton Rouge,30.6457,-91.2865,0;LA,Ouachita,32.4410,-92.3001,0;MA,Bristol,41.6626,-70.9523,0;MD,Carroll,39.6459,-77.0058,0;MD,Cecil,39.7043,-76.1733,x;MD,Frederick,39.4537,-77.3258,0;MD,St. Mary's,38.3010,-76.7400,0;MD,Talbot,38.7862,-76.0677,0;MD,Talbot,38.7876,-76.2536,0;MD,Washington,39.5354,-77.6480,0;MD,Wicomico,38.3529,-75.3346,0;MI,Allegan,42.4573,-86.2473,0;MI,Isabella,43.5978,-84.7675,14;MO,Gentry,40.2272,-94.5011,0;MO,Miller,38.3681,-92.5235,0;MO,St. Louis (city),38.5727,-90.2356,0;MS,Covington,31.6966,-89.6973,0;MS,Marshall,34.9559,-89.5159,11;MS,Smith,32.0232,-89.4126,0;MS,Wilkinson,31.0788,-91.1501,0;NC,Avery,36.0521,-81.9554,0;NC,Cabarrus,35.3993,-80.4359,11;NC,Hyde,35.4152,-76.0830,0;NC,Moore,35.2054,-79.1709,0;NC,Nash,35.8224,-78.1125,0;NC,Wake,35.5618,-78.6786,0;NC,Wilkes,36.1490,-81.3206,0;NC,Yadkin,36.2246,-80.6278,0;NJ,Atlantic,39.4015,-74.5129,0;NJ,Bergen,41.0279,-74.0851,0;NJ,Cape May,39.2209,-74.7791,0;NJ,Hunterdon,40.5801,-75.0499,0;NJ,Monmouth,40.3743,-74.2171,0;NJ,Warren,40.9668,-75.0760,0;NY,Oswego,43.3870,-76.3780,0;NY,Saratoga,43.1540,-73.9687,0;NY,Schenectady,42.7976,-73.9476,0;NY,Ulster,42.0484,-74.2890,0;NY,Westchester,41.0962,-73.7935,0;OH,Clinton,39.5342,-83.8483,0;OH,Cuyahoga,41.4659,-81.5846,0;OH,Darke,40.0945,-84.7072,x;OH,Jefferson,40.1753,-80.7979,9;OH,Sandusky,41.2787,-82.8594,0;OH,Stark,40.9078,-81.4054,0;OH,Vinton,39.3928,-82.4568,0;OR,Clackamas,45.3390,-122.6065,0;PA,Adams,39.7337,-77.0755,0;PA,Adams,39.7795,-77.0064,0;PA,Berks,40.4048,-76.0649,0;PA,Bucks,40.3304,-75.2377,0;PA,Clearfield,41.2367,-78.5722,0;PA,Juniata,40.5554,-77.3808,0;PA,Lancaster,39.9315,-76.1030,0;PA,Lebanon,40.2826,-76.5294,0;PA,Mifflin,40.7265,-77.6089,0;PA,Montgomery,40.1568,-75.2346,0;PA,Northampton,40.8065,-75.1552,0;PA,Northumberland,40.8929,-76.7430,0;PA,Perry,40.3190,-77.5450,0;PA,Philadelphia,40.0601,-75.1830,0;PA,Schuylkill,40.7106,-76.3366,0;PA,Tioga,41.5581,-77.2850,0;PA,Venango,41.3212,-79.9789,0;PA,Washington,40.1445,-80.1567,0;PA,Westmoreland,40.1490,-79.5411,12;PA,York,40.1370,-76.9630,0;SC,Charleston,32.7941,-79.8626,17;TN,Greene,36.1695,-82.9068,0;TN,Henry,36.4864,-88.2486,0;TN,Maury,35.5342,-87.2070,12;TX,Taylor,32.3971,-99.9718,0;TX,Titus,33.1568,-94.9683,14;UT,Sanpete,39.5469,-111.4555,12;VA,Chesapeake (city),36.7101,-76.1358,0;VA,Clarke,39.1732,-78.0206,0;VA,Essex,38.1024,-77.0519,0;VA,Fairfax,38.8329,-77.1625,0;VA,Frederick,39.1720,-78.2950,0;VA,Roanoke,37.2329,-79.9136,0;VA,Spotsylvania,38.1151,-77.6442,0;VA,Surry,37.2046,-76.8250,0;VT,Rutland,43.8084,-73.0890,0;WA,Clallam,48.1068,-123.3732,0;WA,Clark,45.5598,-122.2576,0;WI,Racine,42.6974,-87.8558,15;WV,Jefferson,39.2587,-77.9483,0;WV,Jefferson,39.4120,-77.8464,0;NC,Cabarrus,35.4007,-80.4354,z9;NC,Cabarrus,35.4007,-80.4354,z9;DC,District of Columbia,38.9314,-77.0390,z9;NC,Cabarrus,35.4007,-80.4354,z9;DC,District of Columbia,38.9314,-77.0390,z9;NC,Cabarrus,35.4007,-80.4354,z9;DC,District of Columbia,38.9314,-77.0390,z9
+Mount Pleasant|AL,Cleburne,33.7409,-85.5086,0;AL,Colbert,34.7709,-87.6070,x;AL,Monroe,31.3335,-87.6958,0;AL,Randolph,33.3126,-85.3930,0;AR,Ashley,33.2485,-91.6151,0;AR,Boone,36.1820,-93.0343,x;AR,Fulton,36.2926,-91.8857,0;AR,Izard,35.9617,-91.7557,9;AR,Miller,33.3771,-93.9813,0;AR,Nevada,33.4587,-93.4938,0;CA,Sierra,39.6124,-120.9786,0;DC,District of Columbia,38.9307,-77.0408,0;DE,New Castle,39.5109,-75.7113,0;FL,Gadsden,30.6574,-84.6910,0;FL,Wakulla,30.1394,-84.3882,0;GA,Baldwin,32.9832,-83.2471,0;GA,Banks,34.3679,-83.4421,0;GA,Chatham,31.9474,-81.1462,0;GA,Decatur,30.9752,-84.5032,0;GA,Decatur,31.0241,-84.4602,0;GA,Evans,32.1841,-81.8573,0;GA,Wayne,31.4341,-81.6793,0;IA,Henry,40.9636,-91.5579,13;IL,Cook,41.8339,-87.6689,0;IL,Union,37.4520,-89.0737,0;IN,Cass,40.8492,-86.3247,0;IN,Delaware,40.0889,-85.3058,0;IN,Johnson,39.4603,-86.1194,0;IN,Martin,38.6520,-86.8922,0;IN,Perry,38.1217,-86.5178,0;KY,Adair,37.1506,-85.2877,x;KY,Ohio,37.4112,-86.7511,0;KY,Robertson,38.4920,-84.0179,x;KY,Trimble,38.6131,-85.3838,0;LA,Caldwell,32.1357,-92.1807,0;LA,East Baton Rouge,30.6457,-91.2865,0;LA,Ouachita,32.4410,-92.3001,0;MA,Bristol,41.6626,-70.9523,0;MD,Carroll,39.6459,-77.0058,0;MD,Cecil,39.7043,-76.1733,x;MD,Frederick,39.4537,-77.3258,0;MD,St. Mary's,38.3010,-76.7400,0;MD,Talbot,38.7862,-76.0677,0;MD,Talbot,38.7876,-76.2536,0;MD,Washington,39.5354,-77.6480,0;MD,Wicomico,38.3529,-75.3346,0;MI,Allegan,42.4573,-86.2473,0;MI,Isabella,43.5978,-84.7675,14;MO,Gentry,40.2272,-94.5011,0;MO,Miller,38.3681,-92.5235,0;MO,St. Louis (city),38.5727,-90.2356,0;MS,Covington,31.6966,-89.6973,0;MS,Marshall,34.9559,-89.5159,11;MS,Smith,32.0232,-89.4126,0;MS,Wilkinson,31.0788,-91.1501,0;NC,Avery,36.0521,-81.9554,0;NC,Cabarrus,35.3993,-80.4359,11;NC,Hyde,35.4152,-76.0830,0;NC,Moore,35.2054,-79.1709,0;NC,Nash,35.8224,-78.1125,0;NC,Wake,35.5618,-78.6786,0;NC,Wilkes,36.1490,-81.3206,0;NC,Yadkin,36.2246,-80.6278,0;NJ,Atlantic,39.4015,-74.5129,0;NJ,Bergen,41.0279,-74.0851,0;NJ,Cape May,39.2209,-74.7791,0;NJ,Hunterdon,40.5801,-75.0499,0;NJ,Monmouth,40.3743,-74.2171,0;NJ,Warren,40.9668,-75.0760,0;NY,Oswego,43.3870,-76.3780,0;NY,Saratoga,43.1540,-73.9687,0;NY,Schenectady,42.7976,-73.9476,0;NY,Ulster,42.0484,-74.2890,0;NY,Westchester,41.0962,-73.7935,0;OH,Clinton,39.5342,-83.8483,0;OH,Cuyahoga,41.4659,-81.5846,0;OH,Darke,40.0945,-84.7072,x;OH,Jefferson,40.1753,-80.7979,9;OH,Sandusky,41.2787,-82.8594,0;OH,Stark,40.9078,-81.4054,0;OH,Vinton,39.3928,-82.4568,0;OR,Clackamas,45.3390,-122.6065,0;PA,Adams,39.7337,-77.0755,0;PA,Adams,39.7795,-77.0064,0;PA,Berks,40.4048,-76.0649,0;PA,Bucks,40.3304,-75.2377,0;PA,Clearfield,41.2367,-78.5722,0;PA,Juniata,40.5554,-77.3808,0;PA,Lancaster,39.9315,-76.1030,0;PA,Lebanon,40.2826,-76.5294,0;PA,Mifflin,40.7265,-77.6089,0;PA,Montgomery,40.1568,-75.2346,0;PA,Northampton,40.8065,-75.1552,0;PA,Northumberland,40.8929,-76.7430,0;PA,Perry,40.3190,-77.5450,0;PA,Philadelphia,40.0601,-75.1830,0;PA,Schuylkill,40.7106,-76.3366,0;PA,Tioga,41.5581,-77.2850,0;PA,Venango,41.3212,-79.9789,0;PA,Washington,40.1445,-80.1567,0;PA,Westmoreland,40.1490,-79.5411,12;PA,York,40.1370,-76.9630,0;SC,Charleston,32.7941,-79.8626,17;TN,Greene,36.1695,-82.9068,0;TN,Henry,36.4864,-88.2486,0;TN,Maury,35.5342,-87.2070,12;TX,Taylor,32.3971,-99.9718,0;TX,Titus,33.1568,-94.9683,14;UT,Sanpete,39.5469,-111.4555,12;VA,Chesapeake (city),36.7101,-76.1358,0;VA,Clarke,39.1732,-78.0206,0;VA,Essex,38.1024,-77.0519,0;VA,Fairfax,38.8329,-77.1625,0;VA,Frederick,39.1720,-78.2950,0;VA,Roanoke,37.2329,-79.9136,0;VA,Spotsylvania,38.1151,-77.6442,0;VA,Surry,37.2046,-76.8250,0;VT,Rutland,43.8084,-73.0890,0;WA,Clallam,48.1068,-123.3732,0;WA,Clark,45.5598,-122.2576,0;WI,Racine,42.6974,-87.8558,15;WV,Jefferson,39.2587,-77.9483,0;WV,Jefferson,39.4120,-77.8464,0;NC,Cabarrus,35.4007,-80.4354,z9;DC,District of Columbia,38.9314,-77.0390,z9
 Mount Pleasant Acres|MD,Cecil,39.6598,-76.0833,0
 Mount Pleasant Beach|MD,Anne Arundel,39.1498,-76.5319,0
 Mount Pleasant East|MD,Frederick,39.4509,-77.3150,0
@@ -310,8 +310,8 @@ Mount Vernon Lake|GA,DeKalb,33.9537,-84.3235,0
 Mount Vernon Manor|VA,Fairfax,38.7190,-77.1100,0
 Mount Vernon Meadows|WV,Putnam,38.4487,-81.9554,0
 Mount Vernon Park|MA,Essex,42.6876,-71.1662,0;NC,Lenoir,35.2682,-77.6377,0
-Mount Vernon Springs|GA,DeKalb,33.9468,-84.3208,0;NC,Chatham,35.6679,-79.4253,0;NC,Chatham,35.6598,-79.4458,z9;NC,Chatham,35.6598,-79.4458,z9;NC,Chatham,35.6598,-79.4458,z9;NC,Chatham,35.6598,-79.4458,z9
-Mount Vernon Square|DC,District of Columbia,38.9048,-77.0228,0;DC,District of Columbia,38.9062,-77.0168,z9;DC,District of Columbia,38.9062,-77.0168,z9;DC,District of Columbia,38.9062,-77.0168,z9
+Mount Vernon Springs|GA,DeKalb,33.9468,-84.3208,0;NC,Chatham,35.6679,-79.4253,0;NC,Chatham,35.6598,-79.4458,z9
+Mount Vernon Square|DC,District of Columbia,38.9048,-77.0228,0;DC,District of Columbia,38.9062,-77.0168,z9
 Mount Vernon Woods|VA,Fairfax,38.7404,-77.1047,0
 Mount Victor|KY,Warren,36.9792,-86.3950,0
 Mount Victoria|MD,Charles,38.3535,-76.8958,0
@@ -383,7 +383,7 @@ Mountain Island|NC,Gaston,35.3335,-80.9995,0
 Mountain Lake|MN,Cottonwood,43.9388,-94.9297,11;NJ,Warren,40.8598,-74.9876,10;PA,Bradford,41.7623,-76.5833,0;VA,Clarke,39.0612,-77.9417,0;VA,Giles,37.3554,-80.5378,0
 Mountain Lake Camp|NC,Henderson,35.2951,-82.4735,0
 Mountain Lake Colony|SC,Greenville,35.0726,-82.6229,0
-Mountain Lake Estates|AL,Cherokee,34.1834,-85.7805,0;FL,Polk,27.9329,-81.5893,z9;FL,Polk,27.9329,-81.5893,z9;FL,Polk,27.9329,-81.5893,z9
+Mountain Lake Estates|AL,Cherokee,34.1834,-85.7805,0;FL,Polk,27.9329,-81.5893,z9
 Mountain Lake Park|MD,Garrett,39.3984,-79.3817,11
 Mountain Lake Station|FL,Polk,27.9497,-81.5951,0
 Mountain Lake View|MD,Carroll,39.5912,-76.9614,0
@@ -454,44 +454,44 @@ Mountain Vistas|MD,Washington,39.6459,-78.0317,0
 Mountain Wood|MD,Anne Arundel,39.1098,-76.4802,0
 Mountain Woods|GA,DeKalb,33.8459,-84.1908,0
 Mountain Woods Park|AL,Jefferson,33.4329,-86.8003,0
-Mt San Antonio College|CA,Los Angeles,34.0478,-117.8466,y15;CA,Los Angeles,34.0478,-117.8466,y15;CA,Los Angeles,34.0478,-117.8466,y15;CA,Los Angeles,34.0478,-117.8466,y15
-Mt. SAC|CA,Los Angeles,34.0478,-117.8466,y15,Mt San Antonio College;CA,Los Angeles,34.0478,-117.8466,y15,Mt San Antonio College;CA,Los Angeles,34.0478,-117.8466,y15,Mt San Antonio College;CA,Los Angeles,34.0478,-117.8466,y15,Mt San Antonio College
-Mount Saint Mary's University|CA,Los Angeles,34.0853,-118.4829,y11;CA,Los Angeles,34.0853,-118.4829,y11;CA,Los Angeles,34.0853,-118.4829,y11;CA,Los Angeles,34.0853,-118.4829,y11
-Mt San Jacinto Community College District|CA,Riverside,33.8067,-116.9712,y14;CA,Riverside,33.8067,-116.9712,y14;CA,Riverside,33.8067,-116.9712,y14;CA,Riverside,33.8067,-116.9712,y14
-Mt. San Jacinto CCD|CA,Riverside,33.8067,-116.9712,y14,Mt San Jacinto Community College District;CA,Riverside,33.8067,-116.9712,y14,Mt San Jacinto Community College District;CA,Riverside,33.8067,-116.9712,y14,Mt San Jacinto Community College District;CA,Riverside,33.8067,-116.9712,y14,Mt San Jacinto Community College District
-Mount Mercy University|IA,Linn,42.0019,-91.6510,y11;IA,Linn,42.0019,-91.6510,y11;IA,Linn,42.0019,-91.6510,y11;IA,Linn,42.0019,-91.6510,y11
-Mount Mercy College|IA,Linn,42.0019,-91.6510,y11,Mount Mercy University;IA,Linn,42.0019,-91.6510,y11,Mount Mercy University;IA,Linn,42.0019,-91.6510,y11,Mount Mercy University;IA,Linn,42.0019,-91.6510,y11,Mount Mercy University
-Mount St. Mary's University|MD,Frederick,39.6817,-77.3519,y11;MD,Frederick,39.6817,-77.3519,y11;MD,Frederick,39.6817,-77.3519,y11;MD,Frederick,39.6817,-77.3519,y11
-Mount St. Mary's|MD,Frederick,39.6817,-77.3519,y11,Mount St. Mary's University;MD,Frederick,39.6817,-77.3519,y11,Mount St. Mary's University;MD,Frederick,39.6817,-77.3519,y11,Mount St. Mary's University;MD,Frederick,39.6817,-77.3519,y11,Mount St. Mary's University
-Mount Holyoke College|MA,Hampshire,42.2549,-72.5739,y11;MA,Hampshire,42.2549,-72.5739,y11;MA,Hampshire,42.2549,-72.5739,y11;MA,Hampshire,42.2549,-72.5739,y11
-Mount Wachusett Community College|MA,Worcester,42.5931,-71.9841,y11;MA,Worcester,42.5931,-71.9841,y11;MA,Worcester,42.5931,-71.9841,y11;MA,Worcester,42.5931,-71.9841,y11
-MTU|MI,Houghton,47.1187,-88.5481,y13,Michigan Technological University;MI,Houghton,47.1187,-88.5481,y13,Michigan Technological University;MI,Houghton,47.1187,-88.5481,y13,Michigan Technological University;MI,Houghton,47.1187,-88.5481,y13,Michigan Technological University
-Mount Sinai Phillips School of Nursing|NY,New York,40.8048,-73.9366,y8;NY,New York,40.8048,-73.9366,y8;NY,New York,40.8048,-73.9366,y8;NY,New York,40.8048,-73.9366,y8
-Mount Saint Mary College|NY,Orange,41.5139,-74.0127,y11;NY,Orange,41.5139,-74.0127,y11;NY,Orange,41.5139,-74.0127,y11;NY,Orange,41.5139,-74.0127,y11
-Mount St. Mary's Seminary & School of Theology|OH,Hamilton,39.0829,-84.3719,y8,Athenaeum of Ohio;OH,Hamilton,39.0829,-84.3719,y8,Athenaeum of Ohio;OH,Hamilton,39.0829,-84.3719,y8,Athenaeum of Ohio;OH,Hamilton,39.0829,-84.3719,y8,Athenaeum of Ohio
-MTSO|OH,Delaware,40.2536,-83.0601,y8,Methodist Theological School in Ohio;OH,Delaware,40.2536,-83.0601,y8,Methodist Theological School in Ohio;OH,Delaware,40.2536,-83.0601,y8,Methodist Theological School in Ohio;OH,Delaware,40.2536,-83.0601,y8,Methodist Theological School in Ohio
-Mount Carmel College of Nursing|OH,Franklin,39.9566,-83.0215,y8;OH,Franklin,39.9566,-83.0215,y8;OH,Franklin,39.9566,-83.0215,y8;OH,Franklin,39.9566,-83.0215,y8
-Mount Vernon Nazarene University|OH,Knox,40.3729,-82.4711,y11;OH,Knox,40.3729,-82.4711,y11;OH,Knox,40.3729,-82.4711,y11;OH,Knox,40.3729,-82.4711,y11
-Mount St. Joseph University|OH,Hamilton,39.0959,-84.6395,y11;OH,Hamilton,39.0959,-84.6395,y11;OH,Hamilton,39.0959,-84.6395,y11;OH,Hamilton,39.0959,-84.6395,y11
-Mount St. Joe|OH,Hamilton,39.0959,-84.6395,y11,Mount St. Joseph University;OH,Hamilton,39.0959,-84.6395,y11,Mount St. Joseph University;OH,Hamilton,39.0959,-84.6395,y11,Mount St. Joseph University;OH,Hamilton,39.0959,-84.6395,y11,Mount St. Joseph University
-Mount St. Joseph University on the Ohio|OH,Hamilton,39.0959,-84.6395,y11,Mount St. Joseph University;OH,Hamilton,39.0959,-84.6395,y11,Mount St. Joseph University;OH,Hamilton,39.0959,-84.6395,y11,Mount St. Joseph University;OH,Hamilton,39.0959,-84.6395,y11,Mount St. Joseph University
-Mount Angel Seminary|OR,Marion,45.0579,-122.7754,y8;OR,Marion,45.0579,-122.7754,y8;OR,Marion,45.0579,-122.7754,y8;OR,Marion,45.0579,-122.7754,y8
-Mt Hood Community College|OR,Multnomah,45.5149,-122.3970,y13;OR,Multnomah,45.5149,-122.3970,y13;OR,Multnomah,45.5149,-122.3970,y13;OR,Multnomah,45.5149,-122.3970,y13
-Mount Aloysius College|PA,Cambria,40.4597,-78.6009,y11;PA,Cambria,40.4597,-78.6009,y11;PA,Cambria,40.4597,-78.6009,y11;PA,Cambria,40.4597,-78.6009,y11
-MTC|SC,Lexington,33.9493,-81.1158,y13,Midlands Technical College;SC,Lexington,33.9493,-81.1158,y13,Midlands Technical College;SC,Lexington,33.9493,-81.1158,y13,Midlands Technical College;SC,Lexington,33.9493,-81.1158,y13,Midlands Technical College
-Mount Marty University|SD,Yankton,42.8745,-97.4099,y11;SD,Yankton,42.8745,-97.4099,y11;SD,Yankton,42.8745,-97.4099,y11;SD,Yankton,42.8745,-97.4099,y11
-MTSA|TN,Davidson,36.2534,-86.6839,y8,Middle Tennessee School of Anesthesia Inc;TN,Davidson,36.2534,-86.6839,y8,Middle Tennessee School of Anesthesia Inc;TN,Davidson,36.2534,-86.6839,y8,Middle Tennessee School of Anesthesia Inc;TN,Davidson,36.2534,-86.6839,y8,Middle Tennessee School of Anesthesia Inc
-Mountain Gateway Community College|VA,Alleghany,37.8123,-79.8525,y8;VA,Alleghany,37.8123,-79.8525,y8;VA,Alleghany,37.8123,-79.8525,y8;VA,Alleghany,37.8123,-79.8525,y8
-Mountain Empire Community College|VA,Wise,36.8544,-82.7583,y11;VA,Wise,36.8544,-82.7583,y11;VA,Wise,36.8544,-82.7583,y11;VA,Wise,36.8544,-82.7583,y11
-Mountain Empire|VA,Wise,36.8544,-82.7583,y11,Mountain Empire Community College;VA,Wise,36.8544,-82.7583,y11,Mountain Empire Community College;VA,Wise,36.8544,-82.7583,y11,Mountain Empire Community College;VA,Wise,36.8544,-82.7583,y11,Mountain Empire Community College
-Mount Mary University|WI,Milwaukee,43.0725,-88.0307,y11;WI,Milwaukee,43.0725,-88.0307,y11;WI,Milwaukee,43.0725,-88.0307,y11;WI,Milwaukee,43.0725,-88.0307,y11
-Mount Mary College MMU MMC|WI,Milwaukee,43.0725,-88.0307,y11,Mount Mary University;WI,Milwaukee,43.0725,-88.0307,y11,Mount Mary University;WI,Milwaukee,43.0725,-88.0307,y11,Mount Mary University;WI,Milwaukee,43.0725,-88.0307,y11,Mount Mary University
-Mount Pleasant Collegiate Institute|NC,Cabarrus,35.4027,-80.4364,z9;NC,Cabarrus,35.4027,-80.4364,z9;NC,Cabarrus,35.4027,-80.4364,z9;NC,Cabarrus,35.4027,-80.4364,z9
-Mount Holly Downtown|NC,Gaston,35.2966,-81.0162,z9;NC,Gaston,35.2966,-81.0162,z9;NC,Gaston,35.2966,-81.0162,z9;NC,Gaston,35.2966,-81.0162,z9
-Mount Gilead Downtown|NC,Montgomery,35.2149,-80.0020,z9;NC,Montgomery,35.2149,-80.0020,z9;NC,Montgomery,35.2149,-80.0020,z9;NC,Montgomery,35.2149,-80.0020,z9
-Mount Morris Park|NY,New York,40.8053,-73.9491,z9;NY,New York,40.8049,-73.9465,z9;NY,New York,40.8049,-73.9465,z9;NY,New York,40.8049,-73.9465,z9
-Mount San Jacinto State Park|CA,Riverside,33.8087,-116.6707,z9;CA,Riverside,33.8087,-116.6707,z9;CA,Riverside,33.8087,-116.6707,z9
-Mount Vernon Triangle|DC,District of Columbia,38.9037,-77.0180,z9;DC,District of Columbia,38.9037,-77.0180,z9;DC,District of Columbia,38.9037,-77.0180,z9
-Mount Vernon West|DC,District of Columbia,38.9086,-77.0258,z9;DC,District of Columbia,38.9086,-77.0258,z9;DC,District of Columbia,38.9086,-77.0258,z9
-Mount. Hope-Highland|NY,Monroe,43.1359,-77.6108,z9;NY,Monroe,43.1359,-77.6108,z9;NY,Monroe,43.1359,-77.6108,z9
-Mt. Sidney|VA,Augusta,38.2563,-78.9597,z9;VA,Augusta,38.2563,-78.9597,z9;VA,Augusta,38.2563,-78.9597,z9
+Mt San Antonio College|CA,Los Angeles,34.0478,-117.8466,y15
+Mt. SAC|CA,Los Angeles,34.0478,-117.8466,y15,Mt San Antonio College
+Mount Saint Mary's University|CA,Los Angeles,34.0853,-118.4829,y11
+Mt San Jacinto Community College District|CA,Riverside,33.8067,-116.9712,y14
+Mt. San Jacinto CCD|CA,Riverside,33.8067,-116.9712,y14,Mt San Jacinto Community College District
+Mount Mercy University|IA,Linn,42.0019,-91.6510,y11
+Mount Mercy College|IA,Linn,42.0019,-91.6510,y11,Mount Mercy University
+Mount St. Mary's University|MD,Frederick,39.6817,-77.3519,y11
+Mount St. Mary's|MD,Frederick,39.6817,-77.3519,y11,Mount St. Mary's University
+Mount Holyoke College|MA,Hampshire,42.2549,-72.5739,y11
+Mount Wachusett Community College|MA,Worcester,42.5931,-71.9841,y11
+MTU|MI,Houghton,47.1187,-88.5481,y13,Michigan Technological University
+Mount Sinai Phillips School of Nursing|NY,New York,40.8048,-73.9366,y8
+Mount Saint Mary College|NY,Orange,41.5139,-74.0127,y11
+Mount St. Mary's Seminary & School of Theology|OH,Hamilton,39.0829,-84.3719,y8,Athenaeum of Ohio
+MTSO|OH,Delaware,40.2536,-83.0601,y8,Methodist Theological School in Ohio
+Mount Carmel College of Nursing|OH,Franklin,39.9566,-83.0215,y8
+Mount Vernon Nazarene University|OH,Knox,40.3729,-82.4711,y11
+Mount St. Joseph University|OH,Hamilton,39.0959,-84.6395,y11
+Mount St. Joe|OH,Hamilton,39.0959,-84.6395,y11,Mount St. Joseph University
+Mount St. Joseph University on the Ohio|OH,Hamilton,39.0959,-84.6395,y11,Mount St. Joseph University
+Mount Angel Seminary|OR,Marion,45.0579,-122.7754,y8
+Mt Hood Community College|OR,Multnomah,45.5149,-122.3970,y13
+Mount Aloysius College|PA,Cambria,40.4597,-78.6009,y11
+MTC|SC,Lexington,33.9493,-81.1158,y13,Midlands Technical College
+Mount Marty University|SD,Yankton,42.8745,-97.4099,y11
+MTSA|TN,Davidson,36.2534,-86.6839,y8,Middle Tennessee School of Anesthesia Inc
+Mountain Gateway Community College|VA,Alleghany,37.8123,-79.8525,y8
+Mountain Empire Community College|VA,Wise,36.8544,-82.7583,y11
+Mountain Empire|VA,Wise,36.8544,-82.7583,y11,Mountain Empire Community College
+Mount Mary University|WI,Milwaukee,43.0725,-88.0307,y11
+Mount Mary College MMU MMC|WI,Milwaukee,43.0725,-88.0307,y11,Mount Mary University
+Mount Pleasant Collegiate Institute|NC,Cabarrus,35.4027,-80.4364,z9
+Mount Holly Downtown|NC,Gaston,35.2966,-81.0162,z9
+Mount Gilead Downtown|NC,Montgomery,35.2149,-80.0020,z9
+Mount Morris Park|NY,New York,40.8053,-73.9491,z9;NY,New York,40.8049,-73.9465,z9
+Mount San Jacinto State Park|CA,Riverside,33.8087,-116.6707,z9
+Mount Vernon Triangle|DC,District of Columbia,38.9037,-77.0180,z9
+Mount Vernon West|DC,District of Columbia,38.9086,-77.0258,z9
+Mount. Hope-Highland|NY,Monroe,43.1359,-77.6108,z9
+Mt. Sidney|VA,Augusta,38.2563,-78.9597,z9

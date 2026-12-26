@@ -68,7 +68,7 @@ Hudgens|IL,Williamson,37.6551,-88.9409,0
 Hudgins|KY,Green,37.3487,-85.6805,0;VA,Mathews,37.4710,-76.3258,0
 Hudner|CA,San Benito,36.9000,-121.4513,0
 Hudnut|IN,Parke,39.6595,-87.3770,0
-Hudson|CO,Weld,40.0736,-104.6430,11;FL,Holmes,30.8624,-85.9433,0;FL,Pasco,28.3644,-82.6934,12;IA,Black Hawk,42.4067,-92.4555,12;IL,McLean,40.6059,-88.9873,11;IN,Steuben,41.5328,-85.0811,9;KS,Stafford,38.1056,-98.6601,7;KY,Breckinridge,37.6512,-86.2766,0;LA,Winn,32.0371,-92.5851,0;MA,Middlesex,42.3918,-71.5662,12;MD,Dorchester,38.5921,-76.2544,0;ME,Penobscot,45.0012,-68.8806,0;MI,Lenawee,41.8550,-84.3538,11;MO,Bates,38.2036,-94.0902,0;NC,Caldwell,35.8485,-81.4959,12;ND,Dickey,46.0941,-98.2551,x;NH,Hillsborough,42.7648,-71.4398,11;NM,Quay,35.2642,-103.5330,0;NV,Lyon,38.8413,-119.2732,x;NY,Columbia,42.2529,-73.7910,12;OH,Summit,41.2401,-81.4407,14;OR,Columbia,46.0915,-123.0179,x;PA,Clearfield,40.8842,-78.2428,0;PA,Luzerne,41.2748,-75.8360,8;SD,Lincoln,43.1303,-96.4542,8;TN,Lawrence,35.3312,-87.4009,0;TX,Angelina,31.3227,-94.7783,12;TX,Harris,29.9024,-95.5024,0;WI,St. Croix,44.9747,-92.7569,14;WV,Preston,39.5990,-79.7012,0;WY,Fremont,42.9061,-108.5834,9;NY,Columbia,42.2552,-73.7944,z9;NY,Columbia,42.2552,-73.7944,z9;NY,Columbia,42.2552,-73.7944,z9
+Hudson|CO,Weld,40.0736,-104.6430,11;FL,Holmes,30.8624,-85.9433,0;FL,Pasco,28.3644,-82.6934,12;IA,Black Hawk,42.4067,-92.4555,12;IL,McLean,40.6059,-88.9873,11;IN,Steuben,41.5328,-85.0811,9;KS,Stafford,38.1056,-98.6601,7;KY,Breckinridge,37.6512,-86.2766,0;LA,Winn,32.0371,-92.5851,0;MA,Middlesex,42.3918,-71.5662,12;MD,Dorchester,38.5921,-76.2544,0;ME,Penobscot,45.0012,-68.8806,0;MI,Lenawee,41.8550,-84.3538,11;MO,Bates,38.2036,-94.0902,0;NC,Caldwell,35.8485,-81.4959,12;ND,Dickey,46.0941,-98.2551,x;NH,Hillsborough,42.7648,-71.4398,11;NM,Quay,35.2642,-103.5330,0;NV,Lyon,38.8413,-119.2732,x;NY,Columbia,42.2529,-73.7910,12;OH,Summit,41.2401,-81.4407,14;OR,Columbia,46.0915,-123.0179,x;PA,Clearfield,40.8842,-78.2428,0;PA,Luzerne,41.2748,-75.8360,8;SD,Lincoln,43.1303,-96.4542,8;TN,Lawrence,35.3312,-87.4009,0;TX,Angelina,31.3227,-94.7783,12;TX,Harris,29.9024,-95.5024,0;WI,St. Croix,44.9747,-92.7569,14;WV,Preston,39.5990,-79.7012,0;WY,Fremont,42.9061,-108.5834,9;NY,Columbia,42.2552,-73.7944,z9
 Hudson Acres|SC,Greenville,34.8640,-82.3396,0
 Hudson Addition|LA,Beauregard,30.8433,-93.2877,0
 Hudson Bend|TX,Travis,30.4171,-97.9292,11
@@ -79,7 +79,7 @@ Hudson County|NJ,,40.731,-74.076,c
 Hudson Creek|MD,Dorchester,38.5965,-76.2355,0
 Hudson Crossroads|DE,Sussex,38.4787,-75.1741,0;VA,Shenandoah,38.7957,-78.7250,6
 Hudson Estates|FL,Hillsborough,27.9660,-82.2705,0
-Hudson Falls|NY,Washington,43.3006,-73.5859,13;NY,Washington,43.3034,-73.5878,z9;NY,Washington,43.3034,-73.5878,z9;NY,Washington,43.3034,-73.5878,z9
+Hudson Falls|NY,Washington,43.3006,-73.5859,13;NY,Washington,43.3034,-73.5878,z9
 Hudson Gardens|AL,Jefferson,33.4273,-86.9358,0
 Hudson Grove|AL,Jefferson,33.4312,-86.9308,0
 Hudson Heights|MD,Baltimore (city),39.2846,-76.5330,0;MD,Wicomico,38.3918,-75.5699,0;NJ,Hudson,40.8070,-74.0038,0;NY,Dutchess,41.7003,-73.9400,0
@@ -240,7 +240,7 @@ Humboldt Mine|MI,Marquette,46.4838,-87.8979,0
 Humboldt Park|IL,Cook,41.9028,-87.7209,0
 Humboldt River Ranch|NV,Pershing,40.4318,-118.2719,14
 Humbug|AZ,Yavapai,34.0548,-112.3232,0
-Hume|CA,Butte,39.4282,-121.6494,x;CA,Fresno,36.7849,-118.9137,0;IL,Edgar,39.7967,-87.8686,8;KY,Boone,38.8440,-84.7236,0;MO,Bates,38.0900,-94.5838,8;NY,Allegany,42.4728,-78.1364,0;OH,Allen,40.6631,-84.2008,0;TX,Cherokee,31.9446,-95.3327,0;VA,Alexandria (city),38.8312,-77.0591,0;VA,Fauquier,38.8321,-77.9994,0;VA,Fauquier,38.8324,-78.0000,z9;VA,Fauquier,38.8324,-78.0000,z9;VA,Fauquier,38.8324,-78.0000,z9
+Hume|CA,Butte,39.4282,-121.6494,x;CA,Fresno,36.7849,-118.9137,0;IL,Edgar,39.7967,-87.8686,8;KY,Boone,38.8440,-84.7236,0;MO,Bates,38.0900,-94.5838,8;NY,Allegany,42.4728,-78.1364,0;OH,Allen,40.6631,-84.2008,0;TX,Cherokee,31.9446,-95.3327,0;VA,Alexandria (city),38.8312,-77.0591,0;VA,Fauquier,38.8321,-77.9994,0;VA,Fauquier,38.8324,-78.0000,z9
 Hume Station|CA,Fresno,36.7944,-118.9051,0
 Humeston|IA,Wayne,40.8589,-93.4974,9
 Humm Wye|IL,Hardin,37.4606,-88.4062,0
@@ -315,7 +315,7 @@ Huntcliff|MS,Hinds,32.3529,-90.3209,0;NC,Moore,35.1493,-79.3875,0;SC,Aiken,33.50
 Huntcrest Acres|OH,Hamilton,39.0812,-84.3363,0
 Huntcrest Estates|MD,Baltimore,39.4084,-76.5733,0
 Huntdale|NC,Mitchell,36.0265,-82.3176,0
-Hunter|AL,Colbert,34.6412,-87.6125,x;AL,Montgomery,32.3957,-86.3955,0;AR,Woodruff,35.0529,-91.1262,7;FL,Putnam,29.6066,-81.7631,0;IL,Boone,42.4289,-88.8709,0;KS,Mitchell,39.2342,-98.3973,6;KY,Adair,37.0692,-85.3401,x;KY,Floyd,37.5062,-82.7563,0;LA,De Soto,31.8971,-93.8513,0;MO,Carter,36.8906,-90.8490,11;ND,Cass,47.1905,-97.2170,8;NV,Elko,40.7527,-115.9034,0;NV,White Pine,39.6435,-114.9886,x;NY,Greene,42.2137,-74.2188,9;OH,Belmont,39.9478,-81.0573,0;OH,Noble,39.8279,-81.6351,x;OH,Warren,39.4928,-84.2897,10;OK,Garfield,36.5636,-97.6612,7;PA,Forest,41.4742,-79.4975,0;PA,Northumberland,40.7576,-76.7591,0;TN,Campbell,36.3623,-84.1405,0;TN,Carter,36.3718,-82.1587,12;TX,Comal,29.8072,-98.0236,0;UT,Salt Lake,40.6969,-112.0213,0;VA,Fairfax,38.7223,-77.0650,0;VA,Fairfax,38.9329,-77.3047,0;NY,New York,40.7687,-73.9648,y15,CUNY Hunter College;NY,New York,40.7687,-73.9648,y15,CUNY Hunter College;NY,New York,40.7687,-73.9648,y15,CUNY Hunter College;NY,New York,40.7687,-73.9648,y15,CUNY Hunter College
+Hunter|AL,Colbert,34.6412,-87.6125,x;AL,Montgomery,32.3957,-86.3955,0;AR,Woodruff,35.0529,-91.1262,7;FL,Putnam,29.6066,-81.7631,0;IL,Boone,42.4289,-88.8709,0;KS,Mitchell,39.2342,-98.3973,6;KY,Adair,37.0692,-85.3401,x;KY,Floyd,37.5062,-82.7563,0;LA,De Soto,31.8971,-93.8513,0;MO,Carter,36.8906,-90.8490,11;ND,Cass,47.1905,-97.2170,8;NV,Elko,40.7527,-115.9034,0;NV,White Pine,39.6435,-114.9886,x;NY,Greene,42.2137,-74.2188,9;OH,Belmont,39.9478,-81.0573,0;OH,Noble,39.8279,-81.6351,x;OH,Warren,39.4928,-84.2897,10;OK,Garfield,36.5636,-97.6612,7;PA,Forest,41.4742,-79.4975,0;PA,Northumberland,40.7576,-76.7591,0;TN,Campbell,36.3623,-84.1405,0;TN,Carter,36.3718,-82.1587,12;TX,Comal,29.8072,-98.0236,0;UT,Salt Lake,40.6969,-112.0213,0;VA,Fairfax,38.7223,-77.0650,0;VA,Fairfax,38.9329,-77.3047,0;NY,New York,40.7687,-73.9648,y15,CUNY Hunter College
 Hunter Acres|NC,Mecklenburg,35.3096,-80.8095,0
 Hunter Corner|IN,Fountain,40.1714,-87.2431,0
 Hunter Creek|AZ,Gila,34.3070,-111.0165,10;OR,Curry,42.3873,-124.4179,0
@@ -366,7 +366,7 @@ Hunters Hot Springs|MT,Park,45.7580,-110.2566,0
 Hunters Lake|FL,Hillsborough,28.0781,-82.4983,0
 Hunters Mill|GA,Cherokee,34.1182,-84.4372,0;MD,Baltimore,39.6223,-76.6175,0;NJ,Atlantic,39.3237,-74.8604,0
 Hunters Park|MN,St. Louis,46.8291,-92.0732,0
-Hunters Point|AL,Montgomery,32.3015,-86.2366,0;AZ,Apache,35.5478,-109.1051,0;DE,Kent,39.1661,-75.5817,0;OH,Cuyahoga,41.4607,-81.8749,0;TN,Wilson,36.2973,-86.2633,0;NY,Queens,40.7472,-73.9463,z9;NY,Queens,40.7471,-73.9463,z9;NY,Queens,40.7471,-73.9463,z9;NY,Queens,40.7471,-73.9463,z9
+Hunters Point|AL,Montgomery,32.3015,-86.2366,0;AZ,Apache,35.5478,-109.1051,0;DE,Kent,39.1661,-75.5817,0;OH,Cuyahoga,41.4607,-81.8749,0;TN,Wilson,36.2973,-86.2633,0;NY,Queens,40.7472,-73.9463,z9;NY,Queens,40.7471,-73.9463,z9
 Hunters Pointe|IN,Johnson,39.5864,-86.1803,0
 Hunters Pond|VA,Stafford,38.4534,-77.5035,0
 Hunters Ridge|DE,Kent,39.0555,-75.4882,0;GA,Clarke,33.9007,-83.3177,0;GA,Houston,32.6282,-83.6471,0;IL,Will,41.7228,-88.2511,0;KY,Daviess,37.7305,-87.0700,0;MD,Calvert,38.5537,-76.6130,0;MD,Charles,38.5840,-76.9841,0;MD,Queen Anne's,39.0459,-76.1155,0;NC,Vance,36.3051,-78.4725,0;OH,Miami,40.0566,-84.1756,0;SC,Darlington,34.3093,-79.8923,0;TN,Hamblen,36.1579,-83.4041,0;TN,Williamson,36.0378,-86.9264,0;VA,Montgomery,37.2476,-80.4167,0
@@ -510,7 +510,7 @@ Hurlburt Field|FL,Okaloosa,30.4264,-86.7193,13
 Hurlbut|CA,Sonoma,38.4127,-122.8386,0
 Hurlbutville|NY,Oneida,43.4026,-75.3471,0
 Hurleton|CA,Butte,39.4974,-121.3875,0
-Hurley|AL,Cherokee,34.2751,-85.6230,0;CO,Morgan,40.2741,-103.7616,0;IA,Cerro Gordo,43.0091,-93.2313,0;KY,Jackson,37.4126,-84.0372,0;MO,Stone,36.9314,-93.4991,7;MS,Jackson,30.6610,-88.4942,12;NM,Grant,32.6992,-108.1320,10;NY,Ulster,41.9245,-74.0613,12;SD,Turner,43.2830,-97.0892,9;TN,Hardin,35.1381,-88.3659,0;VA,Buchanan,37.4204,-82.0198,0;WI,Iron,46.4497,-90.1866,11;NY,Ulster,41.9299,-74.0659,z9;NY,Ulster,41.9299,-74.0659,z9;NY,Ulster,41.9299,-74.0659,z9
+Hurley|AL,Cherokee,34.2751,-85.6230,0;CO,Morgan,40.2741,-103.7616,0;IA,Cerro Gordo,43.0091,-93.2313,0;KY,Jackson,37.4126,-84.0372,0;MO,Stone,36.9314,-93.4991,7;MS,Jackson,30.6610,-88.4942,12;NM,Grant,32.6992,-108.1320,10;NY,Ulster,41.9245,-74.0613,12;SD,Turner,43.2830,-97.0892,9;TN,Hardin,35.1381,-88.3659,0;VA,Buchanan,37.4204,-82.0198,0;WI,Iron,46.4497,-90.1866,11;NY,Ulster,41.9299,-74.0659,z9
 Hurley Acres|TN,Hamblen,36.2020,-83.2313,0
 Hurley Heights|DE,Sussex,38.6476,-75.6171,0
 Hurley Manor|FL,Hillsborough,27.7736,-82.2983,0
@@ -619,21 +619,21 @@ Huxie|MO,Bollinger,37.2592,-90.0523,0
 Huxley|IA,Story,41.8953,-93.6008,12;NV,Churchill,39.8705,-118.7724,0;TX,Shelby,31.7624,-93.8771,8
 Huyett|MD,Washington,39.6515,-77.7992,0
 Huzzah|MO,Crawford,37.9042,-91.1574,0
-Huntingdon College|AL,Montgomery,32.3510,-86.2844,y8;AL,Montgomery,32.3510,-86.2844,y8;AL,Montgomery,32.3510,-86.2844,y8;AL,Montgomery,32.3510,-86.2844,y8
-Humphreys University-Stockton and Modesto Campuses|CA,San Joaquin,38.0115,-121.3169,y8;CA,San Joaquin,38.0115,-121.3169,y8;CA,San Joaquin,38.0115,-121.3169,y8;CA,San Joaquin,38.0115,-121.3169,y8
-HU|DC,District of Columbia,38.9224,-77.0190,y14,Howard University;DC,District of Columbia,38.9224,-77.0190,y14,Howard University;DC,District of Columbia,38.9224,-77.0190,y14,Howard University;DC,District of Columbia,38.9224,-77.0190,y14,Howard University
-Huntington University|IN,Huntington,40.8982,-85.4973,y11;IN,Huntington,40.8982,-85.4973,y11;IN,Huntington,40.8982,-85.4973,y11;IN,Huntington,40.8982,-85.4973,y11
-Hutchinson Community College|KS,Reno,38.0680,-97.9214,y13;KS,Reno,38.0680,-97.9214,y13;KS,Reno,38.0680,-97.9214,y13;KS,Reno,38.0680,-97.9214,y13
-Hult International Business School|MA,Middlesex,42.3700,-71.0706,y11;MA,Middlesex,42.3700,-71.0706,y11;MA,Middlesex,42.3700,-71.0706,y11;MA,Middlesex,42.3700,-71.0706,y11
-Hudson County Community College|NJ,Hudson,40.7303,-74.0629,y13;NJ,Hudson,40.7303,-74.0629,y13;NJ,Hudson,40.7303,-74.0629,y13;NJ,Hudson,40.7303,-74.0629,y13
-Hunter College|NY,New York,40.7687,-73.9648,y15,CUNY Hunter College;NY,New York,40.7687,-73.9648,y15,CUNY Hunter College;NY,New York,40.7687,-73.9648,y15,CUNY Hunter College;NY,New York,40.7687,-73.9648,y15,CUNY Hunter College
-Hudson Valley Community College|NY,Rensselaer,42.6965,-73.6837,y13;NY,Rensselaer,42.6965,-73.6837,y13;NY,Rensselaer,42.6965,-73.6837,y13;NY,Rensselaer,42.6965,-73.6837,y13
-HUC-JIR|NY,New York,40.7289,-73.9945,y8,Hebrew Union College-Jewish Institute of Religion;NY,New York,40.7289,-73.9945,y8,Hebrew Union College-Jewish Institute of Religion;NY,New York,40.7289,-73.9945,y8,Hebrew Union College-Jewish Institute of Religion;NY,New York,40.7289,-73.9945,y8,Hebrew Union College-Jewish Institute of Religion
-Huston-Tillotson University|TX,Travis,30.2647,-97.7217,y11;TX,Travis,30.2647,-97.7217,y11;TX,Travis,30.2647,-97.7217,y11;TX,Travis,30.2647,-97.7217,y11
-Huntington Junior College|WV,Cabell,38.4197,-82.4432,y8;WV,Cabell,38.4197,-82.4432,y8;WV,Cabell,38.4197,-82.4432,y8;WV,Cabell,38.4197,-82.4432,y8
-Huntsville Bible College|AL,Madison,34.7504,-86.5949,y8;AL,Madison,34.7504,-86.5949,y8;AL,Madison,34.7504,-86.5949,y8;AL,Madison,34.7504,-86.5949,y8
-Husson University|ME,Penobscot,44.8290,-68.7915,y11;ME,Penobscot,44.8290,-68.7915,y11;ME,Penobscot,44.8290,-68.7915,y11;ME,Penobscot,44.8290,-68.7915,y11
-Husson|ME,Penobscot,44.8290,-68.7915,y11,Husson University;ME,Penobscot,44.8290,-68.7915,y11,Husson University;ME,Penobscot,44.8290,-68.7915,y11,Husson University;ME,Penobscot,44.8290,-68.7915,y11,Husson University
-Hunters Point Commercial Drydock|CA,San Francisco,37.7286,-122.3598,z9;CA,San Francisco,37.7286,-122.3598,z9;CA,San Francisco,37.7286,-122.3598,z9
-Hudson River Heritage|NY,Ulster,41.8940,-73.9421,z9;NY,Ulster,41.8940,-73.9421,z9;NY,Ulster,41.8940,-73.9421,z9
-Hungry Mother State Park|VA,Smyth,36.8830,-81.5337,z9;VA,Smyth,36.8830,-81.5337,z9;VA,Smyth,36.8830,-81.5337,z9
+Huntingdon College|AL,Montgomery,32.3510,-86.2844,y8
+Humphreys University-Stockton and Modesto Campuses|CA,San Joaquin,38.0115,-121.3169,y8
+HU|DC,District of Columbia,38.9224,-77.0190,y14,Howard University
+Huntington University|IN,Huntington,40.8982,-85.4973,y11
+Hutchinson Community College|KS,Reno,38.0680,-97.9214,y13
+Hult International Business School|MA,Middlesex,42.3700,-71.0706,y11
+Hudson County Community College|NJ,Hudson,40.7303,-74.0629,y13
+Hunter College|NY,New York,40.7687,-73.9648,y15,CUNY Hunter College
+Hudson Valley Community College|NY,Rensselaer,42.6965,-73.6837,y13
+HUC-JIR|NY,New York,40.7289,-73.9945,y8,Hebrew Union College-Jewish Institute of Religion
+Huston-Tillotson University|TX,Travis,30.2647,-97.7217,y11
+Huntington Junior College|WV,Cabell,38.4197,-82.4432,y8
+Huntsville Bible College|AL,Madison,34.7504,-86.5949,y8
+Husson University|ME,Penobscot,44.8290,-68.7915,y11
+Husson|ME,Penobscot,44.8290,-68.7915,y11,Husson University
+Hunters Point Commercial Drydock|CA,San Francisco,37.7286,-122.3598,z9
+Hudson River Heritage|NY,Ulster,41.8940,-73.9421,z9
+Hungry Mother State Park|VA,Smyth,36.8830,-81.5337,z9

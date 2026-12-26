@@ -6,11 +6,11 @@ Uintah Highlands|UT,Weber,41.1561,-111.9277,0
 Uintah Junction|UT,Weber,41.1397,-111.9149,0
 Uintah Village|UT,Weber,41.1572,-111.9361,0
 Uisco|UT,Juab,39.5652,-112.2008,0
-UIdaho|ID,Latah,46.7274,-117.0142,y14,University of Idaho;ID,Latah,46.7274,-117.0142,y14,University of Idaho;ID,Latah,46.7274,-117.0142,y14,University of Idaho;ID,Latah,46.7274,-117.0142,y14,University of Idaho
-UIC|IL,Cook,41.8718,-87.6505,y15,University of Illinois Chicago;IL,Cook,41.8718,-87.6505,y15,University of Illinois Chicago;IL,Cook,41.8718,-87.6505,y15,University of Illinois Chicago;IL,Cook,41.8718,-87.6505,y15,University of Illinois Chicago
-UIUC|IL,Champaign,40.1047,-88.2291,y15,University of Illinois Urbana at Champaign;IL,Champaign,40.1047,-88.2291,y15,University of Illinois Urbana at Champaign;IL,Champaign,40.1047,-88.2291,y15,University of Illinois Urbana at Champaign;IL,Champaign,40.1047,-88.2291,y15,University of Illinois Urbana at Champaign
-UICU|IL,Champaign,40.1047,-88.2291,y15,University of Illinois Urbana at Champaign;IL,Champaign,40.1047,-88.2291,y15,University of Illinois Urbana at Champaign;IL,Champaign,40.1047,-88.2291,y15,University of Illinois Urbana at Champaign;IL,Champaign,40.1047,-88.2291,y15,University of Illinois Urbana at Champaign
-UIS|IL,Sangamon,39.7295,-89.6168,y11,University of Illinois Springfield;IL,Sangamon,39.7295,-89.6168,y11,University of Illinois Springfield;IL,Sangamon,39.7295,-89.6168,y11,University of Illinois Springfield;IL,Sangamon,39.7295,-89.6168,y11,University of Illinois Springfield
-UIndy|IN,Marion,39.7096,-86.1340,y13,University of Indianapolis;IN,Marion,39.7096,-86.1340,y13,University of Indianapolis;IN,Marion,39.7096,-86.1340,y13,University of Indianapolis;IN,Marion,39.7096,-86.1340,y13,University of Indianapolis
-UIU|IA,Fayette,42.8383,-91.7995,y11,Upper Iowa University;IA,Fayette,42.8383,-91.7995,y11,Upper Iowa University;IA,Fayette,42.8383,-91.7995,y11,Upper Iowa University;IA,Fayette,42.8383,-91.7995,y11,Upper Iowa University
-UIW|TX,Bexar,29.4671,-98.4658,y13,University of the Incarnate Word;TX,Bexar,29.4671,-98.4658,y13,University of the Incarnate Word;TX,Bexar,29.4671,-98.4658,y13,University of the Incarnate Word;TX,Bexar,29.4671,-98.4658,y13,University of the Incarnate Word
+UIdaho|ID,Latah,46.7274,-117.0142,y14,University of Idaho
+UIC|IL,Cook,41.8718,-87.6505,y15,University of Illinois Chicago
+UIUC|IL,Champaign,40.1047,-88.2291,y15,University of Illinois Urbana at Champaign
+UICU|IL,Champaign,40.1047,-88.2291,y15,University of Illinois Urbana at Champaign
+UIS|IL,Sangamon,39.7295,-89.6168,y11,University of Illinois Springfield
+UIndy|IN,Marion,39.7096,-86.1340,y13,University of Indianapolis
+UIU|IA,Fayette,42.8383,-91.7995,y11,Upper Iowa University
+UIW|TX,Bexar,29.4671,-98.4658,y13,University of the Incarnate Word

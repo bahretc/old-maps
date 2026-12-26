@@ -26,7 +26,7 @@ Crackers Neck|KY,Pulaski,37.0497,-84.7065,x;TN,Johnson,36.3943,-81.8182,0;VA,Sco
 Crackersport|PA,Lehigh,40.6018,-75.5621,0
 Crackertown|FL,Levy,29.0364,-82.6865,0
 Crackerville|MT,Deer Lodge,46.0646,-112.8050,0
-Craddock|MO,Phelps,37.6395,-91.8460,0;WV,Upshur,38.7226,-80.2662,0;VA,Portsmouth (city),36.8020,-76.3175,z9;VA,Portsmouth (city),36.8020,-76.3175,z9;VA,Portsmouth (city),36.8020,-76.3175,z9
+Craddock|MO,Phelps,37.6395,-91.8460,0;WV,Upshur,38.7226,-80.2662,0;VA,Portsmouth (city),36.8020,-76.3175,z9
 Craddockville|VA,Accomack,37.5818,-75.8688,0
 Cradick Corner|IN,Putnam,39.5439,-86.8058,0
 Cradlebaugh|NV,Douglas,39.0432,-119.7810,x
@@ -48,13 +48,13 @@ Crag O Lea|MO,McDonald,36.6092,-94.3524,0
 Cragford|AL,Clay,33.2509,-85.6725,0
 Craggie Hope|TN,Cheatham,36.0926,-87.1500,0
 Craggs|FL,Gilchrist,29.7788,-82.7410,0
-Craggy|NC,Buncombe,35.6315,-82.6015,0;NC,Buncombe,35.6283,-82.6031,z9;NC,Buncombe,35.6283,-82.6031,z9;NC,Buncombe,35.6283,-82.6031,z9;NC,Buncombe,35.6283,-82.6031,z9
+Craggy|NC,Buncombe,35.6315,-82.6015,0;NC,Buncombe,35.6283,-82.6031,z9
 Cragin|IL,Cook,41.9203,-87.7562,0
 Cragmere|DE,New Castle,39.7698,-75.4913,0
 Cragmere Park|NJ,Bergen,41.0945,-74.1360,0
 Cragmere Woods|DE,New Castle,39.7682,-75.4871,0
 Cragmont|CA,Alameda,37.8911,-122.2614,0;CA,Alameda,37.8952,-122.2650,0
-Cragsmoor|NY,Ulster,41.6734,-74.3854,11;NY,Ulster,41.6703,-74.3763,z9;NY,Ulster,41.6703,-74.3763,z9;NY,Ulster,41.6703,-74.3763,z9
+Cragsmoor|NY,Ulster,41.6734,-74.3854,11;NY,Ulster,41.6703,-74.3763,z9
 Crahen|MS,Sunflower,33.4940,-90.5209,x
 Craig|AL,Blount,34.1220,-86.4375,x;CA,Butte,39.3374,-121.5641,0;CA,Butte,39.5477,-121.3875,x;CO,Moffat,40.5152,-107.5465,13;FL,Monroe,24.8387,-80.7581,x;IA,Plymouth,42.8958,-96.3097,6;IN,Decatur,39.3323,-85.5194,0;KS,Johnson,38.9658,-94.8164,0;MO,Holt,40.1947,-95.3711,7;MS,Humphreys,32.9301,-90.5959,0;MT,Lewis and Clark,47.0744,-111.9633,8;NE,Burt,41.7855,-96.3639,8;NM,Socorro,33.6356,-107.0148,x;OH,Guernsey,40.0237,-81.5173,0;OK,Pittsburg,34.8404,-95.6275,0;PA,Lackawanna,41.5554,-75.6641,0;TX,Rusk,32.2627,-94.7808,0;VA,Henry,36.6149,-80.0309,0
 Craig Beach|OH,Mahoning,41.1170,-80.9834,10
@@ -324,7 +324,7 @@ Crescent Bar|WA,Grant,47.2129,-119.9942,9
 Crescent Beach|CT,Southeastern Connecticut,41.3151,-72.2020,0;FL,St. Johns,29.7689,-81.2537,10;MA,Plymouth,41.6543,-70.7867,0;MA,Suffolk,42.4057,-70.9912,0;ME,Knox,44.0681,-69.0687,0;MN,Hennepin,44.9144,-93.5986,0;NY,Monroe,43.2837,-77.6625,0;SC,Horry,33.8077,-78.7009,0
 Crescent Beach Resort|IA,Dickinson,43.3661,-95.1703,0
 Crescent Center|TX,San Patricio,27.8797,-97.3222,0
-Crescent City|CA,Del Norte,41.7559,-124.2017,13;FL,Putnam,29.4303,-81.5106,11;IL,Iroquois,40.7700,-87.8589,9;MT,Mineral,47.0708,-114.8149,x;FL,Putnam,29.4305,-81.5097,z9;FL,Putnam,29.4305,-81.5097,z9;FL,Putnam,29.4305,-81.5097,z9
+Crescent City|CA,Del Norte,41.7559,-124.2017,13;FL,Putnam,29.4303,-81.5106,11;IL,Iroquois,40.7700,-87.8589,9;MT,Mineral,47.0708,-114.8149,x;FL,Putnam,29.4305,-81.5097,z9
 Crescent City Station|FL,Putnam,29.4153,-81.5331,0
 Crescent Corner|WI,Oneida,45.5700,-89.4893,0
 Crescent Gardens|OH,Stark,40.7931,-81.4763,0
@@ -405,7 +405,7 @@ Creston Flats|WV,Calhoun,38.9445,-81.2398,0
 Creston Junction|WY,Sweetwater,41.7269,-107.7273,0
 Crestone|CO,Saguache,37.9964,-105.6997,7
 Crestridge|FL,Hillsborough,28.0008,-82.5560,0
-Crestview|AL,Mobile,30.6210,-88.1500,0;AL,Tuscaloosa,33.2312,-87.5908,0;AZ,Maricopa,33.3031,-111.9424,0;CA,Mono,37.7524,-118.9843,0;CO,Douglas,39.4864,-104.7138,0;FL,Okaloosa,30.7621,-86.5705,15;GA,Baker,31.3330,-84.6194,0;IN,Porter,41.4520,-87.0581,0;KY,Campbell,39.0253,-84.4174,9;MD,Harford,39.5562,-76.1416,0;MD,Kent,39.2334,-76.0724,0;MD,Montgomery,38.9529,-77.0997,0;MD,Washington,39.5007,-77.6650,0;NC,Wilson,35.7129,-77.9439,0;NJ,Morris,40.7451,-74.4079,0;NM,McKinley,35.4878,-108.8574,10;NY,Cattaraugus,42.0973,-78.4870,0;PA,Washington,40.1815,-79.8634,0;SC,Darlington,34.2557,-79.7665,0;SC,Greenwood,34.2340,-82.1412,0;TN,Lawrence,35.4367,-87.2958,0;UT,Salt Lake,40.6536,-112.0322,0;VA,Henrico,37.6013,-77.5278,0;WI,Racine,42.8170,-87.8101,0;WI,Rock,42.5417,-89.0312,0;WY,Campbell,44.2343,-105.4625,0;FL,Okaloosa,30.7593,-86.5709,z9;FL,Okaloosa,30.7593,-86.5709,z9;FL,Okaloosa,30.7593,-86.5709,z9
+Crestview|AL,Mobile,30.6210,-88.1500,0;AL,Tuscaloosa,33.2312,-87.5908,0;AZ,Maricopa,33.3031,-111.9424,0;CA,Mono,37.7524,-118.9843,0;CO,Douglas,39.4864,-104.7138,0;FL,Okaloosa,30.7621,-86.5705,15;GA,Baker,31.3330,-84.6194,0;IN,Porter,41.4520,-87.0581,0;KY,Campbell,39.0253,-84.4174,9;MD,Harford,39.5562,-76.1416,0;MD,Kent,39.2334,-76.0724,0;MD,Montgomery,38.9529,-77.0997,0;MD,Washington,39.5007,-77.6650,0;NC,Wilson,35.7129,-77.9439,0;NJ,Morris,40.7451,-74.4079,0;NM,McKinley,35.4878,-108.8574,10;NY,Cattaraugus,42.0973,-78.4870,0;PA,Washington,40.1815,-79.8634,0;SC,Darlington,34.2557,-79.7665,0;SC,Greenwood,34.2340,-82.1412,0;TN,Lawrence,35.4367,-87.2958,0;UT,Salt Lake,40.6536,-112.0322,0;VA,Henrico,37.6013,-77.5278,0;WI,Racine,42.8170,-87.8101,0;WI,Rock,42.5417,-89.0312,0;WY,Campbell,44.2343,-105.4625,0;FL,Okaloosa,30.7593,-86.5709,z9
 Crestview Acres|NC,Union,35.0215,-80.5426,0
 Crestview Estates|AL,Jefferson,33.7312,-87.0192,0;AL,Madison,34.7090,-86.7314,0;NY,Chautauqua,42.3967,-79.4397,0;UT,Salt Lake,40.6155,-111.8355,0
 Crestview Gardens|AL,St. Clair,33.5943,-86.2691,0
@@ -433,7 +433,7 @@ Crestwood South|PA,Berks,40.3095,-75.8797,0
 Crestwood Village|MD,Frederick,39.3895,-77.4297,0;NJ,Ocean,39.9482,-74.3607,11;VA,Prince William,38.7798,-77.5147,0
 Crestworth|LA,East Baton Rouge,30.5419,-91.1979,0
 Crestwyck|PA,Montgomery,40.1051,-75.3913,0
-Creswell|AL,Shelby,33.3293,-86.3830,0;AR,Izard,36.0909,-92.1243,0;IA,Keokuk,41.4208,-92.0243,x;KY,Caldwell,37.2687,-87.9122,0;MD,Harford,39.5076,-76.2700,0;MI,Antrim,45.0194,-85.3526,0;NC,Washington,35.8704,-76.3922,8;OR,Lane,43.9179,-123.0245,12;PA,Lancaster,39.9620,-76.4344,0;VA,Russell,36.8221,-82.2087,0;NC,Washington,35.8693,-76.3938,z9;NC,Washington,35.8693,-76.3938,z9;NC,Washington,35.8693,-76.3938,z9;NC,Washington,35.8693,-76.3938,z9
+Creswell|AL,Shelby,33.3293,-86.3830,0;AR,Izard,36.0909,-92.1243,0;IA,Keokuk,41.4208,-92.0243,x;KY,Caldwell,37.2687,-87.9122,0;MD,Harford,39.5076,-76.2700,0;MI,Antrim,45.0194,-85.3526,0;NC,Washington,35.8704,-76.3922,8;OR,Lane,43.9179,-123.0245,12;PA,Lancaster,39.9620,-76.4344,0;VA,Russell,36.8221,-82.2087,0;NC,Washington,35.8693,-76.3938,z9
 Creswell Heights|WA,Clark,45.6898,-122.3365,0
 Creta|OK,Jackson,34.5167,-99.5498,0
 Cretcher|MO,Saline,39.0314,-93.3241,0
@@ -441,7 +441,7 @@ Crete|IL,Will,41.4445,-87.6314,13;IN,Randolph,40.0434,-84.8616,0;ND,Sargent,46.2
 Creve Coeur|IL,Tazewell,40.6473,-89.5912,12;MO,St. Louis,38.6609,-90.4226,14
 Crevi|MS,Tallahatchie,34.0459,-90.0487,x
 Crew Lake|LA,Richland,32.4882,-91.8871,0
-Crewe|VA,Nottoway,37.1732,-78.1233,11;VA,Nottoway,37.1764,-78.1279,z9;VA,Nottoway,37.1764,-78.1279,z9;VA,Nottoway,37.1764,-78.1279,z9
+Crewe|VA,Nottoway,37.1732,-78.1233,11;VA,Nottoway,37.1764,-78.1279,z9
 Crews|AL,Lamar,33.9132,-88.0806,0;LA,Winn,31.7179,-92.9279,0;TX,Runnels,31.9349,-99.7809,0
 Crews Crossing|GA,Ware,31.1858,-82.5951,0
 Crewstown|TN,Lawrence,35.1801,-87.4411,0
@@ -539,7 +539,7 @@ Crockettsville|KY,Breathitt,37.3968,-83.4741,0;TN,Sevier,35.8454,-83.3852,0
 Crocketville|SC,Hampton,32.9166,-81.0773,0
 Crocus|KY,Adair,36.9806,-85.2108,0;ND,Towner,48.7089,-99.1615,0
 Croff|ND,McKenzie,47.7472,-102.9413,0
-Croft|CA,El Dorado,38.5816,-120.4346,0;IL,Menard,40.0481,-89.5884,0;KS,Pratt,37.5034,-98.9948,0;NC,Mecklenburg,35.3449,-80.8242,0;PA,Clearfield,41.0789,-78.3345,0;SC,Aiken,33.6224,-81.7009,0;NC,Mecklenburg,35.3451,-80.8237,z9;NC,Mecklenburg,35.3451,-80.8237,z9;NC,Mecklenburg,35.3451,-80.8237,z9;NC,Mecklenburg,35.3451,-80.8237,z9
+Croft|CA,El Dorado,38.5816,-120.4346,0;IL,Menard,40.0481,-89.5884,0;KS,Pratt,37.5034,-98.9948,0;NC,Mecklenburg,35.3449,-80.8242,0;PA,Clearfield,41.0789,-78.3345,0;SC,Aiken,33.6224,-81.7009,0;NC,Mecklenburg,35.3451,-80.8237,z9
 Crofton|GA,Richmond,33.5040,-82.0707,0;KY,Christian,37.0478,-87.4850,9;MD,Anne Arundel,39.0018,-76.6875,12;MD,Talbot,38.7793,-76.0480,0;MI,Kalkaska,44.6733,-85.2367,0;NE,Knox,42.7289,-97.4956,10;VA,Roanoke,37.2718,-79.8678,0
 Crofton Commons|MD,Anne Arundel,39.0112,-76.6764,0
 Crofton Highlands|MD,Anne Arundel,39.0148,-76.6672,0
@@ -763,7 +763,7 @@ Crowleytown|NJ,Burlington,39.6285,-74.6177,0
 Crown|AR,Benton,36.2945,-94.3941,x;CA,Sonoma,38.2666,-122.6569,0;KY,Letcher,37.1498,-82.8413,0;MN,Isanti,45.4447,-93.4602,0;MO,Webster,37.2645,-92.9513,0;PA,Clarion,41.3898,-79.2709,11;TX,Atascosa,28.9414,-98.7400,0;UT,Salt Lake,40.6733,-111.9844,0;WV,Logan,37.7584,-81.8440,0;WV,Monongalia,39.5831,-80.1026,0
 Crown Center|IN,Morgan,39.5795,-86.5897,0
 Crown City|OH,Gallia,38.5909,-82.2829,9;WV,Cabell,38.5806,-82.2782,0
-Crown College|MN,Hennepin,44.8847,-93.7435,8;MN,Hennepin,44.8854,-93.7430,y11;MN,Hennepin,44.8854,-93.7430,y11;MN,Hennepin,44.8854,-93.7430,y11;MN,Hennepin,44.8854,-93.7430,y11
+Crown College|MN,Hennepin,44.8847,-93.7435,8;MN,Hennepin,44.8854,-93.7430,y11
 Crown Estates|VA,Clarke,39.1582,-77.9867,0
 Crown Heights|NY,Dutchess,41.6373,-73.9379,9
 Crown Hill|WA,King,47.6945,-122.3754,0;WV,Kanawha,38.2001,-81.4137,0
@@ -803,7 +803,7 @@ Croydon Flat|NH,Sullivan,43.4151,-72.1870,0
 Croydon Heights|PA,Bucks,40.0962,-74.8949,0
 Croydon Park|MD,Montgomery,39.0871,-77.1433,0
 Croyland|PA,Elk,41.3576,-78.8170,0
-Crozet|VA,Albemarle,38.0696,-78.7006,11;VA,Albemarle,38.0700,-78.7058,z9;VA,Albemarle,38.0700,-78.7058,z9;VA,Albemarle,38.0700,-78.7058,z9
+Crozet|VA,Albemarle,38.0696,-78.7006,11;VA,Albemarle,38.0700,-78.7058,z9
 Crozier|AZ,Mohave,35.4250,-113.6494,9;LA,Terrebonne,29.5377,-90.7201,0;VA,Goochland,37.6368,-77.7972,0
 Crozierville|PA,Delaware,39.8851,-75.4441,0
 Crucero|CA,San Bernardino,35.0472,-116.1656,0
@@ -861,7 +861,7 @@ Crystal Beach|AZ,Mohave,34.5714,-114.3926,8;FL,Pinellas,28.0914,-82.7798,0;MD,An
 Crystal Block|WV,Logan,37.7079,-81.9885,0
 Crystal Brook|NY,Suffolk,40.9479,-73.0421,0
 Crystal City|MO,Jefferson,38.2212,-90.3790,12;TX,Zavala,28.6775,-99.8281,13;VA,Arlington,38.8554,-77.0509,0
-Crystal Cove|CA,Orange,33.5753,-117.8414,0;FL,Hillsborough,28.1329,-82.4738,0;CA,Orange,33.5748,-117.8414,z9;CA,Orange,33.5748,-117.8414,z9;CA,Orange,33.5748,-117.8414,z9
+Crystal Cove|CA,Orange,33.5753,-117.8414,0;FL,Hillsborough,28.1329,-82.4738,0;CA,Orange,33.5748,-117.8414,z9
 Crystal Creek|MO,St. Charles,38.8284,-90.8716,0
 Crystal Dale|NY,Lewis,43.8215,-75.3330,0
 Crystal Downs Country Club|MI,Benzie,44.7014,-86.2309,10
@@ -902,19 +902,19 @@ Crystal View|SC,Lexington,33.9040,-81.1562,0
 Crystal Vista|IL,McHenry,42.2386,-88.3712,0
 Crystallia|MI,Benzie,44.6731,-86.2476,0
 Crystola|CO,Teller,38.9558,-105.0272,0
-Crowley's Ridge College|AR,Greene,36.0648,-90.5844,y8;AR,Greene,36.0648,-90.5844,y8;AR,Greene,36.0648,-90.5844,y8;AR,Greene,36.0648,-90.5844,y8
-CRC|CA,Sacramento,38.4530,-121.4231,y14,Cosumnes River College;CA,Sacramento,38.4530,-121.4231,y14,Cosumnes River College;CA,Sacramento,38.4530,-121.4231,y14,Cosumnes River College;CA,Sacramento,38.4530,-121.4231,y14,Cosumnes River College
-Crafton Hills College|CA,San Bernardino,34.0392,-117.1012,y13;CA,San Bernardino,34.0392,-117.1012,y13;CA,San Bernardino,34.0392,-117.1012,y13;CA,San Bernardino,34.0392,-117.1012,y13
-Cranbrook Academy of Art|MI,Oakland,42.5689,-83.2507,y8;MI,Oakland,42.5689,-83.2507,y8;MI,Oakland,42.5689,-83.2507,y8;MI,Oakland,42.5689,-83.2507,y8
-Crowder College|MO,Newton,36.8149,-94.3683,y11;MO,Newton,36.8149,-94.3683,y11;MO,Newton,36.8149,-94.3683,y11;MO,Newton,36.8149,-94.3683,y11
-Creighton University|NE,Douglas,41.2654,-95.9478,y13;NE,Douglas,41.2654,-95.9478,y13;NE,Douglas,41.2654,-95.9478,y13;NE,Douglas,41.2654,-95.9478,y13
-Craven Community College|NC,Craven,35.1115,-77.1022,y11;NC,Craven,35.1115,-77.1022,y11;NC,Craven,35.1115,-77.1022,y11;NC,Craven,35.1115,-77.1022,y11
-Criswell College|TX,Dallas,32.7935,-96.7767,y8;TX,Dallas,32.7935,-96.7767,y8;TX,Dallas,32.7935,-96.7767,y8;TX,Dallas,32.7935,-96.7767,y8
-Crossnore School|NC,Avery,36.0237,-81.9301,z9;NC,Avery,36.0237,-81.9301,z9;NC,Avery,36.0237,-81.9301,z9;NC,Avery,36.0237,-81.9301,z9
-Crown Heights North|NY,Kings,40.6763,-73.9459,z9;NY,Kings,40.6788,-73.9415,z9;NY,Kings,40.6788,-73.9415,z9;NY,Kings,40.6788,-73.9415,z9
-Crown Heights North II|NY,Kings,40.6728,-73.9476,z9;NY,Kings,40.6728,-73.9476,z9;NY,Kings,40.6728,-73.9476,z9;NY,Kings,40.6728,-73.9476,z9
-Crown Heights North III|NY,Kings,40.6732,-73.9414,z9;NY,Kings,40.6732,-73.9414,z9;NY,Kings,40.6732,-73.9414,z9;NY,Kings,40.6732,-73.9414,z9
-Crooked Lake Outlet|NY,Yates,42.6770,-76.9634,z9;NY,Yates,42.6770,-76.9634,z9;NY,Yates,42.6770,-76.9634,z9
-Crown Point Green|NY,Essex,43.9520,-73.4333,z9;NY,Essex,43.9520,-73.4333,z9;NY,Essex,43.9520,-73.4333,z9
-Cromwell's Run|VA,Fauquier,38.9332,-77.8459,z9;VA,Fauquier,38.9332,-77.8459,z9;VA,Fauquier,38.9332,-77.8459,z9
-Crooked Run Valley|VA,Fauquier,38.9683,-77.9805,z9;VA,Fauquier,38.9683,-77.9805,z9;VA,Fauquier,38.9683,-77.9805,z9
+Crowley's Ridge College|AR,Greene,36.0648,-90.5844,y8
+CRC|CA,Sacramento,38.4530,-121.4231,y14,Cosumnes River College
+Crafton Hills College|CA,San Bernardino,34.0392,-117.1012,y13
+Cranbrook Academy of Art|MI,Oakland,42.5689,-83.2507,y8
+Crowder College|MO,Newton,36.8149,-94.3683,y11
+Creighton University|NE,Douglas,41.2654,-95.9478,y13
+Craven Community College|NC,Craven,35.1115,-77.1022,y11
+Criswell College|TX,Dallas,32.7935,-96.7767,y8
+Crossnore School|NC,Avery,36.0237,-81.9301,z9
+Crown Heights North|NY,Kings,40.6763,-73.9459,z9;NY,Kings,40.6788,-73.9415,z9
+Crown Heights North II|NY,Kings,40.6728,-73.9476,z9
+Crown Heights North III|NY,Kings,40.6732,-73.9414,z9
+Crooked Lake Outlet|NY,Yates,42.6770,-76.9634,z9
+Crown Point Green|NY,Essex,43.9520,-73.4333,z9
+Cromwell's Run|VA,Fauquier,38.9332,-77.8459,z9
+Crooked Run Valley|VA,Fauquier,38.9683,-77.9805,z9

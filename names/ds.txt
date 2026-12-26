@@ -1,4 +1,4 @@
-DSPT|CA,Alameda,37.8811,-122.2646,y8,Dominican School of Philosophy & Theology;CA,Alameda,37.8811,-122.2646,y8,Dominican School of Philosophy & Theology;CA,Alameda,37.8811,-122.2646,y8,Dominican School of Philosophy & Theology;CA,Alameda,37.8811,-122.2646,y8,Dominican School of Philosophy & Theology
-DSC|FL,Volusia,29.2028,-81.0495,y14,Daytona State College;GA,Whitfield,34.7742,-85.0028,y13,Dalton State College;FL,Volusia,29.2028,-81.0495,y14,Daytona State College;GA,Whitfield,34.7742,-85.0028,y13,Dalton State College;FL,Volusia,29.2028,-81.0495,y14,Daytona State College;GA,Whitfield,34.7742,-85.0028,y13,Dalton State College;FL,Volusia,29.2028,-81.0495,y14,Daytona State College;GA,Whitfield,34.7742,-85.0028,y13,Dalton State College
-DSU|ND,Stark,46.8829,-102.7997,y11,Dickinson State University;ND,Stark,46.8829,-102.7997,y11,Dickinson State University;ND,Stark,46.8829,-102.7997,y11,Dickinson State University;ND,Stark,46.8829,-102.7997,y11,Dickinson State University
-DSCC|TN,Dyer,36.0476,-89.3908,y11,Dyersburg State Community College;TN,Dyer,36.0476,-89.3908,y11,Dyersburg State Community College;TN,Dyer,36.0476,-89.3908,y11,Dyersburg State Community College;TN,Dyer,36.0476,-89.3908,y11,Dyersburg State Community College
+DSPT|CA,Alameda,37.8811,-122.2646,y8,Dominican School of Philosophy & Theology
+DSC|FL,Volusia,29.2028,-81.0495,y14,Daytona State College;GA,Whitfield,34.7742,-85.0028,y13,Dalton State College
+DSU|ND,Stark,46.8829,-102.7997,y11,Dickinson State University
+DSCC|TN,Dyer,36.0476,-89.3908,y11,Dyersburg State Community College

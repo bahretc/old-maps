@@ -330,7 +330,7 @@ Bingham Mills|NY,Columbia,42.1095,-73.8315,0
 Bingham Springs|OR,Umatilla,45.7421,-118.2319,0
 Binghampton|IL,Lee,41.7167,-89.3040,0;TN,Shelby,35.1501,-89.9695,0
 Binghamton|CA,Solano,38.3513,-121.8227,0;NY,Broome,42.0987,-75.9180,16;WI,Outagamie,44.4269,-88.4740,0
-Binghamton University|NY,Broome,42.0891,-75.9685,9;NY,Broome,42.0879,-75.9669,y14;NY,Broome,42.0879,-75.9669,y14;NY,Broome,42.0879,-75.9669,y14;NY,Broome,42.0879,-75.9669,y14
+Binghamton University|NY,Broome,42.0891,-75.9685,9;NY,Broome,42.0879,-75.9669,y14
 Binghamtown|AL,Talladega,33.5801,-86.1869,0;KY,Bell,36.6315,-83.7210,0;SC,Chester,34.6885,-81.0201,x
 Binghamville|VT,Franklin,44.6750,-72.9235,0
 Bingley|NY,Madison,42.9617,-75.8307,0
@@ -341,7 +341,7 @@ Bingo Estates|OH,Summit,40.9708,-81.4947,0
 Bingville|WA,Stevens,48.3849,-117.6300,0
 Binion Heights|AL,Tuscaloosa,33.3929,-87.6125,0
 Binkley|MO,Macon,39.6434,-92.5480,0
-Binnewater|NY,Ulster,41.8565,-74.0854,0;NY,Ulster,41.8576,-74.0857,z9;NY,Ulster,41.8576,-74.0857,z9;NY,Ulster,41.8576,-74.0857,z9
+Binnewater|NY,Ulster,41.8565,-74.0854,0;NY,Ulster,41.8576,-74.0857,z9
 Binney|IL,Madison,38.9900,-89.7273,0
 Binney Junction|CA,Yuba,39.1574,-121.5902,0
 Binnie Hills|IL,Kane,42.1211,-88.3637,0
@@ -548,15 +548,15 @@ Bixford Green|OH,Franklin,39.8741,-82.8717,0
 Bixler|CA,Contra Costa,37.9402,-121.6222,0;MD,Carroll,39.6312,-76.9772,0;OH,Stark,40.6667,-81.4912,x;PA,Perry,40.3704,-77.4025,0
 Bixler Valley Estates|MD,Carroll,39.6815,-76.9700,0
 Bizza Ridge|NC,Cumberland,35.1113,-78.9956,0
-Bishop State Community College|AL,Mobile,30.6940,-88.0570,y11;AL,Mobile,30.6940,-88.0570,y11;AL,Mobile,30.6940,-88.0570,y11;AL,Mobile,30.6940,-88.0570,y11
-Biola University|CA,Los Angeles,33.9062,-118.0144,y13;CA,Los Angeles,33.9062,-118.0144,y13;CA,Los Angeles,33.9062,-118.0144,y13;CA,Los Angeles,33.9062,-118.0144,y13
-Big Sandy Community and Technical College|KY,Floyd,37.6882,-82.7788,y11;KY,Floyd,37.6882,-82.7788,y11;KY,Floyd,37.6882,-82.7788,y11;KY,Floyd,37.6882,-82.7788,y11
-Big Green|NH,Grafton,43.7041,-72.2899,y13,Dartmouth College;NH,Grafton,43.7041,-72.2899,y13,Dartmouth College;NH,Grafton,43.7041,-72.2899,y13,Dartmouth College;NH,Grafton,43.7041,-72.2899,y13,Dartmouth College
-Bismarck State College|ND,Burleigh,46.8215,-100.8165,y11;ND,Burleigh,46.8215,-100.8165,y11;ND,Burleigh,46.8215,-100.8165,y11;ND,Burleigh,46.8215,-100.8165,y11
-Big Red|OH,Licking,40.0715,-82.5233,y11,Denison University;OH,Licking,40.0715,-82.5233,y11,Denison University;OH,Licking,40.0715,-82.5233,y11,Denison University;OH,Licking,40.0715,-82.5233,y11,Denison University
-Big Bend Community College|WA,Grant,47.1837,-119.3257,y11;WA,Grant,47.1837,-119.3257,y11;WA,Grant,47.1837,-119.3257,y11;WA,Grant,47.1837,-119.3257,y11
-Biltmore Ave. Amendment/Downtown Asheville|NC,Buncombe,35.5928,-82.5508,z9;NC,Buncombe,35.5928,-82.5508,z9;NC,Buncombe,35.5928,-82.5508,z9;NC,Buncombe,35.5928,-82.5508,z9
-Big Creek Hydroelectric System|CA,Fresno,37.2276,-119.2355,z9;CA,Fresno,37.2276,-119.2355,z9;CA,Fresno,37.2276,-119.2355,z9
-Biltmore-Cumberland|FL,Polk,28.0411,-81.9424,z9;FL,Polk,28.0411,-81.9424,z9;FL,Polk,28.0411,-81.9424,z9
-Bispham-Wilson|FL,Sarasota,27.2866,-82.5314,z9;FL,Sarasota,27.2866,-82.5314,z9;FL,Sarasota,27.2866,-82.5314,z9
-Big Stone Gap Downtown|VA,Wise,36.8671,-82.7751,z9;VA,Wise,36.8671,-82.7751,z9;VA,Wise,36.8671,-82.7751,z9
+Bishop State Community College|AL,Mobile,30.6940,-88.0570,y11
+Biola University|CA,Los Angeles,33.9062,-118.0144,y13
+Big Sandy Community and Technical College|KY,Floyd,37.6882,-82.7788,y11
+Big Green|NH,Grafton,43.7041,-72.2899,y13,Dartmouth College
+Bismarck State College|ND,Burleigh,46.8215,-100.8165,y11
+Big Red|OH,Licking,40.0715,-82.5233,y11,Denison University
+Big Bend Community College|WA,Grant,47.1837,-119.3257,y11
+Biltmore Ave. Amendment/Downtown Asheville|NC,Buncombe,35.5928,-82.5508,z9
+Big Creek Hydroelectric System|CA,Fresno,37.2276,-119.2355,z9
+Biltmore-Cumberland|FL,Polk,28.0411,-81.9424,z9
+Bispham-Wilson|FL,Sarasota,27.2866,-82.5314,z9
+Big Stone Gap Downtown|VA,Wise,36.8671,-82.7751,z9

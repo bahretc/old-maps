@@ -1,7 +1,7 @@
-NWFSC|FL,Okaloosa,30.5400,-86.4746,y11,Northwest Florida State College;FL,Okaloosa,30.5400,-86.4746,y11,Northwest Florida State College;FL,Okaloosa,30.5400,-86.4746,y11,Northwest Florida State College;FL,Okaloosa,30.5400,-86.4746,y11,Northwest Florida State College
-NWKTC|KS,Sherman,39.3464,-101.7002,y8,Fort Hays State University-Northwest Kansas Technical College;KS,Sherman,39.3464,-101.7002,y8,Fort Hays State University-Northwest Kansas Technical College;KS,Sherman,39.3464,-101.7002,y8,Fort Hays State University-Northwest Kansas Technical College;KS,Sherman,39.3464,-101.7002,y8,Fort Hays State University-Northwest Kansas Technical College
-NwSU|LA,Natchitoches,31.7507,-93.0978,y13,Northwestern State University of Louisiana;LA,Natchitoches,31.7507,-93.0978,y13,Northwestern State University of Louisiana;LA,Natchitoches,31.7507,-93.0978,y13,Northwestern State University of Louisiana;LA,Natchitoches,31.7507,-93.0978,y13,Northwestern State University of Louisiana
-NWTC|MN,Beltrami,47.4527,-94.8540,y8,Northwest Technical College;WI,Brown,44.5265,-88.1057,y14,Northeast Wisconsin Technical College;MN,Beltrami,47.4527,-94.8540,y8,Northwest Technical College;WI,Brown,44.5265,-88.1057,y14,Northeast Wisconsin Technical College;MN,Beltrami,47.4527,-94.8540,y8,Northwest Technical College;WI,Brown,44.5265,-88.1057,y14,Northeast Wisconsin Technical College;MN,Beltrami,47.4527,-94.8540,y8,Northwest Technical College;WI,Brown,44.5265,-88.1057,y14,Northeast Wisconsin Technical College
-NWCC|MS,Tate,34.6255,-89.9695,y13,Northwest Mississippi Community College;MS,Tate,34.6255,-89.9695,y13,Northwest Mississippi Community College;MS,Tate,34.6255,-89.9695,y13,Northwest Mississippi Community College;MS,Tate,34.6255,-89.9695,y13,Northwest Mississippi Community College
-NWOSU|OK,Woods,36.7967,-98.6677,y11,Northwestern Oklahoma State University;OK,Woods,36.7967,-98.6677,y11,Northwestern Oklahoma State University;OK,Woods,36.7967,-98.6677,y11,Northwestern Oklahoma State University;OK,Woods,36.7967,-98.6677,y11,Northwestern Oklahoma State University
-NWACC|AR,Benton,36.3577,-94.1729,y13,NorthWest Arkansas Community College;AR,Benton,36.3577,-94.1729,y13,NorthWest Arkansas Community College;AR,Benton,36.3577,-94.1729,y13,NorthWest Arkansas Community College;AR,Benton,36.3577,-94.1729,y13,NorthWest Arkansas Community College
+NWFSC|FL,Okaloosa,30.5400,-86.4746,y11,Northwest Florida State College
+NWKTC|KS,Sherman,39.3464,-101.7002,y8,Fort Hays State University-Northwest Kansas Technical College
+NwSU|LA,Natchitoches,31.7507,-93.0978,y13,Northwestern State University of Louisiana
+NWTC|MN,Beltrami,47.4527,-94.8540,y8,Northwest Technical College;WI,Brown,44.5265,-88.1057,y14,Northeast Wisconsin Technical College
+NWCC|MS,Tate,34.6255,-89.9695,y13,Northwest Mississippi Community College
+NWOSU|OK,Woods,36.7967,-98.6677,y11,Northwestern Oklahoma State University
+NWACC|AR,Benton,36.3577,-94.1729,y13,NorthWest Arkansas Community College

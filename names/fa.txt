@@ -102,7 +102,7 @@ Fairfax Park|VA,Fairfax,38.7776,-77.2405,0
 Fairfax Station|VA,Fairfax,38.8009,-77.3255,13
 Fairfax Village|DC,District of Columbia,38.8621,-76.9511,0;IL,Cook,42.0778,-88.0317,0
 Fairfax Woods|NC,Mecklenburg,35.2693,-80.7751,0;VA,Fairfax (city),38.8607,-77.3139,0
-Fairfield|AL,Covington,31.2518,-86.6455,0;AL,Jackson,34.7662,-85.9986,x;AL,Jefferson,33.4859,-86.9119,13;AL,Jefferson,33.5629,-86.7980,0;AL,Lawrence,34.4743,-87.1931,0;AR,Jefferson,34.2126,-91.8951,0;CA,Solano,38.2494,-122.0400,17;CT,Greater Bridgeport,41.1412,-73.2637,0;DE,New Castle,39.6959,-75.7705,0;FL,Hillsborough,27.9794,-82.4441,0;FL,Marion,29.3669,-82.2512,0;GA,Chatham,32.0327,-81.0907,0;GA,Clarke,33.9432,-83.4974,0;GA,DeKalb,33.9545,-84.3374,0;GA,Dougherty,31.6082,-84.2327,0;GA,Newton,33.5932,-83.8224,0;IA,Jefferson,41.0086,-91.9627,13;ID,Camas,43.3466,-114.7917,9;IL,Lake,42.2192,-88.0615,0;IL,Wayne,38.3789,-88.3598,12;IN,Franklin,39.5187,-84.9955,0;KY,Breckinridge,37.6714,-86.2872,0;KY,Nelson,37.9337,-85.3836,7;LA,Caddo,32.4565,-93.7630,0;LA,Grant,31.5807,-92.5907,0;MD,Baltimore (city),39.2379,-76.5791,0;MD,Carroll,39.5523,-76.9872,0;MD,Wicomico,38.3715,-75.5660,0;ME,Somerset,44.5884,-69.5987,10;MI,Lenawee,41.8128,-84.0411,0;MN,Swift,45.3839,-95.9737,0;MO,Benton,38.1514,-93.3944,x;MS,Union,34.4220,-88.8417,0;MT,Teton,47.6147,-111.9803,10;NC,Guilford,36.1001,-79.8186,0;NC,Hyde,35.5413,-76.2244,12;NC,Johnston,35.5193,-78.3164,0;NC,Union,35.0604,-80.3873,0;ND,Billings,47.1895,-103.2221,0;NE,Clay,40.4317,-98.1059,8;NJ,Essex,40.8837,-74.3060,0;NJ,Monmouth,40.2054,-74.2138,0;NY,Herkimer,43.1373,-74.9132,0;NY,Tioga,42.2326,-76.2785,0;OH,Butler,39.3459,-84.5605,15;OH,Jefferson,40.4401,-80.8145,0;OH,Miami,40.0636,-84.2547,0;OK,Adair,35.8473,-94.6124,12;OR,Marion,45.1346,-123.0062,0;PA,Adams,39.7873,-77.3686,9;PA,Erie,42.1687,-80.0017,0;PA,Washington,40.0134,-80.0712,0;TN,Bedford,35.5667,-86.2853,0;TN,Blount,35.7634,-83.8682,0;TN,Greene,36.1723,-82.8124,0;TN,Hickman,35.8348,-87.4328,0;TN,Sumner,36.6198,-86.3455,9;TX,Freestone,31.7246,-96.1652,12;UT,Salt Lake,40.7786,-111.9319,0;UT,Utah,40.2622,-112.0930,7;VA,Clarke,39.2048,-77.9611,0;VA,Rockbridge,37.8793,-79.2895,9;VA,Salem (city),37.2768,-80.0353,0;VT,Franklin,44.8020,-72.9457,0;WA,Spokane,47.3852,-117.1716,9;WI,Walworth,42.6331,-88.7765,0;NC,Hyde,35.5415,-76.2270,z9;NC,Hyde,35.5415,-76.2270,z9;NC,Hyde,35.5415,-76.2270,z9
+Fairfield|AL,Covington,31.2518,-86.6455,0;AL,Jackson,34.7662,-85.9986,x;AL,Jefferson,33.4859,-86.9119,13;AL,Jefferson,33.5629,-86.7980,0;AL,Lawrence,34.4743,-87.1931,0;AR,Jefferson,34.2126,-91.8951,0;CA,Solano,38.2494,-122.0400,17;CT,Greater Bridgeport,41.1412,-73.2637,0;DE,New Castle,39.6959,-75.7705,0;FL,Hillsborough,27.9794,-82.4441,0;FL,Marion,29.3669,-82.2512,0;GA,Chatham,32.0327,-81.0907,0;GA,Clarke,33.9432,-83.4974,0;GA,DeKalb,33.9545,-84.3374,0;GA,Dougherty,31.6082,-84.2327,0;GA,Newton,33.5932,-83.8224,0;IA,Jefferson,41.0086,-91.9627,13;ID,Camas,43.3466,-114.7917,9;IL,Lake,42.2192,-88.0615,0;IL,Wayne,38.3789,-88.3598,12;IN,Franklin,39.5187,-84.9955,0;KY,Breckinridge,37.6714,-86.2872,0;KY,Nelson,37.9337,-85.3836,7;LA,Caddo,32.4565,-93.7630,0;LA,Grant,31.5807,-92.5907,0;MD,Baltimore (city),39.2379,-76.5791,0;MD,Carroll,39.5523,-76.9872,0;MD,Wicomico,38.3715,-75.5660,0;ME,Somerset,44.5884,-69.5987,10;MI,Lenawee,41.8128,-84.0411,0;MN,Swift,45.3839,-95.9737,0;MO,Benton,38.1514,-93.3944,x;MS,Union,34.4220,-88.8417,0;MT,Teton,47.6147,-111.9803,10;NC,Guilford,36.1001,-79.8186,0;NC,Hyde,35.5413,-76.2244,12;NC,Johnston,35.5193,-78.3164,0;NC,Union,35.0604,-80.3873,0;ND,Billings,47.1895,-103.2221,0;NE,Clay,40.4317,-98.1059,8;NJ,Essex,40.8837,-74.3060,0;NJ,Monmouth,40.2054,-74.2138,0;NY,Herkimer,43.1373,-74.9132,0;NY,Tioga,42.2326,-76.2785,0;OH,Butler,39.3459,-84.5605,15;OH,Jefferson,40.4401,-80.8145,0;OH,Miami,40.0636,-84.2547,0;OK,Adair,35.8473,-94.6124,12;OR,Marion,45.1346,-123.0062,0;PA,Adams,39.7873,-77.3686,9;PA,Erie,42.1687,-80.0017,0;PA,Washington,40.0134,-80.0712,0;TN,Bedford,35.5667,-86.2853,0;TN,Blount,35.7634,-83.8682,0;TN,Greene,36.1723,-82.8124,0;TN,Hickman,35.8348,-87.4328,0;TN,Sumner,36.6198,-86.3455,9;TX,Freestone,31.7246,-96.1652,12;UT,Salt Lake,40.7786,-111.9319,0;UT,Utah,40.2622,-112.0930,7;VA,Clarke,39.2048,-77.9611,0;VA,Rockbridge,37.8793,-79.2895,9;VA,Salem (city),37.2768,-80.0353,0;VT,Franklin,44.8020,-72.9457,0;WA,Spokane,47.3852,-117.1716,9;WI,Walworth,42.6331,-88.7765,0;NC,Hyde,35.5415,-76.2270,z9
 Fairfield Acres|OH,Gallia,38.8251,-82.2757,0;SC,Anderson,34.4918,-82.6068,0;SC,Anderson,34.5195,-82.8276,0;SC,Greenville,34.7732,-82.3943,0;TN,Hamblen,36.2629,-83.2377,0;UT,Weber,41.3188,-111.9769,0
 Fairfield Arms|SC,Richland,34.0599,-81.0279,0
 Fairfield Bay|AR,Van Buren,35.5942,-92.2779,11
@@ -127,7 +127,7 @@ Fairfield Mountains|NC,Rutherford,35.4657,-82.1915,0
 Fairfield Park|NC,Person,36.4126,-78.9936,0;VA,Pittsylvania,36.6607,-79.4172,0
 Fairfield Plantation|GA,Carroll,33.6447,-84.9284,11;NC,Union,35.1376,-80.6309,0
 Fairfield Terrace|SC,Richland,34.0793,-81.0276,0
-Fairfield University|CT,Greater Bridgeport,41.1590,-73.2571,8;CT,Greater Bridgeport,41.1577,-73.2559,y13;CT,Greater Bridgeport,41.1577,-73.2559,y13;CT,Greater Bridgeport,41.1577,-73.2559,y13;CT,Greater Bridgeport,41.1577,-73.2559,y13
+Fairfield University|CT,Greater Bridgeport,41.1590,-73.2571,8;CT,Greater Bridgeport,41.1577,-73.2559,y13
 Fairfield Village|AL,Jefferson,33.4754,-86.9125,0;FL,Hillsborough,28.0463,-82.5304,0
 Fairfields|MD,Cecil,39.6876,-75.9649,0;VA,Campbell,37.2982,-79.2514,0
 Fairfiled|PA,Lancaster,39.7848,-76.2244,0
@@ -173,7 +173,7 @@ Fairman|AR,Pulaski,34.7790,-92.2121,0;IL,Marion,38.6778,-89.1048,0
 Fairmead|CA,Madera,37.0763,-120.1929,12
 Fairmeade|KY,Jefferson,38.2490,-85.6338,0
 Fairmeadows|NC,Mecklenburg,35.1485,-80.8442,0
-Fairmont|CA,Los Angeles,34.7347,-118.4248,0;IL,Madison,38.9089,-90.2143,0;IL,Will,41.5561,-88.0592,10;KS,Riley,39.1769,-96.5489,0;KY,Webster,37.4600,-87.8500,0;LA,East Baton Rouge,30.4363,-91.0376,0;MD,Harford,39.5218,-76.3330,0;MN,Martin,43.6522,-94.4611,13;MO,Clark,40.3314,-91.9099,0;NC,Robeson,34.4968,-79.1142,11;NC,Wake,35.7896,-78.6664,0;NE,Fillmore,40.6370,-97.5853,9;OH,Guernsey,40.0134,-81.5637,0;OK,Garfield,36.3556,-97.7056,7;PA,Fayette,39.9415,-79.4411,0;SC,Spartanburg,34.8993,-82.0579,0;TN,Rutherford,35.9206,-86.3864,0;TX,Floyd,34.2531,-101.0599,0;UT,Weber,41.2408,-111.9027,0;WA,Jefferson,47.9929,-122.8660,0;WA,Snohomish,47.9020,-122.2543,0;WV,Marion,39.4851,-80.1426,14;NC,Robeson,34.4964,-79.1142,z9;NC,Robeson,34.4964,-79.1142,z9;VA,Richmond (city),37.5436,-77.4126,z9;NC,Robeson,34.4964,-79.1142,z9;VA,Richmond (city),37.5436,-77.4126,z9;NC,Robeson,34.4964,-79.1142,z9;VA,Richmond (city),37.5436,-77.4126,z9
+Fairmont|CA,Los Angeles,34.7347,-118.4248,0;IL,Madison,38.9089,-90.2143,0;IL,Will,41.5561,-88.0592,10;KS,Riley,39.1769,-96.5489,0;KY,Webster,37.4600,-87.8500,0;LA,East Baton Rouge,30.4363,-91.0376,0;MD,Harford,39.5218,-76.3330,0;MN,Martin,43.6522,-94.4611,13;MO,Clark,40.3314,-91.9099,0;NC,Robeson,34.4968,-79.1142,11;NC,Wake,35.7896,-78.6664,0;NE,Fillmore,40.6370,-97.5853,9;OH,Guernsey,40.0134,-81.5637,0;OK,Garfield,36.3556,-97.7056,7;PA,Fayette,39.9415,-79.4411,0;SC,Spartanburg,34.8993,-82.0579,0;TN,Rutherford,35.9206,-86.3864,0;TX,Floyd,34.2531,-101.0599,0;UT,Weber,41.2408,-111.9027,0;WA,Jefferson,47.9929,-122.8660,0;WA,Snohomish,47.9020,-122.2543,0;WV,Marion,39.4851,-80.1426,14;NC,Robeson,34.4964,-79.1142,z9;VA,Richmond (city),37.5436,-77.4126,z9
 Fairmont City|IL,St. Clair,38.6498,-90.0932,11;PA,Clarion,41.0081,-79.3131,0
 Fairmont Estates|MN,Martin,43.6680,-94.4433,0
 Fairmont Hot Springs|MT,Silver Bow,46.0430,-112.8100,0
@@ -277,7 +277,7 @@ Fairyland|TN,Cumberland,35.9126,-85.0513,0
 Fairylawn|ID,Owyhee,42.5696,-116.9893,0
 Fairystone|GA,Bibb,32.7190,-83.7069,0
 Fairywood|PA,Allegheny,40.4503,-80.0839,0
-Faison|NC,Duplin,35.1163,-78.1361,10;NC,Duplin,35.1173,-78.1371,z9;NC,Duplin,35.1173,-78.1371,z9;NC,Duplin,35.1173,-78.1371,z9;NC,Duplin,35.1173,-78.1371,z9
+Faison|NC,Duplin,35.1163,-78.1361,10;NC,Duplin,35.1173,-78.1371,z9
 Faisonia|MS,Sunflower,33.5057,-90.6320,0
 Faisons|NC,Northampton,36.4446,-77.3247,0
 Faith|AR,Jefferson,34.1037,-92.1035,0;MN,Norman,47.2869,-96.0989,0;MO,Miller,38.0545,-92.3977,0;NC,Rowan,35.5871,-80.4628,10;SD,Meade,45.0230,-102.0360,8
@@ -317,7 +317,7 @@ Falfa|AZ,Maricopa,33.3462,-111.8326,0;CO,La Plata,37.2131,-107.7909,0
 Falfurrias|TX,Brooks,27.2270,-98.1442,12
 Falk Mill|MO,Dent,37.4395,-91.3010,x
 Falkirk|ND,McLean,47.3619,-101.0946,0
-Falkland|NC,Pitt,35.6993,-77.5130,6;NC,Pitt,35.6974,-77.5126,z9;NC,Pitt,35.6974,-77.5126,z9;NC,Pitt,35.6974,-77.5126,z9;NC,Pitt,35.6974,-77.5126,z9
+Falkland|NC,Pitt,35.6993,-77.5130,6;NC,Pitt,35.6974,-77.5126,z9
 Falkner|AL,Elmore,32.6954,-86.0502,0;MS,Tippah,34.8420,-88.9342,9
 Falkville|AL,Morgan,34.3684,-86.9086,10
 Fall Branch|TN,Washington,36.4182,-82.6238,12
@@ -388,7 +388,7 @@ Fallsville|AR,Newton,35.7765,-93.4655,0;OH,Highland,39.2923,-83.6313,x
 Fallswood|MD,Baltimore,39.4459,-76.6791,0
 Fallville|VA,Grayson,36.7457,-81.1031,0
 Falman|TX,San Patricio,27.9293,-97.1735,6
-Falmouth|FL,Suwannee,30.3630,-83.1312,0;IL,Jasper,39.0548,-88.1456,0;IN,Rush,39.7009,-85.3011,0;KY,Pendleton,38.6767,-84.3302,11;MA,Barnstable,41.5515,-70.6148,10;ME,Cumberland,43.7295,-70.2420,11;MI,Missaukee,44.2433,-85.0870,9;PA,Lancaster,40.1295,-76.7139,9;VA,Stafford,38.3240,-77.4683,11;VA,Stafford,38.3242,-77.4660,z9;VA,Stafford,38.3242,-77.4660,z9;VA,Stafford,38.3242,-77.4660,z9
+Falmouth|FL,Suwannee,30.3630,-83.1312,0;IL,Jasper,39.0548,-88.1456,0;IN,Rush,39.7009,-85.3011,0;KY,Pendleton,38.6767,-84.3302,11;MA,Barnstable,41.5515,-70.6148,10;ME,Cumberland,43.7295,-70.2420,11;MI,Missaukee,44.2433,-85.0870,9;PA,Lancaster,40.1295,-76.7139,9;VA,Stafford,38.3240,-77.4683,11;VA,Stafford,38.3242,-77.4660,z9
 Falmouth Bridge|VA,Stafford,38.3195,-77.4726,0
 Falmouth Foreside|ME,Cumberland,43.7348,-70.2078,10
 Falmouth Heights|MA,Barnstable,41.5459,-70.5953,0;VA,Stafford,38.3360,-77.4552,0
@@ -533,7 +533,7 @@ Farming|MN,Stearns,45.5152,-94.5981,0
 Farming Ridge|PA,Berks,40.3282,-75.8361,0
 Farmingdale|IL,Sangamon,39.8228,-89.8062,0;ME,Kennebec,44.2445,-69.7714,11;NJ,Cumberland,39.3762,-75.1096,0;NJ,Monmouth,40.1965,-74.1685,11;NY,Nassau,40.7326,-73.4454,13;NY,Orange,41.4004,-74.2363,0;SD,Pennington,43.9592,-102.8838,0;VA,Roanoke,37.2571,-80.0392,0;VT,Addison,43.9648,-73.1351,0
 Farmingdale Estates|MD,Montgomery,39.1559,-77.2747,0
-Farmington|AR,Washington,36.0420,-94.2472,13;CA,San Joaquin,37.9299,-121.0002,11;CT,Capitol,41.7198,-72.8320,0;DE,Kent,38.8693,-75.5785,7;FL,Hillsborough,28.0961,-82.5815,0;GA,Cherokee,34.1207,-84.4644,0;GA,Columbia,33.5090,-82.1171,0;GA,Muscogee,32.5196,-84.8772,0;GA,Oconee,33.7762,-83.4235,0;IA,Van Buren,40.6403,-91.7429,9;IL,Fulton,40.6981,-90.0059,11;IL,Kane,41.9447,-88.3159,0;IL,Lake,42.1686,-88.0442,0;IL,Will,41.7206,-88.1153,0;IN,Rush,39.6181,-85.3589,0;KS,Atchison,39.5186,-95.3097,0;KY,Graves,36.6695,-88.5259,10;MD,Cecil,39.6787,-76.0322,0;MD,Harford,39.6320,-76.5394,0;ME,Franklin,44.6706,-70.1512,11;MI,Oakland,42.4645,-83.3763,13;MN,Dakota,44.6402,-93.1435,15;MO,St. Francois,37.7809,-90.4218,14;MS,Alcorn,34.9301,-88.4523,11;MT,Teton,47.8869,-112.1689,0;NC,Davie,36.0157,-80.5323,10;NC,Nash,35.9399,-77.8414,0;ND,Richland,46.2677,-96.7515,0;NH,Strafford,43.3898,-71.0651,12;NM,San Juan,36.7281,-108.2187,15;NY,Ontario,42.9837,-77.3258,0;NY,Ontario,43.0320,-77.3322,0;OH,Belmont,40.1087,-80.8229,0;OH,Trumbull,41.3906,-80.9545,0;OR,Washington,45.4490,-122.9479,0;PA,Berks,40.5287,-75.6696,0;PA,Fayette,39.8073,-79.5656,11;PA,Lehigh,40.5904,-75.4318,0;SC,Charleston,32.7274,-79.9526,0;TN,Knox,35.8681,-84.0696,0;TN,Marshall,35.5012,-86.7108,0;TN,Williamson,35.9809,-86.8756,0;TX,Grayson,33.4690,-96.6453,0;UT,Davis,40.9805,-111.8874,15;VA,Albemarle,38.0512,-78.5442,0;VA,Roanoke,37.2293,-80.0234,0;WA,Whitman,47.0893,-117.0441,7;WI,Jefferson,43.0761,-88.6720,0;WV,Marion,39.5129,-80.2490,9;NC,Davie,36.0159,-80.5325,z9;NC,Davie,36.0159,-80.5325,z9;NC,Davie,36.0159,-80.5325,z9;NC,Davie,36.0159,-80.5325,z9
+Farmington|AR,Washington,36.0420,-94.2472,13;CA,San Joaquin,37.9299,-121.0002,11;CT,Capitol,41.7198,-72.8320,0;DE,Kent,38.8693,-75.5785,7;FL,Hillsborough,28.0961,-82.5815,0;GA,Cherokee,34.1207,-84.4644,0;GA,Columbia,33.5090,-82.1171,0;GA,Muscogee,32.5196,-84.8772,0;GA,Oconee,33.7762,-83.4235,0;IA,Van Buren,40.6403,-91.7429,9;IL,Fulton,40.6981,-90.0059,11;IL,Kane,41.9447,-88.3159,0;IL,Lake,42.1686,-88.0442,0;IL,Will,41.7206,-88.1153,0;IN,Rush,39.6181,-85.3589,0;KS,Atchison,39.5186,-95.3097,0;KY,Graves,36.6695,-88.5259,10;MD,Cecil,39.6787,-76.0322,0;MD,Harford,39.6320,-76.5394,0;ME,Franklin,44.6706,-70.1512,11;MI,Oakland,42.4645,-83.3763,13;MN,Dakota,44.6402,-93.1435,15;MO,St. Francois,37.7809,-90.4218,14;MS,Alcorn,34.9301,-88.4523,11;MT,Teton,47.8869,-112.1689,0;NC,Davie,36.0157,-80.5323,10;NC,Nash,35.9399,-77.8414,0;ND,Richland,46.2677,-96.7515,0;NH,Strafford,43.3898,-71.0651,12;NM,San Juan,36.7281,-108.2187,15;NY,Ontario,42.9837,-77.3258,0;NY,Ontario,43.0320,-77.3322,0;OH,Belmont,40.1087,-80.8229,0;OH,Trumbull,41.3906,-80.9545,0;OR,Washington,45.4490,-122.9479,0;PA,Berks,40.5287,-75.6696,0;PA,Fayette,39.8073,-79.5656,11;PA,Lehigh,40.5904,-75.4318,0;SC,Charleston,32.7274,-79.9526,0;TN,Knox,35.8681,-84.0696,0;TN,Marshall,35.5012,-86.7108,0;TN,Williamson,35.9809,-86.8756,0;TX,Grayson,33.4690,-96.6453,0;UT,Davis,40.9805,-111.8874,15;VA,Albemarle,38.0512,-78.5442,0;VA,Roanoke,37.2293,-80.0234,0;WA,Whitman,47.0893,-117.0441,7;WI,Jefferson,43.0761,-88.6720,0;WV,Marion,39.5129,-80.2490,9;NC,Davie,36.0159,-80.5325,z9
 Farmington Acres|MI,Oakland,42.4450,-83.3855,0;SC,Greenville,34.8682,-82.4590,0
 Farmington Bay|UT,Davis,40.9613,-111.8841,0
 Farmington Estates|TN,Rutherford,35.9009,-86.3433,0
@@ -557,7 +557,7 @@ Farmstead|GA,Cobb,33.8854,-84.4852,0
 Farmsville|IL,Woodford,40.6209,-89.2398,x
 Farmton|FL,Volusia,28.8469,-81.0606,0
 Farmview|AL,Limestone,34.7848,-87.0042,0;VA,Montgomery,37.1960,-80.4087,0
-Farmville|AL,Lee,32.6660,-85.4899,0;AR,Bradley,33.5157,-92.1904,0;GA,Gordon,34.4484,-84.8444,0;KY,Fleming,38.2688,-83.6108,x;NC,Chatham,35.5707,-79.2200,0;NC,Pitt,35.5954,-77.5852,12;TN,Henderson,35.8098,-88.3056,x;VA,Prince Edward,37.3021,-78.3919,13;NC,Pitt,35.5979,-77.5867,z9;NC,Pitt,35.5979,-77.5867,z9;VA,Prince Edward,37.3018,-78.3966,z9;NC,Pitt,35.5979,-77.5867,z9;VA,Prince Edward,37.3018,-78.3966,z9;NC,Pitt,35.5979,-77.5867,z9;VA,Prince Edward,37.3018,-78.3966,z9
+Farmville|AL,Lee,32.6660,-85.4899,0;AR,Bradley,33.5157,-92.1904,0;GA,Gordon,34.4484,-84.8444,0;KY,Fleming,38.2688,-83.6108,x;NC,Chatham,35.5707,-79.2200,0;NC,Pitt,35.5954,-77.5852,12;TN,Henderson,35.8098,-88.3056,x;VA,Prince Edward,37.3021,-78.3919,13;NC,Pitt,35.5979,-77.5867,z9;VA,Prince Edward,37.3018,-78.3966,z9
 Farmville Estates|VA,James City,37.3658,-76.7719,0
 Farmwood|NC,Mecklenburg,35.1779,-80.6845,0;SC,Florence,34.1779,-79.8859,0
 Farnam|NE,Dawson,40.7058,-100.2149,8
@@ -642,7 +642,7 @@ Faulkenburg Heights|FL,Hillsborough,27.9832,-82.3362,0
 Faulkland|DE,New Castle,39.7476,-75.6355,0
 Faulkland Heights|DE,New Castle,39.7432,-75.6302,0
 Faulkland Woods|DE,New Castle,39.7487,-75.6372,0
-Faulkner|IA,Franklin,42.6153,-93.0860,0;KS,Cherokee,37.1015,-95.0116,0;MA,Middlesex,42.4293,-71.0551,0;MD,Charles,38.4390,-76.9783,0;TX,Lamar,33.8590,-95.3402,0;WV,Randolph,38.9096,-79.7265,0;AL,Montgomery,32.3842,-86.2164,y11,Faulkner University;AL,Montgomery,32.3842,-86.2164,y11,Faulkner University;AL,Montgomery,32.3842,-86.2164,y11,Faulkner University;AL,Montgomery,32.3842,-86.2164,y11,Faulkner University
+Faulkner|IA,Franklin,42.6153,-93.0860,0;KS,Cherokee,37.1015,-95.0116,0;MA,Middlesex,42.4293,-71.0551,0;MD,Charles,38.4390,-76.9783,0;TX,Lamar,33.8590,-95.3402,0;WV,Randolph,38.9096,-79.7265,0;AL,Montgomery,32.3842,-86.2164,y11,Faulkner University
 Faulkner County|AR,,35.147,-92.332,c
 Faulkner Crossroads|NC,Vance,36.3163,-78.3619,0
 Faulkner Ridge|MD,Howard,39.2237,-76.8775,0
@@ -715,34 +715,34 @@ Faysville|TX,Hidalgo,26.4103,-98.1353,0
 Fayville|IL,Alexander,37.1648,-89.4268,0;MA,Worcester,42.2945,-71.5056,0;NY,Saratoga,43.1470,-74.1204,0;VT,Bennington,43.0062,-73.1115,0
 Faywood|KY,Woodford,38.1029,-84.6416,0;NM,Grant,32.5642,-108.0242,x;NM,Grant,32.6246,-107.8753,8
 Fazende|LA,St. Bernard,29.9377,-89.9898,x
-Faulkner University|AL,Montgomery,32.3842,-86.2164,y11;AL,Montgomery,32.3842,-86.2164,y11;AL,Montgomery,32.3842,-86.2164,y11;AL,Montgomery,32.3842,-86.2164,y11
-FAMU|FL,Leon,30.4285,-84.2902,y13,Florida Agricultural and Mechanical University;FL,Leon,30.4285,-84.2902,y13,Florida Agricultural and Mechanical University;FL,Leon,30.4285,-84.2902,y13,Florida Agricultural and Mechanical University;FL,Leon,30.4285,-84.2902,y13,Florida Agricultural and Mechanical University
-FAMU Rattlers|FL,Leon,30.4285,-84.2902,y13,Florida Agricultural and Mechanical University;FL,Leon,30.4285,-84.2902,y13,Florida Agricultural and Mechanical University;FL,Leon,30.4285,-84.2902,y13,Florida Agricultural and Mechanical University;FL,Leon,30.4285,-84.2902,y13,Florida Agricultural and Mechanical University
-FAU|FL,Palm Beach,26.3724,-80.1030,y15,Florida Atlantic University;FL,Palm Beach,26.3724,-80.1030,y15,Florida Atlantic University;FL,Palm Beach,26.3724,-80.1030,y15,Florida Atlantic University;FL,Palm Beach,26.3724,-80.1030,y15,Florida Atlantic University
-Faith Baptist Bible College and Theological Seminary|IA,Polk,41.7371,-93.6244,y8;IA,Polk,41.7371,-93.6244,y8;IA,Polk,41.7371,-93.6244,y8;IA,Polk,41.7371,-93.6244,y8
-Fairleigh Dickinson University-Metropolitan Campus|NJ,Bergen,40.8972,-74.0290,y13;NJ,Bergen,40.8972,-74.0290,y13;NJ,Bergen,40.8972,-74.0290,y13;NJ,Bergen,40.8972,-74.0290,y13
-Fairleigh Dickinson University-Florham Campus|NJ,Morris,40.7745,-74.4321,y11;NJ,Morris,40.7745,-74.4321,y11;NJ,Morris,40.7745,-74.4321,y11;NJ,Morris,40.7745,-74.4321,y11
-Fashion Institute of Technology|NY,New York,40.7473,-73.9948,y13;NY,New York,40.7473,-73.9948,y13;NY,New York,40.7473,-73.9948,y13;NY,New York,40.7473,-73.9948,y13
-Farmingdale State College|NY,Suffolk,40.7542,-73.4283,y14;NY,Suffolk,40.7542,-73.4283,y14;NY,Suffolk,40.7542,-73.4283,y14;NY,Suffolk,40.7542,-73.4283,y14
-Fayetteville Technical Community College|NC,Cumberland,35.0689,-78.9266,y14;NC,Cumberland,35.0689,-78.9266,y14;NC,Cumberland,35.0689,-78.9266,y14;NC,Cumberland,35.0689,-78.9266,y14
-Fayetteville State University|NC,Cumberland,35.0736,-78.8917,y13;NC,Cumberland,35.0736,-78.8917,y13;NC,Cumberland,35.0736,-78.8917,y13;NC,Cumberland,35.0736,-78.8917,y13
-FandM|PA,Lancaster,40.0480,-76.3190,y11,Franklin and Marshall College;PA,Lancaster,40.0480,-76.3190,y11,Franklin and Marshall College;PA,Lancaster,40.0480,-76.3190,y11,Franklin and Marshall College;PA,Lancaster,40.0480,-76.3190,y11,Franklin and Marshall College
-Fairmont State University|WV,Marion,39.4831,-80.1624,y11;WV,Marion,39.4831,-80.1624,y11;WV,Marion,39.4831,-80.1624,y11;WV,Marion,39.4831,-80.1624,y11
-Fairmont State College|WV,Marion,39.4831,-80.1624,y11,Fairmont State University;WV,Marion,39.4831,-80.1624,y11,Fairmont State University;WV,Marion,39.4831,-80.1624,y11,Fairmont State University;WV,Marion,39.4831,-80.1624,y11,Fairmont State University
-Faith International University|WA,Pierce,47.2802,-122.5169,y8;WA,Pierce,47.2802,-122.5169,y8;WA,Pierce,47.2802,-122.5169,y8;WA,Pierce,47.2802,-122.5169,y8
-Faith Seminary|WA,Pierce,47.2802,-122.5169,y8,Faith International University;WA,Pierce,47.2802,-122.5169,y8,Faith International University;WA,Pierce,47.2802,-122.5169,y8,Faith International University;WA,Pierce,47.2802,-122.5169,y8,Faith International University
-Family of Faith Christian University|OK,Pottawatomie,35.4622,-96.9014,y8;OK,Pottawatomie,35.4622,-96.9014,y8;OK,Pottawatomie,35.4622,-96.9014,y8;OK,Pottawatomie,35.4622,-96.9014,y8
-Family of Faith College|OK,Pottawatomie,35.4622,-96.9014,y8,Family of Faith Christian University;OK,Pottawatomie,35.4622,-96.9014,y8,Family of Faith Christian University;OK,Pottawatomie,35.4622,-96.9014,y8,Family of Faith Christian University;OK,Pottawatomie,35.4622,-96.9014,y8,Family of Faith Christian University
-Faith Theological Seminary and Christian College|FL,Hillsborough,28.0188,-82.5824,y8;FL,Hillsborough,28.0188,-82.5824,y8;FL,Hillsborough,28.0188,-82.5824,y8;FL,Hillsborough,28.0188,-82.5824,y8
-Faith Outreach Center|FL,Hillsborough,28.0188,-82.5824,y8,Faith Theological Seminary and Christian College;FL,Hillsborough,28.0188,-82.5824,y8,Faith Theological Seminary and Christian College;FL,Hillsborough,28.0188,-82.5824,y8,Faith Theological Seminary and Christian College;FL,Hillsborough,28.0188,-82.5824,y8,Faith Theological Seminary and Christian College
-Fayetteville Downtown|NC,Cumberland,35.0528,-78.8770,z9;NC,Cumberland,35.0528,-78.8770,z9;NC,Cumberland,35.0528,-78.8770,z9;NC,Cumberland,35.0528,-78.8770,z9
-Fayetteville Veterans Admin. Hospital|NC,Cumberland,35.0885,-78.8766,z9;NC,Cumberland,35.0885,-78.8766,z9;NC,Cumberland,35.0885,-78.8766,z9;NC,Cumberland,35.0885,-78.8766,z9
-Fabius Village|NY,Onondaga,42.8347,-75.9864,z9;NY,Onondaga,42.8347,-75.9864,z9;NY,Onondaga,42.8347,-75.9864,z9
-Far Rockaway Beach Bungalow|NY,Queens,40.5959,-73.7580,z9;NY,Queens,40.5959,-73.7580,z9;NY,Queens,40.5959,-73.7580,z9
-Fargo Estate|NY,Erie,42.9005,-78.8869,z9;NY,Erie,42.9005,-78.8869,z9;NY,Erie,42.9005,-78.8869,z9
-Farmington Quaker Crossroads|NY,Ontario,43.0277,-77.3212,z9;NY,Ontario,43.0277,-77.3212,z9;NY,Ontario,43.0277,-77.3212,z9
-Fairlington|VA,Arlington,38.8366,-77.0941,z9;VA,Arlington,38.8366,-77.0941,z9;VA,Arlington,38.8366,-77.0941,z9
-Fairy Stone State Park|VA,Henry,36.7860,-80.0971,z9;VA,Henry,36.7860,-80.0971,z9;VA,Henry,36.7860,-80.0971,z9
-Fall Hill Avenue Medical|VA,Stafford,38.3126,-77.4721,z9;VA,Stafford,38.3126,-77.4721,z9;VA,Stafford,38.3126,-77.4721,z9
-Fan Area|VA,Richmond (city),37.5543,-77.4622,z9;VA,Richmond (city),37.5543,-77.4622,z9;VA,Richmond (city),37.5543,-77.4622,z9
-Fan|VA,Richmond (city),37.5543,-77.4622,z10,The Fan;VA,Richmond (city),37.5543,-77.4622,z10,The Fan
+Faulkner University|AL,Montgomery,32.3842,-86.2164,y11
+FAMU|FL,Leon,30.4285,-84.2902,y13,Florida Agricultural and Mechanical University
+FAMU Rattlers|FL,Leon,30.4285,-84.2902,y13,Florida Agricultural and Mechanical University
+FAU|FL,Palm Beach,26.3724,-80.1030,y15,Florida Atlantic University
+Faith Baptist Bible College and Theological Seminary|IA,Polk,41.7371,-93.6244,y8
+Fairleigh Dickinson University-Metropolitan Campus|NJ,Bergen,40.8972,-74.0290,y13
+Fairleigh Dickinson University-Florham Campus|NJ,Morris,40.7745,-74.4321,y11
+Fashion Institute of Technology|NY,New York,40.7473,-73.9948,y13
+Farmingdale State College|NY,Suffolk,40.7542,-73.4283,y14
+Fayetteville Technical Community College|NC,Cumberland,35.0689,-78.9266,y14
+Fayetteville State University|NC,Cumberland,35.0736,-78.8917,y13
+FandM|PA,Lancaster,40.0480,-76.3190,y11,Franklin and Marshall College
+Fairmont State University|WV,Marion,39.4831,-80.1624,y11
+Fairmont State College|WV,Marion,39.4831,-80.1624,y11,Fairmont State University
+Faith International University|WA,Pierce,47.2802,-122.5169,y8
+Faith Seminary|WA,Pierce,47.2802,-122.5169,y8,Faith International University
+Family of Faith Christian University|OK,Pottawatomie,35.4622,-96.9014,y8
+Family of Faith College|OK,Pottawatomie,35.4622,-96.9014,y8,Family of Faith Christian University
+Faith Theological Seminary and Christian College|FL,Hillsborough,28.0188,-82.5824,y8
+Faith Outreach Center|FL,Hillsborough,28.0188,-82.5824,y8,Faith Theological Seminary and Christian College
+Fayetteville Downtown|NC,Cumberland,35.0528,-78.8770,z9
+Fayetteville Veterans Admin. Hospital|NC,Cumberland,35.0885,-78.8766,z9
+Fabius Village|NY,Onondaga,42.8347,-75.9864,z9
+Far Rockaway Beach Bungalow|NY,Queens,40.5959,-73.7580,z9
+Fargo Estate|NY,Erie,42.9005,-78.8869,z9
+Farmington Quaker Crossroads|NY,Ontario,43.0277,-77.3212,z9
+Fairlington|VA,Arlington,38.8366,-77.0941,z9
+Fairy Stone State Park|VA,Henry,36.7860,-80.0971,z9
+Fall Hill Avenue Medical|VA,Stafford,38.3126,-77.4721,z9
+Fan Area|VA,Richmond (city),37.5543,-77.4622,z9
+Fan|VA,Richmond (city),37.5543,-77.4622,z10,The Fan

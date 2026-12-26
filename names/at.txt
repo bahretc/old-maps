@@ -85,7 +85,7 @@ Atlee Manor|VA,Hanover,37.6596,-77.4122,0
 Atlee Ridge|VA,Hanover,37.6799,-77.4264,0
 Atlee Station|VA,Hanover,37.6501,-77.4019,0
 Atmore|AL,Escambia,31.0238,-87.4939,13
-Atoka|KY,Boyle,37.6501,-84.8622,0;NM,Eddy,32.7696,-104.3889,12;OK,Atoka,34.3859,-96.1283,12;TN,Tipton,35.4412,-89.7781,13;VA,Fauquier,38.9757,-77.8094,0;VA,Fauquier,38.9773,-77.8089,z9;VA,Fauquier,38.9773,-77.8089,z9;VA,Fauquier,38.9773,-77.8089,z9
+Atoka|KY,Boyle,37.6501,-84.8622,0;NM,Eddy,32.7696,-104.3889,12;OK,Atoka,34.3859,-96.1283,12;TN,Tipton,35.4412,-89.7781,13;VA,Fauquier,38.9757,-77.8094,0;VA,Fauquier,38.9773,-77.8089,z9
 Atoka County|OK,,34.374,-96.038,c
 Atolia|CA,San Bernardino,35.3147,-117.6092,0
 Atomic City|ID,Bingham,43.4449,-112.8128,0
@@ -138,18 +138,18 @@ Atwood Pines|OH,Carroll,40.5531,-81.2301,0
 Atwood Valley|OH,Carroll,40.5551,-81.2162,0
 Atwood Village|OH,Carroll,40.5359,-81.2484,0
 Atwoodville|CT,Capitol,41.7848,-72.1745,0
-Athens State University|AL,Limestone,34.8068,-86.9647,y11;AL,Limestone,34.8068,-86.9647,y11;AL,Limestone,34.8068,-86.9647,y11;AL,Limestone,34.8068,-86.9647,y11
-ATU|AR,Pope,35.2961,-93.1372,y13,Arkansas Tech University;AR,Pope,35.2961,-93.1372,y13,Arkansas Tech University;AR,Pope,35.2961,-93.1372,y13,Arkansas Tech University;AR,Pope,35.2961,-93.1372,y13,Arkansas Tech University
-Atlanta Technical College|GA,Fulton,33.7120,-84.4050,y11;GA,Fulton,33.7120,-84.4050,y11;GA,Fulton,33.7120,-84.4050,y11;GA,Fulton,33.7120,-84.4050,y11
-Atlanta Area Tech|GA,Fulton,33.7120,-84.4050,y11,Atlanta Technical College;GA,Fulton,33.7120,-84.4050,y11,Atlanta Technical College;GA,Fulton,33.7120,-84.4050,y11,Atlanta Technical College;GA,Fulton,33.7120,-84.4050,y11,Atlanta Technical College
-Atlanta Technical Institute|GA,Fulton,33.7120,-84.4050,y11,Atlanta Technical College;GA,Fulton,33.7120,-84.4050,y11,Atlanta Technical College;GA,Fulton,33.7120,-84.4050,y11,Atlanta Technical College;GA,Fulton,33.7120,-84.4050,y11,Atlanta Technical College
-Atlanta Metropolitan State College|GA,Fulton,33.7089,-84.4047,y11;GA,Fulton,33.7089,-84.4047,y11;GA,Fulton,33.7089,-84.4047,y11;GA,Fulton,33.7089,-84.4047,y11
-Atlanta's John Marshall Law School|GA,Fulton,33.7613,-84.3856,y8;GA,Fulton,33.7613,-84.3856,y8;GA,Fulton,33.7613,-84.3856,y8;GA,Fulton,33.7613,-84.3856,y8
-ATCC|MN,Douglas,45.8731,-95.3724,y11,Alexandria Technical & Community College;MN,Douglas,45.8731,-95.3724,y11,Alexandria Technical & Community College;MN,Douglas,45.8731,-95.3724,y11,Alexandria Technical & Community College;MN,Douglas,45.8731,-95.3724,y11,Alexandria Technical & Community College
-A T Still University of Health Sciences|MO,Adair,40.1936,-92.5892,y11;MO,Adair,40.1936,-92.5892,y11;MO,Adair,40.1936,-92.5892,y11;MO,Adair,40.1936,-92.5892,y11
-Atlantic Cape Community College|NJ,Atlantic,39.4621,-74.6800,y11;NJ,Atlantic,39.4621,-74.6800,y11;NJ,Atlantic,39.4621,-74.6800,y11;NJ,Atlantic,39.4621,-74.6800,y11
-Athenaeum of Ohio|OH,Hamilton,39.0829,-84.3719,y8;OH,Hamilton,39.0829,-84.3719,y8;OH,Hamilton,39.0829,-84.3719,y8;OH,Hamilton,39.0829,-84.3719,y8
-Athens Technical College|GA,Clarke,33.9902,-83.3396,y11;GA,Clarke,33.9902,-83.3396,y11;GA,Clarke,33.9902,-83.3396,y11;GA,Clarke,33.9902,-83.3396,y11
-Atlantic Institute of Oriental Medicine|FL,Broward,26.1220,-80.1422,y8;FL,Broward,26.1220,-80.1422,y8;FL,Broward,26.1220,-80.1422,y8;FL,Broward,26.1220,-80.1422,y8
-Athens Lower Village|NY,Greene,42.2610,-73.8110,z9;NY,Greene,42.2610,-73.8110,z9;NY,Greene,42.2610,-73.8110,z9
-Attica Market and Main|NY,Wyoming,42.8665,-78.2838,z9;NY,Wyoming,42.8665,-78.2838,z9;NY,Wyoming,42.8665,-78.2838,z9
+Athens State University|AL,Limestone,34.8068,-86.9647,y11
+ATU|AR,Pope,35.2961,-93.1372,y13,Arkansas Tech University
+Atlanta Technical College|GA,Fulton,33.7120,-84.4050,y11
+Atlanta Area Tech|GA,Fulton,33.7120,-84.4050,y11,Atlanta Technical College
+Atlanta Technical Institute|GA,Fulton,33.7120,-84.4050,y11,Atlanta Technical College
+Atlanta Metropolitan State College|GA,Fulton,33.7089,-84.4047,y11
+Atlanta's John Marshall Law School|GA,Fulton,33.7613,-84.3856,y8
+ATCC|MN,Douglas,45.8731,-95.3724,y11,Alexandria Technical & Community College
+A T Still University of Health Sciences|MO,Adair,40.1936,-92.5892,y11
+Atlantic Cape Community College|NJ,Atlantic,39.4621,-74.6800,y11
+Athenaeum of Ohio|OH,Hamilton,39.0829,-84.3719,y8
+Athens Technical College|GA,Clarke,33.9902,-83.3396,y11
+Atlantic Institute of Oriental Medicine|FL,Broward,26.1220,-80.1422,y8
+Athens Lower Village|NY,Greene,42.2610,-73.8110,z9
+Attica Market and Main|NY,Wyoming,42.8665,-78.2838,z9

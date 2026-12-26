@@ -7,24 +7,24 @@ Uchi|AL,Russell,32.3057,-84.9583,x
 Ucolo|UT,San Juan,37.8608,-109.0648,0
 Ucon|ID,Bonneville,43.5963,-111.9639,10
 Ucross|WY,Sheridan,44.5608,-106.5400,0
-UC Law SF|CA,San Francisco,37.7811,-122.4157,y11,University of California College of the Law San Francisco;CA,San Francisco,37.7811,-122.4157,y11,University of California College of the Law San Francisco;CA,San Francisco,37.7811,-122.4157,y11,University of California College of the Law San Francisco;CA,San Francisco,37.7811,-122.4157,y11,University of California College of the Law San Francisco
-UC Berkeley|CA,Alameda,37.8719,-122.2605,y15,University of California Berkeley;CA,Alameda,37.8719,-122.2605,y15,University of California Berkeley;CA,Alameda,37.8719,-122.2605,y15,University of California Berkeley;CA,Alameda,37.8719,-122.2605,y15,University of California Berkeley
-UC Davis|CA,Solano,38.5397,-121.7496,y15,University of California Davis;CA,Solano,38.5397,-121.7496,y15,University of California Davis;CA,Solano,38.5397,-121.7496,y15,University of California Davis;CA,Solano,38.5397,-121.7496,y15,University of California Davis
-UC Irvine|CA,Orange,33.6484,-117.8412,y15,University of California Irvine;CA,Orange,33.6484,-117.8412,y15,University of California Irvine;CA,Orange,33.6484,-117.8412,y15,University of California Irvine;CA,Orange,33.6484,-117.8412,y15,University of California Irvine
-UCI|CA,Orange,33.6484,-117.8412,y15,University of California Irvine;CA,Orange,33.6484,-117.8412,y15,University of California Irvine;CA,Orange,33.6484,-117.8412,y15,University of California Irvine;CA,Orange,33.6484,-117.8412,y15,University of California Irvine
-UC Los Angeles|CA,Los Angeles,34.0718,-118.4422,y15,University of California Los Angeles;CA,Los Angeles,34.0718,-118.4422,y15,University of California Los Angeles;CA,Los Angeles,34.0718,-118.4422,y15,University of California Los Angeles;CA,Los Angeles,34.0718,-118.4422,y15,University of California Los Angeles
-UCLA|CA,Los Angeles,34.0718,-118.4422,y15,University of California Los Angeles;CA,Los Angeles,34.0718,-118.4422,y15,University of California Los Angeles;CA,Los Angeles,34.0718,-118.4422,y15,University of California Los Angeles;CA,Los Angeles,34.0718,-118.4422,y15,University of California Los Angeles
-UC Riverside|CA,Riverside,33.9725,-117.3274,y15,University of California Riverside;CA,Riverside,33.9725,-117.3274,y15,University of California Riverside;CA,Riverside,33.9725,-117.3274,y15,University of California Riverside;CA,Riverside,33.9725,-117.3274,y15,University of California Riverside
-UC San Diego|CA,San Diego,32.8777,-117.2359,y15,University of California San Diego;CA,San Diego,32.8777,-117.2359,y15,University of California San Diego;CA,San Diego,32.8777,-117.2359,y15,University of California San Diego;CA,San Diego,32.8777,-117.2359,y15,University of California San Diego
-UCSD UC San Diego|CA,San Diego,32.8777,-117.2359,y15,University of California San Diego;CA,San Diego,32.8777,-117.2359,y15,University of California San Diego;CA,San Diego,32.8777,-117.2359,y15,University of California San Diego;CA,San Diego,32.8777,-117.2359,y15,University of California San Diego
-UC San Francisco|CA,San Francisco,37.7637,-122.4585,y11,University of California San Francisco;CA,San Francisco,37.7637,-122.4585,y11,University of California San Francisco;CA,San Francisco,37.7637,-122.4585,y11,University of California San Francisco;CA,San Francisco,37.7637,-122.4585,y11,University of California San Francisco
-UCSF|CA,San Francisco,37.7637,-122.4585,y11,University of California San Francisco;CA,San Francisco,37.7637,-122.4585,y11,University of California San Francisco;CA,San Francisco,37.7637,-122.4585,y11,University of California San Francisco;CA,San Francisco,37.7637,-122.4585,y11,University of California San Francisco
-UC Santa Barbara|CA,Santa Barbara,34.4163,-119.8464,y15,University of California Santa Barbara;CA,Santa Barbara,34.4163,-119.8464,y15,University of California Santa Barbara;CA,Santa Barbara,34.4163,-119.8464,y15,University of California Santa Barbara;CA,Santa Barbara,34.4163,-119.8464,y15,University of California Santa Barbara
-UCSB|CA,Santa Barbara,34.4163,-119.8464,y15,University of California Santa Barbara;CA,Santa Barbara,34.4163,-119.8464,y15,University of California Santa Barbara;CA,Santa Barbara,34.4163,-119.8464,y15,University of California Santa Barbara;CA,Santa Barbara,34.4163,-119.8464,y15,University of California Santa Barbara
-UC Santa Cruz|CA,Santa Cruz,36.9956,-122.0588,y14,University of California Santa Cruz;CA,Santa Cruz,36.9956,-122.0588,y14,University of California Santa Cruz;CA,Santa Cruz,36.9956,-122.0588,y14,University of California Santa Cruz;CA,Santa Cruz,36.9956,-122.0588,y14,University of California Santa Cruz
-UCCS|CO,El Paso,38.8927,-104.8003,y14,University of Colorado Colorado Springs;CO,El Paso,38.8927,-104.8003,y14,University of Colorado Colorado Springs;CO,El Paso,38.8927,-104.8003,y14,University of Colorado Colorado Springs;CO,El Paso,38.8927,-104.8003,y14,University of Colorado Colorado Springs
-UCB|CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder;CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder;CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder;CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder
-UCF|FL,Orange,28.6022,-81.2009,y15,University of Central Florida;FL,Orange,28.6022,-81.2009,y15,University of Central Florida;FL,Orange,28.6022,-81.2009,y15,University of Central Florida;FL,Orange,28.6022,-81.2009,y15,University of Central Florida
-UCNJ Union College of Union County  New Jersey|NJ,Union,40.6686,-74.3191,y13,UCNJ Union College of Union County New Jersey;NJ,Union,40.6686,-74.3191,y13,UCNJ Union College of Union County New Jersey;NJ,Union,40.6686,-74.3191,y13,UCNJ Union College of Union County New Jersey;NJ,Union,40.6686,-74.3191,y13,UCNJ Union College of Union County New Jersey
-UCO|OK,Oklahoma,35.6552,-97.4715,y14,University of Central Oklahoma;OK,Oklahoma,35.6552,-97.4715,y14,University of Central Oklahoma;OK,Oklahoma,35.6552,-97.4715,y14,University of Central Oklahoma;OK,Oklahoma,35.6552,-97.4715,y14,University of Central Oklahoma
-UC Merced|CA,Merced,37.3662,-120.4249,y13,University of California Merced;CA,Merced,37.3662,-120.4249,y13,University of California Merced;CA,Merced,37.3662,-120.4249,y13,University of California Merced;CA,Merced,37.3662,-120.4249,y13,University of California Merced
+UC Law SF|CA,San Francisco,37.7811,-122.4157,y11,University of California College of the Law San Francisco
+UC Berkeley|CA,Alameda,37.8719,-122.2605,y15,University of California Berkeley
+UC Davis|CA,Solano,38.5397,-121.7496,y15,University of California Davis
+UC Irvine|CA,Orange,33.6484,-117.8412,y15,University of California Irvine
+UCI|CA,Orange,33.6484,-117.8412,y15,University of California Irvine
+UC Los Angeles|CA,Los Angeles,34.0718,-118.4422,y15,University of California Los Angeles
+UCLA|CA,Los Angeles,34.0718,-118.4422,y15,University of California Los Angeles
+UC Riverside|CA,Riverside,33.9725,-117.3274,y15,University of California Riverside
+UC San Diego|CA,San Diego,32.8777,-117.2359,y15,University of California San Diego
+UCSD UC San Diego|CA,San Diego,32.8777,-117.2359,y15,University of California San Diego
+UC San Francisco|CA,San Francisco,37.7637,-122.4585,y11,University of California San Francisco
+UCSF|CA,San Francisco,37.7637,-122.4585,y11,University of California San Francisco
+UC Santa Barbara|CA,Santa Barbara,34.4163,-119.8464,y15,University of California Santa Barbara
+UCSB|CA,Santa Barbara,34.4163,-119.8464,y15,University of California Santa Barbara
+UC Santa Cruz|CA,Santa Cruz,36.9956,-122.0588,y14,University of California Santa Cruz
+UCCS|CO,El Paso,38.8927,-104.8003,y14,University of Colorado Colorado Springs
+UCB|CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder
+UCF|FL,Orange,28.6022,-81.2009,y15,University of Central Florida
+UCNJ Union College of Union County  New Jersey|NJ,Union,40.6686,-74.3191,y13,UCNJ Union College of Union County New Jersey
+UCO|OK,Oklahoma,35.6552,-97.4715,y14,University of Central Oklahoma
+UC Merced|CA,Merced,37.3662,-120.4249,y13,University of California Merced

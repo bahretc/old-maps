@@ -113,11 +113,11 @@ Cobbham|GA,Clarke,33.9598,-83.3943,x;GA,McDuffie,33.5687,-82.4326,0
 Cobbham Crossroads|GA,McDuffie,33.5529,-82.4371,0
 Cobble Creek East|UT,Davis,40.8516,-111.9069,0
 Cobble Creek Park|UT,Weber,41.3680,-111.8963,0
-Cobble Hill|NY,Kings,40.6875,-73.9981,0;NY,Kings,40.6873,-73.9964,z9;NY,Kings,40.6892,-73.9959,z9;NY,Kings,40.6892,-73.9959,z9;NY,Kings,40.6892,-73.9959,z9
+Cobble Hill|NY,Kings,40.6875,-73.9981,0;NY,Kings,40.6873,-73.9964,z9;NY,Kings,40.6892,-73.9959,z9
 Cobbler|MO,Jackson,39.1636,-94.3283,0
 Cobblerock Lane|UT,Salt Lake,40.6244,-111.8188,0
 Cobblers Knob|KY,Breckinridge,37.5681,-86.3855,0
-Cobblestone|NC,Wake,35.7893,-78.3539,0;TX,Brazoria,29.5436,-95.2914,0;UT,Salt Lake,40.6644,-111.9799,0;VA,Stafford,38.4204,-77.3958,0;NY,Orleans,43.2873,-78.1910,z9;NY,Orleans,43.2873,-78.1910,z9;NY,Orleans,43.2873,-78.1910,z9
+Cobblestone|NC,Wake,35.7893,-78.3539,0;TX,Brazoria,29.5436,-95.2914,0;UT,Salt Lake,40.6644,-111.9799,0;VA,Stafford,38.4204,-77.3958,0;NY,Orleans,43.2873,-78.1910,z9
 Cobblestone At The Preserve|OH,Franklin,40.0653,-82.8529,0
 Cobblestone Chase|OH,Cuyahoga,41.4664,-81.9086,0
 Cobblestone Creek|GA,Fayette,33.4096,-84.5902,0
@@ -152,7 +152,7 @@ Coble|TN,Hickman,35.7831,-87.6325,0;TX,Hockley,33.5951,-102.5030,0
 Coble Village|OH,Huron,41.0442,-82.6911,0
 Coblentz Heights|MD,Frederick,39.4051,-77.5083,0
 Cobleshaw|VA,Roanoke (city),37.2429,-79.9898,0
-Cobleskill|NY,Schoharie,42.6779,-74.4854,12;NY,Schoharie,42.6855,-74.4829,z9;NY,Schoharie,42.6855,-74.4829,z9;NY,Schoharie,42.6855,-74.4829,z9
+Cobleskill|NY,Schoharie,42.6779,-74.4854,12;NY,Schoharie,42.6855,-74.4829,z9
 Cobre|NM,Grant,32.7806,-108.1120,5;NV,Elko,41.1119,-114.4009,0
 Coburg|IA,Montgomery,40.9175,-95.2644,5;IN,Porter,41.5189,-86.9495,0;KY,Adair,37.2015,-85.3358,0;MT,Blaine,48.4514,-108.4393,0;OR,Lane,44.1371,-123.0665,10
 Coburn|CA,Monterey,36.2886,-121.1527,0;CO,Delta,38.8467,-107.6359,0;KY,Menifee,37.9255,-83.7436,x;LA,Sabine,31.4932,-93.2738,0;LA,Tangipahoa,30.5124,-90.3984,0;ME,Penobscot,44.8881,-69.2253,0;NC,Buncombe,35.5351,-82.7551,0;ND,Ransom,46.6177,-97.3712,0;NH,Strafford,43.4590,-71.1320,0;PA,Blair,40.4953,-78.4297,0;PA,Centre,40.8631,-77.4644,8;TX,Lipscomb,36.0664,-100.1535,0;WV,Wetzel,39.5929,-80.5034,0
@@ -325,10 +325,10 @@ Cokeburg Junction|PA,Washington,40.1087,-80.0314,0
 Cokedale|CO,Las Animas,37.1453,-104.6211,7;KS,Cherokee,37.2467,-94.8927,0;WA,Skagit,48.5221,-122.1721,0
 Cokeland|MD,Dorchester,38.4051,-75.8774,0
 Cokeleys|WV,Ritchie,39.1604,-81.1096,0
-Coker|AL,Tuscaloosa,33.2460,-87.6878,10;FL,Hardee,27.5653,-81.8148,0;LA,De Soto,31.9835,-93.7138,0;NE,Lincoln,41.1839,-101.1171,0;SC,Darlington,34.3770,-80.0704,y11,Coker University;SC,Darlington,34.3770,-80.0704,y11,Coker University;SC,Darlington,34.3770,-80.0704,y11,Coker University;SC,Darlington,34.3770,-80.0704,y11,Coker University
+Coker|AL,Tuscaloosa,33.2460,-87.6878,10;FL,Hardee,27.5653,-81.8148,0;LA,De Soto,31.9835,-93.7138,0;NE,Lincoln,41.1839,-101.1171,0;SC,Darlington,34.3770,-80.0704,y11,Coker University
 Coker Creek|TN,Monroe,35.2656,-84.2858,10
 Coker Heights|AL,Tuscaloosa,33.2496,-87.6945,0
-Coker Hills|NC,Orange,35.9349,-79.0358,0;NC,Orange,35.9362,-79.0375,z9;NC,Orange,35.9362,-79.0375,z9;NC,Orange,35.9362,-79.0375,z9;NC,Orange,35.9362,-79.0375,z9
+Coker Hills|NC,Orange,35.9349,-79.0358,0;NC,Orange,35.9362,-79.0375,z9
 Cokers Crossroads|NC,Wayne,35.4063,-77.8422,0
 Cokertown|NY,Dutchess,42.0193,-73.8212,0
 Cokesbury|MD,Somerset,38.1271,-75.5791,0;NC,Harnett,35.5246,-78.9089,0;NC,Vance,36.3488,-78.3042,0;NJ,Hunterdon,40.6834,-74.8363,0;SC,Greenwood,34.2893,-82.2079,9
@@ -366,11 +366,11 @@ Cold Point|PA,Montgomery,40.1115,-75.2716,0;SC,Laurens,34.4218,-82.0459,0
 Cold River|NH,Cheshire,43.1223,-72.4273,0;VT,Rutland,43.5395,-72.8751,0
 Cold Run|PA,Berks,40.1968,-75.8327,0
 Cold Saturday|MD,Carroll,39.4859,-76.8958,0
-Cold Spring|AL,Elmore,32.6090,-86.3680,0;CA,Sierra,39.4607,-120.9122,x;CO,Custer,38.1494,-105.2425,0;KY,Campbell,39.0217,-84.4399,13;MA,Berkshire,42.1543,-73.0745,0;MA,Franklin,42.6626,-72.5134,0;MA,Hampshire,42.2468,-72.3556,0;MD,Baltimore (city),39.3484,-76.6577,0;MN,Stearns,45.4558,-94.4289,12;MT,Rosebud,46.2828,-106.7581,0;NJ,Cape May,38.9668,-74.9163,0;NV,Lincoln,37.7514,-114.4247,0;NY,Cattaraugus,42.0970,-78.8648,0;NY,Cayuga,42.9498,-76.5772,0;NY,Putnam,41.4201,-73.9546,11;PA,Bradford,41.5895,-76.7330,0;PA,Franklin,39.9245,-77.5433,0;PA,Huntingdon,40.5245,-77.9981,0;PA,Wayne,41.7290,-75.2977,0;PA,York,39.8298,-76.8325,0;SC,Abbeville,34.2384,-82.3971,0;SC,Spartanburg,34.9146,-82.0068,0;TN,Bledsoe,35.6603,-85.1458,0;TN,Johnson,36.5068,-81.8226,0;TN,Sullivan,36.5743,-82.0676,0;VA,Augusta,37.9946,-79.1345,0;VT,Rutland,43.6715,-73.4068,0;WI,Jefferson,42.8908,-88.7743,0;NY,Putnam,41.4194,-73.9531,z9;NY,Putnam,41.4194,-73.9531,z9;NY,Putnam,41.4194,-73.9531,z9
+Cold Spring|AL,Elmore,32.6090,-86.3680,0;CA,Sierra,39.4607,-120.9122,x;CO,Custer,38.1494,-105.2425,0;KY,Campbell,39.0217,-84.4399,13;MA,Berkshire,42.1543,-73.0745,0;MA,Franklin,42.6626,-72.5134,0;MA,Hampshire,42.2468,-72.3556,0;MD,Baltimore (city),39.3484,-76.6577,0;MN,Stearns,45.4558,-94.4289,12;MT,Rosebud,46.2828,-106.7581,0;NJ,Cape May,38.9668,-74.9163,0;NV,Lincoln,37.7514,-114.4247,0;NY,Cattaraugus,42.0970,-78.8648,0;NY,Cayuga,42.9498,-76.5772,0;NY,Putnam,41.4201,-73.9546,11;PA,Bradford,41.5895,-76.7330,0;PA,Franklin,39.9245,-77.5433,0;PA,Huntingdon,40.5245,-77.9981,0;PA,Wayne,41.7290,-75.2977,0;PA,York,39.8298,-76.8325,0;SC,Abbeville,34.2384,-82.3971,0;SC,Spartanburg,34.9146,-82.0068,0;TN,Bledsoe,35.6603,-85.1458,0;TN,Johnson,36.5068,-81.8226,0;TN,Sullivan,36.5743,-82.0676,0;VA,Augusta,37.9946,-79.1345,0;VT,Rutland,43.6715,-73.4068,0;WI,Jefferson,42.8908,-88.7743,0;NY,Putnam,41.4194,-73.9531,z9
 Cold Spring Beach|RI,Washington,41.5668,-71.4434,0
 Cold Spring Harbor|NY,Suffolk,40.8715,-73.4568,11
 Cold Spring II|SD,Custer,43.6222,-103.5052,x
-Cold Spring Park|NY,Essex,43.9984,-73.4748,0;NC,Henderson,35.3246,-82.4607,z9;NC,Henderson,35.3246,-82.4607,z9;NC,Henderson,35.3246,-82.4607,z9;NC,Henderson,35.3246,-82.4607,z9
+Cold Spring Park|NY,Essex,43.9984,-73.4748,0;NC,Henderson,35.3246,-82.4607,z9
 Cold Springs|AL,Cullman,33.9818,-87.0333,0;AR,Saline,34.7940,-92.7002,x;CA,El Dorado,38.7418,-120.8702,9;CA,Tuolumne,38.1624,-120.0532,10;GA,Turner,31.7624,-83.4563,x;IN,Dearborn,39.0714,-85.0730,0;IN,Steuben,41.5559,-84.9089,0;KY,Carter,38.3046,-83.1635,x;KY,Meade,38.0540,-86.2894,0;MI,Cheboygan,45.4603,-84.5900,0;MO,Benton,38.2314,-93.3833,0;MS,Covington,31.6188,-89.5445,0;MS,Washington,33.4684,-90.9857,x;NC,Burke,35.9546,-81.8712,0;NC,Cabarrus,35.4151,-80.5131,0;NV,Churchill,39.4121,-117.8393,0;NV,Washoe,39.6802,-119.9766,12;NY,Onondaga,43.1328,-76.2569,0;NY,Seneca,42.6056,-76.6766,0;NY,Steuben,42.3745,-77.2825,0;OH,Ashtabula,41.7320,-80.8662,0;OK,Kiowa,34.7959,-99.0051,0;OR,Umatilla,45.8785,-119.1656,0;TN,Blount,35.7576,-83.8116,0;TN,Cumberland,36.1390,-84.9966,x;TN,Hawkins,36.5195,-82.8488,0;TX,Coryell,31.2418,-97.6167,0;WI,La Crosse,43.8477,-91.2126,0
 Cold Springs Junction|OR,Umatilla,45.9137,-119.1381,0
 Cold Stream|WV,Hampshire,39.3395,-78.4420,0
@@ -418,7 +418,7 @@ Coleman Heights|TN,Marshall,35.4440,-86.7831,0
 Coleman Hollow|NJ,Morris,40.8123,-74.6074,0
 Coleman Park|LA,Bossier,32.5168,-93.6918,0
 Coleman Place|VA,Norfolk (city),36.8707,-76.2444,0
-Coleman Station|NY,Dutchess,41.9018,-73.5185,0;NY,Dutchess,41.9056,-73.5191,z9;NY,Dutchess,41.9056,-73.5191,z9;NY,Dutchess,41.9056,-73.5191,z9
+Coleman Station|NY,Dutchess,41.9018,-73.5185,0;NY,Dutchess,41.9056,-73.5191,z9
 Coleman Store|VA,Wythe,36.8862,-80.9915,0
 Coleman Town|LA,St. Helena,30.8893,-90.8201,0
 Colemans|NC,Cabarrus,35.4999,-80.6178,x
@@ -433,12 +433,12 @@ Colemansville|KY,Harrison,38.5279,-84.4069,0
 Colemantown|NJ,Burlington,39.9298,-74.8871,0
 Colemanville|PA,Lancaster,39.9007,-76.3427,0
 Coler|AR,Hempstead,33.5748,-93.5893,0
-Colerain|GA,Camden,30.8330,-81.9007,0;NC,Bertie,36.2013,-76.7686,8;OH,Belmont,40.1259,-80.8087,0;PA,Huntingdon,40.6262,-78.1147,0;SC,Union,34.7237,-81.7979,0;NC,Bertie,36.2016,-76.7677,z9;NC,Bertie,36.2016,-76.7677,z9;NC,Bertie,36.2016,-76.7677,z9;NC,Bertie,36.2016,-76.7677,z9
+Colerain|GA,Camden,30.8330,-81.9007,0;NC,Bertie,36.2013,-76.7686,8;OH,Belmont,40.1259,-80.8087,0;PA,Huntingdon,40.6262,-78.1147,0;SC,Union,34.7237,-81.7979,0;NC,Bertie,36.2016,-76.7677,z9
 Colerain Beach|NC,Bertie,36.1965,-76.7538,0
 Colerain Heights|OH,Hamilton,39.2406,-84.5980,0
 Coleraine|MN,Itasca,47.2888,-93.4277,11
 Coleraine Junction|MN,St. Louis,46.9672,-92.5724,0
-Coleridge|GA,Glynn,31.2422,-81.7579,x;NC,Randolph,35.6401,-79.6153,0;NE,Cedar,42.5061,-97.2037,9;NC,Randolph,35.6400,-79.6163,z9;NC,Randolph,35.6400,-79.6163,z9;NC,Randolph,35.6400,-79.6163,z9;NC,Randolph,35.6400,-79.6163,z9
+Coleridge|GA,Glynn,31.2422,-81.7579,x;NC,Randolph,35.6401,-79.6153,0;NE,Cedar,42.5061,-97.2037,9;NC,Randolph,35.6400,-79.6163,z9
 Coles|GA,Randolph,31.7535,-84.8341,0;IL,Coles,39.5203,-88.4712,0;ME,Kennebec,44.4537,-69.4964,0;MS,Amite,31.2774,-91.0318,0;RI,Kent,41.7293,-71.3934,0
 Coles Corner|MD,Prince George's,38.7759,-76.8672,0;VT,Caledonia,44.4937,-72.0576,0;WA,Chelan,47.7562,-120.7393,0
 Coles County|IL,,39.520,-88.222,c
@@ -508,17 +508,17 @@ College Estates|GA,Bibb,32.8015,-83.7335,0;MD,Frederick,39.4337,-77.4197,0;NC,Ro
 College Farms|SC,York,34.9029,-81.0598,0
 College Green|MD,Cecil,39.6654,-76.0166,0
 College Grove|AL,Montgomery,32.3868,-86.2255,0;TN,Roane,35.8912,-84.6208,0;TN,Williamson,35.7884,-86.6744,0
-College Heights|AL,Coffee,31.3027,-85.8402,0;AR,Drew,33.5904,-91.8007,0;CA,San Bernardino,34.1067,-117.6892,0;CA,San Diego,32.7709,-117.0698,0;FL,Hillsborough,27.9808,-82.4244,0;KY,Magoffin,37.7402,-83.0698,x;MD,Prince George's,38.9759,-76.9405,0;PA,Berks,40.3743,-75.8980,0;SC,Darlington,34.3807,-80.0609,0;SC,Greenville,34.8646,-82.3612,0;TN,Putnam,36.1820,-85.5183,0;UT,Weber,41.1866,-111.9411,0;NC,Durham,35.9739,-78.9042,z9;NC,Durham,35.9739,-78.9042,z9;NC,Durham,35.9739,-78.9042,z9;NC,Durham,35.9739,-78.9042,z9
+College Heights|AL,Coffee,31.3027,-85.8402,0;AR,Drew,33.5904,-91.8007,0;CA,San Bernardino,34.1067,-117.6892,0;CA,San Diego,32.7709,-117.0698,0;FL,Hillsborough,27.9808,-82.4244,0;KY,Magoffin,37.7402,-83.0698,x;MD,Prince George's,38.9759,-76.9405,0;PA,Berks,40.3743,-75.8980,0;SC,Darlington,34.3807,-80.0609,0;SC,Greenville,34.8646,-82.3612,0;TN,Putnam,36.1820,-85.5183,0;UT,Weber,41.1866,-111.9411,0;NC,Durham,35.9739,-78.9042,z9
 College Heights Addition|AR,Independence,35.7709,-91.6232,0
 College Heights Estates|MD,Prince George's,38.9784,-76.9511,0
-College Hill|AR,Columbia,33.4060,-93.2010,0;KY,Madison,37.7867,-84.1233,0;MA,Worcester,42.2334,-71.8106,0;MO,St. Louis (city),38.6736,-90.2106,0;MS,Lafayette,34.4218,-89.5706,0;OH,Guernsey,40.0409,-81.6476,0;OH,Hamilton,39.2023,-84.5472,0;OH,Knox,40.5434,-82.3349,0;OR,Lane,44.0310,-123.0981,0;PA,Beaver,40.7778,-80.3240,0;TN,Rhea,35.4865,-85.0219,0;TX,Bowie,33.4157,-94.6130,0;VA,Lynchburg (city),37.4093,-79.1525,0;NC,Guilford,36.0693,-79.8029,z9;NC,Guilford,36.0693,-79.8029,z9;NC,Guilford,36.0693,-79.8029,z9;NC,Guilford,36.0693,-79.8029,z9
+College Hill|AR,Columbia,33.4060,-93.2010,0;KY,Madison,37.7867,-84.1233,0;MA,Worcester,42.2334,-71.8106,0;MO,St. Louis (city),38.6736,-90.2106,0;MS,Lafayette,34.4218,-89.5706,0;OH,Guernsey,40.0409,-81.6476,0;OH,Hamilton,39.2023,-84.5472,0;OH,Knox,40.5434,-82.3349,0;OR,Lane,44.0310,-123.0981,0;PA,Beaver,40.7778,-80.3240,0;TN,Rhea,35.4865,-85.0219,0;TX,Bowie,33.4157,-94.6130,0;VA,Lynchburg (city),37.4093,-79.1525,0;NC,Guilford,36.0693,-79.8029,z9
 College Hill Heights|MS,Lafayette,34.3973,-89.5529,0
 College Hill Woods|FL,Hillsborough,27.9095,-82.2660,0
 College Hills|AL,Tuscaloosa,33.1960,-87.5897,0;CO,Adams,39.9039,-105.0306,0;LA,East Baton Rouge,30.3924,-91.1501,0;MD,Anne Arundel,39.0537,-76.5044,0;MD,Baltimore,39.2548,-76.7302,0;TN,Greene,36.1807,-82.7582,0;WI,Dane,43.0783,-89.4387,0
 College Manor|MD,Anne Arundel,39.0476,-76.5039,0
 College Meadows|IN,Hamilton,39.9353,-86.1403,0
 College Mound|MO,Macon,39.6231,-92.5727,0;TX,Kaufman,32.6729,-96.1869,0
-College Park|AL,Pike,31.8102,-85.9775,0;AR,Jefferson,34.2640,-92.0596,x;AZ,Maricopa,33.6275,-112.1785,0;CA,Santa Clara,37.3422,-121.8997,0;DE,New Castle,39.6737,-75.7691,0;FL,Broward,26.3245,-80.1062,0;FL,Duval,30.3450,-81.6779,0;FL,St. Johns,29.8833,-81.3529,0;GA,Fulton,33.6534,-84.4494,14;GA,Glynn,31.1975,-81.4832,0;GA,Habersham,34.6415,-83.5304,0;LA,East Baton Rouge,30.4191,-91.1915,0;MD,Prince George's,38.9807,-76.9369,15;NC,Craven,34.8729,-76.8922,0;NC,Onslow,34.7777,-77.3839,0;NY,Dutchess,42.0193,-73.8815,0;PA,Union,40.9484,-76.8847,0;SC,Berkeley,33.0174,-80.0981,0;SC,Cherokee,35.0460,-81.6584,0;SC,Florence,34.1632,-79.8023,0;SC,Horry,33.7999,-79.0086,0;TN,Carter,36.2973,-82.3099,0;VA,Alexandria (city),38.8115,-77.0828,0;VA,Chesterfield,37.2446,-77.4230,0;VA,Frederick,39.1612,-78.1497,0;VA,Lynchburg (city),37.3579,-79.1934,0;VA,Newport News (city),37.1107,-76.5225,0;VA,Radford (city),37.1293,-80.5359,0;VA,Staunton (city),38.1718,-79.0550,0;VA,Virginia Beach (city),36.8025,-76.2122,0;FL,Palm Beach,26.6405,-80.0543,z9;FL,Palm Beach,26.6405,-80.0543,z9;FL,Palm Beach,26.6405,-80.0543,z9
+College Park|AL,Pike,31.8102,-85.9775,0;AR,Jefferson,34.2640,-92.0596,x;AZ,Maricopa,33.6275,-112.1785,0;CA,Santa Clara,37.3422,-121.8997,0;DE,New Castle,39.6737,-75.7691,0;FL,Broward,26.3245,-80.1062,0;FL,Duval,30.3450,-81.6779,0;FL,St. Johns,29.8833,-81.3529,0;GA,Fulton,33.6534,-84.4494,14;GA,Glynn,31.1975,-81.4832,0;GA,Habersham,34.6415,-83.5304,0;LA,East Baton Rouge,30.4191,-91.1915,0;MD,Prince George's,38.9807,-76.9369,15;NC,Craven,34.8729,-76.8922,0;NC,Onslow,34.7777,-77.3839,0;NY,Dutchess,42.0193,-73.8815,0;PA,Union,40.9484,-76.8847,0;SC,Berkeley,33.0174,-80.0981,0;SC,Cherokee,35.0460,-81.6584,0;SC,Florence,34.1632,-79.8023,0;SC,Horry,33.7999,-79.0086,0;TN,Carter,36.2973,-82.3099,0;VA,Alexandria (city),38.8115,-77.0828,0;VA,Chesterfield,37.2446,-77.4230,0;VA,Frederick,39.1612,-78.1497,0;VA,Lynchburg (city),37.3579,-79.1934,0;VA,Newport News (city),37.1107,-76.5225,0;VA,Radford (city),37.1293,-80.5359,0;VA,Staunton (city),38.1718,-79.0550,0;VA,Virginia Beach (city),36.8025,-76.2122,0;FL,Palm Beach,26.6405,-80.0543,z9
 College Park Addition Colonia|TX,El Paso,31.6432,-106.1266,0
 College Park East|FL,Hillsborough,28.0713,-82.3489,0
 College Park Estates|TN,Blount,35.7193,-83.9427,0
@@ -530,7 +530,7 @@ College Point|NY,Queens,40.7876,-73.8460,0
 College Springs|IA,Page,40.6192,-95.1208,7
 College Station|AR,Pulaski,34.7081,-92.2213,9;MD,Anne Arundel,39.0548,-76.5219,0;TX,Brazos,30.6280,-96.3344,17
 College Terrace|CA,Santa Clara,37.4216,-122.1514,0;SC,Orangeburg,33.4985,-80.8362,0
-College View|CO,Denver,39.6630,-105.0216,0;MD,Montgomery,39.0432,-77.0653,0;MS,Oktibbeha,33.4640,-88.8028,0;NC,Pitt,35.6088,-77.3644,0;NE,Lancaster,40.7722,-96.6522,0;TN,Greene,36.1787,-82.7707,0;NC,Pitt,35.6101,-77.3645,z9;NC,Pitt,35.6101,-77.3645,z9;NC,Pitt,35.6101,-77.3645,z9;NC,Pitt,35.6101,-77.3645,z9
+College View|CO,Denver,39.6630,-105.0216,0;MD,Montgomery,39.0432,-77.0653,0;MS,Oktibbeha,33.4640,-88.8028,0;NC,Pitt,35.6088,-77.3644,0;NE,Lancaster,40.7722,-96.6522,0;TN,Greene,36.1787,-82.7707,0;NC,Pitt,35.6101,-77.3645,z9
 College View Park|NE,Platte,41.4458,-97.3920,0
 College Village|FL,Hillsborough,28.0490,-82.4276,0;NC,Rockingham,36.4524,-79.7431,0
 College Vista|MS,Oktibbeha,33.4557,-88.7820,0
@@ -569,7 +569,7 @@ Collierstown|VA,Rockbridge,37.7857,-79.5892,0
 Colliersville|NY,Otsego,42.4909,-74.9821,0
 Collierville|CA,San Joaquin,38.2146,-121.2688,12;TN,Shelby,35.0420,-89.6645,16
 Collietown|AR,Independence,35.8698,-91.8310,0
-Collin|TX,Collin,33.1987,-96.8164,0;TX,Collin,33.1624,-96.6389,y15,Collin County Community College District;TX,Collin,33.1624,-96.6389,y15,Collin County Community College District;TX,Collin,33.1624,-96.6389,y15,Collin County Community College District;TX,Collin,33.1624,-96.6389,y15,Collin County Community College District
+Collin|TX,Collin,33.1987,-96.8164,0;TX,Collin,33.1624,-96.6389,y15,Collin County Community College District
 Collin Colonia|TX,Hidalgo,26.3265,-98.0364,0
 Collin County|TX,,33.188,-96.572,c
 Colling|MI,Tuscola,43.6111,-83.4091,0
@@ -629,7 +629,7 @@ Colmar|IL,McDonough,40.3453,-90.8912,0;KY,Bell,36.6659,-83.6519,0;PA,Montgomery,
 Colmar Manor|DE,Kent,39.2834,-75.6094,0;MD,Prince George's,38.9332,-76.9458,11
 Colmesneil|TX,Tyler,30.9080,-94.4221,9
 Colmor|NM,Colfax,36.2206,-104.6494,0
-Colo|IA,Story,42.0178,-93.3152,10;KY,Pulaski,37.0456,-84.4838,0;CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder;CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder;CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder;CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder
+Colo|IA,Story,42.0178,-93.3152,10;KY,Pulaski,37.0456,-84.4838,0;CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder
 Cologne|MN,Carver,44.7716,-93.7814,11;NJ,Atlantic,39.5048,-74.6132,10;TX,Goliad,28.7055,-97.1817,0;VA,King and Queen,37.5307,-76.6911,0
 Coloma|AL,Cherokee,34.0773,-85.6189,x;CA,El Dorado,38.7999,-120.8902,11;IN,Parke,39.7884,-87.2920,0;MI,Berrien,42.1861,-86.3084,10;MO,Carroll,39.5314,-93.5233,0;MT,Missoula,46.8430,-113.3806,0;WI,Waushara,44.0355,-89.5215,9
 Colomb Park|LA,St. James,30.0705,-90.8504,x
@@ -675,7 +675,7 @@ Colonia las Palmas|TX,Hidalgo,26.1034,-97.9492,0
 Colonia los Angeles|TX,Willacy,26.4953,-97.7842,0
 Colonial|UT,Davis,40.8755,-111.8813,0
 Colonial Acres|AL,Lee,32.5737,-85.4091,0;DE,Sussex,38.6068,-75.5616,0;IL,Will,41.5728,-87.9908,0;MA,Barnstable,41.6479,-70.2556,0;MD,Cecil,39.6326,-75.8458,0;MD,Harford,39.5182,-76.3261,0;MD,Wicomico,38.3793,-75.5210,0;MS,Monroe,33.9968,-88.4778,0;NC,Lee,35.4785,-79.2067,0;NC,Wayne,35.3804,-77.8933,0;NY,Westchester,40.9754,-73.7599,0;OH,Marion,40.5694,-83.1581,0;OH,Wood,41.5548,-83.6085,0;TN,Putnam,36.1278,-85.5650,0;TN,Sullivan,36.4784,-82.5221,0;TN,Sumner,36.3223,-86.6075,0;VA,Prince William,38.7012,-77.5558,0
-Colonial Beach|FL,Hillsborough,28.0083,-82.4947,0;VA,Westmoreland,38.2546,-76.9636,12;VA,Westmoreland,38.2523,-76.9633,z9;VA,Westmoreland,38.2523,-76.9633,z9;VA,Westmoreland,38.2523,-76.9633,z9
+Colonial Beach|FL,Hillsborough,28.0083,-82.4947,0;VA,Westmoreland,38.2546,-76.9636,12;VA,Westmoreland,38.2523,-76.9633,z9
 Colonial Coach Estates|GA,Henry,33.6015,-84.2241,0
 Colonial Coronita|AZ,Maricopa,33.3045,-111.7965,0
 Colonial Court|TN,Montgomery,36.5092,-87.3150,0
@@ -730,7 +730,7 @@ Colony Estates of Sinton Colonia|TX,San Patricio,28.0083,-97.5633,0
 Colony Fairfield|MD,Anne Arundel,39.1209,-76.7622,0
 Colony Gardens Estates|SC,Beaufort,32.4446,-80.6554,0
 Colony Heights|GA,Troup,33.0043,-85.1336,0
-Colony Hill|DC,District of Columbia,38.9132,-77.0872,0;SC,Anderson,34.5165,-82.6262,0;DC,District of Columbia,38.9138,-77.0842,z9;DC,District of Columbia,38.9138,-77.0842,z9;DC,District of Columbia,38.9138,-77.0842,z9
+Colony Hill|DC,District of Columbia,38.9132,-77.0872,0;SC,Anderson,34.5165,-82.6262,0;DC,District of Columbia,38.9138,-77.0842,z9
 Colony Hill Estates|FL,Hillsborough,27.9920,-82.3044,0
 Colony Hills|AL,Tuscaloosa,33.2357,-87.4939,0;DE,New Castle,39.7112,-75.6094,0;MD,Anne Arundel,38.9690,-76.4955,0
 Colony Key|FL,Hillsborough,27.8903,-82.4853,0
@@ -780,14 +780,14 @@ Colts|KY,Harlan,36.8804,-83.1466,0
 Colts Neck|NJ,Monmouth,40.2876,-74.1724,0;OH,Franklin,40.0338,-82.8006,0
 Colts Station|PA,Erie,42.1184,-79.8234,0
 Coltsville|MA,Berkshire,42.4676,-73.2037,0
-Columbia|AL,Houston,31.2927,-85.1116,9;AZ,Yavapai,34.0336,-112.3104,0;CA,Tuolumne,38.0363,-120.4013,12;CT,Capitol,41.7020,-72.3012,0;DE,Sussex,38.4979,-75.6777,0;FL,Columbia,30.0738,-82.6957,0;IA,Marion,41.1753,-93.1499,0;IL,Monroe,38.4437,-90.2012,13;IN,Fayette,39.5764,-85.2072,0;KY,Adair,37.1028,-85.3064,12;LA,Caldwell,32.1052,-92.0779,8;LA,St. John the Baptist,30.0235,-90.5712,0;MD,Howard,39.2404,-76.8394,14;ME,Washington,44.6581,-67.7744,0;MO,Boone,38.9517,-92.3341,17;MS,Marion,31.2518,-89.8376,13;NC,Tyrrell,35.9177,-76.2522,9;NH,Coos,44.8520,-71.5518,0;NH,Coos,44.8778,-71.5143,0;NJ,Warren,40.9262,-75.0927,6;NV,Elko,41.6782,-116.0781,x;NV,Esmeralda,37.7244,-117.2312,x;OH,Hamilton,39.1117,-84.4347,0;OH,Stark,40.7837,-81.5226,0;OH,Tuscarawas,40.5751,-81.5071,0;OH,Williams,41.6331,-84.7886,0;PA,Lancaster,40.0337,-76.5044,13;SC,Richland,34.0007,-81.0348,17;SD,Brown,45.6130,-98.3126,7;TN,Maury,35.6151,-87.0353,16;UT,Carbon,39.5169,-110.3827,x;VA,Fluvanna,37.7529,-78.1625,7;WA,King,47.5640,-122.2754,0;WA,Whatcom,48.9671,-122.1629,0;WI,Clark,44.5164,-90.7199,0;WV,Fayette,38.1229,-81.3109,0;NC,Tyrrell,35.9183,-76.2510,z9;NC,Tyrrell,35.9183,-76.2510,z9;CA,Tuolumne,38.0354,-120.4001,z9;NC,Tyrrell,35.9183,-76.2510,z9;CA,Tuolumne,38.0354,-120.4001,z9;NC,Tyrrell,35.9183,-76.2510,z9;CA,Tuolumne,38.0354,-120.4001,z9
+Columbia|AL,Houston,31.2927,-85.1116,9;AZ,Yavapai,34.0336,-112.3104,0;CA,Tuolumne,38.0363,-120.4013,12;CT,Capitol,41.7020,-72.3012,0;DE,Sussex,38.4979,-75.6777,0;FL,Columbia,30.0738,-82.6957,0;IA,Marion,41.1753,-93.1499,0;IL,Monroe,38.4437,-90.2012,13;IN,Fayette,39.5764,-85.2072,0;KY,Adair,37.1028,-85.3064,12;LA,Caldwell,32.1052,-92.0779,8;LA,St. John the Baptist,30.0235,-90.5712,0;MD,Howard,39.2404,-76.8394,14;ME,Washington,44.6581,-67.7744,0;MO,Boone,38.9517,-92.3341,17;MS,Marion,31.2518,-89.8376,13;NC,Tyrrell,35.9177,-76.2522,9;NH,Coos,44.8520,-71.5518,0;NH,Coos,44.8778,-71.5143,0;NJ,Warren,40.9262,-75.0927,6;NV,Elko,41.6782,-116.0781,x;NV,Esmeralda,37.7244,-117.2312,x;OH,Hamilton,39.1117,-84.4347,0;OH,Stark,40.7837,-81.5226,0;OH,Tuscarawas,40.5751,-81.5071,0;OH,Williams,41.6331,-84.7886,0;PA,Lancaster,40.0337,-76.5044,13;SC,Richland,34.0007,-81.0348,17;SD,Brown,45.6130,-98.3126,7;TN,Maury,35.6151,-87.0353,16;UT,Carbon,39.5169,-110.3827,x;VA,Fluvanna,37.7529,-78.1625,7;WA,King,47.5640,-122.2754,0;WA,Whatcom,48.9671,-122.1629,0;WI,Clark,44.5164,-90.7199,0;WV,Fayette,38.1229,-81.3109,0;NC,Tyrrell,35.9183,-76.2510,z9;CA,Tuolumne,38.0354,-120.4001,z9
 Columbia Beach|MD,Anne Arundel,38.8179,-76.5005,0;WA,Island,47.9704,-122.3513,0
 Columbia Center|NY,Herkimer,42.9326,-75.0371,0;OH,Licking,39.9984,-82.6957,0;OH,Lorain,41.3126,-81.9257,0
 Columbia City|IN,Whitley,41.1573,-85.4883,13;OR,Columbia,45.8901,-122.8070,11;WA,King,47.5600,-122.2772,0
 Columbia County|AR,,33.214,-93.227,c;FL,,30.224,-82.622,c;GA,,33.544,-82.264,c;NY,,42.250,-73.632,c;OR,,45.944,-123.088,c;PA,,41.049,-76.405,c;WA,,46.297,-117.908,c;WI,,43.467,-89.334,c
 Columbia Cross Roads|PA,Bradford,41.8359,-76.8019,0
 Columbia Falls|ME,Washington,44.6537,-67.7275,0;MT,Flathead,48.3725,-114.1815,12
-Columbia Forest|MD,Montgomery,38.9901,-77.0858,0;VA,Arlington,38.8540,-77.1103,0;VA,Arlington,38.8525,-77.1110,z9;VA,Arlington,38.8525,-77.1110,z9;VA,Arlington,38.8525,-77.1110,z9
+Columbia Forest|MD,Montgomery,38.9901,-77.0858,0;VA,Arlington,38.8540,-77.1103,0;VA,Arlington,38.8525,-77.1110,z9
 Columbia Furnace|VA,Shenandoah,38.8762,-78.6256,10
 Columbia Gardens|MT,Silver Bow,46.0066,-112.4642,0;TN,Maury,35.6162,-87.0770,0
 Columbia Heights|DC,District of Columbia,38.9257,-77.0294,0;GA,Columbia,33.5162,-82.0976,0;GA,Muscogee,32.4538,-84.9035,0;LA,Caldwell,32.0913,-92.0893,0;MN,Anoka,45.0408,-93.2630,14;NC,Forsyth,36.0904,-80.2275,0;OH,Butler,39.3884,-84.5819,0;OR,Columbia,45.8637,-122.8387,0;RI,Washington,41.4423,-71.6381,0;TX,Bexar,29.3700,-98.5267,0;VA,Arlington,38.8576,-77.1211,0;WA,Cowlitz,46.1643,-122.9415,0
@@ -1287,7 +1287,7 @@ Cookes|UT,Salt Lake,40.7758,-111.8663,0
 Cookes Park|DC,District of Columbia,38.9115,-77.0603,0
 Cookeville|TN,Putnam,36.1628,-85.5016,15
 Cookietown|OK,Cotton,34.2751,-98.4534,0
-Cookman|MO,Sullivan,40.2386,-93.2738,0;FL,Volusia,29.2072,-81.0329,y11,Bethune-Cookman University;FL,Volusia,29.2072,-81.0329,y11,Bethune-Cookman University;FL,Volusia,29.2072,-81.0329,y11,Bethune-Cookman University;FL,Volusia,29.2072,-81.0329,y11,Bethune-Cookman University
+Cookman|MO,Sullivan,40.2386,-93.2738,0;FL,Volusia,29.2072,-81.0329,y11,Bethune-Cookman University
 Cookport|PA,Indiana,40.6995,-78.9120,0
 Cooks|AL,Montgomery,32.4115,-86.1466,0;MI,Schoolcraft,45.9178,-86.4763,0;PA,Huntingdon,40.2115,-78.0872,0
 Cooks Brook Beach|MA,Barnstable,41.8646,-70.0078,0
@@ -1416,7 +1416,7 @@ Coopers Pond|FL,Hillsborough,28.1375,-82.4404,0;GA,Gwinnett,33.9068,-84.0555,0
 Coopers Shores|WI,Rock,42.8325,-89.0115,0
 Coopersburg|PA,Lehigh,40.5115,-75.3905,11
 Coopersdale|PA,Cambria,40.3556,-78.9372,0
-Cooperstown|CA,Stanislaus,37.7433,-120.5446,0;IL,Brown,39.9639,-90.6065,0;KY,Logan,36.9303,-86.8875,0;ND,Griggs,47.4444,-98.1240,10;NJ,Burlington,40.0468,-74.9032,0;NY,Otsego,42.7006,-74.9243,11;PA,Butler,40.7137,-79.9298,0;PA,Venango,41.4987,-79.8703,9;PA,Westmoreland,40.3059,-79.3653,0;WI,Manitowoc,44.3128,-87.7745,0;NY,Otsego,42.7047,-74.9247,z9;NY,Otsego,42.7047,-74.9247,z9;NY,Otsego,42.7047,-74.9247,z9
+Cooperstown|CA,Stanislaus,37.7433,-120.5446,0;IL,Brown,39.9639,-90.6065,0;KY,Logan,36.9303,-86.8875,0;ND,Griggs,47.4444,-98.1240,10;NJ,Burlington,40.0468,-74.9032,0;NY,Otsego,42.7006,-74.9243,11;PA,Butler,40.7137,-79.9298,0;PA,Venango,41.4987,-79.8703,9;PA,Westmoreland,40.3059,-79.3653,0;WI,Manitowoc,44.3128,-87.7745,0;NY,Otsego,42.7047,-74.9247,z9
 Cooperstown Junction|NY,Otsego,42.4917,-74.9571,0
 Coopersville|KY,Wayne,36.7604,-84.7377,0;LA,Iberia,30.0094,-91.8090,0;MD,Baltimore,39.5476,-76.7419,0;MI,Ottawa,43.0639,-85.9348,12;NJ,Warren,40.7070,-75.1091,0;NY,Clinton,44.9431,-73.4079,0;NY,Livingston,42.6037,-77.9114,0;OH,Pike,38.9612,-83.0427,0;PA,Lancaster,39.9376,-76.0352,0
 Cooperton|MI,Clare,44.1575,-84.7859,0;OK,Kiowa,34.8676,-98.8667,2
@@ -1655,8 +1655,8 @@ Cornatzer|NC,Davie,35.9237,-80.4798,0
 Cornelia|CO,Bent,38.0928,-103.2883,0;GA,Habersham,34.5115,-83.5271,12;IA,Wright,42.7900,-93.6833,0;MO,Johnson,38.6436,-93.7394,0;WI,Grant,42.6894,-90.5776,0;WV,Nicholas,38.2826,-80.9101,0
 Cornelion|OH,Trumbull,41.4931,-80.5309,0
 Cornelius|CA,Sutter,38.9393,-121.5433,x;IN,Brown,39.2998,-86.2980,0;KY,Jackson,37.3140,-84.0088,0;NC,Mecklenburg,35.4868,-80.8601,15;OR,Washington,45.5198,-123.0598,14
-Cornell|CA,Los Angeles,34.1145,-118.7779,0;CA,Modoc,41.7993,-121.3194,0;GA,Fulton,33.6884,-84.3641,0;IA,Clay,42.9444,-95.1400,0;IL,Cook,41.7548,-87.5953,0;IL,Livingston,40.9900,-88.7292,9;KS,Crawford,37.4634,-94.6308,0;MI,Delta,45.9014,-87.2224,0;NE,Hitchcock,40.0239,-100.9377,x;PA,Bucks,40.1912,-75.0321,0;WI,Chippewa,45.1672,-91.1493,11;NY,Tompkins,42.4472,-76.4831,y15,Cornell University;NY,Tompkins,42.4472,-76.4831,y15,Cornell University;NY,Tompkins,42.4472,-76.4831,y15,Cornell University;NY,Tompkins,42.4472,-76.4831,y15,Cornell University
-Cornell Heights|OH,Montgomery,39.7764,-84.2402,0;NY,Tompkins,42.4561,-76.4894,z9;NY,Tompkins,42.4561,-76.4894,z9;NY,Tompkins,42.4561,-76.4894,z9
+Cornell|CA,Los Angeles,34.1145,-118.7779,0;CA,Modoc,41.7993,-121.3194,0;GA,Fulton,33.6884,-84.3641,0;IA,Clay,42.9444,-95.1400,0;IL,Cook,41.7548,-87.5953,0;IL,Livingston,40.9900,-88.7292,9;KS,Crawford,37.4634,-94.6308,0;MI,Delta,45.9014,-87.2224,0;NE,Hitchcock,40.0239,-100.9377,x;PA,Bucks,40.1912,-75.0321,0;WI,Chippewa,45.1672,-91.1493,11;NY,Tompkins,42.4472,-76.4831,y15,Cornell University
+Cornell Heights|OH,Montgomery,39.7764,-84.2402,0;NY,Tompkins,42.4561,-76.4894,z9
 Corner|AL,Jefferson,33.8004,-86.9422,0;OH,Washington,39.3090,-81.6618,0;VA,Russell,36.9532,-82.0371,0
 Corner Campbell School|MO,Livingston,39.7059,-93.4827,0
 Corner Gum|NC,Currituck,36.4313,-76.0922,0
@@ -1726,7 +1726,7 @@ Corona Village|AZ,Maricopa,33.3181,-111.9251,0
 Corona de Tucson|AZ,Pima,31.9654,-110.7756,12
 Corona del Mar|CA,Orange,33.5981,-117.8731,0
 Coronaca|SC,Greenwood,34.2598,-82.0943,10
-Coronado|CA,San Diego,32.6858,-117.1831,14;KS,Wichita,38.4859,-101.3046,0;VA,Norfolk (city),36.9015,-76.2463,0;FL,Volusia,29.0388,-80.9025,z9;FL,Volusia,29.0388,-80.9025,z9;FL,Volusia,29.0388,-80.9025,z9
+Coronado|CA,San Diego,32.6858,-117.1831,14;KS,Wichita,38.4859,-101.3046,0;VA,Norfolk (city),36.9015,-76.2463,0;FL,Volusia,29.0388,-80.9025,z9
 Coronado Colonia|TX,Cameron,25.8792,-97.4283,0;TX,Hidalgo,26.2384,-98.2892,0
 Coronado Estates|AL,Mobile,30.6344,-88.1867,0
 Coronado Forest|GA,Douglas,33.7259,-84.7788,0
@@ -1789,7 +1789,7 @@ Cortaro|AZ,Pima,32.3562,-111.0884,0
 Corte Madera|CA,Marin,37.9256,-122.5275,13
 Cortelyou|AL,Washington,31.4235,-88.0083,0
 Cortena|CA,Colusa,39.2191,-122.1861,0
-Cortez|CA,Merced,37.4752,-120.7396,0;CO,Montezuma,37.3489,-108.5859,13;FL,Manatee,27.4692,-82.6862,10;NV,Lander,40.1410,-116.6034,0;PA,Jefferson,41.0170,-78.9825,0;PA,Lackawanna,41.4654,-75.4571,0;FL,Manatee,27.4677,-82.6838,z9;FL,Manatee,27.4677,-82.6838,z9;FL,Manatee,27.4677,-82.6838,z9
+Cortez|CA,Merced,37.4752,-120.7396,0;CO,Montezuma,37.3489,-108.5859,13;FL,Manatee,27.4692,-82.6862,10;NV,Lander,40.1410,-116.6034,0;PA,Jefferson,41.0170,-78.9825,0;PA,Lackawanna,41.4654,-75.4571,0;FL,Manatee,27.4677,-82.6838,z9
 Cortez Colonia|TX,Starr,26.3815,-98.8322,0
 Cortez Estates|FL,St. Lucie,27.4198,-80.3528,0
 Corticelli|MO,Moniteau,38.5100,-92.5246,0
@@ -1956,7 +1956,7 @@ Cottons Crossroads|GA,Troup,32.8782,-85.1177,0
 Cottonton|AL,Russell,32.1468,-85.0738,0
 Cottontown|AL,Colbert,34.6554,-87.4811,0;TN,Sumner,36.4514,-86.5380,11;WV,Wetzel,39.6570,-80.4242,0
 Cottonville|AL,Marshall,34.4534,-86.3355,0;IA,Jackson,42.2370,-90.6021,0;MS,Tate,34.6595,-90.1848,0;NC,Stanly,35.1985,-80.1898,0;WI,Adams,44.0583,-89.8065,0
-Cottonwood|AL,Houston,31.0488,-85.3049,10;AL,Limestone,34.7854,-86.9264,0;AZ,Apache,36.0731,-109.8923,7;AZ,Pinal,33.0739,-111.7007,0;AZ,Yavapai,34.7392,-112.0099,14;CA,Kern,35.3467,-118.9854,8;CA,Shasta,40.3857,-122.2808,13;CA,Yolo,38.6582,-121.9711,0;CO,Douglas,39.5625,-104.8019,0;CO,Gilpin,39.7633,-105.4247,0;CO,Saguache,37.9344,-105.6442,0;GA,Fayette,33.4779,-84.4496,0;ID,Idaho,46.0485,-116.3496,10;ID,Owyhee,42.4860,-116.0082,x;IL,Gallatin,37.8892,-88.2131,0;LA,East Carroll,32.8885,-91.1018,0;MN,Lyon,44.6088,-95.6742,10;MT,Fergus,47.0058,-109.5135,0;NM,San Juan,36.8739,-108.3931,0;NV,Elko,40.6333,-115.8676,x;OK,Coal,34.5559,-96.2039,9;OK,Sequoyah,35.3684,-94.5491,0;SD,Jackson,43.9669,-101.9060,3;TX,Brazos,30.8288,-96.3341,0;TX,Callahan,32.2060,-99.2045,0;TX,Erath,32.0893,-98.2898,0;TX,Kaufman,32.4679,-96.3892,8;TX,Liberty,29.9172,-94.5163,0;TX,Madison,30.9132,-96.0030,0;TX,McLennan,31.8274,-97.0417,0;UT,Davis,41.0852,-111.9122,0;UT,Grand,39.0644,-109.1815,0;UT,Salt Lake,40.6583,-111.8341,x;CA,Shasta,40.3824,-122.2812,z9;CA,Shasta,40.3824,-122.2812,z9;CA,Shasta,40.3824,-122.2812,z9
+Cottonwood|AL,Houston,31.0488,-85.3049,10;AL,Limestone,34.7854,-86.9264,0;AZ,Apache,36.0731,-109.8923,7;AZ,Pinal,33.0739,-111.7007,0;AZ,Yavapai,34.7392,-112.0099,14;CA,Kern,35.3467,-118.9854,8;CA,Shasta,40.3857,-122.2808,13;CA,Yolo,38.6582,-121.9711,0;CO,Douglas,39.5625,-104.8019,0;CO,Gilpin,39.7633,-105.4247,0;CO,Saguache,37.9344,-105.6442,0;GA,Fayette,33.4779,-84.4496,0;ID,Idaho,46.0485,-116.3496,10;ID,Owyhee,42.4860,-116.0082,x;IL,Gallatin,37.8892,-88.2131,0;LA,East Carroll,32.8885,-91.1018,0;MN,Lyon,44.6088,-95.6742,10;MT,Fergus,47.0058,-109.5135,0;NM,San Juan,36.8739,-108.3931,0;NV,Elko,40.6333,-115.8676,x;OK,Coal,34.5559,-96.2039,9;OK,Sequoyah,35.3684,-94.5491,0;SD,Jackson,43.9669,-101.9060,3;TX,Brazos,30.8288,-96.3341,0;TX,Callahan,32.2060,-99.2045,0;TX,Erath,32.0893,-98.2898,0;TX,Kaufman,32.4679,-96.3892,8;TX,Liberty,29.9172,-94.5163,0;TX,Madison,30.9132,-96.0030,0;TX,McLennan,31.8274,-97.0417,0;UT,Davis,41.0852,-111.9122,0;UT,Grand,39.0644,-109.1815,0;UT,Salt Lake,40.6583,-111.8341,x;CA,Shasta,40.3824,-122.2812,z9
 Cottonwood Acres|UT,Davis,40.8813,-111.8624,0;UT,Salt Lake,40.6433,-111.8205,0
 Cottonwood Beach|WA,Whatcom,48.9398,-122.7571,0
 Cottonwood Colonia|TX,Hidalgo,26.3815,-98.1603,0
@@ -2048,7 +2048,7 @@ Country Club Colony|NC,Wilson,35.7846,-77.9442,0
 Country Club Court|FL,Hillsborough,28.0521,-82.4773,0
 Country Club Cove|TX,Harris,29.7773,-94.9884,0
 Country Club East|NC,Carteret,34.7474,-76.7397,0
-Country Club Estates|AL,Autauga,32.4454,-86.4772,0;AL,Coffee,31.3577,-85.8249,0;AL,Madison,34.7543,-86.6144,0;AL,Marshall,34.3226,-86.3022,0;AL,Mobile,30.6838,-88.1492,0;AL,Pike,31.7735,-85.9694,0;AL,Talladega,33.4734,-86.2814,0;DE,Sussex,38.9023,-75.4094,0;GA,Bibb,32.8646,-83.7007,0;GA,Bulloch,32.4343,-81.8276,0;GA,Clarke,33.9893,-83.4096,0;GA,Dougherty,31.5613,-84.2069,0;GA,Glynn,31.2127,-81.4643,12;GA,Lowndes,30.8824,-83.3082,0;GA,Paulding,33.8368,-84.8135,0;IL,Coles,39.4695,-88.3295,0;IL,Lake,42.1645,-88.0131,0;LA,East Baton Rouge,30.4260,-91.0987,0;LA,St. Tammany,30.3080,-89.7584,0;MD,Anne Arundel,39.1637,-76.6002,0;MD,Caroline,38.8446,-75.8358,0;MD,Talbot,38.7321,-76.0949,0;MS,Forrest,31.3599,-89.3806,0;NC,Alamance,36.0860,-79.4559,0;NC,Davidson,35.7979,-80.2489,0;NC,Henderson,35.3079,-82.4801,0;NC,Lenoir,35.2754,-77.6033,0;NC,Onslow,34.7735,-77.3566,0;OH,Cuyahoga,41.4466,-81.9636,0;PA,York,40.0068,-76.7811,0;SC,Charleston,32.7580,-79.9659,0;SC,Cherokee,35.0357,-81.6368,0;SC,Clarendon,33.6738,-80.1998,0;SC,Dorchester,32.9993,-80.2034,0;SC,Florence,34.1829,-79.8037,0;SC,Georgetown,33.3829,-79.2853,0;SC,Marion,34.1802,-79.3714,0;SC,Orangeburg,33.5282,-80.9065,0;SC,Spartanburg,34.9354,-81.8645,0;SC,Spartanburg,34.9812,-82.2129,0;SC,York,34.8857,-81.0381,0;TN,Putnam,36.1840,-85.4666,0;TN,Williamson,36.0184,-86.7933,0;TX,Harris,29.7676,-94.9864,0;UT,Salt Lake,40.5986,-111.8022,0;VA,Frederick,39.1745,-78.1411,0;VA,Montgomery,37.2126,-80.3623,0;VA,Salem (city),37.2590,-80.0589,0;NC,Surry,36.5267,-80.6082,z9;NC,Surry,36.5267,-80.6082,z9;NC,Surry,36.5267,-80.6082,z9;NC,Surry,36.5267,-80.6082,z9
+Country Club Estates|AL,Autauga,32.4454,-86.4772,0;AL,Coffee,31.3577,-85.8249,0;AL,Madison,34.7543,-86.6144,0;AL,Marshall,34.3226,-86.3022,0;AL,Mobile,30.6838,-88.1492,0;AL,Pike,31.7735,-85.9694,0;AL,Talladega,33.4734,-86.2814,0;DE,Sussex,38.9023,-75.4094,0;GA,Bibb,32.8646,-83.7007,0;GA,Bulloch,32.4343,-81.8276,0;GA,Clarke,33.9893,-83.4096,0;GA,Dougherty,31.5613,-84.2069,0;GA,Glynn,31.2127,-81.4643,12;GA,Lowndes,30.8824,-83.3082,0;GA,Paulding,33.8368,-84.8135,0;IL,Coles,39.4695,-88.3295,0;IL,Lake,42.1645,-88.0131,0;LA,East Baton Rouge,30.4260,-91.0987,0;LA,St. Tammany,30.3080,-89.7584,0;MD,Anne Arundel,39.1637,-76.6002,0;MD,Caroline,38.8446,-75.8358,0;MD,Talbot,38.7321,-76.0949,0;MS,Forrest,31.3599,-89.3806,0;NC,Alamance,36.0860,-79.4559,0;NC,Davidson,35.7979,-80.2489,0;NC,Henderson,35.3079,-82.4801,0;NC,Lenoir,35.2754,-77.6033,0;NC,Onslow,34.7735,-77.3566,0;OH,Cuyahoga,41.4466,-81.9636,0;PA,York,40.0068,-76.7811,0;SC,Charleston,32.7580,-79.9659,0;SC,Cherokee,35.0357,-81.6368,0;SC,Clarendon,33.6738,-80.1998,0;SC,Dorchester,32.9993,-80.2034,0;SC,Florence,34.1829,-79.8037,0;SC,Georgetown,33.3829,-79.2853,0;SC,Marion,34.1802,-79.3714,0;SC,Orangeburg,33.5282,-80.9065,0;SC,Spartanburg,34.9354,-81.8645,0;SC,Spartanburg,34.9812,-82.2129,0;SC,York,34.8857,-81.0381,0;TN,Putnam,36.1840,-85.4666,0;TN,Williamson,36.0184,-86.7933,0;TX,Harris,29.7676,-94.9864,0;UT,Salt Lake,40.5986,-111.8022,0;VA,Frederick,39.1745,-78.1411,0;VA,Montgomery,37.2126,-80.3623,0;VA,Salem (city),37.2590,-80.0589,0;NC,Surry,36.5267,-80.6082,z9
 Country Club Forest|NC,Alamance,36.0846,-79.4909,0;SC,Florence,34.1843,-79.8087,0;SC,Horry,33.8641,-79.0428,0
 Country Club Gables|AL,Tuscaloosa,33.2023,-87.5900,0
 Country Club Gardens|AL,Madison,34.7459,-86.6278,0;GA,Hall,34.3679,-83.8705,0;IN,Allen,41.0498,-85.2225,0;NC,Cleveland,35.2835,-81.5065,0;TX,Harris,29.7705,-94.9861,0
@@ -2226,7 +2226,7 @@ Courthouse Green|VA,Chesterfield,37.3804,-77.4955,0
 Courthouse Landing|VA,King and Queen,37.6579,-76.8797,0
 Courthouse Square|VA,Stafford,38.4184,-77.4132,9
 Courthouse Square at Stafford|VA,Stafford,38.4222,-77.4106,0
-Courtland|AL,Lawrence,34.6690,-87.3095,9;AZ,Cochise,31.7701,-109.8087,0;CA,Sacramento,38.3310,-121.5686,10;FL,Hillsborough,27.9870,-82.4188,0;KS,Republic,39.7814,-97.8928,8;MN,Nicollet,44.2683,-94.3402,10;MS,Panola,34.2409,-89.9429,9;TN,Robertson,36.4700,-86.8442,0;VA,Southampton,36.7163,-77.0680,10;VA,Southampton,36.7187,-77.0675,z9;VA,Southampton,36.7187,-77.0675,z9;VA,Southampton,36.7187,-77.0675,z9
+Courtland|AL,Lawrence,34.6690,-87.3095,9;AZ,Cochise,31.7701,-109.8087,0;CA,Sacramento,38.3310,-121.5686,10;FL,Hillsborough,27.9870,-82.4188,0;KS,Republic,39.7814,-97.8928,8;MN,Nicollet,44.2683,-94.3402,10;MS,Panola,34.2409,-89.9429,9;TN,Robertson,36.4700,-86.8442,0;VA,Southampton,36.7163,-77.0680,10;VA,Southampton,36.7187,-77.0675,z9
 Courtland Acres|NC,Lee,35.4490,-79.1753,0
 Courtland Downs|AL,Lawrence,34.6695,-87.3334,0
 Courtland Meadows|OH,Cuyahoga,41.4372,-81.9208,0
@@ -2320,9 +2320,9 @@ Covered Wagon Court|NY,Saratoga,42.9817,-73.8592,0
 Coverly|VA,Amelia,37.4068,-77.8833,0
 Covers Corner|MD,Carroll,39.4623,-77.1153,0
 Coverstone|VA,Prince William,38.7937,-77.5233,0
-Covert|KS,Osborne,39.2803,-98.8109,0;MI,Van Buren,42.2936,-86.2622,0;NE,Scotts Bluff,41.8969,-103.7155,0;NY,Seneca,42.5753,-76.6836,0;PA,Bradford,41.7490,-76.8530,0;NY,Seneca,42.5729,-76.6832,z9;NY,Seneca,42.5729,-76.6832,z9;NY,Seneca,42.5729,-76.6832,z9
+Covert|KS,Osborne,39.2803,-98.8109,0;MI,Van Buren,42.2936,-86.2622,0;NE,Scotts Bluff,41.8969,-103.7155,0;NY,Seneca,42.5753,-76.6836,0;PA,Bradford,41.7490,-76.8530,0;NY,Seneca,42.5729,-76.6832,z9
 Coverts|PA,Lawrence,40.9945,-80.4162,0
-Covesville|VA,Albemarle,37.8901,-78.7047,0;VA,Albemarle,37.8857,-78.7274,z9;VA,Albemarle,37.8857,-78.7274,z9;VA,Albemarle,37.8857,-78.7274,z9
+Covesville|VA,Albemarle,37.8901,-78.7047,0;VA,Albemarle,37.8857,-78.7274,z9
 Coveville|NY,Saratoga,43.0604,-73.5954,0;PA,Monroe,41.2123,-75.2680,0
 Covewood|FL,Hillsborough,27.8012,-82.3453,0
 Covey|AR,Baxter,36.2534,-92.1649,x
@@ -2337,7 +2337,7 @@ Covin|AL,Fayette,33.6901,-87.8892,0
 Covina|CA,Los Angeles,34.0900,-117.8903,16
 Covina at Bay Park|FL,Hillsborough,27.7225,-82.4223,0
 Covingston Corner|VA,Caroline,37.8599,-77.3783,0
-Covington|FL,Taylor,30.2685,-83.8307,0;GA,Newton,33.5968,-83.8602,14;IA,Linn,42.0072,-91.7624,0;IL,Washington,38.4548,-89.4359,0;IL,Wayne,38.3981,-88.4923,0;IN,Fountain,40.1417,-87.3947,11;KY,Kenton,39.0837,-84.5086,15;LA,St. Tammany,30.4755,-90.1009,14;MI,Baraga,46.5413,-88.5371,11;MO,Pemiscot,36.1073,-89.8779,0;NC,Caswell,36.4549,-79.3509,0;NC,Richmond,35.1363,-79.8476,0;NE,Dakota,42.4861,-96.4114,x;NY,Wyoming,42.8534,-78.0103,0;OH,Miami,40.1173,-84.3538,11;OK,Garfield,36.3075,-97.5864,9;PA,Tioga,41.7448,-77.0772,0;TN,Tipton,35.5642,-89.6465,13;TX,Hill,32.1785,-97.2581,8;VA,Covington (city),37.7935,-79.9939,12;VA,Goochland,37.6690,-77.8172,0;WA,King,47.3582,-122.1222,14;VA,Covington (city),37.7918,-79.9957,z9;VA,Covington (city),37.7918,-79.9957,z9;VA,Covington (city),37.7918,-79.9957,z9
+Covington|FL,Taylor,30.2685,-83.8307,0;GA,Newton,33.5968,-83.8602,14;IA,Linn,42.0072,-91.7624,0;IL,Washington,38.4548,-89.4359,0;IL,Wayne,38.3981,-88.4923,0;IN,Fountain,40.1417,-87.3947,11;KY,Kenton,39.0837,-84.5086,15;LA,St. Tammany,30.4755,-90.1009,14;MI,Baraga,46.5413,-88.5371,11;MO,Pemiscot,36.1073,-89.8779,0;NC,Caswell,36.4549,-79.3509,0;NC,Richmond,35.1363,-79.8476,0;NE,Dakota,42.4861,-96.4114,x;NY,Wyoming,42.8534,-78.0103,0;OH,Miami,40.1173,-84.3538,11;OK,Garfield,36.3075,-97.5864,9;PA,Tioga,41.7448,-77.0772,0;TN,Tipton,35.5642,-89.6465,13;TX,Hill,32.1785,-97.2581,8;VA,Covington (city),37.7935,-79.9939,12;VA,Goochland,37.6690,-77.8172,0;WA,King,47.3582,-122.1222,14;VA,Covington (city),37.7918,-79.9957,z9
 Covington County|AL,,31.248,-86.451,c;MS,,31.633,-89.553,c
 Covington Dells|IN,Allen,41.0695,-85.2330,0
 Covington Estates|IN,Hamilton,39.9308,-86.0067,0
@@ -2490,201 +2490,201 @@ Cozy Court|MT,Missoula,46.7546,-114.0815,0
 Cozy Nook|WA,Stevens,48.3241,-117.7058,0
 Cozydale|UT,Weber,41.1722,-112.0216,0
 Cozzens Corner|CA,Sonoma,38.7010,-122.9519,0
-Coastal Alabama Community College|AL,Baldwin,30.8513,-87.7782,y13;AL,Baldwin,30.8513,-87.7782,y13;AL,Baldwin,30.8513,-87.7782,y13;AL,Baldwin,30.8513,-87.7782,y13
-Cochise County Community College District|AZ,Cochise,31.5646,-110.2469,y11;AZ,Cochise,31.5646,-110.2469,y11;AZ,Cochise,31.5646,-110.2469,y11;AZ,Cochise,31.5646,-110.2469,y11
-Cochise College|AZ,Cochise,31.5646,-110.2469,y11,Cochise County Community College District;AZ,Cochise,31.5646,-110.2469,y11,Cochise County Community College District;AZ,Cochise,31.5646,-110.2469,y11,Cochise County Community College District;AZ,Cochise,31.5646,-110.2469,y11,Cochise County Community College District
-Cossatot Community College of the University of Arkansas|AR,Sevier,34.0434,-94.3673,y11;AR,Sevier,34.0434,-94.3673,y11;AR,Sevier,34.0434,-94.3673,y11;AR,Sevier,34.0434,-94.3673,y11
-College of Alameda|CA,Alameda,37.7810,-122.2793,y13;CA,Alameda,37.7810,-122.2793,y13;CA,Alameda,37.7810,-122.2793,y13;CA,Alameda,37.7810,-122.2793,y13
-College of the Canyons|CA,Los Angeles,34.4040,-118.5687,y14;CA,Los Angeles,34.4040,-118.5687,y14;CA,Los Angeles,34.4040,-118.5687,y14;CA,Los Angeles,34.4040,-118.5687,y14
-Concordia University-Irvine|CA,Orange,33.6537,-117.8123,y11;CA,Orange,33.6537,-117.8123,y11;CA,Orange,33.6537,-117.8123,y11;CA,Orange,33.6537,-117.8123,y11
-Coastline Community College|CA,Orange,33.7161,-117.9290,y13;CA,Orange,33.7161,-117.9290,y13;CA,Orange,33.7161,-117.9290,y13;CA,Orange,33.7161,-117.9290,y13
-Columbia College|CA,Tuolumne,38.0304,-120.3884,y11;MO,Boone,38.9574,-92.3264,y13;SC,Richland,34.0456,-81.0300,y11;CA,Tuolumne,38.0304,-120.3884,y11;MO,Boone,38.9574,-92.3264,y13;SC,Richland,34.0456,-81.0300,y11;CA,Tuolumne,38.0304,-120.3884,y11;MO,Boone,38.9574,-92.3264,y13;SC,Richland,34.0456,-81.0300,y11;CA,Tuolumne,38.0304,-120.3884,y11;MO,Boone,38.9574,-92.3264,y13;SC,Richland,34.0456,-81.0300,y11
-Compton College|CA,Los Angeles,33.8782,-118.2095,y13;CA,Los Angeles,33.8782,-118.2095,y13;CA,Los Angeles,33.8782,-118.2095,y13;CA,Los Angeles,33.8782,-118.2095,y13
-Contra Costa College|CA,Contra Costa,37.9694,-122.3374,y13;CA,Contra Costa,37.9694,-122.3374,y13;CA,Contra Costa,37.9694,-122.3374,y13;CA,Contra Costa,37.9694,-122.3374,y13
-Cosumnes River College|CA,Sacramento,38.4530,-121.4231,y14;CA,Sacramento,38.4530,-121.4231,y14;CA,Sacramento,38.4530,-121.4231,y14;CA,Sacramento,38.4530,-121.4231,y14
-Cosumnes River|CA,Sacramento,38.4530,-121.4231,y14,Cosumnes River College;CA,Sacramento,38.4530,-121.4231,y14,Cosumnes River College;CA,Sacramento,38.4530,-121.4231,y14,Cosumnes River College;CA,Sacramento,38.4530,-121.4231,y14,Cosumnes River College
-College of the Desert|CA,Riverside,33.7321,-116.3883,y14;CA,Riverside,33.7321,-116.3883,y14;CA,Riverside,33.7321,-116.3883,y14;CA,Riverside,33.7321,-116.3883,y14
-College of St. Albert the Great|CA,Alameda,37.8811,-122.2646,y8,Dominican School of Philosophy & Theology;CA,Alameda,37.8811,-122.2646,y8,Dominican School of Philosophy & Theology;CA,Alameda,37.8811,-122.2646,y8,Dominican School of Philosophy & Theology;CA,Alameda,37.8811,-122.2646,y8,Dominican School of Philosophy & Theology
-College of Marin|CA,Marin,37.9519,-122.5488,y11;CA,Marin,37.9519,-122.5488,y11;CA,Marin,37.9519,-122.5488,y11;CA,Marin,37.9519,-122.5488,y11
-College of Arts and Sciences|CA,Orange,33.8762,-117.8857,y11,Hope International University;CA,Orange,33.8762,-117.8857,y11,Hope International University;CA,Orange,33.8762,-117.8857,y11,Hope International University;CA,Orange,33.8762,-117.8857,y11,Hope International University
-College of Business and Management|CA,Orange,33.8762,-117.8857,y11,Hope International University;CA,Orange,33.8762,-117.8857,y11,Hope International University;CA,Orange,33.8762,-117.8857,y11,Hope International University;CA,Orange,33.8762,-117.8857,y11,Hope International University
-College of Education|CA,Orange,33.8762,-117.8857,y11,Hope International University;CA,Orange,33.8762,-117.8857,y11,Hope International University;CA,Orange,33.8762,-117.8857,y11,Hope International University;CA,Orange,33.8762,-117.8857,y11,Hope International University
-College of Psychology and Counseling|CA,Orange,33.8762,-117.8857,y11,Hope International University;CA,Orange,33.8762,-117.8857,y11,Hope International University;CA,Orange,33.8762,-117.8857,y11,Hope International University;CA,Orange,33.8762,-117.8857,y11,Hope International University
-College of the Redwoods|CA,Humboldt,40.6984,-124.1953,y11;CA,Humboldt,40.6984,-124.1953,y11;CA,Humboldt,40.6984,-124.1953,y11;CA,Humboldt,40.6984,-124.1953,y11
-College of San Mateo|CA,San Mateo,37.5357,-122.3348,y13;CA,San Mateo,37.5357,-122.3348,y13;CA,San Mateo,37.5357,-122.3348,y13;CA,San Mateo,37.5357,-122.3348,y13
-College of the Sequoias|CA,Tulare,36.3239,-119.3152,y14;CA,Tulare,36.3239,-119.3152,y14;CA,Tulare,36.3239,-119.3152,y14;CA,Tulare,36.3239,-119.3152,y14
-College of the Siskiyous|CA,Siskiyou,41.4130,-122.3891,y11;CA,Siskiyou,41.4130,-122.3891,y11;CA,Siskiyou,41.4130,-122.3891,y11;CA,Siskiyou,41.4130,-122.3891,y11
-Colleges of Law at Ventura|CA,Ventura,34.2575,-119.2330,y8;CA,Ventura,34.2575,-119.2330,y8;CA,Ventura,34.2575,-119.2330,y8;CA,Ventura,34.2575,-119.2330,y8
-Coalinga College|CA,Fresno,36.1479,-120.3567,y11;CA,Fresno,36.1479,-120.3567,y11;CA,Fresno,36.1479,-120.3567,y11;CA,Fresno,36.1479,-120.3567,y11
-Colorado University|CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder;CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder;CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder;CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder
-Colorado Christian University|CO,Jefferson,39.7139,-105.0946,y13;CO,Jefferson,39.7139,-105.0946,y13;CO,Jefferson,39.7139,-105.0946,y13;CO,Jefferson,39.7139,-105.0946,y13
-Colorado College|CO,El Paso,38.8489,-104.8227,y11;CO,El Paso,38.8489,-104.8227,y11;CO,El Paso,38.8489,-104.8227,y11;CO,El Paso,38.8489,-104.8227,y11
-Colorado Mountain College|CO,Garfield,39.5464,-107.3244,y13;CO,Garfield,39.5464,-107.3244,y13;CO,Garfield,39.5464,-107.3244,y13;CO,Garfield,39.5464,-107.3244,y13
-Colorado Northwestern Community College|CO,Rio Blanco,40.0811,-108.7900,y11;CO,Rio Blanco,40.0811,-108.7900,y11;CO,Rio Blanco,40.0811,-108.7900,y11;CO,Rio Blanco,40.0811,-108.7900,y11
-Colorado School of Mines|CO,Jefferson,39.7514,-105.2234,y13;CO,Jefferson,39.7514,-105.2234,y13;CO,Jefferson,39.7514,-105.2234,y13;CO,Jefferson,39.7514,-105.2234,y13
-Colorado State University at Fort Collins|CO,Larimer,40.5748,-105.0807,y15;CO,Larimer,40.5748,-105.0807,y15;CO,Larimer,40.5748,-105.0807,y15;CO,Larimer,40.5748,-105.0807,y15
-Colorado State University-Fort Collins|CO,Larimer,40.5748,-105.0807,y15,Colorado State University at Fort Collins;CO,Larimer,40.5748,-105.0807,y15,Colorado State University at Fort Collins;CO,Larimer,40.5748,-105.0807,y15,Colorado State University at Fort Collins;CO,Larimer,40.5748,-105.0807,y15,Colorado State University at Fort Collins
-Community College of Aurora|CO,Arapahoe,39.7179,-104.8027,y13;CO,Arapahoe,39.7179,-104.8027,y13;CO,Arapahoe,39.7179,-104.8027,y13;CO,Arapahoe,39.7179,-104.8027,y13
-Community College of Denver|CO,Denver,39.7414,-105.0010,y13;CO,Denver,39.7414,-105.0010,y13;CO,Denver,39.7414,-105.0010,y13;CO,Denver,39.7414,-105.0010,y13
-Colorado Seminary|CO,Denver,39.6780,-104.9633,y14,University of Denver;CO,Denver,39.6780,-104.9633,y14,University of Denver;CO,Denver,39.6780,-104.9633,y14,University of Denver;CO,Denver,39.6780,-104.9633,y14,University of Denver
-Colorado Mesa University|CO,Mesa,39.0806,-108.5533,y13;CO,Mesa,39.0806,-108.5533,y13;CO,Mesa,39.0806,-108.5533,y13;CO,Mesa,39.0806,-108.5533,y13
-Colorado Mesa|CO,Mesa,39.0806,-108.5533,y13,Colorado Mesa University;CO,Mesa,39.0806,-108.5533,y13,Colorado Mesa University;CO,Mesa,39.0806,-108.5533,y13,Colorado Mesa University;CO,Mesa,39.0806,-108.5533,y13,Colorado Mesa University
-College of Computer & Information Science|CO,Adams,39.7882,-105.0308,y11,Regis University;CO,Adams,39.7882,-105.0308,y11,Regis University;CO,Adams,39.7882,-105.0308,y11,Regis University;CO,Adams,39.7882,-105.0308,y11,Regis University
-College of Business & Economics|CO,Adams,39.7882,-105.0308,y11,Regis University;CO,Adams,39.7882,-105.0308,y11,Regis University;CO,Adams,39.7882,-105.0308,y11,Regis University;CO,Adams,39.7882,-105.0308,y11,Regis University
-College of Contemporary Liberal Studies|CO,Adams,39.7882,-105.0308,y11,Regis University;CO,Adams,39.7882,-105.0308,y11,Regis University;CO,Adams,39.7882,-105.0308,y11,Regis University;CO,Adams,39.7882,-105.0308,y11,Regis University
-College of Computer & Information Sciences|CO,Adams,39.7882,-105.0308,y11,Regis University;CO,Adams,39.7882,-105.0308,y11,Regis University;CO,Adams,39.7882,-105.0308,y11,Regis University;CO,Adams,39.7882,-105.0308,y11,Regis University
-Colorado State University Pueblo|CO,Pueblo,38.3086,-104.5790,y13;CO,Pueblo,38.3086,-104.5790,y13;CO,Pueblo,38.3086,-104.5790,y13;CO,Pueblo,38.3086,-104.5790,y13
-Connecticut College|CT,Southeastern Connecticut,41.3798,-72.1073,y11;CT,Southeastern Connecticut,41.3798,-72.1073,y11;CT,Southeastern Connecticut,41.3798,-72.1073,y11;CT,Southeastern Connecticut,41.3798,-72.1073,y11
-Connecticut State Community College|CT,Capitol,41.7684,-72.6727,y15;CT,Capitol,41.7684,-72.6727,y15;CT,Capitol,41.7684,-72.6727,y15;CT,Capitol,41.7684,-72.6727,y15
-College of the Immaculate Conception|DC,District of Columbia,38.9317,-76.9987,y8,Pontifical Faculty of the Immaculate Conception at the Dominican House of Studies;DC,District of Columbia,38.9317,-76.9987,y8,Pontifical Faculty of the Immaculate Conception at the Dominican House of Studies;DC,District of Columbia,38.9317,-76.9987,y8,Pontifical Faculty of the Immaculate Conception at the Dominican House of Studies;DC,District of Columbia,38.9317,-76.9987,y8,Pontifical Faculty of the Immaculate Conception at the Dominican House of Studies
-College of Central Florida|FL,Marion,29.1661,-82.1757,y13;FL,Marion,29.1661,-82.1757,y13;FL,Marion,29.1661,-82.1757,y13;FL,Marion,29.1661,-82.1757,y13
-College of the Florida Keys|FL,Monroe,24.5827,-81.7445,y11;FL,Monroe,24.5827,-81.7445,y11;FL,Monroe,24.5827,-81.7445,y11;FL,Monroe,24.5827,-81.7445,y11
-College of Coastal Georgia|GA,Glynn,31.1820,-81.4862,y11;GA,Glynn,31.1820,-81.4862,y11;GA,Glynn,31.1820,-81.4862,y11;GA,Glynn,31.1820,-81.4862,y11
-Columbia Theological Seminary|GA,DeKalb,33.7643,-84.2817,y8;GA,DeKalb,33.7643,-84.2817,y8;GA,DeKalb,33.7643,-84.2817,y8;GA,DeKalb,33.7643,-84.2817,y8
-Columbus Technical College|GA,Muscogee,32.5081,-84.9786,y11;GA,Muscogee,32.5081,-84.9786,y11;GA,Muscogee,32.5081,-84.9786,y11;GA,Muscogee,32.5081,-84.9786,y11
-Columbus State University|GA,Muscogee,32.5010,-84.9411,y13;GA,Muscogee,32.5010,-84.9411,y13;GA,Muscogee,32.5010,-84.9411,y13;GA,Muscogee,32.5010,-84.9411,y13
-Columbus State|GA,Muscogee,32.5010,-84.9411,y13,Columbus State University;OH,Franklin,39.9689,-82.9877,y15,Columbus State Community College;GA,Muscogee,32.5010,-84.9411,y13,Columbus State University;OH,Franklin,39.9689,-82.9877,y15,Columbus State Community College;GA,Muscogee,32.5010,-84.9411,y13,Columbus State University;OH,Franklin,39.9689,-82.9877,y15,Columbus State Community College;GA,Muscogee,32.5010,-84.9411,y13,Columbus State University;OH,Franklin,39.9689,-82.9877,y15,Columbus State Community College
-Covenant College|GA,Walker,34.9652,-85.3751,y11;GA,Walker,34.9652,-85.3751,y11;GA,Walker,34.9652,-85.3751,y11;GA,Walker,34.9652,-85.3751,y11
-College of Eastern Idaho|ID,Bonneville,43.4860,-111.9855,y11;ID,Bonneville,43.4860,-111.9855,y11;ID,Bonneville,43.4860,-111.9855,y11;ID,Bonneville,43.4860,-111.9855,y11
-College of Idaho|ID,Canyon,43.6523,-116.6780,y11;ID,Canyon,43.6523,-116.6780,y11;ID,Canyon,43.6523,-116.6780,y11;ID,Canyon,43.6523,-116.6780,y11
-C of I|ID,Canyon,43.6523,-116.6780,y11,College of Idaho;ID,Canyon,43.6523,-116.6780,y11,College of Idaho;ID,Canyon,43.6523,-116.6780,y11,College of Idaho;ID,Canyon,43.6523,-116.6780,y11,College of Idaho
-College of Southern Idaho|ID,Twin Falls,42.5798,-114.4739,y14;ID,Twin Falls,42.5798,-114.4739,y14;ID,Twin Falls,42.5798,-114.4739,y14;ID,Twin Falls,42.5798,-114.4739,y14
-Columbia College Chicago|IL,Cook,41.8743,-87.6247,y13;IL,Cook,41.8743,-87.6247,y13;IL,Cook,41.8743,-87.6247,y13;IL,Cook,41.8743,-87.6247,y13
-Concordia University-Chicago|IL,Cook,41.8987,-87.8095,y11;IL,Cook,41.8987,-87.8095,y11;IL,Cook,41.8987,-87.8095,y11;IL,Cook,41.8987,-87.8095,y11
-College of DuPage|IL,DuPage,41.8416,-88.0716,y15;IL,DuPage,41.8416,-88.0716,y15;IL,DuPage,41.8416,-88.0716,y15;IL,DuPage,41.8416,-88.0716,y15
-COD|IL,DuPage,41.8416,-88.0716,y15,College of DuPage;IL,DuPage,41.8416,-88.0716,y15,College of DuPage;IL,DuPage,41.8416,-88.0716,y15,College of DuPage;IL,DuPage,41.8416,-88.0716,y15,College of DuPage
-College of Lake County|IL,Lake,42.3542,-88.0123,y14;IL,Lake,42.3542,-88.0123,y14;IL,Lake,42.3542,-88.0123,y14;IL,Lake,42.3542,-88.0123,y14
-Concordia Theological Seminary|IN,Allen,41.1393,-85.1099,y8;IN,Allen,41.1393,-85.1099,y8;IN,Allen,41.1393,-85.1099,y8;IN,Allen,41.1393,-85.1099,y8
-Coe College|IA,Linn,41.9883,-91.6582,y11;IA,Linn,41.9883,-91.6582,y11;IA,Linn,41.9883,-91.6582,y11;IA,Linn,41.9883,-91.6582,y11
-Cornell College|IA,Linn,41.9246,-91.4237,y11;IA,Linn,41.9246,-91.4237,y11;IA,Linn,41.9246,-91.4237,y11;IA,Linn,41.9246,-91.4237,y11
-Coffeyville Community College|KS,Montgomery,37.0338,-95.6214,y11;KS,Montgomery,37.0338,-95.6214,y11;KS,Montgomery,37.0338,-95.6214,y11;KS,Montgomery,37.0338,-95.6214,y11
-Colby Community College|KS,Thomas,39.3776,-101.0527,y11;KS,Thomas,39.3776,-101.0527,y11;KS,Thomas,39.3776,-101.0527,y11;KS,Thomas,39.3776,-101.0527,y11
-Cowley County Community College|KS,Cowley,37.0617,-97.0431,y11;KS,Cowley,37.0617,-97.0431,y11;KS,Cowley,37.0617,-97.0431,y11;KS,Cowley,37.0617,-97.0431,y11
-Cowley College|KS,Cowley,37.0617,-97.0431,y11,Cowley County Community College;KS,Cowley,37.0617,-97.0431,y11,Cowley County Community College;KS,Cowley,37.0617,-97.0431,y11,Cowley County Community College;KS,Cowley,37.0617,-97.0431,y11,Cowley County Community College
-College of the Atlantic|ME,Hancock,44.3953,-68.2215,y8;ME,Hancock,44.3953,-68.2215,y8;ME,Hancock,44.3953,-68.2215,y8;ME,Hancock,44.3953,-68.2215,y8
-Colby College|ME,Kennebec,44.5642,-69.6634,y11;ME,Kennebec,44.5642,-69.6634,y11;ME,Kennebec,44.5642,-69.6634,y11;ME,Kennebec,44.5642,-69.6634,y11
-College of Southern Maryland|MD,Charles,38.5590,-77.0092,y13;MD,Charles,38.5590,-77.0092,y13;MD,Charles,38.5590,-77.0092,y13;MD,Charles,38.5590,-77.0092,y13
-Coppin State University|MD,Baltimore (city),39.3113,-76.6587,y11;MD,Baltimore (city),39.3113,-76.6587,y11;MD,Baltimore (city),39.3113,-76.6587,y11;MD,Baltimore (city),39.3113,-76.6587,y11
-Coppin|MD,Baltimore (city),39.3113,-76.6587,y11,Coppin State University;MD,Baltimore (city),39.3113,-76.6587,y11,Coppin State University;MD,Baltimore (city),39.3113,-76.6587,y11,Coppin State University;MD,Baltimore (city),39.3113,-76.6587,y11,Coppin State University
-Columbia Community College|MD,Howard,39.2136,-76.8780,y13,Howard Community College;MD,Howard,39.2136,-76.8780,y13,Howard Community College;MD,Howard,39.2136,-76.8780,y13,Howard Community College;MD,Howard,39.2136,-76.8780,y13,Howard Community College
-Conway School of Landscape Design|MA,Hampshire,42.3139,-72.6488,y8;MA,Hampshire,42.3139,-72.6488,y8;MA,Hampshire,42.3139,-72.6488,y8;MA,Hampshire,42.3139,-72.6488,y8
-Conway School|MA,Hampshire,42.3139,-72.6488,y8,Conway School of Landscape Design;MA,Hampshire,42.3139,-72.6488,y8,Conway School of Landscape Design;MA,Hampshire,42.3139,-72.6488,y8,Conway School of Landscape Design;MA,Hampshire,42.3139,-72.6488,y8,Conway School of Landscape Design
-College of the Holy Cross|MA,Worcester,42.2375,-71.8082,y11;MA,Worcester,42.2375,-71.8082,y11;MA,Worcester,42.2375,-71.8082,y11;MA,Worcester,42.2375,-71.8082,y11
-College of Our Lady of the Elms|MA,Hampden,42.1418,-72.6015,y11;MA,Hampden,42.1418,-72.6015,y11;MA,Hampden,42.1418,-72.6015,y11;MA,Hampden,42.1418,-72.6015,y11
-Concordia University Ann Arbor|MI,Washtenaw,42.2732,-83.6827,y11;MI,Washtenaw,42.2732,-83.6827,y11;MI,Washtenaw,42.2732,-83.6827,y11;MI,Washtenaw,42.2732,-83.6827,y11
-College for Creative Studies|MI,Wayne,42.3618,-83.0624,y11;MI,Wayne,42.3618,-83.0624,y11;MI,Wayne,42.3618,-83.0624,y11;MI,Wayne,42.3618,-83.0624,y11
-Cornerstone University|MI,Kent,42.9800,-85.5953,y11;MI,Kent,42.9800,-85.5953,y11;MI,Kent,42.9800,-85.5953,y11;MI,Kent,42.9800,-85.5953,y11
-Concordia College at Moorhead|MN,Clay,46.8625,-96.7675,y11;MN,Clay,46.8625,-96.7675,y11;MN,Clay,46.8625,-96.7675,y11;MN,Clay,46.8625,-96.7675,y11
-Concordia University-Saint Paul|MN,Dakota,44.9498,-93.1549,y13;MN,Dakota,44.9498,-93.1549,y13;MN,Dakota,44.9498,-93.1549,y13;MN,Dakota,44.9498,-93.1549,y13
-Concordia-St. Paul|MN,Dakota,44.9498,-93.1549,y13,Concordia University-Saint Paul;MN,Dakota,44.9498,-93.1549,y13,Concordia University-Saint Paul;MN,Dakota,44.9498,-93.1549,y13,Concordia University-Saint Paul;MN,Dakota,44.9498,-93.1549,y13,Concordia University-Saint Paul
-College of Saint Benedict|MN,Stearns,45.5618,-94.3199,y11;MN,Stearns,45.5618,-94.3199,y11;MN,Stearns,45.5618,-94.3199,y11;MN,Stearns,45.5618,-94.3199,y11
-College of Saint Scholastica|MN,St. Louis,46.8161,-92.1061,y11;MN,St. Louis,46.8161,-92.1061,y11;MN,St. Louis,46.8161,-92.1061,y11;MN,St. Louis,46.8161,-92.1061,y11
-Coahoma Community College|MS,Coahoma,34.2544,-90.5685,y11;MS,Coahoma,34.2544,-90.5685,y11;MS,Coahoma,34.2544,-90.5685,y11;MS,Coahoma,34.2544,-90.5685,y11
-Copiah-Lincoln Community College|MS,Copiah,31.6927,-90.4002,y11;MS,Copiah,31.6927,-90.4002,y11;MS,Copiah,31.6927,-90.4002,y11;MS,Copiah,31.6927,-90.4002,y11
-Cox College|MO,Greene,37.2251,-93.2902,y8;MO,Greene,37.2251,-93.2902,y8;MO,Greene,37.2251,-93.2902,y8;MO,Greene,37.2251,-93.2902,y8
-Conception Seminary College|MO,Nodaway,40.2404,-94.6828,y8;MO,Nodaway,40.2404,-94.6828,y8;MO,Nodaway,40.2404,-94.6828,y8;MO,Nodaway,40.2404,-94.6828,y8
-Concordia Seminary|MO,St. Louis (city),38.6372,-90.3113,y8;MO,St. Louis (city),38.6372,-90.3113,y8;MO,St. Louis (city),38.6372,-90.3113,y8;MO,St. Louis (city),38.6372,-90.3113,y8
-Cottey College|MO,Vernon,37.8361,-94.3713,y8;MO,Vernon,37.8361,-94.3713,y8;MO,Vernon,37.8361,-94.3713,y8;MO,Vernon,37.8361,-94.3713,y8
-Covenant Theological Seminary|MO,St. Louis,38.6431,-90.4513,y8;MO,St. Louis,38.6431,-90.4513,y8;MO,St. Louis,38.6431,-90.4513,y8;MO,St. Louis,38.6431,-90.4513,y8
-Covenant|MO,St. Louis,38.6431,-90.4513,y8,Covenant Theological Seminary;MO,St. Louis,38.6431,-90.4513,y8,Covenant Theological Seminary;MO,St. Louis,38.6431,-90.4513,y8,Covenant Theological Seminary;MO,St. Louis,38.6431,-90.4513,y8,Covenant Theological Seminary
-Covenant Seminary|MO,St. Louis,38.6431,-90.4513,y8,Covenant Theological Seminary;MO,St. Louis,38.6431,-90.4513,y8,Covenant Theological Seminary;MO,St. Louis,38.6431,-90.4513,y8,Covenant Theological Seminary;MO,St. Louis,38.6431,-90.4513,y8,Covenant Theological Seminary
-College of the Ozarks|MO,Taney,36.6160,-93.2382,y11;MO,Taney,36.6160,-93.2382,y11;MO,Taney,36.6160,-93.2382,y11;MO,Taney,36.6160,-93.2382,y11
-Concordia University-Nebraska|NE,Seward,40.9149,-97.0891,y11;NE,Seward,40.9149,-97.0891,y11;NE,Seward,40.9149,-97.0891,y11;NE,Seward,40.9149,-97.0891,y11
-Concordia Teachers College|NE,Seward,40.9149,-97.0891,y11,Concordia University-Nebraska;NE,Seward,40.9149,-97.0891,y11,Concordia University-Nebraska;NE,Seward,40.9149,-97.0891,y11,Concordia University-Nebraska;NE,Seward,40.9149,-97.0891,y11,Concordia University-Nebraska
-Concordia College|NE,Seward,40.9149,-97.0891,y11,Concordia University-Nebraska;NE,Seward,40.9149,-97.0891,y11,Concordia University-Nebraska;NE,Seward,40.9149,-97.0891,y11,Concordia University-Nebraska;NE,Seward,40.9149,-97.0891,y11,Concordia University-Nebraska
-Concordia University|NE,Seward,40.9149,-97.0891,y11,Concordia University-Nebraska;NE,Seward,40.9149,-97.0891,y11,Concordia University-Nebraska;NE,Seward,40.9149,-97.0891,y11,Concordia University-Nebraska;NE,Seward,40.9149,-97.0891,y11,Concordia University-Nebraska
-College of Saint Mary|NE,Douglas,41.2400,-96.0214,y8;NE,Douglas,41.2400,-96.0214,y8;NE,Douglas,41.2400,-96.0214,y8;NE,Douglas,41.2400,-96.0214,y8
-College of Southern Nevada|NV,Clark,36.1581,-115.2331,y15;NV,Clark,36.1581,-115.2331,y15;NV,Clark,36.1581,-115.2331,y15;NV,Clark,36.1581,-115.2331,y15
-Colby-Sawyer College|NH,Merrimack,43.4117,-71.9758,y8;NH,Merrimack,43.4117,-71.9758,y8;NH,Merrimack,43.4117,-71.9758,y8;NH,Merrimack,43.4117,-71.9758,y8
-Colby-Sawyer|NH,Merrimack,43.4117,-71.9758,y8,Colby-Sawyer College;NH,Merrimack,43.4117,-71.9758,y8,Colby-Sawyer College;NH,Merrimack,43.4117,-71.9758,y8,Colby-Sawyer College;NH,Merrimack,43.4117,-71.9758,y8,Colby-Sawyer College
-County College of Morris|NJ,Morris,40.8591,-74.5799,y13;NJ,Morris,40.8591,-74.5799,y13;NJ,Morris,40.8591,-74.5799,y13;NJ,Morris,40.8591,-74.5799,y13
-College of New Jersey|NJ,Mercer,40.2687,-74.7788,y13;NJ,Mercer,40.2687,-74.7788,y13;NJ,Mercer,40.2687,-74.7788,y13;NJ,Mercer,40.2687,-74.7788,y13
-Cochran School of Nursing|NY,Westchester,40.9691,-73.8857,y8;NY,Westchester,40.9691,-73.8857,y8;NY,Westchester,40.9691,-73.8857,y8;NY,Westchester,40.9691,-73.8857,y8
-Colgate Rochester Crozer Divinity School|NY,Monroe,43.1598,-77.5843,y8;NY,Monroe,43.1598,-77.5843,y8;NY,Monroe,43.1598,-77.5843,y8;NY,Monroe,43.1598,-77.5843,y8
-Colgate University|NY,Madison,42.8195,-75.5363,y11;NY,Madison,42.8195,-75.5363,y11;NY,Madison,42.8195,-75.5363,y11;NY,Madison,42.8195,-75.5363,y11
-Columbia University in the City of New York|NY,New York,40.8083,-73.9619,y15;NY,New York,40.8083,-73.9619,y15;NY,New York,40.8083,-73.9619,y15;NY,New York,40.8083,-73.9619,y15
-Columbia University|NY,New York,40.8083,-73.9619,y15,Columbia University in the City of New York;NY,New York,40.8083,-73.9619,y15,Columbia University in the City of New York;NY,New York,40.8083,-73.9619,y15,Columbia University in the City of New York;NY,New York,40.8083,-73.9619,y15,Columbia University in the City of New York
-Columbia-Greene Community College|NY,Columbia,42.2176,-73.8181,y11;NY,Columbia,42.2176,-73.8181,y11;NY,Columbia,42.2176,-73.8181,y11;NY,Columbia,42.2176,-73.8181,y11
-Cooper Union for the Advancement of Science and Art|NY,New York,40.7281,-73.9916,y8;NY,New York,40.7281,-73.9916,y8;NY,New York,40.7281,-73.9916,y8;NY,New York,40.7281,-73.9916,y8
-Cornell University|NY,Tompkins,42.4472,-76.4831,y15;NY,Tompkins,42.4472,-76.4831,y15;NY,Tompkins,42.4472,-76.4831,y15;NY,Tompkins,42.4472,-76.4831,y15
-Cornell Medical College|NY,New York,40.7647,-73.9548,y11,Weill Medical College of Cornell University;NY,New York,40.7647,-73.9548,y11,Weill Medical College of Cornell University;NY,New York,40.7647,-73.9548,y11,Weill Medical College of Cornell University;NY,New York,40.7647,-73.9548,y11,Weill Medical College of Cornell University
-Cornell Medical Campus|NY,New York,40.7647,-73.9548,y11,Weill Medical College of Cornell University;NY,New York,40.7647,-73.9548,y11,Weill Medical College of Cornell University;NY,New York,40.7647,-73.9548,y11,Weill Medical College of Cornell University;NY,New York,40.7647,-73.9548,y11,Weill Medical College of Cornell University
-College of Staten Island CUNY|NY,Richmond,40.6018,-74.1485,y14;NY,Richmond,40.6018,-74.1485,y14;NY,Richmond,40.6018,-74.1485,y14;NY,Richmond,40.6018,-74.1485,y14
-College of Staten Island|NY,Richmond,40.6018,-74.1485,y14,College of Staten Island CUNY;NY,Richmond,40.6018,-74.1485,y14,College of Staten Island CUNY;NY,Richmond,40.6018,-74.1485,y14,College of Staten Island CUNY;NY,Richmond,40.6018,-74.1485,y14,College of Staten Island CUNY
-College of Saint Rose|NY,Albany,42.6643,-73.7867,y11;NY,Albany,42.6643,-73.7867,y11;NY,Albany,42.6643,-73.7867,y11;NY,Albany,42.6643,-73.7867,y11
-College of the Albemarle|NC,Pasquotank,36.3249,-76.2198,y11;NC,Pasquotank,36.3249,-76.2198,y11;NC,Pasquotank,36.3249,-76.2198,y11;NC,Pasquotank,36.3249,-76.2198,y11
-COA|NC,Pasquotank,36.3249,-76.2198,y11,College of the Albemarle;NC,Pasquotank,36.3249,-76.2198,y11,College of the Albemarle;NC,Pasquotank,36.3249,-76.2198,y11,College of the Albemarle;NC,Pasquotank,36.3249,-76.2198,y11,College of the Albemarle
-Coastal Carolina Community College|NC,Onslow,34.7717,-77.3848,y11;NC,Onslow,34.7717,-77.3848,y11;NC,Onslow,34.7717,-77.3848,y11;NC,Onslow,34.7717,-77.3848,y11
-COTC|OH,Licking,40.0693,-82.4474,y11,Central Ohio Technical College;OH,Licking,40.0693,-82.4474,y11,Central Ohio Technical College;OH,Licking,40.0693,-82.4474,y11,Central Ohio Technical College;OH,Licking,40.0693,-82.4474,y11,Central Ohio Technical College
-Columbus College of Art & Design|OH,Franklin,39.9661,-82.9895,y8;OH,Franklin,39.9661,-82.9895,y8;OH,Franklin,39.9661,-82.9895,y8;OH,Franklin,39.9661,-82.9895,y8
-Columbus State Community College|OH,Franklin,39.9689,-82.9877,y15;OH,Franklin,39.9689,-82.9877,y15;OH,Franklin,39.9689,-82.9877,y15;OH,Franklin,39.9689,-82.9877,y15
-College of Wooster|OH,Wayne,40.8105,-81.9347,y11;OH,Wayne,40.8105,-81.9347,y11;OH,Wayne,40.8105,-81.9347,y11;OH,Wayne,40.8105,-81.9347,y11
-Connors State College|OK,Muskogee,35.4929,-95.3195,y11;OK,Muskogee,35.4929,-95.3195,y11;OK,Muskogee,35.4929,-95.3195,y11;OK,Muskogee,35.4929,-95.3195,y11
-COCC|OR,Deschutes,44.0714,-121.3486,y11,Central Oregon Community College;OR,Deschutes,44.0714,-121.3486,y11,Central Oregon Community College;OR,Deschutes,44.0714,-121.3486,y11,Central Oregon Community College;OR,Deschutes,44.0714,-121.3486,y11,Central Oregon Community College
-Corban University|OR,Marion,44.8824,-122.9611,y11;OR,Marion,44.8824,-122.9611,y11;OR,Marion,44.8824,-122.9611,y11;OR,Marion,44.8824,-122.9611,y11
-Community College of Allegheny County|PA,Allegheny,40.4509,-80.0185,y14;PA,Allegheny,40.4509,-80.0185,y14;PA,Allegheny,40.4509,-80.0185,y14;PA,Allegheny,40.4509,-80.0185,y14
-Community College of Beaver County|PA,Beaver,40.6556,-80.3059,y11;PA,Beaver,40.6556,-80.3059,y11;PA,Beaver,40.6556,-80.3059,y11;PA,Beaver,40.6556,-80.3059,y11
-Commonwealth Technical Institute|PA,Cambria,40.3017,-78.9470,y8;PA,Cambria,40.3017,-78.9470,y8;PA,Cambria,40.3017,-78.9470,y8;PA,Cambria,40.3017,-78.9470,y8
-Community College of Philadelphia|PA,Philadelphia,39.9625,-75.1656,y14;PA,Philadelphia,39.9625,-75.1656,y14;PA,Philadelphia,39.9625,-75.1656,y14;PA,Philadelphia,39.9625,-75.1656,y14
-Community College of Rhode Island|RI,Kent,41.7128,-71.4815,y14;RI,Kent,41.7128,-71.4815,y14;RI,Kent,41.7128,-71.4815,y14;RI,Kent,41.7128,-71.4815,y14
-College of Charleston|SC,Charleston,32.7842,-79.9398,y14;SC,Charleston,32.7842,-79.9398,y14;SC,Charleston,32.7842,-79.9398,y14;SC,Charleston,32.7842,-79.9398,y14
-Coker University|SC,Darlington,34.3770,-80.0704,y11;SC,Darlington,34.3770,-80.0704,y11;SC,Darlington,34.3770,-80.0704,y11;SC,Darlington,34.3770,-80.0704,y11
-Columbia International University|SC,Richland,34.0755,-81.0744,y11;SC,Richland,34.0755,-81.0744,y11;SC,Richland,34.0755,-81.0744,y11;SC,Richland,34.0755,-81.0744,y11
-Converse University|SC,Spartanburg,34.9555,-81.9179,y11;SC,Spartanburg,34.9555,-81.9179,y11;SC,Spartanburg,34.9555,-81.9179,y11;SC,Spartanburg,34.9555,-81.9179,y11
-Coastal Carolina University|SC,Horry,33.7950,-79.0118,y14;SC,Horry,33.7950,-79.0118,y14;SC,Horry,33.7950,-79.0118,y14;SC,Horry,33.7950,-79.0118,y14
-Columbia State Community College|TN,Maury,35.6168,-87.1019,y13;TN,Maury,35.6168,-87.1019,y13;TN,Maury,35.6168,-87.1019,y13;TN,Maury,35.6168,-87.1019,y13
-Columbia State|TN,Maury,35.6168,-87.1019,y13,Columbia State Community College;TN,Maury,35.6168,-87.1019,y13,Columbia State Community College;TN,Maury,35.6168,-87.1019,y13,Columbia State Community College;TN,Maury,35.6168,-87.1019,y13,Columbia State Community College
-Coastal Bend College|TX,Bee,28.4352,-97.7559,y11;TX,Bee,28.4352,-97.7559,y11;TX,Bee,28.4352,-97.7559,y11;TX,Bee,28.4352,-97.7559,y11
-Concordia University Texas|TX,Travis,30.4202,-97.8357,y11;TX,Travis,30.4202,-97.8357,y11;TX,Travis,30.4202,-97.8357,y11;TX,Travis,30.4202,-97.8357,y11
-College of the Mainland|TX,Galveston,29.3958,-94.9996,y13;TX,Galveston,29.3958,-94.9996,y13;TX,Galveston,29.3958,-94.9996,y13;TX,Galveston,29.3958,-94.9996,y13
-COM|TX,Galveston,29.3958,-94.9996,y13,College of the Mainland;TX,Galveston,29.3958,-94.9996,y13,College of the Mainland;TX,Galveston,29.3958,-94.9996,y13,College of the Mainland;TX,Galveston,29.3958,-94.9996,y13,College of the Mainland
-Community College of Vermont|VT,Washington,44.2808,-72.5738,y13;VT,Washington,44.2808,-72.5738,y13;VT,Washington,44.2808,-72.5738,y13;VT,Washington,44.2808,-72.5738,y13
-College of William and Mary|VA,Williamsburg (city),37.2695,-76.7082,y13,William & Mary;VA,Williamsburg (city),37.2695,-76.7082,y13,William & Mary;VA,Williamsburg (city),37.2695,-76.7082,y13,William & Mary;VA,Williamsburg (city),37.2695,-76.7082,y13,William & Mary
-Columbia Basin College|WA,Franklin,46.2522,-119.1210,y13;WA,Franklin,46.2522,-119.1210,y13;WA,Franklin,46.2522,-119.1210,y13;WA,Franklin,46.2522,-119.1210,y13
-Cornish College of the Arts|WA,King,47.6182,-122.3362,y8;WA,King,47.6182,-122.3362,y8;WA,King,47.6182,-122.3362,y8;WA,King,47.6182,-122.3362,y8
-Concord University|WV,Mercer,37.4237,-81.0067,y11;WV,Mercer,37.4237,-81.0067,y11;WV,Mercer,37.4237,-81.0067,y11;WV,Mercer,37.4237,-81.0067,y11
-Concordia University-Wisconsin|WI,Ozaukee,43.2534,-87.9155,y13;WI,Ozaukee,43.2534,-87.9155,y13;WI,Ozaukee,43.2534,-87.9155,y13;WI,Ozaukee,43.2534,-87.9155,y13
-Collin County Community College District|TX,Collin,33.1624,-96.6389,y15;TX,Collin,33.1624,-96.6389,y15;TX,Collin,33.1624,-96.6389,y15;TX,Collin,33.1624,-96.6389,y15
-Collin County Community College|TX,Collin,33.1624,-96.6389,y15,Collin County Community College District;TX,Collin,33.1624,-96.6389,y15,Collin County Community College District;TX,Collin,33.1624,-96.6389,y15,Collin County Community College District;TX,Collin,33.1624,-96.6389,y15,Collin County Community College District
-Colin County Community College District|TX,Collin,33.1624,-96.6389,y15,Collin County Community College District;TX,Collin,33.1624,-96.6389,y15,Collin County Community College District;TX,Collin,33.1624,-96.6389,y15,Collin County Community College District;TX,Collin,33.1624,-96.6389,y15,Collin County Community College District
-Colin County Community College|TX,Collin,33.1624,-96.6389,y15,Collin County Community College District;TX,Collin,33.1624,-96.6389,y15,Collin County Community College District;TX,Collin,33.1624,-96.6389,y15,Collin County Community College District;TX,Collin,33.1624,-96.6389,y15,Collin County Community College District
-Collin College|TX,Collin,33.1624,-96.6389,y15,Collin County Community College District;TX,Collin,33.1624,-96.6389,y15,Collin County Community College District;TX,Collin,33.1624,-96.6389,y15,Collin County Community College District;TX,Collin,33.1624,-96.6389,y15,Collin County Community College District
-Colin College|TX,Collin,33.1624,-96.6389,y15,Collin County Community College District;TX,Collin,33.1624,-96.6389,y15,Collin County Community College District;TX,Collin,33.1624,-96.6389,y15,Collin County Community College District;TX,Collin,33.1624,-96.6389,y15,Collin County Community College District
-Colin|TX,Collin,33.1624,-96.6389,y15,Collin County Community College District;TX,Collin,33.1624,-96.6389,y15,Collin County Community College District;TX,Collin,33.1624,-96.6389,y15,Collin County Community College District;TX,Collin,33.1624,-96.6389,y15,Collin County Community College District
-Commonwealth Institute of Funeral Service|TX,Harris,29.9895,-95.4302,y8;TX,Harris,29.9895,-95.4302,y8;TX,Harris,29.9895,-95.4302,y8;TX,Harris,29.9895,-95.4302,y8
-College of Biblical Studies-Houston|TX,Harris,29.7167,-95.5066,y8;TX,Harris,29.7167,-95.5066,y8;TX,Harris,29.7167,-95.5066,y8;TX,Harris,29.7167,-95.5066,y8
-Copper Mountain Community College|CA,San Bernardino,34.1405,-116.2139,y11;CA,San Bernardino,34.1405,-116.2139,y11;CA,San Bernardino,34.1405,-116.2139,y11;CA,San Bernardino,34.1405,-116.2139,y11
-Coconino Community College|AZ,Coconino,35.1713,-111.6456,y11;AZ,Coconino,35.1713,-111.6456,y11;AZ,Coconino,35.1713,-111.6456,y11;AZ,Coconino,35.1713,-111.6456,y11
-College of Menominee Nation|WI,Menominee,44.8590,-88.6256,y8;WI,Menominee,44.8590,-88.6256,y8;WI,Menominee,44.8590,-88.6256,y8;WI,Menominee,44.8590,-88.6256,y8
-Columbia Gorge Community College|OR,Wasco,45.5907,-121.1902,y8;OR,Wasco,45.5907,-121.1902,y8;OR,Wasco,45.5907,-121.1902,y8;OR,Wasco,45.5907,-121.1902,y8
-Community College of Baltimore County|MD,Baltimore,39.3526,-76.4821,y14;MD,Baltimore,39.3526,-76.4821,y14;MD,Baltimore,39.3526,-76.4821,y14;MD,Baltimore,39.3526,-76.4821,y14
-Community College of Baltimore County - Essex|MD,Baltimore,39.3526,-76.4821,y14,Community College of Baltimore County;MD,Baltimore,39.3526,-76.4821,y14,Community College of Baltimore County;MD,Baltimore,39.3526,-76.4821,y14,Community College of Baltimore County;MD,Baltimore,39.3526,-76.4821,y14,Community College of Baltimore County
-Community College of Baltimore County - Catonsville|MD,Baltimore,39.3526,-76.4821,y14,Community College of Baltimore County;MD,Baltimore,39.3526,-76.4821,y14,Community College of Baltimore County;MD,Baltimore,39.3526,-76.4821,y14,Community College of Baltimore County;MD,Baltimore,39.3526,-76.4821,y14,Community College of Baltimore County
-Community College of Baltimore County - Dundalk|MD,Baltimore,39.3526,-76.4821,y14,Community College of Baltimore County;MD,Baltimore,39.3526,-76.4821,y14,Community College of Baltimore County;MD,Baltimore,39.3526,-76.4821,y14,Community College of Baltimore County;MD,Baltimore,39.3526,-76.4821,y14,Community College of Baltimore County
-Community Based Education and Development|CA,Los Angeles,34.0623,-118.3062,y11,CBD College;CA,Los Angeles,34.0623,-118.3062,y11,CBD College;CA,Los Angeles,34.0623,-118.3062,y11,CBD College;CA,Los Angeles,34.0623,-118.3062,y11,CBD College
-Community Care College|OK,Tulsa,36.1016,-95.9052,y8;OK,Tulsa,36.1016,-95.9052,y8;OK,Tulsa,36.1016,-95.9052,y8;OK,Tulsa,36.1016,-95.9052,y8
-Community Christian College|AZ,,34.0687,-117.2171,y8;AZ,,34.0687,-117.2171,y8;AZ,,34.0687,-117.2171,y8;AZ,,34.0687,-117.2171,y8
-College of Western Idaho|ID,Ada,43.6141,-116.5073,y14;ID,Ada,43.6141,-116.5073,y14;ID,Ada,43.6141,-116.5073,y14;ID,Ada,43.6141,-116.5073,y14
-Colleges of Law at Santa Barbara|CA,Santa Barbara,34.4245,-119.7052,y8;CA,Santa Barbara,34.4245,-119.7052,y8;CA,Santa Barbara,34.4245,-119.7052,y8;CA,Santa Barbara,34.4245,-119.7052,y8
-Colorado State University Global|CO,Denver,39.7454,-104.9893,y14;CO,Denver,39.7454,-104.9893,y14;CO,Denver,39.7454,-104.9893,y14;CO,Denver,39.7454,-104.9893,y14
-College of the Muscogee Nation|OK,Okmulgee,35.6353,-95.9364,y8;OK,Okmulgee,35.6353,-95.9364,y8;OK,Okmulgee,35.6353,-95.9364,y8;OK,Okmulgee,35.6353,-95.9364,y8
-Coastal Pines Technical College|GA,Ware,31.2128,-82.3821,y11;GA,Ware,31.2128,-82.3821,y11;GA,Ware,31.2128,-82.3821,y11;GA,Ware,31.2128,-82.3821,y11
-Congregation Talmidei Mesivta Tiferes Shmiel Aleksander|NY,Kings,40.6242,-73.9948,y8;NY,Kings,40.6242,-73.9948,y8;NY,Kings,40.6242,-73.9948,y8;NY,Kings,40.6242,-73.9948,y8
-College Unbound|RI,Providence,41.8064,-71.4128,y8;RI,Providence,41.8064,-71.4128,y8;RI,Providence,41.8064,-71.4128,y8;RI,Providence,41.8064,-71.4128,y8
-College of Athens|GA,Oconee,33.8497,-83.4211,y8;GA,Oconee,33.8497,-83.4211,y8;GA,Oconee,33.8497,-83.4211,y8;GA,Oconee,33.8497,-83.4211,y8
-Commonwealth University of Pennsylvania|PA,Columbia,41.0078,-76.4478,y14;PA,Columbia,41.0078,-76.4478,y14;PA,Columbia,41.0078,-76.4478,y14;PA,Columbia,41.0078,-76.4478,y14
-Cooleemee Mill Town|NC,Davie,35.8105,-80.5572,z9;NC,Davie,35.8105,-80.5572,z9;NC,Davie,35.8105,-80.5572,z9;NC,Davie,35.8105,-80.5572,z9
-Conoho Creek|NC,Martin,35.9107,-77.2429,z9;NC,Martin,35.9107,-77.2429,z9;NC,Martin,35.9107,-77.2429,z9;NC,Martin,35.9107,-77.2429,z9
-Commercial Row-Brickelltown|CA,Nevada,39.3275,-120.1743,z9;CA,Nevada,39.3275,-120.1743,z9;CA,Nevada,39.3275,-120.1743,z9
-Cowell Lime Works|CA,Santa Cruz,36.9803,-122.0537,z9;CA,Santa Cruz,36.9803,-122.0537,z9;CA,Santa Cruz,36.9803,-122.0537,z9
-Community of Royal|FL,Sumter,28.8966,-82.0947,z9;FL,Sumter,28.8966,-82.0947,z9;FL,Sumter,28.8966,-82.0947,z9
-Coeymans Landing|NY,Albany,42.4724,-73.7947,z9;NY,Albany,42.4724,-73.7947,z9;NY,Albany,42.4724,-73.7947,z9
-Cold Spring Harbor Laboratory|NY,Nassau,40.8621,-73.4670,z9;NY,Nassau,40.8621,-73.4670,z9;NY,Nassau,40.8621,-73.4670,z9
-Constableville Village|NY,Lewis,43.5657,-75.4300,z9;NY,Lewis,43.5657,-75.4300,z9;NY,Lewis,43.5657,-75.4300,z9
-Copake Iron Works|NY,Columbia,42.1205,-73.5163,z9;NY,Columbia,42.1205,-73.5163,z9;NY,Columbia,42.1205,-73.5163,z9
-Corliss Park|NY,Rensselaer,42.7885,-73.6644,z9;NY,Rensselaer,42.7885,-73.6644,z9;NY,Rensselaer,42.7885,-73.6644,z9
-Cornelia-Putnam|NY,Queens,40.6990,-73.9071,z9;NY,Queens,40.6990,-73.9071,z9;NY,Queens,40.6990,-73.9071,z9
-Collins Ferry|VA,Campbell,37.0438,-79.0384,z9;VA,Campbell,37.0438,-79.0384,z9;VA,Campbell,37.0438,-79.0384,z9
-Commerce Street Industrial|VA,Petersburg (city),37.2256,-77.4206,z9;VA,Petersburg (city),37.2256,-77.4206,z9;VA,Petersburg (city),37.2256,-77.4206,z9
-Commonwealth Club|VA,Richmond (city),37.5464,-77.4476,z9;VA,Richmond (city),37.5464,-77.4476,z9;VA,Richmond (city),37.5464,-77.4476,z9
-Court House Hill-Downtown|VA,Lynchburg (city),37.4139,-79.1476,z9;VA,Lynchburg (city),37.4139,-79.1476,z9;VA,Lynchburg (city),37.4139,-79.1476,z9
+Coastal Alabama Community College|AL,Baldwin,30.8513,-87.7782,y13
+Cochise County Community College District|AZ,Cochise,31.5646,-110.2469,y11
+Cochise College|AZ,Cochise,31.5646,-110.2469,y11,Cochise County Community College District
+Cossatot Community College of the University of Arkansas|AR,Sevier,34.0434,-94.3673,y11
+College of Alameda|CA,Alameda,37.7810,-122.2793,y13
+College of the Canyons|CA,Los Angeles,34.4040,-118.5687,y14
+Concordia University-Irvine|CA,Orange,33.6537,-117.8123,y11
+Coastline Community College|CA,Orange,33.7161,-117.9290,y13
+Columbia College|CA,Tuolumne,38.0304,-120.3884,y11;MO,Boone,38.9574,-92.3264,y13;SC,Richland,34.0456,-81.0300,y11
+Compton College|CA,Los Angeles,33.8782,-118.2095,y13
+Contra Costa College|CA,Contra Costa,37.9694,-122.3374,y13
+Cosumnes River College|CA,Sacramento,38.4530,-121.4231,y14
+Cosumnes River|CA,Sacramento,38.4530,-121.4231,y14,Cosumnes River College
+College of the Desert|CA,Riverside,33.7321,-116.3883,y14
+College of St. Albert the Great|CA,Alameda,37.8811,-122.2646,y8,Dominican School of Philosophy & Theology
+College of Marin|CA,Marin,37.9519,-122.5488,y11
+College of Arts and Sciences|CA,Orange,33.8762,-117.8857,y11,Hope International University
+College of Business and Management|CA,Orange,33.8762,-117.8857,y11,Hope International University
+College of Education|CA,Orange,33.8762,-117.8857,y11,Hope International University
+College of Psychology and Counseling|CA,Orange,33.8762,-117.8857,y11,Hope International University
+College of the Redwoods|CA,Humboldt,40.6984,-124.1953,y11
+College of San Mateo|CA,San Mateo,37.5357,-122.3348,y13
+College of the Sequoias|CA,Tulare,36.3239,-119.3152,y14
+College of the Siskiyous|CA,Siskiyou,41.4130,-122.3891,y11
+Colleges of Law at Ventura|CA,Ventura,34.2575,-119.2330,y8
+Coalinga College|CA,Fresno,36.1479,-120.3567,y11
+Colorado University|CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder
+Colorado Christian University|CO,Jefferson,39.7139,-105.0946,y13
+Colorado College|CO,El Paso,38.8489,-104.8227,y11
+Colorado Mountain College|CO,Garfield,39.5464,-107.3244,y13
+Colorado Northwestern Community College|CO,Rio Blanco,40.0811,-108.7900,y11
+Colorado School of Mines|CO,Jefferson,39.7514,-105.2234,y13
+Colorado State University at Fort Collins|CO,Larimer,40.5748,-105.0807,y15
+Colorado State University-Fort Collins|CO,Larimer,40.5748,-105.0807,y15,Colorado State University at Fort Collins
+Community College of Aurora|CO,Arapahoe,39.7179,-104.8027,y13
+Community College of Denver|CO,Denver,39.7414,-105.0010,y13
+Colorado Seminary|CO,Denver,39.6780,-104.9633,y14,University of Denver
+Colorado Mesa University|CO,Mesa,39.0806,-108.5533,y13
+Colorado Mesa|CO,Mesa,39.0806,-108.5533,y13,Colorado Mesa University
+College of Computer & Information Science|CO,Adams,39.7882,-105.0308,y11,Regis University
+College of Business & Economics|CO,Adams,39.7882,-105.0308,y11,Regis University
+College of Contemporary Liberal Studies|CO,Adams,39.7882,-105.0308,y11,Regis University
+College of Computer & Information Sciences|CO,Adams,39.7882,-105.0308,y11,Regis University
+Colorado State University Pueblo|CO,Pueblo,38.3086,-104.5790,y13
+Connecticut College|CT,Southeastern Connecticut,41.3798,-72.1073,y11
+Connecticut State Community College|CT,Capitol,41.7684,-72.6727,y15
+College of the Immaculate Conception|DC,District of Columbia,38.9317,-76.9987,y8,Pontifical Faculty of the Immaculate Conception at the Dominican House of Studies
+College of Central Florida|FL,Marion,29.1661,-82.1757,y13
+College of the Florida Keys|FL,Monroe,24.5827,-81.7445,y11
+College of Coastal Georgia|GA,Glynn,31.1820,-81.4862,y11
+Columbia Theological Seminary|GA,DeKalb,33.7643,-84.2817,y8
+Columbus Technical College|GA,Muscogee,32.5081,-84.9786,y11
+Columbus State University|GA,Muscogee,32.5010,-84.9411,y13
+Columbus State|GA,Muscogee,32.5010,-84.9411,y13,Columbus State University;OH,Franklin,39.9689,-82.9877,y15,Columbus State Community College
+Covenant College|GA,Walker,34.9652,-85.3751,y11
+College of Eastern Idaho|ID,Bonneville,43.4860,-111.9855,y11
+College of Idaho|ID,Canyon,43.6523,-116.6780,y11
+C of I|ID,Canyon,43.6523,-116.6780,y11,College of Idaho
+College of Southern Idaho|ID,Twin Falls,42.5798,-114.4739,y14
+Columbia College Chicago|IL,Cook,41.8743,-87.6247,y13
+Concordia University-Chicago|IL,Cook,41.8987,-87.8095,y11
+College of DuPage|IL,DuPage,41.8416,-88.0716,y15
+COD|IL,DuPage,41.8416,-88.0716,y15,College of DuPage
+College of Lake County|IL,Lake,42.3542,-88.0123,y14
+Concordia Theological Seminary|IN,Allen,41.1393,-85.1099,y8
+Coe College|IA,Linn,41.9883,-91.6582,y11
+Cornell College|IA,Linn,41.9246,-91.4237,y11
+Coffeyville Community College|KS,Montgomery,37.0338,-95.6214,y11
+Colby Community College|KS,Thomas,39.3776,-101.0527,y11
+Cowley County Community College|KS,Cowley,37.0617,-97.0431,y11
+Cowley College|KS,Cowley,37.0617,-97.0431,y11,Cowley County Community College
+College of the Atlantic|ME,Hancock,44.3953,-68.2215,y8
+Colby College|ME,Kennebec,44.5642,-69.6634,y11
+College of Southern Maryland|MD,Charles,38.5590,-77.0092,y13
+Coppin State University|MD,Baltimore (city),39.3113,-76.6587,y11
+Coppin|MD,Baltimore (city),39.3113,-76.6587,y11,Coppin State University
+Columbia Community College|MD,Howard,39.2136,-76.8780,y13,Howard Community College
+Conway School of Landscape Design|MA,Hampshire,42.3139,-72.6488,y8
+Conway School|MA,Hampshire,42.3139,-72.6488,y8,Conway School of Landscape Design
+College of the Holy Cross|MA,Worcester,42.2375,-71.8082,y11
+College of Our Lady of the Elms|MA,Hampden,42.1418,-72.6015,y11
+Concordia University Ann Arbor|MI,Washtenaw,42.2732,-83.6827,y11
+College for Creative Studies|MI,Wayne,42.3618,-83.0624,y11
+Cornerstone University|MI,Kent,42.9800,-85.5953,y11
+Concordia College at Moorhead|MN,Clay,46.8625,-96.7675,y11
+Concordia University-Saint Paul|MN,Dakota,44.9498,-93.1549,y13
+Concordia-St. Paul|MN,Dakota,44.9498,-93.1549,y13,Concordia University-Saint Paul
+College of Saint Benedict|MN,Stearns,45.5618,-94.3199,y11
+College of Saint Scholastica|MN,St. Louis,46.8161,-92.1061,y11
+Coahoma Community College|MS,Coahoma,34.2544,-90.5685,y11
+Copiah-Lincoln Community College|MS,Copiah,31.6927,-90.4002,y11
+Cox College|MO,Greene,37.2251,-93.2902,y8
+Conception Seminary College|MO,Nodaway,40.2404,-94.6828,y8
+Concordia Seminary|MO,St. Louis (city),38.6372,-90.3113,y8
+Cottey College|MO,Vernon,37.8361,-94.3713,y8
+Covenant Theological Seminary|MO,St. Louis,38.6431,-90.4513,y8
+Covenant|MO,St. Louis,38.6431,-90.4513,y8,Covenant Theological Seminary
+Covenant Seminary|MO,St. Louis,38.6431,-90.4513,y8,Covenant Theological Seminary
+College of the Ozarks|MO,Taney,36.6160,-93.2382,y11
+Concordia University-Nebraska|NE,Seward,40.9149,-97.0891,y11
+Concordia Teachers College|NE,Seward,40.9149,-97.0891,y11,Concordia University-Nebraska
+Concordia College|NE,Seward,40.9149,-97.0891,y11,Concordia University-Nebraska
+Concordia University|NE,Seward,40.9149,-97.0891,y11,Concordia University-Nebraska
+College of Saint Mary|NE,Douglas,41.2400,-96.0214,y8
+College of Southern Nevada|NV,Clark,36.1581,-115.2331,y15
+Colby-Sawyer College|NH,Merrimack,43.4117,-71.9758,y8
+Colby-Sawyer|NH,Merrimack,43.4117,-71.9758,y8,Colby-Sawyer College
+County College of Morris|NJ,Morris,40.8591,-74.5799,y13
+College of New Jersey|NJ,Mercer,40.2687,-74.7788,y13
+Cochran School of Nursing|NY,Westchester,40.9691,-73.8857,y8
+Colgate Rochester Crozer Divinity School|NY,Monroe,43.1598,-77.5843,y8
+Colgate University|NY,Madison,42.8195,-75.5363,y11
+Columbia University in the City of New York|NY,New York,40.8083,-73.9619,y15
+Columbia University|NY,New York,40.8083,-73.9619,y15,Columbia University in the City of New York
+Columbia-Greene Community College|NY,Columbia,42.2176,-73.8181,y11
+Cooper Union for the Advancement of Science and Art|NY,New York,40.7281,-73.9916,y8
+Cornell University|NY,Tompkins,42.4472,-76.4831,y15
+Cornell Medical College|NY,New York,40.7647,-73.9548,y11,Weill Medical College of Cornell University
+Cornell Medical Campus|NY,New York,40.7647,-73.9548,y11,Weill Medical College of Cornell University
+College of Staten Island CUNY|NY,Richmond,40.6018,-74.1485,y14
+College of Staten Island|NY,Richmond,40.6018,-74.1485,y14,College of Staten Island CUNY
+College of Saint Rose|NY,Albany,42.6643,-73.7867,y11
+College of the Albemarle|NC,Pasquotank,36.3249,-76.2198,y11
+COA|NC,Pasquotank,36.3249,-76.2198,y11,College of the Albemarle
+Coastal Carolina Community College|NC,Onslow,34.7717,-77.3848,y11
+COTC|OH,Licking,40.0693,-82.4474,y11,Central Ohio Technical College
+Columbus College of Art & Design|OH,Franklin,39.9661,-82.9895,y8
+Columbus State Community College|OH,Franklin,39.9689,-82.9877,y15
+College of Wooster|OH,Wayne,40.8105,-81.9347,y11
+Connors State College|OK,Muskogee,35.4929,-95.3195,y11
+COCC|OR,Deschutes,44.0714,-121.3486,y11,Central Oregon Community College
+Corban University|OR,Marion,44.8824,-122.9611,y11
+Community College of Allegheny County|PA,Allegheny,40.4509,-80.0185,y14
+Community College of Beaver County|PA,Beaver,40.6556,-80.3059,y11
+Commonwealth Technical Institute|PA,Cambria,40.3017,-78.9470,y8
+Community College of Philadelphia|PA,Philadelphia,39.9625,-75.1656,y14
+Community College of Rhode Island|RI,Kent,41.7128,-71.4815,y14
+College of Charleston|SC,Charleston,32.7842,-79.9398,y14
+Coker University|SC,Darlington,34.3770,-80.0704,y11
+Columbia International University|SC,Richland,34.0755,-81.0744,y11
+Converse University|SC,Spartanburg,34.9555,-81.9179,y11
+Coastal Carolina University|SC,Horry,33.7950,-79.0118,y14
+Columbia State Community College|TN,Maury,35.6168,-87.1019,y13
+Columbia State|TN,Maury,35.6168,-87.1019,y13,Columbia State Community College
+Coastal Bend College|TX,Bee,28.4352,-97.7559,y11
+Concordia University Texas|TX,Travis,30.4202,-97.8357,y11
+College of the Mainland|TX,Galveston,29.3958,-94.9996,y13
+COM|TX,Galveston,29.3958,-94.9996,y13,College of the Mainland
+Community College of Vermont|VT,Washington,44.2808,-72.5738,y13
+College of William and Mary|VA,Williamsburg (city),37.2695,-76.7082,y13,William & Mary
+Columbia Basin College|WA,Franklin,46.2522,-119.1210,y13
+Cornish College of the Arts|WA,King,47.6182,-122.3362,y8
+Concord University|WV,Mercer,37.4237,-81.0067,y11
+Concordia University-Wisconsin|WI,Ozaukee,43.2534,-87.9155,y13
+Collin County Community College District|TX,Collin,33.1624,-96.6389,y15
+Collin County Community College|TX,Collin,33.1624,-96.6389,y15,Collin County Community College District
+Colin County Community College District|TX,Collin,33.1624,-96.6389,y15,Collin County Community College District
+Colin County Community College|TX,Collin,33.1624,-96.6389,y15,Collin County Community College District
+Collin College|TX,Collin,33.1624,-96.6389,y15,Collin County Community College District
+Colin College|TX,Collin,33.1624,-96.6389,y15,Collin County Community College District
+Colin|TX,Collin,33.1624,-96.6389,y15,Collin County Community College District
+Commonwealth Institute of Funeral Service|TX,Harris,29.9895,-95.4302,y8
+College of Biblical Studies-Houston|TX,Harris,29.7167,-95.5066,y8
+Copper Mountain Community College|CA,San Bernardino,34.1405,-116.2139,y11
+Coconino Community College|AZ,Coconino,35.1713,-111.6456,y11
+College of Menominee Nation|WI,Menominee,44.8590,-88.6256,y8
+Columbia Gorge Community College|OR,Wasco,45.5907,-121.1902,y8
+Community College of Baltimore County|MD,Baltimore,39.3526,-76.4821,y14
+Community College of Baltimore County - Essex|MD,Baltimore,39.3526,-76.4821,y14,Community College of Baltimore County
+Community College of Baltimore County - Catonsville|MD,Baltimore,39.3526,-76.4821,y14,Community College of Baltimore County
+Community College of Baltimore County - Dundalk|MD,Baltimore,39.3526,-76.4821,y14,Community College of Baltimore County
+Community Based Education and Development|CA,Los Angeles,34.0623,-118.3062,y11,CBD College
+Community Care College|OK,Tulsa,36.1016,-95.9052,y8
+Community Christian College|AZ,,34.0687,-117.2171,y8
+College of Western Idaho|ID,Ada,43.6141,-116.5073,y14
+Colleges of Law at Santa Barbara|CA,Santa Barbara,34.4245,-119.7052,y8
+Colorado State University Global|CO,Denver,39.7454,-104.9893,y14
+College of the Muscogee Nation|OK,Okmulgee,35.6353,-95.9364,y8
+Coastal Pines Technical College|GA,Ware,31.2128,-82.3821,y11
+Congregation Talmidei Mesivta Tiferes Shmiel Aleksander|NY,Kings,40.6242,-73.9948,y8
+College Unbound|RI,Providence,41.8064,-71.4128,y8
+College of Athens|GA,Oconee,33.8497,-83.4211,y8
+Commonwealth University of Pennsylvania|PA,Columbia,41.0078,-76.4478,y14
+Cooleemee Mill Town|NC,Davie,35.8105,-80.5572,z9
+Conoho Creek|NC,Martin,35.9107,-77.2429,z9
+Commercial Row-Brickelltown|CA,Nevada,39.3275,-120.1743,z9
+Cowell Lime Works|CA,Santa Cruz,36.9803,-122.0537,z9
+Community of Royal|FL,Sumter,28.8966,-82.0947,z9
+Coeymans Landing|NY,Albany,42.4724,-73.7947,z9
+Cold Spring Harbor Laboratory|NY,Nassau,40.8621,-73.4670,z9
+Constableville Village|NY,Lewis,43.5657,-75.4300,z9
+Copake Iron Works|NY,Columbia,42.1205,-73.5163,z9
+Corliss Park|NY,Rensselaer,42.7885,-73.6644,z9
+Cornelia-Putnam|NY,Queens,40.6990,-73.9071,z9
+Collins Ferry|VA,Campbell,37.0438,-79.0384,z9
+Commerce Street Industrial|VA,Petersburg (city),37.2256,-77.4206,z9
+Commonwealth Club|VA,Richmond (city),37.5464,-77.4476,z9
+Court House Hill-Downtown|VA,Lynchburg (city),37.4139,-79.1476,z9

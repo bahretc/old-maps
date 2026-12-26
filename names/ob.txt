@@ -41,7 +41,7 @@ Obretch Estates|MD,Carroll,39.3759,-76.9866,0
 Observatory Heights|MD,Montgomery,39.1384,-77.2000,0
 Obsidian|ID,Custer,44.0788,-114.8473,0
 Obtuse Hill|CT,Western Connecticut,41.4665,-73.3615,0
-OBU|AR,Clark,34.1261,-93.0525,y11,Ouachita Baptist University;AR,Clark,34.1261,-93.0525,y11,Ouachita Baptist University;AR,Clark,34.1261,-93.0525,y11,Ouachita Baptist University;AR,Clark,34.1261,-93.0525,y11,Ouachita Baptist University
-Oberlin College|OH,Lorain,41.2920,-82.2168,y11;OH,Lorain,41.2920,-82.2168,y11;OH,Lorain,41.2920,-82.2168,y11;OH,Lorain,41.2920,-82.2168,y11
-Oblate School of Theology|TX,Bexar,29.5054,-98.5031,y8;TX,Bexar,29.5054,-98.5031,y8;TX,Bexar,29.5054,-98.5031,y8;TX,Bexar,29.5054,-98.5031,y8
-Oblate|TX,Bexar,29.5054,-98.5031,y8,Oblate School of Theology;TX,Bexar,29.5054,-98.5031,y8,Oblate School of Theology;TX,Bexar,29.5054,-98.5031,y8,Oblate School of Theology;TX,Bexar,29.5054,-98.5031,y8,Oblate School of Theology
+OBU|AR,Clark,34.1261,-93.0525,y11,Ouachita Baptist University
+Oberlin College|OH,Lorain,41.2920,-82.2168,y11
+Oblate School of Theology|TX,Bexar,29.5054,-98.5031,y8
+Oblate|TX,Bexar,29.5054,-98.5031,y8,Oblate School of Theology

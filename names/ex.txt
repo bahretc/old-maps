@@ -48,5 +48,5 @@ Exton|PA,Chester,40.0290,-75.6208,11
 Extonville|NJ,Mercer,40.1434,-74.5988,0
 Extra|WV,Putnam,38.6173,-81.8515,0
 Exum|AL,Jefferson,33.5029,-86.9333,0;NC,Brunswick,34.1102,-78.4642,0;TX,Hartley,36.0270,-102.1944,0
-Excelsior University|NY,Albany,42.7055,-73.8630,y14;NY,Albany,42.7055,-73.8630,y14;NY,Albany,42.7055,-73.8630,y14;NY,Albany,42.7055,-73.8630,y14
-Expanded Carnegie Hill|NY,New York,40.7848,-73.9557,z9;NY,New York,40.7848,-73.9557,z9;NY,New York,40.7848,-73.9557,z9;NY,New York,40.7848,-73.9557,z9
+Excelsior University|NY,Albany,42.7055,-73.8630,y14
+Expanded Carnegie Hill|NY,New York,40.7848,-73.9557,z9

@@ -43,7 +43,7 @@ Fort Canby|WA,Pacific,46.2834,-124.0540,0
 Fort Caroline|FL,Duval,30.3869,-81.5004,0
 Fort Carson|CO,El Paso,38.7375,-104.7889,14
 Fort Casey|WA,Island,48.1643,-122.6788,0
-Fort Caswell|NC,Brunswick,33.8924,-78.0205,0;NC,Brunswick,33.8912,-78.0184,z9;NC,Brunswick,33.8912,-78.0184,z9;NC,Brunswick,33.8912,-78.0184,z9;NC,Brunswick,33.8912,-78.0184,z9
+Fort Caswell|NC,Brunswick,33.8924,-78.0205,0;NC,Brunswick,33.8912,-78.0184,z9
 Fort Cavazos|TX,Coryell,31.1369,-97.7849,14
 Fort Centre|FL,Glades,26.9548,-81.1617,0
 Fort Chadbourne|TX,Coke,32.0007,-100.2895,0
@@ -113,7 +113,7 @@ Fort Gorges|ME,Cumberland,43.6629,-70.2212,0
 Fort Grand|WV,Monongalia,39.5754,-80.0853,0
 Fort Green|FL,Hardee,27.6125,-81.9434,11
 Fort Green Springs|FL,Hardee,27.5917,-81.9393,13
-Fort Greene|NY,Kings,40.6937,-73.9671,0;NY,Kings,40.6895,-73.9729,z9;NY,Kings,40.6896,-73.9717,z9;NY,Kings,40.6896,-73.9717,z9;NY,Kings,40.6896,-73.9717,z9
+Fort Greene|NY,Kings,40.6937,-73.9671,0;NY,Kings,40.6895,-73.9729,z9;NY,Kings,40.6896,-73.9717,z9
 Fort Gregg-Adams|VA,Prince George,37.2356,-77.3325,12
 Fort Griffin|TX,Shackelford,32.9321,-99.2301,0
 Fort Hall|ID,Bingham,43.0332,-112.4383,14
@@ -135,7 +135,7 @@ Fort Howard|MD,Baltimore,39.2073,-76.4450,0
 Fort Hunt|VA,Fairfax,38.7329,-77.0580,12
 Fort Hunter|NY,Albany,42.7431,-73.9426,0;NY,Montgomery,42.9423,-74.2851,0;PA,Dauphin,40.3462,-76.9122,0
 Fort Hunter Liggett|CA,Monterey,35.9923,-121.2349,11
-Fort Independence|MA,Suffolk,42.3382,-71.0117,0;NY,Bronx,40.8815,-73.8966,z9;NY,Bronx,40.8815,-73.8966,z9;NY,Bronx,40.8815,-73.8966,z9
+Fort Independence|MA,Suffolk,42.3382,-71.0117,0;NY,Bronx,40.8815,-73.8966,z9
 Fort Indiantown Gap|PA,Lebanon,40.4398,-76.5983,14
 Fort Inge|TX,Uvalde,29.1777,-99.7645,0
 Fort Irwin|CA,San Bernardino,35.2628,-116.6848,12
@@ -190,7 +190,7 @@ Fort Mackinac|MI,Mackinac,45.8531,-84.6178,0
 Fort Madison|IA,Lee,40.6298,-91.3152,13
 Fort Magruder Heights|VA,James City,37.2647,-76.6767,0
 Fort Martin|WV,Monongalia,39.7126,-79.9498,0
-Fort Mason|FL,Lake,28.8769,-81.7009,0;CA,San Francisco,37.8068,-122.4269,z9;CA,San Francisco,37.8068,-122.4269,z9;CA,San Francisco,37.8068,-122.4269,z9
+Fort Mason|FL,Lake,28.8769,-81.7009,0;CA,San Francisco,37.8068,-122.4269,z9
 Fort Matanzas|FL,St. Johns,29.7150,-81.2387,0
 Fort McAllister|GA,Bryan,31.8908,-81.1959,0
 Fort McCoy|FL,Marion,29.3650,-81.9670,0
@@ -202,7 +202,7 @@ Fort McIntosh|TX,Webb,27.5078,-99.5217,0
 Fort McKavett|TX,Menard,30.8271,-100.1067,0
 Fort McKinley|OH,Montgomery,39.7976,-84.2536,10
 Fort McPherson|GA,Fulton,33.7073,-84.4335,0
-Fort Meade|FL,Polk,27.7523,-81.8017,12;MD,Anne Arundel,39.1057,-76.7433,12;FL,Polk,27.7516,-81.8016,z9;FL,Polk,27.7516,-81.8016,z9;FL,Polk,27.7516,-81.8016,z9
+Fort Meade|FL,Polk,27.7523,-81.8017,12;MD,Anne Arundel,39.1057,-76.7433,12;FL,Polk,27.7516,-81.8016,z9
 Fort Meigs Place|OH,Wood,41.5384,-83.6513,0
 Fort Mill|SC,York,35.0074,-80.9451,15
 Fort Miller|CA,Madera,37.0152,-119.6593,x;NY,Washington,43.1609,-73.5779,0
@@ -247,7 +247,7 @@ Fort Pierce South|FL,St. Lucie,27.4097,-80.3543,11
 Fort Pierre|SD,Stanley,44.3536,-100.3737,11
 Fort Pillow|TN,Lauderdale,35.6634,-89.7390,0
 Fort Piute|CA,San Bernardino,35.1150,-114.9853,x
-Fort Plain|NY,Montgomery,42.9315,-74.6226,11;NY,Montgomery,42.9308,-74.6228,z9;NY,Montgomery,42.9308,-74.6228,z9;NY,Montgomery,42.9308,-74.6228,z9
+Fort Plain|NY,Montgomery,42.9315,-74.6226,11;NY,Montgomery,42.9308,-74.6228,z9
 Fort Plains|NJ,Monmouth,40.1834,-74.2543,0
 Fort Polk|LA,Vernon,31.0466,-93.2054,0
 Fort Popham|ME,Sagadahoc,43.7551,-69.7834,0
@@ -306,7 +306,7 @@ Fort Sumner|NM,De Baca,34.4717,-104.2455,10
 Fort Supply|OK,Woodward,36.5736,-99.5723,8
 Fort Thomas|AZ,Graham,33.0370,-109.9654,12;KY,Campbell,39.0751,-84.4472,14
 Fort Thompson|SD,Buffalo,44.0686,-99.4379,13
-Fort Totten|ND,Benson,47.9800,-98.9929,12;NY,Queens,40.7932,-73.7772,z9;NY,Queens,40.7932,-73.7772,z9;NY,Queens,40.7932,-73.7772,z9;NY,Queens,40.7932,-73.7772,z9
+Fort Totten|ND,Benson,47.9800,-98.9929,12;NY,Queens,40.7932,-73.7772,z9
 Fort Towson|OK,Choctaw,34.0187,-95.2663,9
 Fort Travis|TX,Galveston,29.3636,-94.7577,0
 Fort Trumbull|CT,South Central Connecticut,41.2098,-73.0565,0;CT,Southeastern Connecticut,41.3437,-72.0931,0
@@ -334,18 +334,18 @@ Fort Winthrop|MA,Suffolk,42.3520,-71.0120,x
 Fort Worth|TX,Tarrant,32.7254,-97.3208,20
 Fort Wright|KY,Kenton,39.0517,-84.5341,13
 Fort Yates|ND,Sioux,46.0869,-100.6301,7
-Fort Lewis College|CO,La Plata,37.2759,-107.8674,y11;CO,La Plata,37.2759,-107.8674,y11;CO,La Plata,37.2759,-107.8674,y11;CO,La Plata,37.2759,-107.8674,y11
-Fort Valley State University|GA,Peach,32.5376,-83.8954,y11;GA,Peach,32.5376,-83.8954,y11;GA,Peach,32.5376,-83.8954,y11;GA,Peach,32.5376,-83.8954,y11
-Fort Hays State University|KS,Ellis,38.8722,-99.3425,y14;KS,Ellis,38.8722,-99.3425,y14;KS,Ellis,38.8722,-99.3425,y14;KS,Ellis,38.8722,-99.3425,y14
-Fort Scott Community College|KS,Bourbon,37.8162,-94.7153,y11;KS,Bourbon,37.8162,-94.7153,y11;KS,Bourbon,37.8162,-94.7153,y11;KS,Bourbon,37.8162,-94.7153,y11
-Fort Scott JuCo|KS,Bourbon,37.8162,-94.7153,y11,Fort Scott Community College;KS,Bourbon,37.8162,-94.7153,y11,Fort Scott Community College;KS,Bourbon,37.8162,-94.7153,y11,Fort Scott Community College;KS,Bourbon,37.8162,-94.7153,y11,Fort Scott Community College
-Fort Scott Junior College|KS,Bourbon,37.8162,-94.7153,y11,Fort Scott Community College;KS,Bourbon,37.8162,-94.7153,y11,Fort Scott Community College;KS,Bourbon,37.8162,-94.7153,y11,Fort Scott Community College;KS,Bourbon,37.8162,-94.7153,y11,Fort Scott Community College
-Fort Hays Tech North Central|KS,Mitchell,39.4824,-98.1108,y8;KS,Mitchell,39.4824,-98.1108,y8;KS,Mitchell,39.4824,-98.1108,y8;KS,Mitchell,39.4824,-98.1108,y8
-Fort Hays Tech|KS,Sherman,39.3464,-101.7002,y8,Fort Hays State University-Northwest Kansas Technical College;KS,Sherman,39.3464,-101.7002,y8,Fort Hays State University-Northwest Kansas Technical College;KS,Sherman,39.3464,-101.7002,y8,Fort Hays State University-Northwest Kansas Technical College;KS,Sherman,39.3464,-101.7002,y8,Fort Hays State University-Northwest Kansas Technical College
-Fort Peck Community College|MT,Roosevelt,48.1136,-105.1930,y8;MT,Roosevelt,48.1136,-105.1930,y8;MT,Roosevelt,48.1136,-105.1930,y8;MT,Roosevelt,48.1136,-105.1930,y8
-FTCC|NC,Cumberland,35.0689,-78.9266,y14,Fayetteville Technical Community College;NC,Cumberland,35.0689,-78.9266,y14,Fayetteville Technical Community College;NC,Cumberland,35.0689,-78.9266,y14,Fayetteville Technical Community College;NC,Cumberland,35.0689,-78.9266,y14,Fayetteville Technical Community College
-Fort White Public School|FL,Columbia,29.9258,-82.7123,z9;FL,Columbia,29.9258,-82.7123,z9;FL,Columbia,29.9258,-82.7123,z9
-Fort Terry|NY,Suffolk,41.1756,-72.1953,z9;NY,Suffolk,41.1756,-72.1953,z9;NY,Suffolk,41.1756,-72.1953,z9
-Fort Tilden|NY,Queens,40.5639,-73.8907,z9;NY,Queens,40.5639,-73.8907,z9;NY,Queens,40.5639,-73.8907,z9
-Fort C. F. Smith|VA,Arlington,38.9018,-77.0900,z9;VA,Arlington,38.9018,-77.0900,z9;VA,Arlington,38.9018,-77.0900,z9
-Fort Myer|VA,Arlington,38.8832,-77.0814,z9;VA,Arlington,38.8832,-77.0814,z9;VA,Arlington,38.8832,-77.0814,z9
+Fort Lewis College|CO,La Plata,37.2759,-107.8674,y11
+Fort Valley State University|GA,Peach,32.5376,-83.8954,y11
+Fort Hays State University|KS,Ellis,38.8722,-99.3425,y14
+Fort Scott Community College|KS,Bourbon,37.8162,-94.7153,y11
+Fort Scott JuCo|KS,Bourbon,37.8162,-94.7153,y11,Fort Scott Community College
+Fort Scott Junior College|KS,Bourbon,37.8162,-94.7153,y11,Fort Scott Community College
+Fort Hays Tech North Central|KS,Mitchell,39.4824,-98.1108,y8
+Fort Hays Tech|KS,Sherman,39.3464,-101.7002,y8,Fort Hays State University-Northwest Kansas Technical College
+Fort Peck Community College|MT,Roosevelt,48.1136,-105.1930,y8
+FTCC|NC,Cumberland,35.0689,-78.9266,y14,Fayetteville Technical Community College
+Fort White Public School|FL,Columbia,29.9258,-82.7123,z9
+Fort Terry|NY,Suffolk,41.1756,-72.1953,z9
+Fort Tilden|NY,Queens,40.5639,-73.8907,z9
+Fort C. F. Smith|VA,Arlington,38.9018,-77.0900,z9
+Fort Myer|VA,Arlington,38.8832,-77.0814,z9

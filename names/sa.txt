@@ -38,7 +38,7 @@ Sabrina Park|MD,Anne Arundel,39.0954,-76.5722,0
 Sabula|IA,Jackson,42.0711,-90.1740,9;MO,Iron,37.4048,-90.6962,0;PA,Clearfield,41.1564,-78.6686,0
 Sac|TN,Sullivan,36.5143,-82.3721,x
 Sac Bay|MI,Delta,45.6500,-86.6918,0
-Sac City|IA,Sac,42.4222,-94.9897,11;CA,Sacramento,38.5411,-121.4911,y14,Sacramento City College;CA,Sacramento,38.5411,-121.4911,y14,Sacramento City College;CA,Sacramento,38.5411,-121.4911,y14,Sacramento City College;CA,Sacramento,38.5411,-121.4911,y14,Sacramento City College
+Sac City|IA,Sac,42.4222,-94.9897,11;CA,Sacramento,38.5411,-121.4911,y14,Sacramento City College
 Sac City Junction|IA,Sac,42.2680,-95.0730,x
 Sac County|IA,,42.386,-95.105,c
 Sac and Fox Agency|OK,Lincoln,35.6131,-96.6222,x
@@ -65,8 +65,8 @@ Saconon|NC,Henderson,35.3404,-82.3507,0
 Sacramento|CA,Sacramento,38.5816,-121.4944,19;IL,White,38.0317,-88.3375,0;KY,McLean,37.4159,-87.2656,9;NE,Phelps,40.4089,-99.2751,0;NM,Otero,32.7926,-105.5605,12;PA,Schuylkill,40.6345,-76.5889,0
 Sacramento County|CA,,38.449,-121.344,c
 Sacramento Landing|CA,Marin,38.1496,-122.9064,0
-Sacred Heart|MN,Renville,44.7869,-95.3517,9;OK,Pottawatomie,35.0012,-96.8095,0;MI,Wayne,42.3752,-83.1117,y8,Sacred Heart Major Seminary;MI,Wayne,42.3752,-83.1117,y8,Sacred Heart Major Seminary;MI,Wayne,42.3752,-83.1117,y8,Sacred Heart Major Seminary;MI,Wayne,42.3752,-83.1117,y8,Sacred Heart Major Seminary
-Sacred Heart University|CT,Greater Bridgeport,41.2215,-73.2442,6;CT,Greater Bridgeport,41.2209,-73.2433,y14;CT,Greater Bridgeport,41.2209,-73.2433,y14;CT,Greater Bridgeport,41.2209,-73.2433,y14;CT,Greater Bridgeport,41.2209,-73.2433,y14
+Sacred Heart|MN,Renville,44.7869,-95.3517,9;OK,Pottawatomie,35.0012,-96.8095,0;MI,Wayne,42.3752,-83.1117,y8,Sacred Heart Major Seminary
+Sacred Heart University|CT,Greater Bridgeport,41.2215,-73.2442,6;CT,Greater Bridgeport,41.2209,-73.2433,y14
 Sacul|TX,Nacogdoches,31.8249,-94.9188,0
 Sacville|MO,Greene,37.3939,-93.4291,0
 Saddle|AR,Fulton,36.3551,-91.6388,0;AZ,Maricopa,33.1578,-113.0802,0
@@ -138,7 +138,7 @@ Sagamore Highlands|MA,Barnstable,41.8068,-70.5356,0
 Sagamore Hills|GA,Oconee,33.9237,-83.4827,0;OH,Summit,41.3117,-81.5682,0
 Sagamore Village|MD,Baltimore,39.4695,-76.8041,0;ME,Cumberland,43.6770,-70.3212,0
 Saganing|MI,Arenac,43.9289,-83.9103,0
-Sagaponack|NY,Suffolk,40.9254,-72.2781,10;NY,Suffolk,40.9254,-72.2773,z9;NY,Suffolk,40.9254,-72.2773,z9;NY,Suffolk,40.9254,-72.2773,z9
+Sagaponack|NY,Suffolk,40.9254,-72.2781,10;NY,Suffolk,40.9254,-72.2773,z9
 Sagar|NM,McKinley,35.2474,-108.7671,10
 Sage|AR,Izard,36.0459,-91.8163,0;CA,Kern,35.0689,-118.1795,x;CA,Riverside,33.5817,-116.9322,15;NV,Elko,40.7702,-114.5467,0;TN,Wayne,35.0742,-87.9125,x;WY,Lincoln,41.8136,-110.9582,0
 Sage Creek Colony|MT,Liberty,48.9295,-110.9744,7
@@ -214,7 +214,7 @@ Saldivar Colonia|TX,Cameron,25.9115,-97.3891,0
 Salduro|UT,Tooele,40.7349,-113.8564,0
 Sale City|GA,Mitchell,31.2643,-84.0213,8
 Sale Creek|TN,Hamilton,35.3823,-85.1088,14
-Salem|AL,Dallas,32.3504,-87.2622,0;AL,Fayette,33.6782,-87.4981,0;AL,Lee,32.5968,-85.2386,0;AL,Limestone,34.9390,-87.1147,0;AR,Faulkner,35.0787,-92.5113,x;AR,Fulton,36.3712,-91.8226,11;AR,Ouachita,33.6909,-92.6574,0;AR,Pike,34.3112,-93.6177,0;AR,Saline,34.6290,-92.5582,11;CT,Southeastern Connecticut,41.4904,-72.2754,0;FL,Taylor,29.8869,-83.4129,0;GA,Catoosa,34.9570,-85.0424,0;GA,Douglas,33.7479,-84.7472,0;GA,Fannin,34.9895,-84.2783,0;GA,Lincoln,33.6918,-82.4143,x;GA,Oconee,33.7229,-83.3863,0;GA,Richmond,33.3940,-82.0487,0;GA,Upson,32.7587,-84.1877,12;GA,Walker,34.7659,-85.2600,x;IA,Henry,40.8528,-91.6202,9;ID,Madison,43.8766,-111.7730,0;IL,Marion,38.6270,-88.9456,13;IL,Stephenson,42.3445,-89.7790,0;IN,Adams,40.7170,-84.8533,0;IN,Jay,40.3103,-84.8433,0;IN,Union,39.5964,-84.8902,0;IN,Washington,38.6056,-86.1011,13;KS,Rawlins,39.8717,-98.4845,0;KY,Livingston,37.2645,-88.2442,9;KY,Montgomery,37.9565,-83.7933,x;KY,Morgan,37.8120,-83.3335,0;KY,Russell,37.0690,-84.9855,0;MA,Essex,42.5195,-70.8967,15;MD,Dorchester,38.5160,-75.9124,0;ME,Franklin,44.9006,-70.2781,0;MI,Washtenaw,42.4061,-83.5799,0;MO,Dent,37.6456,-91.5360,12;MO,Lewis,40.0289,-91.9143,0;MS,Chickasaw,33.9298,-88.8973,x;MS,Covington,31.6804,-89.5303,0;MS,Hinds,32.1682,-90.5412,0;MS,Leake,32.5974,-89.3490,0;MS,Walthall,31.2299,-90.1173,0;MT,Cascade,47.5372,-111.0402,0;NC,Burke,35.6987,-81.6970,11;NC,Forsyth,36.0837,-80.2464,0;NC,Lincoln,35.4340,-81.1954,0;NC,Nash,36.1146,-77.8614,0;NC,Pasquotank,36.1996,-76.1299,0;NC,Randolph,35.8390,-79.7892,0;NC,Rockingham,36.3799,-79.6948,0;NC,Surry,36.5382,-80.6012,0;NE,Richardson,40.0756,-95.7208,6;NH,Rockingham,42.7884,-71.2009,0;NJ,Salem,39.5718,-75.4671,12;NM,Doña Ana,32.7076,-107.2131,10;NY,Washington,43.1723,-73.3276,11;OH,Columbiana,40.9009,-80.8568,14;OH,Perry,39.6826,-82.3354,0;OK,Adair,35.7665,-94.5730,0;OK,Okmulgee,35.3840,-95.9286,0;OR,Marion,44.9429,-123.0351,17;PA,Clearfield,41.0720,-78.7417,0;PA,Franklin,39.9851,-77.6542,0;PA,Mercer,41.4345,-80.3317,0;PA,Snyder,40.8123,-76.9011,0;SC,Florence,33.8879,-79.5123,0;SC,Florence,33.9621,-79.8048,0;SC,Marlboro,34.5304,-79.7012,0;SC,Oconee,34.8898,-82.9765,7;SD,McCook,43.7241,-97.3890,10;TN,Cocke,36.0220,-83.0407,0;TN,Henry,36.1823,-88.4762,0;TN,Lewis,35.6151,-87.4583,0;TN,Montgomery,36.4598,-87.3303,0;TN,Rutherford,35.8092,-86.4772,0;TN,Tipton,35.4362,-89.7365,0;TX,Bastrop,29.8430,-97.3278,0;TX,Cherokee,31.7602,-95.1386,0;TX,Milam,30.8157,-97.0239,0;TX,Newton,30.5424,-93.7680,0;TX,Smith,32.1746,-95.0224,0;TX,Victoria,28.9889,-96.9111,0;TX,Wood,32.8254,-95.6188,0;UT,Utah,40.0530,-111.6735,13;VA,Culpeper,38.5173,-78.0789,0;VA,Page,38.6443,-78.5478,0;VA,Salem (city),37.2935,-80.0548,15;VA,Virginia Beach (city),36.7896,-76.1247,0;WI,Kenosha,42.5547,-88.1109,0;WI,Pierce,44.6230,-92.3574,0;WV,Fayette,37.9893,-81.1154,0;WV,Harrison,39.2829,-80.5590,11;WV,Preston,39.7048,-79.5775,0;NY,Washington,43.1720,-73.3270,z9;NY,Washington,43.1720,-73.3270,z9;NY,Washington,43.1720,-73.3270,z9
+Salem|AL,Dallas,32.3504,-87.2622,0;AL,Fayette,33.6782,-87.4981,0;AL,Lee,32.5968,-85.2386,0;AL,Limestone,34.9390,-87.1147,0;AR,Faulkner,35.0787,-92.5113,x;AR,Fulton,36.3712,-91.8226,11;AR,Ouachita,33.6909,-92.6574,0;AR,Pike,34.3112,-93.6177,0;AR,Saline,34.6290,-92.5582,11;CT,Southeastern Connecticut,41.4904,-72.2754,0;FL,Taylor,29.8869,-83.4129,0;GA,Catoosa,34.9570,-85.0424,0;GA,Douglas,33.7479,-84.7472,0;GA,Fannin,34.9895,-84.2783,0;GA,Lincoln,33.6918,-82.4143,x;GA,Oconee,33.7229,-83.3863,0;GA,Richmond,33.3940,-82.0487,0;GA,Upson,32.7587,-84.1877,12;GA,Walker,34.7659,-85.2600,x;IA,Henry,40.8528,-91.6202,9;ID,Madison,43.8766,-111.7730,0;IL,Marion,38.6270,-88.9456,13;IL,Stephenson,42.3445,-89.7790,0;IN,Adams,40.7170,-84.8533,0;IN,Jay,40.3103,-84.8433,0;IN,Union,39.5964,-84.8902,0;IN,Washington,38.6056,-86.1011,13;KS,Rawlins,39.8717,-98.4845,0;KY,Livingston,37.2645,-88.2442,9;KY,Montgomery,37.9565,-83.7933,x;KY,Morgan,37.8120,-83.3335,0;KY,Russell,37.0690,-84.9855,0;MA,Essex,42.5195,-70.8967,15;MD,Dorchester,38.5160,-75.9124,0;ME,Franklin,44.9006,-70.2781,0;MI,Washtenaw,42.4061,-83.5799,0;MO,Dent,37.6456,-91.5360,12;MO,Lewis,40.0289,-91.9143,0;MS,Chickasaw,33.9298,-88.8973,x;MS,Covington,31.6804,-89.5303,0;MS,Hinds,32.1682,-90.5412,0;MS,Leake,32.5974,-89.3490,0;MS,Walthall,31.2299,-90.1173,0;MT,Cascade,47.5372,-111.0402,0;NC,Burke,35.6987,-81.6970,11;NC,Forsyth,36.0837,-80.2464,0;NC,Lincoln,35.4340,-81.1954,0;NC,Nash,36.1146,-77.8614,0;NC,Pasquotank,36.1996,-76.1299,0;NC,Randolph,35.8390,-79.7892,0;NC,Rockingham,36.3799,-79.6948,0;NC,Surry,36.5382,-80.6012,0;NE,Richardson,40.0756,-95.7208,6;NH,Rockingham,42.7884,-71.2009,0;NJ,Salem,39.5718,-75.4671,12;NM,Doña Ana,32.7076,-107.2131,10;NY,Washington,43.1723,-73.3276,11;OH,Columbiana,40.9009,-80.8568,14;OH,Perry,39.6826,-82.3354,0;OK,Adair,35.7665,-94.5730,0;OK,Okmulgee,35.3840,-95.9286,0;OR,Marion,44.9429,-123.0351,17;PA,Clearfield,41.0720,-78.7417,0;PA,Franklin,39.9851,-77.6542,0;PA,Mercer,41.4345,-80.3317,0;PA,Snyder,40.8123,-76.9011,0;SC,Florence,33.8879,-79.5123,0;SC,Florence,33.9621,-79.8048,0;SC,Marlboro,34.5304,-79.7012,0;SC,Oconee,34.8898,-82.9765,7;SD,McCook,43.7241,-97.3890,10;TN,Cocke,36.0220,-83.0407,0;TN,Henry,36.1823,-88.4762,0;TN,Lewis,35.6151,-87.4583,0;TN,Montgomery,36.4598,-87.3303,0;TN,Rutherford,35.8092,-86.4772,0;TN,Tipton,35.4362,-89.7365,0;TX,Bastrop,29.8430,-97.3278,0;TX,Cherokee,31.7602,-95.1386,0;TX,Milam,30.8157,-97.0239,0;TX,Newton,30.5424,-93.7680,0;TX,Smith,32.1746,-95.0224,0;TX,Victoria,28.9889,-96.9111,0;TX,Wood,32.8254,-95.6188,0;UT,Utah,40.0530,-111.6735,13;VA,Culpeper,38.5173,-78.0789,0;VA,Page,38.6443,-78.5478,0;VA,Salem (city),37.2935,-80.0548,15;VA,Virginia Beach (city),36.7896,-76.1247,0;WI,Kenosha,42.5547,-88.1109,0;WI,Pierce,44.6230,-92.3574,0;WV,Fayette,37.9893,-81.1154,0;WV,Harrison,39.2829,-80.5590,11;WV,Preston,39.7048,-79.5775,0;NY,Washington,43.1720,-73.3270,z9
 Salem Acres|NC,Wayne,35.4093,-77.9964,0
 Salem Branch|GA,Newton,33.5723,-83.9849,0
 Salem Center|IN,Steuben,41.5851,-85.1397,0;NY,Westchester,41.3293,-73.5982,0;OH,Meigs,39.0529,-82.2738,0
@@ -273,7 +273,7 @@ Salineville|OH,Columbiana,40.6226,-80.8379,10
 Salineño|TX,Starr,26.5164,-99.1123,5
 Salineño North|TX,Starr,26.5272,-99.0950,7
 Saling|MO,Audrain,39.3134,-92.1585,0
-Salisbury|CT,Northwest Hills,41.9834,-73.4212,0;IL,Sangamon,39.8898,-89.7982,0;MA,Essex,42.8418,-70.8606,12;MD,Wicomico,38.3607,-75.5994,15;MI,Marquette,46.4749,-87.6771,0;MO,Chariton,39.4239,-92.8016,11;NC,Rowan,35.6710,-80.4742,15;NH,Merrimack,43.3801,-71.7170,0;NY,Herkimer,43.1342,-74.8240,0;NY,Nassau,40.7457,-73.5601,10;PA,Somerset,39.7529,-79.0809,9;VA,Botetourt,37.6076,-79.7823,0;VT,Addison,43.8965,-73.0998,0;NC,Rowan,35.6683,-80.4732,z9;NC,Rowan,35.6683,-80.4732,z9;NC,Rowan,35.6683,-80.4732,z9;NC,Rowan,35.6683,-80.4732,z9
+Salisbury|CT,Northwest Hills,41.9834,-73.4212,0;IL,Sangamon,39.8898,-89.7982,0;MA,Essex,42.8418,-70.8606,12;MD,Wicomico,38.3607,-75.5994,15;MI,Marquette,46.4749,-87.6771,0;MO,Chariton,39.4239,-92.8016,11;NC,Rowan,35.6710,-80.4742,15;NH,Merrimack,43.3801,-71.7170,0;NY,Herkimer,43.1342,-74.8240,0;NY,Nassau,40.7457,-73.5601,10;PA,Somerset,39.7529,-79.0809,9;VA,Botetourt,37.6076,-79.7823,0;VT,Addison,43.8965,-73.0998,0;NC,Rowan,35.6683,-80.4732,z9
 Salisbury Acres|SC,Dorchester,32.9877,-80.1954,0
 Salisbury Beach|MA,Essex,42.8431,-70.8176,0
 Salisbury Center|NY,Herkimer,43.1426,-74.7865,9
@@ -366,7 +366,7 @@ Saltpetre|WV,Wayne,38.0820,-82.5474,0
 Saltsburg|PA,Indiana,40.4865,-79.4514,10
 Saltus|CA,San Bernardino,34.5378,-115.6900,0
 Saltvale|NY,Wyoming,42.7839,-78.1097,0
-Saltville|VA,Smyth,36.8815,-81.7621,11;VA,Smyth,36.8757,-81.7652,z9;VA,Smyth,36.8757,-81.7652,z9;VA,Smyth,36.8757,-81.7652,z9
+Saltville|VA,Smyth,36.8815,-81.7621,11;VA,Smyth,36.8757,-81.7652,z9
 Saltwater|KY,Henry,38.3808,-85.0382,x
 Saltwell|WV,Harrison,39.3640,-80.2712,0
 Saltworks on the Severn|MD,Anne Arundel,39.0054,-76.5455,0
@@ -374,7 +374,7 @@ Salty|TX,Milam,30.5935,-97.1328,0
 Salubria|ID,Washington,44.5635,-116.6663,0
 Salubrity|GA,Franklin,34.4223,-83.2185,x
 Saluca|SC,Greenwood,34.2343,-82.0618,0
-Saluda|IL,Knox,40.8720,-90.3943,0;IN,Jefferson,38.6506,-85.4850,0;NC,Polk,35.2362,-82.3493,9;SC,Saluda,34.0015,-81.7721,12;VA,Middlesex,37.6060,-76.5950,11;VA,Middlesex,37.6060,-76.5969,z9;VA,Middlesex,37.6060,-76.5969,z9;VA,Middlesex,37.6060,-76.5969,z9
+Saluda|IL,Knox,40.8720,-90.3943,0;IN,Jefferson,38.6506,-85.4850,0;NC,Polk,35.2362,-82.3493,9;SC,Saluda,34.0015,-81.7721,12;VA,Middlesex,37.6060,-76.5950,11;VA,Middlesex,37.6060,-76.5969,z9
 Saluda County|SC,,34.006,-81.727,c
 Saluda Gardens|SC,Lexington,34.0057,-81.0798,0
 Saluda Hills|SC,Lexington,34.0110,-81.1054,0
@@ -523,7 +523,7 @@ San Jacinto|CA,Riverside,33.7839,-116.9586,16;IN,Jennings,38.9564,-85.4972,0;NV,
 San Jacinto County|TX,,30.580,-95.167,c
 San Jacinto Place|TX,Harris,29.8021,-94.9898,0
 San Je Village|OH,Warren,39.3558,-84.0975,0
-San Joaquin|CA,Fresno,36.6066,-120.1890,12;CA,San Joaquin,37.9956,-121.3176,y15,San Joaquin Delta College;CA,San Joaquin,37.9956,-121.3176,y15,San Joaquin Delta College;CA,San Joaquin,37.9956,-121.3176,y15,San Joaquin Delta College;CA,San Joaquin,37.9956,-121.3176,y15,San Joaquin Delta College
+San Joaquin|CA,Fresno,36.6066,-120.1890,12;CA,San Joaquin,37.9956,-121.3176,y15,San Joaquin Delta College
 San Joaquin County|CA,,37.935,-121.271,c
 San Joaquin Estates|TX,Galveston,29.4795,-95.2044,0
 San Joaquin Hills|CA,Orange,33.6117,-117.8367,0
@@ -780,7 +780,7 @@ Sandrock|PA,Greene,39.7451,-80.3998,0
 Sands|CA,San Bernardino,35.0153,-115.9428,0;ID,Owyhee,43.4888,-116.9149,x;IL,Whiteside,41.7511,-89.8621,0;MI,Marquette,46.4208,-87.4068,0;NC,Watauga,36.2510,-81.6482,0;NM,San Miguel,35.4050,-105.4914,0
 Sands Point|NJ,Monmouth,40.3265,-74.0032,0;NY,Nassau,40.8518,-73.7187,11
 Sandspur|CA,Tulare,36.3991,-119.0345,x
-Sandston|VA,Henrico,37.5235,-77.3158,13;VA,Henrico,37.5242,-77.3122,z9;VA,Henrico,37.5242,-77.3122,z9;VA,Henrico,37.5242,-77.3122,z9
+Sandston|VA,Henrico,37.5235,-77.3158,13;VA,Henrico,37.5242,-77.3122,z9
 Sandston Highland|VA,Henrico,37.5268,-77.3064,0
 Sandstone|MI,Jackson,42.2520,-84.5177,0;MN,Pine,46.1311,-92.8674,11;MO,Vernon,37.7587,-94.2011,0;OH,Fairfield,39.7145,-82.5435,x;WV,Summers,37.7710,-80.8915,0
 Sandstone Bluff|WI,Green Lake,43.8172,-88.9671,0
@@ -816,7 +816,7 @@ Sandy Brook|ME,York,43.5473,-70.4881,0
 Sandy City|UT,Salt Lake,40.5916,-111.8841,0
 Sandy Colonia|TX,Willacy,26.4873,-97.8453,0
 Sandy Corners|OH,Franklin,40.0801,-83.1582,0
-Sandy Creek|GA,Fayette,33.4996,-84.5585,0;GA,Morgan,33.6760,-83.5302,0;ME,Cumberland,44.0217,-70.7078,0;NC,Brunswick,34.2871,-78.1508,8;NC,Wilson,35.7088,-77.8841,0;NY,Oswego,43.6442,-76.0860,9;PA,Allegheny,40.4753,-79.8484,0;NY,Oswego,43.6442,-76.0858,z9;NY,Oswego,43.6442,-76.0858,z9;NY,Oswego,43.6442,-76.0858,z9
+Sandy Creek|GA,Fayette,33.4996,-84.5585,0;GA,Morgan,33.6760,-83.5302,0;ME,Cumberland,44.0217,-70.7078,0;NC,Brunswick,34.2871,-78.1508,8;NC,Wilson,35.7088,-77.8841,0;NY,Oswego,43.6442,-76.0860,9;PA,Allegheny,40.4753,-79.8484,0;NY,Oswego,43.6442,-76.0858,z9
 Sandy Creek Subdivision|MS,Tishomingo,34.9923,-88.2573,0
 Sandy Cross|GA,Franklin,34.2873,-83.2260,0;GA,Oglethorpe,33.9432,-83.0665,0;NC,Gates,36.3688,-76.5536,0;NC,Nash,35.8988,-77.9461,0;NC,Rockingham,36.3535,-79.7456,0
 Sandy Flat|SC,Greenville,34.9940,-82.3448,0
@@ -880,7 +880,7 @@ Sandyland Cove|CA,Santa Barbara,34.3967,-119.5312,0
 Sandymush|NC,Buncombe,35.6726,-82.8112,0
 Sandytown|IN,Vermillion,39.6820,-87.4461,0
 Sandyville|IA,Warren,41.3708,-93.3863,6;MD,Carroll,39.5248,-76.9253,0;OH,Tuscarawas,40.6403,-81.3723,9;PA,Pike,41.1431,-75.0355,0;WV,Jackson,38.9059,-81.6607,0
-Sanford|AL,Covington,31.2982,-86.3891,8;CO,Conejos,37.2583,-105.9047,10;FL,Seminole,28.8005,-81.2731,16;GA,Madison,34.0787,-83.3482,0;GA,Stewart,31.9796,-84.9435,0;KS,Pawnee,38.1806,-99.3143,0;ME,York,43.4392,-70.7742,14;MI,Midland,43.6728,-84.3806,10;MS,Covington,31.4868,-89.4270,0;NC,Lee,35.4799,-79.1803,15;NY,Allegany,42.0153,-78.2356,0;NY,Broome,42.1023,-75.4835,0;PA,Warren,41.7695,-79.5359,0;TN,McMinn,35.3417,-84.7202,0;TX,Hutchinson,35.7020,-101.5346,7;VA,Accomack,37.9251,-75.6644,11;WV,Marion,39.5195,-80.1270,0;FL,Seminole,28.8050,-81.2689,z9;FL,Seminole,28.8050,-81.2689,z9;FL,Seminole,28.8050,-81.2689,z9
+Sanford|AL,Covington,31.2982,-86.3891,8;CO,Conejos,37.2583,-105.9047,10;FL,Seminole,28.8005,-81.2731,16;GA,Madison,34.0787,-83.3482,0;GA,Stewart,31.9796,-84.9435,0;KS,Pawnee,38.1806,-99.3143,0;ME,York,43.4392,-70.7742,14;MI,Midland,43.6728,-84.3806,10;MS,Covington,31.4868,-89.4270,0;NC,Lee,35.4799,-79.1803,15;NY,Allegany,42.0153,-78.2356,0;NY,Broome,42.1023,-75.4835,0;PA,Warren,41.7695,-79.5359,0;TN,McMinn,35.3417,-84.7202,0;TX,Hutchinson,35.7020,-101.5346,7;VA,Accomack,37.9251,-75.6644,11;WV,Marion,39.5195,-80.1270,0;FL,Seminole,28.8050,-81.2689,z9
 Sanford Farms|FL,Seminole,28.8286,-81.3409,0
 Sanford Hill|TN,Chester,35.4348,-88.6531,0;VA,Roanoke (city),37.2982,-79.9706,0
 Sanford Springs|AL,Cherokee,34.0182,-85.5733,0
@@ -1366,90 +1366,90 @@ Sayreville Station|NJ,Middlesex,40.4729,-74.3538,0
 Sayville|NY,Suffolk,40.7359,-73.0821,12
 Sayville Heights|NY,Suffolk,40.7478,-73.0722,0
 Saywards Corner|ME,York,43.3623,-70.6687,0
-Samford University|AL,Jefferson,33.4641,-86.7918,y13;AL,Jefferson,33.4641,-86.7918,y13;AL,Jefferson,33.4641,-86.7918,y13;AL,Jefferson,33.4641,-86.7918,y13
-SAU Tech|AR,Ouachita,33.6284,-92.7216,y8,Southern Arkansas University Tech;AR,Ouachita,33.6284,-92.7216,y8,Southern Arkansas University Tech;AR,Ouachita,33.6284,-92.7216,y8,Southern Arkansas University Tech;AR,Ouachita,33.6284,-92.7216,y8,Southern Arkansas University Tech
-SAUT|AR,Ouachita,33.6284,-92.7216,y8,Southern Arkansas University Tech;AR,Ouachita,33.6284,-92.7216,y8,Southern Arkansas University Tech;AR,Ouachita,33.6284,-92.7216,y8,Southern Arkansas University Tech;AR,Ouachita,33.6284,-92.7216,y8,Southern Arkansas University Tech
-Sacramento State|CA,Sacramento,38.5594,-121.4235,y15,California State University Sacramento;CA,Sacramento,38.5594,-121.4235,y15,California State University Sacramento;CA,Sacramento,38.5594,-121.4235,y15,California State University Sacramento;CA,Sacramento,38.5594,-121.4235,y15,California State University Sacramento
-San Diego Christian College|CA,San Diego,32.8435,-116.9781,y8;CA,San Diego,32.8435,-116.9781,y8;CA,San Diego,32.8435,-116.9781,y8;CA,San Diego,32.8435,-116.9781,y8
-San Francisco Bay University|CA,Alameda,37.4851,-121.9279,y8;CA,Alameda,37.4851,-121.9279,y8;CA,Alameda,37.4851,-121.9279,y8;CA,Alameda,37.4851,-121.9279,y8
-Santa Ana College|CA,Orange,33.7593,-117.8876,y15;CA,Orange,33.7593,-117.8876,y15;CA,Orange,33.7593,-117.8876,y15;CA,Orange,33.7593,-117.8876,y15
-SAC|CA,Orange,33.7593,-117.8876,y15,Santa Ana College;MI,Jackson,42.2066,-84.5561,y11,Spring Arbor University;CA,Orange,33.7593,-117.8876,y15,Santa Ana College;MI,Jackson,42.2066,-84.5561,y11,Spring Arbor University;CA,Orange,33.7593,-117.8876,y15,Santa Ana College;MI,Jackson,42.2066,-84.5561,y11,Spring Arbor University;CA,Orange,33.7593,-117.8876,y15,Santa Ana College;MI,Jackson,42.2066,-84.5561,y11,Spring Arbor University
-Sacramento City College|CA,Sacramento,38.5411,-121.4911,y14;CA,Sacramento,38.5411,-121.4911,y14;CA,Sacramento,38.5411,-121.4911,y14;CA,Sacramento,38.5411,-121.4911,y14
-Sacramento City|CA,Sacramento,38.5411,-121.4911,y14,Sacramento City College;CA,Sacramento,38.5411,-121.4911,y14,Sacramento City College;CA,Sacramento,38.5411,-121.4911,y14,Sacramento City College;CA,Sacramento,38.5411,-121.4911,y14,Sacramento City College
-Saddleback College|CA,Orange,33.5533,-117.6656,y15;CA,Orange,33.5533,-117.6656,y15;CA,Orange,33.5533,-117.6656,y15;CA,Orange,33.5533,-117.6656,y15
-Samuel Merritt University|CA,Alameda,37.8203,-122.2663,y11;CA,Alameda,37.8203,-122.2663,y11;CA,Alameda,37.8203,-122.2663,y11;CA,Alameda,37.8203,-122.2663,y11
-San Diego City College|CA,San Diego,32.7174,-117.1527,y14;CA,San Diego,32.7174,-117.1527,y14;CA,San Diego,32.7174,-117.1527,y14;CA,San Diego,32.7174,-117.1527,y14
-San Diego Mesa College|CA,San Diego,32.8038,-117.1692,y14;CA,San Diego,32.8038,-117.1692,y14;CA,San Diego,32.8038,-117.1692,y14;CA,San Diego,32.8038,-117.1692,y14
-San Diego Miramar College|CA,San Diego,32.9098,-117.1203,y14;CA,San Diego,32.9098,-117.1203,y14;CA,San Diego,32.9098,-117.1203,y14;CA,San Diego,32.9098,-117.1203,y14
-San Diego State University|CA,San Diego,32.7752,-117.0712,y15;CA,San Diego,32.7752,-117.0712,y15;CA,San Diego,32.7752,-117.0712,y15;CA,San Diego,32.7752,-117.0712,y15
-San Francisco Conservatory of Music|CA,San Francisco,37.7755,-122.4203,y8;CA,San Francisco,37.7755,-122.4203,y8;CA,San Francisco,37.7755,-122.4203,y8;CA,San Francisco,37.7755,-122.4203,y8
-San Francisco State University|CA,San Francisco,37.7212,-122.4768,y15;CA,San Francisco,37.7212,-122.4768,y15;CA,San Francisco,37.7212,-122.4768,y15;CA,San Francisco,37.7212,-122.4768,y15
-San Joaquin College of Law|CA,Fresno,36.8245,-119.6977,y8;CA,Fresno,36.8245,-119.6977,y8;CA,Fresno,36.8245,-119.6977,y8;CA,Fresno,36.8245,-119.6977,y8
-San Joaquin Delta College|CA,San Joaquin,37.9956,-121.3176,y15;CA,San Joaquin,37.9956,-121.3176,y15;CA,San Joaquin,37.9956,-121.3176,y15;CA,San Joaquin,37.9956,-121.3176,y15
-San Joaquin Delta|CA,San Joaquin,37.9956,-121.3176,y15,San Joaquin Delta College;CA,San Joaquin,37.9956,-121.3176,y15,San Joaquin Delta College;CA,San Joaquin,37.9956,-121.3176,y15,San Joaquin Delta College;CA,San Joaquin,37.9956,-121.3176,y15,San Joaquin Delta College
-San Joaquin Delta Community College District|CA,San Joaquin,37.9956,-121.3176,y15,San Joaquin Delta College;CA,San Joaquin,37.9956,-121.3176,y15,San Joaquin Delta College;CA,San Joaquin,37.9956,-121.3176,y15,San Joaquin Delta College;CA,San Joaquin,37.9956,-121.3176,y15,San Joaquin Delta College
-San Jose City College|CA,Santa Clara,37.3158,-121.9262,y13;CA,Santa Clara,37.3158,-121.9262,y13;CA,Santa Clara,37.3158,-121.9262,y13;CA,Santa Clara,37.3158,-121.9262,y13
-San Jose State University|CA,Santa Clara,37.3366,-121.8806,y15;CA,Santa Clara,37.3366,-121.8806,y15;CA,Santa Clara,37.3366,-121.8806,y15;CA,Santa Clara,37.3366,-121.8806,y15
-Santa Barbara City College|CA,Santa Barbara,34.4068,-119.6980,y14;CA,Santa Barbara,34.4068,-119.6980,y14;CA,Santa Barbara,34.4068,-119.6980,y14;CA,Santa Barbara,34.4068,-119.6980,y14
-Santa Clara University|CA,Santa Clara,37.3484,-121.9378,y13;CA,Santa Clara,37.3484,-121.9378,y13;CA,Santa Clara,37.3484,-121.9378,y13;CA,Santa Clara,37.3484,-121.9378,y13
-Santa Monica College|CA,Los Angeles,34.0170,-118.4698,y15;CA,Los Angeles,34.0170,-118.4698,y15;CA,Los Angeles,34.0170,-118.4698,y15;CA,Los Angeles,34.0170,-118.4698,y15
-Santa Rosa Junior College|CA,Sonoma,38.4571,-122.7190,y14;CA,Sonoma,38.4571,-122.7190,y14;CA,Sonoma,38.4571,-122.7190,y14;CA,Sonoma,38.4571,-122.7190,y14
-Saybrook University|CA,Los Angeles,34.1531,-118.1522,y11;CA,Los Angeles,34.1531,-118.1522,y11;CA,Los Angeles,34.1531,-118.1522,y11;CA,Los Angeles,34.1531,-118.1522,y11
-San Bernardino Valley College|CA,San Bernardino,34.0864,-117.3132,y14;CA,San Bernardino,34.0864,-117.3132,y14;CA,San Bernardino,34.0864,-117.3132,y14;CA,San Bernardino,34.0864,-117.3132,y14
-Santa Fe College|FL,Alachua,29.6810,-82.4331,y14;FL,Alachua,29.6810,-82.4331,y14;FL,Alachua,29.6810,-82.4331,y14;FL,Alachua,29.6810,-82.4331,y14
-Savannah Technical College|GA,Chatham,32.0232,-81.1148,y11;GA,Chatham,32.0232,-81.1148,y11;GA,Chatham,32.0232,-81.1148,y11;GA,Chatham,32.0232,-81.1148,y11
-Savannah Tech|GA,Chatham,32.0232,-81.1148,y11,Savannah Technical College;GA,Chatham,32.0232,-81.1148,y11,Savannah Technical College;GA,Chatham,32.0232,-81.1148,y11,Savannah Technical College;GA,Chatham,32.0232,-81.1148,y11,Savannah Technical College
-Savannah College of Art and Design|GA,Chatham,32.0730,-81.0940,y14;GA,Chatham,32.0730,-81.0940,y14;GA,Chatham,32.0730,-81.0940,y14;GA,Chatham,32.0730,-81.0940,y14
-Savannah State University|GA,Chatham,32.0248,-81.0634,y11;GA,Chatham,32.0248,-81.0634,y11;GA,Chatham,32.0248,-81.0634,y11;GA,Chatham,32.0248,-81.0634,y11
-Sarah Hartman Womenâs College of Touro at HTC|IL,Cook,42.0101,-87.7609,y8,Hebrew Theological College;IL,Cook,42.0101,-87.7609,y8,Hebrew Theological College;IL,Cook,42.0101,-87.7609,y8,Hebrew Theological College;IL,Cook,42.0101,-87.7609,y8,Hebrew Theological College
-Sauk Valley Community College|IL,Lee,41.8177,-89.5965,y11;IL,Lee,41.8177,-89.5965,y11;IL,Lee,41.8177,-89.5965,y11;IL,Lee,41.8177,-89.5965,y11
-SACN|IL,Winnebago,42.3101,-88.9920,y8,Saint Anthony College of Nursing;IL,Winnebago,42.3101,-88.9920,y8,Saint Anthony College of Nursing;IL,Winnebago,42.3101,-88.9920,y8,Saint Anthony College of Nursing;IL,Winnebago,42.3101,-88.9920,y8,Saint Anthony College of Nursing
-Salina Area Technical College|KS,Saline,38.7936,-97.6369,y11;KS,Saline,38.7936,-97.6369,y11;KS,Saline,38.7936,-97.6369,y11;KS,Saline,38.7936,-97.6369,y11
-Salina Tech|KS,Saline,38.7936,-97.6369,y11,Salina Area Technical College;KS,Saline,38.7936,-97.6369,y11,Salina Area Technical College;KS,Saline,38.7936,-97.6369,y11,Salina Area Technical College;KS,Saline,38.7936,-97.6369,y11,Salina Area Technical College
-Salisbury University|MD,Wicomico,38.3465,-75.6048,y13;MD,Wicomico,38.3465,-75.6048,y13;MD,Wicomico,38.3465,-75.6048,y13;MD,Wicomico,38.3465,-75.6048,y13
-Salem State University|MA,Essex,42.5036,-70.8902,y13;MA,Essex,42.5036,-70.8902,y13;MA,Essex,42.5036,-70.8902,y13;MA,Essex,42.5036,-70.8902,y13
-Sacred Heart Major Seminary|MI,Wayne,42.3752,-83.1117,y8;MI,Wayne,42.3752,-83.1117,y8;MI,Wayne,42.3752,-83.1117,y8;MI,Wayne,42.3752,-83.1117,y8
-Sacred Heart Seminary|MI,Wayne,42.3752,-83.1117,y8,Sacred Heart Major Seminary;MI,Wayne,42.3752,-83.1117,y8,Sacred Heart Major Seminary;MI,Wayne,42.3752,-83.1117,y8,Sacred Heart Major Seminary;MI,Wayne,42.3752,-83.1117,y8,Sacred Heart Major Seminary
-Saginaw Valley State University|MI,Saginaw,43.5118,-83.9643,y13;MI,Saginaw,43.5118,-83.9643,y13;MI,Saginaw,43.5118,-83.9643,y13;MI,Saginaw,43.5118,-83.9643,y13
-SAU|MI,Jackson,42.2066,-84.5561,y11,Spring Arbor University;NC,Scotland,34.7456,-79.4786,y8,St. Andrews University;MI,Jackson,42.2066,-84.5561,y11,Spring Arbor University;NC,Scotland,34.7456,-79.4786,y8,St. Andrews University;MI,Jackson,42.2066,-84.5561,y11,Spring Arbor University;NC,Scotland,34.7456,-79.4786,y8,St. Andrews University;MI,Jackson,42.2066,-84.5561,y11,Spring Arbor University;NC,Scotland,34.7456,-79.4786,y8,St. Andrews University
-Salish Kootenai College|MT,Lake,47.5986,-114.1116,y8;MT,Lake,47.5986,-114.1116,y8;MT,Lake,47.5986,-114.1116,y8;MT,Lake,47.5986,-114.1116,y8
-Salem Community College|NJ,Salem,39.6988,-75.4701,y11;NJ,Salem,39.6988,-75.4701,y11;NJ,Salem,39.6988,-75.4701,y11;NJ,Salem,39.6988,-75.4701,y11
-Salem County College|NJ,Salem,39.6988,-75.4701,y11,Salem Community College;NJ,Salem,39.6988,-75.4701,y11,Salem Community College;NJ,Salem,39.6988,-75.4701,y11,Salem Community College;NJ,Salem,39.6988,-75.4701,y11,Salem Community College
-Salem College|NJ,Salem,39.6988,-75.4701,y11,Salem Community College;NC,Forsyth,36.0863,-80.2413,y8;NJ,Salem,39.6988,-75.4701,y11,Salem Community College;NC,Forsyth,36.0863,-80.2413,y8;NJ,Salem,39.6988,-75.4701,y11,Salem Community College;NC,Forsyth,36.0863,-80.2413,y8;NJ,Salem,39.6988,-75.4701,y11,Salem Community College;NC,Forsyth,36.0863,-80.2413,y8
-San Juan College|NM,San Juan,36.7704,-108.1695,y13;NM,San Juan,36.7704,-108.1695,y13;NM,San Juan,36.7704,-108.1695,y13;NM,San Juan,36.7704,-108.1695,y13
-San Juan Community College|NM,San Juan,36.7704,-108.1695,y13,San Juan College;NM,San Juan,36.7704,-108.1695,y13,San Juan College;NM,San Juan,36.7704,-108.1695,y13,San Juan College;NM,San Juan,36.7704,-108.1695,y13,San Juan College
-Santa Fe Community College|NM,Santa Fe,35.6059,-105.9981,y11;NM,Santa Fe,35.6059,-105.9981,y11;NM,Santa Fe,35.6059,-105.9981,y11;NM,Santa Fe,35.6059,-105.9981,y11
-Samaritan Hospital School of Nursing|NY,Rensselaer,42.7429,-73.6762,y8;NY,Rensselaer,42.7429,-73.6762,y8;NY,Rensselaer,42.7429,-73.6762,y8;NY,Rensselaer,42.7429,-73.6762,y8
-Sarah Lawrence College|NY,Westchester,40.9355,-73.8437,y11;NY,Westchester,40.9355,-73.8437,y11;NY,Westchester,40.9355,-73.8437,y11;NY,Westchester,40.9355,-73.8437,y11
-Sampson Community College|NC,Sampson,34.9905,-78.3601,y11;NC,Sampson,34.9905,-78.3601,y11;NC,Sampson,34.9905,-78.3601,y11;NC,Sampson,34.9905,-78.3601,y11
-Sandhills Community College|NC,Moore,35.2201,-79.4064,y11;NC,Moore,35.2201,-79.4064,y11;NC,Moore,35.2201,-79.4064,y11;NC,Moore,35.2201,-79.4064,y11
-Sandhills|NC,Moore,35.2201,-79.4064,y11,Sandhills Community College;NC,Moore,35.2201,-79.4064,y11,Sandhills Community College;NC,Moore,35.2201,-79.4064,y11,Sandhills Community College;NC,Moore,35.2201,-79.4064,y11,Sandhills Community College
-Salus University|PA,Montgomery,40.0858,-75.1295,y11;PA,Montgomery,40.0858,-75.1295,y11;PA,Montgomery,40.0858,-75.1295,y11;PA,Montgomery,40.0858,-75.1295,y11
-Salve Regina University|RI,Newport,41.4715,-71.3012,y11;RI,Newport,41.4715,-71.3012,y11;RI,Newport,41.4715,-71.3012,y11;RI,Newport,41.4715,-71.3012,y11
-Sam Houston State University|TX,Walker,30.7147,-95.5462,y15;TX,Walker,30.7147,-95.5462,y15;TX,Walker,30.7147,-95.5462,y15;TX,Walker,30.7147,-95.5462,y15
-San Antonio College|TX,Bexar,29.4463,-98.4976,y14;TX,Bexar,29.4463,-98.4976,y14;TX,Bexar,29.4463,-98.4976,y14;TX,Bexar,29.4463,-98.4976,y14
-San Jacinto Community College|TX,Harris,29.6600,-95.1147,y15;TX,Harris,29.6600,-95.1147,y15;TX,Harris,29.6600,-95.1147,y15;TX,Harris,29.6600,-95.1147,y15
-San Jacinto College|TX,Harris,29.6600,-95.1147,y15,San Jacinto Community College;TX,Harris,29.6600,-95.1147,y15,San Jacinto Community College;TX,Harris,29.6600,-95.1147,y15,San Jacinto Community College;TX,Harris,29.6600,-95.1147,y15,San Jacinto Community College
-SAGU|TX,Ellis,32.4044,-96.8535,y11,Nelson University;TX,Ellis,32.4044,-96.8535,y11,Nelson University;TX,Ellis,32.4044,-96.8535,y11,Nelson University;TX,Ellis,32.4044,-96.8535,y11,Nelson University
-Salt Lake Community College|UT,Salt Lake,40.6716,-111.9428,y15;UT,Salt Lake,40.6716,-111.9428,y15;UT,Salt Lake,40.6716,-111.9428,y15;UT,Salt Lake,40.6716,-111.9428,y15
-Salt Lake Griffins|UT,Salt Lake,40.7308,-111.8558,y11,Westminster University;UT,Salt Lake,40.7308,-111.8558,y11,Westminster University;UT,Salt Lake,40.7308,-111.8558,y11,Westminster University;UT,Salt Lake,40.7308,-111.8558,y11,Westminster University
-Sacred Heart Seminary and School of Theology|WI,Milwaukee,42.9108,-88.0444,y8;WI,Milwaukee,42.9108,-88.0444,y8;WI,Milwaukee,42.9108,-88.0444,y8;WI,Milwaukee,42.9108,-88.0444,y8
-Santiago Canyon College|CA,Orange,33.7954,-117.7668,y14;CA,Orange,33.7954,-117.7668,y14;CA,Orange,33.7954,-117.7668,y14;CA,Orange,33.7954,-117.7668,y14
-Sandersville Regional Technical Institute|GA,Washington,32.9967,-82.8396,y11,Oconee Fall Line Technical College;GA,Washington,32.9967,-82.8396,y11,Oconee Fall Line Technical College;GA,Washington,32.9967,-82.8396,y11,Oconee Fall Line Technical College;GA,Washington,32.9967,-82.8396,y11,Oconee Fall Line Technical College
-Saginaw Chippewa Tribal College|MI,Isabella,43.6121,-84.7311,y8;MI,Isabella,43.6121,-84.7311,y8;MI,Isabella,43.6121,-84.7311,y8;MI,Isabella,43.6121,-84.7311,y8
-SABER College|FL,Miami-Dade,25.7715,-80.2613,y8;FL,Miami-Dade,25.7715,-80.2613,y8;FL,Miami-Dade,25.7715,-80.2613,y8;FL,Miami-Dade,25.7715,-80.2613,y8
-Sanford Burnham Prebys Medical Discovery Institute|CA,San Diego,32.9001,-117.2417,y8;CA,San Diego,32.9001,-117.2417,y8;CA,San Diego,32.9001,-117.2417,y8;CA,San Diego,32.9001,-117.2417,y8
-Sattler College|MA,Suffolk,42.3606,-71.0621,y8;MA,Suffolk,42.3606,-71.0621,y8;MA,Suffolk,42.3606,-71.0621,y8;MA,Suffolk,42.3606,-71.0621,y8
-Satulah Mountain|NC,Macon,35.0425,-83.1982,z9;NC,Macon,35.0425,-83.1982,z9;NC,Macon,35.0425,-83.1982,z9;NC,Macon,35.0425,-83.1982,z9
-Salisbury Railroad Corridor|NC,Rowan,35.6685,-80.4649,z9;NC,Rowan,35.6685,-80.4649,z9;NC,Rowan,35.6685,-80.4649,z9;NC,Rowan,35.6685,-80.4649,z9
-Salisbury VA Hospital|NC,Rowan,35.6843,-80.4879,z9;NC,Rowan,35.6843,-80.4879,z9;NC,Rowan,35.6843,-80.4879,z9;NC,Rowan,35.6843,-80.4879,z9
-Sacramento Air Depot|CA,Sacramento,38.6591,-121.3881,z9;CA,Sacramento,38.6591,-121.3881,z9;CA,Sacramento,38.6591,-121.3881,z9
-Sacramento Northern Railway|CA,Solano,38.2174,-121.8605,z9;CA,Solano,38.2174,-121.8605,z9;CA,Solano,38.2174,-121.8605,z9
-Sacramento Shops|CA,Sacramento,38.5875,-121.5000,z9;CA,Sacramento,38.5875,-121.5000,z9;CA,Sacramento,38.5875,-121.5000,z9
-San Francisco Civic Center|CA,San Francisco,37.7792,-122.4170,z9;CA,San Francisco,37.7792,-122.4170,z9;CA,San Francisco,37.7792,-122.4170,z9
-San Jose Downtown|CA,Santa Clara,37.3360,-121.8885,z9;CA,Santa Clara,37.3360,-121.8885,z9;CA,Santa Clara,37.3360,-121.8885,z9
-San Juan Bautista Plaza|CA,San Benito,36.8458,-121.5357,z9;CA,San Benito,36.8458,-121.5357,z9;CA,San Benito,36.8458,-121.5357,z9
-Santa Cruz Downtown|CA,Santa Cruz,36.9708,-122.0407,z9;CA,Santa Cruz,36.9708,-122.0407,z9;CA,Santa Cruz,36.9708,-122.0407,z9
-Sackets Harbor Village|NY,Jefferson,43.9472,-76.1195,z9;NY,Jefferson,43.9472,-76.1195,z9;NY,Jefferson,43.9472,-76.1195,z9
-Salem Avenue-Roanoke Automotive|VA,Roanoke (city),37.2722,-79.9505,z9;VA,Roanoke (city),37.2722,-79.9505,z9;VA,Roanoke (city),37.2722,-79.9505,z9
-Saxis Island|VA,Accomack,37.9276,-75.7196,z9;VA,Accomack,37.9276,-75.7196,z9;VA,Accomack,37.9276,-75.7196,z9
+Samford University|AL,Jefferson,33.4641,-86.7918,y13
+SAU Tech|AR,Ouachita,33.6284,-92.7216,y8,Southern Arkansas University Tech
+SAUT|AR,Ouachita,33.6284,-92.7216,y8,Southern Arkansas University Tech
+Sacramento State|CA,Sacramento,38.5594,-121.4235,y15,California State University Sacramento
+San Diego Christian College|CA,San Diego,32.8435,-116.9781,y8
+San Francisco Bay University|CA,Alameda,37.4851,-121.9279,y8
+Santa Ana College|CA,Orange,33.7593,-117.8876,y15
+SAC|CA,Orange,33.7593,-117.8876,y15,Santa Ana College;MI,Jackson,42.2066,-84.5561,y11,Spring Arbor University
+Sacramento City College|CA,Sacramento,38.5411,-121.4911,y14
+Sacramento City|CA,Sacramento,38.5411,-121.4911,y14,Sacramento City College
+Saddleback College|CA,Orange,33.5533,-117.6656,y15
+Samuel Merritt University|CA,Alameda,37.8203,-122.2663,y11
+San Diego City College|CA,San Diego,32.7174,-117.1527,y14
+San Diego Mesa College|CA,San Diego,32.8038,-117.1692,y14
+San Diego Miramar College|CA,San Diego,32.9098,-117.1203,y14
+San Diego State University|CA,San Diego,32.7752,-117.0712,y15
+San Francisco Conservatory of Music|CA,San Francisco,37.7755,-122.4203,y8
+San Francisco State University|CA,San Francisco,37.7212,-122.4768,y15
+San Joaquin College of Law|CA,Fresno,36.8245,-119.6977,y8
+San Joaquin Delta College|CA,San Joaquin,37.9956,-121.3176,y15
+San Joaquin Delta|CA,San Joaquin,37.9956,-121.3176,y15,San Joaquin Delta College
+San Joaquin Delta Community College District|CA,San Joaquin,37.9956,-121.3176,y15,San Joaquin Delta College
+San Jose City College|CA,Santa Clara,37.3158,-121.9262,y13
+San Jose State University|CA,Santa Clara,37.3366,-121.8806,y15
+Santa Barbara City College|CA,Santa Barbara,34.4068,-119.6980,y14
+Santa Clara University|CA,Santa Clara,37.3484,-121.9378,y13
+Santa Monica College|CA,Los Angeles,34.0170,-118.4698,y15
+Santa Rosa Junior College|CA,Sonoma,38.4571,-122.7190,y14
+Saybrook University|CA,Los Angeles,34.1531,-118.1522,y11
+San Bernardino Valley College|CA,San Bernardino,34.0864,-117.3132,y14
+Santa Fe College|FL,Alachua,29.6810,-82.4331,y14
+Savannah Technical College|GA,Chatham,32.0232,-81.1148,y11
+Savannah Tech|GA,Chatham,32.0232,-81.1148,y11,Savannah Technical College
+Savannah College of Art and Design|GA,Chatham,32.0730,-81.0940,y14
+Savannah State University|GA,Chatham,32.0248,-81.0634,y11
+Sarah Hartman Womenâs College of Touro at HTC|IL,Cook,42.0101,-87.7609,y8,Hebrew Theological College
+Sauk Valley Community College|IL,Lee,41.8177,-89.5965,y11
+SACN|IL,Winnebago,42.3101,-88.9920,y8,Saint Anthony College of Nursing
+Salina Area Technical College|KS,Saline,38.7936,-97.6369,y11
+Salina Tech|KS,Saline,38.7936,-97.6369,y11,Salina Area Technical College
+Salisbury University|MD,Wicomico,38.3465,-75.6048,y13
+Salem State University|MA,Essex,42.5036,-70.8902,y13
+Sacred Heart Major Seminary|MI,Wayne,42.3752,-83.1117,y8
+Sacred Heart Seminary|MI,Wayne,42.3752,-83.1117,y8,Sacred Heart Major Seminary
+Saginaw Valley State University|MI,Saginaw,43.5118,-83.9643,y13
+SAU|MI,Jackson,42.2066,-84.5561,y11,Spring Arbor University;NC,Scotland,34.7456,-79.4786,y8,St. Andrews University
+Salish Kootenai College|MT,Lake,47.5986,-114.1116,y8
+Salem Community College|NJ,Salem,39.6988,-75.4701,y11
+Salem County College|NJ,Salem,39.6988,-75.4701,y11,Salem Community College
+Salem College|NJ,Salem,39.6988,-75.4701,y11,Salem Community College;NC,Forsyth,36.0863,-80.2413,y8
+San Juan College|NM,San Juan,36.7704,-108.1695,y13
+San Juan Community College|NM,San Juan,36.7704,-108.1695,y13,San Juan College
+Santa Fe Community College|NM,Santa Fe,35.6059,-105.9981,y11
+Samaritan Hospital School of Nursing|NY,Rensselaer,42.7429,-73.6762,y8
+Sarah Lawrence College|NY,Westchester,40.9355,-73.8437,y11
+Sampson Community College|NC,Sampson,34.9905,-78.3601,y11
+Sandhills Community College|NC,Moore,35.2201,-79.4064,y11
+Sandhills|NC,Moore,35.2201,-79.4064,y11,Sandhills Community College
+Salus University|PA,Montgomery,40.0858,-75.1295,y11
+Salve Regina University|RI,Newport,41.4715,-71.3012,y11
+Sam Houston State University|TX,Walker,30.7147,-95.5462,y15
+San Antonio College|TX,Bexar,29.4463,-98.4976,y14
+San Jacinto Community College|TX,Harris,29.6600,-95.1147,y15
+San Jacinto College|TX,Harris,29.6600,-95.1147,y15,San Jacinto Community College
+SAGU|TX,Ellis,32.4044,-96.8535,y11,Nelson University
+Salt Lake Community College|UT,Salt Lake,40.6716,-111.9428,y15
+Salt Lake Griffins|UT,Salt Lake,40.7308,-111.8558,y11,Westminster University
+Sacred Heart Seminary and School of Theology|WI,Milwaukee,42.9108,-88.0444,y8
+Santiago Canyon College|CA,Orange,33.7954,-117.7668,y14
+Sandersville Regional Technical Institute|GA,Washington,32.9967,-82.8396,y11,Oconee Fall Line Technical College
+Saginaw Chippewa Tribal College|MI,Isabella,43.6121,-84.7311,y8
+SABER College|FL,Miami-Dade,25.7715,-80.2613,y8
+Sanford Burnham Prebys Medical Discovery Institute|CA,San Diego,32.9001,-117.2417,y8
+Sattler College|MA,Suffolk,42.3606,-71.0621,y8
+Satulah Mountain|NC,Macon,35.0425,-83.1982,z9
+Salisbury Railroad Corridor|NC,Rowan,35.6685,-80.4649,z9
+Salisbury VA Hospital|NC,Rowan,35.6843,-80.4879,z9
+Sacramento Air Depot|CA,Sacramento,38.6591,-121.3881,z9
+Sacramento Northern Railway|CA,Solano,38.2174,-121.8605,z9
+Sacramento Shops|CA,Sacramento,38.5875,-121.5000,z9
+San Francisco Civic Center|CA,San Francisco,37.7792,-122.4170,z9
+San Jose Downtown|CA,Santa Clara,37.3360,-121.8885,z9
+San Juan Bautista Plaza|CA,San Benito,36.8458,-121.5357,z9
+Santa Cruz Downtown|CA,Santa Cruz,36.9708,-122.0407,z9
+Sackets Harbor Village|NY,Jefferson,43.9472,-76.1195,z9
+Salem Avenue-Roanoke Automotive|VA,Roanoke (city),37.2722,-79.9505,z9
+Saxis Island|VA,Accomack,37.9276,-75.7196,z9

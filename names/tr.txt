@@ -107,7 +107,7 @@ Trap|NC,Bertie,36.2068,-76.8708,0
 Trap Corner|ME,Oxford,44.3315,-70.5553,0
 Trap Hill|WV,Raleigh,37.7829,-81.3434,0
 Trap Rock|PA,Berks,40.2473,-75.8258,0;PA,Berks,40.2486,-75.8212,0
-Traphill|NC,Wilkes,36.3465,-81.0326,0;NC,Wilkes,36.3453,-81.0230,z9;NC,Wilkes,36.3453,-81.0230,z9;NC,Wilkes,36.3453,-81.0230,z9;NC,Wilkes,36.3453,-81.0230,z9
+Traphill|NC,Wilkes,36.3465,-81.0326,0;NC,Wilkes,36.3453,-81.0230,z9
 Trapnell|FL,Hillsborough,27.9670,-82.1045,0
 Trapnell Acres|FL,Hillsborough,27.9683,-82.0607,0
 Trapnell East|FL,Hillsborough,27.9663,-82.1025,0
@@ -241,7 +241,7 @@ Trent Manor|PA,Montgomery,40.1223,-75.4058,0
 Trent Shores|NC,Craven,35.0760,-77.0708,0
 Trent Valley|TN,Hancock,36.4976,-83.1921,0
 Trent Woods|NC,Craven,35.0821,-77.0863,12
-Trenton|AL,Jackson,34.7448,-86.2517,0;AR,Phillips,34.4998,-90.8654,0;CA,Sonoma,38.4852,-122.8519,0;FL,Gilchrist,29.6133,-82.8176,11;GA,Dade,34.8720,-85.5091,11;IA,Henry,41.0617,-91.6374,8;IL,Clinton,38.6056,-89.6820,11;IN,Blackford,40.4500,-85.2389,0;KS,Saline,38.8869,-97.6492,0;KY,Todd,36.7239,-87.2628,8;LA,De Soto,31.9502,-93.7193,0;MD,Baltimore,39.5790,-76.8078,0;ME,Hancock,44.4390,-68.3700,0;MI,Wayne,42.1395,-83.1783,14;MO,Grundy,40.0789,-93.6166,12;MS,Smith,32.1693,-89.6109,0;NC,Jones,35.0671,-77.3527,8;ND,Williams,48.0706,-103.8369,9;NE,Hitchcock,40.1756,-101.0129,9;NJ,Mercer,40.2171,-74.7429,16;OH,Butler,39.4809,-84.4577,14;PA,Schuylkill,40.8381,-76.0905,0;SC,Edgefield,33.7440,-81.8407,9;TN,Gibson,35.9806,-88.9415,12;TX,Fannin,33.4307,-96.3386,10;UT,Cache,41.9177,-111.9424,9;WI,Pierce,44.6039,-92.5649,0;NC,Jones,35.0615,-77.3598,z9;NC,Jones,35.0615,-77.3598,z9;NC,Jones,35.0615,-77.3598,z9;NC,Jones,35.0615,-77.3598,z9
+Trenton|AL,Jackson,34.7448,-86.2517,0;AR,Phillips,34.4998,-90.8654,0;CA,Sonoma,38.4852,-122.8519,0;FL,Gilchrist,29.6133,-82.8176,11;GA,Dade,34.8720,-85.5091,11;IA,Henry,41.0617,-91.6374,8;IL,Clinton,38.6056,-89.6820,11;IN,Blackford,40.4500,-85.2389,0;KS,Saline,38.8869,-97.6492,0;KY,Todd,36.7239,-87.2628,8;LA,De Soto,31.9502,-93.7193,0;MD,Baltimore,39.5790,-76.8078,0;ME,Hancock,44.4390,-68.3700,0;MI,Wayne,42.1395,-83.1783,14;MO,Grundy,40.0789,-93.6166,12;MS,Smith,32.1693,-89.6109,0;NC,Jones,35.0671,-77.3527,8;ND,Williams,48.0706,-103.8369,9;NE,Hitchcock,40.1756,-101.0129,9;NJ,Mercer,40.2171,-74.7429,16;OH,Butler,39.4809,-84.4577,14;PA,Schuylkill,40.8381,-76.0905,0;SC,Edgefield,33.7440,-81.8407,9;TN,Gibson,35.9806,-88.9415,12;TX,Fannin,33.4307,-96.3386,10;UT,Cache,41.9177,-111.9424,9;WI,Pierce,44.6039,-92.5649,0;NC,Jones,35.0615,-77.3598,z9
 Trenton Acres Colonia|TX,Hidalgo,26.2573,-98.1464,0
 Trenton Corners|IL,Knox,40.9081,-90.1140,0
 Trenton Falls|NY,Oneida,43.2715,-75.1602,0
@@ -364,7 +364,7 @@ Trinchera|CO,Las Animas,37.0422,-104.0475,0
 Trindle Springs|PA,Cumberland,40.2065,-77.0233,0
 Trine|MT,Phillips,47.7925,-108.3451,x
 Trinidad|CA,Humboldt,41.0593,-124.1431,8;CO,Las Animas,37.1695,-104.5005,13;DC,District of Columbia,38.9057,-76.9844,0;TX,Henderson,32.1440,-96.0911,10;WA,Grant,47.2299,-120.0006,0
-Trinity|AL,Calhoun,33.5895,-85.8689,0;AL,Dallas,32.4468,-87.3828,0;AL,Morgan,34.6068,-87.0883,11;DE,Sussex,38.6246,-75.1866,0;FL,Pasco,28.1808,-82.6818,12;GA,Liberty,31.9299,-81.5565,0;IN,Jay,40.5425,-84.8486,0;KY,Lawrence,38.2175,-82.7407,x;KY,Lewis,38.6670,-83.6163,0;LA,Catahoula,31.6321,-91.8110,0;MD,Caroline,38.9379,-75.8785,0;MD,Wicomico,38.2887,-75.8330,0;MD,Wicomico,38.2937,-75.7463,0;MO,Adair,40.3403,-92.4510,x;MS,DeSoto,34.8093,-90.1754,0;MS,Lowndes,33.3460,-88.4623,x;MT,Lewis and Clark,46.7694,-112.2175,x;NC,Randolph,35.8946,-79.9909,13;NC,Union,34.8499,-80.5309,0;NV,Churchill,39.9449,-118.7479,0;OH,Lorain,41.4481,-82.0004,x;SC,Newberry,34.2490,-81.7357,0;TN,Humphreys,36.1637,-87.8309,0;TN,Williamson,35.9103,-86.7539,0;TX,Trinity,30.9452,-95.3755,11;VA,Botetourt,37.4560,-79.8898,0;WA,Chelan,48.0746,-120.8526,0;TX,Bexar,29.4627,-98.4819,y11,Trinity University;NC,Durham,36.0071,-78.9101,z9;TX,Bexar,29.4627,-98.4819,y11,Trinity University;NC,Durham,36.0071,-78.9101,z9;TX,Bexar,29.4627,-98.4819,y11,Trinity University;NC,Durham,36.0071,-78.9101,z9;TX,Bexar,29.4627,-98.4819,y11,Trinity University;NC,Durham,36.0071,-78.9101,z9
+Trinity|AL,Calhoun,33.5895,-85.8689,0;AL,Dallas,32.4468,-87.3828,0;AL,Morgan,34.6068,-87.0883,11;DE,Sussex,38.6246,-75.1866,0;FL,Pasco,28.1808,-82.6818,12;GA,Liberty,31.9299,-81.5565,0;IN,Jay,40.5425,-84.8486,0;KY,Lawrence,38.2175,-82.7407,x;KY,Lewis,38.6670,-83.6163,0;LA,Catahoula,31.6321,-91.8110,0;MD,Caroline,38.9379,-75.8785,0;MD,Wicomico,38.2887,-75.8330,0;MD,Wicomico,38.2937,-75.7463,0;MO,Adair,40.3403,-92.4510,x;MS,DeSoto,34.8093,-90.1754,0;MS,Lowndes,33.3460,-88.4623,x;MT,Lewis and Clark,46.7694,-112.2175,x;NC,Randolph,35.8946,-79.9909,13;NC,Union,34.8499,-80.5309,0;NV,Churchill,39.9449,-118.7479,0;OH,Lorain,41.4481,-82.0004,x;SC,Newberry,34.2490,-81.7357,0;TN,Humphreys,36.1637,-87.8309,0;TN,Williamson,35.9103,-86.7539,0;TX,Trinity,30.9452,-95.3755,11;VA,Botetourt,37.4560,-79.8898,0;WA,Chelan,48.0746,-120.8526,0;TX,Bexar,29.4627,-98.4819,y11,Trinity University;NC,Durham,36.0071,-78.9101,z9
 Trinity Alps|CA,Trinity,40.8574,-122.8903,0
 Trinity Center|CA,Trinity,40.9832,-122.6997,12
 Trinity County|CA,,40.651,-123.113,c;TX,,31.089,-95.136,c
@@ -488,7 +488,7 @@ Trower|VA,Accomack,37.6060,-75.7419,0
 Troxel|IL,Kane,41.8342,-88.5965,0;MD,Frederick,39.7065,-77.3358,0
 Troxelville|PA,Snyder,40.8031,-77.2053,9
 Troxlers Mill|NC,Guilford,36.0404,-79.6828,0
-Troy|AL,Pike,31.8088,-85.9700,14;AL,Sumter,32.3679,-88.0425,x;AR,Drew,33.4229,-91.5829,x;AR,Ouachita,33.5010,-93.0871,0;AZ,Pinal,33.1437,-110.8993,0;CA,Placer,39.3116,-120.4630,0;IA,Davis,40.7486,-92.2027,0;IA,Lucas,41.0367,-93.4258,x;ID,Latah,46.7368,-116.7696,10;IL,Fulton,40.6909,-90.3351,x;IL,Madison,38.7292,-89.8832,14;IN,Perry,37.9953,-86.7978,9;KS,Doniphan,39.7831,-95.0900,10;KY,Woodford,37.9101,-84.6947,0;LA,East Feliciana,30.9949,-90.8873,x;LA,Tensas,31.8127,-91.4510,0;ME,Waldo,44.6648,-69.2409,0;MI,Newaygo,43.7431,-86.0192,0;MI,Oakland,42.6056,-83.1499,16;MN,Winona,43.8708,-92.0679,0;MO,Lincoln,38.9795,-90.9807,14;MS,Pontotoc,34.1190,-88.8851,0;MT,Lincoln,48.4633,-115.8896,10;NC,Montgomery,35.3585,-79.8945,12;NH,Cheshire,42.8240,-72.1812,10;NV,Nye,38.3430,-115.5745,x;NY,Rensselaer,42.7284,-73.6918,16;OH,Miami,40.0395,-84.2033,15;OK,Johnston,34.3273,-96.7817,0;OR,Wallowa,45.9468,-117.4516,0;PA,Bradford,41.7859,-76.7880,10;PA,Clearfield,40.9151,-78.2164,0;PA,Jefferson,41.1176,-79.1931,0;SC,Greenwood,33.9876,-82.2979,6;SD,Grant,45.0375,-96.8653,0;TN,Obion,36.3387,-89.1640,10;TX,Bell,31.2068,-97.3028,12;VA,Fluvanna,37.9510,-78.2464,0;VT,Orleans,44.9014,-72.4015,9;WI,Walworth,42.7789,-88.4448,0;WV,Gilmer,39.0198,-80.7632,0;NC,Montgomery,35.3610,-79.8934,z9;NC,Montgomery,35.3610,-79.8934,z9;NC,Montgomery,35.3610,-79.8934,z9;NC,Montgomery,35.3610,-79.8934,z9
+Troy|AL,Pike,31.8088,-85.9700,14;AL,Sumter,32.3679,-88.0425,x;AR,Drew,33.4229,-91.5829,x;AR,Ouachita,33.5010,-93.0871,0;AZ,Pinal,33.1437,-110.8993,0;CA,Placer,39.3116,-120.4630,0;IA,Davis,40.7486,-92.2027,0;IA,Lucas,41.0367,-93.4258,x;ID,Latah,46.7368,-116.7696,10;IL,Fulton,40.6909,-90.3351,x;IL,Madison,38.7292,-89.8832,14;IN,Perry,37.9953,-86.7978,9;KS,Doniphan,39.7831,-95.0900,10;KY,Woodford,37.9101,-84.6947,0;LA,East Feliciana,30.9949,-90.8873,x;LA,Tensas,31.8127,-91.4510,0;ME,Waldo,44.6648,-69.2409,0;MI,Newaygo,43.7431,-86.0192,0;MI,Oakland,42.6056,-83.1499,16;MN,Winona,43.8708,-92.0679,0;MO,Lincoln,38.9795,-90.9807,14;MS,Pontotoc,34.1190,-88.8851,0;MT,Lincoln,48.4633,-115.8896,10;NC,Montgomery,35.3585,-79.8945,12;NH,Cheshire,42.8240,-72.1812,10;NV,Nye,38.3430,-115.5745,x;NY,Rensselaer,42.7284,-73.6918,16;OH,Miami,40.0395,-84.2033,15;OK,Johnston,34.3273,-96.7817,0;OR,Wallowa,45.9468,-117.4516,0;PA,Bradford,41.7859,-76.7880,10;PA,Clearfield,40.9151,-78.2164,0;PA,Jefferson,41.1176,-79.1931,0;SC,Greenwood,33.9876,-82.2979,6;SD,Grant,45.0375,-96.8653,0;TN,Obion,36.3387,-89.1640,10;TX,Bell,31.2068,-97.3028,12;VA,Fluvanna,37.9510,-78.2464,0;VT,Orleans,44.9014,-72.4015,9;WI,Walworth,42.7789,-88.4448,0;WV,Gilmer,39.0198,-80.7632,0;NC,Montgomery,35.3610,-79.8934,z9
 Troy Center|ME,Waldo,44.6826,-69.2567,0;PA,Crawford,41.6426,-79.8259,0;WI,Walworth,42.8097,-88.4651,0
 Troy Crossing|IL,Madison,38.7056,-89.9570,0
 Troy Farms|OH,Delaware,40.3097,-83.1156,0
@@ -545,7 +545,7 @@ Truittsburg|PA,Clarion,41.0623,-79.2839,0
 Trujillo|CO,Archuleta,37.1006,-107.0470,0;NM,San Miguel,35.5348,-104.6914,0
 Trull|AR,Union,33.1476,-92.8354,0;CA,San Joaquin,37.9385,-121.5016,0
 Truly|MT,Cascade,47.3558,-111.4414,0
-Truman|MN,Martin,43.8277,-94.4372,10;PA,Cameron,41.4770,-78.3686,0;WI,Lafayette,42.7194,-90.2298,0;MO,Adair,40.1883,-92.5817,y11,Truman State University;MO,Adair,40.1883,-92.5817,y11,Truman State University;MO,Adair,40.1883,-92.5817,y11,Truman State University;MO,Adair,40.1883,-92.5817,y11,Truman State University
+Truman|MN,Martin,43.8277,-94.4372,10;PA,Cameron,41.4770,-78.3686,0;WI,Lafayette,42.7194,-90.2298,0;MO,Adair,40.1883,-92.5817,y11,Truman State University
 Truman Corners|MO,Jackson,38.9081,-94.5197,0
 Trumann|AR,Poinsett,35.6737,-90.5073,13
 Trumansburg|NY,Tompkins,42.5423,-76.6661,11
@@ -584,46 +584,46 @@ Tryons Corners|NY,Livingston,42.8173,-77.9417,0
 Tryonville|NY,Niagara,43.2633,-78.9533,0;PA,Crawford,41.7017,-79.7848,0
 Trythall|PA,Chester,40.1801,-75.7521,0
 Tryus|MS,Lawrence,31.6916,-90.1993,0
-Trenholm State|AL,Montgomery,32.3501,-86.3431,y11,H Councill Trenholm State Community College;AL,Montgomery,32.3501,-86.3431,y11,H Councill Trenholm State Community College;AL,Montgomery,32.3501,-86.3431,y11,H Councill Trenholm State Community College;AL,Montgomery,32.3501,-86.3431,y11,H Councill Trenholm State Community College
-Troy University|AL,Pike,31.7996,-85.9580,y14;AL,Pike,31.7996,-85.9580,y14;AL,Pike,31.7996,-85.9580,y14;AL,Pike,31.7996,-85.9580,y14
-Trinity Law School|CA,Orange,33.7661,-117.8521,y8;CA,Orange,33.7661,-117.8521,y8;CA,Orange,33.7661,-117.8521,y8;CA,Orange,33.7661,-117.8521,y8
-Trinity Life Bible College|CA,Sacramento,38.6452,-121.3626,y8,Epic Bible College & Graduate School;CA,Sacramento,38.6452,-121.3626,y8,Epic Bible College & Graduate School;CA,Sacramento,38.6452,-121.3626,y8,Epic Bible College & Graduate School;CA,Sacramento,38.6452,-121.3626,y8,Epic Bible College & Graduate School
-Trinidad State College|CO,Las Animas,37.1721,-104.5135,y11;CO,Las Animas,37.1721,-104.5135,y11;CO,Las Animas,37.1721,-104.5135,y11;CO,Las Animas,37.1721,-104.5135,y11
-Trinity College|CT,Capitol,41.7475,-72.6909,y11;DC,District of Columbia,38.9274,-77.0043,y11,Trinity Washington University;IL,Rock Island,41.4849,-90.5689,y8,Trinity College of Nursing & Health Sciences;CT,Capitol,41.7475,-72.6909,y11;DC,District of Columbia,38.9274,-77.0043,y11,Trinity Washington University;IL,Rock Island,41.4849,-90.5689,y8,Trinity College of Nursing & Health Sciences;CT,Capitol,41.7475,-72.6909,y11;DC,District of Columbia,38.9274,-77.0043,y11,Trinity Washington University;IL,Rock Island,41.4849,-90.5689,y8,Trinity College of Nursing & Health Sciences;CT,Capitol,41.7475,-72.6909,y11;DC,District of Columbia,38.9274,-77.0043,y11,Trinity Washington University;IL,Rock Island,41.4849,-90.5689,y8,Trinity College of Nursing & Health Sciences
-Trinity Washington University|DC,District of Columbia,38.9274,-77.0043,y11;DC,District of Columbia,38.9274,-77.0043,y11;DC,District of Columbia,38.9274,-77.0043,y11;DC,District of Columbia,38.9274,-77.0043,y11
-Trinity Baptist College|FL,Duval,30.3112,-81.7963,y8;FL,Duval,30.3112,-81.7963,y8;FL,Duval,30.3112,-81.7963,y8;FL,Duval,30.3112,-81.7963,y8
-Trinity College of Florida|FL,Pasco,28.1947,-82.6783,y8;FL,Pasco,28.1947,-82.6783,y8;FL,Pasco,28.1947,-82.6783,y8;FL,Pasco,28.1947,-82.6783,y8
-Truett McConnell University|GA,White,34.5963,-83.7489,y11;GA,White,34.5963,-83.7489,y11;GA,White,34.5963,-83.7489,y11;GA,White,34.5963,-83.7489,y11
-Trinity College of Nursing & Health Sciences|IL,Rock Island,41.4849,-90.5689,y8;IL,Rock Island,41.4849,-90.5689,y8;IL,Rock Island,41.4849,-90.5689,y8;IL,Rock Island,41.4849,-90.5689,y8
-Trinity College of Nursing|IL,Rock Island,41.4849,-90.5689,y8,Trinity College of Nursing & Health Sciences;IL,Rock Island,41.4849,-90.5689,y8,Trinity College of Nursing & Health Sciences;IL,Rock Island,41.4849,-90.5689,y8,Trinity College of Nursing & Health Sciences;IL,Rock Island,41.4849,-90.5689,y8,Trinity College of Nursing & Health Sciences
-Trinity Christian College|IL,Cook,41.6677,-87.7840,y8;IL,Cook,41.6677,-87.7840,y8;IL,Cook,41.6677,-87.7840,y8;IL,Cook,41.6677,-87.7840,y8
-Trinity International University-Illinois|IL,Lake,42.1979,-87.8809,y8;IL,Lake,42.1979,-87.8809,y8;IL,Lake,42.1979,-87.8809,y8;IL,Lake,42.1979,-87.8809,y8
-Triton College|IL,Cook,41.9161,-87.8411,y13;IL,Cook,41.9161,-87.8411,y13;IL,Cook,41.9161,-87.8411,y13;IL,Cook,41.9161,-87.8411,y13
-Trine University|IN,Steuben,41.6325,-85.0080,y11;IN,Steuben,41.6325,-85.0080,y11;IN,Steuben,41.6325,-85.0080,y11;IN,Steuben,41.6325,-85.0080,y11
-Transylvania University|KY,Fayette,38.0530,-84.4932,y11;KY,Fayette,38.0530,-84.4932,y11;KY,Fayette,38.0530,-84.4932,y11;KY,Fayette,38.0530,-84.4932,y11
-Truman State University|MO,Adair,40.1883,-92.5817,y11;MO,Adair,40.1883,-92.5817,y11;MO,Adair,40.1883,-92.5817,y11;MO,Adair,40.1883,-92.5817,y11
-Truckee Meadows Community College|NV,Washoe,39.5714,-119.7970,y14;NV,Washoe,39.5714,-119.7970,y14;NV,Washoe,39.5714,-119.7970,y14;NV,Washoe,39.5714,-119.7970,y14
-Trocaire College|NY,Erie,42.8467,-78.8124,y11;NY,Erie,42.8467,-78.8124,y11;NY,Erie,42.8467,-78.8124,y11;NY,Erie,42.8467,-78.8124,y11
-Trocaire|NY,Erie,42.8467,-78.8124,y11,Trocaire College;NY,Erie,42.8467,-78.8124,y11,Trocaire College;NY,Erie,42.8467,-78.8124,y11,Trocaire College;NY,Erie,42.8467,-78.8124,y11,Trocaire College
-Trocare|NY,Erie,42.8467,-78.8124,y11,Trocaire College;NY,Erie,42.8467,-78.8124,y11,Trocaire College;NY,Erie,42.8467,-78.8124,y11,Trocaire College;NY,Erie,42.8467,-78.8124,y11,Trocaire College
-Troc|NY,Erie,42.8467,-78.8124,y11,Trocaire College;NY,Erie,42.8467,-78.8124,y11,Trocaire College;NY,Erie,42.8467,-78.8124,y11,Trocaire College;NY,Erie,42.8467,-78.8124,y11,Trocaire College
-Tri-County Community College|NC,Clay,35.0670,-83.9665,y11;NC,Clay,35.0670,-83.9665,y11;NC,Clay,35.0670,-83.9665,y11;NC,Clay,35.0670,-83.9665,y11
-Trinity Bible College and Graduate School|ND,Dickey,46.0010,-98.5179,y8;ND,Dickey,46.0010,-98.5179,y8;ND,Dickey,46.0010,-98.5179,y8;ND,Dickey,46.0010,-98.5179,y8
-Tri-State Bible College|OH,Lawrence,38.4262,-82.5799,y8;OH,Lawrence,38.4262,-82.5799,y8;OH,Lawrence,38.4262,-82.5799,y8;OH,Lawrence,38.4262,-82.5799,y8
-Treasure Valley Community College|OR,Malheur,44.0208,-116.9745,y11;OR,Malheur,44.0208,-116.9745,y11;OR,Malheur,44.0208,-116.9745,y11;OR,Malheur,44.0208,-116.9745,y11
-Trinity Anglican Seminary|PA,Beaver,40.5934,-80.2302,y8;PA,Beaver,40.5934,-80.2302,y8;PA,Beaver,40.5934,-80.2302,y8;PA,Beaver,40.5934,-80.2302,y8
-Tri-County Technical College|SC,Anderson,34.6419,-82.7920,y13;SC,Anderson,34.6419,-82.7920,y13;SC,Anderson,34.6419,-82.7920,y13;SC,Anderson,34.6419,-82.7920,y13
-Tri-County Tech|SC,Anderson,34.6419,-82.7920,y13,Tri-County Technical College;SC,Anderson,34.6419,-82.7920,y13,Tri-County Technical College;SC,Anderson,34.6419,-82.7920,y13,Tri-County Technical College;SC,Anderson,34.6419,-82.7920,y13,Tri-County Technical College
-Trident Technical College|SC,Charleston,32.9288,-80.0313,y14;SC,Charleston,32.9288,-80.0313,y14;SC,Charleston,32.9288,-80.0313,y14;SC,Charleston,32.9288,-80.0313,y14
-Trevecca Nazarene University|TN,Davidson,36.1413,-86.7542,y11;TN,Davidson,36.1413,-86.7542,y11;TN,Davidson,36.1413,-86.7542,y11;TN,Davidson,36.1413,-86.7542,y11
-Trinity Valley Community College|TX,Henderson,32.1966,-95.8585,y13;TX,Henderson,32.1966,-95.8585,y13;TX,Henderson,32.1966,-95.8585,y13;TX,Henderson,32.1966,-95.8585,y13
-Trinity University|TX,Bexar,29.4627,-98.4819,y11;TX,Bexar,29.4627,-98.4819,y11;TX,Bexar,29.4627,-98.4819,y11;TX,Bexar,29.4627,-98.4819,y11
-Trine University-Regional/Non-Traditional Campuses|IN,Steuben,41.6325,-85.0080,y13;IN,Steuben,41.6325,-85.0080,y13;IN,Steuben,41.6325,-85.0080,y13;IN,Steuben,41.6325,-85.0080,y13
-Trianon|NC,Lenoir,35.2614,-77.5704,z9;NC,Lenoir,35.2614,-77.5704,z9;NC,Lenoir,35.2614,-77.5704,z9;NC,Lenoir,35.2614,-77.5704,z9
-Tribeca East|NY,New York,40.7186,-74.0038,z9;NY,New York,40.7186,-74.0038,z9;NY,New York,40.7186,-74.0038,z9;NY,New York,40.7186,-74.0038,z9
-Tribeca South|NY,New York,40.7158,-74.0077,z9;NY,New York,40.7158,-74.0077,z9;NY,New York,40.7158,-74.0077,z9;NY,New York,40.7158,-74.0077,z9
-Tribeca North|NY,New York,40.7224,-74.0092,z9;NY,New York,40.7224,-74.0092,z9;NY,New York,40.7224,-74.0092,z9;NY,New York,40.7224,-74.0092,z9
-Tribeca West|NY,New York,40.7190,-74.0088,z9;NY,New York,40.7190,-74.0088,z9;NY,New York,40.7190,-74.0088,z9;NY,New York,40.7190,-74.0088,z9
-Trapper Nelson Zoo|FL,Palm Beach,26.9772,-80.1634,z9;FL,Palm Beach,26.9772,-80.1634,z9;FL,Palm Beach,26.9772,-80.1634,z9
-Trapps Mountain Hamlet|NY,Ulster,41.7347,-74.2130,z9;NY,Ulster,41.7347,-74.2130,z9;NY,Ulster,41.7347,-74.2130,z9
-Truxtun|VA,Portsmouth (city),36.8165,-76.3297,z9;VA,Portsmouth (city),36.8165,-76.3297,z9;VA,Portsmouth (city),36.8165,-76.3297,z9
+Trenholm State|AL,Montgomery,32.3501,-86.3431,y11,H Councill Trenholm State Community College
+Troy University|AL,Pike,31.7996,-85.9580,y14
+Trinity Law School|CA,Orange,33.7661,-117.8521,y8
+Trinity Life Bible College|CA,Sacramento,38.6452,-121.3626,y8,Epic Bible College & Graduate School
+Trinidad State College|CO,Las Animas,37.1721,-104.5135,y11
+Trinity College|CT,Capitol,41.7475,-72.6909,y11;DC,District of Columbia,38.9274,-77.0043,y11,Trinity Washington University;IL,Rock Island,41.4849,-90.5689,y8,Trinity College of Nursing & Health Sciences
+Trinity Washington University|DC,District of Columbia,38.9274,-77.0043,y11
+Trinity Baptist College|FL,Duval,30.3112,-81.7963,y8
+Trinity College of Florida|FL,Pasco,28.1947,-82.6783,y8
+Truett McConnell University|GA,White,34.5963,-83.7489,y11
+Trinity College of Nursing & Health Sciences|IL,Rock Island,41.4849,-90.5689,y8
+Trinity College of Nursing|IL,Rock Island,41.4849,-90.5689,y8,Trinity College of Nursing & Health Sciences
+Trinity Christian College|IL,Cook,41.6677,-87.7840,y8
+Trinity International University-Illinois|IL,Lake,42.1979,-87.8809,y8
+Triton College|IL,Cook,41.9161,-87.8411,y13
+Trine University|IN,Steuben,41.6325,-85.0080,y11
+Transylvania University|KY,Fayette,38.0530,-84.4932,y11
+Truman State University|MO,Adair,40.1883,-92.5817,y11
+Truckee Meadows Community College|NV,Washoe,39.5714,-119.7970,y14
+Trocaire College|NY,Erie,42.8467,-78.8124,y11
+Trocaire|NY,Erie,42.8467,-78.8124,y11,Trocaire College
+Trocare|NY,Erie,42.8467,-78.8124,y11,Trocaire College
+Troc|NY,Erie,42.8467,-78.8124,y11,Trocaire College
+Tri-County Community College|NC,Clay,35.0670,-83.9665,y11
+Trinity Bible College and Graduate School|ND,Dickey,46.0010,-98.5179,y8
+Tri-State Bible College|OH,Lawrence,38.4262,-82.5799,y8
+Treasure Valley Community College|OR,Malheur,44.0208,-116.9745,y11
+Trinity Anglican Seminary|PA,Beaver,40.5934,-80.2302,y8
+Tri-County Technical College|SC,Anderson,34.6419,-82.7920,y13
+Tri-County Tech|SC,Anderson,34.6419,-82.7920,y13,Tri-County Technical College
+Trident Technical College|SC,Charleston,32.9288,-80.0313,y14
+Trevecca Nazarene University|TN,Davidson,36.1413,-86.7542,y11
+Trinity Valley Community College|TX,Henderson,32.1966,-95.8585,y13
+Trinity University|TX,Bexar,29.4627,-98.4819,y11
+Trine University-Regional/Non-Traditional Campuses|IN,Steuben,41.6325,-85.0080,y13
+Trianon|NC,Lenoir,35.2614,-77.5704,z9
+Tribeca East|NY,New York,40.7186,-74.0038,z9
+Tribeca South|NY,New York,40.7158,-74.0077,z9
+Tribeca North|NY,New York,40.7224,-74.0092,z9
+Tribeca West|NY,New York,40.7190,-74.0088,z9
+Trapper Nelson Zoo|FL,Palm Beach,26.9772,-80.1634,z9
+Trapps Mountain Hamlet|NY,Ulster,41.7347,-74.2130,z9
+Truxtun|VA,Portsmouth (city),36.8165,-76.3297,z9

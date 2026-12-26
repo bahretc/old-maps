@@ -1,7 +1,7 @@
-NHTI-Concord's Community College|NH,Merrimack,43.2236,-71.5320,y11;NH,Merrimack,43.2236,-71.5320,y11;NH,Merrimack,43.2236,-71.5320,y11;NH,Merrimack,43.2236,-71.5320,y11
-NHTI New Hampshire Technical Institute|NH,Merrimack,43.2236,-71.5320,y11,NHTI-Concord's Community College;NH,Merrimack,43.2236,-71.5320,y11,NHTI-Concord's Community College;NH,Merrimack,43.2236,-71.5320,y11,NHTI-Concord's Community College;NH,Merrimack,43.2236,-71.5320,y11,NHTI-Concord's Community College
-NH Community Technical College - Claremont|NH,Sullivan,43.3990,-72.3331,y8,River Valley Community College;NH,Sullivan,43.3990,-72.3331,y8,River Valley Community College;NH,Sullivan,43.3990,-72.3331,y8,River Valley Community College;NH,Sullivan,43.3990,-72.3331,y8,River Valley Community College
-NH Technical College - Claremont|NH,Sullivan,43.3990,-72.3331,y8,River Valley Community College;NH,Sullivan,43.3990,-72.3331,y8,River Valley Community College;NH,Sullivan,43.3990,-72.3331,y8,River Valley Community College;NH,Sullivan,43.3990,-72.3331,y8,River Valley Community College
-NHSC|ND,Mountrail,47.9833,-102.4728,y8,Nueta Hidatsa Sahnish College;ND,Mountrail,47.9833,-102.4728,y8,Nueta Hidatsa Sahnish College;ND,Mountrail,47.9833,-102.4728,y8,Nueta Hidatsa Sahnish College;ND,Mountrail,47.9833,-102.4728,y8,Nueta Hidatsa Sahnish College
-NHMCCD|TX,Montgomery,30.1874,-95.4881,y15,Lone Star College System;TX,Montgomery,30.1874,-95.4881,y15,Lone Star College System;TX,Montgomery,30.1874,-95.4881,y15,Lone Star College System;TX,Montgomery,30.1874,-95.4881,y15,Lone Star College System
-N Harris Montgomery|TX,Montgomery,30.1874,-95.4881,y15,Lone Star College System;TX,Montgomery,30.1874,-95.4881,y15,Lone Star College System;TX,Montgomery,30.1874,-95.4881,y15,Lone Star College System;TX,Montgomery,30.1874,-95.4881,y15,Lone Star College System
+NHTI-Concord's Community College|NH,Merrimack,43.2236,-71.5320,y11
+NHTI New Hampshire Technical Institute|NH,Merrimack,43.2236,-71.5320,y11,NHTI-Concord's Community College
+NH Community Technical College - Claremont|NH,Sullivan,43.3990,-72.3331,y8,River Valley Community College
+NH Technical College - Claremont|NH,Sullivan,43.3990,-72.3331,y8,River Valley Community College
+NHSC|ND,Mountrail,47.9833,-102.4728,y8,Nueta Hidatsa Sahnish College
+NHMCCD|TX,Montgomery,30.1874,-95.4881,y15,Lone Star College System
+N Harris Montgomery|TX,Montgomery,30.1874,-95.4881,y15,Lone Star College System

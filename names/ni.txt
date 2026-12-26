@@ -1,7 +1,7 @@
 Niagara|KY,Henderson,37.7209,-87.4864,0;NC,Moore,35.2074,-79.3556,0;ND,Grand Forks,47.9964,-97.8704,5;OR,Marion,44.7579,-122.3362,0;PA,Wayne,41.7326,-75.3424,0;VA,Roanoke,37.2551,-79.8725,0;WI,Marinette,45.7713,-87.9948,11
 Niagara County|NY,,43.336,-78.771,c
 Niagara Falls|NY,Niagara,43.0945,-79.0567,16
-Niagara University|NY,Niagara,43.1372,-79.0351,7;NY,Niagara,43.1373,-79.0367,y11;NY,Niagara,43.1373,-79.0367,y11;NY,Niagara,43.1373,-79.0367,y11;NY,Niagara,43.1373,-79.0367,y11
+Niagara University|NY,Niagara,43.1372,-79.0351,7;NY,Niagara,43.1373,-79.0367,y11
 Niangua|MO,Webster,37.3873,-92.8327,9
 Niangua Junction|MO,Webster,37.3967,-92.8449,0
 Niantic|CT,Southeastern Connecticut,41.3254,-72.1931,10;IL,Macon,39.8539,-89.1662,9;MO,Livingston,39.9656,-93.4569,0;PA,Montgomery,40.3790,-75.5716,0
@@ -33,7 +33,7 @@ Nicholasville|GA,Early,31.4041,-84.6699,0;GA,Miller,31.1266,-84.6985,x;GA,Walton
 Nicholia|ID,Lemhi,44.3599,-113.0117,0;MT,Beaverhead,44.5152,-112.8870,x
 Nicholle|LA,St. James,30.0421,-90.8276,x
 Nicholls|GA,Coffee,31.5174,-82.6349,12;LA,Plaquemines,29.4238,-89.5998,x
-Nichols|AL,Bibb,32.8432,-87.2522,x;CA,Contra Costa,38.0413,-121.9880,0;CT,Greater Bridgeport,41.2409,-73.1612,0;FL,Polk,27.8903,-82.0315,0;IA,Muscatine,41.4811,-91.3077,8;KY,Hickman,36.6937,-88.8698,0;LA,Caddo,32.4493,-93.8743,x;MD,Caroline,38.7232,-75.8119,0;MN,Aitkin,46.3269,-93.7850,0;MO,Greene,37.2178,-93.3621,0;MS,Leflore,33.3179,-90.4129,0;MT,Rosebud,46.2639,-106.8167,0;NY,Steuben,42.0092,-77.2653,0;NY,Tioga,42.0217,-76.3669,9;OK,Osage,36.5201,-96.1381,0;SC,Marion,34.2338,-79.1487,8;WI,Outagamie,44.5630,-88.4634,8;MA,Worcester,42.0440,-71.9303,y11,Nichols College;MA,Worcester,42.0440,-71.9303,y11,Nichols College;MA,Worcester,42.0440,-71.9303,y11,Nichols College;MA,Worcester,42.0440,-71.9303,y11,Nichols College
+Nichols|AL,Bibb,32.8432,-87.2522,x;CA,Contra Costa,38.0413,-121.9880,0;CT,Greater Bridgeport,41.2409,-73.1612,0;FL,Polk,27.8903,-82.0315,0;IA,Muscatine,41.4811,-91.3077,8;KY,Hickman,36.6937,-88.8698,0;LA,Caddo,32.4493,-93.8743,x;MD,Caroline,38.7232,-75.8119,0;MN,Aitkin,46.3269,-93.7850,0;MO,Greene,37.2178,-93.3621,0;MS,Leflore,33.3179,-90.4129,0;MT,Rosebud,46.2639,-106.8167,0;NY,Steuben,42.0092,-77.2653,0;NY,Tioga,42.0217,-76.3669,9;OK,Osage,36.5201,-96.1381,0;SC,Marion,34.2338,-79.1487,8;WI,Outagamie,44.5630,-88.4634,8;MA,Worcester,42.0440,-71.9303,y11,Nichols College
 Nichols Corner|RI,Kent,41.6479,-71.4745,0
 Nichols Corners|NY,Onondaga,42.9453,-76.2255,0
 Nichols Estates|VA,Roanoke,37.2187,-80.0206,0
@@ -228,12 +228,12 @@ Nixons Crossroads|SC,Horry,33.8577,-78.6603,0
 Nixonton|NC,Pasquotank,36.2007,-76.2727,0
 Nixonville|SC,Horry,33.8346,-78.8853,0
 Nixville|SC,Hampton,32.7429,-81.1520,0
-NIC|ID,Kootenai,47.6757,-116.7989,y11,North Idaho College;ID,Kootenai,47.6757,-116.7989,y11,North Idaho College;ID,Kootenai,47.6757,-116.7989,y11,North Idaho College;ID,Kootenai,47.6757,-116.7989,y11,North Idaho College
-NICC|IA,Winneshiek,43.1752,-91.8671,y11,Northeast Iowa Community College;NE,Thurston,42.1168,-96.3518,y8,Nebraska Indian Community College;IA,Winneshiek,43.1752,-91.8671,y11,Northeast Iowa Community College;NE,Thurston,42.1168,-96.3518,y8,Nebraska Indian Community College;IA,Winneshiek,43.1752,-91.8671,y11,Northeast Iowa Community College;NE,Thurston,42.1168,-96.3518,y8,Nebraska Indian Community College;IA,Winneshiek,43.1752,-91.8671,y11,Northeast Iowa Community College;NE,Thurston,42.1168,-96.3518,y8,Nebraska Indian Community College
-Nicholls State University|LA,Lafourche,29.7945,-90.8016,y13;LA,Lafourche,29.7945,-90.8016,y13;LA,Lafourche,29.7945,-90.8016,y13;LA,Lafourche,29.7945,-90.8016,y13
-Nichols College|MA,Worcester,42.0440,-71.9303,y11;MA,Worcester,42.0440,-71.9303,y11;MA,Worcester,42.0440,-71.9303,y11;MA,Worcester,42.0440,-71.9303,y11
-Niagara County Community College|NY,Niagara,43.1477,-78.8758,y11;NY,Niagara,43.1477,-78.8758,y11;NY,Niagara,43.1477,-78.8758,y11;NY,Niagara,43.1477,-78.8758,y11
-Nicolet Area Technical College|WI,Oneida,45.6095,-89.4251,y11;WI,Oneida,45.6095,-89.4251,y11;WI,Oneida,45.6095,-89.4251,y11;WI,Oneida,45.6095,-89.4251,y11
-Nicolet College|WI,Oneida,45.6095,-89.4251,y11,Nicolet Area Technical College;WI,Oneida,45.6095,-89.4251,y11,Nicolet Area Technical College;WI,Oneida,45.6095,-89.4251,y11,Nicolet Area Technical College;WI,Oneida,45.6095,-89.4251,y11,Nicolet Area Technical College
-Niles Canyon Transcontinental Railroad|CA,Alameda,37.6163,-121.9101,z9;CA,Alameda,37.6163,-121.9101,z9;CA,Alameda,37.6163,-121.9101,z9
-Niagara Power Project|NY,Niagara,43.1423,-79.0062,z9;NY,Niagara,43.1423,-79.0062,z9;NY,Niagara,43.1423,-79.0062,z9
+NIC|ID,Kootenai,47.6757,-116.7989,y11,North Idaho College
+NICC|IA,Winneshiek,43.1752,-91.8671,y11,Northeast Iowa Community College;NE,Thurston,42.1168,-96.3518,y8,Nebraska Indian Community College
+Nicholls State University|LA,Lafourche,29.7945,-90.8016,y13
+Nichols College|MA,Worcester,42.0440,-71.9303,y11
+Niagara County Community College|NY,Niagara,43.1477,-78.8758,y11
+Nicolet Area Technical College|WI,Oneida,45.6095,-89.4251,y11
+Nicolet College|WI,Oneida,45.6095,-89.4251,y11,Nicolet Area Technical College
+Niles Canyon Transcontinental Railroad|CA,Alameda,37.6163,-121.9101,z9
+Niagara Power Project|NY,Niagara,43.1423,-79.0062,z9

@@ -326,7 +326,7 @@ Monoquet|IN,Kosciusko,41.2895,-85.8617,0
 Monoville|TN,Smith,36.3070,-85.9736,0
 Monowi|NE,Boyd,42.8286,-98.3298,2
 Monponsett|MA,Plymouth,42.0184,-70.8467,0
-Monroe|AR,Monroe,34.7348,-91.1046,9;CA,Sonoma,38.4527,-122.7514,0;CT,Greater Bridgeport,41.3326,-73.2073,0;FL,Hillsborough,28.0573,-82.1580,0;GA,Walton,33.7948,-83.7132,14;IA,Jasper,41.5222,-93.1019,11;IN,Adams,40.7450,-84.9369,10;IN,Tippecanoe,40.2864,-86.7353,0;KY,Hart,37.2323,-85.6977,0;LA,Ouachita,32.5093,-92.1193,16;LA,Union,32.8151,-92.2057,0;ME,Waldo,44.6151,-69.0181,0;MI,Monroe,41.9164,-83.3977,14;MS,Franklin,31.4716,-90.8268,0;NC,Union,34.9854,-80.5495,15;NE,Platte,41.4742,-97.5995,8;NH,Grafton,44.2603,-72.0548,0;NJ,Morris,40.8129,-74.4424,0;NJ,Sussex,41.1145,-74.6341,0;NY,Orange,41.3306,-74.1868,13;OH,Butler,39.4403,-84.3622,14;OH,Greene,39.6773,-83.8649,0;OH,Jackson,38.8565,-82.6291,0;OK,Le Flore,34.9926,-94.5169,10;OR,Benton,44.3140,-123.2968,9;PA,Bradford,41.7121,-76.4751,9;PA,Bucks,40.5729,-75.1921,0;PA,Butler,40.7073,-79.7139,0;PA,Clarion,41.1942,-79.5906,0;SD,Turner,43.4864,-97.2151,7;TN,Overton,36.4370,-85.2425,0;TX,Rusk,32.3354,-94.7377,0;UT,Sevier,38.6300,-112.1208,11;VA,Amherst,37.5021,-79.1278,0;WA,Snohomish,47.8554,-121.9710,14;WI,Green,42.6011,-89.6385,13;NC,Union,34.9796,-80.5481,z9;NC,Union,34.9796,-80.5481,z9;NC,Union,34.9796,-80.5481,z9;NC,Union,34.9796,-80.5481,z9
+Monroe|AR,Monroe,34.7348,-91.1046,9;CA,Sonoma,38.4527,-122.7514,0;CT,Greater Bridgeport,41.3326,-73.2073,0;FL,Hillsborough,28.0573,-82.1580,0;GA,Walton,33.7948,-83.7132,14;IA,Jasper,41.5222,-93.1019,11;IN,Adams,40.7450,-84.9369,10;IN,Tippecanoe,40.2864,-86.7353,0;KY,Hart,37.2323,-85.6977,0;LA,Ouachita,32.5093,-92.1193,16;LA,Union,32.8151,-92.2057,0;ME,Waldo,44.6151,-69.0181,0;MI,Monroe,41.9164,-83.3977,14;MS,Franklin,31.4716,-90.8268,0;NC,Union,34.9854,-80.5495,15;NE,Platte,41.4742,-97.5995,8;NH,Grafton,44.2603,-72.0548,0;NJ,Morris,40.8129,-74.4424,0;NJ,Sussex,41.1145,-74.6341,0;NY,Orange,41.3306,-74.1868,13;OH,Butler,39.4403,-84.3622,14;OH,Greene,39.6773,-83.8649,0;OH,Jackson,38.8565,-82.6291,0;OK,Le Flore,34.9926,-94.5169,10;OR,Benton,44.3140,-123.2968,9;PA,Bradford,41.7121,-76.4751,9;PA,Bucks,40.5729,-75.1921,0;PA,Butler,40.7073,-79.7139,0;PA,Clarion,41.1942,-79.5906,0;SD,Turner,43.4864,-97.2151,7;TN,Overton,36.4370,-85.2425,0;TX,Rusk,32.3354,-94.7377,0;UT,Sevier,38.6300,-112.1208,11;VA,Amherst,37.5021,-79.1278,0;WA,Snohomish,47.8554,-121.9710,14;WI,Green,42.6011,-89.6385,13;NC,Union,34.9796,-80.5481,z9
 Monroe Bridge|MA,Franklin,42.7223,-72.9412,0
 Monroe Center|IL,Ogle,42.0984,-89.0007,9;ME,Waldo,44.6001,-69.0386,0;MI,Grand Traverse,44.6136,-85.6967,0;OH,Ashtabula,41.8445,-80.5715,0;WI,Adams,44.1119,-89.9396,0
 Monroe City|IL,Monroe,38.2559,-90.2660,0;IN,Knox,38.6153,-87.3545,9;MO,Monroe,39.6537,-91.7346,11;TX,Chambers,29.7849,-94.5852,0
@@ -344,7 +344,7 @@ Monroe Lake|PA,Monroe,41.1148,-75.1407,0
 Monroe Manor|IN,LaPorte,41.6012,-86.6884,0;NJ,Middlesex,40.2572,-74.4729,8
 Monroe Mills|OH,Knox,40.4081,-82.3690,0
 Monroe North|WA,Snohomish,47.8830,-121.9869,10
-Monroe Park|CA,Santa Clara,37.4078,-122.1153,0;DE,New Castle,39.7723,-75.5960,0;VA,Richmond (city),37.5472,-77.4505,z9;VA,Richmond (city),37.5472,-77.4505,z9;VA,Richmond (city),37.5472,-77.4505,z9
+Monroe Park|CA,Santa Clara,37.4078,-122.1153,0;DE,New Castle,39.7723,-75.5960,0;VA,Richmond (city),37.5472,-77.4505,z9
 Monroe Place|TX,Harris,29.7745,-95.1261,0
 Monroe Terrace|VA,Radford (city),37.1357,-80.5623,0
 Monroefield|OH,Monroe,39.8206,-81.2023,0
@@ -419,7 +419,7 @@ Montclair Estates|VA,Roanoke,37.3162,-80.0220,0
 Montclair Heights|NJ,Essex,40.8576,-74.2024,0
 Montclair Meadow|FL,Hillsborough,27.9184,-82.2744,0
 Montclair South|TN,Hamilton,35.1326,-85.3069,0
-Montclair State University|NJ,Passaic,40.8659,-74.1984,8;NJ,Essex,40.8604,-74.1981,y15;NJ,Essex,40.8604,-74.1981,y15;NJ,Essex,40.8604,-74.1981,y15;NJ,Essex,40.8604,-74.1981,y15
+Montclair State University|NJ,Passaic,40.8659,-74.1984,8;NJ,Essex,40.8604,-74.1981,y15
 Montclair Terrace|AZ,Maricopa,33.6306,-111.9932,0
 Montclaire|NC,Mecklenburg,35.1549,-80.8695,0;SC,Greenville,34.7818,-82.2868,0
 Montclaire South|NC,Mecklenburg,35.1479,-80.8884,0
@@ -539,7 +539,7 @@ Montgomery Woods|DE,New Castle,39.7973,-75.6691,0;MD,Howard,39.2093,-76.7333,0
 Montgomeryville|PA,Montgomery,40.2473,-75.2438,12;WI,Crawford,43.3564,-90.7399,0
 Monthalia|TX,Gonzales,29.4688,-97.6086,0
 Monti|IA,Buchanan,42.3769,-91.6374,0
-Monticello|AL,Pike,31.8254,-85.7786,0;AR,Drew,33.6290,-91.7910,13;CA,Napa,38.5777,-122.2072,x;FL,Jefferson,30.5452,-83.8702,11;GA,Jasper,33.3048,-83.6832,12;GA,Richmond,33.3968,-82.0379,0;IA,Jones,42.2383,-91.1871,12;IL,Piatt,40.0278,-88.5734,13;IN,White,40.7453,-86.7647,12;KS,Johnson,38.9989,-94.8441,0;KY,Fayette,37.9923,-84.5502,0;KY,Wayne,36.8298,-84.8491,12;LA,East Baton Rouge,30.4891,-91.0487,11;LA,East Carroll,32.5965,-91.3940,0;ME,Aroostook,46.3084,-67.8425,0;MN,Wright,45.3055,-93.7941,14;MO,Lewis,40.1184,-91.7121,7;MS,Lawrence,31.5538,-90.1073,10;NC,Guilford,36.2193,-79.6778,0;NC,Iredell,35.7990,-80.9351,0;NC,Washington,35.7657,-76.7363,x;NM,Bernalillo,35.0653,-106.4450,0;NM,Sierra,33.3970,-107.4509,0;NY,Sullivan,41.6556,-74.6893,13;OH,Fairfield,39.9001,-82.5624,x;OH,Van Wert,40.6975,-84.4255,0;PA,Columbia,40.9684,-76.2474,0;SC,Fairfield,34.3526,-81.2984,0;TN,Williamson,35.9528,-86.8792,0;TN,Wilson,36.2009,-86.5583,0;TX,Titus,33.0960,-95.0858,0;UT,San Juan,37.8714,-109.3429,11;WA,Cowlitz,46.1382,-122.9382,x;WI,Green,42.7456,-89.5948,10;FL,Jefferson,30.5475,-83.8708,z9;FL,Jefferson,30.5475,-83.8708,z9;FL,Jefferson,30.5475,-83.8708,z9
+Monticello|AL,Pike,31.8254,-85.7786,0;AR,Drew,33.6290,-91.7910,13;CA,Napa,38.5777,-122.2072,x;FL,Jefferson,30.5452,-83.8702,11;GA,Jasper,33.3048,-83.6832,12;GA,Richmond,33.3968,-82.0379,0;IA,Jones,42.2383,-91.1871,12;IL,Piatt,40.0278,-88.5734,13;IN,White,40.7453,-86.7647,12;KS,Johnson,38.9989,-94.8441,0;KY,Fayette,37.9923,-84.5502,0;KY,Wayne,36.8298,-84.8491,12;LA,East Baton Rouge,30.4891,-91.0487,11;LA,East Carroll,32.5965,-91.3940,0;ME,Aroostook,46.3084,-67.8425,0;MN,Wright,45.3055,-93.7941,14;MO,Lewis,40.1184,-91.7121,7;MS,Lawrence,31.5538,-90.1073,10;NC,Guilford,36.2193,-79.6778,0;NC,Iredell,35.7990,-80.9351,0;NC,Washington,35.7657,-76.7363,x;NM,Bernalillo,35.0653,-106.4450,0;NM,Sierra,33.3970,-107.4509,0;NY,Sullivan,41.6556,-74.6893,13;OH,Fairfield,39.9001,-82.5624,x;OH,Van Wert,40.6975,-84.4255,0;PA,Columbia,40.9684,-76.2474,0;SC,Fairfield,34.3526,-81.2984,0;TN,Williamson,35.9528,-86.8792,0;TN,Wilson,36.2009,-86.5583,0;TX,Titus,33.0960,-95.0858,0;UT,San Juan,37.8714,-109.3429,11;WA,Cowlitz,46.1382,-122.9382,x;WI,Green,42.7456,-89.5948,10;FL,Jefferson,30.5475,-83.8708,z9
 Monticello Estates|AL,Tuscaloosa,33.1193,-87.4750,0;SC,Aiken,33.4946,-81.9304,0;VA,Roanoke (city),37.3099,-80.0170,0
 Monticello Forest|VA,Fairfax,38.7854,-77.1903,0
 Monticello Heights|NC,Iredell,35.8093,-80.9251,0
@@ -559,12 +559,12 @@ Montopolis|TX,Travis,30.2433,-97.6906,0
 Montosa|NM,San Miguel,35.3723,-104.7783,0
 Montour|IA,Tama,41.9814,-92.7149,8;ID,Gem,43.9249,-116.3287,0
 Montour County|PA,,41.028,-76.659,c
-Montour Falls|NY,Schuyler,42.3473,-76.8452,11;NY,Schuyler,42.3447,-76.8493,z9;NY,Schuyler,42.3447,-76.8493,z9;NY,Schuyler,42.3447,-76.8493,z9
+Montour Falls|NY,Schuyler,42.3473,-76.8452,11;NY,Schuyler,42.3447,-76.8493,z9
 Montour Junction|PA,Allegheny,40.5062,-80.1403,0
 Montoursville|PA,Lycoming,41.2542,-76.9205,12
 Montowese|CT,South Central Connecticut,41.3504,-72.8598,0
 Montoya|NM,Quay,35.0998,-104.0639,0;TX,El Paso,31.8507,-106.5808,0
-Montpelier|CA,Stanislaus,37.5449,-120.7060,0;GA,Baldwin,33.0801,-83.1638,0;GA,Bibb,32.8437,-83.8891,x;IA,Muscatine,41.4592,-90.8071,8;ID,Bear Lake,42.3221,-111.2977,11;IN,Blackford,40.5539,-85.2775,11;KY,Adair,37.0190,-85.1855,0;LA,St. Helena,30.6810,-90.6490,8;MD,Prince George's,39.0615,-76.8508,0;ME,Knox,44.0823,-69.1673,0;MS,Clay,33.7179,-88.9478,0;ND,Stutsman,46.7003,-98.5901,6;OH,Williams,41.5845,-84.6055,12;VA,Charles City,37.3765,-77.1594,0;VA,Hanover,37.8213,-77.6844,0;VT,Washington,44.2601,-72.5754,13;WV,Harrison,39.2809,-80.3251,0;VA,Hanover,37.8195,-77.6842,z9;VA,Hanover,37.8195,-77.6842,z9;VA,Hanover,37.8195,-77.6842,z9
+Montpelier|CA,Stanislaus,37.5449,-120.7060,0;GA,Baldwin,33.0801,-83.1638,0;GA,Bibb,32.8437,-83.8891,x;IA,Muscatine,41.4592,-90.8071,8;ID,Bear Lake,42.3221,-111.2977,11;IN,Blackford,40.5539,-85.2775,11;KY,Adair,37.0190,-85.1855,0;LA,St. Helena,30.6810,-90.6490,8;MD,Prince George's,39.0615,-76.8508,0;ME,Knox,44.0823,-69.1673,0;MS,Clay,33.7179,-88.9478,0;ND,Stutsman,46.7003,-98.5901,6;OH,Williams,41.5845,-84.6055,12;VA,Charles City,37.3765,-77.1594,0;VA,Hanover,37.8213,-77.6844,0;VT,Washington,44.2601,-72.5754,13;WV,Harrison,39.2809,-80.3251,0;VA,Hanover,37.8195,-77.6842,z9
 Montpelier Forest|MD,Prince George's,39.0684,-76.8641,0
 Montpelier Hills|MD,Prince George's,39.0501,-76.8455,0
 Montpelier Junction|VT,Washington,44.2570,-72.6079,0
@@ -585,7 +585,7 @@ Montrose Manor|PA,Berks,40.3049,-75.9891,7
 Montrose Park|PA,Dauphin,40.3023,-76.8997,0;UT,Davis,41.1458,-112.0369,0
 Montrose Village|PA,Delaware,40.0239,-75.3283,0
 Montrose-Ghent|OH,Summit,41.1567,-81.6436,13
-Montross|VA,Westmoreland,38.0951,-76.8275,8;VA,Westmoreland,38.0936,-76.8252,z9;VA,Westmoreland,38.0936,-76.8252,z9;VA,Westmoreland,38.0936,-76.8252,z9
+Montross|VA,Westmoreland,38.0951,-76.8275,8;VA,Westmoreland,38.0936,-76.8252,z9
 Montsera|PA,Cumberland,40.1090,-77.2839,0
 Montserrat|MA,Essex,42.5626,-70.8662,0;MO,Johnson,38.7747,-93.6219,0
 Montsweag|ME,Sagadahoc,43.9623,-69.7239,0
@@ -679,7 +679,7 @@ Moore Corner|AL,Jefferson,33.5195,-86.6569,0
 Moore County|NC,,35.311,-79.481,c;TN,,35.285,-86.359,c;TX,,35.838,-101.893,c
 Moore Crossroads|SC,Williamsburg,33.8507,-79.8398,0
 Moore Grove|TX,Walker,30.5741,-95.5416,0
-Moore Haven|FL,Glades,26.8331,-81.0931,11;FL,Glades,26.8312,-81.0944,z9;FL,Glades,26.8312,-81.0944,z9;FL,Glades,26.8312,-81.0944,z9
+Moore Haven|FL,Glades,26.8331,-81.0931,11;FL,Glades,26.8312,-81.0944,z9
 Moore Hill|KY,Knox,36.9356,-84.0813,0;TX,Polk,30.6905,-95.0322,0
 Moore Junction|OH,Washington,39.3792,-81.4985,0
 Moore Landing|NY,Jefferson,44.3003,-75.9908,0
@@ -730,7 +730,7 @@ Mooresburg Springs|TN,Hawkins,36.3720,-83.2304,0
 Mooresfield|MD,Howard,39.1618,-76.9205,0;RI,Washington,41.4907,-71.4878,0
 Moorestown|IN,Lawrence,38.7187,-86.6158,0;MI,Missaukee,44.4658,-85.0020,0;NJ,Burlington,39.9671,-74.9427,0;PA,Northampton,40.7787,-75.3696,0
 Moorestown-Lenola|NJ,Burlington,39.9661,-74.9616,12
-Mooresville|AL,Limestone,34.6284,-86.8803,6;AR,Prairie,35.0079,-91.6949,x;IN,Morgan,39.6128,-86.3742,13;KY,Washington,37.7990,-85.2652,0;ME,Piscataquis,45.4142,-69.0998,0;MO,Livingston,39.7453,-93.7177,7;NC,Iredell,35.5849,-80.8101,16;OH,Ross,39.3278,-82.8513,0;PA,Huntingdon,40.6376,-77.9625,0;TN,Marshall,35.4401,-86.9142,0;WV,Monongalia,39.6901,-80.1481,0;NC,Iredell,35.5828,-80.8131,z9;NC,Iredell,35.5828,-80.8131,z9;NC,Iredell,35.5828,-80.8131,z9;NC,Iredell,35.5828,-80.8131,z9
+Mooresville|AL,Limestone,34.6284,-86.8803,6;AR,Prairie,35.0079,-91.6949,x;IN,Morgan,39.6128,-86.3742,13;KY,Washington,37.7990,-85.2652,0;ME,Piscataquis,45.4142,-69.0998,0;MO,Livingston,39.7453,-93.7177,7;NC,Iredell,35.5849,-80.8101,16;OH,Ross,39.3278,-82.8513,0;PA,Huntingdon,40.6376,-77.9625,0;TN,Marshall,35.4401,-86.9142,0;WV,Monongalia,39.6901,-80.1481,0;NC,Iredell,35.5828,-80.8131,z9
 Mooresville Estates|VA,Mecklenburg,36.6829,-78.5789,0
 Mooreton|ND,Richland,46.2686,-96.8762,7
 Mooretown|KY,Butler,37.2054,-86.6595,x;NC,Pender,34.4138,-77.8272,0;TN,Cannon,35.7434,-86.0542,0;VA,Bath,38.1043,-79.9012,0
@@ -779,7 +779,7 @@ Morado Encanto|AZ,Maricopa,33.6509,-112.1360,0
 Moraga|CA,Contra Costa,37.8349,-122.1297,14
 Moragne|AL,Etowah,34.0295,-86.1111,0
 Moraida|TX,Starr,26.4148,-98.9767,5
-Moraine|OH,Montgomery,39.7062,-84.2194,13;IL,Cook,41.6946,-87.8369,y14,Moraine Valley Community College;IL,Cook,41.6946,-87.8369,y14,Moraine Valley Community College;IL,Cook,41.6946,-87.8369,y14,Moraine Valley Community College;IL,Cook,41.6946,-87.8369,y14,Moraine Valley Community College
+Moraine|OH,Montgomery,39.7062,-84.2194,13;IL,Cook,41.6946,-87.8369,y14,Moraine Valley Community College
 Morales|TX,Jackson,29.1275,-96.7625,0
 Morales - Sanchez Colonia|TX,Zapata,26.7814,-99.1223,0
 Morales Circle Colonia|TX,Maverick,28.6891,-100.4804,0
@@ -820,7 +820,7 @@ Morefield|SD,Minnehaha,43.6889,-96.7708,0;VA,Russell,36.9137,-82.3021,0
 Morefield Mill|VA,Halifax,36.9474,-78.9664,0
 Morehaven|IL,Winnebago,42.4245,-89.0234,0
 Morehead|KS,Neosho,37.3842,-95.5078,0;KY,Muhlenberg,37.2712,-87.1764,0;KY,Rowan,38.1840,-83.4327,13
-Morehead City|NC,Carteret,34.7229,-76.7260,13;NC,Carteret,34.7229,-76.7134,z9;NC,Carteret,34.7229,-76.7134,z9;NC,Carteret,34.7229,-76.7134,z9;NC,Carteret,34.7229,-76.7134,z9
+Morehead City|NC,Carteret,34.7229,-76.7260,13;NC,Carteret,34.7229,-76.7134,z9
 Morehouse|MO,New Madrid,36.8473,-89.6854,9;OH,Morrow,40.4070,-82.9007,x
 Morehouse Parish|LA,,32.820,-91.802,c
 Morehousetown|NJ,Essex,40.7968,-74.3410,0
@@ -907,7 +907,7 @@ Morgans Store|MS,Hinds,32.0935,-90.3723,0
 Morgansburg|VA,Fauquier,38.5598,-77.7389,0
 Morgansville|WV,Doddridge,39.2815,-80.6965,0
 Morganton|AR,Van Buren,35.4726,-92.3396,0;GA,Fannin,34.8751,-84.2555,8;NC,Burke,35.7454,-81.6848,14;TN,Loudon,35.6434,-84.2271,0
-Morgantown|AZ,La Paz,33.6270,-114.4380,0;FL,Charlotte,27.0062,-81.9676,0;IN,Morgan,39.3714,-86.2611,10;KY,Butler,37.2256,-86.6836,11;MD,Charles,38.3454,-76.9711,0;MS,Adams,31.5727,-91.3476,9;MS,Marion,31.3124,-89.9159,0;MS,Oktibbeha,33.3057,-88.9970,0;NC,Alamance,36.1221,-79.4289,0;NV,Clark,35.4900,-115.0822,x;OH,Jackson,39.1159,-82.6018,x;OH,Mahoning,40.9734,-80.6323,0;OH,Pike,39.1295,-83.1982,0;PA,Berks,40.1551,-75.8899,10;TN,Rhea,35.5034,-85.0291,0;VA,Fauquier,38.8457,-77.8789,0;WV,Monongalia,39.6295,-79.9559,15;VA,Fauquier,38.8404,-77.8760,z9;VA,Fauquier,38.8404,-77.8760,z9;VA,Fauquier,38.8404,-77.8760,z9
+Morgantown|AZ,La Paz,33.6270,-114.4380,0;FL,Charlotte,27.0062,-81.9676,0;IN,Morgan,39.3714,-86.2611,10;KY,Butler,37.2256,-86.6836,11;MD,Charles,38.3454,-76.9711,0;MS,Adams,31.5727,-91.3476,9;MS,Marion,31.3124,-89.9159,0;MS,Oktibbeha,33.3057,-88.9970,0;NC,Alamance,36.1221,-79.4289,0;NV,Clark,35.4900,-115.0822,x;OH,Jackson,39.1159,-82.6018,x;OH,Mahoning,40.9734,-80.6323,0;OH,Pike,39.1295,-83.1982,0;PA,Berks,40.1551,-75.8899,10;TN,Rhea,35.5034,-85.0291,0;VA,Fauquier,38.8457,-77.8789,0;WV,Monongalia,39.6295,-79.9559,15;VA,Fauquier,38.8404,-77.8760,z9
 Morganville|GA,Dade,34.9365,-85.4536,0;IL,Jefferson,38.2803,-88.9023,0;KS,Clay,39.4664,-97.2020,8;NJ,Monmouth,40.3765,-74.2443,12;NY,Genesee,43.0023,-78.0742,0;OH,Morgan,39.6323,-81.9546,0;PA,Montgomery,40.1543,-75.0996,0;TN,Maury,35.7592,-86.9978,x;WA,King,47.3123,-122.0209,0
 Morganwoods Garden Homes|FL,Hillsborough,28.0123,-82.5638,0
 Morganza|LA,Pointe Coupee,30.7385,-91.5943,9;MD,St. Mary's,38.3754,-76.6955,0;PA,Washington,40.2737,-80.1576,0
@@ -952,7 +952,7 @@ Morningside|AL,Jefferson,33.6295,-86.6658,0;AL,Tallapoosa,32.9712,-85.9402,0;CT,
 Morningside Acres|TN,Rutherford,36.0312,-86.5264,0
 Morningside Cove|UT,Salt Lake,40.6555,-111.9294,0
 Morningside Estates Colonia|TX,Hidalgo,26.2615,-98.1214,0
-Morningside Heights|AL,Lauderdale,34.8490,-87.6017,0;FL,Hillsborough,28.0261,-82.1319,0;MD,Baltimore,39.4279,-76.7830,0;NY,New York,40.8100,-73.9625,0;SC,Oconee,34.6568,-82.8579,0;NY,New York,40.8061,-73.9657,z9;NY,New York,40.8061,-73.9657,z9;NY,New York,40.8061,-73.9657,z9;NY,New York,40.8061,-73.9657,z9
+Morningside Heights|AL,Lauderdale,34.8490,-87.6017,0;FL,Hillsborough,28.0261,-82.1319,0;MD,Baltimore,39.4279,-76.7830,0;NY,New York,40.8100,-73.9625,0;SC,Oconee,34.6568,-82.8579,0;NY,New York,40.8061,-73.9657,z9
 Morningside Hills|VA,Washington,36.7268,-81.9423,0
 Morningside Manor|NC,Forsyth,36.0771,-80.2031,0
 Morningside Park|CA,Los Angeles,33.9597,-118.3265,0;CT,Southeastern Connecticut,41.3390,-72.1390,0;CT,Southeastern Connecticut,41.3482,-72.1273,0;FL,Orange,28.4433,-81.4067,0;TN,Shelby,35.1384,-89.9820,0
@@ -1201,7 +1201,7 @@ Motor Heights|IL,Winnebago,42.1895,-89.1376,0
 Motordrome|CA,Los Angeles,33.9686,-118.4392,x
 Motorun|VA,Mathews,37.3374,-76.3005,0
 Mott|CA,Siskiyou,41.2599,-122.2756,0;FL,Palm Beach,26.6895,-80.8684,0;MO,Howell,36.5753,-91.8051,x;ND,Hettinger,46.3725,-102.3271,9;OH,Lawrence,38.4456,-82.3607,0
-Mott Haven|NY,Bronx,40.8090,-73.9229,0;NY,Bronx,40.8106,-73.9246,z9;NY,Bronx,40.8108,-73.9256,z9;NY,Bronx,40.8108,-73.9256,z9;NY,Bronx,40.8108,-73.9256,z9
+Mott Haven|NY,Bronx,40.8090,-73.9229,0;NY,Bronx,40.8106,-73.9246,z9;NY,Bronx,40.8108,-73.9256,z9
 Mott Station|IN,Harrison,38.2981,-86.0905,0
 Mottarns Mill|PA,Indiana,40.8353,-79.0575,0
 Motters|MD,Frederick,39.6590,-77.3303,0
@@ -1341,81 +1341,81 @@ Mozier|IL,Calhoun,39.2925,-90.7493,0
 Mozier Landing|IL,Calhoun,39.2556,-90.7260,0
 Mozinger|MD,Frederick,39.6854,-77.2594,0
 Mozo|TX,Williamson,30.6916,-97.5250,0
-Mohave Community College|AZ,Mohave,35.2710,-114.0298,y11;AZ,Mohave,35.2710,-114.0298,y11;AZ,Mohave,35.2710,-114.0298,y11;AZ,Mohave,35.2710,-114.0298,y11
-Modesto Junior College|CA,Stanislaus,37.6511,-121.0098,y14;CA,Stanislaus,37.6511,-121.0098,y14;CA,Stanislaus,37.6511,-121.0098,y14;CA,Stanislaus,37.6511,-121.0098,y14
-Monterey Peninsula College|CA,Monterey,36.5906,-121.8849,y13;CA,Monterey,36.5906,-121.8849,y13;CA,Monterey,36.5906,-121.8849,y13;CA,Monterey,36.5906,-121.8849,y13
-Moorpark College|CA,Ventura,34.3011,-118.8345,y14;CA,Ventura,34.3011,-118.8345,y14;CA,Ventura,34.3011,-118.8345,y14;CA,Ventura,34.3011,-118.8345,y14
-Morgan Community College|CO,Morgan,40.2588,-103.7718,y11;CO,Morgan,40.2588,-103.7718,y11;CO,Morgan,40.2588,-103.7718,y11;CO,Morgan,40.2588,-103.7718,y11
-Morehouse College|GA,Fulton,33.7460,-84.4149,y11;GA,Fulton,33.7460,-84.4149,y11;GA,Fulton,33.7460,-84.4149,y11;GA,Fulton,33.7460,-84.4149,y11
-Morehouse School of Medicine|GA,Fulton,33.7429,-84.4119,y8;GA,Fulton,33.7429,-84.4119,y8;GA,Fulton,33.7429,-84.4119,y8;GA,Fulton,33.7429,-84.4119,y8
-Morris Brown College|GA,Fulton,33.7537,-84.4077,y8;GA,Fulton,33.7537,-84.4077,y8;GA,Fulton,33.7537,-84.4077,y8;GA,Fulton,33.7537,-84.4077,y8
-Monmouth College|IL,Warren,40.9148,-90.6373,y8;IL,Warren,40.9148,-90.6373,y8;IL,Warren,40.9148,-90.6373,y8;IL,Warren,40.9148,-90.6373,y8
-Moody Bible Institute|IL,Cook,41.8978,-87.6335,y11;IL,Cook,41.8978,-87.6335,y11;IL,Cook,41.8978,-87.6335,y11;IL,Cook,41.8978,-87.6335,y11
-Moody Theological Seminary and Graduate School|IL,Cook,41.8978,-87.6335,y11,Moody Bible Institute;IL,Cook,41.8978,-87.6335,y11,Moody Bible Institute;IL,Cook,41.8978,-87.6335,y11,Moody Bible Institute;IL,Cook,41.8978,-87.6335,y11,Moody Bible Institute
-Moody Theological Seminary and Graduate School--Michigan|IL,Cook,41.8978,-87.6335,y11,Moody Bible Institute;IL,Cook,41.8978,-87.6335,y11,Moody Bible Institute;IL,Cook,41.8978,-87.6335,y11,Moody Bible Institute;IL,Cook,41.8978,-87.6335,y11,Moody Bible Institute
-Moody Bible Institute Aviation--Spokane|IL,Cook,41.8978,-87.6335,y11,Moody Bible Institute;IL,Cook,41.8978,-87.6335,y11,Moody Bible Institute;IL,Cook,41.8978,-87.6335,y11,Moody Bible Institute;IL,Cook,41.8978,-87.6335,y11,Moody Bible Institute
-Moraine Valley Community College|IL,Cook,41.6946,-87.8369,y14;IL,Cook,41.6946,-87.8369,y14;IL,Cook,41.6946,-87.8369,y14;IL,Cook,41.6946,-87.8369,y14
-Moraine Valley|IL,Cook,41.6946,-87.8369,y14,Moraine Valley Community College;IL,Cook,41.6946,-87.8369,y14,Moraine Valley Community College;IL,Cook,41.6946,-87.8369,y14,Moraine Valley Community College;IL,Cook,41.6946,-87.8369,y14,Moraine Valley Community College
-Moraine Valley CC|IL,Cook,41.6946,-87.8369,y14,Moraine Valley Community College;IL,Cook,41.6946,-87.8369,y14,Moraine Valley Community College;IL,Cook,41.6946,-87.8369,y14,Moraine Valley Community College;IL,Cook,41.6946,-87.8369,y14,Moraine Valley Community College
-Morrison Institute of Technology|IL,Whiteside,41.7971,-89.9660,y8;IL,Whiteside,41.7971,-89.9660,y8;IL,Whiteside,41.7971,-89.9660,y8;IL,Whiteside,41.7971,-89.9660,y8
-Morrison Tech|IL,Whiteside,41.7971,-89.9660,y8,Morrison Institute of Technology;IL,Whiteside,41.7971,-89.9660,y8,Morrison Institute of Technology;IL,Whiteside,41.7971,-89.9660,y8,Morrison Institute of Technology;IL,Whiteside,41.7971,-89.9660,y8,Morrison Institute of Technology
-Morton College|IL,Cook,41.8243,-87.7623,y11;IL,Cook,41.8243,-87.7623,y11;IL,Cook,41.8243,-87.7623,y11;IL,Cook,41.8243,-87.7623,y11
-Morningside University|IA,Woodbury,42.4739,-96.3595,y11;IA,Woodbury,42.4739,-96.3595,y11;IA,Woodbury,42.4739,-96.3595,y11;IA,Woodbury,42.4739,-96.3595,y11
-Morehead State University|KY,Rowan,38.1868,-83.4340,y13;KY,Rowan,38.1868,-83.4340,y13;KY,Rowan,38.1868,-83.4340,y13;KY,Rowan,38.1868,-83.4340,y13
-Montgomery College|MD,Montgomery,39.0987,-77.1593,y14;MD,Montgomery,39.0987,-77.1593,y14;MD,Montgomery,39.0987,-77.1593,y14;MD,Montgomery,39.0987,-77.1593,y14
-Morgan State University|MD,Baltimore (city),39.3442,-76.5856,y14;MD,Baltimore (city),39.3442,-76.5856,y14;MD,Baltimore (city),39.3442,-76.5856,y14;MD,Baltimore (city),39.3442,-76.5856,y14
-Montserrat College of Art|MA,Essex,42.5502,-70.8761,y8;MA,Essex,42.5502,-70.8761,y8;MA,Essex,42.5502,-70.8761,y8;MA,Essex,42.5502,-70.8761,y8
-Mott Community College|MI,Genesee,43.0199,-83.6724,y13;MI,Genesee,43.0199,-83.6724,y13;MI,Genesee,43.0199,-83.6724,y13;MI,Genesee,43.0199,-83.6724,y13
-Monroe County Community College|MI,Monroe,41.9162,-83.4703,y11;MI,Monroe,41.9162,-83.4703,y11;MI,Monroe,41.9162,-83.4703,y11;MI,Monroe,41.9162,-83.4703,y11
-Montcalm Community College|MI,Montcalm,43.2532,-85.1002,y11;MI,Montcalm,43.2532,-85.1002,y11;MI,Montcalm,43.2532,-85.1002,y11;MI,Montcalm,43.2532,-85.1002,y11
-Moberly Area Community College|MO,Randolph,39.4186,-92.4551,y13;MO,Randolph,39.4186,-92.4551,y13;MO,Randolph,39.4186,-92.4551,y13;MO,Randolph,39.4186,-92.4551,y13
-Montana State University Billings|MT,Yellowstone,45.7969,-108.5230,y11;MT,Yellowstone,45.7969,-108.5230,y11;MT,Yellowstone,45.7969,-108.5230,y11;MT,Yellowstone,45.7969,-108.5230,y11
-Montana Technological University|MT,Silver Bow,46.0129,-112.5595,y11;MT,Silver Bow,46.0129,-112.5595,y11;MT,Silver Bow,46.0129,-112.5595,y11;MT,Silver Bow,46.0129,-112.5595,y11
-Montana State University|MT,Gallatin,45.6667,-111.0488,y14;MT,Gallatin,45.6667,-111.0488,y14;MT,Gallatin,45.6667,-111.0488,y14;MT,Gallatin,45.6667,-111.0488,y14
-Montana State University at Northern|MT,Hill,48.5415,-109.6878,y8;MT,Hill,48.5415,-109.6878,y8;MT,Hill,48.5415,-109.6878,y8;MT,Hill,48.5415,-109.6878,y8
-Montana State University-Northern|MT,Hill,48.5415,-109.6878,y8,Montana State University at Northern;MT,Hill,48.5415,-109.6878,y8,Montana State University at Northern;MT,Hill,48.5415,-109.6878,y8,Montana State University at Northern;MT,Hill,48.5415,-109.6878,y8,Montana State University at Northern
-Montana Western|MT,Beaverhead,45.2083,-112.6393,y11,University of Montana at Western;MT,Beaverhead,45.2083,-112.6393,y11,University of Montana at Western;MT,Beaverhead,45.2083,-112.6393,y11,University of Montana at Western;MT,Beaverhead,45.2083,-112.6393,y11,University of Montana at Western
-Monmouth University|NJ,Monmouth,40.2801,-74.0064,y11;NJ,Monmouth,40.2801,-74.0064,y11;NJ,Monmouth,40.2801,-74.0064,y11;NJ,Monmouth,40.2801,-74.0064,y11
-Mohawk Valley Community College|NY,Oneida,43.0768,-75.2194,y13;NY,Oneida,43.0768,-75.2194,y13;NY,Oneida,43.0768,-75.2194,y13;NY,Oneida,43.0768,-75.2194,y13
-Molloy University|NY,Nassau,40.6859,-73.6262,y13;NY,Nassau,40.6859,-73.6262,y13;NY,Nassau,40.6859,-73.6262,y13;NY,Nassau,40.6859,-73.6262,y13
-Monroe Community College|NY,Monroe,43.1010,-77.6101,y13;NY,Monroe,43.1010,-77.6101,y13;NY,Monroe,43.1010,-77.6101,y13;NY,Monroe,43.1010,-77.6101,y13
-Montefiore School of Nursing|NY,Westchester,40.9121,-73.8406,y8;NY,Westchester,40.9121,-73.8406,y8;NY,Westchester,40.9121,-73.8406,y8;NY,Westchester,40.9121,-73.8406,y8
-Montgomery Community College|NC,Montgomery,35.3671,-79.8700,y11;NC,Montgomery,35.3671,-79.8700,y11;NC,Montgomery,35.3671,-79.8700,y11;NC,Montgomery,35.3671,-79.8700,y11
-Montreat College|NC,Buncombe,35.6466,-82.2976,y8;NC,Buncombe,35.6466,-82.2976,y8;NC,Buncombe,35.6466,-82.2976,y8;NC,Buncombe,35.6466,-82.2976,y8
-Montgomery County Community College|PA,Montgomery,40.1756,-75.2761,y13;PA,Montgomery,40.1756,-75.2761,y13;PA,Montgomery,40.1756,-75.2761,y13;PA,Montgomery,40.1756,-75.2761,y13
-Moore College of Art and Design|PA,Philadelphia,39.9571,-75.1721,y8;PA,Philadelphia,39.9571,-75.1721,y8;PA,Philadelphia,39.9571,-75.1721,y8;PA,Philadelphia,39.9571,-75.1721,y8
-Moore College|PA,Philadelphia,39.9571,-75.1721,y8,Moore College of Art and Design;PA,Philadelphia,39.9571,-75.1721,y8,Moore College of Art and Design;PA,Philadelphia,39.9571,-75.1721,y8,Moore College of Art and Design;PA,Philadelphia,39.9571,-75.1721,y8,Moore College of Art and Design
-Moravian University|PA,Lehigh,40.6309,-75.3836,y11;PA,Lehigh,40.6309,-75.3836,y11;PA,Lehigh,40.6309,-75.3836,y11;PA,Lehigh,40.6309,-75.3836,y11
-Moravian Theological Seminary|PA,Lehigh,40.6309,-75.3836,y11,Moravian University;PA,Lehigh,40.6309,-75.3836,y11,Moravian University;PA,Lehigh,40.6309,-75.3836,y11,Moravian University;PA,Lehigh,40.6309,-75.3836,y11,Moravian University
-Moravian|PA,Lehigh,40.6309,-75.3836,y11,Moravian University;PA,Lehigh,40.6309,-75.3836,y11,Moravian University;PA,Lehigh,40.6309,-75.3836,y11,Moravian University;PA,Lehigh,40.6309,-75.3836,y11,Moravian University
-Moravian Seminary|PA,Lehigh,40.6309,-75.3836,y11,Moravian University;PA,Lehigh,40.6309,-75.3836,y11,Moravian University;PA,Lehigh,40.6309,-75.3836,y11,Moravian University;PA,Lehigh,40.6309,-75.3836,y11,Moravian University
-Morris College|SC,Sumter,33.9386,-80.3462,y8;SC,Sumter,33.9386,-80.3462,y8;SC,Sumter,33.9386,-80.3462,y8;SC,Sumter,33.9386,-80.3462,y8
-Motlow State Community College|TN,Moore,35.3659,-86.2992,y13;TN,Moore,35.3659,-86.2992,y13;TN,Moore,35.3659,-86.2992,y13;TN,Moore,35.3659,-86.2992,y13
-Motlow|TN,Moore,35.3659,-86.2992,y13,Motlow State Community College;TN,Moore,35.3659,-86.2992,y13,Motlow State Community College;TN,Moore,35.3659,-86.2992,y13,Motlow State Community College;TN,Moore,35.3659,-86.2992,y13,Motlow State Community College
-Motlow College|TN,Moore,35.3659,-86.2992,y13,Motlow State Community College;TN,Moore,35.3659,-86.2992,y13,Motlow State Community College;TN,Moore,35.3659,-86.2992,y13,Motlow State Community College;TN,Moore,35.3659,-86.2992,y13,Motlow State Community College
-Moore Tech|TN,Shelby,35.1449,-90.0201,y8,William R Moore College of Technology;TN,Shelby,35.1449,-90.0201,y8,William R Moore College of Technology;TN,Shelby,35.1449,-90.0201,y8,William R Moore College of Technology;TN,Shelby,35.1449,-90.0201,y8,William R Moore College of Technology
-Moraine Park Technical College|WI,Fond du Lac,43.7852,-88.4177,y11;WI,Fond du Lac,43.7852,-88.4177,y11;WI,Fond du Lac,43.7852,-88.4177,y11;WI,Fond du Lac,43.7852,-88.4177,y11
-Montana Bible College|MT,Yellowstone,45.7418,-108.6157,y8;MT,Yellowstone,45.7418,-108.6157,y8;MT,Yellowstone,45.7418,-108.6157,y8;MT,Yellowstone,45.7418,-108.6157,y8
-Mountwest Community and Technical College|WV,Cabell,38.3926,-82.4582,y11;WV,Cabell,38.3926,-82.4582,y11;WV,Cabell,38.3926,-82.4582,y11;WV,Cabell,38.3926,-82.4582,y11
-Moreno Valley College|CA,Riverside,33.8874,-117.2027,y14;CA,Riverside,33.8874,-117.2027,y14;CA,Riverside,33.8874,-117.2027,y14;CA,Riverside,33.8874,-117.2027,y14
-Moultrie Technical College|GA,Thomas,30.8638,-83.9514,y13,Southern Regional Technical College;GA,Thomas,30.8638,-83.9514,y13,Southern Regional Technical College;GA,Thomas,30.8638,-83.9514,y13,Southern Regional Technical College;GA,Thomas,30.8638,-83.9514,y13,Southern Regional Technical College
-Mosdos Yaakov V'Yisroel|NJ,Ocean,40.0948,-74.2538,y8;NJ,Ocean,40.0948,-74.2538,y8;NJ,Ocean,40.0948,-74.2538,y8;NJ,Ocean,40.0948,-74.2538,y8
-Montford Area|NC,Buncombe,35.6021,-82.5630,z9;NC,Buncombe,35.6021,-82.5630,z9;NC,Buncombe,35.6021,-82.5630,z9;NC,Buncombe,35.6021,-82.5630,z9
-Morganton Downtown|NC,Burke,35.7456,-81.6881,z9;NC,Burke,35.7456,-81.6881,z9;NC,Burke,35.7456,-81.6881,z9;NC,Burke,35.7456,-81.6881,z9
-Morehead Hill|NC,Durham,35.9916,-78.9124,z9;NC,Durham,35.9916,-78.9124,z9;NC,Durham,35.9916,-78.9124,z9;NC,Durham,35.9916,-78.9124,z9
-Mooreseville|NC,Iredell,35.5838,-80.8179,z9;NC,Iredell,35.5838,-80.8179,z9;NC,Iredell,35.5838,-80.8179,z9;NC,Iredell,35.5838,-80.8179,z9
-Mooresville Mill Village|NC,Iredell,35.5724,-80.8217,z9;NC,Iredell,35.5724,-80.8217,z9;NC,Iredell,35.5724,-80.8217,z9;NC,Iredell,35.5724,-80.8217,z9
-Monroe Downtown|NC,Union,34.9826,-80.5503,z9;NC,Union,34.9826,-80.5503,z9;NC,Union,34.9826,-80.5503,z9;NC,Union,34.9826,-80.5503,z9
-Moore Square|NC,Wake,35.7775,-78.6366,z9;NC,Wake,35.7775,-78.6366,z9;NC,Wake,35.7775,-78.6366,z9;NC,Wake,35.7775,-78.6366,z9
-Morris High School|NY,Bronx,40.8275,-73.9034,z9;NY,Bronx,40.8273,-73.9038,z9;NY,Bronx,40.8273,-73.9038,z9;NY,Bronx,40.8273,-73.9038,z9
-Mott Haven East|NY,Bronx,40.8098,-73.9208,z9;NY,Bronx,40.8098,-73.9208,z9;NY,Bronx,40.8098,-73.9208,z9;NY,Bronx,40.8098,-73.9208,z9
-Monterey Old Town|CA,Monterey,36.6031,-121.8955,z9;CA,Monterey,36.6031,-121.8955,z9;CA,Monterey,36.6031,-121.8955,z9
-Montgomery Way Gateway|CA,Sacramento,38.5467,-121.4775,z9;CA,Sacramento,38.5467,-121.4775,z9;CA,Sacramento,38.5467,-121.4775,z9
-Model Land Company|FL,St. Johns,29.8944,-81.3182,z9;FL,St. Johns,29.8944,-81.3182,z9;FL,St. Johns,29.8944,-81.3182,z9
-Moore Haven Downtown|FL,Glades,26.8328,-81.0904,z9;FL,Glades,26.8328,-81.0904,z9;FL,Glades,26.8328,-81.0904,z9
-Montauk Association|NY,Suffolk,41.0440,-71.9062,z9;NY,Suffolk,41.0440,-71.9062,z9;NY,Suffolk,41.0440,-71.9062,z9
-Montcalm Park|NY,Oswego,43.4599,-76.5195,z9;NY,Oswego,43.4599,-76.5195,z9;NY,Oswego,43.4599,-76.5195,z9
-Montgomery Street-Columbus Circle|NY,Onondaga,43.0475,-76.1496,z9;NY,Onondaga,43.0475,-76.1496,z9;NY,Onondaga,43.0475,-76.1496,z9
-Monument Circle|NY,Wyoming,42.7436,-78.1308,z9;NY,Wyoming,42.7436,-78.1308,z9;NY,Wyoming,42.7436,-78.1308,z9
-Morris Village|NY,Otsego,42.5492,-75.2427,z9;NY,Otsego,42.5492,-75.2427,z9;NY,Otsego,42.5492,-75.2427,z9
-Monroe Courts|VA,Arlington,38.8856,-77.1044,z9;VA,Arlington,38.8856,-77.1044,z9;VA,Arlington,38.8856,-77.1044,z9
+Mohave Community College|AZ,Mohave,35.2710,-114.0298,y11
+Modesto Junior College|CA,Stanislaus,37.6511,-121.0098,y14
+Monterey Peninsula College|CA,Monterey,36.5906,-121.8849,y13
+Moorpark College|CA,Ventura,34.3011,-118.8345,y14
+Morgan Community College|CO,Morgan,40.2588,-103.7718,y11
+Morehouse College|GA,Fulton,33.7460,-84.4149,y11
+Morehouse School of Medicine|GA,Fulton,33.7429,-84.4119,y8
+Morris Brown College|GA,Fulton,33.7537,-84.4077,y8
+Monmouth College|IL,Warren,40.9148,-90.6373,y8
+Moody Bible Institute|IL,Cook,41.8978,-87.6335,y11
+Moody Theological Seminary and Graduate School|IL,Cook,41.8978,-87.6335,y11,Moody Bible Institute
+Moody Theological Seminary and Graduate School--Michigan|IL,Cook,41.8978,-87.6335,y11,Moody Bible Institute
+Moody Bible Institute Aviation--Spokane|IL,Cook,41.8978,-87.6335,y11,Moody Bible Institute
+Moraine Valley Community College|IL,Cook,41.6946,-87.8369,y14
+Moraine Valley|IL,Cook,41.6946,-87.8369,y14,Moraine Valley Community College
+Moraine Valley CC|IL,Cook,41.6946,-87.8369,y14,Moraine Valley Community College
+Morrison Institute of Technology|IL,Whiteside,41.7971,-89.9660,y8
+Morrison Tech|IL,Whiteside,41.7971,-89.9660,y8,Morrison Institute of Technology
+Morton College|IL,Cook,41.8243,-87.7623,y11
+Morningside University|IA,Woodbury,42.4739,-96.3595,y11
+Morehead State University|KY,Rowan,38.1868,-83.4340,y13
+Montgomery College|MD,Montgomery,39.0987,-77.1593,y14
+Morgan State University|MD,Baltimore (city),39.3442,-76.5856,y14
+Montserrat College of Art|MA,Essex,42.5502,-70.8761,y8
+Mott Community College|MI,Genesee,43.0199,-83.6724,y13
+Monroe County Community College|MI,Monroe,41.9162,-83.4703,y11
+Montcalm Community College|MI,Montcalm,43.2532,-85.1002,y11
+Moberly Area Community College|MO,Randolph,39.4186,-92.4551,y13
+Montana State University Billings|MT,Yellowstone,45.7969,-108.5230,y11
+Montana Technological University|MT,Silver Bow,46.0129,-112.5595,y11
+Montana State University|MT,Gallatin,45.6667,-111.0488,y14
+Montana State University at Northern|MT,Hill,48.5415,-109.6878,y8
+Montana State University-Northern|MT,Hill,48.5415,-109.6878,y8,Montana State University at Northern
+Montana Western|MT,Beaverhead,45.2083,-112.6393,y11,University of Montana at Western
+Monmouth University|NJ,Monmouth,40.2801,-74.0064,y11
+Mohawk Valley Community College|NY,Oneida,43.0768,-75.2194,y13
+Molloy University|NY,Nassau,40.6859,-73.6262,y13
+Monroe Community College|NY,Monroe,43.1010,-77.6101,y13
+Montefiore School of Nursing|NY,Westchester,40.9121,-73.8406,y8
+Montgomery Community College|NC,Montgomery,35.3671,-79.8700,y11
+Montreat College|NC,Buncombe,35.6466,-82.2976,y8
+Montgomery County Community College|PA,Montgomery,40.1756,-75.2761,y13
+Moore College of Art and Design|PA,Philadelphia,39.9571,-75.1721,y8
+Moore College|PA,Philadelphia,39.9571,-75.1721,y8,Moore College of Art and Design
+Moravian University|PA,Lehigh,40.6309,-75.3836,y11
+Moravian Theological Seminary|PA,Lehigh,40.6309,-75.3836,y11,Moravian University
+Moravian|PA,Lehigh,40.6309,-75.3836,y11,Moravian University
+Moravian Seminary|PA,Lehigh,40.6309,-75.3836,y11,Moravian University
+Morris College|SC,Sumter,33.9386,-80.3462,y8
+Motlow State Community College|TN,Moore,35.3659,-86.2992,y13
+Motlow|TN,Moore,35.3659,-86.2992,y13,Motlow State Community College
+Motlow College|TN,Moore,35.3659,-86.2992,y13,Motlow State Community College
+Moore Tech|TN,Shelby,35.1449,-90.0201,y8,William R Moore College of Technology
+Moraine Park Technical College|WI,Fond du Lac,43.7852,-88.4177,y11
+Montana Bible College|MT,Yellowstone,45.7418,-108.6157,y8
+Mountwest Community and Technical College|WV,Cabell,38.3926,-82.4582,y11
+Moreno Valley College|CA,Riverside,33.8874,-117.2027,y14
+Moultrie Technical College|GA,Thomas,30.8638,-83.9514,y13,Southern Regional Technical College
+Mosdos Yaakov V'Yisroel|NJ,Ocean,40.0948,-74.2538,y8
+Montford Area|NC,Buncombe,35.6021,-82.5630,z9
+Morganton Downtown|NC,Burke,35.7456,-81.6881,z9
+Morehead Hill|NC,Durham,35.9916,-78.9124,z9
+Mooreseville|NC,Iredell,35.5838,-80.8179,z9
+Mooresville Mill Village|NC,Iredell,35.5724,-80.8217,z9
+Monroe Downtown|NC,Union,34.9826,-80.5503,z9
+Moore Square|NC,Wake,35.7775,-78.6366,z9
+Morris High School|NY,Bronx,40.8275,-73.9034,z9;NY,Bronx,40.8273,-73.9038,z9
+Mott Haven East|NY,Bronx,40.8098,-73.9208,z9
+Monterey Old Town|CA,Monterey,36.6031,-121.8955,z9
+Montgomery Way Gateway|CA,Sacramento,38.5467,-121.4775,z9
+Model Land Company|FL,St. Johns,29.8944,-81.3182,z9
+Moore Haven Downtown|FL,Glades,26.8328,-81.0904,z9
+Montauk Association|NY,Suffolk,41.0440,-71.9062,z9
+Montcalm Park|NY,Oswego,43.4599,-76.5195,z9
+Montgomery Street-Columbus Circle|NY,Onondaga,43.0475,-76.1496,z9
+Monument Circle|NY,Wyoming,42.7436,-78.1308,z9
+Morris Village|NY,Otsego,42.5492,-75.2427,z9
+Monroe Courts|VA,Arlington,38.8856,-77.1044,z9

@@ -70,22 +70,22 @@ Oktibbeha|MS,Kemper,32.5815,-88.8070,x
 Oktibbeha County|MS,,33.425,-88.879,c
 Oktibbeha Gardens|MS,Oktibbeha,33.4687,-88.8067,0
 Oktoc|MS,Oktibbeha,33.3323,-88.7578,0
-Oklahoma Wesleyan University|OK,Washington,36.7175,-95.9567,y8;OK,Washington,36.7175,-95.9567,y8;OK,Washington,36.7175,-95.9567,y8;OK,Washington,36.7175,-95.9567,y8
-OKWU|OK,Washington,36.7175,-95.9567,y8,Oklahoma Wesleyan University;OK,Washington,36.7175,-95.9567,y8,Oklahoma Wesleyan University;OK,Washington,36.7175,-95.9567,y8,Oklahoma Wesleyan University;OK,Washington,36.7175,-95.9567,y8,Oklahoma Wesleyan University
-Oklahoma State University Center for Health Sciences|OK,Tulsa,36.1380,-96.0057,y11;OK,Tulsa,36.1380,-96.0057,y11;OK,Tulsa,36.1380,-96.0057,y11;OK,Tulsa,36.1380,-96.0057,y11
-Oklahoma Christian University|OK,Oklahoma,35.6114,-97.4695,y11;OK,Oklahoma,35.6114,-97.4695,y11;OK,Oklahoma,35.6114,-97.4695,y11;OK,Oklahoma,35.6114,-97.4695,y11
-Oklahoma Christian|OK,Oklahoma,35.6114,-97.4695,y11,Oklahoma Christian University;OK,Oklahoma,35.6114,-97.4695,y11,Oklahoma Christian University;OK,Oklahoma,35.6114,-97.4695,y11,Oklahoma Christian University;OK,Oklahoma,35.6114,-97.4695,y11,Oklahoma Christian University
-Oklahoma Christian University of Science and Arts|OK,Oklahoma,35.6114,-97.4695,y11,Oklahoma Christian University;OK,Oklahoma,35.6114,-97.4695,y11,Oklahoma Christian University;OK,Oklahoma,35.6114,-97.4695,y11,Oklahoma Christian University;OK,Oklahoma,35.6114,-97.4695,y11,Oklahoma Christian University
-Oklahoma Christian College|OK,Oklahoma,35.6114,-97.4695,y11,Oklahoma Christian University;OK,Oklahoma,35.6114,-97.4695,y11,Oklahoma Christian University;OK,Oklahoma,35.6114,-97.4695,y11,Oklahoma Christian University;OK,Oklahoma,35.6114,-97.4695,y11,Oklahoma Christian University
-Oklahoma Panhandle State University|OK,Texas,36.5945,-101.6385,y11;OK,Texas,36.5945,-101.6385,y11;OK,Texas,36.5945,-101.6385,y11;OK,Texas,36.5945,-101.6385,y11
-Oklahoma State University|OK,Payne,36.1231,-97.0697,y15;OK,Payne,36.1231,-97.0697,y15;OK,Payne,36.1231,-97.0697,y15;OK,Payne,36.1231,-97.0697,y15
-Oklahoma State University-Main Campus|OK,Payne,36.1231,-97.0697,y15,Oklahoma State University;OK,Payne,36.1231,-97.0697,y15,Oklahoma State University;OK,Payne,36.1231,-97.0697,y15,Oklahoma State University;OK,Payne,36.1231,-97.0697,y15,Oklahoma State University
-Oklahoma State University at Oklahoma City|OK,Oklahoma,35.4750,-97.5820,y11;OK,Oklahoma,35.4750,-97.5820,y11;OK,Oklahoma,35.4750,-97.5820,y11;OK,Oklahoma,35.4750,-97.5820,y11
-Oklahoma State University-Oklahoma City|OK,Oklahoma,35.4750,-97.5820,y11,Oklahoma State University at Oklahoma City;OK,Oklahoma,35.4750,-97.5820,y11,Oklahoma State University at Oklahoma City;OK,Oklahoma,35.4750,-97.5820,y11,Oklahoma State University at Oklahoma City;OK,Oklahoma,35.4750,-97.5820,y11,Oklahoma State University at Oklahoma City
-Oklahoma Baptist University|OK,Pottawatomie,35.3605,-96.9325,y11;OK,Pottawatomie,35.3605,-96.9325,y11;OK,Pottawatomie,35.3605,-96.9325,y11;OK,Pottawatomie,35.3605,-96.9325,y11
-Oklahoma City Community College|OK,Oklahoma,35.3877,-97.5701,y14;OK,Oklahoma,35.3877,-97.5701,y14;OK,Oklahoma,35.3877,-97.5701,y14;OK,Oklahoma,35.3877,-97.5701,y14
-Oklahoma City University|OK,Oklahoma,35.4953,-97.5412,y11;OK,Oklahoma,35.4953,-97.5412,y11;OK,Oklahoma,35.4953,-97.5412,y11;OK,Oklahoma,35.4953,-97.5412,y11
-Oklahoma University|OK,Cleveland,35.2094,-97.4442,y15,University of Oklahoma at Norman Campus;OK,Cleveland,35.2094,-97.4442,y15,University of Oklahoma at Norman Campus;OK,Cleveland,35.2094,-97.4442,y15,University of Oklahoma at Norman Campus;OK,Cleveland,35.2094,-97.4442,y15,University of Oklahoma at Norman Campus
-Oklahoma State University Institute of Technology|OK,Okmulgee,35.6269,-95.9404,y11;OK,Okmulgee,35.6269,-95.9404,y11;OK,Okmulgee,35.6269,-95.9404,y11;OK,Okmulgee,35.6269,-95.9404,y11
-Oklahoma Military Academy|OK,Rogers,36.3214,-95.6357,y11,Rogers State University;OK,Rogers,36.3214,-95.6357,y11,Rogers State University;OK,Rogers,36.3214,-95.6357,y11,Rogers State University;OK,Rogers,36.3214,-95.6357,y11,Rogers State University
-Oklahoma Technical College|OK,Tulsa,36.0987,-95.9050,y8;OK,Tulsa,36.0987,-95.9050,y8;OK,Tulsa,36.0987,-95.9050,y8;OK,Tulsa,36.0987,-95.9050,y8
+Oklahoma Wesleyan University|OK,Washington,36.7175,-95.9567,y8
+OKWU|OK,Washington,36.7175,-95.9567,y8,Oklahoma Wesleyan University
+Oklahoma State University Center for Health Sciences|OK,Tulsa,36.1380,-96.0057,y11
+Oklahoma Christian University|OK,Oklahoma,35.6114,-97.4695,y11
+Oklahoma Christian|OK,Oklahoma,35.6114,-97.4695,y11,Oklahoma Christian University
+Oklahoma Christian University of Science and Arts|OK,Oklahoma,35.6114,-97.4695,y11,Oklahoma Christian University
+Oklahoma Christian College|OK,Oklahoma,35.6114,-97.4695,y11,Oklahoma Christian University
+Oklahoma Panhandle State University|OK,Texas,36.5945,-101.6385,y11
+Oklahoma State University|OK,Payne,36.1231,-97.0697,y15
+Oklahoma State University-Main Campus|OK,Payne,36.1231,-97.0697,y15,Oklahoma State University
+Oklahoma State University at Oklahoma City|OK,Oklahoma,35.4750,-97.5820,y11
+Oklahoma State University-Oklahoma City|OK,Oklahoma,35.4750,-97.5820,y11,Oklahoma State University at Oklahoma City
+Oklahoma Baptist University|OK,Pottawatomie,35.3605,-96.9325,y11
+Oklahoma City Community College|OK,Oklahoma,35.3877,-97.5701,y14
+Oklahoma City University|OK,Oklahoma,35.4953,-97.5412,y11
+Oklahoma University|OK,Cleveland,35.2094,-97.4442,y15,University of Oklahoma at Norman Campus
+Oklahoma State University Institute of Technology|OK,Okmulgee,35.6269,-95.9404,y11
+Oklahoma Military Academy|OK,Rogers,36.3214,-95.6357,y11,Rogers State University
+Oklahoma Technical College|OK,Tulsa,36.0987,-95.9050,y8

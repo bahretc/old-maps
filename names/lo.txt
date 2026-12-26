@@ -88,7 +88,7 @@ Lock Two|OH,Auglaize,40.4517,-84.3691,0
 Lockbourne|OH,Franklin,39.8092,-82.9724,8
 Lockbridge|OH,Columbiana,40.7762,-80.8123,x;WV,Summers,37.8276,-80.8451,0
 Lockdale|OH,Lawrence,38.4148,-82.5093,0
-Locke|AR,Crawford,35.6740,-94.0735,0;CA,Sacramento,38.2505,-121.5094,0;IN,Elkhart,41.4717,-86.0122,0;NY,Cayuga,42.6606,-76.4308,0;TN,Shelby,35.3323,-90.0268,0;WA,Pend Oreille,48.4266,-117.3177,0;WV,Tyler,39.4548,-80.9221,0;CA,Sacramento,38.2513,-121.5101,z9;CA,Sacramento,38.2513,-121.5101,z9;CA,Sacramento,38.2513,-121.5101,z9
+Locke|AR,Crawford,35.6740,-94.0735,0;CA,Sacramento,38.2505,-121.5094,0;IN,Elkhart,41.4717,-86.0122,0;NY,Cayuga,42.6606,-76.4308,0;TN,Shelby,35.3323,-90.0268,0;WA,Pend Oreille,48.4266,-117.3177,0;WV,Tyler,39.4548,-80.9221,0;CA,Sacramento,38.2513,-121.5101,z9
 Locke Crossroads|AL,Limestone,34.9356,-86.9517,0
 Locke Hill Estates|MD,St. Mary's,38.4496,-76.7511,0
 Locke Mills|ME,Oxford,44.4001,-70.7020,0;PA,Mifflin,40.7106,-77.5233,0
@@ -254,7 +254,7 @@ Log Run|DE,New Castle,39.8104,-75.4902,0
 Log Town|MD,Montgomery,39.1368,-77.1947,x;SC,Kershaw,34.2571,-80.6017,x
 Logan|AL,Cullman,34.1382,-87.0064,0;AL,Lowndes,31.9860,-86.4905,0;AR,Benton,36.2009,-94.3874,0;CA,San Benito,36.9069,-121.6316,0;CA,Siskiyou,41.7601,-122.4395,0;CO,Logan,40.5786,-103.3583,0;GA,Wilkes,33.7251,-82.7129,0;IA,Harrison,41.6430,-95.7889,10;IL,Edgar,39.7373,-87.6050,0;IL,Franklin,37.9559,-88.8403,0;IN,Dearborn,39.2481,-84.8947,0;IN,Lawrence,38.9423,-86.5080,0;KS,Phillips,39.6617,-99.5704,9;KY,Marion,37.6299,-85.0448,x;MO,Lawrence,37.0145,-93.6160,0;MT,Gallatin,45.8844,-111.4275,8;NC,Rutherford,35.4273,-81.8993,0;ND,Ward,48.1483,-101.1538,10;NE,Logan,41.4947,-100.3004,0;NM,Quay,35.3653,-103.4108,10;NV,Lincoln,37.6097,-115.3928,x;NY,Schuyler,42.4878,-76.8286,0;OH,Defiance,41.3537,-84.7480,0;OH,Hocking,39.5401,-82.4071,13;OH,Marion,40.6051,-83.0735,x;OK,Beaver,36.5728,-100.2174,0;OR,Clackamas,45.3435,-122.4229,0;PA,Indiana,40.8167,-78.8675,0;PA,Philadelphia,40.0284,-75.1516,0;TX,Panola,32.0785,-94.0538,0;UT,Cache,41.7355,-111.8344,16;VA,Spotsylvania,38.2176,-77.7611,0;WI,Oconto,45.0866,-88.3998,0;WV,Logan,37.8487,-81.9935,10
 Logan Center|ND,Grand Forks,47.8028,-97.8184,0
-Logan Circle|DC,District of Columbia,38.9126,-77.0316,0;DC,District of Columbia,38.9098,-77.0301,z9;DC,District of Columbia,38.9098,-77.0301,z9;DC,District of Columbia,38.9098,-77.0301,z9
+Logan Circle|DC,District of Columbia,38.9126,-77.0316,0;DC,District of Columbia,38.9098,-77.0301,z9
 Logan County|AR,,35.215,-93.717,c;CO,,40.725,-103.110,c;IL,,40.125,-89.368,c;KS,,38.917,-101.148,c;KY,,36.860,-86.879,c;ND,,46.457,-99.477,c;NE,,41.567,-100.483,c;OH,,40.388,-83.766,c;OK,,35.919,-97.443,c;WV,,37.832,-81.935,c
 Logan Creek|NV,Douglas,39.0651,-119.9245,10
 Logan Creek Estates|NV,Douglas,39.0657,-119.9385,0
@@ -544,7 +544,7 @@ Longbridge|PA,Westmoreland,40.2692,-79.2956,0
 Longbrook Estates|AL,Jefferson,33.3909,-86.9500,0
 Longcreek|SC,Oconee,34.7734,-83.2590,10;SC,Pickens,34.8415,-82.5479,0;VA,Louisa,37.9313,-77.8172,x
 Longdale|FL,Seminole,28.7111,-81.3337,0;OK,Blaine,36.1334,-98.5506,8;VA,Alleghany,37.8335,-79.7756,0;VA,Henrico,37.6582,-77.4697,0;WV,Mason,38.9262,-81.9129,0
-Longdale Furnace|VA,Alleghany,37.8101,-79.6834,0;VA,Alleghany,37.8094,-79.6841,z9;VA,Alleghany,37.8094,-79.6841,z9;VA,Alleghany,37.8094,-79.6841,z9
+Longdale Furnace|VA,Alleghany,37.8101,-79.6834,0;VA,Alleghany,37.8094,-79.6841,z9
 Longdraft|MD,Montgomery,39.1382,-77.2441,0
 Longfellow|MD,Howard,39.2296,-76.8783,0;PA,Mifflin,40.5045,-77.6736,9;TX,Pecos,30.1619,-102.6385,0
 Longfield|MD,Dorchester,38.4362,-76.0244,0
@@ -611,7 +611,7 @@ Longville|CA,Plumas,40.1477,-121.2447,0;LA,Beauregard,30.6052,-93.2318,12;MD,Car
 Longvue|OH,Washington,39.4231,-81.4387,0
 Longvue Shores|VA,Suffolk (city),36.8829,-76.5108,0
 Longwill|AR,Craighead,35.7173,-90.4848,0
-Longwood|AL,Madison,34.7190,-86.5814,0;DE,New Castle,39.8098,-75.5385,0;FL,Okaloosa,30.4608,-86.5886,0;FL,Seminole,28.7031,-81.3384,14;LA,Caddo,32.5593,-93.9785,0;LA,East Baton Rouge,30.3402,-91.1370,0;LA,East Baton Rouge,30.4796,-91.0862,0;MD,Montgomery,39.0104,-77.1450,0;MO,Pettis,38.8992,-93.1699,0;MS,Washington,33.1471,-91.0662,0;NC,Brunswick,34.0035,-78.5422,0;NY,Genesee,42.9531,-78.3695,0;OH,Franklin,39.8994,-82.8122,0;PA,Chester,39.8676,-75.6705,0;SC,Beaufort,32.3227,-80.6098,0;SC,Horry,33.8141,-79.0759,0;TN,Williamson,36.0334,-86.9442,0;VA,Clarke,39.1193,-77.8761,0;VA,Rockbridge,37.6815,-79.5570,x;WI,Clark,44.8869,-90.5982,0;NY,Bronx,40.8166,-73.8995,z9;FL,Seminole,28.6994,-81.3481,z9;NY,Bronx,40.8155,-73.8991,z9;FL,Seminole,28.6994,-81.3481,z9;NY,Bronx,40.8155,-73.8991,z9;FL,Seminole,28.6994,-81.3481,z9;NY,Bronx,40.8155,-73.8991,z9
+Longwood|AL,Madison,34.7190,-86.5814,0;DE,New Castle,39.8098,-75.5385,0;FL,Okaloosa,30.4608,-86.5886,0;FL,Seminole,28.7031,-81.3384,14;LA,Caddo,32.5593,-93.9785,0;LA,East Baton Rouge,30.3402,-91.1370,0;LA,East Baton Rouge,30.4796,-91.0862,0;MD,Montgomery,39.0104,-77.1450,0;MO,Pettis,38.8992,-93.1699,0;MS,Washington,33.1471,-91.0662,0;NC,Brunswick,34.0035,-78.5422,0;NY,Genesee,42.9531,-78.3695,0;OH,Franklin,39.8994,-82.8122,0;PA,Chester,39.8676,-75.6705,0;SC,Beaufort,32.3227,-80.6098,0;SC,Horry,33.8141,-79.0759,0;TN,Williamson,36.0334,-86.9442,0;VA,Clarke,39.1193,-77.8761,0;VA,Rockbridge,37.6815,-79.5570,x;WI,Clark,44.8869,-90.5982,0;NY,Bronx,40.8166,-73.8995,z9;FL,Seminole,28.6994,-81.3481,z9;NY,Bronx,40.8155,-73.8991,z9
 Longwood Acres|VA,Chesterfield,37.4501,-77.5528,0
 Longwood Court|LA,East Baton Rouge,30.4460,-91.1482,0
 Longwood Crossing|IN,Fayette,39.6559,-85.2272,0
@@ -822,7 +822,7 @@ Los Luceros|NM,Rio Arriba,36.1097,-106.0470,10
 Los Lunas|NM,Valencia,34.8062,-106.7334,14
 Los Maderas|AZ,Maricopa,33.4492,-111.7840,0
 Los Marias|NM,Santa Fe,35.4136,-105.9431,0
-Los Medanos|CA,Contra Costa,38.0121,-121.8513,0;CA,Contra Costa,38.0065,-121.8610,y13,Los Medanos College;CA,Contra Costa,38.0065,-121.8610,y13,Los Medanos College;CA,Contra Costa,38.0065,-121.8610,y13,Los Medanos College;CA,Contra Costa,38.0065,-121.8610,y13,Los Medanos College
+Los Medanos|CA,Contra Costa,38.0121,-121.8513,0;CA,Contra Costa,38.0065,-121.8610,y13,Los Medanos College
 Los Medinas|NM,Mora,36.0442,-105.2228,0
 Los Minerales|TX,Webb,27.6555,-99.6179,9
 Los Minerales Colonia|TX,Webb,27.6514,-99.6184,0
@@ -973,7 +973,7 @@ Louis Place|FL,Hillsborough,27.9369,-82.5065,0
 Louis and J Hoyt Subdivision Colonia|TX,Hidalgo,26.2734,-97.9903,0
 Louisa|FL,Hillsborough,27.9788,-82.4671,0;IA,Linn,42.0314,-91.6674,0;KY,Lawrence,38.1143,-82.6032,11;VA,Louisa,38.0251,-78.0042,11
 Louisa County|IA,,41.219,-91.260,c;VA,,37.979,-77.963,c
-Louisburg|KS,Miami,38.6195,-94.6808,12;MN,Lac qui Parle,45.1661,-96.1712,5;MO,Dallas,37.7578,-93.1394,7;NC,Franklin,36.0990,-78.3011,12;WI,Grant,42.5792,-90.5557,0;NC,Franklin,36.1035,-78.2978,z9;NC,Franklin,36.1035,-78.2978,z9;NC,Franklin,36.1035,-78.2978,z9;NC,Franklin,36.1035,-78.2978,z9
+Louisburg|KS,Miami,38.6195,-94.6808,12;MN,Lac qui Parle,45.1661,-96.1712,5;MO,Dallas,37.7578,-93.1394,7;NC,Franklin,36.0990,-78.3011,12;WI,Grant,42.5792,-90.5557,0;NC,Franklin,36.1035,-78.2978,z9
 Louise|AR,Crittenden,35.0765,-90.2937,0;FL,Alachua,29.8375,-82.2312,0;GA,Troup,33.0840,-84.9358,0;IA,Black Hawk,42.3600,-92.2988,0;MS,Humphreys,32.9824,-90.5887,7;TN,Montgomery,36.3709,-87.3992,0;TX,Wharton,29.1114,-96.4033,12;WV,Brooke,40.3040,-80.5653,0
 Louise Heights|TN,Montgomery,36.5620,-87.4175,0
 Louisiana|MO,Pike,39.4489,-91.0515,12
@@ -1053,7 +1053,7 @@ Loves Park|IL,Winnebago,42.3200,-89.0582,15
 Loveton Farms|MD,Baltimore,39.5187,-76.6400,0
 Lovetown|TN,Maury,35.6437,-87.2511,0
 Lovett|FL,Madison,30.6283,-83.5732,0;GA,Laurens,32.6382,-82.7676,0;IN,Jennings,38.9114,-85.6330,0;NM,Hidalgo,31.6437,-108.9339,0
-Lovettsville|VA,Loudoun,39.2726,-77.6367,11;VA,Loudoun,39.2718,-77.6370,z9;VA,Loudoun,39.2718,-77.6370,z9;VA,Loudoun,39.2718,-77.6370,z9
+Lovettsville|VA,Loudoun,39.2726,-77.6367,11;VA,Loudoun,39.2718,-77.6370,z9
 Lovettville|AL,Lawrence,34.6490,-87.2106,0
 Loveville|DE,New Castle,39.7709,-75.6644,0;MD,St. Mary's,38.3621,-76.6830,0;TN,Davidson,36.2398,-86.7397,x
 Loveville Acres|MD,St. Mary's,38.3898,-76.6614,0
@@ -1067,7 +1067,7 @@ Lovilla|IL,Hamilton,38.1567,-88.6667,0
 Loving|GA,Fannin,34.9201,-84.2210,0;KY,Warren,37.0203,-86.2911,0;NM,Eddy,32.2862,-104.0958,10;OK,Le Flore,34.8670,-94.4799,0;TX,Young,33.2643,-98.5106,10
 Loving County|TX,,31.849,-103.580,c
 Loving Fork|VA,Caroline,38.0965,-77.3530,0
-Lovingston|VA,Nelson,37.7599,-78.8709,11;VA,Nelson,37.7667,-78.8649,z9;VA,Nelson,37.7667,-78.8649,z9;VA,Nelson,37.7667,-78.8649,z9
+Lovingston|VA,Nelson,37.7599,-78.8709,11;VA,Nelson,37.7667,-78.8649,z9
 Lovington|IA,Polk,41.6458,-93.6866,0;IL,Moultrie,39.7156,-88.6326,10;NM,Lea,32.9440,-103.3486,14
 Lovitis Park|FL,Hillsborough,27.9947,-82.2098,0
 Lovvorn|KY,Jefferson,38.1043,-85.6138,x
@@ -1126,7 +1126,7 @@ Lower Cumberland|KY,Letcher,36.9948,-83.8555,x
 Lower Dennysville|ME,Washington,44.9298,-67.2269,0
 Lower Dresden|OH,Muskingum,40.1134,-82.0082,0
 Lower Dutchtown|PA,Cambria,40.4173,-78.6292,0
-Lower East Side|NY,New York,40.7159,-73.9868,0;NY,New York,40.7175,-73.9880,z9;NY,New York,40.7175,-73.9880,z9;NY,New York,40.7175,-73.9880,z9
+Lower East Side|NY,New York,40.7159,-73.9868,0;NY,New York,40.7175,-73.9880,z9
 Lower Elk Creek|VA,Grayson,36.7140,-81.1593,0
 Lower Elkton|TN,Giles,35.0293,-86.9250,x
 Lower Ellis Place|MT,Lewis and Clark,47.2833,-112.2925,0
@@ -1308,60 +1308,60 @@ Lozano|TX,Cameron,26.1892,-97.5411,6
 Lozeau|MT,Mineral,47.1166,-114.7801,0
 Lozes|LA,Iberia,30.0416,-91.9596,0
 Lozier|TX,Terrell,29.9352,-101.8204,0
-Loma Linda University|CA,San Bernardino,34.0512,-117.2606,y11;CA,San Bernardino,34.0512,-117.2606,y11;CA,San Bernardino,34.0512,-117.2606,y11;CA,San Bernardino,34.0512,-117.2606,y11
-Long Beach City College|CA,Los Angeles,33.8336,-118.1356,y15;CA,Los Angeles,33.8336,-118.1356,y15;CA,Los Angeles,33.8336,-118.1356,y15;CA,Los Angeles,33.8336,-118.1356,y15
-Los Angeles College of Chiropractic|CA,Los Angeles,33.9230,-117.9834,y11,Southern California University of Health Sciences;CA,Los Angeles,33.9230,-117.9834,y11,Southern California University of Health Sciences;CA,Los Angeles,33.9230,-117.9834,y11,Southern California University of Health Sciences;CA,Los Angeles,33.9230,-117.9834,y11,Southern California University of Health Sciences
-Los Angeles Harbor College|CA,Los Angeles,33.7858,-118.2835,y13;CA,Los Angeles,33.7858,-118.2835,y13;CA,Los Angeles,33.7858,-118.2835,y13;CA,Los Angeles,33.7858,-118.2835,y13
-Los Angeles Pierce College|CA,Los Angeles,34.1839,-118.5751,y14;CA,Los Angeles,34.1839,-118.5751,y14;CA,Los Angeles,34.1839,-118.5751,y14;CA,Los Angeles,34.1839,-118.5751,y14
-Los Angeles Southwest College|CA,Los Angeles,33.9296,-118.3047,y13;CA,Los Angeles,33.9296,-118.3047,y13;CA,Los Angeles,33.9296,-118.3047,y13;CA,Los Angeles,33.9296,-118.3047,y13
-Los Angeles Trade Technical College|CA,Los Angeles,34.0319,-118.2694,y14;CA,Los Angeles,34.0319,-118.2694,y14;CA,Los Angeles,34.0319,-118.2694,y14;CA,Los Angeles,34.0319,-118.2694,y14
-Los Angeles Valley College|CA,Los Angeles,34.1752,-118.4217,y14;CA,Los Angeles,34.1752,-118.4217,y14;CA,Los Angeles,34.1752,-118.4217,y14;CA,Los Angeles,34.1752,-118.4217,y14
-Los Angeles City College|CA,Los Angeles,34.0873,-118.2922,y14;CA,Los Angeles,34.0873,-118.2922,y14;CA,Los Angeles,34.0873,-118.2922,y14;CA,Los Angeles,34.0873,-118.2922,y14
-Los Angeles County College of Nursing and Allied Health|CA,Los Angeles,34.0626,-118.2119,y8;CA,Los Angeles,34.0626,-118.2119,y8;CA,Los Angeles,34.0626,-118.2119,y8;CA,Los Angeles,34.0626,-118.2119,y8
-Los Angeles Mission College|CA,Los Angeles,34.3147,-118.4195,y14;CA,Los Angeles,34.3147,-118.4195,y14;CA,Los Angeles,34.3147,-118.4195,y14;CA,Los Angeles,34.3147,-118.4195,y14
-Los Medanos College|CA,Contra Costa,38.0065,-121.8610,y13;CA,Contra Costa,38.0065,-121.8610,y13;CA,Contra Costa,38.0065,-121.8610,y13;CA,Contra Costa,38.0065,-121.8610,y13
-Loyola Marymount University|CA,Los Angeles,33.9708,-118.4157,y14;CA,Los Angeles,33.9708,-118.4157,y14;CA,Los Angeles,33.9708,-118.4157,y14;CA,Los Angeles,33.9708,-118.4157,y14
-Loyola University Chicago|IL,Cook,42.0008,-87.6569,y14;IL,Cook,42.0008,-87.6569,y14;IL,Cook,42.0008,-87.6569,y14;IL,Cook,42.0008,-87.6569,y14
-Loras College|IA,Dubuque,42.5039,-90.6790,y11;IA,Dubuque,42.5039,-90.6790,y11;IA,Dubuque,42.5039,-90.6790,y11;IA,Dubuque,42.5039,-90.6790,y11
-Louisville Presbyterian Theological Seminary|KY,Jefferson,38.2371,-85.6864,y8;KY,Jefferson,38.2371,-85.6864,y8;KY,Jefferson,38.2371,-85.6864,y8;KY,Jefferson,38.2371,-85.6864,y8
-Louisville Seminary|KY,Jefferson,38.2371,-85.6864,y8,Louisville Presbyterian Theological Seminary;KY,Jefferson,38.2371,-85.6864,y8,Louisville Presbyterian Theological Seminary;KY,Jefferson,38.2371,-85.6864,y8,Louisville Presbyterian Theological Seminary;KY,Jefferson,38.2371,-85.6864,y8,Louisville Presbyterian Theological Seminary
-Louisville Presbyterian Seminary|KY,Jefferson,38.2371,-85.6864,y8,Louisville Presbyterian Theological Seminary;KY,Jefferson,38.2371,-85.6864,y8,Louisville Presbyterian Theological Seminary;KY,Jefferson,38.2371,-85.6864,y8,Louisville Presbyterian Theological Seminary;KY,Jefferson,38.2371,-85.6864,y8,Louisville Presbyterian Theological Seminary
-Louisiana State University at Alexandria|LA,Rapides,31.1786,-92.4144,y13;LA,Rapides,31.1786,-92.4144,y13;LA,Rapides,31.1786,-92.4144,y13;LA,Rapides,31.1786,-92.4144,y13
-Louisiana State University-Alexandria|LA,Rapides,31.1786,-92.4144,y13,Louisiana State University at Alexandria;LA,Rapides,31.1786,-92.4144,y13,Louisiana State University at Alexandria;LA,Rapides,31.1786,-92.4144,y13,Louisiana State University at Alexandria;LA,Rapides,31.1786,-92.4144,y13,Louisiana State University at Alexandria
-Louisiana State University|LA,East Baton Rouge,30.4150,-91.1789,y15,Louisiana State University and Agricultural & Mechanical College;LA,East Baton Rouge,30.4150,-91.1789,y15,Louisiana State University and Agricultural & Mechanical College;LA,East Baton Rouge,30.4150,-91.1789,y15,Louisiana State University and Agricultural & Mechanical College;LA,East Baton Rouge,30.4150,-91.1789,y15,Louisiana State University and Agricultural & Mechanical College
-Louisiana State University at Eunice|LA,St. Landry,30.4733,-92.4345,y11;LA,St. Landry,30.4733,-92.4345,y11;LA,St. Landry,30.4733,-92.4345,y11;LA,St. Landry,30.4733,-92.4345,y11
-Louisiana State University-Eunice|LA,St. Landry,30.4733,-92.4345,y11,Louisiana State University at Eunice;LA,St. Landry,30.4733,-92.4345,y11,Louisiana State University at Eunice;LA,St. Landry,30.4733,-92.4345,y11,Louisiana State University at Eunice;LA,St. Landry,30.4733,-92.4345,y11,Louisiana State University at Eunice
-Louisiana State University at Shreveport|LA,Caddo,32.4285,-93.7056,y14;LA,Caddo,32.4285,-93.7056,y14;LA,Caddo,32.4285,-93.7056,y14;LA,Caddo,32.4285,-93.7056,y14
-Louisiana State University-Shreveport|LA,Caddo,32.4285,-93.7056,y14,Louisiana State University at Shreveport;LA,Caddo,32.4285,-93.7056,y14,Louisiana State University at Shreveport;LA,Caddo,32.4285,-93.7056,y14,Louisiana State University at Shreveport;LA,Caddo,32.4285,-93.7056,y14,Louisiana State University at Shreveport
-Louisiana Christian University|LA,Rapides,31.3245,-92.4260,y8;LA,Rapides,31.3245,-92.4260,y8;LA,Rapides,31.3245,-92.4260,y8;LA,Rapides,31.3245,-92.4260,y8
-Louisiana Tech University|LA,Lincoln,32.5283,-92.6500,y14;LA,Lincoln,32.5283,-92.6500,y14;LA,Lincoln,32.5283,-92.6500,y14;LA,Lincoln,32.5283,-92.6500,y14
-Louisiana Tech|LA,Lincoln,32.5283,-92.6500,y14,Louisiana Tech University;LA,Lincoln,32.5283,-92.6500,y14,Louisiana Tech University;LA,Lincoln,32.5283,-92.6500,y14,Louisiana Tech University;LA,Lincoln,32.5283,-92.6500,y14,Louisiana Tech University
-Loyola University New Orleans|LA,Orleans,29.9361,-90.1204,y11;LA,Orleans,29.9361,-90.1204,y11;LA,Orleans,29.9361,-90.1204,y11;LA,Orleans,29.9361,-90.1204,y11
-Louisiana Technical College Sullivan Campus|LA,St. Tammany,30.3791,-89.8992,y13,Northshore Technical Community College;LA,St. Tammany,30.3791,-89.8992,y13,Northshore Technical Community College;LA,St. Tammany,30.3791,-89.8992,y13,Northshore Technical Community College;LA,St. Tammany,30.3791,-89.8992,y13,Northshore Technical Community College
-Loyola University Maryland|MD,Baltimore (city),39.3464,-76.6219,y11;MD,Baltimore (city),39.3464,-76.6219,y11;MD,Baltimore (city),39.3464,-76.6219,y11;MD,Baltimore (city),39.3464,-76.6219,y11
-Longy School of Music of Bard College|MA,Middlesex,42.3787,-71.1235,y8;MA,Middlesex,42.3787,-71.1235,y8;MA,Middlesex,42.3787,-71.1235,y8;MA,Middlesex,42.3787,-71.1235,y8
-Longy School of Music|MA,Middlesex,42.3787,-71.1235,y8,Longy School of Music of Bard College;MA,Middlesex,42.3787,-71.1235,y8,Longy School of Music of Bard College;MA,Middlesex,42.3787,-71.1235,y8,Longy School of Music of Bard College;MA,Middlesex,42.3787,-71.1235,y8,Longy School of Music of Bard College
-Logan University|MO,St. Louis,38.6313,-90.5423,y11;MO,St. Louis,38.6313,-90.5423,y11;MO,St. Louis,38.6313,-90.5423,y11;MO,St. Louis,38.6313,-90.5423,y11
-Long Island University|NY,Nassau,40.8207,-73.5937,y14;NY,Nassau,40.8207,-73.5937,y14;NY,Nassau,40.8207,-73.5937,y14;NY,Nassau,40.8207,-73.5937,y14
-Louisburg College|NC,Franklin,36.1050,-78.2990,y8;NC,Franklin,36.1050,-78.2990,y8;NC,Franklin,36.1050,-78.2990,y8;NC,Franklin,36.1050,-78.2990,y8
-Lorain County Community College|OH,Lorain,41.4133,-82.0735,y13;OH,Lorain,41.4133,-82.0735,y13;OH,Lorain,41.4133,-82.0735,y13;OH,Lorain,41.4133,-82.0735,y13
-Lourdes University|OH,Lucas,41.7100,-83.7061,y8;OH,Lucas,41.7100,-83.7061,y8;OH,Lucas,41.7100,-83.7061,y8;OH,Lucas,41.7100,-83.7061,y8
-Lowcountry|SC,Beaufort,32.4202,-80.6895,y11,Technical College of the Lowcountry;SC,Beaufort,32.4202,-80.6895,y11,Technical College of the Lowcountry;SC,Beaufort,32.4202,-80.6895,y11,Technical College of the Lowcountry;SC,Beaufort,32.4202,-80.6895,y11,Technical College of the Lowcountry
-Lone Star College System|TX,Montgomery,30.1874,-95.4881,y15;TX,Montgomery,30.1874,-95.4881,y15;TX,Montgomery,30.1874,-95.4881,y15;TX,Montgomery,30.1874,-95.4881,y15
-Longwood University|VA,Prince Edward,37.2980,-78.3970,y11;VA,Prince Edward,37.2980,-78.3970,y11;VA,Prince Edward,37.2980,-78.3970,y11;VA,Prince Edward,37.2980,-78.3970,y11
-Lord Fairfax Community College|VA,Frederick,39.0360,-78.2673,y13,Laurel Ridge Community College;VA,Frederick,39.0360,-78.2673,y13,Laurel Ridge Community College;VA,Frederick,39.0360,-78.2673,y13,Laurel Ridge Community College;VA,Frederick,39.0360,-78.2673,y13,Laurel Ridge Community College
-Lower Columbia College|WA,Cowlitz,46.1421,-122.9359,y11;WA,Cowlitz,46.1421,-122.9359,y11;WA,Cowlitz,46.1421,-122.9359,y11;WA,Cowlitz,46.1421,-122.9359,y11
-Louisiana State University Health Sciences Center-Shreveport|LA,Caddo,32.4807,-93.7610,y11;LA,Caddo,32.4807,-93.7610,y11;LA,Caddo,32.4807,-93.7610,y11;LA,Caddo,32.4807,-93.7610,y11
-Los Angeles Pacific University|CA,Los Angeles,34.1107,-117.8275,y11;CA,Los Angeles,34.1107,-117.8275,y11;CA,Los Angeles,34.1107,-117.8275,y11;CA,Los Angeles,34.1107,-117.8275,y11
-Louisiana Delta Community College|LA,Ouachita,32.4964,-92.0327,y11;LA,Ouachita,32.4964,-92.0327,y11;LA,Ouachita,32.4964,-92.0327,y11;LA,Ouachita,32.4964,-92.0327,y11
-Logan Neighborhood|NC,Cabarrus,35.4006,-80.5803,z9;NC,Cabarrus,35.4006,-80.5803,z9;NC,Cabarrus,35.4006,-80.5803,z9;NC,Cabarrus,35.4006,-80.5803,z9
-Longview Gardens|NC,Wake,35.7781,-78.5991,z9;NC,Wake,35.7781,-78.5991,z9;NC,Wake,35.7781,-78.5991,z9;NC,Wake,35.7781,-78.5991,z9
-Los Angeles Plaza|CA,Los Angeles,34.0566,-118.2396,z9;CA,Los Angeles,34.0566,-118.2396,z9;CA,Los Angeles,34.0566,-118.2396,z9
-Los Feliz Boulevard Courtyard Apartments|CA,Los Angeles,34.0746,-118.3146,z9;CA,Los Angeles,34.0746,-118.3146,z9;CA,Los Angeles,34.0746,-118.3146,z9
-Los Feliz Village Multi-Family|CA,Los Angeles,34.1086,-118.2917,z9;CA,Los Angeles,34.1086,-118.2917,z9;CA,Los Angeles,34.1086,-118.2917,z9
-Lower Arroyo Seco|CA,Los Angeles,34.1341,-118.1626,z9;CA,Los Angeles,34.1341,-118.1626,z9;CA,Los Angeles,34.1341,-118.1626,z9
-Los Robles|FL,Leon,30.4614,-84.2756,z9;FL,Leon,30.4614,-84.2756,z9;FL,Leon,30.4614,-84.2756,z9
-Lowertown|NY,Niagara,43.1798,-78.6781,z9;NY,Niagara,43.1798,-78.6781,z9;NY,Niagara,43.1798,-78.6781,z9
-Lowville & Beaver River Railroad|NY,Lewis,43.8606,-75.4369,z9;NY,Lewis,43.8606,-75.4369,z9;NY,Lewis,43.8606,-75.4369,z9
-Long Marsh Run|VA,Clarke,39.1611,-77.9150,z9;VA,Clarke,39.1611,-77.9150,z9;VA,Clarke,39.1611,-77.9150,z9
-Lower Basin|VA,Lynchburg (city),37.4178,-79.1437,z9;VA,Lynchburg (city),37.4178,-79.1437,z9;VA,Lynchburg (city),37.4178,-79.1437,z9
+Loma Linda University|CA,San Bernardino,34.0512,-117.2606,y11
+Long Beach City College|CA,Los Angeles,33.8336,-118.1356,y15
+Los Angeles College of Chiropractic|CA,Los Angeles,33.9230,-117.9834,y11,Southern California University of Health Sciences
+Los Angeles Harbor College|CA,Los Angeles,33.7858,-118.2835,y13
+Los Angeles Pierce College|CA,Los Angeles,34.1839,-118.5751,y14
+Los Angeles Southwest College|CA,Los Angeles,33.9296,-118.3047,y13
+Los Angeles Trade Technical College|CA,Los Angeles,34.0319,-118.2694,y14
+Los Angeles Valley College|CA,Los Angeles,34.1752,-118.4217,y14
+Los Angeles City College|CA,Los Angeles,34.0873,-118.2922,y14
+Los Angeles County College of Nursing and Allied Health|CA,Los Angeles,34.0626,-118.2119,y8
+Los Angeles Mission College|CA,Los Angeles,34.3147,-118.4195,y14
+Los Medanos College|CA,Contra Costa,38.0065,-121.8610,y13
+Loyola Marymount University|CA,Los Angeles,33.9708,-118.4157,y14
+Loyola University Chicago|IL,Cook,42.0008,-87.6569,y14
+Loras College|IA,Dubuque,42.5039,-90.6790,y11
+Louisville Presbyterian Theological Seminary|KY,Jefferson,38.2371,-85.6864,y8
+Louisville Seminary|KY,Jefferson,38.2371,-85.6864,y8,Louisville Presbyterian Theological Seminary
+Louisville Presbyterian Seminary|KY,Jefferson,38.2371,-85.6864,y8,Louisville Presbyterian Theological Seminary
+Louisiana State University at Alexandria|LA,Rapides,31.1786,-92.4144,y13
+Louisiana State University-Alexandria|LA,Rapides,31.1786,-92.4144,y13,Louisiana State University at Alexandria
+Louisiana State University|LA,East Baton Rouge,30.4150,-91.1789,y15,Louisiana State University and Agricultural & Mechanical College
+Louisiana State University at Eunice|LA,St. Landry,30.4733,-92.4345,y11
+Louisiana State University-Eunice|LA,St. Landry,30.4733,-92.4345,y11,Louisiana State University at Eunice
+Louisiana State University at Shreveport|LA,Caddo,32.4285,-93.7056,y14
+Louisiana State University-Shreveport|LA,Caddo,32.4285,-93.7056,y14,Louisiana State University at Shreveport
+Louisiana Christian University|LA,Rapides,31.3245,-92.4260,y8
+Louisiana Tech University|LA,Lincoln,32.5283,-92.6500,y14
+Louisiana Tech|LA,Lincoln,32.5283,-92.6500,y14,Louisiana Tech University
+Loyola University New Orleans|LA,Orleans,29.9361,-90.1204,y11
+Louisiana Technical College Sullivan Campus|LA,St. Tammany,30.3791,-89.8992,y13,Northshore Technical Community College
+Loyola University Maryland|MD,Baltimore (city),39.3464,-76.6219,y11
+Longy School of Music of Bard College|MA,Middlesex,42.3787,-71.1235,y8
+Longy School of Music|MA,Middlesex,42.3787,-71.1235,y8,Longy School of Music of Bard College
+Logan University|MO,St. Louis,38.6313,-90.5423,y11
+Long Island University|NY,Nassau,40.8207,-73.5937,y14
+Louisburg College|NC,Franklin,36.1050,-78.2990,y8
+Lorain County Community College|OH,Lorain,41.4133,-82.0735,y13
+Lourdes University|OH,Lucas,41.7100,-83.7061,y8
+Lowcountry|SC,Beaufort,32.4202,-80.6895,y11,Technical College of the Lowcountry
+Lone Star College System|TX,Montgomery,30.1874,-95.4881,y15
+Longwood University|VA,Prince Edward,37.2980,-78.3970,y11
+Lord Fairfax Community College|VA,Frederick,39.0360,-78.2673,y13,Laurel Ridge Community College
+Lower Columbia College|WA,Cowlitz,46.1421,-122.9359,y11
+Louisiana State University Health Sciences Center-Shreveport|LA,Caddo,32.4807,-93.7610,y11
+Los Angeles Pacific University|CA,Los Angeles,34.1107,-117.8275,y11
+Louisiana Delta Community College|LA,Ouachita,32.4964,-92.0327,y11
+Logan Neighborhood|NC,Cabarrus,35.4006,-80.5803,z9
+Longview Gardens|NC,Wake,35.7781,-78.5991,z9
+Los Angeles Plaza|CA,Los Angeles,34.0566,-118.2396,z9
+Los Feliz Boulevard Courtyard Apartments|CA,Los Angeles,34.0746,-118.3146,z9
+Los Feliz Village Multi-Family|CA,Los Angeles,34.1086,-118.2917,z9
+Lower Arroyo Seco|CA,Los Angeles,34.1341,-118.1626,z9
+Los Robles|FL,Leon,30.4614,-84.2756,z9
+Lowertown|NY,Niagara,43.1798,-78.6781,z9
+Lowville & Beaver River Railroad|NY,Lewis,43.8606,-75.4369,z9
+Long Marsh Run|VA,Clarke,39.1611,-77.9150,z9
+Lower Basin|VA,Lynchburg (city),37.4178,-79.1437,z9

@@ -1,4 +1,4 @@
-WLAC|CA,Los Angeles,34.0045,-118.3867,y13,West Los Angeles College;CA,Los Angeles,34.0045,-118.3867,y13,West Los Angeles College;CA,Los Angeles,34.0045,-118.3867,y13,West Los Angeles College;CA,Los Angeles,34.0045,-118.3867,y13,West Los Angeles College
-W&L|VA,Lexington (city),37.7889,-79.4430,y11,Washington and Lee University;VA,Lexington (city),37.7889,-79.4430,y11,Washington and Lee University;VA,Lexington (city),37.7889,-79.4430,y11,Washington and Lee University;VA,Lexington (city),37.7889,-79.4430,y11,Washington and Lee University
-WLU|VA,Lexington (city),37.7889,-79.4430,y11,Washington and Lee University;VA,Lexington (city),37.7889,-79.4430,y11,Washington and Lee University;VA,Lexington (city),37.7889,-79.4430,y11,Washington and Lee University;VA,Lexington (city),37.7889,-79.4430,y11,Washington and Lee University
-WLC|WI,Milwaukee,43.0369,-88.0227,y11,Wisconsin Lutheran College;WI,Milwaukee,43.0369,-88.0227,y11,Wisconsin Lutheran College;WI,Milwaukee,43.0369,-88.0227,y11,Wisconsin Lutheran College;WI,Milwaukee,43.0369,-88.0227,y11,Wisconsin Lutheran College
+WLAC|CA,Los Angeles,34.0045,-118.3867,y13,West Los Angeles College
+W&L|VA,Lexington (city),37.7889,-79.4430,y11,Washington and Lee University
+WLU|VA,Lexington (city),37.7889,-79.4430,y11,Washington and Lee University
+WLC|WI,Milwaukee,43.0369,-88.0227,y11,Wisconsin Lutheran College

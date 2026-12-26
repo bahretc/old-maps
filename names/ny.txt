@@ -15,9 +15,9 @@ Nyssa|MO,Butler,36.6398,-90.2426,0;OR,Malheur,43.8768,-116.9949,12
 Nyssa Heights|OR,Malheur,43.8943,-117.0260,0
 Nysted|NE,Howard,41.1345,-98.6145,0
 Nystrom Village|CA,Contra Costa,37.9271,-122.3566,0
-NYCCT|NY,Kings,40.6955,-73.9879,y14,CUNY New York City College of Technology;NY,Kings,40.6955,-73.9879,y14,CUNY New York City College of Technology;NY,Kings,40.6955,-73.9879,y14,CUNY New York City College of Technology;NY,Kings,40.6955,-73.9879,y14,CUNY New York City College of Technology
-NYLS|NY,New York,40.7180,-74.0070,y11,New York Law School;NY,New York,40.7180,-74.0070,y11,New York Law School;NY,New York,40.7180,-74.0070,y11,New York Law School;NY,New York,40.7180,-74.0070,y11,New York Law School
-NYTS|NY,New York,40.8118,-73.9615,y8,New York Theological Seminary;NY,New York,40.8118,-73.9615,y8,New York Theological Seminary;NY,New York,40.8118,-73.9615,y8,New York Theological Seminary;NY,New York,40.8118,-73.9615,y8,New York Theological Seminary
-NYU|NY,New York,40.7295,-73.9973,y15,New York University;NY,New York,40.7295,-73.9973,y15,New York University;NY,New York,40.7295,-73.9973,y15,New York University;NY,New York,40.7295,-73.9973,y15,New York University
-NYSID|NY,New York,40.7686,-73.9624,y8,New York School of Interior Design;NY,New York,40.7686,-73.9624,y8,New York School of Interior Design;NY,New York,40.7686,-73.9624,y8,New York School of Interior Design;NY,New York,40.7686,-73.9624,y8,New York School of Interior Design
-NY School of Interior Design|NY,New York,40.7686,-73.9624,y8,New York School of Interior Design;NY,New York,40.7686,-73.9624,y8,New York School of Interior Design;NY,New York,40.7686,-73.9624,y8,New York School of Interior Design;NY,New York,40.7686,-73.9624,y8,New York School of Interior Design
+NYCCT|NY,Kings,40.6955,-73.9879,y14,CUNY New York City College of Technology
+NYLS|NY,New York,40.7180,-74.0070,y11,New York Law School
+NYTS|NY,New York,40.8118,-73.9615,y8,New York Theological Seminary
+NYU|NY,New York,40.7295,-73.9973,y15,New York University
+NYSID|NY,New York,40.7686,-73.9624,y8,New York School of Interior Design
+NY School of Interior Design|NY,New York,40.7686,-73.9624,y8,New York School of Interior Design

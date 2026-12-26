@@ -177,7 +177,7 @@ Nellieburg|MS,Lauderdale,32.4068,-88.7773,12
 Nellis|WV,Boone,38.1509,-81.7426,0
 Nellis AFB|NV,Clark,36.2466,-115.0571,11
 Nellis Lands Colonia|TX,Maverick,28.6864,-100.4854,0
-Nelliston|NY,Montgomery,42.9348,-74.6135,9;NY,Montgomery,42.9343,-74.6164,z9;NY,Montgomery,42.9343,-74.6164,z9;NY,Montgomery,42.9343,-74.6164,z9
+Nelliston|NY,Montgomery,42.9348,-74.6135,9;NY,Montgomery,42.9343,-74.6164,z9
 Nellita|WA,Kitsap,47.5898,-122.9352,0
 Nellsville|MI,Roscommon,44.3358,-84.8134,0
 Nelly Green Estates|NC,Iredell,35.8024,-80.8315,0
@@ -409,15 +409,15 @@ New Auberry|CA,Fresno,37.0933,-119.4971,0
 New Auburn|IL,Cook,41.7539,-87.6467,0;ME,Androscoggin,44.0834,-70.2228,0;MN,Sibley,44.6736,-94.2297,9;WI,Chippewa,45.2041,-91.5582,9
 New Augusta|AR,Woodruff,35.2712,-91.3587,0;IN,Marion,39.8834,-86.2386,0;MS,Perry,31.2024,-89.0348,9
 New Baden|IL,Clinton,38.5350,-89.7006,12;TX,Robertson,31.0510,-96.4291,0
-New Baltimore|IN,Posey,38.1773,-87.9175,0;MI,Macomb,42.6811,-82.7369,14;NY,Greene,42.4462,-73.7885,10;OH,Hamilton,39.2648,-84.6674,10;OH,Stark,40.9845,-81.2495,0;PA,Somerset,39.9859,-78.7728,7;PA,York,39.8251,-76.9733,0;VA,Fauquier,38.7673,-77.7283,13;VA,Fauquier,38.7689,-77.7222,z9;VA,Fauquier,38.7689,-77.7222,z9;VA,Fauquier,38.7689,-77.7222,z9
+New Baltimore|IN,Posey,38.1773,-87.9175,0;MI,Macomb,42.6811,-82.7369,14;NY,Greene,42.4462,-73.7885,10;OH,Hamilton,39.2648,-84.6674,10;OH,Stark,40.9845,-81.2495,0;PA,Somerset,39.9859,-78.7728,7;PA,York,39.8251,-76.9733,0;VA,Fauquier,38.7673,-77.7283,13;VA,Fauquier,38.7689,-77.7222,z9
 New Bavaria|OH,Henry,41.2037,-84.1683,6
 New Beaver|PA,Lawrence,40.8765,-80.3706,10
 New Bedford|IL,Bureau,41.5128,-89.7207,6;MA,Bristol,41.6362,-70.9342,17;NJ,Monmouth,40.1793,-74.0621,0;OH,Coshocton,40.4448,-81.7651,0;PA,Lawrence,41.0973,-80.5048,11
 New Belden|NC,Pitt,35.6185,-77.2947,0
 New Bergen|PA,Potter,41.6281,-77.7150,x
-New Berlin|FL,Duval,30.3986,-81.5526,0;IL,Sangamon,39.7253,-89.9107,10;NC,Columbus,34.3152,-78.2197,0;NY,Chenango,42.6242,-75.3316,10;PA,Union,40.8790,-76.9869,10;TX,Guadalupe,29.4641,-98.1011,9;WI,Waukesha,42.9764,-88.1084,15;NY,Chenango,42.6249,-75.3315,z9;NY,Chenango,42.6249,-75.3315,z9;NY,Chenango,42.6249,-75.3315,z9
+New Berlin|FL,Duval,30.3986,-81.5526,0;IL,Sangamon,39.7253,-89.9107,10;NC,Columbus,34.3152,-78.2197,0;NY,Chenango,42.6242,-75.3316,10;PA,Union,40.8790,-76.9869,10;TX,Guadalupe,29.4641,-98.1011,9;WI,Waukesha,42.9764,-88.1084,15;NY,Chenango,42.6249,-75.3315,z9
 New Berlinville|PA,Berks,40.3454,-75.6330,10
-New Bern|NC,Craven,35.1085,-77.0441,15;NC,Craven,35.1082,-77.0396,z9;NC,Craven,35.1082,-77.0396,z9;NC,Craven,35.1082,-77.0396,z9;NC,Craven,35.1082,-77.0396,z9
+New Bern|NC,Craven,35.1085,-77.0441,15;NC,Craven,35.1082,-77.0396,z9
 New Bethel|AL,Colbert,34.6451,-87.7917,0;MS,Tishomingo,34.4929,-88.2487,0;TN,Fayette,35.0945,-89.5345,0;TN,McMinn,35.3109,-84.5669,0;TN,Sullivan,36.4262,-82.3529,0
 New Bethlehem|PA,Clarion,41.0017,-79.3314,10
 New Bielau|TX,Colorado,29.6344,-96.7733,0
@@ -468,7 +468,7 @@ New Carlisle|IN,St. Joseph,41.7003,-86.5095,11;OH,Clark,39.9362,-84.0255,12
 New Carrollton|IN,Ripley,38.9448,-85.3652,0;MD,Prince George's,38.9698,-76.8800,14
 New Carthage|LA,Tensas,32.2140,-91.1259,x
 New Cassel|NY,Nassau,40.7590,-73.5696,10
-New Castle|AL,Jefferson,33.6490,-86.7686,0;CO,Garfield,39.5728,-107.5364,12;DE,New Castle,39.6621,-75.5663,12;IL,Tazewell,40.5786,-89.3612,x;IN,Henry,39.9289,-85.3702,14;KY,Henry,38.4334,-85.1697,10;MO,Johnson,38.5706,-93.6366,0;NC,Wilkes,36.1074,-80.9059,0;NC,Wilkes,36.1665,-80.9556,x;NH,Rockingham,43.0723,-70.7162,0;OH,Belmont,39.8909,-81.0757,0;OH,Lawrence,38.5859,-82.6968,0;PA,Clearfield,40.8778,-78.3425,0;PA,Lawrence,41.0037,-80.3470,14;PA,Schuylkill,40.7301,-76.2116,0;UT,Salt Lake,40.5936,-111.9788,0;VA,Craig,37.5001,-80.1109,7;VA,Craig,37.5039,-80.1094,z9;VA,Craig,37.5039,-80.1094,z9;VA,Craig,37.5039,-80.1094,z9
+New Castle|AL,Jefferson,33.6490,-86.7686,0;CO,Garfield,39.5728,-107.5364,12;DE,New Castle,39.6621,-75.5663,12;IL,Tazewell,40.5786,-89.3612,x;IN,Henry,39.9289,-85.3702,14;KY,Henry,38.4334,-85.1697,10;MO,Johnson,38.5706,-93.6366,0;NC,Wilkes,36.1074,-80.9059,0;NC,Wilkes,36.1665,-80.9556,x;NH,Rockingham,43.0723,-70.7162,0;OH,Belmont,39.8909,-81.0757,0;OH,Lawrence,38.5859,-82.6968,0;PA,Clearfield,40.8778,-78.3425,0;PA,Lawrence,41.0037,-80.3470,14;PA,Schuylkill,40.7301,-76.2116,0;UT,Salt Lake,40.5936,-111.9788,0;VA,Craig,37.5001,-80.1109,7;VA,Craig,37.5039,-80.1094,z9
 New Castle County|DE,,39.578,-75.639,c
 New Castle Estates|AL,Lauderdale,34.8704,-87.7023,0
 New Castle Junction|PA,Lawrence,40.9653,-80.3692,0
@@ -489,7 +489,7 @@ New Cold Harbor|VA,Hanover,37.5829,-77.2911,0
 New Colony|TX,Bell,30.9621,-97.1630,0;TX,Cass,33.0479,-94.2991,0
 New Columbia|IL,Massac,37.3106,-88.7753,0;PA,Union,41.0409,-76.8669,10
 New Columbus|IN,Madison,40.0189,-85.6558,0;KY,Owen,38.4576,-84.6452,0;PA,Carbon,40.8684,-75.8152,0;PA,Luzerne,41.1734,-76.2935,8
-New Concord|KY,Calloway,36.5484,-88.1548,0;NY,Columbia,42.3954,-73.5265,0;OH,Muskingum,39.9937,-81.7340,11;NY,Columbia,42.3961,-73.5246,z9;NY,Columbia,42.3961,-73.5246,z9;NY,Columbia,42.3961,-73.5246,z9
+New Concord|KY,Calloway,36.5484,-88.1548,0;NY,Columbia,42.3954,-73.5265,0;OH,Muskingum,39.9937,-81.7340,11;NY,Columbia,42.3961,-73.5246,z9
 New Connecticut|NY,Tioga,42.2731,-76.1480,0
 New Convert|AL,Chilton,32.8198,-86.8372,0
 New Cordell|OK,Washita,35.2969,-98.9838,11
@@ -638,7 +638,7 @@ New Hebron|IL,Crawford,38.9500,-87.7445,0;MS,Lawrence,31.7310,-89.9787,9
 New Helena|NE,Custer,41.6114,-99.7512,0
 New Hempstead|NY,Rockland,41.1501,-74.0363,12
 New Herman|TN,Bedford,35.3351,-86.4433,0
-New Hill|AL,Jefferson,33.4184,-86.9219,0;NC,Wake,35.6810,-78.9356,0;SC,Union,34.7265,-81.5898,0;WV,Monongalia,39.6684,-80.0715,0;NC,Wake,35.6777,-78.9399,z9;NC,Wake,35.6777,-78.9399,z9;NC,Wake,35.6777,-78.9399,z9;NC,Wake,35.6777,-78.9399,z9
+New Hill|AL,Jefferson,33.4184,-86.9219,0;NC,Wake,35.6810,-78.9356,0;SC,Union,34.7265,-81.5898,0;WV,Monongalia,39.6684,-80.0715,0;NC,Wake,35.6777,-78.9399,z9
 New Holland|GA,Hall,34.3070,-83.8024,0;IL,Logan,40.1848,-89.5809,8;MI,Ottawa,42.8561,-86.0789,0;NC,Hyde,35.4435,-76.1696,0;OH,Pickaway,39.5540,-83.2569,10;PA,Lancaster,40.1018,-76.0852,13;SC,Aiken,33.6943,-81.4907,0;SD,Douglas,43.4272,-98.6092,6
 New Holland Crossroads|SC,Aiken,33.7010,-81.4804,0
 New Holmesville|MS,Pike,31.2127,-90.3140,x
@@ -681,7 +681,7 @@ New Kent|VA,New Kent,37.5176,-76.9789,12
 New Kent County|VA,,37.505,-76.997,c
 New Kingman|AZ,Mohave,35.2616,-114.0113,0
 New Kingman-Butler|AZ,Mohave,35.2645,-114.0091,12
-New Kingston|NY,Delaware,42.2137,-74.6821,0;NY,Delaware,42.2146,-74.6814,z9;NY,Delaware,42.2146,-74.6814,z9;NY,Delaware,42.2146,-74.6814,z9
+New Kingston|NY,Delaware,42.2137,-74.6821,0;NY,Delaware,42.2146,-74.6814,z9
 New Kingstown|PA,Cumberland,40.2331,-77.0797,10
 New Kirk|MO,Dade,37.2876,-93.8302,0
 New Knoxville|OH,Auglaize,40.4937,-84.3147,10
@@ -722,7 +722,7 @@ New Manchester|WV,Hancock,40.5315,-80.5801,0
 New Mannford|OK,Creek,36.1229,-96.3575,0
 New Mansfield|OH,Athens,39.3240,-82.2199,0
 New Marion|IN,Ripley,39.0076,-85.3588,8
-New Market|AL,Madison,34.9101,-86.4278,13;DE,Sussex,38.8073,-75.3969,0;IA,Taylor,40.7311,-94.8997,9;IL,Gallatin,37.7917,-88.2384,x;IN,Clark,38.5356,-85.6169,0;IN,Montgomery,39.9525,-86.9214,9;KY,Marion,37.5017,-85.3108,0;MD,Frederick,39.3826,-77.2694,11;MN,Scott,44.5730,-93.3536,0;MO,Platte,39.5025,-94.7994,7;NC,Randolph,35.8293,-79.8656,0;NJ,Middlesex,40.5743,-74.4524,0;OH,Highland,39.1353,-83.6688,0;PA,York,40.2231,-76.8522,7;SC,Darlington,34.4015,-80.1423,0;SC,Greenwood,34.1629,-82.1346,0;SC,Williamsburg,33.5335,-79.9973,x;TN,Jefferson,36.1040,-83.5527,10;VA,Prince William,38.7979,-77.5180,0;VA,Shenandoah,38.6479,-78.6714,11;VA,Shenandoah,38.6470,-78.6720,z9;VA,Shenandoah,38.6470,-78.6720,z9;VA,Shenandoah,38.6470,-78.6720,z9
+New Market|AL,Madison,34.9101,-86.4278,13;DE,Sussex,38.8073,-75.3969,0;IA,Taylor,40.7311,-94.8997,9;IL,Gallatin,37.7917,-88.2384,x;IN,Clark,38.5356,-85.6169,0;IN,Montgomery,39.9525,-86.9214,9;KY,Marion,37.5017,-85.3108,0;MD,Frederick,39.3826,-77.2694,11;MN,Scott,44.5730,-93.3536,0;MO,Platte,39.5025,-94.7994,7;NC,Randolph,35.8293,-79.8656,0;NJ,Middlesex,40.5743,-74.4524,0;OH,Highland,39.1353,-83.6688,0;PA,York,40.2231,-76.8522,7;SC,Darlington,34.4015,-80.1423,0;SC,Greenwood,34.1629,-82.1346,0;SC,Williamsburg,33.5335,-79.9973,x;TN,Jefferson,36.1040,-83.5527,10;VA,Prince William,38.7979,-77.5180,0;VA,Shenandoah,38.6479,-78.6714,11;VA,Shenandoah,38.6470,-78.6720,z9
 New Market Farms|MD,Frederick,39.3901,-77.2858,0
 New Market View|MD,Frederick,39.3520,-77.2539,0
 New Market West|MD,Frederick,39.3887,-77.2805,0
@@ -862,7 +862,7 @@ New Silver Brook|PA,Schuylkill,40.8840,-75.9666,0
 New Site|AL,Tallapoosa,33.0373,-85.7741,10;MS,Prentiss,34.5593,-88.4095,11
 New Smithville|PA,Lehigh,40.5798,-75.7282,0
 New Smyrna|FL,Volusia,29.0503,-80.9331,x
-New Smyrna Beach|FL,Volusia,29.0258,-80.9270,15;FL,Volusia,29.0251,-80.9238,z9;FL,Volusia,29.0251,-80.9238,z9;FL,Volusia,29.0251,-80.9238,z9
+New Smyrna Beach|FL,Volusia,29.0258,-80.9270,15;FL,Volusia,29.0251,-80.9238,z9
 New Somerset|OH,Jefferson,40.5159,-80.7059,0
 New South Memphis|TN,Shelby,35.0868,-90.0568,0
 New Spadra|AR,Johnson,35.4204,-93.5163,0
@@ -963,9 +963,9 @@ Newaygo County|MI,,43.554,-85.801,c
 Newberg|OR,Yamhill,45.3001,-122.9732,15
 Newberg Corners|WI,La Crosse,43.7775,-90.9779,0
 Newberger Pines|FL,Hillsborough,28.1633,-82.4502,0
-Newbern|AL,Hale,32.5932,-87.5328,7;IA,Marion,41.1608,-93.3085,0;IL,Jersey,39.0070,-90.3371,0;IN,Bartholomew,39.2353,-85.7508,9;KY,Livingston,37.0859,-88.3173,0;OH,Shelby,40.2514,-84.2411,0;TN,Dyer,36.1128,-89.2617,12;VA,Pulaski,37.0735,-80.6906,0;VA,Pulaski,37.0734,-80.6914,z9;VA,Pulaski,37.0734,-80.6914,z9;VA,Pulaski,37.0734,-80.6914,z9
+Newbern|AL,Hale,32.5932,-87.5328,7;IA,Marion,41.1608,-93.3085,0;IL,Jersey,39.0070,-90.3371,0;IN,Bartholomew,39.2353,-85.7508,9;KY,Livingston,37.0859,-88.3173,0;OH,Shelby,40.2514,-84.2411,0;TN,Dyer,36.1128,-89.2617,12;VA,Pulaski,37.0735,-80.6906,0;VA,Pulaski,37.0734,-80.6914,z9
 Newberne|WV,Gilmer,39.0440,-80.8929,0
-Newberry|FL,Alachua,29.6464,-82.6065,13;IN,Greene,38.9250,-87.0195,7;MI,Luce,46.3550,-85.5096,10;PA,Lycoming,41.2398,-77.0527,0;SC,Newberry,34.2746,-81.6187,13;FL,Alachua,29.6461,-82.6133,z9;FL,Alachua,29.6461,-82.6133,z9;FL,Alachua,29.6461,-82.6133,z9
+Newberry|FL,Alachua,29.6464,-82.6065,13;IN,Greene,38.9250,-87.0195,7;MI,Luce,46.3550,-85.5096,10;PA,Lycoming,41.2398,-77.0527,0;SC,Newberry,34.2746,-81.6187,13;FL,Alachua,29.6461,-82.6133,z9
 Newberry Corner|CT,Northwest Hills,41.7893,-73.1401,0
 Newberry County|SC,,34.290,-81.600,c
 Newberry Cove|AL,Cherokee,34.1668,-85.5783,0
@@ -1073,7 +1073,7 @@ Newnans Lake Homesites|FL,Alachua,29.6500,-82.2395,0
 Newnansville|FL,Alachua,29.8086,-82.4768,0
 Newnata|AR,Stone,35.8895,-92.2518,0
 Newpass|NV,Churchill,39.6055,-117.4773,0
-Newport|AL,Colbert,34.7790,-87.9061,x;AR,Calhoun,33.4298,-92.6952,0;AR,Jackson,35.6048,-91.2818,13;CA,Mendocino,39.5774,-123.7747,0;DE,New Castle,39.7137,-75.6094,10;FL,Monroe,25.1040,-80.4312,0;FL,Wakulla,30.1994,-84.1807,0;GA,Fannin,34.7229,-84.2338,0;IA,Johnson,41.7386,-91.4741,0;IA,Jones,42.0453,-91.2007,0;IA,Louisa,41.0889,-91.1829,0;IL,Madison,38.6809,-90.1759,0;IN,Vermillion,39.8842,-87.4086,9;KY,Campbell,39.0914,-84.4958,14;LA,Winn,32.0827,-92.3682,0;MD,Charles,38.4196,-76.9033,0;MD,Worcester,38.4004,-75.1549,0;ME,Penobscot,44.8353,-69.2739,11;MI,Monroe,42.0023,-83.3085,0;MN,Washington,44.8664,-93.0005,12;MO,Barton,37.5278,-94.1044,0;MS,Attala,32.9371,-89.7645,0;MS,Chickasaw,33.9068,-88.7617,x;NC,Carteret,34.7865,-76.8591,12;NE,Rock,42.6014,-99.3273,6;NH,Sullivan,43.3654,-72.1734,13;NJ,Cumberland,39.2968,-75.1766,10;NJ,Hunterdon,40.7251,-74.9091,0;NY,Herkimer,43.1859,-75.0143,9;NY,Monroe,43.2084,-77.5367,0;NY,Onondaga,43.0787,-76.3285,0;NY,Orange,41.2759,-74.4693,0;OH,Madison,39.8351,-83.4652,0;OH,Mahoning,41.0531,-80.5740,x;OH,Shelby,40.2959,-84.3697,8;OH,Tuscarawas,40.3592,-81.3429,0;OH,Washington,39.3909,-81.2268,10;OK,Carter,34.2529,-97.2747,0;OR,Lincoln,44.6368,-124.0535,13;PA,Lawrence,40.9001,-80.3545,0;PA,Northampton,40.6795,-75.4927,0;PA,Perry,40.4779,-77.1305,11;RI,Newport,41.4901,-71.3128,15;SC,York,34.9899,-81.1009,12;TN,Cocke,35.9670,-83.1877,13;TX,Clay,33.4679,-98.0164,0;UT,Davis,40.8813,-111.8897,0;VA,Augusta,38.0010,-79.3009,0;VA,Giles,37.2943,-80.4953,0;VA,Page,38.5787,-78.5964,0;VT,Orleans,44.9364,-72.2051,12;WA,King,47.5712,-122.1807,0;WA,Pend Oreille,48.1796,-117.0433,11;WV,Wood,39.2584,-81.5612,0;VA,Giles,37.3255,-80.5225,z9;VA,Giles,37.2934,-80.4958,z9;VA,Giles,37.3255,-80.5225,z9;VA,Giles,37.2934,-80.4958,z9;VA,Giles,37.3255,-80.5225,z9;VA,Giles,37.2934,-80.4958,z9
+Newport|AL,Colbert,34.7790,-87.9061,x;AR,Calhoun,33.4298,-92.6952,0;AR,Jackson,35.6048,-91.2818,13;CA,Mendocino,39.5774,-123.7747,0;DE,New Castle,39.7137,-75.6094,10;FL,Monroe,25.1040,-80.4312,0;FL,Wakulla,30.1994,-84.1807,0;GA,Fannin,34.7229,-84.2338,0;IA,Johnson,41.7386,-91.4741,0;IA,Jones,42.0453,-91.2007,0;IA,Louisa,41.0889,-91.1829,0;IL,Madison,38.6809,-90.1759,0;IN,Vermillion,39.8842,-87.4086,9;KY,Campbell,39.0914,-84.4958,14;LA,Winn,32.0827,-92.3682,0;MD,Charles,38.4196,-76.9033,0;MD,Worcester,38.4004,-75.1549,0;ME,Penobscot,44.8353,-69.2739,11;MI,Monroe,42.0023,-83.3085,0;MN,Washington,44.8664,-93.0005,12;MO,Barton,37.5278,-94.1044,0;MS,Attala,32.9371,-89.7645,0;MS,Chickasaw,33.9068,-88.7617,x;NC,Carteret,34.7865,-76.8591,12;NE,Rock,42.6014,-99.3273,6;NH,Sullivan,43.3654,-72.1734,13;NJ,Cumberland,39.2968,-75.1766,10;NJ,Hunterdon,40.7251,-74.9091,0;NY,Herkimer,43.1859,-75.0143,9;NY,Monroe,43.2084,-77.5367,0;NY,Onondaga,43.0787,-76.3285,0;NY,Orange,41.2759,-74.4693,0;OH,Madison,39.8351,-83.4652,0;OH,Mahoning,41.0531,-80.5740,x;OH,Shelby,40.2959,-84.3697,8;OH,Tuscarawas,40.3592,-81.3429,0;OH,Washington,39.3909,-81.2268,10;OK,Carter,34.2529,-97.2747,0;OR,Lincoln,44.6368,-124.0535,13;PA,Lawrence,40.9001,-80.3545,0;PA,Northampton,40.6795,-75.4927,0;PA,Perry,40.4779,-77.1305,11;RI,Newport,41.4901,-71.3128,15;SC,York,34.9899,-81.1009,12;TN,Cocke,35.9670,-83.1877,13;TX,Clay,33.4679,-98.0164,0;UT,Davis,40.8813,-111.8897,0;VA,Augusta,38.0010,-79.3009,0;VA,Giles,37.2943,-80.4953,0;VA,Page,38.5787,-78.5964,0;VT,Orleans,44.9364,-72.2051,12;WA,King,47.5712,-122.1807,0;WA,Pend Oreille,48.1796,-117.0433,11;WV,Wood,39.2584,-81.5612,0;VA,Giles,37.3255,-80.5225,z9;VA,Giles,37.2934,-80.4958,z9
 Newport Beach|CA,Orange,33.6189,-117.9289,16
 Newport Center|PA,Luzerne,41.1892,-76.0255,0;VT,Orleans,44.9509,-72.3065,8
 Newport Coast|CA,Orange,33.5961,-117.8396,0
@@ -1133,7 +1133,7 @@ Newtons Crossroads|NC,Sampson,34.6877,-78.1622,0
 Newtonsville|OH,Clermont,39.1820,-84.0863,0
 Newtonville|AL,Fayette,33.5454,-87.8014,0;IN,Spencer,38.0020,-86.9433,9;MA,Middlesex,42.3501,-71.2037,0;MS,Attala,33.0632,-89.4153,x;NJ,Atlantic,39.5590,-74.8660,11;NY,Albany,42.7245,-73.7585,0;SC,Marlboro,34.7085,-79.6381,0;TX,Gonzales,29.6522,-97.1950,0
 Newtopia Acres|UT,Salt Lake,40.6183,-111.8188,0
-Newtown|AR,Jefferson,34.3340,-91.8399,0;CA,El Dorado,38.7043,-120.6791,0;CA,Mariposa,37.7033,-120.1919,x;CA,Nevada,39.2527,-121.1033,0;CA,Shasta,40.6571,-122.3964,0;CA,Solano,38.1688,-121.6802,0;CT,Western Connecticut,41.4140,-73.3035,11;GA,Fulton,34.0212,-84.2699,0;GA,Madison,34.0748,-83.0449,0;IA,Pottawattamie,41.4536,-95.3364,x;IL,Vermilion,40.1673,-87.7692,0;IN,Fountain,40.2042,-87.1478,8;KY,Jefferson,38.1260,-85.7595,x;KY,Scott,38.2204,-84.4699,0;MA,Barnstable,41.6718,-70.4386,0;MD,Calvert,38.3504,-76.4577,0;MD,Charles,38.5001,-76.9425,0;MD,Kent,39.3043,-76.1480,0;MD,St. Mary's,38.2554,-76.7008,x;MD,Talbot,38.9057,-76.0477,0;ME,York,43.4331,-70.4050,0;MO,Sullivan,40.3764,-93.3349,7;MT,Blaine,48.4828,-108.7563,0;NJ,Middlesex,40.5520,-74.4604,0;NY,Erie,42.5389,-78.9570,0;NY,Saratoga,42.8715,-73.7243,0;NY,Suffolk,40.8795,-72.5031,0;OH,Hamilton,39.1245,-84.3616,11;OH,Harrison,40.2034,-80.9081,x;PA,Allegheny,40.4165,-79.8145,0;PA,Bucks,40.2293,-74.9368,11;PA,Cambria,40.3465,-78.8589,0;PA,Clearfield,40.9084,-78.3450,0;PA,Greene,39.7570,-79.9698,0;PA,Lancaster,40.0743,-76.4927,0;PA,Lancaster,40.2359,-76.2461,0;PA,Lehigh,40.5507,-75.6607,0;PA,Luzerne,41.2226,-75.8952,0;PA,Schuylkill,40.6506,-76.3480,9;SC,Dillon,34.4068,-79.3573,8;TN,Bedford,35.6901,-86.5233,0;TN,Polk,34.9940,-84.3710,0;TN,Scott,36.4037,-84.4497,0;VA,Albemarle,38.0460,-78.7872,0;VA,Greene,38.2376,-78.3372,0;VA,King and Queen,37.9135,-77.1289,0;VA,Lancaster,37.7890,-76.4844,0;VA,Lee,36.8415,-82.9010,0;VA,Norfolk (city),36.8520,-76.1816,0;VA,Portsmouth (city),36.8249,-76.3036,0;VA,Rockbridge,37.7746,-79.4686,0;VA,Rockingham,38.4154,-78.5981,0;VA,Surry,37.1346,-76.8183,x;WV,Fayette,37.9957,-81.1543,0;WV,Mingo,37.6279,-82.0857,0;FL,Sarasota,27.3611,-82.5356,z9;VA,King and Queen,37.9131,-77.1299,z9;VA,Staunton (city),38.1490,-79.0756,z9;FL,Sarasota,27.3611,-82.5356,z9;VA,King and Queen,37.9131,-77.1299,z9;VA,Staunton (city),38.1490,-79.0756,z9;FL,Sarasota,27.3611,-82.5356,z9;VA,King and Queen,37.9131,-77.1299,z9;VA,Staunton (city),38.1490,-79.0756,z9
+Newtown|AR,Jefferson,34.3340,-91.8399,0;CA,El Dorado,38.7043,-120.6791,0;CA,Mariposa,37.7033,-120.1919,x;CA,Nevada,39.2527,-121.1033,0;CA,Shasta,40.6571,-122.3964,0;CA,Solano,38.1688,-121.6802,0;CT,Western Connecticut,41.4140,-73.3035,11;GA,Fulton,34.0212,-84.2699,0;GA,Madison,34.0748,-83.0449,0;IA,Pottawattamie,41.4536,-95.3364,x;IL,Vermilion,40.1673,-87.7692,0;IN,Fountain,40.2042,-87.1478,8;KY,Jefferson,38.1260,-85.7595,x;KY,Scott,38.2204,-84.4699,0;MA,Barnstable,41.6718,-70.4386,0;MD,Calvert,38.3504,-76.4577,0;MD,Charles,38.5001,-76.9425,0;MD,Kent,39.3043,-76.1480,0;MD,St. Mary's,38.2554,-76.7008,x;MD,Talbot,38.9057,-76.0477,0;ME,York,43.4331,-70.4050,0;MO,Sullivan,40.3764,-93.3349,7;MT,Blaine,48.4828,-108.7563,0;NJ,Middlesex,40.5520,-74.4604,0;NY,Erie,42.5389,-78.9570,0;NY,Saratoga,42.8715,-73.7243,0;NY,Suffolk,40.8795,-72.5031,0;OH,Hamilton,39.1245,-84.3616,11;OH,Harrison,40.2034,-80.9081,x;PA,Allegheny,40.4165,-79.8145,0;PA,Bucks,40.2293,-74.9368,11;PA,Cambria,40.3465,-78.8589,0;PA,Clearfield,40.9084,-78.3450,0;PA,Greene,39.7570,-79.9698,0;PA,Lancaster,40.0743,-76.4927,0;PA,Lancaster,40.2359,-76.2461,0;PA,Lehigh,40.5507,-75.6607,0;PA,Luzerne,41.2226,-75.8952,0;PA,Schuylkill,40.6506,-76.3480,9;SC,Dillon,34.4068,-79.3573,8;TN,Bedford,35.6901,-86.5233,0;TN,Polk,34.9940,-84.3710,0;TN,Scott,36.4037,-84.4497,0;VA,Albemarle,38.0460,-78.7872,0;VA,Greene,38.2376,-78.3372,0;VA,King and Queen,37.9135,-77.1289,0;VA,Lancaster,37.7890,-76.4844,0;VA,Lee,36.8415,-82.9010,0;VA,Norfolk (city),36.8520,-76.1816,0;VA,Portsmouth (city),36.8249,-76.3036,0;VA,Rockbridge,37.7746,-79.4686,0;VA,Rockingham,38.4154,-78.5981,0;VA,Surry,37.1346,-76.8183,x;WV,Fayette,37.9957,-81.1543,0;WV,Mingo,37.6279,-82.0857,0;FL,Sarasota,27.3611,-82.5356,z9;VA,King and Queen,37.9131,-77.1299,z9;VA,Staunton (city),38.1490,-79.0756,z9
 Newtown Estates|MD,Charles,38.5004,-76.9372,0
 Newtown Grant|PA,Bucks,40.2601,-74.9549,10
 Newtown Heights|PA,Delaware,39.9829,-75.4124,0
@@ -1148,93 +1148,93 @@ Neyles|SC,Colleton,32.8252,-80.5584,0
 Nez Perce County|ID,,46.327,-116.750,c
 Nezperce|ID,Lewis,46.2349,-116.2407,9
 Nezpique|LA,Acadia,30.3549,-92.6026,0
-NE Jr College|CO,Logan,40.6372,-103.1973,y11,Northeastern Junior College;CO,Logan,40.6372,-103.1973,y11,Northeastern Junior College;CO,Logan,40.6372,-103.1973,y11,Northeastern Junior College;CO,Logan,40.6372,-103.1973,y11,Northeastern Junior College
-NEJC|CO,Logan,40.6372,-103.1973,y11,Northeastern Junior College;CO,Logan,40.6372,-103.1973,y11,Northeastern Junior College;CO,Logan,40.6372,-103.1973,y11,Northeastern Junior College;CO,Logan,40.6372,-103.1973,y11,Northeastern Junior College
-NEJUCO|CO,Logan,40.6372,-103.1973,y11,Northeastern Junior College;CO,Logan,40.6372,-103.1973,y11,Northeastern Junior College;CO,Logan,40.6372,-103.1973,y11,Northeastern Junior College;CO,Logan,40.6372,-103.1973,y11,Northeastern Junior College
-NEJRCO|CO,Logan,40.6372,-103.1973,y11,Northeastern Junior College;CO,Logan,40.6372,-103.1973,y11,Northeastern Junior College;CO,Logan,40.6372,-103.1973,y11,Northeastern Junior College;CO,Logan,40.6372,-103.1973,y11,Northeastern Junior College
-NEIU|IL,Cook,41.9804,-87.7190,y13,Northeastern Illinois University;IL,Cook,41.9804,-87.7190,y13,Northeastern Illinois University;IL,Cook,41.9804,-87.7190,y13,Northeastern Illinois University;IL,Cook,41.9804,-87.7190,y13,Northeastern Illinois University
-Newman University|KS,Sedgwick,37.6726,-97.3777,y11;KS,Sedgwick,37.6726,-97.3777,y11;KS,Sedgwick,37.6726,-97.3777,y11;KS,Sedgwick,37.6726,-97.3777,y11
-Neosho County Community College|KS,Neosho,37.6707,-95.4650,y11;KS,Neosho,37.6707,-95.4650,y11;KS,Neosho,37.6707,-95.4650,y11;KS,Neosho,37.6707,-95.4650,y11
-New Orleans Baptist Theological Seminary|LA,Orleans,30.0043,-90.0434,y11;LA,Orleans,30.0043,-90.0434,y11;LA,Orleans,30.0043,-90.0434,y11;LA,Orleans,30.0043,-90.0434,y11
-Ner Israel Rabbinical College|MD,Baltimore,39.3880,-76.7535,y8;MD,Baltimore,39.3880,-76.7535,y8;MD,Baltimore,39.3880,-76.7535,y8;MD,Baltimore,39.3880,-76.7535,y8
-New England Conservatory of Music|MA,Suffolk,42.3409,-71.0863,y8;MA,Suffolk,42.3409,-71.0863,y8;MA,Suffolk,42.3409,-71.0863,y8;MA,Suffolk,42.3409,-71.0863,y8
-New England College of Optometry|MA,Suffolk,42.3519,-71.0868,y8;MA,Suffolk,42.3519,-71.0868,y8;MA,Suffolk,42.3519,-71.0868,y8;MA,Suffolk,42.3519,-71.0868,y8
-NECO Center for Eye Care|MA,Suffolk,42.3519,-71.0868,y8,New England College of Optometry;MA,Suffolk,42.3519,-71.0868,y8,New England College of Optometry;MA,Suffolk,42.3519,-71.0868,y8,New England College of Optometry;MA,Suffolk,42.3519,-71.0868,y8,New England College of Optometry
-New England Law-Boston|MA,Suffolk,42.3508,-71.0665,y11;MA,Suffolk,42.3508,-71.0665,y11;MA,Suffolk,42.3508,-71.0665,y11;MA,Suffolk,42.3508,-71.0665,y11
-New England Law|MA,Suffolk,42.3508,-71.0665,y11,New England Law-Boston;MA,Suffolk,42.3508,-71.0665,y11,New England Law-Boston;MA,Suffolk,42.3508,-71.0665,y11,New England Law-Boston;MA,Suffolk,42.3508,-71.0665,y11,New England Law-Boston
-NECC|MA,Essex,42.7966,-71.0490,y11,Northern Essex Community College;MA,Essex,42.7966,-71.0490,y11,Northern Essex Community College;MA,Essex,42.7966,-71.0490,y11,Northern Essex Community College;MA,Essex,42.7966,-71.0490,y11,Northern Essex Community College
-Nebraska - Kearney|NE,Buffalo,40.7015,-99.0987,y13,University of Nebraska at Kearney;NE,Buffalo,40.7015,-99.0987,y13,University of Nebraska at Kearney;NE,Buffalo,40.7015,-99.0987,y13,University of Nebraska at Kearney;NE,Buffalo,40.7015,-99.0987,y13,University of Nebraska at Kearney
-Nebraska Methodist College of Nursing & Allied Health|NE,Douglas,41.2660,-96.0485,y11;NE,Douglas,41.2660,-96.0485,y11;NE,Douglas,41.2660,-96.0485,y11;NE,Douglas,41.2660,-96.0485,y11
-Nebraska Methodist College|NE,Douglas,41.2660,-96.0485,y11,Nebraska Methodist College of Nursing & Allied Health;NE,Douglas,41.2660,-96.0485,y11,Nebraska Methodist College of Nursing & Allied Health;NE,Douglas,41.2660,-96.0485,y11,Nebraska Methodist College of Nursing & Allied Health;NE,Douglas,41.2660,-96.0485,y11,Nebraska Methodist College of Nursing & Allied Health
-Nebraska Indian Community College|NE,Thurston,42.1168,-96.3518,y8;NE,Thurston,42.1168,-96.3518,y8;NE,Thurston,42.1168,-96.3518,y8;NE,Thurston,42.1168,-96.3518,y8
-Nebraska Wesleyan University|NE,Lancaster,40.8391,-96.6483,y11;NE,Lancaster,40.8391,-96.6483,y11;NE,Lancaster,40.8391,-96.6483,y11;NE,Lancaster,40.8391,-96.6483,y11
-Nebraska College of Technical Agriculture|NE,Frontier,40.6355,-100.5104,y8;NE,Frontier,40.6355,-100.5104,y8;NE,Frontier,40.6355,-100.5104,y8;NE,Frontier,40.6355,-100.5104,y8
-New England College|NH,Merrimack,43.1764,-71.8223,y11;NH,Merrimack,43.1764,-71.8223,y11;NH,Merrimack,43.1764,-71.8223,y11;NH,Merrimack,43.1764,-71.8223,y11
-NEC|NH,Merrimack,43.1764,-71.8223,y11,New England College;NH,Merrimack,43.1764,-71.8223,y11,New England College;NH,Merrimack,43.1764,-71.8223,y11,New England College;NH,Merrimack,43.1764,-71.8223,y11,New England College
-New Hampshire Community Technical College-Laconia|NH,Belknap,43.5076,-71.4626,y8,Lakes Region Community College;NH,Belknap,43.5076,-71.4626,y8,Lakes Region Community College;NH,Belknap,43.5076,-71.4626,y8,Lakes Region Community College;NH,Belknap,43.5076,-71.4626,y8,Lakes Region Community College
-New Hampshire State Trade School|NH,Hillsborough,43.0198,-71.4835,y11,Manchester Community College;NH,Hillsborough,43.0198,-71.4835,y11,Manchester Community College;NH,Hillsborough,43.0198,-71.4835,y11,Manchester Community College;NH,Hillsborough,43.0198,-71.4835,y11,Manchester Community College
-New Hampshire Technical Institute|NH,Hillsborough,43.0198,-71.4835,y11,Manchester Community College;NH,Hillsborough,43.0198,-71.4835,y11,Manchester Community College;NH,Hillsborough,43.0198,-71.4835,y11,Manchester Community College;NH,Hillsborough,43.0198,-71.4835,y11,Manchester Community College
-New Hampshire Institute|NH,Hillsborough,43.0198,-71.4835,y11,Manchester Community College;NH,Hillsborough,43.0198,-71.4835,y11,Manchester Community College;NH,Hillsborough,43.0198,-71.4835,y11,Manchester Community College;NH,Hillsborough,43.0198,-71.4835,y11,Manchester Community College
-New Hampshire Vocational-Technical College|NH,Hillsborough,43.0198,-71.4835,y11,Manchester Community College;NH,Hillsborough,43.0198,-71.4835,y11,Manchester Community College;NH,Hillsborough,43.0198,-71.4835,y11,Manchester Community College;NH,Hillsborough,43.0198,-71.4835,y11,Manchester Community College
-New Hampshire Technical College at Manchester|NH,Hillsborough,43.0198,-71.4835,y11,Manchester Community College;NH,Hillsborough,43.0198,-71.4835,y11,Manchester Community College;NH,Hillsborough,43.0198,-71.4835,y11,Manchester Community College;NH,Hillsborough,43.0198,-71.4835,y11,Manchester Community College
-New Hampshire Community Technical College âManchester|NH,Hillsborough,43.0198,-71.4835,y11,Manchester Community College;NH,Hillsborough,43.0198,-71.4835,y11,Manchester Community College;NH,Hillsborough,43.0198,-71.4835,y11,Manchester Community College;NH,Hillsborough,43.0198,-71.4835,y11,Manchester Community College
-New Jersey City University|NJ,Hudson,40.7099,-74.0873,y13;NJ,Hudson,40.7099,-74.0873,y13;NJ,Hudson,40.7099,-74.0873,y13;NJ,Hudson,40.7099,-74.0873,y13
-New Brunswick Theological Seminary|NJ,Middlesex,40.5013,-74.4494,y8;NJ,Middlesex,40.5013,-74.4494,y8;NJ,Middlesex,40.5013,-74.4494,y8;NJ,Middlesex,40.5013,-74.4494,y8
-New Jersey Institute of Technology|NJ,Essex,40.7420,-74.1771,y14;NJ,Essex,40.7420,-74.1771,y14;NJ,Essex,40.7420,-74.1771,y14;NJ,Essex,40.7420,-74.1771,y14
-New Mexico State University-Dona Ana|NM,Doña Ana,32.3545,-106.7372,y13;NM,Doña Ana,32.3545,-106.7372,y13;NM,Doña Ana,32.3545,-106.7372,y13;NM,Doña Ana,32.3545,-106.7372,y13
-New Mexico Highlands University|NM,San Miguel,35.5962,-105.2192,y11;NM,San Miguel,35.5962,-105.2192,y11;NM,San Miguel,35.5962,-105.2192,y11;NM,San Miguel,35.5962,-105.2192,y11
-New Mexico Junior College|NM,Lea,32.7578,-103.1829,y11;NM,Lea,32.7578,-103.1829,y11;NM,Lea,32.7578,-103.1829,y11;NM,Lea,32.7578,-103.1829,y11
-New Mexico Military Institute|NM,Chaves,33.4096,-104.5244,y8;NM,Chaves,33.4096,-104.5244,y8;NM,Chaves,33.4096,-104.5244,y8;NM,Chaves,33.4096,-104.5244,y8
-New Mexico Institute of Mining and Technology|NM,Socorro,34.0670,-106.9052,y11;NM,Socorro,34.0670,-106.9052,y11;NM,Socorro,34.0670,-106.9052,y11;NM,Socorro,34.0670,-106.9052,y11
-New Mexico Tech|NM,Socorro,34.0670,-106.9052,y11,New Mexico Institute of Mining and Technology;NM,Socorro,34.0670,-106.9052,y11,New Mexico Institute of Mining and Technology;NM,Socorro,34.0670,-106.9052,y11,New Mexico Institute of Mining and Technology;NM,Socorro,34.0670,-106.9052,y11,New Mexico Institute of Mining and Technology
-New Mexico State University-Alamogordo|NM,Otero,32.9203,-105.9262,y11;NM,Otero,32.9203,-105.9262,y11;NM,Otero,32.9203,-105.9262,y11;NM,Otero,32.9203,-105.9262,y11
-New Mexico State University-Grants|NM,Cibola,35.1660,-107.8436,y8;NM,Cibola,35.1660,-107.8436,y8;NM,Cibola,35.1660,-107.8436,y8;NM,Cibola,35.1660,-107.8436,y8
-New Mexico State University|NM,Doña Ana,32.2816,-106.7521,y14;NM,Doña Ana,32.2816,-106.7521,y14;NM,Doña Ana,32.2816,-106.7521,y14;NM,Doña Ana,32.2816,-106.7521,y14
-New Mexico State University-Main Campus|NM,Doña Ana,32.2816,-106.7521,y14,New Mexico State University;NM,Doña Ana,32.2816,-106.7521,y14,New Mexico State University;NM,Doña Ana,32.2816,-106.7521,y14,New Mexico State University;NM,Doña Ana,32.2816,-106.7521,y14,New Mexico State University
-New York City College of Technology|NY,Kings,40.6955,-73.9879,y14,CUNY New York City College of Technology;NY,Kings,40.6955,-73.9879,y14,CUNY New York City College of Technology;NY,Kings,40.6955,-73.9879,y14,CUNY New York City College of Technology;NY,Kings,40.6955,-73.9879,y14,CUNY New York City College of Technology
-New York Technical College|NY,Kings,40.6955,-73.9879,y14,CUNY New York City College of Technology;NY,Kings,40.6955,-73.9879,y14,CUNY New York City College of Technology;NY,Kings,40.6955,-73.9879,y14,CUNY New York City College of Technology;NY,Kings,40.6955,-73.9879,y14,CUNY New York City College of Technology
-New School|NY,New York,40.7355,-73.9971,y13;NY,New York,40.7355,-73.9971,y13;NY,New York,40.7355,-73.9971,y13;NY,New York,40.7355,-73.9971,y13
-New School University|NY,New York,40.7355,-73.9971,y13,New School;NY,New York,40.7355,-73.9971,y13,New School;NY,New York,40.7355,-73.9971,y13,New School;NY,New York,40.7355,-73.9971,y13,New School
-New School for Social Research|NY,New York,40.7355,-73.9971,y13,New School;NY,New York,40.7355,-73.9971,y13,New School;NY,New York,40.7355,-73.9971,y13,New School;NY,New York,40.7355,-73.9971,y13,New School
-New York Law School|NY,New York,40.7180,-74.0070,y11;NY,New York,40.7180,-74.0070,y11;NY,New York,40.7180,-74.0070,y11;NY,New York,40.7180,-74.0070,y11
-New York Medical College|NY,Westchester,41.0850,-73.8100,y11;NY,Westchester,41.0850,-73.8100,y11;NY,Westchester,41.0850,-73.8100,y11;NY,Westchester,41.0850,-73.8100,y11
-New York Theological Seminary|NY,New York,40.8118,-73.9615,y8;NY,New York,40.8118,-73.9615,y8;NY,New York,40.8118,-73.9615,y8;NY,New York,40.8118,-73.9615,y8
-New York University|NY,New York,40.7295,-73.9973,y15;NY,New York,40.7295,-73.9973,y15;NY,New York,40.7295,-73.9973,y15;NY,New York,40.7295,-73.9973,y15
-New York College of Podiatric Medicine|NY,New York,40.8050,-73.9405,y8;NY,New York,40.8050,-73.9405,y8;NY,New York,40.8050,-73.9405,y8;NY,New York,40.8050,-73.9405,y8
-New York College of Podiatry|NY,New York,40.8050,-73.9405,y8,New York College of Podiatric Medicine;NY,New York,40.8050,-73.9405,y8,New York College of Podiatric Medicine;NY,New York,40.8050,-73.9405,y8,New York College of Podiatric Medicine;NY,New York,40.8050,-73.9405,y8,New York College of Podiatric Medicine
-New York Institute of Technology|NY,Nassau,40.8124,-73.6078,y13;NY,Nassau,40.8124,-73.6078,y13;NY,Nassau,40.8124,-73.6078,y13;NY,Nassau,40.8124,-73.6078,y13
-New York Tech|NY,Nassau,40.8124,-73.6078,y13,New York Institute of Technology;NY,Nassau,40.8124,-73.6078,y13,New York Institute of Technology;NY,Nassau,40.8124,-73.6078,y13,New York Institute of Technology;NY,Nassau,40.8124,-73.6078,y13,New York Institute of Technology
-New York School of Interior Design|NY,New York,40.7686,-73.9624,y8;NY,New York,40.7686,-73.9624,y8;NY,New York,40.7686,-73.9624,y8;NY,New York,40.7686,-73.9624,y8
-NEOMED|OH,Portage,41.1029,-81.2453,y11,Northeast Ohio Medical University;OH,Portage,41.1029,-81.2453,y11,Northeast Ohio Medical University;OH,Portage,41.1029,-81.2453,y11,Northeast Ohio Medical University;OH,Portage,41.1029,-81.2453,y11,Northeast Ohio Medical University
-NEO A&M College|OK,Ottawa,36.8773,-94.8672,y11,Northeastern Oklahoma A&M College;OK,Ottawa,36.8773,-94.8672,y11,Northeastern Oklahoma A&M College;OK,Ottawa,36.8773,-94.8672,y11,Northeastern Oklahoma A&M College;OK,Ottawa,36.8773,-94.8672,y11,Northeastern Oklahoma A&M College
-New Hope Christian College-Eugene|OR,Lane,44.0327,-123.1535,y8;OR,Lane,44.0327,-123.1535,y8;OR,Lane,44.0327,-123.1535,y8;OR,Lane,44.0327,-123.1535,y8
-Neumann University|PA,Delaware,39.8749,-75.4400,y11;PA,Delaware,39.8749,-75.4400,y11;PA,Delaware,39.8749,-75.4400,y11;PA,Delaware,39.8749,-75.4400,y11
-Neumann|PA,Delaware,39.8749,-75.4400,y11,Neumann University;PA,Delaware,39.8749,-75.4400,y11,Neumann University;PA,Delaware,39.8749,-75.4400,y11,Neumann University;PA,Delaware,39.8749,-75.4400,y11,Neumann University
-New England Institute of Technology|RI,Kent,41.6618,-71.5029,y11;RI,Kent,41.6618,-71.5029,y11;RI,Kent,41.6618,-71.5029,y11;RI,Kent,41.6618,-71.5029,y11
-New England Tech|RI,Kent,41.6618,-71.5029,y11,New England Institute of Technology;RI,Kent,41.6618,-71.5029,y11,New England Institute of Technology;RI,Kent,41.6618,-71.5029,y11,New England Institute of Technology;RI,Kent,41.6618,-71.5029,y11,New England Institute of Technology
-Newberry College|SC,Newberry,34.2859,-81.6198,y11;SC,Newberry,34.2859,-81.6198,y11;SC,Newberry,34.2859,-81.6198,y11;SC,Newberry,34.2859,-81.6198,y11
-Nelson University|TX,Ellis,32.4044,-96.8535,y11;TX,Ellis,32.4044,-96.8535,y11;TX,Ellis,32.4044,-96.8535,y11;TX,Ellis,32.4044,-96.8535,y11
-New River Community College|VA,Pulaski,37.1052,-80.6960,y11;VA,Pulaski,37.1052,-80.6960,y11;VA,Pulaski,37.1052,-80.6960,y11;VA,Pulaski,37.1052,-80.6960,y11
-New College of Florida|FL,Manatee,27.3849,-82.5586,y8;FL,Manatee,27.3849,-82.5586,y8;FL,Manatee,27.3849,-82.5586,y8;FL,Manatee,27.3849,-82.5586,y8
-New York Academy of Art|NY,New York,40.7184,-74.0060,y8;NY,New York,40.7184,-74.0060,y8;NY,New York,40.7184,-74.0060,y8;NY,New York,40.7184,-74.0060,y8
-New York College of Health Professions|NY,Nassau,40.8111,-73.5153,y8;NY,Nassau,40.8111,-73.5153,y8;NY,Nassau,40.8111,-73.5153,y8;NY,Nassau,40.8111,-73.5153,y8
-New York College of Traditional Chinese Medicine|NY,Nassau,40.7394,-73.6389,y8;NY,Nassau,40.7394,-73.6389,y8;NY,Nassau,40.7394,-73.6389,y8;NY,Nassau,40.7394,-73.6389,y8
-New York Institute of Chinese Medicine|NY,Nassau,40.7394,-73.6389,y8,New York College of Traditional Chinese Medicine;NY,Nassau,40.7394,-73.6389,y8,New York College of Traditional Chinese Medicine;NY,Nassau,40.7394,-73.6389,y8,New York College of Traditional Chinese Medicine;NY,Nassau,40.7394,-73.6389,y8,New York College of Traditional Chinese Medicine
-New Saint Andrews College|ID,Latah,46.7314,-117.0018,y8;ID,Latah,46.7314,-117.0018,y8;ID,Latah,46.7314,-117.0018,y8;ID,Latah,46.7314,-117.0018,y8
-Nevada State University|NV,Clark,35.9823,-114.9380,y13;NV,Clark,35.9823,-114.9380,y13;NV,Clark,35.9823,-114.9380,y13;NV,Clark,35.9823,-114.9380,y13
-Nevada College of Pharmacy|NV,Clark,36.0732,-115.0646,y11,Roseman University of Health Sciences;NV,Clark,36.0732,-115.0646,y11,Roseman University of Health Sciences;NV,Clark,36.0732,-115.0646,y11,Roseman University of Health Sciences;NV,Clark,36.0732,-115.0646,y11,Roseman University of Health Sciences
-New River Community and Technical College|WV,Raleigh,37.7677,-81.1361,y11;WV,Raleigh,37.7677,-81.1361,y11;WV,Raleigh,37.7677,-81.1361,y11;WV,Raleigh,37.7677,-81.1361,y11
-New York Seminary|NY,Kings,40.6319,-73.9770,y8;NY,Kings,40.6319,-73.9770,y8;NY,Kings,40.6319,-73.9770,y8;NY,Kings,40.6319,-73.9770,y8
-NewU University|DC,District of Columbia,38.9092,-77.0371,y8;DC,District of Columbia,38.9092,-77.0371,y8;DC,District of Columbia,38.9092,-77.0371,y8;DC,District of Columbia,38.9092,-77.0371,y8
-Newton Downtown|NC,Catawba,35.6634,-81.2214,z9;NC,Catawba,35.6634,-81.2214,z9;NC,Catawba,35.6634,-81.2214,z9;NC,Catawba,35.6634,-81.2214,z9
-Nevada City Downtown|CA,Nevada,39.2629,-121.0185,z9;CA,Nevada,39.2629,-121.0185,z9;CA,Nevada,39.2629,-121.0185,z9
-New City of Mentalphysics|CA,San Bernardino,34.1376,-116.3622,z9;CA,San Bernardino,34.1376,-116.3622,z9;CA,San Bernardino,34.1376,-116.3622,z9
-New Fair Oaks|CA,Los Angeles,34.1543,-118.1527,z9;CA,Los Angeles,34.1543,-118.1527,z9;CA,Los Angeles,34.1543,-118.1527,z9
-New Helvetia|CA,Sacramento,38.5628,-121.5045,z9;CA,Sacramento,38.5628,-121.5045,z9;CA,Sacramento,38.5628,-121.5045,z9
-Nelson and Company|FL,Seminole,28.6696,-81.2074,z9;FL,Seminole,28.6696,-81.2074,z9;FL,Seminole,28.6696,-81.2074,z9
-Near Westside|NY,Chemung,42.0965,-76.8151,z9;NY,Chemung,42.0965,-76.8151,z9;NY,Chemung,42.0965,-76.8151,z9
-Nelson Avenue-Fort Hill|NY,Westchester,41.2969,-73.9216,z9;NY,Westchester,41.2969,-73.9216,z9;NY,Westchester,41.2969,-73.9216,z9
-New Baltimore Hamlet|NY,Greene,42.4464,-73.7879,z9;NY,Greene,42.4464,-73.7879,z9;NY,Greene,42.4464,-73.7879,z9
-New Paltz Downtown|NY,Ulster,41.7502,-74.0854,z9;NY,Ulster,41.7502,-74.0854,z9;NY,Ulster,41.7502,-74.0854,z9
-Newport News Downtown|VA,Newport News (city),36.9804,-76.4322,z9;VA,Newport News (city),36.9804,-76.4322,z9;VA,Newport News (city),36.9804,-76.4322,z9
-Newtown-Stephensburg|VA,Frederick,39.0840,-78.2179,z9;VA,Frederick,39.0840,-78.2179,z9;VA,Frederick,39.0840,-78.2179,z9
+NE Jr College|CO,Logan,40.6372,-103.1973,y11,Northeastern Junior College
+NEJC|CO,Logan,40.6372,-103.1973,y11,Northeastern Junior College
+NEJUCO|CO,Logan,40.6372,-103.1973,y11,Northeastern Junior College
+NEJRCO|CO,Logan,40.6372,-103.1973,y11,Northeastern Junior College
+NEIU|IL,Cook,41.9804,-87.7190,y13,Northeastern Illinois University
+Newman University|KS,Sedgwick,37.6726,-97.3777,y11
+Neosho County Community College|KS,Neosho,37.6707,-95.4650,y11
+New Orleans Baptist Theological Seminary|LA,Orleans,30.0043,-90.0434,y11
+Ner Israel Rabbinical College|MD,Baltimore,39.3880,-76.7535,y8
+New England Conservatory of Music|MA,Suffolk,42.3409,-71.0863,y8
+New England College of Optometry|MA,Suffolk,42.3519,-71.0868,y8
+NECO Center for Eye Care|MA,Suffolk,42.3519,-71.0868,y8,New England College of Optometry
+New England Law-Boston|MA,Suffolk,42.3508,-71.0665,y11
+New England Law|MA,Suffolk,42.3508,-71.0665,y11,New England Law-Boston
+NECC|MA,Essex,42.7966,-71.0490,y11,Northern Essex Community College
+Nebraska - Kearney|NE,Buffalo,40.7015,-99.0987,y13,University of Nebraska at Kearney
+Nebraska Methodist College of Nursing & Allied Health|NE,Douglas,41.2660,-96.0485,y11
+Nebraska Methodist College|NE,Douglas,41.2660,-96.0485,y11,Nebraska Methodist College of Nursing & Allied Health
+Nebraska Indian Community College|NE,Thurston,42.1168,-96.3518,y8
+Nebraska Wesleyan University|NE,Lancaster,40.8391,-96.6483,y11
+Nebraska College of Technical Agriculture|NE,Frontier,40.6355,-100.5104,y8
+New England College|NH,Merrimack,43.1764,-71.8223,y11
+NEC|NH,Merrimack,43.1764,-71.8223,y11,New England College
+New Hampshire Community Technical College-Laconia|NH,Belknap,43.5076,-71.4626,y8,Lakes Region Community College
+New Hampshire State Trade School|NH,Hillsborough,43.0198,-71.4835,y11,Manchester Community College
+New Hampshire Technical Institute|NH,Hillsborough,43.0198,-71.4835,y11,Manchester Community College
+New Hampshire Institute|NH,Hillsborough,43.0198,-71.4835,y11,Manchester Community College
+New Hampshire Vocational-Technical College|NH,Hillsborough,43.0198,-71.4835,y11,Manchester Community College
+New Hampshire Technical College at Manchester|NH,Hillsborough,43.0198,-71.4835,y11,Manchester Community College
+New Hampshire Community Technical College âManchester|NH,Hillsborough,43.0198,-71.4835,y11,Manchester Community College
+New Jersey City University|NJ,Hudson,40.7099,-74.0873,y13
+New Brunswick Theological Seminary|NJ,Middlesex,40.5013,-74.4494,y8
+New Jersey Institute of Technology|NJ,Essex,40.7420,-74.1771,y14
+New Mexico State University-Dona Ana|NM,Doña Ana,32.3545,-106.7372,y13
+New Mexico Highlands University|NM,San Miguel,35.5962,-105.2192,y11
+New Mexico Junior College|NM,Lea,32.7578,-103.1829,y11
+New Mexico Military Institute|NM,Chaves,33.4096,-104.5244,y8
+New Mexico Institute of Mining and Technology|NM,Socorro,34.0670,-106.9052,y11
+New Mexico Tech|NM,Socorro,34.0670,-106.9052,y11,New Mexico Institute of Mining and Technology
+New Mexico State University-Alamogordo|NM,Otero,32.9203,-105.9262,y11
+New Mexico State University-Grants|NM,Cibola,35.1660,-107.8436,y8
+New Mexico State University|NM,Doña Ana,32.2816,-106.7521,y14
+New Mexico State University-Main Campus|NM,Doña Ana,32.2816,-106.7521,y14,New Mexico State University
+New York City College of Technology|NY,Kings,40.6955,-73.9879,y14,CUNY New York City College of Technology
+New York Technical College|NY,Kings,40.6955,-73.9879,y14,CUNY New York City College of Technology
+New School|NY,New York,40.7355,-73.9971,y13
+New School University|NY,New York,40.7355,-73.9971,y13,New School
+New School for Social Research|NY,New York,40.7355,-73.9971,y13,New School
+New York Law School|NY,New York,40.7180,-74.0070,y11
+New York Medical College|NY,Westchester,41.0850,-73.8100,y11
+New York Theological Seminary|NY,New York,40.8118,-73.9615,y8
+New York University|NY,New York,40.7295,-73.9973,y15
+New York College of Podiatric Medicine|NY,New York,40.8050,-73.9405,y8
+New York College of Podiatry|NY,New York,40.8050,-73.9405,y8,New York College of Podiatric Medicine
+New York Institute of Technology|NY,Nassau,40.8124,-73.6078,y13
+New York Tech|NY,Nassau,40.8124,-73.6078,y13,New York Institute of Technology
+New York School of Interior Design|NY,New York,40.7686,-73.9624,y8
+NEOMED|OH,Portage,41.1029,-81.2453,y11,Northeast Ohio Medical University
+NEO A&M College|OK,Ottawa,36.8773,-94.8672,y11,Northeastern Oklahoma A&M College
+New Hope Christian College-Eugene|OR,Lane,44.0327,-123.1535,y8
+Neumann University|PA,Delaware,39.8749,-75.4400,y11
+Neumann|PA,Delaware,39.8749,-75.4400,y11,Neumann University
+New England Institute of Technology|RI,Kent,41.6618,-71.5029,y11
+New England Tech|RI,Kent,41.6618,-71.5029,y11,New England Institute of Technology
+Newberry College|SC,Newberry,34.2859,-81.6198,y11
+Nelson University|TX,Ellis,32.4044,-96.8535,y11
+New River Community College|VA,Pulaski,37.1052,-80.6960,y11
+New College of Florida|FL,Manatee,27.3849,-82.5586,y8
+New York Academy of Art|NY,New York,40.7184,-74.0060,y8
+New York College of Health Professions|NY,Nassau,40.8111,-73.5153,y8
+New York College of Traditional Chinese Medicine|NY,Nassau,40.7394,-73.6389,y8
+New York Institute of Chinese Medicine|NY,Nassau,40.7394,-73.6389,y8,New York College of Traditional Chinese Medicine
+New Saint Andrews College|ID,Latah,46.7314,-117.0018,y8
+Nevada State University|NV,Clark,35.9823,-114.9380,y13
+Nevada College of Pharmacy|NV,Clark,36.0732,-115.0646,y11,Roseman University of Health Sciences
+New River Community and Technical College|WV,Raleigh,37.7677,-81.1361,y11
+New York Seminary|NY,Kings,40.6319,-73.9770,y8
+NewU University|DC,District of Columbia,38.9092,-77.0371,y8
+Newton Downtown|NC,Catawba,35.6634,-81.2214,z9
+Nevada City Downtown|CA,Nevada,39.2629,-121.0185,z9
+New City of Mentalphysics|CA,San Bernardino,34.1376,-116.3622,z9
+New Fair Oaks|CA,Los Angeles,34.1543,-118.1527,z9
+New Helvetia|CA,Sacramento,38.5628,-121.5045,z9
+Nelson and Company|FL,Seminole,28.6696,-81.2074,z9
+Near Westside|NY,Chemung,42.0965,-76.8151,z9
+Nelson Avenue-Fort Hill|NY,Westchester,41.2969,-73.9216,z9
+New Baltimore Hamlet|NY,Greene,42.4464,-73.7879,z9
+New Paltz Downtown|NY,Ulster,41.7502,-74.0854,z9
+Newport News Downtown|VA,Newport News (city),36.9804,-76.4322,z9
+Newtown-Stephensburg|VA,Frederick,39.0840,-78.2179,z9

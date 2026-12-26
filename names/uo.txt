@@ -1,17 +1,17 @@
-U of A|AZ,Pima,32.2327,-110.9508,y15,University of Arizona;AZ,Pima,32.2327,-110.9508,y15,University of Arizona;AZ,Pima,32.2327,-110.9508,y15,University of Arizona;AZ,Pima,32.2327,-110.9508,y15,University of Arizona
-UOP|CA,San Joaquin,37.9814,-121.3123,y13,University of the Pacific;CA,San Joaquin,37.9814,-121.3123,y13,University of the Pacific;CA,San Joaquin,37.9814,-121.3123,y13,University of the Pacific;CA,San Joaquin,37.9814,-121.3123,y13,University of the Pacific
-U. of Pacific|CA,San Joaquin,37.9814,-121.3123,y13,University of the Pacific;CA,San Joaquin,37.9814,-121.3123,y13,University of the Pacific;CA,San Joaquin,37.9814,-121.3123,y13,University of the Pacific;CA,San Joaquin,37.9814,-121.3123,y13,University of the Pacific
-U of Colorado|CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder;CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder;CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder;CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder
-U of CO|CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder;CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder;CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder;CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder
-U of Colo|CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder;CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder;CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder;CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder
-U of I-Chicago|IL,Cook,41.8718,-87.6505,y15,University of Illinois Chicago;IL,Cook,41.8718,-87.6505,y15,University of Illinois Chicago;IL,Cook,41.8718,-87.6505,y15,University of Illinois Chicago;IL,Cook,41.8718,-87.6505,y15,University of Illinois Chicago
-U of I-Medical Center|IL,Cook,41.8718,-87.6505,y15,University of Illinois Chicago;IL,Cook,41.8718,-87.6505,y15,University of Illinois Chicago;IL,Cook,41.8718,-87.6505,y15,University of Illinois Chicago;IL,Cook,41.8718,-87.6505,y15,University of Illinois Chicago
-U of D|MI,Wayne,42.4142,-83.1392,y13,University of Detroit Mercy;MI,Wayne,42.4142,-83.1392,y13,University of Detroit Mercy;MI,Wayne,42.4142,-83.1392,y13,University of Detroit Mercy;MI,Wayne,42.4142,-83.1392,y13,University of Detroit Mercy
-U of Michigan|MI,Washtenaw,42.2784,-83.7348,y15,University of Michigan at Ann Arbor;MI,Washtenaw,42.2784,-83.7348,y15,University of Michigan at Ann Arbor;MI,Washtenaw,42.2784,-83.7348,y15,University of Michigan at Ann Arbor;MI,Washtenaw,42.2784,-83.7348,y15,University of Michigan at Ann Arbor
-U of M|MI,Washtenaw,42.2784,-83.7348,y15,University of Michigan at Ann Arbor;MI,Washtenaw,42.2784,-83.7348,y15,University of Michigan at Ann Arbor;MI,Washtenaw,42.2784,-83.7348,y15,University of Michigan at Ann Arbor;MI,Washtenaw,42.2784,-83.7348,y15,University of Michigan at Ann Arbor
-UO|OR,Lane,44.0451,-123.0758,y15,University of Oregon;OR,Lane,44.0451,-123.0758,y15,University of Oregon;OR,Lane,44.0451,-123.0758,y15,University of Oregon;OR,Lane,44.0451,-123.0758,y15,University of Oregon
-U of PA|PA,Philadelphia,39.9509,-75.1939,y15,University of Pennsylvania;PA,Philadelphia,39.9509,-75.1939,y15,University of Pennsylvania;PA,Philadelphia,39.9509,-75.1939,y15,University of Pennsylvania;PA,Philadelphia,39.9509,-75.1939,y15,University of Pennsylvania
-U of P|PA,Philadelphia,39.9509,-75.1939,y15,University of Pennsylvania;PA,Philadelphia,39.9509,-75.1939,y15,University of Pennsylvania;PA,Philadelphia,39.9509,-75.1939,y15,University of Pennsylvania;PA,Philadelphia,39.9509,-75.1939,y15,University of Pennsylvania
-UofSC Aiken|SC,Aiken,33.5727,-81.7676,y11,University of South Carolina Aiken;SC,Aiken,33.5727,-81.7676,y11,University of South Carolina Aiken;SC,Aiken,33.5727,-81.7676,y11,University of South Carolina Aiken;SC,Aiken,33.5727,-81.7676,y11,University of South Carolina Aiken
-U of Richmond|VA,Henrico,37.5774,-77.5388,y11,University of Richmond;VA,Henrico,37.5774,-77.5388,y11,University of Richmond;VA,Henrico,37.5774,-77.5388,y11,University of Richmond;VA,Henrico,37.5774,-77.5388,y11,University of Richmond
-UofSA|CA,Santa Clara,37.4511,-121.9211,y8,University of Silicon Andhra;CA,Santa Clara,37.4511,-121.9211,y8,University of Silicon Andhra;CA,Santa Clara,37.4511,-121.9211,y8,University of Silicon Andhra;CA,Santa Clara,37.4511,-121.9211,y8,University of Silicon Andhra
+U of A|AZ,Pima,32.2327,-110.9508,y15,University of Arizona
+UOP|CA,San Joaquin,37.9814,-121.3123,y13,University of the Pacific
+U. of Pacific|CA,San Joaquin,37.9814,-121.3123,y13,University of the Pacific
+U of Colorado|CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder
+U of CO|CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder
+U of Colo|CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder
+U of I-Chicago|IL,Cook,41.8718,-87.6505,y15,University of Illinois Chicago
+U of I-Medical Center|IL,Cook,41.8718,-87.6505,y15,University of Illinois Chicago
+U of D|MI,Wayne,42.4142,-83.1392,y13,University of Detroit Mercy
+U of Michigan|MI,Washtenaw,42.2784,-83.7348,y15,University of Michigan at Ann Arbor
+U of M|MI,Washtenaw,42.2784,-83.7348,y15,University of Michigan at Ann Arbor
+UO|OR,Lane,44.0451,-123.0758,y15,University of Oregon
+U of PA|PA,Philadelphia,39.9509,-75.1939,y15,University of Pennsylvania
+U of P|PA,Philadelphia,39.9509,-75.1939,y15,University of Pennsylvania
+UofSC Aiken|SC,Aiken,33.5727,-81.7676,y11,University of South Carolina Aiken
+U of Richmond|VA,Henrico,37.5774,-77.5388,y11,University of Richmond
+UofSA|CA,Santa Clara,37.4511,-121.9211,y8,University of Silicon Andhra

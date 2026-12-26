@@ -72,7 +72,7 @@ Kalon|FL,Hernando,28.5081,-82.1565,0
 Kalona|AL,Chilton,32.9807,-86.7692,0;IA,Washington,41.4831,-91.7060,11
 Kalorama Heights|DC,District of Columbia,38.9168,-77.0525,0
 Kalorama Park|IN,Kosciusko,41.3345,-85.7608,0
-Kalorama Triangle|DC,District of Columbia,38.9168,-77.0414,0;DC,District of Columbia,38.9207,-77.0461,z9;DC,District of Columbia,38.9207,-77.0461,z9;DC,District of Columbia,38.9207,-77.0461,z9
+Kalorama Triangle|DC,District of Columbia,38.9168,-77.0414,0;DC,District of Columbia,38.9207,-77.0461,z9
 Kalreda Woods|PA,York,39.9951,-76.7041,0
 Kalten Acres|MD,Carroll,39.6193,-76.9994,0
 Kalurah|NY,St. Lawrence,44.1601,-75.2102,0
@@ -303,28 +303,28 @@ Kaysville Heights|UT,Davis,41.0333,-111.9222,0
 Kaywin|PA,Lehigh,40.6359,-75.4016,0
 Kaywood|MD,Wicomico,38.3537,-75.5474,0;TN,Coffee,35.3501,-86.2300,0
 Kaywood Gardens|MD,Prince George's,38.9432,-76.9691,0
-Kapiolani Community College|HI,,21.2715,-157.8002,y13;HI,,21.2715,-157.8002,y13;HI,,21.2715,-157.8002,y13;HI,,21.2715,-157.8002,y13
-Kapiolani CC|HI,,21.2715,-157.8002,y13,Kapiolani Community College;HI,,21.2715,-157.8002,y13,Kapiolani Community College;HI,,21.2715,-157.8002,y13,Kapiolani Community College;HI,,21.2715,-157.8002,y13,Kapiolani Community College
-KapCC|HI,,21.2715,-157.8002,y13,Kapiolani Community College;HI,,21.2715,-157.8002,y13,Kapiolani Community College;HI,,21.2715,-157.8002,y13,Kapiolani Community College;HI,,21.2715,-157.8002,y13,Kapiolani Community College
-Kauai Community College|HI,,21.9689,-159.3959,y11;HI,,21.9689,-159.3959,y11;HI,,21.9689,-159.3959,y11;HI,,21.9689,-159.3959,y11
-Kauai CC|HI,,21.9689,-159.3959,y11,Kauai Community College;HI,,21.9689,-159.3959,y11,Kauai Community College;HI,,21.9689,-159.3959,y11,Kauai Community College;HI,,21.9689,-159.3959,y11,Kauai Community College
-KauCC|HI,,21.9689,-159.3959,y11,Kauai Community College;HI,,21.9689,-159.3959,y11,Kauai Community College;HI,,21.9689,-159.3959,y11,Kauai Community College;HI,,21.9689,-159.3959,y11,Kauai Community College
-Kankakee Community College|IL,Kankakee,41.0982,-87.8510,y11;IL,Kankakee,41.0982,-87.8510,y11;IL,Kankakee,41.0982,-87.8510,y11;IL,Kankakee,41.0982,-87.8510,y11
-Kaskaskia College|IL,Clinton,38.5621,-89.1920,y11;IL,Clinton,38.5621,-89.1920,y11;IL,Clinton,38.5621,-89.1920,y11;IL,Clinton,38.5621,-89.1920,y11
-Kansas City Kansas Community College|KS,Wyandotte,39.1219,-94.7481,y13;KS,Wyandotte,39.1219,-94.7481,y13;KS,Wyandotte,39.1219,-94.7481,y13;KS,Wyandotte,39.1219,-94.7481,y13
-Kansas Christian College|KS,Johnson,38.9948,-94.6669,y8;KS,Johnson,38.9948,-94.6669,y8;KS,Johnson,38.9948,-94.6669,y8;KS,Johnson,38.9948,-94.6669,y8
-Kansas University|KS,Douglas,38.9585,-95.2476,y15,University of Kansas;KS,Douglas,38.9585,-95.2476,y15,University of Kansas;KS,Douglas,38.9585,-95.2476,y15,University of Kansas;KS,Douglas,38.9585,-95.2476,y15,University of Kansas
-Kansas Jayhawks|KS,Douglas,38.9585,-95.2476,y15,University of Kansas;KS,Douglas,38.9585,-95.2476,y15,University of Kansas;KS,Douglas,38.9585,-95.2476,y15,University of Kansas;KS,Douglas,38.9585,-95.2476,y15,University of Kansas
-Kansas Univ|KS,Douglas,38.9585,-95.2476,y15,University of Kansas;KS,Douglas,38.9585,-95.2476,y15,University of Kansas;KS,Douglas,38.9585,-95.2476,y15,University of Kansas;KS,Douglas,38.9585,-95.2476,y15,University of Kansas
-Kansas U|KS,Douglas,38.9585,-95.2476,y15,University of Kansas;KS,Douglas,38.9585,-95.2476,y15,University of Kansas;KS,Douglas,38.9585,-95.2476,y15,University of Kansas;KS,Douglas,38.9585,-95.2476,y15,University of Kansas
-Kansas University Medical Center|KS,Douglas,38.9585,-95.2476,y15,University of Kansas;KS,Douglas,38.9585,-95.2476,y15,University of Kansas;KS,Douglas,38.9585,-95.2476,y15,University of Kansas;KS,Douglas,38.9585,-95.2476,y15,University of Kansas
-Kansas State University|KS,Riley,39.1886,-96.5811,y15;KS,Riley,39.1886,-96.5811,y15;KS,Riley,39.1886,-96.5811,y15;KS,Riley,39.1886,-96.5811,y15
-Kansas Wesleyan University|KS,Saline,38.8138,-97.6080,y11;KS,Saline,38.8138,-97.6080,y11;KS,Saline,38.8138,-97.6080,y11;KS,Saline,38.8138,-97.6080,y11
-Kalamazoo College|MI,Kalamazoo,42.2908,-85.6019,y11;MI,Kalamazoo,42.2908,-85.6019,y11;MI,Kalamazoo,42.2908,-85.6019,y11;MI,Kalamazoo,42.2908,-85.6019,y11
-Kalamazoo Valley Community College|MI,Kalamazoo,42.2259,-85.6821,y13;MI,Kalamazoo,42.2259,-85.6821,y13;MI,Kalamazoo,42.2259,-85.6821,y13;MI,Kalamazoo,42.2259,-85.6821,y13
-Kansas City Art Institute|MO,Jackson,39.0464,-94.5836,y8;MO,Jackson,39.0464,-94.5836,y8;MO,Jackson,39.0464,-94.5836,y8;MO,Jackson,39.0464,-94.5836,y8
-Kansas City University|MO,Jackson,39.1076,-94.5614,y11;MO,Jackson,39.1076,-94.5614,y11;MO,Jackson,39.1076,-94.5614,y11;MO,Jackson,39.1076,-94.5614,y11
-Kairos University|SD,Minnehaha,43.5254,-96.7359,y11;SD,Minnehaha,43.5254,-96.7359,y11;SD,Minnehaha,43.5254,-96.7359,y11;SD,Minnehaha,43.5254,-96.7359,y11
-Kansas Health Science University|KS,Sedgwick,37.6854,-97.3359,y8;KS,Sedgwick,37.6854,-97.3359,y8;KS,Sedgwick,37.6854,-97.3359,y8;KS,Sedgwick,37.6854,-97.3359,y8
-Kanuga Lake|NC,Henderson,35.2614,-82.5189,z9;NC,Henderson,35.2614,-82.5189,z9;NC,Henderson,35.2614,-82.5189,z9;NC,Henderson,35.2614,-82.5189,z9
-Katonah Village|NY,Westchester,41.2560,-73.6834,z9;NY,Westchester,41.2560,-73.6834,z9;NY,Westchester,41.2560,-73.6834,z9
+Kapiolani Community College|HI,,21.2715,-157.8002,y13
+Kapiolani CC|HI,,21.2715,-157.8002,y13,Kapiolani Community College
+KapCC|HI,,21.2715,-157.8002,y13,Kapiolani Community College
+Kauai Community College|HI,,21.9689,-159.3959,y11
+Kauai CC|HI,,21.9689,-159.3959,y11,Kauai Community College
+KauCC|HI,,21.9689,-159.3959,y11,Kauai Community College
+Kankakee Community College|IL,Kankakee,41.0982,-87.8510,y11
+Kaskaskia College|IL,Clinton,38.5621,-89.1920,y11
+Kansas City Kansas Community College|KS,Wyandotte,39.1219,-94.7481,y13
+Kansas Christian College|KS,Johnson,38.9948,-94.6669,y8
+Kansas University|KS,Douglas,38.9585,-95.2476,y15,University of Kansas
+Kansas Jayhawks|KS,Douglas,38.9585,-95.2476,y15,University of Kansas
+Kansas Univ|KS,Douglas,38.9585,-95.2476,y15,University of Kansas
+Kansas U|KS,Douglas,38.9585,-95.2476,y15,University of Kansas
+Kansas University Medical Center|KS,Douglas,38.9585,-95.2476,y15,University of Kansas
+Kansas State University|KS,Riley,39.1886,-96.5811,y15
+Kansas Wesleyan University|KS,Saline,38.8138,-97.6080,y11
+Kalamazoo College|MI,Kalamazoo,42.2908,-85.6019,y11
+Kalamazoo Valley Community College|MI,Kalamazoo,42.2259,-85.6821,y13
+Kansas City Art Institute|MO,Jackson,39.0464,-94.5836,y8
+Kansas City University|MO,Jackson,39.1076,-94.5614,y11
+Kairos University|SD,Minnehaha,43.5254,-96.7359,y11
+Kansas Health Science University|KS,Sedgwick,37.6854,-97.3359,y8
+Kanuga Lake|NC,Henderson,35.2614,-82.5189,z9
+Katonah Village|NY,Westchester,41.2560,-73.6834,z9

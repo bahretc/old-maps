@@ -10,7 +10,7 @@ Academy Estates|SC,Beaufort,32.4330,-80.6351,0
 Academy Garden|PA,Philadelphia,40.0618,-74.9963,0
 Academy Heights|MD,Baltimore,39.2821,-76.7227,0;UT,Weber,41.2641,-111.9683,0
 Academy Heights Addition|UT,Weber,41.2638,-111.9633,0
-Academy Hill|MD,Calvert,38.6598,-76.6616,0;NC,Iredell,35.7773,-80.8898,z9;NC,Iredell,35.7773,-80.8898,z9;NC,Iredell,35.7773,-80.8898,z9;NC,Iredell,35.7773,-80.8898,z9
+Academy Hill|MD,Calvert,38.6598,-76.6616,0;NC,Iredell,35.7773,-80.8898,z9
 Academy Hills|MD,Cecil,39.6568,-75.8552,0
 Academy Junction|MD,Anne Arundel,39.0896,-76.6983,0
 Academy Lane|MD,Baltimore,39.4357,-76.7864,0
@@ -37,9 +37,9 @@ Accokeek|MD,Prince George's,38.6676,-77.0283,14
 Accokeek Acres|MD,Prince George's,38.6687,-76.9933,0
 Accokeek Lawn|MD,Prince George's,38.6696,-77.0386,0
 Accola|MT,Gallatin,45.9497,-111.1852,0
-Accomac|PA,York,40.0451,-76.5636,0;VA,Accomack,37.7196,-75.6655,9;VA,Accomack,37.7197,-75.6694,z9;VA,Accomack,37.7197,-75.6694,z9;VA,Accomack,37.7197,-75.6694,z9
+Accomac|PA,York,40.0451,-76.5636,0;VA,Accomack,37.7196,-75.6655,9;VA,Accomack,37.7197,-75.6694,z9
 Accomack County|VA,,37.765,-75.757,c
-Accord|MA,Plymouth,42.1745,-70.8837,0;NY,Ulster,41.7856,-74.2290,11;NY,Ulster,41.7864,-74.2296,z9;NY,Ulster,41.7864,-74.2296,z9;NY,Ulster,41.7864,-74.2296,z9
+Accord|MA,Plymouth,42.1745,-70.8837,0;NY,Ulster,41.7856,-74.2290,11;NY,Ulster,41.7864,-74.2296,z9
 Accotink|VA,Fairfax,38.7084,-77.1594,0
 Accotink Heights|VA,Fairfax,38.8354,-77.2128,0
 Accoville|WV,Logan,37.7687,-81.8371,11
@@ -125,17 +125,17 @@ Acworth|GA,Cobb,34.0659,-84.6769,14;NH,Sullivan,43.2179,-72.2920,0;TX,Red River,
 Acworth Beach|GA,Cobb,34.0609,-84.6824,0
 Acworth Meadows|GA,Cobb,34.0551,-84.6666,0
 Acy|LA,Ascension,30.2188,-90.8204,0
-Academy of Chinese Culture and Health Sciences|CA,Alameda,37.8060,-122.2698,y8;CA,Alameda,37.8060,-122.2698,y8;CA,Alameda,37.8060,-122.2698,y8;CA,Alameda,37.8060,-122.2698,y8
-ACCHS|CA,Alameda,37.8060,-122.2698,y8,Academy of Chinese Culture and Health Sciences;CA,Alameda,37.8060,-122.2698,y8,Academy of Chinese Culture and Health Sciences;CA,Alameda,37.8060,-122.2698,y8,Academy of Chinese Culture and Health Sciences;CA,Alameda,37.8060,-122.2698,y8,Academy of Chinese Culture and Health Sciences
-Aces|IN,Vanderburgh,37.9715,-87.5316,y11,University of Evansville;IN,Vanderburgh,37.9715,-87.5316,y11,University of Evansville;IN,Vanderburgh,37.9715,-87.5316,y11,University of Evansville;IN,Vanderburgh,37.9715,-87.5316,y11,University of Evansville
-ACTC|KY,Boyd,38.4692,-82.6507,y11,Ashland Community and Technical College;KY,Boyd,38.4692,-82.6507,y11,Ashland Community and Technical College;KY,Boyd,38.4692,-82.6507,y11,Ashland Community and Technical College;KY,Boyd,38.4692,-82.6507,y11,Ashland Community and Technical College
-ACS|NJ,Morris,40.9059,-74.4907,y8,Assumption College for Sisters;NJ,Morris,40.9059,-74.4907,y8,Assumption College for Sisters;NJ,Morris,40.9059,-74.4907,y8,Assumption College for Sisters;NJ,Morris,40.9059,-74.4907,y8,Assumption College for Sisters
-ACC|NC,Alamance,36.0667,-79.3577,y11,Alamance Community College;TX,Brazoria,29.3962,-95.2407,y13,Alvin Community College;NC,Alamance,36.0667,-79.3577,y11,Alamance Community College;TX,Brazoria,29.3962,-95.2407,y13,Alvin Community College;NC,Alamance,36.0667,-79.3577,y11,Alamance Community College;TX,Brazoria,29.3962,-95.2407,y13,Alvin Community College;NC,Alamance,36.0667,-79.3577,y11,Alamance Community College;TX,Brazoria,29.3962,-95.2407,y13,Alvin Community College
-AC|TX,Angelina,31.2874,-94.7316,y11,Angelina College;TX,Angelina,31.2874,-94.7316,y11,Angelina College;TX,Angelina,31.2874,-94.7316,y11,Angelina College;TX,Angelina,31.2874,-94.7316,y11,Angelina College
-Acupuncture and Integrative Medicine College-Berkeley|CA,Alameda,37.8628,-122.2676,y8;CA,Alameda,37.8628,-122.2676,y8;CA,Alameda,37.8628,-122.2676,y8;CA,Alameda,37.8628,-122.2676,y8
-Academy for Nursing and Health Occupations|FL,Palm Beach,26.7065,-80.1215,y8;FL,Palm Beach,26.7065,-80.1215,y8;FL,Palm Beach,26.7065,-80.1215,y8;FL,Palm Beach,26.7065,-80.1215,y8
-Academy for Five Element Acupuncture|FL,Alachua,29.6501,-82.3218,y8;FL,Alachua,29.6501,-82.3218,y8;FL,Alachua,29.6501,-82.3218,y8;FL,Alachua,29.6501,-82.3218,y8
-Academy for Jewish Religion California|CA,Los Angeles,33.9708,-118.4157,y8;CA,Los Angeles,33.9708,-118.4157,y8;CA,Los Angeles,33.9708,-118.4157,y8;CA,Los Angeles,33.9708,-118.4157,y8
-ACOM|AL,Houston,31.2063,-85.3408,y8,Alabama College of Osteopathic Medicine;AL,Houston,31.2063,-85.3408,y8,Alabama College of Osteopathic Medicine;AL,Houston,31.2063,-85.3408,y8,Alabama College of Osteopathic Medicine;AL,Houston,31.2063,-85.3408,y8,Alabama College of Osteopathic Medicine
-Academy of Interactive Entertainment|LA,Lafayette,30.2200,-92.0433,y8;LA,Lafayette,30.2200,-92.0433,y8;LA,Lafayette,30.2200,-92.0433,y8;LA,Lafayette,30.2200,-92.0433,y8
-Academy for Jewish Religion|NY,Westchester,40.9362,-73.9001,y8;NY,Westchester,40.9362,-73.9001,y8;NY,Westchester,40.9362,-73.9001,y8;NY,Westchester,40.9362,-73.9001,y8
+Academy of Chinese Culture and Health Sciences|CA,Alameda,37.8060,-122.2698,y8
+ACCHS|CA,Alameda,37.8060,-122.2698,y8,Academy of Chinese Culture and Health Sciences
+Aces|IN,Vanderburgh,37.9715,-87.5316,y11,University of Evansville
+ACTC|KY,Boyd,38.4692,-82.6507,y11,Ashland Community and Technical College
+ACS|NJ,Morris,40.9059,-74.4907,y8,Assumption College for Sisters
+ACC|NC,Alamance,36.0667,-79.3577,y11,Alamance Community College;TX,Brazoria,29.3962,-95.2407,y13,Alvin Community College
+AC|TX,Angelina,31.2874,-94.7316,y11,Angelina College
+Acupuncture and Integrative Medicine College-Berkeley|CA,Alameda,37.8628,-122.2676,y8
+Academy for Nursing and Health Occupations|FL,Palm Beach,26.7065,-80.1215,y8
+Academy for Five Element Acupuncture|FL,Alachua,29.6501,-82.3218,y8
+Academy for Jewish Religion California|CA,Los Angeles,33.9708,-118.4157,y8
+ACOM|AL,Houston,31.2063,-85.3408,y8,Alabama College of Osteopathic Medicine
+Academy of Interactive Entertainment|LA,Lafayette,30.2200,-92.0433,y8
+Academy for Jewish Religion|NY,Westchester,40.9362,-73.9001,y8

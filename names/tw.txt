@@ -39,7 +39,7 @@ Twila|KY,Harlan,36.7723,-83.3944,0
 Twilight|GA,Miller,31.0866,-84.7321,x;PA,Washington,40.1129,-79.8887,8;WV,Boone,37.9273,-81.6234,8;WV,Ohio,40.0362,-80.5934,0
 Twilight Hills Addition|SD,Pennington,44.0805,-103.1466,0
 Twilight Meadows|LA,Caddo,32.4821,-93.8805,0
-Twilight Park|NY,Greene,42.1893,-74.0871,0;NY,Greene,42.1867,-74.0891,z9;NY,Greene,42.1867,-74.0891,z9;NY,Greene,42.1867,-74.0891,z9
+Twilight Park|NY,Greene,42.1893,-74.0871,0;NY,Greene,42.1867,-74.0891,z9
 Twilley|MD,Wicomico,38.4501,-75.3519,0
 Twilley Town|AL,Walker,33.6626,-87.0869,0
 Twin|AL,Marion,34.0056,-87.8566,8;MS,Marion,31.0077,-89.7981,0;WA,Clallam,48.1648,-123.9541,0
@@ -149,7 +149,7 @@ Twist and Turn Estates|MD,Howard,39.2243,-77.0066,0
 Twistville|WV,Braxton,38.6084,-80.8148,x
 Twitchell Corner|ME,Waldo,44.6912,-69.3667,0
 Twitty|TX,Wheeler,35.3139,-100.2362,0
-Two Bridges|NJ,Essex,40.8957,-74.2771,0;NY,New York,40.7119,-73.9961,z9;NY,New York,40.7119,-73.9961,z9;NY,New York,40.7119,-73.9961,z9
+Two Bridges|NJ,Essex,40.8957,-74.2771,0;NY,New York,40.7119,-73.9961,z9
 Two Brooks|NY,Franklin,44.5795,-73.9707,0
 Two Buttes|CO,Baca,37.5611,-102.3977,5
 Two Chestnut|TN,Sumner,36.4470,-86.6169,0
@@ -178,6 +178,6 @@ Twodot|MT,Wheatland,46.4244,-110.0730,9
 Twomey|TN,Hickman,35.7662,-87.4642,0
 Twomile|PA,McKean,41.8326,-78.2958,0;WV,Kanawha,38.3670,-81.6068,0
 Twymans Mill|VA,Madison,38.3179,-78.1714,0
-TWU|TX,Denton,33.2262,-97.1278,y14,Texas Woman's University;TX,Denton,33.2262,-97.1278,y14,Texas Woman's University;TX,Denton,33.2262,-97.1278,y14,Texas Woman's University;TX,Denton,33.2262,-97.1278,y14,Texas Woman's University
-Tween Waters Inn|FL,Lee,26.5094,-82.1894,z9;FL,Lee,26.5094,-82.1894,z9;FL,Lee,26.5094,-82.1894,z9
-Twelfth Street Industrial|VA,Lynchburg (city),37.4096,-79.1444,z9;VA,Lynchburg (city),37.4096,-79.1444,z9;VA,Lynchburg (city),37.4096,-79.1444,z9
+TWU|TX,Denton,33.2262,-97.1278,y14,Texas Woman's University
+Tween Waters Inn|FL,Lee,26.5094,-82.1894,z9
+Twelfth Street Industrial|VA,Lynchburg (city),37.4096,-79.1444,z9

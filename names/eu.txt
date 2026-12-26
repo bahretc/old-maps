@@ -44,7 +44,7 @@ Euphemia|OH,Preble,39.8542,-84.5388,0
 Eupora|MS,Webster,33.5407,-89.2670,11
 Eurcelles|FL,Hillsborough,28.0857,-82.2344,0
 Eure|NC,Gates,36.4274,-76.8533,0
-Eureka|AL,Jackson,34.9001,-85.8836,0;AL,Talladega,33.5632,-86.1655,0;CA,Humboldt,40.8021,-124.1637,15;CA,Sierra,39.6107,-120.8961,x;CO,San Juan,37.8797,-107.5651,0;FL,Hillsborough,27.9879,-82.4522,0;FL,Marion,29.3722,-81.9045,0;GA,Bulloch,32.5177,-81.7154,0;GA,Hancock,33.2049,-82.8332,x;IA,Fremont,40.7656,-95.8378,x;IA,Washington,41.2206,-91.7138,x;IL,Woodford,40.7214,-89.2729,12;IN,Lawrence,38.8709,-86.5628,0;IN,Spencer,37.8806,-87.2150,0;KS,Greenwood,37.8239,-96.2892,11;LA,Ouachita,32.5682,-92.3549,0;MI,Clinton,43.1036,-84.5139,9;MN,Hennepin,44.9011,-93.6044,0;MO,Boone,38.7339,-92.3696,x;MO,Perry,37.6789,-89.7370,0;MO,St. Louis,38.5026,-90.6279,14;MS,Rankin,32.5090,-89.7859,0;MT,Lincoln,48.8800,-115.0535,11;NC,Wayne,35.5427,-77.8764,8;NV,Eureka,39.5127,-115.9606,10;NV,Lyon,39.2005,-119.6377,x;OH,Gallia,38.6773,-82.1915,0;OH,Mahoning,40.9148,-80.6795,0;PA,Montgomery,40.2446,-75.1921,0;PA,Westmoreland,40.1467,-79.7364,0;SC,Aiken,33.6940,-81.7671,0;SD,McPherson,45.7694,-99.6196,10;TN,Bradley,35.2717,-84.8594,0;TN,Johnson,36.5562,-81.7696,0;TN,Roane,35.8412,-84.6705,0;TX,Franklin,33.3493,-95.3061,0;TX,Navarro,32.0127,-96.2958,8;TX,Shackelford,32.5823,-99.0565,0;TX,Stephens,32.5823,-99.0567,0;UT,Juab,39.9541,-112.1202,9;VA,Charlotte,37.0465,-78.5528,0;WA,Walla Walla,46.3032,-118.6167,0;WA,Whatcom,48.7629,-122.4518,0;WI,Winnebago,44.0044,-88.8418,9;WV,Pleasants,39.3726,-81.2809,0;CA,Humboldt,40.8045,-124.1643,z9;CA,Humboldt,40.8045,-124.1643,z9;CA,Humboldt,40.8045,-124.1643,z9
+Eureka|AL,Jackson,34.9001,-85.8836,0;AL,Talladega,33.5632,-86.1655,0;CA,Humboldt,40.8021,-124.1637,15;CA,Sierra,39.6107,-120.8961,x;CO,San Juan,37.8797,-107.5651,0;FL,Hillsborough,27.9879,-82.4522,0;FL,Marion,29.3722,-81.9045,0;GA,Bulloch,32.5177,-81.7154,0;GA,Hancock,33.2049,-82.8332,x;IA,Fremont,40.7656,-95.8378,x;IA,Washington,41.2206,-91.7138,x;IL,Woodford,40.7214,-89.2729,12;IN,Lawrence,38.8709,-86.5628,0;IN,Spencer,37.8806,-87.2150,0;KS,Greenwood,37.8239,-96.2892,11;LA,Ouachita,32.5682,-92.3549,0;MI,Clinton,43.1036,-84.5139,9;MN,Hennepin,44.9011,-93.6044,0;MO,Boone,38.7339,-92.3696,x;MO,Perry,37.6789,-89.7370,0;MO,St. Louis,38.5026,-90.6279,14;MS,Rankin,32.5090,-89.7859,0;MT,Lincoln,48.8800,-115.0535,11;NC,Wayne,35.5427,-77.8764,8;NV,Eureka,39.5127,-115.9606,10;NV,Lyon,39.2005,-119.6377,x;OH,Gallia,38.6773,-82.1915,0;OH,Mahoning,40.9148,-80.6795,0;PA,Montgomery,40.2446,-75.1921,0;PA,Westmoreland,40.1467,-79.7364,0;SC,Aiken,33.6940,-81.7671,0;SD,McPherson,45.7694,-99.6196,10;TN,Bradley,35.2717,-84.8594,0;TN,Johnson,36.5562,-81.7696,0;TN,Roane,35.8412,-84.6705,0;TX,Franklin,33.3493,-95.3061,0;TX,Navarro,32.0127,-96.2958,8;TX,Shackelford,32.5823,-99.0565,0;TX,Stephens,32.5823,-99.0567,0;UT,Juab,39.9541,-112.1202,9;VA,Charlotte,37.0465,-78.5528,0;WA,Walla Walla,46.3032,-118.6167,0;WA,Whatcom,48.7629,-122.4518,0;WI,Winnebago,44.0044,-88.8418,9;WV,Pleasants,39.3726,-81.2809,0;CA,Humboldt,40.8045,-124.1643,z9
 Eureka Acres|TX,Harris,29.8051,-95.4624,0
 Eureka Center|MN,Dakota,44.5872,-93.2180,0;WI,Polk,45.5127,-92.6516,0
 Eureka County|NV,,39.984,-116.269,c
@@ -64,7 +64,7 @@ Europa|MO,Dunklin,36.0901,-90.1776,0
 Eustace|TX,Henderson,32.3071,-96.0066,10
 Eustaces Corner|VA,Fauquier,38.6176,-77.7008,0
 Eustacestown|VA,Fauquier,38.6062,-77.6811,0
-Eustis|FL,Lake,28.8528,-81.6854,15;ME,Franklin,45.2173,-70.4784,0;MI,Menominee,45.7586,-87.3354,0;MT,Broadwater,45.9897,-111.4666,0;NE,Frontier,40.6625,-100.0296,9;OH,Ross,39.3712,-82.9743,x;OR,Wallowa,45.7429,-117.6663,x;FL,Lake,28.8539,-81.6852,z9;FL,Lake,28.8539,-81.6852,z9;FL,Lake,28.8539,-81.6852,z9
+Eustis|FL,Lake,28.8528,-81.6854,15;ME,Franklin,45.2173,-70.4784,0;MI,Menominee,45.7586,-87.3354,0;MT,Broadwater,45.9897,-111.4666,0;NE,Frontier,40.6625,-100.0296,9;OH,Ross,39.3712,-82.9743,x;OR,Wallowa,45.7429,-117.6663,x;FL,Lake,28.8539,-81.6852,z9
 Eutaw|AL,Greene,32.8407,-87.8875,11;MS,Bolivar,33.6587,-91.1507,0;NC,Cumberland,35.0774,-78.9264,0
 Eutaw Forest|MD,Charles,38.6279,-77.0261,0
 Eutaw Landing|MS,Bolivar,33.6518,-91.1701,0
@@ -73,5 +73,5 @@ Eutawville|SC,Orangeburg,33.3946,-80.3473,8
 Euterpe|KY,Henderson,37.7150,-87.4433,0
 Euthtilloga|GA,Chattooga,34.5834,-85.3661,x
 Euwanee Park|VA,Norfolk (city),36.9375,-76.2503,0
-Eureka College|IL,Woodford,40.7148,-89.2696,y8;IL,Woodford,40.7148,-89.2696,y8;IL,Woodford,40.7148,-89.2696,y8;IL,Woodford,40.7148,-89.2696,y8
-Eugene Lang College|NY,New York,40.7355,-73.9971,y13,New School;NY,New York,40.7355,-73.9971,y13,New School;NY,New York,40.7355,-73.9971,y13,New School;NY,New York,40.7355,-73.9971,y13,New School
+Eureka College|IL,Woodford,40.7148,-89.2696,y8
+Eugene Lang College|NY,New York,40.7355,-73.9971,y13,New School

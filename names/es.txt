@@ -85,7 +85,7 @@ Essen Plaza|LA,East Baton Rouge,30.4007,-91.1026,0
 Essen South|LA,East Baton Rouge,30.3896,-91.1143,0
 Esserville|VA,Wise,36.9554,-82.6110,0
 Esseville|TX,Live Oak,28.6853,-98.2056,0
-Essex|AR,White,35.1098,-91.9010,x;AR,White,35.1309,-91.8799,0;CA,Humboldt,40.9060,-124.0353,0;CA,San Bernardino,34.7336,-115.2450,0;CT,Lower Connecticut River Valley,41.3534,-72.3906,0;GA,Oconee,33.7890,-83.3957,0;IA,Page,40.8336,-95.3083,9;IL,Cook,41.7623,-87.5900,0;IL,Kankakee,41.1773,-88.1856,10;IL,Will,41.5547,-88.1597,0;MA,Essex,42.6320,-70.7828,10;MD,Baltimore,39.3093,-76.4750,13;MO,Stoddard,36.8126,-89.8615,9;MS,Quitman,34.3298,-90.2748,0;MT,Flathead,48.2780,-113.6126,8;NC,Halifax,36.2468,-77.9567,0;NC,Henderson,35.3362,-82.4926,0;ND,Ramsey,48.1225,-98.7459,0;NY,Essex,44.3101,-73.3526,0;OH,Lawrence,38.4973,-82.5165,0;OH,Union,40.4826,-83.3158,0;WA,Thurston,46.8040,-123.0065,0;NJ,Essex,40.7384,-74.1782,y13,Essex County College;NJ,Essex,40.7384,-74.1782,y13,Essex County College;NJ,Essex,40.7384,-74.1782,y13,Essex County College;NJ,Essex,40.7384,-74.1782,y13,Essex County College
+Essex|AR,White,35.1098,-91.9010,x;AR,White,35.1309,-91.8799,0;CA,Humboldt,40.9060,-124.0353,0;CA,San Bernardino,34.7336,-115.2450,0;CT,Lower Connecticut River Valley,41.3534,-72.3906,0;GA,Oconee,33.7890,-83.3957,0;IA,Page,40.8336,-95.3083,9;IL,Cook,41.7623,-87.5900,0;IL,Kankakee,41.1773,-88.1856,10;IL,Will,41.5547,-88.1597,0;MA,Essex,42.6320,-70.7828,10;MD,Baltimore,39.3093,-76.4750,13;MO,Stoddard,36.8126,-89.8615,9;MS,Quitman,34.3298,-90.2748,0;MT,Flathead,48.2780,-113.6126,8;NC,Halifax,36.2468,-77.9567,0;NC,Henderson,35.3362,-82.4926,0;ND,Ramsey,48.1225,-98.7459,0;NY,Essex,44.3101,-73.3526,0;OH,Lawrence,38.4973,-82.5165,0;OH,Union,40.4826,-83.3158,0;WA,Thurston,46.8040,-123.0065,0;NJ,Essex,40.7384,-74.1782,y13,Essex County College
 Essex Center|VT,Chittenden,44.5120,-73.0596,0
 Essex County|MA,,42.639,-70.868,c;NJ,,40.787,-74.247,c;NY,,44.117,-73.773,c;VA,,37.939,-76.941,c;VT,,44.728,-71.736,c
 Essex Downs|FL,Hillsborough,28.0020,-82.5902,0
@@ -96,7 +96,7 @@ Essex Meadows|VA,Chesapeake (city),36.7613,-76.2463,0
 Essex Place|OH,Franklin,39.8753,-82.8339,0
 Essex Ridge|MD,Wicomico,38.4237,-75.5046,0
 Essex South|MD,St. Mary's,38.2571,-76.4602,0
-Essex Village|CT,Lower Connecticut River Valley,41.3566,-72.3935,11;GA,Newton,33.6379,-83.8527,0;SC,Charleston,32.7952,-80.0429,0;NY,Essex,44.3123,-73.3524,z9;NY,Essex,44.3123,-73.3524,z9;NY,Essex,44.3123,-73.3524,z9
+Essex Village|CT,Lower Connecticut River Valley,41.3566,-72.3935,11;GA,Newton,33.6379,-83.8527,0;SC,Charleston,32.7952,-80.0429,0;NY,Essex,44.3123,-73.3524,z9
 Essexshire|MD,Baltimore,39.3057,-76.4441,0
 Essexshire Gate|MD,Baltimore,39.3065,-76.4497,0
 Essexville|MI,Bay,43.6153,-83.8419,12
@@ -190,9 +190,9 @@ Estuary|FL,Hillsborough,27.9539,-82.4462,0
 Esty|WV,Greenbrier,38.0151,-80.3829,0
 Esworthy Estates|MD,Montgomery,39.0671,-77.2844,0
 Esworthy Park|MD,Montgomery,39.0682,-77.2878,0
-ESU E-State|KS,Lyon,38.4148,-96.1790,y11,Emporia State University;KS,Lyon,38.4148,-96.1790,y11,Emporia State University;KS,Lyon,38.4148,-96.1790,y11,Emporia State University;KS,Lyon,38.4148,-96.1790,y11,Emporia State University
-Essex County College|NJ,Essex,40.7384,-74.1782,y13;NJ,Essex,40.7384,-74.1782,y13;NJ,Essex,40.7384,-74.1782,y13;NJ,Essex,40.7384,-74.1782,y13
-ESF|NY,Onondaga,43.0348,-76.1387,y11,SUNY College of Environmental Science and Forestry;NY,Onondaga,43.0348,-76.1387,y11,SUNY College of Environmental Science and Forestry;NY,Onondaga,43.0348,-76.1387,y11,SUNY College of Environmental Science and Forestry;NY,Onondaga,43.0348,-76.1387,y11,SUNY College of Environmental Science and Forestry
-ESCC|VA,Accomack,37.6397,-75.7511,y8,Eastern Shore Community College;VA,Accomack,37.6397,-75.7511,y8,Eastern Shore Community College;VA,Accomack,37.6397,-75.7511,y8,Eastern Shore Community College;VA,Accomack,37.6397,-75.7511,y8,Eastern Shore Community College
-Estrella Mountain Community College|AZ,Maricopa,33.4807,-112.3432,y14;AZ,Maricopa,33.4807,-112.3432,y14;AZ,Maricopa,33.4807,-112.3432,y14;AZ,Maricopa,33.4807,-112.3432,y14
-Estes R.W. Celery Company Precooler|FL,Seminole,28.6718,-81.2089,z9;FL,Seminole,28.6718,-81.2089,z9;FL,Seminole,28.6718,-81.2089,z9
+ESU E-State|KS,Lyon,38.4148,-96.1790,y11,Emporia State University
+Essex County College|NJ,Essex,40.7384,-74.1782,y13
+ESF|NY,Onondaga,43.0348,-76.1387,y11,SUNY College of Environmental Science and Forestry
+ESCC|VA,Accomack,37.6397,-75.7511,y8,Eastern Shore Community College
+Estrella Mountain Community College|AZ,Maricopa,33.4807,-112.3432,y14
+Estes R.W. Celery Company Precooler|FL,Seminole,28.6718,-81.2089,z9

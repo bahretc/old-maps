@@ -65,7 +65,7 @@ Grafton Shops|MD,Harford,39.5804,-76.4044,x
 Grafton Village|VA,Stafford,38.3235,-77.4419,0;VA,Stafford,38.3235,-77.4419,10
 Graftons Square|NY,Oswego,43.4426,-76.1508,0
 Gragg|NC,Avery,36.0732,-81.7707,0
-Graham|AL,Randolph,33.4576,-85.3208,12;AZ,Graham,32.8751,-109.7406,0;CA,Los Angeles,33.9602,-118.2373,0;CA,Sacramento,38.4471,-121.3788,x;CA,Siskiyou,41.5068,-122.2742,x;FL,Bradford,29.8602,-82.2184,0;GA,Appling,31.8316,-82.5024,8;IA,Johnson,41.6753,-91.4560,x;ID,Boise,43.9688,-115.2745,x;IN,Daviess,38.7217,-87.1964,0;IN,Fountain,40.1570,-87.1950,0;KY,Muhlenberg,37.2517,-87.2797,0;LA,Rapides,31.3071,-92.5607,x;MO,Nodaway,40.2008,-95.0366,7;MS,Lauderdale,32.3426,-88.8492,0;MS,Union,34.5495,-88.7934,0;NC,Alamance,36.0690,-79.4006,14;NY,Westchester,41.1237,-73.8101,0;OH,Monroe,39.6567,-81.2021,0;OK,Carter,34.3406,-97.4345,0;PA,Clearfield,40.9137,-78.2472,0;TN,Hickman,35.8742,-87.4625,0;TX,Garza,33.1507,-101.4696,0;TX,Young,33.1071,-98.5895,13;WA,Pierce,47.0529,-122.2943,15;NC,Alamance,36.0696,-79.4004,z9;NC,Alamance,36.0696,-79.4004,z9;NC,Alamance,36.0696,-79.4004,z9;NC,Alamance,36.0696,-79.4004,z9
+Graham|AL,Randolph,33.4576,-85.3208,12;AZ,Graham,32.8751,-109.7406,0;CA,Los Angeles,33.9602,-118.2373,0;CA,Sacramento,38.4471,-121.3788,x;CA,Siskiyou,41.5068,-122.2742,x;FL,Bradford,29.8602,-82.2184,0;GA,Appling,31.8316,-82.5024,8;IA,Johnson,41.6753,-91.4560,x;ID,Boise,43.9688,-115.2745,x;IN,Daviess,38.7217,-87.1964,0;IN,Fountain,40.1570,-87.1950,0;KY,Muhlenberg,37.2517,-87.2797,0;LA,Rapides,31.3071,-92.5607,x;MO,Nodaway,40.2008,-95.0366,7;MS,Lauderdale,32.3426,-88.8492,0;MS,Union,34.5495,-88.7934,0;NC,Alamance,36.0690,-79.4006,14;NY,Westchester,41.1237,-73.8101,0;OH,Monroe,39.6567,-81.2021,0;OK,Carter,34.3406,-97.4345,0;PA,Clearfield,40.9137,-78.2472,0;TN,Hickman,35.8742,-87.4625,0;TX,Garza,33.1507,-101.4696,0;TX,Young,33.1071,-98.5895,13;WA,Pierce,47.0529,-122.2943,15;NC,Alamance,36.0696,-79.4004,z9
 Graham Colonia|TX,Cameron,26.1065,-97.6092,0
 Graham Corners|OH,Coshocton,40.1870,-82.0882,0;WI,Fond du Lac,43.7325,-88.1751,0
 Graham County|AZ,,32.933,-109.887,c;KS,,39.350,-99.883,c;NC,,35.350,-83.834,c
@@ -84,7 +84,7 @@ Grahams Forge|VA,Wythe,36.9398,-80.8848,0
 Grahams Green Acres|MD,Carroll,39.4951,-77.0578,0
 Grahams Landing|WA,Asotin,46.2204,-116.9599,0
 Grahams Place|MT,Madison,44.8588,-111.5841,0
-Grahamsville|FL,Marion,29.2319,-81.9662,0;NY,Sullivan,41.8479,-74.5479,10;OH,Jackson,38.9587,-82.7093,0;VT,Windsor,43.4198,-72.7068,0;NY,Sullivan,41.8469,-74.5384,z9;NY,Sullivan,41.8469,-74.5384,z9;NY,Sullivan,41.8469,-74.5384,z9
+Grahamsville|FL,Marion,29.2319,-81.9662,0;NY,Sullivan,41.8479,-74.5479,10;OH,Jackson,38.9587,-82.7093,0;VT,Windsor,43.4198,-72.7068,0;NY,Sullivan,41.8469,-74.5384,z9
 Grahamton|KY,Meade,37.9028,-86.0255,0
 Grahamtown|MD,Allegany,39.6462,-78.9220,7
 Grahamville|KY,McCracken,37.1076,-88.7801,0;SC,Horry,33.8216,-78.9109,0;SC,Jasper,32.4741,-80.9634,0
@@ -103,10 +103,10 @@ Grainville|ID,Fremont,44.0271,-111.3680,0;OK,Kay,36.8400,-97.2284,0
 Grainwood|MN,Scott,44.7222,-93.4394,0
 Grama|NM,Doña Ana,32.7429,-107.0322,0
 Gramatan Hills|NY,Westchester,40.9422,-73.8581,0
-Grambling|LA,Lincoln,32.5277,-92.7140,12;LA,Lincoln,32.5238,-92.7132,y13,Grambling State University;LA,Lincoln,32.5238,-92.7132,y13,Grambling State University;LA,Lincoln,32.5238,-92.7132,y13,Grambling State University;LA,Lincoln,32.5238,-92.7132,y13,Grambling State University
+Grambling|LA,Lincoln,32.5277,-92.7140,12;LA,Lincoln,32.5238,-92.7132,y13,Grambling State University
 Grambling Corners|LA,Lincoln,32.5060,-92.7179,0
 Gramercy|LA,St. James,30.0474,-90.6898,11
-Gramercy Park|FL,Palm Beach,26.7620,-80.1203,0;NY,New York,40.7375,-73.9861,z9;NY,New York,40.7378,-73.9858,z9;NY,New York,40.7378,-73.9858,z9;NY,New York,40.7378,-73.9858,z9
+Gramercy Park|FL,Palm Beach,26.7620,-80.1203,0;NY,New York,40.7375,-73.9861,z9;NY,New York,40.7378,-73.9858,z9
 Gramere|PA,Perry,40.5242,-77.2189,0
 Gramling|SC,Spartanburg,35.0768,-82.1326,9
 Gramm|WY,Albany,41.0383,-106.1292,0
@@ -205,7 +205,7 @@ Grand Summit|KS,Cowley,37.3681,-96.5467,0;VA,Chesterfield,37.5313,-77.5578,0
 Grand Terrace|CA,San Bernardino,34.0339,-117.3137,14
 Grand Tower|IL,Jackson,37.6264,-89.4979,9
 Grand Traverse County|MI,,44.716,-85.552,c
-Grand Valley|MI,Ottawa,42.9745,-85.8698,0;PA,Warren,41.7212,-79.5376,0;MI,Ottawa,42.9630,-85.8898,y15,Grand Valley State University;MI,Ottawa,42.9630,-85.8898,y15,Grand Valley State University;MI,Ottawa,42.9630,-85.8898,y15,Grand Valley State University;MI,Ottawa,42.9630,-85.8898,y15,Grand Valley State University
+Grand Valley|MI,Ottawa,42.9745,-85.8698,0;PA,Warren,41.7212,-79.5376,0;MI,Ottawa,42.9630,-85.8898,y15,Grand Valley State University
 Grand Valley Acres|MD,Carroll,39.7051,-76.9689,0
 Grand View|AZ,Yavapai,34.4197,-112.8232,0;FL,Hillsborough,27.9856,-82.4481,0;ID,Owyhee,42.9896,-116.0934,9;LA,St. James,30.0285,-90.7209,x;MD,Carroll,39.3970,-76.9586,0;MI,Cheboygan,45.4003,-84.6642,0;MI,Cheboygan,45.7186,-84.5978,0;MI,Monroe,41.8420,-83.4027,0;OH,Butler,39.4153,-84.5688,0;OH,Washington,39.4304,-81.4535,0;PA,Bedford,40.0376,-78.7581,0;UT,Salt Lake,40.7780,-111.8680,0;UT,Salt Lake,40.7794,-111.8663,0;VA,Hampton (city),37.0779,-76.2755,0;WI,Bayfield,46.3674,-91.1082,9
 Grand View Acres|MI,Wayne,42.4261,-83.4466,0
@@ -241,7 +241,7 @@ Grandview|AL,Cullman,34.1276,-86.9061,0;AR,Carroll,36.4340,-93.6213,0;AR,Conway,
 Grandview Acres|FL,Hillsborough,28.0279,-82.3951,0;IL,Adams,39.9117,-91.3876,0;PA,Cumberland,40.2818,-76.9497,0;UT,Davis,41.1191,-112.0286,0;UT,Salt Lake,40.5788,-111.8105,0;UT,Weber,41.1922,-111.9563,0;VT,Rutland,43.6123,-72.9432,0
 Grandview Estates|OH,Gallia,38.8281,-82.2043,0;OH,Marion,40.6438,-83.0838,0;SC,Lexington,33.9240,-81.0865,0;UT,Salt Lake,40.5783,-111.8149,0;VA,Warren,38.8951,-78.2253,0
 Grandview Gardens|VA,Roanoke,37.2857,-80.1259,0;WV,Wayne,38.3937,-82.5896,0
-Grandview Heights|MS,Rankin,32.2557,-90.1362,0;NC,Watauga,36.2190,-81.6837,0;OH,Champaign,40.1856,-83.9702,0;OH,Franklin,39.9798,-83.0407,13;OH,Jefferson,40.1706,-80.7092,0;OK,Muskogee,35.7143,-95.3664,0;PA,Lancaster,40.0565,-76.2886,0;PA,York,39.9073,-76.6652,0;PA,York,39.9493,-76.7072,0;TN,Blount,35.7593,-83.9371,0;VA,Radford (city),37.1301,-80.5526,0;WV,Cabell,38.3951,-82.3804,0;FL,Palm Beach,26.7007,-80.0579,z9;FL,Palm Beach,26.7007,-80.0579,z9;FL,Palm Beach,26.7007,-80.0579,z9
+Grandview Heights|MS,Rankin,32.2557,-90.1362,0;NC,Watauga,36.2190,-81.6837,0;OH,Champaign,40.1856,-83.9702,0;OH,Franklin,39.9798,-83.0407,13;OH,Jefferson,40.1706,-80.7092,0;OK,Muskogee,35.7143,-95.3664,0;PA,Lancaster,40.0565,-76.2886,0;PA,York,39.9073,-76.6652,0;PA,York,39.9493,-76.7072,0;TN,Blount,35.7593,-83.9371,0;VA,Radford (city),37.1301,-80.5526,0;WV,Cabell,38.3951,-82.3804,0;FL,Palm Beach,26.7007,-80.0579,z9
 Grandview Lake|IN,Bartholomew,39.1523,-86.0464,8
 Grandview Meadows|DE,Kent,39.0807,-75.4892,0
 Grandview Park|NY,Jefferson,44.3195,-76.0552,0;OH,Ashtabula,41.8589,-80.9587,0
@@ -409,7 +409,7 @@ Grassy|AL,Lauderdale,34.9715,-87.2997,0;AL,Marshall,34.3543,-86.4367,0;KY,Leslie
 Grassy Branch|KY,Pike,37.5204,-82.4295,x
 Grassy Butte|ND,McKenzie,47.3925,-103.2480,0
 Grassy Cove|TN,Cumberland,35.8406,-84.9180,0
-Grassy Creek|KY,Morgan,37.8670,-83.3452,0;NC,Ashe,36.5737,-81.3887,0;NC,Mitchell,35.8823,-82.0568,0;OH,Wood,41.5898,-83.5719,0;TN,Polk,35.0026,-84.4394,0;VA,Henry,36.6429,-79.9212,0;VA,Russell,36.7809,-82.3382,0;NC,Ashe,36.5684,-81.3842,z9;NC,Ashe,36.5684,-81.3842,z9;NC,Ashe,36.5684,-81.3842,z9;NC,Ashe,36.5684,-81.3842,z9
+Grassy Creek|KY,Morgan,37.8670,-83.3452,0;NC,Ashe,36.5737,-81.3887,0;NC,Mitchell,35.8823,-82.0568,0;OH,Wood,41.5898,-83.5719,0;TN,Polk,35.0026,-84.4394,0;VA,Henry,36.6429,-79.9212,0;VA,Russell,36.7809,-82.3382,0;NC,Ashe,36.5684,-81.3842,z9
 Grassy Falls|WV,Nicholas,38.1726,-80.6876,0
 Grassy Fork|TN,Cocke,35.8173,-83.0913,0
 Grassy Hill|CT,Lower Connecticut River Valley,41.3962,-72.2879,x
@@ -618,7 +618,7 @@ Great Plain|CT,Western Connecticut,41.4216,-73.4389,x
 Great Pond|ME,Hancock,44.9403,-68.2820,0
 Great River|NY,Suffolk,40.7212,-73.1576,11
 Great Swamp|MA,Hampshire,42.2445,-72.6134,0
-Great Valley|NY,Cattaraugus,42.2145,-78.6364,0;PA,Chester,40.0524,-75.5224,y8,Pennsylvania State University at Penn State Great Valley;PA,Chester,40.0524,-75.5224,y8,Pennsylvania State University at Penn State Great Valley;PA,Chester,40.0524,-75.5224,y8,Pennsylvania State University at Penn State Great Valley;PA,Chester,40.0524,-75.5224,y8,Pennsylvania State University at Penn State Great Valley
+Great Valley|NY,Cattaraugus,42.2145,-78.6364,0;PA,Chester,40.0524,-75.5224,y8,Pennsylvania State University at Penn State Great Valley
 Great Western|OH,Belmont,40.0728,-80.9848,0
 Great Westside|UT,Salt Lake,40.7658,-111.9291,0
 Great Works|ME,Penobscot,44.9173,-68.6386,0;ME,York,43.2198,-70.7973,0
@@ -675,7 +675,7 @@ Green Country Estates|OK,Cherokee,35.8704,-94.9883,0
 Green County|KY,,37.264,-85.553,c;WI,,42.680,-89.602,c
 Green Cove|MD,Dorchester,38.5835,-76.2649,0;TN,Hamilton,35.2009,-85.1772,0;VA,Washington,36.6176,-81.6432,0
 Green Cove Meadows|AL,Madison,34.5973,-86.5744,0
-Green Cove Springs|FL,Clay,29.9919,-81.6781,13;FL,Clay,29.9940,-81.6803,z9;FL,Clay,29.9940,-81.6803,z9;FL,Clay,29.9940,-81.6803,z9
+Green Cove Springs|FL,Clay,29.9919,-81.6781,13;FL,Clay,29.9940,-81.6803,z9
 Green Cox|MO,Cape Girardeau,37.1406,-89.8390,0
 Green Creek|IL,Effingham,39.2028,-88.5234,0;NC,Polk,35.2204,-82.0507,0;NJ,Cape May,39.0462,-74.9013,0;OH,Sandusky,41.3287,-83.0499,0
 Green Crossing|GA,Hall,34.1454,-83.9774,0;MS,Hinds,32.4376,-90.2654,0
@@ -731,7 +731,7 @@ Green Lawn|PA,Chester,39.8879,-75.8416,0
 Green Lawn Acres|GA,Bibb,32.8307,-83.7193,0
 Green Lawns|UT,Davis,41.0574,-111.9883,0
 Green Leaf Meadows|UT,Davis,41.0774,-111.9944,0
-Green Level|NC,Alamance,36.1210,-79.3442,12;NC,Wake,35.7821,-78.9039,0;NC,Wake,35.7834,-78.9025,z9;NC,Wake,35.7834,-78.9025,z9;NC,Wake,35.7834,-78.9025,z9;NC,Wake,35.7834,-78.9025,z9
+Green Level|NC,Alamance,36.1210,-79.3442,12;NC,Wake,35.7821,-78.9039,0;NC,Wake,35.7834,-78.9025,z9
 Green Manor|MD,Prince George's,38.9587,-76.9325,0
 Green Manor Estates|MD,Charles,38.4632,-77.2530,0
 Green Manor Farm|PA,Chester,39.9938,-75.6148,0
@@ -754,7 +754,7 @@ Green Needles|NC,Davidson,35.7871,-80.3020,0
 Green Oak|IN,Fulton,40.9964,-86.1842,0;MI,Livingston,42.4925,-83.6980,0
 Green Oaks|AL,Pike,31.8146,-85.9577,0;IL,Lake,42.2900,-87.9034,12;MO,Stoddard,36.7881,-90.1643,0;MS,Oktibbeha,33.4557,-88.8417,0;PA,Venango,41.4309,-79.5967,0
 Green Oaks Estates|UT,Davis,41.0283,-111.9061,0
-Green Park|MO,St. Louis,38.5237,-90.3384,11;PA,Perry,40.3776,-77.3105,0;NC,Watauga,36.1209,-81.6606,z9;NC,Watauga,36.1209,-81.6606,z9;NC,Watauga,36.1209,-81.6606,z9;NC,Watauga,36.1209,-81.6606,z9
+Green Park|MO,St. Louis,38.5237,-90.3384,11;PA,Perry,40.3776,-77.3105,0;NC,Watauga,36.1209,-81.6606,z9
 Green Pastures|FL,Hillsborough,28.0491,-82.2292,0;OH,Union,40.2319,-83.3905,0;OK,Oklahoma,35.5223,-97.3359,0;UT,Davis,41.0338,-112.0527,0
 Green Peach Orchard|SC,Lancaster,34.6663,-80.7937,0
 Green Pine|TN,Carter,36.2698,-82.2774,0
@@ -779,7 +779,7 @@ Green Spring|DE,New Castle,39.3176,-75.6488,0;KY,Jefferson,38.3162,-85.6139,10;M
 Green Spring Farm|DE,New Castle,39.3165,-75.6405,0
 Green Spring Furnace|MD,Washington,39.6226,-77.9744,0
 Green Spring Junction|MD,Baltimore,39.4090,-76.7714,0
-Green Springs|GA,Fulton,33.5182,-84.6538,0;LA,Ouachita,32.5363,-92.2099,0;NC,Pitt,35.6085,-77.3483,0;NV,Nye,38.9021,-117.8254,x;NV,White Pine,39.1172,-115.5725,0;OH,Sandusky,41.2562,-83.0516,10;PA,Adams,39.8490,-77.0033,0;SC,Richland,34.1288,-80.9043,0;VA,Louisa,38.0860,-78.1117,0;VA,Louisa,38.0274,-78.1652,z9;VA,Louisa,38.0274,-78.1652,z9;VA,Louisa,38.0274,-78.1652,z9
+Green Springs|GA,Fulton,33.5182,-84.6538,0;LA,Ouachita,32.5363,-92.2099,0;NC,Pitt,35.6085,-77.3483,0;NV,Nye,38.9021,-117.8254,x;NV,White Pine,39.1172,-115.5725,0;OH,Sandusky,41.2562,-83.0516,10;PA,Adams,39.8490,-77.0033,0;SC,Richland,34.1288,-80.9043,0;VA,Louisa,38.0860,-78.1117,0;VA,Louisa,38.0274,-78.1652,z9
 Green Springs Hills|MD,Harford,39.4576,-76.3644,0
 Green Springs Ranch|CA,El Dorado,38.7016,-121.0347,0
 Green Springs Valley|CA,El Dorado,38.7096,-121.0483,0
@@ -864,7 +864,7 @@ Greendale Estates|MD,Harford,39.5329,-76.4927,0
 Greendale Manor|MN,Pennington,48.1192,-96.1808,0
 Greendell|NJ,Sussex,40.9740,-74.8210,0
 Greendoor|MO,Johnson,38.8211,-93.8269,0
-Greene|GA,Oconee,33.9540,-83.5304,0;IA,Butler,42.8958,-92.8024,10;IN,Jay,40.4084,-85.1000,0;ME,Androscoggin,44.1898,-70.1403,11;ND,Renville,48.6564,-101.7013,0;NY,Chenango,42.3292,-75.7699,10;OH,Trumbull,41.4620,-80.7465,0;RI,Kent,41.6912,-71.7459,12;NY,Chenango,42.3307,-75.7704,z9;NY,Chenango,42.3307,-75.7704,z9;NY,Chenango,42.3307,-75.7704,z9
+Greene|GA,Oconee,33.9540,-83.5304,0;IA,Butler,42.8958,-92.8024,10;IN,Jay,40.4084,-85.1000,0;ME,Androscoggin,44.1898,-70.1403,11;ND,Renville,48.6564,-101.7013,0;NY,Chenango,42.3292,-75.7699,10;OH,Trumbull,41.4620,-80.7465,0;RI,Kent,41.6912,-71.7459,12;NY,Chenango,42.3307,-75.7704,z9
 Greene Center|OH,Trumbull,41.4617,-80.7623,0
 Greene Corner|ME,Androscoggin,44.1781,-70.1678,0
 Greene Countrie|OH,Franklin,39.9444,-83.1517,0
@@ -947,7 +947,7 @@ Greenoak|IL,Bureau,41.4803,-89.4084,0
 Greenock|MD,Anne Arundel,38.8154,-76.6330,0;PA,Allegheny,40.3123,-79.8067,9;TX,Bosque,31.7663,-97.3456,0
 Greenough|GA,Mitchell,31.3166,-84.1016,0;MT,Missoula,46.9166,-113.4367,0
 Greenplains|SC,Darlington,34.4793,-79.9826,x
-Greenpoint|NY,Kings,40.7237,-73.9510,0;NY,Kings,40.7293,-73.9554,z9;NY,Kings,40.7294,-73.9553,z9;NY,Kings,40.7294,-73.9553,z9;NY,Kings,40.7294,-73.9553,z9
+Greenpoint|NY,Kings,40.7237,-73.9510,0;NY,Kings,40.7293,-73.9554,z9;NY,Kings,40.7294,-73.9553,z9
 Greenpond|IL,Pike,39.4953,-90.6429,0;TX,Hopkins,33.0348,-95.5030,0
 Greenport|NY,Suffolk,41.1034,-72.3593,11
 Greenport Center|NY,Columbia,42.2409,-73.7623,0
@@ -1012,7 +1012,7 @@ Greenview|AL,Tuscaloosa,33.1890,-87.5995,0;CA,Siskiyou,41.5507,-122.9056,10;DE,K
 Greenview Estates|IL,Boone,42.2583,-88.8881,0;PA,Montgomery,40.2184,-75.4660,0
 Greenview Knolls|MD,St. Mary's,38.2801,-76.4908,0
 Greenview Manor|TX,Harris,29.9540,-95.3564,0
-Greenville|AL,Butler,31.8296,-86.6178,13;AR,Bradley,33.4765,-92.1321,0;CA,Alameda,37.7199,-121.6991,x;CA,Plumas,40.1396,-120.9511,12;CA,Yuba,39.4366,-121.1775,0;CT,Southeastern Connecticut,41.5337,-72.0573,0;DE,Kent,38.8862,-75.6619,0;DE,New Castle,39.7790,-75.5983,11;FL,Madison,30.4694,-83.6302,10;GA,Camden,30.8016,-81.8332,0;GA,Meriwether,33.0287,-84.7130,10;IA,Clay,43.0166,-95.1461,6;IL,Bond,38.8923,-89.4131,13;IL,Franklin,37.8937,-88.8190,x;IN,Floyd,38.3726,-85.9864,11;IN,Sullivan,39.1409,-87.3020,0;IN,Wells,40.6545,-85.2264,0;KY,Muhlenberg,37.2012,-87.1789,12;LA,Catahoula,31.7929,-91.5793,0;LA,East Baton Rouge,30.4591,-91.1529,0;LA,Orleans,29.9349,-90.1287,0;MA,Worcester,42.2043,-71.9162,0;ME,Piscataquis,45.4595,-69.5906,11;MI,Montcalm,43.1775,-85.2528,13;MO,Clay,39.3850,-94.2627,0;MO,Wayne,37.1273,-90.4501,9;MS,Washington,33.4101,-91.0618,15;NC,Mecklenburg,35.2454,-80.8426,0;NC,Pitt,35.6127,-77.3664,17;NH,Hillsborough,42.7673,-71.8123,11;NJ,Hudson,40.7004,-74.0943,0;NJ,Ocean,40.1018,-74.1718,0;NJ,Salem,39.5668,-75.1921,0;NV,Lyon,39.0374,-119.1827,0;NV,White Pine,39.2394,-115.4992,x;NY,Greene,42.4154,-74.0221,11;NY,Orange,41.3606,-74.6166,0;NY,Steuben,42.4276,-77.5125,0;NY,Ulster,41.8787,-74.4015,0;NY,Westchester,40.9932,-73.8199,11;OH,Darke,40.1028,-84.6330,14;OK,Love,34.0073,-97.1258,10;OR,Linn,44.3868,-122.7795,0;PA,Armstrong,40.9620,-79.6381,0;PA,Clearfield,41.0106,-78.6042,0;PA,Mercer,41.4045,-80.3912,12;RI,Providence,41.8712,-71.5520,12;SC,Greenville,34.8526,-82.3940,16;TN,Davidson,36.2970,-86.8883,0;TX,Hunt,33.1384,-96.1108,15;UT,Beaver,38.2544,-112.7124,0;UT,Cache,41.7663,-111.8483,0;VA,Augusta,38.0035,-79.1559,11;VA,Fauquier,38.7179,-77.6625,0;WI,Outagamie,44.3003,-88.5365,14;WV,Logan,37.7209,-81.8718,7;WV,Monroe,37.5435,-80.6826,0;NC,Pitt,35.6122,-77.3727,z9;NC,Pitt,35.6122,-77.3727,z9;NC,Pitt,35.6122,-77.3727,z9;NC,Pitt,35.6122,-77.3727,z9
+Greenville|AL,Butler,31.8296,-86.6178,13;AR,Bradley,33.4765,-92.1321,0;CA,Alameda,37.7199,-121.6991,x;CA,Plumas,40.1396,-120.9511,12;CA,Yuba,39.4366,-121.1775,0;CT,Southeastern Connecticut,41.5337,-72.0573,0;DE,Kent,38.8862,-75.6619,0;DE,New Castle,39.7790,-75.5983,11;FL,Madison,30.4694,-83.6302,10;GA,Camden,30.8016,-81.8332,0;GA,Meriwether,33.0287,-84.7130,10;IA,Clay,43.0166,-95.1461,6;IL,Bond,38.8923,-89.4131,13;IL,Franklin,37.8937,-88.8190,x;IN,Floyd,38.3726,-85.9864,11;IN,Sullivan,39.1409,-87.3020,0;IN,Wells,40.6545,-85.2264,0;KY,Muhlenberg,37.2012,-87.1789,12;LA,Catahoula,31.7929,-91.5793,0;LA,East Baton Rouge,30.4591,-91.1529,0;LA,Orleans,29.9349,-90.1287,0;MA,Worcester,42.2043,-71.9162,0;ME,Piscataquis,45.4595,-69.5906,11;MI,Montcalm,43.1775,-85.2528,13;MO,Clay,39.3850,-94.2627,0;MO,Wayne,37.1273,-90.4501,9;MS,Washington,33.4101,-91.0618,15;NC,Mecklenburg,35.2454,-80.8426,0;NC,Pitt,35.6127,-77.3664,17;NH,Hillsborough,42.7673,-71.8123,11;NJ,Hudson,40.7004,-74.0943,0;NJ,Ocean,40.1018,-74.1718,0;NJ,Salem,39.5668,-75.1921,0;NV,Lyon,39.0374,-119.1827,0;NV,White Pine,39.2394,-115.4992,x;NY,Greene,42.4154,-74.0221,11;NY,Orange,41.3606,-74.6166,0;NY,Steuben,42.4276,-77.5125,0;NY,Ulster,41.8787,-74.4015,0;NY,Westchester,40.9932,-73.8199,11;OH,Darke,40.1028,-84.6330,14;OK,Love,34.0073,-97.1258,10;OR,Linn,44.3868,-122.7795,0;PA,Armstrong,40.9620,-79.6381,0;PA,Clearfield,41.0106,-78.6042,0;PA,Mercer,41.4045,-80.3912,12;RI,Providence,41.8712,-71.5520,12;SC,Greenville,34.8526,-82.3940,16;TN,Davidson,36.2970,-86.8883,0;TX,Hunt,33.1384,-96.1108,15;UT,Beaver,38.2544,-112.7124,0;UT,Cache,41.7663,-111.8483,0;VA,Augusta,38.0035,-79.1559,11;VA,Fauquier,38.7179,-77.6625,0;WI,Outagamie,44.3003,-88.5365,14;WV,Logan,37.7209,-81.8718,7;WV,Monroe,37.5435,-80.6826,0;NC,Pitt,35.6122,-77.3727,z9
 Greenville Center|NY,Greene,42.3873,-74.0001,0
 Greenville County|SC,,34.894,-82.371,c
 Greenville Development|DE,New Castle,39.7815,-75.6041,0
@@ -1024,7 +1024,7 @@ Greenville Place|DE,New Castle,39.7729,-75.5960,0
 Greenvine|TX,Washington,30.1149,-96.5583,0
 Greenwald|MN,Stearns,45.6016,-94.8600,8;PA,Westmoreland,40.3603,-79.4542,0
 Greenwater|CA,Inyo,36.1794,-116.6164,x;WA,Pierce,47.1559,-121.6504,10
-Greenway|AR,Clay,36.3412,-90.2204,7;DC,District of Columbia,38.8876,-76.9547,0;GA,Fulton,34.0593,-84.3833,0;GA,Hall,34.3098,-83.7724,0;GA,Polk,33.9565,-85.3688,x;NY,Oneida,43.1806,-75.5330,0;SD,McPherson,45.9097,-99.7110,0;TN,Knox,36.0206,-83.9227,0;VA,Charles City,37.3410,-77.0816,0;VA,Hanover,37.6960,-77.3436,0;VA,Nelson,37.5843,-78.8336,0;VA,Clarke,39.0703,-78.0355,z9;VA,Clarke,39.0703,-78.0355,z9;VA,Clarke,39.0703,-78.0355,z9
+Greenway|AR,Clay,36.3412,-90.2204,7;DC,District of Columbia,38.8876,-76.9547,0;GA,Fulton,34.0593,-84.3833,0;GA,Hall,34.3098,-83.7724,0;GA,Polk,33.9565,-85.3688,x;NY,Oneida,43.1806,-75.5330,0;SD,McPherson,45.9097,-99.7110,0;TN,Knox,36.0206,-83.9227,0;VA,Charles City,37.3410,-77.0816,0;VA,Hanover,37.6960,-77.3436,0;VA,Nelson,37.5843,-78.8336,0;VA,Clarke,39.0703,-78.0355,z9
 Greenway Corners|NY,Oneida,43.1703,-75.5257,0
 Greenway Court|VA,Clarke,39.0462,-78.1186,0
 Greenway Downs|VA,Fairfax,38.8771,-77.1833,0
@@ -1040,7 +1040,7 @@ Greenwich Acres|VA,Prince William,38.7484,-77.6350,0
 Greenwich Forest|MD,Montgomery,38.9921,-77.1144,0
 Greenwich Heights|KS,Sedgwick,37.6533,-97.2053,0
 Greenwich Junction|NY,Washington,43.1498,-73.3529,0
-Greenwich Village|CA,Ventura,34.1814,-118.8645,0;MA,Worcester,42.3834,-72.2745,x;NY,New York,40.7284,-74.0029,0;NY,New York,40.7339,-74.0078,z9;NY,New York,40.7347,-74.0017,z9;NY,New York,40.7347,-74.0017,z9;NY,New York,40.7347,-74.0017,z9
+Greenwich Village|CA,Ventura,34.1814,-118.8645,0;MA,Worcester,42.3834,-72.2745,x;NY,New York,40.7284,-74.0029,0;NY,New York,40.7339,-74.0078,z9;NY,New York,40.7347,-74.0017,z9
 Greenwich Woods Estates|GA,Troup,33.0221,-85.0124,0
 Greenwood|AL,Calhoun,33.9190,-85.5755,0;AL,Clarke,31.7796,-87.7600,0;AL,Etowah,34.1712,-85.9430,0;AL,Jefferson,33.3259,-86.9361,0;AR,Crawford,35.4501,-94.4410,0;AR,Franklin,35.4079,-93.7713,0;AR,Sebastian,35.2156,-94.2558,13;AZ,Mohave,34.5078,-113.5947,0;CA,El Dorado,38.8966,-120.9127,0;CA,Glenn,39.6960,-122.1944,0;CA,Sonoma,38.1327,-122.4608,x;CO,Custer,38.2050,-105.0969,0;DE,Sussex,38.8071,-75.5913,10;FL,Jackson,30.8702,-85.1619,9;GA,Bulloch,32.4349,-81.7712,0;GA,Catoosa,34.8937,-85.0749,0;GA,Henry,33.3929,-84.1688,0;GA,Lanier,30.9488,-82.9740,0;GA,Mitchell,31.1980,-84.3399,0;ID,Jerome,42.5766,-114.0495,0;IL,Cook,41.6142,-87.5892,0;IL,McHenry,42.3925,-88.3893,8;IN,Johnson,39.6137,-86.1067,16;IN,LaGrange,41.5501,-85.2328,0;IN,Wayne,39.8123,-84.8880,0;IN,Wells,40.8445,-85.1769,0;KY,Butler,37.2081,-86.5354,x;KY,Jefferson,38.1473,-85.8961,0;KY,Lawrence,38.1756,-82.6148,x;KY,McCreary,36.8745,-84.4955,0;KY,Pendleton,38.7512,-84.3891,0;KY,Warren,36.9403,-86.4200,0;LA,Caddo,32.4429,-93.9730,12;LA,East Baton Rouge,30.5449,-91.1068,0;LA,Plaquemines,29.7816,-90.0137,0;LA,St. Mary,29.6869,-91.1543,0;LA,Terrebonne,29.6205,-90.9037,0;MA,Middlesex,42.4820,-71.0620,0;MD,Baltimore,39.4340,-76.6978,0;MD,Baltimore,39.4354,-76.4866,0;ME,Oxford,44.3184,-70.6509,0;MI,Marquette,46.4872,-87.7560,0;MI,Ogemaw,44.1761,-84.1567,0;MN,Hennepin,44.9150,-93.5533,9;MO,Clay,39.1900,-94.5427,0;MO,Jackson,38.8517,-94.3438,13;MS,Itawamba,34.2179,-88.5100,0;MS,Leflore,33.5162,-90.1795,14;MT,Gallatin,45.6772,-111.2122,0;NC,Craven,35.0793,-77.0872,0;NC,Orange,35.9135,-79.0303,0;NE,Cass,40.9628,-96.4411,9;NY,Steuben,42.1351,-77.6483,0;OH,Guernsey,39.9248,-81.4618,0;OK,Pushmataha,34.1923,-95.5877,0;PA,Blair,40.5359,-78.3575,10;PA,Columbia,41.1345,-76.4811,0;PA,Franklin,39.9059,-77.5194,0;PA,Lackawanna,41.3723,-75.7016,0;RI,Kent,41.7084,-71.4442,0;SC,Greenwood,34.1954,-82.1618,14;SC,Laurens,34.2585,-81.9751,0;SC,Sumter,33.9496,-80.3123,0;SD,Charles Mix,42.9231,-98.3884,0;SD,Lawrence,44.2203,-103.5616,0;TN,Blount,35.7070,-84.0138,0;TN,Dickson,36.2181,-87.2783,0;TN,Jackson,36.3764,-85.5439,0;TN,Macon,36.5084,-85.8619,0;TN,Rutherford,35.7078,-86.6458,0;TN,Washington,36.2607,-82.4257,0;TN,White,35.8445,-85.4986,0;TN,Wilson,36.1464,-86.2347,0;TX,Hopkins,33.1026,-95.3230,0;TX,Midland,32.0276,-101.8957,0;TX,Parker,32.7524,-97.8606,0;TX,Red River,33.8118,-94.9836,0;TX,Wise,33.3809,-97.4745,0;UT,Millard,39.1225,-112.3527,0;VA,Albemarle,38.0557,-78.7706,0;VA,Bath,37.9540,-79.9664,0;VA,Bath,37.9543,-79.9656,x;VA,Henrico,37.6626,-77.4680,0;VA,Norfolk (city),36.8826,-76.2363,0;VA,Rockingham,38.4393,-78.6556,0;WA,Grays Harbor,46.9840,-123.3665,0;WA,King,47.6998,-122.3554,0;WA,Stevens,48.5824,-118.0497,0;WA,Whatcom,48.9140,-122.4418,0;WI,Clark,44.7702,-90.5993,10;WI,Vernon,43.5639,-90.4185,0;WV,Boone,37.8554,-81.6307,0;WV,Doddridge,39.2748,-80.8907,0;WV,Fayette,37.8787,-80.9879,x;WV,Morgan,39.4432,-78.2328,0
 Greenwood Acres|GA,Newton,33.6626,-83.8574,0;LA,Lafourche,29.8147,-90.8654,0;MD,Anne Arundel,38.9859,-76.5825,0;NC,Person,36.3551,-78.9861,0;NC,Wake,35.7649,-78.7506,0;OH,Stark,40.8362,-81.5187,0;TN,Hamblen,36.1929,-83.2946,0;UT,Salt Lake,40.6419,-111.9055,0
@@ -1138,7 +1138,7 @@ Gressitt|VA,King and Queen,37.4874,-76.7077,0
 Gresston|GA,Dodge,32.2863,-83.2524,0
 Greta|VA,Accomack,37.9135,-75.5338,x
 Grethel|KY,Floyd,37.4912,-82.6477,0
-Gretna|FL,Gadsden,30.6171,-84.6599,10;IL,DuPage,41.8981,-88.1015,0;KS,Phillips,39.7653,-99.2129,0;LA,Jefferson,29.9146,-90.0540,14;MO,Taney,36.6603,-93.2680,0;MS,Wayne,31.7596,-88.5020,0;NE,Sarpy,41.1408,-96.2397,13;NY,Dutchess,41.7806,-73.8460,0;OH,Logan,40.3467,-83.8585,0;PA,Washington,40.2459,-80.3031,0;SD,Edmunds,45.4505,-99.5148,0;VA,Pittsylvania,36.9538,-79.3589,10;VA,Pittsylvania,36.9538,-79.3612,z9;VA,Pittsylvania,36.9538,-79.3612,z9;VA,Pittsylvania,36.9538,-79.3612,z9
+Gretna|FL,Gadsden,30.6171,-84.6599,10;IL,DuPage,41.8981,-88.1015,0;KS,Phillips,39.7653,-99.2129,0;LA,Jefferson,29.9146,-90.0540,14;MO,Taney,36.6603,-93.2680,0;MS,Wayne,31.7596,-88.5020,0;NE,Sarpy,41.1408,-96.2397,13;NY,Dutchess,41.7806,-73.8460,0;OH,Logan,40.3467,-83.8585,0;PA,Washington,40.2459,-80.3031,0;SD,Edmunds,45.4505,-99.5148,0;VA,Pittsylvania,36.9538,-79.3589,10;VA,Pittsylvania,36.9538,-79.3612,z9
 Gretna Green|LA,Tensas,31.8793,-91.4635,0;NC,Halifax,36.3899,-77.8533,0
 Greve|MT,Phillips,48.9703,-107.4201,x
 Grey|TN,Overton,36.4687,-85.3864,x
@@ -1202,7 +1202,7 @@ Griffin Ford|MO,McDonald,36.5667,-94.3049,0
 Griffin Heights|AL,Coffee,31.3079,-85.8710,0;AL,Houston,31.2566,-85.4355,0;GA,Hall,34.3670,-83.8024,0
 Griffin Place|CA,Tehama,39.9693,-122.7864,0
 Griffing Park|TX,Jefferson,29.9177,-93.9243,0
-Griffins|AL,Marengo,32.3318,-87.9561,x;UT,Salt Lake,40.7308,-111.8558,y11,Westminster University;UT,Salt Lake,40.7308,-111.8558,y11,Westminster University;UT,Salt Lake,40.7308,-111.8558,y11,Westminster University;UT,Salt Lake,40.7308,-111.8558,y11,Westminster University
+Griffins|AL,Marengo,32.3318,-87.9561,x;UT,Salt Lake,40.7308,-111.8558,y11,Westminster University
 Griffins Corner|FL,Hardee,27.5398,-81.7309,0
 Griffins Corners|NY,Onondaga,42.9334,-76.1969,0
 Griffins Crossroads|NC,Anson,35.0171,-80.2198,0;NC,Chatham,35.7371,-79.0833,0
@@ -1266,7 +1266,7 @@ Grindstone Estates|TN,Hamilton,35.0633,-85.0292,0
 Grinels|VA,Middlesex,37.5699,-76.3583,0
 Gringo|PA,Beaver,40.5640,-80.2714,0
 Grings Hill Estates|PA,Berks,40.2968,-76.0123,0
-Grinnell|IA,Poweshiek,41.7430,-92.7224,13;IL,Massac,37.2792,-88.8723,0;KS,Gove,39.1272,-100.6290,8;WA,Whitman,46.9621,-117.0688,0;IA,Poweshiek,41.7480,-92.7221,y11,Grinnell College;IA,Poweshiek,41.7480,-92.7221,y11,Grinnell College;IA,Poweshiek,41.7480,-92.7221,y11,Grinnell College;IA,Poweshiek,41.7480,-92.7221,y11,Grinnell College
+Grinnell|IA,Poweshiek,41.7430,-92.7224,13;IL,Massac,37.2792,-88.8723,0;KS,Gove,39.1272,-100.6290,8;WA,Whitman,46.9621,-117.0688,0;IA,Poweshiek,41.7480,-92.7221,y11,Grinnell College
 Grinter Heights|KS,Wyandotte,39.0739,-94.7641,0
 Gripe|AZ,Graham,32.8126,-109.6020,0
 Grippe|WV,Boone,38.1990,-81.7362,0
@@ -1385,7 +1385,7 @@ Grove Manor|FL,Hillsborough,28.0639,-82.1788,0
 Grove Mill|OH,Stark,40.8009,-81.4384,0;PA,York,39.7645,-76.5189,0
 Grove Mount|GA,Burke,33.2015,-82.0804,0
 Grove Oak|AL,DeKalb,34.4381,-86.0525,0
-Grove Park|AL,Jefferson,33.4790,-86.8025,0;AL,Madison,34.7701,-86.6436,0;AL,Talladega,33.2718,-86.3622,0;FL,Alachua,29.6002,-82.1534,0;FL,Hillsborough,27.9728,-82.2685,0;GA,Chatham,31.9958,-81.1037,0;GA,Dougherty,31.5738,-84.0869,0;GA,Fulton,33.7734,-84.4455,0;GA,Houston,32.3779,-83.7257,0;MS,Rankin,32.3001,-90.0218,0;NC,Alamance,36.0774,-79.4586,0;NC,Harnett,35.3121,-78.5900,0;NC,Lenoir,35.2602,-77.5630,0;NC,Mecklenburg,35.2390,-80.7345,0;SC,Florence,34.2057,-79.8248,0;VA,Danville (city),36.5635,-79.4006,0;VA,Portsmouth (city),36.8257,-76.3558,0;VA,Roanoke (city),37.2904,-79.9859,0;NC,Buncombe,35.6105,-82.5459,z9;NC,Buncombe,35.6105,-82.5459,z9;FL,Miami-Dade,25.7817,-80.2205,z9;NC,Buncombe,35.6105,-82.5459,z9;FL,Miami-Dade,25.7817,-80.2205,z9;NC,Buncombe,35.6105,-82.5459,z9;FL,Miami-Dade,25.7817,-80.2205,z9
+Grove Park|AL,Jefferson,33.4790,-86.8025,0;AL,Madison,34.7701,-86.6436,0;AL,Talladega,33.2718,-86.3622,0;FL,Alachua,29.6002,-82.1534,0;FL,Hillsborough,27.9728,-82.2685,0;GA,Chatham,31.9958,-81.1037,0;GA,Dougherty,31.5738,-84.0869,0;GA,Fulton,33.7734,-84.4455,0;GA,Houston,32.3779,-83.7257,0;MS,Rankin,32.3001,-90.0218,0;NC,Alamance,36.0774,-79.4586,0;NC,Harnett,35.3121,-78.5900,0;NC,Lenoir,35.2602,-77.5630,0;NC,Mecklenburg,35.2390,-80.7345,0;SC,Florence,34.2057,-79.8248,0;VA,Danville (city),36.5635,-79.4006,0;VA,Portsmouth (city),36.8257,-76.3558,0;VA,Roanoke (city),37.2904,-79.9859,0;NC,Buncombe,35.6105,-82.5459,z9;FL,Miami-Dade,25.7817,-80.2205,z9
 Grove Park Estates|FL,Hillsborough,28.0141,-82.4826,0
 Grove Place|VA,Chesterfield,37.3551,-77.4261,0
 Grove Point|GA,Chatham,31.9516,-81.2040,0
@@ -1457,45 +1457,45 @@ Gruversville|PA,Bucks,40.5009,-75.3221,0
 Gruvertown|PA,Northampton,40.8229,-75.1507,0
 Grygla|MN,Marshall,48.3008,-95.6183,7
 Grymes Hill|NY,Richmond,40.6187,-74.0935,0
-Graduate Theological Union|CA,Alameda,37.8755,-122.2618,y8;CA,Alameda,37.8755,-122.2618,y8;CA,Alameda,37.8755,-122.2618,y8;CA,Alameda,37.8755,-122.2618,y8
-Grossmont College|CA,San Diego,32.8152,-117.0063,y14;CA,San Diego,32.8152,-117.0063,y14;CA,San Diego,32.8152,-117.0063,y14;CA,San Diego,32.8152,-117.0063,y14
-Greenville University|IL,Bond,38.8942,-89.4082,y11;IL,Bond,38.8942,-89.4082,y11;IL,Bond,38.8942,-89.4082,y11;IL,Bond,38.8942,-89.4082,y11
-Grace College and Theological Seminary|IN,Kosciusko,41.2259,-85.8142,y11;IN,Kosciusko,41.2259,-85.8142,y11;IN,Kosciusko,41.2259,-85.8142,y11;IN,Kosciusko,41.2259,-85.8142,y11
-Graceland University-Lamoni|IA,Decatur,40.6160,-93.9249,y11;IA,Decatur,40.6160,-93.9249,y11;IA,Decatur,40.6160,-93.9249,y11;IA,Decatur,40.6160,-93.9249,y11
-Grand View University|IA,Polk,41.6200,-93.6010,y11;IA,Polk,41.6200,-93.6010,y11;IA,Polk,41.6200,-93.6010,y11;IA,Polk,41.6200,-93.6010,y11
-Grinnell College|IA,Poweshiek,41.7480,-92.7221,y11;IA,Poweshiek,41.7480,-92.7221,y11;IA,Poweshiek,41.7480,-92.7221,y11;IA,Poweshiek,41.7480,-92.7221,y11
-Grambling State University|LA,Lincoln,32.5238,-92.7132,y13;LA,Lincoln,32.5238,-92.7132,y13;LA,Lincoln,32.5238,-92.7132,y13;LA,Lincoln,32.5238,-92.7132,y13
-Greenfield Community College|MA,Franklin,42.5995,-72.6310,y11;MA,Franklin,42.5995,-72.6310,y11;MA,Franklin,42.5995,-72.6310,y11;MA,Franklin,42.5995,-72.6310,y11
-Grace Christian University|MI,Kent,42.9195,-85.6921,y11;MI,Kent,42.9195,-85.6921,y11;MI,Kent,42.9195,-85.6921,y11;MI,Kent,42.9195,-85.6921,y11
-Grand Rapids Community College|MI,Kent,42.9671,-85.6656,y14;MI,Kent,42.9671,-85.6656,y14;MI,Kent,42.9671,-85.6656,y14;MI,Kent,42.9671,-85.6656,y14
-Grand Valley State University|MI,Ottawa,42.9630,-85.8898,y15;MI,Ottawa,42.9630,-85.8898,y15;MI,Ottawa,42.9630,-85.8898,y15;MI,Ottawa,42.9630,-85.8898,y15
-Grand Valley State|MI,Ottawa,42.9630,-85.8898,y15,Grand Valley State University;MI,Ottawa,42.9630,-85.8898,y15,Grand Valley State University;MI,Ottawa,42.9630,-85.8898,y15,Grand Valley State University;MI,Ottawa,42.9630,-85.8898,y15,Grand Valley State University
-Great Lakes Christian College|MI,Eaton,42.7542,-84.6387,y8;MI,Eaton,42.7542,-84.6387,y8;MI,Eaton,42.7542,-84.6387,y8;MI,Eaton,42.7542,-84.6387,y8
-Great Falls College Montana State University|MT,Cascade,47.4856,-111.2696,y11;MT,Cascade,47.4856,-111.2696,y11;MT,Cascade,47.4856,-111.2696,y11;MT,Cascade,47.4856,-111.2696,y11
-Great Falls College MSU|MT,Cascade,47.4856,-111.2696,y11,Great Falls College Montana State University;MT,Cascade,47.4856,-111.2696,y11,Great Falls College Montana State University;MT,Cascade,47.4856,-111.2696,y11,Great Falls College Montana State University;MT,Cascade,47.4856,-111.2696,y11,Great Falls College Montana State University
-Great Basin College|NV,Elko,40.8434,-115.7673,y11;NV,Elko,40.8434,-115.7673,y11;NV,Elko,40.8434,-115.7673,y11;NV,Elko,40.8434,-115.7673,y11
-Great Bay Community College|NH,Rockingham,43.0721,-70.7990,y11;NH,Rockingham,43.0721,-70.7990,y11;NH,Rockingham,43.0721,-70.7990,y11;NH,Rockingham,43.0721,-70.7990,y11
-Greensboro College|NC,Guilford,36.0711,-79.8002,y8;NC,Guilford,36.0711,-79.8002,y8;NC,Guilford,36.0711,-79.8002,y8;NC,Guilford,36.0711,-79.8002,y8
-Gratz College|PA,Montgomery,40.0672,-75.1339,y8;PA,Montgomery,40.0672,-75.1339,y8;PA,Montgomery,40.0672,-75.1339,y8;PA,Montgomery,40.0672,-75.1339,y8
-Grove City College|PA,Mercer,41.1558,-80.0815,y11;PA,Mercer,41.1558,-80.0815,y11;PA,Mercer,41.1558,-80.0815,y11;PA,Mercer,41.1558,-80.0815,y11
-Greenville Technical College|SC,Greenville,34.8262,-82.3712,y14;SC,Greenville,34.8262,-82.3712,y14;SC,Greenville,34.8262,-82.3712,y14;SC,Greenville,34.8262,-82.3712,y14
-Grayson College|TX,Grayson,33.7057,-96.6339,y11;TX,Grayson,33.7057,-96.6339,y11;TX,Grayson,33.7057,-96.6339,y11;TX,Grayson,33.7057,-96.6339,y11
-Grays Harbor College|WA,Grays Harbor,46.9539,-123.8031,y11;WA,Grays Harbor,46.9539,-123.8031,y11;WA,Grays Harbor,46.9539,-123.8031,y11;WA,Grays Harbor,46.9539,-123.8031,y11
-Green River College|WA,King,47.3136,-122.1758,y13;WA,King,47.3136,-122.1758,y13;WA,King,47.3136,-122.1758,y13;WA,King,47.3136,-122.1758,y13
-GRC|WA,King,47.3136,-122.1758,y13,Green River College;WA,King,47.3136,-122.1758,y13,Green River College;WA,King,47.3136,-122.1758,y13,Green River College;WA,King,47.3136,-122.1758,y13,Green River College
-Grace Mission University|CA,Orange,33.8677,-117.9582,y8;CA,Orange,33.8677,-117.9582,y8;CA,Orange,33.8677,-117.9582,y8;CA,Orange,33.8677,-117.9582,y8
-Grace School of Theology|TX,Montgomery,30.2057,-95.4725,y8;TX,Montgomery,30.2057,-95.4725,y8;TX,Montgomery,30.2057,-95.4725,y8;TX,Montgomery,30.2057,-95.4725,y8
-Great Northern University|WA,Spokane,47.6758,-117.4006,y8;WA,Spokane,47.6758,-117.4006,y8;WA,Spokane,47.6758,-117.4006,y8;WA,Spokane,47.6758,-117.4006,y8
-Granite-Cora-Holt Mills|NC,Alamance,36.0900,-79.3653,z9;NC,Alamance,36.0900,-79.3653,z9;NC,Alamance,36.0900,-79.3653,z9;NC,Alamance,36.0900,-79.3653,z9
-Greenville NC Tobacco Warehouse|NC,Pitt,35.6069,-77.3771,z9;NC,Pitt,35.6069,-77.3771,z9;NC,Pitt,35.6069,-77.3771,z9;NC,Pitt,35.6069,-77.3771,z9
-Grand Concourse|NY,Bronx,40.8270,-73.9232,z9;NY,Bronx,40.8337,-73.9250,z9;NY,Bronx,40.8337,-73.9250,z9;NY,Bronx,40.8337,-73.9250,z9
-Grant Circle|DC,District of Columbia,38.9432,-77.0196,z9;DC,District of Columbia,38.9432,-77.0196,z9;DC,District of Columbia,38.9432,-77.0196,z9
-Griffin Park|FL,Orange,28.5331,-81.3860,z9;FL,Orange,28.5331,-81.3860,z9;FL,Orange,28.5331,-81.3860,z9
-Greenville Tobacco Warehouse|NC,Pitt,35.6066,-77.3766,z9;NC,Pitt,35.6066,-77.3766,z9;NC,Pitt,35.6066,-77.3766,z9
-Greenville North Carolina Warehouse|NC,Pitt,35.6039,-77.3771,z9;NC,Pitt,35.6039,-77.3771,z9;NC,Pitt,35.6039,-77.3771,z9
-Greenport Village|NY,Suffolk,41.1068,-72.3638,z9;NY,Suffolk,41.1068,-72.3638,z9;NY,Suffolk,41.1068,-72.3638,z9
-Gregory Tract|NY,Monroe,43.1424,-77.6009,z9;NY,Monroe,43.1424,-77.6009,z9;NY,Monroe,43.1424,-77.6009,z9
-Griswold Heights|NY,Rensselaer,42.7112,-73.6753,z9;NY,Rensselaer,42.7112,-73.6753,z9;NY,Rensselaer,42.7112,-73.6753,z9
-Grove-Linden-St. John's|NY,Queens,40.7066,-73.9069,z9;NY,Queens,40.7066,-73.9069,z9;NY,Queens,40.7066,-73.9069,z9
-Great Falls Park|VA,Fairfax,38.9859,-77.2516,z9;VA,Fairfax,38.9859,-77.2516,z9;VA,Fairfax,38.9859,-77.2516,z9
-Greenwood-Afton|VA,Albemarle,38.0465,-78.7873,z9;VA,Albemarle,38.0465,-78.7873,z9;VA,Albemarle,38.0465,-78.7873,z9
+Graduate Theological Union|CA,Alameda,37.8755,-122.2618,y8
+Grossmont College|CA,San Diego,32.8152,-117.0063,y14
+Greenville University|IL,Bond,38.8942,-89.4082,y11
+Grace College and Theological Seminary|IN,Kosciusko,41.2259,-85.8142,y11
+Graceland University-Lamoni|IA,Decatur,40.6160,-93.9249,y11
+Grand View University|IA,Polk,41.6200,-93.6010,y11
+Grinnell College|IA,Poweshiek,41.7480,-92.7221,y11
+Grambling State University|LA,Lincoln,32.5238,-92.7132,y13
+Greenfield Community College|MA,Franklin,42.5995,-72.6310,y11
+Grace Christian University|MI,Kent,42.9195,-85.6921,y11
+Grand Rapids Community College|MI,Kent,42.9671,-85.6656,y14
+Grand Valley State University|MI,Ottawa,42.9630,-85.8898,y15
+Grand Valley State|MI,Ottawa,42.9630,-85.8898,y15,Grand Valley State University
+Great Lakes Christian College|MI,Eaton,42.7542,-84.6387,y8
+Great Falls College Montana State University|MT,Cascade,47.4856,-111.2696,y11
+Great Falls College MSU|MT,Cascade,47.4856,-111.2696,y11,Great Falls College Montana State University
+Great Basin College|NV,Elko,40.8434,-115.7673,y11
+Great Bay Community College|NH,Rockingham,43.0721,-70.7990,y11
+Greensboro College|NC,Guilford,36.0711,-79.8002,y8
+Gratz College|PA,Montgomery,40.0672,-75.1339,y8
+Grove City College|PA,Mercer,41.1558,-80.0815,y11
+Greenville Technical College|SC,Greenville,34.8262,-82.3712,y14
+Grayson College|TX,Grayson,33.7057,-96.6339,y11
+Grays Harbor College|WA,Grays Harbor,46.9539,-123.8031,y11
+Green River College|WA,King,47.3136,-122.1758,y13
+GRC|WA,King,47.3136,-122.1758,y13,Green River College
+Grace Mission University|CA,Orange,33.8677,-117.9582,y8
+Grace School of Theology|TX,Montgomery,30.2057,-95.4725,y8
+Great Northern University|WA,Spokane,47.6758,-117.4006,y8
+Granite-Cora-Holt Mills|NC,Alamance,36.0900,-79.3653,z9
+Greenville NC Tobacco Warehouse|NC,Pitt,35.6069,-77.3771,z9
+Grand Concourse|NY,Bronx,40.8270,-73.9232,z9;NY,Bronx,40.8337,-73.9250,z9
+Grant Circle|DC,District of Columbia,38.9432,-77.0196,z9
+Griffin Park|FL,Orange,28.5331,-81.3860,z9
+Greenville Tobacco Warehouse|NC,Pitt,35.6066,-77.3766,z9
+Greenville North Carolina Warehouse|NC,Pitt,35.6039,-77.3771,z9
+Greenport Village|NY,Suffolk,41.1068,-72.3638,z9
+Gregory Tract|NY,Monroe,43.1424,-77.6009,z9
+Griswold Heights|NY,Rensselaer,42.7112,-73.6753,z9
+Grove-Linden-St. John's|NY,Queens,40.7066,-73.9069,z9
+Great Falls Park|VA,Fairfax,38.9859,-77.2516,z9
+Greenwood-Afton|VA,Albemarle,38.0465,-78.7873,z9

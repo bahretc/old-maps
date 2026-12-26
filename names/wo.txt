@@ -354,7 +354,7 @@ Woodland Estates East|UT,Salt Lake,40.6399,-111.9372,0
 Woodland Farms|MD,Talbot,38.7626,-76.0955,0
 Woodland Forest|AL,Tuscaloosa,33.1571,-87.4642,0;OH,Wood,41.5423,-83.4260,0;SC,Kershaw,34.2043,-80.6734,0;SC,Spartanburg,34.9546,-82.2171,0
 Woodland Gardens|SC,Darlington,34.3099,-79.8545,0;UT,Davis,40.8722,-111.8910,0
-Woodland Heights|AL,Autauga,32.4635,-86.4394,0;AR,Pulaski,34.7937,-92.3985,0;AZ,Maricopa,33.3903,-111.7582,0;DE,Sussex,38.5634,-75.5746,0;MD,Frederick,39.6907,-77.2853,0;MS,Lowndes,33.5585,-88.4278,0;MS,Monroe,33.8184,-88.5709,0;MS,Oktibbeha,33.4737,-88.8042,0;PA,Venango,41.4098,-79.7117,10;SC,Berkeley,33.0157,-80.0229,0;SC,Pickens,34.6729,-82.8076,0;SC,Spartanburg,34.9312,-81.9693,0;TN,Hamilton,35.0729,-85.3255,0;TN,Hardin,35.2406,-88.2442,0;TN,Hickman,35.7562,-87.4778,0;TX,Brown,31.6779,-98.9648,0;TX,Harris,29.7846,-95.3806,0;WV,Wood,39.3167,-81.5290,0;VA,Richmond (city),37.5206,-77.4638,z9;VA,Richmond (city),37.5206,-77.4638,z9;VA,Richmond (city),37.5206,-77.4638,z9
+Woodland Heights|AL,Autauga,32.4635,-86.4394,0;AR,Pulaski,34.7937,-92.3985,0;AZ,Maricopa,33.3903,-111.7582,0;DE,Sussex,38.5634,-75.5746,0;MD,Frederick,39.6907,-77.2853,0;MS,Lowndes,33.5585,-88.4278,0;MS,Monroe,33.8184,-88.5709,0;MS,Oktibbeha,33.4737,-88.8042,0;PA,Venango,41.4098,-79.7117,10;SC,Berkeley,33.0157,-80.0229,0;SC,Pickens,34.6729,-82.8076,0;SC,Spartanburg,34.9312,-81.9693,0;TN,Hamilton,35.0729,-85.3255,0;TN,Hardin,35.2406,-88.2442,0;TN,Hickman,35.7562,-87.4778,0;TX,Brown,31.6779,-98.9648,0;TX,Harris,29.7846,-95.3806,0;WV,Wood,39.3167,-81.5290,0;VA,Richmond (city),37.5206,-77.4638,z9
 Woodland Hills|AL,Lee,32.6235,-85.4936,0;AL,Montgomery,32.3071,-86.2208,0;AL,Pike,31.8099,-85.9480,0;AL,Shelby,33.2321,-86.8539,0;AL,Tuscaloosa,33.1823,-87.4789,0;AR,Fulton,36.3784,-91.4632,0;AR,Pulaski,34.7595,-92.4010,0;AR,Saline,34.6084,-92.4515,0;CA,Los Angeles,34.1683,-118.6059,0;GA,Clarke,33.9246,-83.3804,0;GA,DeKalb,33.8101,-84.3441,0;GA,Walker,34.9792,-85.3127,0;IA,Polk,41.5533,-93.4622,0;IL,Kane,41.8495,-88.2815,0;IL,Whiteside,41.7992,-89.6487,0;IL,Williamson,37.6076,-88.9445,0;IN,LaGrange,41.6453,-85.4319,0;KY,Jefferson,38.2403,-85.5241,10;MD,Calvert,38.7032,-76.5650,0;MS,Hinds,32.3382,-90.1709,0;NC,Henderson,35.3618,-82.5368,0;NE,Otoe,40.7515,-96.4221,8;OH,Greene,39.7909,-84.0752,0;SC,Lexington,34.0349,-81.1270,0;TX,Dallas,32.6357,-96.8914,0;TX,Hill,31.9021,-97.3339,0;UT,Utah,40.0153,-111.6487,11
 Woodland Hills Estates|MS,Lafayette,34.4001,-89.4973,0;UT,Davis,40.8830,-111.8630,0
 Woodland Hills One|UT,Weber,41.1563,-111.9163,0
@@ -555,7 +555,7 @@ Woodsons|TX,Brewster,29.0063,-103.2949,0
 Woodsonville|KY,Hart,37.2628,-85.8883,0
 Woodspring|MD,Frederick,39.3918,-77.2566,0
 Woodspring Trading Post|AZ,Apache,35.8311,-109.4345,0
-Woodstock|AL,Bibb,33.2068,-87.1500,11;CA,Alameda,37.7763,-122.2858,0;CT,Northeastern Connecticut,41.9484,-71.9740,0;GA,Charlton,30.8308,-81.9537,x;GA,Cherokee,34.1015,-84.5194,15;IL,McHenry,42.3147,-88.4487,15;IN,Marion,39.8275,-86.1847,0;KY,Pulaski,37.2615,-84.5166,0;MD,Howard,39.3287,-76.8719,0;MN,Pipestone,44.0091,-96.1006,7;MO,St. Louis,38.7312,-90.2929,0;NH,Grafton,43.9776,-71.6851,0;NJ,Morris,40.9954,-74.5260,0;NY,Greene,42.3218,-74.0132,0;NY,Ulster,42.0409,-74.1182,12;OH,Champaign,40.1739,-83.5274,8;OR,Multnomah,45.4790,-122.6084,0;PA,Franklin,39.9387,-77.5836,0;SC,Charleston,32.9632,-80.0887,0;TN,Shelby,35.2731,-89.9823,0;TX,Bowie,33.5582,-94.4630,0;UT,Salt Lake,40.6411,-111.8563,0;VA,Middlesex,37.5407,-76.4858,0;VA,Northampton,37.4762,-75.8474,0;VA,Shenandoah,38.8818,-78.5058,13;VT,Windsor,43.6242,-72.5184,10;WI,Richland,43.4725,-90.4274,0;VA,Shenandoah,38.8844,-78.5017,z9;VA,Shenandoah,38.8844,-78.5017,z9;VA,Shenandoah,38.8844,-78.5017,z9
+Woodstock|AL,Bibb,33.2068,-87.1500,11;CA,Alameda,37.7763,-122.2858,0;CT,Northeastern Connecticut,41.9484,-71.9740,0;GA,Charlton,30.8308,-81.9537,x;GA,Cherokee,34.1015,-84.5194,15;IL,McHenry,42.3147,-88.4487,15;IN,Marion,39.8275,-86.1847,0;KY,Pulaski,37.2615,-84.5166,0;MD,Howard,39.3287,-76.8719,0;MN,Pipestone,44.0091,-96.1006,7;MO,St. Louis,38.7312,-90.2929,0;NH,Grafton,43.9776,-71.6851,0;NJ,Morris,40.9954,-74.5260,0;NY,Greene,42.3218,-74.0132,0;NY,Ulster,42.0409,-74.1182,12;OH,Champaign,40.1739,-83.5274,8;OR,Multnomah,45.4790,-122.6084,0;PA,Franklin,39.9387,-77.5836,0;SC,Charleston,32.9632,-80.0887,0;TN,Shelby,35.2731,-89.9823,0;TX,Bowie,33.5582,-94.4630,0;UT,Salt Lake,40.6411,-111.8563,0;VA,Middlesex,37.5407,-76.4858,0;VA,Northampton,37.4762,-75.8474,0;VA,Shenandoah,38.8818,-78.5058,13;VT,Windsor,43.6242,-72.5184,10;WI,Richland,43.4725,-90.4274,0;VA,Shenandoah,38.8844,-78.5017,z9
 Woodstock Court|DE,Kent,39.1584,-75.5491,0
 Woodstock Estates|TN,Cumberland,35.9542,-85.0402,0
 Woodstock Junction|AL,Bibb,33.2154,-87.1653,0
@@ -579,7 +579,7 @@ Woodview Estates|UT,Salt Lake,40.6436,-112.0408,0
 Woodview Heights|UT,Salt Lake,40.6458,-112.0399,0
 Woodview Hills|VA,Henrico,37.5182,-77.2255,0
 Woodview Park|OH,Union,40.2623,-83.3571,0
-Woodville|AL,Jackson,34.6279,-86.2744,10;AR,Lincoln,34.1232,-91.6907,0;CA,Marin,37.9446,-122.7064,0;CA,Tulare,36.0936,-119.1990,9;CT,Northwest Hills,41.7048,-73.2971,0;FL,Leon,30.3141,-84.2474,12;GA,Chatham,32.0919,-81.1454,0;GA,Greene,33.6715,-83.1060,8;ID,Bingham,43.4169,-112.1428,0;IL,Adams,40.1884,-91.1829,0;IL,Monroe,38.2570,-90.2723,x;IN,Henry,39.9156,-85.5447,0;IN,Lawrence,38.7559,-86.4850,0;IN,Porter,41.5628,-87.0414,0;KY,McCracken,37.0967,-88.8734,0;LA,Lincoln,32.4577,-92.6985,0;MA,Middlesex,42.2376,-71.5620,0;MD,Frederick,39.4101,-77.1778,0;MI,Bay,43.8672,-84.0253,0;MI,Jackson,42.2586,-84.4836,0;MI,Newaygo,43.6659,-85.6812,0;MO,Macon,39.6203,-92.3363,0;MS,Wilkinson,31.1046,-91.2996,10;MT,Jefferson,46.0521,-112.4461,0;NC,Bertie,36.1160,-77.1844,0;NC,Cherokee,35.1918,-83.8827,0;NC,Perquimans,36.2343,-76.3263,0;NC,Surry,36.5018,-80.4798,0;NJ,Ocean,39.9885,-74.1474,0;NY,Jefferson,43.7545,-76.1652,0;NY,Ontario,42.6698,-77.3642,0;OH,Clermont,39.2551,-84.0110,0;OH,Sandusky,41.4514,-83.3658,11;PA,Allegheny,40.3820,-80.0906,0;PA,Chester,39.8704,-75.7983,0;RI,Providence,41.8623,-71.4459,0;RI,Washington,41.4595,-71.7187,0;SC,Charleston,32.9313,-79.7290,0;SC,Greenville,34.6501,-82.3887,0;SD,Lawrence,44.2911,-103.7552,0;TN,Chester,35.2598,-88.7553,0;TN,Haywood,35.7667,-89.4367,0;TX,Tyler,30.7752,-94.4155,11;VA,Rappahannock,38.6068,-78.1753,0;WI,St. Croix,44.9530,-92.2913,10;WV,Lincoln,38.1615,-81.8921,0;NC,Bertie,36.1038,-77.1830,z9;NC,Bertie,36.1038,-77.1830,z9;NC,Bertie,36.1038,-77.1830,z9;NC,Bertie,36.1038,-77.1830,z9
+Woodville|AL,Jackson,34.6279,-86.2744,10;AR,Lincoln,34.1232,-91.6907,0;CA,Marin,37.9446,-122.7064,0;CA,Tulare,36.0936,-119.1990,9;CT,Northwest Hills,41.7048,-73.2971,0;FL,Leon,30.3141,-84.2474,12;GA,Chatham,32.0919,-81.1454,0;GA,Greene,33.6715,-83.1060,8;ID,Bingham,43.4169,-112.1428,0;IL,Adams,40.1884,-91.1829,0;IL,Monroe,38.2570,-90.2723,x;IN,Henry,39.9156,-85.5447,0;IN,Lawrence,38.7559,-86.4850,0;IN,Porter,41.5628,-87.0414,0;KY,McCracken,37.0967,-88.8734,0;LA,Lincoln,32.4577,-92.6985,0;MA,Middlesex,42.2376,-71.5620,0;MD,Frederick,39.4101,-77.1778,0;MI,Bay,43.8672,-84.0253,0;MI,Jackson,42.2586,-84.4836,0;MI,Newaygo,43.6659,-85.6812,0;MO,Macon,39.6203,-92.3363,0;MS,Wilkinson,31.1046,-91.2996,10;MT,Jefferson,46.0521,-112.4461,0;NC,Bertie,36.1160,-77.1844,0;NC,Cherokee,35.1918,-83.8827,0;NC,Perquimans,36.2343,-76.3263,0;NC,Surry,36.5018,-80.4798,0;NJ,Ocean,39.9885,-74.1474,0;NY,Jefferson,43.7545,-76.1652,0;NY,Ontario,42.6698,-77.3642,0;OH,Clermont,39.2551,-84.0110,0;OH,Sandusky,41.4514,-83.3658,11;PA,Allegheny,40.3820,-80.0906,0;PA,Chester,39.8704,-75.7983,0;RI,Providence,41.8623,-71.4459,0;RI,Washington,41.4595,-71.7187,0;SC,Charleston,32.9313,-79.7290,0;SC,Greenville,34.6501,-82.3887,0;SD,Lawrence,44.2911,-103.7552,0;TN,Chester,35.2598,-88.7553,0;TN,Haywood,35.7667,-89.4367,0;TX,Tyler,30.7752,-94.4155,11;VA,Rappahannock,38.6068,-78.1753,0;WI,St. Croix,44.9530,-92.2913,10;WV,Lincoln,38.1615,-81.8921,0;NC,Bertie,36.1038,-77.1830,z9
 Woodville Acres|SC,Georgetown,33.4627,-79.1359,0
 Woodville Farm Labor Camp|CA,Tulare,36.0832,-119.1479,7
 Woodville Gardens|OH,Wood,41.5920,-83.4505,0
@@ -651,7 +651,7 @@ Wootens Crossroads|NC,Columbus,34.4446,-78.7411,0;NC,Greene,35.5338,-77.6969,0;N
 Wooton|KY,Leslie,37.1790,-83.3021,0
 Wopowog|CT,Lower Connecticut River Valley,41.5232,-72.4851,0
 Wopsononock|PA,Blair,40.5681,-78.4514,8
-Worcester|MA,Worcester,42.2626,-71.8023,18;MO,Audrain,39.2737,-91.7541,0;NY,Otsego,42.5915,-74.7504,12;PA,Montgomery,40.2012,-75.3466,0;VT,Washington,44.3737,-72.5498,6;WI,Price,45.6036,-90.2921,0;NY,Otsego,42.5920,-74.7495,z9;NY,Otsego,42.5920,-74.7495,z9;NY,Otsego,42.5920,-74.7495,z9
+Worcester|MA,Worcester,42.2626,-71.8023,18;MO,Audrain,39.2737,-91.7541,0;NY,Otsego,42.5915,-74.7504,12;PA,Montgomery,40.2012,-75.3466,0;VT,Washington,44.3737,-72.5498,6;WI,Price,45.6036,-90.2921,0;NY,Otsego,42.5920,-74.7495,z9
 Worcester County|MA,,42.351,-71.908,c;MD,,38.217,-75.297,c
 Wordan Place|PA,Luzerne,41.3634,-76.0288,0
 Worden|AR,White,35.2943,-91.4912,0;IL,Madison,38.9314,-89.8390,10;KS,Douglas,38.7822,-95.3344,0;MI,Washtenaw,42.3878,-83.6449,0;MT,Yellowstone,45.9600,-108.1610,10;OR,Klamath,42.0454,-121.8664,0;WI,Clark,44.8866,-90.8818,x
@@ -723,20 +723,20 @@ Worton Heights|MD,Kent,39.2796,-76.1386,0
 Wounded Knee|SD,Oglala Lakota,43.1405,-102.3657,9
 Woxall|PA,Montgomery,40.3107,-75.4488,11
 Woytych|MD,Anne Arundel,39.0012,-76.5536,0
-Woodbury University|CA,Los Angeles,34.2080,-118.3411,y8;CA,Los Angeles,34.2080,-118.3411,y8;CA,Los Angeles,34.2080,-118.3411,y8;CA,Los Angeles,34.2080,-118.3411,y8
-Wor-Wic Community College|MD,Wicomico,38.3737,-75.4997,y11;MD,Wicomico,38.3737,-75.4997,y11;MD,Wicomico,38.3737,-75.4997,y11;MD,Wicomico,38.3737,-75.4997,y11
-Worcester Polytechnic Institute|MA,Worcester,42.2749,-71.8083,y13;MA,Worcester,42.2749,-71.8083,y13;MA,Worcester,42.2749,-71.8083,y13;MA,Worcester,42.2749,-71.8083,y13
-Worcester State University|MA,Worcester,42.2675,-71.8440,y13;MA,Worcester,42.2675,-71.8440,y13;MA,Worcester,42.2675,-71.8440,y13;MA,Worcester,42.2675,-71.8440,y13
-WOSC|OK,Jackson,34.6690,-99.3370,y11,Western Oklahoma State College;OK,Jackson,34.6690,-99.3370,y11,Western Oklahoma State College;OK,Jackson,34.6690,-99.3370,y11,Western Oklahoma State College;OK,Jackson,34.6690,-99.3370,y11,Western Oklahoma State College
-Wofford College|SC,Spartanburg,34.9594,-81.9336,y11;SC,Spartanburg,34.9594,-81.9336,y11;SC,Spartanburg,34.9594,-81.9336,y11;SC,Spartanburg,34.9594,-81.9336,y11
-World Mission University|CA,Los Angeles,34.0649,-118.2895,y8;CA,Los Angeles,34.0649,-118.2895,y8;CA,Los Angeles,34.0649,-118.2895,y8;CA,Los Angeles,34.0649,-118.2895,y8
-Won Institute of Graduate Studies|PA,Bucks,40.2011,-75.0789,y8;PA,Bucks,40.2011,-75.0789,y8;PA,Bucks,40.2011,-75.0789,y8;PA,Bucks,40.2011,-75.0789,y8
-Woodland Community College|CA,Yolo,38.6604,-121.7353,y11;CA,Yolo,38.6604,-121.7353,y11;CA,Yolo,38.6604,-121.7353,y11;CA,Yolo,38.6604,-121.7353,y11
-Wongu University of Oriental Medicine|NV,Clark,36.0327,-115.1176,y8;NV,Clark,36.0327,-115.1176,y8;NV,Clark,36.0327,-115.1176,y8;NV,Clark,36.0327,-115.1176,y8
-Wongu University|NV,Clark,36.0327,-115.1176,y8,Wongu University of Oriental Medicine;NV,Clark,36.0327,-115.1176,y8,Wongu University of Oriental Medicine;NV,Clark,36.0327,-115.1176,y8,Wongu University of Oriental Medicine;NV,Clark,36.0327,-115.1176,y8,Wongu University of Oriental Medicine
-Women's Institute of Torah Seminary and College|MD,Baltimore (city),39.3613,-76.6995,y8;MD,Baltimore (city),39.3613,-76.6995,y8;MD,Baltimore (city),39.3613,-76.6995,y8;MD,Baltimore (city),39.3613,-76.6995,y8
-Woodard Family|NC,Wilson,35.6957,-77.8332,z9;NC,Wilson,35.6957,-77.8332,z9;NC,Wilson,35.6957,-77.8332,z9;NC,Wilson,35.6957,-77.8332,z9
-Wolcott Square|NY,Wayne,43.2202,-76.8156,z9;NY,Wayne,43.2202,-76.8156,z9;NY,Wayne,43.2202,-76.8156,z9
-Woodbine-Palmetto-Gates|NY,Queens,40.7069,-73.9039,z9;NY,Queens,40.7069,-73.9039,z9;NY,Queens,40.7069,-73.9039,z9
-Woodhurst Neighborhood|VA,Virginia Beach (city),36.8764,-76.0336,z9;VA,Virginia Beach (city),36.8764,-76.0336,z9;VA,Virginia Beach (city),36.8764,-76.0336,z9
-Woolen Mills Village|VA,Charlottesville (city),38.0216,-78.4564,z9;VA,Charlottesville (city),38.0216,-78.4564,z9;VA,Charlottesville (city),38.0216,-78.4564,z9
+Woodbury University|CA,Los Angeles,34.2080,-118.3411,y8
+Wor-Wic Community College|MD,Wicomico,38.3737,-75.4997,y11
+Worcester Polytechnic Institute|MA,Worcester,42.2749,-71.8083,y13
+Worcester State University|MA,Worcester,42.2675,-71.8440,y13
+WOSC|OK,Jackson,34.6690,-99.3370,y11,Western Oklahoma State College
+Wofford College|SC,Spartanburg,34.9594,-81.9336,y11
+World Mission University|CA,Los Angeles,34.0649,-118.2895,y8
+Won Institute of Graduate Studies|PA,Bucks,40.2011,-75.0789,y8
+Woodland Community College|CA,Yolo,38.6604,-121.7353,y11
+Wongu University of Oriental Medicine|NV,Clark,36.0327,-115.1176,y8
+Wongu University|NV,Clark,36.0327,-115.1176,y8,Wongu University of Oriental Medicine
+Women's Institute of Torah Seminary and College|MD,Baltimore (city),39.3613,-76.6995,y8
+Woodard Family|NC,Wilson,35.6957,-77.8332,z9
+Wolcott Square|NY,Wayne,43.2202,-76.8156,z9
+Woodbine-Palmetto-Gates|NY,Queens,40.7069,-73.9039,z9
+Woodhurst Neighborhood|VA,Virginia Beach (city),36.8764,-76.0336,z9
+Woolen Mills Village|VA,Charlottesville (city),38.0216,-78.4564,z9

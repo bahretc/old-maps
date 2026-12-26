@@ -73,7 +73,7 @@ Pulpotio Bareas|NM,Luna,32.2179,-107.7728,8
 Pulpwood Spur|LA,Caldwell,32.0768,-92.1057,0
 Pulteney|NY,Steuben,42.5251,-77.1672,0
 Pultney|CO,Crowley,38.1622,-104.0477,0
-Pultneyville|NY,Wayne,43.2798,-77.1861,11;NY,Wayne,43.2809,-77.1823,z9;NY,Wayne,43.2809,-77.1823,z9;NY,Wayne,43.2809,-77.1823,z9
+Pultneyville|NY,Wayne,43.2798,-77.1861,11;NY,Wayne,43.2809,-77.1823,z9
 Pulvers|NY,Columbia,42.2804,-73.6482,0
 Pulvers Corners|NY,Dutchess,41.9768,-73.5846,0
 Pump Back|OK,Mayes,36.2607,-95.1211,10
@@ -110,7 +110,7 @@ Punxsutawney|PA,Jefferson,40.9437,-78.9709,12
 Puposky|MN,Beltrami,47.6777,-94.9072,0
 Purcell|CO,Weld,40.6383,-104.6016,0;IN,Knox,38.5956,-87.5192,0;KS,Doniphan,39.6806,-95.3308,0;KS,Sedgwick,37.6111,-97.3573,0;MO,Jasper,37.2423,-94.4352,8;OK,McClain,35.0137,-97.3611,13;PA,Bedford,39.7884,-78.3672,0;VA,Lee,36.7962,-82.9949,0;VA,Russell,36.9307,-82.1351,0
 Purcell Valley|GA,Gwinnett,33.9693,-84.0582,0
-Purcellville|VA,Loudoun,39.1368,-77.7147,13;VA,Loudoun,39.1349,-77.7163,z9;VA,Loudoun,39.1349,-77.7163,z9;VA,Loudoun,39.1349,-77.7163,z9
+Purcellville|VA,Loudoun,39.1368,-77.7147,13;VA,Loudoun,39.1349,-77.7163,z9
 Purchase|NY,Westchester,41.0409,-73.7146,0
 Purchase Line|PA,Indiana,40.7365,-78.9289,0
 Purdin|MO,Linn,39.9520,-93.1658,7
@@ -196,21 +196,21 @@ Puyallup|WA,Pierce,47.1854,-122.2929,15
 Puyallup River Junction|WA,Pierce,47.0062,-122.1932,0
 Puye|NM,Rio Arriba,35.9717,-106.2303,0
 Puzzletown|PA,Blair,40.3770,-78.4897,6
-PUC|CA,Napa,38.5706,-122.4403,y8,Pacific Union College;CA,Napa,38.5706,-122.4403,y8,Pacific Union College;CA,Napa,38.5706,-122.4403,y8,Pacific Union College;CA,Napa,38.5706,-122.4403,y8,Pacific Union College
-Pueblo Community College|CO,Pueblo,38.2621,-104.6363,y13;CO,Pueblo,38.2621,-104.6363,y13;CO,Pueblo,38.2621,-104.6363,y13;CO,Pueblo,38.2621,-104.6363,y13
-Purple Aces|IN,Vanderburgh,37.9715,-87.5316,y11,University of Evansville;IN,Vanderburgh,37.9715,-87.5316,y11,University of Evansville;IN,Vanderburgh,37.9715,-87.5316,y11,University of Evansville;IN,Vanderburgh,37.9715,-87.5316,y11,University of Evansville
-Purdue University Fort Wayne|IN,Allen,41.1173,-85.1090,y13;IN,Allen,41.1173,-85.1090,y13;IN,Allen,41.1173,-85.1090,y13;IN,Allen,41.1173,-85.1090,y13
-Purdue-Fort Wayne|IN,Allen,41.1173,-85.1090,y13,Purdue University Fort Wayne;IN,Allen,41.1173,-85.1090,y13,Purdue University Fort Wayne;IN,Allen,41.1173,-85.1090,y13,Purdue University Fort Wayne;IN,Allen,41.1173,-85.1090,y13,Purdue University Fort Wayne
-Purchase College|NY,Westchester,41.0472,-73.7020,y11,SUNY at Purchase College;NY,Westchester,41.0472,-73.7020,y11,SUNY at Purchase College;NY,Westchester,41.0472,-73.7020,y11,SUNY at Purchase College;NY,Westchester,41.0472,-73.7020,y11,SUNY at Purchase College
-PU|OR,Washington,45.5214,-123.1088,y11,Pacific University;IN,Tippecanoe,40.4282,-86.9144,y15,Purdue University;OR,Washington,45.5214,-123.1088,y11,Pacific University;IN,Tippecanoe,40.4282,-86.9144,y15,Purdue University;OR,Washington,45.5214,-123.1088,y11,Pacific University;IN,Tippecanoe,40.4282,-86.9144,y15,Purdue University;OR,Washington,45.5214,-123.1088,y11,Pacific University;IN,Tippecanoe,40.4282,-86.9144,y15,Purdue University
-Purdue University|IN,Tippecanoe,40.4282,-86.9144,y15;IN,Tippecanoe,40.4282,-86.9144,y15;IN,Tippecanoe,40.4282,-86.9144,y15;IN,Tippecanoe,40.4282,-86.9144,y15
-Purdue University-Main Campus|IN,Tippecanoe,40.4282,-86.9144,y15,Purdue University;IN,Tippecanoe,40.4282,-86.9144,y15,Purdue University;IN,Tippecanoe,40.4282,-86.9144,y15,Purdue University;IN,Tippecanoe,40.4282,-86.9144,y15,Purdue University
-Purdue-West Lafayette|IN,Tippecanoe,40.4282,-86.9144,y15,Purdue University;IN,Tippecanoe,40.4282,-86.9144,y15,Purdue University;IN,Tippecanoe,40.4282,-86.9144,y15,Purdue University;IN,Tippecanoe,40.4282,-86.9144,y15,Purdue University
-Purdue|IN,Tippecanoe,40.4282,-86.9144,y15,Purdue University;IN,Tippecanoe,40.4282,-86.9144,y15,Purdue University;IN,Tippecanoe,40.4282,-86.9144,y15,Purdue University;IN,Tippecanoe,40.4282,-86.9144,y15,Purdue University
-Purdue-WL|IN,Tippecanoe,40.4282,-86.9144,y15,Purdue University;IN,Tippecanoe,40.4282,-86.9144,y15,Purdue University;IN,Tippecanoe,40.4282,-86.9144,y15,Purdue University;IN,Tippecanoe,40.4282,-86.9144,y15,Purdue University
-Purdue University Global|IN,Tippecanoe,40.4566,-86.9284,y15;IN,Tippecanoe,40.4566,-86.9284,y15;IN,Tippecanoe,40.4566,-86.9284,y15;IN,Tippecanoe,40.4566,-86.9284,y15
-Purdue University Northwest|IN,Lake,41.5843,-87.4742,y13;IN,Lake,41.5843,-87.4742,y13;IN,Lake,41.5843,-87.4742,y13;IN,Lake,41.5843,-87.4742,y13
-Purdue Northwest|IN,Lake,41.5843,-87.4742,y13,Purdue University Northwest;IN,Lake,41.5843,-87.4742,y13,Purdue University Northwest;IN,Lake,41.5843,-87.4742,y13,Purdue University Northwest;IN,Lake,41.5843,-87.4742,y13,Purdue University Northwest
-Public Square|NY,Jefferson,43.9747,-75.9104,z9;NY,Jefferson,43.9747,-75.9104,z9;NY,Jefferson,43.9747,-75.9104,z9
-Pulaski Village|NY,Oswego,43.5673,-76.1273,z9;NY,Oswego,43.5673,-76.1273,z9;NY,Oswego,43.5673,-76.1273,z9
-Pulteney Square|NY,Steuben,42.4094,-77.2225,z9;NY,Steuben,42.4094,-77.2225,z9;NY,Steuben,42.4094,-77.2225,z9
+PUC|CA,Napa,38.5706,-122.4403,y8,Pacific Union College
+Pueblo Community College|CO,Pueblo,38.2621,-104.6363,y13
+Purple Aces|IN,Vanderburgh,37.9715,-87.5316,y11,University of Evansville
+Purdue University Fort Wayne|IN,Allen,41.1173,-85.1090,y13
+Purdue-Fort Wayne|IN,Allen,41.1173,-85.1090,y13,Purdue University Fort Wayne
+Purchase College|NY,Westchester,41.0472,-73.7020,y11,SUNY at Purchase College
+PU|OR,Washington,45.5214,-123.1088,y11,Pacific University;IN,Tippecanoe,40.4282,-86.9144,y15,Purdue University
+Purdue University|IN,Tippecanoe,40.4282,-86.9144,y15
+Purdue University-Main Campus|IN,Tippecanoe,40.4282,-86.9144,y15,Purdue University
+Purdue-West Lafayette|IN,Tippecanoe,40.4282,-86.9144,y15,Purdue University
+Purdue|IN,Tippecanoe,40.4282,-86.9144,y15,Purdue University
+Purdue-WL|IN,Tippecanoe,40.4282,-86.9144,y15,Purdue University
+Purdue University Global|IN,Tippecanoe,40.4566,-86.9284,y15
+Purdue University Northwest|IN,Lake,41.5843,-87.4742,y13
+Purdue Northwest|IN,Lake,41.5843,-87.4742,y13,Purdue University Northwest
+Public Square|NY,Jefferson,43.9747,-75.9104,z9
+Pulaski Village|NY,Oswego,43.5673,-76.1273,z9
+Pulteney Square|NY,Steuben,42.4094,-77.2225,z9

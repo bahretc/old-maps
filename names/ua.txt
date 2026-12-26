@@ -1,16 +1,16 @@
-UAB|AL,Jefferson,33.5057,-86.7993,y15,University of Alabama at Birmingham;AL,Jefferson,33.5057,-86.7993,y15,University of Alabama at Birmingham;AL,Jefferson,33.5057,-86.7993,y15,University of Alabama at Birmingham;AL,Jefferson,33.5057,-86.7993,y15,University of Alabama at Birmingham
-UAH|AL,Madison,34.7246,-86.6404,y13,University of Alabama in Huntsville;AL,Madison,34.7246,-86.6404,y13,University of Alabama in Huntsville;AL,Madison,34.7246,-86.6404,y13,University of Alabama in Huntsville;AL,Madison,34.7246,-86.6404,y13,University of Alabama in Huntsville
-UAA|AK,,61.1902,-149.8262,y14,University of Alaska Anchorage;AK,,61.1902,-149.8262,y14,University of Alaska Anchorage;AK,,61.1902,-149.8262,y14,University of Alaska Anchorage;AK,,61.1902,-149.8262,y14,University of Alaska Anchorage
-UAF|AK,,64.8576,-147.8231,y13,University of Alaska Fairbanks;AK,,64.8576,-147.8231,y13,University of Alaska Fairbanks;AK,,64.8576,-147.8231,y13,University of Alaska Fairbanks;AK,,64.8576,-147.8231,y13,University of Alaska Fairbanks
-UArizona|AZ,Pima,32.2327,-110.9508,y15,University of Arizona;AZ,Pima,32.2327,-110.9508,y15,University of Arizona;AZ,Pima,32.2327,-110.9508,y15,University of Arizona;AZ,Pima,32.2327,-110.9508,y15,University of Arizona
-UA|AZ,Pima,32.2327,-110.9508,y15,University of Arizona;AZ,Pima,32.2327,-110.9508,y15,University of Arizona;AZ,Pima,32.2327,-110.9508,y15,University of Arizona;AZ,Pima,32.2327,-110.9508,y15,University of Arizona
-UA Little Rock|AR,Pulaski,34.7233,-92.3398,y13,University of Arkansas at Little Rock;AR,Pulaski,34.7233,-92.3398,y13,University of Arkansas at Little Rock;AR,Pulaski,34.7233,-92.3398,y13,University of Arkansas at Little Rock;AR,Pulaski,34.7233,-92.3398,y13,University of Arkansas at Little Rock
-UAMS|AR,Pulaski,34.7502,-92.3223,y11,University of Arkansas for Medical Sciences;AR,Pulaski,34.7502,-92.3223,y11,University of Arkansas for Medical Sciences;AR,Pulaski,34.7502,-92.3223,y11,University of Arkansas for Medical Sciences;AR,Pulaski,34.7502,-92.3223,y11,University of Arkansas for Medical Sciences
-UAPB|AR,Jefferson,34.2440,-92.0187,y11,University of Arkansas at Pine Bluff;AR,Jefferson,34.2440,-92.0187,y11,University of Arkansas at Pine Bluff;AR,Jefferson,34.2440,-92.0187,y11,University of Arkansas at Pine Bluff;AR,Jefferson,34.2440,-92.0187,y11,University of Arkansas at Pine Bluff
-UAM|AR,Drew,33.5909,-91.8112,y11,University of Arkansas at Monticello;AR,Drew,33.5909,-91.8112,y11,University of Arkansas at Monticello;AR,Drew,33.5909,-91.8112,y11,University of Arkansas at Monticello;AR,Drew,33.5909,-91.8112,y11,University of Arkansas at Monticello
-UA Cossatot|AR,Sevier,34.0434,-94.3673,y11,Cossatot Community College of the University of Arkansas;AR,Sevier,34.0434,-94.3673,y11,Cossatot Community College of the University of Arkansas;AR,Sevier,34.0434,-94.3673,y11,Cossatot Community College of the University of Arkansas;AR,Sevier,34.0434,-94.3673,y11,Cossatot Community College of the University of Arkansas
-UACCB|AR,Independence,35.7929,-91.6159,y11,University of Arkansas Community College at Batesville;AR,Independence,35.7929,-91.6159,y11,University of Arkansas Community College at Batesville;AR,Independence,35.7929,-91.6159,y11,University of Arkansas Community College at Batesville;AR,Independence,35.7929,-91.6159,y11,University of Arkansas Community College at Batesville
-UA-Pulaski Tech|AR,Pulaski,34.7828,-92.2992,y11,University of Arkansas at Pulaski Technical College;AR,Pulaski,34.7828,-92.2992,y11,University of Arkansas at Pulaski Technical College;AR,Pulaski,34.7828,-92.2992,y11,University of Arkansas at Pulaski Technical College;AR,Pulaski,34.7828,-92.2992,y11,University of Arkansas at Pulaski Technical College
-UAHT|AR,Hempstead,33.6417,-93.5968,y11,University of Arkansas Hope at Texarkana;AR,Hempstead,33.6417,-93.5968,y11,University of Arkansas Hope at Texarkana;AR,Hempstead,33.6417,-93.5968,y11,University of Arkansas Hope at Texarkana;AR,Hempstead,33.6417,-93.5968,y11,University of Arkansas Hope at Texarkana
-UA Fort Smith|AR,Sebastian,35.3842,-94.3737,y13,University of Arkansas at Fort Smith;AR,Sebastian,35.3842,-94.3737,y13,University of Arkansas at Fort Smith;AR,Sebastian,35.3842,-94.3737,y13,University of Arkansas at Fort Smith;AR,Sebastian,35.3842,-94.3737,y13,University of Arkansas at Fort Smith
-UAFS|AR,Sebastian,35.3842,-94.3737,y13,University of Arkansas at Fort Smith;AR,Sebastian,35.3842,-94.3737,y13,University of Arkansas at Fort Smith;AR,Sebastian,35.3842,-94.3737,y13,University of Arkansas at Fort Smith;AR,Sebastian,35.3842,-94.3737,y13,University of Arkansas at Fort Smith
+UAB|AL,Jefferson,33.5057,-86.7993,y15,University of Alabama at Birmingham
+UAH|AL,Madison,34.7246,-86.6404,y13,University of Alabama in Huntsville
+UAA|AK,,61.1902,-149.8262,y14,University of Alaska Anchorage
+UAF|AK,,64.8576,-147.8231,y13,University of Alaska Fairbanks
+UArizona|AZ,Pima,32.2327,-110.9508,y15,University of Arizona
+UA|AZ,Pima,32.2327,-110.9508,y15,University of Arizona
+UA Little Rock|AR,Pulaski,34.7233,-92.3398,y13,University of Arkansas at Little Rock
+UAMS|AR,Pulaski,34.7502,-92.3223,y11,University of Arkansas for Medical Sciences
+UAPB|AR,Jefferson,34.2440,-92.0187,y11,University of Arkansas at Pine Bluff
+UAM|AR,Drew,33.5909,-91.8112,y11,University of Arkansas at Monticello
+UA Cossatot|AR,Sevier,34.0434,-94.3673,y11,Cossatot Community College of the University of Arkansas
+UACCB|AR,Independence,35.7929,-91.6159,y11,University of Arkansas Community College at Batesville
+UA-Pulaski Tech|AR,Pulaski,34.7828,-92.2992,y11,University of Arkansas at Pulaski Technical College
+UAHT|AR,Hempstead,33.6417,-93.5968,y11,University of Arkansas Hope at Texarkana
+UA Fort Smith|AR,Sebastian,35.3842,-94.3737,y13,University of Arkansas at Fort Smith
+UAFS|AR,Sebastian,35.3842,-94.3737,y13,University of Arkansas at Fort Smith

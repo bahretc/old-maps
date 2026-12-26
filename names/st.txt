@@ -26,7 +26,7 @@ Saint Augustine|FL,St. Johns,29.8947,-81.3145,14;IL,Knox,40.7184,-90.4110,7;MD,C
 Saint Augustine Beach|FL,St. Johns,29.8505,-81.2653,13
 Saint Augustine Shores|FL,St. Johns,29.8108,-81.3103,11
 Saint Augustine South|FL,St. Johns,29.8425,-81.3145,10
-Saint Benedict|IA,Kossuth,43.0380,-94.0644,9;KS,Nemaha,39.8872,-96.0989,10;LA,St. Tammany,30.5269,-90.1126,0;MN,Scott,44.5880,-93.6138,0;ND,Cass,46.7244,-96.8415,0;PA,Cambria,40.6276,-78.7295,9;MN,Stearns,45.5618,-94.3199,y11,College of Saint Benedict;MN,Stearns,45.5618,-94.3199,y11,College of Saint Benedict;MN,Stearns,45.5618,-94.3199,y11,College of Saint Benedict;MN,Stearns,45.5618,-94.3199,y11,College of Saint Benedict
+Saint Benedict|IA,Kossuth,43.0380,-94.0644,9;KS,Nemaha,39.8872,-96.0989,10;LA,St. Tammany,30.5269,-90.1126,0;MN,Scott,44.5880,-93.6138,0;ND,Cass,46.7244,-96.8415,0;PA,Cambria,40.6276,-78.7295,9;MN,Stearns,45.5618,-94.3199,y11,College of Saint Benedict
 Saint Bernard|CA,Tehama,40.2599,-121.3719,0;LA,St. Bernard,29.8672,-89.8587,0;NE,Platte,41.7220,-97.6289,0;OH,Hamilton,39.1670,-84.4986,12
 Saint Bernard Grove|LA,St. Bernard,29.9227,-89.9123,0
 Saint Bernard Parish|LA,,29.905,-89.304,c
@@ -307,7 +307,7 @@ St. John|KS,Stafford,38.0022,-98.7601,10;MO,St. Louis,38.7148,-90.3463,13
 St. John Fisher College|NY,Monroe,43.1143,-77.5107,7
 St. John's University|MN,Stearns,45.5797,-94.3919,9
 St. Johns|AZ,Maricopa,33.3085,-112.1974,11
-St. Lucie Village|FL,St. Lucie,27.4999,-80.3418,9;FL,St. Lucie,27.4884,-80.3358,z9;FL,St. Lucie,27.4884,-80.3358,z9;FL,St. Lucie,27.4884,-80.3358,z9
+St. Lucie Village|FL,St. Lucie,27.4999,-80.3418,9;FL,St. Lucie,27.4884,-80.3358,z9
 St. Vincent College|PA,Westmoreland,40.2913,-79.4055,8
 Staadts|WI,Marathon,44.7791,-90.1201,x
 Staatsburg|NY,Dutchess,41.8498,-73.9301,10
@@ -431,7 +431,7 @@ Stamps|AR,Lafayette,33.3654,-93.4952,10;TX,Upshur,32.7576,-94.7880,0
 Stan Shuatuk|AZ,Pima,31.7990,-112.3004,0
 Stanaford|WV,Raleigh,37.8159,-81.1523,10
 Stanards Mill|VA,Spotsylvania,38.1479,-77.5155,0
-Stanardsville|VA,Greene,38.2974,-78.4400,9;VA,Greene,38.3149,-78.4381,z9;VA,Greene,38.3149,-78.4381,z9;VA,Greene,38.3149,-78.4381,z9
+Stanardsville|VA,Greene,38.2974,-78.4400,9;VA,Greene,38.3149,-78.4381,z9
 Stanberry|MO,Gentry,40.2178,-94.5383,10;WI,Washburn,46.0072,-91.6263,0
 Stanbery Park|OH,Hamilton,39.0928,-84.3936,0
 Stanbro|NY,Chenango,42.6681,-75.6932,0
@@ -530,7 +530,7 @@ Stapleton|AL,Baldwin,30.7427,-87.7933,13;CO,Montezuma,37.4989,-108.4048,0;GA,Jef
 Stapletons Crossroads|GA,Jefferson,33.1010,-82.5040,0
 Stapletown|MO,Boone,39.0098,-92.4388,x
 Stapp|KY,Casey,37.3772,-84.8693,x;OK,Le Flore,34.7551,-94.6238,0
-Star|AL,Lamar,33.6784,-88.1723,0;FL,Jackson,30.7177,-85.1366,0;ID,Ada,43.6921,-116.4935,14;LA,Assumption,30.0291,-91.0626,0;LA,Avoyelles,30.8946,-92.2035,x;LA,Plaquemines,29.7341,-90.0081,0;MI,Alger,46.3472,-86.3924,0;MO,Stoddard,36.8978,-90.2287,0;MS,Rankin,32.0940,-90.0462,0;MT,Glacier,48.5441,-113.2120,0;NC,Montgomery,35.4021,-79.7842,10;NE,Holt,42.6114,-98.3404,0;OK,Haskell,35.3112,-94.8650,0;OK,Pittsburg,34.6712,-95.5389,0;TN,Wayne,35.0956,-87.6581,x;TX,Mills,31.4685,-98.3161,0;VA,Carroll,36.8057,-80.7203,0;NC,Montgomery,35.3997,-79.7841,z9;NC,Montgomery,35.3997,-79.7841,z9;NC,Montgomery,35.3997,-79.7841,z9;NC,Montgomery,35.3997,-79.7841,z9
+Star|AL,Lamar,33.6784,-88.1723,0;FL,Jackson,30.7177,-85.1366,0;ID,Ada,43.6921,-116.4935,14;LA,Assumption,30.0291,-91.0626,0;LA,Avoyelles,30.8946,-92.2035,x;LA,Plaquemines,29.7341,-90.0081,0;MI,Alger,46.3472,-86.3924,0;MO,Stoddard,36.8978,-90.2287,0;MS,Rankin,32.0940,-90.0462,0;MT,Glacier,48.5441,-113.2120,0;NC,Montgomery,35.4021,-79.7842,10;NE,Holt,42.6114,-98.3404,0;OK,Haskell,35.3112,-94.8650,0;OK,Pittsburg,34.6712,-95.5389,0;TN,Wayne,35.0956,-87.6581,x;TX,Mills,31.4685,-98.3161,0;VA,Carroll,36.8057,-80.7203,0;NC,Montgomery,35.3997,-79.7841,z9
 Star Addition|MT,Park,45.6624,-110.5610,0
 Star Bluff Crossroads|SC,Horry,33.8563,-78.7575,0
 Star Cave|VA,Wythe,36.9154,-80.7892,0
@@ -658,11 +658,11 @@ Stately Oak|VA,Northumberland,37.9799,-76.5594,0
 Stately Oaks|IL,Will,41.6247,-88.0006,0
 Statemount|TN,Greene,36.2376,-82.7360,x
 Staten|WV,Calhoun,38.8704,-81.0490,0
-Staten Island|NY,Richmond,40.5834,-74.1496,0;NY,Richmond,40.6018,-74.1485,y14,College of Staten Island CUNY;NY,Richmond,40.6018,-74.1485,y14,College of Staten Island CUNY;NY,Richmond,40.6018,-74.1485,y14,College of Staten Island CUNY;NY,Richmond,40.6018,-74.1485,y14,College of Staten Island CUNY
+Staten Island|NY,Richmond,40.5834,-74.1496,0;NY,Richmond,40.6018,-74.1485,y14,College of Staten Island CUNY
 Staten Island Junction|NJ,Union,40.6590,-74.2871,0
 Statesboro|GA,Bulloch,32.4488,-81.7832,15
 Statesborough|GA,Bulloch,32.2177,-81.7237,0
-Statesville|AL,Autauga,32.4696,-86.8305,0;NC,Iredell,35.7826,-80.8873,15;TN,Wilson,36.0195,-86.1250,9;VA,Southampton,36.5460,-77.0716,0;NC,Iredell,35.7846,-80.8883,z9;NC,Iredell,35.7846,-80.8883,z9;NC,Iredell,35.7846,-80.8883,z9;NC,Iredell,35.7846,-80.8883,z9
+Statesville|AL,Autauga,32.4696,-86.8305,0;NC,Iredell,35.7826,-80.8873,15;TN,Wilson,36.0195,-86.1250,9;VA,Southampton,36.5460,-77.0716,0;NC,Iredell,35.7846,-80.8883,z9
 Statesville West|NC,Iredell,35.7854,-80.9309,0
 Stateway Gardens|IL,Cook,41.8298,-87.6278,x
 Statewood|NC,Mecklenburg,35.1829,-80.7495,0
@@ -864,7 +864,7 @@ Stephen Creek|TX,San Jacinto,30.6924,-95.1841,0
 Stephen Foster Highlands|FL,Hillsborough,28.0062,-82.4367,0
 Stephen Heights|PA,Lackawanna,41.3417,-75.5121,0
 Stephen Knolls|MD,Montgomery,39.0309,-77.0514,0
-Stephens|AR,Ouachita,33.4112,-93.0696,10;GA,Oglethorpe,33.7948,-83.1615,0;KY,Elliott,38.1354,-82.9588,0;LA,Natchitoches,31.7688,-93.1502,0;MO,Boone,39.0289,-92.2663,0;MO,Callaway,38.9775,-92.1310,0;MS,Pike,31.0752,-90.4737,x;OR,Douglas,43.3834,-123.3923,0;TN,Morgan,36.0601,-84.4458,0;UT,Davis,40.8949,-111.9008,0;UT,Weber,41.1924,-111.9633,0;VA,Wise,36.9920,-82.6024,0;MO,Boone,38.9520,-92.3192,y8,Stephens College;MO,Boone,38.9520,-92.3192,y8,Stephens College;MO,Boone,38.9520,-92.3192,y8,Stephens College;MO,Boone,38.9520,-92.3192,y8,Stephens College
+Stephens|AR,Ouachita,33.4112,-93.0696,10;GA,Oglethorpe,33.7948,-83.1615,0;KY,Elliott,38.1354,-82.9588,0;LA,Natchitoches,31.7688,-93.1502,0;MO,Boone,39.0289,-92.2663,0;MO,Callaway,38.9775,-92.1310,0;MS,Pike,31.0752,-90.4737,x;OR,Douglas,43.3834,-123.3923,0;TN,Morgan,36.0601,-84.4458,0;UT,Davis,40.8949,-111.9008,0;UT,Weber,41.1924,-111.9633,0;VA,Wise,36.9920,-82.6024,0;MO,Boone,38.9520,-92.3192,y8,Stephens College
 Stephens City|VA,Frederick,39.0834,-78.2181,11
 Stephens County|GA,,34.554,-83.293,c;OK,,34.486,-97.852,c;TX,,32.736,-98.836,c
 Stephens Crossing|IN,Fountain,40.1609,-87.1808,0;TX,Parker,32.6187,-97.9645,0
@@ -941,7 +941,7 @@ Steuben|IA,Davis,40.7236,-92.3885,0;ME,Washington,44.5106,-67.9653,0;MI,Schoolcr
 Steuben County|IN,,41.644,-85.001,c;NY,,42.268,-77.384,c
 Steuben Place|CA,Tehama,39.9643,-122.7447,0
 Steuben Valley|NY,Oneida,43.2937,-75.2446,0
-Steubenville|IN,Steuben,41.5323,-85.0227,0;KY,Wayne,36.8876,-84.8027,0;OH,Jefferson,40.3698,-80.6340,14;OH,Jefferson,40.3769,-80.6205,y11,Franciscan University of Steubenville;OH,Jefferson,40.3769,-80.6205,y11,Franciscan University of Steubenville;OH,Jefferson,40.3769,-80.6205,y11,Franciscan University of Steubenville;OH,Jefferson,40.3769,-80.6205,y11,Franciscan University of Steubenville
+Steubenville|IN,Steuben,41.5323,-85.0227,0;KY,Wayne,36.8876,-84.8027,0;OH,Jefferson,40.3698,-80.6340,14;OH,Jefferson,40.3769,-80.6205,y11,Franciscan University of Steubenville
 Stev Linda|UT,Salt Lake,40.6808,-111.8105,0
 Steve|AR,Yell,34.8706,-93.3221,0
 Steve Forks|MT,Garfield,47.2708,-107.3340,0
@@ -950,7 +950,7 @@ Steven Hills|GA,Gwinnett,33.9743,-84.1380,0
 Stevendale Estates|LA,East Baton Rouge,30.4716,-91.0043,0
 Stevendale Heights|LA,East Baton Rouge,30.4757,-91.0043,0
 Stevendale Park|LA,East Baton Rouge,30.4694,-91.0040,0
-Stevens|AL,Pickens,33.1279,-88.1200,0;CA,Kern,35.3141,-119.1907,0;GA,Hall,34.3415,-83.8013,0;IA,Kossuth,43.4316,-94.0041,0;ID,Adams,44.8485,-116.3787,0;MO,St. Louis,38.6584,-90.6226,0;MS,Jasper,32.0310,-89.2756,0;NJ,Burlington,40.0887,-74.8249,0;PA,Centre,40.8926,-77.8322,0;PA,Lancaster,40.2162,-76.1552,10;TX,Sherman,36.4189,-101.9252,0;UT,Weber,41.2197,-111.9447,0;VT,Essex,44.5981,-71.5606,0;WA,King,47.6297,-122.3067,0;NJ,Hudson,40.7448,-74.0253,y13,Stevens Institute of Technology;NJ,Hudson,40.7448,-74.0253,y13,Stevens Institute of Technology;NJ,Hudson,40.7448,-74.0253,y13,Stevens Institute of Technology;NJ,Hudson,40.7448,-74.0253,y13,Stevens Institute of Technology
+Stevens|AL,Pickens,33.1279,-88.1200,0;CA,Kern,35.3141,-119.1907,0;GA,Hall,34.3415,-83.8013,0;IA,Kossuth,43.4316,-94.0041,0;ID,Adams,44.8485,-116.3787,0;MO,St. Louis,38.6584,-90.6226,0;MS,Jasper,32.0310,-89.2756,0;NJ,Burlington,40.0887,-74.8249,0;PA,Centre,40.8926,-77.8322,0;PA,Lancaster,40.2162,-76.1552,10;TX,Sherman,36.4189,-101.9252,0;UT,Weber,41.2197,-111.9447,0;VT,Essex,44.5981,-71.5606,0;WA,King,47.6297,-122.3067,0;NJ,Hudson,40.7448,-74.0253,y13,Stevens Institute of Technology
 Stevens Corner|MA,Berkshire,42.3995,-73.3312,0;MD,Queen Anne's,39.1448,-75.8983,0;ME,Waldo,44.2806,-69.0456,0;ME,York,43.6573,-70.9670,0
 Stevens County|KS,,37.192,-101.312,c;MN,,45.586,-96.000,c;WA,,48.399,-117.855,c
 Stevens Creek|GA,Columbia,33.5607,-82.0565,0;VA,Grayson,36.7287,-80.9990,9
@@ -1142,7 +1142,7 @@ Stobo|PA,Beaver,40.6631,-80.2628,0
 Stock Creek|TN,Knox,35.8720,-83.8932,0
 Stock Hill|GA,Fannin,34.7076,-84.2294,0
 Stock Island|FL,Monroe,24.5671,-81.7384,9
-Stockade|FL,Duval,30.2214,-81.5054,0;NY,Schenectady,42.8187,-73.9460,z9;NY,Schenectady,42.8187,-73.9460,z9;NY,Schenectady,42.8187,-73.9460,z9
+Stockade|FL,Duval,30.2214,-81.5054,0;NY,Schenectady,42.8187,-73.9460,z9
 Stockard|TX,Henderson,32.2796,-95.9586,0
 Stockbridge|GA,Henry,33.5443,-84.2338,15;MA,Berkshire,42.2876,-73.3204,0;MI,Ingham,42.4511,-84.1805,10;MO,Buchanan,39.7514,-94.6666,x;NY,Madison,42.9912,-75.5993,0;VT,Windsor,43.7862,-72.7537,0;WI,Calumet,44.0717,-88.2990,9
 Stockbridge Corner|NH,Carroll,43.6359,-71.2028,0
@@ -1170,7 +1170,7 @@ Stockton Bend|TX,Hood,32.4792,-97.7627,9
 Stockton Estates|TN,Putnam,36.2601,-85.4653,0
 Stockton Green|MD,Harford,39.4762,-76.3616,0
 Stockton Springs|ME,Waldo,44.4895,-68.8570,0
-Stockton University|NJ,Atlantic,39.4847,-74.5490,9;NJ,Atlantic,39.4920,-74.5311,y13;NJ,Atlantic,39.4920,-74.5311,y13;NJ,Atlantic,39.4920,-74.5311,y13;NJ,Atlantic,39.4920,-74.5311,y13
+Stockton University|NJ,Atlantic,39.4847,-74.5490,9;NJ,Atlantic,39.4920,-74.5311,y13
 Stockton Woods|MD,Baltimore,39.5309,-76.6025,0
 Stockville|NE,Frontier,40.5328,-100.3835,4;NV,White Pine,38.9283,-115.1659,x;TN,Campbell,36.4287,-83.9849,x
 Stockwell|FL,Hillsborough,27.9453,-82.1075,0;IN,Tippecanoe,40.2861,-86.7708,8;NY,Oneida,42.8748,-75.3891,0
@@ -1193,7 +1193,7 @@ Stokes Ferry|NC,Davidson,35.5074,-80.1826,x
 Stokes Mill|TN,Anderson,36.1804,-83.9774,0
 Stokes Ranch|NE,Wheeler,41.9775,-98.4834,0
 Stokesburg|NC,Stokes,36.2829,-80.1417,0
-Stokesdale|NC,Guilford,36.2371,-79.9795,13;PA,Tioga,41.7776,-77.3094,0;NC,Durham,35.9795,-78.8987,z9;NC,Durham,35.9795,-78.8987,z9;NC,Durham,35.9795,-78.8987,z9;NC,Durham,35.9795,-78.8987,z9
+Stokesdale|NC,Guilford,36.2371,-79.9795,13;PA,Tioga,41.7776,-77.3094,0;NC,Durham,35.9795,-78.8987,z9
 Stokesland|VA,Danville (city),36.5496,-79.4606,0
 Stokestown|NC,Pitt,35.4304,-77.2952,0
 Stokesville|GA,Atkinson,31.3613,-82.7135,0;GA,Charlton,30.3833,-82.0682,0;VA,Augusta,38.3526,-79.1489,0
@@ -1280,7 +1280,7 @@ Stonecrest Hills|MD,Howard,39.2573,-76.8058,0
 Stonedale|PA,Allegheny,40.5492,-80.1217,0
 Stonefield|VA,Stafford,38.4358,-77.3890,0
 Stonefort|IL,Williamson,37.6142,-88.7081,8
-Stonega|IA,Hamilton,42.4766,-93.7147,0;VA,Wise,36.9532,-82.7913,9;VA,Wise,36.9531,-82.7914,z9;VA,Wise,36.9531,-82.7914,z9;VA,Wise,36.9531,-82.7914,z9
+Stonega|IA,Hamilton,42.4766,-93.7147,0;VA,Wise,36.9532,-82.7913,9;VA,Wise,36.9531,-82.7914,z9
 Stonegate|AL,Lee,32.5857,-85.5099,0;CO,Douglas,39.5308,-104.8039,10;FL,Hillsborough,28.0811,-82.5354,0;IL,Cook,42.1075,-87.8642,0;IL,Will,41.5403,-88.1325,0;IL,Will,41.7008,-88.0333,0;IN,Boone,39.9514,-86.3225,0;MS,Madison,32.4626,-90.0973,0;MS,Oktibbeha,33.4487,-88.8117,0;NY,Saratoga,43.1594,-73.6583,0;TN,Sullivan,36.5943,-82.1126,0;VA,Montgomery,37.2404,-80.4262,0;VA,Salem (city),37.3046,-80.0689,0
 Stonegate Colonia Number 1|TX,Hidalgo,26.2373,-98.2822,0
 Stonegate Colonia Number 2|TX,Hidalgo,26.2373,-98.2853,0
@@ -1389,7 +1389,7 @@ Stony Beach|MA,Plymouth,42.3070,-70.9017,0;MD,Anne Arundel,39.1729,-76.5186,0;WI
 Stony Bottom|WV,Pocahontas,38.3643,-79.9623,0
 Stony Brook|NY,Suffolk,40.9257,-73.1409,12;PA,Montgomery,40.1834,-75.1063,0
 Stony Brook North|NC,Wake,35.8140,-78.5939,0
-Stony Brook University|NY,Suffolk,40.9098,-73.1217,10;NY,Suffolk,40.9148,-73.1205,y15;NY,Suffolk,40.9148,-73.1205,y15;NY,Suffolk,40.9148,-73.1205,y15;NY,Suffolk,40.9148,-73.1205,y15
+Stony Brook University|NY,Suffolk,40.9098,-73.1217,10;NY,Suffolk,40.9148,-73.1205,y15
 Stony Chase Court|MD,Cecil,39.6487,-75.9449,0
 Stony Creek|CT,South Central Connecticut,41.2645,-72.7462,0;IN,LaGrange,41.5348,-85.6500,0;MI,Monroe,41.9642,-83.3341,0;MI,Oakland,42.6961,-83.1119,0;MI,Washtenaw,42.1559,-83.6527,0;NC,Caswell,36.2587,-79.4200,0;NY,Warren,43.4242,-73.9298,0;PA,Schuylkill,40.5815,-76.0619,0;VA,Sussex,36.9479,-77.4008,8
 Stony Creek Mills|PA,Berks,40.3456,-75.8699,9
@@ -1805,152 +1805,152 @@ Stylerite Estates|FL,Hillsborough,27.8897,-82.4953,0
 Styra|AR,Clay,36.4584,-90.3054,x
 Styx|CA,Riverside,33.8781,-114.7952,0;SC,Lexington,33.9135,-81.1234,x;TX,Kaufman,32.3632,-96.3280,0
 Styx River Estates|AL,Baldwin,30.6232,-87.5926,0
-Stillman College|AL,Tuscaloosa,33.2000,-87.5853,y8;AL,Tuscaloosa,33.2000,-87.5853,y8;AL,Tuscaloosa,33.2000,-87.5853,y8;AL,Tuscaloosa,33.2000,-87.5853,y8
-Stanislaus State|CA,Stanislaus,37.5258,-120.8525,y13,California State University Stanislaus;CA,Stanislaus,37.5258,-120.8525,y13,California State University Stanislaus;CA,Stanislaus,37.5258,-120.8525,y13,California State University Stanislaus;CA,Stanislaus,37.5258,-120.8525,y13,California State University Stanislaus
-St. Albert's College|CA,Alameda,37.8811,-122.2646,y8,Dominican School of Philosophy & Theology;CA,Alameda,37.8811,-122.2646,y8,Dominican School of Philosophy & Theology;CA,Alameda,37.8811,-122.2646,y8,Dominican School of Philosophy & Theology;CA,Alameda,37.8811,-122.2646,y8,Dominican School of Philosophy & Theology
-Saint Mary's College of California|CA,Contra Costa,37.8407,-122.1090,y11;CA,Contra Costa,37.8407,-122.1090,y11;CA,Contra Costa,37.8407,-122.1090,y11;CA,Contra Costa,37.8407,-122.1090,y11
-Starr King School for the Ministry|CA,Alameda,37.8035,-122.2707,y8;CA,Alameda,37.8035,-122.2707,y8;CA,Alameda,37.8035,-122.2707,y8;CA,Alameda,37.8035,-122.2707,y8
-Sterling Junior College|CO,Logan,40.6372,-103.1973,y11,Northeastern Junior College;CO,Logan,40.6372,-103.1973,y11,Northeastern Junior College;CO,Logan,40.6372,-103.1973,y11,Northeastern Junior College;CO,Logan,40.6372,-103.1973,y11,Northeastern Junior College
-State College of Florida-Manatee-Sarasota|FL,Manatee,27.4380,-82.5909,y13;FL,Manatee,27.4380,-82.5909,y13;FL,Manatee,27.4380,-82.5909,y13;FL,Manatee,27.4380,-82.5909,y13
-Saint Vincent de Paul Regional Seminary|FL,Palm Beach,26.5165,-80.1252,y8;FL,Palm Beach,26.5165,-80.1252,y8;FL,Palm Beach,26.5165,-80.1252,y8;FL,Palm Beach,26.5165,-80.1252,y8
-Saint Leo University|FL,Pasco,28.3368,-82.2578,y13;FL,Pasco,28.3368,-82.2578,y13;FL,Pasco,28.3368,-82.2578,y13;FL,Pasco,28.3368,-82.2578,y13
-St Petersburg College|FL,Pinellas,27.7733,-82.6366,y15;FL,Pinellas,27.7733,-82.6366,y15;FL,Pinellas,27.7733,-82.6366,y15;FL,Pinellas,27.7733,-82.6366,y15
-St. John Vianney College Seminary|FL,Miami-Dade,25.7426,-80.3374,y8;FL,Miami-Dade,25.7426,-80.3374,y8;FL,Miami-Dade,25.7426,-80.3374,y8;FL,Miami-Dade,25.7426,-80.3374,y8
-Saint Johns River State College|FL,Putnam,29.6475,-81.6814,y13;FL,Putnam,29.6475,-81.6814,y13;FL,Putnam,29.6475,-81.6814,y13;FL,Putnam,29.6475,-81.6814,y13
-St. Thomas University|FL,Miami-Dade,25.9221,-80.2533,y13;FL,Miami-Dade,25.9221,-80.2533,y13;FL,Miami-Dade,25.9221,-80.2533,y13;FL,Miami-Dade,25.9221,-80.2533,y13
-Stetson University|FL,Volusia,29.0355,-81.3007,y11;FL,Volusia,29.0355,-81.3007,y11;FL,Volusia,29.0355,-81.3007,y11;FL,Volusia,29.0355,-81.3007,y11
-Saint Francis Medical Center College of Nursing|IL,Peoria,40.7012,-89.5903,y8;IL,Peoria,40.7012,-89.5903,y8;IL,Peoria,40.7012,-89.5903,y8;IL,Peoria,40.7012,-89.5903,y8
-St. Francis Medical Center College of Nursing SFMCCoN|IL,Peoria,40.7012,-89.5903,y8,Saint Francis Medical Center College of Nursing;IL,Peoria,40.7012,-89.5903,y8,Saint Francis Medical Center College of Nursing;IL,Peoria,40.7012,-89.5903,y8,Saint Francis Medical Center College of Nursing;IL,Peoria,40.7012,-89.5903,y8,Saint Francis Medical Center College of Nursing
-St. John's College-Department of Nursing|IL,Sangamon,39.8076,-89.6453,y8;IL,Sangamon,39.8076,-89.6453,y8;IL,Sangamon,39.8076,-89.6453,y8;IL,Sangamon,39.8076,-89.6453,y8
-St Johns School of Nursing|IL,Sangamon,39.8076,-89.6453,y8,St. John's College-Department of Nursing;IL,Sangamon,39.8076,-89.6453,y8,St. John's College-Department of Nursing;IL,Sangamon,39.8076,-89.6453,y8,St. John's College-Department of Nursing;IL,Sangamon,39.8076,-89.6453,y8,St. John's College-Department of Nursing
-St John's College of Nursing|IL,Sangamon,39.8076,-89.6453,y8,St. John's College-Department of Nursing;IL,Sangamon,39.8076,-89.6453,y8,St. John's College-Department of Nursing;IL,Sangamon,39.8076,-89.6453,y8,St. John's College-Department of Nursing;IL,Sangamon,39.8076,-89.6453,y8,St. John's College-Department of Nursing
-Saint Xavier University|IL,Cook,41.7072,-87.7147,y11;IL,Cook,41.7072,-87.7147,y11;IL,Cook,41.7072,-87.7147,y11;IL,Cook,41.7072,-87.7147,y11
-St. Augustine College|IL,Cook,41.9724,-87.6628,y8;IL,Cook,41.9724,-87.6628,y8;IL,Cook,41.9724,-87.6628,y8;IL,Cook,41.9724,-87.6628,y8
-Saint Anthony College of Nursing|IL,Winnebago,42.3101,-88.9920,y8;IL,Winnebago,42.3101,-88.9920,y8;IL,Winnebago,42.3101,-88.9920,y8;IL,Winnebago,42.3101,-88.9920,y8
-Saint Francis College|IN,Allen,41.0872,-85.1772,y11,University of Saint Francis at Fort Wayne;IN,Allen,41.0872,-85.1772,y11,University of Saint Francis at Fort Wayne;IN,Allen,41.0872,-85.1772,y11,University of Saint Francis at Fort Wayne;IN,Allen,41.0872,-85.1772,y11,University of Saint Francis at Fort Wayne
-Saint Mary-of-the-Woods College|IN,Vigo,39.5085,-87.4638,y11;IN,Vigo,39.5085,-87.4638,y11;IN,Vigo,39.5085,-87.4638,y11;IN,Vigo,39.5085,-87.4638,y11
-Saint Mary's College|IN,St. Joseph,41.7073,-86.2569,y11;IN,St. Joseph,41.7073,-86.2569,y11;IN,St. Joseph,41.7073,-86.2569,y11;IN,St. Joseph,41.7073,-86.2569,y11
-Saint Meinrad School of Theology|IN,Spencer,38.1655,-86.8104,y8;IN,Spencer,38.1655,-86.8104,y8;IN,Spencer,38.1655,-86.8104,y8;IN,Spencer,38.1655,-86.8104,y8
-Saint Meinrad Seminary and School of Theology|IN,Spencer,38.1655,-86.8104,y8,Saint Meinrad School of Theology;IN,Spencer,38.1655,-86.8104,y8,Saint Meinrad School of Theology;IN,Spencer,38.1655,-86.8104,y8,Saint Meinrad School of Theology;IN,Spencer,38.1655,-86.8104,y8,Saint Meinrad School of Theology
-Saint Ambrose University|IA,Scott,41.5406,-90.5799,y11;IA,Scott,41.5406,-90.5799,y11;IA,Scott,41.5406,-90.5799,y11;IA,Scott,41.5406,-90.5799,y11
-St Luke's College|IA,Woodbury,42.5201,-96.4047,y8;IA,Woodbury,42.5201,-96.4047,y8;IA,Woodbury,42.5201,-96.4047,y8;IA,Woodbury,42.5201,-96.4047,y8
-Sterling College|KS,Rice,38.2199,-98.2086,y8;VT,Orleans,44.6523,-72.3824,y8;KS,Rice,38.2199,-98.2086,y8;VT,Orleans,44.6523,-72.3824,y8;KS,Rice,38.2199,-98.2086,y8;VT,Orleans,44.6523,-72.3824,y8;KS,Rice,38.2199,-98.2086,y8;VT,Orleans,44.6523,-72.3824,y8
-Saint Joseph Seminary College|LA,St. Tammany,30.5268,-90.1136,y8;LA,St. Tammany,30.5268,-90.1136,y8;LA,St. Tammany,30.5268,-90.1136,y8;LA,St. Tammany,30.5268,-90.1136,y8
-Saint Joseph's College of Maine|ME,Cumberland,43.8263,-70.4834,y11;ME,Cumberland,43.8263,-70.4834,y11;ME,Cumberland,43.8263,-70.4834,y11;ME,Cumberland,43.8263,-70.4834,y11
-Saint Joseph's College|ME,Cumberland,43.8263,-70.4834,y11,Saint Joseph's College of Maine;ME,Cumberland,43.8263,-70.4834,y11,Saint Joseph's College of Maine;ME,Cumberland,43.8263,-70.4834,y11,Saint Joseph's College of Maine;ME,Cumberland,43.8263,-70.4834,y11,Saint Joseph's College of Maine
-St. Mary's College of Maryland|MD,St. Mary's,38.1880,-76.4310,y11;MD,St. Mary's,38.1880,-76.4310,y11;MD,St. Mary's,38.1880,-76.4310,y11;MD,St. Mary's,38.1880,-76.4310,y11
-St. Mary's|MD,St. Mary's,38.1880,-76.4310,y11,St. Mary's College of Maryland;TX,Bexar,29.4532,-98.5628,y11,St. Mary's University;MD,St. Mary's,38.1880,-76.4310,y11,St. Mary's College of Maryland;TX,Bexar,29.4532,-98.5628,y11,St. Mary's University;MD,St. Mary's,38.1880,-76.4310,y11,St. Mary's College of Maryland;TX,Bexar,29.4532,-98.5628,y11,St. Mary's University;MD,St. Mary's,38.1880,-76.4310,y11,St. Mary's College of Maryland;TX,Bexar,29.4532,-98.5628,y11,St. Mary's University
-St. John's College|MD,Anne Arundel,38.9816,-76.4914,y8;NM,Santa Fe,35.6670,-105.9125,y8;MD,Anne Arundel,38.9816,-76.4914,y8;NM,Santa Fe,35.6670,-105.9125,y8;MD,Anne Arundel,38.9816,-76.4914,y8;NM,Santa Fe,35.6670,-105.9125,y8;MD,Anne Arundel,38.9816,-76.4914,y8;NM,Santa Fe,35.6670,-105.9125,y8
-Stevenson University|MD,Baltimore,39.4264,-76.7758,y11;MD,Baltimore,39.4264,-76.7758,y11;MD,Baltimore,39.4264,-76.7758,y11;MD,Baltimore,39.4264,-76.7758,y11
-Saint John's Seminary|MA,Suffolk,42.3441,-71.1620,y8;MA,Suffolk,42.3441,-71.1620,y8;MA,Suffolk,42.3441,-71.1620,y8;MA,Suffolk,42.3441,-71.1620,y8
-STCC|MA,Hampden,42.1088,-72.5785,y13,Springfield Technical Community College;MA,Hampden,42.1088,-72.5785,y13,Springfield Technical Community College;MA,Hampden,42.1088,-72.5785,y13,Springfield Technical Community College;MA,Hampden,42.1088,-72.5785,y13,Springfield Technical Community College
-Stonehill College|MA,Bristol,42.0590,-71.0806,y11;MA,Bristol,42.0590,-71.0806,y11;MA,Bristol,42.0590,-71.0806,y11;MA,Bristol,42.0590,-71.0806,y11
-State|MI,Ingham,42.7321,-84.4761,y15,Michigan State University;MI,Ingham,42.7321,-84.4761,y15,Michigan State University;MI,Ingham,42.7321,-84.4761,y15,Michigan State University;MI,Ingham,42.7321,-84.4761,y15,Michigan State University
-St Clair County Community College|MI,St. Clair,42.9795,-82.4287,y11;MI,St. Clair,42.9795,-82.4287,y11;MI,St. Clair,42.9795,-82.4287,y11;MI,St. Clair,42.9795,-82.4287,y11
-St Cloud Technical and Community College|MN,Benton,45.5791,-94.1758,y11;MN,Benton,45.5791,-94.1758,y11;MN,Benton,45.5791,-94.1758,y11;MN,Benton,45.5791,-94.1758,y11
-Saint Cloud State University|MN,Stearns,45.5532,-94.1527,y14;MN,Stearns,45.5532,-94.1527,y14;MN,Stearns,45.5532,-94.1527,y14;MN,Stearns,45.5532,-94.1527,y14
-St. Cloud State|MN,Stearns,45.5532,-94.1527,y14,Saint Cloud State University;MN,Stearns,45.5532,-94.1527,y14,Saint Cloud State University;MN,Stearns,45.5532,-94.1527,y14,Saint Cloud State University;MN,Stearns,45.5532,-94.1527,y14,Saint Cloud State University
-Saint Johns University|MN,Stearns,45.5801,-94.3936,y11;MN,Stearns,45.5801,-94.3936,y11;MN,Stearns,45.5801,-94.3936,y11;MN,Stearns,45.5801,-94.3936,y11
-Saint John's|MN,Stearns,45.5801,-94.3936,y11,Saint Johns University;MN,Stearns,45.5801,-94.3936,y11,Saint Johns University;MN,Stearns,45.5801,-94.3936,y11,Saint Johns University;MN,Stearns,45.5801,-94.3936,y11,Saint Johns University
-Saint Mary's University of Minnesota|MN,Winona,44.0447,-91.6954,y11;MN,Winona,44.0447,-91.6954,y11;MN,Winona,44.0447,-91.6954,y11;MN,Winona,44.0447,-91.6954,y11
-St Olaf College|MN,Rice,44.4615,-93.1820,y11;MN,Rice,44.4615,-93.1820,y11;MN,Rice,44.4615,-93.1820,y11;MN,Rice,44.4615,-93.1820,y11
-St Catherine University|MN,Dakota,44.9249,-93.1838,y11;MN,Dakota,44.9249,-93.1838,y11;MN,Dakota,44.9249,-93.1838,y11;MN,Dakota,44.9249,-93.1838,y11
-St. Kate's|MN,Dakota,44.9249,-93.1838,y11,St Catherine University;MN,Dakota,44.9249,-93.1838,y11,St Catherine University;MN,Dakota,44.9249,-93.1838,y11,St Catherine University;MN,Dakota,44.9249,-93.1838,y11,St Catherine University
-Saint Paul College|MN,Ramsey,44.9492,-93.1096,y13;MN,Ramsey,44.9492,-93.1096,y13;MN,Ramsey,44.9492,-93.1096,y13;MN,Ramsey,44.9492,-93.1096,y13
-Saint Paul College-A Community and Technical College|MN,Ramsey,44.9492,-93.1096,y13,Saint Paul College;MN,Ramsey,44.9492,-93.1096,y13,Saint Paul College;MN,Ramsey,44.9492,-93.1096,y13,Saint Paul College;MN,Ramsey,44.9492,-93.1096,y13,Saint Paul College
-State Technical College of Missouri|MO,Osage,38.4677,-91.8143,y11;MO,Osage,38.4677,-91.8143,y11;MO,Osage,38.4677,-91.8143,y11;MO,Osage,38.4677,-91.8143,y11
-State Tech|MO,Osage,38.4677,-91.8143,y11,State Technical College of Missouri;MO,Osage,38.4677,-91.8143,y11,State Technical College of Missouri;MO,Osage,38.4677,-91.8143,y11,State Technical College of Missouri;MO,Osage,38.4677,-91.8143,y11,State Technical College of Missouri
-Saint Louis University|MO,St. Louis (city),38.6368,-90.2351,y14;MO,St. Louis (city),38.6368,-90.2351,y14;MO,St. Louis (city),38.6368,-90.2351,y14;MO,St. Louis (city),38.6368,-90.2351,y14
-St. Louis College of Pharmacy|MO,St. Louis (city),38.6369,-90.2606,y8,University of Health Sciences and Pharmacy in St. Louis;MO,St. Louis (city),38.6369,-90.2606,y8,University of Health Sciences and Pharmacy in St. Louis;MO,St. Louis (city),38.6369,-90.2606,y8,University of Health Sciences and Pharmacy in St. Louis;MO,St. Louis (city),38.6369,-90.2606,y8,University of Health Sciences and Pharmacy in St. Louis
-Saint Louis Community College|MO,St. Louis,38.7457,-90.4371,y14;MO,St. Louis,38.7457,-90.4371,y14;MO,St. Louis,38.7457,-90.4371,y14;MO,St. Louis,38.7457,-90.4371,y14
-St Louis Community|MO,St. Louis,38.7457,-90.4371,y14,Saint Louis Community College;MO,St. Louis,38.7457,-90.4371,y14,Saint Louis Community College;MO,St. Louis,38.7457,-90.4371,y14,Saint Louis Community College;MO,St. Louis,38.7457,-90.4371,y14,Saint Louis Community College
-Saint Paul School of Theology|KS,Johnson,38.8805,-94.6413,y8;KS,Johnson,38.8805,-94.6413,y8;KS,Johnson,38.8805,-94.6413,y8;KS,Johnson,38.8805,-94.6413,y8
-State Fair Community College|MO,Pettis,38.6964,-93.2680,y11;MO,Pettis,38.6964,-93.2680,y11;MO,Pettis,38.6964,-93.2680,y11;MO,Pettis,38.6964,-93.2680,y11
-Stephens College|MO,Boone,38.9520,-92.3192,y8;MO,Boone,38.9520,-92.3192,y8;MO,Boone,38.9520,-92.3192,y8;MO,Boone,38.9520,-92.3192,y8
-Saint Anselm College|NH,Hillsborough,42.9869,-71.5036,y11;NH,Hillsborough,42.9869,-71.5036,y11;NH,Hillsborough,42.9869,-71.5036,y11;NH,Hillsborough,42.9869,-71.5036,y11
-St Joseph School of Nursing|NH,Hillsborough,42.7501,-71.4784,y8;NH,Hillsborough,42.7501,-71.4784,y8;NH,Hillsborough,42.7501,-71.4784,y8;NH,Hillsborough,42.7501,-71.4784,y8
-Saint Peter's University|NJ,Hudson,40.7271,-74.0715,y11;NJ,Hudson,40.7271,-74.0715,y11;NJ,Hudson,40.7271,-74.0715,y11;NJ,Hudson,40.7271,-74.0715,y11
-Saint Elizabeth University|NJ,Morris,40.7818,-74.4382,y8;NJ,Morris,40.7818,-74.4382,y8;NJ,Morris,40.7818,-74.4382,y8;NJ,Morris,40.7818,-74.4382,y8
-Stevens Institute of Technology|NJ,Hudson,40.7448,-74.0253,y13;NJ,Hudson,40.7448,-74.0253,y13;NJ,Hudson,40.7448,-74.0253,y13;NJ,Hudson,40.7448,-74.0253,y13
-St. Peter's Hospital College of Nursing|NY,Albany,42.6583,-73.8076,y8;NY,Albany,42.6583,-73.8076,y8;NY,Albany,42.6583,-73.8076,y8;NY,Albany,42.6583,-73.8076,y8
-St Bernard's School of Theology and Ministry|NY,Monroe,43.1022,-77.5263,y8;NY,Monroe,43.1022,-77.5263,y8;NY,Monroe,43.1022,-77.5263,y8;NY,Monroe,43.1022,-77.5263,y8
-St Bonaventure University|NY,Cattaraugus,42.0802,-78.4811,y11;NY,Cattaraugus,42.0802,-78.4811,y11;NY,Cattaraugus,42.0802,-78.4811,y11;NY,Cattaraugus,42.0802,-78.4811,y11
-St. Bona|NY,Cattaraugus,42.0802,-78.4811,y11,St Bonaventure University;NY,Cattaraugus,42.0802,-78.4811,y11,St Bonaventure University;NY,Cattaraugus,42.0802,-78.4811,y11,St Bonaventure University;NY,Cattaraugus,42.0802,-78.4811,y11,St Bonaventure University
-St. Francis College|NY,Kings,40.6902,-73.9866,y11;NY,Kings,40.6902,-73.9866,y11;NY,Kings,40.6902,-73.9866,y11;NY,Kings,40.6902,-73.9866,y11
-St. Joseph's College of Nursing|NY,Onondaga,43.0554,-76.1484,y8;NY,Onondaga,43.0554,-76.1484,y8;NY,Onondaga,43.0554,-76.1484,y8;NY,Onondaga,43.0554,-76.1484,y8
-St Lawrence University|NY,St. Lawrence,44.5899,-75.1613,y11;NY,St. Lawrence,44.5899,-75.1613,y11;NY,St. Lawrence,44.5899,-75.1613,y11;NY,St. Lawrence,44.5899,-75.1613,y11
-St. Thomas Aquinas College|NY,Rockland,41.0416,-73.9368,y11;NY,Rockland,41.0416,-73.9368,y11;NY,Rockland,41.0416,-73.9368,y11;NY,Rockland,41.0416,-73.9368,y11
-STAC|NY,Rockland,41.0416,-73.9368,y11,St. Thomas Aquinas College;NY,Rockland,41.0416,-73.9368,y11,St. Thomas Aquinas College;NY,Rockland,41.0416,-73.9368,y11,St. Thomas Aquinas College;NY,Rockland,41.0416,-73.9368,y11,St. Thomas Aquinas College
-St. Joseph's University-New York|NY,Kings,40.6904,-73.9677,y11;NY,Kings,40.6904,-73.9677,y11;NY,Kings,40.6904,-73.9677,y11;NY,Kings,40.6904,-73.9677,y11
-Saint Vladimirs Orthodox Theological Seminary|NY,Westchester,40.9694,-73.8244,y8;NY,Westchester,40.9694,-73.8244,y8;NY,Westchester,40.9694,-73.8244,y8;NY,Westchester,40.9694,-73.8244,y8
-Saint Elizabeth College of Nursing|NY,Oneida,43.0828,-75.2679,y8;NY,Oneida,43.0828,-75.2679,y8;NY,Oneida,43.0828,-75.2679,y8;NY,Oneida,43.0828,-75.2679,y8
-St. John Fisher University|NY,Monroe,43.1163,-77.5131,y11;NY,Monroe,43.1163,-77.5131,y11;NY,Monroe,43.1163,-77.5131,y11;NY,Monroe,43.1163,-77.5131,y11
-St. John's University-New York|NY,Queens,40.7225,-73.7961,y14;NY,Queens,40.7225,-73.7961,y14;NY,Queens,40.7225,-73.7961,y14;NY,Queens,40.7225,-73.7961,y14
-State University of New York at Buffalo|NY,Erie,43.0009,-78.7895,y15,University at Buffalo;NY,Erie,43.0009,-78.7895,y15,University at Buffalo;NY,Erie,43.0009,-78.7895,y15,University at Buffalo;NY,Erie,43.0009,-78.7895,y15,University at Buffalo
-State University of New York at Cortland|NY,Cortland,42.5980,-76.1887,y13;NY,Cortland,42.5980,-76.1887,y13;NY,Cortland,42.5980,-76.1887,y13;NY,Cortland,42.5980,-76.1887,y13
-State University of New York at New Paltz|NY,Ulster,41.7409,-74.0822,y13;NY,Ulster,41.7409,-74.0822,y13;NY,Ulster,41.7409,-74.0822,y13;NY,Ulster,41.7409,-74.0822,y13
-State University of New York at Oswego|NY,Oswego,43.4543,-76.5408,y13;NY,Oswego,43.4543,-76.5408,y13;NY,Oswego,43.4543,-76.5408,y13;NY,Oswego,43.4543,-76.5408,y13
-State College of Optometry|NY,New York,40.7545,-73.9822,y8,SUNY College of Optometry;NY,New York,40.7545,-73.9822,y8,SUNY College of Optometry;NY,New York,40.7545,-73.9822,y8,SUNY College of Optometry;NY,New York,40.7545,-73.9822,y8,SUNY College of Optometry
-State University of New York at Plattsburgh|NY,Clinton,44.6929,-73.4665,y11;NY,Clinton,44.6929,-73.4665,y11;NY,Clinton,44.6929,-73.4665,y11;NY,Clinton,44.6929,-73.4665,y11
-Saint Augustine's University|NC,Wake,35.7855,-78.6213,y8;NC,Wake,35.7855,-78.6213,y8;NC,Wake,35.7855,-78.6213,y8;NC,Wake,35.7855,-78.6213,y8
-St. Andrews University|NC,Scotland,34.7456,-79.4786,y8;NC,Scotland,34.7456,-79.4786,y8;NC,Scotland,34.7456,-79.4786,y8;NC,Scotland,34.7456,-79.4786,y8
-Stanly Community College|NC,Stanly,35.3399,-80.2363,y11;NC,Stanly,35.3399,-80.2363,y11;NC,Stanly,35.3399,-80.2363,y11;NC,Stanly,35.3399,-80.2363,y11
-Stanly Technical College|NC,Stanly,35.3399,-80.2363,y11,Stanly Community College;NC,Stanly,35.3399,-80.2363,y11,Stanly Community College;NC,Stanly,35.3399,-80.2363,y11,Stanly Community College;NC,Stanly,35.3399,-80.2363,y11,Stanly Community College
-Stanly Technical Institute|NC,Stanly,35.3399,-80.2363,y11,Stanly Community College;NC,Stanly,35.3399,-80.2363,y11,Stanly Community College;NC,Stanly,35.3399,-80.2363,y11,Stanly Community College;NC,Stanly,35.3399,-80.2363,y11,Stanly Community College
-Stanley Technical College|NC,Stanly,35.3399,-80.2363,y11,Stanly Community College;NC,Stanly,35.3399,-80.2363,y11,Stanly Community College;NC,Stanly,35.3399,-80.2363,y11,Stanly Community College;NC,Stanly,35.3399,-80.2363,y11,Stanly Community College
-Stanley Community College|NC,Stanly,35.3399,-80.2363,y11,Stanly Community College;NC,Stanly,35.3399,-80.2363,y11,Stanly Community College;NC,Stanly,35.3399,-80.2363,y11,Stanly Community College;NC,Stanly,35.3399,-80.2363,y11,Stanly Community College
-Stanley Technical Institute|NC,Stanly,35.3399,-80.2363,y11,Stanly Community College;NC,Stanly,35.3399,-80.2363,y11,Stanly Community College;NC,Stanly,35.3399,-80.2363,y11,Stanly Community College;NC,Stanly,35.3399,-80.2363,y11,Stanly Community College
-Stanly Tech|NC,Stanly,35.3399,-80.2363,y11,Stanly Community College;NC,Stanly,35.3399,-80.2363,y11,Stanly Community College;NC,Stanly,35.3399,-80.2363,y11,Stanly Community College;NC,Stanly,35.3399,-80.2363,y11,Stanly Community College
-Stanley Tech|NC,Stanly,35.3399,-80.2363,y11,Stanly Community College;NC,Stanly,35.3399,-80.2363,y11,Stanly Community College;NC,Stanly,35.3399,-80.2363,y11,Stanly Community College;NC,Stanly,35.3399,-80.2363,y11,Stanly Community College
-Stark State College|OH,Stark,40.8706,-81.4390,y14;OH,Stark,40.8706,-81.4390,y14;OH,Stark,40.8706,-81.4390,y14;OH,Stark,40.8706,-81.4390,y14
-Saint Francis University|PA,Cambria,40.5067,-78.6390,y11;PA,Cambria,40.5067,-78.6390,y11;PA,Cambria,40.5067,-78.6390,y11;PA,Cambria,40.5067,-78.6390,y11
-Saint Joseph's University - Philadelphia|PA,Philadelphia,39.9944,-75.2383,y13;PA,Philadelphia,39.9944,-75.2383,y13;PA,Philadelphia,39.9944,-75.2383,y13;PA,Philadelphia,39.9944,-75.2383,y13
-Saint Vincent College|PA,Westmoreland,40.2927,-79.4038,y11;PA,Westmoreland,40.2927,-79.4038,y11;PA,Westmoreland,40.2927,-79.4038,y11;PA,Westmoreland,40.2927,-79.4038,y11
-Saint Vincent Seminary|PA,Westmoreland,40.2927,-79.4038,y8;PA,Westmoreland,40.2927,-79.4038,y8;PA,Westmoreland,40.2927,-79.4038,y8;PA,Westmoreland,40.2927,-79.4038,y8
-Saint Charles Borromeo Seminary-Overbrook|PA,Montgomery,40.2012,-75.2317,y8;PA,Montgomery,40.2012,-75.2317,y8;PA,Montgomery,40.2012,-75.2317,y8;PA,Montgomery,40.2012,-75.2317,y8
-Saint Edward's University|TX,Travis,30.2296,-97.7550,y11;TX,Travis,30.2296,-97.7550,y11;TX,Travis,30.2296,-97.7550,y11;TX,Travis,30.2296,-97.7550,y11
-St. Edward's|TX,Travis,30.2296,-97.7550,y11,Saint Edward's University;TX,Travis,30.2296,-97.7550,y11,Saint Edward's University;TX,Travis,30.2296,-97.7550,y11,Saint Edward's University;TX,Travis,30.2296,-97.7550,y11,Saint Edward's University
-St Philip's College|TX,Bexar,29.4151,-98.4533,y14;TX,Bexar,29.4151,-98.4533,y14;TX,Bexar,29.4151,-98.4533,y14;TX,Bexar,29.4151,-98.4533,y14
-St. Mary's University|TX,Bexar,29.4532,-98.5628,y11;TX,Bexar,29.4532,-98.5628,y11;TX,Bexar,29.4532,-98.5628,y11;TX,Bexar,29.4532,-98.5628,y11
-Stephen F Austin State University|TX,Nacogdoches,31.6211,-94.6491,y14;TX,Nacogdoches,31.6211,-94.6491,y14;TX,Nacogdoches,31.6211,-94.6491,y14;TX,Nacogdoches,31.6211,-94.6491,y14
-Stephen F|TX,Nacogdoches,31.6211,-94.6491,y14,Stephen F Austin State University;TX,Nacogdoches,31.6211,-94.6491,y14,Stephen F Austin State University;TX,Nacogdoches,31.6211,-94.6491,y14,Stephen F Austin State University;TX,Nacogdoches,31.6211,-94.6491,y14,Stephen F Austin State University
-Stephen F. Austin|TX,Nacogdoches,31.6211,-94.6491,y14,Stephen F Austin State University;TX,Nacogdoches,31.6211,-94.6491,y14,Stephen F Austin State University;TX,Nacogdoches,31.6211,-94.6491,y14,Stephen F Austin State University;TX,Nacogdoches,31.6211,-94.6491,y14,Stephen F Austin State University
-Saint Michael's College|VT,Chittenden,44.4946,-73.1671,y11;VT,Chittenden,44.4946,-73.1671,y11;VT,Chittenden,44.4946,-73.1671,y11;VT,Chittenden,44.4946,-73.1671,y11
-Saint Martin's University|WA,Thurston,47.0411,-122.8164,y11;WA,Thurston,47.0411,-122.8164,y11;WA,Thurston,47.0411,-122.8164,y11;WA,Thurston,47.0411,-122.8164,y11
-STATE|WV,Kanawha,38.3805,-81.7650,y11,West Virginia State University;WV,Kanawha,38.3805,-81.7650,y11,West Virginia State University;WV,Kanawha,38.3805,-81.7650,y11,West Virginia State University;WV,Kanawha,38.3805,-81.7650,y11,West Virginia State University
-Saint Norbert College|WI,Brown,44.4448,-88.0678,y11;WI,Brown,44.4448,-88.0678,y11;WI,Brown,44.4448,-88.0678,y11;WI,Brown,44.4448,-88.0678,y11
-Stanford University|CA,Santa Clara,37.4294,-122.1674,y14;CA,Santa Clara,37.4294,-122.1674,y14;CA,Santa Clara,37.4294,-122.1674,y14;CA,Santa Clara,37.4294,-122.1674,y14
-St Charles Community College|MO,St. Charles,38.7597,-90.6411,y13;MO,St. Charles,38.7597,-90.6411,y13;MO,St. Charles,38.7597,-90.6411,y13;MO,St. Charles,38.7597,-90.6411,y13
-Stone Child College|MT,Chouteau,48.2898,-109.8702,y8;MT,Chouteau,48.2898,-109.8702,y8;MT,Chouteau,48.2898,-109.8702,y8;MT,Chouteau,48.2898,-109.8702,y8
-Saint Joseph's University - Lancaster|PA,Lancaster,40.0604,-76.2470,y11;PA,Lancaster,40.0604,-76.2470,y11;PA,Lancaster,40.0604,-76.2470,y11;PA,Lancaster,40.0604,-76.2470,y11
-Stella and Charles Guttman Community College|NY,New York,40.7528,-73.9841,y11,CUNY Stella and Charles Guttman Community College;NY,New York,40.7528,-73.9841,y11,CUNY Stella and Charles Guttman Community College;NY,New York,40.7528,-73.9841,y11,CUNY Stella and Charles Guttman Community College;NY,New York,40.7528,-73.9841,y11,CUNY Stella and Charles Guttman Community College
-Stonewall Jackson Training School|NC,Cabarrus,35.3642,-80.5980,z9;NC,Cabarrus,35.3642,-80.5980,z9;NC,Cabarrus,35.3642,-80.5980,z9;NC,Cabarrus,35.3642,-80.5980,z9
-Stuyvesant Heights|NY,Kings,40.6814,-73.9359,z9;NY,Kings,40.6812,-73.9369,z9;NY,Kings,40.6812,-73.9369,z9;NY,Kings,40.6812,-73.9369,z9
+Stillman College|AL,Tuscaloosa,33.2000,-87.5853,y8
+Stanislaus State|CA,Stanislaus,37.5258,-120.8525,y13,California State University Stanislaus
+St. Albert's College|CA,Alameda,37.8811,-122.2646,y8,Dominican School of Philosophy & Theology
+Saint Mary's College of California|CA,Contra Costa,37.8407,-122.1090,y11
+Starr King School for the Ministry|CA,Alameda,37.8035,-122.2707,y8
+Sterling Junior College|CO,Logan,40.6372,-103.1973,y11,Northeastern Junior College
+State College of Florida-Manatee-Sarasota|FL,Manatee,27.4380,-82.5909,y13
+Saint Vincent de Paul Regional Seminary|FL,Palm Beach,26.5165,-80.1252,y8
+Saint Leo University|FL,Pasco,28.3368,-82.2578,y13
+St Petersburg College|FL,Pinellas,27.7733,-82.6366,y15
+St. John Vianney College Seminary|FL,Miami-Dade,25.7426,-80.3374,y8
+Saint Johns River State College|FL,Putnam,29.6475,-81.6814,y13
+St. Thomas University|FL,Miami-Dade,25.9221,-80.2533,y13
+Stetson University|FL,Volusia,29.0355,-81.3007,y11
+Saint Francis Medical Center College of Nursing|IL,Peoria,40.7012,-89.5903,y8
+St. Francis Medical Center College of Nursing SFMCCoN|IL,Peoria,40.7012,-89.5903,y8,Saint Francis Medical Center College of Nursing
+St. John's College-Department of Nursing|IL,Sangamon,39.8076,-89.6453,y8
+St Johns School of Nursing|IL,Sangamon,39.8076,-89.6453,y8,St. John's College-Department of Nursing
+St John's College of Nursing|IL,Sangamon,39.8076,-89.6453,y8,St. John's College-Department of Nursing
+Saint Xavier University|IL,Cook,41.7072,-87.7147,y11
+St. Augustine College|IL,Cook,41.9724,-87.6628,y8
+Saint Anthony College of Nursing|IL,Winnebago,42.3101,-88.9920,y8
+Saint Francis College|IN,Allen,41.0872,-85.1772,y11,University of Saint Francis at Fort Wayne
+Saint Mary-of-the-Woods College|IN,Vigo,39.5085,-87.4638,y11
+Saint Mary's College|IN,St. Joseph,41.7073,-86.2569,y11
+Saint Meinrad School of Theology|IN,Spencer,38.1655,-86.8104,y8
+Saint Meinrad Seminary and School of Theology|IN,Spencer,38.1655,-86.8104,y8,Saint Meinrad School of Theology
+Saint Ambrose University|IA,Scott,41.5406,-90.5799,y11
+St Luke's College|IA,Woodbury,42.5201,-96.4047,y8
+Sterling College|KS,Rice,38.2199,-98.2086,y8;VT,Orleans,44.6523,-72.3824,y8
+Saint Joseph Seminary College|LA,St. Tammany,30.5268,-90.1136,y8
+Saint Joseph's College of Maine|ME,Cumberland,43.8263,-70.4834,y11
+Saint Joseph's College|ME,Cumberland,43.8263,-70.4834,y11,Saint Joseph's College of Maine
+St. Mary's College of Maryland|MD,St. Mary's,38.1880,-76.4310,y11
+St. Mary's|MD,St. Mary's,38.1880,-76.4310,y11,St. Mary's College of Maryland;TX,Bexar,29.4532,-98.5628,y11,St. Mary's University
+St. John's College|MD,Anne Arundel,38.9816,-76.4914,y8;NM,Santa Fe,35.6670,-105.9125,y8
+Stevenson University|MD,Baltimore,39.4264,-76.7758,y11
+Saint John's Seminary|MA,Suffolk,42.3441,-71.1620,y8
+STCC|MA,Hampden,42.1088,-72.5785,y13,Springfield Technical Community College
+Stonehill College|MA,Bristol,42.0590,-71.0806,y11
+State|MI,Ingham,42.7321,-84.4761,y15,Michigan State University
+St Clair County Community College|MI,St. Clair,42.9795,-82.4287,y11
+St Cloud Technical and Community College|MN,Benton,45.5791,-94.1758,y11
+Saint Cloud State University|MN,Stearns,45.5532,-94.1527,y14
+St. Cloud State|MN,Stearns,45.5532,-94.1527,y14,Saint Cloud State University
+Saint Johns University|MN,Stearns,45.5801,-94.3936,y11
+Saint John's|MN,Stearns,45.5801,-94.3936,y11,Saint Johns University
+Saint Mary's University of Minnesota|MN,Winona,44.0447,-91.6954,y11
+St Olaf College|MN,Rice,44.4615,-93.1820,y11
+St Catherine University|MN,Dakota,44.9249,-93.1838,y11
+St. Kate's|MN,Dakota,44.9249,-93.1838,y11,St Catherine University
+Saint Paul College|MN,Ramsey,44.9492,-93.1096,y13
+Saint Paul College-A Community and Technical College|MN,Ramsey,44.9492,-93.1096,y13,Saint Paul College
+State Technical College of Missouri|MO,Osage,38.4677,-91.8143,y11
+State Tech|MO,Osage,38.4677,-91.8143,y11,State Technical College of Missouri
+Saint Louis University|MO,St. Louis (city),38.6368,-90.2351,y14
+St. Louis College of Pharmacy|MO,St. Louis (city),38.6369,-90.2606,y8,University of Health Sciences and Pharmacy in St. Louis
+Saint Louis Community College|MO,St. Louis,38.7457,-90.4371,y14
+St Louis Community|MO,St. Louis,38.7457,-90.4371,y14,Saint Louis Community College
+Saint Paul School of Theology|KS,Johnson,38.8805,-94.6413,y8
+State Fair Community College|MO,Pettis,38.6964,-93.2680,y11
+Stephens College|MO,Boone,38.9520,-92.3192,y8
+Saint Anselm College|NH,Hillsborough,42.9869,-71.5036,y11
+St Joseph School of Nursing|NH,Hillsborough,42.7501,-71.4784,y8
+Saint Peter's University|NJ,Hudson,40.7271,-74.0715,y11
+Saint Elizabeth University|NJ,Morris,40.7818,-74.4382,y8
+Stevens Institute of Technology|NJ,Hudson,40.7448,-74.0253,y13
+St. Peter's Hospital College of Nursing|NY,Albany,42.6583,-73.8076,y8
+St Bernard's School of Theology and Ministry|NY,Monroe,43.1022,-77.5263,y8
+St Bonaventure University|NY,Cattaraugus,42.0802,-78.4811,y11
+St. Bona|NY,Cattaraugus,42.0802,-78.4811,y11,St Bonaventure University
+St. Francis College|NY,Kings,40.6902,-73.9866,y11
+St. Joseph's College of Nursing|NY,Onondaga,43.0554,-76.1484,y8
+St Lawrence University|NY,St. Lawrence,44.5899,-75.1613,y11
+St. Thomas Aquinas College|NY,Rockland,41.0416,-73.9368,y11
+STAC|NY,Rockland,41.0416,-73.9368,y11,St. Thomas Aquinas College
+St. Joseph's University-New York|NY,Kings,40.6904,-73.9677,y11
+Saint Vladimirs Orthodox Theological Seminary|NY,Westchester,40.9694,-73.8244,y8
+Saint Elizabeth College of Nursing|NY,Oneida,43.0828,-75.2679,y8
+St. John Fisher University|NY,Monroe,43.1163,-77.5131,y11
+St. John's University-New York|NY,Queens,40.7225,-73.7961,y14
+State University of New York at Buffalo|NY,Erie,43.0009,-78.7895,y15,University at Buffalo
+State University of New York at Cortland|NY,Cortland,42.5980,-76.1887,y13
+State University of New York at New Paltz|NY,Ulster,41.7409,-74.0822,y13
+State University of New York at Oswego|NY,Oswego,43.4543,-76.5408,y13
+State College of Optometry|NY,New York,40.7545,-73.9822,y8,SUNY College of Optometry
+State University of New York at Plattsburgh|NY,Clinton,44.6929,-73.4665,y11
+Saint Augustine's University|NC,Wake,35.7855,-78.6213,y8
+St. Andrews University|NC,Scotland,34.7456,-79.4786,y8
+Stanly Community College|NC,Stanly,35.3399,-80.2363,y11
+Stanly Technical College|NC,Stanly,35.3399,-80.2363,y11,Stanly Community College
+Stanly Technical Institute|NC,Stanly,35.3399,-80.2363,y11,Stanly Community College
+Stanley Technical College|NC,Stanly,35.3399,-80.2363,y11,Stanly Community College
+Stanley Community College|NC,Stanly,35.3399,-80.2363,y11,Stanly Community College
+Stanley Technical Institute|NC,Stanly,35.3399,-80.2363,y11,Stanly Community College
+Stanly Tech|NC,Stanly,35.3399,-80.2363,y11,Stanly Community College
+Stanley Tech|NC,Stanly,35.3399,-80.2363,y11,Stanly Community College
+Stark State College|OH,Stark,40.8706,-81.4390,y14
+Saint Francis University|PA,Cambria,40.5067,-78.6390,y11
+Saint Joseph's University - Philadelphia|PA,Philadelphia,39.9944,-75.2383,y13
+Saint Vincent College|PA,Westmoreland,40.2927,-79.4038,y11
+Saint Vincent Seminary|PA,Westmoreland,40.2927,-79.4038,y8
+Saint Charles Borromeo Seminary-Overbrook|PA,Montgomery,40.2012,-75.2317,y8
+Saint Edward's University|TX,Travis,30.2296,-97.7550,y11
+St. Edward's|TX,Travis,30.2296,-97.7550,y11,Saint Edward's University
+St Philip's College|TX,Bexar,29.4151,-98.4533,y14
+St. Mary's University|TX,Bexar,29.4532,-98.5628,y11
+Stephen F Austin State University|TX,Nacogdoches,31.6211,-94.6491,y14
+Stephen F|TX,Nacogdoches,31.6211,-94.6491,y14,Stephen F Austin State University
+Stephen F. Austin|TX,Nacogdoches,31.6211,-94.6491,y14,Stephen F Austin State University
+Saint Michael's College|VT,Chittenden,44.4946,-73.1671,y11
+Saint Martin's University|WA,Thurston,47.0411,-122.8164,y11
+STATE|WV,Kanawha,38.3805,-81.7650,y11,West Virginia State University
+Saint Norbert College|WI,Brown,44.4448,-88.0678,y11
+Stanford University|CA,Santa Clara,37.4294,-122.1674,y14
+St Charles Community College|MO,St. Charles,38.7597,-90.6411,y13
+Stone Child College|MT,Chouteau,48.2898,-109.8702,y8
+Saint Joseph's University - Lancaster|PA,Lancaster,40.0604,-76.2470,y11
+Stella and Charles Guttman Community College|NY,New York,40.7528,-73.9841,y11,CUNY Stella and Charles Guttman Community College
+Stonewall Jackson Training School|NC,Cabarrus,35.3642,-80.5980,z9
+Stuyvesant Heights|NY,Kings,40.6814,-73.9359,z9;NY,Kings,40.6812,-73.9369,z9
 St. Mark's|NY,New York,40.7303,-73.9876,z9
-St. George / New Brighton|NY,Richmond,40.6466,-74.0850,z9;NY,Richmond,40.6466,-74.0850,z9;NY,Richmond,40.6466,-74.0850,z9;NY,Richmond,40.6466,-74.0850,z9
-St. Nicholas|NY,New York,40.8182,-73.9435,z9;NY,New York,40.8183,-73.9433,z9;NY,New York,40.8183,-73.9433,z9;NY,New York,40.8183,-73.9433,z9
-St. Paul's Avenue-Stapleton Heights|NY,Richmond,40.6304,-74.0818,z9;NY,Richmond,40.6304,-74.0818,z9;NY,Richmond,40.6304,-74.0818,z9;NY,Richmond,40.6304,-74.0818,z9
-Stuyvesant Square|NY,New York,40.7341,-73.9845,z9;NY,New York,40.7340,-73.9847,z9;NY,New York,40.7340,-73.9847,z9;NY,New York,40.7340,-73.9847,z9
-Saint Vincent's Hill|CA,Solano,38.1067,-122.2599,z9;CA,Solano,38.1067,-122.2599,z9;CA,Solano,38.1067,-122.2599,z9
-St. Andrews Square|CA,Los Angeles,34.0721,-118.3123,z9;CA,Los Angeles,34.0721,-118.3123,z9;CA,Los Angeles,34.0721,-118.3123,z9
-St. Francis Wood|CA,San Francisco,37.7360,-122.4657,z9;CA,San Francisco,37.7360,-122.4657,z9;CA,San Francisco,37.7360,-122.4657,z9
-St. James Park|CA,Los Angeles,34.0333,-118.2809,z9;CA,Los Angeles,34.0333,-118.2809,z9;CA,Los Angeles,34.0333,-118.2809,z9
-St. James Square|CA,Santa Clara,37.3389,-121.8913,z9;CA,Santa Clara,37.3389,-121.8913,z9;CA,Santa Clara,37.3389,-121.8913,z9
-Strivers' Section|DC,District of Columbia,38.9167,-77.0403,z9;DC,District of Columbia,38.9167,-77.0403,z9;DC,District of Columbia,38.9167,-77.0403,z9
-St Leo Abbey|FL,Pasco,28.3376,-82.2599,z9;FL,Pasco,28.3376,-82.2599,z9;FL,Pasco,28.3376,-82.2599,z9
-St. Augustine Town Plan|FL,St. Johns,29.8928,-81.3124,z9;FL,St. Johns,29.8928,-81.3124,z9;FL,St. Johns,29.8928,-81.3124,z9
-St. Cloud Downtown|FL,Osceola,28.2479,-81.2851,z9;FL,Osceola,28.2479,-81.2851,z9;FL,Osceola,28.2479,-81.2851,z9
-Stetson University Campus|FL,Volusia,29.0354,-81.3035,z9;FL,Volusia,29.0354,-81.3035,z9;FL,Volusia,29.0354,-81.3035,z9
-Saint Mark's|NY,New York,40.7303,-73.9879,z9;NY,New York,40.7303,-73.9879,z9;NY,New York,40.7303,-73.9879,z9
-St. Johnsville|NY,Montgomery,43.0001,-74.6783,z9;NY,Montgomery,43.0001,-74.6783,z9;NY,Montgomery,43.0001,-74.6783,z9
-St. Lawrence University-Old Campus|NY,St. Lawrence,44.5912,-75.1626,z9;NY,St. Lawrence,44.5912,-75.1626,z9;NY,St. Lawrence,44.5912,-75.1626,z9
-St. Paul's Lutheran Church|NY,Schoharie,42.6628,-74.3088,z9;NY,Schoharie,42.6628,-74.3088,z9;NY,Schoharie,42.6628,-74.3088,z9
-Stafford Village Four Corners|NY,Genesee,42.9818,-78.0735,z9;NY,Genesee,42.9818,-78.0735,z9;NY,Genesee,42.9818,-78.0735,z9
-Steamboat Square|NY,Albany,42.6398,-73.7547,z9;NY,Albany,42.6398,-73.7547,z9;NY,Albany,42.6398,-73.7547,z9
-Stockholm-DeKalb-Hart|NY,Queens,40.7090,-73.9139,z9;NY,Queens,40.7090,-73.9139,z9;NY,Queens,40.7090,-73.9139,z9
-St. John's Church|VA,Richmond (city),37.5294,-77.4177,z9;VA,Richmond (city),37.5294,-77.4177,z9;VA,Richmond (city),37.5294,-77.4177,z9
-St. Paul|VA,Wise,36.9064,-82.3103,z9;VA,Wise,36.9064,-82.3103,z9;VA,Wise,36.9064,-82.3103,z9
-Staunton River State Park|VA,Halifax,36.6960,-78.6800,z9;VA,Halifax,36.6960,-78.6800,z9;VA,Halifax,36.6960,-78.6800,z9
-Stuart Addition|VA,Staunton (city),38.1544,-79.0674,z9;VA,Staunton (city),38.1544,-79.0674,z9;VA,Staunton (city),38.1544,-79.0674,z9
-Stuart Downtown|VA,Patrick,36.6370,-80.2682,z9;VA,Patrick,36.6370,-80.2682,z9;VA,Patrick,36.6370,-80.2682,z9
-Stuart Uptown|VA,Patrick,36.6416,-80.2699,z9;VA,Patrick,36.6416,-80.2699,z9;VA,Patrick,36.6416,-80.2699,z9
+St. George / New Brighton|NY,Richmond,40.6466,-74.0850,z9
+St. Nicholas|NY,New York,40.8182,-73.9435,z9;NY,New York,40.8183,-73.9433,z9
+St. Paul's Avenue-Stapleton Heights|NY,Richmond,40.6304,-74.0818,z9
+Stuyvesant Square|NY,New York,40.7341,-73.9845,z9;NY,New York,40.7340,-73.9847,z9
+Saint Vincent's Hill|CA,Solano,38.1067,-122.2599,z9
+St. Andrews Square|CA,Los Angeles,34.0721,-118.3123,z9
+St. Francis Wood|CA,San Francisco,37.7360,-122.4657,z9
+St. James Park|CA,Los Angeles,34.0333,-118.2809,z9
+St. James Square|CA,Santa Clara,37.3389,-121.8913,z9
+Strivers' Section|DC,District of Columbia,38.9167,-77.0403,z9
+St Leo Abbey|FL,Pasco,28.3376,-82.2599,z9
+St. Augustine Town Plan|FL,St. Johns,29.8928,-81.3124,z9
+St. Cloud Downtown|FL,Osceola,28.2479,-81.2851,z9
+Stetson University Campus|FL,Volusia,29.0354,-81.3035,z9
+Saint Mark's|NY,New York,40.7303,-73.9879,z9
+St. Johnsville|NY,Montgomery,43.0001,-74.6783,z9
+St. Lawrence University-Old Campus|NY,St. Lawrence,44.5912,-75.1626,z9
+St. Paul's Lutheran Church|NY,Schoharie,42.6628,-74.3088,z9
+Stafford Village Four Corners|NY,Genesee,42.9818,-78.0735,z9
+Steamboat Square|NY,Albany,42.6398,-73.7547,z9
+Stockholm-DeKalb-Hart|NY,Queens,40.7090,-73.9139,z9
+St. John's Church|VA,Richmond (city),37.5294,-77.4177,z9
+St. Paul|VA,Wise,36.9064,-82.3103,z9
+Staunton River State Park|VA,Halifax,36.6960,-78.6800,z9
+Stuart Addition|VA,Staunton (city),38.1544,-79.0674,z9
+Stuart Downtown|VA,Patrick,36.6370,-80.2682,z9
+Stuart Uptown|VA,Patrick,36.6416,-80.2699,z9
