@@ -42,7 +42,7 @@
   const meets = (it, b) => it.v && it.v[0] < b.getEast() && it.v[2] > b.getWest() && it.v[1] < b.getNorth() && it.v[3] > b.getSouth();
   const clear = () => { marks.forEach(m => m.remove()); marks.clear(); drawn.forEach(g => g.remove()); drawn.clear(); here = []; };
   const draw = async say => {
-    const my = ++job; if (!on) { clear(); return; }
+    const my = ++job; if (!on) { clear(); return; } if (!map._loaded) return; // remembered as on: the first move of the map draws it
     const b = map.getBounds().pad(.12); let r; clearTimeout(late); if (!marks.size) late = setTimeout(() => { more.textContent = 'Loading…'; more.hidden = false; }, 500);
     try { r = await load(b); } catch { r = { all: [], bad: 1 }; } clearTimeout(late); if (my !== job) return;
     const pick = GROUPS.find(g => g[0] === group)[2], z = map.getZoom(), view = map.getBounds(), all = r.all.filter(pick), dots = all.filter(it => it.a), spots = new Map(), put = new Set();
