@@ -230,7 +230,7 @@
   const retry = () => { const l = live.get(cur()?.key); clearTimeout(healT); healT = heals = 0; OldMaps.nudge(true); if (l) { l.heard = performance.now(); parts(l).flatMap(squares).forEach(({ t }) => t.bad ? t.again(true) : t.nudge(true)); } if (noList) { noList = false; retune(); } if (noNames) { noNames = false; CUT ? names?.again(true) : street(); } };
   // the signal is back, or the page is looked at again
   let away = 0; const wake = () => { if (document.visibilityState === 'hidden') { away ||= Date.now(); return; } const long = !away || Date.now() - away > 5000; away = 0; clearTimeout(healT); healT = heals = 0; if (long) { OldMaps.nudge(); files.forEach(j => { if (Date.now() - j.at > 4000) { j.again = true; j.stop(); } }); live.forEach(l => parts(l).flatMap(squares).forEach(({ t }) => t.nudge())); } heal(); state(); };
-  const card = (h, p, intro) => { const c = $('#card'); c.querySelector('h2').textContent = h; c.querySelector('h2').hidden = !h; c.querySelector('p').textContent = p; c.querySelector('.row').hidden = !intro; c.hidden = false; hear([h, p].filter(Boolean).join('. ')); c.querySelector('.text').scrollTop = 0; fit(); }, shut = () => { $('#card').hidden = true; fit(); };
+  let ended = null; const card = (h, p, intro, extra = [], end = null) => { const c = $('#card'), was = ended; ended = null; was?.(); ended = end; c.querySelector('.more').replaceChildren(...extra); c.querySelector('.text > p').hidden = !p; c.querySelector('h2').textContent = h; c.querySelector('h2').hidden = !h; c.querySelector('p').textContent = p; c.querySelector('.text > .row').hidden = !intro; c.hidden = false; hear([h, p, ...extra.filter(e => e.tagName === 'P' && e.className !== 'fine').map(e => e.textContent)].filter(Boolean).map(t => t.replace(/\.$/, '')).join('. ') + '.'); c.querySelector('.text').scrollTop = 0; fit(); }, shut = () => { $('#card').hidden = true; const was = ended; ended = null; was?.(); fit(); };
   $('#card .x').onclick = () => shut();
   // short window or very large text: the map buttons make way for the card
   const fit = () => { const l = $('.low'), c = $('#card'); l.classList.remove('tight', 'snug'); const over = () => $('.tools').offsetHeight + 20 + (c.hidden ? 0 : c.querySelector('.text').scrollHeight) > l.clientHeight; if (over()) l.classList.add('snug'); if (!c.hidden && over()) l.classList.add('tight'); }; new ResizeObserver(fit).observe($('.stage')); new ResizeObserver(() => thin(Math.round(pos))).observe($('#ticks')); document.fonts?.ready.then(() => thin(Math.round(pos)));
@@ -309,6 +309,9 @@
     put(maps, !list ? 'The list of old maps didn’t load. Check your signal.' : maps.length ? '' : 'No old maps here. They cover the lower 48 states.');
   };
   const pickYear = s => { const i = stops.findIndex(q => s.kind === 'map' ? q.id === s.id && q.year === s.year : q.key === s.key); hear(speak(s)); if (i >= 0) { glide(i); return; } if (s.kind === 'map') { wantId = s.id; wantKey = null; } else wantKey = s.kind === 'today' ? null : stay = s.key; wantKind = s.kind; wantYear = s.kind === 'today' ? 9999 : s.year; if (tiny(s) || far(s)) map.setZoom(tiny(s) ? s.small : suits(s), { animate: !CALM }); else retune(); };
+  // every map and photo there is of one spot, on the bar or not
+  const every = async (la, lo) => { const [a, o] = OldMaps.toOld(la, lo), by = new Map(); (await sheets([a + 1e-6, a - 1e-6, o - 1e-6, o + 1e-6])).filter(s => Pick.over(s, a, o)).forEach(s => { const k = s.year + '-' + s.cls, q = by.get(k); if (!q || s.scale < q.scale) by.set(k, s); }); return [...[...by.values()].map(s => ({ kind: 'map', year: s.year, id: s.id, cls: s.cls, sheet: s })), ...[...photos(la, lo), ...others(la, lo)].filter(s => !s.check || s.check(true) !== false)]; };
+  const go = (s, place) => { place(); pickYear(s); };
   $('#now').onclick = years;
 
   // --- about this map -----------------------------------------------------------------------------------------------------------
@@ -367,6 +370,7 @@
   $('#about').onclick = about; $$('dialog').forEach(d => { d.querySelector('.x').onclick = () => d.close(); d.addEventListener('click', e => { if (e.target === d) d.close(); }); });
 
   try { const b = localStorage.getItem('bold'); document.body.classList.toggle('bold', b ? b === '1' : matchMedia('(prefers-contrast: more)').matches); } catch {}
+  const PLUG = CUT ? [] : (window.EXTRAS || []).map(f => f({ ...kit, $, $$, hear, tell, hush, card, shut, fit, every, go, CALM }));
   // --- start ---------------------------------------------------------------------------------------------------------------------
   map.on('moveend', () => { retune(); news(); clearTimeout(nameT); if (!CUT) nameT = setTimeout(street, 200); });
   addEventListener('online', wake); document.addEventListener('visibilitychange', wake);
@@ -376,5 +380,5 @@
   if (!CUT) addEventListener('hashchange', sent); else { document.body.classList.add('cut'); $('#here').remove(); }
   if (CUT || !sent() && !open(kept)) { const p = PLACES.find(p => p.open) || PLACES[0]; if (p) { wantYear = p.y; wantId = p.id; if (CUT) frame(p); jump(p.la, p.lo, zoomFor(p.w, p.la)); } else jump(35.4366, -83.5873, 15); card('', `Old government maps${CUT ? '' : ' of any spot in the lower 48'}, lined up with today. This is Bushnell, North Carolina, in 1936. Drag the bar or tap the arrows to see what’s there now.`, true); }
   if (window.early && !CUT && $('#q').value.trim()) $('#find').onsubmit({ preventDefault() {} }); // someone typed a search before the page was ready
-  window.dbg = { map, sheets, photos, viewBox, get stops() { return stops; }, get pos() { return pos; }, health: () => { const l = live.get(cur()?.key); return l ? health(l) : null; }, live: () => [...live.keys()], glide, stats: OldMaps.stats };
+  window.dbg = { map, PLUG, sheets, photos, viewBox, get stops() { return stops; }, get pos() { return pos; }, health: () => { const l = live.get(cur()?.key); return l ? health(l) : null; }, live: () => [...live.keys()], glide, stats: OldMaps.stats };
 })();
