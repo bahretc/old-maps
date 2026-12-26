@@ -17,22 +17,26 @@
   const merc = (lat, lon) => [lon / 180 * M, Math.asinh(Math.tan(lat * Math.PI / 180)) / Math.PI * M], grids = new Map(), N = 64, CELL = 2000;
   const look = (e, lat, lon) => {
     const [x, y] = merc(lat, lon); let k, u, fx, fy;
-    if (e.a === 't') { const z = Math.min(15, e.x || 15), n = 2 ** z, tx = (x + M) / (2 * M) * n, ty = (M - y) / (2 * M) * n, X = Math.floor(tx), Y = Math.floor(ty); k = `${e.i} ${z}/${X}/${Y}`; fx = tx - X; fy = ty - Y; u = () => address(e).replace('{z}', z).replace('{x}', X).replace('{y}', Y); }
-    else { const X = Math.floor(x / CELL), Y = Math.floor(y / CELL); k = `${e.i} ${X}/${Y}`; fx = x / CELL - X; fy = 1 - (y / CELL - Y); u = () => cutUrl(e.u, { rule: e.r, layers: e.m, map: e.a === 'm', clear: true }, [X * CELL, Y * CELL, (X + 1) * CELL, (Y + 1) * CELL].join(), N, N); }
+    if (e.a === 't') { const z = Math.min(Math.max(15, e.mz || 0, e.k === 'p' && e.sm ? Math.floor(e.sm) : 0), e.x || 15), n = 2 ** z, tx = (x + M) / (2 * M) * n, ty = (M - y) / (2 * M) * n, X = Math.floor(tx), Y = Math.floor(ty); k = `${e.i} ${z}/${X}/${Y}`; fx = tx - X; fy = ty - Y; u = () => address(e).replace('{z}', z).replace('{x}', X).replace('{y}', Y); }
+    else { const X = Math.floor(x / CELL), Y = Math.floor(y / CELL); k = `${e.i} ${X}/${Y}`; fx = x / CELL - X; fy = 1 - (y / CELL - Y); u = () => cutUrl(e.u, { rule: e.r, layers: e.m, map: e.a === 'm', grid: e.G, bands: e.B, paint: e.R, clear: true }, [X * CELL, Y * CELL, (X + 1) * CELL, (Y + 1) * CELL].join(), 2 * N, 2 * N); }
     if (!grids.has(k)) {
       grids.set(k, null); for (const o of grids.keys()) { if (grids.size <= 400) break; if (grids.get(o) !== null) grids.delete(o); }
       (async () => {
         for (let i = 0; i < 2; i++) try {
-          const b = await within(15000, signal => fetch(u(), { signal }).then(a => a.status === 404 || a.status === 204 ? null : a.ok ? a.blob() : Promise.reject(Error(a.status)))); if (!b) { grids.set(k, false); changed(); return; }
+          const b = await within(15000, signal => fetch(u(), { signal }).then(a => Send.gone(a) ? null : a.ok ? a.blob() : Promise.reject(Error(a.status)))); if (!b) { grids.set(k, false); changed(); return; }
           const c = document.createElement('canvas'); c.width = c.height = N; const g = c.getContext('2d', { willReadFrequently: true }); g.drawImage(await createImageBitmap(b), 0, 0, N, N); const d = g.getImageData(0, 0, N, N).data, f = new Uint8Array(N * N);
-          for (let j = 0; j < f.length; j++) { const v = d[4 * j] + d[4 * j + 1] + d[4 * j + 2]; f[j] = d[4 * j + 3] > 0 && v > 12 && v < 753 ? 1 : 0; } grids.set(k, f); changed(); return;
+          let clear = 0; for (let j = 0; j < f.length; j++) if (!d[4 * j + 3]) clear++; const paper = e.k === 'p' && clear > 0; /* see-through where there is nothing: then white is the map's own paper */
+          const as = new Map(), hue = j => d[4 * j] << 16 | d[4 * j + 1] << 8 | d[4 * j + 2]; for (let j = 0; j < f.length; j++) if (d[4 * j + 3] > 0) as.set(hue(j), (as.get(hue(j)) || 0) + 1);
+          /* one exact color over a fifth of the picture is no ground and no paper: it is what the server paints where it has nothing */
+          for (let j = 0; j < f.length; j++) { const v = d[4 * j] + d[4 * j + 1] + d[4 * j + 2]; f[j] = d[4 * j + 3] > 0 && (paper || (v > 12 && v < 753 && (e.k === 'p' || as.get(hue(j)) * 5 < f.length))) ? 1 : 0; } grids.set(k, f); changed(); return;
         } catch {} setTimeout(() => { grids.delete(k); changed(); }, 30000);
       })();
     }
     const f = grids.get(k); if (!f) return f === false ? false : null;
-    const px = Math.min(N - 1, Math.floor(fx * N)), py = Math.min(N - 1, Math.floor(fy * N)); let n = 0, t = 0; // filled within about 200 feet of the spot?
-    for (let j = Math.max(0, py - 3); j <= Math.min(N - 1, py + 3); j++) for (let i = Math.max(0, px - 3); i <= Math.min(N - 1, px + 3); i++) { t++; n += f[j * N + i]; }
-    return n * 2 >= t;
+    // filled within about 200 feet of the spot? A map is mostly white paper: there, some ink within about 600 feet is enough
+    const px = Math.min(N - 1, Math.floor(fx * N)), py = Math.min(N - 1, Math.floor(fy * N)), R = e.k === 'p' ? 9 : 3; let n = 0, t = 0;
+    for (let j = Math.max(0, py - R); j <= Math.min(N - 1, py + R); j++) for (let i = Math.max(0, px - R); i <= Math.min(N - 1, px + R); i++) { t++; n += f[j * N + i]; }
+    return n * (e.k === 'p' ? 20 : 2) >= t;
   };
 
   // --- town maps that are still in separate sheets: every sheet is cut to its own outline, or its margins would cover the next one ----
@@ -46,7 +50,7 @@
   const pics = new Map(); let held = 0;
   const pic = u => {
     let o = pics.get(u); if (o) { pics.delete(u); pics.set(u, o); return o.p; } o = { n: 0 };
-    o.p = (async () => { for (let i = 1; ; i++) try { const b = await within(20000 * i, signal => fetch(i > 1 ? `${u}&try=${i}` : u, { signal }).then(r => r.status === 404 ? null : r.ok ? r.blob() : Promise.reject(Error('HTTP ' + r.status)))), im = b && await createImageBitmap(b); if (im && pics.get(u) === o) { held += o.n = im.width * im.height; for (const [k, q] of pics) { if (held <= 24e6 || q === o) break; if (!q.n) continue; held -= q.n; pics.delete(k); } } return im; } catch (x) { if (i > 2) throw x; await new Promise(k => setTimeout(k, 500 * i)); } })();
+    o.p = (async () => { for (let i = 1; ; i++) try { const b = await within(20000 * i, signal => fetch(i > 1 ? `${u}&try=${i}` : u, { signal }).then(r => Send.gone(r) ? null : r.ok ? r.blob() : Promise.reject(Error('HTTP ' + r.status)))), im = b && await createImageBitmap(b); if (im && pics.get(u) === o) { held += o.n = im.width * im.height; for (const [k, q] of pics) { if (held <= 24e6 || q === o) break; if (!q.n) continue; held -= q.n; pics.delete(k); } } return im; } catch (x) { if (i > 2) throw x; await new Promise(k => setTimeout(k, 500 * i)); } })();
     pics.set(u, o); o.p.catch(() => { if (pics.get(u) === o) pics.delete(u); }); return o.p;
   };
   const lonX = x => x / M * 180, latY = y => Math.atan(Math.sinh(y / M * Math.PI)) * 180 / Math.PI;
@@ -59,7 +63,7 @@
   const now = new Map(), address = e => oim(now.get(e.j) || e.u); // a joined town map gets a new address whenever the volunteers improve it. Theirs tells which one is the newest
   const newest = e => { if (!e.j || now.has(e.j)) return Promise.resolve(); return within(8000, signal => fetch(`https://oldinsurancemaps.net/map/${e.j}/main-content/tilejson`, { signal }).then(r => r.json())).then(d => { if (/^https:\/\/tiles\.oldinsurancemaps\.net\//.test(d.tiles?.[0])) now.set(e.j, d.tiles[0]); }).catch(() => {}); };
   const make = e => { // edge: nothing is asked for outside the map's own box
-    let l; if (e.q) l = new Sheets(e.s_, { minZoom: Math.max(11, e.z - 1) }); else if (e.a === 't') { const big = /tilesize=512/.test(e.u); const edge = e.v && { bounds: L.latLngBounds([e.v[1], e.v[0]], [e.v[3], e.v[2]]) }; l = new Tiles(address(e), big ? { tileSize: 256, minZoom: 11, maxZoom: 19, maxNativeZoom: Math.min(18, e.x), keepBuffer: 1, crossOrigin: true, ...edge } : { ...fine, maxNativeZoom: e.x - fine.zoomOffset, ...edge }); if (e.j && !now.has(e.j)) newest(e).then(() => { if (address(e) !== l._url) l.setUrl(address(e)); }); } else l = new Cut(e.u, { rule: e.r, layers: e.m, map: e.a === 'm', gaps: e.b0 });
+    let l; if (e.q) l = new Sheets(e.s_, { minZoom: Math.max(11, e.z - 1) }); else if (e.a === 't') { const big = /tilesize=512/.test(e.u); const edge = e.v && { bounds: L.latLngBounds([e.v[1], e.v[0]], [e.v[3], e.v[2]]) }; l = new Tiles(address(e), big ? { tileSize: 256, minZoom: 11, maxZoom: 19, maxNativeZoom: Math.min(18, e.x), keepBuffer: 1, crossOrigin: true, ...edge } : { ...fine, maxNativeZoom: e.x - fine.zoomOffset, ...edge }); if (e.j && !now.has(e.j)) newest(e).then(() => { if (address(e) !== l._url) l.setUrl(address(e)); }); } else l = new Cut(e.u, { rule: e.r, layers: e.m, map: e.a === 'm', grid: e.G, bands: e.B, paint: e.R, gaps: e.b0 });
     if (e.l) l.on('add', () => { l.getContainer().style.filter = e.l; }); return l;
   };
   const flown = e => async c => { // the day a government photo was taken, from the list of its server
@@ -67,9 +71,9 @@
     const t = (d.features || []).map(f => Object.entries(f.attributes).find(([k, v]) => /date/i.test(k) && v)).filter(Boolean).map(q => q[1])[0]; if (!t) return ''; const m = String(t).match(/^(\d{4})-?(\d\d)-?(\d\d)/), D = m ? new Date(Date.UTC(m[1], m[2] - 1, m[3])) : new Date(+t); return D.getUTCFullYear() > 1970 && D.getUTCFullYear() < 1995 ? `The photo in the middle of the screen was taken on ${D.toLocaleDateString('en-US', { timeZone: 'UTC', year: 'numeric', month: 'long', day: 'numeric' })}.` : '';
   };
   const stop = e => e.s_ ||= {
-    key: 'x-' + e.i, it: e, kind: e.k ? 'plan' : 'photo', year: e.y, name: e.n, say: e.s, from: e.w, credit: e.c, more: e.o, link: e.h, fire: !!e.b, less: e.d, near: e.q ? e.z : 0, small: e.sm || 0, wide: (w => w < 99 ? w : 0)(Math.min(e.a === 't' && !e.q && e.x <= 13 ? e.x : 99, e.wz ? e.wz - 1.3 : 99)), // wide: a map of a whole region, either coarse or far off, that is not worth a place on the bar when we are close
+    key: 'x-' + e.i, it: e, kind: e.k ? 'plan' : 'photo', year: e.y, name: e.n, say: e.s, from: e.w, credit: e.c, more: e.o, link: e.h, fire: !!e.b, less: e.d, near: e.q ? e.z : e.mz ? e.mz - fine.zoomOffset : 0, /* mz: its server has nothing for farther out */ small: e.sm || 0, wide: (w => w < 99 ? w : 0)(Math.min(e.a === 't' && !e.q && e.x <= 13 ? e.x : 99, e.wz ? e.wz - 1.3 : 99)), // wide: a map of a whole region, either coarse or far off, that is not worth a place on the bar when we are close
     look: e.l, flown: e.fly && flown(e),
-    cut: e.a !== 't' && e.u, map: e.a === 'm', rule: e.r, layers: e.m, get tiles() { return e.a === 't' ? address(e) : null; }, max: e.x, make: () => make(e),
+    cut: e.a !== 't' && e.u, map: e.a === 'm', grid: e.G, bands: e.B, paint: e.R, rule: e.r, layers: e.m, get tiles() { return e.a === 't' ? address(e) : null; }, max: e.x, make: () => make(e),
     ...(e.q && { draw: async (b, W, H, { grab }) => { const c = document.createElement('canvas'), g = c.getContext('2d'), px = W / (b[2] - b[0]), z = Math.max(14, Math.min(18, Math.round(Math.log2(2 * M * px / 512) + .3))); c.width = W; c.height = H; const q = parts(await set(e), b, px, z), im = await Promise.all(q.map(c => grab(c.u))); q.forEach((c, i) => lay(g, c, im[i], b, px)); return c; } }),
   };
   return { at(lat, lon) { const out = []; for (const k in BOX) { const b = BOX[k]; if (lon < b[0] || lat < b[1] || lon > b[2] || lat > b[3]) continue; for (const e of list(k)) if (over(e, lon, lat)) { const s = stop(e); if (e.p) s.check = () => look(e, lat, lon); out.push(s); } }

@@ -14,7 +14,7 @@
     photo: '<path d="M4 9h5l2-3h6l2 3h5v13H4z"/><circle cx="14" cy="15" r="4"/>', trail: '<path d="M7 24c0-6 14-4 14-10S7 11 7 4" stroke-dasharray="4 3.500"/>',
   };
   const art = it => `<svg viewBox="0 0 28 28" aria-hidden="true" class="sym${it.G ? ' gone' : ''}"><rect x="1" y="1" width="26" height="26" rx="3" class="plate"/>${ART[it.k] || ART.old}${it.G ? '<path d="M3 25L25 3" class="cut"/>' : ''}</svg>`;
-  const GROUPS = [['all', 'Everything', () => true], ['sign', 'Signs', it => it.k === 'sign'], ['gone', 'Gone', it => !!it.G || !!it.M], ['war', 'War', it => it.k === 'war'], ['old', 'Old buildings', it => !it.G && !it.M && /old|church|school|work|town|grave/.test(it.k)], ['way', 'Trails, rails, water', it => /trail|rail|road|water/.test(it.k)]];
+  const GROUPS = [['all', 'Everything', () => true], ['sign', 'Signs', it => it.k === 'sign'], ['gone', 'Gone', it => !!it.G || !!it.M], ['war', 'War', it => it.k === 'war'], ['photo', 'Old photos', it => it.k === 'photo'], ['old', 'Old buildings', it => !it.G && !it.M && /old|church|school|work|town|grave/.test(it.k)], ['way', 'Trails, rails, water', it => /trail|rail|road|water/.test(it.k)]];
 
   // --- the lists ----------------------------------------------------------------------------------------------------------------
   let on = false, group = 'all', job = 0, src = [], late = 0, here = [], sel = null, count = 0;
@@ -22,11 +22,20 @@
   const ring = a => { const out = []; let x = 0, y = 0; for (let i = 0; i < a.length; i += 2) out.push([(y += a[i + 1]) / 5e4, (x += a[i]) / 5e4]); return out; };
   const squares = (b, n) => { const out = []; for (let i = Math.floor(b.getSouth() * n); i <= Math.floor(b.getNorth() * n); i++) for (let j = Math.floor(b.getWest() * n); j <= Math.floor(b.getEast() * n); j++) out.push(`${i}_${j}`); return out; };
   const STATE = { nc: [-84.4, 33.7, -75.3, 36.7], va: [-83.8, 36.4, -75.1, 39.6], dc: [-77.2, 38.75, -76.85, 39.05], ca: [-124.6, 32.4, -114, 42.1], fl: [-87.8, 24.3, -79.8, 31.1] };
+  // signs the page reads from the office's own map, a square of one degree at a time, because their words may not be copied. What we worked out ourselves (where the real place is) comes from our own file
+  const ask = async u => { const c = new AbortController(), t = setTimeout(() => c.abort(), 20000); try { const r = await fetch(u, { signal: c.signal }), d = r.ok ? await r.json() : null; if (!d || d.error) throw Error('no answer'); return d; } finally { clearTimeout(t); } };
+  const live = (st, q, k) => {
+    const key = `live ${st} ${k}`; if (got.has(key)) return got.get(key); const [i, j] = k.split('_').map(Number), [id, name, no, words] = q.f;
+    const p = Promise.all([get(st), ask(`${q.u}/query?where=1%3D1&geometry=${j},${i},${j + 1},${i + 1}&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outSR=4326&outFields=${id},${name},${no}&geometryPrecision=5&f=json`)]).then(([own, d]) => d.features.filter(f => f.geometry && Math.floor(f.geometry.y) === i && Math.floor(f.geometry.x) === j && own[f.attributes[id]]?.x !== 0)
+      .map(f => ({ ...own[f.attributes[id]], i: `${st}:${f.attributes[id]}`, k: 'sign', t: String(f.attributes[name] || 'State roadside sign').trim(), n: `${q.n} ${f.attributes[no] || ''}`.trim(), a: [f.geometry.y, f.geometry.x], s: q.s, o1: 1, far: `${q.u}/query?where=${id}%3D${f.attributes[id]}&outFields=${words}&returnGeometry=false&f=json`, word: words })));
+    got.set(key, p); p.catch(() => got.delete(key)); return p;
+  };
   const load = async b => {
     const [c, s] = await Promise.all([get('cells'), get('src')]); src = s; if (!c.has) c.has = { m: new Set(c.m), r: new Set(c.r) };
-    const want = squares(b, 1).filter(k => c.has.m.has(k)).map(k => 'm/' + k); if (map.getZoom() >= 12.5) want.push(...squares(b, 8).filter(k => c.has.r.has(k)).map(k => 'r/' + k));
+    const want = squares(b, 1).filter(k => c.has.m.has(k)).map(k => 'm/' + k); if (map.getZoom() >= 12.5) { const near = squares(b, 8); want.push(...near.filter(k => c.has.r.has(k)).map(k => 'r/' + k)); if (c.q && near.some(k => c.q[k])) squares(b, 32).forEach(k => { const [i, j] = k.split('_').map(Number), a = Math.floor(i / 4), o = Math.floor(j / 4), big = `${a}_${o}`, q = `${i - a * 4}${j - o * 4}`; if (c.q[big]?.includes(q)) want.push(`r/${big}_${q}`); }); }
     const lines = c.l.filter(k => { const q = STATE[k]; return q && b.getWest() < q[2] && b.getEast() > q[0] && b.getSouth() < q[3] && b.getNorth() > q[1]; }).map(k => 'l/' + k);
-    let bad = 0; const all = (await Promise.all([...want, ...lines].map(k => get(k).catch(() => { bad++; return []; })))).flat(); return { all, bad };
+    const asked = Object.entries(c.live || {}).filter(([k]) => { const q = STATE[k]; return b.getWest() < q[2] && b.getEast() > q[0] && b.getSouth() < q[3] && b.getNorth() > q[1]; }).flatMap(([k, q]) => squares(b, 1).filter(s => { const [i, j] = s.split('_').map(Number), t = STATE[k]; return j < t[2] && j + 1 > t[0] && i < t[3] && i + 1 > t[1]; }).map(s => live(k, q, s)));
+    let bad = 0; const all = (await Promise.all([...[...want, ...lines].map(get), ...asked].map(p => p.catch(() => { bad++; return []; })))).flat(); return { all, bad };
   };
 
   // --- on the map ---------------------------------------------------------------------------------------------------------------
@@ -49,7 +58,7 @@
     dots.sort((p, q) => (q === sel) - (p === sel) || (p.o1 || 2) - (q.o1 || 2)); // the one picked always has a place, then signs, then the rest
     for (const it of dots) { const p = map.project(it.a, z), i = Math.floor(p.x / GAP), j = Math.floor(p.y / GAP); let free = true; for (let a = -1; a < 2 && free; a++) for (let c = -1; c < 2 && free; c++) for (const q of spots.get(`${i + a}_${j + c}`) || []) if (Math.abs(q.x - p.x) < GAP && Math.abs(q.y - p.y) < GAP) { free = false; break; } if (!free) continue; const k = `${i}_${j}`; spots.has(k) ? spots.get(k).push(p) : spots.set(k, [p]); if (b.contains(it.a)) put.add(it); }
     marks.forEach((m, it) => { if (!put.has(it)) { m.remove(); marks.delete(it); } }); put.forEach(it => { if (!marks.has(it)) { const m = L.marker(it.a, { icon: icon(it), pane: 'facts', keyboard: false, riseOnHover: true }).addTo(map); m.on('click', () => open(it)); marks.set(it, m); } });
-    const ways = all.filter(it => it.l && meets(it, b)); drawn.forEach((g, it) => { if (!ways.includes(it) || it.f && z > it.f) { g.remove(); drawn.delete(it); } }); ways.forEach(it => { if (!drawn.has(it) && !(it.f && z > it.f)) drawn.set(it, line(it).addTo(map)); });
+    const wide = 256 * 2 ** z / 360, ways = all.filter(it => it.l && !it.e && meets(it, b) && !(it.h && z < it.h) && Math.max(it.v[2] - it.v[0], it.v[3] - it.v[1]) * wide > 14); /* e: an outline that shows only when its place is opened. A line smaller than a symbol says nothing */ drawn.forEach((g, it) => { if (!ways.includes(it) || it.f && z > it.f) { g.remove(); drawn.delete(it); } }); ways.forEach(it => { if (!drawn.has(it) && !(it.f && z > it.f)) drawn.set(it, line(it).addTo(map)); });
     const lines = new Map(); ways.filter(it => !it.a || !view.contains(it.a)).filter(it => !(it.f && z > it.f)).forEach(it => { const k = it.s + it.t; if (!lines.has(k)) lines.set(k, it); }); here = [...dots.filter(it => view.contains(it.a)), ...lines.values()]; count = here.length; more.hidden = false; more.textContent = count ? `List (${count})` : 'List';
     if (r.bad) tell('Part of the history places didn’t load.', 'Try again', () => draw(true), 0); if (say) hear(count ? `${count} history ${count === 1 ? 'place' : 'places'} on this map. The list button goes through them.` : 'No history places in view. Zoom out or move the map.'); if (D.open) rows();
   };
@@ -86,17 +95,20 @@
     both(it.a, R.exact ? R.at : off(R.at, R.r * 3.2808, it.at.d)); back.focus({ preventScroll: true });
   };
   const open = async (it, at, keys) => {
-    const S = src[it.s] || {}, P = [], para = (t, c) => { if (!t) return; const p = el('p', t, c); P.push(p); return p; };
+    wipe(); const S = src[it.s] || {}, P = [], para = (t, c) => { if (!t) return; const p = el('p', t, c); P.push(p); return p; };
     const spot = it.a || (at ? [at.lat, at.lng] : null), R = real(it);
-    para(it.n || S.n, 'kind'); { const s = brief(it.x), p = para(s); if (p && s !== it.x) { const b = el('button', 'Read all of it', 'all'); b.type = 'button'; b.onclick = () => { p.textContent = it.x; p.tabIndex = -1; p.focus({ preventScroll: true }); b.remove(); kit.fit(); }; P.push(b); } } if (it.d || it.R) para([it.d, it.R].filter(Boolean).join('. ') + '.');
-    if (it.g) para(/[.!?]$/.test(it.g) ? it.g : it.g + '.'); else if (it.G && !it.x) para(it.z ? `Gone by ${it.z}.` : 'Listed as gone. Nobody noted when.'); else if (it.M) para('It may be gone. The office isn’t sure.');
+    para(it.n || S.n, 'kind'); const write = p => { const s = brief(it.x); p.textContent = s; if (s === it.x) return; const b = el('button', 'Read all of it', 'all'); b.type = 'button'; b.onclick = () => { p.textContent = it.x; p.tabIndex = -1; p.focus({ preventScroll: true }); b.remove(); kit.fit(); }; p.after(b); };
+    if (it.far && !it.x) { const p = para('Reading the words on the sign…'); p.setAttribute('aria-live', 'polite'); ask(it.far).then(d => { it.x = String(d.features?.[0]?.attributes[it.word] || '').replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim(); if (!it.x) throw Error('no words'); if (p.isConnected) { write(p); kit.fit(); } }).catch(() => { p.textContent = 'The words on this sign didn’t load. Close this and tap the sign to try again.'; }); }
+    { const s = brief(it.x), p = para(s); if (p && s !== it.x) { const b = el('button', 'Read all of it', 'all'); b.type = 'button'; b.onclick = () => { p.textContent = it.x; p.tabIndex = -1; p.focus({ preventScroll: true }); b.remove(); kit.fit(); }; P.push(b); } } if (it.d || it.R) para([it.d, it.R].filter(Boolean).join('. ') + '.');
+    if (it.g) para(/[.!?]$/.test(it.g) ? it.g : it.g + '.'); else if (it.G && !it.x) para(it.z ? `Gone by ${it.z}.` : 'Listed as gone. Nobody noted when.'); else if (it.M && !S.e) para('It may be gone. The office isn’t sure.');
     if (it.k === 'sign' && spot) { const a = it.at || {}; if (it.r) { const w = from(it.a, it.r.slice(0, 2)); para(`The real place is ${feet(w.ft)} ${way(w.d)} of this sign${it.r[3] ? ', and the building is gone' : ''}.`); } else if (a.f && a.d) para(`Going by the sign, the real place is about ${feet(a.f)} ${way(a.d)}.`); else if (a.m) para('It was moved to this spot.'); else if (a.h) para('The sign says it was right here.'); else if (it.o) para('The sign only says it was near here.'); }
-    if (it.p) para('This is a private home. Look from the street.'); if (it.q) para('The spot is approximate.'); if (S.e) para(S.e);
+    if (it.e) para('The outline is on the map.'); if (it.p) para('This is a private home. Look from the street.'); if (it.q && !/spot is/i.test(it.x || '')) para('The spot is approximate.'); if (S.e) para(S.e);
     const acts = el('div', '', 'row'); P.push(acts);
     const see = el('button', ''); see.type = 'button'; see.hidden = true; acts.append(see);
     if (R) { const b = el('button', 'Show the real place'); b.type = 'button'; b.onclick = () => showReal(it, R, see); acts.append(b); }
-    if (it.u && /^https?:\/\//.test(it.u)) { const a = el('a', /nps\.gov|\.nc\.gov|dc\.gov|ca\.gov|virginia\.gov|loc\.gov/.test(it.u) ? 'Official page' : 'Read more'); a.href = it.u; a.target = '_blank'; a.rel = 'noopener'; acts.append(a); }
+    if (it.u && /^https?:\/\//.test(it.u)) { const a = el('a', it.k === 'photo' ? 'See the photo' : /nps\.gov|\.nc\.gov|dc\.gov|ca\.gov|virginia\.gov|loc\.gov/.test(it.u) ? 'Official page' : 'Read more'); a.href = it.u; a.target = '_blank'; a.rel = 'noopener'; acts.append(a); }
     if (S.c) para(`From: ${S.c}.`.replace(/\.\.$/, '.'), 'fine'); card(it.t, '', false, P, done); pickOut(it);
+    if (it.e) { extra = line(it).addTo(map); const B = L.latLngBounds(it.l.flatMap(ring)); if (!map.getBounds().pad(-.1).contains(B)) both(B.getSouthWest(), B.getNorthEast()); }
     if (keys) $('#card').focus({ preventScroll: true });
     if (spot) { const p = map.latLngToContainerPoint(spot), s = map.getSize(), c = $('#card').offsetHeight; if (keys || p.y > s.y - c - 40 || p.y < 90 || p.x < 20 || p.x > s.x - 20) aim(spot, map.getZoom()); if (!marks.has(it) && it.a) draw();
       const [la, lo] = it.a ? (R && R.exact ? R.at : it.a) : spot; let y; try { y = best(await every(la, lo), it); } catch {} if (sel !== it || !y) return;

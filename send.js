@@ -6,7 +6,7 @@ const Send = (() => {
     for (let i = 1; ; i++) {
       const a = new AbortController(), from = Date.now(), T = setInterval(() => { if (job.who.gone || Date.now() - Math.max(from, job.heard) > 9000) a.abort(); }, 500);
       try {
-        const r = await fetch(i > 1 ? `${url}${url.includes('?') ? '&' : '?'}try=${i}` : url, { signal: a.signal }); if (r.status === 404) return null; if (!r.ok) throw Error('HTTP ' + r.status);
+        const r = await fetch(i > 1 ? `${url}${url.includes('?') ? '&' : '?'}try=${i}` : url, { signal: a.signal }); if (gone(r)) return null; if (!r.ok) throw Error('HTTP ' + r.status);
         const d = r.body.getReader(), out = []; for (let p; !(p = await d.read()).done;) { job.heard = Date.now(); out.push(p.value); } return await createImageBitmap(new Blob(out, { type: r.headers.get('content-type') || '' }));
       } catch (e) { if (i >= tries || job.who.gone) throw e; } finally { clearInterval(T); }
       await wait(400 * i);
@@ -30,7 +30,14 @@ const Send = (() => {
   const tiles = async (url, max, b, job) => { const [c, g] = sheet(true), px = W / (b[2] - b[0]), z = Math.min(max, Math.max(1, Math.round(Math.log2(2 * M * px / 256) + .2))), k = 2 * M / 2 ** z, jobs = []; for (let i = Math.floor((b[0] + M) / k); i * k - M < b[2]; i++) for (let j = Math.floor((M - b[3]) / k); M - j * k > b[1]; j++) jobs.push(grab(url.replace('{z}', z).replace('{x}', i).replace('{y}', j), job).then(t => { if (t) g.drawImage(t, (i * k - M - b[0]) * px, (b[3] - M + j * k) * px, k * px + .6, k * px + .6); })); await Promise.all(jobs); return c; };
   const cut = async (p, b, job) => { const w = W / 3, h = H / 2, k = (b[2] - b[0]) / W, jobs = [], [c, q] = sheet(true); for (let j = 0; j < 2; j++) for (let i = 0; i < 3; i++) jobs.push(grab(cutUrl(p.cut, p, [b[0] + i * w * k, b[3] - (j + 1) * h * k, b[0] + (i + 1) * w * k, b[3] - j * h * k].map(v => v.toFixed(2)).join(), w, h), job).then(t => { if (!t) throw Error('no photo'); q.drawImage(t, i * w, j * h, w, h); })); await Promise.all(jobs); return c; };
   // one picture from a server that cuts photos to order. o.map: it is a map service, which is asked in its own way. o.rule, o.layers: which of its photos. o.clear: see-through where there is nothing
-  const cutUrl = (url, o, box, w, h) => `${url}/${o.map ? 'export' : 'exportImage'}?bbox=${box}&bboxSR=3857&imageSR=3857&size=${w},${h}&format=${o.clear ? 'png32' : o.map ? 'jpg' : 'jpgpng'}&f=image${o.clear && o.map ? '&transparent=true' : ''}${o.layers ? '&layers=' + o.layers : ''}${o.rule ? '&mosaicRule=' + encodeURIComponent(o.rule) : ''}${o.gaps ? '&noData=0&noDataInterpretation=esriNoDataMatchAll' : ''}`;
+  // Lee County, NC keeps its 1938 photo in the state's own grid of feet, but its server thinks they are degrees and can't turn them into anything else.
+  // So ask in feet. This close to the middle of the state's grid, its north is within a fifth of a degree of ours, so a square of ground stays a square.
+  const feet = (() => { const R = Math.PI / 180, A = 6378137, E = Math.sqrt(.00669438002290), m = p => Math.cos(p) / Math.sqrt(1 - (E * Math.sin(p)) ** 2), t = p => Math.tan(Math.PI / 4 - p / 2) / ((1 - E * Math.sin(p)) / (1 + E * Math.sin(p))) ** (E / 2);
+    const p1 = (34 + 1 / 3) * R, p2 = (36 + 1 / 6) * R, n = Math.log(m(p1) / m(p2)) / Math.log(t(p1) / t(p2)), F = A * m(p1) / (n * t(p1) ** n), r0 = F * t(33.75 * R) ** n;
+    return (x, y) => { const r = F * t(Math.atan(Math.sinh(y / A))) ** n, a = n * (x / A + 79 * R); return [(609601.2192024384 + r * Math.sin(a)) * 3937 / 1200, (r0 - r * Math.cos(a)) * 3937 / 1200]; }; })();
+  const inFeet = box => { const [l, b, r, t] = box.split(',').map(Number), [p, q, u, v] = [feet(l, b), feet(r, b), feet(l, t), feet(r, t)]; return [p[0] + u[0], p[1] + q[1], q[0] + v[0], u[1] + v[1]].map(k => (k / 2).toFixed(2)).join(); };
+  const gone = r => r.status === 404 || r.status === 204 || (r.status === 403 && /\.amazonaws\.com\//.test(r.url)); // there is no picture of that spot, and that is fine
+  const cutUrl = (url, o, box, w, h) => `${url}/${o.map ? 'export' : 'exportImage'}?bbox=${o.grid ? inFeet(box) : box}&bboxSR=${o.grid ? 4326 : 3857}&imageSR=${o.grid ? 4326 : 3857}&size=${w},${h}&format=${o.clear ? 'png32' : o.map ? 'jpg' : 'jpgpng'}&f=image${o.clear && o.map ? '&transparent=true' : ''}${o.layers ? '&layers=' + o.layers : ''}${o.rule ? '&mosaicRule=' + encodeURIComponent(o.rule) : ''}${o.bands ? '&bandIds=' + o.bands : ''}${o.paint ? '&renderingRule=' + encodeURIComponent(o.paint) : ''}${o.gaps ? '&noData=0&noDataInterpretation=esriNoDataMatchAll' : ''}`;
   const whole = c => { const t = document.createElement('canvas'); t.width = 90; t.height = 57; const g = t.getContext('2d', { willReadFrequently: true }); g.drawImage(c, 0, 0, 90, 57); return g.getImageData(0, 0, 90, 57).data.every((v, i) => i % 4 < 3 || v > 200); }; // nothing to see through, but for the faint seams between squares
   // The photo, and whose it is (by). For today: the state's or the sharpest one if all of it came, over the national one where it has nothing; else the national one alone.
   const photo = async (s, b, job) => {
@@ -48,7 +55,7 @@ const Send = (() => {
   const streets = async (b, job) => { const dpi = Math.round(96 * 1.2 * W / 420); return grab(`https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Transportation/MapServer/export?bbox=${b.map(v => v.toFixed(1)).join()}&bboxSR=3857&imageSR=3857&size=${W},${H}&dpi=${dpi}&format=png32&transparent=true&f=image`, job, 2); };
   // b: the ground, from ground() above. credit(whose): the line at the bottom. who.gone = true stops it. It takes half a minute at most, and either all of it comes or none.
   const make = async ({ old, now, b, lat, list, box, credit, pin, me, names, title, home, who }) => {
-    const job = { who, heard: Date.now() }; let T = 0, got; try { got = await Promise.race([Promise.all([old.kind === 'map' ? map(old, list, box, b, job).then(c => ({ c })) : photo(old, b, job), photo(now, b, job), names ? soon(streets(b, job), 8000).catch(() => null) : null, title, document.fonts?.load('750 58px Overpass').catch(() => {})]), new Promise((_, no) => { T = setTimeout(no, LIMIT, Error('late')); })]); } catch (e) { throw Object.assign(Error(e.message), { part: true }); } finally { clearTimeout(T); who.gone = true; }
+    const job = { who, heard: Date.now() }; let T = 0, got; try { got = await Promise.race([Promise.all([old.sheet ? map(old, list, box, b, job).then(c => ({ c })) : photo(old, b, job), photo(now, b, job), names ? soon(streets(b, job), 8000).catch(() => null) : null, title, document.fonts?.load('750 58px Overpass').catch(() => {})]), new Promise((_, no) => { T = setTimeout(no, LIMIT, Error('late')); })]); } catch (e) { throw Object.assign(Error(e.message), { part: true }); } finally { clearTimeout(T); who.gone = true; }
     const [{ c: a }, { c, by }, over, name] = got, out = document.createElement('canvas'), low = 2 * H + 8, pen = document.createElement('canvas').getContext('2d'), face = (size, weight) => `${weight} ${size}px Overpass, sans-serif`;
     // The words under the pictures: [text, size, weight, color, height of its line]. A long credit goes onto more lines; it does not shrink.
     const rows = [], fit = (text, size, weight, least) => { do pen.font = face(size, weight); while (pen.measureText(text).width > W - 48 && --size > least); return size; };
@@ -61,5 +68,5 @@ const Send = (() => {
     const t = document.createElement('canvas'); t.width = 60; t.height = 40; const q = t.getContext('2d', { willReadFrequently: true }); q.imageSmoothingEnabled = false; q.drawImage(a, 0, 0, 60, 40); let n = 0; const d = q.getImageData(0, 0, 60, 40).data; for (let i = 0; i < d.length; i += 4) if (d[i + 3] > 128 && !(d[i] === 223 && d[i + 1] === 226 && d[i + 2] === 228)) n++;
     return { pic: out, title: name, full: n / 2400 }; // full: how much of the upper picture the old map or photo fills
   };
-  return { make, ground, cutUrl, W, H };
+  return { make, ground, cutUrl, inFeet, gone, W, H };
 })();
