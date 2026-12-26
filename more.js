@@ -23,7 +23,7 @@
       grids.set(k, null); for (const o of grids.keys()) { if (grids.size <= 400) break; if (grids.get(o) !== null) grids.delete(o); }
       (async () => {
         for (let i = 0; i < 2; i++) try {
-          const b = await within(15000, signal => fetch(u(), { signal }).then(a => Send.gone(a) ? null : a.ok ? a.blob() : Promise.reject(Error(a.status)))); if (!b) { grids.set(k, false); changed(); return; }
+          const b = await within(15000, signal => fetch(u(), { signal }).then(a => Send.gone(a) ? null : a.ok && !Send.broken(a) ? a.blob() : Promise.reject(Error(a.status)))); if (!b) { grids.set(k, false); changed(); return; }
           const c = document.createElement('canvas'); c.width = c.height = N; const g = c.getContext('2d', { willReadFrequently: true }); g.drawImage(await createImageBitmap(b), 0, 0, N, N); const d = g.getImageData(0, 0, N, N).data, f = new Uint8Array(N * N);
           let clear = 0; for (let j = 0; j < f.length; j++) if (!d[4 * j + 3]) clear++; const paper = e.k === 'p' && clear > 0; /* see-through where there is nothing: then white is the map's own paper */
           const as = new Map(), hue = j => d[4 * j] << 16 | d[4 * j + 1] << 8 | d[4 * j + 2]; for (let j = 0; j < f.length; j++) if (d[4 * j + 3] > 0) as.set(hue(j), (as.get(hue(j)) || 0) + 1);
@@ -50,7 +50,7 @@
   const pics = new Map(); let held = 0;
   const pic = u => {
     let o = pics.get(u); if (o) { pics.delete(u); pics.set(u, o); return o.p; } o = { n: 0 };
-    o.p = (async () => { for (let i = 1; ; i++) try { const b = await within(20000 * i, signal => fetch(i > 1 ? `${u}&try=${i}` : u, { signal }).then(r => Send.gone(r) ? null : r.ok ? r.blob() : Promise.reject(Error('HTTP ' + r.status)))), im = b && await createImageBitmap(b); if (im && pics.get(u) === o) { held += o.n = im.width * im.height; for (const [k, q] of pics) { if (held <= 24e6 || q === o) break; if (!q.n) continue; held -= q.n; pics.delete(k); } } return im; } catch (x) { if (i > 2) throw x; await new Promise(k => setTimeout(k, 500 * i)); } })();
+    o.p = (async () => { for (let i = 1; ; i++) try { const b = await within(20000 * i, signal => fetch(i > 1 ? `${u}&try=${i}` : u, { signal }).then(r => Send.gone(r) ? null : r.ok && !Send.broken(r) ? r.blob() : Promise.reject(Error('HTTP ' + r.status)))), im = b && await createImageBitmap(b); if (im && pics.get(u) === o) { held += o.n = im.width * im.height; for (const [k, q] of pics) { if (held <= 24e6 || q === o) break; if (!q.n) continue; held -= q.n; pics.delete(k); } } return im; } catch (x) { if (i > 2) throw x; await new Promise(k => setTimeout(k, 500 * i)); } })();
     pics.set(u, o); o.p.catch(() => { if (pics.get(u) === o) pics.delete(u); }); return o.p;
   };
   const lonX = x => x / M * 180, latY = y => Math.atan(Math.sinh(y / M * Math.PI)) * 180 / Math.PI;

@@ -6,10 +6,10 @@ const Send = (() => {
     for (let i = 1; ; i++) {
       const a = new AbortController(), from = Date.now(), T = setInterval(() => { if (job.who.gone || Date.now() - Math.max(from, job.heard) > 9000) a.abort(); }, 500);
       try {
-        const r = await fetch(i > 1 ? `${url}${url.includes('?') ? '&' : '?'}try=${i}` : url, { signal: a.signal }); if (gone(r)) return null; if (!r.ok) throw Error('HTTP ' + r.status);
+        const r = await fetch(i > 1 ? `${url}${url.includes('?') ? '&' : '?'}try=${i}` : url, { signal: a.signal }); if (gone(r)) return null; if (!r.ok || broken(r)) throw Error('HTTP ' + r.status);
         const d = r.body.getReader(), out = []; for (let p; !(p = await d.read()).done;) { job.heard = Date.now(); out.push(p.value); } return await createImageBitmap(new Blob(out, { type: r.headers.get('content-type') || '' }));
       } catch (e) { if (i >= tries || job.who.gone) throw e; } finally { clearInterval(T); }
-      await wait(400 * i);
+      await wait((/allmaps\.xyz/.test(url) ? 2500 : 400) * i);
     }
   };
   const sheet = clear => { const c = document.createElement('canvas'); c.width = W; c.height = H; const g = c.getContext('2d'); if (!clear) { g.fillStyle = '#dfe2e4'; g.fillRect(0, 0, W, H); } return [c, g]; };
@@ -36,6 +36,8 @@ const Send = (() => {
     const p1 = (34 + 1 / 3) * R, p2 = (36 + 1 / 6) * R, n = Math.log(m(p1) / m(p2)) / Math.log(t(p1) / t(p2)), F = A * m(p1) / (n * t(p1) ** n), r0 = F * t(33.75 * R) ** n;
     return (x, y) => { const r = F * t(Math.atan(Math.sinh(y / A))) ** n, a = n * (x / A + 79 * R); return [(609601.2192024384 + r * Math.sin(a)) * 3937 / 1200, (r0 - r * Math.cos(a)) * 3937 / 1200]; }; })();
   const inFeet = box => { const [l, b, r, t] = box.split(',').map(Number), [p, q, u, v] = [feet(l, b), feet(r, b), feet(l, t), feet(r, t)]; return [p[0] + u[0], p[1] + q[1], q[0] + v[0], u[1] + v[1]].map(k => (k / 2).toFixed(2)).join(); };
+  // Allmaps answers with a picture of an error message when the library behind it is busy, and calls it fine
+  const broken = r => /^https:\/\/allmaps\.xyz\//.test(r.url) && /no-store/.test(r.headers.get('cache-control') || '');
   const gone = r => r.status === 404 || r.status === 204 || (r.status === 403 && /\.amazonaws\.com\//.test(r.url)); // there is no picture of that spot, and that is fine
   const cutUrl = (url, o, box, w, h) => `${url}/${o.map ? 'export' : 'exportImage'}?bbox=${o.grid ? inFeet(box) : box}&bboxSR=${o.grid ? 4326 : 3857}&imageSR=${o.grid ? 4326 : 3857}&size=${w},${h}&format=${o.clear ? 'png32' : o.map ? 'jpg' : 'jpgpng'}&f=image${o.clear && o.map ? '&transparent=true' : ''}${o.layers ? '&layers=' + o.layers : ''}${o.rule ? '&mosaicRule=' + encodeURIComponent(o.rule) : ''}${o.bands ? '&bandIds=' + o.bands : ''}${o.paint ? '&renderingRule=' + encodeURIComponent(o.paint) : ''}${o.gaps ? '&noData=0&noDataInterpretation=esriNoDataMatchAll' : ''}`;
   const whole = c => { const t = document.createElement('canvas'); t.width = 90; t.height = 57; const g = t.getContext('2d', { willReadFrequently: true }); g.drawImage(c, 0, 0, 90, 57); return g.getImageData(0, 0, 90, 57).data.every((v, i) => i % 4 < 3 || v > 200); }; // nothing to see through, but for the faint seams between squares
@@ -68,5 +70,5 @@ const Send = (() => {
     const t = document.createElement('canvas'); t.width = 60; t.height = 40; const q = t.getContext('2d', { willReadFrequently: true }); q.imageSmoothingEnabled = false; q.drawImage(a, 0, 0, 60, 40); let n = 0; const d = q.getImageData(0, 0, 60, 40).data; for (let i = 0; i < d.length; i += 4) if (d[i + 3] > 128 && !(d[i] === 223 && d[i + 1] === 226 && d[i + 2] === 228)) n++;
     return { pic: out, title: name, full: n / 2400 }; // full: how much of the upper picture the old map or photo fills
   };
-  return { make, ground, cutUrl, inFeet, gone, W, H };
+  return { make, ground, cutUrl, inFeet, gone, broken, W, H };
 })();

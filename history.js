@@ -39,7 +39,7 @@
   };
 
   // --- on the map ---------------------------------------------------------------------------------------------------------------
-  const marks = new Map(), drawn = new Map(), GAP = 50; // GAP: symbols keep this far apart, so each can be tapped. The ones without room show up when zoomed in, and are in the list
+  let extra = null; const marks = new Map(), drawn = new Map(), GAP = 50; // GAP: symbols keep this far apart, so each can be tapped. The ones without room show up when zoomed in, and are in the list
   const icon = it => L.divIcon({ className: 'fact' + (it === sel ? ' sel' : ''), html: art(it), iconSize: [44, 44], iconAnchor: [22, 22] });
   const line = it => {
     const area = it.A, g = L.layerGroup(), P = it.l.map(ring), o = { pane: 'lines', interactive: false, lineCap: 'butt', lineJoin: 'round' };
@@ -61,6 +61,7 @@
     const wide = 256 * 2 ** z / 360, ways = all.filter(it => it.l && !it.e && meets(it, b) && !(it.h && z < it.h) && Math.max(it.v[2] - it.v[0], it.v[3] - it.v[1]) * wide > 14); /* e: an outline that shows only when its place is opened. A line smaller than a symbol says nothing */ drawn.forEach((g, it) => { if (!ways.includes(it) || it.f && z > it.f) { g.remove(); drawn.delete(it); } }); ways.forEach(it => { if (!drawn.has(it) && !(it.f && z > it.f)) drawn.set(it, line(it).addTo(map)); });
     const lines = new Map(); ways.filter(it => !it.a || !view.contains(it.a)).filter(it => !(it.f && z > it.f)).forEach(it => { const k = it.s + it.t; if (!lines.has(k)) lines.set(k, it); }); here = [...dots.filter(it => view.contains(it.a)), ...lines.values()]; count = here.length; more.hidden = false; more.textContent = count ? `List (${count})` : 'List';
     if (r.bad) tell('Part of the history places didn’t load.', 'Try again', () => draw(true), 0); if (say) hear(count ? `${count} history ${count === 1 ? 'place' : 'places'} on this map. The list button goes through them.` : 'No history places in view. Zoom out or move the map.'); if (D.open) rows();
+    if (sel?.l && !sel.e && !sel.a && extra) { extra.remove(); extra = bold(sel).addTo(map); } // pieces that came into view
   };
 
   // --- how far, and which way ------------------------------------------------------------------------------------------------------
@@ -70,7 +71,7 @@
   const off = (a, ft, d) => { const w = DIR.indexOf(d) * Math.PI / 8, m = ft / 3.2808; return [a[0] + m * Math.cos(w) / 110900, a[1] + m * Math.sin(w) / (111320 * Math.cos(a[0] * Math.PI / 180))]; };
 
   // --- one place ----------------------------------------------------------------------------------------------------------------
-  let extra = null; const wipe = () => { extra?.remove(); extra = null; };
+  const wipe = () => { extra?.remove(); extra = null; };
   const target = L.divIcon({ className: 'aim', html: '<svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="14" class="w"/><path d="M22 2v12M22 30v12M2 22h12M30 22h12" class="w"/><circle cx="22" cy="22" r="14"/><path d="M22 2v12M22 30v12M2 22h12M30 22h12"/></svg>', iconSize: [44, 44], iconAnchor: [22, 22] });
   // where the thing itself was: the exact spot when an office has it, else a wide circle worked out from the words on the sign
   const real = it => it.r ? { at: it.r.slice(0, 2), exact: true } : it.at?.f && it.at.d ? { at: off(it.a, it.at.f, it.at.d), r: (300 + it.at.f / 2) / 3.2808 } : null;
@@ -85,7 +86,8 @@
   };
   const pickOut = it => { const was = sel; sel = it; [was, it].forEach(q => q && marks.get(q)?.setIcon(icon(q))); }, done = () => { if ($('#card').contains(document.activeElement)) more.focus({ preventScroll: true }); wipe(); pickOut(null); };
   // long stories: the first sentences, and a button for the rest, so the map stays in view
-  const brief = t => { if (!t || t.length < 380) return t; const c = t.slice(0, 300), e = Math.max(c.lastIndexOf('. '), c.lastIndexOf('.” ')); return e > 120 ? c.slice(0, e + 1) : c.slice(0, c.lastIndexOf(' ')) + ' …'; };
+  const SHORT = /\b(?:Gen|Lt|Maj|Col|Capt|Brig|Sgt|Cpl|Pvt|Adm|Cmdr|Comdr|Gov|Sen|Rep|Rev|Dr|Mrs?|Ms|Jr|Sr|Sts?|Ste|Mt|Ft|Cos?|Nos?|Jan|Feb|Mar|Apr|Aug|Sept?|Oct|Nov|Dec|Ave|Blvd|Rd|Hwy|Rte|vs|ca|cir|Inc|Ltd|Bros|Prof|Hon|Pres|Supt|Messrs|Wm|Geo|Chas|Thos|Jas|Jos|Robt|Benj|Edw|Va|Pa|Md|Ga|Tenn|Ky|Tex|Ala|Miss|Fla|Cal|Calif|Penn|Conn|Mass|[A-Z])\.$/; // a dot after one of these does not end a sentence
+  const brief = t => { if (!t || t.length < 380) return t; const c = t.slice(0, 300); let e = 0; for (const m of c.matchAll(/[.!?][”")’]*(?= )/g)) if (m[0][0] !== '.' || !SHORT.test(c.slice(0, m.index + 1))) e = m.index + m[0].length; return e > 120 ? c.slice(0, e) : c.slice(0, c.lastIndexOf(' ')) + ' …'; };
   // the real place: a small card, so the sign and the place both fit on the map above it
   const showReal = (it, R, see) => {
     const back = el('button', 'Back to the sign'), row = el('div', '', 'row'); back.type = 'button'; back.onclick = () => open(it, null, true); row.append(back); if (see && !see.hidden) row.append(see);
@@ -94,9 +96,19 @@
     two(o => L.polyline([it.a, R.at], o), { pane: 'lines', interactive: false }); if (R.exact) L.marker(R.at, { icon: target, pane: 'facts', interactive: false, keyboard: false }).addTo(extra); else two(o => L.circle(R.at, { ...o, radius: R.r }), { pane: 'lines', interactive: false, fillColor: '#111', fillOpacity: .06 });
     both(it.a, R.exact ? R.at : off(R.at, R.r * 3.2808, it.at.d)); back.focus({ preventScroll: true });
   };
+  // a line picked from the list or by a tap: drawn bold and solid, and its point closest to the middle of the map is the spot
+  const kin = it => [it, ...[...drawn.keys()].filter(q => q !== it && q.l && !q.e && q.s === it.s && q.t === it.t)]; // the lists cut one railroad or trail into many pieces
+  const bold = it => { const g = L.layerGroup(), K = kin(it); [['#fff', 13], ['#111', 7]].forEach(([color, weight]) => K.forEach(q => g.addLayer((q.A ? L.polygon : L.polyline)(q.l.map(ring), { pane: 'lines', interactive: false, lineJoin: 'round', fill: false, color, weight, opacity: 1 })))); return g; };
+  const nearest = (it, at) => { const k = Math.cos(at[0] * Math.PI / 180); let best = at, d = 1e9; kin(it).flatMap(q => q.l.map(ring)).forEach(P => P.forEach((b, i) => { const a = P[i - 1] || b, x = (b[1] - a[1]) * k, y = b[0] - a[0], q = x * x + y * y, t = q ? Math.max(0, Math.min(1, ((at[1] - a[1]) * k * x + (at[0] - a[0]) * y) / q)) : 0, p = [a[0] + t * y, a[1] + t * (b[1] - a[1])], e = Math.hypot((p[1] - at[1]) * k, p[0] - at[0]); if (e < d) { d = e; best = p; } })); return best; };
+  // off to the year that shows it best: the card shrinks, so the map can be seen
+  const there = (it, y, spot, at) => {
+    const back = el('button', 'Back to the details'), row = el('div', '', 'row'); back.type = 'button'; back.onclick = () => open(it, at, true); row.append(back);
+    card(it.t, `This is the ${y.name || y.year} ${y.kind === 'photo' ? 'photo' : 'map'}.${it.a ? ' The symbol marks the spot.' : ''}`, false, [row], done); pickOut(it); if (it.l) extra = (it.e ? line(it) : bold(it)).addTo(map);
+    go(y, () => aim(spot, Math.max(map.getZoom(), 15))); back.focus({ preventScroll: true });
+  };
   const open = async (it, at, keys) => {
     wipe(); const S = src[it.s] || {}, P = [], para = (t, c) => { if (!t) return; const p = el('p', t, c); P.push(p); return p; };
-    const spot = it.a || (at ? [at.lat, at.lng] : null), R = real(it);
+    const spot = it.a || (at ? it.l ? nearest(it, [at.lat, at.lng]) : [at.lat, at.lng] : null), R = real(it);
     para(it.n || S.n, 'kind'); const write = p => { const s = brief(it.x); p.textContent = s; if (s === it.x) return; const b = el('button', 'Read all of it', 'all'); b.type = 'button'; b.onclick = () => { p.textContent = it.x; p.tabIndex = -1; p.focus({ preventScroll: true }); b.remove(); kit.fit(); }; p.after(b); };
     if (it.far && !it.x) { const p = para('Reading the words on the sign…'); p.setAttribute('aria-live', 'polite'); ask(it.far).then(d => { it.x = String(d.features?.[0]?.attributes[it.word] || '').replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim(); if (!it.x) throw Error('no words'); if (p.isConnected) { write(p); kit.fit(); } }).catch(() => { p.textContent = 'The words on this sign didn’t load. Close this and tap the sign to try again.'; }); }
     { const s = brief(it.x), p = para(s); if (p && s !== it.x) { const b = el('button', 'Read all of it', 'all'); b.type = 'button'; b.onclick = () => { p.textContent = it.x; p.tabIndex = -1; p.focus({ preventScroll: true }); b.remove(); kit.fit(); }; P.push(b); } } if (it.d || it.R) para([it.d, it.R].filter(Boolean).join('. ') + '.');
@@ -108,11 +120,12 @@
     if (R) { const b = el('button', 'Show the real place'); b.type = 'button'; b.onclick = () => showReal(it, R, see); acts.append(b); }
     if (it.u && /^https?:\/\//.test(it.u)) { const a = el('a', it.k === 'photo' ? 'See the photo' : /nps\.gov|\.nc\.gov|dc\.gov|ca\.gov|virginia\.gov|loc\.gov/.test(it.u) ? 'Official page' : 'Read more'); a.href = it.u; a.target = '_blank'; a.rel = 'noopener'; acts.append(a); }
     if (S.c) para(`From: ${S.c}.`.replace(/\.\.$/, '.'), 'fine'); card(it.t, '', false, P, done); pickOut(it);
+    if (it.l && !it.e && !it.a) extra = bold(it).addTo(map);
     if (it.e) { extra = line(it).addTo(map); const B = L.latLngBounds(it.l.flatMap(ring)); if (!map.getBounds().pad(-.1).contains(B)) both(B.getSouthWest(), B.getNorthEast()); }
     if (keys) $('#card').focus({ preventScroll: true });
     if (spot) { const p = map.latLngToContainerPoint(spot), s = map.getSize(), c = $('#card').offsetHeight; if (keys || p.y > s.y - c - 40 || p.y < 90 || p.x < 20 || p.x > s.x - 20) aim(spot, map.getZoom()); if (!marks.has(it) && it.a) draw();
       const [la, lo] = it.a ? (R && R.exact ? R.at : it.a) : spot; let y; try { y = best(await every(la, lo), it); } catch {} if (sel !== it || !y) return;
-      see.textContent = it.G || it.M ? `Look for it on the ${y.name || y.year} ${y.kind === 'photo' ? 'photo' : 'map'}` : `Go to the ${y.name || y.year} ${y.kind === 'photo' ? 'photo' : 'map'}`; see.hidden = false; kit.fit(); see.onclick = () => { const c = extra && R ? R.at : spot; go(y, () => aim(c, Math.max(map.getZoom(), 15))); }; }
+      see.textContent = it.G || it.M ? `Look for it on the ${y.name || y.year} ${y.kind === 'photo' ? 'photo' : 'map'}` : `Go to the ${y.name || y.year} ${y.kind === 'photo' ? 'photo' : 'map'}`; see.hidden = false; kit.fit(); see.onclick = () => { if (!(extra && R)) { there(it, y, spot, at); return; } $('#card').focus({ preventScroll: true }); see.hidden = true; kit.fit(); go(y, () => aim(R.at, Math.max(map.getZoom(), 15))); }; }
   };
 
   // --- the list -----------------------------------------------------------------------------------------------------------------

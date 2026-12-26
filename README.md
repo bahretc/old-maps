@@ -12,7 +12,7 @@ The page is hosted on GitHub Pages. GitHub, like most web hosts, logs the IP add
 - **Street names, addresses and towns:** US Census Bureau. This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau.
 - **Photos:** USGS and USDA, NC OneMap, the North Carolina Department of Transportation, VGIN, Florida DEP, the University of South Florida, and the DC Office of the Chief Technology Officer ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), cropped and resized).
 - **More old maps and photos:** county, city, state, university and library servers, OldInsuranceMaps.net and others. Each one is credited next to its year and on [the sources page](https://bahretc.github.io/old-maps/sources.html), with its terms. Some allow free, non-commercial use only.
-- **History places** (the History switch, so far North Carolina and Washington, DC, plus battlefields and national historic trails): the NC Highway Historical Marker Program, the NC State Historic Preservation Office, the DC Office of Planning, the National Park Service, NOAA and others, all named on the sources page.
+- **History places** (the History switch: North Carolina, Virginia, Washington, DC, California and Florida, plus battlefields and national historic trails everywhere): state marker programs and preservation offices, the National Register of Historic Places, the Library of Congress, USGS, NOAA, and many counties, cities and libraries, all named on the sources page. Virginia's roadside signs are read live from the state's own server each time.
 - **Map viewer:** Leaflet, see `lib/LICENSE.txt`. **Lettering:** Overpass, see `font/LICENSE.txt`.
 
 ## Accessibility

@@ -379,7 +379,7 @@ function filmCore() {
     const when = p => { const m = MONTH[(p.day / 100 | 0) % 100 - 1], d = p.day % 100; return d > 1 ? `on ${m} ${d}, ${y}` : `in ${m} ${y}`; };
     const s = {
       key: 'f' + y, kind: 'photo', year: y, from: 'the North Carolina Department of Transportation', credit: 'NCDOT Photogrammetry Unit', shown: false, layers: new Set(),
-      get say() { const p = now(); return !p || s.lost() ? 'This photo couldn’t be lined up here' : `Aerial photo, ${MONTH[(p.day / 100 | 0) % 100 - 1]} ${y}`; },
+      get say() { const p = now(); return !p || s.lost() ? 'This photo couldn’t be lined up here' : !s.ready() ? 'Aerial photo' : `Aerial photo, ${MONTH[(p.day / 100 | 0) % 100 - 1]} ${y}`; },
       get more() { const p = now(); return !p || s.lost() ? 'This page lines these photos up with one from 1993, by matching roads, field edges and shores. Here too little of it matched, so nothing is shown.' : `Taken ${when(p)} for the state’s road work. The state only lists roughly where each photo was taken, so this page lined it up with a photo from 1993, by matching roads, field edges and shores. It is usually within ${FIT}, more in the mountains. This one is film M-${p.roll.replace(/^\d+/, d => d.padStart(4, '0'))}, picture ${p.n}. With those numbers you can order a sharper scan from the state.`; },
       link: ['The state’s page about its aerial photos', 'https://connect.ncdot.gov/resources/Photogrammetry/Pages/Aerial-Imagery-Assets.aspx'],
       get near() { const p = now(); return p ? Math.max(12.5, Math.min(15.5, Math.log2(156543 / p.k / (0.9 * p.g / 260)))) : 14; }, get less() { const p = now(); return p ? 3 * soft(p, map.getZoom()) : 0; },
