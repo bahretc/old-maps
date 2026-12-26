@@ -89,7 +89,7 @@ Culmore|VA,Fairfax,38.8559,-77.1400,0
 Culp|AR,Baxter,36.1098,-92.2190,0;CO,Prowers,38.1358,-102.6094,0;PA,Blair,40.5803,-78.2600,6
 Culp Creek|OR,Lane,43.7035,-122.8476,0
 Culp Ford|MO,Oregon,36.6445,-91.6018,0
-Culpeper|AL,Wilcox,31.8871,-87.5775,0;VA,Culpeper,38.4732,-77.9967,14
+Culpeper|AL,Wilcox,31.8871,-87.5775,0;VA,Culpeper,38.4732,-77.9967,14;VA,Culpeper,38.4731,-77.9953,z9;VA,Culpeper,38.4731,-77.9953,z9;VA,Culpeper,38.4731,-77.9953,z9
 Culpeper County|VA,,38.486,-77.956,c
 Culpepper|AR,Van Buren,35.5162,-92.5165,0;TN,Cannon,35.8184,-86.1428,0
 Culton|IL,LaSalle,41.4842,-89.1173,x
@@ -340,3 +340,41 @@ Cuzco|IN,Dubois,38.4751,-86.7228,0;VA,Louisa,38.0382,-77.8869,x
 Cuzick|KY,Madison,37.8342,-84.4535,0
 Cuzzart|WV,Preston,39.5937,-79.5648,0
 Cuzzie|WV,Lincoln,38.1237,-82.2213,0
+Cuesta College|CA,San Luis Obispo,35.3313,-120.7422,y14;CA,San Luis Obispo,35.3313,-120.7422,y14;CA,San Luis Obispo,35.3313,-120.7422,y14;CA,San Luis Obispo,35.3313,-120.7422,y14
+Cuyamaca College|CA,San Diego,32.7443,-116.9429,y13;CA,San Diego,32.7443,-116.9429,y13;CA,San Diego,32.7443,-116.9429,y13;CA,San Diego,32.7443,-116.9429,y13
+CU|CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder;TN,Wilson,36.2045,-86.2988,y11,Cumberland University;CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder;TN,Wilson,36.2045,-86.2988,y11,Cumberland University;CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder;TN,Wilson,36.2045,-86.2988,y11,Cumberland University;CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder;TN,Wilson,36.2045,-86.2988,y11,Cumberland University
+CU-Boulder|CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder;CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder;CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder;CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder
+CUB|CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder;CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder;CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder;CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder
+CU at Boulder|CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder;CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder;CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder;CO,Boulder,40.0088,-105.2708,y15,University of Colorado Boulder
+Cumberland College|KY,Whitley,36.7370,-84.1616,y15,University of the Cumberlands;KY,Whitley,36.7370,-84.1616,y15,University of the Cumberlands;KY,Whitley,36.7370,-84.1616,y15,University of the Cumberlands;KY,Whitley,36.7370,-84.1616,y15,University of the Cumberlands
+Curry College|MA,Suffolk,42.2381,-71.1165,y11;MA,Suffolk,42.2381,-71.1165,y11;MA,Suffolk,42.2381,-71.1165,y11;MA,Suffolk,42.2381,-71.1165,y11
+CUAA|MI,Washtenaw,42.2732,-83.6827,y11,Concordia University Ann Arbor;MI,Washtenaw,42.2732,-83.6827,y11,Concordia University Ann Arbor;MI,Washtenaw,42.2732,-83.6827,y11,Concordia University Ann Arbor;MI,Washtenaw,42.2732,-83.6827,y11,Concordia University Ann Arbor
+Culver-Stockton College|MO,Lewis,40.1290,-91.5294,y11;MO,Lewis,40.1290,-91.5294,y11;MO,Lewis,40.1290,-91.5294,y11;MO,Lewis,40.1290,-91.5294,y11
+CULVER|MO,Lewis,40.1290,-91.5294,y11,Culver-Stockton College;MO,Lewis,40.1290,-91.5294,y11,Culver-Stockton College;MO,Lewis,40.1290,-91.5294,y11,Culver-Stockton College;MO,Lewis,40.1290,-91.5294,y11,Culver-Stockton College
+Culinary Institute of America|NY,Dutchess,41.7458,-73.9332,y11;NY,Dutchess,41.7458,-73.9332,y11;NY,Dutchess,41.7458,-73.9332,y11;NY,Dutchess,41.7458,-73.9332,y11
+CUNY Bernard M Baruch College|NY,New York,40.7402,-73.9834,y15;NY,New York,40.7402,-73.9834,y15;NY,New York,40.7402,-73.9834,y15;NY,New York,40.7402,-73.9834,y15
+CUNY Borough of Manhattan Community College|NY,New York,40.7188,-74.0118,y15;NY,New York,40.7188,-74.0118,y15;NY,New York,40.7188,-74.0118,y15;NY,New York,40.7188,-74.0118,y15
+CUNY Bronx Community College|NY,Bronx,40.8581,-73.9120,y13;NY,Bronx,40.8581,-73.9120,y13;NY,Bronx,40.8581,-73.9120,y13;NY,Bronx,40.8581,-73.9120,y13
+CUNY Brooklyn College|NY,Kings,40.6315,-73.9499,y14;NY,Kings,40.6315,-73.9499,y14;NY,Kings,40.6315,-73.9499,y14;NY,Kings,40.6315,-73.9499,y14
+CUNY City College|NY,New York,40.8198,-73.9485,y14;NY,New York,40.8198,-73.9485,y14;NY,New York,40.8198,-73.9485,y14;NY,New York,40.8198,-73.9485,y14
+CUNY Graduate School and University Center|NY,New York,40.7486,-73.9838,y13;NY,New York,40.7486,-73.9838,y13;NY,New York,40.7486,-73.9838,y13;NY,New York,40.7486,-73.9838,y13
+CUNY Graduate Center|NY,New York,40.7486,-73.9838,y13,CUNY Graduate School and University Center;NY,New York,40.7486,-73.9838,y13,CUNY Graduate School and University Center;NY,New York,40.7486,-73.9838,y13,CUNY Graduate School and University Center;NY,New York,40.7486,-73.9838,y13,CUNY Graduate School and University Center
+CUNY Hostos Community College|NY,Bronx,40.8181,-73.9268,y13;NY,Bronx,40.8181,-73.9268,y13;NY,Bronx,40.8181,-73.9268,y13;NY,Bronx,40.8181,-73.9268,y13
+CUNY Hunter College|NY,New York,40.7687,-73.9648,y15;NY,New York,40.7687,-73.9648,y15;NY,New York,40.7687,-73.9648,y15;NY,New York,40.7687,-73.9648,y15
+CUNY John Jay College of Criminal Justice|NY,New York,40.7704,-73.9884,y14;NY,New York,40.7704,-73.9884,y14;NY,New York,40.7704,-73.9884,y14;NY,New York,40.7704,-73.9884,y14
+CUNY Kingsborough Community College|NY,Kings,40.5772,-73.9358,y14;NY,Kings,40.5772,-73.9358,y14;NY,Kings,40.5772,-73.9358,y14;NY,Kings,40.5772,-73.9358,y14
+CUNY LaGuardia Community College|NY,Queens,40.7445,-73.9351,y14;NY,Queens,40.7445,-73.9351,y14;NY,Queens,40.7445,-73.9351,y14;NY,Queens,40.7445,-73.9351,y14
+CUNY Lehman College|NY,Bronx,40.8730,-73.8954,y14;NY,Bronx,40.8730,-73.8954,y14;NY,Bronx,40.8730,-73.8954,y14;NY,Bronx,40.8730,-73.8954,y14
+CUNY Medgar Evers College|NY,Kings,40.6663,-73.9571,y11;NY,Kings,40.6663,-73.9571,y11;NY,Kings,40.6663,-73.9571,y11;NY,Kings,40.6663,-73.9571,y11
+CUNY New York City College of Technology|NY,Kings,40.6955,-73.9879,y14;NY,Kings,40.6955,-73.9879,y14;NY,Kings,40.6955,-73.9879,y14;NY,Kings,40.6955,-73.9879,y14
+CUNY Queens College|NY,Queens,40.7364,-73.8201,y14;NY,Queens,40.7364,-73.8201,y14;NY,Queens,40.7364,-73.8201,y14;NY,Queens,40.7364,-73.8201,y14
+CUNY Queensborough Community College|NY,Queens,40.7555,-73.7567,y14;NY,Queens,40.7555,-73.7567,y14;NY,Queens,40.7555,-73.7567,y14;NY,Queens,40.7555,-73.7567,y14
+CUNY School of Law|NY,Queens,40.7478,-73.9436,y8;NY,Queens,40.7478,-73.9436,y8;NY,Queens,40.7478,-73.9436,y8;NY,Queens,40.7478,-73.9436,y8
+CUNY Law|NY,Queens,40.7478,-73.9436,y8,CUNY School of Law;NY,Queens,40.7478,-73.9436,y8,CUNY School of Law;NY,Queens,40.7478,-73.9436,y8,CUNY School of Law;NY,Queens,40.7478,-73.9436,y8,CUNY School of Law
+CUNY York College|NY,Queens,40.7016,-73.7963,y13;NY,Queens,40.7016,-73.7963,y13;NY,Queens,40.7016,-73.7963,y13;NY,Queens,40.7016,-73.7963,y13
+Cuyahoga Community College District|OH,Cuyahoga,41.4949,-81.6835,y14;OH,Cuyahoga,41.4949,-81.6835,y14;OH,Cuyahoga,41.4949,-81.6835,y14;OH,Cuyahoga,41.4949,-81.6835,y14
+Curtis Institute of Music|PA,Philadelphia,39.9489,-75.1707,y8;PA,Philadelphia,39.9489,-75.1707,y8;PA,Philadelphia,39.9489,-75.1707,y8;PA,Philadelphia,39.9489,-75.1707,y8
+Cumberland University|TN,Wilson,36.2045,-86.2988,y11;TN,Wilson,36.2045,-86.2988,y11;TN,Wilson,36.2045,-86.2988,y11;TN,Wilson,36.2045,-86.2988,y11
+CUW|WI,Ozaukee,43.2534,-87.9155,y13,Concordia University-Wisconsin;WI,Ozaukee,43.2534,-87.9155,y13,Concordia University-Wisconsin;WI,Ozaukee,43.2534,-87.9155,y13,Concordia University-Wisconsin;WI,Ozaukee,43.2534,-87.9155,y13,Concordia University-Wisconsin
+CUNY Stella and Charles Guttman Community College|NY,New York,40.7528,-73.9841,y11;NY,New York,40.7528,-73.9841,y11;NY,New York,40.7528,-73.9841,y11;NY,New York,40.7528,-73.9841,y11
+CUNY Guttman Community College|NY,New York,40.7528,-73.9841,y11,CUNY Stella and Charles Guttman Community College;NY,New York,40.7528,-73.9841,y11,CUNY Stella and Charles Guttman Community College;NY,New York,40.7528,-73.9841,y11,CUNY Stella and Charles Guttman Community College;NY,New York,40.7528,-73.9841,y11,CUNY Stella and Charles Guttman Community College

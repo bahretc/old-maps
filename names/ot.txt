@@ -12,7 +12,7 @@ Othma|VA,Goochland,37.7726,-77.9797,0
 Otho|AL,Henry,31.6896,-85.1297,0;IA,Webster,42.4247,-94.1502,9;MS,Scott,32.2354,-89.4084,0;OH,Morgan,39.6812,-81.6976,x
 Otia|KY,Monroe,36.6878,-85.5691,0
 Otipalin|AL,Calhoun,33.8001,-86.0611,x
-Otis|CO,Washington,40.1489,-102.9630,9;FL,Duval,30.3094,-81.8951,0;FL,Hillsborough,27.9995,-82.4108,0;IA,Linn,41.9514,-91.6232,0;IN,LaPorte,41.5992,-86.9059,0;KS,Rush,38.5347,-99.0532,8;LA,Rapides,31.2155,-92.7279,0;MA,Berkshire,42.1931,-73.0918,0;ME,Hancock,44.7123,-68.4528,0;MO,New Madrid,36.6134,-89.6034,0;NM,Eddy,32.3512,-104.1686,0;NY,Monroe,43.1648,-77.6450,0;NY,Monroe,43.2587,-77.8783,0;OR,Lincoln,45.0243,-123.9465,0;WI,Lincoln,45.2689,-89.6935,0
+Otis|CO,Washington,40.1489,-102.9630,9;FL,Duval,30.3094,-81.8951,0;FL,Hillsborough,27.9995,-82.4108,0;IA,Linn,41.9514,-91.6232,0;IN,LaPorte,41.5992,-86.9059,0;KS,Rush,38.5347,-99.0532,8;LA,Rapides,31.2155,-92.7279,0;MA,Berkshire,42.1931,-73.0918,0;ME,Hancock,44.7123,-68.4528,0;MO,New Madrid,36.6134,-89.6034,0;NM,Eddy,32.3512,-104.1686,0;NY,Monroe,43.1648,-77.6450,0;NY,Monroe,43.2587,-77.8783,0;OR,Lincoln,45.0243,-123.9465,0;WI,Lincoln,45.2689,-89.6935,0;CA,Los Angeles,33.9566,-118.4166,y11,Otis College of Art and Design;CA,Los Angeles,33.9566,-118.4166,y11,Otis College of Art and Design;CA,Los Angeles,33.9566,-118.4166,y11,Otis College of Art and Design;CA,Los Angeles,33.9566,-118.4166,y11,Otis College of Art and Design
 Otis Chalk|TX,Howard,32.1254,-101.2612,0;TX,Howard,32.1279,-101.2573,0
 Otis Orchards|WA,Spokane,47.7005,-117.1063,0
 Otis Orchards-East Farms|WA,Spokane,47.7049,-117.0851,12
@@ -94,3 +94,19 @@ Ottville|IL,Bureau,41.3481,-89.2587,0
 Ottway|TN,Greene,36.2673,-82.8668,0
 Otway|NC,Carteret,34.7757,-76.5580,0;OH,Scioto,38.8665,-83.1874,6
 Otwell|AR,Craighead,35.7259,-90.8379,0;IN,Pike,38.4548,-87.0922,10
+Otis College of Art and Design|CA,Los Angeles,33.9566,-118.4166,y11;CA,Los Angeles,33.9566,-118.4166,y11;CA,Los Angeles,33.9566,-118.4166,y11;CA,Los Angeles,33.9566,-118.4166,y11
+Otis Art Institute|CA,Los Angeles,33.9566,-118.4166,y11,Otis College of Art and Design;CA,Los Angeles,33.9566,-118.4166,y11,Otis College of Art and Design;CA,Los Angeles,33.9566,-118.4166,y11,Otis College of Art and Design;CA,Los Angeles,33.9566,-118.4166,y11,Otis College of Art and Design
+Otis Parsons|CA,Los Angeles,33.9566,-118.4166,y11,Otis College of Art and Design;CA,Los Angeles,33.9566,-118.4166,y11,Otis College of Art and Design;CA,Los Angeles,33.9566,-118.4166,y11,Otis College of Art and Design;CA,Los Angeles,33.9566,-118.4166,y11,Otis College of Art and Design
+Otero College|CO,Otero,37.9700,-103.5449,y8;CO,Otero,37.9700,-103.5449,y8;CO,Otero,37.9700,-103.5449,y8;CO,Otero,37.9700,-103.5449,y8
+Otero Junior College|CO,Otero,37.9700,-103.5449,y8,Otero College;CO,Otero,37.9700,-103.5449,y8,Otero College;CO,Otero,37.9700,-103.5449,y8,Otero College;CO,Otero,37.9700,-103.5449,y8,Otero College
+Ottawa University-Ottawa|KS,Franklin,38.6032,-95.2642,y8;KS,Franklin,38.6032,-95.2642,y8;KS,Franklin,38.6032,-95.2642,y8;KS,Franklin,38.6032,-95.2642,y8
+Ottawa University-Kansas City|KS,Johnson,38.9321,-94.6355,y8;KS,Johnson,38.9321,-94.6355,y8;KS,Johnson,38.9321,-94.6355,y8;KS,Johnson,38.9321,-94.6355,y8
+Ottawa University - Overland Park|KS,Johnson,38.9321,-94.6355,y8,Ottawa University-Kansas City;KS,Johnson,38.9321,-94.6355,y8,Ottawa University-Kansas City;KS,Johnson,38.9321,-94.6355,y8,Ottawa University-Kansas City;KS,Johnson,38.9321,-94.6355,y8,Ottawa University-Kansas City
+OTC|MO,Greene,37.2165,-93.2800,y14,Ozarks Technical Community College;MO,Greene,37.2165,-93.2800,y14,Ozarks Technical Community College;MO,Greene,37.2165,-93.2800,y14,Ozarks Technical Community College;MO,Greene,37.2165,-93.2800,y14,Ozarks Technical Community College
+Otterbein University|OH,Franklin,40.1253,-82.9364,y11;OH,Franklin,40.1253,-82.9364,y11;OH,Franklin,40.1253,-82.9364,y11;OH,Franklin,40.1253,-82.9364,y11
+O Triple C|OK,Oklahoma,35.3877,-97.5701,y14,Oklahoma City Community College;OK,Oklahoma,35.3877,-97.5701,y14,Oklahoma City Community College;OK,Oklahoma,35.3877,-97.5701,y14,Oklahoma City Community College;OK,Oklahoma,35.3877,-97.5701,y14,Oklahoma City Community College
+O Trip|OK,Oklahoma,35.3877,-97.5701,y14,Oklahoma City Community College;OK,Oklahoma,35.3877,-97.5701,y14,Oklahoma City Community College;OK,Oklahoma,35.3877,-97.5701,y14,Oklahoma City Community College;OK,Oklahoma,35.3877,-97.5701,y14,Oklahoma City Community College
+Ottawa University-Milwaukee|WI,Waukesha,43.0296,-88.1152,y8;WI,Waukesha,43.0296,-88.1152,y8;WI,Waukesha,43.0296,-88.1152,y8;WI,Waukesha,43.0296,-88.1152,y8
+Ottawa University-Online|KS,Johnson,38.9321,-94.6355,y8;KS,Johnson,38.9321,-94.6355,y8;KS,Johnson,38.9321,-94.6355,y8;KS,Johnson,38.9321,-94.6355,y8
+Ottawa University-Surprise|AZ,Maricopa,33.6289,-112.3682,y8;AZ,Maricopa,33.6289,-112.3682,y8;AZ,Maricopa,33.6289,-112.3682,y8;AZ,Maricopa,33.6289,-112.3682,y8
+Oteen Veterans Administration Hospital|NC,Buncombe,35.5910,-82.4849,z9;NC,Buncombe,35.5910,-82.4849,z9;NC,Buncombe,35.5910,-82.4849,z9;NC,Buncombe,35.5910,-82.4849,z9

@@ -94,3 +94,51 @@ Yettem|CA,Tulare,36.4863,-119.2596,6
 Yetter|IA,Calhoun,42.3161,-94.8461,4
 Yettland Park|TN,Sevier,35.8765,-83.5785,0
 Yewed|OK,Alfalfa,36.6823,-98.4101,0
+Yeshiva Ohr Elchonon Chabad West Coast Talmudical Seminary|CA,Los Angeles,34.0855,-118.3466,y8;CA,Los Angeles,34.0855,-118.3466,y8;CA,Los Angeles,34.0855,-118.3466,y8;CA,Los Angeles,34.0855,-118.3466,y8
+Yeshiva of Far Rockaway Derech Ayson Rabbinical Seminary|NY,Queens,40.6005,-73.7439,y8;NY,Queens,40.6005,-73.7439,y8;NY,Queens,40.6005,-73.7439,y8;NY,Queens,40.6005,-73.7439,y8
+Yeshiva Karlin Stolin|NY,Kings,40.6249,-73.9834,y8;NY,Kings,40.6249,-73.9834,y8;NY,Kings,40.6249,-73.9834,y8;NY,Kings,40.6249,-73.9834,y8
+Yeshiva Derech Chaim|NY,Kings,40.6369,-73.9798,y8;NY,Kings,40.6369,-73.9798,y8;NY,Kings,40.6369,-73.9798,y8;NY,Kings,40.6369,-73.9798,y8
+Yeshiva of Nitra Rabbinical College|NY,Orange,41.3537,-74.2559,y8;NY,Orange,41.3537,-74.2559,y8;NY,Orange,41.3537,-74.2559,y8;NY,Orange,41.3537,-74.2559,y8
+Yeshivath Shaar Hatorah|NY,Queens,40.7040,-73.8350,y8;NY,Queens,40.7040,-73.8350,y8;NY,Queens,40.7040,-73.8350,y8;NY,Queens,40.7040,-73.8350,y8
+Yeshiva University|NY,New York,40.8506,-73.9299,y13;NY,New York,40.8506,-73.9299,y13;NY,New York,40.8506,-73.9299,y13;NY,New York,40.8506,-73.9299,y13
+Yeshivath Viznitz|NY,Rockland,41.1147,-74.0702,y11;NY,Rockland,41.1147,-74.0702,y11;NY,Rockland,41.1147,-74.0702,y11;NY,Rockland,41.1147,-74.0702,y11
+Yeshivath Zichron Moshe|NY,Sullivan,41.7305,-74.6218,y8;NY,Sullivan,41.7305,-74.6218,y8;NY,Sullivan,41.7305,-74.6218,y8;NY,Sullivan,41.7305,-74.6218,y8
+Yeshivath Beth Moshe|PA,Lackawanna,41.3949,-75.6562,y8;PA,Lackawanna,41.3949,-75.6562,y8;PA,Lackawanna,41.3949,-75.6562,y8;PA,Lackawanna,41.3949,-75.6562,y8
+Yeshiva Gedolah of Greater Detroit|MI,Oakland,42.4719,-83.2008,y8;MI,Oakland,42.4719,-83.2008,y8;MI,Oakland,42.4719,-83.2008,y8;MI,Oakland,42.4719,-83.2008,y8
+Yeshivah Gedolah Rabbinical College|FL,Miami-Dade,25.7824,-80.1413,y8;FL,Miami-Dade,25.7824,-80.1413,y8;FL,Miami-Dade,25.7824,-80.1413,y8;FL,Miami-Dade,25.7824,-80.1413,y8
+Yeshiva Gedolah Imrei Yosef D'spinka|NY,Kings,40.6285,-73.9923,y8;NY,Kings,40.6285,-73.9923,y8;NY,Kings,40.6285,-73.9923,y8;NY,Kings,40.6285,-73.9923,y8
+Yeshivas Novominsk|NY,Kings,40.6234,-73.9900,y8;NY,Kings,40.6234,-73.9900,y8;NY,Kings,40.6234,-73.9900,y8;NY,Kings,40.6234,-73.9900,y8
+Yeshiva D'monsey Rabbinical College|NY,Rockland,41.1142,-74.0647,y8;NY,Rockland,41.1142,-74.0647,y8;NY,Rockland,41.1142,-74.0647,y8;NY,Rockland,41.1142,-74.0647,y8
+Yeshiva of the Telshe Alumni|NY,Bronx,40.8967,-73.9111,y8;NY,Bronx,40.8967,-73.9111,y8;NY,Bronx,40.8967,-73.9111,y8;NY,Bronx,40.8967,-73.9111,y8
+Yeshiva College of the Nations Capital|MD,Montgomery,39.0424,-77.0306,y8;MD,Montgomery,39.0424,-77.0306,y8;MD,Montgomery,39.0424,-77.0306,y8;MD,Montgomery,39.0424,-77.0306,y8
+Yeshiva Shaarei Torah of Rockland|NY,Rockland,41.1236,-74.0902,y8;NY,Rockland,41.1236,-74.0902,y8;NY,Rockland,41.1236,-74.0902,y8;NY,Rockland,41.1236,-74.0902,y8
+Yeshivas Be'er Yitzchok|NJ,Union,40.6825,-74.2133,y8;NJ,Union,40.6825,-74.2133,y8;NJ,Union,40.6825,-74.2133,y8;NJ,Union,40.6825,-74.2133,y8
+Yeshiva Toras Chaim|NJ,Ocean,40.0987,-74.1821,y8;NJ,Ocean,40.0987,-74.1821,y8;NJ,Ocean,40.0987,-74.1821,y8;NJ,Ocean,40.0987,-74.1821,y8
+Yeshiva of Machzikai Hadas|NY,Kings,40.6361,-73.9906,y8;NY,Kings,40.6361,-73.9906,y8;NY,Kings,40.6361,-73.9906,y8;NY,Kings,40.6361,-73.9906,y8
+Yeshiva Gedolah Zichron Leyma|NJ,Union,40.6992,-74.2684,y8;NJ,Union,40.6992,-74.2684,y8;NJ,Union,40.6992,-74.2684,y8;NJ,Union,40.6992,-74.2684,y8
+Yeshiva Gedolah Kesser Torah|NY,Rockland,41.1248,-74.0686,y8;NY,Rockland,41.1248,-74.0686,y8;NY,Rockland,41.1248,-74.0686,y8;NY,Rockland,41.1248,-74.0686,y8
+Yeshiva Yesodei Hatorah|NJ,Ocean,40.0659,-74.2020,y8;NJ,Ocean,40.0659,-74.2020,y8;NJ,Ocean,40.0659,-74.2020,y8;NJ,Ocean,40.0659,-74.2020,y8
+Yeshiva Ohr Yisrael|NY,Kings,40.6136,-73.9440,y8;NY,Kings,40.6136,-73.9440,y8;NY,Kings,40.6136,-73.9440,y8;NY,Kings,40.6136,-73.9440,y8
+Yeshiva Gedola Ohr Yisrael|NY,Kings,40.6136,-73.9440,y8,Yeshiva Ohr Yisrael;NY,Kings,40.6136,-73.9440,y8,Yeshiva Ohr Yisrael;NY,Kings,40.6136,-73.9440,y8,Yeshiva Ohr Yisrael;NY,Kings,40.6136,-73.9440,y8,Yeshiva Ohr Yisrael
+Yeshiva Sholom Shachna|NY,Kings,40.6275,-73.9734,y8;NY,Kings,40.6275,-73.9734,y8;NY,Kings,40.6275,-73.9734,y8;NY,Kings,40.6275,-73.9734,y8
+Yeshiva Zichron Aryeh|NY,Queens,40.6061,-73.7644,y8;NY,Queens,40.6061,-73.7644,y8;NY,Queens,40.6061,-73.7644,y8;NY,Queens,40.6061,-73.7644,y8
+Yeshiva Gedolah Shaarei Shmuel|NJ,Ocean,40.0910,-74.1976,y8;NJ,Ocean,40.0910,-74.1976,y8;NJ,Ocean,40.0910,-74.1976,y8;NJ,Ocean,40.0910,-74.1976,y8
+Yeshiva Shaar Ephraim|NY,Rockland,41.1169,-74.0609,y8;NY,Rockland,41.1169,-74.0609,y8;NY,Rockland,41.1169,-74.0609,y8;NY,Rockland,41.1169,-74.0609,y8
+Yeshiva Bais Aharon|NJ,Ocean,40.1010,-74.2031,y8;NJ,Ocean,40.1010,-74.2031,y8;NJ,Ocean,40.1010,-74.2031,y8;NJ,Ocean,40.1010,-74.2031,y8
+Yeshiva Ohr Naftoli|NY,Orange,41.4570,-74.0463,y8;NY,Orange,41.4570,-74.0463,y8;NY,Orange,41.4570,-74.0463,y8;NY,Orange,41.4570,-74.0463,y8
+Yeshiva Kollel Tifereth Elizer|NY,Kings,40.6371,-73.9922,y8;NY,Kings,40.6371,-73.9922,y8;NY,Kings,40.6371,-73.9922,y8;NY,Kings,40.6371,-73.9922,y8
+Yeshiva Gedolah Tiferes Boruch|NJ,Somerset,40.6196,-74.4346,y8;NJ,Somerset,40.6196,-74.4346,y8;NJ,Somerset,40.6196,-74.4346,y8;NJ,Somerset,40.6196,-74.4346,y8
+Yeshiva Chemdas Hatorah|NJ,Ocean,40.0635,-74.2293,y8;NJ,Ocean,40.0635,-74.2293,y8;NJ,Ocean,40.0635,-74.2293,y8;NJ,Ocean,40.0635,-74.2293,y8
+Yeshiva Gedolah Keren Hatorah|NJ,Monmouth,40.1093,-74.1844,y8;NJ,Monmouth,40.1093,-74.1844,y8;NJ,Monmouth,40.1093,-74.1844,y8;NJ,Monmouth,40.1093,-74.1844,y8
+Yeshiva Gedolah of Cliffwood|NJ,Monmouth,40.4422,-74.2242,y8;NJ,Monmouth,40.4422,-74.2242,y8;NJ,Monmouth,40.4422,-74.2242,y8;NJ,Monmouth,40.4422,-74.2242,y8
+Yeshivas Emek Hatorah|NJ,Ocean,40.1125,-74.2321,y8;NJ,Ocean,40.1125,-74.2321,y8;NJ,Ocean,40.1125,-74.2321,y8;NJ,Ocean,40.1125,-74.2321,y8
+Yeshiva Gedola Tiferes Yerachmiel|NJ,Monmouth,40.1037,-74.1944,y8;NJ,Monmouth,40.1037,-74.1944,y8;NJ,Monmouth,40.1037,-74.1944,y8;NJ,Monmouth,40.1037,-74.1944,y8
+Yeshiva of Ocean|NY,Ulster,41.7330,-74.5017,y8;NY,Ulster,41.7330,-74.5017,y8;NY,Ulster,41.7330,-74.5017,y8;NY,Ulster,41.7330,-74.5017,y8
+Yeshiva Aleksander|NY,Kings,40.6242,-73.9948,y8,Congregation Talmidei Mesivta Tiferes Shmiel Aleksander;NY,Kings,40.6242,-73.9948,y8,Congregation Talmidei Mesivta Tiferes Shmiel Aleksander;NY,Kings,40.6242,-73.9948,y8,Congregation Talmidei Mesivta Tiferes Shmiel Aleksander;NY,Kings,40.6242,-73.9948,y8,Congregation Talmidei Mesivta Tiferes Shmiel Aleksander
+Yeshivat Hechal Shemuel|NY,Kings,40.6109,-73.9559,y8;NY,Kings,40.6109,-73.9559,y8;NY,Kings,40.6109,-73.9559,y8;NY,Kings,40.6109,-73.9559,y8
+Yeshiva Gedolah of Woodlake Village|NJ,Ocean,40.0997,-74.1696,y8;NJ,Ocean,40.0997,-74.1696,y8;NJ,Ocean,40.0997,-74.1696,y8;NJ,Ocean,40.0997,-74.1696,y8
+Yeshiva Ohr Zechariah|NJ,Ocean,40.0997,-74.1696,y8,Yeshiva Gedolah of Woodlake Village;NJ,Ocean,40.0997,-74.1696,y8,Yeshiva Gedolah of Woodlake Village;NJ,Ocean,40.0997,-74.1696,y8,Yeshiva Gedolah of Woodlake Village;NJ,Ocean,40.0997,-74.1696,y8,Yeshiva Gedolah of Woodlake Village
+Yeshiva Gedola Tiferes Yaakov Yitzchok|NJ,Ocean,40.0565,-74.2230,y8;NJ,Ocean,40.0565,-74.2230,y8;NJ,Ocean,40.0565,-74.2230,y8;NJ,Ocean,40.0565,-74.2230,y8
+Yeshiva Yesoda Hatorah Vetz Chaim|NY,Kings,40.7070,-73.9610,y8;NY,Kings,40.7070,-73.9610,y8;NY,Kings,40.7070,-73.9610,y8;NY,Kings,40.7070,-73.9610,y8
+Yeshiva of Kasho|NY,Kings,40.6713,-74.0002,y8;NY,Kings,40.6713,-74.0002,y8;NY,Kings,40.6713,-74.0002,y8;NY,Kings,40.6713,-74.0002,y8
+Yeshivas Sanz Klauzenburg|NY,Kings,40.6327,-73.9901,y8;NY,Kings,40.6327,-73.9901,y8;NY,Kings,40.6327,-73.9901,y8;NY,Kings,40.6327,-73.9901,y8

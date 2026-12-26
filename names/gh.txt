@@ -2,10 +2,11 @@ Gheen|MN,St. Louis,47.9680,-92.8082,0;MO,Butler,36.5995,-90.5840,0
 Gheen Corner|MN,St. Louis,47.9641,-92.8291,0
 Gheens|LA,Lafourche,29.6794,-90.4626,0
 Ghennes Heights|PA,Washington,40.1540,-79.9395,0
-Ghent|KY,Carroll,38.7376,-85.0583,9;ME,Waldo,44.3362,-69.2000,0;MN,Lyon,44.5127,-95.8911,9;NY,Columbia,42.3293,-73.6157,10;OH,Summit,41.1584,-81.6368,0;PA,Bradford,41.8631,-76.4394,0;VA,Norfolk (city),36.8626,-76.3008,0;VA,Roanoke (city),37.2640,-79.9734,0;WV,Raleigh,37.6171,-81.1148,10
+Ghent|KY,Carroll,38.7376,-85.0583,9;ME,Waldo,44.3362,-69.2000,0;MN,Lyon,44.5127,-95.8911,9;NY,Columbia,42.3293,-73.6157,10;OH,Summit,41.1584,-81.6368,0;PA,Bradford,41.8631,-76.4394,0;VA,Norfolk (city),36.8626,-76.3008,0;VA,Roanoke (city),37.2640,-79.9734,0;WV,Raleigh,37.6171,-81.1148,10;NC,Craven,35.1048,-77.0615,z9;NC,Craven,35.1048,-77.0615,z9;VA,Norfolk (city),36.8567,-76.2969,z9;NC,Craven,35.1048,-77.0615,z9;VA,Norfolk (city),36.8567,-76.2969,z9;NC,Craven,35.1048,-77.0615,z9;VA,Norfolk (city),36.8567,-76.2969,z9
 Ghermanville|MO,Iron,37.6489,-90.6701,0
 Ghio Scholl Station|NC,Scotland,34.8168,-79.6509,0
 Gholson|MS,Noxubee,32.9365,-88.7339,0;TX,McLennan,31.7010,-97.2164,10
 Gholsonville|VA,Brunswick,36.6476,-77.8953,0
 Gholston Stand Crossroads|GA,Madison,34.0929,-83.1457,0
 Ghormley|OH,Fayette,39.4095,-83.3788,x
+GHC|GA,Floyd,34.1698,-85.2074,y13,Georgia Highlands College;WA,Grays Harbor,46.9539,-123.8031,y11,Grays Harbor College;GA,Floyd,34.1698,-85.2074,y13,Georgia Highlands College;WA,Grays Harbor,46.9539,-123.8031,y11,Grays Harbor College;GA,Floyd,34.1698,-85.2074,y13,Georgia Highlands College;WA,Grays Harbor,46.9539,-123.8031,y11,Grays Harbor College;GA,Floyd,34.1698,-85.2074,y13,Georgia Highlands College;WA,Grays Harbor,46.9539,-123.8031,y11,Grays Harbor College

@@ -52,3 +52,8 @@ Aguila|AZ,Maricopa,33.9428,-113.1741,10
 Aguilar|CO,Las Animas,37.4028,-104.6533,9
 Aguilares|TX,Webb,27.4486,-99.0873,8
 Aguilares Acres Colonia|TX,Webb,27.4522,-99.0923,0
+Agnes Scott College|GA,DeKalb,33.7693,-84.2955,y11;GA,DeKalb,33.7693,-84.2955,y11;GA,DeKalb,33.7693,-84.2955,y11;GA,DeKalb,33.7693,-84.2955,y11
+AGMU|FL,Orange,28.4822,-81.3084,y13,Ana G. Mendez University;FL,Orange,28.4822,-81.3084,y13,Ana G. Mendez University;FL,Orange,28.4822,-81.3084,y13,Ana G. Mendez University;FL,Orange,28.4822,-81.3084,y13,Ana G. Mendez University
+Agape College of Business and Science|CA,Fresno,36.7413,-119.7879,y8;CA,Fresno,36.7413,-119.7879,y8;CA,Fresno,36.7413,-119.7879,y8;CA,Fresno,36.7413,-119.7879,y8
+Agora University|VA,Fairfax,38.7751,-77.2659,y8;VA,Fairfax,38.7751,-77.2659,y8;VA,Fairfax,38.7751,-77.2659,y8;VA,Fairfax,38.7751,-77.2659,y8
+Agricultural & Technical College of NC|NC,Guilford,36.0747,-79.7772,z9;NC,Guilford,36.0747,-79.7772,z9;NC,Guilford,36.0747,-79.7772,z9;NC,Guilford,36.0747,-79.7772,z9

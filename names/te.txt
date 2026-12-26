@@ -342,7 +342,7 @@ Terre du Lac|MO,St. Francois,37.9117,-90.6254,12
 Terrebonne|MN,Red Lake,47.8325,-96.1334,0;OR,Deschutes,44.3529,-121.1778,9
 Terrebonne Parish|LA,,29.338,-90.838,c
 Terrel Hills|NY,Saratoga,43.1425,-73.6611,0
-Terrell|FL,Hernando,28.5606,-82.1626,0;GA,Bibb,32.8143,-83.5188,0;GA,Worth,31.6180,-83.7452,0;MO,Christian,37.0828,-93.4191,0;MS,Jefferson Davis,31.5993,-89.7317,0;NC,Catawba,35.5893,-80.9781,0;TN,Weakley,36.3851,-88.9440,0;TX,Kaufman,32.7360,-96.2753,14;UT,Salt Lake,40.6219,-111.8883,0
+Terrell|FL,Hernando,28.5606,-82.1626,0;GA,Bibb,32.8143,-83.5188,0;GA,Worth,31.6180,-83.7452,0;MO,Christian,37.0828,-93.4191,0;MS,Jefferson Davis,31.5993,-89.7317,0;NC,Catawba,35.5893,-80.9781,0;TN,Weakley,36.3851,-88.9440,0;TX,Kaufman,32.7360,-96.2753,14;UT,Salt Lake,40.6219,-111.8883,0;NC,Catawba,35.5911,-80.9769,z9;NC,Catawba,35.5911,-80.9769,z9;NC,Lincoln,35.5597,-80.9770,z9;NC,Catawba,35.5911,-80.9769,z9;NC,Lincoln,35.5597,-80.9770,z9;NC,Catawba,35.5911,-80.9769,z9;NC,Lincoln,35.5597,-80.9770,z9
 Terrell County|GA,,31.777,-84.437,c;TX,,30.225,-102.076,c
 Terrell Crossroad|SC,Williamsburg,33.8452,-79.8778,0
 Terrell Heights|GA,Bartow,34.1529,-84.8110,0
@@ -440,3 +440,55 @@ Texline|TX,Dallam,36.3778,-103.0241,9
 Texola|KY,Estill,37.6537,-83.8713,0;OK,Beckham,35.2192,-99.9912,5
 Texon|TX,Reagan,31.2249,-101.6896,0
 Texroy|TX,Hutchinson,35.6345,-101.2963,0
+Tech|AR,Pope,35.2961,-93.1372,y13,Arkansas Tech University;LA,Lincoln,32.5283,-92.6500,y14,Louisiana Tech University;TN,Putnam,36.1748,-85.5040,y14,Tennessee Technological University;AR,Pope,35.2961,-93.1372,y13,Arkansas Tech University;LA,Lincoln,32.5283,-92.6500,y14,Louisiana Tech University;TN,Putnam,36.1748,-85.5040,y14,Tennessee Technological University;AR,Pope,35.2961,-93.1372,y13,Arkansas Tech University;LA,Lincoln,32.5283,-92.6500,y14,Louisiana Tech University;TN,Putnam,36.1748,-85.5040,y14,Tennessee Technological University;AR,Pope,35.2961,-93.1372,y13,Arkansas Tech University;LA,Lincoln,32.5283,-92.6500,y14,Louisiana Tech University;TN,Putnam,36.1748,-85.5040,y14,Tennessee Technological University
+Teacher's Institute|IL,Cook,42.0101,-87.7609,y8,Hebrew Theological College;IL,Cook,42.0101,-87.7609,y8,Hebrew Theological College;IL,Cook,42.0101,-87.7609,y8,Hebrew Theological College;IL,Cook,42.0101,-87.7609,y8,Hebrew Theological College
+Telshe Yeshiva-Chicago|IL,Cook,41.9755,-87.7176,y8;IL,Cook,41.9755,-87.7176,y8;IL,Cook,41.9755,-87.7176,y8;IL,Cook,41.9755,-87.7176,y8
+TESU|NJ,Mercer,40.2205,-74.7686,y13,Thomas Edison State University;NJ,Mercer,40.2205,-74.7686,y13,Thomas Edison State University;NJ,Mercer,40.2205,-74.7686,y13,Thomas Edison State University;NJ,Mercer,40.2205,-74.7686,y13,Thomas Edison State University
+Teachers College at Columbia University|NY,New York,40.8102,-73.9602,y11;NY,New York,40.8102,-73.9602,y11;NY,New York,40.8102,-73.9602,y11;NY,New York,40.8102,-73.9602,y11
+Teachers College|NY,New York,40.8102,-73.9602,y11,Teachers College at Columbia University;NY,New York,40.8102,-73.9602,y11,Teachers College at Columbia University;NY,New York,40.8102,-73.9602,y11,Teachers College at Columbia University;NY,New York,40.8102,-73.9602,y11,Teachers College at Columbia University
+Technical Institute of Alamance|NC,Alamance,36.0667,-79.3577,y11,Alamance Community College;NC,Alamance,36.0667,-79.3577,y11,Alamance Community College;NC,Alamance,36.0667,-79.3577,y11,Alamance Community College;NC,Alamance,36.0667,-79.3577,y11,Alamance Community College
+Telshe Yeshiva|OH,Cuyahoga,41.5935,-81.4853,y8,Rabbinical College Telshe;OH,Cuyahoga,41.5935,-81.4853,y8,Rabbinical College Telshe;OH,Cuyahoga,41.5935,-81.4853,y8,Rabbinical College Telshe;OH,Cuyahoga,41.5935,-81.4853,y8,Rabbinical College Telshe
+Terra State Community College|OH,Sandusky,41.3541,-83.1578,y11;OH,Sandusky,41.3541,-83.1578,y11;OH,Sandusky,41.3541,-83.1578,y11;OH,Sandusky,41.3541,-83.1578,y11
+Terra Community College|OH,Sandusky,41.3541,-83.1578,y11,Terra State Community College;OH,Sandusky,41.3541,-83.1578,y11,Terra State Community College;OH,Sandusky,41.3541,-83.1578,y11,Terra State Community College;OH,Sandusky,41.3541,-83.1578,y11,Terra State Community College
+Terra Technical College|OH,Sandusky,41.3541,-83.1578,y11,Terra State Community College;OH,Sandusky,41.3541,-83.1578,y11,Terra State Community College;OH,Sandusky,41.3541,-83.1578,y11,Terra State Community College;OH,Sandusky,41.3541,-83.1578,y11,Terra State Community College
+Temple University|PA,Philadelphia,39.9805,-75.1569,y15;PA,Philadelphia,39.9805,-75.1569,y15;PA,Philadelphia,39.9805,-75.1569,y15;PA,Philadelphia,39.9805,-75.1569,y15
+Technical College of the Lowcountry|SC,Beaufort,32.4202,-80.6895,y11;SC,Beaufort,32.4202,-80.6895,y11;SC,Beaufort,32.4202,-80.6895,y11;SC,Beaufort,32.4202,-80.6895,y11
+Tennessee Wesleyan University|TN,McMinn,35.4463,-84.5927,y11;TN,McMinn,35.4463,-84.5927,y11;TN,McMinn,35.4463,-84.5927,y11;TN,McMinn,35.4463,-84.5927,y11
+Tennessee State University|TN,Davidson,36.1663,-86.8283,y13;TN,Davidson,36.1663,-86.8283,y13;TN,Davidson,36.1663,-86.8283,y13;TN,Davidson,36.1663,-86.8283,y13
+Tennessee Technological University|TN,Putnam,36.1748,-85.5040,y14;TN,Putnam,36.1748,-85.5040,y14;TN,Putnam,36.1748,-85.5040,y14;TN,Putnam,36.1748,-85.5040,y14
+Tennessee Tech University|TN,Putnam,36.1748,-85.5040,y14,Tennessee Technological University;TN,Putnam,36.1748,-85.5040,y14,Tennessee Technological University;TN,Putnam,36.1748,-85.5040,y14,Tennessee Technological University;TN,Putnam,36.1748,-85.5040,y14,Tennessee Technological University
+Tennessee Tech|TN,Putnam,36.1748,-85.5040,y14,Tennessee Technological University;TN,Putnam,36.1748,-85.5040,y14,Tennessee Technological University;TN,Putnam,36.1748,-85.5040,y14,Tennessee Technological University;TN,Putnam,36.1748,-85.5040,y14,Tennessee Technological University
+Tenn Tech|TN,Putnam,36.1748,-85.5040,y14,Tennessee Technological University;TN,Putnam,36.1748,-85.5040,y14,Tennessee Technological University;TN,Putnam,36.1748,-85.5040,y14,Tennessee Technological University;TN,Putnam,36.1748,-85.5040,y14,Tennessee Technological University
+Texas A & M University-Corpus Christi|TX,Nueces,27.7137,-97.3239,y14;TX,Nueces,27.7137,-97.3239,y14;TX,Nueces,27.7137,-97.3239,y14;TX,Nueces,27.7137,-97.3239,y14
+Texas A&M University-Texarkana|TX,Bowie,33.4905,-94.1036,y11;TX,Bowie,33.4905,-94.1036,y11;TX,Bowie,33.4905,-94.1036,y11;TX,Bowie,33.4905,-94.1036,y11
+Texas A & M International University|TX,Webb,27.5712,-99.4360,y13;TX,Webb,27.5712,-99.4360,y13;TX,Webb,27.5712,-99.4360,y13;TX,Webb,27.5712,-99.4360,y13
+Texas Southmost College|TX,Cameron,25.8996,-97.4922,y13;TX,Cameron,25.8996,-97.4922,y13;TX,Cameron,25.8996,-97.4922,y13;TX,Cameron,25.8996,-97.4922,y13
+Texas State University|TX,Hays,29.8889,-97.9430,y15;TX,Hays,29.8889,-97.9430,y15;TX,Hays,29.8889,-97.9430,y15;TX,Hays,29.8889,-97.9430,y15
+Texas State|TX,Hays,29.8889,-97.9430,y15,Texas State University;TX,Hays,29.8889,-97.9430,y15,Texas State University;TX,Hays,29.8889,-97.9430,y15,Texas State University;TX,Hays,29.8889,-97.9430,y15,Texas State University
+Texas State University-San Marcos|TX,Hays,29.8889,-97.9430,y15,Texas State University;TX,Hays,29.8889,-97.9430,y15,Texas State University;TX,Hays,29.8889,-97.9430,y15,Texas State University;TX,Hays,29.8889,-97.9430,y15,Texas State University
+Texas State San Marcos|TX,Hays,29.8889,-97.9430,y15,Texas State University;TX,Hays,29.8889,-97.9430,y15,Texas State University;TX,Hays,29.8889,-97.9430,y15,Texas State University;TX,Hays,29.8889,-97.9430,y15,Texas State University
+Texans|TX,Erath,32.2178,-98.2190,y14,Tarleton State University;TX,Erath,32.2178,-98.2190,y14,Tarleton State University;TX,Erath,32.2178,-98.2190,y14,Tarleton State University;TX,Erath,32.2178,-98.2190,y14,Tarleton State University
+Temple College|TX,Bell,31.0707,-97.3505,y13;TX,Bell,31.0707,-97.3505,y13;TX,Bell,31.0707,-97.3505,y13;TX,Bell,31.0707,-97.3505,y13
+Temple Junior College|TX,Bell,31.0707,-97.3505,y13,Temple College;TX,Bell,31.0707,-97.3505,y13,Temple College;TX,Bell,31.0707,-97.3505,y13,Temple College;TX,Bell,31.0707,-97.3505,y13,Temple College
+Texarkana College|TX,Bowie,33.4419,-94.0780,y11;TX,Bowie,33.4419,-94.0780,y11;TX,Bowie,33.4419,-94.0780,y11;TX,Bowie,33.4419,-94.0780,y11
+Texas A&M University-Kingsville|TX,Kleberg,27.5252,-97.8824,y13;TX,Kleberg,27.5252,-97.8824,y13;TX,Kleberg,27.5252,-97.8824,y13;TX,Kleberg,27.5252,-97.8824,y13
+Texas A&M-Kingsville|TX,Kleberg,27.5252,-97.8824,y13,Texas A&M University-Kingsville;TX,Kleberg,27.5252,-97.8824,y13,Texas A&M University-Kingsville;TX,Kleberg,27.5252,-97.8824,y13,Texas A&M University-Kingsville;TX,Kleberg,27.5252,-97.8824,y13,Texas A&M University-Kingsville
+Texas A&M University-College Station|TX,Brazos,30.6187,-96.3365,y15;TX,Brazos,30.6187,-96.3365,y15;TX,Brazos,30.6187,-96.3365,y15;TX,Brazos,30.6187,-96.3365,y15
+Texas A&M University|TX,Brazos,30.6187,-96.3365,y15,Texas A&M University-College Station;TX,Brazos,30.6187,-96.3365,y15,Texas A&M University-College Station;TX,Brazos,30.6187,-96.3365,y15,Texas A&M University-College Station;TX,Brazos,30.6187,-96.3365,y15,Texas A&M University-College Station
+Texas Chiropractic College Foundation Inc|TX,Harris,29.6637,-95.1501,y8;TX,Harris,29.6637,-95.1501,y8;TX,Harris,29.6637,-95.1501,y8;TX,Harris,29.6637,-95.1501,y8
+Texas Christian University|TX,Tarrant,32.7096,-97.3648,y14;TX,Tarrant,32.7096,-97.3648,y14;TX,Tarrant,32.7096,-97.3648,y14;TX,Tarrant,32.7096,-97.3648,y14
+Texas College|TX,Smith,32.3746,-95.3125,y8;TX,Smith,32.3746,-95.3125,y8;TX,Smith,32.3746,-95.3125,y8;TX,Smith,32.3746,-95.3125,y8
+Texas College of Osteopathic Medicine|TX,Tarrant,32.7499,-97.3691,y11,University of North Texas Health Science Center;TX,Tarrant,32.7499,-97.3691,y11,University of North Texas Health Science Center;TX,Tarrant,32.7499,-97.3691,y11,University of North Texas Health Science Center;TX,Tarrant,32.7499,-97.3691,y11,University of North Texas Health Science Center
+Texas Lutheran University|TX,Guadalupe,29.5733,-97.9827,y11;TX,Guadalupe,29.5733,-97.9827,y11;TX,Guadalupe,29.5733,-97.9827,y11;TX,Guadalupe,29.5733,-97.9827,y11
+Texas Southern University|TX,Harris,29.7210,-95.3611,y13;TX,Harris,29.7210,-95.3611,y13;TX,Harris,29.7210,-95.3611,y13;TX,Harris,29.7210,-95.3611,y13
+Texas Tech University|TX,Lubbock,33.5834,-101.8748,y15;TX,Lubbock,33.5834,-101.8748,y15;TX,Lubbock,33.5834,-101.8748,y15;TX,Lubbock,33.5834,-101.8748,y15
+Texas Wesleyan University|TX,Tarrant,32.7330,-97.2796,y11;TX,Tarrant,32.7330,-97.2796,y11;TX,Tarrant,32.7330,-97.2796,y11;TX,Tarrant,32.7330,-97.2796,y11
+Texas Woman's University|TX,Denton,33.2262,-97.1278,y14;TX,Denton,33.2262,-97.1278,y14;TX,Denton,33.2262,-97.1278,y14;TX,Denton,33.2262,-97.1278,y14
+Texas Tech University Health Sciences Center|TX,Lubbock,33.5893,-101.8919,y13;TX,Lubbock,33.5893,-101.8919,y13;TX,Lubbock,33.5893,-101.8919,y13;TX,Lubbock,33.5893,-101.8919,y13
+TESC|WA,Thurston,47.0738,-122.9775,y11,Evergreen State College;WA,Thurston,47.0738,-122.9775,y11,Evergreen State College;WA,Thurston,47.0738,-122.9775,y11,Evergreen State College;WA,Thurston,47.0738,-122.9775,y11,Evergreen State College
+TechMission|MO,Jackson,39.1012,-94.5695,y8,City Vision University;MO,Jackson,39.1012,-94.5695,y8,City Vision University;MO,Jackson,39.1012,-94.5695,y8,City Vision University;MO,Jackson,39.1012,-94.5695,y8,City Vision University
+Texas A&M University-San Antonio|TX,Bexar,29.3048,-98.5242,y13;TX,Bexar,29.3048,-98.5242,y13;TX,Bexar,29.3048,-98.5242,y13;TX,Bexar,29.3048,-98.5242,y13
+Texas A&M University-Central Texas|TX,Bell,31.0534,-97.7752,y11;TX,Bell,31.0534,-97.7752,y11;TX,Bell,31.0534,-97.7752,y11;TX,Bell,31.0534,-97.7752,y11
+Texas State Technical College|TX,McLennan,31.6393,-97.0847,y14;TX,McLennan,31.6393,-97.0847,y14;TX,McLennan,31.6393,-97.0847,y14;TX,McLennan,31.6393,-97.0847,y14
+Teachers College of San Joaquin|CA,San Joaquin,37.9087,-121.2315,y8;CA,San Joaquin,37.9087,-121.2315,y8;CA,San Joaquin,37.9087,-121.2315,y8;CA,San Joaquin,37.9087,-121.2315,y8
+Texas Tech University Health Sciences Center-El Paso|TX,El Paso,31.7719,-106.4312,y8;TX,El Paso,31.7719,-106.4312,y8;TX,El Paso,31.7719,-106.4312,y8;TX,El Paso,31.7719,-106.4312,y8

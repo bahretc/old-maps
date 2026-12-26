@@ -195,7 +195,7 @@ Halcom|KY,Elliott,38.0759,-82.9666,0
 Halcon|CA,Orange,33.8272,-118.0284,0
 Halcott Center|NY,Greene,42.1884,-74.4913,0
 Halcottsville|NY,Delaware,42.2084,-74.6010,0
-Halcyon|AL,Montgomery,32.3585,-86.1736,0;CA,San Luis Obispo,35.1033,-120.5957,0;LA,De Soto,31.9402,-93.7168,x;MO,Dent,37.4764,-91.3829,0;WV,Logan,37.9798,-82.0937,0
+Halcyon|AL,Montgomery,32.3585,-86.1736,0;CA,San Luis Obispo,35.1033,-120.5957,0;LA,De Soto,31.9402,-93.7168,x;MO,Dent,37.4764,-91.3829,0;WV,Logan,37.9798,-82.0937,0;CA,San Luis Obispo,35.1024,-120.5963,z9;CA,San Luis Obispo,35.1024,-120.5963,z9;CA,San Luis Obispo,35.1024,-120.5963,z9
 Halcyon Bluff|GA,Chatham,31.9799,-81.1093,0
 Halcyon Gate|MD,Baltimore,39.4009,-76.6966,0
 Halcyon Park|NY,Westchester,40.9242,-73.7856,0
@@ -285,7 +285,7 @@ Halfway Pond|MA,Plymouth,41.8423,-70.5364,0
 Halfway Town|TN,Monroe,35.5367,-84.0846,x
 Hali Acres|FL,Hillsborough,27.9362,-82.3745,0
 Hali Murk|AZ,Pima,32.0012,-112.2943,0
-Halifax|GA,Camden,30.9650,-81.6982,0;KY,Allen,36.8284,-86.2422,0;MA,Plymouth,41.9912,-70.8620,0;MO,St. Francois,38.0120,-90.4898,0;NC,Halifax,36.3285,-77.5894,7;OH,Miami,40.0601,-84.1837,0;PA,Dauphin,40.4681,-76.9319,10;VA,Halifax,36.7660,-78.9283,10;VT,Windham,42.7698,-72.7454,0
+Halifax|GA,Camden,30.9650,-81.6982,0;KY,Allen,36.8284,-86.2422,0;MA,Plymouth,41.9912,-70.8620,0;MO,St. Francois,38.0120,-90.4898,0;NC,Halifax,36.3285,-77.5894,7;OH,Miami,40.0601,-84.1837,0;PA,Dauphin,40.4681,-76.9319,10;VA,Halifax,36.7660,-78.9283,10;VT,Windham,42.7698,-72.7454,0;NC,Halifax,36.3311,-77.5870,z9;NC,Halifax,36.3311,-77.5870,z9;NC,Halifax,36.3311,-77.5870,z9;NC,Halifax,36.3311,-77.5870,z9
 Halifax Beach|MA,Plymouth,42.0001,-70.8523,0
 Halifax County|NC,,36.257,-77.652,c;VA,,36.767,-78.937,c
 Halifax Crossing|NC,Nash,35.9582,-77.8719,0
@@ -455,14 +455,14 @@ Hametown|OH,Summit,40.9951,-81.6679,0;PA,York,39.7984,-76.6791,0
 Hamil|AR,Randolph,36.4031,-91.0654,0
 Hamill|SD,Tripp,43.5947,-99.6815,10
 Hamillville|TN,Hamilton,35.1245,-85.2327,0
-Hamilton|AL,Marion,34.1423,-87.9886,13;AR,Garland,34.7048,-93.1332,0;AR,Lonoke,34.6220,-91.7193,0;CO,Moffat,40.3672,-107.6131,0;GA,Harris,32.7579,-84.8749,11;IA,Marion,41.1692,-92.9033,7;IL,Hancock,40.3964,-91.3390,11;IN,Boone,39.9750,-86.2547,x;IN,Clinton,40.3448,-86.6181,0;IN,Madison,40.1231,-85.7850,0;IN,St. Joseph,41.7323,-86.4781,0;IN,Steuben,41.5337,-84.9127,11;KS,Greenwood,37.9795,-96.1642,7;KY,Boone,38.8834,-84.7816,0;LA,West Feliciana,30.8027,-91.3118,0;MA,Essex,42.6362,-70.8431,0;MA,Worcester,42.2562,-71.7676,0;MD,Baltimore,39.3223,-76.5222,0;MD,Baltimore (city),39.3565,-76.5569,0;MI,Allegan,42.6772,-86.0061,0;MN,Fillmore,43.7616,-92.4485,0;MO,Caldwell,39.7436,-93.9983,11;MS,Benton,34.9168,-89.0540,0;MS,Monroe,33.7404,-88.4112,11;MT,Ravalli,46.2469,-114.1604,12;NC,Martin,35.9446,-77.2097,8;ND,Pembina,48.8086,-97.4529,5;NJ,Monmouth,40.2071,-74.0813,0;NJ,Somerset,40.5062,-74.6202,0;NV,White Pine,39.2530,-115.4864,0;NY,Madison,42.8270,-75.5446,12;OH,Butler,39.3995,-84.5613,16;OH,Monroe,39.7651,-81.2412,0;OR,Grant,44.7404,-119.3091,0;PA,Jefferson,40.9242,-79.0809,0;PA,Northumberland,40.8573,-76.7705,0;RI,Washington,41.5484,-71.4412,0;TN,Sullivan,36.4987,-82.2615,0;TX,Hamilton,31.7038,-98.1239,12;VA,Cumberland,37.6590,-78.1250,0;VA,Dinwiddie,37.0293,-77.6053,0;VA,Loudoun,39.1343,-77.6625,9;WA,Skagit,48.5215,-121.9893,8;WI,Fond du Lac,43.6975,-88.4587,x;WI,Ozaukee,43.2842,-87.9718,0;WV,Fayette,38.0207,-81.2484,x;WV,Fayette,38.0215,-81.2632,0
+Hamilton|AL,Marion,34.1423,-87.9886,13;AR,Garland,34.7048,-93.1332,0;AR,Lonoke,34.6220,-91.7193,0;CO,Moffat,40.3672,-107.6131,0;GA,Harris,32.7579,-84.8749,11;IA,Marion,41.1692,-92.9033,7;IL,Hancock,40.3964,-91.3390,11;IN,Boone,39.9750,-86.2547,x;IN,Clinton,40.3448,-86.6181,0;IN,Madison,40.1231,-85.7850,0;IN,St. Joseph,41.7323,-86.4781,0;IN,Steuben,41.5337,-84.9127,11;KS,Greenwood,37.9795,-96.1642,7;KY,Boone,38.8834,-84.7816,0;LA,West Feliciana,30.8027,-91.3118,0;MA,Essex,42.6362,-70.8431,0;MA,Worcester,42.2562,-71.7676,0;MD,Baltimore,39.3223,-76.5222,0;MD,Baltimore (city),39.3565,-76.5569,0;MI,Allegan,42.6772,-86.0061,0;MN,Fillmore,43.7616,-92.4485,0;MO,Caldwell,39.7436,-93.9983,11;MS,Benton,34.9168,-89.0540,0;MS,Monroe,33.7404,-88.4112,11;MT,Ravalli,46.2469,-114.1604,12;NC,Martin,35.9446,-77.2097,8;ND,Pembina,48.8086,-97.4529,5;NJ,Monmouth,40.2071,-74.0813,0;NJ,Somerset,40.5062,-74.6202,0;NV,White Pine,39.2530,-115.4864,0;NY,Madison,42.8270,-75.5446,12;OH,Butler,39.3995,-84.5613,16;OH,Monroe,39.7651,-81.2412,0;OR,Grant,44.7404,-119.3091,0;PA,Jefferson,40.9242,-79.0809,0;PA,Northumberland,40.8573,-76.7705,0;RI,Washington,41.5484,-71.4412,0;TN,Sullivan,36.4987,-82.2615,0;TX,Hamilton,31.7038,-98.1239,12;VA,Cumberland,37.6590,-78.1250,0;VA,Dinwiddie,37.0293,-77.6053,0;VA,Loudoun,39.1343,-77.6625,9;WA,Skagit,48.5215,-121.9893,8;WI,Fond du Lac,43.6975,-88.4587,x;WI,Ozaukee,43.2842,-87.9718,0;WV,Fayette,38.0207,-81.2484,x;WV,Fayette,38.0215,-81.2632,0;NC,Martin,35.9459,-77.2070,z9;NC,Martin,35.9459,-77.2070,z9;NC,Martin,35.9459,-77.2070,z9;NC,Martin,35.9459,-77.2070,z9
 Hamilton Acres|UT,Salt Lake,40.5105,-111.9452,0
 Hamilton Beach|MA,Plymouth,41.7434,-70.7120,0;NY,Queens,40.6523,-73.8274,0
 Hamilton Branch|CA,Plumas,40.2749,-121.0914,9
 Hamilton Camp|KS,Cherokee,37.2645,-94.9044,x
 Hamilton Center|NY,Madison,42.7898,-75.4957,0
 Hamilton City|CA,Glenn,39.7427,-122.0136,8
-Hamilton College|NY,Oneida,43.0527,-75.4077,8
+Hamilton College|NY,Oneida,43.0527,-75.4077,8;NY,Oneida,43.0502,-75.4082,y11;NY,Oneida,43.0502,-75.4082,y11;NY,Oneida,43.0502,-75.4082,y11;NY,Oneida,43.0502,-75.4082,y11
 Hamilton Corner|AZ,Maricopa,33.2478,-111.8412,0;ID,Payette,43.9527,-116.7724,0
 Hamilton Corners|IL,Whiteside,41.7075,-89.9662,0
 Hamilton County|FL,,30.496,-82.948,c;IA,,42.384,-93.707,c;IL,,38.082,-88.539,c;IN,,40.072,-86.052,c;KS,,37.999,-101.791,c;NE,,40.873,-98.023,c;NY,,43.661,-74.497,c;OH,,39.196,-84.543,c;TN,,35.181,-85.165,c;TX,,31.705,-98.111,c
@@ -473,7 +473,7 @@ Hamilton Dome|WY,Hot Springs,43.7733,-108.5757,0
 Hamilton Estates|IL,Lake,42.1806,-88.0959,0;NC,Transylvania,35.2265,-82.6254,0
 Hamilton Forest|NC,Guilford,36.0962,-79.8595,0
 Hamilton Heath|FL,Hillsborough,28.0186,-82.4496,0
-Hamilton Heights|MO,St. Louis (city),38.6681,-90.2786,0;NY,New York,40.8244,-73.9500,0;PA,Franklin,39.9581,-77.6794,0;SC,Pickens,34.8051,-82.6087,0;UT,Salt Lake,40.5066,-111.9397,0
+Hamilton Heights|MO,St. Louis (city),38.6681,-90.2786,0;NY,New York,40.8244,-73.9500,0;PA,Franklin,39.9581,-77.6794,0;SC,Pickens,34.8051,-82.6087,0;UT,Salt Lake,40.5066,-111.9397,0;NY,New York,40.8231,-73.9473,z9;NY,New York,40.8234,-73.9481,z9;NY,New York,40.8234,-73.9481,z9;NY,New York,40.8234,-73.9481,z9
 Hamilton Hills|FL,Hillsborough,27.9545,-82.1138,0;IN,Hamilton,39.9286,-86.0536,0;NC,Guilford,36.0821,-79.8736,0;NC,Rockingham,36.5182,-79.7739,0
 Hamilton Junction|WA,Skagit,48.5265,-122.0068,0
 Hamilton Lakes|NC,Guilford,36.0832,-79.8534,0
@@ -504,7 +504,7 @@ Hamlin County|SD,,44.674,-97.188,c
 Hamlin Hill Estates|FL,Hillsborough,28.0304,-82.3151,0
 Hamlin Hills|VA,Stafford,38.3183,-77.4324,0
 Hamlin Lake|MI,Mason,44.0225,-86.4556,0
-Hamlin Park|IL,Cook,41.9403,-87.6792,0
+Hamlin Park|IL,Cook,41.9403,-87.6792,0;NY,Erie,42.9266,-78.8465,z9;NY,Erie,42.9266,-78.8465,z9;NY,Erie,42.9266,-78.8465,z9
 Hamlin Station|PA,McKean,41.7109,-78.3945,0
 Hamlin Town|TN,Claiborne,36.5659,-83.9344,0
 Hamlin Valley|UT,Iron,37.9983,-113.9697,0
@@ -1217,7 +1217,7 @@ Harrell Place|ID,Twin Falls,42.0774,-114.7862,0
 Harrells|NC,Sampson,34.7277,-78.2011,7;TX,Newton,30.6655,-93.8307,0
 Harrells Mill|NC,Hertford,36.3857,-76.9047,0;VA,Sussex,36.7749,-77.3914,0
 Harrells Still|GA,Grady,31.0119,-84.3549,0
-Harrellsville|NC,Hertford,36.3027,-76.7925,6
+Harrellsville|NC,Hertford,36.3027,-76.7925,6;NC,Hertford,36.3020,-76.7906,z9;NC,Hertford,36.3020,-76.7906,z9;NC,Hertford,36.3020,-76.7906,z9;NC,Hertford,36.3020,-76.7906,z9
 Harrelson|MO,Cass,38.7689,-94.4913,0
 Harrelsonville Crossroads|NC,Columbus,34.2546,-78.7092,0
 Harrican|TN,Grundy,35.5084,-85.7041,x
@@ -1410,7 +1410,7 @@ Hartwell|AR,Madison,36.1204,-93.8019,0;GA,Hart,34.3529,-82.9321,12;IN,Pike,38.32
 Hartwell Courts|SC,Spartanburg,34.9371,-81.9243,0
 Hartwell Junction|IN,Pike,38.3606,-87.1408,0
 Hartwellville|VT,Essex,44.6467,-71.8931,0
-Hartwick|IA,Poweshiek,41.7847,-92.3435,7;NY,Otsego,42.6598,-75.0488,11
+Hartwick|IA,Poweshiek,41.7847,-92.3435,7;NY,Otsego,42.6598,-75.0488,11;NY,Otsego,42.6623,-75.0500,z9;NY,Otsego,42.6623,-75.0500,z9;NY,Otsego,42.6623,-75.0500,z9
 Hartwick Seminary|NY,Otsego,42.6431,-74.9654,10
 Hartwood|NY,Sullivan,41.5354,-74.6977,0;OH,Tuscarawas,40.2787,-81.4840,0;VA,Stafford,38.4023,-77.5653,0
 Hartwood Club|NY,Sullivan,41.5043,-74.7243,0
@@ -1493,7 +1493,7 @@ Hashan Chuchg|AZ,Pima,31.5673,-111.7729,0
 Hashtown|IN,Greene,39.0250,-86.9245,8
 Hashuqua|MS,Noxubee,32.9946,-88.8062,x
 Hasima|TX,Brazoria,29.0283,-95.7744,0
-Haskell|AR,Saline,34.5015,-92.6366,12;IN,LaPorte,41.4839,-86.9020,0;MT,Granite,46.6130,-113.0442,x;NJ,Passaic,41.0284,-74.2960,0;OK,Muskogee,35.8204,-95.6741,11;TX,Haskell,33.1576,-99.7337,12;VA,Washington,36.6479,-82.1924,0
+Haskell|AR,Saline,34.5015,-92.6366,12;IN,LaPorte,41.4839,-86.9020,0;MT,Granite,46.6130,-113.0442,x;NJ,Passaic,41.0284,-74.2960,0;OK,Muskogee,35.8204,-95.6741,11;TX,Haskell,33.1576,-99.7337,12;VA,Washington,36.6479,-82.1924,0;KS,Douglas,38.9388,-95.2329,y8,Haskell Indian Nations University;KS,Douglas,38.9388,-95.2329,y8,Haskell Indian Nations University;KS,Douglas,38.9388,-95.2329,y8,Haskell Indian Nations University;KS,Douglas,38.9388,-95.2329,y8,Haskell Indian Nations University
 Haskell Corner|ME,Androscoggin,44.0776,-70.2914,0
 Haskell County|KS,,37.562,-100.871,c;OK,,35.225,-95.117,c;TX,,33.178,-99.730,c
 Haskell Creek Homesites|CA,Sierra,39.6346,-120.5527,0
@@ -1657,7 +1657,7 @@ Haver Hill|MD,Baltimore,39.4048,-76.5522,0
 Haver Hills|VA,Fairfax,38.9640,-77.2805,0
 Haverfield|PA,Chester,40.1851,-75.5681,0
 Haverford|DE,New Castle,39.7834,-75.6941,0;MD,Baltimore,39.4421,-76.6219,0;PA,Montgomery,40.0132,-75.2944,0
-Haverford College|PA,Delaware,40.0093,-75.3074,8
+Haverford College|PA,Delaware,40.0093,-75.3074,8;PA,Delaware,40.0075,-75.3052,y11;PA,Delaware,40.0075,-75.3052,y11;PA,Delaware,40.0075,-75.3052,y11;PA,Delaware,40.0075,-75.3052,y11
 Haverford Village|PA,Delaware,40.0035,-75.3033,0
 Haverhill|FL,Palm Beach,26.6912,-80.1200,11;IA,Marshall,41.9450,-92.9608,7;KS,Butler,37.6856,-96.8831,0;MA,Essex,42.7762,-71.0773,16;NH,Grafton,44.0345,-72.0640,0;OH,Scioto,38.5848,-82.8321,0
 Haverling Heights|NY,Steuben,42.3495,-77.3155,0
@@ -1798,7 +1798,7 @@ Haydenville|MA,Hampshire,42.3751,-72.7009,0;MN,Lac qui Parle,45.0094,-96.3098,0;
 Haydite|MO,Platte,39.4975,-94.8019,0
 Haydraw|SD,Meade,44.4450,-102.7218,0
 Hayes|AL,Henry,31.5029,-85.0727,0;CA,Los Angeles,34.0742,-118.0228,0;GA,Hall,34.3570,-83.8180,0;IL,Douglas,39.8625,-88.2812,0;KY,Pendleton,38.6487,-84.3658,0;LA,Calcasieu,30.1088,-92.9202,11;NC,Durham,35.9726,-78.8642,0;SD,Stanley,44.3703,-101.0215,0;VA,Gloucester,37.2782,-76.5038,0;WA,Clark,45.9315,-122.6773,0;WI,Oconto,44.9997,-88.4229,0
-Hayes Barton|NC,Wake,35.8040,-78.6503,0
+Hayes Barton|NC,Wake,35.8040,-78.6503,0;NC,Wake,35.8026,-78.6483,z9;NC,Wake,35.8026,-78.6483,z9;NC,Wake,35.8026,-78.6483,z9;NC,Wake,35.8026,-78.6483,z9
 Hayes Center|NE,Hayes,40.5108,-101.0196,8
 Hayes Colony|OH,Delaware,40.3187,-83.0857,0
 Hayes Corner|NH,Strafford,43.4084,-71.0245,0
@@ -1825,7 +1825,7 @@ Haymaker|PA,McKean,41.9981,-78.4114,0
 Haymakertown|VA,Botetourt,37.4662,-79.9706,0
 Haymarket|VA,Prince William,38.8121,-77.6364,11
 Haymond|KY,Letcher,37.1807,-82.6874,0;TX,Brewster,30.1438,-103.0193,0
-Haymount|NC,Cumberland,35.0568,-78.9003,0;VA,Caroline,38.2037,-77.2522,0
+Haymount|NC,Cumberland,35.0568,-78.9003,0;VA,Caroline,38.2037,-77.2522,0;NC,Cumberland,35.0573,-78.8889,z9;NC,Cumberland,35.0573,-78.8889,z9;NC,Cumberland,35.0573,-78.8889,z9;NC,Cumberland,35.0573,-78.8889,z9
 Hayne|KS,Seward,37.1006,-100.8040,0;NC,Sampson,34.9810,-78.5900,0;SC,Newberry,34.3129,-81.4301,x
 Hayne Station|SC,Spartanburg,34.9632,-81.9609,0
 Hayner|GA,Glynn,31.1622,-81.7232,0
@@ -1933,3 +1933,63 @@ Hazleton Station|PA,Luzerne,40.9534,-75.9683,0
 Hazlettville|DE,Kent,39.1165,-75.6422,0
 Hazny|MT,Garfield,47.4786,-107.5432,x
 Hazzard Landing|DE,Sussex,38.8104,-75.2135,0
+Harding University|AR,White,35.2474,-91.7261,y11;AR,White,35.2474,-91.7261,y11;AR,White,35.2474,-91.7261,y11;AR,White,35.2474,-91.7261,y11
+Haven University|CA,Orange,33.7774,-117.9394,y8;CA,Orange,33.7774,-117.9394,y8;CA,Orange,33.7774,-117.9394,y8;CA,Orange,33.7774,-117.9394,y8
+Hartnell College|CA,Monterey,36.6751,-121.6661,y14;CA,Monterey,36.6751,-121.6661,y14;CA,Monterey,36.6751,-121.6661,y14;CA,Monterey,36.6751,-121.6661,y14
+Harvey Mudd College|CA,Los Angeles,34.1065,-117.7098,y8;CA,Los Angeles,34.1065,-117.7098,y8;CA,Los Angeles,34.1065,-117.7098,y8;CA,Los Angeles,34.1065,-117.7098,y8
+Harbor College|CA,Los Angeles,33.7858,-118.2835,y13,Los Angeles Harbor College;CA,Los Angeles,33.7858,-118.2835,y13,Los Angeles Harbor College;CA,Los Angeles,33.7858,-118.2835,y13,Los Angeles Harbor College;CA,Los Angeles,33.7858,-118.2835,y13,Los Angeles Harbor College
+Hartford International University for Religion and Peace|CT,Capitol,41.7699,-72.7078,y8;CT,Capitol,41.7699,-72.7078,y8;CT,Capitol,41.7699,-72.7078,y8;CT,Capitol,41.7699,-72.7078,y8
+HACS|CT,Lower Connecticut River Valley,41.6068,-72.6479,y8,Holy Apostles College and Seminary;CT,Lower Connecticut River Valley,41.6068,-72.6479,y8,Holy Apostles College and Seminary;CT,Lower Connecticut River Valley,41.6068,-72.6479,y8,Holy Apostles College and Seminary;CT,Lower Connecticut River Valley,41.6068,-72.6479,y8,Holy Apostles College and Seminary
+Hawaii Pacific University|HI,,21.3103,-157.8596,y11;HI,,21.3103,-157.8596,y11;HI,,21.3103,-157.8596,y11;HI,,21.3103,-157.8596,y11
+Harper College|IL,Cook,42.0818,-88.0728,y14,William Rainey Harper College;IL,Cook,42.0818,-88.0728,y14,William Rainey Harper College;IL,Cook,42.0818,-88.0728,y14,William Rainey Harper College;IL,Cook,42.0818,-88.0728,y14,William Rainey Harper College
+Hanover College|IN,Jefferson,38.7156,-85.4601,y11;IN,Jefferson,38.7156,-85.4601,y11;IN,Jefferson,38.7156,-85.4601,y11;IN,Jefferson,38.7156,-85.4601,y11
+Hawkeye Community College|IA,Black Hawk,42.4300,-92.3306,y13;IA,Black Hawk,42.4300,-92.3306,y13;IA,Black Hawk,42.4300,-92.3306,y13;IA,Black Hawk,42.4300,-92.3306,y13
+Haskell Indian Nations University|KS,Douglas,38.9388,-95.2329,y8;KS,Douglas,38.9388,-95.2329,y8;KS,Douglas,38.9388,-95.2329,y8;KS,Douglas,38.9388,-95.2329,y8
+Hazard Community and Technical College|KY,Perry,37.2349,-83.1756,y11;KY,Perry,37.2349,-83.1756,y11;KY,Perry,37.2349,-83.1756,y11;KY,Perry,37.2349,-83.1756,y11
+Hagerstown Community College|MD,Washington,39.6310,-77.6674,y13;MD,Washington,39.6310,-77.6674,y13;MD,Washington,39.6310,-77.6674,y13;MD,Washington,39.6310,-77.6674,y13
+Harford Community College|MD,Harford,39.5613,-76.2828,y13;MD,Harford,39.5613,-76.2828,y13;MD,Harford,39.5613,-76.2828,y13;MD,Harford,39.5613,-76.2828,y13
+Hampshire College|MA,Hampshire,42.3259,-72.5315,y8;MA,Hampshire,42.3259,-72.5315,y8;MA,Hampshire,42.3259,-72.5315,y8;MA,Hampshire,42.3259,-72.5315,y8
+Harvard University|MA,Middlesex,42.3745,-71.1183,y15;MA,Middlesex,42.3745,-71.1183,y15;MA,Middlesex,42.3745,-71.1183,y15;MA,Middlesex,42.3745,-71.1183,y15
+Hamline University|MN,Ramsey,44.9662,-93.1645,y11;MN,Ramsey,44.9662,-93.1645,y11;MN,Ramsey,44.9662,-93.1645,y11;MN,Ramsey,44.9662,-93.1645,y11
+Hazelden Betty Ford Graduate School|MN,Chisago,45.3753,-92.8053,y8;MN,Chisago,45.3753,-92.8053,y8;MN,Chisago,45.3753,-92.8053,y8;MN,Chisago,45.3753,-92.8053,y8
+Hannibal-LaGrange University|MO,Marion,39.7290,-91.3909,y8;MO,Marion,39.7290,-91.3909,y8;MO,Marion,39.7290,-91.3909,y8;MO,Marion,39.7290,-91.3909,y8
+Harris-Stowe State University|MO,St. Louis (city),38.6317,-90.2243,y11;MO,St. Louis (city),38.6317,-90.2243,y11;MO,St. Louis (city),38.6317,-90.2243,y11;MO,St. Louis (city),38.6317,-90.2243,y11
+Harris-Stowe State College|MO,St. Louis (city),38.6317,-90.2243,y11,Harris-Stowe State University;MO,St. Louis (city),38.6317,-90.2243,y11,Harris-Stowe State University;MO,St. Louis (city),38.6317,-90.2243,y11,Harris-Stowe State University;MO,St. Louis (city),38.6317,-90.2243,y11,Harris-Stowe State University
+Hastings College|NE,Adams,40.5902,-98.3744,y8;NE,Adams,40.5902,-98.3744,y8;NE,Adams,40.5902,-98.3744,y8;NE,Adams,40.5902,-98.3744,y8
+Hartwick College|NY,Otsego,42.4576,-75.0720,y11;NY,Otsego,42.4576,-75.0720,y11;NY,Otsego,42.4576,-75.0720,y11;NY,Otsego,42.4576,-75.0720,y11
+Halifax Community College|NC,Halifax,36.4277,-77.6177,y11;NC,Halifax,36.4277,-77.6177,y11;NC,Halifax,36.4277,-77.6177,y11;NC,Halifax,36.4277,-77.6177,y11
+Haywood Community College|NC,Haywood,35.5259,-82.9279,y11;NC,Haywood,35.5259,-82.9279,y11;NC,Haywood,35.5259,-82.9279,y11;NC,Haywood,35.5259,-82.9279,y11
+Harcum College|PA,Montgomery,40.0226,-75.3148,y8;PA,Montgomery,40.0226,-75.3148,y8;PA,Montgomery,40.0226,-75.3148,y8;PA,Montgomery,40.0226,-75.3148,y8
+Harrisburg Area Community College|PA,Dauphin,40.2968,-76.8864,y14;PA,Dauphin,40.2968,-76.8864,y14;PA,Dauphin,40.2968,-76.8864,y14;PA,Dauphin,40.2968,-76.8864,y14
+HACC|PA,Dauphin,40.2968,-76.8864,y14,Harrisburg Area Community College;PA,Dauphin,40.2968,-76.8864,y14,Harrisburg Area Community College;PA,Dauphin,40.2968,-76.8864,y14,Harrisburg Area Community College;PA,Dauphin,40.2968,-76.8864,y14,Harrisburg Area Community College
+Hallmark University|TX,Bexar,29.4669,-98.6858,y8;TX,Bexar,29.4669,-98.6858,y8;TX,Bexar,29.4669,-98.6858,y8;TX,Bexar,29.4669,-98.6858,y8
+Hardin-Simmons University|TX,Taylor,32.4764,-99.7356,y11;TX,Taylor,32.4764,-99.7356,y11;TX,Taylor,32.4764,-99.7356,y11;TX,Taylor,32.4764,-99.7356,y11
+Hardin-Simmons|TX,Taylor,32.4764,-99.7356,y11,Hardin-Simmons University;TX,Taylor,32.4764,-99.7356,y11,Hardin-Simmons University;TX,Taylor,32.4764,-99.7356,y11,Hardin-Simmons University;TX,Taylor,32.4764,-99.7356,y11,Hardin-Simmons University
+Hampden-Sydney College|VA,Prince Edward,37.2406,-78.4642,y8;VA,Prince Edward,37.2406,-78.4642,y8;VA,Prince Edward,37.2406,-78.4642,y8;VA,Prince Edward,37.2406,-78.4642,y8
+Hampden-Sydney|VA,Prince Edward,37.2406,-78.4642,y8,Hampden-Sydney College;VA,Prince Edward,37.2406,-78.4642,y8,Hampden-Sydney College;VA,Prince Edward,37.2406,-78.4642,y8,Hampden-Sydney College;VA,Prince Edward,37.2406,-78.4642,y8,Hampden-Sydney College
+Hampton University|VA,Hampton (city),37.0199,-76.3392,y11;VA,Hampton (city),37.0199,-76.3392,y11;VA,Hampton (city),37.0199,-76.3392,y11;VA,Hampton (city),37.0199,-76.3392,y11
+Hawaii Community College|HI,,19.7048,-155.0697,y11;HI,,19.7048,-155.0697,y11;HI,,19.7048,-155.0697,y11;HI,,19.7048,-155.0697,y11
+Hawaii CC|HI,,19.7048,-155.0697,y11,Hawaii Community College;HI,,19.7048,-155.0697,y11,Hawaii Community College;HI,,19.7048,-155.0697,y11,Hawaii Community College;HI,,19.7048,-155.0697,y11,Hawaii Community College
+HawCC|HI,,19.7048,-155.0697,y11,Hawaii Community College;HI,,19.7048,-155.0697,y11,Hawaii Community College;HI,,19.7048,-155.0697,y11,Hawaii Community College;HI,,19.7048,-155.0697,y11,Hawaii Community College
+Harrisburg University of Science and Technology|PA,Dauphin,40.2619,-76.8803,y11;PA,Dauphin,40.2619,-76.8803,y11;PA,Dauphin,40.2619,-76.8803,y11;PA,Dauphin,40.2619,-76.8803,y11
+Hackensack Meridian School of Medicine|NJ,Passaic,40.8339,-74.1551,y8;NJ,Passaic,40.8339,-74.1551,y8;NJ,Passaic,40.8339,-74.1551,y8;NJ,Passaic,40.8339,-74.1551,y8
+Hawaii Tokai International College|HI,,21.3576,-158.0589,y8;HI,,21.3576,-158.0589,y8;HI,,21.3576,-158.0589,y8;HI,,21.3576,-158.0589,y8
+Hans Rees' Sons Tannery|NC,Buncombe,35.5772,-82.5670,z9;NC,Buncombe,35.5772,-82.5670,z9;NC,Buncombe,35.5772,-82.5670,z9;NC,Buncombe,35.5772,-82.5670,z9
+Hardenbergh/Rhinelander|NY,New York,40.7817,-73.9543,z9;NY,New York,40.7817,-73.9543,z9;NY,New York,40.7817,-73.9543,z9;NY,New York,40.7817,-73.9543,z9
+Hamilton Heights/Sugar Hill|NY,New York,40.8257,-73.9443,z9;NY,New York,40.8257,-73.9443,z9;NY,New York,40.8257,-73.9443,z9;NY,New York,40.8257,-73.9443,z9
+Hamilton Heights/Sugar Hill Northeast|NY,New York,40.8287,-73.9409,z9;NY,New York,40.8287,-73.9409,z9;NY,New York,40.8287,-73.9409,z9;NY,New York,40.8287,-73.9409,z9
+Hamilton Heights/Sugar Hill Northwest|NY,New York,40.8294,-73.9426,z9;NY,New York,40.8294,-73.9426,z9;NY,New York,40.8294,-73.9426,z9;NY,New York,40.8294,-73.9426,z9
+Hagemann Ranch|CA,Alameda,37.6817,-121.7976,z9;CA,Alameda,37.6817,-121.7976,z9;CA,Alameda,37.6817,-121.7976,z9
+Hakone|CA,Santa Clara,37.2537,-122.0428,z9;CA,Santa Clara,37.2537,-122.0428,z9;CA,Santa Clara,37.2537,-122.0428,z9
+Hamilton Army Air Field Discontiguous|CA,Marin,38.0521,-122.5105,z9;CA,Marin,38.0521,-122.5105,z9;CA,Marin,38.0521,-122.5105,z9
+Harrison and Fifteenth Sts.|CA,Alameda,37.8039,-122.2675,z9;CA,Alameda,37.8039,-122.2675,z9;CA,Alameda,37.8039,-122.2675,z9
+Harding Circle|FL,Sarasota,27.3191,-82.5769,z9;FL,Sarasota,27.3191,-82.5769,z9;FL,Sarasota,27.3191,-82.5769,z9
+Hamilton Village|NY,Madison,42.8241,-75.5426,z9;NY,Madison,42.8241,-75.5426,z9;NY,Madison,42.8241,-75.5426,z9
+Hamlet of Schuyler Falls|NY,Clinton,44.6270,-73.5593,z9;NY,Clinton,44.6270,-73.5593,z9;NY,Clinton,44.6270,-73.5593,z9
+Hamlet of Warrensburgh|NY,Warren,43.4949,-73.7864,z9;NY,Warren,43.4949,-73.7864,z9;NY,Warren,43.4949,-73.7864,z9
+Hand-Hale|NY,Essex,44.2155,-73.5882,z9;NY,Essex,44.2155,-73.5882,z9;NY,Essex,44.2155,-73.5882,z9
+Hanover Square|NY,Onondaga,43.0505,-76.1506,z9;NY,Chemung,42.1677,-76.8209,z9;NY,Onondaga,43.0505,-76.1506,z9;NY,Chemung,42.1677,-76.8209,z9;NY,Onondaga,43.0505,-76.1506,z9;NY,Chemung,42.1677,-76.8209,z9
+Halifax Triangle and Downtown|VA,Petersburg (city),37.2256,-77.4034,z9;VA,Petersburg (city),37.2256,-77.4034,z9;VA,Petersburg (city),37.2256,-77.4034,z9
+Hampton Downtown|VA,Hampton (city),37.0263,-76.3449,z9;VA,Hampton (city),37.0263,-76.3449,z9;VA,Hampton (city),37.0263,-76.3449,z9
+Hanover County Courthouse|VA,Hanover,37.7623,-77.3666,z9;VA,Hanover,37.7623,-77.3666,z9;VA,Hanover,37.7623,-77.3666,z9
+Harrisonburg Downtown|VA,Harrisonburg (city),38.4470,-78.8688,z9;VA,Harrisonburg (city),38.4470,-78.8688,z9;VA,Harrisonburg (city),38.4470,-78.8688,z9

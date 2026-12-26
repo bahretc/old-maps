@@ -36,7 +36,7 @@ Sod|WV,Lincoln,38.2443,-81.8762,0
 Soda Bay|CA,Lake,39.0010,-122.7892,10
 Soda Butte|WY,Park,44.8777,-110.1532,x
 Soda Hill|NC,Watauga,36.2762,-81.6376,0
-Soda Springs|CA,Mendocino,39.0241,-123.3158,0;CA,Mendocino,39.4227,-123.4342,0;CA,Nevada,39.3232,-120.3799,8;CA,Placer,39.2471,-120.3252,0;CA,Tulare,36.0391,-118.7581,0;ID,Caribou,42.6544,-111.6047,12;MT,Yellowstone,45.5655,-108.2723,0;TX,Caldwell,29.7188,-97.5992,0
+Soda Springs|CA,Mendocino,39.0241,-123.3158,0;CA,Mendocino,39.4227,-123.4342,0;CA,Nevada,39.3232,-120.3799,8;CA,Placer,39.2471,-120.3252,0;CA,Tulare,36.0391,-118.7581,0;ID,Caribou,42.6544,-111.6047,12;MT,Yellowstone,45.5655,-108.2723,0;TX,Caldwell,29.7188,-97.5992,0;CA,San Bernardino,35.1450,-116.1042,z9;CA,San Bernardino,35.1450,-116.1042,z9;CA,San Bernardino,35.1450,-116.1042,z9
 Soda Valley|AR,Faulkner,35.2587,-92.3604,0
 Sodak Mill|MT,Beaverhead,45.4283,-112.6009,0
 Sodaville|NV,Mineral,38.3410,-118.1029,0;OR,Linn,44.4846,-122.8718,9
@@ -59,7 +59,7 @@ Soft Shell|KY,Knott,37.4023,-82.9421,0
 Soggy Bottom Acres|FL,Hillsborough,28.0831,-82.1075,0
 Sogn|MN,Goodhue,44.4064,-92.9280,0
 Soham|NM,San Miguel,35.4156,-105.4942,10
-Soho|NY,New York,40.7229,-73.9988,0;PA,Allegheny,40.4376,-79.9826,0
+Soho|NY,New York,40.7229,-73.9988,0;PA,Allegheny,40.4376,-79.9826,0;NY,New York,40.7235,-73.9994,z9;NY,New York,40.7235,-73.9994,z9;NY,New York,40.7235,-73.9994,z9
 Sohon|MT,Mineral,47.4427,-115.7029,0
 Soileau|LA,Allen,30.5891,-92.6549,0;LA,St. Landry,30.6513,-92.1168,0
 Sokol Camp|MI,Berrien,41.8156,-86.7217,0
@@ -165,7 +165,7 @@ Somersetin|NJ,Somerset,40.7401,-74.5763,0
 Somersett Town|MD,Somerset,38.1504,-75.7697,x
 Somersville|CA,Contra Costa,37.9569,-121.8644,0;CT,Capitol,41.9829,-72.4879,0
 Somersworth|NH,Strafford,43.2618,-70.8653,14
-Somerton|AZ,Yuma,32.5964,-114.7097,14;OH,Belmont,39.9012,-81.1368,0;PA,Philadelphia,40.1234,-75.0149,0;VA,Suffolk (city),36.5682,-76.7513,0
+Somerton|AZ,Yuma,32.5964,-114.7097,14;OH,Belmont,39.9012,-81.1368,0;PA,Philadelphia,40.1234,-75.0149,0;VA,Suffolk (city),36.5682,-76.7513,0;VA,Suffolk (city),36.5715,-76.7504,z9;VA,Suffolk (city),36.5715,-76.7504,z9;VA,Suffolk (city),36.5715,-76.7504,z9
 Somerton Estate|PA,Bucks,40.1414,-75.0034,0
 Somerton Forge|PA,Bucks,40.1446,-75.0022,0
 Somervell County|TX,,32.222,-97.774,c
@@ -201,7 +201,7 @@ Sonoita|AZ,Santa Cruz,31.6795,-110.6554,13
 Sonoma|AL,Etowah,34.0751,-85.9027,0;CA,Sonoma,38.2919,-122.4580,13;MD,Montgomery,39.0012,-77.1136,0;MI,Calhoun,42.2328,-85.2280,0;NC,Haywood,35.4709,-82.8849,x;TX,Ellis,32.3404,-96.6100,0
 Sonoma County|CA,,38.525,-122.923,c
 Sonoma Heights|FL,Hillsborough,28.0409,-82.4523,0
-Sonoma State University|CA,Sonoma,38.3406,-122.6729,8
+Sonoma State University|CA,Sonoma,38.3406,-122.6729,8;CA,Sonoma,38.3403,-122.6771,y13;CA,Sonoma,38.3403,-122.6771,y13;CA,Sonoma,38.3403,-122.6771,y13;CA,Sonoma,38.3403,-122.6771,y13
 Sonoma Vista|CA,Sonoma,38.3102,-122.5103,0
 Sonora|AR,Washington,36.1654,-94.0449,0;AZ,Pinal,33.1653,-110.9959,0;CA,Tuolumne,37.9841,-120.3821,12;IL,Hancock,40.4942,-91.3549,x;KY,Hardin,37.5242,-85.8930,9;MO,Atchison,40.4981,-95.6594,0;MS,Chickasaw,33.8451,-88.9992,0;ND,Richland,46.0666,-96.7415,0;NY,Steuben,42.3340,-77.1666,0;OH,Muskingum,39.9842,-81.9043,0;TX,Sutton,30.5668,-100.6434,11
 Sonora Hills|CA,Tuolumne,37.9769,-120.3663,0
@@ -383,7 +383,7 @@ South Bolivar|NY,Allegany,42.0059,-78.1153,0
 South Bolton|MA,Worcester,42.3968,-71.6051,0
 South Bombay|NY,Franklin,44.8900,-74.5544,0
 South Bosque|TX,McLennan,31.4818,-97.2881,0
-South Boston|IN,Washington,38.5828,-85.9791,0;MA,Suffolk,42.3334,-71.0495,0;VA,Halifax,36.6987,-78.9014,13
+South Boston|IN,Washington,38.5828,-85.9791,0;MA,Suffolk,42.3334,-71.0495,0;VA,Halifax,36.6987,-78.9014,13;VA,Halifax,36.7025,-78.9033,z9;VA,Halifax,36.7025,-78.9033,z9;VA,Halifax,36.7025,-78.9033,z9
 South Boulevard|UT,Salt Lake,40.7244,-111.8913,0
 South Boulevards|OH,Richland,40.7328,-82.5332,0
 South Bound Brook|NJ,Somerset,40.5534,-74.5315,12
@@ -671,7 +671,7 @@ South Higginsport|KY,Bracken,38.7778,-83.9666,0
 South Highland|KY,Graves,36.6859,-88.6323,0;LA,East Baton Rouge,30.3541,-91.1351,0;NY,Putnam,41.3815,-73.9124,0
 South Highlands|AL,Jefferson,33.5698,-86.7130,0;GA,Bibb,32.7901,-83.6630,0;LA,East Baton Rouge,30.3766,-91.1051,0;OH,Butler,39.5020,-84.3780,0;WA,Benton,46.1935,-119.1375,0
 South Highpoint|FL,Pinellas,27.9170,-82.7129,9
-South Hill|AL,DeKalb,34.4104,-86.0383,0;KY,Butler,37.1759,-86.8047,0;NY,Tompkins,42.4292,-76.4949,12;PA,Bradford,41.8359,-76.2635,0;VA,Chesapeake (city),36.7940,-76.2749,0;VA,Mecklenburg,36.7265,-78.1289,12;WA,Pierce,47.1412,-122.2701,14
+South Hill|AL,DeKalb,34.4104,-86.0383,0;KY,Butler,37.1759,-86.8047,0;NY,Tompkins,42.4292,-76.4949,12;PA,Bradford,41.8359,-76.2635,0;VA,Chesapeake (city),36.7940,-76.2749,0;VA,Mecklenburg,36.7265,-78.1289,12;WA,Pierce,47.1412,-122.2701,14;VA,Mecklenburg,36.7259,-78.1295,z9;VA,Mecklenburg,36.7259,-78.1295,z9;VA,Mecklenburg,36.7259,-78.1295,z9
 South Hill Crest|UT,Salt Lake,40.6147,-111.8702,0
 South Hill Park|OH,Lucas,41.6295,-83.6988,0;VA,Montgomery,37.1185,-80.4198,0
 South Hills|MT,Lewis and Clark,46.5564,-111.9975,12;NC,Cumberland,35.0321,-78.9531,0;PA,Allegheny,40.3920,-80.0376,0;SC,Union,34.6876,-81.6070,0;TN,Blount,35.6834,-84.0124,0;TN,Cumberland,35.9292,-85.0050,0;WV,Kanawha,38.3418,-81.6437,0;WV,Monongalia,39.6195,-79.9398,0
@@ -840,7 +840,7 @@ South Newington|NH,Rockingham,43.0670,-70.8306,0
 South Newport|GA,McIntosh,31.6349,-81.3962,0;VT,Orleans,44.8803,-72.3357,0
 South Newstead|NY,Erie,42.9623,-78.5131,0
 South Niles|OH,Trumbull,41.1751,-80.7667,0
-South Norfolk|CT,Northwest Hills,41.9232,-73.2073,0
+South Norfolk|CT,Northwest Hills,41.9232,-73.2073,0;VA,Chesapeake (city),36.8156,-76.2745,z9;VA,Chesapeake (city),36.8156,-76.2745,z9;VA,Chesapeake (city),36.8156,-76.2745,z9
 South Northfield|VT,Washington,44.1153,-72.6543,0
 South Norwalk|CT,Western Connecticut,41.0937,-73.4187,0
 South Nuttall|WV,Fayette,38.0468,-81.0373,x
@@ -863,7 +863,7 @@ South Orland|ME,Hancock,44.5067,-68.7589,0
 South Orleans|MA,Barnstable,41.7507,-69.9911,0
 South Oroville|CA,Butte,39.4966,-121.5522,11
 South Orrington|ME,Penobscot,44.6934,-68.8173,0
-South Otselic|NY,Chenango,42.6467,-75.7813,0
+South Otselic|NY,Chenango,42.6467,-75.7813,0;NY,Chenango,42.6478,-75.7802,z9;NY,Chenango,42.6478,-75.7802,z9;NY,Chenango,42.6478,-75.7802,z9
 South Ottawa|IL,LaSalle,41.3317,-88.8370,x
 South Owego|NY,Tioga,42.0245,-76.2141,0
 South Oxford|NY,Chenango,42.3881,-75.6213,0
@@ -882,7 +882,7 @@ South Park View|KY,Jefferson,38.1184,-85.7216,6
 South Parkersburg|WV,Wood,39.2367,-81.5423,0
 South Parkland|KY,Jefferson,38.2290,-85.8119,0
 South Parsonsfield|ME,York,43.6959,-70.8998,0
-South Pasadena|CA,Los Angeles,34.1161,-118.1503,15;FL,Pinellas,27.7550,-82.7376,12
+South Pasadena|CA,Los Angeles,34.1161,-118.1503,15;FL,Pinellas,27.7550,-82.7376,12;CA,Los Angeles,34.1170,-118.1572,z9;CA,Los Angeles,34.1170,-118.1572,z9;CA,Los Angeles,34.1170,-118.1572,z9
 South Pascagoula|MS,Jackson,30.3466,-88.5322,0
 South Pass|LA,Plaquemines,28.9947,-89.1428,0
 South Pass City|WY,Fremont,42.4683,-108.7998,0
@@ -1011,7 +1011,7 @@ South Scriba|NY,Oswego,43.4290,-76.3822,0
 South Sea Pines|SC,Jasper,32.1122,-80.8171,0
 South Seabrook|NH,Rockingham,42.8715,-70.8564,0
 South Seaside Park|NJ,Ocean,39.9107,-74.0799,0
-South Seattle|WA,King,47.5615,-122.3129,0
+South Seattle|WA,King,47.5615,-122.3129,0;WA,King,47.5475,-122.3527,y13,South Seattle College;WA,King,47.5475,-122.3527,y13,South Seattle College;WA,King,47.5475,-122.3527,y13,South Seattle College;WA,King,47.5475,-122.3527,y13,South Seattle College
 South Seaville|NJ,Cape May,39.1790,-74.7599,11
 South Sebec|ME,Piscataquis,45.2081,-69.0837,0
 South Seekonk|MA,Bristol,41.7890,-71.3189,0
@@ -1122,7 +1122,7 @@ South Vienna|OH,Clark,39.9270,-83.6124,9
 South View|UT,Davis,40.8594,-111.8897,0
 South View Acres|PA,York,39.9118,-76.6919,0
 South View Estates|TN,Blount,35.6826,-83.9702,0
-South Village|MA,Middlesex,42.6668,-71.8245,0;OK,Lincoln,35.9131,-96.6422,0
+South Village|MA,Middlesex,42.6668,-71.8245,0;OK,Lincoln,35.9131,-96.6422,0;NY,New York,40.7293,-74.0002,z9;NY,New York,40.7282,-74.0029,z9;NY,New York,40.7282,-74.0029,z9;NY,New York,40.7282,-74.0029,z9
 South Vineland|NJ,Cumberland,39.4459,-75.0288,0
 South Vinemont|AL,Cullman,34.2390,-86.8644,9
 South Wadesboro|NC,Anson,34.9563,-80.0773,0
@@ -1181,7 +1181,7 @@ South Woodbury|OH,Morrow,40.4198,-82.8568,0;VT,Washington,44.4151,-72.4215,0
 South Woodside Park|MD,Montgomery,39.0051,-77.0200,0
 South Woodstock|CT,Northeastern Connecticut,41.9390,-71.9595,12;ME,Oxford,44.3548,-70.5573,0;VT,Windsor,43.5656,-72.5323,9
 South Woodville|ME,Penobscot,45.4848,-68.4828,0
-South Worcester|MA,Worcester,42.2437,-71.8134,0;NY,Otsego,42.5179,-74.7499,0
+South Worcester|MA,Worcester,42.2437,-71.8134,0;NY,Otsego,42.5179,-74.7499,0;NY,Otsego,42.5177,-74.7570,z9;NY,Otsego,42.5177,-74.7570,z9;NY,Otsego,42.5177,-74.7570,z9
 South Worthington|MA,Hampshire,42.3437,-72.8898,0;WV,Marion,39.4473,-80.2695,0
 South Yankton|NE,Cedar,42.8494,-97.3984,0
 South Yarmouth|MA,Barnstable,41.6668,-70.1847,12
@@ -1242,7 +1242,7 @@ Southern Meadows|AL,Montgomery,32.3340,-86.3147,0;OH,Muskingum,39.9064,-81.9984,
 Southern Oaks|FL,Hillsborough,27.9406,-82.4943,0;GA,Cherokee,34.1229,-84.4755,0
 Southern Oaks Grove|FL,Hillsborough,27.9458,-82.2625,0
 Southern Palms|SC,Dorchester,32.9821,-80.1337,0
-Southern Pines|AL,Cullman,34.2226,-86.8908,0;FL,Hillsborough,27.9430,-82.4958,0;MD,Wicomico,38.3010,-75.4885,0;NC,Moore,35.1740,-79.3923,14;SC,Spartanburg,34.9843,-81.8359,0;VA,Dinwiddie,37.2157,-77.4719,0;VA,Roanoke,37.2104,-79.9834,0
+Southern Pines|AL,Cullman,34.2226,-86.8908,0;FL,Hillsborough,27.9430,-82.4958,0;MD,Wicomico,38.3010,-75.4885,0;NC,Moore,35.1740,-79.3923,14;SC,Spartanburg,34.9843,-81.8359,0;VA,Dinwiddie,37.2157,-77.4719,0;VA,Roanoke,37.2104,-79.9834,0;NC,Moore,35.1713,-79.3876,z9;NC,Moore,35.1713,-79.3876,z9;NC,Moore,35.1713,-79.3876,z9;NC,Moore,35.1713,-79.3876,z9
 Southern Pines Estates|GA,Douglas,33.7673,-84.6919,0
 Southern Pines Recreational Vehicle Park|FL,Polk,27.7510,-81.5674,0
 Southern Points|VA,Virginia Beach (city),36.8621,-76.0552,0
@@ -1295,11 +1295,11 @@ Southmoor Park|IN,Lake,41.4759,-87.3461,0
 Southmoor Shores|OH,Auglaize,40.5131,-84.4319,0
 Southmoore|LA,East Baton Rouge,30.4252,-91.0668,0
 Southmore Heights|IL,Effingham,39.0473,-88.7498,0
-Southold|NY,Suffolk,41.0648,-72.4262,13
+Southold|NY,Suffolk,41.0648,-72.4262,13;NY,Suffolk,41.0607,-72.4329,z9;NY,Suffolk,41.0607,-72.4329,z9;NY,Suffolk,41.0607,-72.4329,z9
 Southover|GA,Chatham,32.0469,-81.1271,0
 Southpark|CO,Arapahoe,39.5750,-105.0203,0;LA,East Baton Rouge,30.4113,-91.0593,0;NC,Mecklenburg,35.1490,-80.8309,0;OH,Cuyahoga,41.3667,-81.6107,0
 Southpointe|AL,Shelby,33.3212,-86.8892,0;PA,Washington,40.2973,-80.1822,11
-Southport|CT,Greater Bridgeport,41.1365,-73.2834,9;FL,Bay,30.2894,-85.6405,0;FL,Bay,30.2894,-85.6405,10;IL,Peoria,40.7925,-89.8987,0;IN,Marion,39.6650,-86.1278,11;IN,Owen,39.2770,-86.7617,0;LA,Jefferson,29.9624,-90.1429,0;ME,Lincoln,43.8409,-69.6587,0;NC,Brunswick,33.9216,-78.0203,12;NY,Chemung,42.0548,-76.8191,12;NY,Suffolk,40.9084,-72.5481,0;TN,Maury,35.4706,-87.0989,0
+Southport|CT,Greater Bridgeport,41.1365,-73.2834,9;FL,Bay,30.2894,-85.6405,0;FL,Bay,30.2894,-85.6405,10;IL,Peoria,40.7925,-89.8987,0;IN,Marion,39.6650,-86.1278,11;IN,Owen,39.2770,-86.7617,0;LA,Jefferson,29.9624,-90.1429,0;ME,Lincoln,43.8409,-69.6587,0;NC,Brunswick,33.9216,-78.0203,12;NY,Chemung,42.0548,-76.8191,12;NY,Suffolk,40.9084,-72.5481,0;TN,Maury,35.4706,-87.0989,0;NC,Brunswick,33.9184,-78.0180,z9;NC,Brunswick,33.9184,-78.0180,z9;NC,Brunswick,33.9184,-78.0180,z9;NC,Brunswick,33.9184,-78.0180,z9
 Southport Country|LA,Caddo,32.3857,-93.8018,0
 Southport Estates|SC,Spartanburg,34.9035,-81.9665,0
 Southport Landing|CA,Humboldt,40.6948,-124.2489,0
@@ -1310,7 +1310,7 @@ Southridge Estates|AR,Hempstead,33.6446,-93.5966,0
 Southridge Nine|UT,Weber,41.1644,-111.8786,0
 Southridge Village|CA,San Bernardino,34.0408,-117.4889,0
 Southshore Falls|FL,Hillsborough,27.7594,-82.4095,0
-Southside|AL,Etowah,33.9245,-86.0225,13;AL,Limestone,34.7737,-86.9645,0;AR,Independence,35.6984,-91.6235,12;AR,Van Buren,35.4265,-92.3899,0;MS,Sunflower,33.3501,-90.5631,0;NC,Lincoln,35.4368,-81.2459,0;PA,York,39.7812,-76.3947,0;TN,Hardin,35.0456,-88.3517,0;TN,Montgomery,36.3714,-87.2956,0;WV,Mason,38.7168,-81.9687,0
+Southside|AL,Etowah,33.9245,-86.0225,13;AL,Limestone,34.7737,-86.9645,0;AR,Independence,35.6984,-91.6235,12;AR,Van Buren,35.4265,-92.3899,0;MS,Sunflower,33.3501,-90.5631,0;NC,Lincoln,35.4368,-81.2459,0;PA,York,39.7812,-76.3947,0;TN,Hardin,35.0456,-88.3517,0;TN,Montgomery,36.3714,-87.2956,0;WV,Mason,38.7168,-81.9687,0;NY,Steuben,42.1392,-77.0554,z9;NY,Steuben,42.1392,-77.0554,z9;NY,Steuben,42.1392,-77.0554,z9
 Southside Acres|AL,Houston,31.1891,-85.3724,0
 Southside Addition|AR,Lonoke,34.9618,-92.0176,0
 Southside Chesconessex|VA,Accomack,37.7440,-75.7787,10
@@ -1333,7 +1333,7 @@ Southview Manor|AL,Limestone,34.7801,-86.9808,0
 Southview Park|UT,Weber,41.1697,-111.9772,0
 Southville|KY,Shelby,38.1101,-85.1819,0;MA,Worcester,42.2668,-71.5365,0;NY,St. Lawrence,44.6737,-74.8541,0
 Southward|GA,Bryan,32.1413,-81.7034,0
-Southwest|DC,District of Columbia,38.8812,-77.0164,0;IN,Elkhart,41.5367,-85.9439,0;NC,Onslow,34.7385,-77.5083,0;PA,Westmoreland,40.1990,-79.5209,0
+Southwest|DC,District of Columbia,38.8812,-77.0164,0;IN,Elkhart,41.5367,-85.9439,0;NC,Onslow,34.7385,-77.5083,0;PA,Westmoreland,40.1990,-79.5209,0;MS,Pike,31.2951,-90.4433,y11,Southwest Mississippi Community College;TN,Shelby,35.1613,-89.8663,y13,Southwest Tennessee Community College;VA,Tazewell,37.0062,-81.7967,y11,Southwest Virginia Community College;NC,Onslow,34.7415,-77.5056,z9;MS,Pike,31.2951,-90.4433,y11,Southwest Mississippi Community College;TN,Shelby,35.1613,-89.8663,y13,Southwest Tennessee Community College;VA,Tazewell,37.0062,-81.7967,y11,Southwest Virginia Community College;NC,Onslow,34.7415,-77.5056,z9;VA,Roanoke (city),37.2680,-79.9575,z9;MS,Pike,31.2951,-90.4433,y11,Southwest Mississippi Community College;TN,Shelby,35.1613,-89.8663,y13,Southwest Tennessee Community College;VA,Tazewell,37.0062,-81.7967,y11,Southwest Virginia Community College;NC,Onslow,34.7415,-77.5056,z9;VA,Roanoke (city),37.2680,-79.9575,z9;MS,Pike,31.2951,-90.4433,y11,Southwest Mississippi Community College;TN,Shelby,35.1613,-89.8663,y13,Southwest Tennessee Community College;VA,Tazewell,37.0062,-81.7967,y11,Southwest Virginia Community College;NC,Onslow,34.7415,-77.5056,z9;VA,Roanoke (city),37.2680,-79.9575,z9
 Southwest Addition|TN,Washington,36.3084,-82.3582,0
 Southwest Center City|PA,Philadelphia,39.9409,-75.1796,0
 Southwest City|MO,McDonald,36.5173,-94.6075,10
@@ -1373,3 +1373,139 @@ Sowego|VA,Fauquier,38.5990,-77.5764,0
 Sowell Ford|TN,Maury,35.5926,-86.8847,0
 Sowells Bluff|TX,Fannin,33.7507,-96.1950,0
 Sowers|TX,Dallas,32.8285,-96.9933,0;VA,Floyd,37.0035,-80.3792,0
+Southern Christian University|AL,Montgomery,32.3626,-86.1740,y8,Amridge University;AL,Montgomery,32.3626,-86.1740,y8,Amridge University;AL,Montgomery,32.3626,-86.1740,y8,Amridge University;AL,Montgomery,32.3626,-86.1740,y8,Amridge University
+South Mountain Community College|AZ,Maricopa,33.3824,-112.0326,y11;AZ,Maricopa,33.3824,-112.0326,y11;AZ,Maricopa,33.3824,-112.0326,y11;AZ,Maricopa,33.3824,-112.0326,y11
+Southeast Arkansas College|AR,Jefferson,34.2103,-92.0259,y8;AR,Jefferson,34.2103,-92.0259,y8;AR,Jefferson,34.2103,-92.0259,y8;AR,Jefferson,34.2103,-92.0259,y8
+South Arkansas College|AR,Union,33.2094,-92.6661,y11;AR,Union,33.2094,-92.6661,y11;AR,Union,33.2094,-92.6661,y11;AR,Union,33.2094,-92.6661,y11
+SouthArk|AR,Union,33.2094,-92.6661,y11,South Arkansas College;AR,Union,33.2094,-92.6661,y11,South Arkansas College;AR,Union,33.2094,-92.6661,y11,South Arkansas College;AR,Union,33.2094,-92.6661,y11,South Arkansas College
+Southern Arkansas University Main Campus|AR,Columbia,33.2916,-93.2359,y11;AR,Columbia,33.2916,-93.2359,y11;AR,Columbia,33.2916,-93.2359,y11;AR,Columbia,33.2916,-93.2359,y11
+Southern Arkansas University Tech|AR,Ouachita,33.6284,-92.7216,y8;AR,Ouachita,33.6284,-92.7216,y8;AR,Ouachita,33.6284,-92.7216,y8;AR,Ouachita,33.6284,-92.7216,y8
+Southern California Seminary|CA,San Diego,32.7996,-116.9055,y8;CA,San Diego,32.7996,-116.9055,y8;CA,San Diego,32.7996,-116.9055,y8;CA,San Diego,32.7996,-116.9055,y8
+Southern California University of Health Sciences|CA,Los Angeles,33.9230,-117.9834,y11;CA,Los Angeles,33.9230,-117.9834,y11;CA,Los Angeles,33.9230,-117.9834,y11;CA,Los Angeles,33.9230,-117.9834,y11
+Solano Community College|CA,Solano,38.2359,-122.1224,y13;CA,Solano,38.2359,-122.1224,y13;CA,Solano,38.2359,-122.1224,y13;CA,Solano,38.2359,-122.1224,y13
+Solano College|CA,Solano,38.2359,-122.1224,y13,Solano Community College;CA,Solano,38.2359,-122.1224,y13,Solano Community College;CA,Solano,38.2359,-122.1224,y13,Solano Community College;CA,Solano,38.2359,-122.1224,y13,Solano Community College
+South Baylo University|CA,Orange,33.8483,-117.9584,y8;CA,Orange,33.8483,-117.9584,y8;CA,Orange,33.8483,-117.9584,y8;CA,Orange,33.8483,-117.9584,y8
+Southwestern College|CA,San Diego,32.6403,-116.9968,y15;KS,Cowley,37.2486,-96.9754,y11;NM,Santa Fe,35.6362,-106.0526,y8;CA,San Diego,32.6403,-116.9968,y15;KS,Cowley,37.2486,-96.9754,y11;NM,Santa Fe,35.6362,-106.0526,y8;CA,San Diego,32.6403,-116.9968,y15;KS,Cowley,37.2486,-96.9754,y11;NM,Santa Fe,35.6362,-106.0526,y8;CA,San Diego,32.6403,-116.9968,y15;KS,Cowley,37.2486,-96.9754,y11;NM,Santa Fe,35.6362,-106.0526,y8
+Southwestern Community College District|CA,San Diego,32.6403,-116.9968,y15,Southwestern College;CA,San Diego,32.6403,-116.9968,y15,Southwestern College;CA,San Diego,32.6403,-116.9968,y15,Southwestern College;CA,San Diego,32.6403,-116.9968,y15,Southwestern College
+Southern California Institute of Architecture|CA,Los Angeles,34.0442,-118.2328,y8;CA,Los Angeles,34.0442,-118.2328,y8;CA,Los Angeles,34.0442,-118.2328,y8;CA,Los Angeles,34.0442,-118.2328,y8
+Southwestern Law School|CA,Los Angeles,34.0616,-118.2884,y11;CA,Los Angeles,34.0616,-118.2884,y11;CA,Los Angeles,34.0616,-118.2884,y11;CA,Los Angeles,34.0616,-118.2884,y11
+Southern Connecticut State University|CT,South Central Connecticut,41.3332,-72.9479,y13;CT,South Central Connecticut,41.3332,-72.9479,y13;CT,South Central Connecticut,41.3332,-72.9479,y13;CT,South Central Connecticut,41.3332,-72.9479,y13
+South Florida State College|FL,Highlands,27.5697,-81.5087,y11;FL,Highlands,27.5697,-81.5087,y11;FL,Highlands,27.5697,-81.5087,y11;FL,Highlands,27.5697,-81.5087,y11
+Southeastern University|FL,Polk,28.0297,-81.9184,y14;FL,Polk,28.0297,-81.9184,y14;FL,Polk,28.0297,-81.9184,y14;FL,Polk,28.0297,-81.9184,y14
+Southern Crescent Technical College|GA,Spalding,33.2554,-84.2917,y13;GA,Spalding,33.2554,-84.2917,y13;GA,Spalding,33.2554,-84.2917,y13;GA,Spalding,33.2554,-84.2917,y13
+South Georgia Technical College|GA,Sumter,32.1167,-84.1883,y11;GA,Sumter,32.1167,-84.1883,y11;GA,Sumter,32.1167,-84.1883,y11;GA,Sumter,32.1167,-84.1883,y11
+Southwestern Illinois College|IL,St. Clair,38.5164,-89.9245,y13;IL,St. Clair,38.5164,-89.9245,y13;IL,St. Clair,38.5164,-89.9245,y13;IL,St. Clair,38.5164,-89.9245,y13
+Southeastern Illinois College|IL,Saline,37.7517,-88.4366,y11;IL,Saline,37.7517,-88.4366,y11;IL,Saline,37.7517,-88.4366,y11;IL,Saline,37.7517,-88.4366,y11
+Southern Illinois University-Carbondale|IL,Jackson,37.7142,-89.2173,y14;IL,Jackson,37.7142,-89.2173,y14;IL,Jackson,37.7142,-89.2173,y14;IL,Jackson,37.7142,-89.2173,y14
+Southern Illinois University Edwardsville|IL,Madison,38.7939,-89.9978,y14;IL,Madison,38.7939,-89.9978,y14;IL,Madison,38.7939,-89.9978,y14;IL,Madison,38.7939,-89.9978,y14
+South Suburban College|IL,Cook,41.6064,-87.6191,y11;IL,Cook,41.6064,-87.6191,y11;IL,Cook,41.6064,-87.6191,y11;IL,Cook,41.6064,-87.6191,y11
+Southeastern Community College|IA,Des Moines,40.8145,-91.1719,y11;NC,Columbus,34.3317,-78.7834,y11;IA,Des Moines,40.8145,-91.1719,y11;NC,Columbus,34.3317,-78.7834,y11;IA,Des Moines,40.8145,-91.1719,y11;NC,Columbus,34.3317,-78.7834,y11;IA,Des Moines,40.8145,-91.1719,y11;NC,Columbus,34.3317,-78.7834,y11
+Southwestern Community College|IA,Union,41.0734,-94.3809,y11;NC,Jackson,35.3486,-83.2071,y11;IA,Union,41.0734,-94.3809,y11;NC,Jackson,35.3486,-83.2071,y11;IA,Union,41.0734,-94.3809,y11;NC,Jackson,35.3486,-83.2071,y11;IA,Union,41.0734,-94.3809,y11;NC,Jackson,35.3486,-83.2071,y11
+Southcentral Kentucky Community and Technical College|KY,Warren,36.9848,-86.4767,y13;KY,Warren,36.9848,-86.4767,y13;KY,Warren,36.9848,-86.4767,y13;KY,Warren,36.9848,-86.4767,y13
+Somerset Community College|KY,Pulaski,37.0596,-84.6175,y13;KY,Pulaski,37.0596,-84.6175,y13;KY,Pulaski,37.0596,-84.6175,y13;KY,Pulaski,37.0596,-84.6175,y13
+Southeast Kentucky Community & Technical College|KY,Harlan,36.9661,-82.9977,y11;KY,Harlan,36.9661,-82.9977,y11;KY,Harlan,36.9661,-82.9977,y11;KY,Harlan,36.9661,-82.9977,y11
+Southern Baptist Theological Seminary|KY,Jefferson,38.2482,-85.6876,y11;KY,Jefferson,38.2482,-85.6876,y11;KY,Jefferson,38.2482,-85.6876,y11;KY,Jefferson,38.2482,-85.6876,y11
+Southern Seminary|KY,Jefferson,38.2482,-85.6876,y11,Southern Baptist Theological Seminary;KY,Jefferson,38.2482,-85.6876,y11,Southern Baptist Theological Seminary;KY,Jefferson,38.2482,-85.6876,y11,Southern Baptist Theological Seminary;KY,Jefferson,38.2482,-85.6876,y11,Southern Baptist Theological Seminary
+SOWELA Technical Community College|LA,Calcasieu,30.2173,-93.1625,y11;LA,Calcasieu,30.2173,-93.1625,y11;LA,Calcasieu,30.2173,-93.1625,y11;LA,Calcasieu,30.2173,-93.1625,y11
+SOWELA|LA,Calcasieu,30.2173,-93.1625,y11,SOWELA Technical Community College;LA,Calcasieu,30.2173,-93.1625,y11,SOWELA Technical Community College;LA,Calcasieu,30.2173,-93.1625,y11,SOWELA Technical Community College;LA,Calcasieu,30.2173,-93.1625,y11,SOWELA Technical Community College
+Southeastern Louisiana University|LA,Tangipahoa,30.5147,-90.4687,y14;LA,Tangipahoa,30.5147,-90.4687,y14;LA,Tangipahoa,30.5147,-90.4687,y14;LA,Tangipahoa,30.5147,-90.4687,y14
+Southeastern|LA,Tangipahoa,30.5147,-90.4687,y14,Southeastern Louisiana University;LA,Tangipahoa,30.5147,-90.4687,y14,Southeastern Louisiana University;LA,Tangipahoa,30.5147,-90.4687,y14,Southeastern Louisiana University;LA,Tangipahoa,30.5147,-90.4687,y14,Southeastern Louisiana University
+Southern University and A & M College|LA,East Baton Rouge,30.5246,-91.1901,y13;LA,East Baton Rouge,30.5246,-91.1901,y13;LA,East Baton Rouge,30.5246,-91.1901,y13;LA,East Baton Rouge,30.5246,-91.1901,y13
+Southern University Baton Rouge|LA,East Baton Rouge,30.5246,-91.1901,y13,Southern University and A & M College;LA,East Baton Rouge,30.5246,-91.1901,y13,Southern University and A & M College;LA,East Baton Rouge,30.5246,-91.1901,y13,Southern University and A & M College;LA,East Baton Rouge,30.5246,-91.1901,y13,Southern University and A & M College
+Southern University at New Orleans|LA,Orleans,30.0262,-90.0449,y11;LA,Orleans,30.0262,-90.0449,y11;LA,Orleans,30.0262,-90.0449,y11;LA,Orleans,30.0262,-90.0449,y11
+Southern University at Shreveport|LA,Caddo,32.5456,-93.8346,y11;LA,Caddo,32.5456,-93.8346,y11;LA,Caddo,32.5456,-93.8346,y11;LA,Caddo,32.5456,-93.8346,y11
+Southern Maine Community College|ME,Cumberland,43.6466,-70.2292,y13;ME,Cumberland,43.6466,-70.2292,y13;ME,Cumberland,43.6466,-70.2292,y13;ME,Cumberland,43.6466,-70.2292,y13
+Southwestern Michigan College|MI,Cass,41.9651,-86.0827,y11;MI,Cass,41.9651,-86.0827,y11;MI,Cass,41.9651,-86.0827,y11;MI,Cass,41.9651,-86.0827,y11
+South Central College|MN,Nicollet,44.1743,-94.0474,y11;MN,Nicollet,44.1743,-94.0474,y11;MN,Nicollet,44.1743,-94.0474,y11;MN,Nicollet,44.1743,-94.0474,y11
+Southwest Minnesota State University|MN,Lyon,44.4537,-95.7595,y13;MN,Lyon,44.4537,-95.7595,y13;MN,Lyon,44.4537,-95.7595,y13;MN,Lyon,44.4537,-95.7595,y13
+Southeastern Baptist College|MS,Jones,31.7485,-89.1494,y8;MS,Jones,31.7485,-89.1494,y8;MS,Jones,31.7485,-89.1494,y8;MS,Jones,31.7485,-89.1494,y8
+Southwest Mississippi Community College|MS,Pike,31.2951,-90.4433,y11;MS,Pike,31.2951,-90.4433,y11;MS,Pike,31.2951,-90.4433,y11;MS,Pike,31.2951,-90.4433,y11
+Southwest Community College|MS,Pike,31.2951,-90.4433,y11,Southwest Mississippi Community College;MS,Pike,31.2951,-90.4433,y11,Southwest Mississippi Community College;MS,Pike,31.2951,-90.4433,y11,Southwest Mississippi Community College;MS,Pike,31.2951,-90.4433,y11,Southwest Mississippi Community College
+Southwest Baptist University|MO,Polk,37.6024,-93.4071,y11;MO,Polk,37.6024,-93.4071,y11;MO,Polk,37.6024,-93.4071,y11;MO,Polk,37.6024,-93.4071,y11
+Southeast Missouri State University|MO,Cape Girardeau,37.3111,-89.5312,y13;MO,Cape Girardeau,37.3111,-89.5312,y13;MO,Cape Girardeau,37.3111,-89.5312,y13;MO,Cape Girardeau,37.3111,-89.5312,y13
+Southeast Community College Area|NE,Lancaster,40.8161,-96.6020,y14;NE,Lancaster,40.8161,-96.6020,y14;NE,Lancaster,40.8161,-96.6020,y14;NE,Lancaster,40.8161,-96.6020,y14
+Southeast Community College SCC|NE,Lancaster,40.8161,-96.6020,y14,Southeast Community College Area;NE,Lancaster,40.8161,-96.6020,y14,Southeast Community College Area;NE,Lancaster,40.8161,-96.6020,y14,Southeast Community College Area;NE,Lancaster,40.8161,-96.6020,y14,Southeast Community College Area
+Southern New Hampshire University|NH,Merrimack,43.0389,-71.4518,y15;NH,Merrimack,43.0389,-71.4518,y15;NH,Merrimack,43.0389,-71.4518,y15;NH,Merrimack,43.0389,-71.4518,y15
+Southeast New Mexico College|NM,Eddy,32.4420,-104.2655,y11;NM,Eddy,32.4420,-104.2655,y11;NM,Eddy,32.4420,-104.2655,y11;NM,Eddy,32.4420,-104.2655,y11
+Southwestern Indian Polytechnic Institute|NM,Bernalillo,35.1761,-106.6645,y8;NM,Bernalillo,35.1761,-106.6645,y8;NM,Bernalillo,35.1761,-106.6645,y8;NM,Bernalillo,35.1761,-106.6645,y8
+South Piedmont Community College|NC,Anson,35.0003,-80.2111,y11;NC,Anson,35.0003,-80.2111,y11;NC,Anson,35.0003,-80.2111,y11;NC,Anson,35.0003,-80.2111,y11
+Southeastern Baptist Theological Seminary|NC,Wake,35.9819,-78.5138,y11;NC,Wake,35.9819,-78.5138,y11;NC,Wake,35.9819,-78.5138,y11;NC,Wake,35.9819,-78.5138,y11
+Southern State Community College|OH,Highland,39.2369,-83.6141,y11;OH,Highland,39.2369,-83.6141,y11;OH,Highland,39.2369,-83.6141,y11;OH,Highland,39.2369,-83.6141,y11
+Southern Nazarene University|OK,Oklahoma,35.5133,-97.6295,y11;OK,Oklahoma,35.5133,-97.6295,y11;OK,Oklahoma,35.5133,-97.6295,y11;OK,Oklahoma,35.5133,-97.6295,y11
+Southeastern Oklahoma State University|OK,Bryan,34.0068,-96.3769,y13;OK,Bryan,34.0068,-96.3769,y13;OK,Bryan,34.0068,-96.3769,y13;OK,Bryan,34.0068,-96.3769,y13
+Southwestern Christian University|OK,Oklahoma,35.5133,-97.6393,y8;OK,Oklahoma,35.5133,-97.6393,y8;OK,Oklahoma,35.5133,-97.6393,y8;OK,Oklahoma,35.5133,-97.6393,y8
+Southwestern Oklahoma State University|OK,Custer,35.5353,-98.7078,y13;OK,Custer,35.5353,-98.7078,y13;OK,Custer,35.5353,-98.7078,y13;OK,Custer,35.5353,-98.7078,y13
+Southwestern|OK,Custer,35.5353,-98.7078,y13,Southwestern Oklahoma State University;OK,Custer,35.5353,-98.7078,y13,Southwestern Oklahoma State University;OK,Custer,35.5353,-98.7078,y13,Southwestern Oklahoma State University;OK,Custer,35.5353,-98.7078,y13,Southwestern Oklahoma State University
+Southwestern Oklahoma State University Weatherford Campus|OK,Custer,35.5353,-98.7078,y13,Southwestern Oklahoma State University;OK,Custer,35.5353,-98.7078,y13,Southwestern Oklahoma State University;OK,Custer,35.5353,-98.7078,y13,Southwestern Oklahoma State University;OK,Custer,35.5353,-98.7078,y13,Southwestern Oklahoma State University
+Southwestern Oklahoma State University Sayre Campus|OK,Custer,35.5353,-98.7078,y13,Southwestern Oklahoma State University;OK,Custer,35.5353,-98.7078,y13,Southwestern Oklahoma State University;OK,Custer,35.5353,-98.7078,y13,Southwestern Oklahoma State University;OK,Custer,35.5353,-98.7078,y13,Southwestern Oklahoma State University
+Southern Oregon University|OR,Jackson,42.1851,-122.6951,y13;OR,Jackson,42.1851,-122.6951,y13;OR,Jackson,42.1851,-122.6951,y13;OR,Jackson,42.1851,-122.6951,y13
+SOU|OR,Jackson,42.1851,-122.6951,y13,Southern Oregon University;OR,Jackson,42.1851,-122.6951,y13,Southern Oregon University;OR,Jackson,42.1851,-122.6951,y13,Southern Oregon University;OR,Jackson,42.1851,-122.6951,y13,Southern Oregon University
+Southwestern Oregon Community College|OR,Coos,43.3953,-124.2522,y11;OR,Coos,43.3953,-124.2522,y11;OR,Coos,43.3953,-124.2522,y11;OR,Coos,43.3953,-124.2522,y11
+Southern Wesleyan University|SC,Pickens,34.7281,-82.7616,y8;SC,Pickens,34.7281,-82.7616,y8;SC,Pickens,34.7281,-82.7616,y8;SC,Pickens,34.7281,-82.7616,y8
+South Carolina State University|SC,Orangeburg,33.4980,-80.8487,y11;SC,Orangeburg,33.4980,-80.8487,y11;SC,Orangeburg,33.4980,-80.8487,y11;SC,Orangeburg,33.4980,-80.8487,y11
+South Dakota School of Mines and Technology|SD,Pennington,44.0754,-103.2058,y11;SD,Pennington,44.0754,-103.2058,y11;SD,Pennington,44.0754,-103.2058,y11;SD,Pennington,44.0754,-103.2058,y11
+South Dakota Mines|SD,Pennington,44.0754,-103.2058,y11,South Dakota School of Mines and Technology;SD,Pennington,44.0754,-103.2058,y11,South Dakota School of Mines and Technology;SD,Pennington,44.0754,-103.2058,y11,South Dakota School of Mines and Technology;SD,Pennington,44.0754,-103.2058,y11,South Dakota School of Mines and Technology
+South Dakota State University|SD,Brookings,44.3175,-96.7821,y14;SD,Brookings,44.3175,-96.7821,y14;SD,Brookings,44.3175,-96.7821,y14;SD,Brookings,44.3175,-96.7821,y14
+Southeast Technical College|SD,Minnehaha,43.5704,-96.7802,y11;SD,Minnehaha,43.5704,-96.7802,y11;SD,Minnehaha,43.5704,-96.7802,y11;SD,Minnehaha,43.5704,-96.7802,y11
+Southwest Tennessee Community College|TN,Shelby,35.1613,-89.8663,y13;TN,Shelby,35.1613,-89.8663,y13;TN,Shelby,35.1613,-89.8663,y13;TN,Shelby,35.1613,-89.8663,y13
+Southern Adventist University|TN,Hamilton,35.0483,-85.0521,y11;TN,Hamilton,35.0483,-85.0521,y11;TN,Hamilton,35.0483,-85.0521,y11;TN,Hamilton,35.0483,-85.0521,y11
+Southern College of Optometry|TN,Shelby,35.1383,-90.0199,y8;TN,Shelby,35.1383,-90.0199,y8;TN,Shelby,35.1383,-90.0199,y8;TN,Shelby,35.1383,-90.0199,y8
+South Plains College|TX,Hockley,33.5759,-102.3651,y13;TX,Hockley,33.5759,-102.3651,y13;TX,Hockley,33.5759,-102.3651,y13;TX,Hockley,33.5759,-102.3651,y13
+South Texas College of Law Houston|TX,Harris,29.7532,-95.3645,y11;TX,Harris,29.7532,-95.3645,y11;TX,Harris,29.7532,-95.3645,y11;TX,Harris,29.7532,-95.3645,y11
+Southern Methodist University|TX,Dallas,32.8436,-96.7834,y14;TX,Dallas,32.8436,-96.7834,y14;TX,Dallas,32.8436,-96.7834,y14;TX,Dallas,32.8436,-96.7834,y14
+Southwest Texas College|TX,Uvalde,29.2197,-99.7412,y13;TX,Uvalde,29.2197,-99.7412,y13;TX,Uvalde,29.2197,-99.7412,y13;TX,Uvalde,29.2197,-99.7412,y13
+Southwestern University|TX,Williamson,30.6343,-97.6657,y11;TX,Williamson,30.6343,-97.6657,y11;TX,Williamson,30.6343,-97.6657,y11;TX,Williamson,30.6343,-97.6657,y11
+Southwest Texas State University|TX,Hays,29.8889,-97.9430,y15,Texas State University;TX,Hays,29.8889,-97.9430,y15,Texas State University;TX,Hays,29.8889,-97.9430,y15,Texas State University;TX,Hays,29.8889,-97.9430,y15,Texas State University
+Southwest Texas State|TX,Hays,29.8889,-97.9430,y15,Texas State University;TX,Hays,29.8889,-97.9430,y15,Texas State University;TX,Hays,29.8889,-97.9430,y15,Texas State University;TX,Hays,29.8889,-97.9430,y15,Texas State University
+Southwestern Adventist University|TX,Johnson,32.3976,-97.3270,y8;TX,Johnson,32.3976,-97.3270,y8;TX,Johnson,32.3976,-97.3270,y8;TX,Johnson,32.3976,-97.3270,y8
+Southwestern Christian College|TX,Kaufman,32.7355,-96.2856,y8;TX,Kaufman,32.7355,-96.2856,y8;TX,Kaufman,32.7355,-96.2856,y8;TX,Kaufman,32.7355,-96.2856,y8
+Southern Utah University|UT,Iron,37.6746,-113.0701,y14;UT,Iron,37.6746,-113.0701,y14;UT,Iron,37.6746,-113.0701,y14;UT,Iron,37.6746,-113.0701,y14
+Southside College of Health Sciences|VA,Colonial Heights (city),37.2677,-77.4003,y8;VA,Colonial Heights (city),37.2677,-77.4003,y8;VA,Colonial Heights (city),37.2677,-77.4003,y8;VA,Colonial Heights (city),37.2677,-77.4003,y8
+Southeastern Free Will Baptist Bible College|NC,Wake,35.8002,-78.4164,y8;NC,Wake,35.8002,-78.4164,y8;NC,Wake,35.8002,-78.4164,y8;NC,Wake,35.8002,-78.4164,y8
+Southeastern Free Will Baptist College|NC,Wake,35.8002,-78.4164,y8,Southeastern Free Will Baptist Bible College;NC,Wake,35.8002,-78.4164,y8,Southeastern Free Will Baptist Bible College;NC,Wake,35.8002,-78.4164,y8,Southeastern Free Will Baptist Bible College;NC,Wake,35.8002,-78.4164,y8,Southeastern Free Will Baptist Bible College
+Southern Virginia University|VA,Buena Vista (city),37.7404,-79.3504,y8;VA,Buena Vista (city),37.7404,-79.3504,y8;VA,Buena Vista (city),37.7404,-79.3504,y8;VA,Buena Vista (city),37.7404,-79.3504,y8
+Southside Virginia Community College|VA,Brunswick,36.8391,-77.9180,y11;VA,Brunswick,36.8391,-77.9180,y11;VA,Brunswick,36.8391,-77.9180,y11;VA,Brunswick,36.8391,-77.9180,y11
+Southwest Virginia Community College|VA,Tazewell,37.0062,-81.7967,y11;VA,Tazewell,37.0062,-81.7967,y11;VA,Tazewell,37.0062,-81.7967,y11;VA,Tazewell,37.0062,-81.7967,y11
+Southwest Virginia|VA,Tazewell,37.0062,-81.7967,y11,Southwest Virginia Community College;VA,Tazewell,37.0062,-81.7967,y11,Southwest Virginia Community College;VA,Tazewell,37.0062,-81.7967,y11,Southwest Virginia Community College;VA,Tazewell,37.0062,-81.7967,y11,Southwest Virginia Community College
+South Seattle College|WA,King,47.5475,-122.3527,y13;WA,King,47.5475,-122.3527,y13;WA,King,47.5475,-122.3527,y13;WA,King,47.5475,-122.3527,y13
+South Sea|WA,King,47.5475,-122.3527,y13,South Seattle College;WA,King,47.5475,-122.3527,y13,South Seattle College;WA,King,47.5475,-122.3527,y13,South Seattle College;WA,King,47.5475,-122.3527,y13,South Seattle College
+South CC|WA,King,47.5475,-122.3527,y13,South Seattle College;WA,King,47.5475,-122.3527,y13,South Seattle College;WA,King,47.5475,-122.3527,y13,South Seattle College;WA,King,47.5475,-122.3527,y13,South Seattle College
+South Puget Sound Community College|WA,Thurston,47.0237,-122.9296,y11;WA,Thurston,47.0237,-122.9296,y11;WA,Thurston,47.0237,-122.9296,y11;WA,Thurston,47.0237,-122.9296,y11
+Southern West Virginia Community and Technical College|WV,Logan,37.8518,-82.0230,y11;WV,Logan,37.8518,-82.0230,y11;WV,Logan,37.8518,-82.0230,y11;WV,Logan,37.8518,-82.0230,y11
+Southwest Wisconsin Technical College|WI,Grant,42.9762,-90.6377,y11;WI,Grant,42.9762,-90.6377,y11;WI,Grant,42.9762,-90.6377,y11;WI,Grant,42.9762,-90.6377,y11
+Southwest Tech|WI,Grant,42.9762,-90.6377,y11,Southwest Wisconsin Technical College;WI,Grant,42.9762,-90.6377,y11,Southwest Wisconsin Technical College;WI,Grant,42.9762,-90.6377,y11,Southwest Wisconsin Technical College;WI,Grant,42.9762,-90.6377,y11,Southwest Wisconsin Technical College
+Southern Union State Community College|AL,Randolph,33.1288,-85.5724,y13;AL,Randolph,33.1288,-85.5724,y13;AL,Randolph,33.1288,-85.5724,y13;AL,Randolph,33.1288,-85.5724,y13
+South Florida Bible College and Theological Seminary|FL,Broward,26.3029,-80.1345,y8;FL,Broward,26.3029,-80.1345,y8;FL,Broward,26.3029,-80.1345,y8;FL,Broward,26.3029,-80.1345,y8
+Southeastern Technical College|GA,Toombs,32.2039,-82.3658,y11;GA,Toombs,32.2039,-82.3658,y11;GA,Toombs,32.2039,-82.3658,y11;GA,Toombs,32.2039,-82.3658,y11
+Southwest College for the Deaf|TX,Howard,32.2265,-101.5029,y8;TX,Howard,32.2265,-101.5029,y8;TX,Howard,32.2265,-101.5029,y8;TX,Howard,32.2265,-101.5029,y8
+Soka University of America|CA,Orange,33.5545,-117.7353,y8;CA,Orange,33.5545,-117.7353,y8;CA,Orange,33.5545,-117.7353,y8;CA,Orange,33.5545,-117.7353,y8
+Soka|CA,Orange,33.5545,-117.7353,y8,Soka University of America;CA,Orange,33.5545,-117.7353,y8,Soka University of America;CA,Orange,33.5545,-117.7353,y8,Soka University of America;CA,Orange,33.5545,-117.7353,y8,Soka University of America
+South Texas College|TX,Hidalgo,26.2176,-98.2536,y15;TX,Hidalgo,26.2176,-98.2536,y15;TX,Hidalgo,26.2176,-98.2536,y15;TX,Hidalgo,26.2176,-98.2536,y15
+Sonoran University of Health Sciences|AZ,Maricopa,33.4079,-111.8944,y8;AZ,Maricopa,33.4079,-111.8944,y8;AZ,Maricopa,33.4079,-111.8944,y8;AZ,Maricopa,33.4079,-111.8944,y8
+South Louisiana Community College|LA,Lafayette,30.2186,-92.0509,y13;LA,Lafayette,30.2186,-92.0509,y13;LA,Lafayette,30.2186,-92.0509,y13;LA,Lafayette,30.2186,-92.0509,y13
+Southern University Law Center|LA,East Baton Rouge,30.5239,-91.1944,y8;LA,East Baton Rouge,30.5239,-91.1944,y8;LA,East Baton Rouge,30.5239,-91.1944,y8;LA,East Baton Rouge,30.5239,-91.1944,y8
+South Georgia State College|GA,Coffee,31.4959,-82.8552,y11;GA,Coffee,31.4959,-82.8552,y11;GA,Coffee,31.4959,-82.8552,y11;GA,Coffee,31.4959,-82.8552,y11
+Southern Regional Technical College|GA,Thomas,30.8638,-83.9514,y13;GA,Thomas,30.8638,-83.9514,y13;GA,Thomas,30.8638,-83.9514,y13;GA,Thomas,30.8638,-83.9514,y13
+Southwest Georgia Technical College|GA,Thomas,30.8638,-83.9514,y13,Southern Regional Technical College;GA,Thomas,30.8638,-83.9514,y13,Southern Regional Technical College;GA,Thomas,30.8638,-83.9514,y13,Southern Regional Technical College;GA,Thomas,30.8638,-83.9514,y13,Southern Regional Technical College
+Southwestern Baptist Theological Seminary|TX,Tarrant,32.6817,-97.3482,y11;TX,Tarrant,32.6817,-97.3482,y11;TX,Tarrant,32.6817,-97.3482,y11;TX,Tarrant,32.6817,-97.3482,y11
+South Union Street Courthouse &|NC,Cabarrus,35.4094,-80.5802,z9;NC,Cabarrus,35.4094,-80.5802,z9;NC,Cabarrus,35.4094,-80.5802,z9;NC,Cabarrus,35.4094,-80.5802,z9
+South Greensboro|NC,Guilford,36.0616,-79.7843,z9;NC,Guilford,36.0616,-79.7843,z9;NC,Guilford,36.0616,-79.7843,z9;NC,Guilford,36.0616,-79.7843,z9
+SoHo-Cast Iron|NY,New York,40.7231,-74.0004,z9;NY,New York,40.7231,-74.0004,z9;NY,New York,40.7231,-74.0004,z9;NY,New York,40.7231,-74.0004,z9
+South Street Seaport|NY,New York,40.7088,-74.0017,z9;NY,New York,40.7071,-74.0021,z9;NY,New York,40.7071,-74.0021,z9;NY,New York,40.7071,-74.0021,z9
+South Bonnie Brae Tract|CA,Los Angeles,34.0500,-118.2783,z9;CA,Los Angeles,34.0500,-118.2783,z9;CA,Los Angeles,34.0500,-118.2783,z9
+South Marengo|CA,Los Angeles,34.1368,-118.1460,z9;CA,Los Angeles,34.1368,-118.1460,z9;CA,Los Angeles,34.1368,-118.1460,z9
+Southern California Sanitarium|CA,Los Angeles,34.1426,-118.0920,z9;CA,Los Angeles,34.1426,-118.0920,z9;CA,Los Angeles,34.1426,-118.0920,z9
+Southern Pacific Company Hospital|CA,San Francisco,37.7737,-122.4413,z9;CA,San Francisco,37.7737,-122.4413,z9;CA,San Francisco,37.7737,-122.4413,z9
+South Lake Morton|FL,Polk,28.0326,-81.9517,z9;FL,Polk,28.0326,-81.9517,z9;FL,Polk,28.0326,-81.9517,z9
+South Peninsula|FL,Volusia,29.2104,-81.0052,z9;FL,Volusia,29.2104,-81.0052,z9;FL,Volusia,29.2104,-81.0052,z9
+Southern Cassadaga Spiritualist Camp|FL,Volusia,28.9648,-81.2371,z9;FL,Volusia,28.9648,-81.2371,z9;FL,Volusia,28.9648,-81.2371,z9
+Somers Hamlet|NY,Westchester,41.3310,-73.6777,z9;NY,Westchester,41.3310,-73.6777,z9;NY,Westchester,41.3310,-73.6777,z9
+South End-Groesbeckville|NY,Albany,42.6400,-73.7596,z9;NY,Albany,42.6400,-73.7596,z9;NY,Albany,42.6400,-73.7596,z9
+South Salina Street Downtown|NY,Onondaga,43.0500,-76.1518,z9;NY,Onondaga,43.0500,-76.1518,z9;NY,Onondaga,43.0500,-76.1518,z9
+South Street Area|NY,Cayuga,42.9301,-76.5629,z9;NY,Cayuga,42.9301,-76.5629,z9;NY,Cayuga,42.9301,-76.5629,z9
+South Wedge|NY,Monroe,43.1456,-77.6055,z9;NY,Monroe,43.1456,-77.6055,z9;NY,Monroe,43.1456,-77.6055,z9
+Southampton Village|NY,Suffolk,40.8757,-72.3999,z9;NY,Suffolk,40.8757,-72.3999,z9;NY,Suffolk,40.8757,-72.3999,z9
+Solar Hill|VA,Bristol (city),36.6004,-82.1857,z9;VA,Bristol (city),36.6004,-82.1857,z9;VA,Bristol (city),36.6004,-82.1857,z9
+South Rockfish Valley|VA,Nelson,37.8956,-78.8786,z9;VA,Nelson,37.8956,-78.8786,z9;VA,Nelson,37.8956,-78.8786,z9
+Southern Albemarle|VA,Albemarle,37.8611,-78.5478,z9;VA,Albemarle,37.8611,-78.5478,z9;VA,Albemarle,37.8611,-78.5478,z9
+Southwest Mountains|VA,Albemarle,38.0798,-78.2761,z9;VA,Albemarle,38.0798,-78.2761,z9;VA,Albemarle,38.0798,-78.2761,z9

@@ -23,3 +23,8 @@ Aquia Inlet Estates|VA,Stafford,38.4234,-77.3635,0
 Aquia Overlook|VA,Stafford,38.4429,-77.3656,0
 Aquilla|AL,Choctaw,31.7124,-88.4139,0;MO,Stoddard,36.9470,-89.9148,0;OH,Geauga,41.5726,-81.1543,8;TX,Hill,31.8515,-97.2181,7
 Aquone|NC,Macon,35.2073,-83.6271,0
+Aquinas College|MI,Kent,42.9602,-85.6288,y11;MI,Kent,42.9602,-85.6288,y11;MI,Kent,42.9602,-85.6288,y11;MI,Kent,42.9602,-85.6288,y11
+AQ|MI,Kent,42.9602,-85.6288,y11,Aquinas College;MI,Kent,42.9602,-85.6288,y11,Aquinas College;MI,Kent,42.9602,-85.6288,y11,Aquinas College;MI,Kent,42.9602,-85.6288,y11,Aquinas College
+Aquinas Institute of Theology|MO,St. Louis (city),38.6343,-90.2378,y8;MO,St. Louis (city),38.6343,-90.2378,y8;MO,St. Louis (city),38.6343,-90.2378,y8;MO,St. Louis (city),38.6343,-90.2378,y8
+Aquinas Institute|MO,St. Louis (city),38.6343,-90.2378,y8,Aquinas Institute of Theology;MO,St. Louis (city),38.6343,-90.2378,y8,Aquinas Institute of Theology;MO,St. Louis (city),38.6343,-90.2378,y8,Aquinas Institute of Theology;MO,St. Louis (city),38.6343,-90.2378,y8,Aquinas Institute of Theology
+Aquatic Park|CA,San Francisco,37.8082,-122.4124,z9;CA,San Francisco,37.8082,-122.4124,z9;CA,San Francisco,37.8082,-122.4124,z9

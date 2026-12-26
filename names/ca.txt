@@ -411,13 +411,13 @@ Calvert Manor|MD,Calvert,38.6765,-76.6327,0;MD,Prince George's,38.6901,-77.0089,
 Calvert Terrace|MD,Talbot,38.7779,-76.0641,0
 Calvert Towne|MD,Calvert,38.5307,-76.5761,0
 Calvert Woods|MD,Calvert,38.6854,-76.6077,0
-Calverton|MD,Baltimore (city),39.2896,-76.6602,0;MD,Prince George's,39.0576,-76.9358,12;MD,Queen Anne's,38.9401,-76.2986,0;NY,Suffolk,40.9065,-72.7434,14;VA,Fauquier,38.6321,-77.6705,12
+Calverton|MD,Baltimore (city),39.2896,-76.6602,0;MD,Prince George's,39.0576,-76.9358,12;MD,Queen Anne's,38.9401,-76.2986,0;NY,Suffolk,40.9065,-72.7434,14;VA,Fauquier,38.6321,-77.6705,12;VA,Fauquier,38.6347,-77.6697,z9;VA,Fauquier,38.6347,-77.6697,z9;VA,Fauquier,38.6347,-77.6697,z9
 Calverton Heights|MD,Baltimore (city),39.2943,-76.6636,0
 Calverton Park|MO,St. Louis,38.7648,-90.3137,10
 Calvertville|IN,Greene,39.1164,-86.9039,0
 Calvey|MO,Franklin,38.3476,-90.7962,x
 Calville|CA,Humboldt,40.9362,-124.1003,0
-Calvin|AR,Lawrence,35.9301,-91.0587,0;GA,Dodge,32.0085,-83.1402,0;GA,Jasper,33.3798,-83.7041,0;IL,White,38.2081,-88.0186,0;KY,Bell,36.7223,-83.6221,0;LA,Winn,31.9657,-92.7757,8;NC,Burke,35.7335,-81.7304,0;ND,Cavalier,48.8525,-98.9354,4;OK,Hughes,34.9679,-96.2486,8;PA,Huntingdon,40.3367,-78.0272,0;SC,Chester,34.8024,-81.3648,x;VA,Lee,36.8520,-82.9416,0;WV,Nicholas,38.3368,-80.7145,0
+Calvin|AR,Lawrence,35.9301,-91.0587,0;GA,Dodge,32.0085,-83.1402,0;GA,Jasper,33.3798,-83.7041,0;IL,White,38.2081,-88.0186,0;KY,Bell,36.7223,-83.6221,0;LA,Winn,31.9657,-92.7757,8;NC,Burke,35.7335,-81.7304,0;ND,Cavalier,48.8525,-98.9354,4;OK,Hughes,34.9679,-96.2486,8;PA,Huntingdon,40.3367,-78.0272,0;SC,Chester,34.8024,-81.3648,x;VA,Lee,36.8520,-82.9416,0;WV,Nicholas,38.3368,-80.7145,0;MI,Kent,42.9299,-85.5875,y11,Calvin University;MI,Kent,42.9299,-85.5875,y11,Calvin University;MI,Kent,42.9299,-85.5875,y11,Calvin University;MI,Kent,42.9299,-85.5875,y11,Calvin University
 Calvin Center|MI,Cass,41.8459,-85.9350,0
 Calvinos Liberty|FL,Hillsborough,27.8753,-82.4936,0
 Calwa|CA,Fresno,36.7105,-119.7585,9
@@ -452,7 +452,7 @@ Cambodia Town|CA,Los Angeles,33.7900,-118.1689,0
 Cambon|FL,Duval,30.3461,-81.8062,0;IL,Franklin,37.8995,-88.9981,0
 Cambra|PA,Luzerne,41.1981,-76.3058,0
 Cambray|NM,Luna,32.2254,-107.3175,0
-Cambria|CA,San Luis Obispo,35.5641,-121.0807,12;IA,Wayne,40.8378,-93.4024,0;IL,Williamson,37.7814,-89.1192,11;IN,Clinton,40.3659,-86.5592,0;MD,Baltimore,39.4946,-76.5872,0;MD,Harford,39.7112,-76.3486,0;MI,Hillsdale,41.8220,-84.6650,10;MN,Blue Earth,44.2386,-94.3144,0;TN,McMinn,35.2817,-84.5363,0;VA,Montgomery,37.1432,-80.3959,0;WI,Columbia,43.5422,-89.1073,10;WV,Harrison,39.3673,-80.3601,0;WV,Nicholas,38.2654,-81.1996,0;WY,Weston,43.9404,-104.2091,x
+Cambria|CA,San Luis Obispo,35.5641,-121.0807,12;IA,Wayne,40.8378,-93.4024,0;IL,Williamson,37.7814,-89.1192,11;IN,Clinton,40.3659,-86.5592,0;MD,Baltimore,39.4946,-76.5872,0;MD,Harford,39.7112,-76.3486,0;MI,Hillsdale,41.8220,-84.6650,10;MN,Blue Earth,44.2386,-94.3144,0;TN,McMinn,35.2817,-84.5363,0;VA,Montgomery,37.1432,-80.3959,0;WI,Columbia,43.5422,-89.1073,10;WV,Harrison,39.3673,-80.3601,0;WV,Nicholas,38.2654,-81.1996,0;WY,Weston,43.9404,-104.2091,x;VA,Montgomery,37.1418,-80.4058,z9;VA,Montgomery,37.1418,-80.4058,z9;VA,Montgomery,37.1418,-80.4058,z9
 Cambria Center|NY,Niagara,43.1778,-78.8195,0
 Cambria City|PA,Cambria,40.3401,-78.9303,0
 Cambria County|PA,,40.495,-78.713,c
@@ -460,7 +460,7 @@ Cambria Heights|NY,Queens,40.6945,-73.7385,0
 Cambria Hills|GA,Cobb,34.0723,-84.5847,0
 Cambria Pines|CA,San Luis Obispo,35.5675,-121.0941,0
 Cambrian Park|CA,Santa Clara,37.2569,-121.9308,9
-Cambridge|AL,Randolph,33.3862,-85.4588,0;GA,Columbia,33.5362,-82.0554,0;IA,Story,41.8983,-93.5291,10;ID,Bannock,42.4505,-112.1166,0;ID,Washington,44.5727,-116.6760,9;IL,Henry,41.3036,-90.1929,11;KS,Cowley,37.3161,-96.6645,7;KY,Jefferson,38.2217,-85.6166,7;MA,Middlesex,42.3751,-71.1056,17;MA,Worcester,42.2445,-71.8120,0;MD,Dorchester,38.5632,-76.0788,14;ME,Somerset,45.0242,-69.4739,0;MN,Isanti,45.5727,-93.2244,13;MO,Saline,39.2578,-92.9488,0;NC,Cumberland,35.0918,-78.9400,0;NC,Pitt,35.5813,-77.3875,0;NC,Rockingham,36.3349,-79.6331,0;NE,Furnas,40.2820,-100.1657,10;NJ,Burlington,39.8976,-74.9079,0;NJ,Burlington,40.0290,-74.9727,0;NV,Lyon,38.6882,-119.0140,x;NY,Washington,43.0281,-73.3812,11;OH,Guernsey,40.0312,-81.5885,13;OK,Kiowa,35.0728,-99.2054,0;PA,Chester,40.0815,-75.9374,9;SC,Greenwood,34.0776,-81.9584,0;SC,Greenwood,34.1454,-82.0246,x;SC,Spartanburg,34.9154,-82.0540,0;TN,Warren,35.7931,-85.6958,0;TX,Grayson,33.8112,-96.7281,0;VA,Chesterfield,37.5304,-77.5797,0;VT,Lamoille,44.6448,-72.8762,8;WI,Jefferson,43.0036,-89.0165,11
+Cambridge|AL,Randolph,33.3862,-85.4588,0;GA,Columbia,33.5362,-82.0554,0;IA,Story,41.8983,-93.5291,10;ID,Bannock,42.4505,-112.1166,0;ID,Washington,44.5727,-116.6760,9;IL,Henry,41.3036,-90.1929,11;KS,Cowley,37.3161,-96.6645,7;KY,Jefferson,38.2217,-85.6166,7;MA,Middlesex,42.3751,-71.1056,17;MA,Worcester,42.2445,-71.8120,0;MD,Dorchester,38.5632,-76.0788,14;ME,Somerset,45.0242,-69.4739,0;MN,Isanti,45.5727,-93.2244,13;MO,Saline,39.2578,-92.9488,0;NC,Cumberland,35.0918,-78.9400,0;NC,Pitt,35.5813,-77.3875,0;NC,Rockingham,36.3349,-79.6331,0;NE,Furnas,40.2820,-100.1657,10;NJ,Burlington,39.8976,-74.9079,0;NJ,Burlington,40.0290,-74.9727,0;NV,Lyon,38.6882,-119.0140,x;NY,Washington,43.0281,-73.3812,11;OH,Guernsey,40.0312,-81.5885,13;OK,Kiowa,35.0728,-99.2054,0;PA,Chester,40.0815,-75.9374,9;SC,Greenwood,34.0776,-81.9584,0;SC,Greenwood,34.1454,-82.0246,x;SC,Spartanburg,34.9154,-82.0540,0;TN,Warren,35.7931,-85.6958,0;TX,Grayson,33.8112,-96.7281,0;VA,Chesterfield,37.5304,-77.5797,0;VT,Lamoille,44.6448,-72.8762,8;WI,Jefferson,43.0036,-89.0165,11;NY,Washington,43.0267,-73.3825,z9;NY,Washington,43.0267,-73.3825,z9;NY,Washington,43.0267,-73.3825,z9
 Cambridge City|IN,Wayne,39.8125,-85.1716,11
 Cambridge Estates|AL,Mobile,30.6607,-88.1550,0;GA,DeKalb,33.9412,-84.3205,0;GA,Fayette,33.3082,-84.4096,0;MD,Carroll,39.6495,-77.0191,0;TN,Hamilton,35.0454,-85.1258,0
 Cambridge Forest|GA,Newton,33.6271,-83.8774,0;NC,Wake,35.8140,-78.7814,0
@@ -524,7 +524,7 @@ Cameo|CA,Fresno,36.7647,-119.7032,0;CO,Mesa,39.1486,-108.3209,0;GA,Meriwether,32
 Cameo Estates|CO,Jefferson,39.8386,-105.1531,0
 Cameo Park|UT,Salt Lake,40.5908,-111.8416,0
 Cameo Villas|FL,Hillsborough,28.0328,-82.5524,0
-Cameron|AL,Walker,33.7959,-87.2717,0;AZ,Coconino,35.8758,-111.4129,14;CA,Kern,35.0966,-118.2976,0;CA,Mendocino,39.2724,-123.5545,0;GA,Screven,32.5580,-81.6737,0;IA,Cerro Gordo,43.0827,-93.1883,0;IA,Dubuque,42.6661,-90.8660,0;ID,Nez Perce,46.6057,-116.5721,0;IL,Warren,40.8889,-90.5174,9;KS,Cowley,37.0770,-96.8539,0;LA,Cameron,29.7977,-93.3252,13;MO,Clinton,39.7403,-94.2411,13;MS,Madison,32.8357,-89.8840,0;MT,Judith Basin,46.9083,-110.3924,x;MT,Madison,45.2033,-111.6786,0;NC,Moore,35.3268,-79.2553,8;NE,Hall,40.9172,-98.6354,0;NY,Steuben,42.1992,-77.4064,0;OH,Monroe,39.7670,-80.9448,0;OK,Le Flore,35.1340,-94.5347,8;OR,Jackson,42.1998,-123.0442,x;PA,Cameron,41.4542,-78.1756,0;PA,Northumberland,40.9343,-76.7075,0;PA,Union,40.9743,-76.9766,0;SC,Calhoun,33.5577,-80.7145,9;TX,Milam,30.8532,-96.9769,12;VA,Alexandria (city),38.8015,-77.1339,0;WI,Barron,45.4086,-91.7441,11;WV,Marshall,39.8270,-80.5665,10
+Cameron|AL,Walker,33.7959,-87.2717,0;AZ,Coconino,35.8758,-111.4129,14;CA,Kern,35.0966,-118.2976,0;CA,Mendocino,39.2724,-123.5545,0;GA,Screven,32.5580,-81.6737,0;IA,Cerro Gordo,43.0827,-93.1883,0;IA,Dubuque,42.6661,-90.8660,0;ID,Nez Perce,46.6057,-116.5721,0;IL,Warren,40.8889,-90.5174,9;KS,Cowley,37.0770,-96.8539,0;LA,Cameron,29.7977,-93.3252,13;MO,Clinton,39.7403,-94.2411,13;MS,Madison,32.8357,-89.8840,0;MT,Judith Basin,46.9083,-110.3924,x;MT,Madison,45.2033,-111.6786,0;NC,Moore,35.3268,-79.2553,8;NE,Hall,40.9172,-98.6354,0;NY,Steuben,42.1992,-77.4064,0;OH,Monroe,39.7670,-80.9448,0;OK,Le Flore,35.1340,-94.5347,8;OR,Jackson,42.1998,-123.0442,x;PA,Cameron,41.4542,-78.1756,0;PA,Northumberland,40.9343,-76.7075,0;PA,Union,40.9743,-76.9766,0;SC,Calhoun,33.5577,-80.7145,9;TX,Milam,30.8532,-96.9769,12;VA,Alexandria (city),38.8015,-77.1339,0;WI,Barron,45.4086,-91.7441,11;WV,Marshall,39.8270,-80.5665,10;NC,Moore,35.3267,-79.2573,z9;NC,Moore,35.3267,-79.2573,z9;NC,Moore,35.3267,-79.2573,z9;NC,Moore,35.3267,-79.2573,z9
 Cameron Acres|FL,Hillsborough,28.0559,-82.0950,0
 Cameron Airpark Estates|CA,El Dorado,38.6810,-120.9886,0
 Cameron City|FL,Seminole,28.7569,-81.2187,0
@@ -540,7 +540,7 @@ Cameron Glen|GA,Fulton,33.9151,-84.4299,0
 Cameron Hills|DE,New Castle,39.7932,-75.6941,0;VA,Chesterfield,37.3426,-77.3430,0
 Cameron Mills|NY,Steuben,42.1804,-77.3636,0
 Cameron Parish|LA,,29.847,-93.199,c
-Cameron Park|CA,El Dorado,38.6688,-120.9872,13;MT,Yellowstone,45.7997,-108.5818,0;NC,Wake,35.7868,-78.6572,0;TX,Cameron,25.9645,-97.4767,8
+Cameron Park|CA,El Dorado,38.6688,-120.9872,13;MT,Yellowstone,45.7997,-108.5818,0;NC,Wake,35.7868,-78.6572,0;TX,Cameron,25.9645,-97.4767,8;NC,Wake,35.7870,-78.6561,z9;NC,Wake,35.7870,-78.6561,z9;NC,Wake,35.7870,-78.6561,z9;NC,Wake,35.7870,-78.6561,z9
 Cameron Park Colonia|TX,Cameron,25.9715,-97.4783,0
 Cameron Point|GA,Hall,34.3034,-83.9027,0
 Cameron Ridge|MD,Charles,38.5051,-76.8241,0
@@ -898,7 +898,7 @@ Canadice Corners|NY,Ontario,42.7370,-77.5417,0
 Canadohta Lake|PA,Crawford,41.8137,-79.8348,10
 Canady Landing|SC,Charleston,32.8155,-80.4048,0
 Canadys|SC,Colleton,33.0557,-80.6204,0
-Canajoharie|NY,Montgomery,42.9056,-74.5718,11
+Canajoharie|NY,Montgomery,42.9056,-74.5718,11;NY,Montgomery,42.9010,-74.5723,z9;NY,Montgomery,42.9010,-74.5723,z9;NY,Montgomery,42.9010,-74.5723,z9
 Canal Addition|FL,Orange,28.4642,-81.3448,x
 Canal Center|PA,Venango,41.4720,-79.9339,0
 Canal Fulton|OH,Stark,40.8898,-81.5976,12
@@ -915,7 +915,7 @@ Canalou|MO,New Madrid,36.7551,-89.6870,7
 Canalport|IL,Cook,41.8439,-87.6706,0;OH,Paulding,41.1173,-84.4277,0
 Canan|PA,Blair,40.4620,-78.4297,0
 Canan Station|PA,Blair,40.4586,-78.4311,6
-Canandaigua|MI,Lenawee,41.7987,-84.2344,0;NY,Ontario,42.8742,-77.2880,13
+Canandaigua|MI,Lenawee,41.7987,-84.2344,0;NY,Ontario,42.8742,-77.2880,13;NY,Ontario,42.8920,-77.2828,z9;NY,Ontario,42.8920,-77.2828,z9;NY,Ontario,42.8920,-77.2828,z9
 Canarsie|NY,Kings,40.6437,-73.9007,0
 Canary|OR,Lane,43.9279,-124.0354,0;TX,Madison,30.9935,-96.1783,0
 Canaryville|IL,Cook,41.8148,-87.6403,0
@@ -1209,7 +1209,7 @@ Cape Arthur|MD,Anne Arundel,39.0790,-76.5247,0
 Cape Canaveral|FL,Brevard,28.4058,-80.6048,13
 Cape Carlyn|VA,Franklin,37.1501,-79.7145,0
 Cape Carteret|NC,Carteret,34.6916,-77.0630,11
-Cape Charles|VA,Northampton,37.2679,-76.0174,10
+Cape Charles|VA,Northampton,37.2679,-76.0174,10;VA,Northampton,37.2698,-76.0161,z9;VA,Northampton,37.2698,-76.0161,z9;VA,Northampton,37.2698,-76.0161,z9
 Cape Charlie|VA,King and Queen,37.7846,-77.0958,0
 Cape Choccolocco|AL,Talladega,33.5684,-86.1750,0
 Cape Cod Estates|UT,Salt Lake,40.6727,-112.0261,0
@@ -1288,8 +1288,8 @@ Capitol Block Addition|UT,Weber,41.2216,-111.9494,0
 Capitol City|CO,Hinsdale,38.0072,-107.4667,x
 Capitol Estates|MD,Charles,38.5862,-76.9553,0
 Capitol Green|DE,Kent,39.1551,-75.5169,0
-Capitol Heights|AL,Montgomery,32.3824,-86.2755,0;IA,Polk,41.6333,-93.5202,0;MD,Prince George's,38.8851,-76.9158,12;UT,Salt Lake,40.7855,-111.8652,0
-Capitol Hill|DC,District of Columbia,38.8890,-77.0003,0;NJ,Burlington,40.0554,-74.9035,0;OR,Multnomah,45.4654,-122.6976,0;TN,Franklin,35.2912,-86.0653,0;UT,Salt Lake,40.7844,-111.8674,0;WA,King,47.6234,-122.3196,0
+Capitol Heights|AL,Montgomery,32.3824,-86.2755,0;IA,Polk,41.6333,-93.5202,0;MD,Prince George's,38.8851,-76.9158,12;UT,Salt Lake,40.7855,-111.8652,0;NC,Wake,35.7900,-78.6218,z9;NC,Wake,35.7900,-78.6218,z9;NC,Wake,35.7900,-78.6218,z9;NC,Wake,35.7900,-78.6218,z9
+Capitol Hill|DC,District of Columbia,38.8890,-77.0003,0;NJ,Burlington,40.0554,-74.9035,0;OR,Multnomah,45.4654,-122.6976,0;TN,Franklin,35.2912,-86.0653,0;UT,Salt Lake,40.7844,-111.8674,0;WA,King,47.6234,-122.3196,0;DC,District of Columbia,38.8871,-76.9972,z9;DC,District of Columbia,38.8871,-76.9972,z9;DC,District of Columbia,38.8871,-76.9972,z9
 Capitol Hills|MD,Anne Arundel,39.1987,-76.6169,0
 Capitol Homes|GA,Fulton,33.7473,-84.3855,0
 Capitol Oaks|IL,St. Clair,38.5900,-89.9684,0
@@ -1600,7 +1600,7 @@ Carnarvon|IA,Sac,42.2536,-95.0217,0
 Carnation|OR,Washington,45.5076,-123.1026,0;WA,King,47.6479,-121.9140,11
 Carne|GA,Dodge,32.3216,-83.2765,x;NM,Luna,32.2881,-107.5714,0
 Carnegie|GA,Randolph,31.6429,-84.7791,0;NY,Erie,42.7473,-78.8453,0;OK,Caddo,35.1037,-98.6037,10;PA,Allegheny,40.4087,-80.0834,13;TN,Washington,36.3282,-82.3413,0
-Carnegie Hill|NY,New York,40.7833,-73.9547,0
+Carnegie Hill|NY,New York,40.7833,-73.9547,0;NY,New York,40.7858,-73.9562,z9;NY,New York,40.7858,-73.9562,z9;NY,New York,40.7858,-73.9562,z9;NY,New York,40.7858,-73.9562,z9
 Carnegie Place|GA,Fayette,33.5084,-84.4274,0
 Carneiro|KS,Ellsworth,38.7389,-98.0309,0
 Carnelian Bay|CA,Placer,39.2269,-120.0819,10
@@ -1660,7 +1660,7 @@ Carolina Country|NC,Onslow,34.7668,-77.3297,0
 Carolina Dunes|NC,Dare,36.1910,-75.7605,0
 Carolina Forest|NC,Montgomery,35.3618,-80.0517,0;SC,Horry,33.7664,-78.9135,13
 Carolina Gardens|SC,Sumter,33.9363,-80.3540,0;TX,Harris,29.6542,-95.3662,0
-Carolina Heights|NC,Pitt,35.5938,-77.3914,0;SC,Aiken,33.4871,-81.9587,0;SC,Greenville,34.8112,-82.4535,0
+Carolina Heights|NC,Pitt,35.5938,-77.3914,0;SC,Aiken,33.4871,-81.9587,0;SC,Greenville,34.8112,-82.4535,0;NC,New Hanover,34.2393,-77.9288,z9;NC,New Hanover,34.2393,-77.9288,z9;NC,New Hanover,34.2393,-77.9288,z9;NC,New Hanover,34.2393,-77.9288,z9
 Carolina Hills|MD,Frederick,39.2834,-77.3594,0;SC,Pickens,34.6807,-82.8029,0
 Carolina Junction|VA,Chesapeake (city),36.8157,-76.2599,0
 Carolina Meadows|NC,Chatham,35.8595,-79.0222,8
@@ -1698,7 +1698,7 @@ Carp Circle|VA,York,37.2507,-76.5655,0
 Carp Lake|MI,Emmet,45.6972,-84.7500,10
 Carp Lake Landing|MI,Ontonagon,46.8302,-89.7165,0
 Carpendale|WV,Mineral,39.6332,-78.7837,10
-Carpenter|AL,Baldwin,30.8571,-87.8661,0;AL,Washington,31.5416,-88.2364,0;AR,Drew,33.4107,-91.8501,0;CA,Alameda,37.6133,-122.0444,0;DE,New Castle,39.8184,-75.4644,0;IA,Mitchell,43.4150,-93.0149,7;IL,Madison,38.8920,-89.8943,0;KY,Whitley,36.7159,-83.9713,0;MS,Copiah,32.0340,-90.6804,0;MT,Gallatin,45.8913,-111.4644,0;NC,Wake,35.8207,-78.8717,0;OH,Meigs,39.1629,-82.2193,0;OK,Roger Mills,35.5303,-99.3718,0;PA,Philadelphia,40.0523,-75.2002,0;SD,Clark,44.6375,-97.9168,0;TX,Wilson,29.3783,-98.1847,0;WY,Laramie,41.0455,-104.3666,7
+Carpenter|AL,Baldwin,30.8571,-87.8661,0;AL,Washington,31.5416,-88.2364,0;AR,Drew,33.4107,-91.8501,0;CA,Alameda,37.6133,-122.0444,0;DE,New Castle,39.8184,-75.4644,0;IA,Mitchell,43.4150,-93.0149,7;IL,Madison,38.8920,-89.8943,0;KY,Whitley,36.7159,-83.9713,0;MS,Copiah,32.0340,-90.6804,0;MT,Gallatin,45.8913,-111.4644,0;NC,Wake,35.8207,-78.8717,0;OH,Meigs,39.1629,-82.2193,0;OK,Roger Mills,35.5303,-99.3718,0;PA,Philadelphia,40.0523,-75.2002,0;SD,Clark,44.6375,-97.9168,0;TX,Wilson,29.3783,-98.1847,0;WY,Laramie,41.0455,-104.3666,7;NC,Wake,35.8207,-78.8720,z9;NC,Wake,35.8207,-78.8720,z9;NC,Wake,35.8207,-78.8720,z9;NC,Wake,35.8207,-78.8720,z9
 Carpenter Addition|TN,Knox,36.0454,-83.8102,0
 Carpenter Beach|MD,Calvert,38.6051,-76.5144,0
 Carpenter Bottom|NC,Avery,36.0826,-81.9962,0
@@ -1740,7 +1740,7 @@ Carrabelle Lighthouse|FL,Franklin,29.8274,-84.7010,0
 Carracas|CO,Archuleta,37.0050,-107.2587,0;NM,Rio Arriba,36.9986,-107.2450,0
 Carrara|NV,Nye,36.8008,-116.7123,x
 Carraway|FL,Putnam,29.7091,-81.7865,0
-Carrboro|NC,Orange,35.9101,-79.0753,14
+Carrboro|NC,Orange,35.9101,-79.0753,14;NC,Orange,35.9102,-79.0712,z9;NC,Orange,35.9102,-79.0712,z9;NC,Orange,35.9102,-79.0712,z9;NC,Orange,35.9102,-79.0712,z9
 Carrcroft|DE,New Castle,39.7876,-75.5060,0
 Carrcroft Crest|DE,New Castle,39.7918,-75.5038,0
 Carrefour Place|GA,Gwinnett,33.8695,-84.1516,0
@@ -1939,12 +1939,12 @@ Carters Plains|MD,Talbot,38.8126,-76.0608,0
 Carters Point|VA,Mecklenburg,36.6590,-78.6333,0
 Carters Store|VA,Spotsylvania,38.1932,-77.4705,0
 Cartersburg|IN,Hendricks,39.6987,-86.4636,8
-Cartersville|AL,DeKalb,34.7584,-85.6041,0;GA,Bartow,34.1651,-84.7999,15;IA,Cerro Gordo,42.9944,-93.0830,0;KY,Garrard,37.5381,-84.4080,0;MT,Rosebud,46.2994,-106.4675,0;NC,Duplin,34.7732,-77.9194,0;OK,Haskell,35.2315,-94.8450,0;SC,Florence,34.0863,-80.0287,0;TN,Hawkins,36.5840,-82.6463,0;VA,Cumberland,37.6674,-78.0883,0;VA,Pittsylvania,36.7276,-79.3839,0
+Cartersville|AL,DeKalb,34.7584,-85.6041,0;GA,Bartow,34.1651,-84.7999,15;IA,Cerro Gordo,42.9944,-93.0830,0;KY,Garrard,37.5381,-84.4080,0;MT,Rosebud,46.2994,-106.4675,0;NC,Duplin,34.7732,-77.9194,0;OK,Haskell,35.2315,-94.8450,0;SC,Florence,34.0863,-80.0287,0;TN,Hawkins,36.5840,-82.6463,0;VA,Cumberland,37.6674,-78.0883,0;VA,Pittsylvania,36.7276,-79.3839,0;VA,Cumberland,37.6670,-78.0897,z9;VA,Cumberland,37.6670,-78.0897,z9;VA,Cumberland,37.6670,-78.0897,z9
 Carterton|VA,Russell,36.9134,-82.2210,0
 Cartertown|FL,Hillsborough,28.0010,-82.4684,0;TN,Sevier,35.7373,-83.4849,0
 Carterville|CO,Eagle,39.6308,-106.6461,0;IL,Williamson,37.7601,-89.0773,13;LA,Bossier,32.9699,-93.5882,0;MA,Worcester,42.3884,-71.6453,0;MO,Jasper,37.1492,-94.4430,11;MS,Forrest,31.3199,-89.2462,0;NY,Oswego,43.3395,-75.8927,0;SD,Lawrence,44.3375,-103.7463,x;TX,Cass,33.0693,-94.4721,0;TX,Harrison,32.6013,-94.5860,0
 Cartesville|SD,Lawrence,44.3394,-103.7574,x
-Carthage|AR,Dallas,34.0751,-92.5554,8;IL,Hancock,40.4164,-91.1363,11;IL,Ogle,41.9189,-89.3137,0;IN,Rush,39.7384,-85.5719,10;KY,Campbell,38.9356,-84.3072,0;ME,Franklin,44.6242,-70.4731,0;MO,Jasper,37.1764,-94.3102,14;MS,Adams,31.5266,-91.4460,0;MS,Leake,32.7326,-89.5362,12;NC,Moore,35.3460,-79.4170,12;NM,Socorro,33.8834,-106.6595,0;NY,Jefferson,43.9781,-75.6094,12;OH,Hamilton,39.1970,-84.4791,0;SD,Lawrence,44.3305,-103.8088,x;SD,Miner,44.1711,-97.7165,7;TN,Smith,36.2523,-85.9517,11;TX,Panola,32.1574,-94.3374,13;VA,Floyd,36.9676,-80.4959,0
+Carthage|AR,Dallas,34.0751,-92.5554,8;IL,Hancock,40.4164,-91.1363,11;IL,Ogle,41.9189,-89.3137,0;IN,Rush,39.7384,-85.5719,10;KY,Campbell,38.9356,-84.3072,0;ME,Franklin,44.6242,-70.4731,0;MO,Jasper,37.1764,-94.3102,14;MS,Adams,31.5266,-91.4460,0;MS,Leake,32.7326,-89.5362,12;NC,Moore,35.3460,-79.4170,12;NM,Socorro,33.8834,-106.6595,0;NY,Jefferson,43.9781,-75.6094,12;OH,Hamilton,39.1970,-84.4791,0;SD,Lawrence,44.3305,-103.8088,x;SD,Miner,44.1711,-97.7165,7;TN,Smith,36.2523,-85.9517,11;TX,Panola,32.1574,-94.3374,13;VA,Floyd,36.9676,-80.4959,0;WI,Kenosha,42.6230,-87.8209,y11,Carthage College;NC,Moore,35.3514,-79.4219,z9;WI,Kenosha,42.6230,-87.8209,y11,Carthage College;NC,Moore,35.3514,-79.4219,z9;WI,Kenosha,42.6230,-87.8209,y11,Carthage College;NC,Moore,35.3514,-79.4219,z9;WI,Kenosha,42.6230,-87.8209,y11,Carthage College;NC,Moore,35.3514,-79.4219,z9
 Carthage Bluff Landing|LA,Livingston,30.3080,-90.5879,0
 Carthage Junction|TN,Smith,36.1678,-85.9133,0
 Carthage Lake|IL,Henderson,40.7906,-91.0754,0
@@ -1972,7 +1972,7 @@ Caruthers Mill|GA,Walton,33.8801,-83.5929,0
 Caruthersville|MO,Pemiscot,36.1931,-89.6556,12
 Carved Rock|KY,Butler,37.1407,-86.7200,x
 Carvel Beach|MD,Anne Arundel,39.1651,-76.5350,0
-Carver|AR,Grant,34.2165,-92.6185,0;AR,Newton,35.9862,-93.0418,0;FL,Sumter,28.6572,-82.1023,0;KY,Magoffin,37.6412,-83.0502,0;MA,Plymouth,41.8834,-70.7625,0;MN,Carver,44.7636,-93.6258,13;OK,Garvin,34.5234,-97.4845,0;OR,Clackamas,45.3946,-122.4973,0;WV,Fayette,38.0759,-81.0840,x
+Carver|AR,Grant,34.2165,-92.6185,0;AR,Newton,35.9862,-93.0418,0;FL,Sumter,28.6572,-82.1023,0;KY,Magoffin,37.6412,-83.0502,0;MA,Plymouth,41.8834,-70.7625,0;MN,Carver,44.7636,-93.6258,13;OK,Garvin,34.5234,-97.4845,0;OR,Clackamas,45.3946,-122.4973,0;WV,Fayette,38.0759,-81.0840,x;VA,Richmond (city),37.5542,-77.4503,z9;VA,Richmond (city),37.5542,-77.4503,z9;VA,Richmond (city),37.5542,-77.4503,z9
 Carver Beach|MN,Carver,44.8780,-93.5377,0
 Carver County|MN,,44.821,-93.803,c
 Carver Court|VA,Hampton (city),37.0407,-76.3516,0
@@ -1995,7 +1995,7 @@ Carvin Creek Homesites|CA,Sierra,39.6285,-120.5780,0
 Carwile|OK,Alfalfa,36.4634,-98.3012,0
 Carwood|IN,Clark,38.4484,-85.8639,0
 Carwye|SD,Meade,44.2222,-103.4213,x
-Cary|AR,Craighead,35.7201,-90.6882,0;FL,Duval,30.4627,-81.7843,0;GA,Bleckley,32.5149,-83.3049,0;IL,McHenry,42.2120,-88.2381,14;IN,Putnam,39.7070,-86.8231,0;KY,Bell,36.7937,-83.6644,0;ME,Aroostook,45.9953,-67.8620,0;MS,Sharkey,32.8060,-90.9268,8;NC,Wake,35.7915,-78.7811,17
+Cary|AR,Craighead,35.7201,-90.6882,0;FL,Duval,30.4627,-81.7843,0;GA,Bleckley,32.5149,-83.3049,0;IL,McHenry,42.2120,-88.2381,14;IN,Putnam,39.7070,-86.8231,0;KY,Bell,36.7937,-83.6644,0;ME,Aroostook,45.9953,-67.8620,0;MS,Sharkey,32.8060,-90.9268,8;NC,Wake,35.7915,-78.7811,17;NC,Wake,35.7841,-78.7814,z9;NC,Wake,35.7841,-78.7814,z9;NC,Wake,35.7841,-78.7814,z9;NC,Wake,35.7841,-78.7814,z9
 Cary Woods|AL,Lee,32.6185,-85.4861,0
 Caryhurst|UT,Utah,40.3077,-111.6546,0
 Carylwood|FL,Hillsborough,28.0203,-82.2223,0
@@ -2041,7 +2041,7 @@ Casa del Sol Resorts|AZ,Maricopa,33.5848,-112.2049,0
 Casa del Sol Resorts Number One|AZ,Maricopa,33.5875,-112.2535,0
 Casablanca|NC,Cumberland,35.1374,-78.9706,0;TN,Hamblen,36.2306,-83.3241,0
 Casagmo|CT,Western Connecticut,41.2884,-73.4968,0
-Casanova|PA,Centre,40.9548,-78.1675,9;VA,Fauquier,38.6576,-77.7169,0
+Casanova|PA,Centre,40.9548,-78.1675,9;VA,Fauquier,38.6576,-77.7169,0;VA,Fauquier,38.6577,-77.7174,z9;VA,Fauquier,38.6577,-77.7174,z9;VA,Fauquier,38.6577,-77.7174,z9
 Casar|NC,Cleveland,35.5124,-81.6173,8
 Casas|TX,Starr,26.4753,-98.9333,3
 Casas Adobes|AZ,Pima,32.3234,-110.9951,14;NM,Grant,32.8104,-107.9399,9
@@ -2067,7 +2067,7 @@ Cascadia|OR,Linn,44.3973,-122.4817,12
 Cascilla|MS,Tallahatchie,33.8568,-90.0043,0
 Casco|ME,Cumberland,44.0067,-70.5228,11;MI,St. Clair,42.7525,-82.6716,0;MN,St. Louis,47.2580,-92.7019,0;VA,Hanover,37.7490,-77.6542,0;WI,Kewaunee,44.5578,-87.6181,9
 Casco Junction|WI,Kewaunee,44.5306,-87.6506,0
-Case|AR,Greene,36.2081,-90.7626,0;AR,Greene,36.2217,-90.7429,x;MO,Laclede,37.8439,-92.7638,0;MO,Warren,38.7350,-91.3740,0
+Case|AR,Greene,36.2081,-90.7626,0;AR,Greene,36.2217,-90.7429,x;MO,Laclede,37.8439,-92.7638,0;MO,Warren,38.7350,-91.3740,0;OH,Cuyahoga,41.5074,-81.6096,y14,Case Western Reserve University;OH,Cuyahoga,41.5074,-81.6096,y14,Case Western Reserve University;OH,Cuyahoga,41.5074,-81.6096,y14,Case Western Reserve University;OH,Cuyahoga,41.5074,-81.6096,y14,Case Western Reserve University
 Case Corner|CT,Capitol,41.8359,-72.7704,0
 Caselton|NV,Lincoln,37.9191,-114.4853,0
 Caselton Heights|NV,Lincoln,37.9139,-114.4792,0
@@ -2300,7 +2300,7 @@ Catalina Estates|UT,Salt Lake,40.6999,-112.0838,0
 Catalina Foothills|AZ,Pima,32.2979,-110.9187,15
 Catalina Gardens|DE,New Castle,39.6515,-75.7455,0
 Catalina Village|AZ,Maricopa,33.4598,-112.1468,0;TX,Harris,29.6984,-95.6169,0
-Cataloochee|NC,Haywood,35.6401,-83.0801,0
+Cataloochee|NC,Haywood,35.6401,-83.0801,0;NC,Haywood,35.6343,-83.0886,z9;NC,Haywood,35.6343,-83.0886,z9;NC,Haywood,35.6343,-83.0886,z9;NC,Haywood,35.6343,-83.0886,z9
 Catalpa|AL,Pike,31.8796,-85.8330,0;AR,Johnson,35.6915,-93.5266,0;LA,West Feliciana,30.8535,-91.3768,x;MO,Mississippi,36.8828,-89.2945,0;NE,Holt,42.7761,-98.8687,0;TN,Marshall,35.3195,-86.7119,0;VA,Culpeper,38.5107,-77.9878,0
 Catalpa Canyon|NM,McKinley,35.4942,-108.7206,12
 Catalpa Grove|OH,Sandusky,41.3225,-83.0583,0
@@ -2315,7 +2315,7 @@ Catatonk|NY,Tioga,42.1570,-76.3074,0
 Cataula|GA,Harris,32.6554,-84.8685,12
 Cataumet|MA,Barnstable,41.6662,-70.6198,0
 Cataumet Station|MA,Barnstable,41.6657,-70.6134,0
-Catawba|FL,Citrus,28.6886,-82.3765,0;KY,Pendleton,38.7203,-84.3244,0;MO,Caldwell,39.6408,-93.8335,0;NC,Catawba,35.7074,-81.0756,10;NC,Gaston,35.2157,-81.0651,x;NJ,Atlantic,39.4071,-74.7141,0;NY,Steuben,42.4956,-77.1600,0;OH,Clark,39.9992,-83.6216,8;SC,York,34.8529,-80.9112,13;VA,Halifax,36.9224,-78.9503,0;VA,Roanoke,37.3826,-80.1095,0;WI,Price,45.5364,-90.5299,7;WV,Marion,39.5270,-80.0779,0
+Catawba|FL,Citrus,28.6886,-82.3765,0;KY,Pendleton,38.7203,-84.3244,0;MO,Caldwell,39.6408,-93.8335,0;NC,Catawba,35.7074,-81.0756,10;NC,Gaston,35.2157,-81.0651,x;NJ,Atlantic,39.4071,-74.7141,0;NY,Steuben,42.4956,-77.1600,0;OH,Clark,39.9992,-83.6216,8;SC,York,34.8529,-80.9112,13;VA,Halifax,36.9224,-78.9503,0;VA,Roanoke,37.3826,-80.1095,0;WI,Price,45.5364,-90.5299,7;WV,Marion,39.5270,-80.0779,0;NC,Catawba,35.7066,-81.0753,z9;NC,Catawba,35.7066,-81.0753,z9;NC,Catawba,35.7066,-81.0753,z9;NC,Catawba,35.7066,-81.0753,z9
 Catawba Colony|NC,Mecklenburg,35.2301,-80.9956,0
 Catawba County|NC,,35.662,-81.215,c
 Catawba Heights|NC,Gaston,35.2746,-81.0279,0;NC,Rowan,35.7001,-80.4839,0
@@ -2361,7 +2361,7 @@ Catherine Circle|UT,Salt Lake,40.7830,-111.9319,0
 Catherine City|FL,Hillsborough,28.0012,-82.4629,0
 Catherine Colonia|TX,Hidalgo,26.2703,-97.9742,0
 Catherine Furnace|VA,Page,38.5576,-78.6356,0
-Catherine Lake|NC,Onslow,34.8177,-77.5639,0
+Catherine Lake|NC,Onslow,34.8177,-77.5639,0;NC,Onslow,34.8171,-77.5618,z9;NC,Onslow,34.8171,-77.5618,z9;NC,Onslow,34.8171,-77.5618,z9;NC,Onslow,34.8171,-77.5618,z9
 Catherine Park|FL,Hillsborough,28.1141,-82.5338,0
 Catherine Place|MO,Madison,37.5751,-90.3243,0
 Catherine Square|NC,Duplin,34.8757,-77.7905,0
@@ -2377,7 +2377,7 @@ Catholic Point|AR,Conway,35.3442,-92.5529,0
 Cathro|MI,Alpena,45.1589,-83.5544,0
 Catilina|NC,Person,36.3760,-78.8125,0
 Catlen|TN,DeKalb,35.8834,-85.7208,0
-Catlett|CA,Sutter,38.8452,-121.5386,0;GA,Walker,34.7495,-85.1925,0;VA,Fauquier,38.6537,-77.6405,11
+Catlett|CA,Sutter,38.8452,-121.5386,0;GA,Walker,34.7495,-85.1925,0;VA,Fauquier,38.6537,-77.6405,11;VA,Fauquier,38.6560,-77.6389,z9;VA,Fauquier,38.6560,-77.6389,z9;VA,Fauquier,38.6560,-77.6389,z9
 Catlettsburg|KY,Boyd,38.4048,-82.6004,11;TN,Sevier,35.9045,-83.5810,0
 Catlin|GA,Laurens,32.5113,-82.8218,0;IL,Vermilion,40.0650,-87.7020,11;IN,Parke,39.6937,-87.2353,0;MD,Queen Anne's,39.2051,-76.0038,x
 Catlin Hill|NY,Tioga,42.1048,-76.3377,0
@@ -2531,3 +2531,142 @@ Cañon City|CO,Fremont,38.4410,-105.2424,14
 Cañon Creek Station|NV,Humboldt,41.7888,-117.6646,x
 Cañoncito|NM,Bernalillo,35.1370,-106.3734,0;NM,Rio Arriba,36.1809,-105.8322,0;NM,Santa Fe,35.5352,-105.8389,13;NM,Taos,36.5445,-105.6339,0
 Cañones|NM,Rio Arriba,36.1881,-106.4395,11
+Calhoun Community College|AL,Limestone,34.6458,-86.9497,y13,John C Calhoun State Community College;AL,Limestone,34.6458,-86.9497,y13,John C Calhoun State Community College;AL,Limestone,34.6458,-86.9497,y13,John C Calhoun State Community College;AL,Limestone,34.6458,-86.9497,y13,John C Calhoun State Community College
+California Institute of Integral Studies|CA,San Francisco,37.7749,-122.4161,y11;CA,San Francisco,37.7749,-122.4161,y11;CA,San Francisco,37.7749,-122.4161,y11;CA,San Francisco,37.7749,-122.4161,y11
+Cabrillo College|CA,Santa Cruz,36.9894,-121.9248,y13;CA,Santa Cruz,36.9894,-121.9248,y13;CA,Santa Cruz,36.9894,-121.9248,y13;CA,Santa Cruz,36.9894,-121.9248,y13
+California Baptist University|CA,Riverside,33.9293,-117.4256,y14;CA,Riverside,33.9293,-117.4256,y14;CA,Riverside,33.9293,-117.4256,y14;CA,Riverside,33.9293,-117.4256,y14
+California College of the Arts|CA,San Francisco,37.7675,-122.3995,y11;CA,San Francisco,37.7675,-122.3995,y11;CA,San Francisco,37.7675,-122.3995,y11;CA,San Francisco,37.7675,-122.3995,y11
+California Institute of Technology|CA,Los Angeles,34.1373,-118.1259,y11;CA,Los Angeles,34.1373,-118.1259,y11;CA,Los Angeles,34.1373,-118.1259,y11;CA,Los Angeles,34.1373,-118.1259,y11
+Caltech|CA,Los Angeles,34.1373,-118.1259,y11,California Institute of Technology;CA,Los Angeles,34.1373,-118.1259,y11,California Institute of Technology;CA,Los Angeles,34.1373,-118.1259,y11,California Institute of Technology;CA,Los Angeles,34.1373,-118.1259,y11,California Institute of Technology
+California Lutheran University|CA,Ventura,34.2246,-118.8789,y11;CA,Ventura,34.2246,-118.8789,y11;CA,Ventura,34.2246,-118.8789,y11;CA,Ventura,34.2246,-118.8789,y11
+California Polytechnic State University-San Luis Obispo|CA,San Luis Obispo,35.2995,-120.6573,y15;CA,San Luis Obispo,35.2995,-120.6573,y15;CA,San Luis Obispo,35.2995,-120.6573,y15;CA,San Luis Obispo,35.2995,-120.6573,y15
+Cal Poly|CA,San Luis Obispo,35.2995,-120.6573,y15,California Polytechnic State University-San Luis Obispo;CA,San Luis Obispo,35.2995,-120.6573,y15,California Polytechnic State University-San Luis Obispo;CA,San Luis Obispo,35.2995,-120.6573,y15,California Polytechnic State University-San Luis Obispo;CA,San Luis Obispo,35.2995,-120.6573,y15,California Polytechnic State University-San Luis Obispo
+Cal Poly SLO|CA,San Luis Obispo,35.2995,-120.6573,y15,California Polytechnic State University-San Luis Obispo;CA,San Luis Obispo,35.2995,-120.6573,y15,California Polytechnic State University-San Luis Obispo;CA,San Luis Obispo,35.2995,-120.6573,y15,California Polytechnic State University-San Luis Obispo;CA,San Luis Obispo,35.2995,-120.6573,y15,California Polytechnic State University-San Luis Obispo
+California State University Bakersfield|CA,Kern,35.3500,-119.1047,y14;CA,Kern,35.3500,-119.1047,y14;CA,Kern,35.3500,-119.1047,y14;CA,Kern,35.3500,-119.1047,y14
+Cal State Bakersfield|CA,Kern,35.3500,-119.1047,y14,California State University Bakersfield;CA,Kern,35.3500,-119.1047,y14,California State University Bakersfield;CA,Kern,35.3500,-119.1047,y14,California State University Bakersfield;CA,Kern,35.3500,-119.1047,y14,California State University Bakersfield
+California State University Stanislaus|CA,Stanislaus,37.5258,-120.8525,y13;CA,Stanislaus,37.5258,-120.8525,y13;CA,Stanislaus,37.5258,-120.8525,y13;CA,Stanislaus,37.5258,-120.8525,y13
+Cal State Stanislaus|CA,Stanislaus,37.5258,-120.8525,y13,California State University Stanislaus;CA,Stanislaus,37.5258,-120.8525,y13,California State University Stanislaus;CA,Stanislaus,37.5258,-120.8525,y13,California State University Stanislaus;CA,Stanislaus,37.5258,-120.8525,y13,California State University Stanislaus
+California State University San Bernardino|CA,San Bernardino,34.1826,-117.3238,y14;CA,San Bernardino,34.1826,-117.3238,y14;CA,San Bernardino,34.1826,-117.3238,y14;CA,San Bernardino,34.1826,-117.3238,y14
+Cal State San Bernardino|CA,San Bernardino,34.1826,-117.3238,y14,California State University San Bernardino;CA,San Bernardino,34.1826,-117.3238,y14,California State University San Bernardino;CA,San Bernardino,34.1826,-117.3238,y14,California State University San Bernardino;CA,San Bernardino,34.1826,-117.3238,y14,California State University San Bernardino
+California State Polytechnic University-Pomona|CA,Los Angeles,34.0579,-117.8215,y15;CA,Los Angeles,34.0579,-117.8215,y15;CA,Los Angeles,34.0579,-117.8215,y15;CA,Los Angeles,34.0579,-117.8215,y15
+Cal Poly Pomona|CA,Los Angeles,34.0579,-117.8215,y15,California State Polytechnic University-Pomona;CA,Los Angeles,34.0579,-117.8215,y15,California State Polytechnic University-Pomona;CA,Los Angeles,34.0579,-117.8215,y15,California State Polytechnic University-Pomona;CA,Los Angeles,34.0579,-117.8215,y15,California State Polytechnic University-Pomona
+California State University Chico|CA,Butte,39.7297,-121.8449,y14;CA,Butte,39.7297,-121.8449,y14;CA,Butte,39.7297,-121.8449,y14;CA,Butte,39.7297,-121.8449,y14
+Cal State Chico|CA,Butte,39.7297,-121.8449,y14,California State University Chico;CA,Butte,39.7297,-121.8449,y14,California State University Chico;CA,Butte,39.7297,-121.8449,y14,California State University Chico;CA,Butte,39.7297,-121.8449,y14,California State University Chico
+California State University Dominguez Hills|CA,Los Angeles,33.8648,-118.2559,y14;CA,Los Angeles,33.8648,-118.2559,y14;CA,Los Angeles,33.8648,-118.2559,y14;CA,Los Angeles,33.8648,-118.2559,y14
+Cal State Dominguez Hills|CA,Los Angeles,33.8648,-118.2559,y14,California State University Dominguez Hills;CA,Los Angeles,33.8648,-118.2559,y14,California State University Dominguez Hills;CA,Los Angeles,33.8648,-118.2559,y14,California State University Dominguez Hills;CA,Los Angeles,33.8648,-118.2559,y14,California State University Dominguez Hills
+California State University Fresno|CA,Fresno,36.8112,-119.7446,y15;CA,Fresno,36.8112,-119.7446,y15;CA,Fresno,36.8112,-119.7446,y15;CA,Fresno,36.8112,-119.7446,y15
+Cal State Fresno|CA,Fresno,36.8112,-119.7446,y15,California State University Fresno;CA,Fresno,36.8112,-119.7446,y15,California State University Fresno;CA,Fresno,36.8112,-119.7446,y15,California State University Fresno;CA,Fresno,36.8112,-119.7446,y15,California State University Fresno
+California State University Fullerton|CA,Orange,33.8815,-117.8854,y15;CA,Orange,33.8815,-117.8854,y15;CA,Orange,33.8815,-117.8854,y15;CA,Orange,33.8815,-117.8854,y15
+Cal State Fullerton|CA,Orange,33.8815,-117.8854,y15,California State University Fullerton;CA,Orange,33.8815,-117.8854,y15,California State University Fullerton;CA,Orange,33.8815,-117.8854,y15,California State University Fullerton;CA,Orange,33.8815,-117.8854,y15,California State University Fullerton
+California State University East Bay|CA,Alameda,37.6577,-122.0541,y14;CA,Alameda,37.6577,-122.0541,y14;CA,Alameda,37.6577,-122.0541,y14;CA,Alameda,37.6577,-122.0541,y14
+Cal State East Bay|CA,Alameda,37.6577,-122.0541,y14,California State University East Bay;CA,Alameda,37.6577,-122.0541,y14,California State University East Bay;CA,Alameda,37.6577,-122.0541,y14,California State University East Bay;CA,Alameda,37.6577,-122.0541,y14,California State University East Bay
+California State University Long Beach|CA,Los Angeles,33.7828,-118.1120,y15;CA,Los Angeles,33.7828,-118.1120,y15;CA,Los Angeles,33.7828,-118.1120,y15;CA,Los Angeles,33.7828,-118.1120,y15
+Cal State Long Beach|CA,Los Angeles,33.7828,-118.1120,y15,California State University Long Beach;CA,Los Angeles,33.7828,-118.1120,y15,California State University Long Beach;CA,Los Angeles,33.7828,-118.1120,y15,California State University Long Beach;CA,Los Angeles,33.7828,-118.1120,y15,California State University Long Beach
+California State University Los Angeles|CA,Los Angeles,34.0669,-118.1690,y15;CA,Los Angeles,34.0669,-118.1690,y15;CA,Los Angeles,34.0669,-118.1690,y15;CA,Los Angeles,34.0669,-118.1690,y15
+Cal State Los Angeles|CA,Los Angeles,34.0669,-118.1690,y15,California State University Los Angeles;CA,Los Angeles,34.0669,-118.1690,y15,California State University Los Angeles;CA,Los Angeles,34.0669,-118.1690,y15,California State University Los Angeles;CA,Los Angeles,34.0669,-118.1690,y15,California State University Los Angeles
+Cal State LA|CA,Los Angeles,34.0669,-118.1690,y15,California State University Los Angeles;CA,Los Angeles,34.0669,-118.1690,y15,California State University Los Angeles;CA,Los Angeles,34.0669,-118.1690,y15,California State University Los Angeles;CA,Los Angeles,34.0669,-118.1690,y15,California State University Los Angeles
+California State University Northridge|CA,Los Angeles,34.2401,-118.5293,y15;CA,Los Angeles,34.2401,-118.5293,y15;CA,Los Angeles,34.2401,-118.5293,y15;CA,Los Angeles,34.2401,-118.5293,y15
+Cal State Northridge|CA,Los Angeles,34.2401,-118.5293,y15,California State University Northridge;CA,Los Angeles,34.2401,-118.5293,y15,California State University Northridge;CA,Los Angeles,34.2401,-118.5293,y15,California State University Northridge;CA,Los Angeles,34.2401,-118.5293,y15,California State University Northridge
+California State University Sacramento|CA,Sacramento,38.5594,-121.4235,y15;CA,Sacramento,38.5594,-121.4235,y15;CA,Sacramento,38.5594,-121.4235,y15;CA,Sacramento,38.5594,-121.4235,y15
+Cal State Sacramento|CA,Sacramento,38.5594,-121.4235,y15,California State University Sacramento;CA,Sacramento,38.5594,-121.4235,y15,California State University Sacramento;CA,Sacramento,38.5594,-121.4235,y15,California State University Sacramento;CA,Sacramento,38.5594,-121.4235,y15,California State University Sacramento
+Cal Berkeley|CA,Alameda,37.8719,-122.2605,y15,University of California Berkeley;CA,Alameda,37.8719,-122.2605,y15,University of California Berkeley;CA,Alameda,37.8719,-122.2605,y15,University of California Berkeley;CA,Alameda,37.8719,-122.2605,y15,University of California Berkeley
+California Institute of the Arts|CA,Los Angeles,34.3933,-118.5668,y11;CA,Los Angeles,34.3933,-118.5668,y11;CA,Los Angeles,34.3933,-118.5668,y11;CA,Los Angeles,34.3933,-118.5668,y11
+CalArts|CA,Los Angeles,34.3933,-118.5668,y11,California Institute of the Arts;CA,Los Angeles,34.3933,-118.5668,y11,California Institute of the Arts;CA,Los Angeles,34.3933,-118.5668,y11,California Institute of the Arts;CA,Los Angeles,34.3933,-118.5668,y11,California Institute of the Arts
+California State University Maritime Academy|CA,Solano,38.0691,-122.2316,y8;CA,Solano,38.0691,-122.2316,y8;CA,Solano,38.0691,-122.2316,y8;CA,Solano,38.0691,-122.2316,y8
+California Western School of Law|CA,San Diego,32.7222,-117.1624,y8;CA,San Diego,32.7222,-117.1624,y8;CA,San Diego,32.7222,-117.1624,y8;CA,San Diego,32.7222,-117.1624,y8
+Canada College|CA,San Mateo,37.4488,-122.2654,y13;CA,San Mateo,37.4488,-122.2654,y13;CA,San Mateo,37.4488,-122.2654,y13;CA,San Mateo,37.4488,-122.2654,y13
+Casa Loma College-Los Angeles|CA,Los Angeles,34.1551,-118.4665,y8;CA,Los Angeles,34.1551,-118.4665,y8;CA,Los Angeles,34.1551,-118.4665,y8;CA,Los Angeles,34.1551,-118.4665,y8
+California College of ASU|CA,Los Angeles,34.0394,-118.2597,y8;CA,Los Angeles,34.0394,-118.2597,y8;CA,Los Angeles,34.0394,-118.2597,y8;CA,Los Angeles,34.0394,-118.2597,y8
+California State Polytechnic University-Humboldt|CA,Humboldt,40.8775,-124.0783,y13;CA,Humboldt,40.8775,-124.0783,y13;CA,Humboldt,40.8775,-124.0783,y13;CA,Humboldt,40.8775,-124.0783,y13
+Cal Poly Humboldt|CA,Humboldt,40.8775,-124.0783,y13,California State Polytechnic University-Humboldt;CA,Humboldt,40.8775,-124.0783,y13,California State Polytechnic University-Humboldt;CA,Humboldt,40.8775,-124.0783,y13,California State Polytechnic University-Humboldt;CA,Humboldt,40.8775,-124.0783,y13,California State Polytechnic University-Humboldt
+Catholic University of America|DC,District of Columbia,38.9337,-76.9979,y13;DC,District of Columbia,38.9337,-76.9979,y13;DC,District of Columbia,38.9337,-76.9979,y13;DC,District of Columbia,38.9337,-76.9979,y13
+CAU|GA,Fulton,33.7476,-84.4126,y11,Clark Atlanta University;GA,Fulton,33.7476,-84.4126,y11,Clark Atlanta University;GA,Fulton,33.7476,-84.4126,y11,Clark Atlanta University;GA,Fulton,33.7476,-84.4126,y11,Clark Atlanta University
+Carl Sandburg College|IL,Knox,40.9813,-90.4082,y11;IL,Knox,40.9813,-90.4082,y11;IL,Knox,40.9813,-90.4082,y11;IL,Knox,40.9813,-90.4082,y11
+Catholic Theological Union at Chicago|IL,Cook,41.7979,-87.5860,y8;IL,Cook,41.7979,-87.5860,y8;IL,Cook,41.7979,-87.5860,y8;IL,Cook,41.7979,-87.5860,y8
+Cardinals|IL,DuPage,41.7758,-88.1428,y11,North Central College;IL,DuPage,41.7758,-88.1428,y11,North Central College;IL,DuPage,41.7758,-88.1428,y11,North Central College;IL,DuPage,41.7758,-88.1428,y11,North Central College
+Calumet College of Saint Joseph|IN,Lake,41.6710,-87.4941,y8;IN,Lake,41.6710,-87.4941,y8;IN,Lake,41.6710,-87.4941,y8;IN,Lake,41.6710,-87.4941,y8
+CAL COLLEGE|IN,Lake,41.6710,-87.4941,y8,Calumet College of Saint Joseph;IN,Lake,41.6710,-87.4941,y8,Calumet College of Saint Joseph;IN,Lake,41.6710,-87.4941,y8,Calumet College of Saint Joseph;IN,Lake,41.6710,-87.4941,y8,Calumet College of Saint Joseph
+CALUMET COLLEGE|IN,Lake,41.6710,-87.4941,y8,Calumet College of Saint Joseph;IN,Lake,41.6710,-87.4941,y8,Calumet College of Saint Joseph;IN,Lake,41.6710,-87.4941,y8,Calumet College of Saint Joseph;IN,Lake,41.6710,-87.4941,y8,Calumet College of Saint Joseph
+Campbellsville University|KY,Taylor,37.3433,-85.3489,y14;KY,Taylor,37.3433,-85.3489,y14;KY,Taylor,37.3433,-85.3489,y14;KY,Taylor,37.3433,-85.3489,y14
+Capitol Technology University|MD,Prince George's,39.0467,-76.8502,y11;MD,Prince George's,39.0467,-76.8502,y11;MD,Prince George's,39.0467,-76.8502,y11;MD,Prince George's,39.0467,-76.8502,y11
+Cambridge College|MA,Suffolk,42.3811,-71.0726,y11;MA,Suffolk,42.3811,-71.0726,y11;MA,Suffolk,42.3811,-71.0726,y11;MA,Suffolk,42.3811,-71.0726,y11
+Cape Cod Community College|MA,Barnstable,41.6919,-70.3373,y11;MA,Barnstable,41.6919,-70.3373,y11;MA,Barnstable,41.6919,-70.3373,y11;MA,Barnstable,41.6919,-70.3373,y11
+Calvin University|MI,Kent,42.9299,-85.5875,y11;MI,Kent,42.9299,-85.5875,y11;MI,Kent,42.9299,-85.5875,y11;MI,Kent,42.9299,-85.5875,y11
+Calvin Theological Seminary|MI,Kent,42.9280,-85.5864,y8;MI,Kent,42.9280,-85.5864,y8;MI,Kent,42.9280,-85.5864,y8;MI,Kent,42.9280,-85.5864,y8
+Carleton College|MN,Rice,44.4623,-93.1547,y11;MN,Rice,44.4623,-93.1547,y11;MN,Rice,44.4623,-93.1547,y11;MN,Rice,44.4623,-93.1547,y11
+Calvary University|MO,Jackson,38.8396,-94.5479,y8;MO,Jackson,38.8396,-94.5479,y8;MO,Jackson,38.8396,-94.5479,y8;MO,Jackson,38.8396,-94.5479,y8
+Carroll College|MT,Lewis and Clark,46.6008,-112.0403,y11;MT,Lewis and Clark,46.6008,-112.0403,y11;MT,Lewis and Clark,46.6008,-112.0403,y11;MT,Lewis and Clark,46.6008,-112.0403,y11
+Carroll Montana|MT,Lewis and Clark,46.6008,-112.0403,y11,Carroll College;MT,Lewis and Clark,46.6008,-112.0403,y11,Carroll College;MT,Lewis and Clark,46.6008,-112.0403,y11,Carroll College;MT,Lewis and Clark,46.6008,-112.0403,y11,Carroll College
+Caldwell University|NJ,Essex,40.8328,-74.2726,y11;NJ,Essex,40.8328,-74.2726,y11;NJ,Essex,40.8328,-74.2726,y11;NJ,Essex,40.8328,-74.2726,y11
+Camden County College|NJ,Camden,39.7849,-75.0384,y13;NJ,Camden,39.7849,-75.0384,y13;NJ,Camden,39.7849,-75.0384,y13;NJ,Camden,39.7849,-75.0384,y13
+Canisius University|NY,Erie,42.9252,-78.8526,y11;NY,Erie,42.9252,-78.8526,y11;NY,Erie,42.9252,-78.8526,y11;NY,Erie,42.9252,-78.8526,y11
+Canisius|NY,Erie,42.9252,-78.8526,y11,Canisius University;NY,Erie,42.9252,-78.8526,y11,Canisius University;NY,Erie,42.9252,-78.8526,y11,Canisius University;NY,Erie,42.9252,-78.8526,y11,Canisius University
+Cayuga County Community College|NY,Cayuga,42.9437,-76.5429,y11;NY,Cayuga,42.9437,-76.5429,y11;NY,Cayuga,42.9437,-76.5429,y11;NY,Cayuga,42.9437,-76.5429,y11
+Cayuga Community College|NY,Cayuga,42.9437,-76.5429,y11,Cayuga County Community College;NY,Cayuga,42.9437,-76.5429,y11,Cayuga County Community College;NY,Cayuga,42.9437,-76.5429,y11,Cayuga County Community College;NY,Cayuga,42.9437,-76.5429,y11,Cayuga County Community College
+Cabarrus College of Health Sciences|NC,Cabarrus,35.4400,-80.6008,y8;NC,Cabarrus,35.4400,-80.6008,y8;NC,Cabarrus,35.4400,-80.6008,y8;NC,Cabarrus,35.4400,-80.6008,y8
+Caldwell Community College and Technical Institute|NC,Caldwell,35.8546,-81.4841,y11;NC,Caldwell,35.8546,-81.4841,y11;NC,Caldwell,35.8546,-81.4841,y11;NC,Caldwell,35.8546,-81.4841,y11
+Campbell University|NC,Harnett,35.4091,-78.7382,y11;NC,Harnett,35.4091,-78.7382,y11;NC,Harnett,35.4091,-78.7382,y11;NC,Harnett,35.4091,-78.7382,y11
+Cape Fear Community College|NC,New Hanover,34.2406,-77.9483,y14;NC,New Hanover,34.2406,-77.9483,y14;NC,New Hanover,34.2406,-77.9483,y14;NC,New Hanover,34.2406,-77.9483,y14
+Carteret Community College|NC,Carteret,34.7237,-76.7555,y11;NC,Carteret,34.7237,-76.7555,y11;NC,Carteret,34.7237,-76.7555,y11;NC,Carteret,34.7237,-76.7555,y11
+Catawba College|NC,Rowan,35.6914,-80.4828,y11;NC,Rowan,35.6914,-80.4828,y11;NC,Rowan,35.6914,-80.4828,y11;NC,Rowan,35.6914,-80.4828,y11
+Catawba Valley Community College|NC,Catawba,35.6997,-81.2879,y11;NC,Catawba,35.6997,-81.2879,y11;NC,Catawba,35.6997,-81.2879,y11;NC,Catawba,35.6997,-81.2879,y11
+Carolina Christian College|NC,Forsyth,36.1462,-80.2563,y8;NC,Forsyth,36.1462,-80.2563,y8;NC,Forsyth,36.1462,-80.2563,y8;NC,Forsyth,36.1462,-80.2563,y8
+Cankdeska Cikana Community College|ND,Benson,47.9781,-98.9908,y8;ND,Benson,47.9781,-98.9908,y8;ND,Benson,47.9781,-98.9908,y8;ND,Benson,47.9781,-98.9908,y8
+Capital University|OH,Franklin,39.9549,-82.9379,y11;OH,Franklin,39.9549,-82.9379,y11;OH,Franklin,39.9549,-82.9379,y11;OH,Franklin,39.9549,-82.9379,y11
+Case Western Reserve University|OH,Cuyahoga,41.5074,-81.6096,y14;OH,Cuyahoga,41.5074,-81.6096,y14;OH,Cuyahoga,41.5074,-81.6096,y14;OH,Cuyahoga,41.5074,-81.6096,y14
+Case Western Reserve|OH,Cuyahoga,41.5074,-81.6096,y14,Case Western Reserve University;OH,Cuyahoga,41.5074,-81.6096,y14,Case Western Reserve University;OH,Cuyahoga,41.5074,-81.6096,y14,Case Western Reserve University;OH,Cuyahoga,41.5074,-81.6096,y14,Case Western Reserve University
+Camp Denidoo|OH,Licking,40.0715,-82.5233,y11,Denison University;OH,Licking,40.0715,-82.5233,y11,Denison University;OH,Licking,40.0715,-82.5233,y11,Denison University;OH,Licking,40.0715,-82.5233,y11,Denison University
+Cameron University|OK,Comanche,34.6065,-98.4342,y11;OK,Comanche,34.6065,-98.4342,y11;OK,Comanche,34.6065,-98.4342,y11;OK,Comanche,34.6065,-98.4342,y11
+Carl Albert State College|OK,Le Flore,35.0392,-94.6340,y11;OK,Le Flore,35.0392,-94.6340,y11;OK,Le Flore,35.0392,-94.6340,y11;OK,Le Flore,35.0392,-94.6340,y11
+Carlow University|PA,Allegheny,40.4393,-79.9634,y11;PA,Allegheny,40.4393,-79.9634,y11;PA,Allegheny,40.4393,-79.9634,y11;PA,Allegheny,40.4393,-79.9634,y11
+Carnegie Mellon University|PA,Allegheny,40.4436,-79.9420,y14;PA,Allegheny,40.4436,-79.9420,y14;PA,Allegheny,40.4436,-79.9420,y14;PA,Allegheny,40.4436,-79.9420,y14
+Carnegie Mellon|PA,Allegheny,40.4436,-79.9420,y14,Carnegie Mellon University;PA,Allegheny,40.4436,-79.9420,y14,Carnegie Mellon University;PA,Allegheny,40.4436,-79.9420,y14,Carnegie Mellon University;PA,Allegheny,40.4436,-79.9420,y14,Carnegie Mellon University
+Cairn University-Langhorne|PA,Bucks,40.1658,-74.9095,y11;PA,Bucks,40.1658,-74.9095,y11;PA,Bucks,40.1658,-74.9095,y11;PA,Bucks,40.1658,-74.9095,y11
+Cairn|PA,Bucks,40.1658,-74.9095,y11,Cairn University-Langhorne;PA,Bucks,40.1658,-74.9095,y11,Cairn University-Langhorne;PA,Bucks,40.1658,-74.9095,y11,Cairn University-Langhorne;PA,Bucks,40.1658,-74.9095,y11,Cairn University-Langhorne
+Carson-Newman University|TN,Jefferson,36.1229,-83.4917,y11;TN,Jefferson,36.1229,-83.4917,y11;TN,Jefferson,36.1229,-83.4917,y11;TN,Jefferson,36.1229,-83.4917,y11
+Carroll University|WI,Waukesha,43.0045,-88.2281,y11;WI,Waukesha,43.0045,-88.2281,y11;WI,Waukesha,43.0045,-88.2281,y11;WI,Waukesha,43.0045,-88.2281,y11
+Carthage College|WI,Kenosha,42.6230,-87.8209,y11;WI,Kenosha,42.6230,-87.8209,y11;WI,Kenosha,42.6230,-87.8209,y11;WI,Kenosha,42.6230,-87.8209,y11
+Casper College|WY,Natrona,42.8328,-106.3267,y11;WY,Natrona,42.8328,-106.3267,y11;WY,Natrona,42.8328,-106.3267,y11;WY,Natrona,42.8328,-106.3267,y11
+California State University San Marcos|CA,San Diego,33.1306,-117.1590,y14;CA,San Diego,33.1306,-117.1590,y14;CA,San Diego,33.1306,-117.1590,y14;CA,San Diego,33.1306,-117.1590,y14
+Cal State San Marcos|CA,San Diego,33.1306,-117.1590,y14,California State University San Marcos;CA,San Diego,33.1306,-117.1590,y14,California State University San Marcos;CA,San Diego,33.1306,-117.1590,y14,California State University San Marcos;CA,San Diego,33.1306,-117.1590,y14,California State University San Marcos
+Carroll Community College|MD,Carroll,39.5318,-76.9911,y11;MD,Carroll,39.5318,-76.9911,y11;MD,Carroll,39.5318,-76.9911,y11;MD,Carroll,39.5318,-76.9911,y11
+California State University Monterey Bay|CA,Monterey,36.6524,-121.7962,y13;CA,Monterey,36.6524,-121.7962,y13;CA,Monterey,36.6524,-121.7962,y13;CA,Monterey,36.6524,-121.7962,y13
+Cal State Monterey Bay|CA,Monterey,36.6524,-121.7962,y13,California State University Monterey Bay;CA,Monterey,36.6524,-121.7962,y13,California State University Monterey Bay;CA,Monterey,36.6524,-121.7962,y13,California State University Monterey Bay;CA,Monterey,36.6524,-121.7962,y13,California State University Monterey Bay
+Carolinas College of Health Sciences|NC,Mecklenburg,35.1819,-80.9275,y8;NC,Mecklenburg,35.1819,-80.9275,y8;NC,Mecklenburg,35.1819,-80.9275,y8;NC,Mecklenburg,35.1819,-80.9275,y8
+Cascadia College|WA,King,47.7609,-122.1916,y11;WA,King,47.7609,-122.1916,y11;WA,King,47.7609,-122.1916,y11;WA,King,47.7609,-122.1916,y11
+California State University Channel Islands|CA,Ventura,34.1629,-119.0436,y13;CA,Ventura,34.1629,-119.0436,y13;CA,Ventura,34.1629,-119.0436,y13;CA,Ventura,34.1629,-119.0436,y13
+Cal State Channel Islands|CA,Ventura,34.1629,-119.0436,y13,California State University Channel Islands;CA,Ventura,34.1629,-119.0436,y13,California State University Channel Islands;CA,Ventura,34.1629,-119.0436,y13,California State University Channel Islands;CA,Ventura,34.1629,-119.0436,y13,California State University Channel Islands
+Carolina College of Biblical Studies|NC,Cumberland,35.0514,-78.9395,y8;NC,Cumberland,35.0514,-78.9395,y8;NC,Cumberland,35.0514,-78.9395,y8;NC,Cumberland,35.0514,-78.9395,y8
+Catholic International University|WV,Jefferson,39.2873,-77.8592,y8;WV,Jefferson,39.2873,-77.8592,y8;WV,Jefferson,39.2873,-77.8592,y8;WV,Jefferson,39.2873,-77.8592,y8
+California Jazz Conservatory|CA,Alameda,37.8712,-122.2689,y8;CA,Alameda,37.8712,-122.2689,y8;CA,Alameda,37.8712,-122.2689,y8;CA,Alameda,37.8712,-122.2689,y8
+California Institute of Advanced Management|CA,Los Angeles,34.0825,-118.1505,y8;CA,Los Angeles,34.0825,-118.1505,y8;CA,Los Angeles,34.0825,-118.1505,y8;CA,Los Angeles,34.0825,-118.1505,y8
+CAAN Academy of Nursing|IL,Cook,41.5053,-87.7317,y8;IL,Cook,41.5053,-87.7317,y8;IL,Cook,41.5053,-87.7317,y8;IL,Cook,41.5053,-87.7317,y8
+Carolina University|NC,Forsyth,36.0880,-80.2502,y8;NC,Forsyth,36.0880,-80.2502,y8;NC,Forsyth,36.0880,-80.2502,y8;NC,Forsyth,36.0880,-80.2502,y8
+California Indian Nations College|CA,Riverside,33.7737,-116.3534,y8;CA,Riverside,33.7737,-116.3534,y8;CA,Riverside,33.7737,-116.3534,y8;CA,Riverside,33.7737,-116.3534,y8
+California University of Science and Medicine|CA,San Bernardino,34.0773,-117.3505,y8;CA,San Bernardino,34.0773,-117.3505,y8;CA,San Bernardino,34.0773,-117.3505,y8;CA,San Bernardino,34.0773,-117.3505,y8
+Cape Lookout Village|NC,Carteret,34.6124,-76.5316,z9;NC,Carteret,34.6124,-76.5316,z9;NC,Carteret,34.6124,-76.5316,z9;NC,Carteret,34.6124,-76.5316,z9
+Cameron Village|NC,Wake,35.7950,-78.6575,z9;NC,Wake,35.7950,-78.6575,z9;NC,Wake,35.7950,-78.6575,z9;NC,Wake,35.7950,-78.6575,z9
+Capitol Area|NC,Wake,35.7806,-78.6389,z9;NC,Wake,35.7806,-78.6389,z9;NC,Wake,35.7806,-78.6389,z9;NC,Wake,35.7806,-78.6389,z9
+Carroll Gardens|NY,Kings,40.6800,-73.9934,z9;NY,Kings,40.6800,-73.9889,z9;NY,Kings,40.6800,-73.9889,z9;NY,Kings,40.6800,-73.9889,z9
+Camp Curry|CA,Tuolumne,37.7433,-119.5722,z9;CA,Tuolumne,37.7433,-119.5722,z9;CA,Tuolumne,37.7433,-119.5722,z9
+Campbell Union High School|CA,Santa Clara,37.2878,-121.9517,z9;CA,Santa Clara,37.2878,-121.9517,z9;CA,Santa Clara,37.2878,-121.9517,z9
+Carthay Neighborhoods|CA,Los Angeles,34.0583,-118.3697,z9;CA,Los Angeles,34.0583,-118.3697,z9;CA,Los Angeles,34.0583,-118.3697,z9
+Camp Helen|FL,Walton,30.2731,-85.9911,z9;FL,Walton,30.2731,-85.9911,z9;FL,Walton,30.2731,-85.9911,z9
+Camp Pinchot|FL,Okaloosa,30.4704,-86.5940,z9;FL,Okaloosa,30.4704,-86.5940,z9;FL,Okaloosa,30.4704,-86.5940,z9
+Caples'-Ringlings' Estates|FL,Manatee,27.3829,-82.5645,z9;FL,Manatee,27.3829,-82.5645,z9;FL,Manatee,27.3829,-82.5645,z9
+Captiva School and Chapel-by-the-Sea|FL,Lee,26.5224,-82.1923,z9;FL,Lee,26.5224,-82.1923,z9;FL,Lee,26.5224,-82.1923,z9
+Callicoon Downtown|NY,Sullivan,41.7666,-75.0575,z9;NY,Sullivan,41.7666,-75.0575,z9;NY,Sullivan,41.7666,-75.0575,z9
+Canandaigua Veterans Hospital|NY,Ontario,42.9038,-77.2713,z9;NY,Ontario,42.9038,-77.2713,z9;NY,Ontario,42.9038,-77.2713,z9
+Canaseraga Four Corners|NY,Allegany,42.4614,-77.7773,z9;NY,Allegany,42.4614,-77.7773,z9;NY,Allegany,42.4614,-77.7773,z9
+Cattaraugus Village|NY,Cattaraugus,42.3317,-78.8682,z9;NY,Cattaraugus,42.3317,-78.8682,z9;NY,Cattaraugus,42.3317,-78.8682,z9
+Cazenovia Village|NY,Madison,42.9320,-75.8534,z9;NY,Madison,42.9320,-75.8534,z9;NY,Madison,42.9320,-75.8534,z9
+Cabin Branch Pyrite Mine|VA,Prince William,38.5775,-77.3510,z9;VA,Prince William,38.5775,-77.3510,z9;VA,Prince William,38.5775,-77.3510,z9
+Cahas Mountain|VA,Franklin,37.1364,-79.9790,z9;VA,Franklin,37.1364,-79.9790,z9;VA,Franklin,37.1364,-79.9790,z9
+Camp Alkulana|VA,Bath,37.9916,-79.6153,z9;VA,Bath,37.9916,-79.6153,z9;VA,Bath,37.9916,-79.6153,z9
+Camp Mont Shenandoah|VA,Bath,37.9867,-79.6439,z9;VA,Bath,37.9867,-79.6439,z9;VA,Bath,37.9867,-79.6439,z9
+Camp Pendleton-State Military Reservation|VA,Virginia Beach (city),36.8163,-75.9801,z9;VA,Virginia Beach (city),36.8163,-75.9801,z9;VA,Virginia Beach (city),36.8163,-75.9801,z9
+Carillon Neighborhood|VA,Richmond (city),37.5442,-77.4856,z9;VA,Richmond (city),37.5442,-77.4856,z9;VA,Richmond (city),37.5442,-77.4856,z9
+Carters Run|VA,Fauquier,38.8334,-77.8579,z9;VA,Fauquier,38.8334,-77.8579,z9;VA,Fauquier,38.8334,-77.8579,z9
+Carver Industrial|VA,Richmond (city),37.5556,-77.4533,z9;VA,Richmond (city),37.5556,-77.4533,z9;VA,Richmond (city),37.5556,-77.4533,z9
+Castlerun|VA,Russell,36.8509,-82.3142,z9;VA,Russell,36.8509,-82.3142,z9;VA,Russell,36.8509,-82.3142,z9
+Cavalier Shores|VA,Virginia Beach (city),36.8715,-75.9831,z9;VA,Virginia Beach (city),36.8715,-75.9831,z9;VA,Virginia Beach (city),36.8715,-75.9831,z9

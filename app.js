@@ -286,10 +286,10 @@
 
   const jump = (la, lo, z) => { map.stop(); if (map._animatingZoom) { map._animatingZoom = false; map._mapPane.classList.remove('leaflet-zoom-anim'); } if (!map._loaded || !map.getBounds().pad(1).contains([la, lo]) || Math.abs(map.getZoom() - z) > 2) wipe(); map.setView([la, lo], z, { animate: false }); }, wipe = () => { [...live.values()].forEach(remove); if (ghost) map.removeLayer(ghost); live = new Map(); shown = ghost = null; stops = []; cancelAnimationFrame(anim); pos = goal = 0; noList = false; drawBar(); state(); };
   // --- finding an address or a place -----------------------------------------------------------------------------------------
-  let pin = null, held = false, going = 0; // held: the pin came from a search or a link, so a stray tap on the map must not move it
+  const PINS = []; let pin = null, held = false, going = 0; // held: the pin came from a search or a link, so a stray tap on the map must not move it
   const pinIcon = L.divIcon({ className: 'pin', html: '<svg viewBox="0 0 34 44" aria-hidden="true"><path d="M17 42C17 42 31 26 31 16A14 14 0 1 0 3 16C3 26 17 42 17 42Z"/><circle cx="17" cy="16" r="4.5" style="fill:#fff;stroke:none"/></svg>', iconSize: [34, 44], iconAnchor: [17, 42] });
-  const unpin = () => { if (pin) map.removeLayer(pin); pin = null; held = false; };
-  const mark = (la, lo, hold) => { if (pin) pin.setLatLng([la, lo]); else { pin = L.marker([la, lo], { icon: pinIcon, keyboard: false }).addTo(map); pin.on('click', () => { const at = pin.getLatLng(), was = held; unpin(); link(); tell('Pin removed. Tap the map to drop a new one.', 'Undo', () => { mark(at.lat, at.lng, was); link(); }, 20000); }); } held = !!hold; };
+  const unpin = () => { if (pin) map.removeLayer(pin); pin = null; held = false; PINS.forEach(f => f()); };
+  const mark = (la, lo, hold) => { if (pin) pin.setLatLng([la, lo]); else { pin = L.marker([la, lo], { icon: pinIcon, keyboard: false }).addTo(map); pin.on('click', () => { const at = pin.getLatLng(), was = held; unpin(); link(); tell('Pin removed. Tap the map to drop a new one.', 'Undo', () => { mark(at.lat, at.lng, was); link(); }, 20000); }); } held = !!hold; PINS.forEach(f => f()); };
   // start as close as the first map worth opening on stays readable: a 1:62,500 map is a brown blur at the zoom that suits a 1:24,000 one
   const close = async (la, lo, kind) => { let c = 1; try { const [a, o] = OldMaps.toOld(la, lo), l = Pick.stops(await Promise.race([sheets([a + 1e-6, a - 1e-6, o - 1e-6, o + 1e-6]), new Promise((_, no) => setTimeout(no, 3000, Error('slow')))]), a, o, 7, null); c = (l.find(s => s.cls < 3) || l[0] || { cls: 1 }).cls; } catch {} return kind === 'county' ? 12 : { 1: 16.4, 2: 15, 3: 13.8 }[c] - ({ town: .8, zip: .8, road: .3 }[kind] || 0); };
   // the Census Bureau's geocoder answers only by script tag
@@ -302,6 +302,7 @@
     $('#hits').replaceChildren(...r.list.map(m => { const li = el('li'), b = el('button'); b.type = 'button'; b.append(el('b', m.title || m.name)); if (m.sub) b.append(el('span', m.sub)); b.onclick = () => goTo(m); li.append(b); return li; })); if (r.note) $('#hits').prepend(el('li', r.note, 'note')); $('#hits').hidden = false; $('#hits').scrollTop = 0; $('#hits button').focus({ preventScroll: true });
   };
   $('#q').addEventListener('focus', () => { setTimeout(() => $('#q').select(), 0); });
+  $('#card').addEventListener('keydown', e => { if (e.key === 'Escape') $('#card .x').click(); });
   $('#hits').addEventListener('keydown', e => { if (e.key === 'Escape') { $('#hits').hidden = true; $('#q').focus(); } });
   // a tap drops a pin or moves it, unless it was the first half of a double tap, or was only meant to close the search results
   let tapT = 0, closing = false; map.on('mousedown', () => { closing = !$('#hits').hidden; $('#hits').hidden = true; $('#q').blur(); });
@@ -388,7 +389,7 @@
   $('#about').onclick = about; $$('dialog').forEach(d => { d.querySelector('.x').onclick = () => d.close(); d.addEventListener('click', e => { if (e.target === d) d.close(); }); });
 
   try { const b = localStorage.getItem('bold'); document.body.classList.toggle('bold', b ? b === '1' : matchMedia('(prefers-contrast: more)').matches); } catch {}
-  const PLUG = CUT ? [] : (window.EXTRAS || []).map(f => f({ ...kit, $, $$, hear, tell, hush, card, shut, fit, every, go, CALM, watch: WATCH, notes: NOTES, drop: k => { if (stay === k) stay = null; } }));
+  const PLUG = CUT ? [] : (window.EXTRAS || []).map(f => f({ ...kit, $, $$, hear, tell, hush, card, shut, fit, every, go, CALM, watch: WATCH, notes: NOTES, pins: PINS, pin: () => pin && { la: pin.getLatLng().lat, lo: pin.getLatLng().lng, held }, loose: () => { held = false; }, drop: k => { if (stay === k) stay = null; } }));
   // --- start ---------------------------------------------------------------------------------------------------------------------
   map.on('moveend', () => { retune(); news(); clearTimeout(nameT); if (!CUT) nameT = setTimeout(street, 200); });
   addEventListener('online', wake); document.addEventListener('visibilitychange', wake);

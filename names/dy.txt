@@ -43,3 +43,5 @@ Dysertown|PA,Cambria,40.4442,-78.5936,0
 Dysinger|NY,Niagara,43.1339,-78.5742,0
 Dyson|GA,Wilkes,33.9632,-82.6954,x;LA,Washington,30.9971,-90.2465,x;SC,Greenwood,34.1618,-81.9323,0
 Dyson Bridge|MD,Charles,38.4554,-76.8727,0
+D'Youville University|NY,Erie,42.9026,-78.8909,y11;NY,Erie,42.9026,-78.8909,y11;NY,Erie,42.9026,-78.8909,y11;NY,Erie,42.9026,-78.8909,y11
+Dyersburg State Community College|TN,Dyer,36.0476,-89.3908,y11;TN,Dyer,36.0476,-89.3908,y11;TN,Dyer,36.0476,-89.3908,y11;TN,Dyer,36.0476,-89.3908,y11

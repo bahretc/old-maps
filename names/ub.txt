@@ -1,3 +1,5 @@
 Ubank Place|AZ,Navajo,34.9109,-109.9515,0
 Ubet|WI,Polk,45.3539,-92.5294,0
 Ubly|MI,Huron,43.7100,-82.9316,10
+UBalt|MD,Baltimore (city),39.3058,-76.6166,y11,University of Baltimore;MD,Baltimore (city),39.3058,-76.6166,y11,University of Baltimore;MD,Baltimore (city),39.3058,-76.6166,y11,University of Baltimore;MD,Baltimore (city),39.3058,-76.6166,y11,University of Baltimore
+UB|NY,Erie,43.0009,-78.7895,y15,University at Buffalo;NY,Erie,43.0009,-78.7895,y15,University at Buffalo;NY,Erie,43.0009,-78.7895,y15,University at Buffalo;NY,Erie,43.0009,-78.7895,y15,University at Buffalo

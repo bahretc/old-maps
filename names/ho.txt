@@ -292,7 +292,7 @@ Holladay Highlands Three|UT,Salt Lake,40.6511,-111.8099,0
 Holladay Hills|UT,Salt Lake,40.6752,-111.8080,0
 Holladay Manor|UT,Salt Lake,40.6708,-111.8216,0
 Holladay Park|UT,Salt Lake,40.6683,-111.8316,0
-Holland|AR,Faulkner,35.1715,-92.2738,9;AR,Lonoke,34.9243,-92.0535,0;FL,Leon,30.4277,-84.5327,0;GA,Chattooga,34.3520,-85.3725,0;GA,Hall,34.1737,-83.9149,0;GA,Hall,34.2723,-83.8666,0;IA,Grundy,42.3989,-92.8005,8;IL,Effingham,39.2159,-88.7489,0;IN,Dubois,38.2456,-87.0361,9;KS,Dickinson,38.7619,-97.2795,0;KY,Allen,36.6989,-86.0683,0;MA,Hampden,42.0640,-72.1573,11;MI,Ottawa,42.7875,-86.1089,15;MN,Pipestone,44.0916,-96.1886,7;MO,Pemiscot,36.0559,-89.8709,7;MT,Gallatin,45.7441,-111.2452,0;NC,Wake,35.5729,-78.7703,0;NE,Lancaster,40.5964,-96.5917,0;NJ,Hunterdon,40.5720,-75.1655,0;NJ,Monmouth,40.3909,-74.1451,0;NJ,Sussex,41.0665,-74.5263,0;NY,Erie,42.6412,-78.5417,11;NY,Queens,40.5865,-73.8179,0;OH,Lucas,41.6217,-83.7116,11;OR,Josephine,42.1276,-123.5390,0;PA,Bucks,40.1729,-74.9927,0;TX,Bell,30.8782,-97.4017,10;UT,Salt Lake,40.7411,-111.8952,0;VA,Suffolk (city),36.6813,-76.7802,0;VT,Orleans,44.9670,-72.0023,0;WI,Brown,44.2486,-88.1718,0
+Holland|AR,Faulkner,35.1715,-92.2738,9;AR,Lonoke,34.9243,-92.0535,0;FL,Leon,30.4277,-84.5327,0;GA,Chattooga,34.3520,-85.3725,0;GA,Hall,34.1737,-83.9149,0;GA,Hall,34.2723,-83.8666,0;IA,Grundy,42.3989,-92.8005,8;IL,Effingham,39.2159,-88.7489,0;IN,Dubois,38.2456,-87.0361,9;KS,Dickinson,38.7619,-97.2795,0;KY,Allen,36.6989,-86.0683,0;MA,Hampden,42.0640,-72.1573,11;MI,Ottawa,42.7875,-86.1089,15;MN,Pipestone,44.0916,-96.1886,7;MO,Pemiscot,36.0559,-89.8709,7;MT,Gallatin,45.7441,-111.2452,0;NC,Wake,35.5729,-78.7703,0;NE,Lancaster,40.5964,-96.5917,0;NJ,Hunterdon,40.5720,-75.1655,0;NJ,Monmouth,40.3909,-74.1451,0;NJ,Sussex,41.0665,-74.5263,0;NY,Erie,42.6412,-78.5417,11;NY,Queens,40.5865,-73.8179,0;OH,Lucas,41.6217,-83.7116,11;OR,Josephine,42.1276,-123.5390,0;PA,Bucks,40.1729,-74.9927,0;TX,Bell,30.8782,-97.4017,10;UT,Salt Lake,40.7411,-111.8952,0;VA,Suffolk (city),36.6813,-76.7802,0;VT,Orleans,44.9670,-72.0023,0;WI,Brown,44.2486,-88.1718,0;VA,Suffolk (city),36.6832,-76.7754,z9;VA,Suffolk (city),36.6832,-76.7754,z9;VA,Suffolk (city),36.6832,-76.7754,z9
 Holland Acres|FL,Hillsborough,27.7682,-82.1445,0;MD,Cecil,39.6437,-76.1219,0
 Holland Cliff Shores|MD,Calvert,38.6068,-76.6614,0
 Holland Court|OH,Allen,40.8342,-84.3317,0
@@ -344,7 +344,7 @@ Hollicott Crossing|TX,Oldham,35.5328,-102.3796,0
 Holliday|IL,Fayette,39.2164,-88.8248,0;KS,Johnson,39.0383,-94.8080,0;KY,Morgan,37.8109,-83.2230,0;MO,Monroe,39.4945,-92.1288,7;PA,Cumberland,40.1940,-76.9741,0;TX,Archer,33.8162,-98.6951,11;VA,Hanover,37.9343,-77.6078,0
 Holliday Landing|MO,Wayne,37.0362,-90.4229,0
 Hollidaysburg|PA,Blair,40.4273,-78.3889,12
-Hollin Hills|VA,Fairfax,38.7573,-77.0661,0
+Hollin Hills|VA,Fairfax,38.7573,-77.0661,0;VA,Fairfax,38.7585,-77.0624,z9;VA,Fairfax,38.7585,-77.0624,z9;VA,Fairfax,38.7585,-77.0624,z9
 Hollindale|VA,Fairfax,38.7509,-77.0633,0
 Hollinger|NE,Furnas,40.1592,-99.7079,0
 Hollingsworth|AL,Calhoun,33.8251,-85.6977,0;GA,Banks,34.4387,-83.5082,0;LA,Red River,31.9777,-93.3627,0
@@ -517,7 +517,7 @@ Holmes Hollow Estates|UT,Davis,41.0647,-111.9327,0
 Holmes Mill|KY,Harlan,36.8684,-83.0024,0;ME,Waldo,44.4448,-69.0611,0
 Holmes Park|MO,Jackson,38.9525,-94.5358,0
 Holmes Place|MO,Dunklin,36.5387,-90.1934,0
-Holmes Run Acres|VA,Fairfax,38.8529,-77.2089,0
+Holmes Run Acres|VA,Fairfax,38.8529,-77.2089,0;VA,Fairfax,38.8551,-77.2104,z9;VA,Fairfax,38.8551,-77.2104,z9;VA,Fairfax,38.8551,-77.2104,z9
 Holmes Run Heights|VA,Fairfax,38.8482,-77.2122,0
 Holmes Run Park|VA,Fairfax,38.8490,-77.1741,0
 Holmes Valley|FL,Washington,30.5769,-85.7430,0
@@ -572,7 +572,7 @@ Holum|LA,Caldwell,31.9968,-92.0835,0
 Holway Corner|ME,Somerset,44.6340,-69.6798,0
 Holy City|CA,Santa Clara,37.1569,-121.9788,0
 Holy Corners|MI,Kent,42.8117,-85.5267,0
-Holy Cross|IA,Delaware,42.5953,-91.2235,0;IA,Dubuque,42.6006,-90.9957,8;KY,Marion,37.6740,-85.4469,0;WI,Ozaukee,43.4703,-87.8956,0
+Holy Cross|IA,Delaware,42.5953,-91.2235,0;IA,Dubuque,42.6006,-90.9957,8;KY,Marion,37.6740,-85.4469,0;WI,Ozaukee,43.4703,-87.8956,0;MA,Worcester,42.2375,-71.8082,y11,College of the Holy Cross;MA,Worcester,42.2375,-71.8082,y11,College of the Holy Cross;MA,Worcester,42.2375,-71.8082,y11,College of the Holy Cross;MA,Worcester,42.2375,-71.8082,y11,College of the Holy Cross
 Holy Cross City|CO,Eagle,39.4150,-106.4781,x
 Holy Ghost|NM,San Miguel,35.7600,-105.6925,0
 Holy Hill|TN,Johnson,36.4798,-81.8223,0
@@ -682,7 +682,7 @@ Homochitto|MS,Amite,31.3199,-90.9840,0;MS,Issaquena,32.8676,-91.0601,x
 Homosassa|FL,Citrus,28.7814,-82.6151,12
 Homosassa Springs|FL,Citrus,28.8036,-82.5759,14
 Hon|AR,Scott,34.9393,-94.1813,0
-Honaker|KY,Floyd,37.5237,-82.6799,0;VA,Russell,37.0162,-81.9743,10
+Honaker|KY,Floyd,37.5237,-82.6799,0;VA,Russell,37.0162,-81.9743,10;VA,Russell,37.0163,-81.9744,z9;VA,Russell,37.0163,-81.9744,z9;VA,Russell,37.0163,-81.9744,z9
 Honby|CA,Los Angeles,34.4211,-118.4923,0
 Honcut|CA,Butte,39.3291,-121.5339,11
 Honda|CA,Santa Barbara,34.6155,-120.6335,0
@@ -752,7 +752,7 @@ Honora|GA,Lincoln,33.9073,-82.5099,0
 Honoraville|AL,Crenshaw,31.8507,-86.4061,0
 Honore|FL,Sarasota,27.2428,-82.2631,0;LA,Bossier,32.5565,-93.7330,0
 Hontubby|OK,Le Flore,34.8504,-94.5661,0
-Hood|AL,St. Clair,33.8884,-86.1550,0;CA,Sacramento,38.3682,-121.5175,8;GA,Union,34.7637,-83.8741,0;GA,Union,34.8329,-83.8994,x;LA,Vernon,31.2885,-92.8932,0;PA,Bucks,40.3609,-74.9629,0;TX,Cooke,33.5429,-97.3492,0;VA,Madison,38.3549,-78.3828,0;WA,Skamania,45.7248,-121.5581,0
+Hood|AL,St. Clair,33.8884,-86.1550,0;CA,Sacramento,38.3682,-121.5175,8;GA,Union,34.7637,-83.8741,0;GA,Union,34.8329,-83.8994,x;LA,Vernon,31.2885,-92.8932,0;PA,Bucks,40.3609,-74.9629,0;TX,Cooke,33.5429,-97.3492,0;VA,Madison,38.3549,-78.3828,0;WA,Skamania,45.7248,-121.5581,0;MD,Frederick,39.4206,-77.4190,y11,Hood College;MD,Frederick,39.4206,-77.4190,y11,Hood College;MD,Frederick,39.4206,-77.4190,y11,Hood College;MD,Frederick,39.4206,-77.4190,y11,Hood College
 Hood County|TX,,32.430,-97.832,c
 Hood Junction|CA,Sacramento,38.3635,-121.5097,0
 Hood Lake|TN,Lawrence,35.2131,-87.3339,0
@@ -823,7 +823,7 @@ Hoosac Tunnel|MA,Berkshire,42.6693,-72.9929,0
 Hoosac Tunnel Station|MA,Franklin,42.6684,-72.9870,0
 Hooser|KS,Cowley,37.1384,-96.6300,0
 Hoosick|NY,Rensselaer,42.8626,-73.3282,0
-Hoosick Falls|NY,Rensselaer,42.9012,-73.3515,12
+Hoosick Falls|NY,Rensselaer,42.9012,-73.3515,12;NY,Rensselaer,42.9014,-73.3512,z9;NY,Rensselaer,42.9014,-73.3512,z9;NY,Rensselaer,42.9014,-73.3512,z9
 Hoosick Junction|NY,Rensselaer,42.9229,-73.3596,0
 Hoosicks Mill|PA,Armstrong,40.8023,-79.2361,0
 Hoosier|IL,Clay,38.8037,-88.4551,0;IN,Greene,39.0667,-87.1858,0
@@ -864,7 +864,7 @@ Hop Yard Landing|VA,King George,38.2443,-77.2258,0
 Hopatcong|NJ,Sussex,40.9329,-74.6593,14
 Hopatcong Heights|NJ,Sussex,40.9207,-74.6782,0
 Hopatcong Hills|NJ,Sussex,40.9440,-74.6707,0
-Hope|AR,Hempstead,33.6671,-93.5916,13;AZ,La Paz,33.7231,-113.7024,0;CA,Tulare,36.0222,-119.0259,x;ID,Bonner,48.2477,-116.3071,7;IL,Vermilion,40.2056,-87.9042,0;IN,Bartholomew,39.3039,-85.7714,11;KS,Dickinson,38.6903,-97.0767,8;KY,Butler,37.1720,-86.8603,x;KY,Montgomery,38.0159,-83.7730,0;LA,Iberia,29.9449,-91.7082,0;LA,St. John the Baptist,30.0585,-90.6204,0;LA,St. Martin,30.3427,-91.8301,0;MD,Queen Anne's,39.0421,-75.9694,0;ME,Knox,44.2651,-69.1589,0;MI,Midland,43.7645,-84.3381,0;MN,Steele,43.9619,-93.2760,0;MO,Osage,38.5284,-91.6713,0;MO,Pike,39.5956,-91.2021,0;MS,Neshoba,32.7474,-89.2453,0;ND,Steele,47.3222,-97.7223,8;NJ,Warren,40.9112,-74.9674,9;NM,Eddy,32.8104,-104.7327,7;NY,Hamilton,43.3037,-74.2432,0;OH,Vinton,39.3184,-82.3371,0;OK,Stephens,34.5690,-97.8367,0;RI,Providence,41.7334,-71.5626,0;SC,Berkeley,33.2238,-80.2901,x;TX,Lavaca,29.2166,-96.9978,0;WA,Pierce,47.2379,-122.6024,0;WI,Dane,43.0517,-89.2462,0;WV,Braxton,38.7987,-80.8126,x
+Hope|AR,Hempstead,33.6671,-93.5916,13;AZ,La Paz,33.7231,-113.7024,0;CA,Tulare,36.0222,-119.0259,x;ID,Bonner,48.2477,-116.3071,7;IL,Vermilion,40.2056,-87.9042,0;IN,Bartholomew,39.3039,-85.7714,11;KS,Dickinson,38.6903,-97.0767,8;KY,Butler,37.1720,-86.8603,x;KY,Montgomery,38.0159,-83.7730,0;LA,Iberia,29.9449,-91.7082,0;LA,St. John the Baptist,30.0585,-90.6204,0;LA,St. Martin,30.3427,-91.8301,0;MD,Queen Anne's,39.0421,-75.9694,0;ME,Knox,44.2651,-69.1589,0;MI,Midland,43.7645,-84.3381,0;MN,Steele,43.9619,-93.2760,0;MO,Osage,38.5284,-91.6713,0;MO,Pike,39.5956,-91.2021,0;MS,Neshoba,32.7474,-89.2453,0;ND,Steele,47.3222,-97.7223,8;NJ,Warren,40.9112,-74.9674,9;NM,Eddy,32.8104,-104.7327,7;NY,Hamilton,43.3037,-74.2432,0;OH,Vinton,39.3184,-82.3371,0;OK,Stephens,34.5690,-97.8367,0;RI,Providence,41.7334,-71.5626,0;SC,Berkeley,33.2238,-80.2901,x;TX,Lavaca,29.2166,-96.9978,0;WA,Pierce,47.2379,-122.6024,0;WI,Dane,43.0517,-89.2462,0;WV,Braxton,38.7987,-80.8126,x;CA,Orange,33.8762,-117.8857,y11,Hope International University;CA,Orange,33.8762,-117.8857,y11,Hope International University;CA,Orange,33.8762,-117.8857,y11,Hope International University;CA,Orange,33.8762,-117.8857,y11,Hope International University
 Hope Acres|MD,Charles,38.5929,-76.9722,0;TN,Bradley,35.2279,-84.8888,0
 Hope Farm|NC,Mecklenburg,35.3021,-80.9840,0
 Hope Ferry Estates|SC,Lexington,34.0121,-81.1993,0
@@ -872,12 +872,12 @@ Hope Hill|MD,Frederick,39.3334,-77.3964,0
 Hope Hull|AL,Montgomery,32.2699,-86.3572,0
 Hope Lodge|NC,Edgecombe,35.9257,-77.5302,0
 Hope Meadows|MD,Baltimore,39.5873,-76.6658,0
-Hope Mills|NC,Cumberland,34.9704,-78.9453,14;PA,Mercer,41.1903,-80.2273,0
+Hope Mills|NC,Cumberland,34.9704,-78.9453,14;PA,Mercer,41.1903,-80.2273,0;NC,Cumberland,34.9715,-78.9470,z9;NC,Cumberland,34.9715,-78.9470,z9;NC,Cumberland,34.9715,-78.9470,z9;NC,Cumberland,34.9715,-78.9470,z9
 Hope Park|NC,Mecklenburg,35.2460,-80.7420,0
 Hope Ranch|CA,Santa Barbara,34.4219,-119.7710,0
 Hope Ridge|OH,Monroe,39.7904,-81.1234,x
 Hope Springs|MS,Hinds,32.3779,-90.2015,0
-Hope Valley|CT,Capitol,41.6337,-72.3751,0;RI,Washington,41.5076,-71.7162,11
+Hope Valley|CT,Capitol,41.6337,-72.3751,0;RI,Washington,41.5076,-71.7162,11;NC,Durham,35.9481,-78.9479,z9;NC,Durham,35.9481,-78.9479,z9;NC,Durham,35.9481,-78.9479,z9;NC,Durham,35.9481,-78.9479,z9
 Hope Valley Hills|MD,Frederick,39.3170,-77.3914,0
 Hope Valley North|NC,Durham,35.9540,-78.9467,0
 Hope Valley West|NC,Durham,35.9476,-78.9600,0
@@ -1111,7 +1111,7 @@ Hot Creek|NV,Nye,38.3852,-115.1514,0
 Hot Lake|OR,Union,45.2446,-117.9577,0
 Hot Spot|KY,Letcher,37.1276,-82.9166,0
 Hot Spring County|AR,,34.318,-92.946,c
-Hot Springs|AR,Garland,34.5037,-93.0552,15;CA,Lassen,41.1463,-121.0386,0;CA,Plumas,40.0188,-121.0338,0;ID,Owyhee,42.7918,-115.7179,0;MT,Sanders,47.6091,-114.6687,9;NC,Madison,35.8923,-82.8290,9;NM,San Miguel,35.6539,-105.2917,0;NV,Nye,36.9769,-116.7228,0;NV,Washoe,40.8605,-119.3330,x;OR,Klamath,42.1152,-121.2861,0;OR,Lake,42.1068,-120.3191,x;SD,Fall River,43.4316,-103.4744,12;TX,Brewster,29.1821,-102.9921,0;UT,Salt Lake,40.8119,-111.9219,0;VA,Bath,37.9996,-79.8317,12
+Hot Springs|AR,Garland,34.5037,-93.0552,15;CA,Lassen,41.1463,-121.0386,0;CA,Plumas,40.0188,-121.0338,0;ID,Owyhee,42.7918,-115.7179,0;MT,Sanders,47.6091,-114.6687,9;NC,Madison,35.8923,-82.8290,9;NM,San Miguel,35.6539,-105.2917,0;NV,Nye,36.9769,-116.7228,0;NV,Washoe,40.8605,-119.3330,x;OR,Klamath,42.1152,-121.2861,0;OR,Lake,42.1068,-120.3191,x;SD,Fall River,43.4316,-103.4744,12;TX,Brewster,29.1821,-102.9921,0;UT,Salt Lake,40.8119,-111.9219,0;VA,Bath,37.9996,-79.8317,12;NC,Madison,35.8925,-82.8279,z9;NC,Madison,35.8925,-82.8279,z9;NC,Madison,35.8925,-82.8279,z9;NC,Madison,35.8925,-82.8279,z9
 Hot Springs County|WY,,43.719,-108.442,c
 Hot Springs Junction|AR,Pulaski,34.7134,-92.2854,0
 Hot Springs Landing|NM,Sierra,33.2073,-107.2106,8
@@ -1318,3 +1318,50 @@ Hoyte|TX,Milam,30.7849,-96.9155,0
 Hoytsville|UT,Summit,40.8744,-111.3805,12
 Hoyttown|ME,Washington,44.7229,-67.4444,0
 Hoytville|MI,Eaton,42.7411,-84.8961,0;OH,Wood,41.1901,-83.7847,8;PA,Tioga,41.5878,-77.2989,0
+Hope International University|CA,Orange,33.8762,-117.8857,y11;CA,Orange,33.8762,-117.8857,y11;CA,Orange,33.8762,-117.8857,y11;CA,Orange,33.8762,-117.8857,y11
+Holy Apostles College and Seminary|CT,Lower Connecticut River Valley,41.6068,-72.6479,y8;CT,Lower Connecticut River Valley,41.6068,-72.6479,y8;CT,Lower Connecticut River Valley,41.6068,-72.6479,y8;CT,Lower Connecticut River Valley,41.6068,-72.6479,y8
+Howard University|DC,District of Columbia,38.9224,-77.0190,y14;DC,District of Columbia,38.9224,-77.0190,y14;DC,District of Columbia,38.9224,-77.0190,y14;DC,District of Columbia,38.9224,-77.0190,y14
+Hobe Sound Bible College|FL,Martin,27.0663,-80.1318,y8;FL,Martin,27.0663,-80.1318,y8;FL,Martin,27.0663,-80.1318,y8;FL,Martin,27.0663,-80.1318,y8
+Honolulu Community College|HI,,21.3218,-157.8700,y11;HI,,21.3218,-157.8700,y11;HI,,21.3218,-157.8700,y11;HI,,21.3218,-157.8700,y11
+Honolulu CC|HI,,21.3218,-157.8700,y11,Honolulu Community College;HI,,21.3218,-157.8700,y11,Honolulu Community College;HI,,21.3218,-157.8700,y11,Honolulu Community College;HI,,21.3218,-157.8700,y11,Honolulu Community College
+HonCC|HI,,21.3218,-157.8700,y11,Honolulu Community College;HI,,21.3218,-157.8700,y11,Honolulu Community College;HI,,21.3218,-157.8700,y11,Honolulu Community College;HI,,21.3218,-157.8700,y11,Honolulu Community College
+Holy Name Technical School|IL,Will,41.6054,-88.0790,y13,Lewis University;IL,Will,41.6054,-88.0790,y13,Lewis University;IL,Will,41.6054,-88.0790,y13,Lewis University;IL,Will,41.6054,-88.0790,y13,Lewis University
+Holy Cross College|IN,St. Joseph,41.6990,-86.2538,y8;IN,St. Joseph,41.6990,-86.2538,y8;IN,St. Joseph,41.6990,-86.2538,y8;IN,St. Joseph,41.6990,-86.2538,y8
+Hopkinsville Community College|KY,Christian,36.8827,-87.4883,y11;KY,Christian,36.8827,-87.4883,y11;KY,Christian,36.8827,-87.4883,y11;KY,Christian,36.8827,-87.4883,y11
+Hood College|MD,Frederick,39.4206,-77.4190,y11;MD,Frederick,39.4206,-77.4190,y11;MD,Frederick,39.4206,-77.4190,y11;MD,Frederick,39.4206,-77.4190,y11
+Howard Community College|MD,Howard,39.2136,-76.8780,y13;MD,Howard,39.2136,-76.8780,y13;MD,Howard,39.2136,-76.8780,y13;MD,Howard,39.2136,-76.8780,y13
+Howard County Community College|MD,Howard,39.2136,-76.8780,y13,Howard Community College;MD,Howard,39.2136,-76.8780,y13,Howard Community College;MD,Howard,39.2136,-76.8780,y13,Howard Community College;MD,Howard,39.2136,-76.8780,y13,Howard Community College
+Howrad Community College|MD,Howard,39.2136,-76.8780,y13,Howard Community College;MD,Howard,39.2136,-76.8780,y13,Howard Community College;MD,Howard,39.2136,-76.8780,y13,Howard Community College;MD,Howard,39.2136,-76.8780,y13,Howard Community College
+Howard County College|MD,Howard,39.2136,-76.8780,y13,Howard Community College;MD,Howard,39.2136,-76.8780,y13,Howard Community College;MD,Howard,39.2136,-76.8780,y13,Howard Community College;MD,Howard,39.2136,-76.8780,y13,Howard Community College
+Howard College|MD,Howard,39.2136,-76.8780,y13,Howard Community College;TX,Howard,32.2523,-101.4501,y11;MD,Howard,39.2136,-76.8780,y13,Howard Community College;TX,Howard,32.2523,-101.4501,y11;MD,Howard,39.2136,-76.8780,y13,Howard Community College;TX,Howard,32.2523,-101.4501,y11;MD,Howard,39.2136,-76.8780,y13,Howard Community College;TX,Howard,32.2523,-101.4501,y11
+Holyoke Community College|MA,Hampden,42.1948,-72.6513,y11;MA,Hampden,42.1948,-72.6513,y11;MA,Hampden,42.1948,-72.6513,y11;MA,Hampden,42.1948,-72.6513,y11
+Hope College|MI,Ottawa,42.7872,-86.1010,y11;MI,Ottawa,42.7872,-86.1010,y11;MI,Ottawa,42.7872,-86.1010,y11;MI,Ottawa,42.7872,-86.1010,y11
+Holmes Community College|MS,Holmes,32.9700,-89.9158,y13;MS,Holmes,32.9700,-89.9158,y13;MS,Holmes,32.9700,-89.9158,y13;MS,Holmes,32.9700,-89.9158,y13
+Hostos|NY,Bronx,40.8181,-73.9268,y13,CUNY Hostos Community College;NY,Bronx,40.8181,-73.9268,y13,CUNY Hostos Community College;NY,Bronx,40.8181,-73.9268,y13,CUNY Hostos Community College;NY,Bronx,40.8181,-73.9268,y13,CUNY Hostos Community College
+Hostos CC|NY,Bronx,40.8181,-73.9268,y13,CUNY Hostos Community College;NY,Bronx,40.8181,-73.9268,y13,CUNY Hostos Community College;NY,Bronx,40.8181,-73.9268,y13,CUNY Hostos Community College;NY,Bronx,40.8181,-73.9268,y13,CUNY Hostos Community College
+Hostos Community College|NY,Bronx,40.8181,-73.9268,y13,CUNY Hostos Community College;NY,Bronx,40.8181,-73.9268,y13,CUNY Hostos Community College;NY,Bronx,40.8181,-73.9268,y13,CUNY Hostos Community College;NY,Bronx,40.8181,-73.9268,y13,CUNY Hostos Community College
+Hobart William Smith Colleges|NY,Ontario,42.8581,-76.9855,y11;NY,Ontario,42.8581,-76.9855,y11;NY,Ontario,42.8581,-76.9855,y11;NY,Ontario,42.8581,-76.9855,y11
+Hofstra University|NY,Nassau,40.7160,-73.6008,y14;NY,Nassau,40.7160,-73.6008,y14;NY,Nassau,40.7160,-73.6008,y14;NY,Nassau,40.7160,-73.6008,y14
+Houghton University|NY,Allegany,42.4261,-78.1554,y11;NY,Allegany,42.4261,-78.1554,y11;NY,Allegany,42.4261,-78.1554,y11;NY,Allegany,42.4261,-78.1554,y11
+Hocking College|OH,Athens,39.4420,-82.2208,y11;OH,Athens,39.4420,-82.2208,y11;OH,Athens,39.4420,-82.2208,y11;OH,Athens,39.4420,-82.2208,y11
+Hocking Technical College|OH,Athens,39.4420,-82.2208,y11,Hocking College;OH,Athens,39.4420,-82.2208,y11,Hocking College;OH,Athens,39.4420,-82.2208,y11,Hocking College;OH,Athens,39.4420,-82.2208,y11,Hocking College
+Holy Family University|PA,Bucks,40.0606,-74.9865,y11;PA,Bucks,40.0606,-74.9865,y11;PA,Bucks,40.0606,-74.9865,y11;PA,Bucks,40.0606,-74.9865,y11
+Holy Family|PA,Bucks,40.0606,-74.9865,y11,Holy Family University;PA,Bucks,40.0606,-74.9865,y11,Holy Family University;PA,Bucks,40.0606,-74.9865,y11,Holy Family University;PA,Bucks,40.0606,-74.9865,y11,Holy Family University
+Horry-Georgetown Technical College|SC,Horry,33.7961,-79.0036,y13;SC,Horry,33.7961,-79.0036,y13;SC,Horry,33.7961,-79.0036,y13;SC,Horry,33.7961,-79.0036,y13
+Houston Christian University|TX,Harris,29.6938,-95.5160,y11;TX,Harris,29.6938,-95.5160,y11;TX,Harris,29.6938,-95.5160,y11;TX,Harris,29.6938,-95.5160,y11
+Houston Community College|TX,Harris,29.7421,-95.3773,y15;TX,Harris,29.7421,-95.3773,y15;TX,Harris,29.7421,-95.3773,y15;TX,Harris,29.7421,-95.3773,y15
+Howard County Junior College|TX,Howard,32.2523,-101.4501,y11,Howard College;TX,Howard,32.2523,-101.4501,y11,Howard College;TX,Howard,32.2523,-101.4501,y11,Howard College;TX,Howard,32.2523,-101.4501,y11,Howard College
+Howard Payne University|TX,Brown,31.7165,-98.9852,y8;TX,Brown,31.7165,-98.9852,y8;TX,Brown,31.7165,-98.9852,y8;TX,Brown,31.7165,-98.9852,y8
+Houston North|TX,Montgomery,30.1874,-95.4881,y15,Lone Star College System;TX,Montgomery,30.1874,-95.4881,y15,Lone Star College System;TX,Montgomery,30.1874,-95.4881,y15,Lone Star College System;TX,Montgomery,30.1874,-95.4881,y15,Lone Star College System
+Hollins University|VA,Roanoke,37.3542,-79.9433,y8;VA,Roanoke,37.3542,-79.9433,y8;VA,Roanoke,37.3542,-79.9433,y8;VA,Roanoke,37.3542,-79.9433,y8
+Hollins College|VA,Roanoke,37.3542,-79.9433,y8,Hollins University;VA,Roanoke,37.3542,-79.9433,y8,Hollins University;VA,Roanoke,37.3542,-79.9433,y8,Hollins University;VA,Roanoke,37.3542,-79.9433,y8,Hollins University
+Hood Theological Seminary|NC,Rowan,35.6446,-80.4806,y8;NC,Rowan,35.6446,-80.4806,y8;NC,Rowan,35.6446,-80.4806,y8;NC,Rowan,35.6446,-80.4806,y8
+Homestead Schools|CA,Los Angeles,33.8091,-118.3501,y8;CA,Los Angeles,33.8091,-118.3501,y8;CA,Los Angeles,33.8091,-118.3501,y8;CA,Los Angeles,33.8091,-118.3501,y8
+Horizon University|IN,Marion,39.8947,-85.9868,y8;IN,Marion,39.8947,-85.9868,y8;IN,Marion,39.8947,-85.9868,y8;IN,Marion,39.8947,-85.9868,y8
+Hollywood High School|CA,Los Angeles,34.0992,-118.3400,z9;CA,Los Angeles,34.0992,-118.3400,z9;CA,Los Angeles,34.0992,-118.3400,z9
+Holden-Parramore|FL,Orange,28.5379,-81.3869,z9;FL,Orange,28.5379,-81.3869,z9;FL,Orange,28.5379,-81.3869,z9
+Holland Patent Stone Churches|NY,Oneida,43.2411,-75.2569,z9;NY,Oneida,43.2411,-75.2569,z9;NY,Oneida,43.2411,-75.2569,z9
+Holley Village|NY,Orleans,43.2254,-78.0244,z9;NY,Orleans,43.2254,-78.0244,z9;NY,Orleans,43.2254,-78.0244,z9
+Honeoye Falls Village|NY,Monroe,42.9498,-77.5917,z9;NY,Monroe,42.9498,-77.5917,z9;NY,Monroe,42.9498,-77.5917,z9
+Hopkinton Green|NY,St. Lawrence,44.6906,-74.7040,z9;NY,St. Lawrence,44.6906,-74.7040,z9;NY,St. Lawrence,44.6906,-74.7040,z9
+Horseheads 1855 Extension|NY,Chemung,42.1632,-76.8201,z9;NY,Chemung,42.1632,-76.8201,z9;NY,Chemung,42.1632,-76.8201,z9

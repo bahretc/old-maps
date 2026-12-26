@@ -9,7 +9,7 @@ Poarch Store|VA,Brunswick,36.8368,-77.7275,0
 Poast Town|OH,Butler,39.5473,-84.3833,0
 Poast Town Heights|OH,Butler,39.5837,-84.3833,0
 Poca|WV,Putnam,38.4723,-81.8143,10
-Pocahontas|AL,Walker,33.8729,-87.4831,0;AR,Randolph,36.2615,-90.9712,13;IA,Pocahontas,42.7355,-94.6691,11;IL,Bond,38.8278,-89.5401,9;MO,Cape Girardeau,37.5012,-89.6390,7;MS,Hinds,32.4743,-90.2862,0;OR,Baker,44.8143,-117.9722,x;PA,Somerset,39.7412,-78.9584,0;TN,Coffee,35.6373,-86.0453,0;TN,Hardeman,35.0526,-88.8037,10;VA,Petersburg (city),37.2374,-77.4003,0;VA,Tazewell,37.3037,-81.3395,8
+Pocahontas|AL,Walker,33.8729,-87.4831,0;AR,Randolph,36.2615,-90.9712,13;IA,Pocahontas,42.7355,-94.6691,11;IL,Bond,38.8278,-89.5401,9;MO,Cape Girardeau,37.5012,-89.6390,7;MS,Hinds,32.4743,-90.2862,0;OR,Baker,44.8143,-117.9722,x;PA,Somerset,39.7412,-78.9584,0;TN,Coffee,35.6373,-86.0453,0;TN,Hardeman,35.0526,-88.8037,10;VA,Petersburg (city),37.2374,-77.4003,0;VA,Tazewell,37.3037,-81.3395,8;VA,Tazewell,37.3079,-81.3427,z9;VA,Tazewell,37.3079,-81.3427,z9;VA,Tazewell,37.3079,-81.3427,z9
 Pocahontas Acres|VA,Chesterfield,37.4057,-77.5786,0
 Pocahontas Bay|WA,Spokane,48.0288,-117.3738,0
 Pocahontas County|IA,,42.734,-94.679,c;WV,,38.332,-80.008,c
@@ -141,7 +141,7 @@ Point Pleasant Beach|NJ,Ocean,40.0912,-74.0479,12
 Point Rest|MO,Perry,37.8162,-89.7126,0
 Point Reyes|CA,Marin,38.0863,-122.9539,x
 Point Reyes Station|CA,Marin,38.0691,-122.8069,11
-Point Richmond|CA,Contra Costa,37.9241,-122.3891,0
+Point Richmond|CA,Contra Costa,37.9241,-122.3891,0;CA,Contra Costa,37.9261,-122.3864,z9;CA,Contra Costa,37.9261,-122.3864,z9;CA,Contra Costa,37.9261,-122.3864,z9
 Point Roberts|WA,Whatcom,48.9854,-123.0780,12
 Point Rock|NY,Oneida,43.3806,-75.5471,0;OH,Meigs,39.1415,-82.2965,0
 Point Sal Landing|CA,Santa Barbara,34.8985,-120.6441,x
@@ -669,7 +669,7 @@ Port Morris|NJ,Morris,40.9051,-74.6849,7;NY,Bronx,40.8015,-73.9096,0;TX,Brazoria
 Port Murray|NJ,Warren,40.7857,-74.9160,9
 Port Neches|TX,Jefferson,29.9913,-93.9585,14
 Port Nickel|LA,Plaquemines,29.8577,-89.9626,0
-Port Norfolk|VA,Portsmouth (city),36.8485,-76.3352,0
+Port Norfolk|VA,Portsmouth (city),36.8485,-76.3352,0;VA,Portsmouth (city),36.8485,-76.3368,z9;VA,Portsmouth (city),36.8485,-76.3368,z9;VA,Portsmouth (city),36.8485,-76.3368,z9
 Port Norris|NJ,Cumberland,39.2459,-75.0352,12
 Port O'Connor|TX,Calhoun,28.4483,-96.4058,11
 Port Oliver Ford|KY,Allen,36.8939,-86.1380,0
@@ -682,10 +682,10 @@ Port Penn|DE,New Castle,39.5168,-75.5766,8
 Port Perry|PA,Allegheny,40.3909,-79.8495,0
 Port Providence|PA,Montgomery,40.1282,-75.4927,0
 Port Reading|NJ,Middlesex,40.5654,-74.2604,10
-Port Republic|MD,Calvert,38.5010,-76.5294,0;NJ,Atlantic,39.5207,-74.4857,10;VA,Rockingham,38.2962,-78.8106,10
+Port Republic|MD,Calvert,38.5010,-76.5294,0;NJ,Atlantic,39.5207,-74.4857,10;VA,Rockingham,38.2962,-78.8106,10;VA,Rockingham,38.2942,-78.8154,z9;VA,Rockingham,38.2942,-78.8154,z9;VA,Rockingham,38.2942,-78.8154,z9
 Port Richey|FL,Pasco,28.2717,-82.7195,12
 Port Richmond|NY,Richmond,40.6332,-74.1365,0;PA,Philadelphia,39.9768,-75.1002,0;VA,King William,37.5518,-76.8108,0
-Port Royal|AL,Hale,32.6415,-87.7458,0;FL,Collier,26.1109,-81.7931,0;GA,Bryan,31.9038,-81.2957,0;KY,Henry,38.5553,-85.0802,0;PA,Juniata,40.5334,-77.3855,10;PA,Westmoreland,40.1687,-79.7675,0;SC,Beaufort,32.3791,-80.6926,14;TN,Montgomery,36.5537,-87.1419,0;VA,Caroline,38.1718,-77.1911,8
+Port Royal|AL,Hale,32.6415,-87.7458,0;FL,Collier,26.1109,-81.7931,0;GA,Bryan,31.9038,-81.2957,0;KY,Henry,38.5553,-85.0802,0;PA,Juniata,40.5334,-77.3855,10;PA,Westmoreland,40.1687,-79.7675,0;SC,Beaufort,32.3791,-80.6926,14;TN,Montgomery,36.5537,-87.1419,0;VA,Caroline,38.1718,-77.1911,8;VA,Caroline,38.1697,-77.1912,z9;VA,Caroline,38.1697,-77.1912,z9;VA,Caroline,38.1697,-77.1912,z9
 Port Royal Cross Roads|VA,Caroline,38.1635,-77.1997,0
 Port Royal Landing|SC,Beaufort,32.3966,-80.6809,0
 Port Royal Plantation|SC,Beaufort,32.2208,-80.6723,0
@@ -962,7 +962,7 @@ Potsdam|MN,Olmsted,44.1655,-92.3391,0;NY,St. Lawrence,44.6698,-74.9813,13;OH,Mia
 Pottawatomie County|KS,,39.379,-96.342,c;OK,,35.207,-96.948,c
 Pottawattamie County|IA,,41.337,-95.542,c
 Pottawattamie Park|IN,LaPorte,41.7225,-86.8670,8
-Potter|AL,Dallas,32.4312,-87.1080,0;AR,Polk,34.5537,-94.3391,0;GA,Echols,30.6469,-82.9332,0;IA,Tama,41.9600,-92.6752,0;KS,Atchison,39.4258,-95.1419,0;NE,Cheyenne,41.2175,-103.3158,8;NY,Yates,42.7042,-77.2066,0;OK,Ottawa,36.9567,-94.8647,x;WI,Calumet,44.1205,-88.0993,8
+Potter|AL,Dallas,32.4312,-87.1080,0;AR,Polk,34.5537,-94.3391,0;GA,Echols,30.6469,-82.9332,0;IA,Tama,41.9600,-92.6752,0;KS,Atchison,39.4258,-95.1419,0;NE,Cheyenne,41.2175,-103.3158,8;NY,Yates,42.7042,-77.2066,0;OK,Ottawa,36.9567,-94.8647,x;WI,Calumet,44.1205,-88.0993,8;NY,Monroe,43.0967,-77.4467,z9;NY,Monroe,43.0967,-77.4467,z9;NY,Monroe,43.0967,-77.4467,z9
 Potter Brook|PA,Tioga,41.9134,-77.6033,0
 Potter County|PA,,41.745,-77.896,c;SD,,45.065,-99.957,c;TX,,35.401,-101.894,c
 Potter Hill|NY,Rensselaer,42.8454,-73.3943,0;RI,Washington,41.4137,-71.7990,0
@@ -1010,7 +1010,7 @@ Poulson|VA,Accomack,37.8760,-75.6438,0
 Poultney|VT,Rutland,43.5170,-73.2362,10
 Poulton|OH,Monroe,39.6076,-81.1212,0
 Pound|VA,Wise,37.1237,-82.6013,10;WI,Marinette,45.0941,-88.0340,8
-Pound Ridge|NY,Westchester,41.2087,-73.5748,0
+Pound Ridge|NY,Westchester,41.2087,-73.5748,0;NY,Westchester,41.2104,-73.5783,z9;NY,Westchester,41.2104,-73.5783,z9;NY,Westchester,41.2104,-73.5783,z9
 Pounding Mill|VA,Tazewell,37.0754,-81.7087,11
 Pounds|NM,Rio Arriba,36.6897,-107.0834,x
 Poundstone Corner|IN,Cass,40.6267,-86.3361,0
@@ -1098,7 +1098,7 @@ Powersville|GA,Peach,32.6040,-83.7927,0;IA,Floyd,42.9364,-92.6871,0;KY,Bracken,3
 Powerton|IL,Tazewell,40.5381,-89.6790,0
 Powerville|NJ,Morris,40.9215,-74.4268,0
 Poweshiek County|IA,,41.686,-92.531,c
-Powhatan|AL,Jefferson,33.5907,-87.1086,0;AR,Lawrence,36.0823,-91.1185,7;LA,Natchitoches,31.8729,-93.2013,7;MD,Baltimore,39.3229,-76.7283,0;NC,Johnston,35.6138,-78.4175,0;VA,Campbell,37.3399,-79.2478,0;VA,Powhatan,37.5421,-77.9189,10;WV,McDowell,37.4007,-81.4204,0
+Powhatan|AL,Jefferson,33.5907,-87.1086,0;AR,Lawrence,36.0823,-91.1185,7;LA,Natchitoches,31.8729,-93.2013,7;MD,Baltimore,39.3229,-76.7283,0;NC,Johnston,35.6138,-78.4175,0;VA,Campbell,37.3399,-79.2478,0;VA,Powhatan,37.5421,-77.9189,10;WV,McDowell,37.4007,-81.4204,0;VA,King George,38.2536,-77.2061,z9;VA,King George,38.2536,-77.2061,z9;VA,King George,38.2536,-77.2061,z9
 Powhatan Beach|MD,Anne Arundel,39.1382,-76.5647,0
 Powhatan County|VA,,37.550,-77.915,c
 Powhatan Crossing|VA,James City,37.2569,-76.7708,0
@@ -1131,3 +1131,39 @@ Poyntelle|PA,Wayne,41.8206,-75.4199,0
 Poythress Estates|VA,Brunswick,36.5654,-77.8692,0
 Poznan|OH,Cuyahoga,41.5198,-81.6337,0
 Pozo|AZ,Maricopa,33.2770,-111.8412,0;CA,San Luis Obispo,35.3036,-120.3765,0
+Point Loma Nazarene University|CA,San Diego,32.7184,-117.2503,y11;CA,San Diego,32.7184,-117.2503,y11;CA,San Diego,32.7184,-117.2503,y11;CA,San Diego,32.7184,-117.2503,y11
+Pomona College|CA,Los Angeles,34.0990,-117.7146,y11;CA,Los Angeles,34.0990,-117.7146,y11;CA,Los Angeles,34.0990,-117.7146,y11;CA,Los Angeles,34.0990,-117.7146,y11
+Porterville College|CA,Tulare,36.0493,-119.0144,y11;CA,Tulare,36.0493,-119.0144,y11;CA,Tulare,36.0493,-119.0144,y11;CA,Tulare,36.0493,-119.0144,y11
+Pontifical Faculty of the Immaculate Conception|DC,District of Columbia,38.9317,-76.9987,y8,Pontifical Faculty of the Immaculate Conception at the Dominican House of Studies;DC,District of Columbia,38.9317,-76.9987,y8,Pontifical Faculty of the Immaculate Conception at the Dominican House of Studies;DC,District of Columbia,38.9317,-76.9987,y8,Pontifical Faculty of the Immaculate Conception at the Dominican House of Studies;DC,District of Columbia,38.9317,-76.9987,y8,Pontifical Faculty of the Immaculate Conception at the Dominican House of Studies
+Polk State College|FL,Polk,28.0324,-81.7119,y14;FL,Polk,28.0324,-81.7119,y14;FL,Polk,28.0324,-81.7119,y14;FL,Polk,28.0324,-81.7119,y14
+Polk State|FL,Polk,28.0324,-81.7119,y14,Polk State College;FL,Polk,28.0324,-81.7119,y14,Polk State College;FL,Polk,28.0324,-81.7119,y14,Polk State College;FL,Polk,28.0324,-81.7119,y14,Polk State College
+Point University|GA,Troup,32.8791,-85.1849,y11;GA,Troup,32.8791,-85.1849,y11;GA,Troup,32.8791,-85.1849,y11;GA,Troup,32.8791,-85.1849,y11
+Point U|GA,Troup,32.8791,-85.1849,y11,Point University;GA,Troup,32.8791,-85.1849,y11,Point University;GA,Troup,32.8791,-85.1849,y11,Point University;GA,Troup,32.8791,-85.1849,y11,Point University
+Pope St John XXIII National Seminary|MA,Middlesex,42.3394,-71.3111,y8;MA,Middlesex,42.3394,-71.3111,y8;MA,Middlesex,42.3394,-71.3111,y8;MA,Middlesex,42.3394,-71.3111,y8
+Pomeroy College of Nursing at Crouse Hospital|NY,Onondaga,43.1011,-76.0560,y8;NY,Onondaga,43.1011,-76.0560,y8;NY,Onondaga,43.1011,-76.0560,y8;NY,Onondaga,43.1011,-76.0560,y8
+Pomeroy College of Nursing|NY,Onondaga,43.1011,-76.0560,y8,Pomeroy College of Nursing at Crouse Hospital;NY,Onondaga,43.1011,-76.0560,y8,Pomeroy College of Nursing at Crouse Hospital;NY,Onondaga,43.1011,-76.0560,y8,Pomeroy College of Nursing at Crouse Hospital;NY,Onondaga,43.1011,-76.0560,y8,Pomeroy College of Nursing at Crouse Hospital
+Pontifical College Josephinum|OH,Franklin,40.1207,-83.0188,y8;OH,Franklin,40.1207,-83.0188,y8;OH,Franklin,40.1207,-83.0188,y8;OH,Franklin,40.1207,-83.0188,y8
+Portland Community College|OR,Multnomah,45.4382,-122.7309,y15;OR,Multnomah,45.4382,-122.7309,y15;OR,Multnomah,45.4382,-122.7309,y15;OR,Multnomah,45.4382,-122.7309,y15
+Portland State University|OR,Multnomah,45.5116,-122.6863,y14;OR,Multnomah,45.5116,-122.6863,y14;OR,Multnomah,45.5116,-122.6863,y14;OR,Multnomah,45.5116,-122.6863,y14
+Point Park University|PA,Allegheny,40.4388,-80.0021,y11;PA,Allegheny,40.4388,-80.0021,y11;PA,Allegheny,40.4388,-80.0021,y11;PA,Allegheny,40.4388,-80.0021,y11
+Potomac State College of West Virginia University|WV,Mineral,39.4383,-78.9814,y11;WV,Mineral,39.4383,-78.9814,y11;WV,Mineral,39.4383,-78.9814,y11;WV,Mineral,39.4383,-78.9814,y11
+Polytechnic University of Puerto Rico-Miami|FL,Miami-Dade,25.8091,-80.3285,y8;FL,Miami-Dade,25.8091,-80.3285,y8;FL,Miami-Dade,25.8091,-80.3285,y8;FL,Miami-Dade,25.8091,-80.3285,y8
+Polytechnic University of Puerto Rico-Orlando|FL,Orange,28.5516,-81.2539,y8;FL,Orange,28.5516,-81.2539,y8;FL,Orange,28.5516,-81.2539,y8;FL,Orange,28.5516,-81.2539,y8
+Polytechnic University of Puerto Rico-Orlando Campus|FL,Orange,28.5516,-81.2539,y8,Polytechnic University of Puerto Rico-Orlando;FL,Orange,28.5516,-81.2539,y8,Polytechnic University of Puerto Rico-Orlando;FL,Orange,28.5516,-81.2539,y8,Polytechnic University of Puerto Rico-Orlando;FL,Orange,28.5516,-81.2539,y8,Polytechnic University of Puerto Rico-Orlando
+Pontifex University|GA,Fulton,33.8778,-84.4104,y8;GA,Fulton,33.8778,-84.4104,y8;GA,Fulton,33.8778,-84.4104,y8;GA,Fulton,33.8778,-84.4104,y8
+Pope Air Force Base|NC,Cumberland,35.1710,-79.0021,z9;NC,Cumberland,35.1710,-79.0021,z9;NC,Cumberland,35.1710,-79.0021,z9;NC,Cumberland,35.1710,-79.0021,z9
+Point Fermin|CA,Los Angeles,33.7088,-118.2963,z9;CA,Los Angeles,33.7088,-118.2963,z9;CA,Los Angeles,33.7088,-118.2963,z9
+Point Reyes Peninsula Dairy Ranches|CA,Marin,38.0814,-122.9432,z9;CA,Marin,38.0814,-122.9432,z9;CA,Marin,38.0814,-122.9432,z9
+Pond Farm Pottery|CA,Sonoma,38.5506,-123.0023,z9;CA,Sonoma,38.5506,-123.0023,z9;CA,Sonoma,38.5506,-123.0023,z9
+Poppy Peak|CA,Los Angeles,34.1311,-118.1805,z9;CA,Los Angeles,34.1311,-118.1805,z9;CA,Los Angeles,34.1311,-118.1805,z9
+Port of San Francisco Embarcadero|CA,San Francisco,37.7918,-122.4016,z9;CA,San Francisco,37.7918,-122.4016,z9;CA,San Francisco,37.7918,-122.4016,z9
+Point Chautauqua|NY,Chautauqua,42.2377,-79.4605,z9;NY,Chautauqua,42.2377,-79.4605,z9;NY,Chautauqua,42.2377,-79.4605,z9
+Point O’Woods|NY,Suffolk,40.6525,-73.1301,z9;NY,Suffolk,40.6525,-73.1301,z9;NY,Suffolk,40.6525,-73.1301,z9
+Point Salubrious|NY,Jefferson,44.0427,-76.1552,z9;NY,Jefferson,44.0427,-76.1552,z9;NY,Jefferson,44.0427,-76.1552,z9
+Port Jefferson Village|NY,Suffolk,40.9471,-73.0657,z9;NY,Suffolk,40.9471,-73.0657,z9;NY,Suffolk,40.9471,-73.0657,z9
+Pocahontas Island|VA,Petersburg (city),37.2395,-77.3994,z9;VA,Petersburg (city),37.2395,-77.3994,z9;VA,Petersburg (city),37.2395,-77.3994,z9
+Pocahontas State Park|VA,Chesterfield,37.3739,-77.5680,z9;VA,Chesterfield,37.3739,-77.5680,z9;VA,Chesterfield,37.3739,-77.5680,z9
+Poplar Lawn|VA,Petersburg (city),37.2233,-77.4006,z9;VA,Petersburg (city),37.2233,-77.4006,z9;VA,Petersburg (city),37.2233,-77.4006,z9
+Portsmouth Olde Towne|VA,Portsmouth (city),36.8389,-76.3015,z9;VA,Portsmouth (city),36.8389,-76.3015,z9;VA,Portsmouth (city),36.8389,-76.3015,z9
+Potomac Canal|VA,Fairfax,38.9966,-77.2527,z9;VA,Fairfax,38.9966,-77.2527,z9;VA,Fairfax,38.9966,-77.2527,z9
+Powhatan Courthouse|VA,Powhatan,37.5416,-77.9188,z9;VA,Powhatan,37.5416,-77.9188,z9;VA,Powhatan,37.5416,-77.9188,z9

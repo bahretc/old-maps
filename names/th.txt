@@ -48,7 +48,7 @@ The Arbors at Fletcher Island|FL,Hillsborough,28.0671,-82.3622,0
 The Bachelor Point Harbor|MD,Talbot,38.6729,-76.1719,0
 The Barrows|SC,Berkeley,33.1407,-80.0637,0
 The Basin|AR,Newton,36.0981,-93.1585,0
-The Beeches|DE,Kent,39.1495,-75.5130,0
+The Beeches|DE,Kent,39.1495,-75.5130,0;NY,Oneida,43.2452,-75.4539,z9;NY,Oneida,43.2452,-75.4539,z9;NY,Oneida,43.2452,-75.4539,z9
 The Beechs|MD,Baltimore,39.4151,-76.5630,0
 The Bend|OH,Defiance,41.2839,-84.5155,0
 The Birches|MD,Howard,39.2293,-76.8641,0
@@ -79,7 +79,7 @@ The Cliffs Valley|SC,Greenville,35.1395,-82.4360,12
 The Cloister|FL,Hillsborough,28.0823,-82.5117,0;GA,Fayette,33.4046,-84.5874,0
 The Cloisters|DC,District of Columbia,38.9279,-77.0053,0;NC,Mecklenburg,35.1596,-80.8040,0;VA,Fairfax,38.9507,-77.1803,0
 The Cloisters at Charles|MD,Baltimore,39.3837,-76.6169,0
-The College of New Jersey|NJ,Mercer,40.2684,-74.7779,8
+The College of New Jersey|NJ,Mercer,40.2684,-74.7779,8;NJ,Mercer,40.2687,-74.7788,y13,College of New Jersey;NJ,Mercer,40.2687,-74.7788,y13,College of New Jersey;NJ,Mercer,40.2687,-74.7788,y13,College of New Jersey;NJ,Mercer,40.2687,-74.7788,y13,College of New Jersey
 The Colonies|TN,Hamblen,36.2009,-83.2707,0;VA,Hanover,37.6799,-77.2891,0
 The Colonnade|GA,Fayette,33.3585,-84.5338,0
 The Colonnades|IL,Cook,42.1372,-87.7975,0
@@ -189,7 +189,7 @@ The Highlands at Akers|GA,Cobb,33.8909,-84.4519,0
 The Highlands of Hunt Valley|MD,Baltimore,39.5168,-76.6041,0
 The Hill|LA,East Baton Rouge,30.4157,-91.0798,0;MO,St. Louis (city),38.6156,-90.2781,0
 The Hill Farm|MD,Baltimore,39.4382,-76.6789,0
-The Hills|MD,Anne Arundel,38.7529,-76.5761,0;NJ,Somerset,40.6562,-74.6200,11;TX,Travis,30.3480,-97.9850,11
+The Hills|MD,Anne Arundel,38.7529,-76.5761,0;NJ,Somerset,40.6562,-74.6200,11;TX,Travis,30.3480,-97.9850,11;IA,Wapello,41.0451,-92.3947,y11,Indian Hills Community College;IA,Wapello,41.0451,-92.3947,y11,Indian Hills Community College;IA,Wapello,41.0451,-92.3947,y11,Indian Hills Community College;IA,Wapello,41.0451,-92.3947,y11,Indian Hills Community College
 The Hills at Bethel|PA,Delaware,39.8380,-75.4764,0
 The Hills of Potomac Creek|VA,Stafford,38.3505,-77.3916,0
 The Hills of Skyline|DE,New Castle,39.7209,-75.6872,0
@@ -277,11 +277,11 @@ The Pinery|CO,Douglas,39.4553,-104.7344,13
 The Pines|AR,Scott,34.8668,-94.0705,0;CA,Madera,37.3188,-119.5532,0;CA,San Bernardino,34.1847,-116.9053,x;FL,Miami-Dade,25.7459,-80.2409,0;MA,Middlesex,42.5437,-71.2267,0;MD,Howard,39.1632,-76.8658,0;MD,Kent,39.3251,-76.0844,0;ME,Washington,45.1942,-67.9922,0;NC,Guilford,36.0112,-79.8089,0;NC,Henderson,35.3390,-82.4268,0;NC,Pitt,35.4724,-77.4386,0;NM,Grant,32.6679,-108.4667,0;OH,Hamilton,39.1148,-84.6288,0;PA,Adams,39.8940,-77.1153,0;PA,Montgomery,40.1451,-75.4113,0;VA,Albemarle,38.1593,-78.4872,0;VA,Roanoke,37.2440,-80.0256,0
 The Pines at Deep Run|MD,Baltimore,39.4668,-76.6991,0
 The Pines of Pike Creek|DE,New Castle,39.7459,-75.7094,0
-The Plains|GA,Cobb,34.0284,-84.4760,0;MA,Nantucket,41.2751,-70.1578,x;MD,Caroline,39.0037,-75.8872,0;MD,Charles,38.4493,-76.8650,0;NH,Belknap,43.4634,-71.5490,0;NY,Washington,43.0529,-73.3584,0;OH,Athens,39.3690,-82.1324,11;VA,Fauquier,38.8621,-77.7739,8
+The Plains|GA,Cobb,34.0284,-84.4760,0;MA,Nantucket,41.2751,-70.1578,x;MD,Caroline,39.0037,-75.8872,0;MD,Charles,38.4493,-76.8650,0;NH,Belknap,43.4634,-71.5490,0;NY,Washington,43.0529,-73.3584,0;OH,Athens,39.3690,-82.1324,11;VA,Fauquier,38.8621,-77.7739,8;VA,Fauquier,38.8619,-77.7765,z9;VA,Fauquier,38.8619,-77.7765,z9;VA,Fauquier,38.8619,-77.7765,z9
 The Plantation|NH,Rockingham,42.9293,-70.8062,0
 The Plantations|DE,Sussex,38.7334,-75.1624,0;MD,Montgomery,39.2495,-77.1972,0
 The Plaza|CA,San Bernardino,34.1503,-116.0542,0
-The Point|OH,Highland,39.2315,-83.3480,0
+The Point|OH,Highland,39.2315,-83.3480,0;NY,Clinton,44.6987,-73.4457,z9;NY,Clinton,44.6987,-73.4457,z9;NY,Clinton,44.6987,-73.4457,z9
 The Pointe|AZ,Maricopa,33.5542,-112.0465,0;MD,Harford,39.4684,-76.3177,0
 The Pointe at Harbour Island|FL,Hillsborough,27.9275,-82.4493,0
 The Pointe at South Mountain|AZ,Maricopa,33.3745,-111.9763,0
@@ -378,7 +378,7 @@ The Willows of Ruxton|MD,Baltimore,39.4098,-76.6289,0
 The Winds|FL,Hillsborough,27.9587,-82.2996,0
 The Woodland|IL,Lake,42.2103,-88.1048,0
 The Woodlands|AL,Madison,34.8184,-86.5055,0;FL,Hillsborough,28.0088,-82.3629,0;GA,Cherokee,34.0870,-84.6091,0;IN,Boone,39.9328,-86.2911,0;LA,East Baton Rouge,30.4544,-91.0112,0;NC,Wake,35.6985,-78.6422,0;PA,Montgomery,40.1701,-75.1563,0;TX,Montgomery,30.1580,-95.4894,15;VA,Roanoke,37.3393,-79.9789,0
-The Woods|DE,New Castle,39.6846,-75.6369,0;GA,Fulton,33.5584,-84.5247,0;LA,East Baton Rouge,30.3946,-90.9909,0;LA,St. Tammany,30.2835,-89.8490,0;MD,Anne Arundel,39.0148,-76.5583,0;OH,Butler,39.3067,-84.3642,0;PA,Montgomery,40.1634,-75.1996,0;SC,Oconee,34.6551,-82.9943,0;VT,Rutland,43.6609,-72.7932,0
+The Woods|DE,New Castle,39.6846,-75.6369,0;GA,Fulton,33.5584,-84.5247,0;LA,East Baton Rouge,30.3946,-90.9909,0;LA,St. Tammany,30.2835,-89.8490,0;MD,Anne Arundel,39.0148,-76.5583,0;OH,Butler,39.3067,-84.3642,0;PA,Montgomery,40.1634,-75.1996,0;SC,Oconee,34.6551,-82.9943,0;VT,Rutland,43.6609,-72.7932,0;MO,Callaway,38.8603,-91.9504,y11,William Woods University;MO,Callaway,38.8603,-91.9504,y11,William Woods University;MO,Callaway,38.8603,-91.9504,y11,William Woods University;MO,Callaway,38.8603,-91.9504,y11,William Woods University
 The Woods At Bale Kenyon|OH,Delaware,40.1572,-82.9637,0
 The Woods At Cross Creek|OH,Delaware,40.1726,-82.9892,0
 The Woods At Dornoch Estates|OH,Delaware,40.2545,-83.0490,0
@@ -405,7 +405,7 @@ Theilman|MN,Wabasha,44.2891,-92.1921,0
 Thelan|ND,Golden Valley,46.8036,-103.9719,0
 Thelma|KY,Johnson,37.8193,-82.7654,0;MO,Stone,36.7426,-93.3696,0;MS,Chickasaw,33.9876,-89.0265,0;NC,Halifax,36.4704,-77.7933,0;NJ,Atlantic,39.4151,-74.6560,0;OH,Fulton,41.6459,-84.2294,0;TX,Bexar,29.2141,-98.5017,0;TX,Limestone,31.5832,-96.6111,0;VA,Louisa,38.0457,-78.2419,0
 Thenard|CA,Los Angeles,33.7867,-118.2425,0
-Thendara|NY,Herkimer,43.7001,-75.0018,8
+Thendara|NY,Herkimer,43.7001,-75.0018,8;NY,Herkimer,43.6575,-75.0044,z9;NY,Herkimer,43.6575,-75.0044,z9;NY,Herkimer,43.6575,-75.0044,z9
 Theo|AL,Perry,32.7224,-87.1889,0;MS,Alcorn,34.9309,-88.6976,0
 Theodore|AL,Mobile,30.5477,-88.1753,12;MD,Cecil,39.6387,-76.0099,0;MI,Dickinson,46.0013,-87.8368,0;TN,Lewis,35.5551,-87.5403,0;TX,Grayson,33.7146,-96.9044,0
 Theodore Heights|GA,Thomas,30.8257,-83.9868,0
@@ -450,7 +450,7 @@ Third Haven Heights|MD,Talbot,38.7768,-76.0852,0
 Third Hidalgo Colonia|TX,San Patricio,27.9734,-97.4064,0
 Third Lake|IL,Lake,42.3739,-88.0109,10
 Third Rancho Chico Addition Colonia|TX,San Patricio,28.0253,-97.4964,0
-Third Ward|NC,Mecklenburg,35.2313,-80.8517,0
+Third Ward|NC,Mecklenburg,35.2313,-80.8517,0;NY,Monroe,43.1505,-77.6153,z9;NY,Monroe,43.1505,-77.6153,z9;NY,Monroe,43.1505,-77.6153,z9
 Thirteen Forks|GA,Elbert,34.2132,-82.9290,0
 Thirteen Points Landing|LA,Union,32.9565,-92.0857,0
 Thirteenth Avenue|UT,Salt Lake,40.7838,-111.8680,0
@@ -636,7 +636,7 @@ Thorsborg|MN,Grant,45.9778,-95.9039,x
 Thorsby|AL,Chilton,32.9157,-86.7158,11
 Thorup Estates|UT,Salt Lake,40.7047,-111.9733,0
 Thoten|IA,Winneshiek,43.3097,-91.6399,0
-Thousand Island Park|NY,Jefferson,44.2870,-76.0277,8
+Thousand Island Park|NY,Jefferson,44.2870,-76.0277,8;NY,Jefferson,44.2891,-76.0251,z9;NY,Jefferson,44.2891,-76.0251,z9;NY,Jefferson,44.2891,-76.0251,z9
 Thousand Oaks|CA,Alameda,37.8955,-122.2794,0;CA,Ventura,34.1706,-118.8375,17;FL,Hillsborough,28.0785,-82.3302,0;MO,Crawford,37.9898,-91.4627,0
 Thousand Oaks Executive Estates|FL,Hillsborough,28.0067,-82.2649,0
 Thousand Palms|CA,Riverside,33.8200,-116.3903,14
@@ -675,7 +675,7 @@ Three Locks|OH,Ross,39.2531,-82.9091,0
 Three Lynx|OR,Clackamas,45.1262,-122.0715,0
 Three Meadows|NC,Guilford,36.1324,-79.8270,0
 Three Mile|NC,Avery,35.9851,-81.9784,0;WV,Kanawha,38.4304,-81.4296,0
-Three Mile Bay|NY,Jefferson,44.0814,-76.1983,8
+Three Mile Bay|NY,Jefferson,44.0814,-76.1983,8;NY,Jefferson,44.0823,-76.1977,z9;NY,Jefferson,44.0823,-76.1977,z9;NY,Jefferson,44.0823,-76.1977,z9
 Three Mountains|TN,Carter,36.2473,-82.2637,0
 Three Notch|AL,Bullock,32.1063,-85.5791,0
 Three Oaks|FL,Lee,26.4701,-81.7940,10;GA,Bibb,32.7057,-83.6869,0;MI,Berrien,41.7987,-86.6106,10;OH,Lawrence,38.5045,-82.6416,0;TN,Lawrence,35.3656,-87.2722,0;TN,Lincoln,35.0368,-86.5411,0;TX,Wilson,28.9766,-98.1672,0;VA,Goochland,37.7310,-77.8344,0
@@ -755,3 +755,114 @@ Thweatt|MS,Attala,33.0196,-89.6429,x
 Thyatira|GA,Jackson,34.1412,-83.5332,0;MS,Tate,34.6340,-89.7556,0;TN,Cannon,35.7459,-86.1839,x
 Thyle|CA,San Luis Obispo,35.3411,-120.6335,0
 Thynedale|VA,Mecklenburg,36.8182,-78.4775,9
+The University of Alabama|AL,Tuscaloosa,33.2119,-87.5460,y15,University of Alabama;AL,Tuscaloosa,33.2119,-87.5460,y15,University of Alabama;AL,Tuscaloosa,33.2119,-87.5460,y15,University of Alabama;AL,Tuscaloosa,33.2119,-87.5460,y15,University of Alabama
+the Hill|AL,Mobile,30.6948,-88.1382,y8,Spring Hill College;AL,Mobile,30.6948,-88.1382,y8,Spring Hill College;AL,Mobile,30.6948,-88.1382,y8,Spring Hill College;AL,Mobile,30.6948,-88.1382,y8,Spring Hill College
+The Academy|AL,Baldwin,30.6393,-87.9116,y8,United States Sports University;AL,Baldwin,30.6393,-87.9116,y8,United States Sports University;AL,Baldwin,30.6393,-87.9116,y8,United States Sports University;AL,Baldwin,30.6393,-87.9116,y8,United States Sports University
+The University of Arizona|AZ,Pima,32.2327,-110.9508,y15,University of Arizona;AZ,Pima,32.2327,-110.9508,y15,University of Arizona;AZ,Pima,32.2327,-110.9508,y15,University of Arizona;AZ,Pima,32.2327,-110.9508,y15,University of Arizona
+The Univ. of AZ|AZ,Pima,32.2327,-110.9508,y15,University of Arizona;AZ,Pima,32.2327,-110.9508,y15,University of Arizona;AZ,Pima,32.2327,-110.9508,y15,University of Arizona;AZ,Pima,32.2327,-110.9508,y15,University of Arizona
+The School of Architecture|AZ,Maricopa,33.5243,-111.9168,y8,School of Architecture;AZ,Maricopa,33.5243,-111.9168,y8,School of Architecture;AZ,Maricopa,33.5243,-111.9168,y8,School of Architecture;AZ,Maricopa,33.5243,-111.9168,y8,School of Architecture
+The Dominican School|CA,Alameda,37.8811,-122.2646,y8,Dominican School of Philosophy & Theology;CA,Alameda,37.8811,-122.2646,y8,Dominican School of Philosophy & Theology;CA,Alameda,37.8811,-122.2646,y8,Dominican School of Philosophy & Theology;CA,Alameda,37.8811,-122.2646,y8,Dominican School of Philosophy & Theology
+The Master's University and Seminary|CA,Los Angeles,34.3818,-118.5182,y11,Master's University and Seminary;CA,Los Angeles,34.3818,-118.5182,y11,Master's University and Seminary;CA,Los Angeles,34.3818,-118.5182,y11,Master's University and Seminary;CA,Los Angeles,34.3818,-118.5182,y11,Master's University and Seminary
+Thomas Aquinas College|CA,Ventura,34.4290,-119.0871,y8;CA,Ventura,34.4290,-119.0871,y8;CA,Ventura,34.4290,-119.0871,y8;CA,Ventura,34.4290,-119.0871,y8
+The Colleges of Law at Ventura|CA,Ventura,34.2575,-119.2330,y8,Colleges of Law at Ventura;CA,Ventura,34.2575,-119.2330,y8,Colleges of Law at Ventura;CA,Ventura,34.2575,-119.2330,y8,Colleges of Law at Ventura;CA,Ventura,34.2575,-119.2330,y8,Colleges of Law at Ventura
+The Wright Institute|CA,Alameda,37.8682,-122.2532,y8,Wright Institute;CA,Alameda,37.8682,-122.2532,y8,Wright Institute;CA,Alameda,37.8682,-122.2532,y8,Wright Institute;CA,Alameda,37.8682,-122.2532,y8,Wright Institute
+Thomas Jefferson School of Law|CA,San Diego,32.7176,-117.1579,y8;CA,San Diego,32.7176,-117.1579,y8;CA,San Diego,32.7176,-117.1579,y8;CA,San Diego,32.7176,-117.1579,y8
+The Catholic University of America|DC,District of Columbia,38.9337,-76.9979,y13,Catholic University of America;DC,District of Columbia,38.9337,-76.9979,y13,Catholic University of America;DC,District of Columbia,38.9337,-76.9979,y13,Catholic University of America;DC,District of Columbia,38.9337,-76.9979,y13,Catholic University of America
+The College of the Florida Keys|FL,Monroe,24.5827,-81.7445,y11,College of the Florida Keys;FL,Monroe,24.5827,-81.7445,y11,College of the Florida Keys;FL,Monroe,24.5827,-81.7445,y11,College of the Florida Keys;FL,Monroe,24.5827,-81.7445,y11,College of the Florida Keys
+The Florida State University|FL,Leon,30.4431,-84.2951,y15,Florida State University;FL,Leon,30.4431,-84.2951,y15,Florida State University;FL,Leon,30.4431,-84.2951,y15,Florida State University;FL,Leon,30.4431,-84.2951,y15,Florida State University
+The University of Tampa|FL,Hillsborough,27.9485,-82.4648,y14,University of Tampa;FL,Hillsborough,27.9485,-82.4648,y14,University of Tampa;FL,Hillsborough,27.9485,-82.4648,y14,University of Tampa;FL,Hillsborough,27.9485,-82.4648,y14,University of Tampa
+Thomas University|GA,Thomas,30.8156,-83.9636,y11;GA,Thomas,30.8156,-83.9636,y11;GA,Thomas,30.8156,-83.9636,y11;GA,Thomas,30.8156,-83.9636,y11
+The College of Idaho|ID,Canyon,43.6523,-116.6780,y11,College of Idaho;ID,Canyon,43.6523,-116.6780,y11,College of Idaho;ID,Canyon,43.6523,-116.6780,y11,College of Idaho;ID,Canyon,43.6523,-116.6780,y11,College of Idaho
+The Chicago School at Chicago|IL,Cook,41.8883,-87.6338,y11,Chicago School at Chicago;IL,Cook,41.8883,-87.6338,y11,Chicago School at Chicago;IL,Cook,41.8883,-87.6338,y11,Chicago School at Chicago;IL,Cook,41.8883,-87.6338,y11,Chicago School at Chicago
+The Chicago School of Professional Psychology at Chicago|IL,Cook,41.8883,-87.6338,y11,Chicago School at Chicago;IL,Cook,41.8883,-87.6338,y11,Chicago School at Chicago;IL,Cook,41.8883,-87.6338,y11,Chicago School at Chicago;IL,Cook,41.8883,-87.6338,y11,Chicago School at Chicago
+Thornton Community College|IL,Cook,41.6064,-87.6191,y11,South Suburban College;IL,Cook,41.6064,-87.6191,y11,South Suburban College;IL,Cook,41.6064,-87.6191,y11,South Suburban College;IL,Cook,41.6064,-87.6191,y11,South Suburban College
+The Southern Baptist Theological Seminary|KY,Jefferson,38.2482,-85.6876,y11,Southern Baptist Theological Seminary;KY,Jefferson,38.2482,-85.6876,y11,Southern Baptist Theological Seminary;KY,Jefferson,38.2482,-85.6876,y11,Southern Baptist Theological Seminary;KY,Jefferson,38.2482,-85.6876,y11,Southern Baptist Theological Seminary
+Thomas More University|KY,Kenton,39.0230,-84.5689,y11;KY,Kenton,39.0230,-84.5689,y11;KY,Kenton,39.0230,-84.5689,y11;KY,Kenton,39.0230,-84.5689,y11
+Thomas More|KY,Kenton,39.0230,-84.5689,y11,Thomas More University;KY,Kenton,39.0230,-84.5689,y11,Thomas More University;KY,Kenton,39.0230,-84.5689,y11,Thomas More University;KY,Kenton,39.0230,-84.5689,y11,Thomas More University
+The Landing School|ME,York,43.3805,-70.5036,y8,Landing School;ME,York,43.3805,-70.5036,y8,Landing School;ME,York,43.3805,-70.5036,y8,Landing School;ME,York,43.3805,-70.5036,y8,Landing School
+The Landing School of Boatbuilding & Design|ME,York,43.3805,-70.5036,y8,Landing School;ME,York,43.3805,-70.5036,y8,Landing School;ME,York,43.3805,-70.5036,y8,Landing School;ME,York,43.3805,-70.5036,y8,Landing School
+Thomas College|ME,Kennebec,44.5249,-69.6647,y11;ME,Kennebec,44.5249,-69.6647,y11;ME,Kennebec,44.5249,-69.6647,y11;ME,Kennebec,44.5249,-69.6647,y11
+The Mount|MD,Frederick,39.6817,-77.3519,y11,Mount St. Mary's University;MA,Worcester,42.5931,-71.9841,y11,Mount Wachusett Community College;NY,Orange,41.5139,-74.0127,y11,Mount Saint Mary College;OH,Hamilton,39.0959,-84.6395,y11,Mount St. Joseph University;MD,Frederick,39.6817,-77.3519,y11,Mount St. Mary's University;MA,Worcester,42.5931,-71.9841,y11,Mount Wachusett Community College;NY,Orange,41.5139,-74.0127,y11,Mount Saint Mary College;OH,Hamilton,39.0959,-84.6395,y11,Mount St. Joseph University;MD,Frederick,39.6817,-77.3519,y11,Mount St. Mary's University;MA,Worcester,42.5931,-71.9841,y11,Mount Wachusett Community College;NY,Orange,41.5139,-74.0127,y11,Mount Saint Mary College;OH,Hamilton,39.0959,-84.6395,y11,Mount St. Joseph University;MD,Frederick,39.6817,-77.3519,y11,Mount St. Mary's University;MA,Worcester,42.5931,-71.9841,y11,Mount Wachusett Community College;NY,Orange,41.5139,-74.0127,y11,Mount Saint Mary College;OH,Hamilton,39.0959,-84.6395,y11,Mount St. Joseph University
+The New England Conservatory of Music|MA,Suffolk,42.3409,-71.0863,y8,New England Conservatory of Music;MA,Suffolk,42.3409,-71.0863,y8,New England Conservatory of Music;MA,Suffolk,42.3409,-71.0863,y8,New England Conservatory of Music;MA,Suffolk,42.3409,-71.0863,y8,New England Conservatory of Music
+The University of Olivet|MI,Eaton,42.4429,-84.9239,y8,University of Olivet;MI,Eaton,42.4429,-84.9239,y8,University of Olivet;MI,Eaton,42.4429,-84.9239,y8,University of Olivet;MI,Eaton,42.4429,-84.9239,y8,University of Olivet
+Thomas M Cooley Law School|MI,Ingham,42.7310,-84.5544,y8;MI,Ingham,42.7310,-84.5544,y8;MI,Ingham,42.7310,-84.5544,y8;MI,Ingham,42.7310,-84.5544,y8
+The College of Saint Scholastica|MN,St. Louis,46.8161,-92.1061,y11,College of Saint Scholastica;MN,St. Louis,46.8161,-92.1061,y11,College of Saint Scholastica;MN,St. Louis,46.8161,-92.1061,y11,College of Saint Scholastica;MN,St. Louis,46.8161,-92.1061,y11,College of Saint Scholastica
+The David Ranken|MO,St. Louis (city),38.6533,-90.2485,y11,Ranken Technical College;MO,St. Louis (city),38.6533,-90.2485,y11,Ranken Technical College;MO,St. Louis (city),38.6533,-90.2485,y11,Ranken Technical College;MO,St. Louis (city),38.6533,-90.2485,y11,Ranken Technical College
+Three Rivers College|MO,Butler,36.7766,-90.4298,y11;MO,Butler,36.7766,-90.4298,y11;MO,Butler,36.7766,-90.4298,y11;MO,Butler,36.7766,-90.4298,y11
+The University of Montana|MT,Missoula,46.8593,-113.9829,y14,University of Montana;MT,Missoula,46.8593,-113.9829,y14,University of Montana;MT,Missoula,46.8593,-113.9829,y14,University of Montana;MT,Missoula,46.8593,-113.9829,y14,University of Montana
+The University of Montana-Western|MT,Beaverhead,45.2083,-112.6393,y11,University of Montana at Western;MT,Beaverhead,45.2083,-112.6393,y11,University of Montana at Western;MT,Beaverhead,45.2083,-112.6393,y11,University of Montana at Western;MT,Beaverhead,45.2083,-112.6393,y11,University of Montana at Western
+Thomas More College of Liberal Arts|NH,Hillsborough,42.8068,-71.4844,y8;NH,Hillsborough,42.8068,-71.4844,y8;NH,Hillsborough,42.8068,-71.4844,y8;NH,Hillsborough,42.8068,-71.4844,y8
+The State University of New Jersey|NJ,Camden,39.9481,-75.1222,y13,Rutgers University-Camden;NJ,Middlesex,40.4988,-74.4463,y15,Rutgers University-New Brunswick;NJ,Essex,40.7391,-74.1758,y14,Rutgers University-Newark;NJ,Camden,39.9481,-75.1222,y13,Rutgers University-Camden;NJ,Middlesex,40.4988,-74.4463,y15,Rutgers University-New Brunswick;NJ,Essex,40.7391,-74.1758,y14,Rutgers University-Newark;NJ,Camden,39.9481,-75.1222,y13,Rutgers University-Camden;NJ,Middlesex,40.4988,-74.4463,y15,Rutgers University-New Brunswick;NJ,Essex,40.7391,-74.1758,y14,Rutgers University-Newark;NJ,Camden,39.9481,-75.1222,y13,Rutgers University-Camden;NJ,Middlesex,40.4988,-74.4463,y15,Rutgers University-New Brunswick;NJ,Essex,40.7391,-74.1758,y14,Rutgers University-Newark
+The State University|NJ,Camden,39.9481,-75.1222,y13,Rutgers University-Camden;NJ,Middlesex,40.4988,-74.4463,y15,Rutgers University-New Brunswick;NJ,Essex,40.7391,-74.1758,y14,Rutgers University-Newark;NJ,Camden,39.9481,-75.1222,y13,Rutgers University-Camden;NJ,Middlesex,40.4988,-74.4463,y15,Rutgers University-New Brunswick;NJ,Essex,40.7391,-74.1758,y14,Rutgers University-Newark;NJ,Camden,39.9481,-75.1222,y13,Rutgers University-Camden;NJ,Middlesex,40.4988,-74.4463,y15,Rutgers University-New Brunswick;NJ,Essex,40.7391,-74.1758,y14,Rutgers University-Newark;NJ,Camden,39.9481,-75.1222,y13,Rutgers University-Camden;NJ,Middlesex,40.4988,-74.4463,y15,Rutgers University-New Brunswick;NJ,Essex,40.7391,-74.1758,y14,Rutgers University-Newark
+Thomas Edison State University|NJ,Mercer,40.2205,-74.7686,y13;NJ,Mercer,40.2205,-74.7686,y13;NJ,Mercer,40.2205,-74.7686,y13;NJ,Mercer,40.2205,-74.7686,y13
+The Cooper Union for the Advancement of Science and Art|NY,New York,40.7281,-73.9916,y8,Cooper Union for the Advancement of Science and Art;NY,New York,40.7281,-73.9916,y8,Cooper Union for the Advancement of Science and Art;NY,New York,40.7281,-73.9916,y8,Cooper Union for the Advancement of Science and Art;NY,New York,40.7281,-73.9916,y8,Cooper Union for the Advancement of Science and Art
+The Cooper Union|NY,New York,40.7281,-73.9916,y8,Cooper Union for the Advancement of Science and Art;NY,New York,40.7281,-73.9916,y8,Cooper Union for the Advancement of Science and Art;NY,New York,40.7281,-73.9916,y8,Cooper Union for the Advancement of Science and Art;NY,New York,40.7281,-73.9916,y8,Cooper Union for the Advancement of Science and Art
+The Culinary Institute of America|NY,Dutchess,41.7458,-73.9332,y11,Culinary Institute of America;NY,Dutchess,41.7458,-73.9332,y11,Culinary Institute of America;NY,Dutchess,41.7458,-73.9332,y11,Culinary Institute of America;NY,Dutchess,41.7458,-73.9332,y11,Culinary Institute of America
+The Culinary Institute of America at Greystone|NY,Dutchess,41.7458,-73.9332,y11,Culinary Institute of America;NY,Dutchess,41.7458,-73.9332,y11,Culinary Institute of America;NY,Dutchess,41.7458,-73.9332,y11,Culinary Institute of America;NY,Dutchess,41.7458,-73.9332,y11,Culinary Institute of America
+The Culinary Institute of America at San Antonio|NY,Dutchess,41.7458,-73.9332,y11,Culinary Institute of America;NY,Dutchess,41.7458,-73.9332,y11,Culinary Institute of America;NY,Dutchess,41.7458,-73.9332,y11,Culinary Institute of America;NY,Dutchess,41.7458,-73.9332,y11,Culinary Institute of America
+The Graduate Center|NY,New York,40.7486,-73.9838,y13,CUNY Graduate School and University Center;NY,New York,40.7486,-73.9838,y13,CUNY Graduate School and University Center;NY,New York,40.7486,-73.9838,y13,CUNY Graduate School and University Center;NY,New York,40.7486,-73.9838,y13,CUNY Graduate School and University Center
+The Graduate Center of the City University of New York|NY,New York,40.7486,-73.9838,y13,CUNY Graduate School and University Center;NY,New York,40.7486,-73.9838,y13,CUNY Graduate School and University Center;NY,New York,40.7486,-73.9838,y13,CUNY Graduate School and University Center;NY,New York,40.7486,-73.9838,y13,CUNY Graduate School and University Center
+The Juilliard School|NY,New York,40.7737,-73.9829,y11,Juilliard School;NY,New York,40.7737,-73.9829,y11,Juilliard School;NY,New York,40.7737,-73.9829,y11,Juilliard School;NY,New York,40.7737,-73.9829,y11,Juilliard School
+The New School|NY,New York,40.7355,-73.9971,y13,New School;NY,New York,40.7355,-73.9971,y13,New School;NY,New York,40.7355,-73.9971,y13,New School;NY,New York,40.7355,-73.9971,y13,New School
+The New School for Drama|NY,New York,40.7355,-73.9971,y13,New School;NY,New York,40.7355,-73.9971,y13,New School;NY,New York,40.7355,-73.9971,y13,New School;NY,New York,40.7355,-73.9971,y13,New School
+The New School for Jazz and Contemporary Music|NY,New York,40.7355,-73.9971,y13,New School;NY,New York,40.7355,-73.9971,y13,New School;NY,New York,40.7355,-73.9971,y13,New School;NY,New York,40.7355,-73.9971,y13,New School
+The New School for Public Engagement|NY,New York,40.7355,-73.9971,y13,New School;NY,New York,40.7355,-73.9971,y13,New School;NY,New York,40.7355,-73.9971,y13,New School;NY,New York,40.7355,-73.9971,y13,New School
+The Rockefeller University|NY,New York,40.7625,-73.9552,y8,Rockefeller University;NY,New York,40.7625,-73.9552,y8,Rockefeller University;NY,New York,40.7625,-73.9552,y8,Rockefeller University;NY,New York,40.7625,-73.9552,y8,Rockefeller University
+The College of Saint Rose|NY,Albany,42.6643,-73.7867,y11,College of Saint Rose;NY,Albany,42.6643,-73.7867,y11,College of Saint Rose;NY,Albany,42.6643,-73.7867,y11,College of Saint Rose;NY,Albany,42.6643,-73.7867,y11,College of Saint Rose
+The Christ College of Nursing and Health Sciences|OH,Hamilton,39.1218,-84.5096,y8,Christ College of Nursing and Health Sciences;OH,Hamilton,39.1218,-84.5096,y8,Christ College of Nursing and Health Sciences;OH,Hamilton,39.1218,-84.5096,y8,Christ College of Nursing and Health Sciences;OH,Hamilton,39.1218,-84.5096,y8,Christ College of Nursing and Health Sciences
+The University of Findlay|OH,Hancock,41.0533,-83.6523,y13,University of Findlay;OH,Hancock,41.0533,-83.6523,y13,University of Findlay;OH,Hancock,41.0533,-83.6523,y13,University of Findlay;OH,Hancock,41.0533,-83.6523,y13,University of Findlay
+The 'Berg|OH,Seneca,41.1148,-83.1684,y11,Heidelberg University;OH,Seneca,41.1148,-83.1684,y11,Heidelberg University;OH,Seneca,41.1148,-83.1684,y11,Heidelberg University;OH,Seneca,41.1148,-83.1684,y11,Heidelberg University
+The College of Wooster|OH,Wayne,40.8105,-81.9347,y11,College of Wooster;OH,Wayne,40.8105,-81.9347,y11,College of Wooster;OH,Wayne,40.8105,-81.9347,y11,College of Wooster;OH,Wayne,40.8105,-81.9347,y11,College of Wooster
+Thaddeus Stevens College of Technology|PA,Lancaster,40.0380,-76.2887,y11;PA,Lancaster,40.0380,-76.2887,y11;PA,Lancaster,40.0380,-76.2887,y11;PA,Lancaster,40.0380,-76.2887,y11
+Theological Seminary of the Reformed Episcopal Church|PA,Montgomery,40.1021,-75.1824,y8;PA,Montgomery,40.1021,-75.1824,y8;PA,Montgomery,40.1021,-75.1824,y8;PA,Montgomery,40.1021,-75.1824,y8
+Thiel College|PA,Mercer,41.4135,-80.3844,y8;PA,Mercer,41.4135,-80.3844,y8;PA,Mercer,41.4135,-80.3844,y8;PA,Mercer,41.4135,-80.3844,y8
+Thomas Jefferson University|PA,Philadelphia,39.9483,-75.1583,y13;PA,Philadelphia,39.9483,-75.1583,y13;PA,Philadelphia,39.9483,-75.1583,y13;PA,Philadelphia,39.9483,-75.1583,y13
+The University of Tennessee Southern|TN,Giles,35.2010,-87.0357,y11,University of Tennessee Southern;TN,Giles,35.2010,-87.0357,y11,University of Tennessee Southern;TN,Giles,35.2010,-87.0357,y11,University of Tennessee Southern;TN,Giles,35.2010,-87.0357,y11,University of Tennessee Southern
+The University of the South|TN,Franklin,35.2047,-85.9202,y11,University of the South;TN,Franklin,35.2047,-85.9202,y11,University of the South;TN,Franklin,35.2047,-85.9202,y11,University of the South;TN,Franklin,35.2047,-85.9202,y11,University of the South
+The University of Tennessee-Chattanooga|TN,Hamilton,35.0475,-85.3002,y14,University of Tennessee at Chattanooga;TN,Hamilton,35.0475,-85.3002,y14,University of Tennessee at Chattanooga;TN,Hamilton,35.0475,-85.3002,y14,University of Tennessee at Chattanooga;TN,Hamilton,35.0475,-85.3002,y14,University of Tennessee at Chattanooga
+The University of Tennessee-Knoxville|TN,Knox,35.9521,-83.9259,y15,University of Tennessee at Knoxville;TN,Knox,35.9521,-83.9259,y15,University of Tennessee at Knoxville;TN,Knox,35.9521,-83.9259,y15,University of Tennessee at Knoxville;TN,Knox,35.9521,-83.9259,y15,University of Tennessee at Knoxville
+The University of Tennessee-Martin|TN,Weakley,36.3403,-88.8642,y13,University of Tennessee at Martin;TN,Weakley,36.3403,-88.8642,y13,University of Tennessee at Martin;TN,Weakley,36.3403,-88.8642,y13,University of Tennessee at Martin;TN,Weakley,36.3403,-88.8642,y13,University of Tennessee at Martin
+The Bulldogs|TX,Wood,32.5879,-95.1815,y8,Jarvis Christian University;TX,Wood,32.5879,-95.1815,y8,Jarvis Christian University;TX,Wood,32.5879,-95.1815,y8,Jarvis Christian University;TX,Wood,32.5879,-95.1815,y8,Jarvis Christian University
+The University of Texas Rio Grande Valley|TX,Hidalgo,26.3068,-98.1736,y15,University of Texas Rio Grande Valley;TX,Hidalgo,26.3068,-98.1736,y15,University of Texas Rio Grande Valley;TX,Hidalgo,26.3068,-98.1736,y15,University of Texas Rio Grande Valley;TX,Hidalgo,26.3068,-98.1736,y15,University of Texas Rio Grande Valley
+The University of Texas Health Science Center at San Antonio|TX,Bexar,29.5081,-98.5757,y11,University of Texas Health Science Center at San Antonio;TX,Bexar,29.5081,-98.5757,y11,University of Texas Health Science Center at San Antonio;TX,Bexar,29.5081,-98.5757,y11,University of Texas Health Science Center at San Antonio;TX,Bexar,29.5081,-98.5757,y11,University of Texas Health Science Center at San Antonio
+The University of Texas Medical Branch at Galveston|TX,Galveston,29.3108,-94.7760,y11,University of Texas Medical Branch at Galveston;TX,Galveston,29.3108,-94.7760,y11,University of Texas Medical Branch at Galveston;TX,Galveston,29.3108,-94.7760,y11,University of Texas Medical Branch at Galveston;TX,Galveston,29.3108,-94.7760,y11,University of Texas Medical Branch at Galveston
+The University of Texas at Arlington|TX,Tarrant,32.7297,-97.1130,y15,University of Texas at Arlington;TX,Tarrant,32.7297,-97.1130,y15,University of Texas at Arlington;TX,Tarrant,32.7297,-97.1130,y15,University of Texas at Arlington;TX,Tarrant,32.7297,-97.1130,y15,University of Texas at Arlington
+The University of Texas at Austin|TX,Travis,30.2828,-97.7383,y15,University of Texas at Austin;TX,Travis,30.2828,-97.7383,y15,University of Texas at Austin;TX,Travis,30.2828,-97.7383,y15,University of Texas at Austin;TX,Travis,30.2828,-97.7383,y15,University of Texas at Austin
+The University of Texas at Dallas|TX,Collin,32.9847,-96.7497,y15,University of Texas at Dallas;TX,Collin,32.9847,-96.7497,y15,University of Texas at Dallas;TX,Collin,32.9847,-96.7497,y15,University of Texas at Dallas;TX,Collin,32.9847,-96.7497,y15,University of Texas at Dallas
+The University of Texas at El Paso|TX,El Paso,31.7702,-106.5041,y15,University of Texas at El Paso;TX,El Paso,31.7702,-106.5041,y15,University of Texas at El Paso;TX,El Paso,31.7702,-106.5041,y15,University of Texas at El Paso;TX,El Paso,31.7702,-106.5041,y15,University of Texas at El Paso
+The University of Texas at Tyler|TX,Smith,32.3158,-95.2543,y14,University of Texas at Tyler;TX,Smith,32.3158,-95.2543,y14,University of Texas at Tyler;TX,Smith,32.3158,-95.2543,y14,University of Texas at Tyler;TX,Smith,32.3158,-95.2543,y14,University of Texas at Tyler
+The University of Texas Permian Basin|TX,Ector,31.8895,-102.3296,y13,University of Texas Permian Basin;TX,Ector,31.8895,-102.3296,y13,University of Texas Permian Basin;TX,Ector,31.8895,-102.3296,y13,University of Texas Permian Basin;TX,Ector,31.8895,-102.3296,y13,University of Texas Permian Basin
+The University of Texas at San Antonio|TX,Bexar,29.5837,-98.6207,y15,University of Texas at San Antonio;TX,Bexar,29.5837,-98.6207,y15,University of Texas at San Antonio;TX,Bexar,29.5837,-98.6207,y15,University of Texas at San Antonio;TX,Bexar,29.5837,-98.6207,y15,University of Texas at San Antonio
+The University of Texas Health Science Center at Houston|TX,Harris,29.7029,-95.4032,y11,University of Texas Health Science Center at Houston;TX,Harris,29.7029,-95.4032,y11,University of Texas Health Science Center at Houston;TX,Harris,29.7029,-95.4032,y11,University of Texas Health Science Center at Houston;TX,Harris,29.7029,-95.4032,y11,University of Texas Health Science Center at Houston
+The U|UT,Salt Lake,40.7625,-111.8460,y15,University of Utah;UT,Salt Lake,40.7625,-111.8460,y15,University of Utah;UT,Salt Lake,40.7625,-111.8460,y15,University of Utah;UT,Salt Lake,40.7625,-111.8460,y15,University of Utah
+Thomas Nelson Community College|VA,Hampton (city),37.0638,-76.4200,y13,Virginia Peninsula Community College;VA,Hampton (city),37.0638,-76.4200,y13,Virginia Peninsula Community College;VA,Hampton (city),37.0638,-76.4200,y13,Virginia Peninsula Community College;VA,Hampton (city),37.0638,-76.4200,y13,Virginia Peninsula Community College
+The Evergreen State College|WA,Thurston,47.0738,-122.9775,y11,Evergreen State College;WA,Thurston,47.0738,-122.9775,y11,Evergreen State College;WA,Thurston,47.0738,-122.9775,y11,Evergreen State College;WA,Thurston,47.0738,-122.9775,y11,Evergreen State College
+The Erikson Institute|IL,Cook,41.8907,-87.6322,y8,Erikson Institute;IL,Cook,41.8907,-87.6322,y8,Erikson Institute;IL,Cook,41.8907,-87.6322,y8,Erikson Institute;IL,Cook,41.8907,-87.6322,y8,Erikson Institute
+The University of Texas MD Anderson Cancer Center|TX,Harris,29.7070,-95.3968,y8,University of Texas MD Anderson Cancer Center;TX,Harris,29.7070,-95.3968,y8,University of Texas MD Anderson Cancer Center;TX,Harris,29.7070,-95.3968,y8,University of Texas MD Anderson Cancer Center;TX,Harris,29.7070,-95.3968,y8,University of Texas MD Anderson Cancer Center
+The Chicago School-College of Nursing|TX,Collin,32.9798,-96.7572,y8,Chicago School-College of Nursing;TX,Collin,32.9798,-96.7572,y8,Chicago School-College of Nursing;TX,Collin,32.9798,-96.7572,y8,Chicago School-College of Nursing;TX,Collin,32.9798,-96.7572,y8,Chicago School-College of Nursing
+The King's University|TX,Tarrant,32.9397,-97.1215,y8,King's University;TX,Tarrant,32.9397,-97.1215,y8,King's University;TX,Tarrant,32.9397,-97.1215,y8,King's University;TX,Tarrant,32.9397,-97.1215,y8,King's University
+The Seattle School of Theology & Psychology|WA,King,47.6134,-122.3509,y8,Seattle School of Theology & Psychology;WA,King,47.6134,-122.3509,y8,Seattle School of Theology & Psychology;WA,King,47.6134,-122.3509,y8,Seattle School of Theology & Psychology;WA,King,47.6134,-122.3509,y8,Seattle School of Theology & Psychology
+The Seattle School|WA,King,47.6134,-122.3509,y8,Seattle School of Theology & Psychology;WA,King,47.6134,-122.3509,y8,Seattle School of Theology & Psychology;WA,King,47.6134,-122.3509,y8,Seattle School of Theology & Psychology;WA,King,47.6134,-122.3509,y8,Seattle School of Theology & Psychology
+The Chicago School at Anaheim|CA,Orange,33.8046,-117.8823,y8,Chicago School at Anaheim;CA,Orange,33.8046,-117.8823,y8,Chicago School at Anaheim;CA,Orange,33.8046,-117.8823,y8,Chicago School at Anaheim;CA,Orange,33.8046,-117.8823,y8,Chicago School at Anaheim
+The Chicago School of Professional Psychology at Anaheim|CA,Orange,33.8046,-117.8823,y8,Chicago School at Anaheim;CA,Orange,33.8046,-117.8823,y8,Chicago School at Anaheim;CA,Orange,33.8046,-117.8823,y8,Chicago School at Anaheim;CA,Orange,33.8046,-117.8823,y8,Chicago School at Anaheim
+The Chicago School at Los Angeles|CA,Los Angeles,34.0495,-118.2570,y11,Chicago School at Los Angeles;CA,Los Angeles,34.0495,-118.2570,y11,Chicago School at Los Angeles;CA,Los Angeles,34.0495,-118.2570,y11,Chicago School at Los Angeles;CA,Los Angeles,34.0495,-118.2570,y11,Chicago School at Los Angeles
+The Chicago School of Professional Psychology at Los Angeles|CA,Los Angeles,34.0495,-118.2570,y11,Chicago School at Los Angeles;CA,Los Angeles,34.0495,-118.2570,y11,Chicago School at Los Angeles;CA,Los Angeles,34.0495,-118.2570,y11,Chicago School at Los Angeles;CA,Los Angeles,34.0495,-118.2570,y11,Chicago School at Los Angeles
+The Chicago School at Washington DC|DC,District of Columbia,38.9016,-77.0331,y8,Chicago School at Washington DC;DC,District of Columbia,38.9016,-77.0331,y8,Chicago School at Washington DC;DC,District of Columbia,38.9016,-77.0331,y8,Chicago School at Washington DC;DC,District of Columbia,38.9016,-77.0331,y8,Chicago School at Washington DC
+The Colleges of Law at Santa Barbara|CA,Santa Barbara,34.4245,-119.7052,y8,Colleges of Law at Santa Barbara;CA,Santa Barbara,34.4245,-119.7052,y8,Colleges of Law at Santa Barbara;CA,Santa Barbara,34.4245,-119.7052,y8,Colleges of Law at Santa Barbara;CA,Santa Barbara,34.4245,-119.7052,y8,Colleges of Law at Santa Barbara
+The University of America|CA,Riverside,33.5193,-117.1679,y8,University of America;CA,Riverside,33.5193,-117.1679,y8,University of America;CA,Riverside,33.5193,-117.1679,y8,University of America;CA,Riverside,33.5193,-117.1679,y8,University of America
+THE AMERICAS` COLLEGE|CA,Riverside,33.5193,-117.1679,y8,University of America;CA,Riverside,33.5193,-117.1679,y8,University of America;CA,Riverside,33.5193,-117.1679,y8,University of America;CA,Riverside,33.5193,-117.1679,y8,University of America
+The University of Tennessee Health Science Center|TN,Shelby,35.1388,-90.0332,y11,University of Tennessee Health Science Center;TN,Shelby,35.1388,-90.0332,y11,University of Tennessee Health Science Center;TN,Shelby,35.1388,-90.0332,y11,University of Tennessee Health Science Center;TN,Shelby,35.1388,-90.0332,y11,University of Tennessee Health Science Center
+The Chicago School at Xavier University of Louisiana|LA,Orleans,29.9642,-90.1073,y8,Chicago School at Xavier University of Louisiana;LA,Orleans,29.9642,-90.1073,y8,Chicago School at Xavier University of Louisiana;LA,Orleans,29.9642,-90.1073,y8,Chicago School at Xavier University of Louisiana;LA,Orleans,29.9642,-90.1073,y8,Chicago School at Xavier University of Louisiana
+Thomas Technical Institute|GA,Thomas,30.8638,-83.9514,y13,Southern Regional Technical College;GA,Thomas,30.8638,-83.9514,y13,Southern Regional Technical College;GA,Thomas,30.8638,-83.9514,y13,Southern Regional Technical College;GA,Thomas,30.8638,-83.9514,y13,Southern Regional Technical College
+The Chicago School at San Diego|CA,San Diego,32.7186,-117.1671,y8,Chicago School at San Diego;CA,San Diego,32.7186,-117.1671,y8,Chicago School at San Diego;CA,San Diego,32.7186,-117.1671,y8,Chicago School at San Diego;CA,San Diego,32.7186,-117.1671,y8,Chicago School at San Diego
+The Chicago School of Professional Psychology at San Diego|CA,San Diego,32.7186,-117.1671,y8,Chicago School at San Diego;CA,San Diego,32.7186,-117.1671,y8,Chicago School at San Diego;CA,San Diego,32.7186,-117.1671,y8,Chicago School at San Diego;CA,San Diego,32.7186,-117.1671,y8,Chicago School at San Diego
+The Chicago School at Dallas|TX,Denton,33.0216,-96.8327,y8,Chicago School at Dallas;TX,Denton,33.0216,-96.8327,y8,Chicago School at Dallas;TX,Denton,33.0216,-96.8327,y8,Chicago School at Dallas;TX,Denton,33.0216,-96.8327,y8,Chicago School at Dallas
+The Southwestern Baptist Theological Seminary|TX,Tarrant,32.6817,-97.3482,y11,Southwestern Baptist Theological Seminary;TX,Tarrant,32.6817,-97.3482,y11,Southwestern Baptist Theological Seminary;TX,Tarrant,32.6817,-97.3482,y11,Southwestern Baptist Theological Seminary;TX,Tarrant,32.6817,-97.3482,y11,Southwestern Baptist Theological Seminary
+Thomasville Downtown|NC,Davidson,35.8840,-80.0819,z9;NC,Davidson,35.8840,-80.0819,z9;NC,Davidson,35.8840,-80.0819,z9;NC,Davidson,35.8840,-80.0819,z9
+Thomas F. Lloyd|NC,Orange,35.9081,-79.0716,z9;NC,Orange,35.9081,-79.0716,z9;NC,Orange,35.9081,-79.0716,z9;NC,Orange,35.9081,-79.0716,z9
+Thacher School|CA,Ventura,34.4653,-119.1786,z9;CA,Ventura,34.4653,-119.1786,z9;CA,Ventura,34.4653,-119.1786,z9
+The Last Resort|CA,Marin,38.0167,-122.7030,z9;CA,Marin,38.0167,-122.7030,z9;CA,Marin,38.0167,-122.7030,z9
+The Bowery|NY,New York,40.7205,-73.9938,z9;NY,New York,40.7205,-73.9938,z9;NY,New York,40.7205,-73.9938,z9
+The Village of Wellsville East|NY,Allegany,42.1250,-77.9474,z9;NY,Allegany,42.1250,-77.9474,z9;NY,Allegany,42.1250,-77.9474,z9
+Three Squares|NY,Warren,43.3098,-73.6331,z9;NY,Warren,43.3098,-73.6331,z9;NY,Warren,43.3098,-73.6331,z9
+The Meadow|VA,Caroline,37.8522,-77.4200,z9;VA,Caroline,37.8522,-77.4200,z9;VA,Caroline,37.8522,-77.4200,z9

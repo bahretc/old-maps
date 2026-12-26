@@ -93,7 +93,7 @@ Ironto|VA,Montgomery,37.2187,-80.2781,0
 Ironton|AR,Pulaski,34.6320,-92.2774,0;CO,Ouray,37.9328,-107.6803,0;IN,Martin,38.6623,-86.7753,0;LA,Plaquemines,29.6488,-89.9615,0;MI,Charlevoix,45.2561,-85.1867,9;MN,Crow Wing,46.4775,-93.9778,9;MO,Iron,37.5973,-90.6273,10;NY,St. Lawrence,44.8984,-74.6855,0;OH,Lawrence,38.5367,-82.6829,13;PA,Lehigh,40.6701,-75.5677,0;TX,Cherokee,31.9191,-95.3736,0;UT,Utah,40.1986,-111.6183,0;WI,Sauk,43.5461,-90.1412,8
 Ironton Junction|OH,Jackson,39.0965,-82.5568,0
 Irontown|WV,Taylor,39.3793,-79.9151,0
-Ironville|AL,Perry,32.8007,-87.3428,0;KY,Boyd,38.4565,-82.6924,9;NY,Essex,43.9226,-73.5357,0;OH,Lucas,41.6759,-83.4755,0;PA,Blair,40.6576,-78.2164,6;PA,Lancaster,40.0565,-76.4627,0;TN,Johnson,36.3293,-81.9721,x
+Ironville|AL,Perry,32.8007,-87.3428,0;KY,Boyd,38.4565,-82.6924,9;NY,Essex,43.9226,-73.5357,0;OH,Lucas,41.6759,-83.4755,0;PA,Blair,40.6576,-78.2164,6;PA,Lancaster,40.0565,-76.4627,0;TN,Johnson,36.3293,-81.9721,x;NY,Essex,43.9214,-73.5349,z9;NY,Essex,43.9214,-73.5349,z9;NY,Essex,43.9214,-73.5349,z9
 Ironwood|MI,Gogebic,46.4547,-90.1710,12;UT,Weber,41.1619,-111.9541,0
 Ironwood Terrace|AZ,Maricopa,33.5128,-112.2063,0
 Ironwoods|NC,Orange,35.9265,-79.0758,0
@@ -113,12 +113,12 @@ Irvine Mills|NY,Cattaraugus,42.0648,-78.6370,0
 Irvines Landing|SC,Greenwood,34.2362,-82.0104,0
 Irving|CA,Marin,38.0169,-122.7244,x;IA,Benton,41.9483,-92.2952,0;IL,Montgomery,39.2059,-89.4045,9;MI,Barry,42.6884,-85.4181,0;NY,Chautauqua,42.5676,-79.1128,0;OK,Jefferson,34.0423,-98.0531,0;OR,Lane,44.1135,-123.1651,0;PA,Schuylkill,40.5329,-76.4388,0;SC,Greenwood,34.2635,-82.2262,0;TX,Dallas,32.8140,-96.9489,18;VA,Bedford,37.3587,-79.6706,0;WI,Jackson,44.1900,-90.9013,0
 Irving College|TN,Warren,35.5840,-85.7133,0
-Irving Park|IL,Cook,41.9534,-87.7364,0;NC,Guilford,36.0954,-79.7992,0
+Irving Park|IL,Cook,41.9534,-87.7364,0;NC,Guilford,36.0954,-79.7992,0;NC,Guilford,36.0969,-79.7977,z9;NC,Guilford,36.0969,-79.7977,z9;NC,Guilford,36.0969,-79.7977,z9;NC,Guilford,36.0969,-79.7977,z9
 Irving Park Addition|UT,Salt Lake,40.7641,-111.9369,0
 Irvings|LA,Washington,30.8732,-89.8367,x
 Irvings Crest|CA,San Diego,32.9798,-116.9123,0
 Irvings Crossroads|NC,Lenoir,35.0716,-77.6408,0
-Irvington|AL,Limestone,34.6398,-86.9292,0;AL,Mobile,30.5069,-88.2339,0;IA,Kossuth,43.0075,-94.1955,9;IL,Washington,38.4392,-89.1629,9;IN,Delaware,40.1764,-85.3466,0;IN,Marion,39.7650,-86.0611,x;IN,Marion,39.7709,-86.0750,0;KY,Breckinridge,37.8803,-86.2839,10;MD,Baltimore (city),39.2829,-76.6861,0;NE,Douglas,41.3211,-96.0547,0;NJ,Essex,40.7323,-74.2349,0;NY,Westchester,41.0392,-73.8682,13;OH,Adams,38.9409,-83.5510,x;OH,Montgomery,39.8406,-84.2602,0;OR,Multnomah,45.5404,-122.6520,0;VA,Lancaster,37.6615,-76.4191,9;WI,Dunn,44.8361,-91.9546,0
+Irvington|AL,Limestone,34.6398,-86.9292,0;AL,Mobile,30.5069,-88.2339,0;IA,Kossuth,43.0075,-94.1955,9;IL,Washington,38.4392,-89.1629,9;IN,Delaware,40.1764,-85.3466,0;IN,Marion,39.7650,-86.0611,x;IN,Marion,39.7709,-86.0750,0;KY,Breckinridge,37.8803,-86.2839,10;MD,Baltimore (city),39.2829,-76.6861,0;NE,Douglas,41.3211,-96.0547,0;NJ,Essex,40.7323,-74.2349,0;NY,Westchester,41.0392,-73.8682,13;OH,Adams,38.9409,-83.5510,x;OH,Montgomery,39.8406,-84.2602,0;OR,Multnomah,45.5404,-122.6520,0;VA,Lancaster,37.6615,-76.4191,9;WI,Dunn,44.8361,-91.9546,0;NY,Westchester,41.0405,-73.8675,z9;NY,Westchester,41.0405,-73.8675,z9;NY,Westchester,41.0405,-73.8675,z9
 Irvington District|CA,Alameda,37.5227,-121.9716,0
 Irvinton Heights|FL,Hillsborough,28.0273,-82.4576,0
 Irvona|PA,Clearfield,40.7745,-78.5534,9
@@ -133,3 +133,4 @@ Irwins Park|IL,Sangamon,39.6262,-89.7262,0
 Irwinton|GA,Wilkinson,32.8113,-83.1727,9
 Irwinton Shores|TN,Roane,35.7545,-84.6624,0
 Irwinville|GA,Irwin,31.6482,-83.3827,0
+Irvine Valley College|CA,Orange,33.6754,-117.7775,y14;CA,Orange,33.6754,-117.7775,y14;CA,Orange,33.6754,-117.7775,y14;CA,Orange,33.6754,-117.7775,y14

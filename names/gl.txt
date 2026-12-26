@@ -21,7 +21,7 @@ Glade Mills|PA,Butler,40.7245,-79.9242,0
 Glade Nielsen|UT,Davis,41.1244,-112.0536,0
 Glade Park|CO,Mesa,38.9936,-108.7409,0
 Glade Road Heights|VA,Montgomery,37.2354,-80.4564,0
-Glade Spring|VA,Washington,36.7912,-81.7712,10
+Glade Spring|VA,Washington,36.7912,-81.7712,10;VA,Washington,36.7923,-81.7713,z9;VA,Washington,36.7923,-81.7713,z9;VA,Washington,36.7923,-81.7713,z9
 Glade Springs|WV,Raleigh,37.7179,-81.0637,0
 Glade Town|MD,Frederick,39.4854,-77.3342,0
 Glade Valley|NC,Alleghany,36.4718,-81.0515,0
@@ -69,7 +69,7 @@ Glaser Ford|MO,Gasconade,38.2325,-91.5199,0
 Glasers Hill|MD,Carroll,39.6393,-76.8847,0
 Glasford|IL,Peoria,40.5725,-89.8134,10
 Glasgo|CT,Southeastern Connecticut,41.5559,-71.8881,0
-Glasgow|AL,Butler,31.7632,-86.5277,0;AL,Jefferson,33.6107,-86.9528,0;CA,San Bernardino,34.9836,-115.8697,0;DE,New Castle,39.6048,-75.7452,13;GA,Thomas,30.7224,-83.8754,0;IA,Black Hawk,42.6050,-92.3482,x;IA,Jefferson,40.9409,-91.7804,0;IL,Scott,39.5506,-90.4801,7;KY,Barren,36.9959,-85.9119,14;MO,Howard,39.2273,-92.8466,10;MT,Valley,48.1970,-106.6367,12;OH,Columbiana,40.6578,-80.6898,0;OH,Tuscarawas,40.3087,-81.5507,0;OR,Coos,43.4346,-124.2112,11;PA,Beaver,40.6456,-80.5059,6;PA,Cambria,40.7076,-78.4459,0;PA,Montgomery,40.2637,-75.6607,0;TN,Weakley,36.3181,-88.6459,x;VA,Rockbridge,37.6340,-79.4503,10;WV,Kanawha,38.2154,-81.4246,9
+Glasgow|AL,Butler,31.7632,-86.5277,0;AL,Jefferson,33.6107,-86.9528,0;CA,San Bernardino,34.9836,-115.8697,0;DE,New Castle,39.6048,-75.7452,13;GA,Thomas,30.7224,-83.8754,0;IA,Black Hawk,42.6050,-92.3482,x;IA,Jefferson,40.9409,-91.7804,0;IL,Scott,39.5506,-90.4801,7;KY,Barren,36.9959,-85.9119,14;MO,Howard,39.2273,-92.8466,10;MT,Valley,48.1970,-106.6367,12;OH,Columbiana,40.6578,-80.6898,0;OH,Tuscarawas,40.3087,-81.5507,0;OR,Coos,43.4346,-124.2112,11;PA,Beaver,40.6456,-80.5059,6;PA,Cambria,40.7076,-78.4459,0;PA,Montgomery,40.2637,-75.6607,0;TN,Weakley,36.3181,-88.6459,x;VA,Rockbridge,37.6340,-79.4503,10;WV,Kanawha,38.2154,-81.4246,9;VA,Rockbridge,37.6331,-79.4502,z9;VA,Rockbridge,37.6331,-79.4502,z9;VA,Rockbridge,37.6331,-79.4502,z9
 Glasgow Corner|AL,Franklin,34.4370,-87.8675,0
 Glasgow Court|DE,New Castle,39.6223,-75.6983,0
 Glasgow Landing|SC,Jasper,32.1355,-80.9909,0
@@ -121,7 +121,7 @@ Gleed|WA,Yakima,46.6582,-120.6134,12
 Gleedsville|VA,Loudoun,39.0493,-77.6047,0
 Gleeson|AZ,Cochise,31.7340,-109.8298,0
 Glemont Forest|MD,Montgomery,39.0559,-77.0586,0
-Glen|MD,Montgomery,39.0462,-77.2161,0;MN,Aitkin,46.4186,-93.5152,0;MS,Alcorn,34.8582,-88.4176,9;MT,Beaverhead,45.4766,-112.6906,8;NE,Sioux,42.6075,-103.5838,0;NH,Carroll,44.1101,-71.1826,0;NY,Montgomery,42.8942,-74.3446,0;OR,Lincoln,44.5165,-123.8179,x;TN,Coffee,35.3598,-85.9169,0;WV,Clay,38.3943,-81.2426,0
+Glen|MD,Montgomery,39.0462,-77.2161,0;MN,Aitkin,46.4186,-93.5152,0;MS,Alcorn,34.8582,-88.4176,9;MT,Beaverhead,45.4766,-112.6906,8;NE,Sioux,42.6075,-103.5838,0;NH,Carroll,44.1101,-71.1826,0;NY,Montgomery,42.8942,-74.3446,0;OR,Lincoln,44.5165,-123.8179,x;TN,Coffee,35.3598,-85.9169,0;WV,Clay,38.3943,-81.2426,0;NY,Montgomery,42.8946,-74.3416,z9;NY,Montgomery,42.8946,-74.3416,z9;NY,Montgomery,42.8946,-74.3416,z9
 Glen Abbey At Windermere|IN,Hamilton,39.9358,-85.9781,0
 Glen Acres|AL,Mobile,30.7119,-88.2472,0;NC,Scotland,34.7571,-79.4695,0;NM,Hidalgo,32.3750,-108.7163,9;SC,Darlington,34.3613,-80.0826,0;WA,King,47.4757,-122.4465,0
 Glen Aire|UT,Salt Lake,40.5266,-111.9474,0;UT,Salt Lake,40.7352,-111.9299,0
@@ -311,7 +311,7 @@ Glenburn Center|ME,Penobscot,44.9106,-68.8473,0
 Glenburnie|NC,Edgecombe,35.9032,-77.5447,0;NY,Washington,43.7634,-73.4562,0;TX,Harris,29.8354,-95.3949,0
 Glencairn|KY,Wolfe,37.7637,-83.6699,0;NY,Tioga,42.0790,-76.4897,0
 Glencairn Park|TX,Harris,29.8381,-95.6493,0
-Glencarlyn|VA,Arlington,38.8618,-77.1291,0
+Glencarlyn|VA,Arlington,38.8618,-77.1291,0;VA,Arlington,38.8631,-77.1232,z9;VA,Arlington,38.8631,-77.1232,z9;VA,Arlington,38.8631,-77.1232,z9
 Glencastle Estates|GA,Fulton,33.9012,-84.4005,0
 Glenchester|OH,Franklin,39.9559,-83.1478,0
 Glencliff|GA,Upson,32.9076,-84.4249,0;NH,Grafton,43.9828,-71.8934,0;TN,Davidson,36.1226,-86.7183,0
@@ -593,3 +593,16 @@ Glynn Isles|GA,Newton,33.5609,-83.9694,0
 Glynnvilla|GA,Glynn,31.1475,-81.4876,0
 Glynville|LA,Pointe Coupee,30.9785,-91.7785,x
 Glynwood|OH,Auglaize,40.5828,-84.3161,0
+Glendale Community College|AZ,Maricopa,33.5702,-112.1907,y14;CA,Los Angeles,34.1675,-118.2277,y14;AZ,Maricopa,33.5702,-112.1907,y14;CA,Los Angeles,34.1675,-118.2277,y14;AZ,Maricopa,33.5702,-112.1907,y14;CA,Los Angeles,34.1675,-118.2277,y14;AZ,Maricopa,33.5702,-112.1907,y14;CA,Los Angeles,34.1675,-118.2277,y14
+Glendale College|CA,Los Angeles,34.1675,-118.2277,y14,Glendale Community College;CA,Los Angeles,34.1675,-118.2277,y14,Glendale Community College;CA,Los Angeles,34.1675,-118.2277,y14,Glendale Community College;CA,Los Angeles,34.1675,-118.2277,y14,Glendale Community College
+Glen Oaks Community College|MI,St. Joseph,41.8925,-85.4969,y11;MI,St. Joseph,41.8925,-85.4969,y11;MI,St. Joseph,41.8925,-85.4969,y11;MI,St. Joseph,41.8925,-85.4969,y11
+Glassboro State College|NJ,Gloucester,39.7091,-75.1191,y15,Rowan University;NJ,Gloucester,39.7091,-75.1191,y15,Rowan University;NJ,Gloucester,39.7091,-75.1191,y15,Rowan University;NJ,Gloucester,39.7091,-75.1191,y15,Rowan University
+Glenville State University|WV,Gilmer,38.9355,-80.8343,y11;WV,Gilmer,38.9355,-80.8343,y11;WV,Gilmer,38.9355,-80.8343,y11;WV,Gilmer,38.9355,-80.8343,y11
+Glencoe Mill Village|NC,Alamance,36.1414,-79.4297,z9;NC,Alamance,36.1414,-79.4297,z9;NC,Alamance,36.1414,-79.4297,z9;NC,Alamance,36.1414,-79.4297,z9
+Glen Royall Mill Village|NC,Wake,35.9890,-78.5024,z9;NC,Wake,35.9890,-78.5024,z9;NC,Wake,35.9890,-78.5024,z9;NC,Wake,35.9890,-78.5024,z9
+Glenwood-Brooklyn|NC,Wake,35.7925,-78.6461,z9;NC,Wake,35.7925,-78.6461,z9;NC,Wake,35.7925,-78.6461,z9;NC,Wake,35.7925,-78.6461,z9
+Glenwolde Park|NY,Westchester,41.0593,-73.8595,z9;NY,Westchester,41.0593,-73.8595,z9;NY,Westchester,41.0593,-73.8595,z9
+Glimmerglass|NY,Otsego,42.7576,-74.9045,z9;NY,Otsego,42.7576,-74.9045,z9;NY,Otsego,42.7576,-74.9045,z9
+Glebewood Village|VA,Arlington,38.8958,-77.1235,z9;VA,Arlington,38.8958,-77.1235,z9;VA,Arlington,38.8958,-77.1235,z9
+Gloucester County Courthouse Square|VA,Gloucester,37.4149,-76.5295,z9;VA,Gloucester,37.4149,-76.5295,z9;VA,Gloucester,37.4149,-76.5295,z9
+Gloucester Downtown|VA,Gloucester,37.4132,-76.5239,z9;VA,Gloucester,37.4132,-76.5239,z9;VA,Gloucester,37.4132,-76.5239,z9

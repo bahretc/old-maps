@@ -59,7 +59,7 @@ Kries|TN,Roane,35.9292,-84.4408,0
 Kriete Corner|IN,Jackson,38.9176,-85.8328,0
 Krings|PA,Somerset,40.2745,-78.9042,0
 Kringsbush|NY,Fulton,43.0145,-74.6360,0
-Kripplebush|NY,Ulster,41.8404,-74.1940,0
+Kripplebush|NY,Ulster,41.8404,-74.1940,0;NY,Ulster,41.8383,-74.1875,z9;NY,Ulster,41.8383,-74.1875,z9;NY,Ulster,41.8383,-74.1875,z9
 Kristalyn Gardens|UT,Davis,41.1052,-112.0827,0
 Kristi Estates Number 1 Colonia|TX,Hidalgo,26.2734,-98.3564,0
 Kristiansand|VA,James City,37.3600,-76.7725,0

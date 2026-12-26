@@ -56,7 +56,7 @@ Eagle Nest|MD,Baltimore,39.2773,-76.3950,0;MI,Keweenaw,47.4074,-88.2776,0;ND,Mor
 Eagle Oak|VA,Bland,37.0515,-81.1882,0
 Eagle Park|AR,Lonoke,34.8959,-91.8654,x;IL,Madison,38.6639,-90.1426,0
 Eagle Pass|TX,Maverick,28.7091,-100.4995,15
-Eagle Point|AL,Shelby,33.3930,-86.6758,10;IA,Dubuque,42.5347,-90.6446,0;IL,Ogle,41.9936,-89.6848,0;IN,Kosciusko,41.3275,-85.6778,0;MI,Cass,41.8953,-85.9831,0;NY,Livingston,42.8001,-77.7172,0;OR,Jackson,42.4726,-122.8028,13;PA,Berks,40.5451,-75.7613,0;SC,Clarendon,33.5182,-80.1870,0;TN,Roane,35.7637,-84.7536,0;WI,Chippewa,45.0316,-91.3960,0
+Eagle Point|AL,Shelby,33.3930,-86.6758,10;IA,Dubuque,42.5347,-90.6446,0;IL,Ogle,41.9936,-89.6848,0;IN,Kosciusko,41.3275,-85.6778,0;MI,Cass,41.8953,-85.9831,0;NY,Livingston,42.8001,-77.7172,0;OR,Jackson,42.4726,-122.8028,13;PA,Berks,40.5451,-75.7613,0;SC,Clarendon,33.5182,-80.1870,0;TN,Roane,35.7637,-84.7536,0;WI,Chippewa,45.0316,-91.3960,0;FL,Sarasota,27.1090,-82.4460,z9;FL,Sarasota,27.1090,-82.4460,z9;FL,Sarasota,27.1090,-82.4460,z9
 Eagle Point Bay|IL,Johnson,37.5895,-88.9298,0
 Eagle Point Cabin Area|TN,Roane,35.7615,-84.7388,0
 Eagle Point Colony|OH,Wood,41.6095,-83.5733,0
@@ -137,7 +137,7 @@ Earley|OH,Mercer,40.6114,-84.5902,x
 Earley Landing|ME,Piscataquis,45.3045,-69.3509,0
 Earleys|NC,Hertford,36.2574,-77.0275,0
 Earleyville|TN,Warren,35.7576,-85.8578,0
-Earlham|IA,Madison,41.4919,-94.1241,10
+Earlham|IA,Madison,41.4919,-94.1241,10;IN,Wayne,39.8234,-84.9150,y8,Earlham College;IN,Wayne,39.8234,-84.9150,y8,Earlham College;IN,Wayne,39.8234,-84.9150,y8,Earlham College;IN,Wayne,39.8234,-84.9150,y8,Earlham College
 Earlimart|CA,Tulare,35.8841,-119.2723,11
 Earling|IA,Shelby,41.7755,-95.4175,9;WV,Logan,37.7665,-81.9154,7
 Earlington|KY,Hopkins,37.2742,-87.5119,10;PA,Montgomery,40.3209,-75.3724,0
@@ -147,7 +147,7 @@ Earls Island|OH,Shelby,40.3700,-84.3577,0
 Earlsboro|OK,Pottawatomie,35.2676,-96.8034,9
 Earlston|PA,Bedford,40.0062,-78.3700,9
 Earlton|KS,Neosho,37.5881,-95.4691,6;MD,Harford,39.5734,-76.1483,0;NY,Greene,42.3556,-73.9007,0
-Earlville|AL,Mobile,30.9835,-88.4070,0;IA,Delaware,42.4817,-91.2724,9;IL,LaSalle,41.5895,-88.9220,11;NY,Franklin,44.9703,-74.0499,0;NY,Madison,42.7398,-75.5452,10;OH,Portage,41.1876,-81.3471,0;PA,Berks,40.3168,-75.7369,0
+Earlville|AL,Mobile,30.9835,-88.4070,0;IA,Delaware,42.4817,-91.2724,9;IL,LaSalle,41.5895,-88.9220,11;NY,Franklin,44.9703,-74.0499,0;NY,Madison,42.7398,-75.5452,10;OH,Portage,41.1876,-81.3471,0;PA,Berks,40.3168,-75.7369,0;NY,Madison,42.7420,-75.5456,z9;NY,Madison,42.7420,-75.5456,z9;NY,Madison,42.7420,-75.5456,z9
 Earlwood Park|SC,Darlington,34.3290,-79.8915,0
 Early|FL,Gulf,30.0285,-85.3119,0;GA,Floyd,34.2479,-85.4427,x;IA,Sac,42.4614,-95.1519,9;OR,Sherman,45.6929,-120.5698,x;TX,Brown,31.7421,-98.9456,12;VA,Carroll,36.8073,-80.7901,0
 Early Bird|FL,Marion,29.2158,-82.3676,0
@@ -263,7 +263,7 @@ East Billerica|MA,Middlesex,42.5815,-71.2370,0
 East Biltmore|NC,Buncombe,35.5587,-82.5196,0
 East Birmingham|AL,Jefferson,33.5443,-86.7819,0
 East Blackstone|MA,Worcester,42.0418,-71.5120,0
-East Bloomfield|NY,Ontario,42.8951,-77.4347,0
+East Bloomfield|NY,Ontario,42.8951,-77.4347,0;NY,Ontario,42.8955,-77.4339,z9;NY,Ontario,42.8955,-77.4339,z9;NY,Ontario,42.8955,-77.4339,z9
 East Bloomsburg|PA,Columbia,40.9906,-76.4349,0
 East Blue Hill|ME,Hancock,44.4176,-68.5225,0
 East Blythe|CA,Riverside,33.6106,-114.5738,0
@@ -421,7 +421,7 @@ East Duke|OK,Jackson,34.6628,-99.5696,9
 East Dummerston|VT,Windham,42.9323,-72.5531,0
 East Dundee|IL,Kane,42.0989,-88.2715,12
 East Dunseith|ND,Rolette,48.8656,-100.0168,12
-East Durham|NY,Greene,42.3726,-74.0957,11
+East Durham|NY,Greene,42.3726,-74.0957,11;NC,Durham,35.9882,-78.8794,z9;NC,Durham,35.9882,-78.8794,z9;NC,Durham,35.9882,-78.8794,z9;NC,Durham,35.9882,-78.8794,z9
 East Earl|PA,Lancaster,40.1101,-76.0327,9
 East Eddington|ME,Penobscot,44.7920,-68.5828,0
 East Eden|NY,Erie,42.6667,-78.8275,0
@@ -437,7 +437,7 @@ East Elma|NY,Erie,42.8051,-78.5942,0
 East Elmhurst|NY,Queens,40.7612,-73.8651,0
 East Elmira|NY,Chemung,42.0715,-76.7350,0
 East Ely|NV,White Pine,39.2549,-114.8692,0
-East End|AL,Tuscaloosa,33.2046,-87.5542,0;AR,Saline,34.5506,-92.3410,14;DC,District of Columbia,38.8959,-77.0108,0;GA,Glynn,31.1438,-81.3751,0;ME,Cumberland,43.6651,-70.2475,0;MO,Iron,37.6753,-91.0337,0;OH,Columbiana,40.6373,-80.5345,0;PA,Blair,40.5203,-78.3772,0;PA,Centre,40.9137,-77.7533,0;PA,Somerset,39.9201,-78.9400,0;VA,Westmoreland,38.0937,-76.8011,0;WI,Douglas,46.7088,-92.0594,0
+East End|AL,Tuscaloosa,33.2046,-87.5542,0;AR,Saline,34.5506,-92.3410,14;DC,District of Columbia,38.8959,-77.0108,0;GA,Glynn,31.1438,-81.3751,0;ME,Cumberland,43.6651,-70.2475,0;MO,Iron,37.6753,-91.0337,0;OH,Columbiana,40.6373,-80.5345,0;PA,Blair,40.5203,-78.3772,0;PA,Centre,40.9137,-77.7533,0;PA,Somerset,39.9201,-78.9400,0;VA,Westmoreland,38.0937,-76.8011,0;WI,Douglas,46.7088,-92.0594,0;NC,Hertford,36.2936,-76.9739,z9;NC,Hertford,36.2936,-76.9739,z9;NY,Orange,41.5024,-74.0127,z9;NC,Hertford,36.2936,-76.9739,z9;NY,Orange,41.5024,-74.0127,z9;NC,Hertford,36.2936,-76.9739,z9;NY,Orange,41.5024,-74.0127,z9
 East End Colony|MT,Hill,48.7513,-109.5474,8
 East End Place|FL,Hillsborough,28.0274,-82.4887,0
 East End Tailer Court|NE,Pierce,42.3514,-97.7792,0
@@ -560,7 +560,7 @@ East Hannibal|IL,Pike,39.7298,-91.3510,0
 East Hanover|NJ,Morris,40.8201,-74.3649,0;PA,Lebanon,40.3976,-76.5919,0
 East Hardin|IL,Greene,39.1600,-90.6090,0
 East Hardwick|VT,Caledonia,44.5217,-72.3087,0
-East Harlem|NY,New York,40.7947,-73.9425,0
+East Harlem|NY,New York,40.7947,-73.9425,0;NY,New York,40.7966,-73.9373,z9;NY,New York,40.7966,-73.9373,z9;NY,New York,40.7966,-73.9373,z9
 East Harpswell|ME,Cumberland,43.8337,-69.8984,0
 East Hartford|CT,Capitol,41.7823,-72.6120,14;NY,Washington,43.3342,-73.3832,0
 East Hartford Gardens|CT,Capitol,41.7354,-72.6129,0
@@ -584,7 +584,7 @@ East Highland|MI,Oakland,42.6550,-83.5716,0
 East Highland Estates|SC,Greenville,34.8368,-82.3596,0;UT,Weber,41.1516,-111.9280,0
 East Highland Park|VA,Henrico,37.5810,-77.4069,12
 East Highlands|CA,San Bernardino,34.1097,-117.1706,0;GA,Muscogee,32.4790,-84.9719,0
-East Hill|PA,Lycoming,41.3456,-77.3166,0;TN,Marion,35.0648,-85.5752,0;WA,King,47.3862,-122.2004,0;WI,Marathon,44.9625,-89.6140,0
+East Hill|PA,Lycoming,41.3456,-77.3166,0;TN,Marion,35.0648,-85.5752,0;WA,King,47.3862,-122.2004,0;WI,Marathon,44.9625,-89.6140,0;NY,Tompkins,42.3785,-76.4874,z9;NY,Erie,42.5098,-78.6546,z9;NY,Tompkins,42.3785,-76.4874,z9;NY,Erie,42.5098,-78.6546,z9;NY,Tompkins,42.3785,-76.4874,z9;NY,Erie,42.5098,-78.6546,z9
 East Hills|NY,Nassau,40.7937,-73.6271,13;PA,Northampton,40.6584,-75.3432,0
 East Hillsboro|MS,Scott,32.4526,-89.4840,0
 East Hillsdale|NY,Columbia,42.1831,-73.5010,0
@@ -906,7 +906,7 @@ East Quilcene|WA,Jefferson,47.8268,-122.8521,0
 East Quincy|CA,Plumas,39.9341,-120.8980,13
 East Quincy Highlands|CO,Arapahoe,39.6447,-104.7311,0
 East Quogue|NY,Suffolk,40.8407,-72.5815,12
-East Radford|VA,Montgomery,37.1371,-80.5531,0
+East Radford|VA,Montgomery,37.1371,-80.5531,0;VA,Radford (city),37.1369,-80.5587,z9;VA,Radford (city),37.1369,-80.5587,z9;VA,Radford (city),37.1369,-80.5587,z9
 East Rancho Dominguez|CA,Los Angeles,33.8981,-118.1953,9
 East Randolph|NY,Cattaraugus,42.1728,-78.9478,9;VT,Orange,43.9401,-72.5551,0
 East Rapids|IA,Linn,41.9600,-91.6393,0
@@ -981,7 +981,7 @@ East Sherwood Forest|LA,East Baton Rouge,30.4546,-91.0418,0
 East Shore|CA,Plumas,40.2366,-121.0772,10;SC,Lexington,34.0899,-81.2304,0
 East Shore Cottage Area|OH,Guernsey,39.9390,-81.4098,0;OH,Harrison,40.3473,-81.1932,0
 East Shoreham|NY,Suffolk,40.9448,-72.8795,12;VT,Addison,43.8603,-73.2529,0
-East Side|FL,Hillsborough,28.0231,-82.1119,0;IL,Cook,41.7123,-87.5320,0;LA,Vernon,31.1435,-93.2593,0;MS,Jackson,30.3599,-88.5167,0;MS,Perry,31.3549,-88.9112,0;OH,Mahoning,41.1006,-80.6367,0;PA,Carbon,41.0615,-75.7694,8;TN,Carter,36.3384,-82.1987,0;TN,Dickson,36.0320,-87.2675,0;WV,Kanawha,38.3543,-81.6407,0
+East Side|FL,Hillsborough,28.0231,-82.1119,0;IL,Cook,41.7123,-87.5320,0;LA,Vernon,31.1435,-93.2593,0;MS,Jackson,30.3599,-88.5167,0;MS,Perry,31.3549,-88.9112,0;OH,Mahoning,41.1006,-80.6367,0;PA,Carbon,41.0615,-75.7694,8;TN,Carter,36.3384,-82.1987,0;TN,Dickson,36.0320,-87.2675,0;WV,Kanawha,38.3543,-81.6407,0;NY,Saratoga,43.0816,-73.7775,z9;NY,Greene,42.2215,-73.8611,z9;NY,Saratoga,43.0816,-73.7775,z9;NY,Greene,42.2215,-73.8611,z9;NY,Saratoga,43.0816,-73.7775,z9;NY,Greene,42.2215,-73.8611,z9
 East Side Park|NC,Richmond,34.9568,-79.7501,0;NC,Robeson,34.5043,-79.0931,0
 East Side Village|DE,Sussex,38.7743,-75.3016,0
 East Sidney|NY,Delaware,42.3301,-75.2321,0
@@ -1117,7 +1117,7 @@ East William Penn|PA,Schuylkill,40.8123,-76.2208,0
 East Williamson|NY,Wayne,43.2306,-77.1453,0;WV,Mingo,37.6623,-82.2632,0
 East Willington|CT,Capitol,41.8737,-72.2370,0
 East Williston|FL,Levy,29.3883,-82.4165,11;NY,Nassau,40.7584,-73.6349,11
-East Wilson|NY,Niagara,43.2412,-78.7592,0
+East Wilson|NY,Niagara,43.2412,-78.7592,0;NC,Wilson,35.7195,-77.9011,z9;NC,Wilson,35.7195,-77.9011,z9;NC,Wilson,35.7195,-77.9011,z9;NC,Wilson,35.7195,-77.9011,z9
 East Wilton|ME,Franklin,44.6159,-70.1928,0
 East Wind Estates Colonia|TX,El Paso,31.8232,-106.1775,0
 East Windham|NY,Greene,42.3368,-74.1590,0
@@ -1167,7 +1167,7 @@ Easterday|KY,Carroll,38.6756,-85.0744,0
 Easterling|GA,Tattnall,32.0191,-81.8512,x
 Easterly|TX,Robertson,31.1055,-96.3841,0
 Easterly Heights|SC,Cherokee,35.1190,-81.5026,0
-Eastern|KY,Floyd,37.5170,-82.8060,0
+Eastern|KY,Floyd,37.5170,-82.8060,0;CT,Southeastern Connecticut,41.7217,-72.2188,y11,Eastern Connecticut State University;OK,Latimer,34.9141,-95.3290,y11,Eastern Oklahoma State College;CT,Southeastern Connecticut,41.7217,-72.2188,y11,Eastern Connecticut State University;OK,Latimer,34.9141,-95.3290,y11,Eastern Oklahoma State College;CT,Southeastern Connecticut,41.7217,-72.2188,y11,Eastern Connecticut State University;OK,Latimer,34.9141,-95.3290,y11,Eastern Oklahoma State College;CT,Southeastern Connecticut,41.7217,-72.2188,y11,Eastern Connecticut State University;OK,Latimer,34.9141,-95.3290,y11,Eastern Oklahoma State College
 Eastern Goleta Valley|CA,Santa Barbara,34.4439,-119.7855,13
 Eastern Heights|FL,Hillsborough,27.9875,-82.4110,0;IN,Madison,40.1089,-85.6572,0;IN,Monroe,39.1748,-86.4803,0;LA,Calcasieu,30.4541,-93.4141,0;NC,Davidson,35.8015,-80.2312,0
 Eastern Hills|AL,Tuscaloosa,33.1635,-87.4275,0;TN,Montgomery,36.5200,-87.3195,0
@@ -1248,14 +1248,14 @@ Eastridge Addition|AR,Hempstead,33.6887,-93.5577,0
 Eastridge Estates|UT,Davis,41.1083,-111.9488,0
 Eastshore|KS,Marion,38.3820,-97.0739,9
 Eastshore Palms|FL,Hillsborough,27.9411,-82.3985,0
-Eastside|MS,Forrest,31.2821,-89.1937,0;NC,Iredell,35.7890,-80.8601,0;NY,Suffolk,41.0032,-72.1329,0;OK,Ottawa,36.8715,-94.7166,0;OR,Coos,43.3637,-124.1929,0
+Eastside|MS,Forrest,31.2821,-89.1937,0;NC,Iredell,35.7890,-80.8601,0;NY,Suffolk,41.0032,-72.1329,0;OK,Ottawa,36.8715,-94.7166,0;OR,Coos,43.3637,-124.1929,0;FL,Duval,30.3353,-81.6420,z9;FL,Duval,30.3353,-81.6420,z9;FL,Duval,30.3353,-81.6420,z9
 Eastsound|WA,San Juan,48.6968,-122.9055,0
 Eastvale|CA,Riverside,33.9636,-117.5642,16;PA,Beaver,40.7667,-80.3148,7
 Eastview|AR,Mississippi,35.7198,-90.1265,0;GA,Richmond,33.4607,-81.9443,0;KY,Hardin,37.5889,-86.0558,0;MD,Carroll,39.5073,-76.9486,0;MD,Frederick,39.4373,-77.4725,0;MO,Taney,36.7306,-92.7779,x;MS,Jones,31.6971,-89.0912,0;NH,Cheshire,42.9320,-72.0370,0;NY,Westchester,41.0815,-73.8293,0;TN,Greene,36.1665,-82.8063,0;TN,McNairy,35.0756,-88.5453,10;UT,Davis,41.0499,-111.9647,0;UT,Salt Lake,40.6402,-111.8730,0
 Eastview Estates|MD,Carroll,39.5009,-76.9350,0;UT,Salt Lake,40.6652,-111.9669,0
 Eastview Heights|OH,Clark,39.9556,-83.7721,0
 Eastview Park|MA,Middlesex,42.4009,-71.2148,0;MD,Wicomico,38.3732,-75.5546,0
-Eastville|GA,Oconee,33.8776,-83.5049,0;MA,Dukes,41.4612,-70.5786,0;MA,Plymouth,42.0379,-70.9217,0;MO,Callaway,38.9525,-92.0321,0;PA,Clinton,41.0356,-77.2230,0;VA,Northampton,37.3526,-75.9458,8
+Eastville|GA,Oconee,33.8776,-83.5049,0;MA,Dukes,41.4612,-70.5786,0;MA,Plymouth,42.0379,-70.9217,0;MO,Callaway,38.9525,-92.0321,0;PA,Clinton,41.0356,-77.2230,0;VA,Northampton,37.3526,-75.9458,8;VA,Northampton,37.3522,-75.9379,z9;VA,Northampton,37.3522,-75.9379,z9;VA,Northampton,37.3522,-75.9379,z9
 Eastville Station|VA,Northampton,37.3474,-75.9319,0
 Eastvue|PA,Allegheny,40.4659,-79.8020,0
 Eastward|WA,Pierce,47.1454,-122.6232,0
@@ -1293,7 +1293,7 @@ Eatons Landing|MD,Anne Arundel,38.9571,-76.5341,0
 Eatons Neck|NY,Suffolk,40.9307,-73.4015,9
 Eatonton|GA,Putnam,33.3268,-83.3885,13
 Eatontown|NJ,Monmouth,40.2962,-74.0510,14
-Eatonville|FL,Orange,28.6147,-81.3806,11;MS,Forrest,31.4141,-89.3292,0;NY,Herkimer,43.0809,-74.9315,0;PA,Wyoming,41.5145,-75.9610,0;WA,Pierce,46.8673,-122.2665,11
+Eatonville|FL,Orange,28.6147,-81.3806,11;MS,Forrest,31.4141,-89.3292,0;NY,Herkimer,43.0809,-74.9315,0;PA,Wyoming,41.5145,-75.9610,0;WA,Pierce,46.8673,-122.2665,11;FL,Orange,28.6180,-81.3810,z9;FL,Orange,28.6180,-81.3810,z9;FL,Orange,28.6180,-81.3810,z9
 Eatonville Junction|WA,Pierce,46.8795,-122.2623,0
 Eau Clair|MT,Madison,45.8430,-111.9197,x
 Eau Claire|MI,Berrien,41.9850,-86.2997,9;PA,Butler,41.1362,-79.7981,8;SC,Richland,34.0346,-81.0451,0;WI,Eau Claire,44.8113,-91.4985,16
@@ -1305,3 +1305,52 @@ Eaudevie|MO,Christian,36.8434,-93.1991,x
 Eavesport|NY,Ulster,42.1173,-73.9357,0
 Eayrestown|NJ,Burlington,39.9451,-74.7902,0
 Eazee Acres|MD,Carroll,39.3695,-76.9378,0
+Eastern Arizona College|AZ,Graham,32.8437,-109.7623,y13;AZ,Graham,32.8437,-109.7623,y13;AZ,Graham,32.8437,-109.7623,y13;AZ,Graham,32.8437,-109.7623,y13
+East Arkansas Community College|AR,St. Francis,35.0417,-90.7677,y11;AR,St. Francis,35.0417,-90.7677,y11;AR,St. Francis,35.0417,-90.7677,y11;AR,St. Francis,35.0417,-90.7677,y11
+East Los Angeles College|CA,Los Angeles,34.0405,-118.1488,y15;CA,Los Angeles,34.0405,-118.1488,y15;CA,Los Angeles,34.0405,-118.1488,y15;CA,Los Angeles,34.0405,-118.1488,y15
+Eastern Connecticut State University|CT,Southeastern Connecticut,41.7217,-72.2188,y11;CT,Southeastern Connecticut,41.7217,-72.2188,y11;CT,Southeastern Connecticut,41.7217,-72.2188,y11;CT,Southeastern Connecticut,41.7217,-72.2188,y11
+Eastern Florida State College|FL,Brevard,28.1700,-80.6708,y14;FL,Brevard,28.1700,-80.6708,y14;FL,Brevard,28.1700,-80.6708,y14;FL,Brevard,28.1700,-80.6708,y14
+East Georgia State College|GA,Emanuel,32.5949,-82.3090,y11;GA,Emanuel,32.5949,-82.3090,y11;GA,Emanuel,32.5949,-82.3090,y11;GA,Emanuel,32.5949,-82.3090,y11
+East-West University|IL,Cook,41.8713,-87.6248,y8;IL,Cook,41.8713,-87.6248,y8;IL,Cook,41.8713,-87.6248,y8;IL,Cook,41.8713,-87.6248,y8
+Eastern Illinois University|IL,Coles,39.4798,-88.1757,y13;IL,Coles,39.4798,-88.1757,y13;IL,Coles,39.4798,-88.1757,y13;IL,Coles,39.4798,-88.1757,y13
+Eastern Illinois|IL,Coles,39.4798,-88.1757,y13,Eastern Illinois University;IL,Coles,39.4798,-88.1757,y13,Eastern Illinois University;IL,Coles,39.4798,-88.1757,y13,Eastern Illinois University;IL,Coles,39.4798,-88.1757,y13,Eastern Illinois University
+Earlham College|IN,Wayne,39.8234,-84.9150,y8;IN,Wayne,39.8234,-84.9150,y8;IN,Wayne,39.8234,-84.9150,y8;IN,Wayne,39.8234,-84.9150,y8
+Eastern Iowa Community College District|IA,Scott,41.5222,-90.5745,y13;IA,Scott,41.5222,-90.5745,y13;IA,Scott,41.5222,-90.5745,y13;IA,Scott,41.5222,-90.5745,y13
+Eastern Iowa Community Colleges|IA,Scott,41.5222,-90.5745,y13,Eastern Iowa Community College District;IA,Scott,41.5222,-90.5745,y13,Eastern Iowa Community College District;IA,Scott,41.5222,-90.5745,y13,Eastern Iowa Community College District;IA,Scott,41.5222,-90.5745,y13,Eastern Iowa Community College District
+Eastern Kentucky University|KY,Madison,37.7408,-84.3008,y14;KY,Madison,37.7408,-84.3008,y14;KY,Madison,37.7408,-84.3008,y14;KY,Madison,37.7408,-84.3008,y14
+Eastern EKU|KY,Madison,37.7408,-84.3008,y14,Eastern Kentucky University;KY,Madison,37.7408,-84.3008,y14,Eastern Kentucky University;KY,Madison,37.7408,-84.3008,y14,Eastern Kentucky University;KY,Madison,37.7408,-84.3008,y14,Eastern Kentucky University
+Eastern Maine Community College|ME,Penobscot,44.8260,-68.7445,y11;ME,Penobscot,44.8260,-68.7445,y11;ME,Penobscot,44.8260,-68.7445,y11;ME,Penobscot,44.8260,-68.7445,y11
+Eastern Nazarene College|MA,Norfolk,42.2712,-71.0111,y8;MA,Norfolk,42.2712,-71.0111,y8;MA,Norfolk,42.2712,-71.0111,y8;MA,Norfolk,42.2712,-71.0111,y8
+Eastern Michigan University|MI,Washtenaw,42.2517,-83.6274,y14;MI,Washtenaw,42.2517,-83.6274,y14;MI,Washtenaw,42.2517,-83.6274,y14;MI,Washtenaw,42.2517,-83.6274,y14
+East Central Community College|MS,Newton,32.4412,-89.1137,y11;MS,Newton,32.4412,-89.1137,y11;MS,Newton,32.4412,-89.1137,y11;MS,Newton,32.4412,-89.1137,y11
+East Mississippi Community College|MS,Kemper,32.8302,-88.4835,y11;MS,Kemper,32.8302,-88.4835,y11;MS,Kemper,32.8302,-88.4835,y11;MS,Kemper,32.8302,-88.4835,y11
+East Central College|MO,Franklin,38.4318,-90.9781,y11;MO,Franklin,38.4318,-90.9781,y11;MO,Franklin,38.4318,-90.9781,y11;MO,Franklin,38.4318,-90.9781,y11
+Eastern New Mexico University|NM,Roosevelt,34.1756,-103.3482,y13;NM,Roosevelt,34.1756,-103.3482,y13;NM,Roosevelt,34.1756,-103.3482,y13;NM,Roosevelt,34.1756,-103.3482,y13
+Eastern New Mexico University-Main Campus|NM,Roosevelt,34.1756,-103.3482,y13,Eastern New Mexico University;NM,Roosevelt,34.1756,-103.3482,y13,Eastern New Mexico University;NM,Roosevelt,34.1756,-103.3482,y13,Eastern New Mexico University;NM,Roosevelt,34.1756,-103.3482,y13,Eastern New Mexico University
+Eastern New Mexico University-Roswell Campus|NM,Chaves,33.3132,-104.5257,y11;NM,Chaves,33.3132,-104.5257,y11;NM,Chaves,33.3132,-104.5257,y11;NM,Chaves,33.3132,-104.5257,y11
+East Carolina University|NC,Pitt,35.6072,-77.3683,y15;NC,Pitt,35.6072,-77.3683,y15;NC,Pitt,35.6072,-77.3683,y15;NC,Pitt,35.6072,-77.3683,y15
+Eastern Gateway Community College|OH,Jefferson,40.3762,-80.6688,y14;OH,Jefferson,40.3762,-80.6688,y14;OH,Jefferson,40.3762,-80.6688,y14;OH,Jefferson,40.3762,-80.6688,y14
+East Central University|OK,Pontotoc,34.7719,-96.6638,y11;OK,Pontotoc,34.7719,-96.6638,y11;OK,Pontotoc,34.7719,-96.6638,y11;OK,Pontotoc,34.7719,-96.6638,y11
+Eastern Oklahoma State College|OK,Latimer,34.9141,-95.3290,y11;OK,Latimer,34.9141,-95.3290,y11;OK,Latimer,34.9141,-95.3290,y11;OK,Latimer,34.9141,-95.3290,y11
+Eastern University Preparatory School|OK,Rogers,36.3214,-95.6357,y11,Rogers State University;OK,Rogers,36.3214,-95.6357,y11,Rogers State University;OK,Rogers,36.3214,-95.6357,y11,Rogers State University;OK,Rogers,36.3214,-95.6357,y11,Rogers State University
+Eastern Oregon University|OR,Union,45.3198,-118.0925,y11;OR,Union,45.3198,-118.0925,y11;OR,Union,45.3198,-118.0925,y11;OR,Union,45.3198,-118.0925,y11
+East Stroudsburg University of Pennsylvania|PA,Monroe,40.9960,-75.1739,y13;PA,Monroe,40.9960,-75.1739,y13;PA,Monroe,40.9960,-75.1739,y13;PA,Monroe,40.9960,-75.1739,y13
+East Stroudsburg University|PA,Monroe,40.9960,-75.1739,y13,East Stroudsburg University of Pennsylvania;PA,Monroe,40.9960,-75.1739,y13,East Stroudsburg University of Pennsylvania;PA,Monroe,40.9960,-75.1739,y13,East Stroudsburg University of Pennsylvania;PA,Monroe,40.9960,-75.1739,y13,East Stroudsburg University of Pennsylvania
+Eastern University|PA,Delaware,40.0504,-75.3703,y13;PA,Delaware,40.0504,-75.3703,y13;PA,Delaware,40.0504,-75.3703,y13;PA,Delaware,40.0504,-75.3703,y13
+East Tennessee State University|TN,Washington,36.3016,-82.3670,y14;TN,Washington,36.3016,-82.3670,y14;TN,Washington,36.3016,-82.3670,y14;TN,Washington,36.3016,-82.3670,y14
+East Texas Baptist University|TX,Harrison,32.5578,-94.3745,y11;TX,Harrison,32.5578,-94.3745,y11;TX,Harrison,32.5578,-94.3745,y11;TX,Harrison,32.5578,-94.3745,y11
+East Texas A&M University|TX,Hunt,33.2421,-95.9046,y14;TX,Hunt,33.2421,-95.9046,y14;TX,Hunt,33.2421,-95.9046,y14;TX,Hunt,33.2421,-95.9046,y14
+East Texas A&M|TX,Hunt,33.2421,-95.9046,y14,East Texas A&M University;TX,Hunt,33.2421,-95.9046,y14,East Texas A&M University;TX,Hunt,33.2421,-95.9046,y14,East Texas A&M University;TX,Hunt,33.2421,-95.9046,y14,East Texas A&M University
+Eastern Virginia Medical School|VA,Norfolk (city),36.8600,-76.3021,y11;VA,Norfolk (city),36.8600,-76.3021,y11;VA,Norfolk (city),36.8600,-76.3021,y11;VA,Norfolk (city),36.8600,-76.3021,y11
+Eastern Mennonite University|VA,Rockingham,38.4711,-78.8803,y11;VA,Rockingham,38.4711,-78.8803,y11;VA,Rockingham,38.4711,-78.8803,y11;VA,Rockingham,38.4711,-78.8803,y11
+Eastern Shore Community College|VA,Accomack,37.6397,-75.7511,y8;VA,Accomack,37.6397,-75.7511,y8;VA,Accomack,37.6397,-75.7511,y8;VA,Accomack,37.6397,-75.7511,y8
+Eastern Washington University|WA,Spokane,47.4907,-117.5838,y14;WA,Spokane,47.4907,-117.5838,y14;WA,Spokane,47.4907,-117.5838,y14;WA,Spokane,47.4907,-117.5838,y14
+Eastern Wyoming College|WY,Goshen,42.0794,-104.1908,y11;WY,Goshen,42.0794,-104.1908,y11;WY,Goshen,42.0794,-104.1908,y11;WY,Goshen,42.0794,-104.1908,y11
+Eastern West Virginia Community and Technical College|WV,Hardy,39.0756,-78.9325,y8;WV,Hardy,39.0756,-78.9325,y8;WV,Hardy,39.0756,-78.9325,y8;WV,Hardy,39.0756,-78.9325,y8
+East Marion-Belvedere Park|NC,Cleveland,35.2932,-81.5260,z9;NC,Cleveland,35.2932,-81.5260,z9;NC,Cleveland,35.2932,-81.5260,z9;NC,Cleveland,35.2932,-81.5260,z9
+East Sanford|NC,Lee,35.4801,-79.1712,z9;NC,Lee,35.4801,-79.1712,z9;NC,Lee,35.4801,-79.1712,z9;NC,Lee,35.4801,-79.1712,z9
+East Raleigh/South Park|NC,Wake,35.7736,-78.6343,z9;NC,Wake,35.7736,-78.6343,z9;NC,Wake,35.7736,-78.6343,z9;NC,Wake,35.7736,-78.6343,z9
+East Village / Lower East Side|NY,New York,40.7267,-73.9889,z9;NY,New York,40.7267,-73.9889,z9;NY,New York,40.7267,-73.9889,z9;NY,New York,40.7267,-73.9889,z9
+East Hampton Village|NY,Suffolk,40.9519,-72.1945,z9;NY,Suffolk,40.9519,-72.1945,z9;NY,Suffolk,40.9519,-72.1945,z9
+East Williston Village|NY,Nassau,40.7581,-73.6375,z9;NY,Nassau,40.7581,-73.6375,z9;NY,Nassau,40.7581,-73.6375,z9
+Eatons Corners|NY,Schenectady,42.8060,-74.2468,z9;NY,Schenectady,42.8060,-74.2468,z9;NY,Schenectady,42.8060,-74.2468,z9

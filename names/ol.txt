@@ -139,7 +139,7 @@ Old Diana|TX,Upshur,32.7407,-94.7433,0
 Old Dime Box|TX,Lee,30.3772,-96.8630,0
 Old Dixie Manor|MD,Harford,39.5748,-76.3636,0
 Old Dock|NC,Columbus,34.1679,-78.5972,0
-Old Dominion|MS,Leflore,33.3946,-90.3865,0;VA,Albemarle,37.8276,-78.6661,0
+Old Dominion|MS,Leflore,33.3946,-90.3865,0;VA,Albemarle,37.8276,-78.6661,0;VA,Norfolk (city),36.8864,-76.3067,y15,Old Dominion University;VA,Norfolk (city),36.8864,-76.3067,y15,Old Dominion University;VA,Norfolk (city),36.8864,-76.3067,y15,Old Dominion University;VA,Norfolk (city),36.8864,-76.3067,y15,Old Dominion University
 Old Dominion Court|VA,Roanoke,37.3499,-79.9503,0
 Old Dominion Gardens|VA,Fairfax,38.9440,-77.1914,0
 Old Du Quoin|IL,Perry,37.9751,-89.1831,0
@@ -179,7 +179,7 @@ Old Ford Hills|MD,Prince George's,38.7418,-76.9658,0
 Old Ford Place|MT,Big Horn,45.9039,-107.4573,0
 Old Forest|SC,Richland,34.0482,-80.9812,0
 Old Forge|NY,Herkimer,43.7101,-74.9743,10;PA,Franklin,39.7945,-77.4842,0;PA,Lackawanna,41.3712,-75.7349,13
-Old Fort|ID,Valley,44.8116,-116.1576,0;NC,McDowell,35.6290,-82.1807,10;OH,Seneca,41.2401,-83.1499,9;PA,Centre,40.8353,-77.6717,0;WI,Ashland,46.7547,-90.7824,0
+Old Fort|ID,Valley,44.8116,-116.1576,0;NC,McDowell,35.6290,-82.1807,10;OH,Seneca,41.2401,-83.1499,9;PA,Centre,40.8353,-77.6717,0;WI,Ashland,46.7547,-90.7824,0;NC,McDowell,35.6293,-82.1810,z9;NC,McDowell,35.6293,-82.1810,z9;NC,McDowell,35.6293,-82.1810,z9;NC,McDowell,35.6293,-82.1810,z9
 Old Fort Acres|MD,Prince George's,38.7326,-76.9728,0
 Old Fort Bent|CO,Otero,38.0406,-103.4294,x
 Old Fort Estates|GA,Catoosa,34.9529,-85.2388,0;SC,Dorchester,32.9577,-80.1301,0
@@ -395,7 +395,7 @@ Old Safford|TN,Henderson,35.7431,-88.1928,x
 Old Saint George|SC,Dorchester,33.1713,-80.6123,0
 Old Saint Louis|IN,Bartholomew,39.3206,-85.7855,0
 Old Saint Marys|TX,Refugio,28.1020,-97.2089,0
-Old Salem|AL,Monroe,31.5396,-87.4061,0;KY,Calloway,36.5911,-88.2591,x;NC,Mecklenburg,35.1479,-80.7926,0;TN,Franklin,35.0840,-86.2505,0;TX,Bowie,33.4515,-94.5271,0
+Old Salem|AL,Monroe,31.5396,-87.4061,0;KY,Calloway,36.5911,-88.2591,x;NC,Mecklenburg,35.1479,-80.7926,0;TN,Franklin,35.0840,-86.2505,0;TX,Bowie,33.4515,-94.5271,0;NC,Forsyth,36.0874,-80.2433,z9;NC,Forsyth,36.0874,-80.2433,z9;NC,Forsyth,36.0874,-80.2433,z9;NC,Forsyth,36.0874,-80.2433,z9
 Old Salem Chautauqua|IL,Menard,39.9923,-89.8354,0
 Old Salem Village|MD,Montgomery,39.0937,-77.0058,0
 Old Saline|LA,Bienville,32.1854,-93.0140,0
@@ -454,10 +454,10 @@ Old Texas|AL,Monroe,31.7696,-87.0003,0;AR,Faulkner,35.3237,-92.2890,0
 Old Thompson|AR,Howard,34.2948,-93.9724,x
 Old Tip Town|IN,Marshall,41.2237,-86.1153,0
 Old Toroda|WA,Okanogan,48.7777,-118.9114,0
-Old Town|AL,Conecuh,31.4293,-86.8452,0;AL,Dallas,32.2390,-86.8728,0;AL,Fayette,33.6918,-87.8361,0;AR,Lafayette,33.3848,-93.5757,0;AR,Phillips,34.3865,-90.7543,0;CA,Kern,35.1427,-118.4948,0;CA,Marin,38.0958,-122.5689,0;CA,Santa Barbara,34.4044,-119.5301,0;CA,Ventura,34.2153,-119.0462,0;FL,Dixie,29.6013,-82.9818,0;GA,Jefferson,32.9140,-82.3090,0;IA,Dickinson,43.3136,-95.1442,0;IN,Warren,40.2581,-87.3867,0;MD,Baltimore (city),39.2940,-76.6072,0;MD,Kent,39.1421,-76.1061,0;ME,Penobscot,44.9342,-68.6453,13;MO,Oregon,36.5040,-91.5435,0;MT,Missoula,47.2349,-114.6993,0;NC,Brunswick,34.1366,-77.9605,0;NC,Forsyth,36.1662,-80.3337,0;NM,Bernalillo,35.0950,-106.6709,0;NM,Luna,32.5531,-107.9148,13;OH,Tuscarawas,40.4426,-81.4632,0;OR,Douglas,43.4329,-123.2956,0;SC,Charleston,32.8046,-79.9845,0;TN,Williamson,35.9931,-86.9375,x;WA,Clallam,48.1504,-123.1513,0
+Old Town|AL,Conecuh,31.4293,-86.8452,0;AL,Dallas,32.2390,-86.8728,0;AL,Fayette,33.6918,-87.8361,0;AR,Lafayette,33.3848,-93.5757,0;AR,Phillips,34.3865,-90.7543,0;CA,Kern,35.1427,-118.4948,0;CA,Marin,38.0958,-122.5689,0;CA,Santa Barbara,34.4044,-119.5301,0;CA,Ventura,34.2153,-119.0462,0;FL,Dixie,29.6013,-82.9818,0;GA,Jefferson,32.9140,-82.3090,0;IA,Dickinson,43.3136,-95.1442,0;IN,Warren,40.2581,-87.3867,0;MD,Baltimore (city),39.2940,-76.6072,0;MD,Kent,39.1421,-76.1061,0;ME,Penobscot,44.9342,-68.6453,13;MO,Oregon,36.5040,-91.5435,0;MT,Missoula,47.2349,-114.6993,0;NC,Brunswick,34.1366,-77.9605,0;NC,Forsyth,36.1662,-80.3337,0;NM,Bernalillo,35.0950,-106.6709,0;NM,Luna,32.5531,-107.9148,13;OH,Tuscarawas,40.4426,-81.4632,0;OR,Douglas,43.4329,-123.2956,0;SC,Charleston,32.8046,-79.9845,0;TN,Williamson,35.9931,-86.9375,x;WA,Clallam,48.1504,-123.1513,0;VA,Alexandria (city),38.8048,-77.0430,z14,Old Town Alexandria;CA,San Diego,32.7549,-117.1970,z13,Old Town San Diego;VA,Manassas (city),38.7510,-77.4720,z12,Old Town Manassas;FL,Monroe,24.5560,-81.8030,z12,Old Town Key West;VA,Fairfax (city),38.8462,-77.3064,z11,Old Town Fairfax;VA,Winchester (city),39.1840,-78.1640,z11,Old Town Winchester;VA,Fredericksburg (city),38.3018,-77.4592,z11,Old Town Fredericksburg;VA,Portsmouth (city),36.8360,-76.2990,z11,Old Town Portsmouth;VA,Petersburg (city),37.2320,-77.4040,z10,Old Town Petersburg;VA,Alexandria (city),38.8048,-77.0430,z14,Old Town Alexandria;CA,San Diego,32.7549,-117.1970,z13,Old Town San Diego;VA,Manassas (city),38.7510,-77.4720,z12,Old Town Manassas;FL,Monroe,24.5560,-81.8030,z12,Old Town Key West;VA,Fairfax (city),38.8462,-77.3064,z11,Old Town Fairfax;VA,Winchester (city),39.1840,-78.1640,z11,Old Town Winchester;VA,Fredericksburg (city),38.3018,-77.4592,z11,Old Town Fredericksburg;VA,Portsmouth (city),36.8360,-76.2990,z11,Old Town Portsmouth;VA,Petersburg (city),37.2320,-77.4040,z10,Old Town Petersburg;VA,Alexandria (city),38.8048,-77.0430,z14,Old Town Alexandria;CA,San Diego,32.7549,-117.1970,z13,Old Town San Diego;VA,Manassas (city),38.7510,-77.4720,z12,Old Town Manassas;FL,Monroe,24.5560,-81.8030,z12,Old Town Key West;VA,Fairfax (city),38.8462,-77.3064,z11,Old Town Fairfax;VA,Winchester (city),39.1840,-78.1640,z11,Old Town Winchester;VA,Fredericksburg (city),38.3018,-77.4592,z11,Old Town Fredericksburg;VA,Portsmouth (city),36.8360,-76.2990,z11,Old Town Portsmouth;VA,Petersburg (city),37.2320,-77.4040,z10,Old Town Petersburg;VA,Alexandria (city),38.8048,-77.0430,z14,Old Town Alexandria;CA,San Diego,32.7549,-117.1970,z13,Old Town San Diego;VA,Manassas (city),38.7510,-77.4720,z12,Old Town Manassas;FL,Monroe,24.5560,-81.8030,z12,Old Town Key West;VA,Fairfax (city),38.8462,-77.3064,z11,Old Town Fairfax;VA,Winchester (city),39.1840,-78.1640,z11,Old Town Winchester;VA,Fredericksburg (city),38.3018,-77.4592,z11,Old Town Fredericksburg;VA,Portsmouth (city),36.8360,-76.2990,z11,Old Town Portsmouth;VA,Petersburg (city),37.2320,-77.4040,z10,Old Town Petersburg
 Old Town Harbor|NC,Craven,35.0899,-77.0647,0
 Old Town Landing|MA,Bristol,41.8043,-71.1209,0;ME,Penobscot,44.9426,-68.7920,0
-Old Town San Diego|CA,San Diego,32.7542,-117.1970,0
+Old Town San Diego|CA,San Diego,32.7542,-117.1970,0;CA,San Diego,32.7549,-117.1970,z13;CA,San Diego,32.7549,-117.1970,z13;CA,San Diego,32.7549,-117.1970,z13;CA,San Diego,32.7549,-117.1970,z13
 Old Town Station|NY,Richmond,40.5959,-74.0871,0
 Old Towne|CO,Arapahoe,39.7128,-104.8511,0
 Old Trap|NC,Camden,36.2407,-76.0269,0;VA,Spotsylvania,38.1382,-77.5455,0
@@ -716,3 +716,53 @@ Olympus Shadows Estates|UT,Salt Lake,40.6494,-111.8063,0
 Olympus View|UT,Salt Lake,40.6433,-111.8519,0
 Olyphant|AR,Jackson,35.5245,-91.3824,0;PA,Lackawanna,41.4684,-75.6030,12
 Olyphic|NC,Columbus,33.9910,-78.6589,0
+Olivet Nazarene University|IL,Kankakee,41.1552,-87.8752,y11;IL,Kankakee,41.1552,-87.8752,y11;IL,Kankakee,41.1552,-87.8752,y11;IL,Kankakee,41.1552,-87.8752,y11
+Ole Miss|MS,Lafayette,34.3655,-89.5374,y15,University of Mississippi;MS,Lafayette,34.3655,-89.5374,y15,University of Mississippi;MS,Lafayette,34.3655,-89.5374,y15,University of Mississippi;MS,Lafayette,34.3655,-89.5374,y15,University of Mississippi
+(old name:Thomas Edison State College)|NJ,Mercer,40.2205,-74.7686,y13,Thomas Edison State University;NJ,Mercer,40.2205,-74.7686,y13,Thomas Edison State University;NJ,Mercer,40.2205,-74.7686,y13,Thomas Edison State University;NJ,Mercer,40.2205,-74.7686,y13,Thomas Edison State University
+(old abbreviation:TESC)|NJ,Mercer,40.2205,-74.7686,y13,Thomas Edison State University;NJ,Mercer,40.2205,-74.7686,y13,Thomas Edison State University;NJ,Mercer,40.2205,-74.7686,y13,Thomas Edison State University;NJ,Mercer,40.2205,-74.7686,y13,Thomas Edison State University
+OLLU|TX,Bexar,29.4262,-98.5436,y11,Our Lady of the Lake University;TX,Bexar,29.4262,-98.5436,y11,Our Lady of the Lake University;TX,Bexar,29.4262,-98.5436,y11,Our Lady of the Lake University;TX,Bexar,29.4262,-98.5436,y11,Our Lady of the Lake University
+Old Dominion University|VA,Norfolk (city),36.8864,-76.3067,y15;VA,Norfolk (city),36.8864,-76.3067,y15;VA,Norfolk (city),36.8864,-76.3067,y15;VA,Norfolk (city),36.8864,-76.3067,y15
+Olympic College|WA,Kitsap,47.5748,-122.6351,y13;WA,Kitsap,47.5748,-122.6351,y13;WA,Kitsap,47.5748,-122.6351,y13;WA,Kitsap,47.5748,-122.6351,y13
+Olympic|WA,Kitsap,47.5748,-122.6351,y13,Olympic College;WA,Kitsap,47.5748,-122.6351,y13,Olympic College;WA,Kitsap,47.5748,-122.6351,y13,Olympic College;WA,Kitsap,47.5748,-122.6351,y13,Olympic College
+Olympic Community College|WA,Kitsap,47.5748,-122.6351,y13,Olympic College;WA,Kitsap,47.5748,-122.6351,y13,Olympic College;WA,Kitsap,47.5748,-122.6351,y13,Olympic College;WA,Kitsap,47.5748,-122.6351,y13,Olympic College
+Olympic Jr College|WA,Kitsap,47.5748,-122.6351,y13,Olympic College;WA,Kitsap,47.5748,-122.6351,y13,Olympic College;WA,Kitsap,47.5748,-122.6351,y13,Olympic College;WA,Kitsap,47.5748,-122.6351,y13,Olympic College
+Olin College of Engineering|MA,Norfolk,42.2935,-71.2634,y8,Franklin W Olin College of Engineering;MA,Norfolk,42.2935,-71.2634,y8,Franklin W Olin College of Engineering;MA,Norfolk,42.2935,-71.2634,y8,Franklin W Olin College of Engineering;MA,Norfolk,42.2935,-71.2634,y8,Franklin W Olin College of Engineering
+Old Town Alexandria|VA,Alexandria (city),38.8048,-77.0430,z14;VA,Alexandria (city),38.8048,-77.0430,z14;VA,Alexandria (city),38.8048,-77.0430,z14;VA,Alexandria (city),38.8048,-77.0430,z14
+Olde Towne Alexandria|VA,Alexandria (city),38.8048,-77.0430,z14,Old Town Alexandria;VA,Alexandria (city),38.8048,-77.0430,z14,Old Town Alexandria;VA,Alexandria (city),38.8048,-77.0430,z14,Old Town Alexandria;VA,Alexandria (city),38.8048,-77.0430,z14,Old Town Alexandria
+Olde Towne San Diego|CA,San Diego,32.7549,-117.1970,z13,Old Town San Diego;CA,San Diego,32.7549,-117.1970,z13,Old Town San Diego;CA,San Diego,32.7549,-117.1970,z13,Old Town San Diego;CA,San Diego,32.7549,-117.1970,z13,Old Town San Diego
+Old Town Manassas|VA,Manassas (city),38.7510,-77.4720,z12;VA,Manassas (city),38.7510,-77.4720,z12;VA,Manassas (city),38.7510,-77.4720,z12;VA,Manassas (city),38.7510,-77.4720,z12
+Olde Towne Manassas|VA,Manassas (city),38.7510,-77.4720,z12,Old Town Manassas;VA,Manassas (city),38.7510,-77.4720,z12,Old Town Manassas;VA,Manassas (city),38.7510,-77.4720,z12,Old Town Manassas;VA,Manassas (city),38.7510,-77.4720,z12,Old Town Manassas
+Old Town Key West|FL,Monroe,24.5560,-81.8030,z12;FL,Monroe,24.5560,-81.8030,z12;FL,Monroe,24.5560,-81.8030,z12;FL,Monroe,24.5560,-81.8030,z12
+Olde Towne Key West|FL,Monroe,24.5560,-81.8030,z12,Old Town Key West;FL,Monroe,24.5560,-81.8030,z12,Old Town Key West;FL,Monroe,24.5560,-81.8030,z12,Old Town Key West;FL,Monroe,24.5560,-81.8030,z12,Old Town Key West
+Old Town Fairfax|VA,Fairfax (city),38.8462,-77.3064,z11;VA,Fairfax (city),38.8462,-77.3064,z11;VA,Fairfax (city),38.8462,-77.3064,z11;VA,Fairfax (city),38.8462,-77.3064,z11
+Olde Towne Fairfax|VA,Fairfax (city),38.8462,-77.3064,z11,Old Town Fairfax;VA,Fairfax (city),38.8462,-77.3064,z11,Old Town Fairfax;VA,Fairfax (city),38.8462,-77.3064,z11,Old Town Fairfax;VA,Fairfax (city),38.8462,-77.3064,z11,Old Town Fairfax
+Old Town Winchester|VA,Winchester (city),39.1840,-78.1640,z11;VA,Winchester (city),39.1840,-78.1640,z11;VA,Winchester (city),39.1840,-78.1640,z11;VA,Winchester (city),39.1840,-78.1640,z11
+Olde Towne Winchester|VA,Winchester (city),39.1840,-78.1640,z11,Old Town Winchester;VA,Winchester (city),39.1840,-78.1640,z11,Old Town Winchester;VA,Winchester (city),39.1840,-78.1640,z11,Old Town Winchester;VA,Winchester (city),39.1840,-78.1640,z11,Old Town Winchester
+Old Town Fredericksburg|VA,Fredericksburg (city),38.3018,-77.4592,z11;VA,Fredericksburg (city),38.3018,-77.4592,z11;VA,Fredericksburg (city),38.3018,-77.4592,z11;VA,Fredericksburg (city),38.3018,-77.4592,z11
+Olde Towne Fredericksburg|VA,Fredericksburg (city),38.3018,-77.4592,z11,Old Town Fredericksburg;VA,Fredericksburg (city),38.3018,-77.4592,z11,Old Town Fredericksburg;VA,Fredericksburg (city),38.3018,-77.4592,z11,Old Town Fredericksburg;VA,Fredericksburg (city),38.3018,-77.4592,z11,Old Town Fredericksburg
+Old Town Portsmouth|VA,Portsmouth (city),36.8360,-76.2990,z11;VA,Portsmouth (city),36.8360,-76.2990,z11;VA,Portsmouth (city),36.8360,-76.2990,z11;VA,Portsmouth (city),36.8360,-76.2990,z11
+Olde Towne Portsmouth|VA,Portsmouth (city),36.8360,-76.2990,z11,Old Town Portsmouth;VA,Portsmouth (city),36.8360,-76.2990,z11,Old Town Portsmouth;VA,Portsmouth (city),36.8360,-76.2990,z11,Old Town Portsmouth;VA,Portsmouth (city),36.8360,-76.2990,z11,Old Town Portsmouth
+Old Town Petersburg|VA,Petersburg (city),37.2320,-77.4040,z10;VA,Petersburg (city),37.2320,-77.4040,z10;VA,Petersburg (city),37.2320,-77.4040,z10;VA,Petersburg (city),37.2320,-77.4040,z10
+Olde Towne Petersburg|VA,Petersburg (city),37.2320,-77.4040,z10,Old Town Petersburg;VA,Petersburg (city),37.2320,-77.4040,z10,Old Town Petersburg;VA,Petersburg (city),37.2320,-77.4040,z10,Old Town Petersburg;VA,Petersburg (city),37.2320,-77.4040,z10,Old Town Petersburg
+Old South Mebane|NC,Alamance,36.0934,-79.2712,z9;NC,Alamance,36.0934,-79.2712,z9;NC,Alamance,36.0934,-79.2712,z9;NC,Alamance,36.0934,-79.2712,z9
+Old Neck|NC,Perquimans,36.1923,-76.4183,z9;NC,Perquimans,36.1923,-76.4183,z9;NC,Perquimans,36.1923,-76.4183,z9;NC,Perquimans,36.1923,-76.4183,z9
+Old Wilson|NC,Wilson,35.7305,-77.9115,z9;NC,Wilson,35.7305,-77.9115,z9;NC,Wilson,35.7305,-77.9115,z9;NC,Wilson,35.7305,-77.9115,z9
+Old Auburn|CA,Placer,38.8942,-121.0772,z9;CA,Placer,38.8942,-121.0772,z9;CA,Placer,38.8942,-121.0772,z9
+Old Pasadena|CA,Los Angeles,34.1457,-118.1509,z9;CA,Los Angeles,34.1457,-118.1509,z9;CA,Los Angeles,34.1457,-118.1509,z9
+Old Riverview|CA,Santa Cruz,36.9742,-121.9543,z9;CA,Santa Cruz,36.9742,-121.9543,z9;CA,Santa Cruz,36.9742,-121.9543,z9
+Old Sacramento|CA,Sacramento,38.5828,-121.5044,z9;CA,Sacramento,38.5828,-121.5044,z9;CA,Sacramento,38.5828,-121.5044,z9
+Old Towne Orange|CA,Orange,33.7876,-117.8510,z9;CA,Orange,33.7876,-117.8510,z9;CA,Orange,33.7876,-117.8510,z9
+Olema Valley Dairy Ranches|CA,Marin,38.0091,-122.7413,z9;CA,Marin,38.0091,-122.7413,z9;CA,Marin,38.0091,-122.7413,z9
+Old Woodley Park|DC,District of Columbia,38.9258,-77.0531,z9;DC,District of Columbia,38.9258,-77.0531,z9;DC,District of Columbia,38.9258,-77.0531,z9
+Old Fessenden Academy|FL,Marion,29.2805,-82.1917,z9;FL,Marion,29.2805,-82.1917,z9;FL,Marion,29.2805,-82.1917,z9
+Old Northwood|FL,Palm Beach,26.7415,-80.0545,z9;FL,Palm Beach,26.7415,-80.0545,z9;FL,Palm Beach,26.7415,-80.0545,z9
+Old Ortega|FL,Duval,30.2745,-81.7048,z9;FL,Duval,30.2745,-81.7048,z9;FL,Duval,30.2745,-81.7048,z9
+Old School Square|FL,Palm Beach,26.4637,-80.0729,z9;FL,Palm Beach,26.4637,-80.0729,z9;FL,Palm Beach,26.4637,-80.0729,z9
+Old Town Sebastian|FL,Indian River,27.8165,-80.4691,z9;FL,Indian River,27.8165,-80.4691,z9;FL,Indian River,27.8165,-80.4691,z9
+Old Chappaqua|NY,Westchester,41.1724,-73.7776,z9;NY,Westchester,41.1724,-73.7776,z9;NY,Westchester,41.1724,-73.7776,z9
+Old Fort Niagara-Colonial Niagara|NY,Niagara,43.2637,-79.0627,z9;NY,Niagara,43.2637,-79.0627,z9;NY,Niagara,43.2637,-79.0627,z9
+Old Homer Village|NY,Cortland,42.6365,-76.1803,z9;NY,Cortland,42.6365,-76.1803,z9;NY,Cortland,42.6365,-76.1803,z9
+Old Town Green|NY,Suffolk,40.8750,-73.4140,z9;NY,Suffolk,40.8750,-73.4140,z9;NY,Suffolk,40.8750,-73.4140,z9
+Old Town Hall|NY,Suffolk,40.8716,-73.4234,z9;NY,Suffolk,40.8716,-73.4234,z9;NY,Suffolk,40.8716,-73.4234,z9
+Old Kentucky Turnpike|VA,Tazewell,37.0889,-81.7635,z9;VA,Tazewell,37.0889,-81.7635,z9;VA,Tazewell,37.0889,-81.7635,z9
+Old Wythe|VA,Hampton (city),37.0035,-76.3658,z9;VA,Hampton (city),37.0035,-76.3658,z9;VA,Hampton (city),37.0035,-76.3658,z9

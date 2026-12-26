@@ -16,7 +16,7 @@ Onaka|SD,Faulk,45.1928,-99.4662,4
 Onalaska|AR,Ouachita,33.6701,-92.7402,x;TX,Polk,30.8057,-95.1163,12;WA,Lewis,46.5751,-122.7182,10;WI,La Crosse,43.8844,-91.2351,14
 Onamia|MN,Mille Lacs,46.0705,-93.6677,10
 Onan|VA,Nelson,37.9882,-78.8242,0
-Onancock|VA,Accomack,37.7118,-75.7491,10
+Onancock|VA,Accomack,37.7118,-75.7491,10;VA,Accomack,37.7117,-75.7464,z9;VA,Accomack,37.7117,-75.7464,z9;VA,Accomack,37.7117,-75.7464,z9
 Onapa|OK,McIntosh,35.4059,-95.5533,0
 Onarga|IL,Iroquois,40.7150,-88.0062,10
 Onativia|NY,Onondaga,42.8895,-76.0880,0
@@ -94,7 +94,7 @@ Ontarioville|IL,DuPage,41.9875,-88.1501,0
 Ontelaunee|PA,Berks,40.4170,-75.9444,0
 Ontelaunee Heights|PA,Berks,40.4536,-75.8944,0
 Onteo Beach|NY,Monroe,43.3564,-77.9103,0
-Onteora Park|NY,Greene,42.2201,-74.1354,0
+Onteora Park|NY,Greene,42.2201,-74.1354,0;NY,Greene,42.2146,-74.1467,z9;NY,Greene,42.2146,-74.1467,z9;NY,Greene,42.2146,-74.1467,z9
 Onton|KY,Webster,37.5550,-87.4369,9
 Ontonagon|MI,Ontonagon,46.8711,-89.3140,10
 Ontonagon County|MI,,47.022,-89.435,c
@@ -104,3 +104,9 @@ Onward|IN,Cass,40.6948,-86.1950,6;MS,Sharkey,32.7254,-90.9420,0
 Onway Lake|NH,Rockingham,43.0343,-71.2162,0
 Onycha|AL,Covington,31.2141,-86.2833,7
 Onyx|AR,Yell,34.8515,-93.4080,0;CA,Kern,35.6902,-118.2206,13
+Onondaga Community College|NY,Onondaga,43.0063,-76.1979,y13;NY,Onondaga,43.0063,-76.1979,y13;NY,Onondaga,43.0063,-76.1979,y13;NY,Onondaga,43.0063,-76.1979,y13
+ONU|OH,Hardin,40.7662,-83.8274,y11,Ohio Northern University;OH,Hardin,40.7662,-83.8274,y11,Ohio Northern University;OH,Hardin,40.7662,-83.8274,y11,Ohio Northern University;OH,Hardin,40.7662,-83.8274,y11,Ohio Northern University
+Oneida Downtown|NY,Madison,43.0954,-75.6519,z9;NY,Madison,43.0954,-75.6519,z9;NY,Madison,43.0954,-75.6519,z9
+Oneonta Downtown|NY,Otsego,42.4543,-75.0618,z9;NY,Otsego,42.4543,-75.0618,z9;NY,Otsego,42.4543,-75.0618,z9
+Onesquethaw Valley|NY,Albany,42.5557,-73.9038,z9;NY,Albany,42.5557,-73.9038,z9;NY,Albany,42.5557,-73.9038,z9
+Onondaga Highlands-Swaneola Heights|NY,Onondaga,43.0328,-76.1670,z9;NY,Onondaga,43.0328,-76.1670,z9;NY,Onondaga,43.0328,-76.1670,z9

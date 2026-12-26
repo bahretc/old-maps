@@ -127,7 +127,7 @@ Slim|OK,McCurtain,34.0843,-95.1044,0
 Slim Butte|SD,Oglala Lakota,43.0761,-102.8207,0
 Slineyville|CT,South Central Connecticut,41.3037,-72.9162,x
 Slinger|WI,Washington,43.3336,-88.2862,13
-Slingerlands|NY,Albany,42.6292,-73.8646,0
+Slingerlands|NY,Albany,42.6292,-73.8646,0;NY,Albany,42.6317,-73.8634,z9;NY,Albany,42.6317,-73.8634,z9;NY,Albany,42.6317,-73.8634,z9
 Slip-Up and Hitch|AR,Howard,34.2459,-93.9538,x
 Slippery Rock|PA,Butler,41.0640,-80.0564,12
 Slippery Rock Park|PA,Butler,41.0242,-80.0153,0
@@ -166,3 +166,4 @@ Slover|GA,Wayne,31.5538,-81.9401,0
 Sly Park|CA,El Dorado,38.7213,-120.5846,0
 Slyboro|NY,Washington,43.4120,-73.3318,0
 Slykerville|PA,Luzerne,40.9220,-75.9894,0
+Slippery Rock University of Pennsylvania|PA,Butler,41.0627,-80.0460,y13;PA,Butler,41.0627,-80.0460,y13;PA,Butler,41.0627,-80.0460,y13;PA,Butler,41.0627,-80.0460,y13

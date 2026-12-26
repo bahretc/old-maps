@@ -53,7 +53,7 @@ Smile|KY,Rowan,38.2576,-83.4902,0
 Smiley|GA,Long,31.9113,-81.8026,x;OH,Paulding,41.0775,-84.7941,x;PA,Fayette,39.8387,-79.8028,0;PA,Susquehanna,41.7806,-75.5874,0;TX,Gonzales,29.2677,-97.6358,9;VA,Lee,36.6926,-83.2874,0
 Smiley Crossroads|GA,Long,31.8633,-81.7671,0
 Smiley Heights|CA,San Bernardino,34.0314,-117.1917,0;LA,East Baton Rouge,30.4707,-91.1304,0
-Smiley Park|CA,San Bernardino,34.1983,-117.1275,0
+Smiley Park|CA,San Bernardino,34.1983,-117.1275,0;CA,San Bernardino,34.0509,-117.1831,z9;CA,San Bernardino,34.0509,-117.1831,z9;CA,San Bernardino,34.0509,-117.1831,z9
 Smileyville|KS,Butler,37.5197,-96.8809,0;MO,Marion,39.8670,-91.5629,0
 Smith|AL,Franklin,34.3715,-87.7189,x;AL,Tallapoosa,32.5262,-85.8147,0;AR,Union,33.1357,-92.6502,0;CA,Humboldt,40.3096,-123.7636,x;CA,Shasta,40.6046,-122.0542,0;FL,Hillsborough,27.8863,-82.0622,0;IN,LaPorte,41.7109,-86.6692,0;KY,Harlan,36.7359,-83.2593,0;KY,Jackson,37.4236,-83.9406,x;LA,Winn,31.9135,-92.4876,x;MD,Frederick,39.3204,-77.2722,0;MS,Covington,31.7571,-89.5698,0;MS,Lauderdale,32.4243,-88.4750,0;NC,Rowan,35.6913,-80.4287,x;NV,Lyon,38.8005,-119.3274,0;OH,Muskingum,39.8892,-81.8032,x;PA,Indiana,40.4484,-79.2359,0;SC,Berkeley,33.0579,-79.7698,0;SC,Chester,34.8213,-81.1154,0;TN,Henderson,35.8092,-88.5398,0;TX,Bell,31.0555,-97.3514,0;UT,Davis,40.9247,-111.8741,0
 Smith Acres|AL,Tuscaloosa,33.2415,-87.5997,0;NC,Rockingham,36.4943,-79.7895,0
@@ -109,7 +109,7 @@ Smithbrooke|MD,Calvert,38.6890,-76.6052,0
 Smithburg|MS,Pike,31.0285,-90.2904,0;NJ,Monmouth,40.2090,-74.3529,0;WV,Doddridge,39.2893,-80.7343,0
 Smithdale|AL,Cullman,34.2007,-86.8597,0;AR,Cross,35.2609,-90.5232,0;IL,Livingston,41.0848,-88.7751,0;MS,Amite,31.3396,-90.6829,0;OH,Harrison,40.3340,-81.1570,x;PA,Allegheny,40.2278,-79.7914,0;TX,Childress,34.5959,-100.1984,0
 Smithers|WV,Fayette,38.1812,-81.3071,9
-Smithfield|AL,Jefferson,33.5084,-86.8419,0;AL,Mobile,30.6619,-88.2117,0;IL,Fulton,40.4734,-90.2918,8;IN,Delaware,40.1700,-85.2686,0;KS,Graham,39.4811,-99.8262,0;KY,Henry,38.3867,-85.2569,7;KY,Oldham,38.3858,-85.2568,0;LA,West Baton Rouge,30.5455,-91.2946,0;ME,Somerset,44.6303,-69.8295,0;MO,Jasper,37.1689,-94.6030,0;NC,Johnston,35.5085,-78.3394,14;NE,Gosper,40.5725,-99.7423,6;NY,Dutchess,41.8856,-73.6001,0;OH,Jefferson,40.2709,-80.7815,0;PA,Fayette,39.8031,-79.8078,10;RI,Providence,41.9220,-71.5495,0;SC,Aiken,33.5268,-81.9751,0;SC,Greenwood,34.2171,-82.1365,0;TN,Monroe,35.2792,-84.2521,0;TX,Tarrant,32.8710,-97.2153,0;UT,Cache,41.8383,-111.8327,14;UT,Salt Lake,40.6772,-111.8258,0;VA,Isle of Wight,36.9824,-76.6311,13;VA,Radford (city),37.1162,-80.5734,0;VA,Russell,36.9365,-81.9665,0;WV,Wetzel,39.4995,-80.5618,7
+Smithfield|AL,Jefferson,33.5084,-86.8419,0;AL,Mobile,30.6619,-88.2117,0;IL,Fulton,40.4734,-90.2918,8;IN,Delaware,40.1700,-85.2686,0;KS,Graham,39.4811,-99.8262,0;KY,Henry,38.3867,-85.2569,7;KY,Oldham,38.3858,-85.2568,0;LA,West Baton Rouge,30.5455,-91.2946,0;ME,Somerset,44.6303,-69.8295,0;MO,Jasper,37.1689,-94.6030,0;NC,Johnston,35.5085,-78.3394,14;NE,Gosper,40.5725,-99.7423,6;NY,Dutchess,41.8856,-73.6001,0;OH,Jefferson,40.2709,-80.7815,0;PA,Fayette,39.8031,-79.8078,10;RI,Providence,41.9220,-71.5495,0;SC,Aiken,33.5268,-81.9751,0;SC,Greenwood,34.2171,-82.1365,0;TN,Monroe,35.2792,-84.2521,0;TX,Tarrant,32.8710,-97.2153,0;UT,Cache,41.8383,-111.8327,14;UT,Salt Lake,40.6772,-111.8258,0;VA,Isle of Wight,36.9824,-76.6311,13;VA,Radford (city),37.1162,-80.5734,0;VA,Russell,36.9365,-81.9665,0;WV,Wetzel,39.4995,-80.5618,7;VA,Isle of Wight,36.9815,-76.6320,z9;VA,Isle of Wight,36.9815,-76.6320,z9;VA,Isle of Wight,36.9815,-76.6320,z9
 Smithfield Acres|DE,Sussex,38.4734,-75.1969,0
 Smithfield Estates|PA,Delaware,39.8535,-75.5214,0
 Smithfields|SC,Pickens,34.8059,-82.5535,0
@@ -185,7 +185,7 @@ Smokey Hollow|VA,Goochland,37.7113,-77.7650,0
 Smokey Point|WA,Snohomish,48.1523,-122.1826,0
 Smoky|MD,Calvert,38.6465,-76.6508,0
 Smoky Corners|OH,Adams,39.0217,-83.3569,0
-Smoky Hollow|MO,Dent,37.6223,-91.6929,0
+Smoky Hollow|MO,Dent,37.6223,-91.6929,0;FL,Leon,30.4366,-84.2720,z9;FL,Leon,30.4366,-84.2720,z9;FL,Leon,30.4366,-84.2720,z9
 Smoky Junction|TN,Scott,36.2873,-84.3630,0
 Smoky Valley|KY,Carter,38.3587,-83.2052,0;KY,Lawrence,38.0914,-82.6156,x
 Smoky View Estates|TN,Blount,35.7637,-84.0391,0
@@ -214,3 +214,8 @@ Smyth County|VA,,36.844,-81.537,c
 Smyth Crossing|TX,Uvalde,29.1205,-99.8873,0
 Smythe|IN,Vanderburgh,37.9914,-87.4925,0
 Smyths|UT,Beaver,38.5639,-112.9911,0
+SMC|CA,Los Angeles,34.0170,-118.4698,y15,Santa Monica College;MI,Cass,41.9651,-86.0827,y11,Southwestern Michigan College;SC,Spartanburg,34.9551,-81.9709,y11,Spartanburg Methodist College;CA,Los Angeles,34.0170,-118.4698,y15,Santa Monica College;MI,Cass,41.9651,-86.0827,y11,Southwestern Michigan College;SC,Spartanburg,34.9551,-81.9709,y11,Spartanburg Methodist College;CA,Los Angeles,34.0170,-118.4698,y15,Santa Monica College;MI,Cass,41.9651,-86.0827,y11,Southwestern Michigan College;SC,Spartanburg,34.9551,-81.9709,y11,Spartanburg Methodist College;CA,Los Angeles,34.0170,-118.4698,y15,Santa Monica College;MI,Cass,41.9651,-86.0827,y11,Southwestern Michigan College;SC,Spartanburg,34.9551,-81.9709,y11,Spartanburg Methodist College
+SMCC|ME,Cumberland,43.6466,-70.2292,y13,Southern Maine Community College;MS,Pike,31.2951,-90.4433,y11,Southwest Mississippi Community College;ME,Cumberland,43.6466,-70.2292,y13,Southern Maine Community College;MS,Pike,31.2951,-90.4433,y11,Southwest Mississippi Community College;ME,Cumberland,43.6466,-70.2292,y13,Southern Maine Community College;MS,Pike,31.2951,-90.4433,y11,Southwest Mississippi Community College;ME,Cumberland,43.6466,-70.2292,y13,Southern Maine Community College;MS,Pike,31.2951,-90.4433,y11,Southwest Mississippi Community College
+SMCM|MD,St. Mary's,38.1880,-76.4310,y11,St. Mary's College of Maryland;MD,St. Mary's,38.1880,-76.4310,y11,St. Mary's College of Maryland;MD,St. Mary's,38.1880,-76.4310,y11,St. Mary's College of Maryland;MD,St. Mary's,38.1880,-76.4310,y11,St. Mary's College of Maryland
+Smith College|MA,Hampshire,42.3181,-72.6381,y11;MA,Hampshire,42.3181,-72.6381,y11;MA,Hampshire,42.3181,-72.6381,y11;MA,Hampshire,42.3181,-72.6381,y11
+SMU|TX,Dallas,32.8436,-96.7834,y14,Southern Methodist University;TX,Dallas,32.8436,-96.7834,y14,Southern Methodist University;TX,Dallas,32.8436,-96.7834,y14,Southern Methodist University;TX,Dallas,32.8436,-96.7834,y14,Southern Methodist University

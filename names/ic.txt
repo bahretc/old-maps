@@ -10,3 +10,6 @@ Iceland|CA,Nevada,39.3755,-120.0260,0
 Ickesburg|PA,Perry,40.4559,-77.3517,8
 Ico|AR,Grant,34.4576,-92.3515,x
 Iconium|IA,Appanoose,40.8914,-92.9552,0;MO,St. Clair,38.1059,-93.5447,0;OK,Logan,35.8692,-97.1878,0;TN,Cannon,35.7762,-86.0217,0
+ICC|IL,Tazewell,40.7072,-89.5249,y13,Illinois Central College;MS,Itawamba,34.2765,-88.4121,y13,Itawamba Community College;NC,Rutherford,35.3367,-81.9119,y11,Isothermal Community College;IL,Tazewell,40.7072,-89.5249,y13,Illinois Central College;MS,Itawamba,34.2765,-88.4121,y13,Itawamba Community College;NC,Rutherford,35.3367,-81.9119,y11,Isothermal Community College;IL,Tazewell,40.7072,-89.5249,y13,Illinois Central College;MS,Itawamba,34.2765,-88.4121,y13,Itawamba Community College;NC,Rutherford,35.3367,-81.9119,y11,Isothermal Community College;IL,Tazewell,40.7072,-89.5249,y13,Illinois Central College;MS,Itawamba,34.2765,-88.4121,y13,Itawamba Community College;NC,Rutherford,35.3367,-81.9119,y11,Isothermal Community College
+Icahn School of Medicine at Mount Sinai|NY,New York,40.7904,-73.9524,y11;NY,New York,40.7904,-73.9524,y11;NY,New York,40.7904,-73.9524,y11;NY,New York,40.7904,-73.9524,y11
+ICOHS College|CA,San Diego,32.7239,-117.1615,y8;CA,San Diego,32.7239,-117.1615,y8;CA,San Diego,32.7239,-117.1615,y8;CA,San Diego,32.7239,-117.1615,y8

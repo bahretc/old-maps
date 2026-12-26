@@ -34,7 +34,7 @@ Ogle County|IL,,42.043,-89.321,c
 Ogles|IL,St. Clair,38.5467,-90.0548,0;OH,Clinton,39.5406,-83.8316,x;TX,Lampasas,31.1433,-98.2903,x
 Oglesby|GA,Elbert,34.0757,-82.9671,0;IL,LaSalle,41.2953,-89.0595,12;OK,Washington,36.6265,-95.8567,0;TN,Davidson,36.0401,-86.7436,0;TX,Coryell,31.4185,-97.5072,9
 Oglesville|MO,Butler,36.5803,-90.3104,0
-Oglethorpe|GA,Macon,32.2938,-84.0610,10
+Oglethorpe|GA,Macon,32.2938,-84.0610,10;GA,DeKalb,33.8754,-84.3337,y11,Oglethorpe University;GA,DeKalb,33.8754,-84.3337,y11,Oglethorpe University;GA,DeKalb,33.8754,-84.3337,y11,Oglethorpe University;GA,DeKalb,33.8754,-84.3337,y11,Oglethorpe University
 Oglethorpe County|GA,,33.881,-83.081,c
 Oglethorpe Homes|GA,Bibb,32.8315,-83.6427,0;GA,Richmond,33.4696,-82.0004,0
 Oglethorpe Manor|GA,Glynn,31.2697,-81.4326,0
@@ -46,3 +46,6 @@ Ogontz|ME,Somerset,45.8203,-69.7131,0;MI,Delta,45.8683,-86.7910,0;OH,Erie,41.343
 Ogreeta|NC,Cherokee,35.1534,-84.1413,0
 Ogren|ME,Aroostook,46.9109,-68.0559,0
 Ogunquit|ME,York,43.2490,-70.5992,0
+Oglethorpe University|GA,DeKalb,33.8754,-84.3337,y11;GA,DeKalb,33.8754,-84.3337,y11;GA,DeKalb,33.8754,-84.3337,y11;GA,DeKalb,33.8754,-84.3337,y11
+Oglala Lakota College|SD,Oglala Lakota,43.3668,-102.2403,y11;SD,Oglala Lakota,43.3668,-102.2403,y11;SD,Oglala Lakota,43.3668,-102.2403,y11;SD,Oglala Lakota,43.3668,-102.2403,y11
+Ogeechee Technical College|GA,Bulloch,32.3958,-81.8185,y11;GA,Bulloch,32.3958,-81.8185,y11;GA,Bulloch,32.3958,-81.8185,y11;GA,Bulloch,32.3958,-81.8185,y11

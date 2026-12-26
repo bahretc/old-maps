@@ -1,3 +1,5 @@
 Ajax|LA,Natchitoches,31.8766,-93.3899,0;PA,Venango,41.3545,-79.7906,0;SD,Pennington,43.8975,-103.1819,0;VA,Pittsylvania,36.9810,-79.5770,0;WV,Mingo,37.8026,-82.3046,0
 Ajlune|WA,Lewis,46.5154,-122.4348,0
 Ajo|AZ,Pima,32.3717,-112.8607,14
+AJU|CA,Los Angeles,34.1282,-118.4717,y8,American Jewish University;CA,Los Angeles,34.1282,-118.4717,y8,American Jewish University;CA,Los Angeles,34.1282,-118.4717,y8,American Jewish University;CA,Los Angeles,34.1282,-118.4717,y8,American Jewish University
+AJR|NY,Westchester,40.9362,-73.9001,y8,Academy for Jewish Religion;NY,Westchester,40.9362,-73.9001,y8,Academy for Jewish Religion;NY,Westchester,40.9362,-73.9001,y8,Academy for Jewish Religion;NY,Westchester,40.9362,-73.9001,y8,Academy for Jewish Religion

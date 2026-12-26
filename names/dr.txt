@@ -14,7 +14,7 @@ Dragonville|VA,King and Queen,37.6974,-76.7780,0
 Dragoon|AZ,Cochise,32.0281,-110.0387,10
 Dragston|NJ,Cumberland,39.2657,-75.0721,0
 Drain|OR,Douglas,43.6587,-123.3187,10
-Drake|AZ,Mohave,35.0400,-114.1219,0;AZ,Yavapai,34.9814,-112.3763,0;CA,Santa Barbara,34.4705,-120.3038,0;CO,Larimer,40.4319,-105.3403,0;KY,Muhlenberg,37.2603,-87.0800,x;KY,Warren,36.8362,-86.4097,0;MO,Gasconade,38.4684,-91.4646,0;NC,Nash,36.0382,-77.8175,0;ND,McHenry,47.9242,-100.3724,8;OH,Muskingum,40.0209,-81.9924,0;OK,Murray,34.3979,-96.9508,0;PA,Mercer,41.1170,-80.1878,0;SC,Abbeville,34.3523,-82.3618,0;SC,Marlboro,34.4727,-79.6670,0
+Drake|AZ,Mohave,35.0400,-114.1219,0;AZ,Yavapai,34.9814,-112.3763,0;CA,Santa Barbara,34.4705,-120.3038,0;CO,Larimer,40.4319,-105.3403,0;KY,Muhlenberg,37.2603,-87.0800,x;KY,Warren,36.8362,-86.4097,0;MO,Gasconade,38.4684,-91.4646,0;NC,Nash,36.0382,-77.8175,0;ND,McHenry,47.9242,-100.3724,8;OH,Muskingum,40.0209,-81.9924,0;OK,Murray,34.3979,-96.9508,0;PA,Mercer,41.1170,-80.1878,0;SC,Abbeville,34.3523,-82.3618,0;SC,Marlboro,34.4727,-79.6670,0;IA,Polk,41.6013,-93.6522,y11,Drake University;IA,Polk,41.6013,-93.6522,y11,Drake University;IA,Polk,41.6013,-93.6522,y11,Drake University;IA,Polk,41.6013,-93.6522,y11,Drake University
 Drake Corner|ME,Waldo,44.2890,-69.0981,0
 Drake Crossing|OR,Marion,44.9260,-122.6559,0
 Drake Forest|TN,Hamilton,35.0323,-85.1413,0
@@ -37,7 +37,7 @@ Drakeville|CT,Northwest Hills,41.8551,-73.1573,0
 Drane|PA,Clearfield,40.8789,-78.2797,0;TX,Navarro,32.0449,-96.5875,0
 Dranesville|VA,Fairfax,39.0007,-77.3458,11
 Draneville|GA,Marion,32.2107,-84.4871,0
-Draper|AR,Bradley,33.6315,-92.1913,x;KY,Harlan,36.8606,-83.2038,0;NC,Rockingham,36.5179,-79.6934,x;OR,Jackson,42.3554,-123.1206,x;PA,Tioga,41.6567,-77.3683,0;SD,Jones,43.9261,-100.5404,5;UT,Salt Lake,40.5247,-111.8638,16;VA,Pulaski,37.0060,-80.7473,10;WI,Sawyer,45.8863,-90.8310,0
+Draper|AR,Bradley,33.6315,-92.1913,x;KY,Harlan,36.8606,-83.2038,0;NC,Rockingham,36.5179,-79.6934,x;OR,Jackson,42.3554,-123.1206,x;PA,Tioga,41.6567,-77.3683,0;SD,Jones,43.9261,-100.5404,5;UT,Salt Lake,40.5247,-111.8638,16;VA,Pulaski,37.0060,-80.7473,10;WI,Sawyer,45.8863,-90.8310,0;VA,Pulaski,37.0027,-80.7450,z9;VA,Pulaski,37.0027,-80.7450,z9;VA,Pulaski,37.0027,-80.7450,z9
 Draper Oaks|UT,Salt Lake,40.5272,-111.8391,0
 Draper Old Farm|UT,Salt Lake,40.5094,-111.8863,0
 Drapers Crossroads|TN,Macon,36.5120,-85.9089,0
@@ -98,7 +98,7 @@ Drews Valley|OR,Lake,42.2277,-120.6927,x
 Drewsey|OR,Harney,43.8065,-118.3774,0
 Drewsville|NH,Cheshire,43.1281,-72.3920,0
 Drewville Heights|NY,Putnam,41.3920,-73.6360,0
-Drexel|FL,Pasco,28.2428,-82.4598,0;MD,Harford,39.5540,-76.3725,0;MO,Cass,38.4795,-94.6086,10;MT,Mineral,47.3266,-115.2526,0;NC,Burke,35.7579,-81.6043,11;OH,Montgomery,39.7464,-84.2866,10
+Drexel|FL,Pasco,28.2428,-82.4598,0;MD,Harford,39.5540,-76.3725,0;MO,Cass,38.4795,-94.6086,10;MT,Mineral,47.3266,-115.2526,0;NC,Burke,35.7579,-81.6043,11;OH,Montgomery,39.7464,-84.2866,10;PA,Philadelphia,39.9552,-75.1901,y15,Drexel University;PA,Philadelphia,39.9552,-75.1901,y15,Drexel University;PA,Philadelphia,39.9552,-75.1901,y15,Drexel University;PA,Philadelphia,39.9552,-75.1901,y15,Drexel University
 Drexel Corner|KS,Miami,38.4764,-94.6766,0
 Drexel Estate|IL,Cook,41.7756,-87.6714,0
 Drexel Estates|MD,Anne Arundel,39.1051,-76.5969,0
@@ -139,7 +139,7 @@ Dripping Spring|KY,Logan,36.7477,-86.9719,x
 Dripping Springs|AL,Cullman,34.2423,-87.0045,0;AR,Crawford,35.5331,-94.3983,0;AR,Garland,34.5348,-92.9818,x;AZ,Gila,33.1049,-110.7549,12;OK,Carter,34.1870,-97.0383,0;OK,Delaware,36.1740,-94.6722,10;TX,Hays,30.1902,-98.0867,13
 Driscoll|LA,Bienville,32.4146,-92.8949,x;ND,Burleigh,46.8442,-100.1415,9;PA,Cambria,40.5295,-78.6622,0;TX,Nueces,27.6745,-97.7486,9
 Driskolls|GA,Carroll,33.7337,-84.9608,0
-Driver|AR,Mississippi,35.6123,-90.0120,0;MD,Howard,39.3382,-76.8941,0;VA,Suffolk (city),36.8232,-76.5024,0
+Driver|AR,Mississippi,35.6123,-90.0120,0;MD,Howard,39.3382,-76.8941,0;VA,Suffolk (city),36.8232,-76.5024,0;VA,Suffolk (city),36.8255,-76.5025,z9;VA,Suffolk (city),36.8255,-76.5025,z9;VA,Suffolk (city),36.8255,-76.5025,z9
 Drivers|IL,Jefferson,38.3306,-88.9931,0
 Drivers Store|NC,Wilson,35.6965,-77.8183,0
 Dromgold|PA,Perry,40.3462,-77.1916,0
@@ -157,7 +157,7 @@ Druce Lake|IL,Lake,42.3717,-88.0026,0
 Druecker|WI,Ozaukee,43.4400,-87.8712,0
 Druid|VA,Southampton,36.7152,-77.1447,x
 Druid Hill Park|MD,Wicomico,38.3460,-75.6130,0
-Druid Hills|AL,Montgomery,32.3326,-86.2880,0;AL,Tuscaloosa,33.2015,-87.4906,0;FL,Hillsborough,28.0307,-82.4099,0;GA,DeKalb,33.7804,-84.3360,11;KY,Jefferson,38.2637,-85.6616,8;NC,Henderson,35.3321,-82.4729,0;NC,Mecklenburg,35.2596,-80.8331,0;PA,Luzerne,41.3295,-75.9635,0;SC,Greenwood,34.2298,-82.1854,0;TN,Cumberland,36.0023,-84.8772,0;VA,Danville (city),36.5612,-79.4200,0;VA,James City,37.2501,-76.7416,0
+Druid Hills|AL,Montgomery,32.3326,-86.2880,0;AL,Tuscaloosa,33.2015,-87.4906,0;FL,Hillsborough,28.0307,-82.4099,0;GA,DeKalb,33.7804,-84.3360,11;KY,Jefferson,38.2637,-85.6616,8;NC,Henderson,35.3321,-82.4729,0;NC,Mecklenburg,35.2596,-80.8331,0;PA,Luzerne,41.3295,-75.9635,0;SC,Greenwood,34.2298,-82.1854,0;TN,Cumberland,36.0023,-84.8772,0;VA,Danville (city),36.5612,-79.4200,0;VA,James City,37.2501,-76.7416,0;NC,Henderson,35.3305,-82.4709,z9;NC,Henderson,35.3305,-82.4709,z9;NC,Henderson,35.3305,-82.4709,z9;NC,Henderson,35.3305,-82.4709,z9
 Druid Oaks|GA,Glynn,31.1558,-81.3834,0
 Druid Park|FL,Seminole,28.7769,-81.2770,0
 Drum|CA,Placer,39.2491,-120.7535,x;KY,Pulaski,37.0937,-84.4802,0;MO,Bollinger,37.1887,-89.8937,0
@@ -212,7 +212,7 @@ Dry Wood|KS,Crawford,37.6598,-94.7127,0
 Dryad|WA,Lewis,46.6368,-123.2513,0
 Drybranch|MD,Harford,39.6637,-76.5433,0
 Dryburg|MI,Chippewa,46.2106,-84.6773,0;VA,Halifax,36.7312,-78.7217,0
-Dryden|AR,Craighead,35.8342,-90.9090,0;ID,Idaho,46.1360,-116.2015,0;ME,Franklin,44.5867,-70.2098,0;MI,Lapeer,42.9461,-83.1238,10;MO,Ripley,36.6812,-90.7479,x;NY,Tompkins,42.4909,-76.2972,11;OR,Josephine,42.2696,-123.5373,0;TX,Terrell,30.0446,-102.1146,0;VA,Lee,36.7776,-82.9416,12;WA,Chelan,47.5412,-120.5609,0
+Dryden|AR,Craighead,35.8342,-90.9090,0;ID,Idaho,46.1360,-116.2015,0;ME,Franklin,44.5867,-70.2098,0;MI,Lapeer,42.9461,-83.1238,10;MO,Ripley,36.6812,-90.7479,x;NY,Tompkins,42.4909,-76.2972,11;OR,Josephine,42.2696,-123.5373,0;TX,Terrell,30.0446,-102.1146,0;VA,Lee,36.7776,-82.9416,12;WA,Chelan,47.5412,-120.5609,0;NY,Tompkins,42.4891,-76.2958,z9;NY,Tompkins,42.4891,-76.2958,z9;NY,Tompkins,42.4891,-76.2958,z9
 Dryden Crossing|TX,Terrell,29.8110,-102.1482,0
 Dryden Estates|KY,Lyon,36.9428,-87.9956,0
 Drydock|KY,Anderson,37.9887,-85.0225,0
@@ -228,3 +228,11 @@ Drysdale Hills|NC,Henderson,35.3243,-82.6007,0
 Drytown|CA,Amador,38.4410,-120.8544,11;PA,Cumberland,40.2201,-77.1414,0;PA,Lancaster,39.8609,-76.2925,0;VA,Tazewell,37.1473,-81.4918,0
 Dryville|PA,Berks,40.4643,-75.7496,10
 Drywood|WI,Chippewa,45.0483,-91.1682,0
+Drake State|AL,Madison,34.7719,-86.5729,y11,J. F. Drake State Community and Technical College;AL,Madison,34.7719,-86.5729,y11,J. F. Drake State Community and Technical College;AL,Madison,34.7719,-86.5729,y11,J. F. Drake State Community and Technical College;AL,Madison,34.7719,-86.5729,y11,J. F. Drake State Community and Technical College
+Drake University|IA,Polk,41.6013,-93.6522,y11;IA,Polk,41.6013,-93.6522,y11;IA,Polk,41.6013,-93.6522,y11;IA,Polk,41.6013,-93.6522,y11
+Drury University|MO,Greene,37.2197,-93.2862,y11;MO,Greene,37.2197,-93.2862,y11;MO,Greene,37.2197,-93.2862,y11;MO,Greene,37.2197,-93.2862,y11
+Drew University|NJ,Morris,40.7618,-74.4246,y11;NJ,Morris,40.7618,-74.4246,y11;NJ,Morris,40.7618,-74.4246,y11;NJ,Morris,40.7618,-74.4246,y11
+Drexel University|PA,Philadelphia,39.9552,-75.1901,y15;PA,Philadelphia,39.9552,-75.1901,y15;PA,Philadelphia,39.9552,-75.1901,y15;PA,Philadelphia,39.9552,-75.1901,y15
+Dragon Rises College of Oriental Medicine|FL,Manatee,27.4196,-82.5751,y8;FL,Manatee,27.4196,-82.5751,y8;FL,Manatee,27.4196,-82.5751,y8;FL,Manatee,27.4196,-82.5751,y8
+Dragon Rises College|FL,Manatee,27.4196,-82.5751,y8,Dragon Rises College of Oriental Medicine;FL,Manatee,27.4196,-82.5751,y8,Dragon Rises College of Oriental Medicine;FL,Manatee,27.4196,-82.5751,y8,Dragon Rises College of Oriental Medicine;FL,Manatee,27.4196,-82.5751,y8,Dragon Rises College of Oriental Medicine
+Drury University-College of Continuing Professional Studies|MO,Greene,37.2197,-93.2862,y8;MO,Greene,37.2197,-93.2862,y8;MO,Greene,37.2197,-93.2862,y8;MO,Greene,37.2197,-93.2862,y8

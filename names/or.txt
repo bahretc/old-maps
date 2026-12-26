@@ -16,7 +16,7 @@ Oramel|NY,Allegany,42.3662,-78.1356,0
 Oran|FL,Hillsborough,28.0063,-82.4059,0;GA,Murray,34.7931,-84.7674,0;IA,Fayette,42.7014,-92.0746,0;MO,Scott,37.0851,-89.6554,10;NY,Onondaga,42.9781,-75.9330,0;OH,Shelby,40.2912,-84.3216,0;TX,Palo Pinto,32.9626,-98.1598,0
 Oranda|VA,Shenandoah,39.0276,-78.3333,0
 Orander Park|VA,Roanoke,37.2337,-80.0248,0
-Orange|AL,Franklin,34.3576,-87.5534,0;CA,Orange,33.7878,-117.8531,17;CT,South Central Connecticut,41.2784,-73.0257,13;FL,Liberty,30.2277,-85.0249,0;GA,Cherokee,34.2557,-84.3413,0;IA,Black Hawk,42.4258,-92.3566,0;IL,Clark,39.2067,-87.8214,0;IN,Fayette,39.5842,-85.2991,0;MA,Franklin,42.5904,-72.3098,12;MO,Lawrence,37.0451,-93.7169,0;MS,Franklin,31.5277,-91.0726,0;MS,Jasper,32.0951,-88.9206,0;NC,Sampson,35.1296,-78.5222,0;NH,Grafton,43.6545,-71.9715,0;NJ,Essex,40.7707,-74.2326,0;NM,Doña Ana,31.8609,-106.6361,0;OH,Coshocton,40.2881,-81.6829,0;OH,Cuyahoga,41.4498,-81.4807,12;OH,Delaware,40.1742,-83.0080,0;PA,Luzerne,41.3887,-75.8935,0;TX,Orange,30.0930,-93.7366,14;VA,Orange,38.2454,-78.1108,12;VT,Orange,44.1484,-72.4026,0
+Orange|AL,Franklin,34.3576,-87.5534,0;CA,Orange,33.7878,-117.8531,17;CT,South Central Connecticut,41.2784,-73.0257,13;FL,Liberty,30.2277,-85.0249,0;GA,Cherokee,34.2557,-84.3413,0;IA,Black Hawk,42.4258,-92.3566,0;IL,Clark,39.2067,-87.8214,0;IN,Fayette,39.5842,-85.2991,0;MA,Franklin,42.5904,-72.3098,12;MO,Lawrence,37.0451,-93.7169,0;MS,Franklin,31.5277,-91.0726,0;MS,Jasper,32.0951,-88.9206,0;NC,Sampson,35.1296,-78.5222,0;NH,Grafton,43.6545,-71.9715,0;NJ,Essex,40.7707,-74.2326,0;NM,Doña Ana,31.8609,-106.6361,0;OH,Coshocton,40.2881,-81.6829,0;OH,Cuyahoga,41.4498,-81.4807,12;OH,Delaware,40.1742,-83.0080,0;PA,Luzerne,41.3887,-75.8935,0;TX,Orange,30.0930,-93.7366,14;VA,Orange,38.2454,-78.1108,12;VT,Orange,44.1484,-72.4026,0;VA,Orange,38.2447,-78.1114,z9;VA,Orange,38.2447,-78.1114,z9;VA,Orange,38.2447,-78.1114,z9
 Orange Acres Colonia|TX,Jim Wells,27.9414,-97.9422,0
 Orange Avenue Junction|CA,Los Angeles,34.0925,-117.9431,0
 Orange Beach|AL,Baldwin,30.2944,-87.5736,13
@@ -27,9 +27,9 @@ Orange Blossom Estates Colonia|TX,Jim Wells,27.9503,-97.9622,0
 Orange Blossom Hills|FL,Marion,28.9953,-82.0006,0
 Orange Blossom Hills South|FL,Lake,28.9283,-81.9481,0
 Orange Center|OH,Cuyahoga,41.4620,-81.4382,0
-Orange City|FL,Volusia,28.9489,-81.2987,14;IA,Sioux,43.0072,-96.0584,13
+Orange City|FL,Volusia,28.9489,-81.2987,14;IA,Sioux,43.0072,-96.0584,13;FL,Volusia,28.9494,-81.2986,z9;FL,Volusia,28.9494,-81.2986,z9;FL,Volusia,28.9494,-81.2986,z9
 Orange City Hills|FL,Volusia,28.9289,-81.2962,0
-Orange County|CA,,33.677,-117.777,c;FL,,28.514,-81.324,c;IN,,38.542,-86.495,c;NC,,36.061,-79.121,c;NY,,41.402,-74.306,c;TX,,30.121,-93.894,c;VA,,38.246,-78.014,c;VT,,44.006,-72.377,c
+Orange County|CA,,33.677,-117.777,c;FL,,28.514,-81.324,c;IN,,38.542,-86.495,c;NC,,36.061,-79.121,c;NY,,41.402,-74.306,c;TX,,30.121,-93.894,c;VA,,38.246,-78.014,c;VT,,44.006,-72.377,c;CA,Orange,33.8762,-117.8857,y11,Hope International University;CA,Orange,33.8762,-117.8857,y11,Hope International University;CA,Orange,33.8762,-117.8857,y11,Hope International University;CA,Orange,33.8762,-117.8857,y11,Hope International University
 Orange Court|FL,Hillsborough,28.0311,-82.1319,0
 Orange Cove|CA,Fresno,36.6244,-119.3137,13
 Orange Crest|FL,Hillsborough,28.0264,-82.0675,0
@@ -174,7 +174,7 @@ Oregon City|CA,Butte,39.5938,-121.5294,0;OR,Clackamas,45.3573,-122.6068,15
 Oregon Corners|OH,Summit,41.1664,-81.4048,0
 Oregon County|MO,,36.687,-91.403,c
 Oregon Gardens|VA,Portsmouth (city),36.8204,-76.3497,0
-Oregon Hill|NC,Rockingham,36.4485,-79.6370,0;PA,Lycoming,41.5242,-77.3069,0
+Oregon Hill|NC,Rockingham,36.4485,-79.6370,0;PA,Lycoming,41.5242,-77.3069,0;VA,Richmond (city),37.5403,-77.4517,z9;VA,Richmond (city),37.5403,-77.4517,z9;VA,Richmond (city),37.5403,-77.4517,z9
 Oregon House|CA,Yuba,39.3563,-121.2791,0
 Oregon Shores|OR,Klamath,42.5380,-121.9207,9
 Oregonia|OH,Warren,39.4509,-84.0960,0
@@ -208,7 +208,7 @@ Oriana|TX,Stonewall,33.1809,-100.4454,x;VA,Newport News (city),37.1338,-76.5250,
 Orianna|GA,Treutlen,32.4741,-82.6451,0
 Orick|CA,Humboldt,41.2868,-124.0598,12
 Orico|GA,Jeff Davis,31.9488,-82.5193,x
-Orient|IA,Adair,41.2030,-94.4147,9;IL,Franklin,37.9184,-88.9776,8;ME,Aroostook,45.8170,-67.8400,0;NY,Suffolk,41.1390,-72.3034,12;OH,Pickaway,39.8046,-83.1530,7;OR,Multnomah,45.4673,-122.3526,9;PA,Fayette,39.9512,-79.8539,0;SD,Faulk,44.9003,-99.0893,6;TX,Nolan,32.5104,-100.4054,0;TX,Tom Green,31.6568,-100.3318,0;WA,Ferry,48.8660,-118.2028,8
+Orient|IA,Adair,41.2030,-94.4147,9;IL,Franklin,37.9184,-88.9776,8;ME,Aroostook,45.8170,-67.8400,0;NY,Suffolk,41.1390,-72.3034,12;OH,Pickaway,39.8046,-83.1530,7;OR,Multnomah,45.4673,-122.3526,9;PA,Fayette,39.9512,-79.8539,0;SD,Faulk,44.9003,-99.0893,6;TX,Nolan,32.5104,-100.4054,0;TX,Tom Green,31.6568,-100.3318,0;WA,Ferry,48.8660,-118.2028,8;NY,Suffolk,41.1393,-72.3026,z9;NY,Suffolk,41.1393,-72.3026,z9;NY,Suffolk,41.1393,-72.3026,z9
 Orient Heights|MA,Suffolk,42.3876,-71.0037,0
 Orient Hill|WV,Greenbrier,38.0282,-80.7259,0
 Orient Park|FL,Hillsborough,27.9725,-82.3729,0
@@ -246,7 +246,7 @@ Orland Colony|SD,McCook,43.8205,-97.2015,8
 Orland Hills|IL,Cook,41.5853,-87.8431,13
 Orland Park|IL,Cook,41.6303,-87.8539,16
 Orlando|AR,Cleveland,33.7198,-92.1413,0;FL,Orange,28.5383,-81.3792,18;KY,Rockcastle,37.3729,-84.2680,0;NC,Macon,35.0034,-83.3793,0;NY,Cattaraugus,42.3045,-78.7161,0;OK,Logan,36.1489,-97.3781,7;VA,Prince William,38.6513,-77.4890,0;VA,Suffolk (city),36.7168,-76.5763,0;WV,Braxton,38.8712,-80.5937,0
-Orlean|VA,Fauquier,38.7526,-77.9639,0
+Orlean|VA,Fauquier,38.7526,-77.9639,0;VA,Fauquier,38.7522,-77.9616,z9;VA,Fauquier,38.7522,-77.9616,z9;VA,Fauquier,38.7522,-77.9616,z9
 Orleander Estates Colonia|TX,Hidalgo,26.2715,-98.4172,0
 Orleans|CA,Humboldt,41.3015,-123.5412,0;GA,Rockdale,33.6273,-84.0869,x;IA,Appanoose,40.7256,-92.6574,0;IA,Dickinson,43.4472,-95.0925,9;IL,Morgan,39.7237,-90.0796,0;IN,Orange,38.6617,-86.4517,11;MA,Barnstable,41.7898,-69.9897,11;MI,Ionia,43.0686,-85.1350,0;MN,Kittson,48.9261,-96.9367,0;MO,Polk,37.5223,-93.5191,x;NC,Lincoln,35.4699,-81.4026,0;NE,Harlan,40.1292,-99.4554,8;NY,Ontario,42.9187,-77.1144,0;VT,Orleans,44.8167,-72.2329,10
 Orleans County|NY,,43.382,-78.230,c;VT,,44.829,-72.243,c
@@ -359,3 +359,22 @@ Orwigsburg|PA,Schuylkill,40.6548,-76.1008,12
 Orwin|PA,Schuylkill,40.5840,-76.5327,9
 Orwood|CA,Contra Costa,37.9399,-121.5688,0
 Orysa|TN,Lauderdale,35.6223,-89.4979,0
+Orange Coast College|CA,Orange,33.6693,-117.9091,y14;CA,Orange,33.6693,-117.9091,y14;CA,Orange,33.6693,-117.9091,y14;CA,Orange,33.6693,-117.9091,y14
+Orange County Community College|NY,Orange,41.4386,-74.4260,y13;NY,Orange,41.4386,-74.4260,y13;NY,Orange,41.4386,-74.4260,y13;NY,Orange,41.4386,-74.4260,y13
+Oral Roberts University|OK,Tulsa,36.0491,-95.9525,y13;OK,Tulsa,36.0491,-95.9525,y13;OK,Tulsa,36.0491,-95.9525,y13;OK,Tulsa,36.0491,-95.9525,y13
+ORU|OK,Tulsa,36.0491,-95.9525,y13,Oral Roberts University;OK,Tulsa,36.0491,-95.9525,y13,Oral Roberts University;OK,Tulsa,36.0491,-95.9525,y13,Oral Roberts University;OK,Tulsa,36.0491,-95.9525,y13,Oral Roberts University
+ORJC|OK,Oklahoma,35.4437,-97.4141,y13,Rose State College;OK,Oklahoma,35.4437,-97.4141,y13,Rose State College;OK,Oklahoma,35.4437,-97.4141,y13,Rose State College;OK,Oklahoma,35.4437,-97.4141,y13,Rose State College
+Oregon Health & Science University|OR,Multnomah,45.4988,-122.6861,y11;OR,Multnomah,45.4988,-122.6861,y11;OR,Multnomah,45.4988,-122.6861,y11;OR,Multnomah,45.4988,-122.6861,y11
+Oregon Health and Sciences University|OR,Multnomah,45.4988,-122.6861,y11,Oregon Health & Science University;OR,Multnomah,45.4988,-122.6861,y11,Oregon Health & Science University;OR,Multnomah,45.4988,-122.6861,y11,Oregon Health & Science University;OR,Multnomah,45.4988,-122.6861,y11,Oregon Health & Science University
+Oregon Institute of Technology|OR,Klamath,42.2572,-121.7852,y13;OR,Klamath,42.2572,-121.7852,y13;OR,Klamath,42.2572,-121.7852,y13;OR,Klamath,42.2572,-121.7852,y13
+Oregon Tech|OR,Klamath,42.2572,-121.7852,y13,Oregon Institute of Technology;OR,Klamath,42.2572,-121.7852,y13,Oregon Institute of Technology;OR,Klamath,42.2572,-121.7852,y13,Oregon Institute of Technology;OR,Klamath,42.2572,-121.7852,y13,Oregon Institute of Technology
+Oregon State University|OR,Benton,44.5639,-123.2747,y15;OR,Benton,44.5639,-123.2747,y15;OR,Benton,44.5639,-123.2747,y15;OR,Benton,44.5639,-123.2747,y15
+Orleans Technical College|PA,Philadelphia,40.0903,-75.0113,y8;PA,Philadelphia,40.0903,-75.0113,y8;PA,Philadelphia,40.0903,-75.0113,y8;PA,Philadelphia,40.0903,-75.0113,y8
+Orangeburg Calhoun Technical College|SC,Orangeburg,33.5448,-80.8293,y11;SC,Orangeburg,33.5448,-80.8293,y11;SC,Orangeburg,33.5448,-80.8293,y11;SC,Orangeburg,33.5448,-80.8293,y11
+Oregon College of Oriental Medicine|OR,Multnomah,45.5241,-122.6711,y8;OR,Multnomah,45.5241,-122.6711,y8;OR,Multnomah,45.5241,-122.6711,y8;OR,Multnomah,45.5241,-122.6711,y8
+Oregon Coast Community College|OR,Lincoln,44.6031,-124.0470,y8;OR,Lincoln,44.6031,-124.0470,y8;OR,Lincoln,44.6031,-124.0470,y8;OR,Lincoln,44.6031,-124.0470,y8
+Oregon State University at Cascades Campus|OR,Deschutes,44.0428,-121.3337,y11;OR,Deschutes,44.0428,-121.3337,y11;OR,Deschutes,44.0428,-121.3337,y11;OR,Deschutes,44.0428,-121.3337,y11
+Oregon State University-Cascades Campus|OR,Deschutes,44.0428,-121.3337,y11,Oregon State University at Cascades Campus;OR,Deschutes,44.0428,-121.3337,y11,Oregon State University at Cascades Campus;OR,Deschutes,44.0428,-121.3337,y11,Oregon State University at Cascades Campus;OR,Deschutes,44.0428,-121.3337,y11,Oregon State University at Cascades Campus
+Orange Heights-Barnhart Tracts|CA,Los Angeles,34.1632,-118.1393,z9;CA,Los Angeles,34.1632,-118.1393,z9;CA,Los Angeles,34.1632,-118.1393,z9
+Orleans County Courthouse|NY,Orleans,43.2459,-78.1930,z9;NY,Orleans,43.2459,-78.1930,z9;NY,Orleans,43.2459,-78.1930,z9
+Orenda/SP-26|VA,Prince William,38.5650,-77.3631,z9;VA,Prince William,38.5650,-77.3631,z9;VA,Prince William,38.5650,-77.3631,z9

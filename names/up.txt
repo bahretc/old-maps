@@ -193,7 +193,7 @@ Upper Witter Gulch|CO,Clear Creek,39.6602,-105.4280,9
 Upper Zion|VA,Caroline,38.0654,-77.2430,0
 Upperco|MD,Baltimore,39.5629,-76.8353,0
 Upperglade|WV,Webster,38.4093,-80.5068,0
-Upperville|NY,Chenango,42.7003,-75.6152,0;VA,Fauquier,38.9940,-77.8847,8
+Upperville|NY,Chenango,42.7003,-75.6152,0;VA,Fauquier,38.9940,-77.8847,8;VA,Fauquier,38.9920,-77.8818,z9;VA,Fauquier,38.9920,-77.8818,z9;VA,Fauquier,38.9920,-77.8818,z9
 Upright|VA,Essex,37.8099,-76.8377,0
 Upsal|PA,Philadelphia,40.0448,-75.1980,0
 Upsala|MN,Morrison,45.8108,-94.5714,9
@@ -209,3 +209,18 @@ Upton County|TX,,31.369,-102.043,c
 Uptonville|GA,Charlton,30.8997,-82.0682,0;NY,Monroe,43.2031,-77.6447,0;TN,Madison,35.4548,-88.9790,0
 Uptown|IL,Cook,41.9817,-87.6598,0;PA,Allegheny,40.4359,-79.9956,0
 Upward|NC,Henderson,35.2965,-82.3865,0
+U. Pacific|CA,San Joaquin,37.9814,-121.3123,y13,University of the Pacific;CA,San Joaquin,37.9814,-121.3123,y13,University of the Pacific;CA,San Joaquin,37.9814,-121.3123,y13,University of the Pacific;CA,San Joaquin,37.9814,-121.3123,y13,University of the Pacific
+Upper Iowa University|IA,Fayette,42.8383,-91.7995,y11;IA,Fayette,42.8383,-91.7995,y11;IA,Fayette,42.8383,-91.7995,y11;IA,Fayette,42.8383,-91.7995,y11
+UPIKE|KY,Pike,37.4792,-82.5211,y11,University of Pikeville;KY,Pike,37.4792,-82.5211,y11,University of Pikeville;KY,Pike,37.4792,-82.5211,y11,University of Pikeville;KY,Pike,37.4792,-82.5211,y11,University of Pikeville
+Upstate Medical University|NY,Onondaga,43.0418,-76.1400,y11;NY,Onondaga,43.0418,-76.1400,y11;NY,Onondaga,43.0418,-76.1400,y11;NY,Onondaga,43.0418,-76.1400,y11
+Upstate Medical|NY,Onondaga,43.0418,-76.1400,y11,Upstate Medical University;NY,Onondaga,43.0418,-76.1400,y11,Upstate Medical University;NY,Onondaga,43.0418,-76.1400,y11,Upstate Medical University;NY,Onondaga,43.0418,-76.1400,y11,Upstate Medical University
+Upstate|NY,Onondaga,43.0418,-76.1400,y11,Upstate Medical University;NY,Onondaga,43.0418,-76.1400,y11,Upstate Medical University;NY,Onondaga,43.0418,-76.1400,y11,Upstate Medical University;NY,Onondaga,43.0418,-76.1400,y11,Upstate Medical University
+Upstate Medical Center|NY,Onondaga,43.0418,-76.1400,y11,Upstate Medical University;NY,Onondaga,43.0418,-76.1400,y11,Upstate Medical University;NY,Onondaga,43.0418,-76.1400,y11,Upstate Medical University;NY,Onondaga,43.0418,-76.1400,y11,Upstate Medical University
+U-Penn|PA,Philadelphia,39.9509,-75.1939,y15,University of Pennsylvania;PA,Philadelphia,39.9509,-75.1939,y15,University of Pennsylvania;PA,Philadelphia,39.9509,-75.1939,y15,University of Pennsylvania;PA,Philadelphia,39.9509,-75.1939,y15,University of Pennsylvania
+Uptown Lexington|NC,Davidson,35.8235,-80.2540,z9;NC,Davidson,35.8235,-80.2540,z9;NC,Davidson,35.8235,-80.2540,z9;NC,Davidson,35.8235,-80.2540,z9
+Uptown Suburbs|NC,Guilford,35.9708,-80.0232,z9;NC,Guilford,35.9708,-80.0232,z9;NC,Guilford,35.9708,-80.0232,z9;NC,Guilford,35.9708,-80.0232,z9
+Upper Town Creek|NC,Wilson,35.7972,-77.7557,z9;NC,Wilson,35.7972,-77.7557,z9;NC,Wilson,35.7972,-77.7557,z9;NC,Wilson,35.7972,-77.7557,z9
+Upper East Side|NY,New York,40.7712,-73.9614,z9;NY,New York,40.7699,-73.9662,z9;NY,New York,40.7699,-73.9662,z9;NY,New York,40.7699,-73.9662,z9
+Upper West Side/Central Park West|NY,New York,40.7816,-73.9753,z9;NY,New York,40.7816,-73.9753,z9;NY,New York,40.7816,-73.9753,z9;NY,New York,40.7816,-73.9753,z9
+Uptown Tenderloin|CA,San Francisco,37.7866,-122.4194,z9;CA,San Francisco,37.7866,-122.4194,z9;CA,San Francisco,37.7866,-122.4194,z9
+Uptown-Parker-Gray|VA,Alexandria (city),38.8105,-77.0513,z9;VA,Alexandria (city),38.8105,-77.0513,z9;VA,Alexandria (city),38.8105,-77.0513,z9

@@ -106,7 +106,7 @@ Ament Corners|IL,Kendall,41.5973,-88.4359,0
 Amerene|TN,Blount,35.7659,-83.8968,x
 America|AL,Walker,33.7379,-87.2525,0;IL,Pulaski,37.1384,-89.1237,0;IN,Wabash,40.6792,-85.7019,0;OK,McCurtain,33.8154,-94.5485,0
 America City|KS,Nemaha,39.5736,-96.0319,0
-American Beach|FL,Nassau,30.5750,-81.4440,0
+American Beach|FL,Nassau,30.5750,-81.4440,0;FL,Nassau,30.5735,-81.4440,z9;FL,Nassau,30.5735,-81.4440,z9;FL,Nassau,30.5735,-81.4440,z9
 American Canyon|CA,Napa,38.1749,-122.2608,14
 American City|CO,Gilpin,39.8725,-105.5872,x;NV,Storey,39.2699,-119.6613,x
 American Corner|MD,Caroline,38.7673,-75.8191,0
@@ -118,7 +118,7 @@ American Heritage|TN,Bradley,35.1565,-84.7819,0
 American Hill|CA,Sierra,39.4838,-120.7594,x
 American Lake Garden Tract|WA,Pierce,47.1223,-122.5354,0
 American Manor|AR,Pulaski,34.6618,-92.3213,0
-American River|WA,Yakima,46.9759,-121.1618,0
+American River|WA,Yakima,46.9759,-121.1618,0;CA,Sacramento,38.6508,-121.3497,y15,American River College;CA,Sacramento,38.6508,-121.3497,y15,American River College;CA,Sacramento,38.6508,-121.3497,y15,American River College;CA,Sacramento,38.6508,-121.3497,y15,American River College
 American University Park|DC,District of Columbia,38.9515,-77.0900,0
 American Villa|UT,Salt Lake,40.5786,-111.8774,0
 Americana|FL,Hillsborough,28.0485,-82.5765,0
@@ -213,3 +213,30 @@ Amwell|NJ,Hunterdon,40.4315,-74.7521,0
 Amy|AR,Ouachita,33.7321,-92.8154,0;KS,Lane,38.4820,-100.6018,0;MO,Howell,36.6056,-92.0038,0;MS,Jones,31.7774,-89.2584,0
 Amyclae Estates|MD,Harford,39.5498,-76.3219,0
 Amys Acres|FL,Hillsborough,27.9737,-82.2825,0;MD,Charles,38.4596,-76.8972,0
+Amridge University|AL,Montgomery,32.3626,-86.1740,y8;AL,Montgomery,32.3626,-86.1740,y8;AL,Montgomery,32.3626,-86.1740,y8;AL,Montgomery,32.3626,-86.1740,y8
+America's Sports University|AL,Baldwin,30.6393,-87.9116,y8,United States Sports University;AL,Baldwin,30.6393,-87.9116,y8,United States Sports University;AL,Baldwin,30.6393,-87.9116,y8,United States Sports University;AL,Baldwin,30.6393,-87.9116,y8,United States Sports University
+American Academy of Dramatic Arts-Los Angeles|CA,Los Angeles,34.0954,-118.3437,y8;CA,Los Angeles,34.0954,-118.3437,y8;CA,Los Angeles,34.0954,-118.3437,y8;CA,Los Angeles,34.0954,-118.3437,y8
+American Film Institute Conservatory|CA,Los Angeles,34.1077,-118.3100,y8;CA,Los Angeles,34.1077,-118.3100,y8;CA,Los Angeles,34.1077,-118.3100,y8;CA,Los Angeles,34.1077,-118.3100,y8
+American River College|CA,Sacramento,38.6508,-121.3497,y15;CA,Sacramento,38.6508,-121.3497,y15;CA,Sacramento,38.6508,-121.3497,y15;CA,Sacramento,38.6508,-121.3497,y15
+American Jewish University|CA,Los Angeles,34.1282,-118.4717,y8;CA,Los Angeles,34.1282,-118.4717,y8;CA,Los Angeles,34.1282,-118.4717,y8;CA,Los Angeles,34.1282,-118.4717,y8
+American University|DC,District of Columbia,38.9360,-77.0889,y14;DC,District of Columbia,38.9360,-77.0889,y14;DC,District of Columbia,38.9360,-77.0889,y14;DC,District of Columbia,38.9360,-77.0889,y14
+AMSC|GA,Fulton,33.7089,-84.4047,y11,Atlanta Metropolitan State College;GA,Fulton,33.7089,-84.4047,y11,Atlanta Metropolitan State College;GA,Fulton,33.7089,-84.4047,y11,Atlanta Metropolitan State College;GA,Fulton,33.7089,-84.4047,y11,Atlanta Metropolitan State College
+American Islamic College|IL,Cook,41.9550,-87.6469,y8;IL,Cook,41.9550,-87.6469,y8;IL,Cook,41.9550,-87.6469,y8;IL,Cook,41.9550,-87.6469,y8
+AMBS|IN,Elkhart,41.6560,-85.9722,y8,Anabaptist Mennonite Biblical Seminary;IN,Elkhart,41.6560,-85.9722,y8,Anabaptist Mennonite Biblical Seminary;IN,Elkhart,41.6560,-85.9722,y8,Anabaptist Mennonite Biblical Seminary;IN,Elkhart,41.6560,-85.9722,y8,Anabaptist Mennonite Biblical Seminary
+American International College|MA,Hampden,42.1123,-72.5583,y11;MA,Hampden,42.1123,-72.5583,y11;MA,Hampden,42.1123,-72.5583,y11;MA,Hampden,42.1123,-72.5583,y11
+Amherst College|MA,Hampshire,42.3725,-72.5185,y11;MA,Hampshire,42.3725,-72.5185,y11;MA,Hampshire,42.3725,-72.5185,y11;MA,Hampshire,42.3725,-72.5185,y11
+American Academy of Dramatic Arts-New York|NY,New York,40.7455,-73.9848,y8;NY,New York,40.7455,-73.9848,y8;NY,New York,40.7455,-73.9848,y8;NY,New York,40.7455,-73.9848,y8
+American Academy McAllister Institute of Funeral Service|NY,New York,40.7571,-73.9865,y8;NY,New York,40.7571,-73.9865,y8;NY,New York,40.7571,-73.9865,y8;NY,New York,40.7571,-73.9865,y8
+American Musical and Dramatic Academy|NY,New York,40.7723,-73.9875,y11;NY,New York,40.7723,-73.9875,y11;NY,New York,40.7723,-73.9875,y11;NY,New York,40.7723,-73.9875,y11
+American College of Financial Services|PA,Montgomery,40.1016,-75.3947,y13;PA,Montgomery,40.1016,-75.3947,y13;PA,Montgomery,40.1016,-75.3947,y13;PA,Montgomery,40.1016,-75.3947,y13
+American Baptist College|TN,Davidson,36.2026,-86.7899,y8;TN,Davidson,36.2026,-86.7899,y8;TN,Davidson,36.2026,-86.7899,y8;TN,Davidson,36.2026,-86.7899,y8
+Amarillo College|TX,Potter,35.1878,-101.8470,y13;TX,Potter,35.1878,-101.8470,y13;TX,Potter,35.1878,-101.8470,y13;TX,Potter,35.1878,-101.8470,y13
+Amberton University|TX,Dallas,32.8599,-96.6530,y8;TX,Dallas,32.8599,-96.6530,y8;TX,Dallas,32.8599,-96.6530,y8;TX,Dallas,32.8599,-96.6530,y8
+A&M-Texarkana|TX,Bowie,33.4905,-94.1036,y11,Texas A&M University-Texarkana;TX,Bowie,33.4905,-94.1036,y11,Texas A&M University-Texarkana;TX,Bowie,33.4905,-94.1036,y11,Texas A&M University-Texarkana;TX,Bowie,33.4905,-94.1036,y11,Texas A&M University-Texarkana
+AMU|FL,Collier,26.3360,-81.4389,y11,Ave Maria University;FL,Collier,26.3360,-81.4389,y11,Ave Maria University;FL,Collier,26.3360,-81.4389,y11,Ave Maria University;FL,Collier,26.3360,-81.4389,y11,Ave Maria University
+A&M-SA|TX,Bexar,29.3048,-98.5242,y13,Texas A&M University-San Antonio;TX,Bexar,29.3048,-98.5242,y13,Texas A&M University-San Antonio;TX,Bexar,29.3048,-98.5242,y13,Texas A&M University-San Antonio;TX,Bexar,29.3048,-98.5242,y13,Texas A&M University-San Antonio
+American Centre for Research in the Social Sciences|TN,Rhea,35.4681,-85.0538,y8,Omega Graduate School;TN,Rhea,35.4681,-85.0538,y8,Omega Graduate School;TN,Rhea,35.4681,-85.0538,y8,Omega Graduate School;TN,Rhea,35.4681,-85.0538,y8,Omega Graduate School
+A&M-Central Texas|TX,Bell,31.0534,-97.7752,y11,Texas A&M University-Central Texas;TX,Bell,31.0534,-97.7752,y11,Texas A&M University-Central Texas;TX,Bell,31.0534,-97.7752,y11,Texas A&M University-Central Texas;TX,Bell,31.0534,-97.7752,y11,Texas A&M University-Central Texas
+American College of the Building Arts|SC,Charleston,32.8051,-79.9469,y8;SC,Charleston,32.8051,-79.9469,y8;SC,Charleston,32.8051,-79.9469,y8;SC,Charleston,32.8051,-79.9469,y8
+America Evangelical University|CA,Los Angeles,33.8831,-118.2959,y8;CA,Los Angeles,33.8831,-118.2959,y8;CA,Los Angeles,33.8831,-118.2959,y8;CA,Los Angeles,33.8831,-118.2959,y8
+American Viscose Plant|VA,Roanoke (city),37.2546,-79.9213,z9;VA,Roanoke (city),37.2546,-79.9213,z9;VA,Roanoke (city),37.2546,-79.9213,z9

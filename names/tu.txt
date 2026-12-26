@@ -52,7 +52,7 @@ Tucson Mountains|AZ,Pima,32.2823,-111.0774,14
 Tucson National Estates|AZ,Pima,32.3531,-111.0257,0
 Tucumcari|NM,Quay,35.1717,-103.7250,12
 Tudor|CA,Sutter,39.0049,-121.6236,0
-Tudor City|NY,New York,40.7486,-73.9714,0
+Tudor City|NY,New York,40.7486,-73.9714,0;NY,New York,40.7490,-73.9710,z9;NY,New York,40.7490,-73.9710,z9;NY,New York,40.7490,-73.9710,z9;NY,New York,40.7490,-73.9710,z9
 Tudor Forest|MD,Harford,39.5512,-76.3016,0
 Tudor Manor|MD,Harford,39.5598,-76.3188,0
 Tudor Village|CT,Capitol,41.7509,-72.6143,0
@@ -381,3 +381,16 @@ Tuxedo Heights|AL,Jefferson,33.5276,-86.8767,0
 Tuxedo Park|DE,New Castle,39.7182,-75.6205,0;FL,Hillsborough,28.0787,-82.4530,0;NY,Livingston,42.8198,-77.6967,0;NY,Orange,41.1934,-74.1843,9
 Tuxedo Springs|FL,Hillsborough,28.0102,-82.4631,0
 Tuxedo Terrace|FL,Hillsborough,28.0458,-82.4665,0
+Tuskegee University|AL,Macon,32.4309,-85.7085,y11;AL,Macon,32.4309,-85.7085,y11;AL,Macon,32.4309,-85.7085,y11;AL,Macon,32.4309,-85.7085,y11
+TU|GA,Thomas,30.8156,-83.9636,y11,Thomas University;GA,Thomas,30.8156,-83.9636,y11,Thomas University;GA,Thomas,30.8156,-83.9636,y11,Thomas University;GA,Thomas,30.8156,-83.9636,y11,Thomas University
+Tulane University of Louisiana|LA,Orleans,29.9401,-90.1221,y14;LA,Orleans,29.9401,-90.1221,y14;LA,Orleans,29.9401,-90.1221,y14;LA,Orleans,29.9401,-90.1221,y14
+Tulane University|LA,Orleans,29.9401,-90.1221,y14,Tulane University of Louisiana;LA,Orleans,29.9401,-90.1221,y14,Tulane University of Louisiana;LA,Orleans,29.9401,-90.1221,y14,Tulane University of Louisiana;LA,Orleans,29.9401,-90.1221,y14,Tulane University of Louisiana
+Tufts University|MA,Middlesex,42.4085,-71.1183,y14;MA,Middlesex,42.4085,-71.1183,y14;MA,Middlesex,42.4085,-71.1183,y14;MA,Middlesex,42.4085,-71.1183,y14
+Turtle Mountain Community College|ND,Rolette,48.8838,-99.7508,y8;ND,Rolette,48.8838,-99.7508,y8;ND,Rolette,48.8838,-99.7508,y8;ND,Rolette,48.8838,-99.7508,y8
+Tulsa Community College|OK,Tulsa,36.1476,-95.9862,y14;OK,Tulsa,36.1476,-95.9862,y14;OK,Tulsa,36.1476,-95.9862,y14;OK,Tulsa,36.1476,-95.9862,y14
+Tulsa University|OK,Tulsa,36.1523,-95.9459,y11,University of Tulsa;OK,Tulsa,36.1523,-95.9459,y11,University of Tulsa;OK,Tulsa,36.1523,-95.9459,y11,University of Tulsa;OK,Tulsa,36.1523,-95.9459,y11,University of Tulsa
+Tusculum University|TN,Greene,36.1724,-82.7608,y11;TN,Greene,36.1724,-82.7608,y11;TN,Greene,36.1724,-82.7608,y11;TN,Greene,36.1724,-82.7608,y11
+TUW|CA,Orange,33.8087,-118.0578,y11,Touro University Worldwide;CA,Orange,33.8087,-118.0578,y11,Touro University Worldwide;CA,Orange,33.8087,-118.0578,y11,Touro University Worldwide;CA,Orange,33.8087,-118.0578,y11,Touro University Worldwide
+TUC|CA,Solano,38.0855,-122.2639,y11,Touro University California;CA,Solano,38.0855,-122.2639,y11,Touro University California;CA,Solano,38.0855,-122.2639,y11,Touro University California;CA,Solano,38.0855,-122.2639,y11,Touro University California
+Turtle Bay Gardens|NY,New York,40.7543,-73.9701,z9;NY,New York,40.7544,-73.9699,z9;NY,New York,40.7544,-73.9699,z9;NY,New York,40.7544,-73.9699,z9
+Tuscawilla Park|FL,Marion,29.1894,-82.1322,z9;FL,Marion,29.1894,-82.1322,z9;FL,Marion,29.1894,-82.1322,z9

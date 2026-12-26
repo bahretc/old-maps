@@ -108,7 +108,7 @@ Gilberts Mill|FL,Washington,30.6344,-85.4924,0
 Gilberts Tannery|VT,Franklin,44.8625,-72.7601,0
 Gilbertsen Acres|FL,Hillsborough,28.0669,-82.1063,0
 Gilbertson Ford|MO,Laclede,37.7911,-92.8407,x
-Gilbertsville|KY,Marshall,37.0245,-88.2998,9;NY,Otsego,42.4715,-75.3257,8;PA,Montgomery,40.3201,-75.6102,11
+Gilbertsville|KY,Marshall,37.0245,-88.2998,9;NY,Otsego,42.4715,-75.3257,8;PA,Montgomery,40.3201,-75.6102,11;NY,Otsego,42.4712,-75.3270,z9;NY,Otsego,42.4712,-75.3270,z9;NY,Otsego,42.4712,-75.3270,z9
 Gilbertville|IA,Black Hawk,42.4161,-92.2149,10;MA,Worcester,42.3126,-72.2079,0;ME,Oxford,44.4570,-70.3067,0
 Gilbirds|IL,Brown,39.9231,-90.7015,0
 Gilboa|KY,Marion,37.4739,-85.4068,x;MD,Carroll,39.3887,-77.1236,0;NH,Cheshire,42.9954,-72.3901,0;NY,Schoharie,42.3973,-74.4460,0;OH,Putnam,41.0181,-83.9219,7;WV,Nicholas,38.3034,-80.9365,0
@@ -277,7 +277,7 @@ Ginns Corner|MD,Cecil,39.3907,-75.8008,0
 Ginseng|KY,Larue,37.5048,-85.5811,0
 Ginsite|TX,Cottle,33.9479,-100.3612,0
 Ginter|PA,Clearfield,40.7726,-78.3820,0
-Ginter Park|VA,Richmond (city),37.5876,-77.4555,0
+Ginter Park|VA,Richmond (city),37.5876,-77.4555,0;VA,Richmond,37.5809,-77.4466,z9;VA,Richmond,37.5809,-77.4466,z9;VA,Richmond,37.5809,-77.4466,z9
 Ginther|OH,Harrison,40.2492,-80.9165,x;PA,Schuylkill,40.8604,-76.0027,0
 Gintown|GA,Worth,31.4635,-83.9824,x
 Ginty Corner|MA,Bristol,42.0148,-71.1623,0
@@ -323,3 +323,8 @@ Givens Hot Springs|ID,Owyhee,43.4221,-116.7149,0
 Giveout|ID,Bear Lake,42.4185,-111.1585,0
 Givhans|SC,Dorchester,33.0116,-80.3376,0
 Givin|IA,Mahaska,41.2250,-92.6627,0
+Gillette College|WY,Sheridan,44.7639,-106.9411,y11,Northern Wyoming Community College District;WY,Sheridan,44.7639,-106.9411,y11,Northern Wyoming Community College District;WY,Sheridan,44.7639,-106.9411,y11,Northern Wyoming Community College District;WY,Sheridan,44.7639,-106.9411,y11,Northern Wyoming Community College District
+Gimghoul Neighborhood|NC,Orange,35.9134,-79.0392,z9;NC,Orange,35.9134,-79.0392,z9;NC,Orange,35.9134,-79.0392,z9;NC,Orange,35.9134,-79.0392,z9
+Gilbert Town|NC,Rutherford,35.4076,-81.9432,z9;NC,Rutherford,35.4076,-81.9432,z9;NC,Rutherford,35.4076,-81.9432,z9;NC,Rutherford,35.4076,-81.9432,z9
+Giant Forest Lodge|CA,Tulare,36.5656,-118.7671,z9;CA,Tulare,36.5656,-118.7671,z9;CA,Tulare,36.5656,-118.7671,z9
+Giant Forest Village-Camp Kaweah|CA,Tulare,36.5644,-118.7744,z9;CA,Tulare,36.5644,-118.7744,z9;CA,Tulare,36.5644,-118.7744,z9

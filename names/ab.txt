@@ -54,7 +54,7 @@ Abells Corners|WI,Walworth,42.7261,-88.5426,0
 Aben|LA,Ascension,30.1080,-90.9429,0
 Abercorn Heights|GA,Chatham,32.0327,-81.1068,0
 Abercrombie|AL,Bibb,32.8487,-87.1650,0;ND,Richland,46.4477,-96.7304,8;TX,Brazoria,29.0322,-95.7533,0;TX,Travis,30.3388,-97.7256,0
-Aberdeen|AR,Cross,35.3612,-91.0048,x;AR,Monroe,34.6034,-91.3418,0;CA,Inyo,36.9780,-118.2534,0;FL,Palm Beach,26.5506,-80.1487,0;GA,Fayette,33.4090,-84.6019,0;ID,Bingham,42.9441,-112.8383,11;IN,Ohio,38.9053,-84.9875,0;IN,Porter,41.4389,-87.1114,10;KY,Butler,37.2539,-86.6817,0;MA,Suffolk,42.3445,-71.1495,0;MD,Harford,39.5096,-76.1641,14;MS,Monroe,33.8251,-88.5437,12;MT,Big Horn,45.0544,-107.3570,0;NC,Moore,35.1315,-79.4295,13;OH,Brown,38.6556,-83.7610,11;PA,Lackawanna,41.3587,-75.4938,0;PA,Lancaster,40.1768,-76.6233,0;SD,Brown,45.4647,-98.4865,15;TX,Collingsworth,35.0378,-100.1493,0;WA,Grays Harbor,46.9754,-123.8157,14;WV,Lewis,39.0584,-80.3159,0
+Aberdeen|AR,Cross,35.3612,-91.0048,x;AR,Monroe,34.6034,-91.3418,0;CA,Inyo,36.9780,-118.2534,0;FL,Palm Beach,26.5506,-80.1487,0;GA,Fayette,33.4090,-84.6019,0;ID,Bingham,42.9441,-112.8383,11;IN,Ohio,38.9053,-84.9875,0;IN,Porter,41.4389,-87.1114,10;KY,Butler,37.2539,-86.6817,0;MA,Suffolk,42.3445,-71.1495,0;MD,Harford,39.5096,-76.1641,14;MS,Monroe,33.8251,-88.5437,12;MT,Big Horn,45.0544,-107.3570,0;NC,Moore,35.1315,-79.4295,13;OH,Brown,38.6556,-83.7610,11;PA,Lackawanna,41.3587,-75.4938,0;PA,Lancaster,40.1768,-76.6233,0;SD,Brown,45.4647,-98.4865,15;TX,Collingsworth,35.0378,-100.1493,0;WA,Grays Harbor,46.9754,-123.8157,14;WV,Lewis,39.0584,-80.3159,0;NC,Moore,35.1315,-79.4241,z9;NC,Moore,35.1315,-79.4241,z9;NC,Moore,35.1315,-79.4241,z9;NC,Moore,35.1315,-79.4241,z9
 Aberdeen Creek|FL,Hillsborough,27.8627,-82.3053,0
 Aberdeen Estates|GA,Douglas,33.6626,-84.8133,0
 Aberdeen Gardens|VA,Hampton (city),37.0324,-76.3986,0;WA,Grays Harbor,47.0626,-123.7796,10
@@ -79,7 +79,7 @@ Abiff|TN,Dickson,35.9762,-87.3175,0
 Abigail|KY,Robertson,38.5767,-83.9821,0
 Abihka|AL,Talladega,33.3001,-86.1611,x
 Abilene|CA,Tulare,36.1455,-119.0537,0;GA,Carroll,33.6493,-85.0497,0;KS,Dickinson,38.9172,-97.2139,13;TX,Taylor,32.4487,-99.7331,17;VA,Charlotte,37.1415,-78.5442,0
-Abingdon|IA,Jefferson,41.0822,-92.1391,0;IL,Knox,40.8045,-90.4018,11;MD,Harford,39.4623,-76.2791,11;NC,Caldwell,35.9112,-81.5959,0;SC,Cherokee,34.9924,-81.4995,0;VA,Washington,36.7098,-81.9773,13
+Abingdon|IA,Jefferson,41.0822,-92.1391,0;IL,Knox,40.8045,-90.4018,11;MD,Harford,39.4623,-76.2791,11;NC,Caldwell,35.9112,-81.5959,0;SC,Cherokee,34.9924,-81.4995,0;VA,Washington,36.7098,-81.9773,13;VA,Washington,36.7092,-81.9714,z9;VA,Washington,36.7092,-81.9714,z9;VA,Washington,36.7092,-81.9714,z9
 Abingdon Reserve|MD,Harford,39.4659,-76.2830,0
 Abington|CT,Northeastern Connecticut,41.8607,-72.0067,0;IN,Wayne,39.7331,-84.9630,8;LA,Red River,32.1115,-93.4788,0;MA,Plymouth,42.1048,-70.9453,13;NC,Forsyth,36.1774,-80.1042,0;PA,Montgomery,40.1207,-75.1180,0;TX,Childress,34.5445,-100.2073,0
 Abington Green|AL,Jefferson,33.4579,-86.7569,0;GA,Cobb,34.0520,-84.5833,0
@@ -121,3 +121,12 @@ Abstein Place|ID,Valley,44.9707,-115.4868,0
 Abstons Corner|KY,Clinton,36.7409,-85.2056,0
 Abuelo|NM,Mora,35.9450,-105.3608,0
 Abydel|IN,Orange,38.5706,-86.5611,0
+Abraham Baldwin Agricultural College|GA,Tift,31.4819,-83.5283,y11;GA,Tift,31.4819,-83.5283,y11;GA,Tift,31.4819,-83.5283,y11;GA,Tift,31.4819,-83.5283,y11
+ABAC|GA,Tift,31.4819,-83.5283,y11,Abraham Baldwin Agricultural College;GA,Tift,31.4819,-83.5283,y11,Abraham Baldwin Agricultural College;GA,Tift,31.4819,-83.5283,y11,Abraham Baldwin Agricultural College;GA,Tift,31.4819,-83.5283,y11,Abraham Baldwin Agricultural College
+A-B Tech|NC,Buncombe,35.5704,-82.5548,y13,Asheville-Buncombe Technical Community College;NC,Buncombe,35.5704,-82.5548,y13,Asheville-Buncombe Technical Community College;NC,Buncombe,35.5704,-82.5548,y13,Asheville-Buncombe Technical Community College;NC,Buncombe,35.5704,-82.5548,y13,Asheville-Buncombe Technical Community College
+Abilene Christian University|TX,Taylor,32.4689,-99.7098,y13;TX,Taylor,32.4689,-99.7098,y13;TX,Taylor,32.4689,-99.7098,y13;TX,Taylor,32.4689,-99.7098,y13
+ABU|TX,Tarrant,32.7395,-97.1560,y8,Arlington Baptist University;TX,Tarrant,32.7395,-97.1560,y8,Arlington Baptist University;TX,Tarrant,32.7395,-97.1560,y8,Arlington Baptist University;TX,Tarrant,32.7395,-97.1560,y8,Arlington Baptist University
+ABC|WV,Raleigh,37.8533,-81.1989,y8,Appalachian Bible College;WV,Raleigh,37.8533,-81.1989,y8,Appalachian Bible College;WV,Raleigh,37.8533,-81.1989,y8,Appalachian Bible College;WV,Raleigh,37.8533,-81.1989,y8,Appalachian Bible College
+Abilene Christian University-Undergraduate Online|TX,Dallas,32.9771,-96.8268,y11;TX,Dallas,32.9771,-96.8268,y11;TX,Dallas,32.9771,-96.8268,y11;TX,Dallas,32.9771,-96.8268,y11
+Abbott Tract|FL,St. Johns,29.9012,-81.3132,z9;FL,St. Johns,29.9012,-81.3132,z9;FL,St. Johns,29.9012,-81.3132,z9
+Abel Bennett Tract|NY,Broome,42.0974,-75.9312,z9;NY,Broome,42.0974,-75.9312,z9;NY,Broome,42.0974,-75.9312,z9

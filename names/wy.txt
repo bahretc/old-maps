@@ -163,7 +163,10 @@ Wyside|PA,Cameron,41.3148,-78.0806,0
 Wysox|KY,Ohio,37.2731,-86.9078,0;PA,Bradford,41.7745,-76.3994,0
 Wythe|VA,Hampton (city),37.0032,-76.3777,0
 Wythe County|VA,,36.917,-81.079,c
-Wytheville|VA,Wythe,36.9485,-81.0848,13
+Wytheville|VA,Wythe,36.9485,-81.0848,13;VA,Wythe,36.9474,-81.0807,z9;VA,Wythe,36.9474,-81.0807,z9;VA,Wythe,36.9474,-81.0807,z9
 Wyton|IL,Vermilion,40.1295,-87.6434,0
 Wytopitlock|ME,Aroostook,45.6406,-68.0756,0
 Wyvernwood|CA,Los Angeles,34.0242,-118.2145,0
+Wytheville Community College|VA,Wythe,36.9573,-81.0712,y11;VA,Wythe,36.9573,-81.0712,y11;VA,Wythe,36.9573,-81.0712,y11;VA,Wythe,36.9573,-81.0712,y11
+Wyandanch Club|NY,Suffolk,40.8512,-73.2255,z9;NY,Suffolk,40.8512,-73.2255,z9;NY,Suffolk,40.8512,-73.2255,z9
+Wyoming Village|NY,Wyoming,42.8272,-78.0872,z9;NY,Wyoming,42.8272,-78.0872,z9;NY,Wyoming,42.8272,-78.0872,z9

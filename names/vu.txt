@@ -5,3 +5,6 @@ Vulcan City|AL,Jefferson,33.5584,-86.7967,0
 Vultare|NC,Northampton,36.5171,-77.7650,0
 Vultee|FL,Hillsborough,27.9397,-82.4957,0
 Vuorio Estates|FL,Hillsborough,28.0411,-82.1838,0
+VU|IN,Porter,41.4622,-87.0402,y11,Valparaiso University;SC,Bamberg,33.3072,-81.1279,y8,Voorhees University;IN,Porter,41.4622,-87.0402,y11,Valparaiso University;SC,Bamberg,33.3072,-81.1279,y8,Voorhees University;IN,Porter,41.4622,-87.0402,y11,Valparaiso University;SC,Bamberg,33.3072,-81.1279,y8,Voorhees University;IN,Porter,41.4622,-87.0402,y11,Valparaiso University;SC,Bamberg,33.3072,-81.1279,y8,Voorhees University
+VUU|VA,Richmond (city),37.5624,-77.4509,y11,Virginia Union University;VA,Richmond (city),37.5624,-77.4509,y11,Virginia Union University;VA,Richmond (city),37.5624,-77.4509,y11,Virginia Union University;VA,Richmond (city),37.5624,-77.4509,y11,Virginia Union University
+Vulcan Mine|CA,San Bernardino,34.9804,-115.6483,z9;CA,San Bernardino,34.9804,-115.6483,z9;CA,San Bernardino,34.9804,-115.6483,z9

@@ -20,3 +20,7 @@ Itmann|WV,Wyoming,37.5734,-81.4182,9
 Itta Bena|MS,Leflore,33.4951,-90.3198,11
 Ituma|MS,Holmes,33.2307,-90.1051,0
 Ituna|OK,Garfield,36.4831,-97.9695,0
+Itawamba Community College|MS,Itawamba,34.2765,-88.4121,y13;MS,Itawamba,34.2765,-88.4121,y13;MS,Itawamba,34.2765,-88.4121,y13;MS,Itawamba,34.2765,-88.4121,y13
+Ithaca College|NY,Tompkins,42.4222,-76.4941,y11;NY,Tompkins,42.4222,-76.4941,y11;NY,Tompkins,42.4222,-76.4941,y11;NY,Tompkins,42.4222,-76.4941,y11
+ITEA|CO,Boulder,39.9877,-105.1394,y8,Institute of Taoist Education and Acupuncture;CO,Boulder,39.9877,-105.1394,y8,Institute of Taoist Education and Acupuncture;CO,Boulder,39.9877,-105.1394,y8,Institute of Taoist Education and Acupuncture;CO,Boulder,39.9877,-105.1394,y8,Institute of Taoist Education and Acupuncture
+Ithaca Downtown|NY,Tompkins,42.4397,-76.4977,z9;NY,Tompkins,42.4397,-76.4977,z9;NY,Tompkins,42.4397,-76.4977,z9

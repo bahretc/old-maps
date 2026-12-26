@@ -9,7 +9,7 @@ Yacolt|WA,Clark,45.8659,-122.4062,11
 Yaddo|NY,Saratoga,43.0676,-73.7582,0
 Yaden|KY,Whitley,36.7404,-84.1022,0
 Yadkin|AR,Randolph,36.3748,-91.2446,x;NC,Rowan,35.7212,-80.3989,0;VA,Chesapeake (city),36.7635,-76.3619,0
-Yadkin College|NC,Davidson,35.8721,-80.3861,11
+Yadkin College|NC,Davidson,35.8721,-80.3861,11;NC,Davidson,35.8759,-80.3821,z9;NC,Davidson,35.8759,-80.3821,z9;NC,Davidson,35.8759,-80.3821,z9;NC,Davidson,35.8759,-80.3821,z9
 Yadkin County|NC,,36.161,-80.665,c
 Yadkin Junction|NC,Rowan,35.6704,-80.4592,0
 Yadkin Trail|NC,Moore,35.2054,-79.3839,0
@@ -55,7 +55,7 @@ Yancey|GA,Floyd,34.1543,-85.2911,x;KY,Harlan,36.7687,-83.3207,0;TN,McMinn,35.289
 Yancey County|NC,,35.899,-82.308,c
 Yancey Mills|VA,Albemarle,38.0468,-78.7253,0
 Yanceys|WY,Park,44.9308,-110.4363,0
-Yanceyville|NC,Caswell,36.4040,-79.3361,11;VA,Louisa,37.9382,-77.9822,0
+Yanceyville|NC,Caswell,36.4040,-79.3361,11;VA,Louisa,37.9382,-77.9822,0;NC,Caswell,36.4035,-79.3388,z9;NC,Caswell,36.4035,-79.3388,z9;NC,Caswell,36.4035,-79.3388,z9;NC,Caswell,36.4035,-79.3388,z9
 Yancopin|AR,Desha,33.9407,-91.2187,0
 Yancton|NE,Richardson,40.0778,-95.4197,x
 Yancy|AL,Etowah,34.1720,-85.9772,0;AR,Hempstead,33.8343,-93.8099,0
@@ -143,3 +143,8 @@ Yazoo City|MS,Yazoo,32.8551,-90.4056,13
 Yazoo County|MS,,32.780,-90.396,c
 Yazoo Junction|MS,Yazoo,32.8882,-90.3895,0
 Yazzi|AZ,Apache,36.5792,-109.2243,0
+Yavapai College|AZ,Yavapai,34.5475,-112.4534,y13;AZ,Yavapai,34.5475,-112.4534,y13;AZ,Yavapai,34.5475,-112.4534,y13;AZ,Yavapai,34.5475,-112.4534,y13
+Yale University|CT,South Central Connecticut,41.3112,-72.9267,y14;CT,South Central Connecticut,41.3112,-72.9267,y14;CT,South Central Connecticut,41.3112,-72.9267,y14;CT,South Central Connecticut,41.3112,-72.9267,y14
+Yakima Valley College|WA,Yakima,46.5861,-120.5285,y11;WA,Yakima,46.5861,-120.5285,y11;WA,Yakima,46.5861,-120.5285,y11;WA,Yakima,46.5861,-120.5285,y11
+Yancey Collegiate Institute|NC,Yancey,35.9216,-82.2939,z9;NC,Yancey,35.9216,-82.2939,z9;NC,Yancey,35.9216,-82.2939,z9;NC,Yancey,35.9216,-82.2939,z9
+Yamashiro|CA,Los Angeles,34.1056,-118.3532,z9;CA,Los Angeles,34.1056,-118.3532,z9;CA,Los Angeles,34.1056,-118.3532,z9

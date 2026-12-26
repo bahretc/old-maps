@@ -42,3 +42,19 @@ Ilmon|CA,Kern,35.3125,-118.6940,0
 Ilo|ID,Lewis,46.2382,-116.4976,x
 Ilsley|KY,Hopkins,37.1967,-87.6122,0
 Ilwaco|WA,Pacific,46.3090,-124.0432,10
+Iliff School of Theology|CO,Denver,39.6759,-104.9607,y8;CO,Denver,39.6759,-104.9607,y8;CO,Denver,39.6759,-104.9607,y8;CO,Denver,39.6759,-104.9607,y8
+Illinois-Chicago|IL,Cook,41.8718,-87.6505,y15,University of Illinois Chicago;IL,Cook,41.8718,-87.6505,y15,University of Illinois Chicago;IL,Cook,41.8718,-87.6505,y15,University of Illinois Chicago;IL,Cook,41.8718,-87.6505,y15,University of Illinois Chicago
+Illinois College of Optometry|IL,Cook,41.8354,-87.6230,y8;IL,Cook,41.8354,-87.6230,y8;IL,Cook,41.8354,-87.6230,y8;IL,Cook,41.8354,-87.6230,y8
+Illinios|IL,Champaign,40.1047,-88.2291,y15,University of Illinois Urbana at Champaign;IL,Champaign,40.1047,-88.2291,y15,University of Illinois Urbana at Champaign;IL,Champaign,40.1047,-88.2291,y15,University of Illinois Urbana at Champaign;IL,Champaign,40.1047,-88.2291,y15,University of Illinois Urbana at Champaign
+Ilinois|IL,Champaign,40.1047,-88.2291,y15,University of Illinois Urbana at Champaign;IL,Champaign,40.1047,-88.2291,y15,University of Illinois Urbana at Champaign;IL,Champaign,40.1047,-88.2291,y15,University of Illinois Urbana at Champaign;IL,Champaign,40.1047,-88.2291,y15,University of Illinois Urbana at Champaign
+Ilinios|IL,Champaign,40.1047,-88.2291,y15,University of Illinois Urbana at Champaign;IL,Champaign,40.1047,-88.2291,y15,University of Illinois Urbana at Champaign;IL,Champaign,40.1047,-88.2291,y15,University of Illinois Urbana at Champaign;IL,Champaign,40.1047,-88.2291,y15,University of Illinois Urbana at Champaign
+Illinois Wesleyan University|IL,McLean,40.4899,-88.9920,y11;IL,McLean,40.4899,-88.9920,y11;IL,McLean,40.4899,-88.9920,y11;IL,McLean,40.4899,-88.9920,y11
+Illinois Central College|IL,Tazewell,40.7072,-89.5249,y13;IL,Tazewell,40.7072,-89.5249,y13;IL,Tazewell,40.7072,-89.5249,y13;IL,Tazewell,40.7072,-89.5249,y13
+Illinois College|IL,Morgan,39.7313,-90.2462,y8;IL,Morgan,39.7313,-90.2462,y8;IL,Morgan,39.7313,-90.2462,y8;IL,Morgan,39.7313,-90.2462,y8
+Illinois Eastern Community Colleges|IL,Richland,38.7297,-88.0820,y11;IL,Richland,38.7297,-88.0820,y11;IL,Richland,38.7297,-88.0820,y11;IL,Richland,38.7297,-88.0820,y11
+Illinois Institute of Technology|IL,Cook,41.8313,-87.6273,y13;IL,Cook,41.8313,-87.6273,y13;IL,Cook,41.8313,-87.6273,y13;IL,Cook,41.8313,-87.6273,y13
+Illinois Tech|IL,Cook,41.8313,-87.6273,y13,Illinois Institute of Technology;IL,Cook,41.8313,-87.6273,y13,Illinois Institute of Technology;IL,Cook,41.8313,-87.6273,y13,Illinois Institute of Technology;IL,Cook,41.8313,-87.6273,y13,Illinois Institute of Technology
+Illinois State University|IL,McLean,40.5094,-88.9901,y15;IL,McLean,40.5094,-88.9901,y15;IL,McLean,40.5094,-88.9901,y15;IL,McLean,40.5094,-88.9901,y15
+Illinois Valley Community College|IL,LaSalle,41.3074,-89.1009,y11;IL,LaSalle,41.3074,-89.1009,y11;IL,LaSalle,41.3074,-89.1009,y11;IL,LaSalle,41.3074,-89.1009,y11
+Ilisagvik College|AK,,71.3247,-156.6795,y8;AK,,71.3247,-156.6795,y8;AK,,71.3247,-156.6795,y8;AK,,71.3247,-156.6795,y8
+ILT|SD,Brookings,44.3089,-96.7895,y8,Institute of Lutheran Theology;SD,Brookings,44.3089,-96.7895,y8,Institute of Lutheran Theology;SD,Brookings,44.3089,-96.7895,y8,Institute of Lutheran Theology;SD,Brookings,44.3089,-96.7895,y8,Institute of Lutheran Theology

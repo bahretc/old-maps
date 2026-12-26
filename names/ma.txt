@@ -313,7 +313,7 @@ Magnolia Farms|GA,Fayette,33.4618,-84.6022,0
 Magnolia Forest|LA,St. Tammany,30.3335,-89.7290,0
 Magnolia Gardens|FL,Duval,30.3777,-81.7032,0;TX,Harris,29.8866,-95.1127,0
 Magnolia Grove|GA,Muscogee,32.4865,-84.9119,0
-Magnolia Heights|AL,Jefferson,33.5232,-86.8247,0;LA,East Baton Rouge,30.3766,-91.1262,0;LA,St. Tammany,30.2544,-89.7842,0;MS,Oktibbeha,33.4785,-88.8262,0;MS,Webster,33.5296,-89.2681,0;WA,Pierce,47.2651,-122.5954,0
+Magnolia Heights|AL,Jefferson,33.5232,-86.8247,0;LA,East Baton Rouge,30.3766,-91.1262,0;LA,St. Tammany,30.2544,-89.7842,0;MS,Oktibbeha,33.4785,-88.8262,0;MS,Webster,33.5296,-89.2681,0;WA,Pierce,47.2651,-122.5954,0;FL,Leon,30.4418,-84.2682,z9;FL,Leon,30.4418,-84.2682,z9;FL,Leon,30.4418,-84.2682,z9
 Magnolia Hill|PA,Bucks,40.1640,-74.8343,0
 Magnolia Hills|TX,Tyler,30.7783,-94.4769,0
 Magnolia Landing|LA,Livingston,30.3038,-90.6304,0
@@ -500,7 +500,7 @@ Malden-on-Hudson|NY,Ulster,42.0954,-73.9340,8
 Malesus|TN,Madison,35.5429,-88.8267,0
 Malheur City|OR,Malheur,44.4129,-117.7249,x
 Malheur County|OR,,43.193,-117.623,c
-Malibu|CA,Los Angeles,34.0050,-118.8101,13;GA,Fulton,33.6129,-84.4766,0;SC,Florence,34.1938,-79.7076,0;VA,Virginia Beach (city),36.8468,-76.0952,0
+Malibu|CA,Los Angeles,34.0050,-118.8101,13;GA,Fulton,33.6129,-84.4766,0;SC,Florence,34.1938,-79.7076,0;VA,Virginia Beach (city),36.8468,-76.0952,0;CA,Los Angeles,34.0324,-118.6794,z9;CA,Los Angeles,34.0324,-118.6794,z9;CA,Los Angeles,34.0324,-118.6794,z9
 Malibu Bay|IL,Will,41.6364,-88.1128,0
 Malibu Beach|CA,Los Angeles,34.0328,-118.6884,0
 Malibu Bowl|CA,Los Angeles,34.0611,-118.7404,0
@@ -545,7 +545,7 @@ Malmo|MN,Aitkin,46.3338,-93.5194,0;NC,Brunswick,34.2660,-78.0989,0;NE,Saunders,4
 Malmstrom AFB|MT,Cascade,47.5058,-111.1825,12
 Malo|WA,Ferry,48.8016,-118.6070,6
 Malo Beach|VA,Hampton (city),37.0518,-76.2855,0
-Malone|AL,Colbert,34.7223,-88.1034,0;AL,Randolph,33.1987,-85.5841,0;FL,Jackson,30.9577,-85.1622,11;GA,Dougherty,31.5474,-84.1299,0;IA,Clinton,41.8136,-90.4417,0;KY,Morgan,37.8720,-83.2582,0;MS,Marshall,34.5762,-89.4779,0;MT,Teton,47.9416,-112.1675,0;NM,Grant,32.5437,-108.5273,x;NY,Franklin,44.8487,-74.2949,12;OR,Klamath,42.0196,-121.5594,0;TN,Giles,35.0629,-87.2039,0;TX,Hill,31.9179,-96.8947,8;UT,Millard,38.6527,-112.9819,0;WA,Grays Harbor,46.9593,-123.3285,13;WI,Fond du Lac,43.8603,-88.2815,0
+Malone|AL,Colbert,34.7223,-88.1034,0;AL,Randolph,33.1987,-85.5841,0;FL,Jackson,30.9577,-85.1622,11;GA,Dougherty,31.5474,-84.1299,0;IA,Clinton,41.8136,-90.4417,0;KY,Morgan,37.8720,-83.2582,0;MS,Marshall,34.5762,-89.4779,0;MT,Teton,47.9416,-112.1675,0;NM,Grant,32.5437,-108.5273,x;NY,Franklin,44.8487,-74.2949,12;OR,Klamath,42.0196,-121.5594,0;TN,Giles,35.0629,-87.2039,0;TX,Hill,31.9179,-96.8947,8;UT,Millard,38.6527,-112.9819,0;WA,Grays Harbor,46.9593,-123.3285,13;WI,Fond du Lac,43.8603,-88.2815,0;NY,Franklin,44.8527,-74.2876,z9;NY,Franklin,44.8527,-74.2876,z9;NY,Franklin,44.8527,-74.2876,z9
 Malone Junction|NY,Franklin,44.8578,-74.2738,0
 Malone Park|GA,Douglas,33.7607,-84.7397,0
 Malonee Mill|NC,Macon,35.2279,-83.4090,0
@@ -577,7 +577,7 @@ Malvern Hills|NC,Buncombe,35.5673,-82.6096,0;VA,Roanoke,37.3246,-79.9556,0
 Malverne|NY,Nassau,40.6790,-73.6740,13
 Malverne Park Oaks|NY,Nassau,40.6326,-73.6701,6
 Malvina|MS,Bolivar,33.8496,-90.9173,0
-Mamakating Park|NY,Sullivan,41.6120,-74.5379,0
+Mamakating Park|NY,Sullivan,41.6120,-74.5379,0;NY,Sullivan,41.6126,-74.5362,z9;NY,Sullivan,41.6126,-74.5362,z9;NY,Sullivan,41.6126,-74.5362,z9
 Mamanasco Lake|CT,Western Connecticut,41.3192,-73.5302,8
 Mamaroneck|NY,Westchester,40.9487,-73.7326,14
 Mambrino|TX,Hood,32.3743,-97.7450,0
@@ -617,7 +617,7 @@ Manasota Key|FL,Charlotte,26.9253,-82.3520,9
 Manasquan|NJ,Monmouth,40.1262,-74.0493,13
 Manasquan Park|NJ,Monmouth,40.1001,-74.0746,0
 Manassa|CO,Conejos,37.1742,-105.9375,10
-Manassas|GA,Tattnall,32.1605,-82.0196,6;VA,Manassas (city),38.7509,-77.4753,15
+Manassas|GA,Tattnall,32.1605,-82.0196,6;VA,Manassas (city),38.7509,-77.4753,15;VA,Manassas (city),38.7532,-77.4709,z9;VA,Manassas (city),38.7532,-77.4709,z9;VA,Manassas (city),38.7532,-77.4709,z9
 Manassas Park|VA,Manassas Park (city),38.7840,-77.4697,14
 Manatawna|PA,Philadelphia,40.0657,-75.2318,0
 Manatawny|PA,Berks,40.3837,-75.7327,0
@@ -1007,7 +1007,7 @@ Mapletown|NY,Montgomery,42.8387,-74.5593,0;PA,Greene,39.8045,-79.9437,8
 Mapleview|MN,Mower,43.6889,-92.9794,7;TN,Knox,36.0881,-83.9860,0
 Mapleview Acres|TN,Hamblen,36.1656,-83.3627,0
 Mapleville|MD,Washington,39.5390,-77.6475,8;NC,Franklin,36.0765,-78.2272,0;RI,Providence,41.9482,-71.6487,0
-Maplewood|AL,Jefferson,33.5390,-86.5528,0;AL,Madison,34.6981,-86.7583,0;DE,Sussex,38.7304,-75.1360,0;FL,Hillsborough,27.6868,-82.3791,0;GA,Floyd,34.2576,-85.1397,0;IL,Cook,41.9284,-87.6953,0;IN,Hendricks,39.8345,-86.5053,0;KY,Mercer,37.7380,-84.7360,x;LA,Calcasieu,30.2313,-93.3163,0;MA,Middlesex,42.4362,-71.0509,0;MA,Worcester,42.2273,-71.7245,0;MD,Frederick,39.4057,-77.4180,0;MD,Howard,39.3062,-76.8636,0;MD,Montgomery,39.0076,-77.1033,0;ME,York,43.6742,-70.9109,0;MI,Delta,45.9689,-86.9724,0;MN,Ramsey,44.9530,-92.9952,15;MO,St. Louis,38.6126,-90.3246,13;NC,Richmond,34.9246,-79.7539,0;NC,Wake,35.8018,-78.4864,0;NH,Grafton,44.2820,-71.6573,0;NJ,Essex,40.7312,-74.2735,0;NY,Monroe,43.1073,-77.6939,0;NY,Sullivan,41.6695,-74.7396,0;NY,Westchester,40.9634,-73.7887,0;OH,Shelby,40.3762,-84.0258,0;OR,Multnomah,45.4698,-122.7301,0;PA,Wayne,41.4318,-75.4366,0;SC,Cherokee,35.0954,-81.6190,0;SC,Spartanburg,34.9168,-82.2087,0;TN,Davidson,36.2298,-86.7306,0;TN,Montgomery,36.5859,-87.3117,0;TN,Williamson,35.9120,-86.8375,0;TX,Harris,29.6862,-95.4806,0;VA,Amelia,37.3163,-78.0486,0;WA,King,47.4682,-122.1629,0;WA,Pierce,47.4018,-122.5571,12;WI,Door,44.7475,-87.4793,0;WV,Fayette,37.9265,-80.9331,0
+Maplewood|AL,Jefferson,33.5390,-86.5528,0;AL,Madison,34.6981,-86.7583,0;DE,Sussex,38.7304,-75.1360,0;FL,Hillsborough,27.6868,-82.3791,0;GA,Floyd,34.2576,-85.1397,0;IL,Cook,41.9284,-87.6953,0;IN,Hendricks,39.8345,-86.5053,0;KY,Mercer,37.7380,-84.7360,x;LA,Calcasieu,30.2313,-93.3163,0;MA,Middlesex,42.4362,-71.0509,0;MA,Worcester,42.2273,-71.7245,0;MD,Frederick,39.4057,-77.4180,0;MD,Howard,39.3062,-76.8636,0;MD,Montgomery,39.0076,-77.1033,0;ME,York,43.6742,-70.9109,0;MI,Delta,45.9689,-86.9724,0;MN,Ramsey,44.9530,-92.9952,15;MO,St. Louis,38.6126,-90.3246,13;NC,Richmond,34.9246,-79.7539,0;NC,Wake,35.8018,-78.4864,0;NH,Grafton,44.2820,-71.6573,0;NJ,Essex,40.7312,-74.2735,0;NY,Monroe,43.1073,-77.6939,0;NY,Sullivan,41.6695,-74.7396,0;NY,Westchester,40.9634,-73.7887,0;OH,Shelby,40.3762,-84.0258,0;OR,Multnomah,45.4698,-122.7301,0;PA,Wayne,41.4318,-75.4366,0;SC,Cherokee,35.0954,-81.6190,0;SC,Spartanburg,34.9168,-82.2087,0;TN,Davidson,36.2298,-86.7306,0;TN,Montgomery,36.5859,-87.3117,0;TN,Williamson,35.9120,-86.8375,0;TX,Harris,29.6862,-95.4806,0;VA,Amelia,37.3163,-78.0486,0;WA,King,47.4682,-122.1629,0;WA,Pierce,47.4018,-122.5571,12;WI,Door,44.7475,-87.4793,0;WV,Fayette,37.9265,-80.9331,0;NY,Monroe,43.1309,-77.6250,z9;NY,Monroe,43.1309,-77.6250,z9;NY,Monroe,43.1309,-77.6250,z9
 Maplewood Acres|CO,Jefferson,39.8247,-105.1225,0
 Maplewood Addition|UT,Salt Lake,40.7716,-112.0461,0
 Maplewood Courts|IL,Cook,41.8767,-87.6906,0
@@ -1097,7 +1097,7 @@ Marcellus Falls|NY,Onondaga,43.0051,-76.3380,0
 Marcem|VA,Scott,36.6304,-82.6085,0
 March|AR,Craighead,35.8798,-90.7765,x;MN,Marshall,48.1950,-96.8973,0;MO,Dallas,37.5225,-93.0894,0
 March ARB|CA,Riverside,33.8892,-117.2777,13
-March Field|CA,Riverside,33.9000,-117.2550,0
+March Field|CA,Riverside,33.9000,-117.2550,0;CA,Riverside,33.8998,-117.2557,z9;CA,Riverside,33.8998,-117.2557,z9;CA,Riverside,33.8998,-117.2557,z9
 March Rapids|WI,Marathon,44.8444,-90.1501,0
 Marchand|LA,Ascension,30.1494,-90.9943,0;OH,Stark,40.8817,-81.4282,x;PA,Indiana,40.8576,-79.0228,0
 Marchandville|PA,Fayette,40.0740,-79.8964,0
@@ -1173,20 +1173,20 @@ Maria Stein|OH,Mercer,40.4078,-84.4933,12
 Mariah Hill|IN,Spencer,38.1653,-86.9247,9
 Marial|OR,Curry,42.7123,-123.8890,0
 Mariam|TX,Liberty,30.2141,-94.7544,0
-Marian|FL,Hillsborough,28.0304,-82.3981,0
+Marian|FL,Hillsborough,28.0304,-82.3981,0;IN,Marion,39.8132,-86.2026,y11,Marian University;IN,Marshall,41.3379,-86.4459,y8,Marian University-Ancilla;IN,Marion,39.8132,-86.2026,y11,Marian University;IN,Marshall,41.3379,-86.4459,y8,Marian University-Ancilla;IN,Marion,39.8132,-86.2026,y11,Marian University;IN,Marshall,41.3379,-86.4459,y8,Marian University-Ancilla;IN,Marion,39.8132,-86.2026,y11,Marian University;IN,Marshall,41.3379,-86.4459,y8,Marian University-Ancilla
 Marian Center|NE,Lancaster,40.8825,-96.5692,0
 Marian Manor|IN,Porter,41.4670,-87.0875,0
 Marian Meadows|UT,Salt Lake,40.6636,-111.9427,0
 Marian Place|CA,Tehama,40.3099,-121.8214,0
 Mariana Ranchos|CA,San Bernardino,34.4242,-117.1967,0
 Mariandale|NY,Westchester,41.1745,-73.8671,0
-Marianna|AR,Lee,34.7737,-90.7576,12;FL,Jackson,30.7744,-85.2269,13;GA,Camden,30.8097,-81.5345,x;MS,Marshall,34.7176,-89.5990,0;PA,Washington,40.0248,-80.1001,9;WV,Wyoming,37.6004,-81.6112,0
+Marianna|AR,Lee,34.7737,-90.7576,12;FL,Jackson,30.7744,-85.2269,13;GA,Camden,30.8097,-81.5345,x;MS,Marshall,34.7176,-89.5990,0;PA,Washington,40.0248,-80.1001,9;WV,Wyoming,37.6004,-81.6112,0;FL,Jackson,30.7797,-85.2245,z9;FL,Jackson,30.7797,-85.2245,z9;FL,Jackson,30.7797,-85.2245,z9
 Marianne|PA,Clarion,41.2465,-79.4289,10
 Mariannes Corner|NJ,Hunterdon,40.6532,-74.9121,0
 Mariano|CO,Montezuma,37.1794,-108.8734,0
 Mariano Lake|NM,McKinley,35.5781,-108.3220,0
 Mariasville|PA,Venango,41.2090,-79.6606,0
-Mariaville|ME,Hancock,44.7206,-68.4156,0;NE,Rock,42.7753,-99.3354,0;NY,Schenectady,42.8287,-74.1351,0
+Mariaville|ME,Hancock,44.7206,-68.4156,0;NE,Rock,42.7753,-99.3354,0;NY,Schenectady,42.8287,-74.1351,0;NY,Schenectady,42.8284,-74.1351,z9;NY,Schenectady,42.8284,-74.1351,z9;NY,Schenectady,42.8284,-74.1351,z9
 Mariaville Lake|NY,Schenectady,42.8248,-74.1287,12
 Mariba|KY,Menifee,37.9162,-83.5785,0
 Maribel|NC,Pamlico,35.1668,-76.7066,0;WI,Manitowoc,44.2764,-87.8073,8
@@ -1222,7 +1222,7 @@ Marilyn's Estates|IL,Will,41.6236,-87.9558,0
 Marimont|TN,Hamilton,35.0223,-85.1847,0
 Marin City|CA,Marin,37.8685,-122.5091,8
 Marin County|CA,,38.055,-122.749,c
-Marina|CA,Monterey,36.6844,-121.8022,14
+Marina|CA,Monterey,36.6844,-121.8022,14;FL,Palm Beach,26.4602,-80.0654,z9;FL,Palm Beach,26.4602,-80.0654,z9;FL,Palm Beach,26.4602,-80.0654,z9
 Marina District|CA,San Francisco,37.8030,-122.4375,0
 Marina Hills|TN,Bradley,35.3279,-84.8383,0
 Marina Travel Park|CA,Shasta,40.5753,-122.3706,0
@@ -1254,7 +1254,7 @@ Maring Manor|MD,Carroll,39.5968,-77.0664,0
 Maringouin|LA,Iberville,30.4913,-91.5196,10
 Marinwood|CA,Marin,38.0383,-122.5378,0
 Mario Olga Colonia|TX,Duval,27.6073,-98.4153,0
-Marion|AL,Perry,32.6324,-87.3192,11;AR,Crittenden,35.2145,-90.1965,14;CT,Capitol,41.5637,-72.9257,0;FL,Hamilton,30.4413,-82.9465,0;GA,Fayette,33.4246,-84.4455,0;GA,Gilmer,34.6359,-84.2596,0;GA,Twiggs,32.6624,-83.4371,0;IA,Linn,42.0342,-91.5977,15;ID,Cassia,42.2866,-113.9111,0;IL,Edwards,38.5512,-88.1084,0;IL,Williamson,37.7306,-88.9331,14;IN,Grant,40.5584,-85.6591,15;IN,Shelby,39.5917,-85.7550,8;KS,Marion,38.3483,-97.0172,11;KY,Crittenden,37.3328,-88.0811,11;LA,Union,32.9015,-92.2421,9;MA,Plymouth,41.7001,-70.7628,0;MD,Somerset,38.0393,-75.7708,0;ME,Washington,44.8784,-67.3169,0;MI,Osceola,44.1025,-85.1470,10;MN,Olmsted,43.9436,-92.3482,10;MO,Cole,38.6909,-92.3663,0;MS,Lauderdale,32.4174,-88.6478,11;MT,Flathead,48.1055,-114.6632,13;NC,McDowell,35.6840,-82.0093,13;ND,LaMoure,46.6072,-98.3323,7;NE,Red Willow,40.0158,-100.4804,0;NJ,Hudson,40.7354,-74.0740,0;NY,Wayne,43.1434,-77.1891,11;OH,Marion,40.5887,-83.1285,15;OR,Marion,44.7490,-122.9423,10;PA,Franklin,39.8573,-77.6953,10;SC,Marion,34.1782,-79.4006,13;SD,Turner,43.4230,-97.2606,10;TN,Claiborne,36.5404,-83.9271,0;TN,Montgomery,36.3287,-87.4339,0;TX,Guadalupe,29.5713,-98.1403,10;UT,Summit,40.6775,-111.2810,12;VA,Smyth,36.8348,-81.5148,12;WI,Waupaca,44.6708,-88.8893,10;WV,Wetzel,39.6756,-80.7715,0
+Marion|AL,Perry,32.6324,-87.3192,11;AR,Crittenden,35.2145,-90.1965,14;CT,Capitol,41.5637,-72.9257,0;FL,Hamilton,30.4413,-82.9465,0;GA,Fayette,33.4246,-84.4455,0;GA,Gilmer,34.6359,-84.2596,0;GA,Twiggs,32.6624,-83.4371,0;IA,Linn,42.0342,-91.5977,15;ID,Cassia,42.2866,-113.9111,0;IL,Edwards,38.5512,-88.1084,0;IL,Williamson,37.7306,-88.9331,14;IN,Grant,40.5584,-85.6591,15;IN,Shelby,39.5917,-85.7550,8;KS,Marion,38.3483,-97.0172,11;KY,Crittenden,37.3328,-88.0811,11;LA,Union,32.9015,-92.2421,9;MA,Plymouth,41.7001,-70.7628,0;MD,Somerset,38.0393,-75.7708,0;ME,Washington,44.8784,-67.3169,0;MI,Osceola,44.1025,-85.1470,10;MN,Olmsted,43.9436,-92.3482,10;MO,Cole,38.6909,-92.3663,0;MS,Lauderdale,32.4174,-88.6478,11;MT,Flathead,48.1055,-114.6632,13;NC,McDowell,35.6840,-82.0093,13;ND,LaMoure,46.6072,-98.3323,7;NE,Red Willow,40.0158,-100.4804,0;NJ,Hudson,40.7354,-74.0740,0;NY,Wayne,43.1434,-77.1891,11;OH,Marion,40.5887,-83.1285,15;OR,Marion,44.7490,-122.9423,10;PA,Franklin,39.8573,-77.6953,10;SC,Marion,34.1782,-79.4006,13;SD,Turner,43.4230,-97.2606,10;TN,Claiborne,36.5404,-83.9271,0;TN,Montgomery,36.3287,-87.4339,0;TX,Guadalupe,29.5713,-98.1403,10;UT,Summit,40.6775,-111.2810,12;VA,Smyth,36.8348,-81.5148,12;WI,Waupaca,44.6708,-88.8893,10;WV,Wetzel,39.6756,-80.7715,0;VA,Smyth,36.8317,-81.5225,z9;VA,Smyth,36.8317,-81.5225,z9;VA,Smyth,36.8317,-81.5225,z9
 Marion Center|MA,Plymouth,41.6966,-70.7555,9;PA,Indiana,40.7701,-79.0500,9
 Marion City|MO,Marion,39.8267,-91.4143,x
 Marion County|AL,,34.137,-87.887,c;AR,,36.268,-92.684,c;FL,,29.210,-82.057,c;GA,,32.354,-84.525,c;IA,,41.334,-93.099,c;IL,,38.650,-88.919,c;IN,,39.782,-86.138,c;KS,,38.359,-97.097,c;KY,,37.553,-85.270,c;MO,,39.806,-91.622,c;MS,,31.231,-89.822,c;OH,,40.587,-83.161,c;OR,,44.903,-122.585,c;SC,,34.080,-79.363,c;TN,,35.129,-85.622,c;TX,,32.798,-94.357,c;WV,,39.510,-80.243,c
@@ -1303,7 +1303,7 @@ Marketboro|UT,Davis,41.0422,-111.9499,0
 Marketown|WA,Island,48.3259,-122.6696,0
 Markette|MS,Lafayette,34.2779,-89.5209,0
 Markey Ford|PA,York,39.9806,-76.9296,0
-Markham|FL,Seminole,28.7930,-81.3937,0;IL,Cook,41.5936,-87.6948,13;IL,Morgan,39.7459,-90.3279,0;MN,St. Louis,47.2991,-92.2185,0;MS,Sunflower,33.4048,-90.5612,0;OK,Creek,36.0612,-96.6075,0;PA,Delaware,39.8909,-75.5058,0;TX,Matagorda,28.9603,-96.0652,11;VA,Fauquier,38.9040,-78.0019,0;VA,Pittsylvania,36.8793,-79.2417,0;WA,Grays Harbor,46.9054,-123.9977,10
+Markham|FL,Seminole,28.7930,-81.3937,0;IL,Cook,41.5936,-87.6948,13;IL,Morgan,39.7459,-90.3279,0;MN,St. Louis,47.2991,-92.2185,0;MS,Sunflower,33.4048,-90.5612,0;OK,Creek,36.0612,-96.6075,0;PA,Delaware,39.8909,-75.5058,0;TX,Matagorda,28.9603,-96.0652,11;VA,Fauquier,38.9040,-78.0019,0;VA,Pittsylvania,36.8793,-79.2417,0;WA,Grays Harbor,46.9054,-123.9977,10;VA,Fauquier,38.9069,-77.9973,z9;VA,Fauquier,38.9069,-77.9973,z9;VA,Fauquier,38.9069,-77.9973,z9
 Markham City|IL,Jefferson,38.3303,-88.7223,0
 Markhams|NY,Cattaraugus,42.3989,-79.0034,0
 Markland|IN,Switzerland,38.7820,-84.9866,0
@@ -1446,7 +1446,7 @@ Marrtown|ME,Sagadahoc,43.7945,-69.7814,0;WV,Wood,39.2590,-81.5821,0
 Mars|CA,San Bernardino,35.4250,-116.8898,0;PA,Butler,40.6959,-80.0117,10;TX,Van Zandt,32.3593,-95.7258,0
 Mars Bluff|SC,Florence,34.2054,-79.6553,0
 Mars Estates|MD,Baltimore,39.3204,-76.4491,0
-Mars Hill|AL,Chilton,32.9535,-86.8300,0;AL,Cleburne,33.8401,-85.3969,0;AL,Jefferson,33.3521,-86.8444,0;AL,Lauderdale,34.8518,-87.6609,0;AR,Pope,35.2762,-92.9993,0;GA,Cobb,34.0351,-84.6916,0;IN,Marion,39.7242,-86.2314,0;LA,Winn,31.7182,-92.7968,0;ME,Aroostook,46.5159,-67.8664,10;MS,Amite,31.3032,-90.6282,0;MS,Forrest,31.2663,-89.2723,0;NC,Madison,35.8265,-82.5493,11;TN,Lawrence,35.2651,-87.2897,0;TN,Rhea,35.7103,-84.8277,0
+Mars Hill|AL,Chilton,32.9535,-86.8300,0;AL,Cleburne,33.8401,-85.3969,0;AL,Jefferson,33.3521,-86.8444,0;AL,Lauderdale,34.8518,-87.6609,0;AR,Pope,35.2762,-92.9993,0;GA,Cobb,34.0351,-84.6916,0;IN,Marion,39.7242,-86.2314,0;LA,Winn,31.7182,-92.7968,0;ME,Aroostook,46.5159,-67.8664,10;MS,Amite,31.3032,-90.6282,0;MS,Forrest,31.2663,-89.2723,0;NC,Madison,35.8265,-82.5493,11;TN,Lawrence,35.2651,-87.2897,0;TN,Rhea,35.7103,-84.8277,0;NC,Madison,35.8268,-82.5486,z9;NC,Madison,35.8268,-82.5486,z9;NC,Madison,35.8268,-82.5486,z9;NC,Madison,35.8268,-82.5486,z9
 Mars Hill Acres|GA,Cobb,34.0268,-84.6883,0
 Mars Hill Crossroads|GA,Dooly,32.1468,-83.6638,0;GA,Forsyth,34.1565,-84.1958,0
 Mars Hill Downs|GA,Cobb,34.0290,-84.6805,0
@@ -1471,7 +1471,7 @@ Marsh Run Estates|VA,Stafford,38.4032,-77.5933,0
 Marsh Valley|ID,Bannock,42.5177,-112.1558,0
 Marshal Branch|KY,Letcher,37.2076,-82.8851,x
 Marshalee Estates|MD,Howard,39.2068,-76.7602,0
-Marshall|AL,Dallas,32.4343,-87.3250,0;AL,Marshall,34.2429,-86.1447,0;AR,Searcy,35.9090,-92.6313,10;CA,Marin,38.1605,-122.8942,0;CO,Boulder,39.9555,-105.2297,0;GA,Crisp,31.8685,-83.8882,0;IA,Ringgold,40.7250,-94.3280,x;IL,Clark,39.3914,-87.6936,12;IN,Parke,39.8481,-87.1878,8;KY,Marshall,36.9459,-88.2348,0;KY,Mason,38.5451,-83.7630,0;MI,Calhoun,42.2723,-84.9633,13;MN,Lyon,44.4469,-95.7884,14;MO,Saline,39.1231,-93.1969,14;NC,Madison,35.7973,-82.6840,10;ND,Dunn,47.1381,-102.3330,0;NY,Allegany,42.3262,-78.2020,0;NY,Oneida,42.9631,-75.3277,0;OH,Highland,39.1520,-83.4849,0;OK,Logan,36.1539,-97.6256,8;PA,Adams,39.8151,-77.3758,0;TN,Hawkins,36.5729,-82.6610,0;TX,Harrison,32.5449,-94.3674,15;UT,Tooele,40.6024,-112.3936,0;VA,Fauquier,38.8648,-77.8578,11;WA,Spokane,47.5649,-117.4994,0;WI,Dane,43.1683,-89.0668,12;WV,Jackson,38.8248,-81.5360,0
+Marshall|AL,Dallas,32.4343,-87.3250,0;AL,Marshall,34.2429,-86.1447,0;AR,Searcy,35.9090,-92.6313,10;CA,Marin,38.1605,-122.8942,0;CO,Boulder,39.9555,-105.2297,0;GA,Crisp,31.8685,-83.8882,0;IA,Ringgold,40.7250,-94.3280,x;IL,Clark,39.3914,-87.6936,12;IN,Parke,39.8481,-87.1878,8;KY,Marshall,36.9459,-88.2348,0;KY,Mason,38.5451,-83.7630,0;MI,Calhoun,42.2723,-84.9633,13;MN,Lyon,44.4469,-95.7884,14;MO,Saline,39.1231,-93.1969,14;NC,Madison,35.7973,-82.6840,10;ND,Dunn,47.1381,-102.3330,0;NY,Allegany,42.3262,-78.2020,0;NY,Oneida,42.9631,-75.3277,0;OH,Highland,39.1520,-83.4849,0;OK,Logan,36.1539,-97.6256,8;PA,Adams,39.8151,-77.3758,0;TN,Hawkins,36.5729,-82.6610,0;TX,Harrison,32.5449,-94.3674,15;UT,Tooele,40.6024,-112.3936,0;VA,Fauquier,38.8648,-77.8578,11;WA,Spokane,47.5649,-117.4994,0;WI,Dane,43.1683,-89.0668,12;WV,Jackson,38.8248,-81.5360,0;VA,Fauquier,38.8658,-77.8475,z9;VA,Fauquier,38.8658,-77.8475,z9;VA,Fauquier,38.8658,-77.8475,z9
 Marshall Branch|KY,Pike,37.2070,-82.5808,x;KY,Pike,37.2990,-82.6754,x
 Marshall Corner|MA,Plymouth,42.0598,-71.0662,0;NH,Rockingham,42.9926,-71.0142,0
 Marshall County|AL,,34.367,-86.307,c;IA,,42.036,-92.999,c;IL,,41.033,-89.345,c;IN,,41.325,-86.262,c;KS,,39.784,-96.523,c;KY,,36.883,-88.329,c;MN,,48.358,-96.368,c;MS,,34.762,-89.503,c;OK,,34.025,-96.769,c;SD,,45.759,-97.599,c;TN,,35.469,-86.765,c;WV,,39.861,-80.663,c
@@ -1612,7 +1612,7 @@ Martinsburg Junction|PA,Blair,40.3090,-78.3392,6
 Martinsdale|MT,Meagher,46.4583,-110.3132,9
 Martinsdale Colony|MT,Wheatland,46.4894,-110.2674,10
 Martinstown|IA,Appanoose,40.6872,-92.9591,0;MO,Putnam,40.4106,-92.7705,0;OH,Hancock,40.9064,-83.6510,x
-Martinsville|IL,Clark,39.3356,-87.8820,10;IN,Morgan,39.4278,-86.4283,14;KY,Knott,37.2876,-82.8107,x;KY,Warren,36.9245,-86.2147,0;ME,Knox,43.9434,-69.2262,0;MI,Wayne,42.1448,-83.4605,0;MO,Harrison,40.3386,-94.1616,0;MS,Copiah,31.7910,-90.4070,0;NJ,Somerset,40.6012,-74.5590,13;NY,Niagara,43.0498,-78.8345,0;NY,Wyoming,42.7215,-78.1328,0;OH,Clinton,39.3240,-83.8149,9;OH,Holmes,40.6145,-81.8679,0;PA,York,39.9404,-76.5247,0;TX,Nacogdoches,31.6427,-94.4141,0;VA,Martinsville (city),36.6915,-79.8725,14;WI,Dane,43.1803,-89.5901,0
+Martinsville|IL,Clark,39.3356,-87.8820,10;IN,Morgan,39.4278,-86.4283,14;KY,Knott,37.2876,-82.8107,x;KY,Warren,36.9245,-86.2147,0;ME,Knox,43.9434,-69.2262,0;MI,Wayne,42.1448,-83.4605,0;MO,Harrison,40.3386,-94.1616,0;MS,Copiah,31.7910,-90.4070,0;NJ,Somerset,40.6012,-74.5590,13;NY,Niagara,43.0498,-78.8345,0;NY,Wyoming,42.7215,-78.1328,0;OH,Clinton,39.3240,-83.8149,9;OH,Holmes,40.6145,-81.8679,0;PA,York,39.9404,-76.5247,0;TX,Nacogdoches,31.6427,-94.4141,0;VA,Martinsville (city),36.6915,-79.8725,14;WI,Dane,43.1803,-89.5901,0;VA,Martinsville (city),36.6922,-79.8728,z9;VA,Martinsville (city),36.6922,-79.8728,z9;VA,Martinsville (city),36.6922,-79.8728,z9
 Martinton|IL,Iroquois,40.9159,-87.7253,8
 Martintown|AL,Jackson,34.7437,-85.9205,0;AL,Winston,34.2909,-87.5856,0;MS,Union,34.4584,-89.0545,0;PA,Indiana,40.6423,-78.8517,0;WI,Green,42.5083,-89.8007,0
 Martintowne|SC,Aiken,33.5237,-81.9734,0
@@ -1715,7 +1715,7 @@ Maryus|VA,Gloucester,37.2796,-76.4027,0
 Maryvale|AZ,Maricopa,33.5020,-112.1777,0;CO,Grand,39.9330,-105.7872,0;MD,Prince George's,38.7976,-76.8080,0
 Maryvale Terrace|AZ,Maricopa,33.4928,-112.1952,0
 Maryville|AL,Etowah,34.0962,-86.0905,0;IA,Fayette,42.6878,-91.6454,0;IL,Madison,38.7237,-89.9559,13;MO,Nodaway,40.3461,-94.8725,13;SC,Charleston,32.7924,-79.9951,0;SC,Georgetown,33.3427,-79.2967,0;SC,Spartanburg,34.9165,-81.7568,0;TN,Blount,35.7565,-83.9705,15
-Marywood|IL,Kane,41.7936,-88.2903,0;MD,Harford,39.5473,-76.3738,0;NC,Durham,36.0651,-78.9536,0;PA,Berks,40.3262,-75.8549,0
+Marywood|IL,Kane,41.7936,-88.2903,0;MD,Harford,39.5473,-76.3738,0;NC,Durham,36.0651,-78.9536,0;PA,Berks,40.3262,-75.8549,0;PA,Lackawanna,41.4346,-75.6341,y11,Marywood University;PA,Lackawanna,41.4346,-75.6341,y11,Marywood University;PA,Lackawanna,41.4346,-75.6341,y11,Marywood University;PA,Lackawanna,41.4346,-75.6341,y11,Marywood University
 Mas Old Field Landing|SC,Colleton,33.0543,-80.4495,0
 Masada|VA,Washington,36.6912,-81.7179,0
 Masardis|ME,Aroostook,46.5037,-68.3612,0
@@ -1788,7 +1788,7 @@ Massachusetts Avenue Heights|DC,District of Columbia,38.9265,-77.0650,0
 Massack|CA,Plumas,39.9260,-120.8377,0
 Massacre|IN,Sullivan,39.1559,-87.4075,0
 Massadona|CO,Moffat,40.2527,-108.6404,0
-Massanetta Springs|VA,Rockingham,38.4004,-78.8342,12
+Massanetta Springs|VA,Rockingham,38.4004,-78.8342,12;VA,Rockingham,38.4014,-78.8387,z9;VA,Rockingham,38.4014,-78.8387,z9;VA,Rockingham,38.4014,-78.8387,z9
 Massanova|VA,Rappahannock,38.6701,-78.0772,0
 Massanutten|VA,Rockingham,38.4096,-78.7378,13
 Massapeag|CT,Southeastern Connecticut,41.4579,-72.0809,0
@@ -1931,7 +1931,7 @@ Matterstown|PA,Dauphin,40.5726,-76.8475,0
 Mattese|MO,St. Louis,38.4856,-90.3487,0
 Matteson|IL,Cook,41.5039,-87.7131,14;MI,Branch,41.9412,-85.1905,0
 Matthew|KY,Morgan,37.8562,-83.1585,0;NC,Iredell,35.7510,-80.8651,x;TN,Putnam,36.0487,-85.6716,0;WA,Walla Walla,46.5576,-118.5364,0
-Matthews|CO,Weld,40.4797,-104.4977,0;GA,Jefferson,33.2110,-82.3076,11;IL,Perry,37.9676,-89.3740,0;IN,Grant,40.3887,-85.4994,9;MD,Talbot,38.8162,-75.9527,0;MO,New Madrid,36.7592,-89.5867,9;MS,Jones,31.7960,-89.2181,0;MS,Pontotoc,34.0926,-89.2184,0;MT,Gallatin,45.6277,-111.0844,0;NC,Mecklenburg,35.1168,-80.7237,15;NJ,Monmouth,40.1571,-74.2574,0;PA,Chester,40.1018,-75.6594,0;TX,Colorado,29.4994,-96.3227,0
+Matthews|CO,Weld,40.4797,-104.4977,0;GA,Jefferson,33.2110,-82.3076,11;IL,Perry,37.9676,-89.3740,0;IN,Grant,40.3887,-85.4994,9;MD,Talbot,38.8162,-75.9527,0;MO,New Madrid,36.7592,-89.5867,9;MS,Jones,31.7960,-89.2181,0;MS,Pontotoc,34.0926,-89.2184,0;MT,Gallatin,45.6277,-111.0844,0;NC,Mecklenburg,35.1168,-80.7237,15;NJ,Monmouth,40.1571,-74.2574,0;PA,Chester,40.1018,-75.6594,0;TX,Colorado,29.4994,-96.3227,0;NC,Mecklenburg,35.1167,-80.7217,z9;NC,Mecklenburg,35.1167,-80.7217,z9;NC,Mecklenburg,35.1167,-80.7217,z9;NC,Mecklenburg,35.1167,-80.7217,z9
 Matthews Beach|WA,King,47.7058,-122.2792,0
 Matthews Crossroads|NC,Nash,36.0607,-78.0369,0
 Matthews Estates|SC,York,34.9710,-81.0267,0
@@ -2035,7 +2035,7 @@ Maxinkuckee|IN,Marshall,41.2084,-86.3814,0
 Maxon|IA,Monroe,41.0408,-92.7760,0;KY,McCracken,37.0889,-88.7306,0;NM,Otero,32.7534,-105.6305,0
 Maxon Crossing|KY,McCracken,37.0831,-88.7512,0
 Maxson|CA,Los Angeles,34.0761,-118.0078,0
-Maxton|MI,Chippewa,46.0339,-83.6758,0;NC,Robeson,34.7352,-79.3489,11
+Maxton|MI,Chippewa,46.0339,-83.6758,0;NC,Robeson,34.7352,-79.3489,11;NC,Robeson,34.7374,-79.3485,z9;NC,Robeson,34.7374,-79.3485,z9;NC,Robeson,34.7374,-79.3485,z9;NC,Robeson,34.7374,-79.3485,z9
 Maxtown|OH,Delaware,40.1451,-82.8827,x
 Maxville|AR,Sharp,35.9915,-91.5757,0;FL,Duval,30.1986,-82.0109,0;IN,Randolph,40.1723,-85.1058,0;IN,Spencer,38.0001,-86.8133,0;MO,Jasper,37.1981,-94.2683,0;MO,Jefferson,38.4364,-90.3887,0;MT,Granite,46.4646,-113.2342,12;OH,Perry,39.6178,-82.3338,0;OR,Wallowa,45.7460,-117.5569,0;WI,Buffalo,44.5316,-92.0088,0
 Maxwell|AL,Tuscaloosa,33.0793,-87.5556,0;AR,Pike,34.0173,-93.7010,x;CA,Colusa,39.2763,-122.1914,10;GA,Fannin,34.8262,-84.3591,0;GA,Jasper,33.4168,-83.6610,0;IA,Story,41.8919,-93.3997,10;IL,Peoria,40.6886,-89.7004,0;IL,Sangamon,39.6331,-89.8993,x;IN,Hancock,39.8575,-85.7700,9;IN,Morgan,39.3873,-86.4556,0;KY,Daviess,37.5614,-87.0375,0;NE,Lincoln,41.0789,-100.5249,8;NJ,Burlington,39.6693,-74.5460,0;NM,Colfax,36.5400,-104.5433,8;NY,Livingston,42.9767,-77.7725,0;OK,Pontotoc,34.9034,-96.8442,0;PA,Fayette,40.0106,-79.9701,0;TN,Franklin,35.0926,-86.2228,0;TX,Caldwell,29.8811,-97.7933,0;VA,Tazewell,37.1051,-81.6229,0;WV,Pleasants,39.3437,-81.1257,0
@@ -2192,7 +2192,7 @@ Mayview Park|NC,Watauga,36.1304,-81.6862,0
 Mayville|ME,Oxford,44.4206,-70.7978,0;MI,Tuscola,43.3370,-83.3525,10;MN,Mower,43.7639,-92.9094,0;ND,Traill,47.4980,-97.3245,11;NJ,Cape May,39.0673,-74.8316,0;NY,Chautauqua,42.2539,-79.5045,10;OR,Gilliam,45.0824,-120.1923,0;PA,Lawrence,41.0873,-80.3123,0;WI,Dodge,43.4942,-88.5448,12
 Mayville Crossing|NC,Robeson,34.7071,-78.8425,0
 Mayweed Corner|NY,Ontario,42.8312,-77.4144,0
-Maywood|CA,Los Angeles,33.9867,-118.1853,15;IL,Cook,41.8792,-87.8431,15;IN,Marion,39.7262,-86.2158,0;KS,Leavenworth,39.2261,-94.8447,0;KS,Wyandotte,39.1278,-94.8252,0;KY,Lincoln,37.4804,-84.6169,0;MI,Delta,45.8366,-86.9868,0;MO,Jackson,39.0950,-94.4455,0;MO,Lewis,39.9542,-91.6032,0;MS,DeSoto,34.9709,-89.8473,0;NE,Frontier,40.6575,-100.6221,8;NJ,Bergen,40.9026,-74.0618,13;NY,Albany,42.7440,-73.8629,0;NY,Suffolk,40.7226,-73.4246,0;SD,Hanson,43.5139,-97.9462,x;WA,King,47.2301,-121.6351,0;WV,Fayette,37.9718,-80.8151,0
+Maywood|CA,Los Angeles,33.9867,-118.1853,15;IL,Cook,41.8792,-87.8431,15;IN,Marion,39.7262,-86.2158,0;KS,Leavenworth,39.2261,-94.8447,0;KS,Wyandotte,39.1278,-94.8252,0;KY,Lincoln,37.4804,-84.6169,0;MI,Delta,45.8366,-86.9868,0;MO,Jackson,39.0950,-94.4455,0;MO,Lewis,39.9542,-91.6032,0;MS,DeSoto,34.9709,-89.8473,0;NE,Frontier,40.6575,-100.6221,8;NJ,Bergen,40.9026,-74.0618,13;NY,Albany,42.7440,-73.8629,0;NY,Suffolk,40.7226,-73.4246,0;SD,Hanson,43.5139,-97.9462,x;WA,King,47.2301,-121.6351,0;WV,Fayette,37.9718,-80.8151,0;VA,Arlington,38.8987,-77.1003,z9;VA,Arlington,38.8987,-77.1003,z9;VA,Arlington,38.8987,-77.1003,z9
 Maywood Hills|UT,Salt Lake,40.6802,-111.7985,0
 Maywood Manor|IL,Winnebago,42.2034,-89.0523,0
 Maywood Park|OR,Multnomah,45.5529,-122.5604,10
@@ -2209,3 +2209,114 @@ Mazonia|IL,Grundy,41.2092,-88.2812,0
 Mazuma|NV,Pershing,40.4549,-118.7638,x
 Mazzaleone Park|NY,Rockland,41.1864,-74.0331,0
 Mazzaville Resort|MO,Pulaski,37.9106,-92.0418,0
+Marion Military Institute|AL,Perry,32.6237,-87.3220,y8;AL,Perry,32.6237,-87.3220,y8;AL,Perry,32.6237,-87.3220,y8;AL,Perry,32.6237,-87.3220,y8
+Master's University and Seminary|CA,Los Angeles,34.3818,-118.5182,y11;CA,Los Angeles,34.3818,-118.5182,y11;CA,Los Angeles,34.3818,-118.5182,y11;CA,Los Angeles,34.3818,-118.5182,y11
+Marshall B Ketchum University|CA,Orange,33.8893,-117.8862,y8;CA,Orange,33.8893,-117.8862,y8;CA,Orange,33.8893,-117.8862,y8;CA,Orange,33.8893,-117.8862,y8
+Maui College|HI,,20.8896,-156.4773,y11,University of Hawaii Maui College;HI,,20.8896,-156.4773,y11,University of Hawaii Maui College;HI,,20.8896,-156.4773,y11,University of Hawaii Maui College;HI,,20.8896,-156.4773,y11,University of Hawaii Maui College
+Machon Torani L'Banot|IL,Cook,42.0101,-87.7609,y8,Hebrew Theological College;IL,Cook,42.0101,-87.7609,y8,Hebrew Theological College;IL,Cook,42.0101,-87.7609,y8,Hebrew Theological College;IL,Cook,42.0101,-87.7609,y8,Hebrew Theological College
+Manchester University|IN,Wabash,41.0115,-85.7622,y11;IN,Wabash,41.0115,-85.7622,y11;IN,Wabash,41.0115,-85.7622,y11;IN,Wabash,41.0115,-85.7622,y11
+Marian University|IN,Marion,39.8132,-86.2026,y11;WI,Fond du Lac,43.7774,-88.4206,y11;IN,Marion,39.8132,-86.2026,y11;WI,Fond du Lac,43.7774,-88.4206,y11;IN,Marion,39.8132,-86.2026,y11;WI,Fond du Lac,43.7774,-88.4206,y11;IN,Marion,39.8132,-86.2026,y11;WI,Fond du Lac,43.7774,-88.4206,y11
+Martin University|IN,Marion,39.7981,-86.1040,y8;IN,Marion,39.7981,-86.1040,y8;IN,Marion,39.7981,-86.1040,y8;IN,Marion,39.7981,-86.1040,y8
+Maharishi International University|IA,Jefferson,41.0178,-91.9673,y11;IA,Jefferson,41.0178,-91.9673,y11;IA,Jefferson,41.0178,-91.9673,y11;IA,Jefferson,41.0178,-91.9673,y11
+Marshalltown Community College|IA,Marshall,42.0007,-92.9094,y11;IA,Marshall,42.0007,-92.9094,y11;IA,Marshall,42.0007,-92.9094,y11;IA,Marshall,42.0007,-92.9094,y11
+Manhattan Area Technical College|KS,Riley,39.1978,-96.6157,y8;KS,Riley,39.1978,-96.6157,y8;KS,Riley,39.1978,-96.6157,y8;KS,Riley,39.1978,-96.6157,y8
+MATC|KS,Riley,39.1978,-96.6157,y8,Manhattan Area Technical College;WI,Milwaukee,43.0436,-87.9208,y14,Milwaukee Area Technical College;KS,Riley,39.1978,-96.6157,y8,Manhattan Area Technical College;WI,Milwaukee,43.0436,-87.9208,y14,Milwaukee Area Technical College;KS,Riley,39.1978,-96.6157,y8,Manhattan Area Technical College;WI,Milwaukee,43.0436,-87.9208,y14,Milwaukee Area Technical College;KS,Riley,39.1978,-96.6157,y8,Manhattan Area Technical College;WI,Milwaukee,43.0436,-87.9208,y14,Milwaukee Area Technical College
+Manhattan Christian College|KS,Riley,39.1848,-96.5794,y8;KS,Riley,39.1848,-96.5794,y8;KS,Riley,39.1848,-96.5794,y8;KS,Riley,39.1848,-96.5794,y8
+Madisonville Community College|KY,Hopkins,37.3627,-87.5121,y11;KY,Hopkins,37.3627,-87.5121,y11;KY,Hopkins,37.3627,-87.5121,y11;KY,Hopkins,37.3627,-87.5121,y11
+Maysville Community and Technical College|KY,Mason,38.6266,-83.8068,y11;KY,Mason,38.6266,-83.8068,y11;KY,Mason,38.6266,-83.8068,y11;KY,Mason,38.6266,-83.8068,y11
+Maine College of Health Professions|ME,Androscoggin,44.1005,-70.2173,y8;ME,Androscoggin,44.1005,-70.2173,y8;ME,Androscoggin,44.1005,-70.2173,y8;ME,Androscoggin,44.1005,-70.2173,y8
+Maine Maritime Academy|ME,Hancock,44.3897,-68.8043,y8;ME,Hancock,44.3897,-68.8043,y8;ME,Hancock,44.3897,-68.8043,y8;ME,Hancock,44.3897,-68.8043,y8
+Maine College of Art & Design|ME,Cumberland,43.6557,-70.2610,y8;ME,Cumberland,43.6557,-70.2610,y8;ME,Cumberland,43.6557,-70.2610,y8;ME,Cumberland,43.6557,-70.2610,y8
+Maryland Institute College of Art|MD,Baltimore (city),39.3088,-76.6210,y11;MD,Baltimore (city),39.3088,-76.6210,y11;MD,Baltimore (city),39.3088,-76.6210,y11;MD,Baltimore (city),39.3088,-76.6210,y11
+Maryland University of Integrative Health|MD,Howard,39.1659,-76.8880,y8;MD,Howard,39.1659,-76.8880,y8;MD,Howard,39.1659,-76.8880,y8;MD,Howard,39.1659,-76.8880,y8
+Massachusetts Bay Community College|MA,Norfolk,42.3121,-71.2635,y11;MA,Norfolk,42.3121,-71.2635,y11;MA,Norfolk,42.3121,-71.2635,y11;MA,Norfolk,42.3121,-71.2635,y11
+MassBay Community College|MA,Norfolk,42.3121,-71.2635,y11,Massachusetts Bay Community College;MA,Norfolk,42.3121,-71.2635,y11,Massachusetts Bay Community College;MA,Norfolk,42.3121,-71.2635,y11,Massachusetts Bay Community College;MA,Norfolk,42.3121,-71.2635,y11,Massachusetts Bay Community College
+Massachusetts College of Art and Design|MA,Suffolk,42.3369,-71.0993,y11;MA,Suffolk,42.3369,-71.0993,y11;MA,Suffolk,42.3369,-71.0993,y11;MA,Suffolk,42.3369,-71.0993,y11
+Massachusetts Institute of Technology|MA,Middlesex,42.3592,-71.0932,y14;MA,Middlesex,42.3592,-71.0932,y14;MA,Middlesex,42.3592,-71.0932,y14;MA,Middlesex,42.3592,-71.0932,y14
+Massachusetts Maritime Academy|MA,Barnstable,41.7391,-70.6241,y11;MA,Barnstable,41.7391,-70.6241,y11;MA,Barnstable,41.7391,-70.6241,y11;MA,Barnstable,41.7391,-70.6241,y11
+Massasoit Community College|MA,Plymouth,42.0751,-70.9898,y13;MA,Plymouth,42.0751,-70.9898,y13;MA,Plymouth,42.0751,-70.9898,y13;MA,Plymouth,42.0751,-70.9898,y13
+Massachusetts College of Liberal Arts|MA,Berkshire,42.6914,-73.1028,y8;MA,Berkshire,42.6914,-73.1028,y8;MA,Berkshire,42.6914,-73.1028,y8;MA,Berkshire,42.6914,-73.1028,y8
+Macomb Community College|MI,Macomb,42.5060,-82.9724,y14;MI,Macomb,42.5060,-82.9724,y14;MI,Macomb,42.5060,-82.9724,y14;MI,Macomb,42.5060,-82.9724,y14
+Madonna University|MI,Wayne,42.3843,-83.4047,y11;MI,Wayne,42.3843,-83.4047,y11;MI,Wayne,42.3843,-83.4047,y11;MI,Wayne,42.3843,-83.4047,y11
+Martin Luther College|MN,Brown,44.3053,-94.4723,y8;MN,Brown,44.3053,-94.4723,y8;MN,Brown,44.3053,-94.4723,y8;MN,Brown,44.3053,-94.4723,y8
+Macalester College|MN,Dakota,44.9386,-93.1681,y11;MN,Dakota,44.9386,-93.1681,y11;MN,Dakota,44.9386,-93.1681,y11;MN,Dakota,44.9386,-93.1681,y11
+Mayo Clinic College of Medicine and Science|MN,Olmsted,44.0222,-92.4664,y11;MN,Olmsted,44.0222,-92.4664,y11;MN,Olmsted,44.0222,-92.4664,y11;MN,Olmsted,44.0222,-92.4664,y11
+Maryville University of Saint Louis|MO,St. Louis,38.6448,-90.5060,y13;MO,St. Louis,38.6448,-90.5060,y13;MO,St. Louis,38.6448,-90.5060,y13;MO,St. Louis,38.6448,-90.5060,y13
+MAC|MO,St. Francois,37.8452,-90.4818,y11,Mineral Area College;MO,St. Francois,37.8452,-90.4818,y11,Mineral Area College;MO,St. Francois,37.8452,-90.4818,y11,Mineral Area College;MO,St. Francois,37.8452,-90.4818,y11,Mineral Area College
+MACC|MO,Randolph,39.4186,-92.4551,y13,Moberly Area Community College;MO,Randolph,39.4186,-92.4551,y13,Moberly Area Community College;MO,Randolph,39.4186,-92.4551,y13,Moberly Area Community College;MO,Randolph,39.4186,-92.4551,y13,Moberly Area Community College
+Manchester Community College|NH,Hillsborough,43.0198,-71.4835,y11;NH,Hillsborough,43.0198,-71.4835,y11;NH,Hillsborough,43.0198,-71.4835,y11;NH,Hillsborough,43.0198,-71.4835,y11
+Machzikei Hadath Rabbinical College|NY,Kings,40.6279,-73.9884,y8;NY,Kings,40.6279,-73.9884,y8;NY,Kings,40.6279,-73.9884,y8;NY,Kings,40.6279,-73.9884,y8
+Manhattan University|NY,Bronx,40.8898,-73.9019,y11;NY,Bronx,40.8898,-73.9019,y11;NY,Bronx,40.8898,-73.9019,y11;NY,Bronx,40.8898,-73.9019,y11
+Manhattan School of Music|NY,New York,40.8123,-73.9613,y11;NY,New York,40.8123,-73.9613,y11;NY,New York,40.8123,-73.9613,y11;NY,New York,40.8123,-73.9613,y11
+Manhattanville University|NY,Westchester,41.0322,-73.7156,y11;NY,Westchester,41.0322,-73.7156,y11;NY,Westchester,41.0322,-73.7156,y11;NY,Westchester,41.0322,-73.7156,y11
+Maria College of Albany|NY,Albany,42.6578,-73.8063,y8;NY,Albany,42.6578,-73.8063,y8;NY,Albany,42.6578,-73.8063,y8;NY,Albany,42.6578,-73.8063,y8
+Marist University|NY,Dutchess,41.7209,-73.9355,y13;NY,Dutchess,41.7209,-73.9355,y13;NY,Dutchess,41.7209,-73.9355,y13;NY,Dutchess,41.7209,-73.9355,y13
+Marymount Manhattan College|NY,New York,40.7688,-73.9598,y11;NY,New York,40.7688,-73.9598,y11;NY,New York,40.7688,-73.9598,y11;NY,New York,40.7688,-73.9598,y11
+Mannes College|NY,New York,40.7355,-73.9971,y13,New School;NY,New York,40.7355,-73.9971,y13,New School;NY,New York,40.7355,-73.9971,y13,New School;NY,New York,40.7355,-73.9971,y13,New School
+Mars Hill University|NC,Madison,35.8275,-82.5518,y11;NC,Madison,35.8275,-82.5518,y11;NC,Madison,35.8275,-82.5518,y11;NC,Madison,35.8275,-82.5518,y11
+Martin Community College|NC,Martin,35.8363,-77.0949,y8;NC,Martin,35.8363,-77.0949,y8;NC,Martin,35.8363,-77.0949,y8;NC,Martin,35.8363,-77.0949,y8
+Mayland Community College|NC,Mitchell,35.9345,-82.0170,y8;NC,Mitchell,35.9345,-82.0170,y8;NC,Mitchell,35.9345,-82.0170,y8;NC,Mitchell,35.9345,-82.0170,y8
+Marauders|ND,Morton,46.7238,-100.7527,y11,University of Mary;ND,Morton,46.7238,-100.7527,y11,University of Mary;ND,Morton,46.7238,-100.7527,y11,University of Mary;ND,Morton,46.7238,-100.7527,y11,University of Mary
+Mayville State University|ND,Traill,47.5054,-97.3226,y11;ND,Traill,47.5054,-97.3226,y11;ND,Traill,47.5054,-97.3226,y11;ND,Traill,47.5054,-97.3226,y11
+Malone University|OH,Stark,40.8257,-81.3769,y11;OH,Stark,40.8257,-81.3769,y11;OH,Stark,40.8257,-81.3769,y11;OH,Stark,40.8257,-81.3769,y11
+Marietta College|OH,Washington,39.4167,-81.4500,y11;OH,Washington,39.4167,-81.4500,y11;OH,Washington,39.4167,-81.4500,y11;OH,Washington,39.4167,-81.4500,y11
+Marion Technical College|OH,Marion,40.5770,-83.0892,y11;OH,Marion,40.5770,-83.0892,y11;OH,Marion,40.5770,-83.0892,y11;OH,Marion,40.5770,-83.0892,y11
+Mac Campus|OR,Yamhill,45.2012,-123.1996,y11,Linfield University;OR,Yamhill,45.2012,-123.1996,y11,Linfield University;OR,Yamhill,45.2012,-123.1996,y11,Linfield University;OR,Yamhill,45.2012,-123.1996,y11,Linfield University
+Manor College|PA,Montgomery,40.0871,-75.1048,y8;PA,Montgomery,40.0871,-75.1048,y8;PA,Montgomery,40.0871,-75.1048,y8;PA,Montgomery,40.0871,-75.1048,y8
+Marywood University|PA,Lackawanna,41.4346,-75.6341,y11;PA,Lackawanna,41.4346,-75.6341,y11;PA,Lackawanna,41.4346,-75.6341,y11;PA,Lackawanna,41.4346,-75.6341,y11
+Maryville College|TN,Blount,35.7515,-83.9642,y11;TN,Blount,35.7515,-83.9642,y11;TN,Blount,35.7515,-83.9642,y11;TN,Blount,35.7515,-83.9642,y11
+Mary Hardin-Baylor|TX,Bell,31.0668,-97.4635,y11,University of Mary Hardin at Baylor;TX,Bell,31.0668,-97.4635,y11,University of Mary Hardin at Baylor;TX,Bell,31.0668,-97.4635,y11,University of Mary Hardin at Baylor;TX,Bell,31.0668,-97.4635,y11,University of Mary Hardin at Baylor
+Mary Baldwin University|VA,Staunton (city),38.1539,-79.0693,y11;VA,Staunton (city),38.1539,-79.0693,y11;VA,Staunton (city),38.1539,-79.0693,y11;VA,Staunton (city),38.1539,-79.0693,y11
+Mary Washington College|VA,Fredericksburg (city),38.3025,-77.4761,y11,University of Mary Washington;VA,Fredericksburg (city),38.3025,-77.4761,y11,University of Mary Washington;VA,Fredericksburg (city),38.3025,-77.4761,y11,University of Mary Washington;VA,Fredericksburg (city),38.3025,-77.4761,y11,University of Mary Washington
+Marymount University|VA,Arlington,38.9056,-77.1288,y11;VA,Arlington,38.9056,-77.1288,y11;VA,Arlington,38.9056,-77.1288,y11;VA,Arlington,38.9056,-77.1288,y11
+Marlins|VA,Virginia Beach (city),36.8684,-76.1861,y11,Virginia Wesleyan University;VA,Virginia Beach (city),36.8684,-76.1861,y11,Virginia Wesleyan University;VA,Virginia Beach (city),36.8684,-76.1861,y11,Virginia Wesleyan University;VA,Virginia Beach (city),36.8684,-76.1861,y11,Virginia Wesleyan University
+Marshall University|WV,Cabell,38.4225,-82.4290,y14;WV,Cabell,38.4225,-82.4290,y14;WV,Cabell,38.4225,-82.4290,y14;WV,Cabell,38.4225,-82.4290,y14
+Madison Area Technical College|WI,Dane,43.1218,-89.3279,y14;WI,Dane,43.1218,-89.3279,y14;WI,Dane,43.1218,-89.3279,y14;WI,Dane,43.1218,-89.3279,y14
+Madison College|WI,Dane,43.1218,-89.3279,y14,Madison Area Technical College;WI,Dane,43.1218,-89.3279,y14,Madison Area Technical College;WI,Dane,43.1218,-89.3279,y14,Madison Area Technical College;WI,Dane,43.1218,-89.3279,y14,Madison Area Technical College
+Maranatha Baptist University|WI,Jefferson,43.1950,-88.7370,y8;WI,Jefferson,43.1950,-88.7370,y8;WI,Jefferson,43.1950,-88.7370,y8;WI,Jefferson,43.1950,-88.7370,y8
+Maranatha College|WI,Jefferson,43.1950,-88.7370,y8,Maranatha Baptist University;WI,Jefferson,43.1950,-88.7370,y8,Maranatha Baptist University;WI,Jefferson,43.1950,-88.7370,y8,Maranatha Baptist University;WI,Jefferson,43.1950,-88.7370,y8,Maranatha Baptist University
+Maranatha|WI,Jefferson,43.1950,-88.7370,y8,Maranatha Baptist University;WI,Jefferson,43.1950,-88.7370,y8,Maranatha Baptist University;WI,Jefferson,43.1950,-88.7370,y8,Maranatha Baptist University;WI,Jefferson,43.1950,-88.7370,y8,Maranatha Baptist University
+Maranatha Baptist College|WI,Jefferson,43.1950,-88.7370,y8,Maranatha Baptist University;WI,Jefferson,43.1950,-88.7370,y8,Maranatha Baptist University;WI,Jefferson,43.1950,-88.7370,y8,Maranatha Baptist University;WI,Jefferson,43.1950,-88.7370,y8,Maranatha Baptist University
+Maranatha Bible College|WI,Jefferson,43.1950,-88.7370,y8,Maranatha Baptist University;WI,Jefferson,43.1950,-88.7370,y8,Maranatha Baptist University;WI,Jefferson,43.1950,-88.7370,y8,Maranatha Baptist University;WI,Jefferson,43.1950,-88.7370,y8,Maranatha Baptist University
+Maranatha Baptist Bible College|WI,Jefferson,43.1950,-88.7370,y8,Maranatha Baptist University;WI,Jefferson,43.1950,-88.7370,y8,Maranatha Baptist University;WI,Jefferson,43.1950,-88.7370,y8,Maranatha Baptist University;WI,Jefferson,43.1950,-88.7370,y8,Maranatha Baptist University
+Marantha|WI,Jefferson,43.1950,-88.7370,y8,Maranatha Baptist University;WI,Jefferson,43.1950,-88.7370,y8,Maranatha Baptist University;WI,Jefferson,43.1950,-88.7370,y8,Maranatha Baptist University;WI,Jefferson,43.1950,-88.7370,y8,Maranatha Baptist University
+Maranatha University|WI,Jefferson,43.1950,-88.7370,y8,Maranatha Baptist University;WI,Jefferson,43.1950,-88.7370,y8,Maranatha Baptist University;WI,Jefferson,43.1950,-88.7370,y8,Maranatha Baptist University;WI,Jefferson,43.1950,-88.7370,y8,Maranatha Baptist University
+Maranatha Bible University|WI,Jefferson,43.1950,-88.7370,y8,Maranatha Baptist University;WI,Jefferson,43.1950,-88.7370,y8,Maranatha Baptist University;WI,Jefferson,43.1950,-88.7370,y8,Maranatha Baptist University;WI,Jefferson,43.1950,-88.7370,y8,Maranatha Baptist University
+Marian University of Fond du Lac|WI,Fond du Lac,43.7774,-88.4206,y11,Marian University;WI,Fond du Lac,43.7774,-88.4206,y11,Marian University;WI,Fond du Lac,43.7774,-88.4206,y11,Marian University;WI,Fond du Lac,43.7774,-88.4206,y11,Marian University
+Marquette University|WI,Milwaukee,43.0390,-87.9280,y14;WI,Milwaukee,43.0390,-87.9280,y14;WI,Milwaukee,43.0390,-87.9280,y14;WI,Milwaukee,43.0390,-87.9280,y14
+MACU|OK,Cleveland,35.3478,-97.5783,y11,Mid-America Christian University;OK,Cleveland,35.3478,-97.5783,y11,Mid-America Christian University;OK,Cleveland,35.3478,-97.5783,y11,Mid-America Christian University;OK,Cleveland,35.3478,-97.5783,y11,Mid-America Christian University
+Massachusetts School of Law|MA,Essex,42.6821,-71.1995,y8;MA,Essex,42.6821,-71.1995,y8;MA,Essex,42.6821,-71.1995,y8;MA,Essex,42.6821,-71.1995,y8
+Manna University|NC,Cumberland,35.0586,-78.9613,y8;NC,Cumberland,35.0586,-78.9613,y8;NC,Cumberland,35.0586,-78.9613,y8;NC,Cumberland,35.0586,-78.9613,y8
+Manna U|NC,Cumberland,35.0586,-78.9613,y8,Manna University;NC,Cumberland,35.0586,-78.9613,y8,Manna University;NC,Cumberland,35.0586,-78.9613,y8,Manna University;NC,Cumberland,35.0586,-78.9613,y8,Manna University
+Maine Media College|ME,Knox,44.1937,-69.0765,y8;ME,Knox,44.1937,-69.0765,y8;ME,Knox,44.1937,-69.0765,y8;ME,Knox,44.1937,-69.0765,y8
+Madera Community College|CA,Madera,36.9251,-119.9979,y13;CA,Madera,36.9251,-119.9979,y13;CA,Madera,36.9251,-119.9979,y13;CA,Madera,36.9251,-119.9979,y13
+Marian University-Ancilla|IN,Marshall,41.3379,-86.4459,y8;IN,Marshall,41.3379,-86.4459,y8;IN,Marshall,41.3379,-86.4459,y8;IN,Marshall,41.3379,-86.4459,y8
+Margrace Mill Village|NC,Cleveland,35.2249,-81.3632,z9;NC,Cleveland,35.2249,-81.3632,z9;NC,Cleveland,35.2249,-81.3632,z9;NC,Cleveland,35.2249,-81.3632,z9
+Mars Hill College|NC,Madison,35.8267,-82.5507,z9;NC,Madison,35.8267,-82.5507,z9;NC,Buncombe,35.7958,-82.5503,z9;NC,Madison,35.8267,-82.5507,z9;NC,Buncombe,35.7958,-82.5503,z9;NC,Madison,35.8267,-82.5507,z9;NC,Buncombe,35.7958,-82.5503,z9
+Masonboro Sound|NC,New Hanover,34.1771,-77.8460,z9;NC,New Hanover,34.1771,-77.8460,z9;NC,New Hanover,34.1771,-77.8460,z9;NC,New Hanover,34.1771,-77.8460,z9
+Mayodan Downtown|NC,Rockingham,36.4124,-79.9671,z9;NC,Rockingham,36.4124,-79.9671,z9;NC,Rockingham,36.4124,-79.9671,z9;NC,Rockingham,36.4124,-79.9671,z9
+Madonna Acres|NC,Wake,35.7904,-78.6153,z9;NC,Wake,35.7904,-78.6153,z9;NC,Wake,35.7904,-78.6153,z9;NC,Wake,35.7904,-78.6153,z9
+MacDougal-Sullivan Gardens|NY,New York,40.7285,-74.0013,z9;NY,New York,40.7284,-74.0023,z9;NY,New York,40.7284,-74.0023,z9;NY,New York,40.7284,-74.0023,z9
+Madison Square North|NY,New York,40.7443,-73.9883,z9;NY,New York,40.7443,-73.9883,z9;NY,New York,40.7443,-73.9883,z9;NY,New York,40.7443,-73.9883,z9
+Malakoff Diggins-North Bloomfield|CA,Nevada,39.3709,-120.9132,z9;CA,Nevada,39.3709,-120.9132,z9;CA,Nevada,39.3709,-120.9132,z9
+Manzanita Lake Naturalist's Services|CA,Shasta,40.5354,-121.5624,z9;CA,Shasta,40.5354,-121.5624,z9;CA,Shasta,40.5354,-121.5624,z9
+Mare Island|CA,Solano,38.0866,-122.2657,z9;CA,Solano,38.0866,-122.2657,z9;CA,Solano,38.0866,-122.2657,z9
+Marine Corps Recruit Depot|CA,San Diego,32.7429,-117.1992,z9;CA,San Diego,32.7429,-117.1992,z9;CA,San Diego,32.7429,-117.1992,z9
+Mariposa Town|CA,Mariposa,37.4873,-119.9661,z9;CA,Mariposa,37.4873,-119.9661,z9;CA,Mariposa,37.4873,-119.9661,z9
+Marjorie Webster Junior College|DC,District of Columbia,38.9866,-77.0379,z9;DC,District of Columbia,38.9866,-77.0379,z9;DC,District of Columbia,38.9866,-77.0379,z9
+MacFarlane Homestead|FL,Miami-Dade,25.7283,-80.2586,z9;FL,Miami-Dade,25.7283,-80.2586,z9;FL,Miami-Dade,25.7283,-80.2586,z9
+Maine Colony|FL,Sarasota,27.2800,-82.5181,z9;FL,Sarasota,27.2800,-82.5181,z9;FL,Sarasota,27.2800,-82.5181,z9
+Manasota Beach Club|FL,Sarasota,26.9882,-82.4008,z9;FL,Sarasota,26.9882,-82.4008,z9;FL,Sarasota,26.9882,-82.4008,z9
+Mango Promenade|FL,Palm Beach,26.6978,-80.0531,z9;FL,Palm Beach,26.6978,-80.0531,z9;FL,Palm Beach,26.6978,-80.0531,z9
+Main Mall|NY,Dutchess,41.7036,-73.9267,z9;NY,Dutchess,41.7036,-73.9267,z9;NY,Dutchess,41.7036,-73.9267,z9
+Malone Downtown|NY,Franklin,44.8499,-74.2921,z9;NY,Franklin,44.8499,-74.2921,z9;NY,Franklin,44.8499,-74.2921,z9
+Manlius Village|NY,Onondaga,43.0031,-75.9750,z9;NY,Onondaga,43.0031,-75.9750,z9;NY,Onondaga,43.0031,-75.9750,z9
+Mansion|NY,Albany,42.6459,-73.7582,z9;NY,Albany,42.6459,-73.7582,z9;NY,Albany,42.6459,-73.7582,z9
+Madison County Courthouse|VA,Madison,38.3797,-78.2578,z9;VA,Madison,38.3797,-78.2578,z9;VA,Madison,38.3797,-78.2578,z9
+Madison-Barbour|VA,Orange,38.2111,-78.2391,z9;VA,Orange,38.2111,-78.2391,z9;VA,Orange,38.2111,-78.2391,z9
+Main Street Banking|VA,Richmond (city),37.5383,-77.4360,z9;VA,Richmond (city),37.5383,-77.4360,z9;VA,Richmond (city),37.5383,-77.4360,z9
+Manchester Industrial|VA,Richmond,37.5267,-77.4366,z9;VA,Richmond,37.5267,-77.4366,z9;VA,Richmond,37.5267,-77.4366,z9
+Manchester Residential and|VA,Richmond,37.5235,-77.4484,z9;VA,Richmond,37.5235,-77.4484,z9;VA,Richmond,37.5235,-77.4484,z9
+Manchester Trucking and|VA,Richmond,37.5144,-77.4335,z9;VA,Richmond,37.5144,-77.4335,z9;VA,Richmond,37.5144,-77.4335,z9
+Martha Jefferson|VA,Charlottesville (city),38.0352,-78.4699,z9;VA,Charlottesville (city),38.0352,-78.4699,z9;VA,Charlottesville (city),38.0352,-78.4699,z9
+Mawavi|VA,Prince William,38.5806,-77.4151,z9;VA,Prince William,38.5806,-77.4151,z9;VA,Prince William,38.5806,-77.4151,z9

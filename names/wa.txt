@@ -25,7 +25,7 @@ Wabeno|WI,Forest,45.4386,-88.6604,11
 Wabun|VA,Roanoke,37.2490,-80.1414,0
 Wabuska|NV,Lyon,39.1438,-119.1832,0
 Wacahoota|FL,Alachua,29.5566,-82.3909,0
-Waccabuc|NY,Westchester,41.2907,-73.5954,0
+Waccabuc|NY,Westchester,41.2907,-73.5954,0;NY,Westchester,41.2900,-73.5938,z9;NY,Westchester,41.2900,-73.5938,z9;NY,Westchester,41.2900,-73.5938,z9
 Wachapreague|VA,Accomack,37.6043,-75.6897,8
 Wachesaw Landing|SC,Georgetown,33.5607,-79.0848,0
 Wachesaw Place|SC,Georgetown,33.5477,-79.0470,0
@@ -52,7 +52,7 @@ Waddell|AZ,Maricopa,33.6114,-112.4271,0;LA,East Carroll,32.7524,-91.2701,0;MS,Cl
 Waddells Corner|MD,Dorchester,38.6515,-75.9030,0
 Waddells Mill|FL,Jackson,30.8705,-85.3255,0
 Waddeys|VA,Northumberland,37.7846,-76.3563,0
-Waddington|CA,Humboldt,40.5671,-124.2017,0;NY,St. Lawrence,44.8645,-75.2041,10
+Waddington|CA,Humboldt,40.5671,-124.2017,0;NY,St. Lawrence,44.8645,-75.2041,10;NY,St. Lawrence,44.8637,-75.2034,z9;NY,St. Lawrence,44.8637,-75.2034,z9;NY,St. Lawrence,44.8637,-75.2034,z9
 Waddle|PA,Centre,40.8339,-77.9347,0
 Waddy|KY,Shelby,38.1370,-85.0744,0
 Wade|AR,Sevier,33.9843,-94.3827,0;FL,Alachua,29.7414,-82.6193,0;FL,Hillsborough,28.0947,-82.1498,0;MS,Jackson,30.6424,-88.5697,12;MS,Sunflower,33.8409,-90.4645,x;MT,Carbon,45.1586,-108.8193,0;NC,Cumberland,35.1629,-78.7361,9;OH,Washington,39.4406,-81.1726,0;OK,Bryan,33.8890,-96.0761,0;TN,Rutherford,35.9609,-86.4955,0;WV,Nicholas,38.5379,-80.8207,0;WV,Wetzel,39.7079,-80.5617,0
@@ -189,7 +189,7 @@ Wakatomika|OH,Coshocton,40.1987,-82.0471,0;OH,Muskingum,40.1209,-82.0110,x
 Wake|AR,Baxter,36.3056,-92.2115,x;TX,Crosby,33.7826,-101.0946,0;VA,Middlesex,37.5682,-76.4291,0
 Wake County|NC,,35.790,-78.650,c
 Wake Crossroads|NC,Wake,35.8832,-78.5100,0
-Wake Forest|NC,Wake,35.9799,-78.5097,16;VA,Montgomery,37.2215,-80.5720,0
+Wake Forest|NC,Wake,35.9799,-78.5097,16;VA,Montgomery,37.2215,-80.5720,0;NC,Wake,35.9795,-78.5132,z9;NC,Wake,35.9795,-78.5132,z9;NC,Wake,35.9795,-78.5132,z9;NC,Wake,35.9795,-78.5132,z9
 Wake Robin Fields|IN,Porter,41.6150,-87.0261,0
 Wake Village|TX,Bowie,33.4268,-94.1063,13
 Wakeby|MA,Barnstable,41.6779,-70.4742,0
@@ -273,7 +273,7 @@ Waldenwood|TX,Harris,30.0900,-95.5752,0
 Waldheim|LA,St. Tammany,30.5563,-90.0120,0;PA,Adams,39.9076,-77.0603,0
 Waldheim Park|PA,Lehigh,40.5707,-75.4532,0
 Walding|LA,Rapides,31.2041,-92.7679,0
-Waldo|AL,Talladega,33.3804,-86.0269,8;AR,Columbia,33.3515,-93.2957,10;CA,Marin,37.8710,-122.5036,0;FL,Alachua,29.7897,-82.1673,10;IL,Livingston,40.7981,-88.8326,0;KS,Russell,39.1183,-98.7981,5;KY,Magoffin,37.5759,-82.9777,0;ME,Waldo,44.5126,-69.0761,0;MN,Lake,47.0660,-91.6991,0;MO,Jackson,38.9939,-94.5919,0;MO,Webster,37.1892,-92.7446,0;MS,Neshoba,32.7374,-89.2770,0;NM,Santa Fe,35.4506,-106.1478,x;OH,Marion,40.4589,-83.0771,8;WI,Sheboygan,43.6747,-87.9487,9
+Waldo|AL,Talladega,33.3804,-86.0269,8;AR,Columbia,33.3515,-93.2957,10;CA,Marin,37.8710,-122.5036,0;FL,Alachua,29.7897,-82.1673,10;IL,Livingston,40.7981,-88.8326,0;KS,Russell,39.1183,-98.7981,5;KY,Magoffin,37.5759,-82.9777,0;ME,Waldo,44.5126,-69.0761,0;MN,Lake,47.0660,-91.6991,0;MO,Jackson,38.9939,-94.5919,0;MO,Webster,37.1892,-92.7446,0;MS,Neshoba,32.7374,-89.2770,0;NM,Santa Fe,35.4506,-106.1478,x;OH,Marion,40.4589,-83.0771,8;WI,Sheboygan,43.6747,-87.9487,9;FL,Alachua,29.7913,-82.1703,z9;FL,Alachua,29.7913,-82.1703,z9;FL,Alachua,29.7913,-82.1703,z9
 Waldo County|ME,,44.485,-69.122,c
 Waldo Junction|CA,Yuba,39.1110,-121.3091,0
 Waldoboro|ME,Lincoln,44.0954,-69.3756,12
@@ -384,7 +384,7 @@ Walla Walla|IL,Cumberland,39.2009,-88.1923,0;WA,Walla Walla,46.0646,-118.3430,15
 Walla Walla County|WA,,46.230,-118.478,c
 Walla Walla East|WA,Walla Walla,46.0458,-118.3031,10
 Walla Watta|NC,Beaufort,35.5854,-76.8736,0
-Wallace|AL,Escambia,31.2096,-87.2183,0;AR,Ashley,33.2498,-91.7440,0;AR,Little River,33.6818,-94.3585,0;CA,Calaveras,38.1941,-120.9780,12;FL,Hillsborough,27.9763,-82.4394,0;FL,Santa Rosa,30.6774,-87.1800,13;GA,DeKalb,33.8054,-84.3366,x;GA,Pulaski,32.1971,-83.4971,0;IA,Dickinson,43.2700,-95.3292,0;ID,Shoshone,47.4741,-115.9279,10;IN,Fountain,39.9864,-87.1483,6;KS,Wallace,38.9114,-101.5916,6;KY,Woodford,38.1212,-84.6922,0;LA,De Soto,31.8957,-93.4571,0;LA,St. John the Baptist,30.0433,-90.6673,12;MI,Alcona,44.5320,-83.6655,0;MI,Menominee,45.3261,-87.6140,0;MO,Buchanan,39.5553,-94.8469,0;MS,Panola,34.3732,-89.7320,0;NC,Duplin,34.7357,-77.9953,12;NE,Lincoln,40.8383,-101.1649,8;NV,Clark,35.5139,-114.7697,x;NY,Steuben,42.4412,-77.4589,0;OR,Lane,43.6526,-123.0887,x;PA,Allegheny,40.2323,-79.9631,0;PA,Chester,40.0884,-75.7444,0;SC,Marlboro,34.7202,-79.8415,12;SD,Codington,45.0861,-97.4759,7;TX,Van Zandt,32.5468,-95.9405,0;UT,Weber,41.2172,-111.9469,0;VA,Washington,36.6529,-82.1279,0;WV,Harrison,39.4095,-80.4898,10;WV,Kanawha,38.4590,-81.6618,0
+Wallace|AL,Escambia,31.2096,-87.2183,0;AR,Ashley,33.2498,-91.7440,0;AR,Little River,33.6818,-94.3585,0;CA,Calaveras,38.1941,-120.9780,12;FL,Hillsborough,27.9763,-82.4394,0;FL,Santa Rosa,30.6774,-87.1800,13;GA,DeKalb,33.8054,-84.3366,x;GA,Pulaski,32.1971,-83.4971,0;IA,Dickinson,43.2700,-95.3292,0;ID,Shoshone,47.4741,-115.9279,10;IN,Fountain,39.9864,-87.1483,6;KS,Wallace,38.9114,-101.5916,6;KY,Woodford,38.1212,-84.6922,0;LA,De Soto,31.8957,-93.4571,0;LA,St. John the Baptist,30.0433,-90.6673,12;MI,Alcona,44.5320,-83.6655,0;MI,Menominee,45.3261,-87.6140,0;MO,Buchanan,39.5553,-94.8469,0;MS,Panola,34.3732,-89.7320,0;NC,Duplin,34.7357,-77.9953,12;NE,Lincoln,40.8383,-101.1649,8;NV,Clark,35.5139,-114.7697,x;NY,Steuben,42.4412,-77.4589,0;OR,Lane,43.6526,-123.0887,x;PA,Allegheny,40.2323,-79.9631,0;PA,Chester,40.0884,-75.7444,0;SC,Marlboro,34.7202,-79.8415,12;SD,Codington,45.0861,-97.4759,7;TX,Van Zandt,32.5468,-95.9405,0;UT,Weber,41.2172,-111.9469,0;VA,Washington,36.6529,-82.1279,0;WV,Harrison,39.4095,-80.4898,10;WV,Kanawha,38.4590,-81.6618,0;NC,Duplin,34.7357,-77.9929,z9;NC,Duplin,34.7357,-77.9929,z9;NC,Duplin,34.7357,-77.9929,z9
 Wallace Acres|NC,Wilkes,36.2085,-81.1390,0;TN,Marshall,35.4609,-86.7794,0
 Wallace Center|CA,Kern,35.1697,-119.4657,0
 Wallace City|PA,Beaver,40.6770,-80.1898,0
@@ -501,7 +501,7 @@ Walnut Grove Corner|AR,Poinsett,35.6276,-90.6176,0
 Walnut Grove Estates|OH,Delaware,40.1844,-82.9200,0
 Walnut Grove Mills|MD,Carroll,39.5087,-76.9294,0
 Walnut Heights|CA,Contra Costa,37.8766,-122.0511,0;VA,Greensville,36.7029,-77.5678,0
-Walnut Hill|AL,Limestone,34.9098,-87.0242,0;AL,Tallapoosa,32.7101,-85.7855,0;AR,Benton,36.4084,-93.9913,0;AR,Lafayette,33.1099,-93.6841,0;DE,New Castle,39.7987,-75.6941,0;FL,Escambia,30.8855,-87.5100,0;GA,Franklin,34.3537,-83.3365,x;IL,Marion,38.4773,-89.0434,7;KY,Allen,36.7231,-86.0458,0;KY,Fayette,37.9592,-84.4158,0;KY,Fayette,38.0112,-84.3874,0;LA,East Baton Rouge,30.4291,-91.1490,0;LA,Vernon,31.1968,-93.0918,0;MA,Middlesex,42.4959,-71.1287,0;MD,Carroll,39.5354,-77.1153,0;MD,Montgomery,39.1298,-77.1803,0;ME,Cumberland,43.8245,-70.2467,0;ME,York,43.2373,-70.5945,0;OH,Trumbull,41.2459,-80.5220,x;PA,Fayette,40.0937,-79.5686,0;PA,Greene,39.7406,-79.9092,0;PA,Montgomery,40.0971,-75.0780,0;SC,Beaufort,32.4682,-80.6432,0;TN,Crockett,35.7154,-89.0476,0;TN,Roane,35.9506,-84.5338,0;TN,Sullivan,36.5698,-82.2568,11;VA,Petersburg (city),37.2004,-77.3919,0;VA,Stafford,38.3387,-77.4285,0;WV,Logan,37.8237,-82.0293,0
+Walnut Hill|AL,Limestone,34.9098,-87.0242,0;AL,Tallapoosa,32.7101,-85.7855,0;AR,Benton,36.4084,-93.9913,0;AR,Lafayette,33.1099,-93.6841,0;DE,New Castle,39.7987,-75.6941,0;FL,Escambia,30.8855,-87.5100,0;GA,Franklin,34.3537,-83.3365,x;IL,Marion,38.4773,-89.0434,7;KY,Allen,36.7231,-86.0458,0;KY,Fayette,37.9592,-84.4158,0;KY,Fayette,38.0112,-84.3874,0;LA,East Baton Rouge,30.4291,-91.1490,0;LA,Vernon,31.1968,-93.0918,0;MA,Middlesex,42.4959,-71.1287,0;MD,Carroll,39.5354,-77.1153,0;MD,Montgomery,39.1298,-77.1803,0;ME,Cumberland,43.8245,-70.2467,0;ME,York,43.2373,-70.5945,0;OH,Trumbull,41.2459,-80.5220,x;PA,Fayette,40.0937,-79.5686,0;PA,Greene,39.7406,-79.9092,0;PA,Montgomery,40.0971,-75.0780,0;SC,Beaufort,32.4682,-80.6432,0;TN,Crockett,35.7154,-89.0476,0;TN,Roane,35.9506,-84.5338,0;TN,Sullivan,36.5698,-82.2568,11;VA,Petersburg (city),37.2004,-77.3919,0;VA,Stafford,38.3387,-77.4285,0;WV,Logan,37.8237,-82.0293,0;NC,Wake,35.7318,-78.4458,z9;NC,Wake,35.7318,-78.4458,z9;VA,Petersburg (city),37.2060,-77.3967,z9;NC,Wake,35.7318,-78.4458,z9;VA,Petersburg (city),37.2060,-77.3967,z9;NC,Wake,35.7318,-78.4458,z9;VA,Petersburg (city),37.2060,-77.3967,z9
 Walnut Hill Addition|UT,Weber,41.2577,-111.9763,0
 Walnut Hill Estates|TN,Blount,35.6890,-84.0146,0;VA,Suffolk (city),36.7176,-76.5650,0
 Walnut Hill Gardens|VA,Petersburg (city),37.1951,-77.3816,0
@@ -513,7 +513,7 @@ Walnut Landing|MD,Dorchester,38.4207,-76.2461,0;MD,Dorchester,38.5304,-75.7658,0
 Walnut Lane|LA,Union,32.6057,-92.3490,x
 Walnut Ledge|VT,Chittenden,44.6000,-73.1971,0
 Walnut Log|TN,Obion,36.4678,-89.3156,0
-Walnut Park|AL,Etowah,34.0145,-86.0591,0;CA,Los Angeles,33.9681,-118.2251,9;OH,Lawrence,38.4095,-82.5202,0
+Walnut Park|AL,Etowah,34.0145,-86.0591,0;CA,Los Angeles,33.9681,-118.2251,9;OH,Lawrence,38.4095,-82.5202,0;NY,Onondaga,43.0425,-76.1322,z9;NY,Onondaga,43.0425,-76.1322,z9;NY,Onondaga,43.0425,-76.1322,z9
 Walnut Park East|MO,St. Louis (city),38.6977,-90.2482,0
 Walnut Park West|MO,St. Louis (city),38.7054,-90.2570,0
 Walnut Point|MI,Calhoun,42.3503,-84.9853,0;VA,Northumberland,37.9849,-76.4636,x
@@ -540,7 +540,7 @@ Walsburg|KS,Riley,39.3931,-96.8117,0
 Walsenburg|CO,Huerfano,37.6242,-104.7803,12
 Walser|NC,Davidson,35.7799,-80.1214,0;OH,Perry,39.9131,-82.3546,0
 Walser Crossing|ND,Slope,46.6192,-103.5963,0
-Walsh|CO,Baca,37.3861,-102.2782,9;IL,Randolph,38.0895,-89.8509,0;KY,Greenup,38.6812,-82.9649,0;LA,Bienville,32.3710,-92.9135,0;MI,Schoolcraft,46.3455,-86.1843,0;MS,Warren,32.5712,-90.8395,0;NC,Wilkes,36.2637,-81.3862,x;PA,Clearfield,41.1651,-78.6334,0;SC,Beaufort,32.4427,-80.7187,0;WI,Marinette,45.1794,-87.7626,0
+Walsh|CO,Baca,37.3861,-102.2782,9;IL,Randolph,38.0895,-89.8509,0;KY,Greenup,38.6812,-82.9649,0;LA,Bienville,32.3710,-92.9135,0;MI,Schoolcraft,46.3455,-86.1843,0;MS,Warren,32.5712,-90.8395,0;NC,Wilkes,36.2637,-81.3862,x;PA,Clearfield,41.1651,-78.6334,0;SC,Beaufort,32.4427,-80.7187,0;WI,Marinette,45.1794,-87.7626,0;MI,Oakland,42.5739,-83.1472,y8,Walsh College;MI,Oakland,42.5739,-83.1472,y8,Walsh College;MI,Oakland,42.5739,-83.1472,y8,Walsh College;MI,Oakland,42.5739,-83.1472,y8,Walsh College
 Walsh County|ND,,48.369,-97.721,c
 Walsh Landing|CA,Sonoma,38.5555,-123.3006,0
 Walsh Station|CA,Sacramento,38.5288,-121.3347,0
@@ -692,7 +692,7 @@ Wapocomo|WV,Hampshire,39.3951,-78.7347,0
 Wappapello|MO,Wayne,36.9356,-90.2709,0
 Wapping|CT,Capitol,41.8273,-72.5531,0;MA,Franklin,42.5251,-72.6079,0
 Wapping Mews Elderly Housing|CT,Capitol,41.8348,-72.5134,0
-Wappingers Falls|NY,Dutchess,41.5965,-73.9110,13
+Wappingers Falls|NY,Dutchess,41.5965,-73.9110,13;NY,Dutchess,41.5973,-73.9179,z9;NY,Dutchess,41.5973,-73.9179,z9;NY,Dutchess,41.5973,-73.9179,z9
 Wappo Heights|SC,Charleston,32.7716,-79.9676,0
 Wappoo Shores|SC,Charleston,32.7788,-80.0109,0
 Wappoola|SC,Berkeley,33.0979,-79.9901,0
@@ -860,7 +860,7 @@ Warrens Park|MD,Worcester,38.3768,-75.0708,0
 Warrensburg|IL,Macon,39.9328,-89.0620,10;MO,Johnson,38.7628,-93.7360,14;NY,Warren,43.4967,-73.7762,12;OH,Delaware,40.3059,-83.1685,0;TN,Greene,36.1273,-83.0943,0
 Warrensville|NC,Ashe,36.4607,-81.5190,0;OH,Cuyahoga,41.4426,-81.5171,0;PA,Lycoming,41.3265,-76.9455,0
 Warrensville Heights|OH,Cuyahoga,41.4351,-81.5362,14
-Warrenton|AL,Marshall,34.3568,-86.3594,0;AR,Lincoln,33.8390,-91.6585,0;GA,Warren,33.4071,-82.6621,11;IN,Gibson,38.1731,-87.5328,0;KY,Fayette,38.0665,-84.4669,0;MO,Warren,38.8114,-91.1415,13;MS,Warren,32.2474,-90.9284,0;NC,Warren,36.3985,-78.1553,10;OH,Jefferson,40.1920,-80.6801,0;OR,Clatsop,46.1651,-123.9238,13;SC,Abbeville,34.1565,-82.4754,0;TX,Fayette,30.0174,-96.7319,0;VA,Fauquier,38.7135,-77.7953,13
+Warrenton|AL,Marshall,34.3568,-86.3594,0;AR,Lincoln,33.8390,-91.6585,0;GA,Warren,33.4071,-82.6621,11;IN,Gibson,38.1731,-87.5328,0;KY,Fayette,38.0665,-84.4669,0;MO,Warren,38.8114,-91.1415,13;MS,Warren,32.2474,-90.9284,0;NC,Warren,36.3985,-78.1553,10;OH,Jefferson,40.1920,-80.6801,0;OR,Clatsop,46.1651,-123.9238,13;SC,Abbeville,34.1565,-82.4754,0;TX,Fayette,30.0174,-96.7319,0;VA,Fauquier,38.7135,-77.7953,13;NC,Warren,36.3983,-78.1542,z9;NC,Warren,36.3983,-78.1542,z9;VA,Fauquier,38.7130,-77.7940,z9;NC,Warren,36.3983,-78.1542,z9;VA,Fauquier,38.7130,-77.7940,z9;NC,Warren,36.3983,-78.1542,z9;VA,Fauquier,38.7130,-77.7940,z9
 Warrenton Center|VA,Stafford,38.3550,-77.5090,0
 Warrenton Estates|AL,Montgomery,32.3138,-86.2369,0
 Warrenton Heights|MS,Warren,32.2376,-90.9168,0
@@ -885,7 +885,7 @@ Warriorstand|AL,Macon,32.3118,-85.5533,0
 Warrlinda|MD,Charles,38.5682,-76.9766,0
 Warroad|MN,Roseau,48.9053,-95.3144,11
 Warrwood|UT,Salt Lake,40.6999,-111.9758,0
-Warsaw|AL,Sumter,32.9376,-88.2031,0;AR,Pulaski,34.9523,-92.1551,0;GA,Fulton,34.0182,-84.1902,0;GA,McIntosh,31.5899,-81.4951,0;IL,Hancock,40.3592,-91.4346,11;IN,Kosciusko,41.2381,-85.8530,14;KY,Gallatin,38.7834,-84.9016,11;MN,Rice,44.2494,-93.3938,9;MO,Benton,38.2431,-93.3819,11;MS,Marshall,34.8309,-89.6862,0;MS,Washington,33.1943,-90.8651,0;NC,Duplin,34.9993,-78.0911,11;ND,Walsh,48.2961,-97.2548,0;NY,Wyoming,42.7401,-78.1328,12;OH,Coshocton,40.3353,-82.0068,9;PA,Jefferson,41.2151,-78.9534,0;PA,Lackawanna,41.4398,-75.6160,0;SC,Williamsburg,33.5085,-79.5503,0;TX,Kaufman,32.5501,-96.4203,0;VA,Richmond,37.9587,-76.7580,11
+Warsaw|AL,Sumter,32.9376,-88.2031,0;AR,Pulaski,34.9523,-92.1551,0;GA,Fulton,34.0182,-84.1902,0;GA,McIntosh,31.5899,-81.4951,0;IL,Hancock,40.3592,-91.4346,11;IN,Kosciusko,41.2381,-85.8530,14;KY,Gallatin,38.7834,-84.9016,11;MN,Rice,44.2494,-93.3938,9;MO,Benton,38.2431,-93.3819,11;MS,Marshall,34.8309,-89.6862,0;MS,Washington,33.1943,-90.8651,0;NC,Duplin,34.9993,-78.0911,11;ND,Walsh,48.2961,-97.2548,0;NY,Wyoming,42.7401,-78.1328,12;OH,Coshocton,40.3353,-82.0068,9;PA,Jefferson,41.2151,-78.9534,0;PA,Lackawanna,41.4398,-75.6160,0;SC,Williamsburg,33.5085,-79.5503,0;TX,Kaufman,32.5501,-96.4203,0;VA,Richmond,37.9587,-76.7580,11;NC,Duplin,35.0012,-78.0922,z9;NC,Duplin,35.0012,-78.0922,z9;NC,Duplin,35.0012,-78.0922,z9;NC,Duplin,35.0012,-78.0922,z9
 Warsaw Center|TX,Kaufman,32.5546,-96.4155,0
 Warsaw Ferry|LA,Madison,32.2976,-91.5271,0
 Warsaw Junction|OH,Coshocton,40.3290,-82.0121,0
@@ -902,7 +902,7 @@ Warwick Estates|SC,Sumter,33.8852,-80.3812,0
 Warwick Lawns|VA,Newport News (city),37.1224,-76.5241,0
 Warwick Park|DE,Sussex,38.5971,-75.2102,0
 Warwick Villa|KY,Jefferson,38.2600,-85.6176,0
-Warwick Village|VA,Alexandria (city),38.8343,-77.0644,0
+Warwick Village|VA,Alexandria (city),38.8343,-77.0644,0;NY,Orange,41.2589,-74.3571,z9;NY,Orange,41.2589,-74.3571,z9;NY,Orange,41.2589,-74.3571,z9
 Warwick on the James|VA,Newport News (city),37.0361,-76.4736,0
 Warwickshire|OH,Butler,39.4159,-84.5574,0
 Warwicktown|TN,Union,36.2312,-83.8796,0
@@ -924,23 +924,23 @@ Waseca|MN,Waseca,44.0777,-93.5074,13
 Waseca County|MN,,44.022,-93.587,c
 Waseck|CA,Humboldt,41.2168,-123.7553,0
 Waseka Acres|PA,Cumberland,40.1701,-76.9414,0
-Wasena|VA,Roanoke (city),37.2646,-79.9611,0
+Wasena|VA,Roanoke (city),37.2646,-79.9611,0;VA,Roanoke (city),37.2644,-79.9620,z9;VA,Roanoke (city),37.2644,-79.9620,z9;VA,Roanoke (city),37.2644,-79.9620,z9
 Wasepi|MI,St. Joseph,41.9409,-85.4617,0
 Washakie|UT,Box Elder,41.9441,-112.2172,0
 Washakie County|WY,,43.905,-107.683,c
 Washakie Ten|WY,Washakie,44.0955,-107.9087,0
 Washam|WY,Sweetwater,41.0166,-109.7696,11
-Washburn|AR,Sebastian,35.1684,-94.0935,0;IA,Black Hawk,42.4117,-92.2674,10;IL,Woodford,40.9192,-89.2912,10;ME,Aroostook,46.7900,-68.1575,11;MO,Barry,36.5870,-93.9660,9;NC,Cleveland,35.3310,-81.6293,0;NC,Rutherford,35.3932,-81.8165,0;ND,McLean,47.2892,-101.0290,10;TN,Grainger,36.2901,-83.5910,0;TX,Armstrong,35.1767,-101.5732,9;WI,Bayfield,46.6733,-90.8949,11;WV,Ritchie,39.1423,-81.0468,0
+Washburn|AR,Sebastian,35.1684,-94.0935,0;IA,Black Hawk,42.4117,-92.2674,10;IL,Woodford,40.9192,-89.2912,10;ME,Aroostook,46.7900,-68.1575,11;MO,Barry,36.5870,-93.9660,9;NC,Cleveland,35.3310,-81.6293,0;NC,Rutherford,35.3932,-81.8165,0;ND,McLean,47.2892,-101.0290,10;TN,Grainger,36.2901,-83.5910,0;TX,Armstrong,35.1767,-101.5732,9;WI,Bayfield,46.6733,-90.8949,11;WV,Ritchie,39.1423,-81.0468,0;NC,Rutherford,35.3930,-81.8162,z9;NC,Rutherford,35.3930,-81.8162,z9;NC,Rutherford,35.3930,-81.8162,z9;NC,Rutherford,35.3930,-81.8162,z9
 Washburn Corner|NH,Sullivan,43.5245,-72.0804,0
 Washburn County|WI,,45.899,-91.791,c
 Washburn Junction|ME,Aroostook,46.6939,-67.9909,0
-Washington|AL,Autauga,32.4062,-86.4572,x;AR,Hempstead,33.7740,-93.6827,7;AR,Randolph,36.3837,-90.8757,0;CA,Nevada,39.3593,-120.7991,10;CT,Northwest Hills,41.6315,-73.3107,0;DC,District of Columbia,38.8951,-77.0364,19;GA,Wilkes,33.7368,-82.7393,12;IA,Franklin,42.7478,-93.2713,0;IA,Washington,41.2992,-91.6929,13;IL,Tazewell,40.7036,-89.4073,14;IN,Daviess,38.6592,-87.1728,14;KS,Washington,39.8181,-97.0509,10;LA,St. Landry,30.6163,-92.0571,9;MA,Berkshire,42.3659,-73.1162,0;ME,Knox,44.2737,-69.3673,0;MI,Macomb,42.7245,-83.0360,0;MN,Fillmore,43.7758,-92.3388,0;MO,Franklin,38.5581,-91.0121,14;MS,Adams,31.5788,-91.2993,0;NC,Beaufort,35.5466,-77.0522,13;NE,Washington,41.3975,-96.2081,7;NH,Sullivan,43.1759,-72.0968,0;NJ,Burlington,39.6840,-74.5760,0;NJ,Warren,40.7584,-74.9793,13;NV,Nye,39.1552,-117.2351,0;OK,McClain,35.0590,-97.4845,10;PA,Cumberland,40.2023,-77.4780,0;PA,Washington,40.1740,-80.2462,14;RI,Kent,41.6884,-71.5667,0;SC,Berkeley,33.2693,-79.6690,0;TX,Washington,30.3252,-96.1566,0;UT,Washington,37.1305,-113.5083,15;VA,Rappahannock,38.7135,-78.1594,6;VT,Orange,44.1056,-72.4326,0;WI,Door,45.3947,-86.9315,0;WV,Wood,39.2612,-81.6718,11
+Washington|AL,Autauga,32.4062,-86.4572,x;AR,Hempstead,33.7740,-93.6827,7;AR,Randolph,36.3837,-90.8757,0;CA,Nevada,39.3593,-120.7991,10;CT,Northwest Hills,41.6315,-73.3107,0;DC,District of Columbia,38.8951,-77.0364,19;GA,Wilkes,33.7368,-82.7393,12;IA,Franklin,42.7478,-93.2713,0;IA,Washington,41.2992,-91.6929,13;IL,Tazewell,40.7036,-89.4073,14;IN,Daviess,38.6592,-87.1728,14;KS,Washington,39.8181,-97.0509,10;LA,St. Landry,30.6163,-92.0571,9;MA,Berkshire,42.3659,-73.1162,0;ME,Knox,44.2737,-69.3673,0;MI,Macomb,42.7245,-83.0360,0;MN,Fillmore,43.7758,-92.3388,0;MO,Franklin,38.5581,-91.0121,14;MS,Adams,31.5788,-91.2993,0;NC,Beaufort,35.5466,-77.0522,13;NE,Washington,41.3975,-96.2081,7;NH,Sullivan,43.1759,-72.0968,0;NJ,Burlington,39.6840,-74.5760,0;NJ,Warren,40.7584,-74.9793,13;NV,Nye,39.1552,-117.2351,0;OK,McClain,35.0590,-97.4845,10;PA,Cumberland,40.2023,-77.4780,0;PA,Washington,40.1740,-80.2462,14;RI,Kent,41.6884,-71.5667,0;SC,Berkeley,33.2693,-79.6690,0;TX,Washington,30.3252,-96.1566,0;UT,Washington,37.1305,-113.5083,15;VA,Rappahannock,38.7135,-78.1594,6;VT,Orange,44.1056,-72.4326,0;WI,Door,45.3947,-86.9315,0;WV,Wood,39.2612,-81.6718,11;NC,Beaufort,35.5414,-77.0537,z9;NC,Beaufort,35.5414,-77.0537,z9;VA,Rappahannock,38.7144,-78.1590,z9;NC,Beaufort,35.5414,-77.0537,z9;VA,Rappahannock,38.7144,-78.1590,z9;NC,Beaufort,35.5414,-77.0537,z9;VA,Rappahannock,38.7144,-78.1590,z9
 Washington Avenue Addition|UT,Weber,41.2786,-111.9736,0
 Washington Boro|PA,Lancaster,39.9926,-76.4672,10
 Washington Camp|AZ,Santa Cruz,31.3820,-110.6912,0
 Washington Center|IN,Noble,41.3250,-85.5972,0;IN,Whitley,41.0484,-85.5094,0;MO,Harrison,40.4269,-94.1569,0
 Washington City|DC,District of Columbia,38.9001,-77.0164,0
-Washington College|TN,Washington,36.2201,-82.5715,0
+Washington College|TN,Washington,36.2201,-82.5715,0;MD,Kent,39.2173,-76.0688,y8;MD,Kent,39.2173,-76.0688,y8;MD,Kent,39.2173,-76.0688,y8;MD,Kent,39.2173,-76.0688,y8
 Washington Colony|WA,Whatcom,48.7532,-122.4832,x
 Washington Corner|NJ,Morris,40.7682,-74.5629,0;VA,Caroline,38.1218,-77.4047,0
 Washington County|AL,,31.408,-88.208,c;AR,,35.979,-94.216,c;CO,,39.971,-103.201,c;FL,,30.611,-85.665,c;GA,,32.970,-82.796,c;IA,,41.336,-91.718,c;ID,,44.452,-116.785,c;IL,,38.352,-89.410,c;IN,,38.600,-86.105,c;KS,,39.784,-97.088,c;KY,,37.753,-85.175,c;MD,,39.604,-77.814,c;ME,,44.969,-67.609,c;MN,,45.039,-92.884,c;MO,,37.962,-90.877,c;MS,,33.284,-90.947,c;NC,,35.839,-76.569,c;NE,,41.531,-96.222,c;NY,,43.314,-73.431,c;OH,,39.455,-81.495,c;OK,,36.715,-95.904,c;OR,,45.560,-123.098,c;PA,,40.189,-80.248,c;RI,,41.396,-71.620,c;TN,,36.293,-82.497,c;TX,,30.215,-96.403,c;UT,,37.280,-113.505,c;VA,,36.724,-81.960,c;VT,,44.273,-72.615,c;WI,,43.368,-88.231,c
@@ -955,7 +955,7 @@ Washington Gardens|VA,Hampton (city),37.0432,-76.3149,0;WV,Wood,39.2320,-81.6729
 Washington Grove|MD,Montgomery,39.1398,-77.1753,9
 Washington Hall|OH,Carroll,40.5734,-81.0445,0;TN,Robertson,36.5200,-87.0056,x
 Washington Harbor|WA,Clallam,48.0790,-123.0452,0
-Washington Heights|AL,Jefferson,33.5654,-86.8267,0;DE,New Castle,39.7265,-75.6385,0;DE,Sussex,38.7126,-75.0955,0;GA,Dougherty,31.5510,-84.1519,0;GA,Wilkes,33.7382,-82.7657,0;IL,Cook,41.7064,-87.6562,0;MD,Carroll,39.5676,-76.9916,0;MD,Wicomico,38.3723,-75.5733,0;NC,Cleveland,35.2637,-81.5334,0;NC,Iredell,35.7624,-80.8973,0;NC,Pitt,35.5496,-77.0355,0;NJ,Middlesex,40.4551,-74.4096,0;NY,New York,40.8501,-73.9354,0;NY,Orange,41.4701,-74.4157,10;PA,Cumberland,40.2470,-76.8961,0;SC,Spartanburg,34.9385,-81.9412,0;TN,Hamilton,35.0876,-85.1708,0;TN,Knox,36.0137,-84.0735,0;TN,Washington,36.3057,-82.4249,0;VA,Roanoke (city),37.2987,-80.0000,0;VT,Orange,44.0898,-72.4590,0;WV,Boone,38.0357,-81.8315,0
+Washington Heights|AL,Jefferson,33.5654,-86.8267,0;DE,New Castle,39.7265,-75.6385,0;DE,Sussex,38.7126,-75.0955,0;GA,Dougherty,31.5510,-84.1519,0;GA,Wilkes,33.7382,-82.7657,0;IL,Cook,41.7064,-87.6562,0;MD,Carroll,39.5676,-76.9916,0;MD,Wicomico,38.3723,-75.5733,0;NC,Cleveland,35.2637,-81.5334,0;NC,Iredell,35.7624,-80.8973,0;NC,Pitt,35.5496,-77.0355,0;NJ,Middlesex,40.4551,-74.4096,0;NY,New York,40.8501,-73.9354,0;NY,Orange,41.4701,-74.4157,10;PA,Cumberland,40.2470,-76.8961,0;SC,Spartanburg,34.9385,-81.9412,0;TN,Hamilton,35.0876,-85.1708,0;TN,Knox,36.0137,-84.0735,0;TN,Washington,36.3057,-82.4249,0;VA,Roanoke (city),37.2987,-80.0000,0;VT,Orange,44.0898,-72.4590,0;WV,Boone,38.0357,-81.8315,0;DC,District of Columbia,38.9473,-77.0429,z9;DC,District of Columbia,38.9473,-77.0429,z9;DC,District of Columbia,38.9473,-77.0429,z9
 Washington Highlands|DC,District of Columbia,38.8321,-76.9947,0
 Washington Hill|AL,Autauga,32.4082,-86.4678,0;PA,Montgomery,40.2526,-75.6302,0
 Washington Hills|TN,Hamilton,35.0848,-85.1680,0
@@ -967,14 +967,14 @@ Washington Manor Park|MD,Howard,39.1829,-76.7669,0
 Washington Meadows|OH,Pickaway,39.5845,-82.8860,0
 Washington Mill|ID,Boise,43.8921,-115.7584,0
 Washington Mills|IA,Dubuque,42.3006,-90.7824,0;NY,Oneida,43.0501,-75.2729,9;OH,Greene,39.6476,-84.0469,0
-Washington Oaks|OH,Fayette,39.5428,-83.4296,0
+Washington Oaks|OH,Fayette,39.5428,-83.4296,0;FL,Flagler,29.6313,-81.2078,z9;FL,Flagler,29.6313,-81.2078,z9;FL,Flagler,29.6313,-81.2078,z9
 Washington Parish|LA,,30.853,-90.041,c
-Washington Park|AL,Colbert,34.7570,-87.6648,0;AL,Montgomery,32.3607,-86.3233,0;AZ,Gila,34.4245,-111.2676,11;DE,New Castle,39.6612,-75.5808,0;FL,Broward,26.1326,-80.1812,7;FL,Glades,26.8420,-81.0962,0;FL,Hillsborough,28.0205,-82.1155,0;IL,Cook,41.7925,-87.6181,0;IL,St. Clair,38.6351,-90.0929,11;MD,Kent,39.2248,-76.0855,0;NC,Beaufort,35.5327,-77.0325,9;NC,Davidson,35.7996,-80.2701,0;NJ,Middlesex,40.5140,-74.3982,0;PA,Montgomery,40.1051,-75.3796,0;RI,Providence,41.7833,-71.4111,0;SC,Horry,33.7085,-78.8650,0;SC,Richland,33.9590,-80.9943,0;VA,Greensville,36.6849,-77.5641,0;VA,Norfolk (city),36.9088,-76.2452,0;VA,Richmond,37.5899,-77.4422,0;WA,Yakima,46.5968,-120.4881,0
+Washington Park|AL,Colbert,34.7570,-87.6648,0;AL,Montgomery,32.3607,-86.3233,0;AZ,Gila,34.4245,-111.2676,11;DE,New Castle,39.6612,-75.5808,0;FL,Broward,26.1326,-80.1812,7;FL,Glades,26.8420,-81.0962,0;FL,Hillsborough,28.0205,-82.1155,0;IL,Cook,41.7925,-87.6181,0;IL,St. Clair,38.6351,-90.0929,11;MD,Kent,39.2248,-76.0855,0;NC,Beaufort,35.5327,-77.0325,9;NC,Davidson,35.7996,-80.2701,0;NJ,Middlesex,40.5140,-74.3982,0;PA,Montgomery,40.1051,-75.3796,0;RI,Providence,41.7833,-71.4111,0;SC,Horry,33.7085,-78.8650,0;SC,Richland,33.9590,-80.9943,0;VA,Greensville,36.6849,-77.5641,0;VA,Norfolk (city),36.9088,-76.2452,0;VA,Richmond,37.5899,-77.4422,0;WA,Yakima,46.5968,-120.4881,0;NC,Forsyth,36.0733,-80.2446,z9;NC,Forsyth,36.0733,-80.2446,z9;NY,Albany,42.6576,-73.7730,z9;NY,Rensselaer,42.7241,-73.6926,z9;NC,Forsyth,36.0733,-80.2446,z9;NY,Albany,42.6576,-73.7730,z9;NY,Rensselaer,42.7241,-73.6926,z9;NC,Forsyth,36.0733,-80.2446,z9;NY,Albany,42.6576,-73.7730,z9;NY,Rensselaer,42.7241,-73.6926,z9
 Washington Park Court|IL,Cook,41.8050,-87.6150,0
 Washington Place|IN,Marion,39.7770,-86.0164,0;NC,Wilson,35.7163,-77.8930,0;TN,Hamilton,35.0890,-85.1694,0
 Washington Prairie|IA,Winneshiek,43.2703,-91.6138,0
 Washington Springs|VA,Washington,36.8168,-81.7485,0
-Washington Square|AL,Tuscaloosa,33.1910,-87.5889,0;GA,Peach,32.5229,-83.9074,0;NC,Wake,35.7860,-78.6150,0;PA,Montgomery,40.1487,-75.3074,0;UT,Salt Lake,40.5805,-111.8752,0;WV,Cabell,38.4170,-82.4285,0
+Washington Square|AL,Tuscaloosa,33.1910,-87.5889,0;GA,Peach,32.5229,-83.9074,0;NC,Wake,35.7860,-78.6150,0;PA,Montgomery,40.1487,-75.3074,0;UT,Salt Lake,40.5805,-111.8752,0;WV,Cabell,38.4170,-82.4285,0;NY,Oswego,43.4589,-76.5041,z9;NY,Oswego,43.4589,-76.5041,z9;NY,Oswego,43.4589,-76.5041,z9
 Washington Square Village|NY,New York,40.7281,-73.9978,0
 Washington Terrace|SC,Darlington,34.2902,-79.8570,0;UT,Weber,41.1727,-111.9766,13
 Washington Town|SC,Berkeley,33.0960,-80.1804,0
@@ -1065,7 +1065,7 @@ Waterfall Lake|VA,Roanoke,37.3521,-79.9248,0
 Waterfall Road Colonia|TX,Hidalgo,26.1034,-97.9072,0
 Waterfall Village|VA,Prince William,38.8679,-77.6689,0
 Waterflow|NM,San Juan,36.7597,-108.4817,12
-Waterford|AL,Dale,31.3527,-85.6013,0;CA,Stanislaus,37.6413,-120.7605,13;CT,Southeastern Connecticut,41.3417,-72.1360,10;FL,Hillsborough,27.9135,-82.3533,0;GA,Clarke,33.9084,-83.3235,0;GA,Cobb,33.8957,-84.4735,0;GA,DeKalb,33.9554,-84.2880,0;GA,Hall,34.2912,-83.8671,0;IL,Fulton,40.3389,-90.1298,x;IN,LaPorte,41.6714,-86.8450,0;KY,Spencer,38.0390,-85.4372,0;LA,St. Charles,29.9966,-90.4731,0;MD,Frederick,39.4212,-77.4347,0;MD,Howard,39.2034,-76.9728,0;MI,Oakland,42.7023,-83.4027,0;MN,Dakota,44.4839,-93.1430,0;MS,Marshall,34.6476,-89.4573,9;NC,Forsyth,36.0290,-80.4112,0;NC,Wilson,35.7465,-77.9422,0;NY,Saratoga,42.7926,-73.6812,11;OH,Knox,40.5434,-82.6188,0;OH,Washington,39.5423,-81.6399,8;PA,Erie,41.9428,-79.9845,10;PA,Westmoreland,40.2545,-79.1675,0;PA,York,39.9501,-76.6544,0;RI,Providence,42.0126,-71.5384,0;SC,Florence,34.1610,-79.8334,0;TX,Fort Bend,29.6759,-95.6516,0;VA,Loudoun,39.1868,-77.6100,8;WA,Wahkiakum,46.1532,-123.2679,0;WI,Racine,42.7631,-88.2143,13
+Waterford|AL,Dale,31.3527,-85.6013,0;CA,Stanislaus,37.6413,-120.7605,13;CT,Southeastern Connecticut,41.3417,-72.1360,10;FL,Hillsborough,27.9135,-82.3533,0;GA,Clarke,33.9084,-83.3235,0;GA,Cobb,33.8957,-84.4735,0;GA,DeKalb,33.9554,-84.2880,0;GA,Hall,34.2912,-83.8671,0;IL,Fulton,40.3389,-90.1298,x;IN,LaPorte,41.6714,-86.8450,0;KY,Spencer,38.0390,-85.4372,0;LA,St. Charles,29.9966,-90.4731,0;MD,Frederick,39.4212,-77.4347,0;MD,Howard,39.2034,-76.9728,0;MI,Oakland,42.7023,-83.4027,0;MN,Dakota,44.4839,-93.1430,0;MS,Marshall,34.6476,-89.4573,9;NC,Forsyth,36.0290,-80.4112,0;NC,Wilson,35.7465,-77.9422,0;NY,Saratoga,42.7926,-73.6812,11;OH,Knox,40.5434,-82.6188,0;OH,Washington,39.5423,-81.6399,8;PA,Erie,41.9428,-79.9845,10;PA,Westmoreland,40.2545,-79.1675,0;PA,York,39.9501,-76.6544,0;RI,Providence,42.0126,-71.5384,0;SC,Florence,34.1610,-79.8334,0;TX,Fort Bend,29.6759,-95.6516,0;VA,Loudoun,39.1868,-77.6100,8;WA,Wahkiakum,46.1532,-123.2679,0;WI,Racine,42.7631,-88.2143,13;VA,Loudoun,39.1850,-77.6131,z9;VA,Loudoun,39.1850,-77.6131,z9;VA,Loudoun,39.1850,-77.6131,z9
 Waterford Crossing|OH,Cuyahoga,41.2876,-81.8537,0
 Waterford Flat|ME,Oxford,44.1815,-70.7173,0
 Waterford Glen|OH,Crawford,40.8147,-82.9656,0
@@ -1074,7 +1074,7 @@ Waterford Heights|SC,Georgetown,33.4121,-79.1400,0
 Waterford Mills|IN,Elkhart,41.5431,-85.8305,0
 Waterford Place|GA,Troup,33.0812,-85.0485,0;MD,Baltimore,39.3240,-76.7578,0;SC,Beaufort,32.3960,-80.6901,0
 Waterford South|GA,Houston,32.5279,-83.5582,0
-Waterford Village|CA,El Dorado,38.7271,-121.0788,0
+Waterford Village|CA,El Dorado,38.7271,-121.0788,0;NY,Saratoga,42.7908,-73.6791,z9;NY,Saratoga,42.7908,-73.6791,z9;NY,Saratoga,42.7908,-73.6791,z9
 Waterford Works|NJ,Camden,39.7232,-74.8491,0
 Waterford on the Alafia|FL,Hillsborough,27.8571,-82.2743,0
 Waterford on the Bay|FL,Hillsborough,27.9242,-82.5292,0
@@ -1148,7 +1148,7 @@ Watkins|AL,Shelby,33.3365,-86.6942,0;AR,Boone,36.1384,-93.0602,x;CO,Adams,39.745
 Watkins Addition|UT,Salt Lake,40.7394,-111.8752,0
 Watkins Corner|AR,Phillips,34.4687,-90.9559,0;VA,Brunswick,36.7007,-77.9422,0;VA,Southampton,36.6671,-76.9827,0
 Watkins Ford|IL,Pope,37.5359,-88.6312,0
-Watkins Glen|AL,Jefferson,33.4598,-86.7628,0;NY,Schuyler,42.3806,-76.8733,11
+Watkins Glen|AL,Jefferson,33.4598,-86.7628,0;NY,Schuyler,42.3806,-76.8733,11;NY,Schuyler,42.3834,-76.8736,z9;NY,Schuyler,42.3834,-76.8736,z9;NY,Schuyler,42.3834,-76.8736,z9
 Watkins Mill|MD,Montgomery,39.1821,-77.2136,0;NC,Macon,35.0059,-83.3088,0
 Watkins Overlook|MD,Montgomery,39.2371,-77.2275,0
 Watkins Village|NC,Onslow,34.7027,-77.3508,0
@@ -1280,7 +1280,7 @@ Waverly Estates|OH,Pike,39.1276,-82.9749,0
 Waverly Gables|OH,Pike,39.1159,-83.0066,0
 Waverly Hall|GA,Harris,32.6835,-84.7383,9;NC,Mecklenburg,35.1524,-80.7712,0
 Waverly Heights|OH,Pike,39.1345,-82.9807,0;OR,Clackamas,45.4498,-122.6484,0
-Waverly Hills|KY,Jefferson,38.1240,-85.8408,0
+Waverly Hills|KY,Jefferson,38.1240,-85.8408,0;VA,Arlington,38.8922,-77.1168,z9;VA,Arlington,38.8922,-77.1168,z9;VA,Arlington,38.8922,-77.1168,z9
 Waverly Island Estates|MD,Talbot,38.7498,-76.1108,0
 Waverly Junction|IA,Bremer,42.6678,-92.5282,0
 Waverly Mills|SC,Georgetown,33.4732,-79.1481,0
@@ -1311,7 +1311,7 @@ Wawpecong|IN,Miami,40.5784,-86.0422,0
 Wax|GA,Floyd,34.1432,-85.1033,0;KY,Grayson,37.3542,-86.1222,0
 Waxahachie|TX,Ellis,32.3865,-96.8483,16
 Waxdale|WI,Racine,42.6981,-87.8779,0
-Waxhaw|MS,Bolivar,33.9176,-90.9693,0;NC,Union,34.9246,-80.7434,15
+Waxhaw|MS,Bolivar,33.9176,-90.9693,0;NC,Union,34.9246,-80.7434,15;NC,Union,34.9248,-80.7429,z9;NC,Union,34.9248,-80.7429,z9;NC,Union,34.9248,-80.7429,z9;NC,Union,34.9248,-80.7429,z9
 Waxia|LA,St. Landry,30.6655,-91.9590,0
 Waxpool|VA,Loudoun,39.0140,-77.5239,0
 Way|MS,Madison,32.7440,-90.0331,0;OH,Monroe,39.6412,-81.1834,0
@@ -1370,3 +1370,74 @@ Waysons Corner|MD,Anne Arundel,38.8112,-76.7025,0
 Wayton|AR,Newton,35.9037,-93.2541,11
 Wayville|NY,Saratoga,43.0009,-73.7079,0
 Wayzata|MN,Hennepin,44.9741,-93.5066,12
+WALLACE DOTHAN|AL,Dale,31.3153,-85.4658,y11,George C Wallace Community College-Dothan;AL,Dale,31.3153,-85.4658,y11,George C Wallace Community College-Dothan;AL,Dale,31.3153,-85.4658,y11,George C Wallace Community College-Dothan;AL,Dale,31.3153,-85.4658,y11,George C Wallace Community College-Dothan
+Wallace State Community College Wallace State - Hanceville|AL,Cullman,34.0724,-86.7819,y13,George C Wallace State Community College-Hanceville;AL,Cullman,34.0724,-86.7819,y13,George C Wallace State Community College-Hanceville;AL,Cullman,34.0724,-86.7819,y13,George C Wallace State Community College-Hanceville;AL,Cullman,34.0724,-86.7819,y13,George C Wallace State Community College-Hanceville
+Wallace Community College Selma|AL,Dallas,32.4459,-87.0133,y11,George C Wallace State Community College-Selma;AL,Dallas,32.4459,-87.0133,y11,George C Wallace State Community College-Selma;AL,Dallas,32.4459,-87.0133,y11,George C Wallace State Community College-Selma;AL,Dallas,32.4459,-87.0133,y11,George C Wallace State Community College-Selma
+Warner University|FL,Polk,27.8258,-81.6000,y8;FL,Polk,27.8258,-81.6000,y8;FL,Polk,27.8258,-81.6000,y8;FL,Polk,27.8258,-81.6000,y8
+Waubonsee Community College|IL,Kane,41.7960,-88.4599,y13;IL,Kane,41.7960,-88.4599,y13;IL,Kane,41.7960,-88.4599,y13;IL,Kane,41.7960,-88.4599,y13
+Waubonsee|IL,Kane,41.7960,-88.4599,y13,Waubonsee Community College;IL,Kane,41.7960,-88.4599,y13,Waubonsee Community College;IL,Kane,41.7960,-88.4599,y13,Waubonsee Community College;IL,Kane,41.7960,-88.4599,y13,Waubonsee Community College
+Wabash College|IN,Montgomery,40.0376,-86.9060,y8;IN,Montgomery,40.0376,-86.9060,y8;IN,Montgomery,40.0376,-86.9060,y8;IN,Montgomery,40.0376,-86.9060,y8
+Wartburg College|IA,Bremer,42.7277,-92.4834,y11;IA,Bremer,42.7277,-92.4834,y11;IA,Bremer,42.7277,-92.4834,y11;IA,Bremer,42.7277,-92.4834,y11
+Wartburg Theological Seminary|IA,Dubuque,42.4858,-90.6912,y8;IA,Dubuque,42.4858,-90.6912,y8;IA,Dubuque,42.4858,-90.6912,y8;IA,Dubuque,42.4858,-90.6912,y8
+Wartburg Seminary|IA,Dubuque,42.4858,-90.6912,y8,Wartburg Theological Seminary;IA,Dubuque,42.4858,-90.6912,y8,Wartburg Theological Seminary;IA,Dubuque,42.4858,-90.6912,y8,Wartburg Theological Seminary;IA,Dubuque,42.4858,-90.6912,y8,Wartburg Theological Seminary
+Washburn University|KS,Shawnee,39.0338,-95.7022,y13;KS,Shawnee,39.0338,-95.7022,y13;KS,Shawnee,39.0338,-95.7022,y13;KS,Shawnee,39.0338,-95.7022,y13
+Washington County Community College|ME,Washington,45.1655,-67.2433,y8;ME,Washington,45.1655,-67.2433,y8;ME,Washington,45.1655,-67.2433,y8;ME,Washington,45.1655,-67.2433,y8
+Washington Adventist University|MD,Montgomery,38.9863,-77.0006,y8;MD,Montgomery,38.9863,-77.0006,y8;MD,Montgomery,38.9863,-77.0006,y8;MD,Montgomery,38.9863,-77.0006,y8
+WAU|MD,Montgomery,38.9863,-77.0006,y8,Washington Adventist University;MD,Montgomery,38.9863,-77.0006,y8,Washington Adventist University;MD,Montgomery,38.9863,-77.0006,y8,Washington Adventist University;MD,Montgomery,38.9863,-77.0006,y8,Washington Adventist University
+Walsh College|MI,Oakland,42.5739,-83.1472,y8;MI,Oakland,42.5739,-83.1472,y8;MI,Oakland,42.5739,-83.1472,y8;MI,Oakland,42.5739,-83.1472,y8
+Washtenaw Community College|MI,Washtenaw,42.2636,-83.6656,y14;MI,Washtenaw,42.2636,-83.6656,y14;MI,Washtenaw,42.2636,-83.6656,y14;MI,Washtenaw,42.2636,-83.6656,y14
+Wayne County Community College District|MI,Wayne,42.3273,-83.0545,y14;MI,Wayne,42.3273,-83.0545,y14;MI,Wayne,42.3273,-83.0545,y14;MI,Wayne,42.3273,-83.0545,y14
+Wayne State University|MI,Wayne,42.3590,-83.0690,y15;MI,Wayne,42.3590,-83.0690,y15;MI,Wayne,42.3590,-83.0690,y15;MI,Wayne,42.3590,-83.0690,y15
+Washington University in St Louis|MO,St. Louis,38.6479,-90.3106,y14;MO,St. Louis,38.6479,-90.3106,y14;MO,St. Louis,38.6479,-90.3106,y14;MO,St. Louis,38.6479,-90.3106,y14
+WashU|MO,St. Louis,38.6479,-90.3106,y14,Washington University in St Louis;MO,St. Louis,38.6479,-90.3106,y14,Washington University in St Louis;MO,St. Louis,38.6479,-90.3106,y14,Washington University in St Louis;MO,St. Louis,38.6479,-90.3106,y14,Washington University in St Louis
+Wayne State College|NE,Wayne,42.2416,-97.0151,y11;NE,Wayne,42.2416,-97.0151,y11;NE,Wayne,42.2416,-97.0151,y11;NE,Wayne,42.2416,-97.0151,y11
+Wagner College|NY,Richmond,40.6156,-74.0929,y11;NY,Richmond,40.6156,-74.0929,y11;NY,Richmond,40.6156,-74.0929,y11;NY,Richmond,40.6156,-74.0929,y11
+Wake Forest University|NC,Forsyth,36.1336,-80.2774,y13;NC,Forsyth,36.1336,-80.2774,y13;NC,Forsyth,36.1336,-80.2774,y13;NC,Forsyth,36.1336,-80.2774,y13
+Wake Technical Community College|NC,Wake,35.6502,-78.7061,y15;NC,Wake,35.6502,-78.7061,y15;NC,Wake,35.6502,-78.7061,y15;NC,Wake,35.6502,-78.7061,y15
+Wake Tech|NC,Wake,35.6502,-78.7061,y15,Wake Technical Community College;NC,Wake,35.6502,-78.7061,y15,Wake Technical Community College;NC,Wake,35.6502,-78.7061,y15,Wake Technical Community College;NC,Wake,35.6502,-78.7061,y15,Wake Technical Community College
+Warren Wilson College|NC,Buncombe,35.6103,-82.4426,y8;NC,Buncombe,35.6103,-82.4426,y8;NC,Buncombe,35.6103,-82.4426,y8;NC,Buncombe,35.6103,-82.4426,y8
+Warren Wilson|NC,Buncombe,35.6103,-82.4426,y8,Warren Wilson College;NC,Buncombe,35.6103,-82.4426,y8,Warren Wilson College;NC,Buncombe,35.6103,-82.4426,y8,Warren Wilson College;NC,Buncombe,35.6103,-82.4426,y8,Warren Wilson College
+Watts College of Nursing|NC,Durham,36.0276,-78.9413,y8;NC,Durham,36.0276,-78.9413,y8;NC,Durham,36.0276,-78.9413,y8;NC,Durham,36.0276,-78.9413,y8
+Wayne Community College|NC,Wayne,35.4031,-77.9459,y11;NC,Wayne,35.4031,-77.9459,y11;NC,Wayne,35.4031,-77.9459,y11;NC,Wayne,35.4031,-77.9459,y11
+Walsh University|OH,Stark,40.8739,-81.3699,y11;OH,Stark,40.8739,-81.3699,y11;OH,Stark,40.8739,-81.3699,y11;OH,Stark,40.8739,-81.3699,y11
+Washington State College of Ohio|OH,Washington,39.4308,-81.4339,y11;OH,Washington,39.4308,-81.4339,y11;OH,Washington,39.4308,-81.4339,y11;OH,Washington,39.4308,-81.4339,y11
+Washington State CC|OH,Washington,39.4308,-81.4339,y11,Washington State College of Ohio;OH,Washington,39.4308,-81.4339,y11,Washington State College of Ohio;OH,Washington,39.4308,-81.4339,y11,Washington State College of Ohio;OH,Washington,39.4308,-81.4339,y11,Washington State College of Ohio
+Washington State|OH,Washington,39.4308,-81.4339,y11,Washington State College of Ohio;OH,Washington,39.4308,-81.4339,y11,Washington State College of Ohio;OH,Washington,39.4308,-81.4339,y11,Washington State College of Ohio;OH,Washington,39.4308,-81.4339,y11,Washington State College of Ohio
+Washington State C. O|OH,Washington,39.4308,-81.4339,y11,Washington State College of Ohio;OH,Washington,39.4308,-81.4339,y11,Washington State College of Ohio;OH,Washington,39.4308,-81.4339,y11,Washington State College of Ohio;OH,Washington,39.4308,-81.4339,y11,Washington State College of Ohio
+Warner Pacific University|OR,Multnomah,45.5063,-122.5925,y8;OR,Multnomah,45.5063,-122.5925,y8;OR,Multnomah,45.5063,-122.5925,y8;OR,Multnomah,45.5063,-122.5925,y8
+Washington & Jefferson College|PA,Washington,40.1706,-80.2405,y11;PA,Washington,40.1706,-80.2405,y11;PA,Washington,40.1706,-80.2405,y11;PA,Washington,40.1706,-80.2405,y11
+Waynesburg University|PA,Greene,39.8999,-80.1862,y11;PA,Greene,39.8999,-80.1862,y11;PA,Greene,39.8999,-80.1862,y11;PA,Greene,39.8999,-80.1862,y11
+Walters State Community College|TN,Hamblen,36.2132,-83.2625,y13;TN,Hamblen,36.2132,-83.2625,y13;TN,Hamblen,36.2132,-83.2625,y13;TN,Hamblen,36.2132,-83.2625,y13
+Wayland Baptist University|TX,Hale,34.1877,-101.7300,y11;TX,Hale,34.1877,-101.7300,y11;TX,Hale,34.1877,-101.7300,y11;TX,Hale,34.1877,-101.7300,y11
+Washington and Lee University|VA,Lexington (city),37.7889,-79.4430,y11;VA,Lexington (city),37.7889,-79.4430,y11;VA,Lexington (city),37.7889,-79.4430,y11;VA,Lexington (city),37.7889,-79.4430,y11
+Washington and Lee|VA,Lexington (city),37.7889,-79.4430,y11,Washington and Lee University;VA,Lexington (city),37.7889,-79.4430,y11,Washington and Lee University;VA,Lexington (city),37.7889,-79.4430,y11,Washington and Lee University;VA,Lexington (city),37.7889,-79.4430,y11,Washington and Lee University
+Walla Walla Community College|WA,Walla Walla,46.0786,-118.2765,y11;WA,Walla Walla,46.0786,-118.2765,y11;WA,Walla Walla,46.0786,-118.2765,y11;WA,Walla Walla,46.0786,-118.2765,y11
+Walla Walla University|WA,Walla Walla,46.0481,-118.3896,y11;WA,Walla Walla,46.0481,-118.3896,y11;WA,Walla Walla,46.0481,-118.3896,y11;WA,Walla Walla,46.0481,-118.3896,y11
+Walla Walla College|WA,Walla Walla,46.0481,-118.3896,y11,Walla Walla University;WA,Walla Walla,46.0481,-118.3896,y11,Walla Walla University;WA,Walla Walla,46.0481,-118.3896,y11,Walla Walla University;WA,Walla Walla,46.0481,-118.3896,y11,Walla Walla University
+Washington State University|WA,Whitman,46.7304,-117.1582,y15;WA,Whitman,46.7304,-117.1582,y15;WA,Whitman,46.7304,-117.1582,y15;WA,Whitman,46.7304,-117.1582,y15
+Waukesha County Technical College|WI,Waukesha,43.0714,-88.2563,y13;WI,Waukesha,43.0714,-88.2563,y13;WI,Waukesha,43.0714,-88.2563,y13;WI,Waukesha,43.0714,-88.2563,y13
+Warren County Community College|NJ,Warren,40.7448,-75.0183,y8;NJ,Warren,40.7448,-75.0183,y8;NJ,Warren,40.7448,-75.0183,y8;NJ,Warren,40.7448,-75.0183,y8
+Warner Pacific University Professional and Graduate Studies|OR,Multnomah,45.5063,-122.5925,y8;OR,Multnomah,45.5063,-122.5925,y8;OR,Multnomah,45.5063,-122.5925,y8;OR,Multnomah,45.5063,-122.5925,y8
+Warner Pacific University PGS|OR,Multnomah,45.5063,-122.5925,y8,Warner Pacific University Professional and Graduate Studies;OR,Multnomah,45.5063,-122.5925,y8,Warner Pacific University Professional and Graduate Studies;OR,Multnomah,45.5063,-122.5925,y8,Warner Pacific University Professional and Graduate Studies;OR,Multnomah,45.5063,-122.5925,y8,Warner Pacific University Professional and Graduate Studies
+Wadesboro Downtown|NC,Anson,34.9663,-80.0768,z9;NC,Anson,34.9663,-80.0768,z9;NC,Anson,34.9663,-80.0768,z9;NC,Anson,34.9663,-80.0768,z9
+Wallace Commerical|NC,Duplin,34.7348,-77.9961,z9;NC,Duplin,34.7348,-77.9961,z9;NC,Duplin,34.7348,-77.9961,z9;NC,Duplin,34.7348,-77.9961,z9
+Watts-Hillandale|NC,Durham,36.0178,-78.9282,z9;NC,Durham,36.0178,-78.9282,z9;NC,Durham,36.0178,-78.9282,z9;NC,Durham,36.0178,-78.9282,z9
+Waughtown-Belview|NC,Forsyth,36.0686,-80.2100,z9;NC,Forsyth,36.0686,-80.2100,z9;NC,Forsyth,36.0686,-80.2100,z9;NC,Forsyth,36.0686,-80.2100,z9
+Waxhaw-Weddington Roads|NC,Union,34.9828,-80.5722,z9;NC,Union,34.9828,-80.5722,z9;NC,Union,34.9828,-80.5722,z9;NC,Union,34.9828,-80.5722,z9
+Wallabout|NY,Kings,40.6946,-73.9702,z9;NY,Kings,40.6965,-73.9686,z9;NY,Kings,40.6965,-73.9686,z9;NY,Kings,40.6965,-73.9686,z9
+Walnut Grove Chinese-American|CA,Sacramento,38.2422,-121.5140,z9;CA,Sacramento,38.2422,-121.5140,z9;CA,Sacramento,38.2422,-121.5140,z9
+Walnut Grove Commercial/Residential|CA,Sacramento,38.2392,-121.5161,z9;CA,Sacramento,38.2392,-121.5161,z9;CA,Sacramento,38.2392,-121.5161,z9
+Walnut Grove Japanese-American|CA,Sacramento,38.2431,-121.5132,z9;CA,Sacramento,38.2431,-121.5132,z9;CA,Sacramento,38.2431,-121.5132,z9
+Walter Reed Army Medical Center|DC,District of Columbia,38.9750,-77.0312,z9;DC,District of Columbia,38.9750,-77.0312,z9;DC,District of Columbia,38.9750,-77.0312,z9
+Waters and Elsa Burrows|FL,Sarasota,27.2019,-82.4955,z9;FL,Sarasota,27.2019,-82.4955,z9;FL,Sarasota,27.2019,-82.4955,z9
+Wallabout Industrial|NY,Kings,40.6988,-73.9650,z9;NY,Kings,40.6988,-73.9650,z9;NY,Kings,40.6988,-73.9650,z9
+Warrensburg Mills|NY,Warren,43.4892,-73.7748,z9;NY,Warren,43.4892,-73.7748,z9;NY,Warren,43.4892,-73.7748,z9
+Washington Avenue Corridor|NY,Albany,42.6586,-73.7672,z9;NY,Albany,42.6586,-73.7672,z9;NY,Albany,42.6586,-73.7672,z9
+Waterloo Downtown|NY,Seneca,42.9049,-76.8629,z9;NY,Seneca,42.9049,-76.8629,z9;NY,Seneca,42.9049,-76.8629,z9
+Waterville Triangle|NY,Oneida,42.9306,-75.3783,z9;NY,Oneida,42.9306,-75.3783,z9;NY,Oneida,42.9306,-75.3783,z9
+Watervliet Shaker|NY,Albany,42.7399,-73.8178,z9;NY,Albany,42.7399,-73.8178,z9;NY,Albany,42.7399,-73.8178,z9
+Walker-Wilkins-Bloxom Warehouse|VA,Newport News (city),36.9765,-76.4288,z9;VA,Newport News (city),36.9765,-76.4288,z9;VA,Newport News (city),36.9765,-76.4288,z9
+Walter Reed Gardens|VA,Arlington,38.8592,-77.0867,z9;VA,Arlington,38.8592,-77.0867,z9;VA,Arlington,38.8592,-77.0867,z9
+Warm Springs and West Warm Springs|VA,Bath,38.0516,-79.7937,z9;VA,Bath,38.0516,-79.7937,z9;VA,Bath,38.0516,-79.7937,z9
+Waverly Downtown|VA,Sussex,37.0383,-77.0952,z9;VA,Sussex,37.0383,-77.0952,z9;VA,Sussex,37.0383,-77.0952,z9
+Waynesboro Downtown|VA,Waynesboro (city),38.0690,-78.8900,z9;VA,Waynesboro (city),38.0690,-78.8900,z9;VA,Waynesboro (city),38.0690,-78.8900,z9

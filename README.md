@@ -15,6 +15,8 @@ The page is hosted on GitHub Pages. GitHub, like most web hosts, logs the IP add
 - **History places** (the History switch: North Carolina, Virginia, Washington, DC, California, Florida and New York, plus battlefields and national historic trails everywhere): state marker programs and preservation offices, the National Register of Historic Places, the Library of Congress, USGS, NOAA, and many counties, cities and libraries, all named on the sources page. Virginia's roadside signs are read live from the state's own server each time.
 - **What's gone:** the places in those same lists that are gone, or that the government's list of names calls "historical", plus old post offices (Cameron Blevins and Richard W. Helbock's data on US post offices).
 - **Bare ground:** US Geological Survey, 3D Elevation Program. The page reads the elevation files itself and draws the shading in your browser.
+- **When was this built?:** county, city and state property records in New York, Florida, Los Angeles, San Francisco, DC, 47 North Carolina counties and parts of Virginia. The page asks for the year of one spot, only when you press the button, and never for owners or prices.
+- **Colleges and historic districts in the search:** the US Department of Education's list of colleges, the National Register of Historic Places and New York City's landmarks office.
 - **Today's shore on old maps:** lake outlines from the US Geological Survey's National Hydrography Dataset. The year each dam was finished comes from the National Inventory of Dams, US Army Corps of Engineers. Not for navigation.
 - **Map viewer:** Leaflet, see `lib/LICENSE.txt`. **Lettering:** Overpass, see `font/LICENSE.txt`.
 

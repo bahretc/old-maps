@@ -9,7 +9,7 @@ Ahmeek|MI,Keweenaw,47.2988,-88.3965,7
 Ahnberg|SD,Brookings,44.3041,-97.0570,0
 Aho|NC,Watauga,36.1593,-81.6165,0
 Aholt|MO,Chariton,39.2645,-92.9049,0
-Ahoskie|NC,Hertford,36.2868,-76.9847,12
+Ahoskie|NC,Hertford,36.2868,-76.9847,12;NC,Hertford,36.2883,-76.9866,z9;NC,Hertford,36.2883,-76.9866,z9;NC,Hertford,36.2883,-76.9866,z9;NC,Hertford,36.2883,-76.9866,z9
 Ahosulga|FL,Madison,30.4335,-83.6832,x
 Ahoy Acres|VA,Chesapeake (city),36.8010,-76.3972,0
 Ahoy Shores|VA,Chesapeake (city),36.7988,-76.3894,0
@@ -20,3 +20,4 @@ Ahwahnee|CA,Madera,37.3655,-119.7263,13
 Ahwahnee Estates|CA,Madera,37.3708,-119.7038,0
 Ahwatukee|AZ,Maricopa,33.3417,-111.9840,0
 Ahwin|CA,Santa Barbara,34.4603,-120.0243,x
+Ahoskie Downtown|NC,Hertford,36.2858,-76.9865,z9;NC,Hertford,36.2858,-76.9865,z9;NC,Hertford,36.2858,-76.9865,z9;NC,Hertford,36.2858,-76.9865,z9

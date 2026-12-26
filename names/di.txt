@@ -30,7 +30,7 @@ Diamond Farms|MD,Montgomery,39.1348,-77.2255,0
 Diamond Fields|AZ,Apache,36.8128,-109.8901,0
 Diamond Grove|AR,Sebastian,35.3120,-94.1988,0;VA,Brunswick,36.7088,-77.9369,0;WI,Grant,42.7925,-90.9196,0
 Diamond Heights Village|CA,San Francisco,37.7458,-122.4416,0
-Diamond Hill|FL,Hillsborough,27.9663,-82.2336,0;GA,Madison,34.0634,-83.2779,0;NY,Herkimer,43.1539,-74.8456,0;RI,Providence,41.9879,-71.4120,0;VA,Bedford,37.1918,-79.6875,0;VA,Campbell,37.2010,-79.0450,0;VA,Lynchburg (city),37.4057,-79.1453,0
+Diamond Hill|FL,Hillsborough,27.9663,-82.2336,0;GA,Madison,34.0634,-83.2779,0;NY,Herkimer,43.1539,-74.8456,0;RI,Providence,41.9879,-71.4120,0;VA,Bedford,37.1918,-79.6875,0;VA,Campbell,37.2010,-79.0450,0;VA,Lynchburg (city),37.4057,-79.1453,0;VA,Lynchburg (city),37.4088,-79.1394,z9;VA,Lynchburg (city),37.4088,-79.1394,z9;VA,Lynchburg (city),37.4088,-79.1394,z9
 Diamond Hill Spring|SC,Abbeville,34.2107,-82.7124,x
 Diamond Hills|UT,Davis,41.0722,-111.9658,0;UT,Weber,41.1794,-112.0091,0
 Diamond L Colonia Number 2|TX,Hidalgo,26.2934,-98.3464,0
@@ -208,7 +208,7 @@ Dillys Corners|IL,Lake,42.3786,-87.9390,0
 Dilports|FL,Hillsborough,28.1112,-82.2275,0
 Dilts Corner|NJ,Hunterdon,40.4126,-74.9346,0
 Diltz Corners|OH,Miami,40.0392,-84.2619,0
-Dilworth|AL,Walker,33.8023,-87.0536,0;AR,Sevier,33.9398,-94.2494,0;MN,Clay,46.8766,-96.7034,12;NC,Mecklenburg,35.2096,-80.8476,0;OK,Kay,36.9414,-97.2281,0;TX,Gonzales,29.5080,-97.2853,0;TX,Red River,33.7026,-94.9802,0;WA,King,47.4654,-122.4351,0
+Dilworth|AL,Walker,33.8023,-87.0536,0;AR,Sevier,33.9398,-94.2494,0;MN,Clay,46.8766,-96.7034,12;NC,Mecklenburg,35.2096,-80.8476,0;OK,Kay,36.9414,-97.2281,0;TX,Gonzales,29.5080,-97.2853,0;TX,Red River,33.7026,-94.9802,0;WA,King,47.4654,-122.4351,0;NC,Mecklenburg,35.2076,-80.8498,z9;NC,Mecklenburg,35.2076,-80.8498,z9;NC,Mecklenburg,35.2076,-80.8498,z9;NC,Mecklenburg,35.2076,-80.8498,z9
 Dilworthtown|PA,Chester,39.8993,-75.5672,9
 Dilworthtown Oak Estates|PA,Chester,39.8925,-75.5864,0
 Dilworthtown Woods|PA,Delaware,39.9264,-75.5378,0
@@ -364,7 +364,7 @@ Dixie Valley|NV,Churchill,39.6877,-118.0807,0;UT,Salt Lake,40.6313,-111.9808,0
 Dixie View|FL,Hillsborough,27.9695,-82.3325,0
 Dixie Village|GA,Newton,33.5640,-83.7777,0
 Dixiedale|OH,Butler,39.3664,-84.5503,0
-Dixieland|CA,Imperial,32.7909,-115.7703,0;GA,Dougherty,31.5641,-84.1641,0;TN,Rutherford,35.7895,-86.4194,0;TN,White,35.9581,-85.4730,0
+Dixieland|CA,Imperial,32.7909,-115.7703,0;GA,Dougherty,31.5641,-84.1641,0;TN,Rutherford,35.7895,-86.4194,0;TN,White,35.9581,-85.4730,0;FL,Polk,28.0319,-81.9622,z9;FL,Polk,28.0319,-81.9622,z9;FL,Polk,28.0319,-81.9622,z9
 Dixietown|FL,Dixie,29.7080,-82.9843,0
 Dixileta Verde|AZ,Maricopa,33.7556,-111.9174,0
 Dixmont|ME,Penobscot,44.6803,-69.1628,0;PA,Allegheny,40.5159,-80.1151,0
@@ -392,3 +392,14 @@ Dixonville|AL,Escambia,31.0005,-87.0361,0;FL,Washington,30.9865,-87.0411,12;OR,D
 Dixville|KY,Mercer,37.7059,-84.9480,0
 Dixville Notch|NH,Coos,44.8709,-71.3059,0
 Dizney|KY,Harlan,36.8529,-83.1166,0
+Dine College|AZ,Apache,36.2933,-109.2168,y11;AZ,Apache,36.2933,-109.2168,y11;AZ,Apache,36.2933,-109.2168,y11;AZ,Apache,36.2933,-109.2168,y11
+Diablo Valley College|CA,Contra Costa,37.9685,-122.0731,y14;CA,Contra Costa,37.9685,-122.0731,y14;CA,Contra Costa,37.9685,-122.0731,y14;CA,Contra Costa,37.9685,-122.0731,y14
+Diablo Valley|CA,Contra Costa,37.9685,-122.0731,y14,Diablo Valley College;CA,Contra Costa,37.9685,-122.0731,y14,Diablo Valley College;CA,Contra Costa,37.9685,-122.0731,y14,Diablo Valley College;CA,Contra Costa,37.9685,-122.0731,y14,Diablo Valley College
+Divine Word College|IA,Dubuque,42.4417,-90.9346,y8;IA,Dubuque,42.4417,-90.9346,y8;IA,Dubuque,42.4417,-90.9346,y8;IA,Dubuque,42.4417,-90.9346,y8
+Dillard University|LA,Orleans,29.9966,-90.0646,y11;LA,Orleans,29.9966,-90.0646,y11;LA,Orleans,29.9966,-90.0646,y11;LA,Orleans,29.9966,-90.0646,y11
+Dickinson State University|ND,Stark,46.8829,-102.7997,y11;ND,Stark,46.8829,-102.7997,y11;ND,Stark,46.8829,-102.7997,y11;ND,Stark,46.8829,-102.7997,y11
+Dickinson College|PA,Cumberland,40.2028,-77.1979,y11;PA,Cumberland,40.2028,-77.1979,y11;PA,Cumberland,40.2028,-77.1979,y11;PA,Cumberland,40.2028,-77.1979,y11
+Divine Mercy University|VA,Fairfax,38.9797,-77.4376,y8;VA,Fairfax,38.9797,-77.4376,y8;VA,Fairfax,38.9797,-77.4376,y8;VA,Fairfax,38.9797,-77.4376,y8
+Digital Media Institute|LA,Caddo,32.4806,-93.7717,y8;LA,Caddo,32.4806,-93.7717,y8;LA,Caddo,32.4806,-93.7717,y8;LA,Caddo,32.4806,-93.7717,y8
+Ditmas Park|NY,Kings,40.6387,-73.9611,z9;NY,Kings,40.6387,-73.9607,z9;NY,Kings,40.6387,-73.9607,z9;NY,Kings,40.6387,-73.9607,z9
+Ditmas Park West|NY,Kings,40.6376,-73.9651,z9;NY,Kings,40.6376,-73.9651,z9;NY,Kings,40.6376,-73.9651,z9;NY,Kings,40.6376,-73.9651,z9

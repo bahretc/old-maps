@@ -144,7 +144,7 @@ Lumber City|GA,Telfair,31.9293,-82.6796,10;PA,Clearfield,40.9242,-78.5750,0;PA,M
 Lumber Mill|NC,Pasquotank,36.3090,-76.2547,0
 Lumberhill|GA,Bibb,32.8215,-83.7080,0
 Lumberport|WV,Harrison,39.3740,-80.3484,9
-Lumberton|FL,Pasco,28.2661,-82.1365,0;MS,Lamar,31.0013,-89.4523,11;NC,Robeson,34.6182,-79.0086,14;NJ,Burlington,39.9659,-74.8052,0;NM,Rio Arriba,36.9300,-106.9370,8;OH,Clinton,39.5570,-83.8488,0;TX,Hardin,30.2658,-94.1996,14;VA,Sussex,36.8815,-77.2105,0
+Lumberton|FL,Pasco,28.2661,-82.1365,0;MS,Lamar,31.0013,-89.4523,11;NC,Robeson,34.6182,-79.0086,14;NJ,Burlington,39.9659,-74.8052,0;NM,Rio Arriba,36.9300,-106.9370,8;OH,Clinton,39.5570,-83.8488,0;TX,Hardin,30.2658,-94.1996,14;VA,Sussex,36.8815,-77.2105,0;NC,Robeson,34.6176,-79.0087,z9;NC,Robeson,34.6176,-79.0087,z9;NC,Robeson,34.6176,-79.0087,z9;NC,Robeson,34.6176,-79.0087,z9
 Lumberville|PA,Bucks,40.4068,-75.0379,0
 Lumbrook|DE,New Castle,39.6854,-75.7327,0
 Lumbull|AL,Marion,34.2532,-87.7314,0
@@ -271,3 +271,17 @@ Luzena|AZ,Cochise,32.3548,-109.6267,0
 Luzerne|IA,Benton,41.8981,-92.1799,7;KY,Muhlenberg,37.2184,-87.2108,0;MI,Oscoda,44.6158,-84.2711,0;NY,Delaware,41.9515,-75.1479,0;PA,Fayette,39.9992,-79.9628,0;PA,Luzerne,41.2856,-75.9010,11
 Luzerne County|PA,,41.177,-75.989,c
 Luzon|CA,Contra Costa,38.0144,-122.2514,0;WV,Tyler,39.5334,-80.9296,0
+Lurleen B Wallace Community College|AL,Covington,31.3229,-86.4523,y11;AL,Covington,31.3229,-86.4523,y11;AL,Covington,31.3229,-86.4523,y11;AL,Covington,31.3229,-86.4523,y11
+Luther Rice College & Seminary|GA,DeKalb,33.6981,-84.1232,y8;GA,DeKalb,33.6981,-84.1232,y8;GA,DeKalb,33.6981,-84.1232,y8;GA,DeKalb,33.6981,-84.1232,y8
+Lutheran School of Theology at Chicago|IL,Cook,41.7979,-87.5860,y8;IL,Cook,41.7979,-87.5860,y8;IL,Cook,41.7979,-87.5860,y8;IL,Cook,41.7979,-87.5860,y8
+Luther College|IA,Winneshiek,43.3123,-91.8028,y11;IA,Winneshiek,43.3123,-91.8028,y11;IA,Winneshiek,43.3123,-91.8028,y11;IA,Winneshiek,43.3123,-91.8028,y11
+Luther Norse|IA,Winneshiek,43.3123,-91.8028,y11,Luther College;IA,Winneshiek,43.3123,-91.8028,y11,Luther College;IA,Winneshiek,43.3123,-91.8028,y11,Luther College;IA,Winneshiek,43.3123,-91.8028,y11,Luther College
+Luther Seminary|MN,Ramsey,44.9846,-93.1964,y8;MN,Ramsey,44.9846,-93.1964,y8;MN,Ramsey,44.9846,-93.1964,y8;MN,Ramsey,44.9846,-93.1964,y8
+Luzerne County Community College|PA,Luzerne,41.1947,-75.9911,y11;PA,Luzerne,41.1947,-75.9911,y11;PA,Luzerne,41.1947,-75.9911,y11;PA,Luzerne,41.1947,-75.9911,y11
+Lubbock Christian University|TX,Lubbock,33.5760,-101.9344,y11;TX,Lubbock,33.5760,-101.9344,y11;TX,Lubbock,33.5760,-101.9344,y11;TX,Lubbock,33.5760,-101.9344,y11
+Luna Community College|NM,San Miguel,35.6163,-105.2509,y8;NM,San Miguel,35.6163,-105.2509,y8;NM,San Miguel,35.6163,-105.2509,y8;NM,San Miguel,35.6163,-105.2509,y8
+Lucama Municipal|NC,Wilson,35.6431,-78.0084,z9;NC,Wilson,35.6431,-78.0084,z9;NC,Wilson,35.6431,-78.0084,z9;NC,Wilson,35.6431,-78.0084,z9
+Lummus Park|FL,Miami-Dade,25.7791,-80.2017,z9;FL,Miami-Dade,25.7791,-80.2017,z9;FL,Miami-Dade,25.7791,-80.2017,z9
+Luke Mountain|VA,Alleghany,37.7936,-80.0047,z9;VA,Alleghany,37.7936,-80.0047,z9;VA,Alleghany,37.7936,-80.0047,z9
+Lunenburg Courthouse|VA,Lunenburg,36.9600,-78.2665,z9;VA,Lunenburg,36.9600,-78.2665,z9;VA,Lunenburg,36.9600,-78.2665,z9
+Luray Downtown|VA,Page,38.6708,-78.4642,z9;VA,Page,38.6708,-78.4642,z9;VA,Page,38.6708,-78.4642,z9

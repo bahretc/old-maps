@@ -12,7 +12,7 @@ Pea Ridge Crossroads|AL,DeKalb,34.6384,-85.7147,0
 Peabody|IL,Sangamon,39.8775,-89.6009,0;IN,Whitley,41.0859,-85.4894,0;KS,Marion,38.1695,-97.1067,10;KY,Clay,37.1390,-83.5907,0;MA,Essex,42.5279,-70.9287,16;TN,Campbell,36.4504,-84.0758,0;WV,Wetzel,39.7026,-80.7437,0
 Peabody Darst Webbe|MO,St. Louis (city),38.6164,-90.2054,0
 Peabodys|CO,Park,39.3480,-105.9272,0
-Peace|AL,Autauga,32.4078,-86.7707,0;AL,Randolph,33.3271,-85.4280,0;AR,Cleveland,34.0145,-92.1640,x
+Peace|AL,Autauga,32.4078,-86.7707,0;AL,Randolph,33.3271,-85.4280,0;AR,Cleveland,34.0145,-92.1640,x;NC,Wake,35.7891,-78.6377,y8,William Peace University;NC,Wake,35.7891,-78.6377,y8,William Peace University;NC,Wake,35.7891,-78.6377,y8,William Peace University;NC,Wake,35.7891,-78.6377,y8,William Peace University
 Peace Church|PA,Cumberland,40.2326,-76.9561,0
 Peace Dale|RI,Washington,41.4512,-71.4987,0
 Peace Haven|SC,Beaufort,32.4441,-80.7421,0
@@ -128,7 +128,7 @@ Pearch|VA,Bedford,37.5046,-79.2786,0
 Pearcy|AR,Garland,34.4287,-93.2899,10
 Peardale|CA,Nevada,39.1910,-120.9999,0
 Pearidge|SC,Pickens,34.8193,-82.7776,0
-Pearisburg|VA,Giles,37.3265,-80.7351,11
+Pearisburg|VA,Giles,37.3265,-80.7351,11;VA,Giles,37.3266,-80.7348,z9;VA,Giles,37.3266,-80.7348,z9;VA,Giles,37.3266,-80.7348,z9
 Pearl|CO,Jackson,40.9852,-106.5470,0;GA,Elbert,34.1084,-82.7207,0;GA,Union,34.9590,-84.1549,0;ID,Gem,43.8557,-116.3173,0;IL,Pike,39.4598,-90.6260,7;KS,Dickinson,38.8517,-97.0442,0;KY,Whitley,36.6315,-83.9466,0;LA,Rapides,30.9049,-92.6201,0;MI,Allegan,42.5420,-86.0928,0;MO,Greene,37.3517,-93.4866,0;MS,Rankin,32.2746,-90.1320,15;MS,Simpson,32.0021,-90.1990,0;OH,Coshocton,40.3687,-81.7265,0;PA,Venango,41.2753,-79.9220,0;TX,Coryell,31.4102,-98.0350,0;VT,Grand Isle,44.6875,-73.3268,0;WA,Benton,46.5843,-119.5664,0
 Pearl Acres|LA,St. Tammany,30.2863,-89.7426,0
 Pearl Beach|MI,Branch,41.8242,-84.9864,0;MI,St. Clair,42.6267,-82.5977,12
@@ -492,7 +492,7 @@ Penley Corner|ME,Androscoggin,44.0512,-70.2001,0
 Penllyn|PA,Montgomery,40.1701,-75.2452,0
 Penllyn Knoll|PA,Montgomery,40.1362,-75.2792,0
 Penmar Estates|VA,Chesterfield,37.2293,-77.5067,0
-Penn|AL,Morgan,34.3562,-87.0833,0;MI,Cass,41.9470,-85.9358,0;ND,Ramsey,48.2217,-99.0890,0;PA,Westmoreland,40.3290,-79.6412,9
+Penn|AL,Morgan,34.3562,-87.0833,0;MI,Cass,41.9470,-85.9358,0;ND,Ramsey,48.2217,-99.0890,0;PA,Westmoreland,40.3290,-79.6412,9;PA,Philadelphia,39.9509,-75.1939,y15,University of Pennsylvania;PA,Philadelphia,39.9509,-75.1939,y15,University of Pennsylvania;PA,Philadelphia,39.9509,-75.1939,y15,University of Pennsylvania;PA,Philadelphia,39.9509,-75.1939,y15,University of Pennsylvania
 Penn Acres|DE,New Castle,39.6801,-75.5821,0;VA,Chesterfield,37.4929,-77.5514,0
 Penn Acres South|DE,New Castle,39.6743,-75.5894,0
 Penn Allen|PA,Northampton,40.7323,-75.3652,0
@@ -536,7 +536,7 @@ Penn View|PA,Centre,40.8465,-77.4525,0
 Penn Weldy|PA,Montgomery,40.1149,-75.1813,0
 Penn Wood|PA,Bedford,40.0290,-78.4322,0
 Penn Wynne|PA,Montgomery,39.9862,-75.2755,9
-Penn Yan|NY,Yates,42.6609,-77.0539,12
+Penn Yan|NY,Yates,42.6609,-77.0539,12;NY,Yates,42.6660,-77.0564,z9;NY,Yates,42.6660,-77.0564,z9;NY,Yates,42.6660,-77.0564,z9
 Pennbrook|MD,Baltimore,39.4012,-76.5091,0;WV,Fayette,37.9659,-81.0201,x
 Pennbrooke|MD,Anne Arundel,38.8584,-76.5808,0
 Pennbrooke Manor|PA,Montgomery,40.1863,-75.2306,0
@@ -563,7 +563,7 @@ Pennington Chapel|TN,Union,36.3106,-83.6888,0
 Pennington County|MN,,48.066,-96.037,c;SD,,44.004,-102.824,c
 Pennington Estates|IN,Johnson,39.5714,-86.1961,0
 Pennington Farm|DE,New Castle,39.8273,-75.5104,0
-Pennington Gap|VA,Lee,36.7584,-83.0271,11
+Pennington Gap|VA,Lee,36.7584,-83.0271,11;VA,Lee,36.7589,-83.0274,z9;VA,Lee,36.7589,-83.0274,z9;VA,Lee,36.7589,-83.0274,z9
 Pennington Point|IL,McDonough,40.3939,-90.5540,0
 Pennington Reserve at Upper Providence|PA,Montgomery,40.2033,-75.4604,0
 Pennington Village|FL,Hillsborough,28.0911,-82.5326,0
@@ -629,10 +629,10 @@ Penoyar|CA,Siskiyou,41.6674,-122.0628,0
 Penrith|WA,Pend Oreille,48.1521,-117.0994,0
 Penrock|DE,New Castle,39.7918,-75.4871,0
 Penrod|KY,Muhlenberg,37.1142,-86.9992,0
-Penrose|AR,Woodruff,35.1929,-91.0510,0;CO,Fremont,38.4250,-105.0228,13;IL,Whiteside,41.8875,-89.6679,0;MO,St. Louis (city),38.6790,-90.2388,0;NC,Transylvania,35.2723,-82.6390,0;UT,Box Elder,41.6508,-112.3016,0
+Penrose|AR,Woodruff,35.1929,-91.0510,0;CO,Fremont,38.4250,-105.0228,13;IL,Whiteside,41.8875,-89.6679,0;MO,St. Louis (city),38.6790,-90.2388,0;NC,Transylvania,35.2723,-82.6390,0;UT,Box Elder,41.6508,-112.3016,0;VA,Arlington,38.8693,-77.0844,z9;VA,Arlington,38.8693,-77.0844,z9;VA,Arlington,38.8693,-77.0844,z9
 Penry|WV,Berkeley,39.4865,-78.0608,x
 Penryn|CA,Placer,38.8521,-121.1694,10;PA,Lancaster,40.2051,-76.3683,10
-Pensacola|FL,Escambia,30.4213,-87.2169,16;NC,Yancey,35.8479,-82.3082,0;OK,Mayes,36.4551,-95.1305,7
+Pensacola|FL,Escambia,30.4213,-87.2169,16;NC,Yancey,35.8479,-82.3082,0;OK,Mayes,36.4551,-95.1305,7;FL,Escambia,30.4109,-87.2098,z9;FL,Escambia,30.4109,-87.2098,z9;FL,Escambia,30.4109,-87.2098,z9
 Pensacola Beach|FL,Escambia,30.3335,-87.1375,0
 Pensacola Station|FL,Escambia,30.3506,-87.3169,12
 Pensaukee|WI,Oconto,44.8230,-87.9132,0
@@ -688,7 +688,7 @@ Pepper Pike|OH,Cuyahoga,41.4784,-81.4637,13
 Pepper Ridge|AZ,Maricopa,33.6431,-112.0301,0;DE,New Castle,39.7376,-75.7094,0;SC,Darlington,34.2904,-79.8459,0;SC,Kershaw,34.2149,-80.7009,0
 Pepper Tree|IL,Cook,42.1361,-88.0426,0;IL,Will,41.6883,-88.1214,0
 Pepperbox|DE,Sussex,38.4987,-75.4396,0
-Pepperdine University|CA,Los Angeles,34.0423,-118.7092,8
+Pepperdine University|CA,Los Angeles,34.0423,-118.7092,8;CA,Los Angeles,34.0378,-118.7071,y13;CA,Los Angeles,34.0378,-118.7071,y13;CA,Los Angeles,34.0378,-118.7071,y13;CA,Los Angeles,34.0378,-118.7071,y13
 Pepperdyne|NC,Wake,35.8463,-78.5961,0
 Pepperell|AL,Lee,32.6354,-85.4205,0;MA,Middlesex,42.6659,-71.5884,10
 Pepperhill|SC,Charleston,32.9338,-80.0745,0
@@ -742,7 +742,7 @@ Perdido|AL,Baldwin,31.0077,-87.6272,13
 Perdido Bay|FL,Escambia,30.3330,-87.4205,0
 Perdido Beach|AL,Baldwin,30.3408,-87.5050,9
 Perdido Heights|FL,Escambia,30.4005,-87.4230,0
-Perdido Key|FL,Escambia,30.3002,-87.4275,0
+Perdido Key|FL,Escambia,30.3002,-87.4275,0;FL,Escambia,30.3259,-87.3261,z9;FL,Escambia,30.3259,-87.3261,z9;FL,Escambia,30.3259,-87.3261,z9
 Perdix|PA,Perry,40.3556,-76.9580,0
 Perdue|MS,Newton,32.5146,-88.9823,0;OR,Douglas,42.9368,-123.0748,x;VA,Chesterfield,37.3510,-77.6372,x
 Perdue City|AR,Union,33.2490,-92.5335,0
@@ -1059,3 +1059,77 @@ Pezuna del Caballo|TX,Culberson,31.5673,-104.6977,0
 Peña Blanca|NM,Sandoval,35.5709,-106.3381,12
 Peñasco|NM,Taos,36.1695,-105.6864,10
 Peñasco Blanco|NM,San Miguel,35.8673,-105.3489,0
+Petit Jean Technical College|AR,Conway,35.1721,-92.7285,y11,University of Arkansas Community College at Morrilton;AR,Conway,35.1721,-92.7285,y11,University of Arkansas Community College at Morrilton;AR,Conway,35.1721,-92.7285,y11,University of Arkansas Community College at Morrilton;AR,Conway,35.1721,-92.7285,y11,University of Arkansas Community College at Morrilton
+Petit Jean College|AR,Conway,35.1721,-92.7285,y11,University of Arkansas Community College at Morrilton;AR,Conway,35.1721,-92.7285,y11,University of Arkansas Community College at Morrilton;AR,Conway,35.1721,-92.7285,y11,University of Arkansas Community College at Morrilton;AR,Conway,35.1721,-92.7285,y11,University of Arkansas Community College at Morrilton
+Pensacola State College|FL,Escambia,30.4793,-87.2003,y13;FL,Escambia,30.4793,-87.2003,y13;FL,Escambia,30.4793,-87.2003,y13;FL,Escambia,30.4793,-87.2003,y13
+Pensacola State|FL,Escambia,30.4793,-87.2003,y13,Pensacola State College;FL,Escambia,30.4793,-87.2003,y13,Pensacola State College;FL,Escambia,30.4793,-87.2003,y13,Pensacola State College;FL,Escambia,30.4793,-87.2003,y13,Pensacola State College
+Pearl River Community College|MS,Pearl River,30.8443,-89.5431,y13;MS,Pearl River,30.8443,-89.5431,y13;MS,Pearl River,30.8443,-89.5431,y13;MS,Pearl River,30.8443,-89.5431,y13
+Peru State College|NE,Nemaha,40.4747,-95.7327,y11;NE,Nemaha,40.4747,-95.7327,y11;NE,Nemaha,40.4747,-95.7327,y11;NE,Nemaha,40.4747,-95.7327,y11
+Peru State|NE,Nemaha,40.4747,-95.7327,y11,Peru State College;NE,Nemaha,40.4747,-95.7327,y11,Peru State College;NE,Nemaha,40.4747,-95.7327,y11,Peru State College;NE,Nemaha,40.4747,-95.7327,y11,Peru State College
+Pennsylvania Institute of Technology|PA,Delaware,39.9083,-75.3889,y8;PA,Delaware,39.9083,-75.3889,y8;PA,Delaware,39.9083,-75.3889,y8;PA,Delaware,39.9083,-75.3889,y8
+Pennsylvania State University at Penn State Great Valley|PA,Chester,40.0524,-75.5224,y8;PA,Chester,40.0524,-75.5224,y8;PA,Chester,40.0524,-75.5224,y8;PA,Chester,40.0524,-75.5224,y8
+Pennsylvania State University-Penn State Great Valley|PA,Chester,40.0524,-75.5224,y8,Pennsylvania State University at Penn State Great Valley;PA,Chester,40.0524,-75.5224,y8,Pennsylvania State University at Penn State Great Valley;PA,Chester,40.0524,-75.5224,y8,Pennsylvania State University at Penn State Great Valley;PA,Chester,40.0524,-75.5224,y8,Pennsylvania State University at Penn State Great Valley
+Pennsylvania State University at Penn State New Kensington|PA,Westmoreland,40.5511,-79.6975,y8;PA,Westmoreland,40.5511,-79.6975,y8;PA,Westmoreland,40.5511,-79.6975,y8;PA,Westmoreland,40.5511,-79.6975,y8
+Pennsylvania State University-Penn State New Kensington|PA,Westmoreland,40.5511,-79.6975,y8,Pennsylvania State University at Penn State New Kensington;PA,Westmoreland,40.5511,-79.6975,y8,Pennsylvania State University at Penn State New Kensington;PA,Westmoreland,40.5511,-79.6975,y8,Pennsylvania State University at Penn State New Kensington;PA,Westmoreland,40.5511,-79.6975,y8,Pennsylvania State University at Penn State New Kensington
+Pennsylvania State University at Penn State Shenango|PA,Mercer,41.2351,-80.5092,y8;PA,Mercer,41.2351,-80.5092,y8;PA,Mercer,41.2351,-80.5092,y8;PA,Mercer,41.2351,-80.5092,y8
+Pennsylvania State University-Penn State Shenango|PA,Mercer,41.2351,-80.5092,y8,Pennsylvania State University at Penn State Shenango;PA,Mercer,41.2351,-80.5092,y8,Pennsylvania State University at Penn State Shenango;PA,Mercer,41.2351,-80.5092,y8,Pennsylvania State University at Penn State Shenango;PA,Mercer,41.2351,-80.5092,y8,Pennsylvania State University at Penn State Shenango
+Pennsylvania State University-Penn State Wilkes-Barre|PA,Luzerne,41.3056,-76.0162,y8;PA,Luzerne,41.3056,-76.0162,y8;PA,Luzerne,41.3056,-76.0162,y8;PA,Luzerne,41.3056,-76.0162,y8
+Pennsylvania State University at Penn State Scranton|PA,Lackawanna,41.4398,-75.6214,y8;PA,Lackawanna,41.4398,-75.6214,y8;PA,Lackawanna,41.4398,-75.6214,y8;PA,Lackawanna,41.4398,-75.6214,y8
+Pennsylvania State University-Penn State Scranton|PA,Lackawanna,41.4398,-75.6214,y8,Pennsylvania State University at Penn State Scranton;PA,Lackawanna,41.4398,-75.6214,y8,Pennsylvania State University at Penn State Scranton;PA,Lackawanna,41.4398,-75.6214,y8,Pennsylvania State University at Penn State Scranton;PA,Lackawanna,41.4398,-75.6214,y8,Pennsylvania State University at Penn State Scranton
+Pennsylvania State University at Penn State Lehigh Valley|PA,Lehigh,40.5592,-75.4027,y8;PA,Lehigh,40.5592,-75.4027,y8;PA,Lehigh,40.5592,-75.4027,y8;PA,Lehigh,40.5592,-75.4027,y8
+Pennsylvania State University-Penn State Lehigh Valley|PA,Lehigh,40.5592,-75.4027,y8,Pennsylvania State University at Penn State Lehigh Valley;PA,Lehigh,40.5592,-75.4027,y8,Pennsylvania State University at Penn State Lehigh Valley;PA,Lehigh,40.5592,-75.4027,y8,Pennsylvania State University at Penn State Lehigh Valley;PA,Lehigh,40.5592,-75.4027,y8,Pennsylvania State University at Penn State Lehigh Valley
+Pennsylvania State University at Penn State Altoona|PA,Blair,40.5418,-78.4096,y11;PA,Blair,40.5418,-78.4096,y11;PA,Blair,40.5418,-78.4096,y11;PA,Blair,40.5418,-78.4096,y11
+Pennsylvania State University-Penn State Altoona|PA,Blair,40.5418,-78.4096,y11,Pennsylvania State University at Penn State Altoona;PA,Blair,40.5418,-78.4096,y11,Pennsylvania State University at Penn State Altoona;PA,Blair,40.5418,-78.4096,y11,Pennsylvania State University at Penn State Altoona;PA,Blair,40.5418,-78.4096,y11,Pennsylvania State University at Penn State Altoona
+Pennsylvania State University at Penn State Beaver|PA,Beaver,40.6783,-80.2963,y8;PA,Beaver,40.6783,-80.2963,y8;PA,Beaver,40.6783,-80.2963,y8;PA,Beaver,40.6783,-80.2963,y8
+Pennsylvania State University-Penn State Beaver|PA,Beaver,40.6783,-80.2963,y8,Pennsylvania State University at Penn State Beaver;PA,Beaver,40.6783,-80.2963,y8,Pennsylvania State University at Penn State Beaver;PA,Beaver,40.6783,-80.2963,y8,Pennsylvania State University at Penn State Beaver;PA,Beaver,40.6783,-80.2963,y8,Pennsylvania State University at Penn State Beaver
+Pennsylvania State University at Penn State Berks|PA,Berks,40.3588,-75.9733,y11;PA,Berks,40.3588,-75.9733,y11;PA,Berks,40.3588,-75.9733,y11;PA,Berks,40.3588,-75.9733,y11
+Pennsylvania State University-Penn State Berks|PA,Berks,40.3588,-75.9733,y11,Pennsylvania State University at Penn State Berks;PA,Berks,40.3588,-75.9733,y11,Pennsylvania State University at Penn State Berks;PA,Berks,40.3588,-75.9733,y11,Pennsylvania State University at Penn State Berks;PA,Berks,40.3588,-75.9733,y11,Pennsylvania State University at Penn State Berks
+Pennsylvania State University at Penn State Harrisburg|PA,Dauphin,40.2043,-76.7412,y11;PA,Dauphin,40.2043,-76.7412,y11;PA,Dauphin,40.2043,-76.7412,y11;PA,Dauphin,40.2043,-76.7412,y11
+Pennsylvania State University-Penn State Harrisburg|PA,Dauphin,40.2043,-76.7412,y11,Pennsylvania State University at Penn State Harrisburg;PA,Dauphin,40.2043,-76.7412,y11,Pennsylvania State University at Penn State Harrisburg;PA,Dauphin,40.2043,-76.7412,y11,Pennsylvania State University at Penn State Harrisburg;PA,Dauphin,40.2043,-76.7412,y11,Pennsylvania State University at Penn State Harrisburg
+Pennsylvania State University at Penn State Brandywine|PA,Delaware,39.9271,-75.4497,y11;PA,Delaware,39.9271,-75.4497,y11;PA,Delaware,39.9271,-75.4497,y11;PA,Delaware,39.9271,-75.4497,y11
+Pennsylvania State University-Penn State Brandywine|PA,Delaware,39.9271,-75.4497,y11,Pennsylvania State University at Penn State Brandywine;PA,Delaware,39.9271,-75.4497,y11,Pennsylvania State University at Penn State Brandywine;PA,Delaware,39.9271,-75.4497,y11,Pennsylvania State University at Penn State Brandywine;PA,Delaware,39.9271,-75.4497,y11,Pennsylvania State University at Penn State Brandywine
+Pennsylvania State University at Penn State DuBois|PA,Clearfield,41.1272,-78.7516,y8;PA,Clearfield,41.1272,-78.7516,y8;PA,Clearfield,41.1272,-78.7516,y8;PA,Clearfield,41.1272,-78.7516,y8
+Pennsylvania State University-Penn State DuBois|PA,Clearfield,41.1272,-78.7516,y8,Pennsylvania State University at Penn State DuBois;PA,Clearfield,41.1272,-78.7516,y8,Pennsylvania State University at Penn State DuBois;PA,Clearfield,41.1272,-78.7516,y8,Pennsylvania State University at Penn State DuBois;PA,Clearfield,41.1272,-78.7516,y8,Pennsylvania State University at Penn State DuBois
+Pennsylvania State University-Penn State Fayette- Eberly|PA,Fayette,39.9465,-79.6593,y8;PA,Fayette,39.9465,-79.6593,y8;PA,Fayette,39.9465,-79.6593,y8;PA,Fayette,39.9465,-79.6593,y8
+Pennsylvania State University at Penn State Hazleton|PA,Luzerne,40.9840,-76.0310,y8;PA,Luzerne,40.9840,-76.0310,y8;PA,Luzerne,40.9840,-76.0310,y8;PA,Luzerne,40.9840,-76.0310,y8
+Pennsylvania State University-Penn State Hazleton|PA,Luzerne,40.9840,-76.0310,y8,Pennsylvania State University at Penn State Hazleton;PA,Luzerne,40.9840,-76.0310,y8,Pennsylvania State University at Penn State Hazleton;PA,Luzerne,40.9840,-76.0310,y8,Pennsylvania State University at Penn State Hazleton;PA,Luzerne,40.9840,-76.0310,y8,Pennsylvania State University at Penn State Hazleton
+Pennsylvania State University|PA,Centre,40.7965,-77.8628,y15;PA,Centre,40.7965,-77.8628,y15;PA,Centre,40.7965,-77.8628,y15;PA,Centre,40.7965,-77.8628,y15
+Pennsylvania State University-Main Campus|PA,Centre,40.7965,-77.8628,y15,Pennsylvania State University;PA,Centre,40.7965,-77.8628,y15,Pennsylvania State University;PA,Centre,40.7965,-77.8628,y15,Pennsylvania State University;PA,Centre,40.7965,-77.8628,y15,Pennsylvania State University
+Pennsylvania State University-Penn State Greater Allegheny|PA,Allegheny,40.3456,-79.8274,y8,Pennsylvania State University at Penn State Greater Allegheny;PA,Allegheny,40.3456,-79.8274,y8,Pennsylvania State University at Penn State Greater Allegheny;PA,Allegheny,40.3456,-79.8274,y8,Pennsylvania State University at Penn State Greater Allegheny;PA,Allegheny,40.3456,-79.8274,y8,Pennsylvania State University at Penn State Greater Allegheny
+Pennsylvania State University at Penn State Mont Alto|PA,Franklin,39.8422,-77.5418,y8;PA,Franklin,39.8422,-77.5418,y8;PA,Franklin,39.8422,-77.5418,y8;PA,Franklin,39.8422,-77.5418,y8
+Pennsylvania State University-Penn State Mont Alto|PA,Franklin,39.8422,-77.5418,y8,Pennsylvania State University at Penn State Mont Alto;PA,Franklin,39.8422,-77.5418,y8,Pennsylvania State University at Penn State Mont Alto;PA,Franklin,39.8422,-77.5418,y8,Pennsylvania State University at Penn State Mont Alto;PA,Franklin,39.8422,-77.5418,y8,Pennsylvania State University at Penn State Mont Alto
+Pennsylvania State University at Penn State Abington|PA,Montgomery,40.1171,-75.1107,y11;PA,Montgomery,40.1171,-75.1107,y11;PA,Montgomery,40.1171,-75.1107,y11;PA,Montgomery,40.1171,-75.1107,y11
+Pennsylvania State University-Penn State Abington|PA,Montgomery,40.1171,-75.1107,y11,Pennsylvania State University at Penn State Abington;PA,Montgomery,40.1171,-75.1107,y11,Pennsylvania State University at Penn State Abington;PA,Montgomery,40.1171,-75.1107,y11,Pennsylvania State University at Penn State Abington;PA,Montgomery,40.1171,-75.1107,y11,Pennsylvania State University at Penn State Abington
+Pennsylvania State University at Penn State Schuylkill|PA,Schuylkill,40.6405,-76.1664,y8;PA,Schuylkill,40.6405,-76.1664,y8;PA,Schuylkill,40.6405,-76.1664,y8;PA,Schuylkill,40.6405,-76.1664,y8
+Pennsylvania State University-Penn State Schuylkill|PA,Schuylkill,40.6405,-76.1664,y8,Pennsylvania State University at Penn State Schuylkill;PA,Schuylkill,40.6405,-76.1664,y8,Pennsylvania State University at Penn State Schuylkill;PA,Schuylkill,40.6405,-76.1664,y8,Pennsylvania State University at Penn State Schuylkill;PA,Schuylkill,40.6405,-76.1664,y8,Pennsylvania State University at Penn State Schuylkill
+Pennsylvania State University at Penn State York|PA,York,39.9528,-76.7035,y8;PA,York,39.9528,-76.7035,y8;PA,York,39.9528,-76.7035,y8;PA,York,39.9528,-76.7035,y8
+Pennsylvania State University-Penn State York|PA,York,39.9528,-76.7035,y8,Pennsylvania State University at Penn State York;PA,York,39.9528,-76.7035,y8,Pennsylvania State University at Penn State York;PA,York,39.9528,-76.7035,y8,Pennsylvania State University at Penn State York;PA,York,39.9528,-76.7035,y8,Pennsylvania State University at Penn State York
+Peirce College|PA,Philadelphia,39.9496,-75.1681,y8;PA,Philadelphia,39.9496,-75.1681,y8;PA,Philadelphia,39.9496,-75.1681,y8;PA,Philadelphia,39.9496,-75.1681,y8
+Pennsylvania Academy of the Fine Arts|PA,Philadelphia,39.9557,-75.1635,y8;PA,Philadelphia,39.9557,-75.1635,y8;PA,Philadelphia,39.9557,-75.1635,y8;PA,Philadelphia,39.9557,-75.1635,y8
+Pennsylvania College of Art and Design|PA,Lancaster,40.0412,-76.3088,y8;PA,Lancaster,40.0412,-76.3088,y8;PA,Lancaster,40.0412,-76.3088,y8;PA,Lancaster,40.0412,-76.3088,y8
+Pennsylvania University|PA,Philadelphia,39.9509,-75.1939,y15,University of Pennsylvania;PA,Philadelphia,39.9509,-75.1939,y15,University of Pennsylvania;PA,Philadelphia,39.9509,-75.1939,y15,University of Pennsylvania;PA,Philadelphia,39.9509,-75.1939,y15,University of Pennsylvania
+Pentecostal Theological Seminary|TN,Bradley,35.1625,-84.8683,y8;TN,Bradley,35.1625,-84.8683,y8;TN,Bradley,35.1625,-84.8683,y8;TN,Bradley,35.1625,-84.8683,y8
+Pellissippi State Community College|TN,Knox,35.9483,-84.1665,y13;TN,Knox,35.9483,-84.1665,y13;TN,Knox,35.9483,-84.1665,y13;TN,Knox,35.9483,-84.1665,y13
+Perry Technical Institute|WA,Yakima,46.5715,-120.5380,y11;WA,Yakima,46.5715,-120.5380,y11;WA,Yakima,46.5715,-120.5380,y11;WA,Yakima,46.5715,-120.5380,y11
+Perry Tech|WA,Yakima,46.5715,-120.5380,y11,Perry Technical Institute;WA,Yakima,46.5715,-120.5380,y11,Perry Technical Institute;WA,Yakima,46.5715,-120.5380,y11,Perry Technical Institute;WA,Yakima,46.5715,-120.5380,y11,Perry Technical Institute
+Perry Trade|WA,Yakima,46.5715,-120.5380,y11,Perry Technical Institute;WA,Yakima,46.5715,-120.5380,y11,Perry Technical Institute;WA,Yakima,46.5715,-120.5380,y11,Perry Technical Institute;WA,Yakima,46.5715,-120.5380,y11,Perry Technical Institute
+Peninsula College|WA,Clallam,48.1013,-123.4129,y11;WA,Clallam,48.1013,-123.4129,y11;WA,Clallam,48.1013,-123.4129,y11;WA,Clallam,48.1013,-123.4129,y11
+Pennsylvania College of Technology|PA,Lycoming,41.2341,-77.0237,y11;PA,Lycoming,41.2341,-77.0237,y11;PA,Lycoming,41.2341,-77.0237,y11;PA,Lycoming,41.2341,-77.0237,y11
+Penn College|PA,Lycoming,41.2341,-77.0237,y11,Pennsylvania College of Technology;PA,Lycoming,41.2341,-77.0237,y11,Pennsylvania College of Technology;PA,Lycoming,41.2341,-77.0237,y11,Pennsylvania College of Technology;PA,Lycoming,41.2341,-77.0237,y11,Pennsylvania College of Technology
+Pennsylvania Highlands Community College|PA,Cambria,40.2641,-78.8372,y11;PA,Cambria,40.2641,-78.8372,y11;PA,Cambria,40.2641,-78.8372,y11;PA,Cambria,40.2641,-78.8372,y11
+Pennsylvania Highlands|PA,Cambria,40.2641,-78.8372,y11,Pennsylvania Highlands Community College;PA,Cambria,40.2641,-78.8372,y11,Pennsylvania Highlands Community College;PA,Cambria,40.2641,-78.8372,y11,Pennsylvania Highlands Community College;PA,Cambria,40.2641,-78.8372,y11,Pennsylvania Highlands Community College
+Pennsylvania State University at World Campus|PA,Centre,40.7965,-77.8628,y14;PA,Centre,40.7965,-77.8628,y14;PA,Centre,40.7965,-77.8628,y14;PA,Centre,40.7965,-77.8628,y14
+Pennsylvania State University-World Campus|PA,Centre,40.7965,-77.8628,y14,Pennsylvania State University at World Campus;PA,Centre,40.7965,-77.8628,y14,Pennsylvania State University at World Campus;PA,Centre,40.7965,-77.8628,y14,Pennsylvania State University at World Campus;PA,Centre,40.7965,-77.8628,y14,Pennsylvania State University at World Campus
+Pennsylvania Western University|PA,Washington,40.0650,-79.8868,y14;PA,Washington,40.0650,-79.8868,y14;PA,Washington,40.0650,-79.8868,y14;PA,Washington,40.0650,-79.8868,y14
+PennWest University|PA,Washington,40.0650,-79.8868,y14,Pennsylvania Western University;PA,Washington,40.0650,-79.8868,y14,Pennsylvania Western University;PA,Washington,40.0650,-79.8868,y14,Pennsylvania Western University;PA,Washington,40.0650,-79.8868,y14,Pennsylvania Western University
+Pearl Mill Village|NC,Durham,36.0066,-78.9018,z9;NC,Durham,36.0066,-78.9018,z9;NC,Durham,36.0066,-78.9018,z9;NC,Durham,36.0066,-78.9018,z9
+Penland School|NC,Mitchell,35.9413,-82.1163,z9;NC,Mitchell,35.9413,-82.1163,z9;NC,Mitchell,35.9413,-82.1163,z9;NC,Mitchell,35.9413,-82.1163,z9
+Penderlea Homesteads|NC,Pender,34.6609,-78.0541,z9;NC,Pender,34.6609,-78.0541,z9;NC,Pender,34.6609,-78.0541,z9;NC,Pender,34.6609,-78.0541,z9
+Pegfair Estates|CA,Los Angeles,34.1744,-118.1866,z9;CA,Los Angeles,34.1744,-118.1866,z9;CA,Los Angeles,34.1744,-118.1866,z9
+Pearl City National Register|FL,Palm Beach,26.3622,-80.0844,z9;FL,Palm Beach,26.3622,-80.0844,z9;FL,Palm Beach,26.3622,-80.0844,z9
+Pensacola Naval Air Station|FL,Escambia,30.3470,-87.2690,z9;FL,Escambia,30.3470,-87.2690,z9;FL,Escambia,30.3470,-87.2690,z9
+Peekskill Downtown|NY,Westchester,41.2907,-73.9197,z9;NY,Westchester,41.2907,-73.9197,z9;NY,Westchester,41.2907,-73.9197,z9
+Perry Downtown|NY,Wyoming,42.7183,-78.0021,z9;NY,Wyoming,42.7183,-78.0021,z9;NY,Wyoming,42.7183,-78.0021,z9
+Petersburg Breakthrough Battlefield|VA,Dinwiddie,37.1837,-77.4730,z9;VA,Dinwiddie,37.1837,-77.4730,z9;VA,Dinwiddie,37.1837,-77.4730,z9
+Petersburg Courthouse|VA,Petersburg (city),37.2295,-77.4054,z9;VA,Petersburg (city),37.2295,-77.4054,z9;VA,Petersburg (city),37.2295,-77.4054,z9
+Petersburg Old Town|VA,Petersburg (city),37.2319,-77.4070,z9;VA,Petersburg (city),37.2319,-77.4070,z9;VA,Petersburg (city),37.2319,-77.4070,z9

@@ -62,7 +62,7 @@ Siegfield Park|NY,Suffolk,40.8407,-72.9398,0
 Siegle|LA,Ouachita,32.4896,-92.1751,0
 Sieler|WA,Grant,47.0676,-119.1770,0
 Siemens|MI,Gogebic,46.4749,-90.1035,0
-Siena College|NY,Albany,42.7190,-73.7500,7
+Siena College|NY,Albany,42.7190,-73.7500,7;NY,Albany,42.7176,-73.7526,y11;NY,Albany,42.7176,-73.7526,y11;NY,Albany,42.7176,-73.7526,y11;NY,Albany,42.7176,-73.7526,y11
 Sienna|TX,Fort Bend,29.4854,-95.5063,13
 Sienna Plantation|TX,Fort Bend,29.4861,-95.5080,0
 Sieper|LA,Rapides,31.2110,-92.8082,0
@@ -153,7 +153,7 @@ Silent Grove|AR,Benton,36.2220,-94.1599,0
 Silent Meadow|IL,Kane,42.0117,-88.4237,0
 Silent Wheels Ranchomes|AZ,Pima,32.2715,-111.0042,0
 Siler|KY,Knox,36.9412,-84.0397,0;KY,Whitley,36.6945,-83.9588,0;VA,Frederick,39.3507,-78.2389,0;WA,Lewis,46.5096,-121.9287,0
-Siler City|NC,Chatham,35.7235,-79.4622,13
+Siler City|NC,Chatham,35.7235,-79.4622,13;NC,Chatham,35.7232,-79.4636,z9;NC,Chatham,35.7232,-79.4636,z9;NC,Chatham,35.7232,-79.4636,z9;NC,Chatham,35.7232,-79.4636,z9
 Silerton|TN,Hardeman,35.3404,-88.8062,7
 Siles|PA,Bucks,40.1557,-74.9707,0
 Silesia|MD,Prince George's,38.7423,-76.9989,0;MT,Carbon,45.5566,-108.8415,10
@@ -233,7 +233,7 @@ Silver Hills|IL,Winnebago,42.2292,-89.0643,0;IN,Floyd,38.2826,-85.8452,0;MD,Carr
 Silver Hook|RI,Kent,41.7615,-71.4178,0
 Silver Isles|VA,Hampton (city),37.0631,-76.2894,0
 Silver King|MT,Lewis and Clark,47.0977,-112.4814,x
-Silver Lake|FL,Lake,28.8419,-81.7984,10;GA,Glynn,31.1802,-81.3762,0;GA,Newton,33.5062,-83.7507,0;IA,Worth,43.4808,-93.3666,0;IL,Henderson,40.7639,-91.0643,x;IL,McHenry,42.2350,-88.2448,0;IN,Kosciusko,41.0723,-85.8917,10;KS,Shawnee,39.1042,-95.8586,10;KY,Clark,38.0777,-84.2394,x;MA,Middlesex,42.5695,-71.1912,0;MA,Plymouth,42.0043,-70.7931,0;MN,McLeod,44.9033,-94.1955,10;MO,Perry,37.6837,-89.9901,0;MS,Washington,33.1979,-91.0612,x;MT,Deer Lodge,46.1713,-113.2351,x;NC,New Hanover,34.1488,-77.9136,11;NH,Carroll,43.8881,-71.1753,0;NJ,Cumberland,39.4685,-75.2398,10;NJ,Essex,40.7804,-74.1828,8;NJ,Warren,40.9321,-74.9504,10;NY,Otsego,42.6015,-75.3324,0;NY,Wyoming,42.7017,-78.0220,0;OH,Summit,41.1589,-81.4543,11;OR,Lake,43.1279,-121.0461,10;RI,Providence,41.8139,-71.4583,0;SC,Lexington,33.8821,-81.0456,0;TN,Johnson,36.5385,-81.7757,0;TX,Van Zandt,32.6699,-95.5958,0;WA,Cowlitz,46.2973,-122.8107,0;WA,Spokane,47.5529,-117.6491,0;WI,Kenosha,42.5461,-88.1656,0;WI,Waushara,44.0553,-89.2262,0;WV,Preston,39.2543,-79.4978,0
+Silver Lake|FL,Lake,28.8419,-81.7984,10;GA,Glynn,31.1802,-81.3762,0;GA,Newton,33.5062,-83.7507,0;IA,Worth,43.4808,-93.3666,0;IL,Henderson,40.7639,-91.0643,x;IL,McHenry,42.2350,-88.2448,0;IN,Kosciusko,41.0723,-85.8917,10;KS,Shawnee,39.1042,-95.8586,10;KY,Clark,38.0777,-84.2394,x;MA,Middlesex,42.5695,-71.1912,0;MA,Plymouth,42.0043,-70.7931,0;MN,McLeod,44.9033,-94.1955,10;MO,Perry,37.6837,-89.9901,0;MS,Washington,33.1979,-91.0612,x;MT,Deer Lodge,46.1713,-113.2351,x;NC,New Hanover,34.1488,-77.9136,11;NH,Carroll,43.8881,-71.1753,0;NJ,Cumberland,39.4685,-75.2398,10;NJ,Essex,40.7804,-74.1828,8;NJ,Warren,40.9321,-74.9504,10;NY,Otsego,42.6015,-75.3324,0;NY,Wyoming,42.7017,-78.0220,0;OH,Summit,41.1589,-81.4543,11;OR,Lake,43.1279,-121.0461,10;RI,Providence,41.8139,-71.4583,0;SC,Lexington,33.8821,-81.0456,0;TN,Johnson,36.5385,-81.7757,0;TX,Van Zandt,32.6699,-95.5958,0;WA,Cowlitz,46.2973,-122.8107,0;WA,Spokane,47.5529,-117.6491,0;WI,Kenosha,42.5461,-88.1656,0;WI,Waushara,44.0553,-89.2262,0;WV,Preston,39.2543,-79.4978,0;VA,Rockingham,38.4237,-78.9407,z9;VA,Rockingham,38.4237,-78.9407,z9;VA,Rockingham,38.4237,-78.9407,z9
 Silver Lake Colony|SD,Clark,44.8756,-97.6162,7
 Silver Lake Estates|FL,Hillsborough,28.0233,-82.4900,0;UT,Salt Lake,40.6027,-111.5841,0
 Silver Lake Heights|CA,Los Angeles,34.0995,-118.2565,0;VA,Montgomery,37.1265,-80.4328,0
@@ -447,7 +447,7 @@ Singer|LA,Beauregard,30.6549,-93.4124,12;MD,Harford,39.4746,-76.3388,0
 Singer Heights|MD,Carroll,39.5968,-76.8586,0
 Singer Woods|MD,Harford,39.4818,-76.3169,0
 Singerly|MD,Cecil,39.6490,-75.8438,0;VA,Richmond,38.0804,-76.8964,0
-Singers Glen|VA,Rockingham,38.5526,-78.9134,9
+Singers Glen|VA,Rockingham,38.5526,-78.9134,9;VA,Rockingham,38.5410,-78.9167,z9;VA,Rockingham,38.5410,-78.9167,z9;VA,Rockingham,38.5410,-78.9167,z9
 Singersville|PA,Dauphin,40.3773,-76.9116,0
 Singing Brook|AL,Coffee,31.3043,-85.8452,0
 Singing Pines|SC,Charleston,32.8949,-80.0123,0;SC,Oconee,34.6587,-82.9282,0
@@ -585,3 +585,26 @@ Sixty Six|SC,Orangeburg,33.3057,-80.8262,0
 Siyeh Bend|MT,Glacier,48.7016,-113.6676,0
 Sizerock|KY,Leslie,37.2187,-83.4974,0
 Sizerville|PA,Cameron,41.5887,-78.1978,0
+Sierra College|CA,Placer,38.7908,-121.2117,y14;CA,Placer,38.7908,-121.2117,y14;CA,Placer,38.7908,-121.2117,y14;CA,Placer,38.7908,-121.2117,y14
+Sierra Joint Community College District|CA,Placer,38.7908,-121.2117,y14,Sierra College;CA,Placer,38.7908,-121.2117,y14,Sierra College;CA,Placer,38.7908,-121.2117,y14,Sierra College;CA,Placer,38.7908,-121.2117,y14,Sierra College
+Simpson University|CA,Shasta,40.6133,-122.3330,y8;CA,Shasta,40.6133,-122.3330,y8;CA,Shasta,40.6133,-122.3330,y8;CA,Shasta,40.6133,-122.3330,y8
+SIC|IL,Saline,37.7517,-88.4366,y11,Southeastern Illinois College;IL,Saline,37.7517,-88.4366,y11,Southeastern Illinois College;IL,Saline,37.7517,-88.4366,y11,Southeastern Illinois College;IL,Saline,37.7517,-88.4366,y11,Southeastern Illinois College
+SIUE|IL,Madison,38.7939,-89.9978,y14,Southern Illinois University Edwardsville;IL,Madison,38.7939,-89.9978,y14,Southern Illinois University Edwardsville;IL,Madison,38.7939,-89.9978,y14,Southern Illinois University Edwardsville;IL,Madison,38.7939,-89.9978,y14,Southern Illinois University Edwardsville
+Simpson College|IA,Warren,41.3655,-93.5635,y11;IA,Warren,41.3655,-93.5635,y11;IA,Warren,41.3655,-93.5635,y11;IA,Warren,41.3655,-93.5635,y11
+Simmons University|MA,Norfolk,42.3393,-71.1000,y11;MA,Norfolk,42.3393,-71.1000,y11;MA,Norfolk,42.3393,-71.1000,y11;MA,Norfolk,42.3393,-71.1000,y11
+Simon's Rock|MA,Berkshire,42.2088,-73.3792,y8,Bard College at Simon's Rock;MA,Berkshire,42.2088,-73.3792,y8,Bard College at Simon's Rock;MA,Berkshire,42.2088,-73.3792,y8,Bard College at Simon's Rock;MA,Berkshire,42.2088,-73.3792,y8,Bard College at Simon's Rock
+Siena Heights University|MI,Lenawee,41.9056,-84.0188,y11;MI,Lenawee,41.9056,-84.0188,y11;MI,Lenawee,41.9056,-84.0188,y11;MI,Lenawee,41.9056,-84.0188,y11
+SIPI|NM,Bernalillo,35.1761,-106.6645,y8,Southwestern Indian Polytechnic Institute;NM,Bernalillo,35.1761,-106.6645,y8,Southwestern Indian Polytechnic Institute;NM,Bernalillo,35.1761,-106.6645,y8,Southwestern Indian Polytechnic Institute;NM,Bernalillo,35.1761,-106.6645,y8,Southwestern Indian Polytechnic Institute
+Sitting Bull College|ND,Sioux,46.0853,-100.6747,y8;ND,Sioux,46.0853,-100.6747,y8;ND,Sioux,46.0853,-100.6747,y8;ND,Sioux,46.0853,-100.6747,y8
+Sinclair Community College|OH,Montgomery,39.7576,-84.2006,y14;OH,Montgomery,39.7576,-84.2006,y14;OH,Montgomery,39.7576,-84.2006,y14;OH,Montgomery,39.7576,-84.2006,y14
+Sinte Gleska University|SD,Todd,43.2989,-100.6225,y8;SD,Todd,43.2989,-100.6225,y8;SD,Todd,43.2989,-100.6225,y8;SD,Todd,43.2989,-100.6225,y8
+Sisseton Wahpeton College|SD,Roberts,45.5627,-97.0608,y8;SD,Roberts,45.5627,-97.0608,y8;SD,Roberts,45.5627,-97.0608,y8;SD,Roberts,45.5627,-97.0608,y8
+SIT Graduate Institute|VT,Windham,42.8910,-72.5674,y8;VT,Windham,42.8910,-72.5674,y8;VT,Windham,42.8910,-72.5674,y8;VT,Windham,42.8910,-72.5674,y8
+SIT|VT,Windham,42.8910,-72.5674,y8,SIT Graduate Institute;VT,Windham,42.8910,-72.5674,y8,SIT Graduate Institute;VT,Windham,42.8910,-72.5674,y8,SIT Graduate Institute;VT,Windham,42.8910,-72.5674,y8,SIT Graduate Institute
+SIEAM|WA,King,47.5449,-122.3254,y8,Seattle Institute of East Asian Medicine;WA,King,47.5449,-122.3254,y8,Seattle Institute of East Asian Medicine;WA,King,47.5449,-122.3254,y8,Seattle Institute of East Asian Medicine;WA,King,47.5449,-122.3254,y8,Seattle Institute of East Asian Medicine
+Simmons College of Kentucky|KY,Jefferson,38.2395,-85.7648,y8;KY,Jefferson,38.2395,-85.7648,y8;KY,Jefferson,38.2395,-85.7648,y8;KY,Jefferson,38.2395,-85.7648,y8
+Simmons Bible College|KY,Jefferson,38.2395,-85.7648,y8,Simmons College of Kentucky;KY,Jefferson,38.2395,-85.7648,y8,Simmons College of Kentucky;KY,Jefferson,38.2395,-85.7648,y8,Simmons College of Kentucky;KY,Jefferson,38.2395,-85.7648,y8,Simmons College of Kentucky
+Sierra Railway Shops|CA,Tuolumne,37.9500,-120.4171,z9;CA,Tuolumne,37.9500,-120.4171,z9;CA,Tuolumne,37.9500,-120.4171,z9
+Sibley-Elmdorf|NY,Monroe,43.1393,-77.6428,z9;NY,Monroe,43.1393,-77.6428,z9;NY,Monroe,43.1393,-77.6428,z9
+Silver Lake Institute|NY,Wyoming,42.6992,-78.0225,z9;NY,Wyoming,42.6992,-78.0225,z9;NY,Wyoming,42.6992,-78.0225,z9
+Sibley's and James Store|VA,Mathews,37.4355,-76.3203,z9;VA,Mathews,37.4355,-76.3203,z9;VA,Mathews,37.4355,-76.3203,z9

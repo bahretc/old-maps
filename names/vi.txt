@@ -118,7 +118,7 @@ Vieux Carre|LA,Orleans,29.9605,-90.0648,0
 View|ID,Cassia,42.4507,-113.6972,0;KY,Crittenden,37.2634,-88.1386,0;OH,Ross,39.4037,-83.0505,x;TX,Taylor,32.3429,-99.8848,0;WA,Clark,45.8954,-122.5684,0
 View Heights|UT,Davis,41.0611,-111.9480,0
 View More Heights|MD,Frederick,39.4470,-77.3089,0
-View Park|CA,Los Angeles,33.9989,-118.3426,0
+View Park|CA,Los Angeles,33.9989,-118.3426,0;CA,Los Angeles,34.0007,-118.3424,z9;CA,Los Angeles,34.0007,-118.3424,z9;CA,Los Angeles,34.0007,-118.3424,z9
 View Park-Windsor Hills|CA,Los Angeles,33.9945,-118.3478,10
 View Point|MD,Anne Arundel,39.1598,-76.5330,0
 View Point Place|SC,Greenville,34.8673,-82.4451,0
@@ -151,7 +151,7 @@ Vilas|CO,Baca,37.3736,-102.4463,7;FL,Liberty,30.2191,-84.8857,0;IN,Owen,39.1700,
 Vilas County|WI,,46.053,-89.515,c
 Vildo|TN,Hardeman,35.4056,-89.1037,0
 Viley|KY,Fayette,38.0756,-84.5516,0
-Villa|OH,Clark,39.9653,-83.7585,0;TX,Mills,31.6152,-98.7359,0;UT,Davis,40.8747,-111.8810,0;VA,Franklin,37.0557,-79.8298,x;WV,Kanawha,38.3754,-81.5048,x
+Villa|OH,Clark,39.9653,-83.7585,0;TX,Mills,31.6152,-98.7359,0;UT,Davis,40.8747,-111.8810,0;VA,Franklin,37.0557,-79.8298,x;WV,Kanawha,38.3754,-81.5048,x;NY,Erie,42.9122,-78.7968,y8,Villa Maria College;NY,Erie,42.9122,-78.7968,y8,Villa Maria College;NY,Erie,42.9122,-78.7968,y8,Villa Maria College;NY,Erie,42.9122,-78.7968,y8,Villa Maria College
 Villa Alegre Colonia|TX,Hudspeth,31.2921,-105.8525,0
 Villa Ashley|LA,East Baton Rouge,30.4555,-91.1259,0
 Villa Bella|MD,Anne Arundel,39.0837,-76.6811,0
@@ -265,7 +265,7 @@ Village Mills|TX,Hardin,30.4938,-94.3974,0
 Village North|GA,DeKalb,33.9376,-84.3077,0;LA,St. Tammany,30.2930,-89.7867,0
 Village Number 1|AL,Colbert,34.7401,-87.7178,0
 Village Oaks|NC,Rockingham,36.3765,-79.6756,0
-Village Park|AZ,Maricopa,33.5842,-112.2007,0;FL,Broward,26.1954,-80.2039,0;MN,Lyon,44.4306,-95.7806,0;OH,Franklin,39.9256,-83.1734,0
+Village Park|AZ,Maricopa,33.5842,-112.2007,0;FL,Broward,26.1954,-80.2039,0;MN,Lyon,44.4306,-95.7806,0;OH,Franklin,39.9256,-83.1734,0;NY,St. Lawrence,44.5958,-75.1708,z9;NY,St. Lawrence,44.5958,-75.1708,z9;NY,St. Lawrence,44.5958,-75.1708,z9
 Village Pines|AL,Lauderdale,34.8376,-87.6114,0;CO,Douglas,39.3800,-104.7239,0
 Village Place|FL,Hillsborough,28.0122,-82.1449,0
 Village Saint George|LA,East Baton Rouge,30.3621,-91.0673,0
@@ -396,7 +396,7 @@ Vine Valley|NY,Yates,42.7237,-77.3247,0
 Vineburg|CA,Sonoma,38.2724,-122.4386,0
 Vinedo Acres Colonia|TX,El Paso,31.6282,-106.2844,0
 Vinegar Bend|AL,Washington,31.2638,-88.3447,13
-Vinegar Hill|MD,Cecil,39.6737,-76.1161,0;MO,Butler,36.7426,-90.4015,0;NC,Beaufort,35.3177,-76.7005,0;NC,Columbus,34.1713,-78.8203,0;NY,Kings,40.7031,-73.9847,0;TN,Sullivan,36.5512,-82.1029,0;VA,Charlottesville (city),38.0310,-78.4870,0
+Vinegar Hill|MD,Cecil,39.6737,-76.1161,0;MO,Butler,36.7426,-90.4015,0;NC,Beaufort,35.3177,-76.7005,0;NC,Columbus,34.1713,-78.8203,0;NY,Kings,40.7031,-73.9847,0;TN,Sullivan,36.5512,-82.1029,0;VA,Charlottesville (city),38.0310,-78.4870,0;NY,Kings,40.7030,-73.9810,z9;NY,Kings,40.7030,-73.9810,z9;NY,Kings,40.7030,-73.9810,z9;NY,Kings,40.7030,-73.9810,z9
 Vinegarone|TX,Val Verde,29.9491,-100.7609,0
 Vineland|AL,Marengo,32.0357,-87.6594,0;CO,Pueblo,38.2456,-104.4594,9;FL,Orange,28.3953,-81.5031,0;MI,Berrien,42.0614,-86.4703,0;MN,Mille Lacs,46.1636,-93.7575,13;MO,Jefferson,38.0953,-90.6129,0;NJ,Cumberland,39.4862,-75.0257,16;VA,Brunswick,36.6343,-77.8414,x;WA,Asotin,46.3971,-117.0540,0
 Vineland Park|AL,Jefferson,33.4398,-86.9947,0;NC,Cumberland,35.0102,-78.8922,0
@@ -477,9 +477,9 @@ Virginia Colony|CA,Ventura,34.2878,-118.8584,0
 Virginia Estates|AL,Montgomery,32.3118,-86.2397,0;FL,Hillsborough,27.8878,-82.5110,0
 Virginia Forest|VA,Falls Church (city),38.8834,-77.1894,0
 Virginia Gardens|FL,Miami-Dade,25.8104,-80.3023,11;VA,Norfolk (city),36.9126,-76.2858,0
-Virginia Heights|UT,Salt Lake,40.7791,-111.8527,0;VA,Arlington,38.8509,-77.1164,0;VA,Bristol (city),36.6184,-82.1682,0;VA,Henrico,37.5201,-77.3461,0;VA,Roanoke (city),37.2668,-79.9845,0;WV,Kanawha,38.3859,-81.8515,0
+Virginia Heights|UT,Salt Lake,40.7791,-111.8527,0;VA,Arlington,38.8509,-77.1164,0;VA,Bristol (city),36.6184,-82.1682,0;VA,Henrico,37.5201,-77.3461,0;VA,Roanoke (city),37.2668,-79.9845,0;WV,Kanawha,38.3859,-81.8515,0;VA,Arlington,38.8497,-77.1140,z9;VA,Arlington,38.8497,-77.1140,z9;VA,Arlington,38.8497,-77.1140,z9
 Virginia Highlands|GA,Fulton,33.7823,-84.3513,0;VA,Arlington,38.8584,-77.0647,0
-Virginia Hill|TX,Henderson,32.1282,-95.8169,0
+Virginia Hill|TX,Henderson,32.1282,-95.8169,0;VA,Bristol (city),36.6013,-82.1905,z9;VA,Bristol (city),36.6013,-82.1905,z9;VA,Bristol (city),36.6013,-82.1905,z9
 Virginia Hills|VA,Bristol (city),36.6237,-82.1276,0;VA,Danville (city),36.6293,-79.4017,0;VA,Dinwiddie,37.1474,-77.4608,0;VA,Fairfax,38.7787,-77.0994,0
 Virginia Lakes|CA,Mono,38.0521,-119.2526,10
 Virginia Lee Estates|FL,Hillsborough,28.0308,-82.3174,0
@@ -505,7 +505,7 @@ Virts Corner|VA,Loudoun,39.0865,-77.5878,0
 Virtue|TN,Knox,35.8565,-84.1785,0
 Visage|GA,Towns,34.9301,-83.6671,x
 Visalia|CA,Tulare,36.3302,-119.2921,17;KY,Kenton,38.9162,-84.4491,0
-Vischer Ferry|NY,Saratoga,42.7973,-73.8285,0
+Vischer Ferry|NY,Saratoga,42.7973,-73.8285,0;NY,Saratoga,42.7947,-73.8196,z9;NY,Saratoga,42.7947,-73.8196,z9;NY,Saratoga,42.7947,-73.8196,z9
 Viscose City|VA,Warren,38.9162,-78.2053,0
 Vise Addition|AR,Lonoke,34.9787,-91.9921,0
 Vision Acres|WA,Cowlitz,46.0873,-122.8673,0
@@ -549,7 +549,7 @@ Vistillas|OR,Lake,42.1665,-120.7483,x
 Vistula|IN,Elkhart,41.7492,-85.7280,10;TX,Houston,31.1046,-95.6369,0
 Vita Villas|TX,Harris,29.6525,-95.1679,0
 Vitelli Acres|FL,Hillsborough,28.0408,-82.1202,0
-Viterbo|TX,Jefferson,29.9558,-94.0430,0
+Viterbo|TX,Jefferson,29.9558,-94.0430,0;WI,La Crosse,43.8031,-91.2443,y11,Viterbo University;WI,La Crosse,43.8031,-91.2443,y11,Viterbo University;WI,La Crosse,43.8031,-91.2443,y11,Viterbo University;WI,La Crosse,43.8031,-91.2443,y11,Viterbo University
 Vitis|FL,Pasco,28.2811,-82.1440,0
 Viva|LA,Pointe Coupee,30.7352,-91.6404,0
 Vivalia|IN,Putnam,39.6775,-87.0122,0
@@ -558,3 +558,34 @@ Vivian Park|UT,Utah,40.3550,-111.5741,0
 Viviani|GA,Ware,31.2541,-82.5346,0
 Vixen|LA,Caldwell,32.2343,-92.2688,0
 Vizcaya Lakes|FL,Charlotte,26.9745,-82.2109,0
+Victor Valley College|CA,San Bernardino,34.4722,-117.2615,y13;CA,San Bernardino,34.4722,-117.2615,y13;CA,San Bernardino,34.4722,-117.2615,y13;CA,San Bernardino,34.4722,-117.2615,y13
+Vincennes University|IN,Knox,38.6863,-87.5234,y14;IN,Knox,38.6863,-87.5234,y14;IN,Knox,38.6863,-87.5234,y14;IN,Knox,38.6863,-87.5234,y14
+Villa Maria College|NY,Erie,42.9122,-78.7968,y8;NY,Erie,42.9122,-78.7968,y8;NY,Erie,42.9122,-78.7968,y8;NY,Erie,42.9122,-78.7968,y8
+Villanova University|PA,Montgomery,40.0365,-75.3405,y14;PA,Montgomery,40.0365,-75.3405,y14;PA,Montgomery,40.0365,-75.3405,y14;PA,Montgomery,40.0365,-75.3405,y14
+Victoria College|TX,Victoria,28.8164,-96.9792,y11;TX,Victoria,28.8164,-96.9792,y11;TX,Victoria,28.8164,-96.9792,y11;TX,Victoria,28.8164,-96.9792,y11
+Virginia Peninsula Community College|VA,Hampton (city),37.0638,-76.4200,y13;VA,Hampton (city),37.0638,-76.4200,y13;VA,Hampton (city),37.0638,-76.4200,y13;VA,Hampton (city),37.0638,-76.4200,y13
+Virginia Highlands Community College|VA,Washington,36.6989,-82.0011,y11;VA,Washington,36.6989,-82.0011,y11;VA,Washington,36.6989,-82.0011,y11;VA,Washington,36.6989,-82.0011,y11
+Virginia Polytechnic Institute and State University|VA,Montgomery,37.2290,-80.4237,y15;VA,Montgomery,37.2290,-80.4237,y15;VA,Montgomery,37.2290,-80.4237,y15;VA,Montgomery,37.2290,-80.4237,y15
+Virginia Tech|VA,Montgomery,37.2290,-80.4237,y15,Virginia Polytechnic Institute and State University;VA,Montgomery,37.2290,-80.4237,y15,Virginia Polytechnic Institute and State University;VA,Montgomery,37.2290,-80.4237,y15,Virginia Polytechnic Institute and State University;VA,Montgomery,37.2290,-80.4237,y15,Virginia Polytechnic Institute and State University
+Virginia Western Community College|VA,Roanoke (city),37.2450,-79.9730,y13;VA,Roanoke (city),37.2450,-79.9730,y13;VA,Roanoke (city),37.2450,-79.9730,y13;VA,Roanoke (city),37.2450,-79.9730,y13
+Virginia Commonwealth University|VA,Richmond (city),37.5496,-77.4527,y15;VA,Richmond (city),37.5496,-77.4527,y15;VA,Richmond (city),37.5496,-77.4527,y15;VA,Richmond (city),37.5496,-77.4527,y15
+Virginia Military Institute|VA,Lexington (city),37.7896,-79.4371,y11;VA,Lexington (city),37.7896,-79.4371,y11;VA,Lexington (city),37.7896,-79.4371,y11;VA,Lexington (city),37.7896,-79.4371,y11
+Virginia University of Lynchburg|VA,Lynchburg (city),37.3952,-79.1516,y8;VA,Lynchburg (city),37.3952,-79.1516,y8;VA,Lynchburg (city),37.3952,-79.1516,y8;VA,Lynchburg (city),37.3952,-79.1516,y8
+Virginia State University|VA,Petersburg (city),37.2347,-77.4190,y13;VA,Petersburg (city),37.2347,-77.4190,y13;VA,Petersburg (city),37.2347,-77.4190,y13;VA,Petersburg (city),37.2347,-77.4190,y13
+Virginia Union University|VA,Richmond (city),37.5624,-77.4509,y11;VA,Richmond (city),37.5624,-77.4509,y11;VA,Richmond (city),37.5624,-77.4509,y11;VA,Richmond (city),37.5624,-77.4509,y11
+Virginia Wesleyan University|VA,Virginia Beach (city),36.8684,-76.1861,y11;VA,Virginia Beach (city),36.8684,-76.1861,y11;VA,Virginia Beach (city),36.8684,-76.1861,y11;VA,Virginia Beach (city),36.8684,-76.1861,y11
+Viterbo University|WI,La Crosse,43.8031,-91.2443,y11;WI,La Crosse,43.8031,-91.2443,y11;WI,La Crosse,43.8031,-91.2443,y11;WI,La Crosse,43.8031,-91.2443,y11
+Visible Music College|TN,Shelby,35.1446,-90.0494,y8;TN,Shelby,35.1446,-90.0494,y8;TN,Shelby,35.1446,-90.0494,y8;TN,Shelby,35.1446,-90.0494,y8
+Virginia Beach Theological Seminary|VA,Virginia Beach (city),36.7660,-76.1895,y8;VA,Virginia Beach (city),36.7660,-76.1895,y8;VA,Virginia Beach (city),36.7660,-76.1895,y8;VA,Virginia Beach (city),36.7660,-76.1895,y8
+Virginia University of Integrative Medicine|VA,Fairfax,38.9101,-77.2243,y8;VA,Fairfax,38.9101,-77.2243,y8;VA,Fairfax,38.9101,-77.2243,y8;VA,Fairfax,38.9101,-77.2243,y8
+Village of Antwerp|NY,Jefferson,44.1982,-75.6088,z9;NY,Jefferson,44.1982,-75.6088,z9;NY,Jefferson,44.1982,-75.6088,z9
+Village of Branch|NY,Suffolk,40.8665,-73.1838,z9;NY,Suffolk,40.8665,-73.1838,z9;NY,Suffolk,40.8665,-73.1838,z9
+Village of Greenwich|NY,Washington,43.0921,-73.4981,z9;NY,Washington,43.0921,-73.4981,z9;NY,Washington,43.0921,-73.4981,z9
+Village of Hammondsport|NY,Steuben,42.4084,-77.2257,z9;NY,Steuben,42.4084,-77.2257,z9;NY,Steuben,42.4084,-77.2257,z9
+Village of Monroe|NY,Orange,41.3246,-74.1860,z9;NY,Orange,41.3246,-74.1860,z9;NY,Orange,41.3246,-74.1860,z9
+Village of Morattico|VA,Lancaster,37.7924,-76.6251,z9;VA,Lancaster,37.7924,-76.6251,z9;VA,Lancaster,37.7924,-76.6251,z9
+Vint Hill Farms Station|VA,Fauquier,38.7433,-77.6795,z9;VA,Fauquier,38.7433,-77.6795,z9;VA,Fauquier,38.7433,-77.6795,z9
+Vinton Downtown|VA,Roanoke,37.2797,-79.8975,z9;VA,Roanoke,37.2797,-79.8975,z9;VA,Roanoke,37.2797,-79.8975,z9
+Violet Bank|VA,Colonial Heights (city),37.2428,-77.4048,z9;VA,Colonial Heights (city),37.2428,-77.4048,z9;VA,Colonial Heights (city),37.2428,-77.4048,z9
+Virginia Metalcrafters|VA,Waynesboro (city),38.0641,-78.8740,z9;VA,Waynesboro (city),38.0641,-78.8740,z9;VA,Waynesboro (city),38.0641,-78.8740,z9
+Virginia National Bank Headquarters|VA,Norfolk (city),36.8456,-76.2893,z9;VA,Norfolk (city),36.8456,-76.2893,z9;VA,Norfolk (city),36.8456,-76.2893,z9

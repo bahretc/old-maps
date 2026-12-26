@@ -137,7 +137,7 @@ Heathman|MS,Sunflower,33.4401,-90.7204,0
 Heathrow|AL,Lauderdale,34.8462,-87.6914,0;FL,Seminole,28.7633,-81.3722,11;TN,Williamson,36.0009,-86.8119,0
 Heathrow Hills|TN,Williamson,36.0065,-86.8197,0
 Heaths Store|VA,Hanover,37.7357,-77.4511,0
-Heathsville|IL,Crawford,38.8967,-87.5678,0;NC,Halifax,36.2693,-77.7647,0;VA,Northumberland,37.9176,-76.4722,11
+Heathsville|IL,Crawford,38.8967,-87.5678,0;NC,Halifax,36.2693,-77.7647,0;VA,Northumberland,37.9176,-76.4722,11;VA,Northumberland,37.9208,-76.4749,z9;VA,Northumberland,37.9208,-76.4749,z9;VA,Northumberland,37.9208,-76.4749,z9
 Heathville|PA,Jefferson,41.0898,-79.1806,0
 Heathwood|NC,Stanly,35.3543,-80.1614,0;SC,Charleston,32.8002,-80.0048,0;SC,Pickens,34.8446,-82.5390,0;SC,Richland,33.9990,-80.9865,0;TN,Putnam,36.1145,-85.5236,0
 Heathwood Park|SC,Aiken,33.5246,-81.8882,0
@@ -289,7 +289,7 @@ Helen Furnace|PA,Clarion,41.2923,-79.3117,0
 Helen Marie Court|PA,Montgomery,40.2308,-75.2922,0
 Helen Mills|PA,Elk,41.2770,-78.7045,0
 Helen Winter Gardens|FL,Hillsborough,28.0781,-82.1731,0
-Helena|AL,Shelby,33.2962,-86.8436,14;AR,Phillips,34.5295,-90.5918,0;AZ,Maricopa,33.3562,-111.9435,0;CA,Trinity,40.7735,-123.1284,0;GA,Telfair,32.0738,-82.9146,0;IA,Tama,41.9208,-92.4744,0;ID,Adams,45.1702,-116.6524,0;IL,Lawrence,38.6142,-87.8639,0;KY,Mason,38.4934,-83.7752,0;LA,Tensas,31.8713,-91.3934,0;MI,Huron,43.7747,-82.6908,0;MI,Marquette,46.2183,-87.2724,0;MO,Andrew,39.9128,-94.6494,0;MS,Jackson,30.4946,-88.4958,11;MT,Lewis and Clark,46.5927,-112.0361,15;NE,Johnson,40.5006,-96.2497,x;NV,Nye,38.1377,-116.4781,x;NY,St. Lawrence,44.9217,-74.7263,0;OH,Guernsey,39.9273,-81.6104,0;OH,Sandusky,41.3412,-83.2916,8;OK,Alfalfa,36.5461,-98.2701,11;SC,Newberry,34.2829,-81.6409,10;TN,Fentress,36.4356,-85.0188,0;TX,Karnes,28.9539,-97.8233,0;WI,Iowa,43.1714,-90.0223,0
+Helena|AL,Shelby,33.2962,-86.8436,14;AR,Phillips,34.5295,-90.5918,0;AZ,Maricopa,33.3562,-111.9435,0;CA,Trinity,40.7735,-123.1284,0;GA,Telfair,32.0738,-82.9146,0;IA,Tama,41.9208,-92.4744,0;ID,Adams,45.1702,-116.6524,0;IL,Lawrence,38.6142,-87.8639,0;KY,Mason,38.4934,-83.7752,0;LA,Tensas,31.8713,-91.3934,0;MI,Huron,43.7747,-82.6908,0;MI,Marquette,46.2183,-87.2724,0;MO,Andrew,39.9128,-94.6494,0;MS,Jackson,30.4946,-88.4958,11;MT,Lewis and Clark,46.5927,-112.0361,15;NE,Johnson,40.5006,-96.2497,x;NV,Nye,38.1377,-116.4781,x;NY,St. Lawrence,44.9217,-74.7263,0;OH,Guernsey,39.9273,-81.6104,0;OH,Sandusky,41.3412,-83.2916,8;OK,Alfalfa,36.5461,-98.2701,11;SC,Newberry,34.2829,-81.6409,10;TN,Fentress,36.4356,-85.0188,0;TX,Karnes,28.9539,-97.8233,0;WI,Iowa,43.1714,-90.0223,0;CA,Trinity,40.7746,-123.1292,z9;CA,Trinity,40.7746,-123.1292,z9;CA,Trinity,40.7746,-123.1292,z9
 Helena Crossing|AR,Phillips,34.5034,-90.6201,0
 Helena Flats|MT,Flathead,48.2786,-114.2363,12
 Helena Valley Northeast|MT,Lewis and Clark,46.7066,-111.9388,15
@@ -512,7 +512,7 @@ Hensingersville|PA,Lehigh,40.4959,-75.5902,0
 Henslee Heights|AR,Jefferson,34.2623,-92.0829,0
 Hensler|ND,Oliver,47.2603,-101.0849,0
 Henslertown|PA,Tioga,41.5515,-77.0983,0
-Hensley|AR,Pulaski,34.5054,-92.2057,9;KY,Breckinridge,37.7920,-86.3350,0;KY,Clay,37.2379,-83.6741,0;MO,Franklin,38.2434,-90.8710,0;NC,Yancey,35.9779,-82.4496,x;WV,McDowell,37.4740,-81.6998,0
+Hensley|AR,Pulaski,34.5054,-92.2057,9;KY,Breckinridge,37.7920,-86.3350,0;KY,Clay,37.2379,-83.6741,0;MO,Franklin,38.2434,-90.8710,0;NC,Yancey,35.9779,-82.4496,x;WV,McDowell,37.4740,-81.6998,0;CA,Santa Clara,37.3443,-121.8924,z9;CA,Santa Clara,37.3443,-121.8924,z9;CA,Santa Clara,37.3443,-121.8924,z9
 Hensley Ford|KY,Owen,38.5765,-84.7077,0
 Hensley Heights|WV,Logan,37.7293,-81.8796,0
 Hensley Ridge|TN,Lawrence,35.1167,-87.4875,x
@@ -665,7 +665,7 @@ Hernandez Estates|FL,Hillsborough,28.0309,-82.4076,0
 Hernando|FL,Citrus,28.9000,-82.3745,14;MS,DeSoto,34.8240,-89.9937,14
 Hernando Beach|FL,Hernando,28.4694,-82.6593,11
 Hernando County|FL,,28.557,-82.528,c
-Herndon|AR,Craighead,35.9523,-90.7137,0;CA,Fresno,36.8366,-119.9174,0;GA,Jenkins,32.8204,-82.1293,0;IA,Guthrie,41.8455,-94.3494,0;KS,Rawlins,39.9097,-100.7852,7;KY,Christian,36.7337,-87.5653,0;MO,Saline,39.0042,-93.2702,0;PA,Northumberland,40.7095,-76.8425,8;TX,Nolan,32.4821,-100.2137,0;VA,Fairfax,38.9696,-77.3861,15;WV,Wyoming,37.5054,-81.3404,0
+Herndon|AR,Craighead,35.9523,-90.7137,0;CA,Fresno,36.8366,-119.9174,0;GA,Jenkins,32.8204,-82.1293,0;IA,Guthrie,41.8455,-94.3494,0;KS,Rawlins,39.9097,-100.7852,7;KY,Christian,36.7337,-87.5653,0;MO,Saline,39.0042,-93.2702,0;PA,Northumberland,40.7095,-76.8425,8;TX,Nolan,32.4821,-100.2137,0;VA,Fairfax,38.9696,-77.3861,15;WV,Wyoming,37.5054,-81.3404,0;VA,Fairfax,38.9697,-77.3860,z9;VA,Fairfax,38.9697,-77.3860,z9;VA,Fairfax,38.9697,-77.3860,z9
 Herndon Estates|FL,Hillsborough,28.0662,-82.2137,0
 Herndon Heights|VA,Fairfax,38.9798,-77.3986,0;WV,Wyoming,37.5034,-81.3587,0
 Herndon Junction|VA,Loudoun,39.0143,-77.3708,0
@@ -728,7 +728,7 @@ Hershey|CA,Yolo,38.9255,-121.9966,0;NE,Lincoln,41.1586,-101.0027,9;PA,Dauphin,40
 Hershey Mill|PA,Chester,40.0129,-75.5560,0
 Hersman|IL,Brown,39.9500,-90.7412,0
 Hertel|WI,Burnett,45.8086,-92.1752,0
-Hertford|NC,Perquimans,36.1902,-76.4661,11
+Hertford|NC,Perquimans,36.1902,-76.4661,11;NC,Perquimans,36.1896,-76.4668,z9;NC,Perquimans,36.1896,-76.4668,z9;NC,Perquimans,36.1896,-76.4668,z9;NC,Perquimans,36.1896,-76.4668,z9
 Hertford County|NC,,36.359,-76.981,c
 Hertford Village|NC,Wake,35.7490,-78.6431,0
 Herty|TX,Angelina,31.3563,-94.6833,0
@@ -760,7 +760,7 @@ Hessen Cassel|IN,Allen,40.9778,-85.0791,10
 Hessian Hills|VA,Albemarle,38.0635,-78.5025,0
 Hessie|CO,Boulder,39.9550,-105.6000,x
 Hessmer|LA,Avoyelles,31.0596,-92.1212,10
-Hesston|IN,LaPorte,41.7528,-86.6609,0;KS,Harvey,38.1383,-97.4314,12;PA,Huntingdon,40.4209,-78.1100,0
+Hesston|IN,LaPorte,41.7528,-86.6609,0;KS,Harvey,38.1383,-97.4314,12;PA,Huntingdon,40.4209,-78.1100,0;KS,Harvey,38.1346,-97.4339,y8,Hesston College;KS,Harvey,38.1346,-97.4339,y8,Hesston College;KS,Harvey,38.1346,-97.4339,y8,Hesston College;KS,Harvey,38.1346,-97.4339,y8,Hesston College
 Hesstown|NJ,Cumberland,39.3637,-74.9304,0
 Hessville|IN,Lake,41.5956,-87.4617,0;NY,Montgomery,42.8740,-74.6871,0;OH,Sandusky,41.4017,-83.2444,9
 Hest|MO,Douglas,36.8959,-92.6813,0
@@ -814,3 +814,46 @@ Hext|OK,Beckham,35.2476,-99.7529,0;TX,Menard,30.8691,-99.5287,0
 Heyburn|ID,Minidoka,42.5585,-113.7639,12;OK,Creek,35.9123,-96.2839,0
 Heyser|TX,Calhoun,28.5858,-96.8361,0
 Heyworth|IL,McLean,40.3134,-88.9737,11
+Herzing University-Birmingham|AL,Jefferson,33.4685,-86.8325,y8;AL,Jefferson,33.4685,-86.8325,y8;AL,Jefferson,33.4685,-86.8325,y8;AL,Jefferson,33.4685,-86.8325,y8
+Heritage Christian University|AL,Lauderdale,34.8562,-87.6631,y8;AL,Lauderdale,34.8562,-87.6631,y8;AL,Lauderdale,34.8562,-87.6631,y8;AL,Lauderdale,34.8562,-87.6631,y8
+Henderson State University|AR,Clark,34.1282,-93.0597,y11;AR,Clark,34.1282,-93.0597,y11;AR,Clark,34.1282,-93.0597,y11;AR,Clark,34.1282,-93.0597,y11
+Hendrix College|AR,Faulkner,35.1016,-92.4433,y11;AR,Faulkner,35.1016,-92.4433,y11;AR,Faulkner,35.1016,-92.4433,y11;AR,Faulkner,35.1016,-92.4433,y11
+Herzing University-Atlanta|GA,Fulton,33.7542,-84.3873,y8;GA,Fulton,33.7542,-84.3873,y8;GA,Fulton,33.7542,-84.3873,y8;GA,Fulton,33.7542,-84.3873,y8
+Hebrew Theological College|IL,Cook,42.0101,-87.7609,y8;IL,Cook,42.0101,-87.7609,y8;IL,Cook,42.0101,-87.7609,y8;IL,Cook,42.0101,-87.7609,y8
+Hesston College|KS,Harvey,38.1346,-97.4339,y8;KS,Harvey,38.1346,-97.4339,y8;KS,Harvey,38.1346,-97.4339,y8;KS,Harvey,38.1346,-97.4339,y8
+Henderson Community College|KY,Henderson,37.7977,-87.6501,y11;KY,Henderson,37.7977,-87.6501,y11;KY,Henderson,37.7977,-87.6501,y11;KY,Henderson,37.7977,-87.6501,y11
+Hebrew College|MA,Middlesex,42.3357,-71.2412,y8;MA,Middlesex,42.3357,-71.2412,y8;MA,Middlesex,42.3357,-71.2412,y8;MA,Middlesex,42.3357,-71.2412,y8
+Henry Ford College|MI,Wayne,42.3246,-83.2361,y14;MI,Wayne,42.3246,-83.2361,y14;MI,Wayne,42.3246,-83.2361,y14;MI,Wayne,42.3246,-83.2361,y14
+Hennepin Technical College|MN,Hennepin,45.0965,-93.3978,y11;MN,Hennepin,45.0965,-93.3978,y11;MN,Hennepin,45.0965,-93.3978,y11;MN,Hennepin,45.0965,-93.3978,y11
+Herzing University-Minneapolis|MN,Hennepin,44.9752,-93.4049,y8;MN,Hennepin,44.9752,-93.4049,y8;MN,Hennepin,44.9752,-93.4049,y8;MN,Hennepin,44.9752,-93.4049,y8
+Helena College University of Montana|MT,Lewis and Clark,46.5954,-112.0160,y11;MT,Lewis and Clark,46.5954,-112.0160,y11;MT,Lewis and Clark,46.5954,-112.0160,y11;MT,Lewis and Clark,46.5954,-112.0160,y11
+Helena College|MT,Lewis and Clark,46.5954,-112.0160,y11,Helena College University of Montana;MT,Lewis and Clark,46.5954,-112.0160,y11,Helena College University of Montana;MT,Lewis and Clark,46.5954,-112.0160,y11,Helena College University of Montana;MT,Lewis and Clark,46.5954,-112.0160,y11,Helena College University of Montana
+Helene Fuld College of Nursing|NY,New York,40.8025,-73.9434,y8;NY,New York,40.8025,-73.9434,y8;NY,New York,40.8025,-73.9434,y8;NY,New York,40.8025,-73.9434,y8
+Herkimer County Community College|NY,Herkimer,43.0327,-75.0072,y11;NY,Herkimer,43.0327,-75.0072,y11;NY,Herkimer,43.0327,-75.0072,y11;NY,Herkimer,43.0327,-75.0072,y11
+Herkimer College|NY,Herkimer,43.0327,-75.0072,y11,Herkimer County Community College;NY,Herkimer,43.0327,-75.0072,y11,Herkimer County Community College;NY,Herkimer,43.0327,-75.0072,y11,Herkimer County Community College;NY,Herkimer,43.0327,-75.0072,y11,Herkimer County Community College
+Heritage Bible College|NC,Harnett,35.3074,-78.6644,y8;NC,Harnett,35.3074,-78.6644,y8;NC,Harnett,35.3074,-78.6644,y8;NC,Harnett,35.3074,-78.6644,y8
+Herzing University-Akron|OH,Summit,41.0282,-81.4931,y8;OH,Summit,41.0282,-81.4931,y8;OH,Summit,41.0282,-81.4931,y8;OH,Summit,41.0282,-81.4931,y8
+Hebrew Union College-Jewish Institute of Religion|NY,New York,40.7289,-73.9945,y8;NY,New York,40.7289,-73.9945,y8;NY,New York,40.7289,-73.9945,y8;NY,New York,40.7289,-73.9945,y8
+Heidelberg University|OH,Seneca,41.1148,-83.1684,y11;OH,Seneca,41.1148,-83.1684,y11;OH,Seneca,41.1148,-83.1684,y11;OH,Seneca,41.1148,-83.1684,y11
+Heidelburg College|OH,Seneca,41.1148,-83.1684,y11,Heidelberg University;OH,Seneca,41.1148,-83.1684,y11,Heidelberg University;OH,Seneca,41.1148,-83.1684,y11,Heidelberg University;OH,Seneca,41.1148,-83.1684,y11,Heidelberg University
+Heidleberg College|OH,Seneca,41.1148,-83.1684,y11,Heidelberg University;OH,Seneca,41.1148,-83.1684,y11,Heidelberg University;OH,Seneca,41.1148,-83.1684,y11,Heidelberg University;OH,Seneca,41.1148,-83.1684,y11,Heidelberg University
+Heidleburg College|OH,Seneca,41.1148,-83.1684,y11,Heidelberg University;OH,Seneca,41.1148,-83.1684,y11,Heidelberg University;OH,Seneca,41.1148,-83.1684,y11,Heidelberg University;OH,Seneca,41.1148,-83.1684,y11,Heidelberg University
+Heidelburg University|OH,Seneca,41.1148,-83.1684,y11,Heidelberg University;OH,Seneca,41.1148,-83.1684,y11,Heidelberg University;OH,Seneca,41.1148,-83.1684,y11,Heidelberg University;OH,Seneca,41.1148,-83.1684,y11,Heidelberg University
+Heritage University|WA,Yakima,46.3748,-120.3950,y8;WA,Yakima,46.3748,-120.3950,y8;WA,Yakima,46.3748,-120.3950,y8;WA,Yakima,46.3748,-120.3950,y8
+Herzing University-Madison|WI,Dane,43.1442,-89.2916,y13;WI,Dane,43.1442,-89.2916,y13;WI,Dane,43.1442,-89.2916,y13;WI,Dane,43.1442,-89.2916,y13
+Heartland Community College|IL,McLean,40.5330,-89.0148,y11;IL,McLean,40.5330,-89.0148,y11;IL,McLean,40.5330,-89.0148,y11;IL,McLean,40.5330,-89.0148,y11
+Herzing University-Orlando|FL,Orange,28.6158,-81.3127,y8;FL,Orange,28.6158,-81.3127,y8;FL,Orange,28.6158,-81.3127,y8;FL,Orange,28.6158,-81.3127,y8
+Herzing University-New Orleans|LA,Jefferson,30.0193,-90.1559,y8;LA,Jefferson,30.0193,-90.1559,y8;LA,Jefferson,30.0193,-90.1559,y8;LA,Jefferson,30.0193,-90.1559,y8
+Herzing University-Kenosha|WI,Kenosha,42.5826,-87.8201,y8;WI,Kenosha,42.5826,-87.8201,y8;WI,Kenosha,42.5826,-87.8201,y8;WI,Kenosha,42.5826,-87.8201,y8
+Herzing University-Brookfield|WI,Waukesha,43.0357,-88.1110,y8;WI,Waukesha,43.0357,-88.1110,y8;WI,Waukesha,43.0357,-88.1110,y8;WI,Waukesha,43.0357,-88.1110,y8
+Helms College|GA,Richmond,33.5153,-82.0579,y8;GA,Richmond,33.5153,-82.0579,y8;GA,Richmond,33.5153,-82.0579,y8;GA,Richmond,33.5153,-82.0579,y8
+Herzing University-Tampa|FL,Hillsborough,27.9764,-82.3358,y8;FL,Hillsborough,27.9764,-82.3358,y8;FL,Hillsborough,27.9764,-82.3358,y8;FL,Hillsborough,27.9764,-82.3358,y8
+Herzing University-Nashville|TN,Davidson,36.1547,-86.6345,y8;TN,Davidson,36.1547,-86.6345,y8;TN,Davidson,36.1547,-86.6345,y8;TN,Davidson,36.1547,-86.6345,y8
+Henry River Mill Village|NC,Burke,35.6961,-81.4292,z9;NC,Burke,35.6961,-81.4292,z9;NC,Burke,35.6961,-81.4292,z9;NC,Burke,35.6961,-81.4292,z9
+Hertford West|NC,Perquimans,36.1906,-76.4775,z9;NC,Perquimans,36.1906,-76.4775,z9;NC,Perquimans,36.1906,-76.4775,z9;NC,Perquimans,36.1906,-76.4775,z9
+Henderson Central Business|NC,Vance,36.3264,-78.4052,z9;NC,Vance,36.3264,-78.4052,z9;NC,Vance,36.3264,-78.4052,z9;NC,Vance,36.3264,-78.4052,z9
+Heart of Bankers Hill|CA,San Diego,32.7397,-117.1663,z9;CA,San Diego,32.7397,-117.1663,z9;CA,San Diego,32.7397,-117.1663,z9
+Henry T. Oxnard|CA,Ventura,34.2002,-119.1873,z9;CA,Ventura,34.2002,-119.1873,z9;CA,Ventura,34.2002,-119.1873,z9
+Hermitage-Whitney|FL,Sarasota,26.9615,-82.3839,z9;FL,Sarasota,26.9615,-82.3839,z9;FL,Sarasota,26.9615,-82.3839,z9
+Helen Hill|NY,Franklin,44.3270,-74.1257,z9;NY,Franklin,44.3270,-74.1257,z9;NY,Franklin,44.3270,-74.1257,z9
+Hermitage Road Warehouse|VA,Richmond (city),37.5678,-77.4574,z9;VA,Richmond (city),37.5678,-77.4574,z9;VA,Richmond (city),37.5678,-77.4574,z9

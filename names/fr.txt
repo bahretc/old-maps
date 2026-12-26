@@ -67,7 +67,7 @@ Frankfort|AL,Franklin,34.5634,-87.8423,0;IA,Montgomery,41.0328,-95.1342,x;IL,Fra
 Frankfort Center|NY,Herkimer,43.0512,-75.1443,0
 Frankfort Springs|PA,Beaver,40.4790,-80.4426,7
 Frankfort Square|IL,Will,41.5189,-87.8031,11
-Franklin|AL,Macon,32.4785,-85.8025,9;AL,Monroe,31.7146,-87.4114,0;AR,Izard,36.1703,-91.7760,8;AZ,Greenlee,32.6776,-109.0792,9;CA,Merced,37.3275,-120.5321,10;CA,Sacramento,38.3791,-121.4544,10;CT,Southeastern Connecticut,41.6090,-72.1459,0;FL,Franklin,29.7483,-85.0280,0;GA,Heard,33.2776,-85.0980,10;IA,Lee,40.6681,-91.5113,7;ID,Franklin,42.0135,-111.8072,10;IL,Morgan,39.6203,-90.0440,9;IN,Johnson,39.4806,-86.0550,15;IN,Wayne,39.9739,-85.1911,0;KS,Crawford,37.5264,-94.7058,10;KY,Clark,37.9787,-84.1398,x;KY,Simpson,36.7223,-86.5772,13;LA,St. Mary,29.7960,-91.5015,13;MA,Norfolk,42.0834,-71.3967,0;MD,Allegany,39.4981,-79.0461,7;ME,Hancock,44.5870,-68.2322,0;MI,Oakland,42.5223,-83.3060,12;MN,Renville,44.5283,-94.8805,9;MN,St. Louis,47.5377,-92.5191,0;MO,Howard,39.0117,-92.7532,6;MS,Franklin,31.4216,-91.0982,0;MS,Holmes,33.0360,-90.0020,0;MT,Golden Valley,46.3716,-109.2677,0;NC,Macon,35.1823,-83.3815,12;NC,Rowan,35.7213,-80.4989,0;NC,Surry,36.4893,-80.6337,0;NE,Franklin,40.0961,-98.9526,10;NH,Merrimack,43.4442,-71.6473,13;NJ,Essex,40.8515,-74.2946,0;NJ,Hunterdon,40.6254,-74.9252,0;NJ,Morris,40.8743,-74.5115,0;NJ,Sussex,41.1220,-74.5804,12;NY,Delaware,42.3406,-75.1652,8;OH,Coshocton,40.2140,-81.8818,0;OH,Ross,39.3640,-82.9738,x;OH,Warren,39.5589,-84.3041,14;OK,Cleveland,35.2765,-97.3356,0;OR,Lane,44.1610,-123.3045,0;PA,Cambria,40.3423,-78.8847,8;PA,Chester,39.7429,-75.8486,0;PA,Venango,41.3978,-79.8314,13;PA,Westmoreland,40.4567,-79.6598,0;SD,Lake,43.8916,-97.0689,0;TN,Williamson,35.9251,-86.8689,16;TX,Liberty,30.2752,-94.7960,0;TX,Robertson,31.0260,-96.4852,11;UT,Salt Lake,40.7486,-111.9063,0;VA,Albemarle,38.0432,-78.4420,0;VA,Fairfax,38.8987,-77.2444,0;VA,Franklin (city),36.6777,-76.9225,13;VT,Franklin,44.9820,-72.9162,0;WA,King,47.3009,-121.9529,0;WI,Jackson,44.2127,-91.1238,0;WI,Milwaukee,42.8886,-88.0384,15;WI,Sheboygan,43.8355,-87.9015,0;WV,Brooke,40.2745,-80.5423,0;WV,Marshall,39.7931,-80.8245,0;WV,Pendleton,38.6429,-79.3312,9
+Franklin|AL,Macon,32.4785,-85.8025,9;AL,Monroe,31.7146,-87.4114,0;AR,Izard,36.1703,-91.7760,8;AZ,Greenlee,32.6776,-109.0792,9;CA,Merced,37.3275,-120.5321,10;CA,Sacramento,38.3791,-121.4544,10;CT,Southeastern Connecticut,41.6090,-72.1459,0;FL,Franklin,29.7483,-85.0280,0;GA,Heard,33.2776,-85.0980,10;IA,Lee,40.6681,-91.5113,7;ID,Franklin,42.0135,-111.8072,10;IL,Morgan,39.6203,-90.0440,9;IN,Johnson,39.4806,-86.0550,15;IN,Wayne,39.9739,-85.1911,0;KS,Crawford,37.5264,-94.7058,10;KY,Clark,37.9787,-84.1398,x;KY,Simpson,36.7223,-86.5772,13;LA,St. Mary,29.7960,-91.5015,13;MA,Norfolk,42.0834,-71.3967,0;MD,Allegany,39.4981,-79.0461,7;ME,Hancock,44.5870,-68.2322,0;MI,Oakland,42.5223,-83.3060,12;MN,Renville,44.5283,-94.8805,9;MN,St. Louis,47.5377,-92.5191,0;MO,Howard,39.0117,-92.7532,6;MS,Franklin,31.4216,-91.0982,0;MS,Holmes,33.0360,-90.0020,0;MT,Golden Valley,46.3716,-109.2677,0;NC,Macon,35.1823,-83.3815,12;NC,Rowan,35.7213,-80.4989,0;NC,Surry,36.4893,-80.6337,0;NE,Franklin,40.0961,-98.9526,10;NH,Merrimack,43.4442,-71.6473,13;NJ,Essex,40.8515,-74.2946,0;NJ,Hunterdon,40.6254,-74.9252,0;NJ,Morris,40.8743,-74.5115,0;NJ,Sussex,41.1220,-74.5804,12;NY,Delaware,42.3406,-75.1652,8;OH,Coshocton,40.2140,-81.8818,0;OH,Ross,39.3640,-82.9738,x;OH,Warren,39.5589,-84.3041,14;OK,Cleveland,35.2765,-97.3356,0;OR,Lane,44.1610,-123.3045,0;PA,Cambria,40.3423,-78.8847,8;PA,Chester,39.7429,-75.8486,0;PA,Venango,41.3978,-79.8314,13;PA,Westmoreland,40.4567,-79.6598,0;SD,Lake,43.8916,-97.0689,0;TN,Williamson,35.9251,-86.8689,16;TX,Liberty,30.2752,-94.7960,0;TX,Robertson,31.0260,-96.4852,11;UT,Salt Lake,40.7486,-111.9063,0;VA,Albemarle,38.0432,-78.4420,0;VA,Fairfax,38.8987,-77.2444,0;VA,Franklin (city),36.6777,-76.9225,13;VT,Franklin,44.9820,-72.9162,0;WA,King,47.3009,-121.9529,0;WI,Jackson,44.2127,-91.1238,0;WI,Milwaukee,42.8886,-88.0384,15;WI,Sheboygan,43.8355,-87.9015,0;WV,Brooke,40.2745,-80.5423,0;WV,Marshall,39.7931,-80.8245,0;WV,Pendleton,38.6429,-79.3312,9;VA,Franklin (city),36.6771,-76.9260,z9;VA,Franklin (city),36.6771,-76.9260,z9;VA,Franklin (city),36.6771,-76.9260,z9
 Franklin Acres|GA,Muscogee,32.4774,-84.8966,0
 Franklin Center|NJ,Somerset,40.5315,-74.5414,12;PA,Erie,41.9356,-80.2248,0;TX,Scurry,32.7298,-101.0315,0
 Franklin City|VA,Accomack,38.0079,-75.3835,0
@@ -108,16 +108,16 @@ Franklin Reserve|FL,Hillsborough,28.0857,-82.2327,0
 Franklin Road|ME,Hancock,44.5395,-68.3184,0
 Franklin Road Estates|TN,Rutherford,35.8445,-86.4872,0
 Franklin Springs|GA,Franklin,34.2848,-83.1443,10;NY,Oneida,43.0367,-75.3921,0
-Franklin Square|NY,Nassau,40.7073,-73.6760,11;OH,Columbiana,40.8562,-80.7917,0
+Franklin Square|NY,Nassau,40.7073,-73.6760,11;OH,Columbiana,40.8562,-80.7917,0;NY,Saratoga,43.0827,-73.7898,z9;NY,Oswego,43.4579,-76.5163,z9;NY,Saratoga,43.0827,-73.7898,z9;NY,Oswego,43.4579,-76.5163,z9;NY,Saratoga,43.0827,-73.7898,z9;NY,Oswego,43.4579,-76.5163,z9
 Franklin Town|MA,Norfolk,42.0849,-71.4106,15
 Franklin Valley|MD,Baltimore,39.4648,-76.8553,0
-Franklin Village|SC,Spartanburg,34.9407,-82.0034,0
+Franklin Village|SC,Spartanburg,34.9407,-82.0034,0;NY,Delaware,42.3411,-75.1656,z9;NY,Delaware,42.3411,-75.1656,z9;NY,Delaware,42.3411,-75.1656,z9
 Franklin Woodlands|FL,Hillsborough,28.0818,-82.2306,0
 Franklindale|PA,Bradford,41.7029,-76.5544,0
 Franklins Chance|MD,Harford,39.5515,-76.4811,0
 Franklinton|GA,Bibb,32.8043,-83.5355,0;KY,Henry,38.4526,-85.0555,0;LA,Washington,30.8471,-90.1531,12;NC,Franklin,36.1018,-78.4581,11;NY,Schoharie,42.5209,-74.3035,0
 Franklintown|FL,Nassau,30.5563,-81.4495,0;MD,Baltimore,39.3046,-76.7116,0;PA,York,40.0768,-77.0283,9;WV,Jefferson,39.2048,-77.9342,0
-Franklinville|GA,Lowndes,30.9821,-83.2832,0;IL,McHenry,42.2767,-88.5112,7;MD,Baltimore,39.4479,-76.3847,0;MD,Carroll,39.4590,-77.0991,0;NC,Randolph,35.7437,-79.6923,10;NJ,Gloucester,39.6182,-75.0757,11;NY,Cattaraugus,42.3370,-78.4581,11;PA,Huntingdon,40.6465,-78.0903,0;PA,Montgomery,40.1796,-75.2777,0;PA,Philadelphia,40.0107,-75.1352,0
+Franklinville|GA,Lowndes,30.9821,-83.2832,0;IL,McHenry,42.2767,-88.5112,7;MD,Baltimore,39.4479,-76.3847,0;MD,Carroll,39.4590,-77.0991,0;NC,Randolph,35.7437,-79.6923,10;NJ,Gloucester,39.6182,-75.0757,11;NY,Cattaraugus,42.3370,-78.4581,11;PA,Huntingdon,40.6465,-78.0903,0;PA,Montgomery,40.1796,-75.2777,0;PA,Philadelphia,40.0107,-75.1352,0;NC,Randolph,35.7446,-79.6957,z9;NC,Randolph,35.7446,-79.6957,z9;NC,Randolph,35.7446,-79.6957,z9;NC,Randolph,35.7446,-79.6957,z9
 Franks|IL,DeKalb,41.7109,-88.6798,0;MO,Pulaski,37.9528,-92.0368,0;OK,Pontotoc,34.6065,-96.6428,0
 Franks Corner|OH,Medina,41.2376,-81.9540,0;PA,Northampton,40.7037,-75.4180,0
 Franks Field|WI,Ashland,46.5522,-90.5989,10
@@ -182,7 +182,7 @@ Frederick Village|MD,Baltimore,39.2673,-76.7691,0
 Frederick Villas|MD,Frederick,39.3862,-77.4217,0
 Fredericks|CA,Sonoma,38.3735,-122.7947,0
 Fredericks Addition|DE,New Castle,39.7404,-75.6108,0
-Fredericksburg|CA,Alpine,38.8288,-119.7868,0;IA,Chickasaw,42.9653,-92.1996,10;IN,Washington,38.4331,-86.1897,9;LA,Caldwell,32.0229,-91.9765,x;MO,Gasconade,38.6075,-91.6416,0;OH,Mahoning,41.0673,-80.9770,0;OH,Wayne,40.6767,-81.8704,9;PA,Armstrong,41.0181,-79.6878,0;PA,Blair,40.3167,-78.5186,8;PA,Crawford,41.6459,-80.1767,10;PA,Lebanon,40.4437,-76.4283,10;TX,Gillespie,30.2752,-98.8720,14;VA,Fredericksburg (city),38.3032,-77.4605,15;VA,Rockbridge,37.8929,-79.4378,0
+Fredericksburg|CA,Alpine,38.8288,-119.7868,0;IA,Chickasaw,42.9653,-92.1996,10;IN,Washington,38.4331,-86.1897,9;LA,Caldwell,32.0229,-91.9765,x;MO,Gasconade,38.6075,-91.6416,0;OH,Mahoning,41.0673,-80.9770,0;OH,Wayne,40.6767,-81.8704,9;PA,Armstrong,41.0181,-79.6878,0;PA,Blair,40.3167,-78.5186,8;PA,Crawford,41.6459,-80.1767,10;PA,Lebanon,40.4437,-76.4283,10;TX,Gillespie,30.2752,-98.8720,14;VA,Fredericksburg (city),38.3032,-77.4605,15;VA,Rockbridge,37.8929,-79.4378,0;VA,Fredericksburg (city),38.3002,-77.4700,z9;VA,Fredericksburg (city),38.3002,-77.4700,z9;VA,Fredericksburg (city),38.3002,-77.4700,z9
 Fredericksdale|OH,Noble,39.8031,-81.4268,0
 Frederickson|WA,Pierce,47.0962,-122.3587,13
 Fredericksville|PA,Berks,40.4532,-75.6891,0
@@ -303,7 +303,7 @@ French Camp|CA,San Joaquin,37.8841,-121.2711,11;MS,Choctaw,33.2932,-89.3995,8
 French Corner|ID,Payette,44.0574,-116.5804,0
 French Corral|CA,Nevada,39.3060,-121.1613,0
 French Creek|ID,Idaho,45.4232,-116.0274,0;NY,Chautauqua,42.0678,-79.7037,0;WV,Upshur,38.8857,-80.2973,0
-French Gulch|CA,Shasta,40.7007,-122.6384,13;MT,Deer Lodge,45.9444,-113.0314,x
+French Gulch|CA,Shasta,40.7007,-122.6384,13;MT,Deer Lodge,45.9444,-113.0314,x;CA,Shasta,40.6930,-122.6377,z9;CA,Shasta,40.6930,-122.6377,z9;CA,Shasta,40.6930,-122.6377,z9
 French Hay|VA,Hanover,37.6871,-77.4619,0
 French Hill|AL,Limestone,34.7861,-86.9417,0;CA,Del Norte,41.8248,-123.9726,0
 French Hollow|VT,Bennington,43.1792,-72.8818,0
@@ -513,7 +513,7 @@ Frog Hollow Estates|PA,Montgomery,40.1747,-75.3807,0
 Frog Hop|TX,Lamar,33.5104,-95.5377,0
 Frog Island|MS,Lee,34.3654,-88.7564,0;NC,Pasquotank,36.1404,-76.1044,0
 Frog Jump|TN,Crockett,35.8167,-89.3353,0;TN,Gibson,35.9156,-89.0084,0
-Frog Level|LA,Caddo,32.9882,-93.9552,x;NC,Pitt,35.5721,-77.4422,0;NC,Rutherford,35.3354,-81.9207,0;VA,Tazewell,37.0998,-81.5634,0
+Frog Level|LA,Caddo,32.9882,-93.9552,x;NC,Pitt,35.5721,-77.4422,0;NC,Rutherford,35.3354,-81.9207,0;VA,Tazewell,37.0998,-81.5634,0;NC,Haywood,35.4940,-82.9902,z9;NC,Haywood,35.4940,-82.9902,z9;NC,Haywood,35.4940,-82.9902,z9;NC,Haywood,35.4940,-82.9902,z9
 Frog Mountain|AL,Cherokee,34.0226,-85.5741,0
 Frog Pond|NC,Stanly,35.2735,-80.3165,0;TN,Dickson,36.1262,-87.2297,0;TN,Macon,36.5464,-85.9700,0
 Frog Town|AR,Sebastian,35.0398,-94.3544,0
@@ -533,7 +533,7 @@ Frolona|GA,Heard,33.3246,-85.2361,0
 Froman|PA,Washington,40.2342,-79.9884,0
 Fromberg|MT,Carbon,45.3922,-108.9065,9
 Frone Corner|NY,Otsego,42.4584,-75.3202,0
-Front Royal|OH,Knox,40.2987,-82.2618,x;VA,Warren,38.9182,-78.1944,14
+Front Royal|OH,Knox,40.2987,-82.2618,x;VA,Warren,38.9182,-78.1944,14;VA,Warren,38.9181,-78.1934,z9;VA,Warren,38.9181,-78.1934,z9;VA,Warren,38.9181,-78.1934,z9
 Front Royal Junction|VA,Warren,38.9312,-78.1853,0
 Frontenac|FL,Brevard,28.4617,-80.7634,0;IL,DuPage,41.7448,-88.2328,0;KS,Crawford,37.4556,-94.6891,12;MN,Goodhue,44.5111,-92.3566,10;MO,St. Louis,38.6356,-90.4151,12;NY,Jefferson,44.2570,-76.0497,0
 Frontier|MI,Hillsdale,41.7817,-84.6047,0;MN,Koochiching,48.6564,-94.2566,0;ND,Cass,46.8005,-96.8331,8;WA,Stevens,48.9996,-117.8311,0;WY,Lincoln,41.8141,-110.5371,0
@@ -612,3 +612,35 @@ Frystown|PA,Berks,40.4498,-76.3341,10
 Frysville|PA,Lancaster,40.1698,-76.1019,0
 Frytown|IA,Johnson,41.5700,-91.7324,9;OH,Montgomery,39.7170,-84.2738,0;VA,Fauquier,38.7073,-77.7655,0
 Fryville|MA,Worcester,42.4084,-71.6198,0
+Franciscan School of Theology|CA,San Diego,32.7708,-117.1921,y8;CA,San Diego,32.7708,-117.1921,y8;CA,San Diego,32.7708,-117.1921,y8;CA,San Diego,32.7708,-117.1921,y8
+Fresno City College|CA,Fresno,36.7682,-119.7961,y15;CA,Fresno,36.7682,-119.7961,y15;CA,Fresno,36.7682,-119.7961,y15;CA,Fresno,36.7682,-119.7961,y15
+Fresno Pacific University|CA,Fresno,36.7268,-119.7352,y11;CA,Fresno,36.7268,-119.7352,y11;CA,Fresno,36.7268,-119.7352,y11;CA,Fresno,36.7268,-119.7352,y11
+Front Range Community College|CO,Adams,39.9015,-105.0381,y15;CO,Adams,39.9015,-105.0381,y15;CO,Adams,39.9015,-105.0381,y15;CO,Adams,39.9015,-105.0381,y15
+FRCC|CO,Adams,39.9015,-105.0381,y15,Front Range Community College;CO,Adams,39.9015,-105.0381,y15,Front Range Community College;CO,Adams,39.9015,-105.0381,y15,Front Range Community College;CO,Adams,39.9015,-105.0381,y15,Front Range Community College
+Franklin College|IN,Johnson,39.4783,-86.0472,y8;IN,Johnson,39.4783,-86.0472,y8;IN,Johnson,39.4783,-86.0472,y8;IN,Johnson,39.4783,-86.0472,y8
+Franklin College of Indiana|IN,Johnson,39.4783,-86.0472,y8,Franklin College;IN,Johnson,39.4783,-86.0472,y8,Franklin College;IN,Johnson,39.4783,-86.0472,y8,Franklin College;IN,Johnson,39.4783,-86.0472,y8,Franklin College
+Friends University|KS,Sedgwick,37.6785,-97.3670,y11;KS,Sedgwick,37.6785,-97.3670,y11;KS,Sedgwick,37.6785,-97.3670,y11;KS,Sedgwick,37.6785,-97.3670,y11
+Frontier Nursing University|KY,Woodford,38.0510,-84.6928,y11;KY,Woodford,38.0510,-84.6928,y11;KY,Woodford,38.0510,-84.6928,y11;KY,Woodford,38.0510,-84.6928,y11
+Franciscan Missionaries of Our Lady University|LA,East Baton Rouge,30.4014,-91.1106,y11;LA,East Baton Rouge,30.4014,-91.1106,y11;LA,East Baton Rouge,30.4014,-91.1106,y11;LA,East Baton Rouge,30.4014,-91.1106,y11
+FranU|LA,East Baton Rouge,30.4014,-91.1106,y11,Franciscan Missionaries of Our Lady University;LA,East Baton Rouge,30.4014,-91.1106,y11,Franciscan Missionaries of Our Lady University;LA,East Baton Rouge,30.4014,-91.1106,y11,Franciscan Missionaries of Our Lady University;LA,East Baton Rouge,30.4014,-91.1106,y11,Franciscan Missionaries of Our Lady University
+Frederick Community College|MD,Frederick,39.4522,-77.4178,y13;MD,Frederick,39.4522,-77.4178,y13;MD,Frederick,39.4522,-77.4178,y13;MD,Frederick,39.4522,-77.4178,y13
+Frostburg State University|MD,Allegany,39.6509,-78.9343,y11;MD,Allegany,39.6509,-78.9343,y11;MD,Allegany,39.6509,-78.9343,y11;MD,Allegany,39.6509,-78.9343,y11
+Framingham State University|MA,Middlesex,42.2971,-71.4376,y11;MA,Middlesex,42.2971,-71.4376,y11;MA,Middlesex,42.2971,-71.4376,y11;MA,Middlesex,42.2971,-71.4376,y11
+Francis Schaeffer Institute|MO,St. Louis,38.6431,-90.4513,y8,Covenant Theological Seminary;MO,St. Louis,38.6431,-90.4513,y8,Covenant Theological Seminary;MO,St. Louis,38.6431,-90.4513,y8,Covenant Theological Seminary;MO,St. Louis,38.6431,-90.4513,y8,Covenant Theological Seminary
+Franklin Pierce University|NH,Cheshire,42.7801,-72.0580,y11;NH,Cheshire,42.7801,-72.0580,y11;NH,Cheshire,42.7801,-72.0580,y11;NH,Cheshire,42.7801,-72.0580,y11
+Franklin Pierce College|NH,Cheshire,42.7801,-72.0580,y11,Franklin Pierce University;NH,Cheshire,42.7801,-72.0580,y11,Franklin Pierce University;NH,Cheshire,42.7801,-72.0580,y11,Franklin Pierce University;NH,Cheshire,42.7801,-72.0580,y11,Franklin Pierce University
+Franklin Pierce|NH,Cheshire,42.7801,-72.0580,y11,Franklin Pierce University;NH,Cheshire,42.7801,-72.0580,y11,Franklin Pierce University;NH,Cheshire,42.7801,-72.0580,y11,Franklin Pierce University;NH,Cheshire,42.7801,-72.0580,y11,Franklin Pierce University
+Franklin University|OH,Franklin,39.9583,-82.9904,y13;OH,Franklin,39.9583,-82.9904,y13;OH,Franklin,39.9583,-82.9904,y13;OH,Franklin,39.9583,-82.9904,y13
+Franciscan University of Steubenville|OH,Jefferson,40.3769,-80.6205,y11;OH,Jefferson,40.3769,-80.6205,y11;OH,Jefferson,40.3769,-80.6205,y11;OH,Jefferson,40.3769,-80.6205,y11
+Franciscan|OH,Jefferson,40.3769,-80.6205,y11,Franciscan University of Steubenville;OH,Jefferson,40.3769,-80.6205,y11,Franciscan University of Steubenville;OH,Jefferson,40.3769,-80.6205,y11,Franciscan University of Steubenville;OH,Jefferson,40.3769,-80.6205,y11,Franciscan University of Steubenville
+Franklin and Marshall College|PA,Lancaster,40.0480,-76.3190,y11;PA,Lancaster,40.0480,-76.3190,y11;PA,Lancaster,40.0480,-76.3190,y11;PA,Lancaster,40.0480,-76.3190,y11
+Franklin & Marshall|PA,Lancaster,40.0480,-76.3190,y11,Franklin and Marshall College;PA,Lancaster,40.0480,-76.3190,y11,Franklin and Marshall College;PA,Lancaster,40.0480,-76.3190,y11,Franklin and Marshall College;PA,Lancaster,40.0480,-76.3190,y11,Franklin and Marshall College
+Francis Marion University|SC,Florence,34.1898,-79.6529,y11;SC,Florence,34.1898,-79.6529,y11;SC,Florence,34.1898,-79.6529,y11;SC,Florence,34.1898,-79.6529,y11
+Freed-Hardeman University|TN,Chester,35.4406,-88.6380,y11;TN,Chester,35.4406,-88.6380,y11;TN,Chester,35.4406,-88.6380,y11;TN,Chester,35.4406,-88.6380,y11
+Frank Phillips College|TX,Hutchinson,35.6578,-101.4060,y11;TX,Hutchinson,35.6578,-101.4060,y11;TX,Hutchinson,35.6578,-101.4060,y11;TX,Hutchinson,35.6578,-101.4060,y11
+Franklin W Olin College of Engineering|MA,Norfolk,42.2935,-71.2634,y8;MA,Norfolk,42.2935,-71.2634,y8;MA,Norfolk,42.2935,-71.2634,y8;MA,Norfolk,42.2935,-71.2634,y8
+French Park|CA,Orange,33.7534,-117.8639,z9;CA,Orange,33.7534,-117.8639,z9;CA,Orange,33.7534,-117.8639,z9
+Fredonia Commons|NY,Chautauqua,42.4402,-79.3318,z9;NY,Chautauqua,42.4402,-79.3318,z9;NY,Chautauqua,42.4402,-79.3318,z9
+Fresh Pond-Traffic|NY,Queens,40.7095,-73.8966,z9;NY,Queens,40.7095,-73.8966,z9;NY,Queens,40.7095,-73.8966,z9
+Front Royal Recreational Park|VA,Warren,38.9597,-78.1843,z9;VA,Warren,38.9597,-78.1843,z9;VA,Warren,38.9597,-78.1843,z9
+Fry's Spring|VA,Albemarle,38.0198,-78.5147,z9;VA,Albemarle,38.0198,-78.5147,z9;VA,Albemarle,38.0198,-78.5147,z9

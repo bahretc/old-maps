@@ -58,7 +58,7 @@ Emerald Willows|GA,Cobb,34.0737,-84.6852,0
 Emerich|GA,Dooly,32.2835,-83.7938,0
 Emerick|NE,Madison,41.9020,-97.7367,0
 Emerickville|PA,Jefferson,41.1326,-78.9881,0
-Emerson|AR,Columbia,33.0976,-93.1929,8;FL,Hillsborough,27.9185,-82.5187,0;GA,Bartow,34.1270,-84.7555,11;GA,Brooks,30.7760,-83.6318,0;IA,Mills,41.0172,-95.4022,9;IL,Whiteside,41.8061,-89.7648,0;KY,Lewis,38.3540,-83.2524,0;MI,Chippewa,46.5564,-85.0293,0;MO,Marion,39.8895,-91.6977,0;NC,Bladen,34.4579,-78.5664,0;NC,Columbus,34.1810,-78.8661,0;ND,Dunn,47.1836,-102.6349,0;NE,Dixon,42.2786,-96.7267,10;NJ,Bergen,40.9762,-74.0263,13;NY,Cayuga,43.1001,-76.6141,0;OH,Jefferson,40.1776,-80.8229,0;OH,Washington,39.4340,-81.4526,0;OR,Wasco,45.5457,-120.9803,0;PA,Bedford,39.9137,-78.3297,0;TX,Terrell,30.1488,-102.5363,0;VT,Windsor,43.8409,-72.7971,0;WV,Raleigh,37.9409,-81.4976,0
+Emerson|AR,Columbia,33.0976,-93.1929,8;FL,Hillsborough,27.9185,-82.5187,0;GA,Bartow,34.1270,-84.7555,11;GA,Brooks,30.7760,-83.6318,0;IA,Mills,41.0172,-95.4022,9;IL,Whiteside,41.8061,-89.7648,0;KY,Lewis,38.3540,-83.2524,0;MI,Chippewa,46.5564,-85.0293,0;MO,Marion,39.8895,-91.6977,0;NC,Bladen,34.4579,-78.5664,0;NC,Columbus,34.1810,-78.8661,0;ND,Dunn,47.1836,-102.6349,0;NE,Dixon,42.2786,-96.7267,10;NJ,Bergen,40.9762,-74.0263,13;NY,Cayuga,43.1001,-76.6141,0;OH,Jefferson,40.1776,-80.8229,0;OH,Washington,39.4340,-81.4526,0;OR,Wasco,45.5457,-120.9803,0;PA,Bedford,39.9137,-78.3297,0;TX,Terrell,30.1488,-102.5363,0;VT,Windsor,43.8409,-72.7971,0;WV,Raleigh,37.9409,-81.4976,0;MA,Suffolk,42.3522,-71.0654,y13,Emerson College;MA,Suffolk,42.3522,-71.0654,y13,Emerson College;MA,Suffolk,42.3522,-71.0654,y13,Emerson College;MA,Suffolk,42.3522,-71.0654,y13,Emerson College
 Emerson Addition|UT,Weber,41.1986,-111.9633,0
 Emerson City|IL,Jefferson,38.1395,-89.0454,0
 Emerson Corner|ME,Somerset,44.7987,-69.4742,0
@@ -162,3 +162,18 @@ Emrick|ND,Wells,47.5947,-99.5121,0
 Emsey|OK,Lincoln,35.7676,-97.0245,0
 Emsworth|PA,Allegheny,40.5101,-80.0945,11
 Emuckfaw|AL,Tallapoosa,33.0879,-85.6855,x
+Embry-Riddle Aeronautical University-Prescott|AZ,Yavapai,34.6168,-112.4497,y11;AZ,Yavapai,34.6168,-112.4497,y11;AZ,Yavapai,34.6168,-112.4497,y11;AZ,Yavapai,34.6168,-112.4497,y11
+Embry-Riddle Aeronautical University-Daytona Beach|FL,Volusia,29.1899,-81.0484,y14;FL,Volusia,29.1899,-81.0484,y14;FL,Volusia,29.1899,-81.0484,y14;FL,Volusia,29.1899,-81.0484,y14
+Emmanuel University|GA,Franklin,34.2836,-83.1482,y8;GA,Franklin,34.2836,-83.1482,y8;GA,Franklin,34.2836,-83.1482,y8;GA,Franklin,34.2836,-83.1482,y8
+Emory University|GA,DeKalb,33.7902,-84.3255,y14;GA,DeKalb,33.7902,-84.3255,y14;GA,DeKalb,33.7902,-84.3255,y14;GA,DeKalb,33.7902,-84.3255,y14
+Emmaus Bible College|IA,Dubuque,42.5083,-90.7060,y8;IA,Dubuque,42.5083,-90.7060,y8;IA,Dubuque,42.5083,-90.7060,y8;IA,Dubuque,42.5083,-90.7060,y8
+Emporia State University|KS,Lyon,38.4148,-96.1790,y11;KS,Lyon,38.4148,-96.1790,y11;KS,Lyon,38.4148,-96.1790,y11;KS,Lyon,38.4148,-96.1790,y11
+Emerson College|MA,Suffolk,42.3522,-71.0654,y13;MA,Suffolk,42.3522,-71.0654,y13;MA,Suffolk,42.3522,-71.0654,y13;MA,Suffolk,42.3522,-71.0654,y13
+Emmanuel College|MA,Norfolk,42.3406,-71.1036,y11;MA,Norfolk,42.3406,-71.1036,y11;MA,Norfolk,42.3406,-71.1036,y11;MA,Norfolk,42.3406,-71.1036,y11
+EMCC|MS,Kemper,32.8302,-88.4835,y11,East Mississippi Community College;MS,Kemper,32.8302,-88.4835,y11,East Mississippi Community College;MS,Kemper,32.8302,-88.4835,y11,East Mississippi Community College;MS,Kemper,32.8302,-88.4835,y11,East Mississippi Community College
+Emmanuel Medical Center School of Radiologic Technology|NE,Douglas,41.3221,-96.0204,y8,CHI Health School of Radiologic Technology;NE,Douglas,41.3221,-96.0204,y8,CHI Health School of Radiologic Technology;NE,Douglas,41.3221,-96.0204,y8,CHI Health School of Radiologic Technology;NE,Douglas,41.3221,-96.0204,y8,CHI Health School of Radiologic Technology
+Empire State University|NY,Saratoga,43.0773,-73.7825,y14;NY,Saratoga,43.0773,-73.7825,y14;NY,Saratoga,43.0773,-73.7825,y14;NY,Saratoga,43.0773,-73.7825,y14
+Emory & Henry University|VA,Washington,36.7729,-81.8291,y11;VA,Washington,36.7729,-81.8291,y11;VA,Washington,36.7729,-81.8291,y11;VA,Washington,36.7729,-81.8291,y11
+EMU|VA,Rockingham,38.4711,-78.8803,y11,Eastern Mennonite University;VA,Rockingham,38.4711,-78.8803,y11,Eastern Mennonite University;VA,Rockingham,38.4711,-78.8803,y11,Eastern Mennonite University;VA,Rockingham,38.4711,-78.8803,y11,Eastern Mennonite University
+Embry-Riddle Aeronautical University-Worldwide|FL,Volusia,29.1899,-81.0484,y14;FL,Volusia,29.1899,-81.0484,y14;FL,Volusia,29.1899,-81.0484,y14;FL,Volusia,29.1899,-81.0484,y14
+Emory University-Oxford College|GA,Newton,33.6191,-83.8711,y8;GA,Newton,33.6191,-83.8711,y8;GA,Newton,33.6191,-83.8711,y8;GA,Newton,33.6191,-83.8711,y8

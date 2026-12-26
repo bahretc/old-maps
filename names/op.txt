@@ -16,7 +16,7 @@ Open Fork|VA,Dickenson,37.0440,-82.3540,0
 Open Gates|KY,Fayette,38.0051,-84.5380,0
 Open Sands|FL,Bay,30.2052,-85.8577,0
 Openwood Plantation|MS,Warren,32.3960,-90.7959,0
-Opequon|VA,Frederick,39.1573,-78.2467,0
+Opequon|VA,Frederick,39.1573,-78.2467,0;VA,Frederick,39.1574,-78.2469,z9;VA,Frederick,39.1574,-78.2469,z9;VA,Frederick,39.1574,-78.2469,z9
 Opequon Farms|MD,Washington,39.5482,-77.8394,0
 Opera|OH,Muskingum,39.9095,-82.1626,x
 Opera Plaza|CA,San Francisco,37.7813,-122.4208,0
@@ -52,3 +52,4 @@ Optima|OK,Texas,36.7584,-101.3563,8
 Optimo|NM,Mora,35.8903,-104.8036,0
 Optimus|AR,Stone,36.0448,-92.1252,0
 Option|PA,Allegheny,40.3465,-79.9734,0
+OPSU|OK,Texas,36.5945,-101.6385,y11,Oklahoma Panhandle State University;OK,Texas,36.5945,-101.6385,y11,Oklahoma Panhandle State University;OK,Texas,36.5945,-101.6385,y11,Oklahoma Panhandle State University;OK,Texas,36.5945,-101.6385,y11,Oklahoma Panhandle State University

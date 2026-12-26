@@ -33,7 +33,7 @@ Federal|KY,Pike,37.3115,-82.3610,0;MO,St. Francois,37.8420,-90.5048,0;OH,Athens,
 Federal Corner|NH,Carroll,43.6623,-71.2290,0
 Federal Dam|MN,Cass,47.2452,-94.2111,7
 Federal Heights|CO,Adams,39.8514,-104.9986,14
-Federal Hill|IN,Hamilton,40.0461,-86.0239,0;MD,Harford,39.6409,-76.4714,0;VA,Lynchburg (city),37.4121,-79.1470,0
+Federal Hill|IN,Hamilton,40.0461,-86.0239,0;MD,Harford,39.6409,-76.4714,0;VA,Lynchburg (city),37.4121,-79.1470,0;VA,Lynchburg (city),37.4109,-79.1472,z9;VA,Lynchburg (city),37.4109,-79.1472,z9;VA,Lynchburg (city),37.4109,-79.1472,z9
 Federal Hill Estates|VA,Campbell,37.3140,-79.2806,0
 Federal Hill Heights|MD,Harford,39.6268,-76.4691,0
 Federal Hills|GA,Troup,32.9860,-85.0055,0
@@ -88,7 +88,7 @@ Fells|MA,Middlesex,42.4418,-71.0712,0;OH,Jefferson,40.2912,-80.7181,x
 Fells Corners|PA,Lackawanna,41.3031,-75.5330,0
 Fells Point|MD,Baltimore (city),39.2826,-76.5933,0
 Fellsburg|KS,Edwards,37.8120,-99.1754,0;PA,Westmoreland,40.1831,-79.8242,10
-Fellsmere|FL,Indian River,27.7678,-80.6014,12
+Fellsmere|FL,Indian River,27.7678,-80.6014,12;FL,Indian River,27.7702,-80.6026,z9;FL,Indian River,27.7702,-80.6026,z9;FL,Indian River,27.7702,-80.6026,z9
 Fellwick|PA,Montgomery,40.1242,-75.1991,0
 Felps|LA,East Feliciana,30.9771,-90.9187,0
 Felsenthal|AR,Union,33.0596,-92.1568,6
@@ -199,7 +199,7 @@ Fern Village Number 1 Colonia|TX,El Paso,31.8271,-106.1605,0
 Fernald|IA,Story,42.0708,-93.3949,0;NH,Carroll,43.6134,-71.1692,0;OH,Hamilton,39.2756,-84.6897,0
 Fernald Shore|ME,York,43.4340,-70.9576,0
 Fernan Lake Village|ID,Kootenai,47.6738,-116.7455,7
-Fernandina Beach|FL,Nassau,30.6697,-81.4626,14
+Fernandina Beach|FL,Nassau,30.6697,-81.4626,14;FL,Nassau,30.6704,-81.4614,z9;FL,Nassau,30.6704,-81.4614,z9;FL,Nassau,30.6704,-81.4614,z9
 Fernando|MN,McLeod,44.6516,-94.4578,0
 Fernando Salinas|TX,Starr,26.3979,-98.8311,4
 Fernbank|AL,Lamar,33.5793,-88.1417,0;OH,Hamilton,39.1256,-84.7024,0
@@ -309,3 +309,10 @@ Fewville|TN,Dickson,36.0065,-87.5189,x
 Fey Mill|NY,Oneida,43.4453,-75.5446,0
 Feylers Corner|ME,Lincoln,44.1373,-69.3706,0
 Feys Grove|PA,Luzerne,41.0898,-76.0046,0
+Feather River Community College District|CA,Plumas,39.9531,-120.9731,y11;CA,Plumas,39.9531,-120.9731,y11;CA,Plumas,39.9531,-120.9731,y11;CA,Plumas,39.9531,-120.9731,y11
+Feather River College|CA,Plumas,39.9531,-120.9731,y11,Feather River Community College District;CA,Plumas,39.9531,-120.9731,y11,Feather River Community College District;CA,Plumas,39.9531,-120.9731,y11,Feather River Community College District;CA,Plumas,39.9531,-120.9731,y11,Feather River Community College District
+Ferris State University|MI,Mecosta,43.6877,-85.4819,y13;MI,Mecosta,43.6877,-85.4819,y13;MI,Mecosta,43.6877,-85.4819,y13;MI,Mecosta,43.6877,-85.4819,y13
+Felician University|NJ,Bergen,40.8673,-74.0965,y11;NJ,Bergen,40.8673,-74.0965,y11;NJ,Bergen,40.8673,-74.0965,y11;NJ,Bergen,40.8673,-74.0965,y11
+Ferrum College|VA,Franklin,36.9264,-80.0206,y8;VA,Franklin,36.9264,-80.0206,y8;VA,Franklin,36.9264,-80.0206,y8;VA,Franklin,36.9264,-80.0206,y8
+Fern Cottage|CA,Humboldt,40.5842,-124.3101,z9;CA,Humboldt,40.5842,-124.3101,z9;CA,Humboldt,40.5842,-124.3101,z9
+Fernwood Park|NY,Monroe,43.1799,-77.5621,z9;NY,Monroe,43.1799,-77.5621,z9;NY,Monroe,43.1799,-77.5621,z9

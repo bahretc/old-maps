@@ -2,3 +2,5 @@ F M Corners|PA,Mercer,41.2198,-80.4709,0
 FM 1426-Minnesota Road Colonia|TX,Hidalgo,26.2334,-98.1464,0
 FM 1925-Floral Rd Colonia|TX,Hidalgo,26.3165,-98.0122,0
 FM 802-511 Colonia|TX,Cameron,25.9384,-97.4103,0
+FMCC|NY,Montgomery,42.9838,-74.2975,y11,Fulton-Montgomery Community College;NY,Montgomery,42.9838,-74.2975,y11,Fulton-Montgomery Community College;NY,Montgomery,42.9838,-74.2975,y11,Fulton-Montgomery Community College;NY,Montgomery,42.9838,-74.2975,y11,Fulton-Montgomery Community College
+F&M|PA,Lancaster,40.0480,-76.3190,y11,Franklin and Marshall College;PA,Lancaster,40.0480,-76.3190,y11,Franklin and Marshall College;PA,Lancaster,40.0480,-76.3190,y11,Franklin and Marshall College;PA,Lancaster,40.0480,-76.3190,y11,Franklin and Marshall College

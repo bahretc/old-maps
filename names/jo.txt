@@ -87,7 +87,7 @@ Johnsdale|MN,Mille Lacs,46.0327,-93.7886,0
 Johnson|AL,Madison,34.4909,-86.4172,0;AL,Marshall,34.4176,-86.3014,x;AR,Logan,35.3429,-93.4538,0;AR,Washington,36.1329,-94.1655,12;AZ,Cochise,32.1031,-110.0662,0;CO,Weld,40.0875,-104.4427,0;DE,Sussex,38.4754,-75.1385,0;FL,Polk,28.1342,-81.4665,0;FL,Putnam,29.5847,-81.9731,0;GA,Hall,34.1723,-83.9707,0;IA,Jones,42.1492,-91.0329,x;ID,Clearwater,46.4269,-115.9165,0;ID,Clearwater,46.5727,-116.0863,0;IN,Gibson,38.2778,-87.7459,10;KS,Stanton,37.5706,-101.7510,0;KY,Perry,37.3661,-83.4491,x;LA,St. John the Baptist,30.0166,-90.6348,0;LA,St. Mary,29.6941,-91.4623,0;MN,Big Stone,45.5727,-96.2953,5;MS,Jones,31.5391,-89.1434,0;MT,Silver Bow,45.7963,-112.6861,0;ND,Stutsman,46.9797,-98.5065,0;NE,Nemaha,40.4108,-95.9981,8;NY,Orange,41.3662,-74.5065,0;OH,Fayette,39.5473,-83.3305,0;OK,Pottawatomie,35.4056,-96.8417,9;TN,Roane,35.6723,-84.5624,0;TX,Montgomery,30.2005,-95.4622,0;TX,Terry,33.2268,-102.4635,0;UT,Salt Lake,40.6422,-111.8674,0;VT,Lamoille,44.6356,-72.6804,10;WA,Whitman,46.6316,-117.1379,0;WI,Marathon,45.0114,-89.3559,0;WV,Cabell,38.2593,-82.2971,x;WV,Hampshire,39.2757,-78.8256,0
 Johnson Anderson|UT,Salt Lake,40.4766,-111.9424,0
 Johnson Bayou Landing|LA,Cameron,29.8022,-93.7529,0
-Johnson City|KS,Stanton,37.5704,-101.7448,11;MO,St. Clair,38.1170,-93.9280,0;NY,Broome,42.1156,-75.9588,14;OR,Clackamas,45.4046,-122.5790,9;SC,Spartanburg,34.9654,-81.9890,0;TN,Washington,36.3134,-82.3535,16;TX,Blanco,30.2769,-98.4120,11
+Johnson City|KS,Stanton,37.5704,-101.7448,11;MO,St. Clair,38.1170,-93.9280,0;NY,Broome,42.1156,-75.9588,14;OR,Clackamas,45.4046,-122.5790,9;SC,Spartanburg,34.9654,-81.9890,0;TN,Washington,36.3134,-82.3535,16;TX,Blanco,30.2769,-98.4120,11;NY,Broome,42.1162,-75.9540,z9;NY,Broome,42.1162,-75.9540,z9;NY,Broome,42.1162,-75.9540,z9
 Johnson Corner|CA,Los Angeles,34.3072,-117.7526,0;GA,Toombs,32.0652,-82.3012,0;MA,Hampden,42.0668,-72.6940,0;ME,Somerset,44.9098,-69.3214,0;ME,Somerset,45.0378,-69.8203,0;NH,Hillsborough,42.8887,-71.7342,0;SC,Georgetown,33.4668,-79.3645,0;VA,Accomack,37.9223,-75.5494,0;VA,Mecklenburg,36.7674,-78.2592,0;VA,Southampton,36.9754,-76.8600,0
 Johnson Corners|NY,Herkimer,43.0717,-75.0590,0
 Johnson County|AR,,35.570,-93.460,c;GA,,32.701,-82.660,c;IA,,41.672,-91.588,c;IL,,37.460,-88.881,c;IN,,39.490,-86.102,c;KS,,38.884,-94.822,c;KY,,37.847,-82.832,c;MO,,38.744,-93.806,c;NE,,40.393,-96.265,c;TN,,36.455,-81.852,c;TX,,32.379,-97.367,c;WY,,44.039,-106.585,c
@@ -232,7 +232,7 @@ Jones Valley|AL,Jefferson,33.4651,-86.8789,0;CA,Shasta,40.7013,-122.2420,12;MD,B
 Jones Valley Estates|AL,Madison,34.6834,-86.5578,0
 Jones View|MD,Charles,38.5629,-77.1261,0
 Jones Wharf|ME,Cumberland,43.6559,-70.1998,0
-Jonesboro|AL,Franklin,34.5556,-87.7631,0;AL,Jefferson,33.3821,-86.9619,0;AR,Craighead,35.8423,-90.7043,16;FL,Dixie,29.7111,-83.2971,0;GA,Clayton,33.5215,-84.3538,13;IL,Union,37.4517,-89.2681,11;IN,Grant,40.4798,-85.6278,11;LA,Jackson,32.2413,-92.7160,12;ME,Washington,44.6626,-67.5725,0;OH,Clinton,39.3020,-83.8252,0;OH,Fayette,39.5301,-83.4794,0;TN,Maury,35.5265,-87.2108,x;TX,Coryell,31.6146,-97.8767,0;VA,Brunswick,36.9799,-77.9603,x;VA,Nelson,37.7835,-78.9784,0
+Jonesboro|AL,Franklin,34.5556,-87.7631,0;AL,Jefferson,33.3821,-86.9619,0;AR,Craighead,35.8423,-90.7043,16;FL,Dixie,29.7111,-83.2971,0;GA,Clayton,33.5215,-84.3538,13;IL,Union,37.4517,-89.2681,11;IN,Grant,40.4798,-85.6278,11;LA,Jackson,32.2413,-92.7160,12;ME,Washington,44.6626,-67.5725,0;OH,Clinton,39.3020,-83.8252,0;OH,Fayette,39.5301,-83.4794,0;TN,Maury,35.5265,-87.2108,x;TX,Coryell,31.6146,-97.8767,0;VA,Brunswick,36.9799,-77.9603,x;VA,Nelson,37.7835,-78.9784,0;NC,Burke,35.7392,-81.6896,z9;NC,Burke,35.7392,-81.6896,z9;NC,Burke,35.7392,-81.6896,z9;NC,Burke,35.7392,-81.6896,z9
 Jonesboro Crossing|NC,Columbus,34.3218,-78.6236,0
 Jonesboro Heights|NC,Lee,35.4568,-79.1520,0
 Jonesboro Junction|AR,Craighead,35.8787,-90.5990,0
@@ -289,7 +289,7 @@ Jordan Springs|TN,Montgomery,36.5945,-87.5611,x;VA,Frederick,39.2154,-78.0839,0
 Jordan Terrace|LA,East Baton Rouge,30.5285,-91.1782,0
 Jordan Valley|OR,Malheur,42.9740,-117.0543,7;PA,Lehigh,40.7129,-75.7135,0
 Jordan View Estates|UT,Salt Lake,40.5916,-111.9619,0
-Jordan Village|UT,Salt Lake,40.5999,-111.8791,0
+Jordan Village|UT,Salt Lake,40.5999,-111.8791,0;NY,Onondaga,43.0669,-76.4743,z9;NY,Onondaga,43.0669,-76.4743,z9;NY,Onondaga,43.0669,-76.4743,z9
 Jordanelle|UT,Wasatch,40.5944,-111.4274,0
 Jordans Grove|IA,Linn,42.1558,-91.4985,0
 Jordans Mill|AL,Franklin,34.4604,-88.0028,0
@@ -356,3 +356,33 @@ Joyners Crossing|NC,Nash,35.8915,-77.8647,0
 Joynes|NC,Wilkes,36.3710,-81.0667,0
 Joyville|ME,Hancock,44.5556,-68.4747,0
 Joywood|TN,Rutherford,35.9298,-86.4944,0
+John C Calhoun State Community College|AL,Limestone,34.6458,-86.9497,y13;AL,Limestone,34.6458,-86.9497,y13;AL,Limestone,34.6458,-86.9497,y13;AL,Limestone,34.6458,-86.9497,y13
+John Brown University|AR,Benton,36.1898,-94.5603,y11;AR,Benton,36.1898,-94.5603,y11;AR,Benton,36.1898,-94.5603,y11;AR,Benton,36.1898,-94.5603,y11
+John A Logan College|IL,Williamson,37.7475,-89.0902,y11;IL,Williamson,37.7475,-89.0902,y11;IL,Williamson,37.7475,-89.0902,y11;IL,Williamson,37.7475,-89.0902,y11
+John Wood Community College|IL,Adams,39.9137,-91.3358,y11;IL,Adams,39.9137,-91.3358,y11;IL,Adams,39.9137,-91.3358,y11;IL,Adams,39.9137,-91.3358,y11
+Joliet Junior College|IL,Will,41.5005,-88.1810,y14;IL,Will,41.5005,-88.1810,y14;IL,Will,41.5005,-88.1810,y14;IL,Will,41.5005,-88.1810,y14
+Johnson County Community College|KS,Johnson,38.9241,-94.7278,y14;KS,Johnson,38.9241,-94.7278,y14;KS,Johnson,38.9241,-94.7278,y14;KS,Johnson,38.9241,-94.7278,y14
+Johns Hopkins University|MD,Baltimore (city),39.3290,-76.6216,y15;MD,Baltimore (city),39.3290,-76.6216,y15;MD,Baltimore (city),39.3290,-76.6216,y15;MD,Baltimore (city),39.3290,-76.6216,y15
+Johns Hopkins|MD,Baltimore (city),39.3290,-76.6216,y15,Johns Hopkins University;MD,Baltimore (city),39.3290,-76.6216,y15,Johns Hopkins University;MD,Baltimore (city),39.3290,-76.6216,y15,Johns Hopkins University;MD,Baltimore (city),39.3290,-76.6216,y15,Johns Hopkins University
+Jones County Junior College|MS,Jones,31.5969,-89.2009,y11;MS,Jones,31.5969,-89.2009,y11;MS,Jones,31.5969,-89.2009,y11;MS,Jones,31.5969,-89.2009,y11
+John Jay|NY,New York,40.7704,-73.9884,y14,CUNY John Jay College of Criminal Justice;NY,New York,40.7704,-73.9884,y14,CUNY John Jay College of Criminal Justice;NY,New York,40.7704,-73.9884,y14,CUNY John Jay College of Criminal Justice;NY,New York,40.7704,-73.9884,y14,CUNY John Jay College of Criminal Justice
+John Jay College of Criminal Justice|NY,New York,40.7704,-73.9884,y14,CUNY John Jay College of Criminal Justice;NY,New York,40.7704,-73.9884,y14,CUNY John Jay College of Criminal Justice;NY,New York,40.7704,-73.9884,y14,CUNY John Jay College of Criminal Justice;NY,New York,40.7704,-73.9884,y14,CUNY John Jay College of Criminal Justice
+Johnson C Smith University|NC,Mecklenburg,35.2430,-80.8573,y11;NC,Mecklenburg,35.2430,-80.8573,y11;NC,Mecklenburg,35.2430,-80.8573,y11;NC,Mecklenburg,35.2430,-80.8573,y11
+Johnston Community College|NC,Johnston,35.5014,-78.3323,y13;NC,Johnston,35.5014,-78.3323,y13;NC,Johnston,35.5014,-78.3323,y13;NC,Johnston,35.5014,-78.3323,y13
+John Carroll University|OH,Cuyahoga,41.4903,-81.5312,y11;OH,Cuyahoga,41.4903,-81.5312,y11;OH,Cuyahoga,41.4903,-81.5312,y11;OH,Cuyahoga,41.4903,-81.5312,y11
+Johnson College|PA,Lackawanna,41.4504,-75.6425,y8;PA,Lackawanna,41.4504,-75.6425,y8;PA,Lackawanna,41.4504,-75.6425,y8;PA,Lackawanna,41.4504,-75.6425,y8
+Johnson & Wales University-Providence|RI,Providence,41.8200,-71.4128,y11;RI,Providence,41.8200,-71.4128,y11;RI,Providence,41.8200,-71.4128,y11;RI,Providence,41.8200,-71.4128,y11
+John A Gupton College|TN,Davidson,36.1566,-86.7948,y8;TN,Davidson,36.1566,-86.7948,y8;TN,Davidson,36.1566,-86.7948,y8;TN,Davidson,36.1566,-86.7948,y8
+Johnson University|TN,Knox,35.9372,-83.7503,y8;TN,Knox,35.9372,-83.7503,y8;TN,Knox,35.9372,-83.7503,y8;TN,Knox,35.9372,-83.7503,y8
+John Tyler Community College|VA,Chesterfield,37.3463,-77.4079,y13,Brightpoint Community College;VA,Chesterfield,37.3463,-77.4079,y13,Brightpoint Community College;VA,Chesterfield,37.3463,-77.4079,y13,Brightpoint Community College;VA,Chesterfield,37.3463,-77.4079,y13,Brightpoint Community College
+Johnson & Wales University-Charlotte|NC,Mecklenburg,35.2335,-80.8512,y11;NC,Mecklenburg,35.2335,-80.8512,y11;NC,Mecklenburg,35.2335,-80.8512,y11;NC,Mecklenburg,35.2335,-80.8512,y11
+Johnson & Wales University-Online|RI,Providence,41.8200,-71.4128,y11;RI,Providence,41.8200,-71.4128,y11;RI,Providence,41.8200,-71.4128,y11;RI,Providence,41.8200,-71.4128,y11
+John Paul the Great Catholic University|CA,San Diego,33.1208,-117.0824,y8;CA,San Diego,33.1208,-117.0824,y8;CA,San Diego,33.1208,-117.0824,y8;CA,San Diego,33.1208,-117.0824,y8
+Jones Technical Institute|FL,Duval,30.2081,-81.5615,y8;FL,Duval,30.2081,-81.5615,y8;FL,Duval,30.2081,-81.5615,y8;FL,Duval,30.2081,-81.5615,y8
+John C. Campbell Folk School|NC,Clay,35.0371,-83.9650,z9;NC,Clay,35.0371,-83.9650,z9;NC,Clay,35.0371,-83.9650,z9;NC,Clay,35.0371,-83.9650,z9
+Jones-Johnson-Ballentine|NC,Wake,35.6112,-78.7713,z9;NC,Wake,35.6112,-78.7713,z9;NC,Wake,35.6112,-78.7713,z9;NC,Wake,35.6112,-78.7713,z9
+John Nolen Plan of Venice|FL,Sarasota,27.0972,-82.4462,z9;FL,Sarasota,27.0972,-82.4462,z9;FL,Sarasota,27.0972,-82.4462,z9
+Jones Family|FL,Miami-Dade,25.3906,-80.2435,z9;FL,Miami-Dade,25.3906,-80.2435,z9;FL,Miami-Dade,25.3906,-80.2435,z9
+John Marshall's Leeds Manor|VA,Fauquier,38.8702,-78.0066,z9;VA,Fauquier,38.8702,-78.0066,z9;VA,Fauquier,38.8702,-78.0066,z9
+Jordan's Point|VA,Rockbridge,37.7925,-79.4295,z9;VA,Rockbridge,37.7925,-79.4295,z9;VA,Rockbridge,37.7925,-79.4295,z9
+Josephine City|VA,Clarke,39.1424,-77.9810,z9;VA,Clarke,39.1424,-77.9810,z9;VA,Clarke,39.1424,-77.9810,z9

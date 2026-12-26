@@ -4,7 +4,7 @@ Aycock|LA,Claiborne,32.7082,-92.9177,0
 Aycock Crossing|NC,Wilson,35.6268,-78.0542,0
 Aycock Mill|GA,Randolph,31.6374,-84.6130,0
 Aydelotte|OK,Pottawatomie,35.4442,-96.9117,0
-Ayden|NC,Pitt,35.4727,-77.4155,12
+Ayden|NC,Pitt,35.4727,-77.4155,12;NC,Pitt,35.4706,-77.4177,z9;NC,Pitt,35.4706,-77.4177,z9;NC,Pitt,35.4706,-77.4177,z9;NC,Pitt,35.4706,-77.4177,z9
 Aydlett|NC,Currituck,36.3260,-75.9069,0
 Ayer|CO,Otero,37.7581,-103.8463,0;MA,Middlesex,42.5612,-71.5898,10;WA,Walla Walla,46.5963,-118.3483,0
 Ayers|FL,Hernando,28.4633,-82.4437,0;IL,Bond,38.9637,-89.4520,0;IL,Carroll,42.0539,-90.1157,0;KY,Whitley,36.6309,-84.2285,0;ME,Washington,44.9845,-67.2380,0;SC,Marlboro,34.6107,-79.7026,x;TN,Dyer,36.0792,-89.6420,0;WV,Calhoun,38.9781,-81.0984,0

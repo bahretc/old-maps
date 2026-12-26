@@ -176,7 +176,7 @@ Playground Shores|AL,Marshall,34.4118,-86.2675,0
 Playland Estates|FL,Broward,26.0326,-80.2039,0
 Playland Isles|FL,Broward,26.0615,-80.2042,0
 Playland Village|FL,Broward,26.0743,-80.2248,0
-Plaza|ID,Gem,43.9113,-116.4329,0;ND,Mountrail,48.0258,-101.9610,8;WA,Spokane,47.3202,-117.3838,0
+Plaza|ID,Gem,43.9113,-116.4329,0;ND,Mountrail,48.0258,-101.9610,8;WA,Spokane,47.3202,-117.3838,0;CA,Orange,33.7878,-117.8532,z9;CA,Orange,33.7878,-117.8532,z9;CA,Orange,33.7878,-117.8532,z9
 Plaza 12 Garden Homes|LA,East Baton Rouge,30.4194,-91.0612,0
 Plaza Bernal Colonia|TX,El Paso,31.5851,-106.2694,0
 Plaza Blanca|NM,Rio Arriba,36.2525,-106.2761,0;NM,Rio Arriba,36.7039,-106.6084,0
@@ -188,7 +188,7 @@ Plaza Park|NJ,Burlington,40.0679,-74.8754,0
 Plaza Terrace|FL,Hillsborough,27.9898,-82.4990,0
 Pleak|IL,Shelby,39.5956,-88.9384,0;TX,Fort Bend,29.4891,-95.8077,10
 Plear|NC,Pender,34.5960,-77.7955,0
-Pleasant|IN,Switzerland,38.8709,-85.1838,0;NC,Lincoln,35.5404,-81.2890,x;SC,Richland,34.1857,-81.0429,x;TN,Claiborne,36.4845,-83.8319,x;UT,Davis,40.8655,-111.8788,0
+Pleasant|IN,Switzerland,38.8709,-85.1838,0;NC,Lincoln,35.5404,-81.2890,x;SC,Richland,34.1857,-81.0429,x;TN,Claiborne,36.4845,-83.8319,x;UT,Davis,40.8655,-111.8788,0;VA,Prince William,38.5908,-77.3548,z9;VA,Prince William,38.5908,-77.3548,z9;VA,Prince William,38.5908,-77.3548,z9
 Pleasant Acres|AL,Jefferson,33.4765,-86.9917,0;AL,Madison,34.8112,-86.5203,0;CT,Western Connecticut,41.4309,-73.4476,0;GA,Clayton,33.6465,-84.3410,0;GA,Cobb,33.7840,-84.5872,0;GA,Gwinnett,33.9270,-84.1205,0;IN,Hancock,39.8562,-85.9155,0;IN,Marion,39.8912,-86.1028,0;MD,Carroll,39.6670,-76.8955,0;MD,Wicomico,38.3760,-75.5496,0;MS,Oktibbeha,33.4490,-88.8126,0;NC,Cumberland,35.1188,-78.9011,0;UT,Weber,41.3244,-111.9947,0
 Pleasant Beach|MN,Todd,45.7780,-94.7353,0
 Pleasant Bend|OH,Henry,41.1803,-84.1899,0
@@ -401,7 +401,7 @@ Pluvius|WA,Pacific,46.5482,-123.4090,0
 Plyer|NC,Stanly,35.3713,-80.2823,0
 Plyers Mill Estates|MD,Montgomery,39.0276,-77.0508,0
 Plymell|KS,Finney,37.8097,-100.8699,0
-Plymouth|CA,Amador,38.4819,-120.8447,10;CT,Naugatuck Valley,41.6720,-73.0529,0;DE,Kent,39.0312,-75.5616,0;FL,Orange,28.6922,-81.5473,0;IA,Cerro Gordo,43.2458,-93.1230,9;IA,Plymouth,42.7322,-96.2086,x;IA,Van Buren,40.6534,-91.7452,0;IL,Hancock,40.2917,-90.9190,9;IN,Marshall,41.3437,-86.3097,13;KS,Lyon,38.4139,-96.3322,0;MA,Plymouth,41.9584,-70.6673,11;ME,Penobscot,44.7673,-69.2103,0;MI,Gogebic,46.4647,-89.9796,0;MI,Wayne,42.3714,-83.4702,13;MN,Hennepin,45.0105,-93.4555,16;MO,Carroll,39.5967,-93.7019,0;MS,Lowndes,33.5232,-88.5017,x;NC,Washington,35.8668,-76.7486,12;NE,Jefferson,40.3031,-96.9889,9;NH,Grafton,43.7570,-71.6881,12;NY,Chenango,42.6170,-75.6024,0;OH,Ashtabula,41.8259,-80.7459,0;OH,Huron,40.9956,-82.6671,11;PA,Luzerne,41.2404,-75.9446,13;UT,Box Elder,41.8755,-112.1441,9;VA,Lunenburg,37.0004,-78.1644,0;VT,Windsor,43.5359,-72.7215,0;WA,Benton,45.9346,-119.3503,0;WI,Sheboygan,43.7486,-87.9770,13;WV,Putnam,38.5159,-81.8449,0
+Plymouth|CA,Amador,38.4819,-120.8447,10;CT,Naugatuck Valley,41.6720,-73.0529,0;DE,Kent,39.0312,-75.5616,0;FL,Orange,28.6922,-81.5473,0;IA,Cerro Gordo,43.2458,-93.1230,9;IA,Plymouth,42.7322,-96.2086,x;IA,Van Buren,40.6534,-91.7452,0;IL,Hancock,40.2917,-90.9190,9;IN,Marshall,41.3437,-86.3097,13;KS,Lyon,38.4139,-96.3322,0;MA,Plymouth,41.9584,-70.6673,11;ME,Penobscot,44.7673,-69.2103,0;MI,Gogebic,46.4647,-89.9796,0;MI,Wayne,42.3714,-83.4702,13;MN,Hennepin,45.0105,-93.4555,16;MO,Carroll,39.5967,-93.7019,0;MS,Lowndes,33.5232,-88.5017,x;NC,Washington,35.8668,-76.7486,12;NE,Jefferson,40.3031,-96.9889,9;NH,Grafton,43.7570,-71.6881,12;NY,Chenango,42.6170,-75.6024,0;OH,Ashtabula,41.8259,-80.7459,0;OH,Huron,40.9956,-82.6671,11;PA,Luzerne,41.2404,-75.9446,13;UT,Box Elder,41.8755,-112.1441,9;VA,Lunenburg,37.0004,-78.1644,0;VT,Windsor,43.5359,-72.7215,0;WA,Benton,45.9346,-119.3503,0;WI,Sheboygan,43.7486,-87.9770,13;WV,Putnam,38.5159,-81.8449,0;NC,Washington,35.8649,-76.7496,z9;NC,Washington,35.8649,-76.7496,z9;NC,Washington,35.8649,-76.7496,z9;NC,Washington,35.8649,-76.7496,z9
 Plymouth Center|OH,Ashtabula,41.8370,-80.7540,0
 Plymouth Colony|GA,DeKalb,33.8598,-84.2958,0;VA,Roanoke,37.3362,-79.9581,0
 Plymouth Country View Estates|WI,Sheboygan,43.7383,-87.9442,0
@@ -422,3 +422,14 @@ Plymouth Village|CA,San Bernardino,34.0436,-117.1717,0;KY,Jefferson,38.2387,-85.
 Plympton|MA,Plymouth,41.9529,-70.8145,0
 Plymptonville|PA,Clearfield,41.0459,-78.4456,10
 Plymtonville|PA,Clearfield,41.0359,-78.4395,0
+PLNU|CA,San Diego,32.7184,-117.2503,y11,Point Loma Nazarene University;CA,San Diego,32.7184,-117.2503,y11,Point Loma Nazarene University;CA,San Diego,32.7184,-117.2503,y11,Point Loma Nazarene University;CA,San Diego,32.7184,-117.2503,y11,Point Loma Nazarene University
+Plymouth State University|NH,Grafton,43.7596,-71.6902,y11;NH,Grafton,43.7596,-71.6902,y11;NH,Grafton,43.7596,-71.6902,y11;NH,Grafton,43.7596,-71.6902,y11
+Plymouth State|NH,Grafton,43.7596,-71.6902,y11,Plymouth State University;NH,Grafton,43.7596,-71.6902,y11,Plymouth State University;NH,Grafton,43.7596,-71.6902,y11,Plymouth State University;NH,Grafton,43.7596,-71.6902,y11,Plymouth State University
+Plymout|NH,Grafton,43.7596,-71.6902,y11,Plymouth State University;NH,Grafton,43.7596,-71.6902,y11,Plymouth State University;NH,Grafton,43.7596,-71.6902,y11,Plymouth State University;NH,Grafton,43.7596,-71.6902,y11,Plymouth State University
+Plimout|NH,Grafton,43.7596,-71.6902,y11,Plymouth State University;NH,Grafton,43.7596,-71.6902,y11,Plymouth State University;NH,Grafton,43.7596,-71.6902,y11,Plymouth State University;NH,Grafton,43.7596,-71.6902,y11,Plymouth State University
+Plymoth|NH,Grafton,43.7596,-71.6902,y11,Plymouth State University;NH,Grafton,43.7596,-71.6902,y11,Plymouth State University;NH,Grafton,43.7596,-71.6902,y11,Plymouth State University;NH,Grafton,43.7596,-71.6902,y11,Plymouth State University
+Plimoth|NH,Grafton,43.7596,-71.6902,y11,Plymouth State University;NH,Grafton,43.7596,-71.6902,y11,Plymouth State University;NH,Grafton,43.7596,-71.6902,y11,Plymouth State University;NH,Grafton,43.7596,-71.6902,y11,Plymouth State University
+Plymot|NH,Grafton,43.7596,-71.6902,y11,Plymouth State University;NH,Grafton,43.7596,-71.6902,y11,Plymouth State University;NH,Grafton,43.7596,-71.6902,y11,Plymouth State University;NH,Grafton,43.7596,-71.6902,y11,Plymouth State University
+Plimot|NH,Grafton,43.7596,-71.6902,y11,Plymouth State University;NH,Grafton,43.7596,-71.6902,y11,Plymouth State University;NH,Grafton,43.7596,-71.6902,y11,Plymouth State University;NH,Grafton,43.7596,-71.6902,y11,Plymouth State University
+PLU|WA,Pierce,47.1452,-122.4404,y11,Pacific Lutheran University;WA,Pierce,47.1452,-122.4404,y11,Pacific Lutheran University;WA,Pierce,47.1452,-122.4404,y11,Pacific Lutheran University;WA,Pierce,47.1452,-122.4404,y11,Pacific Lutheran University
+Pleasant Ridge School|VA,Virginia Beach (city),36.6828,-76.0225,z9;VA,Virginia Beach (city),36.6828,-76.0225,z9;VA,Virginia Beach (city),36.6828,-76.0225,z9

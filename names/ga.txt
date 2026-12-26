@@ -85,7 +85,7 @@ Gainey Ranch|AZ,Maricopa,33.5712,-111.9174,0
 Gaineys Acres|FL,Hillsborough,28.1072,-82.1476,0
 Gaineys Place|NC,Hoke,34.9552,-79.3453,0
 Gaino|AL,Barbour,31.8413,-85.3441,0
-Gainsboro|AR,Independence,35.7967,-91.5315,0
+Gainsboro|AR,Independence,35.7967,-91.5315,0;VA,Roanoke (city),37.2767,-79.9431,z9;VA,Roanoke (city),37.2767,-79.9431,z9;VA,Roanoke (city),37.2767,-79.9431,z9
 Gaither|AR,Boone,36.1437,-93.1668,0;MD,Carroll,39.3615,-76.9930,0;MO,Lawrence,37.1531,-93.8849,x
 Gaither Farm Estates|MD,Howard,39.2379,-76.8966,0
 Gaither Heights|MD,Carroll,39.3668,-76.9953,0
@@ -101,7 +101,7 @@ Galata|MT,Toole,48.4755,-111.3522,0
 Galatea|CO,Kiowa,38.5044,-103.0246,0;OH,Wood,41.1778,-83.6447,0
 Galatia|IL,Saline,37.8406,-88.6092,10;KS,Barton,38.6417,-98.9587,6;NC,Northampton,36.4715,-77.3025,0;NY,Cortland,42.4853,-76.0313,0
 Galavon|SC,Dillon,34.4974,-79.4520,0
-Galax|VA,Galax (city),36.6612,-80.9240,13
+Galax|VA,Galax (city),36.6612,-80.9240,13;VA,Galax (city),36.6626,-80.9247,z9;VA,Galax (city),36.6626,-80.9247,z9;VA,Galax (city),36.6626,-80.9247,z9
 Galaxy|SC,Richland,33.9743,-80.9243,0
 Galaxy Acres|OH,Hamilton,39.2409,-84.5811,0
 Galaxy Heights|TN,Hamilton,35.1262,-85.2583,0
@@ -410,7 +410,7 @@ Garland|AL,Butler,31.5566,-86.8233,0;AR,Miller,33.3629,-93.7099,8;GA,Lumpkin,34.
 Garland Acres|NC,Orange,36.0368,-79.1256,0;TN,Washington,36.2965,-82.3365,0
 Garland City|CO,Costilla,37.4525,-105.3422,x
 Garland County|AR,,34.577,-93.150,c
-Garland Hill|VA,Lynchburg (city),37.4171,-79.1539,0
+Garland Hill|VA,Lynchburg (city),37.4171,-79.1539,0;VA,Lynchburg (city),37.4176,-79.1506,z9;VA,Lynchburg (city),37.4176,-79.1506,z9;VA,Lynchburg (city),37.4176,-79.1506,z9
 Garland Park|MD,Anne Arundel,39.1879,-76.6458,0
 Garland Springs|AR,Faulkner,35.2276,-92.1529,0
 Garland Village|MI,Montmorency,44.8595,-84.3031,0
@@ -452,7 +452,7 @@ Garrards Crossing|GA,Cobb,34.0362,-84.4088,0
 Garrattsville|NY,Otsego,42.6473,-75.1718,10
 Garren Hill|NC,Moore,35.1874,-79.5020,0
 Garretson|SD,Minnehaha,43.7175,-96.5028,10
-Garrett|AR,Johnson,35.4056,-93.3596,0;IL,Douglas,39.7986,-88.4242,7;IN,DeKalb,41.3495,-85.1355,13;KY,Floyd,37.4798,-82.8316,0;KY,McCracken,36.9702,-88.5926,x;KY,Meade,37.8978,-86.1130,0;MO,Callaway,38.8000,-91.6488,x;PA,Somerset,39.8631,-79.0581,9;TN,Decatur,35.6020,-88.1761,0;TX,Ellis,32.3635,-96.6547,10;WA,Walla Walla,46.0521,-118.4027,11
+Garrett|AR,Johnson,35.4056,-93.3596,0;IL,Douglas,39.7986,-88.4242,7;IN,DeKalb,41.3495,-85.1355,13;KY,Floyd,37.4798,-82.8316,0;KY,McCracken,36.9702,-88.5926,x;KY,Meade,37.8978,-86.1130,0;MO,Callaway,38.8000,-91.6488,x;PA,Somerset,39.8631,-79.0581,9;TN,Decatur,35.6020,-88.1761,0;TX,Ellis,32.3635,-96.6547,10;WA,Walla Walla,46.0521,-118.4027,11;MD,Garrett,39.5605,-79.3429,y8,Garrett College;MD,Garrett,39.5605,-79.3429,y8,Garrett College;MD,Garrett,39.5605,-79.3429,y8,Garrett College;MD,Garrett,39.5605,-79.3429,y8,Garrett College
 Garrett Bridge|AR,Lincoln,33.8670,-91.6551,0
 Garrett County|MD,,39.529,-79.273,c
 Garrett Grove|AR,Lee,34.8007,-91.0829,0
@@ -584,7 +584,7 @@ Gasville|OH,Washington,39.5290,-81.3179,0
 Gatchel|IN,Perry,38.0467,-86.6505,0
 Gatchellville|PA,York,39.7690,-76.4669,0
 Gate|AR,Scott,34.7165,-94.1674,x;OK,Beaver,36.8534,-100.0554,6
-Gate City|AL,Jefferson,33.5479,-86.7267,0;VA,Scott,36.6379,-82.5810,11
+Gate City|AL,Jefferson,33.5479,-86.7267,0;VA,Scott,36.6379,-82.5810,11;VA,Scott,36.6381,-82.5809,z9;VA,Scott,36.6381,-82.5809,z9;VA,Scott,36.6381,-82.5809,z9
 Gate City Acres Colonia|TX,Hidalgo,26.3003,-98.1364,0
 Gate House Farms|VA,James City,37.2286,-76.7550,0
 Gate Place|CA,Plumas,39.9291,-120.5777,0
@@ -693,3 +693,28 @@ Gazil|WV,Kanawha,38.3848,-81.3204,x
 Gazley|OR,Douglas,42.9535,-123.2428,0
 Gazzam|PA,Clearfield,40.8670,-78.5742,0
 Gazzaville|RI,Providence,41.9398,-71.6467,0
+Gadsden State Community College|AL,Etowah,33.9940,-85.9914,y13;AL,Etowah,33.9940,-85.9914,y13;AL,Etowah,33.9940,-85.9914,y13;AL,Etowah,33.9940,-85.9914,y13
+Gadsden State|AL,Etowah,33.9940,-85.9914,y13,Gadsden State Community College;AL,Etowah,33.9940,-85.9914,y13,Gadsden State Community College;AL,Etowah,33.9940,-85.9914,y13,Gadsden State Community College;AL,Etowah,33.9940,-85.9914,y13,Gadsden State Community College
+Gadsden Community College|AL,Etowah,33.9940,-85.9914,y13,Gadsden State Community College;AL,Etowah,33.9940,-85.9914,y13,Gadsden State Community College;AL,Etowah,33.9940,-85.9914,y13,Gadsden State Community College;AL,Etowah,33.9940,-85.9914,y13,Gadsden State Community College
+GateWay Community College|AZ,Maricopa,33.4497,-111.9971,y13;AZ,Maricopa,33.4497,-111.9971,y13;AZ,Maricopa,33.4497,-111.9971,y13;AZ,Maricopa,33.4497,-111.9971,y13
+Gavilan College|CA,Santa Clara,36.9726,-121.5698,y13;CA,Santa Clara,36.9726,-121.5698,y13;CA,Santa Clara,36.9726,-121.5698,y13;CA,Santa Clara,36.9726,-121.5698,y13
+Gallaudet University|DC,District of Columbia,38.9074,-76.9937,y11;DC,District of Columbia,38.9074,-76.9937,y11;DC,District of Columbia,38.9074,-76.9937,y11;DC,District of Columbia,38.9074,-76.9937,y11
+Garrett-Evangelical Theological Seminary|IL,Cook,42.0562,-87.6755,y8;IL,Cook,42.0562,-87.6755,y8;IL,Cook,42.0562,-87.6755,y8;IL,Cook,42.0562,-87.6755,y8
+Garden City Community College|KS,Finney,37.9705,-100.8492,y11;KS,Finney,37.9705,-100.8492,y11;KS,Finney,37.9705,-100.8492,y11;KS,Finney,37.9705,-100.8492,y11
+Gateway Community and Technical College|KY,Boone,38.9606,-84.6335,y13;KY,Boone,38.9606,-84.6335,y13;KY,Boone,38.9606,-84.6335,y13;KY,Boone,38.9606,-84.6335,y13
+Garrett College|MD,Garrett,39.5605,-79.3429,y8;MD,Garrett,39.5605,-79.3429,y8;MD,Garrett,39.5605,-79.3429,y8;MD,Garrett,39.5605,-79.3429,y8
+Garrett Community College|MD,Garrett,39.5605,-79.3429,y8,Garrett College;MD,Garrett,39.5605,-79.3429,y8,Garrett College;MD,Garrett,39.5605,-79.3429,y8,Garrett College;MD,Garrett,39.5605,-79.3429,y8,Garrett College
+Gardner-Webb University|NC,Cleveland,35.2473,-81.6681,y11;NC,Cleveland,35.2473,-81.6681,y11;NC,Cleveland,35.2473,-81.6681,y11;NC,Cleveland,35.2473,-81.6681,y11
+Gaston College|NC,Gaston,35.3120,-81.1885,y13;NC,Gaston,35.3120,-81.1885,y13;NC,Gaston,35.3120,-81.1885,y13;NC,Gaston,35.3120,-81.1885,y13
+Gannon University|PA,Erie,42.1284,-80.0872,y11;PA,Erie,42.1284,-80.0872,y11;PA,Erie,42.1284,-80.0872,y11;PA,Erie,42.1284,-80.0872,y11
+Galveston College|TX,Galveston,29.2847,-94.8077,y11;TX,Galveston,29.2847,-94.8077,y11;TX,Galveston,29.2847,-94.8077,y11;TX,Galveston,29.2847,-94.8077,y11
+Gateway Technical College|WI,Kenosha,42.6057,-87.8467,y14;WI,Kenosha,42.6057,-87.8467,y14;WI,Kenosha,42.6057,-87.8467,y14;WI,Kenosha,42.6057,-87.8467,y14
+Gansevoort Market|NY,New York,40.7403,-74.0068,z9;NY,New York,40.7411,-74.0070,z9;NY,New York,40.7411,-74.0070,z9;NY,New York,40.7411,-74.0070,z9
+Gaslamp Quarter|CA,San Diego,32.7116,-117.1601,z9;CA,San Diego,32.7116,-117.1601,z9;CA,San Diego,32.7116,-117.1601,z9
+Gasquet Ranger Station|CA,Del Norte,41.8451,-123.9654,z9;CA,Del Norte,41.8451,-123.9654,z9;CA,Del Norte,41.8451,-123.9654,z9
+Gallaudet College|DC,District of Columbia,38.9062,-76.9972,z9;DC,District of Columbia,38.9062,-76.9972,z9;DC,District of Columbia,38.9062,-76.9972,z9
+Gasparilla Inn|FL,Lee,26.7517,-82.2603,z9;FL,Lee,26.7517,-82.2603,z9;FL,Lee,26.7517,-82.2603,z9
+Gansevoort-Bellamy|NY,Oneida,43.2131,-75.4555,z9;NY,Oneida,43.2131,-75.4555,z9;NY,Oneida,43.2131,-75.4555,z9
+Garment Center|NY,New York,40.7548,-73.9894,z9;NY,New York,40.7548,-73.9894,z9;NY,New York,40.7548,-73.9894,z9
+Garrison Landing|NY,Putnam,41.3832,-73.9472,z9;NY,Putnam,41.3832,-73.9472,z9;NY,Putnam,41.3832,-73.9472,z9
+Galax Commericial|VA,Galax (city),36.6615,-80.9245,z9;VA,Galax (city),36.6615,-80.9245,z9;VA,Galax (city),36.6615,-80.9245,z9

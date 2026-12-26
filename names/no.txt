@@ -342,7 +342,7 @@ North Bay Shore|NY,Suffolk,40.7362,-73.2626,11
 North Bay Street Heights|FL,Hillsborough,27.9830,-82.4447,0
 North Bay Terraces|CA,San Diego,32.6992,-117.0448,0
 North Bay Village|FL,Miami-Dade,25.8462,-80.1539,13
-North Beach|CA,San Francisco,37.8058,-122.4122,0;FL,Indian River,27.7884,-80.4142,0;MD,Calvert,38.7073,-76.5311,11;NH,Rockingham,42.9340,-70.7984,0;NJ,Ocean,39.6793,-74.1512,0;NY,Queens,40.7659,-73.8760,0;OR,Lane,43.8935,-124.1101,0;TX,Nueces,27.8211,-97.3903,0;WA,King,47.6959,-122.3915,0;WA,Skagit,48.5726,-122.6302,0
+North Beach|CA,San Francisco,37.8058,-122.4122,0;FL,Indian River,27.7884,-80.4142,0;MD,Calvert,38.7073,-76.5311,11;NH,Rockingham,42.9340,-70.7984,0;NJ,Ocean,39.6793,-74.1512,0;NY,Queens,40.7659,-73.8760,0;OR,Lane,43.8935,-124.1101,0;TX,Nueces,27.8211,-97.3903,0;WA,King,47.6959,-122.3915,0;WA,Skagit,48.5726,-122.6302,0;CA,Orange,33.4278,-117.6314,z9;CA,Orange,33.4278,-117.6314,z9;CA,Orange,33.4278,-117.6314,z9
 North Beach Haven|NJ,Ocean,39.5732,-74.2315,10
 North Beach Park|MD,Anne Arundel,38.7157,-76.5288,0
 North Beauty Heights|FL,Hillsborough,27.9856,-82.4337,0
@@ -385,7 +385,7 @@ North Bingham|PA,Potter,41.9873,-77.7617,0
 North Birmingham|AL,Jefferson,33.5537,-86.8189,0
 North Blandford|MA,Hampden,42.2104,-72.9815,0
 North Blendon|MI,Ottawa,42.9289,-85.9623,0
-North Blenheim|NY,Schoharie,42.4709,-74.4454,8
+North Blenheim|NY,Schoharie,42.4709,-74.4454,8;NY,Schoharie,42.4703,-74.4505,z9;NY,Schoharie,42.4703,-74.4505,z9;NY,Schoharie,42.4703,-74.4505,z9
 North Bloomfield|CA,Nevada,39.3682,-120.8994,0;CT,Capitol,41.8862,-72.7465,0;NY,Ontario,42.9409,-77.5769,0;OH,Trumbull,41.4642,-80.8684,0;WI,Walworth,42.5745,-88.3551,0
 North Bluff|MD,Cecil,39.5012,-75.9158,0
 North Bolton|NY,Warren,43.6017,-73.6543,0
@@ -456,12 +456,12 @@ North Cazenovia|NY,Madison,42.9920,-75.8702,0
 North Cedar|IA,Black Hawk,42.5547,-92.4557,0
 North Center|IL,Cook,41.9539,-87.6789,0;MS,Attala,33.2696,-89.5904,x
 North Centerville|NJ,Monmouth,40.4251,-74.1607,0
-North Central|PA,Philadelphia,39.9751,-75.1630,0
+North Central|PA,Philadelphia,39.9751,-75.1630,0;IL,DuPage,41.7758,-88.1428,y11,North Central College;IL,DuPage,41.7758,-88.1428,y11,North Central College;IL,DuPage,41.7758,-88.1428,y11,North Central College;IL,DuPage,41.7758,-88.1428,y11,North Central College
 North Centre|PA,Columbia,41.0756,-76.3797,0
 North Charleroi|PA,Washington,40.1512,-79.9075,10
 North Charleston|SC,Charleston,32.8546,-79.9748,17;WV,Kanawha,38.3743,-81.6843,0
 North Charlestown|NH,Sullivan,43.3084,-72.3870,0
-North Charlotte|NC,Mecklenburg,35.2418,-80.8017,0
+North Charlotte|NC,Mecklenburg,35.2418,-80.8017,0;NC,Mecklenburg,35.2463,-80.8049,z9;NC,Mecklenburg,35.2463,-80.8049,z9;NC,Mecklenburg,35.2463,-80.8049,z9;NC,Mecklenburg,35.2463,-80.8049,z9
 North Chase|PA,Delaware,39.8451,-75.5264,0
 North Chatham|MA,Barnstable,41.7015,-69.9536,0;NH,Carroll,44.2423,-71.0167,0;NY,Columbia,42.4720,-73.6318,0
 North Chattanooga|TN,Hamilton,35.0626,-85.3088,0
@@ -479,7 +479,7 @@ North Chillicothe|IL,Peoria,40.9309,-89.5015,0
 North Chittenango|NY,Madison,43.0812,-75.8727,0
 North Chittenden|VT,Rutland,43.7403,-72.9759,0
 North Church Corner|NY,Oswego,43.5053,-76.2319,0
-North City|IL,Franklin,37.9912,-89.0639,9;WA,King,47.7557,-122.3135,0
+North City|IL,Franklin,37.9912,-89.0639,9;WA,King,47.7557,-122.3135,0;FL,St. Johns,29.9015,-81.3181,z9;FL,St. Johns,29.9015,-81.3181,z9;FL,St. Johns,29.9015,-81.3181,z9
 North Clairemont|CA,San Diego,32.8328,-117.2000,0
 North Clarendon|VT,Rutland,43.5667,-72.9654,10
 North Clayton|GA,Clayton,33.5821,-84.3033,0;WI,Crawford,43.3808,-90.7096,0
@@ -539,7 +539,7 @@ North Cushing|ME,Knox,44.0390,-69.2106,0
 North Cutler|ME,Washington,44.6692,-67.2594,0
 North Dadeville|AL,Tallapoosa,32.8576,-85.7727,0
 North Dana|MA,Worcester,42.4556,-72.2787,x
-North Danville|NH,Rockingham,42.9456,-71.1134,0;VT,Caledonia,44.4589,-72.0940,0
+North Danville|NH,Rockingham,42.9456,-71.1134,0;VT,Caledonia,44.4589,-72.0940,0;VA,Pittsylvania,36.5976,-79.3845,z9;VA,Pittsylvania,36.5976,-79.3845,z9;VA,Pittsylvania,36.5976,-79.3845,z9
 North Dardanelle|AR,Pope,35.2295,-93.1413,0
 North Darien|NY,Genesee,42.9236,-78.3539,0
 North Dartmouth|MA,Bristol,41.6390,-70.9703,0
@@ -596,7 +596,7 @@ North Elm|TX,Milam,30.9324,-97.0483,0
 North Elmore|AL,Elmore,32.5565,-86.3191,0
 North Elsinore|CA,Riverside,33.6900,-117.3392,0
 North Emporia|VA,Emporia (city),36.6938,-77.5358,0
-North End|CT,Capitol,41.6168,-72.8712,0;GA,Glynn,31.2583,-81.4373,0;LA,St. Tammany,30.2905,-89.7828,0;MA,Hampden,42.1134,-72.6037,0;MA,Suffolk,42.3651,-71.0545,0;SC,Berkeley,33.4293,-79.9151,x;UT,Salt Lake,40.7791,-111.8783,0;VA,Virginia Beach (city),36.5671,-75.9241,x
+North End|CT,Capitol,41.6168,-72.8712,0;GA,Glynn,31.2583,-81.4373,0;LA,St. Tammany,30.2905,-89.7828,0;MA,Hampden,42.1134,-72.6037,0;MA,Suffolk,42.3651,-71.0545,0;SC,Berkeley,33.4293,-79.9151,x;UT,Salt Lake,40.7791,-111.8783,0;VA,Virginia Beach (city),36.5671,-75.9241,x;VA,Newport News (city),37.0007,-76.4414,z9;VA,Newport News (city),37.0007,-76.4414,z9;VA,Newport News (city),37.0007,-76.4414,z9
 North End Terrace|FL,Hillsborough,28.0613,-82.5314,0
 North Englewood|IL,Cook,41.7459,-87.6417,0
 North English|IA,Iowa,41.5139,-92.0763,10
@@ -1153,7 +1153,7 @@ North Sherman Junction|TX,Grayson,33.6621,-96.5905,0
 North Sherman Way|CA,Los Angeles,34.2006,-118.4492,0
 North Sherwood Forest|LA,East Baton Rouge,30.4552,-91.0534,0;MD,Montgomery,39.0929,-77.0147,0
 North Shirley|MA,Middlesex,42.5848,-71.6467,0
-North Shore|CA,Riverside,33.5146,-115.9110,13;CA,San Bernardino,34.2681,-117.1842,0;FL,Duval,30.3844,-81.6568,0;FL,Hillsborough,27.9307,-82.4836,0;IL,McHenry,42.2400,-88.3615,0;LA,St. Tammany,30.2177,-89.8209,0;MD,Anne Arundel,39.0904,-76.4761,0;MD,Frederick,39.4140,-77.3136,0;MN,Todd,45.8027,-94.7381,0;NC,Randolph,35.7279,-79.7923,0;NC,Wake,35.8413,-78.5883,0;NE,Dakota,42.4405,-96.4417,0;PA,Allegheny,40.4473,-80.0128,0;SD,Codington,44.9486,-97.2067,0;TX,Harris,30.0266,-95.2233,0;VA,Franklin,37.0821,-79.6584,13;WI,Jefferson,42.9111,-88.9204,0
+North Shore|CA,Riverside,33.5146,-115.9110,13;CA,San Bernardino,34.2681,-117.1842,0;FL,Duval,30.3844,-81.6568,0;FL,Hillsborough,27.9307,-82.4836,0;IL,McHenry,42.2400,-88.3615,0;LA,St. Tammany,30.2177,-89.8209,0;MD,Anne Arundel,39.0904,-76.4761,0;MD,Frederick,39.4140,-77.3136,0;MN,Todd,45.8027,-94.7381,0;NC,Randolph,35.7279,-79.7923,0;NC,Wake,35.8413,-78.5883,0;NE,Dakota,42.4405,-96.4417,0;PA,Allegheny,40.4473,-80.0128,0;SD,Codington,44.9486,-97.2067,0;TX,Harris,30.0266,-95.2233,0;VA,Franklin,37.0821,-79.6584,13;WI,Jefferson,42.9111,-88.9204,0;FL,Pinellas,27.7884,-82.6326,z9;FL,Miami-Dade,25.8664,-80.1242,z9;FL,Pinellas,27.7884,-82.6326,z9;FL,Miami-Dade,25.8664,-80.1242,z9;FL,Pinellas,27.7884,-82.6326,z9;FL,Miami-Dade,25.8664,-80.1242,z9
 North Shore Acres|TX,Travis,30.4152,-97.9628,0
 North Shore Beach|LA,St. Tammany,30.2249,-89.8465,0
 North Shore Cottage Area|OH,Tuscarawas,40.5331,-81.2807,0
@@ -1170,7 +1170,7 @@ North Sioux City|SD,Union,42.5272,-96.4831,12
 North Skyline View|PA,Dauphin,40.3434,-76.7239,0
 North Slappy Heights|GA,Dougherty,31.5982,-84.1782,0
 North Slidell|LA,St. Tammany,30.3046,-89.7781,0
-North Smithfield|RI,Providence,41.9668,-71.5495,0
+North Smithfield|RI,Providence,41.9668,-71.5495,0;NC,Johnston,35.5139,-78.3443,z9;NC,Johnston,35.5139,-78.3443,z9;NC,Johnston,35.5139,-78.3443,z9;NC,Johnston,35.5139,-78.3443,z9
 North Sobol|OK,Pushmataha,34.1859,-95.2386,0
 North Soddy|TN,Hamilton,35.2837,-85.1294,0
 North Solon|OH,Cuyahoga,41.4242,-81.4804,0
@@ -1384,7 +1384,7 @@ Northcut|MO,Washington,38.1225,-90.9662,0
 Northcutt|GA,Gilmer,34.7304,-84.4305,0;KY,Grant,38.7273,-84.5566,0
 Northcutts Cove|TN,Grundy,35.5045,-85.7533,0
 Northdale|AL,Pike,31.8190,-85.9744,0;CO,Dolores,37.8094,-109.0168,0;FL,Hillsborough,28.0939,-82.5056,12;LA,East Baton Rouge,30.4649,-91.1715,0;MN,Anoka,45.1786,-93.2802,0
-Northeast|NY,Dutchess,41.9168,-73.5662,0;PA,Tioga,41.8142,-77.0764,0
+Northeast|NY,Dutchess,41.9168,-73.5662,0;PA,Tioga,41.8142,-77.0764,0;AL,Jackson,34.5455,-85.9117,y11,Northeast Alabama Community College;CO,Logan,40.6372,-103.1973,y11,Northeastern Junior College;NE,Madison,42.0486,-97.3966,y13,Northeast Community College;AL,Jackson,34.5455,-85.9117,y11,Northeast Alabama Community College;CO,Logan,40.6372,-103.1973,y11,Northeastern Junior College;NE,Madison,42.0486,-97.3966,y13,Northeast Community College;AL,Jackson,34.5455,-85.9117,y11,Northeast Alabama Community College;CO,Logan,40.6372,-103.1973,y11,Northeastern Junior College;NE,Madison,42.0486,-97.3966,y13,Northeast Community College;AL,Jackson,34.5455,-85.9117,y11,Northeast Alabama Community College;CO,Logan,40.6372,-103.1973,y11,Northeastern Junior College;NE,Madison,42.0486,-97.3966,y13,Northeast Community College
 Northeast Boundary|DC,District of Columbia,38.8926,-76.9164,0
 Northeast Center|NY,Dutchess,41.9318,-73.5340,0
 Northeast Harbor|ME,Hancock,44.2942,-68.2897,9
@@ -1396,7 +1396,7 @@ Northeim|WI,Manitowoc,43.9942,-87.6987,0
 Northend|GA,Dougherty,31.5796,-84.1402,0
 Northend Addition|GA,Dougherty,31.5974,-84.1580,0
 Northerly|VA,Charlottesville (city),38.0632,-78.4956,0
-Northern|KY,Floyd,37.5079,-82.8154,0
+Northern|KY,Floyd,37.5079,-82.8154,0;OH,Hardin,40.7662,-83.8274,y11,Ohio Northern University;OH,Hardin,40.7662,-83.8274,y11,Ohio Northern University;OH,Hardin,40.7662,-83.8274,y11,Ohio Northern University;OH,Hardin,40.7662,-83.8274,y11,Ohio Northern University
 Northern Acres Colonia|TX,Hidalgo,26.1992,-97.9942,0
 Northern Beach|IN,Hamilton,39.9556,-86.0705,0
 Northern Cambria|PA,Cambria,40.6592,-78.7817,12
@@ -1431,7 +1431,7 @@ Northington Estates|TX,Harris,29.8934,-95.3095,0
 Northlake|GA,Bulloch,32.4755,-81.7848,0;GA,Hall,34.3626,-83.8293,0;IL,Cook,41.9173,-87.8956,14;SC,Anderson,34.5662,-82.6840,11;TX,Denton,33.1273,-97.2656,13
 Northlake Village|FL,Hillsborough,28.0990,-82.6006,0
 Northlakes|NC,Caldwell,35.7818,-81.3751,10
-Northland|KY,Fayette,38.0656,-84.4794,0;MI,Marquette,46.0730,-87.5957,0;WI,Waupaca,44.5950,-89.2079,0
+Northland|KY,Fayette,38.0656,-84.4794,0;MI,Marquette,46.0730,-87.5957,0;WI,Waupaca,44.5950,-89.2079,0;MN,Pennington,48.1250,-96.1624,y11,Northland Community and Technical College;MN,Pennington,48.1250,-96.1624,y11,Northland Community and Technical College;MN,Pennington,48.1250,-96.1624,y11,Northland Community and Technical College;MN,Pennington,48.1250,-96.1624,y11,Northland Community and Technical College
 Northland Shopping Center|TX,Harris,30.0485,-95.3884,0
 Northline|WI,St. Croix,44.9891,-92.7152,0
 Northline Terrace|TX,Harris,29.8924,-95.4035,0
@@ -1464,7 +1464,7 @@ Northshore Development|SD,Yankton,42.8667,-97.5281,0
 Northshore Estates|TN,Hamilton,35.1162,-85.2122,0
 Northshore Hills|TN,Hamilton,35.1262,-85.1983,0
 Northshore Woods|TN,Knox,35.8962,-84.0263,0
-Northside|AL,Etowah,34.0345,-85.9769,0;GA,Dougherty,31.6107,-84.1735,0;MA,Worcester,42.1648,-71.9531,0;NC,Davidson,35.8571,-80.2678,0;NC,Wake,35.8132,-78.6311,0;NC,Wilson,35.7685,-77.8986,0;TX,Wilbarger,34.3048,-99.2979,0;VA,Norfolk (city),36.9329,-76.2536,0;VA,Roanoke (city),37.2807,-79.9442,0
+Northside|AL,Etowah,34.0345,-85.9769,0;GA,Dougherty,31.6107,-84.1735,0;MA,Worcester,42.1648,-71.9531,0;NC,Davidson,35.8571,-80.2678,0;NC,Wake,35.8132,-78.6311,0;NC,Wilson,35.7685,-77.8986,0;TX,Wilbarger,34.3048,-99.2979,0;VA,Norfolk (city),36.9329,-76.2536,0;VA,Roanoke (city),37.2807,-79.9442,0;NC,Pasquotank,36.3050,-76.2214,z9;NC,Pasquotank,36.3050,-76.2214,z9;NY,Saratoga,42.7850,-73.6923,z9;NC,Pasquotank,36.3050,-76.2214,z9;NY,Saratoga,42.7850,-73.6923,z9;NC,Pasquotank,36.3050,-76.2214,z9;NY,Saratoga,42.7850,-73.6923,z9
 Northside Acres|AL,Madison,34.8118,-86.6547,0
 Northside Estates|TN,Montgomery,36.5687,-87.3686,0
 Northside Gardens|NC,Davidson,35.8565,-80.2628,0
@@ -1486,10 +1486,10 @@ Northview Court|MN,McLeod,44.9064,-94.3817,0
 Northview Heights|PA,Allegheny,40.4784,-80.0006,0
 Northview Hills|FL,Hillsborough,27.9871,-82.4022,0
 Northview Terrace|FL,Hillsborough,27.9987,-82.4095,0
-Northville|CT,Western Connecticut,41.6293,-73.3932,0;IL,LaSalle,41.5634,-88.7054,0;MA,Plymouth,42.0604,-70.9273,0;MA,Worcester,42.2931,-71.8092,x;MI,Wayne,42.4311,-83.4833,13;NJ,Cumberland,39.5112,-75.2044,0;NY,Fulton,43.2256,-74.1721,10;NY,Suffolk,40.9701,-72.6190,12;OH,Champaign,40.1820,-83.8122,0;SD,Spink,45.1555,-98.5793,7
+Northville|CT,Western Connecticut,41.6293,-73.3932,0;IL,LaSalle,41.5634,-88.7054,0;MA,Plymouth,42.0604,-70.9273,0;MA,Worcester,42.2931,-71.8092,x;MI,Wayne,42.4311,-83.4833,13;NJ,Cumberland,39.5112,-75.2044,0;NY,Fulton,43.2256,-74.1721,10;NY,Suffolk,40.9701,-72.6190,12;OH,Champaign,40.1820,-83.8122,0;SD,Spink,45.1555,-98.5793,7;NY,Fulton,43.2244,-74.1735,z9;NY,Fulton,43.2244,-74.1735,z9;NY,Fulton,43.2244,-74.1735,z9
 Northvue|PA,Butler,40.9206,-79.9320,0
 Northway|IL,Cook,42.1175,-87.8589,0
-Northwest|NC,Brunswick,34.3129,-78.1611,10;OH,Williams,41.6917,-84.7333,0;PA,Tioga,41.8126,-77.0764,0;VA,Chesapeake (city),36.5615,-76.2010,0
+Northwest|NC,Brunswick,34.3129,-78.1611,10;OH,Williams,41.6917,-84.7333,0;PA,Tioga,41.8126,-77.0764,0;VA,Chesapeake (city),36.5615,-76.2010,0;KS,Sherman,39.3464,-101.7002,y8,Fort Hays State University-Northwest Kansas Technical College;MO,Nodaway,40.3517,-94.8833,y13,Northwest Missouri State University;KS,Sherman,39.3464,-101.7002,y8,Fort Hays State University-Northwest Kansas Technical College;MO,Nodaway,40.3517,-94.8833,y13,Northwest Missouri State University;FL,Palm Beach,26.7195,-80.0593,z9;KS,Sherman,39.3464,-101.7002,y8,Fort Hays State University-Northwest Kansas Technical College;MO,Nodaway,40.3517,-94.8833,y13,Northwest Missouri State University;FL,Palm Beach,26.7195,-80.0593,z9;KS,Sherman,39.3464,-101.7002,y8,Fort Hays State University-Northwest Kansas Technical College;MO,Nodaway,40.3517,-94.8833,y13,Northwest Missouri State University;FL,Palm Beach,26.7195,-80.0593,z9
 Northwest Acres|TN,Bradley,35.2437,-84.8763,0
 Northwest Bethel|ME,Oxford,44.4228,-70.8445,0
 Northwest Corners|NY,Chenango,42.6295,-75.7735,0
@@ -1576,7 +1576,7 @@ Norwegian Grove|MN,Otter Tail,46.6091,-96.2206,0
 Norwegian Settlement|MT,Sweet Grass,46.1083,-109.9757,x
 Norwell|MA,Plymouth,42.1618,-70.7939,0
 Norwell Homes|MA,Plymouth,42.1723,-70.8717,0
-Norwich|CT,Southeastern Connecticut,41.5243,-72.0759,15;GA,Taylor,32.5365,-84.4444,0;IA,Page,40.7425,-95.2567,0;KS,Kingman,37.4572,-97.8489,9;MA,Hampshire,42.2890,-72.8384,0;ND,McHenry,48.2464,-100.9890,0;NY,Chenango,42.5312,-75.5235,13;OH,Muskingum,39.9851,-81.7915,7;PA,McKean,41.6595,-78.3733,0;VT,Windsor,43.7153,-72.3079,10
+Norwich|CT,Southeastern Connecticut,41.5243,-72.0759,15;GA,Taylor,32.5365,-84.4444,0;IA,Page,40.7425,-95.2567,0;KS,Kingman,37.4572,-97.8489,9;MA,Hampshire,42.2890,-72.8384,0;ND,McHenry,48.2464,-100.9890,0;NY,Chenango,42.5312,-75.5235,13;OH,Muskingum,39.9851,-81.7915,7;PA,McKean,41.6595,-78.3733,0;VT,Windsor,43.7153,-72.3079,10;VA,Roanoke (city),37.2715,-79.9796,z9;VA,Roanoke (city),37.2715,-79.9796,z9;VA,Roanoke (city),37.2715,-79.9796,z9
 Norwich Acres|MD,Anne Arundel,39.0896,-76.5014,0
 Norwich Bridge|MA,Hampshire,42.2481,-72.8690,0
 Norwich Corners|NY,Herkimer,43.0145,-75.2121,0
@@ -1590,7 +1590,7 @@ Norwood Heights|MD,Baltimore (city),39.2757,-76.6900,0;OH,Hamilton,39.1751,-84.4
 Norwood Hills|VA,Stafford,38.4905,-77.6042,0
 Norwood Hollow|NC,Avery,36.1348,-81.8493,0
 Norwood Knolls|MD,Montgomery,39.1084,-77.0099,0
-Norwood Park|MD,Baltimore,39.2729,-76.5225,0;VA,Danville (city),36.6254,-79.3814,0
+Norwood Park|MD,Baltimore,39.2729,-76.5225,0;VA,Danville (city),36.6254,-79.3814,0;NC,Buncombe,35.6155,-82.5522,z9;NC,Buncombe,35.6155,-82.5522,z9;NC,Buncombe,35.6155,-82.5522,z9;NC,Buncombe,35.6155,-82.5522,z9
 Norwood Village|MD,Montgomery,39.1193,-77.0386,0;WA,King,47.5890,-122.1704,0
 Norwood Young America|MN,Carver,44.7736,-93.9216,12
 Norwoodville|AR,Sevier,33.9501,-94.3219,0;IA,Polk,41.6439,-93.5610,0
@@ -1622,7 +1622,7 @@ Notleys Landing|CA,Monterey,36.3983,-121.9036,0
 Notnac|LA,Tensas,32.1032,-91.2023,0
 Notom|UT,Wayne,38.2333,-111.1185,0
 Notown|VT,Windsor,43.6951,-72.7182,0
-Notre Dame|IL,St. Clair,38.5556,-90.0376,0;IN,St. Joseph,41.7003,-86.2387,10;ME,Aroostook,47.2545,-68.0653,0
+Notre Dame|IL,St. Clair,38.5556,-90.0376,0;IN,St. Joseph,41.7003,-86.2387,10;ME,Aroostook,47.2545,-68.0653,0;IN,St. Joseph,41.7031,-86.2390,y14,University of Notre Dame;IN,St. Joseph,41.7031,-86.2390,y14,University of Notre Dame;IN,St. Joseph,41.7031,-86.2390,y14,University of Notre Dame;IN,St. Joseph,41.7031,-86.2390,y14,University of Notre Dame
 Notre Dame Hills|PA,Lehigh,40.6395,-75.4224,0
 Notrees|TX,Ector,31.9173,-102.7557,0
 Nott|LA,St. Tammany,30.3441,-90.0234,x
@@ -1691,3 +1691,156 @@ Noyes|MN,Kittson,48.9975,-97.2045,0
 Noyes Junction|MN,Polk,47.7947,-96.6056,0
 Noyes Terrace|NH,Rockingham,42.7545,-71.2028,0
 Noyo|CA,Mendocino,39.4282,-123.8033,0
+Northwest Shoals Community College|AL,Colbert,34.7398,-87.6781,y11;AL,Colbert,34.7398,-87.6781,y11;AL,Colbert,34.7398,-87.6781,y11;AL,Colbert,34.7398,-87.6781,y11
+Northeast Alabama Community College|AL,Jackson,34.5455,-85.9117,y11;AL,Jackson,34.5455,-85.9117,y11;AL,Jackson,34.5455,-85.9117,y11;AL,Jackson,34.5455,-85.9117,y11
+Northeast Alabama State Junior College|AL,Jackson,34.5455,-85.9117,y11,Northeast Alabama Community College;AL,Jackson,34.5455,-85.9117,y11,Northeast Alabama Community College;AL,Jackson,34.5455,-85.9117,y11,Northeast Alabama Community College;AL,Jackson,34.5455,-85.9117,y11,Northeast Alabama Community College
+Northeast Alabama State Community College|AL,Jackson,34.5455,-85.9117,y11,Northeast Alabama Community College;AL,Jackson,34.5455,-85.9117,y11,Northeast Alabama Community College;AL,Jackson,34.5455,-85.9117,y11,Northeast Alabama Community College;AL,Jackson,34.5455,-85.9117,y11,Northeast Alabama Community College
+Northern Arizona University|AZ,Coconino,35.1884,-111.6537,y15;AZ,Coconino,35.1884,-111.6537,y15;AZ,Coconino,35.1884,-111.6537,y15;AZ,Coconino,35.1884,-111.6537,y15
+Northland Pioneer College|AZ,Navajo,34.9303,-110.1422,y11;AZ,Navajo,34.9303,-110.1422,y11;AZ,Navajo,34.9303,-110.1422,y11;AZ,Navajo,34.9303,-110.1422,y11
+North Arkansas College|AR,Boone,36.2199,-93.0884,y11;AR,Boone,36.2199,-93.0884,y11;AR,Boone,36.2199,-93.0884,y11;AR,Boone,36.2199,-93.0884,y11
+Northark|AR,Boone,36.2199,-93.0884,y11,North Arkansas College;AR,Boone,36.2199,-93.0884,y11,North Arkansas College;AR,Boone,36.2199,-93.0884,y11,North Arkansas College;AR,Boone,36.2199,-93.0884,y11,North Arkansas College
+Northeastern University Oakland|CA,Alameda,37.7814,-122.1823,y8;CA,Alameda,37.7814,-122.1823,y8;CA,Alameda,37.7814,-122.1823,y8;CA,Alameda,37.7814,-122.1823,y8
+Notre Dame de Namur University|CA,San Mateo,37.5171,-122.2848,y8;CA,San Mateo,37.5171,-122.2848,y8;CA,San Mateo,37.5171,-122.2848,y8;CA,San Mateo,37.5171,-122.2848,y8
+Northeastern Junior College|CO,Logan,40.6372,-103.1973,y11;CO,Logan,40.6372,-103.1973,y11;CO,Logan,40.6372,-103.1973,y11;CO,Logan,40.6372,-103.1973,y11
+Northeastern|CO,Logan,40.6372,-103.1973,y11,Northeastern Junior College;CO,Logan,40.6372,-103.1973,y11,Northeastern Junior College;CO,Logan,40.6372,-103.1973,y11,Northeastern Junior College;CO,Logan,40.6372,-103.1973,y11,Northeastern Junior College
+Northeastern Colorado|CO,Logan,40.6372,-103.1973,y11,Northeastern Junior College;CO,Logan,40.6372,-103.1973,y11,Northeastern Junior College;CO,Logan,40.6372,-103.1973,y11,Northeastern Junior College;CO,Logan,40.6372,-103.1973,y11,Northeastern Junior College
+Northeastern Jr Co|CO,Logan,40.6372,-103.1973,y11,Northeastern Junior College;CO,Logan,40.6372,-103.1973,y11,Northeastern Junior College;CO,Logan,40.6372,-103.1973,y11,Northeastern Junior College;CO,Logan,40.6372,-103.1973,y11,Northeastern Junior College
+Northeastern Community College|CO,Logan,40.6372,-103.1973,y11,Northeastern Junior College;CO,Logan,40.6372,-103.1973,y11,Northeastern Junior College;CO,Logan,40.6372,-103.1973,y11,Northeastern Junior College;CO,Logan,40.6372,-103.1973,y11,Northeastern Junior College
+Northeast Jr College|CO,Logan,40.6372,-103.1973,y11,Northeastern Junior College;CO,Logan,40.6372,-103.1973,y11,Northeastern Junior College;CO,Logan,40.6372,-103.1973,y11,Northeastern Junior College;CO,Logan,40.6372,-103.1973,y11,Northeastern Junior College
+Northeastern Sterling|CO,Logan,40.6372,-103.1973,y11,Northeastern Junior College;CO,Logan,40.6372,-103.1973,y11,Northeastern Junior College;CO,Logan,40.6372,-103.1973,y11,Northeastern Junior College;CO,Logan,40.6372,-103.1973,y11,Northeastern Junior College
+Northeastern JC|CO,Logan,40.6372,-103.1973,y11,Northeastern Junior College;CO,Logan,40.6372,-103.1973,y11,Northeastern Junior College;CO,Logan,40.6372,-103.1973,y11,Northeastern Junior College;CO,Logan,40.6372,-103.1973,y11,Northeastern Junior College
+Noles|FL,Leon,30.4431,-84.2951,y15,Florida State University;FL,Leon,30.4431,-84.2951,y15,Florida State University;FL,Leon,30.4431,-84.2951,y15,Florida State University;FL,Leon,30.4431,-84.2951,y15,Florida State University
+North Florida College|FL,Madison,30.4738,-83.4207,y11;FL,Madison,30.4738,-83.4207,y11;FL,Madison,30.4738,-83.4207,y11;FL,Madison,30.4738,-83.4207,y11
+Nova Southeastern University|FL,Broward,26.0823,-80.2499,y15;FL,Broward,26.0823,-80.2499,y15;FL,Broward,26.0823,-80.2499,y15;FL,Broward,26.0823,-80.2499,y15
+Northwest Florida State College|FL,Okaloosa,30.5400,-86.4746,y11;FL,Okaloosa,30.5400,-86.4746,y11;FL,Okaloosa,30.5400,-86.4746,y11;FL,Okaloosa,30.5400,-86.4746,y11
+North Georgia Technical College|GA,Habersham,34.6397,-83.5301,y11;GA,Habersham,34.6397,-83.5301,y11;GA,Habersham,34.6397,-83.5301,y11;GA,Habersham,34.6397,-83.5301,y11
+North Idaho College|ID,Kootenai,47.6757,-116.7989,y11;ID,Kootenai,47.6757,-116.7989,y11;ID,Kootenai,47.6757,-116.7989,y11;ID,Kootenai,47.6757,-116.7989,y11
+Northwest Nazarene University|ID,Canyon,43.5624,-116.5658,y11;ID,Canyon,43.5624,-116.5658,y11;ID,Canyon,43.5624,-116.5658,y11;ID,Canyon,43.5624,-116.5658,y11
+Northwest Nazarene College|ID,Canyon,43.5624,-116.5658,y11,Northwest Nazarene University;ID,Canyon,43.5624,-116.5658,y11,Northwest Nazarene University;ID,Canyon,43.5624,-116.5658,y11,Northwest Nazarene University;ID,Canyon,43.5624,-116.5658,y11,Northwest Nazarene University
+North Central College|IL,DuPage,41.7758,-88.1428,y11;IL,DuPage,41.7758,-88.1428,y11;IL,DuPage,41.7758,-88.1428,y11;IL,DuPage,41.7758,-88.1428,y11
+North Central University|IL,DuPage,41.7758,-88.1428,y11,North Central College;MN,Hennepin,44.9686,-93.2615,y8;IL,DuPage,41.7758,-88.1428,y11,North Central College;MN,Hennepin,44.9686,-93.2615,y8;IL,DuPage,41.7758,-88.1428,y11,North Central College;MN,Hennepin,44.9686,-93.2615,y8;IL,DuPage,41.7758,-88.1428,y11,North Central College;MN,Hennepin,44.9686,-93.2615,y8
+North Park University|IL,Cook,41.9753,-87.7099,y11;IL,Cook,41.9753,-87.7099,y11;IL,Cook,41.9753,-87.7099,y11;IL,Cook,41.9753,-87.7099,y11
+Northern Baptist Theological Seminary|IL,DuPage,41.8091,-88.0562,y8;IL,DuPage,41.8091,-88.0562,y8;IL,DuPage,41.8091,-88.0562,y8;IL,DuPage,41.8091,-88.0562,y8
+Northern Seminary|IL,DuPage,41.8091,-88.0562,y8,Northern Baptist Theological Seminary;IL,DuPage,41.8091,-88.0562,y8,Northern Baptist Theological Seminary;IL,DuPage,41.8091,-88.0562,y8,Northern Baptist Theological Seminary;IL,DuPage,41.8091,-88.0562,y8,Northern Baptist Theological Seminary
+Northern Illinois University|IL,DeKalb,41.9339,-88.7664,y14;IL,DeKalb,41.9339,-88.7664,y14;IL,DeKalb,41.9339,-88.7664,y14;IL,DeKalb,41.9339,-88.7664,y14
+Northwestern University|IL,Cook,42.0504,-87.6799,y15;IL,Cook,42.0504,-87.6799,y15;IL,Cook,42.0504,-87.6799,y15;IL,Cook,42.0504,-87.6799,y15
+Northeastern Illinois University|IL,Cook,41.9804,-87.7190,y13;IL,Cook,41.9804,-87.7190,y13;IL,Cook,41.9804,-87.7190,y13;IL,Cook,41.9804,-87.7190,y13
+North Iowa Area Community College|IA,Cerro Gordo,43.1572,-93.1313,y11;IA,Cerro Gordo,43.1572,-93.1313,y11;IA,Cerro Gordo,43.1572,-93.1313,y11;IA,Cerro Gordo,43.1572,-93.1313,y11
+Northwestern College|IA,Sioux,42.9990,-96.0588,y11;IA,Sioux,42.9990,-96.0588,y11;IA,Sioux,42.9990,-96.0588,y11;IA,Sioux,42.9990,-96.0588,y11
+Northeast Iowa Community College|IA,Winneshiek,43.1752,-91.8671,y11;IA,Winneshiek,43.1752,-91.8671,y11;IA,Winneshiek,43.1752,-91.8671,y11;IA,Winneshiek,43.1752,-91.8671,y11
+Northwest Iowa Community College|IA,O'Brien,43.1847,-95.8806,y11;IA,O'Brien,43.1847,-95.8806,y11;IA,O'Brien,43.1847,-95.8806,y11;IA,O'Brien,43.1847,-95.8806,y11
+Northwest Kansas Technical College|KS,Sherman,39.3464,-101.7002,y8,Fort Hays State University-Northwest Kansas Technical College;KS,Sherman,39.3464,-101.7002,y8,Fort Hays State University-Northwest Kansas Technical College;KS,Sherman,39.3464,-101.7002,y8,Fort Hays State University-Northwest Kansas Technical College;KS,Sherman,39.3464,-101.7002,y8,Fort Hays State University-Northwest Kansas Technical College
+Northwest Tech|KS,Sherman,39.3464,-101.7002,y8,Fort Hays State University-Northwest Kansas Technical College;KS,Sherman,39.3464,-101.7002,y8,Fort Hays State University-Northwest Kansas Technical College;KS,Sherman,39.3464,-101.7002,y8,Fort Hays State University-Northwest Kansas Technical College;KS,Sherman,39.3464,-101.7002,y8,Fort Hays State University-Northwest Kansas Technical College
+Northern Kentucky State Vocational Technical School|KY,Boone,38.9606,-84.6335,y13,Gateway Community and Technical College;KY,Boone,38.9606,-84.6335,y13,Gateway Community and Technical College;KY,Boone,38.9606,-84.6335,y13,Gateway Community and Technical College;KY,Boone,38.9606,-84.6335,y13,Gateway Community and Technical College
+Northern Kentucky Tech|KY,Boone,38.9606,-84.6335,y13,Gateway Community and Technical College;KY,Boone,38.9606,-84.6335,y13,Gateway Community and Technical College;KY,Boone,38.9606,-84.6335,y13,Gateway Community and Technical College;KY,Boone,38.9606,-84.6335,y13,Gateway Community and Technical College
+Northern Kentucky Technical College|KY,Boone,38.9606,-84.6335,y13,Gateway Community and Technical College;KY,Boone,38.9606,-84.6335,y13,Gateway Community and Technical College;KY,Boone,38.9606,-84.6335,y13,Gateway Community and Technical College;KY,Boone,38.9606,-84.6335,y13,Gateway Community and Technical College
+Northern Kentucky Health Occupational Center|KY,Boone,38.9606,-84.6335,y13,Gateway Community and Technical College;KY,Boone,38.9606,-84.6335,y13,Gateway Community and Technical College;KY,Boone,38.9606,-84.6335,y13,Gateway Community and Technical College;KY,Boone,38.9606,-84.6335,y13,Gateway Community and Technical College
+Northern Campbell Tech|KY,Boone,38.9606,-84.6335,y13,Gateway Community and Technical College;KY,Boone,38.9606,-84.6335,y13,Gateway Community and Technical College;KY,Boone,38.9606,-84.6335,y13,Gateway Community and Technical College;KY,Boone,38.9606,-84.6335,y13,Gateway Community and Technical College
+Northern Kentucky Health Technology Center|KY,Boone,38.9606,-84.6335,y13,Gateway Community and Technical College;KY,Boone,38.9606,-84.6335,y13,Gateway Community and Technical College;KY,Boone,38.9606,-84.6335,y13,Gateway Community and Technical College;KY,Boone,38.9606,-84.6335,y13,Gateway Community and Technical College
+Northern Kentucky University|KY,Campbell,39.0297,-84.4635,y14;KY,Campbell,39.0297,-84.4635,y14;KY,Campbell,39.0297,-84.4635,y14;KY,Campbell,39.0297,-84.4635,y14
+NOBTS|LA,Orleans,30.0043,-90.0434,y11,New Orleans Baptist Theological Seminary;LA,Orleans,30.0043,-90.0434,y11,New Orleans Baptist Theological Seminary;LA,Orleans,30.0043,-90.0434,y11,New Orleans Baptist Theological Seminary;LA,Orleans,30.0043,-90.0434,y11,New Orleans Baptist Theological Seminary
+Northwest Louisiana Technical Community College|LA,Webster,32.5860,-93.2630,y11;LA,Webster,32.5860,-93.2630,y11;LA,Webster,32.5860,-93.2630,y11;LA,Webster,32.5860,-93.2630,y11
+Northwest LTCC|LA,Webster,32.5860,-93.2630,y11,Northwest Louisiana Technical Community College;LA,Webster,32.5860,-93.2630,y11,Northwest Louisiana Technical Community College;LA,Webster,32.5860,-93.2630,y11,Northwest Louisiana Technical Community College;LA,Webster,32.5860,-93.2630,y11,Northwest Louisiana Technical Community College
+Northwestern State University of Louisiana|LA,Natchitoches,31.7507,-93.0978,y13;LA,Natchitoches,31.7507,-93.0978,y13;LA,Natchitoches,31.7507,-93.0978,y13;LA,Natchitoches,31.7507,-93.0978,y13
+Northwestern State University|LA,Natchitoches,31.7507,-93.0978,y13,Northwestern State University of Louisiana;LA,Natchitoches,31.7507,-93.0978,y13,Northwestern State University of Louisiana;LA,Natchitoches,31.7507,-93.0978,y13,Northwestern State University of Louisiana;LA,Natchitoches,31.7507,-93.0978,y13,Northwestern State University of Louisiana
+Northwestern|LA,Natchitoches,31.7507,-93.0978,y13,Northwestern State University of Louisiana;MN,Ramsey,45.0337,-93.1678,y11,University of Northwestern at St Paul;LA,Natchitoches,31.7507,-93.0978,y13,Northwestern State University of Louisiana;MN,Ramsey,45.0337,-93.1678,y11,University of Northwestern at St Paul;LA,Natchitoches,31.7507,-93.0978,y13,Northwestern State University of Louisiana;MN,Ramsey,45.0337,-93.1678,y11,University of Northwestern at St Paul;LA,Natchitoches,31.7507,-93.0978,y13,Northwestern State University of Louisiana;MN,Ramsey,45.0337,-93.1678,y11,University of Northwestern at St Paul
+Northshore Technical Community College|LA,St. Tammany,30.3791,-89.8992,y13;LA,St. Tammany,30.3791,-89.8992,y13;LA,St. Tammany,30.3791,-89.8992,y13;LA,St. Tammany,30.3791,-89.8992,y13
+Northshore Technical College-Sullivan Main Campus|LA,St. Tammany,30.3791,-89.8992,y13,Northshore Technical Community College;LA,St. Tammany,30.3791,-89.8992,y13,Northshore Technical Community College;LA,St. Tammany,30.3791,-89.8992,y13,Northshore Technical Community College;LA,St. Tammany,30.3791,-89.8992,y13,Northshore Technical Community College
+Northern Maine Community College|ME,Aroostook,46.6947,-68.0348,y8;ME,Aroostook,46.6947,-68.0348,y8;ME,Aroostook,46.6947,-68.0348,y8;ME,Aroostook,46.6947,-68.0348,y8
+Notre Dame of Maryland University|MD,Baltimore (city),39.3506,-76.6197,y11;MD,Baltimore (city),39.3506,-76.6197,y11;MD,Baltimore (city),39.3506,-76.6197,y11;MD,Baltimore (city),39.3506,-76.6197,y11
+North Shore Community College|MA,Essex,42.5901,-70.9680,y13;MA,Essex,42.5901,-70.9680,y13;MA,Essex,42.5901,-70.9680,y13;MA,Essex,42.5901,-70.9680,y13
+Northeastern University|MA,Suffolk,42.3400,-71.0888,y15;MA,Suffolk,42.3400,-71.0888,y15;MA,Suffolk,42.3400,-71.0888,y15;MA,Suffolk,42.3400,-71.0888,y15
+Northern Essex Community College|MA,Essex,42.7966,-71.0490,y11;MA,Essex,42.7966,-71.0490,y11;MA,Essex,42.7966,-71.0490,y11;MA,Essex,42.7966,-71.0490,y11
+North Central Michigan College|MI,Emmet,45.3617,-84.9542,y11;MI,Emmet,45.3617,-84.9542,y11;MI,Emmet,45.3617,-84.9542,y11;MI,Emmet,45.3617,-84.9542,y11
+Northern Michigan University|MI,Marquette,46.5598,-87.4066,y13;MI,Marquette,46.5598,-87.4066,y13;MI,Marquette,46.5598,-87.4066,y13;MI,Marquette,46.5598,-87.4066,y13
+Northwestern Michigan College|MI,Grand Traverse,44.7654,-85.5855,y11;MI,Grand Traverse,44.7654,-85.5855,y11;MI,Grand Traverse,44.7654,-85.5855,y11;MI,Grand Traverse,44.7654,-85.5855,y11
+Northwood University|MI,Midland,43.6287,-84.2768,y11;MI,Midland,43.6287,-84.2768,y11;MI,Midland,43.6287,-84.2768,y11;MI,Midland,43.6287,-84.2768,y11
+Northwest Technical College|MN,Beltrami,47.4527,-94.8540,y8;MN,Beltrami,47.4527,-94.8540,y8;MN,Beltrami,47.4527,-94.8540,y8;MN,Beltrami,47.4527,-94.8540,y8
+North Hennepin Community College|MN,Hennepin,45.1069,-93.3745,y13;MN,Hennepin,45.1069,-93.3745,y13;MN,Hennepin,45.1069,-93.3745,y13;MN,Hennepin,45.1069,-93.3745,y13
+Normandale Community College|MN,Hennepin,44.8297,-93.3317,y14;MN,Hennepin,44.8297,-93.3317,y14;MN,Hennepin,44.8297,-93.3317,y14;MN,Hennepin,44.8297,-93.3317,y14
+Northland Community and Technical College|MN,Pennington,48.1250,-96.1624,y11;MN,Pennington,48.1250,-96.1624,y11;MN,Pennington,48.1250,-96.1624,y11;MN,Pennington,48.1250,-96.1624,y11
+Northwestern Health Sciences University|MN,Hennepin,44.8510,-93.3112,y11;MN,Hennepin,44.8510,-93.3112,y11;MN,Hennepin,44.8510,-93.3112,y11;MN,Hennepin,44.8510,-93.3112,y11
+Northeast Mississippi Community College|MS,Prentiss,34.6683,-88.5626,y11;MS,Prentiss,34.6683,-88.5626,y11;MS,Prentiss,34.6683,-88.5626,y11;MS,Prentiss,34.6683,-88.5626,y11
+Northwest Mississippi Community College|MS,Tate,34.6255,-89.9695,y13;MS,Tate,34.6255,-89.9695,y13;MS,Tate,34.6255,-89.9695,y13;MS,Tate,34.6255,-89.9695,y13
+Northwest Missouri State University|MO,Nodaway,40.3517,-94.8833,y13;MO,Nodaway,40.3517,-94.8833,y13;MO,Nodaway,40.3517,-94.8833,y13;MO,Nodaway,40.3517,-94.8833,y13
+North Central Missouri College|MO,Grundy,40.0781,-93.6174,y11;MO,Grundy,40.0781,-93.6174,y11;MO,Grundy,40.0781,-93.6174,y11;MO,Grundy,40.0781,-93.6174,y11
+Northeast Community College|NE,Madison,42.0486,-97.3966,y13;NE,Madison,42.0486,-97.3966,y13;NE,Madison,42.0486,-97.3966,y13;NE,Madison,42.0486,-97.3966,y13
+Northern New Mexico College|NM,Rio Arriba,36.0041,-106.0844,y11;NM,Rio Arriba,36.0041,-106.0844,y11;NM,Rio Arriba,36.0041,-106.0844,y11;NM,Rio Arriba,36.0041,-106.0844,y11
+Northeast College of Health Sciences|NY,Seneca,42.9117,-76.7562,y8;NY,Seneca,42.9117,-76.7562,y8;NY,Seneca,42.9117,-76.7562,y8;NY,Seneca,42.9117,-76.7562,y8
+North Country Community College|NY,Franklin,44.3186,-74.1200,y11;NY,Franklin,44.3186,-74.1200,y11;NY,Franklin,44.3186,-74.1200,y11;NY,Franklin,44.3186,-74.1200,y11
+North Carolina A & T State University|NC,Guilford,36.0728,-79.7734,y14;NC,Guilford,36.0728,-79.7734,y14;NC,Guilford,36.0728,-79.7734,y14;NC,Guilford,36.0728,-79.7734,y14
+North Carolina Central University|NC,Durham,35.9742,-78.8986,y13;NC,Durham,35.9742,-78.8986,y13;NC,Durham,35.9742,-78.8986,y13;NC,Durham,35.9742,-78.8986,y13
+North Carolina State University at Raleigh|NC,Wake,35.7851,-78.6745,y15;NC,Wake,35.7851,-78.6745,y15;NC,Wake,35.7851,-78.6745,y15;NC,Wake,35.7851,-78.6745,y15
+North Carolina State University|NC,Wake,35.7851,-78.6745,y15,North Carolina State University at Raleigh;NC,Wake,35.7851,-78.6745,y15,North Carolina State University at Raleigh;NC,Wake,35.7851,-78.6745,y15,North Carolina State University at Raleigh;NC,Wake,35.7851,-78.6745,y15,North Carolina State University at Raleigh
+North Carolina Wesleyan University|NC,Nash,36.0197,-77.7740,y11;NC,Nash,36.0197,-77.7740,y11;NC,Nash,36.0197,-77.7740,y11;NC,Nash,36.0197,-77.7740,y11
+North Dakota State College of Science|ND,Richland,46.2722,-96.6074,y11;ND,Richland,46.2722,-96.6074,y11;ND,Richland,46.2722,-96.6074,y11;ND,Richland,46.2722,-96.6074,y11
+North Dakota State University|ND,Cass,46.8931,-96.8008,y14;ND,Cass,46.8931,-96.8008,y14;ND,Cass,46.8931,-96.8008,y14;ND,Cass,46.8931,-96.8008,y14
+North Dakota State University-Main Campus|ND,Cass,46.8931,-96.8008,y14,North Dakota State University;ND,Cass,46.8931,-96.8008,y14,North Dakota State University;ND,Cass,46.8931,-96.8008,y14,North Dakota State University;ND,Cass,46.8931,-96.8008,y14,North Dakota State University
+North Central State College|OH,Richland,40.7988,-82.5816,y11;OH,Richland,40.7988,-82.5816,y11;OH,Richland,40.7988,-82.5816,y11;OH,Richland,40.7988,-82.5816,y11
+Northwest State Community College|OH,Henry,41.4506,-84.2979,y11;OH,Henry,41.4506,-84.2979,y11;OH,Henry,41.4506,-84.2979,y11;OH,Henry,41.4506,-84.2979,y11
+Northeast Ohio Medical University|OH,Portage,41.1029,-81.2453,y11;OH,Portage,41.1029,-81.2453,y11;OH,Portage,41.1029,-81.2453,y11;OH,Portage,41.1029,-81.2453,y11
+Northeastern State University|OK,Cherokee,35.9199,-94.9672,y13;OK,Cherokee,35.9199,-94.9672,y13;OK,Cherokee,35.9199,-94.9672,y13;OK,Cherokee,35.9199,-94.9672,y13
+Northern Oklahoma College|OK,Kay,36.6786,-97.2959,y11;OK,Kay,36.6786,-97.2959,y11;OK,Kay,36.6786,-97.2959,y11;OK,Kay,36.6786,-97.2959,y11
+Northeastern Oklahoma A&M College|OK,Ottawa,36.8773,-94.8672,y11;OK,Ottawa,36.8773,-94.8672,y11;OK,Ottawa,36.8773,-94.8672,y11;OK,Ottawa,36.8773,-94.8672,y11
+Northwestern Oklahoma State University|OK,Woods,36.7967,-98.6677,y11;OK,Woods,36.7967,-98.6677,y11;OK,Woods,36.7967,-98.6677,y11;OK,Woods,36.7967,-98.6677,y11
+Northwestern Okla State|OK,Woods,36.7967,-98.6677,y11,Northwestern Oklahoma State University;OK,Woods,36.7967,-98.6677,y11,Northwestern Oklahoma State University;OK,Woods,36.7967,-98.6677,y11,Northwestern Oklahoma State University;OK,Woods,36.7967,-98.6677,y11,Northwestern Oklahoma State University
+Northwestern Oklahoma State|OK,Woods,36.7967,-98.6677,y11,Northwestern Oklahoma State University;OK,Woods,36.7967,-98.6677,y11,Northwestern Oklahoma State University;OK,Woods,36.7967,-98.6677,y11,Northwestern Oklahoma State University;OK,Woods,36.7967,-98.6677,y11,Northwestern Oklahoma State University
+Northampton County Area Community College|PA,Northampton,40.6725,-75.3235,y13;PA,Northampton,40.6725,-75.3235,y13;PA,Northampton,40.6725,-75.3235,y13;PA,Northampton,40.6725,-75.3235,y13
+Northampton Community College|PA,Northampton,40.6725,-75.3235,y13,Northampton County Area Community College;PA,Northampton,40.6725,-75.3235,y13,Northampton County Area Community College;PA,Northampton,40.6725,-75.3235,y13,Northampton County Area Community College;PA,Northampton,40.6725,-75.3235,y13,Northampton County Area Community College
+Northpoint Bible College|MA,Essex,42.7654,-71.0793,y8;MA,Essex,42.7654,-71.0793,y8;MA,Essex,42.7654,-71.0793,y8;MA,Essex,42.7654,-71.0793,y8
+Northeastern Technical College|SC,Chesterfield,34.6982,-79.9392,y11;SC,Chesterfield,34.6982,-79.9392,y11;SC,Chesterfield,34.6982,-79.9392,y11;SC,Chesterfield,34.6982,-79.9392,y11
+North Greenville University|SC,Greenville,35.0698,-82.3703,y11;SC,Greenville,35.0698,-82.3703,y11;SC,Greenville,35.0698,-82.3703,y11;SC,Greenville,35.0698,-82.3703,y11
+North American Baptist Seminary|SD,Minnehaha,43.5254,-96.7359,y11,Kairos University;SD,Minnehaha,43.5254,-96.7359,y11,Kairos University;SD,Minnehaha,43.5254,-96.7359,y11,Kairos University;SD,Minnehaha,43.5254,-96.7359,y11,Kairos University
+Northern State University|SD,Brown,45.4508,-98.4847,y11;SD,Brown,45.4508,-98.4847,y11;SD,Brown,45.4508,-98.4847,y11;SD,Brown,45.4508,-98.4847,y11
+Northeast State Community College|TN,Sullivan,36.4850,-82.4089,y13;TN,Sullivan,36.4850,-82.4089,y13;TN,Sullivan,36.4850,-82.4089,y13;TN,Sullivan,36.4850,-82.4089,y13
+Northeast State Technical Community College|TN,Sullivan,36.4850,-82.4089,y13,Northeast State Community College;TN,Sullivan,36.4850,-82.4089,y13,Northeast State Community College;TN,Sullivan,36.4850,-82.4089,y13,Northeast State Community College;TN,Sullivan,36.4850,-82.4089,y13,Northeast State Community College
+North Central Texas College|TX,Cooke,33.6188,-97.1658,y13;TX,Cooke,33.6188,-97.1658,y13;TX,Cooke,33.6188,-97.1658,y13;TX,Cooke,33.6188,-97.1658,y13
+North Central Texas Community College District|TX,Cooke,33.6188,-97.1658,y13,North Central Texas College;TX,Cooke,33.6188,-97.1658,y13,North Central Texas College;TX,Cooke,33.6188,-97.1658,y13,North Central Texas College;TX,Cooke,33.6188,-97.1658,y13,North Central Texas College
+North Central Texas College District|TX,Cooke,33.6188,-97.1658,y13,North Central Texas College;TX,Cooke,33.6188,-97.1658,y13,North Central Texas College;TX,Cooke,33.6188,-97.1658,y13,North Central Texas College;TX,Cooke,33.6188,-97.1658,y13,North Central Texas College
+North Harris Montgomery|TX,Montgomery,30.1874,-95.4881,y15,Lone Star College System;TX,Montgomery,30.1874,-95.4881,y15,Lone Star College System;TX,Montgomery,30.1874,-95.4881,y15,Lone Star College System;TX,Montgomery,30.1874,-95.4881,y15,Lone Star College System
+North Harris|TX,Montgomery,30.1874,-95.4881,y15,Lone Star College System;TX,Montgomery,30.1874,-95.4881,y15,Lone Star College System;TX,Montgomery,30.1874,-95.4881,y15,Lone Star College System;TX,Montgomery,30.1874,-95.4881,y15,Lone Star College System
+North Texas|TX,Denton,33.2112,-97.1484,y15,University of North Texas;TX,Denton,33.2112,-97.1484,y15,University of North Texas;TX,Denton,33.2112,-97.1484,y15,University of North Texas;TX,Denton,33.2112,-97.1484,y15,University of North Texas
+Northeast Texas Community College|TX,Titus,33.1049,-94.8819,y11;TX,Titus,33.1049,-94.8819,y11;TX,Titus,33.1049,-94.8819,y11;TX,Titus,33.1049,-94.8819,y11
+Norwich University|VT,Washington,44.1402,-72.6598,y11;VT,Washington,44.1402,-72.6598,y11;VT,Washington,44.1402,-72.6598,y11;VT,Washington,44.1402,-72.6598,y11
+Norfolk State University|VA,Norfolk (city),36.8484,-76.2614,y13;VA,Norfolk (city),36.8484,-76.2614,y13;VA,Norfolk (city),36.8484,-76.2614,y13;VA,Norfolk (city),36.8484,-76.2614,y13
+Norfolk State|VA,Norfolk (city),36.8484,-76.2614,y13,Norfolk State University;VA,Norfolk (city),36.8484,-76.2614,y13,Norfolk State University;VA,Norfolk (city),36.8484,-76.2614,y13,Norfolk State University;VA,Norfolk (city),36.8484,-76.2614,y13,Norfolk State University
+Northern Virginia Community College|VA,Fairfax,38.8334,-77.2367,y15;VA,Fairfax,38.8334,-77.2367,y15;VA,Fairfax,38.8334,-77.2367,y15;VA,Fairfax,38.8334,-77.2367,y15
+North Seattle College|WA,King,47.6984,-122.3336,y13;WA,King,47.6984,-122.3336,y13;WA,King,47.6984,-122.3336,y13;WA,King,47.6984,-122.3336,y13
+North Seattle|WA,King,47.6984,-122.3336,y13,North Seattle College;WA,King,47.6984,-122.3336,y13,North Seattle College;WA,King,47.6984,-122.3336,y13,North Seattle College;WA,King,47.6984,-122.3336,y13,North Seattle College
+Northwest University|WA,King,47.6579,-122.1928,y11;WA,King,47.6579,-122.1928,y11;WA,King,47.6579,-122.1928,y11;WA,King,47.6579,-122.1928,y11
+Northcentral Technical College|WI,Marathon,44.9865,-89.6464,y13;WI,Marathon,44.9865,-89.6464,y13;WI,Marathon,44.9865,-89.6464,y13;WI,Marathon,44.9865,-89.6464,y13
+Northeast Wisconsin Technical College|WI,Brown,44.5265,-88.1057,y14;WI,Brown,44.5265,-88.1057,y14;WI,Brown,44.5265,-88.1057,y14;WI,Brown,44.5265,-88.1057,y14
+Northland College|WI,Ashland,46.5791,-90.8748,y8;WI,Ashland,46.5791,-90.8748,y8;WI,Ashland,46.5791,-90.8748,y8;WI,Ashland,46.5791,-90.8748,y8
+Northwood Technical College|WI,Barron,45.4813,-91.7470,y11;WI,Barron,45.4813,-91.7470,y11;WI,Barron,45.4813,-91.7470,y11;WI,Barron,45.4813,-91.7470,y11
+Northwood Tech|WI,Barron,45.4813,-91.7470,y11,Northwood Technical College;WI,Barron,45.4813,-91.7470,y11,Northwood Technical College;WI,Barron,45.4813,-91.7470,y11,Northwood Technical College;WI,Barron,45.4813,-91.7470,y11,Northwood Technical College
+Northwest College|WY,Park,44.7607,-108.7619,y11;WY,Park,44.7607,-108.7619,y11;WY,Park,44.7607,-108.7619,y11;WY,Park,44.7607,-108.7619,y11
+Northwest Community College|WY,Park,44.7607,-108.7619,y11,Northwest College;WY,Park,44.7607,-108.7619,y11,Northwest College;WY,Park,44.7607,-108.7619,y11,Northwest College;WY,Park,44.7607,-108.7619,y11,Northwest College
+Northern Wyoming Community College District|WY,Sheridan,44.7639,-106.9411,y11;WY,Sheridan,44.7639,-106.9411,y11;WY,Sheridan,44.7639,-106.9411,y11;WY,Sheridan,44.7639,-106.9411,y11
+NorthWest Arkansas Community College|AR,Benton,36.3577,-94.1729,y13;AR,Benton,36.3577,-94.1729,y13;AR,Benton,36.3577,-94.1729,y13;AR,Benton,36.3577,-94.1729,y13
+Northwest Indian College|WA,Whatcom,48.7941,-122.6147,y8;WA,Whatcom,48.7941,-122.6147,y8;WA,Whatcom,48.7941,-122.6147,y8;WA,Whatcom,48.7941,-122.6147,y8
+Northwest Vista College|TX,Bexar,29.4713,-98.7051,y15;TX,Bexar,29.4713,-98.7051,y15;TX,Bexar,29.4713,-98.7051,y15;TX,Bexar,29.4713,-98.7051,y15
+Northeastern Seminary|NY,Monroe,43.1229,-77.8007,y8;NY,Monroe,43.1229,-77.8007,y8;NY,Monroe,43.1229,-77.8007,y8;NY,Monroe,43.1229,-77.8007,y8
+Northcentral University|CA,San Diego,32.8293,-117.1273,y13;CA,San Diego,32.8293,-117.1273,y13;CA,San Diego,32.8293,-117.1273,y13;CA,San Diego,32.8293,-117.1273,y13
+Northwest School of Wooden Boat Building|WA,Jefferson,48.0341,-122.7526,y8;WA,Jefferson,48.0341,-122.7526,y8;WA,Jefferson,48.0341,-122.7526,y8;WA,Jefferson,48.0341,-122.7526,y8
+Norco College|CA,Riverside,33.9174,-117.5702,y14;CA,Riverside,33.9174,-117.5702,y14;CA,Riverside,33.9174,-117.5702,y14;CA,Riverside,33.9174,-117.5702,y14
+North American University|TX,Fort Bend,29.6463,-95.5883,y8;TX,Fort Bend,29.6463,-95.5883,y8;TX,Fort Bend,29.6463,-95.5883,y8;TX,Fort Bend,29.6463,-95.5883,y8
+Northeastern University Professional Programs|MA,Suffolk,42.3400,-71.0888,y13;MA,Suffolk,42.3400,-71.0888,y13;MA,Suffolk,42.3400,-71.0888,y13;MA,Suffolk,42.3400,-71.0888,y13
+Northeast Lakeview College|TX,Bexar,29.5458,-98.3232,y13;TX,Bexar,29.5458,-98.3232,y13;TX,Bexar,29.5458,-98.3232,y13;TX,Bexar,29.5458,-98.3232,y13
+Northern Pennsylvania Regional College|PA,Warren,41.8451,-79.1477,y8;PA,Warren,41.8451,-79.1477,y8;PA,Warren,41.8451,-79.1477,y8;PA,Warren,41.8451,-79.1477,y8
+North Carolina School for the Deaf|NC,Burke,35.7303,-81.6888,z9;NC,Burke,35.7303,-81.6888,z9;NC,Burke,35.7303,-81.6888,z9;NC,Burke,35.7303,-81.6888,z9
+Noho East|NY,New York,40.7254,-73.9933,z9;NY,New York,40.7254,-73.9933,z9;NY,New York,40.7254,-73.9933,z9;NY,New York,40.7254,-73.9933,z9
+NoHo|NY,New York,40.7281,-73.9939,z9;NY,New York,40.7281,-73.9939,z9;NY,New York,40.7281,-73.9939,z9;NY,New York,40.7281,-73.9939,z9
+North University Park|CA,Los Angeles,34.0303,-118.2853,z9;CA,Los Angeles,34.0303,-118.2853,z9;CA,Los Angeles,34.0303,-118.2853,z9
+Normandy Isles|FL,Miami-Dade,25.8571,-80.1297,z9;FL,Miami-Dade,25.8571,-80.1297,z9;FL,Miami-Dade,25.8571,-80.1297,z9
+Northboro Park|FL,Palm Beach,26.7476,-80.0545,z9;FL,Palm Beach,26.7476,-80.0545,z9;FL,Palm Beach,26.7476,-80.0545,z9
+North Main and West Water|NY,Chemung,42.0876,-76.8076,z9;NY,Chemung,42.0876,-76.8076,z9;NY,Chemung,42.0876,-76.8076,z9
+Northport Veterans Administration Hospital|NY,Suffolk,40.8992,-73.3124,z9;NY,Suffolk,40.8992,-73.3124,z9;NY,Suffolk,40.8992,-73.3124,z9
+Norton Village|NY,Monroe,43.1870,-77.5662,z9;NY,Monroe,43.1870,-77.5662,z9;NY,Monroe,43.1870,-77.5662,z9
+Norfolk and Western Railroad|VA,Norfolk (city),36.8716,-76.2832,z9;VA,Norfolk (city),36.8716,-76.2832,z9;VA,Norfolk (city),36.8716,-76.2832,z9
+Norfolk and Western Railway Company|VA,Roanoke (city),37.2733,-79.9418,z9;VA,Roanoke (city),37.2733,-79.9418,z9;VA,Roanoke (city),37.2733,-79.9418,z9
+North Battersea-Pride's Field|VA,Petersburg (city),37.2301,-77.4219,z9;VA,Petersburg (city),37.2301,-77.4219,z9;VA,Petersburg (city),37.2301,-77.4219,z9
+North Belmont Neighborhood|VA,Charlottesville (city),38.0245,-78.4763,z9;VA,Charlottesville (city),38.0245,-78.4763,z9;VA,Charlottesville (city),38.0245,-78.4763,z9
+North Fork Valley|VA,Montgomery,37.2662,-80.3153,z9;VA,Montgomery,37.2662,-80.3153,z9;VA,Montgomery,37.2662,-80.3153,z9
+Northampton County Courthouse|VA,Northampton,37.3529,-75.9463,z9;VA,Northampton,37.3529,-75.9463,z9;VA,Northampton,37.3529,-75.9463,z9
+Northampton Lumber Company|VA,Northampton,37.4730,-75.8586,z9;VA,Northampton,37.4730,-75.8586,z9;VA,Northampton,37.4730,-75.8586,z9
+Norwood-Wingina|VA,Nelson,37.6431,-78.7687,z9;VA,Nelson,37.6431,-78.7687,z9;VA,Nelson,37.6431,-78.7687,z9

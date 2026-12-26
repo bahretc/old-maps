@@ -11,6 +11,8 @@
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#17191b" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="manifest" href="app.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
 <link rel="stylesheet" href="lib/leaflet.css">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -34,7 +36,7 @@
 
   <div class="low">
     <div class="tools">
-      <div class="left"><div class="pair ctx"><button id="layers" type="button" aria-expanded="false" hidden>Layers</button><button id="near" type="button" aria-haspopup="dialog" hidden>List</button><button id="shore" class="tick" type="button" aria-pressed="true" hidden><i></i>Today’s shore<svg class="dash" viewBox="0 0 30 8" aria-hidden="true"><path d="M0 4h30"/></svg></button></div>
+      <div class="left"><div class="pair ctx"><button id="layers" type="button" aria-expanded="false" hidden>Layers</button><button id="near" type="button" aria-haspopup="dialog" hidden>List</button><button id="shore" class="tick" type="button" aria-pressed="true" hidden><i></i>Today’s shore<svg class="dash" viewBox="0 0 30 8" aria-hidden="true"><path d="M0 4h30"/></svg></button><button id="built" type="button" hidden>When was this built?</button></div>
       <div class="pair"><button id="hist" class="tick" type="button" aria-pressed="false"><i></i>History</button><button id="gone" class="tick" type="button" aria-pressed="false"><i></i>What’s gone</button></div>
       <div class="pair base"><button id="names" class="tick" type="button" aria-pressed="false"><i></i>Street names</button><button id="ground" class="tick" type="button" aria-pressed="false"><i></i>Bare ground</button></div></div>
       <div class="side">
@@ -77,6 +79,7 @@
 <script src="history.js"></script>
 <script src="ground.js"></script>
 <script src="lakes.js"></script>
+<script src="built.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

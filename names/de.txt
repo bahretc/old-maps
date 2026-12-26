@@ -90,7 +90,7 @@ DeFoor|AL,Winston,34.2207,-87.5678,0
 DeForest|OH,Trumbull,41.2028,-80.7795,0;WI,Dane,43.2298,-89.3455,14
 DeForest Junction|OH,Trumbull,41.2053,-80.7906,0
 DeFries Landing|IN,Kosciusko,41.3659,-85.7680,0
-DeFuniak Springs|FL,Walton,30.7061,-86.1186,13
+DeFuniak Springs|FL,Walton,30.7061,-86.1186,13;FL,Walton,30.7186,-86.1138,z9;FL,Walton,30.7186,-86.1138,z9;FL,Walton,30.7186,-86.1138,z9
 DeGiorgio|UT,Weber,41.2361,-112.0744,0
 DeGraffenried Park|NC,Craven,35.1074,-77.0624,0
 DeGraw|NE,Morrill,41.7150,-103.1558,0
@@ -117,7 +117,7 @@ DeRidder|LA,Beauregard,30.8463,-93.2891,13
 DeRusk|TN,Greene,36.1154,-82.8693,0
 DeRuyter|NY,Madison,42.7584,-75.8844,9
 DeSabla|CA,Butte,39.8738,-121.6028,0
-DeSales University|PA,Lehigh,40.5382,-75.3781,9
+DeSales University|PA,Lehigh,40.5382,-75.3781,9;PA,Lehigh,40.5391,-75.3756,y11;PA,Lehigh,40.5391,-75.3756,y11;PA,Lehigh,40.5391,-75.3756,y11;PA,Lehigh,40.5391,-75.3756,y11
 DeSoto|GA,Floyd,34.2584,-85.1736,x;GA,Sumter,31.9554,-84.0621,0;TX,Dallas,32.5899,-96.8569,16
 DeSoto County|FL,,27.186,-81.809,c;MS,,34.875,-89.991,c
 DeSoto Homes|GA,Floyd,34.2615,-85.1780,0
@@ -208,7 +208,7 @@ Deason|TN,Bedford,35.6034,-86.4367,0
 Deason Hill|AL,Walker,33.7479,-87.2250,0
 Deasonville|MS,Yazoo,32.7924,-90.0929,0
 Deaswood|SC,Richland,34.0082,-80.9668,0
-Death Valley Junction|CA,Inyo,36.3022,-116.4137,0
+Death Valley Junction|CA,Inyo,36.3022,-116.4137,0;CA,Inyo,36.3021,-116.4158,z9;CA,Inyo,36.3021,-116.4158,z9;CA,Inyo,36.3021,-116.4158,z9
 Deatonville|VA,Amelia,37.3282,-78.1683,0
 Deats|LA,Avoyelles,30.9660,-92.0971,x
 Deatsville|AL,Elmore,32.6082,-86.3958,11;KY,Nelson,37.8970,-85.5591,0
@@ -558,10 +558,10 @@ Delano Heights|MT,Valley,48.0042,-106.4978,x;WA,Grant,47.9335,-119.0181,0
 Delano Park|ME,Cumberland,43.6162,-70.2137,0
 Delano Place|MT,Silver Bow,45.8988,-112.8548,0
 Delano Village|NY,New York,40.8167,-73.9372,0
-Delanson|NY,Schenectady,42.7454,-74.1882,8
+Delanson|NY,Schenectady,42.7454,-74.1882,8;NY,Schenectady,42.7433,-74.1873,z9;NY,Schenectady,42.7433,-74.1873,z9;NY,Schenectady,42.7433,-74.1873,z9
 Delaplain|KY,Scott,38.2737,-84.5486,0;NV,Elko,41.9316,-114.6559,0
 Delaplaine|AR,Greene,36.2337,-90.7265,6
-Delaplane|VA,Fauquier,38.9151,-77.9203,0
+Delaplane|VA,Fauquier,38.9151,-77.9203,0;VA,Fauquier,38.9160,-77.9198,z9;VA,Fauquier,38.9160,-77.9198,z9;VA,Fauquier,38.9160,-77.9198,z9
 Delaplane Manor|DE,New Castle,39.6962,-75.7088,0
 Delarua|FL,Hillsborough,27.8888,-82.2269,0
 Delavan|IL,Tazewell,40.3725,-89.5473,11;KS,Morris,38.6561,-96.8133,0;MN,Faribault,43.7677,-94.0197,7;MO,Jackson,38.8700,-94.4627,x;WI,Walworth,42.6331,-88.6437,13
@@ -685,7 +685,7 @@ Delridge|WA,King,47.5523,-122.3701,0
 Delrose|TX,Upshur,32.7857,-94.9560,0
 Delroy|PA,York,39.9715,-76.5736,0
 Delshire|DE,Kent,39.2079,-75.5624,0;OH,Hamilton,39.0885,-84.5951,9
-Delta|AL,Clay,33.4401,-85.6905,12;AR,Nevada,33.4718,-93.2849,0;CA,Los Angeles,33.9197,-118.3217,0;CA,Shasta,40.9443,-122.4247,0;CO,Delta,38.7422,-108.0690,13;FL,Palm Beach,26.8584,-80.2253,0;IA,Keokuk,41.3228,-92.3302,8;ID,Shoshone,47.6077,-115.9413,0;IL,Saline,37.6842,-88.7028,0;KY,Wayne,36.8645,-84.6572,0;LA,Madison,32.3257,-90.9270,8;MO,Cape Girardeau,37.1967,-89.7362,9;MS,Coahoma,34.4045,-90.5723,0;MS,Panola,34.4232,-90.1290,0;NC,Stokes,36.4746,-80.1012,0;NE,Otoe,40.5956,-96.0245,x;OH,Fulton,41.5737,-84.0052,12;PA,York,39.7270,-76.3266,9;SC,Union,34.5399,-81.5612,0;UT,Millard,39.3522,-112.5772,12;VA,Alexandria (city),38.8121,-77.0961,0;WA,Whatcom,48.9809,-122.5249,0;WI,Bayfield,46.4727,-91.2702,0
+Delta|AL,Clay,33.4401,-85.6905,12;AR,Nevada,33.4718,-93.2849,0;CA,Los Angeles,33.9197,-118.3217,0;CA,Shasta,40.9443,-122.4247,0;CO,Delta,38.7422,-108.0690,13;FL,Palm Beach,26.8584,-80.2253,0;IA,Keokuk,41.3228,-92.3302,8;ID,Shoshone,47.6077,-115.9413,0;IL,Saline,37.6842,-88.7028,0;KY,Wayne,36.8645,-84.6572,0;LA,Madison,32.3257,-90.9270,8;MO,Cape Girardeau,37.1967,-89.7362,9;MS,Coahoma,34.4045,-90.5723,0;MS,Panola,34.4232,-90.1290,0;NC,Stokes,36.4746,-80.1012,0;NE,Otoe,40.5956,-96.0245,x;OH,Fulton,41.5737,-84.0052,12;PA,York,39.7270,-76.3266,9;SC,Union,34.5399,-81.5612,0;UT,Millard,39.3522,-112.5772,12;VA,Alexandria (city),38.8121,-77.0961,0;WA,Whatcom,48.9809,-122.5249,0;WI,Bayfield,46.4727,-91.2702,0;CA,San Joaquin,37.9956,-121.3176,y15,San Joaquin Delta College;CA,San Joaquin,37.9956,-121.3176,y15,San Joaquin Delta College;CA,San Joaquin,37.9956,-121.3176,y15,San Joaquin Delta College;CA,San Joaquin,37.9956,-121.3176,y15,San Joaquin Delta College
 Delta Center|MI,Eaton,42.7264,-84.6622,0
 Delta City|MS,Sharkey,33.0740,-90.7951,11
 Delta County|CO,,38.861,-107.863,c;MI,,45.792,-86.871,c;TX,,33.386,-95.672,c
@@ -870,7 +870,7 @@ Deppe|NC,Onslow,34.8485,-77.2825,0
 Depue|IL,Bureau,41.3242,-89.3068,0;WV,Roane,38.8381,-81.3971,0
 Deputy|IN,Jefferson,38.7942,-85.6533,6
 Der Spring Farms|MD,Frederick,39.4195,-77.5178,0
-Derby|AL,Sumter,32.3624,-88.1745,0;CO,Adams,39.8394,-104.9186,10;CT,Naugatuck Valley,41.3207,-73.0890,14;IA,Lucas,40.9317,-93.4563,6;IL,Ford,40.4417,-88.4426,0;IL,Saline,37.6289,-88.3856,0;IN,Perry,38.0303,-86.5272,0;KS,Sedgwick,37.5456,-97.2689,15;KY,Webster,37.4592,-87.9025,0;ME,Piscataquis,45.2364,-68.9803,0;MI,Berrien,42.0148,-86.4820,0;MO,St. Francois,37.8251,-90.5387,0;MS,Pearl River,30.7596,-89.5831,0;NC,Richmond,35.1454,-79.6348,0;NY,Erie,42.6814,-78.9753,0;OH,Pickaway,39.7687,-83.2057,10;OR,Jackson,42.5790,-122.6998,x;TN,Greene,36.1957,-82.8457,x;TX,Frio,28.7714,-99.1286,0;VA,Prince George,37.1099,-77.3441,x;VA,Wise,36.9357,-82.8263,0
+Derby|AL,Sumter,32.3624,-88.1745,0;CO,Adams,39.8394,-104.9186,10;CT,Naugatuck Valley,41.3207,-73.0890,14;IA,Lucas,40.9317,-93.4563,6;IL,Ford,40.4417,-88.4426,0;IL,Saline,37.6289,-88.3856,0;IN,Perry,38.0303,-86.5272,0;KS,Sedgwick,37.5456,-97.2689,15;KY,Webster,37.4592,-87.9025,0;ME,Piscataquis,45.2364,-68.9803,0;MI,Berrien,42.0148,-86.4820,0;MO,St. Francois,37.8251,-90.5387,0;MS,Pearl River,30.7596,-89.5831,0;NC,Richmond,35.1454,-79.6348,0;NY,Erie,42.6814,-78.9753,0;OH,Pickaway,39.7687,-83.2057,10;OR,Jackson,42.5790,-122.6998,x;TN,Greene,36.1957,-82.8457,x;TX,Frio,28.7714,-99.1286,0;VA,Prince George,37.1099,-77.3441,x;VA,Wise,36.9357,-82.8263,0;VA,Wise,36.9346,-82.8235,z9;VA,Wise,36.9346,-82.8235,z9;VA,Wise,36.9346,-82.8235,z9
 Derby Acres|CA,Kern,35.2472,-119.5954,11
 Derby Center|VT,Orleans,44.9478,-72.1329,9
 Derby Colonia|TX,Frio,28.7722,-99.1323,0
@@ -1124,3 +1124,37 @@ Dexterville|KY,Butler,37.3175,-86.6561,0;NY,Oswego,43.3234,-76.5008,0;WI,Wood,44
 Dextra|TX,Nacogdoches,31.8096,-94.9308,0
 Deyarmonville|OH,Jefferson,40.2117,-80.7615,0
 Dezera|SD,Charles Mix,43.1653,-98.5017,0
+De Anza College|CA,Santa Clara,37.3199,-122.0458,y14;CA,Santa Clara,37.3199,-122.0458,y14;CA,Santa Clara,37.3199,-122.0458,y14;CA,Santa Clara,37.3199,-122.0458,y14
+Desert Community College District|CA,Riverside,33.7321,-116.3883,y14,College of the Desert;CA,Riverside,33.7321,-116.3883,y14,College of the Desert;CA,Riverside,33.7321,-116.3883,y14,College of the Desert;CA,Riverside,33.7321,-116.3883,y14,College of the Desert
+Delta College|CA,San Joaquin,37.9956,-121.3176,y15,San Joaquin Delta College;MI,Saginaw,43.5595,-83.9859,y13;CA,San Joaquin,37.9956,-121.3176,y15,San Joaquin Delta College;MI,Saginaw,43.5595,-83.9859,y13;CA,San Joaquin,37.9956,-121.3176,y15,San Joaquin Delta College;MI,Saginaw,43.5595,-83.9859,y13;CA,San Joaquin,37.9956,-121.3176,y15,San Joaquin Delta College;MI,Saginaw,43.5595,-83.9859,y13
+Denver Seminary|CO,Arapahoe,39.6006,-105.0224,y8;CO,Arapahoe,39.6006,-105.0224,y8;CO,Arapahoe,39.6006,-105.0224,y8;CO,Arapahoe,39.6006,-105.0224,y8
+Delaware Technical Community College-Terry|DE,Kent,39.1984,-75.5601,y14;DE,Kent,39.1984,-75.5601,y14;DE,Kent,39.1984,-75.5601,y14;DE,Kent,39.1984,-75.5601,y14
+Delaware Tech|DE,Kent,39.1984,-75.5601,y14,Delaware Technical Community College-Terry;DE,Kent,39.1984,-75.5601,y14,Delaware Technical Community College-Terry;DE,Kent,39.1984,-75.5601,y14,Delaware Technical Community College-Terry;DE,Kent,39.1984,-75.5601,y14,Delaware Technical Community College-Terry
+Delaware State University|DE,Kent,39.1872,-75.5405,y13;DE,Kent,39.1872,-75.5405,y13;DE,Kent,39.1872,-75.5405,y13;DE,Kent,39.1872,-75.5405,y13
+DePaul University|IL,Cook,41.8776,-87.6272,y15;IL,Cook,41.8776,-87.6272,y15;IL,Cook,41.8776,-87.6272,y15;IL,Cook,41.8776,-87.6272,y15
+DePauw University|IN,Putnam,39.6409,-86.8604,y11;IN,Putnam,39.6409,-86.8604,y11;IN,Putnam,39.6409,-86.8604,y11;IN,Putnam,39.6409,-86.8604,y11
+DePauw|IN,Putnam,39.6409,-86.8604,y11,DePauw University;IN,Putnam,39.6409,-86.8604,y11,DePauw University;IN,Putnam,39.6409,-86.8604,y11,DePauw University;IN,Putnam,39.6409,-86.8604,y11,DePauw University
+Des Moines Area Community College|IA,Polk,41.7073,-93.6116,y15;IA,Polk,41.7073,-93.6116,y15;IA,Polk,41.7073,-93.6116,y15;IA,Polk,41.7073,-93.6116,y15
+Des Moines University-Osteopathic Medical Center|IA,Polk,41.5412,-93.8173,y11;IA,Polk,41.5412,-93.8173,y11;IA,Polk,41.5412,-93.8173,y11;IA,Polk,41.5412,-93.8173,y11
+Des Moines University|IA,Polk,41.5412,-93.8173,y11,Des Moines University-Osteopathic Medical Center;IA,Polk,41.5412,-93.8173,y11,Des Moines University-Osteopathic Medical Center;IA,Polk,41.5412,-93.8173,y11,Des Moines University-Osteopathic Medical Center;IA,Polk,41.5412,-93.8173,y11,Des Moines University-Osteopathic Medical Center
+Delgado Community College|LA,Orleans,29.9851,-90.1040,y14;LA,Orleans,29.9851,-90.1040,y14;LA,Orleans,29.9851,-90.1040,y14;LA,Orleans,29.9851,-90.1040,y14
+Dean College|MA,Norfolk,42.0856,-71.3978,y11;MA,Norfolk,42.0856,-71.3978,y11;MA,Norfolk,42.0856,-71.3978,y11;MA,Norfolk,42.0856,-71.3978,y11
+Detroit Mercy|MI,Wayne,42.4142,-83.1392,y13,University of Detroit Mercy;MI,Wayne,42.4142,-83.1392,y13,University of Detroit Mercy;MI,Wayne,42.4142,-83.1392,y13,University of Detroit Mercy;MI,Wayne,42.4142,-83.1392,y13,University of Detroit Mercy
+Delta State University|MS,Bolivar,33.7447,-90.7354,y11;MS,Bolivar,33.7447,-90.7354,y11;MS,Bolivar,33.7447,-90.7354,y11;MS,Bolivar,33.7447,-90.7354,y11
+Defiance College|OH,Defiance,41.2968,-84.3571,y8;OH,Defiance,41.2968,-84.3571,y8;OH,Defiance,41.2968,-84.3571,y8;OH,Defiance,41.2968,-84.3571,y8
+Denison University|OH,Licking,40.0715,-82.5233,y11;OH,Licking,40.0715,-82.5233,y11;OH,Licking,40.0715,-82.5233,y11;OH,Licking,40.0715,-82.5233,y11
+Dennison University|OH,Licking,40.0715,-82.5233,y11,Denison University;OH,Licking,40.0715,-82.5233,y11,Denison University;OH,Licking,40.0715,-82.5233,y11,Denison University;OH,Licking,40.0715,-82.5233,y11,Denison University
+Denison U|OH,Licking,40.0715,-82.5233,y11,Denison University;OH,Licking,40.0715,-82.5233,y11,Denison University;OH,Licking,40.0715,-82.5233,y11,Denison University;OH,Licking,40.0715,-82.5233,y11,Denison University
+Dennison U|OH,Licking,40.0715,-82.5233,y11,Denison University;OH,Licking,40.0715,-82.5233,y11,Denison University;OH,Licking,40.0715,-82.5233,y11,Denison University;OH,Licking,40.0715,-82.5233,y11,Denison University
+Denidoo|OH,Licking,40.0715,-82.5233,y11,Denison University;OH,Licking,40.0715,-82.5233,y11,Denison University;OH,Licking,40.0715,-82.5233,y11,Denison University;OH,Licking,40.0715,-82.5233,y11,Denison University
+Delaware County Community College|PA,Delaware,39.9667,-75.3931,y13;PA,Delaware,39.9667,-75.3931,y13;PA,Delaware,39.9667,-75.3931,y13;PA,Delaware,39.9667,-75.3931,y13
+Delaware Valley University|PA,Bucks,40.2987,-75.1585,y11;PA,Bucks,40.2987,-75.1585,y11;PA,Bucks,40.2987,-75.1585,y11;PA,Bucks,40.2987,-75.1585,y11
+Denmark Technical College|SC,Bamberg,33.3134,-81.1236,y8;SC,Bamberg,33.3134,-81.1236,y8;SC,Bamberg,33.3134,-81.1236,y8;SC,Bamberg,33.3134,-81.1236,y8
+Del Mar College|TX,Nueces,27.7636,-97.4076,y14;TX,Nueces,27.7636,-97.4076,y14;TX,Nueces,27.7636,-97.4076,y14;TX,Nueces,27.7636,-97.4076,y14
+D&E College|WV,Randolph,38.9312,-79.8460,y8,Davis & Elkins College;WV,Randolph,38.9312,-79.8460,y8,Davis & Elkins College;WV,Randolph,38.9312,-79.8460,y8,Davis & Elkins College;WV,Randolph,38.9312,-79.8460,y8,Davis & Elkins College
+D&E|WV,Randolph,38.9312,-79.8460,y8,Davis & Elkins College;WV,Randolph,38.9312,-79.8460,y8,Davis & Elkins College;WV,Randolph,38.9312,-79.8460,y8,Davis & Elkins College;WV,Randolph,38.9312,-79.8460,y8,Davis & Elkins College
+Degraffenried Park|NC,Craven,35.1081,-77.0604,z9;NC,Craven,35.1081,-77.0604,z9;NC,Craven,35.1081,-77.0604,z9;NC,Craven,35.1081,-77.0604,z9
+Death Valley Scotty|CA,Inyo,37.0286,-117.3572,z9;CA,Inyo,37.0286,-117.3572,z9;CA,Inyo,37.0286,-117.3572,z9
+De Witt Park|NY,Tompkins,42.4417,-76.4978,z9;NY,Tompkins,42.4417,-76.4978,z9;NY,Tompkins,42.4417,-76.4978,z9
+Deveaux School|NY,Niagara,43.1200,-79.0598,z9;NY,Niagara,43.1200,-79.0598,z9;NY,Niagara,43.1200,-79.0598,z9
+Depot Square|VA,Washington,36.7077,-81.9802,z9;VA,Washington,36.7077,-81.9802,z9;VA,Washington,36.7077,-81.9802,z9

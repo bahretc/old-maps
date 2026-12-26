@@ -17,7 +17,7 @@ Llewellyn|PA,Schuylkill,40.6729,-76.2791,6
 Llewellyn Corners|PA,Luzerne,41.2326,-75.7955,0
 Llewellyn Park|NJ,Essex,40.7876,-74.2413,9
 Llewelyn at Sunderland|MD,Calvert,38.6540,-76.6094,0
-Lloyd|AR,Ashley,33.2996,-91.5140,0;FL,Jefferson,30.4774,-84.0218,10;KY,Greenup,38.6201,-82.8646,0;MT,Blaine,48.2903,-109.3621,0;NY,Ulster,41.7362,-74.0054,0;OH,Portage,41.0726,-81.0223,0
+Lloyd|AR,Ashley,33.2996,-91.5140,0;FL,Jefferson,30.4774,-84.0218,10;KY,Greenup,38.6201,-82.8646,0;MT,Blaine,48.2903,-109.3621,0;NY,Ulster,41.7362,-74.0054,0;OH,Portage,41.0726,-81.0223,0;FL,Jefferson,30.4794,-84.0231,z9;FL,Jefferson,30.4794,-84.0231,z9;FL,Jefferson,30.4794,-84.0231,z9
 Lloyd Corners|OH,Licking,40.0140,-82.4032,0
 Lloyd Crossroads|NC,Hertford,36.2796,-76.7252,0
 Lloyd Harbor|NY,Suffolk,40.9034,-73.4598,12
@@ -31,3 +31,4 @@ Lloydsville|NY,Otsego,42.8265,-75.2343,0;OH,Belmont,40.0712,-80.9984,9;PA,Westmo
 Lloydswoods|SC,Lexington,33.9002,-81.0570,0
 Lloydville|PA,Cambria,40.6701,-78.4064,0
 Llyswen|PA,Blair,40.4784,-78.4031,0
+LLCC|IL,Sangamon,39.7212,-89.6112,y13,Lincoln Land Community College;IL,Sangamon,39.7212,-89.6112,y13,Lincoln Land Community College;IL,Sangamon,39.7212,-89.6112,y13,Lincoln Land Community College;IL,Sangamon,39.7212,-89.6112,y13,Lincoln Land Community College

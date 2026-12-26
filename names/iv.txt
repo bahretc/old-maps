@@ -74,3 +74,6 @@ Ivyton|KY,Magoffin,37.7090,-82.9785,0;TN,Overton,36.4037,-85.1519,0
 Ivytown|MD,Talbot,38.7193,-76.0419,0
 Ivywild|CO,El Paso,38.8105,-104.8353,0
 Ivywood|GA,Oconee,33.9043,-83.3988,0;NJ,Burlington,39.9821,-74.9893,0;PA,Butler,40.7109,-79.8517,0
+IVC|CA,Imperial,32.8272,-115.5036,y13,Imperial Valley College;CA,Imperial,32.8272,-115.5036,y13,Imperial Valley College;CA,Imperial,32.8272,-115.5036,y13,Imperial Valley College;CA,Imperial,32.8272,-115.5036,y13,Imperial Valley College
+IVCC|IL,LaSalle,41.3074,-89.1009,y11,Illinois Valley Community College;IL,LaSalle,41.3074,-89.1009,y11,Illinois Valley Community College;IL,LaSalle,41.3074,-89.1009,y11,Illinois Valley Community College;IL,LaSalle,41.3074,-89.1009,y11,Illinois Valley Community College
+Ivy Tech Community College|IN,Marion,39.8038,-86.1582,y15;IN,Marion,39.8038,-86.1582,y15;IN,Marion,39.8038,-86.1582,y15;IN,Marion,39.8038,-86.1582,y15

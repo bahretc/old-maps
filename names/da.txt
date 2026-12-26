@@ -138,7 +138,7 @@ Dalkena|WA,Pend Oreille,48.2449,-117.2377,0
 Dallam|TX,Brazos,30.4202,-96.2163,0
 Dallam County|TX,,36.278,-102.602,c
 Dallardsville|TX,Polk,30.6285,-94.6319,0
-Dallas|AL,Blount,33.8495,-86.6605,0;AL,Madison,34.7440,-86.5767,0;AR,Polk,34.5359,-94.2191,0;CO,Ouray,38.1833,-107.7448,0;FL,Marion,28.9711,-82.0409,0;GA,Paulding,33.9237,-84.8408,14;ME,Franklin,44.9970,-70.5559,0;MO,Jackson,38.9397,-94.6030,0;NC,Gaston,35.3165,-81.1762,13;OR,Polk,44.9193,-123.3170,14;PA,Luzerne,41.3362,-75.9633,11;SD,Gregory,43.2361,-99.5171,6;TN,Hamilton,35.1909,-85.1344,x;TX,Dallas,32.7831,-96.8067,20;WI,Barron,45.2591,-91.8149,8;WV,Marshall,40.0162,-80.5270,0
+Dallas|AL,Blount,33.8495,-86.6605,0;AL,Madison,34.7440,-86.5767,0;AR,Polk,34.5359,-94.2191,0;CO,Ouray,38.1833,-107.7448,0;FL,Marion,28.9711,-82.0409,0;GA,Paulding,33.9237,-84.8408,14;ME,Franklin,44.9970,-70.5559,0;MO,Jackson,38.9397,-94.6030,0;NC,Gaston,35.3165,-81.1762,13;OR,Polk,44.9193,-123.3170,14;PA,Luzerne,41.3362,-75.9633,11;SD,Gregory,43.2361,-99.5171,6;TN,Hamilton,35.1909,-85.1344,x;TX,Dallas,32.7831,-96.8067,20;WI,Barron,45.2591,-91.8149,8;WV,Marshall,40.0162,-80.5270,0;NC,Gaston,35.3163,-81.1766,z9;NC,Gaston,35.3163,-81.1766,z9;NC,Gaston,35.3163,-81.1766,z9;NC,Gaston,35.3163,-81.1766,z9
 Dallas Acres|PA,York,39.9018,-76.6619,0
 Dallas Branch|TN,Hamilton,35.2028,-85.1463,0
 Dallas Center|IA,Dallas,41.6844,-93.9611,11
@@ -222,7 +222,7 @@ Danaher|MI,Luce,46.3436,-85.7810,0
 Danboro|PA,Bucks,40.3545,-75.1327,0
 Danbrooke Park|NC,Mecklenburg,35.1868,-80.6845,0
 Danburg|GA,Wilkes,33.8685,-82.6521,0
-Danbury|CT,Western Connecticut,41.3948,-73.4540,16;IA,Woodbury,42.2342,-95.7222,8;NC,Stokes,36.4093,-80.2059,8;NE,Red Willow,40.0395,-100.4043,6;NH,Merrimack,43.5256,-71.8617,0;OH,Ottawa,41.4992,-82.8302,0;TX,Brazoria,29.2283,-95.3449,11;WI,Burnett,46.0066,-92.3713,10
+Danbury|CT,Western Connecticut,41.3948,-73.4540,16;IA,Woodbury,42.2342,-95.7222,8;NC,Stokes,36.4093,-80.2059,8;NE,Red Willow,40.0395,-100.4043,6;NH,Merrimack,43.5256,-71.8617,0;OH,Ottawa,41.4992,-82.8302,0;TX,Brazoria,29.2283,-95.3449,11;WI,Burnett,46.0066,-92.3713,10;NC,Stokes,36.4085,-80.2060,z9;NC,Stokes,36.4085,-80.2060,z9;NC,Stokes,36.4085,-80.2060,z9;NC,Stokes,36.4085,-80.2060,z9
 Danbury Forest|NC,Iredell,35.8374,-80.8565,0
 Danbury Village|GA,Gwinnett,33.9026,-84.2110,0
 Danby|CA,San Bernardino,34.6356,-115.3480,0;KY,Logan,36.8825,-86.9194,0;MO,Jefferson,38.1092,-90.3076,0;NY,Tompkins,42.3523,-76.4808,11;VT,Rutland,43.3462,-72.9954,9
@@ -317,7 +317,7 @@ Danube|MN,Renville,44.7919,-95.0972,9
 Danvers|IL,McLean,40.5295,-89.1773,10;MA,Essex,42.5751,-70.9301,13;MN,Swift,45.2819,-95.7520,7;MT,Fergus,47.2253,-109.7171,7
 Danvers Center|MA,Essex,42.5723,-70.9606,0
 Danversport|MA,Essex,42.5484,-70.9203,0
-Danville|AL,Jefferson,33.5923,-86.7700,0;AL,Morgan,34.4145,-87.0875,0;AR,Yell,35.0540,-93.3935,11;CA,Contra Costa,37.8216,-122.0000,15;FL,Union,30.0014,-82.3712,0;GA,Sumter,32.0563,-83.9874,x;GA,Twiggs,32.6057,-83.2454,7;IA,Des Moines,40.8645,-91.3146,10;IL,Vermilion,40.1245,-87.6300,15;IN,Clay,39.2645,-87.0911,0;IN,Hendricks,39.7606,-86.5264,14;KS,Harper,37.2861,-97.8920,5;KY,Boyle,37.6456,-84.7722,14;LA,Bienville,32.2290,-92.8479,0;MD,Allegany,39.5056,-78.9281,10;MD,Prince George's,38.6854,-76.9216,0;ME,Androscoggin,44.0223,-70.2656,0;MO,Montgomery,38.9106,-91.5349,8;NH,Rockingham,42.9126,-71.1245,0;NV,Nye,38.7694,-116.5184,x;NY,Broome,42.0090,-75.4788,0;OH,Highland,39.1448,-83.7380,0;OH,Knox,40.4476,-82.2602,10;OH,Meigs,39.0254,-82.2563,0;PA,Montour,40.9634,-76.6127,12;TN,Houston,36.3042,-87.9459,x;TX,Gregg,32.4010,-94.8269,0;VA,Danville (city),36.5860,-79.3950,15;VT,Caledonia,44.4112,-72.1393,9;WA,Ferry,48.9924,-118.5081,7;WA,King,47.3615,-122.0287,0;WI,Dodge,43.3194,-88.9557,0;WV,Boone,38.0809,-81.8340,9
+Danville|AL,Jefferson,33.5923,-86.7700,0;AL,Morgan,34.4145,-87.0875,0;AR,Yell,35.0540,-93.3935,11;CA,Contra Costa,37.8216,-122.0000,15;FL,Union,30.0014,-82.3712,0;GA,Sumter,32.0563,-83.9874,x;GA,Twiggs,32.6057,-83.2454,7;IA,Des Moines,40.8645,-91.3146,10;IL,Vermilion,40.1245,-87.6300,15;IN,Clay,39.2645,-87.0911,0;IN,Hendricks,39.7606,-86.5264,14;KS,Harper,37.2861,-97.8920,5;KY,Boyle,37.6456,-84.7722,14;LA,Bienville,32.2290,-92.8479,0;MD,Allegany,39.5056,-78.9281,10;MD,Prince George's,38.6854,-76.9216,0;ME,Androscoggin,44.0223,-70.2656,0;MO,Montgomery,38.9106,-91.5349,8;NH,Rockingham,42.9126,-71.1245,0;NV,Nye,38.7694,-116.5184,x;NY,Broome,42.0090,-75.4788,0;OH,Highland,39.1448,-83.7380,0;OH,Knox,40.4476,-82.2602,10;OH,Meigs,39.0254,-82.2563,0;PA,Montour,40.9634,-76.6127,12;TN,Houston,36.3042,-87.9459,x;TX,Gregg,32.4010,-94.8269,0;VA,Danville (city),36.5860,-79.3950,15;VT,Caledonia,44.4112,-72.1393,9;WA,Ferry,48.9924,-118.5081,7;WA,King,47.3615,-122.0287,0;WI,Dodge,43.3194,-88.9557,0;WV,Boone,38.0809,-81.8340,9;VA,Danville (city),36.5818,-79.4010,z9;VA,Danville (city),36.5818,-79.4010,z9;VA,Danville (city),36.5818,-79.4010,z9
 Danville Center|IA,Des Moines,40.8570,-91.3135,0;VT,Caledonia,44.4201,-72.1204,0
 Danville Corner|ME,Androscoggin,44.0362,-70.2559,0
 Danville Estates|VA,Danville (city),36.6212,-79.4000,0
@@ -428,7 +428,7 @@ Dartford|WA,Spokane,47.7846,-117.4169,0
 Dartmont|WV,Boone,38.1915,-81.7223,0
 Dartmoor|VA,Stafford,38.3620,-77.2917,0;WV,Barbour,38.9954,-79.9362,0
 Dartmound|MO,St. Charles,38.5681,-90.9018,x
-Dartmouth|KS,Barton,38.3633,-98.6459,0
+Dartmouth|KS,Barton,38.3633,-98.6459,0;NH,Grafton,43.7041,-72.2899,y13,Dartmouth College;NH,Grafton,43.7041,-72.2899,y13,Dartmouth College;NH,Grafton,43.7041,-72.2899,y13,Dartmouth College;NH,Grafton,43.7041,-72.2899,y13,Dartmouth College
 Dartmouth Estates|GA,Clayton,33.5515,-84.4008,0
 Dartmouth Hills|PA,Montgomery,40.1073,-75.3600,0
 Dartmouth Woods|DE,New Castle,39.8334,-75.5108,0
@@ -472,7 +472,7 @@ Dauterive Landing|LA,Iberia,30.0810,-91.6498,0
 Davant|LA,Plaquemines,29.6085,-89.8484,0
 Dave|AR,Hempstead,33.6426,-93.8810,0
 Davella|KY,Martin,37.7982,-82.5818,0
-Davenport|AL,Montgomery,32.0657,-86.4064,0;AR,White,35.4967,-91.7093,x;CA,Santa Cruz,37.0116,-122.1919,11;FL,Polk,28.1614,-81.6017,14;IA,Scott,41.5236,-90.5776,17;MO,Dade,37.4500,-94.0693,0;NC,Caldwell,36.0010,-81.5279,x;ND,Cass,46.7141,-97.0701,8;NE,Thayer,40.3128,-97.8120,8;NJ,Morris,41.0043,-74.4802,0;NJ,Ocean,39.9273,-74.3385,x;NY,Delaware,42.4717,-74.8446,0;OK,Lincoln,35.7048,-96.7653,10;TX,Red River,33.9251,-95.1366,0;VA,Buchanan,37.1007,-82.1368,0;WA,Lincoln,47.6540,-118.1500,11
+Davenport|AL,Montgomery,32.0657,-86.4064,0;AR,White,35.4967,-91.7093,x;CA,Santa Cruz,37.0116,-122.1919,11;FL,Polk,28.1614,-81.6017,14;IA,Scott,41.5236,-90.5776,17;MO,Dade,37.4500,-94.0693,0;NC,Caldwell,36.0010,-81.5279,x;ND,Cass,46.7141,-97.0701,8;NE,Thayer,40.3128,-97.8120,8;NJ,Morris,41.0043,-74.4802,0;NJ,Ocean,39.9273,-74.3385,x;NY,Delaware,42.4717,-74.8446,0;OK,Lincoln,35.7048,-96.7653,10;TX,Red River,33.9251,-95.1366,0;VA,Buchanan,37.1007,-82.1368,0;WA,Lincoln,47.6540,-118.1500,11;FL,Polk,28.1580,-81.6024,z9;FL,Polk,28.1580,-81.6024,z9;FL,Polk,28.1580,-81.6024,z9
 Davenport Center|NY,Delaware,42.4481,-74.9190,11
 Davenport Forks|NC,Washington,35.9196,-76.4360,0
 Davenport Landing|CA,Santa Cruz,37.0244,-122.2158,0;KY,Muhlenberg,37.2364,-86.9200,0
@@ -490,7 +490,7 @@ Davids|LA,Iberia,29.9516,-91.8737,0
 Davids Crossroads|VA,Prince William,38.5612,-77.5350,0
 Davids Mill|VA,Chesapeake (city),36.7958,-76.4386,0
 Davidsburg|PA,York,39.9837,-76.8944,0
-Davidson|AR,Crawford,35.7001,-94.4769,0;AR,Nevada,33.4571,-93.2391,0;ID,Idaho,45.8429,-116.5954,0;IN,Harrison,37.9676,-86.0472,0;ME,Penobscot,45.8367,-68.4961,x;MN,Polk,47.8766,-96.8473,0;MS,Clarke,32.2015,-88.4917,x;NC,Mecklenburg,35.4993,-80.8487,14;OK,Tillman,34.2409,-99.0756,8;PA,Fayette,39.7229,-79.8801,0;PA,Fayette,39.9887,-79.8464,0;SC,Hampton,32.7249,-80.9007,0;TN,Fentress,36.2776,-85.1050,0;TN,Pickett,36.5681,-85.0224,0;TX,Burleson,30.4722,-96.6311,0
+Davidson|AR,Crawford,35.7001,-94.4769,0;AR,Nevada,33.4571,-93.2391,0;ID,Idaho,45.8429,-116.5954,0;IN,Harrison,37.9676,-86.0472,0;ME,Penobscot,45.8367,-68.4961,x;MN,Polk,47.8766,-96.8473,0;MS,Clarke,32.2015,-88.4917,x;NC,Mecklenburg,35.4993,-80.8487,14;OK,Tillman,34.2409,-99.0756,8;PA,Fayette,39.7229,-79.8801,0;PA,Fayette,39.9887,-79.8464,0;SC,Hampton,32.7249,-80.9007,0;TN,Fentress,36.2776,-85.1050,0;TN,Pickett,36.5681,-85.0224,0;TX,Burleson,30.4722,-96.6311,0;NC,Mecklenburg,35.4993,-80.8485,z9;NC,Mecklenburg,35.4993,-80.8485,z9;NC,Mecklenburg,35.4993,-80.8485,z9;NC,Mecklenburg,35.4993,-80.8485,z9
 Davidson County|NC,,35.793,-80.213,c;TN,,36.170,-86.785,c
 Davidson Heights|PA,Beaver,40.5834,-80.2598,0
 Davidson River|NC,Transylvania,35.2534,-82.6840,0
@@ -639,7 +639,7 @@ Dayspring Estates|MD,Carroll,39.6348,-76.9005,0
 Daysville|FL,Alachua,29.6277,-82.3695,0;IL,Ogle,41.9845,-89.3184,0;KY,Todd,36.8023,-87.0669,0;MD,Frederick,39.4926,-77.2964,0;NY,Oswego,43.5287,-76.1824,0;TN,Cumberland,35.8948,-84.7699,0;VA,Loudoun,39.0298,-77.4080,x;WV,Upshur,38.9607,-80.1609,0
 Daysville Acres|MD,Frederick,39.4868,-77.2900,0
 Daysville Corner|NY,Oswego,43.5417,-76.1933,0
-Dayton|AL,Marengo,32.3510,-87.6420,5;AR,Sebastian,35.1143,-94.2266,0;CA,Butte,39.6485,-121.8722,0;IA,Iowa,41.8517,-92.1860,0;IA,Page,40.7286,-94.9258,x;IA,Webster,42.2614,-94.0686,10;ID,Franklin,42.1130,-111.9936,9;IL,Henry,41.4892,-90.3215,0;IL,LaSalle,41.3848,-88.7942,10;IN,Tippecanoe,40.3742,-86.7689,10;KY,Campbell,39.1128,-84.4727,13;LA,East Baton Rouge,30.4882,-91.1618,0;MD,Howard,39.2393,-76.9866,0;MI,Berrien,41.7984,-86.4395,0;MI,Tuscola,43.4617,-83.2874,0;MN,Hennepin,45.2439,-93.5150,13;MO,Cass,38.4853,-94.1938,0;MT,Lake,47.8658,-114.2790,8;NJ,Middlesex,40.3726,-74.5102,11;NM,Eddy,32.7315,-104.3852,0;NV,Lyon,39.2371,-119.5930,14;NY,Cattaraugus,42.4170,-78.9770,0;OH,Montgomery,39.7589,-84.1916,17;OR,Yamhill,45.2207,-123.0762,11;PA,Armstrong,40.8803,-79.2420,9;PA,Dauphin,40.5768,-76.6486,0;TN,Rhea,35.4940,-85.0125,13;TX,Liberty,30.0466,-94.8852,13;VA,Rockingham,38.4148,-78.9386,11;WA,Clark,45.9315,-122.5273,0;WA,Columbia,46.3238,-117.9724,11;WA,Mason,47.2268,-123.2252,0;WI,Green,42.8269,-89.5132,0;WV,Preston,39.3129,-79.5873,0;WY,Sheridan,44.8752,-107.2623,10
+Dayton|AL,Marengo,32.3510,-87.6420,5;AR,Sebastian,35.1143,-94.2266,0;CA,Butte,39.6485,-121.8722,0;IA,Iowa,41.8517,-92.1860,0;IA,Page,40.7286,-94.9258,x;IA,Webster,42.2614,-94.0686,10;ID,Franklin,42.1130,-111.9936,9;IL,Henry,41.4892,-90.3215,0;IL,LaSalle,41.3848,-88.7942,10;IN,Tippecanoe,40.3742,-86.7689,10;KY,Campbell,39.1128,-84.4727,13;LA,East Baton Rouge,30.4882,-91.1618,0;MD,Howard,39.2393,-76.9866,0;MI,Berrien,41.7984,-86.4395,0;MI,Tuscola,43.4617,-83.2874,0;MN,Hennepin,45.2439,-93.5150,13;MO,Cass,38.4853,-94.1938,0;MT,Lake,47.8658,-114.2790,8;NJ,Middlesex,40.3726,-74.5102,11;NM,Eddy,32.7315,-104.3852,0;NV,Lyon,39.2371,-119.5930,14;NY,Cattaraugus,42.4170,-78.9770,0;OH,Montgomery,39.7589,-84.1916,17;OR,Yamhill,45.2207,-123.0762,11;PA,Armstrong,40.8803,-79.2420,9;PA,Dauphin,40.5768,-76.6486,0;TN,Rhea,35.4940,-85.0125,13;TX,Liberty,30.0466,-94.8852,13;VA,Rockingham,38.4148,-78.9386,11;WA,Clark,45.9315,-122.5273,0;WA,Columbia,46.3238,-117.9724,11;WA,Mason,47.2268,-123.2252,0;WI,Green,42.8269,-89.5132,0;WV,Preston,39.3129,-79.5873,0;WY,Sheridan,44.8752,-107.2623,10;VA,Rockingham,38.4162,-78.9405,z9;VA,Rockingham,38.4162,-78.9405,z9;VA,Rockingham,38.4162,-78.9405,z9
 Dayton Avenue|CA,Los Angeles,34.0839,-118.2226,0
 Dayton Center|MI,Newaygo,43.5106,-85.9801,0
 Dayton Lakes|TX,Liberty,30.1447,-94.8221,6
@@ -658,3 +658,38 @@ Dayville|CT,Northeastern Connecticut,41.8465,-71.8876,9;IN,Warrick,37.9542,-87.3
 Daze|AZ,Coconino,35.2489,-112.4043,0
 Dazet Estates|LA,St. Bernard,29.9333,-89.9267,0
 Dazey|ND,Barnes,47.1905,-98.2018,6
+Daytona State College|FL,Volusia,29.2028,-81.0495,y14;FL,Volusia,29.2028,-81.0495,y14;FL,Volusia,29.2028,-81.0495,y14;FL,Volusia,29.2028,-81.0495,y14
+Dalton State College|GA,Whitfield,34.7742,-85.0028,y13;GA,Whitfield,34.7742,-85.0028,y13;GA,Whitfield,34.7742,-85.0028,y13;GA,Whitfield,34.7742,-85.0028,y13
+Dalton State|GA,Whitfield,34.7742,-85.0028,y13,Dalton State College;GA,Whitfield,34.7742,-85.0028,y13,Dalton State College;GA,Whitfield,34.7742,-85.0028,y13,Dalton State College;GA,Whitfield,34.7742,-85.0028,y13,Dalton State College
+Danville Area Community College|IL,Vermilion,40.1275,-87.5879,y11;IL,Vermilion,40.1275,-87.5879,y11;IL,Vermilion,40.1275,-87.5879,y11;IL,Vermilion,40.1275,-87.5879,y11
+DACC|IL,Vermilion,40.1275,-87.5879,y11,Danville Area Community College;IL,Vermilion,40.1275,-87.5879,y11,Danville Area Community College;IL,Vermilion,40.1275,-87.5879,y11,Danville Area Community College;IL,Vermilion,40.1275,-87.5879,y11,Danville Area Community College
+Danville Community College|IL,Vermilion,40.1275,-87.5879,y11,Danville Area Community College;VA,Danville (city),36.5653,-79.4088,y11;IL,Vermilion,40.1275,-87.5879,y11,Danville Area Community College;VA,Danville (city),36.5653,-79.4088,y11;IL,Vermilion,40.1275,-87.5879,y11,Danville Area Community College;VA,Danville (city),36.5653,-79.4088,y11;IL,Vermilion,40.1275,-87.5879,y11,Danville Area Community College;VA,Danville (city),36.5653,-79.4088,y11
+Danville Junior College|IL,Vermilion,40.1275,-87.5879,y11,Danville Area Community College;IL,Vermilion,40.1275,-87.5879,y11,Danville Area Community College;IL,Vermilion,40.1275,-87.5879,y11,Danville Area Community College;IL,Vermilion,40.1275,-87.5879,y11,Danville Area Community College
+Davenport University|MI,Kent,42.8500,-85.5335,y11;MI,Kent,42.8500,-85.5335,y11;MI,Kent,42.8500,-85.5335,y11;MI,Kent,42.8500,-85.5335,y11
+Dakota County Technical College|MN,Dakota,44.7373,-93.0781,y11;MN,Dakota,44.7373,-93.0781,y11;MN,Dakota,44.7373,-93.0781,y11;MN,Dakota,44.7373,-93.0781,y11
+Dawson Community College|MT,Dawson,47.0854,-104.7255,y8;MT,Dawson,47.0854,-104.7255,y8;MT,Dawson,47.0854,-104.7255,y8;MT,Dawson,47.0854,-104.7255,y8
+Dawson College|MT,Dawson,47.0854,-104.7255,y8,Dawson Community College;MT,Dawson,47.0854,-104.7255,y8,Dawson Community College;MT,Dawson,47.0854,-104.7255,y8,Dawson Community College;MT,Dawson,47.0854,-104.7255,y8,Dawson Community College
+Dawson Junior College|MT,Dawson,47.0854,-104.7255,y8,Dawson Community College;MT,Dawson,47.0854,-104.7255,y8,Dawson Community College;MT,Dawson,47.0854,-104.7255,y8,Dawson Community College;MT,Dawson,47.0854,-104.7255,y8,Dawson Community College
+Dartmouth College|NH,Grafton,43.7041,-72.2899,y13;NH,Grafton,43.7041,-72.2899,y13;NH,Grafton,43.7041,-72.2899,y13;NH,Grafton,43.7041,-72.2899,y13
+Daemen University|NY,Erie,42.9656,-78.7881,y11;NY,Erie,42.9656,-78.7881,y11;NY,Erie,42.9656,-78.7881,y11;NY,Erie,42.9656,-78.7881,y11
+Davis College|NY,Warren,43.7307,-73.8121,y8;NY,Warren,43.7307,-73.8121,y8;NY,Warren,43.7307,-73.8121,y8;NY,Warren,43.7307,-73.8121,y8
+Davidson-Davie Community College|NC,Davidson,35.8655,-80.1819,y11;NC,Davidson,35.8655,-80.1819,y11;NC,Davidson,35.8655,-80.1819,y11;NC,Davidson,35.8655,-80.1819,y11
+Davidson College|NC,Mecklenburg,35.4998,-80.8440,y11;NC,Mecklenburg,35.4998,-80.8440,y11;NC,Mecklenburg,35.4998,-80.8440,y11;NC,Mecklenburg,35.4998,-80.8440,y11
+Dakota College at Bottineau|ND,Bottineau,48.8325,-100.4411,y11;ND,Bottineau,48.8325,-100.4411,y11;ND,Bottineau,48.8325,-100.4411,y11;ND,Bottineau,48.8325,-100.4411,y11
+Dakota State University|SD,Lake,44.0130,-97.1134,y11;SD,Lake,44.0130,-97.1134,y11;SD,Lake,44.0130,-97.1134,y11;SD,Lake,44.0130,-97.1134,y11
+Dakota State|SD,Lake,44.0130,-97.1134,y11,Dakota State University;SD,Lake,44.0130,-97.1134,y11,Dakota State University;SD,Lake,44.0130,-97.1134,y11,Dakota State University;SD,Lake,44.0130,-97.1134,y11,Dakota State University
+Dakota Wesleyan University|SD,Davison,43.6974,-98.0312,y8;SD,Davison,43.6974,-98.0312,y8;SD,Davison,43.6974,-98.0312,y8;SD,Davison,43.6974,-98.0312,y8
+David Lipscomb University|TN,Davidson,36.1063,-86.7998,y13,Lipscomb University;TN,Davidson,36.1063,-86.7998,y13,Lipscomb University;TN,Davidson,36.1063,-86.7998,y13,Lipscomb University;TN,Davidson,36.1063,-86.7998,y13,Lipscomb University
+David Lipscomb|TN,Davidson,36.1063,-86.7998,y13,Lipscomb University;TN,Davidson,36.1063,-86.7998,y13,Lipscomb University;TN,Davidson,36.1063,-86.7998,y13,Lipscomb University;TN,Davidson,36.1063,-86.7998,y13,Lipscomb University
+Dallas Baptist University|TX,Dallas,32.7100,-96.9470,y11;TX,Dallas,32.7100,-96.9470,y11;TX,Dallas,32.7100,-96.9470,y11;TX,Dallas,32.7100,-96.9470,y11
+Dallas Christian College|TX,Dallas,32.9137,-96.8871,y8;TX,Dallas,32.9137,-96.8871,y8;TX,Dallas,32.9137,-96.8871,y8;TX,Dallas,32.9137,-96.8871,y8
+Dallas Institute of Funeral Service|TX,Dallas,32.7714,-96.6834,y8;TX,Dallas,32.7714,-96.6834,y8;TX,Dallas,32.7714,-96.6834,y8;TX,Dallas,32.7714,-96.6834,y8
+Dallas Theological Seminary|TX,Dallas,32.7954,-96.7805,y11;TX,Dallas,32.7954,-96.7805,y11;TX,Dallas,32.7954,-96.7805,y11;TX,Dallas,32.7954,-96.7805,y11
+Dallas College|TX,Dallas,32.7663,-96.7940,y15;TX,Dallas,32.7663,-96.7940,y15;TX,Dallas,32.7663,-96.7940,y15;TX,Dallas,32.7663,-96.7940,y15
+Davis & Elkins College|WV,Randolph,38.9312,-79.8460,y8;WV,Randolph,38.9312,-79.8460,y8;WV,Randolph,38.9312,-79.8460,y8;WV,Randolph,38.9312,-79.8460,y8
+Daybreak University|CA,Orange,33.8379,-117.8895,y8;CA,Orange,33.8379,-117.8895,y8;CA,Orange,33.8379,-117.8895,y8;CA,Orange,33.8379,-117.8895,y8
+Daytona Beach Surfside|FL,Volusia,29.2251,-81.0097,z9;FL,Volusia,29.2251,-81.0097,z9;FL,Volusia,29.2251,-81.0097,z9
+Dansville Downtown|NY,Livingston,42.5604,-77.6955,z9;NY,Livingston,42.5604,-77.6955,z9;NY,Livingston,42.5604,-77.6955,z9
+Daniel's Hill|VA,Lynchburg (city),37.4228,-79.1457,z9;VA,Lynchburg (city),37.4228,-79.1457,z9;VA,Lynchburg (city),37.4228,-79.1457,z9
+Dante Downtown|VA,Russell,36.9781,-82.2978,z9;VA,Russell,36.9781,-82.2978,z9;VA,Russell,36.9781,-82.2978,z9
+Danville Tobacco Warehouse and|VA,Danville (city),36.5883,-79.3897,z9;VA,Danville (city),36.5883,-79.3897,z9;VA,Danville (city),36.5883,-79.3897,z9

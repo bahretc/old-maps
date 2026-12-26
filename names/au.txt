@@ -1,6 +1,6 @@
 Au Gres|MI,Arenac,44.0486,-83.6958,10
 Au Sable|MI,Iosco,44.4108,-83.3322,10
-Au Sable Forks|NY,Essex,44.4417,-73.6746,11
+Au Sable Forks|NY,Essex,44.4417,-73.6746,11;NY,Essex,44.4399,-73.6790,z9;NY,Essex,44.4399,-73.6790,z9;NY,Essex,44.4399,-73.6790,z9
 Au Sable River Park|MI,Roscommon,44.4034,-84.4603,0
 Au Train|MI,Alger,46.4302,-86.8368,0
 Auberry|CA,Fresno,37.0808,-119.4854,15
@@ -46,7 +46,7 @@ Audubon Forest|GA,Cherokee,34.0893,-84.5652,0;GA,Douglas,33.7159,-84.7763,0
 Audubon Gardens|PA,Montgomery,40.1309,-75.4318,0
 Audubon Hills|TN,Knox,35.8595,-84.1652,0
 Audubon Homes|SC,Aiken,33.5201,-81.9346,0
-Audubon Park|FL,Hillsborough,27.9258,-82.5238,0;KY,Jefferson,38.2040,-85.7252,11;LA,Ouachita,32.5871,-91.9815,0;NJ,Camden,39.8965,-75.0877,10;SC,Sumter,33.9271,-80.3837,0;TX,Harris,29.9453,-95.2693,0
+Audubon Park|FL,Hillsborough,27.9258,-82.5238,0;KY,Jefferson,38.2040,-85.7252,11;LA,Ouachita,32.5871,-91.9815,0;NJ,Camden,39.8965,-75.0877,10;SC,Sumter,33.9271,-80.3837,0;TX,Harris,29.9453,-95.2693,0;NY,New York,40.8346,-73.9469,z9;NY,New York,40.8345,-73.9470,z9;NY,New York,40.8345,-73.9470,z9;NY,New York,40.8345,-73.9470,z9
 Audubon Place|AL,Tuscaloosa,33.2101,-87.5578,0;LA,St. Tammany,30.2946,-89.7598,0
 Audubon Place Plaza|LA,St. Tammany,30.2969,-89.7565,0
 Audubon Point|MS,Rankin,32.3849,-90.0143,0
@@ -109,7 +109,7 @@ Aurora Center|SD,Aurora,43.5269,-98.5898,5
 Aurora County|SD,,43.718,-98.562,c
 Aurora Gardens|LA,Orleans,29.9252,-89.9967,0
 Aurora Heights|CO,Arapahoe,39.7364,-104.8575,0
-Aurora Highlands|CO,Arapahoe,39.6897,-104.7797,0
+Aurora Highlands|CO,Arapahoe,39.6897,-104.7797,0;VA,Arlington,38.8587,-77.0632,z9;VA,Arlington,38.8587,-77.0632,z9;VA,Arlington,38.8587,-77.0632,z9
 Aurora Hills|CO,Arapahoe,39.7069,-104.8472,0;MD,Anne Arundel,39.0873,-76.6475,0;VA,Arlington,38.8515,-77.0641,0
 Aurora Knolls|CO,Arapahoe,39.6806,-104.7778,0
 Aurora Longoria Colonia|TX,Cameron,26.2134,-97.8264,0
@@ -121,7 +121,7 @@ Ausbon|NC,Washington,35.8049,-76.7641,x
 Ausmac|GA,Decatur,30.9963,-84.6241,0
 Austell|GA,Cobb,33.8126,-84.6344,13
 Austen|WV,Preston,39.3881,-79.8009,0
-Austerlitz|KY,Bourbon,38.0906,-84.2169,0;NY,Columbia,42.3118,-73.4732,0
+Austerlitz|KY,Bourbon,38.0906,-84.2169,0;NY,Columbia,42.3118,-73.4732,0;NY,Columbia,42.3084,-73.4734,z9;NY,Columbia,42.3084,-73.4734,z9;NY,Columbia,42.3084,-73.4734,z9
 Austin|AR,Conway,35.4420,-92.5265,0;AR,Lonoke,34.9984,-91.9838,12;AR,Van Buren,35.5306,-92.7907,0;CA,Santa Clara,37.2424,-121.9983,0;CO,Delta,38.7811,-107.9509,0;ID,Twin Falls,42.6563,-114.8492,x;IL,Cook,41.8875,-87.7648,0;IN,Scott,38.7584,-85.8080,12;KY,Barren,36.8253,-86.0191,0;MI,Hillsdale,41.7373,-84.6941,0;MI,Marquette,46.2844,-87.4571,0;MN,Mower,43.6666,-92.9746,15;MO,Cass,38.5028,-94.2999,0;MO,Dunklin,36.1609,-90.1593,0;MS,Tunica,34.6407,-90.4493,6;MT,Lewis and Clark,46.6391,-112.2453,0;NC,Wilkes,36.3237,-80.9770,0;NV,Lander,39.4933,-117.0695,10;NY,Cayuga,42.8109,-76.4708,0;OH,Ross,39.4367,-83.2224,0;OR,Grant,44.6027,-118.4966,0;PA,Potter,41.6312,-78.0914,9;RI,Washington,41.5907,-71.6551,0;SC,Laurens,34.4779,-82.1637,x;TN,Hardin,35.2017,-88.2392,0;TX,Travis,30.2672,-97.7431,20;UT,Sevier,38.6722,-112.1216,0;WA,Island,47.9915,-122.5399,0;WA,Spokane,47.6849,-117.1646,0
 Austin Acres|MN,Mower,43.6522,-93.0013,0;SC,Sumter,33.9099,-80.4240,0
 Austin Center|MI,Sanilac,43.6225,-82.9374,0
@@ -185,3 +185,25 @@ Auvinen Corner|MI,Gogebic,46.5202,-90.0963,0
 Aux Sable|IL,Grundy,41.3948,-88.3287,0
 Auxier|KY,Floyd,37.7370,-82.7582,9
 Auxvasse|MO,Callaway,39.0181,-91.8971,10
+Auburn University at Montgomery|AL,Montgomery,32.3674,-86.1775,y13;AL,Montgomery,32.3674,-86.1775,y13;AL,Montgomery,32.3674,-86.1775,y13;AL,Montgomery,32.3674,-86.1775,y13
+AUM|AL,Montgomery,32.3674,-86.1775,y13,Auburn University at Montgomery;AL,Montgomery,32.3674,-86.1775,y13,Auburn University at Montgomery;AL,Montgomery,32.3674,-86.1775,y13,Auburn University at Montgomery;AL,Montgomery,32.3674,-86.1775,y13,Auburn University at Montgomery
+Auburn Montgomery|AL,Montgomery,32.3674,-86.1775,y13,Auburn University at Montgomery;AL,Montgomery,32.3674,-86.1775,y13,Auburn University at Montgomery;AL,Montgomery,32.3674,-86.1775,y13,Auburn University at Montgomery;AL,Montgomery,32.3674,-86.1775,y13,Auburn University at Montgomery
+Auburn University|AL,Lee,32.5994,-85.4883,y15;AL,Lee,32.5994,-85.4883,y15;AL,Lee,32.5994,-85.4883,y15;AL,Lee,32.5994,-85.4883,y15
+Augusta Technical College|GA,Richmond,33.4190,-82.0484,y11;GA,Richmond,33.4190,-82.0484,y11;GA,Richmond,33.4190,-82.0484,y11;GA,Richmond,33.4190,-82.0484,y11
+Augustana College|IL,Rock Island,41.5024,-90.5506,y11;IL,Rock Island,41.5024,-90.5506,y11;IL,Rock Island,41.5024,-90.5506,y11;IL,Rock Island,41.5024,-90.5506,y11
+Aurora University|IL,Kane,41.7536,-88.3490,y13;IL,Kane,41.7536,-88.3490,y13;IL,Kane,41.7536,-88.3490,y13;IL,Kane,41.7536,-88.3490,y13
+AU|IN,Madison,40.1128,-85.6643,y11,Anderson University;SC,Anderson,34.5152,-82.6404,y11,Anderson University;VA,Danville (city),36.5773,-79.4132,y11,Averett University;IN,Madison,40.1128,-85.6643,y11,Anderson University;SC,Anderson,34.5152,-82.6404,y11,Anderson University;VA,Danville (city),36.5773,-79.4132,y11,Averett University;IN,Madison,40.1128,-85.6643,y11,Anderson University;SC,Anderson,34.5152,-82.6404,y11,Anderson University;VA,Danville (city),36.5773,-79.4132,y11,Averett University;IN,Madison,40.1128,-85.6643,y11,Anderson University;SC,Anderson,34.5152,-82.6404,y11,Anderson University;VA,Danville (city),36.5773,-79.4132,y11,Averett University
+Augsburg University|MN,Hennepin,44.9663,-93.2404,y11;MN,Hennepin,44.9663,-93.2404,y11;MN,Hennepin,44.9663,-93.2404,y11;MN,Hennepin,44.9663,-93.2404,y11
+Aultman College of Nursing and Health Sciences|OH,Stark,40.7962,-81.4041,y8;OH,Stark,40.7962,-81.4041,y8;OH,Stark,40.7962,-81.4041,y8;OH,Stark,40.7962,-81.4041,y8
+Aultman College|OH,Stark,40.7962,-81.4041,y8,Aultman College of Nursing and Health Sciences;OH,Stark,40.7962,-81.4041,y8,Aultman College of Nursing and Health Sciences;OH,Stark,40.7962,-81.4041,y8,Aultman College of Nursing and Health Sciences;OH,Stark,40.7962,-81.4041,y8,Aultman College of Nursing and Health Sciences
+Augustana University|SD,Minnehaha,43.5251,-96.7370,y11;SD,Minnehaha,43.5251,-96.7370,y11;SD,Minnehaha,43.5251,-96.7370,y11;SD,Minnehaha,43.5251,-96.7370,y11
+Augie|SD,Minnehaha,43.5251,-96.7370,y11,Augustana University;SD,Minnehaha,43.5251,-96.7370,y11,Augustana University;SD,Minnehaha,43.5251,-96.7370,y11,Augustana University;SD,Minnehaha,43.5251,-96.7370,y11,Augustana University
+Augustana College(SD)|SD,Minnehaha,43.5251,-96.7370,y11,Augustana University;SD,Minnehaha,43.5251,-96.7370,y11,Augustana University;SD,Minnehaha,43.5251,-96.7370,y11,Augustana University;SD,Minnehaha,43.5251,-96.7370,y11,Augustana University
+Austin Peay State University|TN,Montgomery,36.5333,-87.3541,y14;TN,Montgomery,36.5333,-87.3541,y14;TN,Montgomery,36.5333,-87.3541,y14;TN,Montgomery,36.5333,-87.3541,y14
+Austin College|TX,Grayson,33.6463,-96.5963,y11;TX,Grayson,33.6463,-96.5963,y11;TX,Grayson,33.6463,-96.5963,y11;TX,Grayson,33.6463,-96.5963,y11
+Austin Community College District|TX,Travis,30.3263,-97.7138,y15;TX,Travis,30.3263,-97.7138,y15;TX,Travis,30.3263,-97.7138,y15;TX,Travis,30.3263,-97.7138,y15
+Austin Presbyterian Theological Seminary|TX,Travis,30.2920,-97.7370,y8;TX,Travis,30.2920,-97.7370,y8;TX,Travis,30.2920,-97.7370,y8;TX,Travis,30.2920,-97.7370,y8
+AULA|CA,Los Angeles,33.9885,-118.3845,y8,Antioch University-Los Angeles;CA,Los Angeles,33.9885,-118.3845,y8,Antioch University-Los Angeles;CA,Los Angeles,33.9885,-118.3845,y8,Antioch University-Los Angeles;CA,Los Angeles,33.9885,-118.3845,y8,Antioch University-Los Angeles
+AUSB|CA,Santa Barbara,34.4192,-119.6958,y8,Antioch University-Santa Barbara;CA,Santa Barbara,34.4192,-119.6958,y8,Antioch University-Santa Barbara;CA,Santa Barbara,34.4192,-119.6958,y8,Antioch University-Santa Barbara;CA,Santa Barbara,34.4192,-119.6958,y8,Antioch University-Santa Barbara
+Augusta University|GA,Richmond,33.4704,-81.9891,y14;GA,Richmond,33.4704,-81.9891,y14;GA,Richmond,33.4704,-81.9891,y14;GA,Richmond,33.4704,-81.9891,y14
+Aurora Village-Wells College|NY,Cayuga,42.7527,-76.7010,z9;NY,Cayuga,42.7527,-76.7010,z9;NY,Cayuga,42.7527,-76.7010,z9

@@ -49,7 +49,7 @@ Eneck|GA,Screven,32.6010,-81.4026,x
 Enemy Swim|SD,Day,45.4279,-97.2915,9
 Energy|IL,Williamson,37.7739,-89.0265,10;MO,Scotland,40.4042,-92.3457,0;MS,Clarke,32.1796,-88.5498,0;PA,Lawrence,40.9295,-80.2648,0;TX,Comanche,31.7629,-98.3692,0;TX,Comanche,31.7629,-98.3695,0
 Enetai|WA,Kitsap,47.5848,-122.5987,9
-Enfield|CT,Capitol,41.9762,-72.5918,0;IL,White,38.0995,-88.3375,10;MA,Hampshire,42.3168,-72.3329,x;ME,Penobscot,45.2489,-68.5684,0;MN,Wright,45.3575,-93.9314,0;NC,Halifax,36.1810,-77.6666,11;NH,Grafton,43.6406,-72.1440,11;NY,Tompkins,42.4359,-76.6313,0;OH,Harrison,40.2931,-81.0595,x;PA,Montgomery,40.0962,-75.1966,0;VA,King William,37.7454,-77.2186,0
+Enfield|CT,Capitol,41.9762,-72.5918,0;IL,White,38.0995,-88.3375,10;MA,Hampshire,42.3168,-72.3329,x;ME,Penobscot,45.2489,-68.5684,0;MN,Wright,45.3575,-93.9314,0;NC,Halifax,36.1810,-77.6666,11;NH,Grafton,43.6406,-72.1440,11;NY,Tompkins,42.4359,-76.6313,0;OH,Harrison,40.2931,-81.0595,x;PA,Montgomery,40.0962,-75.1966,0;VA,King William,37.7454,-77.2186,0;NC,Halifax,36.1810,-77.6684,z9;NC,Halifax,36.1810,-77.6684,z9;NC,Halifax,36.1810,-77.6684,z9;NC,Halifax,36.1810,-77.6684,z9
 Enfield Center|NH,Grafton,43.5901,-72.1109,0
 Engadine|MI,Mackinac,46.1167,-85.5709,0
 Engel|UT,Salt Lake,40.6938,-111.9744,0
@@ -182,3 +182,12 @@ Enumclaw|WA,King,47.2043,-121.9915,14
 Enville|OK,Love,33.9837,-96.9864,0;TN,Chester,35.3848,-88.4275,8
 Enyart|MO,Gentry,40.3622,-94.5480,0
 Enzor|MS,Lauderdale,32.3118,-88.6198,0
+Enterprise State Community College|AL,Coffee,31.2975,-85.8370,y11;AL,Coffee,31.2975,-85.8370,y11;AL,Coffee,31.2975,-85.8370,y11;AL,Coffee,31.2975,-85.8370,y11
+Enterprise-Ozark Community College|AL,Coffee,31.2975,-85.8370,y11,Enterprise State Community College;AL,Coffee,31.2975,-85.8370,y11,Enterprise State Community College;AL,Coffee,31.2975,-85.8370,y11,Enterprise State Community College;AL,Coffee,31.2975,-85.8370,y11,Enterprise State Community College
+Enterprise State Junior College|AL,Coffee,31.2975,-85.8370,y11,Enterprise State Community College;AL,Coffee,31.2975,-85.8370,y11,Enterprise State Community College;AL,Coffee,31.2975,-85.8370,y11,Enterprise State Community College;AL,Coffee,31.2975,-85.8370,y11,Enterprise State Community College
+ENC|MA,Norfolk,42.2712,-71.0111,y8,Eastern Nazarene College;MA,Norfolk,42.2712,-71.0111,y8,Eastern Nazarene College;MA,Norfolk,42.2712,-71.0111,y8,Eastern Nazarene College;MA,Norfolk,42.2712,-71.0111,y8,Eastern Nazarene College
+Endicott College|MA,Essex,42.5533,-70.8408,y11;MA,Essex,42.5533,-70.8408,y11;MA,Essex,42.5533,-70.8408,y11;MA,Essex,42.5533,-70.8408,y11
+ENMU-Portales|NM,Roosevelt,34.1756,-103.3482,y13,Eastern New Mexico University;NM,Roosevelt,34.1756,-103.3482,y13,Eastern New Mexico University;NM,Roosevelt,34.1756,-103.3482,y13,Eastern New Mexico University;NM,Roosevelt,34.1756,-103.3482,y13,Eastern New Mexico University
+Ensign College|UT,Salt Lake,40.7711,-111.9002,y13;UT,Salt Lake,40.7711,-111.9002,y13;UT,Salt Lake,40.7711,-111.9002,y13;UT,Salt Lake,40.7711,-111.9002,y13
+ENMU - Ruidoso Branch Community College|NM,Lincoln,33.3464,-105.6773,y8,Eastern New Mexico University Ruidoso Branch Community College;NM,Lincoln,33.3464,-105.6773,y8,Eastern New Mexico University Ruidoso Branch Community College;NM,Lincoln,33.3464,-105.6773,y8,Eastern New Mexico University Ruidoso Branch Community College;NM,Lincoln,33.3464,-105.6773,y8,Eastern New Mexico University Ruidoso Branch Community College
+Enlarged Erie Canal|NY,Albany,42.7831,-73.7060,z9;NY,Albany,42.7831,-73.7060,z9;NY,Albany,42.7831,-73.7060,z9

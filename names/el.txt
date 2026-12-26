@@ -325,9 +325,9 @@ Eliska|AL,Monroe,31.3527,-87.6830,0
 Elite Acres|MD,Wicomico,38.4226,-75.6699,0
 Elixer|MO,Dallas,37.8920,-93.1185,0
 Eliza|AL,Jackson,34.8640,-85.6130,0;IL,Mercer,41.2959,-90.9676,6;LA,West Baton Rouge,30.3288,-91.2290,0
-Elizabeth|AR,Fulton,36.3315,-92.0960,0;CO,Elbert,39.3603,-104.5969,11;FL,Hillsborough,27.9663,-82.4500,0;GA,Cobb,33.9762,-84.5474,0;IL,Jo Daviess,42.3178,-90.2215,9;IN,Harrison,38.1212,-85.9741,8;LA,Allen,30.8685,-92.7929,9;MN,Otter Tail,46.3797,-96.1292,7;MS,Washington,33.4237,-90.8812,8;NC,Mecklenburg,35.2138,-80.8053,0;NJ,Union,40.6640,-74.2107,17;OH,Muskingum,39.8753,-82.0618,0;PA,Allegheny,40.2692,-79.8898,10;TN,Crockett,35.9645,-89.1776,0;TN,Morgan,36.1542,-84.5763,0;TX,Jefferson,30.0766,-94.1888,0;WV,Wirt,39.0634,-81.3951,9
+Elizabeth|AR,Fulton,36.3315,-92.0960,0;CO,Elbert,39.3603,-104.5969,11;FL,Hillsborough,27.9663,-82.4500,0;GA,Cobb,33.9762,-84.5474,0;IL,Jo Daviess,42.3178,-90.2215,9;IN,Harrison,38.1212,-85.9741,8;LA,Allen,30.8685,-92.7929,9;MN,Otter Tail,46.3797,-96.1292,7;MS,Washington,33.4237,-90.8812,8;NC,Mecklenburg,35.2138,-80.8053,0;NJ,Union,40.6640,-74.2107,17;OH,Muskingum,39.8753,-82.0618,0;PA,Allegheny,40.2692,-79.8898,10;TN,Crockett,35.9645,-89.1776,0;TN,Morgan,36.1542,-84.5763,0;TX,Jefferson,30.0766,-94.1888,0;WV,Wirt,39.0634,-81.3951,9;NC,Mecklenburg,35.2137,-80.8186,z9;NC,Mecklenburg,35.2137,-80.8186,z9;NC,Mecklenburg,35.2137,-80.8186,z9;NC,Mecklenburg,35.2137,-80.8186,z9
 Elizabeth Acres|FL,Hillsborough,27.6493,-82.3904,0;VA,Portsmouth (city),36.8224,-76.3866,0
-Elizabeth City|NC,Cleveland,35.2929,-81.4912,0;NC,Pasquotank,36.2946,-76.2510,14
+Elizabeth City|NC,Cleveland,35.2929,-81.4912,0;NC,Pasquotank,36.2946,-76.2510,14;NC,Pasquotank,36.3005,-76.2253,z9;NC,Pasquotank,36.3005,-76.2253,z9;NC,Pasquotank,36.3005,-76.2253,z9;NC,Pasquotank,36.3005,-76.2253,z9
 Elizabeth City Beach|NC,Camden,36.2546,-76.0980,0
 Elizabeth Colonia|TX,Hidalgo,26.1834,-97.8822,0
 Elizabeth Court|FL,Hillsborough,28.0301,-82.4214,0
@@ -361,7 +361,7 @@ Elk Flat|OR,Union,45.5693,-117.8191,x
 Elk Forest|MD,Cecil,39.5340,-75.8669,0;WV,Kanawha,38.3895,-81.5932,0
 Elk Fork|OH,Vinton,39.2826,-82.4682,0
 Elk Garden|VA,Russell,36.9090,-81.9801,0;WV,Mineral,39.3834,-79.1542,8
-Elk Grove|CA,Humboldt,41.3643,-124.0226,x;CA,Sacramento,38.4088,-121.3716,17;PA,Columbia,41.3062,-76.4069,8;WI,Lafayette,42.6717,-90.3910,0
+Elk Grove|CA,Humboldt,41.3643,-124.0226,x;CA,Sacramento,38.4088,-121.3716,17;PA,Columbia,41.3062,-76.4069,8;WI,Lafayette,42.6717,-90.3910,0;CA,Sacramento,38.4090,-121.3648,z9;CA,Sacramento,38.4090,-121.3648,z9;CA,Sacramento,38.4090,-121.3648,z9
 Elk Grove Village|IL,Cook,42.0039,-87.9703,15
 Elk Haven|MD,Cecil,39.5671,-75.8583,0
 Elk Hill|VA,Goochland,37.7176,-78.0875,0
@@ -394,7 +394,7 @@ Elk Shores|AL,Lauderdale,34.8176,-87.2214,0
 Elk Springs|CO,Moffat,40.3555,-108.4484,0;MO,McDonald,36.5837,-94.4563,0
 Elk Summit|ID,Idaho,46.3238,-114.6498,0
 Elk Valley|KY,Muhlenberg,37.2320,-87.0566,x;NC,Avery,36.1721,-81.9112,0;TN,Campbell,36.4837,-84.2458,0
-Elka Park|NY,Greene,42.1593,-74.1574,0
+Elka Park|NY,Greene,42.1593,-74.1574,0;NY,Greene,42.1562,-74.1682,z9;NY,Greene,42.1562,-74.1682,z9;NY,Greene,42.1562,-74.1682,z9
 Elkader|IA,Clayton,42.8539,-91.4054,10;KS,Logan,38.7933,-100.8588,0
 Elkahatchee Heights|AL,Tallapoosa,32.8968,-85.9730,0
 Elkahatchee Park|AL,Tallapoosa,32.9196,-85.9711,0
@@ -439,7 +439,7 @@ Elkridge Heights|MD,Howard,39.2121,-76.7180,0
 Elks|LA,Lafayette,30.1827,-91.9893,0
 Elks Terrace|NJ,Salem,39.5590,-75.4410,0
 Elks View|OH,Ashtabula,41.8895,-80.8285,0
-Elkton|CO,Gunnison,38.9636,-107.0334,0;CO,Teller,38.7222,-105.1505,0;FL,Hillsborough,27.8207,-82.3392,0;FL,St. Johns,29.7830,-81.4259,0;IA,Buena Vista,42.7975,-95.3683,0;IL,Washington,38.2917,-89.5568,0;KY,Todd,36.8100,-87.1542,11;MD,Cecil,39.6068,-75.8333,14;MI,Huron,43.8195,-83.1808,10;MN,Mower,43.6627,-92.7085,7;MO,Hickory,37.8525,-93.4260,0;NC,Bladen,34.4668,-78.6053,0;OH,Columbiana,40.7620,-80.6987,0;OR,Douglas,43.6376,-123.5682,8;SD,Brookings,44.2361,-96.4812,10;TN,Giles,35.0523,-86.8886,9;VA,Rockingham,38.4079,-78.6236,12
+Elkton|CO,Gunnison,38.9636,-107.0334,0;CO,Teller,38.7222,-105.1505,0;FL,Hillsborough,27.8207,-82.3392,0;FL,St. Johns,29.7830,-81.4259,0;IA,Buena Vista,42.7975,-95.3683,0;IL,Washington,38.2917,-89.5568,0;KY,Todd,36.8100,-87.1542,11;MD,Cecil,39.6068,-75.8333,14;MI,Huron,43.8195,-83.1808,10;MN,Mower,43.6627,-92.7085,7;MO,Hickory,37.8525,-93.4260,0;NC,Bladen,34.4668,-78.6053,0;OH,Columbiana,40.7620,-80.6987,0;OR,Douglas,43.6376,-123.5682,8;SD,Brookings,44.2361,-96.4812,10;TN,Giles,35.0523,-86.8886,9;VA,Rockingham,38.4079,-78.6236,12;VA,Rockingham,38.4093,-78.6242,z9;VA,Rockingham,38.4093,-78.6242,z9;VA,Rockingham,38.4093,-78.6242,z9
 Elkton Heights|MD,Cecil,39.6151,-75.8335,0
 Elkton Landing|MD,Cecil,39.5976,-75.8408,0
 Elktonia|MD,Anne Arundel,38.9618,-76.4755,0
@@ -508,7 +508,7 @@ Ellicott|CA,Santa Cruz,36.9216,-121.8369,0;CO,El Paso,38.8383,-104.3869,13;NY,Er
 Ellicott City|MD,Howard,39.2673,-76.7983,14
 Ellicott Estates|NY,Chautauqua,42.3786,-79.4267,0
 Ellicott Hills|MD,Howard,39.2715,-76.8094,0
-Ellicottville|NY,Cattaraugus,42.2751,-78.6728,8
+Ellicottville|NY,Cattaraugus,42.2751,-78.6728,8;NY,Cattaraugus,42.2775,-78.6732,z9;NY,Cattaraugus,42.2775,-78.6732,z9;NY,Cattaraugus,42.2775,-78.6732,z9
 Ellie Spring|GA,Catoosa,34.9234,-85.1663,0
 Elliff|MO,McDonald,36.6978,-94.4324,0
 Ellijay|GA,Gilmer,34.6948,-84.4821,11;NC,Macon,35.1918,-83.2704,0
@@ -694,7 +694,7 @@ Elmsmere|NY,Westchester,40.9284,-73.8207,0
 Elmtown|TX,Anderson,31.8960,-95.6286,0
 Elmview|GA,Marion,32.3113,-84.5630,0;OH,Allen,40.6864,-84.1511,0
 Elmville|CT,Northeastern Connecticut,41.8315,-71.8765,0;KY,Franklin,38.3412,-84.7613,0;OH,Highland,39.0651,-83.4519,0
-Elmwood|AR,Boone,36.1442,-93.1055,0;AR,Chicot,33.4654,-91.2832,0;AR,Jefferson,34.2284,-91.7207,0;CT,Capitol,41.7332,-72.7226,0;DE,New Castle,39.6746,-75.6972,0;GA,Fulton,33.6659,-84.4391,0;IL,Lake,42.2147,-88.0934,0;IL,Peoria,40.7778,-89.9665,11;IN,Boone,40.0678,-86.4619,0;KY,Webster,37.5270,-87.4919,0;LA,De Soto,32.0096,-93.6377,x;LA,Jefferson,29.9566,-90.1898,11;LA,Vernon,31.0366,-93.3063,0;MA,Hampden,42.1959,-72.6245,0;MA,Plymouth,42.0098,-70.9620,0;MD,Baltimore,39.3523,-76.5222,0;ME,Cumberland,43.7226,-70.5667,0;MI,Iron,46.2222,-88.9099,0;MI,Tuscola,43.5847,-83.2833,0;MO,Cape Girardeau,37.2528,-89.5815,x;MO,Pike,39.4328,-91.0685,0;MO,Saline,39.0686,-93.4330,0;NC,Bertie,35.9729,-76.7144,0;NC,Iredell,35.7513,-80.7609,0;NE,Cass,40.8417,-96.2936,9;NH,Hillsborough,42.9720,-71.9551,0;NH,Merrimack,43.5179,-71.8412,0;NY,Cayuga,42.8267,-76.5233,0;OH,Ashtabula,41.8117,-80.9493,0;OH,Pickaway,39.5006,-82.9280,0;OK,Beaver,36.6164,-100.5226,0;PA,Philadelphia,39.9179,-75.2280,0;PA,York,39.9695,-76.6983,0;RI,Providence,41.7979,-71.4262,0;SC,Richland,34.0135,-81.0468,0;TN,Smith,36.2259,-85.8847,0;TX,Anderson,31.9196,-95.6311,0;WI,Pierce,44.7811,-92.1460,10;WV,Mason,38.6956,-81.8529,0;WV,Wayne,38.2087,-82.4374,0
+Elmwood|AR,Boone,36.1442,-93.1055,0;AR,Chicot,33.4654,-91.2832,0;AR,Jefferson,34.2284,-91.7207,0;CT,Capitol,41.7332,-72.7226,0;DE,New Castle,39.6746,-75.6972,0;GA,Fulton,33.6659,-84.4391,0;IL,Lake,42.2147,-88.0934,0;IL,Peoria,40.7778,-89.9665,11;IN,Boone,40.0678,-86.4619,0;KY,Webster,37.5270,-87.4919,0;LA,De Soto,32.0096,-93.6377,x;LA,Jefferson,29.9566,-90.1898,11;LA,Vernon,31.0366,-93.3063,0;MA,Hampden,42.1959,-72.6245,0;MA,Plymouth,42.0098,-70.9620,0;MD,Baltimore,39.3523,-76.5222,0;ME,Cumberland,43.7226,-70.5667,0;MI,Iron,46.2222,-88.9099,0;MI,Tuscola,43.5847,-83.2833,0;MO,Cape Girardeau,37.2528,-89.5815,x;MO,Pike,39.4328,-91.0685,0;MO,Saline,39.0686,-93.4330,0;NC,Bertie,35.9729,-76.7144,0;NC,Iredell,35.7513,-80.7609,0;NE,Cass,40.8417,-96.2936,9;NH,Hillsborough,42.9720,-71.9551,0;NH,Merrimack,43.5179,-71.8412,0;NY,Cayuga,42.8267,-76.5233,0;OH,Ashtabula,41.8117,-80.9493,0;OH,Pickaway,39.5006,-82.9280,0;OK,Beaver,36.6164,-100.5226,0;PA,Philadelphia,39.9179,-75.2280,0;PA,York,39.9695,-76.6983,0;RI,Providence,41.7979,-71.4262,0;SC,Richland,34.0135,-81.0468,0;TN,Smith,36.2259,-85.8847,0;TX,Anderson,31.9196,-95.6311,0;WI,Pierce,44.7811,-92.1460,10;WV,Mason,38.6956,-81.8529,0;WV,Wayne,38.2087,-82.4374,0;NY,Erie,42.9202,-78.8712,z9;NY,Erie,42.9202,-78.8712,z9;NY,Erie,42.9202,-78.8712,z9
 Elmwood Corners|NH,Rockingham,42.9309,-70.8281,0
 Elmwood Estates|VA,Fairfax,38.9432,-77.2000,0
 Elmwood Heights|WV,Wood,39.3409,-81.4273,0
@@ -783,3 +783,29 @@ Elysian Grove|TN,Humphreys,36.0264,-87.8589,0
 Elysium|TX,Bastrop,30.1669,-97.5153,0
 Elyton|AL,Jefferson,33.5015,-86.8408,0
 Elza|TN,Anderson,36.0526,-84.2030,0
+El Camino Community College District|CA,Los Angeles,33.8852,-118.3299,y15;CA,Los Angeles,33.8852,-118.3299,y15;CA,Los Angeles,33.8852,-118.3299,y15;CA,Los Angeles,33.8852,-118.3299,y15
+Elgin Community College|IL,Kane,42.0181,-88.3219,y14;IL,Kane,42.0181,-88.3219,y14;IL,Kane,42.0181,-88.3219,y14;IL,Kane,42.0181,-88.3219,y14
+Elmhurst University|IL,DuPage,41.8972,-87.9454,y11;IL,DuPage,41.8972,-87.9454,y11;IL,DuPage,41.8972,-87.9454,y11;IL,DuPage,41.8972,-87.9454,y11
+Ellsworth Community College|IA,Hardin,42.5275,-93.2659,y8;IA,Hardin,42.5275,-93.2659,y8;IA,Hardin,42.5275,-93.2659,y8;IA,Hardin,42.5275,-93.2659,y8
+Elizabethtown Community and Technical College|KY,Hardin,37.6929,-85.8799,y13;KY,Hardin,37.6929,-85.8799,y13;KY,Hardin,37.6929,-85.8799,y13;KY,Hardin,37.6929,-85.8799,y13
+Elms College|MA,Hampden,42.1418,-72.6015,y11,College of Our Lady of the Elms;MA,Hampden,42.1418,-72.6015,y11,College of Our Lady of the Elms;MA,Hampden,42.1418,-72.6015,y11,College of Our Lady of the Elms;MA,Hampden,42.1418,-72.6015,y11,College of Our Lady of the Elms
+Elmira College|NY,Chemung,42.0961,-76.8135,y8;NY,Chemung,42.0961,-76.8135,y8;NY,Chemung,42.0961,-76.8135,y8;NY,Chemung,42.0961,-76.8135,y8
+Elizabeth City State University|NC,Pasquotank,36.2780,-76.2140,y11;NC,Pasquotank,36.2780,-76.2140,y11;NC,Pasquotank,36.2780,-76.2140,y11;NC,Pasquotank,36.2780,-76.2140,y11
+Elon University|NC,Alamance,36.1041,-79.5034,y13;NC,Alamance,36.1041,-79.5034,y13;NC,Alamance,36.1041,-79.5034,y13;NC,Alamance,36.1041,-79.5034,y13
+Elizabethtown College|PA,Lancaster,40.1492,-76.5932,y11;PA,Lancaster,40.1492,-76.5932,y11;PA,Lancaster,40.1492,-76.5932,y11;PA,Lancaster,40.1492,-76.5932,y11
+El Paso Community College|TX,El Paso,31.7734,-106.3736,y15;TX,El Paso,31.7734,-106.3736,y15;TX,El Paso,31.7734,-106.3736,y15;TX,El Paso,31.7734,-106.3736,y15
+Elmezzi Graduate School of Molecular Medicine|NY,Nassau,40.7756,-73.7023,y8;NY,Nassau,40.7756,-73.7023,y8;NY,Nassau,40.7756,-73.7023,y8;NY,Nassau,40.7756,-73.7023,y8
+Elim Bible Institute and College|NY,Livingston,42.9097,-77.6152,y8;NY,Livingston,42.9097,-77.6152,y8;NY,Livingston,42.9097,-77.6152,y8;NY,Livingston,42.9097,-77.6152,y8
+Elyon College|NY,Kings,40.6111,-73.9806,y8;NY,Kings,40.6111,-73.9806,y8;NY,Kings,40.6111,-73.9806,y8;NY,Kings,40.6111,-73.9806,y8
+Elon College|NC,Alamance,36.1021,-79.5045,z9;NC,Alamance,36.1021,-79.5045,z9;NC,Alamance,36.1021,-79.5045,z9;NC,Alamance,36.1021,-79.5045,z9
+Elizabeth City Industrial|NC,Pasquotank,36.3023,-76.2182,z9;NC,Pasquotank,36.3023,-76.2182,z9;NC,Pasquotank,36.3023,-76.2182,z9;NC,Pasquotank,36.3023,-76.2182,z9
+Elizabeth City State Teachers College|NC,Pasquotank,36.2836,-76.2125,z9;NC,Pasquotank,36.2836,-76.2125,z9;NC,Pasquotank,36.2836,-76.2125,z9;NC,Pasquotank,36.2836,-76.2125,z9
+Ellis Street Graded School|NC,Rowan,35.6731,-80.4723,z9;NC,Rowan,35.6731,-80.4723,z9;NC,Rowan,35.6731,-80.4723,z9;NC,Rowan,35.6731,-80.4723,z9
+Elm City Municipal|NC,Wilson,35.8071,-77.8616,z9;NC,Wilson,35.8071,-77.8616,z9;NC,Wilson,35.8071,-77.8616,z9;NC,Wilson,35.8071,-77.8616,z9
+Ellis Island|NY,New York,40.6988,-74.0408,z9;NY,New York,40.6988,-74.0408,z9;NY,New York,40.6988,-74.0408,z9;NY,New York,40.6988,-74.0408,z9
+El Cid|FL,Palm Beach,26.6923,-80.0512,z9;FL,Palm Beach,26.6923,-80.0512,z9;FL,Palm Beach,26.6923,-80.0512,z9
+El Pino Parque|FL,Volusia,29.2514,-81.0280,z9;FL,Volusia,29.2514,-81.0280,z9;FL,Volusia,29.2514,-81.0280,z9
+Elbridge Village|NY,Onondaga,43.0353,-76.4463,z9;NY,Onondaga,43.0353,-76.4463,z9;NY,Onondaga,43.0353,-76.4463,z9
+Ellenville Downtown|NY,Ulster,41.7192,-74.3933,z9;NY,Ulster,41.7192,-74.3933,z9;NY,Ulster,41.7192,-74.3933,z9
+Ellwanger & Barry-Highland Park|NY,Monroe,43.1354,-77.5999,z9;NY,Monroe,43.1354,-77.5999,z9;NY,Monroe,43.1354,-77.5999,z9
+Elmira Civic|NY,Chemung,42.0907,-76.8024,z9;NY,Chemung,42.0907,-76.8024,z9;NY,Chemung,42.0907,-76.8024,z9

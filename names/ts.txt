@@ -8,3 +8,9 @@ Tselakai Dezza|UT,San Juan,37.2031,-109.6065,14
 Tsintaa Yiti Ii|AZ,Apache,35.8256,-109.8123,0
 Tsoo-Yess|WA,Clallam,48.3046,-124.6631,0
 Tsurau|CA,Humboldt,41.0596,-124.1431,x
+TSOA|AZ,Maricopa,33.5243,-111.9168,y8,School of Architecture;AZ,Maricopa,33.5243,-111.9168,y8,School of Architecture;AZ,Maricopa,33.5243,-111.9168,y8,School of Architecture;AZ,Maricopa,33.5243,-111.9168,y8,School of Architecture
+TSC|CO,Las Animas,37.1721,-104.5135,y11,Trinidad State College;CO,Las Animas,37.1721,-104.5135,y11,Trinidad State College;CO,Las Animas,37.1721,-104.5135,y11,Trinidad State College;CO,Las Animas,37.1721,-104.5135,y11,Trinidad State College
+TSBC|OH,Lawrence,38.4262,-82.5799,y8,Tri-State Bible College;OH,Lawrence,38.4262,-82.5799,y8,Tri-State Bible College;OH,Lawrence,38.4262,-82.5799,y8,Tri-State Bible College;OH,Lawrence,38.4262,-82.5799,y8,Tri-State Bible College
+TS|TX,Hays,29.8889,-97.9430,y15,Texas State University;TX,Hays,29.8889,-97.9430,y15,Texas State University;TX,Hays,29.8889,-97.9430,y15,Texas State University;TX,Hays,29.8889,-97.9430,y15,Texas State University
+TSU|TX,Erath,32.2178,-98.2190,y14,Tarleton State University;TX,Harris,29.7210,-95.3611,y13,Texas Southern University;TX,Erath,32.2178,-98.2190,y14,Tarleton State University;TX,Harris,29.7210,-95.3611,y13,Texas Southern University;TX,Erath,32.2178,-98.2190,y14,Tarleton State University;TX,Harris,29.7210,-95.3611,y13,Texas Southern University;TX,Erath,32.2178,-98.2190,y14,Tarleton State University;TX,Harris,29.7210,-95.3611,y13,Texas Southern University
+TSTC|TX,McLennan,31.6393,-97.0847,y14,Texas State Technical College;TX,McLennan,31.6393,-97.0847,y14,Texas State Technical College;TX,McLennan,31.6393,-97.0847,y14,Texas State Technical College;TX,McLennan,31.6393,-97.0847,y14,Texas State Technical College

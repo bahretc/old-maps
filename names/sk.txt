@@ -11,7 +11,7 @@ Skamokawa|WA,Wahkiakum,46.2704,-123.4571,0
 Skamokawa Valley|WA,Wahkiakum,46.3152,-123.4014,14
 Skandia|MI,Marquette,46.3774,-87.2415,0
 Skandia Station|MI,Marquette,46.3772,-87.2113,0
-Skaneateles|NY,Onondaga,42.9470,-76.4291,11
+Skaneateles|NY,Onondaga,42.9470,-76.4291,11;NY,Onondaga,42.9545,-76.4278,z9;NY,Onondaga,42.9545,-76.4278,z9;NY,Onondaga,42.9545,-76.4278,z9
 Skaneateles Falls|NY,Onondaga,42.9931,-76.4560,0
 Skaneateles Junction|NY,Onondaga,43.0112,-76.4574,0
 Skanee|MI,Baraga,46.8733,-88.2140,12
@@ -184,3 +184,9 @@ Skyview Terrace|WI,Walworth,42.7883,-88.4014,0
 Skyway|WA,King,47.4915,-122.2543,0
 Skyway Hills|MS,Rankin,32.2876,-90.0876,0
 Skywoods|VA,Stafford,38.4892,-77.4924,0
+Skyline College|CA,San Mateo,37.6304,-122.4673,y13;CA,San Mateo,37.6304,-122.4673,y13;CA,San Mateo,37.6304,-122.4673,y13;CA,San Mateo,37.6304,-122.4673,y13
+Skokie Yeshiva|IL,Cook,42.0101,-87.7609,y8,Hebrew Theological College;IL,Cook,42.0101,-87.7609,y8,Hebrew Theological College;IL,Cook,42.0101,-87.7609,y8,Hebrew Theological College;IL,Cook,42.0101,-87.7609,y8,Hebrew Theological College
+SKC|MT,Lake,47.5986,-114.1116,y8,Salish Kootenai College;MT,Lake,47.5986,-114.1116,y8,Salish Kootenai College;MT,Lake,47.5986,-114.1116,y8,Salish Kootenai College;MT,Lake,47.5986,-114.1116,y8,Salish Kootenai College
+Skidmore College|NY,Saratoga,43.0970,-73.7853,y11;NY,Saratoga,43.0970,-73.7853,y11;NY,Saratoga,43.0970,-73.7853,y11;NY,Saratoga,43.0970,-73.7853,y11
+Skagit Valley College|WA,Skagit,48.4372,-122.3089,y11;WA,Skagit,48.4372,-122.3089,y11;WA,Skagit,48.4372,-122.3089,y11;WA,Skagit,48.4372,-122.3089,y11
+Skinnerville-Greenville Heights|NC,Pitt,35.6146,-77.3805,z9;NC,Pitt,35.6146,-77.3805,z9;NC,Pitt,35.5736,-77.3837,z9;NC,Pitt,35.6146,-77.3805,z9;NC,Pitt,35.5736,-77.3837,z9;NC,Pitt,35.6146,-77.3805,z9;NC,Pitt,35.5736,-77.3837,z9

@@ -7,7 +7,7 @@ Anaconda|CO,Teller,38.7319,-105.1631,x;MO,Franklin,38.3017,-91.0407,0;MT,Deer Lo
 Anaconda-Deer Lodge County|MT,,46.061,-113.068,c
 Anacortes|WA,Skagit,48.5126,-122.6127,14
 Anacortes Crossing|WA,Whatcom,48.7832,-120.8298,0
-Anacostia|DC,District of Columbia,38.8665,-76.9839,0
+Anacostia|DC,District of Columbia,38.8665,-76.9839,0;DC,District of Columbia,38.8647,-76.9852,z9;DC,District of Columbia,38.8647,-76.9852,z9;DC,District of Columbia,38.8647,-76.9852,z9
 Anacua|TX,Starr,26.3856,-98.9192,4
 Anacua Colonia|TX,Starr,26.3865,-98.9203,0
 Anad|MT,Garfield,47.2275,-107.3329,x
@@ -61,7 +61,7 @@ Ancones|NM,Rio Arriba,36.4239,-106.0631,0
 Ancor|OH,Hamilton,39.1373,-84.3177,0
 Ancora|NJ,Camden,39.6946,-74.8413,0
 Ancram|NY,Columbia,42.0506,-73.6362,0
-Ancramdale|NY,Columbia,42.0181,-73.5912,0
+Ancramdale|NY,Columbia,42.0181,-73.5912,0;NY,Columbia,42.0180,-73.5916,z9;NY,Columbia,42.0180,-73.5916,z9;NY,Columbia,42.0180,-73.5916,z9
 Andale|KS,Sedgwick,37.7906,-97.6295,10
 Andalucia|FL,Hillsborough,27.7763,-82.4324,0
 Andalusia|AL,Covington,31.3085,-86.4833,13;AZ,Maricopa,33.5695,-111.8701,0;FL,Flagler,29.5000,-81.4848,0;IL,Rock Island,41.4392,-90.7176,10;PA,Bucks,40.0696,-74.9713,9
@@ -100,7 +100,7 @@ Andersontown|MD,Caroline,38.8379,-75.7833,0;PA,York,40.0793,-76.8283,0;PA,York,4
 Andersonville|CO,Larimer,40.5939,-105.0572,0;GA,Cherokee,34.1295,-84.4974,0;GA,Sumter,32.1960,-84.1399,8;IN,Delaware,40.2187,-85.4311,0;IN,Franklin,39.4975,-85.2889,8;MI,Oakland,42.7300,-83.4924,0;MT,Fergus,47.1869,-109.2846,x;OH,Brown,39.0409,-83.9869,0;OH,Ross,39.4278,-83.0096,11;SC,Anderson,34.4473,-82.8551,x;TN,Anderson,36.1987,-84.0371,10;VA,Buckingham,37.4674,-78.5689,0;WV,Marshall,39.7801,-80.5217,0
 Anderton Estates|UT,Salt Lake,40.6727,-111.9694,0
 Anderwood Estates|NC,Wayne,35.3496,-77.9055,0;UT,Weber,41.3297,-111.9994,0
-Andes|MT,Richland,47.9556,-104.5488,0;NY,Delaware,42.1887,-74.7857,10
+Andes|MT,Richland,47.9556,-104.5488,0;NY,Delaware,42.1887,-74.7857,10;NY,Delaware,42.1902,-74.7812,z9;NY,Delaware,42.1902,-74.7812,z9;NY,Delaware,42.1902,-74.7812,z9
 Andesite|CA,Siskiyou,41.5324,-122.2047,0
 Andice|TX,Williamson,30.7821,-97.8522,0
 Anding|MS,Yazoo,32.6921,-90.3979,0
@@ -131,7 +131,7 @@ Andrew County|MO,,39.984,-94.802,c
 Andrew Jackson|AL,Tallapoosa,32.9571,-85.8780,0
 Andrew Lewis|VA,Roanoke,37.2826,-80.1253,0
 Andrew Woods|GA,Muscogee,32.4474,-84.9619,0
-Andrews|AR,White,35.1840,-91.5682,0;FL,Hillsborough,28.0495,-82.3700,0;FL,Levy,29.5329,-82.8817,12;FL,Nassau,30.7352,-81.9479,0;IA,Polk,41.7533,-93.7572,0;IN,Huntington,40.8625,-85.6016,10;MD,Dorchester,38.3568,-76.1099,0;NC,Cherokee,35.2018,-83.8241,11;NE,Sioux,42.6314,-103.7338,0;NJ,Camden,39.7240,-74.9591,0;OR,Harney,42.4641,-118.6132,0;SC,Williamsburg,33.4513,-79.5609,11;TX,Andrews,32.3187,-102.5457,14
+Andrews|AR,White,35.1840,-91.5682,0;FL,Hillsborough,28.0495,-82.3700,0;FL,Levy,29.5329,-82.8817,12;FL,Nassau,30.7352,-81.9479,0;IA,Polk,41.7533,-93.7572,0;IN,Huntington,40.8625,-85.6016,10;MD,Dorchester,38.3568,-76.1099,0;NC,Cherokee,35.2018,-83.8241,11;NE,Sioux,42.6314,-103.7338,0;NJ,Camden,39.7240,-74.9591,0;OR,Harney,42.4641,-118.6132,0;SC,Williamsburg,33.4513,-79.5609,11;TX,Andrews,32.3187,-102.5457,14;MI,Berrien,41.9639,-86.3558,y11,Andrews University;MI,Berrien,41.9639,-86.3558,y11,Andrews University;MI,Berrien,41.9639,-86.3558,y11,Andrews University;MI,Berrien,41.9639,-86.3558,y11,Andrews University
 Andrews AFB|MD,Prince George's,38.8098,-76.8692,12
 Andrews Chapel|AL,Morgan,34.3382,-87.0845,0
 Andrews County|TX,,32.305,-102.638,c
@@ -427,3 +427,34 @@ Anza|CA,Imperial,32.8003,-115.4983,0;CA,Riverside,33.5550,-116.6736,14
 Anzac|NM,Cibola,35.0687,-107.7267,0
 Anzac Village|NM,Cibola,35.0624,-107.7414,9
 Anzio Acres|NC,Cumberland,35.1335,-78.9692,0
+Antelope Valley Community College District|CA,Los Angeles,34.6762,-118.1862,y14;CA,Los Angeles,34.6762,-118.1862,y14;CA,Los Angeles,34.6762,-118.1862,y14;CA,Los Angeles,34.6762,-118.1862,y14
+Anderson College of Business|CO,Adams,39.7882,-105.0308,y11,Regis University;CO,Adams,39.7882,-105.0308,y11,Regis University;CO,Adams,39.7882,-105.0308,y11,Regis University;CO,Adams,39.7882,-105.0308,y11,Regis University
+Andrew College|GA,Randolph,31.7723,-84.7950,y8;GA,Randolph,31.7723,-84.7950,y8;GA,Randolph,31.7723,-84.7950,y8;GA,Randolph,31.7723,-84.7950,y8
+Anderson University|IN,Madison,40.1128,-85.6643,y11;SC,Anderson,34.5152,-82.6404,y11;IN,Madison,40.1128,-85.6643,y11;SC,Anderson,34.5152,-82.6404,y11;IN,Madison,40.1128,-85.6643,y11;SC,Anderson,34.5152,-82.6404,y11;IN,Madison,40.1128,-85.6643,y11;SC,Anderson,34.5152,-82.6404,y11
+Anabaptist Mennonite Biblical Seminary|IN,Elkhart,41.6560,-85.9722,y8;IN,Elkhart,41.6560,-85.9722,y8;IN,Elkhart,41.6560,-85.9722,y8;IN,Elkhart,41.6560,-85.9722,y8
+Anne Arundel Community College|MD,Anne Arundel,39.0498,-76.5122,y14;MD,Anne Arundel,39.0498,-76.5122,y14;MD,Anne Arundel,39.0498,-76.5122,y14;MD,Anne Arundel,39.0498,-76.5122,y14
+Anna Maria College|MA,Worcester,42.3305,-71.9190,y11;MA,Worcester,42.3305,-71.9190,y11;MA,Worcester,42.3305,-71.9190,y11;MA,Worcester,42.3305,-71.9190,y11
+Andrews University|MI,Berrien,41.9639,-86.3558,y11;MI,Berrien,41.9639,-86.3558,y11;MI,Berrien,41.9639,-86.3558,y11;MI,Berrien,41.9639,-86.3558,y11
+Anoka Technical College|MN,Anoka,45.2167,-93.4161,y11;MN,Anoka,45.2167,-93.4161,y11;MN,Anoka,45.2167,-93.4161,y11;MN,Anoka,45.2167,-93.4161,y11
+Anoka-Ramsey Community College|MN,Hennepin,45.1730,-93.3517,y13;MN,Hennepin,45.1730,-93.3517,y13;MN,Hennepin,45.1730,-93.3517,y13;MN,Hennepin,45.1730,-93.3517,y13
+Anoka-Ramsey Community College-Coon Rapids Campus|MN,Hennepin,45.1730,-93.3517,y13,Anoka-Ramsey Community College;MN,Hennepin,45.1730,-93.3517,y13,Anoka-Ramsey Community College;MN,Hennepin,45.1730,-93.3517,y13,Anoka-Ramsey Community College;MN,Hennepin,45.1730,-93.3517,y13,Anoka-Ramsey Community College
+Anoka-Ramsey Community College-Cambridge Campus|MN,Hennepin,45.1730,-93.3517,y13,Anoka-Ramsey Community College;MN,Hennepin,45.1730,-93.3517,y13,Anoka-Ramsey Community College;MN,Hennepin,45.1730,-93.3517,y13,Anoka-Ramsey Community College;MN,Hennepin,45.1730,-93.3517,y13,Anoka-Ramsey Community College
+Anoka Ramsey|MN,Hennepin,45.1730,-93.3517,y13,Anoka-Ramsey Community College;MN,Hennepin,45.1730,-93.3517,y13,Anoka-Ramsey Community College;MN,Hennepin,45.1730,-93.3517,y13,Anoka-Ramsey Community College;MN,Hennepin,45.1730,-93.3517,y13,Anoka-Ramsey Community College
+Angelina College|TX,Angelina,31.2874,-94.7316,y11;TX,Angelina,31.2874,-94.7316,y11;TX,Angelina,31.2874,-94.7316,y11;TX,Angelina,31.2874,-94.7316,y11
+Angelo State University|TX,Tom Green,31.4409,-100.4651,y14;TX,Tom Green,31.4409,-100.4651,y14;TX,Tom Green,31.4409,-100.4651,y14;TX,Tom Green,31.4409,-100.4651,y14
+Angelo State|TX,Tom Green,31.4409,-100.4651,y14,Angelo State University;TX,Tom Green,31.4409,-100.4651,y14,Angelo State University;TX,Tom Green,31.4409,-100.4651,y14,Angelo State University;TX,Tom Green,31.4409,-100.4651,y14,Angelo State University
+Antioch University-Los Angeles|CA,Los Angeles,33.9885,-118.3845,y8;CA,Los Angeles,33.9885,-118.3845,y8;CA,Los Angeles,33.9885,-118.3845,y8;CA,Los Angeles,33.9885,-118.3845,y8
+Antiok|CA,Los Angeles,33.9885,-118.3845,y8,Antioch University-Los Angeles;CA,Los Angeles,33.9885,-118.3845,y8,Antioch University-Los Angeles;CA,Los Angeles,33.9885,-118.3845,y8,Antioch University-Los Angeles;CA,Los Angeles,33.9885,-118.3845,y8,Antioch University-Los Angeles
+Antioc|CA,Los Angeles,33.9885,-118.3845,y8,Antioch University-Los Angeles;CA,Los Angeles,33.9885,-118.3845,y8,Antioch University-Los Angeles;CA,Los Angeles,33.9885,-118.3845,y8,Antioch University-Los Angeles;CA,Los Angeles,33.9885,-118.3845,y8,Antioch University-Los Angeles
+Antoich|CA,Los Angeles,33.9885,-118.3845,y8,Antioch University-Los Angeles;CA,Los Angeles,33.9885,-118.3845,y8,Antioch University-Los Angeles;CA,Los Angeles,33.9885,-118.3845,y8,Antioch University-Los Angeles;CA,Los Angeles,33.9885,-118.3845,y8,Antioch University-Los Angeles
+Antioch University-Santa Barbara|CA,Santa Barbara,34.4192,-119.6958,y8;CA,Santa Barbara,34.4192,-119.6958,y8;CA,Santa Barbara,34.4192,-119.6958,y8;CA,Santa Barbara,34.4192,-119.6958,y8
+Antioch University-New England|NH,Cheshire,42.9323,-72.2938,y8;NH,Cheshire,42.9323,-72.2938,y8;NH,Cheshire,42.9323,-72.2938,y8;NH,Cheshire,42.9323,-72.2938,y8
+Antioch New England Graduate School|NH,Cheshire,42.9323,-72.2938,y8,Antioch University-New England;NH,Cheshire,42.9323,-72.2938,y8,Antioch University-New England;NH,Cheshire,42.9323,-72.2938,y8,Antioch University-New England;NH,Cheshire,42.9323,-72.2938,y8,Antioch University-New England
+Antioch University-Seattle|WA,King,47.6159,-122.3463,y8;WA,King,47.6159,-122.3463,y8;WA,King,47.6159,-122.3463,y8;WA,King,47.6159,-122.3463,y8
+Antioch University|OH,Greene,39.8032,-83.9087,y8;OH,Greene,39.8032,-83.9087,y8;OH,Greene,39.8032,-83.9087,y8;OH,Greene,39.8032,-83.9087,y8
+ANHO|FL,Palm Beach,26.7065,-80.1215,y8,Academy for Nursing and Health Occupations;FL,Palm Beach,26.7065,-80.1215,y8,Academy for Nursing and Health Occupations;FL,Palm Beach,26.7065,-80.1215,y8,Academy for Nursing and Health Occupations;FL,Palm Beach,26.7065,-80.1215,y8,Academy for Nursing and Health Occupations
+Anderson Cancer Center|TX,Harris,29.7070,-95.3968,y8,University of Texas MD Anderson Cancer Center;TX,Harris,29.7070,-95.3968,y8,University of Texas MD Anderson Cancer Center;TX,Harris,29.7070,-95.3968,y8,University of Texas MD Anderson Cancer Center;TX,Harris,29.7070,-95.3968,y8,University of Texas MD Anderson Cancer Center
+Antioch College|OH,Greene,39.7998,-83.8881,y8;OH,Greene,39.7998,-83.8881,y8;OH,Greene,39.7998,-83.8881,y8;OH,Greene,39.7998,-83.8881,y8
+Ana G. Mendez University|FL,Orange,28.4822,-81.3084,y13;FL,Orange,28.4822,-81.3084,y13;FL,Orange,28.4822,-81.3084,y13;FL,Orange,28.4822,-81.3084,y13
+Ancram Hamlet|NY,Columbia,42.0521,-73.6369,z9;NY,Columbia,42.0521,-73.6369,z9;NY,Columbia,42.0521,-73.6369,z9
+Angelica Park Circle|NY,Allegany,42.3068,-78.0131,z9;NY,Allegany,42.3068,-78.0131,z9;NY,Allegany,42.3068,-78.0131,z9

@@ -92,7 +92,7 @@ Avon Forest|VA,Fairfax,38.7721,-77.3055,0
 Avon Heights|PA,Lebanon,40.3526,-76.3750,0
 Avon Hill|MA,Middlesex,42.3868,-71.1239,0
 Avon Lake|IA,Polk,41.5219,-93.5010,0;OH,Lorain,41.5053,-82.0282,15
-Avon Park|AL,Jefferson,33.5462,-86.7714,0;FL,Broward,26.0656,-80.1770,0;FL,Highlands,27.5959,-81.5062,13;GA,Chatham,32.0558,-81.0598,0;NJ,Middlesex,40.5932,-74.3996,0
+Avon Park|AL,Jefferson,33.5462,-86.7714,0;FL,Broward,26.0656,-80.1770,0;FL,Highlands,27.5959,-81.5062,13;GA,Chatham,32.0558,-81.0598,0;NJ,Middlesex,40.5932,-74.3996,0;FL,Highlands,27.5958,-81.5061,z9;FL,Highlands,27.5958,-81.5061,z9;FL,Highlands,27.5958,-81.5061,z9
 Avon Park Lakes|FL,Highlands,27.6284,-81.5484,0
 Avon Park North|CT,Capitol,41.8126,-72.8354,0
 Avon Park South|CT,Capitol,41.8065,-72.8407,0
@@ -101,7 +101,7 @@ Avon Springs|FL,Hillsborough,28.0157,-82.4592,0
 Avon-by-the-Sea|NJ,Monmouth,40.1923,-74.0160,11
 Avonak|TX,Harris,30.0947,-95.5069,0
 Avonburg|IN,Switzerland,38.8864,-85.1722,0
-Avondale|AL,Jefferson,33.5218,-86.7780,0;AZ,Maricopa,33.4356,-112.3496,17;CO,Pueblo,38.2375,-104.3511,9;FL,Duval,30.3044,-81.7112,0;FL,Escambia,30.4519,-87.3066,0;FL,Hillsborough,27.9942,-82.4907,0;GA,Bibb,32.6918,-83.6374,0;GA,Chatham,32.0530,-81.0576,0;GA,Dougherty,31.5724,-84.1944,0;GA,McDuffie,33.3554,-82.3260,0;GA,Muscogee,32.4585,-84.9752,0;GA,Richmond,33.5115,-82.0601,0;IL,Cook,41.9389,-87.7112,0;KY,Grant,37.4684,-84.5931,x;KY,Lincoln,37.4684,-84.5931,x;LA,Jefferson,29.9130,-90.2037,12;LA,Tensas,31.9404,-91.2818,0;MD,Carroll,39.5593,-77.0308,0;MD,Prince George's,38.9487,-76.9753,0;MI,Osceola,44.0158,-85.2267,0;MO,Clay,39.1542,-94.5469,9;MS,Oktibbeha,33.4723,-88.8067,0;MT,Valley,48.6650,-106.1853,x;NC,Rutherford,35.2696,-81.7907,0;NJ,Essex,40.8148,-74.1501,0;OH,Ashtabula,41.8787,-80.7800,0;OH,Belmont,39.9795,-80.7412,0;OH,Hamilton,39.1478,-84.4949,0;OH,Logan,40.5206,-83.8735,0;OH,Montgomery,39.7934,-84.1430,0;OH,Muskingum,39.8706,-82.0596,0;OH,Stark,40.8264,-81.4143,0;PA,Chester,39.8234,-75.7833,10;PA,Luzerne,41.2229,-75.9819,0;PA,York,39.9359,-76.6891,0;RI,Washington,41.3345,-71.8353,0;SC,Charleston,32.7882,-79.9898,0;SC,Greenwood,34.2218,-82.1462,0;SC,Oconee,34.7159,-83.0140,0;SC,Sumter,33.9113,-80.4059,0;TN,Davidson,36.2039,-86.7772,0;TN,Gibson,35.8412,-88.8970,0;TN,Grainger,36.3026,-83.4627,0;TN,Hamilton,35.0545,-85.2597,0;TN,Sumner,36.3320,-86.5494,0;TX,Cameron,26.2245,-97.7155,0;TX,Tarrant,32.9679,-97.4206,0;UT,Salt Lake,40.7794,-111.9488,0;VA,Hanover,37.6576,-77.3616,0;WA,King,47.7032,-122.0929,0;WV,Doddridge,39.2979,-80.7445,0;WV,McDowell,37.4126,-81.7843,0
+Avondale|AL,Jefferson,33.5218,-86.7780,0;AZ,Maricopa,33.4356,-112.3496,17;CO,Pueblo,38.2375,-104.3511,9;FL,Duval,30.3044,-81.7112,0;FL,Escambia,30.4519,-87.3066,0;FL,Hillsborough,27.9942,-82.4907,0;GA,Bibb,32.6918,-83.6374,0;GA,Chatham,32.0530,-81.0576,0;GA,Dougherty,31.5724,-84.1944,0;GA,McDuffie,33.3554,-82.3260,0;GA,Muscogee,32.4585,-84.9752,0;GA,Richmond,33.5115,-82.0601,0;IL,Cook,41.9389,-87.7112,0;KY,Grant,37.4684,-84.5931,x;KY,Lincoln,37.4684,-84.5931,x;LA,Jefferson,29.9130,-90.2037,12;LA,Tensas,31.9404,-91.2818,0;MD,Carroll,39.5593,-77.0308,0;MD,Prince George's,38.9487,-76.9753,0;MI,Osceola,44.0158,-85.2267,0;MO,Clay,39.1542,-94.5469,9;MS,Oktibbeha,33.4723,-88.8067,0;MT,Valley,48.6650,-106.1853,x;NC,Rutherford,35.2696,-81.7907,0;NJ,Essex,40.8148,-74.1501,0;OH,Ashtabula,41.8787,-80.7800,0;OH,Belmont,39.9795,-80.7412,0;OH,Hamilton,39.1478,-84.4949,0;OH,Logan,40.5206,-83.8735,0;OH,Montgomery,39.7934,-84.1430,0;OH,Muskingum,39.8706,-82.0596,0;OH,Stark,40.8264,-81.4143,0;PA,Chester,39.8234,-75.7833,10;PA,Luzerne,41.2229,-75.9819,0;PA,York,39.9359,-76.6891,0;RI,Washington,41.3345,-71.8353,0;SC,Charleston,32.7882,-79.9898,0;SC,Greenwood,34.2218,-82.1462,0;SC,Oconee,34.7159,-83.0140,0;SC,Sumter,33.9113,-80.4059,0;TN,Davidson,36.2039,-86.7772,0;TN,Gibson,35.8412,-88.8970,0;TN,Grainger,36.3026,-83.4627,0;TN,Hamilton,35.0545,-85.2597,0;TN,Sumner,36.3320,-86.5494,0;TX,Cameron,26.2245,-97.7155,0;TX,Tarrant,32.9679,-97.4206,0;UT,Salt Lake,40.7794,-111.9488,0;VA,Hanover,37.6576,-77.3616,0;WA,King,47.7032,-122.0929,0;WV,Doddridge,39.2979,-80.7445,0;WV,McDowell,37.4126,-81.7843,0;FL,Duval,30.3032,-81.7051,z9;FL,Duval,30.3032,-81.7051,z9;FL,Duval,30.3032,-81.7051,z9
 Avondale Acres|GA,Dougherty,31.5799,-84.1949,0
 Avondale Estates|GA,DeKalb,33.7715,-84.2671,12
 Avondale Forest|TN,Washington,36.3459,-82.3943,0
@@ -124,3 +124,9 @@ Avoyelles Parish|LA,,31.076,-92.001,c
 Avra|AZ,Pima,32.3279,-111.2182,0;AZ,Pinal,32.5520,-111.3034,0
 Avra Valley|AZ,Pima,32.4378,-111.3154,14
 Avreet|TN,Tipton,35.6204,-89.6667,0
+Avila University|MO,Jackson,38.9134,-94.5918,y11;MO,Jackson,38.9134,-94.5918,y11;MO,Jackson,38.9134,-94.5918,y11;MO,Jackson,38.9134,-94.5918,y11
+Averett University|VA,Danville (city),36.5773,-79.4132,y11;VA,Danville (city),36.5773,-79.4132,y11;VA,Danville (city),36.5773,-79.4132,y11;VA,Danville (city),36.5773,-79.4132,y11
+Ave Maria School of Law|FL,Collier,26.2421,-81.7314,y8;FL,Collier,26.2421,-81.7314,y8;FL,Collier,26.2421,-81.7314,y8;FL,Collier,26.2421,-81.7314,y8
+Ave Maria University|FL,Collier,26.3360,-81.4389,y11;FL,Collier,26.3360,-81.4389,y11;FL,Collier,26.3360,-81.4389,y11;FL,Collier,26.3360,-81.4389,y11
+Averasboro Battlefield|NC,Cumberland,35.2532,-78.6717,z9;NC,Cumberland,35.2532,-78.6717,z9;NC,Cumberland,35.2532,-78.6717,z9;NC,Cumberland,35.2532,-78.6717,z9
+Avon Village|NY,Livingston,42.9102,-77.7458,z9;NY,Livingston,42.9102,-77.7458,z9;NY,Livingston,42.9102,-77.7458,z9

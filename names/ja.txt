@@ -32,7 +32,7 @@ Jacks Mountain|PA,Adams,39.7545,-77.4022,0
 Jacks Reef|NY,Onondaga,43.0992,-76.4241,0
 Jacksboro|TN,Campbell,36.3301,-84.1838,11;TX,Jack,33.2184,-98.1587,12
 Jacksnipe|CA,Solano,38.1927,-122.0680,0
-Jackson|AL,Clarke,31.5091,-87.8944,12;AR,Ashley,33.1973,-91.4729,x;AR,Dallas,33.9523,-92.8766,x;CA,Amador,38.3488,-120.7741,12;GA,Butts,33.2946,-83.9660,13;GA,Lowndes,30.8144,-83.2727,0;IA,Jones,42.1542,-91.3527,0;ID,Cassia,42.6338,-113.5706,0;IL,Lawrence,38.7212,-87.6503,0;IN,Ripley,39.0651,-85.4414,0;KY,Breathitt,37.5531,-83.3835,11;KY,Marshall,36.7658,-88.3929,x;KY,Mercer,37.8251,-84.8708,0;LA,East Feliciana,30.8374,-91.2176,12;MD,Cecil,39.5826,-76.0419,0;ME,Waldo,44.6148,-69.1209,0;MI,Jackson,42.2459,-84.4013,15;MN,Jackson,43.6208,-94.9886,12;MO,Cape Girardeau,37.3823,-89.6662,14;MS,Hinds,32.2988,-90.1848,17;MT,Beaverhead,45.3680,-113.4089,9;NC,Northampton,36.3896,-77.4214,9;NC,Union,34.8668,-80.6834,0;NE,Dakota,42.4486,-96.5648,8;NH,Carroll,44.1442,-71.1809,0;NJ,Camden,39.7765,-74.8624,0;NV,Elko,41.4855,-116.2512,x;OH,Jackson,39.0520,-82.6366,13;OH,Morrow,40.7114,-82.7457,0;OH,Muskingum,39.9556,-81.9329,x;OH,Wayne,40.9603,-81.8993,0;PA,Columbia,41.1951,-76.4547,0;PA,Erie,42.0287,-80.0098,0;PA,Monroe,40.9806,-75.3007,0;PA,Susquehanna,41.8381,-75.5907,0;RI,Providence,41.7387,-71.5495,0;SC,Aiken,33.3254,-81.7879,11;SC,Georgetown,33.4993,-79.1989,0;TN,Madison,35.6145,-88.8139,16;TX,Marion,32.7363,-94.5813,0;TX,Shelby,31.9341,-94.0599,0;TX,Van Zandt,32.4815,-95.9297,0;VA,Louisa,37.8724,-77.8217,0;WA,Columbia,46.5343,-117.9130,0;WI,Washington,43.3239,-88.1668,13;WV,Boone,37.9504,-81.7132,0;WY,Teton,43.4799,-110.7624,13
+Jackson|AL,Clarke,31.5091,-87.8944,12;AR,Ashley,33.1973,-91.4729,x;AR,Dallas,33.9523,-92.8766,x;CA,Amador,38.3488,-120.7741,12;GA,Butts,33.2946,-83.9660,13;GA,Lowndes,30.8144,-83.2727,0;IA,Jones,42.1542,-91.3527,0;ID,Cassia,42.6338,-113.5706,0;IL,Lawrence,38.7212,-87.6503,0;IN,Ripley,39.0651,-85.4414,0;KY,Breathitt,37.5531,-83.3835,11;KY,Marshall,36.7658,-88.3929,x;KY,Mercer,37.8251,-84.8708,0;LA,East Feliciana,30.8374,-91.2176,12;MD,Cecil,39.5826,-76.0419,0;ME,Waldo,44.6148,-69.1209,0;MI,Jackson,42.2459,-84.4013,15;MN,Jackson,43.6208,-94.9886,12;MO,Cape Girardeau,37.3823,-89.6662,14;MS,Hinds,32.2988,-90.1848,17;MT,Beaverhead,45.3680,-113.4089,9;NC,Northampton,36.3896,-77.4214,9;NC,Union,34.8668,-80.6834,0;NE,Dakota,42.4486,-96.5648,8;NH,Carroll,44.1442,-71.1809,0;NJ,Camden,39.7765,-74.8624,0;NV,Elko,41.4855,-116.2512,x;OH,Jackson,39.0520,-82.6366,13;OH,Morrow,40.7114,-82.7457,0;OH,Muskingum,39.9556,-81.9329,x;OH,Wayne,40.9603,-81.8993,0;PA,Columbia,41.1951,-76.4547,0;PA,Erie,42.0287,-80.0098,0;PA,Monroe,40.9806,-75.3007,0;PA,Susquehanna,41.8381,-75.5907,0;RI,Providence,41.7387,-71.5495,0;SC,Aiken,33.3254,-81.7879,11;SC,Georgetown,33.4993,-79.1989,0;TN,Madison,35.6145,-88.8139,16;TX,Marion,32.7363,-94.5813,0;TX,Shelby,31.9341,-94.0599,0;TX,Van Zandt,32.4815,-95.9297,0;VA,Louisa,37.8724,-77.8217,0;WA,Columbia,46.5343,-117.9130,0;WI,Washington,43.3239,-88.1668,13;WV,Boone,37.9504,-81.7132,0;WY,Teton,43.4799,-110.7624,13;NC,Northampton,36.3931,-77.4225,z9;NC,Northampton,36.3931,-77.4225,z9;NC,Northampton,36.3931,-77.4225,z9;NC,Northampton,36.3931,-77.4225,z9
 Jackson Acres|UT,Weber,41.3158,-112.0422,0;WV,Lewis,39.1195,-80.4090,0
 Jackson Block|FL,Hillsborough,27.9881,-82.4486,0
 Jackson Bluff|FL,Leon,30.3891,-84.6419,0
@@ -53,7 +53,7 @@ Jackson Field|CO,Weld,40.4069,-104.6864,0
 Jackson Flats|WV,McDowell,37.3318,-81.8793,0
 Jackson Grove|MD,Anne Arundel,39.1040,-76.7083,0
 Jackson Hamlet|NC,Moore,35.1668,-79.4717,0
-Jackson Heights|AL,Colbert,34.7487,-87.6431,0;AL,Mobile,30.6705,-88.1581,0;FL,Hillsborough,27.9757,-82.4247,0;GA,Bibb,32.8643,-83.6588,0;GA,Dougherty,31.5849,-84.1216,0;GA,Wilkes,33.7521,-82.7796,0;NC,Lenoir,35.2236,-77.6333,10;NY,Queens,40.7557,-73.8854,0;OH,Jackson,39.0315,-82.6279,0;OH,Jefferson,40.1756,-80.7040,0;TN,Hamblen,36.1898,-83.4068,0;TN,Maury,35.6403,-87.0092,0;VA,Lynchburg (city),37.3913,-79.1336,0;WV,Lewis,39.1201,-80.4079,0
+Jackson Heights|AL,Colbert,34.7487,-87.6431,0;AL,Mobile,30.6705,-88.1581,0;FL,Hillsborough,27.9757,-82.4247,0;GA,Bibb,32.8643,-83.6588,0;GA,Dougherty,31.5849,-84.1216,0;GA,Wilkes,33.7521,-82.7796,0;NC,Lenoir,35.2236,-77.6333,10;NY,Queens,40.7557,-73.8854,0;OH,Jackson,39.0315,-82.6279,0;OH,Jefferson,40.1756,-80.7040,0;TN,Hamblen,36.1898,-83.4068,0;TN,Maury,35.6403,-87.0092,0;VA,Lynchburg (city),37.3913,-79.1336,0;WV,Lewis,39.1201,-80.4079,0;NY,Queens,40.7511,-73.8842,z9;NY,Queens,40.7516,-73.8865,z9;NY,Queens,40.7516,-73.8865,z9;NY,Queens,40.7516,-73.8865,z9
 Jackson Hights|NC,Lenoir,35.2224,-77.6355,0
 Jackson Hill|IN,Sullivan,39.1684,-87.3620,0;NC,Davidson,35.5726,-80.1501,0
 Jackson Hills|TN,Blount,35.8001,-83.9402,0
@@ -86,7 +86,7 @@ Jackson Schoolhouse|KY,Bath,38.1179,-83.7221,x
 Jackson Special|OH,Guernsey,39.9934,-81.5735,0
 Jackson Springs|NC,Moore,35.2096,-79.6259,10
 Jackson Spur|AL,Choctaw,31.9568,-88.3150,0
-Jackson Square|GA,Gwinnett,34.0165,-84.0507,0;TN,Anderson,36.0248,-84.2402,0
+Jackson Square|GA,Gwinnett,34.0165,-84.0507,0;TN,Anderson,36.0248,-84.2402,0;CA,San Francisco,37.7971,-122.3995,z9;CA,San Francisco,37.7971,-122.3995,z9;CA,San Francisco,37.7971,-122.3995,z9
 Jackson Summit|NY,Fulton,43.1342,-74.2840,0;PA,Tioga,41.9434,-77.0166,0
 Jackson Township|GA,Gwinnett,33.9695,-84.0480,0
 Jackson Woods|VA,Frederick,39.1407,-78.2158,0
@@ -189,7 +189,7 @@ James Acres|GA,Cobb,33.8018,-84.5958,0
 James Allen Colonia|TX,Hidalgo,26.2615,-98.3083,0
 James Brothers|MO,Maries,38.1573,-91.8754,0
 James Byrnes Estates|SC,Beaufort,32.4766,-80.6368,0
-James City|NC,Craven,35.0888,-77.0349,12;NH,Rockingham,43.1431,-71.2342,0;PA,Elk,41.6201,-78.8389,9
+James City|NC,Craven,35.0888,-77.0349,12;NH,Rockingham,43.1431,-71.2342,0;PA,Elk,41.6201,-78.8389,9;VA,Madison,38.4349,-78.1321,z9;VA,Madison,38.4349,-78.1321,z9;VA,Madison,38.4349,-78.1321,z9
 James City County|VA,,37.313,-76.774,c
 James Crest Farms|WV,Raleigh,37.8257,-81.2190,0
 James Crossroads|SC,Clarendon,33.6316,-80.2162,0;VA,Northampton,37.3640,-75.9402,0
@@ -213,7 +213,7 @@ Jamesburg Park|NJ,Middlesex,40.3798,-74.4388,0
 Jameson|AR,Searcy,35.9154,-92.6585,x;MN,Koochiching,48.6038,-93.3660,0;MO,Daviess,40.0053,-93.9794,6;TN,Maury,35.7531,-87.0089,0;WA,Douglas,47.7138,-119.6639,x
 Jameson Farms|FL,Hillsborough,27.8070,-82.1230,0
 Jamesport|MO,Daviess,39.9747,-93.8011,9;NY,Suffolk,40.9495,-72.5815,12
-Jamestown|AL,Cherokee,34.3979,-85.5775,0;AR,Independence,35.6967,-91.7046,0;AR,Johnson,35.4420,-93.4627,0;CA,Tuolumne,37.9533,-120.4227,11;CO,Boulder,40.1155,-105.3886,8;FL,Seminole,28.6308,-81.2403,0;GA,Chattahoochee,32.2724,-84.8391,0;GA,Clinch,30.9283,-82.5846,0;GA,Newton,33.5285,-83.8180,0;GA,Ware,31.2705,-82.3832,0;IA,Keokuk,41.4292,-92.3549,0;IA,Scott,41.4945,-90.7082,0;ID,Latah,46.9968,-117.0335,x;IL,Clinton,38.7339,-89.5145,0;IL,Hamilton,38.0389,-88.3742,x;IL,Perry,38.0498,-89.5293,0;IN,Boone,39.9267,-86.6289,10;IN,Elkhart,41.6356,-86.0228,0;IN,Steuben,41.7484,-85.0175,0;KS,Cloud,39.5994,-97.8612,8;KY,Russell,36.9848,-85.0630,11;LA,Bienville,32.3440,-93.2118,7;MI,Ottawa,42.8256,-85.8425,0;MO,Moniteau,38.7656,-92.4807,8;MS,Marion,31.1835,-89.8554,0;NC,Guilford,35.9943,-79.9353,12;ND,Stutsman,46.9105,-98.7084,14;NM,McKinley,35.4791,-108.4373,11;NV,Nye,37.5411,-116.7837,x;NY,Chautauqua,42.0970,-79.2353,15;OH,Greene,39.6581,-83.7349,11;OK,Rogers,36.5695,-95.6300,0;PA,Cambria,40.4045,-78.6553,9;PA,Carbon,40.8443,-75.7110,0;PA,Mercer,41.4848,-80.4376,9;RI,Newport,41.4970,-71.3673,0;SC,Berkeley,33.2860,-79.6926,6;SC,Florence,34.2285,-79.6042,0;SC,Horry,33.5854,-79.0095,0;SC,Horry,33.8291,-79.0723,0;TN,Fentress,36.4276,-84.9319,11;TN,Rutherford,35.9384,-86.4239,0;TN,Tipton,35.5512,-89.8623,0;TN,Williamson,35.9640,-86.7836,0;TX,Newton,30.9230,-93.8263,0;TX,Smith,32.5860,-95.5844,0;UT,Davis,41.0763,-111.9702,0;UT,Salt Lake,40.6388,-111.8466,0;VA,James City,37.2082,-76.7741,0;VA,Prince Edward,37.3246,-78.2917,x;WA,Clallam,48.1281,-123.0871,9;WI,Grant,42.5878,-90.5485,0;WV,Clay,38.4562,-81.0293,x;WV,Jefferson,39.2415,-77.9842,0
+Jamestown|AL,Cherokee,34.3979,-85.5775,0;AR,Independence,35.6967,-91.7046,0;AR,Johnson,35.4420,-93.4627,0;CA,Tuolumne,37.9533,-120.4227,11;CO,Boulder,40.1155,-105.3886,8;FL,Seminole,28.6308,-81.2403,0;GA,Chattahoochee,32.2724,-84.8391,0;GA,Clinch,30.9283,-82.5846,0;GA,Newton,33.5285,-83.8180,0;GA,Ware,31.2705,-82.3832,0;IA,Keokuk,41.4292,-92.3549,0;IA,Scott,41.4945,-90.7082,0;ID,Latah,46.9968,-117.0335,x;IL,Clinton,38.7339,-89.5145,0;IL,Hamilton,38.0389,-88.3742,x;IL,Perry,38.0498,-89.5293,0;IN,Boone,39.9267,-86.6289,10;IN,Elkhart,41.6356,-86.0228,0;IN,Steuben,41.7484,-85.0175,0;KS,Cloud,39.5994,-97.8612,8;KY,Russell,36.9848,-85.0630,11;LA,Bienville,32.3440,-93.2118,7;MI,Ottawa,42.8256,-85.8425,0;MO,Moniteau,38.7656,-92.4807,8;MS,Marion,31.1835,-89.8554,0;NC,Guilford,35.9943,-79.9353,12;ND,Stutsman,46.9105,-98.7084,14;NM,McKinley,35.4791,-108.4373,11;NV,Nye,37.5411,-116.7837,x;NY,Chautauqua,42.0970,-79.2353,15;OH,Greene,39.6581,-83.7349,11;OK,Rogers,36.5695,-95.6300,0;PA,Cambria,40.4045,-78.6553,9;PA,Carbon,40.8443,-75.7110,0;PA,Mercer,41.4848,-80.4376,9;RI,Newport,41.4970,-71.3673,0;SC,Berkeley,33.2860,-79.6926,6;SC,Florence,34.2285,-79.6042,0;SC,Horry,33.5854,-79.0095,0;SC,Horry,33.8291,-79.0723,0;TN,Fentress,36.4276,-84.9319,11;TN,Rutherford,35.9384,-86.4239,0;TN,Tipton,35.5512,-89.8623,0;TN,Williamson,35.9640,-86.7836,0;TX,Newton,30.9230,-93.8263,0;TX,Smith,32.5860,-95.5844,0;UT,Davis,41.0763,-111.9702,0;UT,Salt Lake,40.6388,-111.8466,0;VA,James City,37.2082,-76.7741,0;VA,Prince Edward,37.3246,-78.2917,x;WA,Clallam,48.1281,-123.0871,9;WI,Grant,42.5878,-90.5485,0;WV,Clay,38.4562,-81.0293,x;WV,Jefferson,39.2415,-77.9842,0;NC,Guilford,35.9934,-79.9475,z9;NC,Guilford,35.9934,-79.9475,z9;NC,Guilford,35.9934,-79.9475,z9;NC,Guilford,35.9934,-79.9475,z9
 Jamestown Colony|AL,Coffee,31.3216,-85.8360,0;TX,Harris,29.8633,-95.6319,0
 Jamestown Court|GA,Fulton,33.6362,-84.4688,0
 Jamestown Estates|SC,Charleston,32.7305,-79.9715,0;SC,Greenville,34.9671,-82.2651,0
@@ -347,3 +347,21 @@ Jaysville|OH,Darke,40.0481,-84.5991,0
 Jayton|TX,Kent,33.2481,-100.5737,9
 Jayville|NY,St. Lawrence,44.1567,-75.1883,0
 Jaywye|MO,New Madrid,36.4826,-89.7012,0
+Jacksonville State University|AL,Calhoun,33.8229,-85.7653,y13;AL,Calhoun,33.8229,-85.7653,y13;AL,Calhoun,33.8229,-85.7653,y13;AL,Calhoun,33.8229,-85.7653,y13
+Jacksonville University|FL,Duval,30.3532,-81.6046,y11;FL,Duval,30.3532,-81.6046,y11;FL,Duval,30.3532,-81.6046,y11;FL,Duval,30.3532,-81.6046,y11
+Jackson College|MI,Jackson,42.1648,-84.4039,y13;MI,Jackson,42.1648,-84.4039,y13;MI,Jackson,42.1648,-84.4039,y13;MI,Jackson,42.1648,-84.4039,y13
+Jackson State University|MS,Hinds,32.2961,-90.2074,y13;MS,Hinds,32.2961,-90.2074,y13;MS,Hinds,32.2961,-90.2074,y13;MS,Hinds,32.2961,-90.2074,y13
+Jamestown Community College|NY,Chautauqua,42.1146,-79.2190,y11;NY,Chautauqua,42.1146,-79.2190,y11;NY,Chautauqua,42.1146,-79.2190,y11;NY,Chautauqua,42.1146,-79.2190,y11
+James Sprunt Community College|NC,Duplin,34.9468,-77.9776,y11;NC,Duplin,34.9468,-77.9776,y11;NC,Duplin,34.9468,-77.9776,y11;NC,Duplin,34.9468,-77.9776,y11
+James A. Rhodes State College|OH,Allen,40.7383,-84.0263,y11;OH,Allen,40.7383,-84.0263,y11;OH,Allen,40.7383,-84.0263,y11;OH,Allen,40.7383,-84.0263,y11
+Jackson State Community College|TN,Madison,35.6456,-88.7800,y11;TN,Madison,35.6456,-88.7800,y11;TN,Madison,35.6456,-88.7800,y11;TN,Madison,35.6456,-88.7800,y11
+Jacksonville College|TX,Cherokee,31.9658,-95.2813,y8;TX,Cherokee,31.9658,-95.2813,y8;TX,Cherokee,31.9658,-95.2813,y8;TX,Cherokee,31.9658,-95.2813,y8
+Jacksonville College-Main Campus|TX,Cherokee,31.9658,-95.2813,y8,Jacksonville College;TX,Cherokee,31.9658,-95.2813,y8,Jacksonville College;TX,Cherokee,31.9658,-95.2813,y8,Jacksonville College;TX,Cherokee,31.9658,-95.2813,y8,Jacksonville College
+Jarvis Christian University|TX,Wood,32.5879,-95.1815,y8;TX,Wood,32.5879,-95.1815,y8;TX,Wood,32.5879,-95.1815,y8;TX,Wood,32.5879,-95.1815,y8
+James Madison University|VA,Harrisonburg (city),38.4363,-78.8705,y15;VA,Harrisonburg (city),38.4363,-78.8705,y15;VA,Harrisonburg (city),38.4363,-78.8705,y15;VA,Harrisonburg (city),38.4363,-78.8705,y15
+Jackson Theological Seminary|AR,Pulaski,34.7587,-92.2612,y8;AR,Pulaski,34.7587,-92.2612,y8;AR,Pulaski,34.7587,-92.2612,y8;AR,Pulaski,34.7587,-92.2612,y8
+Jackson Downtown|CA,Amador,38.3490,-120.7738,z9;CA,Amador,38.3490,-120.7738,z9;CA,Amador,38.3490,-120.7738,z9
+Jacob Riis Park|NY,Queens,40.5675,-73.8730,z9;NY,Queens,40.5675,-73.8730,z9;NY,Queens,40.5675,-73.8730,z9
+Jamestown Downtown|NY,Chautauqua,42.0965,-79.2377,z9;NY,Chautauqua,42.0965,-79.2377,z9;NY,Chautauqua,42.0965,-79.2377,z9
+Jackson Ward|VA,Richmond (city),37.5488,-77.4399,z9;VA,Richmond (city),37.5488,-77.4399,z9;VA,Richmond (city),37.5488,-77.4399,z9
+James River and Kanawha Canal|VA,Richmond,37.5463,-77.5024,z9;VA,Richmond,37.5463,-77.5024,z9;VA,Richmond,37.5463,-77.5024,z9

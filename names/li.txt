@@ -8,7 +8,7 @@ Libbytown|ME,Cumberland,43.6559,-70.2856,0
 Liber|IN,Jay,40.4081,-84.9694,0
 Liberal|IN,Spencer,38.0459,-86.9430,0;KS,Seward,37.0431,-100.9210,14;MO,Barton,37.5581,-94.5200,9;OR,Clackamas,45.1929,-122.5856,0
 Liberia|CT,South Central Connecticut,41.3068,-72.9101,x;NC,Warren,36.3565,-78.0964,0;SC,Pickens,35.0140,-82.6318,0
-Liberty|AL,Blount,34.1079,-86.5158,0;AL,Butler,31.8257,-86.7014,0;AL,DeKalb,34.2087,-86.0455,0;AL,Elmore,32.5215,-85.9980,0;AL,Pickens,33.4760,-88.1700,0;AL,Randolph,33.3696,-85.6216,0;AL,Tallapoosa,33.1035,-85.9466,0;AR,Benton,36.2473,-94.1549,x;AR,Logan,35.2820,-93.3624,0;AR,Montgomery,34.6801,-93.4457,0;AR,Ouachita,33.4046,-92.8366,0;AR,Sebastian,35.0276,-94.2310,0;AZ,Maricopa,33.3775,-112.4868,0;AZ,Maricopa,33.3978,-112.4843,0;CA,Sonoma,38.2844,-122.7019,0;CO,Baca,37.3081,-102.7238,0;CO,Saguache,37.8603,-105.5958,0;CO,Weld,40.2061,-105.0091,0;DE,New Castle,39.7287,-75.6171,0;FL,Liberty,30.2819,-84.8416,0;FL,Walton,30.8205,-86.2136,0;GA,Early,31.1788,-85.0722,0;GA,Greene,33.4215,-83.1371,0;IA,Clarke,41.1453,-93.6541,0;ID,Bear Lake,42.3171,-111.4522,0;ID,Bingham,43.1688,-112.5553,0;IL,Adams,39.8795,-91.1079,9;IL,Saline,37.7200,-88.5717,0;IN,Union,39.6356,-84.9311,11;KS,Montgomery,37.1556,-95.5947,7;KY,Calloway,36.7053,-88.1612,x;KY,Casey,37.3184,-84.9394,11;KY,Fulton,36.5179,-89.0081,x;KY,Hopkins,37.3325,-87.4435,x;KY,Logan,36.8931,-86.7171,x;KY,Marshall,36.7921,-88.3177,x;KY,Meade,38.0281,-86.3191,0;KY,Mercer,37.7651,-84.9704,x;KY,Oldham,38.4507,-85.5038,x;KY,Pike,37.4209,-82.4652,x;KY,Todd,36.8881,-87.1928,0;KY,Whitley,36.7648,-84.2041,0;LA,Red River,32.0727,-93.1974,0;ME,Waldo,44.3892,-69.3028,0;MI,Jackson,42.1023,-84.4005,0;MO,Callaway,38.6892,-91.9593,0;MO,Clay,39.2461,-94.4191,15;MS,Amite,31.1582,-90.8123,9;MS,Covington,31.5868,-89.5590,0;MS,Kemper,32.6612,-88.7589,0;MS,Newton,32.2751,-89.1209,0;MS,Winston,32.9849,-89.1695,0;NC,Cherokee,35.1231,-84.2941,0;NC,Randolph,35.8535,-79.5717,11;NC,Rowan,35.5813,-80.3356,0;NE,Gage,40.0847,-96.4828,5;NV,Nye,38.3063,-117.2948,x;NY,Sullivan,41.8012,-74.7465,12;OH,Montgomery,39.7201,-84.3249,0;OK,Bryan,33.7362,-96.3428,0;OK,Cherokee,36.0748,-94.9808,0;OK,Sequoyah,35.4776,-94.5424,11;OK,Stephens,34.4492,-97.9648,0;OK,Tulsa,35.8587,-95.9775,7;OR,Linn,44.4332,-122.7915,0;OR,Marion,44.8882,-123.0604,0;PA,Allegheny,40.3253,-79.8562,11;PA,Fayette,40.0426,-79.6606,0;PA,McKean,41.7092,-78.2161,0;PA,Tioga,41.5584,-77.1047,8;RI,Washington,41.5401,-71.5734,0;SC,Pickens,34.7879,-82.6924,12;TN,Benton,36.1003,-88.1084,0;TN,DeKalb,36.0067,-85.9678,8;TN,Decatur,35.4462,-88.2148,0;TN,Franklin,35.1337,-86.1058,0;TN,Giles,35.0595,-86.9681,0;TN,Henry,36.4601,-88.1061,0;TN,Humphreys,36.0789,-87.6872,0;TN,Jackson,36.2756,-85.7569,0;TN,Lincoln,35.1120,-86.5419,0;TN,McNairy,35.0198,-88.4206,0;TN,Morgan,36.0929,-84.5444,0;TN,Sequatchie,35.2740,-85.4650,0;TN,Sumner,36.5656,-86.3203,0;TN,Washington,36.1420,-82.6224,0;TN,Weakley,36.2134,-88.7084,0;TX,Cass,32.8846,-94.4483,0;TX,Coleman,31.7282,-99.2312,0;TX,Hopkins,33.0207,-95.6630,0;TX,Liberty,30.0580,-94.7955,13;TX,Lubbock,33.6940,-101.7671,0;TX,Milam,30.7771,-96.8522,0;TX,Newton,30.9233,-93.7227,0;TX,Red River,33.6132,-95.2316,0;TX,Rusk,32.2168,-94.6094,0;UT,Salt Lake,40.6394,-111.8947,0;UT,Weber,41.3336,-111.8636,12;VA,Caroline,38.1435,-77.3533,0;VA,Fauquier,38.6001,-77.7717,0;VA,Halifax,36.8846,-78.9747,0;VA,Highland,38.2890,-79.4595,0;VA,Tazewell,37.0568,-81.6540,0;WA,Kittitas,47.2537,-120.6654,0;WA,Yakima,46.3557,-120.1462,0;WI,Vernon,43.5164,-90.7340,0;WV,Harrison,39.2890,-80.3790,0;WV,Putnam,38.6051,-81.7299,0
+Liberty|AL,Blount,34.1079,-86.5158,0;AL,Butler,31.8257,-86.7014,0;AL,DeKalb,34.2087,-86.0455,0;AL,Elmore,32.5215,-85.9980,0;AL,Pickens,33.4760,-88.1700,0;AL,Randolph,33.3696,-85.6216,0;AL,Tallapoosa,33.1035,-85.9466,0;AR,Benton,36.2473,-94.1549,x;AR,Logan,35.2820,-93.3624,0;AR,Montgomery,34.6801,-93.4457,0;AR,Ouachita,33.4046,-92.8366,0;AR,Sebastian,35.0276,-94.2310,0;AZ,Maricopa,33.3775,-112.4868,0;AZ,Maricopa,33.3978,-112.4843,0;CA,Sonoma,38.2844,-122.7019,0;CO,Baca,37.3081,-102.7238,0;CO,Saguache,37.8603,-105.5958,0;CO,Weld,40.2061,-105.0091,0;DE,New Castle,39.7287,-75.6171,0;FL,Liberty,30.2819,-84.8416,0;FL,Walton,30.8205,-86.2136,0;GA,Early,31.1788,-85.0722,0;GA,Greene,33.4215,-83.1371,0;IA,Clarke,41.1453,-93.6541,0;ID,Bear Lake,42.3171,-111.4522,0;ID,Bingham,43.1688,-112.5553,0;IL,Adams,39.8795,-91.1079,9;IL,Saline,37.7200,-88.5717,0;IN,Union,39.6356,-84.9311,11;KS,Montgomery,37.1556,-95.5947,7;KY,Calloway,36.7053,-88.1612,x;KY,Casey,37.3184,-84.9394,11;KY,Fulton,36.5179,-89.0081,x;KY,Hopkins,37.3325,-87.4435,x;KY,Logan,36.8931,-86.7171,x;KY,Marshall,36.7921,-88.3177,x;KY,Meade,38.0281,-86.3191,0;KY,Mercer,37.7651,-84.9704,x;KY,Oldham,38.4507,-85.5038,x;KY,Pike,37.4209,-82.4652,x;KY,Todd,36.8881,-87.1928,0;KY,Whitley,36.7648,-84.2041,0;LA,Red River,32.0727,-93.1974,0;ME,Waldo,44.3892,-69.3028,0;MI,Jackson,42.1023,-84.4005,0;MO,Callaway,38.6892,-91.9593,0;MO,Clay,39.2461,-94.4191,15;MS,Amite,31.1582,-90.8123,9;MS,Covington,31.5868,-89.5590,0;MS,Kemper,32.6612,-88.7589,0;MS,Newton,32.2751,-89.1209,0;MS,Winston,32.9849,-89.1695,0;NC,Cherokee,35.1231,-84.2941,0;NC,Randolph,35.8535,-79.5717,11;NC,Rowan,35.5813,-80.3356,0;NE,Gage,40.0847,-96.4828,5;NV,Nye,38.3063,-117.2948,x;NY,Sullivan,41.8012,-74.7465,12;OH,Montgomery,39.7201,-84.3249,0;OK,Bryan,33.7362,-96.3428,0;OK,Cherokee,36.0748,-94.9808,0;OK,Sequoyah,35.4776,-94.5424,11;OK,Stephens,34.4492,-97.9648,0;OK,Tulsa,35.8587,-95.9775,7;OR,Linn,44.4332,-122.7915,0;OR,Marion,44.8882,-123.0604,0;PA,Allegheny,40.3253,-79.8562,11;PA,Fayette,40.0426,-79.6606,0;PA,McKean,41.7092,-78.2161,0;PA,Tioga,41.5584,-77.1047,8;RI,Washington,41.5401,-71.5734,0;SC,Pickens,34.7879,-82.6924,12;TN,Benton,36.1003,-88.1084,0;TN,DeKalb,36.0067,-85.9678,8;TN,Decatur,35.4462,-88.2148,0;TN,Franklin,35.1337,-86.1058,0;TN,Giles,35.0595,-86.9681,0;TN,Henry,36.4601,-88.1061,0;TN,Humphreys,36.0789,-87.6872,0;TN,Jackson,36.2756,-85.7569,0;TN,Lincoln,35.1120,-86.5419,0;TN,McNairy,35.0198,-88.4206,0;TN,Morgan,36.0929,-84.5444,0;TN,Sequatchie,35.2740,-85.4650,0;TN,Sumner,36.5656,-86.3203,0;TN,Washington,36.1420,-82.6224,0;TN,Weakley,36.2134,-88.7084,0;TX,Cass,32.8846,-94.4483,0;TX,Coleman,31.7282,-99.2312,0;TX,Hopkins,33.0207,-95.6630,0;TX,Liberty,30.0580,-94.7955,13;TX,Lubbock,33.6940,-101.7671,0;TX,Milam,30.7771,-96.8522,0;TX,Newton,30.9233,-93.7227,0;TX,Red River,33.6132,-95.2316,0;TX,Rusk,32.2168,-94.6094,0;UT,Salt Lake,40.6394,-111.8947,0;UT,Weber,41.3336,-111.8636,12;VA,Caroline,38.1435,-77.3533,0;VA,Fauquier,38.6001,-77.7717,0;VA,Halifax,36.8846,-78.9747,0;VA,Highland,38.2890,-79.4595,0;VA,Tazewell,37.0568,-81.6540,0;WA,Kittitas,47.2537,-120.6654,0;WA,Yakima,46.3557,-120.1462,0;WI,Vernon,43.5164,-90.7340,0;WV,Harrison,39.2890,-80.3790,0;WV,Putnam,38.6051,-81.7299,0;NC,Randolph,35.8566,-79.5732,z9;NC,Randolph,35.8566,-79.5732,z9;NC,Randolph,35.8566,-79.5732,z9;NC,Randolph,35.8566,-79.5732,z9
 Liberty Acres|LA,St. Tammany,30.2724,-89.8428,0;UT,Salt Lake,40.7027,-111.8969,0
 Liberty Bell|CO,San Miguel,37.9353,-107.7956,0
 Liberty Bell Ranchettes|UT,Weber,41.3569,-111.8705,0
@@ -54,7 +54,7 @@ Liberty Triangle|FL,Marion,29.0758,-82.2193,14
 Liberty Valley|AR,White,35.2776,-91.5357,0
 Liberty View|GA,Bibb,32.7274,-83.6874,0
 Liberty View Farms|MD,Carroll,39.4857,-76.8886,0
-Liberty Village|AZ,Maricopa,33.4964,-112.2768,0
+Liberty Village|AZ,Maricopa,33.4964,-112.2768,0;NY,Sullivan,41.8017,-74.7477,z9;NY,Sullivan,41.8017,-74.7477,z9;NY,Sullivan,41.8017,-74.7477,z9
 Libertypole|NY,Livingston,42.6490,-77.6339,0
 Libertytown|MD,Frederick,39.4851,-77.2403,11;MD,Worcester,38.3190,-75.2985,0
 Libertyville|AL,Covington,31.2416,-86.4613,7;IA,Jefferson,40.9575,-92.0513,8;IL,Lake,42.2831,-87.9531,14;IN,Vigo,39.6028,-87.5186,7;MO,St. Francois,37.7037,-90.2882,0;NJ,Sussex,41.2398,-74.6543,0;NY,Ulster,41.7223,-74.1351,0
@@ -292,7 +292,7 @@ Lincoln Junction|MI,Iosco,44.4925,-83.3533,0
 Lincoln Manor|MD,Carroll,39.6290,-76.8233,0
 Lincoln Mills|ME,Penobscot,44.9551,-69.2762,0
 Lincoln Parish|LA,,32.602,-92.665,c
-Lincoln Park|AL,Tuscaloosa,33.1873,-87.5867,0;CA,San Diego,32.7042,-117.0895,0;CO,Fremont,38.4292,-105.2200,11;DC,District of Columbia,38.8912,-76.9816,0;DE,Kent,39.1568,-75.5378,0;FL,Hillsborough,28.0157,-82.1134,0;FL,Sumter,28.6536,-82.1081,0;GA,Lowndes,30.8285,-83.2627,0;GA,Upson,32.8679,-84.3305,9;IL,Cook,41.9217,-87.6478,0;LA,Ouachita,32.4557,-92.0871,0;LA,St. Tammany,30.2669,-89.7787,0;LA,Tangipahoa,30.5091,-90.4931,0;MI,Wayne,42.2506,-83.1785,15;NC,Moore,35.0865,-79.4720,0;NC,Pitt,35.6090,-77.3939,0;NC,Pitt,35.6110,-77.3922,0;NC,Yancey,35.9262,-82.2971,0;NH,Hillsborough,42.7573,-71.5081,0;NJ,Middlesex,40.5201,-74.3854,0;NJ,Morris,40.9243,-74.3021,13;NJ,Ocean,39.7421,-74.2440,0;NJ,Somerset,40.4851,-74.4668,0;NV,Douglas,39.0396,-119.9482,0;NY,Monroe,43.1490,-77.6469,0;NY,Ulster,41.9506,-73.9940,10;OH,Lawrence,38.4265,-82.5282,0;PA,Allegheny,40.4620,-79.8831,0;PA,Berks,40.3148,-75.9855,8;PA,Northampton,40.6418,-75.3591,0;RI,Kent,41.7376,-71.4339,0;TN,Knox,35.9976,-83.9307,0;TN,Marshall,35.4631,-86.8094,0;TX,Denton,33.2221,-96.9728,0;UT,Salt Lake,40.7291,-111.9191,0;VA,Fairfax,38.8282,-77.3605,0;VA,Hanover,37.6960,-77.3966,0;VA,Norfolk (city),36.9151,-76.2461,0;WV,Kanawha,38.3704,-81.7907,0
+Lincoln Park|AL,Tuscaloosa,33.1873,-87.5867,0;CA,San Diego,32.7042,-117.0895,0;CO,Fremont,38.4292,-105.2200,11;DC,District of Columbia,38.8912,-76.9816,0;DE,Kent,39.1568,-75.5378,0;FL,Hillsborough,28.0157,-82.1134,0;FL,Sumter,28.6536,-82.1081,0;GA,Lowndes,30.8285,-83.2627,0;GA,Upson,32.8679,-84.3305,9;IL,Cook,41.9217,-87.6478,0;LA,Ouachita,32.4557,-92.0871,0;LA,St. Tammany,30.2669,-89.7787,0;LA,Tangipahoa,30.5091,-90.4931,0;MI,Wayne,42.2506,-83.1785,15;NC,Moore,35.0865,-79.4720,0;NC,Pitt,35.6090,-77.3939,0;NC,Pitt,35.6110,-77.3922,0;NC,Yancey,35.9262,-82.2971,0;NH,Hillsborough,42.7573,-71.5081,0;NJ,Middlesex,40.5201,-74.3854,0;NJ,Morris,40.9243,-74.3021,13;NJ,Ocean,39.7421,-74.2440,0;NJ,Somerset,40.4851,-74.4668,0;NV,Douglas,39.0396,-119.9482,0;NY,Monroe,43.1490,-77.6469,0;NY,Ulster,41.9506,-73.9940,10;OH,Lawrence,38.4265,-82.5282,0;PA,Allegheny,40.4620,-79.8831,0;PA,Berks,40.3148,-75.9855,8;PA,Northampton,40.6418,-75.3591,0;RI,Kent,41.7376,-71.4339,0;TN,Knox,35.9976,-83.9307,0;TN,Marshall,35.4631,-86.8094,0;TX,Denton,33.2221,-96.9728,0;UT,Salt Lake,40.7291,-111.9191,0;VA,Fairfax,38.8282,-77.3605,0;VA,Hanover,37.6960,-77.3966,0;VA,Norfolk (city),36.9151,-76.2461,0;WV,Kanawha,38.3704,-81.7907,0;NC,Davidson,35.8153,-80.2548,z9;NC,Nash,35.9541,-77.7803,z9;NC,Davidson,35.8153,-80.2548,z9;NC,Nash,35.9541,-77.7803,z9;CA,Los Angeles,34.0686,-117.7468,z9;NC,Davidson,35.8153,-80.2548,z9;NC,Nash,35.9541,-77.7803,z9;CA,Los Angeles,34.0686,-117.7468,z9;NC,Davidson,35.8153,-80.2548,z9;NC,Nash,35.9541,-77.7803,z9;CA,Los Angeles,34.0686,-117.7468,z9
 Lincoln Park East|FL,Hillsborough,28.0132,-82.1115,0
 Lincoln Park Heights|FL,Hillsborough,28.0159,-82.1106,0
 Lincoln Park Homes|NY,Albany,42.6431,-73.7603,0
@@ -302,7 +302,7 @@ Lincoln Place|PA,Allegheny,40.3678,-79.9173,0
 Lincoln Ridge|KY,Shelby,38.2184,-85.3752,0
 Lincoln Square|FL,Hillsborough,27.9503,-82.4969,0;IL,Cook,41.9759,-87.6892,x
 Lincoln Terrace|AR,Lonoke,34.9265,-91.9535,0;FL,Hillsborough,27.9479,-82.4979,0;PA,Northampton,40.6918,-75.2563,0
-Lincoln University|PA,Chester,39.8065,-75.9279,8
+Lincoln University|PA,Chester,39.8065,-75.9279,8;CA,Alameda,37.8048,-122.2697,y8;MO,Cole,38.5644,-92.1667,y11;PA,Chester,39.8077,-75.9265,y11;CA,Alameda,37.8048,-122.2697,y8;MO,Cole,38.5644,-92.1667,y11;PA,Chester,39.8077,-75.9265,y11;CA,Alameda,37.8048,-122.2697,y8;MO,Cole,38.5644,-92.1667,y11;PA,Chester,39.8077,-75.9265,y11;CA,Alameda,37.8048,-122.2697,y8;MO,Cole,38.5644,-92.1667,y11;PA,Chester,39.8077,-75.9265,y11
 Lincoln Valley|ND,Sheridan,47.6383,-100.3043,0
 Lincoln Village|CA,Los Angeles,33.8278,-118.2228,0;CA,San Joaquin,38.0052,-121.3283,9;DE,Sussex,38.8673,-75.4391,0;IN,Lake,41.4742,-87.3820,0;OH,Franklin,39.9548,-83.1307,10;UT,Salt Lake,40.7311,-111.9188,0
 Lincoln-Lemington|PA,Allegheny,40.4773,-79.8895,0
@@ -311,9 +311,9 @@ Lincolnia|VA,Fairfax,38.8184,-77.1433,12
 Lincolnia Heights|VA,Fairfax,38.8296,-77.1489,0
 Lincolnia Park|VA,Fairfax,38.8157,-77.1450,0
 Lincolnshire|IL,Lake,42.1900,-87.9084,13;IL,Will,41.4656,-87.6114,0;IN,Allen,41.0275,-85.1402,0;KY,Jefferson,38.2231,-85.6213,7;OH,Erie,41.4126,-82.6866,0;SC,Richland,34.0927,-81.0329,0;WV,Wood,39.1742,-81.5176,0
-Lincolnton|GA,Lincoln,33.7923,-82.4790,10;NC,Lincoln,35.4737,-81.2545,14
+Lincolnton|GA,Lincoln,33.7923,-82.4790,10;NC,Lincoln,35.4737,-81.2545,14;NC,Lincoln,35.4718,-81.2558,z9;NC,Lincoln,35.4718,-81.2558,z9;NC,Lincoln,35.4718,-81.2558,z9;NC,Lincoln,35.4718,-81.2558,z9
 Lincolntown|PA,Berks,40.2642,-75.8001,x
-Lincolnville|IN,Wabash,40.7545,-85.6778,0;KS,Marion,38.4933,-96.9600,7;ME,Waldo,44.2812,-69.0086,0;NY,Rensselaer,42.8326,-73.5740,0;OH,Highland,39.0987,-83.4019,0;OK,Ottawa,36.9437,-94.7572,0;PA,Crawford,41.7937,-79.8381,8;SC,Charleston,33.0068,-80.1554,10
+Lincolnville|IN,Wabash,40.7545,-85.6778,0;KS,Marion,38.4933,-96.9600,7;ME,Waldo,44.2812,-69.0086,0;NY,Rensselaer,42.8326,-73.5740,0;OH,Highland,39.0987,-83.4019,0;OK,Ottawa,36.9437,-94.7572,0;PA,Crawford,41.7937,-79.8381,8;SC,Charleston,33.0068,-80.1554,10;FL,St. Johns,29.8856,-81.3151,z9;FL,St. Johns,29.8856,-81.3151,z9;FL,St. Johns,29.8856,-81.3151,z9
 Lincolnville Center|ME,Waldo,44.2979,-69.1075,0
 Lincolnway Village|IA,Linn,41.9214,-91.6655,0
 Lincolnwood|IL,Cook,42.0045,-87.7301,14;PA,Berks,40.2925,-75.8389,0
@@ -441,7 +441,7 @@ Liners|TN,Montgomery,36.3823,-87.5711,0
 Lines Mill|KY,Hart,37.3581,-86.0427,0
 Linesville|GA,Wilkes,33.8440,-82.8651,0;PA,Crawford,41.6562,-80.4240,10
 Lineville|AL,Clay,33.3107,-85.7544,11;IA,Wayne,40.5814,-93.5238,8
-Linfield|PA,Montgomery,40.2101,-75.5699,0
+Linfield|PA,Montgomery,40.2101,-75.5699,0;OR,Yamhill,45.2012,-123.1996,y11,Linfield University;OR,Yamhill,45.2012,-123.1996,y11,Linfield University;OR,Yamhill,45.2012,-123.1996,y11,Linfield University;OR,Yamhill,45.2012,-123.1996,y11,Linfield University
 Linfield Farms|PA,Montgomery,40.2198,-75.5570,0
 Linfield Oaks|CA,San Mateo,37.4533,-122.1706,0
 Linfield Woods|PA,Montgomery,40.2135,-75.5594,0
@@ -525,7 +525,7 @@ Lintz Addition|WV,Logan,37.8484,-82.0218,0
 Linvale|NJ,Hunterdon,40.3932,-74.8357,0
 Linview|IL,Winnebago,42.2125,-89.0501,0
 Linvilla|PA,Delaware,39.8840,-75.4137,0
-Linville|AR,Johnson,35.6209,-93.6832,x;KY,Robertson,38.5701,-84.0316,x;LA,Union,32.8421,-92.1929,0;NC,Avery,36.0665,-81.8704,10;NC,Burke,35.7965,-81.8904,0;OR,Lincoln,44.4415,-123.9768,x;VA,Rockingham,38.5204,-78.8375,9
+Linville|AR,Johnson,35.6209,-93.6832,x;KY,Robertson,38.5701,-84.0316,x;LA,Union,32.8421,-92.1929,0;NC,Avery,36.0665,-81.8704,10;NC,Burke,35.7965,-81.8904,0;OR,Lincoln,44.4415,-123.9768,x;VA,Rockingham,38.5204,-78.8375,9;NC,Avery,36.0667,-81.8691,z9;NC,Avery,36.0667,-81.8691,z9;NC,Avery,36.0667,-81.8691,z9;NC,Avery,36.0667,-81.8691,z9
 Linville Circle|PA,Lancaster,40.0307,-76.2650,0
 Linville Falls|NC,Burke,35.9593,-81.9429,0
 Linville River|NC,Caldwell,35.7926,-81.5106,x
@@ -555,7 +555,7 @@ Lippitt Estate|RI,Providence,41.9562,-71.4201,0
 Lipps|VA,Wise,37.0043,-82.6513,0
 Lippstadt Community|MO,Warren,38.7581,-91.1440,0
 Lippton|AR,Little River,33.7918,-94.3002,x
-Lipscomb|AL,Jefferson,33.4257,-86.9267,11;TX,Lipscomb,36.2334,-100.2710,11;VA,Augusta,38.0193,-78.9786,0
+Lipscomb|AL,Jefferson,33.4257,-86.9267,11;TX,Lipscomb,36.2334,-100.2710,11;VA,Augusta,38.0193,-78.9786,0;TN,Davidson,36.1063,-86.7998,y13,Lipscomb University;TN,Davidson,36.1063,-86.7998,y13,Lipscomb University;TN,Davidson,36.1063,-86.7998,y13,Lipscomb University;TN,Davidson,36.1063,-86.7998,y13,Lipscomb University
 Lipscomb County|TX,,36.278,-100.273,c
 Lipscomb Villa|FL,Hillsborough,27.9574,-82.4522,0
 Lipsey|FL,Hillsborough,28.0580,-82.4978,0;IL,Coles,39.4914,-88.4178,0
@@ -710,7 +710,7 @@ Little Elkton|MD,Cecil,39.6062,-75.8394,0
 Little Elm|TX,Denton,33.1626,-96.9375,16;TX,Limestone,31.4391,-96.7072,0
 Little Emory|TN,Roane,35.9576,-84.4833,0
 Little Ethiopia|CA,Los Angeles,34.0547,-118.3653,0
-Little Falls|ME,Cumberland,43.7315,-70.4276,10;MN,Morrison,45.9764,-94.3625,13;NJ,Passaic,40.8690,-74.2082,0;NY,Herkimer,43.0434,-74.8596,12;VA,Stafford,38.2729,-77.4205,0;WA,Lincoln,47.8302,-117.9130,0;WI,Polk,45.2739,-92.4188,0;WV,Monongalia,39.5568,-79.9998,0
+Little Falls|ME,Cumberland,43.7315,-70.4276,10;MN,Morrison,45.9764,-94.3625,13;NJ,Passaic,40.8690,-74.2082,0;NY,Herkimer,43.0434,-74.8596,12;VA,Stafford,38.2729,-77.4205,0;WA,Lincoln,47.8302,-117.9130,0;WI,Polk,45.2739,-92.4188,0;WV,Monongalia,39.5568,-79.9998,0;NY,Herkimer,43.0433,-74.8597,z9;NY,Herkimer,43.0433,-74.8597,z9;NY,Herkimer,43.0433,-74.8597,z9
 Little Falls Village|VA,Stafford,38.3080,-77.4232,0
 Little Farm Trace Park|PA,Bucks,40.2673,-75.2178,0
 Little Farms|LA,Jefferson,29.9646,-90.2209,x
@@ -818,7 +818,7 @@ Little Rest|MA,Hampden,42.1406,-72.1870,0
 Little Richmond|NC,Surry,36.2949,-80.7576,0;OH,Montgomery,39.7742,-84.4444,0
 Little Ridge|TX,Collin,33.0629,-96.4547,0
 Little Ridge Estates|AL,Shelby,33.4057,-86.6778,0
-Little River|AL,Baldwin,31.2571,-87.7086,0;AL,Cherokee,34.2815,-85.6733,0;AR,Mississippi,35.8076,-90.1004,0;CA,Mendocino,39.2707,-123.7883,10;FL,Miami-Dade,25.8476,-80.1925,0;GA,Wilkes,33.6554,-82.7668,0;KS,Rice,38.3981,-98.0120,9;LA,Livingston,30.5957,-90.5756,x;MA,Hampden,42.1001,-72.7195,0;MO,New Madrid,36.8545,-89.6634,0;NC,Alexander,35.8893,-81.3062,0;NC,Transylvania,35.2387,-82.6290,0;SC,Horry,33.8732,-78.6142,13;TN,Blount,35.8506,-83.9418,0;TN,Monroe,35.6070,-84.2188,x;TX,Bell,30.9888,-97.3661,0
+Little River|AL,Baldwin,31.2571,-87.7086,0;AL,Cherokee,34.2815,-85.6733,0;AR,Mississippi,35.8076,-90.1004,0;CA,Mendocino,39.2707,-123.7883,10;FL,Miami-Dade,25.8476,-80.1925,0;GA,Wilkes,33.6554,-82.7668,0;KS,Rice,38.3981,-98.0120,9;LA,Livingston,30.5957,-90.5756,x;MA,Hampden,42.1001,-72.7195,0;MO,New Madrid,36.8545,-89.6634,0;NC,Alexander,35.8893,-81.3062,0;NC,Transylvania,35.2387,-82.6290,0;SC,Horry,33.8732,-78.6142,13;TN,Blount,35.8506,-83.9418,0;TN,Monroe,35.6070,-84.2188,x;TX,Bell,30.9888,-97.3661,0;VA,Fauquier,38.9134,-77.7565,z9;VA,Fauquier,38.9134,-77.7565,z9;VA,Fauquier,38.9134,-77.7565,z9
 Little River Corner|ME,Washington,44.7154,-67.7731,0
 Little River County|AR,,33.701,-94.235,c
 Little River Crossing|GA,Cherokee,34.1132,-84.4747,0;VA,Hanover,37.8210,-77.4258,0
@@ -860,7 +860,7 @@ Little Sunflower|MS,Sharkey,32.6943,-90.8157,0
 Little Swan|MN,St. Louis,47.2972,-92.8310,0
 Little Switzerland|NC,Mitchell,35.8493,-82.0904,0;OR,Lincoln,44.3998,-123.9026,0
 Little Texas|AL,Macon,32.4429,-85.5683,0;AR,Scott,34.8426,-93.7258,0;KY,Fayette,38.0126,-84.6419,0;LA,Assumption,29.8808,-91.0193,0;MS,Tunica,34.6273,-90.2820,0;SC,Greenville,34.9679,-82.3990,0;TN,Williamson,35.8006,-86.7831,0;VA,Southampton,36.6021,-77.3394,0
-Little Tokyo|CA,Los Angeles,34.0478,-118.2412,0
+Little Tokyo|CA,Los Angeles,34.0478,-118.2412,0;CA,Los Angeles,34.0505,-118.2403,z9;CA,Los Angeles,34.0505,-118.2403,z9;CA,Los Angeles,34.0505,-118.2403,z9
 Little Town|SC,Horry,33.9593,-78.7372,0;VA,Tazewell,37.1140,-81.3520,0
 Little Tree Acres|VA,Roanoke,37.3182,-79.8731,0
 Little Trieste|UT,Salt Lake,40.6622,-111.9672,0
@@ -974,3 +974,43 @@ Lizemores|WV,Clay,38.3340,-81.1751,0
 Lizton|IN,Hendricks,39.8867,-86.5433,9
 Lizzie|GA,Cobb,33.7743,-84.5513,x;NC,Greene,35.5066,-77.6169,0
 Lizzieville|AL,Greene,32.7876,-88.0289,0
+Life Pacific University|CA,Los Angeles,34.0987,-117.8294,y8;CA,Los Angeles,34.0987,-117.8294,y8;CA,Los Angeles,34.0987,-117.8294,y8;CA,Los Angeles,34.0987,-117.8294,y8
+LIFE Bible College|CA,Los Angeles,34.0987,-117.8294,y8,Life Pacific University;CA,Los Angeles,34.0987,-117.8294,y8,Life Pacific University;CA,Los Angeles,34.0987,-117.8294,y8,Life Pacific University;CA,Los Angeles,34.0987,-117.8294,y8,Life Pacific University
+Life Chiropractic College West|CA,Alameda,37.6381,-122.1176,y8;CA,Alameda,37.6381,-122.1176,y8;CA,Alameda,37.6381,-122.1176,y8;CA,Alameda,37.6381,-122.1176,y8
+Life West|CA,Alameda,37.6381,-122.1176,y8,Life Chiropractic College West;CA,Alameda,37.6381,-122.1176,y8,Life Chiropractic College West;CA,Alameda,37.6381,-122.1176,y8,Life Chiropractic College West;CA,Alameda,37.6381,-122.1176,y8,Life Chiropractic College West
+Life University|GA,Cobb,33.9328,-84.5147,y11;GA,Cobb,33.9328,-84.5147,y11;GA,Cobb,33.9328,-84.5147,y11;GA,Cobb,33.9328,-84.5147,y11
+LifeU|GA,Cobb,33.9328,-84.5147,y11,Life University;GA,Cobb,33.9328,-84.5147,y11,Life University;GA,Cobb,33.9328,-84.5147,y11,Life University;GA,Cobb,33.9328,-84.5147,y11,Life University
+Lincoln Land Community College|IL,Sangamon,39.7212,-89.6112,y13;IL,Sangamon,39.7212,-89.6112,y13;IL,Sangamon,39.7212,-89.6112,y13;IL,Sangamon,39.7212,-89.6112,y13
+Lincoln Land|IL,Sangamon,39.7212,-89.6112,y13,Lincoln Land Community College;IL,Sangamon,39.7212,-89.6112,y13,Lincoln Land Community College;IL,Sangamon,39.7212,-89.6112,y13,Lincoln Land Community College;IL,Sangamon,39.7212,-89.6112,y13,Lincoln Land Community College
+Lindsey Wilson College|KY,Adair,37.1015,-85.3000,y11;KY,Adair,37.1015,-85.3000,y11;KY,Adair,37.1015,-85.3000,y11;KY,Adair,37.1015,-85.3000,y11
+Lincoln University of Missouri|MO,Cole,38.5644,-92.1667,y11,Lincoln University;MO,Cole,38.5644,-92.1667,y11,Lincoln University;MO,Cole,38.5644,-92.1667,y11,Lincoln University;MO,Cole,38.5644,-92.1667,y11,Lincoln University
+Lindenwood University|MO,St. Charles,38.7854,-90.5013,y13;MO,St. Charles,38.7854,-90.5013,y13;MO,St. Charles,38.7854,-90.5013,y13;MO,St. Charles,38.7854,-90.5013,y13
+Little Big Horn College|MT,Big Horn,45.6038,-107.4554,y8;MT,Big Horn,45.6038,-107.4554,y8;MT,Big Horn,45.6038,-107.4554,y8;MT,Big Horn,45.6038,-107.4554,y8
+Livingstone College|NC,Rowan,35.6709,-80.4840,y8;NC,Rowan,35.6709,-80.4840,y8;NC,Rowan,35.6709,-80.4840,y8;NC,Rowan,35.6709,-80.4840,y8
+Little Hoop Community College|ND,Benson,47.9781,-98.9908,y8,Cankdeska Cikana Community College;ND,Benson,47.9781,-98.9908,y8,Cankdeska Cikana Community College;ND,Benson,47.9781,-98.9908,y8,Cankdeska Cikana Community College;ND,Benson,47.9781,-98.9908,y8,Cankdeska Cikana Community College
+Linfield University|OR,Yamhill,45.2012,-123.1996,y11;OR,Yamhill,45.2012,-123.1996,y11;OR,Yamhill,45.2012,-123.1996,y11;OR,Yamhill,45.2012,-123.1996,y11
+Linfield College|OR,Yamhill,45.2012,-123.1996,y11,Linfield University;OR,Yamhill,45.2012,-123.1996,y11,Linfield University;OR,Yamhill,45.2012,-123.1996,y11,Linfield University;OR,Yamhill,45.2012,-123.1996,y11,Linfield University
+Lindfield|OR,Yamhill,45.2012,-123.1996,y11,Linfield University;OR,Yamhill,45.2012,-123.1996,y11,Linfield University;OR,Yamhill,45.2012,-123.1996,y11,Linfield University;OR,Yamhill,45.2012,-123.1996,y11,Linfield University
+Linnfield|OR,Yamhill,45.2012,-123.1996,y11,Linfield University;OR,Yamhill,45.2012,-123.1996,y11,Linfield University;OR,Yamhill,45.2012,-123.1996,y11,Linfield University;OR,Yamhill,45.2012,-123.1996,y11,Linfield University
+Linfeld|OR,Yamhill,45.2012,-123.1996,y11,Linfield University;OR,Yamhill,45.2012,-123.1996,y11,Linfield University;OR,Yamhill,45.2012,-123.1996,y11,Linfield University;OR,Yamhill,45.2012,-123.1996,y11,Linfield University
+Lindfield College|OR,Yamhill,45.2012,-123.1996,y11,Linfield University;OR,Yamhill,45.2012,-123.1996,y11,Linfield University;OR,Yamhill,45.2012,-123.1996,y11,Linfield University;OR,Yamhill,45.2012,-123.1996,y11,Linfield University
+Linnfield College|OR,Yamhill,45.2012,-123.1996,y11,Linfield University;OR,Yamhill,45.2012,-123.1996,y11,Linfield University;OR,Yamhill,45.2012,-123.1996,y11,Linfield University;OR,Yamhill,45.2012,-123.1996,y11,Linfield University
+Linfeld College|OR,Yamhill,45.2012,-123.1996,y11,Linfield University;OR,Yamhill,45.2012,-123.1996,y11,Linfield University;OR,Yamhill,45.2012,-123.1996,y11,Linfield University;OR,Yamhill,45.2012,-123.1996,y11,Linfield University
+Lindfield University|OR,Yamhill,45.2012,-123.1996,y11,Linfield University;OR,Yamhill,45.2012,-123.1996,y11,Linfield University;OR,Yamhill,45.2012,-123.1996,y11,Linfield University;OR,Yamhill,45.2012,-123.1996,y11,Linfield University
+Linfeld University|OR,Yamhill,45.2012,-123.1996,y11,Linfield University;OR,Yamhill,45.2012,-123.1996,y11,Linfield University;OR,Yamhill,45.2012,-123.1996,y11,Linfield University;OR,Yamhill,45.2012,-123.1996,y11,Linfield University
+Linfeild|OR,Yamhill,45.2012,-123.1996,y11,Linfield University;OR,Yamhill,45.2012,-123.1996,y11,Linfield University;OR,Yamhill,45.2012,-123.1996,y11,Linfield University;OR,Yamhill,45.2012,-123.1996,y11,Linfield University
+Linfeild College|OR,Yamhill,45.2012,-123.1996,y11,Linfield University;OR,Yamhill,45.2012,-123.1996,y11,Linfield University;OR,Yamhill,45.2012,-123.1996,y11,Linfield University;OR,Yamhill,45.2012,-123.1996,y11,Linfield University
+Linfeild University|OR,Yamhill,45.2012,-123.1996,y11,Linfield University;OR,Yamhill,45.2012,-123.1996,y11,Linfield University;OR,Yamhill,45.2012,-123.1996,y11,Linfield University;OR,Yamhill,45.2012,-123.1996,y11,Linfield University
+Linn-Benton Community College|OR,Linn,44.5877,-123.1140,y13;OR,Linn,44.5877,-123.1140,y13;OR,Linn,44.5877,-123.1140,y13;OR,Linn,44.5877,-123.1140,y13
+Limestone University|SC,Cherokee,35.0571,-81.6492,y11;SC,Cherokee,35.0571,-81.6492,y11;SC,Cherokee,35.0571,-81.6492,y11;SC,Cherokee,35.0571,-81.6492,y11
+Lipscomb University|TN,Davidson,36.1063,-86.7998,y13;TN,Davidson,36.1063,-86.7998,y13;TN,Davidson,36.1063,-86.7998,y13;TN,Davidson,36.1063,-86.7998,y13
+Lincoln Memorial University|TN,Claiborne,36.5785,-83.6602,y13;TN,Claiborne,36.5785,-83.6602,y13;TN,Claiborne,36.5785,-83.6602,y13;TN,Claiborne,36.5785,-83.6602,y13
+Liberty University|VA,Lynchburg (city),37.3502,-79.1822,y15;VA,Lynchburg (city),37.3502,-79.1822,y15;VA,Lynchburg (city),37.3502,-79.1822,y15;VA,Lynchburg (city),37.3502,-79.1822,y15
+Little Priest Tribal College|NE,Thurston,42.2350,-96.4679,y8;NE,Thurston,42.2350,-96.4679,y8;NE,Thurston,42.2350,-96.4679,y8;NE,Thurston,42.2350,-96.4679,y8
+Liberty Downtown|NY,Sullivan,41.8008,-74.7462,z9;NY,Sullivan,41.8008,-74.7462,z9;NY,Sullivan,41.8008,-74.7462,z9
+Library Park|NY,St. Lawrence,44.6985,-75.4929,z9;NY,St. Lawrence,44.6985,-75.4929,z9;NY,St. Lawrence,44.6985,-75.4929,z9
+Ligonier Point|NY,Essex,44.4172,-73.3719,z9;NY,Essex,44.4172,-73.3719,z9;NY,Essex,44.4172,-73.3719,z9
+Lily Dale Assembly|NY,Chautauqua,42.3519,-79.3182,z9;NY,Chautauqua,42.3519,-79.3182,z9;NY,Chautauqua,42.3519,-79.3182,z9
+Lima Village|NY,Livingston,42.9047,-77.6115,z9;NY,Livingston,42.9047,-77.6115,z9;NY,Livingston,42.9047,-77.6115,z9
+Linden-South|NY,Monroe,43.1409,-77.6089,z9;NY,Monroe,43.1409,-77.6089,z9;NY,Monroe,43.1409,-77.6089,z9
+Lindesay Patent|NY,Montgomery,42.8801,-74.7742,z9;NY,Montgomery,42.8801,-74.7742,z9;NY,Montgomery,42.8801,-74.7742,z9

@@ -129,3 +129,6 @@ Issue|MD,Charles,38.2918,-76.8794,0
 Istachatta|FL,Hernando,28.6600,-82.2776,8
 Istokpoga|FL,Highlands,27.4137,-81.3512,0
 Istrouma|LA,East Baton Rouge,30.4791,-91.1598,0
+ISU|ID,Bannock,42.8638,-112.4323,y14,Idaho State University;IA,Story,42.0262,-93.6485,y15,Iowa State University;ID,Bannock,42.8638,-112.4323,y14,Idaho State University;IA,Story,42.0262,-93.6485,y15,Iowa State University;ID,Bannock,42.8638,-112.4323,y14,Idaho State University;IA,Story,42.0262,-93.6485,y15,Iowa State University;ID,Bannock,42.8638,-112.4323,y14,Idaho State University;IA,Story,42.0262,-93.6485,y15,Iowa State University
+Isothermal Community College|NC,Rutherford,35.3367,-81.9119,y11;NC,Rutherford,35.3367,-81.9119,y11;NC,Rutherford,35.3367,-81.9119,y11;NC,Rutherford,35.3367,-81.9119,y11
+Isothermal|NC,Rutherford,35.3367,-81.9119,y11,Isothermal Community College;NC,Rutherford,35.3367,-81.9119,y11,Isothermal Community College;NC,Rutherford,35.3367,-81.9119,y11,Isothermal Community College;NC,Rutherford,35.3367,-81.9119,y11,Isothermal Community College

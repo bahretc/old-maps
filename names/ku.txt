@@ -58,3 +58,8 @@ Kutch|CO,Elbert,38.9105,-103.8694,0
 Kuttawa|KY,Lyon,37.0589,-88.1325,9
 Kutztown|PA,Berks,40.5173,-75.7774,12;PA,Lebanon,40.3987,-76.3219,0
 Kutztown University|PA,Berks,40.5104,-75.7844,8
+KU|KS,Douglas,38.9585,-95.2476,y15,University of Kansas;KS,Douglas,38.9585,-95.2476,y15,University of Kansas;KS,Douglas,38.9585,-95.2476,y15,University of Kansas;KS,Douglas,38.9585,-95.2476,y15,University of Kansas
+KUMC|KS,Douglas,38.9585,-95.2476,y15,University of Kansas;KS,Douglas,38.9585,-95.2476,y15,University of Kansas;KS,Douglas,38.9585,-95.2476,y15,University of Kansas;KS,Douglas,38.9585,-95.2476,y15,University of Kansas
+KU Medical Center|KS,Douglas,38.9585,-95.2476,y15,University of Kansas;KS,Douglas,38.9585,-95.2476,y15,University of Kansas;KS,Douglas,38.9585,-95.2476,y15,University of Kansas;KS,Douglas,38.9585,-95.2476,y15,University of Kansas
+Kuyper College|MI,Kent,43.0219,-85.5927,y8;MI,Kent,43.0219,-85.5927,y8;MI,Kent,43.0219,-85.5927,y8;MI,Kent,43.0219,-85.5927,y8
+Kutztown University of Pennsylvania|PA,Berks,40.5136,-75.7839,y13;PA,Berks,40.5136,-75.7839,y13;PA,Berks,40.5136,-75.7839,y13;PA,Berks,40.5136,-75.7839,y13

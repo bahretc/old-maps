@@ -86,7 +86,7 @@ Erskine Station|IN,Vanderburgh,38.0409,-87.5411,0
 Ertlerger|CA,Humboldt,41.1840,-123.7081,x
 Erving|MA,Franklin,42.6001,-72.3981,0
 Ervintown|NC,Onslow,34.9082,-77.5619,0
-Erwin|AR,Jackson,35.5620,-91.2260,0;AR,Prairie,34.9720,-91.4468,0;IL,Schuyler,40.1320,-90.7090,0;IN,Posey,37.9800,-87.9192,0;MS,Washington,33.1040,-91.0437,0;NC,Harnett,35.3268,-78.6761,12;OR,Baker,44.8879,-117.6058,x;SC,Lancaster,34.6918,-80.8151,0;SD,Kingsbury,44.4875,-97.4451,5;TN,Unicoi,36.1451,-82.4168,13;TX,Grimes,30.4860,-96.0600,0;WV,Preston,39.2965,-79.6384,0
+Erwin|AR,Jackson,35.5620,-91.2260,0;AR,Prairie,34.9720,-91.4468,0;IL,Schuyler,40.1320,-90.7090,0;IN,Posey,37.9800,-87.9192,0;MS,Washington,33.1040,-91.0437,0;NC,Harnett,35.3268,-78.6761,12;OR,Baker,44.8879,-117.6058,x;SC,Lancaster,34.6918,-80.8151,0;SD,Kingsbury,44.4875,-97.4451,5;TN,Unicoi,36.1451,-82.4168,13;TX,Grimes,30.4860,-96.0600,0;WV,Preston,39.2965,-79.6384,0;NC,Harnett,35.3276,-78.6756,z9;NC,Harnett,35.3276,-78.6756,z9;NC,Harnett,35.3276,-78.6756,z9;NC,Harnett,35.3276,-78.6756,z9
 Erwin Heights|NC,Davidson,35.9010,-80.0737,0
 Erwin Park|SC,Darlington,34.3402,-80.0473,0
 Erwinna|PA,Bucks,40.5007,-75.0727,0
@@ -94,3 +94,9 @@ Erwins|NY,Steuben,42.1126,-77.1455,0
 Erwinsville|NC,Cleveland,35.1843,-81.6229,x
 Erwinville|LA,West Baton Rouge,30.5310,-91.4079,13
 Erwinwood Acres|SC,Lancaster,34.6904,-80.8045,0
+Erie Community College|NY,Erie,42.8818,-78.8727,y13;NY,Erie,42.8818,-78.8727,y13;NY,Erie,42.8818,-78.8727,y13;NY,Erie,42.8818,-78.8727,y13
+Erskine College|SC,Abbeville,34.3321,-82.3910,y8;SC,Abbeville,34.3321,-82.3910,y8;SC,Abbeville,34.3321,-82.3910,y8;SC,Abbeville,34.3321,-82.3910,y8
+Erskine College and Seminary|SC,Abbeville,34.3321,-82.3910,y8,Erskine College;SC,Abbeville,34.3321,-82.3910,y8,Erskine College;SC,Abbeville,34.3321,-82.3910,y8,Erskine College;SC,Abbeville,34.3321,-82.3910,y8,Erskine College
+Erikson Institute|IL,Cook,41.8907,-87.6322,y8;IL,Cook,41.8907,-87.6322,y8;IL,Cook,41.8907,-87.6322,y8;IL,Cook,41.8907,-87.6322,y8
+Erlanger Mill Village|NC,Davidson,35.8391,-80.2569,z9;NC,Davidson,35.8391,-80.2569,z9;NC,Davidson,35.8391,-80.2569,z9;NC,Davidson,35.8391,-80.2569,z9
+Erie Freighthouse|NY,Steuben,42.3335,-77.3258,z9;NY,Steuben,42.3335,-77.3258,z9;NY,Steuben,42.3335,-77.3258,z9

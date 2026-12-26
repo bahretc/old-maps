@@ -36,7 +36,7 @@ Roanoke|AL,Randolph,33.1512,-85.3722,12;FL,Hillsborough,28.0152,-82.4539,0;GA,St
 Roanoke County|VA,,37.209,-80.051,c
 Roanoke Estates|MS,Lowndes,33.5593,-88.3839,0
 Roanoke Junction|AL,Lee,32.6796,-85.3699,0
-Roanoke Rapids|NC,Halifax,36.4615,-77.6541,14
+Roanoke Rapids|NC,Halifax,36.4615,-77.6541,14;NC,Halifax,36.4598,-77.6566,z9;NC,Halifax,36.4598,-77.6566,z9;NC,Halifax,36.4598,-77.6566,z9;NC,Halifax,36.4598,-77.6566,z9
 Roanoke Red Sulphur Springs|VA,Roanoke,37.3924,-80.1089,0
 Roanoke Station|IN,Huntington,40.9520,-85.3641,0
 Roans Prairie|TX,Grimes,30.5844,-95.9438,0
@@ -207,7 +207,7 @@ Robinsville|KY,Union,37.7713,-87.8507,0;NJ,Monmouth,40.2065,-74.4779,0
 Robinswood|FL,Alachua,29.6177,-82.3809,0;KY,Jefferson,38.2845,-85.6502,0;WA,King,47.5943,-122.1398,0
 Robinvale|NJ,Middlesex,40.5432,-74.3518,0
 Robinvale Estates|UT,Davis,40.8741,-111.8905,0
-Robinwood|AL,Jefferson,33.6151,-86.7489,0;AL,Mobile,30.5919,-88.2050,0;IL,Johnson,37.5776,-88.9092,0;LA,Tangipahoa,30.4752,-90.5056,0;MD,Anne Arundel,38.9543,-76.5147,0;MD,Washington,39.6370,-77.6569,11;MS,Lawrence,31.4821,-90.0884,0;NY,Hamilton,44.0434,-74.7477,0;OR,Clackamas,45.3926,-122.6470,0;UT,Davis,41.0980,-111.9855,0;VA,Chesterfield,37.4188,-77.5267,0;VA,Danville (city),36.6362,-79.4011,0;VA,Henrico,37.5126,-77.3550,0
+Robinwood|AL,Jefferson,33.6151,-86.7489,0;AL,Mobile,30.5919,-88.2050,0;IL,Johnson,37.5776,-88.9092,0;LA,Tangipahoa,30.4752,-90.5056,0;MD,Anne Arundel,38.9543,-76.5147,0;MD,Washington,39.6370,-77.6569,11;MS,Lawrence,31.4821,-90.0884,0;NY,Hamilton,44.0434,-74.7477,0;OR,Clackamas,45.3926,-122.6470,0;UT,Davis,41.0980,-111.9855,0;VA,Chesterfield,37.4188,-77.5267,0;VA,Danville (city),36.6362,-79.4011,0;VA,Henrico,37.5126,-77.3550,0;NY,Westchester,41.1737,-73.8266,z9;NY,Westchester,41.1737,-73.8266,z9;NY,Westchester,41.1737,-73.8266,z9
 Robinwood Estates|OH,Summit,40.9648,-81.4622,0;SC,Aiken,33.5268,-81.7068,0;SC,Lancaster,34.7621,-80.7517,0
 Robious|VA,Chesterfield,37.5221,-77.6122,0
 Robison|TN,Carroll,35.9951,-88.2320,0
@@ -257,9 +257,9 @@ Rocheport|MO,Boone,38.9800,-92.5641,8
 Rochert|MN,Becker,46.8600,-95.6878,0
 Rocherty|PA,Lebanon,40.3023,-76.4491,0
 Rochester|CA,San Bernardino,34.0917,-117.5476,0;IA,Cedar,41.6739,-91.1585,9;IL,Sangamon,39.7495,-89.5318,12;IL,Wabash,38.3456,-87.8281,0;IN,Fulton,41.0648,-86.2158,13;KY,Butler,37.2125,-86.8930,7;MA,Plymouth,41.7318,-70.8200,0;MI,Oakland,42.6806,-83.1338,14;MN,Olmsted,44.0216,-92.4699,17;MO,Andrew,39.9122,-94.6847,0;MT,Madison,45.6127,-112.5058,0;NH,Strafford,43.3045,-70.9756,15;NV,Pershing,40.2888,-118.1674,0;NY,Monroe,43.1548,-77.6156,18;OH,Lorain,41.1264,-82.3052,7;OH,Noble,39.8309,-81.5235,0;PA,Beaver,40.7023,-80.2865,12;TX,Haskell,33.3159,-99.8559,8;VT,Windsor,43.8745,-72.8079,9;WA,Thurston,46.8218,-123.0963,12;WI,Racine,42.7414,-88.2243,12
-Rochester Heights|NC,Wake,35.7574,-78.6206,0;NV,Pershing,40.2849,-118.1588,x
+Rochester Heights|NC,Wake,35.7574,-78.6206,0;NV,Pershing,40.2849,-118.1588,x;NC,Wake,35.7550,-78.6281,z9;NC,Wake,35.7550,-78.6281,z9;NC,Wake,35.7550,-78.6281,z9;NC,Wake,35.7550,-78.6281,z9
 Rochester Hills|MI,Oakland,42.6584,-83.1499,16
-Rochester Institute of Technology|NY,Monroe,43.0847,-77.6728,10
+Rochester Institute of Technology|NY,Monroe,43.0847,-77.6728,10;NY,Monroe,43.0842,-77.6739,y14;NY,Monroe,43.0842,-77.6739,y14;NY,Monroe,43.0842,-77.6739,y14;NY,Monroe,43.0842,-77.6739,y14
 Rochester Junction|NY,Monroe,42.9840,-77.5931,0
 Rochester Mills|PA,Indiana,40.8187,-78.9856,0
 Rochford|SD,Pennington,44.1244,-103.7196,0
@@ -298,7 +298,7 @@ Rock Creek Junction|MO,Jackson,39.1136,-94.4797,0
 Rock Creek Knolls|MD,Montgomery,38.9973,-77.0655,0
 Rock Creek Landing|MD,Anne Arundel,39.1368,-76.5269,0
 Rock Creek Palisades|MD,Montgomery,39.0357,-77.0766,0
-Rock Creek Park|AL,Houston,31.2585,-85.4416,0;CO,El Paso,38.7025,-104.8391,7;MD,Anne Arundel,39.1459,-76.4908,0
+Rock Creek Park|AL,Houston,31.2585,-85.4416,0;CO,El Paso,38.7025,-104.8391,7;MD,Anne Arundel,39.1459,-76.4908,0;DC,District of Columbia,38.9624,-77.0460,z9;DC,District of Columbia,38.9624,-77.0460,z9;DC,District of Columbia,38.9624,-77.0460,z9
 Rock Creek Village|MD,Montgomery,39.0812,-77.1025,0
 Rock Crest|CA,Plumas,39.9268,-121.3166,0
 Rock Crossing|AZ,Mohave,36.7261,-113.3419,0;CO,Pueblo,37.7700,-104.1241,0;MT,Sheridan,48.4925,-104.3474,0;TX,Wilbarger,33.9812,-99.1492,0
@@ -408,7 +408,7 @@ Rocketts Landing|VA,Richmond (city),37.5163,-77.4164,0
 Rockey|PA,York,39.8990,-76.5177,0
 Rockfield|IN,Carroll,40.6411,-86.5739,8;KY,Warren,36.9103,-86.5644,0;LA,Jackson,32.2910,-92.7252,0;WI,Washington,43.2575,-88.1262,0
 Rockfish|NC,Hoke,34.9927,-79.0661,12;VA,Nelson,37.8013,-78.7556,0
-Rockford|AL,Coosa,32.8896,-86.2197,8;IA,Floyd,43.0522,-92.9485,9;ID,Bingham,43.1896,-112.5347,9;IL,Winnebago,42.2711,-89.0940,17;IN,Jackson,38.9873,-85.8914,9;IN,Wells,40.7600,-85.3136,0;KS,Bourbon,37.7584,-95.0503,x;MI,Kent,43.1200,-85.5600,13;MN,Wright,45.0883,-93.7344,12;MO,Cass,38.5645,-94.2380,x;MO,Chariton,39.3464,-92.9144,0;MT,Fergus,46.9402,-109.6160,x;NC,Surry,36.2685,-80.6487,0;NE,Gage,40.2517,-96.6003,0;OH,Mercer,40.6878,-84.6466,10;OH,Tuscarawas,40.4770,-81.3084,0;OR,Hood River,45.6790,-121.5545,0;TN,Blount,35.8276,-83.9407,10;WA,Spokane,47.4521,-117.1307,9;WV,Harrison,39.1365,-80.3323,0
+Rockford|AL,Coosa,32.8896,-86.2197,8;IA,Floyd,43.0522,-92.9485,9;ID,Bingham,43.1896,-112.5347,9;IL,Winnebago,42.2711,-89.0940,17;IN,Jackson,38.9873,-85.8914,9;IN,Wells,40.7600,-85.3136,0;KS,Bourbon,37.7584,-95.0503,x;MI,Kent,43.1200,-85.5600,13;MN,Wright,45.0883,-93.7344,12;MO,Cass,38.5645,-94.2380,x;MO,Chariton,39.3464,-92.9144,0;MT,Fergus,46.9402,-109.6160,x;NC,Surry,36.2685,-80.6487,0;NE,Gage,40.2517,-96.6003,0;OH,Mercer,40.6878,-84.6466,10;OH,Tuscarawas,40.4770,-81.3084,0;OR,Hood River,45.6790,-121.5545,0;TN,Blount,35.8276,-83.9407,10;WA,Spokane,47.4521,-117.1307,9;WV,Harrison,39.1365,-80.3323,0;NC,Surry,36.2697,-80.6493,z9;NC,Surry,36.2697,-80.6493,z9;NC,Surry,36.2697,-80.6493,z9;NC,Surry,36.2697,-80.6493,z9
 Rockford Bay|ID,Kootenai,47.5052,-116.8785,11
 Rockford Beach|MO,Jefferson,38.4220,-90.5901,0
 Rockford Heights|PA,Dauphin,40.3351,-76.7697,0
@@ -423,14 +423,14 @@ Rockhill Station|PA,Bucks,40.4059,-75.3068,0
 Rockholds|KY,Whitley,36.8287,-84.1163,10
 Rockhouse|AR,Madison,36.2820,-93.6730,0;KY,Morgan,37.8583,-83.1457,x;KY,Pike,37.3271,-82.4524,0;OH,Hocking,39.4940,-82.6149,x;TX,Austin,29.9572,-96.5561,0;VA,Tazewell,37.0384,-81.6834,0
 Rockhouse Neighborhood|KY,Owsley,37.3071,-83.5930,x
-Rockhurst|NY,Warren,43.4740,-73.6354,0
+Rockhurst|NY,Warren,43.4740,-73.6354,0;MO,Jackson,39.0323,-94.5730,y11,Rockhurst University;MO,Jackson,39.0323,-94.5730,y11,Rockhurst University;MO,Jackson,39.0323,-94.5730,y11,Rockhurst University;MO,Jackson,39.0323,-94.5730,y11,Rockhurst University
 Rockin T Ranch|FL,Hillsborough,27.8832,-82.0655,0
 Rocking K|CA,Inyo,37.3610,-118.4809,0
-Rockingham|GA,Bacon,31.5480,-82.4165,10;IA,Scott,41.4825,-90.6335,x;MO,Ray,39.3567,-93.7824,0;NC,Richmond,34.9393,-79.7739,13;NH,Rockingham,43.0501,-70.9328,0;NJ,Middlesex,40.3979,-74.6190,0;VT,Windham,43.1876,-72.4890,0
+Rockingham|GA,Bacon,31.5480,-82.4165,10;IA,Scott,41.4825,-90.6335,x;MO,Ray,39.3567,-93.7824,0;NC,Richmond,34.9393,-79.7739,13;NH,Rockingham,43.0501,-70.9328,0;NJ,Middlesex,40.3979,-74.6190,0;VT,Windham,43.1876,-72.4890,0;NC,Richmond,34.9416,-79.7666,z9;NC,Richmond,34.9416,-79.7666,z9;NC,Richmond,34.9416,-79.7666,z9;NC,Richmond,34.9416,-79.7666,z9
 Rockingham County|NC,,36.396,-79.775,c;NH,,42.985,-71.089,c;VA,,38.512,-78.876,c
 Rockingham Court|VA,Roanoke,37.2143,-79.9220,0
 Rocklake|ND,Towner,48.7902,-99.2459,6
-Rockland|CA,Del Norte,41.9809,-123.9617,0;CO,Logan,40.5105,-102.7199,0;CT,South Central Connecticut,41.4118,-72.6559,0;DE,New Castle,39.7962,-75.5721,0;ID,Power,42.5732,-112.8772,8;KS,Chase,38.4286,-96.6439,0;KY,Warren,37.0898,-86.5839,0;MA,Plymouth,42.1307,-70.9162,0;MD,Baltimore,39.4015,-76.6677,0;MD,Howard,39.2990,-76.8133,0;MD,Montgomery,39.0726,-77.1264,0;ME,Knox,44.1037,-69.1089,13;MI,Ontonagon,46.7380,-89.1796,8;NY,Sullivan,41.9454,-74.9129,0;OH,Washington,39.2812,-81.6060,0;OR,Douglas,43.2685,-123.0720,x;PA,Venango,41.2323,-79.7517,0;PA,Venango,41.2773,-79.7489,0;RI,Providence,41.7870,-71.6667,x;SC,Charleston,32.6127,-80.2026,0;TN,Sumner,36.3012,-86.6419,0;TX,Tyler,31.0152,-94.3816,0;VA,Warren,38.9896,-78.1411,0;WI,La Crosse,43.9064,-90.9193,10;WV,Greenbrier,37.7296,-80.5129,0;WV,Hardy,38.9443,-78.6925,0
+Rockland|CA,Del Norte,41.9809,-123.9617,0;CO,Logan,40.5105,-102.7199,0;CT,South Central Connecticut,41.4118,-72.6559,0;DE,New Castle,39.7962,-75.5721,0;ID,Power,42.5732,-112.8772,8;KS,Chase,38.4286,-96.6439,0;KY,Warren,37.0898,-86.5839,0;MA,Plymouth,42.1307,-70.9162,0;MD,Baltimore,39.4015,-76.6677,0;MD,Howard,39.2990,-76.8133,0;MD,Montgomery,39.0726,-77.1264,0;ME,Knox,44.1037,-69.1089,13;MI,Ontonagon,46.7380,-89.1796,8;NY,Sullivan,41.9454,-74.9129,0;OH,Washington,39.2812,-81.6060,0;OR,Douglas,43.2685,-123.0720,x;PA,Venango,41.2323,-79.7517,0;PA,Venango,41.2773,-79.7489,0;RI,Providence,41.7870,-71.6667,x;SC,Charleston,32.6127,-80.2026,0;TN,Sumner,36.3012,-86.6419,0;TX,Tyler,31.0152,-94.3816,0;VA,Warren,38.9896,-78.1411,0;WI,La Crosse,43.9064,-90.9193,10;WV,Greenbrier,37.7296,-80.5129,0;WV,Hardy,38.9443,-78.6925,0;VA,Warren,38.9886,-78.0917,z9;VA,Warren,38.9886,-78.0917,z9;VA,Warren,38.9886,-78.0917,z9
 Rockland County|NY,,41.152,-74.024,c
 Rockland Estates|MD,Carroll,39.5784,-77.0453,0
 Rockland Hills|DE,Kent,39.0983,-75.6019,0
@@ -483,7 +483,7 @@ Rockwell Estates|GA,Troup,33.0287,-85.0761,0
 Rockwell Park|NC,Mecklenburg,35.3065,-80.8020,0
 Rockwell Place|TX,Randall,35.0432,-101.9091,11
 Rockwell Village|KY,Clark,38.0239,-84.2349,x
-Rockwells Mills|NY,Chenango,42.4487,-75.3899,0
+Rockwells Mills|NY,Chenango,42.4487,-75.3899,0;NY,Chenango,42.4502,-75.3892,z9;NY,Chenango,42.4502,-75.3892,z9;NY,Chenango,42.4502,-75.3892,z9
 Rockwest|AL,Wilcox,31.9999,-87.3717,0
 Rockwood|AL,Franklin,34.4551,-87.7848,0;CA,Imperial,33.0489,-115.5128,0;CO,La Plata,37.4908,-107.8020,0;IL,Randolph,37.8406,-89.7007,5;KY,Fayette,38.0556,-84.4563,0;ME,Somerset,45.6778,-69.7409,0;MI,Wayne,42.0709,-83.2466,12;NC,Alamance,36.0387,-79.4020,0;NH,Cheshire,42.7943,-72.1812,0;NJ,Atlantic,39.6946,-74.6913,0;NY,Fulton,43.0581,-74.5040,0;OH,Lawrence,38.4309,-82.4388,0;OR,Multnomah,45.5190,-122.4770,0;PA,Lebanon,40.3804,-76.4511,0;PA,Somerset,39.9156,-79.1523,10;TN,Roane,35.8656,-84.6849,12;TX,Coleman,31.5010,-99.3734,0;VA,Chesterfield,37.4630,-77.5744,12;WI,Manitowoc,44.1681,-87.7056,0
 Rockwood Acres|NC,Alamance,36.1054,-79.4786,0
@@ -534,7 +534,7 @@ Rocky Junction|AZ,Gila,33.4776,-110.2490,0
 Rocky Knoll|NC,Durham,36.0163,-78.8236,0;NC,Guilford,36.0237,-79.8025,0
 Rocky Meadow|NC,Davidson,35.7285,-80.1475,x
 Rocky Mound|AR,Columbia,33.1410,-93.3649,0;AR,Hempstead,33.6690,-93.5299,0;AR,Miller,33.2607,-93.8257,0;TN,Macon,36.6075,-86.1658,0;TX,Camp,33.0190,-95.0222,6
-Rocky Mount|AL,Chilton,32.9910,-86.7169,0;GA,Meriwether,33.1654,-84.6733,0;LA,Bossier,32.8146,-93.6293,0;MO,Miller,38.3242,-92.6652,0;MO,Morgan,38.2723,-92.7196,0;MS,Kemper,32.7029,-88.5795,x;NC,Nash,35.9382,-77.7905,16;VA,Franklin,36.9976,-79.8920,12
+Rocky Mount|AL,Chilton,32.9910,-86.7169,0;GA,Meriwether,33.1654,-84.6733,0;LA,Bossier,32.8146,-93.6293,0;MO,Miller,38.3242,-92.6652,0;MO,Morgan,38.2723,-92.7196,0;MS,Kemper,32.7029,-88.5795,x;NC,Nash,35.9382,-77.7905,16;VA,Franklin,36.9976,-79.8920,12;VA,Franklin,36.9970,-79.8885,z9;VA,Franklin,36.9970,-79.8885,z9;VA,Franklin,36.9970,-79.8885,z9
 Rocky Mountain|OK,Adair,35.8054,-94.7674,13
 Rocky Neck|MA,Essex,42.6057,-70.6578,0
 Rocky Nook|MA,Plymouth,41.9876,-70.7003,0
@@ -796,7 +796,7 @@ Rollington|KY,Oldham,38.3195,-85.4975,0
 Rollingwood|AL,Tuscaloosa,33.2290,-87.5378,0;CA,Contra Costa,37.9652,-122.3300,7;GA,Clarke,33.9904,-83.4018,0;GA,Floyd,34.2873,-85.2544,0;MD,Montgomery,38.9834,-77.0686,0;NC,Cleveland,35.3107,-81.5031,0;NC,Cumberland,35.1188,-78.9164,0;NC,Johnston,35.6574,-78.4458,0;NC,Pitt,35.5741,-77.4050,0;NC,Wake,35.7927,-78.5983,0;SC,Lexington,34.0101,-81.2784,0;TN,Hamilton,35.0520,-85.2236,0;TX,Travis,30.2769,-97.7911,10;VA,Fairfax,38.7362,-77.2064,0;VA,Isle of Wight,36.9242,-76.5217,0
 Rollingwood Estates|NC,Wayne,35.2924,-78.0294,0
 Rollingwoood Acres|NC,Carteret,34.7291,-76.9483,0
-Rollins|AL,Autauga,32.6571,-86.4550,0;AL,Chambers,32.9462,-85.4252,0;AL,Etowah,34.1820,-86.0964,x;GA,Paulding,33.8659,-84.9022,0;IL,Lake,42.3795,-88.0629,0;MN,St. Louis,47.2566,-91.8452,0;MT,Lake,47.9061,-114.1985,11;NC,Burke,35.6596,-81.7829,x;NC,Madison,35.7896,-82.6635,0;WV,Mason,38.8054,-81.9501,0
+Rollins|AL,Autauga,32.6571,-86.4550,0;AL,Chambers,32.9462,-85.4252,0;AL,Etowah,34.1820,-86.0964,x;GA,Paulding,33.8659,-84.9022,0;IL,Lake,42.3795,-88.0629,0;MN,St. Louis,47.2566,-91.8452,0;MT,Lake,47.9061,-114.1985,11;NC,Burke,35.6596,-81.7829,x;NC,Madison,35.7896,-82.6635,0;WV,Mason,38.8054,-81.9501,0;FL,Orange,28.5928,-81.3492,y11,Rollins College;FL,Orange,28.5928,-81.3492,y11,Rollins College;FL,Orange,28.5928,-81.3492,y11,Rollins College;FL,Orange,28.5928,-81.3492,y11,Rollins College
 Rollins Branch|WV,Wyoming,37.7229,-81.5962,0
 Rollins Corner|FL,Calhoun,30.4371,-85.2216,0
 Rollins Fork|VA,King George,38.1849,-77.0622,0
@@ -836,7 +836,7 @@ Romayor|TX,Liberty,30.4513,-94.8433,0
 Rombauer|MO,Butler,36.8431,-90.2801,0
 Rombout Ridge|NY,Dutchess,41.6626,-73.8660,0
 Rombury Oaks|IL,Kane,41.8748,-88.4679,0
-Rome|AL,Covington,31.1418,-86.6688,0;GA,Floyd,34.2570,-85.1647,15;IA,Henry,40.9814,-91.6824,7;IL,Peoria,40.8831,-89.5026,10;IN,Perry,37.9234,-86.5236,0;KS,Sumner,37.1603,-97.3914,0;KY,Daviess,37.7212,-87.1808,0;LA,Livingston,30.3771,-90.5506,0;ME,Kennebec,44.5851,-69.8692,0;MO,Douglas,36.8414,-92.7735,0;MS,Sunflower,33.9632,-90.4784,0;MS,Winston,33.1046,-89.2401,0;NY,Essex,44.4406,-73.6882,0;NY,Oneida,43.2128,-75.4557,15;OH,Adams,38.6656,-83.3825,8;OH,Ashtabula,41.6048,-80.8654,0;OH,Delaware,40.2465,-82.9116,0;OH,Franklin,39.9565,-83.1421,0;OH,Lawrence,38.4459,-82.3638,0;OH,Richland,40.9264,-82.5302,0;OR,Malheur,42.8390,-117.6282,0;PA,Bradford,41.8584,-76.3408,9;SC,Williamsburg,33.6479,-79.4384,0;TN,Smith,36.2620,-86.0717,0;WI,Adams,44.2206,-89.8084,0;WI,Jefferson,42.9803,-88.6312,11
+Rome|AL,Covington,31.1418,-86.6688,0;GA,Floyd,34.2570,-85.1647,15;IA,Henry,40.9814,-91.6824,7;IL,Peoria,40.8831,-89.5026,10;IN,Perry,37.9234,-86.5236,0;KS,Sumner,37.1603,-97.3914,0;KY,Daviess,37.7212,-87.1808,0;LA,Livingston,30.3771,-90.5506,0;ME,Kennebec,44.5851,-69.8692,0;MO,Douglas,36.8414,-92.7735,0;MS,Sunflower,33.9632,-90.4784,0;MS,Winston,33.1046,-89.2401,0;NY,Essex,44.4406,-73.6882,0;NY,Oneida,43.2128,-75.4557,15;OH,Adams,38.6656,-83.3825,8;OH,Ashtabula,41.6048,-80.8654,0;OH,Delaware,40.2465,-82.9116,0;OH,Franklin,39.9565,-83.1421,0;OH,Lawrence,38.4459,-82.3638,0;OH,Richland,40.9264,-82.5302,0;OR,Malheur,42.8390,-117.6282,0;PA,Bradford,41.8584,-76.3408,9;SC,Williamsburg,33.6479,-79.4384,0;TN,Smith,36.2620,-86.0717,0;WI,Adams,44.2206,-89.8084,0;WI,Jefferson,42.9803,-88.6312,11;NY,Oneida,43.2221,-75.4524,z9;NY,Oneida,43.2221,-75.4524,z9;NY,Oneida,43.2221,-75.4524,z9
 Rome Center|MI,Lenawee,41.9437,-84.1877,0
 Rome City|AR,Benton,36.3945,-94.6008,x;IN,Noble,41.4962,-85.3766,10
 Rome Corner|ME,Kennebec,44.5723,-69.9034,0
@@ -961,7 +961,7 @@ Roscoe|GA,Coweta,33.4948,-84.8222,0;IA,Des Moines,41.0236,-91.2599,0;IL,Winnebag
 Roscoe Center|MN,Goodhue,44.2611,-92.7271,0
 Roscommon|MI,Roscommon,44.4984,-84.5920,10
 Roscommon County|MI,,44.336,-84.612,c
-Rose|CA,Sonoma,38.1205,-122.4911,x;FL,Hillsborough,27.9977,-82.4649,0;FL,Leon,30.3494,-84.1335,0;GA,Washington,32.9827,-82.6565,0;IA,Dubuque,42.5819,-90.6993,0;ID,Bingham,43.2544,-112.3261,0;ID,Caribou,42.6035,-111.5377,0;KS,Woodson,37.7931,-95.6864,0;NE,Rock,42.1806,-99.5257,0;NY,Wayne,43.1537,-76.8786,0;OK,Mayes,36.2195,-95.0297,13
+Rose|CA,Sonoma,38.1205,-122.4911,x;FL,Hillsborough,27.9977,-82.4649,0;FL,Leon,30.3494,-84.1335,0;GA,Washington,32.9827,-82.6565,0;IA,Dubuque,42.5819,-90.6993,0;ID,Bingham,43.2544,-112.3261,0;ID,Caribou,42.6035,-111.5377,0;KS,Woodson,37.7931,-95.6864,0;NE,Rock,42.1806,-99.5257,0;NY,Wayne,43.1537,-76.8786,0;OK,Mayes,36.2195,-95.0297,13;IN,Vigo,39.4836,-87.3267,y11,Rose-Hulman Institute of Technology;OK,Oklahoma,35.4437,-97.4141,y13,Rose State College;IN,Vigo,39.4836,-87.3267,y11,Rose-Hulman Institute of Technology;OK,Oklahoma,35.4437,-97.4141,y13,Rose State College;IN,Vigo,39.4836,-87.3267,y11,Rose-Hulman Institute of Technology;OK,Oklahoma,35.4437,-97.4141,y13,Rose State College;IN,Vigo,39.4836,-87.3267,y11,Rose-Hulman Institute of Technology;OK,Oklahoma,35.4437,-97.4141,y13,Rose State College
 Rose Addition|OH,Noble,39.9215,-81.4337,0
 Rose Bay|NC,Hyde,35.4607,-76.3835,0
 Rose Bluff|LA,Calcasieu,30.2224,-93.3085,0
@@ -1019,7 +1019,7 @@ Rosebank|LA,West Feliciana,30.9232,-91.4415,0;NY,Richmond,40.6140,-74.0663,0;TN,
 Rosebank Park|NC,Buncombe,35.5368,-82.5412,0
 Roseberry|AL,Jackson,34.6354,-86.0250,0;ID,Valley,44.7307,-116.0498,0;MO,Nodaway,40.4378,-95.0408,0
 Rosebloom|MS,Tallahatchie,33.8762,-89.9520,0
-Roseboom|NY,Otsego,42.7417,-74.7765,0
+Roseboom|NY,Otsego,42.7417,-74.7765,0;NY,Otsego,42.7392,-74.7707,z9;NY,Otsego,42.7392,-74.7707,z9;NY,Otsego,42.7392,-74.7707,z9
 Roseboro|AL,Madison,34.9843,-86.4025,0;NC,Sampson,34.9529,-78.5086,10;PA,Indiana,40.8626,-78.9717,0
 Roseborough|NC,Avery,36.0349,-81.8090,0
 Rosebud|AL,Wilcox,31.9413,-87.1369,0;AZ,Apache,34.0006,-109.2673,0;GA,Gwinnett,33.7987,-83.9666,0;IL,Pope,37.2784,-88.5839,0;IN,Jasper,41.0270,-87.2000,0;IN,Warrick,38.1945,-87.4125,0;IN,Washington,38.5273,-86.2119,0;KY,Crittenden,37.4396,-87.9904,x;MO,Gasconade,38.3873,-91.4010,9;MS,Leake,32.6493,-89.3920,0;MT,Rosebud,46.2744,-106.4447,9;NC,Henderson,35.3021,-82.4762,0;NC,Stokes,36.3071,-80.1809,0;NC,Wilson,35.7668,-77.8575,0;NM,Harding,35.8411,-103.4455,0;NV,Pershing,40.8002,-118.6618,x;PA,Clearfield,40.7542,-78.5414,8;SD,Todd,43.2328,-100.8535,13;TX,Falls,31.0730,-96.9786,10;WV,Harrison,39.3676,-80.4123,0
@@ -1034,7 +1034,7 @@ Rosecrans Park|NY,Rensselaer,42.5304,-73.6071,0
 Rosecrest|VA,Roanoke,37.2146,-80.0253,0
 Rosecroft|MD,St. Mary's,38.1623,-76.4355,0
 Rosecroft Park|MD,Prince George's,38.7954,-76.9719,0
-Rosedale|AL,Jefferson,33.4837,-86.7942,0;AL,Tuscaloosa,33.1873,-87.5567,0;AR,Crawford,35.7487,-94.3933,x;AR,Howard,33.9771,-94.0419,x;AR,Pulaski,34.7209,-92.3729,0;CA,Kern,35.3836,-119.1454,14;CO,Jefferson,39.6400,-105.3830,0;CO,Weld,40.3853,-104.6986,0;DC,District of Columbia,38.8973,-76.9789,0;FL,Gadsden,30.6555,-84.8085,0;FL,Hillsborough,27.9430,-82.5109,0;GA,Floyd,34.4384,-85.1080,0;IA,Hamilton,42.2133,-93.7183,0;IL,Jersey,39.0442,-90.5482,0;IL,Madison,38.8828,-90.0826,0;IN,Parke,39.6228,-87.2833,9;KY,Madison,37.7551,-84.3024,x;KY,Montgomery,38.0681,-83.9253,x;KY,Wolfe,37.7255,-83.4475,x;LA,Assumption,29.9216,-90.9737,0;LA,Iberville,30.4413,-91.4521,9;MD,Baltimore,39.3201,-76.5155,12;MD,Frederick,39.4251,-77.4217,0;MI,Chippewa,46.3761,-84.3220,0;MS,Bolivar,33.8534,-91.0279,10;MS,Oktibbeha,33.4723,-88.8278,0;NC,Beaufort,35.5849,-77.0891,0;NE,Boyd,42.8867,-98.5837,x;NE,Hall,40.7131,-98.4734,0;NJ,Atlantic,39.6501,-74.8263,0;NJ,Mercer,40.3382,-74.7218,0;NM,Grant,32.7647,-108.2435,10;NM,Socorro,33.8070,-107.4048,x;NY,Queens,40.6620,-73.7354,0;NY,Westchester,40.8909,-73.7935,0;NY,Westchester,40.9934,-73.7429,0;OH,Defiance,41.2912,-84.6902,0;OH,Madison,40.0781,-83.4549,0;OK,McClain,34.9184,-97.1839,6;OR,Marion,44.8546,-123.0615,0;PA,Allegheny,40.4865,-79.8373,0;PA,Bucks,40.4690,-75.3902,0;PA,Chester,39.8479,-75.6641,0;SC,Greenville,34.8854,-82.3240,0;TN,Anderson,36.1720,-84.3488,0;TX,Jefferson,30.1349,-94.1646,0;UT,Davis,40.9422,-111.8802,0;VA,Russell,36.9593,-81.9312,0;VA,Stafford,38.4759,-77.5377,0;WA,Pierce,47.3315,-122.6524,12;WV,Braxton,38.7393,-80.9429,0;WV,Fayette,37.9993,-81.1404,0;WV,Monongalia,39.6867,-79.9651,0
+Rosedale|AL,Jefferson,33.4837,-86.7942,0;AL,Tuscaloosa,33.1873,-87.5567,0;AR,Crawford,35.7487,-94.3933,x;AR,Howard,33.9771,-94.0419,x;AR,Pulaski,34.7209,-92.3729,0;CA,Kern,35.3836,-119.1454,14;CO,Jefferson,39.6400,-105.3830,0;CO,Weld,40.3853,-104.6986,0;DC,District of Columbia,38.8973,-76.9789,0;FL,Gadsden,30.6555,-84.8085,0;FL,Hillsborough,27.9430,-82.5109,0;GA,Floyd,34.4384,-85.1080,0;IA,Hamilton,42.2133,-93.7183,0;IL,Jersey,39.0442,-90.5482,0;IL,Madison,38.8828,-90.0826,0;IN,Parke,39.6228,-87.2833,9;KY,Madison,37.7551,-84.3024,x;KY,Montgomery,38.0681,-83.9253,x;KY,Wolfe,37.7255,-83.4475,x;LA,Assumption,29.9216,-90.9737,0;LA,Iberville,30.4413,-91.4521,9;MD,Baltimore,39.3201,-76.5155,12;MD,Frederick,39.4251,-77.4217,0;MI,Chippewa,46.3761,-84.3220,0;MS,Bolivar,33.8534,-91.0279,10;MS,Oktibbeha,33.4723,-88.8278,0;NC,Beaufort,35.5849,-77.0891,0;NE,Boyd,42.8867,-98.5837,x;NE,Hall,40.7131,-98.4734,0;NJ,Atlantic,39.6501,-74.8263,0;NJ,Mercer,40.3382,-74.7218,0;NM,Grant,32.7647,-108.2435,10;NM,Socorro,33.8070,-107.4048,x;NY,Queens,40.6620,-73.7354,0;NY,Westchester,40.8909,-73.7935,0;NY,Westchester,40.9934,-73.7429,0;OH,Defiance,41.2912,-84.6902,0;OH,Madison,40.0781,-83.4549,0;OK,McClain,34.9184,-97.1839,6;OR,Marion,44.8546,-123.0615,0;PA,Allegheny,40.4865,-79.8373,0;PA,Bucks,40.4690,-75.3902,0;PA,Chester,39.8479,-75.6641,0;SC,Greenville,34.8854,-82.3240,0;TN,Anderson,36.1720,-84.3488,0;TX,Jefferson,30.1349,-94.1646,0;UT,Davis,40.9422,-111.8802,0;VA,Russell,36.9593,-81.9312,0;VA,Stafford,38.4759,-77.5377,0;WA,Pierce,47.3315,-122.6524,12;WV,Braxton,38.7393,-80.9429,0;WV,Fayette,37.9993,-81.1404,0;WV,Monongalia,39.6867,-79.9651,0;VA,Covington (city),37.7946,-79.9995,z9;VA,Covington (city),37.7946,-79.9995,z9;VA,Covington (city),37.7946,-79.9995,z9
 Rosedale Acres|TX,Jefferson,30.1505,-94.1866,0
 Rosedale Colony|SD,Hanson,43.6267,-97.8753,7
 Rosedale Courts|AL,Tuscaloosa,33.1868,-87.5522,0
@@ -1078,7 +1078,7 @@ Rosemary Hills|MD,Montgomery,38.9976,-77.0436,0
 Rosemary Lane|TN,Shelby,35.1273,-90.0126,0
 Rosemead|CA,Los Angeles,34.0806,-118.0728,16;NC,Bertie,36.1802,-76.8661,0
 Rosemond Estates|AL,Montgomery,32.3488,-86.2764,0
-Rosemont|AL,Greene,32.6712,-87.9081,0;AL,Jefferson,33.4579,-86.8850,0;CA,Sacramento,38.5519,-121.3647,11;CA,San Diego,33.0009,-116.9250,0;CO,Teller,38.7422,-104.9569,0;FL,Hillsborough,28.0170,-82.1096,0;FL,Orange,28.6011,-81.4342,0;GA,Columbia,33.6196,-82.2426,0;GA,Fayette,33.4109,-84.5735,0;IL,Cook,41.9953,-87.8845,12;IL,St. Clair,38.6270,-90.0973,0;MA,Essex,42.8037,-71.1112,0;MD,Baltimore,39.2373,-76.6347,0;MD,Frederick,39.3293,-77.6225,8;MD,Howard,39.1357,-76.8741,0;MD,Montgomery,39.1279,-77.1886,0;ME,Cumberland,43.6606,-70.2925,0;ME,Cumberland,43.6709,-70.3009,0;NC,Forsyth,36.0479,-80.2425,0;NC,Mecklenburg,35.2074,-80.8165,0;NE,Webster,40.2870,-98.3642,0;NJ,Hunterdon,40.4273,-74.9899,0;NJ,Mercer,40.2393,-74.6940,0;OH,Mahoning,41.0634,-80.8865,0;OR,Clackamas,45.3693,-122.6465,0;PA,Montgomery,40.0257,-75.3238,9;SC,Charleston,32.8293,-79.9570,0;SC,Florence,34.1613,-79.7470,0;SC,Georgetown,33.3935,-79.2837,0;VA,Alexandria (city),38.8129,-77.0616,0;VA,Fairfax,38.9237,-77.1816,0;VA,Gloucester,37.2629,-76.4588,0;VA,Norfolk (city),36.9013,-76.2324,0;VA,Suffolk (city),36.7282,-76.5619,0;VA,Virginia Beach (city),36.8393,-76.1030,0;WV,Berkeley,39.4632,-77.9792,0;WV,Taylor,39.2687,-80.1629,0
+Rosemont|AL,Greene,32.6712,-87.9081,0;AL,Jefferson,33.4579,-86.8850,0;CA,Sacramento,38.5519,-121.3647,11;CA,San Diego,33.0009,-116.9250,0;CO,Teller,38.7422,-104.9569,0;FL,Hillsborough,28.0170,-82.1096,0;FL,Orange,28.6011,-81.4342,0;GA,Columbia,33.6196,-82.2426,0;GA,Fayette,33.4109,-84.5735,0;IL,Cook,41.9953,-87.8845,12;IL,St. Clair,38.6270,-90.0973,0;MA,Essex,42.8037,-71.1112,0;MD,Baltimore,39.2373,-76.6347,0;MD,Frederick,39.3293,-77.6225,8;MD,Howard,39.1357,-76.8741,0;MD,Montgomery,39.1279,-77.1886,0;ME,Cumberland,43.6606,-70.2925,0;ME,Cumberland,43.6709,-70.3009,0;NC,Forsyth,36.0479,-80.2425,0;NC,Mecklenburg,35.2074,-80.8165,0;NE,Webster,40.2870,-98.3642,0;NJ,Hunterdon,40.4273,-74.9899,0;NJ,Mercer,40.2393,-74.6940,0;OH,Mahoning,41.0634,-80.8865,0;OR,Clackamas,45.3693,-122.6465,0;PA,Montgomery,40.0257,-75.3238,9;SC,Charleston,32.8293,-79.9570,0;SC,Florence,34.1613,-79.7470,0;SC,Georgetown,33.3935,-79.2837,0;VA,Alexandria (city),38.8129,-77.0616,0;VA,Fairfax,38.9237,-77.1816,0;VA,Gloucester,37.2629,-76.4588,0;VA,Norfolk (city),36.9013,-76.2324,0;VA,Suffolk (city),36.7282,-76.5619,0;VA,Virginia Beach (city),36.8393,-76.1030,0;WV,Berkeley,39.4632,-77.9792,0;WV,Taylor,39.2687,-80.1629,0;VA,Alexandria (city),38.8111,-77.0630,z9;VA,Alexandria (city),38.8111,-77.0630,z9;VA,Alexandria (city),38.8111,-77.0630,z9
 Rosemont Camp|AZ,Pima,31.8251,-110.7348,0
 Rosemont Gardens|NC,Wake,35.7649,-78.5939,0
 Rosemont Heights|AL,Montgomery,32.4012,-86.2630,0
@@ -1279,13 +1279,13 @@ Round Bottom Ford|MO,Hickory,38.0300,-93.3380,x
 Round Butte|MT,Lake,47.5297,-114.2626,0
 Round Grove|IL,Whiteside,41.7850,-89.8721,0;IN,White,40.5903,-87.0303,0;MO,Lawrence,37.2667,-93.9052,0
 Round Head|PA,Berks,40.5087,-76.3097,0
-Round Hill|AR,Dallas,34.1323,-92.7943,0;KY,Madison,37.6790,-84.4160,0;MD,Frederick,39.4357,-77.5000,0;NV,Douglas,38.9913,-119.9405,0;VA,Frederick,39.1920,-78.2319,0;VA,Loudoun,39.1326,-77.7686,9;VA,Rappahannock,38.5598,-78.1581,0
+Round Hill|AR,Dallas,34.1323,-92.7943,0;KY,Madison,37.6790,-84.4160,0;MD,Frederick,39.4357,-77.5000,0;NV,Douglas,38.9913,-119.9405,0;VA,Frederick,39.1920,-78.2319,0;VA,Loudoun,39.1326,-77.7686,9;VA,Rappahannock,38.5598,-78.1581,0;VA,Loudoun,39.1368,-77.7598,z9;VA,Loudoun,39.1368,-77.7598,z9;VA,Loudoun,39.1368,-77.7598,z9
 Round Hill Park|VA,Roanoke (city),37.2971,-79.9492,0
 Round Hill Terrace|VA,Roanoke (city),37.3037,-79.9520,0
 Round Hill Village|NV,Douglas,38.9965,-119.9175,12
 Round House|TX,Navarro,32.0193,-96.1558,x
 Round Knob|IL,Massac,37.2473,-88.7376,0;PA,Bedford,40.1498,-78.1925,0
-Round Lake|FL,Jackson,30.6516,-85.3888,0;IL,Lake,42.3534,-88.0934,14;MN,Nobles,43.5405,-95.4683,9;MS,Bolivar,34.0534,-90.8529,0;NY,Saratoga,42.9387,-73.7898,10
+Round Lake|FL,Jackson,30.6516,-85.3888,0;IL,Lake,42.3534,-88.0934,14;MN,Nobles,43.5405,-95.4683,9;MS,Bolivar,34.0534,-90.8529,0;NY,Saratoga,42.9387,-73.7898,10;FL,Pinellas,27.7833,-82.6424,z9;NY,Saratoga,42.9368,-73.7939,z9;FL,Pinellas,27.7833,-82.6424,z9;NY,Saratoga,42.9368,-73.7939,z9;FL,Pinellas,27.7833,-82.6424,z9;NY,Saratoga,42.9368,-73.7939,z9
 Round Lake Beach|IL,Lake,42.3717,-88.0901,15
 Round Lake Estates|MI,Lenawee,41.9639,-84.2889,0
 Round Lake Heights|IL,Lake,42.3800,-88.1042,11
@@ -1398,11 +1398,11 @@ Roxalia|WV,Monroe,37.6023,-80.3498,0
 Roxana|AL,Lee,32.6871,-85.6691,0;AL,Montgomery,32.1832,-86.2716,0;DE,Sussex,38.4965,-75.1696,0;GA,Paulding,33.9993,-84.7627,0;IL,Madison,38.8484,-90.0762,10;KY,Letcher,37.1112,-82.9499,0;LA,Rapides,31.1188,-92.2587,0;NC,Randolph,35.8846,-79.9428,0;OK,Logan,36.1014,-97.6573,0
 Roxana Woods|FL,Hillsborough,28.0234,-82.6346,0
 Roxanna|OH,Greene,39.5826,-84.0160,0
-Roxboro|NC,Person,36.3938,-78.9828,13;WA,Adams,46.9524,-118.8544,0
+Roxboro|NC,Person,36.3938,-78.9828,13;WA,Adams,46.9524,-118.8544,0;NC,Person,36.3936,-78.9836,z9;NC,Person,36.3936,-78.9836,z9;NC,Person,36.3936,-78.9836,z9;NC,Person,36.3936,-78.9836,z9
 Roxborough|CO,Douglas,39.4693,-105.0856,0;PA,Philadelphia,40.0382,-75.2224,0
 Roxborough Park|CO,Douglas,39.4739,-105.0853,13
 Roxburg|NJ,Warren,40.7801,-75.0996,0
-Roxbury|CT,Northwest Hills,41.5565,-73.3087,0;CT,Western Connecticut,41.0893,-73.5604,0;IL,Lee,41.7006,-89.0395,0;KS,McPherson,38.5508,-97.4303,11;MA,Suffolk,42.3251,-71.0953,0;MD,Howard,39.2626,-77.0489,0;MD,Washington,39.5545,-77.7036,0;ME,Oxford,44.6698,-70.5934,0;NY,Delaware,42.2840,-74.5649,0;NY,Queens,40.5665,-73.8907,0;OH,Morgan,39.5229,-81.7482,0;PA,Cambria,40.3012,-78.9242,0;PA,Cumberland,40.2006,-77.0503,0;PA,Franklin,40.1104,-77.6619,0;PA,Somerset,39.9476,-78.9050,0;VA,Charles City,37.4649,-77.1408,0;VT,Washington,44.0942,-72.7329,0;WI,Dane,43.2494,-89.6754,0
+Roxbury|CT,Northwest Hills,41.5565,-73.3087,0;CT,Western Connecticut,41.0893,-73.5604,0;IL,Lee,41.7006,-89.0395,0;KS,McPherson,38.5508,-97.4303,11;MA,Suffolk,42.3251,-71.0953,0;MD,Howard,39.2626,-77.0489,0;MD,Washington,39.5545,-77.7036,0;ME,Oxford,44.6698,-70.5934,0;NY,Delaware,42.2840,-74.5649,0;NY,Queens,40.5665,-73.8907,0;OH,Morgan,39.5229,-81.7482,0;PA,Cambria,40.3012,-78.9242,0;PA,Cumberland,40.2006,-77.0503,0;PA,Franklin,40.1104,-77.6619,0;PA,Somerset,39.9476,-78.9050,0;VA,Charles City,37.4649,-77.1408,0;VT,Washington,44.0942,-72.7329,0;WI,Dane,43.2494,-89.6754,0;NY,Delaware,42.2880,-74.5630,z9;NY,Delaware,42.2880,-74.5630,z9;NY,Delaware,42.2880,-74.5630,z9
 Roxbury Center|NH,Cheshire,42.9556,-72.2062,0
 Roxbury Crossing|MA,Suffolk,42.3307,-71.0912,0
 Roxbury Falls|CT,Northwest Hills,41.5084,-73.3107,0
@@ -1518,3 +1518,65 @@ Rozetta|IL,Henderson,40.9417,-90.8638,0
 Rozier Siding|NC,Robeson,34.7552,-78.9767,0
 Roznov|TX,Fayette,29.9844,-96.7083,0
 Rozypal Estates Colonia|TX,Jim Wells,28.0522,-97.9372,0
+Rollins College|FL,Orange,28.5928,-81.3492,y11;FL,Orange,28.5928,-81.3492,y11;FL,Orange,28.5928,-81.3492,y11;FL,Orange,28.5928,-81.3492,y11
+Rosalind Franklin University of Medicine and Science|IL,Lake,42.3001,-87.8596,y11;IL,Lake,42.3001,-87.8596,y11;IL,Lake,42.3001,-87.8596,y11;IL,Lake,42.3001,-87.8596,y11
+Rock Valley College|IL,Winnebago,42.3062,-88.9935,y13;IL,Winnebago,42.3062,-88.9935,y13;IL,Winnebago,42.3062,-88.9935,y13;IL,Winnebago,42.3062,-88.9935,y13
+Rockford University|IL,Winnebago,42.2706,-89.0195,y11;IL,Winnebago,42.2706,-89.0195,y11;IL,Winnebago,42.2706,-89.0195,y11;IL,Winnebago,42.2706,-89.0195,y11
+Roosevelt University|IL,Cook,41.8761,-87.6250,y11;IL,Cook,41.8761,-87.6250,y11;IL,Cook,41.8761,-87.6250,y11;IL,Cook,41.8761,-87.6250,y11
+Rose-Hulman Institute of Technology|IN,Vigo,39.4836,-87.3267,y11;IN,Vigo,39.4836,-87.3267,y11;IN,Vigo,39.4836,-87.3267,y11;IN,Vigo,39.4836,-87.3267,y11
+Rose Polytechnic|IN,Vigo,39.4836,-87.3267,y11,Rose-Hulman Institute of Technology;IN,Vigo,39.4836,-87.3267,y11,Rose-Hulman Institute of Technology;IN,Vigo,39.4836,-87.3267,y11,Rose-Hulman Institute of Technology;IN,Vigo,39.4836,-87.3267,y11,Rose-Hulman Institute of Technology
+Rose Polytechnic Institute|IN,Vigo,39.4836,-87.3267,y11,Rose-Hulman Institute of Technology;IN,Vigo,39.4836,-87.3267,y11,Rose-Hulman Institute of Technology;IN,Vigo,39.4836,-87.3267,y11,Rose-Hulman Institute of Technology;IN,Vigo,39.4836,-87.3267,y11,Rose-Hulman Institute of Technology
+Rose-Hulman|IN,Vigo,39.4836,-87.3267,y11,Rose-Hulman Institute of Technology;IN,Vigo,39.4836,-87.3267,y11,Rose-Hulman Institute of Technology;IN,Vigo,39.4836,-87.3267,y11,Rose-Hulman Institute of Technology;IN,Vigo,39.4836,-87.3267,y11,Rose-Hulman Institute of Technology
+Rose-Hulman Institute|IN,Vigo,39.4836,-87.3267,y11,Rose-Hulman Institute of Technology;IN,Vigo,39.4836,-87.3267,y11,Rose-Hulman Institute of Technology;IN,Vigo,39.4836,-87.3267,y11,Rose-Hulman Institute of Technology;IN,Vigo,39.4836,-87.3267,y11,Rose-Hulman Institute of Technology
+Roxbury Community College|MA,Suffolk,42.3292,-71.0955,y11;MA,Suffolk,42.3292,-71.0955,y11;MA,Suffolk,42.3292,-71.0955,y11;MA,Suffolk,42.3292,-71.0955,y11
+Rochester University|MI,Oakland,42.6675,-83.1450,y11;MI,Oakland,42.6675,-83.1450,y11;MI,Oakland,42.6675,-83.1450,y11;MI,Oakland,42.6675,-83.1450,y11
+Rochester Community and Technical College|MN,Olmsted,44.0145,-92.4232,y13;MN,Olmsted,44.0145,-92.4232,y13;MN,Olmsted,44.0145,-92.4232,y13;MN,Olmsted,44.0145,-92.4232,y13
+Rockhurst University|MO,Jackson,39.0323,-94.5730,y11;MO,Jackson,39.0323,-94.5730,y11;MO,Jackson,39.0323,-94.5730,y11;MO,Jackson,39.0323,-94.5730,y11
+Rocky Mountain College|MT,Yellowstone,45.7965,-108.5541,y11;MT,Yellowstone,45.7965,-108.5541,y11;MT,Yellowstone,45.7965,-108.5541,y11;MT,Yellowstone,45.7965,-108.5541,y11
+Rowan College at Burlington County|NJ,Burlington,39.9722,-74.8945,y13;NJ,Burlington,39.9722,-74.8945,y13;NJ,Burlington,39.9722,-74.8945,y13;NJ,Burlington,39.9722,-74.8945,y13
+Rowan College of South Jersey-Cumberland Campus|NJ,Cumberland,39.4405,-75.0578,y11;NJ,Cumberland,39.4405,-75.0578,y11;NJ,Cumberland,39.4405,-75.0578,y11;NJ,Cumberland,39.4405,-75.0578,y11
+Rowan University|NJ,Gloucester,39.7091,-75.1191,y15;NJ,Gloucester,39.7091,-75.1191,y15;NJ,Gloucester,39.7091,-75.1191,y15;NJ,Gloucester,39.7091,-75.1191,y15
+Rowan College of New Jersey|NJ,Gloucester,39.7091,-75.1191,y15,Rowan University;NJ,Gloucester,39.7091,-75.1191,y15,Rowan University;NJ,Gloucester,39.7091,-75.1191,y15,Rowan University;NJ,Gloucester,39.7091,-75.1191,y15,Rowan University
+Rowan College of South Jersey-Gloucester Campus|NJ,Gloucester,39.7813,-75.1213,y13;NJ,Gloucester,39.7813,-75.1213,y13;NJ,Gloucester,39.7813,-75.1213,y13;NJ,Gloucester,39.7813,-75.1213,y13
+Roberts Wesleyan University|NY,Monroe,43.1258,-77.7985,y11;NY,Monroe,43.1258,-77.7985,y11;NY,Monroe,43.1258,-77.7985,y11;NY,Monroe,43.1258,-77.7985,y11
+Rockefeller University|NY,New York,40.7625,-73.9552,y8;NY,New York,40.7625,-73.9552,y8;NY,New York,40.7625,-73.9552,y8;NY,New York,40.7625,-73.9552,y8
+Rockland Community College|NY,Rockland,41.1339,-74.0860,y13;NY,Rockland,41.1339,-74.0860,y13;NY,Rockland,41.1339,-74.0860,y13;NY,Rockland,41.1339,-74.0860,y13
+Roanoke-Chowan Community College|NC,Hertford,36.3248,-77.0237,y8;NC,Hertford,36.3248,-77.0237,y8;NC,Hertford,36.3248,-77.0237,y8;NC,Hertford,36.3248,-77.0237,y8
+Robeson Community College|NC,Robeson,34.6752,-79.0066,y11;NC,Robeson,34.6752,-79.0066,y11;NC,Robeson,34.6752,-79.0066,y11;NC,Robeson,34.6752,-79.0066,y11
+Rockingham Community College|NC,Rockingham,36.3887,-79.7584,y11;NC,Rockingham,36.3887,-79.7584,y11;NC,Rockingham,36.3887,-79.7584,y11;NC,Rockingham,36.3887,-79.7584,y11
+Rowan-Cabarrus Community College|NC,Rowan,35.6394,-80.4818,y13;NC,Rowan,35.6394,-80.4818,y13;NC,Rowan,35.6394,-80.4818,y13;NC,Rowan,35.6394,-80.4818,y13
+Rogers State University|OK,Rogers,36.3214,-95.6357,y11;OK,Rogers,36.3214,-95.6357,y11;OK,Rogers,36.3214,-95.6357,y11;OK,Rogers,36.3214,-95.6357,y11
+Rogers University|OK,Rogers,36.3214,-95.6357,y11,Rogers State University;OK,Rogers,36.3214,-95.6357,y11,Rogers State University;OK,Rogers,36.3214,-95.6357,y11,Rogers State University;OK,Rogers,36.3214,-95.6357,y11,Rogers State University
+Rogers State College|OK,Rogers,36.3214,-95.6357,y11,Rogers State University;OK,Rogers,36.3214,-95.6357,y11,Rogers State University;OK,Rogers,36.3214,-95.6357,y11,Rogers State University;OK,Rogers,36.3214,-95.6357,y11,Rogers State University
+Rose State College|OK,Oklahoma,35.4437,-97.4141,y13;OK,Oklahoma,35.4437,-97.4141,y13;OK,Oklahoma,35.4437,-97.4141,y13;OK,Oklahoma,35.4437,-97.4141,y13
+Rogue Community College|OR,Josephine,42.4122,-123.3933,y11;OR,Josephine,42.4122,-123.3933,y11;OR,Josephine,42.4122,-123.3933,y11;OR,Josephine,42.4122,-123.3933,y11
+Robert Morris University|PA,Allegheny,40.5204,-80.2105,y13;PA,Allegheny,40.5204,-80.2105,y13;PA,Allegheny,40.5204,-80.2105,y13;PA,Allegheny,40.5204,-80.2105,y13
+Rosedale Technical College|PA,Allegheny,40.4520,-80.1039,y8;PA,Allegheny,40.4520,-80.1039,y8;PA,Allegheny,40.4520,-80.1039,y8;PA,Allegheny,40.4520,-80.1039,y8
+Rosemont College|PA,Montgomery,40.0334,-75.3293,y8;PA,Montgomery,40.0334,-75.3293,y8;PA,Montgomery,40.0334,-75.3293,y8;PA,Montgomery,40.0334,-75.3293,y8
+Roger Williams University|RI,Newport,41.6502,-71.2604,y11;RI,Newport,41.6502,-71.2604,y11;RI,Newport,41.6502,-71.2604,y11;RI,Newport,41.6502,-71.2604,y11
+Roane State Community College|TN,Roane,35.8809,-84.6201,y13;TN,Roane,35.8809,-84.6201,y13;TN,Roane,35.8809,-84.6201,y13;TN,Roane,35.8809,-84.6201,y13
+Roanoke College|VA,Salem (city),37.2949,-80.0555,y11;VA,Salem (city),37.2949,-80.0555,y11;VA,Salem (city),37.2949,-80.0555,y11;VA,Salem (city),37.2949,-80.0555,y11
+Roger Williams University School of Law|RI,Newport,41.6510,-71.2620,y8;RI,Newport,41.6510,-71.2620,y8;RI,Newport,41.6510,-71.2620,y8;RI,Newport,41.6510,-71.2620,y8
+Rosedale Bible College|OH,Madison,40.0776,-83.4566,y8;OH,Madison,40.0776,-83.4566,y8;OH,Madison,40.0776,-83.4566,y8;OH,Madison,40.0776,-83.4566,y8
+Roseman University of Health Sciences|NV,Clark,36.0732,-115.0646,y11;NV,Clark,36.0732,-115.0646,y11;NV,Clark,36.0732,-115.0646,y11;NV,Clark,36.0732,-115.0646,y11
+Robbinsville Downtown|NC,Graham,35.3254,-83.8075,z9;NC,Graham,35.3254,-83.8075,z9;NC,Graham,35.3254,-83.8075,z9;NC,Graham,35.3254,-83.8075,z9
+Rosemount-Mciver Park|NC,Lee,35.4835,-79.1847,z9;NC,Lee,35.4835,-79.1847,z9;NC,Lee,35.4835,-79.1847,z9;NC,Lee,35.4835,-79.1847,z9
+Rocky Mount Central City|NC,Nash,35.9434,-77.7949,z9;NC,Nash,35.9434,-77.7949,z9;NC,Nash,35.9434,-77.7949,z9;NC,Nash,35.9434,-77.7949,z9
+Rocky Mount Mills Village|NC,Nash,35.9575,-77.8037,z9;NC,Nash,35.9575,-77.8037,z9;NC,Nash,35.9575,-77.8037,z9;NC,Nash,35.9575,-77.8037,z9
+Roanoke Park|NC,Wake,35.8030,-78.6401,z9;NC,Wake,35.8030,-78.6401,z9;NC,Wake,35.8030,-78.6401,z9;NC,Wake,35.8030,-78.6401,z9
+Rockhaven Sanitarium|CA,Los Angeles,34.2112,-118.2386,z9;CA,Los Angeles,34.2112,-118.2386,z9;CA,Los Angeles,34.2112,-118.2386,z9
+Rock Creek and Potomac Parkway|DC,District of Columbia,38.9143,-77.0532,z9;DC,District of Columbia,38.9143,-77.0532,z9;DC,District of Columbia,38.9143,-77.0532,z9
+Rosemere|FL,Orange,28.5709,-81.3737,z9;FL,Orange,28.5709,-81.3737,z9;FL,Orange,28.5709,-81.3737,z9
+Roser Park|FL,Pinellas,27.7602,-82.6418,z9;FL,Pinellas,27.7602,-82.6418,z9;FL,Pinellas,27.7602,-82.6418,z9
+Rochelle Park-Rochelle Heights|NY,Westchester,40.9247,-73.7801,z9;NY,Westchester,40.9247,-73.7801,z9;NY,Westchester,40.9247,-73.7801,z9
+Rockefeller Pocantico Hills Estate|NY,Westchester,41.1060,-73.8374,z9;NY,Westchester,41.1060,-73.8374,z9;NY,Westchester,41.1060,-73.8374,z9
+Rockland Road Bridge|NY,Rockland,41.0368,-73.9192,z9;NY,Rockland,41.0368,-73.9192,z9;NY,Rockland,41.0368,-73.9192,z9
+Rockwood Chocolate Factory|NY,Kings,40.6964,-73.9680,z9;NY,Kings,40.6964,-73.9680,z9;NY,Kings,40.6964,-73.9680,z9
+Rondout-West Strand|NY,Ulster,41.9193,-73.9865,z9;NY,Ulster,41.9193,-73.9865,z9;NY,Ulster,41.9193,-73.9865,z9
+Roslyn Village|NY,Nassau,40.7978,-73.6478,z9;NY,Nassau,40.7978,-73.6478,z9;NY,Nassau,40.7978,-73.6478,z9
+Roulier Heights|NY,Albany,42.7741,-73.7062,z9;NY,Albany,42.7741,-73.7062,z9;NY,Albany,42.7741,-73.7062,z9
+Roanoke City Market|VA,Roanoke (city),37.2717,-79.9390,z9;VA,Roanoke (city),37.2717,-79.9390,z9;VA,Roanoke (city),37.2717,-79.9390,z9
+Roanoke Downtown|VA,Roanoke (city),37.2706,-79.9431,z9;VA,Roanoke (city),37.2706,-79.9431,z9;VA,Roanoke (city),37.2706,-79.9431,z9
+Roanoke River and Railroad|VA,Roanoke (city),37.2617,-79.9439,z9;VA,Roanoke (city),37.2617,-79.9439,z9;VA,Roanoke (city),37.2617,-79.9439,z9
+Roanoke Veterans Administration Hospital|VA,Roanoke (city),37.2859,-80.0174,z9;VA,Roanoke (city),37.2859,-80.0174,z9;VA,Roanoke (city),37.2859,-80.0174,z9
+Roanoke Warehouse|VA,Roanoke (city),37.2732,-79.9434,z9;VA,Roanoke (city),37.2732,-79.9434,z9;VA,Roanoke (city),37.2732,-79.9434,z9

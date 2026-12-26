@@ -94,7 +94,7 @@ Recreation Farms|TX,Harris,29.8958,-95.4879,0
 Recreation Plantation Resort|FL,Lake,28.9200,-81.9348,0
 Rector|AR,Clay,36.2631,-90.2926,11;CA,Tulare,36.3052,-119.2429,0;MO,Shannon,37.4070,-91.5096,0;NY,Lewis,43.7556,-75.6769,0;PA,Westmoreland,40.1967,-79.2386,0
 Rectors|NY,Schenectady,42.8623,-74.0165,0
-Rectortown|VA,Fauquier,38.9212,-77.8614,9
+Rectortown|VA,Fauquier,38.9212,-77.8614,9;VA,Fauquier,38.9226,-77.8579,z9;VA,Fauquier,38.9226,-77.8579,z9;VA,Fauquier,38.9226,-77.8579,z9
 Rectorville|IL,Hamilton,37.9217,-88.4578,x;KY,Mason,38.5765,-83.6460,0
 Red Acres|NC,Rowan,35.6429,-80.5131,0
 Red Apple|AL,Marshall,34.1826,-86.2005,x;CA,Calaveras,38.1788,-120.3816,0
@@ -369,7 +369,7 @@ Reece City|AL,Etowah,34.0723,-86.0333,9
 Reece Heights|MD,Anne Arundel,39.1212,-76.7122,0
 Reece Terrace|TN,Washington,36.3093,-82.3382,0
 Reeceville|IA,Jackson,42.1267,-90.2985,0;PA,Chester,40.0279,-75.7955,0
-Reed|AR,Desha,33.7021,-91.4432,7;AR,Howard,34.0929,-93.8519,0;AR,Sharp,36.0737,-91.4265,x;CA,Marin,37.9049,-122.5005,0;GA,Hall,34.2254,-83.9213,0;GA,Hall,34.2820,-83.8982,0;KY,Henderson,37.8512,-87.3542,0;ME,Aroostook,45.7237,-68.1422,0;OK,Greer,34.9006,-99.6957,0;OR,Lane,44.1779,-123.8443,0;PA,Northumberland,40.8698,-76.5941,0;UT,Davis,40.8866,-111.8549,0;WI,Crawford,43.3761,-91.0390,0
+Reed|AR,Desha,33.7021,-91.4432,7;AR,Howard,34.0929,-93.8519,0;AR,Sharp,36.0737,-91.4265,x;CA,Marin,37.9049,-122.5005,0;GA,Hall,34.2254,-83.9213,0;GA,Hall,34.2820,-83.8982,0;KY,Henderson,37.8512,-87.3542,0;ME,Aroostook,45.7237,-68.1422,0;OK,Greer,34.9006,-99.6957,0;OR,Lane,44.1779,-123.8443,0;PA,Northumberland,40.8698,-76.5941,0;UT,Davis,40.8866,-111.8549,0;WI,Crawford,43.3761,-91.0390,0;OR,Multnomah,45.4810,-122.6303,y11,Reed College;OR,Multnomah,45.4810,-122.6303,y11,Reed College;OR,Multnomah,45.4810,-122.6303,y11,Reed College;OR,Multnomah,45.4810,-122.6303,y11,Reed College
 Reed City|MI,Osceola,43.8750,-85.5100,11
 Reed Corners|NY,Chautauqua,42.4512,-79.3067,0;NY,Livingston,42.5998,-77.6817,0;NY,Ontario,42.8365,-77.2144,0
 Reed Creek|GA,Hart,34.4459,-82.9249,14
@@ -410,7 +410,7 @@ Reedsport|OR,Douglas,43.7023,-124.0968,12
 Reedsville|KS,Marshall,39.7692,-96.5389,0;OH,Meigs,39.1215,-81.7476,0;PA,Mifflin,40.6640,-77.5958,9;WI,Manitowoc,44.1536,-87.9568,10;WV,Preston,39.5106,-79.7984,9
 Reedtown|AL,Franklin,34.4968,-87.7417,0;MS,Hinds,32.0760,-90.6429,0;OH,Seneca,41.1520,-82.8471,0;VA,Northampton,37.3799,-75.9149,0;VA,Virginia Beach (city),36.8779,-76.1319,0
 Reedurban|OH,Stark,40.7945,-81.4368,10
-Reedville|AR,Desha,33.9304,-91.5185,0;KY,Carter,38.2512,-82.9102,0;NY,Jefferson,44.1015,-75.6544,0;OR,Washington,45.4976,-122.9023,0;TX,Caldwell,29.8797,-97.8464,0;VA,Northumberland,37.8421,-76.2758,0;VT,Windsor,43.2620,-72.6579,0
+Reedville|AR,Desha,33.9304,-91.5185,0;KY,Carter,38.2512,-82.9102,0;NY,Jefferson,44.1015,-75.6544,0;OR,Washington,45.4976,-122.9023,0;TX,Caldwell,29.8797,-97.8464,0;VA,Northumberland,37.8421,-76.2758,0;VT,Windsor,43.2620,-72.6579,0;VA,Northumberland,37.8421,-76.2762,z9;VA,Northumberland,37.8421,-76.2762,z9;VA,Northumberland,37.8421,-76.2762,z9
 Reedville Station|IN,Hancock,39.7062,-85.8191,0
 Reedwoods|TX,Harris,29.6467,-95.3785,0
 Reedy|WV,Roane,38.8995,-81.4248,7
@@ -546,7 +546,7 @@ Reids Crossroads|GA,Putnam,33.4093,-83.4266,0
 Reids Grove|MD,Dorchester,38.5337,-75.8274,0
 Reidsboro|GA,Pike,33.1376,-84.3835,0
 Reidsburg|PA,Clarion,41.1506,-79.4031,0
-Reidsville|GA,Tattnall,32.0869,-82.1179,11;NC,Rockingham,36.3549,-79.6645,14;NY,Albany,42.5667,-74.0240,0
+Reidsville|GA,Tattnall,32.0869,-82.1179,11;NC,Rockingham,36.3549,-79.6645,14;NY,Albany,42.5667,-74.0240,0;NC,Rockingham,36.3586,-79.6684,z9;NC,Rockingham,36.3586,-79.6684,z9;NC,Rockingham,36.3586,-79.6684,z9;NC,Rockingham,36.3586,-79.6684,z9
 Reidtown|TN,Cocke,35.9807,-83.2796,0
 Reidville|SC,Spartanburg,34.8629,-82.1143,11
 Reidville Acres|SC,Spartanburg,34.8657,-82.0876,0
@@ -611,7 +611,7 @@ Remick Corners|ME,York,43.1020,-70.7431,0
 Remicker|IA,Hamilton,42.4772,-93.7016,x
 Remillard|CA,Alameda,37.6713,-121.8536,x
 Reminderville|OH,Summit,41.3459,-81.3951,12
-Remington|IN,Jasper,40.7609,-87.1509,10;OH,Hamilton,39.2281,-84.3213,7;OK,Osage,36.6445,-96.7211,0;VA,Fauquier,38.5337,-77.8083,9
+Remington|IN,Jasper,40.7609,-87.1509,10;OH,Hamilton,39.2281,-84.3213,7;OK,Osage,36.6445,-96.7211,0;VA,Fauquier,38.5337,-77.8083,9;VA,Fauquier,38.5375,-77.8075,z9;VA,Fauquier,38.5375,-77.8075,z9;VA,Fauquier,38.5375,-77.8075,z9
 Remington Corners|NY,Lewis,44.1234,-75.3621,0
 Remington Farms|MD,Kent,39.1812,-76.1711,0
 Remington Hill|CA,Nevada,39.2785,-120.7938,x
@@ -704,11 +704,11 @@ Renshaw|IL,Pope,37.3545,-88.6784,0;MS,Yazoo,32.9207,-90.3793,0
 Renshaw Place|CA,San Luis Obispo,35.1722,-120.2627,0
 Renslow|WA,Kittitas,46.9571,-120.3062,0
 Renson|AL,Monroe,31.5541,-87.2839,0
-Rensselaer|IN,Jasper,40.9367,-87.1509,12;MO,Ralls,39.6706,-91.5446,8;NY,Rensselaer,42.6426,-73.7429,13
+Rensselaer|IN,Jasper,40.9367,-87.1509,12;MO,Ralls,39.6706,-91.5446,8;NY,Rensselaer,42.6426,-73.7429,13;NY,Rensselaer,42.7300,-73.6766,y13,Rensselaer Polytechnic Institute;NY,Rensselaer,42.7300,-73.6766,y13,Rensselaer Polytechnic Institute;NY,Rensselaer,42.7300,-73.6766,y13,Rensselaer Polytechnic Institute;NY,Rensselaer,42.7300,-73.6766,y13,Rensselaer Polytechnic Institute
 Rensselaer County|NY,,42.711,-73.510,c
 Rensselaer Falls|NY,St. Lawrence,44.5920,-75.3191,8
-Rensselaerville|NY,Albany,42.5162,-74.1379,0
-Renston|NC,Pitt,35.5091,-77.4564,0
+Rensselaerville|NY,Albany,42.5162,-74.1379,0;NY,Albany,42.5175,-74.1355,z9;NY,Albany,42.5175,-74.1355,z9;NY,Albany,42.5175,-74.1355,z9
+Renston|NC,Pitt,35.5091,-77.4564,0;NC,Pitt,35.5129,-77.4613,z9;NC,Pitt,35.5129,-77.4613,z9;NC,Pitt,35.5261,-77.4782,z9;NC,Pitt,35.5129,-77.4613,z9;NC,Pitt,35.5261,-77.4782,z9;NC,Pitt,35.5129,-77.4613,z9;NC,Pitt,35.5261,-77.4782,z9
 Rentchler|IL,St. Clair,38.4914,-89.8732,8
 Rentiesville|OK,McIntosh,35.5215,-95.4950,7
 Renton|PA,Allegheny,40.5017,-79.7264,0;WA,King,47.4829,-122.2171,17
@@ -850,7 +850,7 @@ Reynard Crossing|DE,Kent,39.2334,-75.7406,0
 Reynard Woods|VA,Albemarle,38.1035,-78.5511,0
 Reyno|AR,Randolph,36.3628,-90.7537,9
 Reynold|SC,Barnwell,33.3668,-81.3304,0
-Reynolda|NC,Forsyth,36.1254,-80.2853,0
+Reynolda|NC,Forsyth,36.1254,-80.2853,0;NC,Forsyth,36.1242,-80.2814,z9;NC,Forsyth,36.1242,-80.2814,z9;NC,Forsyth,36.1242,-80.2814,z9;NC,Forsyth,36.1242,-80.2814,z9
 Reynolda Park|NC,Forsyth,36.1201,-80.2867,0
 Reynolds|AL,Lawrence,34.6331,-87.1728,0;AR,Madison,35.9820,-93.5996,0;CA,Marin,38.1483,-122.8831,0;CA,Mendocino,39.9443,-123.7795,x;CA,Tulare,36.2277,-119.0737,x;GA,Taylor,32.5599,-84.0963,10;ID,Owyhee,43.2013,-116.7443,0;IL,Rock Island,41.3298,-90.6704,9;IN,White,40.7495,-86.8717,9;LA,Avoyelles,31.2169,-92.2279,0;MD,Allegany,39.5093,-79.0278,0;MO,Dallas,37.6387,-93.1580,0;MO,Reynolds,37.4009,-91.0735,0;ND,Traill,47.6722,-97.1068,8;NE,Jefferson,40.0597,-97.3356,6;NY,Rensselaer,42.8904,-73.6626,0;OH,Lake,41.6559,-81.3771,0;OK,Atoka,34.6654,-95.9311,0;PA,Schuylkill,40.7409,-75.9741,0;TN,Rutherford,35.8948,-86.4500,0;TX,Fisher,32.8429,-100.2351,0;UT,Salt Lake,40.7077,-112.0977,0;WA,Lewis,46.5493,-123.3415,x
 Reynolds Bridge|CT,Naugatuck Valley,41.6573,-73.0798,0
@@ -871,8 +871,51 @@ Reynoldsburg|IL,Johnson,37.5153,-88.7759,0;OH,Franklin,39.9548,-82.8121,15;TN,Hu
 Reynoldsdale|PA,Bedford,40.1476,-78.5575,0
 Reynoldson|NC,Gates,36.5282,-76.7922,0
 Reynoldston|NY,Franklin,44.7431,-74.4496,0
-Reynoldstown|PA,Potter,41.9037,-77.8858,0
+Reynoldstown|PA,Potter,41.9037,-77.8858,0;NC,Forsyth,36.1053,-80.2231,z9;NC,Forsyth,36.1053,-80.2231,z9;NC,Forsyth,36.1053,-80.2231,z9;NC,Forsyth,36.1053,-80.2231,z9
 Reynoldsville|GA,Seminole,30.8571,-84.7780,0;IL,Union,37.3673,-89.3951,0;KY,Bath,38.1904,-83.8235,0;NY,Schuyler,42.4670,-76.7702,0;PA,Jefferson,41.0970,-78.8886,11;WV,Harrison,39.2884,-80.4348,10
 Reynoldswood|FL,Hillsborough,28.0801,-82.4983,0
 Reynoso|FL,Hillsborough,27.9921,-82.2207,0
 Reywin Acres|NC,Rockingham,36.4751,-79.8175,0
+Regions University|AL,Montgomery,32.3626,-86.1740,y8,Amridge University;AL,Montgomery,32.3626,-86.1740,y8,Amridge University;AL,Montgomery,32.3626,-86.1740,y8,Amridge University;AL,Montgomery,32.3626,-86.1740,y8,Amridge University
+Reid State Technical College|AL,Conecuh,31.4603,-86.9648,y8;AL,Conecuh,31.4603,-86.9648,y8;AL,Conecuh,31.4603,-86.9648,y8;AL,Conecuh,31.4603,-86.9648,y8
+Reedley College|CA,Fresno,36.6054,-119.4586,y13;CA,Fresno,36.6054,-119.4586,y13;CA,Fresno,36.6054,-119.4586,y13;CA,Fresno,36.6054,-119.4586,y13
+Red Rocks Community College|CO,Jefferson,39.7203,-105.1501,y13;CO,Jefferson,39.7203,-105.1501,y13;CO,Jefferson,39.7203,-105.1501,y13;CO,Jefferson,39.7203,-105.1501,y13
+Regis University|CO,Adams,39.7882,-105.0308,y11;CO,Adams,39.7882,-105.0308,y11;CO,Adams,39.7882,-105.0308,y11;CO,Adams,39.7882,-105.0308,y11
+Regis|CO,Adams,39.7882,-105.0308,y11,Regis University;CO,Adams,39.7882,-105.0308,y11,Regis University;CO,Adams,39.7882,-105.0308,y11,Regis University;CO,Adams,39.7882,-105.0308,y11,Regis University
+Regis College|CO,Adams,39.7882,-105.0308,y11,Regis University;MA,Middlesex,42.3513,-71.3106,y11;CO,Adams,39.7882,-105.0308,y11,Regis University;MA,Middlesex,42.3513,-71.3106,y11;CO,Adams,39.7882,-105.0308,y11,Regis University;MA,Middlesex,42.3513,-71.3106,y11;CO,Adams,39.7882,-105.0308,y11,Regis University;MA,Middlesex,42.3513,-71.3106,y11
+Regis Nursing|CO,Adams,39.7882,-105.0308,y11,Regis University;CO,Adams,39.7882,-105.0308,y11,Regis University;CO,Adams,39.7882,-105.0308,y11,Regis University;CO,Adams,39.7882,-105.0308,y11,Regis University
+Regis U|CO,Adams,39.7882,-105.0308,y11,Regis University;CO,Adams,39.7882,-105.0308,y11,Regis University;CO,Adams,39.7882,-105.0308,y11,Regis University;CO,Adams,39.7882,-105.0308,y11,Regis University
+Regis in Colorado|CO,Adams,39.7882,-105.0308,y11,Regis University;CO,Adams,39.7882,-105.0308,y11,Regis University;CO,Adams,39.7882,-105.0308,y11,Regis University;CO,Adams,39.7882,-105.0308,y11,Regis University
+Reinhardt University|GA,Cherokee,34.3198,-84.5543,y11;GA,Cherokee,34.3198,-84.5543,y11;GA,Cherokee,34.3198,-84.5543,y11;GA,Cherokee,34.3198,-84.5543,y11
+Rend Lake College|IL,Jefferson,38.1315,-88.9183,y11;IL,Jefferson,38.1315,-88.9183,y11;IL,Jefferson,38.1315,-88.9183,y11;IL,Jefferson,38.1315,-88.9183,y11
+Remington College-Lafayette Campus|LA,Lafayette,30.1669,-92.0597,y8;LA,Lafayette,30.1669,-92.0597,y8;LA,Lafayette,30.1669,-92.0597,y8;LA,Lafayette,30.1669,-92.0597,y8
+Regis College Nursing & Radiography Programs|MA,Middlesex,42.4258,-71.1110,y8,Lawrence Memorial Hospital School of Nursing;MA,Middlesex,42.4258,-71.1110,y8,Lawrence Memorial Hospital School of Nursing;MA,Middlesex,42.4258,-71.1110,y8,Lawrence Memorial Hospital School of Nursing;MA,Middlesex,42.4258,-71.1110,y8,Lawrence Memorial Hospital School of Nursing
+Rensselaer Polytechnic Institute|NY,Rensselaer,42.7300,-73.6766,y13;NY,Rensselaer,42.7300,-73.6766,y13;NY,Rensselaer,42.7300,-73.6766,y13;NY,Rensselaer,42.7300,-73.6766,y13
+Redlands Community College|OK,Canadian,35.5185,-97.9746,y11;OK,Canadian,35.5185,-97.9746,y11;OK,Canadian,35.5185,-97.9746,y11;OK,Canadian,35.5185,-97.9746,y11
+Reed College|OR,Multnomah,45.4810,-122.6303,y11;OR,Multnomah,45.4810,-122.6303,y11;OR,Multnomah,45.4810,-122.6303,y11;OR,Multnomah,45.4810,-122.6303,y11
+Reading Area Community College|PA,Berks,40.3349,-75.9351,y13;PA,Berks,40.3349,-75.9351,y13;PA,Berks,40.3349,-75.9351,y13;PA,Berks,40.3349,-75.9351,y13
+Reconstructionist Rabbinical College|PA,Montgomery,40.0877,-75.1495,y8;PA,Montgomery,40.0877,-75.1495,y8;PA,Montgomery,40.0877,-75.1495,y8;PA,Montgomery,40.0877,-75.1495,y8
+Reformed Episcopal Seminary|PA,Montgomery,40.1021,-75.1824,y8,Theological Seminary of the Reformed Episcopal Church;PA,Montgomery,40.1021,-75.1824,y8,Theological Seminary of the Reformed Episcopal Church;PA,Montgomery,40.1021,-75.1824,y8,Theological Seminary of the Reformed Episcopal Church;PA,Montgomery,40.1021,-75.1824,y8,Theological Seminary of the Reformed Episcopal Church
+Remington College-Dallas Campus|TX,Dallas,32.9121,-96.7330,y8;TX,Dallas,32.9121,-96.7330,y8;TX,Dallas,32.9121,-96.7330,y8;TX,Dallas,32.9121,-96.7330,y8
+Regent University|VA,Virginia Beach (city),36.8012,-76.1946,y14;VA,Virginia Beach (city),36.8012,-76.1946,y14;VA,Virginia Beach (city),36.8012,-76.1946,y14;VA,Virginia Beach (city),36.8012,-76.1946,y14
+Reynolds Community College|VA,Henrico,37.6368,-77.4739,y13,J Sargeant Reynolds Community College;VA,Henrico,37.6368,-77.4739,y13,J Sargeant Reynolds Community College;VA,Henrico,37.6368,-77.4739,y13,J Sargeant Reynolds Community College;VA,Henrico,37.6368,-77.4739,y13,J Sargeant Reynolds Community College
+Renton Technical College|WA,King,47.4892,-122.1763,y11;WA,King,47.4892,-122.1763,y11;WA,King,47.4892,-122.1763,y11;WA,King,47.4892,-122.1763,y11
+Remington College-Mobile Campus|AL,Mobile,30.6717,-88.1439,y8;AL,Mobile,30.6717,-88.1439,y8;AL,Mobile,30.6717,-88.1439,y8;AL,Mobile,30.6717,-88.1439,y8
+Remington College-Cleveland Campus|OH,Cuyahoga,41.4230,-81.5793,y8;OH,Cuyahoga,41.4230,-81.5793,y8;OH,Cuyahoga,41.4230,-81.5793,y8;OH,Cuyahoga,41.4230,-81.5793,y8
+Remington College-Fort Worth Campus|TX,Tarrant,32.8477,-97.2406,y8;TX,Tarrant,32.8477,-97.2406,y8;TX,Tarrant,32.8477,-97.2406,y8;TX,Tarrant,32.8477,-97.2406,y8
+Remington College-Memphis Campus|TN,Shelby,35.0714,-89.9899,y8;TN,Shelby,35.0714,-89.9899,y8;TN,Shelby,35.0714,-89.9899,y8;TN,Shelby,35.0714,-89.9899,y8
+Remington College-Baton Rouge Campus|LA,East Baton Rouge,30.4119,-91.0530,y8;LA,East Baton Rouge,30.4119,-91.0530,y8;LA,East Baton Rouge,30.4119,-91.0530,y8;LA,East Baton Rouge,30.4119,-91.0530,y8
+Remington College-North Houston Campus|TX,Harris,29.9468,-95.4249,y8;TX,Harris,29.9468,-95.4249,y8;TX,Harris,29.9468,-95.4249,y8;TX,Harris,29.9468,-95.4249,y8
+Remington College-Nashville Campus|TN,Davidson,36.1523,-86.6656,y8;TN,Davidson,36.1523,-86.6656,y8;TN,Davidson,36.1523,-86.6656,y8;TN,Davidson,36.1523,-86.6656,y8
+Remington College-Houston Southeast Campus|TX,Galveston,29.5013,-95.1189,y8;TX,Galveston,29.5013,-95.1189,y8;TX,Galveston,29.5013,-95.1189,y8;TX,Galveston,29.5013,-95.1189,y8
+Remington College-Shreveport Campus|LA,Caddo,32.4032,-93.7936,y8;LA,Caddo,32.4032,-93.7936,y8;LA,Caddo,32.4032,-93.7936,y8;LA,Caddo,32.4032,-93.7936,y8
+Relay Graduate School of Education|NY,New York,40.7056,-74.0139,y11;NY,New York,40.7056,-74.0139,y11;NY,New York,40.7056,-74.0139,y11;NY,New York,40.7056,-74.0139,y11
+Reformed University|GA,Gwinnett,33.9720,-84.0781,y8;GA,Gwinnett,33.9720,-84.0781,y8;GA,Gwinnett,33.9720,-84.0781,y8;GA,Gwinnett,33.9720,-84.0781,y8
+Red Lake Nation College|MN,Beltrami,47.8801,-95.0098,y8;MN,Beltrami,47.8801,-95.0098,y8;MN,Beltrami,47.8801,-95.0098,y8;MN,Beltrami,47.8801,-95.0098,y8
+Reiss-Davis Graduate School|CA,Los Angeles,34.0308,-118.4100,y8;CA,Los Angeles,34.0308,-118.4100,y8;CA,Los Angeles,34.0308,-118.4100,y8;CA,Los Angeles,34.0308,-118.4100,y8
+Remington College-Online Dallas|TX,Dallas,32.9121,-96.7330,y8;TX,Dallas,32.9121,-96.7330,y8;TX,Dallas,32.9121,-96.7330,y8;TX,Dallas,32.9121,-96.7330,y8
+Redeemers University North America|TX,Hunt,33.1466,-96.2388,y8;TX,Hunt,33.1466,-96.2388,y8;TX,Hunt,33.1466,-96.2388,y8;TX,Hunt,33.1466,-96.2388,y8
+Reach University|CA,Alameda,37.8057,-122.2775,y11;CA,Alameda,37.8057,-122.2775,y11;CA,Alameda,37.8057,-122.2775,y11;CA,Alameda,37.8057,-122.2775,y11
+Redondo Beach Original Townsite|CA,Los Angeles,33.8468,-118.3864,z9;CA,Los Angeles,33.8468,-118.3864,z9;CA,Los Angeles,33.8468,-118.3864,z9
+Rest Plaus|NY,Ulster,41.8200,-74.1640,z9;NY,Ulster,41.8200,-74.1640,z9;NY,Ulster,41.8200,-74.1640,z9
+Redwell-Isabella Furnace|VA,Page,38.6808,-78.4574,z9;VA,Page,38.6808,-78.4574,z9;VA,Page,38.6808,-78.4574,z9

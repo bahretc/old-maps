@@ -117,3 +117,5 @@ Syria|IN,Orange,38.5862,-86.4017,0;VA,Madison,38.4879,-78.3261,0
 Syringa|ID,Idaho,46.1507,-115.7271,0;VA,Middlesex,37.5790,-76.4566,0
 Sysonby Ridge|VA,Dinwiddie,37.2146,-77.4850,0
 Sytsma Estates|FL,Hillsborough,27.9637,-82.1384,0
+Syracuse University|NY,Onondaga,43.0366,-76.1340,y15;NY,Onondaga,43.0366,-76.1340,y15;NY,Onondaga,43.0366,-76.1340,y15;NY,Onondaga,43.0366,-76.1340,y15
+Sylvania Plant|VA,Spotsylvania,38.2801,-77.4482,z9;VA,Spotsylvania,38.2801,-77.4482,z9;VA,Spotsylvania,38.2801,-77.4482,z9

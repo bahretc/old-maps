@@ -257,7 +257,7 @@ Kindy Hook|MD,Charles,38.5293,-76.8416,0
 Kinfield Estates|VA,Clarke,39.2009,-77.9486,0
 Kinfield Village|NC,Lenoir,35.2568,-77.5522,0
 Kinfolks Ridge|MO,Pemiscot,36.1242,-89.6451,0
-King|AR,Fulton,36.4037,-91.5265,0;AR,Sevier,34.1440,-94.3002,0;CA,San Bernardino,35.0453,-116.2056,x;IA,Dubuque,42.4053,-90.5918,0;IL,Greene,39.2309,-90.5790,0;IN,Gibson,38.3042,-87.5761,0;LA,Madison,32.2407,-91.1215,0;MS,Rankin,32.0874,-90.1304,0;NC,Stokes,36.2807,-80.3592,13;PA,Bedford,40.2440,-78.4642,0;TX,Coryell,31.3796,-97.9147,0;TX,Hartley,35.9045,-102.7191,0;UT,Davis,41.0786,-111.9774,0;VA,Salem (city),37.2718,-80.0770,0;WI,Waupaca,44.3375,-89.1418,10;WV,Clay,38.5018,-81.2312,0;WV,Wetzel,39.5012,-80.6815,0
+King|AR,Fulton,36.4037,-91.5265,0;AR,Sevier,34.1440,-94.3002,0;CA,San Bernardino,35.0453,-116.2056,x;IA,Dubuque,42.4053,-90.5918,0;IL,Greene,39.2309,-90.5790,0;IN,Gibson,38.3042,-87.5761,0;LA,Madison,32.2407,-91.1215,0;MS,Rankin,32.0874,-90.1304,0;NC,Stokes,36.2807,-80.3592,13;PA,Bedford,40.2440,-78.4642,0;TX,Coryell,31.3796,-97.9147,0;TX,Hartley,35.9045,-102.7191,0;UT,Davis,41.0786,-111.9774,0;VA,Salem (city),37.2718,-80.0770,0;WI,Waupaca,44.3375,-89.1418,10;WV,Clay,38.5018,-81.2312,0;WV,Wetzel,39.5012,-80.6815,0;NC,Stokes,36.2805,-80.3594,z9;NC,Stokes,36.2805,-80.3594,z9;NC,Stokes,36.2805,-80.3594,z9;NC,Stokes,36.2805,-80.3594,z9
 King Acres|IL,Will,41.6308,-87.9892,0;SC,Greenville,34.9368,-82.2646,0
 King Arthur Court|TN,Knox,35.9992,-84.1146,0
 King Arthur Manor|AL,Autauga,32.4360,-86.4720,0
@@ -319,7 +319,7 @@ Kingley|MT,Big Horn,45.8986,-107.6017,0
 Kingman|AL,Lauderdale,34.8418,-87.5484,x;AZ,Mohave,35.1894,-114.0530,15;IL,Shelby,39.3003,-88.5598,0;IN,Fountain,39.9675,-87.2775,9;KS,Kingman,37.6458,-98.1137,11;ME,Penobscot,45.5495,-68.1995,0;OH,Clinton,39.5009,-83.9399,0;VA,Portsmouth (city),36.8707,-76.3699,0
 Kingman County|KS,,37.559,-98.136,c
 Kingman Heights|SC,Sumter,33.8982,-80.3329,0
-Kingman Park|DC,District of Columbia,38.9001,-76.9747,0
+Kingman Park|DC,District of Columbia,38.9001,-76.9747,0;DC,District of Columbia,38.9012,-76.9676,z9;DC,District of Columbia,38.9012,-76.9676,z9;DC,District of Columbia,38.9012,-76.9676,z9
 Kingmont|WV,Marion,39.4470,-80.1759,0
 Kingrey Place|MT,Madison,45.2266,-112.1458,0
 Kingridge Estates|GA,Cherokee,34.0890,-84.5385,0
@@ -373,7 +373,7 @@ Kings Oak|MO,St. Louis (city),38.6274,-90.2680,0
 Kings Oaks|LA,Ouachita,32.4418,-92.0932,0
 Kings Park|GA,Bibb,32.8454,-83.5527,0;IL,Will,41.6961,-88.0536,0;MD,Baltimore,39.3723,-76.8289,0;NY,Suffolk,40.8862,-73.2573,12;SC,Cherokee,35.0415,-81.6895,0;VA,Fairfax,38.8062,-77.2433,10
 Kings Park West|VA,Fairfax,38.8144,-77.2958,11
-Kings Point|FL,Palm Beach,26.4454,-80.1398,0;GA,Douglas,33.6662,-84.7799,0;LA,St. Tammany,30.2591,-89.7512,0;MO,Dade,37.3212,-93.9347,0;MT,Lake,47.7683,-114.1515,10;NY,Nassau,40.8198,-73.7351,12;TN,Hamilton,35.0904,-85.2338,0;VA,Suffolk (city),36.7749,-76.6163,0
+Kings Point|FL,Palm Beach,26.4454,-80.1398,0;GA,Douglas,33.6662,-84.7799,0;LA,St. Tammany,30.2591,-89.7512,0;MO,Dade,37.3212,-93.9347,0;MT,Lake,47.7683,-114.1515,10;NY,Nassau,40.8198,-73.7351,12;TN,Hamilton,35.0904,-85.2338,0;VA,Suffolk (city),36.7749,-76.6163,0;NY,Nassau,40.8136,-73.7630,y8,United States Merchant Marine Academy;NY,Nassau,40.8136,-73.7630,y8,United States Merchant Marine Academy;NY,Nassau,40.8136,-73.7630,y8,United States Merchant Marine Academy;NY,Nassau,40.8136,-73.7630,y8,United States Merchant Marine Academy
 Kings Ransom|MD,Anne Arundel,39.0787,-76.7014,0
 Kings Retreat|MD,Anne Arundel,38.9240,-76.6364,0
 Kings Ridge|DE,New Castle,39.8209,-75.4991,0;GA,DeKalb,33.7296,-84.2044,0;KY,Carroll,38.6720,-85.2334,0;MD,Baltimore,39.3851,-76.5439,0;OH,Summit,40.9560,-81.5082,0;TN,Hamilton,35.1590,-85.2427,0
@@ -392,7 +392,7 @@ Kings West|GA,Douglas,33.6757,-84.7777,0
 Kings Wood|GA,Chatham,31.9780,-81.0998,0
 Kings Woods|NJ,Bergen,40.9518,-73.9254,0
 Kingsberry|SC,Pickens,34.8090,-82.5768,0;VA,Greensville,36.7093,-77.5672,0
-Kingsboro|GA,Harris,32.7085,-84.8694,0;NY,Fulton,43.0673,-74.3412,0
+Kingsboro|GA,Harris,32.7085,-84.8694,0;NY,Fulton,43.0673,-74.3412,0;NY,Fulton,43.0670,-74.3363,z9;NY,Fulton,43.0670,-74.3363,z9;NY,Fulton,43.0670,-74.3363,z9
 Kingsboro Estates|NC,Orange,36.0726,-79.1225,0
 Kingsborough|CO,Arapahoe,39.6708,-104.7992,0;IN,Hamilton,39.9950,-86.1764,0
 Kingsborough Gardens|FL,Hillsborough,28.1292,-82.4830,0
@@ -411,7 +411,7 @@ Kingscreek|OH,Champaign,40.1612,-83.7249,0
 Kingsdale|MN,Pine,46.2383,-92.3116,0;PA,Adams,39.7245,-77.1189,0;VA,Southampton,36.6332,-76.9008,0;VA,Suffolk (city),36.8210,-76.5844,0
 Kingsdown|KS,Ford,37.5250,-99.7587,0
 Kingsessing|PA,Philadelphia,39.9368,-75.2296,0
-Kingsford|FL,Polk,27.8800,-81.9731,0;MI,Dickinson,45.7950,-88.0721,12;NC,Cumberland,35.0571,-78.9484,0
+Kingsford|FL,Polk,27.8800,-81.9731,0;MI,Dickinson,45.7950,-88.0721,12;NC,Cumberland,35.0571,-78.9484,0;NY,Oswego,43.4551,-76.5131,z9;NY,Oswego,43.4551,-76.5131,z9;NY,Oswego,43.4551,-76.5131,z9
 Kingsford Heights|IN,LaPorte,41.4806,-86.6917,10
 Kingsgate|AZ,Maricopa,33.3806,-111.7951,0;SC,Greenville,34.8821,-82.3204,0;TN,Knox,35.8612,-84.1741,0;UT,Salt Lake,40.6563,-111.9841,0;WA,King,47.7270,-122.1796,0
 Kingsgate Commons|OH,Clark,39.9762,-83.7819,0
@@ -484,7 +484,7 @@ Kingtown|AL,Lauderdale,34.9054,-87.3831,0;AR,Phillips,34.4968,-90.8915,0;GA,Fann
 Kingvale|CA,Nevada,39.3210,-120.4288,9
 Kingview|PA,Fayette,40.0987,-79.5761,0
 Kingville|AL,Lamar,33.6676,-88.0406,0;SC,Richland,33.8057,-80.6976,0
-Kingwood|AL,Shelby,33.2637,-86.8255,0;NC,Mecklenburg,35.1721,-80.7142,x;NJ,Hunterdon,40.4698,-75.0191,0;PA,Cumberland,40.2626,-76.9553,0;PA,Somerset,39.9015,-79.2686,0;TX,Harris,30.0336,-95.2610,0;VA,Prince George,37.1335,-77.3583,0;WV,Preston,39.4718,-79.6834,12
+Kingwood|AL,Shelby,33.2637,-86.8255,0;NC,Mecklenburg,35.1721,-80.7142,x;NJ,Hunterdon,40.4698,-75.0191,0;PA,Cumberland,40.2626,-76.9553,0;PA,Somerset,39.9015,-79.2686,0;TX,Harris,30.0336,-95.2610,0;VA,Prince George,37.1335,-77.3583,0;WV,Preston,39.4718,-79.6834,12;TX,Montgomery,30.1874,-95.4881,y15,Lone Star College System;TX,Montgomery,30.1874,-95.4881,y15,Lone Star College System;TX,Montgomery,30.1874,-95.4881,y15,Lone Star College System;TX,Montgomery,30.1874,-95.4881,y15,Lone Star College System
 Kingwood Addition|AR,Lonoke,34.9323,-92.0021,0
 Kingwood Estates|NE,Hall,40.8986,-98.3337,0;TN,Bradley,35.2126,-84.8374,0
 Kingwood Forest|NC,Lenoir,35.2652,-77.5530,0
@@ -526,7 +526,7 @@ Kino Springs|AZ,Santa Cruz,31.3632,-110.8101,7
 Kinport|ID,Caribou,42.7544,-111.9416,0
 Kinross|IA,Keokuk,41.4608,-91.9868,6;MI,Chippewa,46.2750,-84.5148,0
 Kinross Heights|NY,Westchester,40.9553,-73.8861,0
-Kinsale|VA,Westmoreland,38.0296,-76.5808,0
+Kinsale|VA,Westmoreland,38.0296,-76.5808,0;VA,Westmoreland,38.0315,-76.5781,z9;VA,Westmoreland,38.0315,-76.5781,z9;VA,Westmoreland,38.0315,-76.5781,z9
 Kinsey|AL,Houston,31.2991,-85.3444,11;FL,Hardee,27.3403,-81.8948,0;IN,Kosciusko,41.0962,-85.7050,0;MO,Ste. Genevieve,38.0312,-90.3001,0;MT,Custer,46.5708,-105.6569,0;OH,Montgomery,39.8539,-84.2927,0
 Kinsey Heights|MD,Washington,39.5195,-77.6497,0
 Kinsey Hill|PA,Berks,40.3052,-75.8357,0
@@ -539,7 +539,7 @@ Kinsman|IL,Grundy,41.1898,-88.5695,6;OH,Belmont,40.1337,-80.9045,0;OH,Trumbull,4
 Kinsman Center|OH,Trumbull,41.4527,-80.5840,10
 Kinsman Corner|MA,Essex,42.6376,-70.9745,0
 Kinstle|GA,Glynn,31.2247,-81.4920,0
-Kinston|AL,Coffee,31.2160,-86.1711,9;NC,Lenoir,35.2627,-77.5816,14
+Kinston|AL,Coffee,31.2160,-86.1711,9;NC,Lenoir,35.2627,-77.5816,14;NC,Lenoir,35.2612,-77.5811,z9;NC,Lenoir,35.2612,-77.5811,z9;NC,Lenoir,35.2612,-77.5811,z9;NC,Lenoir,35.2612,-77.5811,z9
 Kinston Acres|DE,New Castle,39.6207,-75.6588,0
 Kinstonian Hights|NC,Lenoir,35.2677,-77.6444,0
 Kinta|OK,Haskell,35.1193,-95.2377,8
@@ -666,7 +666,7 @@ Kissee Mills|MO,Taney,36.6837,-93.0499,12
 Kissell Hill|PA,Lancaster,40.1393,-76.2975,0
 Kissenger|MO,Pike,39.3050,-90.8585,0
 Kissick|MO,Greene,37.1078,-93.2574,0
-Kissimmee|FL,Osceola,28.2920,-81.4076,16;PA,Snyder,40.7954,-77.0853,0
+Kissimmee|FL,Osceola,28.2920,-81.4076,16;PA,Snyder,40.7954,-77.0853,0;FL,Osceola,28.2923,-81.4108,z9;FL,Osceola,28.2923,-81.4108,z9;FL,Osceola,28.2923,-81.4108,z9
 Kissingers Mill|PA,Clarion,41.0284,-79.5645,0
 Kissling Crossing|TN,Franklin,35.1676,-86.1317,0
 Kissock|UT,Weber,41.2174,-111.9555,0
@@ -729,3 +729,15 @@ Kiva|MI,Alger,46.2538,-87.0846,0
 Kiva Beach|CA,El Dorado,38.9405,-120.0510,0
 Kiwana|UT,Weber,41.1738,-111.9638,0
 Kizer|AR,Lafayette,33.0651,-93.6627,0
+Kishwaukee College|IL,DeKalb,41.9382,-88.8805,y11;IL,DeKalb,41.9382,-88.8805,y11;IL,DeKalb,41.9382,-88.8805,y11;IL,DeKalb,41.9382,-88.8805,y11
+Kirkwood Community College|IA,Linn,41.9113,-91.6512,y14;IA,Linn,41.9113,-91.6512,y14;IA,Linn,41.9113,-91.6512,y14;IA,Linn,41.9113,-91.6512,y14
+Kirtland Community College|MI,Crawford,44.6018,-84.7063,y11;MI,Crawford,44.6018,-84.7063,y11;MI,Crawford,44.6018,-84.7063,y11;MI,Crawford,44.6018,-84.7063,y11
+Kingsborough CC|NY,Kings,40.5772,-73.9358,y14,CUNY Kingsborough Community College;NY,Kings,40.5772,-73.9358,y14,CUNY Kingsborough Community College;NY,Kings,40.5772,-73.9358,y14,CUNY Kingsborough Community College;NY,Kings,40.5772,-73.9358,y14,CUNY Kingsborough Community College
+Kingsborough Community College|NY,Kings,40.5772,-73.9358,y14,CUNY Kingsborough Community College;NY,Kings,40.5772,-73.9358,y14,CUNY Kingsborough Community College;NY,Kings,40.5772,-73.9358,y14,CUNY Kingsborough Community College;NY,Kings,40.5772,-73.9358,y14,CUNY Kingsborough Community College
+King's College|PA,Luzerne,41.2501,-75.8798,y11;PA,Luzerne,41.2501,-75.8798,y11;PA,Luzerne,41.2501,-75.8798,y11;PA,Luzerne,41.2501,-75.8798,y11
+King's|PA,Luzerne,41.2501,-75.8798,y11,King's College;PA,Luzerne,41.2501,-75.8798,y11,King's College;PA,Luzerne,41.2501,-75.8798,y11,King's College;PA,Luzerne,41.2501,-75.8798,y11,King's College
+King University|TN,Sullivan,36.5853,-82.1594,y11;TN,Sullivan,36.5853,-82.1594,y11;TN,Sullivan,36.5853,-82.1594,y11;TN,Sullivan,36.5853,-82.1594,y11
+Kilgore College|TX,Gregg,32.3778,-94.8715,y13;TX,Gregg,32.3778,-94.8715,y13;TX,Gregg,32.3778,-94.8715,y13;TX,Gregg,32.3778,-94.8715,y13
+King's University|TX,Tarrant,32.9397,-97.1215,y8;TX,Tarrant,32.9397,-97.1215,y8;TX,Tarrant,32.9397,-97.1215,y8;TX,Tarrant,32.9397,-97.1215,y8
+Kimberly Amendment to Grove Park|NC,Buncombe,35.6180,-82.5476,z9;NC,Buncombe,35.6180,-82.5476,z9;NC,Buncombe,35.6180,-82.5476,z9;NC,Buncombe,35.6180,-82.5476,z9
+King and Queen Courthouse Green|VA,King and Queen,37.6706,-76.8780,z9;VA,King and Queen,37.6706,-76.8780,z9;VA,King and Queen,37.6706,-76.8780,z9

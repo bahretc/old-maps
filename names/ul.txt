@@ -35,3 +35,7 @@ Ulvah|KY,Letcher,37.1279,-83.0521,0
 Uly Brooks|VA,Stafford,38.4221,-77.3240,0
 Ulyssee|LA,Iberia,30.0183,-91.8765,0
 Ulysses|ID,Lemhi,45.4577,-114.1515,x;KS,Grant,37.5814,-101.3552,12;KY,Lawrence,37.9459,-82.6735,0;NE,Butler,41.0720,-97.2020,8;PA,Potter,41.9040,-77.7619,9
+ULM|LA,Ouachita,32.5277,-92.0737,y13,University of Louisiana at Monroe;LA,Ouachita,32.5277,-92.0737,y13,University of Louisiana at Monroe;LA,Ouachita,32.5277,-92.0737,y13,University of Louisiana at Monroe;LA,Ouachita,32.5277,-92.0737,y13,University of Louisiana at Monroe
+UL Lafayette|LA,Lafayette,30.2122,-92.0202,y14,University of Louisiana at Lafayette;LA,Lafayette,30.2122,-92.0202,y14,University of Louisiana at Lafayette;LA,Lafayette,30.2122,-92.0202,y14,University of Louisiana at Lafayette;LA,Lafayette,30.2122,-92.0202,y14,University of Louisiana at Lafayette
+Ulster County Community College|NY,Ulster,41.8512,-74.1287,y11;NY,Ulster,41.8512,-74.1287,y11;NY,Ulster,41.8512,-74.1287,y11;NY,Ulster,41.8512,-74.1287,y11
+Ultimate Medical Academy|FL,Pinellas,27.9653,-82.7856,y13;FL,Pinellas,27.9653,-82.7856,y13;FL,Pinellas,27.9653,-82.7856,y13;FL,Pinellas,27.9653,-82.7856,y13

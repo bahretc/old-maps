@@ -22,7 +22,7 @@ Bylas|AZ,Graham,33.1343,-110.1200,11
 Byllesby|VA,Carroll,36.7846,-80.9351,0
 Byne Crossroads|GA,Lee,31.6977,-84.2194,0
 Byng|OK,Pontotoc,34.8612,-96.6656,10
-Bynum|AL,Calhoun,33.6132,-85.9611,0;MD,Harford,39.5657,-76.3647,0;MS,Lamar,31.3943,-89.5420,0;MS,Prentiss,34.7126,-88.5514,0;MT,Teton,47.9791,-112.3117,10;NC,Chatham,35.7740,-79.1422,0;TX,Hill,31.9718,-97.0031,7
+Bynum|AL,Calhoun,33.6132,-85.9611,0;MD,Harford,39.5657,-76.3647,0;MS,Lamar,31.3943,-89.5420,0;MS,Prentiss,34.7126,-88.5514,0;MT,Teton,47.9791,-112.3117,10;NC,Chatham,35.7740,-79.1422,0;TX,Hill,31.9718,-97.0031,7;NC,Chatham,35.7734,-79.1428,z9;NC,Chatham,35.7734,-79.1428,z9;NC,Chatham,35.7734,-79.1428,z9
 Bynum Hills|MD,Harford,39.4848,-76.2788,0
 Bynum Overlook|MD,Harford,39.4793,-76.2775,0
 Bynum Park|NC,Lenoir,35.2546,-77.5580,0
@@ -38,7 +38,7 @@ Byrd Heights|MS,Hinds,32.3390,-90.3381,0
 Byrd Lake Woods|FL,Hillsborough,28.1009,-82.4781,0
 Byrd Mill|VA,Louisa,37.9885,-78.0808,0
 Byrd Springs|AL,Madison,34.6551,-86.5814,0
-Byrdcliffe|NY,Ulster,42.0526,-74.1465,0
+Byrdcliffe|NY,Ulster,42.0526,-74.1465,0;NY,Ulster,42.0558,-74.1383,z9;NY,Ulster,42.0558,-74.1383,z9;NY,Ulster,42.0558,-74.1383,z9
 Byrds|TX,Brown,31.9135,-99.0420,0
 Byrds Creek|WI,Richland,43.2200,-90.5485,0
 Byrds Crossroads|SC,Florence,33.9560,-79.8681,0
@@ -68,3 +68,11 @@ Bywater Estates|MD,Anne Arundel,38.9590,-76.5350,0
 Bywater Park Estates|UT,Salt Lake,40.6172,-111.8072,0
 Bywood|PA,Delaware,39.9582,-75.2669,0
 Bywy|MS,Choctaw,33.4373,-89.2412,0
+BYU-I|ID,Madison,43.8184,-111.7824,y15,Brigham Young University-Idaho;ID,Madison,43.8184,-111.7824,y15,Brigham Young University-Idaho;ID,Madison,43.8184,-111.7824,y15,Brigham Young University-Idaho;ID,Madison,43.8184,-111.7824,y15,Brigham Young University-Idaho
+BYU|UT,Utah,40.2509,-111.6493,y15,Brigham Young University;UT,Utah,40.2509,-111.6493,y15,Brigham Young University;UT,Utah,40.2509,-111.6493,y15,Brigham Young University;UT,Utah,40.2509,-111.6493,y15,Brigham Young University
+BYUH|HI,,21.6421,-157.9266,y11,Brigham Young University-Hawaii;HI,,21.6421,-157.9266,y11,Brigham Young University-Hawaii;HI,,21.6421,-157.9266,y11,Brigham Young University-Hawaii;HI,,21.6421,-157.9266,y11,Brigham Young University-Hawaii
+BYUHC|HI,,21.6421,-157.9266,y11,Brigham Young University-Hawaii;HI,,21.6421,-157.9266,y11,Brigham Young University-Hawaii;HI,,21.6421,-157.9266,y11,Brigham Young University-Hawaii;HI,,21.6421,-157.9266,y11,Brigham Young University-Hawaii
+BYU Hawaii|HI,,21.6421,-157.9266,y11,Brigham Young University-Hawaii;HI,,21.6421,-157.9266,y11,Brigham Young University-Hawaii;HI,,21.6421,-157.9266,y11,Brigham Young University-Hawaii;HI,,21.6421,-157.9266,y11,Brigham Young University-Hawaii
+BYU Hawaii Campus|HI,,21.6421,-157.9266,y11,Brigham Young University-Hawaii;HI,,21.6421,-157.9266,y11,Brigham Young University-Hawaii;HI,,21.6421,-157.9266,y11,Brigham Young University-Hawaii;HI,,21.6421,-157.9266,y11,Brigham Young University-Hawaii
+Byzantine Catholic Seminary of Saints Cyril and Methodius|PA,Allegheny,40.4844,-80.0158,y8;PA,Allegheny,40.4844,-80.0158,y8;PA,Allegheny,40.4844,-80.0158,y8;PA,Allegheny,40.4844,-80.0158,y8
+Bynum Mill Village|NC,Chatham,35.7738,-79.1423,z9;NC,Chatham,35.7738,-79.1423,z9;NC,Chatham,35.7738,-79.1423,z9;NC,Chatham,35.7738,-79.1423,z9

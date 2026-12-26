@@ -318,7 +318,7 @@ Wilkerson|CA,Inyo,37.2773,-118.3916,12;TN,Davidson,36.0812,-86.6828,x
 Wilkerson Acres|NC,Orange,36.0946,-79.1039,0
 Wilkerson Crossroads|NC,Wilson,35.7027,-78.1153,0
 Wilkerson Landing|VA,Suffolk (city),36.8721,-76.5180,0
-Wilkes|AL,Jefferson,33.4548,-86.9300,0;TN,Williamson,35.7784,-86.9292,x;UT,Salt Lake,40.7824,-111.9127,0
+Wilkes|AL,Jefferson,33.4548,-86.9300,0;TN,Williamson,35.7784,-86.9292,x;UT,Salt Lake,40.7824,-111.9127,0;PA,Luzerne,41.2442,-75.8903,y13,Wilkes University;PA,Luzerne,41.2442,-75.8903,y13,Wilkes University;PA,Luzerne,41.2442,-75.8903,y13,Wilkes University;PA,Luzerne,41.2442,-75.8903,y13,Wilkes University
 Wilkes County|GA,,33.782,-82.743,c;NC,,36.206,-81.163,c
 Wilkes Crossroads|SC,Darlington,34.2060,-80.0390,0
 Wilkes Park|AL,Lauderdale,34.8776,-87.6886,0
@@ -397,17 +397,17 @@ Willey Lumber Camp|CO,Jackson,40.5028,-105.8992,0
 Willeys|IL,Christian,39.5970,-89.2334,0
 Willeyton|NC,Gates,36.5052,-76.7327,0
 Willhoit|MO,Ozark,36.6834,-92.5068,0
-William|WV,Tucker,39.1721,-79.4926,0
+William|WV,Tucker,39.1721,-79.4926,0;MA,Berkshire,42.7127,-73.2031,y11,Williams College;MA,Berkshire,42.7127,-73.2031,y11,Williams College;MA,Berkshire,42.7127,-73.2031,y11,Williams College;MA,Berkshire,42.7127,-73.2031,y11,Williams College
 William Dunlap Homes|NJ,Middlesex,40.5298,-74.2760,0
 William Green Homes|IL,Cook,41.9048,-87.6456,0
-William Paterson University of New Jersey|NJ,Passaic,40.9458,-74.1982,7
+William Paterson University of New Jersey|NJ,Passaic,40.9458,-74.1982,7;NJ,Passaic,40.9453,-74.2002,y13;NJ,Passaic,40.9453,-74.2002,y13;NJ,Passaic,40.9453,-74.2002,y13;NJ,Passaic,40.9453,-74.2002,y13
 William Penn|TX,Washington,30.3152,-96.2822,0
 William Penn Manor|PA,Northampton,40.6609,-75.3346,0
 William Penn Villas|PA,Montgomery,40.2452,-75.5364,0
 William R Patterson|UT,Davis,41.1333,-112.0480,0
 William Ritter Manor|DE,Sussex,38.6298,-75.1844,0
 Williamhurst|DE,New Castle,39.8221,-75.5918,0
-Williams|AL,Etowah,33.9054,-86.1103,0;AL,Houston,31.3057,-85.1638,0;AL,Sumter,32.4501,-88.3059,0;AZ,Coconino,35.2495,-112.1910,12;CA,Colusa,39.1546,-122.1494,12;CA,Modoc,41.2632,-120.5291,0;CA,Sonoma,38.4505,-122.8789,x;GA,Chatham,32.1063,-81.2521,0;IA,Hamilton,42.4883,-93.5449,8;IN,Adams,40.9189,-84.9752,0;IN,Lawrence,38.8045,-86.6472,10;KS,Edwards,37.8167,-99.3337,x;KY,Webster,37.5237,-87.8597,0;LA,Acadia,30.4658,-92.4662,0;LA,Red River,32.1940,-93.4810,0;MN,Lake of the Woods,48.7683,-94.9552,7;MS,Choctaw,33.3946,-89.1698,0;MS,Lincoln,31.5532,-90.6157,0;MT,Pondera,48.2753,-112.1303,0;NC,Columbus,34.2043,-78.7628,0;NC,Wayne,35.1860,-77.9739,0;NE,Thayer,40.0567,-97.4150,x;NJ,Ocean,40.0968,-74.1324,0;OK,Le Flore,35.1648,-94.5486,0;OR,Josephine,42.2187,-123.2739,13;PA,Forest,41.4542,-79.1734,0;PA,Montgomery,40.1101,-75.2443,0;PA,Somerset,39.8306,-78.7706,0;SC,Colleton,33.0346,-80.8426,7;TN,Macon,36.5531,-86.0208,0;TX,Brown,32.0213,-99.0184,0;TX,Hardeman,34.4612,-99.8943,0;TX,Liberty,30.2894,-95.1202,0;UT,Salt Lake,40.7338,-111.8535,0;UT,Weber,41.1533,-111.9113,0;VA,Mathews,37.4012,-76.3277,0
+Williams|AL,Etowah,33.9054,-86.1103,0;AL,Houston,31.3057,-85.1638,0;AL,Sumter,32.4501,-88.3059,0;AZ,Coconino,35.2495,-112.1910,12;CA,Colusa,39.1546,-122.1494,12;CA,Modoc,41.2632,-120.5291,0;CA,Sonoma,38.4505,-122.8789,x;GA,Chatham,32.1063,-81.2521,0;IA,Hamilton,42.4883,-93.5449,8;IN,Adams,40.9189,-84.9752,0;IN,Lawrence,38.8045,-86.6472,10;KS,Edwards,37.8167,-99.3337,x;KY,Webster,37.5237,-87.8597,0;LA,Acadia,30.4658,-92.4662,0;LA,Red River,32.1940,-93.4810,0;MN,Lake of the Woods,48.7683,-94.9552,7;MS,Choctaw,33.3946,-89.1698,0;MS,Lincoln,31.5532,-90.6157,0;MT,Pondera,48.2753,-112.1303,0;NC,Columbus,34.2043,-78.7628,0;NC,Wayne,35.1860,-77.9739,0;NE,Thayer,40.0567,-97.4150,x;NJ,Ocean,40.0968,-74.1324,0;OK,Le Flore,35.1648,-94.5486,0;OR,Josephine,42.2187,-123.2739,13;PA,Forest,41.4542,-79.1734,0;PA,Montgomery,40.1101,-75.2443,0;PA,Somerset,39.8306,-78.7706,0;SC,Colleton,33.0346,-80.8426,7;TN,Macon,36.5531,-86.0208,0;TX,Brown,32.0213,-99.0184,0;TX,Hardeman,34.4612,-99.8943,0;TX,Liberty,30.2894,-95.1202,0;UT,Salt Lake,40.7338,-111.8535,0;UT,Weber,41.1533,-111.9113,0;VA,Mathews,37.4012,-76.3277,0;MA,Berkshire,42.7127,-73.2031,y11,Williams College;MA,Berkshire,42.7127,-73.2031,y11,Williams College;MA,Berkshire,42.7127,-73.2031,y11,Williams College;MA,Berkshire,42.7127,-73.2031,y11,Williams College
 Williams Acres|NM,McKinley,35.4969,-108.8699,9
 Williams Bay|WI,Walworth,42.5781,-88.5409,12
 Williams Bridge|NY,Bronx,40.8773,-73.8662,0
@@ -450,7 +450,7 @@ Williams West|UT,Davis,40.9116,-111.8841,0
 Williams Wharf|MD,Calvert,38.4437,-76.5872,0
 Williamsboro|NC,Vance,36.4304,-78.4317,0
 Williamsborough|NC,Wake,35.8288,-78.6483,0
-Williamsburg|AL,Jefferson,33.3993,-86.7842,0;AL,Jefferson,33.6146,-87.0533,0;AL,Marengo,32.1860,-87.7070,x;CO,Fremont,38.3819,-105.1519,10;DE,New Castle,39.5854,-75.6844,0;FL,Orange,28.4145,-81.4428,11;GA,Calhoun,31.4641,-84.5980,0;GA,Clinch,30.7827,-82.5126,0;GA,Dougherty,31.4982,-84.1152,0;GA,Muscogee,32.5418,-84.8930,0;IA,Iowa,41.6611,-92.0091,12;ID,Caribou,42.9477,-111.2608,x;IL,Cook,42.0620,-88.0153,0;IL,Jefferson,38.2278,-89.0587,0;IL,Moultrie,39.7175,-88.5720,0;IL,Shelby,39.2953,-88.9376,x;IL,Will,41.5611,-88.2419,0;IN,Wayne,39.9509,-84.9964,8;KS,Franklin,38.4806,-95.4669,9;KY,Whitley,36.7434,-84.1597,12;MA,Hampshire,42.3931,-72.7301,0;MD,Baltimore,39.3632,-76.7289,0;MD,Dorchester,38.6579,-75.8291,0;MD,Talbot,38.7226,-76.0686,0;MD,Talbot,38.8307,-76.0077,x;ME,Piscataquis,45.3801,-69.1159,0;MI,Grand Traverse,44.7736,-85.4040,0;MO,Callaway,38.9203,-91.7016,0;MS,Covington,31.6193,-89.6106,0;MT,Silver Bow,45.9919,-112.5572,0;NC,Iredell,35.9837,-80.8137,0;NC,Rockingham,36.2829,-79.5975,0;NM,Sierra,33.1162,-107.2934,9;NY,Kings,40.7143,-73.9535,0;OH,Clermont,39.0542,-84.0530,11;OR,Josephine,42.2443,-123.2551,x;PA,Armstrong,40.8101,-79.5231,0;PA,Blair,40.4620,-78.1997,10;PA,Clarion,41.1795,-79.3953,0;TN,McMinn,35.3540,-84.5294,0;TN,Rutherford,35.9226,-86.4714,0;TN,Sevier,35.7843,-83.5088,0;TX,Lavaca,29.3894,-96.9591,0;UT,Salt Lake,40.5847,-111.9491,0;VA,Williamsburg (city),37.2707,-76.7075,14;WI,Trempealeau,44.3139,-91.4610,x;WV,Greenbrier,37.9701,-80.4923,0
+Williamsburg|AL,Jefferson,33.3993,-86.7842,0;AL,Jefferson,33.6146,-87.0533,0;AL,Marengo,32.1860,-87.7070,x;CO,Fremont,38.3819,-105.1519,10;DE,New Castle,39.5854,-75.6844,0;FL,Orange,28.4145,-81.4428,11;GA,Calhoun,31.4641,-84.5980,0;GA,Clinch,30.7827,-82.5126,0;GA,Dougherty,31.4982,-84.1152,0;GA,Muscogee,32.5418,-84.8930,0;IA,Iowa,41.6611,-92.0091,12;ID,Caribou,42.9477,-111.2608,x;IL,Cook,42.0620,-88.0153,0;IL,Jefferson,38.2278,-89.0587,0;IL,Moultrie,39.7175,-88.5720,0;IL,Shelby,39.2953,-88.9376,x;IL,Will,41.5611,-88.2419,0;IN,Wayne,39.9509,-84.9964,8;KS,Franklin,38.4806,-95.4669,9;KY,Whitley,36.7434,-84.1597,12;MA,Hampshire,42.3931,-72.7301,0;MD,Baltimore,39.3632,-76.7289,0;MD,Dorchester,38.6579,-75.8291,0;MD,Talbot,38.7226,-76.0686,0;MD,Talbot,38.8307,-76.0077,x;ME,Piscataquis,45.3801,-69.1159,0;MI,Grand Traverse,44.7736,-85.4040,0;MO,Callaway,38.9203,-91.7016,0;MS,Covington,31.6193,-89.6106,0;MT,Silver Bow,45.9919,-112.5572,0;NC,Iredell,35.9837,-80.8137,0;NC,Rockingham,36.2829,-79.5975,0;NM,Sierra,33.1162,-107.2934,9;NY,Kings,40.7143,-73.9535,0;OH,Clermont,39.0542,-84.0530,11;OR,Josephine,42.2443,-123.2551,x;PA,Armstrong,40.8101,-79.5231,0;PA,Blair,40.4620,-78.1997,10;PA,Clarion,41.1795,-79.3953,0;TN,McMinn,35.3540,-84.5294,0;TN,Rutherford,35.9226,-86.4714,0;TN,Sevier,35.7843,-83.5088,0;TX,Lavaca,29.3894,-96.9591,0;UT,Salt Lake,40.5847,-111.9491,0;VA,Williamsburg (city),37.2707,-76.7075,14;WI,Trempealeau,44.3139,-91.4610,x;WV,Greenbrier,37.9701,-80.4923,0;VA,Williamsburg (city),37.2718,-76.6983,z9;VA,Williamsburg (city),37.2718,-76.6983,z9;VA,Williamsburg (city),37.2718,-76.6983,z9
 Williamsburg Colony|TX,Harris,29.8086,-95.7635,0
 Williamsburg County|SC,,33.620,-79.728,c
 Williamsburg Court|DE,New Castle,39.8200,-75.5149,0
@@ -482,7 +482,7 @@ Williamson Farms|VA,Henrico,37.4738,-77.3522,0
 Williamson Terrace|WV,Mingo,37.6751,-82.2649,0
 Williamsport|IN,Warren,40.2884,-87.2939,11;KY,Johnson,37.8207,-82.7290,0;LA,Pointe Coupee,30.8952,-91.6673,0;MD,Washington,39.6007,-77.8206,11;MI,Manistee,44.3583,-86.2639,0;OH,Columbiana,40.7240,-80.6359,0;OH,Morrow,40.5795,-82.7299,0;OH,Pickaway,39.5859,-83.1205,10;OH,Stark,40.9345,-81.0948,0;PA,Lycoming,41.2412,-77.0011,15;PA,Northampton,40.6812,-75.2013,0;TN,Maury,35.6867,-87.2195,0;WV,Grant,39.2015,-79.0281,0
 Williamsport Station|MD,Washington,39.5829,-77.8139,0
-Williamston|MI,Ingham,42.6889,-84.2830,12;NC,Martin,35.8546,-77.0555,12;OH,Mahoning,41.1101,-80.6817,0;SC,Anderson,34.6184,-82.4779,12
+Williamston|MI,Ingham,42.6889,-84.2830,12;NC,Martin,35.8546,-77.0555,12;OH,Mahoning,41.1101,-80.6817,0;SC,Anderson,34.6184,-82.4779,12;NC,Martin,35.8547,-77.0557,z9;NC,Martin,35.8547,-77.0557,z9;NC,Martin,35.8547,-77.0557,z9;NC,Martin,35.8547,-77.0557,z9
 Williamstown|AL,Walker,33.7034,-87.3019,0;GA,Fannin,34.9804,-84.3535,0;IA,Chickasaw,42.9653,-92.3180,0;IN,Decatur,39.4528,-85.4691,0;KS,Jefferson,39.0628,-95.3328,6;KY,Grant,38.6381,-84.5605,12;MA,Berkshire,42.7120,-73.2037,11;MO,Lewis,40.2409,-91.7971,7;NJ,Gloucester,39.6862,-74.9952,12;NY,Oswego,43.4240,-75.8899,0;OH,Defiance,41.2917,-84.3611,0;OH,Hancock,40.8339,-83.6508,0;PA,Dauphin,40.5801,-76.6177,10;PA,Lehigh,40.7443,-75.6249,0;PA,Washington,39.9792,-80.0409,0;VT,Orange,44.1217,-72.5415,11;WV,Wood,39.4006,-81.4482,12
 Williamstown Junction|NJ,Camden,39.7468,-74.9285,0
 Williamsville|DE,Kent,38.8957,-75.5099,0;DE,Sussex,38.4601,-75.1332,0;IL,Sangamon,39.9542,-89.5487,10;MA,Berkshire,42.2654,-73.3801,0;MA,Worcester,42.4751,-72.0790,0;MI,Cass,41.8667,-85.8642,0;MI,Livingston,42.4389,-84.0966,0;MO,Wayne,36.9712,-90.5496,8;MS,Attala,33.0268,-89.5670,0;MS,Neshoba,32.7590,-89.1437,0;NC,Person,36.4449,-79.1092,0;NE,Richardson,40.1889,-95.5397,x;NY,Erie,42.9639,-78.7378,12;PA,McKean,41.6295,-78.5750,0;TN,Dickson,36.1384,-87.5017,x;VA,Bath,38.1948,-79.5709,0;VA,Shenandoah,38.7212,-78.6759,0;VT,Windham,42.9467,-72.6790,0
@@ -529,7 +529,7 @@ Willistown Chase|PA,Chester,39.9636,-75.4857,0
 Willistown Hunt|PA,Chester,39.9621,-75.4887,0
 Willistown Knoll|PA,Chester,39.9612,-75.4928,0
 Willistown Woods|PA,Chester,39.9636,-75.4969,0
-Willisville|AR,Nevada,33.5171,-93.2982,7;CT,Western Connecticut,41.0545,-73.5096,x;IL,Perry,37.9839,-89.5895,9;IN,Pike,38.4509,-87.2956,0;NY,St. Lawrence,44.5934,-74.9383,0;VA,Loudoun,39.0073,-77.8342,0
+Willisville|AR,Nevada,33.5171,-93.2982,7;CT,Western Connecticut,41.0545,-73.5096,x;IL,Perry,37.9839,-89.5895,9;IN,Pike,38.4509,-87.2956,0;NY,St. Lawrence,44.5934,-74.9383,0;VA,Loudoun,39.0073,-77.8342,0;VA,Loudoun,39.0063,-77.8321,z9;VA,Loudoun,39.0063,-77.8321,z9;VA,Loudoun,39.0063,-77.8321,z9
 Willits|CA,Mendocino,39.4096,-123.3556,12
 Willits-Ochre Hill|NC,Jackson,35.4018,-83.1274,0
 Willman|TX,Bastrop,29.9330,-97.2603,0
@@ -701,7 +701,7 @@ Wilmerding|PA,Allegheny,40.3909,-79.8100,11
 Wilmers|MD,Queen Anne's,39.1551,-76.0488,0
 Wilmeth|TX,Runnels,31.9782,-100.1204,0
 Wilmette|IL,Cook,42.0723,-87.7228,15
-Wilmington|CA,Los Angeles,33.7800,-118.2626,0;DE,New Castle,39.7459,-75.5466,16;GA,Chatham,31.9819,-80.9971,0;IL,Greene,39.4807,-90.4868,6;IL,Will,41.3078,-88.1467,12;IN,Dearborn,39.0626,-84.9466,0;KS,Wabaunsee,38.7445,-95.9594,0;KY,Campbell,38.8512,-84.4631,x;MA,Middlesex,42.5465,-71.1737,13;MN,Houston,43.5469,-91.5424,0;NC,New Hanover,34.2257,-77.9447,17;NY,Essex,44.3884,-73.8154,12;OH,Clinton,39.4453,-83.8285,14;UT,Salt Lake,40.7227,-111.8752,0;VA,Fluvanna,37.8493,-78.2014,0;VT,Windham,42.8684,-72.8715,9
+Wilmington|CA,Los Angeles,33.7800,-118.2626,0;DE,New Castle,39.7459,-75.5466,16;GA,Chatham,31.9819,-80.9971,0;IL,Greene,39.4807,-90.4868,6;IL,Will,41.3078,-88.1467,12;IN,Dearborn,39.0626,-84.9466,0;KS,Wabaunsee,38.7445,-95.9594,0;KY,Campbell,38.8512,-84.4631,x;MA,Middlesex,42.5465,-71.1737,13;MN,Houston,43.5469,-91.5424,0;NC,New Hanover,34.2257,-77.9447,17;NY,Essex,44.3884,-73.8154,12;OH,Clinton,39.4453,-83.8285,14;UT,Salt Lake,40.7227,-111.8752,0;VA,Fluvanna,37.8493,-78.2014,0;VT,Windham,42.8684,-72.8715,9;NC,New Hanover,34.2338,-77.9459,z9;NC,New Hanover,34.2338,-77.9459,z9;NC,New Hanover,34.2338,-77.9459,z9;NC,New Hanover,34.2338,-77.9459,z9
 Wilmington Beach|NC,New Hanover,34.0188,-77.8986,0
 Wilmington Island|GA,Chatham,32.0035,-80.9737,12
 Wilmington Junction|MA,Middlesex,42.5904,-71.1667,0
@@ -775,7 +775,7 @@ Wilsona|CA,Los Angeles,34.6147,-117.7690,x
 Wilsona Gardens|CA,Los Angeles,34.6678,-117.8256,0
 Wilsonburg|IL,Richland,38.7598,-88.2389,x;WV,Harrison,39.2926,-80.3962,0
 Wilsondale|WV,Wayne,37.9537,-82.3276,0
-Wilsonia|AL,Etowah,34.0998,-85.9041,0;CA,Tulare,36.7349,-118.9565,7;LA,Tensas,31.9329,-91.3143,0;WV,Grant,39.2062,-79.4495,x
+Wilsonia|AL,Etowah,34.0998,-85.9041,0;CA,Tulare,36.7349,-118.9565,7;LA,Tensas,31.9329,-91.3143,0;WV,Grant,39.2062,-79.4495,x;CA,Tulare,36.7348,-118.9570,z9;CA,Tulare,36.7348,-118.9570,z9;CA,Tulare,36.7348,-118.9570,z9
 Wilsons|AL,Etowah,34.0765,-85.9722,x;FL,Hillsborough,27.9643,-82.4149,0;VA,Dinwiddie,37.1393,-77.8658,0
 Wilsons Choice|MD,Harford,39.7023,-76.4977,0
 Wilsons Corner|PA,Chester,40.1457,-75.6066,0;VA,Amelia,37.2907,-77.8764,0
@@ -787,7 +787,7 @@ Wilsontown|WV,Upshur,38.8212,-80.3387,0
 Wilsonville|AL,Shelby,33.2343,-86.4836,11;CT,Northeastern Connecticut,42.0123,-71.8901,0;GA,Coffee,31.4108,-82.6810,0;IL,Macoupin,39.0709,-89.8562,9;KY,Boyle,37.5942,-84.8775,0;KY,Spencer,38.1273,-85.4069,0;MO,Iron,37.6012,-90.6232,0;NC,Chatham,35.7365,-79.0003,0;NC,Lincoln,35.4387,-81.3798,x;NE,Furnas,40.1120,-100.1071,6;OR,Clackamas,45.2998,-122.7737,15;PA,Pike,41.4520,-75.1791,0;SC,Charleston,32.9141,-80.0429,0;TN,Cocke,35.9732,-83.2388,0
 Wilstacy|KY,Breathitt,37.5337,-83.2527,0
 Wiltbank Landing|DE,Sussex,38.8087,-75.2402,0
-Wilton|AL,Shelby,33.0787,-86.8817,9;AR,Little River,33.7412,-94.1483,8;CA,Sacramento,38.4119,-121.2722,14;CT,Western Connecticut,41.1954,-73.4379,0;IA,Muscatine,41.5889,-91.0168,12;IL,Will,41.3795,-87.9342,0;KY,Knox,36.8904,-84.0474,0;ME,Franklin,44.5928,-70.2281,11;MN,Beltrami,47.5036,-95.0011,8;MN,Waseca,44.0139,-93.5344,0;MO,Boone,38.7350,-92.3591,0;NC,Granville,36.1421,-78.5767,0;ND,McLean,47.1586,-100.7835,9;NH,Hillsborough,42.8434,-71.7351,10;NY,Saratoga,43.1801,-73.7443,0;VA,Middlesex,37.5496,-76.4072,0;WI,Monroe,43.8136,-90.5279,9
+Wilton|AL,Shelby,33.0787,-86.8817,9;AR,Little River,33.7412,-94.1483,8;CA,Sacramento,38.4119,-121.2722,14;CT,Western Connecticut,41.1954,-73.4379,0;IA,Muscatine,41.5889,-91.0168,12;IL,Will,41.3795,-87.9342,0;KY,Knox,36.8904,-84.0474,0;ME,Franklin,44.5928,-70.2281,11;MN,Beltrami,47.5036,-95.0011,8;MN,Waseca,44.0139,-93.5344,0;MO,Boone,38.7350,-92.3591,0;NC,Granville,36.1421,-78.5767,0;ND,McLean,47.1586,-100.7835,9;NH,Hillsborough,42.8434,-71.7351,10;NY,Saratoga,43.1801,-73.7443,0;VA,Middlesex,37.5496,-76.4072,0;WI,Monroe,43.8136,-90.5279,9;CA,Los Angeles,34.0710,-118.3140,z9;CA,Los Angeles,34.0710,-118.3140,z9;CA,Los Angeles,34.0710,-118.3140,z9
 Wilton Acres Colonia|TX,El Paso,31.6482,-106.2736,0
 Wilton Center|CT,Western Connecticut,41.1913,-73.4262,9;IL,Will,41.3514,-87.9598,8;NH,Hillsborough,42.8329,-71.7770,0
 Wilton Farm Acres|MD,Howard,39.3001,-76.8205,0
@@ -835,7 +835,7 @@ Winchell|NY,Ulster,41.9159,-74.2554,0;TX,Brown,31.4721,-99.1609,0
 Winchendon|MA,Worcester,42.6862,-72.0440,11
 Winchendon Center|MA,Worcester,42.6612,-72.0412,0
 Winchendon Springs|MA,Worcester,42.6945,-72.0148,0
-Winchester|AR,Drew,33.7746,-91.4746,7;CA,Riverside,33.7070,-117.0845,12;GA,Macon,32.4182,-83.9577,0;IA,Van Buren,40.8503,-91.8999,0;ID,Lewis,46.2399,-116.6243,9;IL,Scott,39.6298,-90.4562,11;IN,Randolph,40.1720,-84.9814,12;KS,Jefferson,39.3222,-95.2669,9;KY,Clark,37.9901,-84.1797,14;LA,East Baton Rouge,30.5271,-91.0829,0;MA,Middlesex,42.4523,-71.1370,12;MD,Allegany,39.6306,-78.8372,0;MD,Anne Arundel,39.0137,-76.4933,0;MD,Cecil,39.6707,-75.8699,0;MO,Clark,40.3178,-91.6113,0;MO,St. Louis,38.5903,-90.5279,10;MS,Wayne,31.6177,-88.5906,0;NH,Cheshire,42.7734,-72.3831,11;NV,Clark,36.1300,-115.1189,12;NY,Erie,42.8648,-78.7867,0;OH,Adams,38.9417,-83.6508,10;OH,Jackson,38.9870,-82.5390,0;OK,Okmulgee,35.7862,-95.9922,9;OK,Woods,36.9573,-98.7973,0;OR,Douglas,43.2801,-123.3537,0;TN,Franklin,35.1859,-86.1122,13;TN,Johnson,36.5321,-81.9465,0;TX,Fayette,30.0094,-97.0139,0;TX,Harris,29.6152,-95.4697,0;VA,Winchester (city),39.1857,-78.1633,15;WA,Grant,47.2490,-119.7198,0;WI,Vilas,46.2219,-89.8979,0;WI,Winnebago,44.1986,-88.6648,11;WY,Washakie,43.8600,-108.1607,0
+Winchester|AR,Drew,33.7746,-91.4746,7;CA,Riverside,33.7070,-117.0845,12;GA,Macon,32.4182,-83.9577,0;IA,Van Buren,40.8503,-91.8999,0;ID,Lewis,46.2399,-116.6243,9;IL,Scott,39.6298,-90.4562,11;IN,Randolph,40.1720,-84.9814,12;KS,Jefferson,39.3222,-95.2669,9;KY,Clark,37.9901,-84.1797,14;LA,East Baton Rouge,30.5271,-91.0829,0;MA,Middlesex,42.4523,-71.1370,12;MD,Allegany,39.6306,-78.8372,0;MD,Anne Arundel,39.0137,-76.4933,0;MD,Cecil,39.6707,-75.8699,0;MO,Clark,40.3178,-91.6113,0;MO,St. Louis,38.5903,-90.5279,10;MS,Wayne,31.6177,-88.5906,0;NH,Cheshire,42.7734,-72.3831,11;NV,Clark,36.1300,-115.1189,12;NY,Erie,42.8648,-78.7867,0;OH,Adams,38.9417,-83.6508,10;OH,Jackson,38.9870,-82.5390,0;OK,Okmulgee,35.7862,-95.9922,9;OK,Woods,36.9573,-98.7973,0;OR,Douglas,43.2801,-123.3537,0;TN,Franklin,35.1859,-86.1122,13;TN,Johnson,36.5321,-81.9465,0;TX,Fayette,30.0094,-97.0139,0;TX,Harris,29.6152,-95.4697,0;VA,Winchester (city),39.1857,-78.1633,15;WA,Grant,47.2490,-119.7198,0;WI,Vilas,46.2219,-89.8979,0;WI,Winnebago,44.1986,-88.6648,11;WY,Washakie,43.8600,-108.1607,0;VA,Winchester (city),39.1842,-78.1664,z9;VA,Winchester (city),39.1842,-78.1664,z9;VA,Winchester (city),39.1842,-78.1664,z9
 Winchester Bay|OR,Douglas,43.6771,-124.1748,11
 Winchester Center|CT,Northwest Hills,41.9001,-73.1348,0
 Winchester Country|TX,Harris,29.9156,-95.5680,0
@@ -964,7 +964,7 @@ Windsong Farms|MD,Carroll,39.3973,-77.1411,0
 Windsong Island|AL,Talladega,33.5370,-86.1880,0
 Windsong Trails|NC,Mecklenburg,35.1321,-80.9051,0
 Windsong Village Colonia|TX,Cameron,26.1715,-97.8183,0
-Windsor|CA,Sonoma,38.5471,-122.8164,15;CO,Weld,40.4775,-104.9014,15;CT,Capitol,41.8526,-72.6437,0;FL,Alachua,29.6466,-82.1862,0;FL,Indian River,27.7868,-80.4140,9;GA,Walton,33.8801,-83.8416,0;IL,Mercer,41.2018,-90.4443,9;IL,Shelby,39.4409,-88.5948,10;IN,Randolph,40.1545,-85.2127,7;KY,Casey,37.1279,-84.9122,0;LA,Morehouse,32.6526,-91.8862,0;MA,Berkshire,42.5118,-73.0579,0;ME,Kennebec,44.3106,-69.5806,0;MO,Henry,38.5322,-93.5222,11;NC,Bertie,35.9985,-76.9461,12;NC,Pitt,35.5529,-77.3611,0;ND,Stutsman,46.8964,-99.0429,0;NJ,Mercer,40.2423,-74.5813,10;NY,Broome,42.0759,-75.6405,10;OH,Ashtabula,41.5351,-80.9343,0;OH,Richland,40.8084,-82.4354,0;OH,Warren,39.2848,-84.0499,0;PA,York,39.9162,-76.5844,10;SC,Aiken,33.4818,-81.5137,7;TX,McLennan,31.5221,-97.3420,0;VA,Albemarle,38.1115,-78.4767,0;VA,Henrico,37.5054,-77.2175,0;VA,Isle of Wight,36.8085,-76.7441,12;VT,Windsor,43.4803,-72.3848,10;WI,Dane,43.2183,-89.3415,13
+Windsor|CA,Sonoma,38.5471,-122.8164,15;CO,Weld,40.4775,-104.9014,15;CT,Capitol,41.8526,-72.6437,0;FL,Alachua,29.6466,-82.1862,0;FL,Indian River,27.7868,-80.4140,9;GA,Walton,33.8801,-83.8416,0;IL,Mercer,41.2018,-90.4443,9;IL,Shelby,39.4409,-88.5948,10;IN,Randolph,40.1545,-85.2127,7;KY,Casey,37.1279,-84.9122,0;LA,Morehouse,32.6526,-91.8862,0;MA,Berkshire,42.5118,-73.0579,0;ME,Kennebec,44.3106,-69.5806,0;MO,Henry,38.5322,-93.5222,11;NC,Bertie,35.9985,-76.9461,12;NC,Pitt,35.5529,-77.3611,0;ND,Stutsman,46.8964,-99.0429,0;NJ,Mercer,40.2423,-74.5813,10;NY,Broome,42.0759,-75.6405,10;OH,Ashtabula,41.5351,-80.9343,0;OH,Richland,40.8084,-82.4354,0;OH,Warren,39.2848,-84.0499,0;PA,York,39.9162,-76.5844,10;SC,Aiken,33.4818,-81.5137,7;TX,McLennan,31.5221,-97.3420,0;VA,Albemarle,38.1115,-78.4767,0;VA,Henrico,37.5054,-77.2175,0;VA,Isle of Wight,36.8085,-76.7441,12;VT,Windsor,43.4803,-72.3848,10;WI,Dane,43.2183,-89.3415,13;NC,Bertie,35.9969,-76.9462,z9;NC,Bertie,35.9969,-76.9462,z9;NC,Bertie,35.9969,-76.9462,z9;NC,Bertie,35.9969,-76.9462,z9
 Windsor Beach|NY,Monroe,43.2540,-77.5972,0
 Windsor Bluff|TN,Cumberland,35.9728,-84.8513,0
 Windsor Castle|PA,Berks,40.5393,-75.9333,0
@@ -1002,7 +1002,7 @@ Windsor Springs Estates|GA,Richmond,33.4082,-82.0140,0
 Windsor Square|AZ,Maricopa,33.5656,-112.1757,0;CA,Los Angeles,34.0689,-118.3200,0
 Windsor Terrace|MD,Baltimore,39.3104,-76.7119,0;VA,Hampton (city),37.0404,-76.3724,0
 Windsor View|MD,Carroll,39.5537,-77.1269,0
-Windsor Village|MD,Cecil,39.6148,-75.8233,0
+Windsor Village|MD,Cecil,39.6148,-75.8233,0;NY,Broome,42.0779,-75.6431,z9;NY,Broome,42.0779,-75.6431,z9;NY,Broome,42.0779,-75.6431,z9
 Windsor West|VA,Roanoke,37.2418,-80.0156,0
 Windsor Woods|VA,Virginia Beach (city),36.8296,-76.1005,0
 Windsor at Peachtree|GA,Fulton,33.8840,-84.3569,0
@@ -1066,7 +1066,7 @@ Wineland|CA,Fresno,36.5416,-119.5837,0;OH,Hancock,41.1092,-83.5930,x
 Winesap|KY,Hart,37.2873,-86.0161,0;TN,Bledsoe,35.7681,-85.1655,0;VA,Amherst,37.4857,-79.1472,0;WA,Chelan,47.7596,-120.2001,0
 Winesburg|AR,Craighead,35.8442,-90.9010,0;OH,Holmes,40.6164,-81.6951,9
 Winetka|AL,Jefferson,33.4371,-86.9114,0
-Winfall|NC,Perquimans,36.2190,-76.4638,9;VA,Campbell,37.2243,-79.0945,0
+Winfall|NC,Perquimans,36.2190,-76.4638,9;VA,Campbell,37.2243,-79.0945,0;NC,Perquimans,36.2196,-76.4625,z9;NC,Perquimans,36.2196,-76.4625,z9;NC,Perquimans,36.2196,-76.4625,z9;NC,Perquimans,36.2196,-76.4625,z9
 Winfield|AL,Marion,33.9290,-87.8172,12;AR,Scott,34.8865,-94.1863,0;CO,Chaffee,38.9847,-106.4409,0;FL,Columbia,30.2630,-82.6860,0;GA,Columbia,33.6062,-82.3968,0;IA,Henry,41.1231,-91.4413,10;IL,DuPage,41.8617,-88.1609,13;IN,Lake,41.4053,-87.2753,13;KS,Cowley,37.2397,-96.9956,14;MD,Carroll,39.4473,-77.0550,0;MO,Lincoln,38.9973,-90.7385,11;NE,Brown,42.6736,-99.6776,x;NJ,Union,40.6426,-74.2854,0;OH,Tuscarawas,40.5487,-81.5585,0;PA,Union,40.9093,-76.8552,11;TN,Scott,36.5559,-84.4516,10;TX,Titus,33.1673,-95.1119,9;UT,Salt Lake,40.7258,-111.8674,0;WV,Marion,39.4804,-80.0817,0;WV,Putnam,38.5331,-81.8935,11
 Winfield Acres|WV,Putnam,38.5243,-81.8985,0
 Winfield Heights|MD,Carroll,39.4612,-77.0569,0
@@ -1083,7 +1083,7 @@ Wing Road|SC,Berkeley,33.4210,-80.0665,0
 Wingaersheek|MA,Essex,42.6529,-70.6953,x
 Winganon|OK,Rogers,36.5540,-95.5611,0
 Wingard|AL,Pike,31.8332,-86.1486,0
-Wingate|IN,Montgomery,40.1723,-87.0728,8;KS,Butler,37.4820,-96.6975,0;MD,Dorchester,38.2821,-76.0819,0;MD,Frederick,39.4107,-77.4333,0;MO,Cass,38.7311,-94.2047,0;MS,Perry,31.2027,-89.0014,0;NC,Union,34.9843,-80.4492,12;NM,McKinley,35.5145,-108.5448,0;PA,Centre,40.9348,-77.8139,0;TN,Montgomery,36.5459,-87.2978,0;TX,Runnels,32.0440,-100.1101,10
+Wingate|IN,Montgomery,40.1723,-87.0728,8;KS,Butler,37.4820,-96.6975,0;MD,Dorchester,38.2821,-76.0819,0;MD,Frederick,39.4107,-77.4333,0;MO,Cass,38.7311,-94.2047,0;MS,Perry,31.2027,-89.0014,0;NC,Union,34.9843,-80.4492,12;NM,McKinley,35.5145,-108.5448,0;PA,Centre,40.9348,-77.8139,0;TN,Montgomery,36.5459,-87.2978,0;TX,Runnels,32.0440,-100.1101,10;NC,Union,34.9840,-80.4492,z9;NC,Union,34.9840,-80.4492,z9;NC,Union,34.9840,-80.4492,z9;NC,Union,34.9840,-80.4492,z9
 Wingate Farms|OH,Delaware,40.1803,-83.0595,0
 Wingate Village|FL,Hillsborough,28.0485,-82.5203,0
 Wingate West|TN,Montgomery,36.5395,-87.3067,0
@@ -1285,7 +1285,7 @@ Winthrop Junction|MI,Marquette,46.4760,-87.6871,0
 Winthrop Square|AL,Mobile,30.6732,-88.1944,0
 Winthrop Town|MA,Suffolk,42.3755,-70.9706,14
 Winthrop Village|IL,Cook,42.0856,-88.0373,0
-Winton|AL,Morgan,34.5118,-86.7508,0;CA,Merced,37.3894,-120.6133,11;MN,St. Louis,47.9263,-91.8007,7;NC,Hertford,36.3957,-76.9319,9;PA,Lackawanna,41.4817,-75.5488,0;WA,Chelan,47.7354,-120.7412,0;WY,Sweetwater,41.7472,-109.1673,x
+Winton|AL,Morgan,34.5118,-86.7508,0;CA,Merced,37.3894,-120.6133,11;MN,St. Louis,47.9263,-91.8007,7;NC,Hertford,36.3957,-76.9319,9;PA,Lackawanna,41.4817,-75.5488,0;WA,Chelan,47.7354,-120.7412,0;WY,Sweetwater,41.7472,-109.1673,x;NC,Hertford,36.3923,-76.9349,z9;NC,Hertford,36.3923,-76.9349,z9;NC,Hertford,36.3923,-76.9349,z9;NC,Hertford,36.3923,-76.9349,z9
 Winton Park|FL,Hillsborough,27.9731,-82.4869,0
 Winton Place|OH,Hamilton,39.1742,-84.5158,0
 Winton Terrace|OH,Hamilton,39.1823,-84.5119,0
@@ -1419,3 +1419,60 @@ Wixom|MI,Oakland,42.5248,-83.5363,14
 Wixon Valley|TX,Brazos,30.7621,-96.3189,8
 Wixtown|TN,Macon,36.5414,-86.1386,0
 Wizard Wells|TX,Jack,33.2004,-97.9703,0
+Williams Baptist University|AR,Lawrence,36.1257,-90.9403,y8;AR,Lawrence,36.1257,-90.9403,y8;AR,Lawrence,36.1257,-90.9403,y8;AR,Lawrence,36.1257,-90.9403,y8
+William Jessup University|CA,Placer,38.8197,-121.2923,y11;CA,Placer,38.8197,-121.2923,y11;CA,Placer,38.8197,-121.2923,y11;CA,Placer,38.8197,-121.2923,y11
+Wilmington University|DE,New Castle,39.6823,-75.5870,y14;DE,New Castle,39.6823,-75.5870,y14;DE,New Castle,39.6823,-75.5870,y14;DE,New Castle,39.6823,-75.5870,y14
+Wiregrass Georgia Technical College|GA,Lowndes,30.8892,-83.3538,y11;GA,Lowndes,30.8892,-83.3538,y11;GA,Lowndes,30.8892,-83.3538,y11;GA,Lowndes,30.8892,-83.3538,y11
+Windward Community College|HI,,21.4071,-157.8133,y11;HI,,21.4071,-157.8133,y11;HI,,21.4071,-157.8133,y11;HI,,21.4071,-157.8133,y11
+Windward CC|HI,,21.4071,-157.8133,y11,Windward Community College;HI,,21.4071,-157.8133,y11,Windward Community College;HI,,21.4071,-157.8133,y11,Windward Community College;HI,,21.4071,-157.8133,y11,Windward Community College
+WinCC|HI,,21.4071,-157.8133,y11,Windward Community College;HI,,21.4071,-157.8133,y11,Windward Community College;HI,,21.4071,-157.8133,y11,Windward Community College;HI,,21.4071,-157.8133,y11,Windward Community College
+William Rainey Harper College|IL,Cook,42.0818,-88.0728,y14;IL,Cook,42.0818,-88.0728,y14;IL,Cook,42.0818,-88.0728,y14;IL,Cook,42.0818,-88.0728,y14
+William Penn University|IA,Mahaska,41.3101,-92.6471,y11;IA,Mahaska,41.3101,-92.6471,y11;IA,Mahaska,41.3101,-92.6471,y11;IA,Mahaska,41.3101,-92.6471,y11
+Wichita State University|KS,Sedgwick,37.7189,-97.2924,y14;KS,Sedgwick,37.7189,-97.2924,y14;KS,Sedgwick,37.7189,-97.2924,y14;KS,Sedgwick,37.7189,-97.2924,y14
+William James College|MA,Middlesex,42.2950,-71.2033,y8;MA,Middlesex,42.2950,-71.2033,y8;MA,Middlesex,42.2950,-71.2033,y8;MA,Middlesex,42.2950,-71.2033,y8
+WIT|MA,Suffolk,42.3366,-71.0950,y11,Wentworth Institute of Technology;MA,Suffolk,42.3366,-71.0950,y11,Wentworth Institute of Technology;MA,Suffolk,42.3366,-71.0950,y11,Wentworth Institute of Technology;MA,Suffolk,42.3366,-71.0950,y11,Wentworth Institute of Technology
+Williams College|MA,Berkshire,42.7127,-73.2031,y11;MA,Berkshire,42.7127,-73.2031,y11;MA,Berkshire,42.7127,-73.2031,y11;MA,Berkshire,42.7127,-73.2031,y11
+William College|MA,Berkshire,42.7127,-73.2031,y11,Williams College;MA,Berkshire,42.7127,-73.2031,y11,Williams College;MA,Berkshire,42.7127,-73.2031,y11,Williams College;MA,Berkshire,42.7127,-73.2031,y11,Williams College
+Wiliams College|MA,Berkshire,42.7127,-73.2031,y11,Williams College;MA,Berkshire,42.7127,-73.2031,y11,Williams College;MA,Berkshire,42.7127,-73.2031,y11,Williams College;MA,Berkshire,42.7127,-73.2031,y11,Williams College
+Wiliams|MA,Berkshire,42.7127,-73.2031,y11,Williams College;MA,Berkshire,42.7127,-73.2031,y11,Williams College;MA,Berkshire,42.7127,-73.2031,y11,Williams College;MA,Berkshire,42.7127,-73.2031,y11,Williams College
+Winona State University|MN,Winona,44.0462,-91.6437,y13;MN,Winona,44.0462,-91.6437,y13;MN,Winona,44.0462,-91.6437,y13;MN,Winona,44.0462,-91.6437,y13
+William Carey University|MS,Forrest,31.3053,-89.2918,y13;MS,Forrest,31.3053,-89.2918,y13;MS,Forrest,31.3053,-89.2918,y13;MS,Forrest,31.3053,-89.2918,y13
+William Jewell College|MO,Clay,39.2478,-94.4131,y8;MO,Clay,39.2478,-94.4131,y8;MO,Clay,39.2478,-94.4131,y8;MO,Clay,39.2478,-94.4131,y8
+William Woods University|MO,Callaway,38.8603,-91.9504,y11;MO,Callaway,38.8603,-91.9504,y11;MO,Callaway,38.8603,-91.9504,y11;MO,Callaway,38.8603,-91.9504,y11
+William Woods|MO,Callaway,38.8603,-91.9504,y11,William Woods University;MO,Callaway,38.8603,-91.9504,y11,William Woods University;MO,Callaway,38.8603,-91.9504,y11,William Woods University;MO,Callaway,38.8603,-91.9504,y11,William Woods University
+William Peace University|NC,Wake,35.7891,-78.6377,y8;NC,Wake,35.7891,-78.6377,y8;NC,Wake,35.7891,-78.6377,y8;NC,Wake,35.7891,-78.6377,y8
+Wilkes Community College|NC,Wilkes,36.1366,-81.1830,y11;NC,Wilkes,36.1366,-81.1830,y11;NC,Wilkes,36.1366,-81.1830,y11;NC,Wilkes,36.1366,-81.1830,y11
+Wilson Community College|NC,Wilson,35.7301,-77.8957,y11;NC,Wilson,35.7301,-77.8957,y11;NC,Wilson,35.7301,-77.8957,y11;NC,Wilson,35.7301,-77.8957,y11
+Wingate University|NC,Union,34.9861,-80.4430,y11;NC,Union,34.9861,-80.4430,y11;NC,Union,34.9861,-80.4430,y11;NC,Union,34.9861,-80.4430,y11
+Winston-Salem State University|NC,Forsyth,36.0896,-80.2250,y11;NC,Forsyth,36.0896,-80.2250,y11;NC,Forsyth,36.0896,-80.2250,y11;NC,Forsyth,36.0896,-80.2250,y11
+Williston State College|ND,Williams,48.1586,-103.6131,y8;ND,Williams,48.1586,-103.6131,y8;ND,Williams,48.1586,-103.6131,y8;ND,Williams,48.1586,-103.6131,y8
+Wilberforce University|OH,Greene,39.7073,-83.8806,y8;OH,Greene,39.7073,-83.8806,y8;OH,Greene,39.7073,-83.8806,y8;OH,Greene,39.7073,-83.8806,y8
+Wilmington College|OH,Clinton,39.4447,-83.8183,y11;OH,Clinton,39.4447,-83.8183,y11;OH,Clinton,39.4447,-83.8183,y11;OH,Clinton,39.4447,-83.8183,y11
+Winebrenner Theological Seminary|OH,Hancock,41.0525,-83.6507,y8;OH,Hancock,41.0525,-83.6507,y8;OH,Hancock,41.0525,-83.6507,y8;OH,Hancock,41.0525,-83.6507,y8
+Wittenberg University|OH,Clark,39.9340,-83.8154,y11;OH,Clark,39.9340,-83.8154,y11;OH,Clark,39.9340,-83.8154,y11;OH,Clark,39.9340,-83.8154,y11
+Wildcats|OR,Yamhill,45.2012,-123.1996,y11,Linfield University;OR,Yamhill,45.2012,-123.1996,y11,Linfield University;OR,Yamhill,45.2012,-123.1996,y11,Linfield University;OR,Yamhill,45.2012,-123.1996,y11,Linfield University
+Willamette University|OR,Marion,44.9355,-123.0305,y11;OR,Marion,44.9355,-123.0305,y11;OR,Marion,44.9355,-123.0305,y11;OR,Marion,44.9355,-123.0305,y11
+Widener University|PA,Delaware,39.8617,-75.3554,y13;PA,Delaware,39.8617,-75.3554,y13;PA,Delaware,39.8617,-75.3554,y13;PA,Delaware,39.8617,-75.3554,y13
+Wilkes University|PA,Luzerne,41.2442,-75.8903,y13;PA,Luzerne,41.2442,-75.8903,y13;PA,Luzerne,41.2442,-75.8903,y13;PA,Luzerne,41.2442,-75.8903,y13
+Williamson College of the Trades|PA,Delaware,39.9081,-75.4220,y8;PA,Delaware,39.9081,-75.4220,y8;PA,Delaware,39.9081,-75.4220,y8;PA,Delaware,39.9081,-75.4220,y8
+Wilson College|PA,Franklin,39.9497,-77.6507,y11;PA,Franklin,39.9497,-77.6507,y11;PA,Franklin,39.9497,-77.6507,y11;PA,Franklin,39.9497,-77.6507,y11
+Williamsburg Technical College|SC,Williamsburg,33.6571,-79.8180,y8;SC,Williamsburg,33.6571,-79.8180,y8;SC,Williamsburg,33.6571,-79.8180,y8;SC,Williamsburg,33.6571,-79.8180,y8
+Winthrop University|SC,York,34.9415,-81.0314,y11;SC,York,34.9415,-81.0314,y11;SC,York,34.9415,-81.0314,y11;SC,York,34.9415,-81.0314,y11
+William Jennings Bryan College|TN,Rhea,35.4972,-84.9996,y11,Bryan College-Dayton;TN,Rhea,35.4972,-84.9996,y11,Bryan College-Dayton;TN,Rhea,35.4972,-84.9996,y11,Bryan College-Dayton;TN,Rhea,35.4972,-84.9996,y11,Bryan College-Dayton
+William R Moore College of Technology|TN,Shelby,35.1449,-90.0201,y8;TN,Shelby,35.1449,-90.0201,y8;TN,Shelby,35.1449,-90.0201,y8;TN,Shelby,35.1449,-90.0201,y8
+Wiley University|TX,Harrison,32.5376,-94.3768,y8;TX,Harrison,32.5376,-94.3768,y8;TX,Harrison,32.5376,-94.3768,y8;TX,Harrison,32.5376,-94.3768,y8
+William & Mary|VA,Williamsburg (city),37.2695,-76.7082,y13;VA,Williamsburg (city),37.2695,-76.7082,y13;VA,Williamsburg (city),37.2695,-76.7082,y13;VA,Williamsburg (city),37.2695,-76.7082,y13
+Wisconsin School of Professional Psychology|WI,Waukesha,43.1053,-88.0267,y8;WI,Waukesha,43.1053,-88.0267,y8;WI,Waukesha,43.1053,-88.0267,y8;WI,Waukesha,43.1053,-88.0267,y8
+Wisconsin Lutheran College|WI,Milwaukee,43.0369,-88.0227,y11;WI,Milwaukee,43.0369,-88.0227,y11;WI,Milwaukee,43.0369,-88.0227,y11;WI,Milwaukee,43.0369,-88.0227,y11
+Wisconsin Lutheran|WI,Milwaukee,43.0369,-88.0227,y11,Wisconsin Lutheran College;WI,Milwaukee,43.0369,-88.0227,y11,Wisconsin Lutheran College;WI,Milwaukee,43.0369,-88.0227,y11,Wisconsin Lutheran College;WI,Milwaukee,43.0369,-88.0227,y11,Wisconsin Lutheran College
+Williamson Christian College|TN,Williamson,35.9562,-86.8283,y8;TN,Williamson,35.9562,-86.8283,y8;TN,Williamson,35.9562,-86.8283,y8;TN,Williamson,35.9562,-86.8283,y8
+Winston-Salem Tobacco|NC,Forsyth,36.1007,-80.2402,z9;NC,Forsyth,36.1007,-80.2402,z9;NC,Forsyth,36.1007,-80.2402,z9;NC,Forsyth,36.1007,-80.2402,z9
+Wilson Central Business-Tobacco Warehouse|NC,Wilson,35.7233,-77.9107,z9;NC,Wilson,35.7233,-77.9107,z9;NC,Wilson,35.7233,-77.9107,z9;NC,Wilson,35.7233,-77.9107,z9
+Willoughby-Hart|NY,Kings,40.6933,-73.9506,z9;NY,Kings,40.6933,-73.9506,z9;NY,Kings,40.6933,-73.9506,z9;NY,Kings,40.6933,-73.9506,z9
+Wilshire Vista West|CA,Los Angeles,34.0554,-118.3629,z9;CA,Los Angeles,34.0554,-118.3629,z9;CA,Los Angeles,34.0554,-118.3629,z9
+Winona Boulevard Mid-Century Modern|CA,Los Angeles,34.1039,-118.3020,z9;CA,Los Angeles,34.1039,-118.3020,z9;CA,Los Angeles,34.1039,-118.3020,z9
+Winter Garden Downtown|FL,Orange,28.5659,-81.5854,z9;FL,Orange,28.5659,-81.5854,z9;FL,Orange,28.5659,-81.5854,z9
+Willoughby-Suydam|NY,Queens,40.7060,-73.9202,z9;NY,Queens,40.7060,-73.9202,z9;NY,Queens,40.7060,-73.9202,z9
+Winspear Extension|NY,Erie,42.9483,-78.8083,z9;NY,Erie,42.9483,-78.8083,z9;NY,Erie,42.9483,-78.8083,z9
+William Byrd High School|VA,Roanoke (city),37.2828,-79.9014,z9;VA,Roanoke (city),37.2828,-79.9014,z9;VA,Roanoke (city),37.2828,-79.9014,z9
+Williamston-Woodland|VA,Norfolk (city),36.8668,-76.2837,z9;VA,Norfolk (city),36.8668,-76.2837,z9;VA,Norfolk (city),36.8668,-76.2837,z9

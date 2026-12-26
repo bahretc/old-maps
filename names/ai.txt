@@ -83,3 +83,10 @@ Aitch|PA,Huntingdon,40.3742,-78.1592,0
 Aitkin|MN,Aitkin,46.5330,-93.7102,11
 Aitkin County|MN,,46.608,-93.415,c
 Aix|IN,Jasper,41.0414,-87.1514,0;SC,Greenwood,34.0793,-82.1707,x
+Aims Community College|CO,Weld,40.4096,-104.7634,y13;CO,Weld,40.4096,-104.7634,y13;CO,Weld,40.4096,-104.7634,y13;CO,Weld,40.4096,-104.7634,y13
+AIC|MA,Hampden,42.1123,-72.5583,y11,American International College;MA,Hampden,42.1123,-72.5583,y11,American International College;MA,Hampden,42.1123,-72.5583,y11,American International College;MA,Hampden,42.1123,-72.5583,y11,American International College
+A.I|MO,St. Louis (city),38.6343,-90.2378,y8,Aquinas Institute of Theology;MO,St. Louis (city),38.6343,-90.2378,y8,Aquinas Institute of Theology;MO,St. Louis (city),38.6343,-90.2378,y8,Aquinas Institute of Theology;MO,St. Louis (city),38.6343,-90.2378,y8,Aquinas Institute of Theology
+A.I.T|MO,St. Louis (city),38.6343,-90.2378,y8,Aquinas Institute of Theology;MO,St. Louis (city),38.6343,-90.2378,y8,Aquinas Institute of Theology;MO,St. Louis (city),38.6343,-90.2378,y8,Aquinas Institute of Theology;MO,St. Louis (city),38.6343,-90.2378,y8,Aquinas Institute of Theology
+Aiken Technical College|SC,Aiken,33.5338,-81.8417,y11;SC,Aiken,33.5338,-81.8417,y11;SC,Aiken,33.5338,-81.8417,y11;SC,Aiken,33.5338,-81.8417,y11
+AIMC|CA,Alameda,37.8628,-122.2676,y8,Acupuncture and Integrative Medicine College-Berkeley;CA,Alameda,37.8628,-122.2676,y8,Acupuncture and Integrative Medicine College-Berkeley;CA,Alameda,37.8628,-122.2676,y8,Acupuncture and Integrative Medicine College-Berkeley;CA,Alameda,37.8628,-122.2676,y8,Acupuncture and Integrative Medicine College-Berkeley
+AIE|LA,Lafayette,30.2200,-92.0433,y8,Academy of Interactive Entertainment;LA,Lafayette,30.2200,-92.0433,y8,Academy of Interactive Entertainment;LA,Lafayette,30.2200,-92.0433,y8,Academy of Interactive Entertainment;LA,Lafayette,30.2200,-92.0433,y8,Academy of Interactive Entertainment

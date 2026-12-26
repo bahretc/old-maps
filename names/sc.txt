@@ -31,7 +31,7 @@ Scappoose|OR,Columbia,45.7543,-122.8776,13
 Scarb|AR,Craighead,35.8587,-90.8737,x
 Scarboro|FL,Hillsborough,27.7113,-82.3033,0;GA,Jenkins,32.7132,-81.8754,0;IL,Lee,41.7814,-89.0343,0;MD,Harford,39.6462,-76.2952,0;MD,Worcester,38.1335,-75.3949,0;TN,Anderson,35.9831,-84.2224,0
 Scarboro Landing|MD,Worcester,38.0693,-75.3666,0
-Scarborough|ME,Cumberland,43.5781,-70.3217,0;NC,Pitt,35.5782,-77.3447,0;NY,Westchester,41.1359,-73.8585,0
+Scarborough|ME,Cumberland,43.5781,-70.3217,0;NC,Pitt,35.5782,-77.3447,0;NY,Westchester,41.1359,-73.8585,0;NY,Westchester,41.1311,-73.8552,z9;NY,Westchester,41.1311,-73.8552,z9;NY,Westchester,41.1311,-73.8552,z9
 Scarborough Hills|RI,Washington,41.3887,-71.4773,0
 Scarborough Park|DE,New Castle,39.7348,-75.5866,0
 Scarbro|WV,Fayette,37.9532,-81.1657,9
@@ -160,7 +160,7 @@ Schneyville|WI,Green,42.5170,-89.6396,0
 Schnoors|ID,Boundary,48.6897,-116.3396,0
 Schochoh|KY,Logan,36.7228,-86.7911,0
 Schodack Center|NY,Rensselaer,42.5545,-73.6765,0
-Schodack Landing|NY,Rensselaer,42.4795,-73.7696,0
+Schodack Landing|NY,Rensselaer,42.4795,-73.7696,0;NY,Rensselaer,42.4830,-73.7681,z9;NY,Rensselaer,42.4830,-73.7681,z9;NY,Rensselaer,42.4830,-73.7681,z9
 Schodde|ID,Jerome,42.6071,-113.9911,0
 Schoenbrunn|OH,Tuscarawas,40.4640,-81.4109,0
 Schoenbrunn Estates|OH,Tuscarawas,40.4781,-81.4173,0
@@ -203,7 +203,7 @@ Schoolcraft County|MI,,46.042,-86.177,c
 Schoolerville|TX,Hamilton,31.6165,-98.1831,0
 Schooley|AR,Howard,33.8154,-93.8530,0;OH,Ross,39.2656,-82.8699,0
 Schooleys Mountain|NJ,Morris,40.7993,-74.8138,0
-Schoolfield|TN,Bledsoe,35.6673,-85.2091,x;VA,Danville (city),36.5637,-79.4272,0
+Schoolfield|TN,Bledsoe,35.6673,-85.2091,x;VA,Danville (city),36.5637,-79.4272,0;VA,Danville (city),36.5688,-79.4294,z9;VA,Danville (city),36.5688,-79.4294,z9;VA,Danville (city),36.5688,-79.4294,z9
 Schoolhouse Hill Addition|WV,Roane,38.8054,-81.3576,0
 Schoolhouse Landing|NC,Beaufort,35.4096,-76.5991,0
 Schoolland|TX,Gonzales,29.3339,-97.6644,0
@@ -260,7 +260,7 @@ Schurz|NV,Mineral,38.9508,-118.8113,13
 Schuster|AL,Wilcox,31.8640,-87.0469,0
 Schuster Heights|PA,Butler,40.6901,-79.7064,0
 Schusters Place|MT,Madison,44.8741,-111.5452,0
-Schuyler|NE,Colfax,41.4472,-97.0595,13;PA,Montour,41.0940,-76.7350,0;VA,Nelson,37.7924,-78.6984,10
+Schuyler|NE,Colfax,41.4472,-97.0595,13;PA,Montour,41.0940,-76.7350,0;VA,Nelson,37.7924,-78.6984,10;VA,Nelson,37.7906,-78.7026,z9;VA,Nelson,37.7906,-78.7026,z9;VA,Nelson,37.7906,-78.7026,z9
 Schuyler County|IL,,40.158,-90.615,c;MO,,40.470,-92.521,c;NY,,42.394,-76.875,c
 Schuyler Falls|NY,Clinton,44.6287,-73.5579,0
 Schuyler Heights|NY,Saratoga,43.1914,-73.6444,0
@@ -361,7 +361,7 @@ Scotland County|MO,,40.453,-92.147,c;NC,,34.841,-79.480,c
 Scotland Estates|MA,Plymouth,41.9601,-71.0073,0
 Scotland Fork|MS,Yazoo,32.7132,-90.2240,0
 Scotland Landing|VA,King William,37.6888,-76.9672,0
-Scotland Neck|NC,Halifax,36.1296,-77.4202,11
+Scotland Neck|NC,Halifax,36.1296,-77.4202,11;NC,Halifax,36.1314,-77.4232,z9;NC,Halifax,36.1314,-77.4232,z9;NC,Halifax,36.1314,-77.4232,z9;NC,Halifax,36.1314,-77.4232,z9
 Scotlandville|LA,East Baton Rouge,30.5205,-91.1787,0
 Scotrun|PA,Monroe,41.0659,-75.3199,0
 Scots Fancy|MD,Harford,39.5298,-76.3150,0
@@ -436,7 +436,7 @@ Scottsdale|AL,Shelby,33.2090,-86.8208,0;AZ,Maricopa,33.5092,-111.8990,18;NC,Scot
 Scottsdale Heights|AL,Coffee,31.3360,-85.8091,0
 Scottsdale Ranch|AZ,Maricopa,33.5750,-111.8582,0
 Scottsmoor|FL,Brevard,28.7669,-80.8781,10
-Scottsville|AL,Bibb,33.0332,-87.2000,0;AR,Pope,35.4487,-93.0466,0;CA,Amador,38.3346,-120.7558,0;IL,Wayne,38.3292,-88.1723,0;IN,Floyd,38.4020,-85.9091,0;KS,Mitchell,39.5436,-97.9531,5;KY,Allen,36.7534,-86.1905,12;LA,Claiborne,32.9374,-92.7668,0;NY,Monroe,43.0259,-77.7453,11;PA,Beaver,40.5828,-80.2587,0;PA,Wyoming,41.5962,-76.0963,0;SC,Sumter,33.9568,-80.1667,0;TX,Harrison,32.5404,-94.2382,8;VA,Albemarle,37.7988,-78.4956,9;VT,Rutland,43.3926,-73.0079,0
+Scottsville|AL,Bibb,33.0332,-87.2000,0;AR,Pope,35.4487,-93.0466,0;CA,Amador,38.3346,-120.7558,0;IL,Wayne,38.3292,-88.1723,0;IN,Floyd,38.4020,-85.9091,0;KS,Mitchell,39.5436,-97.9531,5;KY,Allen,36.7534,-86.1905,12;LA,Claiborne,32.9374,-92.7668,0;NY,Monroe,43.0259,-77.7453,11;PA,Beaver,40.5828,-80.2587,0;PA,Wyoming,41.5962,-76.0963,0;SC,Sumter,33.9568,-80.1667,0;TX,Harrison,32.5404,-94.2382,8;VA,Albemarle,37.7988,-78.4956,9;VT,Rutland,43.3926,-73.0079,0;VA,Albemarle,37.7996,-78.4925,z9;VA,Albemarle,37.7996,-78.4925,z9;VA,Albemarle,37.7996,-78.4925,z9
 Scottswood|VA,Southampton,36.7046,-76.9825,0
 Scottville|IL,Macoupin,39.4803,-90.1048,7;MI,Mason,43.9547,-86.2801,10;NC,Alleghany,36.4804,-81.3076,0
 Scotty Hills|NC,Cumberland,35.0821,-78.9342,0
@@ -504,3 +504,28 @@ Scuttlehole|NY,Suffolk,40.9354,-72.3401,0
 Scyrene|AL,Clarke,31.7557,-87.6478,0
 Scythia|KY,Daviess,37.8220,-86.9053,0
 Sčilíp|MT,Sanders,47.3166,-114.3140,12
+School of Architecture|AZ,Maricopa,33.5243,-111.9168,y8;AZ,Maricopa,33.5243,-111.9168,y8;AZ,Maricopa,33.5243,-111.9168,y8;AZ,Maricopa,33.5243,-111.9168,y8
+Scottsdale Community College|AZ,Maricopa,33.5114,-111.8852,y13;AZ,Maricopa,33.5114,-111.8852,y13;AZ,Maricopa,33.5114,-111.8852,y13;AZ,Maricopa,33.5114,-111.8852,y13
+SCC|CA,Sacramento,38.5411,-121.4911,y14,Sacramento City College;NJ,Salem,39.6988,-75.4701,y11,Salem Community College;NC,Moore,35.2201,-79.4064,y11,Sandhills Community College;WA,King,47.6167,-122.3212,y13,Seattle Central College;MO,St. Charles,38.7597,-90.6411,y13,St Charles Community College;MT,Chouteau,48.2898,-109.8702,y8,Stone Child College;CA,Orange,33.7954,-117.7668,y14,Santiago Canyon College;CA,Sacramento,38.5411,-121.4911,y14,Sacramento City College;NJ,Salem,39.6988,-75.4701,y11,Salem Community College;NC,Moore,35.2201,-79.4064,y11,Sandhills Community College;WA,King,47.6167,-122.3212,y13,Seattle Central College;MO,St. Charles,38.7597,-90.6411,y13,St Charles Community College;MT,Chouteau,48.2898,-109.8702,y8,Stone Child College;CA,Orange,33.7954,-117.7668,y14,Santiago Canyon College;CA,Sacramento,38.5411,-121.4911,y14,Sacramento City College;NJ,Salem,39.6988,-75.4701,y11,Salem Community College;NC,Moore,35.2201,-79.4064,y11,Sandhills Community College;WA,King,47.6167,-122.3212,y13,Seattle Central College;MO,St. Charles,38.7597,-90.6411,y13,St Charles Community College;MT,Chouteau,48.2898,-109.8702,y8,Stone Child College;CA,Orange,33.7954,-117.7668,y14,Santiago Canyon College;CA,Sacramento,38.5411,-121.4911,y14,Sacramento City College;NJ,Salem,39.6988,-75.4701,y11,Salem Community College;NC,Moore,35.2201,-79.4064,y11,Sandhills Community College;WA,King,47.6167,-122.3212,y13,Seattle Central College;MO,St. Charles,38.7597,-90.6411,y13,St Charles Community College;MT,Chouteau,48.2898,-109.8702,y8,Stone Child College;CA,Orange,33.7954,-117.7668,y14,Santiago Canyon College
+SCU|CA,Santa Clara,37.3484,-121.9378,y13,Santa Clara University;OK,Oklahoma,35.5133,-97.6393,y8,Southwestern Christian University;CA,Santa Clara,37.3484,-121.9378,y13,Santa Clara University;OK,Oklahoma,35.5133,-97.6393,y8,Southwestern Christian University;CA,Santa Clara,37.3484,-121.9378,y13,Santa Clara University;OK,Oklahoma,35.5133,-97.6393,y8,Southwestern Christian University;CA,Santa Clara,37.3484,-121.9378,y13,Santa Clara University;OK,Oklahoma,35.5133,-97.6393,y8,Southwestern Christian University
+Scripps College|CA,Los Angeles,34.1041,-117.7113,y11;CA,Los Angeles,34.1041,-117.7113,y11;CA,Los Angeles,34.1041,-117.7113,y11;CA,Los Angeles,34.1041,-117.7113,y11
+SCI-Arc|CA,Los Angeles,34.0442,-118.2328,y8,Southern California Institute of Architecture;CA,Los Angeles,34.0442,-118.2328,y8,Southern California Institute of Architecture;CA,Los Angeles,34.0442,-118.2328,y8,Southern California Institute of Architecture;CA,Los Angeles,34.0442,-118.2328,y8,Southern California Institute of Architecture
+SCSU|CT,South Central Connecticut,41.3332,-72.9479,y13,Southern Connecticut State University;MN,Stearns,45.5532,-94.1527,y14,Saint Cloud State University;CT,South Central Connecticut,41.3332,-72.9479,y13,Southern Connecticut State University;MN,Stearns,45.5532,-94.1527,y14,Saint Cloud State University;CT,South Central Connecticut,41.3332,-72.9479,y13,Southern Connecticut State University;MN,Stearns,45.5532,-94.1527,y14,Saint Cloud State University;CT,South Central Connecticut,41.3332,-72.9479,y13,Southern Connecticut State University;MN,Stearns,45.5532,-94.1527,y14,Saint Cloud State University
+SCF|FL,Manatee,27.4380,-82.5909,y13,State College of Florida-Manatee-Sarasota;FL,Manatee,27.4380,-82.5909,y13,State College of Florida-Manatee-Sarasota;FL,Manatee,27.4380,-82.5909,y13,State College of Florida-Manatee-Sarasota;FL,Manatee,27.4380,-82.5909,y13,State College of Florida-Manatee-Sarasota
+SCAD|GA,Chatham,32.0730,-81.0940,y14,Savannah College of Art and Design;GA,Chatham,32.0730,-81.0940,y14,Savannah College of Art and Design;GA,Chatham,32.0730,-81.0940,y14,Savannah College of Art and Design;GA,Chatham,32.0730,-81.0940,y14,Savannah College of Art and Design
+School of the Art Institute of Chicago|IL,Cook,41.8811,-87.6258,y11;IL,Cook,41.8811,-87.6258,y11;IL,Cook,41.8811,-87.6258,y11;IL,Cook,41.8811,-87.6258,y11
+SCCC|KS,Seward,37.0598,-100.9177,y11,Seward County Community College;WA,King,47.6167,-122.3212,y13,Seattle Central College;KS,Seward,37.0598,-100.9177,y11,Seward County Community College;WA,King,47.6167,-122.3212,y13,Seattle Central College;KS,Seward,37.0598,-100.9177,y11,Seward County Community College;WA,King,47.6167,-122.3212,y13,Seattle Central College;KS,Seward,37.0598,-100.9177,y11,Seward County Community College;WA,King,47.6167,-122.3212,y13,Seattle Central College
+Schoolcraft Community College District|MI,Wayne,42.4193,-83.4310,y13;MI,Wayne,42.4193,-83.4310,y13;MI,Wayne,42.4193,-83.4310,y13;MI,Wayne,42.4193,-83.4310,y13
+Schoolcraft College|MI,Wayne,42.4193,-83.4310,y13,Schoolcraft Community College District;MI,Wayne,42.4193,-83.4310,y13,Schoolcraft Community College District;MI,Wayne,42.4193,-83.4310,y13,Schoolcraft Community College District;MI,Wayne,42.4193,-83.4310,y13,Schoolcraft Community College District
+SC4|MI,St. Clair,42.9795,-82.4287,y11,St Clair County Community College;MI,St. Clair,42.9795,-82.4287,y11,St Clair County Community College;MI,St. Clair,42.9795,-82.4287,y11,St Clair County Community College;MI,St. Clair,42.9795,-82.4287,y11,St Clair County Community College
+SCTCC|MN,Benton,45.5791,-94.1758,y11,St Cloud Technical and Community College;MN,Benton,45.5791,-94.1758,y11,St Cloud Technical and Community College;MN,Benton,45.5791,-94.1758,y11,St Cloud Technical and Community College;MN,Benton,45.5791,-94.1758,y11,St Cloud Technical and Community College
+Schenectady County Community College|NY,Schenectady,42.8144,-73.9500,y11;NY,Schenectady,42.8144,-73.9500,y11;NY,Schenectady,42.8144,-73.9500,y11;NY,Schenectady,42.8144,-73.9500,y11
+SCSC|SC,Spartanburg,35.0146,-81.9859,y8,Sherman College of Chiropractic;SC,Spartanburg,35.0146,-81.9859,y8,Sherman College of Chiropractic;SC,Spartanburg,35.0146,-81.9859,y8,Sherman College of Chiropractic;SC,Spartanburg,35.0146,-81.9859,y8,Sherman College of Chiropractic
+SCO|TN,Shelby,35.1383,-90.0199,y8,Southern College of Optometry;TN,Shelby,35.1383,-90.0199,y8,Southern College of Optometry;TN,Shelby,35.1383,-90.0199,y8,Southern College of Optometry;TN,Shelby,35.1383,-90.0199,y8,Southern College of Optometry
+Schreiner University|TX,Kerr,30.0315,-99.1306,y11;TX,Kerr,30.0315,-99.1306,y11;TX,Kerr,30.0315,-99.1306,y11;TX,Kerr,30.0315,-99.1306,y11
+School for International Training|VT,Windham,42.8910,-72.5674,y8,SIT Graduate Institute;VT,Windham,42.8910,-72.5674,y8,SIT Graduate Institute;VT,Windham,42.8910,-72.5674,y8,SIT Graduate Institute;VT,Windham,42.8910,-72.5674,y8,SIT Graduate Institute
+School of Urban Missions|CA,Sacramento,38.6208,-121.0548,y8,SUM Bible College and Theological Seminary;CA,Sacramento,38.6208,-121.0548,y8,SUM Bible College and Theological Seminary;CA,Sacramento,38.6208,-121.0548,y8,SUM Bible College and Theological Seminary;CA,Sacramento,38.6208,-121.0548,y8,SUM Bible College and Theological Seminary
+Schmidlapp-Humes Estate|NY,Nassau,40.8755,-73.5698,z9;NY,Nassau,40.8755,-73.5698,z9;NY,Nassau,40.8755,-73.5698,z9
+Schoharie Village|NY,Schoharie,42.6686,-74.3115,z9;NY,Schoharie,42.6686,-74.3115,z9;NY,Schoharie,42.6686,-74.3115,z9
+Scottholm Tract|NY,Onondaga,43.0438,-76.1099,z9;NY,Onondaga,43.0438,-76.1099,z9;NY,Onondaga,43.0438,-76.1099,z9
+Scott's Addition|VA,Richmond (city),37.5684,-77.4721,z9;VA,Richmond (city),37.5684,-77.4721,z9;VA,Richmond (city),37.5684,-77.4721,z9

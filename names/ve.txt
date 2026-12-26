@@ -7,7 +7,7 @@ Veatch|OR,Lane,43.7560,-123.1031,0
 Veazey|GA,Greene,33.5046,-83.1410,0;KY,Hopkins,37.4481,-87.5903,0
 Veazie|LA,St. Landry,30.5296,-92.1390,0;LA,St. Landry,30.7905,-91.9026,0;ME,Penobscot,44.8387,-68.7053,11;WA,King,47.2476,-121.9548,0
 Veblen|SD,Marshall,45.8630,-97.2876,8
-Vedado|FL,Hillsborough,27.9657,-82.4248,0
+Vedado|FL,Hillsborough,27.9657,-82.4248,0;FL,Palm Beach,26.6779,-80.0646,z9;FL,Palm Beach,26.6779,-80.0646,z9;FL,Palm Beach,26.6779,-80.0646,z9
 Vedin Corner|SD,Yankton,43.0825,-97.3989,0
 Veech|KY,Shelby,38.1201,-85.3211,0
 Veechdale|KY,Shelby,38.2112,-85.3500,0
@@ -296,3 +296,14 @@ Veto|AL,Limestone,34.9945,-86.9889,0;MS,Franklin,31.5779,-90.7709,0;OH,Washingto
 Vevay|IN,Switzerland,38.7478,-85.0672,11;NM,Doña Ana,31.9187,-106.7600,0
 Vevay Park|IL,Cumberland,39.2792,-88.0536,0
 Veyo|UT,Washington,37.3380,-113.6930,10
+Ventura College|CA,Ventura,34.2774,-119.2306,y14;CA,Ventura,34.2774,-119.2306,y14;CA,Ventura,34.2774,-119.2306,y14;CA,Ventura,34.2774,-119.2306,y14
+Vernon College|TX,Wilbarger,34.1593,-99.3191,y11;TX,Wilbarger,34.1593,-99.3191,y11;TX,Wilbarger,34.1593,-99.3191,y11;TX,Wilbarger,34.1593,-99.3191,y11
+Vernon Regional Junior College VRJC VC Vernon|TX,Wilbarger,34.1593,-99.3191,y11,Vernon College;TX,Wilbarger,34.1593,-99.3191,y11,Vernon College;TX,Wilbarger,34.1593,-99.3191,y11,Vernon College;TX,Wilbarger,34.1593,-99.3191,y11,Vernon College
+Vermont Law and Graduate School|VT,Windsor,43.8214,-72.5209,y8;VT,Windsor,43.8214,-72.5209,y8;VT,Windsor,43.8214,-72.5209,y8;VT,Windsor,43.8214,-72.5209,y8
+Vermont State University|VT,Orange,43.9396,-72.6045,y13;VT,Orange,43.9396,-72.6045,y13;VT,Orange,43.9396,-72.6045,y13;VT,Orange,43.9396,-72.6045,y13
+Vermont College of Fine Arts|VT,Washington,44.2552,-72.5676,y8;VT,Washington,44.2552,-72.5676,y8;VT,Washington,44.2552,-72.5676,y8;VT,Washington,44.2552,-72.5676,y8
+Veritas Baptist College|IN,Dearborn,39.0937,-84.8487,y8;IN,Dearborn,39.0937,-84.8487,y8;IN,Dearborn,39.0937,-84.8487,y8;IN,Dearborn,39.0937,-84.8487,y8
+Venice Canal|CA,Los Angeles,33.9837,-118.4661,z9;CA,Los Angeles,33.9837,-118.4661,z9;CA,Los Angeles,33.9837,-118.4661,z9
+Venezia Park|FL,Sarasota,27.0922,-82.4479,z9;FL,Sarasota,27.0922,-82.4479,z9;FL,Sarasota,27.0922,-82.4479,z9
+Vernon Center Green|NY,Oneida,43.0524,-75.5016,z9;NY,Oneida,43.0524,-75.5016,z9;NY,Oneida,43.0524,-75.5016,z9
+Vestal's Gap Road and Lanesville|VA,Loudoun,39.0182,-77.4049,z9;VA,Loudoun,39.0182,-77.4049,z9;VA,Loudoun,39.0182,-77.4049,z9

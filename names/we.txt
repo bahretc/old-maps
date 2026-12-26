@@ -49,7 +49,7 @@ Weavers Station|FL,Collier,25.9434,-81.4698,0
 Weaversville|PA,Northampton,40.6887,-75.4538,0;VA,Fauquier,38.6371,-77.6289,0
 Weaverton|KY,Henderson,37.8156,-87.5839,0
 Weavertown|PA,Berks,40.3059,-75.7521,0;PA,Lancaster,40.0387,-76.1577,0;PA,Lebanon,40.3565,-76.3927,0;PA,Lebanon,40.3601,-76.2897,0;PA,Washington,40.2595,-80.1745,0
-Weaverville|CA,Trinity,40.7310,-122.9420,13;NC,Buncombe,35.6971,-82.5607,12;VA,Fauquier,38.5846,-77.7900,0
+Weaverville|CA,Trinity,40.7310,-122.9420,13;NC,Buncombe,35.6971,-82.5607,12;VA,Fauquier,38.5846,-77.7900,0;CA,Trinity,40.7325,-122.9407,z9;CA,Trinity,40.7325,-122.9407,z9;CA,Trinity,40.7325,-122.9407,z9
 Webatuck|NY,Dutchess,41.6543,-73.5557,0
 Webb|AL,Houston,31.2605,-85.2733,10;AZ,Maricopa,33.5525,-112.3671,0;GA,Fulton,34.0973,-84.2594,0;GA,Gilmer,34.6515,-84.5010,0;IA,Clay,42.9486,-95.0119,7;ID,Nez Perce,46.3438,-116.8332,0;ID,Shoshone,47.4883,-115.8915,0;LA,Catahoula,31.7321,-91.9462,0;LA,St. Landry,30.7830,-91.7921,x;MO,Reynolds,37.1389,-90.8721,x;MS,Tallahatchie,33.9473,-90.3443,9;NC,Mitchell,36.0432,-82.2812,0;NH,Cheshire,42.8742,-72.2126,0;OH,Belmont,39.9548,-80.7784,0;OH,Wood,41.5148,-83.4230,x;OK,Dewey,35.9278,-99.1326,0;TX,Shelby,31.7630,-94.1252,0;TX,Tarrant,32.6326,-97.0742,0;TX,Webb,27.7925,-99.4228,0;WV,Wayne,37.9698,-82.4824,0
 Webb Addition|AL,Jackson,34.6709,-86.0219,0
@@ -301,7 +301,7 @@ Welders Wood|AR,Lonoke,34.9256,-92.0068,0
 Weldin Farms|DE,New Castle,39.7823,-75.5327,0
 Weldin Park|DE,New Castle,39.7784,-75.5344,0
 Weldin Woods|DE,New Castle,39.7829,-75.5235,0
-Weldon|AR,Jackson,35.4454,-91.2315,6;CA,Kern,35.6658,-118.2904,14;GA,Colquitt,31.1096,-83.6877,x;IA,Decatur,40.8975,-93.7349,7;IL,De Witt,40.1211,-88.7453,8;LA,Claiborne,32.8596,-92.7254,0;MD,Carroll,39.4787,-77.1178,0;MI,Benzie,44.5661,-86.0631,0;MO,St. Charles,38.6909,-90.6646,0;MT,McCone,47.6125,-105.8922,0;NC,Halifax,36.4271,-77.5955,10;NJ,Morris,40.9920,-74.5879,0;OH,Trumbull,41.2770,-80.5470,0;PA,Montgomery,40.1101,-75.1446,0;TX,Houston,31.0216,-95.5713,0;VA,Pulaski,37.0879,-80.8054,0
+Weldon|AR,Jackson,35.4454,-91.2315,6;CA,Kern,35.6658,-118.2904,14;GA,Colquitt,31.1096,-83.6877,x;IA,Decatur,40.8975,-93.7349,7;IL,De Witt,40.1211,-88.7453,8;LA,Claiborne,32.8596,-92.7254,0;MD,Carroll,39.4787,-77.1178,0;MI,Benzie,44.5661,-86.0631,0;MO,St. Charles,38.6909,-90.6646,0;MT,McCone,47.6125,-105.8922,0;NC,Halifax,36.4271,-77.5955,10;NJ,Morris,40.9920,-74.5879,0;OH,Trumbull,41.2770,-80.5470,0;PA,Montgomery,40.1101,-75.1446,0;TX,Houston,31.0216,-95.5713,0;VA,Pulaski,37.0879,-80.8054,0;NC,Halifax,36.4244,-77.5972,z9;NC,Halifax,36.4244,-77.5972,z9;NC,Halifax,36.4244,-77.5972,z9;NC,Halifax,36.4244,-77.5972,z9
 Weldon Pines|TX,Harris,29.9788,-95.3678,0
 Weldon Spring|MO,St. Charles,38.7134,-90.6893,12
 Weldon Spring Heights|MO,St. Charles,38.7051,-90.6873,7
@@ -440,7 +440,7 @@ Wende|AL,Russell,32.2576,-85.3394,0;NY,Erie,42.9342,-78.5467,0
 Wendel|CA,Lassen,40.3482,-120.2335,0;IL,Bureau,41.5331,-89.2101,0;PA,Westmoreland,40.2956,-79.6864,0;WV,Taylor,39.2965,-80.1054,0
 Wendel Wood|FL,Hillsborough,27.7938,-82.1539,0
 Wendelin|IL,Clay,38.8334,-88.2728,0;OH,Mercer,40.3992,-84.6900,0
-Wendell|ID,Gooding,42.7757,-114.7042,12;MA,Franklin,42.5481,-72.3968,0;MN,Grant,46.0355,-96.1012,7;NC,Wake,35.7810,-78.3697,14;NH,Sullivan,43.3737,-72.2498,0
+Wendell|ID,Gooding,42.7757,-114.7042,12;MA,Franklin,42.5481,-72.3968,0;MN,Grant,46.0355,-96.1012,7;NC,Wake,35.7810,-78.3697,14;NH,Sullivan,43.3737,-72.2498,0;NC,Wake,35.7816,-78.3698,z9;NC,Wake,35.7816,-78.3698,z9;NC,Wake,35.7816,-78.3698,z9;NC,Wake,35.7816,-78.3698,z9
 Wendell Circle|UT,Salt Lake,40.6930,-111.8794,0
 Wendell Depot|MA,Franklin,42.5959,-72.3598,0
 Wendell Way|UT,Salt Lake,40.6924,-111.8785,0
@@ -522,7 +522,7 @@ Wesley|AR,Madison,36.0273,-93.9202,10;GA,Emanuel,32.4835,-82.3310,0;GA,Taylor,32
 Wesley Center|KS,Jewell,39.9589,-98.3251,0
 Wesley Chapel|AR,Conway,35.2690,-92.7327,0;FL,Pasco,28.2397,-82.3279,15;MD,Carroll,39.5548,-76.8794,0;NC,Union,35.0071,-80.6745,13;OH,Fairfield,39.7453,-82.7324,0;PA,Cambria,40.3887,-78.8622,0
 Wesley Grove|MD,Howard,39.1871,-76.7594,0;TX,Walker,30.6858,-95.7891,0
-Wesley Heights|DC,District of Columbia,38.9312,-77.0880,0;GA,Muscogee,32.4774,-84.8902,0;NC,Mecklenburg,35.2346,-80.8615,0
+Wesley Heights|DC,District of Columbia,38.9312,-77.0880,0;GA,Muscogee,32.4774,-84.8902,0;NC,Mecklenburg,35.2346,-80.8615,0;NC,Mecklenburg,35.2332,-80.8632,z9;NC,Mecklenburg,35.2332,-80.8632,z9;NC,Mecklenburg,35.2332,-80.8632,z9;NC,Mecklenburg,35.2332,-80.8632,z9
 Wesley Hills|NY,Rockland,41.1593,-74.0699,13
 Wesley Junction|WA,Yakima,46.4035,-120.3387,0
 Wesley Manor|IN,Clinton,40.2964,-86.5119,0
@@ -530,7 +530,7 @@ Wesley Oaks|GA,Glynn,31.1655,-81.3773,0
 Wesley Park|GA,Clayton,33.5151,-84.4049,0;NC,Gaston,35.2471,-81.2012,0
 Wesley Station|GA,Cobb,33.8454,-84.6519,0
 Wesley Woods|GA,Muscogee,32.4738,-84.9008,0;MD,Baltimore,39.4696,-76.4122,0
-Wesleyan|GA,Bibb,32.8779,-83.7174,0
+Wesleyan|GA,Bibb,32.8779,-83.7174,0;IL,McLean,40.4899,-88.9920,y11,Illinois Wesleyan University;KY,Daviess,37.7445,-87.1197,y8,Kentucky Wesleyan College;VA,Virginia Beach (city),36.8684,-76.1861,y11,Virginia Wesleyan University;IL,McLean,40.4899,-88.9920,y11,Illinois Wesleyan University;KY,Daviess,37.7445,-87.1197,y8,Kentucky Wesleyan College;VA,Virginia Beach (city),36.8684,-76.1861,y11,Virginia Wesleyan University;IL,McLean,40.4899,-88.9920,y11,Illinois Wesleyan University;KY,Daviess,37.7445,-87.1197,y8,Kentucky Wesleyan College;VA,Virginia Beach (city),36.8684,-76.1861,y11,Virginia Wesleyan University;IL,McLean,40.4899,-88.9920,y11,Illinois Wesleyan University;KY,Daviess,37.7445,-87.1197,y8,Kentucky Wesleyan College;VA,Virginia Beach (city),36.8684,-76.1861,y11,Virginia Wesleyan University
 Wesleyan Estates|GA,Bibb,32.8940,-83.7227,0
 Wesleyan Hills|GA,Bibb,32.9179,-83.7224,0
 Wesleyan Park|KY,Clark,37.9917,-84.1933,0
@@ -818,7 +818,7 @@ West Duluth|MN,St. Louis,46.7355,-92.1863,0
 West Dummerston|VT,Windham,42.9265,-72.6154,6
 West Dunbar|WV,Kanawha,38.3719,-81.7581,7
 West Dundee|IL,Kane,42.0981,-88.2829,13
-West Durham|ME,Androscoggin,43.9492,-70.1473,0;NY,Greene,42.3906,-74.2357,0
+West Durham|ME,Androscoggin,43.9492,-70.1473,0;NY,Greene,42.3906,-74.2357,0;NC,Durham,36.0101,-78.9245,z9;NC,Durham,36.0101,-78.9245,z9;NC,Durham,36.0101,-78.9245,z9;NC,Durham,36.0101,-78.9245,z9
 West Duxbury|MA,Plymouth,42.0565,-70.7745,0
 West Easton|PA,Northampton,40.6787,-75.2368,10
 West Eaton|NY,Madison,42.8545,-75.6560,0
@@ -841,7 +841,7 @@ West Elwood|IN,Tipton,40.2798,-85.8605,0
 West Ely|MO,Marion,39.7109,-91.5627,0
 West Eminence|MO,Shannon,37.1403,-91.3746,0
 West Emory|TN,Knox,35.8801,-84.0905,0
-West End|AL,Jefferson,33.4904,-86.8658,0;AL,Montgomery,32.3543,-86.3425,0;AR,Jefferson,34.2237,-92.0601,0;AZ,Maricopa,33.4945,-112.2552,0;CA,Alameda,37.7724,-122.2811,0;CA,San Bernardino,34.1311,-117.4939,0;DC,District of Columbia,38.9071,-77.0497,0;FL,Hillsborough,27.9420,-82.4696,0;GA,Fulton,33.7382,-84.4163,0;GA,Fulton,33.7407,-84.4274,0;IL,Saline,37.8900,-88.7056,0;LA,Orleans,30.0230,-90.1126,0;LA,Vernon,31.1432,-93.2729,0;ME,Cumberland,43.6506,-70.2745,0;MO,St. Louis (city),38.6612,-90.2893,0;MS,Oktibbeha,33.4593,-88.8398,0;MT,Gallatin,45.6658,-110.8255,0;NC,Moore,35.2399,-79.5675,0;NJ,Gloucester,39.8348,-75.1655,0;NJ,Monmouth,40.2862,-73.9985,0;NV,Clark,36.2147,-114.7125,x;NY,Oswego,42.4554,-75.0960,0;NY,Otsego,42.4585,-75.0996,11;PA,Allegheny,40.4403,-80.0353,0;PA,Bedford,39.9520,-78.7486,0;TN,Bledsoe,35.6187,-85.2030,0;TN,Cocke,35.9698,-83.2060,0;VA,Gloucester,37.4376,-76.6991,0;VA,Roanoke (city),37.2737,-79.9695,0;VA,Staunton (city),38.1460,-79.0773,0;WV,Marion,39.4687,-80.1559,0;WV,Preston,39.3904,-79.7709,0
+West End|AL,Jefferson,33.4904,-86.8658,0;AL,Montgomery,32.3543,-86.3425,0;AR,Jefferson,34.2237,-92.0601,0;AZ,Maricopa,33.4945,-112.2552,0;CA,Alameda,37.7724,-122.2811,0;CA,San Bernardino,34.1311,-117.4939,0;DC,District of Columbia,38.9071,-77.0497,0;FL,Hillsborough,27.9420,-82.4696,0;GA,Fulton,33.7382,-84.4163,0;GA,Fulton,33.7407,-84.4274,0;IL,Saline,37.8900,-88.7056,0;LA,Orleans,30.0230,-90.1126,0;LA,Vernon,31.1432,-93.2729,0;ME,Cumberland,43.6506,-70.2745,0;MO,St. Louis (city),38.6612,-90.2893,0;MS,Oktibbeha,33.4593,-88.8398,0;MT,Gallatin,45.6658,-110.8255,0;NC,Moore,35.2399,-79.5675,0;NJ,Gloucester,39.8348,-75.1655,0;NJ,Monmouth,40.2862,-73.9985,0;NV,Clark,36.2147,-114.7125,x;NY,Oswego,42.4554,-75.0960,0;NY,Otsego,42.4585,-75.0996,11;PA,Allegheny,40.4403,-80.0353,0;PA,Bedford,39.9520,-78.7486,0;TN,Bledsoe,35.6187,-85.2030,0;TN,Cocke,35.9698,-83.2060,0;VA,Gloucester,37.4376,-76.6991,0;VA,Roanoke (city),37.2737,-79.9695,0;VA,Staunton (city),38.1460,-79.0773,0;WV,Marion,39.4687,-80.1559,0;WV,Preston,39.3904,-79.7709,0;NC,Cleveland,35.2390,-81.3493,z9;NC,Forsyth,36.0968,-80.2590,z9;NC,Cleveland,35.2390,-81.3493,z9;NC,Forsyth,36.0968,-80.2590,z9;NY,Erie,42.5100,-78.6702,z9;VA,Suffolk (city),36.7290,-76.5932,z9;NC,Cleveland,35.2390,-81.3493,z9;NC,Forsyth,36.0968,-80.2590,z9;NY,Erie,42.5100,-78.6702,z9;VA,Suffolk (city),36.7290,-76.5932,z9;NC,Cleveland,35.2390,-81.3493,z9;NC,Forsyth,36.0968,-80.2590,z9;NY,Erie,42.5100,-78.6702,z9;VA,Suffolk (city),36.7290,-76.5932,z9
 West End Anniston|AL,Calhoun,33.6429,-85.8675,0
 West End Farms|MD,Prince George's,38.7418,-76.7669,0
 West End Heights|TN,Wilson,36.2153,-86.3192,0
@@ -988,7 +988,7 @@ West Harwich|MA,Barnstable,41.6668,-70.1161,0
 West Hatfield|MA,Hampshire,42.3709,-72.6370,0
 West Hattiesburg|MS,Lamar,31.3191,-89.3751,11
 West Hatton|MD,Charles,38.3626,-76.8627,0
-West Haven|AL,Tuscaloosa,33.1882,-87.5728,0;CT,South Central Connecticut,41.2707,-72.9470,16;DE,New Castle,39.7598,-75.5913,0;MD,Dorchester,38.6290,-75.9463,0;NC,Buncombe,35.4693,-82.5765,0;OR,Washington,45.5176,-122.7695,0;TN,Knox,35.9740,-83.9796,0;TN,Maury,35.6059,-87.0756,0;UT,Salt Lake,40.7083,-111.9833,0;UT,Weber,41.2030,-112.0511,15;VT,Rutland,43.6515,-73.3473,0
+West Haven|AL,Tuscaloosa,33.1882,-87.5728,0;CT,South Central Connecticut,41.2707,-72.9470,16;DE,New Castle,39.7598,-75.5913,0;MD,Dorchester,38.6290,-75.9463,0;NC,Buncombe,35.4693,-82.5765,0;OR,Washington,45.5176,-122.7695,0;TN,Knox,35.9740,-83.9796,0;TN,Maury,35.6059,-87.0756,0;UT,Salt Lake,40.7083,-111.9833,0;UT,Weber,41.2030,-112.0511,15;VT,Rutland,43.6515,-73.3473,0;NC,Nash,35.9442,-77.8214,z9;NC,Nash,35.9442,-77.8214,z9;NC,Nash,35.9442,-77.8214,z9;NC,Nash,35.9442,-77.8214,z9
 West Haven Colonia|TX,Hidalgo,26.3234,-98.2033,0
 West Haven-Sylvan|OR,Washington,45.5164,-122.7654,11
 West Haverstraw|NY,Rockland,41.2095,-73.9854,13
@@ -1041,7 +1041,7 @@ West Islip|NY,Suffolk,40.7062,-73.3062,12
 West Jackson|OH,Union,40.4842,-83.3785,0
 West Jacksonville|FL,Duval,30.3402,-81.7223,0
 West Jamaica|VT,Windham,43.0684,-72.8515,0
-West Jefferson|AL,Jefferson,33.6493,-87.0686,9;NC,Ashe,36.4037,-81.4929,10;NY,Schoharie,42.4745,-74.6529,0;OH,Madison,39.9448,-83.2688,12;OH,Williams,41.5720,-84.5566,0
+West Jefferson|AL,Jefferson,33.6493,-87.0686,9;NC,Ashe,36.4037,-81.4929,10;NY,Schoharie,42.4745,-74.6529,0;OH,Madison,39.9448,-83.2688,12;OH,Williams,41.5720,-84.5566,0;NC,Ashe,36.4026,-81.4925,z9;NC,Ashe,36.4026,-81.4925,z9;NC,Ashe,36.4026,-81.4925,z9;NC,Ashe,36.4026,-81.4925,z9
 West Jenningsville|VA,Henrico,37.6404,-77.5097,0
 West Jericho|VA,Suffolk (city),36.7301,-76.5691,0
 West Jersey|IL,Stark,41.0189,-89.9271,0
@@ -1343,7 +1343,7 @@ West Plattsburgh|NY,Clinton,44.7137,-73.5682,0
 West Pleasant View|CO,Jefferson,39.7319,-105.1785,10
 West Plymouth|NH,Grafton,43.7703,-71.7623,0
 West Pocomoke|MD,Somerset,38.0973,-75.5827,13
-West Point|AL,Calhoun,33.8465,-85.8097,0;AL,Cullman,34.2387,-86.9592,9;AL,Morgan,34.4518,-86.6456,0;AR,Benton,36.2529,-94.5663,0;AR,White,35.2070,-91.6143,7;CA,Calaveras,38.3991,-120.5274,11;GA,Bibb,32.7935,-83.8074,0;GA,Troup,32.8779,-85.1833,12;IA,Lee,40.7167,-91.4502,10;IL,Hancock,40.2550,-91.1826,7;IL,Jackson,37.8989,-89.6220,0;IN,Tippecanoe,40.3449,-87.0426,8;KY,Hardin,37.9995,-85.9436,10;LA,Plaquemines,29.4641,-89.2109,0;ME,Sagadahoc,43.7470,-69.8645,0;MN,Isanti,45.5577,-93.3891,0;MS,Clay,33.6076,-88.6503,13;NE,Cuming,41.8417,-96.7086,12;NV,Clark,36.6633,-114.6500,x;NY,Orange,41.3915,-73.9560,14;OH,Columbiana,40.7084,-80.7023,0;OH,Morrow,40.6392,-82.7849,0;OK,Payne,36.1884,-96.8542,0;PA,Cambria,40.3831,-78.8434,0;PA,Montgomery,40.2068,-75.2993,0;TX,Fayette,29.9438,-97.0369,0;TX,Lynn,33.1668,-102.0499,0;UT,Davis,41.1183,-112.0841,14;VA,King William,37.5315,-76.7964,12
+West Point|AL,Calhoun,33.8465,-85.8097,0;AL,Cullman,34.2387,-86.9592,9;AL,Morgan,34.4518,-86.6456,0;AR,Benton,36.2529,-94.5663,0;AR,White,35.2070,-91.6143,7;CA,Calaveras,38.3991,-120.5274,11;GA,Bibb,32.7935,-83.8074,0;GA,Troup,32.8779,-85.1833,12;IA,Lee,40.7167,-91.4502,10;IL,Hancock,40.2550,-91.1826,7;IL,Jackson,37.8989,-89.6220,0;IN,Tippecanoe,40.3449,-87.0426,8;KY,Hardin,37.9995,-85.9436,10;LA,Plaquemines,29.4641,-89.2109,0;ME,Sagadahoc,43.7470,-69.8645,0;MN,Isanti,45.5577,-93.3891,0;MS,Clay,33.6076,-88.6503,13;NE,Cuming,41.8417,-96.7086,12;NV,Clark,36.6633,-114.6500,x;NY,Orange,41.3915,-73.9560,14;OH,Columbiana,40.7084,-80.7023,0;OH,Morrow,40.6392,-82.7849,0;OK,Payne,36.1884,-96.8542,0;PA,Cambria,40.3831,-78.8434,0;PA,Montgomery,40.2068,-75.2993,0;TX,Fayette,29.9438,-97.0369,0;TX,Lynn,33.1668,-102.0499,0;UT,Davis,41.1183,-112.0841,14;VA,King William,37.5315,-76.7964,12;NY,Orange,41.3890,-73.9568,y11,United States Military Academy;NY,Orange,41.3890,-73.9568,y11,United States Military Academy;VA,King William,37.5320,-76.7968,z9;NY,Orange,41.3890,-73.9568,y11,United States Military Academy;VA,King William,37.5320,-76.7968,z9;NY,Orange,41.3890,-73.9568,y11,United States Military Academy;VA,King William,37.5320,-76.7968,z9
 West Point Marion|PA,Greene,39.7398,-79.9042,0
 West Point Pleasant|NJ,Ocean,40.0834,-74.0690,0
 West Pointe|OH,Wood,41.6175,-83.4538,0
@@ -1368,7 +1368,7 @@ West Property|UT,Weber,41.3019,-112.0302,0
 West Puente Valley|CA,Los Angeles,34.0517,-117.9684,10
 West Pullman|IL,Cook,41.6795,-87.6420,0
 West Quincy|MA,Norfolk,42.2529,-71.0328,0;MO,Marion,39.9262,-91.4407,0
-West Raleigh|NC,Wake,35.7868,-78.6639,0
+West Raleigh|NC,Wake,35.7868,-78.6639,0;NC,Wake,35.7932,-78.6742,z9;NC,Wake,35.7932,-78.6742,z9;NC,Wake,35.7932,-78.6742,z9;NC,Wake,35.7932,-78.6742,z9
 West Rancho Dominguez|CA,Los Angeles,33.8939,-118.2706,11
 West Randolph|NE,Pierce,42.3806,-97.3698,x
 West Raven|VA,Russell,37.0843,-81.8623,0
@@ -1421,7 +1421,7 @@ West Saint Helens|OR,Columbia,45.8576,-122.8273,0
 West Saint Johnsville|NY,Montgomery,42.9995,-74.7004,0
 West Saint Marys|IA,Warren,41.3080,-93.7397,0;MD,St. Mary's,38.1832,-76.4500,0
 West Saint Paul|MN,Dakota,44.9161,-93.1016,14;TX,San Patricio,28.1014,-97.6375,0
-West Salem|IL,Edwards,38.5209,-88.0048,10;NC,Forsyth,36.0832,-80.2520,0;OH,Wayne,40.9714,-82.1099,10;OR,Polk,44.9390,-123.0609,0;WI,La Crosse,43.8991,-91.0812,12
+West Salem|IL,Edwards,38.5209,-88.0048,10;NC,Forsyth,36.0832,-80.2520,0;OH,Wayne,40.9714,-82.1099,10;OR,Polk,44.9390,-123.0609,0;WI,La Crosse,43.8991,-91.0812,12;NC,Forsyth,36.0853,-80.2498,z9;NC,Forsyth,36.0853,-80.2498,z9;NC,Forsyth,36.0853,-80.2498,z9;NC,Forsyth,36.0853,-80.2498,z9
 West Salem Forest|VA,Roanoke,37.2660,-80.1270,0
 West Salisbury|NH,Merrimack,43.3990,-71.7804,0;PA,Somerset,39.7542,-79.0950,0;VT,Addison,43.9228,-73.1512,0
 West Salt Lake|UT,Salt Lake,40.7908,-111.9805,0
@@ -1463,7 +1463,7 @@ West Shore Manor|FL,Hillsborough,27.9241,-82.5229,0
 West Shore Place|FL,Hillsborough,27.9271,-82.5213,0
 West Shoreham|MD,Anne Arundel,38.8990,-76.4972,0
 West Shrewsbury|NJ,Monmouth,40.3159,-74.0851,0
-West Side|LA,Vernon,31.1419,-93.2660,0;OH,Mahoning,41.1023,-80.6892,0;OH,Montgomery,39.7498,-84.2166,0;OR,Lake,42.1132,-120.4936,0;WV,Kanawha,38.3657,-81.6518,0
+West Side|LA,Vernon,31.1419,-93.2660,0;OH,Mahoning,41.1023,-80.6892,0;OH,Montgomery,39.7498,-84.2166,0;OR,Lake,42.1132,-120.4936,0;WV,Kanawha,38.3657,-81.6518,0;NC,Henderson,35.3164,-82.4701,z9;NC,Henderson,35.3164,-82.4701,z9;NY,Saratoga,43.0870,-73.7850,z9;NC,Henderson,35.3164,-82.4701,z9;NY,Saratoga,43.0870,-73.7850,z9;NC,Henderson,35.3164,-82.4701,z9;NY,Saratoga,43.0870,-73.7850,z9
 West Side Estates|UT,Weber,41.2452,-112.1052,0
 West Side Heights|KY,Hopkins,37.2773,-87.5231,0
 West Side Hill|CT,Naugatuck Valley,41.5540,-73.0612,0
@@ -1498,7 +1498,7 @@ West Sterlington|LA,Union,32.6990,-92.0979,0
 West Stewartstown|NH,Coos,44.9953,-71.5312,9
 West Stockbridge|MA,Berkshire,42.3459,-73.3662,0
 West Stockbridge Center|MA,Berkshire,42.3056,-73.4023,0
-West Stockholm|NY,St. Lawrence,44.7137,-74.9008,0
+West Stockholm|NY,St. Lawrence,44.7137,-74.9008,0;NY,St. Lawrence,44.7139,-74.9015,z9;NY,St. Lawrence,44.7139,-74.9015,z9;NY,St. Lawrence,44.7139,-74.9015,z9
 West Stonington|ME,Hancock,44.1665,-68.6914,0
 West Store Crossroads|SC,Edgefield,33.7560,-82.0521,0
 West Stoughton|MA,Norfolk,42.1293,-71.1245,0
@@ -1518,7 +1518,7 @@ West Swanzey|NH,Cheshire,42.8701,-72.3218,11
 West Sweden|NY,Monroe,43.1492,-77.9872,0;TX,McCulloch,31.1913,-99.4439,0;WI,Polk,45.7058,-92.4969,0
 West Taghkanic|NY,Columbia,42.1240,-73.7207,0
 West Tamarack|MI,Houghton,47.2574,-88.4760,0
-West Tampa|FL,Hillsborough,27.9534,-82.4893,0
+West Tampa|FL,Hillsborough,27.9534,-82.4893,0;FL,Hillsborough,27.9601,-82.4830,z9;FL,Hillsborough,27.9601,-82.4830,z9;FL,Hillsborough,27.9601,-82.4830,z9
 West Tampa Heights|FL,Hillsborough,27.9698,-82.4831,0
 West Tappan|MI,St. Clair,42.9703,-82.5433,0
 West Tarboro|NC,Edgecombe,35.9057,-77.5414,0;NC,Edgecombe,35.9071,-77.5502,0
@@ -1572,7 +1572,7 @@ West View Court|MN,Polk,47.5764,-95.7511,0
 West View Park|TN,Sullivan,36.5626,-82.5771,0;UT,Weber,41.1866,-112.0288,0
 West View Shores|MD,Cecil,39.4293,-75.9963,0
 West View Terrace|MD,Carroll,39.5795,-77.1753,0;MN,Meeker,45.0819,-94.3136,0;VA,Charlottesville (city),38.0190,-78.4928,0;VA,Roanoke (city),37.3107,-80.0034,0
-West Village|CA,San Luis Obispo,35.5680,-121.0996,0;MA,Middlesex,42.3470,-71.5801,0;MA,Middlesex,42.5668,-71.1120,0;NJ,Cumberland,39.5021,-75.2266,0;NM,Cibola,35.0525,-107.5823,0
+West Village|CA,San Luis Obispo,35.5680,-121.0996,0;MA,Middlesex,42.3470,-71.5801,0;MA,Middlesex,42.5668,-71.1120,0;NJ,Cumberland,39.5021,-75.2266,0;NM,Cibola,35.0525,-107.5823,0;NY,Erie,42.8920,-78.8799,z9;NY,Erie,42.8920,-78.8799,z9;NY,Erie,42.8920,-78.8799,z9
 West Vindex|MD,Garrett,39.4176,-79.2056,0
 West Viola|KY,Graves,36.8553,-88.6628,0
 West Virginia|MN,St. Louis,47.5155,-92.5702,0
@@ -1620,7 +1620,7 @@ West Wind|GA,Troup,33.0937,-85.0138,0;TX,Harris,29.7319,-95.6298,0
 West Wind Estates|MN,Otter Tail,46.4692,-95.2328,0
 West Windham|NH,Rockingham,42.8026,-71.3520,0
 West Windsor|ME,Kennebec,44.3384,-69.6062,0;MI,Eaton,42.6473,-84.6972,0;NY,Broome,42.0990,-75.7641,0
-West Winfield|NY,Herkimer,42.8853,-75.1932,10;PA,Butler,40.7942,-79.6970,0
+West Winfield|NY,Herkimer,42.8853,-75.1932,10;PA,Butler,40.7942,-79.6970,0;NY,Herkimer,42.8841,-75.1900,z9;NY,Herkimer,42.8841,-75.1900,z9;NY,Herkimer,42.8841,-75.1900,z9
 West Winslow|AZ,Navajo,35.0403,-110.7424,0
 West Winter|GA,Clarke,33.9609,-83.2982,0
 West Winterport|ME,Waldo,44.6209,-68.9525,0
@@ -1715,7 +1715,7 @@ Westerly Forest|NC,Forsyth,36.0571,-80.3842,0
 Westerly Hill|NC,Mecklenburg,35.2324,-80.9040,0
 Westerly Park|SC,Cherokee,35.0873,-81.6737,0
 Westerman|WV,Taylor,39.3559,-79.9331,x
-Western|AR,Columbia,33.0465,-93.3418,0;IA,Linn,41.8653,-91.6432,0;MN,Otter Tail,46.1519,-96.1831,0;NE,Saline,40.3936,-97.1981,8;UT,Salt Lake,40.7702,-111.9160,0
+Western|AR,Columbia,33.0465,-93.3418,0;IA,Linn,41.8653,-91.6432,0;MN,Otter Tail,46.1519,-96.1831,0;NE,Saline,40.3936,-97.1981,8;UT,Salt Lake,40.7702,-111.9160,0;CO,Gunnison,38.5499,-106.9191,y11,Western Colorado University;CT,Western Connecticut,41.4004,-73.4443,y11,Western Connecticut State University;MO,Buchanan,39.7575,-94.7856,y11,Missouri Western State University;NC,Jackson,35.3090,-83.1863,y14,Western Carolina University;OK,Jackson,34.6690,-99.3370,y11,Western Oklahoma State College;WY,Sweetwater,41.5910,-109.2371,y11,Western Wyoming Community College;CO,Gunnison,38.5499,-106.9191,y11,Western Colorado University;CT,Western Connecticut,41.4004,-73.4443,y11,Western Connecticut State University;MO,Buchanan,39.7575,-94.7856,y11,Missouri Western State University;NC,Jackson,35.3090,-83.1863,y14,Western Carolina University;OK,Jackson,34.6690,-99.3370,y11,Western Oklahoma State College;WY,Sweetwater,41.5910,-109.2371,y11,Western Wyoming Community College;CO,Gunnison,38.5499,-106.9191,y11,Western Colorado University;CT,Western Connecticut,41.4004,-73.4443,y11,Western Connecticut State University;MO,Buchanan,39.7575,-94.7856,y11,Missouri Western State University;NC,Jackson,35.3090,-83.1863,y14,Western Carolina University;OK,Jackson,34.6690,-99.3370,y11,Western Oklahoma State College;WY,Sweetwater,41.5910,-109.2371,y11,Western Wyoming Community College;CO,Gunnison,38.5499,-106.9191,y11,Western Colorado University;CT,Western Connecticut,41.4004,-73.4443,y11,Western Connecticut State University;MO,Buchanan,39.7575,-94.7856,y11,Missouri Western State University;NC,Jackson,35.3090,-83.1863,y14,Western Carolina University;OK,Jackson,34.6690,-99.3370,y11,Western Oklahoma State College;WY,Sweetwater,41.5910,-109.2371,y11,Western Wyoming Community College
 Western Acres|AR,Pulaski,34.8268,-92.2182,0;IN,Porter,41.5992,-87.0836,0;UT,Salt Lake,40.6947,-111.9841,0
 Western Addition|CA,San Francisco,37.7852,-122.4469,0
 Western Charm|UT,Salt Lake,40.5027,-111.9441,0
@@ -1866,7 +1866,7 @@ Westonia|MS,Hancock,30.3016,-89.5834,x
 Westons Iroquois Beach|MI,Chippewa,46.4859,-84.6726,0
 Westons Mills|NJ,Middlesex,40.4854,-74.4124,0;NY,Cattaraugus,42.0623,-78.3772,0
 Westor|AR,Lee,34.8409,-90.8637,0
-Westover|AL,Shelby,33.3496,-86.5358,11;AR,Mississippi,35.5212,-90.2134,0;AR,Phillips,34.3879,-90.6654,0;GA,DeKalb,33.9465,-84.3016,0;GA,Dougherty,31.5893,-84.2113,0;GA,Richmond,33.3949,-81.9904,0;IN,Marion,39.8995,-86.2275,0;LA,West Baton Rouge,30.4910,-91.2746,0;MD,Cecil,39.6001,-75.9369,0;MD,Somerset,38.1240,-75.7063,0;MO,Crawford,37.9225,-91.2279,0;MS,Lamar,31.3349,-89.3592,0;NC,Davidson,35.8310,-80.2598,0;NC,Iredell,35.7896,-80.9473,0;NC,Wake,35.7910,-78.7153,0;NC,Washington,35.9041,-76.6769,0;NC,Wayne,35.4043,-78.0358,0;NY,Broome,42.1159,-75.9755,0;PA,Clearfield,40.7503,-78.6709,8;SC,Greenwood,34.1868,-82.2068,0;SD,Jones,43.7478,-100.6662,0;TN,Madison,35.6109,-88.8767,0;TN,Washington,36.3196,-82.4129,0;TX,Baylor,33.4973,-99.0178,0;VA,Arlington,38.8871,-77.1394,0;VA,Charles City,37.3118,-77.1500,0;VA,Chesapeake (city),36.7751,-76.2694,0;VA,Culpeper,38.4821,-78.0206,0;WV,Monongalia,39.6345,-79.9698,12
+Westover|AL,Shelby,33.3496,-86.5358,11;AR,Mississippi,35.5212,-90.2134,0;AR,Phillips,34.3879,-90.6654,0;GA,DeKalb,33.9465,-84.3016,0;GA,Dougherty,31.5893,-84.2113,0;GA,Richmond,33.3949,-81.9904,0;IN,Marion,39.8995,-86.2275,0;LA,West Baton Rouge,30.4910,-91.2746,0;MD,Cecil,39.6001,-75.9369,0;MD,Somerset,38.1240,-75.7063,0;MO,Crawford,37.9225,-91.2279,0;MS,Lamar,31.3349,-89.3592,0;NC,Davidson,35.8310,-80.2598,0;NC,Iredell,35.7896,-80.9473,0;NC,Wake,35.7910,-78.7153,0;NC,Washington,35.9041,-76.6769,0;NC,Wayne,35.4043,-78.0358,0;NY,Broome,42.1159,-75.9755,0;PA,Clearfield,40.7503,-78.6709,8;SC,Greenwood,34.1868,-82.2068,0;SD,Jones,43.7478,-100.6662,0;TN,Madison,35.6109,-88.8767,0;TN,Washington,36.3196,-82.4129,0;TX,Baylor,33.4973,-99.0178,0;VA,Arlington,38.8871,-77.1394,0;VA,Charles City,37.3118,-77.1500,0;VA,Chesapeake (city),36.7751,-76.2694,0;VA,Culpeper,38.4821,-78.0206,0;WV,Monongalia,39.6345,-79.9698,12;VA,Arlington,38.8845,-77.1360,z9;VA,Arlington,38.8845,-77.1360,z9;VA,Arlington,38.8845,-77.1360,z9
 Westover Acres|SC,Lexington,34.0040,-81.0943,0
 Westover Club|PA,Montgomery,40.1220,-75.3886,0
 Westover Farms|PA,Chester,39.9517,-75.5181,0
@@ -1887,7 +1887,7 @@ Westphalia Estates|MD,Prince George's,38.8446,-76.8375,0
 Westplains|CO,Logan,40.8647,-103.4977,0;KY,Graves,36.8253,-88.5948,0
 Westpoint|IN,Tippecanoe,40.3450,-87.0431,0;TN,Lawrence,35.1331,-87.5336,9
 Westpointe|UT,Salt Lake,40.7986,-111.9466,0
-Westport|CA,Mendocino,39.6357,-123.7831,0;CT,Western Connecticut,41.1415,-73.3579,0;GA,Columbia,33.5571,-82.0693,0;IL,Lawrence,38.6856,-87.5397,0;IL,Lawrence,38.8273,-87.7598,0;IN,Decatur,39.1759,-85.5730,10;KY,Oldham,38.4790,-85.4750,9;LA,Rapides,30.9646,-92.7974,0;MD,Baltimore (city),39.2621,-76.6355,0;ME,Lincoln,43.8992,-69.7084,0;MN,Pope,45.7150,-95.1673,6;MO,Jackson,39.0544,-94.5802,0;NC,Lincoln,35.5012,-80.9787,11;NH,Cheshire,42.8417,-72.3476,0;NY,Essex,44.1839,-73.4357,11;OK,Pawnee,36.2190,-96.3247,9;OR,Clatsop,46.1326,-123.3748,9;PA,Clinton,41.3017,-77.8403,0;SD,Brown,45.6489,-98.4970,6;TN,Carroll,35.8965,-88.3173,0;WA,Grays Harbor,46.8901,-124.1041,11;WI,Richland,43.2050,-90.6412,0
+Westport|CA,Mendocino,39.6357,-123.7831,0;CT,Western Connecticut,41.1415,-73.3579,0;GA,Columbia,33.5571,-82.0693,0;IL,Lawrence,38.6856,-87.5397,0;IL,Lawrence,38.8273,-87.7598,0;IN,Decatur,39.1759,-85.5730,10;KY,Oldham,38.4790,-85.4750,9;LA,Rapides,30.9646,-92.7974,0;MD,Baltimore (city),39.2621,-76.6355,0;ME,Lincoln,43.8992,-69.7084,0;MN,Pope,45.7150,-95.1673,6;MO,Jackson,39.0544,-94.5802,0;NC,Lincoln,35.5012,-80.9787,11;NH,Cheshire,42.8417,-72.3476,0;NY,Essex,44.1839,-73.4357,11;OK,Pawnee,36.2190,-96.3247,9;OR,Clatsop,46.1326,-123.3748,9;PA,Clinton,41.3017,-77.8403,0;SD,Brown,45.6489,-98.4970,6;TN,Carroll,35.8965,-88.3173,0;WA,Grays Harbor,46.8901,-124.1041,11;WI,Richland,43.2050,-90.6412,0;NY,Essex,44.1787,-73.4377,z9;NY,Essex,44.1787,-73.4377,z9;NY,Essex,44.1787,-73.4377,z9
 Westport Factory|MA,Bristol,41.6390,-71.0495,0
 Westport Point|MA,Bristol,41.5223,-71.0745,0
 Westport Village|CT,Western Connecticut,41.1434,-73.3603,10
@@ -2044,3 +2044,114 @@ Weymouth Landing|MA,Norfolk,42.2234,-70.9620,0
 Weymouth Town|MA,Norfolk,42.2073,-70.9437,16
 Weys Corners|NY,Dutchess,41.9579,-73.8935,0
 Wezel|CO,Lincoln,38.7983,-103.4547,x
+Western University of Health Sciences|CA,Los Angeles,34.0581,-117.7477,y11;CA,Los Angeles,34.0581,-117.7477,y11;CA,Los Angeles,34.0581,-117.7477,y11;CA,Los Angeles,34.0581,-117.7477,y11
+WesternU|CA,Los Angeles,34.0581,-117.7477,y11,Western University of Health Sciences;CA,Los Angeles,34.0581,-117.7477,y11,Western University of Health Sciences;CA,Los Angeles,34.0581,-117.7477,y11,Western University of Health Sciences;CA,Los Angeles,34.0581,-117.7477,y11,Western University of Health Sciences
+West Los Angeles College|CA,Los Angeles,34.0045,-118.3867,y13;CA,Los Angeles,34.0045,-118.3867,y13;CA,Los Angeles,34.0045,-118.3867,y13;CA,Los Angeles,34.0045,-118.3867,y13
+West LA College|CA,Los Angeles,34.0045,-118.3867,y13,West Los Angeles College;CA,Los Angeles,34.0045,-118.3867,y13,West Los Angeles College;CA,Los Angeles,34.0045,-118.3867,y13,West Los Angeles College;CA,Los Angeles,34.0045,-118.3867,y13,West Los Angeles College
+West LA|CA,Los Angeles,34.0045,-118.3867,y13,West Los Angeles College;CA,Los Angeles,34.0045,-118.3867,y13,West Los Angeles College;CA,Los Angeles,34.0045,-118.3867,y13,West Los Angeles College;CA,Los Angeles,34.0045,-118.3867,y13,West Los Angeles College
+West Valley College|CA,Santa Clara,37.2640,-122.0083,y13;CA,Santa Clara,37.2640,-122.0083,y13;CA,Santa Clara,37.2640,-122.0083,y13;CA,Santa Clara,37.2640,-122.0083,y13
+Westminster Theological Seminary in California|CA,San Diego,33.1214,-117.0464,y8;CA,San Diego,33.1214,-117.0464,y8;CA,San Diego,33.1214,-117.0464,y8;CA,San Diego,33.1214,-117.0464,y8
+Westminster Seminary California|CA,San Diego,33.1214,-117.0464,y8,Westminster Theological Seminary in California;CA,San Diego,33.1214,-117.0464,y8,Westminster Theological Seminary in California;CA,San Diego,33.1214,-117.0464,y8,Westminster Theological Seminary in California;CA,San Diego,33.1214,-117.0464,y8,Westminster Theological Seminary in California
+Westmont College|CA,Santa Barbara,34.4502,-119.6625,y11;CA,Santa Barbara,34.4502,-119.6625,y11;CA,Santa Barbara,34.4502,-119.6625,y11;CA,Santa Barbara,34.4502,-119.6625,y11
+Western Colorado University|CO,Gunnison,38.5499,-106.9191,y11;CO,Gunnison,38.5499,-106.9191,y11;CO,Gunnison,38.5499,-106.9191,y11;CO,Gunnison,38.5499,-106.9191,y11
+Wesleyan University|CT,Lower Connecticut River Valley,41.5547,-72.6571,y11;CT,Lower Connecticut River Valley,41.5547,-72.6571,y11;CT,Lower Connecticut River Valley,41.5547,-72.6571,y11;CT,Lower Connecticut River Valley,41.5547,-72.6571,y11
+Western Connecticut State University|CT,Western Connecticut,41.4004,-73.4443,y11;CT,Western Connecticut,41.4004,-73.4443,y11;CT,Western Connecticut,41.4004,-73.4443,y11;CT,Western Connecticut,41.4004,-73.4443,y11
+Wesley Theological Seminary|DC,District of Columbia,38.9396,-77.0900,y8;DC,District of Columbia,38.9396,-77.0900,y8;DC,District of Columbia,38.9396,-77.0900,y8;DC,District of Columbia,38.9396,-77.0900,y8
+Webber International University|FL,Polk,27.8388,-81.5323,y8;FL,Polk,27.8388,-81.5323,y8;FL,Polk,27.8388,-81.5323,y8;FL,Polk,27.8388,-81.5323,y8
+West Georgia Technical College|GA,Haralson,33.6917,-85.1837,y13;GA,Haralson,33.6917,-85.1837,y13;GA,Haralson,33.6917,-85.1837,y13;GA,Haralson,33.6917,-85.1837,y13
+Wesleyan College|GA,Bibb,32.8760,-83.7154,y8;GA,Bibb,32.8760,-83.7154,y8;GA,Bibb,32.8760,-83.7154,y8;GA,Bibb,32.8760,-83.7154,y8
+Western Illinois University|IL,McDonough,40.4681,-90.6869,y13;IL,McDonough,40.4681,-90.6869,y13;IL,McDonough,40.4681,-90.6869,y13;IL,McDonough,40.4681,-90.6869,y13
+Western Iowa Tech Community College|IA,Woodbury,42.4830,-96.3489,y13;IA,Woodbury,42.4830,-96.3489,y13;IA,Woodbury,42.4830,-96.3489,y13;IA,Woodbury,42.4830,-96.3489,y13
+West Kentucky Community and Technical College|KY,McCracken,37.0541,-88.6588,y13;KY,McCracken,37.0541,-88.6588,y13;KY,McCracken,37.0541,-88.6588,y13;KY,McCracken,37.0541,-88.6588,y13
+Western Kentucky University|KY,Warren,36.9850,-86.4568,y14;KY,Warren,36.9850,-86.4568,y14;KY,Warren,36.9850,-86.4568,y14;KY,Warren,36.9850,-86.4568,y14
+Wellesley College|MA,Norfolk,42.2916,-71.3066,y11;MA,Norfolk,42.2916,-71.3066,y11;MA,Norfolk,42.2916,-71.3066,y11;MA,Norfolk,42.2916,-71.3066,y11
+Wentworth Institute of Technology|MA,Suffolk,42.3366,-71.0950,y11;MA,Suffolk,42.3366,-71.0950,y11;MA,Suffolk,42.3366,-71.0950,y11;MA,Suffolk,42.3366,-71.0950,y11
+Wentworth School of Architecture and Design|MA,Suffolk,42.3366,-71.0950,y11,Wentworth Institute of Technology;MA,Suffolk,42.3366,-71.0950,y11,Wentworth Institute of Technology;MA,Suffolk,42.3366,-71.0950,y11,Wentworth Institute of Technology;MA,Suffolk,42.3366,-71.0950,y11,Wentworth Institute of Technology
+Wentworth School of Engineering|MA,Suffolk,42.3366,-71.0950,y11,Wentworth Institute of Technology;MA,Suffolk,42.3366,-71.0950,y11,Wentworth Institute of Technology;MA,Suffolk,42.3366,-71.0950,y11,Wentworth Institute of Technology;MA,Suffolk,42.3366,-71.0950,y11,Wentworth Institute of Technology
+Wentworth School of Computing and Data Science|MA,Suffolk,42.3366,-71.0950,y11,Wentworth Institute of Technology;MA,Suffolk,42.3366,-71.0950,y11,Wentworth Institute of Technology;MA,Suffolk,42.3366,-71.0950,y11,Wentworth Institute of Technology;MA,Suffolk,42.3366,-71.0950,y11,Wentworth Institute of Technology
+Wentworth Fenway|MA,Suffolk,42.3366,-71.0950,y11,Wentworth Institute of Technology;MA,Suffolk,42.3366,-71.0950,y11,Wentworth Institute of Technology;MA,Suffolk,42.3366,-71.0950,y11,Wentworth Institute of Technology;MA,Suffolk,42.3366,-71.0950,y11,Wentworth Institute of Technology
+Wentworth Boston|MA,Suffolk,42.3366,-71.0950,y11,Wentworth Institute of Technology;MA,Suffolk,42.3366,-71.0950,y11,Wentworth Institute of Technology;MA,Suffolk,42.3366,-71.0950,y11,Wentworth Institute of Technology;MA,Suffolk,42.3366,-71.0950,y11,Wentworth Institute of Technology
+Wentworth ABET|MA,Suffolk,42.3366,-71.0950,y11,Wentworth Institute of Technology;MA,Suffolk,42.3366,-71.0950,y11,Wentworth Institute of Technology;MA,Suffolk,42.3366,-71.0950,y11,Wentworth Institute of Technology;MA,Suffolk,42.3366,-71.0950,y11,Wentworth Institute of Technology
+Wentworth NAAB|MA,Suffolk,42.3366,-71.0950,y11,Wentworth Institute of Technology;MA,Suffolk,42.3366,-71.0950,y11,Wentworth Institute of Technology;MA,Suffolk,42.3366,-71.0950,y11,Wentworth Institute of Technology;MA,Suffolk,42.3366,-71.0950,y11,Wentworth Institute of Technology
+Western New England University|MA,Hampden,42.1150,-72.5205,y11;MA,Hampden,42.1150,-72.5205,y11;MA,Hampden,42.1150,-72.5205,y11;MA,Hampden,42.1150,-72.5205,y11
+Westfield State University|MA,Hampden,42.1327,-72.7965,y11;MA,Hampden,42.1327,-72.7965,y11;MA,Hampden,42.1327,-72.7965,y11;MA,Hampden,42.1327,-72.7965,y11
+West Shore Community College|MI,Mason,44.0085,-86.3361,y11;MI,Mason,44.0085,-86.3361,y11;MI,Mason,44.0085,-86.3361,y11;MI,Mason,44.0085,-86.3361,y11
+Western Michigan University|MI,Kalamazoo,42.2822,-85.6138,y14;MI,Kalamazoo,42.2822,-85.6138,y14;MI,Kalamazoo,42.2822,-85.6138,y14;MI,Kalamazoo,42.2822,-85.6138,y14
+Western Theological Seminary|MI,Ottawa,42.7862,-86.1032,y8;MI,Ottawa,42.7862,-86.1032,y8;MI,Ottawa,42.7862,-86.1032,y8;MI,Ottawa,42.7862,-86.1032,y8
+Wesley Biblical Seminary|MS,Hinds,32.4001,-90.1114,y8;MS,Hinds,32.4001,-90.1114,y8;MS,Hinds,32.4001,-90.1114,y8;MS,Hinds,32.4001,-90.1114,y8
+Webster University|MO,St. Louis,38.5889,-90.3452,y13;MO,St. Louis,38.5889,-90.3452,y13;MO,St. Louis,38.5889,-90.3452,y13;MO,St. Louis,38.5889,-90.3452,y13
+Westminster College|MO,Callaway,38.8494,-91.9553,y8;PA,Lawrence,41.1193,-80.3310,y11;MO,Callaway,38.8494,-91.9553,y8;PA,Lawrence,41.1193,-80.3310,y11;MO,Callaway,38.8494,-91.9553,y8;PA,Lawrence,41.1193,-80.3310,y11;MO,Callaway,38.8494,-91.9553,y8;PA,Lawrence,41.1193,-80.3310,y11
+Western Montana College|MT,Beaverhead,45.2083,-112.6393,y11,University of Montana at Western;MT,Beaverhead,45.2083,-112.6393,y11,University of Montana at Western;MT,Beaverhead,45.2083,-112.6393,y11,University of Montana at Western;MT,Beaverhead,45.2083,-112.6393,y11,University of Montana at Western
+Western Nebraska Community College|NE,Scotts Bluff,41.8757,-103.6425,y11;NE,Scotts Bluff,41.8757,-103.6425,y11;NE,Scotts Bluff,41.8757,-103.6425,y11;NE,Scotts Bluff,41.8757,-103.6425,y11
+Western Nevada College|NV,Carson City (city),39.1862,-119.7904,y11;NV,Carson City (city),39.1862,-119.7904,y11;NV,Carson City (city),39.1862,-119.7904,y11;NV,Carson City (city),39.1862,-119.7904,y11
+Western New Mexico University|NM,Grant,32.7767,-108.2833,y11;NM,Grant,32.7767,-108.2833,y11;NM,Grant,32.7767,-108.2833,y11;NM,Grant,32.7767,-108.2833,y11
+Weill Medical College of Cornell University|NY,New York,40.7647,-73.9548,y11;NY,New York,40.7647,-73.9548,y11;NY,New York,40.7647,-73.9548,y11;NY,New York,40.7647,-73.9548,y11
+Weill Cornell Medical College|NY,New York,40.7647,-73.9548,y11,Weill Medical College of Cornell University;NY,New York,40.7647,-73.9548,y11,Weill Medical College of Cornell University;NY,New York,40.7647,-73.9548,y11,Weill Medical College of Cornell University;NY,New York,40.7647,-73.9548,y11,Weill Medical College of Cornell University
+Weill Medical College|NY,New York,40.7647,-73.9548,y11,Weill Medical College of Cornell University;NY,New York,40.7647,-73.9548,y11,Weill Medical College of Cornell University;NY,New York,40.7647,-73.9548,y11,Weill Medical College of Cornell University;NY,New York,40.7647,-73.9548,y11,Weill Medical College of Cornell University
+Webb Institute|NY,Nassau,40.8844,-73.6449,y8;NY,Nassau,40.8844,-73.6449,y8;NY,Nassau,40.8844,-73.6449,y8;NY,Nassau,40.8844,-73.6449,y8
+Western Piedmont Community College|NC,Burke,35.7229,-81.6873,y11;NC,Burke,35.7229,-81.6873,y11;NC,Burke,35.7229,-81.6873,y11;NC,Burke,35.7229,-81.6873,y11
+Western Carolina University|NC,Jackson,35.3090,-83.1863,y14;NC,Jackson,35.3090,-83.1863,y14;NC,Jackson,35.3090,-83.1863,y14;NC,Jackson,35.3090,-83.1863,y14
+Western Oklahoma State College|OK,Jackson,34.6690,-99.3370,y11;OK,Jackson,34.6690,-99.3370,y11;OK,Jackson,34.6690,-99.3370,y11;OK,Jackson,34.6690,-99.3370,y11
+Western Seminary|OR,Multnomah,45.5121,-122.6064,y8;OR,Multnomah,45.5121,-122.6064,y8;OR,Multnomah,45.5121,-122.6064,y8;OR,Multnomah,45.5121,-122.6064,y8
+Western Seminary-San JoseWestern Seminary-Portland|OR,Multnomah,45.5121,-122.6064,y8,Western Seminary;OR,Multnomah,45.5121,-122.6064,y8,Western Seminary;OR,Multnomah,45.5121,-122.6064,y8,Western Seminary;OR,Multnomah,45.5121,-122.6064,y8,Western Seminary
+Western Oregon University|OR,Polk,44.8522,-123.2383,y11;OR,Polk,44.8522,-123.2383,y11;OR,Polk,44.8522,-123.2383,y11;OR,Polk,44.8522,-123.2383,y11
+Western Oregon State College|OR,Polk,44.8522,-123.2383,y11,Western Oregon University;OR,Polk,44.8522,-123.2383,y11,Western Oregon University;OR,Polk,44.8522,-123.2383,y11,Western Oregon University;OR,Polk,44.8522,-123.2383,y11,Western Oregon University
+Western States Chiropractic College|OR,Multnomah,45.5365,-122.5806,y8,University of Western States;OR,Multnomah,45.5365,-122.5806,y8,University of Western States;OR,Multnomah,45.5365,-122.5806,y8,University of Western States;OR,Multnomah,45.5365,-122.5806,y8,University of Western States
+West Chester University of Pennsylvania|PA,Chester,39.9534,-75.5981,y14;PA,Chester,39.9534,-75.5981,y14;PA,Chester,39.9534,-75.5981,y14;PA,Chester,39.9534,-75.5981,y14
+Westminster Theological Seminary|PA,Montgomery,40.0981,-75.1763,y11;PA,Montgomery,40.0981,-75.1763,y11;PA,Montgomery,40.0981,-75.1763,y11;PA,Montgomery,40.0981,-75.1763,y11
+Westmoreland County Community College|PA,Westmoreland,40.2343,-79.5649,y11;PA,Westmoreland,40.2343,-79.5649,y11;PA,Westmoreland,40.2343,-79.5649,y11;PA,Westmoreland,40.2343,-79.5649,y11
+Westmoreland College|PA,Westmoreland,40.2343,-79.5649,y11,Westmoreland County Community College;PA,Westmoreland,40.2343,-79.5649,y11,Westmoreland County Community College;PA,Westmoreland,40.2343,-79.5649,y11,Westmoreland County Community College;PA,Westmoreland,40.2343,-79.5649,y11,Westmoreland County Community College
+Western Dakota Technical College|SD,Pennington,44.0766,-103.1795,y11;SD,Pennington,44.0766,-103.1795,y11;SD,Pennington,44.0766,-103.1795,y11;SD,Pennington,44.0766,-103.1795,y11
+Western Dakota Tech|SD,Pennington,44.0766,-103.1795,y11,Western Dakota Technical College;SD,Pennington,44.0766,-103.1795,y11,Western Dakota Technical College;SD,Pennington,44.0766,-103.1795,y11,Western Dakota Technical College;SD,Pennington,44.0766,-103.1795,y11,Western Dakota Technical College
+Welch College|TN,Sumner,36.3672,-86.5492,y8;TN,Sumner,36.3672,-86.5492,y8;TN,Sumner,36.3672,-86.5492,y8;TN,Sumner,36.3672,-86.5492,y8
+Weatherford College|TX,Parker,32.7413,-97.7926,y13;TX,Parker,32.7413,-97.7926,y13;TX,Parker,32.7413,-97.7926,y13;TX,Parker,32.7413,-97.7926,y13
+West Texas A & M University|TX,Randall,34.9828,-101.9147,y13;TX,Randall,34.9828,-101.9147,y13;TX,Randall,34.9828,-101.9147,y13;TX,Randall,34.9828,-101.9147,y13
+Western Texas College|TX,Scurry,32.6785,-100.9149,y11;TX,Scurry,32.6785,-100.9149,y11;TX,Scurry,32.6785,-100.9149,y11;TX,Scurry,32.6785,-100.9149,y11
+Weber State University|UT,Weber,41.1926,-111.9448,y15;UT,Weber,41.1926,-111.9448,y15;UT,Weber,41.1926,-111.9448,y15;UT,Weber,41.1926,-111.9448,y15
+Westminster University|UT,Salt Lake,40.7308,-111.8558,y11;UT,Salt Lake,40.7308,-111.8558,y11;UT,Salt Lake,40.7308,-111.8558,y11;UT,Salt Lake,40.7308,-111.8558,y11
+Westminster College Salt Lake|UT,Salt Lake,40.7308,-111.8558,y11,Westminster University;UT,Salt Lake,40.7308,-111.8558,y11,Westminster University;UT,Salt Lake,40.7308,-111.8558,y11,Westminster University;UT,Salt Lake,40.7308,-111.8558,y11,Westminster University
+Westminster College Salt Lake City|UT,Salt Lake,40.7308,-111.8558,y11,Westminster University;UT,Salt Lake,40.7308,-111.8558,y11,Westminster University;UT,Salt Lake,40.7308,-111.8558,y11,Westminster University;UT,Salt Lake,40.7308,-111.8558,y11,Westminster University
+Westminster College Salt Lake City Utah|UT,Salt Lake,40.7308,-111.8558,y11,Westminster University;UT,Salt Lake,40.7308,-111.8558,y11,Westminster University;UT,Salt Lake,40.7308,-111.8558,y11,Westminster University;UT,Salt Lake,40.7308,-111.8558,y11,Westminster University
+Westminster College of Salt Lake|UT,Salt Lake,40.7308,-111.8558,y11,Westminster University;UT,Salt Lake,40.7308,-111.8558,y11,Westminster University;UT,Salt Lake,40.7308,-111.8558,y11,Westminster University;UT,Salt Lake,40.7308,-111.8558,y11,Westminster University
+Westminster College of Salt Lake City|UT,Salt Lake,40.7308,-111.8558,y11,Westminster University;UT,Salt Lake,40.7308,-111.8558,y11,Westminster University;UT,Salt Lake,40.7308,-111.8558,y11,Westminster University;UT,Salt Lake,40.7308,-111.8558,y11,Westminster University
+Westminster College of Salt Lake City Utah|UT,Salt Lake,40.7308,-111.8558,y11,Westminster University;UT,Salt Lake,40.7308,-111.8558,y11,Westminster University;UT,Salt Lake,40.7308,-111.8558,y11,Westminster University;UT,Salt Lake,40.7308,-111.8558,y11,Westminster University
+Westminster Griffins|UT,Salt Lake,40.7308,-111.8558,y11,Westminster University;UT,Salt Lake,40.7308,-111.8558,y11,Westminster University;UT,Salt Lake,40.7308,-111.8558,y11,Westminster University;UT,Salt Lake,40.7308,-111.8558,y11,Westminster University
+Wenatchee Valley College|WA,Chelan,47.4312,-120.3372,y11;WA,Chelan,47.4312,-120.3372,y11;WA,Chelan,47.4312,-120.3372,y11;WA,Chelan,47.4312,-120.3372,y11
+Western Washington University|WA,Whatcom,48.7378,-122.4857,y14;WA,Whatcom,48.7378,-122.4857,y14;WA,Whatcom,48.7378,-122.4857,y14;WA,Whatcom,48.7378,-122.4857,y14
+West Virginia University at Parkersburg|WV,Wood,39.2164,-81.5062,y11;WV,Wood,39.2164,-81.5062,y11;WV,Wood,39.2164,-81.5062,y11;WV,Wood,39.2164,-81.5062,y11
+West Virginia School of Osteopathic Medicine|WV,Greenbrier,37.8043,-80.4378,y8;WV,Greenbrier,37.8043,-80.4378,y8;WV,Greenbrier,37.8043,-80.4378,y8;WV,Greenbrier,37.8043,-80.4378,y8
+West Virginia State University|WV,Kanawha,38.3805,-81.7650,y11;WV,Kanawha,38.3805,-81.7650,y11;WV,Kanawha,38.3805,-81.7650,y11;WV,Kanawha,38.3805,-81.7650,y11
+West Liberty University|WV,Ohio,40.1644,-80.6023,y11;WV,Ohio,40.1644,-80.6023,y11;WV,Ohio,40.1644,-80.6023,y11;WV,Ohio,40.1644,-80.6023,y11
+West Virginia University Institute of Technology|WV,Raleigh,37.7759,-81.1841,y11;WV,Raleigh,37.7759,-81.1841,y11;WV,Raleigh,37.7759,-81.1841,y11;WV,Raleigh,37.7759,-81.1841,y11
+West Virginia University Tech|WV,Raleigh,37.7759,-81.1841,y11,West Virginia University Institute of Technology;WV,Raleigh,37.7759,-81.1841,y11,West Virginia University Institute of Technology;WV,Raleigh,37.7759,-81.1841,y11,West Virginia University Institute of Technology;WV,Raleigh,37.7759,-81.1841,y11,West Virginia University Institute of Technology
+West Virginia Wesleyan College|WV,Upshur,38.9907,-80.2190,y11;WV,Upshur,38.9907,-80.2190,y11;WV,Upshur,38.9907,-80.2190,y11;WV,Upshur,38.9907,-80.2190,y11
+West Virginia Northern Community College|WV,Ohio,40.0633,-80.7213,y11;WV,Ohio,40.0633,-80.7213,y11;WV,Ohio,40.0633,-80.7213,y11;WV,Ohio,40.0633,-80.7213,y11
+West Virginia University|WV,Monongalia,39.6344,-79.9544,y15;WV,Monongalia,39.6344,-79.9544,y15;WV,Monongalia,39.6344,-79.9544,y15;WV,Monongalia,39.6344,-79.9544,y15
+Western Technical College|WI,La Crosse,43.8153,-91.2462,y11;WI,La Crosse,43.8153,-91.2462,y11;WI,La Crosse,43.8153,-91.2462,y11;WI,La Crosse,43.8153,-91.2462,y11
+Western Wisconsin Technical College|WI,La Crosse,43.8153,-91.2462,y11,Western Technical College;WI,La Crosse,43.8153,-91.2462,y11,Western Technical College;WI,La Crosse,43.8153,-91.2462,y11,Western Technical College;WI,La Crosse,43.8153,-91.2462,y11,Western Technical College
+Western Wyoming Community College|WY,Sweetwater,41.5910,-109.2371,y11;WY,Sweetwater,41.5910,-109.2371,y11;WY,Sweetwater,41.5910,-109.2371,y11;WY,Sweetwater,41.5910,-109.2371,y11
+Western Wyoming College|WY,Sweetwater,41.5910,-109.2371,y11,Western Wyoming Community College;WY,Sweetwater,41.5910,-109.2371,y11,Western Wyoming Community College;WY,Sweetwater,41.5910,-109.2371,y11,Western Wyoming Community College;WY,Sweetwater,41.5910,-109.2371,y11,Western Wyoming Community College
+Western Governors University|UT,Salt Lake,40.6848,-111.8698,y15;UT,Salt Lake,40.6848,-111.8698,y15;UT,Salt Lake,40.6848,-111.8698,y15;UT,Salt Lake,40.6848,-111.8698,y15
+WETCC|MN,Mahnomen,47.3175,-95.9531,y8,White Earth Tribal and Community College;MN,Mahnomen,47.3175,-95.9531,y8,White Earth Tribal and Community College;MN,Mahnomen,47.3175,-95.9531,y8,White Earth Tribal and Community College;MN,Mahnomen,47.3175,-95.9531,y8,White Earth Tribal and Community College
+Western Michigan University School of Medicine|MI,Kalamazoo,42.2896,-85.5794,y8,Western Michigan University Homer Stryker M.D. School of Medicine;MI,Kalamazoo,42.2896,-85.5794,y8,Western Michigan University Homer Stryker M.D. School of Medicine;MI,Kalamazoo,42.2896,-85.5794,y8,Western Michigan University Homer Stryker M.D. School of Medicine;MI,Kalamazoo,42.2896,-85.5794,y8,Western Michigan University Homer Stryker M.D. School of Medicine
+West Asheville End of Car Line|NC,Buncombe,35.5783,-82.5940,z9;NC,Buncombe,35.5783,-82.5940,z9;NC,Buncombe,35.5783,-82.5940,z9;NC,Buncombe,35.5783,-82.5940,z9
+West Asheville-Aycock School|NC,Buncombe,35.5784,-82.5814,z9;NC,Buncombe,35.5784,-82.5814,z9;NC,Buncombe,35.5784,-82.5814,z9;NC,Buncombe,35.5784,-82.5814,z9
+West End Cemeteries|NC,Durham,35.9926,-78.9196,z9;NC,Durham,35.9926,-78.9196,z9;NC,Durham,35.9926,-78.9196,z9;NC,Durham,35.9926,-78.9196,z9
+West Selma|NC,Johnston,35.5387,-78.2865,z9;NC,Johnston,35.5387,-78.2865,z9;NC,Johnston,35.5387,-78.2865,z9;NC,Johnston,35.5387,-78.2865,z9
+Westbrook-Ardmore|NC,New Hanover,34.2329,-77.9271,z9;NC,New Hanover,34.2329,-77.9271,z9;NC,New Hanover,34.2329,-77.9271,z9;NC,New Hanover,34.2329,-77.9271,z9
+West Chapel Hill|NC,Orange,35.9073,-79.0569,z9;NC,Orange,35.9073,-79.0569,z9;NC,Orange,35.9073,-79.0569,z9;NC,Orange,35.9073,-79.0569,z9
+West Badin|NC,Stanly,35.4101,-80.1241,z9;NC,Stanly,35.4101,-80.1241,z9;NC,Stanly,35.4101,-80.1241,z9;NC,Stanly,35.4101,-80.1241,z9
+West Chelsea|NY,New York,40.7512,-74.0054,z9;NY,New York,40.7512,-74.0054,z9;NY,New York,40.7512,-74.0054,z9;NY,New York,40.7512,-74.0054,z9
+West End - Collegiate|NY,New York,40.7829,-73.9832,z9;NY,New York,40.7829,-73.9832,z9;NY,New York,40.7829,-73.9832,z9;NY,New York,40.7829,-73.9832,z9
+West Los Angeles Veterans Affairs|CA,Los Angeles,34.0591,-118.4580,z9;CA,Los Angeles,34.0591,-118.4580,z9;CA,Los Angeles,34.0591,-118.4580,z9
+West Ocala|FL,Marion,29.1882,-82.1461,z9;FL,Marion,29.1882,-82.1461,z9;FL,Marion,29.1882,-82.1461,z9
+Webutuck Agricultural Valley|NY,Dutchess,41.8213,-73.5196,z9;NY,Dutchess,41.8213,-73.5196,z9;NY,Dutchess,41.8213,-73.5196,z9
+West 67th Street Artists' Colony|NY,New York,40.7662,-73.9700,z9;NY,New York,40.7662,-73.9700,z9;NY,New York,40.7662,-73.9700,z9
+West Broadway|NY,Oswego,43.3159,-76.4192,z9;NY,Oswego,43.3159,-76.4192,z9;NY,Oswego,43.3159,-76.4192,z9
+West Harlem|NY,New York,40.8256,-73.9511,z9;NY,New York,40.8256,-73.9511,z9;NY,New York,40.8256,-73.9511,z9
+West Strand|NY,Ulster,41.9177,-73.9833,z9;NY,Ulster,41.9177,-73.9833,z9;NY,Ulster,41.9177,-73.9833,z9
+Westcott-University Neighborhood|NY,Onondaga,43.0377,-76.1207,z9;NY,Onondaga,43.0377,-76.1207,z9;NY,Onondaga,43.0377,-76.1207,z9
+West Broad Street Industrial and|VA,Richmond (city),37.5597,-77.4605,z9;VA,Richmond (city),37.5597,-77.4605,z9;VA,Richmond (city),37.5597,-77.4605,z9
+West Freemason Street Area|VA,Norfolk (city),36.8524,-76.2942,z9;VA,Norfolk (city),36.8524,-76.2942,z9;VA,Norfolk (city),36.8524,-76.2942,z9
+West Radford|VA,Radford (city),37.1338,-80.5744,z9;VA,Radford (city),37.1338,-80.5744,z9;VA,Radford (city),37.1338,-80.5744,z9
+Westmoreland State Park|VA,Westmoreland,38.1632,-76.8666,z9;VA,Westmoreland,38.1632,-76.8666,z9;VA,Westmoreland,38.1632,-76.8666,z9

@@ -70,7 +70,7 @@ Snow Corner|ME,Penobscot,44.8248,-68.8909,0
 Snow Creek|CA,Riverside,33.8900,-116.6842,0;NC,Iredell,35.8887,-80.8809,x;UT,Davis,41.0680,-111.9433,0
 Snow Geese Dunes|NC,Dare,36.1896,-75.7599,0
 Snow Geese South|NC,Dare,36.1893,-75.7596,0
-Snow Hill|AL,Dale,31.4593,-85.4805,0;AL,Wilcox,32.0046,-87.0072,0;AR,Ouachita,33.3879,-92.6540,0;FL,Seminole,28.7033,-81.1145,0;IN,Parke,39.6556,-87.1700,0;IN,Randolph,40.0920,-84.9630,0;MD,Cecil,39.4940,-75.8761,x;MD,Worcester,38.1771,-75.3927,11;NC,Greene,35.4516,-77.6811,11;NC,Perquimans,36.2704,-76.5697,0;NC,Sampson,34.9607,-78.4547,0;NC,Stokes,36.4854,-80.1967,0;NC,Warren,36.4163,-78.1883,0;NJ,Camden,39.8701,-75.0327,0;OH,Butler,39.4014,-84.4669,0;OH,Clinton,39.3506,-83.7202,0;TN,Hamilton,35.1795,-85.0444,0;TX,Collin,33.2559,-96.3841,0;TX,Polk,30.9938,-94.8091,0;TX,San Jacinto,30.7066,-95.2208,0;TX,Upshur,32.7749,-94.7655,0;VA,King and Queen,37.5399,-76.7500,0;VA,Prince William,38.8607,-77.6175,0;WV,Kanawha,38.3248,-81.5715,0;WV,Nicholas,38.1354,-80.7815,0
+Snow Hill|AL,Dale,31.4593,-85.4805,0;AL,Wilcox,32.0046,-87.0072,0;AR,Ouachita,33.3879,-92.6540,0;FL,Seminole,28.7033,-81.1145,0;IN,Parke,39.6556,-87.1700,0;IN,Randolph,40.0920,-84.9630,0;MD,Cecil,39.4940,-75.8761,x;MD,Worcester,38.1771,-75.3927,11;NC,Greene,35.4516,-77.6811,11;NC,Perquimans,36.2704,-76.5697,0;NC,Sampson,34.9607,-78.4547,0;NC,Stokes,36.4854,-80.1967,0;NC,Warren,36.4163,-78.1883,0;NJ,Camden,39.8701,-75.0327,0;OH,Butler,39.4014,-84.4669,0;OH,Clinton,39.3506,-83.7202,0;TN,Hamilton,35.1795,-85.0444,0;TX,Collin,33.2559,-96.3841,0;TX,Polk,30.9938,-94.8091,0;TX,San Jacinto,30.7066,-95.2208,0;TX,Upshur,32.7749,-94.7655,0;VA,King and Queen,37.5399,-76.7500,0;VA,Prince William,38.8607,-77.6175,0;WV,Kanawha,38.3248,-81.5715,0;WV,Nicholas,38.1354,-80.7815,0;NC,Greene,35.4531,-77.6719,z9;NC,Greene,35.4531,-77.6719,z9;NC,Greene,35.4531,-77.6719,z9;NC,Greene,35.4531,-77.6719,z9
 Snow Hill Falls|PA,Monroe,41.1512,-75.2038,0
 Snow Hill Manor|MD,Prince George's,39.0834,-76.8491,0
 Snow Hollow Lake|MO,Iron,37.6289,-90.6854,0
@@ -104,7 +104,7 @@ Snowshoe|MI,Keweenaw,47.2305,-88.2415,0
 Snowshoe Springs|CA,Calaveras,38.2916,-120.2830,0
 Snowslip|MT,Flathead,48.2594,-113.4554,9
 Snowtown|AL,Jefferson,33.6632,-87.0383,0
-Snowville|MI,Marquette,46.4997,-87.8193,0;NH,Carroll,43.9126,-71.0578,0;OH,Meigs,39.1681,-82.0910,0;UT,Box Elder,41.9655,-112.7097,7;VA,Pulaski,37.0326,-80.5612,10
+Snowville|MI,Marquette,46.4997,-87.8193,0;NH,Carroll,43.9126,-71.0578,0;OH,Meigs,39.1681,-82.0910,0;UT,Box Elder,41.9655,-112.7097,7;VA,Pulaski,37.0326,-80.5612,10;VA,Pulaski,37.0342,-80.5621,z9;VA,Pulaski,37.0342,-80.5621,z9;VA,Pulaski,37.0342,-80.5621,z9
 Snuff Ridge|TX,Liberty,30.2947,-95.0863,0
 Snufftown|NY,Orange,41.3231,-74.4302,0;PA,Northumberland,40.8562,-76.5805,0
 Snug Harbor|CT,Western Connecticut,41.4429,-73.4510,0;DE,Sussex,38.6584,-75.5733,0;FL,Martin,27.2025,-80.2212,0;MD,Anne Arundel,38.8365,-76.4958,0;MD,Worcester,38.2940,-75.1327,0;MD,Worcester,38.2940,-75.1332,0;MI,Chippewa,46.5553,-85.0698,0;MI,Ottawa,43.0345,-86.1776,0;NC,Craven,35.0663,-77.0761,0;NC,Perquimans,36.0821,-76.4191,0;NJ,Ocean,39.9918,-74.1440,0;RI,Washington,41.3890,-71.5201,0;SC,Lexington,34.1196,-81.4120,0;SC,Oconee,34.6062,-82.9385,0;VA,Norfolk (city),36.9300,-76.2381,0;WA,Clallam,48.0751,-123.7030,0
@@ -129,3 +129,9 @@ Snydersburg Manor|MD,Carroll,39.6204,-76.8966,0
 Snydersville|PA,Monroe,40.9584,-75.2916,0;PA,Somerset,40.0501,-79.0139,0
 Snydertown|NJ,Hunterdon,40.3987,-74.8338,0;PA,Centre,40.9842,-77.5858,11;PA,Fayette,40.0195,-79.5711,0;PA,Huntingdon,40.3840,-78.0611,0;PA,Northumberland,40.8801,-76.6658,8;PA,Westmoreland,40.1706,-79.5864,0;PA,Westmoreland,40.3206,-79.3489,0
 Snyderville|MI,St. Clair,42.8367,-82.6713,0;NY,Columbia,42.0845,-73.7660,0;OH,Clark,39.9012,-83.9135,0;UT,Summit,40.6944,-111.5438,13
+Snead State Community College|AL,Marshall,34.2015,-86.1699,y11;AL,Marshall,34.2015,-86.1699,y11;AL,Marshall,34.2015,-86.1699,y11;AL,Marshall,34.2015,-86.1699,y11
+SNHU|NH,Merrimack,43.0389,-71.4518,y15,Southern New Hampshire University;NH,Merrimack,43.0389,-71.4518,y15,Southern New Hampshire University;NH,Merrimack,43.0389,-71.4518,y15,Southern New Hampshire University;NH,Merrimack,43.0389,-71.4518,y15,Southern New Hampshire University
+SNU|OK,Oklahoma,35.5133,-97.6295,y11,Southern Nazarene University;OK,Oklahoma,35.5133,-97.6295,y11,Southern Nazarene University;OK,Oklahoma,35.5133,-97.6295,y11,Southern Nazarene University;OK,Oklahoma,35.5133,-97.6295,y11,Southern Nazarene University
+Snow College|UT,Sanpete,39.3602,-111.5830,y13;UT,Sanpete,39.3602,-111.5830,y13;UT,Sanpete,39.3602,-111.5830,y13;UT,Sanpete,39.3602,-111.5830,y13
+SNC|WI,Brown,44.4448,-88.0678,y11,Saint Norbert College;WI,Brown,44.4448,-88.0678,y11,Saint Norbert College;WI,Brown,44.4448,-88.0678,y11,Saint Norbert College;WI,Brown,44.4448,-88.0678,y11,Saint Norbert College
+Snyder Estate Natural Cement|NY,Ulster,41.8475,-74.0949,z9;NY,Ulster,41.8475,-74.0949,z9;NY,Ulster,41.8475,-74.0949,z9

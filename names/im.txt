@@ -40,3 +40,7 @@ Imperial Point|FL,Broward,26.1990,-80.1187,0
 Imperial Valley|TX,Harris,29.9249,-95.4056,0
 Improve|MS,Marion,31.3430,-89.7004,0
 Imrek Acres|OH,Summit,40.9771,-81.4463,0
+Imperial Valley College|CA,Imperial,32.8272,-115.5036,y13;CA,Imperial,32.8272,-115.5036,y13;CA,Imperial,32.8272,-115.5036,y13;CA,Imperial,32.8272,-115.5036,y13
+Immanuel Medical Center School of Radiologic Technology|NE,Douglas,41.3221,-96.0204,y8,CHI Health School of Radiologic Technology;NE,Douglas,41.3221,-96.0204,y8,CHI Health School of Radiologic Technology;NE,Douglas,41.3221,-96.0204,y8,CHI Health School of Radiologic Technology;NE,Douglas,41.3221,-96.0204,y8,CHI Health School of Radiologic Technology
+Immaculata University|PA,Chester,40.0280,-75.5707,y11;PA,Chester,40.0280,-75.5707,y11;PA,Chester,40.0280,-75.5707,y11;PA,Chester,40.0280,-75.5707,y11
+Immaculata Seminary|DC,District of Columbia,38.9455,-77.0810,z9;DC,District of Columbia,38.9455,-77.0810,z9;DC,District of Columbia,38.9455,-77.0810,z9

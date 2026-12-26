@@ -176,13 +176,13 @@ Alcona County|MI,,44.684,-83.129,c
 Alcony|OH,Miami,40.0114,-84.0580,0
 Alcorn|KY,Jackson,37.5615,-84.0488,0;MS,Claiborne,31.8779,-91.1393,0;OK,Kay,36.6131,-97.3931,0
 Alcorn County|MS,,34.881,-88.580,c
-Alcorn State University|MS,Claiborne,31.8792,-91.1406,11
+Alcorn State University|MS,Claiborne,31.8792,-91.1406,11;MS,Claiborne,31.8772,-91.1429,y11;MS,Claiborne,31.8772,-91.1429,y11;MS,Claiborne,31.8772,-91.1429,y11;MS,Claiborne,31.8772,-91.1429,y11
 Alcorns|GA,Laurens,32.4096,-83.1102,0
 Alcot|SC,Lee,34.2507,-80.1801,0
 Alcova|WY,Natrona,42.5522,-106.7164,10
 Alcova Heights|VA,Arlington,38.8646,-77.0972,0
 Alcova Po|WY,Natrona,42.5600,-106.7234,0
-Alcove|NY,Albany,42.4687,-73.9257,0
+Alcove|NY,Albany,42.4687,-73.9257,0;NY,Albany,42.4695,-73.9262,z9;NY,Albany,42.4695,-73.9262,z9;NY,Albany,42.4695,-73.9262,z9
 Alcove Spring|KS,Marshall,39.7608,-96.6781,0
 Alcovy|GA,Newton,33.6398,-83.7868,0
 Alcovy Forest|GA,Gwinnett,33.9612,-83.9160,0
@@ -285,7 +285,7 @@ Alexanders Corner|VA,Hanover,37.5868,-77.2230,0
 Alexanders Mill|GA,Towns,34.9740,-83.8818,0
 Alexanders Store|TX,Shelby,31.6171,-93.9266,0
 Alexanders Village|DE,Kent,39.0719,-75.5215,0
-Alexandria|AL,Calhoun,33.7740,-85.8855,13;IN,Madison,40.2628,-85.6758,12;KY,Campbell,38.9595,-84.3880,13;LA,Rapides,31.3113,-92.4451,15;MN,Douglas,45.8852,-95.3775,14;MO,Clark,40.3595,-91.4554,7;NE,Thayer,40.2453,-97.3892,7;NH,Grafton,43.6115,-71.7929,0;OH,Licking,40.0890,-82.6124,9;OH,Scioto,38.7245,-83.0480,0;PA,Huntingdon,40.5565,-78.0978,9;SD,Hanson,43.6536,-97.7828,9;TN,DeKalb,36.0776,-86.0333,10;VA,Alexandria (city),38.8048,-77.0469,17;VA,Virginia Beach (city),36.7714,-76.1978,0
+Alexandria|AL,Calhoun,33.7740,-85.8855,13;IN,Madison,40.2628,-85.6758,12;KY,Campbell,38.9595,-84.3880,13;LA,Rapides,31.3113,-92.4451,15;MN,Douglas,45.8852,-95.3775,14;MO,Clark,40.3595,-91.4554,7;NE,Thayer,40.2453,-97.3892,7;NH,Grafton,43.6115,-71.7929,0;OH,Licking,40.0890,-82.6124,9;OH,Scioto,38.7245,-83.0480,0;PA,Huntingdon,40.5565,-78.0978,9;SD,Hanson,43.6536,-97.7828,9;TN,DeKalb,36.0776,-86.0333,10;VA,Alexandria (city),38.8048,-77.0469,17;VA,Virginia Beach (city),36.7714,-76.1978,0;VA,Alexandria (city),38.8010,-77.0481,z9;VA,Alexandria (city),38.8010,-77.0481,z9;VA,Alexandria (city),38.8010,-77.0481,z9
 Alexandria Bay|NY,Jefferson,44.3359,-75.9177,10
 Alexandria Center|NY,Jefferson,44.3076,-75.8761,0
 Alexandria Junction|LA,Rapides,31.2910,-92.4435,0
@@ -524,11 +524,11 @@ Allenspark|CO,Boulder,40.1944,-105.5256,13
 Allenstand|NC,Madison,35.9729,-82.7529,0
 Allenstown Elementary School|NH,Merrimack,43.1579,-71.4056,0
 Allensville|IN,Switzerland,38.8731,-85.0202,0;KY,Clark,37.8942,-84.1278,x;KY,Todd,36.7167,-87.0661,10;NC,Person,36.3904,-78.8886,0;OH,Vinton,39.2726,-82.6068,0;PA,Mifflin,40.5359,-77.8169,10;TN,Sevier,35.9126,-83.4871,x;WV,Berkeley,39.5832,-77.9931,0
-Allensworth|CA,Tulare,35.8636,-119.3890,11
+Allensworth|CA,Tulare,35.8636,-119.3890,11;CA,Tulare,35.8624,-119.3875,z9;CA,Tulare,35.8624,-119.3875,z9;CA,Tulare,35.8624,-119.3875,z9
 Allenton|AL,Wilcox,31.9368,-87.0533,0;MI,Cass,41.7664,-85.9747,0;MI,St. Clair,42.9195,-82.9455,0;MO,St. Louis,38.5037,-90.6760,0;NC,Robeson,34.5924,-78.9261,0;RI,Washington,41.5440,-71.4678,0;WI,Washington,43.4206,-88.3409,10
 Allenton Heights|TN,Madison,35.6245,-88.8162,0
 Allenton Station|AL,Wilcox,31.9299,-87.0236,0
-Allentown|AZ,Apache,35.2920,-109.1584,0;CT,Naugatuck Valley,41.6490,-72.9904,0;FL,Santa Rosa,30.7627,-87.0422,14;GA,Twiggs,32.5932,-83.2257,8;IL,Tazewell,40.5559,-89.3968,0;MS,Alcorn,34.8573,-88.6051,0;MT,Lake,47.4405,-114.0965,0;NJ,Monmouth,40.1779,-74.5835,11;NY,Allegany,42.0837,-78.0645,0;NY,Saratoga,43.3251,-73.9548,0;OH,Allen,40.7548,-84.1947,0;OH,Scioto,38.6962,-82.8582,0;OR,Josephine,42.0443,-123.6262,x;PA,Allegheny,40.4276,-79.9939,0;PA,Lehigh,40.6084,-75.4902,17;SC,Georgetown,33.6260,-79.3503,0;VA,Accomack,37.6957,-75.6891,0;WA,King,47.4943,-122.2762,0;WV,Roane,38.7648,-81.5126,0
+Allentown|AZ,Apache,35.2920,-109.1584,0;CT,Naugatuck Valley,41.6490,-72.9904,0;FL,Santa Rosa,30.7627,-87.0422,14;GA,Twiggs,32.5932,-83.2257,8;IL,Tazewell,40.5559,-89.3968,0;MS,Alcorn,34.8573,-88.6051,0;MT,Lake,47.4405,-114.0965,0;NJ,Monmouth,40.1779,-74.5835,11;NY,Allegany,42.0837,-78.0645,0;NY,Saratoga,43.3251,-73.9548,0;OH,Allen,40.7548,-84.1947,0;OH,Scioto,38.6962,-82.8582,0;OR,Josephine,42.0443,-123.6262,x;PA,Allegheny,40.4276,-79.9939,0;PA,Lehigh,40.6084,-75.4902,17;SC,Georgetown,33.6260,-79.3503,0;VA,Accomack,37.6957,-75.6891,0;WA,King,47.4943,-122.2762,0;WV,Roane,38.7648,-81.5126,0;NY,Erie,42.8999,-78.8790,z9;NY,Erie,42.8999,-78.8790,z9;NY,Erie,42.8999,-78.8790,z9
 Allenvale|PA,Somerset,40.0801,-79.1420,0
 Allenview|PA,Cumberland,40.1784,-76.9697,0
 Allenville|AL,Hale,32.4910,-87.6608,0;AL,Mobile,30.7030,-88.0789,0;AZ,Maricopa,33.3520,-112.5866,0;GA,Berrien,31.1291,-83.2140,0;IL,Moultrie,39.5556,-88.5298,7;MD,Anne Arundel,39.0604,-76.5227,0;MI,Mackinac,45.9847,-84.8206,0;MO,Cape Girardeau,37.2217,-89.7576,7;WI,Winnebago,44.1330,-88.6190,0
@@ -554,7 +554,7 @@ Allied Gardens|CA,San Diego,32.7928,-117.0786,0
 Alligator|MS,Bolivar,34.0896,-90.7195,7;NC,Tyrrell,35.9146,-76.1124,0
 Alligator Bobs|FL,Hillsborough,28.0743,-82.2045,0
 Alligator Lake|SC,Florence,34.1254,-79.8042,0
-Alligerville|NY,Ulster,41.7959,-74.1790,0
+Alligerville|NY,Ulster,41.7959,-74.1790,0;NY,Ulster,41.7961,-74.1787,z9;NY,Ulster,41.7961,-74.1787,z9;NY,Ulster,41.7961,-74.1787,z9
 Alligood|GA,Laurens,32.4363,-83.0040,0
 Alligoods|NC,Beaufort,35.5599,-76.9461,0
 Allin|NC,Rowan,35.5035,-80.3220,x;NC,Wilkes,36.2318,-80.9573,x
@@ -764,7 +764,7 @@ Altamaha Park|GA,Glynn,31.4266,-81.6071,0
 Altamahaw|NC,Alamance,36.1843,-79.5072,10
 Altamira Heights|FL,Hillsborough,27.9833,-82.4234,0
 Altamira West Number 2 Colonia|TX,Hidalgo,26.2903,-98.1872,0
-Altamont|AL,Tuscaloosa,33.2115,-87.4989,0;CA,Alameda,37.7438,-121.6627,0;IL,Effingham,39.0620,-88.7481,11;IL,Madison,38.9231,-90.2098,0;KS,Labette,37.1903,-95.2972,10;MD,Garrett,39.4276,-79.2820,0;MO,Daviess,39.8886,-94.0891,7;NC,Avery,35.9910,-81.9443,0;NY,Albany,42.7006,-74.0337,11;OH,Jefferson,40.3334,-80.6176,0;OR,Klamath,42.2068,-121.7372,12;PA,Schuylkill,40.7862,-76.2249,9;SD,Deuel,44.8397,-96.6895,5;TN,Grundy,35.4295,-85.7230,10;UT,Duchesne,40.3594,-110.2863,8;WY,Uinta,41.1922,-110.7896,0
+Altamont|AL,Tuscaloosa,33.2115,-87.4989,0;CA,Alameda,37.7438,-121.6627,0;IL,Effingham,39.0620,-88.7481,11;IL,Madison,38.9231,-90.2098,0;KS,Labette,37.1903,-95.2972,10;MD,Garrett,39.4276,-79.2820,0;MO,Daviess,39.8886,-94.0891,7;NC,Avery,35.9910,-81.9443,0;NY,Albany,42.7006,-74.0337,11;OH,Jefferson,40.3334,-80.6176,0;OR,Klamath,42.2068,-121.7372,12;PA,Schuylkill,40.7862,-76.2249,9;SD,Deuel,44.8397,-96.6895,5;TN,Grundy,35.4295,-85.7230,10;UT,Duchesne,40.3594,-110.2863,8;WY,Uinta,41.1922,-110.7896,0;NY,Albany,42.7020,-74.0299,z9;NY,Albany,42.7020,-74.0299,z9;NY,Albany,42.7020,-74.0299,z9
 Altamont Park|AL,Jefferson,33.5095,-86.7655,0
 Altamont Place|MD,Cecil,39.6029,-75.9341,0
 Altamont Switch|IN,Tippecanoe,40.3786,-86.8745,0
@@ -859,7 +859,7 @@ Alville|OR,Gilliam,45.2954,-120.3345,x
 Alvin|CO,Yuma,40.3078,-102.0757,0;GA,Madison,34.2343,-83.3240,0;KY,Floyd,37.6368,-82.6949,0;MI,Alcona,44.5245,-83.4425,0;SC,Berkeley,33.3491,-79.8162,0;TX,Brazoria,29.4238,-95.2441,15;WI,Forest,45.9850,-88.8293,0
 Alvira|PA,Union,41.1342,-76.9552,x
 Alvis|AR,Independence,35.9390,-91.7174,x
-Alviso|CA,Santa Clara,37.4261,-121.9752,0
+Alviso|CA,Santa Clara,37.4261,-121.9752,0;CA,Santa Clara,37.4249,-121.9677,z9;CA,Santa Clara,37.4249,-121.9677,z9;CA,Santa Clara,37.4249,-121.9677,z9
 Alvo|NE,Cass,40.8719,-96.3875,7
 Alvon|WV,Greenbrier,37.9051,-80.2142,0
 Alvord|IA,Lyon,43.3422,-96.3011,8;MO,Mercer,40.4556,-93.5955,x;TX,Wise,33.3584,-97.6948,11;WV,Roane,38.8076,-81.3490,0
@@ -871,3 +871,55 @@ Aly|AR,Yell,34.7907,-93.4863,0
 Alys Beach|FL,Walton,30.2835,-86.0305,0
 Alysonders Estates Colonia|TX,Hidalgo,26.2265,-98.3614,0
 Alzada|MT,Carter,45.0230,-104.4125,8
+Alabama A & M University|AL,Madison,34.7834,-86.5685,y13;AL,Madison,34.7834,-86.5685,y13;AL,Madison,34.7834,-86.5685,y13;AL,Madison,34.7834,-86.5685,y13
+Alabama State University|AL,Montgomery,32.3643,-86.2957,y11;AL,Montgomery,32.3643,-86.2957,y11;AL,Montgomery,32.3643,-86.2957,y11;AL,Montgomery,32.3643,-86.2957,y11
+Alaska Bible College|AK,,61.5986,-149.1120,y8;AK,,61.5986,-149.1120,y8;AK,,61.5986,-149.1120,y8;AK,,61.5986,-149.1120,y8
+Alaska Pacific University|AK,,61.1910,-149.8042,y8;AK,,61.1910,-149.8042,y8;AK,,61.1910,-149.8042,y8;AK,,61.1910,-149.8042,y8
+Allan Hancock College|CA,Santa Barbara,34.9437,-120.4211,y14;CA,Santa Barbara,34.9437,-120.4211,y14;CA,Santa Barbara,34.9437,-120.4211,y14;CA,Santa Barbara,34.9437,-120.4211,y14
+Albertus Magnus College|CT,South Central Connecticut,41.3325,-72.9238,y11;CT,South Central Connecticut,41.3325,-72.9238,y11;CT,South Central Connecticut,41.3325,-72.9238,y11;CT,South Central Connecticut,41.3325,-72.9238,y11
+Albizu University-Miami|FL,Miami-Dade,25.7952,-80.3549,y8;FL,Miami-Dade,25.7952,-80.3549,y8;FL,Miami-Dade,25.7952,-80.3549,y8;FL,Miami-Dade,25.7952,-80.3549,y8
+Albany Technical College|GA,Dougherty,31.5543,-84.1743,y11;GA,Dougherty,31.5543,-84.1743,y11;GA,Dougherty,31.5543,-84.1743,y11;GA,Dougherty,31.5543,-84.1743,y11
+Albany State University|GA,Dougherty,31.5693,-84.1418,y13;GA,Dougherty,31.5693,-84.1418,y13;GA,Dougherty,31.5693,-84.1418,y13;GA,Dougherty,31.5693,-84.1418,y13
+Allen College|IA,Black Hawk,42.5301,-92.3401,y8;IA,Black Hawk,42.5301,-92.3401,y8;IA,Black Hawk,42.5301,-92.3401,y8;IA,Black Hawk,42.5301,-92.3401,y8
+Allen County Community College|KS,Allen,37.9380,-95.3964,y11;KS,Allen,37.9380,-95.3964,y11;KS,Allen,37.9380,-95.3964,y11;KS,Allen,37.9380,-95.3964,y11
+Allen Community College|KS,Allen,37.9380,-95.3964,y11,Allen County Community College;KS,Allen,37.9380,-95.3964,y11,Allen County Community College;KS,Allen,37.9380,-95.3964,y11,Allen County Community College;KS,Allen,37.9380,-95.3964,y11,Allen County Community College
+Alice Lloyd College|KY,Knott,37.3351,-82.8751,y8;KY,Knott,37.3351,-82.8751,y8;KY,Knott,37.3351,-82.8751,y8;KY,Knott,37.3351,-82.8751,y8
+Allegany College of Maryland|MD,Allegany,39.6522,-78.7304,y11;MD,Allegany,39.6522,-78.7304,y11;MD,Allegany,39.6522,-78.7304,y11;MD,Allegany,39.6522,-78.7304,y11
+Albion College|MI,Calhoun,42.2450,-84.7456,y11;MI,Calhoun,42.2450,-84.7456,y11;MI,Calhoun,42.2450,-84.7456,y11;MI,Calhoun,42.2450,-84.7456,y11
+Alma College|MI,Gratiot,43.3800,-84.6721,y11;MI,Gratiot,43.3800,-84.6721,y11;MI,Gratiot,43.3800,-84.6721,y11;MI,Gratiot,43.3800,-84.6721,y11
+Alpena Community College|MI,Alpena,45.0816,-83.4451,y11;MI,Alpena,45.0816,-83.4451,y11;MI,Alpena,45.0816,-83.4451,y11;MI,Alpena,45.0816,-83.4451,y11
+Alexandria Technical & Community College|MN,Douglas,45.8731,-95.3724,y11;MN,Douglas,45.8731,-95.3724,y11;MN,Douglas,45.8731,-95.3724,y11;MN,Douglas,45.8731,-95.3724,y11
+Alegent Creighton Health School of Radiologic Technology|NE,Douglas,41.3221,-96.0204,y8,CHI Health School of Radiologic Technology;NE,Douglas,41.3221,-96.0204,y8,CHI Health School of Radiologic Technology;NE,Douglas,41.3221,-96.0204,y8,CHI Health School of Radiologic Technology;NE,Douglas,41.3221,-96.0204,y8,CHI Health School of Radiologic Technology
+Albany College of Pharmacy and Health Sciences|NY,Albany,42.6504,-73.7791,y8;NY,Albany,42.6504,-73.7791,y8;NY,Albany,42.6504,-73.7791,y8;NY,Albany,42.6504,-73.7791,y8
+Albany Law School|NY,Albany,42.6518,-73.7775,y8;NY,Albany,42.6518,-73.7775,y8;NY,Albany,42.6518,-73.7775,y8;NY,Albany,42.6518,-73.7775,y8
+Albany Medical College|NY,Albany,42.6538,-73.7773,y8;NY,Albany,42.6538,-73.7773,y8;NY,Albany,42.6538,-73.7773,y8;NY,Albany,42.6538,-73.7773,y8
+Alfred University|NY,Allegany,42.2545,-77.7881,y11;NY,Allegany,42.2545,-77.7881,y11;NY,Allegany,42.2545,-77.7881,y11;NY,Allegany,42.2545,-77.7881,y11
+Albany Memorial Hospital School of Nursing|NY,Albany,42.6583,-73.8076,y8,St. Peter's Hospital College of Nursing;NY,Albany,42.6583,-73.8076,y8,St. Peter's Hospital College of Nursing;NY,Albany,42.6583,-73.8076,y8,St. Peter's Hospital College of Nursing;NY,Albany,42.6583,-73.8076,y8,St. Peter's Hospital College of Nursing
+Alfred State College|NY,Allegany,42.2553,-77.7946,y11,SUNY College of Technology at Alfred;NY,Allegany,42.2553,-77.7946,y11,SUNY College of Technology at Alfred;NY,Allegany,42.2553,-77.7946,y11,SUNY College of Technology at Alfred;NY,Allegany,42.2553,-77.7946,y11,SUNY College of Technology at Alfred
+Alamance Community College|NC,Alamance,36.0667,-79.3577,y11;NC,Alamance,36.0667,-79.3577,y11;NC,Alamance,36.0667,-79.3577,y11;NC,Alamance,36.0667,-79.3577,y11
+Alamance College|NC,Alamance,36.0667,-79.3577,y11,Alamance Community College;NC,Alamance,36.0667,-79.3577,y11,Alamance Community College;NC,Alamance,36.0667,-79.3577,y11,Alamance Community College;NC,Alamance,36.0667,-79.3577,y11,Alamance Community College
+Allegheny Wesleyan College|OH,Columbiana,40.8672,-80.8612,y8;OH,Columbiana,40.8672,-80.8612,y8;OH,Columbiana,40.8672,-80.8612,y8;OH,Columbiana,40.8672,-80.8612,y8
+Albright College|PA,Berks,40.3614,-75.9097,y11;PA,Berks,40.3614,-75.9097,y11;PA,Berks,40.3614,-75.9097,y11;PA,Berks,40.3614,-75.9097,y11
+Allegheny College|PA,Crawford,41.6487,-80.1472,y11;PA,Crawford,41.6487,-80.1472,y11;PA,Crawford,41.6487,-80.1472,y11;PA,Crawford,41.6487,-80.1472,y11
+Alvernia University|PA,Berks,40.3100,-75.9368,y11;PA,Berks,40.3100,-75.9368,y11;PA,Berks,40.3100,-75.9368,y11;PA,Berks,40.3100,-75.9368,y11
+Allen University|SC,Richland,34.0103,-81.0200,y8;SC,Richland,34.0103,-81.0200,y8;SC,Richland,34.0103,-81.0200,y8;SC,Richland,34.0103,-81.0200,y8
+Alvin Community College|TX,Brazoria,29.3962,-95.2407,y13;TX,Brazoria,29.3962,-95.2407,y13;TX,Brazoria,29.3962,-95.2407,y13;TX,Brazoria,29.3962,-95.2407,y13
+Alverno College|WI,Milwaukee,42.9828,-87.9652,y11;WI,Milwaukee,42.9828,-87.9652,y11;WI,Milwaukee,42.9828,-87.9652,y11;WI,Milwaukee,42.9828,-87.9652,y11
+Albert Einstein College of Medicine|NY,Bronx,40.8528,-73.8463,y11;NY,Bronx,40.8528,-73.8463,y11;NY,Bronx,40.8528,-73.8463,y11;NY,Bronx,40.8528,-73.8463,y11
+Alaska Christian College|AK,,60.4905,-151.1360,y8;AK,,60.4905,-151.1360,y8;AK,,60.4905,-151.1360,y8;AK,,60.4905,-151.1360,y8
+Alabama College of Osteopathic Medicine|AL,Houston,31.2063,-85.3408,y8;AL,Houston,31.2063,-85.3408,y8;AL,Houston,31.2063,-85.3408,y8;AL,Houston,31.2063,-85.3408,y8
+Alder Graduate School of Education|CA,San Mateo,37.4863,-122.2393,y8;CA,San Mateo,37.4863,-122.2393,y8;CA,San Mateo,37.4863,-122.2393,y8;CA,San Mateo,37.4863,-122.2393,y8
+Alamance Mill Village|NC,Alamance,36.0384,-79.4863,z9;NC,Alamance,36.0384,-79.4863,z9;NC,Alamance,36.0384,-79.4863,z9;NC,Alamance,36.0384,-79.4863,z9
+Alexander Mfg. Company Mill Village|NC,Rutherford,35.3088,-81.8553,z9;NC,Rutherford,35.3088,-81.8553,z9;NC,Rutherford,35.3088,-81.8553,z9;NC,Rutherford,35.3088,-81.8553,z9
+Albemarle-Kenmore Terraces|NY,Kings,40.6488,-73.9592,z9;NY,Kings,40.6509,-73.9587,z9;NY,Kings,40.6509,-73.9587,z9;NY,Kings,40.6509,-73.9587,z9
+Alice and Agate Courts|NY,Kings,40.6783,-73.9402,z9;NY,Kings,40.6783,-73.9402,z9;NY,Kings,40.6783,-73.9402,z9;NY,Kings,40.6783,-73.9402,z9
+Alkali Flat Central|CA,Sacramento,38.5845,-121.4907,z9;CA,Sacramento,38.5845,-121.4907,z9;CA,Sacramento,38.5845,-121.4907,z9
+Alkali Flat North|CA,Sacramento,38.5865,-121.4890,z9;CA,Sacramento,38.5865,-121.4890,z9;CA,Sacramento,38.5865,-121.4890,z9
+Alkali Flat West|CA,Sacramento,38.5859,-121.4940,z9;CA,Sacramento,38.5859,-121.4940,z9;CA,Sacramento,38.5859,-121.4940,z9
+Alger-Sullivan Lumber Company|FL,Escambia,30.9689,-87.2572,z9;FL,Escambia,30.9689,-87.2572,z9;FL,Escambia,30.9689,-87.2572,z9
+Alexander Smith Carpet Mills|NY,Westchester,40.9434,-73.8825,z9;NY,Westchester,40.9434,-73.8825,z9;NY,Westchester,40.9434,-73.8825,z9
+Alfred Village|NY,Allegany,42.2556,-77.7880,z9;NY,Allegany,42.2556,-77.7880,z9;NY,Allegany,42.2556,-77.7880,z9
+All Souls’ Church Summer Camp|NY,Sullivan,41.8455,-74.7730,z9;NY,Sullivan,41.8455,-74.7730,z9;NY,Sullivan,41.8455,-74.7730,z9
+Albemarle County Courthouse|VA,Charlottesville (city),38.0321,-78.4769,z9;VA,Charlottesville (city),38.0321,-78.4769,z9;VA,Charlottesville (city),38.0321,-78.4769,z9
+Albermarle and Chesapeake Canal|VA,Virginia Beach (city),36.7263,-76.1088,z9;VA,Virginia Beach (city),36.7263,-76.1088,z9;VA,Virginia Beach (city),36.7263,-76.1088,z9
+Altavista Downtown|VA,Campbell,37.1094,-79.2901,z9;VA,Campbell,37.1094,-79.2901,z9;VA,Campbell,37.1094,-79.2901,z9

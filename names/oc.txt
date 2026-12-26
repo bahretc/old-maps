@@ -2,7 +2,7 @@ O'Canas Family Colonia|TX,Cameron,26.2154,-97.8303,0
 O'Conner|TN,White,36.0181,-85.5058,0
 O'Connor|NE,Greeley,41.5106,-98.4740,0
 O'Connor Point|OH,Logan,40.4967,-83.8522,0
-Ocala|FL,Marion,29.1872,-82.1401,16;NV,Churchill,39.9102,-118.7354,0;VA,Carroll,36.8601,-80.6384,0
+Ocala|FL,Marion,29.1872,-82.1401,16;NV,Churchill,39.9102,-118.7354,0;VA,Carroll,36.8601,-80.6384,0;FL,Marion,29.1836,-82.1280,z9;FL,Marion,29.1836,-82.1280,z9;FL,Marion,29.1836,-82.1280,z9
 Ocala Estates|FL,Marion,29.2022,-82.3095,9
 Ocala Highlands Estates|FL,Marion,29.2555,-82.1443,0
 Ocala Park Ranch|FL,Marion,29.2530,-82.2215,0
@@ -18,7 +18,7 @@ Ocaw|TX,McLennan,31.6232,-97.0781,0
 Occanum|NY,Broome,42.0859,-75.6971,0
 Occident|FL,Hillsborough,27.9243,-82.5260,0;IN,Rush,39.6912,-85.4783,0
 Occidental|CA,Sonoma,38.4074,-122.9483,12;CO,Huerfano,37.5150,-105.1069,0
-Occoquan|VA,Prince William,38.6837,-77.2603,10
+Occoquan|VA,Prince William,38.6837,-77.2603,10;VA,Prince William,38.6841,-77.2611,z9;VA,Prince William,38.6841,-77.2611,z9;VA,Prince William,38.6841,-77.2611,z9
 Occoquan Forest|VA,Prince William,38.7232,-77.3914,0
 Occoquan River Hills|VA,Prince William,38.7198,-77.4069,0
 Occum|CT,Southeastern Connecticut,41.5951,-72.0506,0
@@ -126,7 +126,7 @@ Ocotillo|AZ,Maricopa,33.2437,-111.8585,0;AZ,Yavapai,34.3636,-112.2018,0;CA,Imper
 Ocotillo Wells|CA,San Diego,33.1445,-116.1342,0
 Ocoya|IL,Livingston,40.8050,-88.6840,0
 Ocqueoc|MI,Presque Isle,45.4083,-84.0900,0
-Ocracoke|NC,Hyde,35.1146,-75.9810,12
+Ocracoke|NC,Hyde,35.1146,-75.9810,12;NC,Hyde,35.1125,-75.9842,z9;NC,Hyde,35.1125,-75.9842,z9;NC,Hyde,35.1125,-75.9842,z9;NC,Hyde,35.1125,-75.9842,z9
 Ocran|VA,Lancaster,37.6604,-76.3491,0
 Ocre|VA,Chesterfield,37.3446,-77.3339,x
 Octa|MO,Dunklin,36.1712,-90.1232,0;OH,Fayette,39.6040,-83.6130,6
@@ -140,3 +140,16 @@ Octol|CA,Tulare,36.1238,-119.3284,0
 Octoraro|MD,Cecil,39.6587,-76.1547,0
 Octoraro Park|MD,Cecil,39.6917,-76.1260,0
 Oculus|GA,White,34.5368,-83.7849,x
+Occidental College|CA,Los Angeles,34.1271,-118.2109,y11;CA,Los Angeles,34.1271,-118.2109,y11;CA,Los Angeles,34.1271,-118.2109,y11;CA,Los Angeles,34.1271,-118.2109,y11
+OC Comets|MI,Eaton,42.4429,-84.9239,y8,University of Olivet;MI,Eaton,42.4429,-84.9239,y8,University of Olivet;MI,Eaton,42.4429,-84.9239,y8,University of Olivet;MI,Eaton,42.4429,-84.9239,y8,University of Olivet
+Ocean County College|NJ,Ocean,40.0078,-74.1655,y13;NJ,Ocean,40.0078,-74.1655,y13;NJ,Ocean,40.0078,-74.1655,y13;NJ,Ocean,40.0078,-74.1655,y13
+OCC|NJ,Ocean,40.0078,-74.1655,y13,Ocean County College;NY,Onondaga,43.0063,-76.1979,y13,Onondaga Community College;OK,Oklahoma,35.6114,-97.4695,y11,Oklahoma Christian University;NJ,Ocean,40.0078,-74.1655,y13,Ocean County College;NY,Onondaga,43.0063,-76.1979,y13,Onondaga Community College;OK,Oklahoma,35.6114,-97.4695,y11,Oklahoma Christian University;NJ,Ocean,40.0078,-74.1655,y13,Ocean County College;NY,Onondaga,43.0063,-76.1979,y13,Onondaga Community College;OK,Oklahoma,35.6114,-97.4695,y11,Oklahoma Christian University;NJ,Ocean,40.0078,-74.1655,y13,Ocean County College;NY,Onondaga,43.0063,-76.1979,y13,Onondaga Community College;OK,Oklahoma,35.6114,-97.4695,y11,Oklahoma Christian University
+OCU|OH,Pickaway,39.6132,-82.9049,y11,Ohio Christian University;OH,Pickaway,39.6132,-82.9049,y11,Ohio Christian University;OH,Pickaway,39.6132,-82.9049,y11,Ohio Christian University;OH,Pickaway,39.6132,-82.9049,y11,Ohio Christian University
+OC|OK,Oklahoma,35.6114,-97.4695,y11,Oklahoma Christian University;WA,Kitsap,47.5748,-122.6351,y13,Olympic College;OK,Oklahoma,35.6114,-97.4695,y11,Oklahoma Christian University;WA,Kitsap,47.5748,-122.6351,y13,Olympic College;OK,Oklahoma,35.6114,-97.4695,y11,Oklahoma Christian University;WA,Kitsap,47.5748,-122.6351,y13,Olympic College;OK,Oklahoma,35.6114,-97.4695,y11,Oklahoma Christian University;WA,Kitsap,47.5748,-122.6351,y13,Olympic College
+OCUSA|OK,Oklahoma,35.6114,-97.4695,y11,Oklahoma Christian University;OK,Oklahoma,35.6114,-97.4695,y11,Oklahoma Christian University;OK,Oklahoma,35.6114,-97.4695,y11,Oklahoma Christian University;OK,Oklahoma,35.6114,-97.4695,y11,Oklahoma Christian University
+OCCC|OK,Oklahoma,35.3877,-97.5701,y14,Oklahoma City Community College;OK,Oklahoma,35.3877,-97.5701,y14,Oklahoma City Community College;OK,Oklahoma,35.3877,-97.5701,y14,Oklahoma City Community College;OK,Oklahoma,35.3877,-97.5701,y14,Oklahoma City Community College
+OCtech|SC,Orangeburg,33.5448,-80.8293,y11,Orangeburg Calhoun Technical College;SC,Orangeburg,33.5448,-80.8293,y11,Orangeburg Calhoun Technical College;SC,Orangeburg,33.5448,-80.8293,y11,Orangeburg Calhoun Technical College;SC,Orangeburg,33.5448,-80.8293,y11,Orangeburg Calhoun Technical College
+Oconee Fall Line Technical College|GA,Washington,32.9967,-82.8396,y11;GA,Washington,32.9967,-82.8396,y11;GA,Washington,32.9967,-82.8396,y11;GA,Washington,32.9967,-82.8396,y11
+Ocean on the Park|NY,Kings,40.6581,-73.9620,z9;NY,Kings,40.6581,-73.9620,z9;NY,Kings,40.6581,-73.9620,z9;NY,Kings,40.6581,-73.9620,z9
+Occupacia-Rappahannock|VA,Richmond,37.9096,-76.7395,z9;VA,Richmond,37.9096,-76.7395,z9;VA,Richmond,37.9096,-76.7395,z9
+Oceana Neighborhood|VA,Virginia Beach (city),36.8408,-76.0163,z9;VA,Virginia Beach (city),36.8408,-76.0163,z9;VA,Virginia Beach (city),36.8408,-76.0163,z9

@@ -12,7 +12,7 @@ Urbancrest|OH,Franklin,39.8976,-83.0869,10
 Urbandale|IA,Polk,41.6267,-93.7122,16;IL,Alexander,37.0528,-89.1859,0;MI,Calhoun,42.3523,-85.2442,0;MO,Randolph,39.3950,-92.4441,0
 Urbanette|AR,Carroll,36.4198,-93.5335,0
 Urbank|MN,Otter Tail,46.1227,-95.5120,6
-Urbanna|VA,Middlesex,37.6376,-76.5744,9
+Urbanna|VA,Middlesex,37.6376,-76.5744,9;VA,Middlesex,37.6358,-76.5739,z9;VA,Middlesex,37.6358,-76.5739,z9;VA,Middlesex,37.6358,-76.5739,z9
 Urbanrest|FL,Hillsborough,27.9128,-82.4924,0
 Urbanwood|MD,Baltimore,39.3159,-76.4730,0
 Urbo|MS,Newton,32.3196,-89.0862,x
@@ -31,3 +31,12 @@ Ursina|PA,Somerset,39.8176,-79.3278,8
 Ursine|NV,Lincoln,37.9847,-114.2153,11
 Ursula|AR,Sebastian,35.3240,-94.0930,0
 Ury|OK,Bryan,34.0518,-96.3730,0;WV,Raleigh,37.6537,-81.3151,0
+Urbana-Champaign|IL,Champaign,40.1047,-88.2291,y15,University of Illinois Urbana at Champaign;IL,Champaign,40.1047,-88.2291,y15,University of Illinois Urbana at Champaign;IL,Champaign,40.1047,-88.2291,y15,University of Illinois Urbana at Champaign;IL,Champaign,40.1047,-88.2291,y15,University of Illinois Urbana at Champaign
+Urbana-Champagne|IL,Champaign,40.1047,-88.2291,y15,University of Illinois Urbana at Champaign;IL,Champaign,40.1047,-88.2291,y15,University of Illinois Urbana at Champaign;IL,Champaign,40.1047,-88.2291,y15,University of Illinois Urbana at Champaign;IL,Champaign,40.1047,-88.2291,y15,University of Illinois Urbana at Champaign
+Ursuline College|OH,Cuyahoga,41.4970,-81.4651,y8;OH,Cuyahoga,41.4970,-81.4651,y8;OH,Cuyahoga,41.4970,-81.4651,y8;OH,Cuyahoga,41.4970,-81.4651,y8
+Ursinus College|PA,Montgomery,40.1930,-75.4565,y11;PA,Montgomery,40.1930,-75.4565,y11;PA,Montgomery,40.1930,-75.4565,y11;PA,Montgomery,40.1930,-75.4565,y11
+URI|RI,Washington,41.4847,-71.5274,y14,University of Rhode Island;RI,Washington,41.4847,-71.5274,y14,University of Rhode Island;RI,Washington,41.4847,-71.5274,y14,University of Rhode Island;RI,Washington,41.4847,-71.5274,y14,University of Rhode Island
+UR|VA,Henrico,37.5774,-77.5388,y11,University of Richmond;VA,Henrico,37.5774,-77.5388,y11,University of Richmond;VA,Henrico,37.5774,-77.5388,y11,University of Richmond;VA,Henrico,37.5774,-77.5388,y11,University of Richmond
+Urban College of Boston|MA,Suffolk,42.3529,-71.0642,y8;MA,Suffolk,42.3529,-71.0642,y8;MA,Suffolk,42.3529,-71.0642,y8;MA,Suffolk,42.3529,-71.0642,y8
+Urshan Graduate School of Theology|MO,St. Charles,38.8080,-90.8303,y8;MO,St. Charles,38.8080,-90.8303,y8;MO,St. Charles,38.8080,-90.8303,y8;MO,St. Charles,38.8080,-90.8303,y8
+Urshan University|MO,St. Charles,38.8080,-90.8303,y8;MO,St. Charles,38.8080,-90.8303,y8;MO,St. Charles,38.8080,-90.8303,y8;MO,St. Charles,38.8080,-90.8303,y8
