@@ -6,6 +6,7 @@ Old government maps of any spot in the lower 48 states, lined up with today. Dra
 
 It has the most for ten states and Washington, DC: North Carolina, Virginia, Maryland, Pennsylvania, New York, South Carolina, Georgia, Florida, Texas and California. There the government maps come with old photos from the air, town and fire insurance maps, and history places.
 
+- **Places** has more than 120 spots worth a look, by state. Two lists cross the states: lakes on the map from before the dam, and college campuses before they were campuses, or when they were small.
 - **My places** opens the house you grew up in, your school or your first job on the map or photo closest to those years, and asks one question about it. It can print a page for the wall, then and now. What you save stays on your phone unless you send it.
 - **Guess the year** hides the year of one old map or air photo a day, the same one for everyone. Drag the bar to guess, then see what gave it away. Your guesses stay on your phone too.
 
