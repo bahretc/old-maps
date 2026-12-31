@@ -7,6 +7,7 @@ Old government maps of any spot in the lower 48 states, lined up with today. Dra
 It has the most for ten states and Washington, DC: North Carolina, Virginia, Maryland, Pennsylvania, New York, South Carolina, Georgia, Florida, Texas and California. There the government maps come with old photos from the air, town and fire insurance maps, and history places.
 
 - **My places** opens the house you grew up in, your school or your first job on the map or photo closest to those years, and asks one question about it. It can print a page for the wall, then and now. What you save stays on your phone unless you send it.
+- **Guess the year** hides the year of one old map or air photo a day, the same one for everyone. Drag the bar to guess, then see what gave it away. Your guesses stay on your phone too.
 
 The page is hosted on GitHub Pages. GitHub, like most web hosts, logs the IP addresses of visitors ([what GitHub says about it](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection)). The maps and photos come from the public servers listed below, so those servers see which area you look at, and an address you type goes to the Census Bureau to be looked up.
 
