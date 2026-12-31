@@ -6,7 +6,14 @@ Old government maps of any spot in the lower 48 states, lined up with today. Dra
 
 It has the most for ten states and Washington, DC: North Carolina, Virginia, Maryland, Pennsylvania, New York, South Carolina, Georgia, Florida, Texas and California. There the government maps come with old photos from the air, town and fire insurance maps, and history places.
 
-- **Places** has more than 120 spots worth a look, by state. Two lists cross the states: lakes on the map from before the dam, and college campuses before they were campuses, or when they were small.
+- **Play** runs through the years by itself, anywhere on the map.
+- **Layers** draws more on top of any year:
+  - *Used to be water*: land that was open water, for New York, San Francisco, Washington, Baltimore, Philadelphia and Tampa Bay.
+  - *Today's highways*: where they run on the older maps, plus nine freeways that came and went.
+  - *Moving beach*: where the ocean shore was, survey by survey, and the lighthouses that moved or fell.
+  - History places, what's gone, today's names, bare ground, and today's shore on lakes.
+- **Send** makes a then-and-now picture, or a link that opens on the same spot and year with the same things drawn on top.
+- **Places** has more than 200 spots worth a look, by state. Five lists cross the states: built on water, before the interstate, the moving beach, under the lakes, and colleges.
 - **My places** opens the house you grew up in, your school or your first job on the map or photo closest to those years, and asks one question about it. It can print a page for the wall, then and now. What you save stays on your phone unless you send it.
 - **Guess the year** hides the year of one old map or air photo a day, the same one for everyone. Drag the bar to guess, then see what gave it away. Your guesses stay on your phone too.
 
@@ -24,6 +31,9 @@ The page is hosted on GitHub Pages. GitHub, like most web hosts, logs the IP add
 - **When was this built?:** county, city and state property records in New York, Florida, Maryland, Los Angeles, San Francisco, DC, Philadelphia, Houston, San Antonio, Fort Worth, Atlanta, Savannah and Charleston, 47 North Carolina counties, and parts of Virginia, Texas, Pennsylvania, Georgia and South Carolina. The page asks for the year of one spot, only when you press the button, and never for owners or prices.
 - **Colleges and historic districts in the search:** the US Department of Education's list of colleges, the National Register of Historic Places and New York City's landmarks office.
 - **Today's shore on old maps:** lake outlines from the US Geological Survey's National Hydrography Dataset. The year each dam was finished comes from the National Inventory of Dams, US Army Corps of Engineers. Not for navigation.
+- **Used to be water:** the National Oceanic and Atmospheric Administration (NOAA), for today's shore and the old shore surveys, plus shores traced from old city maps named on the sources page. Not for navigation.
+- **Today's highways:** US Census Bureau roads, with lanes, traffic and bridge years from the Federal Highway Administration.
+- **Moving beach:** the US Geological Survey's National Assessment of Shoreline Change and NOAA. Lighthouse years come mostly from the Lighthouse Directory at the University of North Carolina, the National Park Service and the United States Lighthouse Society. Not for navigation.
 - **Map viewer:** Leaflet, see `lib/LICENSE.txt`. **Lettering:** Overpass, see `font/LICENSE.txt`.
 
 ## Accessibility
