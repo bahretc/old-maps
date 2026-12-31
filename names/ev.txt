@@ -33,7 +33,7 @@ Evans Park|GA,Clayton,33.5659,-84.4263,0;NC,Pitt,35.5899,-77.3852,0
 Evans Pines|FL,Brevard,27.9295,-80.4928,0
 Evans Place|CA,Lassen,41.0599,-120.2297,0
 Evansboro|AL,Choctaw,31.8838,-88.4681,0
-Evansburg|PA,Montgomery,40.1809,-75.4291,10
+Evansburg|PA,Montgomery,40.1809,-75.4291,10;PA,Montgomery,40.1808,-75.4218,z9
 Evansburg Crossing|PA,Montgomery,40.1860,-75.4283,0
 Evansdale|FL,Seminole,28.7483,-81.3192,0;IA,Black Hawk,42.4692,-92.2810,12;NC,Wilson,35.6552,-77.8697,0;VA,Prince William,38.6351,-77.3428,0;WV,Monongalia,39.6492,-79.9642,0
 Evansport|OH,Defiance,41.4262,-84.3963,0
@@ -64,7 +64,7 @@ Everbreeze Plateau|PA,Bucks,40.5248,-75.0788,0
 Everdell|MN,Wilkin,46.2675,-96.4081,0
 Everest|KS,Brown,39.6772,-95.4247,8;ND,Cass,46.8597,-97.2212,0
 Everets|VA,Suffolk (city),36.8393,-76.6255,0
-Everett|AR,Cleburne,35.6801,-92.0827,x;CO,Lake,39.0678,-106.5020,0;FL,Hillsborough,27.9439,-82.3941,0;GA,Glynn,31.3905,-81.6387,9;GA,Thomas,30.7041,-83.8043,0;IL,Lake,42.2203,-87.8728,0;KY,Logan,36.9364,-87.0542,0;LA,Vernon,31.2988,-93.3668,x;MA,Middlesex,42.4084,-71.0537,16;MO,Boone,39.0623,-92.4660,x;MO,Cass,38.5045,-94.4272,0;MS,Simpson,32.0277,-89.8223,0;NH,Hillsborough,43.0845,-71.6576,x;NJ,Monmouth,40.3543,-74.1465,0;OH,Summit,41.2045,-81.5723,0;PA,Bedford,40.0115,-78.3733,11;TX,Oldham,35.2256,-102.3291,0;WA,Snohomish,47.9790,-122.2021,17;WV,Tyler,39.4881,-81.0346,0
+Everett|AR,Cleburne,35.6801,-92.0827,x;CO,Lake,39.0678,-106.5020,0;FL,Hillsborough,27.9439,-82.3941,0;GA,Glynn,31.3905,-81.6387,9;GA,Thomas,30.7041,-83.8043,0;IL,Lake,42.2203,-87.8728,0;KY,Logan,36.9364,-87.0542,0;LA,Vernon,31.2988,-93.3668,x;MA,Middlesex,42.4084,-71.0537,16;MO,Boone,39.0623,-92.4660,x;MO,Cass,38.5045,-94.4272,0;MS,Simpson,32.0277,-89.8223,0;NH,Hillsborough,43.0845,-71.6576,x;NJ,Monmouth,40.3543,-74.1465,0;OH,Summit,41.2045,-81.5723,0;PA,Bedford,40.0115,-78.3733,11;TX,Oldham,35.2256,-102.3291,0;WA,Snohomish,47.9790,-122.2021,17;WV,Tyler,39.4881,-81.0346,0;PA,Bedford,40.0133,-78.3717,z9
 Everett Heights|TN,Blount,35.7668,-83.9482,0
 Everett Junction|WA,Snohomish,47.9690,-122.2271,0
 Everett Springs|GA,Floyd,34.4948,-85.1138,0
@@ -138,3 +138,4 @@ Evergreen State College|WA,Thurston,47.0738,-122.9775,y11
 Everglades University|FL,Palm Beach,26.3912,-80.1083,y11
 Evangel University-James River Assembly of God Church|MO,Christian,37.0760,-93.2271,y8
 Evangel University-College of Online Learning|MO,Greene,37.2210,-93.2626,y8
+Everett Square|GA,Peach,32.5544,-83.8913,z9

@@ -116,7 +116,7 @@ Tajo|NM,Socorro,34.0431,-106.8528,x
 Take In Hollow|WV,Raleigh,37.7319,-81.2176,0
 Takilma|OR,Josephine,42.0515,-123.6195,12
 Takitezy|PA,Venango,41.4134,-79.9195,0
-Takoma Park|MD,Montgomery,38.9779,-77.0075,14;DC,District of Columbia,38.9754,-77.0195,z9
+Takoma Park|MD,Montgomery,38.9779,-77.0075,14;DC,District of Columbia,38.9754,-77.0195,z9;MD,Montgomery,38.9783,-77.0124,z9
 Takomah Trail|FL,Hillsborough,28.0393,-82.4027,0
 Tala Apopka|FL,Orange,28.4669,-81.1831,x
 Talache|ID,Bonner,48.1407,-116.4852,0
@@ -190,7 +190,7 @@ Tallahatta Springs|AL,Clarke,31.9096,-87.8767,0
 Tallahoma|MS,Jasper,32.1232,-89.1206,x
 Tallahomo|MS,Jones,31.5327,-89.0756,0
 Tallant|OK,Osage,36.5976,-96.1906,0
-Tallapoosa|GA,Haralson,33.7445,-85.2880,12;MO,New Madrid,36.5081,-89.8193,6
+Tallapoosa|GA,Haralson,33.7445,-85.2880,12;MO,New Madrid,36.5081,-89.8193,6;GA,Haralson,33.7446,-85.2878,z9
 Tallapoosa City|AL,Tallapoosa,32.5515,-85.8486,0
 Tallapoosa County|AL,,32.862,-85.798,c
 Tallaseehatchee|AL,Calhoun,33.7823,-85.9091,x;AL,Talladega,33.2668,-86.2416,0
@@ -239,7 +239,7 @@ Talmadge Hill|CT,Western Connecticut,41.1187,-73.4990,0
 Talmage|CA,Mendocino,39.1332,-123.1678,10;IA,Union,41.0269,-94.1119,0;ID,Caribou,42.6788,-111.7875,0;KS,Dickinson,39.0250,-97.2606,6;KY,Mercer,37.8509,-84.8694,0;MO,Wright,37.2578,-92.4129,0;NE,Otoe,40.5306,-96.0217,8;PA,Lancaster,40.0001,-76.2133,0;UT,Duchesne,40.3400,-110.4274,0
 Talmage City|MO,Newton,37.0120,-94.0908,0
 Talmer|PA,Columbia,41.2362,-76.4802,0
-Talmo|GA,Jackson,34.1851,-83.7207,8;GA,Ware,31.3133,-82.5690,0;KS,Republic,39.6958,-97.5881,0
+Talmo|GA,Jackson,34.1851,-83.7207,8;GA,Ware,31.3133,-82.5690,0;KS,Republic,39.6958,-97.5881,0;GA,Jackson,34.1852,-83.7201,z9
 Talmont|CA,Placer,39.1449,-120.1669,0
 Talmoon|MN,Itasca,47.5999,-93.7738,0
 Taloah|OK,Atoka,34.2590,-96.2025,0
@@ -261,7 +261,7 @@ Tamalpais Valley Junction|CA,Marin,37.8819,-122.5247,0
 Tamalpais-Homestead Valley|CA,Marin,37.8791,-122.5379,12
 Taman Estates|FL,Hillsborough,27.9718,-82.0627,0
 Tamanend|PA,Schuylkill,40.8437,-76.0394,0
-Tamaqua|PA,Schuylkill,40.7973,-75.9694,13
+Tamaqua|PA,Schuylkill,40.7973,-75.9694,13;PA,Schuylkill,40.7997,-75.9577,z9
 Tamara Estates|UT,Davis,41.0286,-111.9049,0
 Tamara Heights|IL,Kane,42.0028,-88.4312,0
 Tamarac|FL,Broward,26.2129,-80.2498,16
@@ -323,7 +323,7 @@ Tancrede|FL,Polk,27.9570,-81.9729,0
 Tandy|MS,Tallahatchie,33.9626,-90.1648,0;VA,Dickenson,37.2101,-82.3871,0
 Taney|ID,Nez Perce,46.5993,-116.5438,x
 Taney County|MO,,36.655,-93.041,c
-Taneytown|MD,Carroll,39.6579,-77.1744,13
+Taneytown|MD,Carroll,39.6579,-77.1744,13;MD,Carroll,39.6584,-77.1736,z9
 Taneyville|MO,Taney,36.7414,-93.0343,8
 Tanforan|CA,San Mateo,37.6385,-122.4114,0
 Tang-O-Mar Beach|FL,Walton,30.3724,-86.3447,0
@@ -658,7 +658,7 @@ Taylors Woods|GA,Muscogee,32.4515,-84.9105,0
 Taylorsburg|OH,Montgomery,39.8328,-84.2933,0
 Taylorshire|NY,Erie,42.7453,-78.6559,0
 Taylorsport|KY,Boone,39.0998,-84.6933,0
-Taylorstown|PA,Washington,40.1598,-80.3781,9;VA,Loudoun,39.2543,-77.5747,0;VA,Loudoun,39.2579,-77.5745,z9
+Taylorstown|PA,Washington,40.1598,-80.3781,9;VA,Loudoun,39.2543,-77.5747,0;VA,Loudoun,39.2579,-77.5745,z9;PA,Washington,40.1597,-80.3791,z9
 Taylorstown Station|PA,Washington,40.1501,-80.3712,0
 Taylorsville|CA,Plumas,40.0754,-120.8397,11;GA,Bartow,34.0862,-84.9874,8;IA,Fayette,42.7672,-91.6468,0;IN,Bartholomew,39.2959,-85.9508,9;KY,Spencer,38.0317,-85.3425,10;MD,Carroll,39.4579,-77.0866,0;MS,Hinds,32.2260,-90.2387,0;MS,Smith,31.8296,-89.4281,10;NC,Alexander,35.9218,-81.1765,11;OH,Highland,39.0773,-83.7341,0;OH,Montgomery,39.8642,-84.1663,0;PA,Bucks,40.2887,-74.8785,0;PA,Indiana,40.7112,-78.9764,0;TN,Maury,35.6359,-87.2742,0;TN,Wilson,36.2756,-86.1997,0;TX,Caldwell,29.8961,-97.4981,0;UT,Salt Lake,40.6677,-111.9388,16;VA,Hanover,37.8271,-77.4591,0
 Taylorsville Beach|NC,Alexander,35.8282,-81.2037,0
@@ -697,3 +697,7 @@ Tarpon Springs Greektown|FL,Pinellas,28.1513,-82.7601,z9
 Tangier Island|VA,Accomack,37.8294,-75.9910,z9
 Tauxemont|VA,Fairfax,38.7469,-77.0549,z9
 Tazewill|VA,Tazewell,37.1175,-81.5206,z9
+Tacony Disston Community Development|PA,Philadelphia,40.0245,-75.0449,z9
+Taylor-Cope|PA,Chester,39.9589,-75.6468,z9
+Table Rock State Park|SC,Pickens,35.0355,-82.7085,z9
+Taylor Downtown|TX,Williamson,30.5722,-97.4117,z9

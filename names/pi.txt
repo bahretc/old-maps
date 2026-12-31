@@ -170,7 +170,7 @@ Piggott|AR,Clay,36.3828,-90.1907,12
 Piggtown|MS,Leake,32.6499,-89.6159,0
 Piggville|KY,Powell,37.8641,-83.9066,x
 Pigs Ear|PA,Elk,41.5634,-78.9370,0
-Pigtown|OH,Carroll,40.5637,-81.0534,0
+Pigtown|OH,Carroll,40.5637,-81.0534,0;MD,Baltimore (city),39.2825,-76.6312,z9
 Pike|CA,Sierra,39.4391,-120.9980,11;GA,Gilmer,34.6659,-84.3824,x;IL,Pike,39.4598,-91.0351,0;IN,Boone,40.1242,-86.4819,0;NH,Grafton,44.0309,-72.0081,0;NY,Wyoming,42.5565,-78.1528,10;OK,Love,33.9645,-97.3253,0;TX,Collin,33.3223,-96.3030,0;WV,Ritchie,39.2834,-81.0815,0
 Pike Acres|GA,Houston,32.6671,-83.6488,0
 Pike City|AR,Pike,34.1123,-93.5752,0;OK,Carter,34.3686,-97.5003,x;VA,Carroll,36.7312,-80.4828,0
@@ -244,7 +244,7 @@ Pilot Knob|IN,Crawford,38.2826,-86.3497,0;KY,Warren,36.8466,-86.5815,x;MO,Iron,3
 Pilot Mound|IA,Boone,42.1644,-94.0166,7
 Pilot Mountain|NC,Surry,36.3865,-80.4695,10;TN,Morgan,36.1995,-84.6605,0
 Pilot Oak|KY,Graves,36.5467,-88.7223,0
-Pilot Point|TX,Denton,33.3965,-96.9606,13
+Pilot Point|TX,Denton,33.3965,-96.9606,13;TX,Denton,33.3960,-96.9612,z9
 Pilot Rock|IA,Butler,42.7739,-92.8496,0;OR,Umatilla,45.4832,-118.8300,10
 Pilot View|KY,Clark,37.9679,-84.0638,0
 Pilottown|DE,Sussex,38.7798,-75.1524,0;LA,Plaquemines,29.1816,-89.2576,0
@@ -348,10 +348,10 @@ Pine Forge|PA,Berks,40.2829,-75.6907,0
 Pine Fork|NC,Alleghany,36.4437,-81.2170,0
 Pine Furnace|PA,Armstrong,40.8537,-79.4292,0
 Pine Gap|OH,Adams,38.9567,-83.3141,0
-Pine Gardens|GA,Chatham,32.0663,-81.0601,0;VA,Petersburg (city),37.2065,-77.3725,0
+Pine Gardens|GA,Chatham,32.0663,-81.0601,0;VA,Petersburg (city),37.2065,-77.3725,0;GA,Chatham,32.0667,-81.0554,z9
 Pine Gate Village|OH,Portage,41.1694,-81.2617,0
 Pine Glen|PA,Centre,41.0889,-78.0567,7;PA,Mifflin,40.5017,-77.6803,0;WA,Kittitas,47.2212,-121.1306,0
-Pine Grove|AL,Baldwin,30.8335,-87.7411,0;AL,Bullock,32.0360,-85.5888,0;AL,Cherokee,34.0332,-85.7077,0;AL,DeKalb,34.2945,-85.7652,x;AL,Etowah,33.9279,-85.9472,0;AL,Etowah,34.0954,-86.2597,0;AL,Lee,32.7162,-85.2519,0;AL,Mobile,30.7132,-88.1311,0;AL,Pickens,33.3473,-88.2306,0;AL,Tallapoosa,32.7699,-85.7050,0;AR,Dallas,33.8823,-92.7718,0;AR,Polk,34.6084,-94.1041,0;CA,Amador,38.4130,-120.6588,12;CA,Lake,38.8282,-122.7311,0;CA,Mendocino,39.3493,-123.8142,0;CA,San Diego,32.9453,-116.7125,0;CA,Shasta,40.6649,-122.3533,0;CO,Jefferson,39.4100,-105.3239,0;CT,Northwest Hills,41.9998,-73.3546,0;CT,Southeastern Connecticut,41.3362,-72.1851,0;DE,Sussex,38.5398,-75.1163,0;FL,Hillsborough,27.9325,-82.5052,0;FL,Osceola,28.2597,-81.1845,0;GA,Appling,31.8132,-82.4474,0;GA,Newton,33.5696,-83.7168,0;IL,Cook,41.9525,-87.6448,0;IL,Cook,42.1133,-87.8508,0;IL,Grundy,41.3395,-88.4045,0;KY,Bath,38.0321,-83.6660,x;KY,Casey,37.3842,-85.0698,x;KY,Clark,38.0020,-84.3158,0;KY,Jackson,37.4534,-84.1310,x;KY,Laurel,37.0656,-84.1022,0;KY,Lincoln,37.4497,-84.5868,x;KY,Menifee,37.9038,-83.4878,x;LA,Bienville,32.2104,-93.0510,0;LA,Ouachita,32.4535,-92.0512,0;LA,Ouachita,32.5288,-92.1979,0;LA,St. Helena,30.7099,-90.7540,0;MA,Hampshire,42.3015,-72.6731,0;MA,Norfolk,42.1612,-70.9300,0;MD,Wicomico,38.3787,-75.5266,0;MI,Van Buren,42.3539,-85.8628,0;MS,Benton,34.7059,-89.1748,0;MS,Forrest,31.2782,-89.1806,0;MS,Hinds,32.1296,-90.3712,0;MS,Holmes,33.0265,-90.1459,0;MS,Lamar,31.1877,-89.4823,0;MS,Lee,34.0893,-88.7089,0;MS,Oktibbeha,33.3010,-88.7667,x;MS,Tippah,34.6643,-88.8012,0;MT,Blaine,47.9994,-108.6813,0;NC,Craven,34.9271,-76.9483,0;NJ,Burlington,39.8837,-74.8799,0;NV,Lyon,38.6782,-119.1240,0;NY,Lewis,43.7517,-75.3768,0;NY,Onondaga,42.8406,-76.3344,0;NY,Orange,41.4742,-74.5867,0;NY,Schenectady,42.7631,-73.9868,0;NY,Schoharie,42.5306,-74.2582,0;NY,St. Lawrence,44.7742,-75.2852,0;OH,Franklin,39.9007,-83.1066,0;OH,Hocking,39.5978,-82.5504,x;OH,Jackson,39.1715,-82.6999,0;OH,Lawrence,38.6081,-82.7049,0;OR,Hood River,45.6540,-121.5137,0;OR,Klamath,42.1818,-121.6711,0;OR,Wasco,45.1087,-121.3637,12;PA,Cambria,40.4853,-78.6206,0;PA,Clearfield,40.9789,-78.4531,0;PA,Lancaster,39.7946,-76.0469,0;PA,Perry,40.3823,-77.4442,0;PA,Schuylkill,40.5484,-76.3847,11;PA,Susquehanna,41.6579,-75.8005,0;PA,Venango,41.1876,-79.7737,0;SC,Berkeley,33.0435,-79.9884,0;SC,Florence,34.1340,-79.7734,0;SC,Spartanburg,34.8879,-82.0498,0;TN,Greene,36.3668,-82.7363,0;TN,Loudon,35.8062,-84.3608,0;TN,McMinn,35.5862,-84.6235,0;TN,Sevier,35.8159,-83.5779,0;TN,Van Buren,35.7001,-85.4855,0;TX,Cherokee,31.8816,-95.3302,0;TX,Henderson,32.1354,-95.7969,0;TX,Newton,30.7710,-93.8099,0;TX,Orange,30.1088,-93.7579,0;VA,Clarke,39.1193,-77.8653,0;VA,Page,38.5360,-78.4800,0;VA,Salem (city),37.2985,-80.0345,0;VA,Washington,36.7226,-82.2679,0;WA,Clark,45.9023,-122.6593,0;WA,Ferry,48.6502,-118.6838,8;WI,Brown,44.4164,-87.8887,0;WI,Chippewa,44.8997,-91.6304,0;WV,Fayette,38.0809,-81.0457,0;WV,Marion,39.5001,-80.1962,0;WV,Pleasants,39.3670,-81.0443,0;WV,Wetzel,39.5659,-80.6790,8
+Pine Grove|AL,Baldwin,30.8335,-87.7411,0;AL,Bullock,32.0360,-85.5888,0;AL,Cherokee,34.0332,-85.7077,0;AL,DeKalb,34.2945,-85.7652,x;AL,Etowah,33.9279,-85.9472,0;AL,Etowah,34.0954,-86.2597,0;AL,Lee,32.7162,-85.2519,0;AL,Mobile,30.7132,-88.1311,0;AL,Pickens,33.3473,-88.2306,0;AL,Tallapoosa,32.7699,-85.7050,0;AR,Dallas,33.8823,-92.7718,0;AR,Polk,34.6084,-94.1041,0;CA,Amador,38.4130,-120.6588,12;CA,Lake,38.8282,-122.7311,0;CA,Mendocino,39.3493,-123.8142,0;CA,San Diego,32.9453,-116.7125,0;CA,Shasta,40.6649,-122.3533,0;CO,Jefferson,39.4100,-105.3239,0;CT,Northwest Hills,41.9998,-73.3546,0;CT,Southeastern Connecticut,41.3362,-72.1851,0;DE,Sussex,38.5398,-75.1163,0;FL,Hillsborough,27.9325,-82.5052,0;FL,Osceola,28.2597,-81.1845,0;GA,Appling,31.8132,-82.4474,0;GA,Newton,33.5696,-83.7168,0;IL,Cook,41.9525,-87.6448,0;IL,Cook,42.1133,-87.8508,0;IL,Grundy,41.3395,-88.4045,0;KY,Bath,38.0321,-83.6660,x;KY,Casey,37.3842,-85.0698,x;KY,Clark,38.0020,-84.3158,0;KY,Jackson,37.4534,-84.1310,x;KY,Laurel,37.0656,-84.1022,0;KY,Lincoln,37.4497,-84.5868,x;KY,Menifee,37.9038,-83.4878,x;LA,Bienville,32.2104,-93.0510,0;LA,Ouachita,32.4535,-92.0512,0;LA,Ouachita,32.5288,-92.1979,0;LA,St. Helena,30.7099,-90.7540,0;MA,Hampshire,42.3015,-72.6731,0;MA,Norfolk,42.1612,-70.9300,0;MD,Wicomico,38.3787,-75.5266,0;MI,Van Buren,42.3539,-85.8628,0;MS,Benton,34.7059,-89.1748,0;MS,Forrest,31.2782,-89.1806,0;MS,Hinds,32.1296,-90.3712,0;MS,Holmes,33.0265,-90.1459,0;MS,Lamar,31.1877,-89.4823,0;MS,Lee,34.0893,-88.7089,0;MS,Oktibbeha,33.3010,-88.7667,x;MS,Tippah,34.6643,-88.8012,0;MT,Blaine,47.9994,-108.6813,0;NC,Craven,34.9271,-76.9483,0;NJ,Burlington,39.8837,-74.8799,0;NV,Lyon,38.6782,-119.1240,0;NY,Lewis,43.7517,-75.3768,0;NY,Onondaga,42.8406,-76.3344,0;NY,Orange,41.4742,-74.5867,0;NY,Schenectady,42.7631,-73.9868,0;NY,Schoharie,42.5306,-74.2582,0;NY,St. Lawrence,44.7742,-75.2852,0;OH,Franklin,39.9007,-83.1066,0;OH,Hocking,39.5978,-82.5504,x;OH,Jackson,39.1715,-82.6999,0;OH,Lawrence,38.6081,-82.7049,0;OR,Hood River,45.6540,-121.5137,0;OR,Klamath,42.1818,-121.6711,0;OR,Wasco,45.1087,-121.3637,12;PA,Cambria,40.4853,-78.6206,0;PA,Clearfield,40.9789,-78.4531,0;PA,Lancaster,39.7946,-76.0469,0;PA,Perry,40.3823,-77.4442,0;PA,Schuylkill,40.5484,-76.3847,11;PA,Susquehanna,41.6579,-75.8005,0;PA,Venango,41.1876,-79.7737,0;SC,Berkeley,33.0435,-79.9884,0;SC,Florence,34.1340,-79.7734,0;SC,Spartanburg,34.8879,-82.0498,0;TN,Greene,36.3668,-82.7363,0;TN,Loudon,35.8062,-84.3608,0;TN,McMinn,35.5862,-84.6235,0;TN,Sevier,35.8159,-83.5779,0;TN,Van Buren,35.7001,-85.4855,0;TX,Cherokee,31.8816,-95.3302,0;TX,Henderson,32.1354,-95.7969,0;TX,Newton,30.7710,-93.8099,0;TX,Orange,30.1088,-93.7579,0;VA,Clarke,39.1193,-77.8653,0;VA,Page,38.5360,-78.4800,0;VA,Salem (city),37.2985,-80.0345,0;VA,Washington,36.7226,-82.2679,0;WA,Clark,45.9023,-122.6593,0;WA,Ferry,48.6502,-118.6838,8;WI,Brown,44.4164,-87.8887,0;WI,Chippewa,44.8997,-91.6304,0;WV,Fayette,38.0809,-81.0457,0;WV,Marion,39.5001,-80.1962,0;WV,Pleasants,39.3670,-81.0443,0;WV,Wetzel,39.5659,-80.6790,8;PA,Schuylkill,40.5454,-76.3862,z9
 Pine Grove Beach|MI,Cheboygan,45.4556,-84.2986,0;MI,Lake,43.8220,-85.9620,0
 Pine Grove Court|VA,Hampton (city),37.0571,-76.3430,0
 Pine Grove Estates|MD,Charles,38.5193,-76.7650,0;TN,Cumberland,35.9967,-84.9611,0
@@ -616,7 +616,7 @@ Pineview Hills|IL,Will,41.6236,-87.9161,0;NC,Wake,35.7718,-78.7075,0;SC,Berkeley
 Pineview Lakes|SC,Chester,34.6835,-81.1970,0
 Pineview Terrace|TX,Harris,29.8131,-95.8126,0
 Pinevillage North|TX,Harris,29.9016,-95.3083,0
-Pineville|AL,Monroe,31.7427,-87.1772,0;AR,Izard,36.1628,-92.1071,7;CT,Northeastern Connecticut,41.8829,-71.8512,0;FL,Escambia,30.8988,-87.5825,0;GA,Marion,32.2549,-84.6202,0;KY,Bell,36.7620,-83.6949,11;LA,Rapides,31.3224,-92.4343,14;MN,St. Louis,47.5360,-92.2941,0;MO,McDonald,36.5945,-94.3841,10;MS,Smith,32.1352,-89.4028,0;NC,Mecklenburg,35.0832,-80.8923,13;NY,Oswego,43.5290,-76.0391,0;PA,Bucks,40.2962,-75.0057,0;PA,Warren,41.6320,-79.5053,0;SC,Berkeley,33.4282,-80.0292,0;TN,Hamblen,36.2248,-83.2468,0;TN,Hamilton,35.0695,-85.3302,0;VA,Rockingham,38.3437,-78.7934,0;VA,Suffolk (city),36.6715,-76.8208,0;WV,Wyoming,37.5832,-81.5370,9;NC,Mecklenburg,35.0857,-80.8909,z9
+Pineville|AL,Monroe,31.7427,-87.1772,0;AR,Izard,36.1628,-92.1071,7;CT,Northeastern Connecticut,41.8829,-71.8512,0;FL,Escambia,30.8988,-87.5825,0;GA,Marion,32.2549,-84.6202,0;KY,Bell,36.7620,-83.6949,11;LA,Rapides,31.3224,-92.4343,14;MN,St. Louis,47.5360,-92.2941,0;MO,McDonald,36.5945,-94.3841,10;MS,Smith,32.1352,-89.4028,0;NC,Mecklenburg,35.0832,-80.8923,13;NY,Oswego,43.5290,-76.0391,0;PA,Bucks,40.2962,-75.0057,0;PA,Warren,41.6320,-79.5053,0;SC,Berkeley,33.4282,-80.0292,0;TN,Hamblen,36.2248,-83.2468,0;TN,Hamilton,35.0695,-85.3302,0;VA,Rockingham,38.3437,-78.7934,0;VA,Suffolk (city),36.6715,-76.8208,0;WV,Wyoming,37.5832,-81.5370,9;NC,Mecklenburg,35.0857,-80.8909,z9;SC,Berkeley,33.4261,-80.0273,z9
 Pineville Junction|LA,Rapides,31.3121,-92.4274,0
 Pinewald|NJ,Ocean,39.8957,-74.1729,0
 Pinewell|VA,Norfolk (city),36.9494,-76.2508,0
@@ -748,7 +748,7 @@ Pinon|AZ,Navajo,36.1008,-110.2260,12
 Pinon Hills Estates|CA,San Bernardino,34.4700,-117.6348,0
 Pinon Pines Estates|CA,Kern,34.8289,-119.0429,0
 Pinon Ridge Estates|NM,Bernalillo,35.1494,-106.3539,0
-Pinopolis|SC,Berkeley,33.2266,-80.0376,10
+Pinopolis|SC,Berkeley,33.2266,-80.0376,10;SC,Berkeley,33.2313,-80.0344,z9
 Pinos Altos|NM,Grant,32.8634,-108.2214,9;NM,San Miguel,35.1631,-105.3914,0
 Pinson|AL,Jefferson,33.6890,-86.6833,13;GA,Floyd,34.3631,-85.0636,0;NC,Randolph,35.5257,-80.0334,0;TN,Madison,35.4901,-88.7206,11
 Pinsonfork|KY,Pike,37.5532,-82.2638,0
@@ -892,7 +892,7 @@ Pittsboro|IN,Hendricks,39.8639,-86.4669,12;MS,Calhoun,33.9404,-89.3376,7;NC,Chat
 Pittsburg|AL,Lawrence,34.5254,-87.2059,0;CA,Contra Costa,38.0280,-121.8847,16;CO,Gunnison,38.9522,-107.0625,0;FL,Polk,27.6539,-81.5026,0;GA,DeKalb,33.8807,-84.2194,0;IA,Van Buren,40.7464,-91.9918,0;IL,Fayette,38.8714,-89.2117,0;IL,Williamson,37.7770,-88.8495,9;IN,Carroll,40.5928,-86.7017,7;KS,Crawford,37.4109,-94.7050,14;KY,Laurel,37.1601,-84.1041,0;MI,Shiawassee,42.8925,-84.2219,0;MO,Hickory,37.8339,-93.3005,0;NC,Rowan,35.8251,-80.7003,0;NH,Coos,45.0512,-71.3915,0;OK,Pittsburg,34.7132,-95.8500,7;OR,Columbia,45.9007,-123.1523,0;SC,Greenwood,33.9868,-82.0032,0;TX,Camp,32.9954,-94.9658,12;UT,Piute,38.5053,-112.2594,0
 Pittsburg County|OK,,34.924,-95.748,c
 Pittsburg Landing|MI,Cheboygan,45.3992,-84.6431,0;TN,Hardin,35.1523,-88.3228,0
-Pittsburgh|KY,Bath,38.1998,-83.7769,x;ND,Pembina,48.6294,-97.1781,0;NV,Lander,40.4285,-116.8223,x;PA,Allegheny,40.4406,-79.9959,18
+Pittsburgh|KY,Bath,38.1998,-83.7769,x;ND,Pembina,48.6294,-97.1781,0;NV,Lander,40.4285,-116.8223,x;PA,Allegheny,40.4406,-79.9959,18;GA,Fulton,33.7290,-84.4020,z9
 Pittsburgh Junction|OH,Harrison,40.3320,-80.9506,0
 Pittsfield|IL,Pike,39.6078,-90.8051,12;MA,Berkshire,42.4501,-73.2454,15;ME,Somerset,44.7826,-69.3834,13;MI,Washtenaw,42.2103,-83.7241,0;NH,Merrimack,43.3059,-71.3242,10;NY,Otsego,42.6387,-75.2813,0;OH,Lorain,41.2370,-82.2190,0;PA,Warren,41.8356,-79.3814,0;VT,Rutland,43.7723,-72.8129,0;WI,Brown,44.5994,-88.2451,0
 Pittsford|MI,Hillsdale,41.8623,-84.4769,10;NY,Monroe,43.0906,-77.5150,10;VT,Rutland,43.7067,-73.0282,10
@@ -943,3 +943,11 @@ Pisgah Home|CA,Los Angeles,34.1104,-118.1875,z9
 Pigeon Key|FL,Monroe,24.7042,-81.1550,z9
 Pittsford Village|NY,Monroe,43.0900,-77.5176,z9
 Piedmont Camp Meeting Grounds|VA,Montgomery,37.1040,-80.2172,z9
+Pigtail Alley|GA,Stewart,32.0472,-84.8003,z9
+Pinched Gut|GA,Richmond,33.4666,-81.9550,z9
+Pine Street Neighborhood|MD,Dorchester,38.5673,-76.0816,z9
+Piscataway Village|MD,Prince George's,38.7025,-76.9696,z9
+Pierceville Run Agricultural|PA,York,39.7670,-76.7718,z9
+Pittsburgh Central Downtown|PA,Allegheny,40.4415,-79.9969,z9
+Pittsburgh Renaissance|PA,Allegheny,40.4433,-80.0077,z9
+Pine Bluff-Fitzhugh|TX,Lamar,33.6647,-95.5485,z9

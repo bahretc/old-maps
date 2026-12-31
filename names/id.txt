@@ -71,7 +71,7 @@ Idylside|IL,Will,41.5189,-88.1220,0
 Idylwide|MA,Middlesex,42.4332,-71.2520,0
 Idylwild|FL,Alachua,29.6177,-82.3484,0
 Idylwilde|CO,Larimer,40.7008,-105.6547,0;GA,Columbia,33.5224,-82.1332,0
-Idylwood|GA,Clarke,33.8746,-83.3143,0;TX,Harris,29.7214,-95.3094,0;VA,Fairfax,38.8951,-77.2116,11
+Idylwood|GA,Clarke,33.8746,-83.3143,0;TX,Harris,29.7214,-95.3094,0;VA,Fairfax,38.8951,-77.2116,11;TX,Harris,29.7206,-95.3097,z9
 Idywyld|PA,York,39.9907,-76.6864,0
 Idaho State University|ID,Bannock,42.8638,-112.4323,y14
 IDSVA|ME,Cumberland,43.6614,-70.2517,y8,Institute for Doctoral Studies in the Visual Arts

@@ -154,7 +154,7 @@ Temperence Hill|MS,Monroe,33.7918,-88.3417,x
 Tempest|NV,Lincoln,38.0800,-114.6194,x
 Tempie Hill|SC,Union,34.7265,-81.6884,0
 Tempiute|NV,Lincoln,37.6525,-115.6359,0
-Temple|AR,Little River,33.5823,-93.9907,0;GA,Carroll,33.7371,-85.0324,13;IN,Crawford,38.3445,-86.4158,0;LA,Vernon,31.2782,-92.9554,0;ME,Franklin,44.6851,-70.2265,0;MI,Clare,44.0309,-85.0284,0;MO,Vernon,37.8978,-94.4516,x;ND,Williams,48.3889,-103.0560,0;NH,Hillsborough,42.8181,-71.8515,0;OK,Cotton,34.2720,-98.2359,10;PA,Berks,40.4087,-75.9216,8;TX,Bell,31.0982,-97.3428,17
+Temple|AR,Little River,33.5823,-93.9907,0;GA,Carroll,33.7371,-85.0324,13;IN,Crawford,38.3445,-86.4158,0;LA,Vernon,31.2782,-92.9554,0;ME,Franklin,44.6851,-70.2265,0;MI,Clare,44.0309,-85.0284,0;MO,Vernon,37.8978,-94.4516,x;ND,Williams,48.3889,-103.0560,0;NH,Hillsborough,42.8181,-71.8515,0;OK,Cotton,34.2720,-98.2359,10;PA,Berks,40.4087,-75.9216,8;TX,Bell,31.0982,-97.3428,17;TX,Bell,31.0988,-97.3410,z9
 Temple Acres|TN,Knox,36.1004,-83.9252,0
 Temple Bluff|FL,Hillsborough,28.0190,-82.4134,0
 Temple Braska|FL,Hillsborough,28.0333,-82.4508,0
@@ -275,7 +275,7 @@ Tererro|NM,San Miguel,35.7420,-105.6750,0
 Terese|AL,Barbour,31.8049,-85.1638,0;CA,Kern,35.5669,-117.7792,x
 Teresita|KY,Owen,38.3928,-84.7761,0;MO,Shannon,36.9848,-91.6288,0;NC,Macon,35.1029,-83.4504,0;OK,Cherokee,36.1095,-94.9927,13
 Terhune|IN,Boone,40.1653,-86.2803,0
-Terlingua|TX,Brewster,29.3216,-103.6160,13
+Terlingua|TX,Brewster,29.3216,-103.6160,13;TX,Brewster,29.3212,-103.6164,z9
 Terlingua Abaja|TX,Brewster,29.1935,-103.6074,0
 Terlton|OK,Pawnee,36.1881,-96.4903,6
 Terminal|UT,Salt Lake,40.7558,-112.0094,0
@@ -492,3 +492,7 @@ Texas A&M University-Central Texas|TX,Bell,31.0534,-97.7752,y11
 Texas State Technical College|TX,McLennan,31.6393,-97.0847,y14
 Teachers College of San Joaquin|CA,San Joaquin,37.9087,-121.2315,y8
 Texas Tech University Health Sciences Center-El Paso|TX,El Paso,31.7719,-106.4312,y8
+Techwood Homes|GA,Fulton,33.7680,-84.3915,z9
+Teller Brothers-Reed Tobacco|PA,Lancaster,40.0431,-76.2934,z9
+Texas Technological College|TX,Lubbock,33.5842,-101.8750,z9
+Texas Textile Mills-L.L. Sams Company|TX,McLennan,31.5452,-97.1089,z9

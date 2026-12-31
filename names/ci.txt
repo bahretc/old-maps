@@ -98,7 +98,7 @@ Circleville|IN,Rush,39.6003,-85.4391,0;KS,Jackson,39.5083,-95.8586,7;NY,Orange,4
 Circlewood|AL,Tuscaloosa,33.1904,-87.5108,0;OH,Cuyahoga,41.4468,-81.8975,0
 Cirtsville|WV,Raleigh,37.8815,-81.2659,0
 Ciruela|NM,Mora,35.9545,-104.8186,0
-Cisco|AR,Carroll,36.3759,-93.4941,0;CA,Placer,39.3016,-120.5469,0;GA,Murray,34.9512,-84.7363,0;IL,Piatt,40.0114,-88.7262,8;KY,Magoffin,37.8526,-83.1352,0;MA,Nantucket,41.2543,-70.1536,0;NC,Chowan,36.1899,-76.6338,0;TX,Eastland,32.3882,-98.9792,12;UT,Grand,38.9700,-109.3207,0;WV,Ritchie,39.1287,-81.2846,0
+Cisco|AR,Carroll,36.3759,-93.4941,0;CA,Placer,39.3016,-120.5469,0;GA,Murray,34.9512,-84.7363,0;IL,Piatt,40.0114,-88.7262,8;KY,Magoffin,37.8526,-83.1352,0;MA,Nantucket,41.2543,-70.1536,0;NC,Chowan,36.1899,-76.6338,0;TX,Eastland,32.3882,-98.9792,12;UT,Grand,38.9700,-109.3207,0;WV,Ritchie,39.1287,-81.2846,0;TX,Eastland,32.3888,-98.9841,z9
 Cisco Grove|CA,Placer,39.3099,-120.5399,0
 Cisco Indian Village|TN,Madison,35.4959,-88.6820,x
 Cisky Park|FL,Lake,28.7947,-81.8492,0
@@ -202,3 +202,4 @@ Citrus Square|CA,Los Angeles,34.0751,-118.3413,z9
 City of Alachua Downtown|FL,Alachua,29.7900,-82.4947,z9
 City Hall|NY,Monroe,43.1546,-77.6137,z9
 City of Fairfax|VA,Fairfax (city),38.8468,-77.3069,z9
+City of Camden|SC,Kershaw,34.2394,-80.6068,z9

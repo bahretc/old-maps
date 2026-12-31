@@ -7,7 +7,7 @@ Adah|PA,Fayette,39.8965,-79.9220,0
 Adair|IA,Guthrie,41.5005,-94.6436,10;ID,Shoshone,47.3421,-115.6121,0;IL,McDonough,40.4189,-90.4968,8;KY,Hancock,37.9506,-86.8267,0;MI,St. Clair,42.7981,-82.6338,0;MO,Adair,40.2523,-92.3766,0;MS,Carroll,33.3137,-90.0906,0;OH,Columbiana,40.7937,-80.9559,0;OK,Mayes,36.4368,-95.2714,10;TN,Madison,35.7142,-88.9609,0;TX,Terry,32.9629,-102.2546,0
 Adair County|IA,,41.331,-94.471,c;KY,,37.104,-85.281,c;MO,,40.191,-92.601,c;OK,,35.884,-94.659,c
 Adair Village|OR,Benton,44.6707,-123.2179,10
-Adairsville|GA,Bartow,34.3687,-84.9341,12
+Adairsville|GA,Bartow,34.3687,-84.9341,12;GA,Bartow,34.3676,-84.9342,z9
 Adairville|KY,Logan,36.6675,-86.8519,10
 Adako|NC,Caldwell,35.9043,-81.7040,0
 Adaland|WV,Barbour,39.2087,-80.0767,0
@@ -183,3 +183,4 @@ Adelphi University|NY,Nassau,40.7214,-73.6533,y13
 Adler Graduate School|MN,Hennepin,44.8935,-93.4102,y8
 Addisleigh Park|NY,Queens,40.6941,-73.7737,z9
 Adam J.N.-AM&A|NY,Erie,42.8862,-78.8732,z9
+Adair Park|GA,Fulton,33.7311,-84.4093,z9

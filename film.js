@@ -383,6 +383,7 @@ function filmCore() {
       get more() { const p = now(); return !p || s.lost() ? 'This page lines these photos up with one from 1993, by matching roads, field edges and shores. Here too little of it matched, so nothing is shown.' : `Taken ${when(p)} for the state’s road work. The state only lists roughly where each photo was taken, so this page lined it up with a photo from 1993, by matching roads, field edges and shores. It is usually within ${FIT}, more in the mountains. This one is film M-${p.roll.replace(/^\d+/, d => d.padStart(4, '0'))}, picture ${p.n}. With those numbers you can order a sharper scan from the state.`; },
       link: ['The state’s page about its aerial photos', 'https://connect.ncdot.gov/resources/Photogrammetry/Pages/Aerial-Imagery-Assets.aspx'],
       get near() { const p = now(); return p ? Math.max(12.5, Math.min(15.5, Math.log2(156543 / p.k / (0.9 * p.g / 260)))) : 14; }, get less() { const p = now(); return p ? 3 * soft(p, map.getZoom()) : 0; },
+      get grain() { const p = now(); return p ? p.g / 1060 : 0; }, // meters of ground in one dot
       ready: () => used.some(p => covers(p, ...here())),       // is a photo of the middle of the screen lined up?
       lost() { const q = here(); return !s.ready() && (failed(...q) > 2 || !best(...q).length); }, // was it tried, without luck?
       // on the bar? null: not known yet, but it is being looked at. quiet: just asking, don't go and look
@@ -418,7 +419,7 @@ function filmCore() {
   const want = s => { if (wire.saveData || /2g/.test(wire.effectiveType || '')) return; next.push(s); tick ||= setTimeout(() => { tick = 0; wants = [...new Set(next)]; next = []; run(); }, 0); };
   const run = async () => { if (looking) return; looking = true; await nap(400); while (wants.length) { if (Date.now() < sore || Date.now() - still < 500) { await nap(300); continue; } const s = wants.shift(), q = here().join(); try { await s.seek(); sore = 0; if (here().join() === q) { changed(); await nap(50); } } catch (e) { s.sore = (s.sore || 0) + 1; if (s.sore < 4) { wants.push(s); sore = Date.now() + 15000 * s.sore; } } } looking = false; };
 
-  return { at(lat, lon) {
+  return { due(lat, lon) { if (lon < -84.5 || lon > -75.3 || lat < 33.7 || lat > 36.75) return false; if (!have?.in) return true; const k = `${Math.floor(lon / C)}_${Math.floor(lat / C)}`; return have.has(k) && (!cells.get(k) || looking || !!tick); }, at(lat, lon) {
     if (lon < -84.5 || lon > -75.3 || lat < 33.7 || lat > 36.75) return []; around(lat, lon); const x = mx(lon), y = my(lat), ys = new Set(); for (const c of near) for (const [k, l] of c) if (!ys.has(k) && l.some(p => off(p, x, y) < YES * p.g)) ys.add(k);
     for (const [k, s] of years) if (s.shown || s.ready()) ys.add(k); return [...ys].sort().map(k => years.get(k) || years.set(k, year(k)).get(k)).filter(s => s.offered());
   } };

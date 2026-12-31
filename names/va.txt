@@ -63,7 +63,7 @@ Valdez|CA,Yolo,38.3260,-121.6133,0;CO,Las Animas,37.1222,-104.7019,10;FL,Volusia
 Valdina Farms|TX,Medina,29.4944,-99.3806,0
 Valdo|GA,Spalding,33.2798,-84.3769,x
 Valdora|IA,Clayton,43.0242,-91.3451,x
-Valdosta|AL,Colbert,34.7165,-87.7236,0;GA,Lowndes,30.8327,-83.2785,16
+Valdosta|AL,Colbert,34.7165,-87.7236,0;GA,Lowndes,30.8327,-83.2785,16;GA,Lowndes,30.8317,-83.2786,z9
 Vale|CA,Solano,38.3202,-121.7855,0;MD,Harford,39.5334,-76.3914,0;MO,Jackson,38.9436,-94.4377,0;NC,Avery,36.0971,-81.9451,0;NC,Lincoln,35.5399,-81.3973,0;OR,Malheur,43.9821,-117.2382,11;SD,Butte,44.6203,-103.4021,10;TN,Carroll,36.1067,-88.2589,0;VA,Fairfax,38.8909,-77.3483,0;WV,Greenbrier,37.8804,-80.7218,0
 Vale Hills|MD,Harford,39.5362,-76.3889,0
 Vale Summit|MD,Allegany,39.6187,-78.9061,9
@@ -456,7 +456,7 @@ Vanderburg|KY,Webster,37.4873,-87.6442,0;NJ,Monmouth,40.3143,-74.1890,0
 Vanderburgh County|IN,,38.025,-87.586,c
 Vandercook|IL,Vermilion,40.1003,-87.6481,0
 Vandercook Lake|MI,Jackson,42.1934,-84.3911,12
-Vandergrift|PA,Westmoreland,40.6028,-79.5648,12
+Vandergrift|PA,Westmoreland,40.6028,-79.5648,12;PA,Westmoreland,40.6033,-79.5619,z9
 Vandergrift Heights|PA,Westmoreland,40.5953,-79.5728,0
 Vanderhoof|OH,Athens,39.2020,-81.8610,0
 Vanderpool|TX,Bandera,29.7452,-99.5551,0;VA,Highland,38.3696,-79.6253,0
@@ -644,3 +644,4 @@ Vardell Family Cottages|NC,Watauga,36.1267,-81.6780,z9
 Vallejo Old City|CA,Solano,38.1017,-122.2508,z9
 Valhalla Highlands|NY,Putnam,41.4774,-73.9335,z9
 Van Houten's Landing|NY,Rockland,41.1008,-73.9163,z9
+Vaucluse Mill Village|SC,Aiken,33.6151,-81.8032,z9

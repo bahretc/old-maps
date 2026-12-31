@@ -90,3 +90,5 @@ A.I.T|MO,St. Louis (city),38.6343,-90.2378,y8,Aquinas Institute of Theology
 Aiken Technical College|SC,Aiken,33.5338,-81.8417,y11
 AIMC|CA,Alameda,37.8628,-122.2676,y8,Acupuncture and Integrative Medicine College-Berkeley
 AIE|LA,Lafayette,30.2200,-92.0433,y8,Academy of Interactive Entertainment
+Airview|MD,Frederick,39.4406,-77.5292,z9
+Aiken Winter Colony|SC,Aiken,33.5507,-81.7420,z9;SC,Aiken,33.5545,-81.7207,z9

@@ -54,7 +54,7 @@ Slates Hot Springs|CA,Monterey,36.1236,-121.6372,0
 Slatestone|NC,Beaufort,35.5727,-76.9222,0;TN,Anderson,36.1859,-84.1963,0
 Slateville|NY,Washington,43.3306,-73.2893,0;PA,Lehigh,40.6640,-75.8671,0
 Slatey|KY,Rowan,38.1482,-83.5999,x
-Slatington|AR,Montgomery,34.4640,-93.8738,x;PA,Lehigh,40.7484,-75.6119,12
+Slatington|AR,Montgomery,34.4640,-93.8738,x;PA,Lehigh,40.7484,-75.6119,12;PA,Lehigh,40.7475,-75.6130,z9
 Slaton|TX,Lubbock,33.4373,-101.6435,12
 Slatter Branch|KY,Pike,37.6908,-82.3084,x
 Slaty Fork|WV,Pocahontas,38.4165,-80.1267,0
@@ -109,7 +109,7 @@ Slicklizzard|AL,Walker,33.9646,-87.5020,0
 Slickpoo|ID,Lewis,46.3168,-116.7110,0
 Slickport|PA,Cambria,40.6731,-78.7097,0
 Slickrock Ford|NC,Macon,35.1993,-83.5249,0
-Slickville|PA,Westmoreland,40.4598,-79.5231,8
+Slickville|PA,Westmoreland,40.4598,-79.5231,8;PA,Westmoreland,40.4575,-79.5227,z9
 Slickway|KY,Franklin,38.1870,-84.7991,0
 Slide|TX,Lubbock,33.4140,-101.9299,0
 Slidell|LA,St. Tammany,30.2752,-89.7812,15;MD,Montgomery,39.2195,-77.3319,0;TX,Wise,33.3598,-97.3917,0

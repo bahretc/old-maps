@@ -147,7 +147,7 @@ Sugarmill Woods|FL,Citrus,28.7322,-82.5062,14
 Sugarpine|CA,Tuolumne,38.0583,-120.2016,0
 Sugartit|KY,Boone,38.9728,-84.6627,0
 Sugarton|FL,Hendry,26.7653,-80.9603,0
-Sugartown|GA,Catoosa,34.8862,-85.0716,0;LA,Beauregard,30.8399,-93.0149,10;NC,Yadkin,36.1501,-80.6201,0;NY,Cattaraugus,42.2378,-78.5945,0;PA,Chester,39.9998,-75.5080,0
+Sugartown|GA,Catoosa,34.8862,-85.0716,0;LA,Beauregard,30.8399,-93.0149,10;NC,Yadkin,36.1501,-80.6201,0;NY,Cattaraugus,42.2378,-78.5945,0;PA,Chester,39.9998,-75.5080,0;PA,Chester,40.0002,-75.5068,z9
 Sugartree|MO,Carroll,39.2720,-93.5977,0;MO,Phelps,37.9678,-91.9707,0
 Sugarvale Estates|MD,Baltimore,39.4487,-76.7172,0
 Sugarvalley|PA,Montgomery,40.2112,-75.3196,0
@@ -304,7 +304,7 @@ Summerton|MI,Gratiot,43.4664,-84.7261,0;SC,Clarendon,33.6082,-80.3512,10
 Summertown|CA,Shasta,40.5443,-121.5675,0;GA,Emanuel,32.7460,-82.2762,7;TN,Hamilton,35.1684,-85.3025,0;TN,Lawrence,35.4348,-87.3128,10
 Summertree|MS,Madison,32.4765,-90.1376,0;UT,Davis,40.8994,-111.9041,0
 Summerview Oaks|FL,Hillsborough,27.7978,-82.3369,0
-Summerville|AL,Mobile,30.7455,-88.0767,0;AR,Calhoun,33.5204,-92.3557,0;CA,Siskiyou,41.0988,-123.0678,0;CA,Tehama,40.1957,-121.6814,x;CO,Boulder,40.0569,-105.3944,0;GA,Chattooga,34.4806,-85.3477,12;GA,Gwinnett,33.9479,-84.0313,0;GA,Richmond,33.4743,-82.0185,0;IL,Macoupin,39.1889,-90.1237,0;LA,LaSalle,31.7554,-92.1624,0;MD,Calvert,38.3326,-76.4802,x;MO,Boone,38.8606,-92.2110,x;MS,Noxubee,32.9440,-88.7353,x;NY,Monroe,43.2565,-77.6011,0;OR,Union,45.4885,-118.0030,7;PA,Jefferson,41.1162,-79.1867,9;SC,Dorchester,33.0185,-80.1756,16;SC,Richland,34.2090,-81.3095,0;SD,Perkins,45.7739,-102.1774,0;TX,Gonzales,29.4552,-97.4705,0
+Summerville|AL,Mobile,30.7455,-88.0767,0;AR,Calhoun,33.5204,-92.3557,0;CA,Siskiyou,41.0988,-123.0678,0;CA,Tehama,40.1957,-121.6814,x;CO,Boulder,40.0569,-105.3944,0;GA,Chattooga,34.4806,-85.3477,12;GA,Gwinnett,33.9479,-84.0313,0;GA,Richmond,33.4743,-82.0185,0;IL,Macoupin,39.1889,-90.1237,0;LA,LaSalle,31.7554,-92.1624,0;MD,Calvert,38.3326,-76.4802,x;MO,Boone,38.8606,-92.2110,x;MS,Noxubee,32.9440,-88.7353,x;NY,Monroe,43.2565,-77.6011,0;OR,Union,45.4885,-118.0030,7;PA,Jefferson,41.1162,-79.1867,9;SC,Dorchester,33.0185,-80.1756,16;SC,Richland,34.2090,-81.3095,0;SD,Perkins,45.7739,-102.1774,0;TX,Gonzales,29.4552,-97.4705,0;GA,Chattooga,34.4804,-85.3476,z9;GA,Richmond,33.4758,-82.0185,z9;SC,Dorchester,33.0149,-80.1829,z9
 Summerville Farms|SC,Dorchester,32.9738,-80.2157,0
 Summerville Park|GA,Floyd,34.2759,-85.1702,0
 Summerville Place|SC,Dorchester,32.9863,-80.1415,0
@@ -361,7 +361,7 @@ Sumor Estates|MD,Carroll,39.4807,-76.9319,0
 Sumpter|AR,Bradley,33.4857,-92.0493,0;KY,Wayne,36.7609,-84.8466,0;LA,Lincoln,32.5815,-92.5832,x;OK,Kay,36.8836,-97.2945,0;OR,Baker,44.7457,-118.2022,8;TN,Sullivan,36.4973,-82.2937,x;TX,Trinity,31.0366,-95.0538,x
 Sumpter Ridge|GA,Cherokee,34.0887,-84.5697,0
 Sumrall|MS,Clarke,31.9071,-88.7125,0;MS,Lamar,31.4174,-89.5423,11
-Sumter|AL,Jefferson,33.3534,-87.1278,0;GA,Sumter,31.9493,-84.2549,0;MN,McLeod,44.7394,-94.2633,0;NE,Valley,41.5895,-98.7884,0;SC,Sumter,33.9204,-80.3415,15
+Sumter|AL,Jefferson,33.3534,-87.1278,0;GA,Sumter,31.9493,-84.2549,0;MN,McLeod,44.7394,-94.2633,0;NE,Valley,41.5895,-98.7884,0;SC,Sumter,33.9204,-80.3415,15;SC,Sumter,33.9205,-80.3418,z9
 Sumter County|AL,,32.591,-88.199,c;FL,,28.705,-82.081,c;GA,,32.040,-84.197,c;SC,,33.916,-80.382,c
 Sumter Hills|TN,Knox,36.1279,-83.9319,0
 Sumter Homes|GA,Sumter,32.0649,-84.2194,0
@@ -417,7 +417,7 @@ Sunburst|MT,Toole,48.8828,-111.9114,8;NC,Haywood,35.4107,-82.9321,0;WI,Dane,43.1
 Sunburst Circle|UT,Salt Lake,40.6233,-111.8141,0
 Sunburst Hills|OH,Butler,39.3050,-84.3569,0
 Sunburst Homes|AZ,Maricopa,33.4675,-112.1882,0
-Sunbury|GA,Liberty,31.7683,-81.2809,0;IA,Cedar,41.6700,-90.9310,0;IL,Livingston,41.1009,-88.5276,0;NC,Gates,36.4410,-76.6116,11;OH,Delaware,40.2426,-82.8591,13;OH,Montgomery,39.6131,-84.3658,0;PA,Northumberland,40.8626,-76.7944,13
+Sunbury|GA,Liberty,31.7683,-81.2809,0;IA,Cedar,41.6700,-90.9310,0;IL,Livingston,41.1009,-88.5276,0;NC,Gates,36.4410,-76.6116,11;OH,Delaware,40.2426,-82.8591,13;OH,Montgomery,39.6131,-84.3658,0;PA,Northumberland,40.8626,-76.7944,13;PA,Northumberland,40.8617,-76.7933,z9
 Sunbury Estates|OH,Delaware,40.2528,-82.8660,0
 Sunbury Meadows|OH,Delaware,40.2358,-82.8818,0
 Suncliff|PA,Indiana,40.5578,-79.0084,0
@@ -640,7 +640,7 @@ Sunset Forest|SC,Greenville,34.7751,-82.3304,0
 Sunset Gap|TN,Cocke,35.8584,-83.2827,0
 Sunset Gardens|MD,Cecil,39.6904,-76.0530,0
 Sunset Harbor|FL,Marion,28.9919,-81.9793,0;IL,Williamson,37.6167,-88.9348,0;OH,Sandusky,41.4212,-82.9182,0
-Sunset Heights|FL,Hillsborough,28.0156,-82.1591,0;GA,Hall,34.3418,-83.8182,0;MD,Wicomico,38.3801,-75.6060,0;OH,Belmont,40.0998,-80.7826,0;SC,Aiken,33.4960,-81.9776,0;UT,Davis,40.9299,-111.8716,0;WV,Wood,39.2767,-81.5021,0
+Sunset Heights|FL,Hillsborough,28.0156,-82.1591,0;GA,Hall,34.3418,-83.8182,0;MD,Wicomico,38.3801,-75.6060,0;OH,Belmont,40.0998,-80.7826,0;SC,Aiken,33.4960,-81.9776,0;UT,Davis,40.9299,-111.8716,0;WV,Wood,39.2767,-81.5021,0;TX,El Paso,31.7631,-106.4987,z9
 Sunset Hill|GA,Douglas,33.7509,-84.7041,0;MD,Carroll,39.4515,-76.9925,0;WA,King,47.6757,-122.3985,0
 Sunset Hill Downs|NY,Saratoga,43.2639,-73.5983,0
 Sunset Hill Garden|NJ,Somerset,40.4368,-74.5871,0
@@ -846,7 +846,7 @@ Suttontown|NC,Haywood,35.6057,-83.0460,0;NC,Sampson,35.2035,-78.2406,0
 Suty|CA,Modoc,41.8721,-121.4172,x
 Suval|CA,Solano,38.2466,-122.0777,0
 Suver|OR,Polk,44.7429,-123.2073,0
-Suwanee|GA,Gwinnett,34.0515,-84.0713,14;KY,Lyon,37.0503,-88.1653,0;NM,Valencia,34.9350,-107.1373,0
+Suwanee|GA,Gwinnett,34.0515,-84.0713,14;KY,Lyon,37.0503,-88.1653,0;NM,Valencia,34.9350,-107.1373,0;GA,Gwinnett,34.0558,-84.0732,z9
 Suwanee Farms|GA,Gwinnett,34.0795,-84.0880,0
 Suwanee Heights|FL,Hillsborough,27.9979,-82.4574,0
 Suwanee Old Town|FL,Dixie,29.6169,-82.9665,x
@@ -923,3 +923,4 @@ Sunset Park North|NY,Kings,40.6469,-74.0047,z9
 Sunset Park South|NY,Kings,40.6421,-74.0152,z9
 Sunray Agricultural|VA,Chesapeake (city),36.7743,-76.4184,z9
 Sussex County Courthouse|VA,Sussex,36.9156,-77.2793,z9
+Sullivan's Island|SC,Charleston,32.7591,-79.8465,z9

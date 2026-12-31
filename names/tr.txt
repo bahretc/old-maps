@@ -295,7 +295,7 @@ Trevose|PA,Bucks,40.1393,-74.9810,9
 Trevose Heights|PA,Bucks,40.1512,-74.9871,0
 Trewellyn Estates|PA,Montgomery,40.1986,-75.2280,0
 Trewigtown|PA,Montgomery,40.2773,-75.2602,0
-Trexler|PA,Berks,40.6356,-75.8533,0
+Trexler|PA,Berks,40.6356,-75.8533,0;PA,Berks,40.6360,-75.8530,z9
 Trexler Acres|NC,Mecklenburg,35.2949,-80.8320,0;SC,York,34.9779,-81.0517,0
 Trexlertown|PA,Lehigh,40.5482,-75.6057,10
 Treyburn|PA,Chester,40.0723,-75.4040,0
@@ -627,3 +627,6 @@ Tribeca West|NY,New York,40.7190,-74.0088,z9
 Trapper Nelson Zoo|FL,Palm Beach,26.9772,-80.1634,z9
 Trapps Mountain Hamlet|NY,Ulster,41.7347,-74.2130,z9
 Truxtun|VA,Portsmouth (city),36.8165,-76.3297,z9
+Trimbleville|PA,Chester,39.9320,-75.6818,z9
+Travis College Hill|TX,Dallas,32.9098,-96.6436,z9
+Travis Heights-Fairview Park|TX,Travis,30.2458,-97.7447,z9

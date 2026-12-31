@@ -224,7 +224,7 @@ Salem Corner|AL,Limestone,34.7009,-86.8783,0;NY,Onondaga,42.9545,-75.9577,0
 Salem Corners|MN,Olmsted,43.9858,-92.6080,0
 Salem County|NJ,,39.577,-75.358,c
 Salem Cove|GA,Newton,33.6037,-83.9716,0
-Salem Crossroads|SC,Fairfield,34.4215,-81.2979,0;SC,Horry,33.9546,-79.1275,0
+Salem Crossroads|SC,Fairfield,34.4215,-81.2979,0;SC,Horry,33.9546,-79.1275,0;PA,Westmoreland,40.4126,-79.5696,z9
 Salem Depot|NH,Rockingham,42.7868,-71.2264,0
 Salem Estates|SC,Spartanburg,34.8993,-81.9745,0
 Salem Heights|IN,LaPorte,41.5748,-86.6220,0;OH,Columbiana,40.9009,-80.8909,9;OH,Hamilton,39.0717,-84.3783,10;VA,Salem (city),37.2912,-80.0606,0
@@ -293,7 +293,7 @@ Salkum|WA,Lewis,46.5321,-122.6259,0
 Salladasburg|PA,Lycoming,41.2773,-77.2258,8
 Sallee Heights|GA,Hall,34.2307,-83.9202,0
 Salleetown|KY,Marion,37.4565,-85.2111,0
-Salley|SC,Aiken,33.5657,-81.3034,8
+Salley|SC,Aiken,33.5657,-81.3034,8;SC,Aiken,33.5671,-81.3049,z9
 Sallis|MS,Attala,33.0224,-89.7654,7
 Sallisaw|OK,Sequoyah,35.4604,-94.7874,13
 Sally Ann|PA,Berks,40.4723,-75.7266,0
@@ -363,7 +363,7 @@ Salton|CA,Riverside,33.4739,-115.8847,0
 Salton City|CA,Imperial,33.2986,-115.9561,14
 Salton Sea Beach|CA,Imperial,33.3750,-116.0119,8
 Saltpetre|WV,Wayne,38.0820,-82.5474,0
-Saltsburg|PA,Indiana,40.4865,-79.4514,10
+Saltsburg|PA,Indiana,40.4865,-79.4514,10;PA,Indiana,40.4839,-79.4510,z9
 Saltus|CA,San Bernardino,34.5378,-115.6900,0
 Saltvale|NY,Wyoming,42.7839,-78.1097,0
 Saltville|VA,Smyth,36.8815,-81.7621,11;VA,Smyth,36.8757,-81.7652,z9
@@ -470,7 +470,7 @@ San Antonio Viejo|TX,Jim Hogg,26.9556,-98.8328,0
 San Antonito|NM,Bernalillo,35.1631,-106.3475,11;NM,Socorro,33.8928,-106.8745,10
 San Ardo|CA,Monterey,36.0205,-120.9052,8
 San Augustin|NM,San Miguel,35.4578,-105.1458,0
-San Augustine|CA,Santa Barbara,34.4594,-120.3582,0;TX,San Augustine,31.5299,-94.1060,11
+San Augustine|CA,Santa Barbara,34.4594,-120.3582,0;TX,San Augustine,31.5299,-94.1060,11;TX,San Augustine,31.5302,-94.1105,z9
 San Augustine County|TX,,31.394,-94.168,c
 San Barnard|GA,Worth,31.5702,-83.8596,x
 San Benito|CA,San Benito,36.5097,-121.0819,0;TX,Cameron,26.1326,-97.6311,15
@@ -498,7 +498,7 @@ San Diego County|CA,,33.028,-116.770,c
 San Diego Salamototo|FL,St. Johns,30.0502,-81.6331,x
 San Dimas|CA,Los Angeles,34.1067,-117.8067,15
 San Dionysio|AZ,Yuma,32.7514,-114.5675,x
-San Elizario|TX,El Paso,31.5851,-106.2728,13
+San Elizario|TX,El Paso,31.5851,-106.2728,13;TX,El Paso,31.5853,-106.2729,z9
 San Emidio|CA,Kern,35.0944,-119.3046,0
 San Felipe|CA,San Diego,33.1992,-116.5986,0;CA,Santa Clara,36.9708,-121.4191,0;TX,Austin,29.7930,-96.1008,9
 San Felipe Pueblo|NM,Sandoval,35.4339,-106.4467,13
@@ -623,7 +623,7 @@ San Vicente|AZ,Pima,32.0117,-111.6371,0
 San Vicente Crossing|TX,Brewster,29.1302,-103.0149,0
 San Vicente Estates Colonia|TX,Cameron,26.2265,-97.5253,0
 San Xavier|AZ,Pima,31.9737,-111.0951,0
-San Ygnacio|TX,Zapata,27.0425,-99.4400,10
+San Ygnacio|TX,Zapata,27.0425,-99.4400,10;TX,Zapata,27.0459,-99.4431,z9
 San Ysidro|CA,San Diego,32.5520,-117.0431,0;CA,San Diego,33.2553,-116.5664,0;NM,Doña Ana,32.3509,-106.8111,11;NM,Sandoval,35.5634,-106.7706,7
 San Ysidro Colonia|TX,El Paso,31.6332,-106.2686,0
 San de Fuca|WA,Island,48.2351,-122.7232,0
@@ -1106,7 +1106,7 @@ Sarecta|NC,Duplin,34.9791,-77.8575,0
 Sarem|NC,Gates,36.4835,-76.7916,0
 Sarepta|LA,Webster,32.8929,-93.4485,9;MS,Calhoun,34.1246,-89.2876,0;MS,Claiborne,31.8732,-90.7668,x;NJ,Warren,40.8568,-75.0296,0
 Sargeant|MN,Mower,43.8052,-92.8021,6
-Sargent|CA,Santa Clara,36.9194,-121.5480,0;FL,Baker,30.5741,-82.4293,0;GA,Coweta,33.4323,-84.8694,0;MO,Scott,36.9009,-89.5059,0;MO,Texas,37.0867,-92.0271,0;NE,Custer,41.6406,-99.3712,9;NH,Hillsborough,43.0565,-71.6506,x;TX,Dallas,32.7371,-96.7797,0;TX,Matagorda,28.8353,-95.6647,12
+Sargent|CA,Santa Clara,36.9194,-121.5480,0;FL,Baker,30.5741,-82.4293,0;GA,Coweta,33.4323,-84.8694,0;MO,Scott,36.9009,-89.5059,0;MO,Texas,37.0867,-92.0271,0;NE,Custer,41.6406,-99.3712,9;NH,Hillsborough,43.0565,-71.6506,x;TX,Dallas,32.7371,-96.7797,0;TX,Matagorda,28.8353,-95.6647,12;GA,Coweta,33.4313,-84.8675,z9
 Sargent Corners|NH,Rockingham,42.8615,-71.0428,0
 Sargent County|ND,,46.108,-97.631,c
 Sargents|CO,Saguache,38.4042,-106.4150,0;OH,Pike,39.0034,-83.0230,0
@@ -1247,7 +1247,7 @@ Savanna|IL,Carroll,42.0945,-90.1568,11;OK,Pittsburg,34.8290,-95.8439,9
 Savanna Creek|SC,Berkeley,33.2868,-79.7573,0
 Savanna Place|GA,Cherokee,34.0918,-84.5697,0
 Savanna Town|SC,Aiken,33.4251,-81.9096,x
-Savannah|CA,Los Angeles,34.0767,-118.0634,x;GA,Chatham,32.0835,-81.0998,17;IA,Davis,40.6242,-92.4544,0;MO,Andrew,39.9417,-94.8302,12;MS,Pearl River,30.7396,-89.4909,0;NC,Jackson,35.3093,-83.2596,0;NC,Lenoir,35.3413,-77.5158,0;NY,Wayne,43.0673,-76.7597,10;OH,Ashland,40.9653,-82.3652,8;TN,Hardin,35.2248,-88.2492,13;TX,Denton,33.2257,-96.9081,9;TX,Red River,33.5362,-94.8452,x
+Savannah|CA,Los Angeles,34.0767,-118.0634,x;GA,Chatham,32.0835,-81.0998,17;IA,Davis,40.6242,-92.4544,0;MO,Andrew,39.9417,-94.8302,12;MS,Pearl River,30.7396,-89.4909,0;NC,Jackson,35.3093,-83.2596,0;NC,Lenoir,35.3413,-77.5158,0;NY,Wayne,43.0673,-76.7597,10;OH,Ashland,40.9653,-82.3652,8;TN,Hardin,35.2248,-88.2492,13;TX,Denton,33.2257,-96.9081,9;TX,Red River,33.5362,-94.8452,x;GA,Chatham,32.0748,-81.0915,z9
 Savannah Bay|TN,Hamilton,35.1590,-85.0586,0
 Savannah Beach|GA,Chatham,31.9938,-80.8484,0
 Savannah Court|FL,Hillsborough,27.8796,-82.4966,0
@@ -1322,7 +1322,7 @@ Saxeville|WI,Waushara,44.1761,-89.1146,0
 Saxis|VA,Accomack,37.9240,-75.7219,7
 Saxman|KS,Rice,38.2806,-98.1259,0;WV,Nicholas,38.2098,-80.5970,0
 Saxon|CA,Yolo,38.4666,-121.6563,0;GA,Oglethorpe,33.9862,-82.8921,0;IA,Wayne,40.7531,-93.4572,0;IL,Henry,41.1523,-89.8921,x;IL,Livingston,40.9150,-88.2514,x;MS,Marion,31.1232,-89.8342,0;OH,Meigs,38.9312,-81.8454,0;SC,Spartanburg,34.9612,-81.9673,11;WA,Whatcom,48.6876,-122.1888,0;WI,Iron,46.4933,-90.4143,10;WV,Raleigh,37.7982,-81.4148,0
-Saxonburg|PA,Butler,40.7540,-79.8101,10
+Saxonburg|PA,Butler,40.7540,-79.8101,10;PA,Butler,40.7501,-79.8188,z9
 Saxonholm|LA,St. Bernard,29.9255,-89.9237,0
 Saxonville|MA,Middlesex,42.3265,-71.3995,0
 Saxony Forest|SC,Oconee,34.7709,-82.9624,0
@@ -1453,3 +1453,11 @@ Santa Cruz Downtown|CA,Santa Cruz,36.9708,-122.0407,z9
 Sackets Harbor Village|NY,Jefferson,43.9472,-76.1195,z9
 Salem Avenue-Roanoke Automotive|VA,Roanoke (city),37.2722,-79.9505,z9
 Saxis Island|VA,Accomack,37.9276,-75.7196,z9
+Sands Hill|GA,Richmond,33.4836,-82.0204,z9
+Sautee Valley|GA,White,34.6984,-83.6645,z9
+Savannah Victorian|GA,Chatham,32.0648,-81.0968,z9
+Sauer Buildings|PA,Allegheny,40.4950,-79.9039,z9
+Saluda Factory|SC,Lexington,34.0183,-81.0866,z9
+San Antonio Downtown and River Walk|TX,Bexar,29.4313,-98.4837,z9
+San Augustin de Laredo|TX,Webb,27.5024,-99.5056,z9
+San Felipe Courts|TX,Harris,29.7597,-95.3786,z9

@@ -59,7 +59,7 @@ Coalinga|CA,Fresno,36.1397,-120.3601,14
 Coalla|SC,Allendale,32.9821,-81.2698,x
 Coalmont|AL,Shelby,33.2548,-86.8830,0;CO,Jackson,40.5625,-106.4445,0;IN,Clay,39.1934,-87.2311,10;PA,Huntingdon,40.2112,-78.2000,6;TN,Grundy,35.3376,-85.7041,10
 Coalora|NM,Lincoln,33.5679,-105.5972,0
-Coalport|OH,Tuscarawas,40.2828,-81.6123,0;PA,Clearfield,40.7478,-78.5345,9
+Coalport|OH,Tuscarawas,40.2828,-81.6123,0;PA,Clearfield,40.7478,-78.5345,9;PA,Clearfield,40.7478,-78.5355,z9
 Coalridge|MT,Sheridan,48.6984,-104.1891,0;WV,Kanawha,38.3726,-81.3932,0
 Coalton|IL,Montgomery,39.2828,-89.3012,8;IL,Vermilion,40.4325,-87.5900,0;KY,Boyd,38.3701,-82.7691,0;OH,Jackson,39.1137,-82.6113,9;OK,Okmulgee,35.4976,-95.9392,0;WV,Randolph,38.8965,-79.9679,0
 Coaltown|PA,Butler,41.0445,-79.9726,0;PA,Lawrence,41.0392,-80.3470,0
@@ -78,7 +78,7 @@ Coates Estates|UT,Salt Lake,40.6658,-111.9591,0
 Coates and Corums|UT,Salt Lake,40.7574,-111.9130,0
 Coates and Corums Lake Breeze|UT,Salt Lake,40.7655,-111.9444,0
 Coates and Corums South Gale|UT,Salt Lake,40.7486,-111.9010,0
-Coatesville|IN,Hendricks,39.6878,-86.6703,9;PA,Chester,39.9832,-75.8238,14;VA,Hanover,37.8788,-77.6083,0
+Coatesville|IN,Hendricks,39.6878,-86.6703,9;PA,Chester,39.9832,-75.8238,14;VA,Hanover,37.8788,-77.6083,0;PA,Chester,39.9826,-75.8175,z9
 Coatesworth|SC,Lexington,34.0779,-81.1873,0
 Coato Bend|AL,Etowah,34.0529,-85.8458,x
 Coatopa|AL,Sumter,32.4851,-88.0695,0
@@ -109,7 +109,7 @@ Cobb Place Manor|GA,Cobb,34.0182,-84.5369,0
 Cobb Town|AL,Calhoun,33.6411,-85.8851,0;NC,Edgecombe,35.7202,-77.6011,0;WI,Waupaca,44.3755,-89.2154,0
 Cobban|WI,Chippewa,45.1030,-91.2063,0
 Cobbdale|VA,Fairfax (city),38.8651,-77.3147,0
-Cobbham|GA,Clarke,33.9598,-83.3943,x;GA,McDuffie,33.5687,-82.4326,0
+Cobbham|GA,Clarke,33.9598,-83.3943,x;GA,McDuffie,33.5687,-82.4326,0;GA,Clarke,33.9591,-83.3917,z9
 Cobbham Crossroads|GA,McDuffie,33.5529,-82.4371,0
 Cobble Creek East|UT,Davis,40.8516,-111.9069,0
 Cobble Creek Park|UT,Weber,41.3680,-111.8963,0
@@ -339,7 +339,7 @@ Coketown|WV,Brooke,40.3456,-80.6056,0
 Cokeville|PA,Westmoreland,40.4184,-79.2556,x;WY,Lincoln,42.0824,-110.9552,9
 Colache Town|CA,Santa Cruz,36.9161,-121.7622,0
 Colado|NV,Pershing,40.2455,-118.3929,0
-Colbert|AL,Russell,32.2826,-85.2366,0;GA,Madison,34.0379,-83.2127,9;MS,Marshall,34.8215,-89.3187,x;OK,Bryan,33.8532,-96.5025,10;WA,Spokane,47.8266,-117.3419,0
+Colbert|AL,Russell,32.2826,-85.2366,0;GA,Madison,34.0379,-83.2127,9;MS,Marshall,34.8215,-89.3187,x;OK,Bryan,33.8532,-96.5025,10;WA,Spokane,47.8266,-117.3419,0;GA,Madison,34.0357,-83.2102,z9
 Colbert County|AL,,34.700,-87.805,c
 Colbert Heights|AL,Colbert,34.6609,-87.6945,0
 Colbert Walker Estates|VA,Stafford,38.2960,-77.3547,0
@@ -362,7 +362,7 @@ Cold Fork|CA,Tehama,40.1718,-122.6733,0
 Cold Harbor Farms|VA,Hanover,37.5915,-77.3144,0
 Cold House|ID,Gem,43.8611,-116.5325,0
 Cold Indian Springs|NJ,Monmouth,40.2423,-74.0663,0
-Cold Point|PA,Montgomery,40.1115,-75.2716,0;SC,Laurens,34.4218,-82.0459,0
+Cold Point|PA,Montgomery,40.1115,-75.2716,0;SC,Laurens,34.4218,-82.0459,0;PA,Montgomery,40.1145,-75.2673,z9
 Cold River|NH,Cheshire,43.1223,-72.4273,0;VT,Rutland,43.5395,-72.8751,0
 Cold Run|PA,Berks,40.1968,-75.8327,0
 Cold Saturday|MD,Carroll,39.4859,-76.8958,0
@@ -508,17 +508,17 @@ College Estates|GA,Bibb,32.8015,-83.7335,0;MD,Frederick,39.4337,-77.4197,0;NC,Ro
 College Farms|SC,York,34.9029,-81.0598,0
 College Green|MD,Cecil,39.6654,-76.0166,0
 College Grove|AL,Montgomery,32.3868,-86.2255,0;TN,Roane,35.8912,-84.6208,0;TN,Williamson,35.7884,-86.6744,0
-College Heights|AL,Coffee,31.3027,-85.8402,0;AR,Drew,33.5904,-91.8007,0;CA,San Bernardino,34.1067,-117.6892,0;CA,San Diego,32.7709,-117.0698,0;FL,Hillsborough,27.9808,-82.4244,0;KY,Magoffin,37.7402,-83.0698,x;MD,Prince George's,38.9759,-76.9405,0;PA,Berks,40.3743,-75.8980,0;SC,Darlington,34.3807,-80.0609,0;SC,Greenville,34.8646,-82.3612,0;TN,Putnam,36.1820,-85.5183,0;UT,Weber,41.1866,-111.9411,0;NC,Durham,35.9739,-78.9042,z9
+College Heights|AL,Coffee,31.3027,-85.8402,0;AR,Drew,33.5904,-91.8007,0;CA,San Bernardino,34.1067,-117.6892,0;CA,San Diego,32.7709,-117.0698,0;FL,Hillsborough,27.9808,-82.4244,0;KY,Magoffin,37.7402,-83.0698,x;MD,Prince George's,38.9759,-76.9405,0;PA,Berks,40.3743,-75.8980,0;SC,Darlington,34.3807,-80.0609,0;SC,Greenville,34.8646,-82.3612,0;TN,Putnam,36.1820,-85.5183,0;UT,Weber,41.1866,-111.9411,0;NC,Durham,35.9739,-78.9042,z9;PA,Centre,40.7994,-77.8741,z9
 College Heights Addition|AR,Independence,35.7709,-91.6232,0
-College Heights Estates|MD,Prince George's,38.9784,-76.9511,0
-College Hill|AR,Columbia,33.4060,-93.2010,0;KY,Madison,37.7867,-84.1233,0;MA,Worcester,42.2334,-71.8106,0;MO,St. Louis (city),38.6736,-90.2106,0;MS,Lafayette,34.4218,-89.5706,0;OH,Guernsey,40.0409,-81.6476,0;OH,Hamilton,39.2023,-84.5472,0;OH,Knox,40.5434,-82.3349,0;OR,Lane,44.0310,-123.0981,0;PA,Beaver,40.7778,-80.3240,0;TN,Rhea,35.4865,-85.0219,0;TX,Bowie,33.4157,-94.6130,0;VA,Lynchburg (city),37.4093,-79.1525,0;NC,Guilford,36.0693,-79.8029,z9
+College Heights Estates|MD,Prince George's,38.9784,-76.9511,0;MD,Prince George's,38.9801,-76.9480,z9
+College Hill|AR,Columbia,33.4060,-93.2010,0;KY,Madison,37.7867,-84.1233,0;MA,Worcester,42.2334,-71.8106,0;MO,St. Louis (city),38.6736,-90.2106,0;MS,Lafayette,34.4218,-89.5706,0;OH,Guernsey,40.0409,-81.6476,0;OH,Hamilton,39.2023,-84.5472,0;OH,Knox,40.5434,-82.3349,0;OR,Lane,44.0310,-123.0981,0;PA,Beaver,40.7778,-80.3240,0;TN,Rhea,35.4865,-85.0219,0;TX,Bowie,33.4157,-94.6130,0;VA,Lynchburg (city),37.4093,-79.1525,0;NC,Guilford,36.0693,-79.8029,z9;PA,Northampton,40.7010,-75.2028,z9
 College Hill Heights|MS,Lafayette,34.3973,-89.5529,0
 College Hill Woods|FL,Hillsborough,27.9095,-82.2660,0
 College Hills|AL,Tuscaloosa,33.1960,-87.5897,0;CO,Adams,39.9039,-105.0306,0;LA,East Baton Rouge,30.3924,-91.1501,0;MD,Anne Arundel,39.0537,-76.5044,0;MD,Baltimore,39.2548,-76.7302,0;TN,Greene,36.1807,-82.7582,0;WI,Dane,43.0783,-89.4387,0
 College Manor|MD,Anne Arundel,39.0476,-76.5039,0
 College Meadows|IN,Hamilton,39.9353,-86.1403,0
 College Mound|MO,Macon,39.6231,-92.5727,0;TX,Kaufman,32.6729,-96.1869,0
-College Park|AL,Pike,31.8102,-85.9775,0;AR,Jefferson,34.2640,-92.0596,x;AZ,Maricopa,33.6275,-112.1785,0;CA,Santa Clara,37.3422,-121.8997,0;DE,New Castle,39.6737,-75.7691,0;FL,Broward,26.3245,-80.1062,0;FL,Duval,30.3450,-81.6779,0;FL,St. Johns,29.8833,-81.3529,0;GA,Fulton,33.6534,-84.4494,14;GA,Glynn,31.1975,-81.4832,0;GA,Habersham,34.6415,-83.5304,0;LA,East Baton Rouge,30.4191,-91.1915,0;MD,Prince George's,38.9807,-76.9369,15;NC,Craven,34.8729,-76.8922,0;NC,Onslow,34.7777,-77.3839,0;NY,Dutchess,42.0193,-73.8815,0;PA,Union,40.9484,-76.8847,0;SC,Berkeley,33.0174,-80.0981,0;SC,Cherokee,35.0460,-81.6584,0;SC,Florence,34.1632,-79.8023,0;SC,Horry,33.7999,-79.0086,0;TN,Carter,36.2973,-82.3099,0;VA,Alexandria (city),38.8115,-77.0828,0;VA,Chesterfield,37.2446,-77.4230,0;VA,Frederick,39.1612,-78.1497,0;VA,Lynchburg (city),37.3579,-79.1934,0;VA,Newport News (city),37.1107,-76.5225,0;VA,Radford (city),37.1293,-80.5359,0;VA,Staunton (city),38.1718,-79.0550,0;VA,Virginia Beach (city),36.8025,-76.2122,0;FL,Palm Beach,26.6405,-80.0543,z9
+College Park|AL,Pike,31.8102,-85.9775,0;AR,Jefferson,34.2640,-92.0596,x;AZ,Maricopa,33.6275,-112.1785,0;CA,Santa Clara,37.3422,-121.8997,0;DE,New Castle,39.6737,-75.7691,0;FL,Broward,26.3245,-80.1062,0;FL,Duval,30.3450,-81.6779,0;FL,St. Johns,29.8833,-81.3529,0;GA,Fulton,33.6534,-84.4494,14;GA,Glynn,31.1975,-81.4832,0;GA,Habersham,34.6415,-83.5304,0;LA,East Baton Rouge,30.4191,-91.1915,0;MD,Prince George's,38.9807,-76.9369,15;NC,Craven,34.8729,-76.8922,0;NC,Onslow,34.7777,-77.3839,0;NY,Dutchess,42.0193,-73.8815,0;PA,Union,40.9484,-76.8847,0;SC,Berkeley,33.0174,-80.0981,0;SC,Cherokee,35.0460,-81.6584,0;SC,Florence,34.1632,-79.8023,0;SC,Horry,33.7999,-79.0086,0;TN,Carter,36.2973,-82.3099,0;VA,Alexandria (city),38.8115,-77.0828,0;VA,Chesterfield,37.2446,-77.4230,0;VA,Frederick,39.1612,-78.1497,0;VA,Lynchburg (city),37.3579,-79.1934,0;VA,Newport News (city),37.1107,-76.5225,0;VA,Radford (city),37.1293,-80.5359,0;VA,Staunton (city),38.1718,-79.0550,0;VA,Virginia Beach (city),36.8025,-76.2122,0;FL,Palm Beach,26.6405,-80.0543,z9;GA,Fulton,33.6608,-84.4532,z9
 College Park Addition Colonia|TX,El Paso,31.6432,-106.1266,0
 College Park East|FL,Hillsborough,28.0713,-82.3489,0
 College Park Estates|TN,Blount,35.7193,-83.9427,0
@@ -780,7 +780,7 @@ Colts|KY,Harlan,36.8804,-83.1466,0
 Colts Neck|NJ,Monmouth,40.2876,-74.1724,0;OH,Franklin,40.0338,-82.8006,0
 Colts Station|PA,Erie,42.1184,-79.8234,0
 Coltsville|MA,Berkshire,42.4676,-73.2037,0
-Columbia|AL,Houston,31.2927,-85.1116,9;AZ,Yavapai,34.0336,-112.3104,0;CA,Tuolumne,38.0363,-120.4013,12;CT,Capitol,41.7020,-72.3012,0;DE,Sussex,38.4979,-75.6777,0;FL,Columbia,30.0738,-82.6957,0;IA,Marion,41.1753,-93.1499,0;IL,Monroe,38.4437,-90.2012,13;IN,Fayette,39.5764,-85.2072,0;KY,Adair,37.1028,-85.3064,12;LA,Caldwell,32.1052,-92.0779,8;LA,St. John the Baptist,30.0235,-90.5712,0;MD,Howard,39.2404,-76.8394,14;ME,Washington,44.6581,-67.7744,0;MO,Boone,38.9517,-92.3341,17;MS,Marion,31.2518,-89.8376,13;NC,Tyrrell,35.9177,-76.2522,9;NH,Coos,44.8520,-71.5518,0;NH,Coos,44.8778,-71.5143,0;NJ,Warren,40.9262,-75.0927,6;NV,Elko,41.6782,-116.0781,x;NV,Esmeralda,37.7244,-117.2312,x;OH,Hamilton,39.1117,-84.4347,0;OH,Stark,40.7837,-81.5226,0;OH,Tuscarawas,40.5751,-81.5071,0;OH,Williams,41.6331,-84.7886,0;PA,Lancaster,40.0337,-76.5044,13;SC,Richland,34.0007,-81.0348,17;SD,Brown,45.6130,-98.3126,7;TN,Maury,35.6151,-87.0353,16;UT,Carbon,39.5169,-110.3827,x;VA,Fluvanna,37.7529,-78.1625,7;WA,King,47.5640,-122.2754,0;WA,Whatcom,48.9671,-122.1629,0;WI,Clark,44.5164,-90.7199,0;WV,Fayette,38.1229,-81.3109,0;NC,Tyrrell,35.9183,-76.2510,z9;CA,Tuolumne,38.0354,-120.4001,z9
+Columbia|AL,Houston,31.2927,-85.1116,9;AZ,Yavapai,34.0336,-112.3104,0;CA,Tuolumne,38.0363,-120.4013,12;CT,Capitol,41.7020,-72.3012,0;DE,Sussex,38.4979,-75.6777,0;FL,Columbia,30.0738,-82.6957,0;IA,Marion,41.1753,-93.1499,0;IL,Monroe,38.4437,-90.2012,13;IN,Fayette,39.5764,-85.2072,0;KY,Adair,37.1028,-85.3064,12;LA,Caldwell,32.1052,-92.0779,8;LA,St. John the Baptist,30.0235,-90.5712,0;MD,Howard,39.2404,-76.8394,14;ME,Washington,44.6581,-67.7744,0;MO,Boone,38.9517,-92.3341,17;MS,Marion,31.2518,-89.8376,13;NC,Tyrrell,35.9177,-76.2522,9;NH,Coos,44.8520,-71.5518,0;NH,Coos,44.8778,-71.5143,0;NJ,Warren,40.9262,-75.0927,6;NV,Elko,41.6782,-116.0781,x;NV,Esmeralda,37.7244,-117.2312,x;OH,Hamilton,39.1117,-84.4347,0;OH,Stark,40.7837,-81.5226,0;OH,Tuscarawas,40.5751,-81.5071,0;OH,Williams,41.6331,-84.7886,0;PA,Lancaster,40.0337,-76.5044,13;SC,Richland,34.0007,-81.0348,17;SD,Brown,45.6130,-98.3126,7;TN,Maury,35.6151,-87.0353,16;UT,Carbon,39.5169,-110.3827,x;VA,Fluvanna,37.7529,-78.1625,7;WA,King,47.5640,-122.2754,0;WA,Whatcom,48.9671,-122.1629,0;WI,Clark,44.5164,-90.7199,0;WV,Fayette,38.1229,-81.3109,0;NC,Tyrrell,35.9183,-76.2510,z9;CA,Tuolumne,38.0354,-120.4001,z9;PA,Lancaster,40.0346,-76.5006,z9;SC,Richland,34.0066,-81.0348,z9
 Columbia Beach|MD,Anne Arundel,38.8179,-76.5005,0;WA,Island,47.9704,-122.3513,0
 Columbia Center|NY,Herkimer,42.9326,-75.0371,0;OH,Licking,39.9984,-82.6957,0;OH,Lorain,41.3126,-81.9257,0
 Columbia City|IN,Whitley,41.1573,-85.4883,13;OR,Columbia,45.8901,-122.8070,11;WA,King,47.5600,-122.2772,0
@@ -815,7 +815,7 @@ Columbine Knolls|CO,Jefferson,39.5775,-105.0772,0
 Columbine Lakes|CO,Arapahoe,39.6047,-105.0444,0
 Columbine Manor|CO,Arapahoe,39.5853,-105.0519,0
 Columbine Valley|CO,Arapahoe,39.6011,-105.0322,11
-Columbus|AL,Jefferson,33.7582,-86.7533,0;AR,Hempstead,33.7760,-93.8171,0;CO,La Plata,37.3278,-107.6301,0;GA,Muscogee,32.4610,-84.9877,18;IL,Adams,39.9881,-91.1468,7;IL,Scott,39.7639,-90.6043,x;IN,Bartholomew,39.2014,-85.9214,16;KS,Cherokee,37.1692,-94.8441,11;KY,Fayette,38.0370,-84.3655,0;KY,Hickman,36.7598,-89.1034,7;LA,Sabine,31.3546,-93.6532,x;MI,St. Clair,42.8823,-82.6624,0;MN,Anoka,45.2652,-93.0502,12;MO,Johnson,38.8586,-93.8908,0;MS,Lowndes,33.4957,-88.4273,14;MT,Stillwater,45.6366,-109.2521,11;NC,Polk,35.2532,-82.1971,10;ND,Burke,48.9042,-102.7805,7;NE,Platte,41.4297,-97.3684,15;NJ,Burlington,40.0726,-74.7207,0;NM,Luna,31.8276,-107.6400,11;NV,Esmeralda,38.1102,-118.0193,0;NY,Chenango,42.6840,-75.3727,0;OH,Franklin,39.9612,-82.9988,20;PA,Warren,41.9409,-79.5817,11;TN,Polk,35.2262,-84.6222,x;TX,Colorado,29.7066,-96.5397,12;WI,Columbia,43.3380,-89.0154,12
+Columbus|AL,Jefferson,33.7582,-86.7533,0;AR,Hempstead,33.7760,-93.8171,0;CO,La Plata,37.3278,-107.6301,0;GA,Muscogee,32.4610,-84.9877,18;IL,Adams,39.9881,-91.1468,7;IL,Scott,39.7639,-90.6043,x;IN,Bartholomew,39.2014,-85.9214,16;KS,Cherokee,37.1692,-94.8441,11;KY,Fayette,38.0370,-84.3655,0;KY,Hickman,36.7598,-89.1034,7;LA,Sabine,31.3546,-93.6532,x;MI,St. Clair,42.8823,-82.6624,0;MN,Anoka,45.2652,-93.0502,12;MO,Johnson,38.8586,-93.8908,0;MS,Lowndes,33.4957,-88.4273,14;MT,Stillwater,45.6366,-109.2521,11;NC,Polk,35.2532,-82.1971,10;ND,Burke,48.9042,-102.7805,7;NE,Platte,41.4297,-97.3684,15;NJ,Burlington,40.0726,-74.7207,0;NM,Luna,31.8276,-107.6400,11;NV,Esmeralda,38.1102,-118.0193,0;NY,Chenango,42.6840,-75.3727,0;OH,Franklin,39.9612,-82.9988,20;PA,Warren,41.9409,-79.5817,11;TN,Polk,35.2262,-84.6222,x;TX,Colorado,29.7066,-96.5397,12;WI,Columbia,43.3380,-89.0154,12;GA,Muscogee,32.4581,-84.9922,z9
 Columbus AFB|MS,Lowndes,33.6276,-88.4454,10
 Columbus City|AL,Marshall,34.4606,-86.2333,0;IA,Louisa,41.2586,-91.3743,9
 Columbus County|NC,,34.266,-78.655,c
@@ -830,7 +830,7 @@ Colusa|CA,Colusa,39.2143,-122.0094,13;IL,Hancock,40.5709,-91.1679,0
 Colusa County|CA,,39.178,-122.237,c
 Colusa Junction|CA,Sutter,39.1477,-121.6602,0
 Colusa Rancheria|CA,Colusa,39.2502,-122.0258,0
-Colver|PA,Cambria,40.5434,-78.7878,10
+Colver|PA,Cambria,40.5434,-78.7878,10;PA,Cambria,40.5398,-78.7976,z9
 Colville|AR,Benton,36.2587,-94.1946,x;KY,Harrison,38.3654,-84.2102,0;WA,Stevens,48.5466,-117.9055,12
 Colvin|AL,Etowah,33.9209,-85.9136,0
 Colvin Farms|VA,Prince William,38.6951,-77.5400,0
@@ -870,14 +870,14 @@ Combs Ford|KY,Ohio,37.5153,-86.8683,0
 Combs Fork|NC,Jones,35.0627,-77.5197,0
 Combstown|NC,Surry,36.5007,-80.5790,0
 Comeby|MS,Rankin,32.0696,-90.0098,x
-Comer|AL,Barbour,32.0329,-85.3833,0;AL,Lauderdale,34.9293,-87.4047,0;CO,Weld,40.4678,-104.8544,0;GA,Madison,34.0637,-83.1254,11;IL,Macoupin,39.2931,-89.9707,0;KY,McLean,37.6378,-87.4439,0
+Comer|AL,Barbour,32.0329,-85.3833,0;AL,Lauderdale,34.9293,-87.4047,0;CO,Weld,40.4678,-104.8544,0;GA,Madison,34.0637,-83.1254,11;IL,Macoupin,39.2931,-89.9707,0;KY,McLean,37.6378,-87.4439,0;GA,Madison,34.0628,-83.1260,z9
 Comerdale|AL,Talladega,33.2132,-86.2958,0
 Comers Rock|VA,Grayson,36.7443,-81.2362,0
 Comertown|MT,Sheridan,48.8970,-104.2488,0;VA,Page,38.4985,-78.5875,0
 Comet|AR,Little River,33.6840,-94.2435,0;MO,Dade,37.3973,-93.6324,0;MT,Jefferson,46.3108,-112.1700,0;NC,Ashe,36.4821,-81.5546,0;OH,Jackson,39.1159,-82.5510,0;OH,Summit,40.9226,-81.5257,0;VA,Isle of Wight,36.9849,-76.7438,0
 Cometa|TX,Zavala,28.6647,-100.0192,0
 Comettsburg|PA,Beaver,40.4806,-80.4978,0
-Comfort|GA,Greene,33.3865,-83.1413,x;NC,Jones,35.0057,-77.5089,0;TN,Marion,35.1276,-85.7422,0;TX,Kendall,29.9677,-98.9050,11;WI,Dunn,44.7750,-92.0355,0;WV,Boone,38.1304,-81.6157,9
+Comfort|GA,Greene,33.3865,-83.1413,x;NC,Jones,35.0057,-77.5089,0;TN,Marion,35.1276,-85.7422,0;TX,Kendall,29.9677,-98.9050,11;WI,Dunn,44.7750,-92.0355,0;WV,Boone,38.1304,-81.6157,9;TX,Kendall,29.9677,-98.9113,z9
 Comfort Country Homes|NC,Onslow,34.7351,-77.5491,0
 Comfort Hill|GA,DeKalb,33.7620,-84.2891,0
 Comfrey|MN,Brown,44.1102,-94.9047,9
@@ -894,7 +894,7 @@ Comite Hills West|LA,East Baton Rouge,30.5141,-91.0623,0
 Comly|PA,Montour,41.1195,-76.7288,0
 Commack|NY,Suffolk,40.8429,-73.2929,13
 Commanche Village|IL,Sangamon,39.5923,-89.6220,0
-Commerce|AL,Conecuh,31.6818,-86.9672,0;CA,Los Angeles,34.0006,-118.1598,14;GA,Jackson,34.2040,-83.4571,13;IA,Polk,41.5389,-93.7647,0;MI,Oakland,42.5911,-83.4908,0;MO,Scott,37.1589,-89.4429,5;MS,Tunica,34.8179,-90.3709,0;OK,Ottawa,36.9334,-94.8730,11;TN,Wilson,36.1401,-86.1033,0;TX,Hunt,33.2471,-95.9000,13
+Commerce|AL,Conecuh,31.6818,-86.9672,0;CA,Los Angeles,34.0006,-118.1598,14;GA,Jackson,34.2040,-83.4571,13;IA,Polk,41.5389,-93.7647,0;MI,Oakland,42.5911,-83.4908,0;MO,Scott,37.1589,-89.4429,5;MS,Tunica,34.8179,-90.3709,0;OK,Ottawa,36.9334,-94.8730,11;TN,Wilson,36.1401,-86.1033,0;TX,Hunt,33.2471,-95.9000,13;GA,Jackson,34.2037,-83.4565,z9
 Commerce City|CO,Adams,39.8083,-104.9339,16
 Commerce Landing|KY,Lyon,36.9739,-88.0281,0;MS,Tunica,34.8320,-90.3848,0
 Commerce Park|TX,Harris,29.6885,-95.5422,0
@@ -904,7 +904,7 @@ Commiskey|IN,Jennings,38.8595,-85.6455,9
 Commissary|AR,Greene,36.1084,-90.6429,x
 Commissary Corner|KY,Boone,39.0087,-84.7838,0
 Commissary Hill|GA,Calhoun,31.4499,-84.6660,0
-Commodore|PA,Indiana,40.7131,-78.9434,9
+Commodore|PA,Indiana,40.7131,-78.9434,9;PA,Indiana,40.7137,-78.9440,z9
 Commodore Park|VA,Norfolk (city),36.9368,-76.2674,0
 Common Fence Point|RI,Newport,41.6440,-71.2234,0
 Commons at Goshen|PA,Chester,39.9961,-75.5788,0
@@ -1000,7 +1000,7 @@ Concordia|GA,Elbert,34.2334,-82.7540,x;KS,Cloud,39.5708,-97.6625,12;KY,Meade,38.
 Concordia Gardens|IN,Allen,41.1456,-85.1066,0
 Concordia Parish|LA,,31.446,-91.640,c
 Concords Woods|TN,Knox,35.8729,-84.1374,0
-Concordville|ME,York,43.1704,-70.5962,0;PA,Delaware,39.8851,-75.5202,0
+Concordville|ME,York,43.1704,-70.5962,0;PA,Delaware,39.8851,-75.5202,0;PA,Delaware,39.8860,-75.5204,z9
 Concourse Village|NY,Bronx,40.8236,-73.9211,0
 Concow|CA,Butte,39.7302,-121.5266,14
 Concrete|CO,Fremont,38.3833,-104.9978,0;ID,Washington,44.3552,-116.7954,0;ND,Pembina,48.7455,-97.9345,0;TX,DeWitt,29.2383,-97.2930,0;WA,Skagit,48.5393,-121.7463,10
@@ -1246,12 +1246,12 @@ Convene|ME,Cumberland,43.8879,-70.7284,0
 Convent|LA,St. James,30.0208,-90.8298,11
 Converse|IN,Blackford,40.3895,-85.2391,0;IN,Miami,40.5775,-85.8733,10;LA,Sabine,31.7816,-93.6938,9;LA,West Feliciana,30.8816,-91.3587,x;MO,Clinton,39.4989,-94.2763,0;NY,St. Lawrence,44.6803,-74.8246,0;OH,Van Wert,40.7431,-84.4163,0;SC,Spartanburg,34.9921,-81.8348,9;TX,Bexar,29.5180,-98.3161,15
 Converse County|WY,,42.972,-105.507,c
-Converse Heights|SC,Spartanburg,34.9501,-81.9126,0
+Converse Heights|SC,Spartanburg,34.9501,-81.9126,0;SC,Spartanburg,34.9517,-81.9122,z9
 Converse Station|OH,Van Wert,40.7278,-84.4161,0
 Converseville|NH,Cheshire,42.7393,-71.9804,0
 Conville|AR,Baxter,36.2645,-92.4529,x;TX,San Augustine,31.4363,-94.0630,0
 Convoy|OH,Van Wert,40.9167,-84.7027,10
-Conway|AR,Faulkner,35.0887,-92.4421,16;FL,Orange,28.5028,-81.3306,11;IA,Taylor,40.7486,-94.6189,4;KS,McPherson,38.3695,-97.7864,0;KY,Rockcastle,37.4779,-84.3344,0;LA,Union,32.8885,-92.3971,0;MA,Franklin,42.5098,-72.6995,0;MI,Emmet,45.4167,-84.8670,8;MO,Laclede,37.5020,-92.8210,10;MS,Leake,32.8562,-89.5901,0;NC,Northampton,36.4371,-77.2289,9;ND,Walsh,48.2383,-97.6751,4;NH,Carroll,43.9792,-71.1203,12;PA,Beaver,40.6598,-80.2392,11;SC,Horry,33.8360,-79.0478,15;TN,Giles,35.0912,-86.9536,0;TX,Carson,35.2078,-101.3813,0;WA,Skagit,48.3404,-122.3429,7
+Conway|AR,Faulkner,35.0887,-92.4421,16;FL,Orange,28.5028,-81.3306,11;IA,Taylor,40.7486,-94.6189,4;KS,McPherson,38.3695,-97.7864,0;KY,Rockcastle,37.4779,-84.3344,0;LA,Union,32.8885,-92.3971,0;MA,Franklin,42.5098,-72.6995,0;MI,Emmet,45.4167,-84.8670,8;MO,Laclede,37.5020,-92.8210,10;MS,Leake,32.8562,-89.5901,0;NC,Northampton,36.4371,-77.2289,9;ND,Walsh,48.2383,-97.6751,4;NH,Carroll,43.9792,-71.1203,12;PA,Beaver,40.6598,-80.2392,11;SC,Horry,33.8360,-79.0478,15;TN,Giles,35.0912,-86.9536,0;TX,Carson,35.2078,-101.3813,0;WA,Skagit,48.3404,-122.3429,7;SC,Horry,33.8397,-79.0525,z9
 Conway Addition|OH,Perry,39.7515,-82.0882,0
 Conway County|AR,,35.262,-92.701,c
 Conway Estates|FL,Hillsborough,27.8524,-82.1388,0
@@ -1259,7 +1259,7 @@ Conway Plaza Colonia|TX,Hidalgo,26.2265,-98.3233,0
 Conway Springs|KS,Sumner,37.3903,-97.6423,10
 Conwayville|IL,Greene,39.2362,-90.3993,x
 Conwood Estates|OH,Miami,40.0158,-84.2462,0
-Conyers|GA,Rockdale,33.6676,-84.0177,14
+Conyers|GA,Rockdale,33.6676,-84.0177,14;GA,Rockdale,33.6671,-84.0178,z9
 Conyers Estates|GA,Bartow,34.1482,-84.8072,0
 Conyersville|TN,Henry,36.4498,-88.2942,0
 Conyngham|PA,Luzerne,40.9920,-76.0566,11
@@ -1414,7 +1414,7 @@ Coopers Mills|ME,Lincoln,44.2590,-69.5520,0
 Coopers Plains|NY,Steuben,42.1823,-77.1416,9
 Coopers Pond|FL,Hillsborough,28.1375,-82.4404,0;GA,Gwinnett,33.9068,-84.0555,0
 Coopers Shores|WI,Rock,42.8325,-89.0115,0
-Coopersburg|PA,Lehigh,40.5115,-75.3905,11
+Coopersburg|PA,Lehigh,40.5115,-75.3905,11;PA,Lehigh,40.5118,-75.3890,z9
 Coopersdale|PA,Cambria,40.3556,-78.9372,0
 Cooperstown|CA,Stanislaus,37.7433,-120.5446,0;IL,Brown,39.9639,-90.6065,0;KY,Logan,36.9303,-86.8875,0;ND,Griggs,47.4444,-98.1240,10;NJ,Burlington,40.0468,-74.9032,0;NY,Otsego,42.7006,-74.9243,11;PA,Butler,40.7137,-79.9298,0;PA,Venango,41.4987,-79.8703,9;PA,Westmoreland,40.3059,-79.3653,0;WI,Manitowoc,44.3128,-87.7745,0;NY,Otsego,42.7047,-74.9247,z9
 Cooperstown Junction|NY,Otsego,42.4917,-74.9571,0
@@ -1563,7 +1563,7 @@ Coraville|KY,Henderson,37.7306,-87.4714,0
 Corazon|NM,San Miguel,35.4467,-104.6039,x
 Corbandale|TN,Montgomery,36.4487,-87.5131,0
 Corbet|TX,Navarro,32.0065,-96.5369,0
-Corbett|MD,Baltimore,39.5701,-76.6180,0;NC,Caswell,36.2499,-79.2389,0;NY,Delaware,42.0434,-75.0218,0;OK,Cleveland,34.9734,-97.2295,0;OR,Multnomah,45.5318,-122.2912,0;PA,Potter,41.6828,-77.7758,0
+Corbett|MD,Baltimore,39.5701,-76.6180,0;NC,Caswell,36.2499,-79.2389,0;NY,Delaware,42.0434,-75.0218,0;OK,Cleveland,34.9734,-97.2295,0;OR,Multnomah,45.5318,-122.2912,0;PA,Potter,41.6828,-77.7758,0;MD,Baltimore,39.5692,-76.6171,z9
 Corbett Acres|FL,Hillsborough,27.8493,-82.0973,0
 Corbett Hill Farms|MD,Baltimore,39.5559,-76.5994,0
 Corbettown|PA,Jefferson,40.9670,-79.1820,0
@@ -1585,7 +1585,7 @@ Corcys|UT,Weber,41.2194,-111.9508,0
 Cord|AR,Independence,35.8120,-91.3435,0;OR,Malheur,43.1257,-118.1235,x
 Cordage|MA,Plymouth,41.9793,-70.6911,0
 Cordaville|MA,Worcester,42.2690,-71.5240,10
-Cordele|GA,Crisp,31.9635,-83.7824,13;TX,Jackson,29.1350,-96.6300,0
+Cordele|GA,Crisp,31.9635,-83.7824,13;TX,Jackson,29.1350,-96.6300,0;GA,Crisp,31.9703,-83.7823,z9
 Cordelia|CA,Solano,38.2105,-122.1358,0;OH,Hancock,40.8995,-83.7858,0;PA,Lancaster,40.0515,-76.4744,0
 Cordelia Junction|CA,Solano,38.2169,-122.1397,0
 Cordell|AL,DeKalb,34.5256,-85.6286,x;KY,Lawrence,38.0056,-82.7929,0;MI,Chippewa,46.1897,-84.8478,0;OK,Washita,35.2906,-98.9884,0;TN,Scott,36.3370,-84.4494,0;WA,Okanogan,48.8665,-119.4120,0
@@ -1652,7 +1652,7 @@ Corn Hill|TX,Williamson,30.8069,-97.6150,0
 Corn Valley|VA,Russell,36.8998,-81.9348,0
 Cornatzar|OK,Craig,36.6390,-95.1077,0
 Cornatzer|NC,Davie,35.9237,-80.4798,0
-Cornelia|CO,Bent,38.0928,-103.2883,0;GA,Habersham,34.5115,-83.5271,12;IA,Wright,42.7900,-93.6833,0;MO,Johnson,38.6436,-93.7394,0;WI,Grant,42.6894,-90.5776,0;WV,Nicholas,38.2826,-80.9101,0
+Cornelia|CO,Bent,38.0928,-103.2883,0;GA,Habersham,34.5115,-83.5271,12;IA,Wright,42.7900,-93.6833,0;MO,Johnson,38.6436,-93.7394,0;WI,Grant,42.6894,-90.5776,0;WV,Nicholas,38.2826,-80.9101,0;GA,Habersham,34.5120,-83.5271,z9
 Cornelion|OH,Trumbull,41.4931,-80.5309,0
 Cornelius|CA,Sutter,38.9393,-121.5433,x;IN,Brown,39.2998,-86.2980,0;KY,Jackson,37.3140,-84.0088,0;NC,Mecklenburg,35.4868,-80.8601,15;OR,Washington,45.5198,-123.0598,14
 Cornell|CA,Los Angeles,34.1145,-118.7779,0;CA,Modoc,41.7993,-121.3194,0;GA,Fulton,33.6884,-84.3641,0;IA,Clay,42.9444,-95.1400,0;IL,Cook,41.7548,-87.5953,0;IL,Livingston,40.9900,-88.7292,9;KS,Crawford,37.4634,-94.6308,0;MI,Delta,45.9014,-87.2224,0;NE,Hitchcock,40.0239,-100.9377,x;PA,Bucks,40.1912,-75.0321,0;WI,Chippewa,45.1672,-91.1493,11;NY,Tompkins,42.4472,-76.4831,y15,Cornell University
@@ -1769,14 +1769,14 @@ Corrine|MS,Monroe,33.6896,-88.5300,x
 Corrona|MS,Lee,34.4701,-88.7673,0
 Corronella|FL,Hillsborough,27.9465,-82.4788,0
 Corrumpa|NM,Union,36.7822,-103.5077,x
-Corry|MO,Dade,37.4875,-93.7252,0;PA,Erie,41.9203,-79.6403,13;TX,Lamb,34.0268,-102.1013,0
+Corry|MO,Dade,37.4875,-93.7252,0;PA,Erie,41.9203,-79.6403,13;TX,Lamb,34.0268,-102.1013,0;PA,Erie,41.9213,-79.6407,z9
 Corryton|TN,Knox,36.1537,-83.7824,0
 Corryville|OH,Hamilton,39.1264,-84.5249,0;OH,Lawrence,38.4356,-82.4215,0
 Corsada|SC,Berkeley,33.3807,-80.1962,x
 Corsica|PA,Jefferson,41.1812,-79.2023,8;SD,Douglas,43.4253,-98.4073,9
 Corsica Landing|MD,Queen Anne's,39.0759,-76.1116,0
 Corsica Landing Estates|MD,Queen Anne's,39.0601,-76.0749,0
-Corsicana|MO,Barry,36.7990,-93.9949,0;TX,Navarro,32.0954,-96.4689,15
+Corsicana|MO,Barry,36.7990,-93.9949,0;TX,Navarro,32.0954,-96.4689,15;TX,Navarro,32.0945,-96.4644,z9
 Corso|LA,St. Charles,29.9391,-90.3273,0;MO,Lincoln,39.1273,-91.1860,0
 Corson|SD,Minnehaha,43.6164,-96.5717,0
 Corson Corner|ME,Somerset,44.8995,-69.6023,0
@@ -1995,7 +1995,7 @@ Couchtown|PA,Perry,40.3245,-77.4622,0
 Couchville|TN,Davidson,36.0976,-86.5539,0
 Couchwood|LA,Webster,32.7588,-93.3910,0
 Couderay|WI,Sawyer,45.7955,-91.3068,6
-Coudersport|PA,Potter,41.7748,-78.0206,11
+Coudersport|PA,Potter,41.7748,-78.0206,11;PA,Potter,41.7756,-78.0225,z9
 Coudley|PA,Clearfield,41.0720,-78.2389,0
 Cougar|CA,Siskiyou,41.5832,-122.1853,0;WA,Cowlitz,46.0515,-122.2995,9
 Cougar Hills|WA,King,47.5651,-122.1179,0
@@ -2307,7 +2307,7 @@ Coventry Square|NJ,Ocean,40.1079,-74.2074,0
 Coventry Village|PA,Chester,39.9436,-75.5766,0
 Coventry Woods|NC,Mecklenburg,35.1971,-80.7581,0;SC,Lexington,33.9913,-81.2248,0
 Coventry at Fairmeadows|UT,Salt Lake,40.6255,-111.8660,0
-Coventryville|NY,Chenango,42.3134,-75.5982,0;PA,Chester,40.1734,-75.6894,0
+Coventryville|NY,Chenango,42.3134,-75.5982,0;PA,Chester,40.1734,-75.6894,0;PA,Chester,40.1724,-75.6925,z9
 Cover|MD,Carroll,39.4440,-77.1269,x
 Cover Hill|PA,Cambria,40.3256,-78.8889,0
 Coverdale|GA,Turner,31.6282,-83.7191,0;LA,Jefferson,30.4844,-92.7746,0;PA,Allegheny,40.3253,-80.0373,0;PA,Lawrence,40.8790,-80.3640,0
@@ -2337,7 +2337,7 @@ Covin|AL,Fayette,33.6901,-87.8892,0
 Covina|CA,Los Angeles,34.0900,-117.8903,16
 Covina at Bay Park|FL,Hillsborough,27.7225,-82.4223,0
 Covingston Corner|VA,Caroline,37.8599,-77.3783,0
-Covington|FL,Taylor,30.2685,-83.8307,0;GA,Newton,33.5968,-83.8602,14;IA,Linn,42.0072,-91.7624,0;IL,Washington,38.4548,-89.4359,0;IL,Wayne,38.3981,-88.4923,0;IN,Fountain,40.1417,-87.3947,11;KY,Kenton,39.0837,-84.5086,15;LA,St. Tammany,30.4755,-90.1009,14;MI,Baraga,46.5413,-88.5371,11;MO,Pemiscot,36.1073,-89.8779,0;NC,Caswell,36.4549,-79.3509,0;NC,Richmond,35.1363,-79.8476,0;NE,Dakota,42.4861,-96.4114,x;NY,Wyoming,42.8534,-78.0103,0;OH,Miami,40.1173,-84.3538,11;OK,Garfield,36.3075,-97.5864,9;PA,Tioga,41.7448,-77.0772,0;TN,Tipton,35.5642,-89.6465,13;TX,Hill,32.1785,-97.2581,8;VA,Covington (city),37.7935,-79.9939,12;VA,Goochland,37.6690,-77.8172,0;WA,King,47.3582,-122.1222,14;VA,Covington (city),37.7918,-79.9957,z9
+Covington|FL,Taylor,30.2685,-83.8307,0;GA,Newton,33.5968,-83.8602,14;IA,Linn,42.0072,-91.7624,0;IL,Washington,38.4548,-89.4359,0;IL,Wayne,38.3981,-88.4923,0;IN,Fountain,40.1417,-87.3947,11;KY,Kenton,39.0837,-84.5086,15;LA,St. Tammany,30.4755,-90.1009,14;MI,Baraga,46.5413,-88.5371,11;MO,Pemiscot,36.1073,-89.8779,0;NC,Caswell,36.4549,-79.3509,0;NC,Richmond,35.1363,-79.8476,0;NE,Dakota,42.4861,-96.4114,x;NY,Wyoming,42.8534,-78.0103,0;OH,Miami,40.1173,-84.3538,11;OK,Garfield,36.3075,-97.5864,9;PA,Tioga,41.7448,-77.0772,0;TN,Tipton,35.5642,-89.6465,13;TX,Hill,32.1785,-97.2581,8;VA,Covington (city),37.7935,-79.9939,12;VA,Goochland,37.6690,-77.8172,0;WA,King,47.3582,-122.1222,14;VA,Covington (city),37.7918,-79.9957,z9;GA,Newton,33.5950,-83.8533,z9
 Covington County|AL,,31.248,-86.451,c;MS,,31.633,-89.553,c
 Covington Dells|IN,Allen,41.0695,-85.2330,0
 Covington Estates|IN,Hamilton,39.9308,-86.0067,0
@@ -2688,3 +2688,22 @@ Collins Ferry|VA,Campbell,37.0438,-79.0384,z9
 Commerce Street Industrial|VA,Petersburg (city),37.2256,-77.4206,z9
 Commonwealth Club|VA,Richmond (city),37.5464,-77.4476,z9
 Court House Hill-Downtown|VA,Lynchburg (city),37.4139,-79.1476,z9
+Collier Heights|GA,Fulton,33.7713,-84.4816,z9
+Colquitt Town Square|GA,Miller,31.1717,-84.7341,z9
+Covington Mills and Mill Village|GA,Newton,33.6056,-83.8470,z9
+Coldstream Homestead Montebello|MD,Baltimore (city),39.3233,-76.5950,z9
+Colonial Annapolis|MD,Anne Arundel,38.9784,-76.4910,z9
+Cobbs Creek Automobile Suburb|PA,Philadelphia,39.9503,-75.2468,z9
+Codorus Forge and Furnace|PA,York,40.0516,-76.6569,z9
+Colonial Germantown|PA,Philadelphia,40.0366,-75.1743,z9
+Coulsontown Cottages|PA,York,39.7249,-76.3426,z9
+Col. Elias Earle|SC,Greenville,34.8632,-82.4015,z9
+Converse College|SC,Spartanburg,34.9550,-81.9171,z9
+Conway Downtown|SC,Horry,33.8357,-79.0464,z9
+Cooper River|SC,Berkeley,33.0852,-79.8727,z9
+Coulter Memorial Academy|SC,Chesterfield,34.7011,-79.8853,z9
+Colonial Hill|TX,Dallas,32.7542,-96.7693,z9
+Colorado County Courthouse|TX,Colorado,29.6975,-96.5411,z9
+Comanche Downtown|TX,Comanche,31.8981,-98.6044,z9
+Cottle County Courthouse|TX,Cottle,34.0141,-100.3011,z9
+Cotton Belt Railroad Industrial|TX,Tarrant,32.9335,-97.0786,z9

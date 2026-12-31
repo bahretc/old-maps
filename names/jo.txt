@@ -116,7 +116,7 @@ Johnson Road|TN,Knox,35.9501,-83.8618,0
 Johnson Siding|NC,Beaufort,35.6582,-76.6674,0;SD,Pennington,44.0847,-103.4380,11
 Johnson Village|CO,Chaffee,38.8108,-106.1067,8
 Johnson Woods|VA,Prince William,38.7254,-77.4925,0
-Johnsonburg|NJ,Warren,40.9645,-74.8785,9;NY,Wyoming,42.7376,-78.3095,0;PA,Elk,41.4906,-78.6750,11;PA,Indiana,40.8862,-78.8778,0
+Johnsonburg|NJ,Warren,40.9645,-74.8785,9;NY,Wyoming,42.7376,-78.3095,0;PA,Elk,41.4906,-78.6750,11;PA,Indiana,40.8862,-78.8778,0;PA,Elk,41.4889,-78.6749,z9
 Johnsondale|CA,Tulare,35.9747,-118.5409,0
 Johnsons|CA,Humboldt,41.3504,-123.8720,0;UT,Salt Lake,40.6224,-111.8119,0
 Johnsons Addition|SD,Minnehaha,43.6586,-96.8089,0
@@ -136,7 +136,7 @@ Johnsons Station|TX,Tarrant,32.6921,-97.1281,0
 Johnsontown|KY,Jefferson,38.1195,-85.8602,0;MD,Kent,39.1376,-76.1166,0;NC,Bladen,34.7421,-78.5714,0;NC,Davidson,35.8721,-80.1081,0;NC,Sampson,34.9971,-78.3439,0;NJ,Atlantic,39.5237,-74.4599,0;VA,Northampton,37.4254,-75.9141,0;WV,Berkeley,39.5784,-78.0394,0;WV,Jefferson,39.3390,-77.8869,0
 Johnsonville|AL,Conecuh,31.2946,-86.8722,0;CT,Lower Connecticut River Valley,41.4950,-72.4666,x;GA,Appling,31.8360,-82.5179,x;IL,Vermilion,40.2106,-87.6697,0;IL,Wayne,38.5223,-88.5370,6;IN,Warren,40.2275,-87.4864,0;KY,Anderson,37.9351,-85.1069,0;MS,Sunflower,33.4196,-90.5954,0;NC,Cherokee,35.0115,-84.2630,0;NC,Harnett,35.2829,-79.1072,0;NY,Rensselaer,42.9145,-73.5137,0;OK,McClain,34.8956,-97.0536,0;SC,Florence,33.8179,-79.4492,10;SD,Deuel,44.5444,-96.7856,0;TN,Humphreys,36.0601,-87.9528,0;UT,Salt Lake,40.6411,-111.8294,0;WI,Sheboygan,43.7983,-87.9095,0
 Johnsonway|UT,Salt Lake,40.5958,-111.8694,0
-Johnston|AR,Columbia,33.2660,-93.1671,0;IA,Polk,41.6730,-93.6977,15;MS,Washington,33.2821,-90.8857,0;OH,Trumbull,41.3887,-80.6656,0;OH,Tuscarawas,40.5453,-81.3696,0;PA,Franklin,39.7584,-77.7550,0;SC,Edgefield,33.8321,-81.8009,11
+Johnston|AR,Columbia,33.2660,-93.1671,0;IA,Polk,41.6730,-93.6977,15;MS,Washington,33.2821,-90.8857,0;OH,Trumbull,41.3887,-80.6656,0;OH,Tuscarawas,40.5453,-81.3696,0;PA,Franklin,39.7584,-77.7550,0;SC,Edgefield,33.8321,-81.8009,11;SC,Edgefield,33.8328,-81.8008,z9
 Johnston Circle|TN,Bradley,35.2279,-84.8149,0
 Johnston City|IL,Williamson,37.8206,-88.9276,12
 Johnston Corner|CA,Santa Cruz,36.9286,-121.7052,0
@@ -232,7 +232,7 @@ Jones Valley|AL,Jefferson,33.4651,-86.8789,0;CA,Shasta,40.7013,-122.2420,12;MD,B
 Jones Valley Estates|AL,Madison,34.6834,-86.5578,0
 Jones View|MD,Charles,38.5629,-77.1261,0
 Jones Wharf|ME,Cumberland,43.6559,-70.1998,0
-Jonesboro|AL,Franklin,34.5556,-87.7631,0;AL,Jefferson,33.3821,-86.9619,0;AR,Craighead,35.8423,-90.7043,16;FL,Dixie,29.7111,-83.2971,0;GA,Clayton,33.5215,-84.3538,13;IL,Union,37.4517,-89.2681,11;IN,Grant,40.4798,-85.6278,11;LA,Jackson,32.2413,-92.7160,12;ME,Washington,44.6626,-67.5725,0;OH,Clinton,39.3020,-83.8252,0;OH,Fayette,39.5301,-83.4794,0;TN,Maury,35.5265,-87.2108,x;TX,Coryell,31.6146,-97.8767,0;VA,Brunswick,36.9799,-77.9603,x;VA,Nelson,37.7835,-78.9784,0;NC,Burke,35.7392,-81.6896,z9
+Jonesboro|AL,Franklin,34.5556,-87.7631,0;AL,Jefferson,33.3821,-86.9619,0;AR,Craighead,35.8423,-90.7043,16;FL,Dixie,29.7111,-83.2971,0;GA,Clayton,33.5215,-84.3538,13;IL,Union,37.4517,-89.2681,11;IN,Grant,40.4798,-85.6278,11;LA,Jackson,32.2413,-92.7160,12;ME,Washington,44.6626,-67.5725,0;OH,Clinton,39.3020,-83.8252,0;OH,Fayette,39.5301,-83.4794,0;TN,Maury,35.5265,-87.2108,x;TX,Coryell,31.6146,-97.8767,0;VA,Brunswick,36.9799,-77.9603,x;VA,Nelson,37.7835,-78.9784,0;NC,Burke,35.7392,-81.6896,z9;GA,Clayton,33.5239,-84.3540,z9
 Jonesboro Crossing|NC,Columbus,34.3218,-78.6236,0
 Jonesboro Heights|NC,Lee,35.4568,-79.1520,0
 Jonesboro Junction|AR,Craighead,35.8787,-90.5990,0
@@ -386,3 +386,4 @@ Jones Family|FL,Miami-Dade,25.3906,-80.2435,z9
 John Marshall's Leeds Manor|VA,Fauquier,38.8702,-78.0066,z9
 Jordan's Point|VA,Rockbridge,37.7925,-79.4295,z9
 Josephine City|VA,Clarke,39.1424,-77.9810,z9
+Johnstonville-Goggins|GA,Lamar,33.0832,-84.0689,z9

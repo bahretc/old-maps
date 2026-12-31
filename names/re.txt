@@ -76,7 +76,7 @@ Rebel Meadows|TN,Williamson,35.9417,-86.8825,0
 Rebel Trail|GA,Douglas,33.6923,-84.6972,0
 Rebelsville|KY,Menifee,37.9488,-83.7680,x
 Reber|NY,Essex,44.3237,-73.4796,0
-Rebersburg|PA,Centre,40.9445,-77.4450,10
+Rebersburg|PA,Centre,40.9445,-77.4450,10;PA,Centre,40.9446,-77.4427,z9
 Rebie|GA,Bleckley,32.4621,-83.1760,0
 Rebuck|PA,Northumberland,40.7223,-76.7355,0
 Recheulos|NM,Rio Arriba,36.0528,-106.3389,0
@@ -160,7 +160,7 @@ Red Gum|LA,Concordia,31.6802,-91.5343,0
 Red Gum Farm|AR,St. Francis,34.9640,-90.4801,0
 Red Haw Ridge|IL,Cook,42.1350,-87.8111,0
 Red Head|FL,Washington,30.4866,-85.8419,0
-Red Hill|AL,Blount,33.8420,-86.9250,0;AL,Elmore,32.6851,-85.9430,0;AL,Marshall,34.2559,-86.4242,0;AR,Faulkner,35.0626,-92.5346,0;AR,Ouachita,33.7434,-93.0246,0;AR,Sevier,34.1234,-94.2183,x;GA,Franklin,34.4351,-83.2604,0;IN,Lawrence,38.9334,-86.5978,0;KY,Allen,36.7412,-86.2992,0;KY,Casey,37.2287,-85.0035,0;KY,Daviess,37.6103,-87.0417,0;KY,Hardin,37.8556,-85.9675,0;KY,Perry,37.3508,-83.3408,x;MD,Allegany,39.6387,-78.8570,0;MD,St. Mary's,38.3412,-76.5344,0;MD,Washington,39.4682,-77.6972,0;MS,Hinds,32.2257,-90.2404,0;NC,Bladen,34.4699,-78.4306,0;NC,Duplin,35.0752,-77.9114,0;NC,Mitchell,36.0223,-82.2279,0;NC,Sampson,35.1479,-78.3892,0;NJ,Monmouth,40.3843,-74.1313,0;NM,Catron,34.2187,-108.8723,0;OK,Haskell,35.3473,-94.9405,0;PA,Blair,40.5292,-78.4331,0;PA,Blair,40.5303,-78.4352,6;PA,Luzerne,41.2576,-76.2688,0;PA,Montgomery,40.3729,-75.4810,11;SC,Berkeley,33.0229,-79.8542,0;SC,Georgetown,33.5735,-79.4284,0;SC,Horry,33.8207,-79.0189,13;SC,Horry,33.9996,-79.2581,0;SC,Kershaw,34.4246,-80.7387,0;SC,Lee,34.1690,-80.4112,0;SC,Union,34.7579,-81.4970,0;TN,Bradley,35.0751,-84.8811,0;TN,Cannon,35.7270,-86.0180,0;TN,Claiborne,36.5084,-83.7294,0;TN,Claiborne,36.5812,-83.4738,0;TN,Fentress,36.5462,-85.0341,0;TN,Lawrence,35.3059,-87.4156,0;TN,Marion,35.2248,-85.5091,0;TN,Pickett,36.6112,-85.0963,0;TN,Weakley,36.3098,-88.7076,0;TX,Cass,33.1232,-94.3713,0;TX,Hill,32.0965,-97.3370,0;TX,Limestone,31.4874,-96.5130,0;VA,Accomack,37.5926,-75.7519,0;VA,Carroll,36.7462,-80.6487,0;VA,Essex,37.8899,-76.8052,0;VA,Stafford,38.4956,-77.5212,0;VA,Wythe,36.9210,-80.8476,0;WV,Wood,39.2479,-81.4740,0
+Red Hill|AL,Blount,33.8420,-86.9250,0;AL,Elmore,32.6851,-85.9430,0;AL,Marshall,34.2559,-86.4242,0;AR,Faulkner,35.0626,-92.5346,0;AR,Ouachita,33.7434,-93.0246,0;AR,Sevier,34.1234,-94.2183,x;GA,Franklin,34.4351,-83.2604,0;IN,Lawrence,38.9334,-86.5978,0;KY,Allen,36.7412,-86.2992,0;KY,Casey,37.2287,-85.0035,0;KY,Daviess,37.6103,-87.0417,0;KY,Hardin,37.8556,-85.9675,0;KY,Perry,37.3508,-83.3408,x;MD,Allegany,39.6387,-78.8570,0;MD,St. Mary's,38.3412,-76.5344,0;MD,Washington,39.4682,-77.6972,0;MS,Hinds,32.2257,-90.2404,0;NC,Bladen,34.4699,-78.4306,0;NC,Duplin,35.0752,-77.9114,0;NC,Mitchell,36.0223,-82.2279,0;NC,Sampson,35.1479,-78.3892,0;NJ,Monmouth,40.3843,-74.1313,0;NM,Catron,34.2187,-108.8723,0;OK,Haskell,35.3473,-94.9405,0;PA,Blair,40.5292,-78.4331,0;PA,Blair,40.5303,-78.4352,6;PA,Luzerne,41.2576,-76.2688,0;PA,Montgomery,40.3729,-75.4810,11;SC,Berkeley,33.0229,-79.8542,0;SC,Georgetown,33.5735,-79.4284,0;SC,Horry,33.8207,-79.0189,13;SC,Horry,33.9996,-79.2581,0;SC,Kershaw,34.4246,-80.7387,0;SC,Lee,34.1690,-80.4112,0;SC,Union,34.7579,-81.4970,0;TN,Bradley,35.0751,-84.8811,0;TN,Cannon,35.7270,-86.0180,0;TN,Claiborne,36.5084,-83.7294,0;TN,Claiborne,36.5812,-83.4738,0;TN,Fentress,36.5462,-85.0341,0;TN,Lawrence,35.3059,-87.4156,0;TN,Marion,35.2248,-85.5091,0;TN,Pickett,36.6112,-85.0963,0;TN,Weakley,36.3098,-88.7076,0;TX,Cass,33.1232,-94.3713,0;TX,Hill,32.0965,-97.3370,0;TX,Limestone,31.4874,-96.5130,0;VA,Accomack,37.5926,-75.7519,0;VA,Carroll,36.7462,-80.6487,0;VA,Essex,37.8899,-76.8052,0;VA,Stafford,38.4956,-77.5212,0;VA,Wythe,36.9210,-80.8476,0;WV,Wood,39.2479,-81.4740,0;PA,Montgomery,40.3772,-75.4807,z9
 Red Hill Acres|MD,Cecil,39.7184,-76.1958,0
 Red Hill Estates|MD,Cecil,39.7132,-76.1877,0
 Red Hill Heights|AL,Jefferson,33.3496,-87.0250,0
@@ -581,7 +581,7 @@ Reinoeldville|PA,Lebanon,40.3579,-76.4222,0
 Reis|KY,Campbell,38.8546,-84.3111,x
 Reisor|LA,Caddo,32.4115,-93.8510,0
 Reissing|PA,Washington,40.3428,-80.1989,0
-Reisterstown|MD,Baltimore,39.4695,-76.8294,12
+Reisterstown|MD,Baltimore,39.4695,-76.8294,12;MD,Baltimore,39.4667,-76.8299,z9
 Reistville|PA,Lebanon,40.3273,-76.3027,0
 Reiter|WA,Snohomish,47.8412,-121.6309,0
 Reitz|PA,Jefferson,41.2217,-78.8998,0;PA,Somerset,40.1376,-78.8109,0
@@ -611,7 +611,7 @@ Remick Corners|ME,York,43.1020,-70.7431,0
 Remicker|IA,Hamilton,42.4772,-93.7016,x
 Remillard|CA,Alameda,37.6713,-121.8536,x
 Reminderville|OH,Summit,41.3459,-81.3951,12
-Remington|IN,Jasper,40.7609,-87.1509,10;OH,Hamilton,39.2281,-84.3213,7;OK,Osage,36.6445,-96.7211,0;VA,Fauquier,38.5337,-77.8083,9;VA,Fauquier,38.5375,-77.8075,z9
+Remington|IN,Jasper,40.7609,-87.1509,10;OH,Hamilton,39.2281,-84.3213,7;OK,Osage,36.6445,-96.7211,0;VA,Fauquier,38.5337,-77.8083,9;VA,Fauquier,38.5375,-77.8075,z9;MD,Baltimore (city),39.3207,-76.6233,z9
 Remington Corners|NY,Lewis,44.1234,-75.3621,0
 Remington Farms|MD,Kent,39.1812,-76.1711,0
 Remington Hill|CA,Nevada,39.2785,-120.7938,x
@@ -752,7 +752,7 @@ Reserves at Clearwater|IL,Will,41.7064,-88.2081,0
 Reservoir|MA,Norfolk,42.3348,-71.1484,0;PA,Blair,40.4067,-78.3803,8
 Reservoir Acres|TX,Harris,29.8429,-95.1779,0
 Reservoir Heights|PA,Dauphin,40.5376,-76.9325,0
-Reservoir Hill|PA,Cumberland,40.1851,-76.9747,0;PA,Fayette,39.9987,-79.5809,0
+Reservoir Hill|PA,Cumberland,40.1851,-76.9747,0;PA,Fayette,39.9987,-79.5809,0;MD,Baltimore (city),39.3155,-76.6320,z9
 Reservoir Ridge|MD,Baltimore,39.3990,-76.8697,0
 Resh Mill Farms|MD,Baltimore,39.6595,-76.8036,0
 Resica Falls|PA,Monroe,41.1115,-75.0946,0
@@ -811,7 +811,7 @@ Revis|VA,Middlesex,37.6707,-76.6552,0
 Revistown|VA,Brunswick,36.7085,-77.7758,x
 Revisville|MO,Barry,36.8831,-93.6480,0
 Revive|MS,Madison,32.7596,-89.7642,0
-Revloc|PA,Cambria,40.4923,-78.7642,8
+Revloc|PA,Cambria,40.4923,-78.7642,8;PA,Cambria,40.4909,-78.7642,z9
 Revlon|TX,Harris,29.7004,-95.1883,0
 Revolution|NC,Guilford,36.1021,-79.7781,0
 Revolutionary Farm|PA,Chester,39.9102,-75.6062,0
@@ -871,7 +871,7 @@ Reynoldsburg|IL,Johnson,37.5153,-88.7759,0;OH,Franklin,39.9548,-82.8121,15;TN,Hu
 Reynoldsdale|PA,Bedford,40.1476,-78.5575,0
 Reynoldson|NC,Gates,36.5282,-76.7922,0
 Reynoldston|NY,Franklin,44.7431,-74.4496,0
-Reynoldstown|PA,Potter,41.9037,-77.8858,0;NC,Forsyth,36.1053,-80.2231,z9
+Reynoldstown|PA,Potter,41.9037,-77.8858,0;NC,Forsyth,36.1053,-80.2231,z9;GA,Fulton,33.7520,-84.3543,z9
 Reynoldsville|GA,Seminole,30.8571,-84.7780,0;IL,Union,37.3673,-89.3951,0;KY,Bath,38.1904,-83.8235,0;NY,Schuyler,42.4670,-76.7702,0;PA,Jefferson,41.0970,-78.8886,11;WV,Harrison,39.2884,-80.4348,10
 Reynoldswood|FL,Hillsborough,28.0801,-82.4983,0
 Reynoso|FL,Hillsborough,27.9921,-82.2207,0
@@ -919,3 +919,6 @@ Reach University|CA,Alameda,37.8057,-122.2775,y11
 Redondo Beach Original Townsite|CA,Los Angeles,33.8468,-118.3864,z9
 Rest Plaus|NY,Ulster,41.8200,-74.1640,z9
 Redwell-Isabella Furnace|VA,Page,38.6808,-78.4574,z9
+Reading Furnace|PA,Chester,40.1471,-75.7686,z9
+Red Lion Borough|PA,York,39.8987,-76.6094,z9
+Reid Street-North Confederate Avenue Area|SC,York,34.9240,-81.0217,z9

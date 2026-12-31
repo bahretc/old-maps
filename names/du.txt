@@ -25,8 +25,8 @@ Dubard|MS,Grenada,33.7765,-89.9187,0
 Dubarry Estates|PA,Delaware,40.0306,-75.3948,0
 Dubberly|LA,Webster,32.5368,-93.2424,8
 Dubbs|MS,Tunica,34.5684,-90.3737,0
-Dubina|TX,Fayette,29.7288,-96.8330,0
-Dublin|AL,Montgomery,32.0321,-86.1591,0;AR,Logan,35.3620,-93.4713,0;AZ,Graham,32.8962,-109.8342,0;CA,Alameda,37.7022,-121.9358,16;FL,Lake,28.7894,-81.6267,0;GA,Laurens,32.5404,-82.9038,14;IN,Wayne,39.8123,-85.2089,9;KY,Graves,36.7253,-88.8023,0;MD,Harford,39.6509,-76.2666,0;MI,Manistee,44.1795,-85.9315,0;MS,Coahoma,34.0723,-90.4907,7;NC,Bladen,34.6568,-78.7264,8;NH,Cheshire,42.9076,-72.0626,0;NY,Seneca,42.9948,-76.9222,0;NY,Westchester,40.9814,-73.6958,0;OH,Franklin,40.0992,-83.1141,16;OH,Mahoning,41.0031,-80.7856,0;PA,Bucks,40.3718,-75.2016,11;TX,Erath,32.0851,-98.3420,12;VA,Pulaski,37.1057,-80.6853,11;VA,Pulaski,37.1069,-80.6866,z9
+Dubina|TX,Fayette,29.7288,-96.8330,0;TX,Fayette,29.7292,-96.8357,z9
+Dublin|AL,Montgomery,32.0321,-86.1591,0;AR,Logan,35.3620,-93.4713,0;AZ,Graham,32.8962,-109.8342,0;CA,Alameda,37.7022,-121.9358,16;FL,Lake,28.7894,-81.6267,0;GA,Laurens,32.5404,-82.9038,14;IN,Wayne,39.8123,-85.2089,9;KY,Graves,36.7253,-88.8023,0;MD,Harford,39.6509,-76.2666,0;MI,Manistee,44.1795,-85.9315,0;MS,Coahoma,34.0723,-90.4907,7;NC,Bladen,34.6568,-78.7264,8;NH,Cheshire,42.9076,-72.0626,0;NY,Seneca,42.9948,-76.9222,0;NY,Westchester,40.9814,-73.6958,0;OH,Franklin,40.0992,-83.1141,16;OH,Mahoning,41.0031,-80.7856,0;PA,Bucks,40.3718,-75.2016,11;TX,Erath,32.0851,-98.3420,12;VA,Pulaski,37.1057,-80.6853,11;VA,Pulaski,37.1069,-80.6866,z9;GA,Laurens,32.5392,-82.9053,z9
 Dublin Chase|PA,Montgomery,40.1454,-75.1817,0
 Dublin Crossing|PA,Montgomery,40.1616,-75.1682,0
 Dublin Estates|PA,Montgomery,40.1502,-75.1889,0
@@ -40,7 +40,7 @@ Dublin Mills|PA,Fulton,40.1206,-78.0264,0
 Dublin Town|UT,Salt Lake,40.6561,-112.0186,0;UT,Salt Lake,40.6605,-111.7860,0
 Dublin Woods|NC,Wake,35.8168,-78.7686,0
 Duboin|LA,Iberia,29.9235,-91.8207,0
-Dubois|GA,Dodge,32.3035,-83.2732,0;ID,Clark,44.1763,-112.2308,9;IN,Dubois,38.4453,-86.8044,10;MD,Charles,38.4762,-76.8269,0;WY,Fremont,43.5336,-109.6304,10
+Dubois|GA,Dodge,32.3035,-83.2732,0;ID,Clark,44.1763,-112.2308,9;IN,Dubois,38.4453,-86.8044,10;MD,Charles,38.4762,-76.8269,0;WY,Fremont,43.5336,-109.6304,10;PA,Clearfield,41.1196,-78.7629,z9
 Dubois Acres|FL,Hillsborough,27.9624,-82.0660,0
 Dubois County|IN,,38.364,-86.880,c
 Dubois Crossroads|IN,Dubois,38.4812,-86.8119,0
@@ -204,7 +204,7 @@ Dumas|AR,Desha,33.8870,-91.4918,12;GA,Webster,32.0396,-84.4913,0;MO,Clark,40.521
 Dumas City|AR,Union,33.2590,-92.7552,0
 Dumas Junction|TX,Potter,35.2128,-101.8024,0
 Dumb Hundred|PA,Blair,40.3173,-78.4083,7
-Dumbarton|MD,Baltimore,39.3790,-76.7089,0;NY,Oneida,43.1623,-75.6616,0;VA,Henrico,37.6038,-77.4914,10
+Dumbarton|MD,Baltimore,39.3790,-76.7089,0;NY,Oneida,43.1623,-75.6616,0;VA,Henrico,37.6038,-77.4914,10;MD,Baltimore,39.3773,-76.7113,z9
 Dumbell|WY,Park,44.1022,-108.9885,0
 Dumblane|MN,St. Louis,47.1469,-92.6149,0
 Dumesnil|LA,St. Mary,29.8472,-91.6165,0
@@ -224,7 +224,7 @@ Dunagin|SC,Spartanburg,34.9715,-81.8557,0
 Dunavant|KS,Jefferson,39.3019,-95.3328,0;VA,Spotsylvania,38.3624,-77.6647,0
 Dunaway Farms|AL,Shelby,33.2646,-86.8542,0
 Dunaway Gardens|GA,Coweta,33.4784,-84.8191,0
-Dunbar|AL,Washington,31.6782,-88.3461,0;IA,Marshall,41.9408,-92.7966,0;KY,Butler,37.1881,-86.7569,0;MD,Baltimore,39.4140,-76.7719,0;MN,Itasca,47.6583,-94.2247,0;NC,Edgecombe,35.9613,-77.6533,0;NE,Otoe,40.6681,-96.0300,7;NY,Broome,42.1101,-75.7210,0;OH,Washington,39.3595,-81.7418,0;OK,Love,33.9409,-97.2822,0;OK,Pushmataha,34.4587,-95.5605,0;PA,Fayette,39.9779,-79.6145,10;SC,Georgetown,33.5299,-79.3548,9;SC,Marlboro,34.5338,-79.5612,0;TN,Decatur,35.4590,-88.1445,0;TX,Rains,32.8060,-95.7994,0;VA,Wise,36.9740,-82.7471,4;WI,Marinette,45.6508,-88.1715,9;WV,Kanawha,38.3607,-81.7373,13
+Dunbar|AL,Washington,31.6782,-88.3461,0;IA,Marshall,41.9408,-92.7966,0;KY,Butler,37.1881,-86.7569,0;MD,Baltimore,39.4140,-76.7719,0;MN,Itasca,47.6583,-94.2247,0;NC,Edgecombe,35.9613,-77.6533,0;NE,Otoe,40.6681,-96.0300,7;NY,Broome,42.1101,-75.7210,0;OH,Washington,39.3595,-81.7418,0;OK,Love,33.9409,-97.2822,0;OK,Pushmataha,34.4587,-95.5605,0;PA,Fayette,39.9779,-79.6145,10;SC,Georgetown,33.5299,-79.3548,9;SC,Marlboro,34.5338,-79.5612,0;TN,Decatur,35.4590,-88.1445,0;TX,Rains,32.8060,-95.7994,0;VA,Wise,36.9740,-82.7471,4;WI,Marinette,45.6508,-88.1715,9;WV,Kanawha,38.3607,-81.7373,13;TX,Hays,29.8795,-97.9435,z9
 Dunbar Cave|TN,Montgomery,36.5475,-87.2911,0
 Dunbar Hill|KY,Adair,37.2159,-85.1716,0
 Dunbar Landing|SC,Georgetown,33.5357,-79.3501,0
@@ -271,7 +271,7 @@ Dunckley|CO,Routt,40.3008,-107.1942,0
 Duncombe|IA,Webster,42.4705,-93.9936,9
 Duncott|PA,Schuylkill,40.7120,-76.2436,0
 Dundaff|PA,Susquehanna,41.6540,-75.5516,0
-Dundalk|MD,Baltimore,39.2507,-76.5205,13
+Dundalk|MD,Baltimore,39.2507,-76.5205,13;MD,Baltimore,39.2600,-76.5236,z9
 Dundarrach|NC,Hoke,34.9293,-79.1550,10
 Dundas|IL,Richland,38.8350,-88.0850,9;MN,Rice,44.4294,-93.2019,11;ND,Eddy,47.6400,-99.0296,0;OH,Vinton,39.2037,-82.4802,0;VA,Lunenburg,36.9149,-78.0217,0;WI,Calumet,44.2342,-88.1984,0
 Dundas Heights|VA,Montgomery,37.2401,-80.4095,0

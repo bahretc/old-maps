@@ -175,7 +175,7 @@ Sills|AR,Yell,35.2779,-93.2771,0;FL,Jackson,30.9452,-85.2833,0
 Sillsville|CO,Gunnison,38.4467,-106.7611,0
 Silo|OH,Portage,41.3089,-81.2812,0;OK,Bryan,34.0415,-96.4742,9
 Silo Hill|MD,Frederick,39.7043,-77.3175,0
-Siloam|AL,Sumter,32.4229,-88.2675,0;CO,Pueblo,38.2514,-104.9758,0;GA,Greene,33.5368,-83.0810,8;IL,Brown,39.8881,-90.9160,0;KY,Greenup,38.7354,-82.8946,0;MD,Wicomico,38.3279,-75.6830,0;MS,Clay,33.6368,-88.7576,0;NC,Surry,36.2860,-80.5626,0;NJ,Monmouth,40.1862,-74.3479,0;NY,Madison,42.9848,-75.6413,0;OH,Gallia,38.8056,-82.3727,x;TN,Macon,36.5462,-86.2128,0;TX,Bowie,33.3635,-94.5733,0;TX,Comanche,31.8410,-98.3387,0;TX,Williamson,30.4260,-97.2842,0;VA,Wythe,36.9107,-80.9662,0
+Siloam|AL,Sumter,32.4229,-88.2675,0;CO,Pueblo,38.2514,-104.9758,0;GA,Greene,33.5368,-83.0810,8;IL,Brown,39.8881,-90.9160,0;KY,Greenup,38.7354,-82.8946,0;MD,Wicomico,38.3279,-75.6830,0;MS,Clay,33.6368,-88.7576,0;NC,Surry,36.2860,-80.5626,0;NJ,Monmouth,40.1862,-74.3479,0;NY,Madison,42.9848,-75.6413,0;OH,Gallia,38.8056,-82.3727,x;TN,Macon,36.5462,-86.2128,0;TX,Bowie,33.3635,-94.5733,0;TX,Comanche,31.8410,-98.3387,0;TX,Williamson,30.4260,-97.2842,0;VA,Wythe,36.9107,-80.9662,0;GA,Greene,33.5349,-83.0818,z9
 Siloam Springs|AR,Benton,36.1881,-94.5405,14;LA,Jackson,32.1629,-92.6724,0;MO,Gentry,40.3731,-94.2641,0;MO,Howell,36.7956,-92.0754,0
 Siloam Springs Wood|FL,Hillsborough,27.9104,-82.2142,0
 Siloem|KY,Crittenden,37.3334,-88.1753,x
@@ -334,7 +334,7 @@ Silverton|CO,San Juan,37.8119,-107.6645,10;ID,Shoshone,47.4930,-115.9554,8;MO,Do
 Silverton Estates|NJ,Ocean,40.0107,-74.1488,0
 Silverton Pine Terrace|NJ,Ocean,40.0096,-74.1296,0
 Silvertop|TN,Houston,36.2059,-87.6584,0
-Silvertown|GA,Upson,32.9043,-84.3433,0;GA,Warren,33.4224,-82.6446,0;PA,Berks,40.2608,-75.8172,x
+Silvertown|GA,Upson,32.9043,-84.3433,0;GA,Warren,33.4224,-82.6446,0;PA,Berks,40.2608,-75.8172,x;GA,Upson,32.9053,-84.3300,z9
 Silverville|IN,Lawrence,38.8575,-86.6653,0;PA,Butler,40.7045,-79.7228,0
 Silverwood|IN,Fountain,39.9556,-87.4033,0;LA,Jefferson Davis,30.1897,-92.5979,0;MI,Tuscola,43.3234,-83.2480,0;MN,Itasca,47.3177,-93.3096,0;VA,Chesapeake (city),36.8551,-76.3997,0
 Silverwood Court|ME,Penobscot,45.6198,-68.5509,0
@@ -608,3 +608,4 @@ Sierra Railway Shops|CA,Tuolumne,37.9500,-120.4171,z9
 Sibley-Elmdorf|NY,Monroe,43.1393,-77.6428,z9
 Silver Lake Institute|NY,Wyoming,42.6992,-78.0225,z9
 Sibley's and James Store|VA,Mathews,37.4355,-76.3203,z9
+Silk Stocking|TX,Galveston,29.2953,-94.7919,z9

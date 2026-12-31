@@ -213,7 +213,7 @@ Inglecress|VA,Albemarle,38.0787,-78.5406,0
 Inglefield|IN,Vanderburgh,38.1081,-87.5589,0
 Inglenook|AL,Jefferson,33.5657,-86.7786,0;CA,Mendocino,39.5296,-123.7589,0;CT,Western Connecticut,41.5250,-73.4756,8;GA,Gwinnett,33.9184,-84.0266,0;PA,Dauphin,40.4131,-76.9811,0
 Inglesea|WA,King,47.4857,-122.3565,0
-Ingleside|AR,Jackson,35.4895,-91.3199,0;CA,San Francisco,37.7230,-122.4530,0;GA,Bibb,32.8515,-83.6755,0;GA,DeKalb,33.7815,-84.2658,0;IL,Lake,42.3811,-88.1398,0;KY,Ballard,37.1234,-88.9015,0;LA,Assumption,29.8983,-90.9876,0;LA,Pointe Coupee,30.6046,-91.4282,0;MA,Hampden,42.1751,-72.6329,0;MD,Queen Anne's,39.0923,-75.8769,0;MI,Cheboygan,45.6000,-84.7111,0;MS,Claiborne,32.0357,-90.9829,0;NC,Franklin,36.1763,-78.2961,0;NE,Adams,40.5800,-98.4442,0;NY,Steuben,42.5609,-77.3936,0;PA,Cambria,40.2592,-78.8909,0;SC,Spartanburg,35.1448,-82.1682,0;TX,San Patricio,27.8778,-97.2117,13;VA,Fairfax,38.9423,-77.1822,0;VA,Norfolk (city),36.8488,-76.2360,0;VA,Roanoke,37.2126,-80.0123,0;VA,Stafford,38.3249,-77.4794,0;WV,Mercer,37.3148,-81.0523,0
+Ingleside|AR,Jackson,35.4895,-91.3199,0;CA,San Francisco,37.7230,-122.4530,0;GA,Bibb,32.8515,-83.6755,0;GA,DeKalb,33.7815,-84.2658,0;IL,Lake,42.3811,-88.1398,0;KY,Ballard,37.1234,-88.9015,0;LA,Assumption,29.8983,-90.9876,0;LA,Pointe Coupee,30.6046,-91.4282,0;MA,Hampden,42.1751,-72.6329,0;MD,Queen Anne's,39.0923,-75.8769,0;MI,Cheboygan,45.6000,-84.7111,0;MS,Claiborne,32.0357,-90.9829,0;NC,Franklin,36.1763,-78.2961,0;NE,Adams,40.5800,-98.4442,0;NY,Steuben,42.5609,-77.3936,0;PA,Cambria,40.2592,-78.8909,0;SC,Spartanburg,35.1448,-82.1682,0;TX,San Patricio,27.8778,-97.2117,13;VA,Fairfax,38.9423,-77.1822,0;VA,Norfolk (city),36.8488,-76.2360,0;VA,Roanoke,37.2126,-80.0123,0;VA,Stafford,38.3249,-77.4794,0;WV,Mercer,37.3148,-81.0523,0;GA,Bibb,32.8574,-83.6757,z9
 Ingleside Heights|CA,San Francisco,37.7142,-122.4672,0
 Ingleside Hill|TN,McMinn,35.4515,-84.5785,0
 Ingleside On-the-Bay|TX,San Patricio,27.8295,-97.2233,9
@@ -258,7 +258,7 @@ Inlet Oaks Village|SC,Georgetown,33.5279,-79.0661,0
 Inlikita|FL,Miami-Dade,25.6026,-80.4826,0
 Inman|GA,Fayette,33.3854,-84.4119,0;IL,Gallatin,37.8378,-88.1731,0;KS,McPherson,38.2320,-97.7734,10;NE,Holt,42.3819,-98.5281,7;SC,Spartanburg,35.0471,-82.0901,12;TN,Cocke,36.1454,-83.2179,x;TN,Marion,35.1104,-85.5261,0;VA,Wise,36.9104,-82.8027,0
 Inman Mills|SC,Spartanburg,35.0415,-82.1043,9
-Inman Park|GA,Fulton,33.7576,-84.3627,0
+Inman Park|GA,Fulton,33.7576,-84.3627,0;GA,Fulton,33.7597,-84.3591,z9
 Inmanfield|AL,Winston,34.2451,-87.1883,0
 Inmans|CA,Kern,35.4283,-118.3517,x
 Innergary Point|FL,Hillsborough,27.9278,-82.2472,0
@@ -374,3 +374,5 @@ Institute of Lutheran Theology|SD,Brookings,44.3089,-96.7895,y8
 Indian Bible College|AZ,Coconino,35.2178,-111.6157,y8
 Inspiration Heights|CA,San Diego,32.7499,-117.1850,z9
 Inglewood and Thurston|NY,Monroe,43.1405,-77.6531,z9
+Inman Park-Moreland|GA,Fulton,33.7640,-84.3519,z9
+Independence Heights|TX,Harris,29.8162,-95.3964,z9

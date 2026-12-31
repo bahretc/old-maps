@@ -176,7 +176,7 @@ Sebring Shores|FL,Highlands,27.5320,-81.4748,0
 Secane|PA,Delaware,39.9140,-75.3021,0
 Secaucus|NJ,Hudson,40.7895,-74.0565,14
 Secession|NC,Brunswick,33.9330,-78.2950,0
-Secessionville|SC,Charleston,32.7057,-79.9393,0
+Secessionville|SC,Charleston,32.7057,-79.9393,0;SC,Charleston,32.7042,-79.9428,z9
 Secessionville Acres|SC,Charleston,32.7007,-79.9520,0
 Sechlerville|WI,Jackson,44.3727,-91.0310,0
 Sechrist Mill|PA,York,39.8629,-76.5905,0
@@ -275,7 +275,7 @@ Segno|TX,Polk,30.5771,-94.6863,0
 Sego|OH,Perry,39.8473,-82.2076,0;UT,Grand,39.0330,-109.7032,0
 Segovia|TX,Kimble,30.4194,-99.6703,0
 Segreganset|MA,Bristol,41.8368,-71.1134,0
-Seguin|KS,Sheridan,39.3375,-100.5949,0;TX,Guadalupe,29.5688,-97.9647,15
+Seguin|KS,Sheridan,39.3375,-100.5949,0;TX,Guadalupe,29.5688,-97.9647,15;TX,Guadalupe,29.5705,-97.9644,z9
 Segundo|CO,Las Animas,37.1253,-104.7555,9
 Segur|AR,Montgomery,34.3562,-93.5038,0
 Segura|LA,Iberia,30.0385,-91.8579,0
@@ -427,7 +427,7 @@ Senatobia Lakes|MS,Tate,34.6209,-89.8754,0
 Sendero|NC,Wake,35.8632,-78.7314,0
 Sendero Colonia|TX,Hidalgo,26.2523,-98.2772,0
 Seneacquoteen|ID,Bonner,48.1516,-116.7555,0
-Seneca|AZ,Gila,33.7567,-110.5129,0;CA,Plumas,40.1104,-121.0847,0;FL,Hillsborough,28.0459,-82.4621,0;FL,Lake,28.8661,-81.6012,0;IA,Kossuth,43.2991,-94.3841,0;IL,LaSalle,41.3111,-88.6098,11;KS,Nemaha,39.8342,-96.0642,11;MD,Montgomery,39.0787,-77.3392,0;MI,Keweenaw,47.3138,-88.3618,0;MI,Lenawee,41.7875,-84.1766,0;MO,Newton,36.8415,-94.6111,11;MS,Lamar,31.0393,-89.4395,0;NE,Thomas,42.0433,-100.8329,8;NM,Union,36.6284,-103.1266,0;OR,Grant,44.1346,-118.9716,7;PA,Venango,41.3787,-79.7039,11;SC,Oconee,34.6857,-82.9532,13;SD,Faulk,45.0616,-99.5121,5;VA,Campbell,37.0932,-79.1261,0;WI,Crawford,43.2650,-90.9585,9;WV,Monongalia,39.6409,-79.9595,0
+Seneca|AZ,Gila,33.7567,-110.5129,0;CA,Plumas,40.1104,-121.0847,0;FL,Hillsborough,28.0459,-82.4621,0;FL,Lake,28.8661,-81.6012,0;IA,Kossuth,43.2991,-94.3841,0;IL,LaSalle,41.3111,-88.6098,11;KS,Nemaha,39.8342,-96.0642,11;MD,Montgomery,39.0787,-77.3392,0;MI,Keweenaw,47.3138,-88.3618,0;MI,Lenawee,41.7875,-84.1766,0;MO,Newton,36.8415,-94.6111,11;MS,Lamar,31.0393,-89.4395,0;NE,Thomas,42.0433,-100.8329,8;NM,Union,36.6284,-103.1266,0;OR,Grant,44.1346,-118.9716,7;PA,Venango,41.3787,-79.7039,11;SC,Oconee,34.6857,-82.9532,13;SD,Faulk,45.0616,-99.5121,5;VA,Campbell,37.0932,-79.1261,0;WI,Crawford,43.2650,-90.9585,9;WV,Monongalia,39.6409,-79.9595,0;MD,Montgomery,39.0914,-77.3464,z9;SC,Oconee,34.6837,-82.9567,z9
 Seneca Castle|NY,Ontario,42.8870,-77.0961,0
 Seneca Chase|MD,Montgomery,39.1390,-77.3961,0
 Seneca County|NY,,42.781,-76.824,c;OH,,41.124,-83.128,c
@@ -452,7 +452,7 @@ Seney|GA,Polk,34.0848,-85.1211,0;IA,Plymouth,42.8528,-96.1309,0;MI,Schoolcraft,4
 Sengtown|TN,Sumner,36.6134,-86.4375,0
 Sennett|NY,Cayuga,42.9948,-76.5327,0
 Sennetts Corner|ME,Kennebec,44.4884,-69.4417,0
-Senoia|GA,Coweta,33.3023,-84.5538,13
+Senoia|GA,Coweta,33.3023,-84.5538,13;GA,Coweta,33.3015,-84.5538,z9
 Senora|VA,Lancaster,37.6765,-76.5211,0
 Sensation|AR,Scott,34.8709,-94.2733,x
 Senseny Heights|VA,Frederick,39.1695,-78.1317,0
@@ -724,3 +724,5 @@ Seneca Falls Village|NY,Seneca,42.9093,-76.7994,z9
 Seneca River Crossing Canals|NY,Cayuga,43.0099,-76.7112,z9
 Seneca-Onderdonk-Woodward|NY,Queens,40.7026,-73.9042,z9
 Seashore State Park|VA,Virginia Beach (city),36.9083,-76.0212,z9
+Seton Hill|MD,Baltimore (city),39.2966,-76.6231,z9
+Segundo Barrio|TX,El Paso,31.7540,-106.4796,z9

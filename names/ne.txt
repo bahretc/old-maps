@@ -445,7 +445,7 @@ New Britain|CT,Capitol,41.6612,-72.7795,16;NY,Columbia,42.4548,-73.4898,0;PA,Buc
 New Britton|IN,Hamilton,39.9798,-86.0100,0;NC,Brunswick,34.0943,-78.5458,0
 New Britton Woods|IN,Hamilton,39.9769,-86.0219,0
 New Brockton|AL,Coffee,31.3857,-85.9294,11
-New Brookland|SC,Orangeburg,33.5085,-80.8456,0
+New Brookland|SC,Orangeburg,33.5085,-80.8456,0;SC,Richland,33.9929,-81.0544,z9
 New Brooklyn|NJ,Gloucester,39.6932,-74.9427,0
 New Brunswick|IN,Boone,39.9442,-86.5228,0;IN,Clay,39.2059,-87.1214,0;NJ,Middlesex,40.4862,-74.4518,16
 New Buda|IA,Decatur,40.6014,-93.8105,0
@@ -584,7 +584,7 @@ New Galilee|PA,Beaver,40.8356,-80.3995,8
 New Garden|MO,Ray,39.3231,-94.1661,0;OH,Columbiana,40.7953,-80.9262,0;PA,Chester,39.8143,-75.7522,0
 New Garver|MO,New Madrid,36.4012,-89.8179,0
 New Gascony|AR,Jefferson,34.2265,-91.7765,0
-New Geneva|PA,Fayette,39.7884,-79.9092,0
+New Geneva|PA,Fayette,39.7884,-79.9092,0;PA,Fayette,39.7867,-79.9127,z9
 New Georgia|AL,Lauderdale,34.9012,-87.2475,x;AL,Winston,34.2373,-87.1622,0;GA,Paulding,33.8090,-84.8899,0
 New Georgia Estates|GA,Paulding,33.8159,-84.8986,0
 New Germantown|PA,Perry,40.3090,-77.5697,0
@@ -722,7 +722,7 @@ New Manchester|WV,Hancock,40.5315,-80.5801,0
 New Mannford|OK,Creek,36.1229,-96.3575,0
 New Mansfield|OH,Athens,39.3240,-82.2199,0
 New Marion|IN,Ripley,39.0076,-85.3588,8
-New Market|AL,Madison,34.9101,-86.4278,13;DE,Sussex,38.8073,-75.3969,0;IA,Taylor,40.7311,-94.8997,9;IL,Gallatin,37.7917,-88.2384,x;IN,Clark,38.5356,-85.6169,0;IN,Montgomery,39.9525,-86.9214,9;KY,Marion,37.5017,-85.3108,0;MD,Frederick,39.3826,-77.2694,11;MN,Scott,44.5730,-93.3536,0;MO,Platte,39.5025,-94.7994,7;NC,Randolph,35.8293,-79.8656,0;NJ,Middlesex,40.5743,-74.4524,0;OH,Highland,39.1353,-83.6688,0;PA,York,40.2231,-76.8522,7;SC,Darlington,34.4015,-80.1423,0;SC,Greenwood,34.1629,-82.1346,0;SC,Williamsburg,33.5335,-79.9973,x;TN,Jefferson,36.1040,-83.5527,10;VA,Prince William,38.7979,-77.5180,0;VA,Shenandoah,38.6479,-78.6714,11;VA,Shenandoah,38.6470,-78.6720,z9
+New Market|AL,Madison,34.9101,-86.4278,13;DE,Sussex,38.8073,-75.3969,0;IA,Taylor,40.7311,-94.8997,9;IL,Gallatin,37.7917,-88.2384,x;IN,Clark,38.5356,-85.6169,0;IN,Montgomery,39.9525,-86.9214,9;KY,Marion,37.5017,-85.3108,0;MD,Frederick,39.3826,-77.2694,11;MN,Scott,44.5730,-93.3536,0;MO,Platte,39.5025,-94.7994,7;NC,Randolph,35.8293,-79.8656,0;NJ,Middlesex,40.5743,-74.4524,0;OH,Highland,39.1353,-83.6688,0;PA,York,40.2231,-76.8522,7;SC,Darlington,34.4015,-80.1423,0;SC,Greenwood,34.1629,-82.1346,0;SC,Williamsburg,33.5335,-79.9973,x;TN,Jefferson,36.1040,-83.5527,10;VA,Prince William,38.7979,-77.5180,0;VA,Shenandoah,38.6479,-78.6714,11;VA,Shenandoah,38.6470,-78.6720,z9;MD,Frederick,39.3829,-77.2697,z9
 New Market Farms|MD,Frederick,39.3901,-77.2858,0
 New Market View|MD,Frederick,39.3520,-77.2539,0
 New Market West|MD,Frederick,39.3887,-77.2805,0
@@ -933,7 +933,7 @@ New Whiteland|IN,Johnson,39.5581,-86.0953,13
 New Willard|TX,Polk,30.7969,-94.8930,0
 New Wilmington|PA,Lawrence,41.1223,-80.3328,11
 New Winchester|IN,Hendricks,39.7606,-86.6508,0;OH,Crawford,40.7189,-82.9191,0
-New Windsor|IL,Mercer,41.2023,-90.4424,0;MD,Carroll,39.5420,-77.1080,11;NY,Orange,41.4768,-74.0238,11
+New Windsor|IL,Mercer,41.2023,-90.4424,0;MD,Carroll,39.5420,-77.1080,11;NY,Orange,41.4768,-74.0238,11;MD,Carroll,39.5426,-77.1055,z9
 New Witten|SD,Tripp,43.4406,-100.0820,6
 New Woodstock|NY,Madison,42.8484,-75.8544,0
 New Woodville|OK,Marshall,33.9698,-96.6536,6
@@ -965,7 +965,7 @@ Newberg Corners|WI,La Crosse,43.7775,-90.9779,0
 Newberger Pines|FL,Hillsborough,28.1633,-82.4502,0
 Newbern|AL,Hale,32.5932,-87.5328,7;IA,Marion,41.1608,-93.3085,0;IL,Jersey,39.0070,-90.3371,0;IN,Bartholomew,39.2353,-85.7508,9;KY,Livingston,37.0859,-88.3173,0;OH,Shelby,40.2514,-84.2411,0;TN,Dyer,36.1128,-89.2617,12;VA,Pulaski,37.0735,-80.6906,0;VA,Pulaski,37.0734,-80.6914,z9
 Newberne|WV,Gilmer,39.0440,-80.8929,0
-Newberry|FL,Alachua,29.6464,-82.6065,13;IN,Greene,38.9250,-87.0195,7;MI,Luce,46.3550,-85.5096,10;PA,Lycoming,41.2398,-77.0527,0;SC,Newberry,34.2746,-81.6187,13;FL,Alachua,29.6461,-82.6133,z9
+Newberry|FL,Alachua,29.6464,-82.6065,13;IN,Greene,38.9250,-87.0195,7;MI,Luce,46.3550,-85.5096,10;PA,Lycoming,41.2398,-77.0527,0;SC,Newberry,34.2746,-81.6187,13;FL,Alachua,29.6461,-82.6133,z9;SC,Newberry,34.2744,-81.6243,z9
 Newberry Corner|CT,Northwest Hills,41.7893,-73.1401,0
 Newberry County|SC,,34.290,-81.600,c
 Newberry Cove|AL,Cherokee,34.1668,-85.5783,0
@@ -975,7 +975,7 @@ Newberry Station|VA,Fairfax,38.7329,-77.1778,0
 Newberrytown|PA,York,40.1306,-76.7922,0
 Newbold|WI,Oneida,45.6980,-89.5101,0
 Newbolds Corner|NJ,Burlington,39.9632,-74.7796,0
-Newborn|GA,Newton,33.5171,-83.6960,10
+Newborn|GA,Newton,33.5171,-83.6960,10;GA,Newton,33.5193,-83.6958,z9
 Newboro|PA,Fayette,39.9340,-79.8448,0
 Newbridge|NY,St. Lawrence,44.2865,-74.9755,0;PA,Franklin,40.1468,-77.7264,0
 Newburg|AL,Franklin,34.4804,-87.5759,0;AR,Izard,36.1156,-91.9499,0;CA,Humboldt,40.5999,-124.1248,0;IA,Jasper,41.8186,-92.7744,0;IL,Macon,39.9811,-88.8040,0;KY,Jefferson,38.1601,-85.6597,0;MD,Charles,38.3773,-76.9533,0;MI,Lenawee,42.0423,-83.9683,0;MI,Shiawassee,42.9089,-84.0691,0;MN,Fillmore,43.5672,-91.8146,0;MO,Phelps,37.9142,-91.9027,8;ND,Bottineau,48.7150,-100.9129,7;NY,Wyoming,42.6931,-78.1197,0;PA,Blair,40.5217,-78.4250,7;PA,Clearfield,40.8353,-78.6770,6;PA,Cumberland,40.1373,-77.5547,8;PA,Huntingdon,40.2834,-78.1325,0;PA,Northampton,40.7032,-75.3296,0;TN,Lewis,35.5167,-87.4139,x;TX,Comanche,31.7868,-98.5220,0;WI,Washington,43.4317,-88.0465,10;WV,Preston,39.3884,-79.8528,8
@@ -1066,14 +1066,14 @@ Newmans Grove|MS,Warren,32.3460,-90.7709,0
 Newmanstown|PA,Lebanon,40.3495,-76.2133,10
 Newmansville|IL,Cass,40.0034,-90.0118,0;PA,Clarion,41.4287,-79.3684,0;TN,Greene,36.2790,-82.7593,0
 Newmarket|MD,St. Mary's,38.4737,-76.7744,0;MO,Marion,39.7598,-91.7321,0;NH,Merrimack,43.2779,-71.8734,0;NH,Rockingham,43.0829,-70.9351,11;VA,Newport News (city),37.0190,-76.4294,0
-Newnan|FL,Hillsborough,27.9677,-82.4967,0;GA,Coweta,33.3807,-84.7997,15
+Newnan|FL,Hillsborough,27.9677,-82.4967,0;GA,Coweta,33.3807,-84.7997,15;GA,Coweta,33.3745,-84.7999,z9
 Newnan Pines|GA,Coweta,33.4265,-84.7819,0
 Newnan Springs|GA,Catoosa,34.9776,-85.2444,0
 Newnans Lake Homesites|FL,Alachua,29.6500,-82.2395,0
 Newnansville|FL,Alachua,29.8086,-82.4768,0
 Newnata|AR,Stone,35.8895,-92.2518,0
 Newpass|NV,Churchill,39.6055,-117.4773,0
-Newport|AL,Colbert,34.7790,-87.9061,x;AR,Calhoun,33.4298,-92.6952,0;AR,Jackson,35.6048,-91.2818,13;CA,Mendocino,39.5774,-123.7747,0;DE,New Castle,39.7137,-75.6094,10;FL,Monroe,25.1040,-80.4312,0;FL,Wakulla,30.1994,-84.1807,0;GA,Fannin,34.7229,-84.2338,0;IA,Johnson,41.7386,-91.4741,0;IA,Jones,42.0453,-91.2007,0;IA,Louisa,41.0889,-91.1829,0;IL,Madison,38.6809,-90.1759,0;IN,Vermillion,39.8842,-87.4086,9;KY,Campbell,39.0914,-84.4958,14;LA,Winn,32.0827,-92.3682,0;MD,Charles,38.4196,-76.9033,0;MD,Worcester,38.4004,-75.1549,0;ME,Penobscot,44.8353,-69.2739,11;MI,Monroe,42.0023,-83.3085,0;MN,Washington,44.8664,-93.0005,12;MO,Barton,37.5278,-94.1044,0;MS,Attala,32.9371,-89.7645,0;MS,Chickasaw,33.9068,-88.7617,x;NC,Carteret,34.7865,-76.8591,12;NE,Rock,42.6014,-99.3273,6;NH,Sullivan,43.3654,-72.1734,13;NJ,Cumberland,39.2968,-75.1766,10;NJ,Hunterdon,40.7251,-74.9091,0;NY,Herkimer,43.1859,-75.0143,9;NY,Monroe,43.2084,-77.5367,0;NY,Onondaga,43.0787,-76.3285,0;NY,Orange,41.2759,-74.4693,0;OH,Madison,39.8351,-83.4652,0;OH,Mahoning,41.0531,-80.5740,x;OH,Shelby,40.2959,-84.3697,8;OH,Tuscarawas,40.3592,-81.3429,0;OH,Washington,39.3909,-81.2268,10;OK,Carter,34.2529,-97.2747,0;OR,Lincoln,44.6368,-124.0535,13;PA,Lawrence,40.9001,-80.3545,0;PA,Northampton,40.6795,-75.4927,0;PA,Perry,40.4779,-77.1305,11;RI,Newport,41.4901,-71.3128,15;SC,York,34.9899,-81.1009,12;TN,Cocke,35.9670,-83.1877,13;TX,Clay,33.4679,-98.0164,0;UT,Davis,40.8813,-111.8897,0;VA,Augusta,38.0010,-79.3009,0;VA,Giles,37.2943,-80.4953,0;VA,Page,38.5787,-78.5964,0;VT,Orleans,44.9364,-72.2051,12;WA,King,47.5712,-122.1807,0;WA,Pend Oreille,48.1796,-117.0433,11;WV,Wood,39.2584,-81.5612,0;VA,Giles,37.3255,-80.5225,z9;VA,Giles,37.2934,-80.4958,z9
+Newport|AL,Colbert,34.7790,-87.9061,x;AR,Calhoun,33.4298,-92.6952,0;AR,Jackson,35.6048,-91.2818,13;CA,Mendocino,39.5774,-123.7747,0;DE,New Castle,39.7137,-75.6094,10;FL,Monroe,25.1040,-80.4312,0;FL,Wakulla,30.1994,-84.1807,0;GA,Fannin,34.7229,-84.2338,0;IA,Johnson,41.7386,-91.4741,0;IA,Jones,42.0453,-91.2007,0;IA,Louisa,41.0889,-91.1829,0;IL,Madison,38.6809,-90.1759,0;IN,Vermillion,39.8842,-87.4086,9;KY,Campbell,39.0914,-84.4958,14;LA,Winn,32.0827,-92.3682,0;MD,Charles,38.4196,-76.9033,0;MD,Worcester,38.4004,-75.1549,0;ME,Penobscot,44.8353,-69.2739,11;MI,Monroe,42.0023,-83.3085,0;MN,Washington,44.8664,-93.0005,12;MO,Barton,37.5278,-94.1044,0;MS,Attala,32.9371,-89.7645,0;MS,Chickasaw,33.9068,-88.7617,x;NC,Carteret,34.7865,-76.8591,12;NE,Rock,42.6014,-99.3273,6;NH,Sullivan,43.3654,-72.1734,13;NJ,Cumberland,39.2968,-75.1766,10;NJ,Hunterdon,40.7251,-74.9091,0;NY,Herkimer,43.1859,-75.0143,9;NY,Monroe,43.2084,-77.5367,0;NY,Onondaga,43.0787,-76.3285,0;NY,Orange,41.2759,-74.4693,0;OH,Madison,39.8351,-83.4652,0;OH,Mahoning,41.0531,-80.5740,x;OH,Shelby,40.2959,-84.3697,8;OH,Tuscarawas,40.3592,-81.3429,0;OH,Washington,39.3909,-81.2268,10;OK,Carter,34.2529,-97.2747,0;OR,Lincoln,44.6368,-124.0535,13;PA,Lawrence,40.9001,-80.3545,0;PA,Northampton,40.6795,-75.4927,0;PA,Perry,40.4779,-77.1305,11;RI,Newport,41.4901,-71.3128,15;SC,York,34.9899,-81.1009,12;TN,Cocke,35.9670,-83.1877,13;TX,Clay,33.4679,-98.0164,0;UT,Davis,40.8813,-111.8897,0;VA,Augusta,38.0010,-79.3009,0;VA,Giles,37.2943,-80.4953,0;VA,Page,38.5787,-78.5964,0;VT,Orleans,44.9364,-72.2051,12;WA,King,47.5712,-122.1807,0;WA,Pend Oreille,48.1796,-117.0433,11;WV,Wood,39.2584,-81.5612,0;VA,Giles,37.3255,-80.5225,z9;VA,Giles,37.2934,-80.4958,z9;PA,Perry,40.4776,-77.1324,z9
 Newport Beach|CA,Orange,33.6189,-117.9289,16
 Newport Center|PA,Luzerne,41.1892,-76.0255,0;VT,Orleans,44.9509,-72.3065,8
 Newport Coast|CA,Orange,33.5961,-117.8396,0
@@ -1091,7 +1091,7 @@ Newport South|MD,Worcester,38.2357,-75.1885,0
 Newport Terrace Mobile Home Park|CA,Orange,33.6292,-117.9328,0
 Newportville|PA,Bucks,40.1237,-74.8999,0
 Newportville Terrace|PA,Bucks,40.1221,-74.9066,0
-Newry|IN,Jackson,38.9048,-85.8222,0;ME,Oxford,44.4873,-70.7870,0;PA,Blair,40.3937,-78.4356,8;SC,Oconee,34.7251,-82.9099,8;WI,Vernon,43.7116,-90.8174,0
+Newry|IN,Jackson,38.9048,-85.8222,0;ME,Oxford,44.4873,-70.7870,0;PA,Blair,40.3937,-78.4356,8;SC,Oconee,34.7251,-82.9099,8;WI,Vernon,43.7116,-90.8174,0;SC,Oconee,34.7244,-82.9087,z9
 Newrys|NY,Greene,42.4379,-73.9899,0
 Newside|PA,Lehigh,40.6907,-75.6444,0
 Newsom|MS,Marion,31.3263,-89.9342,0;NC,Davidson,35.5360,-80.1876,0;TN,Davidson,36.0801,-86.9972,0
@@ -1133,12 +1133,12 @@ Newtons Crossroads|NC,Sampson,34.6877,-78.1622,0
 Newtonsville|OH,Clermont,39.1820,-84.0863,0
 Newtonville|AL,Fayette,33.5454,-87.8014,0;IN,Spencer,38.0020,-86.9433,9;MA,Middlesex,42.3501,-71.2037,0;MS,Attala,33.0632,-89.4153,x;NJ,Atlantic,39.5590,-74.8660,11;NY,Albany,42.7245,-73.7585,0;SC,Marlboro,34.7085,-79.6381,0;TX,Gonzales,29.6522,-97.1950,0
 Newtopia Acres|UT,Salt Lake,40.6183,-111.8188,0
-Newtown|AR,Jefferson,34.3340,-91.8399,0;CA,El Dorado,38.7043,-120.6791,0;CA,Mariposa,37.7033,-120.1919,x;CA,Nevada,39.2527,-121.1033,0;CA,Shasta,40.6571,-122.3964,0;CA,Solano,38.1688,-121.6802,0;CT,Western Connecticut,41.4140,-73.3035,11;GA,Fulton,34.0212,-84.2699,0;GA,Madison,34.0748,-83.0449,0;IA,Pottawattamie,41.4536,-95.3364,x;IL,Vermilion,40.1673,-87.7692,0;IN,Fountain,40.2042,-87.1478,8;KY,Jefferson,38.1260,-85.7595,x;KY,Scott,38.2204,-84.4699,0;MA,Barnstable,41.6718,-70.4386,0;MD,Calvert,38.3504,-76.4577,0;MD,Charles,38.5001,-76.9425,0;MD,Kent,39.3043,-76.1480,0;MD,St. Mary's,38.2554,-76.7008,x;MD,Talbot,38.9057,-76.0477,0;ME,York,43.4331,-70.4050,0;MO,Sullivan,40.3764,-93.3349,7;MT,Blaine,48.4828,-108.7563,0;NJ,Middlesex,40.5520,-74.4604,0;NY,Erie,42.5389,-78.9570,0;NY,Saratoga,42.8715,-73.7243,0;NY,Suffolk,40.8795,-72.5031,0;OH,Hamilton,39.1245,-84.3616,11;OH,Harrison,40.2034,-80.9081,x;PA,Allegheny,40.4165,-79.8145,0;PA,Bucks,40.2293,-74.9368,11;PA,Cambria,40.3465,-78.8589,0;PA,Clearfield,40.9084,-78.3450,0;PA,Greene,39.7570,-79.9698,0;PA,Lancaster,40.0743,-76.4927,0;PA,Lancaster,40.2359,-76.2461,0;PA,Lehigh,40.5507,-75.6607,0;PA,Luzerne,41.2226,-75.8952,0;PA,Schuylkill,40.6506,-76.3480,9;SC,Dillon,34.4068,-79.3573,8;TN,Bedford,35.6901,-86.5233,0;TN,Polk,34.9940,-84.3710,0;TN,Scott,36.4037,-84.4497,0;VA,Albemarle,38.0460,-78.7872,0;VA,Greene,38.2376,-78.3372,0;VA,King and Queen,37.9135,-77.1289,0;VA,Lancaster,37.7890,-76.4844,0;VA,Lee,36.8415,-82.9010,0;VA,Norfolk (city),36.8520,-76.1816,0;VA,Portsmouth (city),36.8249,-76.3036,0;VA,Rockbridge,37.7746,-79.4686,0;VA,Rockingham,38.4154,-78.5981,0;VA,Surry,37.1346,-76.8183,x;WV,Fayette,37.9957,-81.1543,0;WV,Mingo,37.6279,-82.0857,0;FL,Sarasota,27.3611,-82.5356,z9;VA,King and Queen,37.9131,-77.1299,z9;VA,Staunton (city),38.1490,-79.0756,z9
+Newtown|AR,Jefferson,34.3340,-91.8399,0;CA,El Dorado,38.7043,-120.6791,0;CA,Mariposa,37.7033,-120.1919,x;CA,Nevada,39.2527,-121.1033,0;CA,Shasta,40.6571,-122.3964,0;CA,Solano,38.1688,-121.6802,0;CT,Western Connecticut,41.4140,-73.3035,11;GA,Fulton,34.0212,-84.2699,0;GA,Madison,34.0748,-83.0449,0;IA,Pottawattamie,41.4536,-95.3364,x;IL,Vermilion,40.1673,-87.7692,0;IN,Fountain,40.2042,-87.1478,8;KY,Jefferson,38.1260,-85.7595,x;KY,Scott,38.2204,-84.4699,0;MA,Barnstable,41.6718,-70.4386,0;MD,Calvert,38.3504,-76.4577,0;MD,Charles,38.5001,-76.9425,0;MD,Kent,39.3043,-76.1480,0;MD,St. Mary's,38.2554,-76.7008,x;MD,Talbot,38.9057,-76.0477,0;ME,York,43.4331,-70.4050,0;MO,Sullivan,40.3764,-93.3349,7;MT,Blaine,48.4828,-108.7563,0;NJ,Middlesex,40.5520,-74.4604,0;NY,Erie,42.5389,-78.9570,0;NY,Saratoga,42.8715,-73.7243,0;NY,Suffolk,40.8795,-72.5031,0;OH,Hamilton,39.1245,-84.3616,11;OH,Harrison,40.2034,-80.9081,x;PA,Allegheny,40.4165,-79.8145,0;PA,Bucks,40.2293,-74.9368,11;PA,Cambria,40.3465,-78.8589,0;PA,Clearfield,40.9084,-78.3450,0;PA,Greene,39.7570,-79.9698,0;PA,Lancaster,40.0743,-76.4927,0;PA,Lancaster,40.2359,-76.2461,0;PA,Lehigh,40.5507,-75.6607,0;PA,Luzerne,41.2226,-75.8952,0;PA,Schuylkill,40.6506,-76.3480,9;SC,Dillon,34.4068,-79.3573,8;TN,Bedford,35.6901,-86.5233,0;TN,Polk,34.9940,-84.3710,0;TN,Scott,36.4037,-84.4497,0;VA,Albemarle,38.0460,-78.7872,0;VA,Greene,38.2376,-78.3372,0;VA,King and Queen,37.9135,-77.1289,0;VA,Lancaster,37.7890,-76.4844,0;VA,Lee,36.8415,-82.9010,0;VA,Norfolk (city),36.8520,-76.1816,0;VA,Portsmouth (city),36.8249,-76.3036,0;VA,Rockbridge,37.7746,-79.4686,0;VA,Rockingham,38.4154,-78.5981,0;VA,Surry,37.1346,-76.8183,x;WV,Fayette,37.9957,-81.1543,0;WV,Mingo,37.6279,-82.0857,0;FL,Sarasota,27.3611,-82.5356,z9;VA,King and Queen,37.9131,-77.1299,z9;VA,Staunton (city),38.1490,-79.0756,z9;PA,Bucks,40.2298,-74.9346,z9
 Newtown Estates|MD,Charles,38.5004,-76.9372,0
 Newtown Grant|PA,Bucks,40.2601,-74.9549,10
 Newtown Heights|PA,Delaware,39.9829,-75.4124,0
 Newtown Square|MD,Talbot,38.9337,-76.0574,0;PA,Delaware,39.9868,-75.4010,0
-Newville|AL,Henry,31.4218,-85.3377,9;CA,Glenn,39.7910,-122.5283,0;IN,DeKalb,41.3487,-84.8450,0;ND,Towner,48.5586,-98.9874,0;NY,Herkimer,42.9765,-74.8257,0;OH,Richland,40.6303,-82.3854,0;PA,Bucks,40.3057,-75.2199,0;PA,Cumberland,40.1731,-77.3986,10;PA,Lancaster,40.1470,-76.6294,0;VA,Prince George,37.1851,-77.1472,0;VA,Sussex,37.0129,-77.1764,0;WI,Rock,42.8289,-89.0215,0;WV,Braxton,38.6787,-80.5906,0
+Newville|AL,Henry,31.4218,-85.3377,9;CA,Glenn,39.7910,-122.5283,0;IN,DeKalb,41.3487,-84.8450,0;ND,Towner,48.5586,-98.9874,0;NY,Herkimer,42.9765,-74.8257,0;OH,Richland,40.6303,-82.3854,0;PA,Bucks,40.3057,-75.2199,0;PA,Cumberland,40.1731,-77.3986,10;PA,Lancaster,40.1470,-76.6294,0;VA,Prince George,37.1851,-77.1472,0;VA,Sussex,37.0129,-77.1764,0;WI,Rock,42.8289,-89.0215,0;WV,Braxton,38.6787,-80.5906,0;PA,Cumberland,40.1701,-77.3989,z9
 Newville Center|IN,DeKalb,41.3142,-84.8300,0
 Nexsen|SC,Williamsburg,33.6407,-79.7740,x
 Ney|OH,Defiance,41.3812,-84.5227,8
@@ -1238,3 +1238,8 @@ New Baltimore Hamlet|NY,Greene,42.4464,-73.7879,z9
 New Paltz Downtown|NY,Ulster,41.7502,-74.0854,z9
 Newport News Downtown|VA,Newport News (city),36.9804,-76.4322,z9
 Newtown-Stephensburg|VA,Frederick,39.0840,-78.2179,z9
+Newnan Cotton Mill and Mill Village|GA,Coweta,33.3776,-84.7939,z9
+New Kensington Downtown|PA,Westmoreland,40.5660,-79.7659,z9
+New Kensington Production Works|PA,Allegheny,40.5656,-79.7701,z9
+Near Northside|TX,Harris,29.7811,-95.3660,z9
+Near Southeast|TX,Tarrant,32.7330,-97.2378,z9

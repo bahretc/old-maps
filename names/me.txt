@@ -229,7 +229,7 @@ Mechanic Grove|PA,Lancaster,39.8487,-76.1586,0
 Mechanic Hill|GA,Richmond,33.2976,-81.9584,0
 Mechanic Valley|MD,Cecil,39.6318,-75.9197,0
 Mechanics Valley|PA,Bucks,40.3201,-75.0829,0
-Mechanicsburg|IL,Sangamon,39.8095,-89.3973,9;IN,Boone,40.1598,-86.4811,0;IN,Clay,39.6009,-87.0875,0;IN,Decatur,39.3373,-85.3669,0;IN,Henry,40.0050,-85.5572,0;MS,Yazoo,32.6326,-90.5029,0;OH,Champaign,40.0720,-83.5563,11;OH,Crawford,40.9145,-82.7724,0;OH,Monroe,39.6462,-81.0843,0;OH,Wayne,40.8584,-81.9832,0;PA,Beaver,40.5617,-80.4028,0;PA,Cumberland,40.2143,-77.0086,13;VA,Bland,37.1482,-80.9412,8;WV,Hampshire,39.3354,-78.8103,0
+Mechanicsburg|IL,Sangamon,39.8095,-89.3973,9;IN,Boone,40.1598,-86.4811,0;IN,Clay,39.6009,-87.0875,0;IN,Decatur,39.3373,-85.3669,0;IN,Henry,40.0050,-85.5572,0;MS,Yazoo,32.6326,-90.5029,0;OH,Champaign,40.0720,-83.5563,11;OH,Crawford,40.9145,-82.7724,0;OH,Monroe,39.6462,-81.0843,0;OH,Wayne,40.8584,-81.9832,0;PA,Beaver,40.5617,-80.4028,0;PA,Cumberland,40.2143,-77.0086,13;VA,Bland,37.1482,-80.9412,8;WV,Hampshire,39.3354,-78.8103,0;PA,Cumberland,40.2130,-77.0090,z9
 Mechanicstown|NY,Orange,41.4429,-74.3885,11;OH,Carroll,40.6187,-80.9512,0;WV,Jefferson,39.2607,-77.8294,0
 Mechanicsville|AL,Calhoun,33.6557,-85.8583,0;AL,Lee,32.6668,-85.1469,0;CT,Capitol,41.9690,-72.7937,0;CT,Northeastern Connecticut,41.9401,-71.8937,9;DE,New Castle,39.7171,-75.7835,0;GA,Fulton,33.7390,-84.3985,0;GA,Gwinnett,33.9276,-84.2424,0;GA,Jasper,33.3660,-83.8341,x;IA,Cedar,41.9045,-91.2546,10;IN,Vanderburgh,38.0339,-87.5622,0;MA,Bristol,41.7237,-71.1489,0;MD,Harford,39.6021,-76.3197,x;MD,St. Mary's,38.4429,-76.7439,12;MO,St. Charles,38.6926,-90.7985,0;NJ,Camden,39.8112,-75.0682,0;NJ,Middlesex,40.4873,-74.2949,0;NJ,Monmouth,40.4229,-74.1921,0;OH,Ashtabula,41.7548,-80.8945,0;OH,Greene,39.6259,-83.7313,x;PA,Bucks,40.3440,-75.0746,0;PA,Clarion,41.1684,-79.3339,0;PA,Lancaster,40.1176,-76.3794,0;PA,Lehigh,40.6501,-75.5377,0;PA,Mifflin,40.6017,-77.7397,0;PA,Monroe,40.9176,-75.3538,0;PA,Montgomery,40.0607,-75.3119,0;PA,Montour,40.9665,-76.5866,0;PA,Philadelphia,40.1096,-74.9652,0;PA,Schuylkill,40.6895,-76.1858,9;SC,Darlington,34.3449,-79.7573,0;SC,Lee,34.0988,-80.3151,0;VA,Hanover,37.6088,-77.3733,14;VA,Loudoun,39.2198,-77.7444,0;VA,Louisa,38.0732,-78.1983,x;VA,Rockbridge,37.7132,-79.4059,0;VA,Rockingham,38.6679,-78.7878,0;VT,Chittenden,44.3439,-73.1054,0;VA,Danville (city),36.5893,-79.3974,z9
 Mechanicville|LA,Terrebonne,29.5769,-90.6862,0;NY,Saratoga,42.9029,-73.6873,12
@@ -605,7 +605,7 @@ Mercer Landing|NC,Brunswick,33.9652,-78.2403,0
 Mercer Square|MA,Plymouth,42.1320,-70.8587,0
 Mercers Bottom|WV,Mason,38.6448,-82.1624,0
 Mercers Saltworks|WV,Summers,37.4826,-80.8784,x
-Mercersburg|PA,Franklin,39.8279,-77.9033,11
+Mercersburg|PA,Franklin,39.8279,-77.9033,11;PA,Franklin,39.8282,-77.9028,z9
 Mercersburg Junction|PA,Franklin,39.8573,-77.8903,0
 Mercersville|MD,Washington,39.4993,-77.7664,8
 Mercerville|NJ,Mercer,40.2371,-74.6865,11;OH,Gallia,38.6626,-82.2718,0
@@ -844,7 +844,7 @@ Metamora Station|PA,Lehigh,40.6376,-75.5313,0
 Metasville|GA,Wilkes,33.7679,-82.6015,0
 Metcalf|AZ,Greenlee,33.1115,-109.3735,x;CA,Siskiyou,41.4826,-122.4820,x;GA,Thomas,30.7002,-83.9879,0;IL,Edgar,39.8011,-87.8073,7;KS,Sumner,37.0672,-97.7842,0;MA,Middlesex,42.1834,-71.4453,0;NC,Cleveland,35.3640,-81.5768,0;PA,Westmoreland,40.6231,-79.6906,0
 Metcalf Gap|TX,Palo Pinto,32.7098,-98.4414,0
-Metcalfe|MS,Washington,33.4540,-91.0073,10
+Metcalfe|MS,Washington,33.4540,-91.0073,10;GA,Thomas,30.7010,-83.9881,z9
 Metcalfe County|KY,,36.991,-85.629,c
 Metea|IN,Cass,40.8692,-86.3094,0
 Metedeconk|NJ,Ocean,40.0568,-74.0835,0
@@ -977,3 +977,8 @@ Menand Park|NY,Albany,42.6941,-73.7238,z9
 Mexico Village|NY,Oswego,43.4586,-76.2294,z9
 Melrose-Rugby|VA,Roanoke (city),37.2890,-79.9550,z9
 Merchants Square and Resort|VA,Williamsburg (city),37.2726,-76.7019,z9
+Metter Downtown|GA,Candler,32.3967,-82.0606,z9
+Medical Hall|MD,Harford,39.5735,-76.2718,z9
+Meadville Downtown|PA,Crawford,41.6390,-80.1524,z9
+Mechanicsville Village|PA,Bucks,40.3445,-75.0762,z9
+Melrose Heights-Oak Lawn-Fairview|SC,Richland,34.0057,-80.9994,z9

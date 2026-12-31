@@ -50,7 +50,7 @@ Twin Branch|WV,McDowell,37.4748,-81.6684,0
 Twin Branch Acres|FL,Hillsborough,28.0468,-82.6341,0
 Twin Bridge|AL,Jefferson,33.4534,-86.7680,0
 Twin Bridge Farm|PA,Chester,39.9588,-75.5571,0
-Twin Bridges|AR,Izard,36.1384,-91.9507,0;CA,El Dorado,38.8113,-120.1241,0;IN,Knox,38.5534,-87.6309,0;LA,West Carroll,32.7987,-91.5015,0;MT,Madison,45.5444,-112.3311,9;PA,Washington,40.1317,-79.9262,0
+Twin Bridges|AR,Izard,36.1384,-91.9507,0;CA,El Dorado,38.8113,-120.1241,0;IN,Knox,38.5534,-87.6309,0;LA,West Carroll,32.7987,-91.5015,0;MT,Madison,45.5444,-112.3311,9;PA,Washington,40.1317,-79.9262,0;PA,Chester,39.8497,-75.6020,z9
 Twin Brook|MD,Montgomery,39.0746,-77.1200,0;ME,Penobscot,45.0256,-69.1056,0
 Twin Brook Estates|MD,Harford,39.4957,-76.3719,0
 Twin Brook Forest|MD,Montgomery,39.0809,-77.1175,0
@@ -61,7 +61,7 @@ Twin Chapel|GA,Muscogee,32.5682,-84.9727,0
 Twin Churches|IL,Fayette,39.1431,-89.0112,0
 Twin Churchs|PA,Venango,41.3609,-79.8364,0
 Twin Cities|CA,Sacramento,38.2910,-121.3111,0
-Twin City|GA,Emanuel,32.5829,-82.1551,11;TX,Grayson,33.7034,-96.5703,0
+Twin City|GA,Emanuel,32.5829,-82.1551,11;TX,Grayson,33.7034,-96.5703,0;GA,Emanuel,32.5827,-82.1540,z9
 Twin City Estates|ND,Morton,46.8197,-100.8450,0
 Twin Cove|MD,Anne Arundel,39.1784,-76.5994,0
 Twin Cove Estates|MD,Queen Anne's,38.8834,-76.3533,0

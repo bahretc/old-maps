@@ -186,7 +186,7 @@ Elbert|CO,Elbert,39.2194,-104.5372,8;TX,Throckmorton,33.2662,-98.9940,12;WV,McDo
 Elbert County|CO,,39.287,-104.136,c;GA,,34.117,-82.840,c
 Elberta|AL,Baldwin,30.4144,-87.5978,11;AR,Calhoun,33.6979,-92.4524,x;AR,Searcy,35.8501,-92.5021,0;AR,Yell,35.1804,-93.1571,0;GA,Houston,32.6593,-83.6188,0;MI,Benzie,44.6194,-86.2265,8;NC,Moore,35.2849,-79.6325,0;NY,Niagara,43.2639,-78.8703,0;PA,Blair,40.5142,-78.3220,9;TX,Smith,32.2927,-95.2466,0;UT,Utah,39.9527,-111.9563,9
 Elberta Beach|OH,Lorain,41.4284,-82.3402,0
-Elberton|GA,Elbert,34.1112,-82.8671,12;WA,Whitman,46.9813,-117.2213,0
+Elberton|GA,Elbert,34.1112,-82.8671,12;WA,Whitman,46.9813,-117.2213,0;GA,Elbert,34.1099,-82.8678,z9
 Elbethel|NC,Cleveland,35.2176,-81.4131,x;TN,Bedford,35.5184,-86.5067,0
 Elbing|KS,Butler,38.0528,-97.1278,8
 Elbinsville|PA,Bedford,39.7548,-78.4756,0
@@ -297,7 +297,7 @@ Elfinwild|PA,Allegheny,40.5498,-79.9584,0
 Elfrida|AZ,Cochise,31.6854,-109.6870,12
 Elftman|CA,Los Angeles,33.8403,-118.2231,0
 Elgarose|OR,Douglas,43.2582,-123.4859,0
-Elgin|AL,Lauderdale,34.8487,-87.3911,0;AR,Jackson,35.7640,-91.2926,0;AZ,Santa Cruz,31.6598,-110.5254,12;GA,Butts,33.2265,-84.0044,x;IA,Fayette,42.9575,-91.6307,9;IL,Kane,42.0372,-88.2812,17;KS,Chautauqua,37.0045,-96.2767,6;MN,Wabasha,44.1302,-92.2516,10;MO,Shelby,39.9356,-91.9968,0;MT,Carter,45.7522,-104.4236,x;ND,Grant,46.4039,-101.8460,9;NE,Antelope,41.9833,-98.0837,9;NV,Lincoln,37.3519,-114.5358,0;OH,Van Wert,40.7425,-84.4758,6;OK,Comanche,34.7803,-98.2923,12;OR,Union,45.5649,-117.9174,11;PA,Erie,41.9031,-79.7437,8;SC,Kershaw,34.1710,-80.7943,11;SC,Lancaster,34.6729,-80.7190,12;TN,Scott,36.3323,-84.6063,10;TX,Bastrop,30.3497,-97.3703,14;UT,Grand,38.9880,-110.1454,0
+Elgin|AL,Lauderdale,34.8487,-87.3911,0;AR,Jackson,35.7640,-91.2926,0;AZ,Santa Cruz,31.6598,-110.5254,12;GA,Butts,33.2265,-84.0044,x;IA,Fayette,42.9575,-91.6307,9;IL,Kane,42.0372,-88.2812,17;KS,Chautauqua,37.0045,-96.2767,6;MN,Wabasha,44.1302,-92.2516,10;MO,Shelby,39.9356,-91.9968,0;MT,Carter,45.7522,-104.4236,x;ND,Grant,46.4039,-101.8460,9;NE,Antelope,41.9833,-98.0837,9;NV,Lincoln,37.3519,-114.5358,0;OH,Van Wert,40.7425,-84.4758,6;OK,Comanche,34.7803,-98.2923,12;OR,Union,45.5649,-117.9174,11;PA,Erie,41.9031,-79.7437,8;SC,Kershaw,34.1710,-80.7943,11;SC,Lancaster,34.6729,-80.7190,12;TN,Scott,36.3323,-84.6063,10;TX,Bastrop,30.3497,-97.3703,14;UT,Grand,38.9880,-110.1454,0;TX,Bastrop,30.3479,-97.3708,z9
 Elgin Acres|SC,Kershaw,34.1854,-80.7843,0
 Elgin Corner|VA,Fairfax,38.7854,-77.3250,0
 Elgin Woods|SC,Lancaster,34.6843,-80.7053,0
@@ -505,7 +505,7 @@ Ellett|VA,Montgomery,37.1915,-80.3667,0
 Elletts Crossing|VA,Hanover,37.7985,-77.4694,0
 Ellettsville|IN,Monroe,39.2339,-86.6250,13
 Ellicott|CA,Santa Cruz,36.9216,-121.8369,0;CO,El Paso,38.8383,-104.3869,13;NY,Erie,42.7345,-78.7314,0
-Ellicott City|MD,Howard,39.2673,-76.7983,14
+Ellicott City|MD,Howard,39.2673,-76.7983,14;MD,Howard,39.2690,-76.7977,z9
 Ellicott Estates|NY,Chautauqua,42.3786,-79.4267,0
 Ellicott Hills|MD,Howard,39.2715,-76.8094,0
 Ellicottville|NY,Cattaraugus,42.2751,-78.6728,8;NY,Cattaraugus,42.2775,-78.6732,z9
@@ -698,7 +698,7 @@ Elmwood|AR,Boone,36.1442,-93.1055,0;AR,Chicot,33.4654,-91.2832,0;AR,Jefferson,34
 Elmwood Corners|NH,Rockingham,42.9309,-70.8281,0
 Elmwood Estates|VA,Fairfax,38.9432,-77.2000,0
 Elmwood Heights|WV,Wood,39.3409,-81.4273,0
-Elmwood Park|IL,Cook,41.9211,-87.8092,15;NJ,Bergen,40.9040,-74.1185,14;SC,Aiken,33.5043,-81.7032,0;WI,Racine,42.6922,-87.8223,9
+Elmwood Park|IL,Cook,41.9211,-87.8092,15;NJ,Bergen,40.9040,-74.1185,14;SC,Aiken,33.5043,-81.7032,0;WI,Racine,42.6922,-87.8223,9;PA,Northampton,40.6246,-75.3653,z9;SC,Richland,34.0137,-81.0425,z9
 Elmwood Place|IL,Alexander,37.0159,-89.1859,0;OH,Hamilton,39.1873,-84.4880,11
 Elmwood Station|MA,Plymouth,42.0184,-70.9703,0
 Elmwood Terrace|PA,Bucks,40.1679,-74.8763,0;TN,Lincoln,35.1495,-86.5825,0
@@ -757,7 +757,7 @@ Elvaston|IL,Hancock,40.3950,-91.2496,7
 Elvaton|CA,Yolo,38.7271,-121.8064,x;MD,Anne Arundel,39.1201,-76.5886,0
 Elvaton Acres|MD,Anne Arundel,39.1123,-76.5927,0
 Elvers|WI,Dane,43.0697,-89.7979,0
-Elverson|PA,Chester,40.1568,-75.8327,10
+Elverson|PA,Chester,40.1568,-75.8327,10;PA,Chester,40.1567,-75.8320,z9
 Elverta|CA,Sacramento,38.7138,-121.4627,12
 Elverton|TN,Roane,35.9787,-84.4430,0;WV,Fayette,38.0279,-81.0345,0
 Elvins|MO,St. Francois,37.8367,-90.5329,0
@@ -809,3 +809,7 @@ Elbridge Village|NY,Onondaga,43.0353,-76.4463,z9
 Ellenville Downtown|NY,Ulster,41.7192,-74.3933,z9
 Ellwanger & Barry-Highland Park|NY,Monroe,43.1354,-77.5999,z9
 Elmira Civic|NY,Chemung,42.0907,-76.8024,z9
+Ellicott's Mills|MD,Howard,39.2683,-76.7919,z9
+Elfreth's Alley|PA,Philadelphia,39.9527,-75.1423,z9
+El Fortin del Cibolo|TX,Presidio,29.8621,-104.3342,z9
+Ellis County Courthouse|TX,Ellis,32.3841,-96.8488,z9

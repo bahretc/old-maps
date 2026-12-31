@@ -7,7 +7,7 @@ Erath County|TX,,32.236,-98.218,c
 Erbacon|WV,Webster,38.5190,-80.5890,0
 Erbie|AR,Newton,36.0837,-93.2332,0
 Erbs Mill|PA,Lancaster,39.8629,-76.3377,0
-Ercildoun|PA,Chester,39.9465,-75.8391,0
+Ercildoun|PA,Chester,39.9465,-75.8391,0;PA,Chester,39.9457,-75.8404,z9
 Erco|LA,Ouachita,32.4068,-92.1071,0
 Erda|UT,Tooele,40.6127,-112.3044,12
 Erdahl|MN,Grant,45.9919,-95.8178,0
@@ -100,3 +100,4 @@ Erskine College and Seminary|SC,Abbeville,34.3321,-82.3910,y8,Erskine College
 Erikson Institute|IL,Cook,41.8907,-87.6322,y8
 Erlanger Mill Village|NC,Davidson,35.8391,-80.2569,z9
 Erie Freighthouse|NY,Steuben,42.3335,-77.3258,z9
+Erskine College-Due West|SC,Abbeville,34.3294,-82.3904,z9

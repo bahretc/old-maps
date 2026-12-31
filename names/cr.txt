@@ -201,7 +201,7 @@ Crawford Landing|LA,St. Tammany,30.3027,-89.7070,0
 Crawford Place|FL,Hillsborough,28.0127,-82.4460,0
 Crawfordsville|AR,Crittenden,35.2251,-90.3251,9;IA,Washington,41.2146,-91.5373,8;IL,Crawford,38.8667,-87.6695,x;IN,Montgomery,40.0412,-86.8745,14;OR,Linn,44.3571,-122.8579,10
 Crawfordtown|PA,Jefferson,40.9901,-78.9692,0
-Crawfordville|FL,Wakulla,30.1760,-84.3752,12;GA,Taliaferro,33.5540,-82.8960,9
+Crawfordville|FL,Wakulla,30.1760,-84.3752,12;GA,Taliaferro,33.5540,-82.8960,9;GA,Taliaferro,33.5614,-82.8944,z9
 Crawley|GA,Ware,31.3860,-82.4535,0;WV,Greenbrier,37.9348,-80.6520,0
 Crawleyville|IN,Gibson,38.2834,-87.8334,0
 Craycraft|KY,Adair,37.0940,-85.2027,0
@@ -481,7 +481,7 @@ Crimville|OH,Champaign,40.1314,-83.5833,x
 Criner|OK,McClain,34.9715,-97.5645,0
 Crippenwood|FL,Hillsborough,28.1603,-82.5775,0
 Cripple Creek|CO,Teller,38.7467,-105.1783,10;DE,Sussex,38.7671,-75.2396,0;VA,Wythe,36.8210,-81.0984,0
-Crisfield|KS,Harper,37.1722,-98.3115,0;MD,Somerset,37.9835,-75.8538,11
+Crisfield|KS,Harper,37.1722,-98.3115,0;MD,Somerset,37.9835,-75.8538,11;MD,Somerset,37.9814,-75.8488,z9
 Crisfield Crossing|MD,Harford,39.4704,-76.3250,0
 Crisman|CO,Boulder,40.0408,-105.3614,10;IN,Porter,41.5870,-87.1739,0
 Crisman Mill|KY,Jessamine,37.8417,-84.5038,x
@@ -918,3 +918,4 @@ Crooked Lake Outlet|NY,Yates,42.6770,-76.9634,z9
 Crown Point Green|NY,Essex,43.9520,-73.4333,z9
 Cromwell's Run|VA,Fauquier,38.9332,-77.8459,z9
 Crooked Run Valley|VA,Fauquier,38.9683,-77.9805,z9
+Crampton's Gap|MD,Frederick,39.3999,-77.6237,z9

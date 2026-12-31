@@ -66,7 +66,7 @@ Philipp|MS,Tallahatchie,33.7576,-90.2043,0
 Philippi|TN,DeKalb,35.9884,-85.7711,0;WV,Barbour,39.1523,-80.0404,11
 Philips|FL,Duval,30.3002,-81.6415,0
 Philips Mills|NJ,Monmouth,40.4229,-74.1338,0
-Philipsburg|MT,Granite,46.3321,-113.2942,10;PA,Centre,40.8964,-78.2206,11;PA,Washington,40.0617,-79.8812,0
+Philipsburg|MT,Granite,46.3321,-113.2942,10;PA,Centre,40.8964,-78.2206,11;PA,Washington,40.0617,-79.8812,0;PA,Centre,40.8965,-78.2164,z9
 Philipse Manor|NY,Westchester,41.0957,-73.8646,0
 Phillip|VA,Washington,36.6820,-82.2779,0
 Phillipe|TX,Harris,29.8149,-95.8125,0
@@ -99,7 +99,7 @@ Phillis|VA,Mecklenburg,36.6060,-78.3250,0
 Philmont|NY,Columbia,42.2484,-73.6532,11;PA,Philadelphia,40.1204,-75.0379,0;NY,Columbia,42.2488,-73.6475,z9
 Philmore Park|MD,Wicomico,38.3648,-75.5596,0
 Philo|CA,Mendocino,39.0657,-123.4450,10;IL,Champaign,40.0070,-88.1581,10;OH,Muskingum,39.8612,-81.9068,9
-Philomath|GA,Oglethorpe,33.7273,-82.9913,0;IN,Union,39.7239,-85.0158,0;OR,Benton,44.5401,-123.3676,13
+Philomath|GA,Oglethorpe,33.7273,-82.9913,0;IN,Union,39.7239,-85.0158,0;OR,Benton,44.5401,-123.3676,13;GA,Oglethorpe,33.7221,-82.9834,z9
 Philomont|VA,Loudoun,39.0562,-77.7403,0;VA,Loudoun,39.0557,-77.7386,z9
 Philothea|OH,Mercer,40.4506,-84.6536,0
 Philpot|KY,Daviess,37.7331,-86.9889,11
@@ -126,7 +126,7 @@ Phoenix Lake|CA,Tuolumne,38.0059,-120.3070,13
 Phoenix Lake County Club Estates|CA,Tuolumne,38.0113,-120.3035,0
 Phoenix Mills|NY,Otsego,42.6667,-74.9429,0
 Phoenix Park|FL,Duval,30.3722,-81.6451,0;PA,Schuylkill,40.6826,-76.2899,0
-Phoenixville|AL,Jefferson,33.4559,-86.8942,0;CT,Northeastern Connecticut,41.8770,-72.0859,0;PA,Chester,40.1304,-75.5149,14
+Phoenixville|AL,Jefferson,33.4559,-86.8942,0;CT,Northeastern Connecticut,41.8770,-72.0859,0;PA,Chester,40.1304,-75.5149,14;PA,Chester,40.1326,-75.5168,z9
 Phon|MT,Garfield,47.5150,-106.5692,x
 Phoneton|OH,Miami,39.8970,-84.1352,0
 Phonolite|NV,Nye,39.0780,-117.7634,x
@@ -150,3 +150,5 @@ Phillips Theological Seminary|OK,Tulsa,36.1680,-95.8681,y8
 PHC|VA,Loudoun,39.1387,-77.6909,y8,Patrick Henry College
 Pharrsdale|NC,Mecklenburg,35.1890,-80.8213,z9
 Philip Morris Blended Leaf Complex|VA,Richmond,37.5127,-77.4500,z9
+Philadelphia Naval Shipyard|PA,Philadelphia,39.8916,-75.1787,z9
+Phillips Community|SC,Charleston,32.8259,-79.8382,z9

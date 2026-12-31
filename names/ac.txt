@@ -10,7 +10,7 @@ Academy Estates|SC,Beaufort,32.4330,-80.6351,0
 Academy Garden|PA,Philadelphia,40.0618,-74.9963,0
 Academy Heights|MD,Baltimore,39.2821,-76.7227,0;UT,Weber,41.2641,-111.9683,0
 Academy Heights Addition|UT,Weber,41.2638,-111.9633,0
-Academy Hill|MD,Calvert,38.6598,-76.6616,0;NC,Iredell,35.7773,-80.8898,z9
+Academy Hill|MD,Calvert,38.6598,-76.6616,0;NC,Iredell,35.7773,-80.8898,z9;PA,Monroe,40.9888,-75.1947,z9;PA,Westmoreland,40.3155,-79.5455,z9
 Academy Hills|MD,Cecil,39.6568,-75.8552,0
 Academy Junction|MD,Anne Arundel,39.0896,-76.6983,0
 Academy Lane|MD,Baltimore,39.4357,-76.7864,0
@@ -139,3 +139,5 @@ Academy for Jewish Religion California|CA,Los Angeles,33.9708,-118.4157,y8
 ACOM|AL,Houston,31.2063,-85.3408,y8,Alabama College of Osteopathic Medicine
 Academy of Interactive Entertainment|LA,Lafayette,30.2200,-92.0433,y8
 Academy for Jewish Religion|NY,Westchester,40.9362,-73.9001,y8
+Acworth Downtown|GA,Cobb,34.0662,-84.6787,z9
+Academy Grove|MD,Somerset,38.0996,-75.8085,z9

@@ -114,7 +114,7 @@ Womack Courts|NC,Rockingham,36.3504,-79.6831,0
 Womack East|AZ,Maricopa,33.3470,-111.8549,0
 Womack Hill|AL,Choctaw,31.8532,-88.1886,0
 Womacks|VA,Charlotte,37.0735,-78.6961,0
-Womelsdorf|PA,Berks,40.3618,-76.1841,12;WV,Randolph,38.8980,-79.9637,7
+Womelsdorf|PA,Berks,40.3618,-76.1841,12;WV,Randolph,38.8980,-79.9637,7;PA,Berks,40.3632,-76.1865,z9
 Womer|KS,Smith,39.9736,-98.7106,0
 Wona|AR,Miller,33.3912,-93.9596,x
 Wonalancet|NH,Carroll,43.9073,-71.3506,0
@@ -201,11 +201,11 @@ Woodards Manor|FL,Hillsborough,28.0224,-82.1889,0
 Woodardville|LA,Bienville,32.2599,-93.2802,0
 Woodbay|WV,Raleigh,37.6922,-81.2650,x
 Woodbend Cove|WV,Putnam,38.5370,-81.8901,0
-Woodberry|AR,Calhoun,33.5823,-92.5160,0;MD,Baltimore (city),39.3318,-76.6494,0;NC,Durham,35.9349,-78.9725,0;SC,Greenville,34.8593,-82.2915,0;SC,Orangeburg,33.5199,-80.8137,0
+Woodberry|AR,Calhoun,33.5823,-92.5160,0;MD,Baltimore (city),39.3318,-76.6494,0;NC,Durham,35.9349,-78.9725,0;SC,Greenville,34.8593,-82.2915,0;SC,Orangeburg,33.5199,-80.8137,0;MD,Baltimore (city),39.3349,-76.6476,z9
 Woodberry Beach|MD,Charles,38.3229,-76.8577,0
 Woodberry Forest|NC,Mecklenburg,35.1668,-80.7515,0
 Woodbery Estates|FL,Hillsborough,27.9544,-82.3235,0
-Woodbine|DE,New Castle,39.8126,-75.5288,0;GA,Camden,30.9638,-81.7226,10;IA,Harrison,41.7383,-95.7028,11;IL,Jo Daviess,42.3422,-90.1454,0;IL,Will,41.6133,-87.9539,0;KS,Dickinson,38.7961,-96.9586,7;KY,Whitley,36.9048,-84.0888,0;MD,Carroll,39.3598,-77.0625,0;NC,Rockingham,36.4065,-79.9581,0;NC,Rowan,35.6513,-80.4289,0;NJ,Cape May,39.2418,-74.8152,11;PA,Butler,40.9028,-79.8139,0;PA,Chester,40.0034,-75.6819,0;PA,York,39.7848,-76.4058,0;TN,Davidson,36.1203,-86.7433,0;TX,Cooke,33.6107,-97.0156,0;VA,Montgomery,37.2607,-80.4081,0;VA,Portsmouth (city),36.8574,-76.3886,0;VA,Prince William,38.6676,-77.4400,0;WV,Nicholas,38.2987,-80.6145,0
+Woodbine|DE,New Castle,39.8126,-75.5288,0;GA,Camden,30.9638,-81.7226,10;IA,Harrison,41.7383,-95.7028,11;IL,Jo Daviess,42.3422,-90.1454,0;IL,Will,41.6133,-87.9539,0;KS,Dickinson,38.7961,-96.9586,7;KY,Whitley,36.9048,-84.0888,0;MD,Carroll,39.3598,-77.0625,0;NC,Rockingham,36.4065,-79.9581,0;NC,Rowan,35.6513,-80.4289,0;NJ,Cape May,39.2418,-74.8152,11;PA,Butler,40.9028,-79.8139,0;PA,Chester,40.0034,-75.6819,0;PA,York,39.7848,-76.4058,0;TN,Davidson,36.1203,-86.7433,0;TX,Cooke,33.6107,-97.0156,0;VA,Montgomery,37.2607,-80.4081,0;VA,Portsmouth (city),36.8574,-76.3886,0;VA,Prince William,38.6676,-77.4400,0;WV,Nicholas,38.2987,-80.6145,0;GA,Camden,30.9681,-81.7239,z9
 Woodbine Acres|MD,Carroll,39.4140,-77.0469,0;VA,Lynchburg (city),37.3468,-79.2106,0
 Woodbine Forest|VA,Prince William,38.6623,-77.4486,0
 Woodbine Junction|NJ,Cape May,39.2348,-74.7927,0
@@ -389,7 +389,7 @@ Woodlands at Bear Creek|MO,St. Charles,38.8212,-90.8899,0
 Woodlands at Berea|VA,Stafford,38.3441,-77.5243,0
 Woodlandville|MO,Boone,39.0623,-92.4838,0
 Woodlane|NJ,Burlington,40.0118,-74.8016,0
-Woodlawn|AL,Jefferson,33.5407,-86.7517,0;AL,Lauderdale,34.8376,-87.6036,0;AR,Cleveland,33.9667,-92.0452,11;AR,Lonoke,34.9223,-91.8740,0;AR,Nevada,33.5173,-93.1221,x;FL,St. Johns,29.9314,-81.3440,0;GA,Henry,33.3829,-84.2963,0;GA,Lincoln,33.7040,-82.4440,0;IL,Cook,41.7795,-87.5995,0;IL,Jefferson,38.3300,-89.0326,9;KS,Nemaha,39.7833,-95.8647,0;KY,Campbell,39.0926,-84.4752,8;KY,McCracken,37.0420,-88.5689,0;KY,Mercer,37.8253,-84.7766,x;KY,Nelson,37.8131,-85.3652,0;LA,Assumption,29.9133,-90.9743,0;LA,East Baton Rouge,30.3991,-91.0176,0;LA,Jefferson Davis,30.2930,-92.9585,0;LA,Plaquemines,29.7613,-90.0181,0;LA,Terrebonne,29.5541,-90.6726,0;LA,Vermilion,30.0621,-92.0771,0;LA,Webster,33.0051,-93.4488,0;MD,Baltimore,39.3229,-76.7280,13;MD,Cecil,39.6343,-76.0758,0;MD,Prince George's,38.9496,-76.8914,10;MD,Wicomico,38.4479,-75.5574,0;MI,Delta,45.9444,-87.3004,0;MO,Monroe,39.5784,-92.2127,0;MS,Lafayette,34.3648,-89.5751,0;MS,Lowndes,33.6229,-88.3131,0;MS,Warren,32.3765,-90.8107,0;MS,Yazoo,32.8610,-90.2806,0;NC,Alamance,36.1101,-79.2953,11;NC,McDowell,35.7854,-82.0404,0;NE,Lancaster,40.8800,-96.7792,0;NY,Bronx,40.8982,-73.8674,0;NY,Chautauqua,42.1689,-79.4303,0;NY,Erie,42.7978,-78.8467,0;OH,Hamilton,39.2520,-84.4702,12;OH,Miami,40.0531,-84.2044,0;PA,Beaver,40.6178,-80.2462,0;PA,Lancaster,40.0401,-76.3297,0;PA,Lehigh,40.6134,-75.5227,0;RI,Providence,41.8668,-71.3992,0;SC,Aiken,33.5135,-81.9871,0;SC,Charleston,32.7557,-79.9898,0;SC,Dorchester,32.9924,-80.1829,0;SC,Greenwood,34.1862,-82.2279,0;SC,McCormick,33.6260,-82.1321,0;TN,Cumberland,35.9806,-85.0333,0;TN,Greene,36.3026,-82.8796,0;TN,Loudon,35.8781,-84.3099,0;TN,Montgomery,36.5442,-87.5106,0;TN,Washington,36.2732,-82.4590,0;TN,Wayne,35.1692,-87.7278,0;TX,Angelina,31.3660,-94.7833,0;TX,Harrison,32.6682,-94.3457,0;VA,Campbell,37.3290,-79.2414,0;VA,Carroll,36.7223,-80.8229,14;VA,Colonial Heights (city),37.2677,-77.4169,0;VA,Fairfax,38.7168,-77.1328,11;VA,Hanover,37.6218,-77.2330,0;VA,Pittsylvania,36.8099,-79.3928,0;VA,Salem (city),37.2946,-80.0909,0;VA,Stafford,38.3230,-77.4397,0;WA,Grays Harbor,47.0006,-123.8810,0;WI,Forest,45.4322,-88.8215,0
+Woodlawn|AL,Jefferson,33.5407,-86.7517,0;AL,Lauderdale,34.8376,-87.6036,0;AR,Cleveland,33.9667,-92.0452,11;AR,Lonoke,34.9223,-91.8740,0;AR,Nevada,33.5173,-93.1221,x;FL,St. Johns,29.9314,-81.3440,0;GA,Henry,33.3829,-84.2963,0;GA,Lincoln,33.7040,-82.4440,0;IL,Cook,41.7795,-87.5995,0;IL,Jefferson,38.3300,-89.0326,9;KS,Nemaha,39.7833,-95.8647,0;KY,Campbell,39.0926,-84.4752,8;KY,McCracken,37.0420,-88.5689,0;KY,Mercer,37.8253,-84.7766,x;KY,Nelson,37.8131,-85.3652,0;LA,Assumption,29.9133,-90.9743,0;LA,East Baton Rouge,30.3991,-91.0176,0;LA,Jefferson Davis,30.2930,-92.9585,0;LA,Plaquemines,29.7613,-90.0181,0;LA,Terrebonne,29.5541,-90.6726,0;LA,Vermilion,30.0621,-92.0771,0;LA,Webster,33.0051,-93.4488,0;MD,Baltimore,39.3229,-76.7280,13;MD,Cecil,39.6343,-76.0758,0;MD,Prince George's,38.9496,-76.8914,10;MD,Wicomico,38.4479,-75.5574,0;MI,Delta,45.9444,-87.3004,0;MO,Monroe,39.5784,-92.2127,0;MS,Lafayette,34.3648,-89.5751,0;MS,Lowndes,33.6229,-88.3131,0;MS,Warren,32.3765,-90.8107,0;MS,Yazoo,32.8610,-90.2806,0;NC,Alamance,36.1101,-79.2953,11;NC,McDowell,35.7854,-82.0404,0;NE,Lancaster,40.8800,-96.7792,0;NY,Bronx,40.8982,-73.8674,0;NY,Chautauqua,42.1689,-79.4303,0;NY,Erie,42.7978,-78.8467,0;OH,Hamilton,39.2520,-84.4702,12;OH,Miami,40.0531,-84.2044,0;PA,Beaver,40.6178,-80.2462,0;PA,Lancaster,40.0401,-76.3297,0;PA,Lehigh,40.6134,-75.5227,0;RI,Providence,41.8668,-71.3992,0;SC,Aiken,33.5135,-81.9871,0;SC,Charleston,32.7557,-79.9898,0;SC,Dorchester,32.9924,-80.1829,0;SC,Greenwood,34.1862,-82.2279,0;SC,McCormick,33.6260,-82.1321,0;TN,Cumberland,35.9806,-85.0333,0;TN,Greene,36.3026,-82.8796,0;TN,Loudon,35.8781,-84.3099,0;TN,Montgomery,36.5442,-87.5106,0;TN,Washington,36.2732,-82.4590,0;TN,Wayne,35.1692,-87.7278,0;TX,Angelina,31.3660,-94.7833,0;TX,Harrison,32.6682,-94.3457,0;VA,Campbell,37.3290,-79.2414,0;VA,Carroll,36.7223,-80.8229,14;VA,Colonial Heights (city),37.2677,-77.4169,0;VA,Fairfax,38.7168,-77.1328,11;VA,Hanover,37.6218,-77.2330,0;VA,Pittsylvania,36.8099,-79.3928,0;VA,Salem (city),37.2946,-80.0909,0;VA,Stafford,38.3230,-77.4397,0;WA,Grays Harbor,47.0006,-123.8810,0;WI,Forest,45.4322,-88.8215,0;GA,Clarke,33.9421,-83.3813,z9;GA,Lincoln,33.7056,-82.4482,z9;GA,Richmond,33.4703,-82.0030,z9
 Woodlawn Acres|GA,Clayton,33.5807,-84.2652,0;LA,East Baton Rouge,30.3830,-91.0032,0;LA,St. Tammany,30.3080,-89.7917,0
 Woodlawn Addition|AR,Lonoke,35.0293,-92.0665,0;OH,Franklin,39.8794,-83.0927,0
 Woodlawn Beach|FL,Santa Rosa,30.3883,-86.9908,11;MI,Barry,42.4220,-85.4175,0
@@ -573,7 +573,7 @@ Woodsvale|AL,Houston,31.2510,-85.4138,0
 Woodsville|MA,Middlesex,42.5734,-71.6245,0;NH,Grafton,44.1523,-72.0373,10;NJ,Mercer,40.3804,-74.8288,0;NY,Livingston,42.5759,-77.7317,8
 Woodsworth Estates|MD,Frederick,39.3890,-77.2969,0
 Woodtick|CT,Naugatuck Valley,41.5790,-72.9782,0
-Woodvale|IL,Warren,41.0239,-90.6443,0;PA,Cambria,40.3354,-78.9036,0;SC,York,34.9293,-80.9881,0;VA,Chesterfield,37.3501,-77.3433,0
+Woodvale|IL,Warren,41.0239,-90.6443,0;PA,Cambria,40.3354,-78.9036,0;SC,York,34.9293,-80.9881,0;VA,Chesterfield,37.3501,-77.3433,0;PA,Bedford,40.1672,-78.1379,z9
 Woodvalley|MD,Howard,39.1657,-76.8544,0
 Woodview Estates|UT,Salt Lake,40.6436,-112.0408,0
 Woodview Heights|UT,Salt Lake,40.6458,-112.0399,0
@@ -740,3 +740,7 @@ Wolcott Square|NY,Wayne,43.2202,-76.8156,z9
 Woodbine-Palmetto-Gates|NY,Queens,40.7069,-73.9039,z9
 Woodhurst Neighborhood|VA,Virginia Beach (city),36.8764,-76.0336,z9
 Woolen Mills Village|VA,Charlottesville (city),38.0216,-78.4564,z9
+Worthington Valley|MD,Baltimore,39.4999,-76.7548,z9
+Worth-Jefferis|PA,Chester,39.9375,-75.6533,z9
+Woodside Cotton Mill Village|SC,Greenville,34.8560,-82.3192,z9
+Wolflin|TX,Potter,35.1855,-101.8524,z9

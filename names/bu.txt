@@ -61,14 +61,14 @@ Buckeye Lake|OH,Licking,39.9337,-82.4724,11
 Buckeye Mill|AZ,Cochise,32.2562,-109.5823,0
 Buckeye Terrace|OH,Shelby,40.2912,-84.1680,0
 Buckeyeville|OH,Guernsey,39.9515,-81.6132,0
-Buckeystown|MD,Frederick,39.3348,-77.4317,9
+Buckeystown|MD,Frederick,39.3348,-77.4317,9;MD,Frederick,39.3315,-77.4342,z9
 Buckeystown Station|MD,Frederick,39.3318,-77.4483,0
 Buckfield|ME,Oxford,44.2895,-70.3653,0
 Buckhall|VA,Prince William,38.7318,-77.4311,14
 Buckhannon|WV,Upshur,38.9940,-80.2320,12
 Buckhart|IL,Sangamon,39.7498,-89.4448,0;MO,Douglas,36.8939,-92.3190,0
 Buckhart Springs|MO,Shannon,37.0559,-91.3849,x
-Buckhead|AL,Tuscaloosa,33.2418,-87.6206,0;GA,Bryan,31.8569,-81.2633,11;GA,Chatham,31.7938,-81.1295,0;GA,Fulton,33.8395,-84.3794,0;GA,Hancock,33.2079,-83.1929,x;GA,Morgan,33.5685,-83.3624,8;NC,Columbus,34.3746,-78.4181,0
+Buckhead|AL,Tuscaloosa,33.2418,-87.6206,0;GA,Bryan,31.8569,-81.2633,11;GA,Chatham,31.7938,-81.1295,0;GA,Fulton,33.8395,-84.3794,0;GA,Hancock,33.2079,-83.1929,x;GA,Morgan,33.5685,-83.3624,8;NC,Columbus,34.3746,-78.4181,0;GA,Morgan,33.5685,-83.3628,z9
 Buckhead Ridge|FL,Glades,27.1303,-80.8937,10
 Buckheaven|OR,Washington,45.3765,-122.9995,0
 Buckhill Farms|MD,Cecil,39.6084,-75.7941,0
@@ -125,7 +125,7 @@ Bucklick|SC,Fairfield,34.4513,-80.9034,0;TN,Morgan,36.1673,-84.8588,0
 Bucklin|KS,Ford,37.5472,-99.6343,9;MO,Linn,39.7817,-92.8902,9
 Bucklodge|MD,Montgomery,39.1926,-77.3353,0
 Buckman|MN,Morrison,45.8975,-94.0936,8;NM,Santa Fe,35.8320,-106.1567,0;WI,Brown,44.4144,-87.7854,0
-Buckmanville|PA,Bucks,40.3151,-74.9743,0
+Buckmanville|PA,Bucks,40.3151,-74.9743,0;PA,Bucks,40.3144,-74.9754,z9
 Bucknell|IA,Monroe,41.0661,-93.0444,0;PA,Union,40.9576,-76.9083,0
 Bucknell Heights|VA,Fairfax,38.7648,-77.0775,0
 Bucknell Manor|VA,Fairfax,38.7682,-77.0691,0
@@ -211,7 +211,7 @@ Buena Vista Beach|OH,Lake,41.8098,-81.1279,0
 Buena Vista Colonia|TX,Duval,27.7434,-98.2453,0;TX,San Patricio,28.0292,-97.4983,0;TX,Starr,26.2942,-98.6114,0;TX,Zapata,26.8923,-99.2664,0
 Buena Vista County|IA,,42.735,-95.151,c
 Buena Vista Estates|KY,Lyon,37.0251,-88.0478,0;MD,Baltimore,39.6132,-76.8214,0;NC,Alamance,36.0812,-79.2786,0;TN,Davidson,36.2273,-86.8286,0
-Buena Vista Heights|GA,Muscogee,32.4596,-84.8960,0;OH,Jefferson,40.3812,-80.6670,0
+Buena Vista Heights|GA,Muscogee,32.4596,-84.8960,0;OH,Jefferson,40.3812,-80.6670,0;GA,Clarke,33.9663,-83.4015,z9
 Buena Vista Highlands|AL,Jefferson,33.4626,-86.8086,0
 Buena Vista Hills|MD,Calvert,38.5287,-76.6211,0
 Buena Vista Lakes|MS,DeSoto,34.7348,-90.0070,0
@@ -684,7 +684,7 @@ Burnstown|AL,Colbert,34.6431,-88.1189,0;LA,Vernon,31.2824,-92.9349,0
 Burnsville|AL,Dallas,32.4746,-86.8917,0;IN,Bartholomew,39.1728,-85.7403,0;MN,Dakota,44.7677,-93.2777,16;MS,Tishomingo,34.8406,-88.3148,10;NC,Anson,35.1124,-80.2445,0;NC,Yancey,35.9173,-82.3010,11;VA,Bath,38.1779,-79.6475,0;WV,Braxton,38.8562,-80.6548,9
 Burnt|MI,Saginaw,43.2367,-83.9033,0
 Burnt Cabin|NV,Lander,39.0966,-117.7657,x
-Burnt Cabins|PA,Fulton,40.0781,-77.8956,8
+Burnt Cabins|PA,Fulton,40.0781,-77.8956,8;PA,Fulton,40.0790,-77.8949,z9
 Burnt Cane|AR,St. Francis,35.0148,-90.6379,0
 Burnt Cane Crossing|AR,St. Francis,34.9901,-90.6143,0
 Burnt Chimney|VA,Franklin,37.1051,-79.8156,0
@@ -774,7 +774,7 @@ Burt|IA,Kossuth,43.1975,-94.2197,9;IL,Tazewell,40.3381,-89.3684,0;MI,Saginaw,43.
 Burt County|NE,,41.852,-96.329,c
 Burt Lake|MI,Cheboygan,45.4408,-84.7112,0
 Burtner|MD,Washington,39.5240,-77.7200,0
-Burton|AR,Mississippi,35.9209,-89.8556,0;AZ,Navajo,34.3323,-110.1479,0;GA,Rabun,34.8428,-83.5006,x;ID,Madison,43.7974,-111.8580,0;IL,Adams,39.9048,-91.2490,8;KY,Floyd,37.3595,-82.7238,0;LA,St. James,30.0119,-90.8718,x;MI,Genesee,42.9995,-83.6163,15;MI,Shiawassee,43.0078,-84.2847,0;MO,Howard,39.2148,-92.6121,0;MS,Prentiss,34.6382,-88.3395,0;MT,Teton,47.8855,-112.1120,x;NC,Durham,36.0404,-78.8189,0;NE,Keya Paha,42.9117,-99.5918,4;OH,Geauga,41.4706,-81.1451,10;OK,Cimarron,36.7984,-102.1613,0;SC,Beaufort,32.4357,-80.7240,12;TN,Putnam,36.0626,-85.6516,0;TX,Johnson,32.2935,-97.4445,0;TX,Washington,30.1822,-96.5955,8;WA,Clark,45.6423,-122.5479,0;WA,King,47.3890,-122.4607,0;WI,Grant,42.7178,-90.8173,0;WV,Wetzel,39.6640,-80.4306,0
+Burton|AR,Mississippi,35.9209,-89.8556,0;AZ,Navajo,34.3323,-110.1479,0;GA,Rabun,34.8428,-83.5006,x;ID,Madison,43.7974,-111.8580,0;IL,Adams,39.9048,-91.2490,8;KY,Floyd,37.3595,-82.7238,0;LA,St. James,30.0119,-90.8718,x;MI,Genesee,42.9995,-83.6163,15;MI,Shiawassee,43.0078,-84.2847,0;MO,Howard,39.2148,-92.6121,0;MS,Prentiss,34.6382,-88.3395,0;MT,Teton,47.8855,-112.1120,x;NC,Durham,36.0404,-78.8189,0;NE,Keya Paha,42.9117,-99.5918,4;OH,Geauga,41.4706,-81.1451,10;OK,Cimarron,36.7984,-102.1613,0;SC,Beaufort,32.4357,-80.7240,12;TN,Putnam,36.0626,-85.6516,0;TX,Johnson,32.2935,-97.4445,0;TX,Washington,30.1822,-96.5955,8;WA,Clark,45.6423,-122.5479,0;WA,King,47.3890,-122.4607,0;WI,Grant,42.7178,-90.8173,0;WV,Wetzel,39.6640,-80.4306,0;TX,Washington,30.1818,-96.5961,z9
 Burton Acres|DE,Sussex,38.5765,-75.2624,0;UT,Salt Lake,40.7197,-111.8952,0
 Burton Addition|UT,Salt Lake,40.6988,-111.8922,0
 Burton City|OH,Wayne,40.8448,-81.7040,0
@@ -895,12 +895,12 @@ Busy Corners|OH,Sandusky,41.4248,-83.2999,0
 Butano Park|CA,San Mateo,37.2333,-122.3272,0
 Butcher|MO,Hickory,37.9600,-93.4905,0;TN,Hawkins,36.3398,-82.9263,x
 Butcher Corner|NY,Steuben,42.3503,-77.5772,0
-Butchers Hill|MD,Baltimore (city),39.2896,-76.5883,0
+Butchers Hill|MD,Baltimore (city),39.2896,-76.5883,0;MD,Baltimore (city),39.2914,-76.5866,z9
 Butchersville|WV,Lewis,39.0862,-80.4776,0
 Butchertown|KY,Casey,37.5115,-84.8905,0;MT,Silver Bow,46.0360,-112.5356,x;SC,Richland,34.0202,-81.0420,x
 Bute|MO,Sullivan,40.0945,-92.9496,0;PA,Fayette,39.9545,-79.7000,0
 Buteaux Crossing|MD,Charles,38.5915,-77.1111,0
-Butler|AL,Choctaw,32.0896,-88.2220,11;AR,Mississippi,35.6117,-89.9387,0;AZ,Mohave,35.2536,-113.9850,0;CA,Fresno,36.7222,-119.6821,x;CA,Los Angeles,34.1325,-117.9653,0;FL,Jackson,30.7980,-84.9435,x;GA,Taylor,32.5571,-84.2382,11;IL,Montgomery,39.1995,-89.5340,7;IN,DeKalb,41.4298,-84.8714,11;KY,Pendleton,38.7865,-84.3697,9;LA,De Soto,31.8966,-93.4668,x;MD,Baltimore,39.5354,-76.7280,0;MI,Branch,42.0578,-84.8652,0;MN,Otter Tail,46.6880,-95.3531,0;MO,Bates,38.2586,-94.3305,12;MS,Holmes,33.2276,-90.2990,0;NJ,Morris,41.0037,-74.3415,13;OH,Richland,40.5884,-82.4249,10;OK,Custer,35.6367,-99.1859,8;OK,Delaware,36.5387,-94.7406,11;PA,Butler,40.8612,-79.8953,14;SD,Day,45.2588,-97.7123,3;TN,Johnson,36.3535,-82.0323,9;TX,Bastrop,30.3208,-97.2967,0;TX,Freestone,31.6638,-95.9236,0;VA,Loudoun,38.9921,-77.5639,0;WI,Waukesha,43.1058,-88.0695,11
+Butler|AL,Choctaw,32.0896,-88.2220,11;AR,Mississippi,35.6117,-89.9387,0;AZ,Mohave,35.2536,-113.9850,0;CA,Fresno,36.7222,-119.6821,x;CA,Los Angeles,34.1325,-117.9653,0;FL,Jackson,30.7980,-84.9435,x;GA,Taylor,32.5571,-84.2382,11;IL,Montgomery,39.1995,-89.5340,7;IN,DeKalb,41.4298,-84.8714,11;KY,Pendleton,38.7865,-84.3697,9;LA,De Soto,31.8966,-93.4668,x;MD,Baltimore,39.5354,-76.7280,0;MI,Branch,42.0578,-84.8652,0;MN,Otter Tail,46.6880,-95.3531,0;MO,Bates,38.2586,-94.3305,12;MS,Holmes,33.2276,-90.2990,0;NJ,Morris,41.0037,-74.3415,13;OH,Richland,40.5884,-82.4249,10;OK,Custer,35.6367,-99.1859,8;OK,Delaware,36.5387,-94.7406,11;PA,Butler,40.8612,-79.8953,14;SD,Day,45.2588,-97.7123,3;TN,Johnson,36.3535,-82.0323,9;TX,Bastrop,30.3208,-97.2967,0;TX,Freestone,31.6638,-95.9236,0;VA,Loudoun,38.9921,-77.5639,0;WI,Waukesha,43.1058,-88.0695,11;PA,Butler,40.8610,-79.8944,z9
 Butler Acres|FL,Hillsborough,27.8799,-82.2848,0
 Butler Beach|FL,St. Johns,29.7983,-81.2670,11
 Butler Branch|KY,Adair,37.1237,-85.2953,x
@@ -1022,3 +1022,7 @@ Buffalo Veterans Hospital|NY,Erie,42.9509,-78.8123,z9
 Buckingham Female Collegiate Institute|VA,Buckingham,37.5829,-78.3735,z9
 Buena Vista Downtown|VA,Buena Vista (city),37.7340,-79.3548,z9
 Burke's Garden|VA,Tazewell,37.0968,-81.3426,z9
+Business and Government|MD,Baltimore (city),39.2900,-76.6106,z9
+Bucher Thal|PA,Lancaster,40.2260,-76.1321,z9
+Butler Veterans Administration Hospital|PA,Butler,40.8726,-79.9450,z9
+Bungalow Colony|TX,Bexar,29.3803,-98.5610,z9

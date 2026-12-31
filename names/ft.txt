@@ -51,7 +51,7 @@ Fort Chaffee|AR,Sebastian,35.3123,-94.3060,0
 Fort Cheatham|TN,Hamilton,35.0123,-85.2755,0
 Fort Chiswell|VA,Wythe,36.9471,-80.9415,13
 Fort Christanna|VA,Brunswick,36.7135,-77.8705,0
-Fort Clark|ND,Oliver,47.2400,-101.2521,0
+Fort Clark|ND,Oliver,47.2400,-101.2521,0;TX,Kinney,29.3070,-100.4210,z9
 Fort Clark Road Colonia|TX,Uvalde,29.2014,-99.8192,0
 Fort Clark Springs|TX,Kinney,29.3061,-100.4220,11
 Fort Clinton|NY,Rockland,41.3187,-73.9879,0
@@ -98,7 +98,7 @@ Fort Foote Village|MD,Prince George's,38.7698,-77.0175,0
 Fort Fremont|SC,Beaufort,32.3085,-80.6379,0
 Fort Gadsden|FL,Franklin,29.9171,-84.9771,0
 Fort Gage|IL,Randolph,37.9606,-89.9046,0
-Fort Gaines|AL,Mobile,30.2488,-88.0750,0;GA,Clay,31.6091,-85.0472,10
+Fort Gaines|AL,Mobile,30.2488,-88.0750,0;GA,Clay,31.6091,-85.0472,10;GA,Clay,31.6078,-85.0505,z9
 Fort Garland|CO,Costilla,37.4289,-105.4339,8
 Fort Gass|OH,Hamilton,39.2176,-84.7858,x
 Fort Gates|FL,Putnam,29.4175,-81.6579,0;TX,Coryell,31.3996,-97.7078,0
@@ -126,14 +126,14 @@ Fort Harry|TN,Sevier,35.6387,-83.4743,0
 Fort Heiman|KY,Calloway,36.5020,-88.0559,0
 Fort Henry|MO,Randolph,39.4636,-92.6077,0;TN,Stewart,36.5073,-88.0159,0
 Fort Herkimer|NY,Herkimer,43.0170,-74.9524,0
-Fort Hill|IL,Lake,42.3350,-88.1123,0;MA,Plymouth,42.2376,-70.9037,0;ME,York,43.4481,-70.3573,0;NY,Genesee,43.0167,-77.9703,0;NY,Ontario,42.9170,-77.0433,0;NY,Suffolk,40.8793,-73.4065,0;NY,Wayne,43.0534,-76.7527,0;OR,Polk,45.0670,-123.5605,10;PA,Somerset,39.8304,-79.2725,0;RI,Providence,41.8129,-71.3845,x;VA,Lynchburg (city),37.3863,-79.1831,0;WV,Kanawha,38.3529,-81.6537,0
+Fort Hill|IL,Lake,42.3350,-88.1123,0;MA,Plymouth,42.2376,-70.9037,0;ME,York,43.4481,-70.3573,0;NY,Genesee,43.0167,-77.9703,0;NY,Ontario,42.9170,-77.0433,0;NY,Suffolk,40.8793,-73.4065,0;NY,Wayne,43.0534,-76.7527,0;OR,Polk,45.0670,-123.5605,10;PA,Somerset,39.8304,-79.2725,0;RI,Providence,41.8129,-71.3845,x;VA,Lynchburg (city),37.3863,-79.1831,0;WV,Kanawha,38.3529,-81.6537,0;GA,Bibb,32.8518,-83.6141,z9
 Fort Hill Census Designated Place|OR,Polk,45.0607,-123.5554,0
 Fort Hill Homes|GA,Cobb,33.9545,-84.5427,0
 Fort Holmes|MI,Mackinac,45.8583,-84.6164,0
 Fort Holt|KY,McCracken,36.9735,-88.8006,x
 Fort Howard|MD,Baltimore,39.2073,-76.4450,0
 Fort Hunt|VA,Fairfax,38.7329,-77.0580,12
-Fort Hunter|NY,Albany,42.7431,-73.9426,0;NY,Montgomery,42.9423,-74.2851,0;PA,Dauphin,40.3462,-76.9122,0
+Fort Hunter|NY,Albany,42.7431,-73.9426,0;NY,Montgomery,42.9423,-74.2851,0;PA,Dauphin,40.3462,-76.9122,0;PA,Dauphin,40.3414,-76.9079,z9
 Fort Hunter Liggett|CA,Monterey,35.9923,-121.2349,11
 Fort Independence|MA,Suffolk,42.3382,-71.0117,0;NY,Bronx,40.8815,-73.8966,z9
 Fort Indiantown Gap|PA,Lebanon,40.4398,-76.5983,14
@@ -199,7 +199,7 @@ Fort McDermott|AL,Baldwin,30.6707,-87.9172,0
 Fort McDonald|AZ,Gila,34.2350,-111.3482,0
 Fort McDowell|AZ,Maricopa,33.6367,-111.6746,0;CA,San Francisco,37.8627,-122.4227,0
 Fort McIntosh|TX,Webb,27.5078,-99.5217,0
-Fort McKavett|TX,Menard,30.8271,-100.1067,0
+Fort McKavett|TX,Menard,30.8271,-100.1067,0;TX,Menard,30.8288,-100.1079,z9
 Fort McKinley|OH,Montgomery,39.7976,-84.2536,10
 Fort McPherson|GA,Fulton,33.7073,-84.4335,0
 Fort Meade|FL,Polk,27.7523,-81.8017,12;MD,Anne Arundel,39.1057,-76.7433,12;FL,Polk,27.7516,-81.8016,z9
@@ -230,7 +230,7 @@ Fort Nonsense|VA,Mathews,37.4651,-76.4449,0
 Fort Nottoway|VA,Sussex,36.8857,-77.4239,0
 Fort Novosel|AL,Dale,31.3426,-85.7161,13
 Fort Ogden|FL,DeSoto,27.0873,-81.9523,0
-Fort Oglethorpe|GA,Catoosa,34.9490,-85.2569,13
+Fort Oglethorpe|GA,Catoosa,34.9490,-85.2569,13;GA,Walker,34.9461,-85.2633,z9
 Fort Ord Village|CA,Monterey,36.6236,-121.8347,x
 Fort Parker|TX,Limestone,31.5638,-96.5472,0
 Fort Payne|AL,DeKalb,34.4443,-85.7197,14
@@ -283,7 +283,7 @@ Fort Saint Vrain|CO,Weld,40.2789,-104.8550,x
 Fort Salonga|NY,Suffolk,40.9126,-73.3009,13
 Fort Scammel|ME,Cumberland,43.6504,-70.2128,0
 Fort Scott|KS,Bourbon,37.8398,-94.7083,13;OH,Hamilton,39.2709,-84.6597,0
-Fort Screven|GA,Chatham,32.0210,-80.8443,0
+Fort Screven|GA,Chatham,32.0210,-80.8443,0;GA,Chatham,32.0235,-80.8497,z9
 Fort Sedgwick|CO,Sedgwick,40.9430,-102.3805,x
 Fort Selden|NM,Doña Ana,32.4837,-106.9131,0
 Fort Seneca|OH,Seneca,41.2092,-83.1688,9
@@ -300,7 +300,7 @@ Fort Stanton|NM,Lincoln,33.4959,-105.5230,0
 Fort Steele|WY,Carbon,41.7780,-106.9464,0
 Fort Stevens|OR,Clatsop,46.2020,-123.9624,0
 Fort Stewart|GA,Tattnall,31.8627,-81.5176,13
-Fort Stockton|TX,Pecos,30.8940,-102.8793,13
+Fort Stockton|TX,Pecos,30.8940,-102.8793,13;TX,Pecos,30.8878,-102.8761,z9
 Fort Stoddard|AL,Mobile,31.0999,-87.9792,0
 Fort Sumner|NM,De Baca,34.4717,-104.2455,10
 Fort Supply|OK,Woodward,36.5736,-99.5723,8
@@ -349,3 +349,11 @@ Fort Terry|NY,Suffolk,41.1756,-72.1953,z9
 Fort Tilden|NY,Queens,40.5639,-73.8907,z9
 Fort C. F. Smith|VA,Arlington,38.9018,-77.0900,z9
 Fort Myer|VA,Arlington,38.8832,-77.0814,z9
+Fort Valley Downtown and Railroad|GA,Peach,32.5526,-83.9045,z9
+Fort Valley State College|GA,Peach,32.5393,-83.8950,z9
+Fort Mill Downtown|SC,York,35.0078,-80.9440,z9
+Fort Bliss Main Post|TX,El Paso,31.8093,-106.4338,z9
+Fort Concho|TX,Tom Green,31.4533,-100.4294,z9
+Fort D.A. Russell|TX,Presidio,30.3005,-104.0303,z9
+Fort Ringgold|TX,Starr,26.3746,-98.8079,z9
+Fort Worth Stockyards|TX,Tarrant,32.7904,-97.3464,z9

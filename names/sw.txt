@@ -212,7 +212,7 @@ Sweets Crossing|NY,Fulton,43.1881,-74.1987,0;NY,Onondaga,43.0223,-76.3630,0
 Sweetser|IN,Grant,40.5720,-85.7691,10
 Sweetser Heights|MD,Anne Arundel,39.2271,-76.6561,0
 Sweetville|LA,Beauregard,30.6749,-93.2482,x
-Sweetwater|AL,Limestone,34.6284,-86.9158,0;AZ,Pima,31.9609,-112.5840,0;AZ,Pinal,33.1320,-111.8407,0;FL,Duval,30.2697,-81.7643,0;FL,Hardee,27.4095,-81.7026,0;FL,Hillsborough,27.9790,-82.5637,0;FL,Liberty,30.5080,-84.9721,0;FL,Miami-Dade,25.7634,-80.3731,14;ID,Nez Perce,46.3724,-116.7929,10;IL,Menard,40.0539,-89.6940,0;MO,Newton,36.8267,-94.2658,0;MT,Madison,45.1158,-112.1842,x;NC,Catawba,35.7307,-81.2995,0;NC,Watauga,36.2926,-81.8198,0;ND,Ramsey,48.2158,-98.8712,0;NE,Buffalo,41.0445,-99.0076,0;NJ,Atlantic,39.6265,-74.6493,11;NM,Colfax,36.2836,-104.9131,x;NV,Lyon,38.4624,-119.1749,x;OH,Franklin,39.9857,-83.1633,0;OK,Beckham,35.4223,-99.9115,7;PA,Franklin,40.0279,-77.8844,0;SC,Aiken,33.5857,-81.9407,0;TN,Lewis,35.4973,-87.6320,0;TN,Monroe,35.6015,-84.4610,13;TX,Nolan,32.4710,-100.4059,13
+Sweetwater|AL,Limestone,34.6284,-86.9158,0;AZ,Pima,31.9609,-112.5840,0;AZ,Pinal,33.1320,-111.8407,0;FL,Duval,30.2697,-81.7643,0;FL,Hardee,27.4095,-81.7026,0;FL,Hillsborough,27.9790,-82.5637,0;FL,Liberty,30.5080,-84.9721,0;FL,Miami-Dade,25.7634,-80.3731,14;ID,Nez Perce,46.3724,-116.7929,10;IL,Menard,40.0539,-89.6940,0;MO,Newton,36.8267,-94.2658,0;MT,Madison,45.1158,-112.1842,x;NC,Catawba,35.7307,-81.2995,0;NC,Watauga,36.2926,-81.8198,0;ND,Ramsey,48.2158,-98.8712,0;NE,Buffalo,41.0445,-99.0076,0;NJ,Atlantic,39.6265,-74.6493,11;NM,Colfax,36.2836,-104.9131,x;NV,Lyon,38.4624,-119.1749,x;OH,Franklin,39.9857,-83.1633,0;OK,Beckham,35.4223,-99.9115,7;PA,Franklin,40.0279,-77.8844,0;SC,Aiken,33.5857,-81.9407,0;TN,Lewis,35.4973,-87.6320,0;TN,Monroe,35.6015,-84.4610,13;TX,Nolan,32.4710,-100.4059,13;TX,Nolan,32.4634,-100.4106,z9
 Sweetwater Bluff|GA,Douglas,33.6323,-84.8372,0
 Sweetwater County|WY,,41.659,-108.879,c
 Sweetwater Creek|FL,Hillsborough,27.9985,-82.5590,0
@@ -306,3 +306,5 @@ SWVCC|VA,Tazewell,37.0062,-81.7967,y11,Southwest Virginia Community College
 Sweet Briar College|VA,Amherst,37.5567,-79.0810,y8
 SWCDHoward College - SWCD|TX,Howard,32.2265,-101.5029,y8,Southwest College for the Deaf
 Sweeney Estate|NY,Niagara,43.0284,-78.8669,z9
+Sweet Auburn|GA,Fulton,33.7540,-84.3811,z9
+Swedish Hill|TX,Travis,30.2745,-97.7295,z9

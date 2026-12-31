@@ -71,7 +71,7 @@ Funkhouser|GA,Bartow,34.3870,-84.7019,0;IL,Effingham,39.0942,-88.6212,0
 Funkley|MN,Beltrami,47.7836,-94.4313,4
 Funks Grove|IL,McLean,40.3636,-89.1145,0
 Funks Home Park|FL,Hillsborough,27.9971,-82.4070,0
-Funkstown|MD,Washington,39.6090,-77.7044,10
+Funkstown|MD,Washington,39.6090,-77.7044,10;MD,Washington,39.6086,-77.7097,z9
 Funston|AR,Faulkner,35.0573,-92.1871,0;CO,Garfield,39.5605,-107.3492,0;GA,Colquitt,31.1999,-83.8735,9;KY,McCreary,36.8970,-84.4058,0;LA,De Soto,32.0499,-93.9691,0;NC,Brunswick,34.1010,-78.0269,0;ND,McHenry,47.9958,-100.2632,0;TX,Jones,32.7515,-99.8001,0
 Fuqua|TX,Liberty,30.4472,-94.7363,0
 Fuquay|WV,Kanawha,38.3126,-81.8117,x

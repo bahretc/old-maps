@@ -83,7 +83,7 @@ Wynaco|WA,King,47.3159,-122.1396,0
 Wynantskill|NY,Rensselaer,42.6967,-73.6443,11
 Wynbrooke|IN,Hendricks,39.7964,-86.3422,0;WI,Dane,43.1955,-89.2809,0
 Wynburg|ME,Sagadahoc,43.8156,-69.8531,x
-Wyncote|PA,Montgomery,40.0946,-75.1488,9
+Wyncote|PA,Montgomery,40.0946,-75.1488,9;PA,Montgomery,40.0899,-75.1421,z9
 Wyncrest|OH,Carroll,40.6187,-81.0818,0
 Wyndal|WV,Fayette,38.2146,-81.1821,0
 Wyndale|VA,Roanoke,37.2446,-80.0220,0;VA,Washington,36.6807,-82.0785,0
@@ -170,3 +170,7 @@ Wyvernwood|CA,Los Angeles,34.0242,-118.2145,0
 Wytheville Community College|VA,Wythe,36.9573,-81.0712,y11
 Wyandanch Club|NY,Suffolk,40.8512,-73.2255,z9
 Wyoming Village|NY,Wyoming,42.8272,-78.0872,z9
+Wynn's Hill-Overlook-Oak Circle|GA,Muscogee,32.4650,-84.9713,z9
+Wynnton Village|GA,Muscogee,32.4730,-84.9637,z9
+Wyalusing Borough|PA,Bradford,41.6682,-76.2609,z9
+Wycombe Village|PA,Bucks,40.2827,-75.0183,z9

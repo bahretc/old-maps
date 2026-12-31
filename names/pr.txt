@@ -299,7 +299,7 @@ Princedale|AR,Cross,35.2640,-90.6471,0;VA,Prince William,38.6612,-77.3847,0
 Princes Bay|NY,Richmond,40.5290,-74.1976,0
 Princes Lakes|IN,Johnson,39.3537,-86.0980,10
 Princess|KY,Boyd,38.3876,-82.7457,0
-Princess Anne|MD,Somerset,38.2029,-75.6924,12;VA,Virginia Beach (city),36.7515,-76.0530,0
+Princess Anne|MD,Somerset,38.2029,-75.6924,12;VA,Virginia Beach (city),36.7515,-76.0530,0;MD,Somerset,38.2041,-75.6936,z9
 Princess Anne Plaza|VA,Virginia Beach (city),36.8318,-76.0897,0
 Princess Estates|FL,Hillsborough,27.8438,-82.1434,0
 Princess Park|FL,Hillsborough,27.9768,-82.4824,0

@@ -58,7 +58,7 @@ Byrneville|FL,Escambia,30.9663,-87.3269,0;IN,Harrison,38.3276,-86.0436,0
 Byrnsville|PA,Columbia,40.7965,-76.3391,0
 Byromtown|PA,Forest,41.5242,-79.0503,0
 Byromville|GA,Dooly,32.2021,-83.9085,8
-Byron|AR,Fulton,36.3226,-91.9577,0;CA,Contra Costa,37.8671,-121.6380,12;GA,Peach,32.6538,-83.7596,13;IL,Ogle,42.1270,-89.2557,12;IN,LaPorte,41.6562,-86.6247,0;IN,Parke,39.9037,-87.1056,0;ME,Oxford,44.7220,-70.6306,0;MI,Shiawassee,42.8228,-83.9444,9;MN,Olmsted,44.0327,-92.6455,13;MO,Osage,38.3353,-91.7107,0;NE,Thayer,40.0039,-97.7689,6;NY,Genesee,43.0798,-78.0639,0;OH,Greene,39.7862,-83.9808,0;OK,Alfalfa,36.9020,-98.2940,5;VA,Bland,37.2337,-81.1365,0;WA,Yakima,46.1879,-119.8745,0;WI,Fond du Lac,43.6522,-88.4509,0;WY,Big Horn,44.7963,-108.5065,9
+Byron|AR,Fulton,36.3226,-91.9577,0;CA,Contra Costa,37.8671,-121.6380,12;GA,Peach,32.6538,-83.7596,13;IL,Ogle,42.1270,-89.2557,12;IN,LaPorte,41.6562,-86.6247,0;IN,Parke,39.9037,-87.1056,0;ME,Oxford,44.7220,-70.6306,0;MI,Shiawassee,42.8228,-83.9444,9;MN,Olmsted,44.0327,-92.6455,13;MO,Osage,38.3353,-91.7107,0;NE,Thayer,40.0039,-97.7689,6;NY,Genesee,43.0798,-78.0639,0;OH,Greene,39.7862,-83.9808,0;OK,Alfalfa,36.9020,-98.2940,5;VA,Bland,37.2337,-81.1365,0;WA,Yakima,46.1879,-119.8745,0;WI,Fond du Lac,43.6522,-88.4509,0;WY,Big Horn,44.7963,-108.5065,9;GA,Peach,32.6545,-83.7595,z9
 Byron Center|MI,Kent,42.8123,-85.7228,12
 Byron Hills Estates|IL,Ogle,42.1414,-89.2698,0
 Byron Terrace|SC,Spartanburg,34.9140,-81.9768,0
@@ -76,3 +76,4 @@ BYU Hawaii|HI,,21.6421,-157.9266,y11,Brigham Young University-Hawaii
 BYU Hawaii Campus|HI,,21.6421,-157.9266,y11,Brigham Young University-Hawaii
 Byzantine Catholic Seminary of Saints Cyril and Methodius|PA,Allegheny,40.4844,-80.0158,y8
 Bynum Mill Village|NC,Chatham,35.7738,-79.1423,z9
+Byers Station|PA,Chester,40.0802,-75.6746,z9

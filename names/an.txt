@@ -67,7 +67,7 @@ Andalucia|FL,Hillsborough,27.7763,-82.4324,0
 Andalusia|AL,Covington,31.3085,-86.4833,13;AZ,Maricopa,33.5695,-111.8701,0;FL,Flagler,29.5000,-81.4848,0;IL,Rock Island,41.4392,-90.7176,10;PA,Bucks,40.0696,-74.9713,9
 Anden at the Woods|VA,Prince William,38.5857,-77.3103,0
 Ander|TX,Goliad,28.8578,-97.3422,0
-Anderson|AL,Cherokee,34.1954,-85.7366,0;AL,Etowah,34.0712,-85.9214,0;AL,Lauderdale,34.9284,-87.2664,8;AR,Pike,34.1598,-93.5044,x;AR,Scott,34.9123,-94.1216,0;CA,Shasta,40.4482,-122.2978,13;IA,Fremont,40.8014,-95.6042,8;ID,Franklin,42.0205,-111.9569,0;IL,Cass,39.9823,-90.1590,0;IL,Macoupin,39.3439,-89.8451,0;IN,Madison,40.1053,-85.6803,16;KY,Logan,37.0181,-86.7997,0;KY,Todd,36.6959,-87.1703,0;LA,Bienville,32.2671,-93.1766,0;MI,Livingston,42.4709,-84.0061,0;MO,McDonald,36.6506,-94.4436,11;MS,Madison,32.5593,-90.2451,0;MT,Roosevelt,48.3456,-104.9325,0;NC,Caswell,36.2671,-79.3453,0;NJ,Warren,40.7707,-74.9191,9;NV,Elko,41.4671,-116.1020,x;NY,Sullivan,41.9031,-74.7068,0;OH,Ashtabula,41.7389,-80.6223,x;OH,Erie,41.3889,-82.5291,0;OH,Ross,39.3609,-83.0705,0;OK,Lincoln,35.8264,-96.9903,0;OK,Pottawatomie,35.0873,-96.9845,0;PA,Clearfield,41.0584,-78.6606,0;PA,Mifflin,40.5398,-77.6455,0;SC,Anderson,34.5034,-82.6501,15;SD,Minnehaha,43.5194,-96.6142,9;TN,Coffee,35.3776,-86.1797,0;TN,Franklin,34.9940,-85.9030,0;TN,Overton,36.1728,-85.2347,0;TN,Sullivan,36.5404,-82.3213,0;TX,Grimes,30.4871,-95.9869,8;WI,Rock,42.7170,-89.0168,0;WV,Preston,39.3901,-79.7195,0
+Anderson|AL,Cherokee,34.1954,-85.7366,0;AL,Etowah,34.0712,-85.9214,0;AL,Lauderdale,34.9284,-87.2664,8;AR,Pike,34.1598,-93.5044,x;AR,Scott,34.9123,-94.1216,0;CA,Shasta,40.4482,-122.2978,13;IA,Fremont,40.8014,-95.6042,8;ID,Franklin,42.0205,-111.9569,0;IL,Cass,39.9823,-90.1590,0;IL,Macoupin,39.3439,-89.8451,0;IN,Madison,40.1053,-85.6803,16;KY,Logan,37.0181,-86.7997,0;KY,Todd,36.6959,-87.1703,0;LA,Bienville,32.2671,-93.1766,0;MI,Livingston,42.4709,-84.0061,0;MO,McDonald,36.6506,-94.4436,11;MS,Madison,32.5593,-90.2451,0;MT,Roosevelt,48.3456,-104.9325,0;NC,Caswell,36.2671,-79.3453,0;NJ,Warren,40.7707,-74.9191,9;NV,Elko,41.4671,-116.1020,x;NY,Sullivan,41.9031,-74.7068,0;OH,Ashtabula,41.7389,-80.6223,x;OH,Erie,41.3889,-82.5291,0;OH,Ross,39.3609,-83.0705,0;OK,Lincoln,35.8264,-96.9903,0;OK,Pottawatomie,35.0873,-96.9845,0;PA,Clearfield,41.0584,-78.6606,0;PA,Mifflin,40.5398,-77.6455,0;SC,Anderson,34.5034,-82.6501,15;SD,Minnehaha,43.5194,-96.6142,9;TN,Coffee,35.3776,-86.1797,0;TN,Franklin,34.9940,-85.9030,0;TN,Overton,36.1728,-85.2347,0;TN,Sullivan,36.5404,-82.3213,0;TX,Grimes,30.4871,-95.9869,8;WI,Rock,42.7170,-89.0168,0;WV,Preston,39.3901,-79.7195,0;SC,Anderson,34.5001,-82.6475,z9;TX,Grimes,30.4841,-95.9858,z9
 Anderson Acres|GA,Newton,33.5390,-83.8493,0
 Anderson Bayview|MI,Iosco,44.2367,-83.5453,0
 Anderson City|GA,Worth,31.3716,-83.8546,0;KY,Anderson,38.0073,-85.0258,0
@@ -285,7 +285,7 @@ Annemessix Towne|MD,Somerset,38.0390,-75.7788,x
 Annes Delight|MD,Harford,39.4271,-76.3472,0
 Annesdale Park|TN,Shelby,35.1315,-90.0190,0
 Annesdale-Snowden|TN,Shelby,35.1256,-90.0179,0
-Anneslie|MD,Baltimore,39.3759,-76.6044,0
+Anneslie|MD,Baltimore,39.3759,-76.6044,0;MD,Baltimore,39.3784,-76.6015,z9
 Anness|KS,Sedgwick,37.4820,-97.7287,0
 Anneta|KY,Grayson,37.3709,-86.2453,0
 Annetta|TX,Parker,32.7093,-97.6761,12
@@ -307,7 +307,7 @@ Annisville|PA,Butler,41.0826,-79.7970,0
 Annona|TX,Red River,33.5807,-94.9155,8
 Annover|AR,Cleveland,33.7734,-91.9932,x
 Annsville|NY,Westchester,41.3076,-73.9279,0
-Annville|KY,Jackson,37.3193,-83.9705,12;PA,Lebanon,40.3295,-76.5152,10
+Annville|KY,Jackson,37.3193,-83.9705,12;PA,Lebanon,40.3295,-76.5152,10;PA,Lebanon,40.3284,-76.5158,z9
 Ano|KY,Pulaski,37.1134,-84.3363,0
 Anoka|IN,Cass,40.7220,-86.2825,7;MN,Anoka,45.1977,-93.3872,14;NE,Boyd,42.9469,-98.8309,3
 Anoka County|MN,,45.273,-93.246,c
@@ -329,7 +329,7 @@ Ansley Brook|GA,Gwinnett,33.9048,-84.0582,0
 Ansley Forest|GA,Cherokee,34.0882,-84.4944,0
 Ansley Heights|NC,Watauga,36.1382,-81.7129,0
 Ansley Mill|GA,McDuffie,33.5196,-82.4135,0
-Ansley Park|FL,Hillsborough,28.0277,-82.5143,0;GA,Clarke,33.9104,-83.3460,0;GA,Douglas,33.7990,-84.6602,0;GA,Fulton,33.7932,-84.3808,0;SC,Aiken,33.5321,-81.6843,0
+Ansley Park|FL,Hillsborough,28.0277,-82.5143,0;GA,Clarke,33.9104,-83.3460,0;GA,Douglas,33.7990,-84.6602,0;GA,Fulton,33.7932,-84.3808,0;SC,Aiken,33.5321,-81.6843,0;GA,Fulton,33.7958,-84.3792,z9
 Ansley Place|TX,Brewster,30.2435,-103.1385,0
 Ansley Pointe|GA,Clayton,33.5190,-84.4138,0
 Ansley Terrace|FL,Hillsborough,28.0591,-82.1715,0
@@ -458,3 +458,7 @@ Antioch College|OH,Greene,39.7998,-83.8881,y8
 Ana G. Mendez University|FL,Orange,28.4822,-81.3084,y13
 Ancram Hamlet|NY,Columbia,42.0521,-73.6369,z9
 Angelica Park Circle|NY,Allegany,42.3068,-78.0131,z9
+Andrews Bridge|PA,Chester,39.8710,-76.0052,z9
+Anderson College|SC,Anderson,34.5137,-82.6382,z9
+Anderson Downtown|SC,Anderson,34.5039,-82.6500,z9
+Angelo Heights|TX,Tom Green,31.4553,-100.4561,z9

@@ -125,3 +125,24 @@ dialog .body { overflow: auto; padding: 0 16px calc(20px + env(safe-area-inset-b
 @media (forced-colors: active) { .segs i:nth-child(odd), .grip i, #busy::after { forced-color-adjust: none; background: CanvasText; } .grip { background: Canvas; } .grip i, #busy::after { background: Highlight; } .dot, .pin svg { forced-color-adjust: none; } #here, #me.on, .acts .main, #card .more .row button:first-child, #facts nav button[aria-pressed=true], #list nav button[aria-pressed=true] { forced-color-adjust: none; background: Highlight; color: HighlightText; } #years button[aria-current=true] { outline: 2px solid Highlight; } dialog, #say { border: 2px solid CanvasText; } }
 
 #card .row.stick { position: sticky; bottom: 0; z-index: 1; margin: 4px 0 -12px; padding: 8px 0 12px; background: var(--paper); } #card .more .row.stick { margin-bottom: -4px; }
+
+/* my places: larger text and buttons than the rest of the page */
+textarea { font: inherit; color: inherit; }
+#mine, #card.mine { font-size: 1.1875rem; line-height: 1.42; } #mine h2, #card.mine h2 { font-size: 1.375rem; } #mine h2:focus { outline: none; box-shadow: none; }
+#mine button:not(.x) { min-height: 56px; padding: 8px 16px 5px; font-weight: 650; line-height: 1.25; } #mine .main { background: var(--ink); color: var(--paper); }
+#mine .body > p { margin: 0 0 14px; } #mine .body > .lead { font-weight: 700; margin: 4px 0 8px; } #mine .found .lead { font-weight: 700; margin: 0 0 8px; } #mine .fine, #card.mine .fine { color: var(--soft); }
+#mine .bad, #mine .warn { border-left: 5px solid var(--line); padding: 2px 0 0 12px; } #mine .bad { border-color: var(--road); font-weight: 650; }
+#mine .kinds button, #mine .spot { display: block; width: 100%; text-align: left; margin-bottom: 8px; } #mine .kinds { margin-bottom: 14px; }
+#mine .item { display: flex; gap: 8px; margin-bottom: 8px; } #mine .item > .spot { flex: 1; min-width: 0; margin: 0; } #mine .item > :nth-child(2) { flex: none; }
+#mine .spot span { display: block; font-weight: 400; } #mine q { display: block; font-weight: 400; overflow-wrap: anywhere; quotes: "“" "”"; } #mine .spot q { margin-top: 2px; }
+#mine .field { display: block; margin-bottom: 14px; } #mine .field span { display: block; font-weight: 650; margin-bottom: 3px; } #mine .two { display: flex; gap: 12px; } #mine .two .field { flex: 1; min-width: 0; }
+#mine input, #mine textarea { display: block; width: 100%; min-height: 56px; font-size: 1.25rem; line-height: 1.35; border: 1.5px solid var(--line); border-radius: 3px; padding: 10px 12px 7px; background: var(--paper); -webkit-appearance: none; appearance: none; } #mine textarea { resize: vertical; } #mine ::placeholder { color: var(--soft); opacity: 1; }
+#mine .row { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 16px; } #mine .row button { flex: 1 1 auto; }
+#mine .check { width: 100%; text-align: left; margin-bottom: 8px; align-items: flex-start; } #mine .check i { width: 24px; height: 24px; margin-top: 0; } #mine .check[aria-pressed=true] i::after { left: 7px; top: 1px; width: 7px; height: 14px; } #mine .check span { min-width: 0; }
+#card.mine .row button { min-height: 52px; } #card.mine .ask { font-weight: 700; } #card.mine blockquote { margin: 8px 0 0; padding-left: 12px; border-left: 4px solid var(--line); white-space: pre-line; overflow-wrap: anywhere; }
+#list .mineb { display: block; width: calc(100% - 32px); margin: 0 16px 12px; text-align: left; min-height: 52px; font-weight: 650; flex: none; }
+.low:has(#card.mine:not([hidden])) .left { display: none; } /* one thing at a time: the map buttons come back when the card is closed */
+#mine .pages { display: flex; flex-direction: column; gap: 14px; margin-bottom: 14px; } #mine .pages img { display: block; width: 100%; height: auto; border: 1px solid var(--line); }
+#paper { display: none; } @page { size: letter; margin: 0; }
+@media print { html, body { height: auto; overflow: visible; background: #fff; } main, dialog, .nojs { display: none !important; } #paper { display: block; } #paper div { position: relative; width: 8in; height: 10in; margin: .5in auto 0; break-inside: avoid; } #paper div + div { break-before: page; } #paper img { display: block; width: 100%; height: 100%; }
+  #paper i { position: absolute; width: .16in; height: .16in; border: 0 solid #888; } #paper i:nth-of-type(1) { left: -.16in; top: -.16in; border-width: 0 1px 1px 0; } #paper i:nth-of-type(2) { right: -.16in; top: -.16in; border-width: 0 0 1px 1px; } #paper i:nth-of-type(3) { left: -.16in; bottom: -.16in; border-width: 1px 1px 0 0; } #paper i:nth-of-type(4) { right: -.16in; bottom: -.16in; border-width: 1px 0 0 1px; } }

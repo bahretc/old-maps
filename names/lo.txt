@@ -165,7 +165,7 @@ Locust Dale|VA,Madison,38.3362,-78.1269,0
 Locust Fork|AL,Blount,33.9076,-86.6153,10;OH,Washington,39.4370,-81.5168,0
 Locust Gap|PA,Northumberland,40.7718,-76.4413,7
 Locust Green|VA,Hanover,37.6654,-77.2616,0
-Locust Grove|AR,Independence,35.7209,-91.7385,0;GA,Henry,33.3459,-84.1091,14;IL,Franklin,37.8703,-88.7353,x;IN,Wayne,39.7695,-84.8519,0;KY,Calloway,36.5549,-88.2823,x;KY,Clark,37.9345,-84.3185,0;KY,Marshall,36.9645,-88.2991,x;KY,Pendleton,38.6373,-84.4880,0;KY,Simpson,36.7779,-86.7163,x;MD,Allegany,39.6754,-78.7878,0;MD,Frederick,39.5690,-77.3917,0;MD,Garrett,39.6534,-79.4595,0;MD,Kent,39.3304,-75.9461,0;MD,Talbot,38.6682,-76.0872,0;MD,Washington,39.4484,-77.6647,0;MS,Union,34.5032,-88.9473,0;NJ,Camden,39.8921,-74.9549,0;NY,Lewis,43.5634,-75.3743,0;NY,Nassau,40.8101,-73.5021,0;OH,Adams,38.9884,-83.3780,0;OH,Licking,40.0028,-82.4377,0;OH,Mahoning,40.9439,-80.7640,0;OK,Mayes,36.2001,-95.1677,10;OR,Sherman,45.5987,-120.7889,0;PA,Centre,40.8192,-77.5811,0;PA,Lancaster,40.0801,-76.6591,0;PA,Snyder,40.6745,-76.9472,0;PA,York,39.9618,-76.6305,0;TN,Dyer,36.1742,-89.2570,0;TX,Lipscomb,36.1142,-100.3668,0;UT,Salt Lake,40.6699,-111.8302,0;VA,Charlottesville (city),38.0390,-78.4586,0;VA,Chesterfield,37.3226,-77.4333,0;VA,King and Queen,37.7235,-77.0077,0;VA,Shenandoah,38.7090,-78.6480,8;VA,Shenandoah,38.7090,-78.6483,0
+Locust Grove|AR,Independence,35.7209,-91.7385,0;GA,Henry,33.3459,-84.1091,14;IL,Franklin,37.8703,-88.7353,x;IN,Wayne,39.7695,-84.8519,0;KY,Calloway,36.5549,-88.2823,x;KY,Clark,37.9345,-84.3185,0;KY,Marshall,36.9645,-88.2991,x;KY,Pendleton,38.6373,-84.4880,0;KY,Simpson,36.7779,-86.7163,x;MD,Allegany,39.6754,-78.7878,0;MD,Frederick,39.5690,-77.3917,0;MD,Garrett,39.6534,-79.4595,0;MD,Kent,39.3304,-75.9461,0;MD,Talbot,38.6682,-76.0872,0;MD,Washington,39.4484,-77.6647,0;MS,Union,34.5032,-88.9473,0;NJ,Camden,39.8921,-74.9549,0;NY,Lewis,43.5634,-75.3743,0;NY,Nassau,40.8101,-73.5021,0;OH,Adams,38.9884,-83.3780,0;OH,Licking,40.0028,-82.4377,0;OH,Mahoning,40.9439,-80.7640,0;OK,Mayes,36.2001,-95.1677,10;OR,Sherman,45.5987,-120.7889,0;PA,Centre,40.8192,-77.5811,0;PA,Lancaster,40.0801,-76.6591,0;PA,Snyder,40.6745,-76.9472,0;PA,York,39.9618,-76.6305,0;TN,Dyer,36.1742,-89.2570,0;TX,Lipscomb,36.1142,-100.3668,0;UT,Salt Lake,40.6699,-111.8302,0;VA,Charlottesville (city),38.0390,-78.4586,0;VA,Chesterfield,37.3226,-77.4333,0;VA,King and Queen,37.7235,-77.0077,0;VA,Shenandoah,38.7090,-78.6480,8;VA,Shenandoah,38.7090,-78.6483,0;GA,Henry,33.3482,-84.1104,z9
 Locust Grove Beach|MD,Calvert,38.6526,-76.5280,0
 Locust Grove Park|VA,Salem (city),37.3010,-80.0517,0
 Locust Hill|KY,Breckinridge,37.7278,-86.3566,0;MD,Baltimore,39.5021,-76.5183,0;MO,Knox,40.0259,-92.2757,0;NC,Caswell,36.3626,-79.4461,0;PA,Fayette,39.7545,-79.8692,0;SC,Greenville,35.0179,-82.3837,0;VA,Middlesex,37.5993,-76.5111,0;VA,Prince William,38.6537,-77.4911,x;VA,Wythe,36.9585,-80.9151,0
@@ -182,7 +182,7 @@ Locust Manor|MD,Howard,39.2012,-76.7933,0;NJ,Ocean,40.0501,-74.2324,0;NY,Queens,
 Locust Mount|TN,Washington,36.3404,-82.5763,0;VA,Accomack,37.6104,-75.6997,8
 Locust Neck Heights|MD,Carroll,39.6290,-77.0478,0
 Locust Park|MD,Howard,39.2112,-76.8250,0
-Locust Point|IN,Harrison,38.1712,-85.9077,0;NY,Bronx,40.8159,-73.8021,0;OH,Ottawa,41.5884,-83.0938,0;PA,Cumberland,40.1973,-77.0639,0
+Locust Point|IN,Harrison,38.1712,-85.9077,0;NY,Bronx,40.8159,-73.8021,0;OH,Ottawa,41.5884,-83.0938,0;PA,Cumberland,40.1973,-77.0639,0;MD,Baltimore (city),39.2711,-76.5938,z9
 Locust Ridge|LA,Tensas,31.8765,-91.3418,0;MD,Howard,39.2690,-76.9191,0;OH,Brown,38.9920,-84.0072,0
 Locust Ridge Manor|PA,Dauphin,40.2890,-76.8264,0
 Locust Run|PA,Juniata,40.5548,-77.2728,0
@@ -382,7 +382,7 @@ Lompoc|CA,Santa Barbara,34.6392,-120.4579,15
 Lompoc Village|CA,Santa Barbara,34.6403,-120.4688,0
 Lon|MO,Webster,37.1837,-93.0593,0;NM,Lincoln,34.1501,-105.1239,0
 Lona Beach|WA,Island,48.2043,-122.4465,0
-Lonaconing|MD,Allegany,39.5659,-78.9803,10
+Lonaconing|MD,Allegany,39.5659,-78.9803,10;MD,Allegany,39.5697,-78.9790,z9
 Lonas Addition|TN,Blount,35.7404,-83.9841,0
 London|AL,Conecuh,31.2977,-87.0878,0;AL,Montgomery,32.2732,-86.0502,0;AR,Pope,35.3290,-93.2530,10;CA,Tulare,36.4761,-119.4432,9;IN,Shelby,39.6256,-85.9203,8;KY,Laurel,37.1290,-84.0833,13;MI,Monroe,42.0200,-83.6133,0;MN,Freeborn,43.5261,-93.0627,0;MN,Lake,47.2027,-91.5696,0;MO,Atchison,40.4450,-95.2350,0;OH,Madison,39.8864,-83.4483,13;OH,Richland,40.9103,-82.6293,0;OR,Lane,43.6346,-123.0929,0;PA,Mercer,41.1437,-80.1487,0;TN,Cocke,35.8698,-83.0021,0;TX,Kimble,30.6768,-99.5765,0;TX,Rusk,32.2310,-94.9444,0;WI,Dane,43.0478,-89.0129,0;WV,Kanawha,38.1945,-81.3687,0
 London Bridge|VA,Virginia Beach (city),36.8418,-76.0497,0
@@ -468,7 +468,7 @@ Long Branch|FL,Hamilton,30.3727,-82.6932,0;GA,Grady,30.8980,-84.2060,0;IL,Mason,
 Long Branch Estates|SC,Charleston,32.7977,-80.0540,0
 Long Bridge|LA,Avoyelles,31.0141,-92.0185,0;LA,Lafayette,30.2399,-91.9660,0;NJ,Warren,40.9201,-74.8402,0;NY,Onondaga,42.9803,-76.4460,0
 Long Brook|PA,Sullivan,41.3709,-76.4852,0
-Long Cane|GA,Troup,32.9565,-85.1408,0;SC,Abbeville,34.1485,-82.3323,x
+Long Cane|GA,Troup,32.9565,-85.1408,0;SC,Abbeville,34.1485,-82.3323,x;GA,Troup,32.9602,-85.1345,z9
 Long Corner|MD,Howard,39.3340,-77.1553,0
 Long County|GA,,31.753,-81.746,c
 Long Cove|ME,Knox,43.9901,-69.2045,0
@@ -977,7 +977,7 @@ Louisburg|KS,Miami,38.6195,-94.6808,12;MN,Lac qui Parle,45.1661,-96.1712,5;MO,Da
 Louise|AR,Crittenden,35.0765,-90.2937,0;FL,Alachua,29.8375,-82.2312,0;GA,Troup,33.0840,-84.9358,0;IA,Black Hawk,42.3600,-92.2988,0;MS,Humphreys,32.9824,-90.5887,7;TN,Montgomery,36.3709,-87.3992,0;TX,Wharton,29.1114,-96.4033,12;WV,Brooke,40.3040,-80.5653,0
 Louise Heights|TN,Montgomery,36.5620,-87.4175,0
 Louisiana|MO,Pike,39.4489,-91.0515,12
-Louisville|AL,Barbour,31.7835,-85.5558,9;CO,Boulder,39.9778,-105.1319,14;GA,Jefferson,33.0015,-82.4112,11;IL,Clay,38.7723,-88.5025,10;KS,Pottawatomie,39.2503,-96.3147,7;KY,Jefferson,38.2542,-85.7594,19;LA,Ascension,30.2249,-91.0009,x;MD,Carroll,39.4487,-76.9239,0;MO,Chariton,39.2425,-92.8438,0;MO,Lincoln,39.1998,-91.1746,0;MS,Winston,33.1237,-89.0551,13;MT,Jefferson,46.5627,-111.7958,0;NE,Cass,40.9978,-96.1622,10;NY,St. Lawrence,44.8975,-75.0158,0;OH,Adams,38.9928,-83.4644,0;OH,Stark,40.8373,-81.2596,13;TN,Blount,35.8217,-84.0480,12
+Louisville|AL,Barbour,31.7835,-85.5558,9;CO,Boulder,39.9778,-105.1319,14;GA,Jefferson,33.0015,-82.4112,11;IL,Clay,38.7723,-88.5025,10;KS,Pottawatomie,39.2503,-96.3147,7;KY,Jefferson,38.2542,-85.7594,19;LA,Ascension,30.2249,-91.0009,x;MD,Carroll,39.4487,-76.9239,0;MO,Chariton,39.2425,-92.8438,0;MO,Lincoln,39.1998,-91.1746,0;MS,Winston,33.1237,-89.0551,13;MT,Jefferson,46.5627,-111.7958,0;NE,Cass,40.9978,-96.1622,10;NY,St. Lawrence,44.8975,-75.0158,0;OH,Adams,38.9928,-83.4644,0;OH,Stark,40.8373,-81.2596,13;TN,Blount,35.8217,-84.0480,12;GA,Jefferson,32.9996,-82.4095,z9
 Louisville Corner|NY,St. Lawrence,44.9092,-75.0283,0
 Louisville/Jefferson County metro government (balance)|KY,Jefferson,38.1663,-85.6486,0
 Lounsberry|NY,Tioga,42.0581,-76.3358,0
@@ -1365,3 +1365,10 @@ Lowertown|NY,Niagara,43.1798,-78.6781,z9
 Lowville & Beaver River Railroad|NY,Lewis,43.8606,-75.4369,z9
 Long Marsh Run|VA,Clarke,39.1611,-77.9150,z9
 Lower Basin|VA,Lynchburg (city),37.4178,-79.1437,z9
+Longview-Huntley Hills|GA,DeKalb,33.9089,-84.3028,z9
+Lower Avenue A|GA,Floyd,34.2594,-85.1733,z9
+Loft|MD,Baltimore (city),39.2884,-76.6216,z9
+Long Green Valley|MD,Baltimore,39.4764,-76.4894,z9
+Lower Deer Creek Valley|MD,Harford,39.6080,-76.1423,z9
+Logans Ferry Powder Works|PA,Allegheny,40.5382,-79.7648,z9
+Lost Bayou|TX,Galveston,29.2995,-94.7852,z9

@@ -59,7 +59,7 @@ Eckhart Junction|MD,Allegany,39.6709,-78.7884,0
 Eckhart Mines|MD,Allegany,39.6526,-78.8970,10
 Eckington|DC,District of Columbia,38.9126,-77.0091,0
 Eckland|FL,Hillsborough,27.9933,-82.4456,0
-Eckley|CA,Contra Costa,38.0538,-122.2027,0;CO,Yuma,40.1139,-102.4908,8;OH,Carroll,40.6212,-81.0231,0;OH,Fulton,41.5637,-84.2494,0;OR,Curry,42.8387,-124.1845,x;PA,Luzerne,40.9934,-75.8624,0
+Eckley|CA,Contra Costa,38.0538,-122.2027,0;CO,Yuma,40.1139,-102.4908,8;OH,Carroll,40.6212,-81.0231,0;OH,Fulton,41.5637,-84.2494,0;OR,Curry,42.8387,-124.1845,x;PA,Luzerne,40.9934,-75.8624,0;PA,Luzerne,40.9934,-75.8622,z9
 Eckman|ND,Bottineau,48.6581,-101.0579,0;WV,McDowell,37.4046,-81.4643,0
 Eckmansville|OH,Adams,38.8659,-83.6427,0
 Eckville|PA,Berks,40.6329,-75.9527,0
@@ -69,7 +69,7 @@ Eclipse|TX,Jasper,30.7527,-93.9780,0;VA,Suffolk (city),36.9171,-76.4886,0
 EcoVillage of Loudoun County|VA,Loudoun,39.2672,-77.5810,0
 Ecole Champlain|VT,Addison,44.2417,-73.2965,0
 Econfina|FL,Bay,30.4121,-85.5358,0;FL,Taylor,30.1316,-83.8649,0
-Economy|AR,Pope,35.3001,-92.8929,0;IN,Wayne,39.9781,-85.0880,7;MO,Macon,39.8892,-92.4207,0;PA,Beaver,40.6001,-80.2248,13;TN,Hardin,35.2292,-88.1925,x
+Economy|AR,Pope,35.3001,-92.8929,0;IN,Wayne,39.9781,-85.0880,7;MO,Macon,39.8892,-92.4207,0;PA,Beaver,40.6001,-80.2248,13;TN,Hardin,35.2292,-88.1925,x;PA,Beaver,40.5961,-80.2317,z9
 Econtuchka|OK,Pottawatomie,35.4056,-96.7889,0
 Ecorse|MI,Wayne,42.2445,-83.1458,13
 Ecru|MS,Pontotoc,34.3532,-89.0231,10

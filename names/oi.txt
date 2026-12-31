@@ -18,3 +18,6 @@ Oilville|VA,Goochland,37.7040,-77.7853,0;WV,Logan,37.7279,-82.0371,0
 Oine|NC,Warren,36.4835,-78.2306,0
 Oit Ihuk|AZ,Pima,32.3156,-112.2457,0
 OIT|OR,Klamath,42.2572,-121.7852,y13,Oregon Institute of Technology
+Oil City Downtown|PA,Venango,41.4355,-79.7085,z9
+Oil City North Side|PA,Venango,41.4350,-79.7123,z9
+Oil City South Side|PA,Venango,41.4227,-79.7176,z9

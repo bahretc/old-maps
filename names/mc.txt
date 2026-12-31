@@ -127,7 +127,7 @@ McClelland|AR,Woodruff,35.1043,-91.4068,0;IA,Pottawattamie,41.3294,-95.6839,7;TX
 McClellands|CO,Larimer,40.5280,-105.0808,0
 McClellandtown|PA,Fayette,39.8870,-79.8667,0
 McClellandville|DE,New Castle,39.7096,-75.7769,0
-McClellanville|SC,Charleston,33.0882,-79.4612,9
+McClellanville|SC,Charleston,33.0882,-79.4612,9;SC,Charleston,33.0859,-79.4620,z9
 McClendons Corner|AR,Mississippi,35.5401,-90.2315,0
 McClenney Estates|GA,Fayette,33.5168,-84.5141,0
 McClenney Tract|CA,Tulare,35.8220,-118.6478,9
@@ -166,13 +166,13 @@ McCondy|MS,Chickasaw,33.8223,-88.8426,0
 McCone City|MT,McCone,48.0375,-106.4145,x
 McCone County|MT,,47.645,-105.795,c
 McConnel Place|CA,El Dorado,38.7968,-120.4480,0
-McConnell|IL,Stephenson,42.4345,-89.7315,0;NC,Beaufort,35.4579,-77.0197,0;NC,Moore,35.4643,-79.5092,0;TN,Obion,36.4228,-88.8517,0;VA,Scott,36.7312,-82.4802,0;VA,Washington,36.7196,-81.9437,0;WV,Logan,37.8257,-81.9668,8
+McConnell|IL,Stephenson,42.4345,-89.7315,0;NC,Beaufort,35.4579,-77.0197,0;NC,Moore,35.4643,-79.5092,0;TN,Obion,36.4228,-88.8517,0;VA,Scott,36.7312,-82.4802,0;VA,Washington,36.7196,-81.9437,0;WV,Logan,37.8257,-81.9668,8;GA,Franklin,34.3668,-83.3534,z9
 McConnell AFB|KS,Sedgwick,37.6344,-97.2585,11
 McConnell Mill|VA,Scott,36.6965,-82.4493,0
 McConnells|SC,York,34.8687,-81.2276,8
 McConnells Mill|PA,Lawrence,40.9528,-80.1701,0
 McConnells Mills|PA,Washington,40.2526,-80.2489,0
-McConnellsburg|PA,Fulton,39.9326,-77.9989,10
+McConnellsburg|PA,Fulton,39.9326,-77.9989,10;PA,Fulton,39.9323,-77.9988,z9
 McConnellstown|PA,Huntingdon,40.4526,-78.0817,11
 McConnellsville|NY,Oneida,43.2731,-75.6941,0
 McConnelsville|OH,Morgan,39.6487,-81.8532,11
@@ -297,7 +297,7 @@ McDonogh|MD,Baltimore,39.3912,-76.7644,0
 McDonogh Manor|MD,Baltimore,39.3770,-76.8094,0
 McDonogh Park|MD,Baltimore,39.3773,-76.7914,0
 McDonoghville|LA,Jefferson,29.9258,-90.0462,0
-McDonough|DE,New Castle,39.4915,-75.6497,0;GA,Henry,33.4473,-84.1469,15;NY,Chenango,42.4984,-75.7680,0
+McDonough|DE,New Castle,39.4915,-75.6497,0;GA,Henry,33.4473,-84.1469,15;NY,Chenango,42.4984,-75.7680,0;GA,Henry,33.4401,-84.1443,z9
 McDonough County|IL,,40.456,-90.678,c
 McDougal|AR,Clay,36.4401,-90.3915,7
 McDowell|AL,Sumter,32.5235,-87.9220,0;IL,Livingston,40.8306,-88.5851,0;KY,Floyd,37.4559,-82.7363,11;MO,Barry,36.8242,-93.7933,0;VA,Highland,38.3357,-79.4906,9;WV,McDowell,37.4029,-81.3804,0
@@ -517,7 +517,7 @@ McKinley Hill|PA,Fayette,39.7306,-79.9009,0
 McKinley Park|IL,Cook,41.8317,-87.6737,0
 McKinley Woods|OH,Wood,41.5312,-83.6608,0
 McKinleyville|CA,Humboldt,40.9465,-124.1006,14;MD,Kent,39.1146,-76.1819,0;TX,Houston,31.4616,-95.0977,x;WV,Brooke,40.2437,-80.5962,0
-McKinney|AR,Bradley,33.6368,-92.1790,0;AR,Cleveland,33.7784,-92.0474,x;AR,Miller,33.3890,-93.7955,0;GA,Upson,32.9260,-84.2919,0;KY,Lincoln,37.4526,-84.7591,8;PA,Franklin,40.1520,-77.6136,0;TX,Collin,33.1976,-96.6153,18
+McKinney|AR,Bradley,33.6368,-92.1790,0;AR,Cleveland,33.7784,-92.0474,x;AR,Miller,33.3890,-93.7955,0;GA,Upson,32.9260,-84.2919,0;KY,Lincoln,37.4526,-84.7591,8;PA,Franklin,40.1520,-77.6136,0;TX,Collin,33.1976,-96.6153,18;TX,Collin,33.1975,-96.6145,z9
 McKinney Acres|TX,Andrews,32.3019,-102.5290,10
 McKinney Cove|NC,Mitchell,36.0285,-82.1440,0
 McKinney Springs|TX,Brewster,29.3880,-103.0763,0
@@ -553,7 +553,7 @@ McLaughlin Crossroads|SC,Darlington,34.2232,-80.0581,0
 McLaurin|MS,Forrest,31.1680,-89.2173,0
 McLaurin Acres|NC,Scotland,34.7821,-79.4809,0
 McLaurin Heights|MS,Rankin,32.2832,-90.1090,0
-McLean|AR,Grant,34.3481,-92.6391,x;IL,McLean,40.3145,-89.1698,10;MI,Newaygo,43.3597,-85.9792,0;NE,Pierce,42.3856,-97.4687,5;NY,Tompkins,42.5520,-76.2910,7;OH,Fayette,39.4912,-83.3369,0;TN,Lewis,35.4729,-87.5861,x;TX,Gray,35.2325,-100.5999,9;VA,Fairfax,38.9343,-77.1775,14;WV,Barbour,39.0376,-79.9579,x
+McLean|AR,Grant,34.3481,-92.6391,x;IL,McLean,40.3145,-89.1698,10;MI,Newaygo,43.3597,-85.9792,0;NE,Pierce,42.3856,-97.4687,5;NY,Tompkins,42.5520,-76.2910,7;OH,Fayette,39.4912,-83.3369,0;TN,Lewis,35.4729,-87.5861,x;TX,Gray,35.2325,-100.5999,9;VA,Fairfax,38.9343,-77.1775,14;WV,Barbour,39.0376,-79.9579,x;TX,Gray,35.2321,-100.6010,z9
 McLean County|IL,,40.491,-88.847,c;KY,,37.529,-87.264,c;ND,,47.607,-101.322,c
 McLean Gardens|DC,District of Columbia,38.9373,-77.0753,0
 McLean Hamlet|VA,Fairfax,38.9398,-77.2189,0
@@ -727,3 +727,6 @@ MCTC|WV,Cabell,38.3926,-82.4582,y11,Mountwest Community and Technical College
 McCrorey Heights|NC,Mecklenburg,35.2484,-80.8507,z9
 McMillan Park Reservoir|DC,District of Columbia,38.9248,-77.0144,z9
 McKownville-Country Club Highlands|NY,Albany,42.6813,-73.8345,z9
+McCarty Subdivision|GA,Whitfield,34.7599,-84.9723,z9
+McLemore Cove|GA,Walker,34.7396,-85.3869,z9
+McKinstry's Mills|MD,Carroll,39.5343,-77.1697,z9

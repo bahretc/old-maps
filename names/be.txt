@@ -88,7 +88,7 @@ Beall Place|CA,Humboldt,40.0274,-123.8297,0
 Beall Springs|GA,Warren,33.3090,-82.7162,0
 Beallmount|MD,Montgomery,39.0601,-77.2741,0
 Bealls Mills|WV,Lewis,38.9684,-80.6112,0
-Beallsville|MD,Montgomery,39.1790,-77.4128,0;OH,Monroe,39.8484,-81.0368,8;PA,Washington,40.0654,-80.0237,9
+Beallsville|MD,Montgomery,39.1790,-77.4128,0;OH,Monroe,39.8484,-81.0368,8;PA,Washington,40.0654,-80.0237,9;PA,Washington,40.0650,-80.0227,z9
 Beallwoods|GA,Muscogee,32.5135,-84.9727,0
 Beals|KY,Henderson,37.8667,-87.4028,0;ME,Washington,44.5198,-67.6150,0;MT,Madison,45.7441,-111.8172,0;OH,Fairfield,39.8878,-82.7493,0
 Beals Mill|NJ,Cumberland,39.5287,-75.2657,0
@@ -136,7 +136,7 @@ Bear Creek Plantation|TX,Harris,29.8683,-95.7024,0
 Bear Creek Ranch|TX,Dallas,32.5625,-96.7625,9
 Bear Creek Springs|AR,Boone,36.2976,-93.1832,0
 Bear Creek Summer Home Area|ID,Boise,44.1666,-115.1940,0
-Bear Creek Village|MT,Flathead,48.0777,-113.9787,0;PA,Luzerne,41.1787,-75.7563,8;TX,Harris,29.8462,-95.6386,0
+Bear Creek Village|MT,Flathead,48.0777,-113.9787,0;PA,Luzerne,41.1787,-75.7563,8;TX,Harris,29.8462,-95.6386,0;PA,Luzerne,41.1835,-75.7552,z9
 Bear Dance|MT,Lake,47.9166,-114.0287,11
 Bear Den Junction|MO,Stone,36.7531,-93.4021,x
 Bear Flat|AZ,Gila,34.2931,-111.0676,7
@@ -242,7 +242,7 @@ Beaud|LA,Pointe Coupee,30.7069,-91.4934,0
 Beaudry|AR,Garland,34.7131,-92.9918,x
 Beaufont Hills|VA,Richmond (city),37.5115,-77.5080,0
 Beauford|MN,Blue Earth,44.0075,-93.9586,0
-Beaufort|MO,Franklin,38.4209,-91.1890,0;NC,Carteret,34.7182,-76.6638,12;NJ,Essex,40.8179,-74.3296,0;SC,Beaufort,32.4316,-80.6698,14;NC,Carteret,34.7116,-76.6676,z9
+Beaufort|MO,Franklin,38.4209,-91.1890,0;NC,Carteret,34.7182,-76.6638,12;NJ,Essex,40.8179,-74.3296,0;SC,Beaufort,32.4316,-80.6698,14;NC,Carteret,34.7116,-76.6676,z9;SC,Beaufort,32.4328,-80.6705,z9
 Beaufort County|NC,,35.487,-76.845,c;SC,,32.357,-80.692,c
 Beaufort Estates|VA,Chesterfield,37.5104,-77.5439,0
 Beaufort Farms|PA,Dauphin,40.3243,-76.8850,0
@@ -270,7 +270,7 @@ Beaux|NC,Wilkes,36.3407,-81.2306,x
 Beaux Arts Village|WA,King,47.5853,-122.1983,8
 Beauxart Gardens|TX,Jefferson,29.9608,-94.0349,9
 Beav-O-Rama|AR,Washington,36.1465,-94.0599,0
-Beaver|AR,Carroll,36.4737,-93.7674,6;IA,Boone,42.0383,-94.1422,6;KS,Barton,38.6403,-98.6670,12;KY,Floyd,37.3968,-82.6543,0;LA,Evangeline,30.7958,-92.5721,0;MA,Plymouth,42.0479,-70.9778,0;MI,Bay,43.7117,-84.0678,0;MI,Delta,45.9855,-87.1099,0;MN,Winona,44.1533,-92.0124,0;NV,Elko,41.0805,-115.5315,x;OH,Pike,39.0306,-82.8243,9;OK,Beaver,36.8161,-100.5199,10;OR,Tillamook,45.2768,-123.8265,8;PA,Beaver,40.6953,-80.3048,12;TN,Tipton,35.5026,-89.8109,0;UT,Beaver,38.2769,-112.6411,12;VA,Wythe,36.9404,-81.2740,0;WA,Clallam,48.0573,-124.3474,0;WI,Marinette,45.1375,-88.0179,0;WV,Nicholas,38.3284,-80.6654,0;WV,Raleigh,37.7476,-81.1423,11
+Beaver|AR,Carroll,36.4737,-93.7674,6;IA,Boone,42.0383,-94.1422,6;KS,Barton,38.6403,-98.6670,12;KY,Floyd,37.3968,-82.6543,0;LA,Evangeline,30.7958,-92.5721,0;MA,Plymouth,42.0479,-70.9778,0;MI,Bay,43.7117,-84.0678,0;MI,Delta,45.9855,-87.1099,0;MN,Winona,44.1533,-92.0124,0;NV,Elko,41.0805,-115.5315,x;OH,Pike,39.0306,-82.8243,9;OK,Beaver,36.8161,-100.5199,10;OR,Tillamook,45.2768,-123.8265,8;PA,Beaver,40.6953,-80.3048,12;TN,Tipton,35.5026,-89.8109,0;UT,Beaver,38.2769,-112.6411,12;VA,Wythe,36.9404,-81.2740,0;WA,Clallam,48.0573,-124.3474,0;WI,Marinette,45.1375,-88.0179,0;WV,Nicholas,38.3284,-80.6654,0;WV,Raleigh,37.7476,-81.1423,11;PA,Beaver,40.6947,-80.3072,z9
 Beaver Bay|MN,Lake,47.2577,-91.3004,7
 Beaver Bottom|KY,Pike,37.3148,-82.3604,0
 Beaver Brook|MA,Essex,42.5793,-70.9578,x;MA,Worcester,42.2640,-71.8287,0;PA,Luzerne,40.9181,-75.9894,0;WI,Washburn,45.7533,-91.8391,0
@@ -401,7 +401,7 @@ Beddington|ME,Washington,44.8481,-68.0620,0
 Bedell|NY,Delaware,42.1951,-74.5502,0
 Bedell Crossing|ME,York,43.1029,-70.6756,0
 Bedfield|OR,Klamath,42.1277,-121.4636,x
-Bedford|AL,Lamar,33.7959,-88.2070,0;IA,Taylor,40.6669,-94.7214,11;IL,Pike,39.5292,-90.5843,0;IN,Lawrence,38.8612,-86.4872,14;KY,Trimble,38.5926,-85.3177,9;LA,Madison,32.2410,-91.0151,0;MA,Middlesex,42.4906,-71.2762,0;MI,Calhoun,42.3953,-85.2322,0;MO,Livingston,39.6961,-93.3730,0;MT,Broadwater,46.3630,-111.5505,0;NC,Pitt,35.5579,-77.3836,0;NH,Hillsborough,42.9465,-71.5159,0;NY,Westchester,41.2043,-73.6437,11;OH,Cuyahoga,41.3931,-81.5365,14;PA,Bedford,40.0187,-78.5039,11;TN,Bedford,35.4637,-86.5736,0;TX,Tarrant,32.8440,-97.1431,16;VA,Bedford,37.3343,-79.5231,13;WA,Pacific,46.6612,-123.4679,0;WY,Lincoln,42.8994,-110.9333,12;NY,Kings,40.6830,-73.9485,z9;VA,Bedford,37.3376,-79.5213,z9
+Bedford|AL,Lamar,33.7959,-88.2070,0;IA,Taylor,40.6669,-94.7214,11;IL,Pike,39.5292,-90.5843,0;IN,Lawrence,38.8612,-86.4872,14;KY,Trimble,38.5926,-85.3177,9;LA,Madison,32.2410,-91.0151,0;MA,Middlesex,42.4906,-71.2762,0;MI,Calhoun,42.3953,-85.2322,0;MO,Livingston,39.6961,-93.3730,0;MT,Broadwater,46.3630,-111.5505,0;NC,Pitt,35.5579,-77.3836,0;NH,Hillsborough,42.9465,-71.5159,0;NY,Westchester,41.2043,-73.6437,11;OH,Cuyahoga,41.3931,-81.5365,14;PA,Bedford,40.0187,-78.5039,11;TN,Bedford,35.4637,-86.5736,0;TX,Tarrant,32.8440,-97.1431,16;VA,Bedford,37.3343,-79.5231,13;WA,Pacific,46.6612,-123.4679,0;WY,Lincoln,42.8994,-110.9333,12;NY,Kings,40.6830,-73.9485,z9;VA,Bedford,37.3376,-79.5213,z9;PA,Bedford,40.0177,-78.4966,z9
 Bedford Center|NY,Westchester,41.2201,-73.6582,0
 Bedford Corners|NY,Cattaraugus,42.0545,-78.3114,0;NY,Cattaraugus,42.0545,-78.3098,z9
 Bedford County|PA,,40.007,-78.490,c;TN,,35.514,-86.459,c;VA,,37.315,-79.524,c
@@ -655,7 +655,7 @@ Belfast Mills|VA,Russell,36.9798,-81.8398,0
 Belfield|LA,Calcasieu,30.3391,-93.2007,0;ND,Stark,46.8853,-103.1996,10
 Belfont|WV,Braxton,38.7037,-80.8629,0
 Belfonte|OK,Sequoyah,35.5443,-94.5549,12
-Belford|NJ,Monmouth,40.4259,-74.0868,10;PA,Clearfield,41.1281,-78.0831,0
+Belford|NJ,Monmouth,40.4259,-74.0868,10;PA,Clearfield,41.1281,-78.0831,0;TX,Williamson,30.6303,-97.6777,z9
 Belford Manor|DE,New Castle,39.7334,-75.6519,0
 Belforest|AL,Baldwin,30.6038,-87.8525,0
 Belfort|CA,Mono,38.4163,-119.2671,0;LA,East Baton Rouge,30.4657,-91.1543,0;NY,Lewis,43.9281,-75.3321,0;OH,Stark,40.8123,-81.2454,0
@@ -754,7 +754,7 @@ Bellaire Colonia|TX,Hidalgo,26.1284,-98.0092,0
 Bellaire Gardens|OH,Marion,40.6203,-83.1321,0
 Bellaire Junction|TX,Harris,29.7272,-95.4477,0
 Bellaire West|TX,Harris,29.6966,-95.5752,0
-Bellamy|AL,Sumter,32.4490,-88.1336,11;FL,Hillsborough,28.0884,-82.5601,0;LA,Washington,30.9160,-89.8242,x;MO,Vernon,37.6850,-94.1805,0;NC,Robeson,34.5857,-78.8875,0;OR,Lincoln,44.6957,-123.9471,x;TN,Montgomery,36.4878,-87.5781,x;VA,Gloucester,37.3979,-76.5725,0;VA,Scott,36.6609,-82.6757,0
+Bellamy|AL,Sumter,32.4490,-88.1336,11;FL,Hillsborough,28.0884,-82.5601,0;LA,Washington,30.9160,-89.8242,x;MO,Vernon,37.6850,-94.1805,0;NC,Robeson,34.5857,-78.8875,0;OR,Lincoln,44.6957,-123.9471,x;TN,Montgomery,36.4878,-87.5781,x;VA,Gloucester,37.3979,-76.5725,0;VA,Scott,36.6609,-82.6757,0;GA,Franklin,34.3716,-83.3650,z9
 Bellamy Court|TN,Montgomery,36.5717,-87.2811,0
 Bellamy Plantation|VA,Virginia Beach (city),36.7858,-76.1311,0
 Bellamytown|VA,Scott,36.6034,-82.7624,0
@@ -853,7 +853,7 @@ Bellefield Village|FL,Hillsborough,28.0539,-82.5302,0
 Bellefont|KS,Ford,37.8725,-99.6579,0
 Bellefontaine|AL,Mobile,30.4935,-88.1036,0;MO,St. Louis,38.6570,-90.5546,0;MO,Washington,38.0259,-90.7001,0;MS,Webster,33.6487,-89.3101,0;OH,Logan,40.3612,-83.7597,14
 Bellefontaine Neighbors|MO,St. Louis,38.7403,-90.2265,13
-Bellefonte|AL,Jackson,34.7112,-85.9453,0;AR,Boone,36.2009,-93.0485,9;DE,New Castle,39.7662,-75.5094,10;KY,Greenup,38.4926,-82.6902,10;PA,Centre,40.9134,-77.7783,13;RI,Providence,41.7687,-71.4095,x
+Bellefonte|AL,Jackson,34.7112,-85.9453,0;AR,Boone,36.2009,-93.0485,9;DE,New Castle,39.7662,-75.5094,10;KY,Greenup,38.4926,-82.6902,10;PA,Centre,40.9134,-77.7783,13;RI,Providence,41.7687,-71.4095,x;PA,Centre,40.9134,-77.7783,z9
 Bellefountain|IA,Mahaska,41.2803,-92.8616,0
 Bellefounte|TN,Bradley,35.2456,-84.7952,0
 Belleglade|TN,Montgomery,36.6239,-87.4283,0
@@ -1013,7 +1013,7 @@ Belt Creek|MT,Cascade,47.5530,-110.9575,0
 Belt Junction|TX,Tarrant,32.7001,-97.3536,0
 Beltaine|CA,Sonoma,38.3880,-122.5228,x
 Belterra|TX,Hays,30.1938,-97.9821,11
-Belton|AR,Hempstead,33.9487,-93.6988,x;GA,Hall,34.3998,-83.6555,0;KY,Muhlenberg,37.1600,-87.0283,0;MO,Cass,38.8120,-94.5319,15;MT,Cascade,47.3755,-110.9263,x;SC,Anderson,34.5229,-82.4943,12;TX,Bell,31.0560,-97.4645,15
+Belton|AR,Hempstead,33.9487,-93.6988,x;GA,Hall,34.3998,-83.6555,0;KY,Muhlenberg,37.1600,-87.0283,0;MO,Cass,38.8120,-94.5319,15;MT,Cascade,47.3755,-110.9263,x;SC,Anderson,34.5229,-82.4943,12;TX,Bell,31.0560,-97.4645,15;TX,Bell,31.0566,-97.4629,z9
 Beltona|AL,Jefferson,33.7984,-86.8486,0
 Beltrami|MN,Polk,47.5425,-96.5303,7
 Beltrami County|MN,,47.974,-94.938,c
@@ -1198,7 +1198,7 @@ Bennetts Point|MD,Queen Anne's,38.8926,-76.1894,0;SC,Colleton,32.5610,-80.4545,0
 Bennetts Switch|IN,Miami,40.5850,-86.1128,8
 Bennettsburg|NY,Schuyler,42.4254,-76.8111,0
 Bennettstown|KY,Christian,36.6956,-87.6114,0
-Bennettsville|AL,Etowah,34.0390,-86.0722,x;IA,Dubuque,42.3600,-90.7282,x;IN,Clark,38.4256,-85.8086,0;NY,Chenango,42.2556,-75.4466,0;SC,Marlboro,34.6174,-79.6848,13
+Bennettsville|AL,Etowah,34.0390,-86.0722,x;IA,Dubuque,42.3600,-90.7282,x;IN,Clark,38.4256,-85.8086,0;NY,Chenango,42.2556,-75.4466,0;SC,Marlboro,34.6174,-79.6848,13;SC,Marlboro,34.6163,-79.6812,z9
 Bennettville|CA,Mono,37.9374,-119.2604,x;MN,Aitkin,46.4019,-93.7489,0
 Benning|DC,District of Columbia,38.8951,-76.9489,0;MN,Blue Earth,44.2033,-93.9950,0
 Benning Heights|DC,District of Columbia,38.8818,-76.9361,0
@@ -1389,7 +1389,7 @@ Berkeleys Green|VA,James City,37.2489,-76.8028,0
 Berkey|OH,Lucas,41.7156,-83.8394,8
 Berkfield|MD,Baltimore,39.3284,-76.4977,0
 Berkford Place|FL,Hillsborough,28.0859,-82.5727,0
-Berkley|AL,Madison,34.6398,-86.4292,0;CO,Adams,39.8044,-105.0261,11;IA,Boone,41.9450,-94.1147,5;KY,Carlisle,36.8037,-89.0823,0;MA,Bristol,41.8459,-71.0828,0;MD,Harford,39.6615,-76.2088,0;MI,Oakland,42.5031,-83.1835,14;PA,Berks,40.4293,-75.9344,0;VA,Norfolk (city),36.8318,-76.2838,0
+Berkley|AL,Madison,34.6398,-86.4292,0;CO,Adams,39.8044,-105.0261,11;IA,Boone,41.9450,-94.1147,5;KY,Carlisle,36.8037,-89.0823,0;MA,Bristol,41.8459,-71.0828,0;MD,Harford,39.6615,-76.2088,0;MI,Oakland,42.5031,-83.1835,14;PA,Berks,40.4293,-75.9344,0;VA,Norfolk (city),36.8318,-76.2838,0;PA,Berks,40.4289,-75.9383,z9
 Berkley Bridge|MA,Bristol,41.8334,-71.1062,0
 Berkley Estates|MD,Carroll,39.4051,-76.9580,0
 Berkley Heights|OH,Montgomery,39.7084,-84.1999,0
@@ -1644,7 +1644,7 @@ Bethevan|IN,Grant,40.5250,-85.6333,0
 Bethgate|MD,Howard,39.2918,-76.8539,0
 Bethiah|SC,Abbeville,34.0640,-82.3754,0
 Bethleham|AL,Tallapoosa,33.0482,-85.7636,x
-Bethlehem|AL,Etowah,33.9820,-86.2661,0;AL,Montgomery,32.0535,-86.3436,0;AL,Perry,32.8071,-87.1097,0;AL,Pickens,33.4751,-88.0709,0;AL,Talladega,33.5034,-85.9614,0;AR,Conway,35.2837,-92.5877,0;CT,Naugatuck Valley,41.6398,-73.2084,0;FL,Holmes,30.9246,-85.7391,0;GA,Barrow,33.9321,-83.7138,10;GA,Union,34.9020,-84.0774,0;IN,Clark,38.5392,-85.4205,0;KY,Daviess,37.8287,-86.9350,x;KY,Henry,38.4006,-85.0694,0;LA,Winn,32.0054,-92.7735,0;MD,Caroline,38.7462,-75.9441,0;MO,McDonald,36.7209,-94.1324,0;MS,Marshall,34.5784,-89.3276,11;NC,Alexander,35.8257,-81.3070,12;NC,Hertford,36.2779,-76.8855,0;NC,Rockingham,36.4557,-79.7186,0;NH,Grafton,44.2803,-71.6881,10;OH,Marion,40.4837,-83.1319,x;OH,Richland,40.8387,-82.7199,0;PA,Clearfield,40.8617,-78.7303,0;PA,Northampton,40.6259,-75.3705,16;TN,Campbell,36.4065,-83.9858,0;TN,Cannon,35.7623,-86.1136,x;TN,Cheatham,36.3020,-87.0828,0;TN,Hardin,35.2551,-88.3503,0;TN,Hardin,35.3017,-88.0325,0;TN,Henry,36.4598,-88.2637,0;TN,Monroe,35.4417,-84.3508,0;TN,Wayne,35.1556,-87.5875,0;TN,Williamson,36.0009,-86.8850,0;TX,Cass,33.1490,-94.5124,0;TX,Upshur,32.6579,-94.7941,0;TX,Upshur,32.8360,-94.9888,0;WV,Harrison,39.3920,-80.2806,0;WV,Ohio,40.0440,-80.6906,11
+Bethlehem|AL,Etowah,33.9820,-86.2661,0;AL,Montgomery,32.0535,-86.3436,0;AL,Perry,32.8071,-87.1097,0;AL,Pickens,33.4751,-88.0709,0;AL,Talladega,33.5034,-85.9614,0;AR,Conway,35.2837,-92.5877,0;CT,Naugatuck Valley,41.6398,-73.2084,0;FL,Holmes,30.9246,-85.7391,0;GA,Barrow,33.9321,-83.7138,10;GA,Union,34.9020,-84.0774,0;IN,Clark,38.5392,-85.4205,0;KY,Daviess,37.8287,-86.9350,x;KY,Henry,38.4006,-85.0694,0;LA,Winn,32.0054,-92.7735,0;MD,Caroline,38.7462,-75.9441,0;MO,McDonald,36.7209,-94.1324,0;MS,Marshall,34.5784,-89.3276,11;NC,Alexander,35.8257,-81.3070,12;NC,Hertford,36.2779,-76.8855,0;NC,Rockingham,36.4557,-79.7186,0;NH,Grafton,44.2803,-71.6881,10;OH,Marion,40.4837,-83.1319,x;OH,Richland,40.8387,-82.7199,0;PA,Clearfield,40.8617,-78.7303,0;PA,Northampton,40.6259,-75.3705,16;TN,Campbell,36.4065,-83.9858,0;TN,Cannon,35.7623,-86.1136,x;TN,Cheatham,36.3020,-87.0828,0;TN,Hardin,35.2551,-88.3503,0;TN,Hardin,35.3017,-88.0325,0;TN,Henry,36.4598,-88.2637,0;TN,Monroe,35.4417,-84.3508,0;TN,Wayne,35.1556,-87.5875,0;TN,Williamson,36.0009,-86.8850,0;TX,Cass,33.1490,-94.5124,0;TX,Upshur,32.6579,-94.7941,0;TX,Upshur,32.8360,-94.9888,0;WV,Harrison,39.3920,-80.2806,0;WV,Ohio,40.0440,-80.6906,11;GA,Richmond,33.4590,-81.9847,z9
 Bethlehem Center|NY,Albany,42.6020,-73.7915,0
 Bethlehem Court|VA,Suffolk (city),36.7213,-76.6344,0
 Bethlehem Fork|VA,Essex,38.0140,-77.0894,0
@@ -1673,7 +1673,7 @@ Betta-Life|AL,Calhoun,33.8057,-85.7694,0
 Bettendorf|IA,Scott,41.5245,-90.5157,15
 Betteravia|CA,Santa Barbara,34.9178,-120.5149,0
 Betteravia Junction|CA,Santa Barbara,34.9275,-120.5338,0
-Betterton|MD,Kent,39.3659,-76.0622,8
+Betterton|MD,Kent,39.3659,-76.0622,8;MD,Kent,39.3674,-76.0627,z9
 Bettes Corners|OH,Summit,41.1028,-81.4887,0
 Bettie|NC,Carteret,34.7913,-76.5960,0;TX,Upshur,32.8085,-94.9613,0;WA,Benton,46.6762,-119.5284,0
 Bettis|FL,Hillsborough,27.9984,-82.4654,0;TX,Fannin,33.7462,-96.1436,0
@@ -1890,3 +1890,11 @@ Ben Venue|VA,Rappahannock,38.7360,-78.0721,z9
 Berkley North|VA,Norfolk (city),36.8353,-76.2807,z9
 Berkleytown|VA,Hanover,37.7687,-77.4745,z9
 Beverley|VA,Staunton (city),38.1493,-79.0726,z9
+Berkeley Park|GA,Fulton,33.8002,-84.4130,z9
+Between the Rivers|GA,Floyd,34.2519,-85.1709,z9
+Bel Air Courthouse|MD,Harford,39.5357,-76.3493,z9
+Bellona-Gittings|MD,Baltimore,39.3797,-76.6144,z9
+Berkley Crossroads|MD,Harford,39.6629,-76.2049,z9
+Bedford Springs Hotel|PA,Bedford,39.9901,-78.5157,z9
+Bergy Bridge|PA,Montgomery,40.3023,-75.4220,z9
+Berwind-White Mine 40|PA,Cambria,40.2537,-78.8390,z9

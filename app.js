@@ -23,7 +23,7 @@
   const LIMIT = [20, 40, 80]; let heard = 0; // seconds for each try, counted from the last sign of life on the line (heard) but for three times as long at most: a dead request is given up, and a slow link still gets there
   const within = (ms, go) => { const a = new AbortController(), t = setTimeout(() => a.abort(), ms); return go(a.signal).finally(() => clearTimeout(t)); };
   // some photo servers answer 404 where they have no photo, out at sea or past the state line. That is not a failure
-  const nothing = url => within(8000, signal => fetch(url, { method: 'HEAD', signal })).then(Send.gone, () => false);
+  const nothing = url => within(8000, signal => fetch(url, { method: 'HEAD', signal })).then(Send.gone, () => Send.mute(url));
   const chase = (q, url, set, end, look) => {
     let n = 0, left = 2, T = 0, at = 0, out = false;
     const go = () => { at = Date.now(); out = true; late(LIMIT[n % 3] * 1000); n++; set(n > 1 ? `${url}${url.includes('?') ? '&' : '?'}try=${n}` : url); };
@@ -31,7 +31,7 @@
     const miss = () => { clearTimeout(T); out = false; if (left) { T = setTimeout(go, (q.slow || 500) * (3 - left)); left--; } else { q.wait = false; q.bad = true; end(Error('it didn’t come')); } };
     q.wait = true; q.bad = q.none = q.gone = false;
     q.got = () => { heard = Date.now(); if (q.gone || !(q.wait || q.bad)) return; clearTimeout(T); q.wait = q.bad = false; end(); };
-    q.lost = async () => { if (q.gone || !out) return; const my = n; clearTimeout(T); if (look && !q.sure && await nothing(url)) { if (q.gone || my !== n) return; q.wait = q.bad = false; q.none = true; end(Error('nothing there')); } else if (!q.gone && my === n && out) miss(); };
+    q.lost = async () => { if (q.gone || !out) return; const my = n; clearTimeout(T); if (look && !q.sure && (look === 'plain' ? n > 1 : await nothing(url))) { /* plain: there is no way to ask why. Asked twice for nothing means there is no picture of that spot */ if (q.gone || my !== n) return; q.wait = q.bad = false; q.none = true; end(Error('nothing there')); } else if (!q.gone && my === n && out) miss(); };
     q.again = loud => { if (q.gone || !q.bad) return; if (loud) { q.bad = false; left = 2; } if (q.wait) return; if (!loud) left = 0; q.wait = true; go(); };
     q.nudge = loud => { if (!q.gone && q.wait && Date.now() - at > (loud ? 1000 : 4000)) { clearTimeout(T); go(); } };
     q.quit = () => { q.gone = true; clearTimeout(T); };
@@ -67,13 +67,14 @@
   };
   const Tiles = L.TileLayer.extend({
     look: true,
-    initialize(u, o) { L.TileLayer.prototype.initialize.call(this, u, o); this.on('tileunload', e => e.tile.quit()); },
-    createTile(c, done) { const t = el('img'); t.alt = ''; t.crossOrigin = ''; t.addEventListener('load', () => t.got()); t.addEventListener('error', () => t.lost()); const u = this.getTileUrl(c), care = /^https:\/\/allmaps\.xyz\//.test(u); if (care) t.slow = 3000; chase(t, u, care ? u => careful(t, u) : u => { t.src = u; }, e => done(e, t), this.look); if (care) { const quit = t.quit; t.quit = () => { t.stop?.abort(); quit(); }; } return t; },
+    initialize(u, o) { const d = /\{(z-(\d+))\}/.exec(u); L.TileLayer.prototype.initialize.call(this, u, d ? { ...o, [d[1]]: q => q.z - d[2] } : o); this.on('tileunload', e => e.tile.quit()); },
+    createTile(c, done) { const t = el('img'), plain = !!this.options.plain; t.alt = ''; if (!plain) t.crossOrigin = ''; t.addEventListener('load', () => t.got()); t.addEventListener('error', () => t.lost()); const u = this.getTileUrl(c), care = /^https:\/\/allmaps\.xyz\//.test(u); if (care) t.slow = 3000; chase(t, u, care ? u => careful(t, u) : u => { t.src = u; }, e => done(e, t), this.look && plain ? 'plain' : this.look); if (care) { const quit = t.quit; t.quit = () => { t.stop?.abort(); quit(); }; } return t; },
     // zoomed while squares were on their way: the ones for the old zoom are dropped, timers and all
     _abortLoading() { for (const k in this._tiles) { const q = this._tiles[k]; if (q.coords.z === this._tileZoom || q.loaded) continue; q.el.quit(); q.el.src = L.Util.emptyImageUrl; q.el.remove(); delete this._tiles[k]; this.fire('tileabort', { tile: q.el, coords: q.coords }); } },
   });
   const cutUrl = Send.cutUrl;
-  const Cut = Tiles.extend({ look: false, options: { tileSize: 512, zoomOffset: -1, minZoom: 11, maxZoom: 19, maxNativeZoom: 17, keepBuffer: 0, crossOrigin: true, updateWhenIdle: true }, getTileUrl(c) { const z = this._getZoomForUrl(), n = Math.round(512 * Math.min(1.5, RATIO)); return cutUrl(this._url, this.options, bbox({ x: c.x, y: c.y, z }), n, n); } });
+  const Cut = Tiles.extend({ look: false, options: { tileSize: 512, zoomOffset: -1, minZoom: 11, maxZoom: 19, maxNativeZoom: 17, keepBuffer: 0, crossOrigin: true, updateWhenIdle: true }, getTileUrl(c) { const z = this._getZoomForUrl(), n = Math.round(512 * Math.min(1.5, RATIO)), b = bbox({ x: c.x, y: c.y, z }), o = this.options; return cutUrl(this._url, o.rim && !deep(o.rim, b) ? { ...o, clear: true } : o, b, n, n); } });
+  const deep = (rim, box) => { const [l, b, r, t] = box.split(',').map(Number), x = v => v / M * 180, y = v => Math.atan(Math.sinh(v / M * Math.PI)) * 180 / Math.PI; return [0, .5, 1].every(i => [0, .5, 1].every(j => rim.some(p => inside(p, x(l + (r - l) * i), y(b + (t - b) * j))))) && !rim.some(p => p.some(([a, c]) => a > x(l) && a < x(r) && c > y(b) && c < y(t))); }; // the whole square lies inside the outline
   const sharpPhoto = 'https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPPlus/ImageServer';
   const fine = { tileSize: RATIO > 1 ? 128 : 256, zoomOffset: RATIO > 1 ? 1 : 0, minZoom: 11, maxZoom: 19, keepBuffer: 1, crossOrigin: true };
   const picture = (src, b, o) => { // a picture cut in advance (preview only)
@@ -92,12 +93,12 @@
     return null;
   };
   const photos = (lat, lon) => {
-    const x = Object.values(EXTRA).find(s => s.edge.some(r => inside(r, lon, lat))), out = (x ? x.old : []).filter(p => !p.peek || (peek(p, lat, lon) ?? offered(p))).filter((p, i, a) => !p.peek || i === a.findIndex(q => q.peek)).map(p => ({ key: 'p' + p.year, kind: 'photo', year: p.year, name: p.name, say: p.say, from: p.who || x.who, credit: p.credit || x.credit, cut: p.url, rule: p.rule, gaps: p.gaps, tiles: p.tiles, max: p.max, make: () => p.tiles ? new Tiles(p.tiles, { ...fine, maxNativeZoom: p.max - fine.zoomOffset }) : new Cut(p.url, { rule: p.rule, gaps: p.gaps }) }));
+    const x = Object.values(EXTRA).find(s => s.edge.some(r => inside(r, lon, lat))), out = (x ? x.old : []).filter(p => !p.peek || (peek(p, lat, lon) ?? offered(p))).filter((p, i, a) => !p.peek || i === a.findIndex(q => q.peek)).map(p => ({ key: 'p' + p.year, kind: 'photo', year: p.year, name: p.name, say: p.say, from: p.who || x.who, credit: p.credit || x.credit, cut: p.url, rule: p.rule, gaps: p.gaps, tiles: p.tiles, max: p.max, np: !!p.np, make: () => p.tiles ? new Tiles(p.tiles, { ...fine, maxNativeZoom: p.max - fine.zoomOffset }) : new Cut(p.url, { rule: p.rule, gaps: p.gaps }) }));
     // where the state's own photo has nothing to show, the national one is on screen, so the words and the credit are for that one
-    const own = x && x.now, key = x ? 'now-' + x.id : 'now', by = () => { const l = own && live.get(key), q = l ? squares(l.main) : []; return own && !(q.length && q.every(q => q.t.bad || q.t.none)) ? x : { say: 'Recent aerial photo', who: 'USGS and USDA', credit: 'USGS and USDA' }; };
-    out.push({ key, kind: 'today', year: NOW, get say() { return by().say; }, get from() { return by().who; }, get credit() { return by().credit; }, own: own ? x.credit : '', cut: x && x.cut, tiles: own, max: x && x.max, sharp: sharpPhoto, make: () => {
+    const own = x && x.now, made = !!own && !own.includes('{z}'), key = x ? 'now-' + x.id : 'now', by = () => { const l = own && live.get(key), q = l ? squares(l.main) : []; return own && !(q.length && q.every(q => q.t.bad || q.t.none)) ? x : { say: 'Recent aerial photo', who: 'USGS and USDA', credit: 'USGS and USDA' }; };
+    out.push({ key, kind: 'today', year: NOW, get say() { return by().say; }, get from() { return by().who; }, get credit() { return by().credit; }, own: own ? x.credit : '', cut: made ? own : x && x.cut, map: made, tiles: made ? null : own, max: x && x.max, sharp: sharpPhoto, make: () => {
       const usa = () => new Tiles('https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/tile/{z}/{y}/{x}', { ...fine, maxNativeZoom: 16 - fine.zoomOffset }), g = L.layerGroup();
-      if (own) { g.main = new Tiles(own, { ...fine, maxNativeZoom: x.max - fine.zoomOffset }); g.parts = [usa(), g.main]; } // the state's sharper photo, with the national one under it past the state line and out at sea
+      if (own) { g.main = made ? new Cut(own, { map: true, rim: x.rim, maxNativeZoom: 18 }) : new Tiles(own, { ...fine, maxNativeZoom: x.max - fine.zoomOffset }); g.parts = [usa(), g.main]; } // the state's sharper photo, with the national one under it past the state line and out at sea
       else { g.main = usa(); g.parts = [g.main, new Cut(sharpPhoto, { minZoom: 16 })]; } // the national photo, with sharper cuts on top when you zoom in
       g.parts.forEach(p => g.addLayer(p)); return g; } });
     return out;
@@ -132,6 +133,7 @@
     const here = q => !q.t.wait && !q.t.bad && !q.t.none, due = q => q.t.wait && !q.t.bad, P = parts(l).map(squares).filter(p => p.length), top = squares(main(l)); let open = (P[0] || []).filter(q => !here(q)).map(q => [q]);
     P.slice(1).forEach(p => { const no = p.filter(q => !here(q)); open = open.flatMap(o => no.filter(q => q.r[0] < o[0].r[2] && q.r[2] > o[0].r[0] && q.r[1] < o[0].r[3] && q.r[3] > o[0].r[1]).map(q => [...o, q])); });
     const coming = open.filter(o => o.some(due)).length, holes = open.filter(o => !o.some(due) && o.some(q => q.t.bad)).length;
+    if (l.options?.plain && P[0]?.length && P[0].every(q => q.t.none)) return { coming: 0, holes: P[0].length, bare: true, thin: false, busy: false }; // not one square: that is no hole in the photo, its server is down
     return { coming, holes, bare: holes > 0 && P.flat().every(q => !here(q) && !q.t.some), thin: top.some(q => q.t.bad), busy: coming > 0 || top.some(due) };
   };
   const show = (l, o, z) => { if (l.opa !== o) { l.opa = o; parts(l).forEach(p => p.setOpacity(o)); } if (l.lev !== z) { l.lev = z; parts(l).forEach((p, i) => p.setZIndex(z * 2 + i)); } };
@@ -337,7 +339,7 @@
   // --- a then-and-now picture to send -----------------------------------------------------------------------------------------
   let back = null, made = ''; // the last old picture on screen, so Send works from today's photo too
   const box = b => { const la = y => Math.atan(Math.sinh(y / M * Math.PI)) * 180 / Math.PI, a = OldMaps.toOld(la(b[3]), b[0] / M * 180), c = OldMaps.toOld(la(b[1]), b[2] / M * 180); return [a[0], c[0], a[1], c[1]]; };
-  const ST = { 'North Carolina': 'NC', Virginia: 'VA', 'Washington, DC': 'DC', California: 'CA', Florida: 'FL' };
+  const ST = { 'North Carolina': 'NC', Virginia: 'VA', 'Washington, DC': 'DC', California: 'CA', Florida: 'FL', 'New York': 'NY', Maryland: 'MD', 'South Carolina': 'SC', Georgia: 'GA', Pennsylvania: 'PA', Texas: 'TX' };
   const called = async (la, lo, wide) => {
     const p = !pin && PLACES.find(p => map.distance([la, lo], [p.la, p.lo]) < Math.max(300, wide * .2)); if (p) return p.s === 'Washington, DC' ? `${p.t}, Washington, DC` : `${p.t}, ${p.a.split(',')[0]}, ${ST[p.s]}`;
     const g = (await ask(`geographies/coordinates?x=${lo.toFixed(3)}&y=${la.toFixed(3)}&benchmark=Public_AR_Current&vintage=Current_Current&layers=${encodeURIComponent('Incorporated Places,Census Designated Places,Counties,States')}`, 4000)).result?.geographies || {}, t = (g['Incorporated Places'] || g['Census Designated Places'] || [])[0], c = (g.Counties || [])[0], st = (g.States || [])[0];
@@ -352,7 +354,7 @@
     copy.onclick = async () => { const u = location.href.split('#')[0] + where(marked && at); try { if (navigator.share) await navigator.share({ title: document.title, url: u }); else { await navigator.clipboard.writeText(u); copy.textContent = 'Copied'; } } catch (e) { if (e.name !== 'AbortError') { const i = el('input'); i.value = u; i.readOnly = true; i.style.width = '100%'; copy.replaceWith(i); i.select(); } } };
     if (what) { const b = el('button', marked ? `Leave out the ${what}` : `Put the ${what} back`); b.type = 'button'; b.onclick = () => send(!marked); row.append(b); } row.append(copy);
     body.replaceChildren(p, row, el('p', `${!what || !marked ? '' : at ? 'The pin shows the exact spot. ' : 'The blue dot shows where you are. '}The link opens on this spot.`, 'fine')); if (!$('#send').open) $('#send').showModal();
-    if (send.who) send.who.gone = true; const who = send.who = { gone: false }; try {
+    if (send.who) send.who.gone = true; const who = send.who = { gone: false }; if (old.plain) { p.textContent = `${cap(old.from)} shows this photo to everyone, but its server doesn’t let a page copy it into a picture. A link works.`; copy.textContent = navigator.share ? 'Send a link' : 'Copy a link'; copy.className = 'main'; return; } try {
       const c = map.getCenter(), wide = 156543.034 * Math.cos(c.lat * Math.PI / 180) / 2 ** map.getZoom() * Math.min(map.getSize().x, 700), b = Send.ground(c.lat, c.lng, wide, marked && (at || me), !!at);
       const credit = by => old.kind === 'map' ? `Map: USGS${shaky(old.sheet) ? ', may be off by a few hundred feet' : ''}. Photo: ${by.join('; ')}.` : old.kind === 'plan' ? `Map: ${old.credit}. Photo: ${by.join('; ')}.` : `Photos: ${[...new Set([old.credit, ...by])].join('; ')}.`, { pic, title, full } = await Send.make({ old, now, b, lat: c.lat, box: box(b), list: old.sheet ? sheets(box(b)) : [], pin: marked && at, me: marked && me, names: $('#names').getAttribute('aria-pressed') === 'true', credit, title: called(...(at || [c.lat, c.lng]), wide).catch(() => ''), home: HOME, who });
       const blob = await new Promise((ok, no) => pic.toBlob(b => b ? ok(b) : no(Error('picture')), 'image/jpeg', .9)); if (my !== send.n) return;
@@ -361,6 +363,8 @@
       if (navigator.canShare && navigator.canShare(sent)) { const b = el('button', 'Send picture', 'main'); b.type = 'button'; b.onclick = () => navigator.share(sent).catch(() => {}); row.prepend(b); } else { const a = el('a', 'Save picture', 'main'); a.href = made; a.download = name; row.prepend(a); }
     } catch (e) { console.warn('send', e.message); if (my !== send.n) return; p.textContent = e.part ? 'Part of the picture didn’t load.' : 'The picture didn’t come together.'; const b = el('button', 'Try again', 'main'); b.type = 'button'; b.onclick = () => send(marked); row.prepend(b); }
   };
+  // what a printed page needs to know about a picture and today's. Today's is the national photo, which anyone may print
+  const source = s => ({ sheets: b => [sheets(box(b)), box(b)], sharp: sharpPhoto, home: HOME, credit: `${s.kind === 'map' ? `${s.year} map: US Geological Survey${shaky(s.sheet) ? ', may be off by a few hundred feet' : ''}` : `${s.name || s.year} ${s.kind === 'photo' ? 'photo' : 'map'}: ${(s.credit || 'USGS').replace(/[.]$/, '')}`}.${/off by/.test(s.more || '') ? ' ' + s.more : ''} Photo of today: USGS and USDA.` });
   $('#sendb').onclick = () => send(); $('#send').addEventListener('close', () => { send.n++; if (send.who) send.who.gone = true; });
   const about = async () => {
     const s = cur(), out = [], P = t => { const p = el('p', t); out.push(p); return p; }, H = t => out.push(el('h3', t)); if (!s) return; $('#info h2').textContent = s.kind === 'today' ? 'Today’s photo' : cap(what(s));
@@ -382,14 +386,15 @@
       if (!CUT) size(d.href, 'PDF').catch(() => {}); d.target = '_blank'; d.rel = 'noopener'; a.append(d); out.push(a); }
     NOTES.forEach(f => { const t = f(); if (t) P(t); }); if (s.kind === 'map') P('These are scans of the original sheets, so some print place names that are offensive today.');
     H('Easier to see'); const strong = el('button', '', 'check'); strong.type = 'button'; strong.setAttribute('aria-pressed', document.body.classList.contains('bold')); strong.append(el('i'), 'Black and white, stronger lines'); strong.onclick = () => { const on = document.body.classList.toggle('bold'); strong.setAttribute('aria-pressed', on); try { localStorage.setItem('bold', on ? 1 : 0); } catch {} }; out.push(strong);
-    H('About this page'); P('This is a rough test of an idea for a phone app. There are no ads and no accounts, and it doesn’t record what you do. Your phone works out where you are, and this page doesn’t send that point to anyone. The map servers can see which area is on your screen. Street addresses you type go to the Census Bureau. Everything else is looked up in lists that come with the page. GitHub, which hosts the page, keeps a log of visitors’ IP addresses for security.'); if (CUT) out.pop(), P(`This is a preview of a rough test, with ${PLACES.length} ${PLACES.length === 1 ? 'place' : 'places'} cut out in advance. The full version finds any address in the lower 48, shows where you’re standing, and makes a then-and-now picture you can send.`);
+    H('About this page'); P('This is a rough test of an idea for a phone app. There are no ads and no accounts, and it doesn’t record what you do. Places you save in My places stay on this phone unless you send them. Your phone works out where you are, and this page doesn’t send that point to anyone. The map servers can see which area is on your screen. Street addresses you type go to the Census Bureau. Everything else you type is looked up in lists that come with the page. “When was this built?” asks that area’s own records office, only when you press it. GitHub, which hosts the page, keeps a log of visitors’ IP addresses for security.'); if (CUT) out.pop(), P(`This is a preview of a rough test, with ${PLACES.length} ${PLACES.length === 1 ? 'place' : 'places'} cut out in advance. The full version finds any address in the lower 48, shows where you’re standing, and makes a then-and-now picture you can send.`);
     const by = [...new Set(Object.values(EXTRA).flatMap(x => [x.credit, ...x.old.map(o => o.credit)]).filter(Boolean))]; const c = P(`Old maps and place names: USGS. Photos: USGS and USDA, ${by.filter(x => !/^DC /.test(x)).join(', ')}, and `), cc = el('a', 'CC BY 4.0'); cc.href = 'https://creativecommons.org/licenses/by/4.0/'; cc.target = '_blank'; cc.rel = 'noopener'; c.append('the DC Office of the Chief Technology Officer (', cc, ', cropped and resized). Street names, addresses and towns: US Census Bureau. Map viewer: Leaflet.'); if (!CUT) { const p = P('County and city photos and town maps come from more than a hundred offices, libraries and volunteers. '), a = el('a', 'See the whole list'); a.href = 'sources.html'; p.append(a, '.'); } if (!CUT) P('This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau.');
     $('#info .body').replaceChildren(...out); $('#info').showModal(); $('#info .body').scrollTop = 0;
   };
   $('#about').onclick = about; $$('dialog').forEach(d => { d.querySelector('.x').onclick = () => d.close(); d.addEventListener('click', e => { if (e.target === d) d.close(); }); });
 
   try { const b = localStorage.getItem('bold'); document.body.classList.toggle('bold', b ? b === '1' : matchMedia('(prefers-contrast: more)').matches); } catch {}
-  const PLUG = CUT ? [] : (window.EXTRAS || []).map(f => f({ ...kit, $, $$, hear, tell, hush, card, shut, fit, every, go, CALM, watch: WATCH, notes: NOTES, pins: PINS, pin: () => pin && { la: pin.getLatLng().lat, lo: pin.getLatLng().lng, held }, loose: () => { held = false; }, drop: k => { if (stay === k) stay = null; } }));
+  const PLUG = CUT ? [] : (window.EXTRAS || []).map(f => f({ ...kit, $, $$, hear, tell, hush, card, shut, fit, every, go, CALM, watch: WATCH, notes: NOTES, pins: PINS, pin: () => pin && { la: pin.getLatLng().lat, lo: pin.getLatLng().lng, held }, loose: () => { held = false; }, mark, unpin, cur, last: () => glide(stops.length - 1), due: (la, lo) => YEARS.some(y => y.due?.(la, lo)),
+    source: s => source(s), search: q => { const c = map.getCenter(); return Find.search(q, { near: [c.lat, c.lng], ask, cards: [] }); }, jump: (la, lo, z, y) => { going++; stopMe(); hush(); if (y) { wantYear = y; wantId = wantKey = wantKind = stay = null; } jump(la, lo, z); }, drop: k => { if (stay === k) stay = null; } }));
   // --- start ---------------------------------------------------------------------------------------------------------------------
   map.on('moveend', () => { retune(); news(); clearTimeout(nameT); if (!CUT) nameT = setTimeout(street, 200); });
   addEventListener('online', wake); document.addEventListener('visibilitychange', wake);

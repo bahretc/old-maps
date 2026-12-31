@@ -59,7 +59,7 @@ Shadow Hills East|UT,Salt Lake,40.6113,-111.8574,0
 Shadow Lake|WA,King,47.4061,-122.0799,12
 Shadow Lake Estates|MS,Hinds,32.2818,-90.3273,0;TX,Montgomery,30.0950,-95.2177,0
 Shadow Lake Village|OH,Warren,39.4031,-84.3100,0
-Shadow Lawn|IL,Kankakee,41.1598,-87.5717,0
+Shadow Lawn|IL,Kankakee,41.1598,-87.5717,0;TX,Travis,30.2999,-97.7303,z9
 Shadow Lawn Estates|FL,Alachua,29.6841,-82.3759,0
 Shadow Moss|GA,Clarke,33.9293,-83.3138,0
 Shadow Mountain|AZ,Maricopa,33.6056,-112.0201,0;UT,Salt Lake,40.6661,-111.8105,0
@@ -379,7 +379,7 @@ Sharps Corners|MI,Roscommon,44.4211,-84.6836,0
 Sharps Crossing|OH,Darke,40.1512,-84.7325,0
 Sharps Mill|AL,Lauderdale,34.9081,-87.7056,0
 Sharps Shores|AL,Lauderdale,34.7806,-87.3111,0
-Sharpsburg|GA,Coweta,33.3393,-84.6485,8;IA,Taylor,40.8025,-94.6425,6;IL,Christian,39.6139,-89.3512,0;KY,Bath,38.2020,-83.9294,9;MD,Washington,39.4576,-77.7489,9;MO,Marion,39.6870,-91.7624,0;MS,Madison,32.7560,-89.9895,0;NC,Nash,35.8671,-77.8291,11;OH,Athens,39.4359,-81.9115,0;OH,Mercer,40.3678,-84.7097,0;PA,Allegheny,40.4945,-79.9264,12;PA,Huntingdon,40.5204,-77.8344,0
+Sharpsburg|GA,Coweta,33.3393,-84.6485,8;IA,Taylor,40.8025,-94.6425,6;IL,Christian,39.6139,-89.3512,0;KY,Bath,38.2020,-83.9294,9;MD,Washington,39.4576,-77.7489,9;MO,Marion,39.6870,-91.7624,0;MS,Madison,32.7560,-89.9895,0;NC,Nash,35.8671,-77.8291,11;OH,Athens,39.4359,-81.9115,0;OH,Mercer,40.3678,-84.7097,0;PA,Allegheny,40.4945,-79.9264,12;PA,Huntingdon,40.5204,-77.8344,0;MD,Washington,39.4574,-77.7499,z9
 Sharpstown|FL,Calhoun,30.3666,-85.1002,0;MD,Kent,39.1365,-76.2186,0;TX,Harris,29.6961,-95.5088,0
 Sharpsville|IN,Tipton,40.3795,-86.0886,9;KY,Washington,37.8553,-85.0675,0;OH,Highland,39.2576,-83.7491,x;PA,Mercer,41.2592,-80.4720,12;TN,Rutherford,35.8748,-86.2828,0
 Sharptown|IN,Franklin,39.3670,-84.8736,0;MD,Wicomico,38.5426,-75.7194,9;NJ,Salem,39.6557,-75.3652,0
@@ -418,7 +418,7 @@ Shaver Town|TN,Smith,36.1723,-86.0389,0
 Shavers|MS,Noxubee,33.2557,-88.5300,x
 Shavertown|PA,Luzerne,41.3198,-75.9380,10;VA,Shenandoah,38.6637,-78.6261,0
 Shavox|MD,Wicomico,38.3562,-75.4635,0
-Shaw|AL,Lauderdale,34.9779,-88.1667,x;AL,Pickens,33.5065,-88.0942,0;AR,Craighead,35.7301,-90.3668,x;AR,Saline,34.4981,-92.5382,0;CO,Lincoln,39.5505,-103.3608,0;DC,District of Columbia,38.9121,-77.0214,0;IL,Warren,41.0459,-90.6371,0;KS,Neosho,37.6023,-95.3175,0;LA,Concordia,31.1916,-91.6312,0;LA,Iberia,30.0516,-91.6915,x;MN,St. Louis,47.1133,-92.3530,0;MO,Boone,38.9737,-92.2032,0;MO,St. Louis (city),38.6122,-90.2469,0;MS,Bolivar,33.6018,-90.7737,10;OR,Marion,44.8729,-122.8720,0;SD,Clay,43.0792,-97.1587,x;TN,Haywood,35.7217,-89.3356,0;TX,Terrell,30.0288,-102.0060,0
+Shaw|AL,Lauderdale,34.9779,-88.1667,x;AL,Pickens,33.5065,-88.0942,0;AR,Craighead,35.7301,-90.3668,x;AR,Saline,34.4981,-92.5382,0;CO,Lincoln,39.5505,-103.3608,0;DC,District of Columbia,38.9121,-77.0214,0;IL,Warren,41.0459,-90.6371,0;KS,Neosho,37.6023,-95.3175,0;LA,Concordia,31.1916,-91.6312,0;LA,Iberia,30.0516,-91.6915,x;MN,St. Louis,47.1133,-92.3530,0;MO,Boone,38.9737,-92.2032,0;MO,St. Louis (city),38.6122,-90.2469,0;MS,Bolivar,33.6018,-90.7737,10;OR,Marion,44.8729,-122.8720,0;SD,Clay,43.0792,-97.1587,x;TN,Haywood,35.7217,-89.3356,0;TX,Terrell,30.0288,-102.0060,0;PA,Bucks,40.3071,-75.1296,z9
 Shaw Corner|NH,Merrimack,43.4090,-71.6881,x
 Shaw Corners|NY,Saratoga,43.0823,-74.0321,0
 Shaw Heights|CO,Adams,39.8525,-105.0431,9;SC,Sumter,33.9846,-80.4826,0
@@ -621,7 +621,7 @@ Shelley Lakes Estates|FL,Hillsborough,27.7501,-82.2471,0
 Shelleys|VA,Scott,36.6370,-82.3382,0
 Shelleys Corner|FL,Hillsborough,28.0333,-82.2477,0
 Shellhorn|AL,Pike,31.8760,-86.0797,0
-Shellman|GA,Bartow,34.1270,-84.8866,x;GA,Randolph,31.7563,-84.6152,10
+Shellman|GA,Bartow,34.1270,-84.8866,x;GA,Randolph,31.7563,-84.6152,10;GA,Randolph,31.7605,-84.6144,z9
 Shellman Bluff|GA,McIntosh,31.5727,-81.3232,0
 Shellmound|MS,Leflore,33.6065,-90.2798,0;TN,Marion,34.9973,-85.5916,x
 Shellnut|GA,Heard,33.3015,-85.1347,0
@@ -969,7 +969,7 @@ Shippee|CA,Butte,39.5399,-121.6880,0;NE,Red Willow,40.0592,-100.2024,0
 Shippee Corner|RI,Kent,41.6432,-71.5217,0
 Shippen|AR,Mississippi,35.6906,-90.0995,0
 Shippenport|NJ,Morris,40.8984,-74.6691,0
-Shippensburg|PA,Cumberland,40.0506,-77.5203,12
+Shippensburg|PA,Cumberland,40.0506,-77.5203,12;PA,Cumberland,40.0537,-77.5191,z9
 Shippensburg University|PA,Cumberland,40.0617,-77.5228,7
 Shippenville|PA,Clarion,41.2503,-79.4595,9
 Shipping Creek|MD,Queen Anne's,38.9182,-76.3400,0
@@ -1001,7 +1001,7 @@ Shirley Estates|MD,Anne Arundel,39.1990,-76.6466,0
 Shirley Gate Park|VA,Fairfax,38.8434,-77.3392,0
 Shirley Grove|GA,Habersham,34.7162,-83.4152,0
 Shirley Heights|MD,Anne Arundel,39.2168,-76.6780,0
-Shirley Hills|GA,Bibb,32.8599,-83.6305,0
+Shirley Hills|GA,Bibb,32.8599,-83.6305,0;GA,Bibb,32.8593,-83.6304,z9
 Shirley Hills Estates|GA,Houston,32.6065,-83.6485,0
 Shirley Manor|MD,Carroll,39.5234,-76.9133,0
 Shirley Meadows|CA,Kern,35.7108,-118.5565,0
@@ -1024,7 +1024,7 @@ Shivers|MS,Simpson,31.7966,-89.9876,0
 Shivers Mill|GA,Randolph,31.6768,-84.7399,0
 Shives|AR,Chicot,33.2754,-91.1709,0
 Shivwits|UT,Washington,37.1811,-113.7575,0
-Shoaf|PA,Fayette,39.8409,-79.8084,0
+Shoaf|PA,Fayette,39.8409,-79.8084,0;PA,Fayette,39.8434,-79.8079,z9
 Shoal|MO,Caldwell,39.6531,-93.9330,0
 Shoal Creek|AL,Shelby,33.4308,-86.6109,12;AR,Logan,35.3006,-93.4852,0;GA,Clarke,33.9573,-83.3252,0;GA,Hart,34.4395,-83.0346,0;GA,Newton,33.5665,-83.9957,0
 Shoal Creek Drive|MO,Newton,37.0409,-94.5194,9
@@ -1199,7 +1199,7 @@ Shreiners|PA,Lancaster,40.0765,-76.3475,0;PA,Snyder,40.8656,-76.8439,0
 Shreve|AL,Conecuh,31.5096,-86.7069,0;KY,Ohio,37.5787,-86.6289,0;MO,Stoddard,36.6462,-90.0959,0;OH,Wayne,40.6814,-82.0218,11
 Shreveport|LA,Caddo,32.5252,-93.7502,17
 Shrewder|OK,Harmon,34.7687,-99.7557,0
-Shrewsbury|KY,Grayson,37.3789,-86.3847,0;LA,Jefferson,29.9710,-90.1423,0;MA,Worcester,42.2959,-71.7128,0;MO,St. Louis,38.5903,-90.3368,13;NJ,Monmouth,40.1826,-74.5293,0;NJ,Monmouth,40.3296,-74.0615,12;PA,York,39.7687,-76.6797,12;VT,Rutland,43.5090,-72.8668,0;WV,Kanawha,38.2062,-81.4715,8
+Shrewsbury|KY,Grayson,37.3789,-86.3847,0;LA,Jefferson,29.9710,-90.1423,0;MA,Worcester,42.2959,-71.7128,0;MO,St. Louis,38.5903,-90.3368,13;NJ,Monmouth,40.1826,-74.5293,0;NJ,Monmouth,40.3296,-74.0615,12;PA,York,39.7687,-76.6797,12;VT,Rutland,43.5090,-72.8668,0;WV,Kanawha,38.2062,-81.4715,8;PA,York,39.7677,-76.6800,z9
 Shrewsbury Station|PA,York,39.7573,-76.7002,0
 Shrewsbury Street|MA,Worcester,42.2681,-71.7870,0
 Shrine Beach|WA,Chelan,47.9204,-120.2106,0
@@ -1295,3 +1295,7 @@ Shorty Lovelace|CA,Fresno,36.7766,-118.5670,z9
 Sherwood Equal Rights|NY,Cayuga,42.7622,-76.6211,z9
 Shockoe Hill Burying Ground|VA,Richmond,37.5520,-77.4303,z9
 Shockoe Slip|VA,Richmond (city),37.5350,-77.4336,z9
+Shingler Heights|GA,Turner,31.7136,-83.6572,z9
+Sharon Downtown|SC,York,34.9517,-81.3414,z9
+Shackelford County Courthouse|TX,Shackelford,32.7227,-99.2966,z9
+Short-Line|TX,Smith,32.3540,-95.3076,z9

@@ -92,7 +92,7 @@ Isle de Jean Charles|LA,Terrebonne,29.3945,-90.4878,0
 Isle la Motte|VT,Grand Isle,44.8770,-73.3387,0
 Isle of Armstrong|GA,Chatham,32.0377,-81.0396,0
 Isle of Cuba|LA,Terrebonne,29.7222,-90.8176,0
-Isle of Hope|GA,Chatham,31.9819,-81.0609,10
+Isle of Hope|GA,Chatham,31.9819,-81.0609,10;GA,Chatham,31.9820,-81.0545,z9
 Isle of Normandy|FL,Miami-Dade,25.8529,-80.1350,0
 Isle of Palms|FL,Duval,30.2841,-81.4293,0;SC,Charleston,32.7868,-79.7948,12
 Isle of Palms South|FL,Duval,30.2677,-81.4326,0

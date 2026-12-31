@@ -12,15 +12,15 @@ Soboba Hot Springs|CA,Riverside,33.7997,-116.9292,0
 Sobol|OK,Pushmataha,34.1612,-95.2386,0
 Sobrante|CA,Contra Costa,38.0021,-122.3494,0
 Socapatoy|AL,Coosa,32.9865,-86.0672,0
-Socastee|SC,Horry,33.6835,-78.9984,13
+Socastee|SC,Horry,33.6835,-78.9984,13;SC,Horry,33.6882,-79.0069,z9
 Social|RI,Providence,42.0040,-71.5084,0
-Social Circle|GA,Walton,33.6562,-83.7182,12
+Social Circle|GA,Walton,33.6562,-83.7182,12;GA,Walton,33.6556,-83.7189,z9
 Social Hill|AR,Hot Spring,34.3320,-92.9132,0
 Social Island|PA,Franklin,39.8848,-77.7114,0
 Social Plains|NC,Franklin,35.8482,-78.2475,0
 Social Town|AL,Crenshaw,31.7118,-86.1819,0
 Socialville|OH,Warren,39.3195,-84.3316,0
-Society Hill|AL,Macon,32.4265,-85.4452,0;MD,St. Mary's,38.2679,-76.6655,0;MS,Jefferson Davis,31.4088,-89.8890,0;NJ,Middlesex,40.5340,-74.4579,0;PA,Philadelphia,39.9409,-75.1474,0;SC,Darlington,34.5127,-79.8509,9
+Society Hill|AL,Macon,32.4265,-85.4452,0;MD,St. Mary's,38.2679,-76.6655,0;MS,Jefferson Davis,31.4088,-89.8890,0;NJ,Middlesex,40.5340,-74.4579,0;PA,Philadelphia,39.9409,-75.1474,0;SC,Darlington,34.5127,-79.8509,9;PA,Philadelphia,39.9451,-75.1490,z9
 Society Hill Acres|WV,Wood,39.1770,-81.5026,0
 Society Meadows|PA,Bucks,40.3557,-75.2748,0
 Sockanosset|RI,Providence,41.7529,-71.4642,0
@@ -269,7 +269,7 @@ Soudan|AR,Lee,34.8262,-90.6593,0;CA,Sacramento,38.6027,-121.2761,0;MN,St. Louis,
 Souder|MO,Ozark,36.7889,-92.4585,0
 Souders|FL,Hillsborough,27.9694,-82.4452,0
 Soudersburg|PA,Lancaster,40.0151,-76.1550,10
-Souderton|PA,Montgomery,40.3118,-75.3252,13
+Souderton|PA,Montgomery,40.3118,-75.3252,13;PA,Montgomery,40.3127,-75.3230,z9
 Soukesburg|PA,Cambria,40.3531,-78.7820,0
 Soul City|NC,Warren,36.4085,-78.2703,0
 Soulard|MO,St. Louis (city),38.6053,-90.2082,0
@@ -433,7 +433,7 @@ South Canyon Country Estates|SD,Pennington,44.1019,-103.3630,0
 South Caperton|WV,Fayette,38.0182,-81.0270,0
 South Carmen|NM,Mora,35.8936,-105.3364,0
 South Carroll Estates|MD,Carroll,39.4120,-77.0330,0
-South Carrollton|KY,Muhlenberg,37.3375,-87.1419,7;MO,Carroll,39.3411,-93.4955,0;NY,Cattaraugus,42.1031,-78.6620,0
+South Carrollton|KY,Muhlenberg,37.3375,-87.1419,7;MO,Carroll,39.3411,-93.4955,0;NY,Cattaraugus,42.1031,-78.6620,0;GA,Carroll,33.5759,-85.0709,z9
 South Carthage|TN,Smith,36.2420,-85.9519,11
 South Carthay|CA,Los Angeles,34.0561,-118.3734,0
 South Carver|MA,Plymouth,41.8407,-70.7467,0
@@ -1029,7 +1029,7 @@ South Shore Park|AR,Cleburne,35.4654,-92.1160,0;OH,Lucas,41.6870,-83.4049,0
 South Shore Port|CA,Santa Clara,37.4266,-122.0411,0
 South Shore Village|TX,Galveston,29.5233,-95.0447,0
 South Shrewsbury|MA,Worcester,42.2765,-71.7162,0
-South Side|FL,Marion,29.4439,-82.2543,0;ME,York,43.1345,-70.6801,0;NC,Forsyth,36.0721,-80.2395,0;OH,Mahoning,41.0695,-80.6640,0;OH,Tuscarawas,40.4770,-81.4496,0;SC,Florence,34.1307,-79.7592,0
+South Side|FL,Marion,29.4439,-82.2543,0;ME,York,43.1345,-70.6801,0;NC,Forsyth,36.0721,-80.2395,0;OH,Mahoning,41.0695,-80.6640,0;OH,Tuscarawas,40.4770,-81.4496,0;SC,Florence,34.1307,-79.7592,0;TX,Anderson,31.7559,-95.6307,z9;TX,Matagorda,28.9792,-95.9669,z9
 South Side Flats|PA,Allegheny,40.4292,-79.9859,0
 South Silver Lake|MN,McLeod,44.8850,-94.1991,0
 South Sioux City|NE,Dakota,42.4739,-96.4136,14
@@ -1142,7 +1142,7 @@ South Washington Addition|UT,Weber,41.2041,-111.9730,0
 South Waterford|ME,Oxford,44.1665,-70.7167,0
 South Waverly|PA,Bradford,41.9976,-76.5372,10
 South Wawona|CA,Mariposa,37.5413,-119.6418,x;CA,Mariposa,37.5424,-119.6449,0
-South Wayne|WI,Lafayette,42.5689,-89.8798,9
+South Wayne|WI,Lafayette,42.5689,-89.8798,9;PA,Delaware,40.0395,-75.3828,z9
 South Weare|NH,Hillsborough,43.0562,-71.7142,0
 South Weber|UT,Davis,41.1324,-111.9302,13
 South Weber Valley Estates|UT,Davis,41.1347,-111.9336,0
@@ -1310,7 +1310,7 @@ Southridge Estates|AR,Hempstead,33.6446,-93.5966,0
 Southridge Nine|UT,Weber,41.1644,-111.8786,0
 Southridge Village|CA,San Bernardino,34.0408,-117.4889,0
 Southshore Falls|FL,Hillsborough,27.7594,-82.4095,0
-Southside|AL,Etowah,33.9245,-86.0225,13;AL,Limestone,34.7737,-86.9645,0;AR,Independence,35.6984,-91.6235,12;AR,Van Buren,35.4265,-92.3899,0;MS,Sunflower,33.3501,-90.5631,0;NC,Lincoln,35.4368,-81.2459,0;PA,York,39.7812,-76.3947,0;TN,Hardin,35.0456,-88.3517,0;TN,Montgomery,36.3714,-87.2956,0;WV,Mason,38.7168,-81.9687,0;NY,Steuben,42.1392,-77.0554,z9
+Southside|AL,Etowah,33.9245,-86.0225,13;AL,Limestone,34.7737,-86.9645,0;AR,Independence,35.6984,-91.6235,12;AR,Van Buren,35.4265,-92.3899,0;MS,Sunflower,33.3501,-90.5631,0;NC,Lincoln,35.4368,-81.2459,0;PA,York,39.7812,-76.3947,0;TN,Hardin,35.0456,-88.3517,0;TN,Montgomery,36.3714,-87.2956,0;WV,Mason,38.7168,-81.9687,0;NY,Steuben,42.1392,-77.0554,z9;GA,Lowndes,30.8246,-83.2707,z9
 Southside Acres|AL,Houston,31.1891,-85.3724,0
 Southside Addition|AR,Lonoke,34.9618,-92.0176,0
 Southside Chesconessex|VA,Accomack,37.7440,-75.7787,10
@@ -1509,3 +1509,15 @@ Solar Hill|VA,Bristol (city),36.6004,-82.1857,z9
 South Rockfish Valley|VA,Nelson,37.8956,-78.8786,z9
 Southern Albemarle|VA,Albemarle,37.8611,-78.5478,z9
 Southwest Mountains|VA,Albemarle,38.0798,-78.2761,z9
+South Candler Street-Agnes Scott College|GA,DeKalb,33.7652,-84.2935,z9
+South Metter|GA,Candler,32.3927,-82.0613,z9
+South Railroad|GA,Mitchell,31.3714,-84.1640,z9
+Southern Railway North Avenue Yards|GA,Fulton,33.7694,-84.3999,z9
+South Chesapeake City|MD,Cecil,39.5269,-75.8137,z9
+South Bethlehem Downtown|PA,Northampton,40.6127,-75.3745,z9
+South Fork Fishing and Hunting Club|PA,Cambria,40.3381,-78.7732,z9
+South Carolina State College|SC,Orangeburg,33.4957,-80.8533,z9
+South Harper|SC,Laurens,34.4919,-82.0161,z9
+South Main|SC,Lee,34.2150,-80.2528,z9
+South Overton|TX,Lubbock,33.5811,-101.8634,z9
+Southern Pacific Depot|TX,Bexar,29.4212,-98.4780,z9

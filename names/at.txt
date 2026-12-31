@@ -39,7 +39,7 @@ Athena|FL,Taylor,29.9880,-83.4943,0;OR,Umatilla,45.8118,-118.4905,10
 Athena West Colonia|TX,El Paso,31.6162,-106.2216,0
 Athendale|TN,Maury,35.6745,-87.0781,0
 Athenia|NJ,Passaic,40.8668,-74.1543,0
-Athens|AL,Limestone,34.8029,-86.9717,15;AR,Howard,34.3146,-93.9769,0;CA,Los Angeles,33.9200,-118.2812,0;GA,Clarke,33.9609,-83.3779,17;IL,Menard,39.9609,-89.7240,11;IN,Fulton,41.0537,-86.1253,0;KS,Woodson,37.9070,-95.6139,0;KY,Casey,37.2484,-84.8907,0;KY,Fayette,37.9492,-84.3641,0;LA,Claiborne,32.6504,-93.0257,8;ME,Somerset,44.9231,-69.6728,0;MI,Calhoun,42.0887,-85.2347,10;MO,Clark,40.5825,-91.6985,0;MS,Monroe,33.8723,-88.4417,0;NE,Richardson,40.0444,-95.9864,x;NY,Greene,42.2604,-73.8096,11;OH,Athens,39.3292,-82.1013,15;PA,Bradford,41.9573,-76.5180,12;TN,McMinn,35.4429,-84.5930,14;TX,Henderson,32.2049,-95.8555,14;UT,Salt Lake,40.7277,-112.0677,0;VA,Caroline,37.9926,-77.4172,0;VT,Windham,43.1337,-72.5679,0;WI,Marathon,45.0330,-90.0740,10;WV,Mercer,37.4223,-81.0162,10
+Athens|AL,Limestone,34.8029,-86.9717,15;AR,Howard,34.3146,-93.9769,0;CA,Los Angeles,33.9200,-118.2812,0;GA,Clarke,33.9609,-83.3779,17;IL,Menard,39.9609,-89.7240,11;IN,Fulton,41.0537,-86.1253,0;KS,Woodson,37.9070,-95.6139,0;KY,Casey,37.2484,-84.8907,0;KY,Fayette,37.9492,-84.3641,0;LA,Claiborne,32.6504,-93.0257,8;ME,Somerset,44.9231,-69.6728,0;MI,Calhoun,42.0887,-85.2347,10;MO,Clark,40.5825,-91.6985,0;MS,Monroe,33.8723,-88.4417,0;NE,Richardson,40.0444,-95.9864,x;NY,Greene,42.2604,-73.8096,11;OH,Athens,39.3292,-82.1013,15;PA,Bradford,41.9573,-76.5180,12;TN,McMinn,35.4429,-84.5930,14;TX,Henderson,32.2049,-95.8555,14;UT,Salt Lake,40.7277,-112.0677,0;VA,Caroline,37.9926,-77.4172,0;VT,Windham,43.1337,-72.5679,0;WI,Marathon,45.0330,-90.0740,10;WV,Mercer,37.4223,-81.0162,10;PA,Bradford,41.9505,-76.5162,z9
 Athens County|OH,,39.334,-82.045,c
 Athensville|IL,Greene,39.4556,-90.1893,0
 Atherton|CA,San Mateo,37.4613,-122.1977,13;IN,Vigo,39.6081,-87.3620,0;LA,East Carroll,32.6985,-91.1704,0;MO,Jackson,39.1861,-94.3055,0;OH,Licking,39.9606,-82.4360,0
@@ -66,7 +66,7 @@ Atlanta|AR,Columbia,33.1187,-93.0527,0;CA,San Joaquin,37.8130,-121.1208,0;CO,Bac
 Atlanta Estates|DE,Sussex,38.6640,-75.6330,0
 Atlanta Junction|GA,Floyd,34.2140,-85.1827,0
 Atlantic|IA,Cass,41.4036,-95.0139,13;MA,Norfolk,42.2807,-71.0287,0;MA,Plymouth,42.2670,-70.8478,0;ME,Hancock,44.1717,-68.4242,0;NC,Carteret,34.8849,-76.3405,9;NH,Rockingham,42.8712,-70.8612,0;PA,Clearfield,40.8448,-78.3950,0;PA,Crawford,41.5048,-80.3390,7;PA,Fayette,39.7781,-79.9156,0;PA,Westmoreland,40.3576,-79.3195,0;VA,Accomack,37.9007,-75.5077,12;WV,Preston,39.3901,-79.7239,x
-Atlantic Beach|FL,Duval,30.3344,-81.3987,14;NC,Carteret,34.6991,-76.7402,10;NY,Nassau,40.5890,-73.7290,11;SC,Horry,33.8027,-78.7164,9
+Atlantic Beach|FL,Duval,30.3344,-81.3987,14;NC,Carteret,34.6991,-76.7402,10;NY,Nassau,40.5890,-73.7290,11;SC,Horry,33.8027,-78.7164,9;SC,Horry,33.8034,-78.7176,z9
 Atlantic Beach Estates|NY,Nassau,40.5867,-73.7114,0
 Atlantic City|MT,Lewis and Clark,46.7855,-112.4175,x;NJ,Atlantic,39.3643,-74.4229,15;WY,Fremont,42.4966,-108.7307,12
 Atlantic County|NJ,,39.469,-74.634,c
@@ -153,3 +153,6 @@ Athens Technical College|GA,Clarke,33.9902,-83.3396,y11
 Atlantic Institute of Oriental Medicine|FL,Broward,26.1220,-80.1422,y8
 Athens Lower Village|NY,Greene,42.2610,-73.8110,z9
 Attica Market and Main|NY,Wyoming,42.8665,-78.2838,z9
+ATCO-Goodyear Mill and Mill Village|GA,Bartow,34.1791,-84.8192,z9
+Athens Warehouse|GA,Clarke,33.9591,-83.3714,z9
+Atlanticville|SC,Charleston,32.7645,-79.8337,z9

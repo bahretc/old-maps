@@ -102,7 +102,7 @@ Tiflis|WA,Grant,47.0693,-119.0586,0
 Tifllie|PA,Adams,39.8584,-77.3255,0
 Tift Corner|MI,Newaygo,43.3959,-85.6228,0
 Tift County|GA,,31.457,-83.527,c
-Tifton|GA,Tift,31.4505,-83.5085,14
+Tifton|GA,Tift,31.4505,-83.5085,14;GA,Tift,31.4535,-83.5092,z9
 Tiftonia|TN,Hamilton,35.0204,-85.3661,0
 Tigard|OR,Washington,45.4312,-122.7715,16
 Tiger|AZ,Pinal,32.7078,-110.6823,0;CO,Summit,39.5228,-105.9621,x;GA,Rabun,34.8470,-83.4329,9;OH,Trumbull,41.1342,-80.9059,0;OK,Rogers,36.1887,-95.8047,0;WA,Pend Oreille,48.6916,-117.4077,0
@@ -400,7 +400,7 @@ Titu|IA,Washington,41.2750,-91.7918,0
 Titus|AL,Elmore,32.7124,-86.3183,0;CA,San Diego,32.6326,-116.1797,0;GA,Towns,34.9470,-83.6316,0;IL,Greene,39.1934,-90.5787,0;IN,Harrison,38.0542,-86.2561,0;MI,Mecosta,43.6684,-85.1070,0;TN,Campbell,36.3917,-84.2791,0
 Titus County|TX,,33.217,-94.966,c
 Titus Estates|MD,Frederick,39.2757,-77.4928,0
-Titusville|FL,Brevard,28.6122,-80.8076,16;NJ,Mercer,40.3096,-74.8804,8;NY,Dutchess,41.6676,-73.8740,9;PA,Crawford,41.6270,-79.6737,12
+Titusville|FL,Brevard,28.6122,-80.8076,16;NJ,Mercer,40.3096,-74.8804,8;NY,Dutchess,41.6676,-73.8740,9;PA,Crawford,41.6270,-79.6737,12;PA,Crawford,41.6308,-79.6746,z9
 Tiverton|RI,Newport,41.6259,-71.2134,11
 Tiverton Center|OH,Coshocton,40.4181,-82.1382,0
 Tiverton Four Corners|RI,Newport,41.5709,-71.1878,0
@@ -412,3 +412,5 @@ TI|IL,Cook,42.0101,-87.7609,y8,Hebrew Theological College
 Tiffin University|OH,Seneca,41.1183,-83.1842,y11
 Tidewater Community College|VA,Norfolk (city),36.8501,-76.2914,y14
 Tillamook Bay Community College|OR,Tillamook,45.4566,-123.8136,y8
+Tindall Heights|GA,Bibb,32.8234,-83.6433,z9
+Titusville Iron Works|PA,Crawford,41.6247,-79.6763,z9

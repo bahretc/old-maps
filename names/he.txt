@@ -400,7 +400,7 @@ Henagar|AL,DeKalb,34.6351,-85.7672,11
 Henard|TN,Overton,36.3445,-85.3194,x
 Henard Mill|TN,Hawkins,36.4829,-82.9877,0
 Henardtown|TN,Hawkins,36.3843,-83.0127,0
-Henderson|AL,Morgan,34.4851,-86.8311,0;AL,Pike,31.6665,-86.0733,0;AR,Baxter,36.3806,-92.2277,12;CA,San Mateo,37.4794,-122.1655,0;CO,Adams,39.9205,-104.8658,0;FL,Hillsborough,28.0133,-82.1322,0;GA,Chatham,32.0081,-81.2589,10;GA,Houston,32.3413,-83.7893,0;IA,Mills,41.1406,-95.4311,7;IL,Knox,41.0250,-90.3562,8;IL,Macoupin,39.1559,-89.7954,0;IN,Rush,39.6695,-85.5203,0;KY,Henderson,37.8362,-87.5900,15;LA,East Carroll,32.5760,-91.0846,x;LA,St. Martin,30.3133,-91.7904,11;MD,Caroline,39.0743,-75.7660,7;MI,Shiawassee,43.0864,-84.1953,11;MN,Sibley,44.5283,-93.9077,10;MO,Webster,37.1412,-93.0599,0;MS,Wayne,31.4488,-88.7737,0;MT,Mineral,47.3583,-115.3099,0;NC,Vance,36.3296,-78.3992,14;NC,Wilkes,36.1687,-81.1343,x;NE,York,40.7797,-97.8123,10;NV,Clark,36.0397,-114.9819,18;NY,Jefferson,43.8470,-76.1819,8;PA,Clarion,41.1745,-79.2767,0;PA,Clearfield,40.8606,-78.3831,0;PA,Montgomery,40.0896,-75.3463,0;TN,Chester,35.4392,-88.6414,13;TX,Rusk,32.1532,-94.7994,14;VA,Washington,36.8743,-81.8565,0;WV,Mason,38.8337,-82.1382,8
+Henderson|AL,Morgan,34.4851,-86.8311,0;AL,Pike,31.6665,-86.0733,0;AR,Baxter,36.3806,-92.2277,12;CA,San Mateo,37.4794,-122.1655,0;CO,Adams,39.9205,-104.8658,0;FL,Hillsborough,28.0133,-82.1322,0;GA,Chatham,32.0081,-81.2589,10;GA,Houston,32.3413,-83.7893,0;IA,Mills,41.1406,-95.4311,7;IL,Knox,41.0250,-90.3562,8;IL,Macoupin,39.1559,-89.7954,0;IN,Rush,39.6695,-85.5203,0;KY,Henderson,37.8362,-87.5900,15;LA,East Carroll,32.5760,-91.0846,x;LA,St. Martin,30.3133,-91.7904,11;MD,Caroline,39.0743,-75.7660,7;MI,Shiawassee,43.0864,-84.1953,11;MN,Sibley,44.5283,-93.9077,10;MO,Webster,37.1412,-93.0599,0;MS,Wayne,31.4488,-88.7737,0;MT,Mineral,47.3583,-115.3099,0;NC,Vance,36.3296,-78.3992,14;NC,Wilkes,36.1687,-81.1343,x;NE,York,40.7797,-97.8123,10;NV,Clark,36.0397,-114.9819,18;NY,Jefferson,43.8470,-76.1819,8;PA,Clarion,41.1745,-79.2767,0;PA,Clearfield,40.8606,-78.3831,0;PA,Montgomery,40.0896,-75.3463,0;TN,Chester,35.4392,-88.6414,13;TX,Rusk,32.1532,-94.7994,14;VA,Washington,36.8743,-81.8565,0;WV,Mason,38.8337,-82.1382,8;TX,Rusk,32.1530,-94.7992,z9
 Henderson Beach|FL,Hillsborough,27.9265,-82.5231,0
 Henderson Chapel|TX,Concho,31.3693,-100.0023,0
 Henderson Corner|MD,Montgomery,39.2021,-77.2455,0
@@ -857,3 +857,4 @@ Henry T. Oxnard|CA,Ventura,34.2002,-119.1873,z9
 Hermitage-Whitney|FL,Sarasota,26.9615,-82.3839,z9
 Helen Hill|NY,Franklin,44.3270,-74.1257,z9
 Hermitage Road Warehouse|VA,Richmond (city),37.5678,-77.4574,z9
+Henry Albertson Subdivision|PA,Delaware,39.9429,-75.2722,z9

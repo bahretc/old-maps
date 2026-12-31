@@ -17,7 +17,7 @@ Kneeland|CA,Humboldt,40.7612,-123.9948,0;MI,Oscoda,44.7106,-84.0914,0;WI,Racine,
 Knellsville|WI,Ozaukee,43.4142,-87.8709,0
 Knepper|PA,Franklin,39.8326,-77.5705,0
 Knettishall|MD,Baltimore,39.3929,-76.5697,0
-Knickerbocker|NV,Nye,38.9152,-117.5907,x;PA,Chester,40.0426,-75.5038,0;TX,Tom Green,31.2666,-100.6232,0
+Knickerbocker|NV,Nye,38.9152,-117.5907,x;PA,Chester,40.0426,-75.5038,0;TX,Tom Green,31.2666,-100.6232,0;PA,Blair,40.4865,-78.4136,z9
 Knickerbocker Corner|NY,Ontario,42.9620,-77.0961,0
 Knickerbocker Village|NY,New York,40.7106,-73.9958,0
 Knierim|IA,Calhoun,42.4555,-94.4569,6

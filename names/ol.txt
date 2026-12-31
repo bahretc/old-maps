@@ -98,7 +98,7 @@ Old Chinatown|CA,Los Angeles,34.0561,-118.2367,x;OH,Cuyahoga,41.5089,-81.6778,0
 Old Christian Place|TX,Culberson,31.5407,-104.2808,0
 Old Christianburg|KY,Shelby,38.2815,-85.0850,0
 Old Church|GA,Burke,33.0460,-81.9373,0;VA,Hanover,37.6446,-77.2211,0
-Old City|MA,Middlesex,42.6376,-71.7295,0;ME,Piscataquis,46.0123,-68.8664,0;NY,Herkimer,43.1628,-74.9849,0;PA,Philadelphia,39.9465,-75.1468,0;VT,Orange,43.8803,-72.3679,0
+Old City|MA,Middlesex,42.6376,-71.7295,0;ME,Piscataquis,46.0123,-68.8664,0;NY,Herkimer,43.1628,-74.9849,0;PA,Philadelphia,39.9465,-75.1468,0;VT,Orange,43.8803,-72.3679,0;PA,Philadelphia,39.9528,-75.1455,z9
 Old Clarendon|PA,Warren,41.7739,-79.1017,0
 Old Clay City Road|KY,Powell,37.8624,-83.8806,x
 Old Clyattville|GA,Lowndes,30.7105,-83.3202,0
@@ -766,3 +766,21 @@ Old Town Green|NY,Suffolk,40.8750,-73.4140,z9
 Old Town Hall|NY,Suffolk,40.8716,-73.4234,z9
 Old Kentucky Turnpike|VA,Tazewell,37.0889,-81.7635,z9
 Old Wythe|VA,Hampton (city),37.0035,-76.3658,z9
+Old Clinton|GA,Jones,32.9969,-83.5588,z9
+Old Catonsville|MD,Baltimore,39.2723,-76.7441,z9
+Old East Baltimore|MD,Baltimore (city),39.3053,-76.6041,z9
+Old Goucher College|MD,Baltimore (city),39.3145,-76.6159,z9
+Old West Baltimore|MD,Baltimore (city),39.3040,-76.6377,z9
+Old Allegheny Rows|PA,Allegheny,40.4590,-80.0181,z9
+Old Conemaugh Borough|PA,Cambria,40.3271,-78.9107,z9
+Old Downtown Harrisburg|PA,Dauphin,40.2604,-76.8794,z9
+Old Mauch Chunk|PA,Carbon,40.8623,-75.7426,z9
+Old Pottstown|PA,Montgomery,40.2456,-75.6464,z9
+Old Uptown Harrisburg|PA,Dauphin,40.2741,-76.8949,z9
+Oley Township|PA,Berks,40.3687,-75.7711,z9
+Old Shandon|SC,Richland,34.0029,-81.0041,z9
+Olympia Mill Village|SC,Richland,33.9787,-81.0326,z9
+Old San Antonio City Cemeteries|TX,Bexar,29.4192,-98.4647,z9
+Old San Francisco|TX,El Paso,31.7593,-106.4946,z9
+Old Sixth Ward|TX,Harris,29.7661,-95.3775,z9
+Old West Austin|TX,Travis,30.2972,-97.7532,z9

@@ -60,7 +60,7 @@ Ashbridge Farms|PA,Chester,39.9726,-75.5276,0
 Ashbrook|FL,Hillsborough,27.9789,-82.1860,0;KY,Anderson,37.9320,-85.0458,0
 Ashbrook Park|NC,Iredell,35.7754,-80.9509,0
 Ashburk|NC,Nash,35.9071,-77.8505,0
-Ashburn|GA,Turner,31.7060,-83.6532,12;IL,Cook,41.7475,-87.7112,0;MO,Pike,39.5448,-91.1688,6;TN,Robertson,36.6212,-86.8286,0;VA,Loudoun,39.0437,-77.4875,13
+Ashburn|GA,Turner,31.7060,-83.6532,12;IL,Cook,41.7475,-87.7112,0;MO,Pike,39.5448,-91.1688,6;TN,Robertson,36.6212,-86.8286,0;VA,Loudoun,39.0437,-77.4875,13;GA,Turner,31.7065,-83.6536,z9
 Ashburn Farm|VA,Loudoun,39.0357,-77.5011,0
 Ashburn Hills|VA,Stafford,38.4178,-77.6058,0
 Ashburn Junction|VA,Loudoun,39.0709,-77.4797,0
@@ -298,3 +298,4 @@ Asheboro Downtown|NC,Randolph,35.7057,-79.8158,z9
 Asilomar Conference Grounds Warnecke|CA,Monterey,36.3696,-121.5616,z9
 Ashokan Field Campus|NY,Ulster,41.9335,-74.1986,z9
 Ashton Heights|VA,Arlington,38.8774,-77.1007,z9
+Ashley River|SC,Dorchester,32.9126,-80.1227,z9

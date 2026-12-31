@@ -541,7 +541,7 @@ Star Harbor|TX,Henderson,32.1921,-96.0530,9
 Star Heights|UT,Davis,40.8566,-111.8752,0
 Star Hill|DE,Kent,39.1054,-75.5405,0
 Star Hill Village|DE,Kent,39.1001,-75.5371,0
-Star Junction|PA,Fayette,40.0626,-79.7637,10
+Star Junction|PA,Fayette,40.0626,-79.7637,10;PA,Fayette,40.0618,-79.7618,z9
 Star Lake|NY,St. Lawrence,44.1598,-75.0316,11;WA,King,47.3579,-122.2915,0;WI,Vilas,46.0383,-89.4724,0
 Star Landing|DE,Sussex,38.7609,-75.2024,0
 Star Mill|IN,LaGrange,41.7453,-85.4375,0
@@ -618,7 +618,7 @@ Starr School|MT,Glacier,48.5891,-113.1406,11
 Starrs Corners|OH,Mahoning,41.0245,-80.7115,0
 Starrs Mill|GA,Fayette,33.3273,-84.5124,0
 Starrs Point|OR,Lane,44.2707,-123.2957,x
-Starrsville|GA,Newton,33.5396,-83.8193,0
+Starrsville|GA,Newton,33.5396,-83.8193,0;GA,Newton,33.5289,-83.8094,z9
 Starrucca|PA,Wayne,41.8998,-75.4707,7
 Starrville|TX,Smith,32.4699,-95.1161,0
 Starsdale Manor|SC,Greenville,34.9171,-82.4221,0
@@ -651,7 +651,7 @@ State Park|SC,Richland,34.0907,-80.9662,0
 State Park Acres|SC,Richland,34.1177,-80.9418,0
 State Park Place|IL,Madison,38.6587,-90.0473,0
 State Road|IL,Champaign,40.0761,-87.9584,0;ME,Aroostook,46.7312,-68.1523,0;NC,Surry,36.3260,-80.8676,0;OH,Trumbull,41.3003,-80.8979,0
-Stateburg|SC,Sumter,33.9577,-80.5348,12
+Stateburg|SC,Sumter,33.9577,-80.5348,12;SC,Sumter,33.9697,-80.5152,z9
 Stateline|CA,El Dorado,38.9582,-119.9438,0;NV,Douglas,38.9624,-119.9399,9;NV,Esmeralda,37.2966,-117.4062,0;WA,Walla Walla,46.0010,-118.4144,0
 Stately Acres|IL,Will,41.6294,-87.9939,0
 Stately Oak|VA,Northumberland,37.9799,-76.5594,0
@@ -666,7 +666,7 @@ Statesville|AL,Autauga,32.4696,-86.8305,0;NC,Iredell,35.7826,-80.8873,15;TN,Wils
 Statesville West|NC,Iredell,35.7854,-80.9309,0
 Stateway Gardens|IL,Cook,41.8298,-87.6278,x
 Statewood|NC,Mecklenburg,35.1829,-80.7495,0
-Statham|GA,Barrow,33.9651,-83.5966,12
+Statham|GA,Barrow,33.9651,-83.5966,12;GA,Barrow,33.9649,-83.5949,z9
 Statham Shoals|GA,Wilcox,31.9668,-83.2829,0
 Stathams Landing|GA,Houston,32.5710,-83.5735,0
 Static|KY,Clinton,36.6220,-85.0850,0;TN,Pickett,36.6217,-85.0861,0
@@ -974,7 +974,7 @@ Stevenson Mill|IN,Hamilton,39.9850,-86.0219,0
 Stevenson Park|MD,Anne Arundel,39.1265,-76.6475,0
 Stevenson Ranch|CA,Los Angeles,34.3877,-118.5844,12
 Stevenstown|PA,York,40.1015,-76.9875,0;WI,La Crosse,44.0364,-91.1715,0
-Stevensville|MD,Queen Anne's,38.9807,-76.3144,12;ME,Aroostook,46.7962,-67.8645,0;MI,Berrien,42.0145,-86.5195,10;MT,Ravalli,46.5099,-114.0932,11;NV,Pershing,40.3413,-118.0960,x;PA,Bradford,41.7606,-76.1763,0;VA,King and Queen,37.7279,-76.9197,0;VT,Chittenden,44.5051,-72.8665,0
+Stevensville|MD,Queen Anne's,38.9807,-76.3144,12;ME,Aroostook,46.7962,-67.8645,0;MI,Berrien,42.0145,-86.5195,10;MT,Ravalli,46.5099,-114.0932,11;NV,Pershing,40.3413,-118.0960,x;PA,Bradford,41.7606,-76.1763,0;VA,King and Queen,37.7279,-76.9197,0;VT,Chittenden,44.5051,-72.8665,0;MD,Queen Anne's,38.9814,-76.3133,z9
 Stevenswood|MD,Baltimore,39.3571,-76.7766,0
 Stever Mill|NY,Fulton,43.0665,-74.1621,0
 Stevinson|CA,Merced,37.3277,-120.8516,10
@@ -1056,7 +1056,7 @@ Still Bluff|NC,Pender,34.4318,-78.1461,0
 Still Brook|TN,Knox,36.0987,-83.9271,0
 Still Creek|PA,Schuylkill,40.8559,-75.9999,0
 Still Meadows|IL,Kane,41.8850,-88.4456,0;NC,Transylvania,35.3048,-82.6235,0
-Still Pond|MD,Kent,39.3293,-76.0455,7
+Still Pond|MD,Kent,39.3293,-76.0455,7;MD,Kent,39.3240,-76.0472,z9
 Still Pond Station|MD,Kent,39.3046,-76.0372,0
 Still River|MA,Worcester,42.4918,-71.6176,0
 Still Valley|NJ,Warren,40.6740,-75.1385,0
@@ -1178,7 +1178,7 @@ Stockwood|NC,Buncombe,35.5340,-82.5171,0
 Stockwood Estates|GA,Cherokee,34.0815,-84.5260,0
 Stoddard|MD,Baltimore,39.5329,-76.6480,0;MO,Stoddard,36.7914,-90.0343,0;NE,Thayer,40.0889,-97.6142,x;NH,Cheshire,43.0787,-72.1145,0;UT,Morgan,41.0669,-111.7113,0;WI,Vernon,43.6619,-91.2185,10
 Stoddard County|MO,,36.856,-89.944,c
-Stoddartsville|PA,Luzerne,41.1298,-75.6282,0
+Stoddartsville|PA,Luzerne,41.1298,-75.6282,0;PA,Luzerne,41.1297,-75.6283,z9
 Stoddert|VA,Cumberland,37.3504,-78.2950,0
 Stoehrs|IL,Tazewell,40.5231,-89.6937,0
 Stoil|CA,Tulare,35.9180,-119.4254,0
@@ -1233,7 +1233,7 @@ Stone Hedge|FL,Hillsborough,27.9532,-82.1391,0;IL,Cook,42.1078,-87.8411,0
 Stone Hedge Estates|KY,Scott,38.2487,-84.5702,0
 Stone Hedge Manor|IL,Cook,42.1081,-87.8464,0
 Stone Heights|TX,Harris,29.8106,-95.3874,0
-Stone Hill|MO,Dent,37.6017,-91.3421,0;PA,Lancaster,39.9543,-76.3530,0
+Stone Hill|MO,Dent,37.6017,-91.3421,0;PA,Lancaster,39.9543,-76.3530,0;MD,Baltimore (city),39.3236,-76.6291,z9
 Stone Hollow|FL,Hillsborough,27.9024,-82.2184,0
 Stone House|NV,Humboldt,40.8371,-117.1721,x;NV,Nye,38.6752,-116.7987,x;PA,Clarion,41.1903,-79.3617,0;WV,Taylor,39.2765,-80.0117,x
 Stone House Corner|PA,Bradford,41.8148,-76.1369,0
@@ -1246,7 +1246,7 @@ Stone Mill|GA,Gwinnett,33.9320,-84.0110,0;NJ,Hunterdon,40.6815,-74.8796,0;VA,Was
 Stone Mill Estates|NC,Rockingham,36.4285,-79.8887,0
 Stone Mill Run|GA,DeKalb,33.8209,-84.1752,0
 Stone Mills|NY,Jefferson,44.1145,-75.9738,0
-Stone Mountain|GA,DeKalb,33.8082,-84.1702,13;VA,Bedford,37.1858,-79.5554,0
+Stone Mountain|GA,DeKalb,33.8082,-84.1702,13;VA,Bedford,37.1858,-79.5554,0;GA,DeKalb,33.8076,-84.1707,z9
 Stone Park|IL,Cook,41.9056,-87.8837,12;SC,Charleston,32.7802,-80.0165,0
 Stone Place|CA,Tulare,35.9025,-118.7343,0
 Stone Quarry Mills|IN,Henry,39.8459,-85.4822,0
@@ -1305,7 +1305,7 @@ Stonehurst West|NJ,Monmouth,40.2301,-74.3038,0
 Stonelake|MD,Frederick,39.3512,-77.2308,0
 Stonelake Ranch|FL,Hillsborough,28.0559,-82.2629,0
 Stoneledge|SC,Greenville,34.8404,-82.2798,0
-Stoneleigh|FL,Hillsborough,28.0713,-82.5081,0;MD,Baltimore,39.3807,-76.6030,0;MD,Harford,39.5440,-76.3636,0
+Stoneleigh|FL,Hillsborough,28.0713,-82.5081,0;MD,Baltimore,39.3807,-76.6030,0;MD,Harford,39.5440,-76.3636,0;MD,Baltimore,39.3796,-76.6041,z9
 Stoneleigh Square|MD,Harford,39.4251,-76.3191,0
 Stonelick|OH,Clermont,39.1226,-84.1902,0
 Stoneman|CA,Los Angeles,34.0886,-118.1223,0
@@ -1466,7 +1466,7 @@ Stotts City|MO,Lawrence,37.1037,-93.9497,7
 Stotts Crossroads|NC,Wilson,35.7407,-78.0628,0;VA,Isle of Wight,36.9263,-76.7702,0
 Stottsville|GA,Habersham,34.5301,-83.4874,0;PA,Chester,39.9595,-75.8883,0
 Stottville|NY,Columbia,42.2862,-73.7387,12
-Stouchsburg|PA,Berks,40.3801,-76.2322,10
+Stouchsburg|PA,Berks,40.3801,-76.2322,10;PA,Berks,40.3796,-76.2309,z9
 Stoudertown|OH,Fairfield,39.8676,-82.6913,0
 Stoufferstown|PA,Franklin,39.9279,-77.6305,0
 Stough|AL,Fayette,33.6957,-87.7445,0
@@ -1511,7 +1511,7 @@ Stowers Hill|AL,Etowah,34.0140,-86.1069,0
 Stowersville|NY,Essex,44.2867,-73.5212,0;VA,Bland,37.1912,-81.2401,0
 Stoy|IL,Crawford,38.9975,-87.8331,7
 Stoys Landing|NJ,Camden,39.9165,-75.0343,0
-Stoystown|PA,Somerset,40.1034,-78.9495,8
+Stoystown|PA,Somerset,40.1034,-78.9495,8;PA,Somerset,40.1025,-78.9543,z9
 Strabane|NC,Lenoir,35.1952,-77.7747,0;PA,Washington,40.2509,-80.1978,8
 Strables Corners|PA,Butler,40.7384,-79.9442,0
 Strader|LA,Tangipahoa,30.3235,-90.4076,0
@@ -1545,7 +1545,7 @@ Strange Creek|WV,Braxton,38.5632,-80.8979,0
 Stranger|TX,Falls,31.3268,-96.7244,0
 Strangers Home|AR,Lawrence,35.9204,-91.1285,0
 Strangford|PA,Indiana,40.4301,-79.2209,0
-Strasburg|CO,Adams,39.7383,-104.3233,14;IL,Shelby,39.3525,-88.6192,9;MI,Monroe,41.9142,-83.5024,0;MO,Cass,38.7600,-94.1663,7;ND,Emmons,46.1336,-100.1615,8;OH,Tuscarawas,40.5948,-81.5268,11;PA,Lancaster,39.9832,-76.1841,12;VA,Shenandoah,38.9887,-78.3586,13
+Strasburg|CO,Adams,39.7383,-104.3233,14;IL,Shelby,39.3525,-88.6192,9;MI,Monroe,41.9142,-83.5024,0;MO,Cass,38.7600,-94.1663,7;ND,Emmons,46.1336,-100.1615,8;OH,Tuscarawas,40.5948,-81.5268,11;PA,Lancaster,39.9832,-76.1841,12;VA,Shenandoah,38.9887,-78.3586,13;PA,Lancaster,39.9817,-76.1859,z9
 Strasburg Court|PA,Chester,39.9703,-75.5634,0
 Strasburg Junction|VA,Shenandoah,38.9971,-78.3781,0
 Strata|AL,Montgomery,32.0346,-86.2941,0
@@ -1954,3 +1954,18 @@ Staunton River State Park|VA,Halifax,36.6960,-78.6800,z9
 Stuart Addition|VA,Staunton (city),38.1544,-79.0674,z9
 Stuart Downtown|VA,Patrick,36.6370,-80.2682,z9
 Stuart Uptown|VA,Patrick,36.6416,-80.2699,z9
+St. Marys|GA,Camden,30.7436,-81.5565,z9;PA,Elk,41.4287,-78.5633,z9
+Stark Mill and Mill Village|GA,Troup,33.1797,-84.9076,z9
+Stewart Avenue Industrial|GA,Fulton,33.7373,-84.4077,z9
+Stonewall Park|GA,DeKalb,33.7411,-84.3519,z9
+St. Charles College|MD,Baltimore,39.2694,-76.7147,z9
+St. Clement's Island|MD,St. Mary's,38.2113,-76.7457,z9
+St. John's Church at Creagerstown|MD,Frederick,39.5765,-77.3632,z9
+St. Michaels|MD,Talbot,38.7847,-76.2229,z9
+St. Thomas' Episcopal Parish|MD,Prince George's,38.7473,-76.7595,z9
+St. Peters Village|PA,Chester,40.1809,-75.7291,z9
+Strip|PA,Allegheny,40.4507,-79.9856,z9
+St. John's|SC,Darlington,34.3059,-79.8727,z9
+State Epileptic Colony|TX,Taylor,32.4124,-99.7162,z9
+Stephenville Downtown|TX,Erath,32.2210,-98.2025,z9
+Sterne-Hoya|TX,Nacogdoches,31.6009,-94.6514,z9

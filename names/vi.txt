@@ -90,7 +90,7 @@ Vida|AL,Autauga,32.6101,-86.6744,0;LA,Iberia,30.0341,-91.7304,0;MO,Phelps,37.857
 Vida Junction|AL,Autauga,32.5740,-86.6822,0
 Vidal|CA,San Bernardino,34.1189,-114.5102,0
 Vidal Junction|CA,San Bernardino,34.1886,-114.5741,0
-Vidalia|GA,Toombs,32.2177,-82.4135,13;LA,Concordia,31.5654,-91.4259,12
+Vidalia|GA,Toombs,32.2177,-82.4135,13;LA,Concordia,31.5654,-91.4259,12;GA,Toombs,32.2246,-82.4116,z9
 Vidaurri|TX,Refugio,28.4367,-97.1369,0
 Videt Place|LA,East Baton Rouge,30.4946,-91.1087,0
 Vidette|AL,Crenshaw,31.7329,-86.1950,0;AR,Fulton,36.4273,-92.1185,0;GA,Burke,33.0377,-82.2473,7
@@ -99,7 +99,7 @@ Vidrine|LA,Evangeline,30.6927,-92.3982,0
 Viejo San Acacio|CO,Costilla,37.2028,-105.5083,0
 Viele|IA,Lee,40.6131,-91.4338,0
 Vieman|MO,Gasconade,38.1863,-91.5834,x
-Vienna|AL,Pickens,33.0187,-88.1920,0;GA,Dooly,32.0916,-83.7955,12;IL,Johnson,37.4153,-88.8978,10;IN,Scott,38.6489,-85.7689,0;LA,Lincoln,32.5910,-92.6479,9;MD,Dorchester,38.4848,-75.8247,8;ME,Kennebec,44.5334,-69.9848,0;MI,Monroe,41.7870,-83.4780,0;MO,Maries,38.1867,-91.9471,9;NC,Forsyth,36.1376,-80.4020,0;NJ,Warren,40.8687,-74.8891,11;NY,Oneida,43.2395,-75.7024,0;OH,Trumbull,41.2378,-80.6642,0;SD,Clark,44.7030,-97.5015,6;TX,Lavaca,29.3783,-96.7925,0;VA,Fairfax,38.9012,-77.2653,14;WV,Wood,39.3270,-81.5485,13
+Vienna|AL,Pickens,33.0187,-88.1920,0;GA,Dooly,32.0916,-83.7955,12;IL,Johnson,37.4153,-88.8978,10;IN,Scott,38.6489,-85.7689,0;LA,Lincoln,32.5910,-92.6479,9;MD,Dorchester,38.4848,-75.8247,8;ME,Kennebec,44.5334,-69.9848,0;MI,Monroe,41.7870,-83.4780,0;MO,Maries,38.1867,-91.9471,9;NC,Forsyth,36.1376,-80.4020,0;NJ,Warren,40.8687,-74.8891,11;NY,Oneida,43.2395,-75.7024,0;OH,Trumbull,41.2378,-80.6642,0;SD,Clark,44.7030,-97.5015,6;TX,Lavaca,29.3783,-96.7925,0;VA,Fairfax,38.9012,-77.2653,14;WV,Wood,39.3270,-81.5485,13;GA,Dooly,32.0930,-83.7924,z9
 Vienna Bend|LA,Natchitoches,31.7324,-93.0410,10
 Vienna Center|OH,Trumbull,41.2345,-80.6541,9
 Vienna Corners|MI,Otsego,44.9703,-84.3708,0
@@ -403,7 +403,7 @@ Vineland Park|AL,Jefferson,33.4398,-86.9947,0;NC,Cumberland,35.0102,-78.8922,0
 Vinemaple|OR,Clatsop,45.8884,-123.5443,0
 Vinemont|AL,Cullman,34.2418,-86.8661,0;PA,Berks,40.2820,-76.0811,0
 Vines Mill|AL,Jefferson,33.4932,-87.1644,0
-Vineville|GA,Bibb,32.8443,-83.6599,0
+Vineville|GA,Bibb,32.8443,-83.6599,0;GA,Bibb,32.8464,-83.6591,z9
 Vinewood|KS,Wyandotte,39.1717,-94.7936,0
 Vinewood Beach|OH,Lake,41.6537,-81.4559,0
 Viney Grove|AR,Washington,36.0084,-94.3302,0
@@ -494,7 +494,7 @@ Virginia Terrace|FL,Hillsborough,27.9138,-82.5081,0
 Virginias Chesapeake Shores|VA,Northampton,37.2279,-76.0099,0
 Virginiatown|CA,Placer,38.9005,-121.2147,0
 Virginius|WV,Jefferson,39.3215,-77.7397,x
-Virginville|PA,Berks,40.5240,-75.8730,10;WV,Brooke,40.2928,-80.5237,0
+Virginville|PA,Berks,40.5240,-75.8730,10;WV,Brooke,40.2928,-80.5237,0;PA,Berks,40.5234,-75.8702,z9
 Virlilia|MS,Madison,32.6262,-90.1315,0
 Viropa|WV,Harrison,39.4115,-80.2820,0
 Viroqua|WI,Vernon,43.5569,-90.8887,12
@@ -589,3 +589,5 @@ Vinton Downtown|VA,Roanoke,37.2797,-79.8975,z9
 Violet Bank|VA,Colonial Heights (city),37.2428,-77.4048,z9
 Virginia Metalcrafters|VA,Waynesboro (city),38.0641,-78.8740,z9
 Virginia National Bank Headquarters|VA,Norfolk (city),36.8456,-76.2893,z9
+Virginia-Highland|GA,Fulton,33.7833,-84.3569,z9
+Village of Edgewood|PA,Bucks,40.2234,-74.8744,z9

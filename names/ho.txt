@@ -343,7 +343,7 @@ Holley and Whitney|UT,Weber,41.1588,-112.0449,0
 Hollicott Crossing|TX,Oldham,35.5328,-102.3796,0
 Holliday|IL,Fayette,39.2164,-88.8248,0;KS,Johnson,39.0383,-94.8080,0;KY,Morgan,37.8109,-83.2230,0;MO,Monroe,39.4945,-92.1288,7;PA,Cumberland,40.1940,-76.9741,0;TX,Archer,33.8162,-98.6951,11;VA,Hanover,37.9343,-77.6078,0
 Holliday Landing|MO,Wayne,37.0362,-90.4229,0
-Hollidaysburg|PA,Blair,40.4273,-78.3889,12
+Hollidaysburg|PA,Blair,40.4273,-78.3889,12;PA,Blair,40.4301,-78.3912,z9
 Hollin Hills|VA,Fairfax,38.7573,-77.0661,0;VA,Fairfax,38.7585,-77.0624,z9
 Hollindale|VA,Fairfax,38.7509,-77.0633,0
 Hollinger|NE,Furnas,40.1592,-99.7079,0
@@ -613,13 +613,13 @@ Homedale|ID,Owyhee,43.6177,-116.9338,12
 Homefinders|IL,Cook,42.1192,-87.7894,0
 Homeier|MI,Marquette,46.7724,-87.6799,0
 Homelake|CO,Rio Grande,37.5756,-106.0970,0
-Homeland|CA,Riverside,33.7431,-117.1092,11;FL,Polk,27.8178,-81.8245,8;GA,Charlton,30.8561,-82.0209,10;MD,Baltimore (city),39.3582,-76.6244,0;MO,Howell,36.6676,-91.9193,0;PA,Lancaster,40.0640,-76.2866,0;VA,Culpeper,38.6098,-78.0322,0;WV,Lewis,39.1229,-80.3962,0
+Homeland|CA,Riverside,33.7431,-117.1092,11;FL,Polk,27.8178,-81.8245,8;GA,Charlton,30.8561,-82.0209,10;MD,Baltimore (city),39.3582,-76.6244,0;MO,Howell,36.6676,-91.9193,0;PA,Lancaster,40.0640,-76.2866,0;VA,Culpeper,38.6098,-78.0322,0;WV,Lewis,39.1229,-80.3962,0;MD,Baltimore (city),39.3598,-76.6184,z9
 Homeland Gardens|PA,York,39.9207,-76.7105,0
 Homeland Hills|VA,Roanoke,37.2079,-79.9031,0
 Homeland Park|FL,Hillsborough,28.0044,-82.1260,0;MD,Anne Arundel,39.1934,-76.6714,0;SC,Anderson,34.4707,-82.6707,12
 Homelands|CA,San Diego,32.7417,-116.9725,0;FL,Hillsborough,27.9941,-82.4950,0
 Homeplace|UT,Davis,41.0666,-111.9666,0;VA,Roanoke,37.2168,-80.0400,0;VA,Salem (city),37.2690,-80.0548,0
-Homer|AL,DeKalb,34.2634,-85.9072,x;CA,San Bernardino,34.9200,-114.9369,0;GA,Banks,34.3337,-83.4991,11;IA,Hamilton,42.3739,-93.9236,0;IL,Champaign,40.0348,-87.9581,10;IN,Rush,39.5781,-85.5780,7;KS,Russell,38.8695,-98.7976,0;KY,Logan,36.9614,-86.8397,0;LA,Claiborne,32.7918,-93.0557,11;MI,Calhoun,42.1459,-84.8089,11;MN,Winona,44.0214,-91.5565,10;MO,Stone,36.5209,-93.3960,0;ND,Stutsman,46.8478,-98.6715,0;NE,Dakota,42.3217,-96.4895,9;NY,Cortland,42.6370,-76.1788,12;OH,Licking,40.2528,-82.5177,0;OH,Medina,41.0448,-82.1257,0;OK,Pontotoc,34.7815,-96.6170,0;TX,Angelina,31.2891,-94.6383,0;TX,Jasper,30.9766,-94.2044,0;WI,Grant,43.0853,-90.6168,0
+Homer|AL,DeKalb,34.2634,-85.9072,x;CA,San Bernardino,34.9200,-114.9369,0;GA,Banks,34.3337,-83.4991,11;IA,Hamilton,42.3739,-93.9236,0;IL,Champaign,40.0348,-87.9581,10;IN,Rush,39.5781,-85.5780,7;KS,Russell,38.8695,-98.7976,0;KY,Logan,36.9614,-86.8397,0;LA,Claiborne,32.7918,-93.0557,11;MI,Calhoun,42.1459,-84.8089,11;MN,Winona,44.0214,-91.5565,10;MO,Stone,36.5209,-93.3960,0;ND,Stutsman,46.8478,-98.6715,0;NE,Dakota,42.3217,-96.4895,9;NY,Cortland,42.6370,-76.1788,12;OH,Licking,40.2528,-82.5177,0;OH,Medina,41.0448,-82.1257,0;OK,Pontotoc,34.7815,-96.6170,0;TX,Angelina,31.2891,-94.6383,0;TX,Jasper,30.9766,-94.2044,0;WI,Grant,43.0853,-90.6168,0;GA,Banks,34.3332,-83.4977,z9
 Homer C Jones|NM,McKinley,35.3071,-108.1038,7
 Homer City|PA,Indiana,40.5434,-79.1623,11
 Homer Gap|PA,Blair,40.5640,-78.4042,0
@@ -633,7 +633,7 @@ Homes Mills|NJ,Monmouth,40.1346,-74.5424,0
 Homes of Mansfield|GA,Clarke,33.9348,-83.4354,0
 Homeside|OH,Belmont,40.0626,-80.9023,0
 Homestake|MT,Jefferson,45.9233,-112.4108,0
-Homestead|AL,Shelby,33.2059,-86.4683,0;AL,Shelby,33.3793,-86.7472,0;AZ,Maricopa,33.4556,-111.7657,0;CA,Modoc,41.9135,-121.4230,0;CO,Jefferson,39.5639,-105.2289,0;FL,Hillsborough,27.9756,-82.4489,0;FL,Miami-Dade,25.4687,-80.4776,16;GA,Clayton,33.5940,-84.2624,0;GA,Pierce,31.2761,-82.2771,0;IA,Iowa,41.7595,-91.8671,10;IN,Dearborn,39.1242,-84.8525,0;KY,Hopkins,37.1917,-87.4982,x;MD,Baltimore (city),39.3218,-76.5969,0;MI,Chippewa,46.3381,-84.1225,0;MO,Carter,36.8189,-90.7190,x;MO,Ray,39.3628,-94.2008,8;MT,Sheridan,48.4211,-104.5388,8;NC,Mecklenburg,35.1390,-80.6851,0;NC,Mecklenburg,35.2835,-80.9131,0;NC,Rockingham,36.4601,-79.8178,0;NM,Catron,34.1455,-107.8782,10;OK,Blaine,36.1498,-98.3940,9;OR,Baker,45.0238,-116.8507,0;PA,Allegheny,40.4059,-79.9120,11;RI,Newport,41.6232,-71.3073,0;TN,Cumberland,35.9051,-84.9819,0;TN,Knox,36.0856,-83.9110,0;VA,Virginia Beach (city),36.8107,-76.1822,0
+Homestead|AL,Shelby,33.2059,-86.4683,0;AL,Shelby,33.3793,-86.7472,0;AZ,Maricopa,33.4556,-111.7657,0;CA,Modoc,41.9135,-121.4230,0;CO,Jefferson,39.5639,-105.2289,0;FL,Hillsborough,27.9756,-82.4489,0;FL,Miami-Dade,25.4687,-80.4776,16;GA,Clayton,33.5940,-84.2624,0;GA,Pierce,31.2761,-82.2771,0;IA,Iowa,41.7595,-91.8671,10;IN,Dearborn,39.1242,-84.8525,0;KY,Hopkins,37.1917,-87.4982,x;MD,Baltimore (city),39.3218,-76.5969,0;MI,Chippewa,46.3381,-84.1225,0;MO,Carter,36.8189,-90.7190,x;MO,Ray,39.3628,-94.2008,8;MT,Sheridan,48.4211,-104.5388,8;NC,Mecklenburg,35.1390,-80.6851,0;NC,Mecklenburg,35.2835,-80.9131,0;NC,Rockingham,36.4601,-79.8178,0;NM,Catron,34.1455,-107.8782,10;OK,Blaine,36.1498,-98.3940,9;OR,Baker,45.0238,-116.8507,0;PA,Allegheny,40.4059,-79.9120,11;RI,Newport,41.6232,-71.3073,0;TN,Cumberland,35.9051,-84.9819,0;TN,Knox,36.0856,-83.9110,0;VA,Virginia Beach (city),36.8107,-76.1822,0;PA,Allegheny,40.4047,-79.9073,z9
 Homestead Acres|GA,Bartow,34.0829,-84.6805,0;NC,Davidson,35.7599,-80.2248,0;SC,Greenville,34.8965,-82.3179,0;TN,Blount,35.7092,-84.0666,0;TN,Bradley,35.1742,-84.7991,0
 Homestead Base|FL,Miami-Dade,25.4933,-80.3902,11
 Homestead Colony|IA,Story,42.0783,-93.6258,0
@@ -695,7 +695,7 @@ Honea Path|SC,Anderson,34.4465,-82.3915,12
 Honeoye|NY,Ontario,42.7901,-77.5169,10;PA,Potter,41.9909,-78.1331,0
 Honeoye Falls|NY,Monroe,42.9523,-77.5903,11
 Honeoye Park|NY,Ontario,42.7798,-77.5017,0
-Honesdale|PA,Wayne,41.5768,-75.2588,12
+Honesdale|PA,Wayne,41.5768,-75.2588,12;PA,Wayne,41.5810,-75.2592,z9
 Honest Hill|NY,Orleans,43.1453,-78.0658,0
 Honesty|OH,Noble,39.5876,-81.4854,0
 Honey|PA,Mifflin,40.7112,-77.5211,0
@@ -703,7 +703,7 @@ Honey Acre|KY,Casey,37.1128,-84.9747,0
 Honey Bend|IL,Montgomery,39.2553,-89.6229,0
 Honey Brook|PA,Chester,40.0943,-75.9113,11
 Honey Cove Estates|MD,Calvert,38.4732,-76.6077,0
-Honey Creek|GA,Rockdale,33.6043,-84.0485,x;IA,Pottawattamie,41.4306,-95.8664,0;IL,Ogle,41.9903,-89.2798,0;IN,Henry,40.0339,-85.4855,0;MO,Cole,38.4628,-92.2418,0;PA,Mifflin,40.6898,-77.5589,0;TX,Comal,29.8052,-98.5011,0;WI,Walworth,42.7483,-88.3079,0
+Honey Creek|GA,Rockdale,33.6043,-84.0485,x;IA,Pottawattamie,41.4306,-95.8664,0;IL,Ogle,41.9903,-89.2798,0;IN,Henry,40.0339,-85.4855,0;MO,Cole,38.4628,-92.2418,0;PA,Mifflin,40.6898,-77.5589,0;TX,Comal,29.8052,-98.5011,0;WI,Walworth,42.7483,-88.3079,0;TX,Comal,29.8431,-98.5105,z9
 Honey Fork|KY,Pike,37.3473,-82.3540,0
 Honey Grove|KY,Christian,36.8898,-87.3097,0;PA,Juniata,40.4023,-77.5522,0;TX,Fannin,33.5834,-95.9100,11
 Honey Hill|MD,Frederick,39.3893,-77.3080,0;NC,Caldwell,35.9162,-81.5601,0;NC,Columbus,34.2754,-78.6331,0;OK,Adair,35.7689,-94.5635,11;SC,Berkeley,33.1904,-79.5756,0;SC,Charleston,32.7246,-79.9431,0
@@ -897,7 +897,7 @@ Hopeton|CA,Merced,37.4916,-120.5310,0;OK,Woods,36.6881,-98.6659,8;VA,Accomack,37
 Hopetown|OH,Ross,39.3787,-82.9752,0
 Hopeulikit|GA,Bulloch,32.5216,-81.8504,0
 Hopeville|AR,Calhoun,33.7898,-92.5574,0;CT,Naugatuck Valley,41.5315,-73.0354,0;CT,Southeastern Connecticut,41.6126,-71.9384,0;IA,Clarke,40.9428,-93.9966,0;IN,Union,39.7014,-84.9705,0;LA,East Baton Rouge,30.3446,-90.9837,x;WV,Grant,38.9673,-79.2867,0
-Hopewell|AL,Blount,34.2562,-86.4680,0;AL,Cherokee,34.2012,-85.7294,0;AL,Cleburne,33.6321,-85.3827,0;AL,DeKalb,34.3745,-86.0475,0;AL,Jefferson,33.3607,-86.9386,0;AL,Lee,32.5251,-85.3024,0;AR,Baxter,36.2056,-92.2321,0;AR,Boone,36.3351,-93.0924,0;AR,Cleburne,35.3981,-92.0651,0;AR,Greene,36.2448,-90.3534,0;AR,Lawrence,35.9784,-91.0890,0;AR,Pike,34.0637,-93.5435,x;CT,Capitol,41.6645,-72.5834,0;CT,Western Connecticut,41.3473,-73.3365,0;FL,Hillsborough,27.9286,-82.1237,0;FL,Madison,30.3822,-83.4446,0;GA,Camden,30.9833,-81.7509,0;GA,Fulton,34.1529,-84.2855,0;GA,Harris,32.8226,-84.9541,0;IL,Marshall,40.9848,-89.4573,9;IN,DeKalb,41.2812,-85.0205,0;IN,Johnson,39.4920,-86.1172,0;KS,Pratt,37.8047,-98.9957,0;KY,Greenup,38.4062,-82.9107,0;KY,Jefferson,38.1745,-85.5075,0;KY,Laurel,36.9926,-84.0919,0;MD,Howard,39.1798,-76.8355,0;MD,Somerset,38.0062,-75.8183,0;MO,Warren,38.6887,-91.1407,0;MO,Washington,37.8875,-90.7029,0;MS,Benton,34.9681,-89.0481,0;MS,Clay,33.6571,-88.8537,0;MS,Copiah,31.9474,-90.2154,0;MS,Covington,31.7182,-89.4709,0;MS,Marion,31.3363,-89.6612,0;NC,Mecklenburg,35.4671,-80.8142,0;NC,Rutherford,35.3829,-81.7345,0;NC,Wayne,35.2263,-77.9878,0;NJ,Mercer,40.3893,-74.7618,11;NJ,Sussex,41.0493,-74.5496,0;NM,Rio Arriba,36.4653,-106.7825,x;OH,Jefferson,40.2226,-80.7098,0;OH,Muskingum,39.9556,-82.1707,0;OK,Atoka,34.2334,-96.3730,0;OR,Yamhill,45.0971,-123.0920,0;PA,Bedford,40.1356,-78.2678,8;PA,Chester,39.7793,-76.0163,0;PA,Westmoreland,40.0712,-79.3442,0;SC,Williamsburg,33.6741,-79.4159,0;SC,York,34.9268,-81.4412,0;TN,Bradley,35.2348,-84.8880,12;TN,Cannon,35.7140,-86.1722,x;TN,Carroll,35.9006,-88.6334,0;TN,Claiborne,36.5651,-83.4552,0;TN,Davidson,36.2248,-86.6258,0;TN,Decatur,35.6542,-88.0639,0;TN,Gibson,36.0812,-89.0784,0;TN,Maury,35.5029,-87.0625,0;TN,Tipton,35.4920,-89.8404,0;TX,Franklin,33.1185,-95.1558,0;TX,Houston,31.2585,-95.3619,0;TX,Lamar,33.7048,-95.6291,0;TX,Leon,31.3443,-95.8213,0;TX,Red River,33.7386,-95.0242,0;VA,Fauquier,38.8732,-77.7194,0;VA,Hopewell (city),37.3043,-77.2872,14;VA,Pittsylvania,36.7468,-79.4639,0;WV,Barbour,39.2004,-80.0529,0;WV,Fayette,38.1265,-81.0734,0;WV,Marion,39.4712,-80.0951,0;WV,Preston,39.6637,-79.6748,0
+Hopewell|AL,Blount,34.2562,-86.4680,0;AL,Cherokee,34.2012,-85.7294,0;AL,Cleburne,33.6321,-85.3827,0;AL,DeKalb,34.3745,-86.0475,0;AL,Jefferson,33.3607,-86.9386,0;AL,Lee,32.5251,-85.3024,0;AR,Baxter,36.2056,-92.2321,0;AR,Boone,36.3351,-93.0924,0;AR,Cleburne,35.3981,-92.0651,0;AR,Greene,36.2448,-90.3534,0;AR,Lawrence,35.9784,-91.0890,0;AR,Pike,34.0637,-93.5435,x;CT,Capitol,41.6645,-72.5834,0;CT,Western Connecticut,41.3473,-73.3365,0;FL,Hillsborough,27.9286,-82.1237,0;FL,Madison,30.3822,-83.4446,0;GA,Camden,30.9833,-81.7509,0;GA,Fulton,34.1529,-84.2855,0;GA,Harris,32.8226,-84.9541,0;IL,Marshall,40.9848,-89.4573,9;IN,DeKalb,41.2812,-85.0205,0;IN,Johnson,39.4920,-86.1172,0;KS,Pratt,37.8047,-98.9957,0;KY,Greenup,38.4062,-82.9107,0;KY,Jefferson,38.1745,-85.5075,0;KY,Laurel,36.9926,-84.0919,0;MD,Howard,39.1798,-76.8355,0;MD,Somerset,38.0062,-75.8183,0;MO,Warren,38.6887,-91.1407,0;MO,Washington,37.8875,-90.7029,0;MS,Benton,34.9681,-89.0481,0;MS,Clay,33.6571,-88.8537,0;MS,Copiah,31.9474,-90.2154,0;MS,Covington,31.7182,-89.4709,0;MS,Marion,31.3363,-89.6612,0;NC,Mecklenburg,35.4671,-80.8142,0;NC,Rutherford,35.3829,-81.7345,0;NC,Wayne,35.2263,-77.9878,0;NJ,Mercer,40.3893,-74.7618,11;NJ,Sussex,41.0493,-74.5496,0;NM,Rio Arriba,36.4653,-106.7825,x;OH,Jefferson,40.2226,-80.7098,0;OH,Muskingum,39.9556,-82.1707,0;OK,Atoka,34.2334,-96.3730,0;OR,Yamhill,45.0971,-123.0920,0;PA,Bedford,40.1356,-78.2678,8;PA,Chester,39.7793,-76.0163,0;PA,Westmoreland,40.0712,-79.3442,0;SC,Williamsburg,33.6741,-79.4159,0;SC,York,34.9268,-81.4412,0;TN,Bradley,35.2348,-84.8880,12;TN,Cannon,35.7140,-86.1722,x;TN,Carroll,35.9006,-88.6334,0;TN,Claiborne,36.5651,-83.4552,0;TN,Davidson,36.2248,-86.6258,0;TN,Decatur,35.6542,-88.0639,0;TN,Gibson,36.0812,-89.0784,0;TN,Maury,35.5029,-87.0625,0;TN,Tipton,35.4920,-89.8404,0;TX,Franklin,33.1185,-95.1558,0;TX,Houston,31.2585,-95.3619,0;TX,Lamar,33.7048,-95.6291,0;TX,Leon,31.3443,-95.8213,0;TX,Red River,33.7386,-95.0242,0;VA,Fauquier,38.8732,-77.7194,0;VA,Hopewell (city),37.3043,-77.2872,14;VA,Pittsylvania,36.7468,-79.4639,0;WV,Barbour,39.2004,-80.0529,0;WV,Fayette,38.1265,-81.0734,0;WV,Marion,39.4712,-80.0951,0;WV,Preston,39.6637,-79.6748,0;PA,Chester,39.7796,-76.0167,z9
 Hopewell Center|NY,Ontario,42.9012,-77.1841,0;PA,York,39.7976,-76.5075,0
 Hopewell Estates|OH,Seneca,41.1339,-83.3378,0;TN,Bradley,35.2384,-84.8924,0
 Hopewell Gardens|FL,Hillsborough,27.9797,-82.1285,0
@@ -1365,3 +1365,13 @@ Holley Village|NY,Orleans,43.2254,-78.0244,z9
 Honeoye Falls Village|NY,Monroe,42.9498,-77.5917,z9
 Hopkinton Green|NY,St. Lawrence,44.6906,-74.7040,z9
 Horseheads 1855 Extension|NY,Chemung,42.1632,-76.8201,z9
+Hog Hammock|GA,McIntosh,31.4279,-81.2604,z9
+Howell Interlocking|GA,Fulton,33.7843,-84.4141,z9
+Howell Station|GA,Fulton,33.7851,-84.4196,z9
+Hollins-Roundhouse|MD,Baltimore (city),39.2874,-76.6331,z9
+Hokendauqua Thomas Iron Company Town|PA,Lehigh,40.6627,-75.4898,z9
+Holicong Village|PA,Bucks,40.3368,-75.0484,z9
+Holmes-Foster-Highlands|PA,Centre,40.7921,-77.8606,z9
+Holly Hill Downtown|SC,Orangeburg,33.3215,-80.4116,z9
+Holden Properties|TX,Lubbock,33.5763,-101.8825,z9
+Hood County Courthouse|TX,Hood,32.4427,-97.7840,z9

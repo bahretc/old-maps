@@ -206,7 +206,7 @@ Goldonna|LA,Natchitoches,32.0168,-92.9093,9
 Goldridge|LA,Iberville,30.1158,-91.1904,0
 Golds|FL,Hillsborough,27.9674,-82.4682,0
 Goldsberry|MO,Macon,39.9623,-92.7694,0
-Goldsboro|DE,Kent,39.1568,-75.5196,0;GA,Bleckley,32.4727,-83.2277,0;MD,Caroline,39.0340,-75.7866,8;NC,Wayne,35.3849,-77.9928,15;OH,Jackson,39.1170,-82.5679,0;PA,York,40.1526,-76.7502,10;TX,Coleman,32.0601,-99.6812,0
+Goldsboro|DE,Kent,39.1568,-75.5196,0;GA,Bleckley,32.4727,-83.2277,0;MD,Caroline,39.0340,-75.7866,8;NC,Wayne,35.3849,-77.9928,15;OH,Jackson,39.1170,-82.5679,0;PA,York,40.1526,-76.7502,10;TX,Coleman,32.0601,-99.6812,0;PA,York,40.1533,-76.7504,z9
 Goldsborough|GA,Camden,31.0355,-81.8684,x;MD,Kent,39.3657,-75.9988,x;MD,Talbot,38.8001,-76.1174,x
 Goldsby|OK,McClain,35.1412,-97.4770,12
 Goldsmith|GA,Jeff Davis,31.7835,-82.6790,x;IN,Tipton,40.2895,-86.1492,7;NY,Franklin,44.5687,-73.9985,0;TX,Ector,31.9807,-102.6152,8
@@ -281,7 +281,7 @@ Gonic|NH,Strafford,43.2745,-70.9781,0
 Gonsoulin|LA,Iberia,30.0463,-91.7473,x
 Gonvick|MN,Clearwater,47.7375,-95.5136,8
 Gonyon|VA,Northumberland,37.9037,-76.3386,0
-Gonzales|CA,Monterey,36.5066,-121.4444,13;FL,Hillsborough,27.9763,-82.4465,0;LA,Ascension,30.2385,-90.9201,14;NM,McKinley,35.4284,-108.3209,0;TX,Gonzales,29.5016,-97.4525,13
+Gonzales|CA,Monterey,36.5066,-121.4444,13;FL,Hillsborough,27.9763,-82.4465,0;LA,Ascension,30.2385,-90.9201,14;NM,McKinley,35.4284,-108.3209,0;TX,Gonzales,29.5016,-97.4525,13;TX,Gonzales,29.5018,-97.4533,z9
 Gonzales 12 Colonia|TX,San Patricio,28.0192,-97.5033,0
 Gonzales Colonia|TX,Cameron,26.1242,-97.7253,0;TX,Uvalde,29.1983,-99.8042,0
 Gonzales County|TX,,29.457,-97.493,c
@@ -490,7 +490,7 @@ Gordondale|VA,Frederick,39.3032,-78.1000,0
 Gordons Corner|MD,Prince George's,38.8326,-76.9400,0;NJ,Monmouth,40.3179,-74.3054,0
 Gordons South Lawn Addition|UT,Salt Lake,40.6819,-111.8910,0
 Gordonsburg|TN,Lewis,35.5698,-87.4239,0
-Gordonston|GA,Chatham,32.0552,-81.0662,0
+Gordonston|GA,Chatham,32.0552,-81.0662,0;GA,Chatham,32.0550,-81.0629,z9
 Gordonsville|AL,Lowndes,32.1629,-86.7325,0;KY,Logan,36.8400,-87.0189,0;MN,Freeborn,43.5127,-93.2535,0;TN,Smith,36.1726,-85.9297,10;VA,Orange,38.1374,-78.1878,11;VA,Orange,38.1361,-78.1874,z9
 Gordonton|NC,Person,36.2810,-79.1270,0
 Gordontown|NC,Davidson,35.7557,-80.1087,0
@@ -545,7 +545,7 @@ Goshen Springs|MS,Rankin,32.4707,-89.9159,0
 Goshen Terrace|PA,Chester,39.9731,-75.5650,0
 Goshen Villa|GA,Effingham,32.2613,-81.2059,0
 Goshen West|PA,Chester,39.9721,-75.5762,0
-Goshenville|PA,Chester,39.9951,-75.5444,0
+Goshenville|PA,Chester,39.9951,-75.5444,0;PA,Chester,39.9954,-75.5428,z9
 Goshute|NV,Elko,40.1708,-114.7095,x;UT,Juab,39.8761,-114.0000,0
 Goslants Mill|VT,Caledonia,44.4645,-72.2193,0
 Goslee Mill|DE,Sussex,38.7184,-75.1888,0
@@ -657,3 +657,6 @@ Gonzaga University|WA,Spokane,47.6665,-117.4006,y13
 Golden Belt|NC,Durham,35.9898,-78.8881,z9
 Governors Island|NY,Kings,40.6904,-74.0165,z9
 Gowanda Village|NY,Cattaraugus,42.4631,-78.9366,z9
+Goliad County Courthouse|TX,Goliad,28.6660,-97.3916,z9
+Goliad State Park|TX,Goliad,28.6550,-97.3848,z9
+Gonzales Memorial Museum and Amphitheater|TX,Gonzales,29.5039,-97.4435,z9

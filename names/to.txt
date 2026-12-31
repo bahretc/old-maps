@@ -430,7 +430,7 @@ Towalaga|GA,Spalding,33.3143,-84.2046,0
 Towaliga|GA,Butts,33.2385,-84.0680,x
 Towamencin Village|PA,Montgomery,40.2371,-75.3423,0
 Towamensing Trails|PA,Carbon,41.0079,-75.5846,12
-Towanda|IL,McLean,40.5639,-88.8990,9;KS,Butler,37.7975,-96.9998,10;PA,Bradford,41.7676,-76.4427,11
+Towanda|IL,McLean,40.5639,-88.8990,9;KS,Butler,37.7975,-96.9998,10;PA,Bradford,41.7676,-76.4427,11;PA,Bradford,41.7719,-76.4459,z9
 Towaoc|CO,Montezuma,37.2044,-108.7295,11
 Towee|TN,Polk,35.2323,-84.4416,0
 Towee Falls|TN,Monroe,35.2526,-84.3735,x
@@ -594,3 +594,5 @@ Town of Halifax|NC,Halifax,36.3275,-77.5906,z9
 Town of Barton Heights|VA,Richmond,37.5620,-77.4324,z9
 Town of Bermuda Hundred|VA,Chesterfield,37.3427,-77.2724,z9
 Town of Surry|VA,Surry,37.1386,-76.8351,z9
+Toccoa Downtown|GA,Stephens,34.5785,-83.3287,z9
+Tome School for Boys|MD,Cecil,39.6029,-76.1072,z9

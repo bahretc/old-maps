@@ -1,5 +1,5 @@
 Boal|CA,San Diego,32.6137,-117.0892,0
-Boalsburg|PA,Centre,40.7756,-77.7925,12
+Boalsburg|PA,Centre,40.7756,-77.7925,12;PA,Centre,40.7762,-77.7936,z9
 Boar Tush|AL,Winston,34.1912,-87.6220,0
 Board|WV,Mason,38.9104,-81.9715,0
 Board Camp|AR,Polk,34.5379,-94.0955,11
@@ -92,7 +92,7 @@ Bogan|LA,East Baton Rouge,30.4627,-91.1615,0
 Boganvilla|LA,East Baton Rouge,30.5463,-91.0657,0
 Bogard|MO,Carroll,39.4575,-93.5235,7
 Bogart|GA,Oconee,33.9493,-83.5346,10;OH,Erie,41.3959,-82.6510,0
-Bogata|TX,Red River,33.4707,-95.2138,10
+Bogata|TX,Red River,33.4707,-95.2138,10;TX,Red River,33.4712,-95.2136,z9
 Boger City|NC,Lincoln,35.4807,-81.2134,0
 Bogerts Ranch Estates|NJ,Bergen,41.0353,-74.1786,0
 Boggan|MS,Simpson,31.7949,-89.8790,0
@@ -141,7 +141,7 @@ Boiling|TN,Fentress,36.2904,-84.8411,x
 Boiling Point|CA,Los Angeles,34.5222,-118.2623,0
 Boiling Spring|AL,Calhoun,33.6148,-85.7927,0;SC,Orangeburg,33.5438,-81.1001,x;VA,Albemarle,37.7801,-78.5878,0;VA,Alleghany,37.6882,-80.0934,0
 Boiling Spring Lakes|NC,Brunswick,34.0305,-78.0672,13
-Boiling Springs|AL,Calhoun,33.7365,-86.0422,0;AL,Wilcox,32.1343,-87.4683,0;AR,Pope,35.4745,-92.9943,x;NC,Cherokee,35.2059,-84.0096,0;NC,Cleveland,35.2543,-81.6670,12;PA,Cumberland,40.1498,-77.1283,11;SC,Barnwell,33.1352,-81.4312,0;SC,Spartanburg,35.0465,-81.9818,12;TN,Montgomery,36.6225,-87.5106,x;TN,Putnam,36.0723,-85.5916,0
+Boiling Springs|AL,Calhoun,33.7365,-86.0422,0;AL,Wilcox,32.1343,-87.4683,0;AR,Pope,35.4745,-92.9943,x;NC,Cherokee,35.2059,-84.0096,0;NC,Cleveland,35.2543,-81.6670,12;PA,Cumberland,40.1498,-77.1283,11;SC,Barnwell,33.1352,-81.4312,0;SC,Spartanburg,35.0465,-81.9818,12;TN,Montgomery,36.6225,-87.5106,x;TN,Putnam,36.0723,-85.5916,0;PA,Cumberland,40.1496,-77.1287,z9
 Bois|WV,Webster,38.7254,-80.4348,0
 Bois D'Arc|MO,Greene,37.2564,-93.5077,0
 Bois d' Arc|KS,Butler,37.5964,-96.9253,0
@@ -323,7 +323,7 @@ Bonesteel|SD,Gregory,43.0764,-98.9445,8
 Boneta|OH,Medina,41.0995,-81.7751,0;UT,Duchesne,40.3597,-110.3415,0
 Bonetraill|ND,Williams,48.4164,-103.8385,0
 Bonetti|CA,El Dorado,38.6746,-120.4546,0
-Boneville|GA,McDuffie,33.4335,-82.4387,0
+Boneville|GA,McDuffie,33.4335,-82.4387,0;GA,McDuffie,33.4331,-82.4378,z9
 Boney|SC,Richland,34.2457,-80.9637,0
 Boneyard|AZ,Apache,33.8792,-109.2723,0
 Boneyville|KY,Lincoln,37.5054,-84.6916,0
@@ -487,7 +487,7 @@ Boonesville|VA,Albemarle,38.2362,-78.5978,0
 Booneville|AL,Escambia,31.2010,-87.6030,0;AR,Logan,35.1401,-93.9216,12;IA,Dallas,41.5242,-93.8838,0;KY,Owsley,37.4762,-83.6749,7;MS,Prentiss,34.6582,-88.5667,13;PA,Clinton,41.0201,-77.3575,0;TN,Lincoln,35.2742,-86.4644,0
 Boonford|NC,Mitchell,35.9304,-82.1690,0
 Boons Path|VA,Lee,36.6793,-83.3521,0
-Boonsboro|MD,Caroline,38.9501,-75.8599,0;MD,Washington,39.5062,-77.6525,12;VA,Bedford,37.4493,-79.2614,0
+Boonsboro|MD,Caroline,38.9501,-75.8599,0;MD,Washington,39.5062,-77.6525,12;VA,Bedford,37.4493,-79.2614,0;MD,Washington,39.5066,-77.6541,z9
 Boonshill|TN,Lincoln,35.2126,-86.7419,0
 Boonsville|TX,Wise,33.0685,-97.8634,0
 Boonton|NJ,Morris,40.9026,-74.4071,13
@@ -635,7 +635,7 @@ Bostian Heights|NC,Iredell,35.7546,-80.9292,0;NC,Rowan,35.5604,-80.5237,0
 Bostic|AL,Pickens,33.3037,-87.9495,0;NC,Rutherford,35.3626,-81.8357,9
 Bostick|SC,Florence,33.9321,-79.4873,0;TX,Smith,32.3874,-95.2722,0
 Bostick Landing|SC,Florence,33.9338,-79.4762,0
-Boston|AL,Covington,31.4679,-86.4819,0;AR,Madison,35.8406,-93.6013,0;CT,Western Connecticut,41.2782,-73.4073,0;GA,Thomas,30.7919,-83.7899,10;IN,Wayne,39.7412,-84.8519,7;KY,Butler,37.0887,-86.7869,0;KY,Daviess,37.6912,-86.9089,0;KY,Jefferson,38.2373,-85.4352,0;KY,Nelson,37.7876,-85.6727,10;KY,Pendleton,38.7628,-84.3524,0;LA,Vermilion,29.8833,-92.0557,0;MA,Suffolk,42.3584,-71.0598,19;MI,Houghton,47.1796,-88.5293,0;MO,Barton,37.4128,-94.2819,0;NY,Erie,42.6289,-78.7375,0;OH,Belmont,39.8881,-81.1984,0;OH,Highland,39.2153,-83.5110,0;OH,Licking,40.0759,-82.2271,0;OH,Summit,41.2634,-81.5596,0;PA,Allegheny,40.3120,-79.8231,8;TN,Williamson,35.8428,-87.0325,0;TX,Bowie,33.4415,-94.4196,0;VA,Accomack,37.6093,-75.8427,11;VA,Culpeper,38.5410,-78.1317,0;VA,Suffolk (city),36.7354,-76.6008,0
+Boston|AL,Covington,31.4679,-86.4819,0;AR,Madison,35.8406,-93.6013,0;CT,Western Connecticut,41.2782,-73.4073,0;GA,Thomas,30.7919,-83.7899,10;IN,Wayne,39.7412,-84.8519,7;KY,Butler,37.0887,-86.7869,0;KY,Daviess,37.6912,-86.9089,0;KY,Jefferson,38.2373,-85.4352,0;KY,Nelson,37.7876,-85.6727,10;KY,Pendleton,38.7628,-84.3524,0;LA,Vermilion,29.8833,-92.0557,0;MA,Suffolk,42.3584,-71.0598,19;MI,Houghton,47.1796,-88.5293,0;MO,Barton,37.4128,-94.2819,0;NY,Erie,42.6289,-78.7375,0;OH,Belmont,39.8881,-81.1984,0;OH,Highland,39.2153,-83.5110,0;OH,Licking,40.0759,-82.2271,0;OH,Summit,41.2634,-81.5596,0;PA,Allegheny,40.3120,-79.8231,8;TN,Williamson,35.8428,-87.0325,0;TX,Bowie,33.4415,-94.4196,0;VA,Accomack,37.6093,-75.8427,11;VA,Culpeper,38.5410,-78.1317,0;VA,Suffolk (city),36.7354,-76.6008,0;GA,Thomas,30.7918,-83.7925,z9
 Boston Corner|IN,Allen,40.9484,-84.9002,0;NY,Columbia,42.0529,-73.5212,0
 Boston Harbor|WA,Thurston,47.1384,-122.9010,0
 Boston Heights|CA,Los Angeles,34.0597,-118.1954,0;CO,Adams,39.7436,-104.8517,0;MT,Cascade,47.5055,-111.2503,x;OH,Summit,41.2648,-81.5132,10
@@ -644,10 +644,10 @@ Boston Ravine|CA,Nevada,39.2079,-121.0697,0
 Boston Run|PA,Schuylkill,40.8031,-76.1891,0
 Bostonia|CA,San Diego,32.8076,-116.9364,10
 Bosts Mill|NC,Cabarrus,35.3115,-80.4670,x
-Bostwick|FL,Putnam,29.7741,-81.6370,0;GA,Morgan,33.7373,-83.5143,9;NE,Nuckolls,40.0483,-98.1842,0;OH,Geauga,41.6509,-81.0832,0
+Bostwick|FL,Putnam,29.7741,-81.6370,0;GA,Morgan,33.7373,-83.5143,9;NE,Nuckolls,40.0483,-98.1842,0;OH,Geauga,41.6509,-81.0832,0;GA,Morgan,33.7367,-83.5151,z9
 Bostwick Corners|NY,Tompkins,42.4215,-76.6291,0
 Bostwick Lake|MI,Kent,43.0850,-85.4506,0
-Boswell|AR,Clark,34.0443,-93.2793,0;AR,Izard,36.0403,-92.0557,0;IN,Benton,40.5211,-87.3784,10;NC,Buncombe,35.5790,-82.6143,0;OH,Mahoning,40.9506,-80.9548,x;OK,Choctaw,34.0273,-95.8691,9;PA,Somerset,40.1615,-79.0289,10;VA,Cumberland,37.6965,-78.2292,x
+Boswell|AR,Clark,34.0443,-93.2793,0;AR,Izard,36.0403,-92.0557,0;IN,Benton,40.5211,-87.3784,10;NC,Buncombe,35.5790,-82.6143,0;OH,Mahoning,40.9506,-80.9548,x;OK,Choctaw,34.0273,-95.8691,9;PA,Somerset,40.1615,-79.0289,10;VA,Cumberland,37.6965,-78.2292,x;PA,Somerset,40.1632,-79.0276,z9
 Boswell Corners|NY,Ontario,42.7187,-77.4244,0
 Boswellville|NC,Wilson,35.6746,-77.9725,0
 Bosworth|AL,Chambers,33.0229,-85.5613,0;MO,Carroll,39.4697,-93.3347,8;OH,Summit,41.2806,-81.4834,x
@@ -801,7 +801,7 @@ Bowdle|SD,Edmunds,45.4530,-99.6540,9
 Bowdoin|MT,Phillips,48.3928,-107.6062,0
 Bowdoin Center|ME,Sagadahoc,44.0367,-69.9728,0
 Bowdoinham|ME,Sagadahoc,44.0101,-69.8984,11
-Bowdon|GA,Carroll,33.5379,-85.2533,11;ND,Wells,47.4697,-99.7079,7
+Bowdon|GA,Carroll,33.5379,-85.2533,11;ND,Wells,47.4697,-99.7079,7;GA,Carroll,33.5364,-85.2555,z9
 Bowdon Junction|GA,Carroll,33.6632,-85.1469,0
 Bowdre|MS,Tunica,34.7968,-90.3323,0
 Bowdry|MO,Carroll,39.2822,-93.5113,x
@@ -833,7 +833,7 @@ Bowers Landing|DE,Kent,39.0514,-75.4451,0
 Bowers Mill|MO,Lawrence,37.1498,-94.0563,0
 Bowerston|OH,Harrison,40.4253,-81.1879,8
 Bowerstown|IN,Huntington,40.8887,-85.4425,0;NY,Otsego,42.6859,-74.9177,0
-Bowersville|GA,Hart,34.3729,-83.0826,9;OH,Greene,39.5806,-83.7249,8;OR,Polk,44.9165,-123.2582,x;PA,Jefferson,40.9228,-78.8642,0;VA,Caroline,37.8351,-77.3630,0
+Bowersville|GA,Hart,34.3729,-83.0826,9;OH,Greene,39.5806,-83.7249,8;OR,Polk,44.9165,-123.2582,x;PA,Jefferson,40.9228,-78.8642,0;VA,Caroline,37.8351,-77.3630,0;GA,Hart,34.3729,-83.0836,z9
 Bowerton|MS,Copiah,31.7563,-90.5695,0
 Bowes|IL,Kane,42.0081,-88.3909,0;WV,Greenbrier,37.8412,-80.3742,0
 Bowes Bend|IL,Kane,42.0109,-88.4148,0
@@ -869,7 +869,7 @@ Bowls|GA,Gordon,34.4093,-84.8008,x
 Bowlsville|VT,Rutland,43.4478,-72.8520,0
 Bowlus|MN,Morrison,45.8194,-94.4094,8
 Bowlusville|OH,Champaign,40.0264,-83.7985,0
-Bowman|AR,Chicot,33.4540,-91.3032,0;AR,Craighead,35.8231,-90.4926,10;CA,Placer,38.9418,-121.0474,0;GA,Elbert,34.2048,-83.0307,10;IL,Jersey,39.1375,-90.2446,x;IN,Pike,38.4964,-87.3470,0;MS,Tate,34.6995,-89.8456,0;ND,Bowman,46.1831,-103.3949,10;NH,Coos,44.3587,-71.3523,0;SC,Orangeburg,33.3488,-80.6829,10;TN,Cumberland,36.0612,-85.0283,11;VA,Roanoke,37.2812,-79.8914,0;WV,Brooke,40.2473,-80.6445,x
+Bowman|AR,Chicot,33.4540,-91.3032,0;AR,Craighead,35.8231,-90.4926,10;CA,Placer,38.9418,-121.0474,0;GA,Elbert,34.2048,-83.0307,10;IL,Jersey,39.1375,-90.2446,x;IN,Pike,38.4964,-87.3470,0;MS,Tate,34.6995,-89.8456,0;ND,Bowman,46.1831,-103.3949,10;NH,Coos,44.3587,-71.3523,0;SC,Orangeburg,33.3488,-80.6829,10;TN,Cumberland,36.0612,-85.0283,11;VA,Roanoke,37.2812,-79.8914,0;WV,Brooke,40.2473,-80.6445,x;GA,Elbert,34.2050,-83.0314,z9
 Bowman Acres|IN,Hancock,39.7620,-85.7675,0
 Bowman Bluff|NC,Henderson,35.3037,-82.5618,0
 Bowman Corners|VT,Chittenden,44.5737,-73.0571,0
@@ -1052,3 +1052,6 @@ Bolick|NC,Catawba,35.6975,-81.2198,z9
 Boerum Hill|NY,Kings,40.6856,-73.9860,z9;NY,Kings,40.6859,-73.9864,z9
 Borough Hall Skyscraper|NY,Kings,40.6927,-73.9910,z9
 Boca Chita Key|FL,Miami-Dade,25.5242,-80.1749,z9
+Bolton Hill|MD,Baltimore (city),39.3072,-76.6264,z9
+Boundary Street-Newberry Cotton Mills|SC,Newberry,34.2704,-81.6250,z9
+Boulevard Oaks|TX,Harris,29.7272,-95.4039,z9

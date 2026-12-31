@@ -55,7 +55,7 @@ Jackson Grove|MD,Anne Arundel,39.1040,-76.7083,0
 Jackson Hamlet|NC,Moore,35.1668,-79.4717,0
 Jackson Heights|AL,Colbert,34.7487,-87.6431,0;AL,Mobile,30.6705,-88.1581,0;FL,Hillsborough,27.9757,-82.4247,0;GA,Bibb,32.8643,-83.6588,0;GA,Dougherty,31.5849,-84.1216,0;GA,Wilkes,33.7521,-82.7796,0;NC,Lenoir,35.2236,-77.6333,10;NY,Queens,40.7557,-73.8854,0;OH,Jackson,39.0315,-82.6279,0;OH,Jefferson,40.1756,-80.7040,0;TN,Hamblen,36.1898,-83.4068,0;TN,Maury,35.6403,-87.0092,0;VA,Lynchburg (city),37.3913,-79.1336,0;WV,Lewis,39.1201,-80.4079,0;NY,Queens,40.7511,-73.8842,z9;NY,Queens,40.7516,-73.8865,z9
 Jackson Hights|NC,Lenoir,35.2224,-77.6355,0
-Jackson Hill|IN,Sullivan,39.1684,-87.3620,0;NC,Davidson,35.5726,-80.1501,0
+Jackson Hill|IN,Sullivan,39.1684,-87.3620,0;NC,Davidson,35.5726,-80.1501,0;GA,Floyd,34.2642,-85.1645,z9
 Jackson Hills|TN,Blount,35.8001,-83.9402,0
 Jackson Hollow|TN,Wilson,36.1956,-86.5500,0
 Jackson Homes|OH,Franklin,39.8856,-83.0817,0
@@ -130,7 +130,7 @@ Jacobs Mills|PA,York,39.8326,-76.9280,0
 Jacobs Place|FL,Hillsborough,27.9625,-82.2889,0
 Jacobs Prairie|MN,Stearns,45.4869,-94.3931,0
 Jacobs Run|FL,Hillsborough,27.8425,-82.1443,0;MD,Frederick,39.3884,-77.1883,0
-Jacobsburg|OH,Belmont,39.9651,-80.9043,0;OH,Monroe,39.7590,-81.2484,0;PA,Northampton,40.7968,-75.2996,x
+Jacobsburg|OH,Belmont,39.9651,-80.9043,0;OH,Monroe,39.7590,-81.2484,0;PA,Northampton,40.7968,-75.2996,x;PA,Northampton,40.7827,-75.2925,z9
 Jacobsen|CA,El Dorado,39.0055,-120.3855,x
 Jacobson|ID,Clearwater,46.3391,-115.9213,0;MN,Aitkin,47.0008,-93.2674,0
 Jacobstown|NJ,Burlington,40.0759,-74.5832,0

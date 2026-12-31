@@ -42,7 +42,7 @@ Kedron|AR,Cleveland,34.0445,-92.1404,0;IL,Gallatin,37.6656,-88.3414,0;IL,Henry,4
 Keebler|FL,Hillsborough,27.9710,-82.3173,0
 Keebler Crossroads|TN,Washington,36.3634,-82.4790,0
 Keechi|TX,Leon,31.5168,-95.9533,0
-Keedysville|MD,Washington,39.4862,-77.6997,10
+Keedysville|MD,Washington,39.4862,-77.6997,10;MD,Washington,39.4869,-77.6985,z9
 Keefe|TN,Lake,36.3356,-89.4420,0
 Keefer|KY,Grant,38.5351,-84.6338,0;TX,Montgomery,30.1799,-95.1985,0
 Keefers|PA,Franklin,40.0029,-77.7472,0;PA,Northumberland,40.8754,-76.7214,0
@@ -423,7 +423,7 @@ Kennesaw State University|GA,Cobb,34.0379,-84.5826,8;GA,Cobb,34.0388,-84.5831,y1
 Kenneth|IN,Cass,40.7612,-86.4731,0;KS,Johnson,38.8550,-94.6119,0;MI,Mackinac,46.0986,-84.9312,0;MN,Rock,43.7536,-96.0725,6;PA,Fayette,40.0654,-79.8523,0
 Kenneth City|FL,Pinellas,27.8156,-82.7201,12
 Kennett|CA,Shasta,40.7415,-122.4075,x;MO,Dunklin,36.2362,-90.0556,13
-Kennett Square|PA,Chester,39.8468,-75.7116,13
+Kennett Square|PA,Chester,39.8468,-75.7116,13;PA,Chester,39.8449,-75.7119,z9
 Kennewick|WA,Benton,46.2112,-119.1372,16
 Kenney|AR,Perry,34.9776,-92.6141,x;IL,De Witt,40.0967,-89.0859,8;TX,Austin,30.0477,-96.3269,0
 Kenney Lane East Colonia|TX,San Patricio,27.8792,-97.1822,0
@@ -455,7 +455,7 @@ Kens|UT,Davis,41.0799,-111.9697,0
 Kensal|ND,Stutsman,47.3008,-98.7334,7
 Kensett|AR,White,35.2318,-91.6676,10;IA,Worth,43.3536,-93.2105,8
 Kensing|TX,Delta,33.4059,-95.4316,0
-Kensington|AZ,Maricopa,33.6167,-111.9743,0;CA,Contra Costa,37.9105,-122.2802,9;CT,Capitol,41.6354,-72.7687,12;GA,Columbia,33.4979,-82.1582,0;GA,Walker,34.7742,-85.3727,0;IL,Cook,41.6781,-87.6073,0;IL,Will,41.5864,-87.9561,0;KS,Smith,39.7670,-99.0318,9;KY,Boone,38.9037,-84.6133,0;MD,Anne Arundel,39.0832,-76.5800,0;MD,Montgomery,39.0257,-77.0764,11;MN,Douglas,45.7780,-95.6962,8;NH,Rockingham,42.9270,-70.9439,0;NY,Kings,40.6462,-73.9707,0;NY,Nassau,40.7934,-73.7221,10;OH,Columbiana,40.7353,-80.9565,0;OH,Miami,40.0139,-84.2521,0;PA,Philadelphia,39.9859,-75.1318,0;SC,Berkeley,33.1304,-79.8401,0;SC,Georgetown,33.4041,-79.2831,0;SC,Orangeburg,33.5377,-80.8884,0;TN,Knox,35.8848,-84.0560,0
+Kensington|AZ,Maricopa,33.6167,-111.9743,0;CA,Contra Costa,37.9105,-122.2802,9;CT,Capitol,41.6354,-72.7687,12;GA,Columbia,33.4979,-82.1582,0;GA,Walker,34.7742,-85.3727,0;IL,Cook,41.6781,-87.6073,0;IL,Will,41.5864,-87.9561,0;KS,Smith,39.7670,-99.0318,9;KY,Boone,38.9037,-84.6133,0;MD,Anne Arundel,39.0832,-76.5800,0;MD,Montgomery,39.0257,-77.0764,11;MN,Douglas,45.7780,-95.6962,8;NH,Rockingham,42.9270,-70.9439,0;NY,Kings,40.6462,-73.9707,0;NY,Nassau,40.7934,-73.7221,10;OH,Columbiana,40.7353,-80.9565,0;OH,Miami,40.0139,-84.2521,0;PA,Philadelphia,39.9859,-75.1318,0;SC,Berkeley,33.1304,-79.8401,0;SC,Georgetown,33.4041,-79.2831,0;SC,Orangeburg,33.5377,-80.8884,0;TN,Knox,35.8848,-84.0560,0;MD,Montgomery,39.0247,-77.0755,z9
 Kensington Club|IL,Will,41.6500,-88.2111,0
 Kensington Estates|FL,Hillsborough,28.1516,-82.4475,0;MD,Montgomery,39.0273,-77.0841,0
 Kensington Gardens|CA,Orange,33.7428,-117.9567,0
@@ -653,7 +653,7 @@ Kesselring|MD,Frederick,39.5862,-77.4080,0
 Kessinger|KY,Hart,37.3059,-85.9594,0
 Kessington|MI,Cass,41.7767,-85.8969,0
 Kessler|LA,Assumption,30.0360,-91.0595,0;OH,Miami,39.9778,-84.2902,0;WV,Greenbrier,37.9851,-80.6690,0
-Kessler Park|VA,Montgomery,37.2376,-80.3989,0
+Kessler Park|VA,Montgomery,37.2376,-80.3989,0;TX,Dallas,32.7587,-96.8494,z9
 Kesslersville|PA,Northampton,40.7870,-75.2430,0
 Kester|CA,Los Angeles,34.1742,-118.4242,0;UT,Salt Lake,40.5541,-111.8813,0;WV,Roane,38.6162,-81.2979,x
 Kesterson Mill|VA,Lee,36.6273,-83.4944,0
@@ -835,3 +835,5 @@ Kesler Mfg. Co. - Cannon Mills Plant #7|NC,Rowan,35.6647,-80.4583,z9
 Kennedy Mine|CA,Amador,38.3631,-120.7773,z9
 Kemper Street Industrial|VA,Lynchburg (city),37.4025,-79.1553,z9
 Kernstown Battlefield|VA,Frederick,39.1453,-78.2009,z9
+Kensington Park-Groveland|GA,Chatham,32.0235,-81.1026,z9
+Kelly Field|TX,Bexar,29.3827,-98.5710,z9

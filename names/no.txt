@@ -141,7 +141,7 @@ Norburys Landing|NJ,Cape May,39.0504,-74.9277,0
 Norcatur|KS,Decatur,39.8369,-100.1879,7
 Norchester|TX,Harris,29.9747,-95.5803,0
 Norco|CA,Riverside,33.9311,-117.5487,15;LA,St. Charles,29.9991,-90.4123,11
-Norcross|GA,Gwinnett,33.9412,-84.2135,14;ME,Penobscot,45.6295,-68.8025,0;MN,Grant,45.8691,-96.1976,6;VA,Giles,37.3504,-80.7001,0
+Norcross|GA,Gwinnett,33.9412,-84.2135,14;ME,Penobscot,45.6295,-68.8025,0;MN,Grant,45.8691,-96.1976,6;VA,Giles,37.3504,-80.7001,0;GA,Gwinnett,33.9428,-84.2123,z9
 Norcross Hills|TN,Hamilton,35.1356,-85.2597,0
 Norcum Park|VA,Portsmouth (city),36.8315,-76.3338,0
 Nord|CA,Butte,39.7796,-121.9572,10
@@ -291,7 +291,7 @@ North Amboy|NY,Oswego,43.4037,-75.8863,0
 North Amherst|MA,Hampshire,42.4104,-72.5309,0
 North Amity|ME,Aroostook,45.9417,-67.8303,0
 North Amityville|NY,Suffolk,40.6976,-73.4251,11
-North Anderson|IN,Madison,40.1353,-85.6780,0
+North Anderson|IN,Madison,40.1353,-85.6780,0;SC,Anderson,34.5221,-82.6624,z9
 North Andover|MA,Essex,42.6987,-71.1351,0;WI,Grant,42.8155,-90.9660,0
 North Andover Center|MA,Essex,42.6834,-71.1120,0
 North Andrew Gardens|FL,Broward,26.1787,-80.1456,0
@@ -402,7 +402,7 @@ North Branch|IA,Guthrie,41.6458,-94.7153,0;MD,Allegany,39.5895,-78.7322,0;MD,Bal
 North Branch Depot|NJ,Somerset,40.5898,-74.6813,0
 North Branch Shores|FL,Hillsborough,27.7194,-82.4550,0
 North Branford|CT,South Central Connecticut,41.3276,-72.7673,0
-North Brentwood|MD,Prince George's,38.9454,-76.9516,9;SC,Orangeburg,33.4924,-80.8137,0
+North Brentwood|MD,Prince George's,38.9454,-76.9516,9;SC,Orangeburg,33.4924,-80.8137,0;MD,Prince George's,38.9450,-76.9520,z9
 North Brevard|NC,Transylvania,35.2457,-82.7179,0
 North Brewer|ME,Penobscot,44.8184,-68.7028,0
 North Brewster|OH,Stark,40.7206,-81.5973,0
@@ -456,7 +456,7 @@ North Cazenovia|NY,Madison,42.9920,-75.8702,0
 North Cedar|IA,Black Hawk,42.5547,-92.4557,0
 North Center|IL,Cook,41.9539,-87.6789,0;MS,Attala,33.2696,-89.5904,x
 North Centerville|NJ,Monmouth,40.4251,-74.1607,0
-North Central|PA,Philadelphia,39.9751,-75.1630,0;IL,DuPage,41.7758,-88.1428,y11,North Central College
+North Central|PA,Philadelphia,39.9751,-75.1630,0;IL,DuPage,41.7758,-88.1428,y11,North Central College;MD,Baltimore (city),39.3100,-76.6112,z9
 North Centre|PA,Columbia,41.0756,-76.3797,0
 North Charleroi|PA,Washington,40.1512,-79.9075,10
 North Charleston|SC,Charleston,32.8546,-79.9748,17;WV,Kanawha,38.3743,-81.6843,0
@@ -570,7 +570,7 @@ North Druid Hills|GA,DeKalb,33.8168,-84.3133,11
 North Dupo|IL,St. Clair,38.5495,-90.2007,0
 North Duxbury|MA,Plymouth,42.0715,-70.7203,0;VT,Washington,44.3584,-72.8290,0
 North Eagle Butte|SD,Dewey,45.0041,-101.2338,12
-North East|MD,Cecil,39.6001,-75.9413,12;PA,Erie,42.2156,-79.8342,12
+North East|MD,Cecil,39.6001,-75.9413,12;PA,Erie,42.2156,-79.8342,12;PA,Erie,42.2167,-79.8367,z9
 North East Carry|ME,Piscataquis,45.8664,-69.6264,0
 North East Harbor|MD,Cecil,39.5890,-75.9444,0
 North East Isles|MD,Cecil,39.5959,-75.9536,0
@@ -741,9 +741,9 @@ North Hickory|NC,Catawba,35.7782,-81.3237,0
 North High Shoals|GA,Oconee,33.8201,-83.5060,9
 North Highland|GA,Bartow,34.1882,-84.7985,0;IN,Allen,41.0889,-85.1661,0;NY,Putnam,41.4612,-73.9168,0;OR,Clackamas,45.2540,-122.4095,0
 North Highland Park|CA,Los Angeles,34.1245,-118.2037,0
-North Highlands|AL,Jefferson,33.4232,-86.9892,0;CA,Sacramento,38.6857,-121.3722,12;GA,Bibb,32.8549,-83.6255,0;GA,Fulton,33.7909,-84.3538,0;GA,Muscogee,32.4946,-84.9852,0;LA,Caddo,32.5693,-93.7899,0;LA,East Baton Rouge,30.4935,-91.1404,0
+North Highlands|AL,Jefferson,33.4232,-86.9892,0;CA,Sacramento,38.6857,-121.3722,12;GA,Bibb,32.8549,-83.6255,0;GA,Fulton,33.7909,-84.3538,0;GA,Muscogee,32.4946,-84.9852,0;LA,Caddo,32.5693,-93.7899,0;LA,East Baton Rouge,30.4935,-91.1404,0;GA,Bibb,32.8555,-83.6235,z9
 North Highlands Beach|NJ,Cape May,39.0151,-74.9443,0
-North Hill|FL,Hillsborough,27.9583,-82.2910,0;OH,Clark,39.9312,-83.8022,0;WA,King,47.4193,-122.3235,0
+North Hill|FL,Hillsborough,27.9583,-82.2910,0;OH,Clark,39.9312,-83.8022,0;WA,King,47.4193,-122.3235,0;PA,Lawrence,41.0120,-80.3408,z9
 North Hill Acres|SC,Spartanburg,35.0140,-81.9954,0
 North Hills|AL,Lee,32.6737,-85.3861,0;CA,Los Angeles,34.2364,-118.4847,0;DE,New Castle,39.7723,-75.5102,0;GA,Floyd,34.2709,-85.1358,0;MD,Cecil,39.7079,-76.0616,0;MD,Harford,39.5223,-76.1622,0;NC,Guilford,36.1471,-79.8317,0;NC,Rockingham,36.3835,-79.6720,0;NC,Wake,35.8402,-78.6522,0;NY,Nassau,40.7809,-73.6765,12;OH,Washington,39.4387,-81.4460,0;PA,Montgomery,40.1126,-75.1696,0;PA,Northumberland,41.0251,-76.8422,0;PA,York,39.9843,-76.6927,0;SC,Greenville,34.8637,-82.3901,0;SC,Pickens,34.8432,-82.6090,0;SC,Spartanburg,35.0126,-81.9507,0;TN,Knox,36.0054,-83.9082,0;TN,Washington,36.3334,-82.3818,0;UT,Salt Lake,40.7877,-111.8738,0;VA,Bedford,37.3596,-79.5150,0;VA,Roanoke,37.3390,-79.9531,0;WV,Monongalia,39.6662,-79.9512,0;WV,Wood,39.3165,-81.5129,10
 North Hills Estates|NC,Pitt,35.4821,-77.4197,0;NC,Wake,35.8479,-78.6694,0;OH,Hamilton,39.2120,-84.5238,0;SC,Greenwood,34.2612,-82.1798,0;TN,Davidson,36.3056,-86.6739,0;UT,Davis,41.1052,-111.9438,0
@@ -1162,7 +1162,7 @@ North Shores|DE,Kent,38.9154,-75.4477,0;DE,Sussex,38.6534,-75.5830,0;DE,Sussex,3
 North Shores Addition|DE,Sussex,38.6582,-75.5771,0
 North Shreveport|LA,Caddo,32.5435,-93.8002,0
 North Shrewsbury|VT,Rutland,43.5290,-72.8270,0
-North Side|LA,St. Tammany,30.1594,-89.6001,0;NC,Granville,36.0843,-78.7467,0;OH,Mahoning,41.1181,-80.6467,0;PA,Allegheny,40.4573,-80.0070,0
+North Side|LA,St. Tammany,30.1594,-89.6001,0;NC,Granville,36.0843,-78.7467,0;OH,Mahoning,41.1181,-80.6467,0;PA,Allegheny,40.4573,-80.0070,0;TX,Anderson,31.7686,-95.6311,z9
 North Side Heights|SC,Greenville,34.8862,-82.3596,0
 North Side Homes|FL,Hillsborough,28.0373,-82.4533,0
 North Sidney|ME,Kennebec,44.4670,-69.6914,0
@@ -1286,7 +1286,7 @@ North Waterford|ME,Oxford,44.2317,-70.7687,0
 North Waverly|NY,Tioga,42.0217,-76.5236,0
 North Wawona|CA,Mariposa,37.5477,-119.6446,0;CA,Mariposa,37.5485,-119.6410,x
 North Way|FL,Hillsborough,28.0230,-82.4823,0
-North Wayne|ME,Kennebec,44.3742,-70.0328,0
+North Wayne|ME,Kennebec,44.3742,-70.0328,0;PA,Delaware,40.0498,-75.3863,z9
 North Weare|NH,Hillsborough,43.1145,-71.7379,0
 North Webster|IN,Kosciusko,41.3256,-85.6978,10
 North Weedsport|NY,Cayuga,43.0590,-76.5591,0
@@ -1352,7 +1352,7 @@ Northbranch|KS,Jewell,39.9728,-98.3717,0
 Northbridge|MA,Worcester,42.1515,-71.6495,0;SC,Charleston,32.8168,-79.9876,0
 Northbridge Center|MA,Worcester,42.1348,-71.6726,0
 Northbridge at Lake Pretty|FL,Hillsborough,28.1051,-82.5717,0
-Northbrook|IL,Adams,39.9587,-91.3757,0;IL,Cook,42.1275,-87.8290,15;MD,Carroll,39.6070,-76.8761,0;OH,Hamilton,39.2464,-84.5836,10;OH,Miami,40.0534,-84.1850,0;PA,Chester,39.9204,-75.6888,0;TN,Knox,36.0487,-83.9816,0;TX,Harris,29.6589,-95.5054,0
+Northbrook|IL,Adams,39.9587,-91.3757,0;IL,Cook,42.1275,-87.8290,15;MD,Carroll,39.6070,-76.8761,0;OH,Hamilton,39.2464,-84.5836,10;OH,Miami,40.0534,-84.1850,0;PA,Chester,39.9204,-75.6888,0;TN,Knox,36.0487,-83.9816,0;TX,Harris,29.6589,-95.5054,0;PA,Chester,39.9220,-75.6912,z9
 Northbrook Acres|IL,Cook,42.1147,-87.8325,0
 Northbrook Colonial Estates|IL,Cook,42.1331,-87.8169,0
 Northbrook East|IL,Cook,42.1333,-87.7947,0
@@ -1379,7 +1379,7 @@ Northcott|TN,Sullivan,36.5729,-82.5340,0
 Northcott Court|WV,Cabell,38.4134,-82.4277,0
 Northcraft|PA,Fulton,39.7419,-78.3620,x
 Northcreek Commons|TN,Davidson,36.3209,-86.7017,0
-Northcrest|AL,Tuscaloosa,33.2557,-87.5642,0;DE,New Castle,39.8307,-75.4958,0;IN,Allen,41.1231,-85.1350,0;OH,Wood,41.6178,-83.4560,0;TX,McLennan,31.6366,-97.0997,0;UT,Salt Lake,40.7872,-111.8658,0
+Northcrest|AL,Tuscaloosa,33.2557,-87.5642,0;DE,New Castle,39.8307,-75.4958,0;IN,Allen,41.1231,-85.1350,0;OH,Wood,41.6178,-83.4560,0;TX,McLennan,31.6366,-97.0997,0;UT,Salt Lake,40.7872,-111.8658,0;GA,DeKalb,33.8895,-84.2391,z9
 Northcut|MO,Washington,38.1225,-90.9662,0
 Northcutt|GA,Gilmer,34.7304,-84.4305,0;KY,Grant,38.7273,-84.5566,0
 Northcutts Cove|TN,Grundy,35.5045,-85.7533,0
@@ -1402,7 +1402,7 @@ Northern Beach|IN,Hamilton,39.9556,-86.0705,0
 Northern Cambria|PA,Cambria,40.6592,-78.7817,12
 Northern Heights|MO,Platte,39.2133,-94.6025,0
 Northern Hills|TN,Hamilton,35.1451,-85.2427,0;UT,Davis,40.8986,-111.8560,0
-Northern Liberties|PA,Philadelphia,39.9659,-75.1463,0
+Northern Liberties|PA,Philadelphia,39.9659,-75.1463,0;PA,Philadelphia,39.9633,-75.1447,z9
 Northern Maine Junction|ME,Penobscot,44.7926,-68.8592,0
 Northern Meadows|IN,Boone,39.9667,-86.2589,0
 Northern Ohio|AR,Poinsett,35.5034,-90.4537,0
@@ -1476,7 +1476,7 @@ Northspur|CA,Mendocino,39.4227,-123.5520,0
 Northstar|GA,Muscogee,32.4457,-84.9099,0
 Northton Groves|FL,Hillsborough,28.0934,-82.5804,0
 Northtown|KY,Hart,37.2142,-86.0008,0
-Northumberland|NH,Coos,44.5634,-71.5587,0;NV,Nye,38.9516,-116.8479,x;NY,Saratoga,43.1273,-73.5882,0;OH,Shelby,40.4531,-84.1802,x;PA,Northumberland,40.8918,-76.7975,12
+Northumberland|NH,Coos,44.5634,-71.5587,0;NV,Nye,38.9516,-116.8479,x;NY,Saratoga,43.1273,-73.5882,0;OH,Shelby,40.4531,-84.1802,x;PA,Northumberland,40.8918,-76.7975,12;PA,Northumberland,40.8906,-76.7938,z9
 Northumberland County|PA,,40.852,-76.709,c;VA,,37.855,-76.380,c
 Northup|OH,Gallia,38.7820,-82.2838,0
 Northvale|NJ,Bergen,41.0065,-73.9490,12
@@ -1510,7 +1510,7 @@ Northwest Woods|GA,Liberty,31.8363,-81.6140,0;GA,Oconee,33.8787,-83.4596,0
 Northwind|GA,Cobb,34.0165,-84.6616,0
 Northwind Farms|MD,Baltimore,39.4082,-76.4939,0
 Northwind Village|MD,Baltimore,39.4021,-76.5014,0
-Northwood|AL,Cullman,34.2140,-86.8628,0;AL,Madison,34.7784,-86.7583,0;AR,Pope,35.6017,-92.8666,x;CA,Sonoma,38.4755,-123.0017,0;DE,New Castle,39.7959,-75.5024,0;FL,Alachua,29.7025,-82.3693,0;FL,Duval,30.4336,-81.6623,0;GA,Bulloch,32.4805,-81.7721,0;GA,Lowndes,30.8760,-83.2999,0;IA,Worth,43.4441,-93.2210,11;IN,LaGrange,41.6545,-85.4205,0;IN,Marion,39.8306,-86.1208,x;MD,Charles,38.6473,-76.9039,0;MD,Wicomico,38.3951,-75.5830,0;MI,Kalamazoo,42.3328,-85.5897,0;MS,Oktibbeha,33.4732,-88.8120,0;NC,Alamance,36.0951,-79.4172,0;NC,Cumberland,35.1166,-78.8770,0;NC,Mecklenburg,35.2793,-80.8615,0;NC,Orange,35.9663,-79.0631,0;NC,Union,34.9988,-80.5373,0;ND,Grand Forks,47.7342,-97.5668,10;NH,Rockingham,43.1942,-71.1509,0;NJ,Camden,39.9159,-74.9838,0;NJ,Sussex,40.9720,-74.6357,0;NY,Herkimer,43.3487,-75.0713,0;OH,Lawrence,38.4501,-82.3529,0;OH,Logan,40.4728,-83.7324,0;OH,Mercer,40.5473,-84.4830,0;OH,Muskingum,39.9713,-82.0240,0;OH,Wood,41.6073,-83.4688,12;PA,Blair,40.6853,-78.2297,8;PA,Philadelphia,40.0201,-75.0960,0;SC,Darlington,34.4032,-80.0970,0;SC,Greenville,34.8873,-82.3232,0;SC,Horry,33.7530,-78.8234,0;SC,Orangeburg,33.4690,-80.8018,0;SC,Spartanburg,35.0696,-81.9862,0;UT,Salt Lake,40.7827,-111.9377,0;WA,Whatcom,48.9643,-122.4074,0
+Northwood|AL,Cullman,34.2140,-86.8628,0;AL,Madison,34.7784,-86.7583,0;AR,Pope,35.6017,-92.8666,x;CA,Sonoma,38.4755,-123.0017,0;DE,New Castle,39.7959,-75.5024,0;FL,Alachua,29.7025,-82.3693,0;FL,Duval,30.4336,-81.6623,0;GA,Bulloch,32.4805,-81.7721,0;GA,Lowndes,30.8760,-83.2999,0;IA,Worth,43.4441,-93.2210,11;IN,LaGrange,41.6545,-85.4205,0;IN,Marion,39.8306,-86.1208,x;MD,Charles,38.6473,-76.9039,0;MD,Wicomico,38.3951,-75.5830,0;MI,Kalamazoo,42.3328,-85.5897,0;MS,Oktibbeha,33.4732,-88.8120,0;NC,Alamance,36.0951,-79.4172,0;NC,Cumberland,35.1166,-78.8770,0;NC,Mecklenburg,35.2793,-80.8615,0;NC,Orange,35.9663,-79.0631,0;NC,Union,34.9988,-80.5373,0;ND,Grand Forks,47.7342,-97.5668,10;NH,Rockingham,43.1942,-71.1509,0;NJ,Camden,39.9159,-74.9838,0;NJ,Sussex,40.9720,-74.6357,0;NY,Herkimer,43.3487,-75.0713,0;OH,Lawrence,38.4501,-82.3529,0;OH,Logan,40.4728,-83.7324,0;OH,Mercer,40.5473,-84.4830,0;OH,Muskingum,39.9713,-82.0240,0;OH,Wood,41.6073,-83.4688,12;PA,Blair,40.6853,-78.2297,8;PA,Philadelphia,40.0201,-75.0960,0;SC,Darlington,34.4032,-80.0970,0;SC,Greenville,34.8873,-82.3232,0;SC,Horry,33.7530,-78.8234,0;SC,Orangeburg,33.4690,-80.8018,0;SC,Spartanburg,35.0696,-81.9862,0;UT,Salt Lake,40.7827,-111.9377,0;WA,Whatcom,48.9643,-122.4074,0;MD,Baltimore (city),39.3407,-76.5964,z9
 Northwood Acres|CO,Jefferson,39.8361,-105.1694,0
 Northwood Center|NH,Rockingham,43.2173,-71.2067,0
 Northwood Drive|MS,Lee,34.3201,-88.6751,0
@@ -1528,7 +1528,7 @@ Northwood Ridge|NH,Rockingham,43.2095,-71.1801,0
 Northwood Terrace|TN,Montgomery,36.5737,-87.3900,0
 Northwood Villa Estates|WV,Wood,39.3162,-81.4526,0
 Northwood Village|FL,Hillsborough,28.0861,-82.4716,0;LA,St. Tammany,30.3144,-89.7548,0
-Northwoods|AZ,Apache,34.0284,-109.4568,0;FL,Hillsborough,28.0430,-82.3495,0;GA,Bibb,32.8710,-83.6652,0;GA,DeKalb,33.8776,-84.2877,0;LA,Caddo,32.5921,-93.8210,0;LA,East Baton Rouge,30.5474,-90.9979,0;MO,St. Louis,38.7042,-90.2834,12;MS,Rankin,32.3710,-90.0195,0;NC,Wake,35.8046,-78.7803,0;OH,Franklin,40.1259,-83.0194,0;TN,Hamilton,35.1528,-85.2511,0;VA,Henrico,37.6407,-77.4789,0;WA,Skamania,46.0590,-122.0201,0
+Northwoods|AZ,Apache,34.0284,-109.4568,0;FL,Hillsborough,28.0430,-82.3495,0;GA,Bibb,32.8710,-83.6652,0;GA,DeKalb,33.8776,-84.2877,0;LA,Caddo,32.5921,-93.8210,0;LA,East Baton Rouge,30.5474,-90.9979,0;MO,St. Louis,38.7042,-90.2834,12;MS,Rankin,32.3710,-90.0195,0;NC,Wake,35.8046,-78.7803,0;OH,Franklin,40.1259,-83.0194,0;TN,Hamilton,35.1528,-85.2511,0;VA,Henrico,37.6407,-77.4789,0;WA,Skamania,46.0590,-122.0201,0;GA,DeKalb,33.8909,-84.2761,z9
 Northwoods Beach|WI,Sawyer,45.9141,-91.4035,0
 Northwoods Club|NY,Essex,43.8453,-74.1457,0
 Northwoods Park|NC,Onslow,34.7777,-77.4383,0
@@ -1844,3 +1844,11 @@ North Fork Valley|VA,Montgomery,37.2662,-80.3153,z9
 Northampton County Courthouse|VA,Northampton,37.3529,-75.9463,z9
 Northampton Lumber Company|VA,Northampton,37.4730,-75.8586,z9
 Norwood-Wingina|VA,Nelson,37.6431,-78.7687,z9
+North Covington|GA,Newton,33.6073,-83.8634,z9
+North Tallapoosa|GA,Haralson,33.7503,-85.2900,z9
+North Villa Rica|GA,Carroll,33.7323,-84.9250,z9
+Northwest Cedartown|GA,Polk,34.0196,-85.2595,z9
+Northwest Marietta|GA,Cobb,33.9602,-84.5562,z9
+Northwest Newnan|GA,Coweta,33.3779,-84.8033,z9
+Northeast Lancaster Township|PA,Lancaster,40.0423,-76.3318,z9
+Northwest York|PA,York,39.9623,-76.7468,z9

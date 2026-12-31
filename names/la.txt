@@ -160,7 +160,7 @@ La Loma|NM,Santa Fe,35.6195,-105.9306,0;UT,Weber,41.1736,-112.0269,0
 La Loma Alta Colonia|TX,Hidalgo,26.1442,-98.0203,0
 La Loma Park|CA,Alameda,37.8822,-122.2586,0
 La Loma de Falcon|TX,Starr,26.5368,-99.0960,6
-La Lomita|TX,Hidalgo,26.1540,-98.3306,x
+La Lomita|TX,Hidalgo,26.1540,-98.3306,x;TX,Hidalgo,26.1539,-98.3280,z9
 La Lomita Colonia|TX,Starr,26.4084,-98.7672,0
 La Luz|NM,Otero,32.9779,-105.9419,13
 La Madera|NM,Rio Arriba,36.3864,-106.0410,11;NM,Rio Arriba,36.3870,-106.0414,0;NM,Sandoval,35.2228,-106.3706,13
@@ -281,7 +281,7 @@ La Veta|CO,Huerfano,37.5050,-105.0078,10
 La Veta Pass|CO,Costilla,37.5931,-105.2033,0
 La Victoria|TX,Starr,26.3409,-98.6400,8
 La Villa|TX,Hidalgo,26.2987,-97.9286,12
-La Villita|NM,Rio Arriba,36.1034,-106.0481,10
+La Villita|NM,Rio Arriba,36.1034,-106.0481,10;TX,Bexar,29.4205,-98.4893,z9
 La Vina|CA,Madera,36.8805,-120.1104,6
 La Vingnes Acres|IL,Cook,42.1158,-87.8603,0
 La Vista|CO,Arapahoe,39.7300,-104.8053,0;GA,DeKalb,33.8151,-84.3349,0;NE,Sarpy,41.1839,-96.0311,14
@@ -479,7 +479,7 @@ Lagoon Beach|MI,Bay,43.6611,-83.8900,0
 Lagoon Heights|MA,Dukes,41.4501,-70.5792,0
 Lagoona Beach|MN,Big Stone,45.3664,-96.4856,0
 Lagos del Sol|AL,Montgomery,32.2604,-86.3483,0
-Lagrange|IN,LaGrange,41.6417,-85.4166,11;ME,Penobscot,45.1667,-68.8445,0;NY,Orange,41.4487,-74.2854,0;NY,Wyoming,42.8017,-78.0136,0;OH,Lorain,41.2373,-82.1199,12;PA,Philadelphia,40.0768,-75.0396,0;VA,Culpeper,38.4415,-77.8530,0;NC,Lenoir,35.3079,-77.7903,z9
+Lagrange|IN,LaGrange,41.6417,-85.4166,11;ME,Penobscot,45.1667,-68.8445,0;NY,Orange,41.4487,-74.2854,0;NY,Wyoming,42.8017,-78.0136,0;OH,Lorain,41.2373,-82.1199,12;PA,Philadelphia,40.0768,-75.0396,0;VA,Culpeper,38.4415,-77.8530,0;NC,Lenoir,35.3079,-77.7903,z9;GA,Troup,33.0380,-85.0294,z9
 Lagrangeville|NY,Dutchess,41.6509,-73.7629,0
 Lagro|IN,Wabash,40.8381,-85.7303,8
 Laguardo|TN,Wilson,36.2964,-86.4436,0
@@ -937,7 +937,7 @@ Lake Roberts Heights|NM,Grant,33.0271,-108.1381,9
 Lake Robles|FL,Hillsborough,27.9691,-82.4561,0
 Lake Roesiger|WA,Snohomish,47.9834,-121.9293,11
 Lake Rogers Isle|FL,Palm Beach,26.3815,-80.0739,0
-Lake Roland|MI,Houghton,46.8844,-88.8640,0
+Lake Roland|MI,Houghton,46.8844,-88.8640,0;MD,Baltimore,39.3870,-76.6466,z9
 Lake Ronkonkoma|NY,Suffolk,40.8351,-73.1312,12
 Lake Royal|GA,Columbia,33.4937,-82.1693,0
 Lake Royale|NC,Franklin,35.9649,-78.1922,12
@@ -1246,7 +1246,7 @@ Lakewood Falls|IL,Will,41.6261,-88.1381,0
 Lakewood Forest|VA,Henry,36.6185,-79.9675,0
 Lakewood Gardens|FL,Hillsborough,28.0576,-82.4801,0
 Lakewood Harbor|TX,Bosque,31.9038,-97.4197,0
-Lakewood Heights|AL,Russell,32.4976,-85.0285,0;GA,Cobb,34.0695,-84.6966,0;GA,Fulton,33.7048,-84.3785,0;SC,Greenwood,34.2143,-82.2154,0;TX,Harris,30.0222,-95.1144,0;TX,San Patricio,28.1028,-97.8633,0
+Lakewood Heights|AL,Russell,32.4976,-85.0285,0;GA,Cobb,34.0695,-84.6966,0;GA,Fulton,33.7048,-84.3785,0;SC,Greenwood,34.2143,-82.2154,0;TX,Harris,30.0222,-95.1144,0;TX,San Patricio,28.1028,-97.8633,0;GA,Fulton,33.7066,-84.3814,z9
 Lakewood Highlands|CA,Tuolumne,38.0546,-120.2188,0
 Lakewood Hills|AL,Jefferson,33.4443,-86.8108,0;FL,Hillsborough,27.9567,-82.3083,0;IN,Vanderburgh,38.0023,-87.5136,0;SC,Spartanburg,34.9665,-82.2054,0
 Lakewood Manor|AL,Madison,34.7843,-86.5958,0;FL,Hillsborough,28.0013,-82.4487,0
@@ -1384,8 +1384,8 @@ Lanark|AR,Bradley,33.5312,-92.2646,0;ID,Bear Lake,42.2816,-111.4285,0;IL,Carroll
 Lanark Village|FL,Franklin,29.8835,-84.5957,0
 Lanatana Estates|TN,Cumberland,35.9056,-85.0666,0
 Lancashire|DE,New Castle,39.8190,-75.4902,0
-Lancaster|AR,Crawford,35.5704,-94.2274,x;AZ,Yavapai,34.3136,-111.7154,0;CA,Los Angeles,34.6980,-118.1367,17;FL,Suwannee,30.2491,-83.2029,0;GA,Marion,32.5051,-84.5263,x;IL,Peoria,40.5803,-89.8373,0;IL,Wabash,38.5478,-87.8653,0;IN,Huntington,40.7489,-85.5069,0;IN,Jefferson,38.8314,-85.5186,0;KS,Atchison,39.5728,-95.3028,8;KY,Garrard,37.6195,-84.5780,12;MA,Worcester,42.4556,-71.6731,0;MD,Charles,38.6273,-76.9358,0;MN,Kittson,48.8583,-96.8042,8;MO,Schuyler,40.5209,-92.5280,9;NC,Edgecombe,35.8582,-77.6930,0;NH,Coos,44.4889,-71.5693,11;NY,Erie,42.9006,-78.6703,13;OH,Fairfield,39.7137,-82.5993,15;OR,Lane,44.2529,-123.1956,0;PA,Lancaster,40.0379,-76.3055,16;SC,Lancaster,34.7204,-80.7709,13;TN,Smith,36.1276,-85.8542,0;TX,Dallas,32.5921,-96.7561,15;VA,Lancaster,37.7699,-76.4663,10;WA,Whitman,47.0310,-117.6644,0;WI,Grant,42.8475,-90.7107,12
-Lancaster City|SD,Lawrence,44.3792,-103.7741,x
+Lancaster|AR,Crawford,35.5704,-94.2274,x;AZ,Yavapai,34.3136,-111.7154,0;CA,Los Angeles,34.6980,-118.1367,17;FL,Suwannee,30.2491,-83.2029,0;GA,Marion,32.5051,-84.5263,x;IL,Peoria,40.5803,-89.8373,0;IL,Wabash,38.5478,-87.8653,0;IN,Huntington,40.7489,-85.5069,0;IN,Jefferson,38.8314,-85.5186,0;KS,Atchison,39.5728,-95.3028,8;KY,Garrard,37.6195,-84.5780,12;MA,Worcester,42.4556,-71.6731,0;MD,Charles,38.6273,-76.9358,0;MN,Kittson,48.8583,-96.8042,8;MO,Schuyler,40.5209,-92.5280,9;NC,Edgecombe,35.8582,-77.6930,0;NH,Coos,44.4889,-71.5693,11;NY,Erie,42.9006,-78.6703,13;OH,Fairfield,39.7137,-82.5993,15;OR,Lane,44.2529,-123.1956,0;PA,Lancaster,40.0379,-76.3055,16;SC,Lancaster,34.7204,-80.7709,13;TN,Smith,36.1276,-85.8542,0;TX,Dallas,32.5921,-96.7561,15;VA,Lancaster,37.7699,-76.4663,10;WA,Whitman,47.0310,-117.6644,0;WI,Grant,42.8475,-90.7107,12;PA,Lancaster,40.0384,-76.3011,z9
+Lancaster City|SD,Lawrence,44.3792,-103.7741,x;PA,Lancaster,40.0415,-76.3066,z9
 Lancaster Corner|MD,Harford,39.5321,-76.4464,0
 Lancaster County|NE,,40.784,-96.688,c;PA,,40.042,-76.248,c;SC,,34.687,-80.705,c;VA,,37.702,-76.420,c
 Lancaster Court|DE,New Castle,39.7515,-75.5996,0
@@ -1548,7 +1548,7 @@ Langford City|MT,Meagher,46.5483,-111.0322,x
 Langford Cove|TN,Wilson,36.2401,-86.5711,0
 Langfords Crossroads|SC,Richland,34.2082,-80.9076,0
 Langham|IL,Grundy,41.2967,-88.5345,0
-Langhorne|PA,Bucks,40.1746,-74.9227,11
+Langhorne|PA,Bucks,40.1746,-74.9227,11;PA,Bucks,40.1760,-74.9209,z9
 Langhorne Gardens|PA,Bucks,40.1804,-74.8871,0
 Langhorne Manor|PA,Bucks,40.1671,-74.9177,11
 Langhorne Place|VA,Salem (city),37.2935,-80.0625,0
@@ -1613,10 +1613,10 @@ Lanscaster|IA,Keokuk,41.2756,-92.1649,0
 Lansdale|PA,Montgomery,40.2415,-75.2838,14;VA,Norfolk (city),36.8771,-76.2127,0
 Lansdell Park|TN,Hamilton,34.9912,-85.2144,0
 Lansdowne|AL,Mobile,30.6141,-88.1639,0;GA,Cobb,34.0109,-84.5044,0;KS,Kingman,37.6183,-97.8628,0;KY,Fayette,37.9987,-84.5024,0;MD,Baltimore,39.2451,-76.6605,11;NJ,Hunterdon,40.6084,-74.9063,0;OH,Franklin,40.0639,-82.8328,0;PA,Delaware,39.9382,-75.2719,13;VA,Loudoun,39.0853,-77.4837,11
-Lansdowne Park|VA,Roanoke (city),37.2835,-79.9803,0
+Lansdowne Park|VA,Roanoke (city),37.2835,-79.9803,0;PA,Delaware,39.9396,-75.2756,z9
 Lansdowne Town Center|VA,Loudoun,39.0815,-77.4957,0
 Lanse|PA,Clearfield,40.9751,-78.1295,10
-Lansford|ND,Bottineau,48.6289,-101.3757,8;PA,Carbon,40.8318,-75.8824,12
+Lansford|ND,Bottineau,48.6289,-101.3757,8;PA,Carbon,40.8318,-75.8824,12;PA,Carbon,40.8340,-75.8839,z9
 Lansing|AR,Crittenden,35.2504,-90.3868,0;FL,DeSoto,27.2567,-81.8890,0;IA,Allamakee,43.3622,-91.2165,10;IL,Cook,41.5648,-87.5389,15;KS,Leavenworth,39.2486,-94.9002,13;MI,Ingham,42.7325,-84.5555,17;MN,Mower,43.7452,-92.9702,9;NC,Ashe,36.4993,-81.5109,7;NY,Oswego,43.4431,-76.4499,0;NY,Tompkins,42.4842,-76.4799,12;OH,Belmont,40.0756,-80.7901,8;TX,Harrison,32.5079,-94.6263,0;WV,Fayette,38.0734,-81.0657,0;NC,Ashe,36.5000,-81.5105,z9
 Lansing Station|NY,Tompkins,42.5770,-76.6094,0
 Lansingburgh|NY,Rensselaer,42.7845,-73.6696,0
@@ -1906,7 +1906,7 @@ Latour|AR,Phillips,34.5762,-90.7412,0;MO,Johnson,38.6345,-94.1022,0
 Latourell|OR,Multnomah,45.5407,-122.2212,0
 Latrobe|CA,El Dorado,38.5596,-120.9838,0;OH,Jackson,39.0701,-82.5140,x;PA,Westmoreland,40.3212,-79.3795,13;WV,Logan,37.7907,-81.7687,0
 Latrobe Homes|MD,Baltimore (city),39.2996,-76.6030,0
-Latta|OK,Pontotoc,34.7470,-96.7058,11;SC,Dillon,34.3371,-79.4312,10;TN,Maury,35.7042,-87.1014,x
+Latta|OK,Pontotoc,34.7470,-96.7058,11;SC,Dillon,34.3371,-79.4312,10;TN,Maury,35.7042,-87.1014,x;SC,Dillon,34.3416,-79.4334,z9
 Latta Grove|PA,Huntingdon,40.3073,-77.9864,0
 Lattakoo|SC,Newberry,34.2096,-81.3540,x
 Lattasburg|OH,Wayne,40.8787,-82.1085,0
@@ -1952,7 +1952,7 @@ Laura Lee Estates|MD,Carroll,39.5384,-76.9055,0
 Laura Lee Mine|WV,Harrison,39.3629,-80.3623,0
 Lauradale|NC,Onslow,34.8021,-77.4547,0
 Lauratown|AR,Lawrence,36.0201,-91.0885,0
-Lauraville|MD,Baltimore (city),39.3448,-76.5575,0;VA,Caroline,37.9604,-77.1953,0
+Lauraville|MD,Baltimore (city),39.3448,-76.5575,0;VA,Caroline,37.9604,-77.1953,0;MD,Baltimore (city),39.3458,-76.5727,z9
 Laurel|AR,Pope,35.5229,-93.0252,x;CA,Alameda,37.7933,-122.1981,0;CA,San Mateo,37.5319,-122.3077,0;CA,Santa Cruz,37.1166,-121.9663,0;DE,Sussex,38.5565,-75.5713,12;FL,Sarasota,27.1303,-82.4532,13;IA,Marshall,41.8842,-92.9221,8;IN,Franklin,39.5009,-85.1864,9;KY,Lawrence,37.9775,-82.5473,x;MD,Prince George's,39.0993,-76.8483,15;MN,Koochiching,48.5149,-93.6746,0;MS,Jones,31.6941,-89.1306,14;MT,Yellowstone,45.6691,-108.7715,13;NC,Franklin,36.1799,-78.1886,0;NE,Cedar,42.4294,-97.0898,10;NV,Humboldt,41.0221,-117.8801,x;NY,Suffolk,40.9695,-72.5620,11;OH,Clermont,38.9153,-84.1916,0;OR,Washington,45.4185,-122.9918,0;PA,Chester,39.9382,-75.7736,0;PA,York,39.8254,-76.5097,0;TN,Anderson,36.0854,-84.1835,0;TN,Sevier,35.7770,-83.4057,0;VA,Henrico,37.6429,-77.5089,12;VA,Russell,37.0134,-82.1985,x;VA,Russell,37.0473,-81.9868,0;VA,Wise,36.9168,-82.8313,0;WA,Klickitat,45.9440,-121.3801,0;WA,Whatcom,48.8551,-122.4899,0;WV,Barbour,38.9607,-79.9887,x
 Laurel Acres|MD,Anne Arundel,39.0932,-76.5172,0;MD,Charles,38.6140,-77.0833,0
 Laurel Bank Estates|TN,Blount,35.7440,-84.0285,0
@@ -2042,7 +2042,7 @@ Lauren Farms|DE,New Castle,39.6015,-75.6844,0
 Laurence|SC,Dorchester,33.0638,-80.2562,x
 Laurence Harbor|NJ,Middlesex,40.4568,-74.2465,11
 Laurendine|AL,Mobile,30.4980,-88.1700,0
-Laurens|IA,Pocahontas,42.8466,-94.8519,10;NY,Otsego,42.5306,-75.0896,8;SC,Laurens,34.4990,-82.0143,13
+Laurens|IA,Pocahontas,42.8466,-94.8519,10;NY,Otsego,42.5306,-75.0896,8;SC,Laurens,34.4990,-82.0143,13;SC,Laurens,34.4977,-82.0197,z9
 Laurens County|GA,,32.464,-82.922,c;SC,,34.483,-82.006,c
 Laurens Hill|GA,Laurens,32.5207,-83.1460,0
 Laurents Point|LA,Vermilion,30.0619,-92.6710,0
@@ -2060,7 +2060,7 @@ Lauville|NV,Nye,38.7955,-116.5173,x
 Lava|NM,Rio Arriba,36.9800,-106.0947,0;NM,Socorro,33.4787,-107.0159,0;NY,Sullivan,41.6168,-75.0191,0
 Lava Beds|CA,Butte,39.4741,-121.5702,x
 Lava Hot Springs|ID,Bannock,42.6194,-112.0111,9
-Lavaca|AL,Choctaw,32.1404,-88.0800,0;AR,Sebastian,35.3362,-94.1733,11
+Lavaca|AL,Choctaw,32.1404,-88.0800,0;AR,Sebastian,35.3362,-94.1733,11;TX,Bexar,29.4142,-98.4871,z9
 Lavaca County|TX,,29.384,-96.930,c
 Lavacco|LA,Catahoula,31.5591,-91.9890,0
 Lavadoure|OR,Douglas,42.9443,-123.1012,x
@@ -2095,7 +2095,7 @@ Lavon|NV,White Pine,39.3277,-114.7967,0;TX,Collin,33.0276,-96.4342,13
 Lavon Beach Estates|TX,Collin,33.1140,-96.4500,0
 Lavon Lake Lodges|TX,Collin,33.0379,-96.5025,0
 Lavon Shores Estates|TX,Collin,33.1062,-96.4789,0
-Lavonia|GA,Franklin,34.4359,-83.1068,11
+Lavonia|GA,Franklin,34.4359,-83.1068,11;GA,Franklin,34.4361,-83.1065,z9
 Law|TN,Henderson,35.7631,-88.6053,0
 Law Acres|FL,Hillsborough,28.0445,-82.2110,0
 Law Chapel|TN,Blount,35.7215,-83.8777,0
@@ -2143,7 +2143,7 @@ Lawrence Estates|GA,Douglas,33.8021,-84.6310,0;UT,Salt Lake,40.5763,-111.9424,0
 Lawrence Furnace|OH,Lawrence,38.6442,-82.6743,0
 Lawrence Hill|MD,Baltimore,39.3821,-76.4500,0
 Lawrence Junction|PA,Lawrence,40.9678,-80.3778,0
-Lawrence Park|NY,Westchester,40.9404,-73.8485,0;PA,Dauphin,40.3456,-76.8008,0;PA,Delaware,39.9682,-75.3413,0;PA,Erie,42.1523,-80.0231,10;NY,Westchester,40.9401,-73.8306,z9
+Lawrence Park|NY,Westchester,40.9404,-73.8485,0;PA,Dauphin,40.3456,-76.8008,0;PA,Delaware,39.9682,-75.3413,0;PA,Erie,42.1523,-80.0231,10;NY,Westchester,40.9401,-73.8306,z9;PA,Erie,42.1504,-80.0157,z9
 Lawrence Springs|TX,Van Zandt,32.6426,-95.7875,0
 Lawrence Welk Resort Village|CA,San Diego,33.2317,-117.1398,0
 Lawrenceburg|IA,Warren,41.2272,-93.5485,0;IN,Dearborn,39.0909,-84.8500,12;KY,Anderson,38.0373,-84.8966,14;MO,Lawrence,37.2445,-93.6602,0;PA,Armstrong,41.0912,-79.6848,0;TN,Lawrence,35.2423,-87.3347,14
@@ -2151,7 +2151,7 @@ Lawrenceburg Junction|IN,Dearborn,39.1306,-84.8425,0
 Lawrenceport|IN,Lawrence,38.7512,-86.3878,8
 Lawrences Mill|GA,Pike,32.9835,-84.4996,0
 Lawrenceton|MO,Ste. Genevieve,37.9651,-90.3051,0
-Lawrenceville|AL,Henry,31.6577,-85.2691,0;AR,Monroe,34.5093,-91.1810,0;GA,Gwinnett,33.9562,-83.9880,15;IL,Lawrence,38.7292,-87.6817,12;IN,Dearborn,39.2778,-85.0394,0;KY,Grant,38.5681,-84.6499,0;NJ,Mercer,40.2973,-74.7296,9;NY,Greene,42.2281,-73.9832,0;NY,St. Lawrence,44.7751,-74.6496,0;NY,Ulster,41.8406,-74.1029,0;OH,Clark,39.9867,-83.8785,8;OH,Tuscarawas,40.6501,-81.4443,x;PA,Allegheny,40.4676,-79.9606,0;PA,Lackawanna,41.3559,-75.7477,0;PA,Tioga,41.9976,-77.1261,9;VA,Brunswick,36.7576,-77.8469,10;WV,Hancock,40.6176,-80.5437,0;VA,Brunswick,36.7587,-77.8478,z9
+Lawrenceville|AL,Henry,31.6577,-85.2691,0;AR,Monroe,34.5093,-91.1810,0;GA,Gwinnett,33.9562,-83.9880,15;IL,Lawrence,38.7292,-87.6817,12;IN,Dearborn,39.2778,-85.0394,0;KY,Grant,38.5681,-84.6499,0;NJ,Mercer,40.2973,-74.7296,9;NY,Greene,42.2281,-73.9832,0;NY,St. Lawrence,44.7751,-74.6496,0;NY,Ulster,41.8406,-74.1029,0;OH,Clark,39.9867,-83.8785,8;OH,Tuscarawas,40.6501,-81.4443,x;PA,Allegheny,40.4676,-79.9606,0;PA,Lackawanna,41.3559,-75.7477,0;PA,Tioga,41.9976,-77.1261,9;VA,Brunswick,36.7576,-77.8469,10;WV,Hancock,40.6176,-80.5437,0;VA,Brunswick,36.7587,-77.8478,z9;PA,Allegheny,40.4723,-79.9534,z9
 Lawrenceville Hills|VA,Brunswick,36.7438,-77.8586,0
 Lawrie|OK,Logan,35.9567,-97.4234,0
 Lawry|ME,Knox,44.0056,-69.3431,0
@@ -2188,7 +2188,7 @@ Lawtonwood|WA,King,47.6690,-122.4143,0
 Lawyerdale Estates|OH,Hamilton,39.1048,-84.3516,0
 Lawyers|VA,Campbell,37.2999,-79.2117,0
 Lawyers Bar|CA,Del Norte,41.8696,-123.8315,x
-Lawyers Hill|MD,Howard,39.2187,-76.7214,0
+Lawyers Hill|MD,Howard,39.2187,-76.7214,0;MD,Howard,39.2200,-76.7311,z9
 Lawyers Station|NC,Mecklenburg,35.1807,-80.6701,0
 Lawyersville|NY,Schoharie,42.7026,-74.5065,0
 Lax|GA,Irwin,31.4733,-83.1215,0
@@ -2333,3 +2333,13 @@ Laburnum Park|VA,Richmond (city),37.5814,-77.4562,z9
 Lake Anne Village Center|VA,Fairfax,38.9663,-77.3385,z9
 Langley Fork|VA,Fairfax,38.9463,-77.1595,z9
 Laurel Industrial School|VA,Henrico,37.6433,-77.5100,z9
+Laney-Walker North|GA,Richmond,33.4669,-81.9745,z9
+Lake-Evesham|MD,Baltimore (city),39.3686,-76.6134,z9
+Lackawanna Mills and Scranton Button|PA,Lackawanna,41.3946,-75.6748,z9
+Lake City Downtown|SC,Florence,33.8729,-79.7544,z9
+Lancaster Downtown|SC,Lancaster,34.7181,-80.7698,z9
+Latta Downtown|SC,Dillon,34.3376,-79.4322,z9
+La Morita|TX,Presidio,29.7811,-104.2549,z9
+Lake Cliff|TX,Dallas,32.7577,-96.8190,z9
+Lamesa Farm Workers Community|TX,Dawson,32.7187,-101.9181,z9
+Lampasas Downtown|TX,Lampasas,31.0676,-98.1795,z9

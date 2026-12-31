@@ -338,7 +338,7 @@ Pelahatchie Woods|MS,Rankin,32.3757,-90.0026,0
 Pelan|MN,Kittson,48.6436,-96.3934,0
 Pelba|LA,Iberville,30.3419,-91.7326,0
 Peletier|NC,Carteret,34.7302,-77.0844,10
-Pelham|AL,Choctaw,32.2796,-88.1200,0;AL,Shelby,33.2857,-86.8100,15;GA,Mitchell,31.1277,-84.1518,12;MA,Hampshire,42.3931,-72.4037,0;NC,Caswell,36.5101,-79.4717,0;NH,Hillsborough,42.7345,-71.3245,0;NY,Westchester,40.9098,-73.8079,13;SC,Spartanburg,34.8571,-82.2240,0;TN,Grundy,35.3101,-85.8808,13;TX,Navarro,31.9596,-96.8053,0
+Pelham|AL,Choctaw,32.2796,-88.1200,0;AL,Shelby,33.2857,-86.8100,15;GA,Mitchell,31.1277,-84.1518,12;MA,Hampshire,42.3931,-72.4037,0;NC,Caswell,36.5101,-79.4717,0;NH,Hillsborough,42.7345,-71.3245,0;NY,Westchester,40.9098,-73.8079,13;SC,Spartanburg,34.8571,-82.2240,0;TN,Grundy,35.3101,-85.8808,13;TX,Navarro,31.9596,-96.8053,0;GA,Mitchell,31.1259,-84.1532,z9
 Pelham Bay|NY,Bronx,40.8506,-73.8333,0
 Pelham Branch|KY,Adair,37.1052,-85.3439,x
 Pelham Green|PA,Montgomery,40.2732,-75.2798,0
@@ -393,7 +393,7 @@ Pembina County|ND,,48.767,-97.552,c
 Pembine|WI,Marinette,45.6352,-87.9910,9
 Pembray|MD,Cecil,39.5437,-75.8886,0
 Pembrey|DE,New Castle,39.8057,-75.5260,0
-Pembroke|FL,Polk,27.7864,-81.8051,0;GA,Bryan,32.1360,-81.6221,11;IN,Newton,41.1003,-87.2770,0;KY,Christian,36.7759,-87.3556,10;MA,Plymouth,42.0715,-70.8092,0;ME,Washington,44.9537,-67.1619,0;NC,Robeson,34.6802,-79.1950,11;NH,Merrimack,43.1467,-71.4576,0;NY,Genesee,42.9976,-78.4347,0;VA,Giles,37.3196,-80.6390,10;VA,Goochland,37.5849,-77.6833,0;VA,Petersburg (city),37.2185,-77.4314,0;WV,Braxton,38.7248,-80.7404,0
+Pembroke|FL,Polk,27.7864,-81.8051,0;GA,Bryan,32.1360,-81.6221,11;IN,Newton,41.1003,-87.2770,0;KY,Christian,36.7759,-87.3556,10;MA,Plymouth,42.0715,-70.8092,0;ME,Washington,44.9537,-67.1619,0;NC,Robeson,34.6802,-79.1950,11;NH,Merrimack,43.1467,-71.4576,0;NY,Genesee,42.9976,-78.4347,0;VA,Giles,37.3196,-80.6390,10;VA,Goochland,37.5849,-77.6833,0;VA,Petersburg (city),37.2185,-77.4314,0;WV,Braxton,38.7248,-80.7404,0;GA,Bryan,32.1361,-81.6232,z9
 Pembroke Center|NY,Genesee,42.9962,-78.3653,0
 Pembroke Hills|MD,Wicomico,38.4168,-75.5049,0
 Pembroke Knolls|MD,Howard,39.1787,-76.9094,0
@@ -450,7 +450,7 @@ Penderlea|NC,Pender,34.6596,-78.0497,0
 Penders Crossroads|NC,Wilson,35.7688,-77.7716,0
 Penderwood|VA,Fairfax,38.8809,-77.3694,0
 Pendle Hill|PA,Delaware,39.9093,-75.3688,0
-Pendleton|AR,Desha,33.9773,-91.3821,0;IN,Madison,39.9975,-85.7466,12;KY,Henry,38.4623,-85.3036,0;MD,Calvert,38.5551,-76.5241,0;MO,Warren,38.8273,-91.2352,5;NC,Northampton,36.4715,-77.1986,0;NY,Niagara,43.0870,-78.7278,0;OH,Hamilton,39.1234,-84.4577,0;OR,Umatilla,45.6721,-118.7886,14;SC,Anderson,34.6518,-82.7838,12;TX,Bell,31.1952,-97.3486,11;VA,Louisa,37.9949,-77.8981,0
+Pendleton|AR,Desha,33.9773,-91.3821,0;IN,Madison,39.9975,-85.7466,12;KY,Henry,38.4623,-85.3036,0;MD,Calvert,38.5551,-76.5241,0;MO,Warren,38.8273,-91.2352,5;NC,Northampton,36.4715,-77.1986,0;NY,Niagara,43.0870,-78.7278,0;OH,Hamilton,39.1234,-84.4577,0;OR,Umatilla,45.6721,-118.7886,14;SC,Anderson,34.6518,-82.7838,12;TX,Bell,31.1952,-97.3486,11;VA,Louisa,37.9949,-77.8981,0;SC,Anderson,34.6539,-82.8038,z9
 Pendleton Beach|NH,Belknap,43.6090,-71.4442,0
 Pendleton Center|NY,Niagara,43.1070,-78.7728,0
 Pendleton County|KY,,38.696,-84.360,c;WV,,38.681,-79.351,c
@@ -464,7 +464,7 @@ Penelas|NV,Nye,39.0594,-117.7598,x
 Penelo|NC,Edgecombe,35.9182,-77.6728,0
 Penelope|NC,Burke,35.7290,-81.3998,0;NY,Broome,42.4137,-75.8952,0;TX,Hill,31.8602,-96.9267,8
 Penermon|MO,Stoddard,36.7901,-89.8293,6
-Penfield|GA,Greene,33.6673,-83.1774,0;IL,Champaign,40.3034,-87.9467,7;KS,Labette,37.1628,-95.4080,0;NY,Monroe,43.1303,-77.4756,0;OH,Lorain,41.1687,-82.1213,0;PA,Clearfield,41.2084,-78.5756,10;PA,Delaware,39.9807,-75.2888,0
+Penfield|GA,Greene,33.6673,-83.1774,0;IL,Champaign,40.3034,-87.9467,7;KS,Labette,37.1628,-95.4080,0;NY,Monroe,43.1303,-77.4756,0;OH,Lorain,41.1687,-82.1213,0;PA,Clearfield,41.2084,-78.5756,10;PA,Delaware,39.9807,-75.2888,0;GA,Greene,33.6689,-83.1695,z9
 Penfield Center|NY,Monroe,43.1673,-77.4311,0
 Penfield Heights|AL,Jefferson,33.5943,-86.7297,0
 Penfield Junction|OH,Lorain,41.4253,-82.1599,0
@@ -577,7 +577,7 @@ Penns Gate|PA,Bucks,40.1573,-75.0020,0
 Penns Grant|PA,Delaware,39.8798,-75.5014,0
 Penns Grove|NJ,Salem,39.7296,-75.4680,12
 Penns Neck|NJ,Mercer,40.3323,-74.6368,0
-Penns Park|PA,Bucks,40.2659,-74.9979,0
+Penns Park|PA,Bucks,40.2659,-74.9979,0;PA,Bucks,40.2671,-74.9963,z9
 Penns Preserve at Willistown|PA,Chester,39.9660,-75.4812,0
 Pennsauken|NJ,Camden,39.9562,-75.0580,0
 Pennsboro|MO,Dade,37.3273,-93.8341,0;WV,Ritchie,39.2851,-80.9684,10
@@ -1133,3 +1133,15 @@ Perry Downtown|NY,Wyoming,42.7183,-78.0021,z9
 Petersburg Breakthrough Battlefield|VA,Dinwiddie,37.1837,-77.4730,z9
 Petersburg Courthouse|VA,Petersburg (city),37.2295,-77.4054,z9
 Petersburg Old Town|VA,Petersburg (city),37.2319,-77.4070,z9
+Peachtree Center|GA,Fulton,33.7609,-84.3877,z9
+Peachtree Highlands|GA,Fulton,33.8424,-84.3672,z9
+Peachtree Highlands-Peachtree Park|GA,Fulton,33.8400,-84.3651,z9
+Peacock Woods-Dimon Circle|GA,Muscogee,32.4753,-84.9631,z9
+Pembroke Village|PA,Northampton,40.6312,-75.3593,z9
+Penn-Craft|PA,Fayette,39.9593,-79.9123,z9
+Penn-Liberty|PA,Allegheny,40.4437,-79.9978,z9
+Pennsalt|PA,Allegheny,40.6149,-79.7250,z9
+Pennsylvania Chautauqua|PA,Lebanon,40.2458,-76.4747,z9
+Pee Dee River Rice Planters|SC,Georgetown,33.5037,-79.1695,z9
+Penn Center|SC,Beaufort,32.3897,-80.5756,z9
+Peak's Suburban Addition|TX,Dallas,32.7974,-96.7728,z9

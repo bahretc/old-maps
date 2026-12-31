@@ -100,7 +100,7 @@ Dickey Junction|AR,Newton,35.8376,-92.9546,0
 Dickey Landing|LA,Franklin,32.0890,-91.5904,0
 Dickeys|IL,Kankakee,41.0509,-88.0373,0
 Dickeys Mountain|PA,Fulton,39.7798,-78.0775,0
-Dickeyville|IN,Warrick,38.1562,-87.2197,0;MD,Baltimore (city),39.3190,-76.7036,0;WI,Grant,42.6272,-90.5921,10
+Dickeyville|IN,Warrick,38.1562,-87.2197,0;MD,Baltimore (city),39.3190,-76.7036,0;WI,Grant,42.6272,-90.5921,10;MD,Baltimore (city),39.3168,-76.7048,z9
 Dickieville|IA,Adams,41.0011,-94.8961,0
 Dickinson|AL,Clarke,31.7635,-87.7106,0;MD,Howard,39.1646,-76.8678,0;ND,Stark,46.8792,-102.7896,15;NY,Franklin,44.7484,-74.5646,0;PA,Cumberland,40.1134,-77.3350,0;TX,Galveston,29.4608,-95.0513,14;VA,Franklin,36.9204,-79.7070,0;WV,Kanawha,38.2037,-81.5026,0
 Dickinson Center|NY,Franklin,44.7176,-74.5527,0
@@ -209,7 +209,7 @@ Dilports|FL,Hillsborough,28.1112,-82.2275,0
 Dilts Corner|NJ,Hunterdon,40.4126,-74.9346,0
 Diltz Corners|OH,Miami,40.0392,-84.2619,0
 Dilworth|AL,Walker,33.8023,-87.0536,0;AR,Sevier,33.9398,-94.2494,0;MN,Clay,46.8766,-96.7034,12;NC,Mecklenburg,35.2096,-80.8476,0;OK,Kay,36.9414,-97.2281,0;TX,Gonzales,29.5080,-97.2853,0;TX,Red River,33.7026,-94.9802,0;WA,King,47.4654,-122.4351,0;NC,Mecklenburg,35.2076,-80.8498,z9
-Dilworthtown|PA,Chester,39.8993,-75.5672,9
+Dilworthtown|PA,Chester,39.8993,-75.5672,9;PA,Chester,39.8993,-75.5680,z9
 Dilworthtown Oak Estates|PA,Chester,39.8925,-75.5864,0
 Dilworthtown Woods|PA,Delaware,39.9264,-75.5378,0
 Dimario Place|AZ,Gila,33.3778,-110.8171,0
@@ -253,7 +253,7 @@ Dingit Corner|NH,Merrimack,43.2967,-71.6901,0
 Dingle|ID,Bear Lake,42.2194,-111.2680,0;NY,Westchester,41.3536,-73.5686,0
 Dingler|AL,Randolph,33.3312,-85.6308,0
 Dingler Crossroads|GA,Carroll,33.5446,-84.9347,0
-Dinglewood|GA,Muscogee,32.4688,-84.9705,0
+Dinglewood|GA,Muscogee,32.4688,-84.9705,0;GA,Muscogee,32.4693,-84.9713,z9
 Dingley|MO,Osage,38.3012,-91.6807,x
 Dingley Dell|MA,Hampden,42.1190,-72.2579,0
 Dingmans Ferry|PA,Pike,41.2201,-74.8713,0
@@ -389,7 +389,7 @@ Dixons|FL,Hillsborough,27.9345,-82.2808,0
 Dixons Crossroads|NC,Pitt,35.5004,-77.4133,0
 Dixons Mills|AL,Marengo,32.0582,-87.7875,0
 Dixonville|AL,Escambia,31.0005,-87.0361,0;FL,Washington,30.9865,-87.0411,12;OR,Douglas,43.2076,-123.2412,0;PA,Indiana,40.7165,-79.0070,9;TN,Tipton,35.4231,-89.9459,0
-Dixville|KY,Mercer,37.7059,-84.9480,0
+Dixville|KY,Mercer,37.7059,-84.9480,0;GA,Glynn,31.1452,-81.4830,z9
 Dixville Notch|NH,Coos,44.8709,-71.3059,0
 Dizney|KY,Harlan,36.8529,-83.1166,0
 Dine College|AZ,Apache,36.2933,-109.2168,y11
@@ -403,3 +403,5 @@ Divine Mercy University|VA,Fairfax,38.9797,-77.4376,y8
 Digital Media Institute|LA,Caddo,32.4806,-93.7717,y8
 Ditmas Park|NY,Kings,40.6387,-73.9611,z9;NY,Kings,40.6387,-73.9607,z9
 Ditmas Park West|NY,Kings,40.6376,-73.9651,z9
+Dixie Cotton Mills and Mill Village|GA,Troup,33.0422,-85.0152,z9
+Dillon Downtown|SC,Dillon,34.4168,-79.3713,z9

@@ -444,7 +444,7 @@ Leitchfield Crossing|KY,Hart,37.3014,-85.9125,0
 Leitendorf|NM,Hidalgo,32.2481,-108.7570,x
 Leiter|WV,Randolph,38.9404,-79.9745,x;WY,Sheridan,44.7180,-106.2692,0
 Leiters Ford|IN,Fulton,41.1217,-86.3858,9
-Leitersburg|MD,Washington,39.6926,-77.6228,10
+Leitersburg|MD,Washington,39.6926,-77.6228,10;MD,Washington,39.6950,-77.6207,z9
 Leiterville|MT,Madison,45.5549,-112.1228,0
 Leith|ND,Grant,46.3583,-101.6365,5;OH,Washington,39.4554,-81.1504,0;PA,Fayette,39.8851,-79.7264,0
 Leith-Hatfield|PA,Fayette,39.8772,-79.7313,10
@@ -503,7 +503,7 @@ Lemona|CA,Riverside,33.9803,-117.3259,0
 Lemoncove|CA,Tulare,36.3827,-119.0245,0
 Lemond|MN,Steele,43.9825,-93.3802,0
 Lemons|MO,Putnam,40.4042,-93.0474,0
-Lemont|IA,Adair,41.3328,-94.4697,x;IL,Cook,41.6736,-88.0017,14;PA,Centre,40.8106,-77.8183,10
+Lemont|IA,Adair,41.3328,-94.4697,x;IL,Cook,41.6736,-88.0017,14;PA,Centre,40.8106,-77.8183,10;PA,Centre,40.8104,-77.8187,z9
 Lemont Furnace|PA,Fayette,39.9142,-79.6698,9
 Lemonton|VA,Roanoke,37.3354,-79.9787,0
 Lemontree|AZ,Maricopa,33.4098,-111.7435,0
@@ -799,7 +799,7 @@ Lewis and Clark County|MT,,47.122,-112.390,c
 Lewis and Clark Village|MO,Buchanan,39.5431,-95.0527,7
 Lewisberry|PA,York,40.1351,-76.8597,9
 Lewisboro|NY,Westchester,41.2382,-73.5226,0
-Lewisburg|AL,Jefferson,33.5826,-86.8055,0;AR,Conway,35.1420,-92.7352,0;IL,Menard,39.9700,-89.8326,0;IN,Cass,40.7467,-86.2175,0;KY,Logan,36.9864,-86.9472,10;KY,Mason,38.5490,-83.7649,0;LA,St. Landry,30.4494,-92.1690,0;LA,St. Tammany,30.3696,-90.1031,8;MS,DeSoto,34.8620,-89.8334,0;NC,Yancey,35.9946,-82.3924,0;NJ,Sussex,41.1968,-74.6121,0;OH,Preble,39.8462,-84.5397,11;OR,Benton,44.6290,-123.2415,0;PA,Union,40.9645,-76.8844,12;TN,Marshall,35.4492,-86.7889,14;WV,Greenbrier,37.8018,-80.4456,12
+Lewisburg|AL,Jefferson,33.5826,-86.8055,0;AR,Conway,35.1420,-92.7352,0;IL,Menard,39.9700,-89.8326,0;IN,Cass,40.7467,-86.2175,0;KY,Logan,36.9864,-86.9472,10;KY,Mason,38.5490,-83.7649,0;LA,St. Landry,30.4494,-92.1690,0;LA,St. Tammany,30.3696,-90.1031,8;MS,DeSoto,34.8620,-89.8334,0;NC,Yancey,35.9946,-82.3924,0;NJ,Sussex,41.1968,-74.6121,0;OH,Preble,39.8462,-84.5397,11;OR,Benton,44.6290,-123.2415,0;PA,Union,40.9645,-76.8844,12;TN,Marshall,35.4492,-86.7889,14;WV,Greenbrier,37.8018,-80.4456,12;PA,Union,40.9643,-76.8841,z9
 Lewisdale|MD,Montgomery,39.2862,-77.2611,0;MD,Prince George's,38.9734,-76.9739,0
 Lewisdale Estates|MD,Frederick,39.5251,-77.4175,0
 Lewisetta|VA,Northumberland,37.9979,-76.4627,0
@@ -824,7 +824,7 @@ Lexie|KY,Wolfe,37.7290,-83.4038,0;MS,Walthall,31.0788,-90.1709,0;TN,Franklin,35.
 Lexie Crossroads|TN,Franklin,35.1409,-86.2858,0
 Lexie Lane|FL,Hillsborough,27.9947,-82.0687,0
 Lexing-Town Estates|SC,Lexington,33.9635,-81.2768,0
-Lexington|AL,Lauderdale,34.9693,-87.3711,10;CA,Santa Clara,37.1963,-121.9883,x;GA,Oglethorpe,33.8698,-83.1118,8;IA,Van Buren,40.6992,-91.8146,x;IA,Washington,41.3978,-91.8071,0;IL,Edwards,38.4159,-87.9642,x;IL,McLean,40.6414,-88.7834,11;IN,Carroll,40.4589,-86.4889,0;IN,Scott,38.6523,-85.6252,0;KS,Clark,37.2939,-99.5996,0;KY,Fayette,37.9887,-84.4777,0;MA,Middlesex,42.4473,-71.2245,13;ME,Somerset,44.9987,-70.0537,0;MI,Sanilac,43.2681,-82.5308,10;MN,Anoka,45.1425,-93.1633,12;MN,Le Sueur,44.4425,-93.7025,0;MO,Boone,39.0292,-92.4971,x;MO,Lafayette,39.1847,-93.8799,12;MS,Holmes,33.1132,-90.0531,10;NC,Davidson,35.8240,-80.2534,14;NE,Dawson,40.7808,-99.7415,13;NY,Greene,42.2404,-74.3654,0;OH,Richland,40.6787,-82.5824,12;OH,Stark,40.9620,-81.1045,0;OK,Cleveland,35.0148,-97.3356,11;OR,Morrow,45.4451,-119.6845,8;PA,Erie,41.9295,-80.3806,x;PA,Lancaster,40.1884,-76.2997,0;SC,Lexington,33.9815,-81.2362,15;TN,Henderson,35.6509,-88.3934,13;TX,Lee,30.4191,-97.0117,10;VA,Albemarle,38.1974,-78.4822,0;VA,Lexington (city),37.7840,-79.4428,13;WA,Cowlitz,46.1873,-122.9054,10;NC,Davidson,35.8260,-80.2595,z9;VA,Lexington (city),37.7859,-79.4401,z9
+Lexington|AL,Lauderdale,34.9693,-87.3711,10;CA,Santa Clara,37.1963,-121.9883,x;GA,Oglethorpe,33.8698,-83.1118,8;IA,Van Buren,40.6992,-91.8146,x;IA,Washington,41.3978,-91.8071,0;IL,Edwards,38.4159,-87.9642,x;IL,McLean,40.6414,-88.7834,11;IN,Carroll,40.4589,-86.4889,0;IN,Scott,38.6523,-85.6252,0;KS,Clark,37.2939,-99.5996,0;KY,Fayette,37.9887,-84.4777,0;MA,Middlesex,42.4473,-71.2245,13;ME,Somerset,44.9987,-70.0537,0;MI,Sanilac,43.2681,-82.5308,10;MN,Anoka,45.1425,-93.1633,12;MN,Le Sueur,44.4425,-93.7025,0;MO,Boone,39.0292,-92.4971,x;MO,Lafayette,39.1847,-93.8799,12;MS,Holmes,33.1132,-90.0531,10;NC,Davidson,35.8240,-80.2534,14;NE,Dawson,40.7808,-99.7415,13;NY,Greene,42.2404,-74.3654,0;OH,Richland,40.6787,-82.5824,12;OH,Stark,40.9620,-81.1045,0;OK,Cleveland,35.0148,-97.3356,11;OR,Morrow,45.4451,-119.6845,8;PA,Erie,41.9295,-80.3806,x;PA,Lancaster,40.1884,-76.2997,0;SC,Lexington,33.9815,-81.2362,15;TN,Henderson,35.6509,-88.3934,13;TX,Lee,30.4191,-97.0117,10;VA,Albemarle,38.1974,-78.4822,0;VA,Lexington (city),37.7840,-79.4428,13;WA,Cowlitz,46.1873,-122.9054,10;NC,Davidson,35.8260,-80.2595,z9;VA,Lexington (city),37.7859,-79.4401,z9;GA,Oglethorpe,33.8713,-83.1099,z9
 Lexington County|SC,,33.902,-81.272,c
 Lexington Court|PA,Chester,40.1223,-75.5332,0
 Lexington Creek|GA,Clayton,33.5137,-84.3883,0
@@ -888,3 +888,7 @@ Lexington Industrial|NC,Davidson,35.8196,-80.2548,z9
 Lebanon Hill|NC,Surry,36.5116,-80.6098,z9
 Lefferts Manor|NY,Kings,40.6574,-73.9567,z9
 Lee Gardens North|VA,Arlington,38.8858,-77.0864,z9
+LeVert|GA,Talbot,32.6746,-84.5386,z9
+Lebanon Veterans Administration Hospital|PA,Lebanon,40.3173,-76.3995,z9
+Leesville College|SC,Lexington,33.9207,-81.5150,z9
+Leuda-May|TX,Tarrant,32.7373,-97.3292,z9

@@ -40,7 +40,7 @@ Cuellar Colonia Number 3|TX,Hidalgo,26.1342,-97.9722,0
 Cuellar Colonia Number 4|TX,Hidalgo,26.1342,-97.9703,0
 Cuerna Verde Park|CO,Pueblo,37.9220,-104.9714,0
 Cuernavaca|CA,Santa Clara,37.3717,-122.0625,0
-Cuero|TX,DeWitt,29.0939,-97.2892,13
+Cuero|TX,DeWitt,29.0939,-97.2892,13;TX,DeWitt,29.0913,-97.2912,z9
 Cuervo|NM,Guadalupe,35.0312,-104.4086,0
 Cuervo Crossing|NM,Sandoval,35.3342,-107.0178,0
 Cuesta Oaks|CA,Tuolumne,38.0021,-120.3855,0
@@ -76,7 +76,7 @@ Culler Oaks|MD,Frederick,39.4201,-77.4900,0
 Cullison|KS,Pratt,37.6306,-98.9054,6
 Cullman|AL,Cullman,34.1748,-86.8436,14
 Cullman County|AL,,34.132,-86.868,c
-Culloden|GA,Monroe,32.8632,-84.0938,8;WV,Cabell,38.4201,-82.0554,11
+Culloden|GA,Monroe,32.8632,-84.0938,8;WV,Cabell,38.4201,-82.0554,11;GA,Monroe,32.8643,-84.0966,z9
 Cullom|IL,Livingston,40.8778,-88.2692,9;NE,Cass,41.0558,-96.0236,0;TN,Overton,36.3417,-85.2564,x
 Cullom Place|AL,Jefferson,33.4940,-86.8055,0
 Cullomburg|AL,Choctaw,31.7138,-88.2970,12
@@ -301,7 +301,7 @@ Cutchogue|NY,Suffolk,41.0107,-72.4851,13
 Cutchogue Station|NY,Suffolk,41.0215,-72.4979,0
 Cute|TN,Meigs,35.5748,-84.7333,x
 Cuthand|TX,Red River,33.4676,-95.0555,0
-Cuthbert|GA,Randolph,31.7713,-84.7894,12;SD,Sanborn,43.9678,-98.2240,0;TX,Mitchell,32.4815,-101.0321,0
+Cuthbert|GA,Randolph,31.7713,-84.7894,12;SD,Sanborn,43.9678,-98.2240,0;TX,Mitchell,32.4815,-101.0321,0;GA,Randolph,31.7793,-84.8041,z9
 Cuthi Uckehaca|MS,Kemper,32.6918,-88.6048,x
 Cutler|CA,Tulare,36.5233,-119.2868,10;FL,Miami-Dade,25.6151,-80.3106,0;IL,Perry,38.0323,-89.5657,8;IN,Carroll,40.4764,-86.5242,8;ME,Washington,44.6576,-67.2039,0;MN,Aitkin,46.3583,-93.7575,0;MT,Custer,46.2425,-105.7478,x;OH,Washington,39.3542,-81.7901,0;WI,Juneau,44.0258,-90.2368,0
 Cutler Bay|FL,Miami-Dade,25.5783,-80.3377,15
@@ -378,3 +378,7 @@ Cumberland University|TN,Wilson,36.2045,-86.2988,y11
 CUW|WI,Ozaukee,43.2534,-87.9155,y13,Concordia University-Wisconsin
 CUNY Stella and Charles Guttman Community College|NY,New York,40.7528,-73.9841,y11
 CUNY Guttman Community College|NY,New York,40.7528,-73.9841,y11,CUNY Stella and Charles Guttman Community College
+Cuyler-Brownville|GA,Chatham,32.0584,-81.1078,z9
+Cullen Homestead|MD,Somerset,38.0076,-75.8177,z9
+Cumberland Valley State Normal School|PA,Cumberland,40.0584,-77.5226,z9
+Cuttalossa Valley|PA,Bucks,40.3939,-75.0234,z9

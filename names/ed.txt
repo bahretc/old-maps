@@ -88,7 +88,7 @@ Edgecombe|NC,Pender,34.4629,-77.5950,0
 Edgecombe County|NC,,35.913,-77.597,c
 Edgecombe Hills|NC,Edgecombe,35.8874,-77.5594,0
 Edgecreek Estates|IL,Will,41.5383,-88.0111,0
-Edgefield|AL,Barbour,31.7168,-85.3722,0;AL,Jackson,34.9040,-85.8083,0;AL,Mobile,30.6424,-88.1889,0;LA,Red River,32.0507,-93.3329,8;MS,Attala,33.1246,-89.3376,x;OH,Fayette,39.6142,-83.6446,0;OH,Stark,40.8389,-81.3868,0;SC,Edgefield,33.7896,-81.9296,12;TN,Smith,36.3306,-85.9044,0;TN,Sullivan,36.5898,-82.1399,0;VA,Portsmouth (city),36.8899,-76.3911,0
+Edgefield|AL,Barbour,31.7168,-85.3722,0;AL,Jackson,34.9040,-85.8083,0;AL,Mobile,30.6424,-88.1889,0;LA,Red River,32.0507,-93.3329,8;MS,Attala,33.1246,-89.3376,x;OH,Fayette,39.6142,-83.6446,0;OH,Stark,40.8389,-81.3868,0;SC,Edgefield,33.7896,-81.9296,12;TN,Smith,36.3306,-85.9044,0;TN,Sullivan,36.5898,-82.1399,0;VA,Portsmouth (city),36.8899,-76.3911,0;SC,Edgefield,33.7923,-81.9262,z9
 Edgefield County|SC,,33.772,-81.966,c
 Edgefield Forest|NC,Lenoir,35.2860,-77.6069,0
 Edgefield Heights|SC,Aiken,33.5043,-81.9562,0
@@ -176,7 +176,7 @@ Edinburg Forest|MD,Frederick,39.4312,-77.5067,0
 Edinburg Park|NJ,Mercer,40.2687,-74.6168,0
 Edinburgh|IN,Johnson,39.3542,-85.9667,12;MD,Montgomery,39.1802,-77.1452,0;NC,Hoke,34.9057,-79.3100,0;OH,Wayne,40.7553,-81.8440,0;SC,Richland,34.0852,-80.9484,0
 Edington|TN,Knox,35.8912,-84.0888,x
-Edison|CA,Kern,35.3475,-118.8718,9;FL,Hillsborough,27.8653,-82.0665,0;GA,Calhoun,31.5582,-84.7383,10;IL,Cook,41.9986,-87.8240,0;KS,Crawford,37.5139,-94.7466,0;NE,Furnas,40.2772,-99.7771,7;NJ,Middlesex,40.5187,-74.4121,0;NJ,Sussex,41.0640,-74.5677,0;OH,Morrow,40.5576,-82.8624,9;PA,Bucks,40.2804,-75.1293,0;TN,Gibson,35.8956,-88.9640,0;WA,Skagit,48.5623,-122.4438,10;WV,Mercer,37.3037,-81.1554,0;CA,Los Angeles,34.0577,-117.7545,z9
+Edison|CA,Kern,35.3475,-118.8718,9;FL,Hillsborough,27.8653,-82.0665,0;GA,Calhoun,31.5582,-84.7383,10;IL,Cook,41.9986,-87.8240,0;KS,Crawford,37.5139,-94.7466,0;NE,Furnas,40.2772,-99.7771,7;NJ,Middlesex,40.5187,-74.4121,0;NJ,Sussex,41.0640,-74.5677,0;OH,Morrow,40.5576,-82.8624,9;PA,Bucks,40.2804,-75.1293,0;TN,Gibson,35.8956,-88.9640,0;WA,Skagit,48.5623,-122.4438,10;WV,Mercer,37.3037,-81.1554,0;CA,Los Angeles,34.0577,-117.7545,z9;GA,Calhoun,31.5579,-84.7405,z9
 Edison Center|FL,Miami-Dade,25.8337,-80.2012,0
 Edison Park|FL,Hillsborough,27.9415,-82.4699,0
 Edison Station|WA,Skagit,48.5657,-122.4221,0
@@ -283,3 +283,4 @@ Edward Via College of Osteopathic Medicine|VA,Montgomery,37.1997,-80.4061,y11
 EDvance College|CA,San Francisco,37.7897,-122.4015,y8
 Edenton Cotton Mill Village|NC,Chowan,36.0574,-76.6013,z9
 Edward Waters College|FL,Duval,30.3446,-81.6846,z9
+Ednor Gardens|MD,Baltimore (city),39.3359,-76.5999,z9

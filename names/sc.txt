@@ -55,7 +55,7 @@ Scatter Branch|TX,Hunt,33.2398,-95.9686,0
 Scattersville|TN,Sumner,36.5909,-86.5678,0;VA,Loudoun,39.2201,-77.5492,0
 Scattertown|PA,Elk,41.2484,-78.5245,0
 Scearces|MO,Clinton,39.5814,-94.5086,0
-Scenery Hill|PA,Washington,40.0859,-80.0703,0
+Scenery Hill|PA,Washington,40.0859,-80.0703,0;PA,Washington,40.0856,-80.0711,z9
 Scenic|AZ,Mohave,36.7936,-114.0128,13;SD,Pennington,43.7797,-102.5549,0
 Scenic Brook|CA,Tuolumne,37.9924,-120.3338,0
 Scenic Heights|AL,Etowah,34.0545,-86.0339,0;CA,Tuolumne,38.0166,-120.2566,0;CO,Jefferson,39.8128,-105.0850,0;FL,Hillsborough,27.8859,-82.2961,0;TN,Franklin,35.1979,-86.0986,0
@@ -101,7 +101,7 @@ Schell|MD,Garrett,39.3420,-79.2598,0
 Schell City|MO,Vernon,38.0200,-94.1158,8
 Schellenger Landing|NJ,Cape May,38.9487,-74.9052,0
 Scheller|IL,Jefferson,38.1864,-89.0951,0
-Schellsburg|PA,Bedford,40.0490,-78.6442,8
+Schellsburg|PA,Bedford,40.0490,-78.6442,8;PA,Bedford,40.0480,-78.6428,z9
 Schellville|CA,Sonoma,38.2460,-122.4397,0
 Schenck|OH,Butler,39.3587,-84.5422,0
 Schenck Estates|VA,York,37.3318,-76.7119,0
@@ -395,7 +395,7 @@ Scott Run|WV,Brooke,40.2998,-80.5323,0
 Scott Valley|AR,Lee,34.7301,-90.7679,0
 Scott Village|WV,Putnam,38.4443,-81.9101,0
 Scottcrest|TX,Harris,29.6475,-95.3703,0
-Scottdale|GA,DeKalb,33.7898,-84.2641,11;MI,Berrien,42.0420,-86.4353,0;PA,Westmoreland,40.1004,-79.5870,12;VA,Richmond (city),37.4804,-77.4525,0
+Scottdale|GA,DeKalb,33.7898,-84.2641,11;MI,Berrien,42.0420,-86.4353,0;PA,Westmoreland,40.1004,-79.5870,12;VA,Richmond (city),37.4804,-77.4525,0;PA,Westmoreland,40.1014,-79.5892,z9
 Scottfield|DE,New Castle,39.6579,-75.7274,0
 Scottish Heights|UT,Salt Lake,40.5949,-111.8024,0
 Scottish Highlands|TN,Sumner,36.3237,-86.5850,0;UT,Weber,41.3111,-111.9547,0

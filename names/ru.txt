@@ -355,7 +355,7 @@ Rutland Center|NY,Jefferson,43.9545,-75.8069,0
 Rutland County|VT,,43.580,-73.037,c
 Rutland Estates|MD,Anne Arundel,38.9596,-76.6394,0
 Rutland Plaza|NY,Kings,40.6633,-73.9281,0
-Rutledge|AL,Crenshaw,31.7304,-86.3097,8;FL,Alachua,29.6819,-82.4098,0;GA,Morgan,33.6260,-83.6124,10;IA,Wapello,41.0611,-92.4213,0;MD,Harford,39.5571,-76.4961,0;MN,Pine,46.2644,-92.8674,8;MO,Scotland,40.3136,-92.0882,6;OR,Sherman,45.3379,-120.6473,0;PA,Delaware,39.9018,-75.3285,10;TN,Grainger,36.2809,-83.5149,10;WI,Grant,42.5547,-90.6337,0;WV,Kanawha,38.3643,-81.5404,0
+Rutledge|AL,Crenshaw,31.7304,-86.3097,8;FL,Alachua,29.6819,-82.4098,0;GA,Morgan,33.6260,-83.6124,10;IA,Wapello,41.0611,-92.4213,0;MD,Harford,39.5571,-76.4961,0;MN,Pine,46.2644,-92.8674,8;MO,Scotland,40.3136,-92.0882,6;OR,Sherman,45.3379,-120.6473,0;PA,Delaware,39.9018,-75.3285,10;TN,Grainger,36.2809,-83.5149,10;WI,Grant,42.5547,-90.6337,0;WV,Kanawha,38.3643,-81.5404,0;GA,Morgan,33.6266,-83.6122,z9
 Rutledge Acres|SC,Cherokee,35.0818,-81.6973,0
 Rutledge Creek Park|VA,Danville (city),36.5571,-79.4497,0
 Rutledge Estates|SC,Cherokee,35.0868,-81.6870,0
@@ -394,3 +394,4 @@ Rubel Castle|CA,Los Angeles,34.1519,-117.8553,z9
 Russia Corners|NY,Herkimer,43.2579,-75.0795,z9
 Rutger-Steuben Park|NY,Madison,43.0938,-75.8925,z9
 Rugby Road-University Corner|VA,Charlottesville (city),38.0398,-78.5012,z9
+Russell Homeplace|GA,Barrow,33.9760,-83.7045,z9

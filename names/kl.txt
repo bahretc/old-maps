@@ -55,7 +55,7 @@ Klingville|MI,Houghton,46.9677,-88.4779,0
 Klipsan Beach|WA,Pacific,46.4665,-124.0529,0
 Klipsan Meadows Park|WA,Pacific,46.4671,-124.0440,0
 Klocks Crossing|OH,Clinton,39.2567,-83.8374,0
-Klondike|AL,Tuscaloosa,33.2646,-87.3022,0;AR,Saline,34.5390,-92.7038,x;CA,San Bernardino,34.6683,-116.0031,0;GA,DeKalb,33.6457,-84.1266,0;GA,Hall,34.1954,-83.7782,0;GA,Houston,32.3482,-83.5760,0;IA,Lyon,43.3878,-96.5209,0;IL,Alexander,37.0628,-89.2317,0;IL,Lake,42.4242,-88.1493,0;IN,Tippecanoe,40.4675,-86.9622,0;KS,Crawford,37.3678,-94.7597,0;KY,Montgomery,38.0206,-83.9969,0;MD,Allegany,39.6093,-78.9625,8;MO,Jasper,37.1451,-94.5994,0;MO,St. Charles,38.5784,-90.8426,0;MS,Kemper,32.6224,-88.7562,0;NV,Esmeralda,37.8949,-117.2634,x;OH,Delaware,40.2720,-83.1441,0;OH,Trumbull,41.3301,-80.7795,0;OR,Sherman,45.5826,-120.6137,0;PA,McKean,41.8603,-78.8003,0;PA,Tioga,41.6609,-77.1733,x;SC,Horry,33.6910,-79.1178,0;TN,Hawkins,36.4390,-83.1316,0;TX,Dawson,32.5590,-101.9571,0;TX,Delta,33.3298,-95.7580,0;WI,Kenosha,42.5900,-88.1195,0;WI,Oconto,45.0680,-88.1598,0;WV,Monongalia,39.6345,-80.2873,0
+Klondike|AL,Tuscaloosa,33.2646,-87.3022,0;AR,Saline,34.5390,-92.7038,x;CA,San Bernardino,34.6683,-116.0031,0;GA,DeKalb,33.6457,-84.1266,0;GA,Hall,34.1954,-83.7782,0;GA,Houston,32.3482,-83.5760,0;IA,Lyon,43.3878,-96.5209,0;IL,Alexander,37.0628,-89.2317,0;IL,Lake,42.4242,-88.1493,0;IN,Tippecanoe,40.4675,-86.9622,0;KS,Crawford,37.3678,-94.7597,0;KY,Montgomery,38.0206,-83.9969,0;MD,Allegany,39.6093,-78.9625,8;MO,Jasper,37.1451,-94.5994,0;MO,St. Charles,38.5784,-90.8426,0;MS,Kemper,32.6224,-88.7562,0;NV,Esmeralda,37.8949,-117.2634,x;OH,Delaware,40.2720,-83.1441,0;OH,Trumbull,41.3301,-80.7795,0;OR,Sherman,45.5826,-120.6137,0;PA,McKean,41.8603,-78.8003,0;PA,Tioga,41.6609,-77.1733,x;SC,Horry,33.6910,-79.1178,0;TN,Hawkins,36.4390,-83.1316,0;TX,Dawson,32.5590,-101.9571,0;TX,Delta,33.3298,-95.7580,0;WI,Kenosha,42.5900,-88.1195,0;WI,Oconto,45.0680,-88.1598,0;WV,Monongalia,39.6345,-80.2873,0;GA,DeKalb,33.6541,-84.1165,z9
 Klondike Corner|NH,Hillsborough,42.9556,-71.6209,11
 Klondyke|AZ,Graham,32.8353,-110.3323,0;IN,Parke,39.7911,-87.3392,0;IN,Vermillion,39.6695,-87.4367,0;KY,Anderson,37.9465,-85.0902,0;LA,Terrebonne,29.5466,-90.5865,0;MN,Crow Wing,46.4416,-93.9661,0;PA,Mifflin,40.6023,-77.5803,0
 Klossner|MN,Nicollet,44.3658,-94.4258,0
@@ -65,3 +65,4 @@ Klotzville|LA,Assumption,30.0155,-91.0468,0
 Kloze|ND,Stutsman,46.8005,-98.7398,0
 Klump|TX,Washington,30.1205,-96.4908,0
 Klamath Community College|OR,Klamath,42.1950,-121.6989,y11
+Klein Frankreich|TX,Gillespie,30.3368,-98.9077,z9

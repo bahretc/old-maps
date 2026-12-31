@@ -156,8 +156,8 @@ Drowning Ford|VA,Washington,36.6515,-81.8410,0
 Druce Lake|IL,Lake,42.3717,-88.0026,0
 Druecker|WI,Ozaukee,43.4400,-87.8712,0
 Druid|VA,Southampton,36.7152,-77.1447,x
-Druid Hill Park|MD,Wicomico,38.3460,-75.6130,0
-Druid Hills|AL,Montgomery,32.3326,-86.2880,0;AL,Tuscaloosa,33.2015,-87.4906,0;FL,Hillsborough,28.0307,-82.4099,0;GA,DeKalb,33.7804,-84.3360,11;KY,Jefferson,38.2637,-85.6616,8;NC,Henderson,35.3321,-82.4729,0;NC,Mecklenburg,35.2596,-80.8331,0;PA,Luzerne,41.3295,-75.9635,0;SC,Greenwood,34.2298,-82.1854,0;TN,Cumberland,36.0023,-84.8772,0;VA,Danville (city),36.5612,-79.4200,0;VA,James City,37.2501,-76.7416,0;NC,Henderson,35.3305,-82.4709,z9
+Druid Hill Park|MD,Wicomico,38.3460,-75.6130,0;MD,Baltimore (city),39.3244,-76.6463,z9
+Druid Hills|AL,Montgomery,32.3326,-86.2880,0;AL,Tuscaloosa,33.2015,-87.4906,0;FL,Hillsborough,28.0307,-82.4099,0;GA,DeKalb,33.7804,-84.3360,11;KY,Jefferson,38.2637,-85.6616,8;NC,Henderson,35.3321,-82.4729,0;NC,Mecklenburg,35.2596,-80.8331,0;PA,Luzerne,41.3295,-75.9635,0;SC,Greenwood,34.2298,-82.1854,0;TN,Cumberland,36.0023,-84.8772,0;VA,Danville (city),36.5612,-79.4200,0;VA,James City,37.2501,-76.7416,0;NC,Henderson,35.3305,-82.4709,z9;GA,DeKalb,33.7790,-84.3298,z9
 Druid Oaks|GA,Glynn,31.1558,-81.3834,0
 Druid Park|FL,Seminole,28.7769,-81.2770,0
 Drum|CA,Placer,39.2491,-120.7535,x;KY,Pulaski,37.0937,-84.4802,0;MO,Bollinger,37.1887,-89.8937,0
@@ -236,3 +236,6 @@ Drexel University|PA,Philadelphia,39.9552,-75.1901,y15
 Dragon Rises College of Oriental Medicine|FL,Manatee,27.4196,-82.5751,y8
 Dragon Rises College|FL,Manatee,27.4196,-82.5751,y8,Dragon Rises College of Oriental Medicine
 Drury University-College of Continuing Professional Studies|MO,Greene,37.2197,-93.2862,y8
+Drexel Development|PA,Philadelphia,39.9509,-75.2023,z9
+Druim Moir|PA,Philadelphia,40.0593,-75.2140,z9
+Dripping Springs Downtown|TX,Hays,30.1945,-98.0906,z9

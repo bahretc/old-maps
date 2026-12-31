@@ -225,7 +225,7 @@ Vernon Springs|IA,Howard,43.3500,-92.1382,0
 Vernon Square|VA,Fairfax,38.7059,-77.1033,0
 Vernon Valley|NJ,Sussex,41.2368,-74.4871,11;NY,Suffolk,40.8995,-73.3290,0
 Vernon View|GA,Chatham,31.9288,-81.0987,0;IA,Linn,41.9756,-91.5730,0
-Vernonburg|GA,Chatham,31.9658,-81.1201,7
+Vernonburg|GA,Chatham,31.9658,-81.1201,7;GA,Chatham,31.9723,-81.1260,z9
 Vernondale|PA,Erie,42.0684,-80.2015,0
 Vernonia|OR,Columbia,45.8587,-123.1929,11
 Vernontown|AL,Bibb,33.0565,-87.1939,0
@@ -307,3 +307,5 @@ Venice Canal|CA,Los Angeles,33.9837,-118.4661,z9
 Venezia Park|FL,Sarasota,27.0922,-82.4479,z9
 Vernon Center Green|NY,Oneida,43.0524,-75.5016,z9
 Vestal's Gap Road and Lanesville|VA,Loudoun,39.0182,-77.4049,z9
+Vernon Square-Columbus Square|GA,McIntosh,31.3695,-81.4318,z9
+Veterans Administration Hospital|TX,McLennan,31.5113,-97.1655,z9

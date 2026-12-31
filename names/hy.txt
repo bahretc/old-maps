@@ -14,7 +14,7 @@ Hyatt Acres|TN,Hamblen,36.2795,-83.1916,0
 Hyatt Creek|NC,Haywood,35.4654,-83.0285,0
 Hyatts|OH,Delaware,40.2167,-83.0852,0;SC,Richland,34.0465,-81.0198,0
 Hyattstown|MD,Montgomery,39.2829,-77.3147,0
-Hyattsville|KY,Garrard,37.6051,-84.5224,0;MD,Prince George's,38.9559,-76.9455,14
+Hyattsville|KY,Garrard,37.6051,-84.5224,0;MD,Prince George's,38.9559,-76.9455,14;MD,Prince George's,38.9524,-76.9462,z9
 Hyattsville Hills|MD,Prince George's,38.9607,-76.9511,0
 Hyattville|WY,Big Horn,44.2458,-107.6029,11
 Hybart|AL,Monroe,31.8265,-87.3819,0
@@ -28,7 +28,7 @@ Hyde Field Estates|MD,Prince George's,38.7558,-76.9269,0
 Hyde Grove|FL,Duval,30.2844,-81.7593,0
 Hyde Hill|VT,Windham,43.1387,-72.4564,0
 Hyde Manor|VT,Rutland,43.7834,-73.2026,0
-Hyde Park|AL,Jefferson,33.4779,-86.8800,0;AZ,Maricopa,33.6206,-111.9674,0;CA,Los Angeles,33.9806,-118.3306,0;DE,New Castle,39.7459,-75.6497,0;FL,Duval,30.2805,-81.7487,0;FL,Hillsborough,27.9414,-82.4638,0;FL,Sarasota,27.3131,-82.4868,0;FL,Wakulla,30.1699,-84.2618,0;GA,Douglas,33.7287,-84.7277,0;GA,Gwinnett,33.8968,-84.2149,0;GA,Richmond,33.4287,-81.9987,0;IL,Cook,41.7942,-87.5939,0;IN,Delaware,40.1925,-85.3083,0;LA,St. Tammany,30.3121,-89.7840,0;MA,Suffolk,42.2557,-71.1245,0;MD,Baltimore,39.2876,-76.4408,0;MD,Washington,39.6704,-77.7275,0;MD,Wicomico,38.3823,-75.5946,0;MI,Iosco,44.2170,-83.5528,0;MO,St. Louis (city),38.6628,-90.2037,0;NM,Santa Fe,35.7112,-105.8866,10;NY,Dutchess,41.7848,-73.9332,10;NY,Otsego,42.6609,-74.9579,0;OH,Franklin,40.0146,-83.1565,0;OH,Hamilton,39.1420,-84.4338,0;OH,Madison,39.8993,-83.4245,0;OH,Summit,40.9796,-81.4785,0;OK,Muskogee,35.7895,-95.3041,0;PA,Berks,40.3773,-75.9252,8;PA,Lackawanna,41.4156,-75.6866,0;PA,Westmoreland,40.6326,-79.5898,9;SC,Greenwood,34.2418,-82.2093,0;SC,Orangeburg,33.5093,-80.8729,0;UT,Cache,41.7988,-111.8191,12;VT,Lamoille,44.5939,-72.6165,9
+Hyde Park|AL,Jefferson,33.4779,-86.8800,0;AZ,Maricopa,33.6206,-111.9674,0;CA,Los Angeles,33.9806,-118.3306,0;DE,New Castle,39.7459,-75.6497,0;FL,Duval,30.2805,-81.7487,0;FL,Hillsborough,27.9414,-82.4638,0;FL,Sarasota,27.3131,-82.4868,0;FL,Wakulla,30.1699,-84.2618,0;GA,Douglas,33.7287,-84.7277,0;GA,Gwinnett,33.8968,-84.2149,0;GA,Richmond,33.4287,-81.9987,0;IL,Cook,41.7942,-87.5939,0;IN,Delaware,40.1925,-85.3083,0;LA,St. Tammany,30.3121,-89.7840,0;MA,Suffolk,42.2557,-71.1245,0;MD,Baltimore,39.2876,-76.4408,0;MD,Washington,39.6704,-77.7275,0;MD,Wicomico,38.3823,-75.5946,0;MI,Iosco,44.2170,-83.5528,0;MO,St. Louis (city),38.6628,-90.2037,0;NM,Santa Fe,35.7112,-105.8866,10;NY,Dutchess,41.7848,-73.9332,10;NY,Otsego,42.6609,-74.9579,0;OH,Franklin,40.0146,-83.1565,0;OH,Hamilton,39.1420,-84.4338,0;OH,Madison,39.8993,-83.4245,0;OH,Summit,40.9796,-81.4785,0;OK,Muskogee,35.7895,-95.3041,0;PA,Berks,40.3773,-75.9252,8;PA,Lackawanna,41.4156,-75.6866,0;PA,Westmoreland,40.6326,-79.5898,9;SC,Greenwood,34.2418,-82.2093,0;SC,Orangeburg,33.5093,-80.8729,0;UT,Cache,41.7988,-111.8191,12;VT,Lamoille,44.5939,-72.6165,9;TX,Travis,30.3078,-97.7305,z9
 Hyde Park Estates|NC,Mecklenburg,35.3154,-80.8540,0
 Hyde Park Homes|VA,Norfolk (city),36.9300,-76.2481,0
 Hyde Park Lodge|AZ,Maricopa,33.4642,-111.9918,0
@@ -94,3 +94,4 @@ Hyson Hill|PA,York,39.7954,-76.5686,0
 Hytop|AL,Jackson,34.9162,-86.0880,9
 Hypnosis Motivation Institute|CA,Los Angeles,34.1702,-118.5387,y8
 Hyman Heights / Mount Royal|NC,Henderson,35.3276,-82.4641,z9
+Hyson Schools|PA,York,39.7990,-76.5849,z9

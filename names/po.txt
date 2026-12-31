@@ -28,14 +28,14 @@ Pocohontas Crossing|MO,Howell,36.6853,-91.6868,0
 Pocola|OK,Le Flore,35.2312,-94.4780,12
 Pocomo|MA,Nantucket,41.3140,-70.0203,0
 Pocomoke|NC,Franklin,36.0804,-78.5403,0
-Pocomoke City|MD,Worcester,38.0757,-75.5680,12
+Pocomoke City|MD,Worcester,38.0757,-75.5680,12;MD,Worcester,38.0734,-75.5656,z9
 Pocono|ID,Shoshone,47.2466,-116.0488,0
 Pocono Country Place|PA,Monroe,41.1906,-75.3621,0
 Pocono Farms East|PA,Monroe,41.1598,-75.3471,0
 Pocono Heights|PA,Monroe,41.0845,-75.1296,0
 Pocono Lake|PA,Monroe,41.1054,-75.4760,0
 Pocono Laurel Lake|PA,Monroe,41.0215,-75.2805,0
-Pocono Manor|PA,Monroe,41.1001,-75.3588,0
+Pocono Manor|PA,Monroe,41.1001,-75.3588,0;PA,Monroe,41.0976,-75.3715,z9
 Pocono Mountain Lake Estates|PA,Carbon,41.0815,-75.6963,0;PA,Pike,41.1312,-74.9896,10;PA,Pike,41.1887,-74.9279,0
 Pocono Mountain Woodland Lakes|PA,Pike,41.3223,-74.8879,0
 Pocono Pines|PA,Monroe,41.1068,-75.4544,12
@@ -136,7 +136,7 @@ Point Peninsula|NY,Jefferson,44.0059,-76.2191,0
 Point Peter|AR,Searcy,35.9556,-92.9093,0;GA,Oglethorpe,33.9959,-83.0132,0
 Point Phillip|PA,Northampton,40.7965,-75.4155,0
 Point Place|LA,Natchitoches,31.6968,-93.0210,9;OH,Lucas,41.7189,-83.4794,0
-Point Pleasant|CA,Sacramento,38.3316,-121.4638,0;FL,Marion,29.3597,-81.8090,0;IL,Jasper,39.1556,-88.0778,0;KY,Henry,38.4088,-85.1052,0;KY,Ohio,37.4512,-87.1006,0;LA,Claiborne,32.6879,-92.9729,0;LA,Morehouse,32.7718,-91.9526,0;LA,Plaquemines,29.4136,-89.6001,x;MD,Anne Arundel,39.1787,-76.5875,0;MO,New Madrid,36.4526,-89.5745,0;NJ,Ocean,40.0832,-74.0682,14;NJ,Sussex,40.9229,-74.6577,0;NY,Chautauqua,42.2384,-79.4945,0;OH,Clermont,38.8945,-84.2338,0;OH,Hocking,39.4373,-82.5090,x;PA,Bucks,40.4226,-75.0663,0;SC,Charleston,32.7518,-80.1484,x;SC,Charleston,32.8216,-79.8620,0;TN,Cocke,36.1140,-83.2102,0;TN,Decatur,35.3892,-88.1892,0;VA,Bland,37.1243,-81.0168,0;WV,Mason,38.8445,-82.1371,12
+Point Pleasant|CA,Sacramento,38.3316,-121.4638,0;FL,Marion,29.3597,-81.8090,0;IL,Jasper,39.1556,-88.0778,0;KY,Henry,38.4088,-85.1052,0;KY,Ohio,37.4512,-87.1006,0;LA,Claiborne,32.6879,-92.9729,0;LA,Morehouse,32.7718,-91.9526,0;LA,Plaquemines,29.4136,-89.6001,x;MD,Anne Arundel,39.1787,-76.5875,0;MO,New Madrid,36.4526,-89.5745,0;NJ,Ocean,40.0832,-74.0682,14;NJ,Sussex,40.9229,-74.6577,0;NY,Chautauqua,42.2384,-79.4945,0;OH,Clermont,38.8945,-84.2338,0;OH,Hocking,39.4373,-82.5090,x;PA,Bucks,40.4226,-75.0663,0;SC,Charleston,32.7518,-80.1484,x;SC,Charleston,32.8216,-79.8620,0;TN,Cocke,36.1140,-83.2102,0;TN,Decatur,35.3892,-88.1892,0;VA,Bland,37.1243,-81.0168,0;WV,Mason,38.8445,-82.1371,12;PA,Bucks,40.4225,-75.0658,z9
 Point Pleasant Beach|NJ,Ocean,40.0912,-74.0479,12
 Point Rest|MO,Perry,37.8162,-89.7126,0
 Point Reyes|CA,Marin,38.0863,-122.9539,x
@@ -250,7 +250,7 @@ Polksville|KY,Bath,38.1384,-83.6541,0
 Polkton|NC,Anson,35.0077,-80.2009,11
 Polktown|NJ,Hunterdon,40.6715,-74.9454,0;PA,Franklin,39.7598,-77.6305,0
 Polkville|AL,Calhoun,33.7201,-85.9652,x;KY,Warren,36.9725,-86.2708,0;MS,Smith,32.1938,-89.6926,9;NC,Cleveland,35.4176,-81.6429,9;NJ,Warren,40.9387,-75.0513,0;NY,Chenango,42.5156,-75.5082,0;NY,Onondaga,43.0934,-76.0313,0;PA,Columbia,41.2345,-76.4330,0
-Pollard|AL,Escambia,31.0271,-87.1736,7;AR,Clay,36.4309,-90.2684,8;KS,Rice,38.4497,-98.2106,0;KY,Jessamine,37.8067,-84.5099,0;TN,Houston,36.2762,-87.6781,0;TN,White,35.8695,-85.6103,x;WA,Ferry,48.7279,-118.6667,0
+Pollard|AL,Escambia,31.0271,-87.1736,7;AR,Clay,36.4309,-90.2684,8;KS,Rice,38.4497,-98.2106,0;KY,Jessamine,37.8067,-84.5099,0;TN,Houston,36.2762,-87.6781,0;TN,White,35.8695,-85.6103,x;WA,Ferry,48.7279,-118.6667,0;TX,Smith,32.3145,-95.2881,z9
 Pollard Estates|LA,East Baton Rouge,30.4035,-91.1332,0
 Pollard Flat|CA,Shasta,40.9957,-122.4183,0
 Pollard Place|FL,Hillsborough,27.9642,-82.0659,0
@@ -300,7 +300,7 @@ Pomona|CA,Los Angeles,34.0553,-117.7523,17;GA,Spalding,33.3193,-84.2838,0;IL,Jac
 Pomona Heights|MD,Worcester,38.3121,-75.2174,0;NY,Rockland,41.1662,-74.0688,0;WA,Yakima,46.6573,-120.4826,0
 Pomona Park|FL,Putnam,29.5002,-81.5915,10
 Pomona Road|TN,Cumberland,36.0167,-85.1319,0
-Pomonkey|MD,Charles,38.6079,-77.0716,0
+Pomonkey|MD,Charles,38.6079,-77.0716,0;MD,Charles,38.6162,-77.0767,z9
 Pomonkey Landing|MD,Charles,38.6340,-77.0978,0
 Pomouk Indian Village|NC,Beaufort,35.4707,-76.8138,x
 Pomp|KY,Morgan,37.9595,-83.2813,0
@@ -435,7 +435,7 @@ Poole Ford|MO,McDonald,36.5737,-94.4172,0
 Pooler|GA,Chatham,32.1155,-81.2471,15
 Pooles|VA,Norfolk (city),36.9318,-76.2391,0
 Pooles Crossroad|AL,Randolph,33.1165,-85.4588,0
-Poolesville|MD,Montgomery,39.1459,-77.4169,13;VA,Surry,37.0926,-76.7241,0
+Poolesville|MD,Montgomery,39.1459,-77.4169,13;VA,Surry,37.0926,-76.7241,0;MD,Montgomery,39.1474,-77.4145,z9
 Pooletown|NC,Rowan,35.5907,-80.2428,0
 Pooleville|OK,Carter,34.4195,-97.3997,0
 Pools Corner|PA,Bucks,40.3137,-75.1054,0
@@ -708,7 +708,7 @@ Port Sutton|FL,Hillsborough,27.9067,-82.4206,0
 Port Tampa|FL,Hillsborough,27.8636,-82.5268,0
 Port Tampa Communities|FL,Hillsborough,27.8606,-82.5226,0
 Port Tampa Point|FL,Hillsborough,27.8624,-82.5468,0
-Port Tobacco|MD,Charles,38.5137,-77.0183,0
+Port Tobacco|MD,Charles,38.5137,-77.0183,0;MD,Charles,38.5126,-77.0183,z9
 Port Tobacco Hills|MD,Charles,38.5029,-77.0528,0
 Port Tobacco Lakes|MD,Charles,38.5012,-77.0341,0
 Port Tobacco Riviera|MD,Charles,38.5110,-77.0297,0
@@ -735,7 +735,7 @@ Port of Miami|FL,Miami-Dade,25.7745,-80.1709,0
 Port-O-Pines Estates|NC,New Hanover,34.2933,-77.8678,0
 Port-au-Peck|NJ,Monmouth,40.3151,-74.0079,0
 Porta Bello|VA,York,37.3013,-76.6472,0
-Portage|IL,Jo Daviess,42.3828,-90.4565,0;IN,Porter,41.5759,-87.1761,15;LA,St. Martin,30.1135,-91.6757,0;LA,St. Martin,30.4124,-91.8615,0;ME,Aroostook,46.7631,-68.4759,0;MI,Kalamazoo,42.2012,-85.5800,16;MT,Cascade,47.6527,-111.1247,0;OH,Wood,41.3267,-83.6508,9;PA,Cambria,40.3887,-78.6722,11;UT,Box Elder,41.9755,-112.2072,8;WA,King,47.4073,-122.4376,0;WA,Skagit,48.5840,-121.3904,0;WI,Columbia,43.5391,-89.4626,13
+Portage|IL,Jo Daviess,42.3828,-90.4565,0;IN,Porter,41.5759,-87.1761,15;LA,St. Martin,30.1135,-91.6757,0;LA,St. Martin,30.4124,-91.8615,0;ME,Aroostook,46.7631,-68.4759,0;MI,Kalamazoo,42.2012,-85.5800,16;MT,Cascade,47.6527,-111.1247,0;OH,Wood,41.3267,-83.6508,9;PA,Cambria,40.3887,-78.6722,11;UT,Box Elder,41.9755,-112.2072,8;WA,King,47.4073,-122.4376,0;WA,Skagit,48.5840,-121.3904,0;WI,Columbia,43.5391,-89.4626,13;PA,Cambria,40.3853,-78.6727,z9
 Portage Bay|WA,King,47.6475,-122.3194,0
 Portage Center|OH,Hancock,41.1242,-83.7272,0
 Portage County|OH,,41.168,-81.197,c;WI,,44.476,-89.501,c
@@ -768,7 +768,7 @@ Porter Road Tracks|OH,Cuyahoga,41.4284,-81.9392,0
 Porter Springs|GA,Lumpkin,34.6281,-83.9482,0;TX,Houston,31.2707,-95.6091,0
 Porter Square|DE,New Castle,39.5901,-75.7230,0
 Porterbrook|OH,Gallia,38.8284,-82.2832,0
-Porterdale|GA,Newton,33.5751,-83.8938,11
+Porterdale|GA,Newton,33.5751,-83.8938,11;GA,Newton,33.5733,-83.8958,z9
 Porterfield|GA,Madison,34.1082,-83.1635,0;IL,Marshall,41.0842,-89.1620,0;ME,Oxford,43.8762,-70.9128,0;OH,Washington,39.2834,-81.6557,0;TN,Cannon,35.8798,-86.1617,0;WI,Marinette,45.1544,-87.7946,0
 Porters|GA,Wilkes,33.6962,-82.6887,0;MD,Allegany,39.5376,-78.8803,x;TN,Henry,36.2992,-88.2414,x;TN,Maury,35.5240,-87.1564,0;VA,Albemarle,37.8251,-78.5989,0;VA,Spotsylvania,38.1937,-77.7914,0;WI,Rock,42.5286,-88.9593,0
 Porters Chapel|MS,Warren,32.2938,-90.8615,0
@@ -994,7 +994,7 @@ Potts Point|MD,Calvert,38.5618,-76.6686,0
 Pottsboro|TX,Grayson,33.7593,-96.6694,11
 Pottsgrove|PA,Montgomery,40.2648,-75.6119,11
 Pottstown|IL,Peoria,40.7181,-89.6604,0;PA,Montgomery,40.2454,-75.6496,15
-Pottstown Landing|PA,Chester,40.2365,-75.6649,0
+Pottstown Landing|PA,Chester,40.2365,-75.6649,0;PA,Chester,40.2380,-75.6638,z9
 Pottsville|AR,Pope,35.2481,-93.0491,12;ID,Shoshone,47.4666,-115.7063,x;IL,Union,37.4220,-89.3576,0;KY,Graves,36.8551,-88.7292,0;KY,Washington,37.6473,-85.0669,0;PA,Schuylkill,40.6856,-76.1955,14;TN,Maury,35.6378,-86.8253,0;TX,Hamilton,31.6732,-98.3256,0
 Potwin|KS,Butler,37.9389,-97.0198,9
 Potwisha|CA,Tulare,36.5174,-118.7998,0
@@ -1080,7 +1080,7 @@ Powellsville|NC,Bertie,36.2257,-76.9330,7;OH,Scioto,38.6667,-82.7835,0
 Powellton|CA,Butte,39.9288,-121.5725,0;IL,Hancock,40.5359,-91.2688,0;VA,Brunswick,36.6668,-77.7922,0;WV,Fayette,38.0990,-81.3240,12
 Powelltown|GA,Worth,31.4096,-83.7846,0;NC,Transylvania,35.1329,-82.8099,0
 Powellville|AL,Walker,33.9084,-87.0994,0;MD,Wicomico,38.3287,-75.3755,10;MO,Phelps,37.8895,-92.0146,0
-Powelton|DE,Kent,38.8871,-75.5752,0;GA,Hancock,33.4287,-82.8707,0;PA,Huntingdon,40.2217,-78.1736,0;PA,Philadelphia,39.9584,-75.1910,0
+Powelton|DE,Kent,38.8871,-75.5752,0;GA,Hancock,33.4287,-82.8707,0;PA,Huntingdon,40.2217,-78.1736,0;PA,Philadelphia,39.9584,-75.1910,0;PA,Philadelphia,39.9603,-75.1921,z9
 Power|MT,Teton,47.7158,-111.6869,10;ND,Richland,46.5555,-97.2381,0;WV,Brooke,40.2112,-80.6592,0
 Power City|OR,Umatilla,45.9118,-119.3039,0
 Power County|ID,,42.694,-112.841,c
@@ -1167,3 +1167,8 @@ Poplar Lawn|VA,Petersburg (city),37.2233,-77.4006,z9
 Portsmouth Olde Towne|VA,Portsmouth (city),36.8389,-76.3015,z9
 Potomac Canal|VA,Fairfax,38.9966,-77.2527,z9
 Powhatan Courthouse|VA,Powhatan,37.5416,-77.9188,z9
+Polychrome|MD,Montgomery,39.0183,-77.0154,z9
+Potomac-Broadway|MD,Washington,39.6486,-77.7145,z9
+Pottsville Downtown|PA,Schuylkill,40.6834,-76.1945,z9
+Poinsett State Park|SC,Sumter,33.8072,-80.5397,z9
+Port Arthur Downtown|TX,Jefferson,29.8716,-93.9347,z9

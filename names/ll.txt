@@ -30,5 +30,7 @@ Lloyds Estates|FL,Broward,26.1776,-80.1481,0
 Lloydsville|NY,Otsego,42.8265,-75.2343,0;OH,Belmont,40.0712,-80.9984,9;PA,Westmoreland,40.3106,-79.4009,0;WV,Braxton,38.7395,-80.7034,0
 Lloydswoods|SC,Lexington,33.9002,-81.0570,0
 Lloydville|PA,Cambria,40.6701,-78.4064,0
-Llyswen|PA,Blair,40.4784,-78.4031,0
+Llyswen|PA,Blair,40.4784,-78.4031,0;PA,Blair,40.4831,-78.4067,z9
 LLCC|IL,Sangamon,39.7212,-89.6112,y13,Lincoln Land Community College
+Llano Cemetery|TX,Potter,35.1807,-101.8298,z9
+Llano County Courthouse|TX,Llano,30.7515,-98.6764,z9

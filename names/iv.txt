@@ -56,7 +56,7 @@ Ivy Hill|MD,Baltimore,39.4848,-76.6680,0;MD,Harford,39.4940,-76.3150,0;MD,Howard
 Ivy Hill Way|MD,Carroll,39.4170,-77.0472,0
 Ivy Hills|IN,Marion,39.8998,-86.0733,0;NC,Haywood,35.5276,-82.9946,0
 Ivy Meadows|MD,Baltimore,39.4362,-76.8691,0;NC,Wake,35.7752,-78.7561,0;VA,Albemarle,38.0554,-78.6275,0
-Ivy Mills|PA,Delaware,39.8973,-75.4946,0
+Ivy Mills|PA,Delaware,39.8973,-75.4946,0;PA,Delaware,39.8862,-75.4870,z9
 Ivy Oaks|VA,Albemarle,38.0790,-78.5970,0
 Ivy Point|GA,Cobb,33.7840,-84.6024,0;TN,Davidson,36.3487,-86.7925,0
 Ivy Ridge|DE,New Castle,39.6751,-75.6330,0;NC,Madison,35.9118,-82.5885,0;VA,Albemarle,38.0843,-78.5025,0
@@ -67,7 +67,7 @@ Ivydale|WV,Clay,38.5357,-81.0348,0;WV,Kanawha,38.3101,-81.7046,0
 Ivydell|TN,Campbell,36.3945,-84.1319,0
 Ivyglen|VA,Stafford,38.4742,-77.5299,0
 Ivygreene Run|PA,Bucks,40.2139,-75.0701,0
-Ivyland|PA,Bucks,40.2079,-75.0727,10
+Ivyland|PA,Bucks,40.2079,-75.0727,10;PA,Bucks,40.2340,-75.0734,z9
 Ivylog|GA,Union,34.9620,-84.0588,0
 Ivystone Farms|NJ,Camden,39.7673,-74.9052,0
 Ivyton|KY,Magoffin,37.7090,-82.9785,0;TN,Overton,36.4037,-85.1519,0

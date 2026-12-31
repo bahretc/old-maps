@@ -84,7 +84,7 @@ Bacons|DE,Sussex,38.5084,-75.5696,0
 Bacons Corner|ME,Kennebec,44.4245,-69.7553,0
 Bacons Fork|VA,Lunenburg,36.8524,-78.0600,0
 Bacons Quarters|VA,Gloucester,37.4913,-76.6055,x
-Baconton|GA,Mitchell,31.3796,-84.1610,10
+Baconton|GA,Mitchell,31.3796,-84.1610,10;GA,Mitchell,31.3753,-84.1615,z9
 Baconville|MA,Franklin,42.4231,-72.4418,0
 Bacots|MS,Pike,31.2127,-90.3843,0
 Bacova|VA,Bath,38.0540,-79.8437,0
@@ -200,7 +200,7 @@ Bailhache|CA,Sonoma,38.6035,-122.8547,0
 Bain|MN,Aitkin,46.7908,-93.5897,0;TN,Benton,36.1670,-88.1481,0
 Bain City|KS,Leavenworth,39.2839,-94.9039,0
 Bain Place|WY,Fremont,43.5013,-109.4663,0
-Bainbridge|AL,Colbert,34.8009,-87.5900,x;AL,Lauderdale,34.8209,-87.6000,x;GA,Decatur,30.9038,-84.5755,14;IL,Williamson,37.7339,-88.9931,0;IN,Putnam,39.7612,-86.8120,9;KY,Christian,36.9956,-87.6611,0;MD,Worcester,38.3918,-75.1735,0;MO,Cape Girardeau,37.4106,-89.4370,0;NC,Wake,35.6904,-78.5992,0;NY,Chenango,42.2934,-75.4793,10;OH,Geauga,41.3864,-81.3396,13;OH,Ross,39.2276,-83.2705,10;PA,Lancaster,40.0909,-76.6675,10;WA,Kitsap,47.6551,-122.5179,0;NY,Chenango,42.2957,-75.4780,z9
+Bainbridge|AL,Colbert,34.8009,-87.5900,x;AL,Lauderdale,34.8209,-87.6000,x;GA,Decatur,30.9038,-84.5755,14;IL,Williamson,37.7339,-88.9931,0;IN,Putnam,39.7612,-86.8120,9;KY,Christian,36.9956,-87.6611,0;MD,Worcester,38.3918,-75.1735,0;MO,Cape Girardeau,37.4106,-89.4370,0;NC,Wake,35.6904,-78.5992,0;NY,Chenango,42.2934,-75.4793,10;OH,Geauga,41.3864,-81.3396,13;OH,Ross,39.2276,-83.2705,10;PA,Lancaster,40.0909,-76.6675,10;WA,Kitsap,47.6551,-122.5179,0;NY,Chenango,42.2957,-75.4780,z9;GA,Decatur,30.9060,-84.5754,z9
 Bainbridge Center|MI,Berrien,42.1156,-86.2817,0
 Bainbridge Grange|WA,Kitsap,47.6559,-122.5207,0
 Bainbridge Island|WA,Kitsap,47.6262,-122.5212,15
@@ -375,7 +375,7 @@ Ball Bluff|MN,Aitkin,46.9547,-93.2733,0
 Ball Camp|TN,Knox,35.9529,-84.1219,0
 Ball Club|MN,Itasca,47.3258,-93.9361,11
 Ball Flat|AL,Cherokee,34.0179,-85.7339,0
-Ball Ground|GA,Cherokee,34.3381,-84.3766,12;GA,Murray,34.6520,-84.7602,0
+Ball Ground|GA,Cherokee,34.3381,-84.3766,12;GA,Murray,34.6520,-84.7602,0;GA,Cherokee,34.3394,-84.3800,z9
 Ball Hill|MS,Scott,32.3154,-89.3559,0
 Ball Place|MT,Madison,45.1413,-112.1519,0
 Ball Play|TN,Polk,35.0292,-84.7022,0
@@ -483,7 +483,7 @@ Bama Dale|AL,Houston,31.2674,-85.3760,0
 Bama Park|AL,Tallapoosa,32.7162,-85.8519,0
 Bamah|GA,Monroe,32.8810,-83.9302,x
 Bamber Lake|NJ,Ocean,39.8907,-74.3121,0
-Bamberg|SC,Bamberg,33.2971,-81.0348,12
+Bamberg|SC,Bamberg,33.2971,-81.0348,12;SC,Bamberg,33.2957,-81.0300,z9
 Bamberg County|SC,,33.215,-81.054,c
 Bamberry Estates|NJ,Ocean,39.9937,-74.2176,0
 Bamboo|FL,Sumter,28.8228,-81.9656,0;NC,Watauga,36.1937,-81.6079,0
@@ -526,7 +526,7 @@ Bangerter|UT,Salt Lake,40.6880,-111.9547,0
 Bangham|TN,Putnam,36.2473,-85.4708,0
 Bangham Village|TN,Putnam,36.2503,-85.4536,0
 Bangle|CA,Los Angeles,33.8245,-118.2287,0
-Bangor|AL,Blount,33.9745,-86.7567,0;CA,Butte,39.3885,-121.4052,13;IA,Marshall,42.1733,-93.0935,0;KY,Rowan,38.0434,-83.4388,0;ME,Penobscot,44.8012,-68.7778,15;MI,Bay,43.6239,-83.8625,x;MI,Van Buren,42.3125,-86.1131,11;NY,Franklin,44.8123,-74.3974,0;PA,Northampton,40.8657,-75.2066,12;WA,Kitsap,47.7209,-122.7460,0;WI,La Crosse,43.8930,-90.9904,11
+Bangor|AL,Blount,33.9745,-86.7567,0;CA,Butte,39.3885,-121.4052,13;IA,Marshall,42.1733,-93.0935,0;KY,Rowan,38.0434,-83.4388,0;ME,Penobscot,44.8012,-68.7778,15;MI,Bay,43.6239,-83.8625,x;MI,Van Buren,42.3125,-86.1131,11;NY,Franklin,44.8123,-74.3974,0;PA,Northampton,40.8657,-75.2066,12;WA,Kitsap,47.7209,-122.7460,0;WI,La Crosse,43.8930,-90.9904,11;PA,Northampton,40.8602,-75.2076,z9
 Bangor Base|WA,Kitsap,47.7223,-122.7141,13
 Bangorville|OH,Richland,40.5651,-82.5641,0
 Bangs|OH,Knox,40.3523,-82.5524,0;TX,Brown,31.7171,-99.1326,11;VA,Montgomery,37.1412,-80.4017,x
@@ -710,7 +710,7 @@ Bardsdale|CA,Ventura,34.3717,-118.9329,0
 Bardstown|AR,Mississippi,35.5356,-90.1601,0;KY,Nelson,37.8092,-85.4669,14
 Bardstown Junction|KY,Bullitt,37.9401,-85.6994,0
 Bardwell|KY,Carlisle,36.8706,-89.0098,9;MA,Franklin,42.5568,-72.6781,0;MA,Hampshire,42.2184,-72.3690,0;OH,Brown,39.0478,-83.9219,0;PA,Wyoming,41.5612,-75.8621,0;TX,Ellis,32.2690,-96.6961,9
-Bare Hills|MD,Baltimore,39.3784,-76.6730,0;MD,Baltimore,39.3812,-76.6533,0
+Bare Hills|MD,Baltimore,39.3784,-76.6730,0;MD,Baltimore,39.3812,-76.6533,0;MD,Baltimore,39.3841,-76.6507,z9
 Bare Stone|AR,White,35.4281,-91.6390,0
 Barebone|KY,Trimble,38.5842,-85.3406,x
 Barefield Crossroads|AL,Dale,31.5518,-85.4524,0
@@ -839,7 +839,7 @@ Barnesboro|PA,Cambria,40.6626,-78.7800,0
 Barnesburg|KY,Pulaski,37.1479,-84.5327,0;OH,Hamilton,39.2289,-84.6222,0
 Barnesdale|GA,Cook,31.1866,-83.3732,0;OR,Tillamook,45.6393,-123.8546,9
 Barneston|NE,Gage,40.0483,-96.5770,6;PA,Chester,40.1045,-75.8099,0;WA,King,47.3876,-121.8612,0
-Barnesville|AL,Marion,34.1398,-88.0778,0;AL,Tallapoosa,32.7057,-85.8158,0;CO,Weld,40.4791,-104.4797,0;CT,South Central Connecticut,41.3087,-72.9098,0;GA,Lamar,33.0546,-84.1557,13;KS,Bourbon,38.0153,-94.6613,0;MD,Montgomery,39.2207,-77.3775,7;MN,Clay,46.6522,-96.4198,11;MO,Clinton,39.5042,-94.2313,0;MO,Macon,39.8995,-92.5899,0;MS,DeSoto,34.9940,-90.0959,0;NC,Robeson,34.4088,-79.0467,0;OH,Belmont,39.9881,-81.1765,12;PA,Schuylkill,40.8145,-76.0308,0;TN,Lawrence,35.4354,-87.3856,0
+Barnesville|AL,Marion,34.1398,-88.0778,0;AL,Tallapoosa,32.7057,-85.8158,0;CO,Weld,40.4791,-104.4797,0;CT,South Central Connecticut,41.3087,-72.9098,0;GA,Lamar,33.0546,-84.1557,13;KS,Bourbon,38.0153,-94.6613,0;MD,Montgomery,39.2207,-77.3775,7;MN,Clay,46.6522,-96.4198,11;MO,Clinton,39.5042,-94.2313,0;MO,Macon,39.8995,-92.5899,0;MS,DeSoto,34.9940,-90.0959,0;NC,Robeson,34.4088,-79.0467,0;OH,Belmont,39.9881,-81.1765,12;PA,Schuylkill,40.8145,-76.0308,0;TN,Lawrence,35.4354,-87.3856,0;GA,Lamar,33.0550,-84.1549,z9
 Barnet|VT,Caledonia,44.2970,-72.0493,9
 Barnet Springs|LA,Lincoln,32.5077,-92.6760,0
 Barnett|GA,Warren,33.5040,-82.8076,0;IL,Madison,38.8545,-89.8845,0;IL,Montgomery,39.2645,-89.6973,0;KY,Crittenden,37.4264,-88.2811,x;MD,Frederick,39.4051,-77.2222,0;MO,Morgan,38.3784,-92.6746,7;MS,Clarke,31.9868,-88.9051,0;VA,Russell,36.9237,-82.0010,0
@@ -1020,7 +1020,7 @@ Bartlebaugh Subdivision|TN,Hamilton,35.1265,-85.1661,0
 Bartles|OH,Lawrence,38.6617,-82.6599,0
 Bartles Corners|NJ,Hunterdon,40.5368,-74.8574,0
 Bartlesville|OK,Washington,36.7473,-95.9808,15
-Bartlett|AL,Marshall,34.1879,-86.2578,x;CA,Inyo,36.4766,-118.0309,0;CO,Baca,37.4333,-102.1441,0;CT,Southeastern Connecticut,41.4218,-72.1031,0;GA,Macon,32.3357,-84.1152,0;IA,Fremont,40.8850,-95.7950,8;IL,Cook,41.9950,-88.1856,15;KS,Labette,37.0548,-95.2108,6;MN,St. Louis,46.9124,-92.3413,0;MO,Shannon,37.0048,-91.4143,0;MS,Newton,32.2585,-89.3167,0;NC,Camden,36.2893,-76.0844,0;ND,Ramsey,48.0447,-98.4323,0;NE,Wheeler,41.8853,-98.5523,7;NH,Carroll,44.0781,-71.2829,10;NY,Oneida,43.1345,-75.4418,0;OH,Washington,39.4195,-81.8157,0;OR,Wallowa,45.9846,-117.4582,0;TN,Shelby,35.2045,-89.8740,16;TX,Williamson,30.7949,-97.4256,11
+Bartlett|AL,Marshall,34.1879,-86.2578,x;CA,Inyo,36.4766,-118.0309,0;CO,Baca,37.4333,-102.1441,0;CT,Southeastern Connecticut,41.4218,-72.1031,0;GA,Macon,32.3357,-84.1152,0;IA,Fremont,40.8850,-95.7950,8;IL,Cook,41.9950,-88.1856,15;KS,Labette,37.0548,-95.2108,6;MN,St. Louis,46.9124,-92.3413,0;MO,Shannon,37.0048,-91.4143,0;MS,Newton,32.2585,-89.3167,0;NC,Camden,36.2893,-76.0844,0;ND,Ramsey,48.0447,-98.4323,0;NE,Wheeler,41.8853,-98.5523,7;NH,Carroll,44.0781,-71.2829,10;NY,Oneida,43.1345,-75.4418,0;OH,Washington,39.4195,-81.8157,0;OR,Wallowa,45.9846,-117.4582,0;TN,Shelby,35.2045,-89.8740,16;TX,Williamson,30.7949,-97.4256,11;TX,Williamson,30.7951,-97.4271,z9
 Bartlett Addition|WV,Roane,38.8001,-81.3540,0
 Bartlett Corners|NY,Monroe,43.3103,-77.7945,0
 Bartlett Heights|MD,Frederick,39.4584,-77.4158,0;UT,Weber,41.1772,-111.9522,0
@@ -1060,7 +1060,7 @@ Bartons Location|IN,Pike,38.5292,-87.3395,0
 Bartons Meadows|PA,Chester,40.1671,-75.6091,0
 Bartonsville|MD,Frederick,39.3926,-77.3580,10;NC,Hertford,36.4752,-76.9586,0;PA,Monroe,41.0051,-75.2796,0;VA,Frederick,39.1115,-78.2119,0;VT,Windham,43.2256,-72.5356,0
 Bartonville|AL,Jefferson,33.5748,-86.7805,0;IL,Peoria,40.6503,-89.6520,13;TX,Denton,33.0732,-97.1317,11
-Bartow|FL,Polk,27.8964,-81.8431,14;GA,Bartow,34.1215,-84.7488,0;GA,Jefferson,32.8788,-82.4737,7;WV,Pocahontas,38.5412,-79.7842,8
+Bartow|FL,Polk,27.8964,-81.8431,14;GA,Bartow,34.1215,-84.7488,0;GA,Jefferson,32.8788,-82.4737,7;WV,Pocahontas,38.5412,-79.7842,8;GA,Jefferson,32.8818,-82.4719,z9
 Bartow County|GA,,34.238,-84.840,c
 Bartram|WV,Wayne,38.2629,-82.3207,x
 Bartram Village|PA,Philadelphia,39.9303,-75.2169,0
@@ -1210,7 +1210,7 @@ Bates Junction|MI,Iron,46.0863,-88.6021,0
 Bates Location|MI,Iron,46.1130,-88.6162,0
 Bates Mill|NJ,Camden,39.7071,-74.8652,0
 Bates Park|MS,Rankin,32.2785,-90.1320,0
-Batesburg|SC,Lexington,33.9079,-81.5473,0
+Batesburg|SC,Lexington,33.9079,-81.5473,0;SC,Lexington,33.9071,-81.5482,z9
 Batesburg-Leesville|SC,Lexington,33.9101,-81.5373,12
 Batesland|SD,Oglala Lakota,43.1294,-102.1021,6
 Batestown|IL,Vermilion,40.1200,-87.6964,0
@@ -1623,3 +1623,9 @@ Bay Street Beach|CA,Los Angeles,34.0040,-118.4943,z9
 Bagdad Village|FL,Santa Rosa,30.6003,-87.0345,z9
 Bagg's Square East|NY,Oneida,43.1031,-75.2233,z9
 Bay Crest|NY,Suffolk,40.9015,-73.4173,z9
+Baltimore East/South Clifton Park|MD,Baltimore (city),39.3093,-76.5890,z9
+Barclay-East Baltimore-Midway|MD,Baltimore (city),39.3146,-76.6052,z9
+Barre Circle|MD,Baltimore (city),39.2855,-76.6283,z9
+Barrio Azteca|TX,Webb,27.5032,-99.4981,z9
+Baylor Female College|TX,Bell,31.0671,-97.4642,z9
+Bayou Brae|TX,Galveston,29.5265,-95.0770,z9

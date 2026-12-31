@@ -5,7 +5,7 @@ Abarr|CO,Yuma,39.8505,-102.7072,0
 Abattis|MO,Warren,38.8170,-91.3918,x
 Abba|GA,Irwin,31.7568,-83.3704,0
 Abbato|CA,Merced,37.0538,-120.8277,x
-Abbeville|AL,Henry,31.5718,-85.2505,11;GA,Wilcox,31.9921,-83.3068,11;LA,Vermilion,29.9747,-92.1343,13;MS,Lafayette,34.5032,-89.5031,9;SC,Abbeville,34.1782,-82.3790,12
+Abbeville|AL,Henry,31.5718,-85.2505,11;GA,Wilcox,31.9921,-83.3068,11;LA,Vermilion,29.9747,-92.1343,13;MS,Lafayette,34.5032,-89.5031,9;SC,Abbeville,34.1782,-82.3790,12;SC,Abbeville,34.1814,-82.3786,z9
 Abbeville County|SC,,34.223,-82.459,c
 Abbey|ID,Twin Falls,42.6316,-114.7562,x
 Abbey Chase|OH,Franklin,40.0388,-83.2218,0
@@ -78,7 +78,7 @@ Abie|NE,Butler,41.3342,-96.9489,6
 Abiff|TN,Dickson,35.9762,-87.3175,0
 Abigail|KY,Robertson,38.5767,-83.9821,0
 Abihka|AL,Talladega,33.3001,-86.1611,x
-Abilene|CA,Tulare,36.1455,-119.0537,0;GA,Carroll,33.6493,-85.0497,0;KS,Dickinson,38.9172,-97.2139,13;TX,Taylor,32.4487,-99.7331,17;VA,Charlotte,37.1415,-78.5442,0
+Abilene|CA,Tulare,36.1455,-119.0537,0;GA,Carroll,33.6493,-85.0497,0;KS,Dickinson,38.9172,-97.2139,13;TX,Taylor,32.4487,-99.7331,17;VA,Charlotte,37.1415,-78.5442,0;TX,Taylor,32.4505,-99.7339,z9
 Abingdon|IA,Jefferson,41.0822,-92.1391,0;IL,Knox,40.8045,-90.4018,11;MD,Harford,39.4623,-76.2791,11;NC,Caldwell,35.9112,-81.5959,0;SC,Cherokee,34.9924,-81.4995,0;VA,Washington,36.7098,-81.9773,13;VA,Washington,36.7092,-81.9714,z9
 Abingdon Reserve|MD,Harford,39.4659,-76.2830,0
 Abington|CT,Northeastern Connecticut,41.8607,-72.0067,0;IN,Wayne,39.7331,-84.9630,8;LA,Red River,32.1115,-93.4788,0;MA,Plymouth,42.1048,-70.9453,13;NC,Forsyth,36.1774,-80.1042,0;PA,Montgomery,40.1207,-75.1180,0;TX,Childress,34.5445,-100.2073,0

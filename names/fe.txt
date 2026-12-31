@@ -33,7 +33,7 @@ Federal|KY,Pike,37.3115,-82.3610,0;MO,St. Francois,37.8420,-90.5048,0;OH,Athens,
 Federal Corner|NH,Carroll,43.6623,-71.2290,0
 Federal Dam|MN,Cass,47.2452,-94.2111,7
 Federal Heights|CO,Adams,39.8514,-104.9986,14
-Federal Hill|IN,Hamilton,40.0461,-86.0239,0;MD,Harford,39.6409,-76.4714,0;VA,Lynchburg (city),37.4121,-79.1470,0;VA,Lynchburg (city),37.4109,-79.1472,z9
+Federal Hill|IN,Hamilton,40.0461,-86.0239,0;MD,Harford,39.6409,-76.4714,0;VA,Lynchburg (city),37.4121,-79.1470,0;VA,Lynchburg (city),37.4109,-79.1472,z9;MD,Baltimore (city),39.2791,-76.6097,z9
 Federal Hill Estates|VA,Campbell,37.3140,-79.2806,0
 Federal Hill Heights|MD,Harford,39.6268,-76.4691,0
 Federal Hills|GA,Troup,32.9860,-85.0055,0
@@ -86,7 +86,7 @@ Fellowship Park|FL,Clay,30.0219,-81.7220,0
 Fellowsville|WV,Preston,39.3307,-79.8245,0
 Fells|MA,Middlesex,42.4418,-71.0712,0;OH,Jefferson,40.2912,-80.7181,x
 Fells Corners|PA,Lackawanna,41.3031,-75.5330,0
-Fells Point|MD,Baltimore (city),39.2826,-76.5933,0
+Fells Point|MD,Baltimore (city),39.2826,-76.5933,0;MD,Baltimore (city),39.2831,-76.5926,z9
 Fellsburg|KS,Edwards,37.8120,-99.1754,0;PA,Westmoreland,40.1831,-79.8242,10
 Fellsmere|FL,Indian River,27.7678,-80.6014,12;FL,Indian River,27.7702,-80.6026,z9
 Fellwick|PA,Montgomery,40.1242,-75.1991,0
@@ -316,3 +316,6 @@ Felician University|NJ,Bergen,40.8673,-74.0965,y11
 Ferrum College|VA,Franklin,36.9264,-80.0206,y8
 Fern Cottage|CA,Humboldt,40.5842,-124.3101,z9
 Fernwood Park|NY,Monroe,43.1799,-77.5621,z9
+Federal Hill South|MD,Baltimore (city),39.2750,-76.6103,z9
+Federalsburg West|MD,Caroline,38.6966,-75.7768,z9
+Fetter's Mill Village|PA,Montgomery,40.1320,-75.0713,z9

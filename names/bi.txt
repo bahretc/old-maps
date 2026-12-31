@@ -3,7 +3,7 @@ Biardstown|TX,Lamar,33.5387,-95.5055,0
 Biarritz Village|FL,Hillsborough,28.1479,-82.5148,0
 Bias|WV,Mingo,37.7412,-82.1949,0
 Bibb|GA,Butts,33.2843,-83.9232,x
-Bibb City|GA,Muscogee,32.4957,-84.9919,0
+Bibb City|GA,Muscogee,32.4957,-84.9919,0;GA,Muscogee,32.5005,-84.9935,z9
 Bibb County|AL,,32.999,-87.126,c;GA,,32.806,-83.697,c
 Bibb Mill|AL,Bibb,32.9473,-86.9103,0
 Bibbtown|KY,Logan,36.9127,-86.9818,x
@@ -389,7 +389,7 @@ Birchland Park|NY,Chemung,42.0347,-76.7100,0
 Birchleaf|VA,Dickenson,37.1773,-82.2721,0
 Birchmont|MN,Beltrami,47.5463,-94.8606,0;UT,Salt Lake,40.6158,-111.8869,0
 Birchmore|GA,Oconee,33.9040,-83.4463,0
-Birchrunville|PA,Chester,40.1295,-75.6377,0
+Birchrunville|PA,Chester,40.1295,-75.6377,0;PA,Chester,40.1323,-75.6384,z9
 Birchton|NY,Saratoga,43.0009,-73.9682,0;WV,Raleigh,37.9329,-81.5415,0
 Birchtown|PA,Susquehanna,41.6526,-75.5180,0
 Birchville|CA,Nevada,39.3277,-121.1444,0
@@ -489,7 +489,7 @@ Biscayne Village|FL,Duval,30.4363,-81.7187,0
 Biscoe|AR,Prairie,34.8209,-91.4043,0;NC,Montgomery,35.3599,-79.7798,11;VA,King and Queen,37.8179,-77.0577,0;VA,Stafford,38.3560,-77.2893,0
 Bisel|MT,Gallatin,45.7058,-111.0849,0
 Bishas Mill|NY,Jefferson,44.0056,-75.2563,0
-Bishop|AL,Colbert,34.6656,-88.1139,0;CA,Inyo,37.3635,-118.3951,12;GA,Oconee,33.8193,-83.4388,8;IL,Mason,40.3459,-89.8748,0;MD,Worcester,38.4276,-75.2210,0;ME,Aroostook,46.8406,-67.9347,0;MI,Newaygo,43.4239,-85.8998,0;NC,Brunswick,34.1791,-78.0850,0;PA,Washington,40.3206,-80.1870,0;TN,Dyer,36.0048,-89.3281,0;TX,Nueces,27.5861,-97.7992,12;WV,McDowell,37.2084,-81.5601,0;WY,Natrona,42.9575,-106.4500,0
+Bishop|AL,Colbert,34.6656,-88.1139,0;CA,Inyo,37.3635,-118.3951,12;GA,Oconee,33.8193,-83.4388,8;IL,Mason,40.3459,-89.8748,0;MD,Worcester,38.4276,-75.2210,0;ME,Aroostook,46.8406,-67.9347,0;MI,Newaygo,43.4239,-85.8998,0;NC,Brunswick,34.1791,-78.0850,0;PA,Washington,40.3206,-80.1870,0;TN,Dyer,36.0048,-89.3281,0;TX,Nueces,27.5861,-97.7992,12;WV,McDowell,37.2084,-81.5601,0;WY,Natrona,42.9575,-106.4500,0;GA,Oconee,33.8171,-83.4372,z9
 Bishop Bend|KY,Clay,37.3511,-83.6515,x
 Bishop Colonia|TX,Cameron,26.1154,-97.7192,0
 Bishop Heights|RI,Providence,41.8265,-71.5576,0;SC,Greenville,34.7704,-82.3173,0;SC,Oconee,34.6884,-82.9285,0
@@ -505,7 +505,7 @@ Bishops Corner|CT,Capitol,41.5812,-72.8690,0;DE,Kent,39.2237,-75.5758,0;VA,Lunen
 Bishops Cross|NC,Beaufort,35.6110,-76.6777,0
 Bishops Head|MD,Dorchester,38.2682,-76.0677,0
 Bishops Ridge|IL,Lake,42.1792,-88.0684,0;NC,Mecklenburg,35.1324,-80.7798,0
-Bishopville|MD,Worcester,38.4426,-75.1935,11;NY,Allegany,42.3687,-77.7472,0;OH,Morgan,39.5131,-82.0490,0;SC,Lee,34.2182,-80.2484,11
+Bishopville|MD,Worcester,38.4426,-75.1935,11;NY,Allegany,42.3687,-77.7472,0;OH,Morgan,39.5131,-82.0490,0;SC,Lee,34.2182,-80.2484,11;SC,Lee,34.2192,-80.2465,z9
 Bishtown|PA,Clearfield,41.0245,-78.3606,0
 Biskra Palms|CA,Riverside,33.7900,-116.2531,0
 Bismarck|AR,Hot Spring,34.3162,-93.1707,10;CA,San Bernardino,34.9658,-116.8595,x;IL,Vermilion,40.2639,-87.6081,9;MO,St. Francois,37.7692,-90.6248,10;ND,Burleigh,46.8083,-100.7837,16;NE,Cuming,41.9000,-96.8670,0;NE,Cuming,41.9111,-96.9086,x;OH,Huron,41.1651,-82.7871,0;WV,Grant,39.2179,-79.2331,0
@@ -560,3 +560,6 @@ Big Creek Hydroelectric System|CA,Fresno,37.2276,-119.2355,z9
 Biltmore-Cumberland|FL,Polk,28.0411,-81.9424,z9
 Bispham-Wilson|FL,Sarasota,27.2866,-82.5314,z9
 Big Stone Gap Downtown|VA,Wise,36.8671,-82.7751,z9
+Big Shanty Village|GA,Cobb,34.0242,-84.6149,z9
+Biery's Port|PA,Lehigh,40.6500,-75.4691,z9
+Big Spring Downtown|TX,Howard,32.2525,-101.4758,z9

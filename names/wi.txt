@@ -331,7 +331,7 @@ Wilkin County|MN,,46.357,-96.468,c
 Wilkins|AR,Cross,35.1629,-90.8023,0;AR,Jefferson,34.2598,-91.9299,0;AR,Logan,35.3306,-93.6141,0;GA,Floyd,34.2506,-85.0330,x;IA,Dubuque,42.4095,-90.5412,0;NV,Elko,41.4252,-114.7517,0;OH,Lucas,41.5973,-83.8455,0;SC,Beaufort,32.4849,-80.6007,0;TX,Upshur,32.5576,-95.0091,0
 Wilkins Four Corners|MA,Norfolk,42.0107,-71.3056,0
 Wilkins Run|OH,Licking,40.1298,-82.3440,0
-Wilkinsburg|PA,Allegheny,40.4417,-79.8820,14
+Wilkinsburg|PA,Allegheny,40.4417,-79.8820,14;PA,Allegheny,40.4419,-79.8820,z9
 Wilkinson|CA,Shasta,40.6471,-122.0794,0;IL,DeKalb,42.0067,-88.7829,0;IN,Hancock,39.8859,-85.6089,9;MN,Cass,47.2508,-94.6278,0;MS,Lincoln,31.3905,-90.4095,0;MS,Wilkinson,31.2224,-91.2390,0;NC,Beaufort,35.6093,-76.6988,0;TX,Titus,33.3484,-94.9516,0;WV,Logan,37.8279,-81.9976,0
 Wilkinson Corner|TN,Haywood,35.4523,-89.3184,0
 Wilkinson County|GA,,32.802,-83.171,c;MS,,31.161,-91.311,c
@@ -450,7 +450,7 @@ Williams West|UT,Davis,40.9116,-111.8841,0
 Williams Wharf|MD,Calvert,38.4437,-76.5872,0
 Williamsboro|NC,Vance,36.4304,-78.4317,0
 Williamsborough|NC,Wake,35.8288,-78.6483,0
-Williamsburg|AL,Jefferson,33.3993,-86.7842,0;AL,Jefferson,33.6146,-87.0533,0;AL,Marengo,32.1860,-87.7070,x;CO,Fremont,38.3819,-105.1519,10;DE,New Castle,39.5854,-75.6844,0;FL,Orange,28.4145,-81.4428,11;GA,Calhoun,31.4641,-84.5980,0;GA,Clinch,30.7827,-82.5126,0;GA,Dougherty,31.4982,-84.1152,0;GA,Muscogee,32.5418,-84.8930,0;IA,Iowa,41.6611,-92.0091,12;ID,Caribou,42.9477,-111.2608,x;IL,Cook,42.0620,-88.0153,0;IL,Jefferson,38.2278,-89.0587,0;IL,Moultrie,39.7175,-88.5720,0;IL,Shelby,39.2953,-88.9376,x;IL,Will,41.5611,-88.2419,0;IN,Wayne,39.9509,-84.9964,8;KS,Franklin,38.4806,-95.4669,9;KY,Whitley,36.7434,-84.1597,12;MA,Hampshire,42.3931,-72.7301,0;MD,Baltimore,39.3632,-76.7289,0;MD,Dorchester,38.6579,-75.8291,0;MD,Talbot,38.7226,-76.0686,0;MD,Talbot,38.8307,-76.0077,x;ME,Piscataquis,45.3801,-69.1159,0;MI,Grand Traverse,44.7736,-85.4040,0;MO,Callaway,38.9203,-91.7016,0;MS,Covington,31.6193,-89.6106,0;MT,Silver Bow,45.9919,-112.5572,0;NC,Iredell,35.9837,-80.8137,0;NC,Rockingham,36.2829,-79.5975,0;NM,Sierra,33.1162,-107.2934,9;NY,Kings,40.7143,-73.9535,0;OH,Clermont,39.0542,-84.0530,11;OR,Josephine,42.2443,-123.2551,x;PA,Armstrong,40.8101,-79.5231,0;PA,Blair,40.4620,-78.1997,10;PA,Clarion,41.1795,-79.3953,0;TN,McMinn,35.3540,-84.5294,0;TN,Rutherford,35.9226,-86.4714,0;TN,Sevier,35.7843,-83.5088,0;TX,Lavaca,29.3894,-96.9591,0;UT,Salt Lake,40.5847,-111.9491,0;VA,Williamsburg (city),37.2707,-76.7075,14;WI,Trempealeau,44.3139,-91.4610,x;WV,Greenbrier,37.9701,-80.4923,0;VA,Williamsburg (city),37.2718,-76.6983,z9
+Williamsburg|AL,Jefferson,33.3993,-86.7842,0;AL,Jefferson,33.6146,-87.0533,0;AL,Marengo,32.1860,-87.7070,x;CO,Fremont,38.3819,-105.1519,10;DE,New Castle,39.5854,-75.6844,0;FL,Orange,28.4145,-81.4428,11;GA,Calhoun,31.4641,-84.5980,0;GA,Clinch,30.7827,-82.5126,0;GA,Dougherty,31.4982,-84.1152,0;GA,Muscogee,32.5418,-84.8930,0;IA,Iowa,41.6611,-92.0091,12;ID,Caribou,42.9477,-111.2608,x;IL,Cook,42.0620,-88.0153,0;IL,Jefferson,38.2278,-89.0587,0;IL,Moultrie,39.7175,-88.5720,0;IL,Shelby,39.2953,-88.9376,x;IL,Will,41.5611,-88.2419,0;IN,Wayne,39.9509,-84.9964,8;KS,Franklin,38.4806,-95.4669,9;KY,Whitley,36.7434,-84.1597,12;MA,Hampshire,42.3931,-72.7301,0;MD,Baltimore,39.3632,-76.7289,0;MD,Dorchester,38.6579,-75.8291,0;MD,Talbot,38.7226,-76.0686,0;MD,Talbot,38.8307,-76.0077,x;ME,Piscataquis,45.3801,-69.1159,0;MI,Grand Traverse,44.7736,-85.4040,0;MO,Callaway,38.9203,-91.7016,0;MS,Covington,31.6193,-89.6106,0;MT,Silver Bow,45.9919,-112.5572,0;NC,Iredell,35.9837,-80.8137,0;NC,Rockingham,36.2829,-79.5975,0;NM,Sierra,33.1162,-107.2934,9;NY,Kings,40.7143,-73.9535,0;OH,Clermont,39.0542,-84.0530,11;OR,Josephine,42.2443,-123.2551,x;PA,Armstrong,40.8101,-79.5231,0;PA,Blair,40.4620,-78.1997,10;PA,Clarion,41.1795,-79.3953,0;TN,McMinn,35.3540,-84.5294,0;TN,Rutherford,35.9226,-86.4714,0;TN,Sevier,35.7843,-83.5088,0;TX,Lavaca,29.3894,-96.9591,0;UT,Salt Lake,40.5847,-111.9491,0;VA,Williamsburg (city),37.2707,-76.7075,14;WI,Trempealeau,44.3139,-91.4610,x;WV,Greenbrier,37.9701,-80.4923,0;VA,Williamsburg (city),37.2718,-76.6983,z9;PA,Blair,40.4610,-78.2036,z9
 Williamsburg Colony|TX,Harris,29.8086,-95.7635,0
 Williamsburg County|SC,,33.620,-79.728,c
 Williamsburg Court|DE,New Castle,39.8200,-75.5149,0
@@ -480,7 +480,7 @@ Williamson Crossroads|NC,Columbus,34.3596,-78.9217,0
 Williamson Estates|TN,Williamson,36.0251,-86.8472,0
 Williamson Farms|VA,Henrico,37.4738,-77.3522,0
 Williamson Terrace|WV,Mingo,37.6751,-82.2649,0
-Williamsport|IN,Warren,40.2884,-87.2939,11;KY,Johnson,37.8207,-82.7290,0;LA,Pointe Coupee,30.8952,-91.6673,0;MD,Washington,39.6007,-77.8206,11;MI,Manistee,44.3583,-86.2639,0;OH,Columbiana,40.7240,-80.6359,0;OH,Morrow,40.5795,-82.7299,0;OH,Pickaway,39.5859,-83.1205,10;OH,Stark,40.9345,-81.0948,0;PA,Lycoming,41.2412,-77.0011,15;PA,Northampton,40.6812,-75.2013,0;TN,Maury,35.6867,-87.2195,0;WV,Grant,39.2015,-79.0281,0
+Williamsport|IN,Warren,40.2884,-87.2939,11;KY,Johnson,37.8207,-82.7290,0;LA,Pointe Coupee,30.8952,-91.6673,0;MD,Washington,39.6007,-77.8206,11;MI,Manistee,44.3583,-86.2639,0;OH,Columbiana,40.7240,-80.6359,0;OH,Morrow,40.5795,-82.7299,0;OH,Pickaway,39.5859,-83.1205,10;OH,Stark,40.9345,-81.0948,0;PA,Lycoming,41.2412,-77.0011,15;PA,Northampton,40.6812,-75.2013,0;TN,Maury,35.6867,-87.2195,0;WV,Grant,39.2015,-79.0281,0;MD,Washington,39.5996,-77.8205,z9
 Williamsport Station|MD,Washington,39.5829,-77.8139,0
 Williamston|MI,Ingham,42.6889,-84.2830,12;NC,Martin,35.8546,-77.0555,12;OH,Mahoning,41.1101,-80.6817,0;SC,Anderson,34.6184,-82.4779,12;NC,Martin,35.8547,-77.0557,z9
 Williamstown|AL,Walker,33.7034,-87.3019,0;GA,Fannin,34.9804,-84.3535,0;IA,Chickasaw,42.9653,-92.3180,0;IN,Decatur,39.4528,-85.4691,0;KS,Jefferson,39.0628,-95.3328,6;KY,Grant,38.6381,-84.5605,12;MA,Berkshire,42.7120,-73.2037,11;MO,Lewis,40.2409,-91.7971,7;NJ,Gloucester,39.6862,-74.9952,12;NY,Oswego,43.4240,-75.8899,0;OH,Defiance,41.2917,-84.3611,0;OH,Hancock,40.8339,-83.6508,0;PA,Dauphin,40.5801,-76.6177,10;PA,Lehigh,40.7443,-75.6249,0;PA,Washington,39.9792,-80.0409,0;VT,Orange,44.1217,-72.5415,11;WV,Wood,39.4006,-81.4482,12
@@ -731,7 +731,7 @@ Wilsall|MT,Park,45.9938,-110.6602,10
 Wilscot|GA,Fannin,34.7951,-84.2435,0
 Wilsey|KS,Morris,38.6361,-96.6753,7;TX,Parmer,34.4509,-102.9555,0
 Wilseyville|CA,Calaveras,38.3791,-120.5146,12;OH,Defiance,41.3501,-84.6711,x
-Wilshire|GA,Chatham,31.9877,-81.1415,0;GA,DeKalb,33.8204,-84.2110,0;IN,Clinton,40.2756,-86.4886,0;MD,Anne Arundel,38.9551,-76.4805,0;MD,Prince George's,39.0839,-76.8887,0;NC,Forsyth,36.0224,-80.2578,0;OH,Delaware,40.1691,-82.9901,0
+Wilshire|GA,Chatham,31.9877,-81.1415,0;GA,DeKalb,33.8204,-84.2110,0;IN,Clinton,40.2756,-86.4886,0;MD,Anne Arundel,38.9551,-76.4805,0;MD,Prince George's,39.0839,-76.8887,0;NC,Forsyth,36.0224,-80.2578,0;OH,Delaware,40.1691,-82.9901,0;TX,Travis,30.2991,-97.7133,z9
 Wilshire Hills|PA,Berks,40.3334,-76.0121,0;PA,York,39.9768,-76.6361,0
 Wilshire Park|NC,Buncombe,35.5843,-82.6118,0;UT,Salt Lake,40.6008,-111.8688,0
 Wilshire Terrace|IL,Cook,42.1406,-87.8467,0
@@ -865,7 +865,7 @@ Wind River|WY,Fremont,42.9863,-108.8843,0
 Wind Song Farms|DE,Kent,39.2812,-75.6552,0
 Windale Farms|OH,Delaware,40.1697,-82.8639,0
 Windamere|AR,Pulaski,34.6743,-92.3377,0
-Windber|PA,Somerset,40.2398,-78.8350,12
+Windber|PA,Somerset,40.2398,-78.8350,12;PA,Somerset,40.2363,-78.8317,z9
 Windbrook|MD,Montgomery,39.1648,-77.2157,0;MD,Prince George's,38.7173,-76.9453,0
 Windcall|FL,Hillsborough,28.0770,-82.1905,0
 Windcliff|MD,Calvert,38.5535,-76.5163,0
@@ -981,7 +981,7 @@ Windsor Great Park|VA,Newport News (city),37.1474,-76.5147,0
 Windsor Heights|AL,Lauderdale,34.8237,-87.6731,0;GA,Fulton,33.8884,-84.3713,0;IA,Polk,41.5978,-93.7083,12;SC,Kershaw,34.2682,-80.6412,0;VA,Danville (city),36.5787,-79.4414,0;WV,Brooke,40.1912,-80.6654,8
 Windsor Highlands|AL,Jefferson,33.4684,-86.7939,0
 Windsor Hill Estates|UT,Weber,41.1555,-111.9480,0
-Windsor Hills|CA,Los Angeles,33.9889,-118.3540,0;DE,New Castle,39.8001,-75.5288,0;MD,Baltimore (city),39.3140,-76.6811,0;NC,Stanly,35.3307,-80.2053,0;VA,Chesterfield,37.3029,-77.4308,0;VA,Lynchburg (city),37.3435,-79.2197,0;VA,Roanoke (city),37.2529,-80.0064,0
+Windsor Hills|CA,Los Angeles,33.9889,-118.3540,0;DE,New Castle,39.8001,-75.5288,0;MD,Baltimore (city),39.3140,-76.6811,0;NC,Stanly,35.3307,-80.2053,0;VA,Chesterfield,37.3029,-77.4308,0;VA,Lynchburg (city),37.3435,-79.2197,0;VA,Roanoke (city),37.2529,-80.0064,0;MD,Baltimore (city),39.3164,-76.6860,z9
 Windsor Junction|MO,Benton,38.5347,-93.2722,0
 Windsor Lake Park|SC,Richland,34.0704,-80.9429,0
 Windsor Locks|CT,Capitol,41.9293,-72.6273,13
@@ -990,7 +990,7 @@ Windsor Mill|MD,Baltimore,39.3329,-76.7594,0
 Windsor Mill Manor|MD,Baltimore,39.3326,-76.7316,0
 Windsor Mills|OH,Ashtabula,41.5351,-80.9623,0
 Windsor Oaks|SC,Greenville,34.9010,-82.3040,0
-Windsor Park|GA,Lowndes,30.8916,-83.2938,0;GA,Muscogee,32.5263,-84.9316,0;IL,Cook,41.7523,-87.5528,0;MD,Prince George's,38.8048,-76.8272,0;NC,Mecklenburg,35.2268,-80.7559,0;NJ,Camden,39.9284,-75.0088,0;NJ,Ocean,39.9535,-74.1496,0;OH,Cuyahoga,41.4371,-81.9657,0;PA,Cumberland,40.2151,-76.9764,0;SC,Chesterfield,34.7010,-79.9240,0;TN,Blount,35.7376,-83.9471,0;TN,Knox,35.9790,-84.0002,0;VA,Goochland,37.8635,-78.0150,0;VA,Roanoke (city),37.2521,-80.0014,0
+Windsor Park|GA,Lowndes,30.8916,-83.2938,0;GA,Muscogee,32.5263,-84.9316,0;IL,Cook,41.7523,-87.5528,0;MD,Prince George's,38.8048,-76.8272,0;NC,Mecklenburg,35.2268,-80.7559,0;NJ,Camden,39.9284,-75.0088,0;NJ,Ocean,39.9535,-74.1496,0;OH,Cuyahoga,41.4371,-81.9657,0;PA,Cumberland,40.2151,-76.9764,0;SC,Chesterfield,34.7010,-79.9240,0;TN,Blount,35.7376,-83.9471,0;TN,Knox,35.9790,-84.0002,0;VA,Goochland,37.8635,-78.0150,0;VA,Roanoke (city),37.2521,-80.0014,0;GA,Glynn,31.1513,-81.4823,z9
 Windsor Park Lakes|TX,Harris,29.7636,-95.7084,0
 Windsor Park at the Eagles|FL,Hillsborough,28.0901,-82.6327,0
 Windsor Pass|PA,Montgomery,40.1768,-75.1413,0
@@ -1169,7 +1169,7 @@ Winnipeg Junction|MN,Clay,46.8958,-96.2467,0
 Winnipesaukee|NH,Carroll,43.6742,-71.3351,0
 Winnisquam|NH,Belknap,43.5015,-71.5120,0
 Winnmere|MA,Middlesex,42.4923,-71.1801,0
-Winnsboro|LA,Franklin,32.1632,-91.7207,12;SC,Fairfield,34.3807,-81.0865,12;TX,Wood,32.9573,-95.2902,12
+Winnsboro|LA,Franklin,32.1632,-91.7207,12;SC,Fairfield,34.3807,-81.0865,12;TX,Wood,32.9573,-95.2902,12;SC,Fairfield,34.3806,-81.0862,z9
 Winnsboro Mills|SC,Fairfield,34.3618,-81.0854,11
 Winnwood|MO,Clay,39.1753,-94.5247,0
 Winnwood Gardens|MO,Clay,39.1806,-94.5122,0
@@ -1270,7 +1270,7 @@ Wintersville|MO,Sullivan,40.2683,-93.3269,0;OH,Jefferson,40.3753,-80.7037,12;PA,
 Winterthur|DE,New Castle,39.8029,-75.5916,0
 Winterthur Woods|GA,Fayette,33.4709,-84.4696,0
 Winterton|NY,Sullivan,41.5229,-74.4704,0
-Winterville|GA,Clarke,33.9671,-83.2782,10;ME,Aroostook,46.9703,-68.5712,0;MS,Washington,33.5018,-91.0584,11;NC,Pitt,35.5291,-77.4011,13;OR,Coos,43.1246,-124.3687,0;VA,Accomack,37.8385,-75.6419,0
+Winterville|GA,Clarke,33.9671,-83.2782,10;ME,Aroostook,46.9703,-68.5712,0;MS,Washington,33.5018,-91.0584,11;NC,Pitt,35.5291,-77.4011,13;OR,Coos,43.1246,-124.3687,0;VA,Accomack,37.8385,-75.6419,0;GA,Clarke,33.9677,-83.2776,z9
 Winterwarm|CA,San Diego,33.3409,-117.2223,0
 Winterwood|GA,Dougherty,31.5688,-84.2321,0;NV,Clark,36.1483,-115.0497,x
 Winterwood Village|TX,Harris,29.8213,-95.2058,0
@@ -1476,3 +1476,9 @@ Willoughby-Suydam|NY,Queens,40.7060,-73.9202,z9
 Winspear Extension|NY,Erie,42.9483,-78.8083,z9
 William Byrd High School|VA,Roanoke (city),37.2828,-79.9014,z9
 Williamston-Woodland|VA,Norfolk (city),36.8668,-76.2837,z9
+Winnona Park|GA,DeKalb,33.7673,-84.2881,z9
+Witham Cotton Mills Village|GA,Hart,34.3502,-82.9360,z9
+Winthrop College|SC,York,34.9397,-81.0298,z9
+Williamson County Courthouse|TX,Williamson,30.6367,-97.6762,z9
+Wimberley Downtown Square|TX,Hays,29.9961,-98.0952,z9
+Winnetka Heights|TX,Dallas,32.7443,-96.8451,z9

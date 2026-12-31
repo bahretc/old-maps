@@ -205,7 +205,7 @@ Gills Ferry|LA,Lincoln,32.7182,-92.5224,0
 Gills Landing|WI,Waupaca,44.3028,-88.8834,0
 Gills Rock|WI,Door,45.2900,-87.0218,0
 Gillsburg|MS,Amite,31.0252,-90.6559,0
-Gillsville|GA,Banks,34.3079,-83.6335,9
+Gillsville|GA,Banks,34.3079,-83.6335,9;GA,Banks,34.3107,-83.6389,z9
 Gilluly|UT,Utah,39.9305,-111.1649,0
 Gillum|IL,McLean,40.4078,-88.8995,0
 Gilman|CO,Eagle,39.5328,-106.3939,0;CT,Southeastern Connecticut,41.5770,-72.1992,0;IA,Marshall,41.8789,-92.7894,9;IL,Iroquois,40.7667,-87.9923,11;IN,Madison,40.2345,-85.5783,0;MN,Benton,45.7352,-93.9491,8;MT,Lewis and Clark,47.5091,-112.3653,9;NM,Sandoval,35.7161,-106.7600,0;VA,Hanover,37.7785,-77.5805,0;VT,Essex,44.4123,-71.7223,8;WI,Taylor,45.1666,-90.8076,9;WV,Randolph,38.9732,-79.8398,0
@@ -285,7 +285,7 @@ Gip|WV,Braxton,38.6779,-80.9940,0
 Gipson|AR,Scott,34.8984,-94.3872,0
 Gipsonville|TN,Giles,35.4220,-87.1025,0
 Gipsy|AL,Limestone,34.8937,-87.0825,0;MO,Bollinger,37.1470,-90.1795,0;PA,Indiana,40.8073,-78.8764,0
-Girard|AL,Russell,32.4565,-85.0044,0;AR,Scott,35.0054,-93.9430,x;GA,Burke,33.0404,-81.7121,8;IL,Macoupin,39.4464,-89.7809,11;KS,Crawford,37.5112,-94.8380,11;LA,Richland,32.4818,-91.8065,0;MI,Branch,42.0295,-85.0014,0;MN,Polk,47.7286,-96.6742,0;MT,Richland,47.8678,-104.4216,0;OH,Trumbull,41.1539,-80.7015,13;PA,Erie,42.0003,-80.3181,12;TX,Kent,33.3623,-100.6629,10;WV,Wayne,38.1679,-82.3154,0
+Girard|AL,Russell,32.4565,-85.0044,0;AR,Scott,35.0054,-93.9430,x;GA,Burke,33.0404,-81.7121,8;IL,Macoupin,39.4464,-89.7809,11;KS,Crawford,37.5112,-94.8380,11;LA,Richland,32.4818,-91.8065,0;MI,Branch,42.0295,-85.0014,0;MN,Polk,47.7286,-96.6742,0;MT,Richland,47.8678,-104.4216,0;OH,Trumbull,41.1539,-80.7015,13;PA,Erie,42.0003,-80.3181,12;TX,Kent,33.3623,-100.6629,10;WV,Wayne,38.1679,-82.3154,0;PA,Erie,42.0010,-80.3172,z9
 Girard Estate|PA,Philadelphia,39.9234,-75.1846,0
 Girard Junction|PA,Erie,42.0131,-80.3715,0
 Girard Manor|PA,Schuylkill,40.8673,-76.1010,0
@@ -328,3 +328,6 @@ Gimghoul Neighborhood|NC,Orange,35.9134,-79.0392,z9
 Gilbert Town|NC,Rutherford,35.4076,-81.9432,z9
 Giant Forest Lodge|CA,Tulare,36.5656,-118.7671,z9
 Giant Forest Village-Camp Kaweah|CA,Tulare,36.5644,-118.7744,z9
+Gillespie-Selden|GA,Crisp,31.9640,-83.7906,z9
+Girard Avenue West|PA,Philadelphia,39.9763,-75.1813,z9
+Ginocchio|TX,Harrison,32.5515,-94.3661,z9

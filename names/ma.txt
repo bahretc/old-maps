@@ -130,7 +130,7 @@ Macomber|WV,Preston,39.3190,-79.6892,0
 Macomber Corner|MA,Bristol,41.5979,-70.9800,0
 Macomber Palms|CA,Riverside,33.7986,-116.2553,0
 Macombers Corner|MA,Bristol,41.5695,-71.1064,0
-Macon|AL,Calhoun,33.7307,-86.0772,0;AR,Pulaski,34.9204,-92.1685,0;FL,Leon,30.4946,-84.2791,0;GA,Bibb,32.8407,-83.6324,17;ID,Camas,43.3266,-114.5451,0;IL,Macon,39.7128,-88.9970,10;KY,Hart,37.3309,-86.0197,0;MI,Lenawee,42.0664,-83.8683,0;MO,Macon,39.7423,-92.4727,12;MS,Noxubee,33.1054,-88.5609,11;MT,Roosevelt,48.1097,-105.5189,0;NC,Warren,36.4388,-78.0839,7;NE,Franklin,40.2050,-98.9526,0;OH,Brown,38.9651,-83.7283,0;TN,Fayette,35.1531,-89.4898,0;TX,Franklin,33.0887,-95.1277,0;VA,Powhatan,37.5218,-77.9619,0
+Macon|AL,Calhoun,33.7307,-86.0772,0;AR,Pulaski,34.9204,-92.1685,0;FL,Leon,30.4946,-84.2791,0;GA,Bibb,32.8407,-83.6324,17;ID,Camas,43.3266,-114.5451,0;IL,Macon,39.7128,-88.9970,10;KY,Hart,37.3309,-86.0197,0;MI,Lenawee,42.0664,-83.8683,0;MO,Macon,39.7423,-92.4727,12;MS,Noxubee,33.1054,-88.5609,11;MT,Roosevelt,48.1097,-105.5189,0;NC,Warren,36.4388,-78.0839,7;NE,Franklin,40.2050,-98.9526,0;OH,Brown,38.9651,-83.7283,0;TN,Fayette,35.1531,-89.4898,0;TX,Franklin,33.0887,-95.1277,0;VA,Powhatan,37.5218,-77.9619,0;GA,Bibb,32.8319,-83.6495,z9
 Macon County|AL,,32.386,-85.693,c;GA,,32.358,-84.042,c;IL,,39.860,-88.962,c;MO,,39.831,-92.565,c;NC,,35.150,-83.422,c;TN,,36.532,-86.007,c
 Macon Lake|AR,Chicot,33.4287,-91.3246,0
 Macon-Bibb County|GA,,32.806,-83.697,c
@@ -189,7 +189,7 @@ Madge|OK,Harmon,34.9003,-99.9584,0;TN,Shelby,35.3812,-89.6667,0;WI,Washburn,45.7
 Madie|TN,Lake,36.2817,-89.4615,0
 Madigan Park|FL,Hillsborough,27.9435,-82.5155,0
 Madill|OK,Marshall,34.0904,-96.7717,12
-Madison|AL,Jefferson,33.4443,-86.9392,0;AL,Madison,34.6993,-86.7483,16;AL,Montgomery,32.4237,-86.2264,0;AR,St. Francis,35.0131,-90.7226,9;CA,Yolo,38.6793,-121.9683,10;CT,South Central Connecticut,41.2795,-72.5984,0;FL,Madison,30.4694,-83.4129,12;GA,Morgan,33.5957,-83.4679,12;IL,Madison,38.6826,-90.1571,12;IN,Jefferson,38.7359,-85.3800,14;KS,Greenwood,38.1356,-96.1358,9;MD,Dorchester,38.5115,-76.2202,11;ME,Somerset,44.7976,-69.8798,12;MN,Lac qui Parle,45.0097,-96.1959,11;MO,Monroe,39.4736,-92.2099,9;MS,Madison,32.4618,-90.1154,15;NC,Rockingham,36.3854,-79.9595,11;NE,Madison,41.8283,-97.4550,11;NH,Carroll,43.8992,-71.1484,0;NJ,Morris,40.7598,-74.4171,14;NM,Union,36.8809,-103.8736,x;NY,Madison,42.8990,-75.5121,8;OH,Lake,41.7712,-81.0498,12;PA,Westmoreland,40.2473,-79.6773,8;SC,Aiken,33.5565,-81.8107,0;SC,Oconee,34.6323,-83.2079,0;SD,Lake,44.0061,-97.1139,13;TN,Davidson,36.2562,-86.7139,0;VA,Madison,38.3804,-78.2575,8;WI,Dane,43.0731,-89.4012,18;WV,Boone,38.0670,-81.8193,11
+Madison|AL,Jefferson,33.4443,-86.9392,0;AL,Madison,34.6993,-86.7483,16;AL,Montgomery,32.4237,-86.2264,0;AR,St. Francis,35.0131,-90.7226,9;CA,Yolo,38.6793,-121.9683,10;CT,South Central Connecticut,41.2795,-72.5984,0;FL,Madison,30.4694,-83.4129,12;GA,Morgan,33.5957,-83.4679,12;IL,Madison,38.6826,-90.1571,12;IN,Jefferson,38.7359,-85.3800,14;KS,Greenwood,38.1356,-96.1358,9;MD,Dorchester,38.5115,-76.2202,11;ME,Somerset,44.7976,-69.8798,12;MN,Lac qui Parle,45.0097,-96.1959,11;MO,Monroe,39.4736,-92.2099,9;MS,Madison,32.4618,-90.1154,15;NC,Rockingham,36.3854,-79.9595,11;NE,Madison,41.8283,-97.4550,11;NH,Carroll,43.8992,-71.1484,0;NJ,Morris,40.7598,-74.4171,14;NM,Union,36.8809,-103.8736,x;NY,Madison,42.8990,-75.5121,8;OH,Lake,41.7712,-81.0498,12;PA,Westmoreland,40.2473,-79.6773,8;SC,Aiken,33.5565,-81.8107,0;SC,Oconee,34.6323,-83.2079,0;SD,Lake,44.0061,-97.1139,13;TN,Davidson,36.2562,-86.7139,0;VA,Madison,38.3804,-78.2575,8;WI,Dane,43.0731,-89.4012,18;WV,Boone,38.0670,-81.8193,11;GA,Morgan,33.5939,-83.4709,z9
 Madison Addition|OH,Wood,41.1906,-83.4280,0
 Madison Beach|OH,Lake,41.8370,-81.0334,0
 Madison Center|CT,South Central Connecticut,41.2802,-72.6023,10;MI,Lenawee,41.8600,-84.0424,0;NY,Madison,42.8806,-75.4982,0
@@ -319,7 +319,7 @@ Magnolia Hills|TX,Tyler,30.7783,-94.4769,0
 Magnolia Landing|LA,Livingston,30.3038,-90.6304,0
 Magnolia Manors|FL,Hillsborough,28.0595,-82.2976,0
 Magnolia Number 1 Colonia|TX,Hidalgo,26.2242,-97.9414,0
-Magnolia Park|CA,Los Angeles,34.1678,-118.3473,0;FL,Hillsborough,28.0209,-82.1324,0;GA,Chatham,32.0188,-81.0826,0;GA,Glynn,31.1919,-81.4915,0;LA,Grant,31.4341,-92.5229,0;TX,Harris,29.7325,-95.2922,0
+Magnolia Park|CA,Los Angeles,34.1678,-118.3473,0;FL,Hillsborough,28.0209,-82.1324,0;GA,Chatham,32.0188,-81.0826,0;GA,Glynn,31.1919,-81.4915,0;LA,Grant,31.4341,-92.5229,0;TX,Harris,29.7325,-95.2922,0;GA,Chatham,32.0177,-81.0835,z9
 Magnolia Place|SC,Greenwood,34.2207,-82.0460,0;TN,Williamson,35.9342,-86.8833,0;TX,Brazoria,29.5488,-95.2922,0
 Magnolia Plantation|LA,Terrebonne,29.7144,-90.8173,0
 Magnolia Ranch|SC,Charleston,32.8288,-80.0504,0
@@ -635,7 +635,7 @@ Mancelona|MI,Antrim,44.9022,-85.0609,10
 Manchac|LA,Tangipahoa,30.2916,-90.4020,0
 Manchaca|TX,Travis,30.1408,-97.8331,10
 Manchaug|MA,Worcester,42.0945,-71.7476,0
-Manchester|AL,Marshall,34.4112,-86.3483,0;AL,Walker,33.9065,-87.3014,0;CA,Mendocino,38.9702,-123.6881,11;CT,Capitol,41.7759,-72.5215,13;GA,Meriwether,32.8599,-84.6199,12;IA,Delaware,42.4842,-91.4554,12;IL,Scott,39.5423,-90.3323,8;IN,Dearborn,39.1517,-85.0122,10;IN,Montgomery,40.0978,-86.9042,0;KS,Dickinson,39.0947,-97.3247,6;KY,Clay,37.1537,-83.7619,10;LA,Calcasieu,30.1944,-93.0971,0;MD,Carroll,39.6612,-76.8850,12;ME,Kennebec,44.3245,-69.8603,0;MI,Washtenaw,42.1503,-84.0377,11;MN,Freeborn,43.7255,-93.4519,6;MO,St. Louis,38.5970,-90.5093,14;MT,Cascade,47.5408,-111.4622,0;NC,Cumberland,35.1927,-78.9864,0;NC,Mecklenburg,35.2082,-80.6745,0;NH,Hillsborough,42.9956,-71.4548,17;NM,Lincoln,33.7115,-105.7536,x;NY,Ontario,42.9698,-77.2303,11;OH,Adams,38.6881,-83.6094,11;OH,Summit,40.9370,-81.5693,0;OK,Grant,36.9939,-98.0376,7;PA,Allegheny,40.4551,-80.0198,0;PA,York,40.0632,-76.7183,11;SD,Kingsbury,44.3691,-97.7206,0;TN,Coffee,35.4817,-86.0886,14;TX,Harris,29.7183,-95.2619,0;TX,Red River,33.8426,-95.1625,0;VA,Chesterfield,37.4856,-77.5344,12;VA,Richmond,37.5210,-77.4441,0;VT,Bennington,43.1637,-73.0723,10;WA,Kitsap,47.5559,-122.5449,11;WI,Green Lake,43.6905,-89.0484,0
+Manchester|AL,Marshall,34.4112,-86.3483,0;AL,Walker,33.9065,-87.3014,0;CA,Mendocino,38.9702,-123.6881,11;CT,Capitol,41.7759,-72.5215,13;GA,Meriwether,32.8599,-84.6199,12;IA,Delaware,42.4842,-91.4554,12;IL,Scott,39.5423,-90.3323,8;IN,Dearborn,39.1517,-85.0122,10;IN,Montgomery,40.0978,-86.9042,0;KS,Dickinson,39.0947,-97.3247,6;KY,Clay,37.1537,-83.7619,10;LA,Calcasieu,30.1944,-93.0971,0;MD,Carroll,39.6612,-76.8850,12;ME,Kennebec,44.3245,-69.8603,0;MI,Washtenaw,42.1503,-84.0377,11;MN,Freeborn,43.7255,-93.4519,6;MO,St. Louis,38.5970,-90.5093,14;MT,Cascade,47.5408,-111.4622,0;NC,Cumberland,35.1927,-78.9864,0;NC,Mecklenburg,35.2082,-80.6745,0;NH,Hillsborough,42.9956,-71.4548,17;NM,Lincoln,33.7115,-105.7536,x;NY,Ontario,42.9698,-77.2303,11;OH,Adams,38.6881,-83.6094,11;OH,Summit,40.9370,-81.5693,0;OK,Grant,36.9939,-98.0376,7;PA,Allegheny,40.4551,-80.0198,0;PA,York,40.0632,-76.7183,11;SD,Kingsbury,44.3691,-97.7206,0;TN,Coffee,35.4817,-86.0886,14;TX,Harris,29.7183,-95.2619,0;TX,Red River,33.8426,-95.1625,0;VA,Chesterfield,37.4856,-77.5344,12;VA,Richmond,37.5210,-77.4441,0;VT,Bennington,43.1637,-73.0723,10;WA,Kitsap,47.5559,-122.5449,11;WI,Green Lake,43.6905,-89.0484,0;PA,Allegheny,40.4542,-80.0246,z9
 Manchester Beach|PA,Erie,42.0773,-80.2370,0
 Manchester Bridge|NY,Dutchess,41.6845,-73.8660,0
 Manchester Center|NY,Ontario,42.9759,-77.1800,0;VT,Bennington,43.1770,-73.0570,12
@@ -757,7 +757,7 @@ Mannboro|VA,Amelia,37.2515,-77.8233,0
 Mannford|OK,Creek,36.1334,-96.3545,12
 Mannheim|LA,West Feliciana,30.7085,-91.3140,x
 Mannhurst Oak Manors|FL,Hillsborough,27.8073,-82.1419,0
-Manning|AR,Dallas,34.0212,-92.7929,0;FL,Baker,30.1752,-82.1746,0;GA,Laurens,32.6152,-82.7721,x;IA,Carroll,41.9092,-95.0650,10;KS,Scott,38.5553,-100.7235,0;LA,Bienville,32.2627,-93.3527,x;MI,Cheboygan,45.5150,-84.3511,0;ND,Dunn,47.2300,-102.7702,9;NY,Orleans,43.1989,-78.0961,0;OR,Washington,45.6648,-123.1637,0;SC,Clarendon,33.6952,-80.2109,12;TX,Angelina,31.1388,-94.5363,0;VA,Suffolk (city),36.7052,-76.6483,0;WA,Whitman,46.9321,-117.4077,0
+Manning|AR,Dallas,34.0212,-92.7929,0;FL,Baker,30.1752,-82.1746,0;GA,Laurens,32.6152,-82.7721,x;IA,Carroll,41.9092,-95.0650,10;KS,Scott,38.5553,-100.7235,0;LA,Bienville,32.2627,-93.3527,x;MI,Cheboygan,45.5150,-84.3511,0;ND,Dunn,47.2300,-102.7702,9;NY,Orleans,43.1989,-78.0961,0;OR,Washington,45.6648,-123.1637,0;SC,Clarendon,33.6952,-80.2109,12;TX,Angelina,31.1388,-94.5363,0;VA,Suffolk (city),36.7052,-76.6483,0;WA,Whitman,46.9321,-117.4077,0;SC,Clarendon,33.6955,-80.2099,z9
 Manning Acres|SC,Spartanburg,34.9201,-82.1854,0
 Manning Crossing|KY,Breckinridge,37.9959,-86.4811,0
 Manning Crossroads|SC,Dillon,34.4735,-79.4603,0
@@ -785,7 +785,7 @@ Mannville|FL,Putnam,29.6289,-81.8681,0
 Manny Corners|NY,Montgomery,42.9470,-74.1449,0
 Mano|MO,Barry,36.5770,-93.6977,0
 Manoa|PA,Delaware,39.9765,-75.3180,0
-Manokin|MD,Somerset,38.1154,-75.7558,0;MD,Wicomico,38.3823,-75.6177,0
+Manokin|MD,Somerset,38.1154,-75.7558,0;MD,Wicomico,38.3823,-75.6177,0;MD,Somerset,38.1546,-75.7892,z9
 Manomet|MA,Plymouth,41.9187,-70.5661,0
 Manomet Beach|MA,Plymouth,41.8923,-70.5342,0
 Manomet Bluffs|MA,Plymouth,41.9126,-70.5481,0
@@ -1180,7 +1180,7 @@ Marian Meadows|UT,Salt Lake,40.6636,-111.9427,0
 Marian Place|CA,Tehama,40.3099,-121.8214,0
 Mariana Ranchos|CA,San Bernardino,34.4242,-117.1967,0
 Mariandale|NY,Westchester,41.1745,-73.8671,0
-Marianna|AR,Lee,34.7737,-90.7576,12;FL,Jackson,30.7744,-85.2269,13;GA,Camden,30.8097,-81.5345,x;MS,Marshall,34.7176,-89.5990,0;PA,Washington,40.0248,-80.1001,9;WV,Wyoming,37.6004,-81.6112,0;FL,Jackson,30.7797,-85.2245,z9
+Marianna|AR,Lee,34.7737,-90.7576,12;FL,Jackson,30.7744,-85.2269,13;GA,Camden,30.8097,-81.5345,x;MS,Marshall,34.7176,-89.5990,0;PA,Washington,40.0248,-80.1001,9;WV,Wyoming,37.6004,-81.6112,0;FL,Jackson,30.7797,-85.2245,z9;PA,Washington,40.0227,-80.0977,z9
 Marianne|PA,Clarion,41.2465,-79.4289,10
 Mariannes Corner|NJ,Hunterdon,40.6532,-74.9121,0
 Mariano|CO,Montezuma,37.1794,-108.8734,0
@@ -1207,7 +1207,7 @@ Marienette|MS,DeSoto,34.8720,-90.2182,0
 Marienthal|KS,Wichita,38.4875,-101.2129,10
 Marienville|PA,Forest,41.4690,-79.1231,12
 Maries County|MO,,38.162,-91.925,c
-Marietta|AL,Escambia,31.1410,-86.7772,0;AL,Walker,33.7007,-87.3939,0;FL,Duval,30.3191,-81.7832,0;FL,Hillsborough,27.9861,-82.4522,0;GA,Cobb,33.9526,-84.5499,16;IA,Marshall,42.0830,-93.0005,0;IL,Fulton,40.5012,-90.3926,7;IN,Shelby,39.4414,-85.8839,8;KS,Marshall,39.9431,-96.6086,0;MN,Lac qui Parle,45.0083,-96.4176,7;MS,Prentiss,34.5020,-88.4689,8;NC,Robeson,34.3688,-79.1223,7;NV,Mineral,38.2433,-118.3387,0;NY,Onondaga,42.9090,-76.3235,0;OH,Washington,39.4154,-81.4548,14;OK,Adair,35.8434,-94.6580,10;OK,Love,33.9370,-97.1167,11;PA,Lancaster,40.0570,-76.5522,12;SC,Greenville,35.0210,-82.5015,0;SD,Fall River,43.3919,-103.9194,0;TX,Cass,33.1735,-94.5424,7;WA,Whatcom,48.7871,-122.5805,0
+Marietta|AL,Escambia,31.1410,-86.7772,0;AL,Walker,33.7007,-87.3939,0;FL,Duval,30.3191,-81.7832,0;FL,Hillsborough,27.9861,-82.4522,0;GA,Cobb,33.9526,-84.5499,16;IA,Marshall,42.0830,-93.0005,0;IL,Fulton,40.5012,-90.3926,7;IN,Shelby,39.4414,-85.8839,8;KS,Marshall,39.9431,-96.6086,0;MN,Lac qui Parle,45.0083,-96.4176,7;MS,Prentiss,34.5020,-88.4689,8;NC,Robeson,34.3688,-79.1223,7;NV,Mineral,38.2433,-118.3387,0;NY,Onondaga,42.9090,-76.3235,0;OH,Washington,39.4154,-81.4548,14;OK,Adair,35.8434,-94.6580,10;OK,Love,33.9370,-97.1167,11;PA,Lancaster,40.0570,-76.5522,12;SC,Greenville,35.0210,-82.5015,0;SD,Fall River,43.3919,-103.9194,0;TX,Cass,33.1735,-94.5424,7;WA,Whatcom,48.7871,-122.5805,0;PA,Lancaster,40.0563,-76.5574,z9
 Marietta Place Homes|GA,Cobb,33.9423,-84.5338,x
 Marietta-Alderwood|WA,Whatcom,48.7881,-122.5552,12
 Marieville|RI,Providence,41.8684,-71.4339,0
@@ -1229,7 +1229,7 @@ Marina Travel Park|CA,Shasta,40.5753,-122.3706,0
 Marina Villa|MO,St. Louis (city),38.5874,-90.2206,0
 Marina Village|CA,El Dorado,38.7152,-121.0894,0;FL,Hillsborough,27.7815,-82.4218,0
 Marina del Rey|CA,Los Angeles,33.9803,-118.4517,9
-Marine|IL,Madison,38.7864,-89.7776,10;WV,McDowell,37.4629,-81.6307,0
+Marine|IL,Madison,38.7864,-89.7776,10;WV,McDowell,37.4629,-81.6307,0;TX,Tarrant,32.7777,-97.3465,z9
 Marine City|MI,St. Clair,42.7195,-82.4921,12
 Marine Drive|WA,Kitsap,47.5887,-122.6751,0
 Marine Manor|FL,Hillsborough,27.9257,-82.4859,0
@@ -1254,7 +1254,7 @@ Maring Manor|MD,Carroll,39.5968,-77.0664,0
 Maringouin|LA,Iberville,30.4913,-91.5196,10
 Marinwood|CA,Marin,38.0383,-122.5378,0
 Mario Olga Colonia|TX,Duval,27.6073,-98.4153,0
-Marion|AL,Perry,32.6324,-87.3192,11;AR,Crittenden,35.2145,-90.1965,14;CT,Capitol,41.5637,-72.9257,0;FL,Hamilton,30.4413,-82.9465,0;GA,Fayette,33.4246,-84.4455,0;GA,Gilmer,34.6359,-84.2596,0;GA,Twiggs,32.6624,-83.4371,0;IA,Linn,42.0342,-91.5977,15;ID,Cassia,42.2866,-113.9111,0;IL,Edwards,38.5512,-88.1084,0;IL,Williamson,37.7306,-88.9331,14;IN,Grant,40.5584,-85.6591,15;IN,Shelby,39.5917,-85.7550,8;KS,Marion,38.3483,-97.0172,11;KY,Crittenden,37.3328,-88.0811,11;LA,Union,32.9015,-92.2421,9;MA,Plymouth,41.7001,-70.7628,0;MD,Somerset,38.0393,-75.7708,0;ME,Washington,44.8784,-67.3169,0;MI,Osceola,44.1025,-85.1470,10;MN,Olmsted,43.9436,-92.3482,10;MO,Cole,38.6909,-92.3663,0;MS,Lauderdale,32.4174,-88.6478,11;MT,Flathead,48.1055,-114.6632,13;NC,McDowell,35.6840,-82.0093,13;ND,LaMoure,46.6072,-98.3323,7;NE,Red Willow,40.0158,-100.4804,0;NJ,Hudson,40.7354,-74.0740,0;NY,Wayne,43.1434,-77.1891,11;OH,Marion,40.5887,-83.1285,15;OR,Marion,44.7490,-122.9423,10;PA,Franklin,39.8573,-77.6953,10;SC,Marion,34.1782,-79.4006,13;SD,Turner,43.4230,-97.2606,10;TN,Claiborne,36.5404,-83.9271,0;TN,Montgomery,36.3287,-87.4339,0;TX,Guadalupe,29.5713,-98.1403,10;UT,Summit,40.6775,-111.2810,12;VA,Smyth,36.8348,-81.5148,12;WI,Waupaca,44.6708,-88.8893,10;WV,Wetzel,39.6756,-80.7715,0;VA,Smyth,36.8317,-81.5225,z9
+Marion|AL,Perry,32.6324,-87.3192,11;AR,Crittenden,35.2145,-90.1965,14;CT,Capitol,41.5637,-72.9257,0;FL,Hamilton,30.4413,-82.9465,0;GA,Fayette,33.4246,-84.4455,0;GA,Gilmer,34.6359,-84.2596,0;GA,Twiggs,32.6624,-83.4371,0;IA,Linn,42.0342,-91.5977,15;ID,Cassia,42.2866,-113.9111,0;IL,Edwards,38.5512,-88.1084,0;IL,Williamson,37.7306,-88.9331,14;IN,Grant,40.5584,-85.6591,15;IN,Shelby,39.5917,-85.7550,8;KS,Marion,38.3483,-97.0172,11;KY,Crittenden,37.3328,-88.0811,11;LA,Union,32.9015,-92.2421,9;MA,Plymouth,41.7001,-70.7628,0;MD,Somerset,38.0393,-75.7708,0;ME,Washington,44.8784,-67.3169,0;MI,Osceola,44.1025,-85.1470,10;MN,Olmsted,43.9436,-92.3482,10;MO,Cole,38.6909,-92.3663,0;MS,Lauderdale,32.4174,-88.6478,11;MT,Flathead,48.1055,-114.6632,13;NC,McDowell,35.6840,-82.0093,13;ND,LaMoure,46.6072,-98.3323,7;NE,Red Willow,40.0158,-100.4804,0;NJ,Hudson,40.7354,-74.0740,0;NY,Wayne,43.1434,-77.1891,11;OH,Marion,40.5887,-83.1285,15;OR,Marion,44.7490,-122.9423,10;PA,Franklin,39.8573,-77.6953,10;SC,Marion,34.1782,-79.4006,13;SD,Turner,43.4230,-97.2606,10;TN,Claiborne,36.5404,-83.9271,0;TN,Montgomery,36.3287,-87.4339,0;TX,Guadalupe,29.5713,-98.1403,10;UT,Summit,40.6775,-111.2810,12;VA,Smyth,36.8348,-81.5148,12;WI,Waupaca,44.6708,-88.8893,10;WV,Wetzel,39.6756,-80.7715,0;VA,Smyth,36.8317,-81.5225,z9;SC,Marion,34.1781,-79.3978,z9
 Marion Center|MA,Plymouth,41.6966,-70.7555,9;PA,Indiana,40.7701,-79.0500,9
 Marion City|MO,Marion,39.8267,-91.4143,x
 Marion County|AL,,34.137,-87.887,c;AR,,36.268,-92.684,c;FL,,29.210,-82.057,c;GA,,32.354,-84.525,c;IA,,41.334,-93.099,c;IL,,38.650,-88.919,c;IN,,39.782,-86.138,c;KS,,38.359,-97.097,c;KY,,37.553,-85.270,c;MO,,39.806,-91.622,c;MS,,31.231,-89.822,c;OH,,40.587,-83.161,c;OR,,44.903,-122.585,c;SC,,34.080,-79.363,c;TN,,35.129,-85.622,c;TX,,32.798,-94.357,c;WV,,39.510,-80.243,c
@@ -1311,7 +1311,7 @@ Markle|IN,Huntington,40.8246,-85.3388,10;OH,Jefferson,40.4501,-80.6173,0;PA,West
 Marklee Village|CA,Alpine,38.6896,-119.7982,0
 Markleeville|CA,Alpine,38.6949,-119.7802,12
 Markles|IN,Vigo,39.5270,-87.3520,0
-Marklesburg|PA,Huntingdon,40.3831,-78.1731,8
+Marklesburg|PA,Huntingdon,40.3831,-78.1731,8;PA,Huntingdon,40.3826,-78.1725,z9
 Markleton|PA,Somerset,39.8606,-79.2270,0
 Markleville|IN,Madison,39.9778,-85.6147,9
 Markley|OH,Madison,39.9326,-83.5152,x;TX,Young,33.3584,-98.4481,0
@@ -1494,7 +1494,7 @@ Marshallberg|NC,Carteret,34.7279,-76.5158,9
 Marshalls|NY,Steuben,42.4117,-77.3450,0
 Marshalls Corner|MD,Charles,38.5496,-77.0391,0;NJ,Mercer,40.3615,-74.7960,0
 Marshalls Creek|PA,Monroe,41.0432,-75.1274,0
-Marshallton|DE,New Castle,39.7257,-75.6541,0;PA,Chester,39.9498,-75.6802,8;PA,Northumberland,40.7868,-76.5394,9
+Marshallton|DE,New Castle,39.7257,-75.6541,0;PA,Chester,39.9498,-75.6802,8;PA,Northumberland,40.7868,-76.5394,9;PA,Chester,39.9503,-75.6767,z9
 Marshallton Green|DE,New Castle,39.7293,-75.6385,0
 Marshallton Heights II|DE,New Castle,39.7246,-75.6385,0
 Marshalltown|IA,Marshall,42.0494,-92.9080,15;NJ,Salem,39.6376,-75.4533,0;SD,Clay,42.9403,-96.9045,x;VA,Craig,37.5382,-80.0598,0
@@ -1548,7 +1548,7 @@ Marthatown|WV,Boone,37.9346,-81.6976,0
 Marthaville|LA,Natchitoches,31.7388,-93.3966,10
 Martic Forge|PA,Lancaster,39.9054,-76.3275,0
 Marticville|PA,Lancaster,39.9265,-76.3069,0
-Martin|AL,Dallas,32.3129,-87.3061,0;AR,Benton,36.1834,-94.4472,0;FL,Hillsborough,27.9735,-82.2414,0;FL,Marion,29.2939,-82.1904,0;GA,Stephens,34.4870,-83.1849,8;ID,Butte,43.5188,-113.5672,0;IL,Mercer,41.1473,-90.6371,x;IN,Vanderburgh,38.1245,-87.6736,0;KY,Floyd,37.5729,-82.7527,9;LA,Plaquemines,29.5635,-89.7737,0;LA,Red River,32.0854,-93.2202,9;MD,Frederick,39.3779,-77.3080,0;ME,Knox,43.9706,-69.3589,0;MI,Allegan,42.5370,-85.6417,9;MS,Lauderdale,32.5496,-88.8451,0;MS,Pike,31.1857,-90.3790,0;MT,Garfield,46.9078,-107.7457,x;NC,Wilkes,36.2024,-80.9842,x;ND,Sheridan,47.8267,-100.1151,6;NE,Keith,41.2561,-101.6910,8;NH,Merrimack,43.0434,-71.4542,0;NV,Washoe,39.6041,-119.8719,0;NY,Monroe,43.0259,-77.7053,0;OH,Ottawa,41.5575,-83.3366,0;OK,Muskogee,35.5665,-95.3108,0;PA,Fayette,39.8065,-79.9098,0;PA,York,39.8882,-76.8405,0;SC,Allendale,33.0690,-81.4765,0;SD,Bennett,43.1725,-101.7326,10;TN,Weakley,36.3434,-88.8503,13;TX,Angelina,31.0466,-94.4005,0;UT,Carbon,39.7019,-110.8682,0;WA,Kittitas,47.2807,-121.3179,0;WV,Grant,39.2243,-79.0889,0
+Martin|AL,Dallas,32.3129,-87.3061,0;AR,Benton,36.1834,-94.4472,0;FL,Hillsborough,27.9735,-82.2414,0;FL,Marion,29.2939,-82.1904,0;GA,Stephens,34.4870,-83.1849,8;ID,Butte,43.5188,-113.5672,0;IL,Mercer,41.1473,-90.6371,x;IN,Vanderburgh,38.1245,-87.6736,0;KY,Floyd,37.5729,-82.7527,9;LA,Plaquemines,29.5635,-89.7737,0;LA,Red River,32.0854,-93.2202,9;MD,Frederick,39.3779,-77.3080,0;ME,Knox,43.9706,-69.3589,0;MI,Allegan,42.5370,-85.6417,9;MS,Lauderdale,32.5496,-88.8451,0;MS,Pike,31.1857,-90.3790,0;MT,Garfield,46.9078,-107.7457,x;NC,Wilkes,36.2024,-80.9842,x;ND,Sheridan,47.8267,-100.1151,6;NE,Keith,41.2561,-101.6910,8;NH,Merrimack,43.0434,-71.4542,0;NV,Washoe,39.6041,-119.8719,0;NY,Monroe,43.0259,-77.7053,0;OH,Ottawa,41.5575,-83.3366,0;OK,Muskogee,35.5665,-95.3108,0;PA,Fayette,39.8065,-79.9098,0;PA,York,39.8882,-76.8405,0;SC,Allendale,33.0690,-81.4765,0;SD,Bennett,43.1725,-101.7326,10;TN,Weakley,36.3434,-88.8503,13;TX,Angelina,31.0466,-94.4005,0;UT,Carbon,39.7019,-110.8682,0;WA,Kittitas,47.2807,-121.3179,0;WV,Grant,39.2243,-79.0889,0;GA,Stephens,34.4862,-83.1851,z9
 Martin Bluff|MS,Jackson,30.4569,-88.6395,0
 Martin Box|AR,Searcy,35.9426,-92.6124,0
 Martin City|MO,Jackson,38.8861,-94.5902,0;MT,Flathead,48.3916,-114.0382,10
@@ -1742,7 +1742,7 @@ Mashville|AL,Butler,31.8032,-86.5411,0
 Masingale|AL,Etowah,33.9668,-85.9722,x
 Maskell|NE,Dixon,42.6900,-96.9825,6
 Maskells Mill|NJ,Salem,39.4865,-75.4010,0
-Mason|AR,Cleveland,33.7787,-92.1993,x;FL,Columbia,30.0400,-82.5979,0;GA,Heard,33.2660,-85.2611,0;IL,Effingham,38.9531,-88.6237,8;IL,Union,37.5237,-89.2543,0;KY,Grant,38.5762,-84.5852,0;KY,Magoffin,37.7206,-83.0499,0;LA,Franklin,32.0696,-91.8871,0;LA,Tangipahoa,30.5446,-90.4954,x;MI,Houghton,47.1410,-88.4657,0;MI,Ingham,42.5792,-84.4436,13;ND,Cass,47.0736,-97.3290,0;NH,Hillsborough,42.7437,-71.7690,0;NV,Lyon,38.9499,-119.1902,0;OH,Warren,39.3601,-84.3099,15;OK,Okfuskee,35.5662,-96.3522,0;PA,Venango,41.4737,-79.8470,0;TN,Tipton,35.4118,-89.5329,10;TX,Mason,30.7488,-99.2306,11;TX,Sabine,31.2457,-93.7688,0;VA,Sussex,36.7596,-77.3853,0;WI,Bayfield,46.4352,-91.0599,7;WV,Mason,39.0217,-82.0290,10
+Mason|AR,Cleveland,33.7787,-92.1993,x;FL,Columbia,30.0400,-82.5979,0;GA,Heard,33.2660,-85.2611,0;IL,Effingham,38.9531,-88.6237,8;IL,Union,37.5237,-89.2543,0;KY,Grant,38.5762,-84.5852,0;KY,Magoffin,37.7206,-83.0499,0;LA,Franklin,32.0696,-91.8871,0;LA,Tangipahoa,30.5446,-90.4954,x;MI,Houghton,47.1410,-88.4657,0;MI,Ingham,42.5792,-84.4436,13;ND,Cass,47.0736,-97.3290,0;NH,Hillsborough,42.7437,-71.7690,0;NV,Lyon,38.9499,-119.1902,0;OH,Warren,39.3601,-84.3099,15;OK,Okfuskee,35.5662,-96.3522,0;PA,Venango,41.4737,-79.8470,0;TN,Tipton,35.4118,-89.5329,10;TX,Mason,30.7488,-99.2306,11;TX,Sabine,31.2457,-93.7688,0;VA,Sussex,36.7596,-77.3853,0;WI,Bayfield,46.4352,-91.0599,7;WV,Mason,39.0217,-82.0290,10;TX,Mason,30.7491,-99.2245,z9
 Mason City|AL,Jefferson,33.4682,-86.8497,0;IA,Cerro Gordo,43.1536,-93.2010,15;IL,Mason,40.2023,-89.6982,11;NE,Custer,41.2231,-99.3004,7;WA,Okanogan,47.9513,-118.9678,x;WA,Okanogan,47.9665,-118.9678,0
 Mason City Junction|IA,Cerro Gordo,43.1186,-93.1891,0
 Mason Corner|CO,Weld,40.4669,-104.7019,0
@@ -2022,7 +2022,7 @@ Maxcy Quarters|FL,Polk,27.7150,-81.5462,0
 Maxdale|TX,Bell,30.9899,-97.8356,0
 Maxey|AR,Chicot,33.4532,-91.3334,x;MO,Buchanan,39.6725,-94.8230,0;TN,Dyer,36.1331,-89.3165,0;TX,Lamar,33.7034,-95.7514,0
 Maxey Town|TX,San Augustine,31.4435,-94.1227,0
-Maxeys|GA,Oglethorpe,33.7543,-83.1735,8
+Maxeys|GA,Oglethorpe,33.7543,-83.1735,8;GA,Oglethorpe,33.7538,-83.1747,z9
 Maxeyville|CO,Rio Grande,37.6181,-106.1495,0
 Maxfield|UT,Salt Lake,40.5744,-111.9372,0
 Maxfields Corner|RI,Bristol,41.7357,-71.2700,0
@@ -2096,7 +2096,7 @@ Mayes Addition Colonia|TX,Jim Wells,27.7364,-98.0892,0
 Mayes County|OK,,36.302,-95.231,c
 Mayes Crossroad|AL,Etowah,34.0184,-85.8350,0
 Mayesburg|MO,Bates,38.4025,-94.0861,0
-Mayesville|SC,Sumter,33.9877,-80.2081,9
+Mayesville|SC,Sumter,33.9877,-80.2081,9;SC,Sumter,33.9863,-80.2112,z9
 Mayetta|KS,Jackson,39.3389,-95.7225,8;NJ,Ocean,39.6779,-74.2729,0
 Mayfair|AL,Jefferson,33.4718,-86.7933,0;AL,Madison,34.7120,-86.5864,0;AL,Montgomery,32.3710,-86.2536,0;AL,Tuscaloosa,33.1932,-87.4875,0;CA,Fresno,36.7693,-119.7613,8;CA,Kern,35.3363,-118.9143,0;DE,Kent,39.1334,-75.5371,0;GA,Chatham,31.9930,-81.0943,0;GA,Dougherty,31.5780,-84.0916,0;GA,Fulton,33.8079,-84.3660,0;GA,Richmond,33.4071,-82.0407,0;IL,Cook,41.9681,-87.7378,0;IL,Tazewell,40.6150,-89.4079,0;MD,Baltimore,39.4448,-76.6516,0;MD,Prince George's,39.0882,-76.8869,0;MS,Hinds,32.2190,-90.2473,0;NC,Cumberland,35.0571,-78.9900,0;NC,Mecklenburg,35.1771,-80.8101,0;NY,Schenectady,42.8720,-73.9318,0;PA,Northumberland,40.8504,-76.6302,0;PA,Philadelphia,40.0337,-75.0341,0;SC,Florence,34.1693,-79.8084,0;TX,Harris,29.6877,-95.3197,0;UT,Weber,41.2258,-111.9458,0
 Mayfair East|OH,Summit,40.9705,-81.4415,0
@@ -2106,7 +2106,7 @@ Mayfair Park|LA,East Baton Rouge,30.3799,-91.1084,0;OH,Franklin,39.8668,-83.0907
 Mayfair Park North|LA,East Baton Rouge,30.3857,-91.1070,0
 Mayfair Place|VA,Henrico,37.5713,-77.3872,0
 Mayfair-Parkside|DC,District of Columbia,38.9015,-76.9497,0
-Mayfield|AR,Washington,36.1337,-93.9441,0;CA,Santa Clara,37.4263,-122.1422,0;DE,New Castle,39.7973,-75.5080,0;GA,Hancock,33.3551,-82.8007,0;ID,Elmore,43.4179,-115.9015,0;IN,Delaware,40.1950,-85.3500,0;KS,Sumner,37.2584,-97.5448,6;KY,Graves,36.7417,-88.6367,13;MD,Anne Arundel,39.0959,-76.6966,0;MD,Howard,39.2937,-76.9183,0;MI,Grand Traverse,44.6261,-85.5287,0;MO,Bollinger,37.4542,-89.9493,0;NC,Caldwell,35.8187,-81.4815,0;NC,Rockingham,36.5112,-79.5667,0;NY,Fulton,43.1045,-74.2649,10;OH,Butler,39.4948,-84.3727,0;OH,Cuyahoga,41.5520,-81.4393,12;OK,Beckham,35.3389,-99.8768,0;PA,Lackawanna,41.5381,-75.5360,11;PA,Westmoreland,40.1362,-79.5978,0;SC,Greenville,35.0187,-82.5721,x;SD,Yankton,43.0825,-97.3187,0;TN,Jackson,36.2814,-85.6219,x;TX,Hale,34.1079,-101.9896,0;TX,Hill,32.0965,-97.1942,0;UT,Salt Lake,40.5863,-111.8752,0;UT,Sanpete,39.1141,-111.7108,9;VA,Fredericksburg (city),38.2857,-77.4558,0;VA,Lynchburg (city),37.3846,-79.2345,0;WA,Lewis,46.5087,-122.5693,0;WI,Washington,43.3292,-88.1968,0
+Mayfield|AR,Washington,36.1337,-93.9441,0;CA,Santa Clara,37.4263,-122.1422,0;DE,New Castle,39.7973,-75.5080,0;GA,Hancock,33.3551,-82.8007,0;ID,Elmore,43.4179,-115.9015,0;IN,Delaware,40.1950,-85.3500,0;KS,Sumner,37.2584,-97.5448,6;KY,Graves,36.7417,-88.6367,13;MD,Anne Arundel,39.0959,-76.6966,0;MD,Howard,39.2937,-76.9183,0;MI,Grand Traverse,44.6261,-85.5287,0;MO,Bollinger,37.4542,-89.9493,0;NC,Caldwell,35.8187,-81.4815,0;NC,Rockingham,36.5112,-79.5667,0;NY,Fulton,43.1045,-74.2649,10;OH,Butler,39.4948,-84.3727,0;OH,Cuyahoga,41.5520,-81.4393,12;OK,Beckham,35.3389,-99.8768,0;PA,Lackawanna,41.5381,-75.5360,11;PA,Westmoreland,40.1362,-79.5978,0;SC,Greenville,35.0187,-82.5721,x;SD,Yankton,43.0825,-97.3187,0;TN,Jackson,36.2814,-85.6219,x;TX,Hale,34.1079,-101.9896,0;TX,Hill,32.0965,-97.1942,0;UT,Salt Lake,40.5863,-111.8752,0;UT,Sanpete,39.1141,-111.7108,9;VA,Fredericksburg (city),38.2857,-77.4558,0;VA,Lynchburg (city),37.3846,-79.2345,0;WA,Lewis,46.5087,-122.5693,0;WI,Washington,43.3292,-88.1968,0;MD,Baltimore (city),39.3303,-76.5798,z9
 Mayfield Acres|SC,Kershaw,34.2168,-80.6826,0
 Mayfield Colony|SD,Clark,44.6952,-97.5772,7
 Mayfield Corner|ME,Somerset,45.1037,-69.6931,0
@@ -2180,7 +2180,7 @@ Maysfield|TX,Milam,30.8971,-96.8511,0
 Maysie|GA,Jeff Davis,31.8657,-82.5379,x
 Maysland|FL,Madison,30.5963,-83.5724,0
 Mayson Crossroads|SC,Edgefield,33.9365,-82.1218,0
-Maysville|AL,Madison,34.7698,-86.4303,0;AR,Benton,36.4037,-94.6019,11;AR,Craighead,35.9290,-90.4818,x;CO,Chaffee,38.5386,-106.1903,13;GA,Banks,34.2529,-83.5616,11;GA,Columbia,33.5232,-82.1168,x;IA,Scott,41.6486,-90.7168,7;IL,Clay,38.6778,-88.3542,0;IL,Pike,39.7075,-90.7993,0;IN,Daviess,38.6478,-87.2283,0;KY,Mason,38.6412,-83.7444,13;ME,Aroostook,46.7781,-67.9697,0;MO,DeKalb,39.8892,-94.3619,10;NC,Jones,34.9049,-77.2313,10;NV,Lander,40.4066,-116.8270,x;OH,Allen,40.7326,-83.8799,0;OH,Coshocton,40.1542,-81.7999,0;OH,Hocking,39.5498,-82.3210,0;OH,Muskingum,39.8962,-82.0340,0;OH,Wayne,40.6973,-81.7926,0;OK,Garvin,34.8173,-97.4059,10;PA,Armstrong,40.5631,-79.4506,0;PA,Mercer,41.4045,-80.4526,0;SC,Chesterfield,34.8110,-80.1667,0;WV,Grant,39.1151,-79.1648,0
+Maysville|AL,Madison,34.7698,-86.4303,0;AR,Benton,36.4037,-94.6019,11;AR,Craighead,35.9290,-90.4818,x;CO,Chaffee,38.5386,-106.1903,13;GA,Banks,34.2529,-83.5616,11;GA,Columbia,33.5232,-82.1168,x;IA,Scott,41.6486,-90.7168,7;IL,Clay,38.6778,-88.3542,0;IL,Pike,39.7075,-90.7993,0;IN,Daviess,38.6478,-87.2283,0;KY,Mason,38.6412,-83.7444,13;ME,Aroostook,46.7781,-67.9697,0;MO,DeKalb,39.8892,-94.3619,10;NC,Jones,34.9049,-77.2313,10;NV,Lander,40.4066,-116.8270,x;OH,Allen,40.7326,-83.8799,0;OH,Coshocton,40.1542,-81.7999,0;OH,Hocking,39.5498,-82.3210,0;OH,Muskingum,39.8962,-82.0340,0;OH,Wayne,40.6973,-81.7926,0;OK,Garvin,34.8173,-97.4059,10;PA,Armstrong,40.5631,-79.4506,0;PA,Mercer,41.4045,-80.4526,0;SC,Chesterfield,34.8110,-80.1667,0;WV,Grant,39.1151,-79.1648,0;GA,Banks,34.2549,-83.5631,z9
 Maysville Crossing|IN,Fountain,40.3309,-87.1472,0
 Mayton|AR,Miller,33.3765,-93.7360,0;MS,Rankin,32.1068,-89.7473,0;WV,Webster,38.6898,-80.2892,x
 Maytown|AL,Jefferson,33.5359,-86.9972,8;FL,Volusia,28.8072,-80.9601,0;IL,Lee,41.6284,-89.3679,0;KY,Floyd,37.5335,-82.8015,9;KY,Morgan,37.8490,-83.4719,0;PA,Lancaster,40.0754,-76.5822,11;PA,York,40.0998,-76.8725,0;VA,Wise,36.9379,-82.4621,0;WA,Thurston,46.8976,-122.9435,0
@@ -2320,3 +2320,16 @@ Manchester Residential and|VA,Richmond,37.5235,-77.4484,z9
 Manchester Trucking and|VA,Richmond,37.5144,-77.4335,z9
 Martha Jefferson|VA,Charlottesville (city),38.0352,-78.4699,z9
 Mawavi|VA,Prince William,38.5806,-77.4151,z9
+Mandeville Mills and Mill Village|GA,Carroll,33.5796,-85.0886,z9
+Martin Luther King Jr.|GA,Fulton,33.7552,-84.3722,z9
+Market Center|MD,Baltimore (city),39.2927,-76.6206,z9
+Manheim Borough|PA,Lancaster,40.1626,-76.3954,z9
+Marlborough Village|PA,Chester,39.9001,-75.7028,z9
+Mary Ann Furnace|PA,Berks,40.4847,-75.6481,z9
+Marion Street Area|SC,York,34.9204,-81.0284,z9
+Magoffin|TX,El Paso,31.7624,-106.4773,z9
+Main Street/Market Square|TX,Harris,29.7632,-95.3612,z9
+Main and Military Plazas|TX,Bexar,29.4243,-98.4939,z9
+Manhattan Heights|TX,El Paso,31.7906,-106.4595,z9
+Martindale Central|TX,Caldwell,29.8412,-97.8448,z9
+Masonic Widows and Orphans Home|TX,Tarrant,32.7088,-97.2840,z9

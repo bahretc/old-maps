@@ -130,7 +130,7 @@ Irwin Manor|VA,Prince George,37.2788,-77.3533,0
 Irwindale|CA,Los Angeles,34.1070,-117.9353,11
 Irwins Crossroads|GA,Washington,32.8574,-82.8493,0
 Irwins Park|IL,Sangamon,39.6262,-89.7262,0
-Irwinton|GA,Wilkinson,32.8113,-83.1727,9
+Irwinton|GA,Wilkinson,32.8113,-83.1727,9;PA,Franklin,39.7926,-77.8488,z9
 Irwinton Shores|TN,Roane,35.7545,-84.6624,0
 Irwinville|GA,Irwin,31.6482,-83.3827,0
 Irvine Valley College|CA,Orange,33.6754,-117.7775,y14

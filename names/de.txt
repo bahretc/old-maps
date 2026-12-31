@@ -150,7 +150,7 @@ Deaf Smith County|TX,,34.966,-102.605,c
 Deakins Range|MD,Montgomery,39.0798,-77.3017,0
 Deakyneville|DE,New Castle,39.3693,-75.5444,0
 Deal|ID,Canyon,43.5066,-116.5415,0;NJ,Monmouth,40.2432,-74.0007,10;TX,Carson,35.5953,-101.5721,0
-Deal Island|MD,Somerset,38.1590,-75.9480,11
+Deal Island|MD,Somerset,38.1590,-75.9480,11;MD,Somerset,38.1609,-75.9467,z9
 Deal Park|NJ,Monmouth,40.2515,-74.0087,0
 Deale|MD,Anne Arundel,38.7765,-76.5552,12
 Deale Beach|MD,Anne Arundel,38.7821,-76.5383,0
@@ -685,7 +685,7 @@ Delridge|WA,King,47.5523,-122.3701,0
 Delrose|TX,Upshur,32.7857,-94.9560,0
 Delroy|PA,York,39.9715,-76.5736,0
 Delshire|DE,Kent,39.2079,-75.5624,0;OH,Hamilton,39.0885,-84.5951,9
-Delta|AL,Clay,33.4401,-85.6905,12;AR,Nevada,33.4718,-93.2849,0;CA,Los Angeles,33.9197,-118.3217,0;CA,Shasta,40.9443,-122.4247,0;CO,Delta,38.7422,-108.0690,13;FL,Palm Beach,26.8584,-80.2253,0;IA,Keokuk,41.3228,-92.3302,8;ID,Shoshone,47.6077,-115.9413,0;IL,Saline,37.6842,-88.7028,0;KY,Wayne,36.8645,-84.6572,0;LA,Madison,32.3257,-90.9270,8;MO,Cape Girardeau,37.1967,-89.7362,9;MS,Coahoma,34.4045,-90.5723,0;MS,Panola,34.4232,-90.1290,0;NC,Stokes,36.4746,-80.1012,0;NE,Otoe,40.5956,-96.0245,x;OH,Fulton,41.5737,-84.0052,12;PA,York,39.7270,-76.3266,9;SC,Union,34.5399,-81.5612,0;UT,Millard,39.3522,-112.5772,12;VA,Alexandria (city),38.8121,-77.0961,0;WA,Whatcom,48.9809,-122.5249,0;WI,Bayfield,46.4727,-91.2702,0;CA,San Joaquin,37.9956,-121.3176,y15,San Joaquin Delta College
+Delta|AL,Clay,33.4401,-85.6905,12;AR,Nevada,33.4718,-93.2849,0;CA,Los Angeles,33.9197,-118.3217,0;CA,Shasta,40.9443,-122.4247,0;CO,Delta,38.7422,-108.0690,13;FL,Palm Beach,26.8584,-80.2253,0;IA,Keokuk,41.3228,-92.3302,8;ID,Shoshone,47.6077,-115.9413,0;IL,Saline,37.6842,-88.7028,0;KY,Wayne,36.8645,-84.6572,0;LA,Madison,32.3257,-90.9270,8;MO,Cape Girardeau,37.1967,-89.7362,9;MS,Coahoma,34.4045,-90.5723,0;MS,Panola,34.4232,-90.1290,0;NC,Stokes,36.4746,-80.1012,0;NE,Otoe,40.5956,-96.0245,x;OH,Fulton,41.5737,-84.0052,12;PA,York,39.7270,-76.3266,9;SC,Union,34.5399,-81.5612,0;UT,Millard,39.3522,-112.5772,12;VA,Alexandria (city),38.8121,-77.0961,0;WA,Whatcom,48.9809,-122.5249,0;WI,Bayfield,46.4727,-91.2702,0;CA,San Joaquin,37.9956,-121.3176,y15,San Joaquin Delta College;PA,York,39.7256,-76.3289,z9
 Delta Center|MI,Eaton,42.7264,-84.6622,0
 Delta City|MS,Sharkey,33.0740,-90.7951,11
 Delta County|CO,,38.861,-107.863,c;MI,,45.792,-86.871,c;TX,,33.386,-95.672,c
@@ -725,7 +725,7 @@ Democrat|AR,St. Francis,35.0204,-90.4251,0;CA,Nevada,39.2832,-120.7794,x;ID,Owyh
 Democrat Crossing|TX,Brazos,30.8107,-96.1750,0
 Democrat Spring|IL,Jersey,39.0839,-90.4837,0
 Demopolis|AL,Marengo,32.5176,-87.8364,13
-Demorest|FL,Hillsborough,27.9904,-82.4476,0;GA,Habersham,34.5651,-83.5452,11
+Demorest|FL,Hillsborough,27.9904,-82.4476,0;GA,Habersham,34.5651,-83.5452,11;GA,Habersham,34.5652,-83.5451,z9
 Demory|TN,Campbell,36.3365,-84.0660,0
 Demplytown|KY,Oldham,38.3845,-85.4744,0
 Dempsey|AL,Franklin,34.4843,-87.9498,0;GA,Dodge,32.2466,-83.2374,0;ID,Bannock,42.6235,-111.9947,x;OK,Roger Mills,35.5175,-99.8229,0;WV,Fayette,38.0540,-81.1626,0
@@ -766,7 +766,7 @@ Denieville|AR,Independence,35.8042,-91.7238,x
 Denio|NV,Humboldt,41.9899,-118.6343,8
 Denio Junction|NV,Humboldt,41.9516,-118.6249,0
 Denis Place|FL,Hillsborough,27.9583,-82.4501,0
-Denison|IA,Crawford,42.0178,-95.3553,13;KS,Jackson,39.3917,-95.6280,7;PA,Westmoreland,40.2906,-79.4639,0;TX,Grayson,33.7557,-96.5367,15;WA,Spokane,47.9096,-117.4386,0
+Denison|IA,Crawford,42.0178,-95.3553,13;KS,Jackson,39.3917,-95.6280,7;PA,Westmoreland,40.2906,-79.4639,0;TX,Grayson,33.7557,-96.5367,15;WA,Spokane,47.9096,-117.4386,0;TX,Grayson,33.7528,-96.5396,z9
 Denison Corner|NY,Ontario,42.8359,-77.5728,0
 Denit Estates|MD,Montgomery,39.2054,-77.0258,0
 Denlow|MO,Douglas,36.9809,-92.3735,0
@@ -823,7 +823,7 @@ Dent County|MO,,37.607,-91.508,c
 Dent Ford|MO,Dent,37.7009,-91.4465,0
 Dent Terrace|LA,East Baton Rouge,30.3855,-91.1446,0
 Dentens|CA,Plumas,39.7727,-120.6122,x
-Denton|AL,Colbert,34.5856,-87.9639,x;AR,Lawrence,36.0953,-91.2079,0;AR,Scott,34.8368,-94.1910,0;GA,Jeff Davis,31.7227,-82.6938,8;ID,Bonner,48.2027,-116.2482,0;KS,Doniphan,39.7328,-95.2694,7;KY,Carter,38.2648,-82.8624,0;MD,Caroline,38.8846,-75.8272,12;MI,Wayne,42.2578,-83.5241,0;MO,Johnson,38.6133,-93.9291,0;MO,Pemiscot,36.0898,-89.8915,8;MS,Quitman,34.1462,-90.3126,0;MT,Fergus,47.3197,-109.9474,8;NC,Davidson,35.6335,-80.1159,11;NE,Lancaster,40.7378,-96.8445,8;NY,Orange,41.4048,-74.4038,0;OK,Stephens,34.6665,-98.1245,0;PA,Indiana,40.8270,-79.1823,0;TN,Cocke,35.8498,-83.1871,0;TX,Callahan,32.2587,-99.5395,0;TX,Denton,33.2148,-97.1331,17
+Denton|AL,Colbert,34.5856,-87.9639,x;AR,Lawrence,36.0953,-91.2079,0;AR,Scott,34.8368,-94.1910,0;GA,Jeff Davis,31.7227,-82.6938,8;ID,Bonner,48.2027,-116.2482,0;KS,Doniphan,39.7328,-95.2694,7;KY,Carter,38.2648,-82.8624,0;MD,Caroline,38.8846,-75.8272,12;MI,Wayne,42.2578,-83.5241,0;MO,Johnson,38.6133,-93.9291,0;MO,Pemiscot,36.0898,-89.8915,8;MS,Quitman,34.1462,-90.3126,0;MT,Fergus,47.3197,-109.9474,8;NC,Davidson,35.6335,-80.1159,11;NE,Lancaster,40.7378,-96.8445,8;NY,Orange,41.4048,-74.4038,0;OK,Stephens,34.6665,-98.1245,0;PA,Indiana,40.8270,-79.1823,0;TN,Cocke,35.8498,-83.1871,0;TX,Callahan,32.2587,-99.5395,0;TX,Denton,33.2148,-97.1331,17;MD,Caroline,38.8855,-75.8277,z9
 Denton Acres|AL,Houston,31.2741,-85.4283,0
 Denton County|TX,,33.206,-97.117,c
 Denton Crossroads|TN,Clay,36.5837,-85.6550,0
@@ -1094,7 +1094,7 @@ Deweese|NC,Cabarrus,35.4604,-80.7317,0;NE,Clay,40.3547,-98.1387,5
 Deweesville|TX,Karnes,28.9025,-98.1236,0
 Dewey|AL,Cherokee,34.3262,-85.5077,0;AR,Chicot,33.4743,-91.2426,0;AR,White,35.4212,-91.7582,0;AZ,Yavapai,34.5300,-112.2413,0;IA,Cass,41.1869,-94.7578,0;ID,Owyhee,43.0402,-116.7623,0;IL,Champaign,40.3189,-88.2820,6;IN,Vigo,39.5095,-87.3759,0;KY,Lyon,36.9988,-88.0098,x;MO,Polk,37.6675,-93.2655,x;MT,Beaverhead,45.7771,-112.8550,7;OH,Trumbull,41.4684,-80.5873,x;OK,Washington,36.7959,-95.9355,12;OR,Yamhill,45.3818,-123.0943,x;SD,Custer,43.5308,-104.0410,0;UT,Grand,38.8103,-109.3018,0;VA,Wise,37.0804,-82.6588,0;WA,Skagit,48.4251,-122.6085,0;WA,Whatcom,48.7932,-122.4296,0;WI,Douglas,46.5694,-92.2449,0
 Dewey Beach|DE,Sussex,38.6929,-75.0746,9
-Dewey City|GA,Thomas,30.8380,-83.9985,0
+Dewey City|GA,Thomas,30.8380,-83.9985,0;GA,Thomas,30.8411,-83.9971,z9
 Dewey Corner|PA,Lycoming,41.3281,-76.8222,0
 Dewey Corners|WI,Trempealeau,44.2505,-91.4735,0
 Dewey County|OK,,35.988,-99.008,c;SD,,45.157,-100.872,c
@@ -1157,4 +1157,12 @@ Degraffenried Park|NC,Craven,35.1081,-77.0604,z9
 Death Valley Scotty|CA,Inyo,37.0286,-117.3572,z9
 De Witt Park|NY,Tompkins,42.4417,-76.4978,z9
 Deveaux School|NY,Niagara,43.1200,-79.0598,z9
-Depot Square|VA,Washington,36.7077,-81.9802,z9
+Depot Square|VA,Washington,36.7077,-81.9802,z9;TX,Wichita,33.9161,-98.4908,z9
+Decatur Downtown|GA,DeKalb,33.7751,-84.2950,z9
+Decatur Heights|MD,Allegany,39.6583,-78.7557,z9
+Deutschtown|PA,Allegheny,40.4546,-80.0085,z9
+Dealey Plaza|TX,Dallas,32.7784,-96.8075,z9
+Deep Ellum|TX,Dallas,32.7836,-96.7788,z9
+Del Rio Cemeteries|TX,Val Verde,29.3621,-100.9171,z9
+Delwood Duplex|TX,Travis,30.2943,-97.7141,z9
+Denton County Courthouse Square|TX,Denton,33.2241,-97.1335,z9

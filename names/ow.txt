@@ -42,11 +42,11 @@ Owensboro|GA,Wilcox,31.8774,-83.4279,0;KY,Daviess,37.7742,-87.1133,16
 Owensburg|IN,Greene,38.9231,-86.7297,10
 Owensbyville|GA,Heard,33.1873,-85.0861,0
 Owensdale|PA,Fayette,40.0765,-79.6037,0
-Owensville|AR,Saline,34.6159,-92.8216,0;IN,Gibson,38.2720,-87.6878,10;MD,Calvert,38.7365,-76.6444,0;MO,Gasconade,38.3456,-91.5015,11;OH,Clermont,39.1226,-84.1358,10;OH,Scioto,38.8512,-83.0402,0;TX,Robertson,31.0730,-96.5194,0;VA,Albemarle,38.1012,-78.5750,0
+Owensville|AR,Saline,34.6159,-92.8216,0;IN,Gibson,38.2720,-87.6878,10;MD,Calvert,38.7365,-76.6444,0;MO,Gasconade,38.3456,-91.5015,11;OH,Clermont,39.1226,-84.1358,10;OH,Scioto,38.8512,-83.0402,0;TX,Robertson,31.0730,-96.5194,0;VA,Albemarle,38.1012,-78.5750,0;MD,Anne Arundel,38.8536,-76.5850,z9
 Owenton|AL,Jefferson,33.5148,-86.8555,0;KY,Owen,38.5365,-84.8419,11;VA,King and Queen,37.8837,-77.1003,0
 Owentown|TX,Smith,32.4357,-95.1958,0
 Owenyo|CA,Inyo,36.6783,-118.0443,0
-Owings|MD,Calvert,38.7176,-76.6013,11;SC,Laurens,34.6310,-82.1334,0;WV,Harrison,39.3795,-80.2590,0
+Owings|MD,Calvert,38.7176,-76.6013,11;SC,Laurens,34.6310,-82.1334,0;WV,Harrison,39.3795,-80.2590,0;SC,Laurens,34.6313,-82.1337,z9
 Owings Beach|MD,Anne Arundel,38.7726,-76.5544,0
 Owings Farm|MD,Calvert,38.7093,-76.5491,0
 Owings Hills|MD,Calvert,38.7146,-76.6041,0

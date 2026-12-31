@@ -41,7 +41,7 @@ Gadsden Place|SC,Dorchester,33.0268,-80.1926,0
 Gadston|TX,Lamar,33.4809,-95.5875,0
 Gadwall|CA,Merced,37.0216,-120.7649,x
 Gaffey Heights|KY,Hardin,37.8859,-85.9689,0
-Gaffney|PA,McKean,41.7565,-78.6059,0;SC,Cherokee,35.0718,-81.6498,14
+Gaffney|PA,McKean,41.7565,-78.6059,0;SC,Cherokee,35.0718,-81.6498,14;SC,Cherokee,35.0730,-81.6469,z9
 Gafford|TX,Hopkins,33.1646,-95.6950,0
 Gag Corner|ME,Cumberland,43.7423,-70.4531,0
 Gage|AL,Clay,33.2454,-86.0008,0;CA,Los Angeles,33.9753,-118.1267,0;KY,Ballard,36.9912,-88.8895,0;MT,Musselshell,46.4766,-108.3932,0;NC,Rutherford,35.4829,-82.1207,x;NM,Luna,32.2295,-108.0861,0;OH,Gallia,38.7962,-82.3977,0;OK,Ellis,36.3156,-99.7576,9;TX,Grayson,33.6751,-96.7581,0;WV,Barbour,38.9704,-79.9606,0
@@ -78,7 +78,7 @@ Gaines Mill|VA,Hanover,37.5876,-77.3014,0
 Gainesboro|TN,Jackson,36.3556,-85.6589,10;VA,Frederick,39.2784,-78.2592,0
 Gainesmore|TX,Matagorda,28.9178,-95.6911,0
 Gainestown|AL,Clarke,31.4454,-87.6933,0
-Gainesville|AL,Sumter,32.8210,-88.1589,7;AR,Greene,36.1648,-90.5107,0;FL,Alachua,29.6516,-82.3248,17;GA,Hall,34.2979,-83.8241,16;KY,Allen,36.8506,-86.1583,0;MO,Ozark,36.6031,-92.4282,10;MS,Hancock,30.3510,-89.6398,0;NY,Wyoming,42.6409,-78.1339,8;TN,Tipton,35.4134,-89.6092,0;TX,Cooke,33.6259,-97.1333,14;TX,Harrison,32.6165,-94.3194,0;TX,Llano,30.6777,-98.5214,0;VA,Prince William,38.7957,-77.6139,13
+Gainesville|AL,Sumter,32.8210,-88.1589,7;AR,Greene,36.1648,-90.5107,0;FL,Alachua,29.6516,-82.3248,17;GA,Hall,34.2979,-83.8241,16;KY,Allen,36.8506,-86.1583,0;MO,Ozark,36.6031,-92.4282,10;MS,Hancock,30.3510,-89.6398,0;NY,Wyoming,42.6409,-78.1339,8;TN,Tipton,35.4134,-89.6092,0;TX,Cooke,33.6259,-97.1333,14;TX,Harrison,32.6165,-94.3194,0;TX,Llano,30.6777,-98.5214,0;VA,Prince William,38.7957,-77.6139,13;GA,Hall,34.2993,-83.8267,z9
 Gainesville Mills|GA,Hall,34.2773,-83.8177,0
 Gainesway|KY,Fayette,37.9879,-84.4838,0
 Gainey Ranch|AZ,Maricopa,33.5712,-111.9174,0
@@ -134,7 +134,7 @@ Galilee Mission|NC,Washington,35.7932,-76.4002,0
 Galion|LA,Morehouse,32.8596,-91.7532,0;OH,Crawford,40.7337,-82.7899,13
 Galisteo|NM,Santa Fe,35.3956,-105.9464,11
 Galivan|CA,Orange,33.5695,-117.6739,0
-Galivants Ferry|SC,Horry,34.0563,-79.2464,0
+Galivants Ferry|SC,Horry,34.0563,-79.2464,0;SC,Horry,34.0512,-79.2426,z9
 Gall|LA,Iberia,29.9433,-91.8229,0;OH,Highland,39.0920,-83.4610,x
 Galla Rock|AR,Pope,35.1779,-92.9696,0
 Gallagher|IL,Richland,38.6345,-88.1673,0;PA,Clinton,41.2570,-77.4355,0;WV,Kanawha,38.1732,-81.4018,0
@@ -324,7 +324,7 @@ Garden Farms|CA,San Luis Obispo,35.4180,-120.6063,9;TN,Hamilton,35.1931,-85.1847
 Garden Grove|CA,Orange,33.7739,-117.9414,17;FL,Hernando,28.4803,-82.4351,9;FL,Hillsborough,28.1440,-82.4762,0;IA,Decatur,40.8272,-93.6072,7;OK,Pottawatomie,35.4195,-96.7711,0;UT,Davis,40.8469,-111.9105,0
 Garden Heights|GA,Liberty,31.8294,-81.6015,0;IL,Saline,37.7203,-88.5270,0
 Garden Hill|GA,Dougherty,31.5355,-84.1305,0;SC,Charleston,32.8135,-79.9562,0
-Garden Hills|GA,Clarke,33.9201,-83.3827,0;PA,Lancaster,40.0304,-76.3558,0
+Garden Hills|GA,Clarke,33.9201,-83.3827,0;PA,Lancaster,40.0304,-76.3558,0;GA,Fulton,33.8321,-84.3789,z9
 Garden Home|OR,Washington,45.4660,-122.7534,0
 Garden Home-Whitford|OR,Washington,45.4634,-122.7608,10
 Garden Homes|IL,Cook,41.7345,-87.6220,0;NC,Guilford,36.1093,-79.8381,0
@@ -458,7 +458,7 @@ Garrett County|MD,,39.529,-79.273,c
 Garrett Grove|AR,Lee,34.8007,-91.0829,0
 Garrett Heights|AL,Russell,32.4357,-84.9972,0;FL,Hillsborough,27.9718,-82.4612,0
 Garrett Hill|PA,Delaware,40.0271,-75.3374,0
-Garrett Park|MD,Montgomery,39.0382,-77.0930,10
+Garrett Park|MD,Montgomery,39.0382,-77.0930,10;MD,Montgomery,39.0359,-77.0943,z9
 Garrett Park Estates|MD,Montgomery,39.0371,-77.1028,0
 Garretta|GA,Laurens,32.4502,-82.9440,0
 Garrettford|PA,Delaware,39.9454,-75.2938,0
@@ -718,3 +718,5 @@ Gansevoort-Bellamy|NY,Oneida,43.2131,-75.4555,z9
 Garment Center|NY,New York,40.7548,-73.9894,z9
 Garrison Landing|NY,Putnam,41.3832,-73.9472,z9
 Galax Commericial|VA,Galax (city),36.6615,-80.9245,z9
+Gardenville-North Branch|PA,Bucks,40.3765,-75.1153,z9
+Garland Downtown|TX,Dallas,32.9127,-96.6377,z9

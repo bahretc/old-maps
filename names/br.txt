@@ -356,7 +356,7 @@ Brantwood Manor|MA,Plymouth,42.1634,-70.8617,0
 Branums Point|MO,Dunklin,36.0009,-90.1095,0
 Branyan|MS,Union,34.4515,-88.8012,0
 Branyon Heights|SC,Spartanburg,34.9279,-81.9409,0
-Braselton|GA,Jackson,34.1093,-83.7627,14
+Braselton|GA,Jackson,34.1093,-83.7627,14;GA,Jackson,34.1092,-83.7632,z9
 Brasfield|AR,Prairie,34.8329,-91.3807,0
 Brashear|MO,Adair,40.1489,-92.3791,8;TX,Hopkins,33.1187,-95.7336,0
 Brashears|AR,Madison,35.8117,-93.7957,0;LA,East Baton Rouge,30.4752,-91.0259,x
@@ -384,7 +384,7 @@ Brattle|MA,Middlesex,42.4218,-71.1678,0
 Brattleboro|VT,Windham,42.8509,-72.5579,11
 Bratton|KY,Robertson,38.5684,-84.0952,0
 Bratton Lawn|VA,Roanoke (city),37.2965,-79.8900,0
-Brattonsville|SC,York,34.8637,-81.1751,0
+Brattonsville|SC,York,34.8637,-81.1751,0;SC,York,34.8679,-81.1773,z9
 Brattontown|TN,Macon,36.5331,-86.0569,0
 Braucher|WV,Pocahontas,38.5987,-79.8206,0
 Braumiller Woods|OH,Delaware,40.2461,-83.0380,0
@@ -614,7 +614,7 @@ Brewers Crossroads|NC,Northampton,36.5090,-77.6030,0
 Brewers Landing|FL,Clay,29.8733,-81.6206,0
 Brewersville|AL,Sumter,32.5165,-88.0920,0;IN,Jennings,39.0845,-85.6116,0
 Brewerton|NY,Onondaga,43.2381,-76.1408,11;SC,Laurens,34.4307,-82.2401,0
-Brewerytown|PA,Philadelphia,39.9771,-75.1818,0
+Brewerytown|PA,Philadelphia,39.9771,-75.1818,0;PA,Philadelphia,39.9763,-75.1863,z9
 Brewington|SC,Clarendon,33.7007,-80.0534,x
 Brewster|KS,Thomas,39.3667,-101.3768,8;MA,Barnstable,41.7601,-70.0828,11;MN,Nobles,43.6986,-95.4686,9;NE,Blaine,41.9389,-99.8648,3;NY,Putnam,41.3973,-73.6171,11;OH,Stark,40.7070,-81.5982,11;WA,Okanogan,48.0960,-119.7806,11
 Brewster Corner|ME,Washington,44.7951,-67.8108,0
@@ -773,7 +773,7 @@ Bridgehead|AL,Baldwin,30.6680,-87.9111,0;CA,Contra Costa,38.0049,-121.7555,0
 Bridgeland|UT,Duchesne,40.1630,-110.2343,0
 Bridgeman|GA,Bibb,32.8315,-83.5657,0;MN,Cass,46.3839,-94.5806,0
 Bridgepoint|NJ,Somerset,40.4326,-74.6485,0
-Bridgeport|AL,Jackson,34.9476,-85.7144,11;AR,Sharp,36.1112,-91.4493,x;AZ,Maricopa,33.3478,-111.8674,0;AZ,Yavapai,34.7214,-111.9965,0;CA,Mariposa,37.4333,-120.0043,0;CA,Mono,38.2558,-119.2313,14;CA,Nevada,39.2916,-121.1947,0;CO,Mesa,38.8367,-108.3806,0;CT,Greater Bridgeport,41.1670,-73.2048,17;FL,Pinellas,28.0272,-82.6909,0;FL,Putnam,29.7533,-81.5701,0;GA,Richmond,33.4615,-82.1043,0;IA,Jackson,42.0895,-90.6271,0;IA,Monroe,41.1539,-92.6546,0;IA,Wayne,40.7533,-93.2316,0;IL,Cook,41.8381,-87.6512,0;IL,Knox,40.7434,-90.2371,x;IL,Lawrence,38.7059,-87.7600,11;IL,Scott,39.5250,-90.5793,x;IN,Harrison,38.1762,-85.9064,0;IN,Marion,39.7323,-86.3172,0;KS,Saline,38.6278,-97.6131,7;KY,Franklin,38.1601,-84.9511,0;MD,Frederick,39.6793,-77.2378,0;MD,Washington,39.6423,-77.6780,0;MI,Saginaw,43.3595,-83.8816,12;MO,Harrison,40.1561,-94.0652,0;MO,Warren,38.7437,-91.3999,0;MS,Simpson,31.8238,-90.0909,0;NE,Morrill,41.6653,-103.0991,10;NJ,Gloucester,39.8009,-75.3474,7;NY,Madison,43.1553,-75.9694,10;NY,Seneca,42.9159,-76.7525,0;OH,Belmont,40.0698,-80.7401,11;OH,Hardin,40.7459,-83.6019,0;OH,Montgomery,39.6406,-84.2947,0;OH,Union,40.1606,-83.3946,0;OK,Caddo,35.5464,-98.3845,7;OR,Baker,44.4857,-117.7452,0;OR,Polk,44.8485,-123.3865,0;PA,Adams,39.9323,-77.3117,0;PA,Carbon,41.0518,-75.7688,0;PA,Clearfield,40.9753,-78.5511,0;PA,Lancaster,40.0393,-76.2647,0;PA,Montgomery,40.1051,-75.3452,12;PA,Perry,40.3298,-77.2867,0;PA,Westmoreland,40.1292,-79.5325,0;RI,Newport,41.6168,-71.2100,x;TN,Cocke,35.9532,-83.1171,0;TX,Wise,33.2101,-97.7548,13;VA,Buckingham,37.7099,-78.3339,0;WA,Douglas,48.0082,-119.6712,11;WI,Crawford,43.0092,-91.0579,0;WV,Harrison,39.2865,-80.2562,13
+Bridgeport|AL,Jackson,34.9476,-85.7144,11;AR,Sharp,36.1112,-91.4493,x;AZ,Maricopa,33.3478,-111.8674,0;AZ,Yavapai,34.7214,-111.9965,0;CA,Mariposa,37.4333,-120.0043,0;CA,Mono,38.2558,-119.2313,14;CA,Nevada,39.2916,-121.1947,0;CO,Mesa,38.8367,-108.3806,0;CT,Greater Bridgeport,41.1670,-73.2048,17;FL,Pinellas,28.0272,-82.6909,0;FL,Putnam,29.7533,-81.5701,0;GA,Richmond,33.4615,-82.1043,0;IA,Jackson,42.0895,-90.6271,0;IA,Monroe,41.1539,-92.6546,0;IA,Wayne,40.7533,-93.2316,0;IL,Cook,41.8381,-87.6512,0;IL,Knox,40.7434,-90.2371,x;IL,Lawrence,38.7059,-87.7600,11;IL,Scott,39.5250,-90.5793,x;IN,Harrison,38.1762,-85.9064,0;IN,Marion,39.7323,-86.3172,0;KS,Saline,38.6278,-97.6131,7;KY,Franklin,38.1601,-84.9511,0;MD,Frederick,39.6793,-77.2378,0;MD,Washington,39.6423,-77.6780,0;MI,Saginaw,43.3595,-83.8816,12;MO,Harrison,40.1561,-94.0652,0;MO,Warren,38.7437,-91.3999,0;MS,Simpson,31.8238,-90.0909,0;NE,Morrill,41.6653,-103.0991,10;NJ,Gloucester,39.8009,-75.3474,7;NY,Madison,43.1553,-75.9694,10;NY,Seneca,42.9159,-76.7525,0;OH,Belmont,40.0698,-80.7401,11;OH,Hardin,40.7459,-83.6019,0;OH,Montgomery,39.6406,-84.2947,0;OH,Union,40.1606,-83.3946,0;OK,Caddo,35.5464,-98.3845,7;OR,Baker,44.4857,-117.7452,0;OR,Polk,44.8485,-123.3865,0;PA,Adams,39.9323,-77.3117,0;PA,Carbon,41.0518,-75.7688,0;PA,Clearfield,40.9753,-78.5511,0;PA,Lancaster,40.0393,-76.2647,0;PA,Montgomery,40.1051,-75.3452,12;PA,Perry,40.3298,-77.2867,0;PA,Westmoreland,40.1292,-79.5325,0;RI,Newport,41.6168,-71.2100,x;TN,Cocke,35.9532,-83.1171,0;TX,Wise,33.2101,-97.7548,13;VA,Buckingham,37.7099,-78.3339,0;WA,Douglas,48.0082,-119.6712,11;WI,Crawford,43.0092,-91.0579,0;WV,Harrison,39.2865,-80.2562,13;TX,Wise,33.2105,-97.7577,z9
 Bridger|MT,Carbon,45.2958,-108.9138,9;MT,Gallatin,45.8042,-110.8964,12;SD,Ziebach,44.5458,-101.9113,7;WY,Uinta,41.3813,-110.5946,0
 Bridger Point|GA,Fayette,33.4129,-84.5127,0
 Bridgersville|NC,Wilson,35.7563,-77.7514,0
@@ -793,7 +793,7 @@ Bridgeview Estates|FL,Hillsborough,27.9077,-82.5313,0
 Bridgeville|AL,Pickens,33.1048,-88.1420,0;CA,Humboldt,40.4693,-123.7998,0;DE,Sussex,38.7426,-75.6044,12;KY,Bracken,38.5951,-84.0199,0;MI,Gratiot,43.1359,-84.5928,0;NJ,Warren,40.8368,-75.0260,9;NY,Sullivan,41.6343,-74.6190,10;OH,Muskingum,39.9695,-81.8676,0;PA,Allegheny,40.3562,-80.1101,12;PA,York,39.9376,-76.4539,0
 Bridgeville Manor|DE,Sussex,38.7334,-75.5955,0
 Bridgeville North|DE,Sussex,38.7543,-75.5960,0
-Bridgewater|CT,Western Connecticut,41.5351,-73.3662,7;GA,Gwinnett,33.8884,-84.0266,0;IA,Adair,41.2450,-94.6689,7;IN,Hamilton,39.9297,-85.9453,0;MA,Plymouth,41.9904,-70.9750,0;ME,Aroostook,46.4278,-67.8434,0;MI,Washtenaw,42.1609,-83.9022,0;NC,Burke,35.7115,-81.8626,0;NH,Grafton,43.6384,-71.7365,0;NY,Oneida,42.8792,-75.2510,9;OH,Columbiana,40.8287,-80.9893,0;PA,Beaver,40.7053,-80.3012,10;PA,Bucks,40.0979,-74.9193,0;PA,Delaware,39.8646,-75.3980,0;SC,Anderson,34.5182,-82.7815,0;SD,McCook,43.5516,-97.5076,9;VA,Rockingham,38.3821,-78.9767,13;VT,Windsor,43.5881,-72.6251,0;VA,Rockingham,38.3785,-78.9690,y11,Bridgewater College
+Bridgewater|CT,Western Connecticut,41.5351,-73.3662,7;GA,Gwinnett,33.8884,-84.0266,0;IA,Adair,41.2450,-94.6689,7;IN,Hamilton,39.9297,-85.9453,0;MA,Plymouth,41.9904,-70.9750,0;ME,Aroostook,46.4278,-67.8434,0;MI,Washtenaw,42.1609,-83.9022,0;NC,Burke,35.7115,-81.8626,0;NH,Grafton,43.6384,-71.7365,0;NY,Oneida,42.8792,-75.2510,9;OH,Columbiana,40.8287,-80.9893,0;PA,Beaver,40.7053,-80.3012,10;PA,Bucks,40.0979,-74.9193,0;PA,Delaware,39.8646,-75.3980,0;SC,Anderson,34.5182,-82.7815,0;SD,McCook,43.5516,-97.5076,9;VA,Rockingham,38.3821,-78.9767,13;VT,Windsor,43.5881,-72.6251,0;VA,Rockingham,38.3785,-78.9690,y11,Bridgewater College;PA,Beaver,40.7072,-80.2937,z9
 Bridgewater Center|NJ,Somerset,40.6027,-74.6461,12;OH,Williams,41.6581,-84.6308,0;VT,Windsor,43.6165,-72.6593,0
 Bridgewater Corner|ME,Aroostook,46.4512,-67.8517,0
 Bridgewater Corners|VT,Windsor,43.5884,-72.6559,0
@@ -984,7 +984,7 @@ Bristle Knoll|DE,New Castle,39.7168,-75.7816,0
 Bristle Ridge|MO,Johnson,38.7139,-93.6580,0
 Bristletown|KY,Barren,36.9342,-85.9194,0
 Bristo|MS,Monroe,33.9873,-88.5520,x
-Bristol|AR,Faulkner,35.1662,-92.1321,x;CO,Prowers,38.1222,-102.3116,0;CT,Naugatuck Valley,41.6718,-72.9493,16;FL,Liberty,30.4321,-84.9757,10;GA,Pierce,31.4485,-82.2146,10;IA,Worth,43.4119,-93.4680,0;IL,Effingham,38.9384,-88.6356,x;IL,Kendall,41.6856,-88.4281,0;IN,Elkhart,41.7214,-85.8175,11;LA,East Baton Rouge,30.4977,-91.1173,0;LA,St. Landry,30.3710,-92.1385,0;MD,Anne Arundel,38.7923,-76.6680,0;MD,Charles,38.4701,-77.0261,x;ME,Lincoln,43.9576,-69.5092,0;MI,Lake,44.1039,-85.5837,0;MN,Fillmore,43.5444,-92.1693,0;MO,Jackson,39.0917,-94.4530,0;NH,Grafton,43.5912,-71.7367,11;NV,Lincoln,38.0800,-114.6194,0;NY,Ontario,42.8453,-77.4242,0;OH,Morgan,39.6979,-81.7312,0;OH,Perry,39.6690,-82.2276,0;PA,Bucks,40.1007,-74.8518,13;RI,Bristol,41.6770,-71.2662,0;SD,Day,45.3447,-97.7484,8;TN,Sullivan,36.5951,-82.1887,15;TX,Ellis,32.4615,-96.5700,12;VA,Bristol (city),36.5965,-82.1885,14;VT,Addison,44.1334,-73.0790,11;WA,Kittitas,47.1446,-120.7979,0;WI,Kenosha,42.5589,-88.0492,12;WV,Harrison,39.2879,-80.5240,0;VA,Bristol (city),36.5939,-82.1841,z9
+Bristol|AR,Faulkner,35.1662,-92.1321,x;CO,Prowers,38.1222,-102.3116,0;CT,Naugatuck Valley,41.6718,-72.9493,16;FL,Liberty,30.4321,-84.9757,10;GA,Pierce,31.4485,-82.2146,10;IA,Worth,43.4119,-93.4680,0;IL,Effingham,38.9384,-88.6356,x;IL,Kendall,41.6856,-88.4281,0;IN,Elkhart,41.7214,-85.8175,11;LA,East Baton Rouge,30.4977,-91.1173,0;LA,St. Landry,30.3710,-92.1385,0;MD,Anne Arundel,38.7923,-76.6680,0;MD,Charles,38.4701,-77.0261,x;ME,Lincoln,43.9576,-69.5092,0;MI,Lake,44.1039,-85.5837,0;MN,Fillmore,43.5444,-92.1693,0;MO,Jackson,39.0917,-94.4530,0;NH,Grafton,43.5912,-71.7367,11;NV,Lincoln,38.0800,-114.6194,0;NY,Ontario,42.8453,-77.4242,0;OH,Morgan,39.6979,-81.7312,0;OH,Perry,39.6690,-82.2276,0;PA,Bucks,40.1007,-74.8518,13;RI,Bristol,41.6770,-71.2662,0;SD,Day,45.3447,-97.7484,8;TN,Sullivan,36.5951,-82.1887,15;TX,Ellis,32.4615,-96.5700,12;VA,Bristol (city),36.5965,-82.1885,14;VT,Addison,44.1334,-73.0790,11;WA,Kittitas,47.1446,-120.7979,0;WI,Kenosha,42.5589,-88.0492,12;WV,Harrison,39.2879,-80.5240,0;VA,Bristol (city),36.5939,-82.1841,z9;PA,Bucks,40.0981,-74.8524,z9
 Bristol Center|NY,Ontario,42.8090,-77.3905,0
 Bristol County|MA,,41.757,-71.089,c;RI,,41.706,-71.286,c
 Bristol Downs|GA,Gwinnett,33.9140,-84.0196,0
@@ -1069,7 +1069,7 @@ Broad Branch|FL,Calhoun,30.3116,-85.2955,0
 Broad Brook|CT,Capitol,41.9123,-72.5451,12
 Broad Channel|NY,Queens,40.6032,-73.8204,0
 Broad Cove|ME,Lincoln,44.0379,-69.4148,0
-Broad Creek|DE,Sussex,38.5857,-75.5838,0;MD,Prince George's,38.7579,-76.9969,0;NC,Carteret,34.7207,-76.9363,11;VA,Norfolk (city),36.8568,-76.2205,0
+Broad Creek|DE,Sussex,38.5857,-75.5838,0;MD,Prince George's,38.7579,-76.9969,0;NC,Carteret,34.7207,-76.9363,11;VA,Norfolk (city),36.8568,-76.2205,0;MD,Prince George's,38.7536,-77.0008,z9
 Broad Creek Estates|DE,Sussex,38.5621,-75.6171,0
 Broad Creek Farms|MD,Talbot,38.7632,-76.2563,0
 Broad Creek Park|MD,Harford,39.6965,-76.2383,0
@@ -1288,7 +1288,7 @@ Brooker Trace|FL,Hillsborough,27.9067,-82.2586,0
 Brookes Corner|VA,Fauquier,38.8668,-77.8189,0
 Brookeshire|VA,King and Queen,37.5274,-76.7791,0
 Brookesmith|TX,Brown,31.5504,-99.1187,0
-Brookeville|MD,Montgomery,39.1807,-77.0591,7
+Brookeville|MD,Montgomery,39.1807,-77.0591,7;MD,Montgomery,39.1812,-77.0593,z9
 Brookeville Heights|MD,Montgomery,39.2021,-77.0705,0
 Brookeville Knolls|MD,Montgomery,39.1629,-77.0689,0
 Brookewood Cove|MD,Kent,39.3590,-75.9608,0
@@ -1311,7 +1311,7 @@ Brookgate|SC,Horry,33.7160,-78.9623,0
 Brookgreen|NC,Iredell,35.8007,-80.8690,0;SC,Aiken,33.5260,-81.9818,0;SC,Greenville,34.9823,-82.4001,0
 Brookgreen Village|FL,Hillsborough,28.0492,-82.5252,0
 Brookgrove|OH,Franklin,39.8768,-83.0793,0
-Brookhaven|AL,Tuscaloosa,33.1840,-87.5222,0;DE,New Castle,39.6968,-75.6910,0;GA,Bibb,32.8185,-83.7196,0;GA,DeKalb,33.8584,-84.3402,16;GA,Fulton,33.8798,-84.3516,0;GA,Muscogee,32.4507,-84.9444,0;IN,Grant,40.5198,-85.6158,0;KS,Sedgwick,37.6958,-97.1548,0;KY,Fayette,38.0017,-84.5138,0;MS,Lincoln,31.5791,-90.4407,14;NC,Lee,35.4438,-79.1809,0;NC,Union,34.9949,-80.5028,0;NC,Wake,35.8654,-78.6842,0;NY,Chemung,42.2764,-76.8383,0;NY,Suffolk,40.7793,-72.9154,12;PA,Delaware,39.8693,-75.3824,13;SC,Greenville,34.9123,-82.2329,0;SC,Spartanburg,34.8943,-82.0473,0;TN,Cumberland,35.9320,-85.0069,0;TX,Bell,31.1805,-97.6261,0;TX,Harris,29.6750,-95.3630,0;UT,Salt Lake,40.6980,-112.0119,0;VA,Fairfax,38.9304,-77.1633,0;WV,Monongalia,39.6117,-79.9045,13
+Brookhaven|AL,Tuscaloosa,33.1840,-87.5222,0;DE,New Castle,39.6968,-75.6910,0;GA,Bibb,32.8185,-83.7196,0;GA,DeKalb,33.8584,-84.3402,16;GA,Fulton,33.8798,-84.3516,0;GA,Muscogee,32.4507,-84.9444,0;IN,Grant,40.5198,-85.6158,0;KS,Sedgwick,37.6958,-97.1548,0;KY,Fayette,38.0017,-84.5138,0;MS,Lincoln,31.5791,-90.4407,14;NC,Lee,35.4438,-79.1809,0;NC,Union,34.9949,-80.5028,0;NC,Wake,35.8654,-78.6842,0;NY,Chemung,42.2764,-76.8383,0;NY,Suffolk,40.7793,-72.9154,12;PA,Delaware,39.8693,-75.3824,13;SC,Greenville,34.9123,-82.2329,0;SC,Spartanburg,34.8943,-82.0473,0;TN,Cumberland,35.9320,-85.0069,0;TX,Bell,31.1805,-97.6261,0;TX,Harris,29.6750,-95.3630,0;UT,Salt Lake,40.6980,-112.0119,0;VA,Fairfax,38.9304,-77.1633,0;WV,Monongalia,39.6117,-79.9045,13;GA,DeKalb,33.8638,-84.3504,z9
 Brookhaven Estates|DE,Kent,39.0571,-75.4999,0;LA,Bossier,32.5735,-93.6377,0;SC,Aiken,33.4988,-81.7132,0
 Brookhill|OH,Hamilton,39.2114,-84.4972,0;TN,Rutherford,35.8284,-86.4422,0
 Brookhill Farms|DE,New Castle,39.7759,-75.6858,0
@@ -1421,7 +1421,7 @@ Brookview|AL,Jefferson,33.4057,-86.7739,0;DE,New Castle,39.8071,-75.4591,0;GA,Ch
 Brookview Estates|GA,Muscogee,32.5210,-84.8805,0;NC,Onslow,34.7674,-77.4397,0;TN,Davidson,36.0476,-86.6931,0
 Brookview Farms|MD,Baltimore,39.4093,-76.5661,0
 Brookview Manor|AL,Montgomery,32.4235,-86.2952,0
-Brookville|IA,Jefferson,41.0556,-92.0891,0;IL,Jasper,39.0395,-88.0661,0;IL,Ogle,42.0486,-89.6840,0;IL,Vermilion,40.0648,-87.6064,0;IN,Franklin,39.4231,-85.0127,11;KS,Saline,38.7750,-97.8684,8;MA,Norfolk,42.1251,-71.0092,0;MI,Washtenaw,42.3773,-83.5785,0;NJ,Hunterdon,40.4007,-74.9660,0;NJ,Ocean,39.7818,-74.3074,0;NY,Genesee,42.9212,-78.2125,0;NY,Nassau,40.8132,-73.5673,12;OH,Athens,39.3445,-82.1610,0;OH,Montgomery,39.8367,-84.4113,13;PA,Jefferson,41.1612,-79.0831,12;VA,Alexandria (city),38.8212,-77.1183,0;VA,Lynchburg (city),37.3601,-79.2084,0;WI,Vernon,43.5097,-90.8502,0
+Brookville|IA,Jefferson,41.0556,-92.0891,0;IL,Jasper,39.0395,-88.0661,0;IL,Ogle,42.0486,-89.6840,0;IL,Vermilion,40.0648,-87.6064,0;IN,Franklin,39.4231,-85.0127,11;KS,Saline,38.7750,-97.8684,8;MA,Norfolk,42.1251,-71.0092,0;MI,Washtenaw,42.3773,-83.5785,0;NJ,Hunterdon,40.4007,-74.9660,0;NJ,Ocean,39.7818,-74.3074,0;NY,Genesee,42.9212,-78.2125,0;NY,Nassau,40.8132,-73.5673,12;OH,Athens,39.3445,-82.1610,0;OH,Montgomery,39.8367,-84.4113,13;PA,Jefferson,41.1612,-79.0831,12;VA,Alexandria (city),38.8212,-77.1183,0;VA,Lynchburg (city),37.3601,-79.2084,0;WI,Vernon,43.5097,-90.8502,0;PA,Jefferson,41.1612,-79.0815,z9
 Brookville Heights|IN,Hancock,39.7245,-85.9066,0
 Brookville Lakes Estates|OH,Montgomery,39.8528,-84.3731,0
 Brookville Manor|VA,Albemarle,38.0351,-78.8095,0
@@ -1433,7 +1433,7 @@ Brookwood Estates|AL,Montgomery,32.3576,-86.2325,0;GA,Cherokee,34.0793,-84.6133,
 Brookwood Forest|AL,Limestone,34.7956,-86.9306,0;SC,Greenville,34.9168,-82.3340,0
 Brookwood Gardens|NC,Guilford,36.1099,-79.8084,0
 Brookwood Heights|SC,Pickens,34.8265,-82.5735,0
-Brookwood Hills|GA,Bibb,32.8587,-83.6730,0;GA,Fulton,33.8079,-84.3902,0
+Brookwood Hills|GA,Bibb,32.8587,-83.6730,0;GA,Fulton,33.8079,-84.3902,0;GA,Fulton,33.8059,-84.3897,z9
 Brookwood Manor|GA,Gwinnett,33.8807,-84.0355,0
 Brookwood Pines|MS,Hinds,32.2229,-90.2768,0
 Broom|AR,Lawrence,35.9201,-91.1215,x
@@ -1590,7 +1590,7 @@ Brownsport|IL,White,38.0562,-88.0425,x;TN,Decatur,35.5487,-87.9989,x
 Brownstone|CA,Ventura,34.4094,-118.9348,x;KS,Labette,37.3328,-95.1941,0
 Brownstown|AL,Sumter,32.6021,-87.9311,0;AR,Sevier,33.8179,-94.0671,0;IL,Fayette,38.9959,-88.9528,9;IN,Crawford,38.3809,-86.5030,0;IN,Jackson,38.8789,-86.0419,12;MD,Montgomery,39.1412,-77.2944,0;OH,Brown,38.9701,-83.8402,0;OH,Ross,39.4937,-83.1032,x;OH,Wyandot,40.7378,-83.3699,0;PA,Armstrong,40.5484,-79.5131,0;PA,Cambria,40.3345,-78.9381,9;PA,Fayette,40.1048,-79.8334,0;PA,Lancaster,40.1237,-76.2138,11;WA,Yakima,46.4043,-120.6070,0;WV,Cabell,38.4190,-82.4543,x
 Brownstown Estates|MD,Montgomery,39.1407,-77.2855,0
-Brownsville|AL,Clay,33.1260,-86.0472,0;AR,Cleburne,35.5981,-92.0654,0;AR,Logan,35.1993,-93.9241,0;AR,Lonoke,34.8195,-91.8793,0;CA,Yuba,39.4732,-121.2691,0;DE,Kent,38.9137,-75.6797,0;FL,Escambia,30.4252,-87.2519,0;FL,Miami-Dade,25.8218,-80.2412,11;GA,Paulding,33.7996,-84.7574,0;IA,Poweshiek,41.5125,-92.5563,x;IL,White,38.0414,-88.2448,0;IN,Union,39.6645,-85.0047,7;KY,Edmonson,37.1925,-86.2678,10;KY,Fulton,36.5348,-89.2170,0;LA,Ouachita,32.4871,-92.1543,11;MD,Carroll,39.6845,-77.2072,0;MD,Queen Anne's,39.0468,-76.1091,0;MD,Washington,39.3820,-77.6603,8;MI,Cass,41.8781,-85.9542,0;MN,Houston,43.6941,-91.2799,9;MS,Hinds,32.4488,-90.4370,0;NJ,Camden,39.8121,-75.0185,0;NY,Kings,40.6609,-73.9201,0;NY,Ontario,43.0117,-77.3664,0;OH,Licking,39.9470,-82.2565,9;OH,Monroe,39.5890,-81.0843,0;OH,Ross,39.2606,-83.0505,0;OR,Linn,44.3935,-122.9848,11;PA,Berks,40.3670,-76.0761,0;PA,Fayette,40.0237,-79.8839,11;PA,Franklin,39.9009,-77.5211,0;SC,Dorchester,33.0288,-80.1981,0;SC,Marlboro,34.3924,-79.5923,0;SD,Lawrence,44.2753,-103.6944,x;TN,Haywood,35.5940,-89.2623,13;TN,Houston,36.3601,-87.7225,0;TX,Cameron,25.9017,-97.4975,18;VA,Albemarle,38.0518,-78.6992,0;VA,Loudoun,39.1357,-77.6425,0;VA,Northampton,37.4671,-75.8230,x;VT,Windsor,43.4687,-72.4709,0;WA,Kitsap,47.6557,-122.6165,0;WI,Dodge,43.6164,-88.4907,9;WV,Fayette,38.1884,-81.1934,0;WV,Lewis,39.0023,-80.4759,0
+Brownsville|AL,Clay,33.1260,-86.0472,0;AR,Cleburne,35.5981,-92.0654,0;AR,Logan,35.1993,-93.9241,0;AR,Lonoke,34.8195,-91.8793,0;CA,Yuba,39.4732,-121.2691,0;DE,Kent,38.9137,-75.6797,0;FL,Escambia,30.4252,-87.2519,0;FL,Miami-Dade,25.8218,-80.2412,11;GA,Paulding,33.7996,-84.7574,0;IA,Poweshiek,41.5125,-92.5563,x;IL,White,38.0414,-88.2448,0;IN,Union,39.6645,-85.0047,7;KY,Edmonson,37.1925,-86.2678,10;KY,Fulton,36.5348,-89.2170,0;LA,Ouachita,32.4871,-92.1543,11;MD,Carroll,39.6845,-77.2072,0;MD,Queen Anne's,39.0468,-76.1091,0;MD,Washington,39.3820,-77.6603,8;MI,Cass,41.8781,-85.9542,0;MN,Houston,43.6941,-91.2799,9;MS,Hinds,32.4488,-90.4370,0;NJ,Camden,39.8121,-75.0185,0;NY,Kings,40.6609,-73.9201,0;NY,Ontario,43.0117,-77.3664,0;OH,Licking,39.9470,-82.2565,9;OH,Monroe,39.5890,-81.0843,0;OH,Ross,39.2606,-83.0505,0;OR,Linn,44.3935,-122.9848,11;PA,Berks,40.3670,-76.0761,0;PA,Fayette,40.0237,-79.8839,11;PA,Franklin,39.9009,-77.5211,0;SC,Dorchester,33.0288,-80.1981,0;SC,Marlboro,34.3924,-79.5923,0;SD,Lawrence,44.2753,-103.6944,x;TN,Haywood,35.5940,-89.2623,13;TN,Houston,36.3601,-87.7225,0;TX,Cameron,25.9017,-97.4975,18;VA,Albemarle,38.0518,-78.6992,0;VA,Loudoun,39.1357,-77.6425,0;VA,Northampton,37.4671,-75.8230,x;VT,Windsor,43.4687,-72.4709,0;WA,Kitsap,47.6557,-122.6165,0;WI,Dodge,43.6164,-88.4907,9;WV,Fayette,38.1884,-81.1934,0;WV,Lewis,39.0023,-80.4759,0;PA,Fayette,40.0219,-79.8856,z9
 Brownton|IL,Morgan,39.7637,-90.1912,x;MN,McLeod,44.7319,-94.3503,9;PA,York,39.8698,-76.5619,0;VA,Albemarle,37.8501,-78.5717,x;WV,Barbour,39.2201,-80.1501,0
 Browntown|AL,Autauga,32.6112,-86.5911,0;AL,Jackson,34.6029,-85.8305,0;AL,Walker,33.5912,-87.3406,0;FL,Jackson,30.9824,-85.4672,0;GA,Brantley,31.3374,-81.7818,0;NJ,Middlesex,40.4018,-74.3065,0;NY,Steuben,42.0270,-77.0525,0;OH,Meigs,39.0437,-82.0096,0;OR,Josephine,42.0529,-123.2639,x;OR,Josephine,42.0840,-123.5173,0;PA,Bradford,41.6509,-76.2402,0;PA,Luzerne,41.3098,-75.7874,8;PA,Northampton,40.6718,-75.2280,0;PA,Washington,40.2790,-80.4648,0;PA,Westmoreland,40.3340,-79.7328,0;SC,Lee,34.2033,-80.3166,11;TN,Cumberland,35.9592,-85.2050,0;TN,Wayne,35.1934,-87.9153,x;VA,Albemarle,37.8363,-78.5647,0;VA,Amherst,37.6279,-79.1717,0;VA,Campbell,37.1074,-79.4067,0;VA,Warren,38.8109,-78.2336,0;WI,Green,42.5778,-89.7943,8;VA,Warren,38.8090,-78.2343,z9
 Browntown Crossroads|NC,Greene,35.3771,-77.6675,0
@@ -1685,7 +1685,7 @@ Brunson|SC,Hampton,32.9254,-81.1873,9
 Brunson Crossroads|SC,Edgefield,33.8321,-82.0535,0;SC,Williamsburg,33.7435,-79.4745,0
 Brunsons Store|SC,Sumter,33.8774,-80.2326,0
 Brunsville|IA,Plymouth,42.8097,-96.2692,7
-Brunswick|GA,Glynn,31.1500,-81.4915,14;IN,Clay,39.1970,-87.1200,0;IN,Lake,41.3778,-87.5081,0;MD,Frederick,39.3143,-77.6278,13;ME,Cumberland,43.9145,-69.9653,14;MI,Muskegon,43.4331,-86.0403,0;MN,Kanabec,45.7888,-93.2758,0;MO,Chariton,39.4234,-93.1305,10;MS,Warren,32.5546,-91.0618,0;NC,Columbus,34.2868,-78.7011,10;NE,Antelope,42.3378,-97.9706,7;NV,Carson City (city),39.1763,-119.6885,x;NY,Rensselaer,42.7359,-73.5615,0;OH,Medina,41.2381,-81.8418,15;TN,Shelby,35.2673,-89.7687,0;TX,Cherokee,31.5818,-95.0619,0;VA,Brunswick,36.6476,-77.8705,0
+Brunswick|GA,Glynn,31.1500,-81.4915,14;IN,Clay,39.1970,-87.1200,0;IN,Lake,41.3778,-87.5081,0;MD,Frederick,39.3143,-77.6278,13;ME,Cumberland,43.9145,-69.9653,14;MI,Muskegon,43.4331,-86.0403,0;MN,Kanabec,45.7888,-93.2758,0;MO,Chariton,39.4234,-93.1305,10;MS,Warren,32.5546,-91.0618,0;NC,Columbus,34.2868,-78.7011,10;NE,Antelope,42.3378,-97.9706,7;NV,Carson City (city),39.1763,-119.6885,x;NY,Rensselaer,42.7359,-73.5615,0;OH,Medina,41.2381,-81.8418,15;TN,Shelby,35.2673,-89.7687,0;TX,Cherokee,31.5818,-95.0619,0;VA,Brunswick,36.6476,-77.8705,0;MD,Frederick,39.3117,-77.6247,z9
 Brunswick Center|NY,Rensselaer,42.7570,-73.6162,0
 Brunswick County|NC,,34.039,-78.227,c;VA,,36.765,-77.859,c
 Brunswick Estates|VA,Brunswick,36.5526,-77.8653,0
@@ -1776,7 +1776,7 @@ Bryant Terrace|FL,Hillsborough,27.9602,-82.2810,0
 Bryant Town|VA,Westmoreland,38.1543,-76.8147,0
 Bryant Woodland Heights|AR,Independence,35.7565,-91.6237,0
 Bryant Woods|MD,Howard,39.2221,-76.8678,0
-Bryantown|MD,Charles,38.5551,-76.8419,11;MD,Queen Anne's,38.9418,-76.1699,0;NC,Northampton,36.2807,-77.3589,0
+Bryantown|MD,Charles,38.5551,-76.8419,11;MD,Queen Anne's,38.9418,-76.1699,0;NC,Northampton,36.2807,-77.3589,0;MD,Charles,38.5531,-76.8438,z9
 Bryantown Estates|MD,Charles,38.5451,-76.8047,0
 Bryantown Hills|MD,Charles,38.5407,-76.8575,0
 Bryants|CA,El Dorado,38.7188,-120.4766,0
@@ -1798,7 +1798,7 @@ Bryceville|FL,Nassau,30.3847,-81.9387,0
 Bryden|TX,Moore,36.0234,-101.9552,0
 Brydon|WV,Taylor,39.2801,-80.0648,0
 Bryman|CA,San Bernardino,34.6747,-117.3456,0
-Bryn Athyn|PA,Montgomery,40.1315,-75.0674,10
+Bryn Athyn|PA,Montgomery,40.1315,-75.0674,10;PA,Montgomery,40.1358,-75.0658,z9
 Bryn Mawr|CA,San Bernardino,34.0483,-117.2309,0;GA,Peach,32.5679,-83.8127,0;OH,Delaware,40.2038,-82.9910,0;PA,Allegheny,40.3040,-80.0867,0;PA,Montgomery,40.0198,-75.3046,9;VA,Fairfax,38.9309,-77.1775,0;WA,King,47.5034,-122.2329,0
 Bryn Mawr Park|NY,Westchester,40.9462,-73.8646,0
 Bryn Mawr Place|PA,Delaware,39.9920,-75.2920,0
@@ -1874,3 +1874,16 @@ Brown's Race|NY,Monroe,43.1608,-77.6160,z9
 Browncroft|NY,Monroe,43.1546,-77.5453,z9
 Bristol Warehouse|VA,Bristol (city),36.6002,-82.1814,z9
 Brookland Park|VA,Richmond (city),37.5723,-77.4323,z9
+Brinson Family|GA,Decatur,30.9766,-84.7368,z9
+Brookwood North|GA,Lowndes,30.8518,-83.2876,z9
+Brunswick Old Town|GA,Glynn,31.1456,-81.4912,z9
+Brewers Hill|MD,Baltimore (city),39.2843,-76.5642,z9
+Bradford Downtown|PA,McKean,41.9559,-78.6507,z9
+Bristol Industrial|PA,Bucks,40.1020,-74.8538,z9
+Brownsburg Village|PA,Bucks,40.3188,-74.9197,z9
+Brownsville Northside|PA,Fayette,40.0221,-79.8807,z9
+Brenham Downtown|TX,Washington,30.1669,-96.3973,z9
+Brick Streets Neighborhood|TX,Smith,32.3425,-95.3046,z9
+Broadacres|TX,Harris,29.7271,-95.3970,z9
+Broadway Cemetery|TX,Galveston,29.2935,-94.8129,z9
+Bryan-Peak|TX,Dallas,32.8005,-96.7796,z9

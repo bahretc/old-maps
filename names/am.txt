@@ -77,7 +77,7 @@ Amblerville|NY,Chenango,42.5412,-75.3999,0
 Ambleside|GA,Clayton,33.5890,-84.2683,0
 Amboy|AR,Pulaski,34.8059,-92.2915,0;CA,San Bernardino,34.5578,-115.7444,0;IL,Lee,41.7142,-89.3287,11;IN,Miami,40.6014,-85.9289,8;MN,Blue Earth,43.8880,-94.1566,9;NE,Webster,40.0903,-98.4387,0;NY,Onondaga,43.0695,-76.2724,0;OH,Ashtabula,41.9273,-80.6151,0;WA,Clark,45.9101,-122.4465,13;WV,Preston,39.3484,-79.5684,0
 Amboy Center|NY,Oswego,43.3690,-75.9419,0
-Ambridge|PA,Beaver,40.5892,-80.2251,13;WI,Douglas,46.6366,-92.0705,0
+Ambridge|PA,Beaver,40.5892,-80.2251,13;WI,Douglas,46.6366,-92.0705,0;PA,Beaver,40.5858,-80.2268,z9
 Ambridge Heights|PA,Beaver,40.5917,-80.2117,9
 Ambro|TN,Grainger,36.2609,-83.6546,x
 Ambrose|CA,Contra Costa,38.0352,-121.9500,x;CA,Modoc,41.5018,-120.9814,0;GA,Coffee,31.5938,-83.0143,8;IA,Iowa,41.5314,-92.2335,x;ND,Divide,48.9539,-103.4827,4;PA,Indiana,40.7726,-79.1084,0;TX,Grayson,33.6907,-96.3853,0
@@ -125,7 +125,7 @@ Americana|FL,Hillsborough,28.0485,-82.5765,0
 Americana Colonia|TX,Hidalgo,26.3592,-98.1392,0
 Americana Grove Colonia|TX,Hidalgo,26.2104,-98.3772,0
 Americana Grove Number 2 Colonia|TX,Hidalgo,26.2104,-98.3772,0
-Americus|CO,Chaffee,38.9025,-106.1656,0;GA,Sumter,32.0724,-84.2327,14;IN,Tippecanoe,40.5259,-86.7581,7;KS,Lyon,38.5070,-96.2619,10;MO,Montgomery,38.7803,-91.5641,0
+Americus|CO,Chaffee,38.9025,-106.1656,0;GA,Sumter,32.0724,-84.2327,14;IN,Tippecanoe,40.5259,-86.7581,7;KS,Lyon,38.5070,-96.2619,10;MO,Montgomery,38.7803,-91.5641,0;GA,Sumter,32.0674,-84.2346,z9
 Amersham|TN,Sullivan,36.5307,-82.6021,0
 Amery|WI,Polk,45.3069,-92.3621,12
 Ames|AR,Nevada,33.5748,-93.2171,0;CO,San Miguel,37.8647,-107.8823,0;IA,Story,42.0347,-93.6199,16;IL,Monroe,38.1467,-90.0546,0;IN,Montgomery,40.0334,-86.8870,0;KS,Cloud,39.5694,-97.4420,8;NE,Dodge,41.4522,-96.6245,8;NH,Belknap,43.5626,-71.3348,0;NY,Montgomery,42.8376,-74.6015,7;OK,Major,36.2459,-98.1853,8;SD,Hand,44.2692,-99.0848,0;TX,Coryell,31.5210,-97.7795,0;TX,Liberty,30.0538,-94.7435,10;WV,Fayette,38.0862,-81.0859,0

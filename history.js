@@ -26,7 +26,7 @@
   const got = new Map(), get = k => { if (!got.has(k)) { const p = file(`hist/${k}.json`); got.set(k, p); p.catch(() => got.delete(k)); } return got.get(k); };
   const ring = a => { const out = []; let x = 0, y = 0; for (let i = 0; i < a.length; i += 2) out.push([(y += a[i + 1]) / 5e4, (x += a[i]) / 5e4]); return out; };
   const squares = (b, n) => { const out = []; for (let i = Math.floor(b.getSouth() * n); i <= Math.floor(b.getNorth() * n); i++) for (let j = Math.floor(b.getWest() * n); j <= Math.floor(b.getEast() * n); j++) out.push(`${i}_${j}`); return out; };
-  const STATE = { nc: [-84.4, 33.7, -75.3, 36.7], va: [-83.8, 36.4, -75.1, 39.6], dc: [-77.2, 38.75, -76.85, 39.05], ca: [-124.6, 32.4, -114, 42.1], fl: [-87.8, 24.3, -79.8, 31.1], ny: [-79.8, 40.45, -71.8, 45.05] };
+  const STATE = { nc: [-84.4, 33.7, -75.3, 36.7], va: [-83.8, 36.4, -75.1, 39.6], dc: [-77.2, 38.75, -76.85, 39.05], ca: [-124.6, 32.4, -114, 42.1], fl: [-87.8, 24.3, -79.8, 31.1], ny: [-79.8, 40.45, -71.8, 45.05], md: [-79.5, 37.85, -74.95, 39.75], sc: [-83.4, 32, -78.5, 35.25], ga: [-85.65, 30.3, -80.75, 35.05], pa: [-80.55, 39.7, -74.65, 42.3], tx: [-106.7, 25.8, -93.45, 36.55] };
   // signs the page reads from the office's own map, a square of one degree at a time, because their words may not be copied. What we worked out ourselves (where the real place is) comes from our own file
   const ask = async u => { const c = new AbortController(), t = setTimeout(() => c.abort(), 20000); try { const r = await fetch(u, { signal: c.signal }), d = r.ok ? await r.json() : null; if (!d || d.error) throw Error('no answer'); return d; } finally { clearTimeout(t); } };
   const live = (st, q, k) => {
@@ -123,7 +123,8 @@
     const acts = el('div', '', 'row'); P.push(acts);
     const see = el('button', ''); see.type = 'button'; see.hidden = true; acts.append(see);
     if (R) { const b = el('button', 'Show the real place'); b.type = 'button'; b.onclick = () => showReal(it, R, see); acts.append(b); }
-    if (it.u && /^https?:\/\//.test(it.u)) { const a = el('a', it.k === 'photo' ? 'See the photo' : /nps\.gov|\.nc\.gov|dc\.gov|ca\.gov|virginia\.gov|loc\.gov/.test(it.u) ? 'Official page' : 'Read more'); a.href = it.u; a.target = '_blank'; a.rel = 'noopener'; acts.append(a); }
+    if (it.u && /^https?:\/\//.test(it.u)) { const a = el('a', it.v ? 'The photo then' : it.k === 'photo' ? 'See the photo' : /\.(jpe?g|png)$|\/attachments\/\d+$|\/items\/\w+\/data$/i.test(it.u) ? 'See a picture' : /nps\.gov|\.nc\.gov|dc\.gov|ca\.gov|virginia\.gov|loc\.gov/.test(it.u) ? 'Official page' : 'Read more'); a.href = it.u; a.target = '_blank'; a.rel = 'noopener'; acts.append(a); }
+    if (it.v && /^https:\/\//.test(it.v)) { const a = el('a', 'The same view later'); a.href = it.v; a.target = '_blank'; a.rel = 'noopener'; acts.append(a); }
     if (S.c) para(`From: ${S.c}.`.replace(/\.\.$/, '.'), 'fine'); card(it.t, '', false, P, done); pickOut(it);
     if (it.l && !it.e && !it.a) extra = bold(it).addTo(map);
     if (it.e) { extra = line(it).addTo(map); const B = L.latLngBounds(it.l.flatMap(ring)); if (!map.getBounds().pad(-.1).contains(B)) both(B.getSouthWest(), B.getNorthEast()); }

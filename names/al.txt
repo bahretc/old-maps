@@ -450,7 +450,7 @@ Allegheny Center|PA,Allegheny,40.4534,-80.0059,0
 Allegheny County|PA,,40.469,-79.981,c
 Allegheny Furnace|PA,Blair,40.4898,-78.4072,0
 Allegheny Springs|PA,Warren,41.8267,-79.3039,0;TN,Blount,35.5854,-84.0438,x
-Allegheny West|PA,Philadelphia,40.0084,-75.1780,0
+Allegheny West|PA,Philadelphia,40.0084,-75.1780,0;PA,Allegheny,40.4517,-80.0162,z9
 Alleghenyville|PA,Berks,40.2343,-75.9885,11
 Allegiance|PA,Chester,39.9317,-75.6202,0
 Allegre|KY,Todd,36.9287,-87.2172,0
@@ -923,3 +923,8 @@ All Souls’ Church Summer Camp|NY,Sullivan,41.8455,-74.7730,z9
 Albemarle County Courthouse|VA,Charlottesville (city),38.0321,-78.4769,z9
 Albermarle and Chesapeake Canal|VA,Virginia Beach (city),36.7263,-76.1088,z9
 Altavista Downtown|VA,Campbell,37.1094,-79.2901,z9
+Albany Railroad Depot|GA,Dougherty,31.5821,-84.1499,z9
+Allegheny Second Ward Industrial|PA,Allegheny,40.4549,-80.0166,z9
+Alta Vista-Camp Fornance-Newman Park|SC,Richland,34.0234,-81.0500,z9
+Alamo Plaza|TX,Bexar,29.4254,-98.4859,z9
+Alcalde Street-Crockett School|TX,Dallas,32.7938,-96.7708,z9

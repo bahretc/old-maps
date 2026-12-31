@@ -89,7 +89,7 @@ Flatiron|OH,Perry,39.7453,-82.0976,0
 Flatiron District|NY,New York,40.7390,-73.9910,0
 Flatiron I|SD,Lawrence,44.3264,-103.7685,x
 Flatlands|NY,Kings,40.6212,-73.9349,0
-Flatonia|TX,Fayette,29.6877,-97.1086,10
+Flatonia|TX,Fayette,29.6877,-97.1086,10;TX,Fayette,29.6873,-97.1083,z9
 Flatrock|VA,Russell,37.0543,-81.9823,0;WV,Mason,38.8487,-82.0165,0
 Flatrock Crossing|TX,Medina,29.5727,-99.4023,0
 Flatrock Ford|TX,Hays,30.0705,-97.8908,0
@@ -172,7 +172,7 @@ Fletchers Landing|ME,Hancock,44.6056,-68.3928,0
 Fletchers Mill|FL,Hillsborough,28.0721,-82.4768,0
 Fletchers Point|FL,Hillsborough,28.0681,-82.4822,0
 Fletchers Pond|FL,Hillsborough,28.0977,-82.2388,0
-Fletcherville|GA,Thomas,30.8313,-83.9818,0;VA,Fauquier,38.7512,-77.8150,0
+Fletcherville|GA,Thomas,30.8313,-83.9818,0;VA,Fauquier,38.7512,-77.8150,0;GA,Thomas,30.8305,-83.9822,z9
 Flewellyn|TN,Robertson,36.4814,-86.9744,0
 Flickersville|MD,Washington,39.4504,-77.7022,0
 Flickerville|IL,Kankakee,41.2200,-87.9562,0;PA,Fulton,39.8565,-78.2383,0
@@ -344,7 +344,7 @@ Flowertown|TN,Coffee,35.3940,-86.2422,0
 Flowertown Estates|SC,Dorchester,33.0388,-80.1787,0
 Flowertown Village|SC,Dorchester,32.9943,-80.2234,0
 Flowerwood Estates|MD,Carroll,39.4134,-77.1036,0
-Flowery Branch|GA,Hall,34.1851,-83.9252,14
+Flowery Branch|GA,Hall,34.1851,-83.9252,14;GA,Hall,34.1850,-83.9253,z9
 Flowery City|NV,Storey,39.3160,-119.5935,x
 Flowery Mound|LA,Concordia,31.4293,-91.7643,x
 Flowing Spring|PA,Blair,40.4723,-78.2681,0
@@ -441,3 +441,4 @@ Florida Polytechnic University|FL,Polk,28.1501,-81.8460,y11
 Florida Poly|FL,Polk,28.1501,-81.8460,y11,Florida Polytechnic University
 Floyd Bennett Field|NY,Queens,40.5881,-73.8917,z9
 Fluvanna County Courthouse|VA,Fluvanna,37.8616,-78.2661,z9
+Florence Downtown|SC,Florence,34.1977,-79.7659,z9

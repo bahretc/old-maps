@@ -14,7 +14,7 @@ Chadbourn|NC,Columbus,34.3221,-78.8270,11
 Chadbourne|CA,Solano,38.2438,-122.0839,0
 Chadbourne Village|FL,Hillsborough,28.0424,-82.5290,0
 Chadbournes Mills|ME,York,43.6265,-70.7217,0
-Chadds Ford|PA,Delaware,39.8718,-75.5913,11
+Chadds Ford|PA,Delaware,39.8718,-75.5913,11;PA,Delaware,39.8716,-75.5915,z9
 Chadds Ford Junction|PA,Chester,39.8690,-75.5960,0
 Chadds Ford Knoll|PA,Chester,39.8676,-75.6072,0
 Chadds Ford West|PA,Chester,39.8708,-75.6374,0
@@ -73,14 +73,14 @@ Chalfant Valley|CA,Mono,37.5294,-118.3634,0
 Chalfants|OH,Perry,39.8692,-82.2851,0
 Chalfin Bridge|IL,Monroe,38.2120,-90.2687,0
 Chalfone Manor|MD,Baltimore,39.2773,-76.7816,0
-Chalfont|PA,Bucks,40.2884,-75.2091,12
+Chalfont|PA,Bucks,40.2884,-75.2091,12;PA,Bucks,40.2905,-75.2101,z9
 Chalfonte|DE,New Castle,39.8190,-75.5327,0
 Chalk|AR,Van Buren,35.5417,-92.2471,x;TX,Cottle,33.8784,-100.2234,0
 Chalk Bank Landing|CA,Siskiyou,41.9121,-121.6428,0
 Chalk Bluff|MS,Chickasaw,33.9284,-88.7734,x
 Chalk Buttes|MT,Carter,45.6603,-104.7422,x
 Chalk Hill|TX,Rusk,32.3529,-94.6510,0
-Chalk Level|MO,St. Clair,38.0934,-93.8097,0;NC,Forsyth,36.1568,-80.2053,x;TN,Hawkins,36.3579,-82.9949,0;VA,Pittsylvania,36.9185,-79.2778,0
+Chalk Level|MO,St. Clair,38.0934,-93.8097,0;NC,Forsyth,36.1568,-80.2053,x;TN,Hawkins,36.3579,-82.9949,0;VA,Pittsylvania,36.9185,-79.2778,0;GA,Coweta,33.3649,-84.7898,z9
 Chalk Mountain|TX,Erath,32.1543,-97.9109,0
 Chalk Point|MD,Anne Arundel,38.8362,-76.5386,0
 Chalker|GA,Washington,33.1615,-82.7349,x
@@ -127,7 +127,7 @@ Chambers Park|UT,Salt Lake,40.7077,-112.1077,0
 Chambers Spring|AR,Benton,36.1181,-94.4308,x
 Chambers Springs|AL,Clay,33.2921,-86.0405,0
 Chambers Townsite|UT,Salt Lake,40.7091,-112.1094,0
-Chambersburg|IL,Pike,39.8173,-90.6573,0;IN,Orange,38.5181,-86.3922,0;MO,Clark,40.5239,-91.7993,0;OH,Columbiana,40.7876,-81.0318,0;PA,Franklin,39.9376,-77.6611,14
+Chambersburg|IL,Pike,39.8173,-90.6573,0;IN,Orange,38.5181,-86.3922,0;MO,Clark,40.5239,-91.7993,0;OH,Columbiana,40.7876,-81.0318,0;PA,Franklin,39.9376,-77.6611,14;PA,Franklin,39.9298,-77.6620,z9
 Chambersville|AR,Calhoun,33.7479,-92.4313,0;DE,New Castle,39.3637,-75.5788,0;PA,Indiana,40.7053,-79.1578,0;TX,Collin,33.3062,-96.6358,0;VA,Frederick,39.1937,-78.2422,0
 Chambert Forest|SC,Anderson,34.4401,-82.7204,0
 Chamblee|AL,Tuscaloosa,33.2418,-87.1489,0;GA,DeKalb,33.8920,-84.2988,15;LA,Tensas,31.8615,-91.3579,0
@@ -260,7 +260,7 @@ Chapel Forest|VA,Roanoke (city),37.2354,-79.9531,0
 Chapel Gap|KY,Lincoln,37.4203,-84.5408,x
 Chapel Heights|MD,Carroll,39.5468,-77.0236,0;VA,Stafford,38.2851,-77.3513,0
 Chapel Heights Estates|GA,Carroll,33.5437,-85.0708,0
-Chapel Hill|AL,Chambers,32.9946,-85.4330,0;AL,Choctaw,32.2399,-88.1886,0;AL,Covington,31.0293,-86.2311,0;AL,Jefferson,33.3987,-86.7978,0;AL,Walker,33.8173,-87.2103,0;AL,Washington,31.6935,-88.4403,0;AR,Howard,33.9954,-93.8655,0;AR,Sevier,34.0343,-94.3963,0;DE,New Castle,39.7015,-75.7310,0;FL,Palm Beach,26.4981,-80.0742,0;GA,DeKalb,33.6784,-84.2069,0;GA,Douglas,33.6862,-84.7158,0;GA,Floyd,34.2401,-85.1349,0;IA,Scott,41.4923,-90.6474,x;IL,Lake,42.1781,-88.1001,0;IN,Marion,39.7750,-86.2819,0;IN,Monroe,38.9984,-86.4492,0;KY,Allen,36.7198,-86.2928,0;MD,Baltimore,39.4376,-76.6602,0;MD,Calvert,38.5210,-76.6125,0;MD,Prince George's,38.7234,-76.9825,0;MO,Lafayette,38.9175,-94.0583,0;MS,Attala,33.2623,-89.4681,x;MS,Hinds,32.1143,-90.5137,0;NC,Madison,35.9429,-82.7088,0;NC,Orange,35.9132,-79.0558,16;NJ,Monmouth,40.3973,-74.0704,0;OH,Perry,39.6237,-82.0535,0;SC,Berkeley,33.3466,-80.1095,x;TN,Henderson,35.5987,-88.4867,0;TN,Marshall,35.6265,-86.6933,11;TN,Maury,35.6337,-87.2517,0;TX,Smith,32.3113,-95.1919,0;UT,Davis,41.0944,-111.9430,0;VA,Alexandria (city),38.8193,-77.0878,0;NC,Orange,35.9144,-79.0444,z9
+Chapel Hill|AL,Chambers,32.9946,-85.4330,0;AL,Choctaw,32.2399,-88.1886,0;AL,Covington,31.0293,-86.2311,0;AL,Jefferson,33.3987,-86.7978,0;AL,Walker,33.8173,-87.2103,0;AL,Washington,31.6935,-88.4403,0;AR,Howard,33.9954,-93.8655,0;AR,Sevier,34.0343,-94.3963,0;DE,New Castle,39.7015,-75.7310,0;FL,Palm Beach,26.4981,-80.0742,0;GA,DeKalb,33.6784,-84.2069,0;GA,Douglas,33.6862,-84.7158,0;GA,Floyd,34.2401,-85.1349,0;IA,Scott,41.4923,-90.6474,x;IL,Lake,42.1781,-88.1001,0;IN,Marion,39.7750,-86.2819,0;IN,Monroe,38.9984,-86.4492,0;KY,Allen,36.7198,-86.2928,0;MD,Baltimore,39.4376,-76.6602,0;MD,Calvert,38.5210,-76.6125,0;MD,Prince George's,38.7234,-76.9825,0;MO,Lafayette,38.9175,-94.0583,0;MS,Attala,33.2623,-89.4681,x;MS,Hinds,32.1143,-90.5137,0;NC,Madison,35.9429,-82.7088,0;NC,Orange,35.9132,-79.0558,16;NJ,Monmouth,40.3973,-74.0704,0;OH,Perry,39.6237,-82.0535,0;SC,Berkeley,33.3466,-80.1095,x;TN,Henderson,35.5987,-88.4867,0;TN,Marshall,35.6265,-86.6933,11;TN,Maury,35.6337,-87.2517,0;TX,Smith,32.3113,-95.1919,0;UT,Davis,41.0944,-111.9430,0;VA,Alexandria (city),38.8193,-77.0878,0;NC,Orange,35.9144,-79.0444,z9;MD,Allegany,39.6380,-78.7618,z9
 Chapel Hill Estates|IL,Cook,42.1322,-87.8181,0
 Chapel Hill Manor|PA,Montgomery,40.1063,-75.0648,0
 Chapel Hills|MD,Harford,39.5590,-76.1702,0;VA,Albemarle,38.0682,-78.4764,0
@@ -288,7 +288,7 @@ Chapelville|MS,Lee,34.4401,-88.5909,0
 Chapelwood|AL,Tuscaloosa,33.2510,-87.6289,0
 Chapeno|TX,Starr,26.5509,-99.1339,6
 Chaperito|NM,San Miguel,35.3659,-104.9453,0
-Chapin|IA,Franklin,42.8336,-93.2221,6;ID,Teton,43.6433,-111.1108,0;IL,Macon,39.8814,-88.7740,0;IL,Morgan,39.7659,-90.3990,9;MI,Saginaw,43.1322,-84.3047,0;MO,Howell,36.6906,-91.7715,0;NY,Ontario,42.9187,-77.2347,0;SC,Lexington,34.1660,-81.3498,11;TX,Hood,32.5379,-97.6756,0;VA,Augusta,38.1487,-79.2773,0
+Chapin|IA,Franklin,42.8336,-93.2221,6;ID,Teton,43.6433,-111.1108,0;IL,Macon,39.8814,-88.7740,0;IL,Morgan,39.7659,-90.3990,9;MI,Saginaw,43.1322,-84.3047,0;MO,Howell,36.6906,-91.7715,0;NY,Ontario,42.9187,-77.2347,0;SC,Lexington,34.1660,-81.3498,11;TX,Hood,32.5379,-97.6756,0;VA,Augusta,38.1487,-79.2773,0;SC,Lexington,34.1666,-81.3498,z9
 Chapin Avenue|FL,Hillsborough,27.8997,-82.4964,0
 Chapin Green|FL,Hillsborough,27.8994,-82.4953,0
 Chapinville|MA,Worcester,42.3370,-71.6245,0;NY,Otsego,42.7351,-75.1824,0
@@ -347,7 +347,7 @@ Charlemagne|IL,Cook,42.1414,-87.8753,0
 Charlemagne East|IL,Cook,42.1411,-87.8667,0
 Charlemont|MA,Franklin,42.6279,-72.8698,0;VA,Bedford,37.4671,-79.4050,0
 Charlene|MD,Montgomery,39.1765,-77.1875,0
-Charleroi|PA,Washington,40.1378,-79.8981,12
+Charleroi|PA,Washington,40.1378,-79.8981,12;PA,Washington,40.1400,-79.9013,z9
 Charles|AL,Sumter,32.3218,-88.2859,0;GA,Stewart,32.1268,-84.8288,0;GA,Toombs,32.2219,-82.4287,0;MI,Mackinac,46.0145,-84.6925,0;NC,Iredell,35.9140,-80.8720,0
 Charles Chase Corner|ME,York,43.2943,-70.5889,0
 Charles City|IA,Floyd,43.0664,-92.6724,13;VA,Charles City,37.3435,-77.0730,11
@@ -368,7 +368,7 @@ Charles Village|MD,Baltimore (city),39.3232,-76.6133,0
 Charlesburg|WI,Calumet,43.9697,-88.1701,0
 Charlesmac Village|IN,Marion,39.6842,-85.9791,0
 Charlesmont|MD,Baltimore,39.2757,-76.4814,0;NC,Caldwell,35.9343,-81.5126,0
-Charleston|AR,Franklin,35.2970,-94.0363,11;AZ,Cochise,31.6358,-110.1725,x;IA,Lee,40.5909,-91.5313,0;IL,Coles,39.4961,-88.1762,14;KS,Gray,37.8653,-100.5649,0;KY,Clark,37.8749,-84.2226,x;KY,Hopkins,37.2248,-87.6720,0;ME,Penobscot,45.0851,-69.0406,0;MI,Sanilac,43.6592,-82.6860,0;MO,Mississippi,36.9209,-89.3506,12;MS,Tallahatchie,34.0068,-90.0568,11;NC,Halifax,36.1202,-77.3755,0;NJ,Burlington,40.0390,-74.8913,0;NV,Elko,41.6707,-115.5106,0;NY,Montgomery,42.8459,-74.3412,0;NY,Richmond,40.5368,-74.2374,0;OH,Ross,39.3695,-82.8193,x;OK,Harper,36.8558,-99.4387,x;OR,Coos,43.3401,-124.3301,0;PA,Mercer,41.2370,-80.3603,0;PA,Tioga,41.7684,-77.2444,0;SC,Charleston,32.7766,-79.9309,17;TN,Bradley,35.2873,-84.7583,10;TN,Tipton,35.4959,-89.5090,0;TX,Delta,33.3865,-95.5338,0;UT,Wasatch,40.4663,-111.4699,9;WA,Kitsap,47.5612,-122.6596,0;WV,Kanawha,38.3498,-81.6326,16
+Charleston|AR,Franklin,35.2970,-94.0363,11;AZ,Cochise,31.6358,-110.1725,x;IA,Lee,40.5909,-91.5313,0;IL,Coles,39.4961,-88.1762,14;KS,Gray,37.8653,-100.5649,0;KY,Clark,37.8749,-84.2226,x;KY,Hopkins,37.2248,-87.6720,0;ME,Penobscot,45.0851,-69.0406,0;MI,Sanilac,43.6592,-82.6860,0;MO,Mississippi,36.9209,-89.3506,12;MS,Tallahatchie,34.0068,-90.0568,11;NC,Halifax,36.1202,-77.3755,0;NJ,Burlington,40.0390,-74.8913,0;NV,Elko,41.6707,-115.5106,0;NY,Montgomery,42.8459,-74.3412,0;NY,Richmond,40.5368,-74.2374,0;OH,Ross,39.3695,-82.8193,x;OK,Harper,36.8558,-99.4387,x;OR,Coos,43.3401,-124.3301,0;PA,Mercer,41.2370,-80.3603,0;PA,Tioga,41.7684,-77.2444,0;SC,Charleston,32.7766,-79.9309,17;TN,Bradley,35.2873,-84.7583,10;TN,Tipton,35.4959,-89.5090,0;TX,Delta,33.3865,-95.5338,0;UT,Wasatch,40.4663,-111.4699,9;WA,Kitsap,47.5612,-122.6596,0;WV,Kanawha,38.3498,-81.6326,16;SC,Charleston,32.7857,-79.9367,z9
 Charleston County|SC,,32.825,-79.897,c
 Charleston Creek|MD,Charles,38.2854,-76.8511,0
 Charleston Crossing|IN,Hamilton,39.9542,-86.0269,0
@@ -384,7 +384,7 @@ Charleston Place|OH,Summit,40.9461,-81.4543,0;UT,Salt Lake,40.6452,-111.8394,0
 Charleston Springs|NJ,Monmouth,40.2007,-74.3732,0
 Charleston Square|LA,St. Tammany,30.2871,-89.7562,0
 Charleston View|CA,Inyo,35.9646,-115.8972,9
-Charlestown|IN,Clark,38.4531,-85.6702,13;MA,Suffolk,42.3779,-71.0620,0;MD,Allegany,39.5562,-78.9747,0;MD,Baltimore,39.2682,-76.7052,0;MD,Cecil,39.5737,-75.9749,11;NE,York,40.8167,-97.6928,x;NH,Sullivan,43.2387,-72.4245,9;NJ,Hunterdon,40.6893,-74.9724,0;OH,Portage,41.1631,-81.1479,0;OR,Umatilla,45.8887,-119.2975,0;PA,Armstrong,40.9606,-79.2562,0;PA,Chester,40.0987,-75.5530,0;PA,Franklin,39.8601,-77.9344,0;RI,Washington,41.3832,-71.6417,11
+Charlestown|IN,Clark,38.4531,-85.6702,13;MA,Suffolk,42.3779,-71.0620,0;MD,Allegany,39.5562,-78.9747,0;MD,Baltimore,39.2682,-76.7052,0;MD,Cecil,39.5737,-75.9749,11;NE,York,40.8167,-97.6928,x;NH,Sullivan,43.2387,-72.4245,9;NJ,Hunterdon,40.6893,-74.9724,0;OH,Portage,41.1631,-81.1479,0;OR,Umatilla,45.8887,-119.2975,0;PA,Armstrong,40.9606,-79.2562,0;PA,Chester,40.0987,-75.5530,0;PA,Franklin,39.8601,-77.9344,0;RI,Washington,41.3832,-71.6417,11;MD,Cecil,39.5739,-75.9751,z9
 Charlestown Beach|RI,Washington,41.3682,-71.6278,0
 Charlestown Commons|VA,Stafford,38.3069,-77.4312,0
 Charlestown Estates|TN,Montgomery,36.5600,-87.2722,0
@@ -419,7 +419,7 @@ Charlotte County|FL,,26.897,-81.997,c;VA,,37.012,-78.662,c
 Charlotte Court House|VA,Charlotte,37.0565,-78.6383,9
 Charlotte Furnace|KY,Carter,38.4117,-83.0332,0
 Charlotte Gardens|NY,Bronx,40.8348,-73.8924,0
-Charlotte Hall|MD,St. Mary's,38.4810,-76.7780,12
+Charlotte Hall|MD,St. Mary's,38.4810,-76.7780,12;MD,St. Mary's,38.4776,-76.7774,z9
 Charlotte Harbor|FL,Charlotte,26.9584,-82.0670,11
 Charlotte Landing|MI,Calhoun,42.3923,-84.7758,0
 Charlotte Park|FL,Charlotte,26.9101,-82.0540,9;TN,Davidson,36.1498,-86.8850,0
@@ -541,7 +541,7 @@ Chatham Hills|MD,Anne Arundel,39.0857,-76.5966,0;VA,Danville (city),36.6265,-79.
 Chatham Landing|VA,Stafford,38.3022,-77.4524,0
 Chatham Port|MA,Barnstable,41.7029,-69.9695,0
 Chatham Run|PA,Clinton,41.1715,-77.3653,0
-Chatham Village|VA,Stafford,38.3134,-77.4499,0
+Chatham Village|VA,Stafford,38.3134,-77.4499,0;PA,Allegheny,40.4288,-80.0178,z9
 Chatham Village of Towamencin|PA,Montgomery,40.2275,-75.3263,0
 Chatman Town|LA,St. James,30.0355,-90.8437,0
 Chatmire|FL,Marion,29.0672,-82.4529,0
@@ -706,7 +706,7 @@ Chepiwanoxet|RI,Kent,41.6729,-71.4481,0
 Chepstow|KS,Washington,39.6236,-96.9009,0
 Chepultepec|AL,Blount,33.9040,-86.4947,0
 Chequest|IA,Davis,40.8284,-92.2457,x
-Cheraw|CO,Otero,38.1070,-103.5102,8;MS,Marion,31.1557,-89.8434,0;SC,Chesterfield,34.6977,-79.8834,12
+Cheraw|CO,Otero,38.1070,-103.5102,8;MS,Marion,31.1557,-89.8434,0;SC,Chesterfield,34.6977,-79.8834,12;SC,Chesterfield,34.6975,-79.8872,z9
 Cherbourg|NC,Cumberland,35.1368,-79.0117,0
 Cherby-Maurlyn Estates|MD,Harford,39.7151,-76.3605,0
 Cherecobb Estates|GA,Cherokee,34.0751,-84.4438,0
@@ -883,7 +883,7 @@ Chest Springs|PA,Cambria,40.5801,-78.6070,7
 Chestang|AL,Washington,31.1618,-88.1144,0
 Chestatee|GA,Forsyth,34.2943,-83.9996,0
 Chestatee North|GA,Hall,34.3459,-83.9193,0
-Chester|AR,Crawford,35.6809,-94.1752,7;CA,Plumas,40.3063,-121.2319,12;CO,Saguache,38.3736,-106.3017,0;CT,Lower Connecticut River Valley,41.4032,-72.4509,0;FL,Nassau,30.6830,-81.5401,0;GA,Dodge,32.3938,-83.1529,11;IA,Howard,43.4911,-92.3604,7;ID,Fremont,43.9994,-111.5700,0;IL,Randolph,37.9137,-89.8221,13;IN,Wayne,39.8881,-84.8877,0;KY,Calloway,36.7464,-88.4526,x;LA,Winn,32.1115,-92.3132,0;MA,Hampden,42.2793,-72.9787,10;MD,Queen Anne's,38.9754,-76.2894,12;ME,Penobscot,45.4087,-68.4997,0;MI,Eaton,42.6059,-84.9147,0;MN,Olmsted,44.0069,-92.3452,0;MO,Newton,36.8562,-94.1463,x;MS,Choctaw,33.3587,-89.2384,0;MT,Liberty,48.5105,-110.9675,10;NE,Thayer,40.0103,-97.6184,8;NH,Rockingham,42.9568,-71.2573,0;NJ,Morris,40.7843,-74.6968,11;NY,Orange,41.3626,-74.2713,12;OH,Meigs,39.0876,-81.9226,0;OK,Major,36.2164,-98.9209,11;PA,Delaware,39.8496,-75.3557,15;SC,Chester,34.7049,-81.2143,12;SD,Lake,43.8950,-96.9264,9;TX,Tyler,30.9263,-94.5966,8;UT,Sanpete,39.4761,-111.5630,0;VA,Chesterfield,37.3568,-77.4417,13;VT,Windsor,43.2629,-72.5951,10;WA,Spokane,47.6180,-117.2505,0;WV,Hancock,40.6131,-80.5628,11
+Chester|AR,Crawford,35.6809,-94.1752,7;CA,Plumas,40.3063,-121.2319,12;CO,Saguache,38.3736,-106.3017,0;CT,Lower Connecticut River Valley,41.4032,-72.4509,0;FL,Nassau,30.6830,-81.5401,0;GA,Dodge,32.3938,-83.1529,11;IA,Howard,43.4911,-92.3604,7;ID,Fremont,43.9994,-111.5700,0;IL,Randolph,37.9137,-89.8221,13;IN,Wayne,39.8881,-84.8877,0;KY,Calloway,36.7464,-88.4526,x;LA,Winn,32.1115,-92.3132,0;MA,Hampden,42.2793,-72.9787,10;MD,Queen Anne's,38.9754,-76.2894,12;ME,Penobscot,45.4087,-68.4997,0;MI,Eaton,42.6059,-84.9147,0;MN,Olmsted,44.0069,-92.3452,0;MO,Newton,36.8562,-94.1463,x;MS,Choctaw,33.3587,-89.2384,0;MT,Liberty,48.5105,-110.9675,10;NE,Thayer,40.0103,-97.6184,8;NH,Rockingham,42.9568,-71.2573,0;NJ,Morris,40.7843,-74.6968,11;NY,Orange,41.3626,-74.2713,12;OH,Meigs,39.0876,-81.9226,0;OK,Major,36.2164,-98.9209,11;PA,Delaware,39.8496,-75.3557,15;SC,Chester,34.7049,-81.2143,12;SD,Lake,43.8950,-96.9264,9;TX,Tyler,30.9263,-94.5966,8;UT,Sanpete,39.4761,-111.5630,0;VA,Chesterfield,37.3568,-77.4417,13;VT,Windsor,43.2629,-72.5951,10;WA,Spokane,47.6180,-117.2505,0;WV,Hancock,40.6131,-80.5628,11;SC,Chester,34.7058,-81.2152,z9
 Chester Center|CT,Lower Connecticut River Valley,41.4030,-72.4569,11;MA,Hampden,42.2904,-72.9245,0;OH,Geauga,41.5342,-81.3379,0
 Chester County|PA,,39.973,-75.748,c;SC,,34.692,-81.160,c;TN,,35.422,-88.613,c
 Chester Downs|PA,Montgomery,40.1927,-75.5372,0
@@ -897,7 +897,7 @@ Chester Hill|PA,Clearfield,40.8898,-78.2283,10
 Chester Hill Park|NY,Westchester,40.9234,-73.8224,0
 Chester Plaza|PA,Delaware,39.8623,-75.4113,0
 Chester River Beach|MD,Queen Anne's,38.9709,-76.2116,0
-Chester Springs|PA,Chester,40.0951,-75.6169,0
+Chester Springs|PA,Chester,40.0951,-75.6169,0;PA,Chester,40.0986,-75.6231,z9
 Chesterbrook|PA,Chester,40.0757,-75.4591,10;VA,Fairfax,38.9215,-77.1533,0
 Chesterbrook Estates|VA,Fairfax,38.9282,-77.1328,0
 Chesterbrook Farms|VA,Chesterfield,37.3621,-77.4564,0
@@ -917,7 +917,7 @@ Chesterhaven Beach|MD,Queen Anne's,38.9787,-76.2750,0
 Chesterhill|OH,Morgan,39.4884,-81.8660,8
 Chesterland|OH,Geauga,41.5223,-81.3379,13
 Chesterton|IN,Hamilton,39.9289,-86.1208,0;IN,Porter,41.6106,-87.0642,14
-Chestertown|MD,Kent,39.2090,-76.0666,12;NY,Warren,43.6526,-73.8010,11;NY,Warren,43.6519,-73.8011,z9
+Chestertown|MD,Kent,39.2090,-76.0666,12;NY,Warren,43.6526,-73.8010,11;NY,Warren,43.6519,-73.8011,z9;MD,Kent,39.2087,-76.0646,z9
 Chestervale|IL,Logan,40.0923,-89.3218,0
 Chesterville|IL,Douglas,39.7034,-88.3912,0;IN,Dearborn,39.0678,-85.0522,0;MD,Kent,39.2759,-75.9152,0;ME,Franklin,44.5512,-70.0862,0;MS,Pontotoc,34.2865,-88.8256,0;OH,Morrow,40.4801,-82.6835,8;PA,Chester,39.7779,-75.8108,0;TX,Colorado,29.6100,-96.2075,0;WV,Wood,39.1556,-81.4982,0
 Chesterville Forest|MD,Kent,39.2684,-75.8933,0
@@ -940,7 +940,7 @@ Chestnut Glen|AL,Shelby,33.2848,-86.9197,0
 Chestnut Grove|AL,Coffee,31.5971,-85.9136,0;DE,Kent,39.1696,-75.5716,0;KY,Bath,38.0444,-83.8026,x;KY,Daviess,37.8778,-86.9310,x;KY,Shelby,38.3001,-85.2638,0;KY,Whitley,36.9252,-84.1810,x;MD,Frederick,39.4662,-77.2825,0;MD,Washington,39.4095,-77.6955,0;NC,Alleghany,36.5035,-81.0731,0;NC,Stokes,36.3226,-80.3848,0;PA,Clearfield,41.0251,-78.6600,0;PA,Indiana,40.6412,-79.1317,0;PA,Lycoming,41.1854,-76.5841,0;TN,Grundy,35.5112,-85.8172,0;TN,Hancock,36.5223,-83.1121,0;TN,Perry,35.6301,-87.8095,0;TN,Robertson,36.4134,-86.9075,0;TN,Stewart,36.5576,-87.8689,0;TN,Sumner,36.5359,-86.5294,0;TN,Union,36.2884,-83.7516,0;VA,Albemarle,38.1815,-78.4845,0;VA,Buckingham,37.4201,-78.6061,0;VA,Lancaster,37.8224,-76.4394,0
 Chestnut Grove Cottage Area|OH,Guernsey,39.9351,-81.4201,0
 Chestnut Grove Estates|VA,Frederick,39.3215,-78.2283,0
-Chestnut Hill|AL,Tuscaloosa,33.2751,-87.6011,0;GA,Carroll,33.7068,-84.9636,x;GA,Cobb,34.0698,-84.5708,0;GA,Hall,34.1987,-83.8610,0;IN,Clark,38.4759,-85.9327,0;IN,Hamilton,39.9403,-85.9553,0;MA,Middlesex,42.3307,-71.1662,0;MD,Baltimore,39.4054,-76.6197,0;MD,Harford,39.6129,-76.3533,0;MD,Howard,39.2890,-76.7914,0;MD,Wicomico,38.4251,-75.5619,0;NC,Ashe,36.5054,-81.3523,0;NC,Henderson,35.4748,-82.3426,0;PA,Dauphin,40.2509,-76.7839,0;PA,Erie,42.0812,-80.0909,0;PA,Lancaster,40.0482,-76.4394,0;PA,Lehigh,40.4976,-75.4996,0;PA,Northampton,40.7126,-75.2143,11;PA,Philadelphia,40.0771,-75.2074,0;PA,York,39.9220,-76.6627,0;PA,York,40.0637,-77.0855,0;TN,Benton,36.0928,-88.0056,0;TN,Cumberland,35.9620,-84.9097,0;TN,Jefferson,35.9301,-83.3402,0;TN,Sumner,36.5542,-86.4000,0;TN,Williamson,35.9770,-86.8242,0;VA,Chesterfield,37.4590,-77.5872,0;VA,Fairfax,38.8321,-77.2297,0;VA,James City,37.2514,-76.8069,0;VA,King George,38.2993,-77.1108,0;VA,Richmond,37.5626,-77.4219,0;WV,Hancock,40.4145,-80.5503,0;NC,Buncombe,35.6031,-82.5491,z9
+Chestnut Hill|AL,Tuscaloosa,33.2751,-87.6011,0;GA,Carroll,33.7068,-84.9636,x;GA,Cobb,34.0698,-84.5708,0;GA,Hall,34.1987,-83.8610,0;IN,Clark,38.4759,-85.9327,0;IN,Hamilton,39.9403,-85.9553,0;MA,Middlesex,42.3307,-71.1662,0;MD,Baltimore,39.4054,-76.6197,0;MD,Harford,39.6129,-76.3533,0;MD,Howard,39.2890,-76.7914,0;MD,Wicomico,38.4251,-75.5619,0;NC,Ashe,36.5054,-81.3523,0;NC,Henderson,35.4748,-82.3426,0;PA,Dauphin,40.2509,-76.7839,0;PA,Erie,42.0812,-80.0909,0;PA,Lancaster,40.0482,-76.4394,0;PA,Lehigh,40.4976,-75.4996,0;PA,Northampton,40.7126,-75.2143,11;PA,Philadelphia,40.0771,-75.2074,0;PA,York,39.9220,-76.6627,0;PA,York,40.0637,-77.0855,0;TN,Benton,36.0928,-88.0056,0;TN,Cumberland,35.9620,-84.9097,0;TN,Jefferson,35.9301,-83.3402,0;TN,Sumner,36.5542,-86.4000,0;TN,Williamson,35.9770,-86.8242,0;VA,Chesterfield,37.4590,-77.5872,0;VA,Fairfax,38.8321,-77.2297,0;VA,James City,37.2514,-76.8069,0;VA,King George,38.2993,-77.1108,0;VA,Richmond,37.5626,-77.4219,0;WV,Hancock,40.4145,-80.5503,0;NC,Buncombe,35.6031,-82.5491,z9;PA,Philadelphia,40.0717,-75.2126,z9
 Chestnut Hill Cove|MD,Anne Arundel,39.1701,-76.5414,0
 Chestnut Hill Estates|DE,New Castle,39.6793,-75.7066,0;MD,Howard,39.2926,-76.7983,0
 Chestnut Hill Meeting House|MA,Worcester,42.0451,-71.5781,0
@@ -998,7 +998,7 @@ Cheval Trails|MD,Anne Arundel,38.9798,-76.6319,0
 Cheval Wimbledon Village|FL,Hillsborough,28.1473,-82.5049,0
 Chevalle|VA,Prince William,38.7157,-77.4925,0
 Chevaux De Frise|WV,Ritchie,39.1562,-81.0187,0
-Cheverly|MD,Prince George's,38.9282,-76.9158,13
+Cheverly|MD,Prince George's,38.9282,-76.9158,13;MD,Prince George's,38.9255,-76.9144,z9
 Chevey Chase|LA,Concordia,31.6296,-91.7657,0
 Cheviers|MI,Alcona,44.5681,-83.7369,0
 Chevington Place|OH,Madison,39.9100,-83.4320,0
@@ -1067,7 +1067,7 @@ Chickahominy|VA,Henrico,37.6082,-77.4130,0
 Chickahominy Haven|VA,James City,37.3710,-76.8952,0
 Chickahominy Shores|VA,New Kent,37.3938,-76.9411,0
 Chickalah|AR,Yell,35.1643,-93.2785,0
-Chickamauga|GA,Walker,34.8712,-85.2908,12
+Chickamauga|GA,Walker,34.8712,-85.2908,12;GA,Walker,34.8695,-85.2942,z9
 Chickamaw Beach|MN,Cass,46.7436,-94.3853,7
 Chickaree|PA,Cambria,40.4459,-78.8817,0
 Chickasaw|AL,Colbert,34.8865,-88.0770,x;AL,Mobile,30.7638,-88.0747,13;IA,Chickasaw,43.0339,-92.4952,0;IL,Will,41.6303,-87.9456,0;LA,LaSalle,31.8427,-92.2074,0;LA,West Carroll,32.9626,-91.3309,0;OH,Mercer,40.4370,-84.4933,8
@@ -1083,7 +1083,7 @@ Chickasawhatchee|GA,Terrell,31.7013,-84.3746,0
 Chickasha|OK,Grady,35.0526,-97.9364,14
 Chicken Bristle|IL,Douglas,39.8361,-88.3667,0;KY,Lincoln,37.4859,-84.7699,0
 Chickentown|PA,Northampton,40.6812,-75.3888,0
-Chickies|PA,Lancaster,40.0570,-76.5247,0
+Chickies|PA,Lancaster,40.0570,-76.5247,0;PA,Lancaster,40.0577,-76.5262,z9
 Chicks Corner|NH,Carroll,43.8029,-71.4729,0
 Chickville|NH,Carroll,43.7301,-71.1562,0
 Chickwan|OH,Harrison,40.2326,-80.8826,0
@@ -1202,7 +1202,7 @@ China Springs|TX,McLennan,31.6524,-97.3078,0
 China Town|OR,Baker,44.4929,-117.6994,0
 Chinaberry Manor|MD,Wicomico,38.3382,-75.6477,0
 Chinati|TX,Presidio,29.8241,-104.6058,0
-Chinatown|CA,Alameda,37.7999,-122.2702,0;CA,Amador,38.3535,-120.9288,x;CA,Mono,38.2138,-119.0140,0;CA,San Francisco,37.7966,-122.4086,0;CA,Santa Clara,37.3338,-121.8902,x;DC,District of Columbia,38.9009,-77.0228,0;IL,Cook,41.8517,-87.6292,0;IL,Madison,38.7270,-89.9470,0;MT,Beaverhead,44.8827,-113.1956,0;NY,New York,40.7165,-73.9963,0;PA,Philadelphia,39.9534,-75.1546,0;SD,Lawrence,44.3792,-103.7213,0;WI,Fond du Lac,43.6846,-88.1633,0
+Chinatown|CA,Alameda,37.7999,-122.2702,0;CA,Amador,38.3535,-120.9288,x;CA,Mono,38.2138,-119.0140,0;CA,San Francisco,37.7966,-122.4086,0;CA,Santa Clara,37.3338,-121.8902,x;DC,District of Columbia,38.9009,-77.0228,0;IL,Cook,41.8517,-87.6292,0;IL,Madison,38.7270,-89.9470,0;MT,Beaverhead,44.8827,-113.1956,0;NY,New York,40.7165,-73.9963,0;PA,Philadelphia,39.9534,-75.1546,0;SD,Lawrence,44.3792,-103.7213,0;WI,Fond du Lac,43.6846,-88.1633,0;MD,Baltimore (city),39.2939,-76.6184,z9
 Chinchilla|PA,Lackawanna,41.4751,-75.6771,11
 Chinchuba|LA,St. Tammany,30.3871,-90.0798,0
 Chincoteague|VA,Accomack,37.9332,-75.3788,12
@@ -1530,7 +1530,7 @@ Churchland West|VA,Portsmouth (city),36.8701,-76.4099,0
 Churchs Ferry|ND,Ramsey,48.2692,-99.1901,8
 Churchton|MD,Anne Arundel,38.8026,-76.5369,0;TN,Dyer,36.1192,-89.1776,0
 Churchtown|NJ,Salem,39.6721,-75.5099,0;NY,Columbia,42.1762,-73.7187,0;OH,Washington,39.4673,-81.5479,0;PA,Cumberland,40.1651,-77.0841,0;PA,Lancaster,40.1332,-75.9647,10
-Churchville|IA,Warren,41.3967,-93.7511,0;IL,DuPage,41.9350,-87.9540,0;MD,Harford,39.5612,-76.2455,0;MI,Chippewa,46.5184,-84.1231,0;NY,Monroe,43.1042,-77.8845,11;NY,Oneida,43.1898,-75.5763,0;PA,Bedford,40.1648,-78.5122,0;PA,Berks,40.4026,-75.5852,0;PA,Bucks,40.1862,-75.0188,11;PA,Clarion,41.1034,-79.4198,0;PA,Northampton,40.7520,-75.2502,0;VA,Augusta,38.2262,-79.1623,8;WV,Lewis,39.0973,-80.5915,0
+Churchville|IA,Warren,41.3967,-93.7511,0;IL,DuPage,41.9350,-87.9540,0;MD,Harford,39.5612,-76.2455,0;MI,Chippewa,46.5184,-84.1231,0;NY,Monroe,43.1042,-77.8845,11;NY,Oneida,43.1898,-75.5763,0;PA,Bedford,40.1648,-78.5122,0;PA,Berks,40.4026,-75.5852,0;PA,Bucks,40.1862,-75.0188,11;PA,Clarion,41.1034,-79.4198,0;PA,Northampton,40.7520,-75.2502,0;VA,Augusta,38.2262,-79.1623,8;WV,Lewis,39.0973,-80.5915,0;PA,Bucks,40.1823,-75.0133,z9
 Churchwood|VA,Pulaski,37.2007,-80.6095,x
 Churdan|IA,Greene,42.1519,-94.4744,8
 Churntop|KY,Clinton,36.6628,-85.1358,x
@@ -1606,3 +1606,18 @@ Chesterfield Highlands|VA,Colonial Heights (city),37.2477,-77.4077,z9
 Chestnut Hill-Plateau|VA,Richmond,37.5633,-77.4211,z9
 Christiansburg Downtown|VA,Montgomery,37.1296,-80.4105,z9
 Church Hill North|VA,Richmond (city),37.5330,-77.4156,z9
+Chatsworth Downtown|GA,Murray,34.7678,-84.7684,z9
+Chicopee Mill and Village|GA,Hall,34.2533,-83.8457,z9
+Churches of Canon|GA,Hart,34.3449,-83.1095,z9
+Charles Village-Abell|MD,Baltimore (city),39.3244,-76.6150,z9
+Charlestown Village|PA,Chester,40.0996,-75.5564,z9
+Chester Creek|PA,Delaware,39.9233,-75.4904,z9
+Chester Heights Camp Meeting|PA,Delaware,39.8901,-75.4671,z9
+Church Farm School|PA,Chester,40.0316,-75.5944,z9
+Charleston Cemeteries|SC,Charleston,32.8163,-79.9455,z9
+Charleston Naval Hospital|SC,Charleston,32.8651,-79.9757,z9
+Charleston Navy Yard|SC,Charleston,32.8623,-79.9647,z9
+Charleston Navy Yard Officers' Quarters|SC,Charleston,32.8696,-79.9693,z9
+Charleston Old and|SC,Charleston,32.7811,-79.9255,z9
+Charnwood|TX,Smith,32.3412,-95.2974,z9
+Childress Commercial and Civic|TX,Childress,34.4260,-100.1949,z9

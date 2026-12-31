@@ -287,7 +287,7 @@ White Hill Estates|UT,Salt Lake,40.6777,-111.7774,0
 White Hills|AZ,Mohave,35.7380,-114.3975,15;CT,Naugatuck Valley,41.3343,-73.1509,0;LA,East Baton Rouge,30.5980,-91.1390,0;SC,Kershaw,34.1640,-80.7893,0
 White Hollow|TN,Union,36.3467,-83.8952,0
 White Horn|TN,Hawkins,36.2845,-83.0560,0
-White Horse|CA,Modoc,41.3110,-121.3983,0;NJ,Mercer,40.1907,-74.7024,11;PA,Bucks,40.3745,-75.3121,0;PA,Lancaster,40.0348,-75.9938,0;SC,Greenville,34.8148,-82.4398,0;SD,Todd,43.3083,-100.5965,11;WA,Snohomish,48.2687,-121.7062,0
+White Horse|CA,Modoc,41.3110,-121.3983,0;NJ,Mercer,40.1907,-74.7024,11;PA,Bucks,40.3745,-75.3121,0;PA,Lancaster,40.0348,-75.9938,0;SC,Greenville,34.8148,-82.4398,0;SD,Todd,43.3083,-100.5965,11;WA,Snohomish,48.2687,-121.7062,0;PA,Chester,39.9907,-75.4689,z9
 White Horse Beach|MA,Plymouth,41.9309,-70.5578,0
 White Horse Farm|DE,Sussex,38.6918,-75.2530,0
 White Horse Heights|SC,Greenville,34.8610,-82.4590,0
@@ -324,7 +324,7 @@ White Mills Junction|KY,Hardin,37.5776,-86.0355,0
 White Mound|TX,Grayson,33.5168,-96.5103,0
 White Mountain Lake|AZ,Navajo,34.3487,-109.9979,14
 White Mountain Lakes Estates|AZ,Navajo,34.3553,-109.9959,0
-White Oak|AL,Barbour,31.9004,-85.3391,0;AL,Franklin,34.5476,-87.9945,0;AL,Henry,31.7685,-85.1524,0;AL,Marshall,34.2404,-86.2444,0;AR,Franklin,35.5462,-93.8591,0;AR,Greene,36.1865,-90.2495,0;AR,Johnson,35.5762,-93.6763,0;GA,Camden,31.0313,-81.7304,0;GA,Coweta,33.4023,-84.7497,0;GA,Walker,34.9737,-85.2722,0;IA,Polk,41.6750,-93.5344,0;IL,Montgomery,39.5098,-89.5712,0;KY,Bath,38.2043,-83.7732,0;KY,Garrard,37.7379,-84.6430,0;KY,Harrison,38.4039,-84.3848,x;KY,Lincoln,37.3346,-84.5947,x;KY,Morgan,37.8584,-83.2021,0;MD,Harford,39.5312,-76.3263,0;MD,Montgomery,39.0398,-76.9930,11;MI,Ingham,42.5242,-84.1908,0;MO,Dunklin,36.3303,-90.0279,6;MS,Panola,34.4909,-90.1593,0;MS,Smith,32.0707,-89.6879,0;MS,Tunica,34.6459,-90.3543,8;NC,Bladen,34.7496,-78.7081,12;NC,Gates,36.4463,-76.7869,0;NC,Guilford,36.1065,-79.7731,0;NC,Halifax,36.1854,-77.8569,0;NC,Nash,35.9282,-78.0378,0;NC,Union,35.0238,-80.7412,0;NC,Wake,35.6660,-78.5764,0;OH,Brown,39.0159,-83.8769,0;OH,Fayette,39.6889,-83.3444,0;OH,Hamilton,39.2131,-84.5994,12;OK,Cherokee,35.7257,-95.0297,0;OK,Craig,36.6204,-95.2641,12;PA,Allegheny,40.3376,-79.8092,13;PA,Lancaster,40.2051,-76.3922,0;SC,Clarendon,33.5599,-80.2179,0;SC,Fairfield,34.4743,-81.1165,0;SC,Greenville,34.8823,-82.3682,0;SC,Horry,33.8704,-79.0664,0;TN,Campbell,36.5348,-84.0346,0;TN,Hamilton,35.0917,-85.3088,0;TN,Macon,36.5992,-85.9864,0;TN,Morgan,36.0117,-84.6099,0;TX,Gregg,32.5279,-94.8613,13;TX,Marion,32.8707,-94.4099,0;TX,Titus,33.2893,-95.0102,0;VA,Halifax,36.8062,-79.0225,0;VA,Newport News (city),37.0461,-76.4772,0;VA,Stafford,38.3007,-77.3753,0;WI,Lafayette,42.5183,-90.2771,0;WV,Raleigh,37.6929,-81.0729,0;WV,Ritchie,39.1856,-80.9068,0;WV,Upshur,39.0723,-80.2559,0
+White Oak|AL,Barbour,31.9004,-85.3391,0;AL,Franklin,34.5476,-87.9945,0;AL,Henry,31.7685,-85.1524,0;AL,Marshall,34.2404,-86.2444,0;AR,Franklin,35.5462,-93.8591,0;AR,Greene,36.1865,-90.2495,0;AR,Johnson,35.5762,-93.6763,0;GA,Camden,31.0313,-81.7304,0;GA,Coweta,33.4023,-84.7497,0;GA,Walker,34.9737,-85.2722,0;IA,Polk,41.6750,-93.5344,0;IL,Montgomery,39.5098,-89.5712,0;KY,Bath,38.2043,-83.7732,0;KY,Garrard,37.7379,-84.6430,0;KY,Harrison,38.4039,-84.3848,x;KY,Lincoln,37.3346,-84.5947,x;KY,Morgan,37.8584,-83.2021,0;MD,Harford,39.5312,-76.3263,0;MD,Montgomery,39.0398,-76.9930,11;MI,Ingham,42.5242,-84.1908,0;MO,Dunklin,36.3303,-90.0279,6;MS,Panola,34.4909,-90.1593,0;MS,Smith,32.0707,-89.6879,0;MS,Tunica,34.6459,-90.3543,8;NC,Bladen,34.7496,-78.7081,12;NC,Gates,36.4463,-76.7869,0;NC,Guilford,36.1065,-79.7731,0;NC,Halifax,36.1854,-77.8569,0;NC,Nash,35.9282,-78.0378,0;NC,Union,35.0238,-80.7412,0;NC,Wake,35.6660,-78.5764,0;OH,Brown,39.0159,-83.8769,0;OH,Fayette,39.6889,-83.3444,0;OH,Hamilton,39.2131,-84.5994,12;OK,Cherokee,35.7257,-95.0297,0;OK,Craig,36.6204,-95.2641,12;PA,Allegheny,40.3376,-79.8092,13;PA,Lancaster,40.2051,-76.3922,0;SC,Clarendon,33.5599,-80.2179,0;SC,Fairfield,34.4743,-81.1165,0;SC,Greenville,34.8823,-82.3682,0;SC,Horry,33.8704,-79.0664,0;TN,Campbell,36.5348,-84.0346,0;TN,Hamilton,35.0917,-85.3088,0;TN,Macon,36.5992,-85.9864,0;TN,Morgan,36.0117,-84.6099,0;TX,Gregg,32.5279,-94.8613,13;TX,Marion,32.8707,-94.4099,0;TX,Titus,33.2893,-95.0102,0;VA,Halifax,36.8062,-79.0225,0;VA,Newport News (city),37.0461,-76.4772,0;VA,Stafford,38.3007,-77.3753,0;WI,Lafayette,42.5183,-90.2771,0;WV,Raleigh,37.6929,-81.0729,0;WV,Ritchie,39.1856,-80.9068,0;WV,Upshur,39.0723,-80.2559,0;SC,Fairfield,34.4741,-81.1170,z9
 White Oak Bluff|AR,Cleveland,34.0315,-92.3060,0
 White Oak Bottom|NJ,Ocean,40.0207,-74.1990,0
 White Oak Cliffs|SC,Oconee,34.7023,-82.9674,0
@@ -458,7 +458,7 @@ Whitehall Landing|DE,Kent,39.2507,-75.4766,0
 Whitehall Manor|MD,Anne Arundel,39.0104,-76.4300,0;MD,Montgomery,38.9826,-77.1100,0
 Whitehall Shores|NC,Camden,36.2927,-76.1469,0
 Whitehall Terrace|SC,Charleston,32.8735,-79.7484,0
-Whitehaven|MD,Wicomico,38.2693,-75.7910,8;TN,Shelby,35.0273,-90.0293,0
+Whitehaven|MD,Wicomico,38.2693,-75.7910,8;TN,Shelby,35.0273,-90.0293,0;MD,Wicomico,38.2686,-75.7907,z9
 Whitehawk|CA,Plumas,39.7205,-120.5510,11
 Whitehead|AL,Lauderdale,34.8881,-87.3272,0;MS,Tallahatchie,33.8487,-90.2987,0;NC,Alleghany,36.4674,-81.1529,0;TN,Marshall,35.4801,-86.7889,0;TX,Hunt,32.8682,-96.2603,0;UT,Salt Lake,40.7863,-111.9377,0
 Whitehead Crossroads|FL,Washington,30.7044,-85.7677,0
@@ -626,7 +626,7 @@ Whitpain Hills|PA,Montgomery,40.1701,-75.3035,0
 Whitpain Manor|PA,Montgomery,40.1522,-75.3112,0
 Whitpain Woods|PA,Montgomery,40.1656,-75.3167,0
 Whits Point|VA,Mecklenburg,36.5529,-78.3669,0
-Whitsett|KY,Perry,37.3150,-83.1670,x;NC,Guilford,36.0712,-79.5645,9;PA,Fayette,40.1042,-79.7506,0;TX,Live Oak,28.6342,-98.2720,0;NC,Guilford,36.0687,-79.5633,z9
+Whitsett|KY,Perry,37.3150,-83.1670,x;NC,Guilford,36.0712,-79.5645,9;PA,Fayette,40.1042,-79.7506,0;TX,Live Oak,28.6342,-98.2720,0;NC,Guilford,36.0687,-79.5633,z9;PA,Fayette,40.1081,-79.7561,z9
 Whitsitt|AL,Hale,32.6010,-87.5922,0
 Whitson|AL,Tuscaloosa,33.5687,-87.4078,0;NC,Mitchell,36.0909,-82.3035,0;TX,Coryell,31.3338,-97.4406,0
 Whitson Ridge|VA,Stafford,38.4661,-77.4418,0
@@ -690,3 +690,7 @@ Whitworth University-Adult Degree Programs|WA,Spokane,47.7516,-117.4116,y8
 White Oak New Town|NC,Guilford,36.1066,-79.7789,z9
 Wheeler Hill|NY,Dutchess,41.5787,-73.9465,z9
 Wharf Area|VA,Staunton (city),38.1475,-79.0726,z9
+Whitehall Street Retail|GA,Fulton,33.7522,-84.3923,z9
+Whittier Mills|GA,Fulton,33.8121,-84.4832,z9
+Whiteford-Cardiff|MD,Harford,39.7156,-76.3383,z9
+Whitman Street Area|SC,Orangeburg,33.4913,-80.8580,z9

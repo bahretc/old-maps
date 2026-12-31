@@ -41,7 +41,7 @@ Sygan|PA,Allegheny,40.3540,-80.1367,0
 Sygan Hill|PA,Allegheny,40.3562,-80.1348,0
 Sykes|CA,Inyo,36.0366,-117.9604,0;MS,Clarke,32.0940,-88.5923,0;MS,Monroe,33.7732,-88.6109,x;TN,Smith,36.1234,-85.9778,0
 Sykeston|ND,Wells,47.4650,-99.3996,7
-Sykesville|MD,Carroll,39.3737,-76.9678,12;NJ,Burlington,40.0637,-74.6185,0;PA,Jefferson,41.0503,-78.8223,10
+Sykesville|MD,Carroll,39.3737,-76.9678,12;NJ,Burlington,40.0637,-74.6185,0;PA,Jefferson,41.0503,-78.8223,10;MD,Carroll,39.3681,-76.9688,z9
 Sylacauga|AL,Talladega,33.1732,-86.2516,14
 Sylamore|AR,Izard,35.9415,-92.1082,0
 Sylco|TN,Polk,35.0340,-84.5985,0
@@ -83,7 +83,7 @@ Sylvanite|MT,Lincoln,48.7163,-115.8744,12
 Sylvarena|MS,Smith,32.0110,-89.3806,6
 Sylvatus|VA,Carroll,36.8585,-80.7637,0
 Sylverino|AR,Miller,33.3168,-93.9377,0
-Sylvester|GA,Worth,31.5307,-83.8355,12;KY,Knott,37.3037,-82.8696,x;MI,Mecosta,43.5398,-85.2545,0;PA,Tioga,41.9637,-77.5589,0;TX,Fisher,32.7209,-100.2543,9;WV,Boone,38.0104,-81.5576,7
+Sylvester|GA,Worth,31.5307,-83.8355,12;KY,Knott,37.3037,-82.8696,x;MI,Mecosta,43.5398,-85.2545,0;PA,Tioga,41.9637,-77.5589,0;TX,Fisher,32.7209,-100.2543,9;WV,Boone,38.0104,-81.5576,7;GA,Worth,31.5270,-83.8376,z9
 Sylvia|AR,Marion,36.1078,-92.6024,x;FL,Hillsborough,28.0597,-82.4665,0;KS,Reno,37.9578,-98.4081,8;TN,Dickson,36.1717,-87.4256,0;WV,Raleigh,37.7728,-81.1610,x
 Sylvia Andrea Colonia|TX,El Paso,31.5740,-106.2686,0
 Sylvia Colonia|TX,Hidalgo,26.2142,-97.9853,0

@@ -75,7 +75,7 @@ Hadden Crossroads|SC,Spartanburg,34.9351,-82.0032,0
 Hadden Heights|SC,Spartanburg,34.9360,-82.0170,0
 Haddens|LA,Vernon,31.1863,-93.5332,0
 Haddenville|PA,Fayette,39.9295,-79.7712,0
-Haddington|PA,Philadelphia,39.9679,-75.2171,0;PA,Philadelphia,39.9693,-75.2357,0
+Haddington|PA,Philadelphia,39.9679,-75.2171,0;PA,Philadelphia,39.9693,-75.2357,0;PA,Delaware,39.9613,-75.2421,z9
 Haddix|KY,Breathitt,37.4873,-83.3482,0
 Haddleton|WV,Boone,38.0445,-81.8304,0
 Haddock|AL,Lauderdale,34.9884,-88.1559,x;GA,Jones,33.0326,-83.4291,0;PA,Schuylkill,40.8815,-76.0058,0;SC,Orangeburg,33.4821,-80.8968,0
@@ -128,7 +128,7 @@ Hagerman|ID,Gooding,42.8121,-114.8987,10;NM,Chaves,33.1151,-104.3269,10;NY,Suffo
 Hagerman Heights|NM,Eddy,32.4162,-104.2213,0
 Hagero|PA,Somerset,40.1815,-78.8139,0
 Hagers Grove|MO,Shelby,39.8311,-92.2232,0
-Hagerstown|IN,Wayne,39.9112,-85.1616,11;MD,Washington,39.6418,-77.7200,15
+Hagerstown|IN,Wayne,39.9112,-85.1616,11;MD,Washington,39.6418,-77.7200,15;MD,Washington,39.6398,-77.7180,z9
 Hagersville|PA,Bucks,40.4070,-75.2502,0
 Hagerty|IA,Dickinson,43.3130,-95.3292,0;IA,Monroe,41.0770,-92.8602,0;OH,Pickaway,39.6690,-82.9571,x
 Hagerville|NJ,Salem,39.5334,-75.4663,0;TX,Houston,31.3446,-95.0813,0
@@ -149,7 +149,7 @@ Hague|FL,Alachua,29.7705,-82.4212,0;ND,Emmons,46.0286,-99.9957,6;NY,Warren,43.74
 Hague Crossing|NY,St. Lawrence,44.7278,-75.2352,0
 Hagys Corner|TN,Shelby,35.4040,-89.7667,0
 Hahatonka|MO,Camden,37.9731,-92.7691,0
-Hahira|GA,Lowndes,30.9913,-83.3727,12
+Hahira|GA,Lowndes,30.9913,-83.3727,12;GA,Lowndes,30.9911,-83.3737,z9
 Hahn|ID,Lemhi,44.3721,-113.2175,0;MO,Bollinger,37.2053,-90.0698,0;NM,Bernalillo,35.1306,-106.6347,0;TX,Wharton,29.2814,-96.3969,0
 Hahnaman|IL,Whiteside,41.6317,-89.6351,0
 Hahns Mill|MD,Carroll,39.6795,-77.0897,0;MO,Madison,37.5587,-90.1551,0
@@ -438,7 +438,7 @@ Hamblim|KY,Bell,36.6555,-83.8770,0
 Hamblin|CA,Kings,36.3297,-119.6098,0;MT,McCone,47.6814,-105.6544,x
 Hambone|CA,Siskiyou,41.3349,-121.6978,0
 Hambright|TN,Polk,35.2126,-84.5122,0
-Hamburg|AL,Perry,32.5279,-87.2864,0;AL,Wilcox,31.9760,-87.0355,0;AR,Ashley,33.2282,-91.7976,11;CA,Siskiyou,41.7829,-123.0603,0;CT,Lower Connecticut River Valley,41.3845,-72.3501,0;FL,Madison,30.5658,-83.5268,0;IA,Fremont,40.6044,-95.6578,10;IL,Bond,38.8662,-89.2748,0;IL,Calhoun,39.2300,-90.7176,7;IN,Clark,38.3834,-85.7675,0;IN,Franklin,39.3809,-85.2508,7;KS,Pawnee,38.1256,-99.1704,0;LA,Avoyelles,31.0307,-91.9315,0;MI,Livingston,42.4486,-83.8016,0;MN,Carver,44.7333,-93.9672,9;MO,St. Charles,38.6698,-90.7318,0;MS,Franklin,31.5788,-91.0668,0;NJ,Sussex,41.1534,-74.5763,12;NY,Erie,42.7159,-78.8295,13;NY,Greene,42.2343,-73.8501,0;OH,Fairfield,39.6545,-82.6607,11;OH,Perry,39.5834,-82.1026,x;OH,Preble,39.8873,-84.6763,0;PA,Berks,40.5556,-75.9819,12;SC,Aiken,33.4799,-81.9579,0;TN,Hardin,35.0948,-88.3042,0;TN,Marion,35.0067,-85.7025,0;VA,Page,38.6582,-78.5145,0;VA,Shenandoah,38.8051,-78.6375,0;WI,Marathon,45.0905,-89.8851,0
+Hamburg|AL,Perry,32.5279,-87.2864,0;AL,Wilcox,31.9760,-87.0355,0;AR,Ashley,33.2282,-91.7976,11;CA,Siskiyou,41.7829,-123.0603,0;CT,Lower Connecticut River Valley,41.3845,-72.3501,0;FL,Madison,30.5658,-83.5268,0;IA,Fremont,40.6044,-95.6578,10;IL,Bond,38.8662,-89.2748,0;IL,Calhoun,39.2300,-90.7176,7;IN,Clark,38.3834,-85.7675,0;IN,Franklin,39.3809,-85.2508,7;KS,Pawnee,38.1256,-99.1704,0;LA,Avoyelles,31.0307,-91.9315,0;MI,Livingston,42.4486,-83.8016,0;MN,Carver,44.7333,-93.9672,9;MO,St. Charles,38.6698,-90.7318,0;MS,Franklin,31.5788,-91.0668,0;NJ,Sussex,41.1534,-74.5763,12;NY,Erie,42.7159,-78.8295,13;NY,Greene,42.2343,-73.8501,0;OH,Fairfield,39.6545,-82.6607,11;OH,Perry,39.5834,-82.1026,x;OH,Preble,39.8873,-84.6763,0;PA,Berks,40.5556,-75.9819,12;SC,Aiken,33.4799,-81.9579,0;TN,Hardin,35.0948,-88.3042,0;TN,Marion,35.0067,-85.7025,0;VA,Page,38.6582,-78.5145,0;VA,Shenandoah,38.8051,-78.6375,0;WI,Marathon,45.0905,-89.8851,0;PA,Berks,40.5527,-75.9823,z9
 Hamburg Farms|CA,Merced,36.8794,-120.7638,0
 Hamburg Heights|PA,Berks,40.5664,-75.9825,0
 Hamburg Landing|IL,Union,37.4064,-89.4123,0
@@ -455,7 +455,7 @@ Hametown|OH,Summit,40.9951,-81.6679,0;PA,York,39.7984,-76.6791,0
 Hamil|AR,Randolph,36.4031,-91.0654,0
 Hamill|SD,Tripp,43.5947,-99.6815,10
 Hamillville|TN,Hamilton,35.1245,-85.2327,0
-Hamilton|AL,Marion,34.1423,-87.9886,13;AR,Garland,34.7048,-93.1332,0;AR,Lonoke,34.6220,-91.7193,0;CO,Moffat,40.3672,-107.6131,0;GA,Harris,32.7579,-84.8749,11;IA,Marion,41.1692,-92.9033,7;IL,Hancock,40.3964,-91.3390,11;IN,Boone,39.9750,-86.2547,x;IN,Clinton,40.3448,-86.6181,0;IN,Madison,40.1231,-85.7850,0;IN,St. Joseph,41.7323,-86.4781,0;IN,Steuben,41.5337,-84.9127,11;KS,Greenwood,37.9795,-96.1642,7;KY,Boone,38.8834,-84.7816,0;LA,West Feliciana,30.8027,-91.3118,0;MA,Essex,42.6362,-70.8431,0;MA,Worcester,42.2562,-71.7676,0;MD,Baltimore,39.3223,-76.5222,0;MD,Baltimore (city),39.3565,-76.5569,0;MI,Allegan,42.6772,-86.0061,0;MN,Fillmore,43.7616,-92.4485,0;MO,Caldwell,39.7436,-93.9983,11;MS,Benton,34.9168,-89.0540,0;MS,Monroe,33.7404,-88.4112,11;MT,Ravalli,46.2469,-114.1604,12;NC,Martin,35.9446,-77.2097,8;ND,Pembina,48.8086,-97.4529,5;NJ,Monmouth,40.2071,-74.0813,0;NJ,Somerset,40.5062,-74.6202,0;NV,White Pine,39.2530,-115.4864,0;NY,Madison,42.8270,-75.5446,12;OH,Butler,39.3995,-84.5613,16;OH,Monroe,39.7651,-81.2412,0;OR,Grant,44.7404,-119.3091,0;PA,Jefferson,40.9242,-79.0809,0;PA,Northumberland,40.8573,-76.7705,0;RI,Washington,41.5484,-71.4412,0;TN,Sullivan,36.4987,-82.2615,0;TX,Hamilton,31.7038,-98.1239,12;VA,Cumberland,37.6590,-78.1250,0;VA,Dinwiddie,37.0293,-77.6053,0;VA,Loudoun,39.1343,-77.6625,9;WA,Skagit,48.5215,-121.9893,8;WI,Fond du Lac,43.6975,-88.4587,x;WI,Ozaukee,43.2842,-87.9718,0;WV,Fayette,38.0207,-81.2484,x;WV,Fayette,38.0215,-81.2632,0;NC,Martin,35.9459,-77.2070,z9
+Hamilton|AL,Marion,34.1423,-87.9886,13;AR,Garland,34.7048,-93.1332,0;AR,Lonoke,34.6220,-91.7193,0;CO,Moffat,40.3672,-107.6131,0;GA,Harris,32.7579,-84.8749,11;IA,Marion,41.1692,-92.9033,7;IL,Hancock,40.3964,-91.3390,11;IN,Boone,39.9750,-86.2547,x;IN,Clinton,40.3448,-86.6181,0;IN,Madison,40.1231,-85.7850,0;IN,St. Joseph,41.7323,-86.4781,0;IN,Steuben,41.5337,-84.9127,11;KS,Greenwood,37.9795,-96.1642,7;KY,Boone,38.8834,-84.7816,0;LA,West Feliciana,30.8027,-91.3118,0;MA,Essex,42.6362,-70.8431,0;MA,Worcester,42.2562,-71.7676,0;MD,Baltimore,39.3223,-76.5222,0;MD,Baltimore (city),39.3565,-76.5569,0;MI,Allegan,42.6772,-86.0061,0;MN,Fillmore,43.7616,-92.4485,0;MO,Caldwell,39.7436,-93.9983,11;MS,Benton,34.9168,-89.0540,0;MS,Monroe,33.7404,-88.4112,11;MT,Ravalli,46.2469,-114.1604,12;NC,Martin,35.9446,-77.2097,8;ND,Pembina,48.8086,-97.4529,5;NJ,Monmouth,40.2071,-74.0813,0;NJ,Somerset,40.5062,-74.6202,0;NV,White Pine,39.2530,-115.4864,0;NY,Madison,42.8270,-75.5446,12;OH,Butler,39.3995,-84.5613,16;OH,Monroe,39.7651,-81.2412,0;OR,Grant,44.7404,-119.3091,0;PA,Jefferson,40.9242,-79.0809,0;PA,Northumberland,40.8573,-76.7705,0;RI,Washington,41.5484,-71.4412,0;TN,Sullivan,36.4987,-82.2615,0;TX,Hamilton,31.7038,-98.1239,12;VA,Cumberland,37.6590,-78.1250,0;VA,Dinwiddie,37.0293,-77.6053,0;VA,Loudoun,39.1343,-77.6625,9;WA,Skagit,48.5215,-121.9893,8;WI,Fond du Lac,43.6975,-88.4587,x;WI,Ozaukee,43.2842,-87.9718,0;WV,Fayette,38.0207,-81.2484,x;WV,Fayette,38.0215,-81.2632,0;NC,Martin,35.9459,-77.2070,z9;GA,Franklin,34.3490,-83.3303,z9
 Hamilton Acres|UT,Salt Lake,40.5105,-111.9452,0
 Hamilton Beach|MA,Plymouth,41.7434,-70.7120,0;NY,Queens,40.6523,-73.8274,0
 Hamilton Branch|CA,Plumas,40.2749,-121.0914,9
@@ -558,8 +558,8 @@ Hammville|DE,Kent,39.2273,-75.5780,0
 Hamner|AL,Sumter,32.7435,-88.2692,0;KY,Union,37.6478,-87.9470,0
 Hamner Estates|AL,Tuscaloosa,33.2779,-87.5486,0
 Hamon|TX,Gonzales,29.3958,-97.3669,0;TX,Gonzales,29.4052,-97.3492,0
-Hamorton|PA,Chester,39.8684,-75.6555,6
-Hampden|AL,Marengo,32.0815,-87.6289,0;MA,Hampden,42.0640,-72.4134,0;MD,Baltimore (city),39.3309,-76.6350,0;ME,Penobscot,44.7445,-68.8370,13;ND,Ramsey,48.5403,-98.6543,5;WV,Mingo,37.6396,-81.9487,0
+Hamorton|PA,Chester,39.8684,-75.6555,6;PA,Chester,39.8691,-75.6546,z9
+Hampden|AL,Marengo,32.0815,-87.6289,0;MA,Hampden,42.0640,-72.4134,0;MD,Baltimore (city),39.3309,-76.6350,0;ME,Penobscot,44.7445,-68.8370,13;ND,Ramsey,48.5403,-98.6543,5;WV,Mingo,37.6396,-81.9487,0;MD,Baltimore (city),39.3327,-76.6321,z9
 Hampden Center|ME,Penobscot,44.7490,-68.8867,0
 Hampden County|MA,,42.135,-72.632,c
 Hampden Heights|PA,Berks,40.3589,-75.9063,0
@@ -601,7 +601,7 @@ Hampton Furnace|NJ,Burlington,39.7696,-74.6804,0
 Hampton Gardens|MD,Baltimore,39.4196,-76.5555,0
 Hampton Gate|NJ,Burlington,39.8043,-74.6785,0
 Hampton Green|PA,Montgomery,40.2282,-75.2475,0
-Hampton Heights|GA,Muscogee,32.4482,-84.9216,0;MD,Calvert,38.6848,-76.6569,0;NC,Caldwell,35.8457,-81.5212,0;SC,Greenville,34.8998,-82.3468,0;TN,Hamilton,35.0634,-85.2936,0
+Hampton Heights|GA,Muscogee,32.4482,-84.9216,0;MD,Calvert,38.6848,-76.6569,0;NC,Caldwell,35.8457,-81.5212,0;SC,Greenville,34.8998,-82.3468,0;TN,Hamilton,35.0634,-85.2936,0;SC,Spartanburg,34.9414,-81.9316,z9
 Hampton Junction|NJ,Hunterdon,40.7112,-74.9527,0
 Hampton Knolls|MD,Carroll,39.3865,-77.1289,0
 Hampton Lake|GA,Cobb,33.9732,-84.4074,0
@@ -760,7 +760,7 @@ Hannon|AL,Macon,32.2393,-85.5261,0;MO,Barton,37.6225,-94.4941,0
 Hannover|MD,Frederick,39.3918,-77.4403,0;ND,Oliver,47.1114,-101.4265,0
 Hannum Addition|TN,Blount,35.7612,-83.9735,0
 Hano|AZ,Navajo,35.8369,-110.3924,0
-Hanover|AL,Coosa,33.0048,-86.2025,11;AR,Stone,35.8034,-92.1238,0;CT,Southeastern Connecticut,41.6426,-72.0654,0;GA,Clarke,33.9532,-83.4810,0;GA,Decatur,30.9427,-84.6488,0;IA,Allamakee,43.3608,-91.5207,0;IA,Buena Vista,42.6047,-95.3686,0;IL,Jo Daviess,42.2564,-90.2796,10;IN,Jefferson,38.7142,-85.4736,12;KS,Washington,39.8939,-96.8795,9;MA,Plymouth,42.1132,-70.8120,0;MD,Howard,39.1929,-76.7241,0;ME,Oxford,44.4967,-70.6942,0;MI,Jackson,42.1012,-84.5519,9;MN,Wright,45.1558,-93.6664,12;MT,Fergus,47.1214,-109.5546,0;NH,Grafton,43.7023,-72.2895,12;NJ,Morris,40.8045,-74.3668,0;NM,Grant,32.8134,-108.0912,10;NY,Oneida,42.9670,-75.3777,0;OH,Butler,39.4284,-84.6463,x;OH,Harrison,40.3662,-81.0690,0;OH,Licking,40.0798,-82.2610,10;PA,Luzerne,41.1856,-75.9821,0;PA,Northampton,40.6618,-75.4124,0;PA,York,39.8007,-76.9830,14;SC,Anderson,34.5357,-82.6501,0;TX,Milam,30.8038,-96.8216,0;VA,Hanover,37.7665,-77.3703,10;WI,Rock,42.6386,-89.1621,9;WV,Wyoming,37.5729,-81.7996,0
+Hanover|AL,Coosa,33.0048,-86.2025,11;AR,Stone,35.8034,-92.1238,0;CT,Southeastern Connecticut,41.6426,-72.0654,0;GA,Clarke,33.9532,-83.4810,0;GA,Decatur,30.9427,-84.6488,0;IA,Allamakee,43.3608,-91.5207,0;IA,Buena Vista,42.6047,-95.3686,0;IL,Jo Daviess,42.2564,-90.2796,10;IN,Jefferson,38.7142,-85.4736,12;KS,Washington,39.8939,-96.8795,9;MA,Plymouth,42.1132,-70.8120,0;MD,Howard,39.1929,-76.7241,0;ME,Oxford,44.4967,-70.6942,0;MI,Jackson,42.1012,-84.5519,9;MN,Wright,45.1558,-93.6664,12;MT,Fergus,47.1214,-109.5546,0;NH,Grafton,43.7023,-72.2895,12;NJ,Morris,40.8045,-74.3668,0;NM,Grant,32.8134,-108.0912,10;NY,Oneida,42.9670,-75.3777,0;OH,Butler,39.4284,-84.6463,x;OH,Harrison,40.3662,-81.0690,0;OH,Licking,40.0798,-82.2610,10;PA,Luzerne,41.1856,-75.9821,0;PA,Northampton,40.6618,-75.4124,0;PA,York,39.8007,-76.9830,14;SC,Anderson,34.5357,-82.6501,0;TX,Milam,30.8038,-96.8216,0;VA,Hanover,37.7665,-77.3703,10;WI,Rock,42.6386,-89.1621,9;WV,Wyoming,37.5729,-81.7996,0;PA,York,39.8065,-76.9826,z9
 Hanover Acres|PA,Lehigh,40.6129,-75.4468,0
 Hanover Beach|IN,Jefferson,38.7067,-85.4533,0
 Hanover Center|MA,Plymouth,42.1168,-70.8412,0;NH,Grafton,43.7256,-72.1929,0;NY,Chautauqua,42.5195,-79.1387,0
@@ -802,7 +802,7 @@ Hansrote|WV,Morgan,39.5768,-78.4158,0
 Hanston|KS,Hodgeman,38.1220,-99.7129,8
 Hansville|WA,Kitsap,47.9187,-122.5543,13
 Hanville Corners|OH,Huron,41.1192,-82.6124,0
-Hapeville|GA,Fulton,33.6601,-84.4102,13
+Hapeville|GA,Fulton,33.6601,-84.4102,13;GA,Fulton,33.6652,-84.4075,z9
 Happersville|NC,Lenoir,35.2502,-77.5814,x
 Happy|AR,White,35.1654,-91.6443,0;KY,Perry,37.2040,-83.0966,0;TX,Swisher,34.7437,-101.8546,9
 Happy Acres|AL,Tuscaloosa,33.1957,-87.5278,0;FL,Hillsborough,27.8812,-82.3168,0;MD,Carroll,39.5301,-77.0547,0;MD,Harford,39.4443,-76.3469,0;NC,Transylvania,35.1296,-82.7062,0;TN,Knox,36.0515,-83.8632,0;UT,Davis,40.8786,-111.8808,0
@@ -1024,7 +1024,7 @@ Harford Dale|MD,Harford,39.5507,-76.3650,0
 Harford Downs|MD,Harford,39.6048,-76.4866,0
 Harford Estates|MD,Harford,39.5559,-76.3805,0
 Harford Farms|MD,Baltimore,39.4087,-76.5175,0
-Harford Furnace|MD,Harford,39.4951,-76.2613,0
+Harford Furnace|MD,Harford,39.4951,-76.2613,0;MD,Harford,39.4935,-76.2602,z9
 Harford Heights|MD,Harford,39.4859,-76.4177,0
 Harford Heritage|MD,Harford,39.6301,-76.4761,0
 Harford Hills|MD,Baltimore,39.3987,-76.5319,0;MD,Harford,39.6129,-76.3308,0
@@ -1128,7 +1128,7 @@ Harmons Landing|OH,Auglaize,40.5117,-84.4427,0
 Harmonsburg|PA,Crawford,41.6609,-80.3178,10
 Harmontown|AR,Independence,35.7612,-91.8140,0;MS,Lafayette,34.5404,-89.6484,0;PA,Potter,41.9220,-77.8542,0
 Harmonville|PA,Montgomery,40.0954,-75.2860,0
-Harmony|AL,Calhoun,33.6515,-85.7166,0;AL,Covington,31.3574,-86.3750,0;AL,Lawrence,34.5240,-87.2367,0;AL,Pike,31.8911,-86.0039,0;AL,Tallapoosa,33.0236,-85.7667,x;AR,Columbia,33.1426,-93.3552,0;AR,Johnson,35.5481,-93.5557,0;AR,Madison,36.1081,-93.7124,0;AR,Nevada,33.6543,-93.3991,0;AR,Perry,34.8803,-92.7718,0;AR,White,35.2376,-91.9068,0;CA,San Luis Obispo,35.5086,-121.0227,0;CA,Tulare,36.1236,-119.1698,0;CO,Larimer,40.5233,-105.0436,0;DE,New Castle,39.6954,-75.6927,0;FL,Osceola,28.1895,-81.1451,0;GA,Cherokee,34.2479,-84.4069,0;GA,Elbert,34.1784,-82.8535,0;GA,Putnam,33.4524,-83.3521,0;IL,Jefferson,38.4073,-88.7928,0;IL,McHenry,42.1611,-88.5265,8;IN,Clay,39.5367,-87.1058,9;KY,Fulton,36.5812,-88.9803,x;KY,Garrard,37.7514,-84.6660,x;KY,Owen,38.3673,-84.7380,0;LA,Allen,30.5960,-92.9138,0;MD,Caroline,38.7790,-75.8805,0;MD,Frederick,39.4929,-77.5300,0;ME,Somerset,44.9739,-69.5462,0;MN,Fillmore,43.5552,-92.0102,10;MO,Livingston,39.9067,-93.3827,x;MS,Clarke,31.9854,-88.8162,0;MS,Leake,32.7246,-89.4106,0;MS,Lincoln,31.5224,-90.2681,0;MS,Marion,31.2843,-89.8251,0;NC,Iredell,35.9557,-80.7717,9;NJ,Cumberland,39.4993,-75.2877,0;NJ,Monmouth,40.4190,-74.1243,0;NJ,Ocean,40.1521,-74.3007,0;NJ,Salem,39.5168,-75.3913,0;NJ,Warren,40.7468,-75.1374,9;OH,Clark,39.9228,-83.6971,0;OR,Clackamas,45.4360,-122.5784,0;PA,Butler,40.8015,-80.1273,10;PA,Clearfield,40.7812,-78.7286,0;PA,Jefferson,40.9684,-78.9703,0;RI,Providence,41.8879,-71.5967,11;SC,Edgefield,33.8004,-81.8407,0;SC,York,34.8401,-80.9556,0;TN,Jackson,36.4053,-85.6016,0;TN,Van Buren,35.7387,-85.5797,0;TN,Washington,36.3948,-82.5663,0;TX,Anderson,31.7582,-95.7938,0;TX,Burleson,30.4488,-96.6569,0;TX,Floyd,33.9404,-101.5338,0;TX,Henderson,32.3146,-96.2664,0;TX,Hopkins,33.0046,-95.3455,0;TX,Karnes,29.0516,-97.8186,0;TX,Kent,33.0407,-100.5626,0;TX,Nacogdoches,31.5291,-94.7699,0;TX,Parker,32.6951,-97.7964,0;TX,San Augustine,31.6166,-94.1846,0;TX,Walker,30.7330,-95.4769,0;VA,Halifax,36.5590,-78.9653,0;VA,Shenandoah,38.8734,-78.5972,0;WA,Lewis,46.5582,-122.4837,0;WI,Marinette,45.0992,-87.8198,0;WV,Jefferson,39.2632,-77.8672,x;WV,Roane,38.6862,-81.4790,0;WY,Albany,41.1716,-105.8633,0
+Harmony|AL,Calhoun,33.6515,-85.7166,0;AL,Covington,31.3574,-86.3750,0;AL,Lawrence,34.5240,-87.2367,0;AL,Pike,31.8911,-86.0039,0;AL,Tallapoosa,33.0236,-85.7667,x;AR,Columbia,33.1426,-93.3552,0;AR,Johnson,35.5481,-93.5557,0;AR,Madison,36.1081,-93.7124,0;AR,Nevada,33.6543,-93.3991,0;AR,Perry,34.8803,-92.7718,0;AR,White,35.2376,-91.9068,0;CA,San Luis Obispo,35.5086,-121.0227,0;CA,Tulare,36.1236,-119.1698,0;CO,Larimer,40.5233,-105.0436,0;DE,New Castle,39.6954,-75.6927,0;FL,Osceola,28.1895,-81.1451,0;GA,Cherokee,34.2479,-84.4069,0;GA,Elbert,34.1784,-82.8535,0;GA,Putnam,33.4524,-83.3521,0;IL,Jefferson,38.4073,-88.7928,0;IL,McHenry,42.1611,-88.5265,8;IN,Clay,39.5367,-87.1058,9;KY,Fulton,36.5812,-88.9803,x;KY,Garrard,37.7514,-84.6660,x;KY,Owen,38.3673,-84.7380,0;LA,Allen,30.5960,-92.9138,0;MD,Caroline,38.7790,-75.8805,0;MD,Frederick,39.4929,-77.5300,0;ME,Somerset,44.9739,-69.5462,0;MN,Fillmore,43.5552,-92.0102,10;MO,Livingston,39.9067,-93.3827,x;MS,Clarke,31.9854,-88.8162,0;MS,Leake,32.7246,-89.4106,0;MS,Lincoln,31.5224,-90.2681,0;MS,Marion,31.2843,-89.8251,0;NC,Iredell,35.9557,-80.7717,9;NJ,Cumberland,39.4993,-75.2877,0;NJ,Monmouth,40.4190,-74.1243,0;NJ,Ocean,40.1521,-74.3007,0;NJ,Salem,39.5168,-75.3913,0;NJ,Warren,40.7468,-75.1374,9;OH,Clark,39.9228,-83.6971,0;OR,Clackamas,45.4360,-122.5784,0;PA,Butler,40.8015,-80.1273,10;PA,Clearfield,40.7812,-78.7286,0;PA,Jefferson,40.9684,-78.9703,0;RI,Providence,41.8879,-71.5967,11;SC,Edgefield,33.8004,-81.8407,0;SC,York,34.8401,-80.9556,0;TN,Jackson,36.4053,-85.6016,0;TN,Van Buren,35.7387,-85.5797,0;TN,Washington,36.3948,-82.5663,0;TX,Anderson,31.7582,-95.7938,0;TX,Burleson,30.4488,-96.6569,0;TX,Floyd,33.9404,-101.5338,0;TX,Henderson,32.3146,-96.2664,0;TX,Hopkins,33.0046,-95.3455,0;TX,Karnes,29.0516,-97.8186,0;TX,Kent,33.0407,-100.5626,0;TX,Nacogdoches,31.5291,-94.7699,0;TX,Parker,32.6951,-97.7964,0;TX,San Augustine,31.6166,-94.1846,0;TX,Walker,30.7330,-95.4769,0;VA,Halifax,36.5590,-78.9653,0;VA,Shenandoah,38.8734,-78.5972,0;WA,Lewis,46.5582,-122.4837,0;WI,Marinette,45.0992,-87.8198,0;WV,Jefferson,39.2632,-77.8672,x;WV,Roane,38.6862,-81.4790,0;WY,Albany,41.1716,-105.8633,0;PA,Butler,40.8033,-80.1280,z9
 Harmony Acres|CA,San Bernardino,34.1436,-116.1094,0
 Harmony Corner|MD,Kent,39.3201,-75.9769,0
 Harmony Corners|NY,Saratoga,42.9776,-73.9548,0
@@ -1232,7 +1232,7 @@ Harriettsville|OH,Noble,39.6315,-81.3376,0
 Harrigan|NY,Clinton,44.8525,-73.9665,0
 Harrill Ford|MO,Laclede,37.7270,-92.4643,0
 Harrill Hills|TN,Knox,36.0431,-83.9191,0
-Harriman|NY,Orange,41.3084,-74.1446,11;TN,Roane,35.9340,-84.5524,13
+Harriman|NY,Orange,41.3084,-74.1446,11;TN,Roane,35.9340,-84.5524,13;PA,Bucks,40.1082,-74.8446,z9
 Harriman Junction|TN,Roane,35.9412,-84.5663,0
 Harriman Park|AL,Jefferson,33.5665,-86.7933,0
 Harrington|CA,Colusa,38.9588,-122.0175,0;DE,Kent,38.9237,-75.5777,12;GA,Glynn,31.2066,-81.3701,0;MD,Carroll,39.5401,-76.9780,0;ME,Washington,44.6192,-67.8103,0;SD,Bennett,43.1711,-101.2546,0;VA,Alleghany,37.8440,-79.9753,0;WA,Lincoln,47.4810,-118.2544,9
@@ -1266,7 +1266,7 @@ Harris Station|AL,Limestone,34.6587,-86.9703,0
 Harris Town|SC,Berkeley,33.3796,-79.9031,0
 Harris Tract Colonia|TX,Cameron,25.9084,-97.4053,0
 Harris Woods|GA,Cobb,34.0301,-84.6833,0
-Harrisburg|AL,Bibb,32.8760,-87.2244,0;AL,St. Clair,33.5923,-86.2894,0;AR,Poinsett,35.5642,-90.7168,11;CA,Inyo,36.3638,-117.1114,0;FL,Glades,26.9292,-81.3170,0;GA,Baldwin,33.0485,-83.2404,0;GA,Walker,34.5912,-85.3897,0;IA,Van Buren,40.7706,-91.7771,0;ID,Idaho,46.2968,-116.0257,0;IL,Saline,37.7384,-88.5406,13;IN,Fayette,39.6867,-85.1800,0;MD,Kent,39.2157,-76.0922,x;MI,Ottawa,43.1920,-85.8739,0;MO,Boone,39.1417,-92.4627,8;NC,Cabarrus,35.3238,-80.6559,14;ND,Nelson,47.8814,-98.2962,x;NE,Banner,41.5564,-103.7386,12;NM,Cibola,35.0481,-107.5025,0;NY,Cattaraugus,42.0112,-78.5450,0;NY,Lewis,43.8423,-75.6027,0;NY,Warren,43.4067,-74.0746,0;OH,Franklin,39.8095,-83.1710,8;OH,Gallia,38.8995,-82.3452,0;OH,Stark,40.8934,-81.2273,10;OK,Stephens,34.4348,-97.7898,0;OR,Linn,44.2740,-123.1706,12;PA,Dauphin,40.2737,-76.8844,16;PA,Philadelphia,40.0557,-75.0252,0;SC,Lexington,33.9540,-81.2254,0;SD,Lincoln,43.4314,-96.6973,13;TN,Sevier,35.8637,-83.4838,0;TX,Harris,29.7183,-95.2797,0;TX,Jasper,31.0119,-93.8899,0;UT,Washington,37.2058,-113.3944,0;VA,Charlotte,37.0265,-78.7478,0
+Harrisburg|AL,Bibb,32.8760,-87.2244,0;AL,St. Clair,33.5923,-86.2894,0;AR,Poinsett,35.5642,-90.7168,11;CA,Inyo,36.3638,-117.1114,0;FL,Glades,26.9292,-81.3170,0;GA,Baldwin,33.0485,-83.2404,0;GA,Walker,34.5912,-85.3897,0;IA,Van Buren,40.7706,-91.7771,0;ID,Idaho,46.2968,-116.0257,0;IL,Saline,37.7384,-88.5406,13;IN,Fayette,39.6867,-85.1800,0;MD,Kent,39.2157,-76.0922,x;MI,Ottawa,43.1920,-85.8739,0;MO,Boone,39.1417,-92.4627,8;NC,Cabarrus,35.3238,-80.6559,14;ND,Nelson,47.8814,-98.2962,x;NE,Banner,41.5564,-103.7386,12;NM,Cibola,35.0481,-107.5025,0;NY,Cattaraugus,42.0112,-78.5450,0;NY,Lewis,43.8423,-75.6027,0;NY,Warren,43.4067,-74.0746,0;OH,Franklin,39.8095,-83.1710,8;OH,Gallia,38.8995,-82.3452,0;OH,Stark,40.8934,-81.2273,10;OK,Stephens,34.4348,-97.7898,0;OR,Linn,44.2740,-123.1706,12;PA,Dauphin,40.2737,-76.8844,16;PA,Philadelphia,40.0557,-75.0252,0;SC,Lexington,33.9540,-81.2254,0;SD,Lincoln,43.4314,-96.6973,13;TN,Sevier,35.8637,-83.4838,0;TX,Harris,29.7183,-95.2797,0;TX,Jasper,31.0119,-93.8899,0;UT,Washington,37.2058,-113.3944,0;VA,Charlotte,37.0265,-78.7478,0;PA,Dauphin,40.2592,-76.8818,z9
 Harrisburg Heights|MS,Lee,34.2576,-88.7356,0
 Harrisburg Junction|UT,Washington,37.1619,-113.4316,0
 Harrisdale|RI,Providence,41.8495,-71.6020,0
@@ -1406,7 +1406,7 @@ Hartsville|IL,Pope,37.5359,-88.4828,0;IN,Bartholomew,39.2676,-85.6980,8;MA,Berks
 Hartsville Junction|TN,Sumner,36.4495,-86.3267,0
 Hartsville/Trousdale County|TN,,36.392,-86.157,c
 Hartville|MO,Wright,37.2509,-92.5104,9;OH,Stark,40.9637,-81.3312,12;WY,Platte,42.3275,-104.7252,6
-Hartwell|AR,Madison,36.1204,-93.8019,0;GA,Hart,34.3529,-82.9321,12;IN,Pike,38.3226,-87.1797,0;MO,Henry,38.4353,-93.9347,8;OH,Hamilton,39.2134,-84.4686,0
+Hartwell|AR,Madison,36.1204,-93.8019,0;GA,Hart,34.3529,-82.9321,12;IN,Pike,38.3226,-87.1797,0;MO,Henry,38.4353,-93.9347,8;OH,Hamilton,39.2134,-84.4686,0;GA,Hart,34.3522,-82.9333,z9
 Hartwell Courts|SC,Spartanburg,34.9371,-81.9243,0
 Hartwell Junction|IN,Pike,38.3606,-87.1408,0
 Hartwellville|VT,Essex,44.6467,-71.8931,0
@@ -1675,7 +1675,7 @@ Havillah|WA,Okanogan,48.8279,-119.2042,0
 Havley Springs|TN,Hamblen,36.2290,-83.3107,0
 Havre|IA,Washington,41.2536,-91.6102,0;MT,Hill,48.5500,-109.6841,13
 Havre North|MT,Hill,48.5632,-109.6712,11
-Havre de Grace|MD,Harford,39.5493,-76.0916,14
+Havre de Grace|MD,Harford,39.5493,-76.0916,14;MD,Harford,39.5471,-76.0910,z9
 Havre de Grace Heights|MD,Harford,39.5598,-76.1122,0
 Haw Branch|NC,Moore,35.4974,-79.3709,0;NC,Onslow,34.9366,-77.6316,0;VA,Amelia,37.4104,-78.0206,0
 Haw Creek|NC,Buncombe,35.5846,-82.5262,0;OK,Le Flore,34.7726,-94.5094,0;TX,Fayette,30.0033,-96.6341,x
@@ -1993,3 +1993,16 @@ Halifax Triangle and Downtown|VA,Petersburg (city),37.2256,-77.4034,z9
 Hampton Downtown|VA,Hampton (city),37.0263,-76.3449,z9
 Hanover County Courthouse|VA,Hanover,37.7623,-77.3666,z9
 Harrisonburg Downtown|VA,Harrisonburg (city),38.4470,-78.8688,z9
+Hambidge Center|GA,Rabun,34.9871,-83.4385,z9
+Harrisburg-West End|GA,Richmond,33.4820,-81.9970,z9
+Hawkinsville Commercial and Industrial|GA,Pulaski,32.2846,-83.4667,z9
+Hayes Line|GA,McDuffie,33.4692,-82.5207,z9
+Hagerstown City Park|MD,Washington,39.6364,-77.7304,z9
+Hagerstown Commercial Core|MD,Washington,39.6426,-77.7213,z9
+Hammond Wood|MD,Montgomery,39.0476,-77.0686,z9
+Hamnett|PA,Allegheny,40.4413,-79.8828,z9
+Harrisburg Avenue Tobacco|PA,Lancaster,40.0466,-76.3123,z9
+Hatfield-Hibernia|PA,Chester,40.0288,-75.8469,z9
+Hays Bridge|PA,Franklin,39.7888,-77.8540,z9
+Hampton-Pinckney|SC,Greenville,34.8561,-82.4058,z9
+Hays County Courthouse|TX,Hays,29.8827,-97.9407,z9

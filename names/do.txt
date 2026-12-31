@@ -261,7 +261,7 @@ Donaldson Heights|SC,Greenville,34.7771,-82.3732,0
 Donaldson Mill|AL,Winston,34.2509,-87.6259,0
 Donaldsons Crossroads|PA,Washington,40.2731,-80.1267,0
 Donaldsonville|AR,Jefferson,34.2765,-92.1390,0;IN,Clay,39.5292,-87.0989,0;LA,Ascension,30.1010,-90.9929,13
-Donalsonville|GA,Seminole,31.0405,-84.8791,11
+Donalsonville|GA,Seminole,31.0405,-84.8791,11;GA,Seminole,31.0426,-84.8823,z9
 Donansburg|KY,Green,37.2373,-85.6261,0
 Donas Landing|DE,Kent,39.2126,-75.4310,0
 Donathon|KY,Lawrence,38.0089,-82.5648,x
@@ -499,7 +499,7 @@ Double Adobes|NM,Hidalgo,31.6451,-108.7559,0
 Double Bayou|TX,Chambers,29.6927,-94.6291,0
 Double Beach|CT,South Central Connecticut,41.2582,-72.8320,0
 Double Branch Estates|FL,Hillsborough,28.0234,-82.6336,0
-Double Branches|GA,Carroll,33.5648,-85.1263,0;GA,Lincoln,33.7521,-82.3329,0
+Double Branches|GA,Carroll,33.5648,-85.1263,0;GA,Lincoln,33.7521,-82.3329,0;GA,Lincoln,33.7443,-82.3205,z9
 Double Bridges|AL,Marshall,34.2323,-86.1236,0;AL,Marshall,34.3262,-86.1614,0;TN,Lauderdale,35.9051,-89.4537,0
 Double Churches|GA,Muscogee,32.5568,-84.9763,0;MS,Jefferson Davis,31.5546,-89.6487,x
 Double Creek Wood|MD,Queen Anne's,39.2401,-75.9786,0
@@ -576,7 +576,7 @@ Douglass Park|VA,Arlington,38.8498,-77.0930,0
 Douglass Ridge|OR,Clackamas,45.3426,-122.3018,0
 Douglassville|PA,Berks,40.2579,-75.7263,9;PA,Northampton,40.7751,-75.3363,x;TX,Cass,33.1921,-94.3535,8
 Douglaston|NY,Queens,40.7687,-73.7471,0;NY,Queens,40.7762,-73.7496,z9;NY,Queens,40.7760,-73.7501,z9
-Douglasville|AL,Baldwin,30.8660,-87.7855,0;AL,Jefferson,33.5543,-86.7983,0;AR,Pulaski,34.7145,-92.3599,0;GA,Douglas,33.7515,-84.7477,15;GA,Early,31.3599,-84.6702,0
+Douglasville|AL,Baldwin,30.8660,-87.7855,0;AL,Jefferson,33.5543,-86.7983,0;AR,Pulaski,34.7145,-92.3599,0;GA,Douglas,33.7515,-84.7477,15;GA,Early,31.3599,-84.6702,0;GA,Douglas,33.7508,-84.7487,z9
 Douglynn Farms|MD,Worcester,38.3979,-75.1746,0
 Douglynne Woods|MD,Worcester,38.3490,-75.2124,0
 Doull Brothers|UT,Salt Lake,40.7549,-111.9158,0
@@ -699,7 +699,7 @@ Doyles|IL,Clark,39.4759,-87.8720,0
 Doyles Corner|CA,Shasta,40.8774,-121.5603,0
 Doyles Mills|PA,Juniata,40.4845,-77.5147,0
 Doylesburg|PA,Franklin,40.2134,-77.7000,0
-Doylestown|AR,Jefferson,34.2701,-92.2038,0;OH,Wayne,40.9701,-81.6965,12;PA,Bucks,40.3101,-75.1299,13;PA,Franklin,40.1976,-77.7214,0;WI,Columbia,43.4278,-89.1501,8
+Doylestown|AR,Jefferson,34.2701,-92.2038,0;OH,Wayne,40.9701,-81.6965,12;PA,Bucks,40.3101,-75.1299,13;PA,Franklin,40.1976,-77.7214,0;WI,Columbia,43.4278,-89.1501,8;PA,Bucks,40.3097,-75.1368,z9
 Doylesville|KY,Madison,37.8442,-84.1608,0;VA,Albemarle,38.1507,-78.6678,0
 Doyleville|AR,White,35.4745,-91.7488,x;CO,Gunnison,38.4517,-106.6095,0
 Doyline|LA,Webster,32.5357,-93.4110,9
@@ -767,7 +767,7 @@ Downtown Winter Haven|FL,Polk,28.0220,-81.7301,z9
 Downtown Winter Park|FL,Orange,28.6051,-81.3516,z9
 Downtown Greensboro|NC,Guilford,36.0718,-79.7907,z9
 Downtown Mount Holly|NC,Gaston,35.2975,-81.0164,z9
-Downtown Albany|NY,Albany,42.6501,-73.7522,z9
+Downtown Albany|NY,Albany,42.6501,-73.7522,z9;GA,Dougherty,31.5780,-84.1518,z9
 Downtown Cohoes|NY,Albany,42.7735,-73.7004,z9
 Downtown Gloversville|NY,Fulton,43.0508,-74.3448,z9
 Downtown Ossining|NY,Westchester,41.1617,-73.8616,z9
@@ -779,3 +779,18 @@ Downtown Norfolk Financial|VA,Norfolk (city),36.8451,-76.2886,z9
 Downtown Norfolk|VA,Norfolk (city),36.8483,-76.2908,z9
 Downtown Portsmouth|VA,Portsmouth (city),36.8360,-76.3050,z9
 Downtown Salem|VA,Salem (city),37.2936,-80.0565,z9
+Downtown Athens|GA,Clarke,33.9587,-83.3724,z9
+Downtown Douglas|GA,Coffee,31.5071,-82.8504,z9
+Downtown Millen|GA,Jenkins,32.8024,-81.9399,z9
+Downtown Waycross|GA,Ware,31.2101,-82.3597,z9
+Downtown Winder|GA,Barrow,33.9918,-83.7180,z9
+Downtown Cumberland|MD,Allegany,39.6516,-78.7608,z9
+Doe Run Village|PA,Chester,39.9196,-75.8173,z9
+Dolington Village|PA,Bucks,40.2661,-74.8957,z9
+Downtown Altoona|PA,Blair,40.5189,-78.4008,z9
+Downtown Indiana|PA,Indiana,40.6224,-79.1516,z9
+Downtown Johnstown|PA,Cambria,40.3252,-78.9185,z9
+Downtown Wayne|PA,Delaware,40.0448,-75.3864,z9
+Donnybrook Duplex|TX,Smith,32.3276,-95.2970,z9
+Downtown Bryan|TX,Brazos,30.6747,-96.3740,z9
+Downtown Buda|TX,Hays,30.0808,-97.8433,z9

@@ -389,7 +389,7 @@ Wells Shopping Center|FL,Hillsborough,27.9633,-82.4436,0
 Wells Tannery|PA,Fulton,40.0912,-78.1664,7
 Wells Town|MS,Lamar,31.0230,-89.4748,0
 Wells-Goodfellow|MO,St. Louis (city),38.6744,-90.2683,0
-Wellsboro|IN,LaPorte,41.4973,-86.7653,7;PA,Tioga,41.7487,-77.3005,12
+Wellsboro|IN,LaPorte,41.4973,-86.7653,7;PA,Tioga,41.7487,-77.3005,12;PA,Tioga,41.7493,-77.3010,z9
 Wellsboro Junction|PA,Tioga,41.7873,-77.3041,0
 Wellsburg|IA,Grundy,42.4591,-92.9385,9;IN,Wells,40.6662,-85.2216,0;KY,Bracken,38.7715,-84.1035,0;ND,Wells,47.8317,-99.7615,0;NY,Chemung,42.0162,-76.7269,9;WV,Brooke,40.2720,-80.6095,11
 Wellsford|KS,Kiowa,37.6167,-99.0287,0
@@ -397,7 +397,7 @@ Wellshire|CO,Denver,39.6717,-104.9689,0
 Wellsley|WV,Wood,39.2567,-81.6193,0
 Wellsona|CA,San Luis Obispo,35.6972,-120.6935,0
 Wellston|MI,Manistee,44.2170,-85.9579,9;MO,St. Louis,38.6728,-90.2993,11;OH,Jackson,39.1234,-82.5329,12;OK,Lincoln,35.6942,-97.0634,9
-Wellsville|CO,Fremont,38.4867,-105.9100,0;CT,Western Connecticut,41.5970,-73.4148,0;KS,Franklin,38.7183,-95.0816,11;MI,Lenawee,41.8845,-83.8855,0;MO,Montgomery,39.0720,-91.5702,10;NY,Allegany,42.1220,-77.9481,12;NY,Montgomery,42.8759,-74.2724,0;OH,Columbiana,40.6028,-80.6490,12;PA,York,40.0515,-76.9366,8;TN,Blount,35.6070,-84.0871,0;UT,Cache,41.6385,-111.9338,12
+Wellsville|CO,Fremont,38.4867,-105.9100,0;CT,Western Connecticut,41.5970,-73.4148,0;KS,Franklin,38.7183,-95.0816,11;MI,Lenawee,41.8845,-83.8855,0;MO,Montgomery,39.0720,-91.5702,10;NY,Allegany,42.1220,-77.9481,12;NY,Montgomery,42.8759,-74.2724,0;OH,Columbiana,40.6028,-80.6490,12;PA,York,40.0515,-76.9366,8;TN,Blount,35.6070,-84.0871,0;UT,Cache,41.6385,-111.9338,12;PA,York,40.0512,-76.9402,z9
 Wellswood|FL,Hillsborough,27.9912,-82.4778,0
 Wellswood Estates|FL,Hillsborough,27.9821,-82.4819,0
 Wellton|AZ,Yuma,32.6728,-114.1469,11
@@ -562,7 +562,7 @@ West Alabama|NY,Genesee,43.1264,-78.4578,0
 West Albany|MN,Wabasha,44.3014,-92.2855,0;NY,Albany,42.6831,-73.7785,0
 West Albion|MN,Wright,45.1958,-94.1350,0
 West Alden|NY,Erie,42.8917,-78.5234,0
-West Alexander|PA,Washington,40.1051,-80.5078,10
+West Alexander|PA,Washington,40.1051,-80.5078,10;PA,Washington,40.1043,-80.5101,z9
 West Alexandria|OH,Preble,39.7445,-84.5322,10
 West Alfred Estates Colonia|TX,Jim Wells,27.9092,-98.0142,0
 West Allen|NY,Allegany,42.3803,-78.0386,0
@@ -728,7 +728,7 @@ West Chazy|NY,Clinton,44.8206,-73.5071,10
 West Chelmsford|MA,Middlesex,42.6168,-71.3995,0
 West Chenango|NY,Broome,42.2006,-75.9627,0
 West Cheshire|CT,Naugatuck Valley,41.5115,-72.9184,0
-West Chester|IA,Washington,41.3389,-91.8177,7;OH,Tuscarawas,40.2337,-81.3443,0;PA,Chester,39.9607,-75.6055,14;SC,Richland,34.0460,-81.0976,0;VA,Roanoke (city),37.2521,-80.0161,0
+West Chester|IA,Washington,41.3389,-91.8177,7;OH,Tuscarawas,40.2337,-81.3443,0;PA,Chester,39.9607,-75.6055,14;SC,Richland,34.0460,-81.0976,0;VA,Roanoke (city),37.2521,-80.0161,0;PA,Chester,39.9637,-75.6024,z9
 West Chester Woods|OH,Butler,39.3256,-84.3911,0
 West Chesterfield|MA,Hampshire,42.4029,-72.8759,0;NH,Cheshire,42.9042,-72.5156,0
 West Chesterfield Heights|VA,Chesterfield,37.2479,-77.4208,0
@@ -802,7 +802,7 @@ West Delta|OH,Fulton,41.5731,-84.0219,0;TX,Delta,33.3282,-95.7841,0
 West Denmark|ME,Oxford,43.9926,-70.8706,0;WI,Polk,45.5700,-92.5096,0
 West Dennis|MA,Barnstable,41.6646,-70.1728,11
 West Denniston|KY,Menifee,37.9264,-83.5632,x
-West Denton|MD,Caroline,38.8890,-75.8391,8
+West Denton|MD,Caroline,38.8890,-75.8391,8;TX,Denton,33.2176,-97.1413,z9
 West Derry|NH,Rockingham,42.8734,-71.3376,0;PA,Westmoreland,40.3231,-79.3125,0
 West Des Moines|IA,Polk,41.5772,-93.7113,16
 West Dickson|TN,Dickson,36.0806,-87.3992,0
@@ -841,7 +841,7 @@ West Elwood|IN,Tipton,40.2798,-85.8605,0
 West Ely|MO,Marion,39.7109,-91.5627,0
 West Eminence|MO,Shannon,37.1403,-91.3746,0
 West Emory|TN,Knox,35.8801,-84.0905,0
-West End|AL,Jefferson,33.4904,-86.8658,0;AL,Montgomery,32.3543,-86.3425,0;AR,Jefferson,34.2237,-92.0601,0;AZ,Maricopa,33.4945,-112.2552,0;CA,Alameda,37.7724,-122.2811,0;CA,San Bernardino,34.1311,-117.4939,0;DC,District of Columbia,38.9071,-77.0497,0;FL,Hillsborough,27.9420,-82.4696,0;GA,Fulton,33.7382,-84.4163,0;GA,Fulton,33.7407,-84.4274,0;IL,Saline,37.8900,-88.7056,0;LA,Orleans,30.0230,-90.1126,0;LA,Vernon,31.1432,-93.2729,0;ME,Cumberland,43.6506,-70.2745,0;MO,St. Louis (city),38.6612,-90.2893,0;MS,Oktibbeha,33.4593,-88.8398,0;MT,Gallatin,45.6658,-110.8255,0;NC,Moore,35.2399,-79.5675,0;NJ,Gloucester,39.8348,-75.1655,0;NJ,Monmouth,40.2862,-73.9985,0;NV,Clark,36.2147,-114.7125,x;NY,Oswego,42.4554,-75.0960,0;NY,Otsego,42.4585,-75.0996,11;PA,Allegheny,40.4403,-80.0353,0;PA,Bedford,39.9520,-78.7486,0;TN,Bledsoe,35.6187,-85.2030,0;TN,Cocke,35.9698,-83.2060,0;VA,Gloucester,37.4376,-76.6991,0;VA,Roanoke (city),37.2737,-79.9695,0;VA,Staunton (city),38.1460,-79.0773,0;WV,Marion,39.4687,-80.1559,0;WV,Preston,39.3904,-79.7709,0;NC,Cleveland,35.2390,-81.3493,z9;NC,Forsyth,36.0968,-80.2590,z9;NY,Erie,42.5100,-78.6702,z9;VA,Suffolk (city),36.7290,-76.5932,z9
+West End|AL,Jefferson,33.4904,-86.8658,0;AL,Montgomery,32.3543,-86.3425,0;AR,Jefferson,34.2237,-92.0601,0;AZ,Maricopa,33.4945,-112.2552,0;CA,Alameda,37.7724,-122.2811,0;CA,San Bernardino,34.1311,-117.4939,0;DC,District of Columbia,38.9071,-77.0497,0;FL,Hillsborough,27.9420,-82.4696,0;GA,Fulton,33.7382,-84.4163,0;GA,Fulton,33.7407,-84.4274,0;IL,Saline,37.8900,-88.7056,0;LA,Orleans,30.0230,-90.1126,0;LA,Vernon,31.1432,-93.2729,0;ME,Cumberland,43.6506,-70.2745,0;MO,St. Louis (city),38.6612,-90.2893,0;MS,Oktibbeha,33.4593,-88.8398,0;MT,Gallatin,45.6658,-110.8255,0;NC,Moore,35.2399,-79.5675,0;NJ,Gloucester,39.8348,-75.1655,0;NJ,Monmouth,40.2862,-73.9985,0;NV,Clark,36.2147,-114.7125,x;NY,Oswego,42.4554,-75.0960,0;NY,Otsego,42.4585,-75.0996,11;PA,Allegheny,40.4403,-80.0353,0;PA,Bedford,39.9520,-78.7486,0;TN,Bledsoe,35.6187,-85.2030,0;TN,Cocke,35.9698,-83.2060,0;VA,Gloucester,37.4376,-76.6991,0;VA,Roanoke (city),37.2737,-79.9695,0;VA,Staunton (city),38.1460,-79.0773,0;WV,Marion,39.4687,-80.1559,0;WV,Preston,39.3904,-79.7709,0;NC,Cleveland,35.2390,-81.3493,z9;NC,Forsyth,36.0968,-80.2590,z9;NY,Erie,42.5100,-78.6702,z9;VA,Suffolk (city),36.7290,-76.5932,z9;GA,Fulton,33.7374,-84.4217,z9;SC,Greenville,34.8446,-82.4042,z9;TX,Ellis,32.3906,-96.8564,z9
 West End Anniston|AL,Calhoun,33.6429,-85.8675,0
 West End Farms|MD,Prince George's,38.7418,-76.7669,0
 West End Heights|TN,Wilson,36.2153,-86.3192,0
@@ -1132,7 +1132,7 @@ West Library|PA,Allegheny,40.2948,-80.0259,0
 West Lima|WI,Richland,43.5464,-90.5304,0
 West Lincoln|MS,Lincoln,31.4930,-90.5693,0;NE,Lancaster,40.8378,-96.7311,0;VT,Addison,44.1189,-73.0201,0
 West Linda|CA,Yuba,39.1183,-121.5789,0
-West Line|MO,Cass,38.6322,-94.5841,7
+West Line|MO,Cass,38.6322,-94.5841,7;TX,Travis,30.2788,-97.7599,z9
 West Linn|OR,Clackamas,45.3657,-122.6123,15
 West Little River|FL,Miami-Dade,25.8570,-80.2370,12
 West Livingston|TX,Polk,30.6983,-95.0019,14
@@ -1188,7 +1188,7 @@ West Middleburgh|NY,Schoharie,42.5956,-74.3532,0
 West Middlebury|NY,Wyoming,42.8626,-78.1514,0
 West Middlesex|PA,Mercer,41.1742,-80.4534,10
 West Middleton|IN,Howard,40.4395,-86.2161,8;WI,Dane,43.0603,-89.5718,0
-West Middletown|OH,Butler,39.5237,-84.4180,0;PA,Washington,40.2428,-80.4273,7;PA,Washington,40.2623,-80.4287,x
+West Middletown|OH,Butler,39.5237,-84.4180,0;PA,Washington,40.2428,-80.4273,7;PA,Washington,40.2623,-80.4287,x;PA,Washington,40.2429,-80.4258,z9
 West Middletown Estates|MD,Frederick,39.4482,-77.5722,0
 West Midway|TX,Titus,33.1373,-95.0949,0
 West Mifflin|PA,Allegheny,40.3634,-79.8664,14
@@ -1281,7 +1281,7 @@ West Ossipee|NH,Carroll,43.8248,-71.2048,0
 West Otis|AR,Sevier,33.9532,-94.4363,0;MA,Berkshire,42.1834,-73.1468,0
 West Over View|DC,District of Columbia,38.8682,-76.9636,0
 West Overlook|IN,Brown,39.1714,-86.2547,0
-West Overton|PA,Westmoreland,40.1176,-79.5642,0
+West Overton|PA,Westmoreland,40.1176,-79.5642,0;PA,Westmoreland,40.1165,-79.5661,z9
 West Oxford|MA,Worcester,42.1023,-71.8876,0
 West Paducah|KY,McCracken,37.0831,-88.7442,0
 West Palm Beach|FL,Palm Beach,26.7153,-80.0534,17
@@ -1343,7 +1343,7 @@ West Plattsburgh|NY,Clinton,44.7137,-73.5682,0
 West Pleasant View|CO,Jefferson,39.7319,-105.1785,10
 West Plymouth|NH,Grafton,43.7703,-71.7623,0
 West Pocomoke|MD,Somerset,38.0973,-75.5827,13
-West Point|AL,Calhoun,33.8465,-85.8097,0;AL,Cullman,34.2387,-86.9592,9;AL,Morgan,34.4518,-86.6456,0;AR,Benton,36.2529,-94.5663,0;AR,White,35.2070,-91.6143,7;CA,Calaveras,38.3991,-120.5274,11;GA,Bibb,32.7935,-83.8074,0;GA,Troup,32.8779,-85.1833,12;IA,Lee,40.7167,-91.4502,10;IL,Hancock,40.2550,-91.1826,7;IL,Jackson,37.8989,-89.6220,0;IN,Tippecanoe,40.3449,-87.0426,8;KY,Hardin,37.9995,-85.9436,10;LA,Plaquemines,29.4641,-89.2109,0;ME,Sagadahoc,43.7470,-69.8645,0;MN,Isanti,45.5577,-93.3891,0;MS,Clay,33.6076,-88.6503,13;NE,Cuming,41.8417,-96.7086,12;NV,Clark,36.6633,-114.6500,x;NY,Orange,41.3915,-73.9560,14;OH,Columbiana,40.7084,-80.7023,0;OH,Morrow,40.6392,-82.7849,0;OK,Payne,36.1884,-96.8542,0;PA,Cambria,40.3831,-78.8434,0;PA,Montgomery,40.2068,-75.2993,0;TX,Fayette,29.9438,-97.0369,0;TX,Lynn,33.1668,-102.0499,0;UT,Davis,41.1183,-112.0841,14;VA,King William,37.5315,-76.7964,12;NY,Orange,41.3890,-73.9568,y11,United States Military Academy;VA,King William,37.5320,-76.7968,z9
+West Point|AL,Calhoun,33.8465,-85.8097,0;AL,Cullman,34.2387,-86.9592,9;AL,Morgan,34.4518,-86.6456,0;AR,Benton,36.2529,-94.5663,0;AR,White,35.2070,-91.6143,7;CA,Calaveras,38.3991,-120.5274,11;GA,Bibb,32.7935,-83.8074,0;GA,Troup,32.8779,-85.1833,12;IA,Lee,40.7167,-91.4502,10;IL,Hancock,40.2550,-91.1826,7;IL,Jackson,37.8989,-89.6220,0;IN,Tippecanoe,40.3449,-87.0426,8;KY,Hardin,37.9995,-85.9436,10;LA,Plaquemines,29.4641,-89.2109,0;ME,Sagadahoc,43.7470,-69.8645,0;MN,Isanti,45.5577,-93.3891,0;MS,Clay,33.6076,-88.6503,13;NE,Cuming,41.8417,-96.7086,12;NV,Clark,36.6633,-114.6500,x;NY,Orange,41.3915,-73.9560,14;OH,Columbiana,40.7084,-80.7023,0;OH,Morrow,40.6392,-82.7849,0;OK,Payne,36.1884,-96.8542,0;PA,Cambria,40.3831,-78.8434,0;PA,Montgomery,40.2068,-75.2993,0;TX,Fayette,29.9438,-97.0369,0;TX,Lynn,33.1668,-102.0499,0;UT,Davis,41.1183,-112.0841,14;VA,King William,37.5315,-76.7964,12;NY,Orange,41.3890,-73.9568,y11,United States Military Academy;VA,King William,37.5320,-76.7968,z9;GA,Troup,32.8774,-85.1843,z9
 West Point Marion|PA,Greene,39.7398,-79.9042,0
 West Point Pleasant|NJ,Ocean,40.0834,-74.0690,0
 West Pointe|OH,Wood,41.6175,-83.4538,0
@@ -1393,7 +1393,7 @@ West River Estates|UT,Salt Lake,40.5769,-111.9249,0
 West River Oaks|LA,East Baton Rouge,30.4613,-91.0198,0
 West River Park|OH,Trumbull,41.1881,-80.9868,0
 West River Plantation|MD,Anne Arundel,38.8232,-76.5475,0
-West Riverdale|MD,Prince George's,38.9632,-76.9428,0
+West Riverdale|MD,Prince George's,38.9632,-76.9428,0;MD,Prince George's,38.9634,-76.9415,z9
 West Riverside|MT,Missoula,46.8771,-113.8898,0;TN,Warren,35.6698,-85.7853,0
 West Road Acres|GA,Fulton,33.5554,-84.4794,0
 West Robbins|TN,Scott,36.3581,-84.6116,0
@@ -1463,7 +1463,7 @@ West Shore Manor|FL,Hillsborough,27.9241,-82.5229,0
 West Shore Place|FL,Hillsborough,27.9271,-82.5213,0
 West Shoreham|MD,Anne Arundel,38.8990,-76.4972,0
 West Shrewsbury|NJ,Monmouth,40.3159,-74.0851,0
-West Side|LA,Vernon,31.1419,-93.2660,0;OH,Mahoning,41.1023,-80.6892,0;OH,Montgomery,39.7498,-84.2166,0;OR,Lake,42.1132,-120.4936,0;WV,Kanawha,38.3657,-81.6518,0;NC,Henderson,35.3164,-82.4701,z9;NY,Saratoga,43.0870,-73.7850,z9
+West Side|LA,Vernon,31.1419,-93.2660,0;OH,Mahoning,41.1023,-80.6892,0;OH,Montgomery,39.7498,-84.2166,0;OR,Lake,42.1132,-120.4936,0;WV,Kanawha,38.3657,-81.6518,0;NC,Henderson,35.3164,-82.4701,z9;NY,Saratoga,43.0870,-73.7850,z9;TX,Navarro,32.0874,-96.4788,z9
 West Side Estates|UT,Weber,41.2452,-112.1052,0
 West Side Heights|KY,Hopkins,37.2773,-87.5231,0
 West Side Hill|CT,Naugatuck Valley,41.5540,-73.0612,0
@@ -1701,7 +1701,7 @@ Westdale Heights|LA,East Baton Rouge,30.4335,-91.1393,0
 Westdale Terrace|LA,East Baton Rouge,30.4310,-91.1373,0
 Westel|TN,Cumberland,35.8631,-84.7552,0
 Westelee|MD,Anne Arundel,38.8393,-76.5288,0
-Westend|CA,San Bernardino,35.7069,-117.3923,0
+Westend|CA,San Bernardino,35.7069,-117.3923,0;TX,Dallas,32.7800,-96.8064,z9
 Westend Galatin Place|CA,Tehama,40.0243,-122.5192,x
 Westerhouse Woods|VA,Northampton,37.4429,-75.9702,0
 Westeria|TN,Cheatham,36.3298,-86.9414,x
@@ -1827,20 +1827,20 @@ Westmark|NE,Phelps,40.5978,-99.5301,0
 Westmere|NY,Albany,42.6912,-73.8687,11
 Westminister|GA,Bibb,32.8271,-83.6996,0;MD,Cecil,39.6473,-75.9686,0
 Westminister Ridge|TN,Knox,35.9095,-83.9907,0
-Westminster|CA,Orange,33.7592,-118.0067,16;CO,Adams,39.8367,-105.0372,17;CT,Northeastern Connecticut,41.7095,-72.0181,0;DC,District of Columbia,38.9148,-77.0214,0;DE,New Castle,39.7571,-75.6469,0;FL,Hillsborough,27.9172,-82.2383,0;IL,Shelby,39.3598,-88.9892,x;LA,East Baton Rouge,30.4138,-91.0876,0;MA,Worcester,42.5459,-71.9106,0;MD,Carroll,39.5754,-76.9958,14;NC,Rutherford,35.4504,-81.8890,0;OH,Allen,40.6934,-83.9802,10;PA,Erie,42.0809,-80.1409,0;PA,Luzerne,41.2784,-75.7755,0;SC,Oconee,34.6648,-83.0965,11;TX,Brazoria,29.5778,-95.2925,0;TX,Collin,33.3626,-96.4619,11;VT,Windham,43.0679,-72.4587,8
+Westminster|CA,Orange,33.7592,-118.0067,16;CO,Adams,39.8367,-105.0372,17;CT,Northeastern Connecticut,41.7095,-72.0181,0;DC,District of Columbia,38.9148,-77.0214,0;DE,New Castle,39.7571,-75.6469,0;FL,Hillsborough,27.9172,-82.2383,0;IL,Shelby,39.3598,-88.9892,x;LA,East Baton Rouge,30.4138,-91.0876,0;MA,Worcester,42.5459,-71.9106,0;MD,Carroll,39.5754,-76.9958,14;NC,Rutherford,35.4504,-81.8890,0;OH,Allen,40.6934,-83.9802,10;PA,Erie,42.0809,-80.1409,0;PA,Luzerne,41.2784,-75.7755,0;SC,Oconee,34.6648,-83.0965,11;TX,Brazoria,29.5778,-95.2925,0;TX,Collin,33.3626,-96.4619,11;VT,Windham,43.0679,-72.4587,8;MD,Carroll,39.5750,-76.9951,z9
 Westminster Heights|UT,Salt Lake,40.7277,-111.8494,0
 Westminster Hills|CO,Adams,39.8450,-105.0458,0
 Westminster Park|NY,Jefferson,44.3562,-75.9297,0;UT,Salt Lake,40.7319,-111.8522,0
 Westminster Station|VT,Windham,43.0856,-72.4393,0
 Westminster West|VT,Windham,43.0640,-72.5406,0
 Westmond|ID,Bonner,48.1399,-116.6035,0
-Westmont|CA,Los Angeles,33.9414,-118.3023,10;DE,New Castle,39.7551,-75.6497,0;GA,Columbia,33.4960,-82.1418,0;IL,DuPage,41.7959,-87.9756,15;NJ,Camden,39.9098,-75.0479,10;PA,Blair,40.5020,-78.4167,0;PA,Cambria,40.3156,-78.9517,12;PA,Lebanon,40.3481,-76.4697,0;VA,Arlington,38.8626,-77.0919,0
+Westmont|CA,Los Angeles,33.9414,-118.3023,10;DE,New Castle,39.7551,-75.6497,0;GA,Columbia,33.4960,-82.1418,0;IL,DuPage,41.7959,-87.9756,15;NJ,Camden,39.9098,-75.0479,10;PA,Blair,40.5020,-78.4167,0;PA,Cambria,40.3156,-78.9517,12;PA,Lebanon,40.3481,-76.4697,0;VA,Arlington,38.8626,-77.0919,0;PA,Cambria,40.3235,-78.9645,z9
 Westmont Oaks|FL,Hillsborough,28.0458,-82.5783,0
 Westmont Terrace|FL,Hillsborough,27.8884,-82.4930,0
 Westmoor|IN,Allen,41.0692,-85.2105,0
 Westmoor Park|CT,Capitol,41.7829,-72.7595,0
 Westmore|MD,Montgomery,39.0965,-77.1533,0;MT,Fallon,46.4742,-104.6450,0;NC,Moore,35.5021,-79.7148,0;VT,Orleans,44.7714,-72.0548,0
-Westmoreland|AL,Lauderdale,34.9459,-87.2139,x;IL,Winnebago,42.2750,-89.1626,0;KS,Pottawatomie,39.3939,-96.4136,10;KY,Fayette,38.0454,-84.6344,0;NC,Mecklenburg,35.2460,-80.9865,0;NC,Wilson,35.7599,-77.9386,0;NH,Cheshire,42.9620,-72.4423,0;NY,Oneida,43.1162,-75.4038,9;NY,Suffolk,41.0582,-72.3698,0;OR,Multnomah,45.4762,-122.6470,0;TN,Sumner,36.5620,-86.2480,11;VA,Albemarle,38.0865,-78.4545,0;VA,Westmoreland,38.0643,-76.5588,0;WV,Wayne,38.4006,-82.5121,0
+Westmoreland|AL,Lauderdale,34.9459,-87.2139,x;IL,Winnebago,42.2750,-89.1626,0;KS,Pottawatomie,39.3939,-96.4136,10;KY,Fayette,38.0454,-84.6344,0;NC,Mecklenburg,35.2460,-80.9865,0;NC,Wilson,35.7599,-77.9386,0;NH,Cheshire,42.9620,-72.4423,0;NY,Oneida,43.1162,-75.4038,9;NY,Suffolk,41.0582,-72.3698,0;OR,Multnomah,45.4762,-122.6470,0;TN,Sumner,36.5620,-86.2480,11;VA,Albemarle,38.0865,-78.4545,0;VA,Westmoreland,38.0643,-76.5588,0;WV,Wayne,38.4006,-82.5121,0;TX,Harris,29.7416,-95.3837,z9
 Westmoreland City|PA,Westmoreland,40.3312,-79.6770,0
 Westmoreland County|PA,,40.311,-79.467,c;VA,,38.113,-76.800,c
 Westmoreland Depot|NH,Cheshire,43.0020,-72.4334,0
@@ -1882,7 +1882,7 @@ Westowne|MD,Baltimore,39.2876,-76.7183,0
 Westpark|GA,Fayette,33.4004,-84.5916,0;OH,Cuyahoga,41.4542,-81.7949,0
 Westpark Place|NC,Wake,35.7849,-78.8692,0
 Westpark Village|TX,Harris,29.7278,-95.6193,0
-Westphalia|IA,Shelby,41.7197,-95.3947,7;IN,Knox,38.8628,-87.2256,8;KS,Anderson,38.1820,-95.4903,7;MD,Prince George's,38.8454,-76.8111,13;MI,Clinton,42.9295,-84.7986,10;MO,Osage,38.4420,-91.9993,9;TX,Falls,31.1191,-97.1153,0
+Westphalia|IA,Shelby,41.7197,-95.3947,7;IN,Knox,38.8628,-87.2256,8;KS,Anderson,38.1820,-95.4903,7;MD,Prince George's,38.8454,-76.8111,13;MI,Clinton,42.9295,-84.7986,10;MO,Osage,38.4420,-91.9993,9;TX,Falls,31.1191,-97.1153,0;TX,Falls,31.1282,-97.1174,z9
 Westphalia Estates|MD,Prince George's,38.8446,-76.8375,0
 Westplains|CO,Logan,40.8647,-103.4977,0;KY,Graves,36.8253,-88.5948,0
 Westpoint|IN,Tippecanoe,40.3450,-87.0431,0;TN,Lawrence,35.1331,-87.5336,9
@@ -1900,7 +1900,7 @@ Westry|NC,Nash,35.9632,-77.8980,0
 Wests|FL,Hillsborough,27.9700,-82.4651,0
 Westshore Estates|TN,Roane,35.8542,-84.5555,0
 Westshore Estates South|FL,Hillsborough,27.8761,-82.5263,0
-Westside|AL,Lee,32.6451,-85.4027,0;CA,Fresno,36.4005,-120.1390,10;GA,Catoosa,34.9581,-85.2233,0;GA,Hall,34.2757,-83.8410,0;IA,Crawford,42.0592,-95.0980,8;IN,Dearborn,39.0639,-84.9072,0;MS,Claiborne,31.9052,-91.1287,0;TN,Giles,35.1884,-87.2133,0
+Westside|AL,Lee,32.6451,-85.4027,0;CA,Fresno,36.4005,-120.1390,10;GA,Catoosa,34.9581,-85.2233,0;GA,Hall,34.2757,-83.8410,0;IA,Crawford,42.0592,-95.0980,8;IN,Dearborn,39.0639,-84.9072,0;MS,Claiborne,31.9052,-91.1287,0;TN,Giles,35.1884,-87.2133,0;GA,Troup,32.8821,-85.1832,z9
 Westside Heights|TN,Coffee,35.3498,-86.2255,0
 Westside Hills|GA,Fulton,33.6954,-84.5713,0
 Westside Neighborhood|CO,Denver,39.7378,-105.0011,0
@@ -2155,3 +2155,17 @@ West Broad Street Industrial and|VA,Richmond (city),37.5597,-77.4605,z9
 West Freemason Street Area|VA,Norfolk (city),36.8524,-76.2942,z9
 West Radford|VA,Radford (city),37.1338,-80.5744,z9
 Westmoreland State Park|VA,Westmoreland,38.1632,-76.8666,z9
+Weracoba-St. Elmo|GA,Muscogee,32.4826,-84.9680,z9
+West Darien|GA,McIntosh,31.3740,-81.4371,z9
+West Nottingham Academy|MD,Cecil,39.6669,-76.0799,z9
+Western Maryland College|MD,Carroll,39.5815,-77.0023,z9
+West Chester Downtown|PA,Chester,39.9612,-75.6080,z9
+West Chester State College Quadrangle|PA,Chester,39.9523,-75.5982,z9
+West Diamond Street Townhouse|PA,Philadelphia,39.9882,-75.1839,z9
+West Norristown|PA,Montgomery,40.1188,-75.3539,z9
+West Philadelphia Streetcar Suburb|PA,Philadelphia,39.9503,-75.2122,z9
+West Vincent Highlands|PA,Chester,40.1272,-75.6711,z9
+Welsh Neck-Long Bluff-Society Hill|SC,Darlington,34.5187,-79.8442,z9
+Weatherford Downtown|TX,Parker,32.7594,-97.7966,z9
+West Downtown Austin|TX,Travis,30.2750,-97.7477,z9
+West Milam Street Mercantile|TX,Wharton,29.3124,-96.1063,z9

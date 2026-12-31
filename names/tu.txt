@@ -150,7 +150,7 @@ Tunis Mills|MD,Talbot,38.8204,-76.1663,0
 Tunis Trace|GA,Fayette,33.4168,-84.4166,0
 Tunk Lake|ME,Hancock,44.5490,-68.1136,0
 Tunker|IN,Whitley,41.0487,-85.5575,0
-Tunkhannock|PA,Wyoming,41.5387,-75.9466,11
+Tunkhannock|PA,Wyoming,41.5387,-75.9466,11;PA,Wyoming,41.5397,-75.9489,z9
 Tunlaw Heights|DC,District of Columbia,38.9293,-77.0761,x
 Tunnel|AR,Carroll,36.4484,-93.6874,x;NY,Broome,42.2162,-75.7266,0
 Tunnel Camp|NV,Pershing,40.4438,-118.7715,x
@@ -378,7 +378,7 @@ Tuxedo|MD,Prince George's,38.9209,-76.9191,0;NC,Henderson,35.2254,-82.4296,0;NY,
 Tuxedo Colony|MD,Prince George's,38.9123,-76.9108,0
 Tuxedo Estates|GA,Cobb,33.9315,-84.4858,0
 Tuxedo Heights|AL,Jefferson,33.5276,-86.8767,0
-Tuxedo Park|DE,New Castle,39.7182,-75.6205,0;FL,Hillsborough,28.0787,-82.4530,0;NY,Livingston,42.8198,-77.6967,0;NY,Orange,41.1934,-74.1843,9
+Tuxedo Park|DE,New Castle,39.7182,-75.6205,0;FL,Hillsborough,28.0787,-82.4530,0;NY,Livingston,42.8198,-77.6967,0;NY,Orange,41.1934,-74.1843,9;GA,Fulton,33.8548,-84.3977,z9
 Tuxedo Springs|FL,Hillsborough,28.0102,-82.4631,0
 Tuxedo Terrace|FL,Hillsborough,28.0458,-82.4665,0
 Tuskegee University|AL,Macon,32.4309,-85.7085,y11
@@ -394,3 +394,7 @@ TUW|CA,Orange,33.8087,-118.0578,y11,Touro University Worldwide
 TUC|CA,Solano,38.0855,-122.2639,y11,Touro University California
 Turtle Bay Gardens|NY,New York,40.7543,-73.9701,z9;NY,New York,40.7544,-73.9699,z9
 Tuscawilla Park|FL,Marion,29.1894,-82.1322,z9
+Turner's and Fox's Gaps|MD,Frederick,39.4773,-77.6065,z9
+Tuscany-Canterbury|MD,Baltimore (city),39.3380,-76.6215,z9
+Tulpehocken Creek|PA,Berks,40.3973,-76.1885,z9
+Tulpehocken Station|PA,Philadelphia,40.0414,-75.1823,z9

@@ -59,7 +59,7 @@ Upper Emilie|PA,Bucks,40.1607,-74.8488,0
 Upper Exeter|PA,Luzerne,41.4070,-75.8377,10
 Upper Fairfax|WA,Pierce,47.0057,-122.0004,0
 Upper Fairfield|NY,Tioga,42.2692,-76.2905,0
-Upper Fairmount|MD,Somerset,38.1040,-75.7913,0
+Upper Fairmount|MD,Somerset,38.1040,-75.7913,0;MD,Somerset,38.1071,-75.7999,z9
 Upper Fairview|PA,Montgomery,40.1749,-75.3907,0
 Upper Falls|MD,Baltimore,39.4373,-76.4033,0
 Upper Ferry Acres|MD,Wicomico,38.3365,-75.6983,0
@@ -109,7 +109,7 @@ Upper Little Creek|KY,Pike,37.3783,-82.5186,x
 Upper Longwood|NJ,Morris,40.9773,-74.5454,0
 Upper Lowell|OH,Washington,39.5356,-81.5218,0
 Upper Macopin|NJ,Passaic,41.0851,-74.3857,0
-Upper Marlboro|MD,Prince George's,38.8159,-76.7497,9
+Upper Marlboro|MD,Prince George's,38.8159,-76.7497,9;MD,Prince George's,38.8167,-76.7564,z9
 Upper Merryall|CT,Western Connecticut,41.6623,-73.4221,0
 Upper Meyersville|TX,DeWitt,28.9194,-97.3464,0
 Upper Middle Creek|KY,Trimble,38.5468,-85.3297,0
@@ -144,7 +144,7 @@ Upper Red Hook|NY,Dutchess,42.0298,-73.8446,7
 Upper Redoubt Heights|VA,Stafford,38.3533,-77.4128,0
 Upper Reese|PA,Blair,40.4390,-78.3197,0
 Upper Rociada|NM,San Miguel,35.8550,-105.4270,0
-Upper Roxborough|PA,Philadelphia,40.0596,-75.2385,0
+Upper Roxborough|PA,Philadelphia,40.0596,-75.2385,0;PA,Philadelphia,40.0581,-75.2503,z9
 Upper Saddle River|NJ,Bergen,41.0584,-74.0985,13
 Upper Saint Clair|PA,Allegheny,40.3359,-80.0834,0
 Upper Saint Regis|NY,Franklin,44.3978,-74.2696,0
@@ -207,7 +207,7 @@ Upsonville|PA,Susquehanna,41.9148,-75.8030,0
 Upton|AL,Etowah,34.0740,-85.9461,0;AL,Marshall,34.4473,-86.3897,x;CA,Siskiyou,41.3410,-122.3481,0;GA,Coffee,31.5216,-82.8932,0;IN,Posey,37.9645,-87.9617,0;KY,Hardin,37.4651,-85.8933,9;MA,Worcester,42.1745,-71.6023,11;ME,Oxford,44.6942,-71.0106,0;MO,Texas,37.3689,-92.1640,0;MS,Simpson,31.9902,-89.7040,0;NC,Caldwell,36.0701,-81.6954,0;NJ,Burlington,39.9348,-74.5240,0;NM,Roosevelt,34.1554,-103.6530,0;NY,Suffolk,40.8695,-72.8868,0;OH,Sandusky,41.4151,-83.0113,0;PA,Delaware,40.0434,-75.3546,0;PA,Franklin,39.8054,-77.8067,0;TX,Bastrop,30.0113,-97.2642,0;UT,Beaver,38.3241,-113.0663,0;UT,Summit,40.9636,-111.2355,0;WV,Marion,39.5417,-80.2281,0;WY,Weston,44.0997,-104.6280,10
 Upton County|TX,,31.369,-102.043,c
 Uptonville|GA,Charlton,30.8997,-82.0682,0;NY,Monroe,43.2031,-77.6447,0;TN,Madison,35.4548,-88.9790,0
-Uptown|IL,Cook,41.9817,-87.6598,0;PA,Allegheny,40.4359,-79.9956,0
+Uptown|IL,Cook,41.9817,-87.6598,0;PA,Allegheny,40.4359,-79.9956,0;GA,Stewart,32.0518,-84.7978,z9
 Upward|NC,Henderson,35.2965,-82.3865,0
 U. Pacific|CA,San Joaquin,37.9814,-121.3123,y13,University of the Pacific
 Upper Iowa University|IA,Fayette,42.8383,-91.7995,y11
@@ -224,3 +224,8 @@ Upper East Side|NY,New York,40.7712,-73.9614,z9;NY,New York,40.7699,-73.9662,z9
 Upper West Side/Central Park West|NY,New York,40.7816,-73.9753,z9
 Uptown Tenderloin|CA,San Francisco,37.7866,-122.4194,z9
 Uptown-Parker-Gray|VA,Alexandria (city),38.8105,-77.0513,z9
+Upper Avenue A|GA,Floyd,34.2627,-85.1741,z9
+Upper Fells Point|MD,Baltimore (city),39.2888,-76.5898,z9
+Upper Aquetong Valley|PA,Bucks,40.3624,-75.0016,z9
+Uptown Somerset|PA,Somerset,40.0103,-79.0798,z9
+Upper Settlement|TX,Bosque,31.7849,-97.7636,z9

@@ -70,7 +70,7 @@ Packwood Oaks|FL,Hillsborough,28.0149,-82.4776,0
 Packwood Place|FL,Volusia,28.9380,-80.8695,0
 Pacoima|CA,Los Angeles,34.2625,-118.4270,0
 Pacolet|SC,Spartanburg,34.8990,-81.7618,11
-Pacolet Mills|SC,Spartanburg,34.9226,-81.7426,0
+Pacolet Mills|SC,Spartanburg,34.9226,-81.7426,0;SC,Spartanburg,34.9211,-81.7439,z9
 Pacolet Park|SC,Spartanburg,34.9207,-81.7420,0
 Pactola|SD,Pennington,44.0736,-103.4838,x
 Pactolus|AR,Benton,36.3676,-94.5361,x;CO,Gilpin,39.9178,-105.4644,0;KY,Carter,38.3654,-82.9349,0;NC,Pitt,35.6285,-77.2175,0;NV,Nye,38.6691,-117.8023,0;TN,Sullivan,36.4990,-82.5215,0
@@ -331,7 +331,7 @@ Palmers Crossing|MS,Forrest,31.2824,-89.2756,0
 Palmers Crossroads|AL,Monroe,31.2999,-87.5486,0;VA,Fauquier,38.7123,-77.9283,0
 Palmers Hill|CT,Western Connecticut,41.0637,-73.5660,0
 Palmersville|TN,Weakley,36.4034,-88.5873,11
-Palmerton|IL,Cass,40.0006,-90.1490,0;PA,Carbon,40.8015,-75.6102,12
+Palmerton|IL,Cass,40.0006,-90.1490,0;PA,Carbon,40.8015,-75.6102,12;PA,Carbon,40.8060,-75.6077,z9
 Palmerton East|PA,Carbon,40.8051,-75.6019,0
 Palmertown|CT,Southeastern Connecticut,41.4476,-72.1309,0;PA,Indiana,40.4715,-79.1814,0
 Palmerville|NC,Stanly,35.4274,-80.1176,0;NY,St. Lawrence,44.4176,-75.1280,0;SC,Berkeley,33.2541,-79.6476,0
@@ -450,7 +450,7 @@ Panier|VA,Spotsylvania,38.1810,-77.7636,0
 Pankey|AR,Pulaski,34.8004,-92.4204,0
 Pankeyville|IL,Saline,37.7084,-88.5362,0
 Pankov|AR,Little River,33.7046,-94.3399,0
-Panna Maria|TX,Karnes,28.9583,-97.8975,0
+Panna Maria|TX,Karnes,28.9583,-97.8975,0;TX,Karnes,28.9462,-97.9173,z9
 Pannaway Manor|NH,Rockingham,43.0645,-70.8012,0
 Pannell|GA,Walton,33.7684,-83.6749,0;MS,Pontotoc,34.1551,-89.1128,0
 Pannill Fork|VA,Henry,36.7090,-80.0131,0
@@ -497,7 +497,7 @@ Pantigo|NY,Suffolk,40.9679,-72.1648,0
 Panton|VT,Addison,44.1487,-73.3404,0
 Pantops|VA,Albemarle,38.0338,-78.4551,11
 Paola|CA,Modoc,41.4552,-120.5286,x;FL,Seminole,28.7939,-81.3628,0;KS,Miami,38.5722,-94.8791,13
-Paoli|CO,Phillips,40.6122,-102.4727,6;GA,Madison,34.0923,-83.0915,0;IN,Orange,38.5562,-86.4683,12;KY,Clinton,36.6786,-85.1380,x;OK,Garvin,34.8267,-97.2592,9;PA,Chester,40.0421,-75.4763,10;WI,Dane,42.9294,-89.5237,0
+Paoli|CO,Phillips,40.6122,-102.4727,6;GA,Madison,34.0923,-83.0915,0;IN,Orange,38.5562,-86.4683,12;KY,Clinton,36.6786,-85.1380,x;OK,Garvin,34.8267,-97.2592,9;PA,Chester,40.0421,-75.4763,10;WI,Dane,42.9294,-89.5237,0;GA,Madison,34.0923,-83.0940,z9
 Paoli Gardens|PA,Chester,40.0327,-75.4950,0
 Paoli Manor|PA,Chester,40.0397,-75.4969,0
 Paoli Road|PA,Chester,40.0571,-75.4866,0
@@ -558,7 +558,7 @@ Paradise Lakes|NJ,Salem,39.5265,-75.3388,0
 Paradise Manor|MD,Harford,39.5209,-76.1727,0
 Paradise Oaks|FL,Hillsborough,28.0766,-82.1222,0
 Paradise Palms|FL,Palm Beach,26.3534,-80.1262,0
-Paradise Park|CA,Santa Cruz,37.0102,-122.0436,7;FL,St. Lucie,27.4720,-80.3431,0;GA,Clayton,33.6021,-84.3224,0;GA,Wayne,31.5527,-81.7087,0;NC,Onslow,34.7310,-77.4766,0;NE,Sarpy,41.1222,-95.8947,0;OR,Clackamas,45.3160,-122.3848,0
+Paradise Park|CA,Santa Cruz,37.0102,-122.0436,7;FL,St. Lucie,27.4720,-80.3431,0;GA,Clayton,33.6021,-84.3224,0;GA,Wayne,31.5527,-81.7087,0;NC,Onslow,34.7310,-77.4766,0;NE,Sarpy,41.1222,-95.8947,0;OR,Clackamas,45.3160,-122.3848,0;GA,Thomas,30.8325,-83.9735,z9
 Paradise Park Colonia|TX,Hidalgo,26.2142,-98.1492,0
 Paradise Pines|CA,Butte,39.8302,-121.5961,0
 Paradise Point|FL,Citrus,28.8836,-82.5920,0;MS,Rankin,32.3801,-90.0020,0;NC,Gaston,35.1888,-81.0462,0;OH,Carroll,40.5515,-81.2193,0
@@ -568,7 +568,7 @@ Paradise Points|AL,Colbert,34.7993,-87.5497,0
 Paradise Port|FL,Palm Beach,26.8856,-80.0742,0
 Paradise Shores|AL,Limestone,34.7220,-87.1303,0
 Paradise Springs|CA,Los Angeles,34.3958,-117.8065,0
-Paradise Valley|AZ,Maricopa,33.5312,-111.9426,14;NV,Humboldt,41.4935,-117.5346,11;PA,Monroe,41.1220,-75.2807,0;TX,Harris,29.6311,-95.3599,0;WY,Natrona,42.8175,-106.3984,0
+Paradise Valley|AZ,Maricopa,33.5312,-111.9426,14;NV,Humboldt,41.4935,-117.5346,11;PA,Monroe,41.1220,-75.2807,0;TX,Harris,29.6311,-95.3599,0;WY,Natrona,42.8175,-106.3984,0;PA,Chester,39.9844,-75.6650,z9
 Paradise Valley Miranda|AZ,Maricopa,33.6392,-111.9790,0
 Paradise Valley Mobilhome Park|AZ,Maricopa,33.6353,-112.0176,0
 Paradise Valley Oasis|AZ,Maricopa,33.6242,-112.0024,0
@@ -618,7 +618,7 @@ Parham|AR,Arkansas,34.5407,-91.5040,x;MS,Monroe,34.0098,-88.3406,0;TN,Cumberland
 Parhams|GA,Franklin,34.4268,-83.2404,0;LA,Catahoula,31.4677,-91.7865,0
 Paria|UT,Kane,37.2483,-111.9491,0
 Parina|KY,Bracken,38.6314,-84.0455,x
-Paris|AR,Greene,36.1801,-90.4557,x;AR,Logan,35.2920,-93.7299,12;CA,Los Angeles,34.4719,-118.1809,0;IA,Davis,40.7886,-92.5924,0;IA,Linn,42.2350,-91.4582,x;IA,Linn,42.2386,-91.5791,0;ID,Bear Lake,42.2271,-111.4010,9;IL,Edgar,39.6111,-87.6961,13;IN,Jennings,38.8242,-85.6339,0;KY,Bourbon,38.2098,-84.2530,13;MD,Calvert,38.7026,-76.5827,0;ME,Oxford,44.2598,-70.5006,0;MI,Mecosta,43.7734,-85.5025,9;MO,Monroe,39.4809,-92.0013,10;MS,Lafayette,34.1787,-89.4598,10;MT,McCone,47.2911,-106.1589,x;NC,Anson,34.9207,-80.0206,x;NH,Coos,44.6512,-71.3209,x;NY,Oneida,43.0006,-75.3138,0;OH,Portage,41.1664,-81.0512,0;OH,Stark,40.7976,-81.1648,0;OR,Lane,44.2526,-123.7707,0;OR,Malheur,43.9388,-117.3274,x;PA,Washington,40.4037,-80.5126,10;SC,Greenville,34.8940,-82.3623,x;TN,Henry,36.3020,-88.3267,13;TX,Lamar,33.6609,-95.5555,15;VA,Fauquier,39.0046,-77.9514,7;WI,Kenosha,42.6336,-88.0515,0;VA,Fauquier,39.0057,-77.9526,z9
+Paris|AR,Greene,36.1801,-90.4557,x;AR,Logan,35.2920,-93.7299,12;CA,Los Angeles,34.4719,-118.1809,0;IA,Davis,40.7886,-92.5924,0;IA,Linn,42.2350,-91.4582,x;IA,Linn,42.2386,-91.5791,0;ID,Bear Lake,42.2271,-111.4010,9;IL,Edgar,39.6111,-87.6961,13;IN,Jennings,38.8242,-85.6339,0;KY,Bourbon,38.2098,-84.2530,13;MD,Calvert,38.7026,-76.5827,0;ME,Oxford,44.2598,-70.5006,0;MI,Mecosta,43.7734,-85.5025,9;MO,Monroe,39.4809,-92.0013,10;MS,Lafayette,34.1787,-89.4598,10;MT,McCone,47.2911,-106.1589,x;NC,Anson,34.9207,-80.0206,x;NH,Coos,44.6512,-71.3209,x;NY,Oneida,43.0006,-75.3138,0;OH,Portage,41.1664,-81.0512,0;OH,Stark,40.7976,-81.1648,0;OR,Lane,44.2526,-123.7707,0;OR,Malheur,43.9388,-117.3274,x;PA,Washington,40.4037,-80.5126,10;SC,Greenville,34.8940,-82.3623,x;TN,Henry,36.3020,-88.3267,13;TX,Lamar,33.6609,-95.5555,15;VA,Fauquier,39.0046,-77.9514,7;WI,Kenosha,42.6336,-88.0515,0;VA,Fauquier,39.0057,-77.9526,z9;TX,Lamar,33.6602,-95.5567,z9
 Paris Court East|OH,Champaign,40.1247,-83.9558,0
 Paris Court West|OH,Champaign,40.1339,-83.9814,0
 Paris Crossing|IN,Jennings,38.8295,-85.6480,9
@@ -670,7 +670,7 @@ Park Hall|MD,St. Mary's,38.2194,-76.4303,0;MD,Washington,39.4551,-77.6475,0
 Park Hall Estates|MD,St. Mary's,38.2198,-76.4413,0;MD,Washington,39.4129,-77.6625,0
 Park Haven|FL,Broward,26.2951,-80.1114,0
 Park Head|MD,Washington,39.6631,-78.0625,0
-Park Heights|OH,Stark,40.7070,-81.5979,0;UT,Davis,41.0305,-111.9155,0;UT,Salt Lake,40.6611,-111.9758,0
+Park Heights|OH,Stark,40.7070,-81.5979,0;UT,Davis,41.0305,-111.9155,0;UT,Salt Lake,40.6611,-111.9758,0;MD,Baltimore (city),39.3444,-76.6724,z9
 Park Hill|AL,St. Clair,33.5965,-86.2861,0;AR,Pulaski,34.7859,-92.2604,0;CA,San Luis Obispo,35.5639,-121.1049,0;IL,Lake,42.1575,-88.0959,0;NY,Westchester,40.9237,-73.8901,0;OK,Cherokee,35.8612,-94.9588,14;SC,Horry,33.8504,-79.0611,0
 Park Hills|KY,Kenton,39.0714,-84.5322,12;MO,St. Francois,37.8542,-90.5182,13;PA,Centre,40.7976,-77.8992,0;SC,Spartanburg,34.9351,-81.9498,0;WV,Cabell,38.3965,-82.4388,0;WV,Monongalia,39.6473,-79.9473,0
 Park Hills Crossing|OH,Greene,39.7778,-84.0133,0
@@ -838,7 +838,7 @@ Parksdale|CA,Madera,36.9472,-120.0229,10
 Parkshire|MD,Harford,39.5096,-76.4344,0;SC,Charleston,32.8268,-79.9865,0
 Parkshore|OH,Delaware,40.1869,-82.9807,0
 Parkshore Estates|TN,Hamilton,35.1753,-85.1655,0
-Parkside|AL,Tuscaloosa,33.1732,-87.5047,0;AZ,Maricopa,33.3500,-111.9882,0;DE,New Castle,39.5565,-75.7038,0;IL,Cook,41.7670,-87.5834,0;IN,Bartholomew,39.2384,-85.9114,0;KY,Jefferson,38.2465,-85.6369,0;MD,Carroll,39.4268,-76.9761,0;MD,Montgomery,39.0276,-77.1039,0;NJ,Camden,39.9284,-75.0966,0;NY,Queens,40.7107,-73.8510,0;NY,Westchester,40.8968,-73.8251,0;PA,Delaware,39.8643,-75.3785,11;PA,Monroe,41.1012,-75.2505,0;PA,Philadelphia,39.9784,-75.2205,0;UT,Davis,41.1458,-112.0624,0;VA,Stafford,38.4910,-77.5516,0
+Parkside|AL,Tuscaloosa,33.1732,-87.5047,0;AZ,Maricopa,33.3500,-111.9882,0;DE,New Castle,39.5565,-75.7038,0;IL,Cook,41.7670,-87.5834,0;IN,Bartholomew,39.2384,-85.9114,0;KY,Jefferson,38.2465,-85.6369,0;MD,Carroll,39.4268,-76.9761,0;MD,Montgomery,39.0276,-77.1039,0;NJ,Camden,39.9284,-75.0966,0;NY,Queens,40.7107,-73.8510,0;NY,Westchester,40.8968,-73.8251,0;PA,Delaware,39.8643,-75.3785,11;PA,Monroe,41.1012,-75.2505,0;PA,Philadelphia,39.9784,-75.2205,0;UT,Davis,41.1458,-112.0624,0;VA,Stafford,38.4910,-77.5516,0;PA,Philadelphia,39.9740,-75.2064,z9
 Parkside Courts|PA,Lehigh,40.6048,-75.5330,0
 Parkside Estates|OH,Franklin,39.8988,-83.0662,0
 Parkside Heights|MD,Baltimore,39.3765,-76.5777,0
@@ -931,7 +931,7 @@ Parr|IN,Jasper,41.0273,-87.2186,0;SC,Fairfield,34.2660,-81.3326,0;VA,Botetourt,3
 Parr Harbor|NY,Seneca,42.9037,-76.8772,0
 Parragon|TN,Putnam,36.1942,-85.4114,0
 Parral|OH,Tuscarawas,40.5612,-81.4971,8
-Parramore|FL,Jackson,30.8721,-84.9930,0
+Parramore|FL,Jackson,30.8721,-84.9930,0;TX,Taylor,32.4571,-99.7388,z9
 Parramore Springs|CA,Lake,39.3135,-122.8800,0
 Parran|MD,Calvert,38.6029,-76.5702,0;NV,Churchill,39.8013,-118.7732,0
 Parran Hunt Estates|MD,Calvert,38.5890,-76.5602,0
@@ -948,7 +948,7 @@ Parrish Park|UT,Davis,40.9219,-111.8841,0
 Parrot|ME,Piscataquis,45.2551,-69.5539,0
 Parrot Point|SC,Charleston,32.7288,-79.9112,0
 Parrots|NC,Lenoir,35.3113,-77.6908,0
-Parrott|GA,Terrell,31.8935,-84.5132,7;OH,Fayette,39.6142,-83.5316,0;VA,Pulaski,37.2051,-80.6156,11
+Parrott|GA,Terrell,31.8935,-84.5132,7;OH,Fayette,39.6142,-83.5316,0;VA,Pulaski,37.2051,-80.6156,11;GA,Terrell,31.8927,-84.5098,z9
 Parrott Crossing|WA,Yakima,46.0790,-121.2659,0
 Parrott Fork|NC,Lenoir,35.2216,-77.6166,0
 Parrott Village|OH,Union,40.2918,-83.3496,0
@@ -1185,7 +1185,7 @@ Pattie Gap|TN,Roane,35.7242,-84.5319,x
 Pattillo|SC,Colleton,32.9813,-80.7698,x
 Pattison|MS,Claiborne,31.8885,-90.8873,9;TX,Waller,29.8252,-95.9950,9
 Pattiway|CA,Kern,34.9293,-119.3844,x
-Patton|AL,Walker,33.7007,-87.4547,0;CA,San Bernardino,34.1358,-117.2239,0;IL,Clark,39.4770,-87.5586,0;IL,Wabash,38.4770,-87.7536,0;IN,Carroll,40.7081,-86.7406,0;MO,Bollinger,37.5023,-90.0134,0;OK,Mayes,36.4768,-95.2558,0;OR,Washington,45.4471,-123.1423,0;PA,Cambria,40.6340,-78.6503,11;PA,Washington,40.1942,-80.2531,0;WV,Monroe,37.6921,-80.4876,0
+Patton|AL,Walker,33.7007,-87.4547,0;CA,San Bernardino,34.1358,-117.2239,0;IL,Clark,39.4770,-87.5586,0;IL,Wabash,38.4770,-87.7536,0;IN,Carroll,40.7081,-86.7406,0;MO,Bollinger,37.5023,-90.0134,0;OK,Mayes,36.4768,-95.2558,0;OR,Washington,45.4471,-123.1423,0;PA,Cambria,40.6340,-78.6503,11;PA,Washington,40.1942,-80.2531,0;WV,Monroe,37.6921,-80.4876,0;PA,Cambria,40.6361,-78.6509,z9
 Patton Chapel|AL,Jefferson,33.3943,-86.7980,0
 Patton Hill|IN,Lawrence,38.9006,-86.5381,0
 Patton Junction|MO,Bollinger,37.5189,-90.0154,0
@@ -1290,7 +1290,7 @@ Pawelekville|TX,Karnes,29.0525,-97.9336,0
 Pawheen|AR,Mississippi,35.9748,-90.2126,0
 Pawhuska|OK,Osage,36.6678,-96.3372,12
 Pawlet|VT,Rutland,43.3467,-73.1762,11
-Pawleys Island|SC,Georgetown,33.4332,-79.1214,7
+Pawleys Island|SC,Georgetown,33.4332,-79.1214,7;SC,Georgetown,33.4242,-79.1304,z9
 Pawleys Plantation|SC,Georgetown,33.4254,-79.1500,0
 Pawleys Retreat|SC,Georgetown,33.4579,-79.1398,0
 Pawleys Woods|SC,Georgetown,33.4246,-79.1389,0
@@ -1432,3 +1432,9 @@ Parkside East|NY,Erie,42.9379,-78.8513,z9
 Parkside West|NY,Erie,42.9379,-78.8694,z9
 Pastures|NY,Albany,42.6440,-73.7541,z9
 Pasture Point|VA,Hampton (city),37.0339,-76.3412,z9
+Park Circle|MD,Baltimore (city),39.3319,-76.6603,z9
+Patterson Park-Highlandtown|MD,Baltimore (city),39.2916,-76.5729,z9
+Paris Mountain State Park|SC,Greenville,34.9256,-82.3656,z9
+Palestine New Town|TX,Anderson,31.7627,-95.6329,z9
+Panther Junction Mission 66|TX,Brewster,29.3224,-103.2091,z9
+Park Road 4|TX,Llano,30.7139,-98.3336,z9

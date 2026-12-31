@@ -321,7 +321,7 @@ The Rubicon|GA,Fayette,33.3507,-84.5388,0
 The Ruins|SC,Sumter,33.9579,-80.5251,0
 The Sage|VA,Fauquier,38.8893,-77.9622,0
 The Sands|MD,Anne Arundel,38.8701,-76.6730,0
-The Settlement|LA,St. Tammany,30.2683,-89.7014,0
+The Settlement|LA,St. Tammany,30.2683,-89.7014,0;TX,Galveston,29.3843,-94.9773,z9
 The Shire|LA,East Baton Rouge,30.3627,-91.0709,0
 The Shoals|DE,Sussex,38.4773,-75.0513,0;SC,Anderson,34.5279,-82.7976,0
 The Shores|OH,Delaware,40.1923,-82.9849,0
@@ -515,7 +515,7 @@ Thomason Park|VA,Prince William,38.5401,-77.3303,0
 Thomasson|CA,Solano,38.2171,-122.1075,0
 Thomaston|AL,Marengo,32.2665,-87.6253,8;CT,Naugatuck Valley,41.6740,-73.0732,10;GA,Upson,32.8882,-84.3266,13;IN,LaPorte,41.3784,-86.8142,0;ME,Knox,44.0790,-69.1817,10;MI,Gogebic,46.5163,-89.9274,0;NY,Nassau,40.7862,-73.7137,11;TX,DeWitt,28.9975,-97.1550,0
 Thomastown|LA,Madison,32.3574,-91.0698,0;MA,Plymouth,41.8754,-70.8400,0;MS,Leake,32.8640,-89.6695,0;OH,Summit,41.0439,-81.4862,0;VA,Bath,38.0082,-79.8406,0
-Thomasville|AL,Clarke,31.9135,-87.7358,12;AR,Lee,34.7459,-90.9340,0;CO,Pitkin,39.3603,-106.7025,0;GA,Fulton,33.6973,-84.3496,0;GA,Thomas,30.8366,-83.9788,14;IA,Clayton,42.7539,-91.5810,0;IL,Montgomery,39.4898,-89.6545,0;MO,Oregon,36.7892,-91.5321,8;MS,Rankin,32.1565,-90.0129,0;MT,Gallatin,45.8299,-111.0424,x;NC,Davidson,35.8826,-80.0820,15;NY,Clinton,44.4748,-73.6140,0;PA,York,39.9287,-76.8505,0;TN,Cheatham,36.4139,-87.1336,0
+Thomasville|AL,Clarke,31.9135,-87.7358,12;AR,Lee,34.7459,-90.9340,0;CO,Pitkin,39.3603,-106.7025,0;GA,Fulton,33.6973,-84.3496,0;GA,Thomas,30.8366,-83.9788,14;IA,Clayton,42.7539,-91.5810,0;IL,Montgomery,39.4898,-89.6545,0;MO,Oregon,36.7892,-91.5321,8;MS,Rankin,32.1565,-90.0129,0;MT,Gallatin,45.8299,-111.0424,x;NC,Davidson,35.8826,-80.0820,15;NY,Clinton,44.4748,-73.6140,0;PA,York,39.9287,-76.8505,0;TN,Cheatham,36.4139,-87.1336,0;GA,Thomas,30.8371,-83.9812,z9
 Thompson|AL,Bullock,32.1851,-85.8180,0;AR,Crittenden,35.0051,-90.3390,0;AR,Madison,35.9217,-93.9463,0;CA,Napa,38.2391,-122.2816,0;CT,Northeastern Connecticut,41.9587,-71.8626,0;DE,New Castle,39.7293,-75.7566,0;FL,Monroe,25.0424,-80.4926,0;IA,Winnebago,43.3713,-93.7736,9;MD,Dorchester,38.5360,-76.0308,0;ME,Somerset,44.8567,-69.4373,0;MI,Schoolcraft,45.9050,-86.3304,0;MO,Audrain,39.1887,-91.9830,0;MS,Amite,31.2568,-90.6382,0;MS,Attala,33.1168,-89.3792,x;MS,Hinds,32.2979,-90.3665,0;NC,Wake,35.7902,-78.7147,x;ND,Grand Forks,47.7736,-97.1098,10;NE,Jefferson,40.0683,-97.2586,0;NV,Lyon,39.1610,-119.1985,x;NY,Seneca,43.0031,-76.9639,0;OH,Geauga,41.6901,-81.0515,0;PA,Beaver,40.8112,-80.3159,0;PA,Susquehanna,41.8637,-75.5143,8;SC,Horry,33.5779,-79.0384,x;WA,Okanogan,48.1393,-119.7484,x;WI,Washington,43.2586,-88.3707,0
 Thompson Acres|UT,Salt Lake,40.6841,-112.0180,0;WV,Putnam,38.4140,-82.0324,0
 Thompson Chapel|KY,Logan,36.9413,-86.9070,x
@@ -560,7 +560,7 @@ Thompsontown|MD,Dorchester,38.5748,-75.9002,0;NJ,Atlantic,39.4165,-74.7088,0;PA,
 Thompsontown Station|PA,Juniata,40.5520,-77.2364,0
 Thompsonville|CT,Capitol,41.9970,-72.5990,10;DE,Kent,38.9996,-75.3896,0;GA,Walker,34.8634,-85.4075,0;IL,Franklin,37.9175,-88.7623,9;KS,Jefferson,39.1056,-95.4336,0;KY,Washington,37.7270,-85.1369,0;MA,Middlesex,42.3154,-71.1842,0;MI,Benzie,44.5203,-85.9440,9;MS,Hinds,32.0593,-90.4593,0;NY,Sullivan,41.6681,-74.6252,0;PA,Washington,40.2909,-80.1081,10;TX,Gonzales,29.7027,-97.3819,0;TX,Jim Hogg,27.2056,-98.9403,11;UT,Piute,38.4169,-112.2166,0;WI,Racine,42.7786,-87.9529,0
 Thoms|MO,Jasper,37.1442,-94.5561,0
-Thomson|GA,McDuffie,33.4707,-82.5046,13;IL,Carroll,41.9589,-90.0993,11;KY,Clark,38.0059,-84.0260,0;MN,Carlton,46.6636,-92.3980,0;NY,Washington,43.1259,-73.5829,0
+Thomson|GA,McDuffie,33.4707,-82.5046,13;IL,Carroll,41.9589,-90.0993,11;KY,Clark,38.0059,-84.0260,0;MN,Carlton,46.6636,-92.3980,0;NY,Washington,43.1259,-73.5829,0;GA,McDuffie,33.4664,-82.5011,z9
 Thomson Estates|MD,Cecil,39.6057,-75.8038,0
 Thomsontown|OH,Seneca,41.2117,-82.8794,x
 Thomure|MO,Ste. Genevieve,38.0039,-90.0596,0
@@ -580,7 +580,7 @@ Thornapple Grove|OH,Franklin,39.9708,-83.1657,0
 Thornapple Highlands|OH,Franklin,39.9635,-83.1603,0
 Thornberry|OR,Sherman,45.6321,-120.7634,0;TX,Clay,34.0582,-98.3892,0
 Thornbrook|MD,Frederick,39.6598,-77.3608,0;MD,Howard,39.3012,-76.8428,0
-Thornburg|AR,Perry,34.9343,-92.8066,0;IA,Keokuk,41.4547,-92.3357,6;KS,Smith,39.9445,-98.7862,0;PA,Allegheny,40.4345,-80.0823,9;VA,Spotsylvania,38.1335,-77.5217,0
+Thornburg|AR,Perry,34.9343,-92.8066,0;IA,Keokuk,41.4547,-92.3357,6;KS,Smith,39.9445,-98.7862,0;PA,Allegheny,40.4345,-80.0823,9;VA,Spotsylvania,38.1335,-77.5217,0;PA,Allegheny,40.4335,-80.0834,z9
 Thornburgh|CO,Rio Blanco,40.2069,-107.6959,0
 Thornbury|PA,Chester,39.9160,-75.5700,0
 Thornbury Hunt|PA,Delaware,39.9179,-75.5310,0
@@ -736,7 +736,7 @@ Thunderbird Valley Number Two|AZ,Maricopa,33.6153,-112.1129,0
 Thunderbird West|TX,Fort Bend,29.5720,-95.5564,0
 Thunderbolt|GA,Chatham,32.0335,-81.0498,11
 Thunderwoods|SC,Kershaw,34.2268,-80.7317,0
-Thurber|IL,Hamilton,38.0825,-88.4275,0;TX,Erath,32.5074,-98.4173,0
+Thurber|IL,Hamilton,38.0825,-88.4275,0;TX,Erath,32.5074,-98.4173,0;TX,Erath,32.5029,-98.4268,z9
 Thurgood Estates|UT,Davis,41.1208,-112.0663,0
 Thurin|CA,Orange,33.6542,-117.9078,0
 Thurlow|KY,Green,37.2126,-85.5364,0;MT,Rosebud,46.2878,-106.3061,0
@@ -866,3 +866,8 @@ The Bowery|NY,New York,40.7205,-73.9938,z9
 The Village of Wellsville East|NY,Allegany,42.1250,-77.9474,z9
 Three Squares|NY,Warren,43.3098,-73.6331,z9
 The Meadow|VA,Caroline,37.8522,-77.4200,z9
+Thomas Square Streetcar|GA,Chatham,32.0572,-81.0983,z9
+Thornton Avenue-Murray Hill|GA,Whitfield,34.7681,-84.9753,z9
+Thornton Village|PA,Delaware,39.9100,-75.5312,z9
+Thornwell-Presbyterian College|SC,Laurens,34.4661,-81.8799,z9
+The Strand|TX,Galveston,29.3065,-94.7938,z9

@@ -191,7 +191,7 @@ Kimberly Park|FL,Hillsborough,27.8892,-82.4844,0;MD,Queen Anne's,39.0604,-76.058
 Kimberly Valley|OH,Summit,40.9863,-81.4241,0
 Kimberly Woods|MD,Prince George's,38.7362,-77.0055,0;SC,York,34.9835,-81.0465,0
 Kimberly Woods Village|MD,Anne Arundel,39.0457,-76.4941,0
-Kimberton|DE,New Castle,39.6762,-75.7277,0;PA,Chester,40.1307,-75.5721,8
+Kimberton|DE,New Castle,39.6762,-75.7277,0;PA,Chester,40.1307,-75.5721,8;PA,Chester,40.1313,-75.5743,z9
 Kimberwick Green|PA,Bucks,40.3331,-75.3165,0
 Kimbeto|NM,San Juan,36.1836,-107.8414,0
 Kimble|CA,Kings,36.3672,-119.7176,x;MO,Texas,37.5770,-91.8413,0;PA,Pike,41.4684,-75.1216,0
@@ -294,7 +294,7 @@ King Richard Estates|VA,Prince William,38.7065,-77.6019,0
 King Salmon|CA,Humboldt,40.7393,-124.2187,0
 King Street|CT,Western Connecticut,41.4319,-73.5079,0
 King Valley|UT,Salt Lake,40.6833,-112.0461,0
-King William|VA,King William,37.6874,-77.0136,12
+King William|VA,King William,37.6874,-77.0136,12;TX,Bexar,29.4143,-98.4931,z9
 King William County|VA,,37.707,-77.089,c
 King and Anderson|MS,Coahoma,34.2951,-90.6051,0
 King and Queen County|VA,,37.719,-76.895,c
@@ -415,7 +415,7 @@ Kingsford|FL,Polk,27.8800,-81.9731,0;MI,Dickinson,45.7950,-88.0721,12;NC,Cumberl
 Kingsford Heights|IN,LaPorte,41.4806,-86.6917,10
 Kingsgate|AZ,Maricopa,33.3806,-111.7951,0;SC,Greenville,34.8821,-82.3204,0;TN,Knox,35.8612,-84.1741,0;UT,Salt Lake,40.6563,-111.9841,0;WA,King,47.7270,-122.1796,0
 Kingsgate Commons|OH,Clark,39.9762,-83.7819,0
-Kingsland|AR,Cleveland,33.8584,-92.2940,8;FL,Palm Beach,26.4637,-80.1028,0;GA,Camden,30.8000,-81.6898,14;IN,Wells,40.8300,-85.1772,0;MI,Eaton,42.5889,-84.6516,0;NJ,Bergen,40.8065,-74.1110,0;TX,Llano,30.6582,-98.4406,13
+Kingsland|AR,Cleveland,33.8584,-92.2940,8;FL,Palm Beach,26.4637,-80.1028,0;GA,Camden,30.8000,-81.6898,14;IN,Wells,40.8300,-85.1772,0;MI,Eaton,42.5889,-84.6516,0;NJ,Bergen,40.8065,-74.1110,0;TX,Llano,30.6582,-98.4406,13;GA,Camden,30.7997,-81.6903,z9
 Kingsland Acres|VA,Chesterfield,37.4054,-77.4525,0
 Kingsley|FL,Clay,29.9819,-81.9959,0;IA,Plymouth,42.5883,-95.9675,10;KY,Jefferson,38.2209,-85.6719,9;MD,Montgomery,39.2648,-77.2786,0;MI,Delta,45.9258,-87.2632,0;MI,Grand Traverse,44.5847,-85.5359,10;OR,Wasco,45.3412,-121.2006,0;PA,Susquehanna,41.7598,-75.7521,0
 Kingsley Beach|FL,Clay,29.9791,-81.9957,0;MI,Cheboygan,45.3986,-84.6567,0
@@ -457,7 +457,7 @@ Kingstone Hills|IL,Will,41.6150,-87.9264,0
 Kingstown|MD,Queen Anne's,39.2048,-76.0513,11;NC,Cleveland,35.3512,-81.6123,9;NY,Suffolk,41.0095,-72.1629,0;WV,Wetzel,39.5795,-80.5920,0
 Kingstowne|VA,Fairfax,38.7629,-77.1439,11
 Kingstowne Place|FL,Hillsborough,27.9349,-82.2965,0
-Kingstree|SC,Williamsburg,33.6677,-79.8306,12
+Kingstree|SC,Williamsburg,33.6677,-79.8306,12;SC,Williamsburg,33.6632,-79.8315,z9
 Kingsview Knolls|MD,Montgomery,39.1590,-77.2892,0
 Kingsville|AR,Randolph,36.2842,-91.2207,x;CA,El Dorado,38.6766,-120.8758,0;LA,Rapides,31.3624,-92.4115,0;MD,Baltimore,39.4487,-76.4177,13;MO,Johnson,38.7431,-94.0699,8;OH,Ashtabula,41.8909,-80.6762,11;OH,Montgomery,39.7467,-84.2816,x;PA,Clarion,41.1317,-79.2639,0;TX,Kleberg,27.5159,-97.8561,15;VA,Prince Edward,37.2460,-78.4439,0;WV,Randolph,38.9337,-80.0342,0
 Kingsville Heights|SC,Darlington,34.3404,-80.0765,0
@@ -615,13 +615,13 @@ Kirkover Hills|SC,Kershaw,34.2668,-80.6304,0
 Kirkpatrick|IN,Montgomery,40.2064,-86.8192,0;OH,Marion,40.6887,-83.0085,0;OR,Umatilla,45.6785,-118.6630,11
 Kirks Grove|AL,Cherokee,34.1904,-85.4569,0
 Kirks Landing|LA,Tensas,31.8646,-91.5737,0
-Kirks Mills|PA,Lancaster,39.7554,-76.1061,0
+Kirks Mills|PA,Lancaster,39.7554,-76.1061,0;PA,Lancaster,39.7533,-76.1074,z9
 Kirksey|KY,Calloway,36.6987,-88.3953,0;SC,Greenwood,34.0312,-82.0415,0
 Kirkstall|TN,Anderson,36.0401,-84.1908,0
 Kirksville|IL,Moultrie,39.5706,-88.6684,0;IN,Monroe,39.0459,-86.6131,0;KY,Madison,37.6654,-84.4091,0;MO,Adair,40.1948,-92.5832,14
 Kirkville|CA,Sutter,38.9088,-121.7927,0;IA,Wapello,41.1456,-92.5041,7;KY,Lewis,38.6976,-83.0413,0;LA,Tangipahoa,30.9955,-90.4784,x;MS,Itawamba,34.4515,-88.4898,11;MS,Pike,31.2132,-90.4970,0;NY,Onondaga,43.0751,-75.9519,0
 Kirkwell|CO,Baca,37.1486,-102.9410,0
-Kirkwood|CA,Alpine,38.7027,-120.0727,11;CA,Glenn,39.8552,-122.1619,0;DE,New Castle,39.5718,-75.6963,0;FL,Alachua,29.5364,-82.3301,0;GA,Colquitt,31.1788,-83.7618,0;GA,DeKalb,33.7562,-84.3233,0;GA,Muscogee,32.5543,-84.9827,0;IL,Warren,40.8659,-90.7485,9;KS,Crawford,37.3709,-94.7225,0;KY,Mercer,37.9165,-84.9233,0;MD,Prince George's,38.9596,-76.9683,0;MD,Wicomico,38.4021,-75.6094,0;MO,St. Louis,38.5834,-90.4068,15;NC,Cumberland,35.0627,-78.9484,0;NC,Guilford,36.1046,-79.8092,0;NC,Rockingham,36.4490,-79.7748,0;NJ,Camden,39.8312,-74.9913,0;NY,Broome,42.0398,-75.7971,0;NY,Steuben,42.5334,-77.4653,0;OH,Shelby,40.2162,-84.1972,0;PA,Lancaster,39.8562,-76.0769,10;SC,Florence,34.1635,-79.7801,0;SC,Kershaw,34.2693,-80.6092,0;TN,Montgomery,36.5934,-87.2153,0;TX,Harris,29.6054,-95.2331,0;WV,Nicholas,38.3507,-80.8018,0
+Kirkwood|CA,Alpine,38.7027,-120.0727,11;CA,Glenn,39.8552,-122.1619,0;DE,New Castle,39.5718,-75.6963,0;FL,Alachua,29.5364,-82.3301,0;GA,Colquitt,31.1788,-83.7618,0;GA,DeKalb,33.7562,-84.3233,0;GA,Muscogee,32.5543,-84.9827,0;IL,Warren,40.8659,-90.7485,9;KS,Crawford,37.3709,-94.7225,0;KY,Mercer,37.9165,-84.9233,0;MD,Prince George's,38.9596,-76.9683,0;MD,Wicomico,38.4021,-75.6094,0;MO,St. Louis,38.5834,-90.4068,15;NC,Cumberland,35.0627,-78.9484,0;NC,Guilford,36.1046,-79.8092,0;NC,Rockingham,36.4490,-79.7748,0;NJ,Camden,39.8312,-74.9913,0;NY,Broome,42.0398,-75.7971,0;NY,Steuben,42.5334,-77.4653,0;OH,Shelby,40.2162,-84.1972,0;PA,Lancaster,39.8562,-76.0769,10;SC,Florence,34.1635,-79.7801,0;SC,Kershaw,34.2693,-80.6092,0;TN,Montgomery,36.5934,-87.2153,0;TX,Harris,29.6054,-95.2331,0;WV,Nicholas,38.3507,-80.8018,0;GA,DeKalb,33.7565,-84.3239,z9
 Kirkwood Acres|MD,Worcester,38.1946,-75.4180,0
 Kirkwood Center|NY,Broome,42.0817,-75.8063,0
 Kirkwood Estates|IA,Linn,41.9244,-91.6496,0
@@ -741,3 +741,8 @@ Kilgore College|TX,Gregg,32.3778,-94.8715,y13
 King's University|TX,Tarrant,32.9397,-97.1215,y8
 Kimberly Amendment to Grove Park|NC,Buncombe,35.6180,-82.5476,z9
 King and Queen Courthouse Green|VA,King and Queen,37.6706,-76.8780,z9
+Kidd's Mills Covered Bridge|PA,Mercer,41.3543,-80.3963,z9
+Kimberton Village|PA,Chester,40.1298,-75.5764,z9
+Kings Mountain State Park|SC,York,35.1294,-81.3543,z9
+Killeen Downtown|TX,Bell,31.1228,-97.7276,z9
+Kingsville Downtown|TX,Kleberg,27.5167,-97.8643,z9

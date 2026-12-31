@@ -49,12 +49,12 @@ Wrights Fork|VA,Caroline,37.9546,-77.3108,0
 Wrights Mill|GA,Houston,32.6104,-83.6546,0;NJ,Gloucester,39.6848,-75.1760,0
 Wrights Ridge|KY,Carroll,38.6754,-85.2566,x
 Wrights Wharf|MD,Caroline,38.7118,-75.9083,0
-Wrightsboro|GA,McDuffie,33.5504,-82.5690,0;NC,New Hanover,34.2885,-77.9211,13;TX,Gonzales,29.3739,-97.5650,0
+Wrightsboro|GA,McDuffie,33.5504,-82.5690,0;NC,New Hanover,34.2885,-77.9211,13;TX,Gonzales,29.3739,-97.5650,0;GA,McDuffie,33.5501,-82.5690,z9
 Wrightsboro Acres|NC,New Hanover,34.2943,-77.9147,0
 Wrightsburg|KY,McLean,37.5914,-87.4031,0
 Wrightsdale|PA,Lancaster,39.7507,-76.1347,0
 Wrightstown|MN,Otter Tail,46.2739,-95.1861,0;NJ,Burlington,40.0362,-74.6179,10;OH,Morgan,39.4762,-81.9735,0;PA,Bucks,40.2668,-74.9832,0;WI,Brown,44.3258,-88.1629,12
-Wrightsville|AR,Pulaski,34.6023,-92.2168,11;GA,Johnson,32.7293,-82.7199,12;MO,Dunklin,36.4731,-89.9959,0;NC,New Hanover,34.2207,-77.8172,0;NJ,Burlington,39.9851,-74.9985,0;NJ,Monmouth,40.1815,-74.5093,0;OH,Adams,38.7029,-83.5121,0;PA,Warren,41.9145,-79.4253,0;PA,York,40.0257,-76.5300,11;VA,Caroline,38.0285,-77.3314,0;VT,Washington,44.3114,-72.5787,0;WI,Jackson,44.4144,-90.8186,x
+Wrightsville|AR,Pulaski,34.6023,-92.2168,11;GA,Johnson,32.7293,-82.7199,12;MO,Dunklin,36.4731,-89.9959,0;NC,New Hanover,34.2207,-77.8172,0;NJ,Burlington,39.9851,-74.9985,0;NJ,Monmouth,40.1815,-74.5093,0;OH,Adams,38.7029,-83.5121,0;PA,Warren,41.9145,-79.4253,0;PA,York,40.0257,-76.5300,11;VA,Caroline,38.0285,-77.3314,0;VT,Washington,44.3114,-72.5787,0;WI,Jackson,44.4144,-90.8186,x;PA,York,40.0241,-76.5272,z9
 Wrightsville Beach|NC,New Hanover,34.2085,-77.7964,11
 Wrightview|OH,Greene,39.7917,-84.0333,0
 Wrightville|CT,Northwest Hills,41.8287,-73.1490,0;OH,Franklin,39.8609,-83.2477,0

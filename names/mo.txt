@@ -326,7 +326,7 @@ Monoquet|IN,Kosciusko,41.2895,-85.8617,0
 Monoville|TN,Smith,36.3070,-85.9736,0
 Monowi|NE,Boyd,42.8286,-98.3298,2
 Monponsett|MA,Plymouth,42.0184,-70.8467,0
-Monroe|AR,Monroe,34.7348,-91.1046,9;CA,Sonoma,38.4527,-122.7514,0;CT,Greater Bridgeport,41.3326,-73.2073,0;FL,Hillsborough,28.0573,-82.1580,0;GA,Walton,33.7948,-83.7132,14;IA,Jasper,41.5222,-93.1019,11;IN,Adams,40.7450,-84.9369,10;IN,Tippecanoe,40.2864,-86.7353,0;KY,Hart,37.2323,-85.6977,0;LA,Ouachita,32.5093,-92.1193,16;LA,Union,32.8151,-92.2057,0;ME,Waldo,44.6151,-69.0181,0;MI,Monroe,41.9164,-83.3977,14;MS,Franklin,31.4716,-90.8268,0;NC,Union,34.9854,-80.5495,15;NE,Platte,41.4742,-97.5995,8;NH,Grafton,44.2603,-72.0548,0;NJ,Morris,40.8129,-74.4424,0;NJ,Sussex,41.1145,-74.6341,0;NY,Orange,41.3306,-74.1868,13;OH,Butler,39.4403,-84.3622,14;OH,Greene,39.6773,-83.8649,0;OH,Jackson,38.8565,-82.6291,0;OK,Le Flore,34.9926,-94.5169,10;OR,Benton,44.3140,-123.2968,9;PA,Bradford,41.7121,-76.4751,9;PA,Bucks,40.5729,-75.1921,0;PA,Butler,40.7073,-79.7139,0;PA,Clarion,41.1942,-79.5906,0;SD,Turner,43.4864,-97.2151,7;TN,Overton,36.4370,-85.2425,0;TX,Rusk,32.3354,-94.7377,0;UT,Sevier,38.6300,-112.1208,11;VA,Amherst,37.5021,-79.1278,0;WA,Snohomish,47.8554,-121.9710,14;WI,Green,42.6011,-89.6385,13;NC,Union,34.9796,-80.5481,z9
+Monroe|AR,Monroe,34.7348,-91.1046,9;CA,Sonoma,38.4527,-122.7514,0;CT,Greater Bridgeport,41.3326,-73.2073,0;FL,Hillsborough,28.0573,-82.1580,0;GA,Walton,33.7948,-83.7132,14;IA,Jasper,41.5222,-93.1019,11;IN,Adams,40.7450,-84.9369,10;IN,Tippecanoe,40.2864,-86.7353,0;KY,Hart,37.2323,-85.6977,0;LA,Ouachita,32.5093,-92.1193,16;LA,Union,32.8151,-92.2057,0;ME,Waldo,44.6151,-69.0181,0;MI,Monroe,41.9164,-83.3977,14;MS,Franklin,31.4716,-90.8268,0;NC,Union,34.9854,-80.5495,15;NE,Platte,41.4742,-97.5995,8;NH,Grafton,44.2603,-72.0548,0;NJ,Morris,40.8129,-74.4424,0;NJ,Sussex,41.1145,-74.6341,0;NY,Orange,41.3306,-74.1868,13;OH,Butler,39.4403,-84.3622,14;OH,Greene,39.6773,-83.8649,0;OH,Jackson,38.8565,-82.6291,0;OK,Le Flore,34.9926,-94.5169,10;OR,Benton,44.3140,-123.2968,9;PA,Bradford,41.7121,-76.4751,9;PA,Bucks,40.5729,-75.1921,0;PA,Butler,40.7073,-79.7139,0;PA,Clarion,41.1942,-79.5906,0;SD,Turner,43.4864,-97.2151,7;TN,Overton,36.4370,-85.2425,0;TX,Rusk,32.3354,-94.7377,0;UT,Sevier,38.6300,-112.1208,11;VA,Amherst,37.5021,-79.1278,0;WA,Snohomish,47.8554,-121.9710,14;WI,Green,42.6011,-89.6385,13;NC,Union,34.9796,-80.5481,z9;GA,Walton,33.7945,-83.7127,z9
 Monroe Bridge|MA,Franklin,42.7223,-72.9412,0
 Monroe Center|IL,Ogle,42.0984,-89.0007,9;ME,Waldo,44.6001,-69.0386,0;MI,Grand Traverse,44.6136,-85.6967,0;OH,Ashtabula,41.8445,-80.5715,0;WI,Adams,44.1119,-89.9396,0
 Monroe City|IL,Monroe,38.2559,-90.2660,0;IN,Knox,38.6153,-87.3545,9;MO,Monroe,39.6537,-91.7346,11;TX,Chambers,29.7849,-94.5852,0
@@ -450,7 +450,7 @@ Monte Rio|CA,Sonoma,38.4655,-123.0089,10
 Monte Rosa|CA,Sonoma,38.5038,-123.0272,0
 Monte Sereno|CA,Santa Clara,37.2363,-121.9925,12
 Monte Toyon|CA,Santa Cruz,36.9963,-121.8961,0
-Monte Vista|AL,Etowah,34.0365,-86.0044,0;AL,Tuscaloosa,33.1682,-87.4914,0;CA,Placer,39.1866,-120.8327,0;CO,Rio Grande,37.5792,-106.1481,12;SC,Pickens,34.8473,-82.6237,0;UT,Weber,41.1958,-111.9563,0;VA,Roanoke (city),37.3010,-80.0123,0
+Monte Vista|AL,Etowah,34.0365,-86.0044,0;AL,Tuscaloosa,33.1682,-87.4914,0;CA,Placer,39.1866,-120.8327,0;CO,Rio Grande,37.5792,-106.1481,12;SC,Pickens,34.8473,-82.6237,0;UT,Weber,41.1958,-111.9563,0;VA,Roanoke (city),37.3010,-80.0123,0;TX,Bexar,29.4578,-98.4908,z9
 Monte Vista Estates|CO,Douglas,39.3653,-104.9214,0;TN,Hamblen,36.1698,-83.2802,0
 Monte-Sano|AL,Jefferson,33.4804,-86.9028,0
 Monteagle|TN,Marion,35.2401,-85.8397,10
@@ -471,7 +471,7 @@ Montello|MA,Plymouth,42.1084,-71.0162,0;NV,Elko,41.2613,-114.1942,8;PA,Berks,40.
 Montemayor Subivision Colonia|TX,Hidalgo,26.3384,-98.1242,0
 Monteocha|FL,Alachua,29.7964,-82.2854,0
 Monteola|NY,Lewis,43.6459,-75.6621,0;TX,Bee,28.6978,-97.9158,0
-Monterey|AL,Butler,31.9035,-86.8819,0;AR,Cross,35.4226,-90.6007,0;CA,Monterey,36.6002,-121.8947,15;GA,Fulton,33.5932,-84.4772,0;IA,Davis,40.6522,-92.5880,0;IL,Fulton,40.5311,-89.9459,0;IN,Pulaski,41.1570,-86.4828,8;KY,Bourbon,38.1726,-84.3088,0;KY,Owen,38.4220,-84.8724,7;LA,Concordia,31.4499,-91.7182,11;LA,East Baton Rouge,30.5235,-91.1359,0;MA,Berkshire,42.1793,-73.2121,0;MO,Reynolds,37.5720,-90.8532,0;MS,Rankin,32.1849,-90.0809,0;NE,Cuming,41.7928,-96.8050,0;NY,Schuyler,42.3056,-77.0491,0;OH,Clermont,39.1337,-84.0813,0;OH,Hamilton,39.1117,-84.6111,0;OH,Mercer,40.4506,-84.7839,0;PA,Berks,40.5384,-75.7249,0;PA,Clarion,41.0509,-79.6637,0;PA,Franklin,39.7382,-77.4714,0;PA,Lancaster,40.0704,-76.1711,0;SC,Abbeville,34.1676,-82.5401,x;TN,Putnam,36.1476,-85.2683,11;TX,Angelina,31.2302,-94.3955,0;TX,Marion,32.8354,-94.0482,0;VA,Highland,38.4123,-79.5806,7;WI,Waukesha,43.1711,-88.4995,0
+Monterey|AL,Butler,31.9035,-86.8819,0;AR,Cross,35.4226,-90.6007,0;CA,Monterey,36.6002,-121.8947,15;GA,Fulton,33.5932,-84.4772,0;IA,Davis,40.6522,-92.5880,0;IL,Fulton,40.5311,-89.9459,0;IN,Pulaski,41.1570,-86.4828,8;KY,Bourbon,38.1726,-84.3088,0;KY,Owen,38.4220,-84.8724,7;LA,Concordia,31.4499,-91.7182,11;LA,East Baton Rouge,30.5235,-91.1359,0;MA,Berkshire,42.1793,-73.2121,0;MO,Reynolds,37.5720,-90.8532,0;MS,Rankin,32.1849,-90.0809,0;NE,Cuming,41.7928,-96.8050,0;NY,Schuyler,42.3056,-77.0491,0;OH,Clermont,39.1337,-84.0813,0;OH,Hamilton,39.1117,-84.6111,0;OH,Mercer,40.4506,-84.7839,0;PA,Berks,40.5384,-75.7249,0;PA,Clarion,41.0509,-79.6637,0;PA,Franklin,39.7382,-77.4714,0;PA,Lancaster,40.0704,-76.1711,0;SC,Abbeville,34.1676,-82.5401,x;TN,Putnam,36.1476,-85.2683,11;TX,Angelina,31.2302,-94.3955,0;TX,Marion,32.8354,-94.0482,0;VA,Highland,38.4123,-79.5806,7;WI,Waukesha,43.1711,-88.4995,0;PA,Franklin,39.7362,-77.4690,z9
 Monterey Acres|GA,Gwinnett,33.8029,-84.0519,0
 Monterey Addition|UT,Weber,41.2533,-111.9686,0
 Monterey Beach|NJ,Ocean,39.9848,-74.0674,0
@@ -496,7 +496,7 @@ Montevallo|AL,Shelby,33.1007,-86.8642,13;MO,Vernon,37.7262,-94.1083,0
 Montevideo|GA,Elbert,34.2723,-82.8218,0;MD,Anne Arundel,39.1626,-76.7669,0;MN,Chippewa,44.9425,-95.7236,12;VA,Rockingham,38.3646,-78.7695,0
 Monteview|ID,Jefferson,43.9719,-112.5364,0
 Montevista|MS,Webster,33.7051,-89.2356,0
-Montezuma|AL,Covington,31.3224,-86.5250,x;AZ,Maricopa,33.0759,-113.2230,0;CA,Solano,38.0905,-121.8727,0;CA,Tuolumne,37.9046,-120.4535,0;CO,Summit,39.5811,-105.8672,6;GA,Macon,32.3052,-84.0274,12;IA,Poweshiek,41.5858,-92.5274,10;IL,Pike,39.5520,-90.5798,0;IN,Parke,39.7928,-87.3708,10;KS,Gray,37.5959,-100.4432,10;NC,Avery,36.0651,-81.9026,0;NM,San Miguel,35.6523,-105.2764,0;NM,Sandoval,35.3098,-106.4042,x;NV,Esmeralda,37.7038,-117.3690,0;NV,Lincoln,38.5927,-114.7306,x;NY,Cayuga,43.0101,-76.7033,0;OH,Mercer,40.4889,-84.5486,7;TN,Chester,35.3937,-88.6934,0;VA,Rockingham,38.4093,-78.9881,0
+Montezuma|AL,Covington,31.3224,-86.5250,x;AZ,Maricopa,33.0759,-113.2230,0;CA,Solano,38.0905,-121.8727,0;CA,Tuolumne,37.9046,-120.4535,0;CO,Summit,39.5811,-105.8672,6;GA,Macon,32.3052,-84.0274,12;IA,Poweshiek,41.5858,-92.5274,10;IL,Pike,39.5520,-90.5798,0;IN,Parke,39.7928,-87.3708,10;KS,Gray,37.5959,-100.4432,10;NC,Avery,36.0651,-81.9026,0;NM,San Miguel,35.6523,-105.2764,0;NM,Sandoval,35.3098,-106.4042,x;NV,Esmeralda,37.7038,-117.3690,0;NV,Lincoln,38.5927,-114.7306,x;NY,Cayuga,43.0101,-76.7033,0;OH,Mercer,40.4889,-84.5486,7;TN,Chester,35.3937,-88.6934,0;VA,Rockingham,38.4093,-78.9881,0;GA,Macon,32.3044,-84.0281,z9
 Montezuma Acres|OH,Mercer,40.5020,-84.5586,0
 Montezuma County|CO,,37.338,-108.597,c
 Montezuma Creek|UT,San Juan,37.2700,-109.3207,13
@@ -539,7 +539,7 @@ Montgomery Woods|DE,New Castle,39.7973,-75.6691,0;MD,Howard,39.2093,-76.7333,0
 Montgomeryville|PA,Montgomery,40.2473,-75.2438,12;WI,Crawford,43.3564,-90.7399,0
 Monthalia|TX,Gonzales,29.4688,-97.6086,0
 Monti|IA,Buchanan,42.3769,-91.6374,0
-Monticello|AL,Pike,31.8254,-85.7786,0;AR,Drew,33.6290,-91.7910,13;CA,Napa,38.5777,-122.2072,x;FL,Jefferson,30.5452,-83.8702,11;GA,Jasper,33.3048,-83.6832,12;GA,Richmond,33.3968,-82.0379,0;IA,Jones,42.2383,-91.1871,12;IL,Piatt,40.0278,-88.5734,13;IN,White,40.7453,-86.7647,12;KS,Johnson,38.9989,-94.8441,0;KY,Fayette,37.9923,-84.5502,0;KY,Wayne,36.8298,-84.8491,12;LA,East Baton Rouge,30.4891,-91.0487,11;LA,East Carroll,32.5965,-91.3940,0;ME,Aroostook,46.3084,-67.8425,0;MN,Wright,45.3055,-93.7941,14;MO,Lewis,40.1184,-91.7121,7;MS,Lawrence,31.5538,-90.1073,10;NC,Guilford,36.2193,-79.6778,0;NC,Iredell,35.7990,-80.9351,0;NC,Washington,35.7657,-76.7363,x;NM,Bernalillo,35.0653,-106.4450,0;NM,Sierra,33.3970,-107.4509,0;NY,Sullivan,41.6556,-74.6893,13;OH,Fairfield,39.9001,-82.5624,x;OH,Van Wert,40.6975,-84.4255,0;PA,Columbia,40.9684,-76.2474,0;SC,Fairfield,34.3526,-81.2984,0;TN,Williamson,35.9528,-86.8792,0;TN,Wilson,36.2009,-86.5583,0;TX,Titus,33.0960,-95.0858,0;UT,San Juan,37.8714,-109.3429,11;WA,Cowlitz,46.1382,-122.9382,x;WI,Green,42.7456,-89.5948,10;FL,Jefferson,30.5475,-83.8708,z9
+Monticello|AL,Pike,31.8254,-85.7786,0;AR,Drew,33.6290,-91.7910,13;CA,Napa,38.5777,-122.2072,x;FL,Jefferson,30.5452,-83.8702,11;GA,Jasper,33.3048,-83.6832,12;GA,Richmond,33.3968,-82.0379,0;IA,Jones,42.2383,-91.1871,12;IL,Piatt,40.0278,-88.5734,13;IN,White,40.7453,-86.7647,12;KS,Johnson,38.9989,-94.8441,0;KY,Fayette,37.9923,-84.5502,0;KY,Wayne,36.8298,-84.8491,12;LA,East Baton Rouge,30.4891,-91.0487,11;LA,East Carroll,32.5965,-91.3940,0;ME,Aroostook,46.3084,-67.8425,0;MN,Wright,45.3055,-93.7941,14;MO,Lewis,40.1184,-91.7121,7;MS,Lawrence,31.5538,-90.1073,10;NC,Guilford,36.2193,-79.6778,0;NC,Iredell,35.7990,-80.9351,0;NC,Washington,35.7657,-76.7363,x;NM,Bernalillo,35.0653,-106.4450,0;NM,Sierra,33.3970,-107.4509,0;NY,Sullivan,41.6556,-74.6893,13;OH,Fairfield,39.9001,-82.5624,x;OH,Van Wert,40.6975,-84.4255,0;PA,Columbia,40.9684,-76.2474,0;SC,Fairfield,34.3526,-81.2984,0;TN,Williamson,35.9528,-86.8792,0;TN,Wilson,36.2009,-86.5583,0;TX,Titus,33.0960,-95.0858,0;UT,San Juan,37.8714,-109.3429,11;WA,Cowlitz,46.1382,-122.9382,x;WI,Green,42.7456,-89.5948,10;FL,Jefferson,30.5475,-83.8708,z9;GA,Jasper,33.3021,-83.6822,z9
 Monticello Estates|AL,Tuscaloosa,33.1193,-87.4750,0;SC,Aiken,33.4946,-81.9304,0;VA,Roanoke (city),37.3099,-80.0170,0
 Monticello Forest|VA,Fairfax,38.7854,-77.1903,0
 Monticello Heights|NC,Iredell,35.8093,-80.9251,0
@@ -576,7 +576,7 @@ Montreal|AR,Sebastian,35.1176,-94.3485,0;GA,DeKalb,33.8243,-84.2366,0;MO,Camden,
 Montreal Acres|MD,Harford,39.5287,-76.2238,0
 Montreat|AL,Jefferson,33.4134,-86.8014,0;NC,Buncombe,35.6443,-82.3029,10
 Montreux|FL,Hillsborough,28.1534,-82.5637,0
-Montrose|AL,Baldwin,30.5657,-87.9017,0;AR,Ashley,33.2976,-91.4937,8;CA,Los Angeles,34.2064,-118.2242,0;CO,Montrose,38.4783,-107.8762,14;GA,Laurens,32.5596,-83.1532,8;IA,Lee,40.5323,-91.4149,10;IL,Cook,41.9636,-87.7476,0;IL,Effingham,39.1653,-88.3792,8;KS,Jewell,39.7845,-98.0878,0;KY,Fayette,38.0723,-84.4052,0;LA,Natchitoches,31.5707,-92.9918,0;MA,Middlesex,42.5159,-71.0537,0;MD,Charles,38.6162,-77.0911,0;MD,Montgomery,39.0571,-77.1314,0;MI,Genesee,43.1767,-83.8927,11;MN,Wright,45.0650,-93.9111,12;MO,Henry,38.2578,-93.9813,9;MS,Jasper,32.1243,-89.2356,7;NC,Hoke,35.0427,-79.3356,0;NE,Sioux,42.9225,-103.7288,0;NJ,Essex,40.7505,-74.2502,0;NJ,Monmouth,40.3018,-74.2213,0;NY,Westchester,41.2523,-73.9315,10;OH,Summit,41.1356,-81.6373,0;PA,Berks,40.3065,-75.9877,0;PA,Susquehanna,41.8340,-75.8771,10;SC,Chesterfield,34.6357,-79.8728,0;SD,McCook,43.6986,-97.1837,9;VA,Henrico,37.5207,-77.3783,11;WI,Dane,42.8828,-89.5773,x;WV,Randolph,39.0684,-79.8103,7
+Montrose|AL,Baldwin,30.5657,-87.9017,0;AR,Ashley,33.2976,-91.4937,8;CA,Los Angeles,34.2064,-118.2242,0;CO,Montrose,38.4783,-107.8762,14;GA,Laurens,32.5596,-83.1532,8;IA,Lee,40.5323,-91.4149,10;IL,Cook,41.9636,-87.7476,0;IL,Effingham,39.1653,-88.3792,8;KS,Jewell,39.7845,-98.0878,0;KY,Fayette,38.0723,-84.4052,0;LA,Natchitoches,31.5707,-92.9918,0;MA,Middlesex,42.5159,-71.0537,0;MD,Charles,38.6162,-77.0911,0;MD,Montgomery,39.0571,-77.1314,0;MI,Genesee,43.1767,-83.8927,11;MN,Wright,45.0650,-93.9111,12;MO,Henry,38.2578,-93.9813,9;MS,Jasper,32.1243,-89.2356,7;NC,Hoke,35.0427,-79.3356,0;NE,Sioux,42.9225,-103.7288,0;NJ,Essex,40.7505,-74.2502,0;NJ,Monmouth,40.3018,-74.2213,0;NY,Westchester,41.2523,-73.9315,10;OH,Summit,41.1356,-81.6373,0;PA,Berks,40.3065,-75.9877,0;PA,Susquehanna,41.8340,-75.8771,10;SC,Chesterfield,34.6357,-79.8728,0;SD,McCook,43.6986,-97.1837,9;VA,Henrico,37.5207,-77.3783,11;WI,Dane,42.8828,-89.5773,x;WV,Randolph,39.0684,-79.8103,7;PA,Susquehanna,41.8361,-75.8805,z9
 Montrose Addition|UT,Weber,41.2236,-111.9994,0
 Montrose County|CO,,38.402,-108.269,c
 Montrose Heights|VA,Amherst,37.4565,-79.0872,0;VA,Richmond (city),37.5196,-77.3922,0
@@ -880,7 +880,7 @@ Morgan Manor Addition|KY,Lincoln,37.5423,-84.6479,0
 Morgan Meadows|IN,Hamilton,39.9519,-86.0144,0
 Morgan Mill|TX,Erath,32.3882,-98.1673,0
 Morgan Minor|FL,Hillsborough,28.0683,-82.2060,0
-Morgan Park|IL,Cook,41.6903,-87.6667,0;IN,Porter,41.6084,-87.0459,0;MD,Baltimore (city),39.3468,-76.5789,0;MD,Harford,39.5421,-76.3530,0;MN,St. Louis,46.6883,-92.2102,0
+Morgan Park|IL,Cook,41.6903,-87.6667,0;IN,Porter,41.6084,-87.0459,0;MD,Baltimore (city),39.3468,-76.5789,0;MD,Harford,39.5421,-76.3530,0;MN,St. Louis,46.6883,-92.2102,0;MD,Baltimore (city),39.3474,-76.5788,z9
 Morgan Place|FL,Franklin,30.0099,-84.7555,0;ID,Owyhee,43.1079,-116.2748,0;LA,East Baton Rouge,30.5460,-91.0459,0;OH,Montgomery,39.8637,-84.2852,0
 Morgan Place West|LA,East Baton Rouge,30.5557,-91.0520,0
 Morgan River Estates|SC,Beaufort,32.4344,-80.6268,0
@@ -907,7 +907,7 @@ Morgans Store|MS,Hinds,32.0935,-90.3723,0
 Morgansburg|VA,Fauquier,38.5598,-77.7389,0
 Morgansville|WV,Doddridge,39.2815,-80.6965,0
 Morganton|AR,Van Buren,35.4726,-92.3396,0;GA,Fannin,34.8751,-84.2555,8;NC,Burke,35.7454,-81.6848,14;TN,Loudon,35.6434,-84.2271,0
-Morgantown|AZ,La Paz,33.6270,-114.4380,0;FL,Charlotte,27.0062,-81.9676,0;IN,Morgan,39.3714,-86.2611,10;KY,Butler,37.2256,-86.6836,11;MD,Charles,38.3454,-76.9711,0;MS,Adams,31.5727,-91.3476,9;MS,Marion,31.3124,-89.9159,0;MS,Oktibbeha,33.3057,-88.9970,0;NC,Alamance,36.1221,-79.4289,0;NV,Clark,35.4900,-115.0822,x;OH,Jackson,39.1159,-82.6018,x;OH,Mahoning,40.9734,-80.6323,0;OH,Pike,39.1295,-83.1982,0;PA,Berks,40.1551,-75.8899,10;TN,Rhea,35.5034,-85.0291,0;VA,Fauquier,38.8457,-77.8789,0;WV,Monongalia,39.6295,-79.9559,15;VA,Fauquier,38.8404,-77.8760,z9
+Morgantown|AZ,La Paz,33.6270,-114.4380,0;FL,Charlotte,27.0062,-81.9676,0;IN,Morgan,39.3714,-86.2611,10;KY,Butler,37.2256,-86.6836,11;MD,Charles,38.3454,-76.9711,0;MS,Adams,31.5727,-91.3476,9;MS,Marion,31.3124,-89.9159,0;MS,Oktibbeha,33.3057,-88.9970,0;NC,Alamance,36.1221,-79.4289,0;NV,Clark,35.4900,-115.0822,x;OH,Jackson,39.1159,-82.6018,x;OH,Mahoning,40.9734,-80.6323,0;OH,Pike,39.1295,-83.1982,0;PA,Berks,40.1551,-75.8899,10;TN,Rhea,35.5034,-85.0291,0;VA,Fauquier,38.8457,-77.8789,0;WV,Monongalia,39.6295,-79.9559,15;VA,Fauquier,38.8404,-77.8760,z9;PA,Berks,40.1555,-75.8899,z9
 Morganville|GA,Dade,34.9365,-85.4536,0;IL,Jefferson,38.2803,-88.9023,0;KS,Clay,39.4664,-97.2020,8;NJ,Monmouth,40.3765,-74.2443,12;NY,Genesee,43.0023,-78.0742,0;OH,Morgan,39.6323,-81.9546,0;PA,Montgomery,40.1543,-75.0996,0;TN,Maury,35.7592,-86.9978,x;WA,King,47.3123,-122.0209,0
 Morganwoods Garden Homes|FL,Hillsborough,28.0123,-82.5638,0
 Morganza|LA,Pointe Coupee,30.7385,-91.5943,9;MD,St. Mary's,38.3754,-76.6955,0;PA,Washington,40.2737,-80.1576,0
@@ -948,7 +948,7 @@ Morning Sun|AR,White,35.1951,-91.7307,0;IA,Louisa,41.0961,-91.2577,9;OH,Preble,3
 Morning Sun Villas|AL,Shelby,33.4129,-86.6955,0
 Morning View|KY,Kenton,38.8320,-84.4563,0
 Morningdale|AL,Lauderdale,34.8431,-87.6514,0;MA,Worcester,42.3140,-71.7578,0
-Morningside|AL,Jefferson,33.6295,-86.6658,0;AL,Tallapoosa,32.9712,-85.9402,0;CT,South Central Connecticut,41.2129,-73.0098,0;FL,Hillsborough,27.9329,-82.5027,0;GA,Bibb,32.8507,-83.5777,0;GA,Dougherty,31.5543,-84.1321,0;GA,Floyd,34.2645,-85.2825,0;GA,Fulton,33.7968,-84.3688,0;GA,Muscogee,32.5310,-84.9155,0;IA,Woodbury,42.4689,-96.3592,0;IN,Delaware,40.2239,-85.3664,0;MD,Frederick,39.4126,-77.5886,0;MD,Prince George's,38.8301,-76.8914,10;NM,Eddy,32.8610,-104.3971,6;OH,Washington,39.4151,-81.4240,0;PA,Allegheny,40.4826,-79.9295,0;SC,Greenville,34.8846,-82.3415,0;SD,Beadle,44.3658,-98.1884,8;TN,McMinn,35.4404,-84.5860,0;VA,Prince William,38.7348,-77.3936,0;VA,Roanoke (city),37.2607,-79.9228,0;WA,King,47.7012,-122.3118,0
+Morningside|AL,Jefferson,33.6295,-86.6658,0;AL,Tallapoosa,32.9712,-85.9402,0;CT,South Central Connecticut,41.2129,-73.0098,0;FL,Hillsborough,27.9329,-82.5027,0;GA,Bibb,32.8507,-83.5777,0;GA,Dougherty,31.5543,-84.1321,0;GA,Floyd,34.2645,-85.2825,0;GA,Fulton,33.7968,-84.3688,0;GA,Muscogee,32.5310,-84.9155,0;IA,Woodbury,42.4689,-96.3592,0;IN,Delaware,40.2239,-85.3664,0;MD,Frederick,39.4126,-77.5886,0;MD,Prince George's,38.8301,-76.8914,10;NM,Eddy,32.8610,-104.3971,6;OH,Washington,39.4151,-81.4240,0;PA,Allegheny,40.4826,-79.9295,0;SC,Greenville,34.8846,-82.3415,0;SD,Beadle,44.3658,-98.1884,8;TN,McMinn,35.4404,-84.5860,0;VA,Prince William,38.7348,-77.3936,0;VA,Roanoke (city),37.2607,-79.9228,0;WA,King,47.7012,-122.3118,0;TX,Wichita,33.9059,-98.5234,z9
 Morningside Acres|TN,Rutherford,36.0312,-86.5264,0
 Morningside Cove|UT,Salt Lake,40.6555,-111.9294,0
 Morningside Estates Colonia|TX,Hidalgo,26.2615,-98.1214,0
@@ -1219,7 +1219,7 @@ Moulton Heights|AL,Morgan,34.5973,-87.0145,0
 Moultonborough|NH,Carroll,43.7548,-71.3967,0
 Moultonborough Falls|NH,Carroll,43.7440,-71.4106,0
 Moultonville|NH,Carroll,43.7545,-71.1698,0
-Moultrie|FL,St. Johns,29.8202,-81.3226,0;GA,Colquitt,31.1799,-83.7891,14;OH,Columbiana,40.7964,-81.0709,0
+Moultrie|FL,St. Johns,29.8202,-81.3226,0;GA,Colquitt,31.1799,-83.7891,14;OH,Columbiana,40.7964,-81.0709,0;GA,Colquitt,31.1802,-83.7871,z9
 Moultrie County|IL,,39.641,-88.619,c
 Moultrie Heights|SC,Charleston,32.7893,-79.8679,0
 Moultrie Junction|FL,St. Johns,29.8914,-81.3345,0
@@ -1316,7 +1316,7 @@ Moxahala|OH,Perry,39.6626,-82.1363,0
 Moxahala Park|OH,Muskingum,39.8801,-82.0546,0
 Moxee|WA,Yakima,46.5640,-120.3966,12
 Moxee City|WA,Yakima,46.5537,-120.3831,0
-Moxham|KS,Cowley,37.1145,-97.0467,0;PA,Cambria,40.2942,-78.9075,0
+Moxham|KS,Cowley,37.1145,-97.0467,0;PA,Cambria,40.2942,-78.9075,0;PA,Cambria,40.2980,-78.9081,z9
 Moxley|GA,Jefferson,32.9196,-82.3912,0;KY,Owen,38.5626,-85.0091,0;MD,Harford,39.5904,-76.1841,0;NC,Wilkes,36.3293,-81.0920,0
 Moxley Acres|MD,Harford,39.5557,-76.2591,0
 Moxley Landing|KY,Livingston,37.1862,-88.3059,0
@@ -1419,3 +1419,14 @@ Montgomery Street-Columbus Circle|NY,Onondaga,43.0475,-76.1496,z9
 Monument Circle|NY,Wyoming,42.7436,-78.1308,z9
 Morris Village|NY,Otsego,42.5492,-75.2427,z9
 Monroe Courts|VA,Arlington,38.8856,-77.1044,z9
+Monroe and Walton Mills|GA,Walton,33.7850,-83.7091,z9
+Mozley Park|GA,Fulton,33.7514,-84.4372,z9
+Montgomery County Courthouse|MD,Montgomery,39.0833,-77.1522,z9
+Moyaone Reserve|MD,Prince George's,38.6822,-77.0514,z9
+Moravian Bethlehem|PA,Northampton,40.6192,-75.3817,z9
+Mooncrest|PA,Allegheny,40.5253,-80.1878,z9
+Morse Elevator Works|PA,Philadelphia,39.9679,-75.1338,z9
+Mosquito Beach|SC,Charleston,32.6731,-79.9824,z9
+Moultrieville|SC,Charleston,32.7608,-79.8592,z9
+Moore's Crossing|TX,Travis,30.1678,-97.6622,z9
+Morgan's Point|TX,Harris,29.6712,-94.9934,z9

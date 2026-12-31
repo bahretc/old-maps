@@ -210,7 +210,7 @@ Hullsville|NY,Tioga,42.1565,-76.1688,0
 Hullt|OR,Marion,44.8971,-122.6401,x
 Hulltown|PA,Fayette,40.0429,-79.6475,0
 Hullwood|NC,Lenoir,35.3068,-77.6458,0
-Hulmeville|PA,Bucks,40.1432,-74.9110,10
+Hulmeville|PA,Bucks,40.1432,-74.9110,10;PA,Bucks,40.1429,-74.9094,z9
 Hulmeville Terrace|PA,Bucks,40.1401,-74.9007,0
 Hulsey|MO,Washington,38.1803,-91.0368,0
 Hulston|MO,Dade,37.4545,-93.7327,0
@@ -378,7 +378,7 @@ Hunters Trail|IL,Will,41.6922,-88.0661,0;SC,Anderson,34.5557,-82.7424,0;VA,Gooch
 Hunters Valley|VA,Frederick,39.1826,-78.4228,0
 Hunters Woods|MS,Rankin,32.2890,-90.0234,0;SC,Greenville,34.7168,-82.2665,0;VA,Goochland,37.6376,-77.8047,0
 Huntersland|NY,Schoharie,42.5709,-74.2596,0
-Hunterstown|PA,Adams,39.8823,-77.1603,10
+Hunterstown|PA,Adams,39.8823,-77.1603,10;PA,Adams,39.8843,-77.1598,z9
 Huntersville|IN,Franklin,39.3037,-85.2330,0;KY,Clinton,36.6248,-85.1355,0;MD,St. Mary's,38.4693,-76.7302,0;MN,Wadena,46.7758,-94.8928,0;NC,Mecklenburg,35.4107,-80.8429,16;NY,Westchester,41.2376,-73.8368,x;OH,Hardin,40.7178,-83.7674,0;PA,Lycoming,41.3134,-76.7622,0;TN,Madison,35.6154,-88.9823,0;VA,Norfolk (city),36.8624,-76.2763,0;VA,Suffolk (city),36.8743,-76.4313,0;WV,Pocahontas,38.1887,-80.0162,10
 Hunterton|AR,Prairie,35.0209,-91.5440,x
 Huntertown|IN,Allen,41.2284,-85.1725,13
@@ -608,7 +608,7 @@ Hutsonville|IL,Crawford,39.1095,-87.6564,9
 Hutt|CA,San Bernardino,34.9078,-117.0753,0
 Hutterville Colony|SD,Brown,45.2653,-98.2095,7
 Huttig|AR,Union,33.0396,-92.1826,9
-Hutto|TX,Williamson,30.5427,-97.5467,15
+Hutto|TX,Williamson,30.5427,-97.5467,15;TX,Williamson,30.5454,-97.5478,z9
 Hutton|IL,Coles,39.4125,-88.0845,0;IN,Vigo,39.3175,-87.5339,0;LA,Vernon,31.3305,-93.0324,0;MD,Garrett,39.4143,-79.4795,7;MN,Fillmore,43.6161,-92.0449,0
 Hutton Park|NJ,Essex,40.7793,-74.2504,0
 Hutton Settlement|WA,Spokane,47.7013,-117.2660,0
@@ -637,3 +637,4 @@ Husson|ME,Penobscot,44.8290,-68.7915,y11,Husson University
 Hunters Point Commercial Drydock|CA,San Francisco,37.7286,-122.3598,z9
 Hudson River Heritage|NY,Ulster,41.8940,-73.9421,z9
 Hungry Mother State Park|VA,Smyth,36.8830,-81.5337,z9
+Huntingdon Borough|PA,Huntingdon,40.4862,-78.0112,z9

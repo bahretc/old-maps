@@ -29,7 +29,7 @@ Jeffers Gardens|OR,Clatsop,46.1518,-123.8521,9
 Jeffers Hill|MD,Howard,39.2015,-76.8275,0
 Jeffers Landing|NJ,Monmouth,39.3182,-74.6518,0
 Jeffers Place|SC,Kershaw,34.1613,-80.7876,0
-Jefferson|AL,Marengo,32.3868,-87.8981,0;AR,Columbia,33.3512,-93.3688,0;AR,Jefferson,34.3807,-92.1640,0;CA,Los Angeles,34.0183,-118.2720,0;CO,Park,39.3772,-105.8006,0;GA,Camden,30.9666,-81.7901,0;GA,Jackson,34.1171,-83.5724,14;GA,Putnam,33.4493,-83.3116,0;IA,Greene,42.0153,-94.3775,12;IN,Clinton,40.2795,-86.5900,0;KS,Montgomery,37.1123,-95.7614,0;LA,Jefferson,29.9660,-90.1531,11;MA,Worcester,42.3640,-71.8809,0;MD,Frederick,39.3620,-77.5317,11;ME,Lincoln,44.2067,-69.4525,0;MI,Jackson,42.1089,-84.2899,0;MN,Houston,43.5141,-91.2804,0;MS,Carroll,33.6326,-89.8951,0;MS,Jefferson,31.6632,-90.9834,0;MT,Gallatin,45.8999,-111.5425,x;NC,Ashe,36.4204,-81.4734,11;NH,Coos,44.4189,-71.4745,0;NJ,Gloucester,39.7537,-75.2118,0;NV,Nye,38.7133,-116.9826,x;NY,Schoharie,42.4812,-74.6104,9;OH,Ashtabula,41.7387,-80.7698,12;OH,Fairfield,39.8140,-82.7607,0;OH,Wayne,40.8017,-82.0229,0;OK,Grant,36.7206,-97.7906,3;OR,Marion,44.7196,-123.0104,12;PA,Clarion,41.2031,-79.5550,0;PA,Greene,39.9301,-80.0589,8;PA,Schuylkill,40.5845,-76.1297,0;PA,Washington,40.2859,-80.4987,0;PA,York,39.8173,-76.8416,9;SC,Chesterfield,34.6502,-80.3890,10;SD,Union,42.6025,-96.5592,9;TN,DeKalb,35.8945,-85.7111,0;TX,Marion,32.7574,-94.3452,11;VA,Fairfax,38.8646,-77.1878,0;VA,Powhatan,37.6135,-77.9047,0;VA,Powhatan,37.6296,-77.9481,x;WI,Jefferson,43.0056,-88.8073,13;WV,Kanawha,38.3754,-81.7804,8;PA,Philadelphia,39.9483,-75.1583,y13,Thomas Jefferson University;NY,Schoharie,42.4800,-74.6124,z9
+Jefferson|AL,Marengo,32.3868,-87.8981,0;AR,Columbia,33.3512,-93.3688,0;AR,Jefferson,34.3807,-92.1640,0;CA,Los Angeles,34.0183,-118.2720,0;CO,Park,39.3772,-105.8006,0;GA,Camden,30.9666,-81.7901,0;GA,Jackson,34.1171,-83.5724,14;GA,Putnam,33.4493,-83.3116,0;IA,Greene,42.0153,-94.3775,12;IN,Clinton,40.2795,-86.5900,0;KS,Montgomery,37.1123,-95.7614,0;LA,Jefferson,29.9660,-90.1531,11;MA,Worcester,42.3640,-71.8809,0;MD,Frederick,39.3620,-77.5317,11;ME,Lincoln,44.2067,-69.4525,0;MI,Jackson,42.1089,-84.2899,0;MN,Houston,43.5141,-91.2804,0;MS,Carroll,33.6326,-89.8951,0;MS,Jefferson,31.6632,-90.9834,0;MT,Gallatin,45.8999,-111.5425,x;NC,Ashe,36.4204,-81.4734,11;NH,Coos,44.4189,-71.4745,0;NJ,Gloucester,39.7537,-75.2118,0;NV,Nye,38.7133,-116.9826,x;NY,Schoharie,42.4812,-74.6104,9;OH,Ashtabula,41.7387,-80.7698,12;OH,Fairfield,39.8140,-82.7607,0;OH,Wayne,40.8017,-82.0229,0;OK,Grant,36.7206,-97.7906,3;OR,Marion,44.7196,-123.0104,12;PA,Clarion,41.2031,-79.5550,0;PA,Greene,39.9301,-80.0589,8;PA,Schuylkill,40.5845,-76.1297,0;PA,Washington,40.2859,-80.4987,0;PA,York,39.8173,-76.8416,9;SC,Chesterfield,34.6502,-80.3890,10;SD,Union,42.6025,-96.5592,9;TN,DeKalb,35.8945,-85.7111,0;TX,Marion,32.7574,-94.3452,11;VA,Fairfax,38.8646,-77.1878,0;VA,Powhatan,37.6135,-77.9047,0;VA,Powhatan,37.6296,-77.9481,x;WI,Jefferson,43.0056,-88.8073,13;WV,Kanawha,38.3754,-81.7804,8;PA,Philadelphia,39.9483,-75.1583,y13,Thomas Jefferson University;NY,Schoharie,42.4800,-74.6124,z9;GA,Jackson,34.1172,-83.5781,z9;TX,Marion,32.7574,-94.3481,z9
 Jefferson Barracks|MO,St. Louis,38.5028,-90.2804,0
 Jefferson Center|PA,Butler,40.7756,-79.8348,0
 Jefferson City|IL,Hamilton,38.1503,-88.4617,x;IL,Jefferson,38.3787,-89.0434,0;MO,Cole,38.5767,-92.1735,15;MT,Jefferson,46.3883,-112.0275,14;TN,Jefferson,36.1223,-83.4924,13
@@ -211,7 +211,7 @@ Jersey Heights|MD,Wicomico,38.3962,-75.5996,0
 Jersey Mills|PA,Lycoming,41.3573,-77.4066,0
 Jersey Point|AR,Desha,33.6743,-91.1087,0
 Jersey Road Estates|MD,Wicomico,38.4307,-75.6069,0
-Jersey Shore|PA,Lycoming,41.2020,-77.2644,12
+Jersey Shore|PA,Lycoming,41.2020,-77.2644,12;PA,Lycoming,41.2011,-77.2547,z9
 Jersey Village|TX,Harris,29.8877,-95.5630,13
 Jerseydale|CA,Mariposa,37.5635,-119.8574,0
 Jerseytown|PA,Columbia,41.0887,-76.5783,9
@@ -271,7 +271,7 @@ Jetts|MS,Warren,32.3079,-90.9015,0
 Jetts Creek|KY,Breathitt,37.5023,-83.5424,0
 Jetts Store|VA,Northumberland,37.9168,-76.3224,0
 Jewel City|KY,Hopkins,37.5264,-87.3553,0
-Jewell|AR,Little River,33.8562,-94.4241,0;CA,Marin,38.0366,-122.7458,0;GA,Warren,33.2963,-82.7774,0;IA,Hamilton,42.3069,-93.6402,0;KS,Jewell,39.6714,-98.1537,8;MD,Anne Arundel,38.7548,-76.6186,0;NY,Oneida,43.2245,-75.8066,0;OH,Defiance,41.3259,-84.2855,0;OR,Clatsop,45.9346,-123.5040,0;PA,Allegheny,40.3115,-80.0653,0;TN,Weakley,36.3362,-88.6064,0;TX,McLennan,31.5029,-97.1961,0;WV,Lewis,38.8632,-80.4012,0
+Jewell|AR,Little River,33.8562,-94.4241,0;CA,Marin,38.0366,-122.7458,0;GA,Warren,33.2963,-82.7774,0;IA,Hamilton,42.3069,-93.6402,0;KS,Jewell,39.6714,-98.1537,8;MD,Anne Arundel,38.7548,-76.6186,0;NY,Oneida,43.2245,-75.8066,0;OH,Defiance,41.3259,-84.2855,0;OR,Clatsop,45.9346,-123.5040,0;PA,Allegheny,40.3115,-80.0653,0;TN,Weakley,36.3362,-88.6064,0;TX,McLennan,31.5029,-97.1961,0;WV,Lewis,38.8632,-80.4012,0;GA,Warren,33.2950,-82.7813,z9
 Jewell Corner|NY,Saratoga,43.1859,-73.6193,0
 Jewell County|KS,,39.785,-98.218,c
 Jewell Junction|IA,Hamilton,42.3116,-93.6387,10
@@ -303,3 +303,5 @@ JeffCo|MO,Jefferson,38.2599,-90.5590,y11,Jefferson College
 Jewish Hospital College of Nursing|MO,St. Louis (city),38.6372,-90.2588,y8,Barnes-Jewish College Goldfarb School of Nursing
 Jefferson Community College|NY,Jefferson,43.9928,-75.9351,y11
 Jewish Theological Seminary of America|NY,New York,40.8119,-73.9606,y8
+Jefferson Land Association|PA,Bucks,40.1068,-74.8543,z9
+Jennings-Vickery|TX,Tarrant,32.7439,-97.3301,z9

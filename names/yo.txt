@@ -1,6 +1,6 @@
 Y-O Ranch|WY,Platte,42.0308,-104.9400,11
 Yoacham|NV,Lincoln,37.6589,-114.4939,x
-Yoakum|TX,DeWitt,29.2877,-97.1519,13
+Yoakum|TX,DeWitt,29.2877,-97.1519,13;TX,DeWitt,29.2882,-97.1510,z9
 Yoakum County|TX,,33.173,-102.828,c
 Yoakum Crossroad|TN,Claiborne,36.4987,-83.7755,0
 Yocam Village|FL,Hillsborough,28.1398,-82.4796,0
@@ -47,7 +47,7 @@ Yorba|CA,Orange,33.8653,-117.8089,0
 Yorba Linda|CA,Orange,33.8886,-117.8131,16
 Yordy|PA,Northumberland,40.8084,-76.6366,0
 Yorick|NC,Bladen,34.6696,-78.6417,0
-York|AL,Sumter,32.4862,-88.2964,11;AZ,Greenlee,32.8937,-109.2028,10;FL,Marion,29.1503,-82.3001,0;GA,Rabun,34.9354,-83.3890,0;IA,Delaware,42.6344,-91.4432,0;ID,Idaho,45.9091,-115.4796,0;IL,Clark,39.1714,-87.6392,0;IN,Steuben,41.6884,-84.8225,0;KY,Greenup,38.5656,-83.0463,0;MI,Shiawassee,42.1017,-83.7349,0;MN,Fillmore,43.5330,-92.2691,0;MN,Lake,47.1269,-91.7035,0;MO,Atchison,40.4078,-95.2655,0;MT,Lewis and Clark,46.7216,-111.7519,8;ND,Benson,48.3128,-99.5735,4;NE,York,40.8681,-97.5920,13;NY,Livingston,42.8712,-77.8853,11;NY,Wayne,43.2001,-76.9433,0;OH,Jefferson,40.2581,-80.8645,0;OH,Sandusky,41.3592,-82.8921,0;OH,Trumbull,41.4506,-80.6351,x;PA,York,39.9626,-76.7277,15;SC,York,34.9943,-81.2420,13;WA,King,47.7090,-122.1537,0;WI,Jackson,44.4500,-91.1452,0;WV,Mason,38.9059,-82.1254,0
+York|AL,Sumter,32.4862,-88.2964,11;AZ,Greenlee,32.8937,-109.2028,10;FL,Marion,29.1503,-82.3001,0;GA,Rabun,34.9354,-83.3890,0;IA,Delaware,42.6344,-91.4432,0;ID,Idaho,45.9091,-115.4796,0;IL,Clark,39.1714,-87.6392,0;IN,Steuben,41.6884,-84.8225,0;KY,Greenup,38.5656,-83.0463,0;MI,Shiawassee,42.1017,-83.7349,0;MN,Fillmore,43.5330,-92.2691,0;MN,Lake,47.1269,-91.7035,0;MO,Atchison,40.4078,-95.2655,0;MT,Lewis and Clark,46.7216,-111.7519,8;ND,Benson,48.3128,-99.5735,4;NE,York,40.8681,-97.5920,13;NY,Livingston,42.8712,-77.8853,11;NY,Wayne,43.2001,-76.9433,0;OH,Jefferson,40.2581,-80.8645,0;OH,Sandusky,41.3592,-82.8921,0;OH,Trumbull,41.4506,-80.6351,x;PA,York,39.9626,-76.7277,15;SC,York,34.9943,-81.2420,13;WA,King,47.7090,-122.1537,0;WI,Jackson,44.4500,-91.1452,0;WV,Mason,38.9059,-82.1254,0;PA,York,39.9605,-76.7258,z9;SC,York,34.9981,-81.2262,z9
 York Beach|DE,Sussex,38.5096,-75.0530,0;ME,York,43.1715,-70.6089,0
 York Center|IA,Pottawattamie,41.3761,-95.5558,0;IL,DuPage,41.8570,-87.9878,0;NY,Livingston,42.8711,-77.8722,x;OH,Union,40.4078,-83.4533,0;WI,Dane,43.2392,-89.0704,0
 York Cliffs|ME,York,43.1912,-70.6028,0
@@ -97,7 +97,7 @@ Yorkshire Place|UT,Davis,41.1152,-112.0344,0
 Yorkshire Terrace|OH,Marion,40.5665,-83.0778,0
 Yorkshire Village|VA,Prince William,38.7904,-77.4553,0
 Yorkshires of Blue Bell|PA,Montgomery,40.1880,-75.2955,0
-Yorktown|AR,Lincoln,34.0209,-91.8168,0;GA,Gwinnett,33.9490,-84.0221,0;IA,Page,40.7333,-95.1569,6;IL,Bureau,41.5698,-89.8501,0;IN,Delaware,40.1737,-85.4941,14;KY,Clark,38.0383,-84.2835,x;KY,Pike,37.4429,-82.5249,0;MD,Anne Arundel,39.0265,-76.4227,0;MD,Anne Arundel,39.1118,-76.6308,0;MD,Baltimore,39.3837,-76.6066,0;NC,Forsyth,36.0576,-80.0692,0;NJ,Salem,39.6126,-75.3049,0;NY,Westchester,41.2956,-73.8082,0;OH,Tuscarawas,40.4467,-81.5154,0;PA,Philadelphia,39.9734,-75.1530,0;TN,Rutherford,35.9273,-86.4811,0;TN,Williamson,35.9176,-86.8553,0;TX,DeWitt,28.9811,-97.5028,11;VA,York,37.2388,-76.5097,9
+Yorktown|AR,Lincoln,34.0209,-91.8168,0;GA,Gwinnett,33.9490,-84.0221,0;IA,Page,40.7333,-95.1569,6;IL,Bureau,41.5698,-89.8501,0;IN,Delaware,40.1737,-85.4941,14;KY,Clark,38.0383,-84.2835,x;KY,Pike,37.4429,-82.5249,0;MD,Anne Arundel,39.0265,-76.4227,0;MD,Anne Arundel,39.1118,-76.6308,0;MD,Baltimore,39.3837,-76.6066,0;NC,Forsyth,36.0576,-80.0692,0;NJ,Salem,39.6126,-75.3049,0;NY,Westchester,41.2956,-73.8082,0;OH,Tuscarawas,40.4467,-81.5154,0;PA,Philadelphia,39.9734,-75.1530,0;TN,Rutherford,35.9273,-86.4811,0;TN,Williamson,35.9176,-86.8553,0;TX,DeWitt,28.9811,-97.5028,11;VA,York,37.2388,-76.5097,9;PA,Philadelphia,39.9754,-75.1557,z9
 Yorktown Colony|TX,Harris,29.8745,-95.6327,0
 Yorktown Heights|NY,Westchester,41.2709,-73.7776,9
 Yorktown Homes|PA,York,39.9762,-76.7483,0

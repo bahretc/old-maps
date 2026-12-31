@@ -65,7 +65,7 @@ Quaker Springs|NY,Saratoga,43.0395,-73.6429,0
 Quaker Street|NY,Schenectady,42.7348,-74.1862,0
 Quaker Village|PA,York,40.1373,-76.8197,0;TX,Galveston,29.5291,-95.1973,0
 Quakers Heights|DE,Sussex,38.7551,-75.1588,0
-Quakertown|CT,Southeastern Connecticut,41.4101,-72.0042,0;DE,Sussex,38.7554,-75.1594,0;IN,Union,39.5800,-85.0016,0;MI,Oakland,42.4861,-83.3777,0;NJ,Hunterdon,40.5657,-74.9416,0;PA,Bucks,40.4418,-75.3416,13
+Quakertown|CT,Southeastern Connecticut,41.4101,-72.0042,0;DE,Sussex,38.7554,-75.1594,0;IN,Union,39.5800,-85.0016,0;MI,Oakland,42.4861,-83.3777,0;NJ,Hunterdon,40.5657,-74.9416,0;PA,Bucks,40.4418,-75.3416,13;PA,Bucks,40.4446,-75.3403,z9
 Quakervale|KS,Cherokee,37.0826,-94.7227,x
 Qualey|OH,Washington,39.3548,-81.7585,0
 Qualeys Camp|NV,Mineral,38.3083,-118.5276,0
@@ -76,7 +76,7 @@ Qualla|NC,Jackson,35.4354,-83.3229,0
 Qualla Farms|VA,Chesterfield,37.4154,-77.5850,0
 Qualls|OK,Cherokee,35.7204,-95.0330,0;TN,Overton,36.2862,-85.1972,x
 Quamba|MN,Kanabec,45.9155,-93.1733,7
-Quanah|TX,Hardeman,34.2979,-99.7404,11
+Quanah|TX,Hardeman,34.2979,-99.7404,11;TX,Hardeman,34.2976,-99.7383,z9
 Quandahl|IA,Allamakee,43.4500,-91.6065,0
 Quanicassee|MI,Tuscola,43.5834,-83.6808,0
 Quansoo|MA,Dukes,41.3501,-70.6620,0
@@ -122,7 +122,7 @@ Quecreek|PA,Somerset,40.0898,-79.0792,0
 Queechy|NY,Columbia,42.4048,-73.4212,0
 Queen|MT,Jefferson,46.2513,-111.9650,0;NM,Eddy,32.1909,-104.7458,0;PA,Bedford,40.2592,-78.5075,0;PA,Forest,41.6256,-79.3634,0
 Queen Acres|OH,Butler,39.3948,-84.6397,0
-Queen Anne|MD,Prince George's,38.8987,-76.6783,12;MD,Queen Anne's,38.9209,-75.9552,8;WA,King,47.6359,-122.3662,0
+Queen Anne|MD,Prince George's,38.8987,-76.6783,12;MD,Queen Anne's,38.9209,-75.9552,8;WA,King,47.6359,-122.3662,0;PA,Berks,40.3487,-75.9365,z9
 Queen Anne Colony|MD,Queen Anne's,38.9079,-76.3625,0
 Queen Anne Estates|MD,Prince George's,38.8876,-76.7077,0
 Queen Anne Hill|MD,Anne Arundel,38.7396,-76.5569,0
@@ -289,7 +289,7 @@ Quiogue|NY,Suffolk,40.8198,-72.6290,10
 Quiring|MN,Beltrami,47.8825,-94.6997,0
 Quissett|MA,Barnstable,41.5434,-70.6495,0
 Quitaque|TX,Briscoe,34.3662,-101.0571,8
-Quitman|AR,Cleburne,35.3842,-92.2157,9;GA,Brooks,30.7849,-83.5599,12;LA,Jackson,32.3488,-92.7215,7;MO,Nodaway,40.3733,-95.0766,7;MS,Clarke,32.0401,-88.7281,11;PA,Northumberland,40.9065,-76.5647,0;TX,Wood,32.7960,-95.4511,11
+Quitman|AR,Cleburne,35.3842,-92.2157,9;GA,Brooks,30.7849,-83.5599,12;LA,Jackson,32.3488,-92.7215,7;MO,Nodaway,40.3733,-95.0766,7;MS,Clarke,32.0401,-88.7281,11;PA,Northumberland,40.9065,-76.5647,0;TX,Wood,32.7960,-95.4511,11;GA,Brooks,30.7864,-83.5579,z9
 Quitman County|GA,,31.867,-85.019,c;MS,,34.251,-90.289,c
 Quitnesset|MA,Barnstable,41.6565,-69.9620,0
 Quito|MS,Leflore,33.4387,-90.3012,0;TN,Tipton,35.4131,-89.9345,0
@@ -314,3 +314,4 @@ Queensborough Community College|NY,Queens,40.7555,-73.7567,y14,CUNY Queensboroug
 Queens University of Charlotte|NC,Mecklenburg,35.1891,-80.8335,y11
 Quad C|TX,Collin,33.1624,-96.6389,y15,Collin County Community College District
 Quantico Marine Corps Base|VA,Prince William,38.5190,-77.3050,z9
+Queen City Heights|TX,Dallas,32.7606,-96.7638,z9

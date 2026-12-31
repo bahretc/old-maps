@@ -36,7 +36,7 @@
 
   <div class="low">
     <div class="tools">
-      <div class="left"><div class="pair ctx"><button id="layers" type="button" aria-expanded="false" hidden>Layers</button><button id="near" type="button" aria-haspopup="dialog" hidden>List</button><button id="shore" class="tick" type="button" aria-pressed="true" hidden><i></i>Today’s shore<svg class="dash" viewBox="0 0 30 8" aria-hidden="true"><path d="M0 4h30"/></svg></button><button id="built" type="button" hidden>When was this built?</button></div>
+      <div class="left"><div class="pair ctx"><button id="layers" type="button" aria-expanded="false" hidden>Layers</button><button id="near" type="button" aria-haspopup="dialog" hidden>List</button><button id="shore" class="tick" type="button" aria-pressed="true" hidden><i></i>Today’s shore<svg class="dash" viewBox="0 0 30 8" aria-hidden="true"><path d="M0 4h30"/></svg></button><button id="built" type="button" hidden>When was this built?</button><button id="keep" type="button" aria-haspopup="dialog" hidden>Add to My places</button></div>
       <div class="pair"><button id="hist" class="tick" type="button" aria-pressed="false"><i></i>History</button><button id="gone" class="tick" type="button" aria-pressed="false"><i></i>What’s gone</button></div>
       <div class="pair base"><button id="names" class="tick" type="button" aria-pressed="false"><i></i>Street names</button><button id="ground" class="tick" type="button" aria-pressed="false"><i></i>Bare ground</button></div></div>
       <div class="side">
@@ -46,7 +46,7 @@
     </div>
     <section id="card" aria-label="About this spot" tabindex="-1" hidden>
       <div class="text"><h2></h2><p></p><div class="more"></div>
-      <div class="row"><button id="here" type="button">Where I am now</button><button id="browse" type="button">Pick a place</button></div></div>
+      <div class="row"><button id="here" type="button">Where I am now</button><button id="browse" type="button">Pick a place</button><button class="mineb" type="button" aria-haspopup="dialog" hidden>My places</button></div></div>
       <button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
     </section>
   </div>
@@ -60,7 +60,8 @@
  </section>
 </main>
 
-<dialog id="list" aria-label="Places worth a look"><header><h2>Places worth a look</h2><button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header><nav></nav><div class="body"></div></dialog>
+<dialog id="list" aria-label="Places worth a look"><header><h2>Places worth a look</h2><button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header><button class="mineb" type="button" hidden>My places: the house you grew up in, your school…</button><nav></nav><div class="body"></div></dialog>
+<dialog id="mine" aria-label="My places"><header><h2>My places</h2><button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header><div class="body"></div></dialog>
 <dialog id="years" aria-label="Every year here"><header><h2>Every year here</h2><button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header><div class="body"></div></dialog>
 <dialog id="facts" aria-label="History on this map"><header><h2>History on this map</h2><button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header><nav aria-label="Show"></nav><div class="body"></div></dialog>
 <dialog id="send" aria-label="Then and now"><header><h2>Then and now</h2><button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header><div class="body"></div></dialog>
@@ -80,6 +81,8 @@
 <script src="ground.js"></script>
 <script src="lakes.js"></script>
 <script src="built.js"></script>
+<script src="paper.js"></script>
+<script src="mine.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

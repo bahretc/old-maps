@@ -125,7 +125,7 @@ Nanticoke Acres|DE,Sussex,38.6396,-75.5846,0;MD,Wicomico,38.2585,-75.9102,7
 Nanticoke Estates|DE,Sussex,38.6232,-75.6205,0
 Nanticoke Farms|DE,New Castle,39.7771,-75.6063,0
 Nantilly|PA,Cumberland,40.1698,-76.9680,0
-Nantmeal Village|PA,Chester,40.1415,-75.7044,0
+Nantmeal Village|PA,Chester,40.1415,-75.7044,0;PA,Chester,40.1392,-75.7044,z9
 Nantucket|CO,Arapahoe,39.7167,-104.8586,0;MA,Nantucket,41.2835,-70.0995,12;MD,Worcester,38.3771,-75.1602,0
 Nantucket County|MA,,41.301,-70.128,c
 Nanty Glo|PA,Cambria,40.4723,-78.8334,11
@@ -349,7 +349,7 @@ Navarre Village|OH,Stark,40.7314,-81.5250,0
 Navarro|CA,Mendocino,39.1518,-123.5420,0;TX,Navarro,31.9985,-96.3783,8
 Navarro County|TX,,32.047,-96.472,c
 Navarro Mills|TX,Navarro,31.9579,-96.6822,0
-Navasota|TX,Grimes,30.3880,-96.0877,13
+Navasota|TX,Grimes,30.3880,-96.0877,13;TX,Grimes,30.3895,-96.0899,z9
 Navassa|NC,Brunswick,34.2554,-78.0075,11
 Navco|AL,Mobile,30.6296,-88.1053,0
 Nave|AL,Perry,32.4860,-87.2669,0
@@ -377,7 +377,7 @@ Naylor Place|CA,Los Angeles,34.6044,-118.6654,0
 Naylors|VA,Richmond,37.9749,-76.8594,0
 Naylors Beach|VA,Richmond,37.9776,-76.8630,0
 Naytahwaush|MN,Mahnomen,47.2627,-95.6261,11
-Nazareth|KY,Nelson,37.8481,-85.4727,0;PA,Northampton,40.7404,-75.3096,13;TX,Castro,34.5442,-102.1027,8
+Nazareth|KY,Nelson,37.8481,-85.4727,0;PA,Northampton,40.7404,-75.3096,13;TX,Castro,34.5442,-102.1027,8;PA,Northampton,40.7420,-75.3105,z9
 Nazareth College|NY,Monroe,43.1031,-77.5193,7
 Nazlini|AZ,Apache,35.8964,-109.4487,12
 NACC|AL,Jackson,34.5455,-85.9117,y11,Northeast Alabama Community College
@@ -411,3 +411,9 @@ National Mall|DC,District of Columbia,38.8883,-77.0362,z9
 Nags Head Beach Cottages|NC,Dare,35.9605,-75.6260,z9
 Naples Viniculture|NY,Ontario,42.6244,-77.3981,z9
 NASA Langley Research Center|VA,Hampton (city),37.0921,-76.3685,z9
+Nails Creek|GA,Banks,34.3675,-83.4002,z9
+Napier Heights|GA,Bibb,32.8346,-83.6602,z9
+National Park Seminary|MD,Montgomery,39.0121,-77.0573,z9
+Narbrook Park|PA,Montgomery,40.0072,-75.2663,z9
+Nacogdoches Downtown|TX,Nacogdoches,31.6065,-94.6555,z9
+Navy Park|TX,Orange,30.1076,-93.7318,z9
