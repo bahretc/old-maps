@@ -12,8 +12,9 @@
   const wait = (ms, my) => new Promise(r => setTimeout(() => r(my === run), ms));
   // until a year is whole on this screen. A slow one gets time, one that won't come is passed over
   const whole = async (key, my) => {
-    for (const t0 = performance.now(); my === run;) {
+    let tried = false; for (const t0 = performance.now(); my === run;) {
       const i = find(key); if (i < 0) return false; const h = E.health(i), t = performance.now() - t0; if (h && !h.coming && (!h.busy || t > 2500)) { late = ''; draw(); return !h.bare; }
+      if (t > 4500 && !tried) { tried = true; E.ping(); } if (t > 1500 && E.silent(i)) { late = ''; draw(); return false; } // its server says nothing, though the line is fine
       if (t > 14000) { late = ''; draw(); return !!h && !h.bare && h.coming < 3; } if (t > 900 && !late) { late = `Getting ${E.stops[i].kind === 'today' ? 'today' : E.stops[i].name || E.stops[i].year}…`; draw(); } await wait(120, my);
     } return false;
   };

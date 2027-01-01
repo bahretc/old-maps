@@ -1,7 +1,7 @@
 // More years, from counties, cities, universities and libraries: their own aerial photos, and town maps that were drawn for fire insurance.
-// The lists are in more/, one per state, and cut into small squares of the earth in more/at/. Who made what is on sources.html. The pictures come straight from each office; only the 42 old coast maps of Southern California are copies, in more/coast/.
+// The lists are in more/, one per state, and cut into small squares of the earth in more/at/. Who made what is on sources.html. The pictures come straight from each office, but for two kinds of copies: the 42 old coast maps of Southern California (more/coast/), and photos and maps whose office's server fails now and then (more/own/).
 (window.YEARS ||= []).push(kit => {
-  const { L, map, file, Tiles, Cut, Squares, cutUrl, fine, M, within, changed } = kit, town = typeof Town === 'function' ? Town(kit) : null; // town.js: old maps that the phone lines up itself
+  const { L, map, file, Tiles, Cut, Squares, cutUrl, fine, RATIO, M, within, changed } = kit, town = typeof Town === 'function' ? Town(kit) : null; // town.js: old maps that the phone lines up itself
   // rough boxes of the states, in the order they are looked at. us: the whole country, last
   const BOX = { nc: [-84.4, 33.7, -75.3, 36.7], va: [-83.8, 36.4, -75.1, 39.6], dc: [-77.2, 38.75, -76.85, 39.05], ca: [-124.6, 32.4, -114, 42.1], fl: [-87.8, 24.3, -79.8, 31.1], ny: [-79.8, 40.45, -71.8, 45.05], md: [-79.5, 37.85, -74.95, 39.75], sc: [-83.4, 32, -78.5, 35.25], ga: [-85.65, 30.3, -80.75, 35.05], pa: [-80.55, 39.7, -74.65, 42.3], tx: [-106.7, 25.8, -93.45, 36.55], us: [-125, 24, -66, 50] };
   // Only the lists for the ground around the spot are fetched. more/at/<latitude x 2>_<longitude x 2>.json has all there is in that half degree, and a crowded one comes in four quarters. split_more.py makes them and fills in these three:
@@ -28,22 +28,22 @@
   const found = (L, x, y, q) => L.flatMap(e => { if (!e.S) return over(e, x, y, q) ? [e] : []; const on = e.E.map(o => over(o, x, y, q)); return e.R.filter(r => on[r[2]]).map(r => r.e ||= (([n, y, j, t]) => ({ ...Object.fromEntries(Object.entries(e.S).map(([k, v]) => [k, fill(v, n)])), y, ...(t && { t }), v: e.E[j].v }))(r)); });
 
   // --- is there a picture of this spot? Where only a rough box is known, get one small picture of the ground around it and remember which parts are filled. null: not known yet ---
-  const merc = (lat, lon) => [lon / 180 * M, Math.asinh(Math.tan(lat * Math.PI / 180)) / Math.PI * M], grids = new Map(), N = 64, CELL = 2000;
+  const merc = (lat, lon) => [lon / 180 * M, Math.asinh(Math.tan(lat * Math.PI / 180)) / Math.PI * M], grids = new Map(), N = 64, CELL = 2000, dumb = new Map(); // dumb: how often in a row a server didn't give one
   const look = (e, lat, lon) => {
     const [x, y] = merc(lat, lon); let k, u, fx, fy;
     if (e.a === 't') { const z = Math.min(Math.max(15, e.mz || 0, e.k === 'p' && e.sm ? Math.floor(e.sm) : 0), e.x || 15), n = 2 ** z, tx = (x + M) / (2 * M) * n, ty = (M - y) / (2 * M) * n, X = Math.floor(tx), Y = Math.floor(ty); k = `${e.i} ${z}/${X}/${Y}`; fx = tx - X; fy = ty - Y; u = () => address(e).replace(/\{z(?:-(\d+))?\}/, (_, d) => z - (d || 0)).replace('{x}', X).replace('{y}', Y); }
     else { const X = Math.floor(x / CELL), Y = Math.floor(y / CELL); k = `${e.i} ${X}/${Y}`; fx = x / CELL - X; fy = 1 - (y / CELL - Y); u = () => cutUrl(e.u, { rule: e.r, layers: e.m, map: e.a === 'm', grid: e.G, bands: e.B, paint: e.R, clear: e.a === 'm', dpi: 12 }, [X * CELL, Y * CELL, (X + 1) * CELL, (Y + 1) * CELL].join(), 2 * N, 2 * N); }
     if (!grids.has(k)) {
       grids.set(k, null); for (const o of grids.keys()) { if (grids.size <= 400) break; if (grids.get(o) !== null) grids.delete(o); }
-      (async () => {
+      const host = e.u.split('/')[2]; (async () => {
         for (let i = 0; i < 2; i++) try {
           const b = await within(15000, signal => fetch(u(), { signal }).then(a => Send.gone(a) ? null : a.ok && !Send.broken(a) ? a.blob() : Promise.reject(Error(a.status)))); if (!b) { grids.set(k, false); changed(); return; }
           const c = document.createElement('canvas'); c.width = c.height = N; const g = c.getContext('2d', { willReadFrequently: true }); g.drawImage(await createImageBitmap(b), 0, 0, N, N); const d = g.getImageData(0, 0, N, N).data, f = new Uint8Array(N * N);
           let clear = 0; for (let j = 0; j < f.length; j++) if (!d[4 * j + 3]) clear++; const paper = e.k === 'p' && clear > 0; /* see-through where there is nothing: then white is the map's own paper */
           const as = new Map(), hue = j => d[4 * j] << 16 | d[4 * j + 1] << 8 | d[4 * j + 2]; for (let j = 0; j < f.length; j++) if (d[4 * j + 3] > 0) as.set(hue(j), (as.get(hue(j)) || 0) + 1);
           /* one exact color over a fifth of the picture is no ground and no paper: it is what the server paints where it has nothing */
-          for (let j = 0; j < f.length; j++) { const v = d[4 * j] + d[4 * j + 1] + d[4 * j + 2]; f[j] = d[4 * j + 3] > 0 && (paper || (v > 12 && v < 753 && (e.k === 'p' || as.get(hue(j)) * 5 < f.length))) ? 1 : 0; } grids.set(k, f); changed(); return;
-        } catch {} setTimeout(() => { grids.delete(k); changed(); }, 30000);
+          for (let j = 0; j < f.length; j++) { const v = d[4 * j] + d[4 * j + 1] + d[4 * j + 2]; f[j] = d[4 * j + 3] > 0 && (paper || (v > 12 && v < 753 && (e.k === 'p' || as.get(hue(j)) * 5 < f.length))) ? 1 : 0; } grids.set(k, f); dumb.delete(host); changed(); return;
+        } catch {} const t = dumb.get(host) || 0; dumb.set(host, t + 1); changed(); setTimeout(() => { grids.delete(k); changed(); }, Math.min(30000 * 2 ** t, 480000)); // asked again after half a minute, then less and less often
       })();
     }
     const f = grids.get(k); if (!f) return f === false ? false : null;
@@ -81,21 +81,26 @@
   // --- a source as a stop on the bar ---------------------------------------------------------------------------------------------
   const now = new Map(), address = e => oim(now.get(e.j) || e.u); // a joined town map gets a new address whenever the volunteers improve it. Theirs tells which one is the newest
   const newest = e => { if (!e.j || now.has(e.j)) return Promise.resolve(); return kit.answer(`https://oldinsurancemaps.net/map/${e.j}/main-content/tilejson`, 8000).then(d => { if (/^https:\/\/tiles\.oldinsurancemaps\.net\//.test(d.tiles?.[0])) now.set(e.j, d.tiles[0]); }).catch(() => {}); };
+  // own: of this one the page has a copy, in squares of 512 dots, down to this level. It lies underneath and does until close up. From there the office's own, sharper picture goes on top when it comes, and if it doesn't, the copy stays. Where the copy is the sharper one, it is all there is
+  const mine = e => `more/own/${e.i}/{z}/{x}/{y}.webp?tilesize=512`;
   // lj: such a photo has a few dots of pure black or white, which its server takes for holes, so it sends heavy see-through squares. Well inside its outline a JPG does. b: left, bottom, right, top in web map metres
   const sound = (e, b) => { const [l, d, r, t] = b.split(',').map(Number); for (let i = 0; i < 5; i++) for (let j = 0; j < 5; j++) { const x = lonX(l + (r - l) * i / 4), y = latY(d + (t - d) * j / 4), k = square(y, x), q = k && lists.get(k), o = q?.l && Object.values(q.l).flat().find(o => o.i === e.i); if (!o || !over(o, x, y, q)) return false; } return true; };
   const make = e => { // edge: nothing is asked for outside the map's own box
-    let l; if (e.A && town) l = new town.Layer(stop(e), { minZoom: e.q ? Math.max(11, e.z - 1) : 11, maxNativeZoom: e.A, bounds: L.latLngBounds([e.v[1], e.v[0]], [e.v[3], e.v[2]]) }); else if (e.q) l = new Sheets(stop(e), { minZoom: Math.max(11, e.z - 1) }); else if (e.a === 't') { const big = /tilesize=512/.test(e.u); const edge = e.v && { bounds: L.latLngBounds([e.v[1], e.v[0]], [e.v[3], e.v[2]]) }; l = new Tiles(address(e), big ? { tileSize: 256, minZoom: 11, maxZoom: 19, maxNativeZoom: Math.min(18, e.x), keepBuffer: 1, crossOrigin: true, ...edge } : { ...fine, maxNativeZoom: e.x - fine.zoomOffset, plain: !!e.pl, ...edge }); if (e.j && !now.has(e.j)) newest(e).then(() => { if (address(e) !== l._url) { l.setUrl(address(e)); l.quick?.setUrl(address(e)); } }); } else l = new Cut(e.u, { rule: e.r, layers: e.m, map: e.a === 'm', grid: e.G, bands: e.B, paint: e.R, gaps: e.b0, plain: !!e.pl, ...(e.nz && { maxNativeZoom: e.nz }), ...(e.lj && { lite: b => sound(e, b) }), ...(e.lm && { [e.lm % 2 ? 'mask' : 'small']: b => e.lm < 3 && sound(e, b) }) });
+    const edge = e.v && { bounds: L.latLngBounds([e.v[1], e.v[0]], [e.v[3], e.v[2]]) }, big = (u, x) => new Tiles(u, { tileSize: 256, minZoom: 11, maxZoom: 19, maxNativeZoom: Math.min(18, x), keepBuffer: 1, crossOrigin: true, ...edge }), close = e.own && { minZoom: e.own + 1 };
+    if (e.own && Math.min(e.x - 1, e.a === 't' ? 99 : (e.nz || 17) + Math.log2(Math.min(1.5, RATIO))) < e.own + .3) return big(mine(e), e.own);
+    let l; if (e.A && town) l = new town.Layer(stop(e), { minZoom: e.q ? Math.max(11, e.z - 1) : 11, maxNativeZoom: e.A, bounds: L.latLngBounds([e.v[1], e.v[0]], [e.v[3], e.v[2]]) }); else if (e.q) l = new Sheets(stop(e), { minZoom: Math.max(11, e.z - 1) }); else if (e.a === 't') { l = /tilesize=512/.test(e.u) ? big(address(e), e.x) : new Tiles(address(e), { ...fine, maxNativeZoom: e.x - fine.zoomOffset, plain: !!e.pl, ...edge, ...close }); if (e.j && !now.has(e.j)) newest(e).then(() => { if (address(e) !== l._url) { l.setUrl(address(e)); l.quick?.setUrl(address(e)); } }); } else l = new Cut(e.u, { rule: e.r, layers: e.m, map: e.a === 'm', grid: e.G, bands: e.B, paint: e.R, gaps: e.b0, ...close, plain: !!e.pl, ...(e.nz && { maxNativeZoom: e.nz }), ...(e.lj && { lite: b => sound(e, b) }), ...(e.lm && { [e.lm % 2 ? 'mask' : 'small']: b => e.lm < 3 && sound(e, b) }) });
+    if (e.own) { const g = L.layerGroup(); g.main = big(mine(e), e.own); g.parts = [g.main, l]; g.parts.forEach(p => g.addLayer(p)); return g; }
     if (e.l) l.on('add', () => { l.getContainer().style.filter = e.l; }); return l;
   };
   const flown = e => async c => { // the day a government photo was taken, from the list of its server
     const [x, y] = merc(c.lat, c.lng), d = await kit.answer(`${e.u}/query?geometry=${x.toFixed(0)},${y.toFixed(0)}&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=*&returnGeometry=false&f=json`, 8000);
     const t = (d.features || []).map(f => Object.entries(f.attributes).find(([k, v]) => /date/i.test(k) && v)).filter(Boolean).map(q => q[1])[0]; if (!t) return ''; const m = String(t).match(/^(\d{4})-?(\d\d)-?(\d\d)/), D = m ? new Date(Date.UTC(m[1], m[2] - 1, m[3])) : new Date(+t); return D.getUTCFullYear() > 1970 && D.getUTCFullYear() < 1995 ? `The photo in the middle of the screen was taken on ${D.toLocaleDateString('en-US', { timeZone: 'UTC', year: 'numeric', month: 'long', day: 'numeric' })}.` : '';
   };
-  const stops = new Map(), stop = e => { let s = stops.get(e.i); if (!s) stops.set(e.i, s = sort(e)); return s; }, sort = e => ({ np: !!(e.np || e.pl), plain: !!e.pl, // np: its owner’s rules don’t clearly allow a printed copy
+  const stops = new Map(), stop = e => { let s = stops.get(e.i); if (!s) stops.set(e.i, s = sort(e)); return s; }, sort = e => ({ np: !!(e.np || e.pl && !e.own), plain: !!e.pl && !e.own, // np: its owner’s rules don’t clearly allow a printed copy
    
     key: 'x-' + e.i, it: e, kind: e.k ? 'plan' : 'photo', year: e.y, name: e.n, say: e.s, from: e.w, credit: e.c, more: e.o, link: e.h, fire: !!e.b, less: e.d, near: e.q ? e.z : e.mz ? e.mz - fine.zoomOffset : 0, /* mz: its server has nothing for farther out */ small: e.sm || 0, wide: (w => w < 99 ? w : 0)(Math.min(e.a === 't' && !e.q && e.x <= 13 ? e.x : 99, e.wz ? e.wz - 1.3 : 99)), // wide: a map of a whole region, either coarse or far off, that is not worth a place on the bar when we are close
     look: e.l, flown: e.fly && flown(e),
-    cut: e.a !== 't' && e.u, map: e.a === 'm', grid: e.G, bands: e.B, paint: e.R, rule: e.r, layers: e.m, get tiles() { return e.a === 't' ? address(e) : null; }, max: e.x, make: () => make(e),
+    cut: e.a !== 't' && e.u, map: e.a === 'm', grid: e.G, bands: e.B, paint: e.R, rule: e.r, layers: e.m, get tiles() { return e.a === 't' ? address(e) : null; }, max: e.x, own: e.own ? [mine(e), e.own] : null, make: () => make(e),
     ...(e.q && { draw: async (b, W, H, { grab }) => { const c = document.createElement('canvas'), g = c.getContext('2d'), px = W / (b[2] - b[0]), z = Math.max(14, Math.min(18, Math.round(Math.log2(2 * M * px / 512) + .3))); c.width = W; c.height = H; const q = parts(await set(e), b, px, z), im = await Promise.all(q.map(c => grab(c.u))); q.forEach((c, i) => lay(g, c, im[i], b, px)); return c; } }),
     ...(e.A && town && { town: () => grounds(e), draw: async (b, W, H, { job }) => town.draw(await grounds(e), b, W, H, job.who) }),
   });
@@ -106,7 +111,7 @@
   kit.soon = (lat, lon) => { const k = square(lat, lon), q = k && list(k); return q && !q.l && !q.lost ? q.come : null; }; // asks for the list of a spot ahead of time. A promise that it is here, or null if it is already or if it didn't come
   return { due: (lat, lon) => { const k = square(lat, lon); return !!k && !lists.get(k)?.l; }, at(lat, lon) {
     const out = [], k = square(lat, lon), q = k && list(k), mid = map._loaded && map.getCenter(), own = mid && Math.abs(mid.lat - lat) + Math.abs(mid.lng - lon) < .1, here = !k ? [] : q.l ? Object.keys(BOX).flatMap(s => q.l[s] && inBox(s, lon, lat) ? found(q.l[s], lon, lat, q) : []) : own ? last.filter(e => over({ v: e.v }, lon, lat)) : []; if (q && !q.l) q.now = true; else if (own) last = here;
-    for (const e of inBox('us', lon, lat) && !Object.keys(BOX).some(s => s !== 'us' && inBox(s, lon, lat)) ? here.concat(US) : here) { const s = stop(e); s.check = e.p ? () => look(e, lat, lon) : null; out.push(s); }
+    for (const e of inBox('us', lon, lat) && !Object.keys(BOX).some(s => s !== 'us' && inBox(s, lon, lat)) ? here.concat(US) : here) { const s = stop(e); s.check = e.p ? list => look(e, lat, lon) ?? (list && dumb.get((e.u || '').split('/')[2]) ? false : null) : null; out.push(s); }
     // the same photos from two servers (the state's copy and a federal one) are one year, not two: the one that is known to be here and is sharper stays
     const one = new Map(), rank = s => (s.check || s.it.i === 'us-nhap' ? 100 : 0) - (s.it.x || 0); for (const s of out) { const k = `${s.kind} ${s.name || s.year} ${s.say}`, o = one.get(k); if (!o) { one.set(k, s); continue; } const [a, b] = rank(s) < rank(o) ? [s, o] : [o, s]; one.set(k, a.check && a.check() === false ? b : a); }
     return [...one.values()]; } };
