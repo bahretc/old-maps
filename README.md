@@ -2,7 +2,7 @@
 
 Old government maps of any spot in the lower 48 states, lined up with today. Drag the bar to go through the years.
 
-**This is a rough test page.** It draws straight from free public map servers. There are no accounts and no ads, and it doesn't record what you do. Your phone keeps a copy of the page and of maps you looked at lately, so it opens fast, even without a signal.
+**This is a rough test page.** Nearly all of its maps and photos come straight from free public map servers. There are no accounts and no ads, and it doesn't record what you do. Your phone keeps a copy of the page and of maps you looked at lately, so it opens fast, even without a signal.
 
 It has the most for ten states and Washington, DC: North Carolina, Virginia, Maryland, Pennsylvania, New York, South Carolina, Georgia, Florida, Texas and California. There the government maps come with old photos from the air, town and fire insurance maps, and history places.
 
@@ -24,6 +24,7 @@ The page is hosted on GitHub Pages. GitHub, like most web hosts, logs the IP add
 - **Old maps and place names:** US Geological Survey.
 - **Street names, addresses and towns:** US Census Bureau. This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau.
 - **Photos:** USGS and USDA, NC OneMap, the North Carolina Department of Transportation, VGIN, Florida DEP, the University of South Florida, New York State ITS Geospatial Services, MD iMAP, the SC Revenue and Fiscal Affairs Office, the Georgia GIS Clearinghouse, Penn State University Libraries, PEMA and PASDA, TxGIO, and the DC Office of the Chief Technology Officer and the City of New York (both [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), cropped and resized).
+- **Old coast maps of Southern California, 1851 to 1889:** US Coast Survey, courtesy of the National Oceanic and Atmospheric Administration. Lined up by the San Francisco Estuary Institute and the Center for Geographic Studies at California State University, Northridge, and shared at [caltsheets.org](https://www.caltsheets.org/socal/). The page keeps its own copies of these 42 maps, trimmed to the edge of the paper.
 - **More old maps and photos:** county, city, state, university and library servers, the New York Public Library's atlases (lined up by the library and its volunteers, drawn by Allmaps), OldInsuranceMaps.net and others. Each one is credited next to its year and on [the sources page](https://bahretc.github.io/old-maps/sources.html), with its terms. Some allow free, non-commercial use only.
 - **History places** (the History switch: the same ten states and Washington, DC, plus battlefields and national historic trails everywhere): state marker programs and preservation offices, the National Register of Historic Places, the Library of Congress, USGS, NOAA, and many counties, cities and libraries, all named on the sources page. Virginia's roadside signs are read live from the state's own server each time.
 - **What's gone:** the places in those same lists that are gone, or that the government's list of names calls "historical", plus old post offices (Cameron Blevins and Richard W. Helbock's data on US post offices).

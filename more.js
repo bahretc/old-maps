@@ -1,5 +1,5 @@
 // More years, from counties, cities, universities and libraries: their own aerial photos, and town maps that were drawn for fire insurance.
-// The lists are in more/, one per state, and cut into small squares of the earth in more/at/. Who made what is on sources.html. Nothing is copied: the pictures come straight from each office.
+// The lists are in more/, one per state, and cut into small squares of the earth in more/at/. Who made what is on sources.html. The pictures come straight from each office; only the 42 old coast maps of Southern California are copies, in more/coast/.
 (window.YEARS ||= []).push(kit => {
   const { L, map, file, Tiles, Cut, Squares, cutUrl, fine, M, within, changed } = kit, town = typeof Town === 'function' ? Town(kit) : null; // town.js: old maps that the phone lines up itself
   // rough boxes of the states, in the order they are looked at. us: the whole country, last

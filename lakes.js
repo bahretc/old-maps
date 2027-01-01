@@ -15,7 +15,7 @@
     const b = map.getBounds(), wide = 256 * 2 ** map.getZoom() / 360, near = year === null ? [] : ix.filter(k => k[2] > year && k[3] < b.getEast() && k[5] > b.getWest() && k[4] < b.getNorth() && k[6] > b.getSouth() && Math.max(k[5] - k[3], k[6] - k[4]) * wide > 40);
     many = Math.max(12, near.length * 2); const seen = (await Promise.all(near.map(async k => { try { const P = await get(k[0]); return touches(P, b) ? [k, P] : null; } catch { return null; } }))).filter(Boolean); if (my !== job) return;
     const was = sw.hidden; sw.hidden = !seen.length; sw.setAttribute('aria-pressed', on); lines.forEach((g, id) => { if (!on || !seen.some(([k]) => k[0] === id)) { g.remove(); lines.delete(id); } }); if (on) seen.forEach(([k, P]) => { if (!lines.has(k[0])) lines.set(k[0], line(P).addTo(map)); });
-    const n = seen.map(([k]) => k[1]).filter(Boolean).slice(0, 2).join(' and '); if (seen.length && on && (was || n !== named)) hear(`The dashed line is today’s shore${n ? ` of ${n}` : ''}.`); named = seen.length ? n : ''; if (was !== sw.hidden) kit.fit();
+    const n = seen.map(([k]) => k[1]).filter(Boolean).slice(0, 2).join(' and '); if (seen.length && on && (was || n !== named)) hear(`The dashed line is today’s shore${n ? ` of ${n}` : ''}.`, true); named = seen.length ? n : ''; if (was !== sw.hidden) kit.fit();
   };
   const soon = () => { clearTimeout(wait); wait = setTimeout(draw, 60); };
   watch.push(s => { const y = !s || s.kind === 'today' || s.bare ? null : Math.max(s.year, s.sheet?.rev || 0); if (y !== year) { year = y; soon(); } });

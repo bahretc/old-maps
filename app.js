@@ -1,4 +1,4 @@
-// Old maps of where you are. The page draws straight from free government map servers; it has no server, account, ads or tracking of its own.
+// Old maps of where you are. Nearly all of it is drawn straight from free government map servers; it has no server, account, ads or tracking of its own.
 (() => {
   const $ = q => document.querySelector(q), $$ = q => [...document.querySelectorAll(q)], el = (tag, text, cls) => { const e = document.createElement(tag); if (text) e.textContent = text; if (cls) e.className = cls; return e; };
   const RATIO = Math.min(2, Math.max(1, window.devicePixelRatio || 1)), CALM = matchMedia('(prefers-reduced-motion: reduce)').matches, NOW = new Date().getFullYear();
@@ -415,7 +415,7 @@
   };
 
   // --- small things on screen ----------------------------------------------------------------------------------------------
-  let spoke = 0, lines = []; const hear = t => { lines.push(t); clearTimeout(spoke); $('#hear').textContent = ''; spoke = setTimeout(() => { $('#hear').textContent = lines.join(' '); lines = []; spoke = setTimeout(() => { $('#hear').textContent = ''; }, 15000); }, 120); }; // emptied first, so the same words are spoken again
+  let spoke = 0, lines = []; const hear = (t, after) => { const box = $('#hear'); /* after: it comes by itself, so it waits its turn and doesn't cut off what is being read out */ if (after && !lines.length && box.textContent) { box.append(el('span', ' ' + t)); clearTimeout(spoke); spoke = setTimeout(() => { box.textContent = ''; }, 15000); return; } lines.push(t); clearTimeout(spoke); box.textContent = ''; spoke = setTimeout(() => { $('#hear').textContent = lines.join(' '); lines = []; spoke = setTimeout(() => { $('#hear').textContent = ''; }, 15000); }, 120); }; // emptied first, so the same words are spoken again
   // a photo with holes says so: how much of the view is see-through, read from the pictures on screen. Worked out once for each view
   const holed = l => {
     const R = $('#map').getBoundingClientRect(), T = parts(l).flatMap(p => [...(p.getContainer?.()?.querySelectorAll('img, canvas') || [])]).filter(t => t.tagName === 'CANVAS' ? t.width : t.complete && t.naturalWidth), k = [map.getZoom(), map.getCenter(), T.length].join(); if (l.holeKey === k || !T.length || !R.width) return l.holed; l.holeKey = k;

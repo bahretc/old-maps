@@ -54,7 +54,7 @@
   const look = async () => {
     const p = kit.pin(); if (p && !W) try { const d = await file('built/where.json'); for (const k in d) d[k] = d[k].map(outline); W = d; } catch { return; }
     const q = kit.pin(), at = q ? `${q.la},${q.lo}` : ''; if (mine && at !== asked) shut(); // far out, a tap is too rough to say which house was meant
-    const on = !!q && !!W && (q.held || map.getZoom() >= 14.5) && !!area(q), was = !b.hidden; if (on === was) return; b.hidden = !on; fit(); if (on) hear('When was this built? There is a button for this spot.');
+    const on = !!q && !!W && (q.held || map.getZoom() >= 14.5) && !!area(q), was = !b.hidden; if (on === was) return; b.hidden = !on; fit(); if (on) hear('When was this built? There is a button for this spot.', true);
   };
   const NOW = new Date().getFullYear(), url = (u, o) => `${u}/query?${new URLSearchParams({ f: 'json', returnGeometry: false, ...o })}`;
   const read = async u => { for (let i = 1; ; i++) try { return await kit.answer(u, 9000 * i); } catch (x) { if (i > 1) throw x; await new Promise(k => setTimeout(k, 900)); } };

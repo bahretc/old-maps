@@ -1,13 +1,13 @@
 // Keeps this page on the phone after the first visit, so it opens at once, also without a signal. It only looks after the page's own files: map pictures come straight from their servers.
 // Every upload has its own version with its own two shelves: PAGE holds what every visit needs, LIST holds the lists (what maps there are, history, roads) as they are used. Nothing on them changes within a version.
-const V = 'f8923a7a99', PAGE = 'page-' + V, LIST = 'list-' + V, HOME = new URL('./', location).href, FIRST = ["./","fast/core-a9c2c79bd3.js","fast/later-fb188c8ac4.js","fast/game-1981cf7a51.js","open/nc-bushnell.webp","font/overpass-1.woff2","icon.svg","app.webmanifest","icon-192.png"], SKIP = /\/(guess\/.*\.(webp|avif|jpg)|icon-512|icon-mask|page\.html|sw\.js|README)/, MOST = 700;
+const V = '04165ae76e', PAGE = 'page-' + V, LIST = 'list-' + V, HOME = new URL('./', location).href, FIRST = ["./","fast/core-ea87b33cd6.js","fast/later-791af6f5bd.js","fast/game-1981cf7a51.js","open/nc-bushnell.webp","font/overpass-1.woff2","icon.svg","app.webmanifest","icon-192.png"], SKIP = /\/(guess\/.*\.(webp|avif|jpg)|icon-512|icon-mask|page\.html|sw\.js|README)/, MOST = 700;
 const page = q => q.mode === 'navigate' && ((q.url.split('#')[0] === HOME) || q.url.startsWith(HOME + 'index.html') || q.url.startsWith(HOME + '?'));
 addEventListener('install', e => {
   // where the browser can, requests to other servers don't pass through here at all
   try { e.addRoutes?.([{ condition: { not: { urlPattern: HOME + '*' } }, source: 'network' }]).catch(() => {}); } catch {}
   e.waitUntil((async () => {
     const c = await caches.open(PAGE);
-    await Promise.all(FIRST.map(async u => { const r = await fetch(u, { cache: 'no-cache' }); if (!r.ok) throw Error(u); if (u === './' && !(await r.clone().text()).includes('core-a9c2c79bd3.js')) throw Error('the page and this file are from different uploads, try again later'); await c.put(new URL(u, HOME).href, r); }));
+    await Promise.all(FIRST.map(async u => { const r = await fetch(u, { cache: 'no-cache' }); if (!r.ok) throw Error(u); if (u === './' && !(await r.clone().text()).includes('core-ea87b33cd6.js')) throw Error('the page and this file are from different uploads, try again later'); await c.put(new URL(u, HOME).href, r); }));
   })());
 });
 addEventListener('activate', e => e.waitUntil((async () => { for (const k of await caches.keys()) if (/^(page|list)-/.test(k) && k !== PAGE && k !== LIST) await caches.delete(k); await clients.claim(); })()));
