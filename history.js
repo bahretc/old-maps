@@ -1,5 +1,6 @@
 // History on top of the map: roadside signs and the real places they are about, battlefields, trails, wrecks, and buildings that are gone.
 // The lists are in hist/, cut into small squares, and only the squares on screen are fetched. Who made which list is on sources.html.
+// split_hist.py keeps them light: what a symbol and its row in the list need comes first, and the long parts (words, links, outlines) come in pieces when something is opened or a line is drawn.
 (window.EXTRAS ||= []).push(kit => {
   const { $, el, map, L, file, hear, tell, hush, card, shut, every, go, CALM } = kit, NM = 5280;
   const sw = $('#hist'), gw = $('#gone'), more = $('#near'), D = $('#facts');
@@ -24,11 +25,19 @@
   // --- the lists ----------------------------------------------------------------------------------------------------------------
   let on = false, only = false, group = 'all', part = 'all', job = 0, src = [], late = 0, here = [], sel = null, count = 0;
   const got = new Map(), get = k => { if (!got.has(k)) { const p = file(`hist/${k}.json`); got.set(k, p); p.catch(() => got.delete(k)); } return got.get(k); };
+  // W: the number of the piece that has the rest of an entry. pieces: what is not here yet. full: fetches the rest and puts it in
+  const pieces = new WeakMap(), renewed = new Set(), full = it => { const p = pieces.get(it); return p ? p.got ||= file(`hist/w/${p.k}_${p.n}.json`).then(d => {
+    if (p.z && d[p.all.length] !== p.z) { if (!renewed.has(p.k)) { renewed.add(p.k); got.delete(p.k); got.delete('light ' + p.k); draw(); } throw Error('from a newer list'); } // the lists were made anew while the page was open: get the list again, or a place would show the words of another one
+    p.all.forEach((q, i) => { Object.assign(q, d[i]); pieces.delete(q); });
+  }).catch(e => { p.got = null; throw e; }) : Promise.resolve(); };
+  const later = (k, L) => { const by = {}; for (const it of L) if (it.W !== undefined) { const p = by[it.W] ||= { k, n: it.W, z: it.Z, all: [], got: null }; p.all.push(it); pieces.set(it, p); } return L; }, light = k => { const key = 'light ' + k; if (!got.has(key)) { const p = get(k).then(L => later(k, L)); got.set(key, p); p.catch(() => got.delete(key)); } return got.get(key); };
+  // the squares that have a list come as short text: the column farthest west, then for each row its number and how many without a list, how many with one, in turn
+  const unpack = t => { const [west, ...rows] = t.split(' '), out = new Set(); for (const r of rows) { const [i, ...n] = r.split(',').map(Number); let j = +west; n.forEach((v, k) => { if (k % 2) for (let e = j + v; j < e; j++) out.add(`${i}_${j}`); else j += v; }); } return out; };
   const ring = a => { const out = []; let x = 0, y = 0; for (let i = 0; i < a.length; i += 2) out.push([(y += a[i + 1]) / 5e4, (x += a[i]) / 5e4]); return out; };
   const squares = (b, n) => { const out = []; for (let i = Math.floor(b.getSouth() * n); i <= Math.floor(b.getNorth() * n); i++) for (let j = Math.floor(b.getWest() * n); j <= Math.floor(b.getEast() * n); j++) out.push(`${i}_${j}`); return out; };
   const STATE = { nc: [-84.4, 33.7, -75.3, 36.7], va: [-83.8, 36.4, -75.1, 39.6], dc: [-77.2, 38.75, -76.85, 39.05], ca: [-124.6, 32.4, -114, 42.1], fl: [-87.8, 24.3, -79.8, 31.1], ny: [-79.8, 40.45, -71.8, 45.05], md: [-79.5, 37.85, -74.95, 39.75], sc: [-83.4, 32, -78.5, 35.25], ga: [-85.65, 30.3, -80.75, 35.05], pa: [-80.55, 39.7, -74.65, 42.3], tx: [-106.7, 25.8, -93.45, 36.55] };
   // signs the page reads from the office's own map, a square of one degree at a time, because their words may not be copied. What we worked out ourselves (where the real place is) comes from our own file
-  const ask = async u => { const c = new AbortController(), t = setTimeout(() => c.abort(), 20000); try { const r = await fetch(u, { signal: c.signal }), d = r.ok ? await r.json() : null; if (!d || d.error) throw Error('no answer'); return d; } finally { clearTimeout(t); } };
+  const ask = u => kit.answer(u, 20000);
   const live = (st, q, k) => {
     const key = `live ${st} ${k}`; if (got.has(key)) return got.get(key); const [i, j] = k.split('_').map(Number), [id, name, no, words] = q.f;
     const p = Promise.all([get(st), ask(`${q.u}/query?where=1%3D1&geometry=${j},${i},${j + 1},${i + 1}&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outSR=4326&outFields=${id},${name},${no}&geometryPrecision=5&f=json`)]).then(([own, d]) => d.features.filter(f => f.geometry && Math.floor(f.geometry.y) === i && Math.floor(f.geometry.x) === j && own[f.attributes[id]]?.x !== 0)
@@ -36,15 +45,15 @@
     got.set(key, p); p.catch(() => got.delete(key)); return p;
   };
   const load = async b => {
-    const [c, s] = await Promise.all([get('cells'), get('src')]); src = s; if (!c.has) c.has = { m: new Set(c.m), r: new Set(c.r) };
+    get('src').catch(() => {}); const c = await get('index'); if (!c.has) c.has = { m: unpack(c.m), r: unpack(c.r) };
     const want = squares(b, 1).filter(k => c.has.m.has(k)).map(k => 'm/' + k); if (map.getZoom() >= 12.5) { const near = squares(b, 8); want.push(...near.filter(k => c.has.r.has(k)).map(k => 'r/' + k)); if (c.q && near.some(k => c.q[k])) squares(b, 32).forEach(k => { const [i, j] = k.split('_').map(Number), a = Math.floor(i / 4), o = Math.floor(j / 4), big = `${a}_${o}`, q = `${i - a * 4}${j - o * 4}`; if (c.q[big]?.includes(q)) want.push(`r/${big}_${q}`); }); }
     const lines = c.l.filter(k => { const q = STATE[k]; return q && b.getWest() < q[2] && b.getEast() > q[0] && b.getSouth() < q[3] && b.getNorth() > q[1]; }).map(k => 'l/' + k);
     const asked = Object.entries(c.live || {}).filter(([k]) => { const q = STATE[k]; return b.getWest() < q[2] && b.getEast() > q[0] && b.getSouth() < q[3] && b.getNorth() > q[1]; }).flatMap(([k, q]) => squares(b, 1).filter(s => { const [i, j] = s.split('_').map(Number), t = STATE[k]; return j < t[2] && j + 1 > t[0] && i < t[3] && i + 1 > t[1]; }).map(s => live(k, q, s)));
-    let bad = 0; const all = (await Promise.all([...[...want, ...lines].map(get), ...asked].map(p => p.catch(() => { bad++; return []; })))).flat(); return { all, bad };
+    let bad = 0; const all = (await Promise.all([...[...want, ...lines].map(light), ...asked].map(p => p.catch(() => { bad++; return []; })))).flat(); return { all, bad };
   };
 
   // --- on the map ---------------------------------------------------------------------------------------------------------------
-  let extra = null; const marks = new Map(), drawn = new Map(), GAP = 50; // GAP: symbols keep this far apart, so each can be tapped. The ones without room show up when zoomed in, and are in the list
+  let extra = null, ways = [], asking = 0, ahead = 0; const marks = new Map(), drawn = new Map(), GAP = 50; // GAP: symbols keep this far apart, so each can be tapped. The ones without room show up when zoomed in, and are in the list
   const icon = it => L.divIcon({ className: 'fact' + (it === sel ? ' sel' : ''), html: art(it), iconSize: [44, 44], iconAnchor: [22, 22] });
   const line = (it, slim) => {
     const area = it.A, g = L.layerGroup(), P = it.l.map(ring), o = { pane: 'lines', interactive: false, lineCap: 'butt', lineJoin: 'round' };
@@ -53,7 +62,7 @@
     g.addLayer(L.polyline(P, { ...o, color: '#fff', weight: slim ? 5 : it.k === 'rail' ? 12 : 8, opacity: .85 })); if (it.k === 'rail') g.addLayer(L.polyline(P, { ...o, color: '#111', weight: slim ? 1.5 : 2 })); g.addLayer(L.polyline(P, { ...o, color: '#111', weight: slim ? dash[1] / 2 + .5 : dash[1], dashArray: slim && it.k === 'rail' ? '2 12' : dash[0] })); g.slim = slim;
     const tap = L.polyline(P, { pane: 'lines', color: '#000', opacity: 0, weight: 28, bubblingMouseEvents: false }); tap.on('click', e => open(it, e.latlng)); g.addLayer(tap); return g;
   };
-  const meets = (it, b) => it.v && it.v[0] < b.getEast() && it.v[2] > b.getWest() && it.v[1] < b.getNorth() && it.v[3] > b.getSouth();
+  const hidden = (it, z) => !!it.f && z > it.f, meets = (it, b) => it.v && it.v[0] < b.getEast() && it.v[2] > b.getWest() && it.v[1] < b.getNorth() && it.v[3] > b.getSouth();
   const clear = () => { marks.forEach(m => m.remove()); marks.clear(); drawn.forEach(g => g.remove()); drawn.clear(); here = []; };
   const draw = async say => {
     const my = ++job; if (!on) { clear(); return; } if (!map._loaded) return; // remembered as on: the first move of the map draws it
@@ -63,11 +72,19 @@
     dots.sort((p, q) => (q === sel) - (p === sel) || (p.o1 || 2) - (q.o1 || 2)); // the one picked always has a place, then signs, then the rest
     for (const it of dots) { const p = map.project(it.a, z), i = Math.floor(p.x / GAP), j = Math.floor(p.y / GAP); let free = true; for (let a = -1; a < 2 && free; a++) for (let c = -1; c < 2 && free; c++) for (const q of spots.get(`${i + a}_${j + c}`) || []) if (Math.abs(q.x - p.x) < GAP && Math.abs(q.y - p.y) < GAP) { free = false; break; } if (!free) continue; const k = `${i}_${j}`; spots.has(k) ? spots.get(k).push(p) : spots.set(k, [p]); if (b.contains(it.a)) put.add(it); }
     marks.forEach((m, it) => { if (!put.has(it)) { m.remove(); marks.delete(it); } }); put.forEach(it => { if (!marks.has(it)) { const m = L.marker(it.a, { icon: icon(it), pane: 'facts', keyboard: false, riseOnHover: true }).addTo(map); m.on('click', () => open(it)); marks.set(it, m); } });
-    const wide = 256 * 2 ** z / 360, ways = all.filter(it => it.l && !it.e && meets(it, b) && !(it.h && z < it.h) && Math.max(it.v[2] - it.v[0], it.v[3] - it.v[1]) * wide > 14); /* e: an outline that shows only when its place is opened. A line smaller than a symbol says nothing */ const slim = ways.reduce((n, it) => n + (it.A ? 0 : it.l.length), 0) > 12; drawn.forEach((g, it) => { if (!ways.includes(it) || !it.A && g.slim !== slim || it.f && z > it.f) { g.remove(); drawn.delete(it); } }); ways.forEach(it => { if (!drawn.has(it) && !(it.f && z > it.f)) drawn.set(it, line(it, slim).addTo(map)); });
-    const lines = new Map(); ways.filter(it => !it.a || !view.contains(it.a)).filter(it => !(it.f && z > it.f)).forEach(it => { const k = it.s + it.t; if (!lines.has(k)) lines.set(k, it); }); here = [...dots.filter(it => view.contains(it.a)), ...lines.values()]; count = here.length; more.hidden = false; more.textContent = count ? `List (${count})` : 'List';
-    if (r.bad) tell('Part of the history places didn’t load.', 'Try again', () => draw(true), 0); if (say && only && z < 12.5) tell('Zoom in to see what’s gone.', 'Zoom in', () => map.setZoom(14), 9000); else if (say) hear(count ? `${count} ${only ? 'gone' : 'history'} ${count === 1 ? 'place' : 'places'} on this map. The List button above goes through them.` : only ? 'Nothing on the lists here. Zoom out or move the map.' : 'No history places in view. Zoom out or move the map.'); if (D.open) rows();
-    if (sel?.l && !sel.e && !sel.a && extra) { extra.remove(); extra = bold(sel).addTo(map); } // pieces that came into view
+    const wide = 256 * 2 ** z / 360, own = all.filter(it => (it.L || it.l) && !it.e && meets(it, b) && !(it.h && z < it.h) && Math.max(it.v[2] - it.v[0], it.v[3] - it.v[1]) * wide > 14); ways = own; /* e: an outline that shows only when its place is opened. A line smaller than a symbol says nothing */ const slim = own.reduce((n, it) => n + (it.A ? 0 : it.L || it.l.length), 0) > 12, shown = own.filter(it => !hidden(it, z)), lay = () => shown.forEach(it => { if (!drawn.has(it) && it.l) drawn.set(it, line(it, slim).addTo(map)); }); drawn.forEach((g, it) => { if (!shown.includes(it) || !it.A && g.slim !== slim) { g.remove(); drawn.delete(it); } }); lay();
+    const lines = new Map(); shown.filter(it => !it.a || !view.contains(it.a)).forEach(it => { const k = it.s + it.t; if (!lines.has(k)) lines.set(k, it); }); here = [...dots.filter(it => view.contains(it.a)), ...lines.values()]; count = here.length; more.hidden = false; more.textContent = count ? `List (${count})` : 'List';
+    const gap = () => tell('Part of the history places didn’t load.', 'Try again', () => draw(true), 0); if (r.bad) gap(); if (say && only && z < 12.5) tell('Zoom in to see what’s gone.', 'Zoom in', () => map.setZoom(14), 9000); else if (say) hear(count ? `${count} ${only ? 'gone' : 'history'} ${count === 1 ? 'place' : 'places'} on this map. The List button above goes through them.` : only ? 'Nothing on the lists here. Zoom out or move the map.' : 'No history places in view. Zoom out or move the map.'); if (D.open) rows();
+    // what the symbols don't need comes after them: the names of the sources and the courses of the lines
+    Promise.allSettled([get('src').then(s => { if (src === s) return; src = s; if (!D.open) return; const at = [...D.querySelectorAll('button')].indexOf(document.activeElement); rows(); D.querySelectorAll('button')[at]?.focus(); }), ...shown.map(full)]).then(rest => {
+      if (my !== job) return; lay(); if (!r.bad && rest.some(q => q.status === 'rejected')) gap();
+      if (sel?.l && !sel.e && !sel.a && extra) { extra.remove(); extra = bold(sel).addTo(map); } // pieces that came into view
+      clearTimeout(ahead); ahead = setTimeout(early, 1200);
+    });
   };
+
+  // the words of what is on screen, so that a tap opens at once: the three pieces that most symbols need, those in the middle first
+  const early = () => { if (!on || navigator.connection?.saveData) return; const n = new Map(), s = map.getSize(), c = s.divideBy(2); marks.forEach((m, it) => { const p = pieces.get(it), q = p && map.latLngToContainerPoint(it.a); if (p && q.x > 0 && q.y > 0 && q.x < s.x && q.y < s.y) n.set(p, (n.get(p) || 0) + 1 / (.1 + q.distanceTo(c) / s.x)); }); [...n].sort((p, q) => q[1] - p[1]).slice(0, 3).forEach(([p]) => full(p.all[0]).catch(() => {})); };
 
   // --- how far, and which way ------------------------------------------------------------------------------------------------------
   const DIR = ['N', 'NNE', 'NE', 'ENE', 'E', 'ESE', 'SE', 'SSE', 'S', 'SSW', 'SW', 'WSW', 'W', 'WNW', 'NW', 'NNW'], WORD = { N: 'north', NE: 'northeast', E: 'east', SE: 'southeast', S: 'south', SW: 'southwest', W: 'west', NW: 'northwest' }, way = d => WORD[d] || (d ? `${WORD[d[0]]}-${WORD[d.slice(1)]}` : '');
@@ -102,7 +119,7 @@
     both(it.a, R.exact ? R.at : off(R.at, R.r * 3.2808, it.at.d)); back.focus({ preventScroll: true });
   };
   // a line picked from the list or by a tap: drawn bold and solid, and its point closest to the middle of the map is the spot
-  const kin = it => [it, ...[...drawn.keys()].filter(q => q !== it && q.l && !q.e && q.s === it.s && q.t === it.t)]; // the lists cut one railroad or trail into many pieces
+  const like = it => ways.filter(q => q !== it && !hidden(q, map.getZoom()) && q.s === it.s && q.t === it.t), kin = it => [it, ...like(it).filter(q => q.l)]; // the lists cut one railroad or trail into many pieces
   const bold = it => { const g = L.layerGroup(), K = kin(it); [['#fff', 13], ['#111', 7]].forEach(([color, weight]) => K.forEach(q => g.addLayer((q.A ? L.polygon : L.polyline)(q.l.map(ring), { pane: 'lines', interactive: false, lineJoin: 'round', fill: false, color, weight, opacity: 1 })))); return g; };
   const nearest = (it, at) => { const k = Math.cos(at[0] * Math.PI / 180); let best = at, d = 1e9; kin(it).flatMap(q => q.l.map(ring)).forEach(P => P.forEach((b, i) => { const a = P[i - 1] || b, x = (b[1] - a[1]) * k, y = b[0] - a[0], q = x * x + y * y, t = q ? Math.max(0, Math.min(1, ((at[1] - a[1]) * k * x + (at[0] - a[0]) * y) / q)) : 0, p = [a[0] + t * y, a[1] + t * (b[1] - a[1])], e = Math.hypot((p[1] - at[1]) * k, p[0] - at[0]); if (e < d) { d = e; best = p; } })); return best; };
   // off to the year that shows it best: the card shrinks, so the map can be seen
@@ -111,7 +128,14 @@
     card(it.t, `${it.a ? 'The symbol marks the spot. ' : ''}Drag the bar to see it in other years.`, false, [row], done); pickOut(it); if (it.l) extra = (it.e ? line(it) : bold(it)).addTo(map);
     go(y, () => aim(spot, Math.max(map.getZoom(), 15))); back.focus({ preventScroll: true });
   };
+  let wait = 0; const waited = () => { clearTimeout(wait); if ($('#say').textContent === 'Loading…') hush(); };
   const open = async (it, at, keys) => {
+    const my = ++asking, miss = [it, ...(it.L && !it.a ? like(it) : [])].filter(q => pieces.has(q)); waited();
+    if (miss.length || !src.length) { // its words are still to come. Whoever has closed the card, switched History off or gone elsewhere meanwhile is left alone
+      const seen = map.getBounds(); let ok = true; pickOut(it); wait = setTimeout(() => tell('Loading…', '', null, 0), 700); try { [src] = await Promise.all([get('src'), ...miss.map(full)]); } catch { ok = false; }
+      if (my !== asking) return; waited(); if (!on || sel !== it || !map.getBounds().intersects(seen)) { if (sel === it) pickOut(null); return; }
+      if (!ok) { pickOut(null); tell('Part of the history places didn’t load.', 'Try again', () => open(here.includes(it) ? it : here.find(q => q.t === it.t && `${q.a}` === `${it.a}`) || it, at, keys), 0); return; }
+    }
     wipe(); const S = src[it.s] || {}, P = [], para = (t, c) => { if (!t) return; const p = el('p', t, c); P.push(p); return p; };
     const spot = it.a || (at ? it.l ? nearest(it, [at.lat, at.lng]) : [at.lat, at.lng] : null), R = real(it);
     para(it.n || S.n, 'kind'); const write = p => { const s = brief(it.x); p.textContent = s; if (s === it.x) return; const b = el('button', 'Read all of it', 'all'); b.type = 'button'; b.onclick = () => { p.textContent = it.x; p.tabIndex = -1; p.focus({ preventScroll: true }); b.remove(); kit.fit(); }; p.after(b); };
@@ -130,8 +154,10 @@
     if (it.e) { extra = line(it).addTo(map); const B = L.latLngBounds(it.l.flatMap(ring)); if (!map.getBounds().pad(-.1).contains(B)) both(B.getSouthWest(), B.getNorthEast()); }
     if (keys) $('#card').focus({ preventScroll: true });
     if (spot) { const p = map.latLngToContainerPoint(spot), s = map.getSize(), c = $('#card').offsetHeight; if (keys || p.y > s.y - c - 40 || p.y < 90 || p.x < 20 || p.x > s.x - 20) aim(spot, map.getZoom()); if (!marks.has(it) && it.a) draw();
-      const [la, lo] = it.a ? (R && R.exact ? R.at : it.a) : spot; let y; try { y = best(await every(la, lo), it); } catch {} if (sel !== it || !y) return;
-      see.textContent = it.G || it.M ? `Look for it on the ${y.name || y.year} ${y.kind === 'photo' ? 'photo' : 'map'}` : `Go to the ${y.name || y.year} ${y.kind === 'photo' ? 'photo' : 'map'}`; see.hidden = false; kit.fit(); see.onclick = () => { if (!(extra && R)) { there(it, y, spot, at); return; } $('#card').focus({ preventScroll: true }); see.hidden = true; kit.fit(); go(y, () => aim(R.at, Math.max(map.getZoom(), 15))); }; }
+      const [la, lo] = it.a ? (R && R.exact ? R.at : it.a) : spot; // the list of years for that spot may still be on its way: then the button says what is known, and is put right when it is here
+      let said = '', used = false; const offer = y => { const t = `${y.kind} ${y.year} ${y.name || ''}`; if (t === said) return; said = t; see.textContent = it.G || it.M ? `Look for it on the ${y.name || y.year} ${y.kind === 'photo' ? 'photo' : 'map'}` : `Go to the ${y.name || y.year} ${y.kind === 'photo' ? 'photo' : 'map'}`; see.hidden = false; kit.fit(); see.onclick = () => { used = true; if (!(extra && R)) { there(it, y, spot, at); return; } $('#card').focus({ preventScroll: true }); see.hidden = true; kit.fit(); go(y, () => aim(R.at, Math.max(map.getZoom(), 15))); }; };
+      const late = kit.soon?.(la, lo); for (const again of late ? [0, 1] : [0]) { if (again) await Promise.race([late, new Promise(k => setTimeout(k, 5000))]); let y; try { y = best(await every(la, lo), it); } catch {} if (sel !== it || used || !see.isConnected) return; if (y) offer(y); }
+    }
   };
 
   // --- the list -----------------------------------------------------------------------------------------------------------------
@@ -142,8 +168,8 @@
     if (!out.length) out.push(el('p', (only ? part : group) === 'all' ? 'Nothing in view. Zoom out or move the map.' : 'None of these in view. Zoom out, move the map, or pick Everything.')); else if (L1.length > cap) out.push(el('p', `These are the ${cap} closest to the middle of the map. Zoom in or move the map for the rest.`));
     if (map.getZoom() < 12.5) out.push(el('p', 'Zoom in for old buildings and places that are gone.')); D.querySelector('.body').replaceChildren(...out);
   };
-  more.onclick = () => { rows(); D.showModal(); D.querySelector('.body').scrollTop = 0; };
-  const turn = (v, say, just = false) => { on = v; only = v && just; sw.setAttribute('aria-pressed', v && !just); gw.setAttribute('aria-pressed', only); more.hidden = !v; try { localStorage.setItem('hist', v && !just ? 1 : 0); localStorage.setItem('gone', only ? 1 : 0); } catch {} if (sel) shut(); draw(say); kit.fit(); };
+  more.onclick = () => { early(); rows(); D.showModal(); D.querySelector('.body').scrollTop = 0; };
+  const turn = (v, say, just = false) => { on = v; only = v && just; sw.setAttribute('aria-pressed', v && !just); gw.setAttribute('aria-pressed', only); more.hidden = !v; try { localStorage.setItem('hist', v && !just ? 1 : 0); localStorage.setItem('gone', only ? 1 : 0); } catch {} asking++; waited(); if (sel) { shut(); pickOut(null); } draw(say); kit.fit(); };
   sw.onclick = () => turn(!on || only, true); gw.onclick = () => turn(!only, true, true); map.on('moveend', () => draw()); addEventListener('online', () => draw());
   try { const g = localStorage.getItem('hist-group'); if (GROUPS.some(q => q[0] === g)) group = g; const p = localStorage.getItem('gone-part'); if (GONE.some(q => q[0] === p)) part = p; if (localStorage.getItem('hist') === '1') turn(true); else if (localStorage.getItem('gone') === '1') turn(true, false, true); } catch {}
   return { open, draw, get marks() { return marks; }, get here() { return here; }, get src() { return src; } };

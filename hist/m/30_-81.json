@@ -1,1 +1,1 @@
-[{"i":"us-wrecks:10007","k":"water","t":"Casablanca","a":[30.29203,-80.82131],"s":41,"o1":4},{"i":"us-wrecks:10017","k":"water","t":"Roslyn B. Hudgins","a":[30.37269,-80.8998],"s":41,"o1":4},{"i":"us-wrecks:14915","k":"water","t":"F4D Skyraker Bruno","a":[30.08167,-80.73167],"s":41,"o1":4}]
+[{"k":"water","t":"Casablanca","a":[30.29203,-80.82131],"s":41,"o1":4,"W":0,"Z":"debcbe"},{"k":"water","t":"Roslyn B. Hudgins","a":[30.37269,-80.8998],"s":41,"o1":4,"W":0},{"k":"water","t":"F4D Skyraker Bruno","a":[30.08167,-80.73167],"s":41,"o1":4,"W":0}]

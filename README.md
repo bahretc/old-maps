@@ -2,7 +2,7 @@
 
 Old government maps of any spot in the lower 48 states, lined up with today. Drag the bar to go through the years.
 
-**This is a rough test page.** It draws straight from free public map servers. There are no accounts and no ads, and it doesn't record what you do.
+**This is a rough test page.** It draws straight from free public map servers. There are no accounts and no ads, and it doesn't record what you do. Your phone keeps a copy of the page and of maps you looked at lately, so it opens fast, even without a signal.
 
 It has the most for ten states and Washington, DC: North Carolina, Virginia, Maryland, Pennsylvania, New York, South Carolina, Georgia, Florida, Texas and California. There the government maps come with old photos from the air, town and fire insurance maps, and history places.
 
@@ -35,6 +35,16 @@ The page is hosted on GitHub Pages. GitHub, like most web hosts, logs the IP add
 - **Today's highways:** US Census Bureau roads, with lanes, traffic and bridge years from the Federal Highway Administration.
 - **Moving beach:** the US Geological Survey's National Assessment of Shoreline Change and NOAA. Lighthouse years come mostly from the Lighthouse Directory at the University of North Carolina, the National Park Service and the United States Lighthouse Society. Not for navigation.
 - **Map viewer:** Leaflet, see `lib/LICENSE.txt`. **Lettering:** Overpass, see `font/LICENSE.txt`.
+
+## How the page is put together
+
+There is no server and nothing to install: everything here is plain files.
+
+- `page.html` is the page the way it was written, with every script on its own. Start there if you want to read the code.
+- `index.html` is the same page packed for phones. It shows a ready-made picture of the first spot right away, then loads `fast/core-….js` (what the first map needs) and after that `fast/later-….js` (everything else). The files in `fast` are made from the scripts next to it.
+- `sw.js` keeps the page on the phone. When a new version is up, the page says so and offers to reload.
+- `oldmaps.js` reads the government's map files a small piece at a time, in the background, so the map stays smooth while it works.
+- About, then “Speed on this phone”, shows how fast the page is for you and whether it ever crashed. Those numbers stay on your phone.
 
 ## Accessibility
 

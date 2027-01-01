@@ -273,11 +273,32 @@ function filmCore() {
   return { frame, ground, line, spot, back2, sure, flat, grayOf, reach, room, step, kind, IN };
 }
 
+// A picture file (b), at most so many dots wide or high, as numbers: its colors, or only its brightness (gray). blank(w, h): something to draw on
+async function filmOpen(b, most, gray, blank) {
+  const im = await createImageBitmap(b), q = Math.min(1, most / Math.max(im.width, im.height)), w = Math.round(im.width * q), h = Math.round(im.height * q), c = blank(w, h), g = c.getContext('2d', { willReadFrequently: true });
+  g.drawImage(im, 0, 0, w, h); im.close?.(); const d = g.getImageData(0, 0, w, h).data; c.width = 0; if (!gray) return { d, w, h };
+  const a = new Uint8Array(w * h); for (let k = 0, o = 0; k < a.length; k++, o += 4) a[k] = (d[o] * 77 + d[o + 1] * 151 + d[o + 2] * 28) >> 8; return { a, w, h };
+}
+// The heavy work, one piece after another: getting to know the ground (m.ref), lining a photo up with it, or only laying it flat (m.fit). Pictures come as files, or as numbers where a helper can't open files itself.
+// Runs in a helper, or on the page where none can start. The answer: how the photo lies, and the flat picture
+function filmWork() {
+  const K = filmCore(), G = new Map(), blank = (w, h) => new OffscreenCanvas(w, h), open = async (b, most, gray) => { try { return await filmOpen(b, most, gray, blank); } catch { throw Error('not readable'); } };
+  return async m => {
+    try {
+      G.delete(m.drop); if (m.ref) { const q = m.ref.a ? m.ref : await open(m.ref, 1024, true); G.set(m.key, K.ground({ a: Float32Array.from(q.a), w: q.w, h: q.h }, m.wide / q.w, m.m)); return null; }
+      const file = !m.scan.d, scan = file ? await open(m.scan, 1300) : m.scan, p = m.fit || K.line(K.grayOf(scan), G.get(m.key), m.ft, m.E, m.S); if (!p.sure) return { fit: p }; const r = { ...K.flat(scan, p, 1200), fit: p };
+      if (file) { const c = blank(r.w, r.h); c.getContext('2d').putImageData(new ImageData(r.d, r.w, r.h), 0, 0); r.pic = c.transferToImageBitmap(); delete r.d; } return r;
+    } catch (e) { return { broke: String(e.message || e) }; }
+  };
+}
+if (typeof document === 'undefined') { const go = filmWork(); onmessage = async e => { const r = await go(e.data); postMessage(r, r?.pic ? [r.pic] : r?.d ? [r.d.buffer] : []); }; }
+
 // North Carolina's own aerial photos, 1955 to 1996: about 286,000 single pictures the state's highway department took for its road work.
 // The state lists roughly where each was taken, not how it lies on the ground: it can be a few hundred feet off, turned and stretched a little.
 // So the phone lines each photo up itself. It compares which way roads, field edges and shores run with a 1993 photo that is already in place.
 // Where that doesn't clearly work out, the photo is not shown.
 // film/ holds the list, cut into quarter-degree squares. The photos come straight from the state's map server.
+else { let hurry = !!window.FILMED || /,\d{4}p/.test(location.hash), soon = () => {}; const SRC = document.currentScript?.src || 'film.js'; try { hurry ||= !location.hash && /,\d{4}p/.test(sessionStorage.getItem('spot')); } catch {}
 (window.YEARS ||= []).push(kit => {
   const { L, map, file, M, inside, within, changed, RATIO } = kit, IN = 9.06 * 0.3048, FIT = 'about 40 feet', HOME = 'https://services.arcgis.com/NuWFvHYDMVmmxMeM/ArcGIS/rest/services/';
   const SETS = 'DIL_1950_High MyMED_1950 DIL_1950_Low DIL_1960_High DIL_1960_Medium DIL_1960_Low DIL_1970_High DIL_1970_Medium DIL_1970_Low DIL_1980_High DIL_1980_Medium DIL_1980_Low DIL_1990_1996_High_redue DIL_1990_1996_Medium_redue DIL_1990_1996_Low'.split(' ');
@@ -291,50 +312,58 @@ function filmCore() {
   const C = 0.25, cells = new Map(); let have = null, near = [];
   const open = (k, d) => { const [i, j] = k.split('_').map(Number), by = new Map(); for (const [set, day, ft, gap, roll, a] of d) { let o = 0, x = 0, y = 0, n = 0; const f = ft * (set === 2 ? 0.8 : 1), year = day / 1e4 | 0, l = by.get(year) || by.set(year, []).get(year); for (let q = 0; q < a.length; q += 4) { o += a[q]; x += a[q + 1]; y += a[q + 2]; n += a[q + 3]; const Y = my(j * C + y / 1e5); l.push({ set, day, year, ft: f, o, id: o - gap, roll, n, x: mx(i * C + x / 1e5), y: Y, k: wide(Y), g: f * IN }); } } return by; }; // set 2 was taken on smaller film, 7 inches wide
   const load = (u, set) => { const go = n => file(u).then(d => { set(d); changed(); }, () => setTimeout(go, [4000, 15000, 60000][Math.min(n, 2)], n + 1)); go(0); };
-  const cell = k => { if (!have) { have = new Set(); load('film/list.json', l => { have = new Set(l); have.in = true; }); } if (!have.in || !have.has(k)) return null; if (!cells.has(k)) { cells.set(k, null); load(`film/${k}.json`, d => cells.set(k, open(k, d))); } return cells.get(k); };
+  // which squares there are is asked for once the first picture is in and the phone has a free moment, or at once for a link to a photo, a visit to a place and the game
+  const start = () => { hurry = true; if (!have) { have = new Set(); load('film/list.json', l => { have = new Set(l); have.in = true; }); } }; let asked = false; soon = () => { hurry = true; if (asked) start(); };
+  const cell = k => { if (!have) { if (!hurry && map.over && !map.over.calm) { if (!asked) { asked = true; map.over.quiet(start); } return null; } start(); } if (!have.in || !have.has(k)) return null; if (!cells.has(k)) { cells.set(k, null); load(`film/${k}.json`, d => cells.set(k, open(k, d))); } return cells.get(k); };
   const around = (lat, lon, r = 0.045) => { near = []; for (let i = Math.floor((lon - r) / C); i <= Math.floor((lon + r) / C); i++) for (let j = Math.floor((lat - r) / C); j <= Math.floor((lat + r) / C); j++) { const d = cell(`${i}_${j}`); if (d) near.push(d); } };
 
   // --- getting pictures ------------------------------------------------------------------------------------------------------------
   const nap = ms => new Promise(k => setTimeout(k, ms)), gate = n => { const queue = []; let on = 0; return async go => { if (on >= n) await new Promise(k => queue.push(k)); else on++; try { return await go(); } finally { const k = queue.shift(); if (k) k(); else on--; } }; }, lines = [gate(3), gate(3)]; // three at a time from each server
-  const pixels = (u, most, i) => lines[i](async () => {               // i: 0 one of the state's photos, 1 the ground in 1993 (only its brightness). null: the server has no such picture
+  // i: 0 one of the state's photos, 1 the ground in 1993. A helper opens the file itself, away from the page; where it can't, that is done here. null: the server has no such picture
+  const OFF = (() => { try { return !!new OffscreenCanvas(1, 1).getContext('2d') && typeof OffscreenCanvas.prototype.transferToImageBitmap === 'function'; } catch { return false; } })(), blank = (w, h) => Object.assign(document.createElement('canvas'), { width: w, height: h });
+  const pixels = (u, i) => lines[i](async () => {
     for (let n = 1; ; n++) try {
       const b = await within(15000 * n, signal => fetch(u, { signal }).then(r => r.status === 404 || r.status === 400 ? null : r.ok ? r.blob() : Promise.reject(Error('HTTP ' + r.status)))); if (!b) return null; if (!/^image/.test(b.type)) throw Error('not a picture');
-      const im = await createImageBitmap(b), q = Math.min(1, most / Math.max(im.width, im.height)), c = document.createElement('canvas'), w = c.width = Math.round(im.width * q), h = c.height = Math.round(im.height * q), g = c.getContext('2d', { willReadFrequently: true }); g.drawImage(im, 0, 0, w, h); im.close?.(); const d = g.getImageData(0, 0, w, h).data; c.width = 0; if (i) { const a = new Uint8Array(w * h); for (let k = 0, o = 0; k < a.length; k++, o += 4) a[k] = (d[o] * 77 + d[o + 1] * 151 + d[o + 2] * 28) >> 8; return { a, w, h }; } return { d, w, h };
+      return OFF ? b : await filmOpen(b, i ? 1024 : 1300, !!i, blank);
     } catch (e) { if (n > 2) throw e; await nap(700 * n); }
   });
 
   // --- helpers that do the sums, away from the page so nothing stutters: two where the phone has room for them -------------------------------
-  const crew = [], idle = [], MOST = (navigator.hardwareConcurrency || 2) > 3 && !(navigator.deviceMemory < 4) ? 2 : 1;
+  const crew = [], idle = [], MOST = (navigator.hardwareConcurrency || 2) > 3 && !(navigator.deviceMemory < 4) ? 2 : 1; let own = null, rest = 0;
   const hire = () => {
-    const work = e => { const m = e.data; let r = null; try { G.delete(m.drop); if (m.ref) G.set(m.key, K.ground({ a: Float32Array.from(m.ref.a), w: m.ref.w, h: m.ref.h }, m.rm, m.m)); else { const p = m.fit || K.line(K.grayOf(m.scan), G.get(m.key), m.ft, m.E, m.S); r = p.sure ? { ...K.flat(m.scan, p, 1200), fit: p } : { fit: p }; } } catch (x) { r = { broke: String(x) }; } postMessage(r, r && r.d ? [r.d.buffer] : []); };
-    const h = { w: new Worker(URL.createObjectURL(new Blob([`const K = (${filmCore})(), G = new Map(); onmessage = ${work};`], { type: 'text/javascript' }))), has: [], busy: false, ask: (m, move) => new Promise(k => { h.w.onmessage = e => k(e.data); h.w.onerror = () => k({ broke: 'helper' }); h.w.postMessage(m, move || []); }) }; crew.push(h); return h;
+    const h = { has: [], busy: false, end() { w?.terminate(); } }, page = m => (own ||= filmWork())(m); let w = null, first = true; try { w = new Worker(window.WORKERS?.film || SRC); } catch {}
+    // a helper that never answered couldn't be loaded: then the page does the work
+    h.ask = (m, move) => w ? new Promise(k => { w.onmessage = e => { first = false; k(e.data); }; w.onerror = () => { if (!first) return k({ broke: 'helper' }); w.terminate(); w = null; k(page(m)); }; w.postMessage(m, first ? [] : move || []); }) : page(m); crew.push(h); return h;
   };
+  // the helpers go when there was nothing to do for half a minute, and with them the ground they know. Pictures of a year that is on screen stay
+  const leave = () => { clearTimeout(rest); rest = setTimeout(() => { if (crew.some(h => h.busy)) return leave(); crew.splice(0).forEach(h => h.end()); own = null; if (![...years.values()].some(s => s.shown)) trim(3); else leave(); }, 30000); };
   // g: the ground the helper has to know for this, if any. It keeps the last two
   const sums = async (g, m, move) => {
     let h; for (;;) { const free = crew.filter(h => !h.busy); h = free.find(h => g && h.has.includes(g.key)) || free[0] || (crew.length < MOST && hire()); if (h) break; await new Promise(k => idle.push(k)); } h.busy = true;
-    try { if (g && !h.has.includes(g.key)) { const r = await h.ask({ ref: g.ref, key: g.key, rm: g.rm, m: g.m, drop: h.has.length > 1 ? h.has.shift() : '' }); if (r?.broke) throw Error(r.broke); h.has.push(g.key); } const r = await h.ask({ ...m, key: g?.key }, move); if (!r || r.broke) throw Error(r?.broke || 'no answer'); return r; } finally { h.busy = false; idle.shift()?.(); }
+    try { if (g && !h.has.includes(g.key)) { const r = await h.ask({ ref: g.ref, key: g.key, wide: g.wide, m: g.m, drop: h.has.length > 1 ? h.has.shift() : '' }); if (r?.broke) { forget(g); throw Error('the ground: ' + r.broke); } h.has.push(g.key); } const r = await h.ask({ ...m, key: g?.key }, move); if (!r || r.broke) throw Error(r?.broke || 'no answer'); return r; } finally { h.busy = false; idle.shift()?.(); leave(); }
   };
+  // a file that can't be read is fetched once more, as one that didn't come
+  const work = async (u, go) => { for (let n = 1; ; n++) { const scan = await (n > 1 ? pixels(u, 0) : go.first || pixels(u, 0)); if (!scan) return null; try { return await go(scan, scan.d ? [scan.d.buffer] : []); } catch (e) { if (e.message !== 'not readable' || n > 2) throw e; await nap(700 * n); } } };
 
   // --- lining one photo up -----------------------------------------------------------------------------------------------------------
   // p.fit: how it lies (fit.sure false: no use). p.edge, p.box: the ground it covers, in web map metres. p.pic: the flat picture, kept for the last few only
-  const K = filmCore(), kept = [], grounds = []; let told = 0; const url = p => `${HOME}${SETS[p.set]}/FeatureServer/0/${p.o}/attachments/${p.id}`;
+  const K = filmCore(), kept = [], grounds = [], forget = g => { const i = grounds.indexOf(g); if (i >= 0) grounds.splice(i, 1); }; let told = 0; const url = p => `${HOME}${SETS[p.set]}/FeatureServer/0/${p.o}/attachments/${p.id}`;
   const ground = async p => {                                  // the 1993 photo around it: one piece serves every year of about the same scale
     const kind = K.kind(p.ft), need = K.room(p.ft) * p.k; let g = grounds.find(g => g.kind === kind && Math.abs(g.x - p.x) + need <= g.half && Math.abs(g.y - p.y) + need <= g.half);
     if (!g) {
       const [X, Y] = here(), mid = Math.max(Math.abs(X - p.x), Math.abs(Y - p.y)) < 0.4 * p.g * p.k, half = need + (mid ? 0.4 : 0.05) * p.g * p.k, m = K.step(kind), n = Math.min(1024, Math.round(2 * half / p.k / m)); g = { kind, key: `${kind} ${++told}`, x: mid ? X : p.x, y: mid ? Y : p.y, half, k: p.k, m }; grounds.push(g); while (grounds.length > 6) grounds.shift();
-      g.ready = pixels(`https://services.nconemap.gov/secure/rest/services/Imagery/DOQQ_NC_1993/ImageServer/exportImage?bbox=${[g.x - half, g.y - half, g.x + half, g.y + half].map(v => v.toFixed(1)).join()}&bboxSR=3857&imageSR=3857&size=${n},${n}&format=jpg&f=image`, 1024, 1).then(q => { if (!q) throw Error('no 1993 photo'); g.ref = q; g.rm = 2 * half / p.k / q.w; });
-      g.ready.catch(() => { const i = grounds.indexOf(g); if (i >= 0) grounds.splice(i, 1); });
+      g.ready = pixels(`https://services.nconemap.gov/secure/rest/services/Imagery/DOQQ_NC_1993/ImageServer/exportImage?bbox=${[g.x - half, g.y - half, g.x + half, g.y + half].map(v => v.toFixed(1)).join()}&bboxSR=3857&imageSR=3857&size=${n},${n}&format=jpg&f=image`, 1).then(q => { if (!q) throw Error('no 1993 photo'); g.ref = q; g.wide = 2 * half / p.k; });
+      g.ready.catch(() => forget(g));
     }
     await g.ready; return g;
   };
-  const touch = p => { const i = kept.indexOf(p); if (i >= 0) kept.splice(i, 1); kept.push(p); while (kept.length > 12) { const q = kept.shift(); q.pic.width = 0; q.pic = null; } return p.pic; };
-  const keep = (p, r) => { const c = p.pic = document.createElement('canvas'); c.width = r.w; c.height = r.h; c.getContext('2d').putImageData(new ImageData(r.d, r.w, r.h), 0, 0); return touch(p); };
+  const trim = n => { while (kept.length > n) { const q = kept.shift(); if (q.pic.close) q.pic.close(); else q.pic.width = 0; q.pic = null; } }, touch = p => { const i = kept.indexOf(p); if (i >= 0) kept.splice(i, 1); kept.push(p); trim(12); return p.pic; };
+  const keep = (p, r) => { if (r.pic) p.pic = r.pic; else { p.pic = blank(r.w, r.h); p.pic.getContext('2d').putImageData(new ImageData(r.d, r.w, r.h), 0, 0); } return touch(p); };
   const place = p => p.job ||= (async () => {
-    const pix = pixels(url(p), 1300, 0); pix.catch(() => {}); const g = await ground(p), scan = await pix; if (!scan) { p.fit = { sure: false }; return p; }
-    const r = await sums(g, { scan, ft: p.ft, E: (p.x - g.x) / g.k, S: (g.y - p.y) / g.k }, [scan.d.buffer]);
-    if (r.d) { p.box = [g.x + r.box[0] * g.k, g.y + r.box[1] * g.k, g.x + r.box[2] * g.k, g.y + r.box[3] * g.k]; p.edge = r.edge.map(q => [g.x + q[0] * g.k, g.y + q[1] * g.k]); keep(p, r); } p.fit = r.fit; return p;
+    const pix = pixels(url(p), 0); pix.catch(() => {}); const g = await ground(p), go = (scan, move) => sums(g, { scan, ft: p.ft, E: (p.x - g.x) / g.k, S: (g.y - p.y) / g.k }, move); go.first = pix; const r = await work(url(p), go); if (!r) { p.fit = { sure: false }; return p; }
+    if (r.box) { p.box = [g.x + r.box[0] * g.k, g.y + r.box[1] * g.k, g.x + r.box[2] * g.k, g.y + r.box[3] * g.k]; p.edge = r.edge.map(q => [g.x + q[0] * g.k, g.y + q[1] * g.k]); keep(p, r); } p.fit = r.fit; return p;
   })().catch(e => { p.job = null; throw e; });
-  const picture = p => p.pic ? touch(p) : p.again ||= (async () => { const scan = await pixels(url(p), 1300, 0); if (!scan) throw Error('photo gone'); return keep(p, await sums(null, { scan, fit: p.fit }, [scan.d.buffer])); })().finally(() => { p.again = null; });
+  const picture = p => p.pic ? touch(p) : p.again ||= (async () => { const r = await work(url(p), (scan, move) => sums(null, { scan, fit: p.fit }, move)); if (!r) throw Error('photo gone'); return keep(p, r); })().finally(() => { p.again = null; });
 
   // --- photos and places ---------------------------------------------------------------------------------------------------------------
   const flight = p => p.day + p.roll, off = (p, x, y) => Math.hypot(p.x - x, p.y - y) / p.k, covers = (p, x, y) => !!p.fit?.sure && inside(p.edge, x, y);
@@ -419,8 +448,10 @@ function filmCore() {
   const want = s => { if (wire.saveData || /2g/.test(wire.effectiveType || '')) return; next.push(s); tick ||= setTimeout(() => { tick = 0; wants = [...new Set(next)]; next = []; run(); }, 0); };
   const run = async () => { if (looking) return; looking = true; await nap(400); while (wants.length) { if (Date.now() < sore || Date.now() - still < 500) { await nap(300); continue; } const s = wants.shift(), q = here().join(); try { await s.seek(); sore = 0; if (here().join() === q) { changed(); await nap(50); } } catch (e) { s.sore = (s.sore || 0) + 1; if (s.sore < 4) { wants.push(s); sore = Date.now() + 15000 * s.sore; } } } looking = false; };
 
-  return { due(lat, lon) { if (lon < -84.5 || lon > -75.3 || lat < 33.7 || lat > 36.75) return false; if (!have?.in) return true; const k = `${Math.floor(lon / C)}_${Math.floor(lat / C)}`; return have.has(k) && (!cells.get(k) || looking || !!tick); }, at(lat, lon) {
+  return { due(lat, lon) { if (lon < -84.5 || lon > -75.3 || lat < 33.7 || lat > 36.75) return false; start(); if (!have.in) return true; const k = `${Math.floor(lon / C)}_${Math.floor(lat / C)}`; return have.has(k) && (!cells.get(k) || looking || !!tick); }, at(lat, lon) {
     if (lon < -84.5 || lon > -75.3 || lat < 33.7 || lat > 36.75) return []; around(lat, lon); const x = mx(lon), y = my(lat), ys = new Set(); for (const c of near) for (const [k, l] of c) if (!ys.has(k) && l.some(p => off(p, x, y) < YES * p.g)) ys.add(k);
     for (const [k, s] of years) if (s.shown || s.ready()) ys.add(k); return [...ys].sort().map(k => years.get(k) || years.set(k, year(k)).get(k)).filter(s => s.offered());
   } };
 });
+(window.EXTRAS ||= []).push(kit => { kit.sights.push(p => { if (p.la !== undefined) soon(); }); addEventListener('hashchange', e => { if (/,\d{4}p/.test(e.newURL)) soon(); }); return {}; });
+}

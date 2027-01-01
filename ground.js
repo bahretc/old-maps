@@ -30,7 +30,8 @@
   if (typeof module !== 'undefined') { module.exports = { find, albers, utm, sea, one }; return; }
 
   // ================================================== the worker ==================================================================
-  if (typeof document === 'undefined') {
+  // It is given one picture after another to work out and answers with post(answer, what to hand over). Where no worker can start, the page runs it itself
+  const reader = postMessage => {
     // --- reading: six pieces at a time, the newest first. A piece nobody waits for any more is dropped, a silent one is asked for again
     const line = [], going = new Set(), stopped = new Set(); let beat = 0;
     const heard = j => { j.at = Date.now(); if (j.at - beat > 400) { beat = j.at; postMessage({ heard: 1 }); } };
@@ -122,19 +123,29 @@
       }
       return out.buffer;
     };
-    onmessage = ({ data: j }) => { if (j.stop) { quit(j.id); return; } work(j).catch(e => postMessage({ id: j.id, err: e.message })).then(() => { for (const t of tiles.values()) t.ids.delete(j.id); stopped.delete(j.id); }); };
-    return;
-  }
+    return j => { if (j.stop) { quit(j.id); return; } work(j).catch(e => postMessage({ id: j.id, err: e.message })).then(() => { for (const t of tiles.values()) t.ids.delete(j.id); stopped.delete(j.id); }); };
+  };
+  if (typeof document === 'undefined') { const go = reader((m, give) => postMessage(m, give || [])); onmessage = e => go(e.data); return; }
 
   // ================================================== the page =====================================================================
-  const KEY = 'x-ground', EARLY = location.hash.includes('ground'); let ix = null, getting = null, made = null, timer = 0;
+  const KEY = 'x-ground', SRC = document.currentScript?.src || 'ground.js'; let ix = null, getting = null, made = null, early = !!window.BARE || location.hash.includes('ground'), load = () => {}; try { early ||= !location.hash && /,ground/.test(sessionStorage.getItem('spot')); } catch {}
   const index = file => getting ||= file('ground/index.json').then(d => (ix = d), e => { getting = null; throw e; });
   // --- handing work to the worker
-  let hand = null, count = 0, tick = 0; const open = new Map();
+  // the worker starts with the first picture, and goes half a minute after the last one is no longer on screen: it holds on to a lot of heights
+  let hand = null, count = 0, tick = 0, rest = 0, shown = false; const open = new Map();
+  const heard = m => { if (m.heard) { OldMaps.stats.heard = Date.now(); return; } const j = open.get(m.id); if (!j) return; open.delete(m.id); m.err ? j.no(Error(m.err)) : j.ok(new ImageData(new Uint8ClampedArray(m.out), j.w, j.h)); };
+  const alone = () => { const go = reader(m => setTimeout(heard, 0, m)); hand = { postMessage: go, terminate() {} }; };
+  const hire = () => {
+    let w, first = true; const mine = []; try { w = new Worker(window.WORKERS?.ground || SRC); } catch { alone(); return; }
+    // one that never said a word couldn't be loaded: then the page does the work. One that breaks down later is replaced with the next picture
+    w.onmessage = e => { first = false; heard(e.data); }; w.onerror = () => { w.terminate(); if (hand !== me) return; if (first) { alone(); mine.forEach(j => hand.postMessage(j)); return; } const all = [...open.values()]; open.clear(); hand = null; all.forEach(j => j.no(Error('the ground reader stopped'))); };
+    const me = hand = { postMessage(j) { if (first) mine.push(j); w.postMessage(j); }, terminate: () => w.terminate() };
+  };
+  const leave = () => { clearTimeout(rest); if (hand && !shown) rest = setTimeout(() => { if (open.size) return leave(); hand?.terminate(); hand = null; }, 30000); };
   const ask = (b, w, h, who) => new Promise((ok, no) => {
     const pts = new Map(); for (let i = 0; i < 9; i++) for (let k = 0; k < 9; k++) { const f = find(ix, ...deg(b[0] + (b[2] - b[0]) * i / 8, b[1] + (b[3] - b[1]) * k / 8)); if (f) pts.set(f[0], f); }
     if (!pts.size) { ok(null); return; }
-    if (!hand) { hand = new Worker('ground.js'); hand.onmessage = ({ data: m }) => { if (m.heard) { OldMaps.stats.heard = Date.now(); return; } const j = open.get(m.id); if (!j) return; open.delete(m.id); m.err ? j.no(Error(m.err)) : j.ok(new ImageData(new Uint8ClampedArray(m.out), j.w, j.h)); }; hand.onerror = () => { const all = [...open.values()]; open.clear(); hand.terminate(); hand = null; all.forEach(j => j.no(Error('the ground reader stopped'))); }; }
+    if (!hand) hire(); if (!shown) leave();
     const id = ++count; open.set(id, { ok, no, who, w, h }); hand.postMessage({ id, b, w, h, files: [...pts.values()].sort((p, q) => !!p[1] - !!q[1]) });
     tick ||= setInterval(() => { open.forEach((j, id) => { if (j.who?.gone) { open.delete(id); hand?.postMessage({ id, stop: 1 }); j.no(Error('not needed')); } }); if (!open.size) { clearInterval(tick); tick = 0; } }, 250);
   });
@@ -145,11 +156,13 @@
       make() { return new Ground(this); }, async draw(b, W, H, { job }) { const im = await ask(b, W, H, job.who), c = document.createElement('canvas'); c.width = W; c.height = H; if (im) c.getContext('2d').putImageData(im, 0, 0); return c; } };
   })();
   // --- a year on the bar, once it is asked for, and in the list of every year
-  (window.YEARS ||= []).push(kit => ({ at(lat, lon) { if (!ix) { timer ||= setTimeout(() => index(kit.file).then(kit.changed, () => { timer = 0; }), EARLY ? 0 : 6000); return []; } return find(ix, lat, lon) ? [stopOf(kit)] : []; } }));
+  // The list of files is not small, so it comes when it is needed: for a link to the bare ground, the Layers panel, or the list of every year
+  (window.YEARS ||= []).push(kit => { load = () => { if (!ix) index(kit.file).then(kit.changed, () => {}); }; return { at(lat, lon) { if (!ix) { if (early) load(); return []; } return find(ix, lat, lon) ? [stopOf(kit)] : []; } }; });
   // --- and a switch of its own
   (window.EXTRAS ||= []).push(kit => {
     const { $, map, tell, hear, go, watch } = kit, sw = $('#ground'); let last = null, now = null;
-    watch.push(s => { now = s; if (s && s.key !== KEY) last = s; sw.setAttribute('aria-pressed', s?.key === KEY); });
+    watch.push(s => { now = s; if (s && s.key !== KEY) last = s; sw.setAttribute('aria-pressed', s?.key === KEY); if (shown !== (s?.key === KEY)) { shown = !shown; leave(); } });
+    for (const q of ['#now', '#layers']) for (const e of ['pointerdown', 'click']) $(q).addEventListener(e, load, { passive: true }); addEventListener('hashchange', e => { early ||= /,ground/.test(e.newURL); });
     sw.onclick = async () => {
       if (now?.key === KEY) { kit.drop(KEY); if (last) go(last, () => {}); setTimeout(kit.changed, 700); return; }
       try { await index(kit.file); } catch { tell('The list of ground pictures didn’t load.', 'Try again', () => sw.click(), 0); return; }

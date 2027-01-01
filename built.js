@@ -57,7 +57,7 @@
     const on = !!q && !!W && (q.held || map.getZoom() >= 14.5) && !!area(q), was = !b.hidden; if (on === was) return; b.hidden = !on; fit(); if (on) hear('When was this built? There is a button for this spot.');
   };
   const NOW = new Date().getFullYear(), url = (u, o) => `${u}/query?${new URLSearchParams({ f: 'json', returnGeometry: false, ...o })}`;
-  const read = async u => { for (let i = 1; ; i++) try { const d = await within(9000 * i, signal => fetch(u, { signal }).then(r => r.json())); if (d.error) throw Error(d.error.message); return d; } catch (x) { if (i > 1) throw x; await new Promise(k => setTimeout(k, 900)); } };
+  const read = async u => { for (let i = 1; ; i++) try { return await kit.answer(u, 9000 * i); } catch (x) { if (i > 1) throw x; await new Promise(k => setTimeout(k, 900)); } };
   const rows = d => (d.features || []).map(f => f.attributes), nums = (L, s) => L.flatMap(r => { const Y = s.f.map(f => { const v = r[f]; return v === null || v === undefined || v === '' ? 0 : Math.abs(+v) > 3000 ? new Date(+v).getUTCFullYear() : Math.round(+v); }).filter(y => y > 1600 && y <= NOW + 1); return s.first ? Y.slice(0, 1) : Y; });
   const from = async (s, p) => {
     if (s.sf) { const r = 'https://data.sf.gov/resource/wv5m-vpq2.json?', d = await read(r + new URLSearchParams({ $select: 'year_property_built,closed_roll_year,the_geom', $where: `within_circle(the_geom,${p.la.toFixed(6)},${p.lo.toFixed(6)},22)`, $order: 'closed_roll_year DESC', $limit: 400 })), way = q => q.the_geom ? map.distance([p.la, p.lo], [...q.the_geom.coordinates].reverse()) : 1e9; if (!Array.isArray(d) || !d.length) return []; const near = d.reduce((a, q) => way(q) < way(a) - .5 ? q : a); return nums([near], s); }

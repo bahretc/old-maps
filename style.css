@@ -1,4 +1,5 @@
-@font-face { font-family: Overpass; src: url(font/overpass.woff2) format("woff2"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: Overpass; src: url(font/overpass-1.woff2) format("woff2"); font-weight: 400 800; font-display: swap; unicode-range: U+20-7E, U+A0, U+B0, U+B7, U+BC-BE, U+D7, U+2013-2014, U+2018-2019, U+201C-201D, U+2022, U+2026, U+2191, U+2193, U+2212; }
+@font-face { font-family: Overpass; src: url(font/overpass-2.woff2) format("woff2"); font-weight: 400 800; font-display: swap; unicode-range: U+A1-AF, U+B1-B6, U+B8-BB, U+BF-D6, U+D8-2BF, U+2C0-36F, U+2000-2012, U+2015-2017, U+201A-201B, U+201E-2021, U+2023-2025, U+2027-2190, U+2192, U+2194-2211, U+2213-FB06; }
 :root { --paper: #fff; --ink: #14171a; --soft: #565c62; --line: #14171a; --wash: #eceef0; --road: #c1121f; --blue: #1a73e8; --blank: #dfe2e4; color-scheme: light; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme=light]) { --paper: #17191b; --ink: #f1f2f0; --soft: #aab0b5; --line: #dfe2e1; --wash: #2a2e32; --road: #ff6b63; --blue: #4c95ff; --blank: #2a2e32; color-scheme: dark; } }
 :root[data-theme=dark] { --paper: #17191b; --ink: #f1f2f0; --soft: #aab0b5; --line: #dfe2e1; --wash: #2a2e32; --road: #ff6b63; --blue: #4c95ff; --blank: #2a2e32; color-scheme: dark; }
@@ -20,7 +21,7 @@ main { position: fixed; inset: 0; display: flex; flex-direction: column; }
 #map { position: absolute; inset: 0; background: var(--blank); font: inherit; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme=light]) #map .leaflet-tile-pane { filter: brightness(.86); } } :root[data-theme=dark] #map .leaflet-tile-pane { filter: brightness(.86); }
 .leaflet-container a { color: inherit; }
-#map .leaflet-layer { transition: opacity .2s linear; } .drag #map .leaflet-layer { transition: none; }
+#map .leaflet-layer { transition: opacity .2s linear, visibility 0s; } #map .leaflet-layer.off { visibility: hidden; transition: opacity .2s linear, visibility 0s .2s; } .drag #map .leaflet-layer { transition: none; }
 
 .top { position: absolute; z-index: 1000; top: 0; left: 0; right: 0; display: flex; gap: 8px; padding: calc(10px + env(safe-area-inset-top)) calc(10px + env(safe-area-inset-right)) 0 calc(10px + env(safe-area-inset-left)); max-width: 560px; }
 #find { flex: 1; min-width: 0; display: flex; background: var(--paper); border: 1.5px solid var(--line); border-radius: 3px; height: 48px; }
@@ -72,6 +73,7 @@ main { position: fixed; inset: 0; display: flex; flex-direction: column; }
 #bar:focus-visible { outline-offset: 0; }
 .segs { position: absolute; left: 0; right: 0; top: 18px; height: 12px; border: 1.5px solid var(--line); display: flex; }
 .segs i { flex: 1; } .segs i:nth-child(odd) { background: var(--ink); }
+.rail { position: absolute; left: 0; right: 0; top: 0; height: 0; will-change: transform; }
 .grip { position: absolute; top: 4px; left: 0; width: 28px; height: 40px; margin-left: -14px; border: 2px solid var(--line); border-radius: 5px; background: rgb(128 128 128 / .25); background: color-mix(in srgb, var(--paper) 72%, transparent); }
 .grip i { position: absolute; left: 50%; top: 0; bottom: 0; width: 3px; margin-left: -1.5px; background: var(--road); }
 #ticks { position: relative; height: 1.9rem; margin: -4px 46px 0; font-feature-settings: "tnum"; }
@@ -149,7 +151,7 @@ textarea { font: inherit; color: inherit; }
 /* guess the year */
 #guess { font-size: 1.125rem; line-height: 1.4; } #guess header { padding-bottom: 10px; } #guess h2 { font-size: 1.375rem; display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 10px; } #guess h2 span { font-size: 1.125rem; font-weight: 400; color: var(--soft); } #guess h2:focus, #guess h3:focus { outline: none; box-shadow: none; }
 #guess { --w: min(100vw, 560px, 100dvh - 304px); } #guess .pic { position: relative; aspect-ratio: 1; width: max(220px, var(--w)); margin: 0 0 10px; margin-left: calc((100% - max(220px, var(--w))) / 2); background: var(--blank); border: solid var(--line); border-width: 1.5px 0; }
-#guess .pic .note { position: absolute; z-index: 500; left: 16px; top: 14px; margin: 0; } #guess .pic img { max-width: none; } #guess .near { position: absolute; z-index: 900; right: 10px; bottom: 10px; display: grid; } #guess .far .near { right: auto; left: 10px; } #guess .near button { width: 44px; min-height: 44px; padding: 0; display: grid; place-items: center; } #guess .near button + button { margin-top: -1.5px; }
+#guess .pic .note { position: absolute; z-index: 500; left: 12px; top: 12px; margin: 0; padding: 5px 10px 3px; background: var(--paper); border-radius: 3px; font: 400 1rem/1.4 Overpass, "Helvetica Neue", Arial, sans-serif; } #guess .pic img { max-width: none; } #guess .near { position: absolute; z-index: 900; right: 10px; bottom: 10px; display: grid; } #guess .far .near { right: auto; left: 10px; } #guess .near button { width: 44px; min-height: 44px; padding: 0; display: grid; place-items: center; } #guess .near button + button { margin-top: -1.5px; }
 #guess svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; } #guess .leaflet-container svg.leaflet-zoom-animated { width: auto; height: auto; }
 #guess .body { overflow-x: hidden; }
 #guess .main { background: var(--ink); color: var(--paper); } #guess p { margin: 0 0 8px; } #guess .at { font-weight: 650; }
@@ -198,3 +200,5 @@ textarea { font: inherit; color: inherit; }
 /* they belong to the card's own scroll box, so they can stay at its lower edge while the words scroll. On a low screen each one is a single line */
 #card .more:has(> .picks) { display: contents; } #card .more .row.picks.stick { margin-bottom: -12px; }
 @media (max-height: 480px) { #card .text:has(.picks) { padding: 10px 14px 8px; } #card .more .row.picks { margin-top: 8px; } #card .more .row.picks button { display: block; padding: 7px 8px 4px; } #card .more .row.picks.stick { margin: 2px 0 -8px; padding: 6px 0 8px; } }
+#info dl { margin: 0 0 14px; } #info dt { margin-top: 10px; } #info dd { margin: 0; font-weight: 700; } #info .check[aria-expanded] { margin: 6px 0 12px; }
+.plate { max-width: none; }

@@ -1,1 +1,1 @@
-[{"i":"us-wrecks-sc:488","k":"water","t":"Melero","a":[31.74834,-78.66792],"s":321,"x":"Cargo ship, 5,596 tons. Sunk January 26, 1920 in an accident at sea.","y":1920,"o1":2},{"i":"us-wrecks-sc:495","k":"water","t":"Alpha","a":[31.63355,-78.86641],"s":321,"x":"Cargo ship, 100 tons. Sunk February 7, 1922 in an accident at sea. The spot is only a rough guess, off by a mile or several.","y":1922,"q":1,"o1":2}]
+[{"k":"water","t":"Melero","a":[31.74834,-78.66792],"s":321,"o1":2,"W":0,"Z":"40587f"},{"k":"water","t":"Alpha","a":[31.63355,-78.86641],"s":321,"o1":2,"W":0}]
