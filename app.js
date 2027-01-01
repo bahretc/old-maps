@@ -69,19 +69,26 @@
     const one = u => { const c = new AbortController(); C.add(c); open++; fetch(u, { signal: c.signal, ...(high && { priority: 'high' }) }).then(r => { if (!r.ok || Send.broken(r)) throw Error(r.status); if (won) return; won = true; stop(); C.forEach(q => { if (q !== c) q.abort(); }); return r.blob().then(yes); }).catch(e => { if (!--open) { stop(); no(e); } }); return () => { if (!won) c.abort(); }; };
     signal.addEventListener('abort', () => { stop(); C.forEach(c => c.abort()); }, { once: true }); one(u); stop = second(u, one);
   });
+  // is a server up, and the line to it? It is asked for a picture that it surely has (u). since: an answer that came before then is no news
+  const KNOWN = new Map(), there = (u, since) => {
+    let k = KNOWN.get(u); if (k && (!k.end || k.end >= since)) return k.come; k = { end: 0 }; KNOWN.set(u, k);
+    return k.come = new Promise(yes => { const i = new Image(), end = ok => { if (k.end) return; clearTimeout(T); k.end = Date.now(); if (ok) good(u); else i.src = ''; yes(ok); }, T = setTimeout(end, 10000, false); i.onload = () => end(true); i.onerror = () => end(false); i.src = `${u}${u.includes('?') ? '&' : '?'}at=${Date.now()}`; });
+  };
   const ASKED = new Map(); let alive = 0; // since when a server has been asked and has said nothing. alive: the last time the line itself was tried and was fine
   const chase = (q, url, set, end, look, other) => {
-    let n = 0, left = 2, T = 0, at = 0, out = false, stop = () => {}; const H = host(url);
+    let n = 0, left = 2, T = 0, at = 0, out = false, fine = false, stop = () => {}; const H = host(url);
     const go = () => { if (dead(url)) { left = 0; T = setTimeout(miss, 0); return; } at = Date.now(); out = true; if (!ASKED.get(H)) ASKED.set(H, at); late(LIMIT[n % 3] * 1000); n++; set(n > 1 ? `${url}${url.includes('?') ? '&' : '?'}try=${n}` : url); if (other && n < 2) stop = second(url, other); };
     const late = ms => { const now = Date.now(), quiet = now - Math.max(at, heard, OldMaps.stats.heard); if (quiet < ms && now - at < 3 * ms) T = setTimeout(late, Math.min(ms - quiet, 3 * ms - now + at), ms); else miss(); };
-    const miss = quick => { clearTimeout(T); stop(); if (out) poor(url, quick === true && n < 2); if (out && !left) MARKS.lost++; out = false; if (left) { T = setTimeout(go, (q.slow || 500) * (3 - left)); left--; } else { q.wait = false; q.bad = true; end(Error('it didn’t come')); } };
+    const miss = quick => { clearTimeout(T); stop(); fine = false; if (out) poor(url, quick === true && n < 2); if (out && !left) MARKS.lost++; out = false; if (left) { T = setTimeout(go, (q.slow || 500) * (3 - left)); left--; } else { q.wait = false; q.bad = true; end(Error('it didn’t come')); } };
     q.wait = true; q.bad = q.none = q.gone = false; q.from = url; // from: a picture put together here has an address that says nothing
     q.silent = () => { const t = ASKED.get(H); return !!t && q.wait && !q.gone && Date.now() - t > 6500 && Math.max(heard, OldMaps.stats.heard, alive) > t + 1000; };
     q.got = () => { ASKED.set(H, 0); if (q.gone) return; stop(); if (out && other !== undefined) paced(url, Date.now() - at); heard = Date.now(); good(url); MARKS.got++; if (!(q.wait || q.bad)) return; clearTimeout(T); q.wait = q.bad = false; end(); };
-    // plain: there is no way to ask why. Asked twice for nothing means there is no picture of that spot. The others are asked, and while the answer takes its time, the square is tried again
+    // look, an address: this server doesn't let a page ask why. So it is asked for the picture at that address, which it surely has. Comes that one, the square is tried once more, and still nothing means there is no picture of that spot. Comes it not, the server is down or the signal is gone
+    // The others are asked, and while the answer takes its time, the square is tried again
     q.lost = async () => {
       ASKED.set(H, 0); if (q.gone || q.none || !out) return; const my = n, empty = () => { clearTimeout(T); out = q.wait = q.bad = false; q.none = true; end(Error('nothing there')); }; clearTimeout(T); let no = false;
-      if (look === 'plain') no = n > 1 && !q.sure; else if (look && !q.sure) { const ask = nothing(url).catch(() => false); no = await Promise.race([ask, new Promise(k => setTimeout(k, 1200, null))]); if (no === null) ask.then(v => { if (v && !q.gone && !q.none && (q.wait || q.bad)) empty(); }); }
+      if (typeof look === 'string') { if (fine) no = true; else if (await there(look, at)) { if (q.gone || q.none || my !== n || !out) return; stop(); fine = true; go(); return; } }
+      else if (look && !q.sure) { const ask = nothing(url).catch(() => false); no = await Promise.race([ask, new Promise(k => setTimeout(k, 1200, null))]); if (no === null) ask.then(v => { if (v && !q.gone && !q.none && (q.wait || q.bad)) empty(); }); }
       if (q.gone || q.none || my !== n || !out) return; if (no) empty(); else miss(true);
     };
     q.again = loud => { if (q.gone || !q.bad) return; if (loud) { q.bad = false; left = 2; } if (q.wait) return; if (!loud) left = 0; q.wait = true; go(); };
@@ -152,11 +159,12 @@
       if (!a.signal.aborted) put(...r);
     }).catch(() => { if (!a.signal.aborted) t.lost(); });
   };
+  // Layers begin at half a zoom (minZoom): Leaflet rounds the zoom when it asks for squares, but not when it throws them away. One that begins at a whole zoom would ask half a zoom earlier and drop everything again
   // soft: the same picture with a sixteenth of the dots. It takes one or two quick requests, so there is something to see long before the sharp squares are in, and it reaches past the edge of the screen, so a push of the map opens no gray gap. near: from which zoom on its server has pictures
   const Tiles = L.TileLayer.extend({
-    look: true, soft(near = 11) { const o = this.options; return new this.constructor(this._url, { ...o, tileSize: o.tileSize * 4, zoomOffset: (o.zoomOffset || 0) - 2, minZoom: Math.max(11, Math.ceil(near)) + 2, keepBuffer: 0, rough: true }); },
+    look: true, soft(near = 11) { const o = this.options; return new this.constructor(this._url, { ...o, tileSize: o.tileSize * 4, zoomOffset: (o.zoomOffset || 0) - 2, minZoom: Math.max(11, Math.ceil(near)) + 1.5, keepBuffer: 0, rough: true }); },
     initialize(u, o) { const d = /\{(z-(\d+))\}/.exec(u); L.TileLayer.prototype.initialize.call(this, u, d ? { ...o, [d[1]]: q => q.z - d[2] } : o); this.on('tileunload', e => e.tile.quit()); },
-    createTile(c, done) { const t = el('img'), plain = !!this.options.plain; t.alt = ''; if (this.options.rough) t.fetchPriority = 'high'; if (!plain) t.crossOrigin = ''; t.addEventListener('load', () => t.got()); t.addEventListener('error', () => t.lost()); const two = this.apart?.(c), u = two ? two.u : this.getTileUrl(c), care = /^https:\/\/allmaps\.xyz\//.test(u); if (care) t.slow = 3000; chase(t, u, two ? u => mended(t, u, two) : care ? u => careful(t, u) : u => { t.src = u; }, e => done(e, t), this.look && plain ? 'plain' : this.look,
+    createTile(c, done) { const t = el('img'), plain = !!this.options.plain; t.alt = ''; if (this.options.rough) t.fetchPriority = 'high'; if (!plain) t.crossOrigin = ''; t.addEventListener('load', () => t.got()); t.addEventListener('error', () => t.lost()); const two = this.apart?.(c), u = two ? two.u : this.getTileUrl(c), care = /^https:\/\/allmaps\.xyz\//.test(u); if (care) t.slow = 3000; chase(t, u, two ? u => mended(t, u, two) : care ? u => careful(t, u) : u => { t.src = u; }, e => done(e, t), this.look && plain ? this.options.sure || false : this.look,
       !this.options.dense || care ? undefined : two ? null : o => { const h = new Image(); h.crossOrigin = ''; h.onload = () => { if (t.wait && !t.gone) t.src = o; }; h.src = o; return () => { h.onload = null; h.src = ''; }; }); if (care || two) { const quit = t.quit; t.quit = () => { t.stop?.abort(); quit(); }; } return t; },
     // zoomed while squares were on their way: the ones for the old zoom are dropped, timers and all
     _abortLoading() { for (const k in this._tiles) { const q = this._tiles[k]; if (q.coords.z === this._tileZoom || q.loaded) continue; q.el.quit(); q.el.src = L.Util.emptyImageUrl; q.el.remove(); delete this._tiles[k]; this.fire('tileabort', { tile: q.el, coords: q.coords }); } },
@@ -173,7 +181,7 @@
     // dense: dots per dot of the level. edge: how far a picture reaches past the screen, in parts of its shorter side, and push: past the side the map was pushed from
     // The coarse one reaches far past the screen and asks for more while the finger is still on the map, the sharp one when it is done. Nothing is asked for in the middle of a pinch
     look: false, options: { minZoom: 11, maxZoom: 19, maxNativeZoom: 17, crossOrigin: true, updateWhenIdle: true, updateWhenZooming: false, dense: Math.min(1.5, RATIO), edge: .08, push: .25 },
-    soft(near = 11) { return new this.constructor(this._url, { ...this.options, dense: RATIO > 1 ? .5 : .25, edge: .6, push: .6, updateWhenIdle: false, updateInterval: 250, minZoom: Math.max(11, Math.ceil(near)) + 2, rough: true }); },
+    soft(near = 11) { return new this.constructor(this._url, { ...this.options, dense: RATIO > 1 ? .5 : .25, edge: .6, push: .6, updateWhenIdle: false, updateInterval: 250, minZoom: Math.max(11, Math.ceil(near)) + 1.5, rough: true }); },
     rect: c => [c.x, c.y, c.x + c.w, c.y + c.h], size(c) { const d = Math.min(this.options.dense, 2000 / Math.max(c.w, c.h)); return [Math.max(1, Math.round(c.w * d)), Math.max(1, Math.round(c.h * d))]; }, // no server gives fewer than 2,048 dots each way
     box(c) { const k = 2 * M / 256 / 2 ** c.z; return [c.x * k - M, M - (c.y + c.h) * k, (c.x + c.w) * k - M, M - c.y * k].map(v => v.toFixed(2)).join(); },
     getTileUrl(c) { const o = this.options, b = this.box(c); return cutUrl(this._url, o.rim && !deep(o.rim, b) ? { ...o, clear: true } : o.lite?.(b) ? { ...o, jpg: true } : o, b, ...this.size(c)); },
@@ -247,8 +255,8 @@
       const usa = () => new Tiles('https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/tile/{z}/{y}/{x}', { ...fine, maxNativeZoom: 16 - fine.zoomOffset }), g = L.layerGroup();
       // The state's own photo is sharper. The national one goes under it only where the state's has nothing: past the state line, out at sea, or when the state's server is down. A look at the coarse picture tells, and from far out there is none, so there it always does
       if (own) {
-        g.main = made ? new Cut(own, { map: true, rim: x.rim, small: b => deep(x.rim, b), maxNativeZoom: 18 }) : new Tiles(own, { ...fine, maxNativeZoom: x.max - fine.zoomOffset }); const low = () => map.getZoom() < 13; g.parts = low() ? [usa(), g.main] : [g.main];
-        const fill = () => { if (g.parts.length > 1) return; const u = usa(); g.parts = [u, g.main]; watchFor(g, [u]); g.opa = g.lev = null; g.addLayer(u); paint(); }, soon = () => setTimeout(fill, 0), out = () => { if (low()) soon(); };
+        g.main = made ? new Cut(own, { map: true, rim: x.rim, small: b => deep(x.rim, b), maxNativeZoom: 18 }) : new Tiles(own, { ...fine, maxNativeZoom: x.max - fine.zoomOffset }); const low = () => map.getZoom() < 12.5; g.parts = low() ? [usa(), g.main] : [g.main];
+        const fill = () => { if (g.parts.length > 1) return; const u = usa(); g.parts = [u, g.main]; boxed(g); watchFor(g, [u]); g.opa = g.lev = null; g.addLayer(u); paint(); }, soon = () => setTimeout(fill, 0), out = () => { if (low()) soon(); };
         g.main.on('tileerror', soon); g.on('add', () => map.on('zoomend', out)).on('remove', () => map.off('zoomend', out)); // a white picture in the middle of the screen, in a state whose photo should be there: its server is broken or being rebuilt. For this visit the national photo does the job.
         // rim: where the photo is pieced together on request, every square is looked at, and one well inside the state that comes back empty counts too
         const broke = () => { if (!x.now) return; console.warn('today’s photo', x.id, 'is blank, the national one takes over'); x.now = x.cut = ''; const l = live.get(key); if (l) remove(l); /* the year on the bar still knows the old address, and stays as it is while the other years do */ const c = map.getCenter(), s = photos(c.lat, c.lng).find(s => s.key === key); if (s) stops = stops.map(q => q.key === key ? s : q); retune(); };
@@ -256,7 +264,7 @@
         if (x.rim) g.main.on('tileload', e => blank(g.main, e));
         g.glance = q => q.on('tileerror', soon).on('tileload', e => { if (blank(q, e)) return; if (g.parts.length < 2 && seeThrough(e.tile)) soon(); });
       }
-      else { g.main = usa(); g.parts = [g.main, ...HOLES.map(b => new Cut(sharpPhoto, { bounds: b, maxZoom: 16 })), new Cut(sharpPhoto, { minZoom: 16 })]; g.need = () => HOLES.some(b => map.getBounds().intersects(b)); } // the national photo, with sharper cuts on top when you zoom in
+      else { g.main = usa(); g.parts = [g.main, ...HOLES.map(b => new Cut(sharpPhoto, { bounds: b, maxZoom: 15.49 })), new Cut(sharpPhoto, { minZoom: 15.5 })]; g.need = () => HOLES.some(b => map.getBounds().intersects(b)); } // the national photo, with sharper cuts on top when you zoom in
       g.parts.forEach(p => g.addLayer(p)); return g; } });
     return out;
   };
@@ -284,20 +292,26 @@
   const cur = () => stops[Math.round(pos)], parts = l => l.parts || [l], main = l => l.main || l, whole = l => l.quick ? [l.quick, ...parts(l)] : parts(l); // whole: with the coarse picture
   // the squares of a layer that are on screen now, and where each lies in the world (0 to 256)
   const squares = p => { if (p.pieces) return p.pieces(); if (p._image) return [{ t: p, r: [0, 0, 256, 256] }]; if (!p._map || !p._tiles || p._tileZoom === undefined) return []; const R = p._pxBoundsToTileRange(p._getTiledPixelBounds(map.getCenter())), k = p.getTileSize().x / 2 ** p._tileZoom; return Object.values(p._tiles).filter(q => q.coords.z === p._tileZoom && R.contains(q.coords)).map(q => ({ t: q.el, r: [q.coords.x * k, q.coords.y * k, (q.coords.x + 1) * k, (q.coords.y + 1) * k] })); };
+  kit.squares = squares;
   // How a year is doing on this screen. Where two photos lie on top of each other, one of them is enough.
-  // coming: spots whose picture isn't in yet. blank: those where not even the coarse one is. holes: spots whose picture didn't come. bare: nothing came at all. thin: the sharper photo on top has gaps. busy: something is still on its way.
+  // Of a photo the page has a copy of, the office's own, sharper one lies on top (l.top). Nobody waits for that one.
+  // coming: spots whose picture isn't in yet. blank: those where not even the coarse one is. holes: spots whose picture didn't come. bare: nothing came at all. thin: the sharper ones on top have gaps. l.open: the spots with no picture, each as the squares that lie there. busy: something is still on its way.
   const health = l => {
     rouse(l); if (l.quick && !l.sharp) { const Q = squares(l.quick), n = Q.filter(q => q.t.wait).length; return { coming: 1, blank: Q.length ? n : 1, holes: 0, bare: false, thin: false, busy: true }; } // so far only its coarse picture was asked for
-    const here = q => !q.t.wait && !q.t.bad && !q.t.none, due = q => q.t.wait && !q.t.bad, P = parts(l).map(squares).filter(p => p.length), top = squares(main(l)); let open = (P[0] || []).filter(q => !here(q)).map(q => [q]);
+    const here = q => !q.t.wait && !q.t.bad && !q.t.none, due = q => q.t.wait && !q.t.bad, P = parts(l).map(squares).filter(p => p.length), top = l.top ? parts(l).slice(1).flatMap(squares) : squares(main(l)); let open = (P[0] || []).filter(q => !here(q)).map(q => [q]);
     P.slice(1).forEach(p => { const no = p.filter(q => !here(q)); open = open.flatMap(o => no.filter(q => q.r[0] < o[0].r[2] && q.r[2] > o[0].r[0] && q.r[1] < o[0].r[3] && q.r[3] > o[0].r[1]).map(q => [...o, q])); });
     const late = open.filter(o => o.some(due)), need = l.need?.() ? P.slice(1).flat().filter(due).length : 0, coming = late.length + need, holes = open.filter(o => !o.some(due) && o.some(q => q.t.bad)).length;
     const Q = coming && l.quick ? squares(l.quick) : [], blank = need + late.filter(([o]) => { const U = Q.filter(q => q.r[0] < o.r[2] && q.r[2] > o.r[0] && q.r[1] < o.r[3] && q.r[3] > o.r[1]); return !U.length || !U.every(here); }).length;
-    if (l.options?.plain && P[0]?.length && P[0].every(q => q.t.none)) return { coming: 0, blank: 0, holes: P[0].length, bare: true, thin: false, busy: false }; // not one square: that is no hole in the photo, its server is down
-    return { coming, blank, holes, bare: holes > 0 && P.flat().every(q => !here(q) && !q.t.some) && !(l.quick && squares(l.quick).some(here)), thin: top.some(q => q.t.bad), busy: coming > 0 || top.some(due) };
+    l.open = open; return { coming, blank, holes, bare: holes > 0 && P.flat().every(q => !here(q) && !q.t.some) && !(l.quick && squares(l.quick).some(here)), thin: top.some(q => q.t.bad), busy: coming > 0 || !l.top && top.some(due) };
   };
   // A year nobody sees is not drawn at all (off). covered: all its sharp squares are in, so while it fades the coarse picture under them is not needed and would only make it look denser
   const veil = p => (p._container || p._image)?.classList.toggle('off', !p.options.opacity), dim = (p, o) => { p.setOpacity(o); veil(p); };
-  const show = (l, o, z) => { const q = l.covered && o < 1 ? 0 : o; if (l.opa !== o) { if (o && !l.opa) setTimeout(OldMaps.sweep, 0); l.opa = o; parts(l).forEach(p => dim(p, o)); } if (l.quick && l.quo !== q) { l.quo = q; dim(l.quick, q); } if (l.lev !== z) { l.lev = z; whole(l).forEach((p, i) => p.setZIndex(z * 8 + i)); } };
+  // A year that is made of several pictures on top of each other fades as one: they lie in a box of their own, and only the box gets paler. Each by itself would let the one below shine through, and the year would come in far too strong
+  const boxed = l => {
+    if (!l.parts) return; if (!l.deck) { l.deck = el('div'); l.deck.className = 'leaflet-layer'; l.on('remove', () => l.deck.remove()); }
+    l.parts.forEach(p => { p.getPane = () => { if (!l.deck.isConnected) map.getPane('tilePane').append(l.deck); return l.deck; }; p._updateOpacity = () => {}; });
+  };
+  const show = (l, o, z) => { const q = l.covered && o < 1 ? 0 : o, b = l.deck; if (l.opa !== o) { if (o && !l.opa) setTimeout(OldMaps.sweep, 0); l.opa = o; parts(l).forEach(p => dim(p, o)); if (b) { b.style.opacity = o; b.classList.toggle('off', !o); } } if (l.quick && l.quo !== q) { l.quo = q; dim(l.quick, q); } if (l.lev !== z) { l.lev = z; whole(l).forEach((p, i) => p.setZIndex(z * 8 + i)); if (b) b.style.zIndex = z * 8 + 1; } };
   const doze = l => whole(l).forEach(p => { p.asleep = true; }), rouse = l => whole(l).forEach(p => { if (!p.asleep) return; p.asleep = false; if (p.behind && p._map) { p._update(); p._pruneTiles(); } });
   let newsT = 0; const news = () => { newsT ||= setTimeout(() => { newsT = 0; paint(); state(); }, 30); }; // something came, or didn't
   const watchFor = (l, P) => P.forEach(p => { p.on('loading load tileload tileerror drawn trouble', e => { if (e.type === 'tileload' || e.type === 'drawn') l.heard = performance.now(); news(); }); p.on('add', () => veil(p)); });
@@ -307,7 +321,7 @@
   // rough: only the coarse picture for now, while the finger is still sliding past
   const ensure = (i, rough) => {
     const s = stops[i]; if (!s) return null; let l = live.get(s.key);
-    if (!l) { l = makeLayer(s); if (rough === true && !l.quick) return null; live.set(s.key, l); show(l, 0, 0); watchFor(l, whole(l)); if (l.quick) l.quick.addTo(map); }
+    if (!l) { l = makeLayer(s); if (rough === true && !l.quick) return null; live.set(s.key, l); boxed(l); show(l, 0, 0); watchFor(l, whole(l)); if (l.quick) l.quick.addTo(map); }
     if (!l.sharp && rough !== true && !l.due) {
       const late = !l.quick ? 0 : s.kind !== 'map' && squares(l.quick).some(q => q.t.wait) ? 250 : tapAt[1] - tapAt[0] < 450 && performance.now() - tapAt[1] < 100 ? 200 : 0, go = () => { clearTimeout(l.due); l.due = 0; if (l.sharp || ![...live.values()].includes(l)) return; l.sharp = true; l.addTo(map); news(); };
       if (late) { l.due = setTimeout(go, late); if (late === 250) l.quick.once('load', () => { if (l.due) go(); }); } else { l.sharp = true; l.addTo(map); }
@@ -368,7 +382,7 @@
     : 'Government map' + (m.rev ? ` from ${m.y}, updated in ${m.rev}` : m.cls === 3 ? ', main roads and rivers only' : m.sv && (m.y < 1945 || m.y - m.sv <= 5) ? `, surveyed in ${m.sv}` : ''); };
   // the next sheet over can be from another time: [year, may be far off] when it fills over a tenth of the screen. Worked out once for each view, from map lists that are already here
   const other = s => { if (CUT) return s.sheet.mix || null; const b = viewBox(), k = b.map(v => v.toFixed(4)).join(); if (s.view !== k) { s.view = k; sheets(b).then(l => { if (s.view !== k) return; const o = Pick.mix(l, b, s); if (`${o || ''}` !== `${s.mix || ''}`) { s.mix = o; if (s === cur()) label(); } }, () => {}); } return s.mix || null; };
-  const words = s => !s ? ['', '', ''] : s.kind === 'map' ? [s.year, 'map', note(s)] : s.kind === 'today' ? ['Today', 'photo', s.say] : [s.name || s.year, s.noun ?? (s.kind === 'plan' ? 'map' : 'photo'), s.kind === 'photo' && live.get(s.key)?.holed ? `${s.say}, parts missing` : s.say];
+  const words = s => !s ? ['', '', ''] : s.kind === 'map' ? [s.year, 'map', note(s)] : s.kind === 'today' ? ['Today', 'photo', s.say] : [s.name || s.year, s.noun ?? (s.kind === 'plan' ? 'map' : 'photo'), live.get(s.key)?.holed === 'all' ? `There is no ${s.kind === 'plan' ? 'map' : 'photo'} of this spot` : s.kind === 'photo' && live.get(s.key)?.holed ? `${s.say}, parts missing` : s.say];
   const what = s => s.kind === 'today' ? 'today’s photo' : s.bare ? 'the bare ground' : `the ${s.name || s.year} ${s.kind === 'photo' ? 'photo' : 'map'}`, cap = t => t[0].toUpperCase() + t.slice(1);
   // many years or large text: the labels under the bar would run into each other. The year on screen, the last and the first always show, the others where there is room
   let now = -1; const thin = i => { const T = $$('#ticks button'), w = $('#ticks').clientWidth, n = T.length - 1; if (n < 1 || !w) return; const box = k => { const h = T[k].offsetWidth / 2 - 2; return [k / n * w - h, k / n * w + h]; }, on = []; [i, n, 0, ...T.keys()].forEach(k => { if (!T[k] || on.some(q => q[2] === k)) return; const [a, b] = box(k), free = on.every(q => b <= q[0] || a >= q[1]); T[k].classList.toggle('out', !free); if (free) on.push([a, b, k]); }); };
@@ -418,12 +432,20 @@
 
   // --- small things on screen ----------------------------------------------------------------------------------------------
   let spoke = 0, lines = []; const hear = (t, after) => { const box = $('#hear'); /* after: it comes by itself, so it waits its turn and doesn't cut off what is being read out */ if (after && !lines.length && box.textContent) { box.append(el('span', ' ' + t)); clearTimeout(spoke); spoke = setTimeout(() => { box.textContent = ''; }, 15000); return; } lines.push(t); clearTimeout(spoke); box.textContent = ''; spoke = setTimeout(() => { $('#hear').textContent = lines.join(' '); lines = []; spoke = setTimeout(() => { $('#hear').textContent = ''; }, 15000); }, 120); }; // emptied first, so the same words are spoken again
-  // a photo with holes says so: how much of the view is see-through, read from the pictures on screen. Worked out once for each view
-  const holed = l => {
+  // a photo with holes says so: how much of the view is see-through, read from the pictures on screen. Worked out once for each view.
+  // Some offices paint the ground they have no photo of plain black or white: there the photo's own outline decides (gap: nothing of it at this spot)
+  const holed = (l, gap) => {
     const R = $('#map').getBoundingClientRect(), T = parts(l).flatMap(p => [...(p.getContainer?.()?.querySelectorAll('img, canvas') || [])]).filter(t => t.tagName === 'CANVAS' ? t.width : t.complete && t.naturalWidth), k = [map.getZoom(), map.getCenter(), T.length].join(); if (l.holeKey === k || !T.length || !R.width) return l.holed; l.holeKey = k;
     const c = el('canvas'), w = c.width = 48, h = c.height = Math.round(w * R.height / R.width), g = c.getContext('2d', { willReadFrequently: true }), f = w / R.width; T.forEach(t => { const q = t.getBoundingClientRect(); g.drawImage(t, (q.left - R.left) * f, (q.top - R.top) * f, q.width * f, q.height * f); });
-    const d = g.getImageData(0, 0, w, h).data; let n = 0; for (let i = 3; i < d.length; i += 4) if (d[i] < 128) n++; return n > w * h * .04;
+    const d = g.getImageData(0, 0, w, h).data; let n = 0, m = 0; for (let i = 3, k = 0; i < d.length; i += 4, k++) { if (d[i] < 128) n++; else if (gap && k % 2 === (k / w | 0) % 2) { const a = Math.min(d[i - 3], d[i - 2], d[i - 1]), z = Math.max(d[i - 3], d[i - 2], d[i - 1]); if (z < 6 || a > 249) { const p = map.containerPointToLatLng([(k % w + .5) / f, ((k / w | 0) + .5) / f]); if (gap(p.lat, p.lng)) m += 2; } } } return n + m > w * h * .04;
   };
+  // How much of the view no picture was made of, by the squares that said so. 'all': nothing here. It also counts where a page may not read the pictures. A spot where at least the coarse picture shows something is no gap
+  const lacking = (l, open) => {
+    const k = 2 ** map.getZoom(), B = map.getPixelBounds(), V = [B.min.x, B.min.y, B.max.x, B.max.y].map(v => v / k), low = l.quick ? squares(l.quick).filter(q => !q.t.wait && !q.t.bad && !q.t.none) : [], no = new Set(); let has = 0;
+    open.forEach(([q, ...on]) => { if (q.t.none && on.every(p => p.t.none) && !low.some(p => p.r[0] <= (q.r[0] + q.r[2]) / 2 && p.r[2] >= (q.r[0] + q.r[2]) / 2 && p.r[1] <= (q.r[1] + q.r[3]) / 2 && p.r[3] >= (q.r[1] + q.r[3]) / 2)) no.add(q.t); });
+    squares(parts(l)[0]).forEach(({ t, r }) => { if (!no.has(t)) has += Math.max(0, Math.min(r[2], V[2]) - Math.max(r[0], V[0])) * Math.max(0, Math.min(r[3], V[3]) - Math.max(r[1], V[1])); }); return no.size ? 1 - has / (V[2] - V[0]) / (V[3] - V[1]) : 0;
+  };
+  const gaps = (l, s) => { const no = lacking(l, l.open || []); if (no > .99) return 'all'; if (s.kind !== 'photo') return false; if (l.holed === 'all') l.holed = false; try { return holed(l, s.gap); } catch { return no > .04; } };
   let said = '', sayT = 0; // said: '' nothing, 'none' no maps here, 'load' something didn't come, 'x' anything else
   const tell = (text, act, fn, ms, kind = 'x') => { said = kind; const p = $('#say'); p.replaceChildren(text); if (act) { const b = el('button', act); b.type = 'button'; b.onclick = () => { hush(); fn(); }; p.append(' ', b); } p.hidden = false; hear(act ? `${text} ${act}, button.` : text); clearTimeout(sayT); if (ms) sayT = setTimeout(hush, ms); }, hush = () => { said = ''; clearTimeout(sayT); $('#say').hidden = true; news(); };
   let slow = 0, healT = 0, heals = 0, noNames = false;
@@ -433,7 +455,7 @@
     clearTimeout(slow); const now = performance.now(), s = cur(), l = s && live.get(s.key), h = l ? health(l) : null, calm = !dragging && pos === goal; let next = 1e9, t = '';
     $('#busy').hidden = !(h ? h.busy : listing);
     if (h && !h.coming && !h.busy) { if (!h.holes) MARKS.whole ||= performance.now(); MARKS.first ||= window.SEEN || MARKS.whole; rest(); if (!h.holes || shown && shown !== l) bare(); } if (h && h.coming) { l.asked ||= now; const since = now - l.asked, due = l === shown ? PUSH : FIRST, still = now - Math.max(l.asked, l.heard || 0); if (since <= due) next = due - since; if (still < 15000) next = Math.min(next, 15000 - still); else if (calm) t = `${cap(what(s))} is slow to arrive.`; }
-    else if (h) { l.asked = 0; if (h.holes && calm) t = `${h.bare ? cap(what(s)) : 'Part of ' + what(s)} didn’t load.`; if (s.kind === 'map' && !s.sheet.air && l.full) try { l.shade = shaded(s, l); } catch { l.shade = false; } if (s.kind === 'photo' && !h.holes && !h.busy) try { l.holed = holed(l); } catch { l.holed = false; } }
+    else if (h) { l.asked = 0; if (h.holes && calm) t = `${h.bare ? cap(what(s)) : 'Part of ' + what(s)} didn’t load.`; if (s.kind === 'map' && !s.sheet.air && l.full) try { l.shade = shaded(s, l); } catch { l.shade = false; } if (/photo|plan/.test(s.kind) && !h.holes && !h.busy) l.holed = gaps(l, s); }
     else if (listing && now - listing <= FIRST) next = FIRST - (now - listing);
     label(); if (noList) t = 'The list of old maps didn’t load. Check your signal.'; else if (!t && noNames) t = 'Street names didn’t load.';
     if (t) { if (!said || said === 'load' && $('#say').firstChild.data !== t) tell(t, 'Try again', retry, 0, 'load'); } else if (said === 'load') { said = ''; $('#say').hidden = true; }
@@ -504,7 +526,7 @@
     hush(); if (r.direct) { goTo(r.list[0]); if (r.note) tell(r.note, '', null, 9000); return; }
     $('#hits').replaceChildren(...r.list.map(m => { const li = el('li'), b = el('button'); b.type = 'button'; b.append(el('b', m.title || m.name)); if (m.sub) b.append(el('span', m.sub)); b.onclick = () => goTo(m); li.append(b); return li; })); if (r.note) $('#hits').prepend(el('li', r.note, 'note')); $('#hits').hidden = false; $('#hits').scrollTop = 0; $('#hits button').focus({ preventScroll: true });
   };
-  $('#q').addEventListener('focus', () => { setTimeout(() => $('#q').select(), 0); });
+  $('#q').addEventListener('focus', () => { const q = $('#q'), was = q.value; if (!was) return; q.select(); setTimeout(() => { if (q.value === was && document.activeElement === q) q.select(); }, 0); }); // not once someone has begun to type: on a busy phone that wiped the first letters
   $('#card').addEventListener('keydown', e => { if (e.key === 'Escape') $('#card .x').click(); });
   $('#hits').addEventListener('keydown', e => { if (e.key === 'Escape') { $('#hits').hidden = true; $('#q').focus(); } });
   // a tap drops a pin or moves it, unless it was the first half of a double tap, or was only meant to close the search results
